@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FluentMe</title>
+<style>
+:root{--bg:#eef4f7;--card:#fff;--ink:#12263a;--mute:#5d7185;--pri:#0b6e8a;--pri2:#d9eef5;--acc:#ff7a3d;--bad:#c23b3b;--ok:#1d8a5a;--line:#d5e1e8}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a24;--card:#16273a;--ink:#eaf2f8;--mute:#9db1c2;--pri:#4cc3e3;--pri2:#173a4a;--acc:#ff9b66;--bad:#ff8080;--ok:#55d19a;--line:#26405a}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+#a{max-width:560px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top,0px)) 16px 110px}
+h1{font-size:23px;margin:6px 0}h2{font-size:18px;margin:14px 0 6px}.m{color:var(--mute);margin:0 0 12px}small{color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:10px 0}
+.row{display:flex;gap:8px;align-items:center}
+.st{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 6px;text-align:center;font-size:12px;color:var(--mute)}.st b{display:block;font-size:20px;color:var(--pri)}
+.bar{height:10px;background:var(--pri2);border-radius:9px;margin:8px 0;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.lv{display:flex;align-items:center;gap:12px;cursor:pointer}.lv.lock{opacity:.5;cursor:default}
+.badge{background:var(--pri);color:#fff;border-radius:12px;padding:10px 12px;font-weight:700;min-width:52px;text-align:center}
+.btn{border:0;border-radius:14px;padding:13px 16px;font:inherit;font-weight:700;background:var(--pri);color:#fff;cursor:pointer;flex:1}
+.btn.alt{background:var(--pri2);color:var(--pri)}.btn.go{background:var(--acc);color:#1a1208}
+.w{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.w b{direction:ltr;color:var(--pri)}
+.en{direction:ltr;text-align:left;font-size:21px;font-weight:700;margin:8px 0}
+.opt{display:block;width:100%;text-align:start;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:13px;margin:8px 0;font:inherit;cursor:pointer}
+.opt.ok{border-color:var(--ok);background:rgba(29,138,90,.15)}.opt.no{border-color:var(--bad);background:rgba(194,59,59,.15)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:7px 14px;font:inherit;white-space:nowrap}.chip.on{background:var(--pri);color:#fff}
+#msgs{height:52vh;overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px;margin:8px 0}
+.msg{margin:6px 0;max-width:85%;direction:ltr;text-align:left}.msg div{background:var(--pri2);border-radius:14px;padding:8px 12px;display:inline-block}
+.msg.me{margin-inline-start:auto;text-align:right}.msg.me div{background:var(--pri);color:#fff}
+input{flex:1;border:1.5px solid var(--line);border-radius:14px;padding:12px;font:inherit;background:var(--card);color:var(--ink);min-width:0}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:flex;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;border:0;background:none;color:var(--mute);font:inherit;font-size:12px;padding:6px 0;cursor:pointer}nav button span{display:block;font-size:22px}nav button.on{color:var(--pri);font-weight:700}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.big{font-size:46px;text-align:center;margin:10px 0}.c{text-align:center}
+</style>
+</head>
+<body>
+<div id="a"></div>
+<nav>
+<button data-t="home" onclick="V='home';R()"><span>🏠</span>المستويات</button>
+<button data-t="chat" onclick="V='chat';R()"><span>💬</span>محادثة</button>
+</nav>
+<script>
+/* ضع هنا رابط Firebase Realtime Database لتفعيل المحادثة بين المستخدمين، مثال: https://اسم-مشروعك-default-rtdb.firebaseio.com */
+var FB="";
+
+var L=[
+{n:"A1",t:"مبتدئ",w:"Hello=مرحبا;Water=ماء;Friend=صديق;House=منزل;Eat=يأكل;Happy=سعيد",
+ g:["الفعل to be","نستخدم am مع I، و is مع he/she/it، و are مع you/we/they.",[["I ___ a student.","am","is","are"],["She ___ happy.","is","am","are"],["They ___ friends.","are","is","am"]]],
+ i:"Piece of cake=سهل جدا;Break a leg=حظا موفقا"},
+{n:"A2",t:"أساسي",w:"Weather=طقس;Travel=سفر;Market=سوق;Early=مبكرا;Borrow=يستعير;Journey=رحلة",
+ g:["الماضي البسيط","نضيف ed للفعل المنتظم، وهناك أفعال شاذة مثل go ← went و eat ← ate.",[["Yesterday I ___ to school.","went","go","goes"],["She ___ a movie last night.","watched","watch","watching"],["We ___ pizza on Friday.","ate","eat","eaten"]]],
+ i:"Hit the books=يذاكر بجد;Under the weather=مريض قليلا"},
+{n:"B1",t:"متوسط",w:"Achieve=يحقق;Environment=بيئة;Opinion=رأي;Improve=يحسّن;Experience=خبرة;Suggest=يقترح",
+ g:["المضارع التام","have/has + التصريف الثالث للفعل، للتعبير عن تجربة أو شيء بدأ في الماضي واستمر.",[["I ___ lived here for ten years.","have","has","did"],["She ___ already left.","has","have","is"],["Have you ___ Paris?","visited","visit","visiting"]]],
+ i:"Once in a blue moon=نادرا جدا;Call it a day=ننهي العمل لهذا اليوم"},
+{n:"B2",t:"فوق المتوسط",w:"Reliable=موثوق;Compromise=حل وسط;Evidence=دليل;Reluctant=متردد;Overcome=يتغلب على;Sustain=يحافظ على",
+ g:["الجمل الشرطية","If + مضارع ← will، و If + ماضي ← would للمواقف غير الحقيقية.",[["If it rains, I ___ stay home.","will","would","am"],["If I were rich, I ___ travel.","would","will","am"],["If she ___ harder, she would pass.","studied","studies","will study"]]],
+ i:"Bite the bullet=يتحمل الأمر الصعب;Get out of hand=يخرج عن السيطرة"},
+{n:"C1",t:"متقدم",w:"Meticulous=دقيق جدا;Ambiguous=غامض;Inevitable=حتمي;Resilient=مرن وصامد;Scrutinize=يدقق;Prevalent=شائع",
+ g:["المبني للمجهول والتقديم","المبني للمجهول: be + التصريف الثالث. والتقديم للتأكيد مثل Rarely do we.",[["The report ___ by tomorrow.","will be finished","will finish","finishes"],["Rarely ___ such talent.","do we see","we see","we do see"],["Had I known, I ___ come.","would have","will have","would"]]],
+ i:"The ball is in your court=القرار عندك;Cut corners=يتساهل في الجودة"},
+{n:"C2",t:"إتقان",w:"Ephemeral=زائل;Ubiquitous=موجود في كل مكان;Pragmatic=عملي;Eloquent=فصيح;Alleviate=يخفف;Candid=صريح",
+ g:["صيغة التمني والاقتراح","suggest that he leave، و It’s high time + ماضي.",[["I suggest that he ___ early.","leave","leaves","left"],["It’s high time we ___.","left","leave","will leave"],["Were it not for you, I ___ failed.","would have","will have","would"]]],
+ i:"A blessing in disguise=نعمة في ثوب نقمة;Burn the midnight oil=يسهر للعمل"}
+];
+var BOT=["Nice! Tell me more.","Interesting! Why do you think so?","Great sentence! Can you add more details?","What did you do today?","Good try! Keep going."];
+
+function pr(s){return s.split(";").map(function(x){return x.split("=")})}
+function E(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function shuf(a){return a.sort(function(){return Math.random()-.5})}
+function ld(){var d={xp:0,lv:0,name:""};try{var r=JSON.parse(localStorage.getItem("fm2")||"{}");for(var k in r)d[k]=r[k]}catch(e){}return d}
+var S=ld();
+function sv(){try{localStorage.setItem("fm2",JSON.stringify(S))}catch(e){}}
+function add(n){S.xp+=n;sv()}
+function say(t){try{var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=.9;window.speechSynthesis.cancel();window.speechSynthesis.speak(u)}catch(e){}}
+
+var V="home",cur=0,EX=null,room="general",MS=[],tm=null;
+
+function R(){
+  clearInterval(tm);
+  var f={home:vHome,lesson:vLesson,exam:vExam,chat:vChat};
+  document.getElementById("a").innerHTML=f[V]();
+  var b=document.querySelectorAll("nav button"),t=V==="chat"?"chat":"home";
+  for(var i=0;i<b.length;i++){b[i].classList.toggle("on",b[i].getAttribute("data-t")===t)}
+  if(V==="chat"&&S.name){pull();tm=setInterval(pull,3000)}
+  window.scrollTo(0,0);
+}
+
+function vHome(){
+  var h='<h1>FluentMe 👋</h1><p class="m">أنهِ كل مستوى بامتحان لتفتح المستوى التالي.</p>'+
+  '<div class="row"><div class="st"><b>'+S.xp+'</b>نقاط XP</div><div class="st"><b>'+L[S.lv].n+'</b>مستواك الحالي</div></div>'+
+  '<div class="bar"><i style="width:'+Math.round(S.lv/L.length*100)+'%"></i></div>';
+  L.forEach(function(l,i){
+    var lock=i>S.lv,done=i<S.lv;
+    h+='<div class="card lv'+(lock?' lock':'')+'"'+(lock?'':' onclick="openL('+i+')"')+'><div class="badge">'+l.n+'</div><div><b>'+l.t+'</b><br><small>مفردات • جرامر • مصطلحات</small></div><span style="margin-inline-start:auto;font-size:22px">'+(lock?'🔒':done?'✅':'▶️')+'</span></div>';
+  });
+  return h;
+}
+function openL(i){cur=i;V="lesson";R()}
+function sayW(j){say(pr(L[cur].w)[j][0])}
+function sayI(j){say(pr(L[cur].i)[j][0])}
+
+function vLesson(){
+  var l=L[cur],h='<h1>المستوى '+l.n+' • '+l.t+'</h1><h2>📚 المفردات</h2><div class="card">';
+  pr(l.w).forEach(function(w,j){h+='<div class="w" onclick="sayW('+j+')"><b>'+E(w[0])+'</b><span>'+E(w[1])+' 🔊</span></div>'});
+  h+='</div><h2>✍️ الجرامر: '+l.g[0]+'</h2><div class="card">'+l.g[1]+'</div><h2>🗣️ مصطلحات</h2><div class="card">';
+  pr(l.i).forEach(function(w,j){h+='<div class="w" onclick="sayI('+j+')"><b>'+E(w[0])+'</b><span>'+E(w[1])+' 🔊</span></div>'});
+  return h+'</div><button class="btn go" style="width:100%" onclick="startE()">ابدأ امتحان المستوى</button>';
+}
+
+function startE(){
+  var l=L[cur],all=[];
+  L.forEach(function(x){pr(x.w).forEach(function(y){all.push(y)})});
+  var q=[];
+  shuf(pr(l.w)).slice(0,4).forEach(function(w){
+    var o=[w[1]];
+    while(o.length<4){var d=all[Math.floor(Math.random()*all.length)][1];if(o.indexOf(d)<0)o.push(d)}
+    q.push({p:w[0],o:shuf(o),c:w[1]});
+  });
+  l.g[2].forEach(function(g){q.push({p:g[0],o:shuf(g.slice(1)),c:g[1]})});
+  EX={q:shuf(q),i:0,s:0,a:null};V="exam";R();
+}
+function vExam(){
+  var n=EX.q.length;
+  if(EX.i>=n){
+    var ok=EX.s>=5;
+    if(ok){
+      return '<div class="big">🎉</div><h1 class="c">نجحت: '+EX.s+' من '+n+'</h1><p class="m c">تم فتح المستوى التالي.</p>'+
+      (cur<L.length-1?'<button class="btn go" style="width:100%" onclick="openL('+(cur+1)+')">المستوى التالي</button>':'<p class="c">🏅 أنهيت كل المستويات!</p>')+
+      '<button class="btn alt" style="width:100%;margin-top:8px" onclick="V=\'home\';R()">كل المستويات</button>';
+    }
+    return '<div class="big">💪</div><h1 class="c">نتيجتك '+EX.s+' من '+n+'</h1><p class="m c">تحتاج 5 على الأقل. راجع الدرس وحاول مرة أخرى.</p>'+
+    '<div class="row"><button class="btn alt" onclick="openL(cur)">مراجعة الدرس</button><button class="btn go" onclick="startE()">أعد الامتحان</button></div>';
+  }
+  var q=EX.q[EX.i],h='<small>سؤال '+(EX.i+1)+' من '+n+'</small><div class="card"><div class="en">'+E(q.p)+'</div></div>';
+  q.o.forEach(function(o,i){
+    var c='';
+    if(EX.a!==null){if(o===q.c)c=' ok';else if(i===EX.a)c=' no'}
+    h+='<button class="opt'+c+'" onclick="pickE('+i+')">'+E(o)+'</button>';
+  });
+  if(EX.a!==null)h+='<button class="btn go" style="width:100%;margin-top:8px" onclick="nextE()">التالي</button>';
+  return h;
+}
+function pickE(i){
+  if(EX.a!==null)return;
+  EX.a=i;
+  if(EX.q[EX.i].o[i]===EX.q[EX.i].c)EX.s++;
+  R();
+}
+function nextE(){
+  EX.i++;EX.a=null;
+  if(EX.i>=EX.q.length){
+    if(EX.s>=5){if(cur===S.lv&&S.lv<L.length-1)S.lv++;S.xp+=50}else S.xp+=EX.s;
+    sv();
+  }
+  R();
+}
+
+/* ===== المحادثة ===== */
+function vChat(){
+  if(!S.name){
+    return '<h1>محادثة مع المتعلمين</h1><p class="m">اختر اسما يظهر للآخرين.</p><div class="row"><input id="nm" maxlength="20" placeholder="اسمك"><button class="btn" style="flex:none" onclick="setName()">حفظ</button></div>';
+  }
+  var rooms=["general"].concat(L.map(function(l){return l.n}));
+  var h='<h1>غرف المحادثة</h1><div class="chips">';
+  rooms.forEach(function(r){h+='<button class="chip'+(r===room?' on':'')+'" onclick="setRoom(\''+r+'\')">'+(r==="general"?"عام":r)+'</button>'});
+  h+='</div>';
+  if(!FB)h+='<small>وضع تجريبي: ضع رابط Firebase في المتغير FB لتفعيل المحادثة بين المستخدمين. الآن تتحدث مع مدرب آلي.</small>';
+  h+='<div id="msgs"></div><div class="row"><input id="mi" maxlength="300" placeholder="Write in English..." dir="ltr" onkeydown="if(event.key===\'Enter\')send()"><button class="btn" style="flex:none" onclick="send()">إرسال</button></div>';
+  return h;
+}
+function setName(){
+  var v=document.getElementById("nm").value.trim().slice(0,20);
+  if(!v)return;
+  S.name=v;sv();R();
+}
+function setRoom(r){room=r;MS=[];R()}
+function paint(note){
+  var el=document.getElementById("msgs");
+  if(!el)return;
+  var h=MS.map(function(m){return '<div class="msg'+(m.u===S.name?' me':'')+'"><small>'+E(m.u)+'</small><br><div>'+E(m.t)+'</div></div>'}).join("");
+  el.innerHTML=(note?'<p class="m">'+note+'</p>':'')+(h||'<p class="m c">ابدأ المحادثة بالإنجليزية 👋</p>');
+  el.scrollTop=el.scrollHeight;
+}
+function pull(){
+  if(!FB){paint();return}
+  fetch(FB+"/rooms/"+room+".json?orderBy=%22%24key%22&limitToLast=40")
+    .then(function(r){return r.json()})
+    .then(function(d){
+      if(V!=="chat")return;
+      MS=d?Object.keys(d).sort().map(function(k){return d[k]}):[];
+      paint();
+    })
+    .catch(function(){paint("تعذر الاتصال بالخادم.")});
+}
+function send(){
+  var i=document.getElementById("mi");
+  if(!i)return;
+  var t=i.value.trim().slice(0,300);
+  if(!t)return;
+  i.value="";
+  add(2);
+  if(!FB){
+    MS.push({u:S.name,t:t});
+    MS.push({u:"Coach 🤖",t:BOT[Math.floor(Math.random()*BOT.length)]});
+    paint();return;
+  }
+  fetch(FB+"/rooms/"+room+".json",{method:"POST",body:JSON.stringify({u:S.name,t:t,ts:Date.now()})})
+    .then(pull)
+    .catch(function(){paint("تعذر إرسال الرسالة.")});
+}
+R();
+</script>
+</body>
+</html>
