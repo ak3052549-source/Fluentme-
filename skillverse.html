@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="">
+<meta name="description" content="Skillverse — a daily gym for logic, focus, speed and problem solving.">
+<title>سكيل فيرس · Skillverse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --font-ar:"Noto Kufi Arabic","IBM Plex Sans Arabic","SF Arabic","Geeza Pro","Segoe UI",Tahoma,Arial,sans-serif;
+  --font-en:"Manrope",ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --bg:#EFEFF6;--bg-2:#E6E6F0;
+  --surface:#FAFAFE;--surface-2:#E7E7F1;--surface-3:#DBDBE8;
+  --line:#DEDDE9;--line-2:#C7C6D8;
+  --ink:#24232C;--ink-2:#545367;--ink-3:#666577;
+  --accent:#4F4A9B;--accent-deep:#3D3879;--accent-soft:#E3E1F4;
+  --clay:#4F4A9B;--clay-deep:#3D3879;--clay-soft:#E3E1F4;
+  --saffron:#4F4A9B;--saffron-soft:#E3E1F4;
+  --mint:#2A6355;--mint-soft:#DCEDE7;
+  --warn:#8A6516;--on-accent:#fff;
+  --sec-logic:#8A6516;--sec-focus:#2E7A66;--sec-speed:#A63D57;--sec-solve:#7A4A8E;
+  --rose:#A03A4E;--rose-soft:#F6DFE3;
+  --topbar:rgba(239,239,246,.88);--nav:rgba(239,239,246,.95);--nav-on:rgba(79,74,155,.12);
+  --glow-1:rgba(79,74,155,.07);--glow-2:rgba(110,130,170,.08);
+  --mark-shadow:0 6px 14px -8px rgba(79,74,155,.55);--stat-bg:rgba(255,255,255,.66);
+  --hero-blob-1:rgba(79,74,155,.20);--hero-blob-2:rgba(79,74,155,.14);
+  --shadow:0 1px 0 rgba(255,255,255,.8),0 10px 22px -16px rgba(40,40,70,.28);
+  --r-sm:10px;--r-md:14px;--r-lg:20px;--r-xl:26px;
+  --bar:60px;
+  --c:var(--accent);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:
+    radial-gradient(120% 60% at 100% 0%,var(--glow-1),transparent 62%),
+    radial-gradient(90% 50% at 0% 8%,var(--glow-2),transparent 60%),
+    var(--bg);
+  background-attachment:fixed;
+  color:var(--ink);font-family:var(--font-ar);font-size:15px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh}
+html[lang="en"] body{font-family:var(--font-en)}
+h1,h2,h3,p{margin:0}
+b,strong{font-weight:700}
+button{font:inherit;color:inherit}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.15em}
+
+/* ---------- top bar ---------- */
+.topbar{position:fixed;inset-block-start:0;inset-inline:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  height:calc(var(--bar) + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) 14px 0;
+  background:var(--topbar);backdrop-filter:blur(14px);border-block-end:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.mark{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;flex:none;
+  background:linear-gradient(150deg,var(--accent),var(--accent-deep));color:#fff;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px -8px var(--mark-shadow)}
+.mark svg{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.brand-t{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.brand-t b{font-size:15px;font-weight:800;white-space:nowrap}
+.brand-t small{font-family:var(--font-en);font-size:9px;letter-spacing:.22em;color:var(--ink-3);text-transform:uppercase}
+.bar-r{display:flex;align-items:center;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 11px;border-radius:999px;
+  background:var(--surface-2);border:1px solid var(--line);font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip b{font-family:var(--font-en);font-weight:800;font-size:13.5px}
+.chip .ic{width:15px;height:15px}
+.chip-l{font-family:var(--font-en);font-size:9.5px;font-weight:800;color:var(--ink-3);letter-spacing:.07em;text-transform:uppercase}
+.chip.xp .ic{color:var(--saffron)}
+.chip.fire .ic{color:var(--clay)}
+.lang{min-height:34px;padding:0 11px;border-radius:999px;border:1px solid var(--line-2);background:transparent;
+  color:var(--ink-2);font-size:12px;font-weight:800;font-family:var(--font-en);cursor:pointer;letter-spacing:.02em}
+.lang:active{transform:scale(.97)}
+
+/* ---------- layout ---------- */
+main{max-width:520px;margin:0 auto;padding:calc(var(--bar) + env(safe-area-inset-top,0px) + 16px) 16px calc(96px + env(safe-area-inset-bottom,0px))}
+.page-t{font-size:25px;font-weight:800;line-height:1.35;letter-spacing:-.01em}
+.sub{color:var(--ink-2);font-size:13.5px;line-height:1.7;margin:6px 0 0}
+.sec-title{display:flex;align-items:center;gap:10px;margin:24px 0 12px;font-size:12.5px;font-weight:700;color:var(--ink-2)}
+.sec-title::after{content:"";flex:1;height:1px;background:var(--line)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px;margin:0 0 12px;box-shadow:var(--shadow)}
+.note{display:flex;gap:8px;align-items:flex-start;margin:10px 0 0;padding:10px 12px;border-radius:var(--r-md);
+  background:var(--surface-2);border:1px solid var(--line);color:var(--ink-2);font-size:12.5px;line-height:1.6}
+.note .ic{width:16px;height:16px;margin-block-start:3px;color:var(--saffron)}
+.how p{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;color:var(--ink-2);line-height:1.65;margin:0 0 9px}
+.how p:last-child{margin:0}
+.how b{flex:none;font-family:var(--font-en);color:var(--saffron);font-size:11px;font-weight:800;line-height:1.9;letter-spacing:.06em}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;border-radius:var(--r-xl);padding:18px;margin:0 0 6px;
+  border:1px solid var(--line);background:linear-gradient(158deg,var(--surface) 0%,var(--surface) 52%,var(--accent-soft) 100%);box-shadow:var(--shadow)}
+.hero::after{content:"";position:absolute;inset-block-start:-90px;inset-inline-start:-60px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,var(--hero-blob-1),transparent 68%);pointer-events:none}
+.hero::before{content:"";position:absolute;inset-block-end:-100px;inset-inline-end:-70px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,var(--hero-blob-2),transparent 70%);pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.eyebrow{display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:var(--saffron);letter-spacing:.01em}
+.eyebrow .ic{width:14px;height:14px}
+.hero h1{font-size:22px;font-weight:800;line-height:1.45;margin:6px 0 0;letter-spacing:-.01em;overflow-wrap:anywhere}
+.hero-date{font-size:12px;color:var(--ink-3);margin:2px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 0}
+.stat{background:var(--stat-bg);border:1px solid var(--line);border-radius:var(--r-md);padding:9px 10px;text-align:center}
+.stat b{display:block;font-family:var(--font-en);font-size:20px;font-weight:800;line-height:1.25;font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:10.5px;color:var(--ink-3);font-weight:700;margin-block-start:2px}
+.stat.xp b{color:var(--saffron)}
+.stat.fire b{color:var(--clay)}
+.stat.today b{color:var(--mint)}
+
+/* ---------- Pi ---------- */
+.pi{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0;padding-block-start:14px;border-block-start:1px solid var(--line)}
+.pi-who{display:inline-flex;align-items:center;gap:7px;min-width:0;max-width:100%;min-height:34px;padding:0 11px;border-radius:999px;
+  background:var(--surface-2);border:1px solid var(--line);color:var(--ink-2);font-size:11.5px;font-weight:700}
+.pi-who .ic{width:14px;height:14px;color:var(--saffron)}
+.pi-who b{font-family:var(--font-en);font-weight:800;font-size:13px;color:var(--ink);direction:ltr;unicode-bidi:isolate;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:150px}
+.pi-err{margin:10px 0 0;font-size:12px;line-height:1.6;color:var(--rose)}
+.pi-hint{margin:10px 0 0;font-size:11.5px;line-height:1.6;color:var(--ink-3)}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;
+  border:1.5px solid transparent;border-radius:var(--r-md);font-size:15px;font-weight:700;cursor:pointer;
+  background:linear-gradient(160deg,var(--accent),var(--accent-deep));color:#fff;transition:transform .12s ease,filter .12s ease;text-align:center}
+.btn:active{transform:scale(.985)}
+.btn.block{display:flex;width:100%}
+.btn.alt{background:var(--surface-2);color:var(--ink);border-color:var(--line-2)}
+.btn.ghost{background:transparent;color:var(--ink-2);border-color:var(--line)}
+.btn.sm{min-height:40px;padding:0 14px;font-size:12.5px}
+.btn+.btn{margin-block-start:8px}
+.cta{margin-block-start:10px}
+.back{display:inline-flex;align-items:center;gap:4px;min-height:42px;margin-inline-start:-8px;padding:0 8px;border:0;border-radius:var(--r-sm);
+  background:none;color:var(--ink-2);font-size:13px;font-weight:700;cursor:pointer}
+.back .ic{width:18px;height:18px;transform:scaleX(1)}
+html[dir="ltr"] .back .ic{transform:scaleX(-1)}
+
+/* ---------- challenge cards ---------- */
+.ch{position:relative;display:flex;align-items:center;gap:12px;width:100%;min-height:82px;margin:0 0 10px;padding:13px 14px;
+  text-align:start;background:var(--surface);border:1.5px solid var(--line);border-radius:var(--r-lg);cursor:pointer;
+  box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;overflow:hidden}
+.ch::before{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:3px;background:var(--c);opacity:.85}
+.ch:active{transform:scale(.99)}
+.ch.done{border-color:var(--line-2)}
+.ch-ic{flex:none;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c);border:1px solid color-mix(in srgb,var(--c) 26%,transparent)}
+.ch-ic .ic{width:22px;height:22px;stroke-width:2}
+.ch-b{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.ch-t{font-size:15.5px;font-weight:800;line-height:1.35}
+.ch-m{font-size:11.5px;color:var(--ink-2);line-height:1.5}
+.ch-dots{display:flex;gap:4px;margin-block-start:5px}
+.ch-dots i{display:block;width:22px;height:4px;border-radius:999px;background:var(--surface-3)}
+.ch-dots i.on{background:var(--c)}
+.ch-dots i.now{background:color-mix(in srgb,var(--c) 45%,transparent);box-shadow:inset 0 0 0 1px var(--c)}
+.pill{display:inline-flex;align-items:center;gap:4px;flex:none;padding:6px 10px;border-radius:999px;font-size:11px;font-weight:800;line-height:1.3;white-space:nowrap}
+.pill.go{background:var(--c);color:#fff}
+.pill.ok{background:var(--mint-soft);color:var(--mint)}
+.pill.lock{background:transparent;color:var(--ink-3);border:1px solid var(--line)}
+.pill .ic{width:12px;height:12px;stroke-width:3}
+
+/* ---------- quiz ---------- */
+.qhead{display:flex;align-items:center;gap:10px;margin:0 0 12px}
+.qhead-b{display:flex;flex-direction:column;min-width:0;flex:1;line-height:1.4}
+.qhead-b b{font-size:14px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qhead-b small{font-size:11px;color:var(--ink-3)}
+.qmeta{display:flex;justify-content:space-between;align-items:baseline;font-size:11.5px;font-weight:700;color:var(--ink-2);
+  margin:0 0 7px;font-variant-numeric:tabular-nums}
+.pbar{height:6px;border-radius:999px;background:var(--surface-2);overflow:hidden;border:1px solid var(--line)}
+.pbar i{display:block;height:100%;background:var(--c);border-radius:999px;transition:width .22s ease}
+.tbar{height:4px;border-radius:999px;background:var(--surface-2);overflow:hidden;margin-block-start:8px}
+.tbar i{display:block;height:100%;background:var(--clay);border-radius:999px;transition:width .18s linear}
+.qcard{padding:24px 18px;border-radius:var(--r-xl);border:1px solid var(--line);margin:16px 0 14px;
+  background:linear-gradient(165deg,var(--surface),var(--surface-2) 78%);text-align:center}
+.q-label{font-size:10.5px;font-weight:800;color:var(--c);letter-spacing:.06em;text-transform:uppercase}
+.q-text{margin:10px 0 0;font-size:20px;font-weight:700;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere}
+.q-text.num{font-family:var(--font-en);font-size:22px;letter-spacing:.01em}
+.opts{display:flex;flex-direction:column;gap:9px}
+.opt{display:flex;align-items:center;gap:11px;width:100%;min-height:56px;padding:12px 14px;text-align:start;
+  background:var(--surface);border:1.5px solid var(--line);border-radius:var(--r-md);cursor:pointer;
+  transition:border-color .12s ease,background .12s ease,transform .12s ease}
+.opt:active{transform:scale(.99)}
+.opt-k{flex:none;display:grid;place-items:center;width:27px;height:27px;border-radius:9px;background:var(--surface-2);
+  color:var(--ink);font-size:12.5px;font-weight:800;font-family:var(--font-en);letter-spacing:.02em}
+.opt-t{flex:1;min-width:0;font-size:15px;line-height:1.5;font-weight:600}
+.opt>.ic{width:19px;height:19px;stroke-width:2.8}
+.opt.ok{border-color:var(--mint);background:var(--mint-soft)}
+.opt.ok .opt-k{background:var(--mint);color:#fff}
+.opt.ok>.ic{color:var(--mint)}
+.opt.no{border-color:var(--rose);background:var(--rose-soft)}
+.opt.no .opt-k{background:var(--rose);color:#fff}
+.opt.no>.ic{color:var(--rose)}
+.opt.dim{color:var(--ink-3)}
+.explain{margin:14px 0 0;padding:13px 14px;border-radius:var(--r-md);background:var(--surface-2);border:1px solid var(--line)}
+.explain b{display:block;font-size:11px;font-weight:800;color:var(--saffron);margin:0 0 4px;letter-spacing:.02em}
+.explain p{font-size:13.5px;line-height:1.75;color:var(--ink)}
+.fb{display:flex;align-items:center;gap:7px;margin:14px 0 0;font-size:13.5px;font-weight:800}
+.fb.good{color:var(--mint)}
+.fb.bad{color:var(--rose)}
+.fb .ic{width:17px;height:17px;stroke-width:3}
+
+/* ---------- result ---------- */
+.result{padding:8px 0 0;text-align:center}
+.ring{--p:0;width:132px;height:132px;border-radius:50%;display:grid;place-items:center;margin:6px auto 16px;
+  background:conic-gradient(var(--mint) calc(var(--p)*1%),var(--surface-2) 0)}
+.ring.mid{background:conic-gradient(var(--saffron) calc(var(--p)*1%),var(--surface-2) 0)}
+.ring.low{background:conic-gradient(var(--warn) calc(var(--p)*1%),var(--surface-2) 0)}
+.ring-in{width:108px;height:108px;border-radius:50%;background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;
+  line-height:1.1;border:1px solid var(--line)}
+.ring-in b{font-family:var(--font-en);font-size:34px;font-weight:800;letter-spacing:-.02em}
+.ring-in span{font-size:11px;color:var(--ink-3);font-weight:700}
+.result h1{font-size:24px;font-weight:800;line-height:1.4;margin:0}
+.result .sub{margin:8px auto 0;max-width:320px}
+.rstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0 0}
+.rstat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:10px 8px}
+.rstat b{display:block;font-family:var(--font-en);font-size:18px;font-weight:800;line-height:1.3}
+.rstat span{display:block;font-size:10.5px;color:var(--ink-3);font-weight:700;margin-block-start:2px}
+.rstat.xp b{color:var(--saffron)}
+.rstat.st b{color:var(--clay)}
+.rstat.sc b{color:var(--mint)}
+.levelup{margin:14px 0 0;padding:12px 14px;border-radius:var(--r-md);background:var(--accent-soft);border:1px solid var(--line-2);
+  color:var(--accent-deep);font-size:13px;font-weight:700;line-height:1.6;display:flex;gap:8px;align-items:center}
+.levelup .ic{width:18px;height:18px;color:var(--saffron)}
+.cardwrap{margin:20px 0 0}
+.cardwrap h2{font-size:12.5px;font-weight:700;color:var(--ink-2);margin:0 0 10px;display:flex;align-items:center;gap:10px}
+.cardwrap h2::after{content:"";flex:1;height:1px;background:var(--line)}
+canvas.skillcard{display:block;width:100%;height:auto;border-radius:var(--r-lg);border:1px solid var(--line-2);background:var(--surface)}
+
+/* ---------- progress ---------- */
+.plist{display:flex;flex-direction:column;gap:10px}
+.psec{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:14px;box-shadow:var(--shadow)}
+.psec-h{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.psec-h .ch-ic{width:36px;height:36px;border-radius:11px}
+.psec-h .ch-ic .ic{width:18px;height:18px}
+.psec-h b{font-size:14.5px;font-weight:800;flex:1;min-width:0}
+.lvl-row{display:flex;align-items:center;gap:10px;padding:9px 0;border-block-start:1px solid var(--line)}
+.lvl-row:first-of-type{border-block-start:0}
+.lvl-n{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--surface-2);
+  border:1px solid var(--line);font-family:var(--font-en);font-weight:800;font-size:12.5px;color:var(--ink-2)}
+.lvl-row.on .lvl-n{background:color-mix(in srgb,var(--c) 18%,transparent);border-color:color-mix(in srgb,var(--c) 40%,transparent);color:var(--c)}
+.lvl-row.mastered .lvl-n{background:var(--mint-soft);border-color:transparent;color:var(--mint)}
+.lvl-row.lock .lvl-n{opacity:.5}
+.lvl-b{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.45}
+.lvl-b b{font-size:13.5px;font-weight:700}
+.lvl-b small{font-size:11px;color:var(--ink-3)}
+.lvl-row.lock .lvl-b b{color:var(--ink-2)}
+.days{display:flex;gap:6px;justify-content:space-between;margin:12px 0 0}
+.day{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px}
+.day i{display:block;width:100%;height:34px;border-radius:9px;background:var(--surface-2);border:1px solid var(--line)}
+.day i.on{background:var(--accent);border-color:transparent}
+.day span{font-size:9.5px;color:var(--ink-3);font-weight:700;font-family:var(--font-en)}
+.kv{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0;border-block-end:1px solid var(--line);font-size:13px}
+.kv:last-child{border-block-end:0}
+.kv b{font-family:var(--font-en);font-weight:800;font-size:15px}
+
+/* ---------- nav ---------- */
+nav{position:fixed;inset-block-end:0;inset-inline:0;z-index:30;display:flex;gap:8px;
+  padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:var(--nav);backdrop-filter:blur(14px);
+  border-block-start:1px solid var(--line)}
+nav button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;
+  border:0;border-radius:var(--r-md);background:none;color:var(--ink-3);font-size:11px;font-weight:700;cursor:pointer}
+nav button .ic{width:21px;height:21px}
+nav button.on{color:var(--saffron);background:var(--nav-on)}
+nav button.on .ic{stroke-width:2.4}
+
+/* ---------- technique card ---------- */
+.tech{margin:12px 0 0;padding:14px;border-radius:var(--r-md);border:1px solid var(--line-2);background:var(--surface);box-shadow:var(--shadow)}
+.tech-h{display:flex;align-items:center;gap:8px;margin:0 0 8px}
+.tech-tag{flex:none;font-size:9.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-deep);
+  padding:3px 8px;border-radius:999px;background:var(--accent-soft);white-space:nowrap}
+.tech-n{flex:1;min-width:0;font-size:15px;font-weight:800;line-height:1.4}
+.tech-w{margin:0;font-size:13px;line-height:1.75;color:var(--ink-2)}
+.tech-d{display:flex;gap:7px;margin:10px 0 0;padding:10px 11px;border-radius:10px;background:var(--surface-2);border:1px solid var(--line);
+  font-size:13px;line-height:1.7;color:var(--ink)}
+.tech-d .ic{width:16px;height:16px;flex:none;color:var(--accent);margin-block-start:4px}
+.tech-alt{margin:10px 0 0;padding-block-start:9px;border-block-start:1px solid var(--line);font-size:11.5px;line-height:1.65;color:var(--ink-3)}
+.tech-alt b{color:var(--ink-2);font-weight:800}
+
+/* ---------- skill profile ---------- */
+.profile{margin:18px 0 0;padding:14px;border-radius:var(--r-lg);border:1px solid var(--line);background:var(--surface);
+  text-align:start;box-shadow:var(--shadow)}
+.profile-h{display:flex;align-items:center;gap:8px;margin:0 0 12px;font-size:13px;font-weight:800;color:var(--ink)}
+.profile-h .ic{width:17px;height:17px;color:var(--accent)}
+.psplit{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pcell{padding:10px 11px;border-radius:var(--r-md);background:var(--surface-2);border:1px solid var(--line);min-width:0}
+.pcell>span{display:block;font-size:9.5px;font-weight:800;color:var(--ink-3);letter-spacing:.04em;margin:0 0 4px;text-transform:uppercase}
+.pcell b{display:block;font-size:13px;font-weight:800;line-height:1.45;overflow-wrap:anywhere}
+.pcell small{display:block;font-size:10.5px;font-weight:700;color:var(--ink-3);margin-block-start:3px}
+.pcell.up b{color:var(--mint)}
+.pcell.down b{color:var(--warn)}
+.plan{margin:12px 0 0;padding:12px;border-radius:var(--r-md);background:var(--surface-2);border:1px solid var(--line)}
+.plan-h{margin:0 0 8px;font-size:12px;font-weight:800;line-height:1.55;color:var(--ink)}
+.plan-row{display:flex;gap:9px;padding:8px 0;border-block-start:1px solid var(--line)}
+.plan-row:first-of-type{border-block-start:0;padding-block-start:2px}
+.plan-n{flex:none;width:24px;height:24px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);
+  color:var(--accent-deep);font-family:var(--font-en);font-size:11px;font-weight:800;margin-block-start:1px}
+.plan-b{flex:1;min-width:0}
+.plan-b b{display:block;font-size:12.5px;font-weight:800;line-height:1.45}
+.plan-b p{margin:2px 0 0;font-size:11.5px;line-height:1.65;color:var(--ink-2)}
+
+@media (max-width:359px){
+  main{padding-inline:12px}
+  .hero h1{font-size:20px}
+  .q-text{font-size:18px}
+  .ch-t{font-size:14.5px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.2l2.2 5.3 5.3 2.2-5.3 2.2L12 20.8l-2.2-7.9L4.5 10.7l5.3-2.2z"/></svg></span>
+    <span class="brand-t"><b id="brandName">سكيل فيرس</b><small id="brandLatin">Skillverse</small></span>
+  </span>
+  <span class="bar-r">
+    <span class="chip xp"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/></svg><b id="xpv">0</b><span class="chip-l" id="xpLbl">XP</span></span>
+    <span class="chip fire"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s4.5 4 4.5 8a4.5 4.5 0 0 1-9 0c0-1.6.6-2.9 1.5-4"/><path d="M12 21a5 5 0 0 0 5-5c0-2.5-2-4.5-5-8"/></svg><b id="streakv">0</b></span>
+    <button type="button" class="lang" id="langBtn" onclick="toggleLang()">EN</button>
+  </span>
+</header>
+<main id="a"></main>
+<nav aria-label="Main">
+  <button type="button" data-t="home" onclick="go('home')"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg><span id="navHome">الرئيسية</span></button>
+  <button type="button" data-t="progress" onclick="go('progress')"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span id="navProgress">التقدّم</span></button>
+</nav>
+<script src="https://sdk.minepi.com/pi-sdk.js"></script>
+
+<script>
+/* ---------- content: Arabic ---------- */
+var CONTENT_AR = {
+logic: {
+"1": [
+{id:"logic-1-1", k:"diffpattern", q:"أكمل المتتابعة: 4، 9، 16، 25، ...", o:["30","34","36","49"], a:2, e:"الفروق بين الحدود: 5، 7، 9، والفرق اللي بعده 11، فـ 25 + 11 = 36. وهي كمان مربعات 2، 3، 4، 5."},
+{id:"logic-1-2", k:"diffpattern", q:"أكمل: 3، 7، 15، 31، ...", o:["47","63","62","55"], a:1, e:"كل حد = اللي قبله × 2 + 1، فـ 31 × 2 + 1 = 63. ونفس الحاجة من الفروق: 4، 8، 16، 32."},
+{id:"logic-1-3", k:"cases", q:"تلاتة: أحمد وبدر وكريم. واحد بس منهم بيسوق العربية. أحمد قال: «بدر هو اللي بيسوق». بدر قال: «أنا مش بيسوق». كريم قال: «أنا مش بيسوق». جملة واحدة بس من التلاتة صحيحة. مين اللي بيسوق؟", o:["أحمد","بدر","كريم","مفيش حد فيهم"], a:2, e:"جرّب كل حالة: لو أحمد سايق تبقى جملتين صح، ولو بدر سايق تبقى جملتين صح، ولو كريم سايق تبقى جملة واحدة صح (كلام بدر). يبقى كريم هو اللي بيسوق."},
+{id:"logic-1-4", k:"drawit", q:"في سباق 5 متسابقين: سارة، مينا، نور، رامي، هبة. سارة سبقت مينا، ومينا سبق نور، ونور سبقت رامي، ورامي سبق هبة. مين اللي جه تالت؟", o:["مينا","نور","رامي","سارة"], a:1, e:"لو كتبت السلسلة على سطر واحد: سارة ثم مينا ثم نور ثم رامي ثم هبة. التالت نور، والرسم بيوفر عليك لف الدماغ."},
+{id:"logic-1-5", k:"counting", q:"في اجتماع 6 أشخاص، صافح كل واحد كل واحد مرة واحدة. كم مصافحة حصلت؟", o:["12","15","18","30"], a:1, e:"عدد الأزواج = 6 × 5 ÷ 2 = 15. قسمنا على 2 لأن المصافحة الواحدة محسوبة مرتين، مرة من كل طرف."},
+{id:"logic-1-6", k:"counting", q:"عندك 3 قمصان و4 بناطيل. كم شكل مختلف تقدر تلبسه؟", o:["7","12","10","9"], a:1, e:"لكل قميص 4 اختيارات، فـ 3 × 4 = 12. الجمع (3+4) غلط لأن الاختيارين مستقلين."},
+{id:"logic-1-7", k:"sanity", q:"أحمد الخامس من أول الصف والرابع من آخره. كم طالب في الصف؟", o:["7","8","9","10"], a:1, e:"5 + 4 = 9، وناقص 1 لأن أحمد محسوب في العدتين = 8. جرّبها على صف صغير تشوف القاعدة شغالة."},
+{id:"logic-1-8", k:"sanity", q:"قطار طوله 100 متر بيمر بنفق طوله 200 متر بسرعة 10 متر في الثانية. كم ثانية لحد ما يخرج منه تماماً؟", o:["20","30","10","40"], a:1, e:"لازم القطار كله يعدّي، فالمسافة = 100 + 200 = 300 متر، والزمن = 300 ÷ 10 = 30 ثانية. لو حسبت طول النفق بس هتطلع 20 وهي غلط."},
+{id:"logic-1-9", k:"eliminate", q:"تلات صناديق: واحد فيه كراتين بس، واحد فيه تفاح بس، وواحد فيهم الاتنين. كل اللافتات على الصناديق غلط. عايز تعرف محتوى كل صندوق بلمسة واحدة. تاخد من أنهي صندوق؟", o:["الصندوق المكتوب عليه «كراتين»","الصندوق المكتوب عليه «تفاح»","الصندوق المكتوب عليه «مختلط»","أي صندوق، مش بتفرق"], a:2, e:"الصندوق المكتوب «مختلط» مستحيل يكون مختلط لأن كل اللافتات غلط، فهو إما كراتين أو تفاح. تلمس منه تعرف نوعه، والباقي بيتحدد بالاستبعاد."},
+{id:"logic-1-10", k:"drawit", q:"أربعة أصدقاء قاعدين على ترابيزة مستديرة: أحمد، بدر، كريم، دينا. أحمد قاعد قصاد بدر، وكريم قاعد على يمين أحمد. مين قاعد على يمين بدر؟", o:["كريم","دينا","أحمد","مفيش حد"], a:1, e:"ارسم دايرة: أحمد وبدر قصاد بعض، كريم على يمين أحمد، فالمكان الفاضي على يمين بدر هو دينا. الرسم بيخلي العلاقات واضحة على طول."},
+{id:"logic-1-11", k:"diffpattern", q:"أكمل: 1، 2، 6، 24، ...", o:["96","120","100","144"], a:1, e:"1 × 2 = 2، 2 × 3 = 6، 6 × 4 = 24، فالخطوة الجاية × 5 = 120. المضاعف نفسه بيكبر كل مرة."},
+{id:"logic-1-12", k:"rewrite", q:"أب عنده 3 أولاد، وكل واحد من الأولاد عنده أخت واحدة. كم بنت في العيلة؟", o:["1","3","4","6"], a:0, e:"الأولاد التلاتة عندهم نفس الأخت الواحدة، مش تلات أخوات. السؤال بيختبر قراءتك للشرط بدقة مش قدرتك على الضرب."}
+],
+"2": [
+{id:"logic-2-1", k:"contradiction", q:"صاحبك بيقول: «فيه عدد صحيح لو جمعته على نفسه يطلع 7». إيه أسرع طريقة تثبت إن الكلام ده مستحيل؟", o:["تفترض إن العدد موجود، وتشوف إن مجموعه على نفسه لازم يبقى زوجي، وده يناقض 7","تجرّب أعداد كتير على الآلة الحاسبة","تدوّر على العدد في جدول ضرب","تسأل مدرس رياضة"], a:0, e:"لو العدد ن، فـ ن + ن = 2ن، وأي 2ن عدد زوجي. و7 فردي، فالتناقض بيقفل السؤال في سطر واحد."},
+{id:"logic-2-2", k:"grid", q:"تلاتة أصدقاء، وكل واحد له هواية مختلفة: سباحة، رسم، طبخ. أحمد مش بيرسم ومش بيطبخ، وياسر بيرسم. مين اللي بيسبح؟", o:["أحمد","ياسر","سامي","مش ممكن نعرف"], a:0, e:"أحمد استبعد الرسم والطبخ فيتبقى له السباحة. ياسر بيرسم، ويبقى سامي بيطبخ. الجدول بيتقفل من غير أي تخمين."},
+{id:"logic-2-3", k:"invariant", q:"كوباية لبن وكوباية شاي بنفس الحجم. خدت معلقة لبن وحطتها في الشاي، وبعدين معلقة من الخليط رجّعتها للبن. إيه اللي أكتر: اللبن اللي في الشاي ولا الشاي اللي في اللبن؟", o:["اللبن اللي في الشاي أكتر","الشاي اللي في اللبن أكتر","الاثنين متساويين بالظبط","مش ممكن نعرف من غير قياس"], a:2, e:"الكوبايتين رجعوا لحجمهم الأصلي، فأي لبن ناقص من كوباية اللبن لازم يكون مكانه شاي في نفس الكوباية. الكمية اللي اتنقلت في الاتجاهين متساوية."},
+{id:"logic-2-4", k:"extremes", q:"٣ صناديق فيهم 30 كورة، وكل صندوق فيه عدد مختلف عن التاني. إيه أكبر عدد ممكن يكون في أكبر صندوق؟", o:["27","28","25","30"], a:0, e:"عشان أكبر صندوق يبقى أكبر ما يمكن، لازم التانيين يبقوا أصغر ما يمكن: 1 و2. يبقى 30 − 1 − 2 = 27. جرّب الأطراف قبل ما تحسب الوسط."},
+{id:"logic-2-5", k:"backwards", q:"عندك تسليم الخميس الصبح، ومحتاج 3 أيام شغل كاملة قبله، ومفيش شغل يوم الجمعة. إمتى آخر ميعاد تبدأ فيه؟", o:["الأحد","الاثنين","الثلاثاء","الأربعاء"], a:1, e:"ارجع من الخميس: الأربع يوم 1، الثلاثاء يوم 2، الاثنين يوم 3. تبدأ الاثنين، وأي تأخير بعد كده بيوكل من الأيام."},
+{id:"logic-2-6", k:"grid", q:"تلات بيوت جنب بعض بألوان مختلفة: أحمر، أزرق، أخضر. الأحمر مش في النص، والأزرق مش جنب الأحمر. لون البيت اللي في النص إيه؟", o:["الأحمر","الأزرق","الأخضر","مش ممكن نعرف"], a:2, e:"الأحمر لازم يبقى على طرف، والأزرق مش جنبه فيبقى على الطرف التاني، والنص بيبقى أخضر في الحالتين. النتيجة واحدة مهما بدأت منين."},
+{id:"logic-2-7", k:"rewrite", q:"«مفيش حد في الشركة بيرد على الإيميلات يوم الجمعة غير المدير». النهاردة الجمعة، وسارة ردت على إيميل. إيه اللي يبقى صح؟", o:["سارة هي المدير","سارة مش المدير","مفيش حاجة نقدر نعرفها","كل اللي بيردوا النهاردة مديرين"], a:0, e:"الشرط بيقول: يوم الجمعة، اللي بيرد هو المدير وبس. سارة ردت، يبقى سارة هي المدير. إعادة صياغة الشرط بدقة بتمنع أي تفسير تاني."},
+{id:"logic-2-8", k:"counting", q:"٤ أشخاص هيقعدوا على 4 كراسي في صف واحد. بكم طريقة مختلفة ممكن يقعدوا؟", o:["12","16","24","4"], a:2, e:"مبدأ العد: الأول عنده 4 اختيارات، والتاني 3، والتالت 2، والرابع 1. 4 × 3 × 2 × 1 = 24."},
+{id:"logic-2-9", k:"contradiction", q:"واحد بيقول: «عندي 5 أعداد صحيحة كلها فردية ومجموعهم 100». الكلام ده ممكن؟", o:["أيوه، عادي","لأ، لأن مجموع 5 أعداد فردية لازم يطلع فردي","أيوه، بس لو الأعداد كبيرة","مش ممكن نعرف من غير ما نشوف الأعداد"], a:1, e:"كل عدد فردي = زوجي + 1. خمسة أعداد فردية مجموعهم زوجي + 5 = فردي. و100 زوجي، فالتناقض بيحسم السؤال."},
+{id:"logic-2-10", k:"divideconquer", q:"عندك 9 كرات متطابقة، واحدة فيهم أخف من الباقي. بميزان كفتين، كام وزنة على الأقل تضمن إنك تلاقيها؟", o:["1","2","3","9"], a:1, e:"قسّمهم 3 مجموعات من 3: وزنة واحدة تحدد المجموعة اللي فيها الأخف، ووزنة تانية تحدد الكورة جوه المجموعة. 2 كفاية، والـ9 أوزان مضيعة للوقت."},
+{id:"logic-2-11", k:"grid", q:"٤ أشخاص، كل واحد في مدينة مختلفة: القاهرة، إسكندرية، أسوان، طنطا. أحمد مش في القاهرة ولا إسكندرية، وبدر في أسوان، وكريم مش في القاهرة. مين في القاهرة؟", o:["أحمد","بدر","كريم","دينا"], a:3, e:"بدر في أسوان، وأحمد مش القاهرة ولا إسكندرية فيبقى طنطا، وكريم مش القاهرة فيبقى إسكندرية، ويتبقى القاهرة لدينا. كل استبعاد بيقفل خانة."},
+{id:"logic-2-12", k:"invariant", q:"٦ أشخاص في غرفة، وكل واحد صافح عدد مختلف من الناس (من 0 لـ 5). هل ممكن ده يحصل؟", o:["أيوه، عادي","لأ، لأن اللي صافح 5 لازم يصافح اللي صافح 0، وده مستحيل","أيوه، بس لو الغرفة فيها 7","مش ممكن نعرف"], a:1, e:"لو واحد صافح 5 يبقى صافح الكل، فمفيش حد في الغرفة صافح 0. يعني الرقمين 0 و5 مستحيل يبقوا موجودين مع بعض، فالتوزيع اللي طلبه مستحيل."}
+]
+
+},
+focus: {
+"1": [
+{id:"focus-1-1", k:"target", q:"بتدوّر على اسم «سارة» في قائمة فيها 60 اسم. إيه أنفع حاجة تعملها قبل ما تبدأ؟", o:["تحدد شكل الاسم بالظبط (سارة أو سارا) وتدوّر عليه هو بس","تقرا القائمة كلها مرة واحدة بسرعة","تسأل حد يدوّر معاك","تبدأ من النص وتلف حوالين نفسك"], a:0, e:"لما تحدد هدفك بدقة قبل المسح، عينك بتوقف على اللي يشبهه بس، وده أسرع بكتير من القراءة العامة اللي بتخليك تقرا كل حاجة."},
+{id:"focus-1-2", k:"scan", q:"بتراجع فاتورة فيها 40 بند وعايز تلاقي رقم غلط، وبتضيع لأنك بتقفز عشوائي. الصح إيه؟", o:["تمشي سطر سطر بالترتيب من أول الفاتورة","تبدأ من اللي شكله غريب","تقرا الأرقام الكبيرة بس","تسيبها وتعملها بعدين"], a:0, e:"المسح المنهجي سطر سطر بيضمن إنك مش هتعدّي حاجة. القفز العشوائي هو اللي بيخليك تعيد نفس الجزء مرتين وتسيب جزء تالت."},
+{id:"focus-1-3", k:"chunking", q:"عندك 24 كورة على الأرض وعايز تتأكد إن العدد صح. إيه أضمن طريقة؟", o:["تقسّمهم مجموعات من 4 وتعد المجموعات","تعدّهم بالعين مرة واحدة","تخمّن العدد وتأكد بعدين","تعدّهم بسرعة مرتين"], a:0, e:"التقطيع: العد في مجموعات صغيرة بيقلل الخطأ جداً، لأنك بتشيل اللي عدّيته بدل ما تحاول تفتكره وانت بتعد."},
+{id:"focus-1-4", k:"one", q:"بتشتغل على تقرير وفاتح 6 تابات وموبايلك بيرن. إيه اللي بيرفع تركيزك فعلاً؟", o:["تقفل التابات وتحط الموبايل بعيد وتشتغل على حاجة واحدة","تسمع أغاني عشان تركز","تشتغل على التقرير والرسايل مع بعض","تزود قهوة وتكمل زي ما انت"], a:0, e:"التبديل بين المهام بيكلّف وقت وانتباه في كل نقلة. حاجة واحدة في المرة = تركيز أعمق ووقت أقل للوصول."},
+{id:"focus-1-5", k:"pause", q:"خلّصت تحويل مبلغ ومحتاج تتأكد قبل ما تدوس إرسال. إيه أضمن خطوة؟", o:["تقرا الرقم والاسم مرة أخيرة بصوت واطي قبل الإرسال","تدوس إرسال على طول وانت متأكد","تسأل حد بعد ما تبعت","تعيد التحويل تاني للتأكد"], a:0, e:"قفلة تحقق واحدة قبل التنفيذ بتلقط أغلب الأخطاء، وبتحميك من خطأ مش هينفع ترجع فيه."},
+{id:"focus-1-6", k:"quiet", q:"بتحاول تذاكر في صالة فيها تلفزيون شغال. إيه الحل الأنفع؟", o:["تنقل لمكان أهدى أو تحط سماعات وتشيل الصوت","تزوّد صوتك وانت بتذاكر","تذاكر في الأوقات اللي التلفزيون بيقفل فيها بس","تخلي حد يوطّي الصوت شوية"], a:0, e:"تغيير البيئة أقوى من مقاومة الإزعاج. لما تشيل المشتت، الانتباه بيرجع لوحده من غير مجهود."},
+{id:"focus-1-7", k:"chunking", q:"بتقرا تقرير 20 صفحة ومش فاكر حاجة بعد ما خلصت. إيه اللي يثبّت المعلومة؟", o:["تقسمه لأجزاء وتلخّص كل جزء في سطر قبل ما تكمل","تقراه كله مرة واحدة","تقرا أول صفحة وآخر صفحة","تحفظه بصوت عالي"], a:0, e:"التقطيع بيدي المخ معلومة صغيرة يقدر يمسكها، والتلخيص بيخليك تعالج المعلومة بدل ما تعدّي عليها."},
+{id:"focus-1-8", k:"target", q:"بتدوّر على خطأ في جدول أرقام. إيه اللي يقلل الوقت؟", o:["تكتب الأول إيه نوع الخطأ اللي بتدوّر عليه","تقرا الجدول كله من الأول للآخر","تسأل حد يقراه معاك","تغيّر الجدول وتشوف النتيجة"], a:0, e:"تحديد نوع الخطأ قبل البحث بيحوّل عينك من قراءة عامة لصيد هدف محدد، وده الفرق بين دقيقة وعشر دقايق."},
+{id:"focus-1-9", k:"scan", q:"بتراجع أسماء 50 مشترك في قائمة. إزاي متعدّيش حد؟", o:["تحط علامة أو تشطب على كل اسم خلصته","تعدّهم بالذاكرة","تراجع الأسماء اللي بتفتكرها","تخلي حد يراجع معاك"], a:0, e:"العلامة على اللي خلصته بتنقل الذاكرة من دماغك لورقك، ودي طريقة المسح المنهجي في أبسط شكل."},
+{id:"focus-1-10", k:"pause", q:"قبل ما تسلّم شغل، إيه أرخص خطوة بتوفر عليك مشكلة كبيرة؟", o:["مراجعة أخيرة قصيرة بنفس ترتيب التسليم","تسليم على طول قبل ما الوقت يخلص","تسليم وتستنى الملاحظات","تسليم نسختين وتخليهم يختاروا"], a:0, e:"مراجعة أخيرة واحدة بتلقط الأخطاء الواضحة، ووقتها أقل بكتير من الوقت اللي هتضيعه في تصحيح الشغل بعد التسليم."},
+{id:"focus-1-11", k:"order", q:"بتعد فلوس في محفظة فيها 3 فئات ورقية. إزاي تمنع الغلط؟", o:["تفرز كل فئة لوحدها وتعد كل واحدة، وبعدين تجمع","تعدّهم كده كده بسرعة","تخلي حد يعدّ معاك","تخمّن العدد وتأكد بعدين"], a:0, e:"الفرز قبل العد بيشيل احتمال إنك تعدّ ورقة مرتين أو تسيب واحدة، والجمع في الآخر بيبقى أسهل من العد العشوائي."},
+{id:"focus-1-12", k:"quiet", q:"بتفتح الموبايل كل 5 دقايق وانت شغال. إيه أنفع تعديل؟", o:["تحط الموبايل في أوضة تانية لمدة 25 دقيقة","تخليه على الصامت جنبك","تحط تطبيق يعدّ مرات الفتح","تقسّم الشغل على يومين"], a:0, e:"المسافة أقوى من الإرادة: لما الموبايل مش في متناول إيدك، عدد المرات اللي تفتحه بيقل لوحده."}
+],
+"2": [
+{id:"focus-2-1", k:"pomodoro", q:"بتذاكر ساعتين متواصلين وبتحس إنك مش فاهم حاجة. بلوك الـ25 دقيقة بيقول إيه؟", o:["تشتغل 25 دقيقة بتركيز كامل، وتاخد 5 راحة، وتكرر","تذاكر ساعتين وتاخد راحة ساعتين","تذاكر 10 دقايق وتستريح 50","تفضل شغال لحد ما تخلص مهما حصل"], a:0, e:"البلوك المحدد بيستغل إن الانتباه بيرتفع لما يعرف إن له نهاية قريبة، والراحات القصيرة بتمنع الإجهاد اللي بيوقف الفهم."},
+{id:"focus-2-2", k:"code", q:"بتدير 20 مهمة على ورق وعايز تعرف المتأخر بسرعة. الترميز اللوني بيساعد إزاي؟", o:["تدي كل نوع مهمة لون ثابت، فعينك تلاقي النوع على طول","تلون الورق كله بلون واحد","تكتب الأسماء بخط كبير","تستخدم الألوان عشان الصفحة تبقى أحلى"], a:0, e:"اللون الثابت لكل نوع بيخلي التمييز يحصل قبل الانتباه الواعي: عينك بتلقط الأحمر قبل ما تقرا الكلمة."},
+{id:"focus-2-3", k:"order", q:"عندك 3 أعمدة أرقام وعايز تعرف الفرق بين مجموعهم. إيه الأسرع؟", o:["تجمع كل عمود لوحده، وبعدين تقارن","تجمع الأرقام كلها مع بعض","تخمن الفرق وتأكد بعدين","تعدّ الأرقام الكبيرة بس"], a:0, e:"التنظيم قبل الحساب بيمنع الخلط بين الأعمدة، وبيدي أرقام قابلة للمقارنة بدل كومة واحدة."},
+{id:"focus-2-4", k:"target", q:"بتدوّر على رسالة واحدة في شات فيه 500 رسالة. إيه اللي يسرّعك؟", o:["تدور بكلمة من نص الرسالة نفسها","تسكرول من أول الشات","تدور بالتاريخ بس","تسأل حد يقرا معاك"], a:0, e:"كلمة مفتاحية بتحوّل البحث لصيد محدد، والمسح اليدوي بيخليك تقرا 500 رسالة عشان تلاقي واحدة."},
+{id:"focus-2-5", k:"scan", q:"بتراجع 3 صفحات أرقام وفيها أرقام متشابهة. إزاي متلخبطش؟", o:["تمشي بالترتيب وتحط صباعك على السطر اللي بتقراه","تقرا الصفحة كلها مرة واحدة","تقفز بين الأرقام اللي تلفتك","تراجع الصفحة التالتة الأول"], a:0, e:"الصباع على السطر بيشتغل كمرساة للعين، فمش هتقفز سطر ولا تعيد واحد بالغلط."},
+{id:"focus-2-6", k:"pause", q:"بتلخّص اجتماع وعندك 5 دقايق تسلّم. إيه اللي يحمي جودة الملخص؟", o:["تقرا الملخص كامل مرة قبل التسليم","تسلّم على طول","تضيف تفاصيل أكتر","تسأل حد يكتبه بدالك"], a:0, e:"القراءة الكاملة مرة واحدة بتكشف النقط الناقصة والجمل المقطوعة اللي مش بتبان وانت بتكتب."},
+{id:"focus-2-7", k:"chunking", q:"بتقرا ورقة بحثية 30 صفحة وعندك ساعة واحدة. إيه الأنفع؟", o:["تقرا العناوين والخلاصة، وتختار 3 أجزاء مهمة تقراها بعمق","تقراها كلها بسرعة","تقرا أول صفحة وآخر صفحة","تسيبها وتقرا ملخص حد تاني"], a:0, e:"التقطيع حسب الأهمية بيدي معظم القيمة في الوقت المتاح، والقراءة السريعة للكل بتسيب صفر معلومة ثابتة."},
+{id:"focus-2-8", k:"pomodoro", q:"بتشتغل من البيت ومش قادر تبدأ خالص. إيه اللي يحرّكك؟", o:["تحدد 10 دقايق وتشتغل فيها بس، وبعدها تقرر تكمل","تستنى لما تحس بالحماس","تفتح الشغل وتشوف","تخطط اليوم كله الأول"], a:0, e:"البلوك القصير جداً بيكسر حاجز البداية، وأغلب الوقت بتكمل بعد أول عشر دقايق من غير ما تحس."},
+{id:"focus-2-9", k:"order", q:"بتراجع فاتورة فيها بنود كتير وعايز تلاقي البنود المكررة. إيه الأسرع؟", o:["ترتب البنود أبجدياً أو بالرقم، والتكرار يبان جنب بعضه","تقرا الفاتورة من الأول للآخر","تدور على بند بند بالاسم","تسأل المحاسب"], a:0, e:"الترتيب بيجيب المتشابهات جنب بعض، فالتكرار يبان بعينك من غير ما تحفظ الفاتورة."},
+{id:"focus-2-10", k:"code", q:"عندك ملف أسئلة وبتصححها. إزاي تمنع إنك تسيب سؤال؟", o:["تستخدم 3 ألوان: صح، غلط، لسه — وتخلص اللي لسه","تعدّ الأسئلة بالذاكرة","تصحح اللي شكله صعب الأول","تخلي حد يصحح معاك"], a:0, e:"اللون التالت («لسه») بيشتغل كقائمة مهام مرئية، فأي سؤال مش مصحح بيفضل قدام عينك لحد ما يخلص."},
+{id:"focus-2-11", k:"target", q:"بتدوّر على غلطة إملائية في صفحة كاملة. إيه الأنجح؟", o:["تبدأ بالكلمات اللي فيها الحروف اللي بتتلخبط أكتر","تقرا كل كلمة ببطء من الأول","تقراها بصوت عالي","تطبعها وتقراها بكرة"], a:0, e:"لما تعرف نوع الغلطة المتوقع، بتدوّر في الأماكن المرشحة بس، وده أسرع من قراءة كل حرف في الصفحة."},
+{id:"focus-2-12", k:"quiet", q:"بتحضر اجتماع أونلاين وبيجيلك إشعارات على اللابتوب. إيه اللي يحمي تركيزك؟", o:["تقفل الإشعارات كلها قبل ما الاجتماع يبدأ","تسيبها وتطنشها","تحط الموبايل على الصامت بس","تخرج من الاجتماع لما يرن"], a:0, e:"كل إشعار بيسحب انتباهك ثانية، ولما ترجع بتحتاج وقت تستعيد السياق. القفل قبل ما تبدأ بيوفر الاتنين."}
+]
+
+},
+speed: {
+"1": [
+{id:"speed-1-1", k:"roundadjust", q:"47 + 38 = ؟", o:["75","85","95","83"], a:1, e:"قرّب 47 لـ50: 50 + 38 = 88، وارجّع الـ3 اللي زوّدتها = 85."},
+{id:"speed-1-2", k:"roundadjust", q:"63 − 29 = ؟", o:["34","44","32","36"], a:0, e:"اطرح 30: 63 − 30 = 33، وزوّد 1 لأنك طرحت أكتر بواحد = 34."},
+{id:"speed-1-3", k:"nine", q:"9 × 7 = ؟", o:["56","63","72","54"], a:1, e:"×9 = ×10 ناقص العدد مرة: 70 − 7 = 63."},
+{id:"speed-1-4", k:"nine", q:"9 × 8 = ؟", o:["64","72","81","63"], a:1, e:"80 − 8 = 72. نفس القاعدة: اضرب في 10 واطرح العدد مرة واحدة."},
+{id:"speed-1-5", k:"maketen", q:"7 + 8 + 3 + 2 = ؟", o:["18","20","22","19"], a:1, e:"اجمع اللي يكمّل 10 الأول: (7+3) + (8+2) = 10 + 10 = 20."},
+{id:"speed-1-6", k:"maketen", q:"6 + 9 + 4 + 1 = ؟", o:["19","20","21","18"], a:1, e:"(6+4) + (9+1) = 10 + 10 = 20. الترتيب بيوفر عليك الحمل في الدماغ."},
+{id:"speed-1-7", k:"tens", q:"15% من 200 = ؟", o:["15","30","20","45"], a:1, e:"10% = 20، ونصّها 5% = 10، فالمجموع 30."},
+{id:"speed-1-8", k:"tens", q:"60 ÷ 0.5 = ؟", o:["30","120","60.5","110"], a:1, e:"القسمة على نص = ضرب في 2، فـ 60 × 2 = 120."},
+{id:"speed-1-9", k:"doublehalf", q:"24 × 25 = ؟", o:["500","600","650","480"], a:1, e:"×25 = ×100 ÷ 4: 2400 ÷ 4 = 600."},
+{id:"speed-1-10", k:"doublehalf", q:"48 × 5 = ؟", o:["220","240","260","200"], a:1, e:"×5 = ×10 ÷ 2: 480 ÷ 2 = 240."},
+{id:"speed-1-11", k:"estimate", q:"أي إجابة أقرب لمجموع 198 + 305 + 97؟", o:["500","600","700","550"], a:1, e:"قرّب الأول: 200 + 300 + 100 = 600. التقدير بيوصل قبل الحساب الدقيق."},
+{id:"speed-1-12", k:"estimate", q:"أي إجابة أقرب لناتج 49 × 21؟", o:["800","1000","1200","1400"], a:1, e:"50 × 20 = 1000، والناتج الحقيقي 1029، فالأقرب 1000."}
+],
+"2": [
+{id:"speed-2-1", k:"square5", q:"35 × 35 = ؟", o:["1025","1125","1225","1325"], a:2, e:"مربع أي عدد ينتهي بـ5: اضرب الرقم اللي قبل الـ5 في اللي بعده (3 × 4 = 12) وحط 25 → 1225."},
+{id:"speed-2-2", k:"square5", q:"45 × 45 = ؟", o:["1825","2025","2125","2225"], a:1, e:"4 × 5 = 20، وحط 25 → 2025."},
+{id:"speed-2-3", k:"eleven", q:"23 × 11 = ؟", o:["243","253","263","233"], a:1, e:"×11: خد الرقمين وحط مجموعهما في النص: 2، (2+3)=5، 3 → 253."},
+{id:"speed-2-4", k:"eleven", q:"34 × 11 = ؟", o:["364","374","384","344"], a:1, e:"3، (3+4)=7، 4 → 374."},
+{id:"speed-2-5", k:"fraction", q:"12.5% من 80 = ؟", o:["8","10","12","15"], a:1, e:"12.5% = 1/8، و80 ÷ 8 = 10."},
+{id:"speed-2-6", k:"fraction", q:"25% من 44 = ؟", o:["11","12","10","13"], a:0, e:"25% = ربع، و44 ÷ 4 = 11."},
+{id:"speed-2-7", k:"roundadjust", q:"398 + 47 = ؟", o:["435","445","455","425"], a:1, e:"400 + 47 = 447، وارجّع 2 = 445."},
+{id:"speed-2-8", k:"roundadjust", q:"1000 − 387 = ؟", o:["613","623","603","713"], a:0, e:"1000 − 400 = 600، وزوّد 13 = 613."},
+{id:"speed-2-9", k:"tens", q:"15% من 60 = ؟", o:["6","9","12","15"], a:1, e:"10% = 6، و5% = 3، فالمجموع 9."},
+{id:"speed-2-10", k:"tens", q:"7 × 99 = ؟", o:["693","703","683","793"], a:0, e:"7 × 100 = 700، ناقص 7 = 693."},
+{id:"speed-2-11", k:"doublehalf", q:"36 × 50 = ؟", o:["1600","1800","1900","1700"], a:1, e:"×50 = ×100 ÷ 2: 3600 ÷ 2 = 1800."},
+{id:"speed-2-12", k:"estimate", q:"أي إجابة أقرب لناتج 612 ÷ 29؟", o:["15","21","28","35"], a:1, e:"600 ÷ 30 = 20، والناتج الحقيقي حوالي 21.1، فالأقرب 21."}
+]
+
+},
+solve: {
+"1": [
+{id:"solve-1-1", k:"fivewhys", q:"ابنك بيرجع من المدرسة وعلبة الأكل لسه مليانة. عايز توصل للسبب الحقيقي مش أول سبب يخطر على بالك. تبدأ بإيه؟", o:["تسأله «ليه مش بتاكل؟» وتكمل تسأل «ليه» على كل إجابة لحد ما توصل للسبب","توبخه إنه بيرمي الأكل","تغيّر نوع الأكل من بكرة","تسأله مرة واحدة وتكتفي بأول إجابة"], a:0, e:"أول إجابة غالباً عَرَض مش سبب: «مش جعان»، طيب ليه؟ «بخلص بسرعة»، طيب ليه؟ ممكن الوقت قصير أو بيقعد لوحده. السؤال المتكرر بينزّل من العَرَض للسبب."},
+{id:"solve-1-2", k:"twominute", q:"وصلتك رسالة من صاحبك محتاجة رد في سطرين، وهتاخد دقيقتين. بقالك يومين بتأجلها وبتفكر فيها. الصح إيه؟", o:["ترد حالاً لأنها أقل من دقيقتين","تستنى لما تبقى عندك قائمة رسائل وتخلصها كلها مرة واحدة","تسيبها لحد ما يسأل تاني","تفتكرها كل شوية وتأجلها لبعد الشغل"], a:0, e:"المهمة الصغيرة المؤجلة بتفضل شاغلة بالك أكتر من وقت تنفيذها. رد الدقيقتين دلوقتي أرخص من يومين تفكير."},
+{id:"solve-1-3", k:"eisenhower", q:"عندك 4 حاجات النهاردة: رسالة من مديرك محتاجة رد فوراً، امتحان بعد بكرة، مكالمة من رقم غريب بيبيع، وترتيب صور الموبايل. بمصفوفة أيزنهاور تبدأ بإيه؟", o:["رد المدير، لأنه مهم وعاجل","المكالمة، لأنها عاجلة","الامتحان، لأنه مهم","ترتيب الصور، لأنه هيريّحك"], a:0, e:"المهم والعاجل بيتعمل دلوقتي. الامتحان مهم بس مش عاجل، فمكانه التخطيط. المكالمة عاجلة ومش مهمة، فتقصّرها أو تسيبها. الصور لا مهمة ولا عاجلة."},
+{id:"solve-1-4", k:"braindump", q:"قبل النوم راسك مليان حاجات لازم تعملها، ومش عارف تبدأ منين ولا تنام. أنفع خطوة؟", o:["تكتب كل اللي في دماغك على ورقة، وبعدين ترتبه","تفضل صاحي تحاول تفتكرها كلها","تبدأ في أي حاجة منهم حالاً","تقرر تعملها كلها بكرة الصبح"], a:0, e:"الدماغ بيحفظ وحش وينفّذ كويس. لما تكتب القائمة الحمل بيخف، وتبقى شايف المهام قدامك بدل ما بتلف في دماغك."},
+{id:"solve-1-5", k:"oppcost", q:"عندك ساعتين فاضيين، محتار بين مراجعة كورس شغلك أو الخروج مع أصحابك. تفكير تكلفة الفرصة البديلة بيخليك تسأل إيه؟", o:["هخسر إيه لما أختار الخروج؟","أيهما أمتع؟","أيهما أسرع يخلص؟","أصحابي هيعملوا إيه لو مجتش؟"], a:0, e:"كل اختيار ليه تكلفة = قيمة أحسن بديل. لو الخروج هيمنعك من مراجعة محتاجها قبل اجتماع، دي تكلفته الحقيقية، وممكن تلاقي حل وسط."},
+{id:"solve-1-6", k:"hanlon", q:"زميلك بعت للمدير نسخة من الشغل من غير اسمك، وانت متأكد إنه عملها بقصد ياخد الفضل. موس هانلون بيقول إيه؟", o:["متحمّلش سوء النية قبل ما تستبعد الخطأ أو النسيان","افترض إنه بيحاول يضرك ورد بنفس الأسلوب","اسكت وابعد عنه خالص","اشتكي عليه للمدير على طول"], a:0, e:"قبل ما تبني موقف على نية سيئة، استبعد التفسير البريء: ممكن نسي أو بعت النسخة القديمة. سؤال واحد بيوفر خناقة كبيرة."},
+{id:"solve-1-7", k:"timebox", q:"بتحدّث سيرتك الذاتية من 3 ساعات، وبتعيد نفس السطور، ومش خلصت. التأطير الزمني بيقول تعمل إيه؟", o:["تحدد 30 دقيقة، وتقفل الملف لما الوقت يخلص، وتراجعه بعدين","تفضل شغال لحد ما تبقى مثالية","تسيبها وتعملها بكرة من الأول","تكتب كل حاجة من غير ما توقف"], a:0, e:"المهمة من غير سقف وقت بتتمدد لحد ما تاخد اليوم كله. سقف 30 دقيقة بيطلع نسخة كاملة قابلة للمراجعة، والمراجعة أسرع من الكتابة من الأول."},
+{id:"solve-1-8", k:"premortem", q:"بتخطط لرحلة عيلة بعد شهر، وعايز تتجنب المشاكل قبل ما تحصل. تعمل إيه؟", o:["تتخيل إن الرحلة باظت فعلاً، وتكتب كل الأسباب، وتعالج أهم 3","تتوكل وتستنى يحصل اللي يحصل","تسأل صاحبك رأيه وتكتفي","تحجز أرخص حاجة وخلاص"], a:0, e:"لما تتخيل إن الفشل حصل، عقلك بيدوّر على أسباب أكتر من لما تسأل «إيه اللي ممكن يبوّظ الرحلة؟». الأسباب اللي تطلع هي خطة الوقاية."},
+{id:"solve-1-9", k:"ten1010", q:"وصلتك رسالة ضايقتك وعايز ترد حالاً. قاعدة 10/10/10 بتخليك تسأل نفسك إيه؟", o:["هحس إيه بعد 10 دقايق، وبعد 10 شهور، وبعد 10 سنين؟","إيه أسرع رد أقدر أكتبه؟","هل الرسالة دي أهم من باقي شغلي؟","هرد امتى بالظبط؟"], a:0, e:"الرد الغاضب بيريّح في أول 10 دقايق وبيكلّف في الشهور اللي بعدها. السؤال التلاتي بيفصل بين الإحساس اللحظي والنتيجة."},
+{id:"solve-1-10", k:"backwards", q:"رحلتك الساعة 6 الصبح وعايز تكون في المطار قبلها بساعتين، وبتخطط بالعكس من الهدف. أول حاجة تحسبها إيه؟", o:["وقت الوصول للمطار، وبعدين ترجع بالطريق والزحمة والتجهيز خطوة خطوة","تصحى بدري وخلاص","تحجز أقرب رحلة للبيت","تسأل حد سافر قبلك إمتى خرج"], a:0, e:"لو رجعت بالعكس: 4:00 في المطار، 3:00 تتحرك، 2:15 تصحى. الوقت اللي تنام فيه بيطلع من الحساب مش من التخمين."},
+{id:"solve-1-11", k:"occam", q:"بطارية موبايلك بتخلص بسرعة، وواحد قالك ممكن يكون اتخترق. بموس أوكام تبدأ بإيه؟", o:["أبسط تفسير: تطبيق بيسحب بطارية، أو شاحن بايظ، أو تحديث جديد","تفترض الاختراق وتغيّر الموبايل","تمسح كل التطبيقات","متستعملوش كتير وتستنى"], a:0, e:"أبسط تفسير بيفسّر نفس الحقائق هو الأرجح تبدأ بيه، وأسهل في الفحص. لو التطبيقات والشاحن سليمين، ساعتها تفكر في الأسباب الأكبر."},
+{id:"solve-1-12", k:"bottleneck", q:"بتتأخر على الشغل كل يوم. بتصحى 6، بتفطر بسرعة، بتجهز الشنطة بسرعة، وبتستنى الأسانسير 10 دقايق. نظرية القيود بتقول تعمل إيه؟", o:["تحل مشكلة الأسانسير، لأنها أبطأ خطوة","تصحى قبل المعاد بـ5 دقايق","تسرّع الفطار أكتر","تلغي الفطار وتنزل على طول"], a:0, e:"وقت الروتين بيتحدد بأبطأ خطوة فيه. تسريع فطار دقيقتين مش هيوفر حاجة، لكن 10 دقايق انتظار الأسانسير هي اللي بتاكل الوقت."}
+],
+"2": [
+{id:"solve-2-1", k:"mece", q:"بتحسب مصاريف الشهر، وعايز تقسيم يغطي كل جنيه من غير ما تحسب حاجة مرتين. التقسيم MECE معناه إيه؟", o:["خانات منفصلة عن بعض ومجتمعة تغطي كل المصاريف: سكن، أكل، مواصلات، تاني","أكبر عدد ممكن من الخانات","خانات مرتبة أبجدياً","تقسيم مبدئي وتراجعه بعدين"], a:0, e:"لو حطيت الإنترنت في «سكن» و«فواتير» هتحسبه مرتين، ولو مفيش خانة لـ«تاني» مصاريف كتير هتضيع. MECE بيمنع الاتنين."},
+{id:"solve-2-2", k:"firstprinciples", q:"محتاج تتنقل 5 أيام في مدينة تانية، والكل بيقول «أجّر عربية أرخص من التاكسي». المبادئ الأولى بتقول تعمل إيه؟", o:["تفكك التكلفة الحقيقية: إيجار + بنزين + مواقف + تأمين، وتقارنها بالبديل","تاخد بكلام الأغلبية","تختار أرخص إعلان شوفته","تأجر وتشوف الفرق بعدين"], a:0, e:"«الأرخص» إعلان مش حساب. لو المواقف بـ100 جنيه في اليوم والتأمين مش داخل، الرقم بيتقلب. الحساب من المكوّنات هو اللي يحسم."},
+{id:"solve-2-3", k:"inversion", q:"عايز تلتزم بالرياضة يومياً، وكل محاولاتك بتفشل. التفكير العكسي بيقول تعمل إيه؟", o:["تسأل: إيه اللي لو عملته هيضمن إن الرياضة متحصلش؟ وبعدين تتجنبه","تقرا عن قصص الناجحين بس","تزود عدد الخطط والجداول","تشتري ملابس وأدوات رياضة جديدة"], a:0, e:"لو سبب الفشل إنك بتتمرن آخر اليوم وانت خلصان، الحل يظهر فوراً: الصبح. تجنّب أسباب الفشل بيدي نتيجة أسرع من تكرار خطط النجاح."},
+{id:"solve-2-4", k:"pareto", q:"قدامك امتحان، و8 فصول، ووقتك قليل. مبدأ 80/20 بيقول إيه؟", o:["نسبة صغيرة من الفصول بتيجي بمعظم الدرجات، فحددها وابدأ بيها","ذاكر الفصول الثمانية بالتساوي","ذاكر الفصول الأسهل بس","ذاكر أول فصلين وخلاص"], a:0, e:"لو أنواع الأسئلة بتتكرر، فالفصول اللي بتغطيها هي الـ20% اللي بتجيب معظم الدرجات. الاختيار المبني على كده أنفع من التوزيع المتساوي."},
+{id:"solve-2-5", k:"ev", q:"قدامك طريقين للشغل: السريع بيوصل في 20 دقيقة، بس بيتزحم 3 أيام في الأسبوع ويبقى 45 دقيقة. التاني ثابت 35 دقيقة. القيمة المتوقعة بتقول إيه؟", o:["تحسب المتوسط: (4×20 + 3×45) ÷ 7 يعني حوالي 31 دقيقة، فهو الأفضل في المتوسط","تختار الثابت عشان مضمون","تختار السريع عشان أسرع وقت فيه","تقرر حسب اليوم"], a:0, e:"القيمة المتوقعة = مجموع (النتيجة × احتمالها). السريع متوسطه حوالي 31 دقيقة، أقل من 35. القرار المبني على المتوسط أنفع من المبني على أحسن يوم أو أسوأ يوم."},
+{id:"solve-2-6", k:"twowaydoor", q:"محتار بين تجربة تطبيق جديد لتنظيم شغلك، أو تغيير مسارك المهني كله. تفكير الباب ذي الاتجاهين بيفرّق بينهم إزاي؟", o:["التطبيق سهل الرجوع فيه فجرّبه بسرعة، وتغيير المسار باب في اتجاه واحد فخدله وقت","الاتنين محتاجين نفس الوقت والبحث","الاتنين خدهم بسرعة","متاخدش قرار من غير رأي 3 أشخاص"], a:0, e:"لو الرجوع رخيص، التأخير أغلى من التجربة. ولو الرجوع صعب أو مستحيل، البحث والوقت أرخص من الندم. الخلط بينهم بيخليك بطيء في السهل ومتسرّع في الصعب."},
+{id:"solve-2-7", k:"decompose", q:"عندك مشروع تخرج كبير ومش عارف تبدأ منين. التفكيك معناه إيه عملياً؟", o:["تقسّمه لمهام تخلص كل واحدة في جلسة واحدة، وتبدأ بأصغرها","تشتغل عليه ساعات طويلة لحد ما يخلص","تأجله لآخر أسبوع عشان الضغط","تدور على حد يعمله بدالك"], a:0, e:"المشروع الكبير مش قابل للتنفيذ كخطوة واحدة، بس قابل للتقسيم. ولما كل جزء يبقى له أول خطوة واضحة، البدء بيبقى ممكن."},
+{id:"solve-2-8", k:"decisionmatrix", q:"بتختار بين 3 شقق: واحدة قريبة، واحدة رخيصة، وواحدة هادية، ومش عارف توازن. مصفوفة المفاضلة بتقول تعمل إيه؟", o:["تحدد المعايير، وتدي كل معيار وزن، وتقيّم كل شقة، وتضرب وتجمع","تختار الأرخص على طول","تختار الأقرب على طول","تاخد رأي أول واحد تسأله"], a:0, e:"الوزن بيمنع معيار واحد من إنه ياخد القرار كله. لو الهدوء أهم عندك من القرب، المصفوفة هتقولك كده برقم مش بإحساس."},
+{id:"solve-2-9", k:"steelman", q:"أخوك عايز يشتري عربية مستعملة وانت شايف إنها فكرة غلط. تقوية الحجة المقابلة معناها إيه؟", o:["تصيغ حجته في أقوى صورة قبل ما ترد عليها","تلاقي أضعف نقطة في كلامه وتضرب عليها","تسكت وتسيبه يجرب","تسأل حد تالت يحكم بينكم"], a:0, e:"لو هاجمت نسخة ضعيفة من رأيه، هتكسب النقاش وتخسر القرار. لما تصيغ حجته بأقوى شكل وحجتك تفضل صامدة، يبقى فعلاً انت صح."},
+{id:"solve-2-10", k:"fishbone", q:"المشروع بيتأخر كل أسبوع، وعايز تشوف كل الأسباب المحتملة مرة واحدة. رسمة عظمة السمكة بتنظم إيه؟", o:["الأسباب في فروع حسب نوعها: ناس، طريقة، أدوات، بيئة","الأسباب مرتبة حسب تاريخ حدوثها","أهم 3 أسباب بس","أسماء المسؤولين عن التأخير"], a:0, e:"التفكير في خط واحد بيخليك تلاقي سبب واحد. الفروع بتفتح عينك على أسباب مش في دماغك، زي الأدوات البطيئة أو طريقة التسليم نفسها."},
+{id:"solve-2-11", k:"mvp", q:"ناوي تبيع حاجة أونلاين، وبقالك شهرين بتخطط للبراند والتطبيق. أصغر نسخة قابلة للتجربة بتقول إيه؟", o:["تبيع أول 5 طلبات بأبسط طريقة ممكنة، وتشوف الناس بتشتري ولا لأ","تخلص التطبيق والبراند الأول","تستنى لما يبقى معاك رأس مال أكبر","تعمل دراسة سوق كاملة الأول"], a:0, e:"الشهرين تخطيط مش جابوا المعلومة اللي بتحسم كل حاجة: هل حد هيدفع؟ أول 5 طلبات بيجيبوا الإجابة دي بأقل تكلفة."},
+{id:"solve-2-12", k:"irontriangle", q:"بتخطط لفرح أخوك بميزانية محددة وميعاد ثابت، وكل يوم حد بيضيف طلب جديد. مثلث القيود بيقول إيه؟", o:["الميعاد والميزانية ثابتين، فلازم النطاق يتقلل","الثلاثة يزيدوا مع بعض عادي","قلل الميعاد بس","زود الميزانية من غير ما تحسب"], a:0, e:"الميعاد والميزانية والنطاق مربوطين ببعض، وتقدر تثبّت اتنين بس. لو الميعاد والفلوس مش قابلين للتغيير، الطلبات الجديدة لازم تخرج من النطاق."}
+]
+}
+};
+
+/* ---------- content: English ---------- */
+var CONTENT_EN = {
+logic: {
+"1": [
+{id:"logic-1-1", k:"diffpattern", q:"Complete the sequence: 4, 9, 16, 25, ...", o:["30","34","36","49"], a:2, e:"The gaps are 5, 7, 9, so the next gap is 11 and 25 + 11 = 36. These are also the squares of 2, 3, 4, 5."},
+{id:"logic-1-2", k:"diffpattern", q:"Complete: 3, 7, 15, 31, ...", o:["47","63","62","55"], a:1, e:"Each term is the one before it times 2 plus 1, so 31 x 2 + 1 = 63. The gaps tell the same story: 4, 8, 16, 32."},
+{id:"logic-1-3", k:"cases", q:"Three friends: Ahmed, Badr and Karim. Exactly one of them drives. Ahmed said: Badr is the driver. Badr said: I do not drive. Karim said: I do not drive. Only one of the three statements is true. Who drives?", o:["Ahmed","Badr","Karim","None of them"], a:2, e:"Test each case: if Ahmed drives, two statements are true; if Badr drives, two are true; if Karim drives, exactly one is true (Badr's). So Karim drives."},
+{id:"logic-1-4", k:"drawit", q:"Five runners finished a race: Sara, Mina, Nour, Rami, Heba. Sara beat Mina, Mina beat Nour, Nour beat Rami, and Rami beat Heba. Who came third?", o:["Mina","Nour","Rami","Sara"], a:1, e:"Written as one line: Sara, Mina, Nour, Rami, Heba. Third is Nour. Drawing the chain saves you from holding five orderings in your head."},
+{id:"logic-1-5", k:"counting", q:"Six people at a meeting each shook hands with every other person once. How many handshakes were there?", o:["12","15","18","30"], a:1, e:"Number of pairs = 6 x 5 / 2 = 15. The division by two is because each handshake is counted twice, once from each side."},
+{id:"logic-1-6", k:"counting", q:"You have 3 shirts and 4 pairs of trousers. How many different outfits can you wear?", o:["7","12","10","9"], a:1, e:"Each shirt pairs with 4 trousers, so 3 x 4 = 12. Adding 3 + 4 is wrong because the two choices are independent."},
+{id:"logic-1-7", k:"sanity", q:"Ahmed is 5th from the front of a line and 4th from the back. How many people are in the line?", o:["7","8","9","10"], a:1, e:"5 + 4 = 9, minus 1 because Ahmed is counted twice: 8. Try it on a tiny line and the rule shows itself."},
+{id:"logic-1-8", k:"sanity", q:"A train 100 metres long goes through a tunnel 200 metres long at 10 metres per second. How many seconds until it is completely out?", o:["20","30","10","40"], a:1, e:"The whole train has to clear the tunnel, so the distance is 100 + 200 = 300 metres and the time is 300 / 10 = 30 seconds. Counting only the tunnel gives 20, which is the trap."},
+{id:"logic-1-9", k:"eliminate", q:"Three boxes: one holds only oranges, one holds only apples, and one holds both. Every label on the boxes is wrong. You want to know what is in each box with one single draw. Which box do you take from?", o:["The box labelled oranges","The box labelled apples","The box labelled mixed","Any of them, it makes no difference"], a:2, e:"The box labelled mixed cannot be mixed, because every label is wrong. So it holds only one kind, and one draw tells you which. The other two then follow by elimination."},
+{id:"logic-1-10", k:"drawit", q:"Four friends sit around a round table: Ahmed, Badr, Karim and Dina. Ahmed sits opposite Badr, and Karim sits on Ahmed's right. Who sits on Badr's right?", o:["Karim","Dina","Ahmed","Nobody"], a:1, e:"Draw the circle: Ahmed and Badr face each other, Karim goes on Ahmed's right, so the free seat on Badr's right is Dina. A picture makes the relationships obvious."},
+{id:"logic-1-11", k:"diffpattern", q:"Complete: 1, 2, 6, 24, ...", o:["96","120","100","144"], a:1, e:"1 x 2 = 2, 2 x 3 = 6, 6 x 4 = 24, so the next step is x 5 = 120. The multiplier itself grows each time."},
+{id:"logic-1-12", k:"rewrite", q:"A father has three sons, and each son has one sister. How many girls are in the family?", o:["1","3","4","6"], a:0, e:"The three sons share the same one sister, they do not have three sisters. The question tests how precisely you read the condition, not how fast you multiply."}
+],
+"2": [
+{id:"logic-2-1", k:"contradiction", q:"A friend says: there is a whole number that, added to itself, gives 7. What is the fastest way to show that cannot be?", o:["Assume the number exists, then note that any number added to itself is even, which contradicts 7","Try lots of numbers on a calculator","Look for the number in a times table","Ask a maths teacher"], a:0, e:"If the number is n, then n + n = 2n, and every 2n is even. But 7 is odd, so the contradiction closes the question in one line."},
+{id:"logic-2-2", k:"grid", q:"Three friends, each with a different hobby: swimming, drawing, cooking. Ahmed neither draws nor cooks, and Yasser draws. Who swims?", o:["Ahmed","Yasser","Sami","Cannot be known"], a:0, e:"Ahmed rules out drawing and cooking, so swimming is all that is left. Yasser draws, which leaves cooking for Sami. The grid closes with no guessing."},
+{id:"logic-2-3", k:"invariant", q:"A glass of milk and a glass of tea, same size. You move a spoon of milk into the tea, then a spoon of that mixture back into the milk. Which is more: milk in the tea, or tea in the milk?", o:["More milk in the tea","More tea in the milk","Exactly equal","Cannot be known without measuring"], a:2, e:"Both glasses end up back at their original volume, so whatever milk is missing from the milk glass must have been replaced by tea. The amounts swapped in each direction are equal."},
+{id:"logic-2-4", k:"extremes", q:"Three boxes hold 30 balls between them, and each box holds a different number. What is the largest number the fullest box could hold?", o:["27","28","25","30"], a:0, e:"To make the biggest box as big as possible, make the other two as small as possible: 1 and 2. So 30 - 1 - 2 = 27. Test the edges before working the middle."},
+{id:"logic-2-5", k:"backwards", q:"You have a deadline on Thursday morning, you need three full working days before it, and no work happens on Friday. What is the latest you can start?", o:["Sunday","Monday","Tuesday","Wednesday"], a:1, e:"Work backwards from Thursday: Wednesday is day 1, Tuesday day 2, Monday day 3. Start Monday, and every day of delay eats into the work."},
+{id:"logic-2-6", k:"grid", q:"Three houses in a row in different colours: red, blue, green. Red is not in the middle, and blue is not next to red. What colour is the middle house?", o:["Red","Blue","Green","Cannot be known"], a:2, e:"Red has to be on an end, and blue cannot be beside it, so blue takes the other end and the middle is green either way. The answer is the same whichever end you start from."},
+{id:"logic-2-7", k:"rewrite", q:"Nobody in the company answers emails on Friday except the manager. Today is Friday and Sara answered an email. What follows?", o:["Sara is the manager","Sara is not the manager","Nothing can be concluded","Everyone answering today is a manager"], a:0, e:"The rule says: on Friday, the only person who answers is the manager. Sara answered, so Sara is the manager. Restating the condition precisely leaves no other reading."},
+{id:"logic-2-8", k:"counting", q:"Four people are going to sit on four chairs in a row. In how many different orders can they sit?", o:["12","16","24","4"], a:2, e:"The counting principle: the first has 4 choices, the next 3, then 2, then 1. 4 x 3 x 2 x 1 = 24."},
+{id:"logic-2-9", k:"contradiction", q:"Someone says: I have five whole numbers, all odd, and they add up to 100. Is that possible?", o:["Yes, easily","No, because five odd numbers must add up to an odd total","Yes, if the numbers are large enough","Cannot be known without seeing the numbers"], a:1, e:"Every odd number is even plus one. Five odd numbers add to even plus five, which is odd. 100 is even, so the contradiction settles it."},
+{id:"logic-2-10", k:"divideconquer", q:"You have 9 identical balls and one of them is lighter. With a two-pan balance, how many weighings guarantee you find it?", o:["1","2","3","9"], a:1, e:"Split into three groups of three: one weighing finds the light group, a second finds the ball inside it. Two is enough, and nine weighs is just wasted effort."},
+{id:"logic-2-11", k:"grid", q:"Four people, each in a different city: Cairo, Alexandria, Aswan, Tanta. Ahmed is in neither Cairo nor Alexandria, Badr is in Aswan, and Karim is not in Cairo. Who is in Cairo?", o:["Ahmed","Badr","Karim","Dina"], a:3, e:"Badr is in Aswan, Ahmed is neither Cairo nor Alexandria so he is in Tanta, Karim is not Cairo so he is in Alexandria, and Cairo falls to Dina. Each elimination closes one cell."},
+{id:"logic-2-12", k:"invariant", q:"Six people in a room, and each one shook a different number of hands (from 0 to 5). Can that happen?", o:["Yes, easily","No, because whoever shook 5 must have shaken the person who shook 0, which is impossible","Yes, if there are seven people","Cannot be known"], a:1, e:"If one person shook 5 hands they shook everyone, so nobody in the room shook 0. The two numbers cannot both exist, so the arrangement asked for cannot exist either."}
+]
+
+},
+focus: {
+"1": [
+{id:"focus-1-1", k:"target", q:"You are looking for the name Sara in a list of 60 names. What is the best thing to do before you start?", o:["Decide exactly what the name looks like (Sara or Sarah) and hunt only that","Read the whole list once, fast","Ask someone to search with you","Start in the middle and work outwards"], a:0, e:"Deciding the target precisely before you scan makes your eye stop only at what matches it. That is far faster than general reading, where you read everything."},
+{id:"focus-1-2", k:"scan", q:"You are checking a 40-line invoice for a wrong number, and you keep losing your place by jumping around. What is the right move?", o:["Work line by line in order from the top","Start with the numbers that look odd","Read only the large numbers","Leave it and come back later"], a:0, e:"A systematic line-by-line scan guarantees you skip nothing. Random jumping is what makes you read one part twice and miss another."},
+{id:"focus-1-3", k:"chunking", q:"You have 24 balls on the floor and want to be sure of the count. What is the most reliable way?", o:["Group them into fours and count the groups","Count them once by eye","Guess the number and check after","Count them quickly twice"], a:0, e:"Chunking: counting in small groups cuts errors sharply, because you set aside what you have counted instead of trying to remember it while counting."},
+{id:"focus-1-4", k:"one", q:"You are writing a report with six tabs open and your phone ringing. What actually raises your focus?", o:["Close the tabs, put the phone out of reach, and work on one thing","Play music to concentrate","Work on the report and the messages together","Drink more coffee and carry on"], a:0, e:"Switching tasks costs time and attention on every switch. One thing at a time means deeper focus and less total time."},
+{id:"focus-1-5", k:"pause", q:"You have finished a money transfer and need to be sure before you hit send. Safest step?", o:["Read the amount and the name once more, out loud, before sending","Send it straight away, you are sure","Ask someone after you have sent it","Send it twice to be safe"], a:0, e:"One deliberate check before you commit catches most mistakes, and it protects you from the kind you cannot undo."},
+{id:"focus-1-6", k:"quiet", q:"You are trying to study in a room with the TV on. What works best?", o:["Move somewhere quieter, or use headphones and cut the sound","Turn your own volume up","Only study when the TV happens to be off","Ask someone to lower it a little"], a:0, e:"Changing the environment beats resisting the noise. Remove the distraction and your attention comes back on its own."},
+{id:"focus-1-7", k:"chunking", q:"You read a 20-page report and remember nothing afterwards. What makes it stick?", o:["Split it into sections and summarise each one in a line before moving on","Read it all in one go","Read the first and last page","Memorise it out loud"], a:0, e:"Chunking gives your mind a small piece it can hold, and summarising makes you process the information instead of passing over it."},
+{id:"focus-1-8", k:"target", q:"You are hunting for an error in a table of numbers. What shortens the search?", o:["Write down first exactly what kind of error you are looking for","Read the whole table top to bottom","Ask someone to read it with you","Change the table and see what happens"], a:0, e:"Naming the error type before you search turns your eye from general reading into hunting a specific target. That is the difference between a minute and ten."},
+{id:"focus-1-9", k:"scan", q:"You are checking 50 names on a list. How do you avoid missing one?", o:["Mark or tick each name as you finish it","Count them in your head","Go back over the names you remember","Have someone check with you"], a:0, e:"Marking what you have done moves the record from your head onto the paper, which is systematic scanning in its simplest form."},
+{id:"focus-1-10", k:"pause", q:"Before you hand in work, what is the cheapest step that saves you a big problem?", o:["A short final check, in the same order the work will be read","Hand it in early before time runs out","Hand it in and wait for comments","Hand in two versions and let them pick"], a:0, e:"One final check catches the obvious errors, and it costs far less than fixing the work after you have handed it over."},
+{id:"focus-1-11", k:"order", q:"You are counting cash in a wallet with three denominations. How do you avoid a mistake?", o:["Sort each denomination on its own, count each, then add","Count it all quickly as it is","Have someone count with you","Guess the total and check after"], a:0, e:"Sorting before counting removes the chance of counting one note twice or leaving one out, and adding at the end is easier than counting a mixed pile."},
+{id:"focus-1-12", k:"quiet", q:"You pick up your phone every five minutes while working. What is the best change?", o:["Leave the phone in another room for 25 minutes","Put it on silent next to you","Install an app that counts how often you open it","Split the work over two days"], a:0, e:"Distance beats willpower: when the phone is out of reach, the number of times you pick it up drops by itself."}
+],
+"2": [
+{id:"focus-2-1", k:"pomodoro", q:"You study for two straight hours and feel you have understood nothing. What does a 25-minute block say?", o:["Work 25 minutes fully focused, take 5 off, and repeat","Study two hours then rest two hours","Study 10 minutes and rest 50","Keep going until it is done, whatever it takes"], a:0, e:"A fixed block works because attention rises when it can see a nearby end, and the short breaks stop the fatigue that kills understanding."},
+{id:"focus-2-2", k:"code", q:"You are tracking 20 tasks on paper and want the late ones at a glance. How does colour coding help?", o:["Give each type of task a fixed colour, so your eye finds the type instantly","Colour the whole page one colour","Write the names in bigger letters","Use colours to make the page look nicer"], a:0, e:"A fixed colour per type lets the distinction happen before conscious attention: your eye catches the red before it reads the word."},
+{id:"focus-2-3", k:"order", q:"You have three columns of numbers and want the difference between their totals. Fastest route?", o:["Total each column on its own, then compare","Add every number together","Guess the difference and check","Only add the big numbers"], a:0, e:"Organising before calculating stops the columns from blurring into each other and gives you numbers you can compare instead of one pile."},
+{id:"focus-2-4", k:"target", q:"You are looking for one message in a chat with 500 messages. What speeds you up?", o:["Search using a word from inside that message","Scroll from the very beginning","Search by date only","Ask someone to read it with you"], a:0, e:"A keyword turns the search into hunting a specific target, while manual scrolling makes you read 500 messages to find one."},
+{id:"focus-2-5", k:"scan", q:"You are checking three pages of numbers with similar values. How do you stay straight?", o:["Work in order and keep a finger on the line you are reading","Read the whole page in one go","Jump between the numbers that catch your eye","Start with the third page"], a:0, e:"A finger on the line acts as an anchor for your eye, so you neither skip a line nor repeat one by mistake."},
+{id:"focus-2-6", k:"pause", q:"You are summarising a meeting and have five minutes to send it. What protects the quality?", o:["Read the whole summary once before sending","Send it immediately","Add more detail","Ask someone else to write it"], a:0, e:"One full read catches the missing points and the half-finished sentences you cannot see while you are still writing."},
+{id:"focus-2-7", k:"chunking", q:"You have a 30-page paper and one hour. What is the better use of the hour?", o:["Read the headings and the abstract, then pick three important sections and read them deeply","Read all of it quickly","Read the first and last page","Skip it and read someone's summary"], a:0, e:"Chunking by importance gets most of the value out of the time you have, while speed-reading everything leaves you with nothing you can hold."},
+{id:"focus-2-8", k:"pomodoro", q:"You work from home and cannot get started at all. What moves you?", o:["Set 10 minutes and work only that long, then decide whether to continue","Wait until you feel motivated","Open the work and see what happens","Plan the whole day first"], a:0, e:"A very short block breaks the barrier to starting, and most of the time you carry on past the first ten minutes without noticing."},
+{id:"focus-2-9", k:"order", q:"You are checking an invoice with many lines for duplicates. Fastest approach?", o:["Sort the lines alphabetically or by number so duplicates sit side by side","Read the invoice from top to bottom","Look up each line by name","Ask the accountant"], a:0, e:"Sorting puts the look-alikes next to each other, so duplicates show themselves to your eye without memorising the invoice."},
+{id:"focus-2-10", k:"code", q:"You have a file of questions to mark. How do you avoid leaving one out?", o:["Use three colours: right, wrong, not yet, and clear the not-yet ones","Count the questions in your head","Mark the hard-looking ones first","Have someone mark with you"], a:0, e:"The third colour works as a visible to-do list, so any unmarked question stays in front of your eyes until it is done."},
+{id:"focus-2-11", k:"target", q:"You are hunting for a spelling mistake on a full page. What works best?", o:["Start with the words containing the letters that get confused most","Read every word slowly from the top","Read the page out loud","Print it and read it tomorrow"], a:0, e:"Once you know the likely type of mistake, you search only the candidate spots, which is far faster than reading every letter on the page."},
+{id:"focus-2-12", k:"quiet", q:"You are in an online meeting and notifications keep arriving on your laptop. What protects your focus?", o:["Turn all notifications off before the meeting starts","Leave them and ignore them","Just put the phone on silent","Leave the meeting when it rings"], a:0, e:"Each notification pulls your attention for a second, and getting back costs you the context again. Turning them off before you start saves both."}
+]
+
+},
+speed: {
+"1": [
+{id:"speed-1-1", k:"roundadjust", q:"47 + 38 = ?", o:["75","85","95","83"], a:1, e:"Round 47 up to 50: 50 + 38 = 88, then take back the 3 you added: 85."},
+{id:"speed-1-2", k:"roundadjust", q:"63 - 29 = ?", o:["34","44","32","36"], a:0, e:"Subtract 30: 63 - 30 = 33, then add 1 back because you took one too many: 34."},
+{id:"speed-1-3", k:"nine", q:"9 x 7 = ?", o:["56","63","72","54"], a:1, e:"Times 9 is times 10 minus the number once: 70 - 7 = 63."},
+{id:"speed-1-4", k:"nine", q:"9 x 8 = ?", o:["64","72","81","63"], a:1, e:"80 - 8 = 72. Same rule: multiply by ten and subtract the number once."},
+{id:"speed-1-5", k:"maketen", q:"7 + 8 + 3 + 2 = ?", o:["18","20","22","19"], a:1, e:"Pair up what makes ten first: (7+3) + (8+2) = 10 + 10 = 20."},
+{id:"speed-1-6", k:"maketen", q:"6 + 9 + 4 + 1 = ?", o:["19","20","21","18"], a:1, e:"(6+4) + (9+1) = 10 + 10 = 20. The order saves your working memory."},
+{id:"speed-1-7", k:"tens", q:"15% of 200 = ?", o:["15","30","20","45"], a:1, e:"10% is 20, half of that (5%) is 10, so the total is 30."},
+{id:"speed-1-8", k:"tens", q:"60 / 0.5 = ?", o:["30","120","60.5","110"], a:1, e:"Dividing by a half is multiplying by two: 60 x 2 = 120."},
+{id:"speed-1-9", k:"doublehalf", q:"24 x 25 = ?", o:["500","600","650","480"], a:1, e:"Times 25 is times 100 divided by 4: 2400 / 4 = 600."},
+{id:"speed-1-10", k:"doublehalf", q:"48 x 5 = ?", o:["220","240","260","200"], a:1, e:"Times 5 is times 10 divided by 2: 480 / 2 = 240."},
+{id:"speed-1-11", k:"estimate", q:"Which answer is closest to 198 + 305 + 97?", o:["500","600","700","550"], a:1, e:"Round first: 200 + 300 + 100 = 600. Estimating gets you there before exact arithmetic does."},
+{id:"speed-1-12", k:"estimate", q:"Which answer is closest to 49 x 21?", o:["800","1000","1200","1400"], a:1, e:"50 x 20 = 1000, and the exact product is 1029, so 1000 is the closest."}
+],
+"2": [
+{id:"speed-2-1", k:"square5", q:"35 x 35 = ?", o:["1025","1125","1225","1325"], a:2, e:"Any number ending in 5: multiply the digit before the 5 by the next digit (3 x 4 = 12) and append 25: 1225."},
+{id:"speed-2-2", k:"square5", q:"45 x 45 = ?", o:["1825","2025","2125","2225"], a:1, e:"4 x 5 = 20, append 25: 2025."},
+{id:"speed-2-3", k:"eleven", q:"23 x 11 = ?", o:["243","253","263","233"], a:1, e:"Times 11: keep the outer digits and put their sum in the middle: 2, (2+3)=5, 3 gives 253."},
+{id:"speed-2-4", k:"eleven", q:"34 x 11 = ?", o:["364","374","384","344"], a:1, e:"3, (3+4)=7, 4 gives 374."},
+{id:"speed-2-5", k:"fraction", q:"12.5% of 80 = ?", o:["8","10","12","15"], a:1, e:"12.5% is one eighth, and 80 / 8 = 10."},
+{id:"speed-2-6", k:"fraction", q:"25% of 44 = ?", o:["11","12","10","13"], a:0, e:"25% is a quarter, and 44 / 4 = 11."},
+{id:"speed-2-7", k:"roundadjust", q:"398 + 47 = ?", o:["435","445","455","425"], a:1, e:"400 + 47 = 447, then take back 2: 445."},
+{id:"speed-2-8", k:"roundadjust", q:"1000 - 387 = ?", o:["613","623","603","713"], a:0, e:"1000 - 400 = 600, then add 13 back: 613."},
+{id:"speed-2-9", k:"tens", q:"15% of 60 = ?", o:["6","9","12","15"], a:1, e:"10% is 6 and 5% is 3, so the total is 9."},
+{id:"speed-2-10", k:"tens", q:"7 x 99 = ?", o:["693","703","683","793"], a:0, e:"7 x 100 = 700, minus 7: 693."},
+{id:"speed-2-11", k:"doublehalf", q:"36 x 50 = ?", o:["1600","1800","1900","1700"], a:1, e:"Times 50 is times 100 divided by 2: 3600 / 2 = 1800."},
+{id:"speed-2-12", k:"estimate", q:"Which answer is closest to 612 / 29?", o:["15","21","28","35"], a:1, e:"600 / 30 = 20, and the exact answer is about 21.1, so 21 is the closest."}
+]
+
+},
+solve: {
+"1": [
+{id:"solve-1-1", k:"fivewhys", q:"Your kid comes home with the lunchbox still full. You want the real reason, not the first one that comes to mind. Where do you start?", o:["Ask why he isn't eating, then keep asking why on every answer until you reach the cause","Tell him off for wasting food","Change what you pack tomorrow","Ask once and settle for the first answer"], a:0, e:"The first answer is usually a symptom, not a cause: not hungry, then why? Eats too fast, then why? Maybe the break is too short or he sits alone. Repeated why questions walk you down from symptom to cause."},
+{id:"solve-1-2", k:"twominute", q:"A message from a friend needs a two-line reply and would take two minutes. You have put it off for two days. What is the right move?", o:["Answer now, because it is under two minutes","Wait until you have a pile of messages and clear them all at once","Leave it until he asks again","Keep thinking about it and do it after work"], a:0, e:"A small postponed task takes up more of your head than the time it needs. A two-minute reply now costs less than two days of carrying it."},
+{id:"solve-1-3", k:"eisenhower", q:"Four things today: a message from your manager that needs an answer now, an exam in two days, a sales call from an unknown number, and tidying your phone photos. With the Eisenhower matrix, what comes first?", o:["The manager's message: important and urgent","The call, because it is urgent","The exam, because it is important","The photos, because it will feel good"], a:0, e:"Important and urgent gets done now. The exam is important but not urgent, so it belongs in planning. The call is urgent but not important, so shorten or skip it. The photos are neither."},
+{id:"solve-1-4", k:"braindump", q:"At bedtime your head is full of things to do, and you can neither start nor sleep. Best first step?", o:["Write everything in your head on paper, then sort it","Stay up trying to hold it all in your head","Start on any one of them right now","Decide to do them all tomorrow morning"], a:0, e:"Your head is bad at storing and good at doing. Writing the list down lowers the load and lets you see the tasks instead of circling them."},
+{id:"solve-1-5", k:"oppcost", q:"You have two free hours and cannot choose between reviewing a work course or going out with friends. Thinking in opportunity cost makes you ask what?", o:["What do I give up by going out?","Which is more fun?","Which one finishes faster?","What will my friends do if I stay?"], a:0, e:"Every choice has a cost: the value of the best thing you did not do. If going out costs you the review you need before a meeting, that is its real price, and a middle option may exist."},
+{id:"solve-1-6", k:"hanlon", q:"A colleague sent work to your manager without your name on it, and you are sure it was deliberate. What does Hanlon's razor say?", o:["Do not assume bad intent before ruling out a mistake or an oversight","Assume he is out to get you and answer in kind","Say nothing and avoid him completely","Complain to your manager straight away"], a:0, e:"Before building a case on bad intent, rule out the harmless reading: he forgot, or sent an old version. One question can save a big fight."},
+{id:"solve-1-7", k:"timebox", q:"You have been editing your CV for three hours, rewriting the same lines, and it is still not done. What does timeboxing say?", o:["Set 30 minutes, close the file when it ends, and review it later","Keep going until it is perfect","Drop it and start again tomorrow","Write all of it without stopping"], a:0, e:"A task with no time limit stretches until it takes the whole day. A 30-minute box produces a complete draft you can review, and reviewing is faster than writing from scratch."},
+{id:"solve-1-8", k:"premortem", q:"You are planning a family trip next month and want to catch problems before they happen. What do you do?", o:["Imagine the trip already went wrong, write every reason, and fix the top three","Hope for the best and wait","Ask one friend and leave it there","Book the cheapest thing and move on"], a:0, e:"Once failure is assumed, your mind hunts for more causes than when you ask what might go wrong. The list it produces is your prevention plan."},
+{id:"solve-1-9", k:"ten1010", q:"A message upset you and you want to reply right now. What does the 10/10/10 rule ask you?", o:["How will I feel in 10 minutes, in 10 months, and in 10 years?","What is the fastest reply I can type?","Is this message more important than the rest of my work?","When exactly will I reply?"], a:0, e:"An angry reply feels good for ten minutes and costs you in the months after. The three-question check separates the feeling now from the result later."},
+{id:"solve-1-10", k:"backwards", q:"Your flight is at 6am, you want to be at the airport two hours before, and you are planning backwards from the goal. What do you work out first?", o:["The time you must arrive at the airport, then step back through the drive, traffic and packing","Just wake up early","Book a flight closer to home","Ask someone who travelled when they left"], a:0, e:"Going backwards: at the airport by 4:00, leave at 3:00, wake at 2:15. Your bedtime falls out of the arithmetic instead of a guess."},
+{id:"solve-1-11", k:"occam", q:"Your phone battery drains fast and someone told you it may have been hacked. With Occam's razor, where do you start?", o:["The simplest explanation: an app draining power, a failing charger, or a new update","Assume a hack and replace the phone","Delete every app","Use it less and wait"], a:0, e:"The simplest explanation that fits the same facts is the one to start with, and the easiest to check. If the apps and charger are fine, then consider the bigger causes."},
+{id:"solve-1-12", k:"bottleneck", q:"You are late for work every day. You wake at 6, eat fast, pack fast, and wait 10 minutes for the lift. What does the theory of constraints say?", o:["Fix the lift, because it is the slowest step","Wake up five minutes earlier","Eat even faster","Skip breakfast and leave"], a:0, e:"A routine takes as long as its slowest step. Speeding up a two-minute breakfast saves nothing, while the 10-minute lift wait is what eats the time."}
+],
+"2": [
+{id:"solve-2-1", k:"mece", q:"You are adding up the month's spending and want categories that cover every pound without counting anything twice. What does MECE mean?", o:["Separate categories that together cover everything: housing, food, transport, other","As many categories as possible","Categories in alphabetical order","A rough split you fix later"], a:0, e:"Internet filed under both housing and bills counts twice, and with no other category plenty goes missing. MECE rules out both."},
+{id:"solve-2-2", k:"firstprinciples", q:"You need to get around a new city for five days and everyone says renting a car beats taxis. What does first principles say?", o:["Break the real cost down: rental, fuel, parking, insurance, and compare that with the alternative","Go with what most people say","Pick the cheapest advert you saw","Rent it and check the difference later"], a:0, e:"Cheapest on the advert is not cheapest in total. If parking is 100 a day and insurance is extra, the number flips. Build the total from its parts."},
+{id:"solve-2-3", k:"inversion", q:"You want to exercise daily and every attempt fails. What does inversion say?", o:["Ask what you could do that would guarantee no exercise happens, then avoid it","Read success stories only","Add more plans and schedules","Buy new kit"], a:0, e:"If the reason is training late when you are already finished, the fix is obvious: mornings. Removing causes of failure beats repeating plans for success."},
+{id:"solve-2-4", k:"pareto", q:"An exam is coming, there are eight chapters, and little time. What does 80/20 say?", o:["A small share of the chapters carries most of the marks, so find those and start there","Study all eight equally","Study only the easiest chapters","Study the first two and stop"], a:0, e:"If question types repeat, the chapters covering them are the 20% that produce most of the marks. Choosing on that beats spreading time evenly."},
+{id:"solve-2-5", k:"ev", q:"Two routes to work. The fast one takes 20 minutes but jams three days a week and takes 45. The other is a steady 35. What does expected value say?", o:["Work out the weekly average: (4x20 + 3x45) / 7 is about 31 minutes, so it wins on average","Take the steady one because it is certain","Take the fast one because its best time is fastest","Decide day by day"], a:0, e:"Expected value is each outcome times its chance, added up. The fast route averages about 31 minutes against 35, so it wins on average. A decision built on the average beats one built on the best or worst day."},
+{id:"solve-2-6", k:"twowaydoor", q:"You are torn between trying a new app to organise your work and changing your whole career direction. How does the two-way door idea separate them?", o:["The app is easy to undo, so try it fast; the career change is a one-way door, so give it time","Both need the same time and research","Decide both quickly","Never decide without three other opinions"], a:0, e:"When undoing is cheap, delay costs more than trying. When undoing is hard, research costs less than regret. Mixing them up makes you slow on easy calls and hasty on hard ones."},
+{id:"solve-2-7", k:"decompose", q:"You have a big final project and no idea where to start. What does decomposition mean in practice?", o:["Split it into pieces that each fit one sitting, and start with the smallest","Work long hours until it is done","Leave it to the last week for the pressure","Find someone to do it for you"], a:0, e:"A big project cannot be executed as one step, but it can be split. Once each piece has a clear first step, starting becomes possible."},
+{id:"solve-2-8", k:"decisionmatrix", q:"Three flats: one close, one cheap, one quiet, and you cannot weigh them. What does a decision matrix say?", o:["Name the criteria, weight each, score every flat, multiply and add","Take the cheapest","Take the closest","Ask the first person you meet"], a:0, e:"Weights stop one criterion from deciding everything. If quiet matters more to you than close, the matrix tells you so in numbers, not in feeling."},
+{id:"solve-2-9", k:"steelman", q:"Your brother wants to buy a used car and you think it is a mistake. What does steelmanning mean?", o:["State his case in its strongest form before you answer it","Find his weakest point and hit it","Say nothing and let him try","Ask a third person to judge"], a:0, e:"Beat a weak version of his argument and you win the argument while losing the decision. Put his case at its strongest; if yours still holds, you are actually right."},
+{id:"solve-2-10", k:"fishbone", q:"The project is late every week and you want every possible cause in one view. What does a fishbone diagram organise?", o:["Causes in branches by type: people, method, tools, environment","Causes in the order they happened","Only the top three causes","The names of whoever is responsible"], a:0, e:"Thinking in one line finds one cause. Branches open your eyes to causes that were not in your head, like slow tools or the handover method itself."},
+{id:"solve-2-11", k:"mvp", q:"You want to sell online and have spent two months planning the brand and the app. What does the minimum viable version say?", o:["Sell the first five orders the simplest way you can and see whether people buy","Finish the app and the brand first","Wait until you have more capital","Do a full market study first"], a:0, e:"Two months of planning has not produced the one answer that settles everything: will anyone pay? The first five orders get you that answer at the lowest cost."},
+{id:"solve-2-12", k:"irontriangle", q:"You are planning your brother's wedding on a fixed budget and a fixed date, and someone adds a request every day. What does the iron triangle say?", o:["Date and budget are fixed, so scope has to shrink","All three can grow together","Shorten the date only","Raise the budget without checking"], a:0, e:"Time, cost and scope are linked and you can fix only two. If the date and the money cannot move, new requests have to leave the scope or wait."}
+]
+}
+};
+
+var TECH = {
+"fivewhys": {
+  ar:{n:"الخمس ليه", w:"طريقة من مصانع تويوتا: تسأل «ليه؟» خمس مرات ورا بعض لحد ما توصل للسبب الحقيقي مش للعَرَض.", d:"النهاردة: خد مشكلة بتتكرر معاك (فاتورة عالية، تأخير، خناقة متكررة) واسأل «ليه» خمس مرات على ورق."},
+  en:{n:"The 5 Whys", w:"A method from Toyota's factories: ask why five times in a row until you reach the real cause instead of the symptom.", d:"Today: take a problem that keeps coming back (a high bill, lateness, the same argument) and write five why answers in a row."}
+},
+"twominute": {
+  ar:{n:"قاعدة الدقيقتين", w:"من نظام GTD لديفيد ألن: أي مهمة تاخد دقيقتين أو أقل، اعملها في لحظتها بدل ما تأجلها.", d:"النهاردة: كل مرة تلاقي حاجة قدامك هتاخد دقيقتين (رد، مكالمة قصيرة، طلب)، اعملها فوراً."},
+  en:{n:"The two-minute rule", w:"From David Allen's GTD: any task that takes two minutes or less, do it right away instead of putting it off.", d:"Today: the moment something in front of you takes under two minutes (a reply, a short call, a request), do it then."}
+},
+"eisenhower": {
+  ar:{n:"مصفوفة أيزنهاور", w:"تقسيم المهام على محورين: مهم أو مش مهم، وعاجل أو مش عاجل، فتقرر تعملها دلوقتي، تخططها، تفوّضها، أو تشيلها.", d:"النهاردة: اكتب مهامك في أربع خانات، وابدأ بالخانة المهمة والعاجلة بس."},
+  en:{n:"The Eisenhower matrix", w:"Sort tasks on two axes, important or not and urgent or not, then decide to do, plan, delegate or drop each one.", d:"Today: put your tasks into four boxes and start with the important-and-urgent box only."}
+},
+"braindump": {
+  ar:{n:"تفريغ الدماغ", w:"تكتب كل اللي في دماغك على ورق من غير ترتيب، عشان الدماغ يفضى ويتفرغ للتنفيذ بدل الحفظ.", d:"النهاردة: خد 5 دقايق واكتب كل حاجة مقلقاك على ورقة، وبعدين رتّبها."},
+  en:{n:"The brain dump", w:"Write everything in your head onto paper with no order, so your mind can stop holding it and start working on it.", d:"Today: take five minutes to write every open loop on paper, then sort the list."}
+},
+"oppcost": {
+  ar:{n:"تكلفة الفرصة البديلة", w:"قيمة أحسن بديل بتتنازل عنه لما تختار حاجة، ودي التكلفة الحقيقية للقرار مش سعره بس.", d:"النهاردة: قبل أي قرار (خروج، شراء، ساعة موبايل)، اسأل: إيه أحسن حاجة تانية كنت أقدر أعملها بالوقت أو الفلوس دي؟"},
+  en:{n:"Opportunity cost", w:"The value of the best alternative you give up when you choose something, which is the real cost of a decision, not just its price.", d:"Today: before any choice (going out, buying, an hour on your phone), ask what the best other use of that time or money would be."}
+},
+"hanlon": {
+  ar:{n:"موس هانلون", w:"مبدأ بيقول: متفسّرش بالنية السيئة حاجة ينفع تفسّرها بالخطأ أو الإهمال أو سوء الفهم.", d:"النهاردة: لو حد تصرّفه ضايقك، اسأل الأول: فيه تفسير بريء محتمل؟ وابعت سؤالك بدل ما ترد بزعل."},
+  en:{n:"Hanlon's razor", w:"A rule of thumb: never blame malice for what can be explained by mistake, carelessness or misunderstanding.", d:"Today: when someone's action upsets you, ask whether a harmless explanation fits, then ask them before you react."}
+},
+"timebox": {
+  ar:{n:"التأطير الزمني", w:"تحدد مدة ثابتة للمهمة وتوقف عندها مهما حصل، فالوقت المحدد بيمنع الكمالية والتسويف.", d:"النهاردة: حدد 25 دقيقة لمهمة بتأجلها، وشغّل مؤقت، واشتغل فيها بس لحد ما يرن."},
+  en:{n:"Timeboxing", w:"Give a task a fixed block of time and stop when it ends, instead of letting it stretch as long as it wants.", d:"Today: give one task you keep postponing 25 minutes, set a timer and work only on it until it rings."}
+},
+"premortem": {
+  ar:{n:"التشريح المسبق", w:"تقنية من جاري كلاين: تتخيل إن المشروع فشل خلاص، وتكتب كل الأسباب، فتكشف مخاطر مش باينة وانت لسه بتخطط.", d:"النهاردة: قبل أي حاجة مهمة (سفر، مشروع، مقابلة)، اتخيل إنها باظت واكتب 5 أسباب، وعالج أهم اتنين."},
+  en:{n:"The premortem", w:"A method from Gary Klein: imagine the project has already failed, list every reason why, and you surface risks while you can still plan for them.", d:"Today: before something that matters (a trip, a project, an interview), imagine it failed and write five reasons, then fix the top two."}
+},
+"ten1010": {
+  ar:{n:"قاعدة 10/10/10", w:"من سوزي ويلش: قبل أي قرار عاطفي، اسأل إحساسك هيكون إيه بعد 10 دقايق، وبعد 10 شهور، وبعد 10 سنين.", d:"النهاردة: قبل ما ترد وانت متضايق، خد نفس واسأل نفسك الثلاثة أسئلة دول."},
+  en:{n:"The 10/10/10 rule", w:"From Suzy Welch: before an emotional decision, ask how you will feel in 10 minutes, 10 months and 10 years.", d:"Today: before replying while upset, breathe and ask yourself those three questions."}
+},
+"backwards": {
+  ar:{n:"التخطيط بالعكس", w:"تبدأ من النتيجة النهائية وترجع خطوة خطوة للوقت الحالي، بدل ما تبدأ من النهاردة وتتمنى توصل.", d:"النهاردة: خد هدف عندك واكتب خطواته بالعكس من آخر لحظة لحد دلوقتي، وشوف أول خطوة لازم تبدأها امتى."},
+  en:{n:"Working backwards", w:"Start from the end result and step backwards to now, instead of starting today and hoping to arrive.", d:"Today: take a goal and write its steps backwards from the final moment to now, then see when the first step must start."}
+},
+"occam": {
+  ar:{n:"موس أوكام", w:"مبدأ بيقول: التفسير الأبسط اللي يفسّر نفس الحقائق هو اللي تبدأ بيه، قبل أي تفسير معقد.", d:"النهاردة: لو حاجة حصلت وقلقتك، اكتب أبسط تفسيرين محتملين وافحصهم قبل ما تفترض الأسوأ."},
+  en:{n:"Occam's razor", w:"A principle: the simplest explanation that fits the same facts is the one to start with, before any complicated one.", d:"Today: when something worries you, write the two simplest explanations and check them before assuming the worst."}
+},
+"bottleneck": {
+  ar:{n:"نظرية القيود", w:"من إيلي جولدرات: كل نظام بيمشي بسرعة أبطأ خطوة فيه، فتحسين أي حاجة تانية مش هيقصّر الوقت.", d:"النهاردة: خد روتين بيتأخر (الصبح، الخروج، المذاكرة) ولاقي أبطأ خطوة فيه وحسّنها هي بس."},
+  en:{n:"The theory of constraints", w:"From Eliyahu Goldratt: a system moves at the speed of its slowest step, so improving anything else does not shorten it.", d:"Today: take a routine that runs late (mornings, leaving the house, studying), find its slowest step and fix only that."}
+}
+,
+"mece": {
+  ar:{n:"تقسيم MECE", w:"من باربرا مينتو: قسّم المشكلة لخانات منفصلة عن بعض ومجتمعة بتغطي كل الحالات، من غير تكرار ولا نسيان.", d:"النهاردة: خد مصاريفك أو مهامك وقسّمها MECE، وتأكد إن مفيش حاجة في خانتين ولا حاجة من غير خانة."},
+  en:{n:"MECE", w:"From Barbara Minto: split a problem into parts that are mutually exclusive and collectively exhaustive, with no overlap and nothing missing.", d:"Today: split your spending or your tasks MECE and check nothing sits in two boxes or outside all of them."}
+},
+"firstprinciples": {
+  ar:{n:"المبادئ الأولى", w:"تفكك المشكلة لحقائق أساسية تعرفها بنفسك، وتبني الحل من جديد بدل ما تبدأ من كلام الناس والعُرف.", d:"النهاردة: خد قرار بتاخده لأن «الناس بتعمل كده» وفككه لعناصره الحقيقية، وقارن الأرقام بنفسك."},
+  en:{n:"First principles", w:"Break a problem into basic facts you can verify yourself, then build the answer up again instead of starting from what everyone says.", d:"Today: take a choice you make because everyone does, break it into real components and compare the numbers yourself."}
+},
+"inversion": {
+  ar:{n:"التفكير العكسي", w:"بدل ما تسأل «إزاي أنجح؟» اسأل «إزاي أفشل؟» وابعد عن الأسباب دي، فتجنّب الفشل أسهل من مطاردة النجاح.", d:"النهاردة: اكتب 3 حاجات لو عملتها هتضمن إن هدفك يفشل، وشيلهم من خطتك."},
+  en:{n:"Inversion", w:"Instead of asking how to succeed, ask how to fail, then avoid those causes; avoiding failure is easier than chasing success.", d:"Today: write three things that would guarantee your goal fails, then remove them from your plan."}
+},
+"pareto": {
+  ar:{n:"مبدأ باريتو 80/20", w:"في أغلب الأنظمة نسبة صغيرة من الأسباب (حوالي 20%) بتنتج معظم النتيجة (حوالي 80%).", d:"النهاردة: في شغلك أو مذاكرتك، حدد الـ20% اللي بتجيب معظم النتيجة وابدأ بيها."},
+  en:{n:"The Pareto principle (80/20)", w:"In most systems a small share of causes, around 20%, produces most of the result, around 80%.", d:"Today: in your work or study, find the 20% that produces most of the result and start there."}
+},
+"ev": {
+  ar:{n:"القيمة المتوقعة", w:"تحسب كل نتيجة محتملة مضروبة في احتمالها وتجمعهم، فتقارن الخيارات بالمتوسط مش بأحسن أو أسوأ حالة.", d:"النهاردة: خد قرار محتار فيه واكتب الاحتمالات والنتايج، واضرب واجمع، وشوف الأرقام بتقول إيه."},
+  en:{n:"Expected value", w:"Multiply each possible outcome by its chance and add them up, so you compare options by their average, not by the best or worst case.", d:"Today: take a decision you are stuck on, list the outcomes and their chances, multiply, add, and see what the numbers say."}
+},
+"twowaydoor": {
+  ar:{n:"قرارات الباب ذي الاتجاهين", w:"قرار تقدر ترجع فيه بكلفة قليلة غير قرار مش بيرجع، وكل واحد محتاج سرعة ووقت مختلفين.", d:"النهاردة: صنّف قرار معلّق عندك: سهل الرجوع فيه؟ خده في 10 دقايق. مش بيرجع؟ خدله وقت بحث أطول."},
+  en:{n:"Two-way door decisions", w:"A decision you can undo cheaply deserves speed; one you cannot undo deserves more care. They are different kinds of decision.", d:"Today: label a decision you are stuck on: easy to undo, decide it in ten minutes; hard to undo, give it real research time."}
+},
+"decompose": {
+  ar:{n:"تفكيك المشكلة", w:"المشكلة الكبيرة مش قابلة للتنفيذ كخطوة واحدة، لكن قابلة للتقسيم لمهام صغيرة كل واحدة ليها أول خطوة واضحة.", d:"النهاردة: خد أكبر مهمة عندك وقسّمها لمهام تخلص كل واحدة في جلسة واحدة، وابدأ أصغرها."},
+  en:{n:"Problem decomposition", w:"A big problem cannot be executed as one step, but it can be split into smaller tasks, each with a clear first step.", d:"Today: take your biggest task, split it into pieces that each fit one sitting, and start with the smallest."}
+},
+"decisionmatrix": {
+  ar:{n:"مصفوفة المفاضلة", w:"تكتب المعايير، وتدي كل معيار وزن يعكس أهميته، وتقيّم كل خيار، وتضرب وتجمع، فالقرار يبقى واضح ودفاعه سهل.", d:"النهاردة: خد قرار بتلف حوله (شقة، موبايل، كورس) واعمله في جدول 3 معايير × 3 خيارات."},
+  en:{n:"The weighted decision matrix", w:"List the criteria, weight each by how much it matters, score each option, multiply and add, and the choice becomes clear and defensible.", d:"Today: take a decision you keep circling (a flat, a phone, a course) and lay it out as three criteria by three options."}
+},
+"steelman": {
+  ar:{n:"تقوية الحجة المقابلة", w:"عكس مهاجمة النسخة الضعيفة من رأي الطرف التاني: تصيغ رأيه في أقوى صورة، ولو حجتك لسه صامدة يبقى قرارك سليم.", d:"النهاردة: في خلاف عندك، اكتب حجة الطرف التاني بأقوى شكل ممكن، وبعدين رد."},
+  en:{n:"Steelmanning", w:"The opposite of attacking a weak version of the other side: state their case in its strongest form, and if your case still holds, your decision is sound.", d:"Today: in a disagreement, write the other person's case at its strongest before you answer it."}
+},
+"fishbone": {
+  ar:{n:"رسمة عظمة السمكة", w:"من كاورو إيشيكاوا: تحط المشكلة في الراس وتفرّع الأسباب المحتملة على فروع (ناس، طريقة، أدوات، بيئة) عشان تشوف الصورة كاملة.", d:"النهاردة: ارسمها لمشكلة بتتكرر عندك، وفرّع كل سبب محتمل قبل ما تحكم."},
+  en:{n:"The fishbone diagram", w:"From Kaoru Ishikawa: put the problem at the head and branch possible causes (people, method, tools, environment) so you see the whole picture.", d:"Today: draw one for a problem that keeps repeating, branching every possible cause before you decide."}
+},
+"mvp": {
+  ar:{n:"أصغر نسخة قابلة للتجربة", w:"تبدأ بأقل شكل ينفع تجرب بيه الفكرة الحقيقية وتاخد رد فعل من ناس حقيقيين، بدل تخطيط طويل قبل أي معلومة.", d:"النهاردة: لو عندك فكرة مشروع، اعمل أصغر نسخة تنفع تعرضها على 5 أشخاص النهاردة أو بكرة."},
+  en:{n:"The minimum viable version", w:"Start with the smallest thing that lets real people react to the real idea, instead of long planning before any evidence.", d:"Today: if you have a business idea, build the smallest version you can put in front of five people today or tomorrow."}
+},
+"irontriangle": {
+  ar:{n:"مثلث القيود", w:"الوقت والتكلفة والنطاق مربوطين ببعض: تقدر تثبّت اتنين بس، والتالت لازم يتظبط.", d:"النهاردة: في أي خطة عندك، حدد اللي ثابت فيها (الميعاد أو الميزانية) وقلل النطاق بدل ما تضغط على نفسك."},
+  en:{n:"The iron triangle", w:"Time, cost and scope are linked: you can fix two of them, and the third has to move.", d:"Today: in any plan, name what is fixed (the date or the budget) and cut scope instead of squeezing yourself."}
+}
+
+};
+
+/* one specific action for each day of the 7-day plan (distinct from the card's "today" line) */
+var PLAN_ACTIONS = {
+"fivewhys":{ar:"النهاردة: خد مشكلة واحدة ضايقتك، واكتب لها 5 «ليه» لحد ما تلاقي سبب تقدر تغيّره انت.",en:"Today: take one thing that annoyed you and write five whys until you find a cause you can change."},
+"twominute":{ar:"النهاردة: خلّص أسرع 3 حاجات أقل من دقيقتين قبل أي حاجة تانية في يومك.",en:"Today: clear the three quickest under-two-minute items before anything else."},
+"eisenhower":{ar:"النهاردة: اكتب مهامك في أربع خانات، وامسح خانة «لا مهم ولا عاجل» بالكامل.",en:"Today: sort your tasks into four boxes, then delete the not-important-not-urgent box."},
+"braindump":{ar:"النهاردة: قبل النوم اكتب كل حاجة في دماغك على ورقة، واختار 3 بس لبكرة.",en:"Today: before bed, write everything on your mind on paper and pick only three for tomorrow."},
+"oppcost":{ar:"النهاردة: في أول قرار تاخده، اكتب سطر واحد: «أنا بتخلى عن ...».",en:"Today: on your first decision, write one line naming what you give up for it."},
+"hanlon":{ar:"النهاردة: أول مرة حد يضايقك، اسأل سؤال بريء واحد قبل ما تحكم على نيته.",en:"Today: the first time someone upsets you, ask one harmless question before judging their intent."},
+"timebox":{ar:"النهاردة: حدد 25 دقيقة لمهمة بتأجلها، ومتفتحش غيرها لحد ما المؤقت يرن.",en:"Today: give one postponed task 25 minutes and open nothing else until the timer rings."},
+"premortem":{ar:"النهاردة: خد حاجة عندك الأسبوع الجاي، واكتب 5 أسباب ممكن تفشّلها، وعالج واحد منهم.",en:"Today: take something coming next week, write five reasons it could fail, and fix one."},
+"ten1010":{ar:"النهاردة: قبل أي رد وانت متضايق، اكتبه في المسودة واستنى 10 دقايق قبل ما تبعته.",en:"Today: before replying while upset, write it as a draft and wait ten minutes before sending."},
+"backwards":{ar:"النهاردة: خد موعد عندك بكرة، واكتب بالعكس الساعة اللي لازم تتحرك فيها.",en:"Today: take tomorrow's appointment and work backwards to the time you must leave."},
+"occam":{ar:"النهاردة: أول حاجة تقلقك، اكتب أبسط تفسيرين ليها وافحصهم قبل أي تفسير تاني.",en:"Today: for the first thing that worries you, write the two simplest explanations and check them first."},
+"bottleneck":{ar:"النهاردة: قيس روتينك الصباحي بالدقايق، وحدد أبطأ خطوة فيه، وحسّنها هي بس.",en:"Today: time your morning routine, find its slowest step, and improve only that."},
+"mece":{ar:"النهاردة: قسّم مصاريف الشهر لخانات منفصلة، وتأكد إن كل جنيه في خانة واحدة بس.",en:"Today: split this month's spending into separate boxes and check every pound sits in exactly one."},
+"firstprinciples":{ar:"النهاردة: خد قرار بتاخده بالعادة، واكتب مكوناته الحقيقية بالأرقام من غير رأي حد.",en:"Today: take a decision you make out of habit and write its real components in numbers."},
+"inversion":{ar:"النهاردة: اكتب 3 حاجات لو عملتها هتضمن فشل هدفك، وشيل واحدة منهم من خطتك.",en:"Today: write three things that would guarantee your goal fails, then remove one from your plan."},
+"pareto":{ar:"النهاردة: من قائمة مهامك، علّم الـ20% اللي هتعمل معظم الفرق، وابدأ بواحدة منهم.",en:"Today: mark the 20% of your tasks that will make most of the difference and start with one."},
+"ev":{ar:"النهاردة: خد قرار محتار فيه، واكتب نتيجتين محتملتين واحتمال كل واحدة، واضرب.",en:"Today: take a decision you are stuck on, write two outcomes with their chances, and multiply."},
+"twowaydoor":{ar:"النهاردة: قرار صغير مؤجل، خده في 10 دقايق من غير بحث، لأنه سهل الرجوع فيه.",en:"Today: take one small postponed decision in ten minutes without research, because it is reversible."},
+"decompose":{ar:"النهاردة: خد أكبر مهمة عندك وقسّمها لـ5 أجزاء، وابدأ أصغر جزء في 15 دقيقة.",en:"Today: split your biggest task into five parts and start the smallest for 15 minutes."},
+"decisionmatrix":{ar:"النهاردة: خد قرار بين خيارين، وقيّمه على 3 معايير بوزن، واجمع.",en:"Today: take a two-option decision and score both on three weighted criteria."},
+"steelman":{ar:"النهاردة: في أي خلاف، اكتب رأي الطرف التاني بأقوى صيغة قبل ما ترد.",en:"Today: in any disagreement, write the other side's case at its strongest before you answer."},
+"fishbone":{ar:"النهاردة: ارسم عظمة سمكة لمشكلة بتتكرر، وفرّع 3 أسباب في كل فرع.",en:"Today: draw a fishbone for a problem that keeps repeating, three causes per branch."},
+"mvp":{ar:"النهاردة: اعرض فكرتك على 5 أشخاص بأبسط شكل ممكن، وسجّل ردودهم.",en:"Today: put your idea in front of five people in its simplest form and note their answers."},
+"irontriangle":{ar:"النهاردة: في خطة عندك، حدد اللي ثابت فيها، وقلل النطاق بند واحد.",en:"Today: in one of your plans, name what is fixed and cut one item of scope."}
+};
+
+var TECH_LOGIC = {
+"diffpattern": {
+  ar:{n:"الفروق المتتابعة", w:"بدل ما تخمّن القاعدة من الأرقام نفسها، اطرح كل حد من اللي بعده وشوف الفروق بتكبر إزاي.", d:"النهاردة: في أي متتابعة أرقام تقابلك، اكتب الفروق بين الحدود قبل ما تخمّن القاعدة."},
+  en:{n:"Successive differences", w:"Instead of guessing the rule from the numbers themselves, subtract each term from the next and watch how the gaps change.", d:"Today: for any number sequence you meet, write the gaps between the terms before you guess the rule."}
+},
+"cases": {
+  ar:{n:"افتراض الحالات", w:"لما الاحتمالات قليلة، افترض كل احتمال لوحده واختبره؛ الاحتمال اللي يكسر الشروط يخرج لوحده.", d:"النهاردة: في أي لغز «مين عمل إيه»، اكتب الحالات الممكنة واحدة واحدة واشطب اللي بيتناقض."},
+  en:{n:"Case analysis", w:"When the possibilities are few, assume each one in turn and test it; the case that breaks the conditions eliminates itself.", d:"Today: in any who-did-what puzzle, write the possible cases one by one and cross out the one that contradicts."}
+},
+"drawit": {
+  ar:{n:"ارسمها", w:"الكلام المتراكم بيلخبط الذاكرة. لما ترسم أو تكتب السلسلة على سطر، العلاقات بتبان على طول.", d:"النهاردة: أول مشكلة فيها ترتيب أو علاقات، ارسمها على ورق بدل ما تفكر فيها وانت ماشي."},
+  en:{n:"Draw it", w:"Piled-up wording overloads memory. Once you draw it or write the chain on one line, the relationships show themselves.", d:"Today: for the first problem with an order or relationships in it, draw it on paper instead of holding it in your head."}
+},
+"counting": {
+  ar:{n:"مبدأ العد", w:"لو الاختيارات مستقلة، اضرب عدد كل اختيار في التاني. ولو بتعد أزواج، اقسم على 2 لأن كل زوج محسوب مرتين.", d:"النهاردة: أي حاجة بتعدّ فيها احتمالات، اكتبها كضرب مش كجمع."},
+  en:{n:"The counting principle", w:"If the choices are independent, multiply them. If you are counting pairs, divide by two because each pair gets counted twice.", d:"Today: any count of possibilities, write it as a multiplication instead of an addition."}
+},
+"sanity": {
+  ar:{n:"جرّب حالة صغيرة", w:"قبل ما تعتمد على قاعدة، جرّبها على أصغر مثال ممكن. لو نفعت في الصغير وانت فاهم ليه، تثق فيها في الكبير.", d:"النهاردة: أي حساب بتثق فيه، جرّبه على أرقام صغيرة قبل ما تقرر عليه."},
+  en:{n:"Test a small case", w:"Before you trust a rule, run it on the smallest example you can. If it holds there and you see why, trust it on the big one.", d:"Today: any calculation you are about to rely on, try it with small numbers first."}
+},
+"eliminate": {
+  ar:{n:"الاستبعاد", w:"لو الخيارات محدودة، ابدأ بشطب المستحيل. اللي يفضل بعد الشطب هو الإجابة، حتى لو مش مبهر.", d:"النهاردة: في أي اختيار، اشطب المستحيل الأول بدل ما تدور على الأفضل."},
+  en:{n:"Process of elimination", w:"When the options are limited, start by crossing out the impossible. What survives is the answer, even if it does not feel clever.", d:"Today: in any choice in front of you, cross out the impossible option first instead of hunting for the best one."}
+},
+"rewrite": {
+  ar:{n:"أعد صياغة الشرط", w:"أغلب الألغاز بتضللك في الصياغة مش في المنطق. أعد كتابة الشرط بكلماتك وبدقة، وهتلاقي الإجابة بقت واضحة.", d:"النهاردة: أي كلام مهم، أعد صياغته في سطر واحد بكلماتك قبل ما تعمل عليه."},
+  en:{n:"Restate the condition", w:"Most puzzles mislead you in the wording, not the logic. Rewrite the condition in your own words and the answer usually falls out.", d:"Today: take the most important thing you read, and restate its condition in one line of your own words."}
+},
+"contradiction": {
+  ar:{n:"البرهان بالتناقض", w:"افترض إن الكلام صح، واشتغل عليه لحد ما توصل لنتيجة مستحيلة. ساعتها تعرف إن الافتراض نفسه غلط.", d:"النهاردة: لو كلام حد مش مقنعك، افترضه صح وشوف بيوصل لفين بدل ما تجادل فيه."},
+  en:{n:"Proof by contradiction", w:"Assume the claim is true and follow it until you hit something impossible. That tells you the assumption itself was wrong.", d:"Today: when someone's claim does not convince you, assume it is true and follow it, instead of arguing about it."}
+},
+"grid": {
+  ar:{n:"جدول الاحتمالات", w:"ارسم جدول للأسماء في صف والخصائص في عمود، وعلّم «مستحيل» على كل اللي بتستبعده. الجدول بيقفل اللغز لوحده.", d:"النهاردة: أي لغز أو ترتيب معقد، اعمله جدول بدل ما تحاول تمسكه في دماغك."},
+  en:{n:"The logic grid", w:"Put the names along one side and the properties along the other, then mark each impossible cell. The grid closes the puzzle on its own.", d:"Today: for any tangled arrangement, build a small grid instead of holding it all in your head."}
+},
+"invariant": {
+  ar:{n:"ابحث عن الثابت", w:"في ألغاز كتير الشكل بيتغير بس فيه حاجة واحدة ثابتة. لو لقيتها، الحل بيبقى سطر واحد.", d:"النهاردة: في أي مشكلة بتتغير، اسأل نفسك: إيه اللي مش بيتغير مهما عملت؟"},
+  en:{n:"Find the invariant", w:"In many puzzles the shape keeps changing but one thing stays fixed. Find it and the answer becomes one line.", d:"Today: for a problem that keeps shifting, ask what does not change no matter what you do."}
+},
+"extremes": {
+  ar:{n:"جرّب الأطراف", w:"لو بتدور على أكبر أو أصغر قيمة، احسب الحالة القصوى بدل ما تحسب الوسط وتخمّن.", d:"النهاردة: في أي قرار بيدور على «أكتر» أو «أقل»، احسب الحالة القصوى الأول."},
+  en:{n:"Try the extremes", w:"When you are after a largest or smallest value, work the extreme case instead of averaging and guessing.", d:"Today: for any decision that turns on the most or the least, work out the extreme case first."}
+},
+"divideconquer": {
+  ar:{n:"فرّق تسُد", w:"قسّم المشكلة لمجموعات متساوية واستبعد أكبر قدر ممكن في كل خطوة. كده بتحل 9 كرات بوزنتين بدل 9.", d:"النهاردة: أي مهمة كبيرة أو بحث طويل، قسّمها نصين وابدأ بالنص اللي فيه الإجابة."},
+  en:{n:"Divide and conquer", w:"Split the problem into equal groups and rule out as much as possible at each step. That is how nine balls get solved in two weighings.", d:"Today: for a big task or a long search, cut it in half and start with the half that holds the answer."}
+}
+};
+var PLAN_ACTIONS_LOGIC = {
+"diffpattern":{ar:"النهاردة: خد أي أرقام قدامك (أسعار، تواريخ، عدادات) واكتب الفروق بينها على ورق.",en:"Today: take any numbers in front of you (prices, dates, counters) and write the gaps between them."},
+"cases":{ar:"النهاردة: خد قرار عائلي معلّق، واكتب حالاته الممكنة (اتنين أو تلاتة) واختبر كل واحدة.",en:"Today: take a pending family decision, write its two or three possible cases, and test each."},
+"drawit":{ar:"النهاردة: ارسم ترتيب مشاويرك أو خطة يومك على ورق قبل ما تبدأ.",en:"Today: draw your errands or your day's plan on paper before you start."},
+"counting":{ar:"النهاردة: عدّ احتمالات حاجة حقيقية عندك بالضرب (تركيبات، طرق، اختيارات) وتأكد من الرقم.",en:"Today: count the possibilities of something real by multiplying, and check the number."},
+"sanity":{ar:"النهاردة: خد رقم مهم في ميزانيتك وأعد حسابه بطريقة تانية للتأكد.",en:"Today: take one important number in your budget and recompute it a second way."},
+"eliminate":{ar:"النهاردة: خد قرار بين 3 خيارات، واشطب واحد منهم فوراً لأنه مستحيل.",en:"Today: take a three-option decision and cross one option out immediately as impossible."},
+"rewrite":{ar:"النهاردة: خد رسالة مهمة وصلتك، وأعد كتابة شرطها الأساسي في سطر واحد بكلماتك.",en:"Today: take an important message you received and rewrite its main condition in one line of your own words."},
+"contradiction":{ar:"النهاردة: خد رأي مخالف لرأيك، وافترضه صح، وشوف بيوصل لنتيجة مستحيلة ولا لأ.",en:"Today: take an opinion you disagree with, assume it is true, and see whether it leads somewhere impossible."},
+"grid":{ar:"النهاردة: اعمل جدول بسيط لقرار عندك: 3 خيارات في صف و3 معايير في عمود.",en:"Today: build a small grid for a decision: three options down one side, three criteria along the other."},
+"invariant":{ar:"النهاردة: في مشكلة بتتكرر عندك، اكتب الحاجة الوحيدة اللي مش بتتغير فيها.",en:"Today: for a problem that keeps repeating, write the one thing in it that never changes."},
+"extremes":{ar:"النهاردة: خد رقم بتدور على أقصى قيمة ليه، واحسبه بالحالة القصوى مش بالمتوسط.",en:"Today: take a number where you want the maximum, and work it out with the extreme case."},
+"divideconquer":{ar:"النهاردة: خد مهمة كبيرة وقسّمها 3 مجموعات، وابدأ بالمجموعة اللي فيها أهم جزء.",en:"Today: take a big task, split it into three groups, and start with the group holding the most important part."}
+};
+
+var TECH_FOCUS = {
+"target": {
+  ar:{n:"حدد هدفك قبل ما تدور", w:"الانتباه الانتقائي: لما تحدد بالظبط إيه اللي بتدوّر عليه قبل ما تبدأ، عينك بتوقف على اللي يشبهه بس.", d:"النهاردة: قبل أي بحث أو مراجعة، اكتب في سطر واحد إيه اللي بتدوّر عليه بالظبط."},
+  en:{n:"Name the target first", w:"Selective attention: decide exactly what you are looking for before you start, and your eye stops only at what matches it.", d:"Today: before any search or review, write one line naming exactly what you are looking for."}
+},
+"scan": {
+  ar:{n:"المسح المنهجي", w:"تمشي بالترتيب (سطر سطر أو عمود عمود) وتحط علامة على اللي خلصته، بدل القفز العشوائي اللي بيخليك تعيد وتفوّت.", d:"النهاردة: في أي قائمة طويلة، امشي بالترتيب وحط علامة على كل بند تخلصه."},
+  en:{n:"Systematic scanning", w:"Move in order, line by line or column by column, marking what you finish, instead of jumping around and both repeating and missing items.", d:"Today: on any long list, go in order and mark each item as you finish it."}
+},
+"chunking": {
+  ar:{n:"التقطيع", w:"تقسّم الكمية الكبيرة لمجموعات صغيرة وتتعامل مع كل مجموعة لوحدها، فمخك بيمسك جزء صغير بدل الكل.", d:"النهاردة: أي حاجة كبيرة بتعدّها أو بتقراها، قسّمها لمجموعات صغيرة وخلص مجموعة مجموعة."},
+  en:{n:"Chunking", w:"Break a large amount into small groups and handle each group on its own, so your mind holds a small piece instead of the whole.", d:"Today: anything big you are counting or reading, split it into small groups and finish one group at a time."}
+},
+"one": {
+  ar:{n:"حاجة واحدة في المرة", w:"التبديل بين المهام بيكلّف وقت وانتباه في كل نقلة، فالعمل على مهمة واحدة لحد نقطة توقف بيوفر الاتنين.", d:"النهاردة: اقفل كل حاجة مفتوحة (تابات، شات، موبايل) واشتغل على مهمة واحدة لحد ما تخلص جزء منها."},
+  en:{n:"One thing at a time", w:"Switching tasks costs time and attention at every switch, so working one task to a stopping point saves both.", d:"Today: close everything open (tabs, chat, phone) and work one task until a piece of it is done."}
+},
+"pause": {
+  ar:{n:"قفلة التحقق", w:"قبل التنفيذ أو التسليم، تقرا اللي عملته مرة كاملة بنفس ترتيب اللي هيقراه، فتظهر الأخطاء اللي مخك عدّاها وانت بتكتب.", d:"النهاردة: قبل أي إرسال أو تسليم، اقرا الشغل مرة كاملة من الأول للآخر."},
+  en:{n:"The verification pass", w:"Before you send or hand in, read the whole thing once in the order it will be read; the mistakes your mind skipped while writing show up.", d:"Today: before anything you send or hand in, read it once right through."}
+},
+"quiet": {
+  ar:{n:"شيل المشتت", w:"تغيير البيئة أقوى من مقاومة الإزعاج: لما المشتت يبعد عن متناول إيدك، عدد المرات اللي بيسحبك فيها بيقل لوحده.", d:"النهاردة: حط الموبايل في أوضة تانية لمدة 25 دقيقة واقفل الإشعارات قبل ما تبدأ."},
+  en:{n:"Remove the distraction", w:"Changing the environment beats resisting the noise: once the distraction is out of reach, it pulls you less on its own.", d:"Today: leave the phone in another room for 25 minutes and turn notifications off before you start."}
+},
+"pomodoro": {
+  ar:{n:"بلوك 25 دقيقة", w:"من فرانشيسكو شيريلو: تشتغل 25 دقيقة بتركيز كامل وتاخد 5 راحة. الانتباه بيرتفع لما يعرف إن له نهاية قريبة.", d:"النهاردة: شغّل مؤقت 25 دقيقة واشتغل على مهمة واحدة، وبعدها قوم من مكانك 5 دقايق."},
+  en:{n:"The 25-minute block", w:"From Francesco Cirillo: work 25 minutes fully focused, then take 5 off. Attention rises when it can see a nearby end.", d:"Today: set a 25-minute timer on one task, then stand up for five minutes."}
+},
+"code": {
+  ar:{n:"الترميز اللوني", w:"تدي كل نوع أو حالة لون ثابت، فالتمييز يحصل قبل ما تقرا الكلام: عينك بتلقط اللون الأول.", d:"النهاردة: لخّص قائمة مهامك بثلاثة ألوان: خلص، متأخر، لسه."},
+  en:{n:"Colour coding", w:"Give each type or state a fixed colour so the distinction happens before you read the words: the eye catches the colour first.", d:"Today: mark your task list in three colours: done, late, not yet."}
+},
+"order": {
+  ar:{n:"رتّب قبل ما تعد", w:"الترتيب بيجيب المتشابهات جنب بعض، فالتكرار والفرق يبانوا بعينك من غير ما تحفظ حاجة.", d:"النهاردة: قبل ما تعد أو تقارن حاجة، رتّبها (أبجدياً أو بالرقم) وشوف الفرق بيبان لوحده."},
+  en:{n:"Sort before you count", w:"Sorting puts the look-alikes side by side, so duplicates and differences show themselves without you memorising anything.", d:"Today: before counting or comparing anything, sort it (alphabetically or by number) and watch the difference appear."}
+}
+};
+var PLAN_ACTIONS_FOCUS = {
+"target":{ar:"النهاردة: قبل أي بحث، اكتب سطر واحد فيه إيه اللي بتدوّر عليه بالظبط.",en:"Today: before any search, write one line naming exactly what you are looking for."},
+"scan":{ar:"النهاردة: في أي قائمة طويلة، امشي بالترتيب وعلّم على كل بند تخلصه.",en:"Today: on any long list, go in order and tick each item as you finish it."},
+"chunking":{ar:"النهاردة: خد أي حاجة بتعدّها وقسّمها مجموعات صغيرة، وعدّ مجموعة مجموعة.",en:"Today: take anything you are counting and split it into small groups, counting one group at a time."},
+"one":{ar:"النهاردة: اقفل التابات والشات واشتغل على مهمة واحدة لحد ما تخلص جزء منها.",en:"Today: close the tabs and the chat and work one task until a piece of it is done."},
+"pause":{ar:"النهاردة: قبل ما تبعت أي حاجة، اقراها مرة كاملة من الأول للآخر.",en:"Today: before you send anything, read it once right through."},
+"quiet":{ar:"النهاردة: حط الموبايل في أوضة تانية 25 دقيقة واقفل الإشعارات.",en:"Today: leave the phone in another room for 25 minutes and switch notifications off."},
+"pomodoro":{ar:"النهاردة: شغّل مؤقت 25 دقيقة على مهمة واحدة، وبعدها قوم 5 دقايق.",en:"Today: run a 25-minute timer on one task, then stand up for five."},
+"code":{ar:"النهاردة: علّم قائمة مهامك بثلاثة ألوان: خلص، متأخر، لسه.",en:"Today: mark your task list in three colours: done, late, not yet."},
+"order":{ar:"النهاردة: رتّب أي قائمة عندك (أبجدياً أو بالرقم) وشوف إيه اللي هيبان لوحده.",en:"Today: sort one list you have (alphabetically or by number) and see what shows up by itself."}
+};
+
+var TECH_SPEED = {
+"roundadjust": {
+  ar:{n:"قرّب وعدّل", w:"قرّب أحد الرقمين لرقم سهل (زي 50 أو 100)، احسب بالساهل، وبعدين ارجّع الفرق.", d:"النهاردة: في أي جمع أو طرح سريع، قرّب لرقم سهل الأول وارجّع الفرق في الآخر."},
+  en:{n:"Round and adjust", w:"Round one number to something easy (50 or 100), do the easy sum, then put back the difference.", d:"Today: in any quick addition or subtraction, round to an easy number first and adjust at the end."}
+},
+"nine": {
+  ar:{n:"قاعدة التسعة", w:"الضرب في 9 = الضرب في 10 ناقص العدد مرة واحدة. 9×7 = 70 − 7.", d:"النهاردة: أي ضرب في 9، اضرب في 10 واطرح العدد، ومتحسبهاش بالطريقة الطويلة."},
+  en:{n:"The 9s rule", w:"Times 9 is times 10 minus the number once. 9 x 7 = 70 - 7.", d:"Today: any multiplication by 9, multiply by ten and subtract the number instead of working it out the long way."}
+},
+"maketen": {
+  ar:{n:"كمّل العشرة", w:"رتّب الأرقام بحيث تجمع اللي يكمّل 10 الأول، فالحمل على الذاكرة يقل والناتج يبان.", d:"النهاردة: في أي جمع فيه أرقام كتير، اجمع اللي يكمّل 10 الأول."},
+  en:{n:"Make ten first", w:"Reorder the numbers so the pairs that make ten go first; the load on memory drops and the total shows itself.", d:"Today: in any addition with several numbers, pair up what makes ten first."}
+},
+"estimate": {
+  ar:{n:"قدّر الأول", w:"قرّب الأرقام وشوف الناتج التقريبي قبل الحساب الدقيق، فتعرف الإجابة المعقولة وتلقط الغلط على طول.", d:"النهاردة: قبل أي حساب مهم، قدّر الناتج تقريباً، وبعدين احسب بالظبط وقارن."},
+  en:{n:"Estimate first", w:"Round the numbers and see the approximate answer before the exact one, so you know what is plausible and spot errors instantly.", d:"Today: before any calculation that matters, estimate the answer, then compute exactly and compare."}
+},
+"tens": {
+  ar:{n:"اشتغل بالعشرات", w:"النسب والقسمة على 10 أو 100 بتبقى سهلة، فتفكك النسبة لأجزاء من عشرة (10% + 5% = 15%).", d:"النهاردة: في أي نسبة مئوية، ابدأ بالـ10% وزوّد أو قلّل منها."},
+  en:{n:"Work in tens", w:"Percentages and division by 10 or 100 are easy, so split the rate into tens (10% plus 5% makes 15%).", d:"Today: for any percentage, start from 10% and build up or down from there."}
+},
+"doublehalf": {
+  ar:{n:"ضاعف ونصّف", w:"غيّر شكل المسألة بدل ما تحسبها: ×25 = ×100 ÷ 4، و×5 = ×10 ÷ 2، و×50 = ×100 ÷ 2.", d:"النهاردة: أي ضرب في 5 أو 25 أو 50، حوّله لضرب في 100 وقسمة سهلة."},
+  en:{n:"Double and halve", w:"Change the shape of the problem instead of grinding it: x25 is x100 / 4, x5 is x10 / 2, x50 is x100 / 2.", d:"Today: any multiplication by 5, 25 or 50, turn it into a times-100 and an easy division."}
+},
+"square5": {
+  ar:{n:"مربع المنتهي بـ5", w:"أي عدد ينتهي بـ5: اضرب الرقم اللي قبله في اللي بعده، وحط 25 في الآخر. 35² = 3×4 ثم 25 = 1225.", d:"النهاردة: أي رقم ينتهي بـ5 وعايز مربعه، استخدم القاعدة بدل الضرب الطويل."},
+  en:{n:"Squares ending in 5", w:"For any number ending in 5: multiply the digit before it by the next digit, then append 25. 35 squared = 3x4 then 25 = 1225.", d:"Today: for any number ending in 5, use the rule instead of long multiplication."}
+},
+"eleven": {
+  ar:{n:"الضرب في 11", w:"خد الرقمين على الأطراف وحط مجموعهما في النص: 23×11 = 2 (2+3) 3 = 253.", d:"النهاردة: أي ضرب في 11، حط مجموع الرقمين في النص بدل ما تحسبها بالطريقة الطويلة."},
+  en:{n:"Times eleven", w:"Keep the outer digits and put their sum in the middle: 23 x 11 = 2 (2+3) 3 = 253.", d:"Today: any multiplication by 11, drop the sum of the digits into the middle."}
+},
+"fraction": {
+  ar:{n:"حوّل لكسر", w:"النسب المئوية الشهيرة ليها كسور سهلة: 25% = ربع، 12.5% = ثُمن، 20% = خُمس. الكسر أسرع من النسبة.", d:"النهاردة: أي نسبة مئوية تقابلك، حوّلها لكسر بسيط الأول."},
+  en:{n:"Turn it into a fraction", w:"Common percentages have easy fractions: 25% is a quarter, 12.5% is an eighth, 20% is a fifth. The fraction is faster.", d:"Today: for any percentage you meet, convert it to a simple fraction first."}
+}
+};
+var PLAN_ACTIONS_SPEED = {
+"roundadjust":{ar:"النهاردة: في أول حساب سريع تعمله، قرّب لرقم سهل وارجّع الفرق.",en:"Today: on your first quick calculation, round to an easy number and adjust back."},
+"nine":{ar:"النهاردة: احسب 9 × أي رقم في دماغك بقاعدة ×10 ناقص العدد.",en:"Today: work out 9 times any number in your head using times-ten minus the number."},
+"maketen":{ar:"النهاردة: في أي جمع فيه أرقام كتير، ابدأ بالأزواج اللي بتكمّل 10.",en:"Today: in any addition with several numbers, start with the pairs that make ten."},
+"estimate":{ar:"النهاردة: قبل أي حساب مهم، قدّر الناتج الأول وبعدين احسبه بالظبط.",en:"Today: before a calculation that matters, estimate the answer, then compute it exactly."},
+"tens":{ar:"النهاردة: احسب أي نسبة مئوية بتبدأ من 10% وتزيد أو تقلّل منها.",en:"Today: work out any percentage by starting from 10% and building up or down."},
+"doublehalf":{ar:"النهاردة: حوّل أي ضرب في 5 أو 25 لضرب في 100 وقسمة سهلة.",en:"Today: turn any multiplication by 5 or 25 into a times-100 and an easy division."},
+"square5":{ar:"النهاردة: احسب مربع رقمين بينتهي كل واحد بـ5 بقاعدة الرقم × اللي بعده ثم 25.",en:"Today: square two numbers ending in 5 using the digit-times-next-digit rule and 25."},
+"eleven":{ar:"النهاردة: جرّب الضرب في 11 بقاعدة الرقمين على الأطراف والمجموع في النص.",en:"Today: try times-eleven with the outer digits and their sum in the middle."},
+"fraction":{ar:"النهاردة: حوّل 3 نسب مئوية تقابلك لكسر بسيط واحسبها بيه.",en:"Today: convert three percentages you meet into simple fractions and work them out that way."}
+};
+
+for (var __sk in TECH_SPEED) TECH[__sk] = TECH_SPEED[__sk];
+for (var __sp in PLAN_ACTIONS_SPEED) PLAN_ACTIONS[__sp] = PLAN_ACTIONS_SPEED[__sp];
+for (var __fk in TECH_FOCUS) TECH[__fk] = TECH_FOCUS[__fk];
+for (var __fp in PLAN_ACTIONS_FOCUS) PLAN_ACTIONS[__fp] = PLAN_ACTIONS_FOCUS[__fp];
+for (var __tk in TECH_LOGIC) TECH[__tk] = TECH_LOGIC[__tk];
+for (var __pk in PLAN_ACTIONS_LOGIC) PLAN_ACTIONS[__pk] = PLAN_ACTIONS_LOGIC[__pk];
+
+/* ================= Skillverse =================
+   Single-file Pi app. Sections: content (ar/en), i18n, app.
+   No backend, no analytics, no payments.
+   ============================================= */
+
+/* ---------- UI translation dictionary (every user-facing string lives here) ---------- */
+var I18N = {
+ar: {
+  brand:"سكيل فيرس", tagline:"صالة تدريب لعقلك، كل يوم",
+  navHome:"الرئيسية", navProgress:"التقدّم",
+  xpSr:"نقاط الخبرة", xpShort:"XP", streakShort:"يوم",
+  hello:"أهلاً، {name}", helloGuest:"أهلاً بك في سكيل فيرس",
+  statXp:"خبرة", statStreak:"سلسلة", statToday:"اليوم",
+  todayChallenges:"تحديات اليوم", challengesDone:"{n} من 4 مكتملة",
+  dailyNote:"كل تحدٍّ 10 أسئلة في نحو 5 دقائق، والمستويات تُفتح بالترتيب.",
+  start:"ابدأ", retry:"أعد المحاولة", done:"مكتمل", review:"مراجعة",
+  levelWord:"المستوى {n}", levelShort:"L{n}",
+  questionsCount:"{n} أسئلة", minutesCount:"نحو {n} دقائق",
+  locked:"مغلق", mastered:"مكتمل", current:"الآن",
+  bestScore:"أفضل نتيجة {s}/{t}",
+  sectionPaths:"مسار الأقسام", progressTitle:"تقدّمك",
+  progressSub:"كل شيء محفوظ على هذا الجهاز، بلا حساب وبلا إنترنت.",
+  streakTitle:"السلسلة", streakDays:"{n} يوماً متتابعاً", streakOne:"يوم واحد متتابع",
+  streakNone:"أكمل تحدياً واحداً اليوم لتبدأ سلسلتك.",
+  last7:"آخر 7 أيام", xpTotal:"إجمالي الخبرة", challengesPlayed:"تحديات مكتملة",
+  reset:"مسح التقدم", resetAsk:"هل تريد مسح كل تقدمك؟ لا يمكن التراجع عن هذا.",
+  piSignIn:"تسجيل الدخول بـ Pi", piSignOut:"خروج", piSigningIn:"جارٍ الدخول…",
+  piFail:"لم يكتمل تسجيل الدخول. افتح التطبيق داخل Pi Browser وحاول مرة أخرى.",
+  piNoSdk:"تسجيل الدخول بـ Pi يعمل داخل Pi Browser فقط. تقدمك محفوظ على هذا الجهاز.",
+  piAccount:"حساب Pi", guestName:"لاعب سكيل فيرس", langSwitch:"English", langName:"العربية",
+  qProgress:"سؤال {n} من {m}", qCorrectCount:"{n} صحيحة", qPick:"اختر إجابة واحدة",
+  correct:"إجابة صحيحة", wrong:"الإجابة الصحيحة: {a}", why:"لماذا؟",
+  next:"التالي", finish:"اعرض النتيجة", timeLeft:"الوقت {n} ث",
+  timeUp:"انتهى الوقت", exit:"خروج", exitAsk:"سيُلغى هذا التحدي. هل تريد الخروج؟",
+  arOnlyNote:"هذا المستوى متاح بالعربية فقط حتى الآن.",
+  resultGreat:"ممتاز", resultPass:"نجحت", resultFail:"قريب",
+  resultSubGreat:"أداء حاد وسريع. المستوى التالي في انتظارك.",
+  resultSubPass:"أكملت التحدي وفتحت المستوى التالي.",
+  resultSubFail:"تحتاج {n} إجابات صحيحة من {t} لفتح المستوى التالي. جرّب غداً.",
+  resultSubMastered:"كل مستويات هذا القسم مكتملة. هذه مراجعة تحفظ مهارتك حادة.",
+  resultLevelUp:"فتحت المستوى {n}: {title}",
+  resultMastered:"أتممت كل مستويات {section}",
+  resultXp:"خبرة", resultStreak:"سلسلة", resultScore:"النتيجة", outOf:"من {t}",
+  resultNoXp:"لا خبرة إضافية اليوم لهذا القسم، لكن محاولتك محسوبة.",
+  resultRetryNote:"محاولة إضافية اليوم: لا خبرة إضافية، والنتيجة تُحفظ إذا كانت أفضل.",
+  cardTitle:"بطاقة المهارة", cardHint:"احفظ الصورة وشاركها", download:"تحميل الصورة",
+  cardName:"الاسم", cardSection:"القسم", cardLevel:"المستوى", cardScore:"النتيجة",
+  cardStreak:"السلسلة", cardDays:"يوم", cardFooter:"سكيل فيرس · تدريب يومي للعقل",
+  cardFile:"skillverse",
+  home:"الرئيسية", nextLevel:"المستوى التالي", again:"تحدٍّ آخر",
+  techLabel:"التقنية",
+  profileTitle:"ملف مهارتك", profileStrong:"أقوى مستوى", profileWeak:"أضعف مستوى",
+  profileOf:"{s} من {t}", profileUntried:"لسه ما جربتهوش",
+  profilePlanTitle:"خطة 7 أيام لرفع {level}",
+  profileNote:"الخطة مبنية على تقنيات المستوى الأضعف: خطوة صغيرة كل يوم.",
+  weekday:["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"],
+  months:["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"],
+  dayInit:["أحد","اثن","ثلا","أرب","خمي","جمع","سبت"],
+  howTitle:"كيف يعمل", how1:"تحدٍّ واحد لكل قسم كل يوم: 10 أسئلة في نحو 5 دقائق.",
+  how2:"كل إجابة صحيحة تساوي 10 نقاط خبرة، وفتح المستوى التالي يحتاج 7 إجابات صحيحة.",
+  how3:"أكمل تحدياً واحداً كل يوم لتحافظ على سلسلتك.",
+  optLetters:["A","B","C","D"],
+  digits:"latin"
+},
+en: {
+  brand:"Skillverse", tagline:"A daily gym for your brain",
+  navHome:"Home", navProgress:"Progress",
+  xpSr:"experience points", xpShort:"XP", streakShort:"days",
+  hello:"Hi, {name}", helloGuest:"Welcome to Skillverse",
+  statXp:"XP", statStreak:"streak", statToday:"today",
+  todayChallenges:"Today's challenges", challengesDone:"{n} of 4 done",
+  dailyNote:"Each challenge is 10 questions in about 5 minutes, and levels unlock in order.",
+  start:"Start", retry:"Try again", done:"Done", review:"Review",
+  levelWord:"Level {n}", levelShort:"L{n}",
+  questionsCount:"{n} questions", minutesCount:"about {n} minutes",
+  locked:"Locked", mastered:"Mastered", current:"Now",
+  bestScore:"Best {s}/{t}",
+  sectionPaths:"Section paths", progressTitle:"Your progress",
+  progressSub:"Everything is saved on this device. No account, no internet needed.",
+  streakTitle:"Streak", streakDays:"{n}-day streak", streakOne:"1-day streak",
+  streakNone:"Finish one challenge today to start your streak.",
+  last7:"Last 7 days", xpTotal:"Total XP", challengesPlayed:"Challenges finished",
+  reset:"Reset progress", resetAsk:"Clear all your progress? This cannot be undone.",
+  piSignIn:"Sign in with Pi", piSignOut:"Sign out", piSigningIn:"Signing in…",
+  piFail:"Sign-in did not complete. Open the app inside Pi Browser and try again.",
+  piNoSdk:"Pi sign-in works only inside Pi Browser. Your progress is saved on this device.",
+  piAccount:"Pi account", guestName:"Skillverse player", langSwitch:"العربية", langName:"English",
+  qProgress:"Question {n} of {m}", qCorrectCount:"{n} correct", qPick:"Pick one answer",
+  correct:"Correct", wrong:"The answer is: {a}", why:"Why?",
+  next:"Next", finish:"See result", timeLeft:"{n}s left",
+  timeUp:"Time's up", exit:"Exit", exitAsk:"This challenge will be dropped. Leave?",
+  arOnlyNote:"This level is Arabic-only for now.",
+  resultGreat:"Excellent", resultPass:"Level cleared", resultFail:"Close",
+  resultSubGreat:"Sharp and quick. The next level is waiting.",
+  resultSubPass:"Challenge cleared, and the next level is open.",
+  resultSubFail:"You need {n} correct of {t} to open the next level. Try again tomorrow.",
+  resultSubMastered:"Every level in this section is done. This is a review to keep it sharp.",
+  resultLevelUp:"Level {n} unlocked: {title}",
+  resultMastered:"You finished every level in {section}",
+  resultXp:"XP", resultStreak:"Streak", resultScore:"Score", outOf:"of {t}",
+  resultNoXp:"No extra XP for this section today, but your attempt counts.",
+  resultRetryNote:"Extra attempt today: no extra XP, and your best score is kept.",
+  cardTitle:"Skill card", cardHint:"Save the image and share it", download:"Download image",
+  cardName:"Name", cardSection:"Section", cardLevel:"Level", cardScore:"Score",
+  cardStreak:"Streak", cardDays:"days", cardFooter:"Skillverse · a daily brain gym",
+  cardFile:"skillverse",
+  home:"Home", nextLevel:"Next level", again:"Another challenge",
+  techLabel:"The technique",
+  profileTitle:"Your skill profile", profileStrong:"Strongest level", profileWeak:"Weakest level",
+  profileOf:"{s} of {t}", profileUntried:"Not tried yet",
+  profilePlanTitle:"7-day plan to raise {level}",
+  profileNote:"The plan uses the weakest level's techniques, one small action a day.",
+  weekday:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+  months:["January","February","March","April","May","June","July","August","September","October","November","December"],
+  dayInit:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],
+  howTitle:"How it works", how1:"One challenge per section each day: 10 questions in about 5 minutes.",
+  how2:"Each correct answer is 10 XP, and 7 correct answers open the next level.",
+  how3:"Finish one challenge every day to keep your streak.",
+  optLetters:["A","B","C","D"],
+  digits:"latin"
+}
+};
+
+/* ---------- sections ---------- */
+var SECTIONS = [
+  {id:"logic", icon:"logic", timed:0,
+   name:{ar:"التفكير المنطقي", en:"Logic"},
+   desc:{ar:"ألغاز منطق وتقنيات استنتاج", en:"Logic puzzles and deduction"},
+   levels:[
+     {title:{ar:"أنماط وألغاز", en:"Patterns and puzzles"}},
+     {title:{ar:"استنتاج أعمق", en:"Deeper deduction"}}
+   ]},
+  {id:"focus", icon:"focus", timed:0,
+   name:{ar:"التركيز", en:"Focus"},
+   desc:{ar:"انتباه وتقنيات مسح", en:"Attention and scanning"},
+   levels:[
+     {title:{ar:"انتباه يومي", en:"Everyday attention"}},
+     {title:{ar:"تركيز تحت الضغط", en:"Focus under pressure"}}
+   ]},
+  {id:"speed", icon:"speed", timed:15,
+   name:{ar:"السرعة", en:"Speed"},
+   desc:{ar:"حساب سريع بتقنيات", en:"Fast arithmetic techniques"},
+   levels:[
+     {title:{ar:"حساب خاطف", en:"Lightning arithmetic"}},
+     {title:{ar:"تحت الضغط", en:"Under pressure"}}
+   ]},
+  {id:"solve", icon:"solve", timed:0,
+   name:{ar:"حل المشاكل", en:"Problem solving"},
+   desc:{ar:"تقنيات تفكير حقيقية", en:"Real thinking techniques"},
+   levels:[
+     {title:{ar:"حياة يومية", en:"Everyday life"}},
+     {title:{ar:"قرارات ومشاريع", en:"Decisions and projects"}}
+   ]}
+];
+var QS_PER_CHALLENGE = 10;
+
+/* ================= app core: language, state, Pi, routing ================= */
+var CONTENT = {ar: CONTENT_AR, en: CONTENT_EN};
+var LANG_KEY = "skillverse_lang", KEY = "skillverse_v1", PI_KEY = "skillverse_pi";
+var PI_SANDBOX = true;
+
+var LANG = "ar";
+try { var savedLang = localStorage.getItem(LANG_KEY); if (savedLang === "en" || savedLang === "ar") LANG = savedLang; } catch (e) {}
+
+function T() { return I18N[LANG] || I18N.ar; }
+function t(k, vars) {
+  var s = T()[k];
+  if (s === undefined || s === null) s = I18N.ar[k] !== undefined ? I18N.ar[k] : k;
+  if (vars && typeof s === "string") {
+    for (var v in vars) s = s.split("{" + v + "}").join(vars[v]);
+  }
+  return s;
+}
+function L(o) { return (o && (o[LANG] || o.ar)) || ""; }   /* localized object field */
+function E(s) {
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c];
+  });
+}
+function secById(id) { for (var i = 0; i < SECTIONS.length; i++) if (SECTIONS[i].id === id) return SECTIONS[i]; return null; }
+function lvlTitle(sec, n) { var lv = sec.levels[n - 1]; return lv ? L(lv.title) : ""; }
+
+function applyLang() {
+  document.documentElement.lang = LANG;
+  document.documentElement.dir = LANG === "ar" ? "rtl" : "ltr";
+  try { localStorage.setItem(LANG_KEY, LANG); } catch (e) {}
+  var b = document.getElementById("brandName"); if (b) b.textContent = t("brand");
+  var nl = document.getElementById("navHome"); if (nl) nl.textContent = t("navHome");
+  var np = document.getElementById("navProgress"); if (np) np.textContent = t("navProgress");
+  var lb = document.getElementById("langBtn"); if (lb) { lb.textContent = LANG === "ar" ? "EN" : "ع"; lb.setAttribute("aria-label", t("langSwitch")); }
+  var xs = document.getElementById("xpLbl"); if (xs) xs.textContent = t("xpShort");
+  var mt = document.querySelector('meta[name="theme-color"]'); if (mt) mt.setAttribute("content", cssv("--bg"));
+  document.title = LANG === "ar" ? "سكيل فيرس · Skillverse" : "Skillverse · سكيل فيرس";
+}
+function toggleLang() {
+  LANG = LANG === "ar" ? "en" : "ar";
+  applyLang();
+  if (QZ) { QZ = null; }
+  R();
+}
+
+/* ---------- state ---------- */
+var DEFAULT_STATE = function () {
+  var lv = {}, best = {}, plays = {};
+  SECTIONS.forEach(function (s) { lv[s.id] = 1; best[s.id] = [0, 0]; plays[s.id] = [0, 0]; });
+  return {xp: 0, streak: 0, last: "", days: {}, lvl: lv, best: best, plays: plays};
+};
+function loadState() {
+  var d = DEFAULT_STATE();
+  try {
+    var raw = JSON.parse(localStorage.getItem(KEY) || "{}");
+    if (raw && typeof raw === "object") {
+      if (typeof raw.xp === "number") d.xp = raw.xp;
+      if (typeof raw.streak === "number") d.streak = raw.streak;
+      if (typeof raw.last === "string") d.last = raw.last;
+      if (raw.days && typeof raw.days === "object") d.days = raw.days;
+      if (raw.lvl && typeof raw.lvl === "object") for (var k in d.lvl) if (typeof raw.lvl[k] === "number") d.lvl[k] = raw.lvl[k];
+      if (raw.best && typeof raw.best === "object") for (var j in d.best) if (Array.isArray(raw.best[j])) d.best[j] = [raw.best[j][0] || 0, raw.best[j][1] || 0];
+      if (raw.plays && typeof raw.plays === "object") for (var p2 in d.plays) if (Array.isArray(raw.plays[p2])) d.plays[p2] = [raw.plays[p2][0] || 0, raw.plays[p2][1] || 0];
+    }
+  } catch (e) {}
+  return d;
+}
+var S = loadState();
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+
+function pad2(n) { return (n < 10 ? "0" : "") + n; }
+function dateKey(d) { return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
+function todayKey() { return dateKey(new Date()); }
+function yesterdayKey() { var d = new Date(); d.setDate(d.getDate() - 1); return dateKey(d); }
+function dayRec(k) { return (S.days[k || todayKey()]) || {}; }
+function prettyDate(d) {
+  return t("weekday")[d.getDay()] + " " + d.getDate() + " " + t("months")[d.getMonth()];
+}
+function playedCount() {
+  var n = 0;
+  for (var k in S.days) n += Object.keys(S.days[k]).length;
+  return n;
+}
+
+/* ---------- Pi Network ---------- */
+var PI_READY = false, PI_INIT = null, PI_ERR = "", PI_BUSY = false;
+function piRead() {
+  try {
+    var u = JSON.parse(localStorage.getItem(PI_KEY) || "null");
+    return u && u.uid && u.username ? {uid: String(u.uid), username: String(u.username)} : null;
+  } catch (e) { return null; }
+}
+function piWrite(u) { try { localStorage.setItem(PI_KEY, JSON.stringify({uid: u.uid, username: u.username})); } catch (e) {} }
+function piForget() { try { localStorage.removeItem(PI_KEY); } catch (e) {} }
+function piUser() { return piRead(); }
+function onIncompletePaymentFound(p) { try { console.log("[Pi] incomplete payment ignored", (p && p.identifier) || ""); } catch (e) {} }
+
+(function piStart() {
+  if (typeof window === "undefined" || !window.Pi || typeof window.Pi.init !== "function") return;
+  try {
+    PI_INIT = window.Pi.init({version: "2.0", sandbox: PI_SANDBOX});
+    if (PI_INIT && typeof PI_INIT.catch === "function") PI_INIT.catch(function (e) { console.warn("[Pi] init failed", e); });
+    PI_READY = true;
+  } catch (e) { console.warn("[Pi] init failed", e); PI_READY = false; }
+})();
+
+function piSignIn() {
+  PI_ERR = "";
+  if (!PI_READY || !window.Pi || typeof window.Pi.authenticate !== "function") {
+    PI_ERR = t("piNoSdk");
+    R();
+    return;
+  }
+  PI_BUSY = true;
+  R();
+  var inPi = /PiBrowser/i.test(navigator.userAgent || ""), settled = false;
+  var guard = setTimeout(function () {
+    if (settled) return;
+    settled = true; PI_BUSY = false;
+    PI_ERR = t("piFail");
+    R();
+  }, inPi ? 60000 : 20000);
+  Promise.resolve(PI_INIT).catch(function () {}).then(function () {
+    return window.Pi.authenticate(["username"], onIncompletePaymentFound);
+  }).then(function (a) {
+    settled = true; clearTimeout(guard); PI_BUSY = false;
+    var u = a && a.user;
+    if (!u || !u.uid || !u.username) throw new Error("no user in auth result");
+    piWrite({uid: u.uid, username: u.username});
+    PI_ERR = "";
+    R();
+  }).catch(function (e) {
+    settled = true; clearTimeout(guard); PI_BUSY = false;
+    console.warn("[Pi] sign-in failed", e);
+    PI_ERR = t("piFail");
+    R();
+  });
+}
+function piSignOut() { piForget(); PI_ERR = ""; R(); }
+
+/* ---------- icons ---------- */
+var ICO = {
+  spark: '<path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/>',
+  check: '<path d="M20 6.5 9.5 17 4 11.5"/>',
+  x: '<path d="M6 6l12 12M18 6 6 18"/>',
+  lock: '<rect x="4.5" y="10" width="15" height="10.5" rx="2.5"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/>',
+  arrow: '<path d="M9 6l6 6-6 6"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><path d="M12 7.6h.01"/>',
+  user: '<circle cx="12" cy="8" r="3.6"/><path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"/>',
+  download: '<path d="M12 4v11"/><path d="M7.5 11 12 15.5 16.5 11"/><path d="M5 19.5h14"/>',
+  up: '<path d="M12 19V5"/><path d="M6 11l6-6 6 6"/>',
+  logic: '<circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M8 7.4 10.6 16M16 7.4 13.4 16M8.2 6h7.6"/>',
+  focus: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>',
+  speed: '<path d="M13 2.5 5.5 13.5H11l-1 8 8-11.5h-5.5z"/>',
+  solve: '<rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><path d="M16.75 13.5v6.5M13.5 16.75H20"/>'
+};
+function ic(n) { return '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + (ICO[n] || "") + "</svg>"; }
+
+/* ---------- routing ---------- */
+var V = "home", QZ = null, RES = null, TMR = null;
+function go(v) { V = v; R(); }
+function R() {
+  if (TMR) { clearInterval(TMR); TMR = null; }
+  var host = document.getElementById("a");
+  if (!host) return;
+  var html = "";
+  if (V === "home") html = vHome();
+  else if (V === "progress") html = vProgress();
+  else if (V === "quiz") html = vQuiz();
+  else if (V === "result") html = vResult();
+  else html = vHome();
+  host.innerHTML = html;
+  document.getElementById("xpv").textContent = S.xp;
+  document.getElementById("streakv").textContent = S.streak;
+  var b = document.querySelectorAll("nav button");
+  for (var i = 0; i < b.length; i++) {
+    var on = b[i].getAttribute("data-t") === V;
+    b[i].classList.toggle("on", on);
+    if (on) b[i].setAttribute("aria-current", "page"); else b[i].removeAttribute("aria-current");
+  }
+  window.scrollTo(0, 0);
+  if (V === "quiz") afterQuizRender();
+  if (V === "result") afterResultRender();
+}
+
+/* ---------- home ---------- */
+function piBlock() {
+  var u = piUser();
+  var h = '<div class="pi">';
+  if (u) {
+    h += '<span class="pi-who">' + ic("user") + '<b>' + E(u.username) + "</b></span>" +
+         '<button type="button" class="btn alt sm" onclick="piSignOut()">' + E(t("piSignOut")) + "</button>";
+  } else {
+    h += '<button type="button" class="btn sm" id="piIn" onclick="piSignIn()"' + (PI_BUSY ? " disabled" : "") + ">" +
+         (PI_BUSY ? E(t("piSigningIn")) : "π " + E(t("piSignIn"))) + "</button>";
+  }
+  h += "</div>";
+  if (!PI_READY && !u) h += '<p class="pi-hint">' + E(t("piNoSdk")) + "</p>";
+  if (PI_ERR) h += '<p class="pi-err" role="status">' + E(PI_ERR) + "</p>";
+  return h;
+}
+function dotsFor(sec) {
+  var lvl = S.lvl[sec.id], shown = Math.min(lvl, sec.levels.length), h = '<span class="ch-dots" aria-hidden="true">';
+  for (var i = 1; i <= sec.levels.length; i++) {
+    h += "<i class=\"" + (i < lvl ? "on" : (i === shown ? "now" : "")) + "\"></i>";
+  }
+  return h + "</span>";
+}
+function challengeCard(sec) {
+  var rec = dayRec()[sec.id];
+  var lvl = Math.min(S.lvl[sec.id], sec.levels.length);
+  var mastered = S.lvl[sec.id] > sec.levels.length;
+  var meta = t("levelWord", {n: lvl}) + " \u00b7 " + lvlTitle(sec, lvl) + " \u00b7 " + L(sec.desc);
+  var pill = rec
+    ? '<span class="pill ok">' + ic("check") + rec.score + "/" + rec.total + "</span>"
+    : '<span class="pill go">' + E(t("start")) + "</span>";
+  return '<button type="button" class="ch' + (rec ? " done" : "") + '" style="--c:var(--sec-' + sec.id + ')" onclick="startQuiz(\'' + sec.id + '\')" ' +
+    'aria-label="' + E(L(sec.name) + " — " + (rec ? t("retry") : t("start"))) + '">' +
+    '<span class="ch-ic">' + ic(sec.icon) + "</span>" +
+    '<span class="ch-b"><span class="ch-t">' + E(L(sec.name)) + "</span>" +
+    '<span class="ch-m">' + E(meta) + (mastered ? " · " + E(t("review")) : "") + "</span>" + dotsFor(sec) + "</span>" +
+    pill + "</button>";
+}
+function daysStrip() {
+  var cells = "", now = new Date();
+  for (var i = 6; i >= 0; i--) {
+    var d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i);
+    var k = dateKey(d), on = S.days[k] && Object.keys(S.days[k]).length > 0;
+    cells += '<span class="day"><i class="' + (on ? "on" : "") + '" title="' + E(k) + '"></i><span>' + E(T().dayInit[d.getDay()]) + "</span></span>";
+  }
+  return '<div class="days">' + cells + "</div>";
+}
+function vHome() {
+  var u = piUser(), greet = u ? t("hello", {name: u.username}) : t("helloGuest");
+  var done = 0;
+  var rec = dayRec();
+  SECTIONS.forEach(function (s) { if (rec[s.id]) done++; });
+  var h = '<section class="hero">' +
+    '<p class="eyebrow">' + ic("spark") + E(t("tagline")) + "</p>" +
+    "<h1>" + E(greet) + "</h1>" +
+    '<p class="hero-date">' + E(prettyDate(new Date())) + "</p>" +
+    '<div class="stats">' +
+      '<div class="stat xp"><b>' + S.xp + '</b><span>' + E(t("statXp")) + "</span></div>" +
+      '<div class="stat fire"><b>' + S.streak + '</b><span>' + E(t("statStreak")) + "</span></div>" +
+      '<div class="stat today"><b>' + done + "/4</b><span>" + E(t("statToday")) + "</span></div>" +
+    "</div>" + piBlock() + "</section>";
+  h += '<h2 class="sec-title">' + E(t("todayChallenges")) + " · " + E(t("challengesDone", {n: done})) + "</h2>";
+  SECTIONS.forEach(function (s) { h += challengeCard(s); });
+  h += '<p class="note">' + ic("info") + "<span>" + E(t("dailyNote")) + "</span></p>";
+  h += '<h2 class="sec-title">' + E(t("streakTitle")) + "</h2>";
+  h += '<div class="card"><div class="kv"><span>' + E(S.streak === 0 ? t("streakNone") : t("last7")) + "</span><b>" + S.streak + "</b></div>" +
+    daysStrip() + "</div>";
+  h += '<h2 class="sec-title">' + E(t("howTitle")) + "</h2>" +
+    '<div class="card how">' +
+    "<p><b>01</b><span>" + E(t("how1")) + "</span></p>" +
+    "<p><b>02</b><span>" + E(t("how2")) + "</span></p>" +
+    "<p><b>03</b><span>" + E(t("how3")) + "</span></p></div>";
+  return h;
+}
+
+/* ---------- progress ---------- */
+function vProgress() {
+  var h = '<h1 class="page-t">' + E(t("progressTitle")) + '</h1><p class="sub">' + E(t("progressSub")) + "</p>";
+  /* last 7 days */
+  h += '<div class="card"><div class="kv"><span>' + E(S.streak === 0 ? t("streakNone") : t("last7")) + "</span><b>" + S.streak + "</b></div>" +
+    daysStrip() + "</div>";
+  h += '<div class="card"><div class="kv"><span>' + E(t("xpTotal")) + "</span><b>" + S.xp + "</b></div>" +
+    '<div class="kv"><span>' + E(t("challengesPlayed")) + "</span><b>" + playedCount() + "</b></div></div>";
+  h += '<h2 class="sec-title">' + E(t("sectionPaths")) + "</h2><div class=\"plist\">";
+  SECTIONS.forEach(function (sec) {
+    var lvl = S.lvl[sec.id];
+    h += '<div class="psec" style="--c:var(--sec-' + sec.id + ')"><div class="psec-h"><span class="ch-ic">' + ic(sec.icon) + "</span><b>" + E(L(sec.name)) + "</b></div>";
+    for (var n = 1; n <= sec.levels.length; n++) {
+      var state = n < lvl ? "mastered" : n === lvl ? "on" : "lock";
+      var best = S.best[sec.id][n - 1] || 0;
+      var right = n < lvl ? '<span class="pill ok">' + ic("check") + E(t("mastered")) + "</span>"
+        : n === lvl ? '<span class="pill" style="background:color-mix(in srgb,' + sec.color + ' 18%,transparent);color:' + sec.color + '">' + E(t("current")) + "</span>"
+        : '<span class="pill lock">' + ic("lock") + E(t("locked")) + "</span>";
+      h += '<div class="lvl-row ' + state + '"><span class="lvl-n">' + t("levelShort", {n: n}) + "</span>" +
+        '<span class="lvl-b"><b>' + E(lvlTitle(sec, n)) + "</b><small>" +
+        (best > 0 ? E(t("bestScore", {s: best, t: QS_PER_CHALLENGE})) : E(t("questionsCount", {n: QS_PER_CHALLENGE}))) +
+        "</small></span>" + right + "</div>";
+    }
+    h += "</div>";
+  });
+  h += "</div>";
+  h += '<button type="button" class="btn ghost block" style="margin-top:18px" onclick="resetAll()">' + E(t("reset")) + "</button>";
+  return h;
+}
+function resetAll() {
+  if (!window.confirm(t("resetAsk"))) return;
+  S = DEFAULT_STATE();
+  save(); QZ = null; RES = null;
+  R();
+}
+
+/* ================= quiz flow ================= */
+function shuffle(a) {
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var x = a[i]; a[i] = a[j]; a[j] = x; }
+  return a;
+}
+/* option order is derived from the question id only, so every language shows
+   the same options in the same positions while keeping the stored answer index */
+function optOrder(q) {
+  var h = 7;
+  for (var i = 0; i < q.id.length; i++) h = (h * 31 + q.id.charCodeAt(i)) % 1000003;
+  var arr = [0, 1, 2, 3], s = h + 1;
+  for (var k = 3; k > 0; k--) {
+    s = (s * 1103515245 + 12345) % 2147483648;
+    var j = s % (k + 1), tmp = arr[k]; arr[k] = arr[j]; arr[j] = tmp;
+  }
+  return arr;
+}
+function poolFor(sec, n) {
+  var lang = CONTENT[LANG] && CONTENT[LANG][sec.id] && CONTENT[LANG][sec.id][String(n)];
+  if (lang && lang.length) return {list: lang, fallback: false};
+  return {list: CONTENT.ar[sec.id][String(n)], fallback: true};
+}
+function startQuiz(id) {
+  var sec = secById(id);
+  if (!sec) return;
+  var mastered = S.lvl[id] > sec.levels.length;
+  var lvl = mastered ? sec.levels.length : S.lvl[id];
+  var list = [], fallback = false;
+  if (mastered) {
+    for (var n = 1; n <= sec.levels.length; n++) {
+      var p = poolFor(sec, n);
+      list = list.concat(p.list);
+      fallback = fallback || p.fallback;
+    }
+  } else {
+    var p2 = poolFor(sec, lvl);
+    list = p2.list.slice();
+    fallback = p2.fallback;
+  }
+  var pick = shuffle(list.slice()).slice(0, QS_PER_CHALLENGE);
+  QZ = {sec: id, lvl: lvl, mastered: mastered, list: pick, i: 0, a: null, score: 0,
+        fallback: fallback, timed: sec.timed || 0, left: sec.timed || 0, timeouts: 0};
+  RES = null;
+  V = "quiz"; R();
+}
+function exitQuiz() {
+  if (!window.confirm(t("exitAsk"))) return;
+  QZ = null; V = "home"; R();
+}
+function isNumericPrompt(s) { return /^[0-9\s×÷+\-−=؟?.,:()]+$/.test(s) && /\d/.test(s); }
+
+function vQuiz() {
+  if (!QZ) return vHome();
+  var sec = secById(QZ.sec), n = QZ.list.length;
+  if (QZ.i >= n) return vHome();
+  var q = QZ.list[QZ.i];
+  var ord = optOrder(q), correctPos = ord.indexOf(q.a);
+  var h = '<div class="qhead"><button type="button" class="back" onclick="exitQuiz()">' + ic("arrow") + E(t("exit")) + "</button>" +
+    '<span class="qhead-b"><b>' + E(L(sec.name)) + "</b><small>" + E(t("levelWord", {n: QZ.lvl}) + " · " + lvlTitle(sec, QZ.lvl)) + "</small></span></div>";
+  if (QZ.fallback) h += '<p class="note" style="margin:0 0 10px">' + ic("info") + "<span>" + E(t("arOnlyNote")) + "</span></p>";
+  h += '<div class="qmeta"><span>' + E(t("qProgress", {n: QZ.i + 1, m: n})) + "</span><span>" + E(t("qCorrectCount", {n: QZ.score})) + "</span></div>";
+  h += '<div class="pbar" role="progressbar" aria-valuemin="0" aria-valuemax="' + n + '" aria-valuenow="' + QZ.i + '"><i style="width:' + Math.round(QZ.i / n * 100) + '%"></i></div>';
+  if (QZ.timed) {
+    var pct = Math.max(0, QZ.left / QZ.timed * 100);
+    h += '<div class="tbar" aria-hidden="true"><i id="tbar" style="width:' + pct + '%"></i></div>';
+    h += '<div class="qmeta" style="margin:6px 0 0"><span id="tleft">' + E(t("timeLeft", {n: Math.ceil(QZ.left)})) + "</span></div>";
+  }
+  h += '<div class="qcard"><p class="q-label">' + E(t("qPick")) + "</p>" +
+    '<p class="q-text' + (isNumericPrompt(q.q) ? " num" : "") + '">' + E(q.q) + "</p></div>";
+  h += '<div class="opts">';
+  for (var i = 0; i < ord.length; i++) {
+    var src = ord[i], cls = "", mark = "";
+    if (QZ.a !== null) {
+      if (i === correctPos) { cls = " ok"; mark = ic("check"); }
+      else if (i === QZ.a) { cls = " no"; mark = ic("x"); }
+      else cls = " dim";
+    }
+    h += '<button type="button" class="opt' + cls + '" onclick="pick(' + i + ')"' + (QZ.a !== null ? " disabled" : "") + ">" +
+      '<span class="opt-k">' + E(T().optLetters[i]) + '</span><span class="opt-t">' + E(q.o[src]) + "</span>" + mark + "</button>";
+  }
+  h += "</div>";
+  if (QZ.a !== null) {
+    var good = QZ.a === correctPos;
+    h += '<p class="fb ' + (good ? "good" : "bad") + '" role="status">' + ic(good ? "check" : "x") +
+      (good ? E(t("correct")) : E(QZ.a === -1 ? t("timeUp") : t("wrong", {a: q.o[q.a]}))) + "</p>";
+    h += '<div class="explain"><b>' + E(t("why")) + "</b><p>" + E(q.e) + "</p></div>";
+    h += techCard(q);
+    h += '<button type="button" class="btn block cta" id="nextBtn" onclick="nextQ()">' +
+      E(QZ.i + 1 >= n ? t("finish") : t("next")) + "</button>";
+  }
+  return h;
+}
+function pick(i) {
+  if (!QZ || QZ.a !== null) return;
+  var q = QZ.list[QZ.i], ord = optOrder(q), correctPos = ord.indexOf(q.a);
+  QZ.a = i;
+  if (i === correctPos) QZ.score++;
+  R();
+}
+function nextQ() {
+  if (!QZ) return;
+  QZ.i++; QZ.a = null; QZ.left = QZ.timed;
+  if (QZ.i >= QZ.list.length) { finishQuiz(); return; }
+  R();
+}
+function timeUp() {
+  if (!QZ || QZ.a !== null) return;
+  QZ.a = -1; QZ.timeouts++;
+  R();
+}
+function afterQuizRender() {
+  if (!QZ || !QZ.timed || QZ.a !== null) return;
+  var last = Date.now();
+  TMR = setInterval(function () {
+    if (!QZ || QZ.a !== null) { clearInterval(TMR); TMR = null; return; }
+    var now = Date.now();
+    QZ.left -= (now - last) / 1000;
+    last = now;
+    if (QZ.left <= 0) { clearInterval(TMR); TMR = null; QZ.left = 0; timeUp(); return; }
+    var bar = document.getElementById("tbar");
+    if (bar) bar.style.width = Math.max(0, QZ.left / QZ.timed * 100) + "%";
+    var lb = document.getElementById("tleft");
+    if (lb) lb.textContent = t("timeLeft", {n: Math.ceil(QZ.left)});
+  }, 100);
+}
+
+/* ================= technique card + skill profile ================= */
+function cssv(name, fallback) {
+  try {
+    var v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    return v || fallback;
+  } catch (e) { return fallback; }
+}
+function hexA(hex, a) {
+  var s = String(hex || "").replace("#", "");
+  if (s.length === 3) s = s[0] + s[0] + s[1] + s[1] + s[2] + s[2];
+  var r = parseInt(s.slice(0, 2), 16), g = parseInt(s.slice(2, 4), 16), b = parseInt(s.slice(4, 6), 16);
+  if (isNaN(r) || isNaN(g) || isNaN(b)) return "rgba(0,0,0," + a + ")";
+  return "rgba(" + r + "," + g + "," + b + "," + a + ")";
+}
+function secColor(sec) { return cssv("--sec-" + (sec && sec.id), "#8A6516"); }
+function techFor(q) {
+  if (!q || !q.k || !TECH[q.k]) return null;
+  var set = TECH[q.k], other = LANG === "ar" ? "en" : "ar";
+  return {cur: set[LANG] || set.ar, alt: set[other] || set.en, altLang: other};
+}
+function techCard(q) {
+  var tf = techFor(q);
+  if (!tf) return "";
+  var cur = tf.cur || {}, alt = tf.alt || {};
+  if (!cur.n) return "";
+  return '<div class="tech">' +
+    '<div class="tech-h"><span class="tech-tag">' + E(t("techLabel")) + '</span><span class="tech-n">' + E(cur.n) + "</span></div>" +
+    '<p class="tech-w">' + E(cur.w || "") + "</p>" +
+    (cur.d ? '<div class="tech-d">' + ic("check") + "<span>" + E(cur.d) + "</span></div>" : "") +
+    (alt.n ? '<p class="tech-alt"' + (tf.altLang === "en" ? ' dir="ltr"' : ' dir="rtl"') + '><b>' + E(alt.n) + "</b> · " + E(alt.w || "") + "</p>" : "") +
+    "</div>";
+}
+/* unique technique keys of one level, in content order */
+function techKeysOf(sec, n) {
+  var src = (CONTENT[LANG] && CONTENT[LANG][sec.id] && CONTENT[LANG][sec.id][String(n)]) ||
+            (CONTENT.ar[sec.id] && CONTENT.ar[sec.id][String(n)]) || [];
+  var seen = {}, out = [];
+  for (var i = 0; i < src.length; i++) {
+    var k = src[i] && src[i].k;
+    if (k && TECH[k] && !seen[k]) { seen[k] = 1; out.push(k); }
+  }
+  return out;
+}
+function sectionHasTech(sec) {
+  if (!sec) return false;
+  for (var n = 1; n <= sec.levels.length; n++) if (techKeysOf(sec, n).length) return true;
+  return false;
+}
+function levelPlayed(sec, n) {
+  var plays = (S.plays && S.plays[sec.id] && S.plays[sec.id][n - 1]) || 0;
+  return plays > 0 || S.lvl[sec.id] > n;
+}
+function profileBlock(sec) {
+  if (!sectionHasTech(sec)) return "";
+  var rows = [], n, i;
+  for (n = 1; n <= sec.levels.length; n++) {
+    rows.push({n: n, best: (S.best[sec.id] && S.best[sec.id][n - 1]) || 0, played: levelPlayed(sec, n)});
+  }
+  var played = rows.filter(function (r) { return r.played; });
+  var strong = null, weak = rows[0];
+  if (played.length) {
+    strong = played[0];
+    for (i = 1; i < played.length; i++) if (played[i].best > strong.best) strong = played[i];
+  }
+  /* weakest = lowest score among played levels, otherwise the first level not played yet */
+  var unplayed = rows.filter(function (r) { return !r.played; });
+  if (unplayed.length) weak = unplayed[0];
+  else {
+    weak = rows[0];
+    for (i = 1; i < rows.length; i++) if (rows[i].best < weak.best) weak = rows[i];
+  }
+  if (strong && strong.n === weak.n) {
+    for (i = 0; i < rows.length; i++) if (rows[i].n !== strong.n) { weak = rows[i]; break; }
+  }
+  var score = function (r) { return r.played ? t("profileOf", {s: r.best, t: QS_PER_CHALLENGE}) : t("profileUntried"); };
+  var label = function (r) { return t("levelShort", {n: r.n}) + " · " + lvlTitle(sec, r.n); };
+  var h = '<div class="profile"><div class="profile-h">' + ic("spark") + "<span>" + E(t("profileTitle")) + "</span></div>" +
+    '<div class="psplit">' +
+      '<div class="pcell up"><span>' + E(t("profileStrong")) + "</span><b>" + E(strong ? label(strong) : "—") + "</b><small>" +
+        E(strong ? score(strong) : t("profileUntried")) + "</small></div>" +
+      '<div class="pcell down"><span>' + E(t("profileWeak")) + "</span><b>" + E(label(weak)) + "</b><small>" + E(score(weak)) + "</small></div>" +
+    "</div>";
+  var keys = techKeysOf(sec, weak.n), plan = [];
+  for (i = 0; i < 7 && keys.length; i++) {
+    var key = keys[i % keys.length], set = TECH[key], e = set && (set[LANG] || set.ar);
+    var pa = PLAN_ACTIONS[key] && (PLAN_ACTIONS[key][LANG] || PLAN_ACTIONS[key].ar);
+    if (e && e.n && (pa || e.d)) plan.push({name: e.n, act: pa || e.d});
+  }
+  if (plan.length) {
+    h += '<div class="plan"><p class="plan-h">' + E(t("profilePlanTitle", {level: label(weak)})) + "</p>";
+    for (i = 0; i < plan.length; i++) {
+      h += '<div class="plan-row"><span class="plan-n">' + (i + 1) + '</span><div class="plan-b"><b>' + E(plan[i].name) +
+        "</b><p>" + E(plan[i].act) + "</p></div></div>";
+    }
+    h += "</div>";
+    h += '<p class="sub" style="margin:10px 0 0;text-align:start">' + E(t("profileNote")) + "</p>";
+  }
+  return h + "</div>";
+}
+
+/* ================= result ================= */
+function finishQuiz() {
+  var sec = secById(QZ.sec);
+  var total = QZ.list.length, correct = QZ.score;
+  var pass = correct >= Math.ceil(total * 0.7);
+  var today = todayKey();
+  if (!S.days[today]) S.days[today] = {};
+  var prev = S.days[today][QZ.sec];
+  var attempt = prev ? (prev.attempts || 1) + 1 : 1;
+  var awardedBefore = !!(prev && prev.awarded);
+  var xp = awardedBefore ? 0 : correct * 10 + (pass ? 20 : 0);
+  if (!awardedBefore) S.xp += xp;
+  if (S.last !== today) {
+    S.streak = S.last === yesterdayKey() ? S.streak + 1 : 1;
+    S.last = today;
+  }
+  S.days[today][QZ.sec] = {
+    score: Math.max(correct, prev ? prev.score : 0),
+    total: total, lvl: QZ.lvl, attempts: attempt,
+    awarded: awardedBefore || xp > 0
+  };
+  var newLevel = 0;
+  if (pass && QZ.lvl === S.lvl[QZ.sec] && S.lvl[QZ.sec] <= sec.levels.length) {
+    S.lvl[QZ.sec]++;
+    newLevel = S.lvl[QZ.sec];
+  }
+  if (!S.plays) S.plays = {};
+  if (!S.plays[QZ.sec]) S.plays[QZ.sec] = [];
+  S.plays[QZ.sec][QZ.lvl - 1] = (S.plays[QZ.sec][QZ.lvl - 1] || 0) + 1;
+  var idx = QZ.lvl - 1;
+  if (correct > S.best[QZ.sec][idx]) S.best[QZ.sec][idx] = correct;
+  var dayKeys = Object.keys(S.days).sort();
+  while (dayKeys.length > 60) delete S.days[dayKeys.shift()];
+  save();
+  RES = {
+    sec: QZ.sec, lvl: QZ.lvl, correct: correct, total: total, pass: pass, xp: xp,
+    streak: S.streak, newLevel: newLevel, mastered: S.lvl[QZ.sec] > sec.levels.length,
+    retry: awardedBefore, timeouts: QZ.timeouts, date: today, fallback: QZ.fallback
+  };
+  QZ = null;
+  V = "result"; R();
+}
+function vResult() {
+  if (!RES) return vHome();
+  var sec = secById(RES.sec);
+  var pct = Math.round(RES.correct / RES.total * 100);
+  var ring = pct >= 80 ? "" : pct >= 70 ? " mid" : " low";
+  var title = pct >= 80 ? t("resultGreat") : RES.pass ? t("resultPass") : t("resultFail");
+  var sub = RES.pass
+    ? (RES.mastered ? t("resultSubMastered") : pct >= 80 ? t("resultSubGreat") : t("resultSubPass"))
+    : t("resultSubFail", {n: Math.ceil(RES.total * 0.7), t: RES.total});
+  var h = '<div class="result">' +
+    '<div class="ring' + ring + '" style="--p:' + pct + '" aria-hidden="true"><div class="ring-in"><b>' + RES.correct + "</b><span>" + E(t("outOf", {t: RES.total})) + "</span></div></div>" +
+    "<h1>" + E(title) + '</h1><p class="sub">' + E(sub) + "</p>" +
+    '<div class="rstats">' +
+      '<div class="rstat sc"><b>' + RES.correct + "/" + RES.total + '</b><span>' + E(t("resultScore")) + "</span></div>" +
+      '<div class="rstat xp"><b>' + (RES.xp > 0 ? "+" + RES.xp : "0") + '</b><span>' + E(t("resultXp")) + "</span></div>" +
+      '<div class="rstat st"><b>' + RES.streak + '</b><span>' + E(t("resultStreak")) + "</span></div>" +
+    "</div>";
+  if (RES.newLevel && RES.newLevel <= sec.levels.length) {
+    h += '<div class="levelup">' + ic("up") + "<span>" + E(t("resultLevelUp", {n: RES.newLevel, title: lvlTitle(sec, RES.newLevel)})) + "</span></div>";
+  } else if (RES.newLevel && RES.newLevel > sec.levels.length) {
+    h += '<div class="levelup">' + ic("up") + "<span>" + E(t("resultMastered", {section: L(sec.name)})) + "</span></div>";
+  }
+  if (RES.retry) h += '<p class="note">' + ic("info") + "<span>" + E(t("resultRetryNote")) + "</span></p>";
+  h += profileBlock(sec);
+  h += '<div class="cardwrap"><h2>' + E(t("cardTitle")) + "</h2>" +
+    '<canvas class="skillcard" id="skillcard" width="1080" height="1350" role="img" aria-label="' +
+    E(L(sec.name) + " · " + RES.correct + "/" + RES.total) + '"></canvas>' +
+    '<p class="sub" style="text-align:center;margin:8px 0 0">' + E(t("cardHint")) + "</p>" +
+    '<button type="button" class="btn block cta" onclick="downloadCard()">' + ic("download") + E(t("download")) + "</button></div>";
+  h += '<button type="button" class="btn alt block" style="margin-top:14px" onclick="go(\'home\')">' + E(t("home")) + "</button>";
+  h += "</div>";
+  return h;
+}
+function afterResultRender() {
+  var c = document.getElementById("skillcard");
+  if (!c || !RES) return;
+  var draw = function () { try { drawCard(c, RES); } catch (e) { console.warn("card draw failed", e); } };
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw); else draw();
+  draw();
+}
+function downloadCard() {
+  var c = document.getElementById("skillcard");
+  if (!c || !RES) return;
+  c.toBlob(function (b) {
+    if (!b) return;
+    var url = URL.createObjectURL(b);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = t("cardFile") + "-" + RES.sec + "-L" + RES.lvl + ".png";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 5000);
+  }, "image/png");
+}
+
+/* ================= skill card on canvas ================= */
+function drawCard(cv, res) {
+  var sec = secById(res.sec), W = cv.width, H = cv.height, ctx = cv.getContext("2d");
+  var rtl = LANG === "ar";
+  var F = rtl ? '"Noto Kufi Arabic","Segoe UI",Tahoma,sans-serif' : '"Manrope","Segoe UI",Arial,sans-serif';
+  var NUM = '"Manrope","Segoe UI",Arial,sans-serif';
+  var INK = cssv("--ink", "#2A2621"), INK2 = cssv("--ink-2", "#5D554A");
+  var PAPER = cssv("--bg", "#F3EEE4"), SURF = cssv("--surface", "#FCF9F2");
+  var ACC = cssv("--accent", "#1E6659"), ACCD = cssv("--accent-deep", "#14544A");
+  var MINT = cssv("--mint", "#2E7A5E"), ROSE = cssv("--rose", "#A63B3B");
+  var pct = Math.round(res.correct / res.total * 100);
+  var col = pct >= 80 ? MINT : pct >= 70 ? ACC : cssv("--warn", "#8A6516");
+  ctx.clearRect(0, 0, W, H);
+  var g = ctx.createLinearGradient(0, 0, W, H);
+  g.addColorStop(0, SURF); g.addColorStop(.55, PAPER); g.addColorStop(1, hexA(ACC, .09));
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  var glow = function (x, y, r, c) {
+    var rg = ctx.createRadialGradient(x, y, 0, x, y, r);
+    rg.addColorStop(0, c); rg.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = rg; ctx.fillRect(0, 0, W, H);
+  };
+  glow(W * 0.9, 40, 620, hexA(ACC, .13));
+  glow(40, H * 0.96, 600, hexA(ACCD, .09));
+  ctx.strokeStyle = hexA(ACC, .30); ctx.lineWidth = 3;
+  var r = 54, x0 = 26, y0 = 26, w0 = W - 52, h0 = H - 52;
+  ctx.beginPath();
+  ctx.moveTo(x0 + r, y0);
+  ctx.arcTo(x0 + w0, y0, x0 + w0, y0 + h0, r);
+  ctx.arcTo(x0 + w0, y0 + h0, x0, y0 + h0, r);
+  ctx.arcTo(x0, y0 + h0, x0, y0, r);
+  ctx.arcTo(x0, y0, x0 + w0, y0, r);
+  ctx.closePath(); ctx.stroke();
+  /* brand */
+  var mx = rtl ? W - 96 : 96;
+  var mg = ctx.createLinearGradient(mx - 34, 96, mx + 34, 164);
+  mg.addColorStop(0, ACC); mg.addColorStop(1, ACCD);
+  ctx.fillStyle = mg;
+  ctx.beginPath();
+  if (ctx.roundRect) ctx.roundRect(mx - 36, 92, 72, 72, 22); else ctx.rect(mx - 36, 92, 72, 72);
+  ctx.fill();
+  ctx.save(); ctx.translate(mx, 128); ctx.fillStyle = "#FFFFFF";
+  ctx.beginPath();
+  [[0, -24], [7, -7], [24, 0], [7, 7], [0, 24], [-7, 7], [-24, 0], [-7, -7]].forEach(function (p, i) {
+    i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]);
+  });
+  ctx.closePath(); ctx.fill(); ctx.restore();
+  ctx.direction = rtl ? "rtl" : "ltr";
+  ctx.textBaseline = "alphabetic";
+  ctx.textAlign = rtl ? "right" : "left";
+  ctx.fillStyle = INK; ctx.font = "800 46px " + F;
+  ctx.fillText(rtl ? "سكيل فيرس" : "Skillverse", rtl ? mx - 56 : mx + 56, 136);
+  ctx.fillStyle = hexA(INK2, .85); ctx.font = "700 19px " + NUM;
+  if (ctx.letterSpacing !== undefined) ctx.letterSpacing = "7px";
+  ctx.fillText("SKILLVERSE", rtl ? mx - 56 : mx + 56, 172);
+  if (ctx.letterSpacing !== undefined) ctx.letterSpacing = "0px";
+  /* score ring */
+  var cx = W / 2, cy = 452, rad = 176;
+  ctx.lineWidth = 26; ctx.lineCap = "round";
+  ctx.strokeStyle = hexA(INK, .10);
+  ctx.beginPath(); ctx.arc(cx, cy, rad, 0, Math.PI * 2); ctx.stroke();
+  ctx.strokeStyle = col;
+  ctx.beginPath(); ctx.arc(cx, cy, rad, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * (pct / 100)); ctx.stroke();
+  ctx.direction = "ltr"; ctx.textAlign = "center";
+  ctx.fillStyle = INK; ctx.font = "800 86px " + NUM;
+  ctx.fillText(res.correct + "/" + res.total, cx, cy + 22);
+  ctx.fillStyle = hexA(INK2, .95); ctx.font = "700 26px " + NUM;
+  ctx.fillText(pct + "%", cx, cy + 70);
+  ctx.direction = rtl ? "rtl" : "ltr";
+  /* section + level */
+  var bx = rtl ? W - 96 : 96;
+  ctx.textAlign = rtl ? "right" : "left";
+  ctx.fillStyle = hexA(INK2, .75); ctx.font = "700 21px " + F;
+  ctx.fillText(t("cardSection"), bx, 750);
+  ctx.fillStyle = secColor(sec); ctx.font = "800 42px " + F;
+  ctx.fillText(L(sec.name) + " · " + t("levelWord", {n: res.lvl}), bx, 802);
+  /* name */
+  var nm = piUser() ? piUser().username : t("guestName");
+  ctx.fillStyle = hexA(INK2, .75); ctx.font = "700 21px " + F;
+  ctx.fillText(t("cardName"), bx, 874);
+  ctx.fillStyle = INK; ctx.font = "800 50px " + F;
+  ctx.fillText(nm.length > 18 ? nm.slice(0, 18) + "…" : nm, bx, 926);
+  /* stats */
+  var gap = 24, boxW = (W - 192 - gap) / 2, boxH = 106, boxY = 986;
+  var b1 = rtl ? W - 96 - boxW : 96, b2 = rtl ? 96 : 96 + boxW + gap;
+  [[b1, res.xp > 0 ? "+" + res.xp : "0", t("resultXp")], [b2, String(res.streak), t("cardStreak")]].forEach(function (b) {
+    ctx.fillStyle = hexA(INK, .05);
+    ctx.beginPath();
+    if (ctx.roundRect) ctx.roundRect(b[0], boxY, boxW, boxH, 20); else ctx.rect(b[0], boxY, boxW, boxH);
+    ctx.fill();
+    ctx.strokeStyle = hexA(INK, .12); ctx.lineWidth = 2; ctx.stroke();
+    ctx.textAlign = "center";
+    ctx.direction = "ltr";
+    ctx.fillStyle = INK; ctx.font = "800 44px " + NUM;
+    ctx.fillText(b[1], b[0] + boxW / 2, boxY + 58);
+    ctx.direction = rtl ? "rtl" : "ltr";
+    ctx.fillStyle = hexA(INK2, .9); ctx.font = "700 19px " + F;
+    ctx.fillText(b[2], b[0] + boxW / 2, boxY + 86);
+  });
+  /* footer */
+  ctx.textAlign = "center";
+  ctx.fillStyle = hexA(INK2, .65); ctx.font = "600 20px " + NUM;
+  ctx.fillText(prettyDate(new Date()), W / 2, 1168);
+  ctx.fillStyle = hexA(INK2, .9); ctx.font = "600 23px " + F;
+  ctx.fillText(t("cardFooter"), W / 2, 1232);
+}
+
+/* boot */
+applyLang();
+R();
+/* read-only hooks used by the automated checks */
+window.__sv = {
+  state: function () { return S; },
+  quiz: function () { return QZ; },
+  result: function () { return RES; },
+  lang: function () { return LANG; },
+  sections: function () { return SECTIONS; },
+  pool: function (id, n) { var s = secById(id); return s ? poolFor(s, n).list : []; },
+  techs: function () { return TECH; },
+  profile: function (id) { return profileBlock(secById(id)); }
+};
+
+</script>
+</body>
+</html>
