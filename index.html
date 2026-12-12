@@ -78,6 +78,16 @@ main{max-width:520px;margin:0 auto;padding:calc(var(--bar) + env(safe-area-inset
 .hero-note{font-size:12.5px;color:var(--ink-2);line-height:1.6}
 .hero-note b{color:var(--ink);font-family:var(--font-en);font-size:13px}
 
+/* ---------- Pi sign-in ---------- */
+.pi{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px 0 0}
+.pi-in{min-height:46px;padding:0 16px;font-size:14px}
+.pi-who{display:inline-flex;align-items:center;gap:7px;min-width:0;max-width:100%;min-height:34px;padding:0 12px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);color:var(--ink-2);font-size:12px;font-weight:700}
+.pi-who .ic{width:15px;height:15px;color:var(--brand)}
+.pi-who b{font-family:var(--font-en);font-weight:800;font-size:13px;color:var(--ink);direction:ltr;unicode-bidi:isolate;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pi-out{min-height:40px;padding:0 14px;font-size:12.5px}
+.pi-err{margin:10px 0 0;font-size:12.5px;line-height:1.6;color:var(--bad)}
+.hero h1{overflow-wrap:anywhere}
+
 /* ---------- level cards ---------- */
 .lvl{display:flex;align-items:center;gap:13px;width:100%;min-height:76px;margin:0 0 10px;padding:13px 14px;text-align:start;font:inherit;color:inherit;background:var(--surface);border:1.5px solid var(--line);border-radius:var(--r-lg);cursor:pointer;box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease}
 .lvl:active{transform:scale(.985)}
@@ -204,9 +214,16 @@ nav button.on .ic{stroke-width:2.4}
 <button type="button" data-t="home" onclick="V='home';R()"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg><span>المستويات</span></button>
 <button type="button" data-t="chat" onclick="V='chat';R()"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 15a3 3 0 0 1-3 3H9l-5 3 1.2-4.2A3 3 0 0 1 4 15V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3z"/></svg><span>محادثة</span></button>
 </nav>
+<script src="https://sdk.minepi.com/pi-sdk.js"></script>
 <script>
 /* ضع هنا رابط Firebase Realtime Database لتفعيل المحادثة بين المستخدمين، مثال: https://اسم-مشروعك-default-rtdb.firebaseio.com */
 var FB="";
+
+/* ===== Pi Network ===== */
+/* المفتاح الوحيد للتبديل بين Testnet و Mainnet: اجعله false عند الانتقال إلى الشبكة الرئيسية */
+var PI_SANDBOX=true;
+/* مخزن حساب Pi فقط، منفصل تماماً عن مفتاح التطبيق fm2 */
+var PI_KEY="fm2_pi";
 
 var L=[
 {n:"A1",t:"مبتدئ",w:"Hello=مرحبا;Water=ماء;Friend=صديق;House=منزل;Eat=يأكل;Happy=سعيد",
@@ -236,6 +253,63 @@ function shuf(a){return a.sort(function(){return Math.random()-.5})}
 function ld(){var d={xp:0,lv:0,name:""};try{var r=JSON.parse(localStorage.getItem("fm2")||"{}");for(var k in r)d[k]=r[k]}catch(e){}return d}
 var S=ld();
 function sv(){try{localStorage.setItem("fm2",JSON.stringify(S))}catch(e){}}
+
+/* ===== Pi Network: حالة الدخول ===== */
+var PI_READY=false,PI_INIT=null,PI_ERR="";
+function piRead(){
+  try{var u=JSON.parse(localStorage.getItem(PI_KEY)||"null");
+    return u&&u.uid&&u.username?{uid:String(u.uid),username:String(u.username)}:null}catch(e){return null}
+}
+function piWrite(u){try{localStorage.setItem(PI_KEY,JSON.stringify({uid:u.uid,username:u.username}))}catch(e){}}
+function piForget(){try{localStorage.removeItem(PI_KEY)}catch(e){}}
+function piUser(){return piRead()}
+function onIncompletePaymentFound(payment){
+  try{console.log("[Pi] incomplete payment ignored",(payment&&payment.identifier)||"")}catch(e){}
+}
+(function piStart(){
+  if(typeof window==="undefined"||!window.Pi||typeof window.Pi.init!=="function")return;
+  try{
+    PI_INIT=window.Pi.init({version:"2.0",sandbox:PI_SANDBOX});
+    if(PI_INIT&&typeof PI_INIT.catch==="function")PI_INIT.catch(function(e){console.warn("[Pi] init failed",e)});
+    PI_READY=true;
+  }catch(e){console.warn("[Pi] init failed",e);PI_READY=false}
+})();
+function piSignIn(){
+  if(!PI_READY||!window.Pi||typeof window.Pi.authenticate!=="function")return;
+  var b=document.getElementById("pi-in");
+  if(b){b.disabled=true;b.textContent="جارٍ الدخول…"}
+  PI_ERR="";
+  var inPi=/PiBrowser/i.test(navigator.userAgent||""),settled=false;
+  var guard=setTimeout(function(){
+    if(settled)return;
+    PI_ERR="لم يكتمل تسجيل الدخول. افتح التطبيق داخل Pi Browser وحاول مرة أخرى.";
+    R();
+  },inPi?60000:20000);
+  Promise.resolve(PI_INIT).catch(function(){}).then(function(){
+    return window.Pi.authenticate(["username"],onIncompletePaymentFound);
+  }).then(function(a){
+    settled=true;clearTimeout(guard);
+    var u=a&&a.user;
+    if(!u||!u.uid||!u.username)throw new Error("no user in auth result");
+    piWrite({uid:u.uid,username:u.username});
+    PI_ERR="";R();
+  }).catch(function(e){
+    settled=true;clearTimeout(guard);
+    console.warn("[Pi] sign-in failed",e);
+    PI_ERR="تعذر تسجيل الدخول. افتح التطبيق داخل Pi Browser وحاول مرة أخرى.";
+    R();
+  });
+}
+function piSignOut(){piForget();PI_ERR="";R()}
+function piHero(){
+  if(!PI_READY)return "";
+  var u=piUser(),h='<div class="pi">';
+  h+=u?'<span class="pi-who">'+ic("user")+'<b>'+E(u.username)+'</b></span><button type="button" class="btn alt pi-out" onclick="piSignOut()">تسجيل الخروج</button>'
+     :'<button type="button" class="btn go pi-in" id="pi-in" onclick="piSignIn()">تسجيل الدخول بـ Pi</button>';
+  h+='</div>';
+  if(PI_ERR)h+='<p class="pi-err" role="status">'+E(PI_ERR)+'</p>';
+  return h;
+}
 function add(n){S.xp+=n;sv()}
 function say(t){try{var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=.9;window.speechSynthesis.cancel();window.speechSynthesis.speak(u)}catch(e){}}
 
@@ -246,6 +320,7 @@ check:'<path d="M20 6.5 9.5 17 4 11.5"/>',
 x:'<path d="M6 6l12 12M18 6 6 18"/>',
 speaker:'<path d="M11 5 6.5 8.5H3.5v7h3L11 19z"/><path d="M15.5 9.2a4 4 0 0 1 0 5.6"/><path d="M18.5 6.4a8 8 0 0 1 0 11.2"/>',
 info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><path d="M12 7.6h.01"/>',
+user:'<circle cx="12" cy="8" r="3.6"/><path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"/>',
 send:'<path d="M21 3.5 3 10.6l7 2.6 2.6 7z"/>',
 arrow:'<path d="M9 6l6 6-6 6"/>'
 };
@@ -270,16 +345,17 @@ function R(){
 }
 
 function vHome(){
-  var done=S.lv,segs="",i;
+  var done=S.lv,segs="",i,pu=piUser(),nm=S.name||(pu?pu.username:"");
   for(i=0;i<L.length;i++){
     segs+='<span class="seg'+(i<done?" done":i===done?" now":"")+'">'+L[i].n+'</span>';
   }
   var h='<section class="hero">'+
   '<p class="eyebrow">'+ic("spark")+'تعلّم الإنجليزية كل يوم</p>'+
-  '<h1>'+(S.name?"أهلاً، "+E(S.name):"أهلاً بك في FluentMe")+'</h1>'+
+  '<h1>'+(nm?"أهلاً، "+E(nm):"أهلاً بك في FluentMe")+'</h1>'+
   '<div class="hero-lv"><span class="lvl-badge big">'+L[S.lv].n+'</span><span class="hero-lv-t"><b>'+L[S.lv].t+'</b><small>مستواك الحالي</small></span></div>'+
   '<div class="segs" role="progressbar" aria-valuemin="0" aria-valuemax="'+L.length+'" aria-valuenow="'+done+'" aria-label="المستويات المكتملة">'+segs+'</div>'+
   '<p class="hero-note">أكملت <b>'+done+'</b> من '+L.length+' مستويات'+(done<L.length?" · باقي "+(L.length-done):"")+'</p>'+
+  piHero()+
   '</section>';
   h+='<h2 class="sec-title">المستويات</h2>';
   L.forEach(function(l,i){
@@ -378,8 +454,9 @@ function nextE(){
 /* ===== المحادثة ===== */
 function vChat(){
   if(!S.name){
+    var pu=piUser(),pv=pu?E(pu.username):"";
     return '<h1 class="page-t">المحادثة</h1><p class="sub">اختر اسماً يظهر للآخرين في الغرف.</p>'+
-    '<div class="card" style="margin-top:16px"><label class="lbl" for="nm">اسمك</label><div class="row"><input id="nm" maxlength="20" placeholder="اسمك" autocomplete="nickname"><button type="button" class="btn" style="flex:none" onclick="setName()">حفظ</button></div></div>';
+    '<div class="card" style="margin-top:16px"><label class="lbl" for="nm">اسمك</label><div class="row"><input id="nm" maxlength="20"'+(pv?' value="'+pv+'"':'')+' placeholder="اسمك" autocomplete="nickname"><button type="button" class="btn" style="flex:none" onclick="setName()">حفظ</button></div></div>';
   }
   var rooms=["general"].concat(L.map(function(l){return l.n}));
   var h='<h1 class="page-t">غرف المحادثة</h1><div class="chips" role="tablist" aria-label="غرف المحادثة">';
