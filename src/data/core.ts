@@ -8,8 +8,8 @@ export const CORE: any = {
     "source_book": "الانجليزية بدون معلم - محسة الجبالي (151 صفحة)",
     "counts": {
         "units": 8,
-        "vocab": 540,
-        "grammar": 13,
+        "vocab": 548,
+        "grammar": 20,
         "phrases": 26,
         "dialogues": 43,
         "library": 26,
@@ -446,7 +446,7 @@ export const CORE: any = {
             "unit": "U7",
             "block": "A",
             "family": "",
-            "title_ar": "very مع الصفة، و and و but",
+            "title_ar": "توكيد الصفة وربط صفتين",
             "title_en": "very + adjective; and / but",
             "book_ref": "",
             "rule_ar": "very تأتي قبل الصفة: very tired. و and تجمع صفتين متوافقتين، و but تفصل بين صفتين متعارضتين: tired but happy.",
@@ -670,7 +670,7 @@ export const CORE: any = {
             "unit": "U7",
             "block": "C",
             "family": "G6",
-            "title_ar": "المضارع البسيط: أسئلة wh",
+            "title_ar": "المضارع البسيط: السؤال بأداة استفهام",
             "title_en": "Present simple: wh-questions",
             "book_ref": "",
             "rule_ar": "السؤال يبدأ بأداة السؤال ثم do أو does ثم الفاعل ثم الفعل في المصدر: Where do you work? What does she want?",
@@ -770,6 +770,773 @@ export const CORE: any = {
                 "want",
                 "live",
                 "do"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G51",
+            "order": 14,
+            "level": "A1",
+            "unit": "U7",
+            "block": "G",
+            "family": "",
+            "title_ar": "السبب بـ because",
+            "title_en": "because",
+            "book_ref": "",
+            "rule_ar": "because تصل السبب بالنتيجة: I am tired because I work a lot. ولا تجتمع مع so في الجملة نفسها.",
+            "forms": [
+                {
+                    "label": "السبب بعد النتيجة",
+                    "example": "I am tired because I work a lot."
+                },
+                {
+                    "label": "السبب في البداية",
+                    "example": "Because it was late, I went home."
+                }
+            ],
+            "common_mistake_ar": "Because I was tired, so I went home: because و so لا تجتمعان في جملة واحدة.",
+            "example": "I am tired because I work a lot. / I study English because I want a better job.",
+            "examples": [
+                "I am tired because I work a lot.",
+                "I study English because I want a better job.",
+                "Because it was late, I went home."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I am tired ___ I work a lot.",
+                    "options": [
+                        "because",
+                        "but",
+                        "or",
+                        "so"
+                    ],
+                    "answer": 0,
+                    "why": "because تشرح السبب."
+                },
+                {
+                    "kind": "choice",
+                    "q": "It was late, ___ I went home.",
+                    "options": [
+                        "so",
+                        "because",
+                        "but",
+                        "or"
+                    ],
+                    "answer": 0,
+                    "why": "so للنتيجة، و because للسبب."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "Because I was tired, so I went home.",
+                    "accept": [
+                        "Because I was tired, I went home.",
+                        "I went home because I was tired."
+                    ],
+                    "why": "because و so لا تجتمعان."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "tired",
+                        "I",
+                        "because",
+                        "am",
+                        "work",
+                        "I"
+                    ],
+                    "answer": "I am tired because I work.",
+                    "why": "النتيجة أولًا ثم because ثم السبب."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ it was late, I went home.",
+                    "options": [
+                        "Because",
+                        "So",
+                        "But",
+                        "And"
+                    ],
+                    "answer": 0,
+                    "why": "السبب في بداية الجملة يبدأ بـ Because."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تشرح لماذا تدرس الإنجليزية.",
+                    "options": [
+                        "I study English because I want a better job.",
+                        "I study English so because I want a better job.",
+                        "Because I study English, so I want a better job.",
+                        "I study English because so I want a better job."
+                    ],
+                    "answer": 0,
+                    "why": "because وحدها تكفي للسبب."
+                }
+            ],
+            "words_used": [
+                "because",
+                "so",
+                "tired",
+                "work",
+                "study",
+                "late",
+                "home"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G52",
+            "order": 15,
+            "level": "A1",
+            "unit": "U8",
+            "block": "F",
+            "family": "",
+            "title_ar": "الماضي المنتظم",
+            "title_en": "Past simple: regular verbs (-ed)",
+            "book_ref": "",
+            "rule_ar": "الماضي المنتظم بإضافة ed إلى الفعل: work تصبح worked، و live تصبح lived. والفعل المنتهي بحرف ساكن ثم y يقلبها إلى i: study تصبح studied.",
+            "forms": [
+                {
+                    "label": "+ ed",
+                    "example": "work -> worked / visit -> visited"
+                },
+                {
+                    "label": "الفعل المنتهي بـ e",
+                    "example": "live -> lived"
+                },
+                {
+                    "label": "ساكن + y",
+                    "example": "study -> studied / carry -> carried"
+                }
+            ],
+            "common_mistake_ar": "studyed: الحرف الساكن قبل y يقلبها إلى i، فالصواب studied.",
+            "example": "I worked at home yesterday. / She studied English last week.",
+            "examples": [
+                "I worked at home yesterday.",
+                "She studied English last week.",
+                "We walked to the station."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ at home yesterday.",
+                    "options": [
+                        "worked",
+                        "work",
+                        "working",
+                        "works"
+                    ],
+                    "answer": 0,
+                    "why": "yesterday تحتاج ماضيًا منتهيًا بـ ed."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She ___ English last week.",
+                    "options": [
+                        "studied",
+                        "studyed",
+                        "study",
+                        "studiing"
+                    ],
+                    "answer": 0,
+                    "why": "study تنتهي بساكن + y فتصبح studied."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I study English yesterday.",
+                    "accept": [
+                        "I studied English yesterday."
+                    ],
+                    "why": "yesterday تحتاج الماضي: studied."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "yesterday",
+                        "walked",
+                        "We",
+                        "station",
+                        "the",
+                        "to"
+                    ],
+                    "answer": "We walked to the station yesterday.",
+                    "why": "الفعل في الماضي ثم المكان ثم الزمن."
+                },
+                {
+                    "kind": "choice",
+                    "q": "They ___ a museum last week.",
+                    "options": [
+                        "visited",
+                        "visiting",
+                        "visit",
+                        "visits"
+                    ],
+                    "answer": 0,
+                    "why": "last week ماضٍ، و visit تصبح visited."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك عملت في البيت أمس.",
+                    "options": [
+                        "I worked at home yesterday.",
+                        "I work at home yesterday.",
+                        "I worked at home tomorrow.",
+                        "I am worked at home yesterday."
+                    ],
+                    "answer": 0,
+                    "why": "الماضي المنتظم worked مع yesterday."
+                }
+            ],
+            "words_used": [
+                "work",
+                "yesterday",
+                "study",
+                "last week",
+                "walk",
+                "station",
+                "visit",
+                "home"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G53",
+            "order": 16,
+            "level": "A1",
+            "unit": "U8",
+            "block": "E",
+            "family": "G8",
+            "title_ar": "can للقدرة",
+            "title_en": "can / can't for ability",
+            "book_ref": "",
+            "rule_ar": "can تعني يستطيع، ولا تتغير مع الضمائر، وبعدها الفعل في المصدر: I can swim / She can swim. والنفي can't.",
+            "forms": [
+                {
+                    "label": "مثبت",
+                    "example": "I can swim. / She can cook."
+                },
+                {
+                    "label": "منفي",
+                    "example": "I can't swim. / He can't cook."
+                },
+                {
+                    "label": "سؤال",
+                    "example": "Can you swim? / Can she cook?"
+                }
+            ],
+            "common_mistake_ar": "She can swims: can لا تأخذ s، وبعدها المصدر.",
+            "example": "I can swim. / She can cook very well. / Can you help me?",
+            "examples": [
+                "I can swim.",
+                "She can cook very well.",
+                "Can you help me?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "She ___ cook very well.",
+                    "options": [
+                        "can",
+                        "cans",
+                        "can to",
+                        "is can"
+                    ],
+                    "answer": 0,
+                    "why": "can لا تتغير مع الضمائر."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I ___ swim, I am afraid of water.",
+                    "options": [
+                        "can't",
+                        "can",
+                        "not can",
+                        "don't can"
+                    ],
+                    "answer": 0,
+                    "why": "النفي can't."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "She can swims.",
+                    "accept": [
+                        "She can swim."
+                    ],
+                    "why": "بعد can الفعل في المصدر."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "swim",
+                        "I",
+                        "can"
+                    ],
+                    "answer": "I can swim.",
+                    "why": "can قبل الفعل مباشرة."
+                },
+                {
+                    "kind": "answer",
+                    "q": "Can you swim?",
+                    "options": [
+                        "Yes, I can.",
+                        "Yes, I do.",
+                        "Yes, I am.",
+                        "Yes, can I."
+                    ],
+                    "answer": 0,
+                    "why": "الجواب القصير يعيد can."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك تستطيع الطبخ.",
+                    "options": [
+                        "I can cook.",
+                        "I can cooking.",
+                        "I can to cook.",
+                        "I can cooks."
+                    ],
+                    "answer": 0,
+                    "why": "بعد can المصدر."
+                }
+            ],
+            "words_used": [
+                "cook",
+                "swim",
+                "help",
+                "water"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G54",
+            "order": 17,
+            "level": "A1",
+            "unit": "U8",
+            "block": "E",
+            "family": "",
+            "title_ar": "الاقتراح بـ let's",
+            "title_en": "Let's + verb",
+            "book_ref": "",
+            "rule_ar": "let's + الفعل في المصدر للاقتراح: Let's go. والنفي Let's not go.",
+            "forms": [
+                {
+                    "label": "اقتراح",
+                    "example": "Let's go. / Let's study together."
+                },
+                {
+                    "label": "نفي",
+                    "example": "Let's not go now."
+                }
+            ],
+            "common_mistake_ar": "Let's to go: بعد let's لا نضع to.",
+            "example": "Let's go home. / Let's study together. / Let's take a taxi.",
+            "examples": [
+                "Let's go home.",
+                "Let's study together.",
+                "Let's take a taxi."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "Let's ___ home.",
+                    "options": [
+                        "go",
+                        "to go",
+                        "going",
+                        "goes"
+                    ],
+                    "answer": 0,
+                    "why": "بعد let's المصدر بلا to."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Let's ___ now, it is late.",
+                    "options": [
+                        "not go",
+                        "don't go",
+                        "no go",
+                        "not to go"
+                    ],
+                    "answer": 0,
+                    "why": "نفي الاقتراح بـ Let's not."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "Let's to take a taxi.",
+                    "accept": [
+                        "Let's take a taxi."
+                    ],
+                    "why": "بعد let's لا نضع to."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "together",
+                        "Let's",
+                        "study"
+                    ],
+                    "answer": "Let's study together.",
+                    "why": "let's ثم الفعل في المصدر."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Let's ___ a taxi.",
+                    "options": [
+                        "take",
+                        "takes",
+                        "taking",
+                        "to take"
+                    ],
+                    "answer": 0,
+                    "why": "بعد let's المصدر."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقترح على صديقك أن تعودا إلى البيت.",
+                    "options": [
+                        "Let's go home.",
+                        "Let's to go home.",
+                        "Let's we go home.",
+                        "Let's going home."
+                    ],
+                    "answer": 0,
+                    "why": "let's ثم المصدر بلا to."
+                }
+            ],
+            "words_used": [
+                "go",
+                "home",
+                "study",
+                "together",
+                "take",
+                "taxi",
+                "late"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G55",
+            "order": 18,
+            "level": "A1",
+            "unit": "U8",
+            "block": "E",
+            "family": "",
+            "title_ar": "must للالتزام",
+            "title_en": "must / must not",
+            "book_ref": "",
+            "rule_ar": "must للالتزام: I must study. والنفي must not يمنع الفعل: You must not eat here.",
+            "forms": [
+                {
+                    "label": "التزام",
+                    "example": "I must study tonight. / You must wear a coat."
+                },
+                {
+                    "label": "منع",
+                    "example": "You must not eat in the classroom."
+                }
+            ],
+            "common_mistake_ar": "I must to study: بعد must المصدر بلا to.",
+            "example": "I must study tonight. / You must not eat in the classroom.",
+            "examples": [
+                "I must study tonight.",
+                "You must not eat in the classroom.",
+                "She must go now."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ study tonight.",
+                    "options": [
+                        "must",
+                        "musts",
+                        "must to",
+                        "am must"
+                    ],
+                    "answer": 0,
+                    "why": "must لا تتغير وبعدها المصدر."
+                },
+                {
+                    "kind": "choice",
+                    "q": "You ___ eat in the classroom.",
+                    "options": [
+                        "must not",
+                        "must",
+                        "not must",
+                        "don't must"
+                    ],
+                    "answer": 0,
+                    "why": "must not تمنع الفعل."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I must to study tonight.",
+                    "accept": [
+                        "I must study tonight."
+                    ],
+                    "why": "بعد must لا نضع to."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "now",
+                        "She",
+                        "go",
+                        "must"
+                    ],
+                    "answer": "She must go now.",
+                    "why": "must ثم المصدر."
+                },
+                {
+                    "kind": "choice",
+                    "q": "You ___ wear a coat today.",
+                    "options": [
+                        "must",
+                        "musts",
+                        "must to",
+                        "to must"
+                    ],
+                    "answer": 0,
+                    "why": "بعد must المصدر بلا to."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك يجب أن تدرس الليلة.",
+                    "options": [
+                        "I must study tonight.",
+                        "I must to study tonight.",
+                        "I must studying tonight.",
+                        "I musts study tonight."
+                    ],
+                    "answer": 0,
+                    "why": "must ثم المصدر."
+                }
+            ],
+            "words_used": [
+                "study",
+                "tonight",
+                "eat",
+                "classroom",
+                "wear",
+                "coat",
+                "go"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G56",
+            "order": 19,
+            "level": "A1",
+            "unit": "U8",
+            "block": "H",
+            "family": "",
+            "title_ar": "will للمستقبل",
+            "title_en": "will: plans and intentions",
+            "book_ref": "",
+            "rule_ar": "will للمستقبل، ولا تتغير مع الضمائر، وبعدها المصدر: I will call you tomorrow. والنفي won't.",
+            "forms": [
+                {
+                    "label": "مثبت",
+                    "example": "I will call you tomorrow. / She will come next week."
+                },
+                {
+                    "label": "منفي",
+                    "example": "I won't be late."
+                },
+                {
+                    "label": "سؤال",
+                    "example": "Will you come tomorrow?"
+                }
+            ],
+            "common_mistake_ar": "I will to call: بعد will المصدر بلا to.",
+            "example": "I will call you tomorrow. / She will come next week.",
+            "examples": [
+                "I will call you tomorrow.",
+                "She will come next week.",
+                "Will you come tomorrow?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ call you tomorrow.",
+                    "options": [
+                        "will",
+                        "wills",
+                        "will to",
+                        "am will"
+                    ],
+                    "answer": 0,
+                    "why": "will لا تتغير وبعدها المصدر."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She ___ come next week.",
+                    "options": [
+                        "will",
+                        "wills",
+                        "is will",
+                        "will to"
+                    ],
+                    "answer": 0,
+                    "why": "will مع كل الضمائر."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I will to call you tomorrow.",
+                    "accept": [
+                        "I will call you tomorrow."
+                    ],
+                    "why": "بعد will لا نضع to."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "tomorrow",
+                        "Will",
+                        "come",
+                        "you"
+                    ],
+                    "answer": "Will you come tomorrow?",
+                    "why": "السؤال يبدأ بـ Will ثم الفاعل."
+                },
+                {
+                    "kind": "answer",
+                    "q": "Will you come tomorrow?",
+                    "options": [
+                        "Yes, I will.",
+                        "Yes, I do.",
+                        "Yes, I am.",
+                        "Yes, will I."
+                    ],
+                    "answer": 0,
+                    "why": "الجواب القصير يعيد will."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك ستتصل بصديقك غدًا.",
+                    "options": [
+                        "I will call you tomorrow.",
+                        "I will to call you tomorrow.",
+                        "I will calling you tomorrow.",
+                        "I wills call you tomorrow."
+                    ],
+                    "answer": 0,
+                    "why": "will ثم المصدر."
+                }
+            ],
+            "words_used": [
+                "call",
+                "tomorrow",
+                "come",
+                "next week",
+                "late"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G57",
+            "order": 20,
+            "level": "A1",
+            "unit": "U8",
+            "block": "D",
+            "family": "G6",
+            "title_ar": "المضارع البسيط أم المستمر",
+            "title_en": "Present simple vs present continuous",
+            "book_ref": "",
+            "rule_ar": "المضارع البسيط للعادة، والمستمر لما يحدث الآن: I work every day, but I am working now.",
+            "forms": [
+                {
+                    "label": "عادة",
+                    "example": "I work every day. / She studies in the morning."
+                },
+                {
+                    "label": "الآن",
+                    "example": "I am working now. / She is studying now."
+                }
+            ],
+            "common_mistake_ar": "I am work every day: العادة تأخذ المضارع البسيط بلا am.",
+            "example": "I work every day, but today I am working at home.",
+            "examples": [
+                "I work every day, but today I am working at home.",
+                "She studies in the morning.",
+                "I am studying now."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ every day.",
+                    "options": [
+                        "work",
+                        "am working",
+                        "working",
+                        "works"
+                    ],
+                    "answer": 0,
+                    "why": "every day عادة، فتأخذ المضارع البسيط."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I ___ now.",
+                    "options": [
+                        "am working",
+                        "work",
+                        "works",
+                        "working"
+                    ],
+                    "answer": 0,
+                    "why": "now تحتاج المضارع المستمر."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She ___ in the morning.",
+                    "options": [
+                        "studies",
+                        "is studying",
+                        "study",
+                        "studying"
+                    ],
+                    "answer": 0,
+                    "why": "العادة مع she تأخذ studies."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I am work every day.",
+                    "accept": [
+                        "I work every day."
+                    ],
+                    "why": "العادة بلا am."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "now",
+                        "I",
+                        "studying",
+                        "am"
+                    ],
+                    "answer": "I am studying now.",
+                    "why": "am ثم الفعل + ing ثم now."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك تعمل كل يوم، لكنك تعمل في البيت اليوم.",
+                    "options": [
+                        "I work every day, but today I am working at home.",
+                        "I am work every day, but today I work at home.",
+                        "I work every day, but today I work at home now.",
+                        "I am working every day, but today I am work at home."
+                    ],
+                    "answer": 0,
+                    "why": "العادة بسيط، والآن مستمر."
+                }
+            ],
+            "words_used": [
+                "work",
+                "every day",
+                "now",
+                "study",
+                "morning",
+                "today",
+                "home"
             ],
             "quiz_ids": []
         }
@@ -4667,7 +5434,14 @@ export const CORE: any = {
                 "U8-19",
                 "U8-20",
                 "U8-21",
-                "U8-22"
+                "U8-22",
+                "U8-23",
+                "U8-24",
+                "U8-25",
+                "U8-26",
+                "U8-27",
+                "U8-28",
+                "U8-29"
             ],
             "sections": [
                 {
@@ -4700,7 +5474,19 @@ export const CORE: any = {
                         "U8-19",
                         "U8-20",
                         "U8-21",
-                        "U8-22"
+                        "U8-22",
+                        "U8-29"]
+                },
+                {
+                    "id": "U8S3",
+                    "title_ar": "التعبير عن الوقت",
+                    "vocab_ids": [
+                        "U8-23",
+                        "U8-24",
+                        "U8-25",
+                        "U8-26",
+                        "U8-27",
+                        "U8-28"
                     ]
                 }
             ]
@@ -5232,6 +6018,7 @@ export const CORE: any = {
                 "T29-49",
                 "T29-36",
                 "T29-66",
+                "T29-67",
                 "T29-27",
                 "T29-31",
                 "T29-42",

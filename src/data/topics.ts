@@ -4219,4 +4219,16 @@ export const TOPIC_WORDS: any[] = [
         "src": "book p12",
         "topic": "T28"
     }
+,
+{
+        "id": "T29-67",
+        "unit": null,
+        "topic": "T29",
+        "en": "so",
+        "ar": "لذلك",
+        "pos": "أداة ربط",
+        "ex_en": "It was late, so I went home.",
+        "ex_ar": "كان الوقت متأخرًا، لذلك عدت إلى البيت.",
+        "src": "added"
+    }
 ];

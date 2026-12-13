@@ -234,4 +234,82 @@ export const U8: any[] = [
         "src": "book p115",
         "section": "U8S2"
     }
+,
+{
+        "id": "U8-23",
+        "unit": "U8",
+        "en": "every day",
+        "ar": "كل يوم",
+        "pos": "ظرف زمان",
+        "ex_en": "I study English every day.",
+        "ex_ar": "أدرس الإنجليزية كل يوم.",
+        "src": "added",
+        "section": "U8S3"
+    },
+{
+        "id": "U8-24",
+        "unit": "U8",
+        "en": "at the moment",
+        "ar": "في هذه اللحظة",
+        "pos": "ظرف زمان",
+        "ex_en": "I am working at the moment.",
+        "ex_ar": "أعمل في هذه اللحظة.",
+        "src": "added",
+        "section": "U8S3"
+    },
+{
+        "id": "U8-25",
+        "unit": "U8",
+        "en": "last night",
+        "ar": "ليلة أمس",
+        "pos": "ظرف زمان",
+        "ex_en": "I was at home last night.",
+        "ex_ar": "كنت في البيت ليلة أمس.",
+        "src": "added",
+        "section": "U8S3"
+    },
+{
+        "id": "U8-26",
+        "unit": "U8",
+        "en": "last week",
+        "ar": "الأسبوع الماضي",
+        "pos": "ظرف زمان",
+        "ex_en": "We were at the museum last week.",
+        "ex_ar": "كنا في المتحف الأسبوع الماضي.",
+        "src": "added",
+        "section": "U8S3"
+    },
+{
+        "id": "U8-27",
+        "unit": "U8",
+        "en": "next week",
+        "ar": "الأسبوع القادم",
+        "pos": "ظرف زمان",
+        "ex_en": "I will travel next week.",
+        "ex_ar": "سأسافر الأسبوع القادم.",
+        "src": "added",
+        "section": "U8S3"
+    },
+{
+        "id": "U8-28",
+        "unit": "U8",
+        "en": "next month",
+        "ar": "الشهر القادم",
+        "pos": "ظرف زمان",
+        "ex_en": "She will start next month.",
+        "ex_ar": "ستبدأ الشهر القادم.",
+        "src": "added",
+        "section": "U8S3"
+    },
+{
+        "id": "U8-29",
+        "unit": "U8",
+        "en": "arrive",
+        "ar": "يصل",
+        "pos": "فعل",
+        "ex_en": "We arrive at the station at nine.",
+        "ex_ar": "نصل إلى المحطة في التاسعة.",
+        "src": "added",
+        "section": "U8S2"
+    }
 ];
