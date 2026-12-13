@@ -108,14 +108,32 @@ function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
     );
 }
 
+// The second shelf. A topic is not a chapter: it is a set of words that cuts
+// across the units (animals, feelings, function words), so it lives beside the
+// book's units rather than inside the path. A topic with no words yet does not
+// render, so the shelf appears only once there is something on it.
+type BankTopic = { id: string; title_ar: string; title_en?: string; vocab_ids?: string[] };
+
+function bankTopics(topics: BankTopic[]): Topic[] {
+    return topics
+        .map((t) => {
+            const ids = t.vocab_ids || [];
+            const words = ids.map((id) => WORDS.find((w) => w.id === id)).filter(Boolean) as Word[];
+            return { id: t.id, title: t.title_ar, words, sections: [{ id: t.id + 'S1', title: t.title_ar, words }] };
+        })
+        .filter((t) => t.words.length > 0);
+}
+
 export function Topics({ onExit }: { onExit: () => void }) {
     const [open, setOpen] = useState<string | null>(null);
     const [card, setCard] = useState<Word | null>(null);
     const units = (D.units || []) as Unit[];
     const topics = topicsOf(units);
+    const shelf = bankTopics((D.topics || []) as BankTopic[]);
+    const all = topics.concat(shelf);
 
     if (open) {
-        const t = topics.find((x) => x.id === open);
+        const t = all.find((x) => x.id === open);
         return (
             <div className="fm-screen">
                 <ArtDefs />
@@ -147,6 +165,7 @@ export function Topics({ onExit }: { onExit: () => void }) {
                 <h2 className="fm-screenh">الكلمات بالصور</h2>
             </div>
             <p className="fm-dim">صورة لكل كلمة، والكلمة والنطق والمعنى في نفس المربع.</p>
+            <h3 className="fm-shelfh">وحدات الكتاب</h3>
             <div className="fm-topiclist">
                 {topics.map((t) => {
                     const thumbs = t.words.filter((w) => hasArt(w.id)).slice(0, 3);
@@ -170,6 +189,34 @@ export function Topics({ onExit }: { onExit: () => void }) {
                     );
                 })}
             </div>
+            {shelf.length ? (
+                <>
+                    <h3 className="fm-shelfh">بالموضوع</h3>
+                    <div className="fm-topiclist">
+                        {shelf.map((t) => {
+                            const thumbs = t.words.filter((w) => hasArt(w.id)).slice(0, 3);
+                            return (
+                                <button type="button" className="fm-topiccard" key={t.id} onClick={() => setOpen(t.id)}>
+                                    <span className="fm-topicthumbs">
+                                        {thumbs.length ? (
+                                            thumbs.map((w) => (
+                                                <span className="fm-thumb" key={w.id}>
+                                                    <WordArt id={w.id} />
+                                                </span>
+                                            ))
+                                        ) : (
+                                            <span className="fm-thumb fm-thumb-empty" />
+                                        )}
+                                    </span>
+                                    <span className="fm-topicinfo">
+                                        <span className="fm-topictitle">{t.title}</span>
+                                    </span>
+                                </button>
+                            );
+                        })}
+                    </div>
+                </>
+            ) : null}
         </div>
     );
 }

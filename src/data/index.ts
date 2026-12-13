@@ -9,6 +9,7 @@
 //  - an id is permanent. tests/id_test.py fails the build if an id is reused or
 //    a headword repeats.
 import { CORE } from './core';
+import { TOPIC_WORDS } from './topics';
 import { U1 } from './u1';
 import { U2 } from './u2';
 import { U3 } from './u3';
@@ -23,6 +24,7 @@ export const ALIAS: Record<string, string> = {
 };
 
 const UNITS = [
+    TOPIC_WORDS,
     U1,
     U2,
     U3,

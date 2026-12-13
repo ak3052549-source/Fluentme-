@@ -43,6 +43,20 @@ for uid in sorted(units):
         if not re.match(r'^U\d+-\d+$', w['id']):
             fails.append('id does not follow U<n>-<k>: %r' % (w['id'],))
 
+# words on the topic shelf carry T<topic>-<k> and name their topic
+topics = {t['id']: t for t in core.get('topics', [])}
+for w in load_array(os.path.join(DATA, 'topics.ts')):
+    words.append(w)
+    if w.get('unit') is not None:
+        fails.append('%s is on the topic shelf but still names unit %s' % (w['id'], w.get('unit')))
+    if not re.match(r'^T\d+-\d+$', w['id']):
+        fails.append('topic id does not follow T<n>-<k>: %r' % (w['id'],))
+    tid = w.get('topic')
+    if tid not in topics:
+        fails.append('%s names a topic that does not exist: %s' % (w['id'], tid))
+    elif w['id'] not in (topics[tid].get('vocab_ids') or []):
+        fails.append('%s is not listed in %s' % (w['id'], tid))
+
 ids = [w['id'] for w in words]
 for dup in sorted({i for i in ids if ids.count(i) > 1}):
     fails.append('id used twice: %s' % dup)
@@ -63,7 +77,7 @@ for u in core['units']:
             if vid not in ids:
                 fails.append('%s names a word that is not in the bank: %s' % (sec['id'], vid))
             covered.append(vid)
-    mine = [w['id'] for w in words if w['unit'] == u['id']]
+    mine = [w['id'] for w in words if w.get('unit') == u['id']]
     for vid in mine:
         if vid not in covered:
             fails.append('%s is in %s but in no section' % (vid, u['id']))
@@ -82,8 +96,9 @@ counts = core.get('counts', {})
 if counts.get('vocab') != len(words):
     fails.append('counts.vocab says %s, the bank holds %s' % (counts.get('vocab'), len(words)))
 
-print('words: %d   units: %d   sections: %d   aliases: %d'
-      % (len(words), len(units), sum(len(u.get('sections', [])) for u in core['units']), len(alias)))
+print('words: %d   units: %d   sections: %d   topics: %d   aliases: %d'
+      % (len(words), len(units), sum(len(u.get('sections', [])) for u in core['units']),
+         len(topics), len(alias)))
 for f in fails:
     print('FAIL', f)
 print('id failures:', len(fails))

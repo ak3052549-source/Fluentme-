@@ -451,3 +451,6 @@ body { background: var(--ds-page); }
 .fm-secblock { margin-bottom: 6px; }
 .fm-secth { font-size: 15px; font-weight: 700; color: var(--ink2); margin: 18px 4px 10px; }
 .fm-secth:first-child { margin-top: 4px; }
+/* the pictures screen has two shelves: the book's units, then the topics */
+.fm-shelfh { font-size: 15px; font-weight: 700; color: var(--ink2); margin: 22px 4px 10px; }
+.fm-shelfh:first-of-type { margin-top: 6px; }

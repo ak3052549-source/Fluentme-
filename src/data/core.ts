@@ -8,7 +8,7 @@ export const CORE: any = {
     "source_book": "الانجليزية بدون معلم - محسة الجبالي (151 صفحة)",
     "counts": {
         "units": 8,
-        "vocab": 163,
+        "vocab": 168,
         "grammar": 9,
         "phrases": 26,
         "dialogues": 43,
@@ -4264,6 +4264,93 @@ export const CORE: any = {
                         "U8-22"
                     ]
                 }
+            ]
+        }
+    ],
+    "topics": [
+        {
+            "id": "T01",
+            "title_ar": "وصف الأشياء",
+            "title_en": "describing things",
+            "vocab_ids": []
+        },
+        {
+            "id": "T02",
+            "title_ar": "كلمات مساعدة",
+            "title_en": "function words",
+            "vocab_ids": []
+        },
+        {
+            "id": "T03",
+            "title_ar": "أفعال شائعة",
+            "title_en": "common verbs",
+            "vocab_ids": []
+        },
+        {
+            "id": "T04",
+            "title_ar": "الأماكن والاتجاهات",
+            "title_en": "places and directions",
+            "vocab_ids": []
+        },
+        {
+            "id": "T05",
+            "title_ar": "الناس والعلاقات",
+            "title_en": "people and relationships",
+            "vocab_ids": []
+        },
+        {
+            "id": "T06",
+            "title_ar": "الرياضة ووقت الفراغ",
+            "title_en": "sports and free time",
+            "vocab_ids": []
+        },
+        {
+            "id": "T07",
+            "title_ar": "الحيوانات",
+            "title_en": "animals",
+            "vocab_ids": []
+        },
+        {
+            "id": "T08",
+            "title_ar": "كلمات عامة ومجردة",
+            "title_en": "general and abstract",
+            "vocab_ids": [
+                "T08-1",
+                "T08-2",
+                "T08-3"
+            ]
+        },
+        {
+            "id": "T09",
+            "title_ar": "المشاعر",
+            "title_en": "feelings",
+            "vocab_ids": []
+        },
+        {
+            "id": "T10",
+            "title_ar": "الطبيعة والطقس",
+            "title_en": "nature and weather",
+            "vocab_ids": []
+        },
+        {
+            "id": "T11",
+            "title_ar": "التقنية والتواصل",
+            "title_en": "technology and communication",
+            "vocab_ids": []
+        },
+        {
+            "id": "T12",
+            "title_ar": "الألوان والأشكال",
+            "title_en": "colours and shapes",
+            "vocab_ids": []
+        },
+        {
+            "id": "T13",
+            "title_ar": "التسوق والنقود",
+            "title_en": "shopping and money",
+            "vocab_ids": [
+                "T13-1",
+                "T13-2"
             ]
         }
     ]
