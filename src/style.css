@@ -441,3 +441,6 @@ body { background: var(--ds-page); }
 .fm-spk .fm-ic { width: 16px; height: 16px; }
 .fm-x .fm-ic { width: 18px; height: 18px; }
 .fm-mark .fm-ic { width: 13px; height: 13px; }
+/* the small glyphs inside the streak and xp pills take the app's clay, so the
+   set reads as one family against the dark number beside them */
+.fm-pill .fm-ic { color: var(--clay); width: 15px; height: 15px; }

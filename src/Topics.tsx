@@ -137,7 +137,7 @@ export function Topics({ onExit }: { onExit: () => void }) {
         <div className="fm-screen">
             <ArtDefs />
             <div className="fm-screentop">
-                <button type="button" className="fm-x" onClick={onExit} aria-label="قفل"><Icon name="cross" /></button>
+                <button type="button" className="fm-x" onClick={onExit} aria-label="إغلاق"><Icon name="cross" /></button>
                 <h2 className="fm-screenh">الكلمات بالصور</h2>
             </div>
             <p className="fm-dim">صورة لكل كلمة، والكلمة والنطق والمعنى في نفس المربع.</p>

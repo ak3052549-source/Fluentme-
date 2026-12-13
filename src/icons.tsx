@@ -13,7 +13,7 @@ const BODY: Record<IconName, React.ReactNode> = {
     library: <><path d="M5 5.6h3.5v12.8H5z" /><path d="M10.1 5.6h3.5v12.8h-3.5z" /><path d="M15.5 6.7l3.3-.9 2.3 12-3.3.9z" /></>,
     pictures: <><rect x="3.6" y="5" width="16.8" height="14" rx="2.4" /><circle cx="9" cy="10" r="1.6" /><path d="M4.6 17l4.6-4.8 3.4 3.4 2.7-2.6 4.2 4" /></>,
     target: <><circle cx="12" cy="12" r="8.2" /><circle cx="12" cy="12" r="4.2" /><circle cx="12" cy="12" r=".9" fill="currentColor" stroke="none" /></>,
-    sounds: <><path d="M3.6 6.6h11.4a2 2 0 0 1 2 2v4.8a2 2 0 0 1-2 2H8.6l-3.6 2.6v-2.6a1.4 1.4 0 0 1-1.4-1.4z" /><path d="M19 9.4a3.8 3.8 0 0 1 0 5.2" /><path d="M21.2 7.2a7.2 7.2 0 0 1 0 9.6" /></>,
+    sounds: <><path d="M4 10h3l4-3v10l-4-3H4z" fill="currentColor" stroke="none" /><path d="M14.6 9.4a3.6 3.6 0 0 1 0 5.2" /><path d="M17 7.2a6.8 6.8 0 0 1 0 9.6" /></>,
     headphones: <><path d="M4.2 15.2v-3.1a7.8 7.8 0 0 1 15.6 0v3.1" /><rect x="2.4" y="14" width="4.4" height="6.2" rx="2.2" /><rect x="17.2" y="14" width="4.4" height="6.2" rx="2.2" /></>,
     compass: <><circle cx="12" cy="12" r="8.4" /><path d="M15.4 8.6l-2.1 5-5 2.1 2.1-5z" /></>,
     progress: <><path d="M4.4 19.6v-5.4" /><path d="M10 19.6V9.6" /><path d="M15.6 19.6V6.4" /><path d="M21 19.6v-7.4" /></>,
