@@ -410,46 +410,53 @@ export function Sounds({ onExit }: { onExit: () => void }) {
 
 /* ---------------------------------------------------------------- listening */
 
+// Pre-generated dialogue audio: one file per dialogue, two fixed voices inside
+// it, A and B, with a short pause between lines. Generated once and shipped, so
+// playback does not depend on the phone having English voices installed.
+const DLG_AUDIO = import.meta.glob('./assets/listen/*.mp3', {
+    eager: true,
+    query: '?url',
+    import: 'default',
+}) as Record<string, string>;
+const DLG_TIMING = import.meta.glob('./assets/listen/*.json', { eager: true, import: 'default' }) as Record<
+    string,
+    { lines: { i: number; who: string; start: number }[] }
+>;
+
 export function Listening({ onExit }: { onExit: () => void }) {
     const [open, setOpen] = useState<string | null>(null);
     const [showScript, setShowScript] = useState(false);
     const [lineIdx, setLineIdx] = useState(-1);
     const [pick, setPick] = useState<Record<number, number>>({});
-    const stepRef = useRef(-1);
+    const audioRef = useRef<HTMLAudioElement | null>(null);
+    const [playing, setPlaying] = useState(false);
     const { msg, setMsg } = useVoice();
 
     const dlg = open ? D.dialogues.find((d: any) => d.id === open) : null;
     const qs = open ? LISTEN_QUESTIONS[open] || [] : [];
 
     function playDialogue(rate: number) {
-        if (!dlg) return;
+        const a = audioRef.current;
+        if (!a) return;
         setMsg('');
-        const lines = dlg.lines;
-        const run = (i: number) => {
-            if (i >= lines.length) {
-                stepRef.current = -1;
-                setLineIdx(-1);
-                return;
-            }
-            stepRef.current = i;
-            setLineIdx(i);
-            speak(lines[i].en, {
-                rate,
-                slot: lines[i].who === 'B' ? 1 : 0,
-                onState: (s) => {
-                    if (stepRef.current !== i) return;
-                    if (s === 'idle') {
-                        stepRef.current = -1;
-                        setTimeout(() => run(i + 1), 260);
-                    } else if (s === 'blocked' || s === 'novoice') {
-                        stepRef.current = -1;
-                        setLineIdx(-1);
-                        setMsg(VOICE_MESSAGE[s]);
-                    }
-                },
-            });
-        };
-        run(0);
+        try {
+            a.pause();
+            a.currentTime = 0;
+            a.playbackRate = rate;
+            void a.play();
+        } catch (e) {
+            /* ignore */
+        }
+    }
+
+    function onTime() {
+        const a = audioRef.current;
+        if (!a || !dlg) return;
+        const t = a.currentTime;
+        const list = (DLG_TIMING['./assets/listen/' + dlg.id + '.json'] || { lines: [] }).lines;
+        let idx = -1;
+        for (let i = 0; i < list.length; i++) if (t >= list[i].start) idx = i;
+        setLineIdx(idx);
     }
 
     if (!dlg) {
@@ -496,11 +503,24 @@ export function Listening({ onExit }: { onExit: () => void }) {
             {msg && <p className="fm-vmsg">{msg}</p>}
             <div className="fm-bigcard">
                 <p className="fm-dim fm-scene">{dlg.scene_ar}</p>
-                <button type="button" className={'fm-playbtn' + (lineIdx >= 0 ? ' fm-playing' : '')} onClick={() => playDialogue(0.9)}>
-                    {lineIdx >= 0 ? '🔉' : '▶'}
+                <button type="button" className={'fm-playbtn' + (playing ? ' fm-playing' : '')} onClick={() => playDialogue(1)}>
+                    {playing ? '🔉' : '▶'}
                 </button>
+                <audio
+                    ref={audioRef}
+                    src={DLG_AUDIO['./assets/listen/' + dlg.id + '.mp3']}
+                    preload="auto"
+                    onTimeUpdate={onTime}
+                    onPlay={() => setPlaying(true)}
+                    onEnded={() => {
+                        setPlaying(false);
+                        setLineIdx(-1);
+                    }}
+                    onPause={() => setPlaying(false)}
+                    style={{ display: 'none' }}
+                />
                 <div className="fm-grades">
-                    <button type="button" className="fm-grade" onClick={() => playDialogue(0.6)}>🐢 أبطأ</button>
+                    <button type="button" className="fm-grade" onClick={() => playDialogue(0.7)}>🐢 أبطأ</button>
                     {answered === qs.length && (
                         <button type="button" className="fm-grade" onClick={() => { setShowScript(!showScript); }}>
                             {showScript ? 'اخفي النص' : 'اعرض النص'}
