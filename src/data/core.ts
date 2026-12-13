@@ -8,7 +8,7 @@ export const CORE: any = {
     "source_book": "الانجليزية بدون معلم - محسة الجبالي (151 صفحة)",
     "counts": {
         "units": 8,
-        "vocab": 213,
+        "vocab": 224,
         "grammar": 9,
         "phrases": 26,
         "dialogues": 43,
@@ -4421,6 +4421,24 @@ export const CORE: any = {
                 "T16-5",
                 "T16-6",
                 "T16-7"
+            ]
+        },
+        {
+            "id": "T17",
+            "title_ar": "الجسم والصحة",
+            "title_en": "body and health",
+            "vocab_ids": [
+                "T17-1",
+                "T17-2",
+                "T17-3",
+                "T17-4",
+                "T17-5",
+                "T17-6",
+                "T17-7",
+                "T17-8",
+                "T17-9",
+                "T17-10",
+                "T17-11"
             ]
         }
     ]

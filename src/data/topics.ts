@@ -445,5 +445,126 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "I have a yellow bag.",
         "ex_ar": "عندي حقيبة صفراء.",
         "src": "added"
+    },
+    {
+        "id": "T17-1",
+        "unit": null,
+        "topic": "T17",
+        "en": "arm",
+        "ar": "ذراع",
+        "pos": "اسم",
+        "ex_en": "My arm hurts after the gym.",
+        "ex_ar": "تؤلمني ذراعي بعد النادي.",
+        "src": "added"
+    },
+    {
+        "id": "T17-2",
+        "unit": null,
+        "topic": "T17",
+        "en": "body",
+        "ar": "جسم",
+        "pos": "اسم",
+        "ex_en": "The body needs water every day.",
+        "ex_ar": "يحتاج الجسم إلى الماء كل يوم.",
+        "src": "added"
+    },
+    {
+        "id": "T17-3",
+        "unit": null,
+        "topic": "T17",
+        "en": "die",
+        "ar": "يموت",
+        "pos": "فعل",
+        "ex_en": "The plant will die without water.",
+        "ex_ar": "ستموت النبتة بلا ماء.",
+        "src": "added"
+    },
+    {
+        "id": "T17-4",
+        "unit": null,
+        "topic": "T17",
+        "en": "ear",
+        "ar": "أذن",
+        "pos": "اسم",
+        "ex_en": "My left ear hurts.",
+        "ex_ar": "تؤلمني أذني اليسرى.",
+        "src": "added"
+    },
+    {
+        "id": "T17-5",
+        "unit": null,
+        "topic": "T17",
+        "en": "face",
+        "ar": "وجه",
+        "pos": "اسم",
+        "ex_en": "I wash my face with cold water.",
+        "ex_ar": "أغسل وجهي بماء بارد.",
+        "src": "added"
+    },
+    {
+        "id": "T17-6",
+        "unit": null,
+        "topic": "T17",
+        "en": "hair",
+        "ar": "شعر",
+        "pos": "اسم",
+        "ex_en": "I cut my hair every month.",
+        "ex_ar": "أقصّ شعري كل شهر.",
+        "src": "added"
+    },
+    {
+        "id": "T17-7",
+        "unit": null,
+        "topic": "T17",
+        "en": "hospital",
+        "ar": "مستشفى",
+        "pos": "اسم",
+        "ex_en": "The hospital is near the station.",
+        "ex_ar": "المستشفى قريب من المحطة.",
+        "src": "added"
+    },
+    {
+        "id": "T17-8",
+        "unit": null,
+        "topic": "T17",
+        "en": "leg",
+        "ar": "ساق",
+        "pos": "اسم",
+        "ex_en": "My leg hurts after the long walk.",
+        "ex_ar": "تؤلمني ساقي بعد المشي الطويل.",
+        "src": "added"
+    },
+    {
+        "id": "T17-9",
+        "unit": null,
+        "topic": "T17",
+        "en": "mouth",
+        "ar": "فم",
+        "pos": "اسم",
+        "ex_en": "My mouth is dry.",
+        "ex_ar": "فمي جاف.",
+        "src": "added"
+    },
+    {
+        "id": "T17-10",
+        "unit": null,
+        "topic": "T17",
+        "en": "nose",
+        "ar": "أنف",
+        "pos": "اسم",
+        "ex_en": "My nose is cold.",
+        "ex_ar": "أنفي بارد.",
+        "src": "added"
+    },
+    {
+        "id": "T17-11",
+        "unit": null,
+        "topic": "T17",
+        "en": "sleep",
+        "ar": "ينام",
+        "pos": "فعل",
+        "ex_en": "I sleep seven hours every night.",
+        "ex_ar": "أنام سبع ساعات كل ليلة.",
+        "src": "added"
     }
 ];
