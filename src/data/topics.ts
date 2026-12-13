@@ -357,5 +357,93 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "I wear a jacket to work.",
         "ex_ar": "ألبس سترة إلى العمل.",
         "src": "added"
+    },
+    {
+        "id": "T12-1",
+        "unit": null,
+        "topic": "T12",
+        "en": "blue",
+        "ar": "أزرق",
+        "pos": "صفة",
+        "ex_en": "The sky is blue today.",
+        "ex_ar": "السماء زرقاء اليوم.",
+        "src": "added"
+    },
+    {
+        "id": "T12-2",
+        "unit": null,
+        "topic": "T12",
+        "en": "brown",
+        "ar": "بني",
+        "pos": "صفة",
+        "ex_en": "My shoes are brown.",
+        "ex_ar": "حذائي بني.",
+        "src": "added"
+    },
+    {
+        "id": "T12-3",
+        "unit": null,
+        "topic": "T12",
+        "en": "dark",
+        "ar": "داكن",
+        "pos": "صفة",
+        "ex_en": "It is dark outside now.",
+        "ex_ar": "الجو داكن في الخارج الآن.",
+        "src": "added"
+    },
+    {
+        "id": "T12-4",
+        "unit": null,
+        "topic": "T12",
+        "en": "draw",
+        "ar": "يرسم",
+        "pos": "فعل",
+        "ex_en": "I draw at the weekend.",
+        "ex_ar": "أرسم في عطلة الأسبوع.",
+        "src": "added"
+    },
+    {
+        "id": "T12-5",
+        "unit": null,
+        "topic": "T12",
+        "en": "green",
+        "ar": "أخضر",
+        "pos": "صفة",
+        "ex_en": "The trees are green in spring.",
+        "ex_ar": "الأشجار خضراء في الربيع.",
+        "src": "added"
+    },
+    {
+        "id": "T12-6",
+        "unit": null,
+        "topic": "T12",
+        "en": "grey",
+        "ar": "رمادي",
+        "pos": "صفة",
+        "ex_en": "The sky is grey today.",
+        "ex_ar": "السماء رمادية اليوم.",
+        "src": "added"
+    },
+    {
+        "id": "T12-7",
+        "unit": null,
+        "topic": "T12",
+        "en": "paint",
+        "ar": "يدهن",
+        "pos": "فعل",
+        "ex_en": "I paint the wall white.",
+        "ex_ar": "أدهن الحائط باللون الأبيض.",
+        "src": "added"
+    },
+    {
+        "id": "T12-8",
+        "unit": null,
+        "topic": "T12",
+        "en": "yellow",
+        "ar": "أصفر",
+        "pos": "صفة",
+        "ex_en": "I have a yellow bag.",
+        "ex_ar": "عندي حقيبة صفراء.",
+        "src": "added"
     }
 ];
