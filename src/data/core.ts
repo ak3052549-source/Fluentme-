@@ -9,7 +9,7 @@ export const CORE: any = {
     "counts": {
         "units": 8,
         "vocab": 540,
-        "grammar": 9,
+        "grammar": 13,
         "phrases": 26,
         "dialogues": 43,
         "library": 26,
@@ -76,7 +76,7 @@ export const CORE: any = {
                     "example": "I'm / he's / she's / it's / we're / they're / isn't / aren't"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: نسيان الفعل مع الصفة أو الاسم. نقول She is tired لا She tired. ونقول I am 26 years old لا I have 26 years.",
+            "common_mistake_ar": "الخطأ الشائع: نسيان الفعل مع الصفة أو الاسم. نقول She is tired لا She tired. ونقول I am twenty years old لا I have twenty years.",
             "example": "I am from Egypt. My father is a doctor. We are at home.",
             "quiz_ids": [
                 "Q3",
@@ -321,6 +321,457 @@ export const CORE: any = {
                 "Q31",
                 "Q41"
             ]
+        },
+        {
+            "id": "G47",
+            "order": 10,
+            "level": "A1",
+            "unit": "U7",
+            "block": "F",
+            "family": "G2",
+            "title_ar": "الماضي: was و were",
+            "title_en": "was / were",
+            "book_ref": "",
+            "rule_ar": "was و were هما كان و كانت. was مع I و he و she و it، و were مع you و we و they، وبلا فعل مساعد: نقول I was tired لا I am tired yesterday.",
+            "forms": [
+                {
+                    "label": "مثبت",
+                    "example": "I was at work. / She was at home. / We were at home."
+                },
+                {
+                    "label": "منفي",
+                    "example": "I wasn't at work. / She wasn't at home. / They weren't at home."
+                },
+                {
+                    "label": "سؤال",
+                    "example": "Was she at home? / Were you at work?"
+                },
+                {
+                    "label": "جواب قصير",
+                    "example": "Yes, she was. / No, she wasn't. / Yes, we were. / No, they weren't."
+                }
+            ],
+            "common_mistake_ar": "I were tired: المتعلم يستخدم were مع I لأنها تشبه you، والصواب I was.",
+            "example": "I was at work yesterday. / The children were at home. / Were you sick yesterday.",
+            "examples": [
+                "I was at work yesterday.",
+                "The children were at home.",
+                "Were you sick yesterday?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ at home yesterday.",
+                    "options": [
+                        "was",
+                        "were",
+                        "am",
+                        "be"
+                    ],
+                    "answer": 0,
+                    "why": "مع I نستخدم was."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She ___ at school yesterday.",
+                    "options": [
+                        "wasn't",
+                        "weren't",
+                        "isn't",
+                        "aren't"
+                    ],
+                    "answer": 0,
+                    "why": "النفي مع she هو wasn't."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I were at work yesterday.",
+                    "accept": [
+                        "I was at work yesterday."
+                    ],
+                    "why": "مع I نستخدم was، و yesterday تحتاج ماضيًا."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "you",
+                        "Were",
+                        "sick",
+                        "yesterday"
+                    ],
+                    "answer": "Were you sick yesterday?",
+                    "why": "السؤال يبدأ بـ Were ثم الفاعل."
+                },
+                {
+                    "kind": "answer",
+                    "q": "Was she at home?",
+                    "options": [
+                        "Yes, she was.",
+                        "Yes, she were.",
+                        "Yes, she is.",
+                        "Yes, she did."
+                    ],
+                    "answer": 0,
+                    "why": "الجواب القصير يعيد الفعل المساعد نفسه: was."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تريد أن تقول إنك كنت متعبًا أمس.",
+                    "options": [
+                        "I was tired yesterday.",
+                        "I were tired yesterday.",
+                        "I am tired yesterday.",
+                        "I was tired tomorrow."
+                    ],
+                    "answer": 0,
+                    "why": "الماضي مع I هو was، و yesterday تحتاج ماضيًا."
+                }
+            ],
+            "words_used": [
+                "home",
+                "work",
+                "yesterday",
+                "sick",
+                "tired",
+                "happy",
+                "school",
+                "at"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G48",
+            "order": 11,
+            "level": "A1",
+            "unit": "U7",
+            "block": "A",
+            "family": "",
+            "title_ar": "very مع الصفة، و and و but",
+            "title_en": "very + adjective; and / but",
+            "book_ref": "",
+            "rule_ar": "very تأتي قبل الصفة: very tired. و and تجمع صفتين متوافقتين، و but تفصل بين صفتين متعارضتين: tired but happy.",
+            "forms": [
+                {
+                    "label": "very + صفة",
+                    "example": "very tired / very happy / very small"
+                },
+                {
+                    "label": "and",
+                    "example": "tired and hungry"
+                },
+                {
+                    "label": "but",
+                    "example": "small but clean"
+                }
+            ],
+            "common_mistake_ar": "I very like it: very لا تصف الفعل، نقول I really like it أو I like it very much.",
+            "example": "I am very tired today. / She is tired but happy. / The room is small but clean.",
+            "examples": [
+                "I am very tired today.",
+                "She is tired but happy.",
+                "The room is small but clean."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I am ___ tired today.",
+                    "options": [
+                        "very",
+                        "much",
+                        "many",
+                        "very much"
+                    ],
+                    "answer": 0,
+                    "why": "very تأتي قبل الصفة مباشرة."
+                },
+                {
+                    "kind": "choice",
+                    "q": "The room is small ___ clean.",
+                    "options": [
+                        "and",
+                        "but",
+                        "or",
+                        "because"
+                    ],
+                    "answer": 1,
+                    "why": "but بين صفتين متعارضتين."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I am hungry ___ tired.",
+                    "options": [
+                        "and",
+                        "but",
+                        "or",
+                        "because"
+                    ],
+                    "answer": 0,
+                    "why": "and تجمع صفتين متوافقتين."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I very like this food.",
+                    "accept": [
+                        "I really like this food.",
+                        "I like this food very much."
+                    ],
+                    "why": "very لا تأتي قبل الفعل."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "tired",
+                        "but",
+                        "She",
+                        "is",
+                        "happy"
+                    ],
+                    "answer": "She is tired but happy.",
+                    "why": "الصفة بعد الفعل، و but بين الصفتين."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تصف يومك: أنت متعب لكن سعيد.",
+                    "options": [
+                        "I am tired but happy.",
+                        "I very tired but happy.",
+                        "I am tired but I happy.",
+                        "I am tired but happy very."
+                    ],
+                    "answer": 0,
+                    "why": "نحتاج am، و but بين الصفتين."
+                }
+            ],
+            "words_used": [
+                "very",
+                "and",
+                "but",
+                "tired",
+                "happy",
+                "hungry",
+                "small",
+                "clean",
+                "room",
+                "food"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G49",
+            "order": 12,
+            "level": "A1",
+            "unit": "U7",
+            "block": "D",
+            "family": "G7",
+            "title_ar": "المضارع المستمر: السؤال والجواب القصير",
+            "title_en": "Present continuous: questions and short answers",
+            "book_ref": "",
+            "rule_ar": "السؤال بتقديم am/is/are على الفاعل: Are you working? والجواب القصير يعيد الفعل المساعد نفسه: Yes, I am / No, I'm not.",
+            "forms": [
+                {
+                    "label": "سؤال",
+                    "example": "Are you working now? / Is she eating? / What are you doing?"
+                },
+                {
+                    "label": "جواب قصير",
+                    "example": "Yes, I am. / No, I'm not. / Yes, she is. / No, she isn't."
+                }
+            ],
+            "common_mistake_ar": "Do you working?: السؤال يحتاج are لا do.",
+            "example": "Are you working now? / What are you doing? / Is she eating?",
+            "examples": [
+                "Are you working now?",
+                "What are you doing?",
+                "Is she eating?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "___ you working now?",
+                    "options": [
+                        "Are",
+                        "Do",
+                        "Is",
+                        "Be"
+                    ],
+                    "answer": 0,
+                    "why": "you مع المضارع المستمر يأخذ are."
+                },
+                {
+                    "kind": "choice",
+                    "q": "What ___ she doing?",
+                    "options": [
+                        "is",
+                        "are",
+                        "does",
+                        "do"
+                    ],
+                    "answer": 0,
+                    "why": "she مع المضارع المستمر يأخذ is."
+                },
+                {
+                    "kind": "answer",
+                    "q": "Are you listening?",
+                    "options": [
+                        "Yes, I am.",
+                        "Yes, I do.",
+                        "Yes, I listening.",
+                        "Yes, am I."
+                    ],
+                    "answer": 0,
+                    "why": "الجواب القصير يعيد are في صورة am."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "working",
+                        "Are",
+                        "today",
+                        "you"
+                    ],
+                    "answer": "Are you working today?",
+                    "why": "السؤال يبدأ بـ Are ثم الفاعل ثم الفعل + ing."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "Do you working now?",
+                    "accept": [
+                        "Are you working now?"
+                    ],
+                    "why": "المضارع المستمر يسأل بـ are لا do."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تسأل صديقك إن كان يعمل الآن.",
+                    "options": [
+                        "Are you working now?",
+                        "Do you working now?",
+                        "Are you work now?",
+                        "You are working now?"
+                    ],
+                    "answer": 0,
+                    "why": "السؤال بتقديم are على الفاعل."
+                }
+            ],
+            "words_used": [
+                "work",
+                "now",
+                "today",
+                "what",
+                "eat",
+                "listen"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G50",
+            "order": 13,
+            "level": "A1",
+            "unit": "U7",
+            "block": "C",
+            "family": "G6",
+            "title_ar": "المضارع البسيط: أسئلة wh",
+            "title_en": "Present simple: wh-questions",
+            "book_ref": "",
+            "rule_ar": "السؤال يبدأ بأداة السؤال ثم do أو does ثم الفاعل ثم الفعل في المصدر: Where do you work? What does she want?",
+            "forms": [
+                {
+                    "label": "do مع I/you/we/they",
+                    "example": "Where do you work? / When do you study?"
+                },
+                {
+                    "label": "does مع he/she/it",
+                    "example": "What does she want? / Where does he live?"
+                }
+            ],
+            "common_mistake_ar": "Where you work?: الأداة وحدها لا تسأل، نحتاج do بعدها.",
+            "example": "Where do you work? / What does she want? / When do you study?",
+            "examples": [
+                "Where do you work?",
+                "What does she want?",
+                "When do you study?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "Where ___ you work?",
+                    "options": [
+                        "do",
+                        "does",
+                        "are",
+                        "is"
+                    ],
+                    "answer": 0,
+                    "why": "you يأخذ do في المضارع البسيط."
+                },
+                {
+                    "kind": "choice",
+                    "q": "What ___ she want?",
+                    "options": [
+                        "does",
+                        "do",
+                        "is",
+                        "are"
+                    ],
+                    "answer": 0,
+                    "why": "she يأخذ does، وبعدها الفعل في المصدر."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "do",
+                        "Where",
+                        "work",
+                        "you"
+                    ],
+                    "answer": "Where do you work?",
+                    "why": "الأداة ثم do ثم الفاعل ثم المصدر."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "What does she wants?",
+                    "accept": [
+                        "What does she want?"
+                    ],
+                    "why": "بعد does يعود الفعل إلى المصدر."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ do you study English?",
+                    "options": [
+                        "Why",
+                        "What",
+                        "Who",
+                        "Whose"
+                    ],
+                    "answer": 0,
+                    "why": "why للسؤال عن السبب."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تسأل صديقك أين يعمل.",
+                    "options": [
+                        "Where do you work?",
+                        "Where you work?",
+                        "Where does you work?",
+                        "Where do you works?"
+                    ],
+                    "answer": 0,
+                    "why": "الأداة ثم do ثم الفاعل ثم المصدر."
+                }
+            ],
+            "words_used": [
+                "where",
+                "what",
+                "when",
+                "why",
+                "work",
+                "study",
+                "want",
+                "live",
+                "do"
+            ],
+            "quiz_ids": []
         }
     ],
     "phrases": [

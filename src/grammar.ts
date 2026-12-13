@@ -1,3 +1,5 @@
+import { D } from './data';
+
 // One check per grammar point, so a grammar card can actually be answered in
 // review instead of only read.
 
@@ -61,5 +63,18 @@ export const GRAMMAR_DRILLS: Record<string, Drill> = {
 };
 
 export function drillFor(grammarId: string): Drill | undefined {
-    return GRAMMAR_DRILLS[grammarId];
+    const kept = GRAMMAR_DRILLS[grammarId];
+    if (kept) return kept;
+    // Points written after the nine carry their own exercises; the first one is
+    // the review drill, so a new point never opens an empty card.
+    const g = ((D as any).grammar || []).find((x: any) => x.id === grammarId);
+    const ex = g && (g.exercises || [])[0];
+    if (!ex) return undefined;
+    if (ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say') {
+        return { q: ex.q || ex.prompt_ar || '', options: ex.options, answer: ex.answer, why: ex.why };
+    }
+    if (ex.kind === 'order') {
+        return { q: 'رتّب الكلمات: ' + ex.tokens.join(' / '), options: [ex.answer, ex.tokens.join(' '), ex.tokens.slice().reverse().join(' '), ex.answer.replace('?', '.')], answer: 0, why: ex.why };
+    }
+    return { q: 'صحّح: ' + ex.wrong, options: [ex.accept[0], ex.wrong, ex.wrong.replace('were', 'was'), ex.accept[0].replace(' was ', ' were ')], answer: 0, why: ex.why };
 }
