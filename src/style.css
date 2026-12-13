@@ -405,3 +405,26 @@ body { background: var(--ds-page); }
 .fm-strong { font-weight: 700; }
 
 .fm-dlnote { text-align: center; margin: 14px 0 4px; }
+
+/* word card behind a topic tile */
+.fm-wcoverlay { position: fixed; inset: 0; z-index: 40; display: flex; align-items: flex-end; justify-content: center; }
+.fm-wcback { position: absolute; inset: 0; border: 0; padding: 0; background: rgba(43, 29, 20, .38); cursor: pointer; }
+.fm-wcard { position: relative; width: 100%; max-width: 430px; background: var(--card); border: 2px solid var(--line2); border-bottom: 0; border-radius: 24px 24px 0 0; padding: 16px 18px 20px; box-shadow: 0 -14px 40px -24px rgba(43, 29, 20, .6); max-height: 92vh; overflow-y: auto; animation: fmwcup .22s ease-out; }
+@keyframes fmwcup { from { transform: translateY(18px); opacity: .6 } to { transform: none; opacity: 1 } }
+.fm-wcx { position: absolute; top: 10px; left: 12px; }
+.fm-wcart { border-radius: 18px; background: radial-gradient(circle at 34% 24%, #FFFDF7, #EFE3CD); display: flex; align-items: center; justify-content: center; aspect-ratio: 4/3; max-height: 38vh; overflow: hidden; padding: 6px; }
+.fm-wcart .fm-art svg { max-height: 36vh; }
+.fm-wcword { font-size: 34px; font-weight: 700; color: var(--ink); }
+.fm-wchead { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 12px; }
+.fm-wcen { direction: ltr; unicode-bidi: isolate; font-size: 27px; font-weight: 700; color: var(--ink); }
+.fm-wcspk { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 999px; border: 2px solid var(--line2); background: var(--sand); color: var(--clay); cursor: pointer; padding: 0; }
+.fm-wcspk svg { width: 18px; height: 18px; }
+.fm-wcspksm { width: 28px; height: 28px; flex: none; }
+.fm-wcspksm svg { width: 15px; height: 15px; }
+.fm-wcar { text-align: center; font-size: 19px; color: var(--ink2); margin-top: 6px; }
+.fm-wcpos { text-align: center; font-size: 12.5px; color: var(--dim2); margin-top: 4px; }
+.fm-wcex { margin-top: 14px; border: 2px solid var(--line2); border-radius: 16px; padding: 10px 12px; background: var(--sand); }
+.fm-wcexrow { display: flex; align-items: flex-start; gap: 8px; }
+.fm-wcexen { flex: 1; direction: ltr; unicode-bidi: isolate; text-align: right; font-size: 16px; color: var(--ink); line-height: 1.45; }
+.fm-wcexar { font-size: 14px; color: var(--dim2); margin-top: 6px; line-height: 1.5; }
+.fm-wcdone { width: 100%; margin-top: 16px; }

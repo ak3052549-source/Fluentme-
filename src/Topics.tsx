@@ -1,6 +1,13 @@
 // Word pictures, grouped by topic. A tile carries the drawing, the English
-// word, the Arabic meaning, and a tap to hear it. A word with no honest
-// picture gets the same tile without the picture: word, meaning and audio.
+// word, the Arabic meaning, and a tap opens the word card and says the word.
+// A word with no honest picture gets the same tile without the picture:
+// word, meaning and audio.
+//
+// The card is the point of the tap: the grid is a sheet you browse, and a tap
+// that only played a sound left the learner with nothing to look at. The card
+// repeats the picture large, the word, the meaning, the part of speech and the
+// example sentence the bank already carries for every word, with audio on the
+// word and on the sentence.
 import React, { useState } from 'react';
 import { D } from './data';
 import { fmt, wordNoun } from './ar';
@@ -46,11 +53,11 @@ function Speaker() {
     );
 }
 
-function Tile({ w }: { w: Word }) {
+function Tile({ w, onOpen }: { w: Word; onOpen: (w: Word) => void }) {
     const drawn = hasArt(w.id);
     if (!drawn && isWordOnly(w.id)) {
         return (
-            <button type="button" className="fm-tile fm-tile-word" onClick={() => speak(w.en)}>
+            <button type="button" className="fm-tile fm-tile-word" onClick={() => onOpen(w)}>
                 <span className="fm-tile-wordface">
                     <span className="fm-tile-en fm-en fm-tile-enbig">{w.en}</span>
                     <span className="fm-tile-ar">{w.ar}</span>
@@ -60,7 +67,7 @@ function Tile({ w }: { w: Word }) {
         );
     }
     return (
-        <button type="button" className={'fm-tile' + (drawn ? '' : ' fm-tile-off')} onClick={() => drawn && speak(w.en)}>
+        <button type="button" className={'fm-tile' + (drawn ? '' : ' fm-tile-off')} onClick={() => drawn && onOpen(w)}>
             <span className="fm-tile-art">
                 {drawn ? <WordArt id={w.id} /> : <span className="fm-tile-none">بالصور قريبًا</span>}
             </span>
@@ -71,8 +78,44 @@ function Tile({ w }: { w: Word }) {
     );
 }
 
+function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
+    const drawn = hasArt(w.id);
+    return (
+        <div className="fm-wcoverlay" role="dialog" aria-modal="true" aria-label={w.ar}>
+            <button type="button" className="fm-wcback" onClick={onClose} aria-label="إغلاق" />
+            <div className="fm-wcard">
+                <button type="button" className="fm-x fm-wcx" onClick={onClose} aria-label="إغلاق">✕</button>
+                <div className="fm-wcart">
+                    {drawn ? <WordArt id={w.id} /> : <span className="fm-wcword fm-en">{w.en}</span>}
+                </div>
+                <div className="fm-wchead">
+                    <span className="fm-wcen fm-en">{w.en}</span>
+                    <button type="button" className="fm-wcspk" onClick={() => speak(w.en)} aria-label="اسمع الكلمة">
+                        <Speaker />
+                    </button>
+                </div>
+                <div className="fm-wcar">{w.ar}</div>
+                {w.pos ? <div className="fm-wcpos">{w.pos}</div> : null}
+                {w.ex_en ? (
+                    <div className="fm-wcex">
+                        <div className="fm-wcexrow">
+                            <span className="fm-wcexen fm-en">{w.ex_en}</span>
+                            <button type="button" className="fm-wcspk fm-wcspksm" onClick={() => speak(w.ex_en || '')} aria-label="اسمع المثال">
+                                <Speaker />
+                            </button>
+                        </div>
+                        {w.ex_ar ? <div className="fm-wcexar">{w.ex_ar}</div> : null}
+                    </div>
+                ) : null}
+                <button type="button" className="fm-cta fm-wcdone" onClick={onClose}>تمام</button>
+            </div>
+        </div>
+    );
+}
+
 export function Topics({ onExit }: { onExit: () => void }) {
     const [open, setOpen] = useState<string | null>(null);
+    const [card, setCard] = useState<Word | null>(null);
     const units = (D.units || []) as Unit[];
     const topics = topicsOf(units);
 
@@ -87,10 +130,11 @@ export function Topics({ onExit }: { onExit: () => void }) {
                 </div>
                 <div className="fm-tiles">
                     {(t ? t.words : []).map((w) => (
-                        <Tile key={w.id} w={w} />
+                        <Tile key={w.id} w={w} onOpen={(x) => { setCard(x); speak(x.en); }} />
                     ))}
                 </div>
                 <button type="button" className="fm-skip" onClick={onExit}>تخطَّ الآن</button>
+                {card ? <WordCard w={card} onClose={() => setCard(null)} /> : null}
             </div>
         );
     }
