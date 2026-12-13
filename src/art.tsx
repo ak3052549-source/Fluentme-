@@ -232,7 +232,7 @@ const ART: Record<string, string> = {
 // Words with no honest picture: the meaning is a feeling or a judgement, and
 // any drawing would say something else. They get a word-only tile that still
 // carries the English word, the Arabic and the audio.
-export const TEXT_ONLY = new Set<string>(['U4-21', 'U2-3', 'U2-4', 'U2-7', 'U2-8', 'U2-9', 'U2-10', 'U2-13', 'U2-17', 'U2-19']);
+export const TEXT_ONLY = new Set<string>(['U5-20', 'U4-21', 'U2-3', 'U2-4', 'U2-7', 'U2-8', 'U2-9', 'U2-10', 'U2-13', 'U2-17', 'U2-19']);
 
 export function hasArt(id: string): boolean {
     return !!ART[id];
