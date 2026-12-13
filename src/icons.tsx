@@ -21,7 +21,7 @@ const BODY: Record<IconName, React.ReactNode> = {
     mute: <><path d="M4 10h3l4-3v10l-4-3H4z" fill="currentColor" stroke="none" /><path d="M15.2 9.8l4.4 4.4" /><path d="M19.6 9.8l-4.4 4.4" /></>,
     playing: <><path d="M4 10h3l4-3v10l-4-3H4z" fill="currentColor" stroke="none" /><path d="M15.4 9.6a3.8 3.8 0 0 1 0 4.8" /></>,
     play: <path d="M8.6 5.6l10.2 6.4-10.2 6.4z" fill="currentColor" stroke="none" />,
-    gem: <><path d="M7.6 4.8h8.8l3.8 5L12 20.2 3.8 9.8z" /><path d="M4 9.8h16" /><path d="M9.4 4.9L7.8 9.8 12 20" /><path d="M14.6 4.9l1.6 4.9-4.2 10.2" /></>,
+    gem: <><path d="M7.6 4.8h8.8l3.8 5L12 20.2 3.8 9.8z" /><path d="M3.8 9.8h16.4" /></>,
     flame: <path d="M12 3.6c3.2 3.4 6.2 6.1 6.2 9.8a6.2 6.2 0 1 1-12.4 0c0-2.3 1.1-4 2.6-5.6.4 1.7 1.1 2.6 2 3 .6-2.7.7-5.1 1.6-7.2z" fill="currentColor" stroke="none" />,
     lock: <><rect x="5" y="10.2" width="14" height="9.6" rx="2.6" /><path d="M8.4 10.2V8a3.6 3.6 0 0 1 7.2 0v2.2" /></>,
     star: <path d="M12 4.2l2.4 5 5.5.7-4 3.9 1 5.5-4.9-2.8-4.9 2.8 1-5.5-4-3.9 5.5-.7z" fill="currentColor" stroke="none" />,
