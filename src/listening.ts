@@ -40,9 +40,9 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         },
         {
             q: "How much is it?",
-            options: ["nine dollars thirty", "nine dollars", "thirty dollars", "ninety dollars"],
+            options: ["one hundred and thirty pounds", "one hundred and three pounds", "three hundred pounds", "thirty pounds"],
             answer: 0,
-            why: "\"Nine dollars thirty.\"",
+            why: "\"One hundred and thirty pounds.\"",
         },
     ],
     D3: [
@@ -120,9 +120,9 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         },
         {
             q: "How much is it?",
-            options: ["forty pounds", "fourteen pounds", "four pounds", "a hundred pounds"],
+            options: ["sixty pounds", "sixteen pounds", "six pounds", "a hundred pounds"],
             answer: 0,
-            why: "\"Forty pounds.\"",
+            why: "\"Sixty pounds.\"",
         },
     ],
     D7: [
@@ -240,17 +240,17 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         },
         {
             q: "How much is the ticket?",
-            options: ["seven pounds", "forty pounds", "seventeen pounds", "ten pounds"],
+            options: ["ten pounds", "forty pounds", "seventeen pounds", "seven pounds"],
             answer: 0,
-            why: "\"Seven pounds.\"",
+            why: "\"Ten pounds.\"",
         },
     ],
     D13: [
         {
             q: "How much are the tomatoes?",
-            options: ["fifteen pounds a kilo", "ten pounds a kilo", "twenty-five pounds", "five pounds"],
+            options: ["thirty pounds a kilo", "twenty pounds a kilo", "forty pounds", "five pounds"],
             answer: 0,
-            why: "\"Fifteen pounds a kilo.\"",
+            why: "\"Thirty pounds a kilo.\"",
         },
         {
             q: "How many cucumbers?",
@@ -260,9 +260,9 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         },
         {
             q: "How much in total?",
-            options: ["twenty-five pounds", "fifteen pounds", "ten pounds", "forty pounds"],
+            options: ["forty pounds", "thirty pounds", "twenty pounds", "twenty-five pounds"],
             answer: 0,
-            why: "\"Twenty-five pounds.\"",
+            why: "\"Forty pounds.\"",
         },
     ],
     D14: [
@@ -368,15 +368,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D19: [
         {
             q: "How much is a month?",
-            options: ["six hundred pounds", "four hundred pounds", "sixty pounds", "a hundred pounds"],
+            options: ["one thousand two hundred pounds", "eight hundred pounds", "two hundred pounds", "a hundred pounds"],
             answer: 0,
-            why: "\"Six hundred pounds, and there's a student price.\"",
+            why: "\"One thousand two hundred pounds, and there is a student price.\"",
         },
         {
             q: "How much is the student price?",
-            options: ["four hundred", "six hundred", "forty", "a hundred"],
+            options: ["eight hundred", "one thousand two hundred", "four hundred", "a hundred"],
             answer: 0,
-            why: "\"Four hundred.\"",
+            why: "\"Eight hundred.\"",
         },
         {
             q: "What time does the gym open?",
@@ -454,9 +454,9 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         },
         {
             q: "How much is the rent?",
-            options: ["four thousand a month", "four hundred a month", "fourteen thousand", "four thousand a year"],
+            options: ["eight thousand a month", "eight hundred a month", "eighteen thousand", "eight thousand a year"],
             answer: 0,
-            why: "\"Four thousand a month, plus the bills.\"",
+            why: "\"Eight thousand a month, plus the bills.\"",
         },
         {
             q: "What is in the flat?",
@@ -480,9 +480,9 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         },
         {
             q: "How much is it?",
-            options: ["two hundred pounds", "a hundred pounds", "twenty pounds", "two thousand"],
+            options: ["one thousand pounds", "a hundred pounds", "twenty pounds", "two thousand"],
             answer: 0,
-            why: "\"Two hundred pounds.\"",
+            why: "\"One thousand pounds.\"",
         },
     ],
     D25: [
@@ -688,9 +688,9 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D35: [
         {
             q: "How much is the bill?",
-            options: ["fifty pounds", "fifteen pounds", "five pounds", "a hundred pounds"],
+            options: ["one thousand pounds", "a hundred pounds", "fifty pounds", "five hundred pounds"],
             answer: 0,
-            why: "\"It's fifty pounds.\"",
+            why: "\"It's one thousand pounds.\"",
         },
         {
             q: "How many people are there?",
@@ -699,10 +699,10 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"There are five of us.\"",
         },
         {
-            q: "How is the ten pounds paid?",
-            options: ["by card", "in cash", "with twenty", "not paid"],
+            q: "How is your part paid?",
+            options: ["by card", "in cash", "with five hundred", "not paid"],
             answer: 0,
-            why: "\"I'll pay my ten by card.\"",
+            why: "\"I'll pay my two hundred by card.\"",
         },
     ],
     D36: [
