@@ -9,7 +9,7 @@ export const CORE: any = {
     "counts": {
         "units": 9,
         "vocab": 569,
-        "grammar": 24,
+        "grammar": 29,
         "phrases": 26,
         "dialogues": 43,
         "library": 26,
@@ -1994,6 +1994,530 @@ export const CORE: any = {
                 "office",
                 "door",
                 "want"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G10",
+            "order": 10,
+            "level": "A1",
+            "unit": "U1",
+            "block": "B",
+            "family": "G1",
+            "title_ar": "الضمائر: I و you و he",
+            "title_en": "Subject pronouns",
+            "book_ref": "",
+            "rule_ar": "الضمير يحل مكان الاسم: I و you و he و she و it و we و they. و he للذكر، و she للأنثى، و it للشيء.",
+            "forms": [
+                {
+                    "label": "مفرد",
+                    "example": "I / you / he / she / it"
+                },
+                {
+                    "label": "جمع",
+                    "example": "we / you / they"
+                }
+            ],
+            "common_mistake_ar": "It is my brother: للشخص he، فنقول He is my brother.",
+            "example": "I am a student. / She is my friend. / They are students.",
+            "examples": [
+                "I am a student.",
+                "She is my friend.",
+                "They are students."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "My sister is a teacher. ___ is from Egypt.",
+                    "options": [
+                        "She",
+                        "He",
+                        "It",
+                        "They"
+                    ],
+                    "answer": 0,
+                    "why": "sister أنثى، فنستخدم She."
+                },
+                {
+                    "kind": "choice",
+                    "q": "My brother and I are students. ___ are at home.",
+                    "options": [
+                        "We",
+                        "They",
+                        "He",
+                        "She"
+                    ],
+                    "answer": 0,
+                    "why": "أنا وأخي = we."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "It is my brother.",
+                    "accept": [
+                        "He is my brother."
+                    ],
+                    "why": "للشخص he لا it."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "student",
+                        "I",
+                        "a",
+                        "am"
+                    ],
+                    "answer": "I am a student.",
+                    "why": "الضمير أولًا ثم الفعل."
+                },
+                {
+                    "kind": "choice",
+                    "q": "My father and my mother are here. ___ are fine.",
+                    "options": [
+                        "They",
+                        "We",
+                        "She",
+                        "It"
+                    ],
+                    "answer": 0,
+                    "why": "اثنان غائبان = they."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تعريف بنفسك: أنت طالب.",
+                    "options": [
+                        "I am a student.",
+                        "I is a student.",
+                        "Me am a student.",
+                        "I are a student."
+                    ],
+                    "answer": 0,
+                    "why": "I تأخذ am."
+                }
+            ],
+            "words_used": [
+                "sister",
+                "brother",
+                "student",
+                "friend",
+                "home",
+                "fine",
+                "teacher"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G11",
+            "order": 11,
+            "level": "A1",
+            "unit": "U1",
+            "block": "B",
+            "family": "G2",
+            "title_ar": "فعل الكينونة: am و is و are",
+            "title_en": "be: affirmative",
+            "book_ref": "",
+            "rule_ar": "am مع I، و is مع he و she و it، و are مع you و we و they. والاختصار I'm و she's و they're.",
+            "forms": [
+                {
+                    "label": "كامل",
+                    "example": "I am a student. / She is a teacher. / They are friends."
+                },
+                {
+                    "label": "مختصر",
+                    "example": "I'm a student. / She's a teacher. / They're friends."
+                }
+            ],
+            "common_mistake_ar": "She teacher: الفعل is لا يُحذف، فنقول She is a teacher.",
+            "example": "I am from Egypt. / She is my friend. / We are students.",
+            "examples": [
+                "I am from Egypt.",
+                "She is my friend.",
+                "We are students."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ from Egypt.",
+                    "options": [
+                        "am",
+                        "is",
+                        "are",
+                        "be"
+                    ],
+                    "answer": 0,
+                    "why": "I تأخذ am."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She ___ a teacher.",
+                    "options": [
+                        "is",
+                        "am",
+                        "are",
+                        "be"
+                    ],
+                    "answer": 0,
+                    "why": "she تأخذ is."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "She teacher.",
+                    "accept": [
+                        "She is a teacher."
+                    ],
+                    "why": "الفعل is لا يُحذف."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "friends",
+                        "We",
+                        "are"
+                    ],
+                    "answer": "We are friends.",
+                    "why": "we تأخذ are."
+                },
+                {
+                    "kind": "choice",
+                    "q": "They ___ from Egypt.",
+                    "options": [
+                        "are",
+                        "is",
+                        "am",
+                        "be"
+                    ],
+                    "answer": 0,
+                    "why": "they تأخذ are."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك من مصر.",
+                    "options": [
+                        "I am from Egypt.",
+                        "I is from Egypt.",
+                        "I are from Egypt.",
+                        "I from Egypt."
+                    ],
+                    "answer": 0,
+                    "why": "I تأخذ am."
+                }
+            ],
+            "words_used": [
+                "student",
+                "teacher",
+                "friend",
+                "from"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G12",
+            "order": 12,
+            "level": "A1",
+            "unit": "U1",
+            "block": "B",
+            "family": "G2",
+            "title_ar": "النفي: am not و isn't",
+            "title_en": "be: negative",
+            "book_ref": "",
+            "rule_ar": "النفي بإضافة not بعد am أو is أو are: I am not late، و She isn't here، و They aren't students.",
+            "forms": [
+                {
+                    "label": "كامل",
+                    "example": "I am not late. / She is not here. / They are not students."
+                },
+                {
+                    "label": "مختصر",
+                    "example": "I'm not late. / She isn't here. / They aren't students."
+                }
+            ],
+            "common_mistake_ar": "I no late: النفي بـ not بعد الفعل، فنقول I am not late.",
+            "example": "I am not late. / She isn't a teacher. / They aren't late.",
+            "examples": [
+                "I am not late.",
+                "She isn't a teacher.",
+                "They aren't late."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ late.",
+                    "options": [
+                        "am not",
+                        "is not",
+                        "are not",
+                        "no"
+                    ],
+                    "answer": 0,
+                    "why": "I تأخذ am not."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She ___ here.",
+                    "options": [
+                        "isn't",
+                        "aren't",
+                        "amn't",
+                        "no"
+                    ],
+                    "answer": 0,
+                    "why": "she تأخذ isn't."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I no late.",
+                    "accept": [
+                        "I am not late."
+                    ],
+                    "why": "النفي بـ not لا بـ no."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "students",
+                        "They",
+                        "aren't"
+                    ],
+                    "answer": "They aren't students.",
+                    "why": "they تأخذ aren't."
+                },
+                {
+                    "kind": "choice",
+                    "q": "We ___ late.",
+                    "options": [
+                        "aren't",
+                        "isn't",
+                        "am not",
+                        "not"
+                    ],
+                    "answer": 0,
+                    "why": "we تأخذ aren't."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك لست متأخرًا.",
+                    "options": [
+                        "I am not late.",
+                        "I no late.",
+                        "I not late.",
+                        "I amn't late."
+                    ],
+                    "answer": 0,
+                    "why": "I am not."
+                }
+            ],
+            "words_used": [
+                "late",
+                "here",
+                "student",
+                "teacher"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G13",
+            "order": 13,
+            "level": "A1",
+            "unit": "U1",
+            "block": "B",
+            "family": "G2",
+            "title_ar": "السؤال: Are you...?",
+            "title_en": "be: yes/no questions",
+            "book_ref": "",
+            "rule_ar": "السؤال بتقديم am أو is أو are على الفاعل: Are you a student? والجواب القصير Yes, I am أو No, I'm not.",
+            "forms": [
+                {
+                    "label": "سؤال",
+                    "example": "Are you a student? / Is she your friend? / Are they here?"
+                },
+                {
+                    "label": "جواب قصير",
+                    "example": "Yes, I am. / No, I'm not. / Yes, she is. / No, they aren't."
+                }
+            ],
+            "common_mistake_ar": "Do you are a student: السؤال بـ are، فنقول Are you a student?",
+            "example": "Are you a student? / Is she your friend? / Are they late?",
+            "examples": [
+                "Are you a student?",
+                "Is she your friend?",
+                "Are they late?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "___ you a student?",
+                    "options": [
+                        "Are",
+                        "Is",
+                        "Am",
+                        "Do"
+                    ],
+                    "answer": 0,
+                    "why": "you تأخذ are في السؤال."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ she your friend?",
+                    "options": [
+                        "Is",
+                        "Are",
+                        "Am",
+                        "Does"
+                    ],
+                    "answer": 0,
+                    "why": "she تأخذ is في السؤال."
+                },
+                {
+                    "kind": "answer",
+                    "q": "Are you a student?",
+                    "options": [
+                        "Yes, I am.",
+                        "Yes, I do.",
+                        "Yes, I'm.",
+                        "Yes, am I."
+                    ],
+                    "answer": 0,
+                    "why": "الجواب القصير يعيد am."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "a",
+                        "Are",
+                        "student",
+                        "you"
+                    ],
+                    "answer": "Are you a student?",
+                    "why": "الفعل أولًا ثم الفاعل."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "Do you are a student?",
+                    "accept": [
+                        "Are you a student?"
+                    ],
+                    "why": "السؤال بـ are لا do."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تسأل صديقك إن كان متأخرًا.",
+                    "options": [
+                        "Are you late?",
+                        "Is you late?",
+                        "Do you late?",
+                        "You are late?"
+                    ],
+                    "answer": 0,
+                    "why": "you تأخذ are في السؤال."
+                }
+            ],
+            "words_used": [
+                "student",
+                "friend",
+                "here",
+                "late"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G14",
+            "order": 14,
+            "level": "A1",
+            "unit": "U1",
+            "block": "A",
+            "family": "G4",
+            "title_ar": "هذا و ذلك و الجمع",
+            "title_en": "this / that / these / those",
+            "book_ref": "",
+            "rule_ar": "this للمفرد القريب، و that للمفرد البعيد، و these للجمع القريب، و those للجمع البعيد.",
+            "forms": [
+                {
+                    "label": "مفرد",
+                    "example": "This is my friend. / That is my friend."
+                },
+                {
+                    "label": "جمع",
+                    "example": "These are my friends. / Those are my friends."
+                }
+            ],
+            "common_mistake_ar": "This are my friends: الجمع يأخذ these، فنقول These are my friends.",
+            "example": "This is my friend. / These are my friends.",
+            "examples": [
+                "This is my friend.",
+                "These are my friends.",
+                "Those are my books."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "___ is my friend.",
+                    "options": [
+                        "This",
+                        "These",
+                        "Those",
+                        "They"
+                    ],
+                    "answer": 0,
+                    "why": "مفرد قريب: this."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ are my friends.",
+                    "options": [
+                        "These",
+                        "This",
+                        "That",
+                        "It"
+                    ],
+                    "answer": 0,
+                    "why": "جمع قريب: these."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "This are my friends.",
+                    "accept": [
+                        "These are my friends."
+                    ],
+                    "why": "الجمع يأخذ these."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "my",
+                        "These",
+                        "are",
+                        "books"
+                    ],
+                    "answer": "These are my books.",
+                    "why": "these ثم are ثم الجمع."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Look at those men. ___ are my friends.",
+                    "options": [
+                        "Those",
+                        "These",
+                        "This",
+                        "That"
+                    ],
+                    "answer": 0,
+                    "why": "جمع بعيد: those."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تشير إلى صديق قريب منك.",
+                    "options": [
+                        "This is my friend.",
+                        "These is my friend.",
+                        "This are my friend.",
+                        "Those is my friend."
+                    ],
+                    "answer": 0,
+                    "why": "مفرد قريب: this is."
+                }
+            ],
+            "words_used": [
+                "friend",
+                "book"
             ],
             "quiz_ids": []
         }
