@@ -464,7 +464,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
         setOffUrls((prev) => ({ ...prev, ...got.urls }));
         setDl(null);
         if (got.failed.length) setDlNote('نزل ' + fmt(got.total - got.failed.length) + ' من ' + fmt(got.total) + '، والباقي محتاج نت.');
-        else if (!offline.isPersistent()) setDlNote('متسجل للجلسة دي بس، المتصفح هنا مانع التخزين.');
+        else if (!offline.isPersistent()) setDlNote('المتصفح هنا مانع التخزين الدايم، فالصوت بيفضل لحد ما تقفل الصفحة.');
     }
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const [playing, setPlaying] = useState(false);
@@ -604,8 +604,10 @@ export function Listening({ onExit }: { onExit: () => void }) {
                 <div className="fm-bigcard fm-dlcard">
                     {savedCount >= Object.keys(DLG_AUDIO).length ? (
                         <>
-                            <p className="fm-strong">الصوت متسجل على الجهاز</p>
-                            <p className="fm-dim fm-small">بيشتغل من غير نت.</p>
+                            <p className="fm-strong">{offline.isPersistent() ? 'الصوت متسجل على الجهاز' : 'الصوت اتحمّل خلاص'}</p>
+                            <p className="fm-dim fm-small">
+                                {offline.isPersistent() ? 'بيشتغل من غير نت، وكمان بعد ما تقفل التطبيق.' : 'بيشتغل من غير نت لحد ما تقفل الصفحة.'}
+                            </p>
                         </>
                     ) : (
                         <>
