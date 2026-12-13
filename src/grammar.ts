@@ -7,16 +7,16 @@ export type Drill = { q: string; options: string[]; answer: number; why: string 
 
 export const GRAMMAR_DRILLS: Record<string, Drill> = {
     G1: {
-        q: 'This is my friend. ___ is a teacher.',
-        options: ['She', 'Her', 'Hers', 'He'],
+        q: 'This book is for ___. (للمتكلّم)',
+        options: ['me', 'I', 'my', 'mine'],
         answer: 0,
-        why: 'قبل الفعل is نحتاج ضمير فاعل: She.',
+        why: 'بعد حرف الجر نستخدم ضمير المفعول: for me.',
     },
     G2: {
-        q: 'They ___ ready now.',
-        options: ['is', 'am', 'are', 'be'],
-        answer: 2,
-        why: 'مع they نستخدم are.',
+        q: 'My sister ___ very tired today.',
+        options: ['is', 'are', 'has', 'be'],
+        answer: 0,
+        why: 'المفرد الغائب يأخذ is، ولا نحذف الفعل قبل الصفة.',
     },
     G3: {
         q: 'I eat ___ apple every morning.',
@@ -25,10 +25,10 @@ export const GRAMMAR_DRILLS: Record<string, Drill> = {
         why: 'apple تبدأ بحرف متحرك، فنستخدم an.',
     },
     G4: {
-        q: '___ books over there are mine. (بعيدة وجمع)',
+        q: '___ are my books. (قريبة وجمع)',
         options: ['This', 'That', 'These', 'Those'],
-        answer: 3,
-        why: 'للجمع البعيد نستخدم those.',
+        answer: 2,
+        why: 'الجمع القريب يأخذ These.',
     },
     G5: {
         q: 'She ___ a new phone.',
