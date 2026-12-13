@@ -428,3 +428,5 @@ body { background: var(--ds-page); }
 .fm-wcexen { flex: 1; direction: ltr; unicode-bidi: isolate; text-align: right; font-size: 16px; color: var(--ink); line-height: 1.45; }
 .fm-wcexar { font-size: 14px; color: var(--dim2); margin-top: 6px; line-height: 1.5; }
 .fm-wcdone { width: 100%; margin-top: 16px; }
+.fm-wchead-lead { margin-top: 18px; }
+.fm-wchead-lead .fm-wcen { font-size: 34px; }

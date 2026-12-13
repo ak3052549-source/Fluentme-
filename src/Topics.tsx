@@ -85,10 +85,12 @@ function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
             <button type="button" className="fm-wcback" onClick={onClose} aria-label="إغلاق" />
             <div className="fm-wcard">
                 <button type="button" className="fm-x fm-wcx" onClick={onClose} aria-label="إغلاق">✕</button>
-                <div className="fm-wcart">
-                    {drawn ? <WordArt id={w.id} /> : <span className="fm-wcword fm-en">{w.en}</span>}
-                </div>
-                <div className="fm-wchead">
+                {drawn ? (
+                    <div className="fm-wcart">
+                        <WordArt id={w.id} />
+                    </div>
+                ) : null}
+                <div className={'fm-wchead' + (drawn ? '' : ' fm-wchead-lead')}>
                     <span className="fm-wcen fm-en">{w.en}</span>
                     <button type="button" className="fm-wcspk" onClick={() => speak(w.en)} aria-label="اسمع الكلمة">
                         <Speaker />
