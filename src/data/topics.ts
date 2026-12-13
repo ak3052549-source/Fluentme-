@@ -874,5 +874,203 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "I want to see the world.",
         "ex_ar": "أريد أن أرى العالم.",
         "src": "added"
+    },
+    {
+        "id": "T20-1",
+        "unit": null,
+        "topic": "T20",
+        "en": "ball",
+        "ar": "كرة",
+        "pos": "اسم",
+        "ex_en": "The children play with a ball in the street.",
+        "ex_ar": "يلعب الأطفال بالكرة في الشارع.",
+        "src": "added"
+    },
+    {
+        "id": "T20-2",
+        "unit": null,
+        "topic": "T20",
+        "en": "band",
+        "ar": "فرقة موسيقية",
+        "pos": "اسم",
+        "ex_en": "My brother plays in a band.",
+        "ex_ar": "يعزف أخي في فرقة موسيقية.",
+        "src": "added"
+    },
+    {
+        "id": "T20-3",
+        "unit": null,
+        "topic": "T20",
+        "en": "camera",
+        "ar": "كاميرا",
+        "pos": "اسم",
+        "ex_en": "I take my camera on holiday.",
+        "ex_ar": "آخذ كاميرتي في العطلة.",
+        "src": "added"
+    },
+    {
+        "id": "T20-4",
+        "unit": null,
+        "topic": "T20",
+        "en": "dance",
+        "ar": "يرقص",
+        "pos": "فعل",
+        "ex_en": "We dance at every wedding.",
+        "ex_ar": "نرقص في كل حفل زفاف.",
+        "src": "added"
+    },
+    {
+        "id": "T20-5",
+        "unit": null,
+        "topic": "T20",
+        "en": "dancing",
+        "ar": "رقص",
+        "pos": "اسم",
+        "ex_en": "Dancing is good exercise.",
+        "ex_ar": "الرقص تمرين جيد.",
+        "src": "added"
+    },
+    {
+        "id": "T20-6",
+        "unit": null,
+        "topic": "T20",
+        "en": "film",
+        "ar": "فيلم",
+        "pos": "اسم",
+        "ex_en": "We watched a long film last night.",
+        "ex_ar": "شاهدنا فيلمًا طويلًا ليلة أمس.",
+        "src": "added"
+    },
+    {
+        "id": "T20-7",
+        "unit": null,
+        "topic": "T20",
+        "en": "football",
+        "ar": "كرة القدم",
+        "pos": "اسم",
+        "ex_en": "I play football on Fridays.",
+        "ex_ar": "ألعب كرة القدم أيام الجمعة.",
+        "src": "added"
+    },
+    {
+        "id": "T20-8",
+        "unit": null,
+        "topic": "T20",
+        "en": "game",
+        "ar": "لعبة",
+        "pos": "اسم",
+        "ex_en": "This game is easy to learn.",
+        "ex_ar": "هذه اللعبة سهلة التعلم.",
+        "src": "added"
+    },
+    {
+        "id": "T20-9",
+        "unit": null,
+        "topic": "T20",
+        "en": "guitar",
+        "ar": "جيتار",
+        "pos": "اسم",
+        "ex_en": "I play the guitar in the evening.",
+        "ex_ar": "أعزف على الجيتار في المساء.",
+        "src": "added"
+    },
+    {
+        "id": "T20-10",
+        "unit": null,
+        "topic": "T20",
+        "en": "movie",
+        "ar": "فيلم سينمائي",
+        "pos": "اسم",
+        "ex_en": "That movie was very funny.",
+        "ex_ar": "كان ذلك الفيلم السينمائي مضحكًا جدًا.",
+        "src": "added"
+    },
+    {
+        "id": "T20-11",
+        "unit": null,
+        "topic": "T20",
+        "en": "music",
+        "ar": "موسيقى",
+        "pos": "اسم",
+        "ex_en": "I listen to music on the bus.",
+        "ex_ar": "أستمع إلى الموسيقى في الحافلة.",
+        "src": "added"
+    },
+    {
+        "id": "T20-12",
+        "unit": null,
+        "topic": "T20",
+        "en": "party",
+        "ar": "حفلة",
+        "pos": "اسم",
+        "ex_en": "Her party is on Saturday.",
+        "ex_ar": "حفلتها يوم السبت.",
+        "src": "added"
+    },
+    {
+        "id": "T20-13",
+        "unit": null,
+        "topic": "T20",
+        "en": "play",
+        "ar": "يلعب",
+        "pos": "فعل",
+        "ex_en": "I play tennis with my friend.",
+        "ex_ar": "ألعب التنس مع صديقي.",
+        "src": "added"
+    },
+    {
+        "id": "T20-14",
+        "unit": null,
+        "topic": "T20",
+        "en": "radio",
+        "ar": "مذياع",
+        "pos": "اسم",
+        "ex_en": "The radio is on in the kitchen.",
+        "ex_ar": "المذياع يعمل في المطبخ.",
+        "src": "added"
+    },
+    {
+        "id": "T20-15",
+        "unit": null,
+        "topic": "T20",
+        "en": "sing",
+        "ar": "يغني",
+        "pos": "فعل",
+        "ex_en": "I sing in the shower.",
+        "ex_ar": "أغني في الحمام.",
+        "src": "added"
+    },
+    {
+        "id": "T20-16",
+        "unit": null,
+        "topic": "T20",
+        "en": "sport",
+        "ar": "رياضة",
+        "pos": "اسم",
+        "ex_en": "Sport is good for the body.",
+        "ex_ar": "الرياضة مفيدة للجسم.",
+        "src": "added"
+    },
+    {
+        "id": "T20-17",
+        "unit": null,
+        "topic": "T20",
+        "en": "swim",
+        "ar": "يسبح",
+        "pos": "فعل",
+        "ex_en": "I swim in the sea every summer.",
+        "ex_ar": "أسبح في البحر كل صيف.",
+        "src": "added"
+    },
+    {
+        "id": "T20-18",
+        "unit": null,
+        "topic": "T20",
+        "en": "tennis",
+        "ar": "تنس",
+        "pos": "اسم",
+        "ex_en": "We play tennis on Sunday.",
+        "ex_ar": "نلعب التنس يوم الأحد.",
+        "src": "added"
     }
 ];
