@@ -9,6 +9,7 @@ import { SOUND_GROUPS, Pair } from './sounds';
 import { LISTEN_QUESTIONS } from './listening';
 import { drillFor } from './grammar';
 import { wordById } from './types';
+import { DLG_AUDIO, DLG_TIMING } from './listenAudio';
 
 function useVoice() {
     const [state, setState] = useState<VoiceState>('idle');
@@ -410,18 +411,8 @@ export function Sounds({ onExit }: { onExit: () => void }) {
 
 /* ---------------------------------------------------------------- listening */
 
-// Pre-generated dialogue audio: one file per dialogue, two fixed voices inside
-// it, A and B, with a short pause between lines. Generated once and shipped, so
-// playback does not depend on the phone having English voices installed.
-const DLG_AUDIO = import.meta.glob('./assets/listen/*.mp3', {
-    eager: true,
-    query: '?url',
-    import: 'default',
-}) as Record<string, string>;
-const DLG_TIMING = import.meta.glob('./assets/listen/*.json', { eager: true, import: 'default' }) as Record<
-    string,
-    { lines: { i: number; who: string; start: number }[] }
->;
+// Pre-generated dialogue audio lives in listenAudio.ts: one file per dialogue,
+// two fixed voices inside it, so playback never depends on the phone's voices.
 
 export function Listening({ onExit }: { onExit: () => void }) {
     const [open, setOpen] = useState<string | null>(null);
@@ -453,7 +444,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
         const a = audioRef.current;
         if (!a || !dlg) return;
         const t = a.currentTime;
-        const list = (DLG_TIMING['./assets/listen/' + dlg.id + '.json'] || { lines: [] }).lines;
+        const list = (DLG_TIMING[dlg.id] || { lines: [] }).lines;
         let idx = -1;
         for (let i = 0; i < list.length; i++) if (t >= list[i].start) idx = i;
         setLineIdx(idx);
@@ -508,7 +499,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
                 </button>
                 <audio
                     ref={audioRef}
-                    src={DLG_AUDIO['./assets/listen/' + dlg.id + '.mp3']}
+                    src={DLG_AUDIO[dlg.id]}
                     preload="auto"
                     onTimeUpdate={onTime}
                     onPlay={() => setPlaying(true)}
