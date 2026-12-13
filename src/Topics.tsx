@@ -119,7 +119,7 @@ function bankTopics(topics: BankTopic[]): Topic[] {
         .map((t) => {
             const ids = t.vocab_ids || [];
             const words = ids.map((id) => WORDS.find((w) => w.id === id)).filter(Boolean) as Word[];
-            return { id: t.id, title: t.title_ar, words, sections: [{ id: t.id + 'S1', title: t.title_ar, words }] };
+            return { id: t.id, title: t.title_ar, words, sections: [{ id: t.id + 'S1', title: '', words }] };
         })
         .filter((t) => t.words.length > 0);
 }
@@ -143,7 +143,7 @@ export function Topics({ onExit }: { onExit: () => void }) {
                 </div>
                 {(t ? t.sections : []).map((sec) => (
                     <div key={sec.id} className="fm-secblock">
-                        <h3 className="fm-secth">{sec.title}</h3>
+                        {sec.title ? <h3 className="fm-secth">{sec.title}</h3> : null}
                         <div className="fm-tiles">
                             {sec.words.map((w) => (
                                 <Tile key={w.id} w={w} onOpen={(x) => { setCard(x); speak(x.en); }} />

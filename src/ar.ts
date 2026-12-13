@@ -53,10 +53,10 @@ export function streakText(n: number): string {
 
 export function lessonsLeftText(n: number): string {
     if (n <= 0) return 'أتممت مهمة اليوم';
-    if (n === 1) return 'يتبقى درس واحد لإتمام مهمة اليوم';
-    if (n === 2) return 'يتبقى درسان لإتمام مهمة اليوم';
-    if (n <= 10) return 'يتبقى ' + fmt(n) + ' دروس لإتمام مهمة اليوم';
-    return 'يتبقى ' + fmt(n) + ' درسًا لإتمام مهمة اليوم';
+    if (n === 1) return 'يتبقّى درس واحد لإتمام مهمة اليوم';
+    if (n === 2) return 'يتبقّى درسان لإتمام مهمة اليوم';
+    if (n <= 10) return 'يتبقّى ' + fmt(n) + ' دروس لإتمام مهمة اليوم';
+    return 'يتبقّى ' + fmt(n) + ' درسًا لإتمام مهمة اليوم';
 }
 
 // Review card wording. Words and grammar points are counted apart, because
@@ -96,15 +96,48 @@ export function missCardText(n: number): string {
 
 export function missLeftText(n: number): string {
     if (n <= 0) return 'أتممت';
-    if (n === 1) return 'يتبقى سؤال واحد';
-    if (n === 2) return 'يتبقى سؤالان';
-    if (n <= 10) return 'يتبقى ' + fmt(n) + ' أسئلة';
-    return 'يتبقى ' + fmt(n) + ' سؤالًا';
+    if (n === 1) return 'يتبقّى سؤال واحد';
+    if (n === 2) return 'يتبقّى سؤالان';
+    if (n <= 10) return 'يتبقّى ' + fmt(n) + ' أسئلة';
+    return 'يتبقّى ' + fmt(n) + ' سؤالًا';
 }
 
-// The tile is 12.5px wide text; a parenthetical there is four pixels of curve
-// and reads as noise. The tile shows the plain gloss and the word card, which
-// has room, keeps the whole thing.
+// A count and its noun have to agree for every count, not just the one that
+// happens to be on screen: 1 and 2 have their own words, 3 to 10 take the
+// plural, 11 to 99 take the singular accusative, and 100 and above the
+// singular. These three are the nouns the interface counts with.
+function counted(n: number, one: string, two: string, few: string, many: string, acc: string): string {
+    if (n === 1) return one;
+    if (n === 2) return two;
+    if (n <= 10) return fmt(n) + ' ' + few;
+    if (n <= 99) return fmt(n) + ' ' + acc;
+    return fmt(n) + ' ' + many;
+}
+
+export function lessonNoun(n: number): string {
+    return counted(n, 'درس واحد', 'درسان', 'دروس', 'درس', 'درسًا');
+}
+
+export function questionNoun(n: number): string {
+    return counted(n, 'سؤال واحد', 'سؤالان', 'أسئلة', 'سؤال', 'سؤالًا');
+}
+
+// When the number is already on screen beside the noun, only the noun is
+// needed, and it still has to be the right form for the count.
+export function pointUnit(n: number): string {
+    if (n === 1) return 'نقطة';
+    if (n === 2) return 'نقطتان';
+    if (n <= 10) return 'نقاط';
+    return 'نقطة';
+}
+
+// The tile is 12.5px wide text; a bracket or a second sense there is a few
+// pixels of noise, so the tile carries one meaning and the word card, which
+// has room, keeps the whole gloss.
 export function glossPlain(s: string): string {
-    return String(s || '').replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s{2,}/g, ' ').trim();
+    return String(s || '')
+        .replace(/\s*\([^)]*\)\s*/g, ' ')
+        .split('/')[0]
+        .replace(/\s{2,}/g, ' ')
+        .trim();
 }

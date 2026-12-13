@@ -11,7 +11,7 @@ import { DEMO, seeded } from './demo';
 import { playCue } from './sfx';
 import { Bar, useReveal } from './motion';
 import { Icon, IconName } from './icons';
-import { fmt, lessonsLeftText, streakText, weekLetter, dueText } from './ar';
+import { fmt, lessonsLeftText, lessonNoun, pointUnit, streakText, weekLetter, dueText } from './ar';
 
 type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics';
 
@@ -121,7 +121,7 @@ export function App() {
                         <h1 className="fm-celeh">أتممت الدرس!</h1>
                         <p className="fm-celesub">{fmt(party.correct)} من {fmt(party.total)} إجابة صحيحة</p>
                         <div className="fm-rewards">
-                            <div className="fm-reward"><b>+{fmt(party.xp)}</b><span><Icon name="gem" /> نقطة</span></div>
+                            <div className="fm-reward"><b>+{fmt(party.xp)}</b><span><Icon name="gem" /> {pointUnit(party.xp)}</span></div>
                             <div className="fm-reward"><b>{fmt(p.streak)}</b><span><Icon name="flame" /> {streakText(p.streak)}</span></div>
                         </div>
                         <button type="button" className="fm-cta" onClick={home}>أكمل</button>
@@ -225,7 +225,7 @@ export function App() {
 
                 <h1 className="fm-hello" data-rev style={{ '--d': '280ms' } as any}>لنتعلّم الإنجليزية</h1>
                 <p className="fm-hellosub" data-rev style={{ '--d': '320ms' } as any}>
-                    {doneCount === 0 ? 'أول درس بانتظارك. ثمانية أسئلة فقط.' : `${fmt(doneCount)} درسًا أتممت من ${fmt(lessons.length)}. تابع من حيث توقفت.`}
+                    {doneCount === 0 ? 'أول درس بانتظارك. ثمانية أسئلة فقط.' : `أتممت ${lessonNoun(doneCount)} من ${fmt(lessons.length)}. تابع من حيث توقفت.`}
                 </p>
 
                 <section className="fm-mission" data-rev style={{ '--d': '360ms' } as any}>
@@ -233,7 +233,7 @@ export function App() {
                         <span className="fm-mission-tag">مهمة اليوم</span>
                         <span className="fm-xpchip">+{fmt(MISSION_XP)} <Icon name="gem" /></span>
                     </div>
-                    <h2 className="fm-mission-h">أكمل {fmt(MISSION_GOAL)} دروس اليوم</h2>
+                    <h2 className="fm-mission-h">أكمل {lessonNoun(MISSION_GOAL)} اليوم</h2>
                     <p className="fm-mission-sub">{lessonsLeftText(MISSION_GOAL - doneToday)}</p>
                     <div className="fm-mission-bar"><i style={{ width: missionPct + '%' }} /></div>
                     <div className="fm-mission-foot">
@@ -289,7 +289,7 @@ export function App() {
                                     className={'fm-circle' + (done ? ' fm-done' : '') + (isNext ? ' fm-next' : '') + (!unlocked ? ' fm-locked' : '')}
                                     onClick={() => unlocked && startLesson(l)}
                                     disabled={!unlocked}
-                                    aria-label={l.title + ' درس ' + fmt(l.n)}
+                                    aria-label={l.title + ' ' + lessonNoun(1) + ' ' + fmt(l.n)}
                                 >
                                     {done ? <Icon name="star" /> : unlocked ? fmt(l.n) : <Icon name="lock" />}
                                 </button>

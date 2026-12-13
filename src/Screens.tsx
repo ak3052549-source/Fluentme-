@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { wordById } from './types';
-import { fmt, streakText } from './ar';
+import { fmt, pointUnit, questionNoun, streakText } from './ar';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { Progress, weakList } from './progress';
 import { drillFor } from './grammar';
@@ -152,7 +152,7 @@ export function ExamScreen({ onExit }: { onExit: () => void }) {
             <div className="fm-screen">
                 <Top title="امتحان A1" onExit={onExit} />
                 <div className="fm-bigcard">
-                    <p className="fm-dim">{fmt(total)} سؤالًا: معنى، ترتيب، سماع، وردّ في حوار.</p>
+                    <p className="fm-dim">{questionNoun(total)}: معنى، ترتيب، سماع، وردّ في حوار.</p>
                     <button type="button" className="fm-cta" onClick={start}>ابدأ</button>
                 </div>
             </div>
@@ -215,8 +215,8 @@ export function ProgressScreen({ p, onExit, lessons }: { p: Progress; onExit: ()
             <Top title="تقدّمي" onExit={onExit} />
             <div className="fm-statrow">
                 <div className="fm-stat"><b>{fmt(p.streak)}</b><span>{streakText(p.streak)} <Icon name="flame" /></span></div>
-                <div className="fm-stat"><b>{fmt(p.xp)}</b><span>نقطة <Icon name="gem" /></span></div>
-                <div className="fm-stat"><b>{fmt(done)}/{fmt(lessons.length)}</b><span>درس</span></div>
+                <div className="fm-stat"><b>{fmt(p.xp)}</b><span>{pointUnit(p.xp)} <Icon name="gem" /></span></div>
+                <div className="fm-stat"><b>{fmt(done)}/{fmt(lessons.length)}</b><span>دروس</span></div>
             </div>
             <h3 className="fm-h3">إتقان الوحدات</h3>
             {D.units.map((u: any) => {
