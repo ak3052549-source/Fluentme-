@@ -55,7 +55,7 @@ export const SOUND_GROUPS: SoundGroup[] = [
         ar: 'نهاية الكلمة',
         tip: 'الإنجليزية تنطق آخر حرف بوضوح، والعربية تخففه. إذا حذفت آخر حرف صارت الكلمة كلمة أخرى أو غير مفهومة.',
         pairs: [
-            { a: 'bat', b: 'bad', hint_ar: 'مضرب / وحش' },
+            { a: 'bat', b: 'bad', hint_ar: 'مضرب / سيّئ' },
             { a: 'rice', b: 'rise', hint_ar: 'أرز / يرتفع' },
             { a: 'dock', b: 'dog', hint_ar: 'رصيف / كلب' },
             { a: 'cart', b: 'card', hint_ar: 'عربة / بطاقة' },
