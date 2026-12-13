@@ -117,13 +117,13 @@ export function App() {
                 <FileCard>
                     <div className="fm-celebrate">
                         <div className="fm-confetti">🎉</div>
-                        <h1 className="fm-celeh">خلصت الدرس!</h1>
+                        <h1 className="fm-celeh">أتممت الدرس!</h1>
                         <p className="fm-celesub">{fmt(party.correct)} من {fmt(party.total)} صح</p>
                         <div className="fm-rewards">
                             <div className="fm-reward"><b>+{fmt(party.xp)}</b><span>💎 نقطة</span></div>
                             <div className="fm-reward"><b>{fmt(p.streak)}</b><span>🔥 {streakText(p.streak)}</span></div>
                         </div>
-                        <button type="button" className="fm-cta" onClick={home}>كمّل</button>
+                        <button type="button" className="fm-cta" onClick={home}>أكمل</button>
                     </div>
                 </FileCard>
             );
@@ -229,10 +229,10 @@ export function App() {
 
                 <section className="fm-mission" data-rev style={{ '--d': '360ms' } as any}>
                     <div className="fm-mission-head">
-                        <span className="fm-mission-tag">مهمة النهاردة</span>
+                        <span className="fm-mission-tag">مهمة اليوم</span>
                         <span className="fm-xpchip">+{fmt(MISSION_XP)} 💎</span>
                     </div>
-                    <h2 className="fm-mission-h">خلّص {fmt(MISSION_GOAL)} دروس النهاردة</h2>
+                    <h2 className="fm-mission-h">أكمل {fmt(MISSION_GOAL)} دروس اليوم</h2>
                     <p className="fm-mission-sub">{lessonsLeftText(MISSION_GOAL - doneToday)}</p>
                     <div className="fm-mission-bar"><i style={{ width: missionPct + '%' }} /></div>
                     <div className="fm-mission-foot">
@@ -299,7 +299,7 @@ export function App() {
                 </div>
 
                 {!persists() && (
-                    <p className="fm-dim fm-warn">التقدّم هنا مؤقت في نافذة المعاينة. في التطبيق نفسه بيتحفظ على التليفون.</p>
+                    <p className="fm-dim fm-warn">التقدّم هنا مؤقت في نافذة المعاينة. في التطبيق نفسه يُحفظ على الهاتف.</p>
                 )}
             </div>
         </FileCard>

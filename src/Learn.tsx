@@ -105,7 +105,7 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
                     <p className="fm-dim">
                         {BAND_LABEL[level]} · أجبت {fmt(right)} من {fmt(asked)} صح
                     </p>
-                    <p className="fm-dim">المستويات اللي تحت مستواك اتفتحت في المسار. تقدر تعيد الاختبار في أي وقت من «مستواي».</p>
+                    <p className="fm-dim">المستويات التي دون مستواك فُتحت في المسار. يمكنك إعادة الاختبار في أي وقت من «مستواي».</p>
                     <button type="button" className="fm-cta" onClick={() => onResult(level, right, asked)}>ابدأ من هنا</button>
                 </div>
                 </div>
@@ -146,7 +146,7 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
                     {asked + 1 >= 3 && pick !== cur.answer ? 'اعرض النتيجة' : 'التالي'}
                 </button>
             )}
-            <button type="button" className="fm-skip" onClick={onExit}>سيّبها بعدين</button>
+            <button type="button" className="fm-skip" onClick={onExit}>اتركها لاحقًا</button>
             </div>
         </div>
     );
@@ -209,13 +209,13 @@ export function Review({
     if (!queue.length) {
         return (
             <div className="fm-screen fm-fill">
-                <Top title="مراجعة النهاردة" onExit={onExit} />
+                <Top title="مراجعة اليوم" onExit={onExit} />
                 <div className="fm-body">
                 <div className="fm-bigcard fm-center">
                     <div className="fm-big">🌤️</div>
-                    <h2 className="fm-bigh">مفيش حاجة مستنية</h2>
-                    <p className="fm-dim">خلص درس، وأول ما يحين معاد المراجعة هتلاقي الكلمات والقواعد هنا.</p>
-                    <button type="button" className="fm-cta" onClick={onExit}>تمام</button>
+                    <h2 className="fm-bigh">لا شيء بانتظارك</h2>
+                    <p className="fm-dim">أكمل درسًا، وعند حلول موعد المراجعة ستجد الكلمات والقواعد هنا.</p>
+                    <button type="button" className="fm-cta" onClick={onExit}>حسنًا</button>
                 </div>
                 </div>
             </div>
@@ -225,12 +225,12 @@ export function Review({
     if (!card) {
         return (
             <div className="fm-screen fm-fill">
-                <Top title="مراجعة النهاردة" onExit={onExit} />
+                <Top title="مراجعة اليوم" onExit={onExit} />
                 <div className="fm-body">
                 <div className="fm-bigcard fm-center">
                     <div className="fm-big">✅</div>
                     <h2 className="fm-bigh">{fmt(ok)} من {fmt(queue.length)}</h2>
-                    <p className="fm-dim">كل كلمة وقاعدة اتظبط لهم معادهم الجاي على حسب تقييمك.</p>
+                    <p className="fm-dim">لكل كلمة وقاعدة موعدها القادم بحسب تقييمك.</p>
                     <button type="button" className="fm-cta" onClick={() => onDone(ok, queue.length)}>تم</button>
                 </div>
                 </div>
@@ -243,7 +243,7 @@ export function Review({
 
     return (
         <div className="fm-screen fm-fill">
-            <Top title="مراجعة النهاردة" onExit={onExit} />
+            <Top title="مراجعة اليوم" onExit={onExit} />
             <div className="fm-lbar fm-lbar2"><i style={{ width: Math.round((i / queue.length) * 100) + '%' }} /></div>
             <div className="fm-body">
             {msg && <p className="fm-vmsg">{msg}</p>}
@@ -279,7 +279,7 @@ export function Review({
             </div>
             {pick !== null && (
                 <div className="fm-footarea">
-                    <p className="fm-ask fm-ask2">قد إيه كانت سهلة؟</p>
+                    <p className="fm-ask fm-ask2">ما مدى سهولة الدرس؟</p>
                     <div className="fm-grades">
                         {GRADES.map((x) => (
                             <button
@@ -332,7 +332,7 @@ export function Sounds({ onExit }: { onExit: () => void }) {
         <div className="fm-screen">
             <Top title="أصوات صعبة على العربي" onExit={onExit} />
             {msg && <p className="fm-vmsg">{msg}</p>}
-            <p className="fm-dim">كل مجموعة صوت واحد بيفرق في المعنى. اضغط أي كلمة تسمعها، وبعدين جرّب «اختبر أذنك».</p>
+            <p className="fm-dim">كل مجموعة صوت واحد يفرّق في المعنى. اضغط أي كلمة تسمعها، ثم جرّب «اختبر أذنك».</p>
 
             {SOUND_GROUPS.map((g) => {
                 const d = drill && drill.g === g.id ? drill : null;
@@ -537,7 +537,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
             <div className="fm-screen fm-fill">
                 <Top title="مراجعة أخطائك" onExit={onExit} />
                 <div className="fm-body">
-                    <p className="fm-dim">دي الأسئلة اللي غلطت فيها. اللي تجاوبه صح يطلع من المراجعة، واللي تغلط فيه تاني يفضل مكانه.</p>
+                    <p className="fm-dim">هذه الأسئلة التي أخطأت فيها. ما تجيب عنه إجابة صحيحة يخرج من المراجعة، وما تخطئ فيه مرة أخرى يبقى في مكانه.</p>
                     {queue.map((m) => {
                         const d = D.dialogues.find((x: any) => x.id === m.d);
                         const q = (LISTEN_QUESTIONS[m.d] || [])[m.q];
@@ -587,7 +587,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
                 <Top title="الاستماع" onExit={onExit} />
                 <div className="fm-body">
                 {msg && <p className="fm-vmsg">{msg}</p>}
-                <p className="fm-dim">حوارات قصيرة. اسمع الأول، جاوب الأسئلة، وبعدين افتح النص لو احتجت.</p>
+                <p className="fm-dim">حوارات قصيرة. استمع أولًا، ثم أجب عن الأسئلة، ثم افتح النص إن احتجت.</p>
                 {misses.length > 0 && (
                     <button
                         type="button"
@@ -708,7 +708,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
 
             <h3 className="fm-h3">أسئلة الفهم</h3>
             {answered < qs.length && (
-                <p className="fm-dim fm-center">جاوب التلاتة الأول، وبعدين النص والإجابات تفتح.</p>
+                <p className="fm-dim fm-center">أجب عن الأسئلة الثلاثة أولًا، ثم يُفتح النص والإجابات.</p>
             )}
             {qs.map((q, qi) => (
                 <div className="fm-bigcard" key={qi}>
@@ -743,8 +743,8 @@ export function Listening({ onExit }: { onExit: () => void }) {
             {answered === qs.length && (
                 <div className="fm-bigcard fm-center">
                     <h2 className="fm-bigh">{fmt(rightCount)} من {fmt(qs.length)}</h2>
-                    <p className="fm-dim">اسمع الحوار تاني لو حابب، أو ارجع تختار حوار تاني.</p>
-                    <button type="button" className="fm-cta" onClick={() => { setOpen(null); setShowScript(false); setPick({}); }}>حوار تاني</button>
+                    <p className="fm-dim">استمع إلى الحوار مرة أخرى إن أردت، أو ارجع لتختار حوارًا آخر.</p>
+                    <button type="button" className="fm-cta" onClick={() => { setOpen(null); setShowScript(false); setPick({}); }}>حوار آخر</button>
                 </div>
             )}
             </div>

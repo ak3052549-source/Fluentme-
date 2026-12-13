@@ -231,7 +231,7 @@ export function ProgressScreen({ p, onExit, lessons }: { p: Progress; onExit: ()
             })}
             <h3 className="fm-h3">كلمات ضعيفة</h3>
             {weakList(p).length === 0 ? (
-                <p className="fm-dim">مفيش كلمات ضعيفة لحد الآن.</p>
+                <p className="fm-dim">لا توجد كلمات ضعيفة حتى الآن.</p>
             ) : (
                 weakList(p).slice(0, 12).map((id) => {
                     const w = wordById(id);
@@ -246,7 +246,7 @@ export function ProgressScreen({ p, onExit, lessons }: { p: Progress; onExit: ()
             )}
             <div className="fm-about">
                 <h3 className="fm-h3">الإعدادات</h3>
-                <p className="fm-dim fm-small">الأصوات اتولّدت بمحرك Piper المفتوح المصدر من تسجيلات في الملك العام.</p>
+                <p className="fm-dim fm-small">الأصوات وُلِّدت بمحرك Piper المفتوح المصدر من تسجيلات في الملك العام.</p>
             </div>
         </div>
     );
