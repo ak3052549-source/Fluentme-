@@ -7,8 +7,8 @@ import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
-import { WORDS, sameShape } from './types';
-import { UNIT_TEXTS } from './pathmap';
+import { WORDS, sameShape, metBefore } from './types';
+import { UNIT_TEXTS, UNIT_DIALOGUE } from './pathmap';
 import { DLG_AUDIO } from './listenAudio';
 import { LISTEN_QUESTIONS } from './listening';
 
@@ -40,7 +40,7 @@ function buildItems(unitId: string): Item[] {
     const wordItems: Item[] = [];
     const picked = shuffle(pool).slice(0, 5);
     for (const w of picked) {
-        const wrong = shuffle(sameShape(pool, w, 3, WORDS)).map((x: any) => x.ar);
+        const wrong = shuffle(sameShape(pool, w, 3, metBefore(unitId))).map((x: any) => x.ar);
         if (wrong.length < 3) break;
         const options = shuffle([w.ar, ...wrong]);
         wordItems.push({
@@ -96,20 +96,22 @@ function buildItems(unitId: string): Item[] {
     // Three items the learner can only answer by ear, taken from the unit's own
     // recordings. A ten-item exam with no audio tests reading and nothing else.
     const audioItems: Item[] = [];
-    const texts = UNIT_TEXTS[unitId] || [];
+    const texts = UNIT_TEXTS[unitId] || (UNIT_DIALOGUE[unitId] ? [UNIT_DIALOGUE[unitId]] : []);
     texts.forEach((dId) => {
         const qs = LISTEN_QUESTIONS[dId] || [];
-        const q = qs[0];
-        if (!q || !DLG_AUDIO[dId]) return;
-        audioItems.push({
-            kind: 'listen',
-            prompt: q.q,
-            en: true,
-            options: q.options,
-            answer: q.answer,
-            why: q.why,
-            audioId: dId,
-        });
+        for (let k = 0; k < qs.length && audioItems.length < 3; k++) {
+            const q = qs[k];
+            if (!q || !DLG_AUDIO[dId]) continue;
+            audioItems.push({
+                kind: 'listen',
+                prompt: q.q,
+                en: true,
+                options: q.options,
+                answer: q.answer,
+                why: q.why,
+                audioId: dId,
+            });
+        }
     });
     return wordItems.concat(grammarItems, patternItems, audioItems.slice(0, 3)).slice(0, 13);
 }

@@ -30,6 +30,7 @@ export function seedScreen(): SeedScreen {
     if (SEED_STATE === 'a2words') return { screen: 'lesson', lessonUnit: 'A2U1' };
     if (SEED_STATE === 'a2card') return { screen: 'library', query: 'Could' };
     if (SEED_STATE === 'a2list') return { screen: 'home', wordsUnit: 'A2U1' };
+    if (SEED_STATE === 'exam') return { screen: 'home', examUnit: 'U1' };
     return {};
 }
 
