@@ -70,7 +70,7 @@ export function UnitWords({ unitId, onExit }: { unitId: string; onExit: () => vo
     return (
         <div className="fm-screen">
             <Top title={unit.title_ar || 'كلمات الوحدة'} onExit={onExit} />
-            <p className="fm-dim fm-small">{fmt(words.length)} كلمة، مرتبة بحسب النص الذي تسمعها فيه.</p>
+            <p className="fm-dim fm-small">{fmt(words.length)} كلمة، مرتبة حسب النص الذي تسمع فيه كل كلمة.</p>
             {order.map((tid: string) => {
                 const d = texts.find((x: any) => x.id === tid);
                 const group = words.filter((w: any) => w.text === tid);

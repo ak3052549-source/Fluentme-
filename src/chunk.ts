@@ -1,0 +1,80 @@
+import { D } from './data';
+
+export type Lesson = { id: string; unitId: string; title: string; words: string[]; n: number };
+
+// A lesson is one stretch of a unit, and a unit's sections are the stretches a
+// text covers. Chunking inside a section keeps a lesson from cutting across two
+// listening texts: a section of up to 15 words becomes one lesson, and a longer
+// section is split in tens.
+const SECTION_CAP = 15;
+
+function chunks(ids: string[]): string[][] {
+    const out: string[][] = [];
+    for (let i = 0; i < ids.length; i += 10) out.push(ids.slice(i, i + 10));
+    return out;
+}
+
+export function buildLessons(): Lesson[] {
+    const out: Lesson[] = [];
+    let n = 0;
+    D.units.forEach((u: any) => {
+        const ids: string[] = u.vocab_ids;
+        const sections: any[] = (u.sections || []).filter((sec: any) => (sec.vocab_ids || []).length >= 4);
+        const parts: string[][] = [];
+        if (sections.length > 0 && sections.reduce((a: number, sec: any) => a + sec.vocab_ids.length, 0) === ids.length) {
+            sections.forEach((sec: any) => {
+                if (sec.vocab_ids.length <= SECTION_CAP) parts.push(sec.vocab_ids.slice());
+                else chunks(sec.vocab_ids).forEach((c) => parts.push(c));
+            });
+        } else {
+            chunks(ids).forEach((c) => parts.push(c));
+        }
+        parts.forEach((slice, k) => {
+            if (slice.length < 4) return;
+            n += 1;
+            out.push({ id: u.id + '-L' + (k + 1), unitId: u.id, title: u.title_ar, words: slice, n });
+        });
+    });
+    return out;
+}
+
+// The chunking before sections were honoured: ten words at a time over the
+// unit's whole list. Kept so a save written under the old rule can be read.
+export function legacyLessons(): Lesson[] {
+    const out: Lesson[] = [];
+    let n = 0;
+    D.units.forEach((u: any) => {
+        const ids: string[] = u.vocab_ids;
+        chunks(ids).forEach((slice, k) => {
+            if (slice.length < 4) return;
+            n += 1;
+            out.push({ id: u.id + '-L' + (k + 1), unitId: u.id, title: u.title_ar, words: slice, n });
+        });
+    });
+    return out;
+}
+
+// A lesson that no longer exists can only be carried across by the words it
+// held. A new lesson counts as done only when every one of its words sat in a
+// lesson the learner had already finished: losing a star is recoverable,
+// granting one he did not earn corrupts the only signal we have.
+export function migrateLessons<T extends { lessons: Record<string, any> }>(p: T): T {
+    const now = buildLessons();
+    const live = new Set(now.map((l) => l.id));
+    const stale = Object.keys(p.lessons || {}).filter((id) => !live.has(id));
+    if (stale.length === 0) return p;
+    const old = legacyLessons();
+    const done = new Set<string>();
+    old.forEach((l) => {
+        if (p.lessons[l.id]) l.words.forEach((w) => done.add(w));
+    });
+    const lessons: Record<string, any> = {};
+    Object.keys(p.lessons).forEach((id) => { if (live.has(id)) lessons[id] = p.lessons[id]; });
+    now.forEach((l) => {
+        if (!lessons[l.id] && l.words.length > 0 && l.words.every((w) => done.has(w))) {
+            lessons[l.id] = { score: 8, total: 8, day: p.lessons[l.id]?.day || '' , carried: true };
+        }
+    });
+    return { ...p, lessons };
+}
+

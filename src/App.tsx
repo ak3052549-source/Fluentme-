@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { AppFrame } from './shell';
 import { D } from './data';
-import { buildLessons, Lesson, LessonRun } from './Lesson';
+import { buildLessons, migrateLessons, Lesson, LessonRun } from './Lesson';
 import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
 // The screens a learner does not open on the first tap are loaded when they are
 // opened, so the home screen paints without waiting for the whole app.
@@ -44,7 +44,7 @@ const TOOLS: { go: Screen; icon: IconName; label: string }[] = [
 
 export function App() {
     useEffect(() => { askPersistent(); }, []);
-    const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : seedFromUrl() || load()));
+    const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : migrateLessons(seedFromUrl() || load())));
     const seedView = seedScreen();
     const [screen, setScreen] = useState<Screen>(() => (DEMO === 'celebrate' ? 'lesson' : ((seedView.screen as Screen) || 'home')));
     const [grammarId, setGrammarId] = useState<string | null>(seedView.grammarId || null);

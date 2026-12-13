@@ -8,28 +8,8 @@ import { Bar } from './motion';
 import { fmt, glossPlain } from './ar';
 import { Mixed } from './bidi';
 
-export type Lesson = { id: string; unitId: string; title: string; words: string[]; n: number };
-
-export function buildLessons(): Lesson[] {
-    const out: Lesson[] = [];
-    let n = 0;
-    D.units.forEach((u: any) => {
-        const ids: string[] = u.vocab_ids;
-        for (let i = 0; i < ids.length; i += 10) {
-            const slice = ids.slice(i, i + 10);
-            if (slice.length < 4) continue;
-            n += 1;
-            out.push({
-                id: u.id + '-L' + (Math.floor(i / 10) + 1),
-                unitId: u.id,
-                title: u.title_ar,
-                words: slice,
-                n,
-            });
-        }
-    });
-    return out;
-}
+export { buildLessons, legacyLessons, migrateLessons, type Lesson } from './chunk';
+import { buildLessons, type Lesson } from './chunk';
 
 type Ex =
     | { kind: 'mcq'; word: any; options: string[]; answer: number; askEn: boolean }

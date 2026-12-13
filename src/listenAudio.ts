@@ -238,6 +238,6 @@ export const DLG_BYTES: Record<string, number> = {
     D42: 111430,
     D43: 137343,
     D45: 331694,
-    D46: 368893,
+    D46: 373072,
     D47: 386238,
 };
