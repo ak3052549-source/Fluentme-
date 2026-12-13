@@ -4214,10 +4214,10 @@ export const TOPIC_WORDS: any[] = [
     {
         "id": "T28-66",
         "unit": null,
-        "en": "Friday",
+        "en": "friday",
         "ar": "الجمعة",
         "pos": "اسم",
-        "ex_en": "Friday is my day off.",
+        "ex_en": "friday is my day off.",
         "ex_ar": "الجمعة يوم راحتي.",
         "src": "book p12",
         "section": "U3S3",
