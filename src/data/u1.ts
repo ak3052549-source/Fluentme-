@@ -141,8 +141,8 @@ export const U1: any[] = [
         "en": "friend",
         "ar": "صديق",
         "pos": "اسم",
-        "ex_en": "Kerstin is a friend of mine.",
-        "ex_ar": "كيرستن من أصدقائي.",
+        "ex_en": "Sara is a friend of mine.",
+        "ex_ar": "سارة من أصدقائي.",
         "src": "book p92",
         "section": "U1S2"
     },

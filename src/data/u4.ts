@@ -161,7 +161,7 @@ export const U4: any[] = [
         "id": "U4-15",
         "unit": "U4",
         "en": "soup",
-        "ar": "حساء / شوربة",
+        "ar": "حساء",
         "pos": "اسم",
         "ex_en": "The soup is delicious.",
         "ex_ar": "الحساء لذيذ.",

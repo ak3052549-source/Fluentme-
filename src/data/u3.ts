@@ -141,8 +141,8 @@ export const U3: any[] = [
         "en": "year",
         "ar": "سنة",
         "pos": "اسم",
-        "ex_en": "I'm twenty-six years old.",
-        "ex_ar": "عمري ستة وعشرون عامًا.",
+        "ex_en": "We go to Egypt every year.",
+        "ex_ar": "نذهب إلى مصر كل سنة.",
         "src": "book p10",
         "section": "U3S2"
     },
@@ -241,7 +241,7 @@ export const U3: any[] = [
         "ar": "الجمعة",
         "pos": "اسم",
         "ex_en": "Friday is my day off.",
-        "ex_ar": "الجمعة هو يوم راحتي.",
+        "ex_ar": "الجمعة يوم راحتي.",
         "src": "book p12",
         "section": "U3S3"
     }
