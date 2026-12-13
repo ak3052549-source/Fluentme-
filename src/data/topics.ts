@@ -60,5 +60,12 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "I have a lot of work this week.",
         "ex_ar": "لديّ عمل كثير هذا الأسبوع.",
         "src": "added"
-    }
+    },
+    {"id": "T10-1", "unit": null, "topic": "T10", "en": "flower", "ar": "زهرة", "pos": "اسم", "ex_en": "I buy flowers for my mother every Friday.", "ex_ar": "أشتري الزهور لأمي كل جمعة.", "src": "added"},
+    {"id": "T10-2", "unit": null, "topic": "T10", "en": "plant", "ar": "نبتة", "pos": "اسم", "ex_en": "This plant needs water.", "ex_ar": "هذه النبتة تحتاج ماءً.", "src": "added"},
+    {"id": "T10-3", "unit": null, "topic": "T10", "en": "rain", "ar": "مطر", "pos": "اسم", "ex_en": "It rains a lot here in winter.", "ex_ar": "تمطر كثيرًا هنا في الشتاء.", "src": "added"},
+    {"id": "T10-4", "unit": null, "topic": "T10", "en": "snow", "ar": "ثلج", "pos": "اسم", "ex_en": "I have never seen snow.", "ex_ar": "لم أرَ الثلج من قبل.", "src": "added"},
+    {"id": "T10-5", "unit": null, "topic": "T10", "en": "sun", "ar": "شمس", "pos": "اسم", "ex_en": "The sun is strong today.", "ex_ar": "الشمس قوية اليوم.", "src": "added"},
+    {"id": "T10-6", "unit": null, "topic": "T10", "en": "tree", "ar": "شجرة", "pos": "اسم", "ex_en": "There is a big tree in front of the house.", "ex_ar": "هناك شجرة كبيرة أمام المنزل.", "src": "added"},
+    {"id": "T10-7", "unit": null, "topic": "T10", "en": "weather", "ar": "طقس", "pos": "اسم", "ex_en": "The weather is nice today.", "ex_ar": "الطقس جميل اليوم.", "src": "added"}
 ];

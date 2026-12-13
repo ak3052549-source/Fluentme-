@@ -454,3 +454,6 @@ body { background: var(--ds-page); }
 /* the pictures screen has two shelves: the book's units, then the topics */
 .fm-shelfh { font-size: 15px; font-weight: 700; color: var(--ink2); margin: 22px 4px 10px; }
 .fm-shelfh:first-of-type { margin-top: 6px; }
+/* a topic with nothing to preview says how many words it holds, so the row
+   never shows an empty frame that reads as a broken picture */
+.fm-topiccount { margin-inline-start: auto; font-size: 13px; color: var(--dim2); white-space: nowrap; padding-inline-end: 4px; }

@@ -179,7 +179,7 @@ export function Topics({ onExit }: { onExit: () => void }) {
                                         </span>
                                     ))
                                 ) : (
-                                    <span className="fm-thumb fm-thumb-empty" />
+                                    <span className="fm-topiccount">{wordNoun(t.words.length)}</span>
                                 )}
                             </span>
                             <span className="fm-topicinfo">
@@ -205,7 +205,7 @@ export function Topics({ onExit }: { onExit: () => void }) {
                                                 </span>
                                             ))
                                         ) : (
-                                            <span className="fm-thumb fm-thumb-empty" />
+                                            <span className="fm-topiccount">{wordNoun(t.words.length)}</span>
                                         )}
                                     </span>
                                     <span className="fm-topicinfo">
