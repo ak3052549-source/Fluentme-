@@ -7,9 +7,9 @@ export const CORE: any = {
     "version": "1.0-sample",
     "source_book": "الانجليزية بدون معلم - محسة الجبالي (151 صفحة)",
     "counts": {
-        "units": 8,
-        "vocab": 548,
-        "grammar": 20,
+        "units": 9,
+        "vocab": 569,
+        "grammar": 24,
         "phrases": 26,
         "dialogues": 43,
         "library": 26,
@@ -909,7 +909,7 @@ export const CORE: any = {
                     "example": "study -> studied / carry -> carried"
                 }
             ],
-            "common_mistake_ar": "studyed: الحرف الساكن قبل y يقلبها إلى i، فالصواب studied.",
+            "common_mistake_ar": "I study English yesterday: الماضي يحتاج ed، فنقول I studied English yesterday.",
             "example": "I worked at home yesterday. / She studied English last week.",
             "examples": [
                 "I worked at home yesterday.",
@@ -1537,6 +1537,463 @@ export const CORE: any = {
                 "morning",
                 "today",
                 "home"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G58",
+            "order": 21,
+            "level": "A1",
+            "unit": "U9",
+            "block": "F",
+            "family": "",
+            "title_ar": "الماضي الشاذ",
+            "title_en": "Past simple: common irregular verbs",
+            "book_ref": "",
+            "rule_ar": "بعض الأفعال لا تأخذ ed بل تتغير: go تصبح went، و see تصبح saw، و have تصبح had. وتُحفظ كما هي.",
+            "forms": [
+                {
+                    "label": "تتغير كلمة",
+                    "example": "go -> went / see -> saw / have -> had"
+                },
+                {
+                    "label": "تتغير في الوسط",
+                    "example": "write -> wrote / speak -> spoke / know -> knew"
+                },
+                {
+                    "label": "لا تتغير",
+                    "example": "tell -> told / sit -> sat"
+                }
+            ],
+            "common_mistake_ar": "I goed: ماضي go هو went، ولا قاعدة لـ ed هنا.",
+            "example": "I went home early. / I saw my friend at the station. / We had a small car last year.",
+            "examples": [
+                "I went home early.",
+                "I saw my friend at the station.",
+                "We had a small car last year."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ home early yesterday.",
+                    "options": [
+                        "went",
+                        "goed",
+                        "go",
+                        "going"
+                    ],
+                    "answer": 0,
+                    "why": "ماضي go هو went."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I ___ my friend at the station.",
+                    "options": [
+                        "saw",
+                        "seed",
+                        "see",
+                        "seen"
+                    ],
+                    "answer": 0,
+                    "why": "ماضي see هو saw."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I goed home early.",
+                    "accept": [
+                        "I went home early."
+                    ],
+                    "why": "ماضي go هو went."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "yesterday",
+                        "wrote",
+                        "I",
+                        "message",
+                        "a"
+                    ],
+                    "answer": "I wrote a message yesterday.",
+                    "why": "الماضي الشاذ ثم المفعول ثم الزمن."
+                },
+                {
+                    "kind": "choice",
+                    "q": "We ___ a small car last year.",
+                    "options": [
+                        "had",
+                        "haved",
+                        "have",
+                        "having"
+                    ],
+                    "answer": 0,
+                    "why": "ماضي have هو had."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك رأيت صديقك في المحطة.",
+                    "options": [
+                        "I saw my friend at the station.",
+                        "I seed my friend at the station.",
+                        "I see my friend at the station yesterday.",
+                        "I was see my friend at the station."
+                    ],
+                    "answer": 0,
+                    "why": "ماضي see هو saw."
+                }
+            ],
+            "words_used": [
+                "go",
+                "home",
+                "see",
+                "friend",
+                "station",
+                "have",
+                "car",
+                "write",
+                "message",
+                "yesterday"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G59",
+            "order": 22,
+            "level": "A1",
+            "unit": "U9",
+            "block": "F",
+            "family": "",
+            "title_ar": "النفي في الماضي بـ didn't",
+            "title_en": "Past simple: negative with did not",
+            "book_ref": "",
+            "rule_ar": "النفي في الماضي بـ didn't ثم الفعل في المصدر: I didn't go. والفعل بعدها لا يأخذ ed.",
+            "forms": [
+                {
+                    "label": "منفي",
+                    "example": "I didn't go. / She didn't see the message."
+                },
+                {
+                    "label": "اختصار",
+                    "example": "did not -> didn't"
+                }
+            ],
+            "common_mistake_ar": "I didn't went: بعد didn't يعود الفعل إلى المصدر، فنقول didn't go.",
+            "example": "I didn't go to work yesterday. / She didn't see the message.",
+            "examples": [
+                "I didn't go to work yesterday.",
+                "She didn't see the message.",
+                "We didn't have time."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ to work yesterday.",
+                    "options": [
+                        "didn't go",
+                        "didn't went",
+                        "not go",
+                        "don't go"
+                    ],
+                    "answer": 0,
+                    "why": "بعد didn't المصدر."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She ___ the message.",
+                    "options": [
+                        "didn't see",
+                        "didn't saw",
+                        "doesn't saw",
+                        "not see"
+                    ],
+                    "answer": 0,
+                    "why": "بعد didn't المصدر: see."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I didn't went to work.",
+                    "accept": [
+                        "I didn't go to work."
+                    ],
+                    "why": "بعد didn't المصدر بلا ed."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "have",
+                        "We",
+                        "time",
+                        "didn't"
+                    ],
+                    "answer": "We didn't have time.",
+                    "why": "didn't ثم المصدر."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I ___ anything yesterday.",
+                    "options": [
+                        "didn't eat",
+                        "didn't ate",
+                        "don't ate",
+                        "not ate"
+                    ],
+                    "answer": 0,
+                    "why": "بعد didn't المصدر: eat."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك لم تذهب إلى العمل أمس.",
+                    "options": [
+                        "I didn't go to work yesterday.",
+                        "I didn't went to work yesterday.",
+                        "I don't go to work yesterday.",
+                        "I not go to work yesterday."
+                    ],
+                    "answer": 0,
+                    "why": "didn't ثم المصدر."
+                }
+            ],
+            "words_used": [
+                "go",
+                "work",
+                "yesterday",
+                "see",
+                "message",
+                "have",
+                "time",
+                "eat"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G60",
+            "order": 23,
+            "level": "A1",
+            "unit": "U9",
+            "block": "F",
+            "family": "",
+            "title_ar": "السؤال في الماضي بـ Did",
+            "title_en": "Past simple: questions with did",
+            "book_ref": "",
+            "rule_ar": "السؤال بـ Did ثم الفاعل ثم المصدر: Did you go? والجواب القصير Yes, I did / No, I didn't.",
+            "forms": [
+                {
+                    "label": "سؤال",
+                    "example": "Did you go? / Did she see the message?"
+                },
+                {
+                    "label": "سؤال بأداة",
+                    "example": "Where did you go? / What did you eat?"
+                },
+                {
+                    "label": "جواب قصير",
+                    "example": "Yes, I did. / No, I didn't. / Yes, she did."
+                }
+            ],
+            "common_mistake_ar": "Did you went?: بعد Did المصدر، فنقول Did you go.",
+            "example": "Did you go to work yesterday? / Where did you go?",
+            "examples": [
+                "Did you go to work yesterday?",
+                "Did she see the message?",
+                "Where did you go?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "___ you go to work yesterday?",
+                    "options": [
+                        "Did",
+                        "Do",
+                        "Was",
+                        "Were"
+                    ],
+                    "answer": 0,
+                    "why": "السؤال في الماضي يبدأ بـ Did."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Did she ___ the message?",
+                    "options": [
+                        "see",
+                        "saw",
+                        "sees",
+                        "seeing"
+                    ],
+                    "answer": 0,
+                    "why": "بعد Did المصدر."
+                },
+                {
+                    "kind": "answer",
+                    "q": "Did you go to work?",
+                    "options": [
+                        "Yes, I did.",
+                        "Yes, I was.",
+                        "Yes, I do.",
+                        "Yes, did I."
+                    ],
+                    "answer": 0,
+                    "why": "الجواب القصير يعيد did."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "the message",
+                        "Did",
+                        "see",
+                        "you"
+                    ],
+                    "answer": "Did you see the message?",
+                    "why": "Did ثم الفاعل ثم المصدر."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "Did you went home?",
+                    "accept": [
+                        "Did you go home?"
+                    ],
+                    "why": "بعد Did المصدر."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تسأل صديقك أين ذهب أمس.",
+                    "options": [
+                        "Where did you go yesterday?",
+                        "Where you went yesterday?",
+                        "Where did you went yesterday?",
+                        "Where do you go yesterday?"
+                    ],
+                    "answer": 0,
+                    "why": "الأداة ثم Did ثم الفاعل ثم المصدر."
+                }
+            ],
+            "words_used": [
+                "go",
+                "work",
+                "yesterday",
+                "see",
+                "message",
+                "home",
+                "where",
+                "what",
+                "eat"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G61",
+            "order": 24,
+            "level": "A1",
+            "unit": "U9",
+            "block": "B",
+            "family": "",
+            "title_ar": "الضمائر غير المحددة",
+            "title_en": "something / anything / nothing",
+            "book_ref": "",
+            "rule_ar": "something و someone في الإثبات، و anything و anyone في النفي والسؤال، و nothing و nobody تنفي وحدها: I have something / I don't have anything / I have nothing.",
+            "forms": [
+                {
+                    "label": "إثبات",
+                    "example": "I have something. / Someone is at the door."
+                },
+                {
+                    "label": "نفي وسؤال",
+                    "example": "I don't have anything. / Is anyone at home?"
+                },
+                {
+                    "label": "نفي وحده",
+                    "example": "I have nothing. / Nobody is in the office."
+                }
+            ],
+            "common_mistake_ar": "I don't have nothing: النفي لا يجتمع مع nothing، فنقول I don't have anything.",
+            "example": "I want something cold. / I don't have anything to say. / Nobody is in the office.",
+            "examples": [
+                "I want something cold.",
+                "I don't have anything to say.",
+                "Nobody is in the office."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I want ___ cold.",
+                    "options": [
+                        "something",
+                        "anything",
+                        "nothing",
+                        "anyone"
+                    ],
+                    "answer": 0,
+                    "why": "الإثبات يأخذ something."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I don't have ___ to say.",
+                    "options": [
+                        "anything",
+                        "something",
+                        "nothing",
+                        "everything"
+                    ],
+                    "answer": 0,
+                    "why": "النفي يأخذ anything."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I don't have nothing.",
+                    "accept": [
+                        "I don't have anything.",
+                        "I have nothing."
+                    ],
+                    "why": "نفي واحد يكفي."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ is in the office today.",
+                    "options": [
+                        "Nobody",
+                        "Anybody",
+                        "Somebody",
+                        "Everyone"
+                    ],
+                    "answer": 0,
+                    "why": "nobody تنفي وحدها."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "at",
+                        "Someone",
+                        "door",
+                        "the",
+                        "is"
+                    ],
+                    "answer": "Someone is at the door.",
+                    "why": "something و someone في الإثبات."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك لا تريد شيئًا.",
+                    "options": [
+                        "I don't want anything.",
+                        "I don't want nothing.",
+                        "I not want anything.",
+                        "I don't want something."
+                    ],
+                    "answer": 0,
+                    "why": "النفي مع anything."
+                }
+            ],
+            "words_used": [
+                "something",
+                "anything",
+                "nothing",
+                "someone",
+                "anyone",
+                "nobody",
+                "cold",
+                "say",
+                "office",
+                "door",
+                "want"
             ],
             "quiz_ids": []
         }
@@ -5491,7 +5948,78 @@ export const CORE: any = {
                 }
             ]
         }
-    ],
+,
+        {
+            "id": "U9",
+            "title_ar": "الماضي: ما حدث",
+            "title_en": "the past",
+            "goal_ar": "أن تحكي ما حدث أمس، وتسأل عنه، وتنفيه.",
+            "book_ref": "",
+            "vocab_ids": [
+                "U9-1",
+                "U9-2",
+                "U9-3",
+                "U9-4",
+                "U9-5",
+                "U9-6",
+                "U9-7",
+                "U9-8",
+                "U9-11",
+                "U9-12",
+                "U9-13",
+                "U9-14",
+                "U9-15",
+                "U9-16",
+                "U9-17",
+                "U9-18",
+                "U9-19",
+                "U9-20",
+                "U9-21",
+                "U9-22",
+                "U9-23"
+            ],
+            "sections": [
+                {
+                    "id": "U9S1",
+                    "title_ar": "أفعال الماضي الشاذة",
+                    "vocab_ids": [
+                        "U9-1",
+                        "U9-2",
+                        "U9-3",
+                        "U9-4",
+                        "U9-5",
+                        "U9-6",
+                        "U9-7",
+                        "U9-8"
+                    ]
+                },
+                {
+                    "id": "U9S2",
+                    "title_ar": "ضمائر غير محددة",
+                    "vocab_ids": [
+                        "U9-11",
+                        "U9-12",
+                        "U9-13",
+                        "U9-14",
+                        "U9-15",
+                        "U9-16",
+                        "U9-17"
+                    ]
+                },
+                {
+                    "id": "U9S3",
+                    "title_ar": "كلمات السؤال والكم",
+                    "vocab_ids": [
+                        "U9-18",
+                        "U9-19",
+                        "U9-20",
+                        "U9-21",
+                        "U9-22",
+                        "U9-23"
+                    ]
+                }
+            ]
+        }    ],
     "topics": [
         {
             "id": "T01",

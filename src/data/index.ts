@@ -18,6 +18,7 @@ import { U5 } from './u5';
 import { U6 } from './u6';
 import { U7 } from './u7';
 import { U8 } from './u8';
+import { U9 } from './u9';
 
 export const ALIAS: Record<string, string> = {
     "U8-7": "U1-18",
@@ -26,7 +27,9 @@ export const ALIAS: Record<string, string> = {
     "U3-2": "T28-63",
     "U3-3": "T28-64",
     "U3-4": "T28-65",
-    "U3-22": "T28-66"
+    "U3-22": "T28-66",
+    "U9-9": "T23-29",
+    "U9-10": "T23-9"
 };
 
 const UNITS = [
@@ -39,6 +42,7 @@ const UNITS = [
     U6,
     U7,
     U8,
+    U9,
 ];
 
 const seen = new Set<string>();
