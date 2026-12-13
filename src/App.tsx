@@ -11,7 +11,7 @@ import { DEMO, seeded } from './demo';
 import { playCue } from './sfx';
 import { Bar, useReveal } from './motion';
 import { Icon, IconName } from './icons';
-import { answersText, fmt, lessonsLeftText, lessonNoun, pointUnit, streakText, weekLetter, dueText } from './ar';
+import { answersText, fmt, lessonsLeftText, lessonNoun, lessonNounAcc, pointUnit, streakText, weekLetter, dueText } from './ar';
 
 type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics';
 
@@ -225,7 +225,7 @@ export function App() {
 
                 <h1 className="fm-hello" data-rev style={{ '--d': '280ms' } as any}>لنتعلّم الإنجليزية</h1>
                 <p className="fm-hellosub" data-rev style={{ '--d': '320ms' } as any}>
-                    {doneCount === 0 ? 'أول درس بانتظارك. ثمانية أسئلة فقط.' : `أتممت ${lessonNoun(doneCount)} من ${fmt(lessons.length)}. تابع من حيث توقفت.`}
+                    {doneCount === 0 ? 'أول درس بانتظارك. ثمانية أسئلة فقط.' : `أتممت ${lessonNounAcc(doneCount)} من ${fmt(lessons.length)}. تابع من حيث توقفت.`}
                 </p>
 
                 <section className="fm-mission" data-rev style={{ '--d': '360ms' } as any}>
@@ -233,7 +233,7 @@ export function App() {
                         <span className="fm-mission-tag">مهمة اليوم</span>
                         <span className="fm-xpchip">+{fmt(MISSION_XP)} <Icon name="gem" /></span>
                     </div>
-                    <h2 className="fm-mission-h">أكمل {lessonNoun(MISSION_GOAL)} اليوم</h2>
+                    <h2 className="fm-mission-h">أكمل {lessonNounAcc(MISSION_GOAL)} اليوم</h2>
                     <p className="fm-mission-sub">{lessonsLeftText(MISSION_GOAL - doneToday)}</p>
                     <div className="fm-mission-bar"><i style={{ width: missionPct + '%' }} /></div>
                     <div className="fm-mission-foot">

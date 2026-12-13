@@ -115,9 +115,9 @@ export function answersText(right: number, asked: number): string {
 // happens to be on screen: 1 and 2 have their own words, 3 to 10 take the
 // plural, 11 to 99 take the singular accusative, and 100 and above the
 // singular. These three are the nouns the interface counts with.
-function counted(n: number, one: string, two: string, few: string, many: string, acc: string): string {
-    if (n === 1) return one;
-    if (n === 2) return two;
+function counted(n: number, one: string, two: string, few: string, many: string, acc: string, accOne?: string, accTwo?: string): string {
+    if (n === 1) return accOne || one;
+    if (n === 2) return accTwo || two;
     if (n <= 10) return fmt(n) + ' ' + few;
     if (n <= 99) return fmt(n) + ' ' + acc;
     return fmt(n) + ' ' + many;
@@ -125,6 +125,12 @@ function counted(n: number, one: string, two: string, few: string, many: string,
 
 export function lessonNoun(n: number): string {
     return counted(n, 'درس واحد', 'درسان', 'دروس', 'درس', 'درسًا');
+}
+
+// In object position ("I finished one lesson") 1 and 2 take the accusative:
+// درسًا واحدًا, درسين.
+export function lessonNounAcc(n: number): string {
+    return counted(n, 'درس واحد', 'درسان', 'دروس', 'درس', 'درسًا', 'درسًا واحدًا', 'درسين');
 }
 
 export function questionNoun(n: number): string {
