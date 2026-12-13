@@ -44,43 +44,42 @@ const problem = checkWeekLetters();
 if (problem) throw new Error('FluentMe weekday initials: ' + problem);
 
 export function streakText(n: number): string {
-    if (n <= 0) return 'لسه ما بدأتش';
+    if (n <= 0) return 'لم تبدأ بعد';
     if (n === 1) return 'يوم واحد متتابع';
-    if (n === 2) return 'يومين متتابعين';
+    if (n === 2) return 'يومان متتابعان';
     if (n <= 10) return fmt(n) + ' أيام متتابعة';
     return fmt(n) + ' يوم متتابع';
 }
 
 export function lessonsLeftText(n: number): string {
-    if (n <= 0) return 'خلصت مهمة النهاردة';
-    if (n === 1) return 'فاضل درس واحد وتخلص مهمة النهاردة';
-    if (n === 2) return 'فاضل درسين وتخلص مهمة النهاردة';
-    if (n <= 10) return 'فاضل ' + fmt(n) + ' دروس وتخلص مهمة النهاردة';
-    return 'فاضل ' + fmt(n) + ' درس وتخلص مهمة النهاردة';
+    if (n <= 0) return 'أتممت مهمة اليوم';
+    if (n === 1) return 'يتبقى درس واحد لإتمام مهمة اليوم';
+    if (n === 2) return 'يتبقى درسان لإتمام مهمة اليوم';
+    if (n <= 10) return 'يتبقى ' + fmt(n) + ' دروس لإتمام مهمة اليوم';
+    return 'يتبقى ' + fmt(n) + ' درسًا لإتمام مهمة اليوم';
 }
 
 // Review card wording. Words and grammar points are counted apart, because
 // calling a word "عنصر" reads like a spreadsheet.
 export function wordNoun(n: number): string {
     if (n === 1) return 'كلمة واحدة';
-    if (n === 2) return 'كلمتين';
+    if (n === 2) return 'كلمتان';
     if (n <= 10) return fmt(n) + ' كلمات';
     return fmt(n) + ' كلمة';
 }
 
 function grammarNoun(n: number): string {
     if (n === 1) return 'قاعدة واحدة';
-    if (n === 2) return 'قاعدتين';
+    if (n === 2) return 'قاعدتان';
     if (n <= 10) return fmt(n) + ' قواعد';
     return fmt(n) + ' قاعدة';
 }
 
 export function dueText(words: number, grammar: number): string {
-    if (words <= 0 && grammar <= 0) return 'مفيش مراجعة النهاردة';
+    if (words <= 0 && grammar <= 0) return 'لا مراجعة اليوم';
     // Only the dual takes the plural verb; the 3-10 and 11+ forms take the
     // feminine singular, and the verb follows whatever came last.
-    const lastDual = grammar > 0 ? grammar === 2 : words === 2;
-    const verb = lastDual ? 'مستنيينك' : 'مستنياك';
+    const verb = 'بانتظارك';
     if (words > 0 && grammar > 0) return wordNoun(words) + ' و' + grammarNoun(grammar) + ' ' + verb;
     if (words > 0) return wordNoun(words) + ' ' + verb;
     return grammarNoun(grammar) + ' ' + verb;
@@ -89,16 +88,16 @@ export function dueText(words: number, grammar: number): string {
 // Missed listening questions. The number, the noun and the pronoun have to
 // agree for every count, not just the one that happens to be on screen.
 export function missCardText(n: number): string {
-    if (n === 1) return 'سؤال واحد غلطت فيه، قبل أي حوار جديد.';
-    if (n === 2) return 'سؤالين غلطت فيهم، قبل أي حوار جديد.';
-    if (n <= 10) return fmt(n) + ' أسئلة غلطت فيهم، قبل أي حوار جديد.';
-    return fmt(n) + ' سؤالًا غلطت فيهم، قبل أي حوار جديد.';
+    if (n === 1) return 'سؤال واحد أخطأت فيه، قبل أي حوار جديد.';
+    if (n === 2) return 'سؤالان أخطأت فيهما، قبل أي حوار جديد.';
+    if (n <= 10) return fmt(n) + ' أسئلة أخطأت فيها، قبل أي حوار جديد.';
+    return fmt(n) + ' سؤالًا أخطأت فيها، قبل أي حوار جديد.';
 }
 
 export function missLeftText(n: number): string {
-    if (n <= 0) return 'خلصت';
-    if (n === 1) return 'فاضل سؤال واحد';
-    if (n === 2) return 'فاضل سؤالين';
-    if (n <= 10) return 'فاضل ' + fmt(n) + ' أسئلة';
-    return 'فاضل ' + fmt(n) + ' سؤالًا';
+    if (n <= 0) return 'أتممت';
+    if (n === 1) return 'يتبقى سؤال واحد';
+    if (n === 2) return 'يتبقى سؤالان';
+    if (n <= 10) return 'يتبقى ' + fmt(n) + ' أسئلة';
+    return 'يتبقى ' + fmt(n) + ' سؤالًا';
 }

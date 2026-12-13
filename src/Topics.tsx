@@ -62,7 +62,7 @@ function Tile({ w }: { w: Word }) {
     return (
         <button type="button" className={'fm-tile' + (drawn ? '' : ' fm-tile-off')} onClick={() => drawn && speak(w.en)}>
             <span className="fm-tile-art">
-                {drawn ? <WordArt id={w.id} /> : <span className="fm-tile-none">بالصور قريب</span>}
+                {drawn ? <WordArt id={w.id} /> : <span className="fm-tile-none">بالصور قريبًا</span>}
             </span>
             <span className="fm-tile-en fm-en">{w.en}</span>
             <span className="fm-tile-ar">{w.ar}</span>
@@ -90,7 +90,7 @@ export function Topics({ onExit }: { onExit: () => void }) {
                         <Tile key={w.id} w={w} />
                     ))}
                 </div>
-                <button type="button" className="fm-skip" onClick={onExit}>سيّبها بعدين</button>
+                <button type="button" className="fm-skip" onClick={onExit}>تخطَّ الآن</button>
             </div>
         );
     }

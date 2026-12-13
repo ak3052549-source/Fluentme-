@@ -222,9 +222,9 @@ export function App() {
                     ))}
                 </div>
 
-                <h1 className="fm-hello" data-rev style={{ '--d': '280ms' } as any}>يلا نتعلّم إنجليزي</h1>
+                <h1 className="fm-hello" data-rev style={{ '--d': '280ms' } as any}>لنتعلّم الإنجليزية</h1>
                 <p className="fm-hellosub" data-rev style={{ '--d': '320ms' } as any}>
-                    {doneCount === 0 ? 'أول درس مستنيك. ٨ أسئلة بس.' : `${fmt(doneCount)} درس خلصت من ${fmt(lessons.length)}. كمّل من حيث وقفت.`}
+                    {doneCount === 0 ? 'أول درس بانتظارك. ثمانية أسئلة فقط.' : `${fmt(doneCount)} درسًا أتممت من ${fmt(lessons.length)}. تابع من حيث توقفت.`}
                 </p>
 
                 <section className="fm-mission" data-rev style={{ '--d': '360ms' } as any}>
@@ -238,18 +238,18 @@ export function App() {
                     <div className="fm-mission-foot">
                         <span className="fm-mission-count">{fmt(doneToday)}/{fmt(MISSION_GOAL)}</span>
                         <button type="button" className="fm-mission-btn" onClick={() => nextLesson && startLesson(nextLesson)} disabled={!nextLesson}>
-                            {missionDone ? 'كمّل تعلّم' : 'يلا نبدأ'}
+                            {missionDone ? 'تابع التعلّم' : 'لنبدأ'}
                         </button>
                     </div>
                 </section>
 
                 <section className="fm-due" data-rev style={{ '--d': '380ms' } as any}>
                     <div className="fm-due-info">
-                        <span className="fm-due-tag">🔁 مراجعة النهاردة</span>
+                        <span className="fm-due-tag">🔁 مراجعة اليوم</span>
                         <span className="fm-due-n">{dueText(dueS.words, dueS.grammar)}</span>
                     </div>
                     <button type="button" className="fm-due-btn" onClick={() => setScreen('review')}>
-                        {dueN > 0 ? 'ابدأ' : 'شوف'}
+                        {dueN > 0 ? 'ابدأ' : 'اعرض'}
                     </button>
                 </section>
 

@@ -143,7 +143,7 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
             <div className="fm-footarea">
             {pick !== null && (
                 <button type="button" className="fm-cta" onClick={advance}>
-                    {asked + 1 >= 3 && pick !== cur.answer ? 'شوف النتيجة' : 'التالي'}
+                    {asked + 1 >= 3 && pick !== cur.answer ? 'اعرض النتيجة' : 'التالي'}
                 </button>
             )}
             <button type="button" className="fm-skip" onClick={onExit}>سيّبها بعدين</button>
@@ -176,9 +176,9 @@ function wordOptions(w: any) {
 }
 
 const GRADES: { g: Grade; label: string; cls: string }[] = [
-    { g: 'again', label: 'تاني', cls: 'fm-g-again' },
+    { g: 'again', label: 'أعِد', cls: 'fm-g-again' },
     { g: 'hard', label: 'صعب', cls: 'fm-g-hard' },
-    { g: 'good', label: 'تمام', cls: 'fm-g-good' },
+    { g: 'good', label: 'جيد', cls: 'fm-g-good' },
     { g: 'easy', label: 'سهل', cls: 'fm-g-easy' },
 ];
 
@@ -248,7 +248,7 @@ export function Review({
             <div className="fm-body">
             {msg && <p className="fm-vmsg">{msg}</p>}
             <p className="fm-ask">
-                {word ? 'افتكرت الكلمة دي؟' : 'قاعدة: ' + (gram ? gram.title_ar : '')}
+                {word ? 'هل تتذكر هذه الكلمة؟' : 'قاعدة: ' + (gram ? gram.title_ar : '')}
             </p>
 
             {word && (
@@ -399,7 +399,7 @@ export function Sounds({ onExit }: { onExit: () => void }) {
                                             else nextRound(d);
                                         }}
                                     >
-                                        {d.round >= 3 ? 'خلصت (' + fmt(d.score) + ' من ٣)' : 'التالي'}
+                                        {d.round >= 3 ? 'أتممت (' + fmt(d.score) + ' من ٣)' : 'التالي'}
                                     </button>
                                 )}
                             </div>
@@ -463,7 +463,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
         const got = await offline.downloadAll(DLG_AUDIO, (p) => setDl({ done: p.done, total: p.total }));
         setOffUrls((prev) => ({ ...prev, ...got.urls }));
         setDl(null);
-        if (got.failed.length) setDlNote('نزل ' + fmt(got.total - got.failed.length) + ' من ' + fmt(got.total) + '، والباقي محتاج نت.');
+        if (got.failed.length) setDlNote('تم تنزيل ' + fmt(got.total - got.failed.length) + ' من ' + fmt(got.total) + '، والباقي يحتاج إنترنت.');
         else setDlNote('');
     }
     const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -573,8 +573,8 @@ export function Listening({ onExit }: { onExit: () => void }) {
                     })}
                     <div className="fm-bigcard fm-center">
                         <h2 className="fm-bigh">{missLeftText(left)}</h2>
-                        <p className="fm-dim">{left === 0 ? 'مفيش أخطاء فاضلة. تمام.' : 'لسه في أسئلة محتاجة تتجاوب صح.'}</p>
-                        <button type="button" className="fm-cta" onClick={() => { setReviewing(false); setRp({}); }}>رجوع للاستماع</button>
+                        <p className="fm-dim">{left === 0 ? 'لا توجد أخطاء متبقية. أحسنت.' : 'ما زالت هناك أسئلة تحتاج إجابة صحيحة.'}</p>
+                        <button type="button" className="fm-cta" onClick={() => { setReviewing(false); setRp({}); }}>العودة إلى الاستماع</button>
                     </div>
                 </div>
             </div>
@@ -604,9 +604,9 @@ export function Listening({ onExit }: { onExit: () => void }) {
                 {savedCount < Object.keys(DLG_AUDIO).length && (
                     <div className="fm-bigcard fm-dlcard">
                         <button type="button" className="fm-cta" disabled={dl !== null} onClick={() => void downloadAudio()}>
-                            {dl ? 'بيتنزل… ' + fmt(dl.done) + ' من ' + fmt(dl.total) : 'نزّل الصوت'}
+                            {dl ? 'جارٍ التنزيل… ' + fmt(dl.done) + ' من ' + fmt(dl.total) : 'تنزيل الصوت'}
                         </button>
-                        <p className="fm-dim fm-small">{audioMb} ميجا، وبعد كده كل الحوارات بتشتغل من غير نت.</p>
+                        <p className="fm-dim fm-small">{audioMb} ميجابايت، وبعدها تعمل كل الحوارات دون إنترنت.</p>
                         {dl && <div className="fm-lbar"><i style={{ width: Math.round((dl.done / dl.total) * 100) + '%' }} /></div>}
                         {savedCount > 0 && dl === null && <p className="fm-dim fm-small">متسجل {fmt(savedCount)} من {fmt(Object.keys(DLG_AUDIO).length)}.</p>}
                         {dlNote && <p className="fm-dim fm-small">{dlNote}</p>}
@@ -637,8 +637,8 @@ export function Listening({ onExit }: { onExit: () => void }) {
                 {savedCount >= Object.keys(DLG_AUDIO).length && (
                     <p className="fm-dim fm-small fm-dlnote">
                         {offline.isPersistent()
-                            ? 'الصوت متسجل على الجهاز، وبيشتغل من غير نت.'
-                            : 'الصوت اتحمّل للجلسة دي. المتصفح هنا مش بيحفظ، فهيتنزّل تاني المرة الجاية.'}
+                            ? 'الصوت محفوظ على الجهاز، ويعمل دون إنترنت.'
+                            : 'تم تنزيل الصوت لهذه الجلسة فقط. المتصفح هنا لا يحفظ، فسيُنزَّل مرة أخرى في المرة القادمة.'}
                     </p>
                 )}
                 </div>
@@ -676,13 +676,13 @@ export function Listening({ onExit }: { onExit: () => void }) {
                     <button type="button" className="fm-grade" onClick={() => playDialogue(0.7)}>أبطأ</button>
                     {answered === qs.length && (
                         <button type="button" className="fm-grade" onClick={() => { setShowScript(!showScript); }}>
-                            {showScript ? 'اخفي النص' : 'اعرض النص'}
+                            {showScript ? 'أخفِ النص' : 'أظهر النص'}
                         </button>
                     )}
                 </div>
                 {lineIdx >= 0 && (
                         <p className="fm-dim fm-center">
-                            بيتكلم دلوقتي: {dlg.lines[lineIdx].who === 'A' ? LISTEN_ROLES[dlg.id]?.a ?? 'أنت' : LISTEN_ROLES[dlg.id]?.b ?? 'الشخص التاني'}
+                            يتحدث الآن: {dlg.lines[lineIdx].who === 'A' ? LISTEN_ROLES[dlg.id]?.a ?? 'أنت' : LISTEN_ROLES[dlg.id]?.b ?? 'الشخص الآخر'}
                         </p>
                     )}
             </div>
@@ -696,7 +696,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
                             key={n}
                             onClick={() => playLine(n, lineRate)}
                         >
-                            <span className="fm-who">{l.who === 'A' ? LISTEN_ROLES[dlg.id]?.a ?? 'أنت' : LISTEN_ROLES[dlg.id]?.b ?? 'الشخص التاني'}</span>
+                            <span className="fm-who">{l.who === 'A' ? LISTEN_ROLES[dlg.id]?.a ?? 'أنت' : LISTEN_ROLES[dlg.id]?.b ?? 'الشخص الآخر'}</span>
                             <div>
                                 <div className="fm-en fm-line-en">{l.en}</div>
                                 <div className="fm-dim fm-line-ar">{l.ar}</div>

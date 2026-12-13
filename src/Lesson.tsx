@@ -279,7 +279,7 @@ export function LessonRun({
 
             {checked && (
                 <div className={'fm-fb ' + (ok ? 'fm-fb-ok' : 'fm-fb-no')}>
-                    <b>{ok ? 'صح ✓' : 'مش دقيق'}</b>
+                    <b>{ok ? 'صح ✓' : 'غير دقيق'}</b>
                     <span className="fm-fb-en">{ex.kind === 'arrange' ? ex.answer : ex.kind === 'type' ? ex.word.en : ex.word.en}</span>
                     <span className="fm-fb-ar">{ex.word.ar}</span>
                     <button type="button" className="fm-spk2" onClick={() => play(ex.word.en)}>🔊 اسمعها</button>
@@ -293,7 +293,7 @@ export function LessonRun({
                     </button>
                 ) : (
                     <button type="button" className="fm-cta" onClick={next}>
-                        {i + 1 >= total ? 'خلّص الدرس' : 'متابعة'}
+                        {i + 1 >= total ? 'أنهِ الدرس' : 'متابعة'}
                     </button>
                 )}
             </div>

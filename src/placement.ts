@@ -55,7 +55,7 @@ export const PLACEMENT: PItem[] = [
     { id: 'p21', level: 'B2', q: 'The report, ___ was published last week, caused a stir.', en: true, options: ['that', 'which', 'who', 'what'], answer: 1, why: 'بعد الفاصلة نستخدم which وليس that.' },
     { id: 'p22', level: 'B2', q: 'He is used to ___ up early.', en: true, options: ['get', 'getting', 'got', 'gets'], answer: 1, why: 'be used to يأتي بعده الاسم أو الفعل + ing.' },
     { id: 'p23', level: 'B2', q: 'Not until much later ___ the truth.', en: true, options: ['I realized', 'did I realize', 'I did realize', 'I had realized'], answer: 1, why: 'بعد Not until في بداية الجملة نقدّم الفعل المساعد: did I realize.' },
-    { id: 'p24', level: 'B2', q: 'معنى "The plan fell through"', options: ['الخطة نجحت', 'الخطة فشلت', 'الخطة اتأجلت', 'الخطة اتغيّرت'], answer: 1, why: 'fall through = يفشل ولا يتم.' },
+    { id: 'p24', level: 'B2', q: 'معنى "The plan fell through"', options: ['الخطة نجحت', 'الخطة فشلت', 'الخطة تأجلت', 'الخطة تغيّرت'], answer: 1, why: 'fall through = يفشل ولا يتم.' },
 ];
 
 export function bank(level: Band): PItem[] {
