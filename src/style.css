@@ -400,3 +400,6 @@ body { background: var(--ds-page); }
 
 .fm-reviewcard { background: var(--saffron-s); border-inline-start: 4px solid var(--clay); }
 .fm-reviewcard .fm-libterm { font-weight: 700; align-items: center; }
+
+.fm-dlcard { display: flex; flex-direction: column; gap: 8px; }
+.fm-strong { font-weight: 700; }

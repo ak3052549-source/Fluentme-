@@ -1,4 +1,4 @@
-import React, { useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { D } from './data';
 import { fmt, missCardText, missLeftText } from './ar';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
@@ -8,9 +8,10 @@ import { dueList, Grade, splitKey } from './srs';
 import { SOUND_GROUPS, Pair } from './sounds';
 import { LISTEN_QUESTIONS, LISTEN_ROLES } from './listening';
 import { addMiss, clearMiss, loadMisses, Miss } from './listenReview';
+import * as offline from './listenOffline';
 import { drillFor } from './grammar';
 import { wordById } from './types';
-import { DLG_AUDIO, DLG_TIMING } from './listenAudio';
+import { DLG_AUDIO, DLG_TIMING, DLG_BYTES } from './listenAudio';
 
 function useVoice() {
     const [state, setState] = useState<VoiceState>('idle');
@@ -438,6 +439,33 @@ export function Listening({ onExit }: { onExit: () => void }) {
     const [rp, setRp] = useState<Record<string, number>>({});
     const [lineStop, setLineStop] = useState<number | null>(null);
     const [lineRate, setLineRate] = useState(1);
+    const [offUrls, setOffUrls] = useState<Record<string, string>>({});
+    const [dl, setDl] = useState<{ done: number; total: number } | null>(null);
+    const [dlNote, setDlNote] = useState('');
+
+    useEffect(() => {
+        let live = true;
+        void offline.urls().then((u) => {
+            if (live) setOffUrls(u);
+        });
+        return () => {
+            live = false;
+        };
+    }, []);
+
+    const audioTotal = Object.keys(DLG_BYTES).reduce((n, k) => n + DLG_BYTES[k], 0);
+    const audioMb = fmt(Math.round((audioTotal / 1048576) * 10) / 10).replace('.', '٫');
+    const savedCount = Object.keys(offUrls).length;
+
+    async function downloadAudio() {
+        setDlNote('');
+        setDl({ done: 0, total: Object.keys(DLG_AUDIO).length });
+        const got = await offline.downloadAll(DLG_AUDIO, (p) => setDl({ done: p.done, total: p.total }));
+        setOffUrls((prev) => ({ ...prev, ...got.urls }));
+        setDl(null);
+        if (got.failed.length) setDlNote('نزل ' + fmt(got.total - got.failed.length) + ' من ' + fmt(got.total) + '، والباقي محتاج نت.');
+        else if (!offline.isPersistent()) setDlNote('متسجل للجلسة دي بس، المتصفح هنا مانع التخزين.');
+    }
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const [playing, setPlaying] = useState(false);
     const { msg, setMsg } = useVoice();
@@ -573,6 +601,24 @@ export function Listening({ onExit }: { onExit: () => void }) {
                         <span className="fm-libar fm-dim">{missCardText(misses.length)}</span>
                     </button>
                 )}
+                <div className="fm-bigcard fm-dlcard">
+                    {savedCount >= Object.keys(DLG_AUDIO).length ? (
+                        <>
+                            <p className="fm-strong">الصوت متسجل على الجهاز</p>
+                            <p className="fm-dim fm-small">بيشتغل من غير نت.</p>
+                        </>
+                    ) : (
+                        <>
+                            <button type="button" className="fm-cta" disabled={dl !== null} onClick={() => void downloadAudio()}>
+                                {dl ? 'بيتنزل… ' + fmt(dl.done) + ' من ' + fmt(dl.total) : 'نزّل الصوت'}
+                            </button>
+                            <p className="fm-dim fm-small">{audioMb} ميجا، وبعد كده كل الحوارات بتشتغل من غير نت.</p>
+                            {dl && <div className="fm-lbar"><i style={{ width: Math.round((dl.done / dl.total) * 100) + '%' }} /></div>}
+                            {savedCount > 0 && dl === null && <p className="fm-dim fm-small">متسجل {fmt(savedCount)} من {fmt(Object.keys(DLG_AUDIO).length)}.</p>}
+                        </>
+                    )}
+                    {dlNote && <p className="fm-dim fm-small">{dlNote}</p>}
+                </div>
                 <div className="fm-list">
                     {D.dialogues.map((d: any) => (
                         <button
@@ -615,7 +661,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
                 </button>
                 <audio
                     ref={audioRef}
-                    src={DLG_AUDIO[dlg.id]}
+                    src={offUrls[dlg.id] || DLG_AUDIO[dlg.id]}
                     preload="auto"
                     onTimeUpdate={onTime}
                     onPlay={() => setPlaying(true)}
