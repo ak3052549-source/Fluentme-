@@ -76,11 +76,21 @@ function buildItems(unitId: string): Item[] {
     }
     // Two pattern items: the Arabic tells him the moment, and he picks the
     // sentence he would say. A pattern that is only read is a phrasebook page.
-    const patterns = (D.phrases || []).filter((x: any) => x.unit === unitId);
+    // A unit's own phrases first. A unit with fewer than two of its own takes the
+    // rest from phrases of units the learner has already finished, never from a
+    // unit ahead of him: a phrase he has never met is not a phrase he has met,
+    // and an item about it tests the library, not the unit.
+    const unitIds: string[] = (D.units || []).map((u: any) => u.id);
+    const at = unitIds.indexOf(unitId);
+    const met = new Set(unitIds.slice(0, at + 1));
+    const keyOf = (p: any) => p.id || p.en;
+    const own = (D.phrases || []).filter((x: any) => x.unit === unitId);
+    const earlier = (D.phrases || []).filter((x: any) => x.unit && x.unit !== unitId && met.has(x.unit));
+    const patterns = shuffle(own).concat(shuffle(earlier));
     const patternItems: Item[] = [];
     if (patterns.length >= 4) {
-        for (const pt of shuffle(patterns).slice(0, 2)) {
-            const wrong = shuffle(patterns.filter((x: any) => x.id !== pt.id)).slice(0, 3).map((x: any) => x.en);
+        for (const pt of patterns.slice(0, 2)) {
+            const wrong = shuffle(patterns.filter((x: any) => keyOf(x) !== keyOf(pt))).slice(0, 3).map((x: any) => x.en);
             const options = shuffle([pt.en, ...wrong]);
             patternItems.push({
                 kind: 'pattern',
@@ -100,9 +110,9 @@ function buildItems(unitId: string): Item[] {
     // One item from each of the unit's three recordings, not three from the
     // first one: the pass structure is the point, and an exam that only tests
     // T1 rewards the learner who stopped listening after the first pass.
-    texts.slice(0, 3).forEach((dId) => {
-        const q = (LISTEN_QUESTIONS[dId] || [])[0];
-        if (!q || !DLG_AUDIO[dId]) return;
+    const addAudio = (dId: string, q: any) => {
+        if (!q || !DLG_AUDIO[dId] || audioItems.length >= 3) return;
+        if (audioItems.some((it) => it.audioId === dId && it.prompt === q.q)) return;
         audioItems.push({
             kind: 'listen',
             prompt: q.q,
@@ -112,6 +122,13 @@ function buildItems(unitId: string): Item[] {
             why: q.why,
             audioId: dId,
         });
+    };
+    texts.slice(0, 3).forEach((dId) => addAudio(dId, (LISTEN_QUESTIONS[dId] || [])[0]));
+    // A unit with one recording cannot give one question per text, so the rest
+    // come from that recording's other questions rather than being dropped.
+    texts.slice(0, 3).forEach((dId) => {
+        const qs = LISTEN_QUESTIONS[dId] || [];
+        for (let k = 1; k < qs.length; k += 1) addAudio(dId, qs[k]);
     });
     const all = wordItems.concat(grammarItems, patternItems, audioItems.slice(0, 3)).slice(0, 13);
     // An item whose options do not contain its own answer cannot be answered at

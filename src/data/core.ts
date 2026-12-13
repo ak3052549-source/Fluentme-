@@ -1102,7 +1102,8 @@ export const CORE: any = {
                     "why": "Can I have the bill, please?"
                 }
             ],
-            "quiz_ids": []
+            "quiz_ids": [],
+            "words_used": ["please", "bill", "menu", "window", "help", "bag", "sorry", "open"]
         },
         {
             "id": "G54",
@@ -5944,36 +5945,42 @@ export const CORE: any = {
             "en": "Nice to meet you",
             "ar": "سعيد بلقائك",
             "when_ar": "أول مرة تقابل فيها شخصًا",
+            "unit": "U1",
             "src": "book p92"
         },
         {
             "en": "How are you?",
             "ar": "كيف حالك؟",
             "when_ar": "تحية عادية، لا تحتاج جوابًا طويلًا",
+            "unit": "U1",
             "src": "book p92"
         },
         {
             "en": "I'm fine, thanks. And you?",
             "ar": "أنا بخير، شكرًا. وأنت؟",
             "when_ar": "ردّ مهذب على كيف حالك",
+            "unit": "U1",
             "src": "added"
         },
         {
             "en": "See you later",
             "ar": "أراك لاحقًا",
             "when_ar": "وداع بين الأصدقاء والزملاء",
+            "unit": "U1",
             "src": "added"
         },
         {
             "en": "Have a nice day",
             "ar": "يومًا سعيدًا",
             "when_ar": "وداع مهذب في محل أو مكتب",
+            "unit": "U1",
             "src": "added"
         },
         {
             "en": "Take care",
             "ar": "اعتني بنفسك",
             "when_ar": "وداع ودود",
+            "unit": "U1",
             "src": "added"
         },
         {
@@ -6004,72 +6011,84 @@ export const CORE: any = {
             "en": "I'm sorry, I don't understand",
             "ar": "آسف، لا أفهم",
             "when_ar": "عندما لا تفهم الكلام",
+            "unit": "U1",
             "src": "added"
         },
         {
             "en": "Can you say that again, please?",
             "ar": "هل يمكنك أن تقولها مرة أخرى؟",
             "when_ar": "طلب تكرار مهذب",
+            "unit": "U1",
             "src": "added"
         },
         {
             "en": "How much is it?",
             "ar": "كم ثمنه؟",
             "when_ar": "السؤال عن السعر",
+            "unit": "U3",
             "src": "book p98"
         },
         {
             "en": "Can I have the bill, please?",
             "ar": "الفاتورة، من فضلك",
             "when_ar": "في نهاية الأكل في مطعم",
+            "unit": "U4",
             "src": "added"
         },
         {
             "en": "Where is the bathroom?",
             "ar": "أين الحمّام؟",
             "when_ar": "في مطعم أو مكان عام",
+            "unit": "U5",
             "src": "added"
         },
         {
             "en": "I'd like...",
             "ar": "أريد...",
             "when_ar": "طلب مهذب في مطعم أو محل",
+            "unit": "U4",
             "src": "book p96"
         },
         {
             "en": "Do you have...?",
             "ar": "هل لديكم...؟",
             "when_ar": "سؤال عن توفّر شيء في محل",
+            "unit": "U6",
             "src": "book p98"
         },
         {
             "en": "I'm looking for...",
             "ar": "أبحث عن...",
             "when_ar": "عندما تبحث عن شيء في محل",
+            "unit": "U6",
             "src": "book p100"
         },
         {
             "en": "How do I get to...?",
             "ar": "كيف أصل إلى...؟",
             "when_ar": "السؤال عن الطريق",
+            "unit": "U8",
             "src": "added"
         },
         {
             "en": "Is it far from here?",
             "ar": "هل هو بعيد عن هنا؟",
             "when_ar": "بعد معرفة الطريق",
+            "unit": "U8",
             "src": "added"
         },
         {
             "en": "One moment, please",
             "ar": "لحظة، من فضلك",
             "when_ar": "تطلب وقتًا قصيرًا",
+            "unit": "U3",
             "src": "added"
         },
         {
             "en": "Good luck",
             "ar": "حظًا سعيدًا",
             "when_ar": "قبل امتحان أو مقابلة",
+            "unit": "U8",
             "src": "added"
         },
         {
