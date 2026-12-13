@@ -1,0 +1,249 @@
+import React, { useMemo, useState } from 'react';
+import { D } from './data';
+import { wordById } from './types';
+import { fmt, streakText } from './ar';
+import { speak, VOICE_MESSAGE, VoiceState } from './audio';
+import { Progress, weakList } from './progress';
+import { drillFor } from './grammar';
+
+function useVoice() {
+    const [state, setState] = useState<VoiceState>('idle');
+    const [msg, setMsg] = useState('');
+    const play = (t: string, slow?: boolean) => {
+        setMsg('');
+        speak(t, {
+            rate: slow ? 0.6 : 0.9,
+            onState: (s) => {
+                setState(s);
+                if (s === 'blocked' || s === 'novoice') setMsg(VOICE_MESSAGE[s]);
+            },
+        });
+    };
+    return { state, msg, play };
+}
+
+function Top({ title, onExit }: { title: string; onExit: () => void }) {
+    return (
+        <div className="fm-screentop">
+            <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع">✕</button>
+            <h2 className="fm-screenh">{title}</h2>
+        </div>
+    );
+}
+
+export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGrammarAnswer: (id: string, ok: boolean) => void }) {
+    const [q, setQ] = useState('');
+    const [tab, setTab] = useState<'words' | 'grammar'>('words');
+    const [answers, setAnswers] = useState<Record<string, number>>({});
+    const { state, msg, play } = useVoice();
+    const items = D.library.filter((x: any) => !q || x.en.indexOf(q.toLowerCase()) >= 0 || x.ar.indexOf(q) >= 0);
+
+    if (tab === 'grammar') {
+        return (
+            <div className="fm-screen">
+                <Top title="المكتبة" onExit={onExit} />
+                <div className="fm-seg">
+                    <button type="button" className="fm-segbtn" onClick={() => setTab('words')}>تعبيرات</button>
+                    <button type="button" className="fm-segbtn fm-segbtn-on" onClick={() => setTab('grammar')}>قواعد</button>
+                </div>
+                {msg && <p className="fm-vmsg">{msg}</p>}
+                <div className="fm-list">
+                    {D.grammar.map((g: any) => {
+                        const drill = drillFor(g.id);
+                        const chosen = answers[g.id];
+                        return (
+                            <div className="fm-bigcard" key={g.id}>
+                                <div className="fm-soundhead">
+                                    <span className="fm-soundtag">{g.title_ar}</span>
+                                    <span className="fm-dim fm-en fm-gsub">{g.title_en}</span>
+                                </div>
+                                <p className="fm-rule">{g.rule_ar}</p>
+                                {g.forms.map((f: any, n: number) => (
+                                    <button type="button" className="fm-pair" key={n} onClick={() => play(f.example)}>
+                                        <span className="fm-dim">{f.label}</span>
+                                        <span className="fm-en fm-exline">{f.example}</span>
+                                    </button>
+                                ))}
+                                {g.common_mistake_ar && <p className="fm-why">{g.common_mistake_ar}</p>}
+                                {drill && (
+                                    <div className="fm-grammarq">
+                                        <p className="fm-ask fm-en">{drill.q}</p>
+                                        {drill.options.map((o, n) => (
+                                            <button
+                                                type="button"
+                                                key={n}
+                                                disabled={chosen !== undefined}
+                                                className={'fm-choice fm-en' + (chosen !== undefined && n === drill.answer ? ' fm-ok' : '') + (chosen !== undefined && n === chosen && n !== drill.answer ? ' fm-no' : '')}
+                                                onClick={() => {
+                                                    setAnswers({ ...answers, [g.id]: n });
+                                                    onGrammarAnswer(g.id, n === drill.answer);
+                                                }}
+                                            >
+                                                {o}
+                                                {chosen !== undefined && n === drill.answer && <span className="fm-mark">✓</span>}
+                                                {chosen !== undefined && n === chosen && n !== drill.answer && <span className="fm-mark">✕</span>}
+                                            </button>
+                                        ))}
+                                        {chosen !== undefined && <p className="fm-why">{drill.why}</p>}
+                                    </div>
+                                )}
+                            </div>
+                        );
+                    })}
+                </div>
+            </div>
+        );
+    }
+
+    return (
+        <div className="fm-screen">
+            <Top title="المكتبة" onExit={onExit} />
+            <div className="fm-seg">
+                <button type="button" className="fm-segbtn fm-segbtn-on" onClick={() => setTab('words')}>تعبيرات</button>
+                <button type="button" className="fm-segbtn" onClick={() => setTab('grammar')}>قواعد</button>
+            </div>
+            <input className="fm-search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="ابحث عن تعبير…" />
+            {msg && <p className="fm-vmsg">{msg}</p>}
+            <div className="fm-list">
+                {items.map((x: any, i: number) => (
+                    <div className="fm-libcard" key={i}>
+                        <button type="button" className={'fm-libterm' + (state === 'speaking' ? ' fm-playing' : '')} onClick={() => play(x.en)}>
+                            <span className="fm-en">{x.en}</span>
+                            <span className="fm-spk">🔊</span>
+                        </button>
+                        <div className="fm-libar">{x.ar}</div>
+                        <button type="button" className="fm-libex" onClick={() => play(x.ex_en)}>
+                            <span className="fm-en">{x.ex_en}</span>
+                        </button>
+                        <div className="fm-libar fm-dim">{x.ex_ar}</div>
+                        <span className="fm-tag">{x.type === 'idiom' ? 'تعبير' : x.type === 'saying' ? 'مثل' : 'شائع'}</span>
+                    </div>
+                ))}
+            </div>
+        </div>
+    );
+}
+
+export function ExamScreen({ onExit }: { onExit: () => void }) {
+    const [order, setOrder] = useState<number[] | null>(null);
+    const [i, setI] = useState(0);
+    const [pick, setPick] = useState<number | null>(null);
+    const [score, setScore] = useState(0);
+    const { msg, play } = useVoice();
+    const total = D.quiz.length;
+
+    function start() {
+        const ids = D.quiz.map((_: any, n: number) => n);
+        for (let k = ids.length - 1; k > 0; k--) {
+            const j = Math.floor(Math.random() * (k + 1));
+            const t = ids[k];
+            ids[k] = ids[j];
+            ids[j] = t;
+        }
+        setOrder(ids);
+        setI(0);
+        setPick(null);
+        setScore(0);
+    }
+
+    if (!order) {
+        return (
+            <div className="fm-screen">
+                <Top title="امتحان A1" onExit={onExit} />
+                <div className="fm-bigcard">
+                    <p className="fm-dim">{fmt(total)} سؤالًا: معنى، ترتيب، سماع، وردّ في حوار.</p>
+                    <button type="button" className="fm-cta" onClick={start}>ابدأ</button>
+                </div>
+            </div>
+        );
+    }
+    if (i >= order.length) {
+        return (
+            <div className="fm-screen">
+                <Top title="امتحان A1" onExit={onExit} />
+                <div className="fm-bigcard fm-center">
+                    <div className="fm-big">🎯</div>
+                    <h2 className="fm-bigh">{fmt(score)} من {fmt(order.length)}</h2>
+                    <button type="button" className="fm-cta" onClick={start}>أعد الامتحان</button>
+                </div>
+            </div>
+        );
+    }
+    const q = D.quiz[order[i]];
+    return (
+        <div className="fm-screen">
+            <Top title="امتحان A1" onExit={onExit} />
+            <div className="fm-lbar fm-lbar2"><i style={{ width: Math.round((i / order.length) * 100) + '%' }} /></div>
+            {msg && <p className="fm-vmsg">{msg}</p>}
+            <p className="fm-ask">{q.type === 'phrase' ? 'ماذا تقول؟' : q.type === 'reply' ? 'اختر الردّ' : q.type === 'gap' ? 'أكمل الفراغ' : q.type === 'listen' ? 'اسمع واختر' : 'اختر المعنى'}</p>
+            <div className="fm-bigcard">
+                {q.type === 'listen' ? (
+                    <button type="button" className="fm-playbtn" onClick={() => play(q.prompt)}>🔊</button>
+                ) : (
+                    <p className={'fm-qtext' + (q.type === 'phrase' || q.type === 'm2w' ? '' : ' fm-en')}>{q.prompt}</p>
+                )}
+            </div>
+            {q.options.map((o: string, n: number) => (
+                <button
+                    type="button"
+                    key={n}
+                    disabled={pick !== null}
+                    className={'fm-choice' + (pick !== null && n === q.answer ? ' fm-ok' : '') + (pick !== null && n === pick && n !== q.answer ? ' fm-no' : '') + (q.type === 'm2w' || q.type === 'gap' ? ' fm-en' : ' fm-ar')}
+                    onClick={() => {
+                        setPick(n);
+                        if (n === q.answer) setScore(score + 1);
+                    }}
+                >
+                    {o}
+                </button>
+            ))}
+            {pick !== null && (
+                <>
+                    <p className="fm-why">{q.why_ar}</p>
+                    <button type="button" className="fm-cta" onClick={() => { setI(i + 1); setPick(null); }}>متابعة</button>
+                </>
+            )}
+        </div>
+    );
+}
+
+export function ProgressScreen({ p, onExit, lessons }: { p: Progress; onExit: () => void; lessons: any[] }) {
+    const done = Object.keys(p.lessons).length;
+    return (
+        <div className="fm-screen">
+            <Top title="تقدّمي" onExit={onExit} />
+            <div className="fm-statrow">
+                <div className="fm-stat"><b>{fmt(p.streak)}</b><span>{streakText(p.streak)} 🔥</span></div>
+                <div className="fm-stat"><b>{fmt(p.xp)}</b><span>نقطة 💎</span></div>
+                <div className="fm-stat"><b>{fmt(done)}/{fmt(lessons.length)}</b><span>درس</span></div>
+            </div>
+            <h3 className="fm-h3">إتقان الوحدات</h3>
+            {D.units.map((u: any) => {
+                const ul = lessons.filter((l: any) => l.unitId === u.id);
+                const d = ul.filter((l: any) => p.lessons[l.id]).length;
+                const pct = ul.length ? Math.round((d / ul.length) * 100) : 0;
+                return (
+                    <div className="fm-mastery" key={u.id}>
+                        <div className="fm-mrow"><span>{u.title_ar}</span><span className="fm-dim">{fmt(pct)}%</span></div>
+                        <div className="fm-lbar"><i style={{ width: pct + '%' }} /></div>
+                    </div>
+                );
+            })}
+            <h3 className="fm-h3">كلمات ضعيفة</h3>
+            {weakList(p).length === 0 ? (
+                <p className="fm-dim">مفيش كلمات ضعيفة لحد الآن.</p>
+            ) : (
+                weakList(p).slice(0, 12).map((id) => {
+                    const w = wordById(id);
+                    if (!w) return null;
+                    return (
+                        <div className="fm-weak" key={id}>
+                            <span className="fm-en">{w.en}</span>
+                            <span className="fm-dim">{w.ar}</span>
+                        </div>
+                    );
+                })
+            )}
+        </div>
+    );
+}

@@ -1,0 +1,307 @@
+import React, { useEffect, useMemo, useState } from 'react';
+import { FileCard } from '@instinct/files';
+import { D } from './data';
+import { buildLessons, Lesson, LessonRun } from './Lesson';
+import { Library, ExamScreen, ProgressScreen } from './Screens';
+import { Placement, Review, Sounds, Listening } from './Learn';
+import { Topics } from './Topics';
+import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
+import { load, save, touchDay, markWord, Progress, persists, today, dayKey } from './progress';
+import { DEMO, seeded } from './demo';
+import { playCue } from './sfx';
+import { Bar, useReveal } from './motion';
+import { fmt, lessonsLeftText, streakText, weekLetter, dueText } from './ar';
+
+type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics';
+
+const MISSION_GOAL = 3;
+const MISSION_XP = 50;
+
+const TOOLS: { go: Screen; icon: string; label: string }[] = [
+    { go: 'review', icon: '🔁', label: 'مراجعة' },
+    { go: 'library', icon: '📚', label: 'المكتبة' },
+    { go: 'topics', icon: '🖼️', label: 'بالصور' },
+    { go: 'exam', icon: '🎯', label: 'امتحان' },
+    { go: 'sounds', icon: '🗣️', label: 'أصوات' },
+    { go: 'listening', icon: '🎧', label: 'استماع' },
+    { go: 'placement', icon: '🧭', label: 'مستواي' },
+    { go: 'progress', icon: '📊', label: 'تقدّمي' },
+];
+
+export function App() {
+    const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : load()));
+    const [screen, setScreen] = useState<Screen>(() => (DEMO === 'celebrate' ? 'lesson' : 'home'));
+    const [lesson, setLesson] = useState<Lesson | null>(() => {
+        if (DEMO !== 'celebrate') return null;
+        const all = buildLessons();
+        return all.find((l) => !seeded().lessons[l.id]) || all[0];
+    });
+    const [party, setParty] = useState<{ correct: number; total: number; xp: number; milestone?: boolean } | null>(() =>
+        DEMO === 'celebrate' ? { correct: 8, total: 8, xp: 100 } : null
+    );
+    const [skipped, setSkipped] = useState(false);
+
+    // Cue when a lesson ends, and a second one when the streak hits a week.
+    useEffect(() => {
+        if (!party) return;
+        playCue('complete');
+        if (!party.milestone) return;
+        const t = setTimeout(() => playCue('streak'), 850);
+        return () => clearTimeout(t);
+    }, [party]);
+
+    const lessons = useMemo(() => buildLessons(), []);
+    const doneCount = lessons.filter((l) => p.lessons[l.id]).length;
+    const nextIndex = lessons.findIndex((l) => !p.lessons[l.id]);
+    const rev = useReveal<HTMLDivElement>([screen]);
+
+    function commit(next: Progress) {
+        setP(next);
+        save(next);
+    }
+
+    function finishLesson(correct: number, total: number) {
+        if (!lesson) return;
+        const gained = correct * 10 + (correct === total ? 20 : 0);
+        const before = p.streak;
+        let np = touchDay(p);
+        np = { ...np, xp: np.xp + gained, lessons: { ...np.lessons, [lesson.id]: { score: correct, total, day: np.lastDay } } };
+        lesson.words.forEach((id) => {
+            np = markWord(np, id, true);
+        });
+        // The daily mission pays once, the day its goal is reached.
+        const t = today();
+        const finishedToday = Object.keys(np.lessons).filter((k) => np.lessons[k].day === t).length;
+        const paid = { ...(np.paid || {}) };
+        if (finishedToday >= MISSION_GOAL && !paid[t]) {
+            paid[t] = 1;
+            np = { ...np, xp: np.xp + MISSION_XP, paid };
+        }
+        commit(np);
+        setParty({ correct, total, xp: gained, milestone: np.streak > before && np.streak % 7 === 0 });
+    }
+
+    function startLesson(l: Lesson) {
+        setLesson(l);
+        setParty(null);
+        setScreen('lesson');
+    }
+
+    function home() {
+        setScreen('home');
+        setLesson(null);
+        setParty(null);
+    }
+
+    // First launch: find the level before the path, and let them skip it.
+    if (!p.placed && !skipped) {
+        return (
+            <FileCard>
+                <Placement
+                    onExit={() => {
+                        setSkipped(true);
+                        commit({ ...p, placed: true });
+                    }}
+                    onResult={(level) => {
+                        commit({ ...p, placed: true, placement: level });
+                        setScreen('home');
+                    }}
+                />
+            </FileCard>
+        );
+    }
+
+    if (screen === 'lesson' && lesson) {
+        if (party) {
+            return (
+                <FileCard>
+                    <div className="fm-celebrate">
+                        <div className="fm-confetti">🎉</div>
+                        <h1 className="fm-celeh">خلصت الدرس!</h1>
+                        <p className="fm-celesub">{fmt(party.correct)} من {fmt(party.total)} صح</p>
+                        <div className="fm-rewards">
+                            <div className="fm-reward"><b>+{fmt(party.xp)}</b><span>💎 نقطة</span></div>
+                            <div className="fm-reward"><b>{fmt(p.streak)}</b><span>🔥 {streakText(p.streak)}</span></div>
+                        </div>
+                        <button type="button" className="fm-cta" onClick={home}>كمّل</button>
+                    </div>
+                </FileCard>
+            );
+        }
+        return (
+            <FileCard>
+                <LessonRun
+                    lesson={lesson}
+                    onExit={home}
+                    onDone={finishLesson}
+                    onAnswer={(wordId, ok) => commit(recordAnswer(p, 'word', wordId, ok, today()))}
+                />
+            </FileCard>
+        );
+    }
+
+    if (screen !== 'home') {
+        return (
+            <FileCard>
+                {screen === 'library' && (
+                    <Library
+                        onExit={home}
+                        onGrammarAnswer={(id, ok) => commit(recordAnswer(p, 'grammar', id, ok, today()))}
+                    />
+                )}
+                {screen === 'listening' && <Listening onExit={home} />}
+                {screen === 'exam' && <ExamScreen onExit={home} />}
+                {screen === 'sounds' && <Sounds onExit={home} />}
+                {screen === 'topics' && <Topics onExit={home} />}
+                {screen === 'progress' && <ProgressScreen p={p} lessons={lessons} onExit={home} />}
+                {screen === 'placement' && (
+                    <Placement
+                        onExit={home}
+                        onResult={(level) => {
+                            commit({ ...p, placement: level });
+                            home();
+                        }}
+                    />
+                )}
+                {screen === 'review' && (
+                    <Review
+                        p={p}
+                        onExit={home}
+                        onGrade={(key, g) => commit(recordGrade(p, key, g, today()))}
+                        onDone={(ok, total) => {
+                            commit({ ...touchDay(p), xp: p.xp + ok * 5 });
+                            home();
+                        }}
+                    />
+                )}
+            </FileCard>
+        );
+    }
+
+    const pct = Math.round((doneCount / lessons.length) * 100);
+    const todayKey = today();
+    const doneToday = Object.keys(p.lessons).filter((k) => p.lessons[k].day === todayKey).length;
+    const missionPct = Math.min(100, Math.round((doneToday / MISSION_GOAL) * 100));
+    const missionDone = doneToday >= MISSION_GOAL;
+    const nextLesson = lessons[nextIndex];
+    // A placement above the content we have unlocks the whole path.
+    const placedHigh = ['A2', 'B1', 'B2'].indexOf(p.placement) >= 0;
+    const dueN = dueCount(p, todayKey);
+    const dueS = dueSplit(p, todayKey);
+    const week = [6, 5, 4, 3, 2, 1, 0].map((back) => {
+        const key = dayKey(back);
+        const d = new Date();
+        d.setDate(d.getDate() - back);
+        return { key, label: weekLetter(d.getDay()), on: ((p.days || {})[key] || 0) > 0, today: back === 0 };
+    });
+
+    return (
+        <FileCard>
+            <div className="fm-app" ref={rev}>
+                <header className="fm-top" data-rev>
+                    <div className="fm-pill"><b>{fmt(p.streak)}</b> 🔥</div>
+                    <div className="fm-pill"><b>{fmt(p.xp)}</b> 💎</div>
+                    <div className="fm-level">
+                        <span className="fm-leveltxt">{p.placement || 'A1'} · {fmt(pct)}%</span>
+                        <Bar pct={pct} />
+                    </div>
+                </header>
+
+                <div className="fm-tools">
+                    {TOOLS.map((t, n) => (
+                        <button
+                            type="button"
+                            key={t.go}
+                            className="fm-tool"
+                            data-rev
+                            style={{ '--d': n * 45 + 'ms' } as any}
+                            onClick={() => setScreen(t.go)}
+                        >
+                            <span>{t.icon}</span><small>{t.label}</small>
+                        </button>
+                    ))}
+                </div>
+
+                <h1 className="fm-hello" data-rev style={{ '--d': '280ms' } as any}>يلا نتعلّم إنجليزي</h1>
+                <p className="fm-hellosub" data-rev style={{ '--d': '320ms' } as any}>
+                    {doneCount === 0 ? 'أول درس مستنيك. ٨ أسئلة بس.' : `${fmt(doneCount)} درس خلصت من ${fmt(lessons.length)}. كمّل من حيث وقفت.`}
+                </p>
+
+                <section className="fm-mission" data-rev style={{ '--d': '360ms' } as any}>
+                    <div className="fm-mission-head">
+                        <span className="fm-mission-tag">مهمة النهاردة</span>
+                        <span className="fm-xpchip">+{fmt(MISSION_XP)} 💎</span>
+                    </div>
+                    <h2 className="fm-mission-h">خلّص {fmt(MISSION_GOAL)} دروس النهاردة</h2>
+                    <p className="fm-mission-sub">{lessonsLeftText(MISSION_GOAL - doneToday)}</p>
+                    <div className="fm-mission-bar"><i style={{ width: missionPct + '%' }} /></div>
+                    <div className="fm-mission-foot">
+                        <span className="fm-mission-count">{fmt(doneToday)}/{fmt(MISSION_GOAL)}</span>
+                        <button type="button" className="fm-mission-btn" onClick={() => nextLesson && startLesson(nextLesson)} disabled={!nextLesson}>
+                            {missionDone ? 'كمّل تعلّم' : 'يلا نبدأ'}
+                        </button>
+                    </div>
+                </section>
+
+                <section className="fm-due" data-rev style={{ '--d': '380ms' } as any}>
+                    <div className="fm-due-info">
+                        <span className="fm-due-tag">🔁 مراجعة النهاردة</span>
+                        <span className="fm-due-n">{dueText(dueS.words, dueS.grammar)}</span>
+                    </div>
+                    <button type="button" className="fm-due-btn" onClick={() => setScreen('review')}>
+                        {dueN > 0 ? 'ابدأ' : 'شوف'}
+                    </button>
+                </section>
+
+                <section className="fm-week" data-rev style={{ '--d': '400ms' } as any}>
+                    <div className="fm-week-head">
+                        <span className="fm-week-streak">🔥 {streakText(p.streak)}</span>
+                        <span>آخر {fmt(7)} أيام</span>
+                    </div>
+                    <div className="fm-week-row">
+                        {week.map((d) => (
+                            <div key={d.key} className={'fm-day' + (d.on ? ' fm-day-on' : '') + (d.today ? ' fm-day-today' : '')}>
+                                <span>{d.label}</span>
+                                <i>{d.on ? '✓' : ''}</i>
+                            </div>
+                        ))}
+                    </div>
+                </section>
+
+                <div className="fm-path">
+                    {lessons.map((l, i) => {
+                        const done = !!p.lessons[l.id];
+                        const unlocked = placedHigh || i <= nextIndex || done;
+                        const isNext = i === nextIndex;
+                        const unit = D.units.find((u: any) => u.id === l.unitId);
+                        const first = i === 0 || lessons[i - 1].unitId !== l.unitId;
+                        return (
+                            <div
+                                key={l.id}
+                                className={'fm-node fm-node-' + (i % 4)}
+                                data-rev
+                                style={{ '--d': Math.min(i, 6) * 55 + 'ms' } as any}
+                            >
+                                {first && <div className="fm-unitlabel">{unit.title_ar}</div>}
+                                <button
+                                    type="button"
+                                    className={'fm-circle' + (done ? ' fm-done' : '') + (isNext ? ' fm-next' : '') + (!unlocked ? ' fm-locked' : '')}
+                                    onClick={() => unlocked && startLesson(l)}
+                                    disabled={!unlocked}
+                                    aria-label={l.title + ' درس ' + fmt(l.n)}
+                                >
+                                    {done ? '★' : unlocked ? fmt(l.n) : '🔒'}
+                                </button>
+                                <div className="fm-nodelabel">{done ? 'تم' : isNext ? 'ابدأ' : unlocked ? 'درس ' + fmt(l.n) : ''}</div>
+                            </div>
+                        );
+                    })}
+                </div>
+
+                {!persists() && (
+                    <p className="fm-dim fm-warn">التقدّم هنا مؤقت في نافذة المعاينة. في التطبيق نفسه بيتحفظ على التليفون.</p>
+                )}
+            </div>
+        </FileCard>
+    );
+}

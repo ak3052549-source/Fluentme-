@@ -1,0 +1,559 @@
+import React, { useMemo, useRef, useState } from 'react';
+import { D } from './data';
+import { fmt } from './ar';
+import { speak, VOICE_MESSAGE, VoiceState } from './audio';
+import { Progress, today } from './progress';
+import { BANDS, Band, BAND_LABEL, PItem, bank } from './placement';
+import { dueList, Grade, splitKey } from './srs';
+import { SOUND_GROUPS, Pair } from './sounds';
+import { LISTEN_QUESTIONS } from './listening';
+import { drillFor } from './grammar';
+import { wordById } from './types';
+
+function useVoice() {
+    const [state, setState] = useState<VoiceState>('idle');
+    const [msg, setMsg] = useState('');
+    const play = (t: string, slow?: boolean) => {
+        setMsg('');
+        speak(t, {
+            rate: slow ? 0.6 : 0.9,
+            onState: (s) => {
+                setState(s);
+                if (s === 'blocked' || s === 'novoice') setMsg(VOICE_MESSAGE[s]);
+            },
+        });
+    };
+    return { state, msg, play, setMsg };
+}
+
+function Top({ title, onExit }: { title: string; onExit: () => void }) {
+    return (
+        <div className="fm-screentop">
+            <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع">✕</button>
+            <h2 className="fm-screenh">{title}</h2>
+        </div>
+    );
+}
+
+/* ---------------------------------------------------------------- placement */
+
+type Round = { band: Band; right: number };
+
+export function Placement({ onExit, onResult }: { onExit: () => void; onResult: (level: string, right: number, total: number) => void }) {
+    const [bandIdx, setBandIdx] = useState(0);
+    const [used, setUsed] = useState<string[]>([]);
+    const [round, setRound] = useState<Round>({ band: 'A1', right: 0 });
+    const [asked, setAsked] = useState(0);
+    const [right, setRight] = useState(0);
+    const [pick, setPick] = useState<number | null>(null);
+    const [cur, setCur] = useState<PItem>(() => bank('A1')[0]);
+    const [result, setResult] = useState<{ level: Band } | null>(null);
+
+    function nextItem(band: Band, taken: string[]): PItem {
+        const pool = bank(band);
+        return pool.find((x) => taken.indexOf(x.id) < 0) || pool[0];
+    }
+
+    function finish(level: Band) {
+        setResult({ level });
+    }
+
+    function advance() {
+        const answered = round.right + (pick === cur.answer ? 1 : 0);
+        const taken = used.concat(cur.id);
+        const total = asked + 1;
+        const allRight = right + (pick === cur.answer ? 1 : 0);
+        setUsed(taken);
+        setAsked(total);
+        setRight(allRight);
+        setPick(null);
+
+        const inRound = (total % 3) || 3;
+        if (inRound < 3) {
+            setRound({ band: round.band, right: answered });
+            setCur(nextItem(round.band, taken));
+            return;
+        }
+
+        // End of a band: 2 of 3 moves up, 1 or less stops here.
+        if (answered >= 2) {
+            if (bandIdx === BANDS.length - 1) {
+                finish('B2');
+                return;
+            }
+            const up = BANDS[bandIdx + 1];
+            setBandIdx(bandIdx + 1);
+            setRound({ band: up, right: 0 });
+            setCur(nextItem(up, taken));
+        } else {
+            finish(bandIdx === 0 ? 'A1' : BANDS[bandIdx - 1]);
+        }
+    }
+
+    if (result) {
+        const level = result.level;
+        return (
+            <div className="fm-screen fm-fill">
+                <Top title="اختبار تحديد المستوى" onExit={onExit} />
+                <div className="fm-body">
+                <div className="fm-bigcard fm-center">
+                    <div className="fm-big">🧭</div>
+                    <h2 className="fm-bigh">مستواك {level}</h2>
+                    <p className="fm-dim">
+                        {BAND_LABEL[level]} · أجبت {fmt(right)} من {fmt(asked)} صح
+                    </p>
+                    <p className="fm-dim">المستويات اللي تحت مستواك اتفتحت في المسار. تقدر تعيد الاختبار في أي وقت من «مستواي».</p>
+                    <button type="button" className="fm-cta" onClick={() => onResult(level, right, asked)}>ابدأ من هنا</button>
+                </div>
+                </div>
+            </div>
+        );
+    }
+
+    return (
+        <div className="fm-screen fm-fill">
+            <Top title="اختبار تحديد المستوى" onExit={onExit} />
+            <div className="fm-lbar fm-lbar2"><i style={{ width: Math.round((asked / 12) * 100) + '%' }} /></div>
+            <div className="fm-body">
+            <div className="fm-quizhead">
+                <span className="fm-tag2">{BAND_LABEL[round.band]}</span>
+                <span className="fm-dim">سؤال {fmt((asked % 3) + 1)} من ٣ في المستوى ده</span>
+            </div>
+            <div className="fm-bigcard">
+                <p className={'fm-qtext' + (cur.en ? ' fm-en' : '')}>{cur.q}</p>
+            </div>
+            {cur.options.map((o, n) => (
+                <button
+                    type="button"
+                    key={n}
+                    disabled={pick !== null}
+                    className={'fm-choice' + (cur.en ? ' fm-en' : ' fm-ar') + (pick !== null && n === cur.answer ? ' fm-ok' : '') + (pick !== null && n === pick && n !== cur.answer ? ' fm-no' : '')}
+                    onClick={() => setPick(n)}
+                >
+                    {o}
+                    {pick !== null && n === cur.answer && <span className="fm-mark">✓</span>}
+                    {pick !== null && n === pick && n !== cur.answer && <span className="fm-mark">✕</span>}
+                </button>
+            ))}
+            {pick !== null && <p className="fm-why">{cur.why}</p>}
+            </div>
+            <div className="fm-footarea">
+            {pick !== null && (
+                <button type="button" className="fm-cta" onClick={advance}>
+                    {asked + 1 >= 3 && pick !== cur.answer ? 'شوف النتيجة' : 'التالي'}
+                </button>
+            )}
+            <button type="button" className="fm-skip" onClick={onExit}>سيّبها بعدين</button>
+            </div>
+        </div>
+    );
+}
+
+/* ------------------------------------------------------------------- review */
+
+function wordOptions(w: any) {
+    const others = D.vocab.filter((x: any) => x.id !== w.id).map((x: any) => x.ar);
+    const picks: string[] = [];
+    let s = (w.id.length * 977 + w.en.length * 131) % 1000;
+    while (picks.length < 3 && others.length) {
+        s = (s * 9301 + 49297) % 233280;
+        const idx = Math.floor((s / 233280) * others.length);
+        const v = others.splice(idx, 1)[0];
+        if (v !== w.ar && picks.indexOf(v) < 0) picks.push(v);
+    }
+    const list = [w.ar].concat(picks);
+    for (let i = list.length - 1; i > 0; i--) {
+        s = (s * 9301 + 49297) % 233280;
+        const j = Math.floor((s / 233280) * (i + 1));
+        const t = list[i];
+        list[i] = list[j];
+        list[j] = t;
+    }
+    return { list, answer: list.indexOf(w.ar) };
+}
+
+const GRADES: { g: Grade; label: string; cls: string }[] = [
+    { g: 'again', label: 'تاني', cls: 'fm-g-again' },
+    { g: 'hard', label: 'صعب', cls: 'fm-g-hard' },
+    { g: 'good', label: 'تمام', cls: 'fm-g-good' },
+    { g: 'easy', label: 'سهل', cls: 'fm-g-easy' },
+];
+
+export function Review({
+    p,
+    onExit,
+    onGrade,
+    onDone,
+}: {
+    p: Progress;
+    onExit: () => void;
+    onGrade: (key: string, g: Grade) => void;
+    onDone: (ok: number, total: number) => void;
+}) {
+    const [queue] = useState(() => dueList(p, today()).slice(0, 12));
+    const [i, setI] = useState(0);
+    const [pick, setPick] = useState<number | null>(null);
+    const [ok, setOk] = useState(0);
+    const { msg, play } = useVoice();
+
+    const card = i < queue.length ? queue[i] : null;
+    const parts = card ? splitKey(card) : null;
+    const word = parts && parts.kind === 'word' ? wordById(parts.id) : null;
+    const gram = parts && parts.kind === 'grammar' ? D.grammar.find((x: any) => x.id === parts.id) : null;
+    const drill = parts && parts.kind === 'grammar' ? drillFor(parts.id) : null;
+    const opts = useMemo(() => (word ? wordOptions(word) : null), [card]);
+
+    if (!queue.length) {
+        return (
+            <div className="fm-screen fm-fill">
+                <Top title="مراجعة النهاردة" onExit={onExit} />
+                <div className="fm-body">
+                <div className="fm-bigcard fm-center">
+                    <div className="fm-big">🌤️</div>
+                    <h2 className="fm-bigh">مفيش حاجة مستنية</h2>
+                    <p className="fm-dim">خلص درس، وأول ما يحين معاد المراجعة هتلاقي الكلمات والقواعد هنا.</p>
+                    <button type="button" className="fm-cta" onClick={onExit}>تمام</button>
+                </div>
+                </div>
+            </div>
+        );
+    }
+
+    if (!card) {
+        return (
+            <div className="fm-screen fm-fill">
+                <Top title="مراجعة النهاردة" onExit={onExit} />
+                <div className="fm-body">
+                <div className="fm-bigcard fm-center">
+                    <div className="fm-big">✅</div>
+                    <h2 className="fm-bigh">{fmt(ok)} من {fmt(queue.length)}</h2>
+                    <p className="fm-dim">كل كلمة وقاعدة اتظبط لهم معادهم الجاي على حسب تقييمك.</p>
+                    <button type="button" className="fm-cta" onClick={() => onDone(ok, queue.length)}>تم</button>
+                </div>
+                </div>
+            </div>
+        );
+    }
+
+    const options = word ? opts!.list : drill ? drill.options : [];
+    const answer = word ? opts!.answer : drill ? drill.answer : 0;
+
+    return (
+        <div className="fm-screen fm-fill">
+            <Top title="مراجعة النهاردة" onExit={onExit} />
+            <div className="fm-lbar fm-lbar2"><i style={{ width: Math.round((i / queue.length) * 100) + '%' }} /></div>
+            <div className="fm-body">
+            {msg && <p className="fm-vmsg">{msg}</p>}
+            <p className="fm-ask">
+                {word ? 'افتكرت الكلمة دي؟' : 'قاعدة: ' + (gram ? gram.title_ar : '')}
+            </p>
+
+            {word && (
+                <button type="button" className="fm-bigword" onClick={() => play(word.en)}>
+                    {word.en}
+                    <span className="fm-spk">🔊</span>
+                </button>
+            )}
+            {!word && drill && <div className="fm-bigcard"><p className="fm-qtext fm-en">{drill.q}</p></div>}
+
+            {options.map((o, n) => (
+                <button
+                    type="button"
+                    key={n}
+                    disabled={pick !== null}
+                    className={'fm-choice fm-ar' + (pick !== null && n === answer ? ' fm-ok' : '') + (pick !== null && n === pick && n !== answer ? ' fm-no' : '')}
+                    onClick={() => {
+                        setPick(n);
+                        if (n === answer) setOk(ok + 1);
+                    }}
+                >
+                    {o}
+                    {pick !== null && n === answer && <span className="fm-mark">✓</span>}
+                    {pick !== null && n === pick && n !== answer && <span className="fm-mark">✕</span>}
+                </button>
+            ))}
+
+            </div>
+            {pick !== null && (
+                <div className="fm-footarea">
+                    <p className="fm-ask fm-ask2">قد إيه كانت سهلة؟</p>
+                    <div className="fm-grades">
+                        {GRADES.map((x) => (
+                            <button
+                                type="button"
+                                key={x.g}
+                                className={'fm-grade ' + x.cls}
+                                onClick={() => {
+                                    onGrade(card, x.g);
+                                    setPick(null);
+                                    setI(i + 1);
+                                }}
+                            >
+                                {x.label}
+                            </button>
+                        ))}
+                    </div>
+                </div>
+            )}
+        </div>
+    );
+}
+
+/* ------------------------------------------------------------------- sounds */
+
+export function Sounds({ onExit }: { onExit: () => void }) {
+    const { state, msg, play } = useVoice();
+    const [drill, setDrill] = useState<{ g: string; pair: Pair; side: 'a' | 'b'; round: number; pick: string | null; score: number } | null>(null);
+
+    function startDrill(id: string) {
+        const g = SOUND_GROUPS.find((x) => x.id === id);
+        if (!g) return;
+        const pair = g.pairs[Math.floor(Math.random() * g.pairs.length)];
+        const side: 'a' | 'b' = Math.random() < 0.5 ? 'a' : 'b';
+        setDrill({ g: id, pair, side, round: 1, pick: null, score: 0 });
+        play(pair[side]);
+    }
+
+    function nextRound(d: NonNullable<typeof drill>) {
+        const g = SOUND_GROUPS.find((x) => x.id === d.g);
+        if (!g) return;
+        if (d.round >= 3) return;
+        const pair = g.pairs[Math.floor(Math.random() * g.pairs.length)];
+        const side: 'a' | 'b' = Math.random() < 0.5 ? 'a' : 'b';
+        const next = { ...d, pair, side, round: d.round + 1, pick: null };
+        setDrill(next);
+        play(pair[side]);
+    }
+
+    return (
+        <div className="fm-screen">
+            <Top title="أصوات صعبة على العربي" onExit={onExit} />
+            {msg && <p className="fm-vmsg">{msg}</p>}
+            <p className="fm-dim">كل مجموعة صوت واحد بيفرق في المعنى. اضغط أي كلمة تسمعها، وبعدين جرّب «اختبر أذنك».</p>
+
+            {SOUND_GROUPS.map((g) => {
+                const d = drill && drill.g === g.id ? drill : null;
+                return (
+                    <div className="fm-bigcard" key={g.id}>
+                        <div className="fm-soundhead">
+                            <span className="fm-soundtag fm-en">{g.tag}</span>
+                            <span className="fm-dim">{g.ar}</span>
+                        </div>
+                        <p className="fm-rule">{g.tip}</p>
+
+                        {g.pairs.map((pr, n) => (
+                            <div className="fm-pair2" key={n}>
+                                <button type="button" className={'fm-word' + (state === 'speaking' ? ' fm-playing' : '')} onClick={() => play(pr.a)}>
+                                    <span className="fm-en">{pr.a}</span>
+                                    <span className="fm-spk">🔊</span>
+                                </button>
+                                <button type="button" className={'fm-word' + (state === 'speaking' ? ' fm-playing' : '')} onClick={() => play(pr.b)}>
+                                    <span className="fm-en">{pr.b}</span>
+                                    <span className="fm-spk">🔊</span>
+                                </button>
+                                {pr.hint_ar && <span className="fm-pairhint">{pr.hint_ar}</span>}
+                            </div>
+                        ))}
+
+                        {!d && (
+                            <button type="button" className="fm-slow fm-drillbtn" onClick={() => startDrill(g.id)}>
+                                🎧 اختبر أذنك
+                            </button>
+                        )}
+
+                        {d && (
+                            <div className="fm-drill">
+                                <p className="fm-ask">سمعت أنهي كلمة؟ ({fmt(d.round)} من ٣)</p>
+                                <div className="fm-grades">
+                                    {(['a', 'b'] as const).map((side) => {
+                                        const label = d.pair[side];
+                                        const isPick = d.pick === side;
+                                        const isRight = side === d.side;
+                                        const cls = d.pick === null ? '' : isRight ? ' fm-g-good' : isPick ? ' fm-g-again' : '';
+                                        return (
+                                            <button
+                                                type="button"
+                                                key={side}
+                                                className={'fm-grade fm-en' + cls}
+                                                disabled={d.pick !== null}
+                                                onClick={() => {
+                                                    const right = side === d.side;
+                                                    setDrill({ ...d, pick: side, score: d.score + (right ? 1 : 0) });
+                                                }}
+                                            >
+                                                {label}
+                                            </button>
+                                        );
+                                    })}
+                                    <button type="button" className="fm-grade" onClick={() => play(d.pair[d.side], true)}>🐢 أبطأ</button>
+                                </div>
+                                {d.pick !== null && (
+                                    <button
+                                        type="button"
+                                        className="fm-cta"
+                                        onClick={() => {
+                                            if (d.round >= 3) setDrill(null);
+                                            else nextRound(d);
+                                        }}
+                                    >
+                                        {d.round >= 3 ? 'خلصت (' + fmt(d.score) + ' من ٣)' : 'التالي'}
+                                    </button>
+                                )}
+                            </div>
+                        )}
+                    </div>
+                );
+            })}
+        </div>
+    );
+}
+
+/* ---------------------------------------------------------------- listening */
+
+export function Listening({ onExit }: { onExit: () => void }) {
+    const [open, setOpen] = useState<string | null>(null);
+    const [showScript, setShowScript] = useState(false);
+    const [lineIdx, setLineIdx] = useState(-1);
+    const [pick, setPick] = useState<Record<number, number>>({});
+    const stepRef = useRef(-1);
+    const { msg, setMsg } = useVoice();
+
+    const dlg = open ? D.dialogues.find((d: any) => d.id === open) : null;
+    const qs = open ? LISTEN_QUESTIONS[open] || [] : [];
+
+    function playDialogue(rate: number) {
+        if (!dlg) return;
+        setMsg('');
+        const lines = dlg.lines;
+        const run = (i: number) => {
+            if (i >= lines.length) {
+                stepRef.current = -1;
+                setLineIdx(-1);
+                return;
+            }
+            stepRef.current = i;
+            setLineIdx(i);
+            speak(lines[i].en, {
+                rate,
+                onState: (s) => {
+                    if (stepRef.current !== i) return;
+                    if (s === 'idle') {
+                        stepRef.current = -1;
+                        setTimeout(() => run(i + 1), 260);
+                    } else if (s === 'blocked' || s === 'novoice') {
+                        stepRef.current = -1;
+                        setLineIdx(-1);
+                        setMsg(VOICE_MESSAGE[s]);
+                    }
+                },
+            });
+        };
+        run(0);
+    }
+
+    if (!dlg) {
+        return (
+            <div className="fm-screen fm-fill">
+                <Top title="الاستماع" onExit={onExit} />
+                <div className="fm-body">
+                {msg && <p className="fm-vmsg">{msg}</p>}
+                <p className="fm-dim">حوارات قصيرة. اسمع الأول، جاوب الأسئلة، وبعدين افتح النص لو احتجت.</p>
+                <div className="fm-list">
+                    {D.dialogues.map((d: any) => (
+                        <button
+                            type="button"
+                            key={d.id}
+                            className="fm-libcard fm-dlgcard"
+                            onClick={() => {
+                                setOpen(d.id);
+                                setShowScript(false);
+                                setPick({});
+                                setLineIdx(-1);
+                                setMsg('');
+                            }}
+                        >
+                            <span className="fm-libterm">
+                                <span>🎧</span>
+                                <span>{d.title_ar}</span>
+                            </span>
+                            <span className="fm-libar fm-dim">{d.scene_ar}</span>
+                        </button>
+                    ))}
+                </div>
+                </div>
+            </div>
+        );
+    }
+
+    const answered = Object.keys(pick).length;
+    const rightCount = qs.filter((q, n) => pick[n] === q.answer).length;
+
+    return (
+        <div className="fm-screen fm-fill">
+            <Top title={dlg.title_ar} onExit={onExit} />
+            <div className="fm-body">
+            {msg && <p className="fm-vmsg">{msg}</p>}
+            <div className="fm-bigcard">
+                <p className="fm-dim fm-scene">{dlg.scene_ar}</p>
+                <button type="button" className={'fm-playbtn' + (lineIdx >= 0 ? ' fm-playing' : '')} onClick={() => playDialogue(0.9)}>
+                    {lineIdx >= 0 ? '🔉' : '▶'}
+                </button>
+                <div className="fm-grades">
+                    <button type="button" className="fm-grade" onClick={() => playDialogue(0.6)}>🐢 أبطأ</button>
+                    <button type="button" className="fm-grade" onClick={() => { setShowScript(!showScript); }}>
+                        {showScript ? 'اخفي النص' : 'اعرض النص'}
+                    </button>
+                </div>
+                {lineIdx >= 0 && <p className="fm-dim fm-center">بيتكلم دلوقتي: {dlg.lines[lineIdx].who}</p>}
+            </div>
+
+            {showScript && (
+                <div className="fm-bigcard">
+                    {dlg.lines.map((l: any, n: number) => (
+                        <div className={'fm-line' + (n === lineIdx ? ' fm-line-on' : '')} key={n}>
+                            <span className="fm-who">{l.who}</span>
+                            <div>
+                                <div className="fm-en fm-line-en">{l.en}</div>
+                                <div className="fm-dim fm-line-ar">{l.ar}</div>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            )}
+
+            <h3 className="fm-h3">أسئلة الفهم</h3>
+            {qs.map((q, qi) => (
+                <div className="fm-bigcard" key={qi}>
+                    <p className="fm-qtext fm-qar">{q.q}</p>
+                    {q.options.map((o, n) => {
+                        const chosen = pick[qi];
+                        const locked = chosen !== undefined;
+                        return (
+                            <button
+                                type="button"
+                                key={n}
+                                disabled={locked}
+                                className={'fm-choice fm-ar' + (locked && n === q.answer ? ' fm-ok' : '') + (locked && n === chosen && n !== q.answer ? ' fm-no' : '')}
+                                onClick={() => setPick({ ...pick, [qi]: n })}
+                            >
+                                {o}
+                                {locked && n === q.answer && <span className="fm-mark">✓</span>}
+                                {locked && n === chosen && n !== q.answer && <span className="fm-mark">✕</span>}
+                            </button>
+                        );
+                    })}
+                    {pick[qi] !== undefined && <p className="fm-why">{q.why}</p>}
+                </div>
+            ))}
+
+            {answered === qs.length && (
+                <div className="fm-bigcard fm-center">
+                    <h2 className="fm-bigh">{fmt(rightCount)} من {fmt(qs.length)}</h2>
+                    <p className="fm-dim">اسمع الحوار تاني لو حابب، أو ارجع تختار حوار تاني.</p>
+                    <button type="button" className="fm-cta" onClick={() => { setOpen(null); setShowScript(false); setPick({}); }}>حوار تاني</button>
+                </div>
+            )}
+            </div>
+        </div>
+    );
+}

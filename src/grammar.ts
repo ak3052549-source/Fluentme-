@@ -1,0 +1,65 @@
+// One check per grammar point, so a grammar card can actually be answered in
+// review instead of only read.
+
+export type Drill = { q: string; options: string[]; answer: number; why: string };
+
+export const GRAMMAR_DRILLS: Record<string, Drill> = {
+    G1: {
+        q: 'This is Mona. ___ is my sister.',
+        options: ['She', 'Her', 'Hers', 'He'],
+        answer: 0,
+        why: 'قبل الفعل is نحتاج ضمير فاعل: She.',
+    },
+    G2: {
+        q: 'They ___ ready now.',
+        options: ['is', 'am', 'are', 'be'],
+        answer: 2,
+        why: 'مع they نستخدم are.',
+    },
+    G3: {
+        q: 'I eat ___ apple every morning.',
+        options: ['a', 'an', 'the', 'بدون أداة'],
+        answer: 1,
+        why: 'apple تبدأ بحرف متحرك، فنستخدم an.',
+    },
+    G4: {
+        q: '___ books over there are mine. (بعيدة وجمع)',
+        options: ['This', 'That', 'These', 'Those'],
+        answer: 3,
+        why: 'للجمع البعيد نستخدم those.',
+    },
+    G5: {
+        q: 'She ___ a new phone.',
+        options: ['have', 'has', 'have got', 'is have'],
+        answer: 1,
+        why: 'مع she نستخدم has.',
+    },
+    G6: {
+        q: 'He ___ to work by bus every day.',
+        options: ['go', 'goes', 'going', 'is go'],
+        answer: 1,
+        why: 'مضارع بسيط مع he: نضيف es للفعل go.',
+    },
+    G7: {
+        q: 'Look! The baby ___ .',
+        options: ['sleep', 'sleeps', 'is sleeping', 'slept'],
+        answer: 2,
+        why: 'حدث الآن: am/is/are + الفعل + ing.',
+    },
+    G8: {
+        q: 'She ___ swim very well.',
+        options: ['can', 'cans', 'can to', 'is can'],
+        answer: 0,
+        why: 'can لا تتغير مع الضمائر، وبعدها المصدر بدون to.',
+    },
+    G9: {
+        q: 'The meeting is ___ Monday.',
+        options: ['in', 'on', 'at', 'by'],
+        answer: 1,
+        why: 'on مع الأيام والتواريخ.',
+    },
+};
+
+export function drillFor(grammarId: string): Drill | undefined {
+    return GRAMMAR_DRILLS[grammarId];
+}

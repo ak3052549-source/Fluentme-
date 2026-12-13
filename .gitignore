@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# logs and local files
+*.log
+npm-debug.log*
+.DS_Store
+.env
+.env.local
+
+# editor
+.vscode/
+.idea/
