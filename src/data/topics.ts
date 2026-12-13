@@ -24,8 +24,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "poor",
         "ar": "فقير",
         "pos": "صفة",
-        "ex_en": "I was poor when I was a student.",
-        "ex_ar": "كنت فقيرًا عندما كنت طالبًا.",
+        "ex_en": "I was poor as a student, but I was happy.",
+        "ex_ar": "كنت فقيرًا في سنوات الدراسة، لكنني كنت سعيدًا.",
         "src": "added"
     },
     {

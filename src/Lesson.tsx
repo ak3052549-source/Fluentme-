@@ -4,7 +4,7 @@ import { Icon } from './icons';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { playCue, unlockSound, isMuted, setMuted } from './sfx';
 import { Bar } from './motion';
-import { fmt } from './ar';
+import { fmt, glossPlain } from './ar';
 
 export type Lesson = { id: string; unitId: string; title: string; words: string[]; n: number };
 
@@ -57,19 +57,23 @@ export function buildExercises(lesson: Lesson): Ex[] {
     const pool = D.vocab.filter((w: any) => w.unit === lesson.unitId && lesson.words.indexOf(w.id) < 0);
     const seed = lesson.n * 137 + 7;
     const pick = (i: number) => words[i % words.length];
+    // A learner choosing between four answers should not be reading a
+    // parenthetical, so the options carry the plain gloss and the two options
+    // are told apart by the word itself. The prompt and the feedback keep the
+    // whole gloss, because that is where the word is being studied.
     const opts = (w: any, askEn: boolean) => {
-        const right = askEn ? w.ar : w.en;
-        const others = shuffle(pool, seed + w.id.length).filter((x: any) => (askEn ? x.ar : x.en) !== right);
+        const right = askEn ? glossPlain(w.ar) : w.en;
+        const others = shuffle(pool, seed + w.id.length).filter((x: any) => (askEn ? glossPlain(x.ar) : x.en) !== right);
         const list = [right];
         for (let k = 0; k < others.length && list.length < 4; k++) {
-            const v = askEn ? others[k].ar : others[k].en;
+            const v = askEn ? glossPlain(others[k].ar) : others[k].en;
             if (list.indexOf(v) < 0) list.push(v);
         }
         return shuffle(list, seed + list.length);
     };
     const mk = (w: any, askEn: boolean, kind: 'mcq' | 'listen'): Ex => {
         const o = opts(w, askEn);
-        const right = askEn ? w.ar : w.en;
+        const right = askEn ? glossPlain(w.ar) : w.en;
         return { kind, word: w, options: o, answer: o.indexOf(right), askEn } as Ex;
     };
     const arr = (w: any): Ex => ({ kind: 'arrange', word: w, tokens: shuffle(tokens(w.ex_en), seed + w.en.length), answer: w.ex_en });
