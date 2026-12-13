@@ -750,8 +750,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "home",
         "ar": "بيت",
         "pos": "اسم",
-        "ex_en": "I go home at six.",
-        "ex_ar": "أذهب إلى البيت في السادسة.",
+        "ex_en": "My home is near the river.",
+        "ex_ar": "بيتي قريب من النهر.",
         "src": "added"
     },
     {
@@ -1465,7 +1465,7 @@ export const TOPIC_WORDS: any[] = [
         "en": "read",
         "ar": "يقرأ",
         "pos": "فعل",
-        "ex_en": "I read for a little before I sleep.",
+        "ex_en": "I read a little before I sleep.",
         "ex_ar": "أقرأ قليلًا قبل أن أنام.",
         "src": "added"
     },
@@ -1630,8 +1630,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "show",
         "ar": "يعرض",
         "pos": "فعل",
-        "ex_en": "Show me the photos, please.",
-        "ex_ar": "أرني الصور، من فضلك.",
+        "ex_en": "I show my photos to my friends.",
+        "ex_ar": "أعرض صوري على أصدقائي.",
         "src": "added"
     },
     {
@@ -1674,8 +1674,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "take",
         "ar": "يأخذ",
         "pos": "فعل",
-        "ex_en": "I take the bus to work.",
-        "ex_ar": "آخذ الحافلة إلى العمل.",
+        "ex_en": "I take my bag with me.",
+        "ex_ar": "آخذ حقيبتي معي.",
         "src": "added"
     },
     {
@@ -1828,8 +1828,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "class",
         "ar": "صف",
         "pos": "اسم",
-        "ex_en": "Our class starts at nine.",
-        "ex_ar": "يبدأ صفنا في التاسعة.",
+        "ex_en": "Our class has twenty students.",
+        "ex_ar": "في صفنا عشرون طالبًا.",
         "src": "added"
     },
     {
@@ -1873,7 +1873,7 @@ export const TOPIC_WORDS: any[] = [
         "ar": "واجب",
         "pos": "اسم",
         "ex_en": "I do my homework before dinner.",
-        "ex_ar": "أفعل واجبي قبل العشاء.",
+        "ex_ar": "أنجز واجبي قبل العشاء.",
         "src": "added"
     },
     {
@@ -2213,8 +2213,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "fat",
         "ar": "سمين",
         "pos": "صفة",
-        "ex_en": "The cat is getting fat.",
-        "ex_ar": "القطة تصبح سمينة.",
+        "ex_en": "The cat is very fat.",
+        "ex_ar": "القطة سمينة جدًا.",
         "src": "added"
     },
     {
@@ -2422,8 +2422,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "short",
         "ar": "قصير",
         "pos": "صفة",
-        "ex_en": "It is a short walk from here.",
-        "ex_ar": "إنها مشية قصيرة من هنا.",
+        "ex_en": "Her hair is short.",
+        "ex_ar": "شعرها قصير.",
         "src": "added"
     },
     {
@@ -2541,7 +2541,7 @@ export const TOPIC_WORDS: any[] = [
         "unit": null,
         "topic": "T25",
         "en": "enjoy",
-        "ar": "أستمتع",
+        "ar": "يستمتع",
         "pos": "فعل",
         "ex_en": "I enjoy walking by the river.",
         "ex_ar": "أستمتع بالمشي بجانب النهر.",
@@ -2574,7 +2574,7 @@ export const TOPIC_WORDS: any[] = [
         "unit": null,
         "topic": "T25",
         "en": "like",
-        "ar": "أحب",
+        "ar": "يحب",
         "pos": "فعل",
         "ex_en": "I like this colour.",
         "ex_ar": "أحب هذا اللون.",
@@ -2585,7 +2585,7 @@ export const TOPIC_WORDS: any[] = [
         "unit": null,
         "topic": "T25",
         "en": "love",
-        "ar": "أحب بشدة",
+        "ar": "يحب بشدة",
         "pos": "فعل",
         "ex_en": "I love my family.",
         "ex_ar": "أحب عائلتي بشدة.",
@@ -2596,7 +2596,7 @@ export const TOPIC_WORDS: any[] = [
         "unit": null,
         "topic": "T25",
         "en": "miss",
-        "ar": "أشتاق",
+        "ar": "يشتاق",
         "pos": "فعل",
         "ex_en": "I miss my friends.",
         "ex_ar": "أشتاق إلى أصدقائي.",
@@ -2728,7 +2728,7 @@ export const TOPIC_WORDS: any[] = [
         "unit": null,
         "topic": "T27",
         "en": "listen",
-        "ar": "أستمع",
+        "ar": "يستمع",
         "pos": "فعل",
         "ex_en": "I listen to music on the bus.",
         "ex_ar": "أستمع إلى الموسيقى في الحافلة.",
@@ -2739,7 +2739,7 @@ export const TOPIC_WORDS: any[] = [
         "unit": null,
         "topic": "T27",
         "en": "say",
-        "ar": "أقول",
+        "ar": "يقول",
         "pos": "فعل",
         "ex_en": "How do you say this in English?",
         "ex_ar": "كيف أقول هذا بالإنجليزية؟",
@@ -2750,7 +2750,7 @@ export const TOPIC_WORDS: any[] = [
         "unit": null,
         "topic": "T27",
         "en": "talk",
-        "ar": "أتحدث",
+        "ar": "يتحدث",
         "pos": "فعل",
         "ex_en": "I talk to my mother every day.",
         "ex_ar": "أتحدث إلى أمي كل يوم.",
