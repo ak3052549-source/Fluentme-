@@ -9,7 +9,7 @@ export const CORE: any = {
     "counts": {
         "units": 9,
         "vocab": 569,
-        "grammar": 29,
+        "grammar": 44,
         "phrases": 26,
         "dialogues": 43,
         "library": 26,
@@ -2518,6 +2518,1627 @@ export const CORE: any = {
             "words_used": [
                 "friend",
                 "book"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G15",
+            "order": 15,
+            "level": "A1",
+            "unit": "U2",
+            "block": "A",
+            "family": "G4",
+            "title_ar": "الجمع المنتظم",
+            "title_en": "Plural nouns: -s and -es",
+            "book_ref": "",
+            "rule_ar": "الجمع بإضافة s، و es بعد s و sh و ch و x: brother تصبح brothers، و box تصبح boxes. والاسم المنتهي بساكن ثم y يقلبها إلى ies: family تصبح families.",
+            "forms": [
+                {
+                    "label": "+ s",
+                    "example": "brother -> brothers / sister -> sisters"
+                },
+                {
+                    "label": "+ es",
+                    "example": "box -> boxes / watch -> watches"
+                },
+                {
+                    "label": "ساكن + y",
+                    "example": "family -> families"
+                }
+            ],
+            "common_mistake_ar": "two brother: الجمع يحتاج s، فنقول two brothers.",
+            "example": "She has two brothers. / My aunt has three children.",
+            "examples": [
+                "She has two brothers.",
+                "My aunt has three children.",
+                "The children are at home."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "She has two ___.",
+                    "options": [
+                        "brothers",
+                        "brother",
+                        "brotheries",
+                        "brother's"
+                    ],
+                    "answer": 0,
+                    "why": "الجمع بإضافة s."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She has two ___.",
+                    "options": [
+                        "sisters",
+                        "sister",
+                        "sisteres",
+                        "sister's"
+                    ],
+                    "answer": 0,
+                    "why": "الجمع بإضافة s."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "She has two brother.",
+                    "accept": [
+                        "She has two brothers."
+                    ],
+                    "why": "بعد العدد نحتاج جمعًا."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "two",
+                        "has",
+                        "She",
+                        "sons"
+                    ],
+                    "answer": "She has two sons.",
+                    "why": "العدد ثم الاسم في الجمع."
+                },
+                {
+                    "kind": "choice",
+                    "q": "How many ___ does she have?",
+                    "options": [
+                        "sisters",
+                        "sister",
+                        "sisteres"
+                    ],
+                    "answer": 0,
+                    "why": "how many يأخذ جمعًا."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تصف عائلة صديقك: له أخوان.",
+                    "options": [
+                        "He has two brothers.",
+                        "He have two brothers.",
+                        "He has two brother.",
+                        "He has two brother's."
+                    ],
+                    "answer": 0,
+                    "why": "he تأخذ has، والعدد يأخذ جمعًا."
+                }
+            ],
+            "words_used": [
+                "brother",
+                "sister",
+                "son",
+                "aunt",
+                "children",
+                "home",
+                "how many"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G16",
+            "order": 16,
+            "level": "A1",
+            "unit": "U2",
+            "block": "A",
+            "family": "G4",
+            "title_ar": "الجمع الشاذ",
+            "title_en": "Irregular plurals",
+            "book_ref": "",
+            "rule_ar": "بعض الجموع لا تأخذ s: child تصبح children، و man تصبح men، و woman تصبح women. وتُحفظ كما هي.",
+            "forms": [
+                {
+                    "label": "شاذ",
+                    "example": "child -> children / man -> men / woman -> women"
+                },
+                {
+                    "label": "للمقارنة",
+                    "example": "cousin -> cousins"
+                }
+            ],
+            "common_mistake_ar": "two childrens: children جمع بالفعل، فلا نضيف s.",
+            "example": "My aunt has three children. / The children are at home.",
+            "examples": [
+                "My aunt has three children.",
+                "The children are at home.",
+                "She has two children."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "She has two ___.",
+                    "options": [
+                        "children",
+                        "childs",
+                        "childrens",
+                        "childes"
+                    ],
+                    "answer": 0,
+                    "why": "جمع child هو children."
+                },
+                {
+                    "kind": "choice",
+                    "q": "The ___ are at home.",
+                    "options": [
+                        "children",
+                        "childs",
+                        "childrens"
+                    ],
+                    "answer": 0,
+                    "why": "children جمع بلا s."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "She has two childrens.",
+                    "accept": [
+                        "She has two children."
+                    ],
+                    "why": "children جمع، ولا نضيف s."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "children",
+                        "The",
+                        "are",
+                        "here"
+                    ],
+                    "answer": "The children are here.",
+                    "why": "children ثم are."
+                },
+                {
+                    "kind": "choice",
+                    "q": "How many ___ do they have?",
+                    "options": [
+                        "children",
+                        "childs",
+                        "childrens"
+                    ],
+                    "answer": 0,
+                    "why": "how many مع الجمع الشاذ children."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إن له ثلاثة أطفال.",
+                    "options": [
+                        "He has three children.",
+                        "He has three childs.",
+                        "He have three children.",
+                        "He has three childrens."
+                    ],
+                    "answer": 0,
+                    "why": "children جمع شاذ."
+                }
+            ],
+            "words_used": [
+                "children",
+                "child",
+                "aunt",
+                "home",
+                "here",
+                "how many"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G17",
+            "order": 17,
+            "level": "A1",
+            "unit": "U2",
+            "block": "A",
+            "family": "G3",
+            "title_ar": "أدوات التنكير: a و an",
+            "title_en": "a / an",
+            "book_ref": "",
+            "rule_ar": "a قبل الاسم المفرد الذي يبدأ بصوت ساكن، و an قبل صوت متحرك: a brother، و an uncle.",
+            "forms": [
+                {
+                    "label": "a",
+                    "example": "a brother / a cousin / a family"
+                },
+                {
+                    "label": "an",
+                    "example": "an uncle / an aunt"
+                }
+            ],
+            "common_mistake_ar": "a uncle: uncle تبدأ بصوت متحرك، فنقول an uncle.",
+            "example": "She has a brother. / He has an aunt.",
+            "examples": [
+                "She has a brother.",
+                "He has an aunt.",
+                "She has an uncle."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "She has ___ brother.",
+                    "options": [
+                        "a",
+                        "an",
+                        "the",
+                        "—"
+                    ],
+                    "answer": 0,
+                    "why": "brother تبدأ بصوت ساكن: a."
+                },
+                {
+                    "kind": "choice",
+                    "q": "He has ___ uncle.",
+                    "options": [
+                        "an",
+                        "a",
+                        "the",
+                        "—"
+                    ],
+                    "answer": 0,
+                    "why": "uncle تبدأ بصوت متحرك: an."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "She has a aunt.",
+                    "accept": [
+                        "She has an aunt."
+                    ],
+                    "why": "aunt تبدأ بصوت متحرك: an."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "uncle",
+                        "He",
+                        "an",
+                        "has"
+                    ],
+                    "answer": "He has an uncle.",
+                    "why": "an قبل uncle."
+                },
+                {
+                    "kind": "choice",
+                    "q": "This is ___ small family.",
+                    "options": [
+                        "a",
+                        "an",
+                        "the"
+                    ],
+                    "answer": 0,
+                    "why": "family تبدأ بصوت ساكن: a."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إن له عمًّا.",
+                    "options": [
+                        "He has an uncle.",
+                        "He has a uncle.",
+                        "He have an uncle.",
+                        "He has an uncle's."
+                    ],
+                    "answer": 0,
+                    "why": "an قبل uncle."
+                }
+            ],
+            "words_used": [
+                "brother",
+                "uncle",
+                "aunt",
+                "family",
+                "small"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G18",
+            "order": 18,
+            "level": "A1",
+            "unit": "U2",
+            "block": "A",
+            "family": "G3",
+            "title_ar": "أداة التعريف: the",
+            "title_en": "the",
+            "book_ref": "",
+            "rule_ar": "the للشيء المعروف أو المذكور قبل ذلك: I have a brother. The brother is a student. ولا نضيف the قبل my أو your.",
+            "forms": [
+                {
+                    "label": "معروف أو مذكور",
+                    "example": "The children are at home. / The family is small."
+                },
+                {
+                    "label": "مع my و your",
+                    "example": "my family / your brother"
+                }
+            ],
+            "common_mistake_ar": "the my family: my تحدد الاسم، فنقول my family.",
+            "example": "The children are at home. / The family is small.",
+            "examples": [
+                "The children are at home.",
+                "The family is small.",
+                "I have a brother. The brother is a student."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "___ children are at home.",
+                    "options": [
+                        "The",
+                        "A",
+                        "An",
+                        "—"
+                    ],
+                    "answer": 0,
+                    "why": "معروف: the."
+                },
+                {
+                    "kind": "choice",
+                    "q": "This is my family. ___ family is small.",
+                    "options": [
+                        "The",
+                        "A",
+                        "An",
+                        "—"
+                    ],
+                    "answer": 0,
+                    "why": "ذُكر قبل ذلك: the."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "This is the my family.",
+                    "accept": [
+                        "This is my family."
+                    ],
+                    "why": "my لا تأخذ the."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "small",
+                        "The",
+                        "is",
+                        "family"
+                    ],
+                    "answer": "The family is small.",
+                    "why": "the ثم الاسم ثم الفعل."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I have a brother. ___ brother is a student.",
+                    "options": [
+                        "The",
+                        "A",
+                        "An",
+                        "—"
+                    ],
+                    "answer": 0,
+                    "why": "ذُكر قبل ذلك: the."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تصف عائلة صديقك: العائلة صغيرة.",
+                    "options": [
+                        "The family is small.",
+                        "A family is small.",
+                        "Family the is small.",
+                        "The family are small."
+                    ],
+                    "answer": 0,
+                    "why": "the ثم الاسم المفرد."
+                }
+            ],
+            "words_used": [
+                "children",
+                "family",
+                "home",
+                "small",
+                "brother",
+                "student"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G19",
+            "order": 19,
+            "level": "A1",
+            "unit": "U2",
+            "block": "A",
+            "family": "G1",
+            "title_ar": "الملكية: my و 's",
+            "title_en": "Possessives: my, your, 's",
+            "book_ref": "",
+            "rule_ar": "my و your و his و her و our و their تأتي قبل الاسم، و 's تضيف ملكية: my sister's name. ولا نقول my sister name.",
+            "forms": [
+                {
+                    "label": "صفة ملكية",
+                    "example": "my / your / his / her / our / their"
+                },
+                {
+                    "label": "'s",
+                    "example": "my sister's name / her brother's job"
+                }
+            ],
+            "common_mistake_ar": "my sister name: الملكية تحتاج 's، فنقول my sister's name.",
+            "example": "What is your sister's name? / His family is small.",
+            "examples": [
+                "What is your sister's name?",
+                "His family is small.",
+                "Her brother is a student."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "What is ___ sister's name?",
+                    "options": [
+                        "your",
+                        "you",
+                        "yours",
+                        "you're"
+                    ],
+                    "answer": 0,
+                    "why": "قبل الاسم نستخدم your."
+                },
+                {
+                    "kind": "choice",
+                    "q": "This is my ___ name.",
+                    "options": [
+                        "sister's",
+                        "sister",
+                        "sisters",
+                        "sister is"
+                    ],
+                    "answer": 0,
+                    "why": "الملكية تحتاج 's."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "This is my sister name.",
+                    "accept": [
+                        "This is my sister's name."
+                    ],
+                    "why": "'s للملكية."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "name",
+                        "Her",
+                        "is",
+                        "short"
+                    ],
+                    "answer": "Her name is short.",
+                    "why": "her قبل الاسم."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ brother is a student.",
+                    "options": [
+                        "His",
+                        "He",
+                        "Him",
+                        "He's"
+                    ],
+                    "answer": 0,
+                    "why": "قبل الاسم his."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تسأل صديقك عن اسم أخيه.",
+                    "options": [
+                        "What is your brother's name?",
+                        "What is your brother name?",
+                        "What is you brother's name?",
+                        "What your brother's name?"
+                    ],
+                    "answer": 0,
+                    "why": "your ثم الاسم ثم 's."
+                }
+            ],
+            "words_used": [
+                "sister",
+                "brother",
+                "family",
+                "name",
+                "student",
+                "small"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G20",
+            "order": 20,
+            "level": "A1",
+            "unit": "U2",
+            "block": "B",
+            "family": "G2",
+            "title_ar": "السؤال بأداة استفهام",
+            "title_en": "be: wh-questions",
+            "book_ref": "",
+            "rule_ar": "أداة السؤال ثم am أو is أو are ثم الفاعل: Where are you from? و How old is she?",
+            "forms": [
+                {
+                    "label": "سؤال",
+                    "example": "Where are you from? / How old is she? / Who is he?"
+                },
+                {
+                    "label": "جواب",
+                    "example": "I am from Egypt. / She is ten."
+                }
+            ],
+            "common_mistake_ar": "Where you are from: الفعل يسبق الفاعل، فنقول Where are you from?",
+            "example": "Where are you from? / How old is she?",
+            "examples": [
+                "Where are you from?",
+                "How old is she?",
+                "Who is he?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "Where ___ you from?",
+                    "options": [
+                        "are",
+                        "is",
+                        "am",
+                        "do"
+                    ],
+                    "answer": 0,
+                    "why": "you تأخذ are."
+                },
+                {
+                    "kind": "choice",
+                    "q": "How old ___ she?",
+                    "options": [
+                        "is",
+                        "are",
+                        "am",
+                        "does"
+                    ],
+                    "answer": 0,
+                    "why": "she تأخذ is."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "Where you are from?",
+                    "accept": [
+                        "Where are you from?"
+                    ],
+                    "why": "الفعل قبل الفاعل في السؤال."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "from",
+                        "Where",
+                        "you",
+                        "are"
+                    ],
+                    "answer": "Where are you from?",
+                    "why": "الأداة ثم الفعل ثم الفاعل."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Who ___ he?",
+                    "options": [
+                        "is",
+                        "are",
+                        "am"
+                    ],
+                    "answer": 0,
+                    "why": "he تأخذ is."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تسأل صديقك عن عمره.",
+                    "options": [
+                        "How old are you?",
+                        "How old you are?",
+                        "How many old are you?",
+                        "How old is you?"
+                    ],
+                    "answer": 0,
+                    "why": "how old ثم are ثم you."
+                }
+            ],
+            "words_used": [
+                "where",
+                "who",
+                "how old",
+                "from",
+                "name"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G21",
+            "order": 21,
+            "level": "A1",
+            "unit": "U2",
+            "block": "B",
+            "family": "G1",
+            "title_ar": "ضمائر المفعول",
+            "title_en": "Object pronouns",
+            "book_ref": "",
+            "rule_ar": "بعد الفعل أو حرف الجر نستخدم me و you و him و her و it و us و them: I know him، و This is for her.",
+            "forms": [
+                {
+                    "label": "بعد الفعل",
+                    "example": "I know him. / She helps us."
+                },
+                {
+                    "label": "بعد حرف الجر",
+                    "example": "with me / for her / to them"
+                }
+            ],
+            "common_mistake_ar": "This is for I: بعد حرف الجر نستخدم me، فنقول This is for me.",
+            "example": "I know him. / She helps us. / This is for her.",
+            "examples": [
+                "I know him.",
+                "She helps us.",
+                "This is for her."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I know ___.",
+                    "options": [
+                        "him",
+                        "he",
+                        "his",
+                        "he's"
+                    ],
+                    "answer": 0,
+                    "why": "بعد الفعل ضمير مفعول: him."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She helps ___.",
+                    "options": [
+                        "us",
+                        "we",
+                        "our",
+                        "ours"
+                    ],
+                    "answer": 0,
+                    "why": "بعد الفعل: us."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "This is for I.",
+                    "accept": [
+                        "This is for me."
+                    ],
+                    "why": "بعد حرف الجر: me."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "them",
+                        "know",
+                        "I"
+                    ],
+                    "answer": "I know them.",
+                    "why": "الفاعل ثم الفعل ثم المفعول."
+                },
+                {
+                    "kind": "choice",
+                    "q": "This is for ___.",
+                    "options": [
+                        "her",
+                        "she",
+                        "hers",
+                        "she's"
+                    ],
+                    "answer": 0,
+                    "why": "بعد حرف الجر: her."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك تعرفهم.",
+                    "options": [
+                        "I know them.",
+                        "I know they.",
+                        "I know their.",
+                        "I know them's."
+                    ],
+                    "answer": 0,
+                    "why": "them ضمير مفعول."
+                }
+            ],
+            "words_used": [
+                "know",
+                "help",
+                "with",
+                "for",
+                "to"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G22",
+            "order": 22,
+            "level": "A1",
+            "unit": "U2",
+            "block": "B",
+            "family": "G5",
+            "title_ar": "الملكية: have و has",
+            "title_en": "have / has (and have got)",
+            "book_ref": "",
+            "rule_ar": "have مع I و you و we و they، و has مع he و she و it: I have a brother، و She has two children. والنفي don't have و doesn't have.",
+            "forms": [
+                {
+                    "label": "have / has",
+                    "example": "I have a brother. / She has two children."
+                },
+                {
+                    "label": "have got",
+                    "example": "I have got a brother. / She has got two children."
+                },
+                {
+                    "label": "نفي وسؤال",
+                    "example": "I don't have a car. / Do you have a sister?"
+                }
+            ],
+            "common_mistake_ar": "She have a brother: she تأخذ has، فنقول She has a brother.",
+            "example": "She has two brothers. / Do you have a sister?",
+            "examples": [
+                "She has two brothers.",
+                "I have a small family.",
+                "Do you have a sister?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "She ___ two brothers.",
+                    "options": [
+                        "has",
+                        "have",
+                        "haves",
+                        "is"
+                    ],
+                    "answer": 0,
+                    "why": "she تأخذ has."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I ___ a small family.",
+                    "options": [
+                        "have",
+                        "has",
+                        "haves",
+                        "am"
+                    ],
+                    "answer": 0,
+                    "why": "I تأخذ have."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "She have a brother.",
+                    "accept": [
+                        "She has a brother."
+                    ],
+                    "why": "she تأخذ has."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "a",
+                        "I",
+                        "brother",
+                        "have"
+                    ],
+                    "answer": "I have a brother.",
+                    "why": "I ثم have ثم الاسم."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ you have a sister?",
+                    "options": [
+                        "Do",
+                        "Does",
+                        "Are",
+                        "Have"
+                    ],
+                    "answer": 0,
+                    "why": "you في السؤال تأخذ Do."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تسأل صديقك إن كان له أخ.",
+                    "options": [
+                        "Do you have a brother?",
+                        "Does you have a brother?",
+                        "Do you has a brother?",
+                        "You have a brother?"
+                    ],
+                    "answer": 0,
+                    "why": "Do ثم you ثم have."
+                }
+            ],
+            "words_used": [
+                "have",
+                "brother",
+                "sister",
+                "children",
+                "family",
+                "small",
+                "car"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G23",
+            "order": 23,
+            "level": "A1",
+            "unit": "U2",
+            "block": "G",
+            "family": "",
+            "title_ar": "أدوات السؤال",
+            "title_en": "Question words",
+            "book_ref": "",
+            "rule_ar": "who للشخص، و what للشيء، و where للمكان، و when للزمن، و how old للعمر، و how many للعدد.",
+            "forms": [
+                {
+                    "label": "who / what",
+                    "example": "Who is he? / What is this?"
+                },
+                {
+                    "label": "where / when",
+                    "example": "Where are you from? / When is your birthday?"
+                },
+                {
+                    "label": "how old / how many",
+                    "example": "How old is she? / How many brothers do you have?"
+                }
+            ],
+            "common_mistake_ar": "How many old are you: للعمر how old، فنقول How old are you?",
+            "example": "Who is he? / Where are you from? / When is your birthday?",
+            "examples": [
+                "Who is he?",
+                "Where are you from?",
+                "When is your birthday?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "___ is he? — He is my brother.",
+                    "options": [
+                        "Who",
+                        "What",
+                        "Where",
+                        "When"
+                    ],
+                    "answer": 0,
+                    "why": "who للسؤال عن الشخص."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ is your birthday?",
+                    "options": [
+                        "When",
+                        "Who",
+                        "What",
+                        "How"
+                    ],
+                    "answer": 0,
+                    "why": "when للزمن."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ are you from?",
+                    "options": [
+                        "Where",
+                        "What",
+                        "Who",
+                        "When"
+                    ],
+                    "answer": 0,
+                    "why": "where للمكان."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "How many old are you?",
+                    "accept": [
+                        "How old are you?"
+                    ],
+                    "why": "للعمر how old لا how many."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "is",
+                        "What",
+                        "name",
+                        "your"
+                    ],
+                    "answer": "What is your name?",
+                    "why": "الأداة ثم is ثم الفاعل."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تسأل عن اسم صديقك.",
+                    "options": [
+                        "What is your name?",
+                        "Who is your name?",
+                        "How is your name?",
+                        "What your name is?"
+                    ],
+                    "answer": 0,
+                    "why": "what للشيء، ثم is ثم الفاعل."
+                }
+            ],
+            "words_used": [
+                "who",
+                "what",
+                "where",
+                "when",
+                "how old",
+                "how many",
+                "name",
+                "birthday",
+                "brother"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G24",
+            "order": 24,
+            "level": "A1",
+            "unit": "U2",
+            "block": "G",
+            "family": "",
+            "title_ar": "الربط: and و but و or",
+            "title_en": "and / but / or",
+            "book_ref": "",
+            "rule_ar": "and تجمع، و but تعارض، و or تخيّر: my mother and my father، و small but nice، و a brother or a sister.",
+            "forms": [
+                {
+                    "label": "and",
+                    "example": "my mother and my father"
+                },
+                {
+                    "label": "but",
+                    "example": "small but nice"
+                },
+                {
+                    "label": "or",
+                    "example": "a brother or a sister"
+                }
+            ],
+            "common_mistake_ar": "My mother my father are here: العطف يحتاج and، فنقول My mother and my father are here.",
+            "example": "My mother and my father are here. / Is it a brother or a sister?",
+            "examples": [
+                "My mother and my father are here.",
+                "Is it a brother or a sister?",
+                "The family is small but nice."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "My mother ___ my father are here.",
+                    "options": [
+                        "and",
+                        "but",
+                        "or"
+                    ],
+                    "answer": 0,
+                    "why": "and تجمع الاثنين."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Is it a brother ___ a sister?",
+                    "options": [
+                        "or",
+                        "and",
+                        "but"
+                    ],
+                    "answer": 0,
+                    "why": "or للتخيير."
+                },
+                {
+                    "kind": "choice",
+                    "q": "The family is small ___ nice.",
+                    "options": [
+                        "but",
+                        "and",
+                        "or"
+                    ],
+                    "answer": 0,
+                    "why": "but للتعارض."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "My mother my father are here.",
+                    "accept": [
+                        "My mother and my father are here."
+                    ],
+                    "why": "العطف يحتاج and."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "and",
+                        "small",
+                        "The",
+                        "family",
+                        "is",
+                        "nice"
+                    ],
+                    "answer": "The family is small and nice.",
+                    "why": "and بين الصفتين."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إن أمك وأباك هنا.",
+                    "options": [
+                        "My mother and my father are here.",
+                        "My mother and my father is here.",
+                        "My mother or my father are here.",
+                        "My mother, my father are here."
+                    ],
+                    "answer": 0,
+                    "why": "and ثم are."
+                }
+            ],
+            "words_used": [
+                "mother",
+                "father",
+                "here",
+                "brother",
+                "sister",
+                "family",
+                "small",
+                "nice"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G25",
+            "order": 25,
+            "level": "A1",
+            "unit": "U3",
+            "block": "A",
+            "family": "",
+            "title_ar": "الأعداد والقياس",
+            "title_en": "Numbers and measure words",
+            "book_ref": "",
+            "rule_ar": "العدد يأتي قبل الاسم، والاسم بعده جمع إذا كان العدد أكثر من واحد: two hours، و three days. والعدد نفسه من one إلى twenty ثم hundred.",
+            "forms": [
+                {
+                    "label": "الأعداد",
+                    "example": "one, two, three ... twenty, hundred"
+                },
+                {
+                    "label": "مع الاسم",
+                    "example": "two hours / three days / five minutes"
+                }
+            ],
+            "common_mistake_ar": "two hour: العدد فوق الواحد يأخذ جمعًا، فنقول two hours.",
+            "example": "The lesson is two hours. / I have five minutes.",
+            "examples": [
+                "The lesson is two hours.",
+                "I have five minutes.",
+                "We are here for three days."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "The lesson is two ___.",
+                    "options": [
+                        "hours",
+                        "hour",
+                        "hours's",
+                        "hour's"
+                    ],
+                    "answer": 0,
+                    "why": "بعد العدد جمع: hours."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I have five ___.",
+                    "options": [
+                        "minutes",
+                        "minute",
+                        "minutess"
+                    ],
+                    "answer": 0,
+                    "why": "خمسة تأخذ جمعًا."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "The lesson is two hour.",
+                    "accept": [
+                        "The lesson is two hours."
+                    ],
+                    "why": "العدد فوق الواحد يأخذ جمعًا."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "three",
+                        "for",
+                        "We",
+                        "days",
+                        "here",
+                        "are"
+                    ],
+                    "answer": "We are here for three days.",
+                    "why": "for ثم العدد ثم الاسم."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I work eight ___ a day.",
+                    "options": [
+                        "hours",
+                        "hour",
+                        "hour's"
+                    ],
+                    "answer": 0,
+                    "why": "ثمانية تأخذ جمعًا."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إن الدرس ساعتان.",
+                    "options": [
+                        "The lesson is two hours.",
+                        "The lesson is two hour.",
+                        "The lesson are two hours.",
+                        "The lesson is two hours's."
+                    ],
+                    "answer": 0,
+                    "why": "two ثم hours جمعًا."
+                }
+            ],
+            "words_used": [
+                "lesson",
+                "hour",
+                "minute",
+                "day",
+                "here",
+                "work"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G26",
+            "order": 26,
+            "level": "A1",
+            "unit": "U3",
+            "block": "B",
+            "family": "",
+            "title_ar": "it للوقت والجو",
+            "title_en": "it as an empty subject",
+            "book_ref": "",
+            "rule_ar": "نستخدم it للوقت والجو بلا فاعل حقيقي: It is nine o'clock، و It is hot today.",
+            "forms": [
+                {
+                    "label": "الوقت",
+                    "example": "It is nine o'clock. / What time is it?"
+                },
+                {
+                    "label": "الجو",
+                    "example": "It is hot today."
+                }
+            ],
+            "common_mistake_ar": "Is nine o'clock: نحتاج it، فنقول It is nine o'clock.",
+            "example": "It is nine o'clock. / What time is it? / It is hot today.",
+            "examples": [
+                "It is nine o'clock.",
+                "What time is it?",
+                "It is hot today."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "___ is nine o'clock.",
+                    "options": [
+                        "It",
+                        "This",
+                        "That",
+                        "There"
+                    ],
+                    "answer": 0,
+                    "why": "للوقت نبدأ بـ It."
+                },
+                {
+                    "kind": "choice",
+                    "q": "What time ___ it?",
+                    "options": [
+                        "is",
+                        "are",
+                        "am",
+                        "do"
+                    ],
+                    "answer": 0,
+                    "why": "it تأخذ is."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "Is nine o'clock.",
+                    "accept": [
+                        "It is nine o'clock."
+                    ],
+                    "why": "الجملة تحتاج فاعلًا: it."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "hot",
+                        "It",
+                        "today",
+                        "is"
+                    ],
+                    "answer": "It is hot today.",
+                    "why": "It ثم is ثم الصفة."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ is cold today.",
+                    "options": [
+                        "It",
+                        "He",
+                        "She",
+                        "They"
+                    ],
+                    "answer": 0,
+                    "why": "للجو نستخدم It."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تسأل عن الوقت.",
+                    "options": [
+                        "What time is it?",
+                        "What time it is?",
+                        "What is time?",
+                        "How time is it?"
+                    ],
+                    "answer": 0,
+                    "why": "what time ثم is ثم it."
+                }
+            ],
+            "words_used": [
+                "time",
+                "today",
+                "hot",
+                "cold",
+                "what"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G27",
+            "order": 27,
+            "level": "A1",
+            "unit": "U3",
+            "block": "G",
+            "family": "G9",
+            "title_ar": "حروف الجر للزمن",
+            "title_en": "Prepositions of time: in / on / at",
+            "book_ref": "",
+            "rule_ar": "at للساعة، و on لليوم والتاريخ، و in للشهر والسنة وفترات اليوم: at nine، و on Monday، و in the morning.",
+            "forms": [
+                {
+                    "label": "at",
+                    "example": "at nine o'clock / at night"
+                },
+                {
+                    "label": "on",
+                    "example": "on Monday / on my birthday"
+                },
+                {
+                    "label": "in",
+                    "example": "in the morning / in the afternoon / in the evening"
+                }
+            ],
+            "common_mistake_ar": "My birthday is in Monday: الأيام تأخذ on، فنقول on Monday.",
+            "example": "I work at nine o'clock. / My birthday is on Monday.",
+            "examples": [
+                "I work at nine o'clock.",
+                "My birthday is on Monday.",
+                "We meet in the morning."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I work ___ nine o'clock.",
+                    "options": [
+                        "at",
+                        "on",
+                        "in"
+                    ],
+                    "answer": 0,
+                    "why": "الساعة تأخذ at."
+                },
+                {
+                    "kind": "choice",
+                    "q": "My birthday is ___ Monday.",
+                    "options": [
+                        "on",
+                        "at",
+                        "in"
+                    ],
+                    "answer": 0,
+                    "why": "اليوم يأخذ on."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I study ___ the morning.",
+                    "options": [
+                        "in",
+                        "on",
+                        "at"
+                    ],
+                    "answer": 0,
+                    "why": "فترة اليوم تأخذ in."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "My birthday is in Monday.",
+                    "accept": [
+                        "My birthday is on Monday."
+                    ],
+                    "why": "الأيام تأخذ on."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "the",
+                        "in",
+                        "We",
+                        "morning",
+                        "meet"
+                    ],
+                    "answer": "We meet in the morning.",
+                    "why": "in the morning."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك تعمل في الساعة التاسعة.",
+                    "options": [
+                        "I work at nine o'clock.",
+                        "I work on nine o'clock.",
+                        "I work in nine o'clock.",
+                        "I work nine o'clock at."
+                    ],
+                    "answer": 0,
+                    "why": "الساعة تأخذ at."
+                }
+            ],
+            "words_used": [
+                "work",
+                "birthday",
+                "meet",
+                "morning",
+                "study"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G28",
+            "order": 28,
+            "level": "A1",
+            "unit": "U3",
+            "block": "G",
+            "family": "G9",
+            "title_ar": "ظروف الزمن والمكان",
+            "title_en": "Adverbs of time and place",
+            "book_ref": "",
+            "rule_ar": "today و tomorrow و yesterday للزمن، و here و there للمكان، وتأتي في نهاية الجملة: I am here today.",
+            "forms": [
+                {
+                    "label": "زمن",
+                    "example": "today / tomorrow / yesterday / now"
+                },
+                {
+                    "label": "مكان",
+                    "example": "here / there"
+                }
+            ],
+            "common_mistake_ar": "I am today here: المكان قبل الزمن، فنقول I am here today.",
+            "example": "I am here today. / We are there tomorrow.",
+            "examples": [
+                "I am here today.",
+                "We are there tomorrow.",
+                "I am at home now."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I am here ___.",
+                    "options": [
+                        "today",
+                        "on today",
+                        "in today",
+                        "at today"
+                    ],
+                    "answer": 0,
+                    "why": "today بلا حرف جر."
+                },
+                {
+                    "kind": "choice",
+                    "q": "We are there ___.",
+                    "options": [
+                        "tomorrow",
+                        "on tomorrow",
+                        "in tomorrow",
+                        "at tomorrow"
+                    ],
+                    "answer": 0,
+                    "why": "tomorrow بلا حرف جر."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I am today here.",
+                    "accept": [
+                        "I am here today."
+                    ],
+                    "why": "المكان قبل الزمن."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "now",
+                        "home",
+                        "I",
+                        "at",
+                        "am"
+                    ],
+                    "answer": "I am at home now.",
+                    "why": "المكان ثم الزمن."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ is my birthday.",
+                    "options": [
+                        "Tomorrow",
+                        "On tomorrow",
+                        "In tomorrow",
+                        "At tomorrow"
+                    ],
+                    "answer": 0,
+                    "why": "tomorrow بلا حرف جر."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك هنا الآن.",
+                    "options": [
+                        "I am here now.",
+                        "I am now here at.",
+                        "I here am now.",
+                        "I am here the now."
+                    ],
+                    "answer": 0,
+                    "why": "here ثم now."
+                }
+            ],
+            "words_used": [
+                "here",
+                "there",
+                "today",
+                "tomorrow",
+                "yesterday",
+                "now",
+                "home",
+                "birthday"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G29",
+            "order": 29,
+            "level": "A1",
+            "unit": "U3",
+            "block": "C",
+            "family": "G6",
+            "title_ar": "ظروف التكرار",
+            "title_en": "Adverbs of frequency",
+            "book_ref": "",
+            "rule_ar": "always و often و sometimes و never تأتي قبل الفعل الأساسي، وبعد فعل الكينونة: I always study، و She is always here.",
+            "forms": [
+                {
+                    "label": "قبل الفعل",
+                    "example": "I always study in the morning."
+                },
+                {
+                    "label": "بعد be",
+                    "example": "She is always here. / I am never late."
+                }
+            ],
+            "common_mistake_ar": "I study always: الظرف قبل الفعل، فنقول I always study.",
+            "example": "I always study in the morning. / I am never late.",
+            "examples": [
+                "I always study in the morning.",
+                "She is always here.",
+                "I am never late."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ study in the morning.",
+                    "options": [
+                        "always",
+                        "always study",
+                        "am always",
+                        "study always"
+                    ],
+                    "answer": 0,
+                    "why": "الظرف قبل الفعل."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She is ___ here.",
+                    "options": [
+                        "always",
+                        "always is",
+                        "is always"
+                    ],
+                    "answer": 0,
+                    "why": "بعد be يأتي الظرف."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I study always in the morning.",
+                    "accept": [
+                        "I always study in the morning."
+                    ],
+                    "why": "الظرف قبل الفعل."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "never",
+                        "I",
+                        "late",
+                        "am"
+                    ],
+                    "answer": "I am never late.",
+                    "why": "بعد am يأتي never."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I am ___ late.",
+                    "options": [
+                        "never",
+                        "never am",
+                        "am never"
+                    ],
+                    "answer": 0,
+                    "why": "بعد am يأتي never."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك تدرس دائمًا في الصباح.",
+                    "options": [
+                        "I always study in the morning.",
+                        "I study always in the morning.",
+                        "I am always study in the morning.",
+                        "Always I study in the morning."
+                    ],
+                    "answer": 0,
+                    "why": "always قبل الفعل."
+                }
+            ],
+            "words_used": [
+                "always",
+                "never",
+                "often",
+                "sometimes",
+                "study",
+                "morning",
+                "here",
+                "late"
             ],
             "quiz_ids": []
         }
