@@ -86,6 +86,7 @@ export function GrammarRun({
     const prompt = ex.kind === 'say' ? ex.prompt_ar : ex.q;
     const tokens: number[] = i === 0 && ex.kind === 'order' ? order : (ex.tokens || []).map((_: string, n: number) => n);
     const sentence = built.map((n) => ex.tokens[n]).join(' ');
+    const mark = String(ex.answer || '').trim().endsWith('?') ? '?' : '';
 
     const canCheck = checked ? true : isChoice ? picked !== null : ex.kind === 'fix' ? typed.trim().length > 0 : built.length > 0;
 
@@ -117,9 +118,11 @@ export function GrammarRun({
                 {ex.kind === 'fix' ? (
                     <>
                         <p className="fm-ask fm-ask2">صحّح الجملة</p>
+                        <p className="fm-dim fm-small">الجملة الخطأ</p>
                         <div className="fm-bigcard">
                             <p className="fm-en fm-exline" dir="ltr">{ex.wrong}</p>
                         </div>
+                        <p className="fm-dim fm-small">تصحيحك</p>
                         <input
                             className="fm-input fm-en"
                             dir="ltr"
@@ -141,7 +144,7 @@ export function GrammarRun({
                     <>
                         <p className="fm-ask fm-ask2">رتّب الكلمات</p>
                         <div className="fm-bigcard">
-                            <p className="fm-en fm-exline" dir="ltr">{sentence || '—'}</p>
+                            <p className="fm-en fm-exline" dir="ltr">{sentence ? sentence + mark : '—'}</p>
                         </div>
                         <div className="fm-grades">
                             {tokens.filter((n) => built.indexOf(n) < 0).map((n) => (
