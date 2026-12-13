@@ -8,7 +8,7 @@ export const CORE: any = {
     "source_book": "الانجليزية بدون معلم - محسة الجبالي (151 صفحة)",
     "counts": {
         "units": 8,
-        "vocab": 391,
+        "vocab": 414,
         "grammar": 9,
         "phrases": 26,
         "dialogues": 43,
@@ -4655,6 +4655,50 @@ export const CORE: any = {
                 "T24-36",
                 "T24-37",
                 "T24-38"
+            ]
+        },
+        {
+            "id": "T25",
+            "title_ar": "الشعور والحالة",
+            "title_en": "feelings",
+            "vocab_ids": [
+                "T25-1",
+                "T25-2",
+                "T25-3",
+                "T25-4",
+                "T25-5",
+                "T25-6",
+                "T25-7",
+                "T25-8",
+                "T25-9"
+            ]
+        },
+        {
+            "id": "T26",
+            "title_ar": "التحيات",
+            "title_en": "greetings",
+            "vocab_ids": [
+                "T26-1",
+                "T26-2",
+                "T26-3",
+                "T26-4",
+                "T26-5",
+                "T26-6"
+            ]
+        },
+        {
+            "id": "T27",
+            "title_ar": "التقنية والتواصل",
+            "title_en": "technology and communication",
+            "vocab_ids": [
+                "T27-1",
+                "T27-2",
+                "T27-3",
+                "T27-4",
+                "T27-5",
+                "T27-6",
+                "T27-7",
+                "T27-8"
             ]
         }
     ]
