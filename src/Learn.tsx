@@ -541,7 +541,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
             )}
             {qs.map((q, qi) => (
                 <div className="fm-bigcard" key={qi}>
-                    <p className="fm-qtext fm-qar">{q.q}</p>
+                    <p className="fm-qtext fm-qen">{q.q}</p>
                     {q.options.map((o, n) => {
                         const chosen = pick[qi];
                         const locked = chosen !== undefined;
@@ -550,7 +550,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
                                 type="button"
                                 key={n}
                                 disabled={locked}
-                                className={'fm-choice fm-ar' + (locked && n === q.answer ? ' fm-ok' : '') + (locked && n === chosen && n !== q.answer ? ' fm-no' : '')}
+                                className={'fm-choice fm-en' + (locked && n === q.answer ? ' fm-ok' : '') + (locked && n === chosen && n !== q.answer ? ' fm-no' : '')}
                                 onClick={() => setPick({ ...pick, [qi]: n })}
                             >
                                 {o}

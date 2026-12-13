@@ -353,6 +353,8 @@ body { background: var(--ds-page); }
 .fm-line-en { font-size: 14.5px; }
 .fm-line-ar { font-size: 12.5px; }
 .fm-qar { font-size: 17px; margin-bottom: 8px; }
+/* English question inside the Arabic screen: latin direction, question mark on the right */
+.fm-qen { direction: ltr; unicode-bidi: isolate; text-align: right; font-family: var(--font-en); font-size: 17px; margin-bottom: 8px; }
 
 /* ---------- library tabs + grammar ---------- */
 .fm-seg { display: flex; gap: 8px; margin-bottom: 10px; }
