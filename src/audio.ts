@@ -34,9 +34,33 @@ export function hasEnglishVoice(): boolean {
     }
 }
 
+// English voices, en-US first, in the device's own order. Two speakers in a
+// dialogue need two different voices; the second slot falls back to a lower
+// pitch when the device only has one English voice installed.
+export function englishVoices(): SpeechSynthesisVoice[] {
+    try {
+        const all = window.speechSynthesis.getVoices() || [];
+        const en = all.filter((v) => (v.lang || '').toLowerCase().indexOf('en') === 0);
+        const us = en.filter((v) => /^en[-_]us/i.test(v.lang || ''));
+        const rest = en.filter((v) => !/^en[-_]us/i.test(v.lang || ''));
+        return us.concat(rest);
+    } catch (e) {
+        return [];
+    }
+}
+
+export function voiceNames(): string[] {
+    return englishVoices().map((v) => v.name);
+}
+
 export function speak(
     text: string,
-    opts: { rate?: number; onState?: (s: VoiceState) => void; onError?: (msg: string) => void } = {},
+    opts: {
+        rate?: number;
+        slot?: number;
+        onState?: (s: VoiceState) => void;
+        onError?: (msg: string) => void;
+    } = {},
 ) {
     const onState = opts.onState || (() => {});
     primeVoices();
@@ -57,9 +81,14 @@ export function speak(
         u.lang = 'en-US';
         u.rate = opts.rate || 0.9;
         u.pitch = 1;
-        const voices = synth.getVoices() || [];
-        const en = voices.filter((v) => (v.lang || '').toLowerCase().indexOf('en') === 0);
-        if (en.length) u.voice = en[0];
+        const en = englishVoices();
+        const slot = opts.slot || 0;
+        if (en.length) {
+            const pick = en[Math.min(slot, en.length - 1)] || en[0];
+            u.voice = pick;
+            // One English voice only: still give the second speaker its own sound.
+            if (slot > 0 && en.length === 1) u.pitch = 0.85;
+        }
 
         u.onstart = () => {
             started = true;

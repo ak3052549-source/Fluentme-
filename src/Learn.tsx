@@ -435,6 +435,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
             setLineIdx(i);
             speak(lines[i].en, {
                 rate,
+                slot: lines[i].who === 'B' ? 1 : 0,
                 onState: (s) => {
                     if (stepRef.current !== i) return;
                     if (s === 'idle') {
