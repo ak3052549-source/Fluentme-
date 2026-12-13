@@ -14,7 +14,7 @@ export const TOPIC_WORDS: any[] = [
         "ar": "التسوق",
         "pos": "اسم",
         "ex_en": "I do the shopping on Friday.",
-        "ex_ar": "أتسوق يوم الجمعة.",
+        "ex_ar": "أقوم بالتسوق يوم الجمعة.",
         "src": "added"
     },
     {
@@ -24,8 +24,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "poor",
         "ar": "فقير",
         "pos": "صفة",
-        "ex_en": "The food here is good, and it is not expensive, so it suits a poor student.",
-        "ex_ar": "الطعام هنا جيد وغير غالٍ، فيناسب طالبًا فقيرًا.",
+        "ex_en": "I was poor when I was a student.",
+        "ex_ar": "كنت فقيرًا عندما كنت طالبًا.",
         "src": "added"
     },
     {
@@ -90,8 +90,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "rain",
         "ar": "مطر",
         "pos": "اسم",
-        "ex_en": "It rains a lot here in winter.",
-        "ex_ar": "تمطر كثيرًا هنا في الشتاء.",
+        "ex_en": "The rain stopped in the afternoon.",
+        "ex_ar": "توقف المطر بعد الظهر.",
         "src": "added"
     },
     {
@@ -255,8 +255,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "pig",
         "ar": "خنزير",
         "pos": "اسم",
-        "ex_en": "The farmer keeps cows and pigs.",
-        "ex_ar": "المزارع يربي أبقارًا وخنازير.",
+        "ex_en": "There are three pigs on the farm.",
+        "ex_ar": "في المزرعة ثلاثة خنازير.",
         "src": "added"
     },
     {
@@ -332,8 +332,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "fly",
         "ar": "يسافر بالطائرة",
         "pos": "فعل",
-        "ex_en": "We fly to Alexandria every summer.",
-        "ex_ar": "نسافر بالطائرة إلى الإسكندرية كل صيف.",
+        "ex_en": "I fly home every summer.",
+        "ex_ar": "أسافر بالطائرة إلى بلدي كل صيف.",
         "src": "added"
     },
     {
@@ -498,7 +498,7 @@ export const TOPIC_WORDS: any[] = [
         "ar": "داكن",
         "pos": "صفة",
         "ex_en": "It is dark outside now.",
-        "ex_ar": "الجو داكن في الخارج الآن.",
+        "ex_ar": "الجو مظلم في الخارج الآن.",
         "src": "added"
     },
     {
