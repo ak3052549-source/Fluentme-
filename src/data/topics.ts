@@ -67,5 +67,9 @@ export const TOPIC_WORDS: any[] = [
     {"id": "T10-4", "unit": null, "topic": "T10", "en": "snow", "ar": "ثلج", "pos": "اسم", "ex_en": "I have never seen snow.", "ex_ar": "لم أرَ الثلج من قبل.", "src": "added"},
     {"id": "T10-5", "unit": null, "topic": "T10", "en": "sun", "ar": "شمس", "pos": "اسم", "ex_en": "The sun is strong today.", "ex_ar": "الشمس قوية اليوم.", "src": "added"},
     {"id": "T10-6", "unit": null, "topic": "T10", "en": "tree", "ar": "شجرة", "pos": "اسم", "ex_en": "There is a big tree in front of the house.", "ex_ar": "هناك شجرة كبيرة أمام المنزل.", "src": "added"},
-    {"id": "T10-7", "unit": null, "topic": "T10", "en": "weather", "ar": "طقس", "pos": "اسم", "ex_en": "The weather is nice today.", "ex_ar": "الطقس جميل اليوم.", "src": "added"}
+    {"id": "T10-7", "unit": null, "topic": "T10", "en": "weather", "ar": "طقس", "pos": "اسم", "ex_en": "The weather is nice today.", "ex_ar": "الطقس جميل اليوم.", "src": "added"},
+    {"id": "T05-1", "unit": null, "topic": "T05", "en": "adult", "ar": "بالغ", "pos": "اسم", "ex_en": "My brother is an adult now.", "ex_ar": "أخي بالغ الآن.", "src": "added"},
+    {"id": "T05-2", "unit": null, "topic": "T05", "en": "driver", "ar": "سائق", "pos": "اسم", "ex_en": "The driver stopped in front of the hotel.", "ex_ar": "توقف السائق أمام الفندق.", "src": "added"},
+    {"id": "T05-3", "unit": null, "topic": "T05", "en": "man", "ar": "رجل", "pos": "اسم", "ex_en": "A man asked me about the street.", "ex_ar": "سألني رجل عن الشارع.", "src": "added"},
+    {"id": "T05-4", "unit": null, "topic": "T05", "en": "waiter", "ar": "نادل", "pos": "اسم", "ex_en": "The waiter brought the bill.", "ex_ar": "أحضر النادل الفاتورة.", "src": "added"}
 ];
