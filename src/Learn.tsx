@@ -612,6 +612,13 @@ export function Listening({ onExit }: { onExit: () => void }) {
                         {dlNote && <p className="fm-dim fm-small">{dlNote}</p>}
                     </div>
                 )}
+                {savedCount >= Object.keys(DLG_AUDIO).length && (
+                    <p className="fm-dim fm-small fm-dlnote">
+                        {offline.isPersistent()
+                            ? 'الصوت محفوظ على الجهاز، ويعمل دون إنترنت.'
+                            : 'تم تنزيل الصوت لهذه الجلسة فقط. المتصفح هنا لا يحفظ، فسيُنزَّل مرة أخرى في المرة القادمة.'}
+                    </p>
+                )}
                 <div className="fm-list">
                     {D.dialogues.map((d: any) => (
                         <button
@@ -634,13 +641,6 @@ export function Listening({ onExit }: { onExit: () => void }) {
                         </button>
                     ))}
                 </div>
-                {savedCount >= Object.keys(DLG_AUDIO).length && (
-                    <p className="fm-dim fm-small fm-dlnote">
-                        {offline.isPersistent()
-                            ? 'الصوت محفوظ على الجهاز، ويعمل دون إنترنت.'
-                            : 'تم تنزيل الصوت لهذه الجلسة فقط. المتصفح هنا لا يحفظ، فسيُنزَّل مرة أخرى في المرة القادمة.'}
-                    </p>
-                )}
                 </div>
             </div>
         );
