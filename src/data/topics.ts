@@ -203,5 +203,82 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "Every parent needs some time to rest.",
         "ex_ar": "كل أب أو أم يحتاج إلى وقت للراحة.",
         "src": "added"
+    },
+    {
+        "id": "T15-1",
+        "unit": null,
+        "topic": "T15",
+        "en": "boat",
+        "ar": "قارب",
+        "pos": "اسم",
+        "ex_en": "We took a small boat across the river.",
+        "ex_ar": "أخذنا قاربًا صغيرًا عبر النهر.",
+        "src": "added"
+    },
+    {
+        "id": "T15-2",
+        "unit": null,
+        "topic": "T15",
+        "en": "fly",
+        "ar": "يسافر بالطائرة",
+        "pos": "فعل",
+        "ex_en": "We fly to Alexandria every summer.",
+        "ex_ar": "نسافر بالطائرة إلى الإسكندرية كل صيف.",
+        "src": "added"
+    },
+    {
+        "id": "T15-3",
+        "unit": null,
+        "topic": "T15",
+        "en": "holiday",
+        "ar": "عطلة",
+        "pos": "اسم",
+        "ex_en": "I have a holiday next week.",
+        "ex_ar": "لديّ عطلة الأسبوع القادم.",
+        "src": "added"
+    },
+    {
+        "id": "T15-4",
+        "unit": null,
+        "topic": "T15",
+        "en": "hotel",
+        "ar": "فندق",
+        "pos": "اسم",
+        "ex_en": "We stayed in a small hotel near the sea.",
+        "ex_ar": "أقمنا في فندق صغير قريب من البحر.",
+        "src": "added"
+    },
+    {
+        "id": "T15-5",
+        "unit": null,
+        "topic": "T15",
+        "en": "plane",
+        "ar": "طائرة",
+        "pos": "اسم",
+        "ex_en": "The plane leaves at eight in the morning.",
+        "ex_ar": "تقلع الطائرة في الثامنة صباحًا.",
+        "src": "added"
+    },
+    {
+        "id": "T15-6",
+        "unit": null,
+        "topic": "T15",
+        "en": "ride",
+        "ar": "يركب",
+        "pos": "فعل",
+        "ex_en": "I ride the bus to work every day.",
+        "ex_ar": "أركب الحافلة إلى العمل كل يوم.",
+        "src": "added"
+    },
+    {
+        "id": "T15-7",
+        "unit": null,
+        "topic": "T15",
+        "en": "station",
+        "ar": "محطة",
+        "pos": "اسم",
+        "ex_en": "The train station is ten minutes from my house.",
+        "ex_ar": "محطة القطار تبعد عشر دقائق عن بيتي.",
+        "src": "added"
     }
 ];
