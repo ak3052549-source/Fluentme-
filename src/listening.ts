@@ -865,6 +865,26 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"No, it's paid.\"",
         },
     ],
+    D44: [
+        {
+            q: "Where did the other man go yesterday?",
+            options: ["to the market with his sister", "to the cafe alone", "to work", "to his sister's house"],
+            answer: 0,
+            why: "\"I went to the market with my sister.\"",
+        },
+        {
+            q: "What news did the sister tell him?",
+            options: ["she has a new job", "she is moving house", "she was ill", "she is getting married"],
+            answer: 0,
+            why: "\"She told me a lot. She has a new job.\"",
+        },
+        {
+            q: "Did the speaker write back to her?",
+            options: ["No, he didn't.", "Yes, he did.", "Yes, he wrote last week.", "He didn't know about it."],
+            answer: 0,
+            why: "\"No, I didn't. I didn't have time.\"",
+        },
+    ],
     D45: [
         {
             q: "What is the new colleague here for?",
@@ -1034,24 +1054,5 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string }> = {
     D41: { a: 'أنت', b: 'صديقك' },
     D42: { a: 'أنت', b: 'البائع' },
     D43: { a: 'أنت', b: 'الزائر' },
-    D44: [
-        {
-            q: "Where did the other man go yesterday?",
-            options: ["to the market with his sister", "to the cafe alone", "to work", "to his sister's house"],
-            answer: 0,
-            why: "\"I went to the market with my sister.\"",
-        },
-        {
-            q: "What news did the sister tell him?",
-            options: ["she has a new job", "she is moving house", "she was ill", "she is getting married"],
-            answer: 0,
-            why: "\"She told me a lot. She has a new job.\"",
-        },
-        {
-            q: "Did the speaker write back to her?",
-            options: ["No, he didn't.", "Yes, he did.", "Yes, he wrote last week.", "He didn't know about it."],
-            answer: 0,
-            why: "\"No, I didn't. I didn't have time.\"",
-        },
-    ],
+    D44: { a: 'أنت', b: 'صديقك' },
 };

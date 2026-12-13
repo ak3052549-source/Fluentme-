@@ -86,7 +86,7 @@ function buildItems(unitId: string): Item[] {
     const keyOf = (p: any) => p.id || p.en;
     const own = (D.phrases || []).filter((x: any) => x.unit === unitId);
     const earlier = (D.phrases || []).filter((x: any) => x.unit && x.unit !== unitId && met.has(x.unit));
-    const patterns = shuffle(own).concat(shuffle(earlier));
+    const patterns: any[] = (shuffle(own) as any[]).concat(shuffle(earlier) as any[]);
     const patternItems: Item[] = [];
     if (patterns.length >= 4) {
         for (const pt of patterns.slice(0, 2)) {

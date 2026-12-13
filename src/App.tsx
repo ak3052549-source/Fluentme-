@@ -24,6 +24,7 @@ import { seedFromUrl, seedScreen } from './devseed';
 import { playCue } from './sfx';
 import { Bar, useReveal } from './motion';
 import { Icon, IconName } from './icons';
+import { GrammarReturn } from './GrammarReturn';
 import { answersText, fmt, lessonNoun, lessonNounAcc, pointUnit, streakText, weekLetter, dueText } from './ar';
 
 type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics';
@@ -52,6 +53,7 @@ export function App() {
     const [unitDone, setUnitDone] = useState<string | null>(null);
     const [talkUnit, setTalkUnit] = useState<string | null>(seedView.talkUnit || null);
     const [wordsUnit, setWordsUnit] = useState<string | null>(seedView.wordsUnit || null);
+    const [returnUnit, setReturnUnit] = useState<string | null>(null);
     const [talkDlg, setTalkDlg] = useState<string | null>(
         seedView.talkUnit ? (UNIT_TEXTS[seedView.talkUnit] || [UNIT_DIALOGUE[seedView.talkUnit]])[0] : null
     );
@@ -206,6 +208,20 @@ export function App() {
                     />
                 </AppFrame>
             )}
+            {returnUnit && (
+                <AppFrame>
+                    <GrammarReturn
+                        unitId={returnUnit}
+                        onExit={() => setReturnUnit(null)}
+                        onDone={() => {
+                            const u = returnUnit;
+                            setReturnUnit(null);
+                            if (!u) return;
+                            commit({ ...p, steps: { ...p.steps, ['R:' + u]: 1 } });
+                        }}
+                    />
+                </AppFrame>
+            )}
             {examUnit && (
                 <AppFrame>
                     <UnitExam
@@ -267,7 +283,7 @@ export function App() {
 
     // A grammar point, a conversation or a unit exam opens over whatever screen
     // the learner came from, so it replaces the screen rather than sitting below it.
-    if (grammarId || examUnit || talkUnit || wordsUnit || unitDone) {
+    if (grammarId || examUnit || talkUnit || wordsUnit || unitDone || returnUnit) {
         return <AppFrame>{overlays}</AppFrame>;
     }
 
@@ -458,6 +474,19 @@ export function App() {
                                                 </button>
                                             );
                                         })}
+                                        {(() => {
+                                            const rDone = !!p.steps['R:' + uId];
+                                            return (
+                                                <button
+                                                    type="button"
+                                                    className={'fm-step' + (gOk ? '' : ' fm-step-off') + (rDone ? ' fm-step-done' : '')}
+                                                    disabled={!gOk}
+                                                    onClick={() => setReturnUnit(uId)}
+                                                >
+                                                    {rDone ? <Icon name="check" /> : <Icon name="library" />} مراجعة من A1
+                                                </button>
+                                            );
+                                        })()}
                                         {unitTexts(uId).map((dId, tIdx) => {
                                             const tDone = !!p.steps[convKey(dId)];
                                             const many = unitTexts(uId).length > 1;

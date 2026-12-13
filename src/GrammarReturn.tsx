@@ -1,0 +1,208 @@
+// A1 comes back before the unit exam, not after it: a revision step that arrives
+// after the test is a post-mortem, and before it, it is a warm-up on old ground
+// that makes the new ground steadier.
+//
+// It is practice only. It does not gate the unit and it does not touch the exam
+// score: the exam is the wall, and a second wall in front of it teaches people
+// to stop opening the app.
+//
+// It shows one line of reminder naming the point, not the box again. He met the
+// point in A1; the whole box a second time is re-teaching under a new name.
+import React, { useState } from 'react';
+import { D } from './data';
+import { Icon } from './icons';
+import { fmt } from './ar';
+import { Mixed } from './bidi';
+
+type Item = {
+    pointId: string;
+    pointTitle: string;
+    pointUnit: string;
+    prompt: string;
+    options: string[];
+    answer: number;
+    why: string;
+};
+
+// The first nine points a learner meets, and the only nine that no exam can ask
+// him about, because they carry no unit and no exercises of their own.
+const EARLY = ['G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7', 'G8', 'G9'];
+
+function shuffle<T>(a: T[]): T[] {
+    const out = a.slice();
+    for (let i = out.length - 1; i > 0; i -= 1) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const t = out[i];
+        out[i] = out[j];
+        out[j] = t;
+    }
+    return out;
+}
+
+// Two points, three items. Early units draw from G1 to G9; later units draw from
+// the A1 points whose unit the learner has already finished.
+function pickPoints(unitId: string): any[] {
+    const ids: string[] = (D.units || []).map((u: any) => u.id);
+    const at = ids.indexOf(unitId);
+    const grammar: any[] = (D.grammar || []);
+    const early = grammar.filter((g: any) => EARLY.indexOf(g.id) >= 0);
+    const finished = new Set(ids.slice(0, at));
+    const done = grammar.filter((g: any) => g.unit && finished.has(g.unit) && (g.exercises || []).length);
+    const pool = at <= 2 ? early : done;
+    if (pool.length >= 2) return shuffle(pool).slice(0, 2);
+    const fallback = shuffle(early.concat(done));
+    return fallback.slice(0, Math.min(2, fallback.length));
+}
+
+// G1 to G9 carry no exercises of their own: their items are the quiz questions
+// the point already has, which is what the library tests him on.
+function candidates(point: any): any[] {
+    const exs = (point.exercises || [])
+        .filter((e: any) => e.kind === 'choice' && e.options && e.options.length >= 3)
+        .map((e: any) => ({ q: e.q, options: e.options, answer: e.answer, why: e.why || '' }));
+    const quiz = ((point.quiz_ids || []) as string[])
+        .map((id: string) => ((D as any).quiz || []).find((x: any) => x.id === id))
+        .filter(Boolean)
+        .filter((x: any) => x.options && x.options.length >= 3)
+        .map((x: any) => ({ q: x.prompt, options: x.options, answer: x.answer, why: x.why_ar || '' }));
+    return exs.concat(quiz);
+}
+
+function buildItems(unitId: string): Item[] {
+    const points = pickPoints(unitId);
+    const items: Item[] = [];
+    // Two items from the first point and one from the second, so a learner who
+    // is weak on one point sees it more than once.
+    const plan = [points[0], points[0], points[1]];
+    const used = new Set<string>();
+    for (const pt of plan) {
+        if (!pt) continue;
+        const choices = candidates(pt).filter((e: any) => !used.has(e.q));
+        const ex = choices.length ? shuffle(choices)[0] : undefined;
+        if (!ex) continue;
+        used.add(ex.q);
+        items.push({
+            pointId: pt.id,
+            pointTitle: pt.title_ar || '',
+            pointUnit: pt.unit || '',
+            prompt: ex.q,
+            options: ex.options,
+            answer: ex.answer,
+            why: ex.why || '',
+        });
+    }
+    return items;
+}
+
+export function GrammarReturn({ unitId, onExit, onDone }: { unitId: string; onExit: () => void; onDone: () => void }) {
+    const [items] = useState<Item[]>(() => buildItems(unitId));
+    const [i, setI] = useState(0);
+    const [pick, setPick] = useState<number | null>(null);
+    const [checked, setChecked] = useState(false);
+    const [wrong, setWrong] = useState<string[]>([]);
+    const [done, setDone] = useState(false);
+
+    const head = (
+        <div className="fm-screentop">
+            <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
+            <h2 className="fm-screenh">مراجعة من A1</h2>
+        </div>
+    );
+
+    if (!items.length) {
+        return (
+            <div className="fm-screen fm-fill">
+                {head}
+                <div className="fm-body">
+                    <div className="fm-bigcard fm-center">
+                        <p className="fm-dim">لا توجد نقاط مراجعة لهذه الوحدة بعد.</p>
+                        <button type="button" className="fm-cta" onClick={onExit}>حسنًا</button>
+                    </div>
+                </div>
+            </div>
+        );
+    }
+
+    if (done) {
+        const weak = Array.from(new Set(wrong));
+        const names = items.filter((it) => weak.indexOf(it.pointId) >= 0);
+        const first = names[0];
+        const unitTitle = first ? ((D.units || []).find((u: any) => u.id === first.pointUnit) || {}).title_ar : '';
+        const many = weak.length >= 2;
+        return (
+            <div className="fm-screen fm-fill">
+                {head}
+                <div className="fm-body">
+                    <div className="fm-bigcard fm-center">
+                        <div className="fm-big" style={{ color: many ? 'var(--clay)' : 'var(--sage)' }}><Icon name={many ? 'compass' : 'check'} /></div>
+                        <h2 className="fm-bigh">{fmt(items.length - wrong.length)} من {fmt(items.length)}</h2>
+                        <p className="fm-dim">
+                            {many && first
+                                ? 'راجع «' + first.pointTitle + '»' + (unitTitle ? ' في وحدة ' + unitTitle : '') + ' قبل الامتحان.'
+                                : 'الأساس ثابت. الامتحان هو الخطوة التالية.'}
+                        </p>
+                        <button type="button" className="fm-cta" onClick={onDone}>تم</button>
+                    </div>
+                </div>
+            </div>
+        );
+    }
+
+    const it = items[i];
+    return (
+        <div className="fm-screen fm-fill">
+            {head}
+            <div className="fm-body">
+                <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(items.length)}</p>
+                <p className="fm-dim fm-small">{it.pointTitle}</p>
+                <div className="fm-prompt">
+                    <p className="fm-kicker">أكمل</p>
+                    <p className="fm-ptext" dir="ltr"><Mixed text={it.prompt} /></p>
+                    <div className="fm-prule" />
+                </div>
+                <div className="fm-answers">
+                    {it.options.map((o, n) => (
+                        <button
+                            type="button"
+                            key={n}
+                            disabled={checked}
+                            className={'fm-choice fm-en' + (checked && n === it.answer ? ' fm-ok' : '') + (checked && n === pick && n !== it.answer ? ' fm-no' : '')}
+                            onClick={() => setPick(n)}
+                        >
+                            <Mixed text={o} />
+                        </button>
+                    ))}
+                </div>
+                {!checked ? (
+                    <button
+                        type="button"
+                        className="fm-cta"
+                        disabled={pick === null}
+                        onClick={() => setChecked(true)}
+                    >
+                        تحقّق
+                    </button>
+                ) : (
+                    <button
+                        type="button"
+                        className="fm-cta"
+                        onClick={() => {
+                            const nextWrong = pick === it.answer ? wrong : wrong.concat([it.pointId]);
+                            if (i + 1 >= items.length) {
+                                setWrong(nextWrong);
+                                setDone(true);
+                            } else {
+                                setWrong(nextWrong);
+                                setI(i + 1);
+                                setPick(null);
+                                setChecked(false);
+                            }
+                        }}
+                    >
+                        {i + 1 >= items.length ? 'تم' : 'التالي'}
+                    </button>
+                )}
+            </div>
+        </div>
+    );
+}
