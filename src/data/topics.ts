@@ -71,5 +71,82 @@ export const TOPIC_WORDS: any[] = [
     {"id": "T05-1", "unit": null, "topic": "T05", "en": "adult", "ar": "بالغ", "pos": "اسم", "ex_en": "My brother is an adult now.", "ex_ar": "أخي بالغ الآن.", "src": "added"},
     {"id": "T05-2", "unit": null, "topic": "T05", "en": "driver", "ar": "سائق", "pos": "اسم", "ex_en": "The driver stopped in front of the hotel.", "ex_ar": "توقف السائق أمام الفندق.", "src": "added"},
     {"id": "T05-3", "unit": null, "topic": "T05", "en": "man", "ar": "رجل", "pos": "اسم", "ex_en": "A man asked me about the street.", "ex_ar": "سألني رجل عن الشارع.", "src": "added"},
-    {"id": "T05-4", "unit": null, "topic": "T05", "en": "waiter", "ar": "نادل", "pos": "اسم", "ex_en": "The waiter brought the bill.", "ex_ar": "أحضر النادل الفاتورة.", "src": "added"}
+    {"id": "T05-4", "unit": null, "topic": "T05", "en": "waiter", "ar": "نادل", "pos": "اسم", "ex_en": "The waiter brought the bill.", "ex_ar": "أحضر النادل الفاتورة.", "src": "added"},
+    {
+        "id": "T07-1",
+        "unit": null,
+        "topic": "T07",
+        "en": "animal",
+        "ar": "حيوان",
+        "pos": "اسم",
+        "ex_en": "I like animals, but I do not have one at home.",
+        "ex_ar": "أحب الحيوانات، لكن ليس عندي حيوان في البيت.",
+        "src": "added"
+    },
+    {
+        "id": "T07-2",
+        "unit": null,
+        "topic": "T07",
+        "en": "bird",
+        "ar": "طائر",
+        "pos": "اسم",
+        "ex_en": "A small bird comes to my window every morning.",
+        "ex_ar": "يأتي طائر صغير إلى نافذتي كل صباح.",
+        "src": "added"
+    },
+    {
+        "id": "T07-3",
+        "unit": null,
+        "topic": "T07",
+        "en": "cat",
+        "ar": "قطة",
+        "pos": "اسم",
+        "ex_en": "My neighbour has a black cat.",
+        "ex_ar": "عند جاري قطة سوداء.",
+        "src": "added"
+    },
+    {
+        "id": "T07-4",
+        "unit": null,
+        "topic": "T07",
+        "en": "cow",
+        "ar": "بقرة",
+        "pos": "اسم",
+        "ex_en": "The farmer keeps cows in the field.",
+        "ex_ar": "المزارع يربي بقرات في الحقل.",
+        "src": "added"
+    },
+    {
+        "id": "T07-5",
+        "unit": null,
+        "topic": "T07",
+        "en": "dog",
+        "ar": "كلب",
+        "pos": "اسم",
+        "ex_en": "The dog next door is very quiet.",
+        "ex_ar": "الكلب المجاور هادئ جدًا.",
+        "src": "added"
+    },
+    {
+        "id": "T07-6",
+        "unit": null,
+        "topic": "T07",
+        "en": "horse",
+        "ar": "حصان",
+        "pos": "اسم",
+        "ex_en": "I would like to ride a horse one day.",
+        "ex_ar": "أريد أن أركب حصانًا يومًا ما.",
+        "src": "added"
+    },
+    {
+        "id": "T07-7",
+        "unit": null,
+        "topic": "T07",
+        "en": "pig",
+        "ar": "خنزير",
+        "pos": "اسم",
+        "ex_en": "The farmer keeps cows and pigs.",
+        "ex_ar": "المزارع يربي أبقارًا وخنازير.",
+        "src": "added"
+    }
 ];
