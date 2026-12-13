@@ -1,6 +1,6 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { D } from './data';
-import { fmt } from './ar';
+import { fmt, missCardText, missLeftText } from './ar';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { Progress, today } from './progress';
 import { BANDS, Band, BAND_LABEL, PItem, bank } from './placement';
@@ -415,6 +415,18 @@ export function Sounds({ onExit }: { onExit: () => void }) {
 // Pre-generated dialogue audio lives in listenAudio.ts: one file per dialogue,
 // two fixed voices inside it, so playback never depends on the phone's voices.
 
+// The review row's own mark: a drawn arrow turning back on itself, in the app's
+// clay, so the row does not read like a dialogue card with different words.
+function ReviewMark() {
+    return (
+        <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+            <circle cx="15" cy="15" r="13.6" fill="#FFFBF1" stroke="#DCCDB0" strokeWidth="1.2" />
+            <path d="M10 15.6a5.6 5.6 0 1 1 2.1 4.4" fill="none" stroke="#B4563A" strokeWidth="2.4" strokeLinecap="round" />
+            <path d="M8.6 12.1l1.5 3.7 3.7-1.5" fill="none" stroke="#B4563A" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+    );
+}
+
 export function Listening({ onExit }: { onExit: () => void }) {
     const [open, setOpen] = useState<string | null>(null);
     const [showScript, setShowScript] = useState(false);
@@ -424,6 +436,8 @@ export function Listening({ onExit }: { onExit: () => void }) {
     const [queue, setQueue] = useState<Miss[]>([]);
     const [reviewing, setReviewing] = useState(false);
     const [rp, setRp] = useState<Record<string, number>>({});
+    const [lineStop, setLineStop] = useState<number | null>(null);
+    const [lineRate, setLineRate] = useState(1);
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const [playing, setPlaying] = useState(false);
     const { msg, setMsg } = useVoice();
@@ -439,6 +453,8 @@ export function Listening({ onExit }: { onExit: () => void }) {
             a.pause();
             a.currentTime = 0;
             a.playbackRate = rate;
+            setLineStop(null);
+            setLineRate(rate);
             void a.play();
         } catch (e) {
             /* ignore */
@@ -449,10 +465,42 @@ export function Listening({ onExit }: { onExit: () => void }) {
         const a = audioRef.current;
         if (!a || !dlg) return;
         const t = a.currentTime;
+        if (lineStop !== null && t >= lineStop) {
+            a.pause();
+            setLineStop(null);
+            setPlaying(false);
+            setLineIdx(-1);
+            return;
+        }
         const list = (DLG_TIMING[dlg.id] || { lines: [] }).lines;
         let idx = -1;
         for (let i = 0; i < list.length; i++) if (t >= list[i].start) idx = i;
         setLineIdx(idx);
+    }
+
+    // Play one line by playing its own stretch of the dialogue file. The file is
+    // the same per-line clips joined in order, and these boundaries are the exact
+    // offsets those clips were written at, so the line he taps is the line he hears.
+    function playLine(n: number, rate: number) {
+        const a = audioRef.current;
+        if (!a || !dlg) return;
+        const timing = DLG_TIMING[dlg.id];
+        if (!timing || !timing.lines[n]) return;
+        const list = timing.lines;
+        const start = Math.max(0, list[n].start - 0.03);
+        const end = n + 1 < list.length ? list[n + 1].start : timing.duration;
+        setMsg('');
+        try {
+            a.pause();
+            a.currentTime = start;
+            a.playbackRate = rate;
+            setLineStop(end);
+            setLineRate(rate);
+            setLineIdx(n);
+            void a.play();
+        } catch (e) {
+            /* ignore */
+        }
     }
 
     if (reviewing) {
@@ -461,7 +509,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
             <div className="fm-screen fm-fill">
                 <Top title="مراجعة أخطائك" onExit={onExit} />
                 <div className="fm-body">
-                    <p className="fm-dim">الأسئلة اللي غلطت فيها. اللي تجاوبه صح يطلع من المراجعة، واللي تغلط فيه تاني يفضل.</p>
+                    <p className="fm-dim">دي الأسئلة اللي غلطت فيها. اللي تجاوبه صح يطلع من المراجعة، واللي تغلط فيه تاني يفضل مكانه.</p>
                     {queue.map((m) => {
                         const d = D.dialogues.find((x: any) => x.id === m.d);
                         const q = (LISTEN_QUESTIONS[m.d] || [])[m.q];
@@ -496,7 +544,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
                         );
                     })}
                     <div className="fm-bigcard fm-center">
-                        <h2 className="fm-bigh">{left === 0 ? 'خلصت' : 'فاضل ' + fmt(left)}</h2>
+                        <h2 className="fm-bigh">{missLeftText(left)}</h2>
                         <p className="fm-dim">{left === 0 ? 'مفيش أخطاء فاضلة. تمام.' : 'لسه في أسئلة محتاجة تتجاوب صح.'}</p>
                         <button type="button" className="fm-cta" onClick={() => { setReviewing(false); setRp({}); }}>رجوع للاستماع</button>
                     </div>
@@ -515,11 +563,14 @@ export function Listening({ onExit }: { onExit: () => void }) {
                 {misses.length > 0 && (
                     <button
                         type="button"
-                        className="fm-libcard fm-dlgcard"
+                        className="fm-libcard fm-dlgcard fm-reviewcard"
                         onClick={() => { setQueue(loadMisses()); setRp({}); setReviewing(true); }}
                     >
-                        <span className="fm-libterm"><span>مراجعة أخطائك</span></span>
-                        <span className="fm-libar fm-dim">{fmt(misses.length)} سؤال غلطت فيهم، قبل أي حوار جديد.</span>
+                        <span className="fm-libterm">
+                            <ReviewMark />
+                            <span>مراجعة أخطائك</span>
+                        </span>
+                        <span className="fm-libar fm-dim">{missCardText(misses.length)}</span>
                     </button>
                 )}
                 <div className="fm-list">
@@ -593,13 +644,18 @@ export function Listening({ onExit }: { onExit: () => void }) {
             {showScript && answered === qs.length && (
                 <div className="fm-bigcard">
                     {dlg.lines.map((l: any, n: number) => (
-                        <div className={'fm-line' + (n === lineIdx ? ' fm-line-on' : '')} key={n}>
+                        <button
+                            type="button"
+                            className={'fm-line fm-linetap' + (n === lineIdx ? ' fm-line-on' : '')}
+                            key={n}
+                            onClick={() => playLine(n, lineRate)}
+                        >
                             <span className="fm-who">{l.who === 'A' ? LISTEN_ROLES[dlg.id]?.a ?? 'أنت' : LISTEN_ROLES[dlg.id]?.b ?? 'الشخص التاني'}</span>
                             <div>
                                 <div className="fm-en fm-line-en">{l.en}</div>
                                 <div className="fm-dim fm-line-ar">{l.ar}</div>
                             </div>
-                        </div>
+                        </button>
                     ))}
                 </div>
             )}

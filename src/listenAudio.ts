@@ -133,7 +133,7 @@ export const DLG_AUDIO: Record<string, string> = {
     D43: D43Src,
 };
 
-export const DLG_TIMING: Record<string, { lines: { i: number; who: string; start: number }[] }> = {
+export const DLG_TIMING: Record<string, { duration: number; lines: { i: number; who: string; start: number }[] }> = {
     D1: D1Timing,
     D2: D2Timing,
     D3: D3Timing,

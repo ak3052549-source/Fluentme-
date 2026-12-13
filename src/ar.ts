@@ -85,3 +85,20 @@ export function dueText(words: number, grammar: number): string {
     if (words > 0) return wordNoun(words) + ' ' + verb;
     return grammarNoun(grammar) + ' ' + verb;
 }
+
+// Missed listening questions. The number, the noun and the pronoun have to
+// agree for every count, not just the one that happens to be on screen.
+export function missCardText(n: number): string {
+    if (n === 1) return 'سؤال واحد غلطت فيه، قبل أي حوار جديد.';
+    if (n === 2) return 'سؤالين غلطت فيهم، قبل أي حوار جديد.';
+    if (n <= 10) return fmt(n) + ' أسئلة غلطت فيهم، قبل أي حوار جديد.';
+    return fmt(n) + ' سؤالًا غلطت فيهم، قبل أي حوار جديد.';
+}
+
+export function missLeftText(n: number): string {
+    if (n <= 0) return 'خلصت';
+    if (n === 1) return 'فاضل سؤال واحد';
+    if (n === 2) return 'فاضل سؤالين';
+    if (n <= 10) return 'فاضل ' + fmt(n) + ' أسئلة';
+    return 'فاضل ' + fmt(n) + ' سؤالًا';
+}

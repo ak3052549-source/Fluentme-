@@ -390,3 +390,13 @@ body { background: var(--ds-page); }
 
 .fm-about { margin-top: 26px; padding-top: 14px; border-top: 1px solid rgba(107, 90, 70, .16); }
 .fm-small { font-size: 12px; line-height: 1.6; }
+
+/* A transcript line plays itself when tapped. The mark is drawn with borders,
+   not an icon. */
+.fm-linetap { width: 100%; background: none; border: 0; border-top: 1px solid var(--line2); text-align: start; cursor: pointer; font: inherit; color: inherit; align-items: flex-start; }
+.fm-linetap:first-child { border-top: 0; }
+.fm-linetap::before { content: ''; flex: 0 0 auto; margin-top: 5px; width: 0; height: 0; border-left: 6px solid var(--clay); border-top: 4.5px solid transparent; border-bottom: 4.5px solid transparent; opacity: .55; }
+.fm-linetap:active::before, .fm-line-on.fm-linetap::before { opacity: 1; }
+
+.fm-reviewcard { background: var(--saffron-s); border-inline-start: 4px solid var(--clay); }
+.fm-reviewcard .fm-libterm { font-weight: 700; align-items: center; }
