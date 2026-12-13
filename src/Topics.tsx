@@ -71,18 +71,10 @@ function Tile({ w }: { w: Word }) {
     );
 }
 
-function countLine(words: Word[]): string {
-    const drawn = words.filter((w) => hasArt(w.id)).length;
-    const spoken = words.length - drawn;
-    const spokenText = spoken === 0 ? '' : ' و' + wordNoun(spoken) + ' بالصوت';
-    return fmt(drawn) + ' كلمة بالصورة' + spokenText + ' من ' + fmt(words.length) + ' في الموضوع ده.';
-}
-
 export function Topics({ onExit }: { onExit: () => void }) {
     const [open, setOpen] = useState<string | null>(null);
     const units = (D.units || []) as Unit[];
     const topics = topicsOf(units);
-    const covered = WORDS.filter((w) => hasArt(w.id)).length;
 
     if (open) {
         const t = topics.find((x) => x.id === open);
@@ -93,7 +85,6 @@ export function Topics({ onExit }: { onExit: () => void }) {
                     <button type="button" className="fm-x" onClick={() => setOpen(null)} aria-label="رجوع">→</button>
                     <h2 className="fm-screenh">{t ? t.title : ''}</h2>
                 </div>
-                <p className="fm-dim">{t ? countLine(t.words) : ''}</p>
                 <div className="fm-tiles">
                     {(t ? t.words : []).map((w) => (
                         <Tile key={w.id} w={w} />
@@ -111,10 +102,9 @@ export function Topics({ onExit }: { onExit: () => void }) {
                 <button type="button" className="fm-x" onClick={onExit} aria-label="قفل">✕</button>
                 <h2 className="fm-screenh">الكلمات بالصور</h2>
             </div>
-            <p className="fm-dim">صورة لكل كلمة، والكلمة والنطق والمعنى في نفس المربع. {fmt(covered)} كلمة اترسمت لحد دلوقتي.</p>
+            <p className="fm-dim">صورة لكل كلمة، والكلمة والنطق والمعنى في نفس المربع.</p>
             <div className="fm-topiclist">
                 {topics.map((t) => {
-                    const drawn = t.words.filter((w) => hasArt(w.id)).length;
                     const thumbs = t.words.filter((w) => hasArt(w.id)).slice(0, 3);
                     return (
                         <button type="button" className="fm-topiccard" key={t.id} onClick={() => setOpen(t.id)}>
@@ -131,7 +121,6 @@ export function Topics({ onExit }: { onExit: () => void }) {
                             </span>
                             <span className="fm-topicinfo">
                                 <span className="fm-topictitle">{t.title}</span>
-                                <span className="fm-dim">{drawn > 0 ? fmt(drawn) + ' من ' + fmt(t.words.length) + ' بالصور' : 'بالصور قريب'}</span>
                             </span>
                         </button>
                     );
