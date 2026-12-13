@@ -501,14 +501,16 @@ export function Listening({ onExit }: { onExit: () => void }) {
                 </button>
                 <div className="fm-grades">
                     <button type="button" className="fm-grade" onClick={() => playDialogue(0.6)}>🐢 أبطأ</button>
-                    <button type="button" className="fm-grade" onClick={() => { setShowScript(!showScript); }}>
-                        {showScript ? 'اخفي النص' : 'اعرض النص'}
-                    </button>
+                    {answered === qs.length && (
+                        <button type="button" className="fm-grade" onClick={() => { setShowScript(!showScript); }}>
+                            {showScript ? 'اخفي النص' : 'اعرض النص'}
+                        </button>
+                    )}
                 </div>
                 {lineIdx >= 0 && <p className="fm-dim fm-center">بيتكلم دلوقتي: {dlg.lines[lineIdx].who}</p>}
             </div>
 
-            {showScript && (
+            {showScript && answered === qs.length && (
                 <div className="fm-bigcard">
                     {dlg.lines.map((l: any, n: number) => (
                         <div className={'fm-line' + (n === lineIdx ? ' fm-line-on' : '')} key={n}>
@@ -523,6 +525,9 @@ export function Listening({ onExit }: { onExit: () => void }) {
             )}
 
             <h3 className="fm-h3">أسئلة الفهم</h3>
+            {answered < qs.length && (
+                <p className="fm-dim fm-center">جاوب التلاتة الأول، وبعدين النص والإجابات تفتح.</p>
+            )}
             {qs.map((q, qi) => (
                 <div className="fm-bigcard" key={qi}>
                     <p className="fm-qtext fm-qar">{q.q}</p>
@@ -538,12 +543,12 @@ export function Listening({ onExit }: { onExit: () => void }) {
                                 onClick={() => setPick({ ...pick, [qi]: n })}
                             >
                                 {o}
-                                {locked && n === q.answer && <span className="fm-mark">✓</span>}
-                                {locked && n === chosen && n !== q.answer && <span className="fm-mark">✕</span>}
+                                {locked && answered === qs.length && n === q.answer && <span className="fm-mark">✓</span>}
+                                {locked && answered === qs.length && n === chosen && n !== q.answer && <span className="fm-mark">✕</span>}
                             </button>
                         );
                     })}
-                    {pick[qi] !== undefined && <p className="fm-why">{q.why}</p>}
+                    {pick[qi] !== undefined && answered === qs.length && <p className="fm-why">{q.why}</p>}
                 </div>
             ))}
 
