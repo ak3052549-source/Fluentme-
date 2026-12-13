@@ -172,18 +172,15 @@ export function Topics({ onExit }: { onExit: () => void }) {
                     return (
                         <button type="button" className="fm-topiccard" key={t.id} onClick={() => setOpen(t.id)}>
                             <span className="fm-topicthumbs">
-                                {thumbs.length ? (
-                                    thumbs.map((w) => (
-                                        <span className="fm-thumb" key={w.id}>
-                                            <WordArt id={w.id} />
-                                        </span>
-                                    ))
-                                ) : (
-                                    <span className="fm-topiccount">{wordNoun(t.words.length)}</span>
-                                )}
+                                {thumbs.map((w) => (
+                                    <span className="fm-thumb" key={w.id}>
+                                        <WordArt id={w.id} />
+                                    </span>
+                                ))}
                             </span>
                             <span className="fm-topicinfo">
                                 <span className="fm-topictitle">{t.title}</span>
+                                <span className="fm-topiccount">{wordNoun(t.words.length)}</span>
                             </span>
                         </button>
                     );
@@ -210,6 +207,7 @@ export function Topics({ onExit }: { onExit: () => void }) {
                                     </span>
                                     <span className="fm-topicinfo">
                                         <span className="fm-topictitle">{t.title}</span>
+                                        <span className="fm-topiccount">{wordNoun(t.words.length)}</span>
                                     </span>
                                 </button>
                             );
