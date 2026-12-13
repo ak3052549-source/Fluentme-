@@ -244,6 +244,10 @@ export function ProgressScreen({ p, onExit, lessons }: { p: Progress; onExit: ()
                     );
                 })
             )}
+            <div className="fm-about">
+                <h3 className="fm-h3">الإعدادات</h3>
+                <p className="fm-dim fm-small">الأصوات اتولّدت بمحرك Piper المفتوح المصدر من تسجيلات في الملك العام.</p>
+            </div>
         </div>
     );
 }

@@ -8,15 +8,15 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D1: [
         {
             q: "Where is the man at the conference from?",
-            options: ["Egypt", "Italy", "Cairo", "the city"],
+            options: ["Italy", "Egypt", "Milan", "the city"],
             answer: 0,
-            why: "\"I'm from Egypt.\"",
+            why: "\"I'm from Italy. My name is Marco.\"",
         },
         {
             q: "Where does the man at the conference work?",
-            options: ["in a company in Cairo", "in Italy", "in a hotel", "at the conference"],
+            options: ["in a company in Milan", "in Italy", "in a hotel", "at the conference"],
             answer: 0,
-            why: "\"I work for a company in Cairo.\"",
+            why: "\"I work for a company in Milan.\"",
         },
         {
             q: "How does the man at the conference describe the city?",

@@ -387,3 +387,6 @@ body { background: var(--ds-page); }
 .fm-thumb-empty { background: #F1E7D6; }
 .fm-topicinfo { display: flex; flex-direction: column; gap: 2px; }
 .fm-topictitle { font-size: 15px; font-weight: 700; color: var(--ink); }
+
+.fm-about { margin-top: 26px; padding-top: 14px; border-top: 1px solid rgba(107, 90, 70, .16); }
+.fm-small { font-size: 12px; line-height: 1.6; }
