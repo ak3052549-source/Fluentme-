@@ -11,7 +11,7 @@ import { DEMO, seeded } from './demo';
 import { playCue } from './sfx';
 import { Bar, useReveal } from './motion';
 import { Icon, IconName } from './icons';
-import { answersText, fmt, lessonsLeftText, lessonNoun, lessonNounAcc, pointUnit, streakText, weekLetter, dueText } from './ar';
+import { answersText, fmt, lessonNoun, lessonNounAcc, pointUnit, streakText, weekLetter, dueText } from './ar';
 
 type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics';
 
@@ -233,11 +233,11 @@ export function App() {
                         <span className="fm-mission-tag">مهمة اليوم</span>
                         <span className="fm-xpchip">+{fmt(MISSION_XP)} <Icon name="gem" /></span>
                     </div>
-                    <h2 className="fm-mission-h">أكمل {lessonNounAcc(MISSION_GOAL)} اليوم</h2>
-                    <p className="fm-mission-sub">{lessonsLeftText(MISSION_GOAL - doneToday)}</p>
+                    <h2 className="fm-mission-h">{missionDone ? 'أتممت مهمة اليوم' : 'أكمل ' + lessonNounAcc(MISSION_GOAL) + ' اليوم'}</h2>
+                    {missionDone && <p className="fm-mission-sub">عد غدًا لمهمة جديدة</p>}
                     <div className="fm-mission-bar"><i style={{ width: missionPct + '%' }} /></div>
                     <div className="fm-mission-foot">
-                        <span className="fm-mission-count">{fmt(doneToday)}/{fmt(MISSION_GOAL)}</span>
+                        <span className="fm-mission-count">{fmt(doneToday)} من {fmt(MISSION_GOAL)}</span>
                         <button type="button" className="fm-mission-btn" onClick={() => nextLesson && startLesson(nextLesson)} disabled={!nextLesson}>
                             {missionDone ? 'تابع التعلّم' : 'لنبدأ'}
                         </button>
