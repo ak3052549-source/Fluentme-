@@ -244,5 +244,16 @@ export const U4: any[] = [
         "ex_ar": "هل يمكننا الحصول على الفاتورة، من فضلك؟",
         "src": "added",
         "section": "U4S2"
+    },
+    {
+        "id": "U4-23",
+        "unit": "U4",
+        "en": "hate",
+        "ar": "يكره",
+        "pos": "فعل",
+        "ex_en": "She hates fish.",
+        "ex_ar": "هي تكره السمك.",
+        "src": "added",
+        "section": "U4S1"
     }
 ];
