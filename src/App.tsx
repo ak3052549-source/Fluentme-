@@ -118,7 +118,7 @@ export function App() {
                     <div className="fm-celebrate">
                         <div className="fm-confetti">🎉</div>
                         <h1 className="fm-celeh">أتممت الدرس!</h1>
-                        <p className="fm-celesub">{fmt(party.correct)} من {fmt(party.total)} صح</p>
+                        <p className="fm-celesub">{fmt(party.correct)} من {fmt(party.total)} إجابة صحيحة</p>
                         <div className="fm-rewards">
                             <div className="fm-reward"><b>+{fmt(party.xp)}</b><span>💎 نقطة</span></div>
                             <div className="fm-reward"><b>{fmt(p.streak)}</b><span>🔥 {streakText(p.streak)}</span></div>

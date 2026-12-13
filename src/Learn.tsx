@@ -103,7 +103,7 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
                     <div className="fm-big">🧭</div>
                     <h2 className="fm-bigh">مستواك {level}</h2>
                     <p className="fm-dim">
-                        {BAND_LABEL[level]} · أجبت {fmt(right)} من {fmt(asked)} صح
+                        {BAND_LABEL[level]} · أجبت عن {fmt(right)} من {fmt(asked)} إجابة صحيحة
                     </p>
                     <p className="fm-dim">المستويات التي دون مستواك فُتحت في المسار. يمكنك إعادة الاختبار في أي وقت من «مستواي».</p>
                     <button type="button" className="fm-cta" onClick={() => onResult(level, right, asked)}>ابدأ من هنا</button>
@@ -366,7 +366,7 @@ export function Sounds({ onExit }: { onExit: () => void }) {
 
                         {d && (
                             <div className="fm-drill">
-                                <p className="fm-ask">سمعت أنهي كلمة؟ ({fmt(d.round)} من ٣)</p>
+                                <p className="fm-ask">أي كلمة سمعت؟ ({fmt(d.round)} من ٣)</p>
                                 <div className="fm-grades">
                                     {(['a', 'b'] as const).map((side) => {
                                         const label = d.pair[side];
