@@ -280,5 +280,82 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "The train station is ten minutes from my house.",
         "ex_ar": "محطة القطار تبعد عشر دقائق عن بيتي.",
         "src": "added"
+    },
+    {
+        "id": "T16-1",
+        "unit": null,
+        "topic": "T16",
+        "en": "bag",
+        "ar": "حقيبة",
+        "pos": "اسم",
+        "ex_en": "My bag is heavy today.",
+        "ex_ar": "حقيبتي ثقيلة اليوم.",
+        "src": "added"
+    },
+    {
+        "id": "T16-2",
+        "unit": null,
+        "topic": "T16",
+        "en": "clothes",
+        "ar": "ملابس",
+        "pos": "اسم",
+        "ex_en": "I wash my clothes on Friday.",
+        "ex_ar": "أغسل ملابسي يوم الجمعة.",
+        "src": "added"
+    },
+    {
+        "id": "T16-3",
+        "unit": null,
+        "topic": "T16",
+        "en": "coat",
+        "ar": "معطف",
+        "pos": "اسم",
+        "ex_en": "I wear a coat in winter.",
+        "ex_ar": "ألبس معطفًا في الشتاء.",
+        "src": "added"
+    },
+    {
+        "id": "T16-4",
+        "unit": null,
+        "topic": "T16",
+        "en": "jeans",
+        "ar": "بنطال جينز",
+        "pos": "اسم",
+        "ex_en": "I wear jeans at the weekend.",
+        "ex_ar": "ألبس بنطال جينز في عطلة الأسبوع.",
+        "src": "added"
+    },
+    {
+        "id": "T16-5",
+        "unit": null,
+        "topic": "T16",
+        "en": "shoe",
+        "ar": "حذاء",
+        "pos": "اسم",
+        "ex_en": "One shoe is under the bed.",
+        "ex_ar": "حذاء واحد تحت السرير.",
+        "src": "added"
+    },
+    {
+        "id": "T16-6",
+        "unit": null,
+        "topic": "T16",
+        "en": "skirt",
+        "ar": "تنورة",
+        "pos": "اسم",
+        "ex_en": "This skirt is too long for me.",
+        "ex_ar": "هذه التنورة طويلة جدًا عليّ.",
+        "src": "added"
+    },
+    {
+        "id": "T16-7",
+        "unit": null,
+        "topic": "T16",
+        "en": "wear",
+        "ar": "يلبس",
+        "pos": "فعل",
+        "ex_en": "I wear a jacket to work.",
+        "ex_ar": "ألبس سترة إلى العمل.",
+        "src": "added"
     }
 ];

@@ -8,7 +8,7 @@ export const CORE: any = {
     "source_book": "الانجليزية بدون معلم - محسة الجبالي (151 صفحة)",
     "counts": {
         "units": 8,
-        "vocab": 198,
+        "vocab": 205,
         "grammar": 9,
         "phrases": 26,
         "dialogues": 43,
@@ -4398,6 +4398,20 @@ export const CORE: any = {
                 "T15-5",
                 "T15-6",
                 "T15-7"
+            ]
+        },
+        {
+            "id": "T16",
+            "title_ar": "الملابس",
+            "title_en": "clothes",
+            "vocab_ids": [
+                "T16-1",
+                "T16-2",
+                "T16-3",
+                "T16-4",
+                "T16-5",
+                "T16-6",
+                "T16-7"
             ]
         }
     ]
