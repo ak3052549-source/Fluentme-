@@ -331,7 +331,7 @@ export function Sounds({ onExit }: { onExit: () => void }) {
 
     return (
         <div className="fm-screen">
-            <Top title="أصوات صعبة على العربي" onExit={onExit} />
+            <Top title="أصوات صعبة على الناطق بالعربية" onExit={onExit} />
             {msg && <p className="fm-vmsg">{msg}</p>}
             <p className="fm-dim">كل مجموعة صوت واحد يفرّق في المعنى. اضغط أي كلمة تسمعها، ثم جرّب «اختبر أذنك».</p>
 
@@ -609,7 +609,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
                         </button>
                         <p className="fm-dim fm-small">{audioMb} ميجابايت، وبعدها تعمل كل الحوارات دون إنترنت.</p>
                         {dl && <div className="fm-lbar"><i style={{ width: Math.round((dl.done / dl.total) * 100) + '%' }} /></div>}
-                        {savedCount > 0 && dl === null && <p className="fm-dim fm-small">متسجل {fmt(savedCount)} من {fmt(Object.keys(DLG_AUDIO).length)}.</p>}
+                        {savedCount > 0 && dl === null && <p className="fm-dim fm-small">حُفظ {fmt(savedCount)} من {fmt(Object.keys(DLG_AUDIO).length)}.</p>}
                         {dlNote && <p className="fm-dim fm-small">{dlNote}</p>}
                     </div>
                 )}

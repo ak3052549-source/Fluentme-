@@ -91,7 +91,7 @@ export function missCardText(n: number): string {
     if (n === 1) return 'سؤال واحد أخطأت فيه، قبل أي حوار جديد.';
     if (n === 2) return 'سؤالان أخطأت فيهما، قبل أي حوار جديد.';
     if (n <= 10) return fmt(n) + ' أسئلة أخطأت فيها، قبل أي حوار جديد.';
-    return fmt(n) + ' سؤالًا أخطأت فيها، قبل أي حوار جديد.';
+    return fmt(n) + ' سؤالًا أخطأت فيه، قبل أي حوار جديد.';
 }
 
 export function missLeftText(n: number): string {

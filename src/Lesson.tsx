@@ -284,7 +284,7 @@ export function LessonRun({
 
             {checked && (
                 <div className={'fm-fb ' + (ok ? 'fm-fb-ok' : 'fm-fb-no')}>
-                    <b>{ok ? <>صحيح <Icon name="check" /></> : 'غير دقيق'}</b>
+                    <b>{ok ? <>صحيح <Icon name="check" /></> : 'غير صحيح'}</b>
                     <span className="fm-fb-en">{ex.kind === 'arrange' ? ex.answer : ex.kind === 'type' ? ex.word.en : ex.word.en}</span>
                     <span className="fm-fb-ar">{ex.word.ar}</span>
                     <button type="button" className="fm-spk2" onClick={() => play(ex.word.en)}><Icon name="speaker" /> اسمعها</button>
