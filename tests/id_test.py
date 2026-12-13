@@ -92,6 +92,25 @@ for old, new in alias.items():
     if old in ids:
         fails.append('alias %s is still a live id, so the alias is dead weight' % old)
 
+# Drawings live in one object literal. An entry pasted after its closing brace
+# is a syntax error the app never loads, and the data checks above cannot see
+# it, so the shape of the drawing file is checked here too.
+art_src = open(os.path.join(ROOT, 'src', 'art.tsx'), encoding='utf-8').read()
+art_open = art_src.index('const ART: Record<string, string> = {')
+art_close = art_src.index('\n};', art_open)
+art_keys = set(re.findall(r"^    '([A-Za-z0-9-]+)':", art_src[art_open:art_close], re.M))
+rest = art_src[art_close:art_src.index('export const TEXT_ONLY')]
+stray = re.findall(r"^    '([A-Za-z0-9-]+)':", rest, re.M)
+if stray:
+    fails.append('drawings outside the ART object: %s' % ', '.join(stray))
+if not art_keys:
+    fails.append('no drawings found inside the ART object')
+for k in sorted(art_keys):
+    if k not in ids:
+        fails.append('drawing %s has no word in the bank' % k)
+
+print('drawings: %d' % len(art_keys))
+
 counts = core.get('counts', {})
 if counts.get('vocab') != len(words):
     fails.append('counts.vocab says %s, the bank holds %s' % (counts.get('vocab'), len(words)))
