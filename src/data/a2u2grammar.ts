@@ -76,34 +76,42 @@ export const A2U2_DIALOGUES = [
         "id": "D48",
         "title_ar": "في المتجر: المقاس",
         "title_en": "In the shop: the size",
-        "scene_ar": "في متجر ملابس. تريد قميصًا بمقاسك، والموظف يساعدك.",
+        "scene_ar": "أنت في متجر ملابس. تريد قميصًا بمقاسك، والموظف يساعدك.",
         "book_ref": "",
         "lines": [
-            { "who": "B", "en": "Hello. The assistant is with another customer, but I can help you.", "ar": "مرحبًا. الموظف مع عميل آخر، لكنني أستطيع مساعدتك." },
+            { "who": "B", "en": "Hello. The assistant is busy, but I can help you.", "ar": "مرحبًا. الموظف مشغول، لكنني أستطيع مساعدتك." },
             { "who": "A", "en": "Thank you. Do you have this shirt in a medium?", "ar": "شكرًا. هل لديكم هذا القميص بمقاس وسط؟" },
-            { "who": "B", "en": "Let me check the label and the tag. This one is a large. The boots and belts are behind you.", "ar": "دعني أتحقق من البطاقة والبطاقة المعلّقة. هذا مقاس كبير. الأحذية الطويلة والأحزمة خلفك." },
-            { "who": "A", "en": "It's too tight around the shoulders. Do you have this in a larger size?", "ar": "إنه ضيّق جدًا عند الكتفين. هل لديكم هذا بمقاس أكبر؟" },
-            { "who": "B", "en": "Here is a large. The fitting room is next to the mirror.", "ar": "هذا مقاس كبير. غرفة القياس بجانب المرآة." },
+            { "who": "B", "en": "Let me check the label and the tag. This one is a large.", "ar": "دعني أتحقق من البطاقة والبطاقة المعلّقة. هذا مقاس كبير." },
+            { "who": "A", "en": "It's too tight. Do you have a larger one?", "ar": "إنه ضيّق جدًا. هل لديكم واحد أكبر؟" },
+            { "who": "B", "en": "Yes. The fitting room is next to the mirror.", "ar": "نعم. غرفة القياس بجانب المرآة." },
             { "who": "A", "en": "Thank you. Could I try it on?", "ar": "شكرًا. هل يمكنني تجربته؟" },
             { "who": "B", "en": "Of course. How does it fit?", "ar": "طبعًا. كيف يناسبك المقاس؟" },
-            { "who": "A", "en": "It's a little loose, but I'll take it. And the socks are on the top shelf?", "ar": "إنه واسع قليلًا، لكنني سآخذه. والجوارب على الرف العلوي؟" }
+            { "who": "A", "en": "It's a little loose. And where are the boots and the socks?", "ar": "إنه واسع قليلًا. وأين الأحذية الطويلة والجوارب؟" },
+            { "who": "B", "en": "On the shelf, next to the belts.", "ar": "على الرف، بجانب الأحزمة." }
         ]
     },
     {
         "id": "D49",
-        "title_ar": "عند الصندوق: الدفع",
-        "title_en": "At the till: paying",
-        "scene_ar": "عند الصندوق. تدفع ثمن ما اخترته وتسأل عن الإيصال.",
+        "title_ar": "نفس الحوار، بسرعة طبيعية",
+        "title_en": "The same exchange, at natural speed",
+        "scene_ar": "نفس المتجر ونفس الحوار، لكن بسرعة الكلام العادية.",
         "book_ref": "",
         "lines": [
-            { "who": "B", "en": "Take a basket near the door, please. Is that everything?", "ar": "خذ سلّة قرب الباب من فضلك. هل هذا كل شيء؟" },
-            { "who": "A", "en": "Yes. How much is it altogether?", "ar": "نعم. كم المجموع كله؟" },
-            { "who": "B", "en": "The total is forty pounds. There is a discount on the second one.", "ar": "المجموع أربعون جنيهًا. هناك خصم على الثاني." },
-            { "who": "A", "en": "Is this on sale too? I don't want to spend too much today.", "ar": "هل هذا في التخفيضات أيضًا؟ لا أريد أن أصرف كثيرًا اليوم." },
-            { "who": "B", "en": "Yes, twenty per cent. The trolley is outside if you need it.", "ar": "نعم، عشرون في المئة. عربة التسوّق في الخارج إن احتجتها." },
-            { "who": "A", "en": "No, thank you. Can I pay by card?", "ar": "لا، شكرًا. هل يمكنني الدفع بالبطاقة؟" },
-            { "who": "B", "en": "Of course. The cashier at the counter will help you, and you can pay in cash there. The queue is long because the mall is busy and this store is full.", "ar": "طبعًا. أمين الصندوق عند الطاولة سيساعدك، ويمكنك الدفع نقدًا هناك. الطابور طويل لأن المركز التجاري مزدحم وهذا المتجر ممتلئ." },
-            { "who": "A", "en": "Thank you. Could I have a receipt, please? I left my wallet at home.", "ar": "شكرًا. هل يمكنني الحصول على إيصال من فضلك؟ تركت محفظتي في البيت." }
+            { "who": "B", "en": "Hello. The assistant at the door said you were looking for a shirt.", "ar": "مرحبًا. قال الموظف عند الباب إنك تبحث عن قميص." },
+            { "who": "A", "en": "Yes. Do you have this one in a medium?", "ar": "نعم. هل لديكم هذا بمقاس وسط؟" },
+            { "who": "B", "en": "Let me check the label and the tag. This one is a large.", "ar": "دعني أتحقق من البطاقة والبطاقة المعلّقة. هذا مقاس كبير." },
+            { "who": "A", "en": "It's too tight around the shoulders. Do you have a larger size?", "ar": "إنه ضيّق جدًا عند الكتفين. هل لديكم مقاس أكبر؟" },
+            { "who": "B", "en": "Here is a large. The boots and the belts are on the shelf behind you, and the fitting room is next to the mirror.", "ar": "هذا مقاس كبير. الأحذية الطويلة والأحزمة على الرف خلفك، وغرفة القياس بجانب المرآة." },
+            { "who": "A", "en": "Thank you. Could I try it on?", "ar": "شكرًا. هل يمكنني تجربته؟" },
+            { "who": "B", "en": "Of course. How does it fit?", "ar": "طبعًا. كيف يناسبك المقاس؟" },
+            { "who": "A", "en": "It's a little loose, but the quality is good. Is it cotton or wool?", "ar": "إنه واسع قليلًا، لكن الجودة جيدة. هل هو قطن أم صوف؟" },
+            { "who": "B", "en": "That one is cotton. We sell the wool ones too, and the leather jackets are near the door. Which brand do you want?", "ar": "هذا قطن. نحن نبيع الصوف أيضًا، والسترات الجلدية قرب الباب. أي ماركة تريد؟" },
+            { "who": "A", "en": "I can't choose. Could you pick one for me?", "ar": "لا أستطيع الاختيار. هل يمكنك أن تنتقي واحدة لي؟" },
+            { "who": "B", "en": "Take it to the counter. The cashier will tell you the total, and there is a discount on the second one. The socks are on sale today.", "ar": "خذه إلى الطاولة. أمين الصندوق سيخبرك بالمجموع، وهناك خصم على الثاني. الجوارب في التخفيضات اليوم." },
+            { "who": "A", "en": "Is the queue long? Can I pay by card, or do I need cash?", "ar": "هل الطابور طويل؟ هل يمكنني الدفع بالبطاقة، أم أحتاج نقدًا؟" },
+            { "who": "B", "en": "Card or cash, both are fine. Keep the receipt, because you can return it, get a refund, or exchange it, and every coat has a warranty.", "ar": "البطاقة أو النقد، كلاهما مناسب. احتفظ بالإيصال، لأنك تستطيع إرجاعه أو استرداد المال أو استبداله، ولكل معطف ضمان." },
+            { "who": "A", "en": "Good. I don't want to spend too much today, and I left my wallet at home. And the basket and the trolley are by the door?", "ar": "جيد. لا أريد أن أصرف كثيرًا اليوم، وتركت محفظتي في البيت. والسلّة وعربة التسوّق قرب الباب؟" },
+            { "who": "B", "en": "Yes. The service here is slow, but the offer lasts all week, and this store is bigger than the one in the mall.", "ar": "نعم. الخدمة هنا بطيئة، لكن العرض مستمر طوال الأسبوع، وهذا المتجر أكبر من الذي في المركز التجاري." }
         ]
     },
     {
@@ -113,14 +121,18 @@ export const A2U2_DIALOGUES = [
         "scene_ar": "بعد يومين. تعود إلى المتجر لإرجاع سترة لم تناسبك.",
         "book_ref": "",
         "lines": [
-            { "who": "A", "en": "Hello. I'd like to return this jacket. It's the wrong size.", "ar": "مرحبًا. أريد إرجاع هذه السترة. المقاس غير مناسب." },
+            { "who": "A", "en": "Hello. I'd like to return this jacket.", "ar": "مرحبًا. أريد إرجاع هذه السترة." },
             { "who": "B", "en": "Do you have the receipt?", "ar": "هل معك الإيصال؟" },
             { "who": "A", "en": "Yes, here it is. Can I exchange it for a larger one?", "ar": "نعم، تفضل. هل يمكنني استبدالها بواحدة أكبر؟" },
-            { "who": "B", "en": "Of course. Or a refund in cash, if you prefer.", "ar": "طبعًا. أو استرداد المال نقدًا إن فضّلت." },
-            { "who": "A", "en": "No, I'd like the same one in wool. Is this one wool?", "ar": "لا، أريد نفسها من الصوف. هل هذه صوف؟" },
-            { "who": "B", "en": "That one is cotton. The leather jackets are near the door. We only sell the wool ones in the store, and they are better quality.", "ar": "تلك قطن. السترات الجلدية قرب الباب. نحن نبيع الصوف في المتجر فقط، وجودته أفضل." },
+            { "who": "B", "en": "Of course, or a refund in cash if you prefer. The total is on the receipt.", "ar": "طبعًا، أو استرداد المال نقدًا إن فضّلت. المجموع مكتوب على الإيصال." },
+            { "who": "A", "en": "I'd like the same one in wool. Is this one wool?", "ar": "أريد نفسها من الصوف. هل هذه صوف؟" },
+            { "who": "B", "en": "That one is cotton. We only sell the wool ones in this store, and they are better quality. The leather jackets are near the door.", "ar": "تلك قطن. نحن نبيع الصوف فقط في هذا المتجر، وجودته أفضل. السترات الجلدية قرب الباب." },
             { "who": "A", "en": "Could you pick a medium for me? I can't choose between the two brands.", "ar": "هل يمكنك أن تنتقي لي مقاس وسط؟ لا أستطيع الاختيار بين الماركتين." },
-            { "who": "B", "en": "Take your time. There is an offer this week, and every coat has a warranty. The service here is slow but kind.", "ar": "خذ وقتك. هناك عرض هذا الأسبوع، ولكل معطف ضمان. الخدمة هنا بطيئة لكنها لطيفة." }
+            { "who": "B", "en": "Take your time. The offer lasts all week, there is a discount on the second one, and every coat has a warranty.", "ar": "خذ وقتك. العرض مستمر طوال الأسبوع، وهناك خصم على الثاني، ولكل معطف ضمان." },
+            { "who": "A", "en": "I paid by card last time. Do I get the money back on the card?", "ar": "دفعت بالبطاقة آخر مرة. هل يعود المال إلى البطاقة؟" },
+            { "who": "B", "en": "Yes. The cashier at the counter will do it, and the queue is short now.", "ar": "نعم. أمين الصندوق عند الطاولة سيفعل ذلك، والطابور قصير الآن." },
+            { "who": "A", "en": "Thank you. I don't want to spend more today, and I forgot my wallet.", "ar": "شكرًا. لا أريد أن أصرف أكثر اليوم، وقد نسيت محفظتي." },
+            { "who": "B", "en": "No problem. The basket and the trolley go by the door, the sale items are at the back, and the service desk is there. This store is bigger than the one in the mall.", "ar": "لا مشكلة. السلّة وعربة التسوّق عند الباب، وسلع التخفيضات في الخلف، ومكتب الخدمة هناك. هذا المتجر أكبر من الذي في المركز التجاري." }
         ]
     }
 ];

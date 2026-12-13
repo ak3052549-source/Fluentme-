@@ -97,21 +97,21 @@ function buildItems(unitId: string): Item[] {
     // recordings. A ten-item exam with no audio tests reading and nothing else.
     const audioItems: Item[] = [];
     const texts = UNIT_TEXTS[unitId] || (UNIT_DIALOGUE[unitId] ? [UNIT_DIALOGUE[unitId]] : []);
-    texts.forEach((dId) => {
-        const qs = LISTEN_QUESTIONS[dId] || [];
-        for (let k = 0; k < qs.length && audioItems.length < 3; k++) {
-            const q = qs[k];
-            if (!q || !DLG_AUDIO[dId]) continue;
-            audioItems.push({
-                kind: 'listen',
-                prompt: q.q,
-                en: true,
-                options: q.options,
-                answer: q.answer,
-                why: q.why,
-                audioId: dId,
-            });
-        }
+    // One item from each of the unit's three recordings, not three from the
+    // first one: the pass structure is the point, and an exam that only tests
+    // T1 rewards the learner who stopped listening after the first pass.
+    texts.slice(0, 3).forEach((dId) => {
+        const q = (LISTEN_QUESTIONS[dId] || [])[0];
+        if (!q || !DLG_AUDIO[dId]) return;
+        audioItems.push({
+            kind: 'listen',
+            prompt: q.q,
+            en: true,
+            options: q.options,
+            answer: q.answer,
+            why: q.why,
+            audioId: dId,
+        });
     });
     const all = wordItems.concat(grammarItems, patternItems, audioItems.slice(0, 3)).slice(0, 13);
     // An item whose options do not contain its own answer cannot be answered at

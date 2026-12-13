@@ -65,15 +65,16 @@ export function UnitWords({ unitId, onExit }: { unitId: string; onExit: () => vo
     const unit = (D.units || []).find((u: any) => u.id === unitId) || {};
     const words = (unit.vocab_ids || []).map((id: string) => (D.vocab || []).find((w: any) => w.id === id)).filter(Boolean);
     const texts = (D.dialogues || []).filter((d: any) => (D.phrases || []).some((p: any) => p.unit === unitId) || true);
+    const keyOf = (w: any) => w.group || w.text;
     const order: string[] = [];
-    words.forEach((w: any) => { if (w.text && order.indexOf(w.text) < 0) order.push(w.text); });
+    words.forEach((w: any) => { const k = keyOf(w); if (k && order.indexOf(k) < 0) order.push(k); });
     return (
         <div className="fm-screen">
             <Top title={unit.title_ar || 'كلمات الوحدة'} onExit={onExit} />
-            <p className="fm-dim fm-small">{fmt(words.length)} كلمة، مرتبة حسب النص الذي تسمع فيه كل كلمة.</p>
+            <p className="fm-dim fm-small">{fmt(words.length)} كلمة، مرتبة حسب المشهد الذي تسمع فيه كل كلمة.</p>
             {order.map((tid: string) => {
                 const d = texts.find((x: any) => x.id === tid);
-                const group = words.filter((w: any) => w.text === tid);
+                const group = words.filter((w: any) => keyOf(w) === tid);
                 return (
                     <div key={tid} className="fm-bigcard fm-wordgroup">
                         <h3 className="fm-h3">{d ? d.title_ar : tid}</h3>

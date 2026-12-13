@@ -27,6 +27,15 @@ export function wordById(id: string): Word | null {
 // A learner who knows nothing should not be able to pick the answer by its
 // shape. Distractors come from the same part of speech as the answer first, and
 // only fall back to other words when the pool is too small.
+// A gloss of "مقاس كبير" is a noun plus an adjective, and a bare "جوارب" is one
+// word. Two of one and two of the other makes the odd one out a shape rather
+// than a meaning, so a learner can eliminate the answer without knowing it.
+// Distractors of the same part of speech are ranked by how close their gloss is
+// in word count, so a bare noun takes bare nouns first.
+function glossShape(ar: string): number {
+    return (ar || '').trim().split(/\s+/).filter(Boolean).length;
+}
+
 export function sameShape(pool: Word[], w: Word, n: number, met?: Word[]): Word[] {
     const same = pool.filter((x) => x.id !== w.id && x.pos === w.pos);
     // A unit of 44 words may hold only one word of a part of speech, and then
@@ -35,7 +44,10 @@ export function sameShape(pool: Word[], w: Word, n: number, met?: Word[]): Word[
     // never seen is a first impression we would be spoiling.
     const outside = (met || []).filter((x) => x.id !== w.id && x.pos === w.pos && !same.some((y) => y.id === x.id));
     const rest = pool.filter((x) => x.id !== w.id && x.pos !== w.pos);
-    return same.concat(outside, rest).slice(0, n);
+    const target = glossShape(w.ar);
+    const byShape = (xs: Word[]) =>
+        xs.slice().sort((a, b) => Math.abs(glossShape(a.ar) - target) - Math.abs(glossShape(b.ar) - target));
+    return byShape(same).concat(byShape(outside), rest).slice(0, n);
 }
 
 // The words a learner has met by the time he reaches this unit: this unit and
