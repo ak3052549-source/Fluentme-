@@ -348,6 +348,7 @@ body { background: var(--ds-page); }
 /* ---------- listening ---------- */
 .fm-dlgcard { display: flex; flex-direction: column; gap: 4px; text-align: start; width: 100%; cursor: pointer; font-family: inherit; }
 .fm-scene { margin-top: 0; }
+.fm-lines { display: flex; flex-direction: column; margin-top: 14px; }
 .fm-line { display: flex; gap: 8px; padding: 7px 0; border-top: 1px solid var(--line2); }
 .fm-line:first-child { border-top: 0; }
 .fm-line-on { background: var(--saffron-s); border-radius: 10px; }

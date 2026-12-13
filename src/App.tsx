@@ -8,6 +8,7 @@ import { Topics } from './Topics';
 import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
 import { GrammarRun } from './GrammarRun';
 import { UnitExam } from './UnitExam';
+import { UnitTalk } from './UnitTalk';
 import { UNIT_DIALOGUE } from './pathmap';
 import { load, save, touchDay, markWord, Progress, persists, today, dayKey } from './progress';
 import { DEMO, seeded } from './demo';
@@ -38,6 +39,7 @@ export function App() {
     const [grammarId, setGrammarId] = useState<string | null>(null);
     const [examUnit, setExamUnit] = useState<string | null>(null);
     const [unitDone, setUnitDone] = useState<string | null>(null);
+    const [talkUnit, setTalkUnit] = useState<string | null>(null);
     const [lesson, setLesson] = useState<Lesson | null>(() => {
         if (DEMO !== 'celebrate') return null;
         const all = buildLessons();
@@ -162,57 +164,86 @@ export function App() {
         );
     }
 
+    // A unit's grammar, its conversation and its exam open over the path, so they
+    // are rendered here rather than inside any one screen.
+    const overlays = (
+        <>
+            {grammarId && (
+                <FileCard>
+                    <GrammarRun
+                        pointId={grammarId}
+                        onExit={() => setGrammarId(null)}
+                        onFinish={(ok) => {
+                            const np = recordAnswer(p, 'grammar', grammarId, ok, today());
+                            commit({ ...np, steps: { ...np.steps, [grammarId]: 1 } });
+                            setGrammarId(null);
+                        }}
+                    />
+                </FileCard>
+            )}
+            {examUnit && (
+                <FileCard>
+                    <UnitExam
+                        unitId={examUnit}
+                        onExit={() => setExamUnit(null)}
+                        onDone={(passed) => {
+                            const u = examUnit;
+                            setExamUnit(null);
+                            if (!passed || !u) return;
+                            commit({ ...p, units: { ...p.units, [u]: { passed: true, day: today() } } });
+                            setUnitDone(u);
+                        }}
+                    />
+                </FileCard>
+            )}
+            {talkUnit && UNIT_DIALOGUE[talkUnit] && (
+                <FileCard>
+                    <UnitTalk
+                        dialogueId={UNIT_DIALOGUE[talkUnit]}
+                        unitTitle={(D.units.find((u: any) => u.id === talkUnit) || {}).title_ar || ''}
+                        onExit={() => setTalkUnit(null)}
+                        onPass={() => {
+                            const u = talkUnit;
+                            setTalkUnit(null);
+                            if (!u) return;
+                            commit({ ...p, steps: { ...p.steps, [convKey(u)]: 1 } });
+                        }}
+                    />
+                </FileCard>
+            )}
+            {unitDone && (
+                <FileCard>
+                    <div className="fm-screen fm-fill">
+                        <div className="fm-body">
+                            <div className="fm-bigcard fm-center">
+                                <div className="fm-big" style={{ color: 'var(--sage)' }}><Icon name="star" /></div>
+                                <h2 className="fm-bigh">أتممت وحدة {D.units.find((u: any) => u.id === unitDone)?.title_ar}</h2>
+                                <p className="fm-dim">
+                                    {(() => {
+                                        const i = D.units.findIndex((u: any) => u.id === unitDone);
+                                        const nx = D.units[i + 1];
+                                        return nx ? 'فتحت وحدة ' + nx.title_ar : 'فتح امتحان المستوى';
+                                    })()}
+                                </p>
+                                <button type="button" className="fm-cta" onClick={() => setUnitDone(null)}>تابع</button>
+                            </div>
+                        </div>
+                    </div>
+                </FileCard>
+            )}
+        </>
+    );
+
+    // A grammar point, a conversation or a unit exam opens over whatever screen
+    // the learner came from, so it replaces the screen rather than sitting below it.
+    if (grammarId || examUnit || talkUnit || unitDone) {
+        return <FileCard>{overlays}</FileCard>;
+    }
+
     if (screen !== 'home') {
         return (
             <FileCard>
-                {grammarId && (
-                    <FileCard>
-                        <GrammarRun
-                            pointId={grammarId}
-                            onExit={() => setGrammarId(null)}
-                            onFinish={(ok) => {
-                                const np = recordAnswer(p, 'grammar', grammarId, ok, today());
-                                commit({ ...np, steps: { ...np.steps, [grammarId]: 1 } });
-                                setGrammarId(null);
-                            }}
-                        />
-                    </FileCard>
-                )}
-                {examUnit && (
-                    <FileCard>
-                        <UnitExam
-                            unitId={examUnit}
-                            onExit={() => setExamUnit(null)}
-                            onDone={(passed) => {
-                                const u = examUnit;
-                                setExamUnit(null);
-                                if (!passed || !u) return;
-                                commit({ ...p, units: { ...p.units, [u]: { passed: true, day: today() } } });
-                                setUnitDone(u);
-                            }}
-                        />
-                    </FileCard>
-                )}
-                {unitDone && (
-                    <FileCard>
-                        <div className="fm-screen fm-fill">
-                            <div className="fm-body">
-                                <div className="fm-bigcard fm-center">
-                                    <div className="fm-big" style={{ color: 'var(--sage)' }}><Icon name="star" /></div>
-                                    <h2 className="fm-bigh">أتممت وحدة {D.units.find((u: any) => u.id === unitDone)?.title_ar}</h2>
-                                    <p className="fm-dim">
-                                        {(() => {
-                                            const i = D.units.findIndex((u: any) => u.id === unitDone);
-                                            const nx = D.units[i + 1];
-                                            return nx ? 'فتحت وحدة ' + nx.title_ar : 'فتح امتحان المستوى';
-                                        })()}
-                                    </p>
-                                    <button type="button" className="fm-cta" onClick={() => setUnitDone(null)}>تابع</button>
-                                </div>
-                            </div>
-                        </div>
-                    </FileCard>
-                )}
+                {overlays}
                 {screen === 'library' && (
                     <Library
                         onExit={home}
@@ -390,10 +421,7 @@ export function App() {
                                                 type="button"
                                                 className={'fm-step' + (gOk ? '' : ' fm-step-off') + (convDone(uId) ? ' fm-step-done' : '')}
                                                 disabled={!gOk}
-                                                onClick={() => {
-                                                    commit({ ...p, steps: { ...p.steps, [convKey(uId)]: 1 } });
-                                                    setScreen('listening');
-                                                }}
+                                                onClick={() => setTalkUnit(uId)}
                                             >
                                                 {convDone(uId) ? <Icon name="check" /> : <Icon name="speaker" />} المحادثة
                                             </button>
