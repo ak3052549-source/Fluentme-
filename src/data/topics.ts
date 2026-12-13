@@ -566,5 +566,126 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "I sleep seven hours every night.",
         "ex_ar": "أنام سبع ساعات كل ليلة.",
         "src": "added"
+    },
+    {
+        "id": "T18-1",
+        "unit": null,
+        "topic": "T18",
+        "en": "address",
+        "ar": "عنوان",
+        "pos": "اسم",
+        "ex_en": "What is your address?",
+        "ex_ar": "ما عنوانك؟",
+        "src": "added"
+    },
+    {
+        "id": "T18-2",
+        "unit": null,
+        "topic": "T18",
+        "en": "bath",
+        "ar": "حوض استحمام",
+        "pos": "اسم",
+        "ex_en": "The bath is full of hot water.",
+        "ex_ar": "حوض الاستحمام مليء بالماء الساخن.",
+        "src": "added"
+    },
+    {
+        "id": "T18-3",
+        "unit": null,
+        "topic": "T18",
+        "en": "box",
+        "ar": "صندوق",
+        "pos": "اسم",
+        "ex_en": "The books are in a box under the bed.",
+        "ex_ar": "الكتب في صندوق تحت السرير.",
+        "src": "added"
+    },
+    {
+        "id": "T18-4",
+        "unit": null,
+        "topic": "T18",
+        "en": "flat",
+        "ar": "شقة",
+        "pos": "اسم",
+        "ex_en": "My flat is on the third floor.",
+        "ex_ar": "شقتي في الطابق الثالث.",
+        "src": "added"
+    },
+    {
+        "id": "T18-5",
+        "unit": null,
+        "topic": "T18",
+        "en": "floor",
+        "ar": "أرضية",
+        "pos": "اسم",
+        "ex_en": "The floor is cold in winter.",
+        "ex_ar": "الأرضية باردة في الشتاء.",
+        "src": "added"
+    },
+    {
+        "id": "T18-6",
+        "unit": null,
+        "topic": "T18",
+        "en": "garden",
+        "ar": "حديقة",
+        "pos": "اسم",
+        "ex_en": "We drink tea in the garden.",
+        "ex_ar": "نشرب الشاي في الحديقة.",
+        "src": "added"
+    },
+    {
+        "id": "T18-7",
+        "unit": null,
+        "topic": "T18",
+        "en": "home",
+        "ar": "بيت",
+        "pos": "اسم",
+        "ex_en": "I go home at six.",
+        "ex_ar": "أذهب إلى البيت في السادسة.",
+        "src": "added"
+    },
+    {
+        "id": "T18-8",
+        "unit": null,
+        "topic": "T18",
+        "en": "picture",
+        "ar": "صورة",
+        "pos": "اسم",
+        "ex_en": "There is a picture of the sea on the wall.",
+        "ex_ar": "على الحائط صورة للبحر.",
+        "src": "added"
+    },
+    {
+        "id": "T18-9",
+        "unit": null,
+        "topic": "T18",
+        "en": "shower",
+        "ar": "دش",
+        "pos": "اسم",
+        "ex_en": "The water in the shower is very hot.",
+        "ex_ar": "الماء في الدش ساخن جدًا.",
+        "src": "added"
+    },
+    {
+        "id": "T18-10",
+        "unit": null,
+        "topic": "T18",
+        "en": "toilet",
+        "ar": "مرحاض",
+        "pos": "اسم",
+        "ex_en": "The toilet is at the end of the hall.",
+        "ex_ar": "المرحاض في نهاية الممر.",
+        "src": "added"
+    },
+    {
+        "id": "T18-11",
+        "unit": null,
+        "topic": "T18",
+        "en": "wall",
+        "ar": "حائط",
+        "pos": "اسم",
+        "ex_en": "There is a clock on the wall.",
+        "ex_ar": "على الحائط ساعة.",
+        "src": "added"
     }
 ];
