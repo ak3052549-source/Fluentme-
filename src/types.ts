@@ -47,7 +47,13 @@ export function sameShape(pool: Word[], w: Word, n: number, met?: Word[]): Word[
     const target = glossShape(w.ar);
     const byShape = (xs: Word[]) =>
         xs.slice().sort((a, b) => Math.abs(glossShape(a.ar) - target) - Math.abs(glossShape(b.ar) - target));
-    return byShape(same).concat(byShape(outside), rest).slice(0, n);
+    // The third distractor may leave the part of speech only when there is no
+    // earlier unit to take it from, which is U1 and only U1. Anywhere else an
+    // off-shape option hands the answer to a learner who knows no words, and a
+    // rule that bends once becomes the norm.
+    const hasEarlierUnit = (met || []).some((x) => x.unit !== w.unit);
+    const tail = hasEarlierUnit ? [] : byShape(rest);
+    return byShape(same).concat(byShape(outside), tail).slice(0, n);
 }
 
 // The words a learner has met by the time he reaches this unit: this unit and

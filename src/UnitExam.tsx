@@ -38,10 +38,15 @@ function buildItems(unitId: string): Item[] {
     const unitWords = WORDS.filter((w: any) => w.unit === unitId);
     const pool = unitWords.filter((w: any) => w.en && w.ar);
     const wordItems: Item[] = [];
-    const picked = shuffle(pool).slice(0, 5);
+    // A word whose unit and earlier units cannot supply three same-shape
+    // distractors is a word this exam cannot ask fairly, so the five come from
+    // the words that can. U1 has no earlier unit, so it keeps the old fallback.
+    const metWords = metBefore(unitId);
+    const fair = pool.filter((w: any) => sameShape(pool, w, 3, metWords).length >= 3);
+    const picked = shuffle(fair.length >= 5 ? fair : pool).slice(0, 5);
     for (const w of picked) {
-        const wrong = shuffle(sameShape(pool, w, 3, metBefore(unitId))).map((x: any) => x.ar);
-        if (wrong.length < 3) break;
+        const wrong = shuffle(sameShape(pool, w, 3, metWords)).map((x: any) => x.ar);
+        if (wrong.length < 3) continue;
         const options = shuffle([w.ar, ...wrong]);
         wordItems.push({
             kind: 'word',
