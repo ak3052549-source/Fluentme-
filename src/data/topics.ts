@@ -61,17 +61,127 @@ export const TOPIC_WORDS: any[] = [
         "ex_ar": "لديّ عمل كثير هذا الأسبوع.",
         "src": "added"
     },
-    {"id": "T10-1", "unit": null, "topic": "T10", "en": "flower", "ar": "زهرة", "pos": "اسم", "ex_en": "I buy flowers for my mother every Friday.", "ex_ar": "أشتري الزهور لأمي كل جمعة.", "src": "added"},
-    {"id": "T10-2", "unit": null, "topic": "T10", "en": "plant", "ar": "نبتة", "pos": "اسم", "ex_en": "This plant needs water.", "ex_ar": "هذه النبتة تحتاج ماءً.", "src": "added"},
-    {"id": "T10-3", "unit": null, "topic": "T10", "en": "rain", "ar": "مطر", "pos": "اسم", "ex_en": "It rains a lot here in winter.", "ex_ar": "تمطر كثيرًا هنا في الشتاء.", "src": "added"},
-    {"id": "T10-4", "unit": null, "topic": "T10", "en": "snow", "ar": "ثلج", "pos": "اسم", "ex_en": "I have never seen snow.", "ex_ar": "لم أرَ الثلج من قبل.", "src": "added"},
-    {"id": "T10-5", "unit": null, "topic": "T10", "en": "sun", "ar": "شمس", "pos": "اسم", "ex_en": "The sun is strong today.", "ex_ar": "الشمس قوية اليوم.", "src": "added"},
-    {"id": "T10-6", "unit": null, "topic": "T10", "en": "tree", "ar": "شجرة", "pos": "اسم", "ex_en": "There is a big tree in front of the house.", "ex_ar": "هناك شجرة كبيرة أمام المنزل.", "src": "added"},
-    {"id": "T10-7", "unit": null, "topic": "T10", "en": "weather", "ar": "طقس", "pos": "اسم", "ex_en": "The weather is nice today.", "ex_ar": "الطقس جميل اليوم.", "src": "added"},
-    {"id": "T05-1", "unit": null, "topic": "T05", "en": "adult", "ar": "بالغ", "pos": "اسم", "ex_en": "My brother is an adult now.", "ex_ar": "أخي بالغ الآن.", "src": "added"},
-    {"id": "T05-2", "unit": null, "topic": "T05", "en": "driver", "ar": "سائق", "pos": "اسم", "ex_en": "The driver stopped in front of the hotel.", "ex_ar": "توقف السائق أمام الفندق.", "src": "added"},
-    {"id": "T05-3", "unit": null, "topic": "T05", "en": "man", "ar": "رجل", "pos": "اسم", "ex_en": "A man asked me about the street.", "ex_ar": "سألني رجل عن الشارع.", "src": "added"},
-    {"id": "T05-4", "unit": null, "topic": "T05", "en": "waiter", "ar": "نادل", "pos": "اسم", "ex_en": "The waiter brought the bill.", "ex_ar": "أحضر النادل الفاتورة.", "src": "added"},
+    {
+        "id": "T10-1",
+        "unit": null,
+        "topic": "T10",
+        "en": "flower",
+        "ar": "زهرة",
+        "pos": "اسم",
+        "ex_en": "I buy flowers for my mother every Friday.",
+        "ex_ar": "أشتري الزهور لأمي كل جمعة.",
+        "src": "added"
+    },
+    {
+        "id": "T10-2",
+        "unit": null,
+        "topic": "T10",
+        "en": "plant",
+        "ar": "نبتة",
+        "pos": "اسم",
+        "ex_en": "This plant needs water.",
+        "ex_ar": "هذه النبتة تحتاج ماءً.",
+        "src": "added"
+    },
+    {
+        "id": "T10-3",
+        "unit": null,
+        "topic": "T10",
+        "en": "rain",
+        "ar": "مطر",
+        "pos": "اسم",
+        "ex_en": "It rains a lot here in winter.",
+        "ex_ar": "تمطر كثيرًا هنا في الشتاء.",
+        "src": "added"
+    },
+    {
+        "id": "T10-4",
+        "unit": null,
+        "topic": "T10",
+        "en": "snow",
+        "ar": "ثلج",
+        "pos": "اسم",
+        "ex_en": "I have never seen snow.",
+        "ex_ar": "لم أرَ الثلج من قبل.",
+        "src": "added"
+    },
+    {
+        "id": "T10-5",
+        "unit": null,
+        "topic": "T10",
+        "en": "sun",
+        "ar": "شمس",
+        "pos": "اسم",
+        "ex_en": "The sun is strong today.",
+        "ex_ar": "الشمس قوية اليوم.",
+        "src": "added"
+    },
+    {
+        "id": "T10-6",
+        "unit": null,
+        "topic": "T10",
+        "en": "tree",
+        "ar": "شجرة",
+        "pos": "اسم",
+        "ex_en": "There is a big tree in front of the house.",
+        "ex_ar": "هناك شجرة كبيرة أمام المنزل.",
+        "src": "added"
+    },
+    {
+        "id": "T10-7",
+        "unit": null,
+        "topic": "T10",
+        "en": "weather",
+        "ar": "طقس",
+        "pos": "اسم",
+        "ex_en": "The weather is nice today.",
+        "ex_ar": "الطقس جميل اليوم.",
+        "src": "added"
+    },
+    {
+        "id": "T05-1",
+        "unit": null,
+        "topic": "T05",
+        "en": "adult",
+        "ar": "بالغ",
+        "pos": "اسم",
+        "ex_en": "My brother is an adult now.",
+        "ex_ar": "أخي بالغ الآن.",
+        "src": "added"
+    },
+    {
+        "id": "T05-2",
+        "unit": null,
+        "topic": "T05",
+        "en": "driver",
+        "ar": "سائق",
+        "pos": "اسم",
+        "ex_en": "The driver stopped in front of the hotel.",
+        "ex_ar": "توقف السائق أمام الفندق.",
+        "src": "added"
+    },
+    {
+        "id": "T05-3",
+        "unit": null,
+        "topic": "T05",
+        "en": "man",
+        "ar": "رجل",
+        "pos": "اسم",
+        "ex_en": "A man asked me about the street.",
+        "ex_ar": "سألني رجل عن الشارع.",
+        "src": "added"
+    },
+    {
+        "id": "T05-4",
+        "unit": null,
+        "topic": "T05",
+        "en": "waiter",
+        "ar": "نادل",
+        "pos": "اسم",
+        "ex_en": "The waiter brought the bill.",
+        "ex_ar": "أحضر النادل الفاتورة.",
+        "src": "added"
+    },
     {
         "id": "T07-1",
         "unit": null,
@@ -2256,7 +2366,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T24",
         "en": "only",
         "ar": "فقط",
-        "pos": "حال",
+        "pos": "ظرف",
         "ex_en": "I have only one brother.",
         "ex_ar": "لدي أخ واحد فقط.",
         "src": "added"
@@ -2289,7 +2399,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T24",
         "en": "really",
         "ar": "حقًا",
-        "pos": "حال",
+        "pos": "ظرف",
         "ex_en": "I really like this song.",
         "ex_ar": "أحب هذه الأغنية حقًا.",
         "src": "added"
@@ -2355,7 +2465,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T24",
         "en": "too",
         "ar": "أيضًا",
-        "pos": "حال",
+        "pos": "ظرف",
         "ex_en": "I want to come too.",
         "ex_ar": "أريد أن آتي أيضًا.",
         "src": "added"
@@ -2366,7 +2476,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T24",
         "en": "very",
         "ar": "جدًا",
-        "pos": "حال",
+        "pos": "ظرف",
         "ex_en": "This coffee is very hot.",
         "ex_ar": "هذه القهوة حارة جدًا.",
         "src": "added"
@@ -2498,7 +2608,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T25",
         "en": "well",
         "ar": "بخير",
-        "pos": "حال",
+        "pos": "ظرف",
         "ex_en": "I am not well today.",
         "ex_ar": "لست بخير اليوم.",
         "src": "added"
@@ -2509,7 +2619,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T26",
         "en": "bye",
         "ar": "وداعًا",
-        "pos": "تعجب",
+        "pos": "تحية",
         "ex_en": "Bye, see you tomorrow.",
         "ex_ar": "وداعًا، أراك غدًا.",
         "src": "added"
@@ -2531,7 +2641,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T26",
         "en": "no",
         "ar": "لا",
-        "pos": "حال",
+        "pos": "حرف جواب",
         "ex_en": "No, thank you.",
         "ex_ar": "لا، شكرًا.",
         "src": "added"
@@ -2553,7 +2663,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T26",
         "en": "thanks",
         "ar": "شكرًا",
-        "pos": "تعجب",
+        "pos": "عبارة",
         "ex_en": "Thanks for your help.",
         "ex_ar": "شكرًا على مساعدتك.",
         "src": "added"
@@ -2564,7 +2674,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T26",
         "en": "yes",
         "ar": "نعم",
-        "pos": "حال",
+        "pos": "حرف جواب",
         "ex_en": "Yes, I would like some tea.",
         "ex_ar": "نعم، أريد بعض الشاي.",
         "src": "added"
@@ -2938,7 +3048,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "past",
         "ar": "بعد",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "It is ten past seven.",
         "ex_ar": "الساعة السابعة وعشر دقائق.",
         "src": "added"
@@ -2949,7 +3059,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "after",
         "ar": "بعد",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "I call you after dinner.",
         "ex_ar": "أهاتفك بعد العشاء.",
         "src": "added"
@@ -2960,7 +3070,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "before",
         "ar": "قبل",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "I wash my hands before lunch.",
         "ex_ar": "أغسل يدي قبل الغداء.",
         "src": "added"
@@ -2982,7 +3092,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "always",
         "ar": "دائمًا",
-        "pos": "حال",
+        "pos": "ظرف زمان",
         "ex_en": "I always drink tea in the morning.",
         "ex_ar": "أشرب الشاي دائمًا في الصباح.",
         "src": "added"
@@ -2993,7 +3103,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "never",
         "ar": "أبدًا",
-        "pos": "حال",
+        "pos": "ظرف زمان",
         "ex_en": "I never drink coffee at night.",
         "ex_ar": "لا أشرب القهوة أبدًا في الليل.",
         "src": "added"
@@ -3004,7 +3114,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "now",
         "ar": "الآن",
-        "pos": "حال",
+        "pos": "ظرف زمان",
         "ex_en": "I am busy now.",
         "ex_ar": "أنا مشغول الآن.",
         "src": "added"
@@ -3015,7 +3125,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "often",
         "ar": "غالبًا",
-        "pos": "حال",
+        "pos": "ظرف زمان",
         "ex_en": "I often walk to work.",
         "ex_ar": "أمشي إلى العمل غالبًا.",
         "src": "added"
@@ -3026,7 +3136,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "sometimes",
         "ar": "أحيانًا",
-        "pos": "حال",
+        "pos": "ظرف زمان",
         "ex_en": "I sometimes study at night.",
         "ex_ar": "أدرس أحيانًا في الليل.",
         "src": "added"
@@ -3037,7 +3147,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "soon",
         "ar": "قريبًا",
-        "pos": "حال",
+        "pos": "ظرف زمان",
         "ex_en": "I will see you soon.",
         "ex_ar": "سأراك قريبًا.",
         "src": "added"
@@ -3059,7 +3169,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "later",
         "ar": "لاحقًا",
-        "pos": "حال",
+        "pos": "ظرف زمان",
         "ex_en": "I will call you later.",
         "ex_ar": "سأهاتفك لاحقًا.",
         "src": "added"
@@ -3070,7 +3180,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "tonight",
         "ar": "هذه الليلة",
-        "pos": "حال",
+        "pos": "ظرف زمان",
         "ex_en": "I am free tonight.",
         "ex_ar": "أنا متفرغ هذه الليلة.",
         "src": "added"
@@ -3125,7 +3235,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "o'clock",
         "ar": "تمامًا",
-        "pos": "حال",
+        "pos": "ظرف زمان",
         "ex_en": "I leave at seven o'clock.",
         "ex_ar": "أغادر في السابعة تمامًا.",
         "src": "added"
@@ -3345,7 +3455,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "in",
         "ar": "في",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "My keys are in my bag.",
         "ex_ar": "مفاتيحي في حقيبتي.",
         "src": "added"
@@ -3356,7 +3466,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "on",
         "ar": "على",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "The cup is on the table.",
         "ex_ar": "الكوب على الطاولة.",
         "src": "added"
@@ -3367,7 +3477,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "under",
         "ar": "تحت",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "The cat is under the chair.",
         "ex_ar": "القطة تحت الكرسي.",
         "src": "added"
@@ -3378,7 +3488,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "behind",
         "ar": "خلف",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "The garden is behind the house.",
         "ex_ar": "الحديقة خلف البيت.",
         "src": "added"
@@ -3389,7 +3499,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "between",
         "ar": "بين",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "The bank is between the shop and the school.",
         "ex_ar": "المصرف بين المتجر والمدرسة.",
         "src": "added"
@@ -3400,7 +3510,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "above",
         "ar": "فوق",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "The picture is above the door.",
         "ex_ar": "الصورة فوق الباب.",
         "src": "added"
@@ -3411,7 +3521,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "below",
         "ar": "تحت",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "The flat is below ours.",
         "ex_ar": "الشقة تحت شقتنا.",
         "src": "added"
@@ -3422,7 +3532,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "about",
         "ar": "عن",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "We talk about work.",
         "ex_ar": "نتحدث عن العمل.",
         "src": "added"
@@ -3444,7 +3554,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "also",
         "ar": "أيضًا",
-        "pos": "حال",
+        "pos": "ظرف",
         "ex_en": "I also want some tea.",
         "ex_ar": "أريد بعض الشاي أيضًا.",
         "src": "added"
@@ -3455,7 +3565,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "an",
         "ar": "أداة تنكير",
-        "pos": "أداة",
+        "pos": "أداة تعريف",
         "ex_en": "I need an umbrella.",
         "ex_ar": "أحتاج مظلة.",
         "src": "added"
@@ -3466,7 +3576,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "and",
         "ar": "و",
-        "pos": "حرف",
+        "pos": "حرف عطف",
         "ex_en": "I like tea and coffee.",
         "ex_ar": "أحب الشاي والقهوة.",
         "src": "added"
@@ -3488,7 +3598,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "as",
         "ar": "كـ",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "She works as a teacher.",
         "ex_ar": "تعمل كمدرسة.",
         "src": "added"
@@ -3499,7 +3609,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "at",
         "ar": "في",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "I am at home now.",
         "ex_ar": "أنا في البيت الآن.",
         "src": "added"
@@ -3510,7 +3620,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "because",
         "ar": "لأن",
-        "pos": "حرف",
+        "pos": "حرف ربط",
         "ex_en": "I am late because the bus was slow.",
         "ex_ar": "أنا متأخر لأن الحافلة كانت بطيئة.",
         "src": "added"
@@ -3532,7 +3642,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "but",
         "ar": "لكن",
-        "pos": "حرف",
+        "pos": "حرف عطف",
         "ex_en": "I am tired but happy.",
         "ex_ar": "أنا متعب لكن سعيد.",
         "src": "added"
@@ -3554,7 +3664,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "down",
         "ar": "أسفل",
-        "pos": "حال",
+        "pos": "ظرف اتجاه",
         "ex_en": "Please sit down.",
         "ex_ar": "اجلس من فضلك.",
         "src": "added"
@@ -3587,7 +3697,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "for",
         "ar": "لـ",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "This gift is for you.",
         "ex_ar": "هذه الهدية لك.",
         "src": "added"
@@ -3653,7 +3763,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "into",
         "ar": "إلى داخل",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "I go into the kitchen.",
         "ex_ar": "أدخل إلى المطبخ.",
         "src": "added"
@@ -3708,7 +3818,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "more",
         "ar": "أكثر",
-        "pos": "حال",
+        "pos": "ظرف",
         "ex_en": "I need more time.",
         "ex_ar": "أحتاج وقتًا أكثر.",
         "src": "added"
@@ -3752,7 +3862,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "not",
         "ar": "لا",
-        "pos": "حال",
+        "pos": "حرف نفي",
         "ex_en": "I am not ready.",
         "ex_ar": "أنا لست مستعدًا.",
         "src": "added"
@@ -3763,7 +3873,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "of",
         "ar": "من",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "This is a cup of tea.",
         "ex_ar": "هذا كوب من الشاي.",
         "src": "added"
@@ -3774,7 +3884,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "or",
         "ar": "أو",
-        "pos": "حرف",
+        "pos": "حرف عطف",
         "ex_en": "Do you want tea or coffee?",
         "ex_ar": "أتريد شايًا أم قهوة؟",
         "src": "added"
@@ -3829,7 +3939,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "than",
         "ar": "من",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "My brother is older than me.",
         "ex_ar": "أخي أكبر مني.",
         "src": "added"
@@ -3851,7 +3961,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "the",
         "ar": "أداة تعريف",
-        "pos": "أداة",
+        "pos": "أداة تعريف",
         "ex_en": "The bus is late.",
         "ex_ar": "الحافلة متأخرة.",
         "src": "added"
@@ -3917,7 +4027,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "to",
         "ar": "إلى",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "I go to work at eight.",
         "ex_ar": "أذهب إلى العمل في الثامنة.",
         "src": "added"
@@ -3928,7 +4038,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "together",
         "ar": "معًا",
-        "pos": "حال",
+        "pos": "ظرف",
         "ex_en": "We study together.",
         "ex_ar": "ندرس معًا.",
         "src": "added"
@@ -3939,7 +4049,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "up",
         "ar": "أعلى",
-        "pos": "حال",
+        "pos": "ظرف اتجاه",
         "ex_en": "Please stand up.",
         "ex_ar": "قف من فضلك.",
         "src": "added"
@@ -3972,7 +4082,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "what",
         "ar": "ماذا",
-        "pos": "ضمير",
+        "pos": "أداة سؤال",
         "ex_en": "What do you want?",
         "ex_ar": "ماذا تريد؟",
         "src": "added"
@@ -3983,7 +4093,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "when",
         "ar": "متى",
-        "pos": "ضمير",
+        "pos": "أداة سؤال",
         "ex_en": "When do you get up?",
         "ex_ar": "متى تستيقظ؟",
         "src": "added"
@@ -3994,7 +4104,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "which",
         "ar": "أي",
-        "pos": "ضمير",
+        "pos": "أداة سؤال",
         "ex_en": "Which bus goes to the centre?",
         "ex_ar": "أي حافلة تذهب إلى المركز؟",
         "src": "added"
@@ -4005,7 +4115,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "who",
         "ar": "من",
-        "pos": "ضمير",
+        "pos": "أداة سؤال",
         "ex_en": "Who is that man?",
         "ex_ar": "من ذلك الرجل؟",
         "src": "added"
@@ -4027,7 +4137,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "with",
         "ar": "مع",
-        "pos": "حرف",
+        "pos": "حرف جر",
         "ex_en": "I go with my sister.",
         "ex_ar": "أذهب مع أختي.",
         "src": "added"

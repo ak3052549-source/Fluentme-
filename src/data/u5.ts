@@ -206,7 +206,7 @@ export const U5: any[] = [
         "unit": "U5",
         "en": "outside",
         "ar": "في الخارج",
-        "pos": "ظرف",
+        "pos": "ظرف مكان",
         "ex_en": "The children are outside.",
         "ex_ar": "الأطفال في الخارج.",
         "src": "book p96",

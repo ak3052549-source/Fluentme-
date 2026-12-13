@@ -4,17 +4,6 @@
 // learner's device is keyed by it.
 export const U3: any[] = [
     {
-        "id": "U3-1",
-        "unit": "U3",
-        "en": "one, two, three",
-        "ar": "واحد، اثنان، ثلاثة",
-        "pos": "عدد",
-        "ex_en": "I have two brothers and three sisters.",
-        "ex_ar": "لديّ أخوان وثلاث أخوات.",
-        "src": "book p7",
-        "section": "U3S1"
-    },
-    {
         "id": "U3-2",
         "unit": "U3",
         "en": "ten",
@@ -195,7 +184,7 @@ export const U3: any[] = [
         "unit": "U3",
         "en": "today",
         "ar": "اليوم",
-        "pos": "ظرف",
+        "pos": "ظرف زمان",
         "ex_en": "Today is Sunday.",
         "ex_ar": "اليوم هو الأحد.",
         "src": "added",
@@ -206,7 +195,7 @@ export const U3: any[] = [
         "unit": "U3",
         "en": "tomorrow",
         "ar": "غدًا",
-        "pos": "ظرف",
+        "pos": "ظرف زمان",
         "ex_en": "See you tomorrow.",
         "ex_ar": "أراك غدًا.",
         "src": "added",
@@ -217,21 +206,10 @@ export const U3: any[] = [
         "unit": "U3",
         "en": "yesterday",
         "ar": "أمس",
-        "pos": "ظرف",
+        "pos": "ظرف زمان",
         "ex_en": "Yesterday I was at home.",
         "ex_ar": "أمس كنت في البيت.",
         "src": "added",
-        "section": "U3S3"
-    },
-    {
-        "id": "U3-21",
-        "unit": "U3",
-        "en": "Sunday, Monday",
-        "ar": "الأحد، الاثنين",
-        "pos": "اسم",
-        "ex_en": "The shop opens on Monday.",
-        "ex_ar": "المحل يفتح يوم الاثنين.",
-        "src": "book p12",
         "section": "U3S3"
     },
     {

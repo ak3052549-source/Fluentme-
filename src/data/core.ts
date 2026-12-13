@@ -8,7 +8,7 @@ export const CORE: any = {
     "source_book": "الانجليزية بدون معلم - محسة الجبالي (151 صفحة)",
     "counts": {
         "units": 8,
-        "vocab": 542,
+        "vocab": 540,
         "grammar": 9,
         "phrases": 26,
         "dialogues": 43,
@@ -3870,7 +3870,6 @@ export const CORE: any = {
             "goal_ar": "تقول الساعة والتاريخ والثمن، وتسأل عن الوقت والموعد.",
             "book_ref": "book p7-13",
             "vocab_ids": [
-                "U3-1",
                 "U3-2",
                 "U3-3",
                 "U3-4",
@@ -3890,7 +3889,6 @@ export const CORE: any = {
                 "U3-18",
                 "U3-19",
                 "U3-20",
-                "U3-21",
                 "U3-22"
             ],
             "sections": [
@@ -3898,7 +3896,6 @@ export const CORE: any = {
                     "id": "U3S1",
                     "title_ar": "الأعداد والنقود",
                     "vocab_ids": [
-                        "U3-1",
                         "U3-2",
                         "U3-3",
                         "U3-4",
@@ -3930,7 +3927,6 @@ export const CORE: any = {
                         "U3-18",
                         "U3-19",
                         "U3-20",
-                        "U3-21",
                         "U3-22"
                     ]
                 }
