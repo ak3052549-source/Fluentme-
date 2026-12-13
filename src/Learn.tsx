@@ -233,7 +233,7 @@ export function Review({
         return (
             <GrammarRun
                 pointId={gram.id}
-                onExit={onExit}
+                onExit={() => setI(i + 1)}
                 onFinish={(good, score, total) => {
                     onGrade(card as string, good ? 'good' : 'again');
                     setOk(ok + (good ? 1 : 0));
