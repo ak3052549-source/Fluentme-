@@ -148,5 +148,60 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "The farmer keeps cows and pigs.",
         "ex_ar": "المزارع يربي أبقارًا وخنازير.",
         "src": "added"
+    },
+    {
+        "id": "T14-1",
+        "unit": null,
+        "topic": "T14",
+        "en": "baby",
+        "ar": "طفل رضيع",
+        "pos": "اسم",
+        "ex_en": "The baby sleeps for most of the day.",
+        "ex_ar": "ينام الرضيع معظم النهار.",
+        "src": "added"
+    },
+    {
+        "id": "T14-2",
+        "unit": null,
+        "topic": "T14",
+        "en": "boy",
+        "ar": "ولد",
+        "pos": "اسم",
+        "ex_en": "The boy next door plays football every evening.",
+        "ex_ar": "يلعب الولد المجاور كرة القدم كل مساء.",
+        "src": "added"
+    },
+    {
+        "id": "T14-3",
+        "unit": null,
+        "topic": "T14",
+        "en": "girl",
+        "ar": "بنت",
+        "pos": "اسم",
+        "ex_en": "A girl in my class speaks three languages.",
+        "ex_ar": "تتحدث بنت في صفي ثلاث لغات.",
+        "src": "added"
+    },
+    {
+        "id": "T14-4",
+        "unit": null,
+        "topic": "T14",
+        "en": "mum",
+        "ar": "أمي",
+        "pos": "اسم",
+        "ex_en": "I call my mum every Sunday.",
+        "ex_ar": "أتصل بأمي كل يوم أحد.",
+        "src": "added"
+    },
+    {
+        "id": "T14-5",
+        "unit": null,
+        "topic": "T14",
+        "en": "parent",
+        "ar": "أحد الوالدين",
+        "pos": "اسم",
+        "ex_en": "Every parent needs some time to rest.",
+        "ex_ar": "كل أب أو أم يحتاج إلى وقت للراحة.",
+        "src": "added"
     }
 ];

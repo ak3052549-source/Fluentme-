@@ -393,7 +393,7 @@ const ART: Record<string, string> = {
 // Words with no honest picture: the meaning is a feeling or a judgement, and
 // any drawing would say something else. They get a word-only tile that still
 // carries the English word, the Arabic and the audio.
-export const TEXT_ONLY = new Set<string>(['T07-1', 'T05-1', 'T10-7', 'U5-20', 'U4-21', 'U2-3', 'U2-4', 'U2-7', 'U2-8', 'U2-9', 'U2-10', 'U2-13', 'U2-17', 'U2-19', 'U1-1', 'U1-2', 'U1-6', 'U1-7', 'U1-8', 'U1-9', 'U1-14', 'U1-15', 'U1-16', 'U1-17', 'U3-3', 'U3-4', 'U3-9', 'U3-13', 'U3-14', 'U3-15', 'U3-16', 'U3-17', 'U3-18', 'U3-19', 'U3-20', 'U3-21', 'U3-22', 'U6-13', 'U6-14', 'U6-17', 'U7-6', 'U7-8', 'U7-12', 'U7-13', 'U7-14', 'U7-15', 'U7-16', 'U7-18']);
+export const TEXT_ONLY = new Set<string>(['T14-1', 'T14-2', 'T14-3', 'T14-4', 'T14-5', 'T07-1', 'T05-1', 'T10-7', 'U5-20', 'U4-21', 'U2-3', 'U2-4', 'U2-7', 'U2-8', 'U2-9', 'U2-10', 'U2-13', 'U2-17', 'U2-19', 'U1-1', 'U1-2', 'U1-6', 'U1-7', 'U1-8', 'U1-9', 'U1-14', 'U1-15', 'U1-16', 'U1-17', 'U3-3', 'U3-4', 'U3-9', 'U3-13', 'U3-14', 'U3-15', 'U3-16', 'U3-17', 'U3-18', 'U3-19', 'U3-20', 'U3-21', 'U3-22', 'U6-13', 'U6-14', 'U6-17', 'U7-6', 'U7-8', 'U7-12', 'U7-13', 'U7-14', 'U7-15', 'U7-16', 'U7-18']);
 
 // A merged headword keeps its own id in old data, so every lookup goes through
 // the alias map before it reaches the drawings.
