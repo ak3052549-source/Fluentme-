@@ -4174,5 +4174,53 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "Your bag is here.",
         "ex_ar": "حقيبتك هنا.",
         "src": "added"
+    },
+    {
+        "id": "T28-63",
+        "unit": null,
+        "en": "ten",
+        "ar": "عشرة",
+        "pos": "عدد",
+        "ex_en": "It costs ten dollars.",
+        "ex_ar": "ثمنه عشرة دولارات.",
+        "src": "book p7",
+        "section": "U3S1",
+        "topic": "T28"
+    },
+    {
+        "id": "T28-64",
+        "unit": null,
+        "en": "hundred",
+        "ar": "مئة",
+        "pos": "عدد",
+        "ex_en": "Two hundred people came.",
+        "ex_ar": "حضر مئتا شخص.",
+        "src": "book p8",
+        "section": "U3S1",
+        "topic": "T28"
+    },
+    {
+        "id": "T28-65",
+        "unit": null,
+        "en": "thousand",
+        "ar": "ألف",
+        "pos": "عدد",
+        "ex_en": "It costs a thousand dollars.",
+        "ex_ar": "ثمنه ألف دولار.",
+        "src": "book p8",
+        "section": "U3S1",
+        "topic": "T28"
+    },
+    {
+        "id": "T28-66",
+        "unit": null,
+        "en": "Friday",
+        "ar": "الجمعة",
+        "pos": "اسم",
+        "ex_en": "Friday is my day off.",
+        "ex_ar": "الجمعة يوم راحتي.",
+        "src": "book p12",
+        "section": "U3S3",
+        "topic": "T28"
     }
 ];

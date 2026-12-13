@@ -22,7 +22,11 @@ import { U8 } from './u8';
 export const ALIAS: Record<string, string> = {
     "U8-7": "U1-18",
     "U3-1": "T28-4",
-    "U3-21": "T28-50"
+    "U3-21": "T28-50",
+    "U3-2": "T28-63",
+    "U3-3": "T28-64",
+    "U3-4": "T28-65",
+    "U3-22": "T28-66"
 };
 
 const UNITS = [

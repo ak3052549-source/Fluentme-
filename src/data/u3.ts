@@ -4,39 +4,6 @@
 // learner's device is keyed by it.
 export const U3: any[] = [
     {
-        "id": "U3-2",
-        "unit": "U3",
-        "en": "ten",
-        "ar": "عشرة",
-        "pos": "عدد",
-        "ex_en": "It costs ten dollars.",
-        "ex_ar": "ثمنه عشرة دولارات.",
-        "src": "book p7",
-        "section": "U3S1"
-    },
-    {
-        "id": "U3-3",
-        "unit": "U3",
-        "en": "hundred",
-        "ar": "مئة",
-        "pos": "عدد",
-        "ex_en": "Two hundred people came.",
-        "ex_ar": "حضر مئتا شخص.",
-        "src": "book p8",
-        "section": "U3S1"
-    },
-    {
-        "id": "U3-4",
-        "unit": "U3",
-        "en": "thousand",
-        "ar": "ألف",
-        "pos": "عدد",
-        "ex_en": "It costs a thousand dollars.",
-        "ex_ar": "ثمنه ألف دولار.",
-        "src": "book p8",
-        "section": "U3S1"
-    },
-    {
         "id": "U3-5",
         "unit": "U3",
         "en": "money",
@@ -210,17 +177,6 @@ export const U3: any[] = [
         "ex_en": "Yesterday I was at home.",
         "ex_ar": "أمس كنت في البيت.",
         "src": "added",
-        "section": "U3S3"
-    },
-    {
-        "id": "U3-22",
-        "unit": "U3",
-        "en": "Friday",
-        "ar": "الجمعة",
-        "pos": "اسم",
-        "ex_en": "Friday is my day off.",
-        "ex_ar": "الجمعة يوم راحتي.",
-        "src": "book p12",
         "section": "U3S3"
     }
 ];

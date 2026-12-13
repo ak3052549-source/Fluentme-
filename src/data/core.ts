@@ -3865,14 +3865,11 @@ export const CORE: any = {
         },
         {
             "id": "U3",
-            "title_ar": "الأرقام والوقت والأيام",
-            "title_en": "Numbers, time and days",
+            "title_ar": "الوقت والمال",
+            "title_en": "Time and money",
             "goal_ar": "تقول الساعة والتاريخ والثمن، وتسأل عن الوقت والموعد.",
             "book_ref": "book p7-13",
             "vocab_ids": [
-                "U3-2",
-                "U3-3",
-                "U3-4",
                 "U3-5",
                 "U3-6",
                 "U3-7",
@@ -3888,17 +3885,13 @@ export const CORE: any = {
                 "U3-17",
                 "U3-18",
                 "U3-19",
-                "U3-20",
-                "U3-22"
+                "U3-20"
             ],
             "sections": [
                 {
                     "id": "U3S1",
-                    "title_ar": "الأعداد والنقود",
+                    "title_ar": "النقود والسعر",
                     "vocab_ids": [
-                        "U3-2",
-                        "U3-3",
-                        "U3-4",
                         "U3-5",
                         "U3-6"
                     ]
@@ -3918,7 +3911,7 @@ export const CORE: any = {
                 },
                 {
                     "id": "U3S3",
-                    "title_ar": "أوقات اليوم والأيام",
+                    "title_ar": "أوقات اليوم",
                     "vocab_ids": [
                         "U3-14",
                         "U3-15",
@@ -3926,8 +3919,7 @@ export const CORE: any = {
                         "U3-17",
                         "U3-18",
                         "U3-19",
-                        "U3-20",
-                        "U3-22"
+                        "U3-20"
                     ]
                 }
             ]
@@ -4699,8 +4691,8 @@ export const CORE: any = {
         },
         {
             "id": "T28",
-            "title_ar": "الأرقام والوقت",
-            "title_en": "numbers and time",
+            "title_ar": "الأرقام والوقت والأيام والشهور",
+            "title_en": "numbers, time, days and months",
             "vocab_ids": [
                 "T28-1",
                 "T28-2",
@@ -4714,6 +4706,7 @@ export const CORE: any = {
                 "T28-10",
                 "T28-11",
                 "T28-12",
+                "T28-63",
                 "T28-13",
                 "T28-14",
                 "T28-15",
@@ -4723,6 +4716,8 @@ export const CORE: any = {
                 "T28-19",
                 "T28-20",
                 "T28-21",
+                "T28-64",
+                "T28-65",
                 "T28-22",
                 "T28-23",
                 "T28-24",
@@ -4750,6 +4745,7 @@ export const CORE: any = {
                 "T28-46",
                 "T28-47",
                 "T28-48",
+                "T28-66",
                 "T28-49",
                 "T28-50",
                 "T28-51",
