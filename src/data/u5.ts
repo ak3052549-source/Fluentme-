@@ -130,8 +130,8 @@ export const U5: any[] = [
         "en": "key",
         "ar": "مفتاح",
         "pos": "اسم",
-        "ex_en": "I lost my keys.",
-        "ex_ar": "أضعت مفاتيحي.",
+        "ex_en": "I lost my key.",
+        "ex_ar": "أضعت مفتاحي.",
         "src": "book p69",
         "section": "U5S2"
     },
@@ -153,7 +153,7 @@ export const U5: any[] = [
         "ar": "ضوء / مصباح",
         "pos": "اسم",
         "ex_en": "Please turn on the light.",
-        "ex_ar": "أشعل الضوء، من فضلك.",
+        "ex_ar": "أضئ المصباح، من فضلك.",
         "src": "added",
         "section": "U5S2"
     },
@@ -161,7 +161,7 @@ export const U5: any[] = [
         "id": "U5-15",
         "unit": "U5",
         "en": "clean",
-        "ar": "ينظّف / نظيف",
+        "ar": "ينظّف",
         "pos": "فعل",
         "ex_en": "I clean my room on Friday.",
         "ex_ar": "أنظّف غرفتي يوم الجمعة.",
