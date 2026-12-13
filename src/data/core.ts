@@ -42,7 +42,7 @@ export const CORE: any = {
                     "example": "my / your / his / her / its / our / their"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: بعد حرف الجر نستخدم ضمير المفعول. لا نقول with I، بل with me. ولا نقول a friend of me، بل a friend of mine.",
+            "common_mistake_ar": "بعد حرف الجر نستخدم ضمير المفعول.\nالخطأ|with I\nالصواب|with me",
             "example": "This is my friend. She is a teacher. I live with her. That book is mine.",
             "quiz_ids": [
                 "Q61",
@@ -76,7 +76,7 @@ export const CORE: any = {
                     "example": "I'm / he's / she's / it's / we're / they're / isn't / aren't"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: نسيان الفعل مع الصفة أو الاسم. لا نقول She tired، بل She is tired. ولا نقول I have twenty years، بل I am twenty years old.",
+            "common_mistake_ar": "نسيان الفعل مع الصفة أو الاسم.\nالخطأ|She tired\nالصواب|She is tired",
             "example": "I am from Canada. My friend is a doctor. We are at home.",
             "quiz_ids": [
                 "Q3",
@@ -110,7 +110,7 @@ export const CORE: any = {
                     "example": "I like coffee. / Cats are nice."
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: a مع كلمات تبدأ بحرف متحرك في النطق فقط. نقول an hour (لأن h صامتة) و a university (لأنها تُنطق «يو»).",
+            "common_mistake_ar": "حرف a قبل صوت ساكن، و an قبل صوت متحرك\nالخطأ|a hour\nالصواب|an hour",
             "example": "I want to buy an umbrella. Have you got a pen? The pen on the table is mine.",
             "quiz_ids": [
                 "Q64",
@@ -148,7 +148,7 @@ export const CORE: any = {
                     "example": "child → children / man → men / woman → women / person → people"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: this مع الجمع. لا نقول This are my books، بل These are my books. ونستخدم is مع المفرد و are مع الجمع.",
+            "common_mistake_ar": "this مع الجمع.\nالخطأ|This are my books\nالصواب|These are my books",
             "example": "This is my phone. Those are their children. These shoes are nice.",
             "quiz_ids": [
                 "Q53",
@@ -182,7 +182,7 @@ export const CORE: any = {
                     "example": "I've got a car. / She's got a car."
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: has مع I أو have مع she. لا نقول She have، بل She has. وفي السؤال: لا نقول Does she has، بل Does she have.",
+            "common_mistake_ar": "has مع I أو have مع she.\nالخطأ|She have\nالصواب|She has",
             "example": "I have two sisters. Does he have a car? We've got a small house.",
             "quiz_ids": [
                 "Q8",
@@ -216,7 +216,7 @@ export const CORE: any = {
                     "example": "always / usually / often / sometimes / never"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: حذف s مع he/she/it، أو إضافتها بعد does. لا نقول Does he likes، بل Does he like.",
+            "common_mistake_ar": "حذف s مع he/she/it، أو إضافتها بعد does.\nالخطأ|Does he likes\nالصواب|Does he like",
             "example": "I work in a bank. She studies English every day. They don't live here. Do you speak Arabic?",
             "quiz_ids": [
                 "Q12",
@@ -252,7 +252,7 @@ export const CORE: any = {
                     "example": "run → running / make → making / lie → lying"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: نسيان الفعل المساعد. لا نقول She reading، بل She is reading. ولا نستخدم المضارع المستمر مع like و want و know عادةً.",
+            "common_mistake_ar": "نسيان الفعل المساعد.\nالخطأ|She reading\nالصواب|She is reading",
             "example": "I am learning English now. What are you doing? They are not working today.",
             "quiz_ids": [
                 "Q49",
@@ -286,7 +286,7 @@ export const CORE: any = {
                     "example": "Can I have the bill, please?"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: إضافة to أو s. لا نقول She can swims ولا She can to swim، بل She can swim.",
+            "common_mistake_ar": "إضافة to أو s.\nالخطأ|She can swims ولا She can to swim\nالصواب|She can swim",
             "example": "Can you speak English? I can't find my keys. Can I pay by card?",
             "quiz_ids": [
                 "Q38",
@@ -315,7 +315,7 @@ export const CORE: any = {
                     "example": "at night / in the morning / in the afternoon / in the evening"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: in Sunday بدل on Sunday، و in the bus stop بدل at the bus stop. وتذكّر at night لكن in the morning.",
+            "common_mistake_ar": "أيام الأسبوع تأخذ on، والمواقف تأخذ at\nالخطأ|in Sunday\nالصواب|on Sunday",
             "example": "I get up at seven in the morning. We meet on Friday. The keys are on the table.",
             "quiz_ids": [
                 "Q31",
@@ -351,7 +351,7 @@ export const CORE: any = {
                     "example": "Yes, she was. / No, she wasn't. / Yes, we were. / No, they weren't."
                 }
             ],
-            "common_mistake_ar": "I were tired: الفعل was يأتي مع I، والصواب I was tired.",
+            "common_mistake_ar": "الفعل was يأتي مع I\nالخطأ|I were tired\nالصواب|I was tired",
             "example": "I was at work yesterday. / The children were at home. / Were you sick yesterday.",
             "examples": [
                 "I was at work yesterday.",
@@ -464,7 +464,7 @@ export const CORE: any = {
                     "example": "small but clean"
                 }
             ],
-            "common_mistake_ar": "I very like it: very تصف الصفة لا الفعل، والصواب I really like it.",
+            "common_mistake_ar": "very تصف الصفة لا الفعل\nالخطأ|I very like it\nالصواب|I really like it",
             "example": "I am very tired today. / She is tired but happy. / The room is small but clean.",
             "examples": [
                 "I am very tired today.",
@@ -577,7 +577,7 @@ export const CORE: any = {
                     "example": "Yes, I am. / No, I'm not. / Yes, she is. / No, she isn't."
                 }
             ],
-            "common_mistake_ar": "Do you working?: سؤال المضارع المستمر يبدأ بـ Are، والصواب Are you working?",
+            "common_mistake_ar": "سؤال المضارع المستمر يبدأ بـ Are\nالخطأ|Do you working?\nالصواب|Are you working?",
             "example": "Are you working now? / What are you doing? / Is she eating?",
             "examples": [
                 "Are you working now?",
@@ -684,7 +684,7 @@ export const CORE: any = {
                     "example": "What does she want? / Where does he live?"
                 }
             ],
-            "common_mistake_ar": "Where you work?: السؤال في المضارع البسيط يحتاج do بعد الأداة، والصواب Where do you work?",
+            "common_mistake_ar": "السؤال في المضارع البسيط يحتاج do بعد الأداة\nالخطأ|Where you work?\nالصواب|Where do you work?",
             "example": "Where do you work? / What does she want? / When do you study?",
             "examples": [
                 "Where do you work?",
@@ -794,7 +794,7 @@ export const CORE: any = {
                     "example": "Because it was late, I went home."
                 }
             ],
-            "common_mistake_ar": "Because I was tired, so I went home: because و so تؤديان المعنى نفسه، فلا تجتمعان في جملة، والصواب Because I was tired, I went home.",
+            "common_mistake_ar": "because و so تؤديان المعنى نفسه، فلا تجتمعان في جملة\nالخطأ|Because I was tired, so I went home\nالصواب|Because I was tired, I went home",
             "example": "I am tired because I work a lot. / I study English because I want a better job.",
             "examples": [
                 "I am tired because I work a lot.",
@@ -909,7 +909,7 @@ export const CORE: any = {
                     "example": "study -> studied / carry -> carried"
                 }
             ],
-            "common_mistake_ar": "I study English yesterday: yesterday تحتاج ماضيًا، والصواب I studied English yesterday.",
+            "common_mistake_ar": "yesterday تحتاج ماضيًا\nالخطأ|I study English yesterday\nالصواب|I studied English yesterday",
             "example": "I worked at home yesterday. / She studied English last week.",
             "examples": [
                 "I worked at home yesterday.",
@@ -1028,7 +1028,7 @@ export const CORE: any = {
                     "example": "Yes, of course. / Sorry, not now."
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: بدء الطلب بـ I can. لا نقول I can have the bill، بل Can I have the bill?",
+            "common_mistake_ar": "بدء الطلب بـ I can.\nالخطأ|I can have the bill\nالصواب|Can I have the bill?",
             "example": "Can I have the bill, please? / Can you help me? / Yes, of course.",
             "examples": [
                 "Can I have the bill, please?",
@@ -1125,7 +1125,7 @@ export const CORE: any = {
                     "example": "Let's not go now."
                 }
             ],
-            "common_mistake_ar": "Let's to go: بعد let's يجيء الفعل بلا to، والصواب Let's go.",
+            "common_mistake_ar": "بعد let's يجيء الفعل بلا to\nالخطأ|Let's to go\nالصواب|Let's go",
             "example": "Let's go home. / Let's study together. / Let's take a taxi.",
             "examples": [
                 "Let's go home.",
@@ -1232,7 +1232,7 @@ export const CORE: any = {
                     "example": "You must not eat in the classroom."
                 }
             ],
-            "common_mistake_ar": "I must to study: بعد must يجيء الفعل بلا to، والصواب I must study.",
+            "common_mistake_ar": "بعد must يجيء الفعل بلا to\nالخطأ|I must to study\nالصواب|I must study",
             "example": "I must study tonight. / You must not eat in the classroom.",
             "examples": [
                 "I must study tonight.",
@@ -1344,7 +1344,7 @@ export const CORE: any = {
                     "example": "Will you come tomorrow?"
                 }
             ],
-            "common_mistake_ar": "I will to call: بعد will يجيء الفعل بلا to، والصواب I will call.",
+            "common_mistake_ar": "بعد will يجيء الفعل بلا to\nالخطأ|I will to call\nالصواب|I will call",
             "example": "I will call you tomorrow. / She will come next week.",
             "examples": [
                 "I will call you tomorrow.",
@@ -1450,7 +1450,7 @@ export const CORE: any = {
                     "example": "I am working now. / She is studying now."
                 }
             ],
-            "common_mistake_ar": "I am work every day: العادة تأخذ المضارع البسيط بلا am، والصواب I work every day.",
+            "common_mistake_ar": "العادة تأخذ المضارع البسيط بلا am\nالخطأ|I am work every day\nالصواب|I work every day",
             "example": "I work every day, but today I am working at home.",
             "examples": [
                 "I work every day, but today I am working at home.",
@@ -1562,7 +1562,7 @@ export const CORE: any = {
                     "example": "tell -> told / sit -> sat"
                 }
             ],
-            "common_mistake_ar": "I goed: ماضي go هو went، والصواب I went.",
+            "common_mistake_ar": "ماضي go هو went\nالخطأ|I goed\nالصواب|I went",
             "example": "I went home early. / I saw my friend at the station. / We had a small car last year.",
             "examples": [
                 "I went home early.",
@@ -1674,7 +1674,7 @@ export const CORE: any = {
                     "example": "did not -> didn't"
                 }
             ],
-            "common_mistake_ar": "I didn't went: بعد didn't يعود الفعل إلى المصدر، والصواب I didn't go.",
+            "common_mistake_ar": "بعد didn't يعود الفعل إلى المصدر\nالخطأ|I didn't went\nالصواب|I didn't go",
             "example": "I didn't go to work yesterday. / She didn't see the message.",
             "examples": [
                 "I didn't go to work yesterday.",
@@ -1787,7 +1787,7 @@ export const CORE: any = {
                     "example": "Yes, I did. / No, I didn't. / Yes, she did."
                 }
             ],
-            "common_mistake_ar": "Did you went?: بعد Did يعود الفعل إلى المصدر، والصواب Did you go?",
+            "common_mistake_ar": "بعد Did يعود الفعل إلى المصدر\nالخطأ|Did you went?\nالصواب|Did you go?",
             "example": "Did you go to work yesterday? / Where did you go?",
             "examples": [
                 "Did you go to work yesterday?",
@@ -1901,7 +1901,7 @@ export const CORE: any = {
                     "example": "I have nothing. / Nobody is in the office."
                 }
             ],
-            "common_mistake_ar": "I don't have nothing: نفيان في جملة واحدة خطأ، والصواب I don't have anything.",
+            "common_mistake_ar": "نفيان في جملة واحدة خطأ\nالخطأ|I don't have nothing\nالصواب|I don't have anything",
             "example": "I want something cold. / I don't have anything to say. / Nobody is in the office.",
             "examples": [
                 "I want something cold.",
@@ -2015,7 +2015,7 @@ export const CORE: any = {
                     "example": "we / you / they"
                 }
             ],
-            "common_mistake_ar": "It is my friend: الصديق شخص، والضمير المناسب له هو he، والصواب He is my friend.",
+            "common_mistake_ar": "الصديق شخص، والضمير المناسب له هو he\nالخطأ|It is my friend\nالصواب|He is my friend",
             "example": "I am a student. / She is my friend. / They are students.",
             "examples": [
                 "I am a student.",
@@ -2123,7 +2123,7 @@ export const CORE: any = {
                     "example": "I'm a student. / She's a teacher. / They're friends."
                 }
             ],
-            "common_mistake_ar": "She teacher: الجملة تحتاج فعل الكينونة is قبل الاسم، والصواب She is a teacher.",
+            "common_mistake_ar": "الجملة تحتاج فعل الكينونة is قبل الاسم\nالخطأ|She teacher\nالصواب|She is a teacher",
             "example": "I am from Canada. / She is my friend. / We are students.",
             "examples": [
                 "I am from Canada.",
@@ -2227,7 +2227,7 @@ export const CORE: any = {
                     "example": "I'm not late. / She isn't here. / They aren't students."
                 }
             ],
-            "common_mistake_ar": "I no late: النفي في جملة الكينونة يكون بـ not بعد الفعل، والصواب I am not late.",
+            "common_mistake_ar": "النفي في جملة الكينونة يكون بـ not بعد الفعل\nالخطأ|I no late\nالصواب|I am not late",
             "example": "I am not late. / She isn't a teacher. / They aren't late.",
             "examples": [
                 "I am not late.",
@@ -2331,7 +2331,7 @@ export const CORE: any = {
                     "example": "Yes, I am. / No, I'm not. / Yes, she is. / No, they aren't."
                 }
             ],
-            "common_mistake_ar": "Do you are a student: فعل الكينونة يسأل بتقديم are على الفاعل، والصواب Are you a student?",
+            "common_mistake_ar": "فعل الكينونة يسأل بتقديم are على الفاعل\nالخطأ|Do you are a student\nالصواب|Are you a student?",
             "example": "Are you a student? / Is she your friend? / Are they late?",
             "examples": [
                 "Are you a student?",
@@ -2436,7 +2436,7 @@ export const CORE: any = {
                     "example": "These are my friends. / Those are my friends."
                 }
             ],
-            "common_mistake_ar": "This are my friends: friends جمع، والجمع القريب يأخذ these، والصواب These are my friends.",
+            "common_mistake_ar": "friends جمع، والجمع القريب يأخذ these\nالخطأ|This are my friends\nالصواب|These are my friends",
             "example": "This is my friend. / These are my friends.",
             "examples": [
                 "This is my friend.",
@@ -2543,7 +2543,7 @@ export const CORE: any = {
                     "example": "family -> families"
                 }
             ],
-            "common_mistake_ar": "two brother: العدد أكثر من واحد يحتاج اسمًا في الجمع، والصواب two brothers.",
+            "common_mistake_ar": "العدد أكثر من واحد يحتاج اسمًا في الجمع\nالخطأ|two brother\nالصواب|two brothers",
             "example": "She has two brothers. / My aunt has three children.",
             "examples": [
                 "She has two brothers.",
@@ -2650,7 +2650,7 @@ export const CORE: any = {
                     "example": "cousin -> cousins"
                 }
             ],
-            "common_mistake_ar": "two childrens: كلمة children جمع في أصلها، فلا نضيف لها s، والصواب two children.",
+            "common_mistake_ar": "كلمة children جمع في أصلها، فلا نضيف لها s\nالخطأ|two childrens\nالصواب|two children",
             "example": "My aunt has three children. / The children are at home.",
             "examples": [
                 "My aunt has three children.",
@@ -2755,7 +2755,7 @@ export const CORE: any = {
                     "example": "an uncle / an aunt"
                 }
             ],
-            "common_mistake_ar": "a uncle: كلمة uncle تبدأ بصوت متحرك، فتأخذ an لا a، والصواب an uncle.",
+            "common_mistake_ar": "كلمة uncle تبدأ بصوت متحرك، فتأخذ an لا a\nالخطأ|a uncle\nالصواب|an uncle",
             "example": "She has a brother. / He has an aunt.",
             "examples": [
                 "She has a brother.",
@@ -2860,7 +2860,7 @@ export const CORE: any = {
                     "example": "my family / your brother"
                 }
             ],
-            "common_mistake_ar": "the my family: my تحدد الاسم وحدها، فلا تجتمع مع the، والصواب my family.",
+            "common_mistake_ar": "my تحدد الاسم وحدها، فلا تجتمع مع the\nالخطأ|the my family\nالصواب|my family",
             "example": "The children are at home. / The family is small.",
             "examples": [
                 "The children are at home.",
@@ -2967,7 +2967,7 @@ export const CORE: any = {
                     "example": "my friend's name / his friend's job"
                 }
             ],
-            "common_mistake_ar": "my friend name: الملكية تحتاج 's بعد الاسم، والصواب my friend's name.",
+            "common_mistake_ar": "الملكية تحتاج 's بعد الاسم\nالخطأ|my friend name\nالصواب|my friend's name",
             "example": "What is your sister's name? / His family is small.",
             "examples": [
                 "What is your sister's name?",
@@ -3074,7 +3074,7 @@ export const CORE: any = {
                     "example": "I am from Canada. / She is ten."
                 }
             ],
-            "common_mistake_ar": "Where you are from: في السؤال يتقدم الفعل على الفاعل، والصواب Where are you from?",
+            "common_mistake_ar": "في السؤال يتقدم الفعل على الفاعل\nالخطأ|Where you are from\nالصواب|Where are you from?",
             "example": "Where are you from? / How old is she?",
             "examples": [
                 "Where are you from?",
@@ -3179,7 +3179,7 @@ export const CORE: any = {
                     "example": "with me / for her / to them"
                 }
             ],
-            "common_mistake_ar": "This is for I: بعد حرف الجر نستخدم ضمير المفعول، والصواب This is for me.",
+            "common_mistake_ar": "بعد حرف الجر نستخدم ضمير المفعول\nالخطأ|This is for I\nالصواب|This is for me",
             "example": "I know him. / She helps us. / This is for her.",
             "examples": [
                 "I know him.",
@@ -3288,7 +3288,7 @@ export const CORE: any = {
                     "example": "I don't have a car. / Do you have a sister?"
                 }
             ],
-            "common_mistake_ar": "She have a brother: she تأخذ has لا have، والصواب She has a brother.",
+            "common_mistake_ar": "she تأخذ has لا have\nالخطأ|She have a brother\nالصواب|She has a brother",
             "example": "She has two brothers. / Do you have a sister?",
             "examples": [
                 "She has two brothers.",
@@ -3400,7 +3400,7 @@ export const CORE: any = {
                     "example": "How old is she? / How many brothers do you have?"
                 }
             ],
-            "common_mistake_ar": "How many old are you: السؤال عن العمر يكون بـ how old، والصواب How old are you?",
+            "common_mistake_ar": "السؤال عن العمر يكون بـ how old\nالخطأ|How many old are you\nالصواب|How old are you?",
             "example": "Who is he? / Where are you from? / When is your birthday?",
             "examples": [
                 "Who is he?",
@@ -3514,7 +3514,7 @@ export const CORE: any = {
                     "example": "a brother or a sister"
                 }
             ],
-            "common_mistake_ar": "My teacher my friend are here: الاسم المعطوف يحتاج and بين الاسمين، والصواب My teacher and my friend are here.",
+            "common_mistake_ar": "الاسم المعطوف يحتاج and بين الاسمين\nالخطأ|My teacher my friend are here\nالصواب|My teacher and my friend are here",
             "example": "My teacher and my friend are here. / Is it a cat or a dog?",
             "examples": [
                 "My teacher and my friend are here.",
@@ -3622,7 +3622,7 @@ export const CORE: any = {
                     "example": "two hours / three days / five minutes"
                 }
             ],
-            "common_mistake_ar": "two hour: العدد فوق الواحد يترك الاسم في الجمع، والصواب two hours.",
+            "common_mistake_ar": "العدد فوق الواحد يترك الاسم في الجمع\nالخطأ|two hour\nالصواب|two hours",
             "example": "The lesson is two hours. / I have five minutes.",
             "examples": [
                 "The lesson is two hours.",
@@ -3729,7 +3729,7 @@ export const CORE: any = {
                     "example": "It is hot today."
                 }
             ],
-            "common_mistake_ar": "Is nine o'clock: الجملة تحتاج فاعلًا، والوقت يأخذ it، والصواب It is nine o'clock.",
+            "common_mistake_ar": "الجملة تحتاج فاعلًا، والوقت يأخذ it\nالخطأ|Is nine o'clock\nالصواب|It is nine o'clock",
             "example": "It is nine o'clock. / What time is it? / It is hot today.",
             "examples": [
                 "It is nine o'clock.",
@@ -3839,7 +3839,7 @@ export const CORE: any = {
                     "example": "in the morning / in the afternoon / in the evening"
                 }
             ],
-            "common_mistake_ar": "My birthday is in Monday: أيام الأسبوع تأخذ on لا in، والصواب on Monday.",
+            "common_mistake_ar": "أيام الأسبوع تأخذ on لا in\nالخطأ|My birthday is in Monday\nالصواب|on Monday",
             "example": "I work at nine o'clock. / My birthday is on Monday.",
             "examples": [
                 "I work at nine o'clock.",
@@ -3943,7 +3943,7 @@ export const CORE: any = {
                     "example": "here / there"
                 }
             ],
-            "common_mistake_ar": "I am today here: المكان يجيء قبل الزمن في الجملة، والصواب I am here today.",
+            "common_mistake_ar": "المكان يجيء قبل الزمن في الجملة\nالخطأ|I am today here\nالصواب|I am here today",
             "example": "I am here today. / We are there tomorrow.",
             "examples": [
                 "I am here today.",
@@ -4053,7 +4053,7 @@ export const CORE: any = {
                     "example": "She is always here. / I am never late."
                 }
             ],
-            "common_mistake_ar": "I study always: ظرف التكرار يجيء قبل الفعل الأساسي، والصواب I always study.",
+            "common_mistake_ar": "ظرف التكرار يجيء قبل الفعل الأساسي\nالخطأ|I study always\nالصواب|I always study",
             "example": "I always study in the morning. / I am never late.",
             "examples": [
                 "I always study in the morning.",
@@ -4161,7 +4161,7 @@ export const CORE: any = {
                     "example": "I don't have any bread. / Do you have any water?"
                 }
             ],
-            "common_mistake_ar": "I don't have some milk: النفي يأخذ any لا some، والصواب I don't have any milk.",
+            "common_mistake_ar": "النفي يأخذ any لا some\nالخطأ|I don't have some milk\nالصواب|I don't have any milk",
             "example": "I have some bread. / Do you have any water?",
             "examples": [
                 "I have some bread.",
@@ -4266,7 +4266,7 @@ export const CORE: any = {
                     "example": "They eat rice every day."
                 }
             ],
-            "common_mistake_ar": "I eating bread: العادة في المضارع البسيط بلا ing، والصواب I eat bread.",
+            "common_mistake_ar": "العادة في المضارع البسيط بلا ing\nالخطأ|I eating bread\nالصواب|I eat bread",
             "example": "I eat bread every day. / We drink tea in the morning.",
             "examples": [
                 "I eat bread every day.",
@@ -4372,7 +4372,7 @@ export const CORE: any = {
                     "example": "go -> goes / watch -> watches"
                 }
             ],
-            "common_mistake_ar": "She drink tea: الفعل مع she يأخذ s، والصواب She drinks tea.",
+            "common_mistake_ar": "الفعل مع she يأخذ s\nالخطأ|She drink tea\nالصواب|She drinks tea",
             "example": "She drinks tea. / He eats rice every day.",
             "examples": [
                 "She drinks tea.",
@@ -4481,7 +4481,7 @@ export const CORE: any = {
                     "example": "I would like some water."
                 }
             ],
-            "common_mistake_ar": "I like read: الفعل بعد like يأخذ ing، والصواب I like reading.",
+            "common_mistake_ar": "الفعل بعد like يأخذ ing\nالخطأ|I like read\nالصواب|I like reading",
             "example": "I like tea. / I like reading. / I would like some water.",
             "examples": [
                 "I like tea.",
@@ -4589,7 +4589,7 @@ export const CORE: any = {
                     "example": "Yes, of course. / Here you are."
                 }
             ],
-            "common_mistake_ar": "I can have the bill?: الطلب سؤال يبدأ بـ Can، والصواب Can I have the bill?",
+            "common_mistake_ar": "الطلب سؤال يبدأ بـ Can\nالخطأ|I can have the bill?\nالصواب|Can I have the bill?",
             "example": "Can I have the menu? / Can I have the bill?",
             "examples": [
                 "Can I have the menu?",
@@ -4690,7 +4690,7 @@ export const CORE: any = {
                     "example": "bed + room = bedroom / bath + room = bathroom"
                 }
             ],
-            "common_mistake_ar": "the room bed: في الكلمة المركبة يجيء الوصف أولًا، والصواب the bedroom.",
+            "common_mistake_ar": "في الكلمة المركبة يجيء الوصف أولًا\nالخطأ|the room bed\nالصواب|the bedroom",
             "example": "The bedroom is small. / The bathroom is clean.",
             "examples": [
                 "The bedroom is small.",
@@ -4803,7 +4803,7 @@ export const CORE: any = {
                     "example": "There isn't a table. / Are there any chairs?"
                 }
             ],
-            "common_mistake_ar": "There is two chairs: chairs جمع، والجمع يأخذ there are، والصواب There are two chairs.",
+            "common_mistake_ar": "chairs جمع، والجمع يأخذ there are\nالخطأ|There is two chairs\nالصواب|There are two chairs",
             "example": "There is a bed in the room. / There are two chairs.",
             "examples": [
                 "There is a bed in the room.",
@@ -4908,7 +4908,7 @@ export const CORE: any = {
                     "example": "Don't open the window."
                 }
             ],
-            "common_mistake_ar": "You close the door: الأمر لا يحتاج فاعلًا، والصواب Close the door.",
+            "common_mistake_ar": "الأمر لا يحتاج فاعلًا\nالخطأ|You close the door\nالصواب|Close the door",
             "example": "Open the door. / Close the window.",
             "examples": [
                 "Open the door.",
@@ -5011,7 +5011,7 @@ export const CORE: any = {
                     "example": "next to the window / between the chairs"
                 }
             ],
-            "common_mistake_ar": "The key is in the table: المفتاح على سطح الطاولة لا داخلها، والصواب on the table.",
+            "common_mistake_ar": "المفتاح على سطح الطاولة لا داخلها\nالخطأ|The key is in the table\nالصواب|on the table",
             "example": "The key is on the table. / The phone is in the room.",
             "examples": [
                 "The key is on the table.",
@@ -5118,7 +5118,7 @@ export const CORE: any = {
                     "example": "She doesn't eat meat."
                 }
             ],
-            "common_mistake_ar": "She doesn't eats meat: بعد doesn't يعود الفعل إلى المصدر، والصواب She doesn't eat meat.",
+            "common_mistake_ar": "بعد doesn't يعود الفعل إلى المصدر\nالخطأ|She doesn't eats meat\nالصواب|She doesn't eat meat",
             "example": "I don't drink coffee. / She doesn't eat meat.",
             "examples": [
                 "I don't drink coffee.",
@@ -5226,7 +5226,7 @@ export const CORE: any = {
                     "example": "Yes, I do. / No, she doesn't."
                 }
             ],
-            "common_mistake_ar": "Does she eats meat?: بعد Does يعود الفعل إلى المصدر، والصواب Does she eat meat?",
+            "common_mistake_ar": "بعد Does يعود الفعل إلى المصدر\nالخطأ|Does she eats meat?\nالصواب|Does she eat meat?",
             "example": "Do you drink tea? / Does she eat meat?",
             "examples": [
                 "Do you drink tea?",
@@ -5331,7 +5331,7 @@ export const CORE: any = {
                     "example": "The shirt is red. / The shoes are black."
                 }
             ],
-            "common_mistake_ar": "a shirt red: الصفة تجيء قبل الاسم في الإنجليزية، والصواب a red shirt.",
+            "common_mistake_ar": "الصفة تجيء قبل الاسم في الإنجليزية\nالخطأ|a shirt red\nالصواب|a red shirt",
             "example": "I have a red shirt. / The shirt is cheap.",
             "examples": [
                 "I have a red shirt.",
@@ -5440,7 +5440,7 @@ export const CORE: any = {
                     "example": "a lot of shoes / a lot of water"
                 }
             ],
-            "common_mistake_ar": "I don't have many money: كلمة money غير معدودة، فتأخذ much لا many، والصواب much money.",
+            "common_mistake_ar": "كلمة money غير معدودة، فتأخذ much لا many\nالخطأ|I don't have many money\nالصواب|much money",
             "example": "I don't have much money. / There are many shoes.",
             "examples": [
                 "I don't have much money.",
@@ -5545,7 +5545,7 @@ export const CORE: any = {
                     "example": "expensive -> more expensive than"
                 }
             ],
-            "common_mistake_ar": "more cheaper: الصفة القصيرة مثل cheap تأخذ er وحدها ولا تجمعها مع more، والصواب cheaper.",
+            "common_mistake_ar": "الصفة القصيرة مثل cheap تأخذ er وحدها ولا تجمعها مع more\nالخطأ|more cheaper\nالصواب|cheaper",
             "example": "This shirt is cheaper than that one. / The bag is more expensive than the shoes.",
             "examples": [
                 "This shirt is cheaper than that one.",
@@ -5650,7 +5650,7 @@ export const CORE: any = {
                     "example": "the most expensive"
                 }
             ],
-            "common_mistake_ar": "the most cheapest: الصفة القصيرة تأخذ est وحدها ولا تجمعها مع most، والصواب the cheapest.",
+            "common_mistake_ar": "الصفة القصيرة تأخذ est وحدها ولا تجمعها مع most\nالخطأ|the most cheapest\nالصواب|the cheapest",
             "example": "This is the cheapest shirt. / That is the most expensive bag.",
             "examples": [
                 "This is the cheapest shirt.",
@@ -5751,7 +5751,7 @@ export const CORE: any = {
                     "example": "I am looking. / She is trying on a jacket. / They are waiting."
                 }
             ],
-            "common_mistake_ar": "I looking for a shirt: المضارع المستمر يحتاج am قبل الفعل، والصواب I am looking for a shirt.",
+            "common_mistake_ar": "المضارع المستمر يحتاج am قبل الفعل\nالخطأ|I looking for a shirt\nالصواب|I am looking for a shirt",
             "example": "I am looking for a shirt. / She is trying on a jacket.",
             "examples": [
                 "I am looking for a shirt.",
@@ -5855,7 +5855,7 @@ export const CORE: any = {
                     "example": "She isn't buying anything. / They aren't waiting."
                 }
             ],
-            "common_mistake_ar": "I not working today: النفي في المضارع المستمر يكون بعد am، والصواب I am not working today.",
+            "common_mistake_ar": "النفي في المضارع المستمر يكون بعد am\nالخطأ|I not working today\nالصواب|I am not working today",
             "example": "I am not working today. / She isn't buying anything.",
             "examples": [
                 "I am not working today.",
