@@ -6,6 +6,9 @@ import { Library, ExamScreen, ProgressScreen } from './Screens';
 import { Placement, Review, Sounds, Listening } from './Learn';
 import { Topics } from './Topics';
 import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
+import { GrammarRun } from './GrammarRun';
+import { UnitExam } from './UnitExam';
+import { UNIT_DIALOGUE } from './pathmap';
 import { load, save, touchDay, markWord, Progress, persists, today, dayKey } from './progress';
 import { DEMO, seeded } from './demo';
 import { playCue } from './sfx';
@@ -32,6 +35,10 @@ const TOOLS: { go: Screen; icon: IconName; label: string }[] = [
 export function App() {
     const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : load()));
     const [screen, setScreen] = useState<Screen>(() => (DEMO === 'celebrate' ? 'lesson' : 'home'));
+    const [grammarId, setGrammarId] = useState<string | null>(null);
+    const [examUnit, setExamUnit] = useState<string | null>(null);
+    const [unitDone, setUnitDone] = useState<string | null>(null);
+    const [passedUnits, setPassedUnits] = useState<Record<string, boolean>>({});
     const [lesson, setLesson] = useState<Lesson | null>(() => {
         if (DEMO !== 'celebrate') return null;
         const all = buildLessons();
@@ -144,6 +151,53 @@ export function App() {
     if (screen !== 'home') {
         return (
             <FileCard>
+                {grammarId && (
+                    <FileCard>
+                        <GrammarRun
+                            pointId={grammarId}
+                            onExit={() => setGrammarId(null)}
+                            onFinish={(ok) => {
+                                commit(recordAnswer(p, 'grammar', grammarId, ok, today()));
+                                setGrammarId(null);
+                            }}
+                        />
+                    </FileCard>
+                )}
+                {examUnit && (
+                    <FileCard>
+                        <UnitExam
+                            unitId={examUnit}
+                            onExit={() => setExamUnit(null)}
+                            onDone={(passed) => {
+                                setExamUnit(null);
+                                if (passed) {
+                                    setPassedUnits({ ...passedUnits, [examUnit]: true });
+                                    setUnitDone(examUnit);
+                                }
+                            }}
+                        />
+                    </FileCard>
+                )}
+                {unitDone && (
+                    <FileCard>
+                        <div className="fm-screen fm-fill">
+                            <div className="fm-body">
+                                <div className="fm-bigcard fm-center">
+                                    <div className="fm-big" style={{ color: 'var(--sage)' }}><Icon name="star" /></div>
+                                    <h2 className="fm-bigh">أتممت وحدة {D.units.find((u: any) => u.id === unitDone)?.title_ar}</h2>
+                                    <p className="fm-dim">
+                                        التالي: {(() => {
+                                            const i = D.units.findIndex((u: any) => u.id === unitDone);
+                                            const nx = D.units[i + 1];
+                                            return nx ? nx.title_ar : 'امتحان المستوى';
+                                        })()}
+                                    </p>
+                                    <button type="button" className="fm-cta" onClick={() => setUnitDone(null)}>تابع</button>
+                                </div>
+                            </div>
+                        </div>
+                    </FileCard>
+                )}
                 {screen === 'library' && (
                     <Library
                         onExit={home}
@@ -276,6 +330,7 @@ export function App() {
                         const isNext = i === nextIndex;
                         const unit = D.units.find((u: any) => u.id === l.unitId);
                         const first = i === 0 || lessons[i - 1].unitId !== l.unitId;
+                        const last = i === lessons.length - 1 || lessons[i + 1].unitId !== l.unitId;
                         return (
                             <div
                                 key={l.id}
@@ -294,6 +349,23 @@ export function App() {
                                     {done ? <Icon name="star" /> : unlocked ? fmt(l.n) : <Icon name="lock" />}
                                 </button>
                                 <div className="fm-nodelabel">{done ? 'تم' : isNext ? 'ابدأ' : unlocked ? 'درس ' + fmt(l.n) : ''}</div>
+                                {last && (
+                                    <div className="fm-unitsteps">
+                                        {(D.grammar || []).filter((g: any) => g.unit === l.unitId).map((g: any) => (
+                                            <button key={g.id} type="button" className="fm-step" onClick={() => setGrammarId(g.id)}>
+                                                <Icon name="library" /> {g.title_ar}
+                                            </button>
+                                        ))}
+                                        {UNIT_DIALOGUE[l.unitId] && (
+                                            <button type="button" className="fm-step" onClick={() => setScreen('listening')}>
+                                                <Icon name="speaker" /> المحادثة
+                                            </button>
+                                        )}
+                                        <button type="button" className="fm-step fm-step-exam" onClick={() => setExamUnit(l.unitId)}>
+                                            <Icon name="target" /> امتحان الوحدة
+                                        </button>
+                                    </div>
+                                )}
                             </div>
                         );
                     })}

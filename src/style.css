@@ -457,3 +457,7 @@ body { background: var(--ds-page); }
 /* a topic with nothing to preview says how many words it holds, so the row
    never shows an empty frame that reads as a broken picture */
 .fm-topiccount { margin-inline-start: auto; font-size: 13px; color: var(--dim2); white-space: nowrap; padding-inline-end: 4px; }
+
+.fm-unitsteps { display: flex; flex-direction: column; align-items: stretch; gap: 8px; margin: 10px 0 22px; width: 100%; max-width: 320px; }
+.fm-step { display: flex; align-items: center; gap: 8px; border: 1.5px solid var(--line2); background: var(--card); border-radius: 14px; padding: 10px 12px; font-family: inherit; font-size: 13.5px; color: var(--ink2); cursor: pointer; text-align: start; }
+.fm-step-exam { border-color: var(--clay); color: var(--clay); font-weight: 700; }

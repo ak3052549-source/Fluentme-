@@ -11,7 +11,7 @@ export const CORE: any = {
         "vocab": 570,
         "grammar": 61,
         "phrases": 26,
-        "dialogues": 43,
+        "dialogues": 44,
         "library": 26,
         "quiz": 81
     },
@@ -8033,6 +8033,65 @@ export const CORE: any = {
                     "who": "B",
                     "en": "No, it's paid.",
                     "ar": "لا، مدفوع."
+                }
+            ]
+        },
+        {
+            "id": "D44",
+            "title_ar": "ماذا فعلت أمس؟",
+            "title_en": "What did you do yesterday?",
+            "scene_ar": "في المقهى. صديقك يسألك عن يوم أمس، وتحكي له ما حدث.",
+            "book_ref": "added",
+            "lines": [
+                {
+                    "who": "B",
+                    "en": "I didn't see you yesterday. Where did you go?",
+                    "ar": "لم أرك أمس. أين ذهبت؟"
+                },
+                {
+                    "who": "A",
+                    "en": "I went to the market with my sister.",
+                    "ar": "ذهبت إلى السوق مع أختي."
+                },
+                {
+                    "who": "B",
+                    "en": "Did you speak to her there?",
+                    "ar": "هل تحدثت معها هناك؟"
+                },
+                {
+                    "who": "A",
+                    "en": "Yes, I did. We sat in a cafe for an hour.",
+                    "ar": "نعم. جلسنا في مقهى ساعة."
+                },
+                {
+                    "who": "B",
+                    "en": "Did she tell you her news?",
+                    "ar": "هل أخبرتك بخبرها؟"
+                },
+                {
+                    "who": "A",
+                    "en": "She told me a lot. She has a new job.",
+                    "ar": "أخبرتني بالكثير. لديها عمل جديد."
+                },
+                {
+                    "who": "B",
+                    "en": "I knew about it. She wrote to me last week.",
+                    "ar": "عرفت بالأمر. كتبت إليّ الأسبوع الماضي."
+                },
+                {
+                    "who": "A",
+                    "en": "Did you write back?",
+                    "ar": "هل رددت عليها بالكتابة؟"
+                },
+                {
+                    "who": "B",
+                    "en": "No, I didn't. I didn't have time.",
+                    "ar": "لا. لم يكن لديّ وقت."
+                },
+                {
+                    "who": "A",
+                    "en": "I had a long day too. Let's meet tomorrow.",
+                    "ar": "كان يومي طويلًا أيضًا. لنتقابل غدًا."
                 }
             ]
         }
