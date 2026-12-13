@@ -222,7 +222,9 @@ body { background: var(--ds-page); }
 .fm-weak { display: flex; justify-content: space-between; background: var(--card); border: 1.5px solid var(--line2); border-radius: 12px; padding: 9px 12px; margin-bottom: 6px; font-size: 14px; }
 
 @media (min-width: 700px) {
-    .fm-app, .fm-screen, .fm-lesson, .fm-celebrate { padding: 22px; }
+    /* this is a phone app: on a wide screen it keeps a phone column instead of
+       stretching a two-tile grid across the window */
+    .fm-app, .fm-screen, .fm-lesson, .fm-celebrate { padding: 22px; max-width: 480px; margin: 0 auto; }
     .fm-hello { font-size: 29px; }
     .fm-path { max-width: 460px; margin: 0 auto; }
 }
