@@ -5,7 +5,7 @@ import { wordById } from './types';
 import { fmt, pointUnit, questionNoun, streakText } from './ar';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { Progress, weakList } from './progress';
-import { drillFor } from './grammar';
+import { GrammarRun } from './GrammarRun';
 
 function useVoice() {
     const [state, setState] = useState<VoiceState>('idle');
@@ -35,9 +35,22 @@ function Top({ title, onExit }: { title: string; onExit: () => void }) {
 export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGrammarAnswer: (id: string, ok: boolean) => void }) {
     const [q, setQ] = useState('');
     const [tab, setTab] = useState<'words' | 'grammar'>('words');
-    const [answers, setAnswers] = useState<Record<string, number>>({});
+    const [runId, setRunId] = useState<string | null>(null);
     const { state, msg, play } = useVoice();
     const items = D.library.filter((x: any) => !q || x.en.indexOf(q.toLowerCase()) >= 0 || x.ar.indexOf(q) >= 0);
+
+    if (runId) {
+        return (
+            <GrammarRun
+                pointId={runId}
+                onExit={() => setRunId(null)}
+                onFinish={(ok) => {
+                    onGrammarAnswer(runId, ok);
+                    setRunId(null);
+                }}
+            />
+        );
+    }
 
     if (tab === 'grammar') {
         return (
@@ -50,8 +63,6 @@ export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGra
                 {msg && <p className="fm-vmsg">{msg}</p>}
                 <div className="fm-list">
                     {D.grammar.map((g: any) => {
-                        const drill = drillFor(g.id);
-                        const chosen = answers[g.id];
                         return (
                             <div className="fm-bigcard" key={g.id}>
                                 <div className="fm-soundhead">
@@ -66,28 +77,8 @@ export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGra
                                     </button>
                                 ))}
                                 {g.common_mistake_ar && <p className="fm-why">{g.common_mistake_ar}</p>}
-                                {drill && (
-                                    <div className="fm-grammarq">
-                                        <p className="fm-ask fm-en">{drill.q}</p>
-                                        {drill.options.map((o, n) => (
-                                            <button
-                                                type="button"
-                                                key={n}
-                                                disabled={chosen !== undefined}
-                                                className={'fm-choice fm-en' + (chosen !== undefined && n === drill.answer ? ' fm-ok' : '') + (chosen !== undefined && n === chosen && n !== drill.answer ? ' fm-no' : '')}
-                                                onClick={() => {
-                                                    setAnswers({ ...answers, [g.id]: n });
-                                                    onGrammarAnswer(g.id, n === drill.answer);
-                                                }}
-                                            >
-                                                {o}
-                                                {chosen !== undefined && n === drill.answer && <span className="fm-mark"><Icon name="check" /></span>}
-                                                {chosen !== undefined && n === chosen && n !== drill.answer && <span className="fm-mark"><Icon name="cross" /></span>}
-                                            </button>
-                                        ))}
-                                        {chosen !== undefined && <p className="fm-why">{drill.why}</p>}
-                                    </div>
-                                )}
+                                <button type="button" className="fm-cta" onClick={() => setRunId(g.id)}>ابدأ التمارين الستة</button>
+                                <p className="fm-dim fm-small">{g.exercises ? questionNoun(g.exercises.length) + ': اختيار، وتصحيح، وترتيب، وجواب قصير، وما تقوله' : ''}</p>
                             </div>
                         );
                     })}

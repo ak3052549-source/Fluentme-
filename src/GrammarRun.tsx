@@ -1,0 +1,194 @@
+// The six exercises of one grammar point, one item at a time. Each kind is
+// answered its own way: a choice, a written correction, a sentence built from
+// its words, a short answer, and the one where the learner picks what they
+// would say. The why is what the learner sees when they get it wrong, and the
+// score at the end goes to the same scheduler the words use.
+import React, { useState } from 'react';
+import { D } from './data';
+import { Icon } from './icons';
+import { fmt } from './ar';
+
+type Ex = any;
+
+function norm(s: string): string {
+    return String(s || '')
+        .toLowerCase()
+        .replace(/[.!?،؟]/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+}
+
+function shuffle<T>(a: T[]): T[] {
+    const out = a.slice();
+    for (let i = out.length - 1; i > 0; i -= 1) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const t = out[i];
+        out[i] = out[j];
+        out[j] = t;
+    }
+    return out;
+}
+
+export function GrammarRun({
+    pointId,
+    onExit,
+    onFinish,
+}: {
+    pointId: string;
+    onExit: () => void;
+    onFinish: (ok: boolean, score: number, total: number) => void;
+}) {
+    const g = (D.grammar || []).find((x: any) => x.id === pointId);
+    const items: Ex[] = (g && g.exercises) || [];
+    const total = items.length;
+
+    const [i, setI] = useState(0);
+    const [picked, setPicked] = useState<number | null>(null);
+    const [typed, setTyped] = useState('');
+    const [built, setBuilt] = useState<number[]>([]);
+    const [checked, setChecked] = useState(false);
+    const [ok, setOk] = useState(false);
+    const [score, setScore] = useState(0);
+    const [finished, setFinished] = useState(false);
+    const [order] = useState<number[]>(() => {
+        const first: Ex = items[0];
+        return first && first.kind === 'order' ? shuffle(first.tokens.map((_: string, n: number) => n)) : [];
+    });
+
+    if (!g || total === 0) return null;
+
+    const head = (
+        <div className="fm-screentop">
+            <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
+            <h2 className="fm-screenh">{g.title_ar}</h2>
+        </div>
+    );
+
+    if (finished) {
+        const good = score >= Math.ceil(total * 0.8);
+        return (
+            <div className="fm-screen fm-fill">
+                {head}
+                <div className="fm-body">
+                    <div className="fm-bigcard fm-center">
+                        <div className="fm-big" style={{ color: good ? 'var(--sage)' : 'var(--clay)' }}><Icon name={good ? 'star' : 'compass'} /></div>
+                        <h2 className="fm-bigh">{fmt(score)} من {fmt(total)}</h2>
+                        <p className="fm-dim">{good ? 'النقطة تمّت. ستعود في المراجعة.' : 'النقطة تحتاج جولة أخرى. ستعود قريبًا في المراجعة.'}</p>
+                        <button type="button" className="fm-cta" onClick={() => onFinish(good, score, total)}>تم</button>
+                    </div>
+                </div>
+            </div>
+        );
+    }
+
+    const ex = items[i];
+    const isChoice = ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say';
+    const prompt = ex.kind === 'say' ? ex.prompt_ar : ex.q;
+    const tokens: number[] = i === 0 && ex.kind === 'order' ? order : (ex.tokens || []).map((_: string, n: number) => n);
+    const sentence = built.map((n) => ex.tokens[n]).join(' ');
+
+    const canCheck = checked ? true : isChoice ? picked !== null : ex.kind === 'fix' ? typed.trim().length > 0 : built.length > 0;
+
+    function check() {
+        let good = false;
+        if (isChoice) good = picked === ex.answer;
+        else if (ex.kind === 'fix') good = (ex.accept || []).some((a: string) => norm(a) === norm(typed));
+        else if (ex.kind === 'order') good = norm(sentence) === norm(ex.answer);
+        setOk(good);
+        setChecked(true);
+        if (good) setScore(score + 1);
+    }
+
+    function next() {
+        if (i + 1 >= total) { setFinished(true); return; }
+        setI(i + 1);
+        setPicked(null);
+        setTyped('');
+        setBuilt([]);
+        setChecked(false);
+        setOk(false);
+    }
+
+    return (
+        <div className="fm-screen">
+            {head}
+            <div className="fm-body">
+                <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(total)}</p>
+                {ex.kind === 'fix' ? (
+                    <>
+                        <p className="fm-ask fm-ask2">صحّح الجملة</p>
+                        <div className="fm-bigcard">
+                            <p className="fm-en fm-exline" dir="ltr">{ex.wrong}</p>
+                        </div>
+                        <input
+                            className="fm-input fm-en"
+                            dir="ltr"
+                            autoCapitalize="none"
+                            autoCorrect="off"
+                            spellCheck={false}
+                            value={typed}
+                            disabled={checked}
+                            onChange={(e) => setTyped(e.target.value)}
+                            placeholder="اكتب الجملة الصحيحة"
+                        />
+                        {checked && (
+                            <div className="fm-bigcard">
+                                <p className="fm-en fm-exline" dir="ltr">{ex.accept[0]}</p>
+                            </div>
+                        )}
+                    </>
+                ) : ex.kind === 'order' ? (
+                    <>
+                        <p className="fm-ask fm-ask2">رتّب الكلمات</p>
+                        <div className="fm-bigcard">
+                            <p className="fm-en fm-exline" dir="ltr">{sentence || '—'}</p>
+                        </div>
+                        <div className="fm-grades">
+                            {tokens.filter((n) => built.indexOf(n) < 0).map((n) => (
+                                <button type="button" key={n} className="fm-chip2 fm-en" disabled={checked} onClick={() => setBuilt([...built, n])}>
+                                    {ex.tokens[n]}
+                                </button>
+                            ))}
+                        </div>
+                        {built.length > 0 && !checked && (
+                            <button type="button" className="fm-segbtn" onClick={() => setBuilt([])}>مسح</button>
+                        )}
+                        {checked && (
+                            <div className="fm-bigcard">
+                                <p className="fm-en fm-exline" dir="ltr">{ex.answer}</p>
+                            </div>
+                        )}
+                    </>
+                ) : (
+                    <>
+                        <p className="fm-ask fm-en" dir="ltr">{prompt}</p>
+                        {ex.options.map((o: string, n: number) => (
+                            <button
+                                type="button"
+                                key={n}
+                                disabled={checked}
+                                className={'fm-choice fm-en' + (checked && n === ex.answer ? ' fm-ok' : '') + (checked && n === picked && n !== ex.answer ? ' fm-no' : '')}
+                                onClick={() => setPicked(n)}
+                            >
+                                {o}
+                                {checked && n === ex.answer && <span className="fm-mark"><Icon name="check" /></span>}
+                                {checked && n === picked && n !== ex.answer && <span className="fm-mark"><Icon name="cross" /></span>}
+                            </button>
+                        ))}
+                    </>
+                )}
+
+                {checked && (
+                    <div className="fm-bigcard">
+                        <p className="fm-why">{ex.why}</p>
+                    </div>
+                )}
+                {checked ? (
+                    <button type="button" className="fm-cta" onClick={next}>{i + 1 >= total ? 'أنهِ النقطة' : 'التالي'}</button>
+                ) : (
+                    <button type="button" className={'fm-cta' + (canCheck ? '' : ' fm-cta-off')} disabled={!canCheck} onClick={check}>تحقّق</button>
+                )}
+            </div>
+        </div>
+    );
+}
