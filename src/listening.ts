@@ -961,10 +961,34 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"I'm early tomorrow, so I can start at eight.\"",
         },
     ],
+    D48: [
+        { q: "What size does he want the shirt in?", options: ["a medium", "a large", "a small", "a long"], answer: 0, why: "\"Do you have this shirt in a medium?\"" },
+        { q: "What does the label say?", options: ["large", "medium", "small", "cotton"], answer: 0, why: "\"This one is a large.\"" },
+        { q: "Why does he want a larger size?", options: ["it is too tight", "it is too long", "it is too expensive", "it is too dark"], answer: 0, why: "\"It's too tight around the shoulders.\"" },
+        { q: "Where is the fitting room?", options: ["next to the mirror", "near the door", "behind the belts", "on the top shelf"], answer: 0, why: "\"The fitting room is next to the mirror.\"" },
+        { q: "How does the large fit?", options: ["a little loose", "too tight", "very short", "very long"], answer: 0, why: "\"It's a little loose.\"" },
+    ],
+    D49: [
+        { q: "What does the assistant ask him to take?", options: ["a basket", "a bag", "a trolley", "a receipt"], answer: 0, why: "\"Take a basket near the door.\"" },
+        { q: "What is the total?", options: ["forty pounds", "twenty pounds", "four pounds", "fourteen pounds"], answer: 0, why: "\"The total is forty pounds.\"" },
+        { q: "What is there on the second one?", options: ["a discount", "a warranty", "a queue", "a bag"], answer: 0, why: "\"There is a discount on the second one.\"" },
+        { q: "How does he want to pay?", options: ["by card", "in cash", "with a phone", "by cheque"], answer: 0, why: "\"Can I pay by card?\"" },
+        { q: "Why is the queue long?", options: ["the mall is busy", "the shop is closed", "the cashier is away", "the card machine is broken"], answer: 0, why: "\"The queue is long because the mall is busy.\"" },
+    ],
+    D50: [
+        { q: "What does he want to return?", options: ["a jacket", "a shirt", "a pair of boots", "a belt"], answer: 0, why: "\"I'd like to return this jacket.\"" },
+        { q: "What does he have with him?", options: ["the receipt", "the warranty", "the label", "the basket"], answer: 0, why: "\"Do you have the receipt?\" \"Yes, here it is.\"" },
+        { q: "What does he want instead of a refund?", options: ["an exchange", "his money back", "a discount", "a new receipt"], answer: 0, why: "\"Can I exchange it for a larger one?\"" },
+        { q: "What are the wool ones like?", options: ["better quality", "cheaper", "smaller", "on offer"], answer: 0, why: "\"They are better quality.\"" },
+        { q: "Why can't he choose?", options: ["there are two brands", "there are no sizes", "the shop is closed", "the queue is long"], answer: 0, why: "\"I can't choose between the two brands.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string }> = {
     D45: { a: 'أنت', b: 'زميلك الجديد' },
+    D48: { a: 'أنت', b: 'الموظف في المتجر' },
+    D49: { a: 'أنت', b: 'أمين الصندوق' },
+    D50: { a: 'أنت', b: 'الموظف في الإرجاع' },
     D46: { a: 'أنت', b: 'الزميل عند الاستقبال' },
     D47: { a: 'أنت', b: 'زميلك في الاستراحة' },
     D1: { a: 'أنت', b: 'الشخص في المؤتمر' },
