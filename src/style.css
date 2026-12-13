@@ -530,3 +530,8 @@ body { background: var(--ds-page, #FAF4E9); }
 
 .fm-why .fm-whylabel { font-weight: 700; }
 .fm-why .fm-whysay { display: block; margin-top: 1px; }
+
+/* The exam's English headword is the same item the lesson card shows in a pill,
+   and every stem is centred: an English stem that sits at the left edge while
+   its Arabic options are centred reads as a different kind of question. */
+.fm-prompt .fm-ptext.fm-pillword { display: inline-block; border: 2px solid var(--line2); background: var(--card); border-radius: 20px; padding: 12px 22px; box-shadow: 0 1px 2px rgba(43, 29, 20, .04), 0 12px 24px -18px rgba(43, 29, 20, .5); }

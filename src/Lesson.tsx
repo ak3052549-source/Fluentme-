@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { D } from './data';
+import { sameShape } from './types';
 import { Icon } from './icons';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { playCue, unlockSound, isMuted, setMuted } from './sfx';
@@ -64,7 +65,9 @@ export function buildExercises(lesson: Lesson): Ex[] {
     // whole gloss, because that is where the word is being studied.
     const opts = (w: any, askEn: boolean) => {
         const right = askEn ? glossPlain(w.ar) : w.en;
-        const others = shuffle(pool, seed + w.id.length).filter((x: any) => (askEn ? glossPlain(x.ar) : x.en) !== right);
+        // Same shape first: three verbs and one noun beside each other lets a
+        // learner answer by grammar shape without knowing the word.
+        const others = shuffle(sameShape(pool, w, 8), seed + w.id.length).filter((x: any) => (askEn ? glossPlain(x.ar) : x.en) !== right);
         const list = [right];
         for (let k = 0; k < others.length && list.length < 4; k++) {
             const v = askEn ? glossPlain(others[k].ar) : others[k].en;

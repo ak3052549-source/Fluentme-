@@ -7,7 +7,7 @@ import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
-import { WORDS } from './types';
+import { WORDS, sameShape } from './types';
 
 type Item = {
     kind: 'word' | 'grammar' | 'pattern';
@@ -36,7 +36,7 @@ function buildItems(unitId: string): Item[] {
     const wordItems: Item[] = [];
     const picked = shuffle(pool).slice(0, 5);
     for (const w of picked) {
-        const wrong = shuffle(pool.filter((x: any) => x.id !== w.id)).slice(0, 3).map((x: any) => x.ar);
+        const wrong = shuffle(sameShape(pool, w, 3)).map((x: any) => x.ar);
         if (wrong.length < 3) break;
         const options = shuffle([w.ar, ...wrong]);
         wordItems.push({
@@ -157,7 +157,7 @@ export function UnitExam({
                 <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(total)}</p>
                 <div className="fm-prompt">
                     <p className="fm-kicker">{kicker}</p>
-                    <p className={'fm-ptext' + (it.en ? ' fm-en' : '')} dir={it.en ? 'ltr' : undefined}><Mixed text={it.prompt} /></p>
+                    <p className={'fm-ptext' + (it.en ? ' fm-pillword' : '')} dir={it.en ? 'ltr' : undefined}><Mixed text={it.prompt} /></p>
                     <div className="fm-prule" />
                 </div>
                 <div className="fm-answers">
