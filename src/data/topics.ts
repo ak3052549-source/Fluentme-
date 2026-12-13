@@ -687,5 +687,192 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "There is a clock on the wall.",
         "ex_ar": "على الحائط ساعة.",
         "src": "added"
+    },
+    {
+        "id": "T19-1",
+        "unit": null,
+        "topic": "T19",
+        "en": "bank",
+        "ar": "مصرف",
+        "pos": "اسم",
+        "ex_en": "I go to the bank on Thursday.",
+        "ex_ar": "أذهب إلى المصرف يوم الخميس.",
+        "src": "added"
+    },
+    {
+        "id": "T19-2",
+        "unit": null,
+        "topic": "T19",
+        "en": "bar",
+        "ar": "حانة",
+        "pos": "اسم",
+        "ex_en": "There is a small bar next to the hotel.",
+        "ex_ar": "بجوار الفندق حانة صغيرة.",
+        "src": "added"
+    },
+    {
+        "id": "T19-3",
+        "unit": null,
+        "topic": "T19",
+        "en": "beach",
+        "ar": "شاطئ",
+        "pos": "اسم",
+        "ex_en": "We go to the beach in summer.",
+        "ex_ar": "نذهب إلى الشاطئ في الصيف.",
+        "src": "added"
+    },
+    {
+        "id": "T19-4",
+        "unit": null,
+        "topic": "T19",
+        "en": "cinema",
+        "ar": "سينما",
+        "pos": "اسم",
+        "ex_en": "We go to the cinema on Friday.",
+        "ex_ar": "نذهب إلى السينما يوم الجمعة.",
+        "src": "added"
+    },
+    {
+        "id": "T19-5",
+        "unit": null,
+        "topic": "T19",
+        "en": "city",
+        "ar": "مدينة",
+        "pos": "اسم",
+        "ex_en": "Cairo is a big city.",
+        "ex_ar": "القاهرة مدينة كبيرة.",
+        "src": "added"
+    },
+    {
+        "id": "T19-6",
+        "unit": null,
+        "topic": "T19",
+        "en": "country",
+        "ar": "بلد",
+        "pos": "اسم",
+        "ex_en": "Which country are you from?",
+        "ex_ar": "من أي بلد أنت؟",
+        "src": "added"
+    },
+    {
+        "id": "T19-7",
+        "unit": null,
+        "topic": "T19",
+        "en": "here",
+        "ar": "هنا",
+        "pos": "ظرف مكان",
+        "ex_en": "I work here.",
+        "ex_ar": "أعمل هنا.",
+        "src": "added"
+    },
+    {
+        "id": "T19-8",
+        "unit": null,
+        "topic": "T19",
+        "en": "museum",
+        "ar": "متحف",
+        "pos": "اسم",
+        "ex_en": "The museum opens at nine.",
+        "ex_ar": "يفتح المتحف في التاسعة.",
+        "src": "added"
+    },
+    {
+        "id": "T19-9",
+        "unit": null,
+        "topic": "T19",
+        "en": "restaurant",
+        "ar": "مطعم",
+        "pos": "اسم",
+        "ex_en": "We eat in a small restaurant near the river.",
+        "ex_ar": "نأكل في مطعم صغير قريب من النهر.",
+        "src": "added"
+    },
+    {
+        "id": "T19-10",
+        "unit": null,
+        "topic": "T19",
+        "en": "river",
+        "ar": "نهر",
+        "pos": "اسم",
+        "ex_en": "The river is wide here.",
+        "ex_ar": "النهر عريض هنا.",
+        "src": "added"
+    },
+    {
+        "id": "T19-11",
+        "unit": null,
+        "topic": "T19",
+        "en": "road",
+        "ar": "طريق",
+        "pos": "اسم",
+        "ex_en": "The road to the village is long.",
+        "ex_ar": "الطريق إلى القرية طويل.",
+        "src": "added"
+    },
+    {
+        "id": "T19-12",
+        "unit": null,
+        "topic": "T19",
+        "en": "sea",
+        "ar": "بحر",
+        "pos": "اسم",
+        "ex_en": "The sea is warm in September.",
+        "ex_ar": "البحر دافئ في سبتمبر.",
+        "src": "added"
+    },
+    {
+        "id": "T19-13",
+        "unit": null,
+        "topic": "T19",
+        "en": "supermarket",
+        "ar": "سوبر ماركت",
+        "pos": "اسم",
+        "ex_en": "The supermarket is open until ten.",
+        "ex_ar": "السوبر ماركت مفتوح حتى العاشرة.",
+        "src": "added"
+    },
+    {
+        "id": "T19-14",
+        "unit": null,
+        "topic": "T19",
+        "en": "there",
+        "ar": "هناك",
+        "pos": "ظرف مكان",
+        "ex_en": "I go there every week.",
+        "ex_ar": "أذهب إلى هناك كل أسبوع.",
+        "src": "added"
+    },
+    {
+        "id": "T19-15",
+        "unit": null,
+        "topic": "T19",
+        "en": "town",
+        "ar": "بلدة",
+        "pos": "اسم",
+        "ex_en": "My town is quiet at night.",
+        "ex_ar": "بلدتي هادئة في الليل.",
+        "src": "added"
+    },
+    {
+        "id": "T19-16",
+        "unit": null,
+        "topic": "T19",
+        "en": "village",
+        "ar": "قرية",
+        "pos": "اسم",
+        "ex_en": "My grandmother lives in a village.",
+        "ex_ar": "تعيش جدتي في قرية.",
+        "src": "added"
+    },
+    {
+        "id": "T19-17",
+        "unit": null,
+        "topic": "T19",
+        "en": "world",
+        "ar": "العالم",
+        "pos": "اسم",
+        "ex_en": "I want to see the world.",
+        "ex_ar": "أريد أن أرى العالم.",
+        "src": "added"
     }
 ];

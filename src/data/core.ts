@@ -8,7 +8,7 @@ export const CORE: any = {
     "source_book": "الانجليزية بدون معلم - محسة الجبالي (151 صفحة)",
     "counts": {
         "units": 8,
-        "vocab": 235,
+        "vocab": 252,
         "grammar": 9,
         "phrases": 26,
         "dialogues": 43,
@@ -4457,6 +4457,30 @@ export const CORE: any = {
                 "T18-9",
                 "T18-10",
                 "T18-11"
+            ]
+        },
+        {
+            "id": "T19",
+            "title_ar": "الأماكن والاتجاهات",
+            "title_en": "places and directions",
+            "vocab_ids": [
+                "T19-1",
+                "T19-2",
+                "T19-3",
+                "T19-4",
+                "T19-5",
+                "T19-6",
+                "T19-7",
+                "T19-8",
+                "T19-9",
+                "T19-10",
+                "T19-11",
+                "T19-12",
+                "T19-13",
+                "T19-14",
+                "T19-15",
+                "T19-16",
+                "T19-17"
             ]
         }
     ]
