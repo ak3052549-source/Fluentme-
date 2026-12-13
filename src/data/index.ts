@@ -1,0 +1,47 @@
+// The one place the word bank is assembled. Each unit lives in its own file so a
+// unit can grow without touching the others; this file keeps the shape the rest
+// of the app already reads.
+//
+// Two rules hold the bank together:
+//  - a headword appears once. Import drops a repeat and ALIAS points the dropped
+//    id at the entry that survived, so a drawing or a saved review schedule that
+//    still names the old id keeps working.
+//  - an id is permanent. tests/id_test.py fails the build if an id is reused or
+//    a headword repeats.
+import { CORE } from './core';
+import { U1 } from './u1';
+import { U2 } from './u2';
+import { U3 } from './u3';
+import { U4 } from './u4';
+import { U5 } from './u5';
+import { U6 } from './u6';
+import { U7 } from './u7';
+import { U8 } from './u8';
+
+export const ALIAS: Record<string, string> = {
+    "U8-7": "U1-18"
+};
+
+const UNITS = [
+    U1,
+    U2,
+    U3,
+    U4,
+    U5,
+    U6,
+    U7,
+    U8,
+];
+
+const seen = new Set<string>();
+export const VOCAB: any[] = [];
+UNITS.forEach((list) => {
+    (list || []).forEach((w: any) => {
+        const key = String(w.en || '').trim().toLowerCase();
+        if (!key || seen.has(key)) return;
+        seen.add(key);
+        VOCAB.push(w);
+    });
+});
+
+export const D: any = { ...CORE, vocab: VOCAB };

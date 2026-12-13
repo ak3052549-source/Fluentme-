@@ -1,0 +1,90 @@
+# -*- coding: utf-8 -*-
+"""Rules that hold the word bank together.
+
+Run: python3 tests/id_test.py      exit 1 when a rule breaks.
+
+An id is permanent: saved review progress on a learner's device is keyed by it,
+and so is every drawing. A headword appears once. A unit's sections cover each
+of its words exactly once. Any of these broken silently would show up later as
+a lost drawing or a lost review card, so they are checked before every build.
+"""
+import json, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, 'src', 'data')
+
+def load_array(path):
+    s = open(path, encoding='utf-8').read()
+    i = s.index('= [') + 2
+    j = s.rindex(']')
+    return json.loads(s[i:j + 1])
+
+def load_core():
+    s = open(os.path.join(DATA, 'core.ts'), encoding='utf-8').read()
+    return json.loads(s[s.index('{'):s.rindex('}') + 1])
+
+def load_alias():
+    s = open(os.path.join(DATA, 'index.ts'), encoding='utf-8').read()
+    i = s.index('ALIAS: Record<string, string> = {') 
+    i = s.index('{', i)
+    j = s.index('};', i)
+    return json.loads(s[i:j + 1])
+
+fails = []
+
+core = load_core()
+units = {u['id']: u for u in core['units']}
+words = []
+for uid in sorted(units):
+    for w in load_array(os.path.join(DATA, uid.lower() + '.ts')):
+        words.append(w)
+        if w.get('unit') != uid:
+            fails.append('%s sits in %s but says unit %s' % (w['id'], uid, w.get('unit')))
+        if not re.match(r'^U\d+-\d+$', w['id']):
+            fails.append('id does not follow U<n>-<k>: %r' % (w['id'],))
+
+ids = [w['id'] for w in words]
+for dup in sorted({i for i in ids if ids.count(i) > 1}):
+    fails.append('id used twice: %s' % dup)
+
+heads = {}
+for w in words:
+    k = w['en'].strip().lower()
+    if k in heads:
+        fails.append('headword twice: %r (%s and %s)' % (w['en'], heads[k], w['id']))
+    heads[k] = w['id']
+
+for u in core['units']:
+    covered = []
+    for sec in u.get('sections', []):
+        if not sec.get('title_ar'):
+            fails.append('%s has a section without a name' % sec.get('id'))
+        for vid in sec['vocab_ids']:
+            if vid not in ids:
+                fails.append('%s names a word that is not in the bank: %s' % (sec['id'], vid))
+            covered.append(vid)
+    mine = [w['id'] for w in words if w['unit'] == u['id']]
+    for vid in mine:
+        if vid not in covered:
+            fails.append('%s is in %s but in no section' % (vid, u['id']))
+    for vid in covered:
+        if covered.count(vid) > 1:
+            fails.append('%s sits in two sections of %s' % (vid, u['id']))
+
+alias = load_alias()
+for old, new in alias.items():
+    if new not in ids:
+        fails.append('alias %s points at %s, which is not in the bank' % (old, new))
+    if old in ids:
+        fails.append('alias %s is still a live id, so the alias is dead weight' % old)
+
+counts = core.get('counts', {})
+if counts.get('vocab') != len(words):
+    fails.append('counts.vocab says %s, the bank holds %s' % (counts.get('vocab'), len(words)))
+
+print('words: %d   units: %d   sections: %d   aliases: %d'
+      % (len(words), len(units), sum(len(u.get('sections', [])) for u in core['units']), len(alias)))
+for f in fails:
+    print('FAIL', f)
+print('id failures:', len(fails))
+sys.exit(1 if fails else 0)

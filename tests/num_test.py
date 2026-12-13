@@ -151,8 +151,9 @@ def cur_ar(text):
 
 
 def main():
-    s = open(ROOT + '/src/data.ts', encoding='utf-8').read().split('=', 1)[1]
-    D, _ = json.JSONDecoder().raw_decode(s.strip())
+    # the dialogues live in the core file now that the words are split per unit
+    s = open(ROOT + '/src/data/core.ts', encoding='utf-8').read()
+    D, _ = json.JSONDecoder().raw_decode(s[s.index('{'):].strip())
     strict = 0
     lines = 0
     money_lines = 0

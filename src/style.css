@@ -444,3 +444,8 @@ body { background: var(--ds-page); }
 /* the small glyphs inside the streak and xp pills take the app's clay, so the
    set reads as one family against the dark number beside them */
 .fm-pill .fm-ic { color: var(--clay); width: 15px; height: 15px; }
+/* a unit is read in named sections: a quiet heading over each grid, so a long
+   unit still shows where one set of words ends and the next begins */
+.fm-secblock { margin-bottom: 6px; }
+.fm-secth { font-size: 15px; font-weight: 700; color: var(--ink2); margin: 18px 4px 10px; }
+.fm-secth:first-child { margin-top: 4px; }

@@ -16,32 +16,33 @@ import { Icon } from './icons';
 import { ArtDefs, WordArt, hasArt, isWordOnly } from './art';
 import { Word, WORDS } from './types';
 
-type Unit = { id: string; title_ar: string; title_en?: string };
-type Topic = { id: string; title: string; words: Word[] };
+type Section = { id: string; title_ar: string; vocab_ids: string[] };
+type Unit = { id: string; title_ar: string; title_en?: string; sections?: Section[] };
+type Topic = { id: string; title: string; words: Word[]; sections: { id: string; title: string; words: Word[] }[] };
 
 function wordsOf(unitId: string): Word[] {
     return WORDS.filter((w) => w.unit === unitId);
 }
 
-// Unit 8 of the book mixes work and study with transport. The gallery keeps
-// them apart so transport reads as its own set.
-const TRANSPORT_IDS = new Set([
-    'U8-9', 'U8-10', 'U8-11', 'U8-12', 'U8-13', 'U8-14',
-    'U8-15', 'U8-16', 'U8-17', 'U8-18', 'U8-19', 'U8-20', 'U8-21', 'U8-22',
-]);
-
+// A unit holds its words in named sections, because twenty words in one grid is
+// already a long scroll and the bank is going to grow. The sections are data,
+// not a special case for one unit: every unit carries them, and a section that
+// has no words yet simply does not render.
 function topicsOf(units: Unit[]): Topic[] {
-    const out: Topic[] = [];
-    units.forEach((u) => {
+    return units.map((u) => {
         const ws = wordsOf(u.id);
-        if (u.id === 'U8') {
-            out.push({ id: 'U8T', title: 'المواصلات والاتجاهات', words: ws.filter((w) => TRANSPORT_IDS.has(w.id)) });
-            out.push({ id: 'U8W', title: 'العمل والدراسة', words: ws.filter((w) => !TRANSPORT_IDS.has(w.id)) });
-        } else {
-            out.push({ id: u.id, title: u.title_ar, words: ws });
-        }
+        const byId: Record<string, Word> = {};
+        ws.forEach((w) => { byId[w.id] = w; });
+        const secs = (u.sections || []).map((sec) => ({
+            id: sec.id,
+            title: sec.title_ar,
+            words: sec.vocab_ids.map((id) => byId[id]).filter(Boolean) as Word[],
+        }));
+        const covered = new Set(secs.reduce((acc: string[], s) => acc.concat(s.words.map((w) => w.id)), []));
+        const rest = ws.filter((w) => !covered.has(w.id));
+        if (rest.length) secs.push({ id: u.id + 'S0', title: 'كلمات أخرى', words: rest });
+        return { id: u.id, title: u.title_ar, words: ws, sections: secs };
     });
-    return out;
 }
 
 
@@ -122,11 +123,16 @@ export function Topics({ onExit }: { onExit: () => void }) {
                     <button type="button" className="fm-x" onClick={() => setOpen(null)} aria-label="رجوع">→</button>
                     <h2 className="fm-screenh">{t ? t.title : ''}</h2>
                 </div>
-                <div className="fm-tiles">
-                    {(t ? t.words : []).map((w) => (
-                        <Tile key={w.id} w={w} onOpen={(x) => { setCard(x); speak(x.en); }} />
-                    ))}
-                </div>
+                {(t ? t.sections : []).map((sec) => (
+                    <div key={sec.id} className="fm-secblock">
+                        <h3 className="fm-secth">{sec.title}</h3>
+                        <div className="fm-tiles">
+                            {sec.words.map((w) => (
+                                <Tile key={w.id} w={w} onOpen={(x) => { setCard(x); speak(x.en); }} />
+                            ))}
+                        </div>
+                    </div>
+                ))}
                 <button type="button" className="fm-skip" onClick={onExit}>تخطَّ الآن</button>
                 {card ? <WordCard w={card} onClose={() => setCard(null)} /> : null}
             </div>
