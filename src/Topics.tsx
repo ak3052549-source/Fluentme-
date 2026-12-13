@@ -10,7 +10,7 @@
 // word and on the sentence.
 import React, { useState } from 'react';
 import { D } from './data';
-import { fmt, wordNoun } from './ar';
+import { fmt, glossPlain, wordNoun } from './ar';
 import { speak } from './audio';
 import { Icon } from './icons';
 import { ArtDefs, WordArt, hasArt, isWordOnly } from './art';
@@ -53,7 +53,7 @@ function Tile({ w, onOpen }: { w: Word; onOpen: (w: Word) => void }) {
             <button type="button" className="fm-tile fm-tile-word" onClick={() => onOpen(w)}>
                 <span className="fm-tile-wordface">
                     <span className="fm-tile-en fm-en fm-tile-enbig">{w.en}</span>
-                    <span className="fm-tile-ar">{w.ar}</span>
+                    <span className="fm-tile-ar">{glossPlain(w.ar)}</span>
                 </span>
                 <span className="fm-tile-spk"><Icon name="speaker" /></span>
             </button>
@@ -65,7 +65,7 @@ function Tile({ w, onOpen }: { w: Word; onOpen: (w: Word) => void }) {
                 {drawn ? <WordArt id={w.id} /> : <span className="fm-tile-none">بالصور قريبًا</span>}
             </span>
             <span className="fm-tile-en fm-en">{w.en}</span>
-            <span className="fm-tile-ar">{w.ar}</span>
+            <span className="fm-tile-ar">{glossPlain(w.ar)}</span>
             {drawn && <span className="fm-tile-spk"><Icon name="speaker" /></span>}
         </button>
     );

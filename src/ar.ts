@@ -101,3 +101,10 @@ export function missLeftText(n: number): string {
     if (n <= 10) return 'يتبقى ' + fmt(n) + ' أسئلة';
     return 'يتبقى ' + fmt(n) + ' سؤالًا';
 }
+
+// The tile is 12.5px wide text; a parenthetical there is four pixels of curve
+// and reads as noise. The tile shows the plain gloss and the word card, which
+// has room, keeps the whole thing.
+export function glossPlain(s: string): string {
+    return String(s || '').replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s{2,}/g, ' ').trim();
+}
