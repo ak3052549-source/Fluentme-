@@ -9,7 +9,7 @@ export const CORE: any = {
     "counts": {
         "units": 9,
         "vocab": 569,
-        "grammar": 44,
+        "grammar": 61,
         "phrases": 26,
         "dialogues": 43,
         "library": 26,
@@ -4045,7 +4045,7 @@ export const CORE: any = {
             "title_ar": "ظروف التكرار",
             "title_en": "Adverbs of frequency",
             "book_ref": "",
-            "rule_ar": "always و often و sometimes و never تأتي قبل الفعل الأساسي، وبعد فعل الكينونة: I always study، و She is always here.",
+            "rule_ar": "always و often و sometimes و never تأتي قبل الفعل الأساسي، وبعد فعل الكينونة: I always study، و She is always here. و never تنفي وحدها بلا don't: I never study تعني لا أدرس أبدًا.",
             "forms": [
                 {
                     "label": "قبل الفعل",
@@ -4108,14 +4108,15 @@ export const CORE: any = {
                 },
                 {
                     "kind": "choice",
-                    "q": "I am ___ late.",
+                    "q": "أي جملة تقول إنك لا تدرس في الصباح أبدًا؟",
                     "options": [
-                        "never",
-                        "never am",
-                        "am never"
+                        "I never study in the morning.",
+                        "I don't never study in the morning.",
+                        "I never don't study in the morning.",
+                        "I not never study in the morning."
                     ],
                     "answer": 0,
-                    "why": "بعد am يأتي never."
+                    "why": "never تنفي وحدها، فلا نضيف don't."
                 },
                 {
                     "kind": "say",
@@ -4139,6 +4140,1803 @@ export const CORE: any = {
                 "morning",
                 "here",
                 "late"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G30",
+            "order": 30,
+            "level": "A1",
+            "unit": "U4",
+            "block": "A",
+            "family": "",
+            "title_ar": "some و any",
+            "title_en": "some / any",
+            "book_ref": "",
+            "rule_ar": "some في الإثبات، و any في النفي والسؤال: I have some bread، و I don't have any milk، و Do you have any water?",
+            "forms": [
+                {
+                    "label": "some",
+                    "example": "I have some bread. / There is some water."
+                },
+                {
+                    "label": "any",
+                    "example": "I don't have any bread. / Do you have any water?"
+                }
+            ],
+            "common_mistake_ar": "I don't have some milk: النفي يأخذ any، فنقول I don't have any milk.",
+            "example": "I have some bread. / Do you have any water?",
+            "examples": [
+                "I have some bread.",
+                "I don't have any milk.",
+                "Do you have any water?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I have ___ bread.",
+                    "options": [
+                        "some",
+                        "any",
+                        "a",
+                        "many"
+                    ],
+                    "answer": 0,
+                    "why": "الإثبات يأخذ some."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I don't have ___ milk.",
+                    "options": [
+                        "any",
+                        "some",
+                        "a",
+                        "many"
+                    ],
+                    "answer": 0,
+                    "why": "النفي يأخذ any."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Do you have ___ water?",
+                    "options": [
+                        "any",
+                        "some",
+                        "a"
+                    ],
+                    "answer": 0,
+                    "why": "السؤال يأخذ any."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I don't have some milk.",
+                    "accept": [
+                        "I don't have any milk."
+                    ],
+                    "why": "النفي يأخذ any."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "some",
+                        "I",
+                        "tea",
+                        "have"
+                    ],
+                    "answer": "I have some tea.",
+                    "why": "some قبل الاسم غير المعدود."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إن عندك بعض الخبز.",
+                    "options": [
+                        "I have some bread.",
+                        "I have any bread.",
+                        "I have some breads.",
+                        "I don't have some bread."
+                    ],
+                    "answer": 0,
+                    "why": "الإثبات مع some."
+                }
+            ],
+            "words_used": [
+                "bread",
+                "milk",
+                "water",
+                "tea",
+                "have"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G31",
+            "order": 31,
+            "level": "A1",
+            "unit": "U4",
+            "block": "C",
+            "family": "G6",
+            "title_ar": "المضارع البسيط: المثبت",
+            "title_en": "Present simple: affirmative",
+            "book_ref": "",
+            "rule_ar": "المضارع البسيط للعادة، والفعل لا يتغير مع I و you و we و they: I eat bread every day.",
+            "forms": [
+                {
+                    "label": "مثبت",
+                    "example": "I eat bread every day. / We drink tea in the morning."
+                },
+                {
+                    "label": "مع الجمع",
+                    "example": "They eat rice every day."
+                }
+            ],
+            "common_mistake_ar": "I eating bread: المضارع البسيط بلا ing، فنقول I eat bread.",
+            "example": "I eat bread every day. / We drink tea in the morning.",
+            "examples": [
+                "I eat bread every day.",
+                "We drink tea in the morning.",
+                "I like coffee."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ bread every day.",
+                    "options": [
+                        "eat",
+                        "eating",
+                        "eats",
+                        "ate"
+                    ],
+                    "answer": 0,
+                    "why": "مع I الفعل بلا s وبلا ing."
+                },
+                {
+                    "kind": "choice",
+                    "q": "We ___ tea in the morning.",
+                    "options": [
+                        "drink",
+                        "drinking",
+                        "drinks"
+                    ],
+                    "answer": 0,
+                    "why": "we تأخذ الفعل بلا s."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I eating bread every day.",
+                    "accept": [
+                        "I eat bread every day."
+                    ],
+                    "why": "العادة تأخذ المضارع البسيط بلا ing."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "coffee",
+                        "I",
+                        "like"
+                    ],
+                    "answer": "I like coffee.",
+                    "why": "I ثم الفعل ثم المفعول."
+                },
+                {
+                    "kind": "choice",
+                    "q": "They ___ rice every day.",
+                    "options": [
+                        "eat",
+                        "eats",
+                        "eating"
+                    ],
+                    "answer": 0,
+                    "why": "they تأخذ الفعل بلا s."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك تشرب القهوة كل صباح.",
+                    "options": [
+                        "I drink coffee every morning.",
+                        "I drinking coffee every morning.",
+                        "I drinks coffee every morning.",
+                        "I am drink coffee every morning."
+                    ],
+                    "answer": 0,
+                    "why": "مع I الفعل بلا s."
+                }
+            ],
+            "words_used": [
+                "eat",
+                "bread",
+                "drink",
+                "tea",
+                "morning",
+                "coffee",
+                "rice",
+                "like"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G32",
+            "order": 32,
+            "level": "A1",
+            "unit": "U4",
+            "block": "C",
+            "family": "G6",
+            "title_ar": "المضارع البسيط: he و she",
+            "title_en": "Present simple: third person -s",
+            "book_ref": "",
+            "rule_ar": "مع he و she و it نضيف s إلى الفعل: she drinks، و he eats. والفعل المنتهي بـ o أو sh أو ch يأخذ es: goes، و watches.",
+            "forms": [
+                {
+                    "label": "+ s",
+                    "example": "drink -> drinks / eat -> eats"
+                },
+                {
+                    "label": "+ es",
+                    "example": "go -> goes / watch -> watches"
+                }
+            ],
+            "common_mistake_ar": "She drink tea: she تأخذ s، فنقول She drinks tea.",
+            "example": "She drinks tea. / He eats rice every day.",
+            "examples": [
+                "She drinks tea.",
+                "He eats rice every day.",
+                "She likes coffee."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "She ___ tea.",
+                    "options": [
+                        "drinks",
+                        "drink",
+                        "drinking"
+                    ],
+                    "answer": 0,
+                    "why": "she تأخذ s."
+                },
+                {
+                    "kind": "choice",
+                    "q": "He ___ rice every day.",
+                    "options": [
+                        "eats",
+                        "eat",
+                        "eating"
+                    ],
+                    "answer": 0,
+                    "why": "he تأخذ s."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "She drink tea.",
+                    "accept": [
+                        "She drinks tea."
+                    ],
+                    "why": "she تأخذ s."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "coffee",
+                        "She",
+                        "likes"
+                    ],
+                    "answer": "She likes coffee.",
+                    "why": "she ثم الفعل بـ s."
+                },
+                {
+                    "kind": "choice",
+                    "q": "My mother ___ vegetables.",
+                    "options": [
+                        "cooks",
+                        "cook",
+                        "cooking"
+                    ],
+                    "answer": 0,
+                    "why": "my mother = she."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تصف صديقك: هو يأكل الأرز كل يوم.",
+                    "options": [
+                        "He eats rice every day.",
+                        "He eat rice every day.",
+                        "He eating rice every day.",
+                        "He eats rices every day."
+                    ],
+                    "answer": 0,
+                    "why": "he تأخذ eats."
+                }
+            ],
+            "words_used": [
+                "drink",
+                "tea",
+                "eat",
+                "rice",
+                "like",
+                "coffee",
+                "cook",
+                "vegetables"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G33",
+            "order": 33,
+            "level": "A1",
+            "unit": "U4",
+            "block": "C",
+            "family": "G6",
+            "title_ar": "like و would like",
+            "title_en": "like / love / hate + -ing; would like",
+            "book_ref": "",
+            "rule_ar": "like و love و hate يأخذان اسمًا أو فعلًا مع ing: I like tea، و I like reading. و would like للطلب: I would like some water.",
+            "forms": [
+                {
+                    "label": "+ اسم",
+                    "example": "I like tea. / She loves fish."
+                },
+                {
+                    "label": "+ فعل + ing",
+                    "example": "I like reading. / He hates cooking."
+                },
+                {
+                    "label": "would like",
+                    "example": "I would like some water."
+                }
+            ],
+            "common_mistake_ar": "I like read: بعد like الفعل يأخذ ing، فنقول I like reading.",
+            "example": "I like tea. / I like reading. / I would like some water.",
+            "examples": [
+                "I like tea.",
+                "I like reading.",
+                "I would like some water."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I like ___.",
+                    "options": [
+                        "tea",
+                        "teas",
+                        "a tea"
+                    ],
+                    "answer": 0,
+                    "why": "tea غير معدود."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I like ___.",
+                    "options": [
+                        "reading",
+                        "read",
+                        "to read reads"
+                    ],
+                    "answer": 0,
+                    "why": "بعد like الفعل + ing."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I like read.",
+                    "accept": [
+                        "I like reading."
+                    ],
+                    "why": "بعد like الفعل + ing."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "water",
+                        "would",
+                        "I",
+                        "some",
+                        "like"
+                    ],
+                    "answer": "I would like some water.",
+                    "why": "would like ثم الاسم."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She ___ fish.",
+                    "options": [
+                        "loves",
+                        "love",
+                        "loving"
+                    ],
+                    "answer": 0,
+                    "why": "she تأخذ loves."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تطلب بعض الماء بأدب.",
+                    "options": [
+                        "I would like some water.",
+                        "I like some water.",
+                        "I would like any water.",
+                        "I will like some water."
+                    ],
+                    "answer": 0,
+                    "why": "would like للطلب."
+                }
+            ],
+            "words_used": [
+                "like",
+                "love",
+                "tea",
+                "fish",
+                "read",
+                "cook",
+                "water",
+                "some"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G34",
+            "order": 34,
+            "level": "A1",
+            "unit": "U4",
+            "block": "E",
+            "family": "G8",
+            "title_ar": "الطلب بـ Can I",
+            "title_en": "can for requests",
+            "book_ref": "",
+            "rule_ar": "للطلب المهذب نسأل بـ Can I: Can I have the menu? و Can I have the bill? والجواب Yes, of course.",
+            "forms": [
+                {
+                    "label": "طلب",
+                    "example": "Can I have the menu? / Can I have the bill?"
+                },
+                {
+                    "label": "جواب",
+                    "example": "Yes, of course. / Here you are."
+                }
+            ],
+            "common_mistake_ar": "I can have the bill?: الطلب سؤال، فنقول Can I have the bill?",
+            "example": "Can I have the menu? / Can I have the bill?",
+            "examples": [
+                "Can I have the menu?",
+                "Can I have the bill?",
+                "Can you help me?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "___ I have the menu?",
+                    "options": [
+                        "Can",
+                        "Do",
+                        "Am",
+                        "Is"
+                    ],
+                    "answer": 0,
+                    "why": "الطلب يبدأ بـ Can."
+                },
+                {
+                    "kind": "choice",
+                    "q": "Can I ___ the bill?",
+                    "options": [
+                        "have",
+                        "has",
+                        "having"
+                    ],
+                    "answer": 0,
+                    "why": "بعد Can الفعل في المصدر."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I can have the bill?",
+                    "accept": [
+                        "Can I have the bill?"
+                    ],
+                    "why": "الطلب سؤال بتقديم Can."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "the",
+                        "Can",
+                        "have",
+                        "menu",
+                        "I"
+                    ],
+                    "answer": "Can I have the menu?",
+                    "why": "Can ثم I ثم have."
+                },
+                {
+                    "kind": "answer",
+                    "q": "Can I have the bill?",
+                    "options": [
+                        "Yes, of course.",
+                        "Yes, I can.",
+                        "Yes, you do.",
+                        "Yes, am I."
+                    ],
+                    "answer": 0,
+                    "why": "الجواب المهذب: Yes, of course."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تطلب قائمة الطعام.",
+                    "options": [
+                        "Can I have the menu?",
+                        "I can have the menu?",
+                        "Can I has the menu?",
+                        "Do I can have the menu?"
+                    ],
+                    "answer": 0,
+                    "why": "Can ثم I ثم have."
+                }
+            ],
+            "words_used": [
+                "menu",
+                "bill",
+                "have",
+                "help"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G35",
+            "order": 35,
+            "level": "A1",
+            "unit": "U5",
+            "block": "A",
+            "family": "",
+            "title_ar": "اسم و اسم: bedroom",
+            "title_en": "Noun + noun compounds",
+            "book_ref": "",
+            "rule_ar": "اسمان معًا يصنعان كلمة واحدة، والأول يصف الثاني: bed و room تصيران bedroom، و bath و room تصيران bathroom.",
+            "forms": [
+                {
+                    "label": "اسم + اسم",
+                    "example": "bed + room = bedroom / bath + room = bathroom"
+                }
+            ],
+            "common_mistake_ar": "the room bed: الترتيب ثابت، فنقول the bedroom.",
+            "example": "The bedroom is small. / The bathroom is clean.",
+            "examples": [
+                "The bedroom is small.",
+                "The bathroom is clean.",
+                "I am in the living room."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "The ___ is small.",
+                    "options": [
+                        "bedroom",
+                        "room bed",
+                        "bed room"
+                    ],
+                    "answer": 0,
+                    "why": "bed قبل room."
+                },
+                {
+                    "kind": "choice",
+                    "q": "The ___ is clean.",
+                    "options": [
+                        "bathroom",
+                        "bath room",
+                        "room bath"
+                    ],
+                    "answer": 0,
+                    "why": "bath قبل room."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "The room bed is small.",
+                    "accept": [
+                        "The bedroom is small."
+                    ],
+                    "why": "الترتيب ثابت: bedroom."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "in",
+                        "I",
+                        "living",
+                        "the",
+                        "am",
+                        "room"
+                    ],
+                    "answer": "I am in the living room.",
+                    "why": "living room كلمة واحدة."
+                },
+                {
+                    "kind": "choice",
+                    "q": "We are in the ___.",
+                    "options": [
+                        "living room",
+                        "room living",
+                        "living's room"
+                    ],
+                    "answer": 0,
+                    "why": "living قبل room."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إن غرفة النوم صغيرة.",
+                    "options": [
+                        "The bedroom is small.",
+                        "The room bed is small.",
+                        "The bed room is small.",
+                        "The bedroom are small."
+                    ],
+                    "answer": 0,
+                    "why": "bedroom ثم is."
+                }
+            ],
+            "words_used": [
+                "bedroom",
+                "bathroom",
+                "room",
+                "bed",
+                "bath",
+                "living room",
+                "small",
+                "clean",
+                "house"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G36",
+            "order": 36,
+            "level": "A1",
+            "unit": "U5",
+            "block": "B",
+            "family": "",
+            "title_ar": "there is و there are",
+            "title_en": "there is / there are",
+            "book_ref": "",
+            "rule_ar": "there is للمفرد، و there are للجمع: There is a bed in the room، و There are two chairs.",
+            "forms": [
+                {
+                    "label": "there is",
+                    "example": "There is a bed in the room."
+                },
+                {
+                    "label": "there are",
+                    "example": "There are two chairs."
+                },
+                {
+                    "label": "نفي وسؤال",
+                    "example": "There isn't a table. / Are there any chairs?"
+                }
+            ],
+            "common_mistake_ar": "There is two chairs: الجمع يأخذ there are، فنقول There are two chairs.",
+            "example": "There is a bed in the room. / There are two chairs.",
+            "examples": [
+                "There is a bed in the room.",
+                "There are two chairs.",
+                "There isn't a table."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "___ a bed in the room.",
+                    "options": [
+                        "There is",
+                        "There are",
+                        "It is",
+                        "There have"
+                    ],
+                    "answer": 0,
+                    "why": "المفرد يأخذ there is."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ two chairs.",
+                    "options": [
+                        "There are",
+                        "There is",
+                        "It are"
+                    ],
+                    "answer": 0,
+                    "why": "الجمع يأخذ there are."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "There is two chairs.",
+                    "accept": [
+                        "There are two chairs."
+                    ],
+                    "why": "الجمع يأخذ there are."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "a",
+                        "There",
+                        "table",
+                        "is"
+                    ],
+                    "answer": "There is a table.",
+                    "why": "there is ثم الاسم المفرد."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ any chairs in the kitchen?",
+                    "options": [
+                        "Are there",
+                        "Is there",
+                        "There are"
+                    ],
+                    "answer": 0,
+                    "why": "السؤال عن الجمع: Are there."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إن في الغرفة سريرًا.",
+                    "options": [
+                        "There is a bed in the room.",
+                        "There are a bed in the room.",
+                        "It is a bed in the room.",
+                        "There have a bed in the room."
+                    ],
+                    "answer": 0,
+                    "why": "المفرد: there is."
+                }
+            ],
+            "words_used": [
+                "bed",
+                "room",
+                "chair",
+                "table",
+                "kitchen",
+                "house"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G37",
+            "order": 37,
+            "level": "A1",
+            "unit": "U5",
+            "block": "E",
+            "family": "",
+            "title_ar": "الأمر",
+            "title_en": "Imperatives",
+            "book_ref": "",
+            "rule_ar": "الأمر بالفعل في المصدر بلا فاعل: Open the door. والنفي بـ Don't: Don't close the window.",
+            "forms": [
+                {
+                    "label": "أمر",
+                    "example": "Open the door. / Close the window."
+                },
+                {
+                    "label": "نفي",
+                    "example": "Don't open the window."
+                }
+            ],
+            "common_mistake_ar": "You close the door: الأمر بلا فاعل، فنقول Close the door.",
+            "example": "Open the door. / Close the window.",
+            "examples": [
+                "Open the door.",
+                "Close the window.",
+                "Don't open the window."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "___ the door.",
+                    "options": [
+                        "Open",
+                        "You open",
+                        "To open",
+                        "Opening"
+                    ],
+                    "answer": 0,
+                    "why": "الأمر بلا فاعل وبلا to."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ close the window.",
+                    "options": [
+                        "Don't",
+                        "No",
+                        "Not",
+                        "You don't"
+                    ],
+                    "answer": 0,
+                    "why": "نفي الأمر بـ Don't."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "You close the door.",
+                    "accept": [
+                        "Close the door."
+                    ],
+                    "why": "الأمر بلا فاعل."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "the",
+                        "Open",
+                        "door"
+                    ],
+                    "answer": "Open the door.",
+                    "why": "الفعل ثم المفعول."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ the window, please.",
+                    "options": [
+                        "Close",
+                        "You close",
+                        "Closing"
+                    ],
+                    "answer": 0,
+                    "why": "الأمر بالفعل وحده."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تطلب فتح الباب.",
+                    "options": [
+                        "Open the door.",
+                        "You open the door.",
+                        "To open the door.",
+                        "Opening the door."
+                    ],
+                    "answer": 0,
+                    "why": "الأمر بلا فاعل."
+                }
+            ],
+            "words_used": [
+                "open",
+                "close",
+                "door",
+                "window"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G38",
+            "order": 38,
+            "level": "A1",
+            "unit": "U5",
+            "block": "G",
+            "family": "G9",
+            "title_ar": "حروف الجر للمكان",
+            "title_en": "Prepositions of place",
+            "book_ref": "",
+            "rule_ar": "in داخل، و on على، و at عند، و next to بجانب، و between بين: in the room، و on the table، و between the chairs.",
+            "forms": [
+                {
+                    "label": "in / on / at",
+                    "example": "in the room / on the table / at the door"
+                },
+                {
+                    "label": "next to / between",
+                    "example": "next to the window / between the chairs"
+                }
+            ],
+            "common_mistake_ar": "The key is in the table: على السطح on، فنقول on the table.",
+            "example": "The key is on the table. / The phone is in the room.",
+            "examples": [
+                "The key is on the table.",
+                "The phone is in the room.",
+                "The chair is next to the window."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "The key is ___ the table.",
+                    "options": [
+                        "on",
+                        "in",
+                        "at"
+                    ],
+                    "answer": 0,
+                    "why": "على السطح: on."
+                },
+                {
+                    "kind": "choice",
+                    "q": "The phone is ___ the room.",
+                    "options": [
+                        "in",
+                        "on",
+                        "at"
+                    ],
+                    "answer": 0,
+                    "why": "داخل: in."
+                },
+                {
+                    "kind": "choice",
+                    "q": "The chair is ___ the table and the window.",
+                    "options": [
+                        "between",
+                        "under",
+                        "on"
+                    ],
+                    "answer": 0,
+                    "why": "بين شيئين: between."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "The key is in the table.",
+                    "accept": [
+                        "The key is on the table."
+                    ],
+                    "why": "على السطح on."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "the",
+                        "next",
+                        "chair",
+                        "to",
+                        "the",
+                        "is",
+                        "window"
+                    ],
+                    "answer": "The chair is next to the window.",
+                    "why": "next to ثم الاسم."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إن المفتاح على الطاولة.",
+                    "options": [
+                        "The key is on the table.",
+                        "The key is in the table.",
+                        "The key is at the table.",
+                        "The key on the table is."
+                    ],
+                    "answer": 0,
+                    "why": "على السطح on."
+                }
+            ],
+            "words_used": [
+                "key",
+                "table",
+                "phone",
+                "room",
+                "chair",
+                "window"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G39",
+            "order": 39,
+            "level": "A1",
+            "unit": "U5",
+            "block": "C",
+            "family": "G6",
+            "title_ar": "المضارع البسيط: المنفي",
+            "title_en": "Present simple: negative",
+            "book_ref": "",
+            "rule_ar": "النفي في المضارع البسيط بـ don't أو doesn't ثم المصدر: I don't drink coffee، و She doesn't eat meat.",
+            "forms": [
+                {
+                    "label": "don't",
+                    "example": "I don't drink coffee."
+                },
+                {
+                    "label": "doesn't",
+                    "example": "She doesn't eat meat."
+                }
+            ],
+            "common_mistake_ar": "She doesn't eats meat: بعد doesn't المصدر، فنقول She doesn't eat meat.",
+            "example": "I don't drink coffee. / She doesn't eat meat.",
+            "examples": [
+                "I don't drink coffee.",
+                "She doesn't eat meat.",
+                "They don't like fish."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ drink coffee.",
+                    "options": [
+                        "don't",
+                        "doesn't",
+                        "not"
+                    ],
+                    "answer": 0,
+                    "why": "I تأخذ don't."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She ___ eat meat.",
+                    "options": [
+                        "doesn't",
+                        "don't",
+                        "not"
+                    ],
+                    "answer": 0,
+                    "why": "she تأخذ doesn't."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "She doesn't eats meat.",
+                    "accept": [
+                        "She doesn't eat meat."
+                    ],
+                    "why": "بعد doesn't المصدر."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "like",
+                        "They",
+                        "fish",
+                        "don't"
+                    ],
+                    "answer": "They don't like fish.",
+                    "why": "don't ثم المصدر."
+                },
+                {
+                    "kind": "choice",
+                    "q": "He ___ drink tea.",
+                    "options": [
+                        "doesn't",
+                        "don't"
+                    ],
+                    "answer": 0,
+                    "why": "he تأخذ doesn't."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك لا تشرب القهوة.",
+                    "options": [
+                        "I don't drink coffee.",
+                        "I doesn't drink coffee.",
+                        "I not drink coffee.",
+                        "I don't drinks coffee."
+                    ],
+                    "answer": 0,
+                    "why": "I don't ثم المصدر."
+                }
+            ],
+            "words_used": [
+                "drink",
+                "coffee",
+                "eat",
+                "meat",
+                "like",
+                "fish",
+                "tea"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G40",
+            "order": 40,
+            "level": "A1",
+            "unit": "U5",
+            "block": "C",
+            "family": "G6",
+            "title_ar": "المضارع البسيط: السؤال",
+            "title_en": "Present simple: yes/no questions",
+            "book_ref": "",
+            "rule_ar": "السؤال بـ Do أو Does ثم الفاعل ثم المصدر: Do you drink tea? و Does she eat meat? والجواب Yes, I do أو No, she doesn't.",
+            "forms": [
+                {
+                    "label": "Do",
+                    "example": "Do you drink tea?"
+                },
+                {
+                    "label": "Does",
+                    "example": "Does she eat meat?"
+                },
+                {
+                    "label": "جواب",
+                    "example": "Yes, I do. / No, she doesn't."
+                }
+            ],
+            "common_mistake_ar": "Does she eats meat?: بعد Does المصدر، فنقول Does she eat meat?",
+            "example": "Do you drink tea? / Does she eat meat?",
+            "examples": [
+                "Do you drink tea?",
+                "Does she eat meat?",
+                "Do they like fish?"
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "___ you drink tea?",
+                    "options": [
+                        "Do",
+                        "Does",
+                        "Are"
+                    ],
+                    "answer": 0,
+                    "why": "you تأخذ Do."
+                },
+                {
+                    "kind": "choice",
+                    "q": "___ she eat meat?",
+                    "options": [
+                        "Does",
+                        "Do",
+                        "Is"
+                    ],
+                    "answer": 0,
+                    "why": "she تأخذ Does."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "Does she eats meat?",
+                    "accept": [
+                        "Does she eat meat?"
+                    ],
+                    "why": "بعد Does المصدر."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "like",
+                        "Do",
+                        "fish",
+                        "they"
+                    ],
+                    "answer": "Do they like fish?",
+                    "why": "Do ثم الفاعل ثم المصدر."
+                },
+                {
+                    "kind": "answer",
+                    "q": "Does she eat meat?",
+                    "options": [
+                        "Yes, she does.",
+                        "Yes, she is.",
+                        "Yes, she do.",
+                        "Yes, does she."
+                    ],
+                    "answer": 0,
+                    "why": "الجواب القصير يعيد does."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تسأل صديقك إن كان يشرب الشاي.",
+                    "options": [
+                        "Do you drink tea?",
+                        "Does you drink tea?",
+                        "Do you drinks tea?",
+                        "Are you drink tea?"
+                    ],
+                    "answer": 0,
+                    "why": "Do ثم you ثم المصدر."
+                }
+            ],
+            "words_used": [
+                "drink",
+                "tea",
+                "eat",
+                "meat",
+                "like",
+                "fish"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G41",
+            "order": 41,
+            "level": "A1",
+            "unit": "U6",
+            "block": "A",
+            "family": "",
+            "title_ar": "الصفة قبل الاسم وبعده",
+            "title_en": "Adjectives before a noun and after be",
+            "book_ref": "",
+            "rule_ar": "الصفة تأتي قبل الاسم أو بعد be: a red shirt، و The shirt is red. ولا تتغير مع الجمع.",
+            "forms": [
+                {
+                    "label": "قبل الاسم",
+                    "example": "a red shirt / a cheap bag"
+                },
+                {
+                    "label": "بعد be",
+                    "example": "The shirt is red. / The shoes are black."
+                }
+            ],
+            "common_mistake_ar": "a shirt red: الصفة قبل الاسم، فنقول a red shirt.",
+            "example": "I have a red shirt. / The shirt is cheap.",
+            "examples": [
+                "I have a red shirt.",
+                "The shirt is cheap.",
+                "The shoes are black."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I have a ___ shirt.",
+                    "options": [
+                        "red",
+                        "shirt red",
+                        "redly"
+                    ],
+                    "answer": 0,
+                    "why": "الصفة قبل الاسم."
+                },
+                {
+                    "kind": "choice",
+                    "q": "The shoes are ___.",
+                    "options": [
+                        "black",
+                        "black's",
+                        "blackly"
+                    ],
+                    "answer": 0,
+                    "why": "الصفة بعد be."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I have a shirt red.",
+                    "accept": [
+                        "I have a red shirt."
+                    ],
+                    "why": "الصفة قبل الاسم."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "cheap",
+                        "The",
+                        "is",
+                        "shirt"
+                    ],
+                    "answer": "The shirt is cheap.",
+                    "why": "الصفة بعد is."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I want a ___ jacket.",
+                    "options": [
+                        "black",
+                        "black's",
+                        "blackly"
+                    ],
+                    "answer": 0,
+                    "why": "الصفة قبل الاسم."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إن لديك قميصًا أحمر.",
+                    "options": [
+                        "I have a red shirt.",
+                        "I have a shirt red.",
+                        "I have a reds shirt.",
+                        "I have red a shirt."
+                    ],
+                    "answer": 0,
+                    "why": "الصفة قبل الاسم."
+                }
+            ],
+            "words_used": [
+                "shirt",
+                "shoe",
+                "jacket",
+                "bag",
+                "red",
+                "black",
+                "cheap"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G42",
+            "order": 42,
+            "level": "A1",
+            "unit": "U6",
+            "block": "A",
+            "family": "",
+            "title_ar": "much و many و a lot of",
+            "title_en": "much / many / a lot of",
+            "book_ref": "",
+            "rule_ar": "many مع المعدود، و much مع غير المعدود، و a lot of مع الاثنين: many shoes، و much money، و a lot of water.",
+            "forms": [
+                {
+                    "label": "many",
+                    "example": "many shoes / many shirts"
+                },
+                {
+                    "label": "much",
+                    "example": "much money / much water"
+                },
+                {
+                    "label": "a lot of",
+                    "example": "a lot of shoes / a lot of water"
+                }
+            ],
+            "common_mistake_ar": "I don't have many money: المال غير معدود، فنقول much money.",
+            "example": "I don't have much money. / There are many shoes.",
+            "examples": [
+                "I don't have much money.",
+                "There are many shoes.",
+                "I have a lot of work."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I don't have ___ money.",
+                    "options": [
+                        "much",
+                        "many",
+                        "a"
+                    ],
+                    "answer": 0,
+                    "why": "money غير معدود: much."
+                },
+                {
+                    "kind": "choice",
+                    "q": "There are ___ shoes.",
+                    "options": [
+                        "many",
+                        "much",
+                        "much of"
+                    ],
+                    "answer": 0,
+                    "why": "shoes معدود: many."
+                },
+                {
+                    "kind": "choice",
+                    "q": "I have ___ work today.",
+                    "options": [
+                        "a lot of",
+                        "many",
+                        "much of"
+                    ],
+                    "answer": 0,
+                    "why": "a lot of مع الاثنين."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I don't have many money.",
+                    "accept": [
+                        "I don't have much money."
+                    ],
+                    "why": "money غير معدود: much."
+                },
+                {
+                    "kind": "choice",
+                    "q": "How ___ is this shirt?",
+                    "options": [
+                        "much",
+                        "many"
+                    ],
+                    "answer": 0,
+                    "why": "السعر: how much."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك لا تملك مالًا كثيرًا.",
+                    "options": [
+                        "I don't have much money.",
+                        "I don't have many money.",
+                        "I don't have much moneys.",
+                        "I no have much money."
+                    ],
+                    "answer": 0,
+                    "why": "much مع money."
+                }
+            ],
+            "words_used": [
+                "money",
+                "shoe",
+                "shirt",
+                "work",
+                "water",
+                "much",
+                "many",
+                "a lot of"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G43",
+            "order": 43,
+            "level": "A1",
+            "unit": "U6",
+            "block": "H",
+            "family": "",
+            "title_ar": "المقارنة بـ than",
+            "title_en": "Comparative adjectives",
+            "book_ref": "",
+            "rule_ar": "المقارنة بإضافة er للصفة القصيرة أو more للطويلة ثم than: cheaper than، و more expensive than.",
+            "forms": [
+                {
+                    "label": "-er + than",
+                    "example": "cheap -> cheaper than / small -> smaller than"
+                },
+                {
+                    "label": "more + than",
+                    "example": "expensive -> more expensive than"
+                }
+            ],
+            "common_mistake_ar": "more cheaper: cheap تأخذ er وحدها، فنقول cheaper.",
+            "example": "This shirt is cheaper than that one. / The bag is more expensive than the shoes.",
+            "examples": [
+                "This shirt is cheaper than that one.",
+                "The bag is more expensive than the shoes.",
+                "This one is smaller than that."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "This shirt is ___ than that one.",
+                    "options": [
+                        "cheaper",
+                        "more cheap",
+                        "cheapest"
+                    ],
+                    "answer": 0,
+                    "why": "cheap القصيرة تأخذ er."
+                },
+                {
+                    "kind": "choice",
+                    "q": "The bag is ___ than the shoes.",
+                    "options": [
+                        "more expensive",
+                        "expensiver",
+                        "most expensive"
+                    ],
+                    "answer": 0,
+                    "why": "expensive الطويلة تأخذ more."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "This shirt is more cheaper.",
+                    "accept": [
+                        "This shirt is cheaper."
+                    ],
+                    "why": "cheap تأخذ er وحدها."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "smaller",
+                        "This",
+                        "is",
+                        "than",
+                        "that"
+                    ],
+                    "answer": "This is smaller than that.",
+                    "why": "الصفة ثم than."
+                },
+                {
+                    "kind": "choice",
+                    "q": "The shoes are ___ than the shirt.",
+                    "options": [
+                        "cheaper",
+                        "more cheap",
+                        "cheap"
+                    ],
+                    "answer": 0,
+                    "why": "cheap تأخذ er."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إن هذا القميص أرخص من ذاك.",
+                    "options": [
+                        "This shirt is cheaper than that one.",
+                        "This shirt is more cheap than that one.",
+                        "This shirt is cheaper that one.",
+                        "This shirt is cheapest than that one."
+                    ],
+                    "answer": 0,
+                    "why": "cheaper ثم than."
+                }
+            ],
+            "words_used": [
+                "shirt",
+                "bag",
+                "shoe",
+                "cheap",
+                "expensive",
+                "small"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G44",
+            "order": 44,
+            "level": "A1",
+            "unit": "U6",
+            "block": "H",
+            "family": "",
+            "title_ar": "التفضيل بـ the",
+            "title_en": "Superlative adjectives",
+            "book_ref": "",
+            "rule_ar": "التفضيل بإضافة est للصفة القصيرة أو most للطويلة مع the: the cheapest، و the most expensive.",
+            "forms": [
+                {
+                    "label": "the -est",
+                    "example": "the cheapest / the smallest"
+                },
+                {
+                    "label": "the most",
+                    "example": "the most expensive"
+                }
+            ],
+            "common_mistake_ar": "the most cheapest: cheap تأخذ est وحدها، فنقول the cheapest.",
+            "example": "This is the cheapest shirt. / That is the most expensive bag.",
+            "examples": [
+                "This is the cheapest shirt.",
+                "That is the most expensive bag.",
+                "This is the smallest one."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "This is the ___ shirt.",
+                    "options": [
+                        "cheapest",
+                        "cheaper",
+                        "most cheap"
+                    ],
+                    "answer": 0,
+                    "why": "cheap القصيرة تأخذ est."
+                },
+                {
+                    "kind": "choice",
+                    "q": "That is the ___ bag.",
+                    "options": [
+                        "most expensive",
+                        "expensivest",
+                        "more expensive"
+                    ],
+                    "answer": 0,
+                    "why": "expensive الطويلة تأخذ most."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "This is the most cheapest shirt.",
+                    "accept": [
+                        "This is the cheapest shirt."
+                    ],
+                    "why": "cheap تأخذ est وحدها."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "the",
+                        "is",
+                        "This",
+                        "smallest",
+                        "one"
+                    ],
+                    "answer": "This is the smallest one.",
+                    "why": "the ثم الصفة."
+                },
+                {
+                    "kind": "choice",
+                    "q": "These are the ___ shoes.",
+                    "options": [
+                        "cheapest",
+                        "cheaper",
+                        "most cheap"
+                    ],
+                    "answer": 0,
+                    "why": "التفضيل: est."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إن هذا أرخص قميص.",
+                    "options": [
+                        "This is the cheapest shirt.",
+                        "This is the cheaper shirt.",
+                        "This is cheapest shirt.",
+                        "This is the most cheap shirt."
+                    ],
+                    "answer": 0,
+                    "why": "the cheapest."
+                }
+            ],
+            "words_used": [
+                "shirt",
+                "bag",
+                "shoe",
+                "cheap",
+                "expensive",
+                "small"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G45",
+            "order": 45,
+            "level": "A1",
+            "unit": "U6",
+            "block": "D",
+            "family": "G7",
+            "title_ar": "المضارع المستمر: المثبت",
+            "title_en": "Present continuous: affirmative",
+            "book_ref": "",
+            "rule_ar": "المضارع المستمر لما يحدث الآن: am أو is أو are ثم الفعل + ing: I am looking for a shirt.",
+            "forms": [
+                {
+                    "label": "am/is/are + ing",
+                    "example": "I am looking. / She is trying on a jacket. / They are waiting."
+                }
+            ],
+            "common_mistake_ar": "I looking for a shirt: نحتاج am، فنقول I am looking for a shirt.",
+            "example": "I am looking for a shirt. / She is trying on a jacket.",
+            "examples": [
+                "I am looking for a shirt.",
+                "She is trying on a jacket.",
+                "They are waiting."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ looking for a shirt.",
+                    "options": [
+                        "am",
+                        "is",
+                        "are"
+                    ],
+                    "answer": 0,
+                    "why": "I تأخذ am."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She ___ trying on a jacket.",
+                    "options": [
+                        "is",
+                        "am",
+                        "are"
+                    ],
+                    "answer": 0,
+                    "why": "she تأخذ is."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I looking for a shirt.",
+                    "accept": [
+                        "I am looking for a shirt."
+                    ],
+                    "why": "نحتاج am قبل الفعل + ing."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "waiting",
+                        "They",
+                        "are"
+                    ],
+                    "answer": "They are waiting.",
+                    "why": "they تأخذ are."
+                },
+                {
+                    "kind": "choice",
+                    "q": "We ___ buying shoes.",
+                    "options": [
+                        "are",
+                        "is",
+                        "am"
+                    ],
+                    "answer": 0,
+                    "why": "we تأخذ are."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك تبحث عن قميص.",
+                    "options": [
+                        "I am looking for a shirt.",
+                        "I looking for a shirt.",
+                        "I am look for a shirt.",
+                        "I are looking for a shirt."
+                    ],
+                    "answer": 0,
+                    "why": "am ثم الفعل + ing."
+                }
+            ],
+            "words_used": [
+                "shirt",
+                "jacket",
+                "shoe",
+                "look",
+                "try on",
+                "wait",
+                "buy"
+            ],
+            "quiz_ids": []
+        },
+        {
+            "id": "G46",
+            "order": 46,
+            "level": "A1",
+            "unit": "U6",
+            "block": "D",
+            "family": "G7",
+            "title_ar": "المضارع المستمر: المنفي",
+            "title_en": "Present continuous: negative",
+            "book_ref": "",
+            "rule_ar": "النفي بإضافة not بعد am أو is أو are: I am not working today، و She isn't buying anything.",
+            "forms": [
+                {
+                    "label": "not",
+                    "example": "I am not working today."
+                },
+                {
+                    "label": "مختصر",
+                    "example": "She isn't buying anything. / They aren't waiting."
+                }
+            ],
+            "common_mistake_ar": "I not working today: النفي بعد am، فنقول I am not working today.",
+            "example": "I am not working today. / She isn't buying anything.",
+            "examples": [
+                "I am not working today.",
+                "She isn't buying anything.",
+                "They aren't waiting."
+            ],
+            "exercises": [
+                {
+                    "kind": "choice",
+                    "q": "I ___ working today.",
+                    "options": [
+                        "am not",
+                        "is not",
+                        "are not",
+                        "not"
+                    ],
+                    "answer": 0,
+                    "why": "I am not."
+                },
+                {
+                    "kind": "choice",
+                    "q": "She ___ buying anything.",
+                    "options": [
+                        "isn't",
+                        "aren't",
+                        "amn't",
+                        "not"
+                    ],
+                    "answer": 0,
+                    "why": "she isn't."
+                },
+                {
+                    "kind": "fix",
+                    "wrong": "I not working today.",
+                    "accept": [
+                        "I am not working today."
+                    ],
+                    "why": "النفي بعد am."
+                },
+                {
+                    "kind": "order",
+                    "tokens": [
+                        "waiting",
+                        "They",
+                        "aren't"
+                    ],
+                    "answer": "They aren't waiting.",
+                    "why": "they aren't."
+                },
+                {
+                    "kind": "choice",
+                    "q": "We ___ buying shoes today.",
+                    "options": [
+                        "aren't",
+                        "isn't",
+                        "am not"
+                    ],
+                    "answer": 0,
+                    "why": "we aren't."
+                },
+                {
+                    "kind": "say",
+                    "prompt_ar": "تقول إنك لا تعمل اليوم.",
+                    "options": [
+                        "I am not working today.",
+                        "I not working today.",
+                        "I don't working today.",
+                        "I am not work today."
+                    ],
+                    "answer": 0,
+                    "why": "am not ثم الفعل + ing."
+                }
+            ],
+            "words_used": [
+                "work",
+                "today",
+                "buy",
+                "wait",
+                "anything"
             ],
             "quiz_ids": []
         }
