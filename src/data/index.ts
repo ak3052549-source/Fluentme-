@@ -19,6 +19,8 @@ import { U6 } from './u6';
 import { U7 } from './u7';
 import { U8 } from './u8';
 import { U9 } from './u9';
+import { A2U1, A2U1_UNIT, A2U1_PATTERNS } from './a2u1';
+import { A2U1_GRAMMAR, A2U1_DIALOGUES } from './a2u1grammar';
 
 export const ALIAS: Record<string, string> = {
     "U8-7": "U1-18",
@@ -43,6 +45,7 @@ const UNITS = [
     U7,
     U8,
     U9,
+    A2U1,
 ];
 
 const seen = new Set<string>();
@@ -56,4 +59,13 @@ UNITS.forEach((list) => {
     });
 });
 
-export const D: any = { ...CORE, vocab: VOCAB };
+// A2 is added on top of the A1 core rather than into it, so the A1 bank stays
+// one file of record and a level can be reviewed or removed on its own.
+export const D: any = {
+    ...CORE,
+    vocab: VOCAB,
+    units: [...(CORE.units || []), A2U1_UNIT],
+    grammar: [...(CORE.grammar || []), ...A2U1_GRAMMAR],
+    dialogues: [...(CORE.dialogues || []), ...A2U1_DIALOGUES],
+    phrases: [...(CORE.phrases || []), ...A2U1_PATTERNS],
+};

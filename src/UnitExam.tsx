@@ -1,15 +1,16 @@
-// A unit exam: ten items that draw on what the unit taught. Six word items come
-// from the unit's own words, and four grammar items come from that unit's
-// grammar points, taken from the point exercises themselves so the exam never
-// tests something the unit did not teach. Seven of ten passes the unit.
+// A unit exam: ten items that draw on what the unit taught. Five word items come
+// from the unit's own words, three grammar items from that unit's grammar
+// points taken from the point exercises themselves, and two pattern items ask
+// which sentence he would say in a given moment. Seven of ten passes the unit.
 import React, { useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
+import { Mixed } from './bidi';
 import { WORDS } from './types';
 
 type Item = {
-    kind: 'word' | 'grammar';
+    kind: 'word' | 'grammar' | 'pattern';
     prompt: string;
     promptAr?: string;
     options: string[];
@@ -33,7 +34,7 @@ function buildItems(unitId: string): Item[] {
     const unitWords = WORDS.filter((w: any) => w.unit === unitId);
     const pool = unitWords.filter((w: any) => w.en && w.ar);
     const wordItems: Item[] = [];
-    const picked = shuffle(pool).slice(0, 6);
+    const picked = shuffle(pool).slice(0, 5);
     for (const w of picked) {
         const wrong = shuffle(pool.filter((x: any) => x.id !== w.id)).slice(0, 3).map((x: any) => x.ar);
         if (wrong.length < 3) break;
@@ -51,7 +52,7 @@ function buildItems(unitId: string): Item[] {
     const grammarItems: Item[] = [];
     const usable = (ex: any) => ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say';
     let round = 0;
-    while (grammarItems.length < 4 && round < 6) {
+    while (grammarItems.length < 3 && round < 6) {
         for (const g of points) {
             const ex = (g.exercises || []).filter(usable)[round];
             if (ex) {
@@ -65,11 +66,30 @@ function buildItems(unitId: string): Item[] {
                     why: ex.why,
                 });
             }
-            if (grammarItems.length >= 4) break;
+            if (grammarItems.length >= 3) break;
         }
         round += 1;
     }
-    return wordItems.concat(grammarItems).slice(0, 10);
+    // Two pattern items: the Arabic tells him the moment, and he picks the
+    // sentence he would say. A pattern that is only read is a phrasebook page.
+    const patterns = (D.phrases || []).filter((x: any) => x.unit === unitId);
+    const patternItems: Item[] = [];
+    if (patterns.length >= 4) {
+        for (const pt of shuffle(patterns).slice(0, 2)) {
+            const wrong = shuffle(patterns.filter((x: any) => x.id !== pt.id)).slice(0, 3).map((x: any) => x.en);
+            const options = shuffle([pt.en, ...wrong]);
+            patternItems.push({
+                kind: 'pattern',
+                prompt: pt.when_ar,
+                promptAr: 'ماذا تقول؟',
+                en: true,
+                options,
+                answer: options.indexOf(pt.en),
+                why: pt.en + ' = ' + pt.ar,
+            });
+        }
+    }
+    return wordItems.concat(grammarItems, patternItems).slice(0, 10);
 }
 
 export function UnitExam({
@@ -129,13 +149,18 @@ export function UnitExam({
     }
 
     const it = items[i];
+    const kicker = it.kind === 'word' ? 'اختر المعنى' : /\?/.test(it.prompt) ? 'ماذا تقول؟' : 'أكمل';
     return (
-        <div className="fm-screen">
+        <div className="fm-screen fm-fill">
             {head}
             <div className="fm-body">
                 <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(total)}</p>
-                {it.promptAr && <p className="fm-ask fm-small">{it.promptAr}</p>}
-                <p className={'fm-ask' + (it.en ? ' fm-en' : '')} dir={it.en ? 'ltr' : undefined}>{it.prompt}</p>
+                <div className="fm-prompt">
+                    <p className="fm-kicker">{kicker}</p>
+                    <p className={'fm-ptext' + (it.en ? ' fm-en' : '')} dir={it.en ? 'ltr' : undefined}><Mixed text={it.prompt} /></p>
+                    <div className="fm-prule" />
+                </div>
+                <div className="fm-answers">
                 {it.options.map((o, n) => (
                     <button
                         type="button"
@@ -144,12 +169,13 @@ export function UnitExam({
                         className={'fm-choice' + (it.en ? ' fm-en' : ' fm-ar') + (checked && n === it.answer ? ' fm-ok' : '') + (checked && n === pick && n !== it.answer ? ' fm-no' : '')}
                         onClick={() => setPick(n)}
                     >
-                        {o}
+                        <Mixed text={o} />
                         {checked && n === it.answer && <span className="fm-mark"><Icon name="check" /></span>}
                         {checked && n === pick && n !== it.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                     </button>
                 ))}
-                {checked && <div className="fm-bigcard"><p className="fm-why">{it.why}</p></div>}
+                </div>
+                {checked && <div className="fm-bigcard"><p className="fm-why"><Mixed text={it.why} /></p></div>}
                 {checked ? (
                     <button
                         type="button"

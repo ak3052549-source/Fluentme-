@@ -19,24 +19,6 @@
 @font-face {
   font-family: 'IBM Plex Sans Arabic';
   font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url('./assets/fonts/IBMPlexSansArabic-600.woff2') format('woff2');
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
-}
-
-@font-face {
-  font-family: 'IBM Plex Sans Arabic';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url('./assets/fonts/IBMPlexSansArabic-600-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'IBM Plex Sans Arabic';
-  font-style: normal;
   font-weight: 700;
   font-display: swap;
   src: url('./assets/fonts/IBMPlexSansArabic-700.woff2') format('woff2');
@@ -68,7 +50,7 @@
 }
 
 html, body, #root { margin: 0; min-height: 100%; }
-body { background: var(--ds-page); }
+body { background: var(--ds-page, #FAF4E9); }
 
 /* FluentMe — clay and saffron. Every class prefixed fm-. */
 .fm-app, .fm-screen, .fm-lesson, .fm-celebrate {
@@ -150,7 +132,7 @@ body { background: var(--ds-page); }
 .fm-choice:active { transform: scale(.99); }
 .fm-choice.fm-sel { border-color: var(--clay); background: #FBEDE6; }
 .fm-choice.fm-ok { border-color: var(--sage); background: #EAF1E5; box-shadow: 0 1px 2px rgba(43, 29, 20, .04), 0 10px 20px -14px rgba(111, 139, 94, .55); }
-.fm-choice.fm-no { border-color: #D98A34; background: #FDF1E1; color: #7A4A16; box-shadow: 0 1px 2px rgba(43, 29, 20, .04), 0 10px 20px -14px rgba(217, 138, 52, .55); }
+.fm-choice.fm-no { border-color: #B4553A; background: #F8E4DE; color: #7E3320; text-decoration: line-through; text-decoration-color: rgba(180, 85, 58, .6); text-decoration-thickness: 1.5px; box-shadow: none; }
 .fm-choice.fm-en { text-align: left; }
 .fm-playbtn { width: 96px; height: 96px; border-radius: 50%; border: 3px solid var(--clay-d); background: linear-gradient(160deg, var(--saffron), var(--clay)); color: #fff; font-size: 38px; cursor: pointer; margin: 4px 0 6px; box-shadow: 0 5px 0 var(--clay-d); }
 .fm-playbtn.fm-playing { animation: fmpulse .9s ease-in-out infinite; }
@@ -168,7 +150,7 @@ body { background: var(--ds-page); }
 .fm-fb-ok { background: #EAF1E5; border: 2px solid #C9D8BE; }
 .fm-fb-no { background: #FDF1E1; border: 2px solid #E9BE8A; }
 .fm-fb b { font-size: 15px; }
-.fm-fb-en { direction: ltr; text-align: left; font-size: 16px; font-weight: 600; font-family: var(--font-en); }
+.fm-fb-en { direction: ltr; text-align: left; font-size: 16px; font-weight: 700; font-family: var(--font-en); }
 .fm-fb-ar { font-size: 14px; color: var(--dim2); }
 .fm-spk2 { align-self: flex-start; background: none; border: 1.5px solid var(--line2); border-radius: 999px; padding: 5px 11px; font-size: 12.5px; color: var(--dim2); cursor: pointer; margin-top: 4px; font-family: inherit; }
 .fm-foot { padding-top: 18px; }
@@ -193,7 +175,7 @@ body { background: var(--ds-page); }
 .fm-screen { min-height: 480px; }
 /* short side screens fill the phone: content centred, action pinned to the bottom.
    The 48px is the file card's own padding (24px top + 24px bottom). */
-.fm-screen.fm-fill { display: flex; flex-direction: column; min-height: calc(100vh - 48px); min-height: calc(100dvh - 48px); }
+.fm-screen.fm-fill { display: flex; flex-direction: column; min-height: calc(100vh - 48px); min-height: min(calc(100dvh - 48px), 852px); }
 .fm-fill > .fm-screentop, .fm-fill > .fm-lbar, .fm-fill > .fm-footarea { flex: 0 0 auto; }
 .fm-fill > .fm-body { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; }
 .fm-fill > .fm-footarea { padding-top: 10px; }
@@ -211,7 +193,7 @@ body { background: var(--ds-page); }
 .fm-center { text-align: center; }
 .fm-big { display: block; font-size: 52px; line-height: 1.2; }
 .fm-bigh { font-size: 24px; margin: 6px 0; }
-.fm-qtext { font-size: 20px; line-height: 1.45; margin: 0; font-weight: 600; }
+.fm-qtext { font-size: 20px; line-height: 1.45; margin: 0; font-weight: 700; }
 .fm-why { font-size: 13.5px; color: var(--dim2); background: var(--saffron-s); border-radius: 12px; padding: 10px 12px; margin: 10px 0; line-height: 1.6; }
 .fm-soundhead { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
 .fm-soundtag { font-size: 22px; font-weight: 700; color: var(--clay); }
@@ -304,24 +286,24 @@ body { background: var(--ds-page); }
 /* ---------- week strip ---------- */
 .fm-week { margin-top: 14px; background: var(--card); border: 1.5px solid var(--line2); border-radius: 22px; padding: 13px 14px 9px; box-shadow: 0 1px 2px rgba(43, 29, 20, .04), 0 12px 24px -20px rgba(43, 29, 20, .5); }
 .fm-week-head { display: flex; align-items: center; justify-content: space-between; font-size: 12.5px; color: var(--dim2); margin-bottom: 8px; }
-.fm-week-streak { color: var(--clay-d); font-weight: 600; }
+.fm-week-streak { color: var(--clay-d); font-weight: 700; }
 .fm-week-row { display: flex; gap: 5px; }
 .fm-day { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 5px; font-size: 13px; color: var(--dim2); padding: 7px 0 5px; border-radius: 14px; }
-.fm-day > span { font-weight: 600; line-height: 1.1; }
+.fm-day > span { font-weight: 700; line-height: 1.1; }
 .fm-day i { width: 23px; height: 23px; border-radius: 50%; border: 1.5px solid var(--line2); display: flex; align-items: center; justify-content: center; font-style: normal; font-size: 11px; color: transparent; }
-.fm-day-on { color: var(--clay-d); font-weight: 600; }
+.fm-day-on { color: var(--clay-d); font-weight: 700; }
 .fm-day-on i { background: linear-gradient(160deg, var(--saffron), var(--clay)); border-color: transparent; color: #fff; }
 .fm-day-today { background: var(--saffron-s); }
 
 /* ---------- answer state marks ---------- */
 .fm-mark { position: absolute; inset-inline-end: 13px; top: 50%; transform: translateY(-50%); width: 23px; height: 23px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12.5px; font-weight: 700; color: #fff; }
 .fm-choice.fm-ok .fm-mark { background: var(--sage); }
-.fm-choice.fm-no .fm-mark { background: #D98A34; }
+.fm-choice.fm-no .fm-mark { background: #B4553A; }
 
 /* ---------- review due card ---------- */
 .fm-due { margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; background: var(--saffron-s); border: 1.5px solid #EFD3A6; border-radius: 22px; padding: 13px 14px; box-shadow: 0 1px 2px rgba(43, 29, 20, .04), 0 12px 24px -20px rgba(43, 29, 20, .5); }
 .fm-due-info { display: flex; flex-direction: column; gap: 3px; }
-.fm-due-tag { font-size: 11.5px; color: var(--clay-d); font-weight: 600; }
+.fm-due-tag { font-size: 11.5px; color: var(--clay-d); font-weight: 700; }
 .fm-due-n { font-size: 15px; font-weight: 700; color: var(--ink2); }
 .fm-due-btn { border: 0; border-radius: 999px; background: var(--clay); color: #fff; font-family: inherit; font-weight: 700; font-size: 14px; padding: 11px 22px; cursor: pointer; box-shadow: 0 1px 2px rgba(142, 63, 44, .18), 0 12px 22px -14px rgba(180, 85, 60, .7); transition: transform .1s ease; }
 .fm-due-btn:active { transform: scale(.97); }
@@ -333,7 +315,7 @@ body { background: var(--ds-page); }
 
 /* ---------- review grades ---------- */
 .fm-grades { display: flex; gap: 8px; margin: 10px 0 4px; flex-wrap: wrap; }
-.fm-grade { flex: 1 1 0; min-width: 68px; border: 1.5px solid var(--line2); background: var(--card); border-radius: 999px; padding: 11px 10px; font-family: inherit; font-size: 13.5px; font-weight: 600; color: var(--ink2); cursor: pointer; box-shadow: 0 1px 2px rgba(43, 29, 20, .04); transition: transform .1s ease; }
+.fm-grade { flex: 1 1 0; min-width: 68px; border: 1.5px solid var(--line2); background: var(--card); border-radius: 999px; padding: 11px 10px; font-family: inherit; font-size: 13.5px; font-weight: 700; color: var(--ink2); cursor: pointer; box-shadow: 0 1px 2px rgba(43, 29, 20, .04); transition: transform .1s ease; }
 .fm-grade:active { transform: scale(.97); }
 .fm-grade:disabled { opacity: .75; cursor: default; }
 .fm-g-again { border-color: #E3B9A9; background: #FBEDE6; color: #8E3F2C; }
@@ -344,7 +326,7 @@ body { background: var(--ds-page); }
 
 /* ---------- sounds ---------- */
 .fm-pair2 { display: flex; align-items: center; gap: 8px; border-top: 1.5px solid var(--line2); padding: 9px 0; flex-wrap: wrap; }
-.fm-word { display: flex; align-items: center; gap: 6px; border: 1.5px solid var(--line2); background: var(--card); border-radius: 999px; padding: 7px 12px; font-family: inherit; font-size: 14.5px; font-weight: 600; color: var(--ink2); cursor: pointer; }
+.fm-word { display: flex; align-items: center; gap: 6px; border: 1.5px solid var(--line2); background: var(--card); border-radius: 999px; padding: 7px 12px; font-family: inherit; font-size: 14.5px; font-weight: 700; color: var(--ink2); cursor: pointer; }
 .fm-word.fm-playing { border-color: var(--clay); color: var(--clay); }
 .fm-pairhint { font-size: 11.5px; color: var(--dim2); margin-inline-start: auto; }
 .fm-drillbtn { margin-top: 10px; }
@@ -469,3 +451,82 @@ body { background: var(--ds-page); }
 .fm-step-exam { border-color: var(--clay); color: var(--clay); font-weight: 700; }
 .fm-step-off { opacity: .42; cursor: default; }
 .fm-step-done { border-color: var(--sage); color: var(--sage); }
+
+/* The question is not an option. The prompt says what is being asked; the
+   answers are a set below it. Before this, both sat in the same card and the
+   prompt read as a fifth choice. */
+.fm-prompt { margin: 4px 0 18px; text-align: center; }
+.fm-prompt .fm-kicker { margin: 0 0 6px; font-size: 12px; color: var(--clay); letter-spacing: .01em; }
+.fm-prompt .fm-ptext { margin: 0; font-size: 21px; font-weight: 700; line-height: 1.5; color: var(--ink); }
+.fm-prompt .fm-prule { width: 32px; height: 3px; border-radius: 99px; background: var(--clay); opacity: .45; margin: 12px auto 0; }
+.fm-answers { display: flex; flex-direction: column; gap: 8px; }
+.fm-answers .fm-choice { border-radius: 16px; box-shadow: none; }
+.fm-scenecard { background: var(--saffron-s); border: 0; border-radius: 18px; box-shadow: none; padding: 18px 16px; margin-bottom: 14px; }
+.fm-sceneline { margin: 0 0 10px; text-align: center; }
+.fm-player { position: sticky; top: 0; z-index: 4; display: flex; align-items: center; gap: 10px; background: var(--card); border: 1.5px solid var(--line2); border-radius: 16px; padding: 8px 10px; margin-bottom: 12px; box-shadow: 0 1px 2px rgba(43, 29, 20, .04), 0 10px 22px -18px rgba(43, 29, 20, .5); }
+.fm-player .fm-cta { margin: 0; padding: 9px 16px; font-size: 15px; width: auto; flex: 0 0 auto; }
+.fm-player .fm-plabel { margin: 0; font-size: 13px; color: var(--dim2); flex: 1 1 auto; min-width: 0; text-align: start; }
+.fm-playerbox { position: sticky; top: 0; z-index: 4; background: var(--cream, #FBF6EC); padding-bottom: 6px; }
+
+/* A short English phrase must not be split across two lines: a bracket cut in
+   half reads as a second bracket, and a reader can take it for a different rule. */
+.fm-iso { unicode-bidi: isolate; }
+.fm-iso-nw { white-space: nowrap; }
+/* The player is one control, not two big ones. */
+.fm-playbtn { width: 68px; height: 68px; font-size: 27px; box-shadow: 0 4px 0 var(--clay-d); }
+.fm-grades { gap: 6px; }
+.fm-grade { flex: 0 0 auto; min-width: 0; padding: 8px 14px; font-size: 13px; }
+
+/* The player reads as one centred unit: a medium control with its slow-playback
+   pill sized to its text underneath, not a big circle off to the side. */
+.fm-playerbox { text-align: center; }
+.fm-playerbox .fm-scene { text-align: center; }
+.fm-playbtn { display: block; width: 58px; height: 58px; font-size: 23px; margin: 8px auto 10px; }
+.fm-playerbox .fm-grades { justify-content: center; }
+
+/* The screen order says what the app is for before what it can do. */
+.fm-navh { margin: 18px 0 8px; font-size: 13px; font-weight: 700; color: var(--dim2); text-align: right; }
+
+/* The app owns its own scroll area instead of growing the page: the viewer used
+   to stretch the frame to 7000px and cut a card wherever the frame ended. */
+.fm-app { max-height: min(100dvh, 852px); overflow-y: auto; overscroll-behavior: contain; }
+
+/* A locked unit says what opens it, and the steps inside a unit say what they are. */
+.fm-unitlock { margin: -4px 0 10px; font-size: 12.5px; color: var(--dim2); text-align: center; }
+.fm-stepgroup { margin: 10px 0 6px; font-size: 12px; font-weight: 700; color: var(--dim2); text-align: right; }
+
+/* The language switch: small, in the header, never over the lesson. */
+.fm-lang { border: 1.5px solid var(--line2); background: var(--card); color: var(--ink2); border-radius: 999px; padding: 6px 12px; font-family: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+.fm-lang:active { transform: scale(.97); }
+/* Mirroring uses logical alignment so one rule serves both directions. */
+.fm-navh, .fm-stepgroup, .fm-unitlock { text-align: start; }
+
+/* A review item sits under its counter, not floating in the middle of the screen.
+   Scoped to the review so the exam and the conversation stay centred. */
+.fm-reviewscreen > .fm-body { justify-content: flex-start; padding-top: 8px; }
+
+/* A start card sits in the middle of its screen, not at the top of an empty one. */
+.fm-body-mid { display: flex; flex-direction: column; justify-content: center; min-height: 60vh; }
+
+/* A seen word carries one quiet mark. It is memory, not progress: there is no
+   percentage and nothing to finish on this shelf. */
+.fm-tile-seen { position: absolute; top: 8px; inset-inline-start: 10px; width: 7px; height: 7px; border-radius: 50%; background: var(--sage); opacity: .85; }
+.fm-tile { position: relative; }
+.fm-frame{display:contents}
+
+/* The unit's sentence patterns, on the transcript where he has just heard them. */
+.fm-patterns { margin: 12px 0 4px; }
+.fm-pat { padding: 10px 0; border-top: 1px solid var(--line2); }
+.fm-pat:first-of-type { border-top: 0; }
+.fm-pat .fm-en { margin: 0; font-size: 15px; font-weight: 700; }
+.fm-patwhen { margin: 2px 0 0; font-size: 12.5px; color: var(--clay-d); }
+
+/* A screen whose player must stay reachable starts at the top, not centred:
+   centring put the listen button in the middle of the screen and the first
+   question above it. */
+.fm-fill > .fm-body.fm-body-top { justify-content: flex-start; }
+
+.fm-why .fm-whyp { margin: 2px 0; }
+
+.fm-why .fm-whylabel { font-weight: 700; }
+.fm-why .fm-whysay { display: block; margin-top: 1px; }

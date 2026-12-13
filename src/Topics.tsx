@@ -46,7 +46,7 @@ function topicsOf(units: Unit[]): Topic[] {
 }
 
 
-function Tile({ w, onOpen }: { w: Word; onOpen: (w: Word) => void }) {
+function Tile({ w, onOpen, seen }: { w: Word; onOpen: (w: Word) => void; seen?: boolean }) {
     const drawn = hasArt(w.id);
     if (!drawn && isWordOnly(w.id)) {
         return (
@@ -66,6 +66,7 @@ function Tile({ w, onOpen }: { w: Word; onOpen: (w: Word) => void }) {
             </span>
             <span className="fm-tile-en fm-en">{w.en}</span>
             <span className="fm-tile-ar">{glossPlain(w.ar)}</span>
+            {seen && <span className="fm-tile-seen" aria-label="رأيتها في درس">•</span>}
             {drawn && <span className="fm-tile-spk"><Icon name="speaker" /></span>}
         </button>
     );
@@ -124,7 +125,7 @@ function bankTopics(topics: BankTopic[]): Topic[] {
         .filter((t) => t.words.length > 0);
 }
 
-export function Topics({ onExit }: { onExit: () => void }) {
+export function Topics({ onExit, seen }: { onExit: () => void; seen?: Record<string, number> }) {
     const [open, setOpen] = useState<string | null>(null);
     const [card, setCard] = useState<Word | null>(null);
     const units = (D.units || []) as Unit[];
@@ -146,7 +147,7 @@ export function Topics({ onExit }: { onExit: () => void }) {
                         {sec.title ? <h3 className="fm-secth">{sec.title}</h3> : null}
                         <div className="fm-tiles">
                             {sec.words.map((w) => (
-                                <Tile key={w.id} w={w} onOpen={(x) => { setCard(x); speak(x.en); }} />
+                                <Tile key={w.id} w={w} seen={!!(seen && seen[w.id])} onOpen={(x) => { setCard(x); speak(x.en); }} />
                             ))}
                         </div>
                     </div>

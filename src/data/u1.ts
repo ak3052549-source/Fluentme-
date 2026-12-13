@@ -20,7 +20,7 @@ export const U1: any[] = [
         "en": "hi",
         "ar": "أهلًا (غير رسمية)",
         "pos": "تحية",
-        "ex_en": "Hi Sara, how are you?",
+        "ex_en": "Hi, how are you?",
         "ex_ar": "أهلًا سارة، كيف حالك؟",
         "src": "added",
         "section": "U1S1"
@@ -31,7 +31,7 @@ export const U1: any[] = [
         "en": "good morning",
         "ar": "صباح الخير",
         "pos": "تحية",
-        "ex_en": "Good morning, Mr Hassan.",
+        "ex_en": "Good morning, sir.",
         "ex_ar": "صباح الخير يا أستاذ حسن.",
         "src": "book p91",
         "section": "U1S1"
@@ -108,7 +108,7 @@ export const U1: any[] = [
         "en": "welcome",
         "ar": "أهلًا وسهلًا",
         "pos": "عبارة",
-        "ex_en": "Welcome to Cairo!",
+        "ex_en": "Welcome to my home!",
         "ex_ar": "أهلًا بك في القاهرة!",
         "src": "added",
         "section": "U1S1"
@@ -141,7 +141,7 @@ export const U1: any[] = [
         "en": "friend",
         "ar": "صديق",
         "pos": "اسم",
-        "ex_en": "Sara is a friend of mine.",
+        "ex_en": "She is a friend of mine.",
         "ex_ar": "سارة من أصدقائي.",
         "src": "book p92",
         "section": "U1S2"
@@ -174,7 +174,7 @@ export const U1: any[] = [
         "en": "from",
         "ar": "من (بلد/مكان)",
         "pos": "حرف جر",
-        "ex_en": "I'm from Egypt.",
+        "ex_en": "I'm from Canada.",
         "ex_ar": "أنا من مصر.",
         "src": "book p91",
         "section": "U1S2"
@@ -185,7 +185,7 @@ export const U1: any[] = [
         "en": "live",
         "ar": "يعيش / يسكن",
         "pos": "فعل",
-        "ex_en": "I live in London.",
+        "ex_en": "I live on a quiet street.",
         "ex_ar": "أنا أسكن في لندن.",
         "src": "book p94",
         "section": "U1S2"

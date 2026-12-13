@@ -6,8 +6,10 @@ import React, { useRef, useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
+import { Mixed } from './bidi';
 import { LISTEN_QUESTIONS, LQ } from './listening';
 import { DLG_AUDIO } from './listenAudio';
+import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
 
 export function UnitTalk({
     dialogueId,
@@ -21,6 +23,13 @@ export function UnitTalk({
     onPass: () => void;
 }) {
     const d = (D.dialogues || []).find((x: any) => x.id === dialogueId);
+    // The unit's five patterns, shown on the transcript after the questions, so
+    // what he just heard has a shape he can take away and say himself.
+    const unitId =
+        Object.keys(UNIT_TEXTS).find((k) => UNIT_TEXTS[k].indexOf(dialogueId) >= 0) ||
+        Object.keys(UNIT_DIALOGUE).find((k) => UNIT_DIALOGUE[k] === dialogueId) ||
+        '';
+    const pats = (D.phrases || []).filter((x: any) => x.unit === unitId);
     const all: LQ[] = LISTEN_QUESTIONS[dialogueId] || [];
     const total = all.length;
     const need = Math.max(2, Math.ceil(total * 0.6));
@@ -88,13 +97,25 @@ export function UnitTalk({
                             {passed ? 'تم' : 'أعد المحاولة'}
                         </button>
                     </div>
+                    {pats.length > 0 && (
+                        <div className="fm-bigcard fm-patterns">
+                            <p className="fm-kicker">عبارات هذه الوحدة</p>
+                            {pats.map((pt: any) => (
+                                <div key={pt.id} className="fm-pat">
+                                    <p className="fm-en" dir="ltr"><Mixed text={pt.en} /></p>
+                                    <p className="fm-dim fm-small"><Mixed text={pt.ar} /></p>
+                                    <p className="fm-patwhen">{pt.when_ar}</p>
+                                </div>
+                            ))}
+                        </div>
+                    )}
                     <div className="fm-lines">
                         {(d.lines || []).map((ln: any, n: number) => (
                             <div key={n} className="fm-line">
                                 <span className="fm-who">{ln.who}</span>
                                 <div>
                                     <p className="fm-en" dir="ltr">{ln.en}</p>
-                                    <p className="fm-dim fm-small">{ln.ar}</p>
+                                    <p className="fm-dim fm-small"><Mixed text={ln.ar} /></p>
                                 </div>
                             </div>
                         ))}
@@ -106,23 +127,28 @@ export function UnitTalk({
 
     const q = all[i];
     return (
-        <div className="fm-screen">
+        <div className="fm-screen fm-fill">
             {head}
-            <div className="fm-body">
+            <div className="fm-body fm-body-top">
+                <div className="fm-player">
+                    <button type="button" className="fm-cta fm-cta-sm" onClick={play}>
+                        {playing ? 'استمع مرة أخرى' : 'استمع'}
+                    </button>
+                    <p className="fm-plabel">{d.title_ar}</p>
+                    {DLG_AUDIO[dialogueId] && (
+                        <audio ref={audio} src={DLG_AUDIO[dialogueId]} onEnded={() => setPlaying(false)} />
+                    )}
+                </div>
                 {i === 0 && !checked && (
-                    <div className="fm-bigcard">
-                        <p className="fm-ask">{d.title_ar}</p>
-                        <p className="fm-dim fm-small">{d.scene_ar}</p>
-                        <button type="button" className="fm-cta" onClick={play}>
-                            {playing ? 'استمع مرة أخرى' : 'استمع'}
-                        </button>
-                        {DLG_AUDIO[dialogueId] && (
-                            <audio ref={audio} src={DLG_AUDIO[dialogueId]} onEnded={() => setPlaying(false)} />
-                        )}
-                    </div>
+                    <p className="fm-dim fm-small fm-sceneline">{d.scene_ar}</p>
                 )}
                 <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(total)}</p>
-                <p className="fm-ask" dir="ltr">{q.q}</p>
+                <div className="fm-prompt">
+                    <p className="fm-kicker">اسمع ثم أجب</p>
+                    <p className="fm-ptext" dir="ltr"><Mixed text={q.q} /></p>
+                    <div className="fm-prule" />
+                </div>
+                <div className="fm-answers">
                 {q.options.map((o, n) => (
                     <button
                         type="button"
@@ -131,12 +157,13 @@ export function UnitTalk({
                         className={'fm-choice fm-ar' + (checked && n === q.answer ? ' fm-ok' : '') + (checked && n === pick && n !== q.answer ? ' fm-no' : '')}
                         onClick={() => setPick(n)}
                     >
-                        {o}
+                        <Mixed text={o} />
                         {checked && n === q.answer && <span className="fm-mark"><Icon name="check" /></span>}
                         {checked && n === pick && n !== q.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                     </button>
                 ))}
-                {checked && <div className="fm-bigcard"><p className="fm-why">{q.why}</p></div>}
+                </div>
+                {checked && <div className="fm-bigcard"><p className="fm-why"><Mixed text={q.why} /></p></div>}
                 {checked ? (
                     <button
                         type="button"

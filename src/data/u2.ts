@@ -9,7 +9,7 @@ export const U2: any[] = [
         "en": "mother",
         "ar": "أم",
         "pos": "اسم",
-        "ex_en": "My mother is a teacher.",
+        "ex_en": "His mother is a teacher.",
         "ex_ar": "أمي مدرّسة.",
         "src": "book p18",
         "section": "U2S1"
@@ -20,7 +20,7 @@ export const U2: any[] = [
         "en": "father",
         "ar": "أب",
         "pos": "اسم",
-        "ex_en": "My father works in a bank.",
+        "ex_en": "Her father works in a bank.",
         "ex_ar": "أبي يعمل في بنك.",
         "src": "book p18",
         "section": "U2S1"
@@ -31,7 +31,7 @@ export const U2: any[] = [
         "en": "sister",
         "ar": "أخت",
         "pos": "اسم",
-        "ex_en": "My sister is two years younger than me.",
+        "ex_en": "His sister is two years younger than him.",
         "ex_ar": "أختي أصغر مني بسنتين.",
         "src": "book p92",
         "section": "U2S1"
@@ -42,7 +42,7 @@ export const U2: any[] = [
         "en": "brother",
         "ar": "أخ",
         "pos": "اسم",
-        "ex_en": "My brother and I share a room.",
+        "ex_en": "His brother shares a room with him.",
         "ex_ar": "أخي وأنا نتشارك غرفة.",
         "src": "book p92",
         "section": "U2S1"
@@ -53,7 +53,7 @@ export const U2: any[] = [
         "en": "son",
         "ar": "ابن",
         "pos": "اسم",
-        "ex_en": "My son is five years old.",
+        "ex_en": "Her son is five years old.",
         "ex_ar": "ابني عمره خمس سنوات.",
         "src": "book p92",
         "section": "U2S1"
@@ -64,7 +64,7 @@ export const U2: any[] = [
         "en": "daughter",
         "ar": "ابنة",
         "pos": "اسم",
-        "ex_en": "My daughter is at school.",
+        "ex_en": "Their daughter is at school.",
         "ex_ar": "ابنتي في المدرسة.",
         "src": "book p18",
         "section": "U2S1"
@@ -75,7 +75,7 @@ export const U2: any[] = [
         "en": "wife",
         "ar": "زوجة",
         "pos": "اسم",
-        "ex_en": "My wife is from Italy.",
+        "ex_en": "My friend is from Italy.",
         "ex_ar": "زوجتي من إيطاليا.",
         "src": "book p18",
         "section": "U2S1"
@@ -86,7 +86,7 @@ export const U2: any[] = [
         "en": "husband",
         "ar": "زوج",
         "pos": "اسم",
-        "ex_en": "My husband cooks very well.",
+        "ex_en": "Her husband cooks very well.",
         "ex_ar": "زوجي يطبخ جيدًا.",
         "src": "book p92",
         "section": "U2S1"
@@ -97,7 +97,7 @@ export const U2: any[] = [
         "en": "uncle",
         "ar": "عم / خال",
         "pos": "اسم",
-        "ex_en": "My uncle lives in Alexandria.",
+        "ex_en": "His uncle lives in another city.",
         "ex_ar": "عمي يعيش في الإسكندرية.",
         "src": "book p18",
         "section": "U2S2"
@@ -108,7 +108,7 @@ export const U2: any[] = [
         "en": "aunt",
         "ar": "عمة / خالة",
         "pos": "اسم",
-        "ex_en": "My aunt has three children.",
+        "ex_en": "Her aunt has three children.",
         "ex_ar": "خالتي لديها ثلاثة أطفال.",
         "src": "book p18",
         "section": "U2S2"
@@ -119,7 +119,7 @@ export const U2: any[] = [
         "en": "grandfather",
         "ar": "جد",
         "pos": "اسم",
-        "ex_en": "My grandfather is eighty.",
+        "ex_en": "His grandfather is eighty.",
         "ex_ar": "جدي عمره ثمانون سنة.",
         "src": "book p18",
         "section": "U2S2"
@@ -130,7 +130,7 @@ export const U2: any[] = [
         "en": "grandmother",
         "ar": "جدة",
         "pos": "اسم",
-        "ex_en": "My grandmother lives with us.",
+        "ex_en": "His grandmother lives with them.",
         "ex_ar": "جدتي تعيش معنا.",
         "src": "book p18",
         "section": "U2S2"
@@ -141,7 +141,7 @@ export const U2: any[] = [
         "en": "cousin",
         "ar": "ابن أو بنت العم أو العمة أو الخال أو الخالة",
         "pos": "اسم",
-        "ex_en": "My cousin is a doctor.",
+        "ex_en": "Her cousin is a doctor.",
         "ex_ar": "ابن عمي طبيب.",
         "src": "book p18",
         "section": "U2S2"
@@ -152,7 +152,7 @@ export const U2: any[] = [
         "en": "child",
         "ar": "طفل",
         "pos": "اسم",
-        "ex_en": "My child is three years old.",
+        "ex_en": "Their child is three years old.",
         "ex_ar": "طفلي عمره ثلاث سنوات.",
         "src": "book p19",
         "section": "U2S2"
@@ -163,7 +163,7 @@ export const U2: any[] = [
         "en": "children",
         "ar": "أطفال",
         "pos": "اسم",
-        "ex_en": "I have two children.",
+        "ex_en": "They have two children.",
         "ex_ar": "لدي طفلان.",
         "src": "book p19",
         "section": "U2S2"
@@ -174,7 +174,7 @@ export const U2: any[] = [
         "en": "parents",
         "ar": "الوالدان",
         "pos": "اسم",
-        "ex_en": "My parents live in Cairo.",
+        "ex_en": "Her parents live in another city.",
         "ex_ar": "والداي يعيشان في القاهرة.",
         "src": "book p19",
         "section": "U2S2"
@@ -196,7 +196,7 @@ export const U2: any[] = [
         "en": "family",
         "ar": "عائلة",
         "pos": "اسم",
-        "ex_en": "This is my family.",
+        "ex_en": "How many people are in your family?",
         "ex_ar": "هذه عائلتي.",
         "src": "added",
         "section": "U2S2"

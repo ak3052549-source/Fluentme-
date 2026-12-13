@@ -21,6 +21,9 @@ export type Progress = {
 };
 
 const KEY = 'fm3';
+// Saved places are versioned: an older object is migrated on read, never
+// discarded, and a newer one is left alone rather than overwritten blindly.
+const STORAGE_VERSION = 2;
 const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: false, srs: {}, units: {}, steps: {} };
 
 let memory: Progress | null = null;
@@ -40,6 +43,18 @@ export function load(): Progress {
     if (memory) return memory;
     try {
         const raw = window.localStorage.getItem(KEY);
+        if (raw) {
+            try {
+                const parsed = JSON.parse(raw);
+                const obj = parsed && parsed.v === STORAGE_VERSION && parsed.p ? parsed.p : parsed;
+                memory = { ...blank, ...obj };
+                memoryStamp = Number(window.localStorage.getItem(KEY + '.at')) || 0;
+                return memory;
+            } catch {
+                /* fall through to the plain read below */
+            }
+        }
+        memoryStamp = Number(window.localStorage.getItem(KEY + '.at')) || 0;
         memory = raw ? { ...blank, ...JSON.parse(raw) } : { ...blank };
     } catch (e) {
         storageOk = false;
@@ -48,17 +63,140 @@ export function load(): Progress {
     return memory;
 }
 
+let memoryStamp = 0;
+
 export function save(p: Progress) {
     memory = p;
+    memoryStamp = Date.now();
     try {
-        window.localStorage.setItem(KEY, JSON.stringify(p));
+        window.localStorage.setItem(KEY, JSON.stringify({ v: STORAGE_VERSION, p }));
+        window.localStorage.setItem(KEY + '.at', String(memoryStamp));
     } catch (e) {
         storageOk = false;
     }
 }
 
+// Ask once for storage that is not evicted under pressure. A refusal is not a
+// failure: the place is still written, it is just not guaranteed to survive a
+// cleanup.
+export async function askPersistent(): Promise<boolean> {
+    try {
+        if (!navigator.storage || !navigator.storage.persist) return false;
+        if (await navigator.storage.persisted()) return true;
+        return await navigator.storage.persist();
+    } catch {
+        return false;
+    }
+}
+
 export function persists(): boolean {
     return storageOk;
+}
+
+// A place that survives without storage.
+//
+// The preview runs the app in a frame where every storage API throws, and even
+// the content host blocks them at the response level. An address fragment is
+// not storage: it is part of the URL, so a reload, a bookmark or a shared link
+// carries the place anywhere. Every commit rewrites it silently.
+const FRAG = 'p';
+const FRAG_VERSION = 1;
+
+function b64e(str: string): string {
+    const bytes = new TextEncoder().encode(str);
+    let bin = '';
+    bytes.forEach((b) => { bin += String.fromCharCode(b); });
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+function b64d(str: string): string {
+    const pad = str.length % 4 ? '='.repeat(4 - (str.length % 4)) : '';
+    const bin = atob(str.replace(/-/g, '+').replace(/_/g, '/') + pad);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i += 1) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+}
+
+export function packPlace(p: Progress, now = Date.now()): string {
+    const slim = {
+        v: FRAG_VERSION,
+        t: now,
+        x: p.xp,
+        s: p.streak,
+        d: p.lastDay,
+        pl: p.placement,
+        ps: p.placed ? 1 : 0,
+        // The address carries the learning place, not the review schedule: with
+        // the schedule in it the token measured 45KB at A1 complete, and a link
+        // that long gets truncated by chat clients and by some browsers. Lessons,
+        // steps and passed units are what "come back to where you stopped" means;
+        // the schedule is rebuilt from what is done.
+        l: p.lessons,
+        st: p.steps,
+        u: p.units
+    };
+    return b64e(JSON.stringify(slim));
+}
+
+export function unpackPlace(token: string): { progress: Progress; at: number } | null {
+    try {
+        const o = JSON.parse(b64d(token));
+        if (!o || o.v !== FRAG_VERSION) return null;
+        return {
+            at: Number(o.t) || 0,
+            progress: {
+                ...blank,
+                xp: Number(o.x) || 0,
+                streak: Number(o.s) || 0,
+                lastDay: String(o.d || ''),
+                placement: String(o.pl || ''),
+                placed: !!o.ps,
+                lessons: o.l || {},
+                steps: o.st || {},
+                units: o.u || {},
+                srs: {},
+                days: {}
+            }
+        };
+    } catch {
+        return null;
+    }
+}
+
+function hashToken(): string | null {
+    try {
+        const h = window.location.hash || '';
+        const m = h.match(/[#&]p=([A-Za-z0-9\-_]+)/);
+        return m ? m[1] : null;
+    } catch {
+        return null;
+    }
+}
+
+// The address carries the place, so it is kept in step on every commit.
+export function writePlace(p: Progress) {
+    try {
+        const token = packPlace(p);
+        const url = window.location.pathname + window.location.search + '#p=' + token;
+        window.history.replaceState(null, '', url);
+    } catch {
+        /* a host that refuses history still has storage */
+    }
+}
+
+// Newer wins: a stale link must not overwrite real progress, and an older
+// build's fragment must not be read as this build's.
+export function loadNewest(): Progress {
+    const stored = load();
+    const token = hashToken();
+    const frag = token ? unpackPlace(token) : null;
+    if (!frag) return stored;
+    const storedAt = Number(memoryStamp) || 0;
+    if (frag.at >= storedAt) {
+        memory = frag.progress;
+        return frag.progress;
+    }
+    return stored;
 }
 
 export function touchDay(p: Progress): Progress {

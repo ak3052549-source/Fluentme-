@@ -7,7 +7,7 @@ export type Drill = { q: string; options: string[]; answer: number; why: string 
 
 export const GRAMMAR_DRILLS: Record<string, Drill> = {
     G1: {
-        q: 'This is Mona. ___ is my sister.',
+        q: 'This is my friend. ___ is a teacher.',
         options: ['She', 'Her', 'Hers', 'He'],
         answer: 0,
         why: 'قبل الفعل is نحتاج ضمير فاعل: She.',

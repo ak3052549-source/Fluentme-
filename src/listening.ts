@@ -8,7 +8,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D1: [
         {
             q: "Where is the man at the conference from?",
-            options: ["Italy", "Egypt", "Milan", "the city"],
+            options: ["Italy", "Spain", "Milan", "the city"],
             answer: 0,
             why: "\"I'm from Italy. My name is Marco.\"",
         },
@@ -468,7 +468,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D24: [
         {
             q: "Where is the parcel going?",
-            options: ["London", "Egypt", "Cairo", "Italy"],
+            options: ["London", "Spain", "Paris", "Italy"],
             answer: 0,
             why: "\"I want to send this parcel to London.\"",
         },
@@ -865,9 +865,108 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"No, it's paid.\"",
         },
     ],
+    D45: [
+        {
+            q: "What is the new colleague here for?",
+            options: ["his first day", "a meeting", "an interview", "a holiday"],
+            answer: 0,
+            why: "\"I'm here for my first day.\"",
+        },
+        {
+            q: "What does Omar ask to see?",
+            options: ["his badge", "his form", "his phone", "his email"],
+            answer: 0,
+            why: "\"Could I see your badge?\"",
+        },
+        {
+            q: "Where is the office?",
+            options: ["on the third floor", "at the entrance", "on the ground floor", "next to reception"],
+            answer: 0,
+            why: "\"The office is on the third floor.\"",
+        },
+        {
+            q: "Where is the manager?",
+            options: ["in a meeting", "at reception", "on holiday", "in the office"],
+            answer: 0,
+            why: "\"Is the manager in a meeting?\" \"Yes, until eleven.\"",
+        },
+        {
+            q: "What does the new colleague ask Omar to do later?",
+            options: ["introduce him to the team", "call the manager", "send an email", "show him the form"],
+            answer: 0,
+            why: "\"Could you introduce me to the team later?\"",
+        },
+    ],
+    D46: [
+        {
+            q: "What does the colleague give him?",
+            options: ["a form", "a pen", "a badge", "a document"],
+            answer: 0,
+            why: "\"This is the form for your first day.\"",
+        },
+        {
+            q: "What does he ask to borrow?",
+            options: ["a pen", "a phone", "a form", "a chair"],
+            answer: 0,
+            why: "\"Could I borrow a pen?\"",
+        },
+        {
+            q: "Why does he need it?",
+            options: ["he has nothing to write with", "he lost his bag", "he wants to draw", "he has to sign a contract"],
+            answer: 0,
+            why: "\"I have nothing to write with.\"",
+        },
+        {
+            q: "What does he not understand?",
+            options: ["a word", "the date", "the name", "the signature"],
+            answer: 0,
+            why: "\"I don't understand this word.\"",
+        },
+        {
+            q: "What does he ask the colleague to do at the end?",
+            options: ["explain it again", "write it down", "speak louder", "sign the form"],
+            answer: 0,
+            why: "\"Could you explain it again?\"",
+        },
+    ],
+    D47: [
+        {
+            q: "When is the break?",
+            options: ["at eleven", "at eight", "after lunch", "at ten"],
+            answer: 0,
+            why: "\"We have a break at eleven.\"",
+        },
+        {
+            q: "What does he want a copy of?",
+            options: ["a document", "an email", "a form", "a badge"],
+            answer: 0,
+            why: "\"Could I have a photocopy of this document?\"",
+        },
+        {
+            q: "Where can he get help?",
+            options: ["at reception", "on the third floor", "in the meeting", "at the entrance"],
+            answer: 0,
+            why: "\"Reception can help you.\"",
+        },
+        {
+            q: "What is he asked to send?",
+            options: ["an email to the customer", "a form to the manager", "a document to the team", "a message to reception"],
+            answer: 0,
+            why: "\"Could you send an email to the customer?\"",
+        },
+        {
+            q: "When will he start tomorrow?",
+            options: ["at eight", "at eleven", "after lunch", "at ten"],
+            answer: 0,
+            why: "\"I'm early tomorrow, so I can start at eight.\"",
+        },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string }> = {
+    D45: { a: 'أنت', b: 'زميلك الجديد' },
+    D46: { a: 'أنت', b: 'الزميل عند الاستقبال' },
+    D47: { a: 'أنت', b: 'زميلك في الاستراحة' },
     D1: { a: 'أنت', b: 'الشخص في المؤتمر' },
     D2: { a: 'أنت', b: 'النادل' },
     D3: { a: 'أنت', b: 'البائع' },

@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { D } from './data';
+import { Mixed } from './bidi';
 import { Icon } from './icons';
 import { wordById } from './types';
 import { fmt, pointUnit, questionNoun, streakText } from './ar';
@@ -36,8 +37,15 @@ function Top({ title, onExit }: { title: string; onExit: () => void }) {
 
 // The grammar list follows the course, not the order the points were written:
 // the nine family cards first, then each unit's points under the unit's name.
-function grammarGroups() {
-    const all: any[] = (D.grammar || []) as any[];
+function grammarGroups(q?: string) {
+    const needle = (q || '').trim().toLowerCase();
+    const all: any[] = ((D.grammar || []) as any[]).filter(
+        (g) =>
+            !needle ||
+            String(g.title_ar || '').indexOf(needle) >= 0 ||
+            String(g.title_en || '').toLowerCase().indexOf(needle) >= 0 ||
+            String(g.rule_ar || '').toLowerCase().indexOf(needle) >= 0
+    );
     const groups: any[] = [];
     const loose = all.filter((g) => !g.unit);
     if (loose.length) groups.push({ id: 'base', title: 'القواعد الأساسية', points: loose });
@@ -48,9 +56,9 @@ function grammarGroups() {
     return groups;
 }
 
-export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGrammarAnswer: (id: string, ok: boolean) => void }) {
-    const [q, setQ] = useState('');
-    const [tab, setTab] = useState<'words' | 'grammar'>('words');
+export function Library({ onExit, onGrammarAnswer, initialQuery }: { onExit: () => void; onGrammarAnswer: (id: string, ok: boolean) => void; initialQuery?: string }) {
+    const [q, setQ] = useState(initialQuery || '');
+    const [tab, setTab] = useState<'words' | 'grammar'>(initialQuery ? 'grammar' : 'words');
     const [runId, setRunId] = useState<string | null>(null);
     const { state, msg, play } = useVoice();
     const items = D.library.filter((x: any) => !q || x.en.indexOf(q.toLowerCase()) >= 0 || x.ar.indexOf(q) >= 0);
@@ -78,7 +86,12 @@ export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGra
                 </div>
                 {msg && <p className="fm-vmsg">{msg}</p>}
                 <div className="fm-list">
-                    {grammarGroups().map((grp: any) => (
+                    {grammarGroups(q).length === 0 && (
+                        <div className="fm-bigcard fm-center">
+                            <p className="fm-dim">لا توجد قاعدة بهذا البحث.</p>
+                        </div>
+                    )}
+                    {grammarGroups(q).map((grp: any) => (
                         <div key={grp.id}>
                             <h3 className="fm-h3">{grp.title}</h3>
                             {grp.points.map((g: any) => (
@@ -87,14 +100,30 @@ export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGra
                                         <span className="fm-soundtag">{g.title_ar}</span>
                                         <span className="fm-dim fm-en fm-gsub">{g.title_en}</span>
                                     </div>
-                                    <p className="fm-rule">{g.rule_ar}</p>
+                                    <p className="fm-rule"><Mixed text={g.rule_ar} /></p>
                                     {g.forms.map((f: any, n: number) => (
                                         <button type="button" className="fm-pair" key={n} onClick={() => play(f.example)}>
-                                            <span className="fm-dim">{f.label}</span>
-                                            <span className="fm-en fm-exline">{f.example}</span>
+                                            <span className="fm-dim"><Mixed text={f.label} /></span>
+                                            <span className="fm-en fm-exline"><Mixed text={f.example} /></span>
                                         </button>
                                     ))}
-                                    {g.common_mistake_ar && <p className="fm-why">{g.common_mistake_ar}</p>}
+                                    {g.common_mistake_ar && (
+                                        <div className="fm-why">
+                                            {String(g.common_mistake_ar).split('\n').map((ln: string, n: number) => {
+                                                // A label and an English sentence on one line fight over the
+                                                // colon. Split them: the label keeps its colon, the English
+                                                // keeps its own direction.
+                                                const cut = ln.indexOf('|');
+                                                if (cut < 0) return <p key={n} className="fm-whyp"><Mixed text={ln} /></p>;
+                                                return (
+                                                    <p key={n} className="fm-whyp">
+                                                        <span className="fm-whylabel">{ln.slice(0, cut)}</span>
+                                                        <span className="fm-whysay" dir="ltr"><Mixed text={ln.slice(cut + 1)} /></span>
+                                                    </p>
+                                                );
+                                            })}
+                                        </div>
+                                    )}
                                     {g.exercises && g.exercises.length > 0 ? (
                                         <>
                                             <button type="button" className="fm-cta" onClick={() => setRunId(g.id)}>ابدأ التمارين الستة</button>
@@ -104,7 +133,7 @@ export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGra
                                         const d = drillFor(g.id);
                                         return d ? (
                                             <div className="fm-grammarq">
-                                                <p className="fm-ask fm-en" dir="ltr">{d.q}</p>
+                                                <p className="fm-ask fm-en" dir="ltr"><Mixed text={d.q} /></p>
                                                 {d.options.map((o: string, n: number) => (
                                                     <button
                                                         type="button"
@@ -136,6 +165,13 @@ export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGra
             </div>
             <input className="fm-search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="ابحث عن تعبير…" />
             {msg && <p className="fm-vmsg">{msg}</p>}
+            {!items.length && (
+                <div className="fm-bigcard fm-center fm-empty">
+                    <div className="fm-big"><Icon name="library" /></div>
+                    <p className="fm-dim">لا شيء يطابق «{q}». جرّب كلمة أقصر، أو ابحث بالعربية.</p>
+                    <button type="button" className="fm-cta" onClick={() => setQ('')}>امسح البحث</button>
+                </div>
+            )}
             <div className="fm-list">
                 {items.map((x: any, i: number) => (
                     <div className="fm-libcard" key={i}>
@@ -182,9 +218,12 @@ export function ExamScreen({ onExit }: { onExit: () => void }) {
         return (
             <div className="fm-screen">
                 <Top title="امتحان A1" onExit={onExit} />
-                <div className="fm-bigcard">
-                    <p className="fm-dim">{questionNoun(total)}: معنى، ترتيب، سماع، وردّ في حوار.</p>
-                    <button type="button" className="fm-cta" onClick={start}>ابدأ</button>
+                <div className="fm-body fm-body-mid">
+                    <div className="fm-bigcard">
+                        <p className="fm-dim">{questionNoun(total)}: معنى، ترتيب، سماع، وردّ في حوار.</p>
+                        <p className="fm-dim fm-small">يمكنك الخروج في أي وقت والعودة إليه من جديد.</p>
+                        <button type="button" className="fm-cta" onClick={start}>ابدأ</button>
+                    </div>
                 </div>
             </div>
         );
@@ -208,7 +247,7 @@ export function ExamScreen({ onExit }: { onExit: () => void }) {
             <div className="fm-lbar fm-lbar2"><i style={{ width: Math.round((i / order.length) * 100) + '%' }} /></div>
             {msg && <p className="fm-vmsg">{msg}</p>}
             <p className="fm-ask">{q.type === 'phrase' ? 'ماذا تقول؟' : q.type === 'reply' ? 'اختر الردّ' : q.type === 'gap' ? 'أكمل الفراغ' : q.type === 'listen' ? 'اسمع واختر' : 'اختر المعنى'}</p>
-            <div className="fm-bigcard">
+            <div className="fm-scenecard">
                 {q.type === 'listen' ? (
                     <button type="button" className="fm-playbtn" onClick={() => play(q.prompt)}><Icon name="speaker" /></button>
                 ) : (

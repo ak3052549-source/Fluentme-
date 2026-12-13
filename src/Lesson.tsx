@@ -5,6 +5,7 @@ import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { playCue, unlockSound, isMuted, setMuted } from './sfx';
 import { Bar } from './motion';
 import { fmt, glossPlain } from './ar';
+import { Mixed } from './bidi';
 
 export type Lesson = { id: string; unitId: string; title: string; words: string[]; n: number };
 
@@ -189,7 +190,7 @@ export function LessonRun({
                     <>
                         <p className="fm-ask">اختر المعنى</p>
                         <button type="button" className="fm-bigword" onClick={() => play(ex.word.en)}>
-                            {ex.askEn ? ex.word.en : ex.word.ar}
+                            <Mixed text={ex.askEn ? ex.word.en : ex.word.ar} />
                             {ex.askEn && <span className="fm-spk"><Icon name="speaker" /></span>}
                         </button>
                         <div className="fm-opts">
@@ -201,7 +202,7 @@ export function LessonRun({
                                     className={'fm-choice' + (checked && n === ex.answer ? ' fm-ok' : '') + (checked && n === pick && n !== ex.answer ? ' fm-no' : '') + (pick === n && !checked ? ' fm-sel' : '') + (ex.askEn ? ' fm-ar' : ' fm-en')}
                                     onClick={() => setPick(n)}
                                 >
-                                    {o}
+                                    <Mixed text={o} />
                                     {checked && n === ex.answer && <span className="fm-mark"><Icon name="check" /></span>}
                                     {checked && n === pick && n !== ex.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                                 </button>
@@ -226,7 +227,7 @@ export function LessonRun({
                                     className={'fm-choice fm-ar' + (checked && n === ex.answer ? ' fm-ok' : '') + (checked && n === pick && n !== ex.answer ? ' fm-no' : '') + (pick === n && !checked ? ' fm-sel' : '')}
                                     onClick={() => setPick(n)}
                                 >
-                                    {o}
+                                    <Mixed text={o} />
                                     {checked && n === ex.answer && <span className="fm-mark"><Icon name="check" /></span>}
                                     {checked && n === pick && n !== ex.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                                 </button>

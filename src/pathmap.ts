@@ -12,4 +12,12 @@ export const UNIT_DIALOGUE: Record<string, string> = {
     U7: 'D5',
     U8: 'D12',
     U9: 'D44',
+    A2U1: 'D45',
+};
+
+// A unit can carry more than one listening text. The order is the order the
+// learner hears them, and the unit's conversation step is done when all of them
+// are answered.
+export const UNIT_TEXTS: Record<string, string[]> = {
+    A2U1: ['D45', 'D46', 'D47'],
 };

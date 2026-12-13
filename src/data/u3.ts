@@ -97,7 +97,7 @@ export const U3: any[] = [
         "en": "year",
         "ar": "سنة",
         "pos": "اسم",
-        "ex_en": "We go to Egypt every year.",
+        "ex_en": "We go to the sea every year.",
         "ex_ar": "نذهب إلى مصر كل سنة.",
         "src": "book p10",
         "section": "U3S2"

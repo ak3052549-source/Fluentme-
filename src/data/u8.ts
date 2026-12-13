@@ -218,7 +218,7 @@ export const U8: any[] = [
         "en": "travel",
         "ar": "يسافر",
         "pos": "فعل",
-        "ex_en": "I travel to Alexandria every summer.",
+        "ex_en": "I travel to the sea every summer.",
         "ex_ar": "أسافر إلى الإسكندرية كل صيف.",
         "src": "book p94",
         "section": "U8S2"
@@ -241,7 +241,7 @@ export const U8: any[] = [
         "en": "every day",
         "ar": "كل يوم",
         "pos": "ظرف زمان",
-        "ex_en": "I study English every day.",
+        "ex_en": "I study English at home every day.",
         "ex_ar": "أدرس الإنجليزية كل يوم.",
         "src": "added",
         "section": "U8S3"

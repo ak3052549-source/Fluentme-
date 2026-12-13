@@ -68,8 +68,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "flower",
         "ar": "زهرة",
         "pos": "اسم",
-        "ex_en": "I buy flowers for my mother every Friday.",
-        "ex_ar": "أشتري الزهور لأمي كل جمعة.",
+        "ex_en": "He buys flowers for his mother every Friday.",
+        "ex_ar": "يشتري الزهور لأمه كل جمعة.",
         "src": "added"
     },
     {
@@ -145,8 +145,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "adult",
         "ar": "بالغ",
         "pos": "اسم",
-        "ex_en": "My brother is an adult now.",
-        "ex_ar": "أخي بالغ الآن.",
+        "ex_en": "Her brother is an adult now.",
+        "ex_ar": "أخوها بالغ الآن.",
         "src": "added"
     },
     {
@@ -300,7 +300,7 @@ export const TOPIC_WORDS: any[] = [
         "ar": "أمي",
         "pos": "اسم",
         "ex_en": "I call my mum every Sunday.",
-        "ex_ar": "أتصل بأمي كل يوم أحد.",
+        "ex_ar": "يتصل بأمه كل يوم أحد.",
         "src": "added"
     },
     {
@@ -849,7 +849,7 @@ export const TOPIC_WORDS: any[] = [
         "en": "city",
         "ar": "مدينة",
         "pos": "اسم",
-        "ex_en": "Cairo is a big city.",
+        "ex_en": "This city is very big.",
         "ex_ar": "القاهرة مدينة كبيرة.",
         "src": "added"
     },
@@ -1003,8 +1003,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "band",
         "ar": "فرقة موسيقية",
         "pos": "اسم",
-        "ex_en": "My brother plays in a band.",
-        "ex_ar": "يعزف أخي في فرقة موسيقية.",
+        "ex_en": "Her brother plays in a band.",
+        "ex_ar": "يعزف أخوه في فرقة موسيقية.",
         "src": "added"
     },
     {
@@ -1762,8 +1762,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "newspaper",
         "ar": "صحيفة",
         "pos": "اسم",
-        "ex_en": "My father reads the newspaper in the morning.",
-        "ex_ar": "يقرأ أبي الصحيفة في الصباح.",
+        "ex_en": "His father reads the newspaper in the morning.",
+        "ex_ar": "يقرأ أبوه الصحيفة في الصباح.",
         "src": "added"
     },
     {
@@ -1916,8 +1916,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "message",
         "ar": "رسالة",
         "pos": "اسم",
-        "ex_en": "I send my mother a message every day.",
-        "ex_ar": "أرسل إلى أمي رسالة كل يوم.",
+        "ex_en": "She sends her mother a message every day.",
+        "ex_ar": "ترسل إلى أمها رسالة كل يوم.",
         "src": "added"
     },
     {
@@ -2070,8 +2070,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "university",
         "ar": "جامعة",
         "pos": "اسم",
-        "ex_en": "My sister studies at the university.",
-        "ex_ar": "أختي تدرس في الجامعة.",
+        "ex_en": "His sister studies at the university.",
+        "ex_ar": "تدرس أخته في الجامعة.",
         "src": "added"
     },
     {
@@ -2455,8 +2455,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "tall",
         "ar": "طويل",
         "pos": "صفة",
-        "ex_en": "My brother is very tall.",
-        "ex_ar": "أخي طويل جدًا.",
+        "ex_en": "Her brother is very tall.",
+        "ex_ar": "أخوها طويل جدًا.",
         "src": "added"
     },
     {
@@ -2510,8 +2510,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "young",
         "ar": "صغير السن",
         "pos": "صفة",
-        "ex_en": "My sister is young.",
-        "ex_ar": "أختي صغيرة السن.",
+        "ex_en": "His sister is young.",
+        "ex_ar": "أخته صغيرة السن.",
         "src": "added"
     },
     {
@@ -2752,8 +2752,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "talk",
         "ar": "يتحدث",
         "pos": "فعل",
-        "ex_en": "I talk to my mother every day.",
-        "ex_ar": "أتحدث إلى أمي كل يوم.",
+        "ex_en": "He talks to his mother every day.",
+        "ex_ar": "يتحدث إلى أمه كل يوم.",
         "src": "added"
     },
     {
@@ -2906,8 +2906,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "eleven",
         "ar": "أحد عشر",
         "pos": "عدد",
-        "ex_en": "My son is eleven years old.",
-        "ex_ar": "ابني في الحادية عشرة.",
+        "ex_en": "Her son is eleven years old.",
+        "ex_ar": "ابنها في الحادية عشرة.",
         "src": "added"
     },
     {
@@ -2939,8 +2939,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "fourteen",
         "ar": "أربعة عشر",
         "pos": "عدد",
-        "ex_en": "My brother is fourteen.",
-        "ex_ar": "أخي في الرابعة عشرة.",
+        "ex_en": "Her brother is fourteen.",
+        "ex_ar": "أخوه في الرابعة عشرة.",
         "src": "added"
     },
     {
@@ -3434,8 +3434,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "november",
         "ar": "نوفمبر",
         "pos": "اسم",
-        "ex_en": "My sister was born in November.",
-        "ex_ar": "ولدت أختي في نوفمبر.",
+        "ex_en": "His sister was born in November.",
+        "ex_ar": "ولدت أخته في نوفمبر.",
         "src": "added"
     },
     {
@@ -3632,8 +3632,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "both",
         "ar": "كلاهما",
         "pos": "صفة",
-        "ex_en": "Both my brothers are doctors.",
-        "ex_ar": "كلا أخويّ طبيبان.",
+        "ex_en": "Both her brothers are doctors.",
+        "ex_ar": "كلا أخويها طبيبان.",
         "src": "added"
     },
     {
@@ -3753,7 +3753,7 @@ export const TOPIC_WORDS: any[] = [
         "en": "i",
         "ar": "أنا",
         "pos": "ضمير",
-        "ex_en": "I live in Cairo.",
+        "ex_en": "They live in a small city.",
         "ex_ar": "أنا أسكن في القاهرة.",
         "src": "added"
     },
@@ -3940,8 +3940,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "than",
         "ar": "من",
         "pos": "حرف جر",
-        "ex_en": "My brother is older than me.",
-        "ex_ar": "أخي أكبر مني.",
+        "ex_en": "Her brother is older than her.",
+        "ex_ar": "أخوه أكبر منه.",
         "src": "added"
     },
     {
@@ -4138,8 +4138,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "with",
         "ar": "مع",
         "pos": "حرف جر",
-        "ex_en": "I go with my sister.",
-        "ex_ar": "أذهب مع أختي.",
+        "ex_en": "He goes with his sister.",
+        "ex_ar": "يذهب مع أخته.",
         "src": "added"
     },
     {

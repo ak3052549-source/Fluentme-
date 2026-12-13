@@ -1,17 +1,25 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { FileCard } from '@instinct/files';
+import { AppFrame } from './shell';
 import { D } from './data';
 import { buildLessons, Lesson, LessonRun } from './Lesson';
-import { Library, ExamScreen, ProgressScreen } from './Screens';
-import { Placement, Review, Sounds, Listening } from './Learn';
-import { Topics } from './Topics';
 import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
-import { GrammarRun } from './GrammarRun';
-import { UnitExam } from './UnitExam';
-import { UnitTalk } from './UnitTalk';
-import { UNIT_DIALOGUE } from './pathmap';
-import { load, save, touchDay, markWord, Progress, persists, today, dayKey } from './progress';
+// The screens a learner does not open on the first tap are loaded when they are
+// opened, so the home screen paints without waiting for the whole app.
+const Library = React.lazy(() => import('./Screens').then((m) => ({ default: m.Library })));
+const ExamScreen = React.lazy(() => import('./Screens').then((m) => ({ default: m.ExamScreen })));
+const ProgressScreen = React.lazy(() => import('./Screens').then((m) => ({ default: m.ProgressScreen })));
+const Placement = React.lazy(() => import('./Learn').then((m) => ({ default: m.Placement })));
+const Review = React.lazy(() => import('./Learn').then((m) => ({ default: m.Review })));
+const Sounds = React.lazy(() => import('./Learn').then((m) => ({ default: m.Sounds })));
+const Listening = React.lazy(() => import('./Learn').then((m) => ({ default: m.Listening })));
+const Topics = React.lazy(() => import('./Topics').then((m) => ({ default: m.Topics })));
+const GrammarRun = React.lazy(() => import('./GrammarRun').then((m) => ({ default: m.GrammarRun })));
+const UnitExam = React.lazy(() => import('./UnitExam').then((m) => ({ default: m.UnitExam })));
+const UnitTalk = React.lazy(() => import('./UnitTalk').then((m) => ({ default: m.UnitTalk })));
+import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
+import { loadNewest as load, save, writePlace, askPersistent, touchDay, markWord, Progress, persists, today, dayKey } from './progress';
 import { DEMO, seeded } from './demo';
+import { seedFromUrl, seedScreen } from './devseed';
 import { playCue } from './sfx';
 import { Bar, useReveal } from './motion';
 import { Icon, IconName } from './icons';
@@ -24,8 +32,8 @@ const MISSION_XP = 50;
 
 const TOOLS: { go: Screen; icon: IconName; label: string }[] = [
     { go: 'review', icon: 'review', label: 'مراجعة' },
-    { go: 'library', icon: 'library', label: 'المكتبة' },
-    { go: 'topics', icon: 'pictures', label: 'بالصور' },
+    { go: 'library', icon: 'library', label: 'مكتبة' },
+    { go: 'topics', icon: 'pictures', label: 'كلمات بالصور' },
     { go: 'exam', icon: 'target', label: 'امتحان' },
     { go: 'sounds', icon: 'sounds', label: 'أصوات' },
     { go: 'listening', icon: 'headphones', label: 'استماع' },
@@ -34,13 +42,22 @@ const TOOLS: { go: Screen; icon: IconName; label: string }[] = [
 ];
 
 export function App() {
-    const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : load()));
-    const [screen, setScreen] = useState<Screen>(() => (DEMO === 'celebrate' ? 'lesson' : 'home'));
-    const [grammarId, setGrammarId] = useState<string | null>(null);
-    const [examUnit, setExamUnit] = useState<string | null>(null);
+    useEffect(() => { askPersistent(); }, []);
+    const [p, setP] = useState<Progress>(() => (DEMO ? seeded() : seedFromUrl() || load()));
+    const seedView = seedScreen();
+    const [screen, setScreen] = useState<Screen>(() => (DEMO === 'celebrate' ? 'lesson' : ((seedView.screen as Screen) || 'home')));
+    const [grammarId, setGrammarId] = useState<string | null>(seedView.grammarId || null);
+    const [examUnit, setExamUnit] = useState<string | null>(seedView.examUnit || null);
     const [unitDone, setUnitDone] = useState<string | null>(null);
-    const [talkUnit, setTalkUnit] = useState<string | null>(null);
+    const [talkUnit, setTalkUnit] = useState<string | null>(seedView.talkUnit || null);
+    const [talkDlg, setTalkDlg] = useState<string | null>(
+        seedView.talkUnit ? (UNIT_TEXTS[seedView.talkUnit] || [UNIT_DIALOGUE[seedView.talkUnit]])[0] : null
+    );
     const [lesson, setLesson] = useState<Lesson | null>(() => {
+        if (seedView.lessonUnit) {
+            const all = buildLessons();
+            return all.find((l) => l.unitId === seedView.lessonUnit) || null;
+        }
         if (DEMO !== 'celebrate') return null;
         const all = buildLessons();
         return all.find((l) => !seeded().lessons[l.id]) || all[0];
@@ -70,8 +87,13 @@ export function App() {
     const unitGrammar = (u: string) => (D.grammar || []).filter((g: any) => g.unit === u);
     const unitLessonsDone = (u: string) => lessons.filter((l) => l.unitId === u).every((l) => !!p.lessons[l.id]);
     const grammarDone = (u: string) => unitGrammar(u).every((g: any) => !!p.steps[g.id]);
-    const convKey = (u: string) => 'D:' + u;
-    const convDone = (u: string) => !!p.steps[convKey(u)];
+    const unitTexts = (u: string) => UNIT_TEXTS[u] || (UNIT_DIALOGUE[u] ? [UNIT_DIALOGUE[u]] : []);
+    const convKey = (d: string) => 'D:' + d;
+    // A unit is done with its listening when every one of its texts is answered.
+    const convDone = (u: string) => {
+        const t = unitTexts(u);
+        return t.length > 0 && t.every((d) => !!p.steps[convKey(d)]);
+    };
     const examPassed = (u: string) => !!(p.units[u] && p.units[u].passed);
     const unitOpen = (u: string) => {
         const n = unitIds.indexOf(u);
@@ -80,6 +102,7 @@ export function App() {
     const rev = useReveal<HTMLDivElement>([screen, skipped, p.placed]);
 
     function commit(next: Progress) {
+        writePlace(next);
         setP(next);
         save(next);
     }
@@ -120,7 +143,7 @@ export function App() {
     // First launch: find the level before the path, and let them skip it.
     if (!p.placed && !skipped) {
         return (
-            <FileCard>
+            <AppFrame>
                 <Placement
                     onExit={() => {
                         setSkipped(true);
@@ -131,14 +154,14 @@ export function App() {
                         setScreen('home');
                     }}
                 />
-            </FileCard>
+            </AppFrame>
         );
     }
 
     if (screen === 'lesson' && lesson) {
         if (party) {
             return (
-                <FileCard>
+                <AppFrame>
                     <div className="fm-celebrate">
                         <div className="fm-confetti"><Icon name="confetti" /></div>
                         <h1 className="fm-celeh">أتممت الدرس!</h1>
@@ -149,18 +172,18 @@ export function App() {
                         </div>
                         <button type="button" className="fm-cta" onClick={home}>أكمل</button>
                     </div>
-                </FileCard>
+                </AppFrame>
             );
         }
         return (
-            <FileCard>
+            <AppFrame>
                 <LessonRun
                     lesson={lesson}
                     onExit={home}
                     onDone={finishLesson}
                     onAnswer={(wordId, ok) => commit(recordAnswer(p, 'word', wordId, ok, today()))}
                 />
-            </FileCard>
+            </AppFrame>
         );
     }
 
@@ -169,7 +192,7 @@ export function App() {
     const overlays = (
         <>
             {grammarId && (
-                <FileCard>
+                <AppFrame>
                     <GrammarRun
                         pointId={grammarId}
                         onExit={() => setGrammarId(null)}
@@ -179,10 +202,10 @@ export function App() {
                             setGrammarId(null);
                         }}
                     />
-                </FileCard>
+                </AppFrame>
             )}
             {examUnit && (
-                <FileCard>
+                <AppFrame>
                     <UnitExam
                         unitId={examUnit}
                         onExit={() => setExamUnit(null)}
@@ -194,25 +217,26 @@ export function App() {
                             setUnitDone(u);
                         }}
                     />
-                </FileCard>
+                </AppFrame>
             )}
-            {talkUnit && UNIT_DIALOGUE[talkUnit] && (
-                <FileCard>
+            {talkDlg && (
+                <AppFrame>
                     <UnitTalk
-                        dialogueId={UNIT_DIALOGUE[talkUnit]}
+                        dialogueId={talkDlg}
                         unitTitle={(D.units.find((u: any) => u.id === talkUnit) || {}).title_ar || ''}
-                        onExit={() => setTalkUnit(null)}
+                        onExit={() => { setTalkUnit(null); setTalkDlg(null); }}
                         onPass={() => {
-                            const u = talkUnit;
+                            const d = talkDlg;
                             setTalkUnit(null);
-                            if (!u) return;
-                            commit({ ...p, steps: { ...p.steps, [convKey(u)]: 1 } });
+                            setTalkDlg(null);
+                            if (!d) return;
+                            commit({ ...p, steps: { ...p.steps, [convKey(d)]: 1 } });
                         }}
                     />
-                </FileCard>
+                </AppFrame>
             )}
             {unitDone && (
-                <FileCard>
+                <AppFrame>
                     <div className="fm-screen fm-fill">
                         <div className="fm-body">
                             <div className="fm-bigcard fm-center">
@@ -229,7 +253,7 @@ export function App() {
                             </div>
                         </div>
                     </div>
-                </FileCard>
+                </AppFrame>
             )}
         </>
     );
@@ -237,15 +261,16 @@ export function App() {
     // A grammar point, a conversation or a unit exam opens over whatever screen
     // the learner came from, so it replaces the screen rather than sitting below it.
     if (grammarId || examUnit || talkUnit || unitDone) {
-        return <FileCard>{overlays}</FileCard>;
+        return <AppFrame>{overlays}</AppFrame>;
     }
 
     if (screen !== 'home') {
         return (
-            <FileCard>
+            <AppFrame>
                 {overlays}
                 {screen === 'library' && (
                     <Library
+                        initialQuery={seedView.query}
                         onExit={home}
                         onGrammarAnswer={(id, ok) => commit(recordAnswer(p, 'grammar', id, ok, today()))}
                     />
@@ -253,7 +278,7 @@ export function App() {
                 {screen === 'listening' && <Listening onExit={home} />}
                 {screen === 'exam' && <ExamScreen onExit={home} />}
                 {screen === 'sounds' && <Sounds onExit={home} />}
-                {screen === 'topics' && <Topics onExit={home} />}
+                {screen === 'topics' && <Topics onExit={home} seen={p.seen} />}
                 {screen === 'progress' && <ProgressScreen p={p} lessons={lessons} onExit={home} />}
                 {screen === 'placement' && (
                     <Placement
@@ -275,7 +300,7 @@ export function App() {
                         }}
                     />
                 )}
-            </FileCard>
+            </AppFrame>
         );
     }
 
@@ -297,35 +322,20 @@ export function App() {
     });
 
     return (
-        <FileCard>
+        <AppFrame>
             <div className="fm-app" ref={rev}>
                 <header className="fm-top" data-rev>
                     <div className="fm-pill"><b>{fmt(p.streak)}</b> <Icon name="flame" /></div>
                     <div className="fm-pill"><b>{fmt(p.xp)}</b> <Icon name="gem" /></div>
                     <div className="fm-level">
-                        <span className="fm-leveltxt">{p.placement || 'A1'} · {fmt(pct)}%</span>
+                        <span className="fm-leveltxt">{p.placement || 'A1'} · <bdi dir="rtl">{fmt(pct)}٪</bdi></span>
                         <Bar pct={pct} />
                     </div>
                 </header>
 
-                <div className="fm-tools">
-                    {TOOLS.map((t, n) => (
-                        <button
-                            type="button"
-                            key={t.go}
-                            className="fm-tool"
-                            data-rev
-                            style={{ '--d': n * 45 + 'ms' } as any}
-                            onClick={() => setScreen(t.go)}
-                        >
-                            <span><Icon name={t.icon} /></span><small>{t.label}</small>
-                        </button>
-                    ))}
-                </div>
-
                 <h1 className="fm-hello" data-rev style={{ '--d': '280ms' } as any}>لنتعلّم الإنجليزية</h1>
                 <p className="fm-hellosub" data-rev style={{ '--d': '320ms' } as any}>
-                    {doneCount === 0 ? 'أول درس بانتظارك. ثمانية أسئلة فقط.' : `أتممت ${lessonNounAcc(doneCount)} من ${fmt(lessons.length)}. تابع من حيث توقفت.`}
+                    {doneCount === 0 ? 'ثلاثة دروس اليوم، كل درس ثمانية أسئلة. ابدأ بالأول.' : `أتممت ${lessonNounAcc(doneCount)} من ${fmt(lessons.length)}. تابع من حيث توقفت.`}
                 </p>
 
                 <section className="fm-mission" data-rev style={{ '--d': '360ms' } as any}>
@@ -343,6 +353,22 @@ export function App() {
                         </button>
                     </div>
                 </section>
+
+                <h2 className="fm-navh">أقسام التطبيق</h2>
+                <div className="fm-tools">
+                    {TOOLS.map((t, n) => (
+                        <button
+                            type="button"
+                            key={t.go}
+                            className="fm-tool"
+                            data-rev
+                            style={{ '--d': (420 + n * 35) + 'ms' } as any}
+                            onClick={() => setScreen(t.go)}
+                        >
+                            <span><Icon name={t.icon} /></span><small>{t.label}</small>
+                        </button>
+                    ))}
+                </div>
 
                 <section className="fm-due" data-rev style={{ '--d': '380ms' } as any}>
                     <div className="fm-due-info">
@@ -389,7 +415,12 @@ export function App() {
                                 data-rev
                                 style={{ '--d': Math.min(i, 6) * 55 + 'ms' } as any}
                             >
-                                {first && <div className="fm-unitlabel">{unit.title_ar}</div>}
+                                {first && (
+                                    <>
+                                        <div className="fm-unitlabel">{unit.title_ar}</div>
+                                        {!open && <p className="fm-unitlock">يُفتح بعد اجتياز امتحان الوحدة السابقة.</p>}
+                                    </>
+                                )}
                                 <button
                                     type="button"
                                     className={'fm-circle' + (done ? ' fm-done' : '') + (isNext ? ' fm-next' : '') + (!unlocked ? ' fm-locked' : '')}
@@ -399,9 +430,10 @@ export function App() {
                                 >
                                     {done ? <Icon name="star" /> : unlocked ? fmt(l.n) : <Icon name="lock" />}
                                 </button>
-                                <div className="fm-nodelabel">{done ? 'تم' : isNext ? 'ابدأ' : unlocked ? 'درس ' + fmt(l.n) : ''}</div>
+                                <div className="fm-nodelabel">{done ? 'تم' : isNext ? 'ابدأ' : 'درس ' + fmt(l.n)}</div>
                                 {last && (
                                     <div className="fm-unitsteps">
+                                        <p className="fm-stepgroup">قواعد الوحدة</p>
                                         {unitGrammar(uId).map((g: any) => {
                                             const stepDone = !!p.steps[g.id];
                                             return (
@@ -416,16 +448,22 @@ export function App() {
                                                 </button>
                                             );
                                         })}
-                                        {UNIT_DIALOGUE[uId] && (
-                                            <button
-                                                type="button"
-                                                className={'fm-step' + (gOk ? '' : ' fm-step-off') + (convDone(uId) ? ' fm-step-done' : '')}
-                                                disabled={!gOk}
-                                                onClick={() => setTalkUnit(uId)}
-                                            >
-                                                {convDone(uId) ? <Icon name="check" /> : <Icon name="speaker" />} المحادثة
-                                            </button>
-                                        )}
+                                        {unitTexts(uId).map((dId, tIdx) => {
+                                            const tDone = !!p.steps[convKey(dId)];
+                                            const many = unitTexts(uId).length > 1;
+                                            return (
+                                                <button
+                                                    key={dId}
+                                                    type="button"
+                                                    className={'fm-step' + (gOk ? '' : ' fm-step-off') + (tDone ? ' fm-step-done' : '')}
+                                                    disabled={!gOk}
+                                                    onClick={() => { setTalkUnit(uId); setTalkDlg(dId); }}
+                                                >
+                                                    {tDone ? <Icon name="check" /> : <Icon name="headphones" />}
+                                                    {many ? ' استماع ' + fmt(tIdx + 1) : ' المحادثة'}
+                                                </button>
+                                            );
+                                        })}
                                         <button
                                             type="button"
                                             className={'fm-step fm-step-exam' + (cOk ? '' : ' fm-step-off') + (examPassed(uId) ? ' fm-step-done' : '')}
@@ -445,6 +483,6 @@ export function App() {
                     <p className="fm-dim fm-warn">التقدّم هنا مؤقت في نافذة المعاينة. في التطبيق نفسه يُحفظ على الهاتف.</p>
                 )}
             </div>
-        </FileCard>
+        </AppFrame>
     );
 }

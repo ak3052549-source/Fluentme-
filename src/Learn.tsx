@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Mixed } from './bidi';
 import { D } from './data';
 import { Icon } from './icons';
 import { answersText, fmt, missCardText, missLeftText } from './ar';
@@ -130,7 +131,7 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
                 <span className="fm-tag2">{BAND_LABEL[round.band]}</span>
                 <span className="fm-dim">سؤال {fmt((asked % 3) + 1)} من ٣ في هذا المستوى</span>
             </div>
-            <div className="fm-bigcard">
+            <div className="fm-scenecard">
                 <p className={'fm-qtext' + (cur.en ? ' fm-en' : '')}>{cur.q}</p>
             </div>
             {cur.options.map((o, n) => (
@@ -146,7 +147,7 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
                     {pick !== null && n === pick && n !== cur.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                 </button>
             ))}
-            {pick !== null && <p className="fm-why">{cur.why}</p>}
+            {pick !== null && <p className="fm-why"><Mixed text={cur.why} /></p>}
             </div>
             <div className="fm-footarea">
             {pick !== null && (
@@ -163,7 +164,14 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
 /* ------------------------------------------------------------------- review */
 
 function wordOptions(w: any) {
-    const others = D.vocab.filter((x: any) => x.id !== w.id).map((x: any) => x.ar);
+    // A distractor has to be the same kind of thing as the answer. A learner who
+    // can rule an option out by its shape - a particle among nouns, a phrase
+    // among single words - answers without knowing the word.
+    const shape = (x: any) => (x.pos || '') + '|' + (String(x.ar).trim().split(/\s+/).length > 1 ? 'phrase' : 'word');
+    const sameShape = D.vocab.filter((x: any) => x.id !== w.id && shape(x) === shape(w));
+    const samePos = D.vocab.filter((x: any) => x.id !== w.id && x.pos === w.pos);
+    const pool = sameShape.length >= 3 ? sameShape : samePos.length >= 3 ? samePos : D.vocab.filter((x: any) => x.id !== w.id);
+    const others = pool.map((x: any) => x.ar);
     const picks: string[] = [];
     let s = (w.id.length * 977 + w.en.length * 131) % 1000;
     while (picks.length < 3 && others.length) {
@@ -263,13 +271,14 @@ export function Review({
     const answer = word ? opts!.answer : 0;
 
     return (
-        <div className="fm-screen fm-fill">
+        <div className="fm-screen fm-fill fm-reviewscreen">
             <Top title="مراجعة اليوم" onExit={onExit} />
-            <div className="fm-lbar fm-lbar2"><i style={{ width: Math.round((i / queue.length) * 100) + '%' }} /></div>
+            <div className="fm-lbar fm-lbar2"><i style={{ width: Math.round(((i + 1) / Math.max(1, queue.length)) * 100) + '%' }} /></div>
             <div className="fm-body">
             {msg && <p className="fm-vmsg">{msg}</p>}
+            <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(queue.length)}</p>
             <p className="fm-ask">
-                {word ? 'هل تتذكر هذه الكلمة؟' : 'قاعدة: ' + (gram ? gram.title_ar : '')}
+                {word ? 'ما معنى هذه الكلمة؟' : 'قاعدة: ' + (gram ? gram.title_ar : '')}
             </p>
 
             {word && (
@@ -566,9 +575,9 @@ export function Listening({ onExit }: { onExit: () => void }) {
                         const chosen = rp[key];
                         const locked = chosen !== undefined;
                         return (
-                            <div className="fm-bigcard" key={key}>
+                            <div className="fm-scenecard" key={key}>
                                 <p className="fm-dim fm-small">{d.title_ar}</p>
-                                <p className="fm-qtext fm-qen">{q.q}</p>
+                                <p className="fm-qtext fm-qen"><Mixed text={q.q} /></p>
                                 {q.options.map((o: string, n: number) => (
                                     <button
                                         type="button"
@@ -587,7 +596,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
                                         {locked && n === chosen && n !== q.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                                     </button>
                                 ))}
-                                {locked && <p className="fm-why">{q.why}</p>}
+                                {locked && <p className="fm-why"><Mixed text={q.why} /></p>}
                             </div>
                         );
                     })}
@@ -674,7 +683,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
             <Top title={dlg.title_ar} onExit={onExit} />
             <div className="fm-body">
             {msg && <p className="fm-vmsg">{msg}</p>}
-            <div className="fm-bigcard">
+            <div className="fm-bigcard fm-playerbox">
                 <p className="fm-dim fm-scene">{dlg.scene_ar}</p>
                 <button type="button" className={'fm-playbtn' + (playing ? ' fm-playing' : '')} onClick={() => playDialogue(1)}>
                     {playing ? <Icon name="playing" /> : <Icon name="play" />}
@@ -730,9 +739,12 @@ export function Listening({ onExit }: { onExit: () => void }) {
             {answered < qs.length && (
                 <p className="fm-dim fm-center">أجب عن الأسئلة الثلاثة أولًا، ثم يُفتح النص والإجابات.</p>
             )}
-            {qs.map((q, qi) => (
-                <div className="fm-bigcard" key={qi}>
-                    <p className="fm-qtext fm-qen">{q.q}</p>
+            {qs.map((q, qi) => {
+                const nextOpen = qs.findIndex((x: any, k: number) => pick[k] === undefined);
+                if (nextOpen !== -1 && qi > nextOpen) return null;
+                return (
+                <div className="fm-scenecard" key={qi}>
+                    <p className="fm-qtext fm-qen"><Mixed text={q.q} /></p>
                     {q.options.map((o, n) => {
                         const chosen = pick[qi];
                         const locked = chosen !== undefined;
@@ -751,14 +763,15 @@ export function Listening({ onExit }: { onExit: () => void }) {
                                 }}
                             >
                                 {o}
-                                {locked && answered === qs.length && n === q.answer && <span className="fm-mark"><Icon name="check" /></span>}
-                                {locked && answered === qs.length && n === chosen && n !== q.answer && <span className="fm-mark"><Icon name="cross" /></span>}
+                                {locked && n === q.answer && <span className="fm-mark"><Icon name="check" /></span>}
+                                {locked && n === chosen && n !== q.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                             </button>
                         );
                     })}
-                    {pick[qi] !== undefined && answered === qs.length && <p className="fm-why">{q.why}</p>}
+                    {pick[qi] !== undefined && <p className="fm-why"><Mixed text={q.why} /></p>}
                 </div>
-            ))}
+                );
+            })}
 
             {answered === qs.length && (
                 <div className="fm-bigcard fm-center">

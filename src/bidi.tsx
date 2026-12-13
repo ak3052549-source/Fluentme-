@@ -1,0 +1,61 @@
+// Bidi handling for mixed Arabic and English.
+//
+// The app is an RTL paragraph. Any Latin run inside it, a word, a phrase, a list
+// in brackets or a whole sentence with its punctuation, has to be its own LTR
+// isolate, or the paragraph direction pulls its punctuation to the wrong end and
+// splits the Arabic around it. Every content string goes through Mixed, so a new
+// card cannot reintroduce the fault by rendering a bare string.
+import React from 'react';
+
+const JOIN = /[A-Za-z0-9'’\-.,!?;:()\/&%$@"+=*_]/;
+const WORDY = /[A-Za-z0-9]/;
+
+type Seg = { latin: boolean; text: string };
+
+function segments(text: string): Seg[] {
+    const out: Seg[] = [];
+    let buf = '';
+    let i = 0;
+    const flush = () => {
+        if (!buf) return;
+        // Keep the surrounding spaces in the Arabic run; only the Latin core is
+        // isolated, so spacing and line breaking stay with the paragraph.
+        const lead = buf.match(/^\s+/);
+        const trail = buf.match(/\s+$/);
+        const core = buf.trim();
+        if (lead) out.push({ latin: false, text: lead[0] });
+        if (core) out.push({ latin: WORDY.test(core), text: core });
+        if (trail) out.push({ latin: false, text: trail[0] });
+        buf = '';
+    };
+    while (i < text.length) {
+        const c = text[i];
+        if (JOIN.test(c) || c === ' ') {
+            buf += c;
+            i += 1;
+            continue;
+        }
+        flush();
+        let j = i;
+        while (j < text.length && !(JOIN.test(text[j]) || text[j] === ' ')) j += 1;
+        out.push({ latin: false, text: text.slice(i, j) });
+        i = j;
+    }
+    flush();
+    return out;
+}
+
+export function Mixed({ text, className }: { text: string; className?: string }) {
+    if (!text) return null;
+    const segs = segments(String(text));
+    const nodes = segs.map((s, n) =>
+        s.latin ? (
+            <bdi key={n} dir="ltr" className={'fm-iso' + (s.text.trim().length <= 34 ? ' fm-iso-nw' : '')}>
+                {s.text}
+            </bdi>
+        ) : (
+            <React.Fragment key={n}>{s.text}</React.Fragment>
+        )
+    );
+    return className ? <span className={className}>{nodes}</span> : <>{nodes}</>;
+}

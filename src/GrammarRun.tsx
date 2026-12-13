@@ -7,6 +7,7 @@ import React, { useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
+import { Mixed } from './bidi';
 
 type Ex = any;
 
@@ -188,7 +189,7 @@ export function GrammarRun({
                                 className={'fm-choice fm-en' + (checked && n === ex.answer ? ' fm-ok' : '') + (checked && n === picked && n !== ex.answer ? ' fm-no' : '')}
                                 onClick={() => setPicked(n)}
                             >
-                                {o}
+                                <Mixed text={o} />
                                 {checked && n === ex.answer && <span className="fm-mark"><Icon name="check" /></span>}
                                 {checked && n === picked && n !== ex.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                             </button>
@@ -198,7 +199,7 @@ export function GrammarRun({
 
                 {checked && (
                     <div className="fm-bigcard">
-                        <p className="fm-why">{ex.why}</p>
+                        <p className="fm-why"><Mixed text={ex.why} /></p>
                     </div>
                 )}
                 {checked ? (

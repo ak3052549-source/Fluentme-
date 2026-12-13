@@ -35,15 +35,15 @@ export const CORE: any = {
                 },
                 {
                     "label": "ملكية",
-                    "example": "mine / yours / his / hers / its / ours / yours / theirs"
+                    "example": "mine / yours / his / hers / its / ours / theirs"
                 },
                 {
                     "label": "صفة ملكية",
-                    "example": "my / your / his / her / its / our / your / their"
+                    "example": "my / your / his / her / its / our / their"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: وضع ضمير الفاعل بعد حرف الجر. نقول with me لا with I. ونقول a friend of mine لا a friend of me.",
-            "example": "This is my sister. She is a teacher. I live with her. That book is mine.",
+            "common_mistake_ar": "الخطأ الشائع: بعد حرف الجر نستخدم ضمير المفعول. لا نقول with I، بل with me. ولا نقول a friend of me، بل a friend of mine.",
+            "example": "This is my friend. She is a teacher. I live with her. That book is mine.",
             "quiz_ids": [
                 "Q61",
                 "Q62",
@@ -76,8 +76,8 @@ export const CORE: any = {
                     "example": "I'm / he's / she's / it's / we're / they're / isn't / aren't"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: نسيان الفعل مع الصفة أو الاسم. نقول She is tired لا She tired. ونقول I am twenty years old لا I have twenty years.",
-            "example": "I am from Egypt. My father is a doctor. We are at home.",
+            "common_mistake_ar": "الخطأ الشائع: نسيان الفعل مع الصفة أو الاسم. لا نقول She tired، بل She is tired. ولا نقول I have twenty years، بل I am twenty years old.",
+            "example": "I am from Canada. My friend is a doctor. We are at home.",
             "quiz_ids": [
                 "Q3",
                 "Q35",
@@ -148,8 +148,8 @@ export const CORE: any = {
                     "example": "child → children / man → men / woman → women / person → people"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: this مع الجمع. نقول These are my books لا This are my books. ونستخدم is مع المفرد و are مع الجمع.",
-            "example": "This is my phone. Those are my children. These shoes are nice.",
+            "common_mistake_ar": "الخطأ الشائع: this مع الجمع. لا نقول This are my books، بل These are my books. ونستخدم is مع المفرد و are مع الجمع.",
+            "example": "This is my phone. Those are their children. These shoes are nice.",
             "quiz_ids": [
                 "Q53",
                 "Q67",
@@ -167,7 +167,7 @@ export const CORE: any = {
             "forms": [
                 {
                     "label": "مثبت",
-                    "example": "I have a car. / She has two brothers."
+                    "example": "I have a car. / She has two pens."
                 },
                 {
                     "label": "منفي",
@@ -182,7 +182,7 @@ export const CORE: any = {
                     "example": "I've got a car. / She's got a car."
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: has مع I أو have مع she. ونقول She has لا She have. وفي السؤال: Does she have لا Does she has.",
+            "common_mistake_ar": "الخطأ الشائع: has مع I أو have مع she. لا نقول She have، بل She has. وفي السؤال: لا نقول Does she has، بل Does she have.",
             "example": "I have two sisters. Does he have a car? We've got a small house.",
             "quiz_ids": [
                 "Q8",
@@ -216,7 +216,7 @@ export const CORE: any = {
                     "example": "always / usually / often / sometimes / never"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: حذف s مع he/she/it، أو إضافتها بعد does. نقول Does he like لا Does he likes.",
+            "common_mistake_ar": "الخطأ الشائع: حذف s مع he/she/it، أو إضافتها بعد does. لا نقول Does he likes، بل Does he like.",
             "example": "I work in a bank. She studies English every day. They don't live here. Do you speak Arabic?",
             "quiz_ids": [
                 "Q12",
@@ -241,7 +241,7 @@ export const CORE: any = {
                 },
                 {
                     "label": "منفي",
-                    "example": "She is not staying in London. / We are not working."
+                    "example": "She is not staying at home. / We are not working."
                 },
                 {
                     "label": "سؤال",
@@ -252,7 +252,7 @@ export const CORE: any = {
                     "example": "run → running / make → making / lie → lying"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: نسيان الفعل المساعد. نقول She is reading لا She reading. ولا نستخدم المضارع المستمر مع like و want و know عادةً.",
+            "common_mistake_ar": "الخطأ الشائع: نسيان الفعل المساعد. لا نقول She reading، بل She is reading. ولا نستخدم المضارع المستمر مع like و want و know عادةً.",
             "example": "I am learning English now. What are you doing? They are not working today.",
             "quiz_ids": [
                 "Q49",
@@ -286,7 +286,7 @@ export const CORE: any = {
                     "example": "Can I have the bill, please?"
                 }
             ],
-            "common_mistake_ar": "الخطأ الشائع: إضافة to أو s. نقول She can swim لا She can swims ولا She can to swim.",
+            "common_mistake_ar": "الخطأ الشائع: إضافة to أو s. لا نقول She can swims ولا She can to swim، بل She can swim.",
             "example": "Can you speak English? I can't find my keys. Can I pay by card?",
             "quiz_ids": [
                 "Q38",
@@ -304,7 +304,7 @@ export const CORE: any = {
             "forms": [
                 {
                     "label": "مكان",
-                    "example": "at the bus stop / at the door / on the table / in the box / in London"
+                    "example": "at the bus stop / at the door / on the table / in the box / in the city"
                 },
                 {
                     "label": "وقت",
@@ -1006,104 +1006,101 @@ export const CORE: any = {
             "unit": "U8",
             "block": "E",
             "family": "G8",
-            "title_ar": "can للقدرة",
-            "title_en": "can / can't for ability",
+            "title_ar": "can مرة أخرى: الطلب والإذن",
+            "title_en": "can for requests and permission",
             "book_ref": "",
-            "rule_ar": "can تعني يستطيع، ولا تتغير مع الضمائر، وبعدها الفعل في المصدر: I can swim / She can swim. والنفي can't.",
+            "rule_ar": "لطلب شيء نبدأ بـ Can I: Can I have the menu, please? وللإذن: Can I open the window? والجواب Yes, of course أو Sorry, not now. وللطلب من شخص آخر: Can you help me? وبعد can يأتي الفعل في المصدر بلا to.",
             "forms": [
                 {
-                    "label": "مثبت",
-                    "example": "I can swim. / She can cook."
+                    "label": "طلب شيء",
+                    "example": "Can I have the menu, please? / Can I have some water?"
                 },
                 {
-                    "label": "منفي",
-                    "example": "I can't swim. / He can't cook."
+                    "label": "إذن",
+                    "example": "Can I open the window? / Can I sit here?"
                 },
                 {
-                    "label": "سؤال",
-                    "example": "Can you swim? / Can she cook?"
+                    "label": "طلب من شخص",
+                    "example": "Can you help me? / Can you say that again?"
+                },
+                {
+                    "label": "الجواب",
+                    "example": "Yes, of course. / Sorry, not now."
                 }
             ],
-            "common_mistake_ar": "She can swims: بعد can يجيء الفعل في المصدر بلا s، والصواب She can swim.",
-            "example": "I can swim. / She can cook very well. / Can you help me?",
+            "common_mistake_ar": "الخطأ الشائع: بدء الطلب بـ I can. لا نقول I can have the bill، بل Can I have the bill?",
+            "example": "Can I have the bill, please? / Can you help me? / Yes, of course.",
             "examples": [
-                "I can swim.",
-                "She can cook very well.",
+                "Can I have the bill, please?",
+                "Can I sit here?",
                 "Can you help me?"
             ],
             "exercises": [
                 {
                     "kind": "choice",
-                    "q": "She ___ cook very well.",
+                    "q": "___ I have the bill, please?",
                     "options": [
-                        "can",
-                        "cans",
-                        "can to",
-                        "is can"
+                        "Can",
+                        "Do",
+                        "Am",
+                        "Is"
                     ],
                     "answer": 0,
-                    "why": "can لا تتغير مع الضمائر."
+                    "why": "الطلب يبدأ بـ Can I."
                 },
                 {
                     "kind": "choice",
-                    "q": "I ___ swim, I am afraid of water.",
+                    "q": "Can I open the window? — Yes, ___.",
                     "options": [
-                        "can't",
-                        "can",
-                        "not can",
-                        "don't can"
+                        "of course",
+                        "please",
+                        "sorry",
+                        "not now"
                     ],
                     "answer": 0,
-                    "why": "النفي can't."
+                    "why": "الموافقة: Yes, of course."
                 },
                 {
                     "kind": "fix",
-                    "wrong": "She can swims.",
+                    "wrong": "I can have the bill?",
                     "accept": [
-                        "She can swim."
+                        "Can I have the bill?",
+                        "Can I have the bill, please?"
                     ],
-                    "why": "بعد can الفعل في المصدر."
+                    "why": "الطلب سؤال يبدأ بـ Can I."
                 },
                 {
                     "kind": "order",
                     "tokens": [
-                        "swim",
+                        "the menu",
                         "I",
-                        "can"
+                        "have",
+                        "Can"
                     ],
-                    "answer": "I can swim.",
-                    "why": "can قبل الفعل مباشرة."
+                    "answer": "Can I have the menu?",
+                    "why": "Can ثم الفاعل ثم الفعل."
                 },
                 {
-                    "kind": "answer",
-                    "q": "Can you swim?",
+                    "kind": "choice",
+                    "q": "___ you help me with this bag?",
                     "options": [
-                        "Yes, I can.",
-                        "Yes, I do.",
-                        "Yes, I am.",
-                        "Yes, can I."
+                        "Can",
+                        "Are",
+                        "Do",
+                        "Is"
                     ],
                     "answer": 0,
-                    "why": "الجواب القصير يعيد can."
+                    "why": "الطلب من شخص آخر يبدأ بـ Can you."
                 },
                 {
                     "kind": "say",
-                    "prompt_ar": "تقول إنك تستطيع الطبخ.",
-                    "options": [
-                        "I can cook.",
-                        "I can cooking.",
-                        "I can to cook.",
-                        "I can cooks."
+                    "prompt_ar": "تطلب من النادل الفاتورة بلطف.",
+                    "accept": [
+                        "Can I have the bill?",
+                        "Can I have the bill, please?"
                     ],
-                    "answer": 0,
-                    "why": "بعد can المصدر."
+                    "why": "Can I have the bill, please?"
                 }
-            ],
-            "words_used": [
-                "cook",
-                "swim",
-                "help",
-                "water"
             ],
             "quiz_ids": []
         },
@@ -2018,7 +2015,7 @@ export const CORE: any = {
                     "example": "we / you / they"
                 }
             ],
-            "common_mistake_ar": "It is my brother: الأخ شخص، والضمير المناسب له هو he، والصواب He is my brother.",
+            "common_mistake_ar": "It is my friend: الصديق شخص، والضمير المناسب له هو he، والصواب He is my friend.",
             "example": "I am a student. / She is my friend. / They are students.",
             "examples": [
                 "I am a student.",
@@ -2028,7 +2025,7 @@ export const CORE: any = {
             "exercises": [
                 {
                     "kind": "choice",
-                    "q": "My sister is a teacher. ___ is from Egypt.",
+                    "q": "My friend is a teacher. ___ is from Canada.",
                     "options": [
                         "She",
                         "He",
@@ -2040,7 +2037,7 @@ export const CORE: any = {
                 },
                 {
                     "kind": "choice",
-                    "q": "My brother and I are students. ___ are at home.",
+                    "q": "My friend and I are students. ___ are at home.",
                     "options": [
                         "We",
                         "They",
@@ -2048,13 +2045,13 @@ export const CORE: any = {
                         "She"
                     ],
                     "answer": 0,
-                    "why": "أنا وأخي = we."
+                    "why": "أنا وصديقي = we."
                 },
                 {
                     "kind": "fix",
-                    "wrong": "It is my brother.",
+                    "wrong": "It is my friend.",
                     "accept": [
-                        "He is my brother."
+                        "He is my friend."
                     ],
                     "why": "للشخص he لا it."
                 },
@@ -2071,7 +2068,7 @@ export const CORE: any = {
                 },
                 {
                     "kind": "choice",
-                    "q": "My father and my mother are here. ___ are fine.",
+                    "q": "My teacher and my friend are here. ___ are fine.",
                     "options": [
                         "They",
                         "We",
@@ -2127,16 +2124,16 @@ export const CORE: any = {
                 }
             ],
             "common_mistake_ar": "She teacher: الجملة تحتاج فعل الكينونة is قبل الاسم، والصواب She is a teacher.",
-            "example": "I am from Egypt. / She is my friend. / We are students.",
+            "example": "I am from Canada. / She is my friend. / We are students.",
             "examples": [
-                "I am from Egypt.",
+                "I am from Canada.",
                 "She is my friend.",
                 "We are students."
             ],
             "exercises": [
                 {
                     "kind": "choice",
-                    "q": "I ___ from Egypt.",
+                    "q": "I ___ from Canada.",
                     "options": [
                         "am",
                         "is",
@@ -2178,7 +2175,7 @@ export const CORE: any = {
                 },
                 {
                     "kind": "choice",
-                    "q": "They ___ from Egypt.",
+                    "q": "They ___ from Brazil.",
                     "options": [
                         "are",
                         "is",
@@ -2192,10 +2189,10 @@ export const CORE: any = {
                     "kind": "say",
                     "prompt_ar": "تقول إنك من مصر.",
                     "options": [
-                        "I am from Egypt.",
-                        "I is from Egypt.",
-                        "I are from Egypt.",
-                        "I from Egypt."
+                        "I am from Canada.",
+                        "I is from Canada.",
+                        "I are from Canada.",
+                        "I from Canada."
                     ],
                     "answer": 0,
                     "why": "I تأخذ am."
@@ -2959,7 +2956,7 @@ export const CORE: any = {
             "title_ar": "الملكية: my و 's",
             "title_en": "Possessives: my, your, 's",
             "book_ref": "",
-            "rule_ar": "my و your و his و her و our و their تأتي قبل الاسم، و 's تضيف ملكية: my sister's name. ولا نقول my sister name.",
+            "rule_ar": "my و your و his و her و our و their تأتي قبل الاسم، و 's تضيف ملكية: my friend's name. ولا نقول my friend name.",
             "forms": [
                 {
                     "label": "صفة ملكية",
@@ -2967,10 +2964,10 @@ export const CORE: any = {
                 },
                 {
                     "label": "'s",
-                    "example": "my sister's name / her brother's job"
+                    "example": "my friend's name / his friend's job"
                 }
             ],
-            "common_mistake_ar": "my sister name: الملكية تحتاج 's بعد الاسم، والصواب my sister's name.",
+            "common_mistake_ar": "my friend name: الملكية تحتاج 's بعد الاسم، والصواب my friend's name.",
             "example": "What is your sister's name? / His family is small.",
             "examples": [
                 "What is your sister's name?",
@@ -3004,9 +3001,9 @@ export const CORE: any = {
                 },
                 {
                     "kind": "fix",
-                    "wrong": "This is my sister name.",
+                    "wrong": "This is my friend name.",
                     "accept": [
-                        "This is my sister's name."
+                        "This is my friend's name."
                     ],
                     "why": "'s للملكية."
                 },
@@ -3035,7 +3032,7 @@ export const CORE: any = {
                 },
                 {
                     "kind": "say",
-                    "prompt_ar": "تسأل صديقك عن اسم أخيه.",
+                    "prompt_ar": "تسأل صديقك عن اسم صديقه.",
                     "options": [
                         "What is your brother's name?",
                         "What is your brother name?",
@@ -3074,7 +3071,7 @@ export const CORE: any = {
                 },
                 {
                     "label": "جواب",
-                    "example": "I am from Egypt. / She is ten."
+                    "example": "I am from Canada. / She is ten."
                 }
             ],
             "common_mistake_ar": "Where you are from: في السؤال يتقدم الفعل على الفاعل، والصواب Where are you from?",
@@ -3276,11 +3273,11 @@ export const CORE: any = {
             "title_ar": "الملكية: have و has",
             "title_en": "have / has (and have got)",
             "book_ref": "",
-            "rule_ar": "have مع I و you و we و they، و has مع he و she و it: I have a brother، و She has two children. والنفي don't have و doesn't have.",
+            "rule_ar": "have مع I و you و we و they، و has مع he و she و it: She has a brother، و He has two children. والنفي don't have و doesn't have.",
             "forms": [
                 {
                     "label": "have / has",
-                    "example": "I have a brother. / She has two children."
+                    "example": "She has a brother. / He has two children."
                 },
                 {
                     "label": "have got",
@@ -3413,7 +3410,7 @@ export const CORE: any = {
             "exercises": [
                 {
                     "kind": "choice",
-                    "q": "___ is he? — He is my brother.",
+                    "q": "___ is he? — He is my friend.",
                     "options": [
                         "Who",
                         "What",
@@ -3502,11 +3499,11 @@ export const CORE: any = {
             "title_ar": "الربط: and و but و or",
             "title_en": "and / but / or",
             "book_ref": "",
-            "rule_ar": "and تجمع، و but تعارض، و or تخيّر: my mother and my father، و small but nice، و a brother or a sister.",
+            "rule_ar": "and تجمع، و but تعارض، و or تخيّر: my teacher and my friend، و small but nice، و tea or coffee.",
             "forms": [
                 {
                     "label": "and",
-                    "example": "my mother and my father"
+                    "example": "my teacher and my friend"
                 },
                 {
                     "label": "but",
@@ -3517,17 +3514,17 @@ export const CORE: any = {
                     "example": "a brother or a sister"
                 }
             ],
-            "common_mistake_ar": "My mother my father are here: الاسم المعطوف يحتاج and بين الاسمين، والصواب My mother and my father are here.",
-            "example": "My mother and my father are here. / Is it a brother or a sister?",
+            "common_mistake_ar": "My teacher my friend are here: الاسم المعطوف يحتاج and بين الاسمين، والصواب My teacher and my friend are here.",
+            "example": "My teacher and my friend are here. / Is it a cat or a dog?",
             "examples": [
-                "My mother and my father are here.",
+                "My teacher and my friend are here.",
                 "Is it a brother or a sister?",
                 "The family is small but nice."
             ],
             "exercises": [
                 {
                     "kind": "choice",
-                    "q": "My mother ___ my father are here.",
+                    "q": "My teacher ___ my friend are here.",
                     "options": [
                         "and",
                         "but",
@@ -3560,9 +3557,9 @@ export const CORE: any = {
                 },
                 {
                     "kind": "fix",
-                    "wrong": "My mother my father are here.",
+                    "wrong": "My teacher my friend are here.",
                     "accept": [
-                        "My mother and my father are here."
+                        "My teacher and my friend are here."
                     ],
                     "why": "العطف يحتاج and."
                 },
@@ -3583,10 +3580,10 @@ export const CORE: any = {
                     "kind": "say",
                     "prompt_ar": "تقول إن أمك وأباك هنا.",
                     "options": [
-                        "My mother and my father are here.",
-                        "My mother and my father is here.",
-                        "My mother or my father are here.",
-                        "My mother, my father are here."
+                        "My teacher and my friend are here.",
+                        "My teacher and my friend is here.",
+                        "My teacher or my friend are here.",
+                        "My teacher, my friend are here."
                     ],
                     "answer": 0,
                     "why": "and ثم are."
@@ -4425,14 +4422,14 @@ export const CORE: any = {
                 },
                 {
                     "kind": "choice",
-                    "q": "My mother ___ vegetables.",
+                    "q": "Her mother ___ vegetables.",
                     "options": [
                         "cooks",
                         "cook",
                         "cooking"
                     ],
                     "answer": 0,
-                    "why": "my mother = she."
+                    "why": "her mother = she."
                 },
                 {
                     "kind": "say",
@@ -4469,7 +4466,7 @@ export const CORE: any = {
             "title_ar": "like و would like",
             "title_en": "like / love / hate + -ing; would like",
             "book_ref": "",
-            "rule_ar": "like و love و hate يأخذان اسمًا أو فعلًا مع ing: I like tea، و I like reading. و would like للطلب: I would like some water.",
+            "rule_ar": "بعد like و love و hate يأتي اسم أو فعل مع ing: I like tea، و I like reading. و would like للطلب: I would like some water.",
             "forms": [
                 {
                     "label": "+ اسم",
@@ -7396,7 +7393,7 @@ export const CORE: any = {
                 },
                 {
                     "who": "B",
-                    "en": "Seven is perfect. Shall I ask Mona too?",
+                    "en": "Seven is perfect. Shall I ask my friend too?",
                     "ar": "السابعة مناسبة جدًّا. هل أسأل منى أيضًا؟"
                 },
                 {
@@ -9026,7 +9023,7 @@ export const CORE: any = {
             "id": "Q53",
             "ref": "G4",
             "type": "gap",
-            "prompt": "___ is my sister.",
+            "prompt": "___ is my friend.",
             "options": [
                 "This",
                 "These",
@@ -9085,7 +9082,7 @@ export const CORE: any = {
                 "Not bad, thanks.",
                 "Nine dollars thirty.",
                 "At seven o'clock.",
-                "I'm from Egypt."
+                "I'm from Canada."
             ],
             "answer": 0,
             "why_ar": "How's it going? تحية ودية، والرد المعتاد Not bad, thanks."
@@ -9135,7 +9132,7 @@ export const CORE: any = {
             "id": "Q61",
             "ref": "G1",
             "type": "gap",
-            "prompt": "This is my sister. ___ is a teacher.",
+            "prompt": "This is my friend. ___ is a teacher.",
             "options": [
                 "She",
                 "He",

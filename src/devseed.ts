@@ -1,0 +1,125 @@
+// Review seed. A learner's real progress lives in the browser, and the frame the
+// app is previewed in has no storage, so every reload is a brand new learner.
+// That makes the states that matter - one unit done, a review queue with
+// something in it, the exam open - impossible to look at.
+//
+// SEED_ON is false in the source that ships. With it false this module returns
+// null for every state, so no visitor can reach a seeded screen however they
+// spell the URL. It is flipped to true only in a throwaway build used for
+// screenshots, and the published revision is always built with it false.
+import { Progress, dayKey, today } from './progress';
+import { buildLessons } from './Lesson';
+import { D } from './data';
+
+const SEED_ON = false;
+// The preview runs the app inside a frame whose URL cannot carry a query, so a
+// throwaway build names the state here instead.
+const SEED_STATE: SeedState | null = null;
+
+export type SeedState = 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card';
+
+// A seeded state can also open the screen being reviewed, so a screenshot of a
+// grammar card or a dialogue costs one build and no clicking.
+export type SeedScreen = { screen?: string; grammarId?: string; examUnit?: string; talkUnit?: string; lessonUnit?: string; query?: string };
+
+export function seedScreen(): SeedScreen {
+    if (!SEED_ON) return {};
+    if (SEED_STATE === 'a2grammar') return { screen: 'home', grammarId: 'A2G1' };
+    if (SEED_STATE === 'a2talk') return { screen: 'home', talkUnit: 'A2U1' };
+    if (SEED_STATE === 'a2exam') return { screen: 'home', examUnit: 'A2U1' };
+    if (SEED_STATE === 'a2words') return { screen: 'lesson', lessonUnit: 'A2U1' };
+    if (SEED_STATE === 'a2card') return { screen: 'library', query: 'Could' };
+    return {};
+}
+
+function base(): Progress {
+    return { xp: 0, streak: 0, lastDay: today(), lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: true, srs: {}, units: {}, steps: {} };
+}
+
+function finishUnit(p: Progress, u: string) {
+    // Finishing a lesson marks its words seen, which is what the shelf shows.
+    const unit = (D.units || []).find((x: any) => x.id === u);
+    (unit?.vocab_ids || []).forEach((id: string) => { p.seen[id] = 1; });
+    const lessons = buildLessons().filter((l) => l.unitId === u);
+    lessons.forEach((l) => { p.lessons[l.id] = { score: 8, total: 8, day: today() }; });
+    (D.grammar || []).filter((g: any) => g.unit === u).forEach((g: any) => { p.steps[g.id] = 1; });
+    p.steps['D:' + u] = 1;
+    p.xp += 240;
+}
+
+export function seedFromUrl(): Progress | null {
+    if (!SEED_ON) return null;
+    // Pinned to the document element, not to the app's own container, so no
+    // stacking context inside the app can hide it.
+    const paint = () => {
+        try {
+            const banner = document.createElement('div');
+            banner.id = 'fm-seed-banner';
+            banner.textContent = 'SEEDED BUILD - DO NOT SHIP';
+            banner.style.cssText = 'position:fixed;top:0;left:0;right:0;height:26px;line-height:26px;z-index:2147483647;background:#B4553A;color:#fff;font:700 12px system-ui;letter-spacing:.04em;text-align:center;pointer-events:none';
+            document.documentElement.appendChild(banner);
+        } catch {
+            /* nothing to show it on */
+        }
+    };
+    if (document.body) paint();
+    else window.addEventListener('DOMContentLoaded', paint);
+    let state: string | null = SEED_STATE;
+    if (!state) {
+        try {
+            state = new URLSearchParams(window.location.search).get('seed');
+        } catch {
+            return null;
+        }
+    }
+    if (!state) return null;
+    const p = base();
+    const units: string[] = (D.units || []).map((u: any) => u.id);
+    const first = units[0];
+    if (state === 'empty') return p;
+    if (state === 'lesson') {
+        const l = buildLessons()[0];
+        if (l) p.lessons[l.id] = { score: 7, total: 8, day: today() };
+        p.xp = 40;
+        return p;
+    }
+    if (state === 'unit') {
+        finishUnit(p, first);
+        p.units[first] = { passed: true, day: today() };
+        p.placement = 'A1';
+        return p;
+    }
+    if (state === 'exam') {
+        finishUnit(p, first);
+        p.placement = 'A1';
+        return p;
+    }
+    if (state === 'review') {
+        finishUnit(p, first);
+        p.units[first] = { passed: true, day: today() };
+        p.placement = 'A1';
+        const words = (D.vocab || []).slice(0, 6);
+        words.forEach((w: any) => { p.srs['w:' + w.id] = { due: today(), ivl: 1, ease: 2.5, reps: 1 }; });
+        const g = (D.grammar || [])[0];
+        if (g) p.srs['g:' + g.id] = { due: today(), ivl: 1, ease: 2.5, reps: 1 };
+        p.weak[(D.vocab || [])[1]?.id || 'x'] = 2;
+        const days: Record<string, number> = {};
+        [0, 1, 2, 3, 4, 5, 6].forEach((back) => { days[dayKey(back)] = 1; });
+        p.days = days;
+        p.streak = 7;
+        return p;
+    }
+    if (state === 'a2' || state === 'a2grammar' || state === 'a2talk' || state === 'a2exam' || state === 'a2words' || state === 'a2card') {
+        // A1 finished, A2 U1 open and untouched.
+        units.filter((u) => u !== 'A2U1').forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
+        p.placement = 'A1';
+        if (state === 'a2words') p.xp = 300;
+        return p;
+    }
+    if (state === 'all') {
+        units.forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
+        p.placement = 'A1';
+        return p;
+    }
+    return null;
+}
