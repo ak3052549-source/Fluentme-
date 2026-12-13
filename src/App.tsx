@@ -54,7 +54,7 @@ export function App() {
     const lessons = useMemo(() => buildLessons(), []);
     const doneCount = lessons.filter((l) => p.lessons[l.id]).length;
     const nextIndex = lessons.findIndex((l) => !p.lessons[l.id]);
-    const rev = useReveal<HTMLDivElement>([screen]);
+    const rev = useReveal<HTMLDivElement>([screen, skipped, p.placed]);
 
     function commit(next: Progress) {
         setP(next);

@@ -14,12 +14,12 @@ export function useReveal<T extends HTMLElement>(deps: unknown[] = []) {
     useEffect(() => {
         const root = ref.current;
         if (!root) return;
-        const items = Array.from(root.querySelectorAll<HTMLElement>('[data-rev]'));
         const show = (el: HTMLElement) => el.classList.add('fm-in');
+        const all = () => Array.from(root.querySelectorAll<HTMLElement>('[data-rev]'));
         const scrolls = document.documentElement.scrollHeight > window.innerHeight * 1.15;
 
         if (REDUCED || !scrolls || typeof IntersectionObserver === 'undefined') {
-            items.forEach(show);
+            all().forEach(show);
             return;
         }
 
@@ -33,11 +33,23 @@ export function useReveal<T extends HTMLElement>(deps: unknown[] = []) {
             },
             { rootMargin: '0px 0px -5% 0px', threshold: 0.06 }
         );
-        items.forEach((el) => io.observe(el));
+        const seen = new WeakSet<HTMLElement>();
+        const watch = (el: HTMLElement) => {
+            if (seen.has(el)) return;
+            seen.add(el);
+            io.observe(el);
+        };
+        all().forEach(watch);
+
+        // A block can arrive after this effect ran (a screen swapped in, a card
+        // opened): watch the tree so it is never left at opacity 0.
+        const mo = new MutationObserver(() => all().forEach(watch));
+        mo.observe(root, { childList: true, subtree: true });
 
         // Safety net: if a block never reports as visible, show it anyway.
-        const t = setTimeout(() => items.forEach(show), 4000);
+        const t = setTimeout(() => all().forEach(show), 4000);
         return () => {
+            mo.disconnect();
             io.disconnect();
             clearTimeout(t);
         };
