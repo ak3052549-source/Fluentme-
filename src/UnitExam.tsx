@@ -113,7 +113,14 @@ function buildItems(unitId: string): Item[] {
             });
         }
     });
-    return wordItems.concat(grammarItems, patternItems, audioItems.slice(0, 3)).slice(0, 13);
+    const all = wordItems.concat(grammarItems, patternItems, audioItems.slice(0, 3)).slice(0, 13);
+    // An item whose options do not contain its own answer cannot be answered at
+    // all, which is worse than a weak distractor. Nothing ships without this.
+    const sound = all.filter((it) => it.options && it.options[it.answer] !== undefined && it.options.length >= 3);
+    if (sound.length !== all.length && typeof console !== 'undefined') {
+        console.warn('exam: dropped ' + (all.length - sound.length) + ' item(s) with no answer among the options');
+    }
+    return sound;
 }
 
 export function UnitExam({
