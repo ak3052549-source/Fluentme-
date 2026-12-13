@@ -403,3 +403,5 @@ body { background: var(--ds-page); }
 
 .fm-dlcard { display: flex; flex-direction: column; gap: 8px; }
 .fm-strong { font-weight: 700; }
+
+.fm-dlnote { text-align: center; margin: 14px 0 4px; }
