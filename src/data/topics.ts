@@ -2576,8 +2576,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "like",
         "ar": "يحب",
         "pos": "فعل",
-        "ex_en": "I like this colour.",
-        "ex_ar": "أحب هذا اللون.",
+        "ex_en": "I like this book.",
+        "ex_ar": "أحب هذا الكتاب.",
         "src": "added"
     },
     {
@@ -2730,8 +2730,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "listen",
         "ar": "يستمع",
         "pos": "فعل",
-        "ex_en": "I listen to music on the bus.",
-        "ex_ar": "أستمع إلى الموسيقى في الحافلة.",
+        "ex_en": "I listen to English every morning.",
+        "ex_ar": "أستمع إلى الإنجليزية كل صباح.",
         "src": "added"
     },
     {
@@ -2763,7 +2763,7 @@ export const TOPIC_WORDS: any[] = [
         "en": "tv",
         "ar": "تلفاز",
         "pos": "اسم",
-        "ex_en": "We watch the news on tv.",
+        "ex_en": "We watch the news on TV.",
         "ex_ar": "نشاهد الأخبار على التلفاز.",
         "src": "added"
     },
@@ -2851,8 +2851,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "five",
         "ar": "خمسة",
         "pos": "عدد",
-        "ex_en": "I work five days a week.",
-        "ex_ar": "أعمل خمسة أيام في الأسبوع.",
+        "ex_en": "There are five people in the room.",
+        "ex_ar": "في الغرفة خمسة أشخاص.",
         "src": "added"
     },
     {
@@ -2895,8 +2895,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "nine",
         "ar": "تسعة",
         "pos": "عدد",
-        "ex_en": "The shop opens at nine.",
-        "ex_ar": "يفتح المتجر في التاسعة.",
+        "ex_en": "I start work at nine.",
+        "ex_ar": "أبدأ العمل في التاسعة.",
         "src": "added"
     },
     {
@@ -2994,8 +2994,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "nineteen",
         "ar": "تسعة عشر",
         "pos": "عدد",
-        "ex_en": "The film is nineteen minutes long.",
-        "ex_ar": "الفيلم تسع عشرة دقيقة.",
+        "ex_en": "I was nineteen when I started university.",
+        "ex_ar": "كان عمري تسعة عشر عامًا عندما بدأت الجامعة.",
         "src": "added"
     },
     {
@@ -3081,7 +3081,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T28",
         "en": "again",
         "ar": "مرة أخرى",
-        "pos": "حال",
+        "pos": "ظرف زمان",
         "ex_en": "Say that again, please.",
         "ex_ar": "قل ذلك مرة أخرى، من فضلك.",
         "src": "added"
@@ -3192,8 +3192,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "weekend",
         "ar": "عطلة الأسبوع",
         "pos": "اسم",
-        "ex_en": "What do you do at the weekend?",
-        "ex_ar": "ماذا تفعل في عطلة الأسبوع؟",
+        "ex_en": "I rest at the weekend.",
+        "ex_ar": "أستريح في عطلة الأسبوع.",
         "src": "added"
     },
     {
@@ -3258,8 +3258,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "monday",
         "ar": "الاثنين",
         "pos": "اسم",
-        "ex_en": "I start work on Monday.",
-        "ex_ar": "أبدأ العمل يوم الاثنين.",
+        "ex_en": "I have a meeting on Monday.",
+        "ex_ar": "لدي اجتماع يوم الاثنين.",
         "src": "added"
     },
     {
@@ -3565,7 +3565,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "an",
         "ar": "أداة تنكير",
-        "pos": "أداة تعريف",
+        "pos": "أداة تنكير",
         "ex_en": "I need an umbrella.",
         "ex_ar": "أحتاج مظلة.",
         "src": "added"
@@ -3633,7 +3633,7 @@ export const TOPIC_WORDS: any[] = [
         "ar": "كلاهما",
         "pos": "صفة",
         "ex_en": "Both my brothers are doctors.",
-        "ex_ar": "كلا أخوي طبيب.",
+        "ex_ar": "كلا أخويّ طبيبان.",
         "src": "added"
     },
     {
@@ -3665,8 +3665,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "down",
         "ar": "أسفل",
         "pos": "ظرف اتجاه",
-        "ex_en": "Please sit down.",
-        "ex_ar": "اجلس من فضلك.",
+        "ex_en": "The keys fell down.",
+        "ex_ar": "سقطت المفاتيح إلى الأسفل.",
         "src": "added"
     },
     {
@@ -3786,8 +3786,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "its",
         "ar": "ـه",
         "pos": "ضمير",
-        "ex_en": "The city is famous for its food.",
-        "ex_ar": "المدينة مشهورة بطعامها.",
+        "ex_en": "The hotel is famous for its garden.",
+        "ex_ar": "الفندق مشهور بحديقته.",
         "src": "added"
     },
     {
@@ -3819,8 +3819,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "more",
         "ar": "أكثر",
         "pos": "ظرف",
-        "ex_en": "I need more time.",
-        "ex_ar": "أحتاج وقتًا أكثر.",
+        "ex_en": "I want more rice.",
+        "ex_ar": "أريد المزيد من الأرز.",
         "src": "added"
     },
     {
@@ -3896,8 +3896,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "other",
         "ar": "آخر",
         "pos": "صفة",
-        "ex_en": "I have another question.",
-        "ex_ar": "لدي سؤال آخر.",
+        "ex_en": "The other shop is cheaper.",
+        "ex_ar": "المتجر الآخر أرخص.",
         "src": "added"
     },
     {
@@ -3994,7 +3994,7 @@ export const TOPIC_WORDS: any[] = [
         "topic": "T29",
         "en": "then",
         "ar": "ثم",
-        "pos": "حال",
+        "pos": "ظرف زمان",
         "ex_en": "I eat, then I study.",
         "ex_ar": "آكل، ثم أدرس.",
         "src": "added"
@@ -4050,8 +4050,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "up",
         "ar": "أعلى",
         "pos": "ظرف اتجاه",
-        "ex_en": "Please stand up.",
-        "ex_ar": "قف من فضلك.",
+        "ex_en": "I climb up the hill.",
+        "ex_ar": "أصعد التل.",
         "src": "added"
     },
     {
@@ -4181,8 +4181,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "ten",
         "ar": "عشرة",
         "pos": "عدد",
-        "ex_en": "It costs ten dollars.",
-        "ex_ar": "ثمنه عشرة دولارات.",
+        "ex_en": "There are ten people in my class.",
+        "ex_ar": "في صفي عشرة طلاب.",
         "src": "book p7",
         "topic": "T28"
     },
@@ -4203,8 +4203,8 @@ export const TOPIC_WORDS: any[] = [
         "en": "thousand",
         "ar": "ألف",
         "pos": "عدد",
-        "ex_en": "It costs a thousand dollars.",
-        "ex_ar": "ثمنه ألف دولار.",
+        "ex_en": "I have a thousand photos on my phone.",
+        "ex_ar": "عندي ألف صورة على هاتفي.",
         "src": "book p8",
         "topic": "T28"
     },
