@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { D } from './data';
+import { Icon } from './icons';
 import { fmt, missCardText, missLeftText } from './ar';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { Progress, today } from './progress';
@@ -32,7 +33,7 @@ function useVoice() {
 function Top({ title, onExit }: { title: string; onExit: () => void }) {
     return (
         <div className="fm-screentop">
-            <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع">✕</button>
+            <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
             <h2 className="fm-screenh">{title}</h2>
         </div>
     );
@@ -100,7 +101,7 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
                 <Top title="اختبار تحديد المستوى" onExit={onExit} />
                 <div className="fm-body">
                 <div className="fm-bigcard fm-center">
-                    <div className="fm-big">🧭</div>
+                    <div className="fm-big"><Icon name="compass" /></div>
                     <h2 className="fm-bigh">مستواك {level}</h2>
                     <p className="fm-dim">
                         {BAND_LABEL[level]} · أجبت عن {fmt(right)} من {fmt(asked)} إجابة صحيحة
@@ -134,8 +135,8 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
                     onClick={() => setPick(n)}
                 >
                     {o}
-                    {pick !== null && n === cur.answer && <span className="fm-mark">✓</span>}
-                    {pick !== null && n === pick && n !== cur.answer && <span className="fm-mark">✕</span>}
+                    {pick !== null && n === cur.answer && <span className="fm-mark"><Icon name="check" /></span>}
+                    {pick !== null && n === pick && n !== cur.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                 </button>
             ))}
             {pick !== null && <p className="fm-why">{cur.why}</p>}
@@ -212,7 +213,7 @@ export function Review({
                 <Top title="مراجعة اليوم" onExit={onExit} />
                 <div className="fm-body">
                 <div className="fm-bigcard fm-center">
-                    <div className="fm-big">🌤️</div>
+                    <div className="fm-big"><Icon name="sun" /></div>
                     <h2 className="fm-bigh">لا شيء بانتظارك</h2>
                     <p className="fm-dim">أكمل درسًا، وعند حلول موعد المراجعة ستجد الكلمات والقواعد هنا.</p>
                     <button type="button" className="fm-cta" onClick={onExit}>حسنًا</button>
@@ -228,7 +229,7 @@ export function Review({
                 <Top title="مراجعة اليوم" onExit={onExit} />
                 <div className="fm-body">
                 <div className="fm-bigcard fm-center">
-                    <div className="fm-big">✅</div>
+                    <div className="fm-big"><Icon name="check" /></div>
                     <h2 className="fm-bigh">{fmt(ok)} من {fmt(queue.length)}</h2>
                     <p className="fm-dim">لكل كلمة وقاعدة موعدها القادم بحسب تقييمك.</p>
                     <button type="button" className="fm-cta" onClick={() => onDone(ok, queue.length)}>تم</button>
@@ -254,7 +255,7 @@ export function Review({
             {word && (
                 <button type="button" className="fm-bigword" onClick={() => play(word.en)}>
                     {word.en}
-                    <span className="fm-spk">🔊</span>
+                    <span className="fm-spk"><Icon name="speaker" /></span>
                 </button>
             )}
             {!word && drill && <div className="fm-bigcard"><p className="fm-qtext fm-en">{drill.q}</p></div>}
@@ -271,8 +272,8 @@ export function Review({
                     }}
                 >
                     {o}
-                    {pick !== null && n === answer && <span className="fm-mark">✓</span>}
-                    {pick !== null && n === pick && n !== answer && <span className="fm-mark">✕</span>}
+                    {pick !== null && n === answer && <span className="fm-mark"><Icon name="check" /></span>}
+                    {pick !== null && n === pick && n !== answer && <span className="fm-mark"><Icon name="cross" /></span>}
                 </button>
             ))}
 
@@ -348,11 +349,11 @@ export function Sounds({ onExit }: { onExit: () => void }) {
                             <div className="fm-pair2" key={n}>
                                 <button type="button" className={'fm-word' + (state === 'speaking' ? ' fm-playing' : '')} onClick={() => play(pr.a)}>
                                     <span className="fm-en">{pr.a}</span>
-                                    <span className="fm-spk">🔊</span>
+                                    <span className="fm-spk"><Icon name="speaker" /></span>
                                 </button>
                                 <button type="button" className={'fm-word' + (state === 'speaking' ? ' fm-playing' : '')} onClick={() => play(pr.b)}>
                                     <span className="fm-en">{pr.b}</span>
-                                    <span className="fm-spk">🔊</span>
+                                    <span className="fm-spk"><Icon name="speaker" /></span>
                                 </button>
                                 {pr.hint_ar && <span className="fm-pairhint">{pr.hint_ar}</span>}
                             </div>
@@ -360,7 +361,7 @@ export function Sounds({ onExit }: { onExit: () => void }) {
 
                         {!d && (
                             <button type="button" className="fm-slow fm-drillbtn" onClick={() => startDrill(g.id)}>
-                                🎧 اختبر أذنك
+                                <Icon name="headphones" /> اختبر أذنك
                             </button>
                         )}
 
@@ -563,8 +564,8 @@ export function Listening({ onExit }: { onExit: () => void }) {
                                         }}
                                     >
                                         {o}
-                                        {locked && n === q.answer && <span className="fm-mark">✓</span>}
-                                        {locked && n === chosen && n !== q.answer && <span className="fm-mark">✕</span>}
+                                        {locked && n === q.answer && <span className="fm-mark"><Icon name="check" /></span>}
+                                        {locked && n === chosen && n !== q.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                                     </button>
                                 ))}
                                 {locked && <p className="fm-why">{q.why}</p>}
@@ -616,7 +617,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
                     <p className="fm-dim fm-small fm-dlnote">
                         {offline.isPersistent()
                             ? 'الصوت محفوظ على الجهاز، ويعمل دون إنترنت.'
-                            : 'تم تنزيل الصوت لهذه الجلسة فقط. المتصفح هنا لا يحفظ، فسيُنزَّل مرة أخرى في المرة القادمة.'}
+                            : 'الصوت لم يُحفظ هنا لأن هذا المتصفح لا يحفظ الملفات، فسيُنزَّل مرة أخرى في المرة القادمة.'}
                     </p>
                 )}
                 <div className="fm-list">
@@ -634,7 +635,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
                             }}
                         >
                             <span className="fm-libterm">
-                                <span>🎧</span>
+                                <span><Icon name="headphones" /></span>
                                 <span>{d.title_ar}</span>
                             </span>
                             <span className="fm-libar fm-dim">{d.scene_ar}</span>
@@ -657,7 +658,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
             <div className="fm-bigcard">
                 <p className="fm-dim fm-scene">{dlg.scene_ar}</p>
                 <button type="button" className={'fm-playbtn' + (playing ? ' fm-playing' : '')} onClick={() => playDialogue(1)}>
-                    {playing ? '🔉' : '▶'}
+                    {playing ? <Icon name="playing" /> : <Icon name="play" />}
                 </button>
                 <audio
                     ref={audioRef}
@@ -731,8 +732,8 @@ export function Listening({ onExit }: { onExit: () => void }) {
                                 }}
                             >
                                 {o}
-                                {locked && answered === qs.length && n === q.answer && <span className="fm-mark">✓</span>}
-                                {locked && answered === qs.length && n === chosen && n !== q.answer && <span className="fm-mark">✕</span>}
+                                {locked && answered === qs.length && n === q.answer && <span className="fm-mark"><Icon name="check" /></span>}
+                                {locked && answered === qs.length && n === chosen && n !== q.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                             </button>
                         );
                     })}

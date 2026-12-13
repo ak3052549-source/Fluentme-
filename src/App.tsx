@@ -10,6 +10,7 @@ import { load, save, touchDay, markWord, Progress, persists, today, dayKey } fro
 import { DEMO, seeded } from './demo';
 import { playCue } from './sfx';
 import { Bar, useReveal } from './motion';
+import { Icon, IconName } from './icons';
 import { fmt, lessonsLeftText, streakText, weekLetter, dueText } from './ar';
 
 type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics';
@@ -17,15 +18,15 @@ type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 
 const MISSION_GOAL = 3;
 const MISSION_XP = 50;
 
-const TOOLS: { go: Screen; icon: string; label: string }[] = [
-    { go: 'review', icon: '🔁', label: 'مراجعة' },
-    { go: 'library', icon: '📚', label: 'المكتبة' },
-    { go: 'topics', icon: '🖼️', label: 'بالصور' },
-    { go: 'exam', icon: '🎯', label: 'امتحان' },
-    { go: 'sounds', icon: '🗣️', label: 'أصوات' },
-    { go: 'listening', icon: '🎧', label: 'استماع' },
-    { go: 'placement', icon: '🧭', label: 'مستواي' },
-    { go: 'progress', icon: '📊', label: 'تقدّمي' },
+const TOOLS: { go: Screen; icon: IconName; label: string }[] = [
+    { go: 'review', icon: 'review', label: 'مراجعة' },
+    { go: 'library', icon: 'library', label: 'المكتبة' },
+    { go: 'topics', icon: 'pictures', label: 'بالصور' },
+    { go: 'exam', icon: 'target', label: 'امتحان' },
+    { go: 'sounds', icon: 'sounds', label: 'أصوات' },
+    { go: 'listening', icon: 'headphones', label: 'استماع' },
+    { go: 'placement', icon: 'compass', label: 'مستواي' },
+    { go: 'progress', icon: 'progress', label: 'تقدّمي' },
 ];
 
 export function App() {
@@ -116,12 +117,12 @@ export function App() {
             return (
                 <FileCard>
                     <div className="fm-celebrate">
-                        <div className="fm-confetti">🎉</div>
+                        <div className="fm-confetti"><Icon name="confetti" /></div>
                         <h1 className="fm-celeh">أتممت الدرس!</h1>
                         <p className="fm-celesub">{fmt(party.correct)} من {fmt(party.total)} إجابة صحيحة</p>
                         <div className="fm-rewards">
-                            <div className="fm-reward"><b>+{fmt(party.xp)}</b><span>💎 نقطة</span></div>
-                            <div className="fm-reward"><b>{fmt(p.streak)}</b><span>🔥 {streakText(p.streak)}</span></div>
+                            <div className="fm-reward"><b>+{fmt(party.xp)}</b><span><Icon name="gem" /> نقطة</span></div>
+                            <div className="fm-reward"><b>{fmt(p.streak)}</b><span><Icon name="flame" /> {streakText(p.streak)}</span></div>
                         </div>
                         <button type="button" className="fm-cta" onClick={home}>أكمل</button>
                     </div>
@@ -199,8 +200,8 @@ export function App() {
         <FileCard>
             <div className="fm-app" ref={rev}>
                 <header className="fm-top" data-rev>
-                    <div className="fm-pill"><b>{fmt(p.streak)}</b> 🔥</div>
-                    <div className="fm-pill"><b>{fmt(p.xp)}</b> 💎</div>
+                    <div className="fm-pill"><b>{fmt(p.streak)}</b> <Icon name="flame" /></div>
+                    <div className="fm-pill"><b>{fmt(p.xp)}</b> <Icon name="gem" /></div>
                     <div className="fm-level">
                         <span className="fm-leveltxt">{p.placement || 'A1'} · {fmt(pct)}%</span>
                         <Bar pct={pct} />
@@ -217,7 +218,7 @@ export function App() {
                             style={{ '--d': n * 45 + 'ms' } as any}
                             onClick={() => setScreen(t.go)}
                         >
-                            <span>{t.icon}</span><small>{t.label}</small>
+                            <span><Icon name={t.icon} /></span><small>{t.label}</small>
                         </button>
                     ))}
                 </div>
@@ -230,7 +231,7 @@ export function App() {
                 <section className="fm-mission" data-rev style={{ '--d': '360ms' } as any}>
                     <div className="fm-mission-head">
                         <span className="fm-mission-tag">مهمة اليوم</span>
-                        <span className="fm-xpchip">+{fmt(MISSION_XP)} 💎</span>
+                        <span className="fm-xpchip">+{fmt(MISSION_XP)} <Icon name="gem" /></span>
                     </div>
                     <h2 className="fm-mission-h">أكمل {fmt(MISSION_GOAL)} دروس اليوم</h2>
                     <p className="fm-mission-sub">{lessonsLeftText(MISSION_GOAL - doneToday)}</p>
@@ -245,7 +246,7 @@ export function App() {
 
                 <section className="fm-due" data-rev style={{ '--d': '380ms' } as any}>
                     <div className="fm-due-info">
-                        <span className="fm-due-tag">🔁 مراجعة اليوم</span>
+                        <span className="fm-due-tag"><Icon name="review" /> مراجعة اليوم</span>
                         <span className="fm-due-n">{dueText(dueS.words, dueS.grammar)}</span>
                     </div>
                     <button type="button" className="fm-due-btn" onClick={() => setScreen('review')}>
@@ -255,14 +256,14 @@ export function App() {
 
                 <section className="fm-week" data-rev style={{ '--d': '400ms' } as any}>
                     <div className="fm-week-head">
-                        <span className="fm-week-streak">🔥 {streakText(p.streak)}</span>
+                        <span className="fm-week-streak"><Icon name="flame" /> {streakText(p.streak)}</span>
                         <span>آخر {fmt(7)} أيام</span>
                     </div>
                     <div className="fm-week-row">
                         {week.map((d) => (
                             <div key={d.key} className={'fm-day' + (d.on ? ' fm-day-on' : '') + (d.today ? ' fm-day-today' : '')}>
                                 <span>{d.label}</span>
-                                <i>{d.on ? '✓' : ''}</i>
+                                <i>{d.on ? <Icon name="check" /> : null}</i>
                             </div>
                         ))}
                     </div>
@@ -290,7 +291,7 @@ export function App() {
                                     disabled={!unlocked}
                                     aria-label={l.title + ' درس ' + fmt(l.n)}
                                 >
-                                    {done ? '★' : unlocked ? fmt(l.n) : '🔒'}
+                                    {done ? <Icon name="star" /> : unlocked ? fmt(l.n) : <Icon name="lock" />}
                                 </button>
                                 <div className="fm-nodelabel">{done ? 'تم' : isNext ? 'ابدأ' : unlocked ? 'درس ' + fmt(l.n) : ''}</div>
                             </div>

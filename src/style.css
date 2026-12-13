@@ -432,3 +432,12 @@ body { background: var(--ds-page); }
 .fm-wchead-lead .fm-wcen { font-size: 34px; }
 
 .fm-bigcard .fm-cta { margin-top: 12px; }
+
+/* one drawn icon set */
+.fm-ic { width: 1em; height: 1em; display: inline-block; vertical-align: -.12em; flex: none; }
+.fm-tool span { display: flex; align-items: center; justify-content: center; }
+.fm-tool .fm-ic { width: 23px; height: 23px; color: var(--clay); }
+.fm-big .fm-ic { width: 46px; height: 46px; }
+.fm-spk .fm-ic { width: 16px; height: 16px; }
+.fm-x .fm-ic { width: 18px; height: 18px; }
+.fm-mark .fm-ic { width: 13px; height: 13px; }

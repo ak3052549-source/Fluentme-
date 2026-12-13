@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { D } from './data';
+import { Icon } from './icons';
 import { wordById } from './types';
 import { fmt, streakText } from './ar';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
@@ -25,7 +26,7 @@ function useVoice() {
 function Top({ title, onExit }: { title: string; onExit: () => void }) {
     return (
         <div className="fm-screentop">
-            <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع">✕</button>
+            <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
             <h2 className="fm-screenh">{title}</h2>
         </div>
     );
@@ -80,8 +81,8 @@ export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGra
                                                 }}
                                             >
                                                 {o}
-                                                {chosen !== undefined && n === drill.answer && <span className="fm-mark">✓</span>}
-                                                {chosen !== undefined && n === chosen && n !== drill.answer && <span className="fm-mark">✕</span>}
+                                                {chosen !== undefined && n === drill.answer && <span className="fm-mark"><Icon name="check" /></span>}
+                                                {chosen !== undefined && n === chosen && n !== drill.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                                             </button>
                                         ))}
                                         {chosen !== undefined && <p className="fm-why">{drill.why}</p>}
@@ -109,7 +110,7 @@ export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGra
                     <div className="fm-libcard" key={i}>
                         <button type="button" className={'fm-libterm' + (state === 'speaking' ? ' fm-playing' : '')} onClick={() => play(x.en)}>
                             <span className="fm-en">{x.en}</span>
-                            <span className="fm-spk">🔊</span>
+                            <span className="fm-spk"><Icon name="speaker" /></span>
                         </button>
                         <div className="fm-libar">{x.ar}</div>
                         <button type="button" className="fm-libex" onClick={() => play(x.ex_en)}>
@@ -162,7 +163,7 @@ export function ExamScreen({ onExit }: { onExit: () => void }) {
             <div className="fm-screen">
                 <Top title="امتحان A1" onExit={onExit} />
                 <div className="fm-bigcard fm-center">
-                    <div className="fm-big">🎯</div>
+                    <div className="fm-big"><Icon name="target" /></div>
                     <h2 className="fm-bigh">{fmt(score)} من {fmt(order.length)}</h2>
                     <button type="button" className="fm-cta" onClick={start}>أعد الامتحان</button>
                 </div>
@@ -178,7 +179,7 @@ export function ExamScreen({ onExit }: { onExit: () => void }) {
             <p className="fm-ask">{q.type === 'phrase' ? 'ماذا تقول؟' : q.type === 'reply' ? 'اختر الردّ' : q.type === 'gap' ? 'أكمل الفراغ' : q.type === 'listen' ? 'اسمع واختر' : 'اختر المعنى'}</p>
             <div className="fm-bigcard">
                 {q.type === 'listen' ? (
-                    <button type="button" className="fm-playbtn" onClick={() => play(q.prompt)}>🔊</button>
+                    <button type="button" className="fm-playbtn" onClick={() => play(q.prompt)}><Icon name="speaker" /></button>
                 ) : (
                     <p className={'fm-qtext' + (q.type === 'phrase' || q.type === 'm2w' ? '' : ' fm-en')}>{q.prompt}</p>
                 )}
@@ -213,8 +214,8 @@ export function ProgressScreen({ p, onExit, lessons }: { p: Progress; onExit: ()
         <div className="fm-screen">
             <Top title="تقدّمي" onExit={onExit} />
             <div className="fm-statrow">
-                <div className="fm-stat"><b>{fmt(p.streak)}</b><span>{streakText(p.streak)} 🔥</span></div>
-                <div className="fm-stat"><b>{fmt(p.xp)}</b><span>نقطة 💎</span></div>
+                <div className="fm-stat"><b>{fmt(p.streak)}</b><span>{streakText(p.streak)} <Icon name="flame" /></span></div>
+                <div className="fm-stat"><b>{fmt(p.xp)}</b><span>نقطة <Icon name="gem" /></span></div>
                 <div className="fm-stat"><b>{fmt(done)}/{fmt(lessons.length)}</b><span>درس</span></div>
             </div>
             <h3 className="fm-h3">إتقان الوحدات</h3>

@@ -12,6 +12,7 @@ import React, { useState } from 'react';
 import { D } from './data';
 import { fmt, wordNoun } from './ar';
 import { speak } from './audio';
+import { Icon } from './icons';
 import { ArtDefs, WordArt, hasArt, isWordOnly } from './art';
 import { Word, WORDS } from './types';
 
@@ -43,15 +44,6 @@ function topicsOf(units: Unit[]): Topic[] {
     return out;
 }
 
-function Speaker() {
-    return (
-        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" className="fm-spkicon">
-            <path d="M4 10h3l4-3v10l-4-3H4z" fill="currentColor" />
-            <path d="M14.5 9.2a4 4 0 0 1 0 5.6" stroke="currentColor" strokeWidth="1.7" fill="none" strokeLinecap="round" />
-            <path d="M17 7a7.4 7.4 0 0 1 0 10" stroke="currentColor" strokeWidth="1.7" fill="none" strokeLinecap="round" />
-        </svg>
-    );
-}
 
 function Tile({ w, onOpen }: { w: Word; onOpen: (w: Word) => void }) {
     const drawn = hasArt(w.id);
@@ -62,7 +54,7 @@ function Tile({ w, onOpen }: { w: Word; onOpen: (w: Word) => void }) {
                     <span className="fm-tile-en fm-en fm-tile-enbig">{w.en}</span>
                     <span className="fm-tile-ar">{w.ar}</span>
                 </span>
-                <span className="fm-tile-spk"><Speaker /></span>
+                <span className="fm-tile-spk"><Icon name="speaker" /></span>
             </button>
         );
     }
@@ -73,7 +65,7 @@ function Tile({ w, onOpen }: { w: Word; onOpen: (w: Word) => void }) {
             </span>
             <span className="fm-tile-en fm-en">{w.en}</span>
             <span className="fm-tile-ar">{w.ar}</span>
-            {drawn && <span className="fm-tile-spk"><Speaker /></span>}
+            {drawn && <span className="fm-tile-spk"><Icon name="speaker" /></span>}
         </button>
     );
 }
@@ -84,7 +76,7 @@ function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
         <div className="fm-wcoverlay" role="dialog" aria-modal="true" aria-label={w.ar}>
             <button type="button" className="fm-wcback" onClick={onClose} aria-label="إغلاق" />
             <div className="fm-wcard">
-                <button type="button" className="fm-x fm-wcx" onClick={onClose} aria-label="إغلاق">✕</button>
+                <button type="button" className="fm-x fm-wcx" onClick={onClose} aria-label="إغلاق"><Icon name="cross" /></button>
                 {drawn ? (
                     <div className="fm-wcart">
                         <WordArt id={w.id} />
@@ -93,7 +85,7 @@ function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
                 <div className={'fm-wchead' + (drawn ? '' : ' fm-wchead-lead')}>
                     <span className="fm-wcen fm-en">{w.en}</span>
                     <button type="button" className="fm-wcspk" onClick={() => speak(w.en)} aria-label="اسمع الكلمة">
-                        <Speaker />
+                        <Icon name="speaker" />
                     </button>
                 </div>
                 <div className="fm-wcar">{w.ar}</div>
@@ -103,7 +95,7 @@ function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
                         <div className="fm-wcexrow">
                             <span className="fm-wcexen fm-en">{w.ex_en}</span>
                             <button type="button" className="fm-wcspk fm-wcspksm" onClick={() => speak(w.ex_en || '')} aria-label="اسمع المثال">
-                                <Speaker />
+                                <Icon name="speaker" />
                             </button>
                         </div>
                         {w.ex_ar ? <div className="fm-wcexar">{w.ex_ar}</div> : null}
@@ -145,7 +137,7 @@ export function Topics({ onExit }: { onExit: () => void }) {
         <div className="fm-screen">
             <ArtDefs />
             <div className="fm-screentop">
-                <button type="button" className="fm-x" onClick={onExit} aria-label="قفل">✕</button>
+                <button type="button" className="fm-x" onClick={onExit} aria-label="قفل"><Icon name="cross" /></button>
                 <h2 className="fm-screenh">الكلمات بالصور</h2>
             </div>
             <p className="fm-dim">صورة لكل كلمة، والكلمة والنطق والمعنى في نفس المربع.</p>

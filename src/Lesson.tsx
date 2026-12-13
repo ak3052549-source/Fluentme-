@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { D } from './data';
+import { Icon } from './icons';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { playCue, unlockSound, isMuted, setMuted } from './sfx';
 import { Bar } from './motion';
@@ -161,7 +162,7 @@ export function LessonRun({
     return (
         <div className="fm-lesson">
             <div className="fm-lessontop">
-                <button type="button" className="fm-x" onClick={onExit} aria-label="خروج">✕</button>
+                <button type="button" className="fm-x" onClick={onExit} aria-label="خروج"><Icon name="cross" /></button>
                 <Bar pct={Math.round((i / total) * 100)} />
                 <span className="fm-count">{fmt(i + 1)}/{fmt(total)}</span>
                 <button
@@ -175,7 +176,7 @@ export function LessonRun({
                         if (!next) unlockSound();
                     }}
                 >
-                    {mute ? '🔇' : '🔊'}
+                    {mute ? <Icon name="mute" /> : <Icon name="speaker" />}
                 </button>
             </div>
 
@@ -185,7 +186,7 @@ export function LessonRun({
                         <p className="fm-ask">اختر المعنى</p>
                         <button type="button" className="fm-bigword" onClick={() => play(ex.word.en)}>
                             {ex.askEn ? ex.word.en : ex.word.ar}
-                            {ex.askEn && <span className="fm-spk">🔊</span>}
+                            {ex.askEn && <span className="fm-spk"><Icon name="speaker" /></span>}
                         </button>
                         <div className="fm-opts">
                             {ex.options.map((o, n) => (
@@ -197,8 +198,8 @@ export function LessonRun({
                                     onClick={() => setPick(n)}
                                 >
                                     {o}
-                                    {checked && n === ex.answer && <span className="fm-mark">✓</span>}
-                                    {checked && n === pick && n !== ex.answer && <span className="fm-mark">✕</span>}
+                                    {checked && n === ex.answer && <span className="fm-mark"><Icon name="check" /></span>}
+                                    {checked && n === pick && n !== ex.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                                 </button>
                             ))}
                         </div>
@@ -209,7 +210,7 @@ export function LessonRun({
                     <>
                         <p className="fm-ask">اسمع واختر المعنى</p>
                         <button type="button" className={'fm-playbtn' + (vstate === 'speaking' ? ' fm-playing' : '')} onClick={() => play(ex.word.en)}>
-                            {vstate === 'speaking' ? '🔉' : '🔊'}
+                            {vstate === 'speaking' ? <Icon name="playing" /> : <Icon name="speaker" />}
                         </button>
                         <button type="button" className="fm-slow" onClick={() => play(ex.word.en, true)}>أبطأ</button>
                         <div className="fm-opts">
@@ -222,8 +223,8 @@ export function LessonRun({
                                     onClick={() => setPick(n)}
                                 >
                                     {o}
-                                    {checked && n === ex.answer && <span className="fm-mark">✓</span>}
-                                    {checked && n === pick && n !== ex.answer && <span className="fm-mark">✕</span>}
+                                    {checked && n === ex.answer && <span className="fm-mark"><Icon name="check" /></span>}
+                                    {checked && n === pick && n !== ex.answer && <span className="fm-mark"><Icon name="cross" /></span>}
                                 </button>
                             ))}
                         </div>
@@ -279,10 +280,10 @@ export function LessonRun({
 
             {checked && (
                 <div className={'fm-fb ' + (ok ? 'fm-fb-ok' : 'fm-fb-no')}>
-                    <b>{ok ? 'صحيح ✓' : 'غير دقيق'}</b>
+                    <b>{ok ? <>صحيح <Icon name="check" /></> : 'غير دقيق'}</b>
                     <span className="fm-fb-en">{ex.kind === 'arrange' ? ex.answer : ex.kind === 'type' ? ex.word.en : ex.word.en}</span>
                     <span className="fm-fb-ar">{ex.word.ar}</span>
-                    <button type="button" className="fm-spk2" onClick={() => play(ex.word.en)}>🔊 اسمعها</button>
+                    <button type="button" className="fm-spk2" onClick={() => play(ex.word.en)}><Icon name="speaker" /> اسمعها</button>
                 </div>
             )}
 
