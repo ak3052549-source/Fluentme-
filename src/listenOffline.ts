@@ -117,19 +117,30 @@ export async function downloadAll(
     const out: Record<string, string> = {};
     const failed: string[] = [];
     let bytes = 0;
-    for (let i = 0; i < ids.length; i++) {
-        const id = ids[i];
-        try {
-            const res = await fetch(urlsById[id], { cache: 'force-cache' });
-            if (!res.ok) throw new Error(String(res.status));
-            const blob = await res.blob();
-            bytes += blob.size;
-            await write(id, blob);
-            out[id] = URL.createObjectURL(blob);
-        } catch (e) {
-            failed.push(id);
+    let done = 0;
+    // Four at a time: one file at a time left a learner watching a bar that
+    // barely moved on a slow connection.
+    const LANES = 4;
+    let next = 0;
+    const lane = async () => {
+        for (;;) {
+            const i = next++;
+            if (i >= ids.length) return;
+            const id = ids[i];
+            try {
+                const res = await fetch(urlsById[id], { cache: 'force-cache' });
+                if (!res.ok) throw new Error(String(res.status));
+                const blob = await res.blob();
+                bytes += blob.size;
+                await write(id, blob);
+                out[id] = URL.createObjectURL(blob);
+            } catch (e) {
+                failed.push(id);
+            }
+            done += 1;
+            onProgress({ done, total: ids.length, bytes });
         }
-        onProgress({ done: i + 1, total: ids.length, bytes });
-    }
+    };
+    await Promise.all(Array.from({ length: Math.min(LANES, ids.length) }, lane));
     return { urls: out, bytes, failed };
 }
