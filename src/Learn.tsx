@@ -120,7 +120,7 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
             <div className="fm-body">
             <div className="fm-quizhead">
                 <span className="fm-tag2">{BAND_LABEL[round.band]}</span>
-                <span className="fm-dim">سؤال {fmt((asked % 3) + 1)} من ٣ في المستوى ده</span>
+                <span className="fm-dim">سؤال {fmt((asked % 3) + 1)} من ٣ في هذا المستوى</span>
             </div>
             <div className="fm-bigcard">
                 <p className={'fm-qtext' + (cur.en ? ' fm-en' : '')}>{cur.q}</p>
