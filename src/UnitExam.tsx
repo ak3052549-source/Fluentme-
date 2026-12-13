@@ -8,9 +8,13 @@ import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
 import { WORDS, sameShape } from './types';
+import { UNIT_TEXTS } from './pathmap';
+import { DLG_AUDIO } from './listenAudio';
+import { LISTEN_QUESTIONS } from './listening';
 
 type Item = {
-    kind: 'word' | 'grammar' | 'pattern';
+    kind: 'word' | 'grammar' | 'pattern' | 'listen';
+    audioId?: string;
     prompt: string;
     promptAr?: string;
     options: string[];
@@ -89,7 +93,25 @@ function buildItems(unitId: string): Item[] {
             });
         }
     }
-    return wordItems.concat(grammarItems, patternItems).slice(0, 10);
+    // Three items the learner can only answer by ear, taken from the unit's own
+    // recordings. A ten-item exam with no audio tests reading and nothing else.
+    const audioItems: Item[] = [];
+    const texts = UNIT_TEXTS[unitId] || [];
+    texts.forEach((dId) => {
+        const qs = LISTEN_QUESTIONS[dId] || [];
+        const q = qs[0];
+        if (!q || !DLG_AUDIO[dId]) return;
+        audioItems.push({
+            kind: 'listen',
+            prompt: q.q,
+            en: true,
+            options: q.options,
+            answer: q.answer,
+            why: q.why,
+            audioId: dId,
+        });
+    });
+    return wordItems.concat(grammarItems, patternItems, audioItems.slice(0, 3)).slice(0, 13);
 }
 
 export function UnitExam({
@@ -149,7 +171,11 @@ export function UnitExam({
     }
 
     const it = items[i];
-    const kicker = it.kind === 'word' ? 'اختر المعنى' : /\?/.test(it.prompt) ? 'ماذا تقول؟' : 'أكمل';
+    const kicker =
+        it.kind === 'word' ? 'اختر المعنى' :
+        it.kind === 'listen' ? 'اسمع ثم أجب' :
+        it.kind === 'pattern' ? 'ماذا تقول؟' :
+        /\?/.test(it.prompt) ? 'ماذا تقول؟' : 'أكمل';
     return (
         <div className="fm-screen fm-fill">
             {head}
@@ -157,6 +183,15 @@ export function UnitExam({
                 <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(total)}</p>
                 <div className="fm-prompt">
                     <p className="fm-kicker">{kicker}</p>
+                    {it.audioId && (
+                        <button
+                            type="button"
+                            className="fm-cta fm-cta-sm fm-examaudio"
+                            onClick={() => { const a = new Audio(DLG_AUDIO[it.audioId as string]); a.play().catch(() => {}); }}
+                        >
+                            استمع
+                        </button>
+                    )}
                     <p className={'fm-ptext' + (it.en ? ' fm-pillword' : '')} dir={it.en ? 'ltr' : undefined}><Mixed text={it.prompt} /></p>
                     <div className="fm-prule" />
                 </div>

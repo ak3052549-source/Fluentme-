@@ -540,3 +540,5 @@ body { background: var(--ds-page, #FAF4E9); }
 .fm-wordgroup { margin-bottom: 12px; }
 .fm-wordrow { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line2); }
 .fm-wordrow .fm-en { font-weight: 700; }
+
+.fm-examaudio { width: auto; margin: 0 auto 10px; display: block; padding: 10px 22px; font-size: 15px; }

@@ -23,7 +23,7 @@ export const CORE: any = {
             "title_ar": "الضمائر الشخصية والملكية",
             "title_en": "Subject, object and possessive pronouns",
             "book_ref": "book p132-133",
-            "rule_ar": "الضمير الفاعل يحل مكان الاسم قبل الفعل (I, you, he, she, it, we, they). والضمير المتصل يأتي بعد الفعل أو حرف الجر (me, you, him, her, it, us, them). وضمير الملكية يأتي وحده بدل الاسم (mine, yours, his, hers, ours, theirs).",
+            "rule_ar": "الضمير الفاعل يحل مكان الاسم قبل الفعل: I, you, he, she, it, we, they. وضمير المفعول يأتي بعد الفعل أو بعد حرف الجر: me, you, him, her, it, us, them. وضمير الملكية يقف وحده بدل الاسم: mine, yours, his, hers, ours, theirs. وصفة الملكية تأتي قبل الاسم: my, your, his, her, its, our, their.",
             "forms": [
                 {
                     "label": "فاعل",
