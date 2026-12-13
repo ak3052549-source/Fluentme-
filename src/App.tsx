@@ -11,7 +11,7 @@ import { DEMO, seeded } from './demo';
 import { playCue } from './sfx';
 import { Bar, useReveal } from './motion';
 import { Icon, IconName } from './icons';
-import { fmt, lessonsLeftText, lessonNoun, pointUnit, streakText, weekLetter, dueText } from './ar';
+import { answersText, fmt, lessonsLeftText, lessonNoun, pointUnit, streakText, weekLetter, dueText } from './ar';
 
 type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics';
 
@@ -119,7 +119,7 @@ export function App() {
                     <div className="fm-celebrate">
                         <div className="fm-confetti"><Icon name="confetti" /></div>
                         <h1 className="fm-celeh">أتممت الدرس!</h1>
-                        <p className="fm-celesub">{fmt(party.correct)} من {fmt(party.total)} إجابة صحيحة</p>
+                        <p className="fm-celesub">{answersText(party.correct, party.total)}</p>
                         <div className="fm-rewards">
                             <div className="fm-reward"><b>+{fmt(party.xp)}</b><span><Icon name="gem" /> {pointUnit(party.xp)}</span></div>
                             <div className="fm-reward"><b>{fmt(p.streak)}</b><span><Icon name="flame" /> {streakText(p.streak)}</span></div>

@@ -102,6 +102,15 @@ export function missLeftText(n: number): string {
     return 'يتبقّى ' + fmt(n) + ' سؤالًا';
 }
 
+// "6 of 8 correct answers": the noun after "من" follows the total, so it has
+// to agree with the total, not with the score.
+export function answersText(right: number, asked: number): string {
+    if (asked === 1) return 'إجابة صحيحة واحدة';
+    if (asked === 2) return fmt(right) + ' من إجابتين صحيحتين';
+    const noun = asked <= 10 ? fmt(asked) + ' إجابات' : fmt(asked) + ' إجابة';
+    return fmt(right) + ' من ' + noun + ' صحيحة';
+}
+
 // A count and its noun have to agree for every count, not just the one that
 // happens to be on screen: 1 and 2 have their own words, 3 to 10 take the
 // plural, 11 to 99 take the singular accusative, and 100 and above the

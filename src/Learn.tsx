@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
-import { fmt, missCardText, missLeftText } from './ar';
+import { answersText, fmt, missCardText, missLeftText } from './ar';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { Progress, today } from './progress';
 import { BANDS, Band, BAND_LABEL, PItem, bank } from './placement';
@@ -104,7 +104,7 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
                     <div className="fm-big"><Icon name="compass" /></div>
                     <h2 className="fm-bigh">مستواك {level}</h2>
                     <p className="fm-dim">
-                        {BAND_LABEL[level]} · أجبت عن {fmt(right)} من {fmt(asked)} إجابة صحيحة
+                        {BAND_LABEL[level]} · {answersText(right, asked)}
                     </p>
                     <p className="fm-dim">المستويات التي دون مستواك فُتحت في المسار. يمكنك إعادة الاختبار في أي وقت من «مستواي».</p>
                     <button type="button" className="fm-cta" onClick={() => onResult(level, right, asked)}>ابدأ من هنا</button>
