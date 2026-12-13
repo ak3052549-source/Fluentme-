@@ -40,7 +40,7 @@ function buildItems(unitId: string): Item[] {
     const wordItems: Item[] = [];
     const picked = shuffle(pool).slice(0, 5);
     for (const w of picked) {
-        const wrong = shuffle(sameShape(pool, w, 3)).map((x: any) => x.ar);
+        const wrong = shuffle(sameShape(pool, w, 3, WORDS)).map((x: any) => x.ar);
         if (wrong.length < 3) break;
         const options = shuffle([w.ar, ...wrong]);
         wordItems.push({
