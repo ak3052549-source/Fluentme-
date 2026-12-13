@@ -7,6 +7,7 @@ import { BANDS, Band, BAND_LABEL, PItem, bank } from './placement';
 import { dueList, Grade, splitKey } from './srs';
 import { SOUND_GROUPS, Pair } from './sounds';
 import { LISTEN_QUESTIONS, LISTEN_ROLES } from './listening';
+import { addMiss, clearMiss, loadMisses, Miss } from './listenReview';
 import { drillFor } from './grammar';
 import { wordById } from './types';
 import { DLG_AUDIO, DLG_TIMING } from './listenAudio';
@@ -419,6 +420,10 @@ export function Listening({ onExit }: { onExit: () => void }) {
     const [showScript, setShowScript] = useState(false);
     const [lineIdx, setLineIdx] = useState(-1);
     const [pick, setPick] = useState<Record<number, number>>({});
+    const [misses, setMisses] = useState<Miss[]>(() => loadMisses());
+    const [queue, setQueue] = useState<Miss[]>([]);
+    const [reviewing, setReviewing] = useState(false);
+    const [rp, setRp] = useState<Record<string, number>>({});
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const [playing, setPlaying] = useState(false);
     const { msg, setMsg } = useVoice();
@@ -450,6 +455,56 @@ export function Listening({ onExit }: { onExit: () => void }) {
         setLineIdx(idx);
     }
 
+    if (reviewing) {
+        const left = misses.length;
+        return (
+            <div className="fm-screen fm-fill">
+                <Top title="مراجعة أخطائك" onExit={onExit} />
+                <div className="fm-body">
+                    <p className="fm-dim">الأسئلة اللي غلطت فيها. اللي تجاوبه صح يطلع من المراجعة، واللي تغلط فيه تاني يفضل.</p>
+                    {queue.map((m) => {
+                        const d = D.dialogues.find((x: any) => x.id === m.d);
+                        const q = (LISTEN_QUESTIONS[m.d] || [])[m.q];
+                        if (!d || !q) return null;
+                        const key = m.d + '.' + m.q;
+                        const chosen = rp[key];
+                        const locked = chosen !== undefined;
+                        return (
+                            <div className="fm-bigcard" key={key}>
+                                <p className="fm-dim fm-small">{d.title_ar}</p>
+                                <p className="fm-qtext fm-qen">{q.q}</p>
+                                {q.options.map((o: string, n: number) => (
+                                    <button
+                                        type="button"
+                                        key={n}
+                                        disabled={locked}
+                                        className={'fm-choice fm-en' + (locked && n === q.answer ? ' fm-ok' : '') + (locked && n === chosen && n !== q.answer ? ' fm-no' : '')}
+                                        onClick={() => {
+                                            setRp({ ...rp, [key]: n });
+                                            if (n === q.answer) clearMiss(m.d, m.q);
+                                            else addMiss(m.d, m.q);
+                                            setMisses(loadMisses());
+                                        }}
+                                    >
+                                        {o}
+                                        {locked && n === q.answer && <span className="fm-mark">✓</span>}
+                                        {locked && n === chosen && n !== q.answer && <span className="fm-mark">✕</span>}
+                                    </button>
+                                ))}
+                                {locked && <p className="fm-why">{q.why}</p>}
+                            </div>
+                        );
+                    })}
+                    <div className="fm-bigcard fm-center">
+                        <h2 className="fm-bigh">{left === 0 ? 'خلصت' : 'فاضل ' + fmt(left)}</h2>
+                        <p className="fm-dim">{left === 0 ? 'مفيش أخطاء فاضلة. تمام.' : 'لسه في أسئلة محتاجة تتجاوب صح.'}</p>
+                        <button type="button" className="fm-cta" onClick={() => { setReviewing(false); setRp({}); }}>رجوع للاستماع</button>
+                    </div>
+                </div>
+            </div>
+        );
+    }
+
     if (!dlg) {
         return (
             <div className="fm-screen fm-fill">
@@ -457,6 +512,16 @@ export function Listening({ onExit }: { onExit: () => void }) {
                 <div className="fm-body">
                 {msg && <p className="fm-vmsg">{msg}</p>}
                 <p className="fm-dim">حوارات قصيرة. اسمع الأول، جاوب الأسئلة، وبعدين افتح النص لو احتجت.</p>
+                {misses.length > 0 && (
+                    <button
+                        type="button"
+                        className="fm-libcard fm-dlgcard"
+                        onClick={() => { setQueue(loadMisses()); setRp({}); setReviewing(true); }}
+                    >
+                        <span className="fm-libterm"><span>مراجعة أخطائك</span></span>
+                        <span className="fm-libar fm-dim">{fmt(misses.length)} سؤال غلطت فيهم، قبل أي حوار جديد.</span>
+                    </button>
+                )}
                 <div className="fm-list">
                     {D.dialogues.map((d: any) => (
                         <button
@@ -555,7 +620,13 @@ export function Listening({ onExit }: { onExit: () => void }) {
                                 key={n}
                                 disabled={locked}
                                 className={'fm-choice fm-en' + (locked && n === q.answer ? ' fm-ok' : '') + (locked && n === chosen && n !== q.answer ? ' fm-no' : '')}
-                                onClick={() => setPick({ ...pick, [qi]: n })}
+                                onClick={() => {
+                                    setPick({ ...pick, [qi]: n });
+                                    if (n !== q.answer) {
+                                        addMiss(dlg.id, qi);
+                                        setMisses(loadMisses());
+                                    }
+                                }}
                             >
                                 {o}
                                 {locked && answered === qs.length && n === q.answer && <span className="fm-mark">✓</span>}
