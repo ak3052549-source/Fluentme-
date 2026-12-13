@@ -10,7 +10,7 @@ import { SOUND_GROUPS, Pair } from './sounds';
 import { LISTEN_QUESTIONS, LISTEN_ROLES } from './listening';
 import { addMiss, clearMiss, loadMisses, Miss } from './listenReview';
 import * as offline from './listenOffline';
-import { drillFor } from './grammar';
+import { GrammarRun } from './GrammarRun';
 import { wordById } from './types';
 import { DLG_AUDIO, DLG_TIMING, DLG_BYTES } from './listenAudio';
 
@@ -43,7 +43,7 @@ function Top({ title, onExit }: { title: string; onExit: () => void }) {
 
 type Round = { band: Band; right: number };
 
-export function Placement({ onExit, onResult }: { onExit: () => void; onResult: (level: string, right: number, total: number) => void }) {
+export function Placement({ onExit, onResult }: { onExit: () => void; onResult: (level: string, right: number, total: number, skipped: string[]) => void }) {
     const [bandIdx, setBandIdx] = useState(0);
     const [used, setUsed] = useState<string[]>([]);
     const [round, setRound] = useState<Round>({ band: 'A1', right: 0 });
@@ -52,6 +52,7 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
     const [pick, setPick] = useState<number | null>(null);
     const [cur, setCur] = useState<PItem>(() => bank('A1')[0]);
     const [result, setResult] = useState<{ level: Band } | null>(null);
+    const [skipped, setSkipped] = useState<string[]>([]);
 
     function nextItem(band: Band, taken: string[]): PItem {
         const pool = bank(band);
@@ -64,6 +65,7 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
 
     function advance() {
         const answered = round.right + (pick === cur.answer ? 1 : 0);
+        if (pick === cur.answer && cur.point && skipped.indexOf(cur.point) < 0) setSkipped(skipped.concat(cur.point));
         const taken = used.concat(cur.id);
         const total = asked + 1;
         const allRight = right + (pick === cur.answer ? 1 : 0);
@@ -107,7 +109,12 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
                         {BAND_LABEL[level]} · {answersText(right, asked)}
                     </p>
                     <p className="fm-dim">المستويات التي دون مستواك فُتحت في المسار. يمكنك إعادة الاختبار في أي وقت من «مستواي».</p>
-                    <button type="button" className="fm-cta" onClick={() => onResult(level, right, asked)}>ابدأ من هنا</button>
+                    {skipped.length > 0 && (
+                        <p className="fm-dim fm-small">
+                            تخطّيت هذه النقاط: {skipped.map((id) => { const g = (D.grammar || []).find((x: any) => x.id === id); return g ? g.title_ar : id; }).join('، ')}
+                        </p>
+                    )}
+                    <button type="button" className="fm-cta" onClick={() => onResult(level, right, asked, skipped)}>ابدأ من هنا</button>
                 </div>
                 </div>
             </div>
@@ -204,7 +211,6 @@ export function Review({
     const parts = card ? splitKey(card) : null;
     const word = parts && parts.kind === 'word' ? wordById(parts.id) : null;
     const gram = parts && parts.kind === 'grammar' ? D.grammar.find((x: any) => x.id === parts.id) : null;
-    const drill = parts && parts.kind === 'grammar' ? drillFor(parts.id) : null;
     const opts = useMemo(() => (word ? wordOptions(word) : null), [card]);
 
     if (!queue.length) {
@@ -220,6 +226,20 @@ export function Review({
                 </div>
                 </div>
             </div>
+        );
+    }
+
+    if (gram) {
+        return (
+            <GrammarRun
+                pointId={gram.id}
+                onExit={onExit}
+                onFinish={(good, score, total) => {
+                    onGrade(card as string, good ? 'good' : 'again');
+                    setOk(ok + (good ? 1 : 0));
+                    setI(i + 1);
+                }}
+            />
         );
     }
 
@@ -239,8 +259,8 @@ export function Review({
         );
     }
 
-    const options = word ? opts!.list : drill ? drill.options : [];
-    const answer = word ? opts!.answer : drill ? drill.answer : 0;
+    const options = word ? opts!.list : [];
+    const answer = word ? opts!.answer : 0;
 
     return (
         <div className="fm-screen fm-fill">
@@ -258,7 +278,6 @@ export function Review({
                     <span className="fm-spk"><Icon name="speaker" /></span>
                 </button>
             )}
-            {!word && drill && <div className="fm-bigcard"><p className="fm-qtext fm-en">{drill.q}</p></div>}
 
             {options.map((o, n) => (
                 <button

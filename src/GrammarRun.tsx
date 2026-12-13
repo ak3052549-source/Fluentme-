@@ -55,7 +55,22 @@ export function GrammarRun({
         return first && first.kind === 'order' ? shuffle(first.tokens.map((_: string, n: number) => n)) : [];
     });
 
-    if (!g || total === 0) return null;
+    if (!g || total === 0) {
+        return (
+            <div className="fm-screen fm-fill">
+                <div className="fm-screentop">
+                    <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
+                    <h2 className="fm-screenh">{g ? g.title_ar : ''}</h2>
+                </div>
+                <div className="fm-body">
+                    <div className="fm-bigcard fm-center">
+                        <p className="fm-dim">تمارين هذه القاعدة داخل وحدتها في المسار.</p>
+                        <button type="button" className="fm-cta" onClick={onExit}>حسنًا</button>
+                    </div>
+                </div>
+            </div>
+        );
+    }
 
     const head = (
         <div className="fm-screentop">

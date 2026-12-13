@@ -13,6 +13,7 @@ export type PItem = {
     options: string[];
     answer: number;
     why: string;
+    point?: string;
 };
 
 export const BANDS: Band[] = ['A1', 'A2', 'B1', 'B2'];
@@ -26,20 +27,21 @@ export const BAND_LABEL: Record<Band, string> = {
 
 export const PLACEMENT: PItem[] = [
     // ---- A1
-    { id: 'p1', level: 'A1', q: 'My brother ___ a doctor.', en: true, options: ['am', 'is', 'are', 'be'], answer: 1, why: 'مع الاسم المفرد (my brother) نستخدم is.' },
-    { id: 'p2', level: 'A1', q: '___ is my brother. (هو)', en: true, options: ['He', 'She', 'It', 'They'], answer: 0, why: 'للذكر نستخدم He.' },
-    { id: 'p3', level: 'A1', q: 'I ___ from Egypt.', en: true, options: ['is', 'am', 'are', 'be'], answer: 1, why: 'مع I نستخدم am دائمًا.' },
-    { id: 'p4', level: 'A1', q: 'She is my sister. ___ car is new.', en: true, options: ['His', 'Her', 'Their', 'Your'], answer: 1, why: 'ضمير الملكية للأنثى هو Her.' },
-    { id: 'p5', level: 'A1', q: '___ you a student?', en: true, options: ['Is', 'Am', 'Are', 'Do'], answer: 2, why: 'مع you نبدأ السؤال بـ Are.' },
+    { id: 'p1', level: 'A1', q: 'My brother ___ a doctor.', en: true, options: ['am', 'is', 'are', 'be'], answer: 1, why: 'مع الاسم المفرد (my brother) نستخدم is.', point: 'G11' },
+    { id: 'p2', level: 'A1', q: '___ is my brother. (هو)', en: true, options: ['He', 'She', 'It', 'They'], answer: 0, why: 'للذكر نستخدم He.', point: 'G10' },
+    { id: 'p3', level: 'A1', q: 'I ___ from Egypt.', en: true, options: ['is', 'am', 'are', 'be'], answer: 1, why: 'مع I نستخدم am دائمًا.', point: 'G11' },
+    { id: 'p4', level: 'A1', q: 'She is my sister. ___ car is new.', en: true, options: ['His', 'Her', 'Their', 'Your'], answer: 1, why: 'ضمير الملكية للأنثى هو Her.', point: 'G19' },
+    { id: 'p5', level: 'A1', q: '___ you a student?', en: true, options: ['Is', 'Am', 'Are', 'Do'], answer: 2, why: 'مع you نبدأ السؤال بـ Are.', point: 'G13' },
     { id: 'p6', level: 'A1', q: 'اختر معنى friend', options: ['طبيب', 'صديق', 'طالب', 'وظيفة'], answer: 1, why: 'friend = صديق، و doctor = طبيب.' },
 
+    { id: 'p25', level: 'A1', q: 'I ___ at home yesterday.', en: true, options: ['was', 'were', 'am', 'be'], answer: 0, why: 'مع I في الماضي نستخدم was.', point: 'G47' },
     // ---- A2
-    { id: 'p7', level: 'A2', q: 'I ___ to the market yesterday.', en: true, options: ['go', 'went', 'gone', 'going'], answer: 1, why: 'yesterday ماضٍ، وماضي go هو went.' },
-    { id: 'p8', level: 'A2', q: 'She ___ coffee every morning.', en: true, options: ['drink', 'drinks', 'drinking', 'drank'], answer: 1, why: 'مع she في المضارع البسيط نضيف s للفعل.' },
-    { id: 'p9', level: 'A2', q: 'There ___ two books on the table.', en: true, options: ['is', 'are', 'was', 'be'], answer: 1, why: 'المعدود الجمع (two books) يأخذ are.' },
-    { id: 'p10', level: 'A2', q: 'He is ___ than his brother. (أطول)', en: true, options: ['tall', 'taller', 'tallest', 'more tall'], answer: 1, why: 'المقارنة بين شخصين: taller than.' },
+    { id: 'p7', level: 'A2', q: 'I ___ to the market yesterday.', en: true, options: ['go', 'went', 'gone', 'going'], answer: 1, why: 'yesterday ماضٍ، وماضي go هو went.', point: 'G58' },
+    { id: 'p8', level: 'A2', q: 'She ___ coffee every morning.', en: true, options: ['drink', 'drinks', 'drinking', 'drank'], answer: 1, why: 'مع she في المضارع البسيط نضيف s للفعل.', point: 'G32' },
+    { id: 'p9', level: 'A2', q: 'There ___ two books on the table.', en: true, options: ['is', 'are', 'was', 'be'], answer: 1, why: 'المعدود الجمع (two books) يأخذ are.', point: 'G36' },
+    { id: 'p10', level: 'A2', q: 'He is ___ than his brother. (أطول)', en: true, options: ['tall', 'taller', 'tallest', 'more tall'], answer: 1, why: 'المقارنة بين شخصين: taller than.', point: 'G43' },
     { id: 'p11', level: 'A2', q: 'I have lived here ___ 2019.', en: true, options: ['since', 'for', 'from', 'at'], answer: 0, why: 'since مع نقطة زمن محددة، و for مع مدة.' },
-    { id: 'p12', level: 'A2', q: 'We ___ watch TV last night.', en: true, options: ["don't", "didn't", "doesn't", "aren't"], answer: 1, why: 'النفي في الماضي بـ didn\'t + المصدر.' },
+    { id: 'p12', level: 'A2', q: 'We ___ watch TV last night.', en: true, options: ["don't", "didn't", "doesn't", "aren't"], answer: 1, why: 'النفي في الماضي بـ didn\'t + المصدر.', point: 'G59' },
 
     // ---- B1
     { id: 'p13', level: 'B1', q: 'If it ___ tomorrow, we will stay home.', en: true, options: ['rains', 'will rain', 'rained', 'raining'], answer: 0, why: 'في الشرط الأول: المضارع البسيط بعد if، و will في جواب الشرط.' },

@@ -6,6 +6,7 @@ import { fmt, pointUnit, questionNoun, streakText } from './ar';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { Progress, weakList } from './progress';
 import { GrammarRun } from './GrammarRun';
+import { drillFor } from './grammar';
 
 function useVoice() {
     const [state, setState] = useState<VoiceState>('idle');
@@ -30,6 +31,21 @@ function Top({ title, onExit }: { title: string; onExit: () => void }) {
             <h2 className="fm-screenh">{title}</h2>
         </div>
     );
+}
+
+
+// The grammar list follows the course, not the order the points were written:
+// the nine family cards first, then each unit's points under the unit's name.
+function grammarGroups() {
+    const all: any[] = (D.grammar || []) as any[];
+    const groups: any[] = [];
+    const loose = all.filter((g) => !g.unit);
+    if (loose.length) groups.push({ id: 'base', title: 'القواعد الأساسية', points: loose });
+    ((D.units || []) as any[]).forEach((u) => {
+        const pts = all.filter((g) => g.unit === u.id);
+        if (pts.length) groups.push({ id: u.id, title: u.title_ar, points: pts });
+    });
+    return groups;
 }
 
 export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGrammarAnswer: (id: string, ok: boolean) => void }) {
@@ -62,26 +78,50 @@ export function Library({ onExit, onGrammarAnswer }: { onExit: () => void; onGra
                 </div>
                 {msg && <p className="fm-vmsg">{msg}</p>}
                 <div className="fm-list">
-                    {D.grammar.map((g: any) => {
-                        return (
-                            <div className="fm-bigcard" key={g.id}>
-                                <div className="fm-soundhead">
-                                    <span className="fm-soundtag">{g.title_ar}</span>
-                                    <span className="fm-dim fm-en fm-gsub">{g.title_en}</span>
+                    {grammarGroups().map((grp: any) => (
+                        <div key={grp.id}>
+                            <h3 className="fm-h3">{grp.title}</h3>
+                            {grp.points.map((g: any) => (
+                                <div className="fm-bigcard" key={g.id}>
+                                    <div className="fm-soundhead">
+                                        <span className="fm-soundtag">{g.title_ar}</span>
+                                        <span className="fm-dim fm-en fm-gsub">{g.title_en}</span>
+                                    </div>
+                                    <p className="fm-rule">{g.rule_ar}</p>
+                                    {g.forms.map((f: any, n: number) => (
+                                        <button type="button" className="fm-pair" key={n} onClick={() => play(f.example)}>
+                                            <span className="fm-dim">{f.label}</span>
+                                            <span className="fm-en fm-exline">{f.example}</span>
+                                        </button>
+                                    ))}
+                                    {g.common_mistake_ar && <p className="fm-why">{g.common_mistake_ar}</p>}
+                                    {g.exercises && g.exercises.length > 0 ? (
+                                        <>
+                                            <button type="button" className="fm-cta" onClick={() => setRunId(g.id)}>ابدأ التمارين الستة</button>
+                                            <p className="fm-dim fm-small">{questionNoun(g.exercises.length)}: اختيار، وتصحيح، وترتيب، وجواب قصير، وما تقوله</p>
+                                        </>
+                                    ) : (() => {
+                                        const d = drillFor(g.id);
+                                        return d ? (
+                                            <div className="fm-grammarq">
+                                                <p className="fm-ask fm-en" dir="ltr">{d.q}</p>
+                                                {d.options.map((o: string, n: number) => (
+                                                    <button
+                                                        type="button"
+                                                        key={n}
+                                                        className="fm-choice fm-en"
+                                                        onClick={() => onGrammarAnswer(g.id, n === d.answer)}
+                                                    >
+                                                        {o}
+                                                    </button>
+                                                ))}
+                                            </div>
+                                        ) : null;
+                                    })()}
                                 </div>
-                                <p className="fm-rule">{g.rule_ar}</p>
-                                {g.forms.map((f: any, n: number) => (
-                                    <button type="button" className="fm-pair" key={n} onClick={() => play(f.example)}>
-                                        <span className="fm-dim">{f.label}</span>
-                                        <span className="fm-en fm-exline">{f.example}</span>
-                                    </button>
-                                ))}
-                                {g.common_mistake_ar && <p className="fm-why">{g.common_mistake_ar}</p>}
-                                <button type="button" className="fm-cta" onClick={() => setRunId(g.id)}>ابدأ التمارين الستة</button>
-                                <p className="fm-dim fm-small">{g.exercises ? questionNoun(g.exercises.length) + ': اختيار، وتصحيح، وترتيب، وجواب قصير، وما تقوله' : ''}</p>
-                            </div>
-                        );
-                    })}
+                            ))}
+                        </div>
+                    ))}
                 </div>
             </div>
         );
