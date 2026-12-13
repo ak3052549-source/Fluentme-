@@ -13,6 +13,7 @@ const Review = React.lazy(() => import('./Learn').then((m) => ({ default: m.Revi
 const Sounds = React.lazy(() => import('./Learn').then((m) => ({ default: m.Sounds })));
 const Listening = React.lazy(() => import('./Learn').then((m) => ({ default: m.Listening })));
 const Topics = React.lazy(() => import('./Topics').then((m) => ({ default: m.Topics })));
+const UnitWords = React.lazy(() => import('./Screens').then((m) => ({ default: m.UnitWords })));
 const GrammarRun = React.lazy(() => import('./GrammarRun').then((m) => ({ default: m.GrammarRun })));
 const UnitExam = React.lazy(() => import('./UnitExam').then((m) => ({ default: m.UnitExam })));
 const UnitTalk = React.lazy(() => import('./UnitTalk').then((m) => ({ default: m.UnitTalk })));
@@ -50,6 +51,7 @@ export function App() {
     const [examUnit, setExamUnit] = useState<string | null>(seedView.examUnit || null);
     const [unitDone, setUnitDone] = useState<string | null>(null);
     const [talkUnit, setTalkUnit] = useState<string | null>(seedView.talkUnit || null);
+    const [wordsUnit, setWordsUnit] = useState<string | null>(seedView.wordsUnit || null);
     const [talkDlg, setTalkDlg] = useState<string | null>(
         seedView.talkUnit ? (UNIT_TEXTS[seedView.talkUnit] || [UNIT_DIALOGUE[seedView.talkUnit]])[0] : null
     );
@@ -219,6 +221,11 @@ export function App() {
                     />
                 </AppFrame>
             )}
+            {wordsUnit && (
+                <AppFrame>
+                    <UnitWords unitId={wordsUnit} onExit={() => setWordsUnit(null)} />
+                </AppFrame>
+            )}
             {talkDlg && (
                 <AppFrame>
                     <UnitTalk
@@ -260,7 +267,7 @@ export function App() {
 
     // A grammar point, a conversation or a unit exam opens over whatever screen
     // the learner came from, so it replaces the screen rather than sitting below it.
-    if (grammarId || examUnit || talkUnit || unitDone) {
+    if (grammarId || examUnit || talkUnit || wordsUnit || unitDone) {
         return <AppFrame>{overlays}</AppFrame>;
     }
 
@@ -434,6 +441,9 @@ export function App() {
                                 {last && (
                                     <div className="fm-unitsteps">
                                         <p className="fm-stepgroup">قواعد الوحدة</p>
+                                        <button type="button" className="fm-step" onClick={() => setWordsUnit(uId)}>
+                                            <Icon name="library" /> كلمات الوحدة
+                                        </button>
                                         {unitGrammar(uId).map((g: any) => {
                                             const stepDone = !!p.steps[g.id];
                                             return (

@@ -56,6 +56,40 @@ function grammarGroups(q?: string) {
     return groups;
 }
 
+
+// The unit's words, grouped by the text that says them. The unit is built so
+// every word is spoken in one of its texts, so the list reads as a script: a
+// learner can see which moment each word belongs to instead of meeting it in a
+// column with no place attached.
+export function UnitWords({ unitId, onExit }: { unitId: string; onExit: () => void }) {
+    const unit = (D.units || []).find((u: any) => u.id === unitId) || {};
+    const words = (unit.vocab_ids || []).map((id: string) => (D.vocab || []).find((w: any) => w.id === id)).filter(Boolean);
+    const texts = (D.dialogues || []).filter((d: any) => (D.phrases || []).some((p: any) => p.unit === unitId) || true);
+    const order: string[] = [];
+    words.forEach((w: any) => { if (w.text && order.indexOf(w.text) < 0) order.push(w.text); });
+    return (
+        <div className="fm-screen">
+            <Top title={unit.title_ar || 'كلمات الوحدة'} onExit={onExit} />
+            <p className="fm-dim fm-small">{fmt(words.length)} كلمة، مرتبة بحسب النص الذي تسمعها فيه.</p>
+            {order.map((tid: string) => {
+                const d = texts.find((x: any) => x.id === tid);
+                const group = words.filter((w: any) => w.text === tid);
+                return (
+                    <div key={tid} className="fm-bigcard fm-wordgroup">
+                        <h3 className="fm-h3">{d ? d.title_ar : tid}</h3>
+                        {group.map((w: any) => (
+                            <div key={w.id} className="fm-wordrow">
+                                <span className="fm-en" dir="ltr"><Mixed text={w.en} /></span>
+                                <span className="fm-dim"><Mixed text={w.ar} /></span>
+                            </div>
+                        ))}
+                    </div>
+                );
+            })}
+        </div>
+    );
+}
+
 export function Library({ onExit, onGrammarAnswer, initialQuery }: { onExit: () => void; onGrammarAnswer: (id: string, ok: boolean) => void; initialQuery?: string }) {
     const [q, setQ] = useState(initialQuery || '');
     const [tab, setTab] = useState<'words' | 'grammar'>(initialQuery ? 'grammar' : 'words');
