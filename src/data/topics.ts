@@ -4184,7 +4184,6 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "It costs ten dollars.",
         "ex_ar": "ثمنه عشرة دولارات.",
         "src": "book p7",
-        "section": "U3S1",
         "topic": "T28"
     },
     {
@@ -4196,7 +4195,6 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "Two hundred people came.",
         "ex_ar": "حضر مئتا شخص.",
         "src": "book p8",
-        "section": "U3S1",
         "topic": "T28"
     },
     {
@@ -4208,7 +4206,6 @@ export const TOPIC_WORDS: any[] = [
         "ex_en": "It costs a thousand dollars.",
         "ex_ar": "ثمنه ألف دولار.",
         "src": "book p8",
-        "section": "U3S1",
         "topic": "T28"
     },
     {
@@ -4217,10 +4214,9 @@ export const TOPIC_WORDS: any[] = [
         "en": "friday",
         "ar": "الجمعة",
         "pos": "اسم",
-        "ex_en": "friday is my day off.",
+        "ex_en": "Friday is my day off.",
         "ex_ar": "الجمعة يوم راحتي.",
         "src": "book p12",
-        "section": "U3S3",
         "topic": "T28"
     }
 ];
