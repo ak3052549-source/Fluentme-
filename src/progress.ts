@@ -13,10 +13,15 @@ export type Progress = {
     paid: Record<string, number>;
     placed: boolean;
     srs: Record<string, { due: string; ivl: number; ease: number; reps: number }>;
+    // A unit's exam is the gate: the next unit opens only when this is passed.
+    units: Record<string, { passed: boolean; day: string }>;
+    // Steps finished inside a unit: a grammar point's id, or "D:<unit>" for its
+    // conversation. The exam is read from units, not from here.
+    steps: Record<string, number>;
 };
 
 const KEY = 'fm3';
-const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: false, srs: {} };
+const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: false, srs: {}, units: {}, steps: {} };
 
 let memory: Progress | null = null;
 let storageOk = true;

@@ -38,7 +38,6 @@ export function App() {
     const [grammarId, setGrammarId] = useState<string | null>(null);
     const [examUnit, setExamUnit] = useState<string | null>(null);
     const [unitDone, setUnitDone] = useState<string | null>(null);
-    const [passedUnits, setPassedUnits] = useState<Record<string, boolean>>({});
     const [lesson, setLesson] = useState<Lesson | null>(() => {
         if (DEMO !== 'celebrate') return null;
         const all = buildLessons();
@@ -61,6 +60,21 @@ export function App() {
     const lessons = useMemo(() => buildLessons(), []);
     const doneCount = lessons.filter((l) => p.lessons[l.id]).length;
     const nextIndex = lessons.findIndex((l) => !p.lessons[l.id]);
+
+    // The path is a course, so it is gated twice over. A unit's own steps open in
+    // order, and the next unit opens only when this unit's exam is passed. The
+    // library still opens every point for anyone who wants to look ahead.
+    const unitIds: string[] = (D.units || []).map((u: any) => u.id);
+    const unitGrammar = (u: string) => (D.grammar || []).filter((g: any) => g.unit === u);
+    const unitLessonsDone = (u: string) => lessons.filter((l) => l.unitId === u).every((l) => !!p.lessons[l.id]);
+    const grammarDone = (u: string) => unitGrammar(u).every((g: any) => !!p.steps[g.id]);
+    const convKey = (u: string) => 'D:' + u;
+    const convDone = (u: string) => !!p.steps[convKey(u)];
+    const examPassed = (u: string) => !!(p.units[u] && p.units[u].passed);
+    const unitOpen = (u: string) => {
+        const n = unitIds.indexOf(u);
+        return n <= 0 || examPassed(unitIds[n - 1]);
+    };
     const rev = useReveal<HTMLDivElement>([screen, skipped, p.placed]);
 
     function commit(next: Progress) {
@@ -157,7 +171,8 @@ export function App() {
                             pointId={grammarId}
                             onExit={() => setGrammarId(null)}
                             onFinish={(ok) => {
-                                commit(recordAnswer(p, 'grammar', grammarId, ok, today()));
+                                const np = recordAnswer(p, 'grammar', grammarId, ok, today());
+                                commit({ ...np, steps: { ...np.steps, [grammarId]: 1 } });
                                 setGrammarId(null);
                             }}
                         />
@@ -169,11 +184,11 @@ export function App() {
                             unitId={examUnit}
                             onExit={() => setExamUnit(null)}
                             onDone={(passed) => {
+                                const u = examUnit;
                                 setExamUnit(null);
-                                if (passed) {
-                                    setPassedUnits({ ...passedUnits, [examUnit]: true });
-                                    setUnitDone(examUnit);
-                                }
+                                if (!passed || !u) return;
+                                commit({ ...p, units: { ...p.units, [u]: { passed: true, day: today() } } });
+                                setUnitDone(u);
                             }}
                         />
                     </FileCard>
@@ -186,10 +201,10 @@ export function App() {
                                     <div className="fm-big" style={{ color: 'var(--sage)' }}><Icon name="star" /></div>
                                     <h2 className="fm-bigh">أتممت وحدة {D.units.find((u: any) => u.id === unitDone)?.title_ar}</h2>
                                     <p className="fm-dim">
-                                        التالي: {(() => {
+                                        {(() => {
                                             const i = D.units.findIndex((u: any) => u.id === unitDone);
                                             const nx = D.units[i + 1];
-                                            return nx ? nx.title_ar : 'امتحان المستوى';
+                                            return nx ? 'فتحت وحدة ' + nx.title_ar : 'فتح امتحان المستوى';
                                         })()}
                                     </p>
                                     <button type="button" className="fm-cta" onClick={() => setUnitDone(null)}>تابع</button>
@@ -326,8 +341,13 @@ export function App() {
                 <div className="fm-path">
                     {lessons.map((l, i) => {
                         const done = !!p.lessons[l.id];
-                        const unlocked = placedHigh || i <= nextIndex || done;
-                        const isNext = i === nextIndex;
+                        const open = unitOpen(l.unitId);
+                        const unlocked = placedHigh || (open && i <= nextIndex) || done;
+                        const isNext = open && i === nextIndex;
+                        const uId = l.unitId;
+                        const lessonsOk = unitLessonsDone(uId);
+                        const gOk = lessonsOk && grammarDone(uId);
+                        const cOk = gOk && convDone(uId);
                         const unit = D.units.find((u: any) => u.id === l.unitId);
                         const first = i === 0 || lessons[i - 1].unitId !== l.unitId;
                         const last = i === lessons.length - 1 || lessons[i + 1].unitId !== l.unitId;
@@ -351,18 +371,40 @@ export function App() {
                                 <div className="fm-nodelabel">{done ? 'تم' : isNext ? 'ابدأ' : unlocked ? 'درس ' + fmt(l.n) : ''}</div>
                                 {last && (
                                     <div className="fm-unitsteps">
-                                        {(D.grammar || []).filter((g: any) => g.unit === l.unitId).map((g: any) => (
-                                            <button key={g.id} type="button" className="fm-step" onClick={() => setGrammarId(g.id)}>
-                                                <Icon name="library" /> {g.title_ar}
-                                            </button>
-                                        ))}
-                                        {UNIT_DIALOGUE[l.unitId] && (
-                                            <button type="button" className="fm-step" onClick={() => setScreen('listening')}>
-                                                <Icon name="speaker" /> المحادثة
+                                        {unitGrammar(uId).map((g: any) => {
+                                            const stepDone = !!p.steps[g.id];
+                                            return (
+                                                <button
+                                                    key={g.id}
+                                                    type="button"
+                                                    className={'fm-step' + (lessonsOk ? '' : ' fm-step-off') + (stepDone ? ' fm-step-done' : '')}
+                                                    disabled={!lessonsOk}
+                                                    onClick={() => setGrammarId(g.id)}
+                                                >
+                                                    {stepDone ? <Icon name="check" /> : <Icon name="library" />} {g.title_ar}
+                                                </button>
+                                            );
+                                        })}
+                                        {UNIT_DIALOGUE[uId] && (
+                                            <button
+                                                type="button"
+                                                className={'fm-step' + (gOk ? '' : ' fm-step-off') + (convDone(uId) ? ' fm-step-done' : '')}
+                                                disabled={!gOk}
+                                                onClick={() => {
+                                                    commit({ ...p, steps: { ...p.steps, [convKey(uId)]: 1 } });
+                                                    setScreen('listening');
+                                                }}
+                                            >
+                                                {convDone(uId) ? <Icon name="check" /> : <Icon name="speaker" />} المحادثة
                                             </button>
                                         )}
-                                        <button type="button" className="fm-step fm-step-exam" onClick={() => setExamUnit(l.unitId)}>
-                                            <Icon name="target" /> امتحان الوحدة
+                                        <button
+                                            type="button"
+                                            className={'fm-step fm-step-exam' + (cOk ? '' : ' fm-step-off') + (examPassed(uId) ? ' fm-step-done' : '')}
+                                            disabled={!cOk}
+                                            onClick={() => setExamUnit(uId)}
+                                        >
+                                            {examPassed(uId) ? <Icon name="check" /> : <Icon name="target" />} امتحان الوحدة
                                         </button>
                                     </div>
                                 )}
