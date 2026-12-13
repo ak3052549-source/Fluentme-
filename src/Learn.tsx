@@ -6,7 +6,7 @@ import { Progress, today } from './progress';
 import { BANDS, Band, BAND_LABEL, PItem, bank } from './placement';
 import { dueList, Grade, splitKey } from './srs';
 import { SOUND_GROUPS, Pair } from './sounds';
-import { LISTEN_QUESTIONS } from './listening';
+import { LISTEN_QUESTIONS, LISTEN_ROLES } from './listening';
 import { drillFor } from './grammar';
 import { wordById } from './types';
 import { DLG_AUDIO, DLG_TIMING } from './listenAudio';
@@ -386,7 +386,7 @@ export function Sounds({ onExit }: { onExit: () => void }) {
                                             </button>
                                         );
                                     })}
-                                    <button type="button" className="fm-grade" onClick={() => play(d.pair[d.side], true)}>🐢 أبطأ</button>
+                                    <button type="button" className="fm-grade" onClick={() => play(d.pair[d.side], true)}>أبطأ</button>
                                 </div>
                                 {d.pick !== null && (
                                     <button
@@ -511,21 +511,25 @@ export function Listening({ onExit }: { onExit: () => void }) {
                     style={{ display: 'none' }}
                 />
                 <div className="fm-grades">
-                    <button type="button" className="fm-grade" onClick={() => playDialogue(0.7)}>🐢 أبطأ</button>
+                    <button type="button" className="fm-grade" onClick={() => playDialogue(0.7)}>أبطأ</button>
                     {answered === qs.length && (
                         <button type="button" className="fm-grade" onClick={() => { setShowScript(!showScript); }}>
                             {showScript ? 'اخفي النص' : 'اعرض النص'}
                         </button>
                     )}
                 </div>
-                {lineIdx >= 0 && <p className="fm-dim fm-center">بيتكلم دلوقتي: {dlg.lines[lineIdx].who}</p>}
+                {lineIdx >= 0 && (
+                        <p className="fm-dim fm-center">
+                            بيتكلم دلوقتي: {dlg.lines[lineIdx].who === 'A' ? LISTEN_ROLES[dlg.id]?.a ?? 'أنت' : LISTEN_ROLES[dlg.id]?.b ?? 'الشخص التاني'}
+                        </p>
+                    )}
             </div>
 
             {showScript && answered === qs.length && (
                 <div className="fm-bigcard">
                     {dlg.lines.map((l: any, n: number) => (
                         <div className={'fm-line' + (n === lineIdx ? ' fm-line-on' : '')} key={n}>
-                            <span className="fm-who">{l.who}</span>
+                            <span className="fm-who">{l.who === 'A' ? LISTEN_ROLES[dlg.id]?.a ?? 'أنت' : LISTEN_ROLES[dlg.id]?.b ?? 'الشخص التاني'}</span>
                             <div>
                                 <div className="fm-en fm-line-en">{l.en}</div>
                                 <div className="fm-dim fm-line-ar">{l.ar}</div>

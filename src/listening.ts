@@ -7,19 +7,19 @@ export type LQ = { q: string; options: string[]; answer: number; why: string };
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D1: [
         {
-            q: "Where is B from?",
+            q: "Where is the man at the conference from?",
             options: ["Egypt", "Italy", "Cairo", "the city"],
             answer: 0,
             why: "\"I'm from Egypt.\"",
         },
         {
-            q: "Where does B work?",
+            q: "Where does the man at the conference work?",
             options: ["in a company in Cairo", "in Italy", "in a hotel", "at the conference"],
             answer: 0,
             why: "\"I work for a company in Cairo.\"",
         },
         {
-            q: "How does B describe the city?",
+            q: "How does the man at the conference describe the city?",
             options: ["beautiful", "expensive", "small", "far"],
             answer: 0,
             why: "\"The city is beautiful.\"",
@@ -27,7 +27,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D2: [
         {
-            q: "What does A drink?",
+            q: "What do you drink?",
             options: ["a coffee", "a tea", "water", "juice"],
             answer: 0,
             why: "\"A coffee, please.\"",
@@ -47,19 +47,19 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D3: [
         {
-            q: "What is A looking for?",
+            q: "What are you looking for?",
             options: ["a jacket", "a mirror", "a card", "a size"],
             answer: 0,
             why: "\"I'm looking for a jacket.\"",
         },
         {
-            q: "What size does A wear?",
+            q: "What size do you wear?",
             options: ["medium", "small", "large", "black"],
             answer: 0,
             why: "\"Medium.\"",
         },
         {
-            q: "Which one does A take?",
+            q: "Which one do you take?",
             options: ["the cheaper one", "the black one", "the expensive one", "the medium one"],
             answer: 0,
             why: "\"That's a bit expensive. Have you got a cheaper one?\" then \"I'll take it.\"",
@@ -67,7 +67,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D4: [
         {
-            q: "What is A looking for?",
+            q: "What are you looking for?",
             options: ["a bank", "a bus", "a shop", "a hotel"],
             answer: 0,
             why: "\"Is there a bank near here?\"",
@@ -147,7 +147,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D8: [
         {
-            q: "Why is A here?",
+            q: "Why are you here?",
             options: ["on holiday", "on business", "to study", "to work"],
             answer: 0,
             why: "\"I'm here on holiday for two weeks.\"",
@@ -159,7 +159,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"for two weeks.\"",
         },
         {
-            q: "Where will A stay?",
+            q: "Where will you stay?",
             options: ["in a hotel", "with friends", "at home", "in a school"],
             answer: 0,
             why: "\"At a hotel in the city centre.\"",
@@ -187,13 +187,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D10: [
         {
-            q: "What does A want to do?",
+            q: "What do you want to do?",
             options: ["open an account", "close an account", "pay a bill", "buy a house"],
             answer: 0,
             why: "\"I'd like to open an account.\"",
         },
         {
-            q: "What does A need to bring?",
+            q: "What do you need to bring?",
             options: ["a bill with the address", "a passport photo", "a card", "money"],
             answer: 0,
             why: "\"You need your passport and a bill with your address.\"",
@@ -233,7 +233,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"Does this bus go to the university?\"",
         },
         {
-            q: "Where must A change?",
+            q: "Where do you have to change?",
             options: ["at the square", "at the bridge", "at the university", "at the stop"],
             answer: 0,
             why: "\"you have to change at the square.\"",
@@ -279,7 +279,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"Rice, please.\"",
         },
         {
-            q: "What does B bring now?",
+            q: "What does the waiter bring now?",
             options: ["the bread", "the rice", "the water", "the salad"],
             answer: 0,
             why: "\"I'll bring the bread now.\"",
@@ -299,7 +299,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"I bought it here in March.\"",
         },
         {
-            q: "What time does A come back?",
+            q: "What time do you come back?",
             options: ["four", "one", "five", "ten"],
             answer: 0,
             why: "\"I'll come back at four.\"",
@@ -307,7 +307,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D16: [
         {
-            q: "When did A move in?",
+            q: "When did you move in?",
             options: ["on Saturday", "on Sunday", "yesterday", "today"],
             answer: 0,
             why: "\"I moved in on Saturday.\"",
@@ -333,7 +333,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"I can't open this file.\"",
         },
         {
-            q: "What does A ask for?",
+            q: "What do you ask for?",
             options: ["the password again", "a new file", "an hour", "a computer"],
             answer: 0,
             why: "\"Can you send it to me again?\"",
@@ -347,7 +347,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D18: [
         {
-            q: "Where did A work?",
+            q: "Where did you work?",
             options: ["in a hotel", "in a school", "in a bank", "in a shop"],
             answer: 0,
             why: "\"I worked in a hotel for three years.\"",
@@ -359,7 +359,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"for three years.\"",
         },
         {
-            q: "What does A speak a little of?",
+            q: "What do you speak a little of?",
             options: ["French", "English", "Italian", "Arabic"],
             answer: 0,
             why: "\"A little French.\"",
@@ -399,7 +399,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"In about ten minutes.\"",
         },
         {
-            q: "What does A ask about after the time?",
+            q: "What do you ask about after the time?",
             options: ["the next bus", "the next train", "the platform", "the ticket"],
             answer: 0,
             why: "\"Do you know when the next bus comes?\"",
@@ -427,13 +427,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D22: [
         {
-            q: "What did A lose?",
+            q: "What did you lose?",
             options: ["a bag", "a passport", "a phone", "a ticket"],
             answer: 0,
             why: "\"I lost my bag on the train.\"",
         },
         {
-            q: "Where was A sitting?",
+            q: "Where were you sitting?",
             options: ["in the second carriage, near the window", "in the first carriage", "near the door", "on the platform"],
             answer: 0,
             why: "\"In the second carriage, near the window.\"",
@@ -487,19 +487,19 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D25: [
         {
-            q: "How does A want the sides?",
+            q: "How do you want the sides?",
             options: ["short", "long", "not short", "a little"],
             answer: 0,
             why: "\"Short on the sides, please.\"",
         },
         {
-            q: "Does A want the beard trimmed?",
+            q: "Do you want the beard trimmed?",
             options: ["yes, a little", "no", "yes, very short", "not said"],
             answer: 0,
             why: "\"Yes, please. Just a little.\"",
         },
         {
-            q: "Does A want anything for the hair?",
+            q: "Do you want anything for the hair?",
             options: ["no", "yes", "a little", "a lot"],
             answer: 0,
             why: "\"No, thank you.\"",
@@ -520,7 +520,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         },
         {
             q: "Who carries the bag?",
-            options: ["B", "A", "nobody", "the neighbour"],
+            options: ["the man who helps you", "you", "nobody", "the neighbour"],
             answer: 0,
             why: "\"I'll take it.\"",
         },
@@ -567,19 +567,19 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D29: [
         {
-            q: "Why is A late?",
+            q: "Why are you late?",
             options: ["the traffic", "the bus", "the coffee", "the time"],
             answer: 0,
             why: "\"The traffic was terrible.\"",
         },
         {
-            q: "How long did B wait?",
+            q: "How long did your friend wait?",
             options: ["ten minutes", "ten hours", "five minutes", "an hour"],
             answer: 0,
             why: "\"Ten minutes.\"",
         },
         {
-            q: "What did B order?",
+            q: "What did your friend order?",
             options: ["a coffee", "a tea", "a cake", "nothing"],
             answer: 0,
             why: "\"I ordered a coffee.\"",
@@ -599,7 +599,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"You can take a short test on Sunday.\"",
         },
         {
-            q: "What must A bring?",
+            q: "What do you have to bring?",
             options: ["an ID", "a passport", "a photo", "a book"],
             answer: 0,
             why: "\"Bring your ID.\"",
@@ -607,13 +607,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D31: [
         {
-            q: "How does A know the family?",
-            options: ["A works with the bride", "A is a neighbour", "A is a friend", "A is from the family"],
+            q: "How do you know the family?",
+            options: ["you work with the bride", "you are a neighbour", "you are a friend", "you are from the family"],
             answer: 0,
             why: "\"I work with the bride.\"",
         },
         {
-            q: "What should A try?",
+            q: "What should you try?",
             options: ["the food", "the photos", "the garden", "the left"],
             answer: 0,
             why: "\"you must try the food.\"",
@@ -633,13 +633,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"Yes, please. Two.\"",
         },
         {
-            q: "How does A pay?",
+            q: "How do you pay?",
             options: ["by card", "in cash", "by phone", "nothing"],
             answer: 0,
             why: "\"Card.\"",
         },
         {
-            q: "What does A ask for?",
+            q: "What do you ask for?",
             options: ["the receipt", "a bag", "the change", "a card"],
             answer: 0,
             why: "\"Can I have the receipt?\"",
@@ -647,7 +647,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D33: [
         {
-            q: "Where is A going?",
+            q: "Where are you going?",
             options: ["the airport", "the station", "a hotel", "the city centre"],
             answer: 0,
             why: "\"To the airport, please.\"",
@@ -719,7 +719,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"Oh wait, they're in my jacket.\"",
         },
         {
-            q: "Where did B say to look?",
+            q: "Where did the other person say to look?",
             options: ["on the table", "in the bag", "in the jacket", "in the office"],
             answer: 0,
             why: "\"Maybe they're on the table, under the newspaper.\"",
@@ -727,7 +727,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D37: [
         {
-            q: "What does B always check?",
+            q: "What does the other person always check?",
             options: ["the stove", "the door", "the window", "the lights"],
             answer: 0,
             why: "\"I always check the stove.\"",
@@ -739,7 +739,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"Did you close the window?\" — \"Yes.\"",
         },
         {
-            q: "What will B do now?",
+            q: "What will the other person do now?",
             options: ["lock the door", "turn off the lights", "open the window", "check the stove"],
             answer: 0,
             why: "\"I'll lock it now.\"",
@@ -753,13 +753,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"I clean the kitchen every day.\"",
         },
         {
-            q: "What will B clean?",
+            q: "What will the landlord clean?",
             options: ["the bathroom", "the kitchen", "the rubbish", "the window"],
             answer: 0,
             why: "\"I can clean the bathroom on Friday.\"",
         },
         {
-            q: "When will B take out the rubbish?",
+            q: "When will the landlord take out the rubbish?",
             options: ["every night", "on Friday", "every day", "in the morning"],
             answer: 0,
             why: "\"I'll take it out every night.\"",
@@ -779,7 +779,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"I just need to sleep.\"",
         },
         {
-            q: "What will B do?",
+            q: "What will the other person do?",
             options: ["be quiet", "make tea", "go out", "call a doctor"],
             answer: 0,
             why: "\"I'll be quiet.\"",
@@ -787,7 +787,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D40: [
         {
-            q: "Why does A say sorry?",
+            q: "Why do you say sorry?",
             options: ["nothing was heard", "the train is late", "the time is wrong", "the platform is closed"],
             answer: 0,
             why: "\"I didn't catch that.\"",
@@ -839,7 +839,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"it's made of leather.\"",
         },
         {
-            q: "Which one does B like?",
+            q: "Which one does the shop assistant say is better?",
             options: ["the brown one", "the black one", "the cheaper one", "neither"],
             answer: 0,
             why: "\"I'd take the brown one.\"",
@@ -865,4 +865,50 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
             why: "\"No, it's paid.\"",
         },
     ],
+};
+
+export const LISTEN_ROLES: Record<string, { a: string; b: string }> = {
+    D1: { a: 'أنت', b: 'الشخص اللي في المؤتمر' },
+    D2: { a: 'أنت', b: 'الجرسون' },
+    D3: { a: 'أنت', b: 'البياع' },
+    D4: { a: 'أنت', b: 'راجل في الشارع' },
+    D5: { a: 'أنت', b: 'الدكتور' },
+    D6: { a: 'أنت', b: 'الصيدلي' },
+    D7: { a: 'أنت', b: 'موظف التسجيل' },
+    D8: { a: 'أنت', b: 'ضابط الجوازات' },
+    D9: { a: 'أنت', b: 'موظف الاستقبال' },
+    D10: { a: 'أنت', b: 'موظف البنك' },
+    D11: { a: 'أنت', b: 'موظف التذاكر' },
+    D12: { a: 'أنت', b: 'السواق' },
+    D13: { a: 'أنت', b: 'البياع' },
+    D14: { a: 'أنت', b: 'الجرسون' },
+    D15: { a: 'أنت', b: 'الفني' },
+    D16: { a: 'أنت', b: 'الجار' },
+    D17: { a: 'أنت', b: 'زميلك' },
+    D18: { a: 'أنت', b: 'اللي بيعمل المقابلة' },
+    D19: { a: 'أنت', b: 'اللي قاعد على المكتب' },
+    D20: { a: 'أنت', b: 'الشخص اللي سألته' },
+    D21: { a: 'أنت', b: 'موظف الاستقبال' },
+    D22: { a: 'أنت', b: 'الموظف' },
+    D23: { a: 'أنت', b: 'صاحب الشقة' },
+    D24: { a: 'أنت', b: 'موظف البوسطة' },
+    D25: { a: 'أنت', b: 'الحلاق' },
+    D26: { a: 'أنت', b: 'الراجل اللي ساعدك' },
+    D27: { a: 'أنت', b: 'الشخص التاني' },
+    D28: { a: 'أنت', b: 'صاحبك' },
+    D29: { a: 'أنت', b: 'صاحبك' },
+    D30: { a: 'أنت', b: 'موظف الاستقبال' },
+    D31: { a: 'أنت', b: 'صاحب الفرح' },
+    D32: { a: 'أنت', b: 'البياع' },
+    D33: { a: 'أنت', b: 'السواق' },
+    D34: { a: 'أنت', b: 'البياع' },
+    D35: { a: 'أنت', b: 'صاحبك' },
+    D36: { a: 'أنت', b: 'الشخص التاني' },
+    D37: { a: 'أنت', b: 'الشخص التاني' },
+    D38: { a: 'أنت', b: 'صاحب الشقة' },
+    D39: { a: 'أنت', b: 'الشخص التاني' },
+    D40: { a: 'أنت', b: 'الشخص التاني' },
+    D41: { a: 'أنت', b: 'صاحبك' },
+    D42: { a: 'أنت', b: 'البياع' },
+    D43: { a: 'أنت', b: 'الزائر' },
 };

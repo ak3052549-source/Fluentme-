@@ -211,7 +211,7 @@ export function LessonRun({
                         <button type="button" className={'fm-playbtn' + (vstate === 'speaking' ? ' fm-playing' : '')} onClick={() => play(ex.word.en)}>
                             {vstate === 'speaking' ? '🔉' : '🔊'}
                         </button>
-                        <button type="button" className="fm-slow" onClick={() => play(ex.word.en, true)}>🐢 أبطأ</button>
+                        <button type="button" className="fm-slow" onClick={() => play(ex.word.en, true)}>أبطأ</button>
                         <div className="fm-opts">
                             {ex.options.map((o, n) => (
                                 <button
