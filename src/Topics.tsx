@@ -116,6 +116,7 @@ function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
                     <div className="fm-wcvoice fm-voicenote"><Mixed text={VOICE_MESSAGE[broken]} /></div>
                 ) : null}
                 {w.pos ? <div className="fm-wcpos">{w.pos}</div> : null}
+                {w.note_ar ? <div className="fm-wcnote">{w.note_ar}</div> : null}
                 {w.ex_en ? (
                     <div className="fm-wcex">
                         <div className="fm-wcexrow">

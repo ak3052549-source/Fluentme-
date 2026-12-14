@@ -10,6 +10,10 @@ export type Word = {
     pos?: string;
     ex_en?: string;
     ex_ar?: string;
+    // A second name for the word in the scene where the learner meets it, shown
+    // as a note on the card rather than as another meaning on the tile. The
+    // dictionary reads en and ar only, so a note never becomes a headword.
+    note_ar?: string;
     src?: string;
     // Optional picture for the word: a path inside the project or an absolute
     // URL. Nothing fills these in yet; they exist so a word can carry a

@@ -1086,9 +1086,33 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "How long is the trip to the island?", options: ["forty minutes", "ten minutes", "one hour", "two hours"], answer: 0, why: "\"the trip takes forty minutes.\"" },
         { q: "What is at the exit?", options: ["the timetable", "the ferry", "the bicycle shop", "the guide"], answer: 0, why: "\"The timetable is at the exit.\"" },
     ],
+    D63: [
+        { q: "What was the man doing when the phone rang?", options: ["cooking at home", "driving to work", "sleeping", "watching television"], answer: 0, why: "\"I was alone at home and cooking when the phone rang.\"" },
+        { q: "Who called him?", options: ["his neighbour", "his brother", "a repair man", "his daughter"], answer: 0, why: "\"My neighbour. She was shouting.\"" },
+        { q: "What was the problem?", options: ["a leak under the tap", "a broken window", "no electricity", "a lost key"], answer: 0, why: "\"There was a leak under her tap.\"" },
+        { q: "What did he switch off?", options: ["the electricity", "the water", "the radio", "the heater"], answer: 0, why: "\"I switched off the electricity.\"" },
+        { q: "When did the repair man come?", options: ["at midnight", "at eight", "in the morning", "at noon"], answer: 0, why: "\"he came at midnight.\"" },
+    ],
+    D64: [
+        { q: "Where was the water coming from?", options: ["the ceiling of his kitchen", "the front door", "the bathroom window", "the street"], answer: 0, why: "\"water was coming through the ceiling into my kitchen.\"" },
+        { q: "Why did he switch the electricity off?", options: ["water and power together are dangerous", "the bill was high", "the repair man asked him", "his daughter was afraid"], answer: 0, why: "\"because water and power together are dangerous\"" },
+        { q: "How late was the repair man?", options: ["almost an hour", "ten minutes", "two hours", "three hours"], answer: 0, why: "\"He was almost an hour late.\"" },
+        { q: "Who was crying?", options: ["his daughter", "his neighbour", "the repair man", "his son"], answer: 0, why: "\"My daughter was crying about the water.\"" },
+        { q: "How did he get to work this morning?", options: ["he walked", "he took the bus", "he took the metro", "he drove"], answer: 0, why: "\"I walked alone to work this morning instead of taking the bus, because I did not catch it.\"" },
+    ],
+    D65: [
+        { q: "How late was the neighbour awake?", options: ["until two", "until midnight", "until four", "until six"], answer: 0, why: "\"I was awake until two.\"" },
+        { q: "When was the electricity cut?", options: ["at eight", "at ten", "at midnight", "at two"], answer: 0, why: "\"the electricity was cut at eight.\"" },
+        { q: "What was the neighbour looking for?", options: ["a torch", "a candle", "a key", "her phone"], answer: 0, why: "\"I was looking for a torch when the doorbell rang.\"" },
+        { q: "How long did the repair man work?", options: ["a whole hour", "ten minutes", "two hours", "all night"], answer: 0, why: "\"He worked for a whole hour.\"" },
+        { q: "Why did the neighbour walk this morning?", options: ["she did not catch the bus", "the bus was full", "she wanted to walk", "the metro was closed"], answer: 0, why: "\"I did not catch the bus this morning, so I walked instead.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
+    D63: { a: 'أنت', b: 'صديقك' },
+    D64: { a: 'أنت', b: 'صديقك' },
+    D65: { a: 'أنت', b: 'جارك' },
     D60: { a: 'أنت', b: 'رجل في الشارع' },
     D61: { a: 'أنت', b: 'رجل في الشارع' },
     D62: { a: 'أنت', b: 'الموظف في الميناء' },
