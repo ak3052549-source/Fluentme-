@@ -832,7 +832,7 @@ B1U2: {
         ],
     },
     B1U6: {
-        duration: 422.00,
+        duration: 422.28,
         entries: [
             { i: 1, id: "B1U6-1", start: 0.0 },
             { i: 2, id: "B1U6-2", start: 13.94 },
@@ -857,18 +857,18 @@ B1U2: {
             { i: 21, id: "B1U6-21", start: 246.36 },
             { i: 22, id: "B1U6-22", start: 259.1 },
             { i: 23, id: "B1U6-23", start: 271.05 },
-            { i: 24, id: "B1U6-24", start: 284.08 },
-            { i: 25, id: "B1U6-25", start: 294.29 },
-            { i: 26, id: "B1U6-26", start: 306.89 },
-            { i: 27, id: "B1U6-27", start: 317.6 },
-            { i: 28, id: "B1U6-28", start: 329.07 },
-            { i: 29, id: "B1U6-29", start: 340.61 },
-            { i: 30, id: "B1U6-30", start: 352.27 },
-            { i: 31, id: "B1U6-31", start: 364.66 },
-            { i: 32, id: "B1U6-32", start: 375.37 },
-            { i: 33, id: "B1U6-33", start: 385.95 },
-            { i: 34, id: "B1U6-34", start: 397.35 },
-            { i: 35, id: "B1U6-35", start: 411.56 },
+            { i: 24, id: "B1U6-24", start: 284.36 },
+            { i: 25, id: "B1U6-25", start: 294.57 },
+            { i: 26, id: "B1U6-26", start: 307.17 },
+            { i: 27, id: "B1U6-27", start: 317.88 },
+            { i: 28, id: "B1U6-28", start: 329.35 },
+            { i: 29, id: "B1U6-29", start: 340.89 },
+            { i: 30, id: "B1U6-30", start: 352.55 },
+            { i: 31, id: "B1U6-31", start: 364.94 },
+            { i: 32, id: "B1U6-32", start: 375.65 },
+            { i: 33, id: "B1U6-33", start: 386.23 },
+            { i: 34, id: "B1U6-34", start: 397.63 },
+            { i: 35, id: "B1U6-35", start: 411.84 },
         ],
     },
 B1U7: {
@@ -5099,7 +5099,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
     ]
 },
     B1: {
-    "duration": 7249.59,
+    "duration": 7249.87,
     "gap": 3.0,
     "units": [
         {
@@ -8230,7 +8230,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
         {
             "unit": "B1U6",
             "start": 3615.13,
-            "duration": 830.13,
+            "duration": 830.41,
             "parts": [
                 {
                     "kind": "talk",
@@ -8829,7 +8829,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                 {
                     "kind": "drill",
                     "start": 4023.26,
-                    "duration": 422.0,
+                    "duration": 422.28,
                     "entries": [
                         {
                             "i": 1,
@@ -8949,62 +8949,62 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         {
                             "i": 24,
                             "id": "B1U6-24",
-                            "start": 4307.34
+                            "start": 4307.62
                         },
                         {
                             "i": 25,
                             "id": "B1U6-25",
-                            "start": 4317.55
+                            "start": 4317.83
                         },
                         {
                             "i": 26,
                             "id": "B1U6-26",
-                            "start": 4330.15
+                            "start": 4330.43
                         },
                         {
                             "i": 27,
                             "id": "B1U6-27",
-                            "start": 4340.86
+                            "start": 4341.14
                         },
                         {
                             "i": 28,
                             "id": "B1U6-28",
-                            "start": 4352.33
+                            "start": 4352.61
                         },
                         {
                             "i": 29,
                             "id": "B1U6-29",
-                            "start": 4363.87
+                            "start": 4364.15
                         },
                         {
                             "i": 30,
                             "id": "B1U6-30",
-                            "start": 4375.53
+                            "start": 4375.81
                         },
                         {
                             "i": 31,
                             "id": "B1U6-31",
-                            "start": 4387.92
+                            "start": 4388.2
                         },
                         {
                             "i": 32,
                             "id": "B1U6-32",
-                            "start": 4398.63
+                            "start": 4398.91
                         },
                         {
                             "i": 33,
                             "id": "B1U6-33",
-                            "start": 4409.21
+                            "start": 4409.49
                         },
                         {
                             "i": 34,
                             "id": "B1U6-34",
-                            "start": 4420.61
+                            "start": 4420.89
                         },
                         {
                             "i": 35,
                             "id": "B1U6-35",
-                            "start": 4434.82
+                            "start": 4435.1
                         }
                     ]
                 }
@@ -9012,902 +9012,902 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
         },
         {
             "unit": "B1U7",
-            "start": 4448.26,
+            "start": 4448.54,
             "duration": 931.32,
             "parts": [
                 {
                     "kind": "talk",
                     "dialogue": "D87",
-                    "start": 4448.26,
+                    "start": 4448.54,
                     "duration": 211.44,
                     "lines": [
                         {
                             "i": 0,
                             "who": "A",
-                            "start": 4448.26
+                            "start": 4448.54
                         },
                         {
                             "i": 1,
                             "who": "B",
-                            "start": 4450.61
+                            "start": 4450.89
                         },
                         {
                             "i": 2,
                             "who": "A",
-                            "start": 4454.6
+                            "start": 4454.88
                         },
                         {
                             "i": 3,
                             "who": "B",
-                            "start": 4457.31
+                            "start": 4457.59
                         },
                         {
                             "i": 4,
                             "who": "A",
-                            "start": 4462.9
+                            "start": 4463.18
                         },
                         {
                             "i": 5,
                             "who": "B",
-                            "start": 4465.25
+                            "start": 4465.53
                         },
                         {
                             "i": 6,
                             "who": "A",
-                            "start": 4471.44
+                            "start": 4471.72
                         },
                         {
                             "i": 7,
                             "who": "B",
-                            "start": 4473.91
+                            "start": 4474.19
                         },
                         {
                             "i": 8,
                             "who": "A",
-                            "start": 4477.54
+                            "start": 4477.82
                         },
                         {
                             "i": 9,
                             "who": "B",
-                            "start": 4480.13
+                            "start": 4480.41
                         },
                         {
                             "i": 10,
                             "who": "A",
-                            "start": 4484.56
+                            "start": 4484.84
                         },
                         {
                             "i": 11,
                             "who": "B",
-                            "start": 4487.83
+                            "start": 4488.11
                         },
                         {
                             "i": 12,
                             "who": "A",
-                            "start": 4492.38
+                            "start": 4492.66
                         },
                         {
                             "i": 13,
                             "who": "B",
-                            "start": 4494.93
+                            "start": 4495.21
                         },
                         {
                             "i": 14,
                             "who": "A",
-                            "start": 4499.76
+                            "start": 4500.04
                         },
                         {
                             "i": 15,
                             "who": "B",
-                            "start": 4502.07
+                            "start": 4502.35
                         },
                         {
                             "i": 16,
                             "who": "A",
-                            "start": 4507.3
+                            "start": 4507.58
                         },
                         {
                             "i": 17,
                             "who": "B",
-                            "start": 4509.81
+                            "start": 4510.09
                         },
                         {
                             "i": 18,
                             "who": "A",
-                            "start": 4515.12
+                            "start": 4515.4
                         },
                         {
                             "i": 19,
                             "who": "B",
-                            "start": 4517.83
+                            "start": 4518.11
                         },
                         {
                             "i": 20,
                             "who": "A",
-                            "start": 4523.5
+                            "start": 4523.78
                         },
                         {
                             "i": 21,
                             "who": "B",
-                            "start": 4525.61
+                            "start": 4525.89
                         },
                         {
                             "i": 22,
                             "who": "A",
-                            "start": 4530.44
+                            "start": 4530.72
                         },
                         {
                             "i": 23,
                             "who": "B",
-                            "start": 4532.43
+                            "start": 4532.71
                         },
                         {
                             "i": 24,
                             "who": "A",
-                            "start": 4536.94
+                            "start": 4537.22
                         },
                         {
                             "i": 25,
                             "who": "B",
-                            "start": 4539.97
+                            "start": 4540.25
                         },
                         {
                             "i": 26,
                             "who": "A",
-                            "start": 4544.72
+                            "start": 4545.0
                         },
                         {
                             "i": 27,
                             "who": "B",
-                            "start": 4547.35
+                            "start": 4547.63
                         },
                         {
                             "i": 28,
                             "who": "A",
-                            "start": 4553.5
+                            "start": 4553.78
                         },
                         {
                             "i": 29,
                             "who": "B",
-                            "start": 4555.61
+                            "start": 4555.89
                         },
                         {
                             "i": 30,
                             "who": "A",
-                            "start": 4560.76
+                            "start": 4561.04
                         },
                         {
                             "i": 31,
                             "who": "B",
-                            "start": 4563.15
+                            "start": 4563.43
                         },
                         {
                             "i": 32,
                             "who": "A",
-                            "start": 4568.1
+                            "start": 4568.38
                         },
                         {
                             "i": 33,
                             "who": "B",
-                            "start": 4570.77
+                            "start": 4571.05
                         },
                         {
                             "i": 34,
                             "who": "A",
-                            "start": 4575.88
+                            "start": 4576.16
                         },
                         {
                             "i": 35,
                             "who": "B",
-                            "start": 4579.03
+                            "start": 4579.31
                         },
                         {
                             "i": 36,
                             "who": "A",
-                            "start": 4586.26
+                            "start": 4586.54
                         },
                         {
                             "i": 37,
                             "who": "B",
-                            "start": 4589.09
+                            "start": 4589.37
                         },
                         {
                             "i": 38,
                             "who": "A",
-                            "start": 4594.4
+                            "start": 4594.68
                         },
                         {
                             "i": 39,
                             "who": "B",
-                            "start": 4598.55
+                            "start": 4598.83
                         },
                         {
                             "i": 40,
                             "who": "A",
-                            "start": 4601.98
+                            "start": 4602.26
                         },
                         {
                             "i": 41,
                             "who": "B",
-                            "start": 4605.05
+                            "start": 4605.33
                         },
                         {
                             "i": 42,
                             "who": "A",
-                            "start": 4610.0
+                            "start": 4610.28
                         },
                         {
                             "i": 43,
                             "who": "B",
-                            "start": 4612.39
+                            "start": 4612.67
                         },
                         {
                             "i": 44,
                             "who": "A",
-                            "start": 4615.62
+                            "start": 4615.9
                         },
                         {
                             "i": 45,
                             "who": "B",
-                            "start": 4618.05
+                            "start": 4618.33
                         },
                         {
                             "i": 46,
                             "who": "A",
-                            "start": 4621.6
+                            "start": 4621.88
                         },
                         {
                             "i": 47,
                             "who": "B",
-                            "start": 4624.35
+                            "start": 4624.63
                         },
                         {
                             "i": 48,
                             "who": "A",
-                            "start": 4628.1
+                            "start": 4628.38
                         },
                         {
                             "i": 49,
                             "who": "B",
-                            "start": 4630.73
+                            "start": 4631.01
                         },
                         {
                             "i": 50,
                             "who": "A",
-                            "start": 4635.88
+                            "start": 4636.16
                         },
                         {
                             "i": 51,
                             "who": "B",
-                            "start": 4638.67
+                            "start": 4638.95
                         },
                         {
                             "i": 52,
                             "who": "A",
-                            "start": 4640.74
+                            "start": 4641.02
                         },
                         {
                             "i": 53,
                             "who": "B",
-                            "start": 4643.45
+                            "start": 4643.73
                         },
                         {
                             "i": 54,
                             "who": "A",
-                            "start": 4648.28
+                            "start": 4648.56
                         },
                         {
                             "i": 55,
                             "who": "B",
-                            "start": 4651.11
+                            "start": 4651.39
                         },
                         {
                             "i": 56,
                             "who": "A",
-                            "start": 4655.9
+                            "start": 4656.18
                         }
                     ]
                 },
                 {
                     "kind": "talk",
                     "dialogue": "D88",
-                    "start": 4662.7,
+                    "start": 4662.98,
                     "duration": 133.51,
                     "lines": [
                         {
                             "i": 0,
                             "who": "A",
-                            "start": 4662.7
+                            "start": 4662.98
                         },
                         {
                             "i": 1,
                             "who": "B",
-                            "start": 4665.33
+                            "start": 4665.61
                         },
                         {
                             "i": 2,
                             "who": "A",
-                            "start": 4667.16
+                            "start": 4667.44
                         },
                         {
                             "i": 3,
                             "who": "B",
-                            "start": 4671.51
+                            "start": 4671.79
                         },
                         {
                             "i": 4,
                             "who": "A",
-                            "start": 4673.06
+                            "start": 4673.34
                         },
                         {
                             "i": 5,
                             "who": "B",
-                            "start": 4676.45
+                            "start": 4676.73
                         },
                         {
                             "i": 6,
                             "who": "A",
-                            "start": 4678.76
+                            "start": 4679.04
                         },
                         {
                             "i": 7,
                             "who": "B",
-                            "start": 4682.23
+                            "start": 4682.51
                         },
                         {
                             "i": 8,
                             "who": "A",
-                            "start": 4686.26
+                            "start": 4686.54
                         },
                         {
                             "i": 9,
                             "who": "B",
-                            "start": 4693.85
+                            "start": 4694.13
                         },
                         {
                             "i": 10,
                             "who": "A",
-                            "start": 4696.0
+                            "start": 4696.28
                         },
                         {
                             "i": 11,
                             "who": "B",
-                            "start": 4702.95
+                            "start": 4703.23
                         },
                         {
                             "i": 12,
                             "who": "A",
-                            "start": 4706.94
+                            "start": 4707.22
                         },
                         {
                             "i": 13,
                             "who": "B",
-                            "start": 4710.09
+                            "start": 4710.37
                         },
                         {
                             "i": 14,
                             "who": "A",
-                            "start": 4712.8
+                            "start": 4713.08
                         },
                         {
                             "i": 15,
                             "who": "B",
-                            "start": 4718.23
+                            "start": 4718.51
                         },
                         {
                             "i": 16,
                             "who": "A",
-                            "start": 4721.18
+                            "start": 4721.46
                         },
                         {
                             "i": 17,
                             "who": "B",
-                            "start": 4727.85
+                            "start": 4728.13
                         },
                         {
                             "i": 18,
                             "who": "A",
-                            "start": 4733.68
+                            "start": 4733.96
                         },
                         {
                             "i": 19,
                             "who": "B",
-                            "start": 4736.11
+                            "start": 4736.39
                         },
                         {
                             "i": 20,
                             "who": "A",
-                            "start": 4740.66
+                            "start": 4740.94
                         },
                         {
                             "i": 21,
                             "who": "B",
-                            "start": 4744.21
+                            "start": 4744.49
                         },
                         {
                             "i": 22,
                             "who": "A",
-                            "start": 4748.88
+                            "start": 4749.16
                         },
                         {
                             "i": 23,
                             "who": "B",
-                            "start": 4751.31
+                            "start": 4751.59
                         },
                         {
                             "i": 24,
                             "who": "A",
-                            "start": 4754.66
+                            "start": 4754.94
                         },
                         {
                             "i": 25,
                             "who": "B",
-                            "start": 4757.77
+                            "start": 4758.05
                         },
                         {
                             "i": 26,
                             "who": "A",
-                            "start": 4762.0
+                            "start": 4762.28
                         },
                         {
                             "i": 27,
                             "who": "B",
-                            "start": 4764.87
+                            "start": 4765.15
                         },
                         {
                             "i": 28,
                             "who": "A",
-                            "start": 4769.38
+                            "start": 4769.66
                         },
                         {
                             "i": 29,
                             "who": "B",
-                            "start": 4772.33
+                            "start": 4772.61
                         },
                         {
                             "i": 30,
                             "who": "A",
-                            "start": 4778.32
+                            "start": 4778.6
                         },
                         {
                             "i": 31,
                             "who": "B",
-                            "start": 4784.71
+                            "start": 4784.99
                         },
                         {
                             "i": 32,
                             "who": "A",
-                            "start": 4788.66
+                            "start": 4788.94
                         },
                         {
                             "i": 33,
                             "who": "B",
-                            "start": 4791.61
+                            "start": 4791.89
                         }
                     ]
                 },
                 {
                     "kind": "talk",
                     "dialogue": "D89",
-                    "start": 4799.21,
+                    "start": 4799.49,
                     "duration": 186.21,
                     "lines": [
                         {
                             "i": 0,
                             "who": "A",
-                            "start": 4799.21
+                            "start": 4799.49
                         },
                         {
                             "i": 1,
                             "who": "B",
-                            "start": 4801.4
+                            "start": 4801.68
                         },
                         {
                             "i": 2,
                             "who": "A",
-                            "start": 4804.11
+                            "start": 4804.39
                         },
                         {
                             "i": 3,
                             "who": "B",
-                            "start": 4807.9
+                            "start": 4808.18
                         },
                         {
                             "i": 4,
                             "who": "A",
-                            "start": 4809.93
+                            "start": 4810.21
                         },
                         {
                             "i": 5,
                             "who": "B",
-                            "start": 4814.24
+                            "start": 4814.52
                         },
                         {
                             "i": 6,
                             "who": "A",
-                            "start": 4820.15
+                            "start": 4820.43
                         },
                         {
                             "i": 7,
                             "who": "B",
-                            "start": 4822.02
+                            "start": 4822.3
                         },
                         {
                             "i": 8,
                             "who": "A",
-                            "start": 4824.93
+                            "start": 4825.21
                         },
                         {
                             "i": 9,
                             "who": "B",
-                            "start": 4827.2
+                            "start": 4827.48
                         },
                         {
                             "i": 10,
                             "who": "A",
-                            "start": 4832.03
+                            "start": 4832.31
                         },
                         {
                             "i": 11,
                             "who": "B",
-                            "start": 4835.02
+                            "start": 4835.3
                         },
                         {
                             "i": 12,
                             "who": "A",
-                            "start": 4840.49
+                            "start": 4840.77
                         },
                         {
                             "i": 13,
                             "who": "B",
-                            "start": 4843.84
+                            "start": 4844.12
                         },
                         {
                             "i": 14,
                             "who": "A",
-                            "start": 4852.11
+                            "start": 4852.39
                         },
                         {
                             "i": 15,
                             "who": "B",
-                            "start": 4854.46
+                            "start": 4854.74
                         },
                         {
                             "i": 16,
                             "who": "A",
-                            "start": 4862.85
+                            "start": 4863.13
                         },
                         {
                             "i": 17,
                             "who": "B",
-                            "start": 4864.64
+                            "start": 4864.92
                         },
                         {
                             "i": 18,
                             "who": "A",
-                            "start": 4869.83
+                            "start": 4870.11
                         },
                         {
                             "i": 19,
                             "who": "B",
-                            "start": 4872.78
+                            "start": 4873.06
                         },
                         {
                             "i": 20,
                             "who": "A",
-                            "start": 4876.97
+                            "start": 4877.25
                         },
                         {
                             "i": 21,
                             "who": "B",
-                            "start": 4879.56
+                            "start": 4879.84
                         },
                         {
                             "i": 22,
                             "who": "A",
-                            "start": 4884.27
+                            "start": 4884.55
                         },
                         {
                             "i": 23,
                             "who": "B",
-                            "start": 4885.9
+                            "start": 4886.18
                         },
                         {
                             "i": 24,
                             "who": "A",
-                            "start": 4891.17
+                            "start": 4891.45
                         },
                         {
                             "i": 25,
                             "who": "B",
-                            "start": 4894.04
+                            "start": 4894.32
                         },
                         {
                             "i": 26,
                             "who": "A",
-                            "start": 4899.83
+                            "start": 4900.11
                         },
                         {
                             "i": 27,
                             "who": "B",
-                            "start": 4901.86
+                            "start": 4902.14
                         },
                         {
                             "i": 28,
                             "who": "A",
-                            "start": 4909.97
+                            "start": 4910.25
                         },
                         {
                             "i": 29,
                             "who": "B",
-                            "start": 4912.6
+                            "start": 4912.88
                         },
                         {
                             "i": 30,
                             "who": "A",
-                            "start": 4918.43
+                            "start": 4918.71
                         },
                         {
                             "i": 31,
                             "who": "B",
-                            "start": 4922.38
+                            "start": 4922.66
                         },
                         {
                             "i": 32,
                             "who": "A",
-                            "start": 4926.61
+                            "start": 4926.89
                         },
                         {
                             "i": 33,
                             "who": "B",
-                            "start": 4928.64
+                            "start": 4928.92
                         },
                         {
                             "i": 34,
                             "who": "A",
-                            "start": 4933.39
+                            "start": 4933.67
                         },
                         {
                             "i": 35,
                             "who": "B",
-                            "start": 4935.5
+                            "start": 4935.78
                         },
                         {
                             "i": 36,
                             "who": "A",
-                            "start": 4940.49
+                            "start": 4940.77
                         },
                         {
                             "i": 37,
                             "who": "B",
-                            "start": 4944.04
+                            "start": 4944.32
                         },
                         {
                             "i": 38,
                             "who": "A",
-                            "start": 4948.63
+                            "start": 4948.91
                         },
                         {
                             "i": 39,
                             "who": "B",
-                            "start": 4950.34
+                            "start": 4950.62
                         },
                         {
                             "i": 40,
                             "who": "A",
-                            "start": 4956.05
+                            "start": 4956.33
                         },
                         {
                             "i": 41,
                             "who": "B",
-                            "start": 4958.04
+                            "start": 4958.32
                         },
                         {
                             "i": 42,
                             "who": "A",
-                            "start": 4961.71
+                            "start": 4961.99
                         },
                         {
                             "i": 43,
                             "who": "B",
-                            "start": 4964.14
+                            "start": 4964.42
                         },
                         {
                             "i": 44,
                             "who": "A",
-                            "start": 4970.05
+                            "start": 4970.33
                         },
                         {
                             "i": 45,
                             "who": "B",
-                            "start": 4972.6
+                            "start": 4972.88
                         },
                         {
                             "i": 46,
                             "who": "A",
-                            "start": 4976.79
+                            "start": 4977.07
                         },
                         {
                             "i": 47,
                             "who": "B",
-                            "start": 4979.82
+                            "start": 4980.1
                         }
                     ]
                 },
                 {
                     "kind": "drill",
-                    "start": 4988.42,
+                    "start": 4988.7,
                     "duration": 391.16,
                     "entries": [
                         {
                             "i": 1,
                             "id": "B1U7-1",
-                            "start": 4988.42
+                            "start": 4988.7
                         },
                         {
                             "i": 2,
                             "id": "B1U7-2",
-                            "start": 5000.13
+                            "start": 5000.41
                         },
                         {
                             "i": 3,
                             "id": "B1U7-3",
-                            "start": 5012.39
+                            "start": 5012.67
                         },
                         {
                             "i": 4,
                             "id": "B1U7-4",
-                            "start": 5024.67
+                            "start": 5024.95
                         },
                         {
                             "i": 5,
                             "id": "B1U7-5",
-                            "start": 5036.14
+                            "start": 5036.42
                         },
                         {
                             "i": 6,
                             "id": "B1U7-6",
-                            "start": 5046.97
+                            "start": 5047.25
                         },
                         {
                             "i": 7,
                             "id": "B1U7-7",
-                            "start": 5057.48
+                            "start": 5057.76
                         },
                         {
                             "i": 8,
                             "id": "B1U7-8",
-                            "start": 5068.22
+                            "start": 5068.5
                         },
                         {
                             "i": 9,
                             "id": "B1U7-9",
-                            "start": 5080.87
+                            "start": 5081.15
                         },
                         {
                             "i": 10,
                             "id": "B1U7-10",
-                            "start": 5093.56
+                            "start": 5093.84
                         },
                         {
                             "i": 11,
                             "id": "B1U7-11",
-                            "start": 5106.21
+                            "start": 5106.49
                         },
                         {
                             "i": 12,
                             "id": "B1U7-12",
-                            "start": 5119.11
+                            "start": 5119.39
                         },
                         {
                             "i": 13,
                             "id": "B1U7-13",
-                            "start": 5131.34
+                            "start": 5131.62
                         },
                         {
                             "i": 14,
                             "id": "B1U7-14",
-                            "start": 5142.86
+                            "start": 5143.14
                         },
                         {
                             "i": 15,
                             "id": "B1U7-15",
-                            "start": 5154.79
+                            "start": 5155.07
                         },
                         {
                             "i": 16,
                             "id": "B1U7-16",
-                            "start": 5166.38
+                            "start": 5166.66
                         },
                         {
                             "i": 17,
                             "id": "B1U7-17",
-                            "start": 5177.27
+                            "start": 5177.55
                         },
                         {
                             "i": 18,
                             "id": "B1U7-18",
-                            "start": 5189.06
+                            "start": 5189.34
                         },
                         {
                             "i": 19,
                             "id": "B1U7-19",
-                            "start": 5201.45
+                            "start": 5201.73
                         },
                         {
                             "i": 20,
                             "id": "B1U7-20",
-                            "start": 5211.24
+                            "start": 5211.52
                         },
                         {
                             "i": 21,
                             "id": "B1U7-21",
-                            "start": 5225.08
+                            "start": 5225.36
                         },
                         {
                             "i": 22,
                             "id": "B1U7-22",
-                            "start": 5235.79
+                            "start": 5236.07
                         },
                         {
                             "i": 23,
                             "id": "B1U7-23",
-                            "start": 5247.17
+                            "start": 5247.45
                         },
                         {
                             "i": 24,
                             "id": "B1U7-24",
-                            "start": 5257.8
+                            "start": 5258.08
                         },
                         {
                             "i": 25,
                             "id": "B1U7-25",
-                            "start": 5269.04
+                            "start": 5269.32
                         },
                         {
                             "i": 26,
                             "id": "B1U7-26",
-                            "start": 5279.77
+                            "start": 5280.05
                         },
                         {
                             "i": 27,
                             "id": "B1U7-27",
-                            "start": 5290.7
+                            "start": 5290.98
                         },
                         {
                             "i": 28,
                             "id": "B1U7-28",
-                            "start": 5300.98
+                            "start": 5301.26
                         },
                         {
                             "i": 29,
                             "id": "B1U7-29",
-                            "start": 5312.38
+                            "start": 5312.66
                         },
                         {
                             "i": 30,
                             "id": "B1U7-30",
-                            "start": 5324.15
+                            "start": 5324.43
                         },
                         {
                             "i": 31,
                             "id": "B1U7-31",
-                            "start": 5336.08
+                            "start": 5336.36
                         },
                         {
                             "i": 32,
                             "id": "B1U7-32",
-                            "start": 5347.64
+                            "start": 5347.92
                         },
                         {
                             "i": 33,
                             "id": "B1U7-33",
-                            "start": 5358.0
+                            "start": 5358.28
                         },
                         {
                             "i": 34,
                             "id": "B1U7-34",
-                            "start": 5368.95
+                            "start": 5369.23
                         }
                     ]
                 }
@@ -9915,952 +9915,952 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
         },
         {
             "unit": "B1U8",
-            "start": 5382.58,
+            "start": 5382.86,
             "duration": 897.79,
             "parts": [
                 {
                     "kind": "talk",
                     "dialogue": "D90",
-                    "start": 5382.58,
+                    "start": 5382.86,
                     "duration": 161.51,
                     "lines": [
                         {
                             "i": 0,
                             "who": "A",
-                            "start": 5382.58
+                            "start": 5382.86
                         },
                         {
                             "i": 1,
                             "who": "B",
-                            "start": 5385.81
+                            "start": 5386.09
                         },
                         {
                             "i": 2,
                             "who": "A",
-                            "start": 5389.56
+                            "start": 5389.84
                         },
                         {
                             "i": 3,
                             "who": "B",
-                            "start": 5391.23
+                            "start": 5391.51
                         },
                         {
                             "i": 4,
                             "who": "A",
-                            "start": 5396.18
+                            "start": 5396.46
                         },
                         {
                             "i": 5,
                             "who": "B",
-                            "start": 5398.13
+                            "start": 5398.41
                         },
                         {
                             "i": 6,
                             "who": "A",
-                            "start": 5402.12
+                            "start": 5402.4
                         },
                         {
                             "i": 7,
                             "who": "B",
-                            "start": 5406.07
+                            "start": 5406.35
                         },
                         {
                             "i": 8,
                             "who": "A",
-                            "start": 5409.94
+                            "start": 5410.22
                         },
                         {
                             "i": 9,
                             "who": "B",
-                            "start": 5412.49
+                            "start": 5412.77
                         },
                         {
                             "i": 10,
                             "who": "A",
-                            "start": 5417.0
+                            "start": 5417.28
                         },
                         {
                             "i": 11,
                             "who": "B",
-                            "start": 5420.55
+                            "start": 5420.83
                         },
                         {
                             "i": 12,
                             "who": "A",
-                            "start": 5424.86
+                            "start": 5425.14
                         },
                         {
                             "i": 13,
                             "who": "B",
-                            "start": 5426.73
+                            "start": 5427.01
                         },
                         {
                             "i": 14,
                             "who": "A",
-                            "start": 5431.16
+                            "start": 5431.44
                         },
                         {
                             "i": 15,
                             "who": "B",
-                            "start": 5435.35
+                            "start": 5435.63
                         },
                         {
                             "i": 16,
                             "who": "A",
-                            "start": 5441.46
+                            "start": 5441.74
                         },
                         {
                             "i": 17,
                             "who": "B",
-                            "start": 5444.85
+                            "start": 5445.13
                         },
                         {
                             "i": 18,
                             "who": "A",
-                            "start": 5449.24
+                            "start": 5449.52
                         },
                         {
                             "i": 19,
                             "who": "B",
-                            "start": 5451.95
+                            "start": 5452.23
                         },
                         {
                             "i": 20,
                             "who": "A",
-                            "start": 5455.46
+                            "start": 5455.74
                         },
                         {
                             "i": 21,
                             "who": "B",
-                            "start": 5458.53
+                            "start": 5458.81
                         },
                         {
                             "i": 22,
                             "who": "A",
-                            "start": 5462.8
+                            "start": 5463.08
                         },
                         {
                             "i": 23,
                             "who": "B",
-                            "start": 5465.11
+                            "start": 5465.39
                         },
                         {
                             "i": 24,
                             "who": "A",
-                            "start": 5469.14
+                            "start": 5469.42
                         },
                         {
                             "i": 25,
                             "who": "B",
-                            "start": 5472.89
+                            "start": 5473.17
                         },
                         {
                             "i": 26,
                             "who": "A",
-                            "start": 5476.88
+                            "start": 5477.16
                         },
                         {
                             "i": 27,
                             "who": "B",
-                            "start": 5479.99
+                            "start": 5480.27
                         },
                         {
                             "i": 28,
                             "who": "A",
-                            "start": 5483.18
+                            "start": 5483.46
                         },
                         {
                             "i": 29,
                             "who": "B",
-                            "start": 5486.41
+                            "start": 5486.69
                         },
                         {
                             "i": 30,
                             "who": "A",
-                            "start": 5490.28
+                            "start": 5490.56
                         },
                         {
                             "i": 31,
                             "who": "B",
-                            "start": 5493.75
+                            "start": 5494.03
                         },
                         {
                             "i": 32,
                             "who": "A",
-                            "start": 5497.86
+                            "start": 5498.14
                         },
                         {
                             "i": 33,
                             "who": "B",
-                            "start": 5501.25
+                            "start": 5501.53
                         },
                         {
                             "i": 34,
                             "who": "A",
-                            "start": 5503.84
+                            "start": 5504.12
                         },
                         {
                             "i": 35,
                             "who": "B",
-                            "start": 5506.07
+                            "start": 5506.35
                         },
                         {
                             "i": 36,
                             "who": "A",
-                            "start": 5510.18
+                            "start": 5510.46
                         },
                         {
                             "i": 37,
                             "who": "B",
-                            "start": 5513.17
+                            "start": 5513.45
                         },
                         {
                             "i": 38,
                             "who": "A",
-                            "start": 5516.8
+                            "start": 5517.08
                         },
                         {
                             "i": 39,
                             "who": "B",
-                            "start": 5520.27
+                            "start": 5520.55
                         },
                         {
                             "i": 40,
                             "who": "A",
-                            "start": 5524.42
+                            "start": 5524.7
                         },
                         {
                             "i": 41,
                             "who": "B",
-                            "start": 5527.45
+                            "start": 5527.73
                         },
                         {
                             "i": 42,
                             "who": "A",
-                            "start": 5530.4
+                            "start": 5530.68
                         },
                         {
                             "i": 43,
                             "who": "B",
-                            "start": 5532.91
+                            "start": 5533.19
                         },
                         {
                             "i": 44,
                             "who": "A",
-                            "start": 5536.82
+                            "start": 5537.1
                         },
                         {
                             "i": 45,
                             "who": "B",
-                            "start": 5541.17
+                            "start": 5541.45
                         }
                     ]
                 },
                 {
                     "kind": "talk",
                     "dialogue": "D91",
-                    "start": 5547.09,
+                    "start": 5547.37,
                     "duration": 167.14,
                     "lines": [
                         {
                             "i": 0,
                             "who": "A",
-                            "start": 5547.09
+                            "start": 5547.37
                         },
                         {
                             "i": 1,
                             "who": "B",
-                            "start": 5550.8
+                            "start": 5551.08
                         },
                         {
                             "i": 2,
                             "who": "A",
-                            "start": 5554.23
+                            "start": 5554.51
                         },
                         {
                             "i": 3,
                             "who": "B",
-                            "start": 5557.26
+                            "start": 5557.54
                         },
                         {
                             "i": 4,
                             "who": "A",
-                            "start": 5560.97
+                            "start": 5561.25
                         },
                         {
                             "i": 5,
                             "who": "B",
-                            "start": 5564.72
+                            "start": 5565.0
                         },
                         {
                             "i": 6,
                             "who": "A",
-                            "start": 5567.23
+                            "start": 5567.51
                         },
                         {
                             "i": 7,
                             "who": "B",
-                            "start": 5571.38
+                            "start": 5571.66
                         },
                         {
                             "i": 8,
                             "who": "A",
-                            "start": 5574.57
+                            "start": 5574.85
                         },
                         {
                             "i": 9,
                             "who": "B",
-                            "start": 5577.72
+                            "start": 5578.0
                         },
                         {
                             "i": 10,
                             "who": "A",
-                            "start": 5580.99
+                            "start": 5581.27
                         },
                         {
                             "i": 11,
                             "who": "B",
-                            "start": 5583.9
+                            "start": 5584.18
                         },
                         {
                             "i": 12,
                             "who": "A",
-                            "start": 5588.57
+                            "start": 5588.85
                         },
                         {
                             "i": 13,
                             "who": "B",
-                            "start": 5592.36
+                            "start": 5592.64
                         },
                         {
                             "i": 14,
                             "who": "A",
-                            "start": 5594.55
+                            "start": 5594.83
                         },
                         {
                             "i": 15,
                             "who": "B",
-                            "start": 5597.5
+                            "start": 5597.78
                         },
                         {
                             "i": 16,
                             "who": "A",
-                            "start": 5600.77
+                            "start": 5601.05
                         },
                         {
                             "i": 17,
                             "who": "B",
-                            "start": 5602.36
+                            "start": 5602.64
                         },
                         {
                             "i": 18,
                             "who": "A",
-                            "start": 5606.99
+                            "start": 5607.27
                         },
                         {
                             "i": 19,
                             "who": "B",
-                            "start": 5611.3
+                            "start": 5611.58
                         },
                         {
                             "i": 20,
                             "who": "A",
-                            "start": 5614.57
+                            "start": 5614.85
                         },
                         {
                             "i": 21,
                             "who": "B",
-                            "start": 5616.68
+                            "start": 5616.96
                         },
                         {
                             "i": 22,
                             "who": "A",
-                            "start": 5619.51
+                            "start": 5619.79
                         },
                         {
                             "i": 23,
                             "who": "B",
-                            "start": 5623.14
+                            "start": 5623.42
                         },
                         {
                             "i": 24,
                             "who": "A",
-                            "start": 5624.45
+                            "start": 5624.73
                         },
                         {
                             "i": 25,
                             "who": "B",
-                            "start": 5629.08
+                            "start": 5629.36
                         },
                         {
                             "i": 26,
                             "who": "A",
-                            "start": 5631.19
+                            "start": 5631.47
                         },
                         {
                             "i": 27,
                             "who": "B",
-                            "start": 5634.38
+                            "start": 5634.66
                         },
                         {
                             "i": 28,
                             "who": "A",
-                            "start": 5638.13
+                            "start": 5638.41
                         },
                         {
                             "i": 29,
                             "who": "B",
-                            "start": 5642.52
+                            "start": 5642.8
                         },
                         {
                             "i": 30,
                             "who": "A",
-                            "start": 5644.79
+                            "start": 5645.07
                         },
                         {
                             "i": 31,
                             "who": "B",
-                            "start": 5648.54
+                            "start": 5648.82
                         },
                         {
                             "i": 32,
                             "who": "A",
-                            "start": 5650.97
+                            "start": 5651.25
                         },
                         {
                             "i": 33,
                             "who": "B",
-                            "start": 5652.96
+                            "start": 5653.24
                         },
                         {
                             "i": 34,
                             "who": "A",
-                            "start": 5656.31
+                            "start": 5656.59
                         },
                         {
                             "i": 35,
                             "who": "B",
-                            "start": 5661.5
+                            "start": 5661.78
                         },
                         {
                             "i": 36,
                             "who": "A",
-                            "start": 5664.85
+                            "start": 5665.13
                         },
                         {
                             "i": 37,
                             "who": "B",
-                            "start": 5668.76
+                            "start": 5669.04
                         },
                         {
                             "i": 38,
                             "who": "A",
-                            "start": 5670.67
+                            "start": 5670.95
                         },
                         {
                             "i": 39,
                             "who": "B",
-                            "start": 5673.38
+                            "start": 5673.66
                         },
                         {
                             "i": 40,
                             "who": "A",
-                            "start": 5678.21
+                            "start": 5678.49
                         },
                         {
                             "i": 41,
                             "who": "B",
-                            "start": 5681.8
+                            "start": 5682.08
                         },
                         {
                             "i": 42,
                             "who": "A",
-                            "start": 5684.71
+                            "start": 5684.99
                         },
                         {
                             "i": 43,
                             "who": "B",
-                            "start": 5688.54
+                            "start": 5688.82
                         },
                         {
                             "i": 44,
                             "who": "A",
-                            "start": 5691.21
+                            "start": 5691.49
                         },
                         {
                             "i": 45,
                             "who": "B",
-                            "start": 5694.4
+                            "start": 5694.68
                         },
                         {
                             "i": 46,
                             "who": "A",
-                            "start": 5698.19
+                            "start": 5698.47
                         },
                         {
                             "i": 47,
                             "who": "B",
-                            "start": 5699.9
+                            "start": 5700.18
                         },
                         {
                             "i": 48,
                             "who": "A",
-                            "start": 5704.05
+                            "start": 5704.33
                         },
                         {
                             "i": 49,
                             "who": "B",
-                            "start": 5708.24
+                            "start": 5708.52
                         },
                         {
                             "i": 50,
                             "who": "A",
-                            "start": 5711.87
+                            "start": 5712.15
                         }
                     ]
                 },
                 {
                     "kind": "talk",
                     "dialogue": "D92",
-                    "start": 5717.23,
+                    "start": 5717.51,
                     "duration": 169.79,
                     "lines": [
                         {
                             "i": 0,
                             "who": "A",
-                            "start": 5717.23
+                            "start": 5717.51
                         },
                         {
                             "i": 1,
                             "who": "B",
-                            "start": 5721.42
+                            "start": 5721.7
                         },
                         {
                             "i": 2,
                             "who": "A",
-                            "start": 5724.37
+                            "start": 5724.65
                         },
                         {
                             "i": 3,
                             "who": "B",
-                            "start": 5727.12
+                            "start": 5727.4
                         },
                         {
                             "i": 4,
                             "who": "A",
-                            "start": 5730.15
+                            "start": 5730.43
                         },
                         {
                             "i": 5,
                             "who": "B",
-                            "start": 5734.18
+                            "start": 5734.46
                         },
                         {
                             "i": 6,
                             "who": "A",
-                            "start": 5737.73
+                            "start": 5738.01
                         },
                         {
                             "i": 7,
                             "who": "B",
-                            "start": 5742.0
+                            "start": 5742.28
                         },
                         {
                             "i": 8,
                             "who": "A",
-                            "start": 5744.43
+                            "start": 5744.71
                         },
                         {
                             "i": 9,
                             "who": "B",
-                            "start": 5746.86
+                            "start": 5747.14
                         },
                         {
                             "i": 10,
                             "who": "A",
-                            "start": 5750.01
+                            "start": 5750.29
                         },
                         {
                             "i": 11,
                             "who": "B",
-                            "start": 5754.04
+                            "start": 5754.32
                         },
                         {
                             "i": 12,
                             "who": "A",
-                            "start": 5757.47
+                            "start": 5757.75
                         },
                         {
                             "i": 13,
                             "who": "B",
-                            "start": 5760.78
+                            "start": 5761.06
                         },
                         {
                             "i": 14,
                             "who": "A",
-                            "start": 5764.45
+                            "start": 5764.73
                         },
                         {
                             "i": 15,
                             "who": "B",
-                            "start": 5767.52
+                            "start": 5767.8
                         },
                         {
                             "i": 16,
                             "who": "A",
-                            "start": 5770.55
+                            "start": 5770.83
                         },
                         {
                             "i": 17,
                             "who": "B",
-                            "start": 5774.58
+                            "start": 5774.86
                         },
                         {
                             "i": 18,
                             "who": "A",
-                            "start": 5776.57
+                            "start": 5776.85
                         },
                         {
                             "i": 19,
                             "who": "B",
-                            "start": 5780.8
+                            "start": 5781.08
                         },
                         {
                             "i": 20,
                             "who": "A",
-                            "start": 5783.27
+                            "start": 5783.55
                         },
                         {
                             "i": 21,
                             "who": "B",
-                            "start": 5786.06
+                            "start": 5786.34
                         },
                         {
                             "i": 22,
                             "who": "A",
-                            "start": 5788.77
+                            "start": 5789.05
                         },
                         {
                             "i": 23,
                             "who": "B",
-                            "start": 5793.72
+                            "start": 5794.0
                         },
                         {
                             "i": 24,
                             "who": "A",
-                            "start": 5795.99
+                            "start": 5796.27
                         },
                         {
                             "i": 25,
                             "who": "B",
-                            "start": 5800.02
+                            "start": 5800.3
                         },
                         {
                             "i": 26,
                             "who": "A",
-                            "start": 5802.33
+                            "start": 5802.61
                         },
                         {
                             "i": 27,
                             "who": "B",
-                            "start": 5805.76
+                            "start": 5806.04
                         },
                         {
                             "i": 28,
                             "who": "A",
-                            "start": 5808.91
+                            "start": 5809.19
                         },
                         {
                             "i": 29,
                             "who": "B",
-                            "start": 5812.5
+                            "start": 5812.78
                         },
                         {
                             "i": 30,
                             "who": "A",
-                            "start": 5816.21
+                            "start": 5816.49
                         },
                         {
                             "i": 31,
                             "who": "B",
-                            "start": 5818.96
+                            "start": 5819.24
                         },
                         {
                             "i": 32,
                             "who": "A",
-                            "start": 5821.63
+                            "start": 5821.91
                         },
                         {
                             "i": 33,
                             "who": "B",
-                            "start": 5826.1
+                            "start": 5826.38
                         },
                         {
                             "i": 34,
                             "who": "A",
-                            "start": 5829.21
+                            "start": 5829.49
                         },
                         {
                             "i": 35,
                             "who": "B",
-                            "start": 5833.28
+                            "start": 5833.56
                         },
                         {
                             "i": 36,
                             "who": "A",
-                            "start": 5836.63
+                            "start": 5836.91
                         },
                         {
                             "i": 37,
                             "who": "B",
-                            "start": 5840.86
+                            "start": 5841.14
                         },
                         {
                             "i": 38,
                             "who": "A",
-                            "start": 5844.25
+                            "start": 5844.53
                         },
                         {
                             "i": 39,
                             "who": "B",
-                            "start": 5847.6
+                            "start": 5847.88
                         },
                         {
                             "i": 40,
                             "who": "A",
-                            "start": 5850.23
+                            "start": 5850.51
                         },
                         {
                             "i": 41,
                             "who": "B",
-                            "start": 5853.3
+                            "start": 5853.58
                         },
                         {
                             "i": 42,
                             "who": "A",
-                            "start": 5856.45
+                            "start": 5856.73
                         },
                         {
                             "i": 43,
                             "who": "B",
-                            "start": 5858.96
+                            "start": 5859.24
                         },
                         {
                             "i": 44,
                             "who": "A",
-                            "start": 5861.55
+                            "start": 5861.83
                         },
                         {
                             "i": 45,
                             "who": "B",
-                            "start": 5867.66
+                            "start": 5867.94
                         },
                         {
                             "i": 46,
                             "who": "A",
-                            "start": 5870.73
+                            "start": 5871.01
                         },
                         {
                             "i": 47,
                             "who": "B",
-                            "start": 5874.32
+                            "start": 5874.6
                         },
                         {
                             "i": 48,
                             "who": "A",
-                            "start": 5878.47
+                            "start": 5878.75
                         },
                         {
                             "i": 49,
                             "who": "B",
-                            "start": 5884.18
+                            "start": 5884.46
                         }
                     ]
                 },
                 {
                     "kind": "drill",
-                    "start": 5890.02,
+                    "start": 5890.3,
                     "duration": 390.35,
                     "entries": [
                         {
                             "i": 1,
                             "id": "B1U8-1",
-                            "start": 5890.02
+                            "start": 5890.3
                         },
                         {
                             "i": 2,
                             "id": "B1U8-2",
-                            "start": 5901.94
+                            "start": 5902.22
                         },
                         {
                             "i": 3,
                             "id": "B1U8-3",
-                            "start": 5911.83
+                            "start": 5912.11
                         },
                         {
                             "i": 4,
                             "id": "B1U8-4",
-                            "start": 5922.13
+                            "start": 5922.41
                         },
                         {
                             "i": 5,
                             "id": "B1U8-5",
-                            "start": 5932.54
+                            "start": 5932.82
                         },
                         {
                             "i": 6,
                             "id": "B1U8-6",
-                            "start": 5942.89
+                            "start": 5943.17
                         },
                         {
                             "i": 7,
                             "id": "B1U8-7",
-                            "start": 5953.15
+                            "start": 5953.43
                         },
                         {
                             "i": 8,
                             "id": "B1U8-8",
-                            "start": 5963.26
+                            "start": 5963.54
                         },
                         {
                             "i": 9,
                             "id": "B1U8-9",
-                            "start": 5974.09
+                            "start": 5974.37
                         },
                         {
                             "i": 10,
                             "id": "B1U8-10",
-                            "start": 5984.77
+                            "start": 5985.05
                         },
                         {
                             "i": 11,
                             "id": "B1U8-11",
-                            "start": 5996.23
+                            "start": 5996.51
                         },
                         {
                             "i": 12,
                             "id": "B1U8-12",
-                            "start": 6007.02
+                            "start": 6007.3
                         },
                         {
                             "i": 13,
                             "id": "B1U8-13",
-                            "start": 6016.52
+                            "start": 6016.8
                         },
                         {
                             "i": 14,
                             "id": "B1U8-14",
-                            "start": 6028.19
+                            "start": 6028.47
                         },
                         {
                             "i": 15,
                             "id": "B1U8-15",
-                            "start": 6040.74
+                            "start": 6041.02
                         },
                         {
                             "i": 16,
                             "id": "B1U8-16",
-                            "start": 6051.21
+                            "start": 6051.49
                         },
                         {
                             "i": 17,
                             "id": "B1U8-17",
-                            "start": 6061.71
+                            "start": 6061.99
                         },
                         {
                             "i": 18,
                             "id": "B1U8-18",
-                            "start": 6072.38
+                            "start": 6072.66
                         },
                         {
                             "i": 19,
                             "id": "B1U8-19",
-                            "start": 6083.64
+                            "start": 6083.92
                         },
                         {
                             "i": 20,
                             "id": "B1U8-20",
-                            "start": 6094.21
+                            "start": 6094.49
                         },
                         {
                             "i": 21,
                             "id": "B1U8-21",
-                            "start": 6105.39
+                            "start": 6105.67
                         },
                         {
                             "i": 22,
                             "id": "B1U8-22",
-                            "start": 6117.62
+                            "start": 6117.9
                         },
                         {
                             "i": 23,
                             "id": "B1U8-23",
-                            "start": 6126.64
+                            "start": 6126.92
                         },
                         {
                             "i": 24,
                             "id": "B1U8-24",
-                            "start": 6138.38
+                            "start": 6138.66
                         },
                         {
                             "i": 25,
                             "id": "B1U8-25",
-                            "start": 6148.52
+                            "start": 6148.8
                         },
                         {
                             "i": 26,
                             "id": "B1U8-26",
-                            "start": 6159.34
+                            "start": 6159.62
                         },
                         {
                             "i": 27,
                             "id": "B1U8-27",
-                            "start": 6171.23
+                            "start": 6171.51
                         },
                         {
                             "i": 28,
                             "id": "B1U8-28",
-                            "start": 6181.73
+                            "start": 6182.01
                         },
                         {
                             "i": 29,
                             "id": "B1U8-29",
-                            "start": 6193.35
+                            "start": 6193.63
                         },
                         {
                             "i": 30,
                             "id": "B1U8-30",
-                            "start": 6205.01
+                            "start": 6205.29
                         },
                         {
                             "i": 31,
                             "id": "B1U8-31",
-                            "start": 6215.75
+                            "start": 6216.03
                         },
                         {
                             "i": 32,
                             "id": "B1U8-32",
-                            "start": 6227.04
+                            "start": 6227.32
                         },
                         {
                             "i": 33,
                             "id": "B1U8-33",
-                            "start": 6237.79
+                            "start": 6238.07
                         },
                         {
                             "i": 34,
                             "id": "B1U8-34",
-                            "start": 6249.18
+                            "start": 6249.46
                         },
                         {
                             "i": 35,
                             "id": "B1U8-35",
-                            "start": 6259.46
+                            "start": 6259.74
                         },
                         {
                             "i": 36,
                             "id": "B1U8-36",
-                            "start": 6271.32
+                            "start": 6271.6
                         }
                     ]
                 }
@@ -10868,1037 +10868,1037 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
         },
         {
             "unit": "B1U9",
-            "start": 6283.37,
+            "start": 6283.65,
             "duration": 966.22,
             "parts": [
                 {
                     "kind": "talk",
                     "dialogue": "D93",
-                    "start": 6283.37,
+                    "start": 6283.65,
                     "duration": 189.36,
                     "lines": [
                         {
                             "i": 0,
                             "who": "A",
-                            "start": 6283.37
+                            "start": 6283.65
                         },
                         {
                             "i": 1,
                             "who": "B",
-                            "start": 6286.2
+                            "start": 6286.48
                         },
                         {
                             "i": 2,
                             "who": "A",
-                            "start": 6288.59
+                            "start": 6288.87
                         },
                         {
                             "i": 3,
                             "who": "B",
-                            "start": 6293.3
+                            "start": 6293.58
                         },
                         {
                             "i": 4,
                             "who": "A",
-                            "start": 6294.85
+                            "start": 6295.13
                         },
                         {
                             "i": 5,
                             "who": "B",
-                            "start": 6299.08
+                            "start": 6299.36
                         },
                         {
                             "i": 6,
                             "who": "A",
-                            "start": 6300.95
+                            "start": 6301.23
                         },
                         {
                             "i": 7,
                             "who": "B",
-                            "start": 6304.14
+                            "start": 6304.42
                         },
                         {
                             "i": 8,
                             "who": "A",
-                            "start": 6307.25
+                            "start": 6307.53
                         },
                         {
                             "i": 9,
                             "who": "B",
-                            "start": 6310.72
+                            "start": 6311.0
                         },
                         {
                             "i": 10,
                             "who": "A",
-                            "start": 6312.27
+                            "start": 6312.55
                         },
                         {
                             "i": 11,
                             "who": "B",
-                            "start": 6315.82
+                            "start": 6316.1
                         },
                         {
                             "i": 12,
                             "who": "A",
-                            "start": 6318.09
+                            "start": 6318.37
                         },
                         {
                             "i": 13,
                             "who": "B",
-                            "start": 6322.48
+                            "start": 6322.76
                         },
                         {
                             "i": 14,
                             "who": "A",
-                            "start": 6324.23
+                            "start": 6324.51
                         },
                         {
                             "i": 15,
                             "who": "B",
-                            "start": 6328.1
+                            "start": 6328.38
                         },
                         {
                             "i": 16,
                             "who": "A",
-                            "start": 6330.09
+                            "start": 6330.37
                         },
                         {
                             "i": 17,
                             "who": "B",
-                            "start": 6333.92
+                            "start": 6334.2
                         },
                         {
                             "i": 18,
                             "who": "A",
-                            "start": 6336.75
+                            "start": 6337.03
                         },
                         {
                             "i": 19,
                             "who": "B",
-                            "start": 6341.34
+                            "start": 6341.62
                         },
                         {
                             "i": 20,
                             "who": "A",
-                            "start": 6343.89
+                            "start": 6344.17
                         },
                         {
                             "i": 21,
                             "who": "B",
-                            "start": 6349.52
+                            "start": 6349.8
                         },
                         {
                             "i": 22,
                             "who": "A",
-                            "start": 6351.75
+                            "start": 6352.03
                         },
                         {
                             "i": 23,
                             "who": "B",
-                            "start": 6358.02
+                            "start": 6358.3
                         },
                         {
                             "i": 24,
                             "who": "A",
-                            "start": 6359.93
+                            "start": 6360.21
                         },
                         {
                             "i": 25,
                             "who": "B",
-                            "start": 6363.24
+                            "start": 6363.52
                         },
                         {
                             "i": 26,
                             "who": "A",
-                            "start": 6366.51
+                            "start": 6366.79
                         },
                         {
                             "i": 27,
                             "who": "B",
-                            "start": 6372.18
+                            "start": 6372.46
                         },
                         {
                             "i": 28,
                             "who": "A",
-                            "start": 6374.81
+                            "start": 6375.09
                         },
                         {
                             "i": 29,
                             "who": "B",
-                            "start": 6378.32
+                            "start": 6378.6
                         },
                         {
                             "i": 30,
                             "who": "A",
-                            "start": 6381.31
+                            "start": 6381.59
                         },
                         {
                             "i": 31,
                             "who": "B",
-                            "start": 6386.18
+                            "start": 6386.46
                         },
                         {
                             "i": 32,
                             "who": "A",
-                            "start": 6388.09
+                            "start": 6388.37
                         },
                         {
                             "i": 33,
                             "who": "B",
-                            "start": 6391.84
+                            "start": 6392.12
                         },
                         {
                             "i": 34,
                             "who": "A",
-                            "start": 6394.39
+                            "start": 6394.67
                         },
                         {
                             "i": 35,
                             "who": "B",
-                            "start": 6398.26
+                            "start": 6398.54
                         },
                         {
                             "i": 36,
                             "who": "A",
-                            "start": 6400.37
+                            "start": 6400.65
                         },
                         {
                             "i": 37,
                             "who": "B",
-                            "start": 6405.04
+                            "start": 6405.32
                         },
                         {
                             "i": 38,
                             "who": "A",
-                            "start": 6406.63
+                            "start": 6406.91
                         },
                         {
                             "i": 39,
                             "who": "B",
-                            "start": 6410.02
+                            "start": 6410.3
                         },
                         {
                             "i": 40,
                             "who": "A",
-                            "start": 6413.21
+                            "start": 6413.49
                         },
                         {
                             "i": 41,
                             "who": "B",
-                            "start": 6416.8
+                            "start": 6417.08
                         },
                         {
                             "i": 42,
                             "who": "A",
-                            "start": 6418.27
+                            "start": 6418.55
                         },
                         {
                             "i": 43,
                             "who": "B",
-                            "start": 6422.26
+                            "start": 6422.54
                         },
                         {
                             "i": 44,
                             "who": "A",
-                            "start": 6424.29
+                            "start": 6424.57
                         },
                         {
                             "i": 45,
                             "who": "B",
-                            "start": 6429.48
+                            "start": 6429.76
                         },
                         {
                             "i": 46,
                             "who": "A",
-                            "start": 6431.59
+                            "start": 6431.87
                         },
                         {
                             "i": 47,
                             "who": "B",
-                            "start": 6434.98
+                            "start": 6435.26
                         },
                         {
                             "i": 48,
                             "who": "A",
-                            "start": 6438.73
+                            "start": 6439.01
                         },
                         {
                             "i": 49,
                             "who": "B",
-                            "start": 6442.48
+                            "start": 6442.76
                         },
                         {
                             "i": 50,
                             "who": "A",
-                            "start": 6445.91
+                            "start": 6446.19
                         },
                         {
                             "i": 51,
                             "who": "B",
-                            "start": 6449.66
+                            "start": 6449.94
                         },
                         {
                             "i": 52,
                             "who": "A",
-                            "start": 6451.25
+                            "start": 6451.53
                         },
                         {
                             "i": 53,
                             "who": "B",
-                            "start": 6458.36
+                            "start": 6458.64
                         },
                         {
                             "i": 54,
                             "who": "A",
-                            "start": 6461.11
+                            "start": 6461.39
                         },
                         {
                             "i": 55,
                             "who": "B",
-                            "start": 6467.42
+                            "start": 6467.7
                         },
                         {
                             "i": 56,
                             "who": "A",
-                            "start": 6469.09
+                            "start": 6469.37
                         }
                     ]
                 },
                 {
                     "kind": "talk",
                     "dialogue": "D94",
-                    "start": 6475.73,
+                    "start": 6476.01,
                     "duration": 186.97,
                     "lines": [
                         {
                             "i": 0,
                             "who": "A",
-                            "start": 6475.73
+                            "start": 6476.01
                         },
                         {
                             "i": 1,
                             "who": "B",
-                            "start": 6477.72
+                            "start": 6478.0
                         },
                         {
                             "i": 2,
                             "who": "A",
-                            "start": 6482.79
+                            "start": 6483.07
                         },
                         {
                             "i": 3,
                             "who": "B",
-                            "start": 6484.82
+                            "start": 6485.1
                         },
                         {
                             "i": 4,
                             "who": "A",
-                            "start": 6489.49
+                            "start": 6489.77
                         },
                         {
                             "i": 5,
                             "who": "B",
-                            "start": 6491.48
+                            "start": 6491.76
                         },
                         {
                             "i": 6,
                             "who": "A",
-                            "start": 6496.15
+                            "start": 6496.43
                         },
                         {
                             "i": 7,
                             "who": "B",
-                            "start": 6497.9
+                            "start": 6498.18
                         },
                         {
                             "i": 8,
                             "who": "A",
-                            "start": 6502.97
+                            "start": 6503.25
                         },
                         {
                             "i": 9,
                             "who": "B",
-                            "start": 6504.96
+                            "start": 6505.24
                         },
                         {
                             "i": 10,
                             "who": "A",
-                            "start": 6510.59
+                            "start": 6510.87
                         },
                         {
                             "i": 11,
                             "who": "B",
-                            "start": 6512.54
+                            "start": 6512.82
                         },
                         {
                             "i": 12,
                             "who": "A",
-                            "start": 6517.49
+                            "start": 6517.77
                         },
                         {
                             "i": 13,
                             "who": "B",
-                            "start": 6519.72
+                            "start": 6520.0
                         },
                         {
                             "i": 14,
                             "who": "A",
-                            "start": 6523.67
+                            "start": 6523.95
                         },
                         {
                             "i": 15,
                             "who": "B",
-                            "start": 6526.3
+                            "start": 6526.58
                         },
                         {
                             "i": 16,
                             "who": "A",
-                            "start": 6530.57
+                            "start": 6530.85
                         },
                         {
                             "i": 17,
                             "who": "B",
-                            "start": 6532.92
+                            "start": 6533.2
                         },
                         {
                             "i": 18,
                             "who": "A",
-                            "start": 6538.99
+                            "start": 6539.27
                         },
                         {
                             "i": 19,
                             "who": "B",
-                            "start": 6541.7
+                            "start": 6541.98
                         },
                         {
                             "i": 20,
                             "who": "A",
-                            "start": 6546.53
+                            "start": 6546.81
                         },
                         {
                             "i": 21,
                             "who": "B",
-                            "start": 6548.56
+                            "start": 6548.84
                         },
                         {
                             "i": 22,
                             "who": "A",
-                            "start": 6553.15
+                            "start": 6553.43
                         },
                         {
                             "i": 23,
                             "who": "B",
-                            "start": 6555.26
+                            "start": 6555.54
                         },
                         {
                             "i": 24,
                             "who": "A",
-                            "start": 6558.97
+                            "start": 6559.25
                         },
                         {
                             "i": 25,
                             "who": "B",
-                            "start": 6560.4
+                            "start": 6560.68
                         },
                         {
                             "i": 26,
                             "who": "A",
-                            "start": 6566.31
+                            "start": 6566.59
                         },
                         {
                             "i": 27,
                             "who": "B",
-                            "start": 6569.02
+                            "start": 6569.3
                         },
                         {
                             "i": 28,
                             "who": "A",
-                            "start": 6572.65
+                            "start": 6572.93
                         },
                         {
                             "i": 29,
                             "who": "B",
-                            "start": 6574.12
+                            "start": 6574.4
                         },
                         {
                             "i": 30,
                             "who": "A",
-                            "start": 6577.63
+                            "start": 6577.91
                         },
                         {
                             "i": 31,
                             "who": "B",
-                            "start": 6579.82
+                            "start": 6580.1
                         },
                         {
                             "i": 32,
                             "who": "A",
-                            "start": 6583.85
+                            "start": 6584.13
                         },
                         {
                             "i": 33,
                             "who": "B",
-                            "start": 6585.32
+                            "start": 6585.6
                         },
                         {
                             "i": 34,
                             "who": "A",
-                            "start": 6589.07
+                            "start": 6589.35
                         },
                         {
                             "i": 35,
                             "who": "B",
-                            "start": 6591.5
+                            "start": 6591.78
                         },
                         {
                             "i": 36,
                             "who": "A",
-                            "start": 6596.97
+                            "start": 6597.25
                         },
                         {
                             "i": 37,
                             "who": "B",
-                            "start": 6598.28
+                            "start": 6598.56
                         },
                         {
                             "i": 38,
                             "who": "A",
-                            "start": 6601.43
+                            "start": 6601.71
                         },
                         {
                             "i": 39,
                             "who": "B",
-                            "start": 6603.42
+                            "start": 6603.7
                         },
                         {
                             "i": 40,
                             "who": "A",
-                            "start": 6608.05
+                            "start": 6608.33
                         },
                         {
                             "i": 41,
                             "who": "B",
-                            "start": 6610.88
+                            "start": 6611.16
                         },
                         {
                             "i": 42,
                             "who": "A",
-                            "start": 6615.59
+                            "start": 6615.87
                         },
                         {
                             "i": 43,
                             "who": "B",
-                            "start": 6617.98
+                            "start": 6618.26
                         },
                         {
                             "i": 44,
                             "who": "A",
-                            "start": 6622.53
+                            "start": 6622.81
                         },
                         {
                             "i": 45,
                             "who": "B",
-                            "start": 6623.8
+                            "start": 6624.08
                         },
                         {
                             "i": 46,
                             "who": "A",
-                            "start": 6628.11
+                            "start": 6628.39
                         },
                         {
                             "i": 47,
                             "who": "B",
-                            "start": 6629.86
+                            "start": 6630.14
                         },
                         {
                             "i": 48,
                             "who": "A",
-                            "start": 6633.85
+                            "start": 6634.13
                         },
                         {
                             "i": 49,
                             "who": "B",
-                            "start": 6635.52
+                            "start": 6635.8
                         },
                         {
                             "i": 50,
                             "who": "A",
-                            "start": 6641.83
+                            "start": 6642.11
                         },
                         {
                             "i": 51,
                             "who": "B",
-                            "start": 6643.9
+                            "start": 6644.18
                         },
                         {
                             "i": 52,
                             "who": "A",
-                            "start": 6648.81
+                            "start": 6649.09
                         },
                         {
                             "i": 53,
                             "who": "B",
-                            "start": 6651.56
+                            "start": 6651.84
                         },
                         {
                             "i": 54,
                             "who": "A",
-                            "start": 6656.95
+                            "start": 6657.23
                         },
                         {
                             "i": 55,
                             "who": "B",
-                            "start": 6658.38
+                            "start": 6658.66
                         }
                     ]
                 },
                 {
                     "kind": "talk",
                     "dialogue": "D95",
-                    "start": 6665.7,
+                    "start": 6665.98,
                     "duration": 168.34,
                     "lines": [
                         {
                             "i": 0,
                             "who": "A",
-                            "start": 6665.7
+                            "start": 6665.98
                         },
                         {
                             "i": 1,
                             "who": "B",
-                            "start": 6668.81
+                            "start": 6669.09
                         },
                         {
                             "i": 2,
                             "who": "A",
-                            "start": 6670.8
+                            "start": 6671.08
                         },
                         {
                             "i": 3,
                             "who": "B",
-                            "start": 6674.31
+                            "start": 6674.59
                         },
                         {
                             "i": 4,
                             "who": "A",
-                            "start": 6678.02
+                            "start": 6678.3
                         },
                         {
                             "i": 5,
                             "who": "B",
-                            "start": 6681.53
+                            "start": 6681.81
                         },
                         {
                             "i": 6,
                             "who": "A",
-                            "start": 6684.6
+                            "start": 6684.88
                         },
                         {
                             "i": 7,
                             "who": "B",
-                            "start": 6688.75
+                            "start": 6689.03
                         },
                         {
                             "i": 8,
                             "who": "A",
-                            "start": 6691.22
+                            "start": 6691.5
                         },
                         {
                             "i": 9,
                             "who": "B",
-                            "start": 6697.13
+                            "start": 6697.41
                         },
                         {
                             "i": 10,
                             "who": "A",
-                            "start": 6699.16
+                            "start": 6699.44
                         },
                         {
                             "i": 11,
                             "who": "B",
-                            "start": 6703.03
+                            "start": 6703.31
                         },
                         {
                             "i": 12,
                             "who": "A",
-                            "start": 6706.3
+                            "start": 6706.58
                         },
                         {
                             "i": 13,
                             "who": "B",
-                            "start": 6710.29
+                            "start": 6710.57
                         },
                         {
                             "i": 14,
                             "who": "A",
-                            "start": 6712.84
+                            "start": 6713.12
                         },
                         {
                             "i": 15,
                             "who": "B",
-                            "start": 6714.51
+                            "start": 6714.79
                         },
                         {
                             "i": 16,
                             "who": "A",
-                            "start": 6718.54
+                            "start": 6718.82
                         },
                         {
                             "i": 17,
                             "who": "B",
-                            "start": 6722.29
+                            "start": 6722.57
                         },
                         {
                             "i": 18,
                             "who": "A",
-                            "start": 6725.92
+                            "start": 6726.2
                         },
                         {
                             "i": 19,
                             "who": "B",
-                            "start": 6730.35
+                            "start": 6730.63
                         },
                         {
                             "i": 20,
                             "who": "A",
-                            "start": 6732.42
+                            "start": 6732.7
                         },
                         {
                             "i": 21,
                             "who": "B",
-                            "start": 6736.73
+                            "start": 6737.01
                         },
                         {
                             "i": 22,
                             "who": "A",
-                            "start": 6739.48
+                            "start": 6739.76
                         },
                         {
                             "i": 23,
                             "who": "B",
-                            "start": 6742.35
+                            "start": 6742.63
                         },
                         {
                             "i": 24,
                             "who": "A",
-                            "start": 6745.54
+                            "start": 6745.82
                         },
                         {
                             "i": 25,
                             "who": "B",
-                            "start": 6750.33
+                            "start": 6750.61
                         },
                         {
                             "i": 26,
                             "who": "A",
-                            "start": 6753.04
+                            "start": 6753.32
                         },
                         {
                             "i": 27,
                             "who": "B",
-                            "start": 6757.71
+                            "start": 6757.99
                         },
                         {
                             "i": 28,
                             "who": "A",
-                            "start": 6759.7
+                            "start": 6759.98
                         },
                         {
                             "i": 29,
                             "who": "B",
-                            "start": 6764.81
+                            "start": 6765.09
                         },
                         {
                             "i": 30,
                             "who": "A",
-                            "start": 6768.88
+                            "start": 6769.16
                         },
                         {
                             "i": 31,
                             "who": "B",
-                            "start": 6772.11
+                            "start": 6772.39
                         },
                         {
                             "i": 32,
                             "who": "A",
-                            "start": 6774.94
+                            "start": 6775.22
                         },
                         {
                             "i": 33,
                             "who": "B",
-                            "start": 6776.77
+                            "start": 6777.05
                         },
                         {
                             "i": 34,
                             "who": "A",
-                            "start": 6779.96
+                            "start": 6780.24
                         },
                         {
                             "i": 35,
                             "who": "B",
-                            "start": 6783.11
+                            "start": 6783.39
                         },
                         {
                             "i": 36,
                             "who": "A",
-                            "start": 6786.5
+                            "start": 6786.78
                         },
                         {
                             "i": 37,
                             "who": "B",
-                            "start": 6789.93
+                            "start": 6790.21
                         },
                         {
                             "i": 38,
                             "who": "A",
-                            "start": 6792.72
+                            "start": 6793.0
                         },
                         {
                             "i": 39,
                             "who": "B",
-                            "start": 6794.23
+                            "start": 6794.51
                         },
                         {
                             "i": 40,
                             "who": "A",
-                            "start": 6799.22
+                            "start": 6799.5
                         },
                         {
                             "i": 41,
                             "who": "B",
-                            "start": 6801.49
+                            "start": 6801.77
                         },
                         {
                             "i": 42,
                             "who": "A",
-                            "start": 6804.48
+                            "start": 6804.76
                         },
                         {
                             "i": 43,
                             "who": "B",
-                            "start": 6807.35
+                            "start": 6807.63
                         },
                         {
                             "i": 44,
                             "who": "A",
-                            "start": 6810.26
+                            "start": 6810.54
                         },
                         {
                             "i": 45,
                             "who": "B",
-                            "start": 6813.73
+                            "start": 6814.01
                         },
                         {
                             "i": 46,
                             "who": "A",
-                            "start": 6816.12
+                            "start": 6816.4
                         },
                         {
                             "i": 47,
                             "who": "B",
-                            "start": 6817.35
+                            "start": 6817.63
                         },
                         {
                             "i": 48,
                             "who": "A",
-                            "start": 6822.34
+                            "start": 6822.62
                         },
                         {
                             "i": 49,
                             "who": "B",
-                            "start": 6827.93
+                            "start": 6828.21
                         },
                         {
                             "i": 50,
                             "who": "A",
-                            "start": 6831.96
+                            "start": 6832.24
                         }
                     ]
                 },
                 {
                     "kind": "drill",
-                    "start": 6837.04,
+                    "start": 6837.32,
                     "duration": 412.55,
                     "entries": [
                         {
                             "i": 1,
                             "id": "B1U9-1",
-                            "start": 6837.04
+                            "start": 6837.32
                         },
                         {
                             "i": 2,
                             "id": "B1U9-2",
-                            "start": 6847.66
+                            "start": 6847.94
                         },
                         {
                             "i": 3,
                             "id": "B1U9-3",
-                            "start": 6858.96
+                            "start": 6859.24
                         },
                         {
                             "i": 4,
                             "id": "B1U9-4",
-                            "start": 6871.72
+                            "start": 6872.0
                         },
                         {
                             "i": 5,
                             "id": "B1U9-5",
-                            "start": 6882.87
+                            "start": 6883.15
                         },
                         {
                             "i": 6,
                             "id": "B1U9-6",
-                            "start": 6893.83
+                            "start": 6894.11
                         },
                         {
                             "i": 7,
                             "id": "B1U9-7",
-                            "start": 6904.53
+                            "start": 6904.81
                         },
                         {
                             "i": 8,
                             "id": "B1U9-8",
-                            "start": 6916.28
+                            "start": 6916.56
                         },
                         {
                             "i": 9,
                             "id": "B1U9-9",
-                            "start": 6928.54
+                            "start": 6928.82
                         },
                         {
                             "i": 10,
                             "id": "B1U9-10",
-                            "start": 6939.8
+                            "start": 6940.08
                         },
                         {
                             "i": 11,
                             "id": "B1U9-11",
-                            "start": 6952.66
+                            "start": 6952.94
                         },
                         {
                             "i": 12,
                             "id": "B1U9-12",
-                            "start": 6965.56
+                            "start": 6965.84
                         },
                         {
                             "i": 13,
                             "id": "B1U9-13",
-                            "start": 6977.25
+                            "start": 6977.53
                         },
                         {
                             "i": 14,
                             "id": "B1U9-14",
-                            "start": 6987.02
+                            "start": 6987.3
                         },
                         {
                             "i": 15,
                             "id": "B1U9-15",
-                            "start": 6998.22
+                            "start": 6998.5
                         },
                         {
                             "i": 16,
                             "id": "B1U9-16",
-                            "start": 7009.87
+                            "start": 7010.15
                         },
                         {
                             "i": 17,
                             "id": "B1U9-17",
-                            "start": 7021.19
+                            "start": 7021.47
                         },
                         {
                             "i": 18,
                             "id": "B1U9-18",
-                            "start": 7033.47
+                            "start": 7033.75
                         },
                         {
                             "i": 19,
                             "id": "B1U9-19",
-                            "start": 7044.14
+                            "start": 7044.42
                         },
                         {
                             "i": 20,
                             "id": "B1U9-20",
-                            "start": 7055.49
+                            "start": 7055.77
                         },
                         {
                             "i": 21,
                             "id": "B1U9-21",
-                            "start": 7066.76
+                            "start": 7067.04
                         },
                         {
                             "i": 22,
                             "id": "B1U9-22",
-                            "start": 7078.24
+                            "start": 7078.52
                         },
                         {
                             "i": 23,
                             "id": "B1U9-23",
-                            "start": 7088.12
+                            "start": 7088.4
                         },
                         {
                             "i": 24,
                             "id": "B1U9-24",
-                            "start": 7098.97
+                            "start": 7099.25
                         },
                         {
                             "i": 25,
                             "id": "B1U9-25",
-                            "start": 7110.43
+                            "start": 7110.71
                         },
                         {
                             "i": 26,
                             "id": "B1U9-26",
-                            "start": 7122.09
+                            "start": 7122.37
                         },
                         {
                             "i": 27,
                             "id": "B1U9-27",
-                            "start": 7134.35
+                            "start": 7134.63
                         },
                         {
                             "i": 28,
                             "id": "B1U9-28",
-                            "start": 7148.96
+                            "start": 7149.24
                         },
                         {
                             "i": 29,
                             "id": "B1U9-29",
-                            "start": 7160.37
+                            "start": 7160.65
                         },
                         {
                             "i": 30,
                             "id": "B1U9-30",
-                            "start": 7170.61
+                            "start": 7170.89
                         },
                         {
                             "i": 31,
                             "id": "B1U9-31",
-                            "start": 7183.72
+                            "start": 7184.0
                         },
                         {
                             "i": 32,
                             "id": "B1U9-32",
-                            "start": 7195.64
+                            "start": 7195.92
                         },
                         {
                             "i": 33,
                             "id": "B1U9-33",
-                            "start": 7206.87
+                            "start": 7207.15
                         },
                         {
                             "i": 34,
                             "id": "B1U9-34",
-                            "start": 7218.03
+                            "start": 7218.31
                         },
                         {
                             "i": 35,
                             "id": "B1U9-35",
-                            "start": 7228.68
+                            "start": 7228.96
                         },
                         {
                             "i": 36,
                             "id": "B1U9-36",
-                            "start": 7239.82
+                            "start": 7240.1
                         }
                     ]
                 }
