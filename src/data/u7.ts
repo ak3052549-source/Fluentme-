@@ -53,7 +53,7 @@ export const U7: any[] = [
         "en": "tooth",
         "ar": "سن",
         "pos": "اسم",
-        "ex_en": "I have a toothache.",
+        "ex_en": "My tooth hurts.",
         "ex_ar": "عندي ألم في الأسنان.",
         "src": "book p17",
         "section": "U7S1"

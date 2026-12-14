@@ -75,7 +75,7 @@ export const U2: any[] = [
         "en": "wife",
         "ar": "زوجة",
         "pos": "اسم",
-        "ex_en": "My friend is from Italy.",
+        "ex_en": "His wife works in a hospital.",
         "ex_ar": "زوجتي من إيطاليا.",
         "src": "book p18",
         "section": "U2S1"
