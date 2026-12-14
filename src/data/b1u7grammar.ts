@@ -18,7 +18,7 @@ export const B1U7_GRAMMAR: any[] = [
         "rule_ar": "نستخدم المبني للمجهول حين يكون الشيء أهم من الفاعل، أو حين لا نعرف الفاعل. يُبنى من فعل be في الزمن نفسه ثم التصريف الثالث للفعل:\nThe parts are made here.\nوفي الماضي:\nThe hall was built in\n1962. ولا نقول\nThe parts are make\n، ولا نسقط be:\nThe parts made here\nتعني أن الأجزاء صنعت شيئًا آخر.",
         "forms": [
             {
-                "label": "المضارع",
+                "label": "المضارع\nملاحظة: هذا المبني للمجهول في المضارع التام. نبدأ بـ have أو has، ثم been، ثم التصريف الثالث للفعل:\nThe window has been broken.\nوالنفي:\nDinner has not been served yet.\nوالسؤال:\nHas the room been cleaned yet?",
                 "example": "The parts are made in this room."
             },
             {
@@ -208,113 +208,4 @@ export const B1U7_GRAMMAR: any[] = [
             }
         ]
     },
-// B1G21 is an extension beyond the named B1 inventory. The Cambridge B1
-// Preliminary inventory lists "Passive forms: present and past simple" and
-// "Modal passive", not the passive present perfect. It is here because Ahmed
-// decided on 14 December 2026 that the inventory is a floor and not a ceiling,
-// and no citation claims otherwise. docs/b1-present-perfect.md holds the ruling.
-{
-        "id": "B1G21",
-        "order": 98,
-        "level": "B1",
-        "unit": "B1U7",
-        "block": "H",
-        "family": "A2-60",
-        "title_ar": "المبني للمجهول: has been و have been",
-        "title_en": "the present perfect passive",
-        "book_ref": "book B1 unit 1, p30-31",
-        "rule_ar": "هذا هو المبني للمجهول في المضارع التام. نبدأ بـ have أو has، ثم been، ثم التصريف الثالث للفعل:\nThe window has been broken.\nنستخدمه حين يكون المهم ما حدث لا من فعله، ويأتي الفاعل بعد by إن احتجناه:\nThe road has been closed by the council.\nوالنفي:\nDinner has not been served yet.\nوالسؤال:\nHas the room been cleaned yet?",
-        "forms": [
-            {
-                "label": "مثبت",
-                "example": "The window has been broken. / The road has been closed."
-            },
-            {
-                "label": "نفي",
-                "example": "Dinner has not been served yet."
-            },
-            {
-                "label": "سؤال",
-                "example": "Has the room been cleaned yet?"
-            },
-            {
-                "label": "مع by",
-                "example": "The road has been closed by the council."
-            }
-        ],
-        "common_mistake_ar": "الخطأ|\nThe room has cleaned.\nالصواب|\nThe room has been cleaned.\n",
-        "example": "The window has been broken. / Dinner has not been served yet. / Has the room been cleaned yet?",
-        "examples": [
-            "The window has been broken.",
-            "Dinner has not been served yet.",
-            "Has the room been cleaned yet?"
-        ],
-        "exercises": [
-            {
-                "kind": "choice",
-                "q": "The window ___ broken.",
-                "options": [
-                    "has been",
-                    "has",
-                    "is been",
-                    "have been"
-                ],
-                "answer": 0,
-                "why": "المجهول في المضارع التام: has been ثم التصريف الثالث."
-            },
-            {
-                "kind": "choice",
-                "q": "Dinner has not ___ served yet.",
-                "options": [
-                    "been",
-                    "be",
-                    "being",
-                    "was"
-                ],
-                "answer": 0,
-                "why": "بعد has not يأتي been."
-            },
-            {
-                "kind": "fix",
-                "wrong": "The room has cleaned.",
-                "accept": [
-                    "The room has been cleaned."
-                ],
-                "why": "الغرفة لا تنظف، بل تُنظف، فنحتاج been."
-            },
-            {
-                "kind": "order",
-                "tokens": [
-                    "been",
-                    "The",
-                    "has",
-                    "cleaned",
-                    "room"
-                ],
-                "answer": "The room has been cleaned.",
-                "why": "has ثم been ثم التصريف الثالث."
-            },
-            {
-                "kind": "choice",
-                "q": "___ the room been cleaned yet?",
-                "options": [
-                    "Has",
-                    "Have",
-                    "Is",
-                    "Was"
-                ],
-                "answer": 0,
-                "why": "مع room المفردة نستخدم Has."
-            },
-            {
-                "kind": "say",
-                "prompt_ar": "تقول إن غرفتك نُظّفت للتو.",
-                "accept": [
-                    "My room has been cleaned."
-                ],
-                "why": "My room has been cleaned."
-            }
-        ],
-        "quiz_ids": []
-    }
 ];

@@ -132,3 +132,10 @@ No rewrite exercises, ever — the bracketed transformation items the book's *Go
 sections are full of. That is a whole-app rule, not a B1 rule, and it is written where
 a builder of any unit's grammar practice will see it: `docs/content-rules.md`, held by
 `tests/exercise_kind_test.py`.
+
+**Changed again, 14 December 2026, on Ahmed's instruction: it is a note, not a card.** A
+unit must not carry the same construction twice, so the passive present perfect stopped
+being B1G21 and became a ملاحظة inside B1G13's rule, with its two English lines and its
+negative and question. The extension caveat above still holds and the point is still
+taught, so nothing here is an omission: a reader who finds no B1G21 in the data should
+find this paragraph instead.
