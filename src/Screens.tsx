@@ -69,7 +69,7 @@ function grammarGroups(q?: string) {
 // every word is spoken in one of its texts, so the list reads as a script: a
 // learner can see which moment each word belongs to instead of meeting it in a
 // column with no place attached.
-export function UnitWords({ unitId, onExit }: { unitId: string; onExit: () => void }) {
+export function UnitWords({ unitId, onExit, onDrill }: { unitId: string; onExit: () => void; onDrill?: () => void }) {
     const unit = (D.units || []).find((u: any) => u.id === unitId) || {};
     const { state, msg, playWord } = useVoice();
     const broken = useVoiceFailure();
@@ -99,6 +99,14 @@ export function UnitWords({ unitId, onExit }: { unitId: string; onExit: () => vo
             <Top title={unit.title_ar || 'كلمات الوحدة'} onExit={onExit} />
             <p className="fm-dim fm-small">{fmt(words.length)} كلمة، مرتبة حسب المشهد الذي تسمع فيه كل كلمة. اضغط أي كلمة تسمعها مرتين: ببطء ثم بالسرعة الطبيعية.</p>
             {voiceNote ? <p className="fm-dim fm-small fm-voicenote"><Mixed text={voiceNote} /></p> : null}
+            {onDrill ? (
+                <div className="fm-bigcard">
+                    <p className="fm-dim fm-small">
+                        تدريب صوتي: الكلمة، ثم معناها، ثم جملتها مرتين، بلا توقف. شغّله مرة واحدة واستمع.
+                    </p>
+                    <button type="button" className="fm-cta" onClick={onDrill}>شغّل التدريب الصوتي</button>
+                </div>
+            ) : null}
             {order.map((tid: string) => {
                 const group = words.filter((w: any) => keyOf(w) === tid);
                 return (

@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { AppFrame } from './shell';
 import { D } from './data';
+import { DRILL } from './data/drill';
 import { buildLessons, migrateLessons, Lesson, LessonRun } from './Lesson';
 import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
 // The screens a learner does not open on the first tap are loaded when they are
@@ -17,6 +18,7 @@ const UnitWords = React.lazy(() => import('./Screens').then((m) => ({ default: m
 const GrammarRun = React.lazy(() => import('./GrammarRun').then((m) => ({ default: m.GrammarRun })));
 const UnitExam = React.lazy(() => import('./UnitExam').then((m) => ({ default: m.UnitExam })));
 const UnitTalk = React.lazy(() => import('./UnitTalk').then((m) => ({ default: m.UnitTalk })));
+const Drill = React.lazy(() => import('./Drill').then((m) => ({ default: m.Drill })));
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
 import { loadNewest as load, save, writePlace, askPersistent, touchDay, markWord, Progress, persists, today, dayKey } from './progress';
 import { DEMO, seeded } from './demo';
@@ -53,6 +55,7 @@ export function App() {
     const [unitDone, setUnitDone] = useState<string | null>(null);
     const [talkUnit, setTalkUnit] = useState<string | null>(seedView.talkUnit || null);
     const [wordsUnit, setWordsUnit] = useState<string | null>(seedView.wordsUnit || null);
+    const [drillUnit, setDrillUnit] = useState<string | null>(null);
     const [returnUnit, setReturnUnit] = useState<string | null>(null);
     const [talkDlg, setTalkDlg] = useState<string | null>(
         seedView.talkUnit ? (UNIT_TEXTS[seedView.talkUnit] || [UNIT_DIALOGUE[seedView.talkUnit]])[0] : null
@@ -237,9 +240,18 @@ export function App() {
                     />
                 </AppFrame>
             )}
+            {drillUnit && (
+                <AppFrame>
+                    <Drill unitId={drillUnit} onExit={() => setDrillUnit(null)} />
+                </AppFrame>
+            )}
             {wordsUnit && (
                 <AppFrame>
-                    <UnitWords unitId={wordsUnit} onExit={() => setWordsUnit(null)} />
+                    <UnitWords
+                        unitId={wordsUnit}
+                        onExit={() => setWordsUnit(null)}
+                        onDrill={DRILL[wordsUnit] ? () => { setDrillUnit(wordsUnit); setWordsUnit(null); } : undefined}
+                    />
                 </AppFrame>
             )}
             {talkDlg && (
@@ -283,7 +295,7 @@ export function App() {
 
     // A grammar point, a conversation or a unit exam opens over whatever screen
     // the learner came from, so it replaces the screen rather than sitting below it.
-    if (grammarId || examUnit || talkUnit || wordsUnit || unitDone || returnUnit) {
+    if (grammarId || examUnit || talkUnit || wordsUnit || drillUnit || unitDone || returnUnit) {
         return <AppFrame>{overlays}</AppFrame>;
     }
 
