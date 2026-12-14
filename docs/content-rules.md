@@ -154,3 +154,30 @@ a **meaning** and an **example that shows the same job**, never a grammar label.
 `it` is "ضمير يعود على شيء" with "Where is my book? It is on the table.", not
 "ضمير لغير العاقل" with a sentence about the weather. These are the cards to
 re-read whenever a unit changes.
+
+## Duplicates (decided 14 December, after unit nine's review)
+
+A repeat is a fault only when it is the same speaker in the same scene saying
+the same thing twice. Cross-unit repetition of a function line is not a finding:
+"And then?" and "What did you say?" belong in every conversation, and changing
+them buys nothing. Do not report those, and do not change them.
+
+Two things that look like repeats and are not: a grammar point's `example` field
+repeating the first entry of its `examples` list, which every unit has done since
+unit one and which the card renders as one line, and a line the same speaker says
+twice in a scene for a reason.
+
+## English inside Arabic (decided 14 December)
+
+An English run of two words or more goes on its own line, in every card in every
+unit. `Mixed` in src/bidi.tsx turns a newline into a line break, so the data
+carries the break: put `\n` before and after the run.
+
+A single English word stays inline. In "نستخدم said أو told" the English word is
+what the Arabic sentence is about, and breaking it out leaves the sentence in
+pieces. The threshold is two words, and it is not to be re-litigated on the next
+pass.
+
+Fields that take breaks: rule_ar, common_mistake_ar, why, prompt_ar, tip.
+Fields that must never take one, because they are chips, titles or recorded
+text: title_ar, title_en, frame, when_ar, ar, ex_en, ex_ar, scene_ar, goal_ar.
