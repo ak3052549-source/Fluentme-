@@ -1,0 +1,146 @@
+// B1 U1's two points, in the order the book's pages take: what the tense is and
+// when it is used, then the form, then the keywords one at a time.
+//
+// B1G1 carries the tense itself and the four uses the page numbers. B1G2
+// carries the keywords by position - for and since as a pair, then just,
+// already and yet. The passive present perfect is on the book's pages and is
+// left out here by Ahmed's instruction, recorded in docs/b1-present-perfect.md.
+//
+// No rewrite exercises: every item is choice, fix, order, say or answer, per
+// docs/content-rules.md.
+export const B1U1_GRAMMAR: any[] = [
+    {
+        "id": "B1G1",
+        "order": 78,
+        "level": "B1",
+        "unit": "B1U1",
+        "block": "H",
+        "family": "A2-59",
+        "title_ar": "الحاضر التام: ما هو ومتى نستخدمه",
+        "title_en": "the present perfect: what it is and when",
+        "book_ref": "book B1 unit 1, p29",
+        "rule_ar": "الحاضر التام يربط الماضي بالآن: عمل حدث في وقت غير محدد، أو بدأ في الماضي وما زال، أو انتهى الآن وأثره أمامنا. يُبنى من have أو has ثم التصريف الثالث للفعل: I have watched the match. والنفي: I have not watched it. والسؤال: Have you watched it? ولا نذكر وقتًا منتهيًا معه: لا نقول yesterday مع الحاضر التام.",
+        "forms": [
+            { "label": "مثبت", "example": "I have watched the match. / She has eaten lunch." },
+            { "label": "نفي", "example": "I have not watched it. / He has not finished." },
+            { "label": "سؤال", "example": "Have you watched it? / Has she eaten?" },
+            { "label": "التصريف الثالث", "example": "watched / eaten / been / gone / written" }
+        ],
+        "common_mistake_ar": "الخطأ|I have watched the match yesterday.\nالصواب|I watched the match yesterday.",
+        "example": "I have watched the match. / She has eaten lunch. / Have you finished your homework?",
+        "examples": [
+            "I have watched the match.",
+            "She has eaten lunch.",
+            "Have you finished your homework?"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "I ___ watched the match.",
+                "options": ["have", "has", "am", "do"],
+                "answer": 0,
+                "why": "مع I نستخدم have ثم التصريف الثالث."
+            },
+            {
+                "kind": "choice",
+                "q": "She ___ eaten lunch.",
+                "options": ["has", "have", "is", "does"],
+                "answer": 0,
+                "why": "مع she نستخدم has."
+            },
+            {
+                "kind": "fix",
+                "wrong": "I have watched the match yesterday.",
+                "accept": ["I watched the match yesterday."],
+                "why": "مع وقت منتهٍ مثل yesterday نستخدم الماضي البسيط، لا الحاضر التام."
+            },
+            {
+                "kind": "order",
+                "tokens": ["finished", "have", "I", "my homework"],
+                "answer": "I have finished my homework.",
+                "why": "الفاعل ثم have ثم التصريف الثالث ثم المفعول."
+            },
+            {
+                "kind": "answer",
+                "q": "Have you finished your homework?",
+                "options": ["Yes, I have.", "Yes, I do.", "Yes, I am.", "Yes, I did."],
+                "answer": 0,
+                "why": "الجواب القصير يعيد have نفسها: Yes, I have."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إنك شاهدت المباراة، دون ذكر وقت.",
+                "accept": ["I have watched the match.", "I have watched the match already."],
+                "why": "I have watched the match."
+            }
+        ],
+        "quiz_ids": []
+    },
+    {
+        "id": "B1G2",
+        "order": 79,
+        "level": "B1",
+        "unit": "B1U1",
+        "block": "H",
+        "family": "A2-60",
+        "title_ar": "for و since و just و already و yet",
+        "title_en": "for, since, just, already and yet",
+        "book_ref": "book B1 unit 1, keyword pages",
+        "rule_ar": "for تأخذ مدة: for two hours, for ten years. وsince تأخذ نقطة بداية: since 2016, since Sunday, since I was five. وjust و already يقفان بين have و التصريف الثالث: I have just eaten. وalready يمكن أن تأتي في آخر الجملة للتأكيد، وفي السؤال للتعبير عن الدهشة: Have you finished already? وyet تأتي في آخر النفي والسؤال: I have not finished yet. / Has he arrived yet?",
+        "forms": [
+            { "label": "for", "example": "I have lived here for ten years." },
+            { "label": "since", "example": "I have lived here since 2016." },
+            { "label": "just / already", "example": "I have just eaten. / I have already eaten." },
+            { "label": "yet", "example": "I have not eaten yet. / Have you eaten yet?" }
+        ],
+        "common_mistake_ar": "الخطأ|I have lived here since ten years.\nالصواب|I have lived here for ten years.",
+        "example": "I have lived here for ten years. / I have lived here since 2016. / Have you eaten yet?",
+        "examples": [
+            "I have lived here for ten years.",
+            "I have lived here since 2016.",
+            "Have you eaten yet?"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "I have lived here ___ ten years.",
+                "options": ["for", "since", "from", "during"],
+                "answer": 0,
+                "why": "ten years مدة، فتأخذ for."
+            },
+            {
+                "kind": "choice",
+                "q": "I have lived here ___ 2016.",
+                "options": ["since", "for", "in", "at"],
+                "answer": 0,
+                "why": "2016 نقطة بداية، فتأخذ since."
+            },
+            {
+                "kind": "fix",
+                "wrong": "I have lived here since ten years.",
+                "accept": ["I have lived here for ten years."],
+                "why": "المدة تأخذ for، والنقطة الزمنية تأخذ since."
+            },
+            {
+                "kind": "order",
+                "tokens": ["eaten", "have", "I", "already"],
+                "answer": "I have already eaten.",
+                "why": "already بين have والتصريف الثالث."
+            },
+            {
+                "kind": "choice",
+                "q": "He has not finished his homework ___.",
+                "options": ["yet", "already", "just", "since"],
+                "answer": 0,
+                "why": "في النفي تأتي yet في آخر الجملة."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إنك تسكن هنا منذ عام ٢٠١٦.",
+                "accept": ["I have lived here since 2016.", "I have lived here since two thousand and sixteen."],
+                "why": "I have lived here since 2016."
+            }
+        ],
+        "quiz_ids": []
+    }
+];
