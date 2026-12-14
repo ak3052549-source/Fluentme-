@@ -1017,8 +1017,8 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Where is the pharmacy?", options: ["next to the clinic", "in the clinic", "near the market", "in the mall"], answer: 0, why: "\"Next to the clinic.\"" },
     ],
     D53: [
-        { q: "How do you feel today?", options: ["much better", "worse", "the same", "tired"], answer: 0, why: "\"Much better, thank you.\"" },
-        { q: "Where did the tablets come from?", options: ["the pharmacy", "the clinic", "a friend", "the nurse"], answer: 0, why: "\"I got them from the pharmacy\"" },
+        { q: "How do you feel today?", options: ["much better", "ill", "the same", "tired"], answer: 0, why: "\"Much better, thank you.\"" },
+        { q: "Where did the tablets come from?", options: ["the pharmacy", "the hospital", "a friend", "the nurse"], answer: 0, why: "\"I got them from the pharmacy\"" },
         { q: "What is normal now?", options: ["the temperature and the blood pressure", "the cough", "the pain", "the dose"], answer: 0, why: "\"My temperature is normal too.\"" },
         { q: "How long should you keep resting?", options: ["one more week", "two days", "a month", "no more"], answer: 0, why: "\"Keep the rest for one more week\"" },
         { q: "When should you come back to the clinic?", options: ["only if it gets worse", "every week", "tomorrow", "in a month"], answer: 0, why: "\"Come back to the clinic only if it gets worse.\"" },
@@ -1076,7 +1076,7 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string }> = {
     D42: { a: 'أنت', b: 'البائع' },
     D43: { a: 'أنت', b: 'الزائر' },
     D44: { a: 'أنت', b: 'صديقك' },
-    D51: { a: 'أنت', b: 'موظف الاستقبال' },
-    D52: { a: 'أنت', b: 'الطبيب' },
+    D51: { a: 'أنت', b: 'موظف الاستقبال والطبيب' },
+    D52: { a: 'أنت', b: 'موظف الاستقبال والطبيب' },
     D53: { a: 'أنت', b: 'الطبيب' },
 };
