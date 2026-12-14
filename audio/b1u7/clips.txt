@@ -1,0 +1,290 @@
+# B1U7 clip list
+
+## words, slow then natural (voice Charon), 68 files
+public/wordaudio/B1U7-1-slow.mp3	battery
+public/wordaudio/B1U7-1-natural.mp3	battery
+public/wordaudio/B1U7-2-slow.mp3	keyboard
+public/wordaudio/B1U7-2-natural.mp3	keyboard
+public/wordaudio/B1U7-3-slow.mp3	software
+public/wordaudio/B1U7-3-natural.mp3	software
+public/wordaudio/B1U7-4-slow.mp3	signal
+public/wordaudio/B1U7-4-natural.mp3	signal
+public/wordaudio/B1U7-5-slow.mp3	file
+public/wordaudio/B1U7-5-natural.mp3	file
+public/wordaudio/B1U7-6-slow.mp3	update
+public/wordaudio/B1U7-6-natural.mp3	update
+public/wordaudio/B1U7-7-slow.mp3	version
+public/wordaudio/B1U7-7-natural.mp3	version
+public/wordaudio/B1U7-8-slow.mp3	robot
+public/wordaudio/B1U7-8-natural.mp3	robot
+public/wordaudio/B1U7-9-slow.mp3	smart
+public/wordaudio/B1U7-9-natural.mp3	smart
+public/wordaudio/B1U7-10-slow.mp3	tiny
+public/wordaudio/B1U7-10-natural.mp3	tiny
+public/wordaudio/B1U7-11-slow.mp3	powerful
+public/wordaudio/B1U7-11-natural.mp3	powerful
+public/wordaudio/B1U7-12-slow.mp3	laboratory
+public/wordaudio/B1U7-12-natural.mp3	laboratory
+public/wordaudio/B1U7-13-slow.mp3	technique
+public/wordaudio/B1U7-13-natural.mp3	technique
+public/wordaudio/B1U7-14-slow.mp3	engineering
+public/wordaudio/B1U7-14-natural.mp3	engineering
+public/wordaudio/B1U7-15-slow.mp3	production
+public/wordaudio/B1U7-15-natural.mp3	production
+public/wordaudio/B1U7-16-slow.mp3	development
+public/wordaudio/B1U7-16-natural.mp3	development
+public/wordaudio/B1U7-17-slow.mp3	scientific
+public/wordaudio/B1U7-17-natural.mp3	scientific
+public/wordaudio/B1U7-18-slow.mp3	measure
+public/wordaudio/B1U7-18-natural.mp3	measure
+public/wordaudio/B1U7-19-slow.mp3	weigh
+public/wordaudio/B1U7-19-natural.mp3	weigh
+public/wordaudio/B1U7-20-slow.mp3	explode
+public/wordaudio/B1U7-20-natural.mp3	explode
+public/wordaudio/B1U7-21-slow.mp3	fuel
+public/wordaudio/B1U7-21-natural.mp3	fuel
+public/wordaudio/B1U7-22-slow.mp3	pipe
+public/wordaudio/B1U7-22-natural.mp3	pipe
+public/wordaudio/B1U7-23-slow.mp3	goods
+public/wordaudio/B1U7-23-natural.mp3	goods
+public/wordaudio/B1U7-24-slow.mp3	attach
+public/wordaudio/B1U7-24-natural.mp3	attach
+public/wordaudio/B1U7-25-slow.mp3	fold
+public/wordaudio/B1U7-25-natural.mp3	fold
+public/wordaudio/B1U7-26-slow.mp3	hang
+public/wordaudio/B1U7-26-natural.mp3	hang
+public/wordaudio/B1U7-27-slow.mp3	press
+public/wordaudio/B1U7-27-natural.mp3	press
+public/wordaudio/B1U7-28-slow.mp3	roll
+public/wordaudio/B1U7-28-natural.mp3	roll
+public/wordaudio/B1U7-29-slow.mp3	chain
+public/wordaudio/B1U7-29-natural.mp3	chain
+public/wordaudio/B1U7-30-slow.mp3	pin
+public/wordaudio/B1U7-30-natural.mp3	pin
+public/wordaudio/B1U7-31-slow.mp3	tin
+public/wordaudio/B1U7-31-natural.mp3	tin
+public/wordaudio/B1U7-32-slow.mp3	mix
+public/wordaudio/B1U7-32-natural.mp3	mix
+public/wordaudio/B1U7-33-slow.mp3	pour
+public/wordaudio/B1U7-33-natural.mp3	pour
+public/wordaudio/B1U7-34-slow.mp3	smooth
+public/wordaudio/B1U7-34-natural.mp3	smooth
+
+## glosses (voice Orus), 34
+public/wordaudio/B1U7G-1-gloss.mp3	بطارية
+public/wordaudio/B1U7G-2-gloss.mp3	لوحة مفاتيح
+public/wordaudio/B1U7G-3-gloss.mp3	برمجيات
+public/wordaudio/B1U7G-4-gloss.mp3	إشارة
+public/wordaudio/B1U7G-5-gloss.mp3	ملف
+public/wordaudio/B1U7G-6-gloss.mp3	تحديث
+public/wordaudio/B1U7G-7-gloss.mp3	نسخة
+public/wordaudio/B1U7G-8-gloss.mp3	إنسان آلي
+public/wordaudio/B1U7G-9-gloss.mp3	ذكي
+public/wordaudio/B1U7G-10-gloss.mp3	صغير جدًا
+public/wordaudio/B1U7G-11-gloss.mp3	قوي
+public/wordaudio/B1U7G-12-gloss.mp3	مختبر
+public/wordaudio/B1U7G-13-gloss.mp3	تقنية
+public/wordaudio/B1U7G-14-gloss.mp3	هندسة
+public/wordaudio/B1U7G-15-gloss.mp3	إنتاج
+public/wordaudio/B1U7G-16-gloss.mp3	تطوير
+public/wordaudio/B1U7G-17-gloss.mp3	علمي
+public/wordaudio/B1U7G-18-gloss.mp3	يقيس
+public/wordaudio/B1U7G-19-gloss.mp3	يزن
+public/wordaudio/B1U7G-20-gloss.mp3	ينفجر
+public/wordaudio/B1U7G-21-gloss.mp3	وقود
+public/wordaudio/B1U7G-22-gloss.mp3	أنبوب
+public/wordaudio/B1U7G-23-gloss.mp3	بضائع
+public/wordaudio/B1U7G-24-gloss.mp3	يثبّت
+public/wordaudio/B1U7G-25-gloss.mp3	يطوي
+public/wordaudio/B1U7G-26-gloss.mp3	يعلّق
+public/wordaudio/B1U7G-27-gloss.mp3	يضغط
+public/wordaudio/B1U7G-28-gloss.mp3	يلفّ
+public/wordaudio/B1U7G-29-gloss.mp3	سلسلة
+public/wordaudio/B1U7G-30-gloss.mp3	دبوس
+public/wordaudio/B1U7G-31-gloss.mp3	علبة
+public/wordaudio/B1U7G-32-gloss.mp3	يخلط
+public/wordaudio/B1U7G-33-gloss.mp3	يسكب
+public/wordaudio/B1U7G-34-gloss.mp3	أملس
+
+## example sentences (voice Charon), 34
+public/wordaudio/B1U7S-1-sentence.mp3	My phone battery lasts two days.
+public/wordaudio/B1U7S-2-sentence.mp3	The keyboard on my laptop is broken.
+public/wordaudio/B1U7S-3-sentence.mp3	The software on this phone is old.
+public/wordaudio/B1U7S-4-sentence.mp3	There is no signal in this room.
+public/wordaudio/B1U7S-5-sentence.mp3	I sent you the file this morning.
+public/wordaudio/B1U7S-6-sentence.mp3	I installed the update last night.
+public/wordaudio/B1U7S-7-sentence.mp3	This is the new version of the app.
+public/wordaudio/B1U7S-8-sentence.mp3	A robot does this work in the factory.
+public/wordaudio/B1U7S-9-sentence.mp3	I want a smart watch that counts my steps.
+public/wordaudio/B1U7S-10-sentence.mp3	The flat is tiny, but I like it.
+public/wordaudio/B1U7S-11-sentence.mp3	My brother's car is powerful and very fast.
+public/wordaudio/B1U7S-12-sentence.mp3	The samples are tested in the laboratory.
+public/wordaudio/B1U7S-13-sentence.mp3	This technique saves a lot of time.
+public/wordaudio/B1U7S-14-sentence.mp3	She studies engineering at university.
+public/wordaudio/B1U7S-15-sentence.mp3	Production starts at seven every morning.
+public/wordaudio/B1U7S-16-sentence.mp3	The development of the app took a year.
+public/wordaudio/B1U7S-17-sentence.mp3	There is a scientific reason for it.
+public/wordaudio/B1U7S-18-sentence.mp3	Measure the table before you buy the cloth.
+public/wordaudio/B1U7S-19-sentence.mp3	Can you weigh this bag for me?
+public/wordaudio/B1U7S-20-sentence.mp3	The old battery can explode if it gets too hot.
+public/wordaudio/B1U7S-21-sentence.mp3	Fuel is expensive this year.
+public/wordaudio/B1U7S-22-sentence.mp3	Water is coming out of that pipe.
+public/wordaudio/B1U7S-23-sentence.mp3	The goods arrive on Monday.
+public/wordaudio/B1U7S-24-sentence.mp3	Attach the photo to the form.
+public/wordaudio/B1U7S-25-sentence.mp3	Fold the paper in half.
+public/wordaudio/B1U7S-26-sentence.mp3	Hang your coat behind the door.
+public/wordaudio/B1U7S-27-sentence.mp3	Press the green button to start.
+public/wordaudio/B1U7S-28-sentence.mp3	Roll the cable before you put it away.
+public/wordaudio/B1U7S-29-sentence.mp3	The gate is kept on a chain at night.
+public/wordaudio/B1U7S-30-sentence.mp3	I need a pin to hold these papers together.
+public/wordaudio/B1U7S-31-sentence.mp3	There is a tin of coffee in the cupboard.
+public/wordaudio/B1U7S-32-sentence.mp3	Mix the sugar with the butter.
+public/wordaudio/B1U7S-33-sentence.mp3	Pour the water slowly.
+public/wordaudio/B1U7S-34-sentence.mp3	The table is smooth and easy to clean.
+
+## dialogues (two voices, one file each)
+
+### D87 — 57 lines
+A: Is this the production hall?
+B: It is. Everything you see in this room is made here.
+A: Who works the machines?
+B: Six people. Most of the work is done by hand, but that arm is a robot.
+A: What is the robot used for?
+B: Small parts are picked up and put into boxes. It is quick and very exact.
+A: Is it a smart robot?
+B: It is. It stops if a hand is near it.
+A: Where are the parts made?
+B: The metal is cut in the next room and brought here on that chain.
+A: What are those tiny screws for?
+B: They are used in the small radios. They are made in the other room.
+A: Is that motor powerful?
+B: Very. It is the most powerful machine in the hall.
+A: Does the robot have a battery?
+B: Not this one. The small robot has a battery and it is charged at night.
+A: What is the long pipe for?
+B: Hot water is sent through it to the other building. It was put in ten years ago.
+A: Are the old pipes safe?
+B: They were replaced last year. A hot pipe can explode if the water is blocked.
+A: And this button?
+B: It is pressed only in an emergency. Nobody presses it for fun.
+A: Can I take a photo?
+B: You can, but you mustn't touch anything. The machines are hot.
+A: Do I have to wear these glasses?
+B: Everyone has to wear them in this hall. You don't have to wear them outside.
+A: Is there a laboratory here?
+B: A small one. The scientific work is done there, and new ideas are tested before anything is built.
+A: Who tests them?
+B: The engineering team. They measure the parts and weigh them, and the results are written in a file.
+A: A paper file?
+B: No, a computer file. The software was written by the team too.
+A: Is the software changed often?
+B: An update is sent to every machine at night. The new version is tested first.
+A: How long did it take to build the arm?
+B: The development took four years. The technique is old, but the arm is new.
+A: Is the factory old?
+B: The first hall was built in 1962. This one was added in 2015.
+A: Is there a signal in here? My phone says no.
+B: The walls are thick. The signal is weak in this hall.
+A: How many tins are filled in an hour?
+B: About two thousand. They are filled, closed and packed on that line.
+A: And the boxes?
+B: They are folded by hand at the end of the line.
+A: Do the goods go to shops here?
+B: Most are sent to shops in the north. Some are sold online.
+A: Does the factory use much fuel?
+B: The lorry does. The machines run on electricity.
+A: What is that smell?
+B: Paint. It is mixed in the next room and poured into these tins.
+A: The floor is very smooth.
+B: It is easy to clean.
+A: What is the rope for?
+B: It is used to pull the trolley. It is hung on that hook when it is not needed.
+A: Is the cover attached with screws?
+B: This part is attached with two screws and one small pin.
+A: Thank you. That was more interesting than I expected.
+
+### D88 — 34 lines
+A: The new coffee machine arrived this morning.
+B: Was it expensive?
+A: Not very. It was made in Italy, and it was half price.
+B: Is it working?
+A: No. Nothing happens when I press the button.
+B: Is the plug in properly?
+A: It is. The switch at the wall is on too.
+B: Then read the instructions. They must be in the box.
+A: Here. It is a small book in six languages, and it is for a different version.
+B: What does it say first?
+A: The tank is filled before it is switched on. Then the coffee is put in this part, and the lid is folded down.
+B: You don't have to press it twice. Once is enough.
+A: I pressed it twice. Nothing.
+B: Is the lid attached properly?
+A: I think so. There is a small pin here, and it is not pushed in.
+B: Push it in and press again.
+A: I did. Nothing. There is a tiny light near the button, and it is not on.
+B: Let me look. Ah, this part is broken. It was packed badly.
+A: So it must go back?
+B: It doesn't have to go back today. The shop has to be told first.
+A: I will call them. Do I have to keep the box?
+B: Yes. It mustn't be thrown away before they answer. It goes back in the box.
+A: I will find the file with the receipt.
+B: The instructions are in a file on their website too.
+A: What a waste. I wanted coffee.
+B: Let's mix it by hand. There is a tin of coffee in the cupboard.
+A: And a kettle. Fine.
+B: Pour the water slowly, and don't hang the cable over the sink.
+A: I won't. Should I roll it up after?
+B: Yes. The cable is rolled up and put in the drawer. That is how it is kept here.
+A: I have to write to them tonight. The keyboard on my laptop is half broken, so it takes an hour.
+B: Write in the morning. The shop is closed now.
+A: The old machine lasted eight years.
+B: And it was never repaired. The update was the only thing we ever did to it.
+
+### D89 — 48 lines
+A: Is this the repair cafe?
+B: It is. What have you brought?
+A: An old laptop. The keyboard doesn't work.
+B: Was it dropped?
+A: Once, last year. After that the keys were stuck.
+B: The software on it is fine. A new keyboard is fitted for about twenty pounds.
+A: And the old one?
+B: It is taken out and recycled.
+A: Can I call you about it later?
+B: There is no signal in this room. Write your number on this paper.
+A: Where does the rest of the laptop go?
+B: The metal is separated and the plastic is melted. Nothing is put in the ground here.
+A: Is that where old phones go too?
+B: Yes. Old phones are collected in every school in the city, and this cafe is part of a chain of five repair shops.
+A: What happens to the batteries?
+B: A small pin is pushed out first, and then the back is opened. A battery can explode if it is crushed, so the work is done by hand.
+A: I didn't know that.
+B: It is the reason we wear gloves. You mustn't open a battery at home.
+A: Do I have to pay for the repair?
+B: No. You don't have to pay anything. We are volunteers.
+A: Do you repair bikes too?
+B: Bikes, radios, lamps. The bikes wait outside on a chain.
+A: Can I help?
+B: You can. The tables are cleaned at four, and the tools are put back in the boxes.
+A: What is that machine by the wall?
+B: A small testing unit. It is used to measure a battery before it is kept.
+A: Is it dangerous?
+B: Not if it is used correctly. The technique is simple, and the scientific part is only reading the numbers.
+A: Is the water from that pipe clean?
+B: It is tested in the laboratory next door, and the batteries are weighed before they are stored.
+A: Someone told me the fuel from old cars is burnt here.
+B: Not here. That is done at the plant outside the city.
+A: Is the plant new?
+B: It was opened in 2019, and the development took six years.
+A: Who started it?
+B: Two engineering students. It started in a garage, with one table.
+A: So this is part of production?
+B: No. Nothing new is made here. These are repairs.
+A: Do you sell anything?
+B: No. Shops give us goods they cannot sell, and we repair them and give them away.
+A: It is a smart idea.
+B: It is. We fix what can be fixed.
+A: Is that drill powerful?
+B: Powerful enough. And the table is smooth, so small screws do not roll away.
+A: Could a robot do this work?
+B: A robot could, but the cafe has no money for one.
+A: So it is all done by hand?
+B: All of it. The gloves are hung by the door and the cable is rolled up at the end of the day.

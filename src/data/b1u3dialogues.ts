@@ -76,7 +76,7 @@ export const B1U3_DIALOGUES = [
             {"who": "B", "en": "Then he should ask a lawyer first. He will read the contract before your cousin signs it.", "ar": "إذن عليه أن يسأل محاميًا أولًا. سيقرأ العقد قبل أن يوقّع ابن عمك."},
             {"who": "A", "en": "He is an engineer. It is a good profession, but he knows nothing about trade.", "ar": "هو مهندس. إنها مهنة جيدة، لكنه لا يعرف شيئًا عن التجارة."},
             {"who": "B", "en": "I suggest starting small. Nobody teaches you this skill at school.", "ar": "أقترح أن يبدأ صغيرًا. لا أحد يعلّمك هذه المهارة في المدرسة."},
-            {"who": "A", "en": "He hopes to be rich in a year.", "ar": "هو يأمل أن يصبح غنيًا في سنة."},
+            {"who": "A", "en": "He hopes to be rich in a year.", "ar": "هو يأمل أن يصبح غنيًا في سَنَة."},
             {"who": "B", "en": "Everyone does. I expected to lose money at the start.", "ar": "الكل يأمل ذلك. توقّعت أن أخسر المال في البداية."},
             {"who": "A", "en": "Did you?", "ar": "هل خسرت؟"},
             {"who": "B", "en": "I did. Now I manage the accounts myself. One day I will employ someone to help.", "ar": "نعم. الآن أدير الحسابات بنفسي. يومًا ما سأوظّف من يساعدني."}

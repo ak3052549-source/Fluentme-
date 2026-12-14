@@ -6029,7 +6029,7 @@ export const CORE: any = {
         {
             "en": "Where is the bathroom?",
             "ar": "أين الحمّام؟",
-            "when_ar": "في مطعم أو مكان عام",
+            "when_ar": "في مطعم أو مكان عَامّ",
             "unit": "U5",
             "src": "added"
         },
@@ -7316,7 +7316,7 @@ export const CORE: any = {
                 {
                     "who": "A",
                     "en": "Yes, all of them.",
-                    "ar": "نعم، كلها كتب."
+                    "ar": "نعم، كلها كُتُب."
                 },
                 {
                     "who": "B",
@@ -7925,7 +7925,7 @@ export const CORE: any = {
             "id": "D41",
             "title_ar": "تستعير شاحن هاتف",
             "title_en": "Borrowing a phone charger",
-            "scene_ar": "في مكان عام. فرغ شحن هاتفك وتستعير شاحنًا من أحدهم.",
+            "scene_ar": "في مكان عَامّ. فرغ شحن هاتفك وتستعير شاحنًا من أحدهم.",
             "book_ref": "added",
             "lines": [
                 {
@@ -8198,7 +8198,7 @@ export const CORE: any = {
             "type": "idiom",
             "ex_en": "The situation got out of hand.",
             "ex_ar": "خرج الموقف عن السيطرة.",
-            "when_ar": "عند تدهور موقف"
+            "when_ar": "عند تدهور مَوْقِف"
         },
         {
             "en": "bite the bullet",
@@ -8294,7 +8294,7 @@ export const CORE: any = {
             "type": "common",
             "ex_en": "It doesn't matter, we can fix it.",
             "ex_ar": "لا يهم، يمكننا إصلاحه.",
-            "when_ar": "لتخفيف موقف"
+            "when_ar": "لتخفيف مَوْقِف"
         },
         {
             "en": "that makes sense",
@@ -8746,10 +8746,10 @@ export const CORE: any = {
             "type": "w2m",
             "prompt": "back",
             "options": [
-                "ظهر",
+                "ظَهْر",
                 "رأس",
                 "يد",
-                "سن"
+                "سِنّ"
             ],
             "answer": 0,
             "why_ar": "back الظهر، head الرأس."
@@ -8777,7 +8777,7 @@ export const CORE: any = {
                 "دواء",
                 "طبيب",
                 "صيدلية",
-                "ألم"
+                "أَلَم"
             ],
             "answer": 0,
             "why_ar": "medicine دواء، doctor طبيب."

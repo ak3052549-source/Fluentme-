@@ -86,7 +86,7 @@ export const B1U5_DIALOGUES = [
         {
             "who": "B",
             "en": "No, the professor leads the department. He has been here for twenty years.",
-            "ar": "لا، الأستاذ الجامعي يرأس القسم. هو هنا منذ عشرين سنة."
+            "ar": "لا، الأستاذ الجامعي يرأس القسم. هو هنا منذ عشرين سَنَة."
         },
         {
             "who": "A",

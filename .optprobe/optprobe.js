@@ -440,7 +440,7 @@ var CORE = {
 			"block": "A",
 			"family": "",
 			"title_ar": "توكيد الصفة وربط صفتين",
-			"title_en": "very + adjective; and / but",
+			"title_en": "very + adjective: and / but",
 			"book_ref": "",
 			"rule_ar": "very تأتي قبل الصفة: very tired. و and تجمع صفتين متوافقتين، و but تفصل بين صفتين متعارضتين: tired but happy.",
 			"forms": [
@@ -4313,7 +4313,7 @@ var CORE = {
 			"block": "C",
 			"family": "G6",
 			"title_ar": "like و would like",
-			"title_en": "like / love / hate + -ing; would like",
+			"title_en": "like / love / hate + -ing: would like",
 			"book_ref": "",
 			"rule_ar": "بعد like و love و hate يأتي اسم أو فعل مع ing: I like tea، و I like reading. و would like للطلب: I would like some water.",
 			"forms": [
@@ -5824,7 +5824,7 @@ var CORE = {
 		{
 			"en": "Where is the bathroom?",
 			"ar": "أين الحمّام؟",
-			"when_ar": "في مطعم أو مكان عام",
+			"when_ar": "في مطعم أو مكان عَامّ",
 			"unit": "U5",
 			"src": "added"
 		},
@@ -7111,7 +7111,7 @@ var CORE = {
 				{
 					"who": "A",
 					"en": "Yes, all of them.",
-					"ar": "نعم، كلها كتب."
+					"ar": "نعم، كلها كُتُب."
 				},
 				{
 					"who": "B",
@@ -7720,7 +7720,7 @@ var CORE = {
 			"id": "D41",
 			"title_ar": "تستعير شاحن هاتف",
 			"title_en": "Borrowing a phone charger",
-			"scene_ar": "في مكان عام. فرغ شحن هاتفك وتستعير شاحنًا من أحدهم.",
+			"scene_ar": "في مكان عَامّ. فرغ شحن هاتفك وتستعير شاحنًا من أحدهم.",
 			"book_ref": "added",
 			"lines": [
 				{
@@ -7993,7 +7993,7 @@ var CORE = {
 			"type": "idiom",
 			"ex_en": "The situation got out of hand.",
 			"ex_ar": "خرج الموقف عن السيطرة.",
-			"when_ar": "عند تدهور موقف"
+			"when_ar": "عند تدهور مَوْقِف"
 		},
 		{
 			"en": "bite the bullet",
@@ -8089,7 +8089,7 @@ var CORE = {
 			"type": "common",
 			"ex_en": "It doesn't matter, we can fix it.",
 			"ex_ar": "لا يهم، يمكننا إصلاحه.",
-			"when_ar": "لتخفيف موقف"
+			"when_ar": "لتخفيف مَوْقِف"
 		},
 		{
 			"en": "that makes sense",
@@ -8541,10 +8541,10 @@ var CORE = {
 			"type": "w2m",
 			"prompt": "back",
 			"options": [
-				"ظهر",
+				"ظَهْر",
 				"رأس",
 				"يد",
-				"سن"
+				"سِنّ"
 			],
 			"answer": 0,
 			"why_ar": "back الظهر، head الرأس."
@@ -8572,7 +8572,7 @@ var CORE = {
 				"دواء",
 				"طبيب",
 				"صيدلية",
-				"ألم"
+				"أَلَم"
 			],
 			"answer": 0,
 			"why_ar": "medicine دواء، doctor طبيب."
@@ -12293,7 +12293,7 @@ var TOPIC_WORDS = [
 		"unit": null,
 		"topic": "T23",
 		"en": "lesson",
-		"ar": "درس",
+		"ar": "دَرْس",
 		"pos": "اسم",
 		"ex_en": "The lesson is easy today.",
 		"ex_ar": "الدرس سهل اليوم.",
@@ -14188,7 +14188,7 @@ var TOPIC_WORDS = [
 		"ar": "كثير",
 		"pos": "صفة",
 		"ex_en": "I have many books.",
-		"ex_ar": "لدي كتب كثيرة.",
+		"ex_ar": "لدي كُتُب كثيرة.",
 		"src": "added"
 	},
 	{
@@ -14966,10 +14966,10 @@ var U2 = [
 		"id": "U2-11",
 		"unit": "U2",
 		"en": "grandfather",
-		"ar": "جد",
+		"ar": "جَدّ",
 		"pos": "اسم",
 		"ex_en": "His grandfather is eighty.",
-		"ex_ar": "جدي عمره ثمانون سنة.",
+		"ex_ar": "جدي عمره ثمانون سَنَة.",
 		"src": "book p18",
 		"section": "U2S2"
 	},
@@ -15168,10 +15168,10 @@ var U3 = [
 		"id": "U3-13",
 		"unit": "U3",
 		"en": "year",
-		"ar": "سنة",
+		"ar": "سَنَة",
 		"pos": "اسم",
 		"ex_en": "We go to the sea every year.",
-		"ex_ar": "نذهب إلى مصر كل سنة.",
+		"ex_ar": "نذهب إلى مصر كل سَنَة.",
 		"src": "book p10",
 		"section": "U3S2"
 	},
@@ -16007,7 +16007,7 @@ var U7 = [
 		"id": "U7-5",
 		"unit": "U7",
 		"en": "tooth",
-		"ar": "سن",
+		"ar": "سِنّ",
 		"pos": "اسم",
 		"ex_en": "My tooth hurts.",
 		"ex_ar": "عندي ألم في الأسنان.",
@@ -16018,7 +16018,7 @@ var U7 = [
 		"id": "U7-6",
 		"unit": "U7",
 		"en": "back",
-		"ar": "ظهر",
+		"ar": "ظَهْر",
 		"pos": "اسم",
 		"ex_en": "My back hurts after work.",
 		"ex_ar": "ظهري يؤلمني بعد العمل.",
@@ -16040,7 +16040,7 @@ var U7 = [
 		"id": "U7-8",
 		"unit": "U7",
 		"en": "pain",
-		"ar": "ألم",
+		"ar": "أَلَم",
 		"pos": "اسم",
 		"ex_en": "I have a pain in my leg.",
 		"ex_ar": "عندي ألم في ساقي.",
@@ -20959,8 +20959,8 @@ var A2U6_PATTERNS = [
 		"id": "A2U6-P4",
 		"unit": "A2U6",
 		"en": "Where is the bus stop?",
-		"ar": "أين موقف الأتوبيس؟",
-		"when_ar": "تسأل عن الموقف",
+		"ar": "أين مَوْقِف الأتوبيس؟",
+		"when_ar": "تسأل عن الْمَوْقِف",
 		"src": "added"
 	},
 	{
@@ -22260,7 +22260,7 @@ var A2U8 = [
 		"ar": "صالة رياضة",
 		"pos": "اسم",
 		"ex_en": "The gym class is weekly.",
-		"ex_ar": "درس الصالة الرياضية أسبوعي.",
+		"ex_ar": "دَرْس الصالة الرياضية أسبوعي.",
 		"text": "D67",
 		"group": "المواعيد الشخصية",
 		"src": "added",
@@ -22273,7 +22273,7 @@ var A2U8 = [
 		"ar": "أسبوعي",
 		"pos": "صفة",
 		"ex_en": "I have a weekly class.",
-		"ex_ar": "لديّ درس أسبوعي.",
+		"ex_ar": "لديّ دَرْس أسبوعي.",
 		"text": "D67",
 		"group": "المواعيد الشخصية",
 		"src": "added",
@@ -23729,7 +23729,7 @@ var A2U5_GRAMMAR = [{
 		},
 		{
 			"kind": "choice",
-			"q": "How ___ is the soup? — Twelve pounds.",
+			"q": "How ___ is the soup? Twelve pounds.",
 			"options": [
 				"much",
 				"many",
@@ -25106,7 +25106,7 @@ var A2U8_GRAMMAR = [{
 			"kind": "fix",
 			"wrong": "I going to arrange an appointment.",
 			"accept": ["I am going to arrange an appointment."],
-			"why": "going to لا تأتي وحدها؛ تحتاج am أو is أو are قبلها."
+			"why": "going to لا تأتي وحدها، بل تحتاج am أو is أو are قبلها."
 		},
 		{
 			"kind": "order",
@@ -25412,7 +25412,7 @@ var A2U8_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "That is a lot, and the venue is far. The gym class is weekly, the gallery visit is monthly, and the concert is annual, so this week is unusual.",
-				"ar": "هذا كثير، والمكان بعيد. درس الصالة أسبوعي، وزيارة صالة العرض شهرية، والحفل الموسيقي سنوي، فهذا الأسبوع غير معتاد."
+				"ar": "هذا كثير، والمكان بعيد. دَرْس الصالة أسبوعي، وزيارة صالة العرض شهرية، والحفل الموسيقي سنوي، فهذا الأسبوع غير معتاد."
 			},
 			{
 				"who": "A",
@@ -26037,7 +26037,7 @@ var B1U1_PATTERNS = [
 		"unit": "B1U1",
 		"frame": "I have + past participle + since + point in time.",
 		"en": "I have worked here since 2019.",
-		"ar": "أعمل هنا منذ عام ٢٠١٩.",
+		"ar": "أعمل هنا منذ عَام ٢٠١٩.",
 		"when_ar": "تذكر بداية ممتدة إلى الآن",
 		"src": "added"
 	},
@@ -26288,7 +26288,7 @@ var B1U1_GRAMMAR = [{
 		},
 		{
 			"kind": "say",
-			"prompt_ar": "تقول إنك تسكن هنا منذ عام ٢٠١٦.",
+			"prompt_ar": "تقول إنك تسكن هنا منذ عَام ٢٠١٦.",
 			"accept": ["I have lived here since 2016.", "I have lived here since two thousand and sixteen."],
 			"why": "I have lived here since 2016."
 		}
@@ -26441,7 +26441,7 @@ var B1U1_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "I started in 2019. I have known this street for ages.",
-				"ar": "بدأت عام ٢٠١٩. أعرف هذا الشارع منذ سنوات طويلة."
+				"ar": "بدأت عَام ٢٠١٩. أعرف هذا الشارع منذ سنوات طويلة."
 			},
 			{
 				"who": "A",
@@ -26984,7 +26984,7 @@ var B1U2 = [
 		"ar": "ينتقل",
 		"pos": "فعل",
 		"ex_en": "We moved here in 2015.",
-		"ex_ar": "انتقلنا إلى هنا عام ٢٠١٥.",
+		"ex_ar": "انتقلنا إلى هنا عَام ٢٠١٥.",
 		"text": "D73",
 		"group": "مراحل الحياة",
 		"src": "added",
@@ -27265,7 +27265,7 @@ var B1U2_PATTERNS = [
 		"frame": "People used to + verb, but they do not any more.",
 		"en": "People used to write letters.",
 		"ar": "كان الناس يكتبون الرسائل.",
-		"when_ar": "تحكي عن تغيّر عام",
+		"when_ar": "تحكي عن تغيّر عَامّ",
 		"src": "added"
 	},
 	{
@@ -27671,7 +27671,7 @@ var B1U2_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "In 1998, in a factory. I earned little at first.",
-				"ar": "عام ١٩٩٨، في مصنع. كنت أكسب قليلًا في البداية."
+				"ar": "عَام ١٩٩٨، في مصنع. كنت أكسب قليلًا في البداية."
 			},
 			{
 				"who": "A",
@@ -27691,7 +27691,7 @@ var B1U2_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "In 2005. Our marriage has been happy.",
-				"ar": "عام ٢٠٠٥. كان زواجنا سعيدًا."
+				"ar": "عَام ٢٠٠٥. كان زواجنا سعيدًا."
 			},
 			{
 				"who": "A",
@@ -27701,7 +27701,7 @@ var B1U2_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Twice. We moved here in 2015.",
-				"ar": "مرتين. انتقلنا إلى هنا عام ٢٠١٥."
+				"ar": "مرتين. انتقلنا إلى هنا عَام ٢٠١٥."
 			},
 			{
 				"who": "A",
@@ -28196,7 +28196,7 @@ var B1U3 = [
 		"ar": "ضريبة",
 		"pos": "اسم",
 		"ex_en": "I pay tax every year.",
-		"ex_ar": "أدفع الضريبة كل عام.",
+		"ex_ar": "أدفع الضريبة كل عَام.",
 		"text": "D75",
 		"group": "الفلوس والسوق",
 		"src": "added",
@@ -28245,7 +28245,7 @@ var B1U3 = [
 		"id": "B1U3-29",
 		"unit": "B1U3",
 		"en": "market",
-		"ar": "سوق",
+		"ar": "سُوق",
 		"pos": "اسم",
 		"ex_en": "The market opens at eight.",
 		"ex_ar": "يفتح السوق في الثامنة.",
@@ -28917,7 +28917,7 @@ var B1U3_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "He hopes to be rich in a year.",
-				"ar": "هو يأمل أن يصبح غنيًا في سنة."
+				"ar": "هو يأمل أن يصبح غنيًا في سَنَة."
 			},
 			{
 				"who": "B",
@@ -29351,10 +29351,10 @@ var B1U4 = [
 		"id": "B1U4-24",
 		"unit": "B1U4",
 		"en": "backpack",
-		"ar": "حقيبة ظهر",
+		"ar": "حقيبة ظَهْر",
 		"pos": "اسم",
 		"ex_en": "My backpack is small, so it goes with me.",
-		"ex_ar": "حقيبة ظهري صغيرة، لذلك تصعد معي.",
+		"ex_ar": "حقيبة ظَهْري صغيرة، لذلك تصعد معي.",
 		"text": "D78",
 		"group": "الإقامة والأماكن",
 		"src": "added",
@@ -29468,10 +29468,10 @@ var B1U4 = [
 		"id": "B1U4-33",
 		"unit": "B1U4",
 		"en": "contract",
-		"ar": "عقد",
+		"ar": "عَقْد",
 		"pos": "اسم",
 		"ex_en": "I signed the contract for one year.",
-		"ex_ar": "وقّعت العقد لمدة سنة.",
+		"ex_ar": "وقّعت العقد لمدة سَنَة.",
 		"text": "D79",
 		"group": "الخدمات والورق",
 		"src": "added",
@@ -29541,7 +29541,7 @@ var B1U4_PATTERNS = [
 		"unit": "B1U4",
 		"frame": "I have been + -ing + for + مدة.",
 		"en": "I have been saving for a year.",
-		"ar": "أوفّر منذ سنة.",
+		"ar": "أوفّر منذ سَنَة.",
 		"when_ar": "مدة كاملة",
 		"src": "added"
 	},
@@ -30338,7 +30338,7 @@ var B1U5 = [
 		"ar": "موضوع",
 		"pos": "اسم",
 		"ex_en": "Today's lesson is about volcanoes, so the topic is volcanoes.",
-		"ex_ar": "درس اليوم عن البراكين، فالموضوع هو البراكين.",
+		"ex_ar": "دَرْس اليوم عن البراكين، فالموضوع هو البراكين.",
 		"text": "D81",
 		"group": "في الصف",
 		"src": "added",
@@ -31875,7 +31875,7 @@ var B1U6_GRAMMAR = [{
 			"kind": "fix",
 			"wrong": "It was so confusing timetable.",
 			"accept": ["It was such a confusing timetable."],
-			"why": "so لا تأتي قبل اسم؛ مع الاسم المفرد نقول such a."
+			"why": "so لا تأتي قبل اسم، ومع الاسم المفرد نقول such a."
 		},
 		{
 			"kind": "order",
@@ -31987,7 +31987,7 @@ var B1U5_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "No, the professor leads the department. He has been here for twenty years.",
-				"ar": "لا، الأستاذ الجامعي يرأس القسم. هو هنا منذ عشرين سنة."
+				"ar": "لا، الأستاذ الجامعي يرأس القسم. هو هنا منذ عشرين سَنَة."
 			},
 			{
 				"who": "A",
@@ -33020,6 +33020,1488 @@ var B1U6_DIALOGUES = [
 		]
 	}
 ];
+// src/data/b1u7.ts
+var B1U7 = [
+	{
+		"id": "B1U7-1",
+		"unit": "B1U7",
+		"en": "battery",
+		"ar": "بطارية",
+		"pos": "اسم",
+		"ex_en": "My phone battery lasts two days.",
+		"ex_ar": "بطارية هاتفي تبقى يومين.",
+		"text": "D87",
+		"group": "الأجهزة",
+		"src": "added",
+		"section": "B1U7S1"
+	},
+	{
+		"id": "B1U7-2",
+		"unit": "B1U7",
+		"en": "keyboard",
+		"ar": "لوحة مفاتيح",
+		"pos": "اسم",
+		"ex_en": "The keyboard on my laptop is broken.",
+		"ex_ar": "لوحة مفاتيح حاسوبي مكسورة.",
+		"text": "D89",
+		"group": "الأجهزة",
+		"src": "added",
+		"section": "B1U7S1"
+	},
+	{
+		"id": "B1U7-3",
+		"unit": "B1U7",
+		"en": "software",
+		"ar": "برمجيات",
+		"pos": "اسم",
+		"ex_en": "The software on this phone is old.",
+		"ex_ar": "برمجيات هذا الهاتف قديمة.",
+		"text": "D89",
+		"group": "الأجهزة",
+		"src": "added",
+		"section": "B1U7S1"
+	},
+	{
+		"id": "B1U7-4",
+		"unit": "B1U7",
+		"en": "signal",
+		"ar": "إشارة",
+		"pos": "اسم",
+		"ex_en": "There is no signal in this room.",
+		"ex_ar": "لا توجد إشارة في هذه الغرفة.",
+		"text": "D87",
+		"group": "الأجهزة",
+		"src": "added",
+		"section": "B1U7S1"
+	},
+	{
+		"id": "B1U7-5",
+		"unit": "B1U7",
+		"en": "file",
+		"ar": "ملف",
+		"pos": "اسم",
+		"ex_en": "I sent you the file this morning.",
+		"ex_ar": "أرسلت لك الملف هذا الصباح.",
+		"text": "D87",
+		"group": "الأجهزة",
+		"src": "added",
+		"section": "B1U7S1"
+	},
+	{
+		"id": "B1U7-6",
+		"unit": "B1U7",
+		"en": "update",
+		"ar": "تحديث",
+		"pos": "اسم",
+		"ex_en": "I installed the update last night.",
+		"ex_ar": "ثبّتت التحديث ليلة أمس.",
+		"text": "D88",
+		"group": "الأجهزة",
+		"src": "added",
+		"section": "B1U7S1"
+	},
+	{
+		"id": "B1U7-7",
+		"unit": "B1U7",
+		"en": "version",
+		"ar": "نسخة",
+		"pos": "اسم",
+		"ex_en": "This is the new version of the app.",
+		"ex_ar": "هذه النسخة الجديدة من التطبيق.",
+		"text": "D87",
+		"group": "الأجهزة",
+		"src": "added",
+		"section": "B1U7S1"
+	},
+	{
+		"id": "B1U7-8",
+		"unit": "B1U7",
+		"en": "robot",
+		"ar": "إنسان آلي",
+		"pos": "اسم",
+		"ex_en": "A robot does this work in the factory.",
+		"ex_ar": "إنسان آلي يقوم بهذا العمل في المصنع.",
+		"text": "D87",
+		"group": "الأجهزة",
+		"src": "added",
+		"section": "B1U7S1"
+	},
+	{
+		"id": "B1U7-9",
+		"unit": "B1U7",
+		"en": "smart",
+		"ar": "ذكي",
+		"pos": "صفة",
+		"ex_en": "I want a smart watch that counts my steps.",
+		"ex_ar": "أريد ساعة ذكية تحسب خطواتي.",
+		"text": "D87",
+		"group": "الأجهزة",
+		"src": "added",
+		"section": "B1U7S1"
+	},
+	{
+		"id": "B1U7-10",
+		"unit": "B1U7",
+		"en": "tiny",
+		"ar": "صغير جدًا",
+		"pos": "صفة",
+		"ex_en": "The flat is tiny, but I like it.",
+		"ex_ar": "الشقة صغيرة جدًا، لكني أحبها.",
+		"text": "D88",
+		"group": "الأجهزة",
+		"src": "added",
+		"section": "B1U7S1"
+	},
+	{
+		"id": "B1U7-11",
+		"unit": "B1U7",
+		"en": "powerful",
+		"ar": "قوي",
+		"pos": "صفة",
+		"ex_en": "My brother's car is powerful and very fast.",
+		"ex_ar": "سيارة أخي قوية وسريعة جدًا.",
+		"text": "D89",
+		"group": "الأجهزة",
+		"src": "added",
+		"section": "B1U7S1"
+	},
+	{
+		"id": "B1U7-12",
+		"unit": "B1U7",
+		"en": "laboratory",
+		"ar": "مُخْتَبَر",
+		"pos": "اسم",
+		"ex_en": "The samples are tested in the laboratory.",
+		"ex_ar": "تُفحص العينات في المختبر.",
+		"text": "D87",
+		"group": "في المصنع والمختبر",
+		"src": "added",
+		"section": "B1U7S2"
+	},
+	{
+		"id": "B1U7-13",
+		"unit": "B1U7",
+		"en": "technique",
+		"ar": "تقنية",
+		"pos": "اسم",
+		"ex_en": "This technique saves a lot of time.",
+		"ex_ar": "هذه التقنية توفر وقتًا كثيرًا.",
+		"text": "D87",
+		"group": "في المصنع والمختبر",
+		"src": "added",
+		"section": "B1U7S2"
+	},
+	{
+		"id": "B1U7-14",
+		"unit": "B1U7",
+		"en": "engineering",
+		"ar": "هندسة",
+		"pos": "اسم",
+		"ex_en": "She studies engineering at university.",
+		"ex_ar": "هي تدرس الهندسة في الجامعة.",
+		"text": "D87",
+		"group": "في المصنع والمختبر",
+		"src": "added",
+		"section": "B1U7S2"
+	},
+	{
+		"id": "B1U7-15",
+		"unit": "B1U7",
+		"en": "production",
+		"ar": "إنتاج",
+		"pos": "اسم",
+		"ex_en": "Production starts at seven every morning.",
+		"ex_ar": "الإنتاج يبدأ في السابعة كل صباح.",
+		"text": "D87",
+		"group": "في المصنع والمختبر",
+		"src": "added",
+		"section": "B1U7S2"
+	},
+	{
+		"id": "B1U7-16",
+		"unit": "B1U7",
+		"en": "development",
+		"ar": "تطوير",
+		"pos": "اسم",
+		"ex_en": "The development of the app took a year.",
+		"ex_ar": "استغرق تطوير التطبيق سَنَة.",
+		"text": "D87",
+		"group": "في المصنع والمختبر",
+		"src": "added",
+		"section": "B1U7S2"
+	},
+	{
+		"id": "B1U7-17",
+		"unit": "B1U7",
+		"en": "scientific",
+		"ar": "علمي",
+		"pos": "صفة",
+		"ex_en": "There is a scientific reason for it.",
+		"ex_ar": "هناك سبب علمي لذلك.",
+		"text": "D87",
+		"group": "في المصنع والمختبر",
+		"src": "added",
+		"section": "B1U7S2"
+	},
+	{
+		"id": "B1U7-18",
+		"unit": "B1U7",
+		"en": "measure",
+		"ar": "يقيس",
+		"pos": "فعل",
+		"ex_en": "Measure the table before you buy the cloth.",
+		"ex_ar": "قِس الطاولة قبل أن تشتري القماش.",
+		"text": "D89",
+		"group": "في المصنع والمختبر",
+		"src": "added",
+		"section": "B1U7S2"
+	},
+	{
+		"id": "B1U7-19",
+		"unit": "B1U7",
+		"en": "weigh",
+		"ar": "يزن",
+		"pos": "فعل",
+		"ex_en": "Can you weigh this bag for me?",
+		"ex_ar": "هل يمكنك أن تزن هذه الحقيبة لي؟",
+		"text": "D87",
+		"group": "في المصنع والمختبر",
+		"src": "added",
+		"section": "B1U7S2"
+	},
+	{
+		"id": "B1U7-20",
+		"unit": "B1U7",
+		"en": "explode",
+		"ar": "ينفجر",
+		"pos": "فعل",
+		"ex_en": "The old battery can explode if it gets too hot.",
+		"ex_ar": "البطارية القديمة قد تنفجر إذا سخنت كثيرًا.",
+		"text": "D89",
+		"group": "في المصنع والمختبر",
+		"src": "added",
+		"section": "B1U7S2"
+	},
+	{
+		"id": "B1U7-21",
+		"unit": "B1U7",
+		"en": "fuel",
+		"ar": "وقود",
+		"pos": "اسم",
+		"ex_en": "Fuel is expensive this year.",
+		"ex_ar": "الوقود غالٍ هذا العام.",
+		"text": "D87",
+		"group": "في المصنع والمختبر",
+		"src": "added",
+		"section": "B1U7S2"
+	},
+	{
+		"id": "B1U7-22",
+		"unit": "B1U7",
+		"en": "pipe",
+		"ar": "أنبوب",
+		"pos": "اسم",
+		"ex_en": "Water is coming out of that pipe.",
+		"ex_ar": "الماء يخرج من ذلك الأنبوب.",
+		"text": "D87",
+		"group": "في المصنع والمختبر",
+		"src": "added",
+		"section": "B1U7S2"
+	},
+	{
+		"id": "B1U7-23",
+		"unit": "B1U7",
+		"en": "goods",
+		"ar": "بضائع",
+		"pos": "اسم",
+		"ex_en": "The goods arrive on Monday.",
+		"ex_ar": "تصل البضائع يوم الاثنين.",
+		"text": "D87",
+		"group": "في المصنع والمختبر",
+		"src": "added",
+		"section": "B1U7S2"
+	},
+	{
+		"id": "B1U7-24",
+		"unit": "B1U7",
+		"en": "attach",
+		"ar": "يثبّت",
+		"pos": "فعل",
+		"ex_en": "Attach the photo to the form.",
+		"ex_ar": "ثبّت الصورة على النموذج.",
+		"text": "D88",
+		"group": "الأدوات والأجزاء",
+		"src": "added",
+		"section": "B1U7S3"
+	},
+	{
+		"id": "B1U7-25",
+		"unit": "B1U7",
+		"en": "fold",
+		"ar": "يطوي",
+		"pos": "فعل",
+		"ex_en": "Fold the paper in half.",
+		"ex_ar": "اطوِ الورقة من النصف.",
+		"text": "D88",
+		"group": "الأدوات والأجزاء",
+		"src": "added",
+		"section": "B1U7S3"
+	},
+	{
+		"id": "B1U7-26",
+		"unit": "B1U7",
+		"en": "hang",
+		"ar": "يعلّق",
+		"pos": "فعل",
+		"ex_en": "Hang your coat behind the door.",
+		"ex_ar": "علّق معطفك خلف الباب.",
+		"text": "D89",
+		"group": "الأدوات والأجزاء",
+		"src": "added",
+		"section": "B1U7S3"
+	},
+	{
+		"id": "B1U7-27",
+		"unit": "B1U7",
+		"en": "press",
+		"ar": "يضغط",
+		"pos": "فعل",
+		"ex_en": "Press the green button to start.",
+		"ex_ar": "اضغط الزر الأخضر للبدء.",
+		"text": "D88",
+		"group": "الأدوات والأجزاء",
+		"src": "added",
+		"section": "B1U7S3"
+	},
+	{
+		"id": "B1U7-28",
+		"unit": "B1U7",
+		"en": "roll",
+		"ar": "يلفّ",
+		"pos": "فعل",
+		"ex_en": "Roll the cable before you put it away.",
+		"ex_ar": "لفّ الكابل قبل أن تضعه جانبًا.",
+		"text": "D88",
+		"group": "الأدوات والأجزاء",
+		"src": "added",
+		"section": "B1U7S3"
+	},
+	{
+		"id": "B1U7-29",
+		"unit": "B1U7",
+		"en": "chain",
+		"ar": "سلسلة",
+		"pos": "اسم",
+		"ex_en": "The gate is kept on a chain at night.",
+		"ex_ar": "البوابة تُربط بسلسلة في الليل.",
+		"text": "D89",
+		"group": "الأدوات والأجزاء",
+		"src": "added",
+		"section": "B1U7S3"
+	},
+	{
+		"id": "B1U7-30",
+		"unit": "B1U7",
+		"en": "pin",
+		"ar": "دبوس",
+		"pos": "اسم",
+		"ex_en": "I need a pin to hold these papers together.",
+		"ex_ar": "أحتاج دبوسًا ليمسك هذه الأوراق معًا.",
+		"text": "D89",
+		"group": "الأدوات والأجزاء",
+		"src": "added",
+		"section": "B1U7S3"
+	},
+	{
+		"id": "B1U7-31",
+		"unit": "B1U7",
+		"en": "tin",
+		"ar": "علبة",
+		"pos": "اسم",
+		"ex_en": "There is a tin of coffee in the cupboard.",
+		"ex_ar": "هناك علبة قهوة في الخزانة.",
+		"text": "D88",
+		"group": "الأدوات والأجزاء",
+		"src": "added",
+		"section": "B1U7S3"
+	},
+	{
+		"id": "B1U7-32",
+		"unit": "B1U7",
+		"en": "mix",
+		"ar": "يخلط",
+		"pos": "فعل",
+		"ex_en": "Mix the sugar with the butter.",
+		"ex_ar": "اخلط السكر بالزبدة.",
+		"text": "D88",
+		"group": "الأدوات والأجزاء",
+		"src": "added",
+		"section": "B1U7S3"
+	},
+	{
+		"id": "B1U7-33",
+		"unit": "B1U7",
+		"en": "pour",
+		"ar": "يسكب",
+		"pos": "فعل",
+		"ex_en": "Pour the water slowly.",
+		"ex_ar": "اسكب الماء ببطء.",
+		"text": "D88",
+		"group": "الأدوات والأجزاء",
+		"src": "added",
+		"section": "B1U7S3"
+	},
+	{
+		"id": "B1U7-34",
+		"unit": "B1U7",
+		"en": "smooth",
+		"ar": "أملس",
+		"pos": "صفة",
+		"ex_en": "The table is smooth and easy to clean.",
+		"ex_ar": "الطاولة ملساء وسهلة التنظيف.",
+		"text": "D89",
+		"group": "الأدوات والأجزاء",
+		"src": "added",
+		"section": "B1U7S3"
+	}
+];
+var B1U7_PATTERNS = [
+	{
+		"id": "B1U7-P1",
+		"unit": "B1U7",
+		"frame": "is/are + التصريف الثالث",
+		"en": "The parts are made in this room.",
+		"ar": "الأجزاء تُصنع في هذه الغرفة.",
+		"when_ar": "حين تتحدث عن شيء يُفعل بكثرة",
+		"src": "added"
+	},
+	{
+		"id": "B1U7-P2",
+		"unit": "B1U7",
+		"frame": "was/were + التصريف الثالث",
+		"en": "The first hall was built in 1962.",
+		"ar": "بُني أول قاعة سَنَة 1962.",
+		"when_ar": "حين تتحدث عن شيء فُعل في الماضي",
+		"src": "added"
+	},
+	{
+		"id": "B1U7-P3",
+		"unit": "B1U7",
+		"frame": "It is used for + -ing",
+		"en": "It is used for cutting metal.",
+		"ar": "يُستخدم لقطع المعدن.",
+		"when_ar": "حين تشرح وظيفة شيء",
+		"src": "added"
+	},
+	{
+		"id": "B1U7-P4",
+		"unit": "B1U7",
+		"frame": "It is used to + verb",
+		"en": "It is used to pull the trolley.",
+		"ar": "يُستخدم لسحب العربة.",
+		"when_ar": "حين تشرح وظيفة شيء",
+		"src": "added"
+	},
+	{
+		"id": "B1U7-P5",
+		"unit": "B1U7",
+		"frame": "You mustn't + verb",
+		"en": "You mustn't touch the machines.",
+		"ar": "يجب ألا تلمس الآلات.",
+		"when_ar": "حين تمنع أحدًا من شيء",
+		"src": "added"
+	},
+	{
+		"id": "B1U7-P6",
+		"unit": "B1U7",
+		"frame": "You don't have to + verb",
+		"en": "You don't have to wear them outside.",
+		"ar": "لا تحتاج إلى ارتدائها في الخارج.",
+		"when_ar": "حين تقول إن شيئًا غير لازم",
+		"src": "added"
+	},
+	{
+		"id": "B1U7-P7",
+		"unit": "B1U7",
+		"frame": "Everyone has to + verb",
+		"en": "Everyone has to wear glasses here.",
+		"ar": "على الجميع ارتداء النظارات هنا.",
+		"when_ar": "حين تشرح قاعدة في مكان",
+		"src": "added"
+	},
+	{
+		"id": "B1U7-P8",
+		"unit": "B1U7",
+		"frame": "Where is it made?",
+		"en": "Where is this made?",
+		"ar": "أين يُصنع هذا؟",
+		"when_ar": "حين تسأل عن مكان الصنع",
+		"src": "added"
+	},
+	{
+		"id": "B1U7-P9",
+		"unit": "B1U7",
+		"frame": "Can I + verb?",
+		"en": "Can I take a photo?",
+		"ar": "هل يمكنني أن آخذ صورة؟",
+		"when_ar": "حين تطلب إذنًا",
+		"src": "added"
+	},
+	{
+		"id": "B1U7-P10",
+		"unit": "B1U7",
+		"frame": "There is no signal in here.",
+		"en": "There is no signal in this room.",
+		"ar": "لا توجد إشارة في هذه الغرفة.",
+		"when_ar": "حين لا يعمل الهاتف",
+		"src": "added"
+	}
+];
+var B1U7_UNIT = {
+	"id": "B1U7",
+	"level": "B1",
+	"title_ar": "الأشياء التي نستعملها: is made و was built و must و have to",
+	"title_en": "Things we use: the passive, must and have to",
+	"goal_ar": "تتحدث عن الأشياء والأجهزة: كيف تُصنع، وأين تُصنع، وما يجب عمله وما لا حاجة إليه.",
+	"book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+	"vocab_ids": B1U7.map((w) => w.id),
+	"sections": [
+		{
+			"id": "B1U7S1",
+			"title_ar": "الأجهزة",
+			"vocab_ids": B1U7.filter((w) => w.section === "B1U7S1").map((w) => w.id)
+		},
+		{
+			"id": "B1U7S2",
+			"title_ar": "في المصنع والمختبر",
+			"vocab_ids": B1U7.filter((w) => w.section === "B1U7S2").map((w) => w.id)
+		},
+		{
+			"id": "B1U7S3",
+			"title_ar": "الأدوات والأجزاء",
+			"vocab_ids": B1U7.filter((w) => w.section === "B1U7S3").map((w) => w.id)
+		}
+	]
+};
+// src/data/b1u7grammar.ts
+var B1U7_GRAMMAR = [{
+	"id": "B1G13",
+	"order": 90,
+	"level": "B1",
+	"unit": "B1U7",
+	"block": "H",
+	"family": "",
+	"title_ar": "المبني للمجهول: is made و was built",
+	"title_en": "the passive: is made and was built",
+	"book_ref": "Cambridge B1 Preliminary list, August 2025",
+	"rule_ar": "نستخدم المبني للمجهول حين يكون الشيء أهم من الفاعل، أو حين لا نعرف الفاعل. يُبنى من فعل be في الزمن نفسه ثم التصريف الثالث للفعل: The parts are made here. وفي الماضي: The hall was built in 1962. ولا نقول The parts are make، ولا نسقط be: The parts made here تعني أن الأجزاء صنعت شيئًا آخر.",
+	"forms": [
+		{
+			"label": "الحاضر",
+			"example": "The parts are made in this room."
+		},
+		{
+			"label": "الماضي",
+			"example": "The first hall was built in 1962."
+		},
+		{
+			"label": "مع by",
+			"example": "The software was written by the team."
+		}
+	],
+	"common_mistake_ar": "الخطأ|The boxes are fold by hand.\nالصواب|The boxes are folded by hand.",
+	"example": "The parts are made in this room. / The first hall was built in 1962. / The software was written by the team.",
+	"examples": [
+		"The parts are made in this room.",
+		"The first hall was built in 1962.",
+		"The software was written by the team."
+	],
+	"exercises": [
+		{
+			"kind": "choice",
+			"q": "This photo ___ last summer.",
+			"options": [
+				"was taken",
+				"took",
+				"is taken",
+				"takes"
+			],
+			"answer": 0,
+			"why": "الصورة أُخذت في الماضي، فنستخدم was ثم التصريف الثالث taken."
+		},
+		{
+			"kind": "choice",
+			"q": "Arabic ___ in Egypt.",
+			"options": [
+				"is spoken",
+				"speaks",
+				"is speaking",
+				"spoke"
+			],
+			"answer": 0,
+			"why": "اللغة لا تتكلم، بل تُتكلم، فالحاضر للمجهول is spoken."
+		},
+		{
+			"kind": "fix",
+			"wrong": "The letters are send every morning.",
+			"accept": ["The letters are sent every morning."],
+			"why": "بعد are يأتي التصريف الثالث sent، لا send."
+		},
+		{
+			"kind": "order",
+			"tokens": [
+				"is",
+				"The",
+				"locked",
+				"door",
+				"at",
+				"ten"
+			],
+			"answer": "The door is locked at ten.",
+			"why": "المبني للمجهول: is ثم التصريف الثالث locked."
+		},
+		{
+			"kind": "choice",
+			"q": "The cake ___ by my sister yesterday.",
+			"options": [
+				"was made",
+				"made",
+				"is made",
+				"makes"
+			],
+			"answer": 0,
+			"why": "yesterday ماضٍ، والفاعل مذكور بعد by، فنستخدم was made."
+		},
+		{
+			"kind": "say",
+			"prompt_ar": "قل إن القهوة تُزرع في البرازيل، وإن هذا الهاتف صُنع في الصين.",
+			"accept": ["Coffee is grown in Brazil. This phone was made in China.", "Coffee is grown in Brazil. The phone was made in China."],
+			"why": "حاضر للمجهول في الأولى، وماضٍ للمجهول في الثانية."
+		}
+	]
+}, {
+	"id": "B1G14",
+	"order": 91,
+	"level": "B1",
+	"unit": "B1U7",
+	"block": "H",
+	"family": "",
+	"title_ar": "must و mustn't و have to و don't have to",
+	"title_en": "must, mustn't, have to and don't have to",
+	"book_ref": "Cambridge B1 Preliminary list, August 2025",
+	"rule_ar": "must و have to يقولان إن شيئًا لازم، ولا فرق بينهما في المعنى هنا. الفرق الحقيقي في النفي: mustn't تعني أن الشيء ممنوع، و don't have to تعني أنه غير لازم، أي مسموح لكن غير مطلوب. You mustn't pay تعني لا تدفع أبدًا، و You don't have to pay تعني الدفع ممكن لكنه ليس لازمًا.",
+	"forms": [
+		{
+			"label": "لازم",
+			"example": "Everyone has to wear glasses here."
+		},
+		{
+			"label": "ممنوع",
+			"example": "You mustn't touch the machines."
+		},
+		{
+			"label": "غير لازم",
+			"example": "You don't have to wear them outside."
+		}
+	],
+	"common_mistake_ar": "الخطأ|You don't have to touch the hot plate. It is dangerous.\nالصواب|You mustn't touch the hot plate. It is dangerous.",
+	"example": "You mustn't touch the machines. / You don't have to wear them outside. / Everyone has to wear glasses here.",
+	"examples": [
+		"You mustn't touch the machines.",
+		"You don't have to wear them outside.",
+		"Everyone has to wear glasses here."
+	],
+	"exercises": [
+		{
+			"kind": "choice",
+			"q": "You ___ leave your bag here. Someone will take it.",
+			"options": [
+				"mustn't",
+				"don't have to",
+				"must",
+				"have to"
+			],
+			"answer": 0,
+			"why": "الجملة الثانية تحذّر من السرقة، فالمعنى منع لا مجرد عدم حاجة."
+		},
+		{
+			"kind": "choice",
+			"q": "It is Sunday, so you ___ get up early.",
+			"options": [
+				"don't have to",
+				"mustn't",
+				"must",
+				"have to"
+			],
+			"answer": 0,
+			"why": "يوم الأحد يرفع اللزوم ولا يمنع الاستيقاظ، فالمعنى غير لازم."
+		},
+		{
+			"kind": "fix",
+			"wrong": "You don't have to touch the hot plate. It is dangerous.",
+			"accept": ["You mustn't touch the hot plate. It is dangerous."],
+			"why": "الخطر يعني منعًا، والمنع mustn't لا don't have to."
+		},
+		{
+			"kind": "order",
+			"tokens": [
+				"mustn't",
+				"You",
+				"the",
+				"open",
+				"back",
+				"of",
+				"the",
+				"machine"
+			],
+			"answer": "You mustn't open the back of the machine.",
+			"why": "تحذير من فتح الظهر، فالمعنى منع."
+		},
+		{
+			"kind": "choice",
+			"q": "You ___ pay for the tour. It is free.",
+			"options": [
+				"don't have to",
+				"mustn't",
+				"must",
+				"have to"
+			],
+			"answer": 0,
+			"why": "الجولة مجانية، فالدفع ممكن لكنه غير لازم."
+		},
+		{
+			"kind": "say",
+			"prompt_ar": "قل إنه لا حاجة إلى الانتظار، وإن لمس الجهاز ممنوع.",
+			"accept": ["You don't have to wait. You mustn't touch the machine."],
+			"why": "don't have to لغير اللازم، و mustn't للممنوع."
+		}
+	]
+}];
+// src/data/b1u7dialogues.ts
+var B1U7_DIALOGUES = [
+	{
+		"id": "D87",
+		"title_ar": "في المصنع",
+		"title_en": "At the factory",
+		"scene_ar": "في مصنع صغير. مرشد يشرح لك كيف تُصنع الأشياء.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Is this the production hall?",
+				"ar": "هل هذه قاعة الإنتاج؟"
+			},
+			{
+				"who": "B",
+				"en": "It is. Everything you see in this room is made here.",
+				"ar": "أجل. كل ما تراه في هذه القاعة يُصنع هنا."
+			},
+			{
+				"who": "A",
+				"en": "Who works the machines?",
+				"ar": "من يشغّل الآلات؟"
+			},
+			{
+				"who": "B",
+				"en": "Six people. Most of the work is done by hand, but that arm is a robot.",
+				"ar": "ستة أشخاص. معظم العمل يُنجز يدويًا، لكن ذلك الذراع إنسان آلي."
+			},
+			{
+				"who": "A",
+				"en": "What is the robot used for?",
+				"ar": "فيمَ يُستخدم الإنسان الآلي؟"
+			},
+			{
+				"who": "B",
+				"en": "Small parts are picked up and put into boxes. It is quick and very exact.",
+				"ar": "تُرفع الأجزاء الصغيرة وتوضع في الصناديق. إنه سريع ودقيق جدًا."
+			},
+			{
+				"who": "A",
+				"en": "Is it a smart robot?",
+				"ar": "هل هو إنسان آلي ذكي؟"
+			},
+			{
+				"who": "B",
+				"en": "It is. It stops if a hand is near it.",
+				"ar": "نعم. يتوقف إذا اقتربت منه يد."
+			},
+			{
+				"who": "A",
+				"en": "Where are the parts made?",
+				"ar": "أين تُصنع الأجزاء؟"
+			},
+			{
+				"who": "B",
+				"en": "The metal is cut in the next room and brought here on that chain.",
+				"ar": "يُقطع المعدن في الغرفة المجاورة ويُجلب إلى هنا على تلك السلسلة."
+			},
+			{
+				"who": "A",
+				"en": "What are those tiny screws for?",
+				"ar": "فيمَ تلك البراغي الصغيرة جدًا؟"
+			},
+			{
+				"who": "B",
+				"en": "They are used in the small radios. They are made in the other room.",
+				"ar": "تُستخدم في المذياعات الصغيرة. وتُصنع في الغرفة الأخرى."
+			},
+			{
+				"who": "A",
+				"en": "Is that motor powerful?",
+				"ar": "هل ذلك المحرك قوي؟"
+			},
+			{
+				"who": "B",
+				"en": "Very. It is the most powerful machine in the hall.",
+				"ar": "جدًا. إنه أقوى آلة في القاعة."
+			},
+			{
+				"who": "A",
+				"en": "Does the robot have a battery?",
+				"ar": "هل لدى الإنسان الآلي بطارية؟"
+			},
+			{
+				"who": "B",
+				"en": "Not this one. The small robot has a battery and it is charged at night.",
+				"ar": "ليس هذا. الإنسان الآلي الصغير لديه بطارية وتُشحن في الليل."
+			},
+			{
+				"who": "A",
+				"en": "What is the long pipe for?",
+				"ar": "فيمَ الأنبوب الطويل؟"
+			},
+			{
+				"who": "B",
+				"en": "Hot water is sent through it to the other building. It was put in ten years ago.",
+				"ar": "يُرسل الماء الساخن عبره إلى المبنى الآخر. وقد وُضع قبل عشر سنوات."
+			},
+			{
+				"who": "A",
+				"en": "Are the old pipes safe?",
+				"ar": "هل الأنابيب القديمة آمنة؟"
+			},
+			{
+				"who": "B",
+				"en": "They were replaced last year. A hot pipe can explode if the water is blocked.",
+				"ar": "استُبدلت العام الماضي. والأنبوب الساخن قد ينفجر إذا انحجب الماء."
+			},
+			{
+				"who": "A",
+				"en": "And this button?",
+				"ar": "وهذا الزر؟"
+			},
+			{
+				"who": "B",
+				"en": "It is pressed only in an emergency. Nobody presses it for fun.",
+				"ar": "لا يُضغط إلا في حالة طارئة. لا أحد يضغطه للتسلية."
+			},
+			{
+				"who": "A",
+				"en": "Can I take a photo?",
+				"ar": "هل يمكنني أن آخذ صورة؟"
+			},
+			{
+				"who": "B",
+				"en": "You can, but you mustn't touch anything. The machines are hot.",
+				"ar": "يمكنك، لكن يجب ألا تلمس أي شيء. الآلات ساخنة."
+			},
+			{
+				"who": "A",
+				"en": "Do I have to wear these glasses?",
+				"ar": "هل عليّ أن أرتدي هذه النظارات؟"
+			},
+			{
+				"who": "B",
+				"en": "Everyone has to wear them in this hall. You don't have to wear them outside.",
+				"ar": "على الجميع ارتداؤها في هذه القاعة. ولا تحتاج إلى ارتدائها في الخارج."
+			},
+			{
+				"who": "A",
+				"en": "Is there a laboratory here?",
+				"ar": "هل يوجد مُخْتَبَر هنا؟"
+			},
+			{
+				"who": "B",
+				"en": "A small one. The scientific work is done there, and new ideas are tested before anything is built.",
+				"ar": "مُخْتَبَر صغير. يُنجز العمل العلمي هناك، وتُختبر الأفكار الجديدة قبل أن يُبنى أي شيء."
+			},
+			{
+				"who": "A",
+				"en": "Who tests them?",
+				"ar": "من يختبرها؟"
+			},
+			{
+				"who": "B",
+				"en": "The engineering team. They measure the parts and weigh them, and the results are written in a file.",
+				"ar": "فريق الهندسة. يقيسون الأجزاء ويزنونها، وتُكتب النتائج في ملف."
+			},
+			{
+				"who": "A",
+				"en": "A paper file?",
+				"ar": "ملف ورقي؟"
+			},
+			{
+				"who": "B",
+				"en": "No, a computer file. The software was written by the team too.",
+				"ar": "لا، ملف على الحاسوب. والبرمجيات كتبها الفريق أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "Is the software changed often?",
+				"ar": "هل تُغيّر البرمجيات كثيرًا؟"
+			},
+			{
+				"who": "B",
+				"en": "An update is sent to every machine at night. The new version is tested first.",
+				"ar": "يُرسل تحديث إلى كل آلة في الليل. وتُختبر النسخة الجديدة أولًا."
+			},
+			{
+				"who": "A",
+				"en": "How long did it take to build the arm?",
+				"ar": "كم استغرق بناء الذراع؟"
+			},
+			{
+				"who": "B",
+				"en": "The development took four years. The technique is old, but the arm is new.",
+				"ar": "استغرق التطوير أربع سنوات. التقنية قديمة، لكن الذراع جديد."
+			},
+			{
+				"who": "A",
+				"en": "Is the factory old?",
+				"ar": "هل المصنع قديم؟"
+			},
+			{
+				"who": "B",
+				"en": "The first hall was built in 1962. This one was added in 2015.",
+				"ar": "بُني أول قاعة سَنَة 1962. وأُضيفت هذه سَنَة 2015."
+			},
+			{
+				"who": "A",
+				"en": "Is there a signal in here? My phone says no.",
+				"ar": "هل توجد إشارة هنا؟ هاتفي يقول لا."
+			},
+			{
+				"who": "B",
+				"en": "The walls are thick. The signal is weak in this hall.",
+				"ar": "الجدران سميكة. الإشارة ضعيفة في هذه القاعة."
+			},
+			{
+				"who": "A",
+				"en": "How many tins are filled in an hour?",
+				"ar": "كم علبة تُملأ في الساعة؟"
+			},
+			{
+				"who": "B",
+				"en": "About two thousand. They are filled, closed and packed on that line.",
+				"ar": "نحو ألفين. تُملأ وتُغلق وتُحزم على ذلك الخط."
+			},
+			{
+				"who": "A",
+				"en": "And the boxes?",
+				"ar": "والصناديق؟"
+			},
+			{
+				"who": "B",
+				"en": "They are folded by hand at the end of the line.",
+				"ar": "تُطوى يدويًا في نهاية الخط."
+			},
+			{
+				"who": "A",
+				"en": "Do the goods go to shops here?",
+				"ar": "هل تذهب البضائع إلى محلات هنا؟"
+			},
+			{
+				"who": "B",
+				"en": "Most are sent to shops in the north. Some are sold online.",
+				"ar": "معظمها يُرسل إلى محلات في الشمال. وبعضها يُباع عبر الإنترنت."
+			},
+			{
+				"who": "A",
+				"en": "Does the factory use much fuel?",
+				"ar": "هل يستهلك المصنع وقودًا كثيرًا؟"
+			},
+			{
+				"who": "B",
+				"en": "The lorry does. The machines run on electricity.",
+				"ar": "الشاحنة تستهلكه. أما الآلات فتعمل بالكهرباء."
+			},
+			{
+				"who": "A",
+				"en": "What is that smell?",
+				"ar": "ما تلك الرائحة؟"
+			},
+			{
+				"who": "B",
+				"en": "Paint. It is mixed in the next room and poured into these tins.",
+				"ar": "طلاء. يُخلط في الغرفة المجاورة ويُسكب في هذه العلب."
+			},
+			{
+				"who": "A",
+				"en": "The floor is very smooth.",
+				"ar": "الأرضية ملساء جدًا."
+			},
+			{
+				"who": "B",
+				"en": "It is easy to clean.",
+				"ar": "تنظيفها سهل."
+			},
+			{
+				"who": "A",
+				"en": "What is the rope for?",
+				"ar": "فيمَ الحبل؟"
+			},
+			{
+				"who": "B",
+				"en": "It is used to pull the trolley. It is hung on that hook when it is not needed.",
+				"ar": "يُستخدم لسحب العربة. ويُعلّق على ذلك الخطاف حين لا نحتاجه."
+			},
+			{
+				"who": "A",
+				"en": "Is the cover attached with screws?",
+				"ar": "هل الغطاء مثبّت ببراغي؟"
+			},
+			{
+				"who": "B",
+				"en": "This part is attached with two screws and one small pin.",
+				"ar": "هذا الجزء مثبّت ببرغيين ودبوس صغير واحد."
+			},
+			{
+				"who": "A",
+				"en": "Thank you. That was more interesting than I expected.",
+				"ar": "شكرًا. كان هذا أكثر إثارة للاهتمام مما توقعت."
+			}
+		]
+	},
+	{
+		"id": "D88",
+		"title_ar": "آلة القهوة الجديدة",
+		"title_en": "The new coffee machine",
+		"scene_ar": "في المطبخ. آلة قهوة جديدة وصلت ولا تعمل.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The new coffee machine arrived this morning.",
+				"ar": "وصلت آلة القهوة الجديدة هذا الصباح."
+			},
+			{
+				"who": "B",
+				"en": "Was it expensive?",
+				"ar": "هل كانت غالية؟"
+			},
+			{
+				"who": "A",
+				"en": "Not very. It was made in Italy, and it was half price.",
+				"ar": "ليست كثيرًا. صُنعت في إيطاليا، وكان سعرها نصف السعر."
+			},
+			{
+				"who": "B",
+				"en": "Is it working?",
+				"ar": "هل تعمل؟"
+			},
+			{
+				"who": "A",
+				"en": "No. Nothing happens when I press the button.",
+				"ar": "لا. لا يحدث شيء عندما أضغط الزر."
+			},
+			{
+				"who": "B",
+				"en": "Is the plug in properly?",
+				"ar": "هل القابس في مكانه جيدًا؟"
+			},
+			{
+				"who": "A",
+				"en": "It is. The switch at the wall is on too.",
+				"ar": "نعم. والمفتاح على الحائط مفتوح أيضًا."
+			},
+			{
+				"who": "B",
+				"en": "Then read the instructions. They must be in the box.",
+				"ar": "إذن اقرأ التعليمات. لا بد أن تكون في الصندوق."
+			},
+			{
+				"who": "A",
+				"en": "Here. It is a small book in six languages, and it is for a different version.",
+				"ar": "تفضل. إنه كتاب صغير بست لغات، وهو لنسخة مختلفة."
+			},
+			{
+				"who": "B",
+				"en": "What does it say first?",
+				"ar": "ماذا يقول أولًا؟"
+			},
+			{
+				"who": "A",
+				"en": "The tank is filled before it is switched on. Then the coffee is put in this part, and the lid is folded down.",
+				"ar": "يُملأ الخزان قبل تشغيله. ثم تُوضع القهوة في هذا الجزء، ويُطوى الغطاء."
+			},
+			{
+				"who": "B",
+				"en": "You don't have to press it twice. Once is enough.",
+				"ar": "لا تحتاج إلى الضغط مرتين. مرة واحدة تكفي."
+			},
+			{
+				"who": "A",
+				"en": "I pressed it twice. Nothing.",
+				"ar": "ضغطت مرتين. لا شيء."
+			},
+			{
+				"who": "B",
+				"en": "Is the lid attached properly?",
+				"ar": "هل الغطاء مثبّت جيدًا؟"
+			},
+			{
+				"who": "A",
+				"en": "I think so. There is a small pin here, and it is not pushed in.",
+				"ar": "أظن ذلك. هناك دبوس صغير هنا، وهو غير مدفوع إلى الداخل."
+			},
+			{
+				"who": "B",
+				"en": "Push it in and press again.",
+				"ar": "ادفعه واضغط مرة أخرى."
+			},
+			{
+				"who": "A",
+				"en": "I did. Nothing. There is a tiny light near the button, and it is not on.",
+				"ar": "فعلت. لا شيء. هناك ضوء صغير جدًا قرب الزر، وهو غير مضيء."
+			},
+			{
+				"who": "B",
+				"en": "Let me look. Ah, this part is broken. It was packed badly.",
+				"ar": "دعني أنظر. آه، هذا الجزء مكسور. حُزم بشكل سيئ."
+			},
+			{
+				"who": "A",
+				"en": "So it must go back?",
+				"ar": "إذن لا بد أن يعود؟"
+			},
+			{
+				"who": "B",
+				"en": "It doesn't have to go back today. The shop has to be told first.",
+				"ar": "لا حاجة إلى إعادته اليوم. يجب إبلاغ المحل أولًا."
+			},
+			{
+				"who": "A",
+				"en": "I will call them. Do I have to keep the box?",
+				"ar": "سأتصل بهم. هل عليّ أن أحتفظ بالصندوق؟"
+			},
+			{
+				"who": "B",
+				"en": "Yes. It mustn't be thrown away before they answer. It goes back in the box.",
+				"ar": "نعم. يجب ألا يُرمى قبل أن يجيبوا. سيعود في الصندوق."
+			},
+			{
+				"who": "A",
+				"en": "I will find the file with the receipt.",
+				"ar": "سأجد الملف مع الفاتورة."
+			},
+			{
+				"who": "B",
+				"en": "The instructions are in a file on their website too.",
+				"ar": "التعليمات موجودة في ملف على موقعهم أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "What a waste. I wanted coffee.",
+				"ar": "يا للخسارة. كنت أريد قهوة."
+			},
+			{
+				"who": "B",
+				"en": "Let's mix it by hand. There is a tin of coffee in the cupboard.",
+				"ar": "لنخلطها يدويًا. هناك علبة قهوة في الخزانة."
+			},
+			{
+				"who": "A",
+				"en": "And a kettle. Fine.",
+				"ar": "وغلاية. حسنًا."
+			},
+			{
+				"who": "B",
+				"en": "Pour the water slowly, and don't hang the cable over the sink.",
+				"ar": "اسكب الماء ببطء، ولا تعلّق الكابل فوق الحوض."
+			},
+			{
+				"who": "A",
+				"en": "I won't. Should I roll it up after?",
+				"ar": "لن أفعل. هل ألّفه بعد ذلك؟"
+			},
+			{
+				"who": "B",
+				"en": "Yes. The cable is rolled up and put in the drawer. That is how it is kept here.",
+				"ar": "نعم. يُلفّ الكابل ويُوضع في الدرج. هكذا يُحفظ هنا."
+			},
+			{
+				"who": "A",
+				"en": "I have to write to them tonight. The keyboard on my laptop is half broken, so it takes an hour.",
+				"ar": "عليّ أن أكتب لهم الليلة. لوحة مفاتيح حاسوبي نصف مكسورة، فيأخذ الأمر ساعة."
+			},
+			{
+				"who": "B",
+				"en": "Write in the morning. The shop is closed now.",
+				"ar": "اكتب في الصباح. المحل مغلق الآن."
+			},
+			{
+				"who": "A",
+				"en": "The old machine lasted eight years.",
+				"ar": "آلة القهوة القديمة دامت ثماني سنوات."
+			},
+			{
+				"who": "B",
+				"en": "And it was never repaired. The update was the only thing we ever did to it.",
+				"ar": "ولم تُصلح قط. التحديث كان الشيء الوحيد الذي فعلناه بها."
+			}
+		]
+	},
+	{
+		"id": "D89",
+		"title_ar": "مقهى الإصلاح",
+		"title_en": "The repair cafe",
+		"scene_ar": "في مقهى إصلاح. تحمل حاسوبًا قديمًا وتسأل عن الإصلاح.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Is this the repair cafe?",
+				"ar": "هل هذا مقهى الإصلاح؟"
+			},
+			{
+				"who": "B",
+				"en": "It is. What have you brought?",
+				"ar": "نعم. ماذا أحضرت؟"
+			},
+			{
+				"who": "A",
+				"en": "An old laptop. The keyboard doesn't work.",
+				"ar": "حاسوب محمول قديم. لوحة المفاتيح لا تعمل."
+			},
+			{
+				"who": "B",
+				"en": "Was it dropped?",
+				"ar": "هل سقط؟"
+			},
+			{
+				"who": "A",
+				"en": "Once, last year. After that the keys were stuck.",
+				"ar": "مرة، العام الماضي. بعد ذلك علقت الأزرار."
+			},
+			{
+				"who": "B",
+				"en": "The software on it is fine. A new keyboard is fitted for about twenty pounds.",
+				"ar": "برمجياته جيدة. وتُركّب لوحة مفاتيح جديدة بنحو عشرين جنيهًا."
+			},
+			{
+				"who": "A",
+				"en": "And the old one?",
+				"ar": "والقديمة؟"
+			},
+			{
+				"who": "B",
+				"en": "It is taken out and recycled.",
+				"ar": "تُخرج ويُعاد تدويرها."
+			},
+			{
+				"who": "A",
+				"en": "Can I call you about it later?",
+				"ar": "هل يمكنني أن أتصل بك لاحقًا؟"
+			},
+			{
+				"who": "B",
+				"en": "There is no signal in this room. Write your number on this paper.",
+				"ar": "لا توجد إشارة في هذه الغرفة. اكتب رقمك على هذه الورقة."
+			},
+			{
+				"who": "A",
+				"en": "Where does the rest of the laptop go?",
+				"ar": "أين يذهب بقية الحاسوب؟"
+			},
+			{
+				"who": "B",
+				"en": "The metal is separated and the plastic is melted. Nothing is put in the ground here.",
+				"ar": "يُفصل المعدن ويُصهر البلاستيك. ولا يُوضع شيء في الأرض هنا."
+			},
+			{
+				"who": "A",
+				"en": "Is that where old phones go too?",
+				"ar": "وهل تذهب الهواتف القديمة إلى هناك أيضًا؟"
+			},
+			{
+				"who": "B",
+				"en": "Yes. Old phones are collected in every school in the city, and this cafe is part of a chain of five repair shops.",
+				"ar": "نعم. تُجمع الهواتف القديمة في كل مدرسة في المدينة، وهذا المقهى جزء من سلسلة من خمسة محلات إصلاح."
+			},
+			{
+				"who": "A",
+				"en": "What happens to the batteries?",
+				"ar": "وماذا يحدث للبطاريات؟"
+			},
+			{
+				"who": "B",
+				"en": "A small pin is pushed out first, and then the back is opened. A battery can explode if it is crushed, so the work is done by hand.",
+				"ar": "يُدفع دبوس صغير أولًا، ثم يُفتح الظهر. والبطارية قد تنفجر إذا سُحقت، لذا يُنجز العمل يدويًا."
+			},
+			{
+				"who": "A",
+				"en": "I didn't know that.",
+				"ar": "لم أكن أعرف ذلك."
+			},
+			{
+				"who": "B",
+				"en": "It is the reason we wear gloves. You mustn't open a battery at home.",
+				"ar": "هذا سبب ارتدائنا القفازات. يجب ألا تفتح بطارية في البيت."
+			},
+			{
+				"who": "A",
+				"en": "Do I have to pay for the repair?",
+				"ar": "هل عليّ أن أدفع مقابل الإصلاح؟"
+			},
+			{
+				"who": "B",
+				"en": "No. You don't have to pay anything. We are volunteers.",
+				"ar": "لا. لا تحتاج إلى دفع أي شيء. نحن متطوعون."
+			},
+			{
+				"who": "A",
+				"en": "Do you repair bikes too?",
+				"ar": "هل تصلحون الدراجات أيضًا؟"
+			},
+			{
+				"who": "B",
+				"en": "Bikes, radios, lamps. The bikes wait outside on a chain.",
+				"ar": "الدراجات والمذياعات والمصابيح. والدراجات تنتظر في الخارج على سلسلة."
+			},
+			{
+				"who": "A",
+				"en": "Can I help?",
+				"ar": "هل يمكنني المساعدة؟"
+			},
+			{
+				"who": "B",
+				"en": "You can. The tables are cleaned at four, and the tools are put back in the boxes.",
+				"ar": "يمكنك. تُنظّف الطاولات في الرابعة، وتُعاد الأدوات إلى الصناديق."
+			},
+			{
+				"who": "A",
+				"en": "What is that machine by the wall?",
+				"ar": "ما تلك الآلة عند الحائط؟"
+			},
+			{
+				"who": "B",
+				"en": "A small testing unit. It is used to measure a battery before it is kept.",
+				"ar": "وحدة فحص صغيرة. تُستخدم لقياس بطارية قبل حفظها."
+			},
+			{
+				"who": "A",
+				"en": "Is it dangerous?",
+				"ar": "هل هي خطيرة؟"
+			},
+			{
+				"who": "B",
+				"en": "Not if it is used correctly. The technique is simple, and the scientific part is only reading the numbers.",
+				"ar": "لا، إذا استُخدمت بشكل صحيح. التقنية بسيطة، والجزء العلمي هو قراءة الأرقام فقط."
+			},
+			{
+				"who": "A",
+				"en": "Is the water from that pipe clean?",
+				"ar": "هل الماء من ذلك الأنبوب نظيف؟"
+			},
+			{
+				"who": "B",
+				"en": "It is tested in the laboratory next door, and the batteries are weighed before they are stored.",
+				"ar": "يُفحص في المختبر المجاور، وتُوزن البطاريات قبل تخزينها."
+			},
+			{
+				"who": "A",
+				"en": "Someone told me the fuel from old cars is burnt here.",
+				"ar": "قال لي أحدهم إن وقود السيارات القديمة يُحرق هنا."
+			},
+			{
+				"who": "B",
+				"en": "Not here. That is done at the plant outside the city.",
+				"ar": "ليس هنا. يُفعل ذلك في المصنع خارج المدينة."
+			},
+			{
+				"who": "A",
+				"en": "Is the plant new?",
+				"ar": "هل المصنع جديد؟"
+			},
+			{
+				"who": "B",
+				"en": "It was opened in 2019, and the development took six years.",
+				"ar": "افتُتح سَنَة 2019، واستغرق التطوير ست سنوات."
+			},
+			{
+				"who": "A",
+				"en": "Who started it?",
+				"ar": "من بدأه؟"
+			},
+			{
+				"who": "B",
+				"en": "Two engineering students. It started in a garage, with one table.",
+				"ar": "طالبان في الهندسة. بدأ في مرآب، بطاولة واحدة."
+			},
+			{
+				"who": "A",
+				"en": "So this is part of production?",
+				"ar": "إذن هذا جزء من الإنتاج؟"
+			},
+			{
+				"who": "B",
+				"en": "No. Nothing new is made here. These are repairs.",
+				"ar": "لا. لا يُصنع شيء جديد هنا. هذه إصلاحات."
+			},
+			{
+				"who": "A",
+				"en": "Do you sell anything?",
+				"ar": "هل تبيعون شيئًا؟"
+			},
+			{
+				"who": "B",
+				"en": "No. Shops give us goods they cannot sell, and we repair them and give them away.",
+				"ar": "لا. المحلات تعطينا بضائع لا تستطيع بيعها، فنصلحها ونعطيها."
+			},
+			{
+				"who": "A",
+				"en": "It is a smart idea.",
+				"ar": "إنها فكرة ذكية."
+			},
+			{
+				"who": "B",
+				"en": "It is. We fix what can be fixed.",
+				"ar": "نعم. نصلح ما يمكن إصلاحه."
+			},
+			{
+				"who": "A",
+				"en": "Is that drill powerful?",
+				"ar": "هل ذلك المثقاب قوي؟"
+			},
+			{
+				"who": "B",
+				"en": "Powerful enough. And the table is smooth, so small screws do not roll away.",
+				"ar": "قوي بما يكفي. والطاولة ملساء، فالبراغي الصغيرة لا تتدحرج."
+			},
+			{
+				"who": "A",
+				"en": "Could a robot do this work?",
+				"ar": "هل يستطيع إنسان آلي أن يقوم بهذا العمل؟"
+			},
+			{
+				"who": "B",
+				"en": "A robot could, but the cafe has no money for one.",
+				"ar": "يستطيع، لكن المقهى لا يملك مالًا لواحد."
+			},
+			{
+				"who": "A",
+				"en": "So it is all done by hand?",
+				"ar": "إذن كل شيء يُنجز يدويًا؟"
+			},
+			{
+				"who": "B",
+				"en": "All of it. The gloves are hung by the door and the cable is rolled up at the end of the day.",
+				"ar": "كله. القفازات معلقة عند الباب والكابل يُلفّ في نهاية اليوم."
+			}
+		]
+	}
+];
 // src/data/index.ts
 var ALIAS = {
 	"U8-7": "U1-18",
@@ -33056,7 +34538,8 @@ var UNITS = [
 	B1U3,
 	B1U4,
 	B1U5,
-	B1U6
+	B1U6,
+	B1U7
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -33091,7 +34574,8 @@ var D = {
 		B1U3_UNIT,
 		B1U4_UNIT,
 		B1U5_UNIT,
-		B1U6_UNIT
+		B1U6_UNIT,
+		B1U7_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -33108,7 +34592,8 @@ var D = {
 		...B1U3_GRAMMAR,
 		...B1U4_GRAMMAR,
 		...B1U5_GRAMMAR,
-		...B1U6_GRAMMAR
+		...B1U6_GRAMMAR,
+		...B1U7_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -33125,7 +34610,8 @@ var D = {
 		...B1U3_DIALOGUES,
 		...B1U4_DIALOGUES,
 		...B1U5_DIALOGUES,
-		...B1U6_DIALOGUES
+		...B1U6_DIALOGUES,
+		...B1U7_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -33142,7 +34628,8 @@ var D = {
 		...B1U3_PATTERNS,
 		...B1U4_PATTERNS,
 		...B1U5_PATTERNS,
-		...B1U6_PATTERNS
+		...B1U6_PATTERNS,
+		...B1U7_PATTERNS
 	]
 };
 // src/ar.ts
@@ -37061,6 +38548,144 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"He warned me that the manager is busy this week.\""
 		}
+	],
+	D87: [
+		{
+			q: "Where are the small parts made?",
+			options: [
+				"in the other room",
+				"in this hall",
+				"in the laboratory",
+				"outside"
+			],
+			answer: 0,
+			why: "\"They are made in the other room.\""
+		},
+		{
+			q: "What must he not do?",
+			options: [
+				"touch anything",
+				"take photos",
+				"wear glasses",
+				"ask questions"
+			],
+			answer: 0,
+			why: "\"You mustn't touch anything.\""
+		},
+		{
+			q: "Where does the hot water go?",
+			options: [
+				"to the other building",
+				"into the laboratory",
+				"into the tins",
+				"outside"
+			],
+			answer: 0,
+			why: "\"Hot water is sent through it to the other building.\""
+		},
+		{
+			q: "What is written in the file?",
+			options: [
+				"the results",
+				"the price",
+				"the names",
+				"the version"
+			],
+			answer: 0,
+			why: "\"the results are written in a file.\""
+		}
+	],
+	D88: [
+		{
+			q: "Why is the machine not working?",
+			options: [
+				"a part is broken",
+				"the battery is dead",
+				"the water is cold",
+				"the box is lost"
+			],
+			answer: 0,
+			why: "\"this part is broken. It was packed badly.\""
+		},
+		{
+			q: "What has to be kept before the shop answers?",
+			options: [
+				"the box",
+				"the receipt",
+				"the file",
+				"the pin"
+			],
+			answer: 0,
+			why: "\"It mustn't be thrown away before they answer.\""
+		},
+		{
+			q: "What do they use instead?",
+			options: [
+				"a tin of coffee and a kettle",
+				"a cup of tea",
+				"cold water",
+				"the old machine"
+			],
+			answer: 0,
+			why: "\"There is a tin of coffee in the cupboard.\""
+		},
+		{
+			q: "How long did the old machine last?",
+			options: [
+				"eight years",
+				"two years",
+				"ten years",
+				"a year"
+			],
+			answer: 0,
+			why: "\"The old machine lasted eight years.\""
+		}
+	],
+	D89: [
+		{
+			q: "What is wrong with the laptop?",
+			options: [
+				"the keyboard",
+				"the screen",
+				"the battery",
+				"the software"
+			],
+			answer: 0,
+			why: "\"The keyboard doesn't work.\""
+		},
+		{
+			q: "Why mustn't he open a battery at home?",
+			options: [
+				"it can explode",
+				"it is heavy",
+				"it is dirty",
+				"it costs money"
+			],
+			answer: 0,
+			why: "\"A battery can explode if it is crushed.\""
+		},
+		{
+			q: "What does the repair cost?",
+			options: [
+				"nothing",
+				"twenty pounds",
+				"five pounds",
+				"the price of a keyboard"
+			],
+			answer: 0,
+			why: "\"You don't have to pay anything.\""
+		},
+		{
+			q: "Where did the cafe start?",
+			options: [
+				"in a garage",
+				"in a school",
+				"in a shop",
+				"in a laboratory"
+			],
+			answer: 0,
+			why: "\"It started in a garage, with one table.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -37415,6 +39040,18 @@ var LISTEN_ROLES = {
 	D86: {
 		a: "أنت",
 		b: "زميلك"
+	},
+	D87: {
+		a: "أنت",
+		b: "المرشد في المصنع"
+	},
+	D88: {
+		a: "أنت",
+		b: "زميلك في الشقة"
+	},
+	D89: {
+		a: "أنت",
+		b: "متطوع في المقهى"
 	}
 };
 // src/types.ts
@@ -37679,7 +39316,10 @@ var UNIT_DIALOGUE = {
 	B1U1: "D69",
 	B1U2: "D72",
 	B1U3: "D75",
-	B1U6: "D84"
+	B1U4: "D78",
+	B1U5: "D81",
+	B1U6: "D84",
+	B1U7: "D87"
 };
 var UNIT_TEXTS = {
 	A2U1: [
@@ -37751,6 +39391,11 @@ var UNIT_TEXTS = {
 		"D84",
 		"D85",
 		"D86"
+	],
+	B1U7: [
+		"D87",
+		"D88",
+		"D89"
 	]
 };
 // src/UnitExam.tsx

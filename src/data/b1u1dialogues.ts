@@ -52,7 +52,7 @@ export const B1U1_DIALOGUES = [
         "book_ref": "",
         "lines": [
             {"who": "A", "en": "When did you start here?", "ar": "متى بدأت هنا؟"},
-            {"who": "B", "en": "I started in 2019. I have known this street for ages.", "ar": "بدأت عام ٢٠١٩. أعرف هذا الشارع منذ سنوات طويلة."},
+            {"who": "B", "en": "I started in 2019. I have known this street for ages.", "ar": "بدأت عَام ٢٠١٩. أعرف هذا الشارع منذ سنوات طويلة."},
             {"who": "A", "en": "Did you always live in this city?", "ar": "هل سكنت هذه المدينة دائمًا؟"},
             {"who": "B", "en": "I moved here twelve years ago. Before that I lived in the south.", "ar": "انتقلت إلى هنا قبل اثني عشر عامًا. قبل ذلك سكنت في الجنوب."},
             {"who": "A", "en": "Did anyone give you an opportunity at the start?", "ar": "هل أعطاك أحد فرصة في البداية؟"},

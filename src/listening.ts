@@ -1236,6 +1236,24 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "When is the manager more pleasant?", options: ["after lunch", "in the morning", "on Friday", "after the meetings"], answer: 0, why: "\"Ask him after lunch. He's more pleasant then.\"" },
         { q: "What did his brother warn him about?", options: ["the manager is busy", "the email was late", "Friday is a holiday", "the request is too long"], answer: 0, why: "\"He warned me that the manager is busy this week.\"" },
     ],
+    D87: [
+        { q: "Where are the small parts made?", options: ["in the other room", "in this hall", "in the laboratory", "outside"], answer: 0, why: "\"They are made in the other room.\"" },
+        { q: "What must he not do?", options: ["touch anything", "take photos", "wear glasses", "ask questions"], answer: 0, why: "\"You mustn't touch anything.\"" },
+        { q: "Where does the hot water go?", options: ["to the other building", "into the laboratory", "into the tins", "outside"], answer: 0, why: "\"Hot water is sent through it to the other building.\"" },
+        { q: "What is written in the file?", options: ["the results", "the price", "the names", "the version"], answer: 0, why: "\"the results are written in a file.\"" },
+    ],
+    D88: [
+        { q: "Why is the machine not working?", options: ["a part is broken", "the battery is dead", "the water is cold", "the box is lost"], answer: 0, why: "\"this part is broken. It was packed badly.\"" },
+        { q: "What has to be kept before the shop answers?", options: ["the box", "the receipt", "the file", "the pin"], answer: 0, why: "\"It mustn't be thrown away before they answer.\"" },
+        { q: "What do they use instead?", options: ["a tin of coffee and a kettle", "a cup of tea", "cold water", "the old machine"], answer: 0, why: "\"There is a tin of coffee in the cupboard.\"" },
+        { q: "How long did the old machine last?", options: ["eight years", "two years", "ten years", "a year"], answer: 0, why: "\"The old machine lasted eight years.\"" },
+    ],
+    D89: [
+        { q: "What is wrong with the laptop?", options: ["the keyboard", "the screen", "the battery", "the software"], answer: 0, why: "\"The keyboard doesn't work.\"" },
+        { q: "Why mustn't he open a battery at home?", options: ["it can explode", "it is heavy", "it is dirty", "it costs money"], answer: 0, why: "\"A battery can explode if it is crushed.\"" },
+        { q: "What does the repair cost?", options: ["nothing", "twenty pounds", "five pounds", "the price of a keyboard"], answer: 0, why: "\"You don't have to pay anything.\"" },
+        { q: "Where did the cafe start?", options: ["in a garage", "in a school", "in a shop", "in a laboratory"], answer: 0, why: "\"It started in a garage, with one table.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
@@ -1325,4 +1343,7 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?
     D84: { a: 'أنت', b: 'صديقك' },
     D85: { a: 'أنت', b: 'صديقك' },
     D86: { a: 'أنت', b: 'زميلك' },
+    D87: { a: 'أنت', b: 'المرشد في المصنع' },
+    D88: { a: 'أنت', b: 'زميلك في الشقة' },
+    D89: { a: 'أنت', b: 'متطوع في المقهى' },
 };

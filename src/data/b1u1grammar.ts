@@ -136,7 +136,7 @@ export const B1U1_GRAMMAR: any[] = [
             },
             {
                 "kind": "say",
-                "prompt_ar": "تقول إنك تسكن هنا منذ عام ٢٠١٦.",
+                "prompt_ar": "تقول إنك تسكن هنا منذ عَام ٢٠١٦.",
                 "accept": ["I have lived here since 2016.", "I have lived here since two thousand and sixteen."],
                 "why": "I have lived here since 2016."
             }

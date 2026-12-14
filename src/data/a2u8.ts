@@ -45,8 +45,8 @@ export const A2U8: any[] = [
     { "id": "A2U8-40", "unit": "A2U8", "en": "dentist", "ar": "طبيب أسنان", "pos": "اسم", "ex_en": "I have an appointment with the dentist.", "ex_ar": "لديّ موعد مع طبيب الأسنان.", "text": "D66", "group": "المواعيد الشخصية", "src": "added", "section": "A2U8S2" },
     { "id": "A2U8-41", "unit": "A2U8", "en": "haircut", "ar": "حلاقة", "pos": "اسم", "ex_en": "I need a haircut before the wedding.", "ex_ar": "أحتاج حلاقة قبل الزفاف.", "text": "D67", "group": "المواعيد الشخصية", "src": "added", "section": "A2U8S2" },
     { "id": "A2U8-42", "unit": "A2U8", "en": "interview", "ar": "مقابلة", "pos": "اسم", "ex_en": "My interview is on Monday.", "ex_ar": "مقابلتي يوم الاثنين.", "text": "D67", "group": "المواعيد الشخصية", "src": "added", "section": "A2U8S2" },
-    { "id": "A2U8-43", "unit": "A2U8", "en": "gym", "ar": "صالة رياضة", "pos": "اسم", "ex_en": "The gym class is weekly.", "ex_ar": "درس الصالة الرياضية أسبوعي.", "text": "D67", "group": "المواعيد الشخصية", "src": "added", "section": "A2U8S2" },
-    { "id": "A2U8-44", "unit": "A2U8", "en": "weekly", "ar": "أسبوعي", "pos": "صفة", "ex_en": "I have a weekly class.", "ex_ar": "لديّ درس أسبوعي.", "text": "D67", "group": "المواعيد الشخصية", "src": "added", "section": "A2U8S2" }
+    { "id": "A2U8-43", "unit": "A2U8", "en": "gym", "ar": "صالة رياضة", "pos": "اسم", "ex_en": "The gym class is weekly.", "ex_ar": "دَرْس الصالة الرياضية أسبوعي.", "text": "D67", "group": "المواعيد الشخصية", "src": "added", "section": "A2U8S2" },
+    { "id": "A2U8-44", "unit": "A2U8", "en": "weekly", "ar": "أسبوعي", "pos": "صفة", "ex_en": "I have a weekly class.", "ex_ar": "لديّ دَرْس أسبوعي.", "text": "D67", "group": "المواعيد الشخصية", "src": "added", "section": "A2U8S2" }
 ];
 
 export const A2U8_PATTERNS = [

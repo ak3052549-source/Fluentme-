@@ -53,7 +53,7 @@ export const A2U6_PATTERNS = [
     { "id": "A2U6-P1", "unit": "A2U6", "en": "Could you tell me the way to the station?", "ar": "هل يمكنك أن تدلني على طريق المحطة؟", "when_ar": "تسأل عن الطريق", "src": "added" },
     { "id": "A2U6-P2", "unit": "A2U6", "en": "Is it far?", "ar": "هل هي بعيدة؟", "when_ar": "تسأل عن المسافة", "src": "added" },
     { "id": "A2U6-P3", "unit": "A2U6", "en": "Go straight and turn left.", "ar": "امشِ على طول ثم انعطف يسارًا.", "when_ar": "تعطي الاتجاه", "src": "added" },
-    { "id": "A2U6-P4", "unit": "A2U6", "en": "Where is the bus stop?", "ar": "أين موقف الأتوبيس؟", "when_ar": "تسأل عن الموقف", "src": "added" },
+    { "id": "A2U6-P4", "unit": "A2U6", "en": "Where is the bus stop?", "ar": "أين مَوْقِف الأتوبيس؟", "when_ar": "تسأل عن الْمَوْقِف", "src": "added" },
     { "id": "A2U6-P5", "unit": "A2U6", "en": "Which bus goes to the centre?", "ar": "أي أتوبيس يذهب إلى المركز؟", "when_ar": "تسأل عن خط السير", "src": "added" },
     { "id": "A2U6-P6", "unit": "A2U6", "en": "How much is the fare?", "ar": "كم الأجرة؟", "when_ar": "تسأل عن السعر", "src": "added" },
     { "id": "A2U6-P7", "unit": "A2U6", "en": "Do I need a ticket?", "ar": "هل أحتاج تذكرة؟", "when_ar": "تسأل عن التذكرة", "src": "added" },

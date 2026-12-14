@@ -119,10 +119,10 @@ export const U2: any[] = [
         "id": "U2-11",
         "unit": "U2",
         "en": "grandfather",
-        "ar": "جد",
+        "ar": "جَدّ",
         "pos": "اسم",
         "ex_en": "His grandfather is eighty.",
-        "ex_ar": "جدي عمره ثمانون سنة.",
+        "ex_ar": "جدي عمره ثمانون سَنَة.",
         "src": "book p18",
         "section": "U2S2"
     },
