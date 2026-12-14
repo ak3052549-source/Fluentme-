@@ -1,0 +1,130 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Build one unit's drill track from its clips.
+
+What plays, per entry, in the order docs/drill-audio.md fixes: the word from its
+shipped word clip, 0.35 s, the Arabic gloss, 0.35 s, the example sentence, 2 s,
+the same sentence again, 2 s. The track ends on the repeated sentence with no
+trailing gap.
+
+Each clip is trimmed of leading and trailing silence with a 0.05 s pad kept, then
+concatenated with silence at the two gap lengths. The arithmetic is checked: the
+computed length must match the encoded file, and a join that drops or repeats a
+clip shows up as a mismatch rather than as a track that plays slightly wrong.
+
+Writes public/drill/<UNIT>.mp3 and prints the manifest entry and the DRILL block
+for src/data/drill.ts, so the two sources of truth can be updated from one
+measurement.
+
+Run: python3 scripts/build_drill.py <UNIT> <clip-dir> <gloss-prefix> <sentence-prefix>
+     e.g. python3 scripts/build_drill.py A2U5 /downloads/u5drill U5G U5S
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+
+import numpy as np
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SR = 24000
+GAP_SHORT = 0.35
+GAP_LONG = 2.0
+PAD = 0.05
+
+
+def pcm(path):
+    out = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 's16le',
+                          '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True)
+    return np.frombuffer(out.stdout, dtype='<i2').astype(np.float32) / 32768.0
+
+
+def trim(x):
+    frame = int(SR * 0.01)
+    n = len(x) // frame
+    if n == 0:
+        return x
+    fr = x[:n * frame].reshape(-1, frame)
+    rms = np.sqrt((fr ** 2).mean(axis=1) + 1e-12)
+    db = 20 * np.log10(rms + 1e-12)
+    loud = np.flatnonzero(db > max(db.max() - 45.0, -60.0))
+    if len(loud) == 0:
+        return x
+    a = max(0, int(loud[0] * frame - PAD * SR))
+    b = min(len(x), int((loud[-1] + 1) * frame + PAD * SR))
+    return x[a:b]
+
+
+def words_of(unit):
+    """The unit's words, in the order the drill plays them."""
+    num = re.sub(r'[^0-9]', '', unit)
+    path = os.path.join(ROOT, 'src/data/%s.ts' % unit.lower())
+    s = open(path, encoding='utf-8').read()
+    i = s.index('= [') + 2
+    d = 0
+    for j in range(i, len(s)):
+        if s[j] == '[':
+            d += 1
+        elif s[j] == ']':
+            d -= 1
+            if d == 0:
+                break
+    return json.loads(s[i:j + 1])
+
+
+def main():
+    if len(sys.argv) < 5:
+        print(__doc__)
+        return 2
+    unit, clipdir, gpre, spre = sys.argv[1:5]
+    words = words_of(unit)
+    parts = []
+    starts = []
+    t = 0.0
+    gaps = lambda sec: np.zeros(int(sec * SR), dtype=np.float32)
+    for k, w in enumerate(words, 1):
+        wid = w['id']
+        wpath = os.path.join(ROOT, 'public/wordaudio/%s-natural.mp3' % wid)
+        gpath = os.path.join(clipdir, '%s-%02d.mp3' % (gpre, k))
+        spath = os.path.join(clipdir, '%s-%02d.mp3' % (spre, k))
+        for p in (wpath, gpath, spath):
+            if not os.path.exists(p):
+                print('missing clip: %s' % p)
+                return 1
+        word = trim(pcm(wpath))
+        gloss = trim(pcm(gpath))
+        sent = trim(pcm(spath))
+        starts.append(round(t, 2))
+        parts += [word, gaps(GAP_SHORT), gloss, gaps(GAP_SHORT), sent, gaps(GAP_LONG), sent, gaps(GAP_LONG)]
+        t += (len(word) + len(gloss) + 2 * len(sent)) / SR + GAP_SHORT * 2 + GAP_LONG * 2
+    parts = parts[:-1]  # no gap after the last repeated sentence
+    audio = np.concatenate(parts)
+    t -= GAP_LONG
+    out = os.path.join(ROOT, 'public/drill/%s.mp3' % unit)
+    pcm16 = np.clip(audio * 32767.0, -32768, 32767).astype('<i2')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1',
+                    '-i', '-', '-c:a', 'libmp3lame', '-b:a', '40k', out],
+                   input=pcm16.tobytes(), check=True)
+    measured = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+                                     '-of', 'default=nw=1:nk=1', out], capture_output=True, text=True).stdout.strip())
+    print('%s: %d entries, computed %.2fs, measured %.2fs, difference %.3fs'
+          % (unit, len(words), t, measured, abs(measured - t)))
+    entries = [{'i': k, 'id': w['id'], 'start': starts[k - 1]} for k, w in enumerate(words, 1)]
+    print('\n-- manifest entry --')
+    print(json.dumps({'duration': round(measured, 2), 'entries': entries}, ensure_ascii=False))
+    print('\n-- src/data/drill.ts block --')
+    print('    %s: {' % unit)
+    print('        duration: %.2f,' % measured)
+    print('        entries: [')
+    for e in entries:
+        print('            { i: %d, id: "%s", start: %s },' % (e['i'], e['id'], e['start']))
+    print('        ],\n    },')
+    if abs(measured - t) > 0.1:
+        print('\nWARNING: computed and measured do not agree; a clip may be missing or doubled.')
+        return 1
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

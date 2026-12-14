@@ -18,7 +18,8 @@ export const A2U7_DIALOGUES = [
             { "who": "B", "en": "What did you do?", "ar": "ماذا فعلت؟" },
             { "who": "A", "en": "I switched off the electricity and put a bowl under the leak, because I spilled some water on the floor.", "ar": "أطفأت الكهرباء ووضعت وعاءً تحت التسريب، لأني سكبت بعض الماء على الأرض." },
             { "who": "B", "en": "And then?", "ar": "ثم ماذا؟" },
-            { "who": "A", "en": "I lit a candle, and I was careful not to burn my hand. I called a repair man, and he came at midnight. I was almost asleep when he knocked.", "ar": "أشعلت شمعة، وكنت حريصًا ألا أحرق يدي. اتصلت برجل إصلاح، وجاء في منتصف الليل. كنت على وشك النوم حين قرع الباب." },
+            { "who": "A", "en": "I lit a candle, and I was careful not to burn my hand.", "ar": "أشعلت شمعة، وكنت حريصًا ألا أحرق يدي." },
+            { "who": "A", "en": "I called a repair man, and he came at midnight. I was almost asleep when he knocked.", "ar": "اتصلت برجل إصلاح، وجاء في منتصف الليل. كنت على وشك النوم حين قرع الباب." },
             { "who": "B", "en": "You were lucky he came.", "ar": "كنت محظوظًا لأنه جاء." },
             { "who": "A", "en": "Yes. Now the floor is dry, and I am tired.", "ar": "نعم. الآن الأرض جافة، وأنا متعب." }
         ]

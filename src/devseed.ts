@@ -16,11 +16,11 @@ const SEED_ON = false;
 // throwaway build names the state here instead.
 const SEED_STATE: SeedState | null = null;
 
-export type SeedState = 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam';
+export type SeedState = 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam' | 'u5drill';
 
 // A seeded state can also open the screen being reviewed, so a screenshot of a
 // grammar card or a dialogue costs one build and no clicking.
-export type SeedScreen = { screen?: string; grammarId?: string; examUnit?: string; talkUnit?: string; lessonUnit?: string; query?: string; wordsUnit?: string };
+export type SeedScreen = { screen?: string; grammarId?: string; examUnit?: string; talkUnit?: string; lessonUnit?: string; query?: string; wordsUnit?: string; drillUnit?: string };
 
 export function seedScreen(): SeedScreen {
     if (!SEED_ON) return {};
@@ -34,6 +34,7 @@ export function seedScreen(): SeedScreen {
     if (SEED_STATE === 'u3list') return { screen: 'home', wordsUnit: 'A2U3' };
     if (SEED_STATE === 'u4list') return { screen: 'home', wordsUnit: 'A2U4' };
     if (SEED_STATE === 'u5list') return { screen: 'home', wordsUnit: 'A2U5' };
+    if (SEED_STATE === 'u5drill') return { screen: 'home', drillUnit: 'A2U5' };
     if (SEED_STATE === 'u5talk') return { screen: 'home', talkUnit: 'A2U5' };
     if (SEED_STATE === 'u5exam') return { screen: 'home', examUnit: 'A2U5' };
     if (SEED_STATE === 'u5') return { screen: 'home' };
@@ -128,7 +129,7 @@ export function seedFromUrl(): Progress | null {
         p.placement = 'A1';
         return p;
     }
-    if (state === 'u5' || state === 'u5list' || state === 'u5talk' || state === 'u5exam') {
+    if (state === 'u5' || state === 'u5list' || state === 'u5talk' || state === 'u5exam' || state === 'u5drill') {
         // A1 done, A2 U1 to U4 done, A2 U5 open.
         units.filter((u) => u !== 'A2U5').forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
         p.placement = 'A1';

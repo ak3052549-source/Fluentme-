@@ -58,7 +58,7 @@ export function App() {
     const [unitDone, setUnitDone] = useState<string | null>(null);
     const [talkUnit, setTalkUnit] = useState<string | null>(seedView.talkUnit || null);
     const [wordsUnit, setWordsUnit] = useState<string | null>(seedView.wordsUnit || null);
-    const [drillUnit, setDrillUnit] = useState<string | null>(null);
+    const [drillUnit, setDrillUnit] = useState<string | null>(seedView.drillUnit || null);
     const [returnUnit, setReturnUnit] = useState<string | null>(null);
     const [talkDlg, setTalkDlg] = useState<string | null>(
         seedView.talkUnit ? (UNIT_TEXTS[seedView.talkUnit] || [UNIT_DIALOGUE[seedView.talkUnit]])[0] : null

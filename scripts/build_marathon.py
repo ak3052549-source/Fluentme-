@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Build one level's marathon: every unit's listening texts, then its drill.
+
+The format is fixed by the parent's definition: for each unit in order, that
+unit's listening texts in the order the learner hears them, then that unit's
+drill, three seconds between everything. The words arrive first inside a scene
+and then again on their own.
+
+Reads the measured durations the app already ships (src/assets/listen/<D>.json,
+public/drill/manifest.json), so the marathon's part times are the parts' own
+times shifted by where each part lands. Nothing is re-measured from the new file
+except the total, which is checked against the computed length.
+
+Writes public/drill/marathon-<level>.mp3 and marathon-<level>.json, and prints
+the MARATHONS block for src/data/drill.ts.
+
+Run: python3 scripts/build_marathon.py A2 A2U1 A2U2 A2U3 A2U4 A2U5
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+
+import numpy as np
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SR = 24000
+GAP = 3.0
+
+
+def pcm(path):
+    out = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 's16le',
+                          '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True)
+    return np.frombuffer(out.stdout, dtype='<i2').astype(np.float32) / 32768.0
+
+
+def unit_texts():
+    pm = open(os.path.join(ROOT, 'src/pathmap.ts'), encoding='utf-8').read()
+    multi = {}
+    for m in re.finditer(r"(\w+): \[([^\]]*)\]", pm):
+        ids = re.findall(r"'(D\d+)'", m.group(2))
+        if ids:
+            multi[m.group(1)] = ids
+    return multi
+
+
+def main():
+    if len(sys.argv) < 3:
+        print(__doc__)
+        return 2
+    level = sys.argv[1]
+    units = sys.argv[2:]
+    texts = unit_texts()
+    man = json.load(open(os.path.join(ROOT, 'public/drill/manifest.json'), encoding='utf-8'))
+    parts_audio = []
+    gap = np.zeros(int(GAP * SR), dtype=np.float32)
+    t = 0.0
+    out_units = []
+    for unit in units:
+        u_start = t
+        u_parts = []
+        for did in texts.get(unit, []):
+            path = os.path.join(ROOT, 'src/assets/listen/%s.mp3' % did)
+            x = pcm(path)
+            timing = json.load(open(os.path.join(ROOT, 'src/assets/listen/%s.json' % did), encoding='utf-8'))
+            u_parts.append({'kind': 'talk', 'dialogue': did, 'start': round(t, 2),
+                            'duration': round(len(x) / SR, 2),
+                            'lines': [{'i': l['i'], 'who': l['who'], 'start': round(t + l['start'], 2)} for l in timing['lines']]})
+            parts_audio += [x, gap]
+            t += len(x) / SR + GAP
+        dpath = os.path.join(ROOT, 'public/drill/%s.mp3' % unit)
+        dx = pcm(dpath)
+        u_parts.append({'kind': 'drill', 'start': round(t, 2),
+                        'duration': round(len(dx) / SR, 2),
+                        'entries': [{'i': e['i'], 'id': e['id'], 'start': round(t + e['start'], 2)}
+                                    for e in man['units'][unit]['entries']]})
+        parts_audio += [dx, gap]
+        t += len(dx) / SR + GAP
+        out_units.append({'unit': unit, 'start': round(u_start, 2),
+                          'duration': round(t - GAP - u_start, 2), 'parts': u_parts})
+    parts_audio = parts_audio[:-1]
+    audio = np.concatenate(parts_audio)
+    t -= GAP
+    out = os.path.join(ROOT, 'public/drill/marathon-%s.mp3' % level.lower())
+    pcm16 = np.clip(audio * 32767.0, -32768, 32767).astype('<i2')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1',
+                    '-i', '-', '-c:a', 'libmp3lame', '-b:a', '40k', out],
+                   input=pcm16.tobytes(), check=True)
+    measured = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+                                     '-of', 'default=nw=1:nk=1', out], capture_output=True, text=True).stdout.strip())
+    doc = {'duration': round(measured, 2), 'gap': GAP, 'units': out_units}
+    with open(os.path.join(ROOT, 'public/drill/marathon-%s.json' % level.lower()), 'w', encoding='utf-8') as f:
+        json.dump(doc, f, ensure_ascii=False)
+    print('%s marathon: %d units, %d parts, computed %.2fs, measured %.2fs'
+          % (level, len(units), sum(len(u['parts']) for u in out_units), t, measured))
+    print('\n-- MARATHONS block for src/data/drill.ts --')
+    print(json.dumps(doc, ensure_ascii=False, indent=4))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
