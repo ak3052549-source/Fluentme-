@@ -156,14 +156,33 @@ def check_clips(level):
 def check_exams(level):
     out = subprocess.run([sys.executable, 'tests/exam_count_test.py'], capture_output=True, text=True)
     ok = out.returncode == 0
-    n = len(re.findall(r'^', out.stdout))
-    return n, [] if ok else ['exam_count_test failed: %s' % out.stdout.strip().splitlines()[-1]]
+    m = re.search(r'stable thirteen on (\d+) builds: (\d+) of (\d+)', out.stdout)
+    if not m:
+        return 0, ['exam_count_test printed no denominator: %s' % out.stdout.strip()[-120:]]
+    builds, good, units = (int(x) for x in m.groups())
+    bad = []
+    if not ok or good != units:
+        bad.append('exam_count_test failed: %s' % out.stdout.strip().splitlines()[-1])
+    print('               note exams: %d units, thirteen items each, %d items per build, %d builds'
+          % (units, units * 13, builds))
+    return units * 13, bad
 
 
 def check_patterns(level):
     out = subprocess.run([sys.executable, 'tests/pattern_pool_test.py'], capture_output=True, text=True)
     ok = out.returncode == 0
-    return 1, [] if ok else ['pattern_pool_test failed: %s' % out.stdout.strip().splitlines()[-1]]
+    rows = 0
+    for p, s in read(WORDS[level]):
+        rows += len(re.findall(r'"id": "[A-Z0-9]+-P\d+"', s))
+    m = re.search(r'(\d+) units, (\w+) builds each', out.stdout)
+    bad = []
+    if not ok:
+        bad.append('pattern_pool_test failed: %s' % out.stdout.strip().splitlines()[-1])
+    if rows == 0:
+        bad.append('no pattern rows found in %s' % ', '.join(p for p, _ in read(WORDS[level])))
+    print('               note patterns: %d rows in this level, %s'
+          % (rows, m.group(0) if m else 'pool test printed no denominator'))
+    return rows, bad
 
 
 def main():

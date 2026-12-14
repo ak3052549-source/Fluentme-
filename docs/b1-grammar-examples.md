@@ -29,3 +29,34 @@ words they have just been given.
 Grammar examples are spoken by the device through `speak()`, so rewriting one needs no
 new clip. A word example does: its sentence is a recorded file, and text without its
 clip is a card that shows one sentence and plays another.
+
+## Resolved, 14 December, after the U2-U9 batch
+
+All eleven are on their own units' words now, and `tests/level_audit.py B1` reads 20 grammar
+points with no fault. What each card says now, first example:
+
+| point | unit | first example |
+| --- | --- | --- |
+| B1G3 | B1U2 | I used to keep my room tidy. |
+| B1G4 | B1U2 | I used to walk to the factory every day. |
+| B1G6 | B1U3 | I stopped working for that company. |
+| B1G7 | B1U4 | I have been waiting at the gate since six. |
+| B1G8 | B1U4 | The flight is delayed, isn't it? |
+| B1G14 | B1U7 | You mustn't press this button. |
+| B1G15 | B1U8 | If I had a choice, I would remain here. |
+| B1G16 | B1U8 | The previous plan had failed before we began. |
+| B1G17 | B1U9 | She told me that the issue was urgent. |
+| B1G18 | B1U9 | He asked me if the enquiry was urgent. |
+| B1G19 | B1U1 | She has been to the competition. She is back now. |
+| B1G20 | B1U4 | I have delivered the parcel. |
+
+Each rewrite moved the whole card with the example: `forms`, the `example` field, the rule's
+own inline sentences and the mistake pair, because the mistake pair quotes the sentence. The
+cards' exercise items keep their own sentences; they are graded questions on the same
+construction, not the sentence the card teaches, and changing one means changing its tokens,
+its accepted answers and its explanation together.
+
+Two more things this pass settled. The audit's own checks five and six were printing `1 read`
+because they counted a test's exit status rather than the rows it read; they now print the
+denominator the test itself reports, 338 exam items and 90 pattern rows for B1. And B1G19 was
+listed here as already rewritten while the card still said Alexandria and Rome: it had not been.
