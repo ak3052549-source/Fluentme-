@@ -25,6 +25,17 @@ BUILD = '/tmp/manifest_bank_build'
 STALE = os.path.join(ROOT, 'docs/audio-stale.md')
 
 
+def spoken(x):
+    """What a gloss clip says: the headword alone.
+
+    Eight A1 glosses carry a parenthetical disambiguator on screen, like
+    أهلًا (غير رسمية). Spoken aloud the bracket becomes words, so the clip says
+    the headword and the bracket stays on the tile. This is the rule, so the test
+    compares the clip with the headword, not with the whole tile text.
+    """
+    return re.split(r'\s*\(', x or '')[0].strip()
+
+
 def bare(x):
     """The word without the marks, so عَقْد and عقد are the same word."""
     x = unicodedata.normalize('NFC', x or '')
@@ -89,7 +100,8 @@ def main():
                     bad.append((path, name, entry.get('text'), 'no such word in the bank'))
                     continue
                 checked += 1
-                if bare(entry.get('text')) != bare(words[wid][key]) and name not in stale:
+                want = spoken(words[wid][key]) if key == 'ar' else words[wid][key]
+                if bare(entry.get('text')) != bare(want) and name not in stale:
                     bad.append((path, name, entry.get('text'), words[wid][key]))
     print('manifest entries checked %d, listed as stale audio %d, disagreeing with the bank %d'
           % (checked, len(stale), len(bad)))
