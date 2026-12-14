@@ -24,10 +24,11 @@ Arabic word: on one word it switches language or romanises, so a failure there i
 the instrument failing and not the clip. Sentences and two-word phrases are
 transcribed back and checked that way instead.
 
-**99 clips have been through a person's ear.** 98 of them are the clips the app
-plays now. The ninety-ninth is the first take of أرز, which he heard and rejected
-before choosing the third take from three; that replacement is one of the 98 and
-the rejected take is gone from the repo.
+**98 clips in the app carry his ear**, counted from the lists below rather than from
+a running tally: U1 12, U2 13, U3 15, U4 22, U5 15, U6 19 and B1 2, heard in four
+files. He then heard U7's 18, U8's 21, U9's 10 and the two regenerated words, so nothing in
+the app is waiting on an ear. One further take of أرز was heard and rejected before he
+chose the third from three, so that word carries two verdicts and one file.
 
 U1, 12 clips, cleared 14 Dec:
 U1G-1, U1G-2, U1G-8, U1G-11, U1G-12, U1G-13, U1G-15, U1G-16, U1G-17, U1G-18, U1G-19, U1G-20
@@ -68,16 +69,19 @@ B1U4G-27 and B1U7G-33 were the last two and he confirmed both. The 370 A1 clips 
 still being generated at that moment and are not covered by this statement: U7, U8
 and U9 are not installed yet, and each batch joins this file as it lands.
 
-**Re-read this paragraph every time a batch of clips lands.** U9 landed on 14 December
-and A1 is complete: all nine units are installed. The state described above is false
-for 49 clips until he answers, U7's 18, U8's 21 and U9's 10 single-word glosses.
+**Re-read this paragraph every time a batch of clips lands.** As of 14 December 2026
+A1 is complete and every clip the app plays has been checked: transcribed back where
+transcription works, heard by a person where it does not. All 372 A1 clips, all 186
+glosses and all 186 sentences.
 
-Two clips in the app were never in any batch he was sent, and they are counted here
-rather than left to be found later: U5G-14 (ضوء) and U9G-1 (لديه). Both files are
-dated 19:37, from a generation before the map was followed, and both units' delivered
-zips were short by exactly those one file each, which is why the app holds 372 A1
-clips and not 370. Nobody has heard either one and transcription cannot check a single
-Arabic word, so they are in the same position as the 49 and go to him with them.
+That sentence had to be earned twice. Two clips in the app had never been in any batch
+he was sent: U5G-14 (ضوء) and U9G-1 (لديه), both files dated 19:37 from a generation
+before the map was followed, because each unit's delivered zip was short by exactly
+that one file. They were found by counting the manifests against the zips, not by
+listening, and they were replaced from the map and then heard. They stay written down
+here because they are the difference between "we tested it" and "we know what we
+tested": an app that holds clips nobody generated in the current round cannot be
+cleared by a tally of what was generated.
 
 U7, 18 clips, nobody has heard them yet. Every gloss in the unit is a single word,
 so the whole Arabic side goes to him rather than through the machine. All 18 are in
