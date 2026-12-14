@@ -136,3 +136,21 @@ carries one meaning, because a beginner cannot hold آسف / معذرة on one c
 Arabic splits one English word into two relations (`uncle` = عم أو خال) the tile
 says so in words; the second sense of a word that has two lives goes on the word
 card as a note, not on the tile.
+
+## A gloss with no word to point at
+
+Set 14 December 2026, after reading all 905 A1 and A2 glosses against their
+examples. One gloss in 905 was a wrong pairing (`somebody` glossed `أحدهم`, "one of
+them", which needs an antecedent the card never gives), and the two other cards
+that were teaching the wrong thing had the same shape: `it` glossed with a grammar
+label while its example was the weather use, and `free` carrying two senses.
+
+The pattern: every fault sat on a headword with no single Arabic equivalent - a
+pronoun, an indefinite, an adjective Arabic splits in two. Those cards get a
+description instead of a meaning, and a description drifts.
+
+The rule: when a headword has no one-word Arabic equivalent, the card still carries
+a **meaning** and an **example that shows the same job**, never a grammar label.
+`it` is "ضمير يعود على شيء" with "Where is my book? It is on the table.", not
+"ضمير لغير العاقل" with a sentence about the weather. These are the cards to
+re-read whenever a unit changes.
