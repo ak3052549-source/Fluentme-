@@ -1,0 +1,237 @@
+# B1 U1 clip list
+
+## words, slow then natural (voice Charon), 72 files
+public/wordaudio/B1U1-1-slow.mp3	amazed
+public/wordaudio/B1U1-1-natural.mp3	amazed
+public/wordaudio/B1U1-2-slow.mp3	disappointed
+public/wordaudio/B1U1-2-natural.mp3	disappointed
+public/wordaudio/B1U1-3-slow.mp3	embarrassed
+public/wordaudio/B1U1-3-natural.mp3	embarrassed
+public/wordaudio/B1U1-4-slow.mp3	proud
+public/wordaudio/B1U1-4-natural.mp3	proud
+public/wordaudio/B1U1-5-slow.mp3	relieved
+public/wordaudio/B1U1-5-natural.mp3	relieved
+public/wordaudio/B1U1-6-slow.mp3	nervous
+public/wordaudio/B1U1-6-natural.mp3	nervous
+public/wordaudio/B1U1-7-slow.mp3	confident
+public/wordaudio/B1U1-7-natural.mp3	confident
+public/wordaudio/B1U1-8-slow.mp3	curious
+public/wordaudio/B1U1-8-natural.mp3	curious
+public/wordaudio/B1U1-9-slow.mp3	impressed
+public/wordaudio/B1U1-9-natural.mp3	impressed
+public/wordaudio/B1U1-10-slow.mp3	satisfied
+public/wordaudio/B1U1-10-natural.mp3	satisfied
+public/wordaudio/B1U1-11-slow.mp3	jealous
+public/wordaudio/B1U1-11-natural.mp3	jealous
+public/wordaudio/B1U1-12-slow.mp3	delighted
+public/wordaudio/B1U1-12-natural.mp3	delighted
+public/wordaudio/B1U1-13-slow.mp3	achievement
+public/wordaudio/B1U1-13-natural.mp3	achievement
+public/wordaudio/B1U1-14-slow.mp3	achieve
+public/wordaudio/B1U1-14-natural.mp3	achieve
+public/wordaudio/B1U1-15-slow.mp3	succeed
+public/wordaudio/B1U1-15-natural.mp3	succeed
+public/wordaudio/B1U1-16-slow.mp3	success
+public/wordaudio/B1U1-16-natural.mp3	success
+public/wordaudio/B1U1-17-slow.mp3	fail
+public/wordaudio/B1U1-17-natural.mp3	fail
+public/wordaudio/B1U1-18-slow.mp3	result
+public/wordaudio/B1U1-18-natural.mp3	result
+public/wordaudio/B1U1-19-slow.mp3	improve
+public/wordaudio/B1U1-19-natural.mp3	improve
+public/wordaudio/B1U1-20-slow.mp3	realise
+public/wordaudio/B1U1-20-natural.mp3	realise
+public/wordaudio/B1U1-21-slow.mp3	opportunity
+public/wordaudio/B1U1-21-natural.mp3	opportunity
+public/wordaudio/B1U1-22-slow.mp3	decision
+public/wordaudio/B1U1-22-natural.mp3	decision
+public/wordaudio/B1U1-23-slow.mp3	challenge
+public/wordaudio/B1U1-23-natural.mp3	challenge
+public/wordaudio/B1U1-24-slow.mp3	experience
+public/wordaudio/B1U1-24-natural.mp3	experience
+public/wordaudio/B1U1-25-slow.mp3	recently
+public/wordaudio/B1U1-25-natural.mp3	recently
+public/wordaudio/B1U1-26-slow.mp3	immediately
+public/wordaudio/B1U1-26-natural.mp3	immediately
+public/wordaudio/B1U1-27-slow.mp3	moment
+public/wordaudio/B1U1-27-natural.mp3	moment
+public/wordaudio/B1U1-28-slow.mp3	ages
+public/wordaudio/B1U1-28-natural.mp3	ages
+public/wordaudio/B1U1-29-slow.mp3	journey
+public/wordaudio/B1U1-29-natural.mp3	journey
+public/wordaudio/B1U1-30-slow.mp3	competition
+public/wordaudio/B1U1-30-natural.mp3	competition
+public/wordaudio/B1U1-31-slow.mp3	prize
+public/wordaudio/B1U1-31-natural.mp3	prize
+public/wordaudio/B1U1-32-slow.mp3	discover
+public/wordaudio/B1U1-32-natural.mp3	discover
+public/wordaudio/B1U1-33-slow.mp3	wonder
+public/wordaudio/B1U1-33-natural.mp3	wonder
+public/wordaudio/B1U1-34-slow.mp3	occasion
+public/wordaudio/B1U1-34-natural.mp3	occasion
+public/wordaudio/B1U1-35-slow.mp3	memory
+public/wordaudio/B1U1-35-natural.mp3	memory
+public/wordaudio/B1U1-36-slow.mp3	luck
+public/wordaudio/B1U1-36-natural.mp3	luck
+
+## glosses (voice Orus), 36
+public/wordaudio/B1U1G-1-gloss.mp3	مذهول
+public/wordaudio/B1U1G-2-gloss.mp3	خائب الأمل
+public/wordaudio/B1U1G-3-gloss.mp3	محرَج
+public/wordaudio/B1U1G-4-gloss.mp3	فخور
+public/wordaudio/B1U1G-5-gloss.mp3	مرتاح
+public/wordaudio/B1U1G-6-gloss.mp3	متوتر
+public/wordaudio/B1U1G-7-gloss.mp3	واثق
+public/wordaudio/B1U1G-8-gloss.mp3	فضولي
+public/wordaudio/B1U1G-9-gloss.mp3	معجب
+public/wordaudio/B1U1G-10-gloss.mp3	راضٍ
+public/wordaudio/B1U1G-11-gloss.mp3	غيران
+public/wordaudio/B1U1G-12-gloss.mp3	مسرور
+public/wordaudio/B1U1G-13-gloss.mp3	إنجاز
+public/wordaudio/B1U1G-14-gloss.mp3	يحقّق
+public/wordaudio/B1U1G-15-gloss.mp3	ينجح
+public/wordaudio/B1U1G-16-gloss.mp3	نجاح
+public/wordaudio/B1U1G-17-gloss.mp3	يفشل
+public/wordaudio/B1U1G-18-gloss.mp3	نتيجة
+public/wordaudio/B1U1G-19-gloss.mp3	يتحسّن
+public/wordaudio/B1U1G-20-gloss.mp3	يدرك
+public/wordaudio/B1U1G-21-gloss.mp3	فرصة
+public/wordaudio/B1U1G-22-gloss.mp3	قرار
+public/wordaudio/B1U1G-23-gloss.mp3	تحدٍّ
+public/wordaudio/B1U1G-24-gloss.mp3	خبرة
+public/wordaudio/B1U1G-25-gloss.mp3	مؤخرًا
+public/wordaudio/B1U1G-26-gloss.mp3	فورًا
+public/wordaudio/B1U1G-27-gloss.mp3	لحظة
+public/wordaudio/B1U1G-28-gloss.mp3	سنوات طويلة
+public/wordaudio/B1U1G-29-gloss.mp3	رحلة
+public/wordaudio/B1U1G-30-gloss.mp3	مسابقة
+public/wordaudio/B1U1G-31-gloss.mp3	جائزة
+public/wordaudio/B1U1G-32-gloss.mp3	يكتشف
+public/wordaudio/B1U1G-33-gloss.mp3	يتساءل
+public/wordaudio/B1U1G-34-gloss.mp3	مناسبة
+public/wordaudio/B1U1G-35-gloss.mp3	ذكرى
+public/wordaudio/B1U1G-36-gloss.mp3	حظ
+
+## example sentences (voice Charon), 36
+public/wordaudio/B1U1S-1-sentence.mp3	I have never been so amazed.
+public/wordaudio/B1U1S-2-sentence.mp3	I have been disappointed more than once.
+public/wordaudio/B1U1S-3-sentence.mp3	I have never felt so embarrassed.
+public/wordaudio/B1U1S-4-sentence.mp3	I have been proud of this for years.
+public/wordaudio/B1U1S-5-sentence.mp3	I have felt relieved since the exam ended.
+public/wordaudio/B1U1S-6-sentence.mp3	I have been nervous all week.
+public/wordaudio/B1U1S-7-sentence.mp3	I have become more confident this year.
+public/wordaudio/B1U1S-8-sentence.mp3	I have always been curious about that.
+public/wordaudio/B1U1S-9-sentence.mp3	I have been impressed by her work.
+public/wordaudio/B1U1S-10-sentence.mp3	I have not been satisfied with my answer.
+public/wordaudio/B1U1S-11-sentence.mp3	I have never been jealous of anyone.
+public/wordaudio/B1U1S-12-sentence.mp3	I have been delighted with the news.
+public/wordaudio/B1U1S-13-sentence.mp3	Finishing the course has been my biggest achievement.
+public/wordaudio/B1U1S-14-sentence.mp3	I have achieved more than I expected.
+public/wordaudio/B1U1S-15-sentence.mp3	I have tried, but I have not succeeded yet.
+public/wordaudio/B1U1S-16-sentence.mp3	The evening has been a success.
+public/wordaudio/B1U1S-17-sentence.mp3	I have failed an exam before.
+public/wordaudio/B1U1S-18-sentence.mp3	I have not heard the result yet.
+public/wordaudio/B1U1S-19-sentence.mp3	My English has improved since I started.
+public/wordaudio/B1U1S-20-sentence.mp3	I have just realised what happened.
+public/wordaudio/B1U1S-21-sentence.mp3	I have never had an opportunity like this.
+public/wordaudio/B1U1S-22-sentence.mp3	I have made my decision.
+public/wordaudio/B1U1S-23-sentence.mp3	The new job has been a real challenge.
+public/wordaudio/B1U1S-24-sentence.mp3	I have gained a lot of experience this year.
+public/wordaudio/B1U1S-25-sentence.mp3	I have recently changed my routine.
+public/wordaudio/B1U1S-26-sentence.mp3	I have answered every message immediately.
+public/wordaudio/B1U1S-27-sentence.mp3	I have waited for this moment for years.
+public/wordaudio/B1U1S-28-sentence.mp3	I have known him for ages.
+public/wordaudio/B1U1S-29-sentence.mp3	The journey has taken four hours.
+public/wordaudio/B1U1S-30-sentence.mp3	I have entered a competition once.
+public/wordaudio/B1U1S-31-sentence.mp3	I have never won a prize.
+public/wordaudio/B1U1S-32-sentence.mp3	I have discovered a new way to study.
+public/wordaudio/B1U1S-33-sentence.mp3	I have often wondered about that.
+public/wordaudio/B1U1S-34-sentence.mp3	I have only worn this on one occasion.
+public/wordaudio/B1U1S-35-sentence.mp3	I have kept that as a happy memory.
+public/wordaudio/B1U1S-36-sentence.mp3	I have had good luck with this teacher.
+
+## dialogues (two voices, one file each)
+
+### D69 — 24 lines
+A: How was the test?
+B: Hard. I finished at four and I am still tired.
+A: I passed. I have just seen the result on the board.
+B: I failed. I had bad luck with the last two questions.
+A: I am sorry. I was delighted when I passed, but I know how you feel.
+B: Thank you. My brother is going to help me next week.
+A: This course has been a real challenge for me too.
+B: I studied every evening for a month. It was not enough.
+A: What are you doing now?
+B: I am waiting for the teacher. I want to ask for another opportunity.
+A: That is a good decision. I asked for one last year.
+B: I have never failed a test before.
+A: You have improved since Monday. I saw your first paper.
+B: I was nervous this morning. I could not sleep.
+A: The room was very quiet. Were the others from the competition there?
+B: Yes, two of them. They left immediately after the test.
+A: One of them won a prize last year. She is very confident.
+B: I am curious about how she prepares. I am a little jealous. I have wondered about her results.
+A: I have known the teacher for ages. She will help you.
+B: She has had a good year with this group. I have had a bad one.
+A: You will succeed next time. Passing it will be a real achievement.
+B: I have just realised something. I have no experience of tests like this.
+A: The journey home takes two hours. I answered my messages on the way here.
+B: I will keep this moment as a memory. I have recently discovered that I like tests.
+
+### D70 — 32 lines
+A: When did you start here?
+B: I started in 2019. I have known this street for ages.
+A: Did you always live in this city?
+B: I moved here twelve years ago. Before that I lived in the south.
+A: Did anyone give you an opportunity at the start?
+B: A neighbour gave me the first one. I have recently thanked him for it.
+A: What was your biggest achievement in that time?
+B: I opened two small shops. That was my best achievement.
+A: Did you have any failures?
+B: I failed twice. I was disappointed with myself.
+A: What did you discover about yourself?
+B: I discovered that I work better with people.
+A: Was there a lucky moment?
+B: I have had a lot of luck. I have never forgotten one occasion.
+A: Was the journey difficult?
+B: It was a long journey. I enjoyed every moment.
+A: Are you proud of the second shop?
+B: I am proud of it, but I am not confident about the design.
+A: What changed?
+B: I have just realised it. I did not have the experience to plan well.
+A: Did you get the success you wanted?
+B: I have had some success. I am satisfied with what I have achieved.
+A: Were you amazed by your own start?
+B: I was amazed by the first month. I was embarrassed by my mistakes too.
+A: Did the result change your decision?
+B: It did. I saw the result. I improved after that.
+A: What was the hardest part?
+B: The money was the challenge. I did not succeed at first.
+A: Do you still feel the same about the work?
+B: I feel relieved now. I was worried for two years.
+A: Who impressed you most in those years?
+B: My wife. She was there every morning.
+
+### D71 — 22 lines
+A: Did you hear the news?
+B: I heard it an hour ago. I am still amazed.
+A: Have you won a prize before?
+B: Never. This is the first time, and it is a big success for me.
+A: I was delighted when I read it.
+B: I feel relieved now. I did not sleep well this week.
+A: Did you tell your family?
+B: I called them immediately. My mother is curious about everything.
+A: Were you embarrassed by all this attention?
+B: A little. I have never liked big occasions.
+A: Your answers impressed me this morning.
+B: I practised for months. I was nervous at the start.
+A: Are you going to celebrate?
+B: Tomorrow. I want to keep today as a memory first.
+A: I was wondering if you will try the competition again.
+B: Yes. I have already decided.
+A: I was a little jealous, I must say.
+B: I was disappointed last year. That made me work harder.
+A: Have you realised how far you have come?
+B: I have. I achieved what I wanted. I am satisfied with what I did.
+A: I am proud of you.
+B: You have been a good friend all year. I have told everyone about you.

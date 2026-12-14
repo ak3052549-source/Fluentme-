@@ -1,0 +1,1136 @@
+{
+ "unit": "B1U1",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B1U1-1-slow.mp3",
+   "text": "amazed",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-1-natural.mp3",
+   "text": "amazed",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-2-slow.mp3",
+   "text": "disappointed",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-2-natural.mp3",
+   "text": "disappointed",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-3-slow.mp3",
+   "text": "embarrassed",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-3-natural.mp3",
+   "text": "embarrassed",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-4-slow.mp3",
+   "text": "proud",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-4-natural.mp3",
+   "text": "proud",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-5-slow.mp3",
+   "text": "relieved",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-5-natural.mp3",
+   "text": "relieved",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-6-slow.mp3",
+   "text": "nervous",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-6-natural.mp3",
+   "text": "nervous",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-7-slow.mp3",
+   "text": "confident",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-7-natural.mp3",
+   "text": "confident",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-8-slow.mp3",
+   "text": "curious",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-8-natural.mp3",
+   "text": "curious",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-9-slow.mp3",
+   "text": "impressed",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-9-natural.mp3",
+   "text": "impressed",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-10-slow.mp3",
+   "text": "satisfied",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-10-natural.mp3",
+   "text": "satisfied",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-11-slow.mp3",
+   "text": "jealous",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-11-natural.mp3",
+   "text": "jealous",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-12-slow.mp3",
+   "text": "delighted",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-12-natural.mp3",
+   "text": "delighted",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-13-slow.mp3",
+   "text": "achievement",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-13-natural.mp3",
+   "text": "achievement",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-14-slow.mp3",
+   "text": "achieve",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-14-natural.mp3",
+   "text": "achieve",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-15-slow.mp3",
+   "text": "succeed",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-15-natural.mp3",
+   "text": "succeed",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-16-slow.mp3",
+   "text": "success",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-16-natural.mp3",
+   "text": "success",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-17-slow.mp3",
+   "text": "fail",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-17-natural.mp3",
+   "text": "fail",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-18-slow.mp3",
+   "text": "result",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-18-natural.mp3",
+   "text": "result",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-19-slow.mp3",
+   "text": "improve",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-19-natural.mp3",
+   "text": "improve",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-20-slow.mp3",
+   "text": "realise",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-20-natural.mp3",
+   "text": "realise",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-21-slow.mp3",
+   "text": "opportunity",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-21-natural.mp3",
+   "text": "opportunity",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-22-slow.mp3",
+   "text": "decision",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-22-natural.mp3",
+   "text": "decision",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-23-slow.mp3",
+   "text": "challenge",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-23-natural.mp3",
+   "text": "challenge",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-24-slow.mp3",
+   "text": "experience",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-24-natural.mp3",
+   "text": "experience",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-25-slow.mp3",
+   "text": "recently",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-25-natural.mp3",
+   "text": "recently",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-26-slow.mp3",
+   "text": "immediately",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-26-natural.mp3",
+   "text": "immediately",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-27-slow.mp3",
+   "text": "moment",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-27-natural.mp3",
+   "text": "moment",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-28-slow.mp3",
+   "text": "ages",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-28-natural.mp3",
+   "text": "ages",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-29-slow.mp3",
+   "text": "journey",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-29-natural.mp3",
+   "text": "journey",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-30-slow.mp3",
+   "text": "competition",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-30-natural.mp3",
+   "text": "competition",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-31-slow.mp3",
+   "text": "prize",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-31-natural.mp3",
+   "text": "prize",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-32-slow.mp3",
+   "text": "discover",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-32-natural.mp3",
+   "text": "discover",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-33-slow.mp3",
+   "text": "wonder",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-33-natural.mp3",
+   "text": "wonder",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-34-slow.mp3",
+   "text": "occasion",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-34-natural.mp3",
+   "text": "occasion",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-35-slow.mp3",
+   "text": "memory",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-35-natural.mp3",
+   "text": "memory",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U1-36-slow.mp3",
+   "text": "luck",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U1-36-natural.mp3",
+   "text": "luck",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/B1U1G-1-gloss.mp3",
+   "text": "مذهول",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-2-gloss.mp3",
+   "text": "خائب الأمل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-3-gloss.mp3",
+   "text": "محرَج",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-4-gloss.mp3",
+   "text": "فخور",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-5-gloss.mp3",
+   "text": "مرتاح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-6-gloss.mp3",
+   "text": "متوتر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-7-gloss.mp3",
+   "text": "واثق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-8-gloss.mp3",
+   "text": "فضولي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-9-gloss.mp3",
+   "text": "معجب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-10-gloss.mp3",
+   "text": "راضٍ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-11-gloss.mp3",
+   "text": "غيران",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-12-gloss.mp3",
+   "text": "مسرور",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-13-gloss.mp3",
+   "text": "إنجاز",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-14-gloss.mp3",
+   "text": "يحقّق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-15-gloss.mp3",
+   "text": "ينجح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-16-gloss.mp3",
+   "text": "نجاح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-17-gloss.mp3",
+   "text": "يفشل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-18-gloss.mp3",
+   "text": "نتيجة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-19-gloss.mp3",
+   "text": "يتحسّن",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-20-gloss.mp3",
+   "text": "يدرك",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-21-gloss.mp3",
+   "text": "فرصة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-22-gloss.mp3",
+   "text": "قرار",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-23-gloss.mp3",
+   "text": "تحدٍّ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-24-gloss.mp3",
+   "text": "خبرة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-25-gloss.mp3",
+   "text": "مؤخرًا",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-26-gloss.mp3",
+   "text": "فورًا",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-27-gloss.mp3",
+   "text": "لحظة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-28-gloss.mp3",
+   "text": "سنوات طويلة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-29-gloss.mp3",
+   "text": "رحلة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-30-gloss.mp3",
+   "text": "مسابقة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-31-gloss.mp3",
+   "text": "جائزة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-32-gloss.mp3",
+   "text": "يكتشف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-33-gloss.mp3",
+   "text": "يتساءل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-34-gloss.mp3",
+   "text": "مناسبة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-35-gloss.mp3",
+   "text": "ذكرى",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U1G-36-gloss.mp3",
+   "text": "حظ",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B1U1S-1-sentence.mp3",
+   "text": "I have never been so amazed.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-2-sentence.mp3",
+   "text": "I have been disappointed more than once.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-3-sentence.mp3",
+   "text": "I have never felt so embarrassed.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-4-sentence.mp3",
+   "text": "I have been proud of this for years.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-5-sentence.mp3",
+   "text": "I have felt relieved since the exam ended.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-6-sentence.mp3",
+   "text": "I have been nervous all week.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-7-sentence.mp3",
+   "text": "I have become more confident this year.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-8-sentence.mp3",
+   "text": "I have always been curious about that.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-9-sentence.mp3",
+   "text": "I have been impressed by her work.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-10-sentence.mp3",
+   "text": "I have not been satisfied with my answer.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-11-sentence.mp3",
+   "text": "I have never been jealous of anyone.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-12-sentence.mp3",
+   "text": "I have been delighted with the news.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-13-sentence.mp3",
+   "text": "Finishing the course has been my biggest achievement.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-14-sentence.mp3",
+   "text": "I have achieved more than I expected.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-15-sentence.mp3",
+   "text": "I have tried, but I have not succeeded yet.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-16-sentence.mp3",
+   "text": "The evening has been a success.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-17-sentence.mp3",
+   "text": "I have failed an exam before.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-18-sentence.mp3",
+   "text": "I have not heard the result yet.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-19-sentence.mp3",
+   "text": "My English has improved since I started.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-20-sentence.mp3",
+   "text": "I have just realised what happened.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-21-sentence.mp3",
+   "text": "I have never had an opportunity like this.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-22-sentence.mp3",
+   "text": "I have made my decision.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-23-sentence.mp3",
+   "text": "The new job has been a real challenge.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-24-sentence.mp3",
+   "text": "I have gained a lot of experience this year.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-25-sentence.mp3",
+   "text": "I have recently changed my routine.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-26-sentence.mp3",
+   "text": "I have answered every message immediately.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-27-sentence.mp3",
+   "text": "I have waited for this moment for years.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-28-sentence.mp3",
+   "text": "I have known him for ages.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-29-sentence.mp3",
+   "text": "The journey has taken four hours.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-30-sentence.mp3",
+   "text": "I have entered a competition once.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-31-sentence.mp3",
+   "text": "I have never won a prize.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-32-sentence.mp3",
+   "text": "I have discovered a new way to study.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-33-sentence.mp3",
+   "text": "I have often wondered about that.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-34-sentence.mp3",
+   "text": "I have only worn this on one occasion.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-35-sentence.mp3",
+   "text": "I have kept that as a happy memory.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U1S-36-sentence.mp3",
+   "text": "I have had good luck with this teacher.",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "D69",
+   "file": "src/assets/listen/D69.mp3",
+   "voices": "A/B, same two as the level",
+   "lines": [
+    {
+     "who": "A",
+     "text": "How was the test?"
+    },
+    {
+     "who": "B",
+     "text": "Hard. I finished at four and I am still tired."
+    },
+    {
+     "who": "A",
+     "text": "I passed. I have just seen the result on the board."
+    },
+    {
+     "who": "B",
+     "text": "I failed. I had bad luck with the last two questions."
+    },
+    {
+     "who": "A",
+     "text": "I am sorry. I was delighted when I passed, but I know how you feel."
+    },
+    {
+     "who": "B",
+     "text": "Thank you. My brother is going to help me next week."
+    },
+    {
+     "who": "A",
+     "text": "This course has been a real challenge for me too."
+    },
+    {
+     "who": "B",
+     "text": "I studied every evening for a month. It was not enough."
+    },
+    {
+     "who": "A",
+     "text": "What are you doing now?"
+    },
+    {
+     "who": "B",
+     "text": "I am waiting for the teacher. I want to ask for another opportunity."
+    },
+    {
+     "who": "A",
+     "text": "That is a good decision. I asked for one last year."
+    },
+    {
+     "who": "B",
+     "text": "I have never failed a test before."
+    },
+    {
+     "who": "A",
+     "text": "You have improved since Monday. I saw your first paper."
+    },
+    {
+     "who": "B",
+     "text": "I was nervous this morning. I could not sleep."
+    },
+    {
+     "who": "A",
+     "text": "The room was very quiet. Were the others from the competition there?"
+    },
+    {
+     "who": "B",
+     "text": "Yes, two of them. They left immediately after the test."
+    },
+    {
+     "who": "A",
+     "text": "One of them won a prize last year. She is very confident."
+    },
+    {
+     "who": "B",
+     "text": "I am curious about how she prepares. I am a little jealous. I have wondered about her results."
+    },
+    {
+     "who": "A",
+     "text": "I have known the teacher for ages. She will help you."
+    },
+    {
+     "who": "B",
+     "text": "She has had a good year with this group. I have had a bad one."
+    },
+    {
+     "who": "A",
+     "text": "You will succeed next time. Passing it will be a real achievement."
+    },
+    {
+     "who": "B",
+     "text": "I have just realised something. I have no experience of tests like this."
+    },
+    {
+     "who": "A",
+     "text": "The journey home takes two hours. I answered my messages on the way here."
+    },
+    {
+     "who": "B",
+     "text": "I will keep this moment as a memory. I have recently discovered that I like tests."
+    }
+   ]
+  },
+  {
+   "id": "D70",
+   "file": "src/assets/listen/D70.mp3",
+   "voices": "A/B, same two as the level",
+   "lines": [
+    {
+     "who": "A",
+     "text": "When did you start here?"
+    },
+    {
+     "who": "B",
+     "text": "I started in 2019. I have known this street for ages."
+    },
+    {
+     "who": "A",
+     "text": "Did you always live in this city?"
+    },
+    {
+     "who": "B",
+     "text": "I moved here twelve years ago. Before that I lived in the south."
+    },
+    {
+     "who": "A",
+     "text": "Did anyone give you an opportunity at the start?"
+    },
+    {
+     "who": "B",
+     "text": "A neighbour gave me the first one. I have recently thanked him for it."
+    },
+    {
+     "who": "A",
+     "text": "What was your biggest achievement in that time?"
+    },
+    {
+     "who": "B",
+     "text": "I opened two small shops. That was my best achievement."
+    },
+    {
+     "who": "A",
+     "text": "Did you have any failures?"
+    },
+    {
+     "who": "B",
+     "text": "I failed twice. I was disappointed with myself."
+    },
+    {
+     "who": "A",
+     "text": "What did you discover about yourself?"
+    },
+    {
+     "who": "B",
+     "text": "I discovered that I work better with people."
+    },
+    {
+     "who": "A",
+     "text": "Was there a lucky moment?"
+    },
+    {
+     "who": "B",
+     "text": "I have had a lot of luck. I have never forgotten one occasion."
+    },
+    {
+     "who": "A",
+     "text": "Was the journey difficult?"
+    },
+    {
+     "who": "B",
+     "text": "It was a long journey. I enjoyed every moment."
+    },
+    {
+     "who": "A",
+     "text": "Are you proud of the second shop?"
+    },
+    {
+     "who": "B",
+     "text": "I am proud of it, but I am not confident about the design."
+    },
+    {
+     "who": "A",
+     "text": "What changed?"
+    },
+    {
+     "who": "B",
+     "text": "I have just realised it. I did not have the experience to plan well."
+    },
+    {
+     "who": "A",
+     "text": "Did you get the success you wanted?"
+    },
+    {
+     "who": "B",
+     "text": "I have had some success. I am satisfied with what I have achieved."
+    },
+    {
+     "who": "A",
+     "text": "Were you amazed by your own start?"
+    },
+    {
+     "who": "B",
+     "text": "I was amazed by the first month. I was embarrassed by my mistakes too."
+    },
+    {
+     "who": "A",
+     "text": "Did the result change your decision?"
+    },
+    {
+     "who": "B",
+     "text": "It did. I saw the result. I improved after that."
+    },
+    {
+     "who": "A",
+     "text": "What was the hardest part?"
+    },
+    {
+     "who": "B",
+     "text": "The money was the challenge. I did not succeed at first."
+    },
+    {
+     "who": "A",
+     "text": "Do you still feel the same about the work?"
+    },
+    {
+     "who": "B",
+     "text": "I feel relieved now. I was worried for two years."
+    },
+    {
+     "who": "A",
+     "text": "Who impressed you most in those years?"
+    },
+    {
+     "who": "B",
+     "text": "My wife. She was there every morning."
+    }
+   ]
+  },
+  {
+   "id": "D71",
+   "file": "src/assets/listen/D71.mp3",
+   "voices": "A/B, same two as the level",
+   "lines": [
+    {
+     "who": "A",
+     "text": "Did you hear the news?"
+    },
+    {
+     "who": "B",
+     "text": "I heard it an hour ago. I am still amazed."
+    },
+    {
+     "who": "A",
+     "text": "Have you won a prize before?"
+    },
+    {
+     "who": "B",
+     "text": "Never. This is the first time, and it is a big success for me."
+    },
+    {
+     "who": "A",
+     "text": "I was delighted when I read it."
+    },
+    {
+     "who": "B",
+     "text": "I feel relieved now. I did not sleep well this week."
+    },
+    {
+     "who": "A",
+     "text": "Did you tell your family?"
+    },
+    {
+     "who": "B",
+     "text": "I called them immediately. My mother is curious about everything."
+    },
+    {
+     "who": "A",
+     "text": "Were you embarrassed by all this attention?"
+    },
+    {
+     "who": "B",
+     "text": "A little. I have never liked big occasions."
+    },
+    {
+     "who": "A",
+     "text": "Your answers impressed me this morning."
+    },
+    {
+     "who": "B",
+     "text": "I practised for months. I was nervous at the start."
+    },
+    {
+     "who": "A",
+     "text": "Are you going to celebrate?"
+    },
+    {
+     "who": "B",
+     "text": "Tomorrow. I want to keep today as a memory first."
+    },
+    {
+     "who": "A",
+     "text": "I was wondering if you will try the competition again."
+    },
+    {
+     "who": "B",
+     "text": "Yes. I have already decided."
+    },
+    {
+     "who": "A",
+     "text": "I was a little jealous, I must say."
+    },
+    {
+     "who": "B",
+     "text": "I was disappointed last year. That made me work harder."
+    },
+    {
+     "who": "A",
+     "text": "Have you realised how far you have come?"
+    },
+    {
+     "who": "B",
+     "text": "I have. I achieved what I wanted. I am satisfied with what I did."
+    },
+    {
+     "who": "A",
+     "text": "I am proud of you."
+    },
+    {
+     "who": "B",
+     "text": "You have been a good friend all year. I have told everyone about you."
+    }
+   ]
+  }
+ ]
+}
