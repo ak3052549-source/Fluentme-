@@ -544,5 +544,11 @@ body { background: var(--ds-page, #FAF4E9); }
 .fm-wrowspk { flex: 0 0 18px; width: 18px; height: 18px; display: inline-flex; align-items: center; justify-content: center; color: var(--clay); opacity: .55; }
 .fm-wrowspk svg { width: 16px; height: 16px; }
 .fm-wordrow:active .fm-wrowspk, .fm-wordrow-on .fm-wrowspk { opacity: 1; }
+/* A phone with no English voice: the mark changes to the mute glyph on every
+   row, so a word that cannot be heard never looks like a word that can. */
+.fm-wrowspk-off { color: var(--clay-d); opacity: .95; }
+.fm-tile-spk-off { color: var(--clay-d); background: rgba(255,255,255,.92); }
+.fm-voicenote { color: var(--clay-d); }
+.fm-wcvoice { text-align: center; font-size: 12.5px; margin-top: 8px; }
 
 .fm-examaudio { width: auto; margin: 0 auto 10px; display: block; padding: 10px 22px; font-size: 15px; }

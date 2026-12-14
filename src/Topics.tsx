@@ -11,7 +11,8 @@
 import React, { useState } from 'react';
 import { D } from './data';
 import { fmt, glossPlain, wordNoun } from './ar';
-import { speak, speakWord } from './audio';
+import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE } from './audio';
+import { Mixed } from './bidi';
 import { Icon } from './icons';
 import { ArtDefs, WordArt, hasArt, isWordOnly } from './art';
 import { Word, WORDS, wordById } from './types';
@@ -57,6 +58,7 @@ function topicsOf(units: Unit[]): Topic[] {
 
 function Tile({ w, onOpen, seen }: { w: Word; onOpen: (w: Word) => void; seen?: boolean }) {
     const drawn = hasArt(w.id);
+    const broken = useVoiceFailure();
     if (!drawn && isWordOnly(w.id)) {
         return (
             <button type="button" className="fm-tile fm-tile-word" data-wid={w.id} onClick={() => onOpen(w)}>
@@ -64,7 +66,9 @@ function Tile({ w, onOpen, seen }: { w: Word; onOpen: (w: Word) => void; seen?: 
                     <span className="fm-tile-en fm-en fm-tile-enbig">{w.en}</span>
                     <span className="fm-tile-ar">{glossPlain(w.ar)}</span>
                 </span>
-                <span className="fm-tile-spk"><Icon name="speaker" /></span>
+                <span className={'fm-tile-spk' + (broken ? ' fm-tile-spk-off' : '')}>
+                    <Icon name={broken ? 'mute' : 'speaker'} />
+                </span>
             </button>
         );
     }
@@ -76,13 +80,16 @@ function Tile({ w, onOpen, seen }: { w: Word; onOpen: (w: Word) => void; seen?: 
             <span className="fm-tile-en fm-en">{w.en}</span>
             <span className="fm-tile-ar">{glossPlain(w.ar)}</span>
             {seen && <span className="fm-tile-seen" aria-label="رأيتها في درس">•</span>}
-            <span className="fm-tile-spk"><Icon name="speaker" /></span>
+            <span className={'fm-tile-spk' + (broken ? ' fm-tile-spk-off' : '')}>
+                <Icon name={broken ? 'mute' : 'speaker'} />
+            </span>
         </button>
     );
 }
 
 function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
     const drawn = hasArt(w.id);
+    const broken = useVoiceFailure();
     return (
         <div className="fm-wcoverlay" role="dialog" aria-modal="true" aria-label={w.ar}>
             <button type="button" className="fm-wcback" onClick={onClose} aria-label="إغلاق" />
@@ -100,6 +107,9 @@ function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
                     </button>
                 </div>
                 <div className="fm-wcar">{w.ar}</div>
+                {broken ? (
+                    <div className="fm-wcvoice fm-voicenote"><Mixed text={VOICE_MESSAGE[broken]} /></div>
+                ) : null}
                 {w.pos ? <div className="fm-wcpos">{w.pos}</div> : null}
                 {w.ex_en ? (
                     <div className="fm-wcex">
@@ -137,6 +147,7 @@ function bankTopics(topics: BankTopic[]): Topic[] {
 export function Topics({ onExit, seen }: { onExit: () => void; seen?: Record<string, number> }) {
     const [open, setOpen] = useState<string | null>(null);
     const [card, setCard] = useState<Word | null>(null);
+    const broken = useVoiceFailure();
     const units = (D.units || []) as Unit[];
     const topics = topicsOf(units);
     const shelf = bankTopics((D.topics || []) as BankTopic[]);
@@ -151,6 +162,9 @@ export function Topics({ onExit, seen }: { onExit: () => void; seen?: Record<str
                     <button type="button" className="fm-x" onClick={() => setOpen(null)} aria-label="رجوع">→</button>
                     <h2 className="fm-screenh">{t ? t.title : ''}</h2>
                 </div>
+                {broken ? (
+                    <p className="fm-dim fm-small fm-voicenote"><Mixed text={VOICE_MESSAGE[broken]} /></p>
+                ) : null}
                 {(t ? t.sections : []).map((sec) => (
                     <div key={sec.id} className="fm-secblock">
                         {sec.title ? <h3 className="fm-secth">{sec.title}</h3> : null}
@@ -175,6 +189,9 @@ export function Topics({ onExit, seen }: { onExit: () => void; seen?: Record<str
                 <h2 className="fm-screenh">الكلمات بالصور</h2>
             </div>
             <p className="fm-dim">صورة لكل كلمة، والكلمة والنطق والمعنى في نفس المربع.</p>
+            {broken ? (
+                <p className="fm-dim fm-small fm-voicenote"><Mixed text={VOICE_MESSAGE[broken]} /></p>
+            ) : null}
             <h3 className="fm-shelfh">وحدات الكتاب</h3>
             <div className="fm-topiclist">
                 {topics.map((t) => {

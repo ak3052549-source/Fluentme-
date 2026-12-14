@@ -4,7 +4,7 @@ import { Mixed } from './bidi';
 import { Icon } from './icons';
 import { wordById } from './types';
 import { fmt, pointUnit, questionNoun, streakText } from './ar';
-import { speak, speakWord, VOICE_MESSAGE, VoiceState } from './audio';
+import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE, VoiceState } from './audio';
 import { Progress, weakList } from './progress';
 import { GrammarRun } from './GrammarRun';
 import { drillFor } from './grammar';
@@ -68,6 +68,11 @@ function grammarGroups(q?: string) {
 export function UnitWords({ unitId, onExit }: { unitId: string; onExit: () => void }) {
     const unit = (D.units || []).find((u: any) => u.id === unitId) || {};
     const { state, msg, playWord } = useVoice();
+    const broken = useVoiceFailure();
+    // A row on a phone that cannot speak says so: the mark turns to the mute
+    // glyph and the reason sits above the list. A word that silently does
+    // nothing is the one thing this screen must never do.
+    const voiceNote = msg || (broken ? VOICE_MESSAGE[broken] : '');
     // wordById follows the alias a repeated headword leaves behind, so a unit
     // lists every word it teaches instead of silently losing the repeats.
     const words = (unit.vocab_ids || []).map((id: string) => wordById(id)).filter(Boolean) as any[];
@@ -89,7 +94,7 @@ export function UnitWords({ unitId, onExit }: { unitId: string; onExit: () => vo
         <div className="fm-screen">
             <Top title={unit.title_ar || 'كلمات الوحدة'} onExit={onExit} />
             <p className="fm-dim fm-small">{fmt(words.length)} كلمة، مرتبة حسب المشهد الذي تسمع فيه كل كلمة. اضغط أي كلمة تسمعها مرتين: ببطء ثم بالسرعة الطبيعية.</p>
-            {msg ? <p className="fm-dim fm-small">{msg}</p> : null}
+            {voiceNote ? <p className="fm-dim fm-small fm-voicenote"><Mixed text={voiceNote} /></p> : null}
             {order.map((tid: string) => {
                 const group = words.filter((w: any) => keyOf(w) === tid);
                 return (
@@ -108,7 +113,9 @@ export function UnitWords({ unitId, onExit }: { unitId: string; onExit: () => vo
                                     <span className="fm-en" dir="ltr"><Mixed text={w.en} /></span>
                                     <span className="fm-dim"><Mixed text={w.ar} /></span>
                                 </span>
-                                <span className="fm-wrowspk"><Icon name="speaker" /></span>
+                                <span className={'fm-wrowspk' + (broken ? ' fm-wrowspk-off' : '')}>
+                                    <Icon name={broken ? 'mute' : 'speaker'} />
+                                </span>
                             </button>
                         ))}
                     </div>

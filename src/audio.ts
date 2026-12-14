@@ -1,6 +1,33 @@
+import { useEffect, useState } from 'react';
 // Speech engine: browser voices, with honest failure states.
 // iOS needs the utterance created inside the tap, voices primed after a
 // gesture, and resume() before speak. Sandboxed frames refuse outright.
+
+// The app knows when a phone cannot speak, and the learner should not have to
+// guess whether one word is broken or the sound is off for everything. The
+// first failure is remembered and shown on every word control, not only on the
+// row that was tapped.
+let voiceFailure: VoiceState | null = null;
+const failureListeners = new Set<(s: VoiceState | null) => void>();
+
+export function noteVoice(state: VoiceState) {
+    const next = state === 'blocked' || state === 'novoice' ? state : null;
+    if (next === voiceFailure) return;
+    voiceFailure = next;
+    failureListeners.forEach((f) => f(next));
+}
+
+export function useVoiceFailure(): VoiceState | null {
+    const [state, setState] = useState<VoiceState | null>(voiceFailure);
+    useEffect(() => {
+        failureListeners.add(setState);
+        setState(voiceFailure);
+        return () => {
+            failureListeners.delete(setState);
+        };
+    }, []);
+    return state;
+}
 
 export type VoiceState = 'idle' | 'speaking' | 'blocked' | 'novoice';
 
@@ -62,7 +89,11 @@ export function speak(
         onError?: (msg: string) => void;
     } = {},
 ) {
-    const onState = opts.onState || (() => {});
+    const outer = opts.onState || (() => {});
+    const onState = (st: VoiceState) => {
+        outer(st);
+        noteVoice(st);
+    };
     primeVoices();
     let started = false;
     try {
@@ -133,7 +164,11 @@ export function speakWord(
     text: string,
     opts: { onState?: (s: VoiceState) => void; slowRate?: number; rate?: number; slot?: number } = {},
 ) {
-    const onState = opts.onState || (() => {});
+    const outer = opts.onState || (() => {});
+    const onState = (st: VoiceState) => {
+        outer(st);
+        noteVoice(st);
+    };
     const word = (text || '').trim();
     if (!word) {
         onState('novoice');

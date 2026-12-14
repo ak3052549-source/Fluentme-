@@ -154,6 +154,70 @@ AUDIT = """<script>
 """
 
 
+NOVOICE_AUDIT = """<script>
+// A phone with no English voice installed: the engine refuses every word.
+(function () {
+  window.SpeechSynthesisUtterance = function (text) {
+    this.text = text; this.rate = 1; this.pitch = 1; this.lang = '';
+    this.voice = null; this.onstart = null; this.onend = null; this.onerror = null;
+  };
+  var synth = {
+    getVoices: function () { return []; },
+    addEventListener: function () {}, removeEventListener: function () {},
+    cancel: function () {}, resume: function () {}, pause: function () {},
+    speak: function (u) {
+      setTimeout(function () {
+        if (u.onerror) u.onerror({ error: 'voice-unavailable' });
+      }, 0);
+    }
+  };
+  Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true });
+})();
+
+(function () {
+  function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  async function run() {
+    var out = {};
+    var row = document.querySelector('.fm-wordrow');
+    if (row) { row.click(); await wait(900); }
+    var rows = Array.prototype.slice.call(document.querySelectorAll('.fm-wordrow'));
+    out.rows = rows.length;
+    out.rowsMarked = rows.filter(function (r) {
+      return !!r.querySelector('.fm-wrowspk-off');
+    }).length;
+    var note = document.querySelector('.fm-voicenote');
+    out.rowNote = note ? note.textContent : '';
+
+    var card = document.querySelector('.fm-topiccard');
+    if (card) { card.click(); await wait(60); }
+    var tile = document.querySelector('.fm-tile');
+    if (tile) { tile.click(); await wait(900); }
+    var tiles = Array.prototype.slice.call(document.querySelectorAll('.fm-tile'));
+    out.tiles = tiles.length;
+    out.tilesMarked = tiles.filter(function (t) {
+      return !!t.querySelector('.fm-tile-spk-off');
+    }).length;
+    var close = document.querySelector('.fm-wcback');
+    if (close) close.click();
+    await wait(30);
+    var notes = Array.prototype.slice.call(document.querySelectorAll('.fm-voicenote'));
+    out.tileNote = notes.length ? notes[notes.length - 1].textContent : '';
+
+    var pre = document.createElement('pre');
+    pre.id = 'audit';
+    pre.textContent = JSON.stringify(out);
+    document.body.appendChild(pre);
+    document.title = 'AUDIT_DONE';
+  }
+  function start() {
+    if (document.querySelectorAll('.fm-wordrow').length === 0) { setTimeout(start, 25); return; }
+    run();
+  }
+  window.addEventListener('load', function () { setTimeout(start, 80); });
+})();
+</script>
+"""
+
 def load_first_array(path):
     s = open(path, encoding='utf-8').read()
     i = s.index('= [') + 2
@@ -212,7 +276,7 @@ def expected_rows():
     return out
 
 
-def build_and_run():
+def build_and_run(audit=AUDIT, dump_to=None):
     if os.path.exists(WORK):
         shutil.rmtree(WORK)
     os.makedirs(WORK)
@@ -222,7 +286,7 @@ def build_and_run():
     open(os.path.join(WORK, 'src', 'main.tsx'), 'w', encoding='utf-8').write(HARNESS)
     idx = os.path.join(WORK, 'index.html')
     html = open(idx, encoding='utf-8').read()
-    html = html.replace('</head>', AUDIT + '</head>')
+    html = html.replace('</head>', audit + '</head>')
     open(idx, 'w', encoding='utf-8').write(html)
 
     b = subprocess.run(['npm', 'run', 'build'], cwd=WORK, capture_output=True, text=True)
@@ -306,6 +370,30 @@ def main():
           % (len(data['tileResults']), len(exp_tiles), tiles_played))
     print('rows that did not play: %d' % (len(data['results']) - rows_played
                                           + len(data['tileResults']) - tiles_played))
+
+    # A phone that cannot speak must say so on the row, not stay silent and
+    # look like a word that works. Walk that case too.
+    dom2 = build_and_run(NOVOICE_AUDIT)
+    m2 = re.search(r'<pre id="audit">(.*?)</pre>', dom2, re.S)
+    if not m2:
+        fails.append('no-voice pass: the page never reported back')
+    else:
+        raw2 = (m2.group(1).replace('&quot;', '"').replace('&amp;', '&')
+                .replace('&lt;', '<').replace('&gt;', '>'))
+        nv = json.loads(raw2)
+        print('no English voice: %d of %d word rows marked, %d of %d tiles marked'
+              % (nv['rowsMarked'], nv['rows'], nv['tilesMarked'], nv['tiles']))
+        if nv['rows'] == 0 or nv['rowsMarked'] != nv['rows']:
+            fails.append('no-voice pass: %d of %d word rows changed their mark; a row that '
+                         'cannot be heard must not look like one that can'
+                         % (nv['rowsMarked'], nv['rows']))
+        if nv['tiles'] == 0 or nv['tilesMarked'] != nv['tiles']:
+            fails.append('no-voice pass: %d of %d tiles changed their mark'
+                         % (nv['tilesMarked'], nv['tiles']))
+        if 'English' not in nv['rowNote']:
+            fails.append('no-voice pass: the word list shows no reason (%r)' % nv['rowNote'])
+        if 'English' not in nv['tileNote']:
+            fails.append('no-voice pass: the picture shelf shows no reason (%r)' % nv['tileNote'])
     if fails:
         print('\nFAIL: %d' % len(fails))
         for f in fails[:60]:
