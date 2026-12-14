@@ -116,7 +116,7 @@ export const B1U7_GRAMMAR: any[] = [
         "title_ar": "must و mustn't و have to و don't have to",
         "title_en": "must, mustn't, have to and don't have to",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "must و have to\nيقولان إن شيئًا لازم، ولا فرق بينهما في المعنى هنا. الفرق الحقيقي في النفي: mustn't تعني أن الشيء ممنوع، و don't have to\nتعني أنه غير لازم، أي مسموح لكن غير مطلوب.\nYou mustn't press it\nتعني لا تدفع أبدًا، و\nYou don't have to press it\nتعني الدفع ممكن لكنه ليس لازمًا.",
+        "rule_ar": "must و have to\nيقولان إن شيئًا لازم، ولا فرق بينهما في المعنى هنا. الفرق الحقيقي في النفي: mustn't تعني أن الشيء ممنوع، و don't have to\nتعني أنه غير لازم، أي مسموح لكن غير مطلوب.\nYou mustn't press it\nتعني لا تضغطه أبدًا، و\nYou don't have to press it\nتعني الضغط ممكن لكنه ليس لازمًا.",
         "forms": [
             {
                 "label": "لازم",
