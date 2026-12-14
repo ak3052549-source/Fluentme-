@@ -45,7 +45,28 @@ export function buildItems(unitId: string): Item[] {
     // the words that can. U1 has no earlier unit, so it keeps the old fallback.
     const metWords = metBefore(unitId);
     const fair = pool.filter((w: any) => sameShape(pool, w, 3, metWords).length >= 3);
-    const picked = shuffle(fair.length >= 5 ? fair : pool).slice(0, 5);
+    // A word may carry its own question (`ask`). Some differences cannot be
+    // asked as "choose the meaning" - the subject against the topic, the
+    // professor against the lecturer - because both answers are defensible in
+    // a bare prompt. Those words bring a frame that only one of them fits, and
+    // they are asked first so the item cannot fall outside the five.
+    const asked = shuffle(pool.filter((w: any) => w.ask && Array.isArray(w.ask.options)));
+    for (const w of asked) {
+        if (wordItems.length >= 5) break;
+        const a = w.ask as { prompt: string; options: string[]; answer: number; why?: string };
+        const opts = shuffle(a.options.slice()) as string[];
+        wordItems.push({
+            kind: 'word',
+            prompt: a.prompt,
+            en: true,
+            options: opts,
+            answer: opts.indexOf(a.options[a.answer]),
+            why: a.why || (w.en + ' = ' + w.ar + '.'),
+        });
+    }
+    const askedIds = new Set(asked.map((w: any) => w.id));
+    const picked = shuffle((fair.length >= 5 ? fair : pool).filter((w: any) => !askedIds.has(w.id)))
+        .slice(0, Math.max(0, 5 - wordItems.length));
     for (const w of picked) {
         const wrong = shuffle(sameShape(pool, w, 3, metWords))
             .filter((x: any) => !sameGloss(x.ar, w.ar) && !sameEnglish(x.en, w.en))

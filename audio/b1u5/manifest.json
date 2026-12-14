@@ -1,0 +1,1301 @@
+{
+ "unit": "B1U5",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B1U5-1-slow.mp3",
+   "text": "subject",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-1-natural.mp3",
+   "text": "subject",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-2-slow.mp3",
+   "text": "topic",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-2-natural.mp3",
+   "text": "topic",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-3-slow.mp3",
+   "text": "essay",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-3-natural.mp3",
+   "text": "essay",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-4-slow.mp3",
+   "text": "presentation",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-4-natural.mp3",
+   "text": "presentation",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-5-slow.mp3",
+   "text": "grade",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-5-natural.mp3",
+   "text": "grade",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-6-slow.mp3",
+   "text": "exam",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-6-natural.mp3",
+   "text": "exam",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-7-slow.mp3",
+   "text": "revise",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-7-natural.mp3",
+   "text": "revise",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-8-slow.mp3",
+   "text": "concentrate",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-8-natural.mp3",
+   "text": "concentrate",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-9-slow.mp3",
+   "text": "spelling",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-9-natural.mp3",
+   "text": "spelling",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-10-slow.mp3",
+   "text": "pronunciation",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-10-natural.mp3",
+   "text": "pronunciation",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-11-slow.mp3",
+   "text": "vocabulary",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-11-natural.mp3",
+   "text": "vocabulary",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-12-slow.mp3",
+   "text": "grammar",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-12-natural.mp3",
+   "text": "grammar",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-13-slow.mp3",
+   "text": "college",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-13-natural.mp3",
+   "text": "college",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-14-slow.mp3",
+   "text": "degree",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-14-natural.mp3",
+   "text": "degree",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-15-slow.mp3",
+   "text": "qualification",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-15-natural.mp3",
+   "text": "qualification",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-16-slow.mp3",
+   "text": "certificate",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-16-natural.mp3",
+   "text": "certificate",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-17-slow.mp3",
+   "text": "lecture",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-17-natural.mp3",
+   "text": "lecture",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-18-slow.mp3",
+   "text": "lecturer",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-18-natural.mp3",
+   "text": "lecturer",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-19-slow.mp3",
+   "text": "professor",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-19-natural.mp3",
+   "text": "professor",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-20-slow.mp3",
+   "text": "library",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-20-natural.mp3",
+   "text": "library",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-21-slow.mp3",
+   "text": "notebook",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-21-natural.mp3",
+   "text": "notebook",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-22-slow.mp3",
+   "text": "folder",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-22-natural.mp3",
+   "text": "folder",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-23-slow.mp3",
+   "text": "education",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-23-natural.mp3",
+   "text": "education",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-24-slow.mp3",
+   "text": "progress",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-24-natural.mp3",
+   "text": "progress",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-25-slow.mp3",
+   "text": "history",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-25-natural.mp3",
+   "text": "history",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-26-slow.mp3",
+   "text": "geography",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-26-natural.mp3",
+   "text": "geography",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-27-slow.mp3",
+   "text": "literature",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-27-natural.mp3",
+   "text": "literature",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-28-slow.mp3",
+   "text": "biology",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-28-natural.mp3",
+   "text": "biology",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-29-slow.mp3",
+   "text": "chemistry",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-29-natural.mp3",
+   "text": "chemistry",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-30-slow.mp3",
+   "text": "physics",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-30-natural.mp3",
+   "text": "physics",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-31-slow.mp3",
+   "text": "knowledge",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-31-natural.mp3",
+   "text": "knowledge",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-32-slow.mp3",
+   "text": "translate",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-32-natural.mp3",
+   "text": "translate",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-33-slow.mp3",
+   "text": "classmate",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-33-natural.mp3",
+   "text": "classmate",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-34-slow.mp3",
+   "text": "pupil",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-34-natural.mp3",
+   "text": "pupil",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-35-slow.mp3",
+   "text": "correct",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-35-natural.mp3",
+   "text": "correct",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U5-36-slow.mp3",
+   "text": "revision",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U5-36-natural.mp3",
+   "text": "revision",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/B1U5G-1-gloss.mp3",
+   "text": "مادة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-2-gloss.mp3",
+   "text": "موضوع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-3-gloss.mp3",
+   "text": "مقال",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-4-gloss.mp3",
+   "text": "عرض تقديمي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-5-gloss.mp3",
+   "text": "تقدير",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-6-gloss.mp3",
+   "text": "امتحان",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-7-gloss.mp3",
+   "text": "يراجع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-8-gloss.mp3",
+   "text": "يركّز",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-9-gloss.mp3",
+   "text": "تهجئة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-10-gloss.mp3",
+   "text": "نطق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-11-gloss.mp3",
+   "text": "مفردات",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-12-gloss.mp3",
+   "text": "قواعد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-13-gloss.mp3",
+   "text": "كلية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-14-gloss.mp3",
+   "text": "شهادة جامعية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-15-gloss.mp3",
+   "text": "مؤهل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-16-gloss.mp3",
+   "text": "شهادة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-17-gloss.mp3",
+   "text": "محاضرة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-18-gloss.mp3",
+   "text": "محاضر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-19-gloss.mp3",
+   "text": "أستاذ جامعي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-20-gloss.mp3",
+   "text": "مكتبة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-21-gloss.mp3",
+   "text": "دفتر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-22-gloss.mp3",
+   "text": "مجلد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-23-gloss.mp3",
+   "text": "تعليم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-24-gloss.mp3",
+   "text": "تقدّم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-25-gloss.mp3",
+   "text": "تاريخ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-26-gloss.mp3",
+   "text": "جغرافيا",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-27-gloss.mp3",
+   "text": "أدب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-28-gloss.mp3",
+   "text": "أحياء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-29-gloss.mp3",
+   "text": "كيمياء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-30-gloss.mp3",
+   "text": "فيزياء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-31-gloss.mp3",
+   "text": "معرفة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-32-gloss.mp3",
+   "text": "يترجم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-33-gloss.mp3",
+   "text": "زميل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-34-gloss.mp3",
+   "text": "تلميذ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-35-gloss.mp3",
+   "text": "صحيح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U5G-36-gloss.mp3",
+   "text": "مراجعة",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B1U5S-1-sentence.mp3",
+   "text": "History and biology are two of my subjects.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-2-sentence.mp3",
+   "text": "Today's lesson is about volcanoes, so the topic is volcanoes.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-3-sentence.mp3",
+   "text": "I wrote a four-page essay about my city.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-4-sentence.mp3",
+   "text": "I have to give a presentation on Monday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-5-sentence.mp3",
+   "text": "I need a good grade to pass.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-6-sentence.mp3",
+   "text": "The exam is in June.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-7-sentence.mp3",
+   "text": "I revise ten words every evening.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-8-sentence.mp3",
+   "text": "I concentrate better in the morning.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-9-sentence.mp3",
+   "text": "My spelling is better when I read aloud.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-10-sentence.mp3",
+   "text": "Her pronunciation is clear.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-11-sentence.mp3",
+   "text": "The vocabulary in this book is new to me.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-12-sentence.mp3",
+   "text": "Grammar is easier with examples.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-13-sentence.mp3",
+   "text": "The college is near the library.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-14-sentence.mp3",
+   "text": "I want a degree in education.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-15-sentence.mp3",
+   "text": "This course leads to a qualification.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-16-sentence.mp3",
+   "text": "Take your old certificate with you.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-17-sentence.mp3",
+   "text": "The lecture starts at nine.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-18-sentence.mp3",
+   "text": "The lecturer explains everything clearly.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-19-sentence.mp3",
+   "text": "The professor leads the department.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-20-sentence.mp3",
+   "text": "I study in the library every evening.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-21-sentence.mp3",
+   "text": "I write the new words in my notebook.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-22-sentence.mp3",
+   "text": "Keep the papers in this folder.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-23-sentence.mp3",
+   "text": "She works in education.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-24-sentence.mp3",
+   "text": "My progress is slow but real.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-25-sentence.mp3",
+   "text": "I chose history and literature.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-26-sentence.mp3",
+   "text": "Geography is maps and countries.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-27-sentence.mp3",
+   "text": "Literature is my favourite subject.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-28-sentence.mp3",
+   "text": "Biology is fine, but chemistry is hard.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-29-sentence.mp3",
+   "text": "Chemistry is the hard one.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-30-sentence.mp3",
+   "text": "Physics is harder than biology.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-31-sentence.mp3",
+   "text": "The course gave me knowledge I use at work.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-32-sentence.mp3",
+   "text": "I translate every new word into Arabic.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-33-sentence.mp3",
+   "text": "My classmate and I study together.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-34-sentence.mp3",
+   "text": "The pupil learns two languages at once.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-35-sentence.mp3",
+   "text": "The answer is correct.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U5S-36-sentence.mp3",
+   "text": "The revision class is on Thursday.",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "D81",
+   "file": "src/assets/listen/D81.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "I have to choose my subjects this week, and I don't know where to start."
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "Start with the timetable. History and geography are on Monday, and literature is on Tuesday."
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "I'm good at literature. The teacher who taught us last year made it easy."
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "Then take it. What about science?"
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "Biology is fine. Chemistry is the hard one."
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "If you take biology and chemistry, you can study medicine later."
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "I don't want medicine. I want to teach, so education is the course for me."
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "Then literature and history are your subjects, and biology keeps the door open."
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "My classmate chose chemistry and physics, and she is already behind."
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "Then study together. Two people learn faster than one."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "Is there a lecture about teaching this term?"
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "Every Friday. The lecturer is new, and she explains everything clearly."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "And the professor? Is he the one who wrote our book?"
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "No, the professor leads the department. He has been here for twenty years."
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "I have been reading his book. It is the one with the blue cover."
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "Then ask him after the lecture. He stays and answers questions."
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "I will. Where do I hand in the form?"
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "At the office by the library, before Friday."
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "And the topic I chose for the essay? Is it too wide?"
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "It is. Make it narrower, or you will write twenty pages."
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "I have been reading about it all week, so I have plenty of notes in my notebook."
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "Then write four pages, and keep your notes. The course ends with a presentation."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "My spelling is bad, and my grammar is worse."
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "That is a small problem. Read the essay aloud before you hand it in. The words you stumble on are the ones you cannot spell."
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "Good idea. And the vocabulary?"
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "Learn ten words a day, and revise them on Sunday. That is all the revision you need."
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "I am going to take literature and history, then."
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "Good. If you read one book a week, the essay will be easy."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "You make it sound simple."
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "It is not easy, but it is simple. Come early on Friday, and bring the notebook."
+    }
+   ]
+  },
+  {
+   "id": "D82",
+   "file": "src/assets/listen/D82.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "Did you understand the lecture this morning?"
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "Most of it. I was writing in my notebook the whole time."
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "I couldn't concentrate. The room was too hot."
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "Take the seat by the window next week."
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "The lecturer spoke fast, and her vocabulary is difficult."
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "Her pronunciation is clear, though. You will get used to her in a month."
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "I translate every new word into Arabic. That is how I remember it."
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "Then check your progress every month, not every day."
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "Is she a professor?"
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "No, she is a lecturer. The professor leads the department and gives two lectures a term."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "So the professor is above her?"
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "He is. She marks our essays, and he marks the exam papers."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "When is the exam?"
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "In June. If you revise every week, you will pass easily."
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "I have been revising since March, but my grammar is still weak."
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "Grammar is the easy part. Do the exercises at the back of the book."
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "I do them, then I forget them. Correct me when I say it wrong."
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "Then write your own sentences. That is how knowledge stays with you."
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "Which subject is hardest?"
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "Biology, for most people. The vocabulary alone is a language."
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "Then I will take chemistry next year and leave physics."
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "Physics is the harder of the two, so that is a sensible choice."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "My classmate is doing history instead."
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "Geography is maps and history is reading. Choose the one you can remember."
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "What grade do I need?"
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "Sixty to pass, eighty for a good grade."
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "And the certificate at the end?"
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "You get a qualification, and then a degree if you continue."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "I want the degree. Which college?"
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "The one near the library, if your grades are good enough."
+    },
+    {
+     "i": 31,
+     "who": "A",
+     "text": "A pupil from my old school is applying there too."
+    },
+    {
+     "i": 32,
+     "who": "B",
+     "text": "Then you can revise together. You will both do better."
+    },
+    {
+     "i": 33,
+     "who": "A",
+     "text": "Where is your folder? I want to copy your notes."
+    },
+    {
+     "i": 34,
+     "who": "B",
+     "text": "Here. Give it back on Thursday, because I need it for the revision class."
+    },
+    {
+     "i": 35,
+     "who": "A",
+     "text": "I will. And thank you for explaining the lecture to me."
+    },
+    {
+     "i": 36,
+     "who": "B",
+     "text": "Any time. Ask me before the exam, not after."
+    }
+   ]
+  },
+  {
+   "id": "D83",
+   "file": "src/assets/listen/D83.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "How was your first term?"
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "Hard. I had forgotten how to study."
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "You have been working all day and studying at night."
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "Yes, and my progress is slow. I concentrate better in the morning, but the library opens late."
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "The course gave you knowledge you can use at work."
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "It did, and I finished the essay."
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "The one about education?"
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "The same. I wrote about the pupil who learns two languages at once."
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "That is a good topic. Did you use the library?"
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "Every evening. The librarian found me the books I needed."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "And your spelling? You were worried about it."
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "Better. I read every line aloud before I hand it in, and I correct the grammar myself."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "What about the exam?"
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "Next month. If I revise the vocabulary every day, I will be ready."
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "Your pronunciation has improved too."
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "The lecturer who sits at the front corrects me when I read."
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "Is she the one who translated the poem?"
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "The same. She speaks four languages, and she is learning a fifth."
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "I could never do that."
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "You could. Start with one page a day, and it becomes a habit."
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "Maybe. I want a certificate for my job."
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "Then take the evening course at the college. It is cheap, and it leads to a qualification."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "How long is it?"
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "Two terms. After that you can take the degree, if you have the grades."
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "And the subjects? Is history one of them?"
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "History, literature and biology. You choose two, and you give a presentation on the third."
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "I will ask about it tomorrow. Is the office near the library?"
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "Next to it. Take your old certificate with you."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "I will. And thank you for the folder of notes."
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "Keep it. I have a copy, and you will need it more than me."
+    }
+   ]
+  }
+ ]
+}

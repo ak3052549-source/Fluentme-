@@ -20,6 +20,10 @@ export type Word = {
     // picture later without reshaping the data or the screens that read it.
     img?: string;
     img_alt?: string;
+    // A question the word brings with it, used instead of the automatic
+    // "choose the meaning" item. For differences a bare prompt cannot ask
+    // fairly, such as the subject against the topic: the frame does the work.
+    ask?: { prompt: string; options: string[]; answer: number; why?: string };
 };
 
 export const WORDS: Word[] = (D.vocab || []) as Word[];

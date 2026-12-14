@@ -30305,6 +30305,1333 @@ var B1U4_DIALOGUES = [
 		]
 	}
 ];
+// src/data/b1u5.ts
+var B1U5 = [
+	{
+		"id": "B1U5-1",
+		"unit": "B1U5",
+		"en": "subject",
+		"ar": "مادة",
+		"pos": "اسم",
+		"ex_en": "History and biology are two of my subjects.",
+		"ex_ar": "التاريخ والأحياء مادتان من موادي.",
+		"text": "D81",
+		"group": "في الصف",
+		"src": "added",
+		"section": "B1U5S1",
+		"ask": {
+			"prompt": "History and biology are two of your ______.",
+			"options": [
+				"subjects",
+				"topics",
+				"marks",
+				"lessons"
+			],
+			"answer": 0,
+			"why": "The subject is the course itself, history or biology. The topic is what one lesson is about."
+		}
+	},
+	{
+		"id": "B1U5-2",
+		"unit": "B1U5",
+		"en": "topic",
+		"ar": "موضوع",
+		"pos": "اسم",
+		"ex_en": "Today's lesson is about volcanoes, so the topic is volcanoes.",
+		"ex_ar": "درس اليوم عن البراكين، فالموضوع هو البراكين.",
+		"text": "D81",
+		"group": "في الصف",
+		"src": "added",
+		"section": "B1U5S1",
+		"ask": {
+			"prompt": "Today's lesson is about volcanoes. Volcanoes are the ______.",
+			"options": [
+				"topic",
+				"subject",
+				"grade",
+				"lecture"
+			],
+			"answer": 0,
+			"why": "The topic is what the lesson is about. The subject is the course itself."
+		}
+	},
+	{
+		"id": "B1U5-3",
+		"unit": "B1U5",
+		"en": "essay",
+		"ar": "مقال",
+		"pos": "اسم",
+		"ex_en": "I wrote a four-page essay about my city.",
+		"ex_ar": "كتبت مقالًا من أربع صفحات عن مدينتي.",
+		"text": "D81",
+		"group": "في الصف",
+		"src": "added",
+		"section": "B1U5S1"
+	},
+	{
+		"id": "B1U5-4",
+		"unit": "B1U5",
+		"en": "presentation",
+		"ar": "عرض تقديمي",
+		"pos": "اسم",
+		"ex_en": "I have to give a presentation on Monday.",
+		"ex_ar": "عليّ أن أقدّم عرضًا يوم الاثنين.",
+		"text": "D81",
+		"group": "في الصف",
+		"src": "added",
+		"section": "B1U5S1"
+	},
+	{
+		"id": "B1U5-5",
+		"unit": "B1U5",
+		"en": "grade",
+		"ar": "تقدير",
+		"pos": "اسم",
+		"ex_en": "I need a good grade to pass.",
+		"ex_ar": "أحتاج تقديرًا جيدًا لأنجح.",
+		"text": "D82",
+		"group": "في الصف",
+		"src": "added",
+		"section": "B1U5S1"
+	},
+	{
+		"id": "B1U5-6",
+		"unit": "B1U5",
+		"en": "exam",
+		"ar": "امتحان",
+		"pos": "اسم",
+		"ex_en": "The exam is in June.",
+		"ex_ar": "الامتحان في يونيو.",
+		"text": "D82",
+		"group": "في الصف",
+		"src": "added",
+		"section": "B1U5S1"
+	},
+	{
+		"id": "B1U5-7",
+		"unit": "B1U5",
+		"en": "revise",
+		"ar": "يراجع",
+		"pos": "فعل",
+		"ex_en": "I revise ten words every evening.",
+		"ex_ar": "أراجع عشر كلمات كل مساء.",
+		"text": "D81",
+		"group": "في الصف",
+		"src": "added",
+		"section": "B1U5S1"
+	},
+	{
+		"id": "B1U5-8",
+		"unit": "B1U5",
+		"en": "concentrate",
+		"ar": "يركّز",
+		"pos": "فعل",
+		"ex_en": "I concentrate better in the morning.",
+		"ex_ar": "أركّز أفضل في الصباح.",
+		"text": "D82",
+		"group": "في الصف",
+		"src": "added",
+		"section": "B1U5S1"
+	},
+	{
+		"id": "B1U5-9",
+		"unit": "B1U5",
+		"en": "spelling",
+		"ar": "تهجئة",
+		"pos": "اسم",
+		"ex_en": "My spelling is better when I read aloud.",
+		"ex_ar": "تهجئتي أفضل عندما أقرأ بصوت عالٍ.",
+		"text": "D81",
+		"group": "في الصف",
+		"src": "added",
+		"section": "B1U5S1"
+	},
+	{
+		"id": "B1U5-10",
+		"unit": "B1U5",
+		"en": "pronunciation",
+		"ar": "نطق",
+		"pos": "اسم",
+		"ex_en": "Her pronunciation is clear.",
+		"ex_ar": "نطقها واضح.",
+		"text": "D82",
+		"group": "في الصف",
+		"src": "added",
+		"section": "B1U5S1"
+	},
+	{
+		"id": "B1U5-11",
+		"unit": "B1U5",
+		"en": "vocabulary",
+		"ar": "مفردات",
+		"pos": "اسم",
+		"ex_en": "The vocabulary in this book is new to me.",
+		"ex_ar": "مفردات هذا الكتاب جديدة عليّ.",
+		"text": "D81",
+		"group": "في الصف",
+		"src": "added",
+		"section": "B1U5S1"
+	},
+	{
+		"id": "B1U5-12",
+		"unit": "B1U5",
+		"en": "grammar",
+		"ar": "قواعد",
+		"pos": "اسم",
+		"ex_en": "Grammar is easier with examples.",
+		"ex_ar": "القواعد أسهل مع الأمثلة.",
+		"text": "D82",
+		"group": "في الصف",
+		"src": "added",
+		"section": "B1U5S1"
+	},
+	{
+		"id": "B1U5-13",
+		"unit": "B1U5",
+		"en": "college",
+		"ar": "كلية",
+		"pos": "اسم",
+		"ex_en": "The college is near the library.",
+		"ex_ar": "الكلية قريبة من المكتبة.",
+		"text": "D82",
+		"group": "بعد المدرسة",
+		"src": "added",
+		"section": "B1U5S2"
+	},
+	{
+		"id": "B1U5-14",
+		"unit": "B1U5",
+		"en": "degree",
+		"ar": "شهادة جامعية",
+		"pos": "اسم",
+		"ex_en": "I want a degree in education.",
+		"ex_ar": "أريد شهادة جامعية في التعليم.",
+		"text": "D82",
+		"group": "بعد المدرسة",
+		"src": "added",
+		"section": "B1U5S2"
+	},
+	{
+		"id": "B1U5-15",
+		"unit": "B1U5",
+		"en": "qualification",
+		"ar": "مؤهل",
+		"pos": "اسم",
+		"ex_en": "This course leads to a qualification.",
+		"ex_ar": "هذا الكورس يؤدي إلى مؤهل.",
+		"text": "D82",
+		"group": "بعد المدرسة",
+		"src": "added",
+		"section": "B1U5S2"
+	},
+	{
+		"id": "B1U5-16",
+		"unit": "B1U5",
+		"en": "certificate",
+		"ar": "شهادة",
+		"pos": "اسم",
+		"ex_en": "Take your old certificate with you.",
+		"ex_ar": "خذ شهادتك القديمة معك.",
+		"text": "D83",
+		"group": "بعد المدرسة",
+		"src": "added",
+		"section": "B1U5S2"
+	},
+	{
+		"id": "B1U5-17",
+		"unit": "B1U5",
+		"en": "lecture",
+		"ar": "محاضرة",
+		"pos": "اسم",
+		"ex_en": "The lecture starts at nine.",
+		"ex_ar": "المحاضرة تبدأ في التاسعة.",
+		"text": "D81",
+		"group": "بعد المدرسة",
+		"src": "added",
+		"section": "B1U5S2"
+	},
+	{
+		"id": "B1U5-18",
+		"unit": "B1U5",
+		"en": "lecturer",
+		"ar": "محاضر",
+		"pos": "اسم",
+		"ex_en": "The lecturer explains everything clearly.",
+		"ex_ar": "المحاضر يشرح كل شيء بوضوح.",
+		"text": "D81",
+		"group": "بعد المدرسة",
+		"src": "added",
+		"section": "B1U5S2"
+	},
+	{
+		"id": "B1U5-19",
+		"unit": "B1U5",
+		"en": "professor",
+		"ar": "أستاذ جامعي",
+		"pos": "اسم",
+		"ex_en": "The professor leads the department.",
+		"ex_ar": "الأستاذ الجامعي يرأس القسم.",
+		"text": "D81",
+		"group": "بعد المدرسة",
+		"src": "added",
+		"section": "B1U5S2",
+		"ask": {
+			"prompt": "Who leads the department?",
+			"options": [
+				"the professor",
+				"the lecturer",
+				"the pupil",
+				"the classmate"
+			],
+			"answer": 0,
+			"why": "The professor leads the department and gives two lectures a term. The lecturer teaches the class and marks the essays."
+		}
+	},
+	{
+		"id": "B1U5-20",
+		"unit": "B1U5",
+		"en": "library",
+		"ar": "مكتبة",
+		"pos": "اسم",
+		"ex_en": "I study in the library every evening.",
+		"ex_ar": "أدرس في المكتبة كل مساء.",
+		"text": "D81",
+		"group": "بعد المدرسة",
+		"src": "added",
+		"section": "B1U5S2"
+	},
+	{
+		"id": "B1U5-21",
+		"unit": "B1U5",
+		"en": "notebook",
+		"ar": "دفتر",
+		"pos": "اسم",
+		"ex_en": "I write the new words in my notebook.",
+		"ex_ar": "أكتب الكلمات الجديدة في دفتري.",
+		"text": "D81",
+		"group": "بعد المدرسة",
+		"src": "added",
+		"section": "B1U5S2"
+	},
+	{
+		"id": "B1U5-22",
+		"unit": "B1U5",
+		"en": "folder",
+		"ar": "مجلد",
+		"pos": "اسم",
+		"ex_en": "Keep the papers in this folder.",
+		"ex_ar": "احفظ الأوراق في هذا المجلد.",
+		"text": "D82",
+		"group": "بعد المدرسة",
+		"src": "added",
+		"section": "B1U5S2"
+	},
+	{
+		"id": "B1U5-23",
+		"unit": "B1U5",
+		"en": "education",
+		"ar": "تعليم",
+		"pos": "اسم",
+		"ex_en": "She works in education.",
+		"ex_ar": "هي تعمل في التعليم.",
+		"text": "D81",
+		"group": "بعد المدرسة",
+		"src": "added",
+		"section": "B1U5S2"
+	},
+	{
+		"id": "B1U5-24",
+		"unit": "B1U5",
+		"en": "progress",
+		"ar": "تقدّم",
+		"pos": "اسم",
+		"ex_en": "My progress is slow but real.",
+		"ex_ar": "تقدّمي بطيء لكنه حقيقي.",
+		"text": "D82",
+		"group": "بعد المدرسة",
+		"src": "added",
+		"section": "B1U5S2"
+	},
+	{
+		"id": "B1U5-25",
+		"unit": "B1U5",
+		"en": "history",
+		"ar": "تاريخ",
+		"pos": "اسم",
+		"ex_en": "I chose history and literature.",
+		"ex_ar": "اخترت التاريخ والأدب.",
+		"text": "D81",
+		"group": "المواد والنتائج",
+		"src": "added",
+		"section": "B1U5S3"
+	},
+	{
+		"id": "B1U5-26",
+		"unit": "B1U5",
+		"en": "geography",
+		"ar": "جغرافيا",
+		"pos": "اسم",
+		"ex_en": "Geography is maps and countries.",
+		"ex_ar": "الجغرافيا خرائط وبلدان.",
+		"text": "D81",
+		"group": "المواد والنتائج",
+		"src": "added",
+		"section": "B1U5S3"
+	},
+	{
+		"id": "B1U5-27",
+		"unit": "B1U5",
+		"en": "literature",
+		"ar": "أدب",
+		"pos": "اسم",
+		"ex_en": "Literature is my favourite subject.",
+		"ex_ar": "الأدب مادتي المفضلة.",
+		"text": "D81",
+		"group": "المواد والنتائج",
+		"src": "added",
+		"section": "B1U5S3"
+	},
+	{
+		"id": "B1U5-28",
+		"unit": "B1U5",
+		"en": "biology",
+		"ar": "أحياء",
+		"pos": "اسم",
+		"ex_en": "Biology is fine, but chemistry is hard.",
+		"ex_ar": "الأحياء جيدة، لكن الكيمياء صعبة.",
+		"text": "D81",
+		"group": "المواد والنتائج",
+		"src": "added",
+		"section": "B1U5S3"
+	},
+	{
+		"id": "B1U5-29",
+		"unit": "B1U5",
+		"en": "chemistry",
+		"ar": "كيمياء",
+		"pos": "اسم",
+		"ex_en": "Chemistry is the hard one.",
+		"ex_ar": "الكيمياء هي الصعبة.",
+		"text": "D81",
+		"group": "المواد والنتائج",
+		"src": "added",
+		"section": "B1U5S3"
+	},
+	{
+		"id": "B1U5-30",
+		"unit": "B1U5",
+		"en": "physics",
+		"ar": "فيزياء",
+		"pos": "اسم",
+		"ex_en": "Physics is harder than biology.",
+		"ex_ar": "الفيزياء أصعب من الأحياء.",
+		"text": "D81",
+		"group": "المواد والنتائج",
+		"src": "added",
+		"section": "B1U5S3"
+	},
+	{
+		"id": "B1U5-31",
+		"unit": "B1U5",
+		"en": "knowledge",
+		"ar": "معرفة",
+		"pos": "اسم",
+		"ex_en": "The course gave me knowledge I use at work.",
+		"ex_ar": "أعطاني الكورس معرفة أستخدمها في العمل.",
+		"text": "D83",
+		"group": "المواد والنتائج",
+		"src": "added",
+		"section": "B1U5S3"
+	},
+	{
+		"id": "B1U5-32",
+		"unit": "B1U5",
+		"en": "translate",
+		"ar": "يترجم",
+		"pos": "فعل",
+		"ex_en": "I translate every new word into Arabic.",
+		"ex_ar": "أترجم كل كلمة جديدة إلى العربية.",
+		"text": "D82",
+		"group": "المواد والنتائج",
+		"src": "added",
+		"section": "B1U5S3"
+	},
+	{
+		"id": "B1U5-33",
+		"unit": "B1U5",
+		"en": "classmate",
+		"ar": "زميل",
+		"pos": "اسم",
+		"ex_en": "My classmate and I study together.",
+		"ex_ar": "زميلي وأنا ندرس معًا.",
+		"text": "D81",
+		"group": "المواد والنتائج",
+		"src": "added",
+		"section": "B1U5S3"
+	},
+	{
+		"id": "B1U5-34",
+		"unit": "B1U5",
+		"en": "pupil",
+		"ar": "تلميذ",
+		"pos": "اسم",
+		"ex_en": "The pupil learns two languages at once.",
+		"ex_ar": "التلميذ يتعلّم لغتين في وقت واحد.",
+		"text": "D82",
+		"group": "المواد والنتائج",
+		"src": "added",
+		"section": "B1U5S3"
+	},
+	{
+		"id": "B1U5-35",
+		"unit": "B1U5",
+		"en": "correct",
+		"ar": "صحيح",
+		"pos": "صفة",
+		"ex_en": "The answer is correct.",
+		"ex_ar": "الجواب صحيح.",
+		"text": "D82",
+		"group": "المواد والنتائج",
+		"src": "added",
+		"section": "B1U5S3"
+	},
+	{
+		"id": "B1U5-36",
+		"unit": "B1U5",
+		"en": "revision",
+		"ar": "مراجعة",
+		"pos": "اسم",
+		"ex_en": "The revision class is on Thursday.",
+		"ex_ar": "حصة المراجعة يوم الخميس.",
+		"text": "D82",
+		"group": "المواد والنتائج",
+		"src": "added",
+		"section": "B1U5S3"
+	}
+];
+var B1U5_PATTERNS = [
+	{
+		"id": "B1U5-P1",
+		"unit": "B1U5",
+		"frame": "The person who + verb",
+		"en": "The lecturer who teaches us is new.",
+		"ar": "المحاضر الذي يدرّسنا جديد.",
+		"when_ar": "who للشخص",
+		"src": "added"
+	},
+	{
+		"id": "B1U5-P2",
+		"unit": "B1U5",
+		"frame": "The thing that + verb",
+		"en": "The book that helped me is cheap.",
+		"ar": "الكتاب الذي ساعدني رخيص.",
+		"when_ar": "that للشيء",
+		"src": "added"
+	},
+	{
+		"id": "B1U5-P3",
+		"unit": "B1U5",
+		"frame": "The place where + verb",
+		"en": "The library where I study is quiet.",
+		"ar": "المكتبة التي أدرس فيها هادئة.",
+		"when_ar": "where للمكان",
+		"src": "added"
+	},
+	{
+		"id": "B1U5-P4",
+		"unit": "B1U5",
+		"frame": "The course which + verb",
+		"en": "The course which starts in June is full.",
+		"ar": "الكورس الذي يبدأ في يونيو ممتلئ.",
+		"when_ar": "which للشيء",
+		"src": "added"
+	},
+	{
+		"id": "B1U5-P5",
+		"unit": "B1U5",
+		"frame": "The one who + verb",
+		"en": "She is the one who translated the poem.",
+		"ar": "هي التي ترجمت القصيدة.",
+		"when_ar": "the one who للتعريف",
+		"src": "added"
+	},
+	{
+		"id": "B1U5-P6",
+		"unit": "B1U5",
+		"frame": "If + present, will + base",
+		"en": "If you revise every week, you will pass.",
+		"ar": "إن راجعت كل أسبوع، ستنجح.",
+		"when_ar": "الشرط الأول",
+		"src": "added"
+	},
+	{
+		"id": "B1U5-P7",
+		"unit": "B1U5",
+		"frame": "If + present, can + base",
+		"en": "If you take biology, you can study medicine.",
+		"ar": "إن أخذت الأحياء، تستطيع دراسة الطب.",
+		"when_ar": "الشرط الأول مع can",
+		"src": "added"
+	},
+	{
+		"id": "B1U5-P8",
+		"unit": "B1U5",
+		"frame": "If + present, imperative",
+		"en": "If you read aloud, correct the spelling.",
+		"ar": "إن قرأت بصوت عالٍ، صحّح التهجئة.",
+		"when_ar": "الشرط الأول مع الأمر",
+		"src": "added"
+	},
+	{
+		"id": "B1U5-P9",
+		"unit": "B1U5",
+		"frame": "The subject I chose",
+		"en": "History is the subject I chose.",
+		"ar": "التاريخ هو المادة التي اخترتها.",
+		"when_ar": "حذف who/that بعد المفعول",
+		"src": "added"
+	},
+	{
+		"id": "B1U5-P10",
+		"unit": "B1U5",
+		"frame": "The term when + clause",
+		"en": "June is the month when the exam is.",
+		"ar": "يونيو هو الشهر الذي فيه الامتحان.",
+		"when_ar": "when للزمن",
+		"src": "added"
+	}
+];
+var B1U5_UNIT = {
+	"id": "B1U5",
+	"level": "B1",
+	"title_ar": "التعلّم والدراسة: who و which و if",
+	"title_en": "Learning and study: relative clauses and the first conditional",
+	"goal_ar": "تتحدث عن دراستك: المادة التي اخترتها، والمعلّم الذي ساعدك، وما سيحدث إن راجعت.",
+	"book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+	"vocab_ids": B1U5.map((w) => w.id),
+	"sections": [
+		{
+			"id": "B1U5S1",
+			"title_ar": "في الصف",
+			"vocab_ids": B1U5.filter((w) => w.section === "B1U5S1").map((w) => w.id)
+		},
+		{
+			"id": "B1U5S2",
+			"title_ar": "بعد المدرسة",
+			"vocab_ids": B1U5.filter((w) => w.section === "B1U5S2").map((w) => w.id)
+		},
+		{
+			"id": "B1U5S3",
+			"title_ar": "المواد والنتائج",
+			"vocab_ids": B1U5.filter((w) => w.section === "B1U5S3").map((w) => w.id)
+		}
+	]
+};
+// src/data/b1u5grammar.ts
+var B1U5_GRAMMAR = [{
+	"id": "B1G9",
+	"order": 86,
+	"level": "B1",
+	"unit": "B1U5",
+	"block": "H",
+	"family": "",
+	"title_ar": "الجملة الواصلة: who و which و where",
+	"title_en": "relative clauses: who, which and where",
+	"book_ref": "Cambridge B1 Preliminary list, August 2025",
+	"rule_ar": "نضع جملة صغيرة بعد الاسم لنقول أي شخص أو أي شيء أو أي مكان نقصده. للأشخاص who، وللأشياء which أو that، وللأماكن where. ولا نعيد الاسم بعدها: نقول the teacher who taught us، لا the teacher who he taught us.",
+	"forms": [
+		{
+			"label": "للشخص",
+			"example": "The lecturer who teaches us is new."
+		},
+		{
+			"label": "للشيء",
+			"example": "The book that helped me is cheap."
+		},
+		{
+			"label": "للمكان",
+			"example": "The library where I study is quiet."
+		}
+	],
+	"common_mistake_ar": "الخطأ|The teacher who he taught us was kind.\nالصواب|The teacher who taught us was kind.",
+	"example": "The lecturer who teaches us is new. / The book that helped me is cheap. / The library where I study is quiet.",
+	"examples": [
+		"The lecturer who teaches us is new.",
+		"The book that helped me is cheap.",
+		"The library where I study is quiet."
+	],
+	"exercises": [
+		{
+			"kind": "choice",
+			"q": "The lecturer ___ teaches us is new.",
+			"options": [
+				"who",
+				"which",
+				"where",
+				"what"
+			],
+			"answer": 0,
+			"why": "للشخص نستخدم who."
+		},
+		{
+			"kind": "choice",
+			"q": "The library ___ I study is quiet.",
+			"options": [
+				"where",
+				"who",
+				"which",
+				"what"
+			],
+			"answer": 0,
+			"why": "للمكان نستخدم where."
+		},
+		{
+			"kind": "fix",
+			"wrong": "The book who helped me is cheap.",
+			"accept": ["The book that helped me is cheap.", "The book which helped me is cheap."],
+			"why": "للشيء that أو which، لا who."
+		},
+		{
+			"kind": "order",
+			"tokens": [
+				"who",
+				"The",
+				"teaches",
+				"lecturer",
+				"us",
+				"is",
+				"new"
+			],
+			"answer": "The lecturer who teaches us is new.",
+			"why": "الجملة الواصلة تأتي بعد الاسم مباشرة."
+		},
+		{
+			"kind": "choice",
+			"q": "She is the one ___ translated the poem.",
+			"options": [
+				"who",
+				"which",
+				"where",
+				"whose"
+			],
+			"answer": 0,
+			"why": "للشخص who."
+		},
+		{
+			"kind": "say",
+			"prompt_ar": "تصف المعلّمة التي ساعدتك، والمكتبة التي تدرس فيها.",
+			"accept": ["The teacher who helped me is kind. The library where I study is quiet.", "The teacher who helped me is kind."],
+			"why": "who للشخص، و where للمكان."
+		}
+	],
+	"quiz_ids": []
+}, {
+	"id": "B1G10",
+	"order": 87,
+	"level": "B1",
+	"unit": "B1U5",
+	"block": "H",
+	"family": "",
+	"title_ar": "الشرط الأول: إن فعلت هذا، سيحدث ذاك",
+	"title_en": "the first conditional",
+	"book_ref": "Cambridge B1 Preliminary list, August 2025",
+	"rule_ar": "نتكلم عن شيء محتمل في المستقبل: if + المضارع البسيط، ثم will + المصدر. لا نستخدم will بعد if: نقول if you revise, you will pass، لا if you will revise. والجزء الثاني يمكن أن يكون can أو أمرًا.",
+	"forms": [
+		{
+			"label": "if + مضارع، will",
+			"example": "If you revise every week, you will pass."
+		},
+		{
+			"label": "if + مضارع، can",
+			"example": "If you take biology, you can study medicine."
+		},
+		{
+			"label": "if + مضارع، أمر",
+			"example": "If you read aloud, correct the spelling."
+		}
+	],
+	"common_mistake_ar": "الخطأ|If you will revise, you will pass.\nالصواب|If you revise, you will pass.",
+	"example": "If you revise every week, you will pass. / If you take biology, you can study medicine. / If you read aloud, correct the spelling.",
+	"examples": [
+		"If you revise every week, you will pass.",
+		"If you take biology, you can study medicine.",
+		"If you read aloud, correct the spelling."
+	],
+	"exercises": [
+		{
+			"kind": "choice",
+			"q": "If you ___ every week, you will pass.",
+			"options": [
+				"revise",
+				"will revise",
+				"revised",
+				"revising"
+			],
+			"answer": 0,
+			"why": "بعد if نستخدم المضارع البسيط."
+		},
+		{
+			"kind": "choice",
+			"q": "If you take biology, you ___ study medicine.",
+			"options": [
+				"can",
+				"will can",
+				"could",
+				"are"
+			],
+			"answer": 0,
+			"why": "الجزء الثاني يمكن أن يكون can + مصدر."
+		},
+		{
+			"kind": "fix",
+			"wrong": "If you will read aloud, your spelling will improve.",
+			"accept": ["If you read aloud, your spelling will improve."],
+			"why": "لا نستخدم will بعد if."
+		},
+		{
+			"kind": "order",
+			"tokens": [
+				"you",
+				"If",
+				"revise",
+				"will",
+				"you",
+				"pass"
+			],
+			"answer": "If you revise, you will pass.",
+			"why": "if أولًا، ثم المضارع، ثم will."
+		},
+		{
+			"kind": "choice",
+			"q": "If the library ___ late, I will study there.",
+			"options": [
+				"opens",
+				"will open",
+				"opened",
+				"opening"
+			],
+			"answer": 0,
+			"why": "بعد if مضارع بسيط."
+		},
+		{
+			"kind": "say",
+			"prompt_ar": "تقول إنك ستنجح إن راجعت كل أسبوع.",
+			"accept": ["If I revise every week, I will pass.", "If I revise every week I will pass."],
+			"why": "if + مضارع، ثم will."
+		}
+	],
+	"quiz_ids": []
+}];
+// src/data/b1u5dialogues.ts
+var B1U5_DIALOGUES = [
+	{
+		"id": "D81",
+		"title_ar": "اختيار المواد",
+		"title_en": "Choosing subjects",
+		"scene_ar": "طالب ومرشده يتكلمان عن المواد التي سيختارها، وعن المحاضرة التي يحضرها.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I have to choose my subjects this week, and I don't know where to start.",
+				"ar": "عليّ أن أختار موادي هذا الأسبوع، ولا أعرف من أين أبدأ."
+			},
+			{
+				"who": "B",
+				"en": "Start with the timetable. History and geography are on Monday, and literature is on Tuesday.",
+				"ar": "ابدأ بالجدول. التاريخ والجغرافيا يوم الاثنين، والأدب يوم الثلاثاء."
+			},
+			{
+				"who": "A",
+				"en": "I'm good at literature. The teacher who taught us last year made it easy.",
+				"ar": "أنا جيد في الأدب. المعلّمة التي درّستنا العام الماضي جعلته سهلًا."
+			},
+			{
+				"who": "B",
+				"en": "Then take it. What about science?",
+				"ar": "إذن خذه. وماذا عن العلوم؟"
+			},
+			{
+				"who": "A",
+				"en": "Biology is fine. Chemistry is the hard one.",
+				"ar": "الأحياء جيدة. الكيمياء هي الصعبة."
+			},
+			{
+				"who": "B",
+				"en": "If you take biology and chemistry, you can study medicine later.",
+				"ar": "إن أخذت الأحياء والكيمياء، تستطيع دراسة الطب لاحقًا."
+			},
+			{
+				"who": "A",
+				"en": "I don't want medicine. I want to teach, so education is the course for me.",
+				"ar": "لا أريد الطب. أريد أن أعلّم، فالتعليم هو الكورس المناسب لي."
+			},
+			{
+				"who": "B",
+				"en": "Then literature and history are your subjects, and biology keeps the door open.",
+				"ar": "إذن الأدب والتاريخ هما مادتاك، والأحياء تُبقي الباب مفتوحًا."
+			},
+			{
+				"who": "A",
+				"en": "My classmate chose chemistry and physics, and she is already behind.",
+				"ar": "زميلتي اختارت الكيمياء والفيزياء، وهي متأخرة بالفعل."
+			},
+			{
+				"who": "B",
+				"en": "Then study together. Two people learn faster than one.",
+				"ar": "إذن ادرسا معًا. شخصان يتعلّمان أسرع من واحد."
+			},
+			{
+				"who": "A",
+				"en": "Is there a lecture about teaching this term?",
+				"ar": "هل هناك محاضرة عن التعليم هذا الفصل؟"
+			},
+			{
+				"who": "B",
+				"en": "Every Friday. The lecturer is new, and she explains everything clearly.",
+				"ar": "كل جمعة. المحاضِرة جديدة، وتشرح كل شيء بوضوح."
+			},
+			{
+				"who": "A",
+				"en": "And the professor? Is he the one who wrote our book?",
+				"ar": "والأستاذ الجامعي؟ هل هو من كتب كتابنا؟"
+			},
+			{
+				"who": "B",
+				"en": "No, the professor leads the department. He has been here for twenty years.",
+				"ar": "لا، الأستاذ الجامعي يرأس القسم. هو هنا منذ عشرين سنة."
+			},
+			{
+				"who": "A",
+				"en": "I have been reading his book. It is the one with the blue cover.",
+				"ar": "أقرأ كتابه منذ فترة. إنه الكتاب ذو الغلاف الأزرق."
+			},
+			{
+				"who": "B",
+				"en": "Then ask him after the lecture. He stays and answers questions.",
+				"ar": "إذن اسأله بعد المحاضرة. يبقى ويجيب عن الأسئلة."
+			},
+			{
+				"who": "A",
+				"en": "I will. Where do I hand in the form?",
+				"ar": "سأفعل. أين أسلّم الاستمارة؟"
+			},
+			{
+				"who": "B",
+				"en": "At the office by the library, before Friday.",
+				"ar": "في المكتب بجوار المكتبة، قبل الجمعة."
+			},
+			{
+				"who": "A",
+				"en": "And the topic I chose for the essay? Is it too wide?",
+				"ar": "والموضوع الذي اخترته للمقال؟ هل هو واسع أكثر من اللازم؟"
+			},
+			{
+				"who": "B",
+				"en": "It is. Make it narrower, or you will write twenty pages.",
+				"ar": "نعم. اجعله أضيق، وإلا كتبت عشرين صفحة."
+			},
+			{
+				"who": "A",
+				"en": "I have been reading about it all week, so I have plenty of notes in my notebook.",
+				"ar": "أقرأ عنه طوال الأسبوع، فعندي ملاحظات كثيرة في دفتري."
+			},
+			{
+				"who": "B",
+				"en": "Then write four pages, and keep your notes. The course ends with a presentation.",
+				"ar": "إذن اكتب أربع صفحات، واحفظ ملاحظاتك. الكورس ينتهي بعرض تقديمي."
+			},
+			{
+				"who": "A",
+				"en": "My spelling is bad, and my grammar is worse.",
+				"ar": "تهجئتي سيئة، وقواعدي أسوأ."
+			},
+			{
+				"who": "B",
+				"en": "That is a small problem. Read the essay aloud before you hand it in. The words you stumble on are the ones you cannot spell.",
+				"ar": "هذه مشكلة صغيرة. اقرأ المقال بصوت عالٍ قبل أن تسلّمه. الكلمات التي تتعثّر فيها هي التي لا تعرف تهجئتها."
+			},
+			{
+				"who": "A",
+				"en": "Good idea. And the vocabulary?",
+				"ar": "فكرة جيدة. والمفردات؟"
+			},
+			{
+				"who": "B",
+				"en": "Learn ten words a day, and revise them on Sunday. That is all the revision you need.",
+				"ar": "تعلّم عشر كلمات يوميًا، وراجعها الأحد. هذه كل المراجعة التي تحتاجها."
+			},
+			{
+				"who": "A",
+				"en": "I am going to take literature and history, then.",
+				"ar": "إذن سآخذ الأدب والتاريخ."
+			},
+			{
+				"who": "B",
+				"en": "Good. If you read one book a week, the essay will be easy.",
+				"ar": "جيد. إن قرأت كتابًا كل أسبوع، سيكون المقال سهلًا."
+			},
+			{
+				"who": "A",
+				"en": "You make it sound simple.",
+				"ar": "أنت تجعلها تبدو بسيطة."
+			},
+			{
+				"who": "B",
+				"en": "It is not easy, but it is simple. Come early on Friday, and bring the notebook.",
+				"ar": "ليست سهلة، لكنها بسيطة. تعال مبكرًا يوم الجمعة، وأحضر الدفتر."
+			}
+		]
+	},
+	{
+		"id": "D82",
+		"title_ar": "المحاضرة",
+		"title_en": "The lecture",
+		"scene_ar": "طالبان بعد المحاضرة: أحدهما شرح للآخر الفرق بين المحاضر والأستاذ الجامعي.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Did you understand the lecture this morning?",
+				"ar": "هل فهمت محاضرة هذا الصباح؟"
+			},
+			{
+				"who": "B",
+				"en": "Most of it. I was writing in my notebook the whole time.",
+				"ar": "معظمها. كنت أكتب في دفتري طوال الوقت."
+			},
+			{
+				"who": "A",
+				"en": "I couldn't concentrate. The room was too hot.",
+				"ar": "لم أستطع التركيز. كانت القاعة حارة جدًا."
+			},
+			{
+				"who": "B",
+				"en": "Take the seat by the window next week.",
+				"ar": "اجلس قرب النافذة الأسبوع القادم."
+			},
+			{
+				"who": "A",
+				"en": "The lecturer spoke fast, and her vocabulary is difficult.",
+				"ar": "المحاضِرة تحدّثت بسرعة، ومفرداتها صعبة."
+			},
+			{
+				"who": "B",
+				"en": "Her pronunciation is clear, though. You will get used to her in a month.",
+				"ar": "لكن نطقها واضح. ستعتاد عليها في شهر."
+			},
+			{
+				"who": "A",
+				"en": "I translate every new word into Arabic. That is how I remember it.",
+				"ar": "أترجم كل كلمة جديدة إلى العربية. بهذه الطريقة أتذكرها."
+			},
+			{
+				"who": "B",
+				"en": "Then check your progress every month, not every day.",
+				"ar": "إذن قِس تقدّمك كل شهر، لا كل يوم."
+			},
+			{
+				"who": "A",
+				"en": "Is she a professor?",
+				"ar": "هل هي أستاذة جامعية؟"
+			},
+			{
+				"who": "B",
+				"en": "No, she is a lecturer. The professor leads the department and gives two lectures a term.",
+				"ar": "لا، هي محاضِرة. الأستاذ الجامعي يرأس القسم ويلقي محاضرتين في الفصل."
+			},
+			{
+				"who": "A",
+				"en": "So the professor is above her?",
+				"ar": "إذن الأستاذ الجامعي أعلى منها؟"
+			},
+			{
+				"who": "B",
+				"en": "He is. She marks our essays, and he marks the exam papers.",
+				"ar": "نعم. هي تصحّح مقالاتنا، وهو يصحّح أوراق الامتحان."
+			},
+			{
+				"who": "A",
+				"en": "When is the exam?",
+				"ar": "متى الامتحان؟"
+			},
+			{
+				"who": "B",
+				"en": "In June. If you revise every week, you will pass easily.",
+				"ar": "في يونيو. إن راجعت كل أسبوع، ستنجح بسهولة."
+			},
+			{
+				"who": "A",
+				"en": "I have been revising since March, but my grammar is still weak.",
+				"ar": "أراجع منذ مارس، لكن قواعدي ما زالت ضعيفة."
+			},
+			{
+				"who": "B",
+				"en": "Grammar is the easy part. Do the exercises at the back of the book.",
+				"ar": "القواعد هي الجزء السهل. حلّ التمارين في آخر الكتاب."
+			},
+			{
+				"who": "A",
+				"en": "I do them, then I forget them. Correct me when I say it wrong.",
+				"ar": "أحلّها ثم أنساها. صحّح لي عندما أخطئ."
+			},
+			{
+				"who": "B",
+				"en": "Then write your own sentences. That is how knowledge stays with you.",
+				"ar": "إذن اكتب جملك أنت. بهذه الطريقة تبقى المعرفة معك."
+			},
+			{
+				"who": "A",
+				"en": "Which subject is hardest?",
+				"ar": "أي مادة هي الأصعب؟"
+			},
+			{
+				"who": "B",
+				"en": "Biology, for most people. The vocabulary alone is a language.",
+				"ar": "الأحياء، عند معظم الناس. المفردات وحدها لغة."
+			},
+			{
+				"who": "A",
+				"en": "Then I will take chemistry next year and leave physics.",
+				"ar": "إذن سآخذ الكيمياء السنة القادمة وأترك الفيزياء."
+			},
+			{
+				"who": "B",
+				"en": "Physics is the harder of the two, so that is a sensible choice.",
+				"ar": "الفيزياء أصعب الاثنتين، فهذا اختيار معقول."
+			},
+			{
+				"who": "A",
+				"en": "My classmate is doing history instead.",
+				"ar": "زميلي يدرس التاريخ بدلًا منها."
+			},
+			{
+				"who": "B",
+				"en": "Geography is maps and history is reading. Choose the one you can remember.",
+				"ar": "الجغرافيا خرائط والتاريخ قراءة. اختر ما تستطيع تذكّره."
+			},
+			{
+				"who": "A",
+				"en": "What grade do I need?",
+				"ar": "أي تقدير أحتاج؟"
+			},
+			{
+				"who": "B",
+				"en": "Sixty to pass, eighty for a good grade.",
+				"ar": "ستون للنجاح، وثمانون لتقدير جيد."
+			},
+			{
+				"who": "A",
+				"en": "And the certificate at the end?",
+				"ar": "والشهادة في النهاية؟"
+			},
+			{
+				"who": "B",
+				"en": "You get a qualification, and then a degree if you continue.",
+				"ar": "تحصل على مؤهل، ثم شهادة جامعية إن أكملت."
+			},
+			{
+				"who": "A",
+				"en": "I want the degree. Which college?",
+				"ar": "أريد الشهادة الجامعية. أي كلية؟"
+			},
+			{
+				"who": "B",
+				"en": "The one near the library, if your grades are good enough.",
+				"ar": "الكلية القريبة من المكتبة، إن كانت تقديراتك جيدة بما يكفي."
+			},
+			{
+				"who": "A",
+				"en": "A pupil from my old school is applying there too.",
+				"ar": "تلميذ من مدرستي القديمة يتقدّم إليها أيضًا."
+			},
+			{
+				"who": "B",
+				"en": "Then you can revise together. You will both do better.",
+				"ar": "إذن يمكنكما المراجعة معًا. ستنجحان أفضل."
+			},
+			{
+				"who": "A",
+				"en": "Where is your folder? I want to copy your notes.",
+				"ar": "أين مجلدك؟ أريد نسخ ملاحظاتك."
+			},
+			{
+				"who": "B",
+				"en": "Here. Give it back on Thursday, because I need it for the revision class.",
+				"ar": "ها هو. أعده الخميس، لأني أحتاجه لحصة المراجعة."
+			},
+			{
+				"who": "A",
+				"en": "I will. And thank you for explaining the lecture to me.",
+				"ar": "سأفعل. وشكرًا لشرحك المحاضرة لي."
+			},
+			{
+				"who": "B",
+				"en": "Any time. Ask me before the exam, not after.",
+				"ar": "في أي وقت. اسألني قبل الامتحان، لا بعده."
+			}
+		]
+	},
+	{
+		"id": "D83",
+		"title_ar": "بعد الفصل الأول",
+		"title_en": "After the first term",
+		"scene_ar": "صديقان يتكلمان عن الدراسة والعمل في وقت واحد، وعن الشهادة التي تفتح الطريق.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "How was your first term?",
+				"ar": "كيف كان فصلك الأول؟"
+			},
+			{
+				"who": "B",
+				"en": "Hard. I had forgotten how to study.",
+				"ar": "صعبًا. كنت قد نسيت كيف أدرس."
+			},
+			{
+				"who": "A",
+				"en": "You have been working all day and studying at night.",
+				"ar": "أنت تعمل طوال النهار وتدرس في الليل."
+			},
+			{
+				"who": "B",
+				"en": "Yes, and my progress is slow. I concentrate better in the morning, but the library opens late.",
+				"ar": "نعم، وتقدّمي بطيء. أركّز أفضل في الصباح، لكن المكتبة تفتح متأخرة."
+			},
+			{
+				"who": "A",
+				"en": "The course gave you knowledge you can use at work.",
+				"ar": "أعطاك الكورس معرفة تستطيع استخدامها في العمل."
+			},
+			{
+				"who": "B",
+				"en": "It did, and I finished the essay.",
+				"ar": "أعطاني، وأنهيت المقال."
+			},
+			{
+				"who": "A",
+				"en": "The one about education?",
+				"ar": "المقال عن التعليم؟"
+			},
+			{
+				"who": "B",
+				"en": "The same. I wrote about the pupil who learns two languages at once.",
+				"ar": "نفسه. كتبت عن التلميذ الذي يتعلّم لغتين في وقت واحد."
+			},
+			{
+				"who": "A",
+				"en": "That is a good topic. Did you use the library?",
+				"ar": "هذا موضوع جيد. هل استخدمت المكتبة؟"
+			},
+			{
+				"who": "B",
+				"en": "Every evening. The librarian found me the books I needed.",
+				"ar": "كل مساء. أمين المكتبة وجد لي الكتب التي أحتاجها."
+			},
+			{
+				"who": "A",
+				"en": "And your spelling? You were worried about it.",
+				"ar": "وتهجئتك؟ كنت قلقًا منها."
+			},
+			{
+				"who": "B",
+				"en": "Better. I read every line aloud before I hand it in, and I correct the grammar myself.",
+				"ar": "أفضل. أقرأ كل سطر بصوت عالٍ قبل أن أسلّمه، وأصحّح القواعد بنفسي."
+			},
+			{
+				"who": "A",
+				"en": "What about the exam?",
+				"ar": "وماذا عن الامتحان؟"
+			},
+			{
+				"who": "B",
+				"en": "Next month. If I revise the vocabulary every day, I will be ready.",
+				"ar": "الشهر القادم. إن راجعت المفردات كل يوم، سأكون مستعدًا."
+			},
+			{
+				"who": "A",
+				"en": "Your pronunciation has improved too.",
+				"ar": "نطقك تحسّن أيضًا."
+			},
+			{
+				"who": "B",
+				"en": "The lecturer who sits at the front corrects me when I read.",
+				"ar": "المحاضر الذي يجلس في المقدمة يصحّح لي عندما أقرأ."
+			},
+			{
+				"who": "A",
+				"en": "Is she the one who translated the poem?",
+				"ar": "هل هي التي ترجمت القصيدة؟"
+			},
+			{
+				"who": "B",
+				"en": "The same. She speaks four languages, and she is learning a fifth.",
+				"ar": "نفسها. تتكلم أربع لغات، وتتعلّم الخامسة."
+			},
+			{
+				"who": "A",
+				"en": "I could never do that.",
+				"ar": "لم أستطع فعل ذلك أبدًا."
+			},
+			{
+				"who": "B",
+				"en": "You could. Start with one page a day, and it becomes a habit.",
+				"ar": "تستطيع. ابدأ بصفحة واحدة يوميًا، فتصبح عادة."
+			},
+			{
+				"who": "A",
+				"en": "Maybe. I want a certificate for my job.",
+				"ar": "ربما. أريد شهادة من أجل عملي."
+			},
+			{
+				"who": "B",
+				"en": "Then take the evening course at the college. It is cheap, and it leads to a qualification.",
+				"ar": "إذن خذ الكورس المسائي في الكلية. إنه رخيص، ويؤدي إلى مؤهل."
+			},
+			{
+				"who": "A",
+				"en": "How long is it?",
+				"ar": "كم مدته؟"
+			},
+			{
+				"who": "B",
+				"en": "Two terms. After that you can take the degree, if you have the grades.",
+				"ar": "فصلان. بعد ذلك تستطيع أخذ الشهادة الجامعية، إن كانت تقديراتك جيدة."
+			},
+			{
+				"who": "A",
+				"en": "And the subjects? Is history one of them?",
+				"ar": "والمواد؟ هل التاريخ إحداها؟"
+			},
+			{
+				"who": "B",
+				"en": "History, literature and biology. You choose two, and you give a presentation on the third.",
+				"ar": "التاريخ والأدب والأحياء. تختار اثنتين، وتقدّم عرضًا عن الثالثة."
+			},
+			{
+				"who": "A",
+				"en": "I will ask about it tomorrow. Is the office near the library?",
+				"ar": "سأسأل عنها غدًا. هل المكتب قريب من المكتبة؟"
+			},
+			{
+				"who": "B",
+				"en": "Next to it. Take your old certificate with you.",
+				"ar": "بجوارها. خذ شهادتك القديمة معك."
+			},
+			{
+				"who": "A",
+				"en": "I will. And thank you for the folder of notes.",
+				"ar": "سأفعل. وشكرًا على مجلد الملاحظات."
+			},
+			{
+				"who": "B",
+				"en": "Keep it. I have a copy, and you will need it more than me.",
+				"ar": "احتفظ به. عندي نسخة، وستحتاجه أكثر مني."
+			}
+		]
+	}
+];
 // src/data/index.ts
 var ALIAS = {
 	"U8-7": "U1-18",
@@ -30339,7 +31666,8 @@ var UNITS = [
 	B1U1,
 	B1U2,
 	B1U3,
-	B1U4
+	B1U4,
+	B1U5
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -30372,7 +31700,8 @@ var D = {
 		B1U1_UNIT,
 		B1U2_UNIT,
 		B1U3_UNIT,
-		B1U4_UNIT
+		B1U4_UNIT,
+		B1U5_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -30387,7 +31716,8 @@ var D = {
 		...B1U1_GRAMMAR,
 		...B1U2_GRAMMAR,
 		...B1U3_GRAMMAR,
-		...B1U4_GRAMMAR
+		...B1U4_GRAMMAR,
+		...B1U5_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -30402,7 +31732,8 @@ var D = {
 		...B1U1_DIALOGUES,
 		...B1U2_DIALOGUES,
 		...B1U3_DIALOGUES,
-		...B1U4_DIALOGUES
+		...B1U4_DIALOGUES,
+		...B1U5_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -30417,7 +31748,8 @@ var D = {
 		...B1U1_PATTERNS,
 		...B1U2_PATTERNS,
 		...B1U3_PATTERNS,
-		...B1U4_PATTERNS
+		...B1U4_PATTERNS,
+		...B1U5_PATTERNS
 	]
 };
 // src/ar.ts
@@ -33969,6 +35301,144 @@ var LISTEN_QUESTIONS = {
 			why: "\"There was an announcement this morning.\""
 		}
 	],
+	D81: [
+		{
+			q: "Which two subjects are on Monday?",
+			options: [
+				"history and geography",
+				"history and literature",
+				"biology and chemistry",
+				"physics and geography"
+			],
+			answer: 0,
+			why: "\"History and geography are on Monday, and literature is on Tuesday.\""
+		},
+		{
+			q: "How long has the professor been there?",
+			options: [
+				"twenty years",
+				"two years",
+				"ten years",
+				"a year"
+			],
+			answer: 0,
+			why: "\"He has been here for twenty years.\""
+		},
+		{
+			q: "When is the lecture?",
+			options: [
+				"every Friday",
+				"every Monday",
+				"every Sunday",
+				"once a month"
+			],
+			answer: 0,
+			why: "\"Every Friday. The lecturer is new.\""
+		},
+		{
+			q: "Where does the student hand in the form?",
+			options: [
+				"at the office by the library",
+				"in the lecture hall",
+				"at the college",
+				"in the classroom"
+			],
+			answer: 0,
+			why: "\"At the office by the library, before Friday.\""
+		}
+	],
+	D82: [
+		{
+			q: "Why could the first speaker not concentrate?",
+			options: [
+				"the room was too hot",
+				"the lecturer spoke fast",
+				"he had no notebook",
+				"he was late"
+			],
+			answer: 0,
+			why: "\"I couldn't concentrate. The room was too hot.\""
+		},
+		{
+			q: "Who marks the essays?",
+			options: [
+				"the lecturer",
+				"the professor",
+				"the pupil",
+				"the classmate"
+			],
+			answer: 0,
+			why: "\"She marks our essays, and he marks the exam papers.\""
+		},
+		{
+			q: "When is the exam?",
+			options: [
+				"in June",
+				"in March",
+				"next month",
+				"in a week"
+			],
+			answer: 0,
+			why: "\"In June. If you revise every week, you will pass easily.\""
+		},
+		{
+			q: "What mark is needed to pass?",
+			options: [
+				"sixty",
+				"eighty",
+				"forty",
+				"a hundred"
+			],
+			answer: 0,
+			why: "\"Sixty to pass, eighty for a good grade.\""
+		}
+	],
+	D83: [
+		{
+			q: "What did the second speaker write about?",
+			options: [
+				"a pupil who learns two languages",
+				"a teacher who translated a poem",
+				"a course at the college",
+				"a term at school"
+			],
+			answer: 0,
+			why: "\"I wrote about the pupil who learns two languages at once.\""
+		},
+		{
+			q: "Where does the second speaker study?",
+			options: [
+				"in the library",
+				"at home",
+				"in the college",
+				"in the office"
+			],
+			answer: 0,
+			why: "\"Every evening. The librarian found me the books I needed.\""
+		},
+		{
+			q: "What does the evening course lead to?",
+			options: [
+				"a qualification",
+				"a presentation",
+				"an exam",
+				"a lecture"
+			],
+			answer: 0,
+			why: "\"It is cheap, and it leads to a qualification.\""
+		},
+		{
+			q: "How long is the course?",
+			options: [
+				"two terms",
+				"one term",
+				"a year",
+				"two years"
+			],
+			answer: 0,
+			why: "\"Two terms. After that you can take the degree.\""
+		}
+	],
 	D78: [
 		{
 			q: "How long has the second speaker been waiting?",
@@ -34390,6 +35860,18 @@ var LISTEN_ROLES = {
 	D80: {
 		a: "أنت",
 		b: "عامل الورشة"
+	},
+	D81: {
+		a: "أنت",
+		b: "المرشد"
+	},
+	D82: {
+		a: "أنت",
+		b: "زميلك"
+	},
+	D83: {
+		a: "أنت",
+		b: "صديقك"
 	}
 };
 // src/types.ts
@@ -34709,6 +36191,11 @@ var UNIT_TEXTS = {
 		"D78",
 		"D79",
 		"D80"
+	],
+	B1U5: [
+		"D81",
+		"D82",
+		"D83"
 	]
 };
 // src/UnitExam.tsx
@@ -34727,7 +36214,22 @@ function buildItems(unitId) {
 	const wordItems = [];
 	const metWords = metBefore(unitId);
 	const fair = pool.filter((w) => sameShape(pool, w, 3, metWords).length >= 3);
-	const picked = shuffle(fair.length >= 5 ? fair : pool).slice(0, 5);
+	const asked = shuffle(pool.filter((w) => w.ask && Array.isArray(w.ask.options)));
+	for (const w of asked) {
+		if (wordItems.length >= 5) break;
+		const a = w.ask;
+		const opts = shuffle(a.options.slice());
+		wordItems.push({
+			kind: "word",
+			prompt: a.prompt,
+			en: true,
+			options: opts,
+			answer: opts.indexOf(a.options[a.answer]),
+			why: a.why || w.en + " = " + w.ar + "."
+		});
+	}
+	const askedIds = new Set(asked.map((w) => w.id));
+	const picked = shuffle((fair.length >= 5 ? fair : pool).filter((w) => !askedIds.has(w.id))).slice(0, Math.max(0, 5 - wordItems.length));
 	for (const w of picked) {
 		const wrong = shuffle(sameShape(pool, w, 3, metWords)).filter((x) => !sameGloss(x.ar, w.ar) && !sameEnglish(x.en, w.en)).map((x) => x.ar);
 		if (wrong.length < 3) continue;

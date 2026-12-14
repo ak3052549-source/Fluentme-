@@ -1188,6 +1188,24 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does the assistant need before releasing the car?", options: ["the licence", "the envelope", "the contract", "the fee"], answer: 0, why: "\"We can't release the car without it.\"" },
         { q: "Why is the flight earlier than booked?", options: ["there was an announcement", "the weather changed", "the gate changed", "the crew called"], answer: 0, why: "\"There was an announcement this morning.\"" },
     ],
+    D81: [
+        { q: "Which two subjects are on Monday?", options: ["history and geography", "history and literature", "biology and chemistry", "physics and geography"], answer: 0, why: "\"History and geography are on Monday, and literature is on Tuesday.\"" },
+        { q: "How long has the professor been there?", options: ["twenty years", "two years", "ten years", "a year"], answer: 0, why: "\"He has been here for twenty years.\"" },
+        { q: "When is the lecture?", options: ["every Friday", "every Monday", "every Sunday", "once a month"], answer: 0, why: "\"Every Friday. The lecturer is new.\"" },
+        { q: "Where does the student hand in the form?", options: ["at the office by the library", "in the lecture hall", "at the college", "in the classroom"], answer: 0, why: "\"At the office by the library, before Friday.\"" },
+    ],
+    D82: [
+        { q: "Why could the first speaker not concentrate?", options: ["the room was too hot", "the lecturer spoke fast", "he had no notebook", "he was late"], answer: 0, why: "\"I couldn't concentrate. The room was too hot.\"" },
+        { q: "Who marks the essays?", options: ["the lecturer", "the professor", "the pupil", "the classmate"], answer: 0, why: "\"She marks our essays, and he marks the exam papers.\"" },
+        { q: "When is the exam?", options: ["in June", "in March", "next month", "in a week"], answer: 0, why: "\"In June. If you revise every week, you will pass easily.\"" },
+        { q: "What mark is needed to pass?", options: ["sixty", "eighty", "forty", "a hundred"], answer: 0, why: "\"Sixty to pass, eighty for a good grade.\"" },
+    ],
+    D83: [
+        { q: "What did the second speaker write about?", options: ["a pupil who learns two languages", "a teacher who translated a poem", "a course at the college", "a term at school"], answer: 0, why: "\"I wrote about the pupil who learns two languages at once.\"" },
+        { q: "Where does the second speaker study?", options: ["in the library", "at home", "in the college", "in the office"], answer: 0, why: "\"Every evening. The librarian found me the books I needed.\"" },
+        { q: "What does the evening course lead to?", options: ["a qualification", "a presentation", "an exam", "a lecture"], answer: 0, why: "\"It is cheap, and it leads to a qualification.\"" },
+        { q: "How long is the course?", options: ["two terms", "one term", "a year", "two years"], answer: 0, why: "\"Two terms. After that you can take the degree.\"" },
+    ],
     D78: [
         { q: "How long has the second speaker been waiting?", options: ["since seven", "since five", "since six", "for twenty minutes"], answer: 0, why: "\"Since seven. I've been watching the departure board.\"" },
         { q: "Which gate does the flight leave from?", options: ["twelve", "two", "ten", "twenty"], answer: 0, why: "\"Which gate?\" \"Twelve.\"" },
@@ -1283,4 +1301,7 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?
     D78: { a: 'أنت', b: 'صديقك' },
     D79: { a: 'أنت', b: 'صاحبة بيت الضيافة' },
     D80: { a: 'أنت', b: 'عامل الورشة' },
+    D81: { a: 'أنت', b: 'المرشد' },
+    D82: { a: 'أنت', b: 'زميلك' },
+    D83: { a: 'أنت', b: 'صديقك' },
 };
