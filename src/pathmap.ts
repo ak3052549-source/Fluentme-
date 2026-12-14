@@ -35,6 +35,19 @@ export const UNIT_DIALOGUE: Record<string, string> = {
 // learner hears them, and the unit's conversation step is done when all of them
 // are answered.
 export const UNIT_TEXTS: Record<string, string[]> = {
+    // A1's texts, mapped 14 Dec. Every unit starts with its own dialogue from
+    // UNIT_DIALOGUE and then carries the A1 dialogues that were on no path at
+    // all, by the place they happen. The reason for each is in
+    // docs/a1-text-map.md, because a placement nobody can check is a guess.
+    U1: ['D1', 'D16', 'D17', 'D40', 'D43'],
+    U2: ['D31', 'D18', 'D27', 'D28', 'D29'],
+    U3: ['D20', 'D11', 'D13', 'D19'],
+    U4: ['D14', 'D2', 'D32', 'D35'],
+    U5: ['D36', 'D23', 'D37', 'D38', 'D41'],
+    U6: ['D3', 'D25', 'D34', 'D42'],
+    U7: ['D5', 'D6', 'D21', 'D39'],
+    U8: ['D12', 'D4', 'D7', 'D8', 'D26', 'D30', 'D33'],
+    U9: ['D44', 'D9', 'D10', 'D15', 'D22', 'D24'],
     A2U1: ['D45', 'D46', 'D47'],
     A2U2: ['D48', 'D49', 'D50'],
     A2U3: ['D51', 'D52', 'D53'],

@@ -54,7 +54,7 @@ export const B1U3_PATTERNS = [
     {"id": "B1U3-P5", "unit": "B1U3", "frame": "I suggest + -ing.", "en": "I suggest asking the manager.", "ar": "أقترح أن تسأل المدير.", "when_ar": "اقتراح بـ -ing", "src": "added"},
     {"id": "B1U3-P6", "unit": "B1U3", "frame": "I hope to + base verb.", "en": "I hope to find a better job.", "ar": "آمل أن أجد عملًا أفضل.", "when_ar": "أمل في المستقبل", "src": "added"},
     {"id": "B1U3-P7", "unit": "B1U3", "frame": "I managed to + base verb.", "en": "I managed to finish the report.", "ar": "نجحت في إنهاء التقرير.", "when_ar": "شيء صعب تمّ", "src": "added"},
-    {"id": "B1U3-P8", "unit": "B1U3", "frame": "I am interested in + -ing.", "en": "I am interested in design.", "ar": "أنا مهتم بالتصميم.", "when_ar": "بعد حرف الجر تأتي -ing", "src": "added"},
+    {"id": "B1U3-P8", "unit": "B1U3", "frame": "I am interested in + noun.", "en": "I am interested in design.", "ar": "أنا مهتم بالتصميم.", "when_ar": "بعد حرف الجر يأتي اسم", "src": "added"},
     {"id": "B1U3-P9", "unit": "B1U3", "frame": "I cannot afford to + base verb.", "en": "I cannot afford to move.", "ar": "لا أستطيع تحمّل تكلفة الانتقال.", "when_ar": "استطاعة مالية", "src": "added"},
     {"id": "B1U3-P10", "unit": "B1U3", "frame": "I stopped + -ing.", "en": "I stopped working at night.", "ar": "توقفت عن العمل ليلًا.", "when_ar": "التوقف عن عادة", "src": "added"}
 ];
