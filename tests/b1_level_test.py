@@ -84,7 +84,7 @@ def main():
 
     fails, notes = [], []
 
-    # 1. the eight units exist, in order, each with what the shape promises
+    # 1. the units exist, in order, each with what the shape promises
     if [u['id'] for u in b1_units] != UNITS:
         fails.append('the level is not %d units in order: %s' % (len(UNITS), [u['id'] for u in units if str(u['id']).startswith('B1U')]))
     for uid in UNITS:
@@ -231,8 +231,8 @@ def main():
         for f in fails[:30]:
             print('  ' + f)
         return 1
-    print('PASS: the level holds together as a level - eight units, no word taught twice, sections, exams, '
-          'returning lists, drills and the marathon all agreeing.')
+    print('PASS: the level holds together as a level - %d units, no word taught twice, sections, exams, '
+          'returning lists, drills and the marathon all agreeing.' % len(units))
     return 0
 
 

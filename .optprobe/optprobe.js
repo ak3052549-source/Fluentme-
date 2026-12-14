@@ -36226,6 +36226,7 @@ function buildItems(unitId) {
 			kind: "word",
 			prompt: a.prompt,
 			en: true,
+			asked: true,
 			options: opts,
 			answer: opts.indexOf(a.options[a.answer]),
 			why: a.why || w.en + " = " + w.ar + "."
