@@ -47,7 +47,7 @@ export const A2U8_DIALOGUES = [
             { "who": "A", "en": "Then I need to plan the week carefully. My diary is a mess.", "ar": "إذن أحتاج أن أخطّط الأسبوع بعناية. مفكّرة مواعيدي فوضى." },
             { "who": "B", "en": "Let me help. I will make a schedule for you and check every booking.", "ar": "دعني أساعدك. سأضع لك جدول أعمال وأراجع كل حجز." },
             { "who": "A", "en": "Good. The theatre on Wednesday, the match on Thursday, and the gym on Friday.", "ar": "جيد. المسرح الأربعاء، والمباراة الخميس، والصالة الرياضية الجمعة." },
-            { "who": "B", "en": "That is a lot, and the venue is far. The gym class is weekly, the gallery visit is monthly, and the concert is annual, so this week is unusual.", "ar": "هذا كثير، والمكان بعيد. دَرْس الصالة أسبوعي، وزيارة صالة العرض شهرية، والحفل الموسيقي سنوي، فهذا الأسبوع غير معتاد." },
+            { "who": "B", "en": "That is a lot, and the venue is far. The gym class is weekly, the gallery visit is monthly, and the concert is annual, so this week is unusual.", "ar": "هذا كثير، والمكان بعيد. درس الصالة أسبوعي، وزيارة صالة العرض شهرية، والحفل الموسيقي سنوي، فهذا الأسبوع غير معتاد." },
             { "who": "A", "en": "I know. And the ceremony on Saturday is the important one. If there is a delay on the train, I will be late for the theatre.", "ar": "أعرف. والمراسم يوم السبت هي المهمة. إن كان هناك تأخير في القطار، سأتأخر على المسرح." },
             { "who": "B", "en": "Then travel in advance and hold a seat in the front row. And do not forget the anniversary on Sunday.", "ar": "إذن سافر مسبقًا واحتفظ بمقعد في الصف الأول. ولا تنسَ الذكرى السنوية يوم الأحد." }
         ]

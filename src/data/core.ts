@@ -6005,7 +6005,7 @@ export const CORE: any = {
         {
             "en": "Where is the bathroom?",
             "ar": "أين الحمّام؟",
-            "when_ar": "في مطعم أو مكان عَامّ",
+            "when_ar": "في مطعم أو مكان عامّ",
             "unit": "U5",
             "src": "added"
         },
@@ -7448,7 +7448,7 @@ export const CORE: any = {
                 {
                     "who": "A",
                     "en": "I'm not sure. Maybe A2.",
-                    "ar": "لست متأكدًا. ربما A2."
+                    "ar": "لست متأكدًا. ربما المستوى الثاني."
                 },
                 {
                     "who": "B",
@@ -7901,7 +7901,7 @@ export const CORE: any = {
             "id": "D41",
             "title_ar": "تستعير شاحن هاتف",
             "title_en": "Borrowing a phone charger",
-            "scene_ar": "في مكان عَامّ. فرغ شحن هاتفك وتستعير شاحنًا من أحدهم.",
+            "scene_ar": "في مكان عامّ. فرغ شحن هاتفك وتستعير شاحنًا من أحدهم.",
             "book_ref": "added",
             "lines": [
                 {
@@ -8722,10 +8722,10 @@ export const CORE: any = {
             "type": "w2m",
             "prompt": "back",
             "options": [
-                "ظَهْر",
+                "ظهر",
                 "رأس",
                 "يد",
-                "سِنّ"
+                "سن"
             ],
             "answer": 0,
             "why_ar": "back الظهر، head الرأس."
@@ -8753,7 +8753,7 @@ export const CORE: any = {
                 "دواء",
                 "طبيب",
                 "صيدلية",
-                "أَلَم"
+                "ألم"
             ],
             "answer": 0,
             "why_ar": "medicine دواء، doctor طبيب."

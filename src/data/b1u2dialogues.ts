@@ -193,7 +193,7 @@ export const B1U2_DIALOGUES = [
             {
                 "who": "B",
                 "en": "In 1998, in a factory. I earned little at first.",
-                "ar": "عَام ١٩٩٨، في مصنع. كنت أكسب قليلًا في البداية."
+                "ar": "عام ١٩٩٨، في مصنع. كنت أكسب قليلًا في البداية."
             },
             {
                 "who": "A",
@@ -213,7 +213,7 @@ export const B1U2_DIALOGUES = [
             {
                 "who": "B",
                 "en": "In 2005. Our marriage has been happy.",
-                "ar": "عَام ٢٠٠٥. كان زواجنا سعيدًا."
+                "ar": "عام ٢٠٠٥. كان زواجنا سعيدًا."
             },
             {
                 "who": "A",
@@ -223,7 +223,7 @@ export const B1U2_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Twice. We moved here in 2015.",
-                "ar": "مرتين. انتقلنا إلى هنا عَام ٢٠١٥."
+                "ar": "مرتين. انتقلنا إلى هنا عام ٢٠١٥."
             },
             {
                 "who": "A",

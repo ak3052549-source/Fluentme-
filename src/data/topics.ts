@@ -1903,7 +1903,7 @@ export const TOPIC_WORDS: any[] = [
         "unit": null,
         "topic": "T23",
         "en": "lesson",
-        "ar": "دَرْس",
+        "ar": "درس",
         "pos": "اسم",
         "ex_en": "The lesson is easy today.",
         "ex_ar": "الدرس سهل اليوم.",

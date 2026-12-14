@@ -155,7 +155,7 @@ export const B1U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I started in 2019. I have known this street for ages.",
-                "ar": "بدأت عَام ٢٠١٩. أعرف هذا الشارع منذ سنوات طويلة."
+                "ar": "بدأت عام ٢٠١٩. أعرف هذا الشارع منذ سنوات طويلة."
             },
             {
                 "who": "A",

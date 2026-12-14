@@ -42,7 +42,7 @@ export const B1U5: any[] = [
 "ar": "موضوع",
 "pos": "اسم",
 "ex_en": "Today's lesson is about volcanoes, so the topic is volcanoes.",
-"ex_ar": "دَرْس اليوم عن البراكين، فالموضوع هو البراكين.",
+"ex_ar": "درس اليوم عن البراكين، فالموضوع هو البراكين.",
 "text": "D81",
 "group": "في الصف",
 "src": "added",

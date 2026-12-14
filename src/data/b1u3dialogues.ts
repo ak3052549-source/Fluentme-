@@ -271,7 +271,7 @@ export const B1U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "He hopes to be rich in a year.",
-                "ar": "هو يأمل أن يصبح غنيًا في سَنَة."
+                "ar": "هو يأمل أن يصبح غنيًا في سنة."
             },
             {
                 "who": "B",

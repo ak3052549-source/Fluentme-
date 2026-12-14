@@ -149,12 +149,12 @@ export const B1U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Is there a laboratory here?",
-                "ar": "هل يوجد مُخْتَبَر هنا؟"
+                "ar": "هل يوجد مختبر هنا؟"
             },
             {
                 "who": "B",
                 "en": "A small one. The scientific work is done there, and new ideas are tested before anything is built.",
-                "ar": "مُخْتَبَر صغير. يُنجز العمل العلمي هناك، وتُختبر الأفكار الجديدة قبل أن يُبنى أي شيء."
+                "ar": "مختبر صغير. يُنجز العمل العلمي هناك، وتُختبر الأفكار الجديدة قبل أن يُبنى أي شيء."
             },
             {
                 "who": "A",
@@ -204,7 +204,7 @@ export const B1U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The first hall was built in 1962. This one was added in 2015.",
-                "ar": "بُني أول قاعة سَنَة 1962. وأُضيفت هذه سَنَة 2015."
+                "ar": "بُني أول قاعة سنة 1962. وأُضيفت هذه سنة 2015."
             },
             {
                 "who": "A",
@@ -657,7 +657,7 @@ export const B1U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It was opened in 2019, and the development took six years.",
-                "ar": "افتُتح سَنَة 2019، واستغرق التطوير ست سنوات."
+                "ar": "افتُتح سنة 2019، واستغرق التطوير ست سنوات."
             },
             {
                 "who": "A",

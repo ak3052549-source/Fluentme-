@@ -95,10 +95,10 @@ export const U3: any[] = [
         "id": "U3-13",
         "unit": "U3",
         "en": "year",
-        "ar": "سَنَة",
+        "ar": "سنة",
         "pos": "اسم",
         "ex_en": "We go to the sea every year.",
-        "ex_ar": "نذهب إلى مصر كل سَنَة.",
+        "ex_ar": "نذهب إلى مصر كل سنة.",
         "src": "book p10",
         "section": "U3S2"
     },

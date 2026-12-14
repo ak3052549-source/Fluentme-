@@ -30,7 +30,7 @@ export const B1U2: any[] = [
     {"id": "B1U2-18", "unit": "B1U2", "en": "married", "ar": "متزوج", "pos": "صفة", "ex_en": "I have been married for ten years.", "ex_ar": "أنا متزوج منذ عشر سنوات.", "text": "D73", "group": "مراحل الحياة", "src": "added", "section": "B1U2S2"},
     {"id": "B1U2-19", "unit": "B1U2", "en": "continue", "ar": "يستمر", "pos": "فعل", "ex_en": "I continued to work after the move.", "ex_ar": "استمررت في العمل بعد الانتقال.", "text": "D72", "group": "مراحل الحياة", "src": "added", "section": "B1U2S2"},
     {"id": "B1U2-20", "unit": "B1U2", "en": "prefer", "ar": "يفضّل", "pos": "فعل", "ex_en": "I prefer the city now.", "ex_ar": "أفضّل المدينة الآن.", "text": "D74", "group": "مراحل الحياة", "src": "added", "section": "B1U2S2"},
-    {"id": "B1U2-21", "unit": "B1U2", "en": "move", "ar": "ينتقل", "pos": "فعل", "ex_en": "We moved here in 2015.", "ex_ar": "انتقلنا إلى هنا عَام ٢٠١٥.", "text": "D73", "group": "مراحل الحياة", "src": "added", "section": "B1U2S2"},
+    {"id": "B1U2-21", "unit": "B1U2", "en": "move", "ar": "ينتقل", "pos": "فعل", "ex_en": "We moved here in 2015.", "ex_ar": "انتقلنا إلى هنا عام ٢٠١٥.", "text": "D73", "group": "مراحل الحياة", "src": "added", "section": "B1U2S2"},
     {"id": "B1U2-22", "unit": "B1U2", "en": "keep", "ar": "يحتفظ", "pos": "فعل", "ex_en": "I keep my old letters.", "ex_ar": "أحتفظ برسائلي القديمة.", "text": "D73", "group": "مراحل الحياة", "src": "added", "section": "B1U2S2"},
     {"id": "B1U2-23", "unit": "B1U2", "en": "save", "ar": "يوفّر", "pos": "فعل", "ex_en": "I save a little every month.", "ex_ar": "أوفّر قليلًا كل شهر.", "text": "D73", "group": "مراحل الحياة", "src": "added", "section": "B1U2S2"},
     {"id": "B1U2-24", "unit": "B1U2", "en": "waste", "ar": "يهدر", "pos": "فعل", "ex_en": "I used to waste a lot of time.", "ex_ar": "كنت أهدر وقتًا كثيرًا.", "text": "D72", "group": "مراحل الحياة", "src": "added", "section": "B1U2S2"},
@@ -59,7 +59,7 @@ export const B1U2_PATTERNS = [
     {"id": "B1U2-P6", "unit": "B1U2", "frame": "I used to + verb, but now I + present.", "en": "I used to run, but now I walk.", "ar": "كنت أجري، والآن أمشي.", "when_ar": "تقابل الماضي بالحال", "src": "added"},
     {"id": "B1U2-P7", "unit": "B1U2", "frame": "How often did you use to + verb?", "en": "How often did you use to visit them?", "ar": "كم مرة كنت تزورهم؟", "when_ar": "تسأل عن تكرار في الماضي", "src": "added"},
     {"id": "B1U2-P8", "unit": "B1U2", "frame": "I used to be + adjective.", "en": "I used to be lazy in the morning.", "ar": "كنت كسولًا في الصباح.", "when_ar": "تحكي عن صفة قديمة", "src": "added"},
-    {"id": "B1U2-P9", "unit": "B1U2", "frame": "People used to + verb, but they do not any more.", "en": "People used to write letters.", "ar": "كان الناس يكتبون الرسائل.", "when_ar": "تحكي عن تغيّر عَامّ", "src": "added"},
+    {"id": "B1U2-P9", "unit": "B1U2", "frame": "People used to + verb, but they do not any more.", "en": "People used to write letters.", "ar": "كان الناس يكتبون الرسائل.", "when_ar": "تحكي عن تغيّر عامّ", "src": "added"},
     {"id": "B1U2-P10", "unit": "B1U2", "frame": "It took me a long time to get used to + noun.", "en": "It took me a long time to get used to the city.", "ar": "أخذ منّي وقتًا طويلًا أن أعتاد المدينة.", "when_ar": "تحكي عن تعوّد", "src": "added"}
 ];
 
