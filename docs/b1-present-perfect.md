@@ -110,6 +110,16 @@ inventory and two do not, and the difference is recorded here rather than blurre
   step past the named passive line. It is in the app because Ahmed asked for the
   four gaps closed, and this file says plainly that the syllabus does not name it.
 
+**Ahmed's ruling on that last one, 14 December 2026: it stays.** The inventory is a
+floor and not a ceiling. It lists what an exam at the level may test, not the limit of
+what a learner at the level can be taught, and "the window has been broken" is a
+sentence a B1 learner meets in the first week of reading anything. So B1G21 is marked
+in the data as an extension beyond the named inventory, the caveat stays in this file,
+and no citation claims Cambridge names it. The grammar card has no field of its own
+for provenance, so the mark is a comment in `src/data/b1u7grammar.ts` beside the point
+rather than a badge on the screen: a visible label would be a new interface element
+and nobody asked for one.
+
 **Examples:** ours, in our own words, on 14 December 2026. The first drafts of the
 three new points were modelled on the photographed page's own sentences, which Ahmed's
 instruction of that evening forbids, so every example, form line, mistake pair and

@@ -68,6 +68,11 @@ B1U4G-27 and B1U7G-33 were the last two and he confirmed both. The 370 A1 clips 
 still being generated at that moment and are not covered by this statement: U7, U8
 and U9 are not installed yet, and each batch joins this file as it lands.
 
+**Re-read this paragraph every time a batch of clips lands.** The sentence above is
+true of the clips that exist and not of the 133 A1 clips that do not, so it must be
+checked against the app rather than assumed. When U7 lands, this paragraph is wrong
+until U7's glosses are either heard or transcribed.
+
 ## The user heard these and says they are wrong
 
 He listened to the U4 glosses and repeated these words back, which reads as a vowel

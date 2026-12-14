@@ -208,6 +208,11 @@ export const B1U7_GRAMMAR: any[] = [
             }
         ]
     },
+// B1G21 is an extension beyond the named B1 inventory. The Cambridge B1
+// Preliminary inventory lists "Passive forms: present and past simple" and
+// "Modal passive", not the passive present perfect. It is here because Ahmed
+// decided on 14 December 2026 that the inventory is a floor and not a ceiling,
+// and no citation claims otherwise. docs/b1-present-perfect.md holds the ruling.
 {
         "id": "B1G21",
         "order": 98,
