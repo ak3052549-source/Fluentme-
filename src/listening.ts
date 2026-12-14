@@ -1002,6 +1002,27 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What are the wool ones like?", options: ["better quality", "cheaper", "smaller", "on offer"], answer: 0, why: "\"they are better quality\"" },
         { q: "Why can't you choose?", options: ["there are two brands", "there are no sizes", "the store is closed", "the queue is long"], answer: 0, why: "\"I can't choose between the two brands.\"" },
     ],
+    D51: [
+        { q: "What time is the appointment?", options: ["ten", "nine", "eleven", "twelve"], answer: 0, why: "\"Yes, at ten.\"" },
+        { q: "Where should you wait?", options: ["in reception", "in the doctor's room", "in the pharmacy", "outside"], answer: 0, why: "\"Please wait in reception.\"" },
+        { q: "What hurts first?", options: ["the head and the throat", "the back and the stomach", "the chest", "the leg"], answer: 0, why: "\"I have a headache and a sore throat.\"" },
+        { q: "What does the receptionist ask you to fill in?", options: ["a form", "a prescription", "a receipt", "a list"], answer: 0, why: "\"Please fill in this form.\"" },
+        { q: "What does the doctor ask you to do?", options: ["lie down and breathe slowly", "stand up and walk", "drink water", "come back tomorrow"], answer: 0, why: "\"Please lie down and breathe slowly.\"" },
+    ],
+    D52: [
+        { q: "What does the nurse need?", options: ["the form and the insurance", "the prescription", "the money", "the medicine"], answer: 0, why: "\"The nurse needs your form and your insurance\"" },
+        { q: "What is high?", options: ["the temperature", "the blood pressure", "the dose", "the price"], answer: 0, why: "\"Your temperature is high\"" },
+        { q: "What is fine?", options: ["the blood pressure", "the temperature", "the cough", "the back"], answer: 0, why: "\"your blood pressure is fine\"" },
+        { q: "How often should you take a tablet?", options: ["twice a day", "once a week", "three times a day", "every hour"], answer: 0, why: "\"Take one tablet twice a day\"" },
+        { q: "Where is the pharmacy?", options: ["next to the clinic", "in the clinic", "near the market", "in the mall"], answer: 0, why: "\"Next to the clinic.\"" },
+    ],
+    D53: [
+        { q: "How do you feel today?", options: ["much better", "worse", "the same", "tired"], answer: 0, why: "\"Much better, thank you.\"" },
+        { q: "Where did the tablets come from?", options: ["the pharmacy", "the clinic", "a friend", "the nurse"], answer: 0, why: "\"I got them from the pharmacy\"" },
+        { q: "What is normal now?", options: ["the temperature and the blood pressure", "the cough", "the pain", "the dose"], answer: 0, why: "\"My temperature is normal too.\"" },
+        { q: "How long should you keep resting?", options: ["one more week", "two days", "a month", "no more"], answer: 0, why: "\"Keep the rest for one more week\"" },
+        { q: "When should you come back to the clinic?", options: ["only if it gets worse", "every week", "tomorrow", "in a month"], answer: 0, why: "\"Come back to the clinic only if it gets worse.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string }> = {
@@ -1055,4 +1076,7 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string }> = {
     D42: { a: 'أنت', b: 'البائع' },
     D43: { a: 'أنت', b: 'الزائر' },
     D44: { a: 'أنت', b: 'صديقك' },
+    D51: { a: 'أنت', b: 'موظف الاستقبال' },
+    D52: { a: 'أنت', b: 'الطبيب' },
+    D53: { a: 'أنت', b: 'الطبيب' },
 };

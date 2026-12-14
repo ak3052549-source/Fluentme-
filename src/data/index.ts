@@ -22,6 +22,8 @@ import { U9 } from './u9';
 import { A2U1, A2U1_UNIT, A2U1_PATTERNS } from './a2u1';
 import { A2U1_GRAMMAR, A2U1_DIALOGUES } from './a2u1grammar';
 import { A2U2, A2U2_UNIT, A2U2_PATTERNS } from './a2u2';
+import { A2U3, A2U3_UNIT, A2U3_PATTERNS } from './a2u3';
+import { A2U3_GRAMMAR, A2U3_DIALOGUES } from './a2u3grammar';
 import { A2U2_GRAMMAR, A2U2_DIALOGUES } from './a2u2grammar';
 
 export const ALIAS: Record<string, string> = {
@@ -49,6 +51,7 @@ const UNITS = [
     U9,
     A2U1,
     A2U2,
+    A2U3,
 ];
 
 const seen = new Set<string>();
@@ -67,8 +70,8 @@ UNITS.forEach((list) => {
 export const D: any = {
     ...CORE,
     vocab: VOCAB,
-    units: [...(CORE.units || []), A2U1_UNIT, A2U2_UNIT],
-    grammar: [...(CORE.grammar || []), ...A2U1_GRAMMAR, ...A2U2_GRAMMAR],
-    dialogues: [...(CORE.dialogues || []), ...A2U1_DIALOGUES, ...A2U2_DIALOGUES],
-    phrases: [...(CORE.phrases || []), ...A2U1_PATTERNS, ...A2U2_PATTERNS],
+    units: [...(CORE.units || []), A2U1_UNIT, A2U2_UNIT, A2U3_UNIT],
+    grammar: [...(CORE.grammar || []), ...A2U1_GRAMMAR, ...A2U2_GRAMMAR, ...A2U3_GRAMMAR],
+    dialogues: [...(CORE.dialogues || []), ...A2U1_DIALOGUES, ...A2U2_DIALOGUES, ...A2U3_DIALOGUES],
+    phrases: [...(CORE.phrases || []), ...A2U1_PATTERNS, ...A2U2_PATTERNS, ...A2U3_PATTERNS],
 };

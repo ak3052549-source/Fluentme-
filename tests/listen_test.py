@@ -48,7 +48,15 @@ for did, n in sets.items():
     if n == 0:
         fails.append(f'{did}: question set is empty')
 
+# A1's dialogues live in core.ts; A2's live in their own unit files, so the walk
+# has to read both or it would pass a level it never looked at.
 dialogues = [x['id'] for x in C['dialogues']]
+for f in ('src/data/a2u1grammar.ts', 'src/data/a2u2grammar.ts', 'src/data/a2u3grammar.ts'):
+    try:
+        dialogues += re.findall(r'"id": "(D\d+)"', open(f).read())
+    except FileNotFoundError:
+        pass
+dialogues = sorted(set(dialogues))
 for did in dialogues:
     if did not in sets:
         fails.append(f'{did}: dialogue with no questions')
@@ -64,7 +72,7 @@ for m in re.finditer(r"(\w+): \[([^\]]*)\]", pm):
     if ids:
         multi[m.group(1)] = ids
 single = dict(re.findall(r"(\w+): '(D\d+)'", pm))
-units = [u['id'] for u in C['units']]
+units = [u['id'] for u in C['units']] + [u for u in multi if u not in [x['id'] for x in C['units']]]
 for u in units:
     ids = multi.get(u) or ([single[u]] if u in single else [])
     if not ids:
