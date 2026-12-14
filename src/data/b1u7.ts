@@ -479,7 +479,7 @@ export const B1U7_PATTERNS: any[] = [
         "frame": "It is used for + -ing",
         "en": "It is used for cutting metal.",
         "ar": "يُستخدم لقطع المعدن.",
-        "when_ar": "حين تشرح وظيفة شيء",
+        "when_ar": "حين تشرح وظيفة شيء ثم كلمة تنتهي بـ ing",
         "src": "added"
     },
     {
@@ -488,7 +488,7 @@ export const B1U7_PATTERNS: any[] = [
         "frame": "It is used to + verb",
         "en": "It is used to pull the trolley.",
         "ar": "يُستخدم لسحب العربة.",
-        "when_ar": "حين تشرح وظيفة شيء",
+        "when_ar": "حين تشرح وظيفة شيء ثم to وفعل",
         "src": "added"
     },
     {
