@@ -40,7 +40,7 @@ export const U7: any[] = [
         "id": "U7-4",
         "unit": "U7",
         "en": "stomach",
-        "ar": "معدة / بطن",
+        "ar": "معدة",
         "pos": "اسم",
         "ex_en": "My stomach hurts.",
         "ex_ar": "معدتي تؤلمني.",

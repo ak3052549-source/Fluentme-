@@ -250,6 +250,53 @@ export const DRILL: Record<string, DrillUnit> = {
             { i: 44, id: "A2U5-44", start: 386.97 },
         ],
     },
+    A2U6: {
+        duration: 373.53,
+        entries: [
+            { i: 1, id: "A2U6-1", start: 0.0 },
+            { i: 2, id: "A2U6-2", start: 9.68 },
+            { i: 3, id: "A2U6-3", start: 19.26 },
+            { i: 4, id: "A2U6-4", start: 27.84 },
+            { i: 5, id: "A2U6-5", start: 37.0 },
+            { i: 6, id: "A2U6-6", start: 45.84 },
+            { i: 7, id: "A2U6-7", start: 54.63 },
+            { i: 8, id: "A2U6-8", start: 62.69 },
+            { i: 9, id: "A2U6-9", start: 71.92 },
+            { i: 10, id: "A2U6-10", start: 80.56 },
+            { i: 11, id: "A2U6-11", start: 89.76 },
+            { i: 12, id: "A2U6-12", start: 99.39 },
+            { i: 13, id: "A2U6-13", start: 108.64 },
+            { i: 14, id: "A2U6-14", start: 117.5 },
+            { i: 15, id: "A2U6-15", start: 127.17 },
+            { i: 16, id: "A2U6-16", start: 135.95 },
+            { i: 17, id: "A2U6-17", start: 144.91 },
+            { i: 18, id: "A2U6-18", start: 153.8 },
+            { i: 19, id: "A2U6-19", start: 162.55 },
+            { i: 20, id: "A2U6-20", start: 170.93 },
+            { i: 21, id: "A2U6-21", start: 179.94 },
+            { i: 22, id: "A2U6-22", start: 188.81 },
+            { i: 23, id: "A2U6-23", start: 197.68 },
+            { i: 24, id: "A2U6-24", start: 207.07 },
+            { i: 25, id: "A2U6-25", start: 216.37 },
+            { i: 26, id: "A2U6-26", start: 223.59 },
+            { i: 27, id: "A2U6-27", start: 233.46 },
+            { i: 28, id: "A2U6-28", start: 243.1 },
+            { i: 29, id: "A2U6-29", start: 252.75 },
+            { i: 30, id: "A2U6-30", start: 261.69 },
+            { i: 31, id: "A2U6-31", start: 271.64 },
+            { i: 32, id: "A2U6-32", start: 279.5 },
+            { i: 33, id: "A2U6-33", start: 287.08 },
+            { i: 34, id: "A2U6-34", start: 295.83 },
+            { i: 35, id: "A2U6-35", start: 305.08 },
+            { i: 36, id: "A2U6-36", start: 313.81 },
+            { i: 37, id: "A2U6-37", start: 322.44 },
+            { i: 38, id: "A2U6-38", start: 330.93 },
+            { i: 39, id: "A2U6-39", start: 339.52 },
+            { i: 40, id: "A2U6-40", start: 349.14 },
+            { i: 41, id: "A2U6-41", start: 358.03 },
+            { i: 42, id: "A2U6-42", start: 367.16 },
+        ],
+    },
     U1: {
         duration: 169.62,
         entries: [
@@ -858,7 +905,7 @@ export const MARATHONS: Record<'A1' | 'A2', Marathon> = {
         ],
     },
     A2: {
-        "duration": 2894.96,
+        "duration": 3515.37,
         "gap": 3.0,
         "units": [
             {
@@ -3121,6 +3168,484 @@ export const MARATHONS: Record<'A1' | 'A2', Marathon> = {
                                 "i": 44,
                                 "id": "A2U5-44",
                                 "start": 2889.24
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "unit": "A2U6",
+                "start": 2897.96,
+                "duration": 617.41,
+                "parts": [
+                    {
+                        "kind": "talk",
+                        "dialogue": "D60",
+                        "start": 2897.96,
+                        "duration": 79.03,
+                        "lines": [
+                            {
+                                "i": 0,
+                                "who": "Leda",
+                                "start": 2897.96
+                            },
+                            {
+                                "i": 1,
+                                "who": "Charon",
+                                "start": 2903.04
+                            },
+                            {
+                                "i": 2,
+                                "who": "Leda",
+                                "start": 2909.44
+                            },
+                            {
+                                "i": 3,
+                                "who": "Charon",
+                                "start": 2914.61
+                            },
+                            {
+                                "i": 4,
+                                "who": "Leda",
+                                "start": 2922.27
+                            },
+                            {
+                                "i": 5,
+                                "who": "Charon",
+                                "start": 2925.98
+                            },
+                            {
+                                "i": 6,
+                                "who": "Leda",
+                                "start": 2932.99
+                            },
+                            {
+                                "i": 7,
+                                "who": "Charon",
+                                "start": 2935.46
+                            },
+                            {
+                                "i": 8,
+                                "who": "Leda",
+                                "start": 2946.23
+                            },
+                            {
+                                "i": 9,
+                                "who": "Charon",
+                                "start": 2950.68
+                            },
+                            {
+                                "i": 10,
+                                "who": "Leda",
+                                "start": 2961.03
+                            },
+                            {
+                                "i": 11,
+                                "who": "Charon",
+                                "start": 2970.1
+                            }
+                        ]
+                    },
+                    {
+                        "kind": "talk",
+                        "dialogue": "D61",
+                        "start": 2979.99,
+                        "duration": 102.84,
+                        "lines": [
+                            {
+                                "i": 0,
+                                "who": "Leda",
+                                "start": 2979.99
+                            },
+                            {
+                                "i": 1,
+                                "who": "Charon",
+                                "start": 2983.65
+                            },
+                            {
+                                "i": 2,
+                                "who": "Leda",
+                                "start": 2988.01
+                            },
+                            {
+                                "i": 3,
+                                "who": "Charon",
+                                "start": 2992.36
+                            },
+                            {
+                                "i": 4,
+                                "who": "Leda",
+                                "start": 2998.6
+                            },
+                            {
+                                "i": 5,
+                                "who": "Charon",
+                                "start": 3003.43
+                            },
+                            {
+                                "i": 6,
+                                "who": "Leda",
+                                "start": 3009.85
+                            },
+                            {
+                                "i": 7,
+                                "who": "Charon",
+                                "start": 3016.09
+                            },
+                            {
+                                "i": 8,
+                                "who": "Leda",
+                                "start": 3024.26
+                            },
+                            {
+                                "i": 9,
+                                "who": "Charon",
+                                "start": 3028.02
+                            },
+                            {
+                                "i": 10,
+                                "who": "Leda",
+                                "start": 3033.33
+                            },
+                            {
+                                "i": 11,
+                                "who": "Charon",
+                                "start": 3035.81
+                            },
+                            {
+                                "i": 12,
+                                "who": "Leda",
+                                "start": 3039.7
+                            },
+                            {
+                                "i": 13,
+                                "who": "Charon",
+                                "start": 3042.32
+                            },
+                            {
+                                "i": 14,
+                                "who": "Leda",
+                                "start": 3049.48
+                            },
+                            {
+                                "i": 15,
+                                "who": "Charon",
+                                "start": 3052.25
+                            },
+                            {
+                                "i": 16,
+                                "who": "Leda",
+                                "start": 3058.69
+                            },
+                            {
+                                "i": 17,
+                                "who": "Charon",
+                                "start": 3065.62
+                            },
+                            {
+                                "i": 18,
+                                "who": "Leda",
+                                "start": 3070.03
+                            },
+                            {
+                                "i": 19,
+                                "who": "Charon",
+                                "start": 3074.83
+                            }
+                        ]
+                    },
+                    {
+                        "kind": "talk",
+                        "dialogue": "D62",
+                        "start": 3085.83,
+                        "duration": 53.02,
+                        "lines": [
+                            {
+                                "i": 0,
+                                "who": "Leda",
+                                "start": 3085.83
+                            },
+                            {
+                                "i": 1,
+                                "who": "Charon",
+                                "start": 3088.18
+                            },
+                            {
+                                "i": 2,
+                                "who": "Leda",
+                                "start": 3093.9
+                            },
+                            {
+                                "i": 3,
+                                "who": "Charon",
+                                "start": 3095.25
+                            },
+                            {
+                                "i": 4,
+                                "who": "Leda",
+                                "start": 3099.32
+                            },
+                            {
+                                "i": 5,
+                                "who": "Charon",
+                                "start": 3104.61
+                            },
+                            {
+                                "i": 6,
+                                "who": "Leda",
+                                "start": 3107.83
+                            },
+                            {
+                                "i": 7,
+                                "who": "Charon",
+                                "start": 3110.18
+                            },
+                            {
+                                "i": 8,
+                                "who": "Leda",
+                                "start": 3115.23
+                            },
+                            {
+                                "i": 9,
+                                "who": "Charon",
+                                "start": 3119.64
+                            },
+                            {
+                                "i": 10,
+                                "who": "Leda",
+                                "start": 3124.82
+                            },
+                            {
+                                "i": 11,
+                                "who": "Charon",
+                                "start": 3126.67
+                            },
+                            {
+                                "i": 12,
+                                "who": "Leda",
+                                "start": 3129.64
+                            },
+                            {
+                                "i": 13,
+                                "who": "Charon",
+                                "start": 3134.94
+                            }
+                        ]
+                    },
+                    {
+                        "kind": "drill",
+                        "start": 3141.84,
+                        "duration": 373.53,
+                        "entries": [
+                            {
+                                "i": 1,
+                                "id": "A2U6-1",
+                                "start": 3141.84
+                            },
+                            {
+                                "i": 2,
+                                "id": "A2U6-2",
+                                "start": 3151.52
+                            },
+                            {
+                                "i": 3,
+                                "id": "A2U6-3",
+                                "start": 3161.1
+                            },
+                            {
+                                "i": 4,
+                                "id": "A2U6-4",
+                                "start": 3169.68
+                            },
+                            {
+                                "i": 5,
+                                "id": "A2U6-5",
+                                "start": 3178.84
+                            },
+                            {
+                                "i": 6,
+                                "id": "A2U6-6",
+                                "start": 3187.68
+                            },
+                            {
+                                "i": 7,
+                                "id": "A2U6-7",
+                                "start": 3196.47
+                            },
+                            {
+                                "i": 8,
+                                "id": "A2U6-8",
+                                "start": 3204.53
+                            },
+                            {
+                                "i": 9,
+                                "id": "A2U6-9",
+                                "start": 3213.76
+                            },
+                            {
+                                "i": 10,
+                                "id": "A2U6-10",
+                                "start": 3222.4
+                            },
+                            {
+                                "i": 11,
+                                "id": "A2U6-11",
+                                "start": 3231.6
+                            },
+                            {
+                                "i": 12,
+                                "id": "A2U6-12",
+                                "start": 3241.23
+                            },
+                            {
+                                "i": 13,
+                                "id": "A2U6-13",
+                                "start": 3250.48
+                            },
+                            {
+                                "i": 14,
+                                "id": "A2U6-14",
+                                "start": 3259.34
+                            },
+                            {
+                                "i": 15,
+                                "id": "A2U6-15",
+                                "start": 3269.01
+                            },
+                            {
+                                "i": 16,
+                                "id": "A2U6-16",
+                                "start": 3277.79
+                            },
+                            {
+                                "i": 17,
+                                "id": "A2U6-17",
+                                "start": 3286.75
+                            },
+                            {
+                                "i": 18,
+                                "id": "A2U6-18",
+                                "start": 3295.64
+                            },
+                            {
+                                "i": 19,
+                                "id": "A2U6-19",
+                                "start": 3304.39
+                            },
+                            {
+                                "i": 20,
+                                "id": "A2U6-20",
+                                "start": 3312.77
+                            },
+                            {
+                                "i": 21,
+                                "id": "A2U6-21",
+                                "start": 3321.78
+                            },
+                            {
+                                "i": 22,
+                                "id": "A2U6-22",
+                                "start": 3330.65
+                            },
+                            {
+                                "i": 23,
+                                "id": "A2U6-23",
+                                "start": 3339.52
+                            },
+                            {
+                                "i": 24,
+                                "id": "A2U6-24",
+                                "start": 3348.91
+                            },
+                            {
+                                "i": 25,
+                                "id": "A2U6-25",
+                                "start": 3358.21
+                            },
+                            {
+                                "i": 26,
+                                "id": "A2U6-26",
+                                "start": 3365.43
+                            },
+                            {
+                                "i": 27,
+                                "id": "A2U6-27",
+                                "start": 3375.3
+                            },
+                            {
+                                "i": 28,
+                                "id": "A2U6-28",
+                                "start": 3384.94
+                            },
+                            {
+                                "i": 29,
+                                "id": "A2U6-29",
+                                "start": 3394.59
+                            },
+                            {
+                                "i": 30,
+                                "id": "A2U6-30",
+                                "start": 3403.53
+                            },
+                            {
+                                "i": 31,
+                                "id": "A2U6-31",
+                                "start": 3413.48
+                            },
+                            {
+                                "i": 32,
+                                "id": "A2U6-32",
+                                "start": 3421.34
+                            },
+                            {
+                                "i": 33,
+                                "id": "A2U6-33",
+                                "start": 3428.92
+                            },
+                            {
+                                "i": 34,
+                                "id": "A2U6-34",
+                                "start": 3437.67
+                            },
+                            {
+                                "i": 35,
+                                "id": "A2U6-35",
+                                "start": 3446.92
+                            },
+                            {
+                                "i": 36,
+                                "id": "A2U6-36",
+                                "start": 3455.65
+                            },
+                            {
+                                "i": 37,
+                                "id": "A2U6-37",
+                                "start": 3464.28
+                            },
+                            {
+                                "i": 38,
+                                "id": "A2U6-38",
+                                "start": 3472.77
+                            },
+                            {
+                                "i": 39,
+                                "id": "A2U6-39",
+                                "start": 3481.36
+                            },
+                            {
+                                "i": 40,
+                                "id": "A2U6-40",
+                                "start": 3490.98
+                            },
+                            {
+                                "i": 41,
+                                "id": "A2U6-41",
+                                "start": 3499.87
+                            },
+                            {
+                                "i": 42,
+                                "id": "A2U6-42",
+                                "start": 3509.0
                             }
                         ]
                     }
