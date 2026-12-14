@@ -405,7 +405,7 @@ export const RETURNING: Record<string, Returning[]> = {
         { id: "T24-21", as: "long" },
         { id: "T24-24", as: "old" },
         { id: "T24-32", as: "small" },
-        { id: "T28-2", as: "watch" },
+        { id: "T22-2", as: "walking" },
         { id: "T28-8", as: "five" },
         { id: "T28-9", as: "six" },
         { id: "T28-10", as: "seven" },
@@ -430,7 +430,7 @@ export const RETURNING: Record<string, Returning[]> = {
         { id: "T28-63", as: "ten" },
         { id: "T28-66", as: "fridays" },
         { id: "T29-67", as: "so" },
-        { id: "U1-12", as: "meeting" },
+        { id: "T22-23", as: "stay" },
         { id: "U1-17", as: "live" },
     ],
 };

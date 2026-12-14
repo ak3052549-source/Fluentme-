@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { D } from './data';
+import { returningLabel } from './returningLevels';
 import { Mixed } from './bidi';
 import { Icon } from './icons';
 import { wordById } from './types';
@@ -136,10 +137,10 @@ export function UnitWords({ unitId, onExit, onDrill }: { unitId: string; onExit:
             {(() => {
                 const ret = (RETURNING[unitId] || []).map((r: any) => ({ r, w: wordById(r.id) })).filter((x: any) => x.w);
                 if (!ret.length) return null;
-                // A review reaches back one level at a time, so the heading
-                // names the levels this list actually draws on: an A2 unit's
-                // list is A1 only, a B1 unit's list is A1 and A2 together.
-                const lv = ret.some(({ r }: any) => String(r.id).indexOf('A2') === 0) ? 'A1 و A2' : 'A1';
+                // The heading names the levels this list actually draws on,
+                // read from each word's own unit rather than from the shape of
+                // its id: an A2 word can carry a topic id.
+                const lv = returningLabel(ret.map(({ w }: any) => w));
                 return (
                     <div className="fm-bigcard fm-wordgroup">
                         <h3 className="fm-h3">{'كلمات من ' + lv + ' تعود في هذه الوحدة'}</h3>

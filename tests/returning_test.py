@@ -23,11 +23,15 @@ const base = fs.existsSync(process.argv[1] + '/data/index.js') ? process.argv[1]
 const D = require(base + '/index.js').D;
 const V = require(base + '/index.js').VOCAB;
 const { RETURNING } = require(base + '/returning.js');
+const rlPath = fs.existsSync(base + '/returningLevels.js') ? base + '/returningLevels.js' : process.argv[1] + '/returningLevels.js';
+const { returningLabel } = require(rlPath);
 const byId = {};
 for (const w of V) byId[w.id] = w;
 const lines = {};
 for (const d of D.dialogues || []) lines[d.id] = (d.lines || []).map((l) => l.en || '');
-console.log(JSON.stringify({ RETURNING, words: Object.keys(byId).map((k) => [k, byId[k].en, byId[k].ar]), lines }));
+const labels = {};
+for (const k of Object.keys(RETURNING)) labels[k] = returningLabel((RETURNING[k] || []).map((r) => byId[r.id] || { id: r.id }));
+console.log(JSON.stringify({ RETURNING, labels, units: Object.keys(byId).map((k) => [k, byId[k].unit || '']), words: Object.keys(byId).map((k) => [k, byId[k].en, byId[k].ar]), lines }));
 '''
 
 
@@ -45,7 +49,7 @@ def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     tsc = subprocess.run(
-        ['npx', 'tsc', 'src/data/index.ts', 'src/data/returning.ts',
+        ['npx', 'tsc', 'src/data/index.ts', 'src/data/returning.ts', 'src/returningLevels.ts',
          '--ignoreConfig', '--outDir', OUT, '--module', 'commonjs', '--target', 'es2020',
          '--skipLibCheck', '--esModuleInterop'],
         cwd=ROOT, capture_output=True, text=True)
@@ -60,6 +64,7 @@ def main():
         return 1
     data = json.loads(run.stdout)
     words = {k: (en, ar) for k, en, ar in data['words']}
+    unit_of = {k: u for k, u in data['units']}
     texts = unit_texts()
     fails = []
     seen = {}
@@ -91,6 +96,17 @@ def main():
             seen[wid] = seen.get(wid, 0) + 1
             if not re.search(r'(?<![a-z])%s(?![a-z])' % re.escape(form.lower()), heard):
                 fails.append('%s: %s (%s) is not said in %s' % (unit, wid, form, ' '.join(ids)))
+        # The heading must name the levels the list really draws on. Derived
+        # here from each word's own unit, and compared with what the app shows,
+        # so a unit cannot ship a heading that disagrees with its own list.
+        seen_levels = set()
+        for r in rows:
+            u = unit_of.get(r['id'], '')
+            seen_levels.add('A2' if u.startswith('A2U') else ('B1' if u.startswith('B1U') else 'A1'))
+        want = ' و '.join([l for l in ('A1', 'A2', 'B1') if l in seen_levels])
+        got = data['labels'].get(unit)
+        if got != want:
+            fails.append('%s: the heading says %r but its words come from %s' % (unit, got, want))
         total += len(rows)
         print('%s: %2d returning words, texts %s' % (unit, len(rows), ' '.join(ids)))
         if len(rows) < 25:
