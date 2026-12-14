@@ -156,31 +156,31 @@ export const B1U1_GRAMMAR: any[] = [
         "title_ar": "been و gone",
         "title_en": "been to or gone to",
         "book_ref": "book B1 unit 1, p33",
-        "rule_ar": "been to تعني أنه ذهب وعاد، فهو ليس هناك الآن:\nMy brother has been to Alexandria. He is back now.\nوgone to تعني أنه ذهب وما زال هناك:\nMy brother has gone to Alexandria. He is still there.\nفإذا كان في البيت الآن فقل\nhas been to\nوإذا لم يعد فقل\nhas gone to\nوالسؤال\nWhere has your sister gone?\nيسأل عن مكان هي فيه الآن.",
+        "rule_ar": "been to تعني أنه ذهب وعاد، فهو ليس هناك الآن:\nShe has been to the competition. She is back now.\nوgone to تعني أنه ذهب وما زال هناك:\nShe has gone to the competition. She is still there.\nفإذا كان في البيت الآن فقل\nhas been to\nوإذا لم يعد فقل\nhas gone to\nوالسؤال\nWhere has she gone?\nيسأل عن مكان هي فيه الآن.",
         "forms": [
             {
                 "label": "been to",
-                "example": "My brother has been to Alexandria. He is back now."
+                "example": "She has been to the competition. She is back now."
             },
             {
                 "label": "gone to",
-                "example": "My brother has gone to Alexandria. He is still there."
+                "example": "She has gone to the competition. She is still there."
             },
             {
                 "label": "سؤال",
-                "example": "Where has your sister gone?"
+                "example": "Where has she gone?"
             },
             {
                 "label": "خبرة",
-                "example": "I have been to Rome twice."
+                "example": "I have been to two competitions this year."
             }
         ],
-        "common_mistake_ar": "الخطأ|\nHe has been to the office, and he is still there.\nالصواب|\nHe has gone to the office, and he is still there.\n",
-        "example": "My brother has been to Alexandria. / My brother has gone to Alexandria. / Where has your sister gone?",
+        "common_mistake_ar": "الخطأ|\nHe has been to the competition, and he is still there.\nالصواب|\nHe has gone to the competition, and he is still there.\n",
+        "example": "She has been to the competition. / She has gone to the competition. / Where has she gone?",
         "examples": [
-            "My brother has been to Alexandria. He is back now.",
-            "My brother has gone to Alexandria. He is still there.",
-            "Where has your sister gone?"
+            "She has been to the competition. She is back now.",
+            "She has gone to the competition. She is still there.",
+            "Where has she gone?"
         ],
         "exercises": [
             {

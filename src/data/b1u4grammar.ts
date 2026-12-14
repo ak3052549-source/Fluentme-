@@ -16,23 +16,23 @@ export const B1U4_GRAMMAR: any[] = [
         "forms": [
             {
                 "label": "since + نقطة بداية",
-                "example": "I have been waiting since seven."
+                "example": "I have been waiting at the gate since six."
             },
             {
                 "label": "for + مدة",
-                "example": "I have been saving for a year."
+                "example": "The crew has been working for two hours."
             },
             {
                 "label": "سؤال",
-                "example": "How long have you been waiting?"
+                "example": "How long have you been waiting for your baggage?"
             }
         ],
-        "common_mistake_ar": "الخطأ|\nI am waiting since seven.\nالصواب|\nI have been waiting since seven.\n",
-        "example": "I have been waiting since seven. / She has been working since nine. / How long have you been waiting?",
+        "common_mistake_ar": "الخطأ|\nI am waiting at the gate since six.\nالصواب|\nI have been waiting at the gate since six.\n",
+        "example": "I have been waiting at the gate since six. / The crew has been working for two hours. / How long have you been waiting for your baggage?",
         "examples": [
-            "I have been waiting since seven.",
-            "She has been working since nine.",
-            "How long have you been waiting?"
+            "I have been waiting at the gate since six.",
+            "The crew has been working for two hours.",
+            "How long have you been waiting for your baggage?"
         ],
         "exercises": [
             {
@@ -114,27 +114,27 @@ export const B1U4_GRAMMAR: any[] = [
         "title_ar": "السؤال القصير في آخر الجملة",
         "title_en": "question tags",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "نضيف سؤالًا قصيرًا في آخر الجملة عندما نكون شبه متأكدين ونريد التأكيد. الجملة المثبتة تأخذ سؤالًا منفيًا:\nYou take off at four\n,\ndon't you?\nوالجملة المنفية تأخذ سؤالًا مثبتًا:\nYou haven't been waiting long\n,\nhave you?\nنعيد نفس الفعل المساعد: is, are, was, were, do, does, did, have, has, can, will.",
+        "rule_ar": "نضيف سؤالًا قصيرًا في آخر الجملة عندما نكون شبه متأكدين ونريد التأكيد. الجملة المثبتة تأخذ سؤالًا منفيًا:\nThe flight is delayed\n,\nisn't it?\nوالجملة المنفية تأخذ سؤالًا مثبتًا:\nYou haven't lost your baggage\n,\nhave you?\nنعيد نفس الفعل المساعد: is, are, was, were, do, does, did, have, has, can, will.",
         "forms": [
             {
                 "label": "مثبت ثم منفي",
-                "example": "It arrived this morning, didn't it?"
+                "example": "The flight is delayed, isn't it?"
             },
             {
                 "label": "منفي ثم مثبت",
-                "example": "You haven't been waiting long, have you?"
+                "example": "You haven't lost your baggage, have you?"
             },
             {
                 "label": "طلب مؤدب",
-                "example": "Text me when you land, will you?"
+                "example": "Send me a postcard, will you?"
             }
         ],
-        "common_mistake_ar": "الخطأ|\nYou take off at four, don't it?\nالصواب|\nYou take off at four, don't you?\n",
-        "example": "It arrived this morning, didn't it? / You haven't been waiting long, have you? / Text me when you land, will you?",
+        "common_mistake_ar": "الخطأ|\nThe flight is delayed, doesn't it?\nالصواب|\nThe flight is delayed, isn't it?\n",
+        "example": "The flight is delayed, isn't it? / You haven't lost your baggage, have you? / Send me a postcard, will you?",
         "examples": [
-            "It arrived this morning, didn't it?",
-            "You haven't been waiting long, have you?",
-            "Text me when you land, will you?"
+            "The flight is delayed, isn't it?",
+            "You haven't lost your baggage, have you?",
+            "Send me a postcard, will you?"
         ],
         "exercises": [
             {
@@ -217,31 +217,31 @@ export const B1U4_GRAMMAR: any[] = [
         "title_ar": "ما تمّ وما زال يجري",
         "title_en": "the present perfect or the present continuous",
         "book_ref": "book B1 unit 1, p33",
-        "rule_ar": "المضارع التام يقول إن الأمر تمّ:\nI have sent the email.\nوالمضارع المستمر يقول إنه ما زال يجري:\nI am still writing the email.\nوكلمة still علامة على المضارع المستمر، لأن العمل لم ينتهِ.\nوalready و just علامتان على المضارع التام، لأن العمل انتهى:\nI have just finished.",
+        "rule_ar": "المضارع التام يقول إن الأمر تمّ:\nI have delivered the parcel.\nوالمضارع المستمر يقول إنه ما زال يجري:\nThe mechanic is still fixing the car.\nوكلمة still علامة على المضارع المستمر، لأن العمل لم ينتهِ.\nوalready و just علامتان على المضارع التام، لأن العمل انتهى:\nI have just signed the contract.",
         "forms": [
             {
                 "label": "تمّ",
-                "example": "I have sent the email."
+                "example": "I have delivered the parcel."
             },
             {
                 "label": "ما زال يجري",
-                "example": "I am still writing the email."
+                "example": "The mechanic is still fixing the car."
             },
             {
                 "label": "علامة التام",
-                "example": "I have already eaten. / I have just arrived."
+                "example": "I have already paid the fee. / I have just signed the contract."
             },
             {
                 "label": "علامة المستمر",
-                "example": "He is still working."
+                "example": "He is still working at the branch."
             }
         ],
         "common_mistake_ar": "الخطأ|\nI am knowing him for ten years.\nالصواب|\nI have known him for ten years.\n",
-        "example": "I have sent the email. / I am still writing the email. / I have just finished.",
+        "example": "I have delivered the parcel. / The mechanic is still fixing the car. / I have just signed the contract.",
         "examples": [
-            "I have sent the email.",
-            "I am still writing the email.",
-            "I have just finished."
+            "I have delivered the parcel.",
+            "The mechanic is still fixing the car.",
+            "I have just signed the contract."
         ],
         "exercises": [
             {
