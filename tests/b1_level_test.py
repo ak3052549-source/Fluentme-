@@ -232,7 +232,7 @@ def main():
             print('  ' + f)
         return 1
     print('PASS: the level holds together as a level - %d units, no word taught twice, sections, exams, '
-          'returning lists, drills and the marathon all agreeing.' % len(units))
+          'returning lists, drills and the marathon all agreeing.' % len(b1_units))
     return 0
 
 
