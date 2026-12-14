@@ -21270,7 +21270,7 @@ var A2U7 = [
 		"id": "A2U7-19",
 		"unit": "A2U7",
 		"en": "switch",
-		"ar": "يُشغّل أو يُطفئ",
+		"ar": "يُطفئ",
 		"pos": "فعل",
 		"ex_en": "I switched off the electricity.",
 		"ex_ar": "أطفأت الكهرباء.",
@@ -26327,12 +26327,12 @@ var B1U1_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "I am sorry. I was delighted when I passed, but I know how you feel.",
-				"ar": "أنا آسف. هل أخبرت أحدًا بعد؟"
+				"ar": "أنا آسف. كنت مسرورًا عندما نجحت، لكنني أعرف شعورك."
 			},
 			{
 				"who": "B",
 				"en": "Thank you. My brother is going to help me next week.",
-				"ar": "أخي فقط. سيساعدني الأسبوع القادم."
+				"ar": "شكرًا لك. أخي سيساعدني الأسبوع القادم."
 			},
 			{
 				"who": "A",
@@ -26392,7 +26392,7 @@ var B1U1_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "I am curious about how she prepares. I am a little jealous. I have wondered about her results.",
-				"ar": "أنا فضولي بشأن كيف تستعد. تساءلت عن نتائجها."
+				"ar": "أنا فضولي بشأن كيف تستعد. أنا غيران قليلًا. تساءلت عن نتائجها."
 			},
 			{
 				"who": "A",
@@ -26416,8 +26416,8 @@ var B1U1_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The journey home takes two hours. I answered my messages on the way here.",
-				"ar": "رحلة العودة تستغرق ساعتين. أجبت عن رسائلي في الطريق إلى هنا."
+				"en": "The journey home takes two hours. I answered my messages on the train.",
+				"ar": "رحلة العودة تستغرق ساعتين. أجبت عن رسائلي في القطار."
 			},
 			{
 				"who": "B",
@@ -26571,7 +26571,7 @@ var B1U1_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "The money was the challenge. I did not succeed at first.",
-				"ar": "كان المال هو التحدي. لم أنسَ ذلك."
+				"ar": "كان المال هو التحدي. لم أنجح في البداية."
 			},
 			{
 				"who": "A",
@@ -27547,12 +27547,12 @@ var B1U2_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "I used to promise myself I would study.",
-				"ar": "كنت أوعد نفسي بأنني سأدرس."
+				"ar": "كنت أَعِدُ نفسي بأنني سأدرس."
 			},
 			{
 				"who": "B",
 				"en": "Everyone did. Nobody kept it.",
-				"ar": "الكل كان يفعل ذلك. ولم يحفظه أحد."
+				"ar": "الكل كان يفعل ذلك. ولم يفِ بها أحد."
 			},
 			{
 				"who": "A",
@@ -27731,7 +27731,7 @@ var B1U2_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "We had a regular Sunday with the family.",
-				"ar": "كان لدينا أحد منتظم مع العائلة."
+				"ar": "كان يوم الأحد منتظمًا مع العائلة."
 			},
 			{
 				"who": "A",
@@ -27800,7 +27800,7 @@ var B1U2_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "I share a wall with a married couple.",
-				"ar": "أشارك الجدار مع زوجين متزوجين."
+				"ar": "أشارك الجدار مع زوجين."
 			},
 			{
 				"who": "A",
@@ -28742,8 +28742,8 @@ var B1U3_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The bus is cheap. I keep coins in my pocket for it, so I can manage.",
-				"ar": "الحافلة رخيصة. أحتفظ بعملات معدنية في جيبي من أجلها، فأستطيع التدبّر."
+				"en": "The bus is cheap, and I keep coins in my pocket for it.",
+				"ar": "الحافلة رخيصة، وأحتفظ بعملات معدنية في جيبي من أجلها."
 			},
 			{
 				"who": "A",
@@ -28896,8 +28896,8 @@ var B1U3_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "My cousin is a designer. He wants to open a shop, but he cannot afford it.",
-				"ar": "ابن عمي مصمّم. يريد أن يفتح دكانًا، لكنه لا يستطيع تحمّل تكلفته."
+				"en": "My cousin is an engineer. He wants to open a shop, but he cannot afford it.",
+				"ar": "ابن عمي مهندس. يريد أن يفتح دكانًا، لكنه لا يستطيع تحمّل تكلفته."
 			},
 			{
 				"who": "B",
@@ -28906,8 +28906,8 @@ var B1U3_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "He is an engineer. It is a good profession, but he knows nothing about trade.",
-				"ar": "هو مهندس. إنها مهنة جيدة، لكنه لا يعرف شيئًا عن التجارة."
+				"en": "It is a good profession, but he knows nothing about trade.",
+				"ar": "إنها مهنة جيدة، لكنه لا يعرف شيئًا عن التجارة."
 			},
 			{
 				"who": "B",
@@ -29714,7 +29714,7 @@ var B1U4_GRAMMAR = [{
 		},
 		{
 			"kind": "choice",
-			"q": "How long ___ here?",
+			"q": "How long ___ here? I'm sorry I'm late.",
 			"options": [
 				"have you been waiting",
 				"are you waiting",
@@ -30249,8 +30249,8 @@ var B1U4_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "I do, and she's been calling me all morning, hasn't she?",
-				"ar": "أحتاج، وهي تتصل بي طوال الصباح، أليس كذلك؟"
+				"en": "I do. She's been calling me all morning.",
+				"ar": "أحتاج، وهي تتصل بي طوال الصباح."
 			},
 			{
 				"who": "B",
@@ -30299,8 +30299,8 @@ var B1U4_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The take off is at four, so I have time.",
-				"ar": "الإقلاع في الرابعة، فلدي وقت."
+				"en": "The plane takes off at four, so I have time.",
+				"ar": "الطائرة تقلع في الرابعة، فلدي وقت."
 			}
 		]
 	}
@@ -31674,11 +31674,11 @@ var B1U5_GRAMMAR = [{
 			"options": [
 				"can",
 				"will can",
-				"could",
+				"were",
 				"are"
 			],
 			"answer": 0,
-			"why": "الجزء الثاني يمكن أن يكون can + مصدر."
+			"why": "بعد if لا نستخدم will، والفعل المساعد can هو الذي ينقل المعنى."
 		},
 		{
 			"kind": "fix",
@@ -31952,7 +31952,7 @@ var B1U5_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "I don't want medicine. I want to teach, so education is the course for me.",
-				"ar": "لا أريد الطب. أريد أن أعلّم، فالتعليم هو الكورس المناسب لي."
+				"ar": "لا أريد الطب. أريد أن أعلّم، فالتعليم هو المقرر المناسب لي."
 			},
 			{
 				"who": "B",
@@ -32027,7 +32027,7 @@ var B1U5_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Then write four pages, and keep your notes. The course ends with a presentation.",
-				"ar": "إذن اكتب أربع صفحات، واحفظ ملاحظاتك. الكورس ينتهي بعرض تقديمي."
+				"ar": "إذن اكتب أربع صفحات، واحفظ ملاحظاتك. المقرر ينتهي بعرض تقديمي."
 			},
 			{
 				"who": "A",
@@ -32375,7 +32375,7 @@ var B1U5_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Then take the evening course at the college. It is cheap, and it leads to a qualification.",
-				"ar": "إذن خذ الكورس المسائي في الكلية. إنه رخيص، ويؤدي إلى مؤهل."
+				"ar": "إذن خذ الدورة المسائية في الكلية. إنه رخيص، ويؤدي إلى مؤهل."
 			},
 			{
 				"who": "A",

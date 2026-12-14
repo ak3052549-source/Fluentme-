@@ -156,11 +156,11 @@ export const B1U5_GRAMMAR: any[] = [
                 "options": [
                     "can",
                     "will can",
-                    "could",
+                    "were",
                     "are"
                 ],
                 "answer": 0,
-                "why": "الجزء الثاني يمكن أن يكون can + مصدر."
+                "why": "بعد if لا نستخدم will، والفعل المساعد can هو الذي ينقل المعنى."
             },
             {
                 "kind": "fix",

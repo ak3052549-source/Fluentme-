@@ -385,7 +385,6 @@ export const RETURNING: Record<string, Returning[]> = {
         { id: "T17-11", as: "sleep" },
         { id: "T25-1", as: "better" },
         { id: "A2U5-9", as: "still" },
-        { id: "A2U6-1", as: "way" },
         { id: "A2U7-5", as: "ago" },
         { id: "A2U7-10", as: "lucky" },
     ],

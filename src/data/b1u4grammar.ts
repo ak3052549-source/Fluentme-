@@ -82,7 +82,7 @@ export const B1U4_GRAMMAR: any[] = [
             },
             {
                 "kind": "choice",
-                "q": "How long ___ here?",
+                "q": "How long ___ here? I'm sorry I'm late.",
                 "options": [
                     "have you been waiting",
                     "are you waiting",
