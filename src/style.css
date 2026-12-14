@@ -216,7 +216,14 @@ body { background: var(--ds-page, #FAF4E9); }
 .fm-fill > .fm-body { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; }
 .fm-fill > .fm-footarea { padding-top: 10px; }
 .fm-screentop { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
-.fm-screenh { font-size: 19px; margin: 0; }
+.fm-screentop-txt { min-width: 0; flex: 1 1 auto; }
+.fm-screentop-txt .fm-kicker { margin: 0 0 2px; font-size: 11.5px; color: var(--clay); letter-spacing: .01em; }
+.fm-screenh { font-size: 19px; margin: 0; min-width: 0;
+  /* One line, always. The drill header carried its own prefix and the longest
+     unit name, and no readable size held that on a 330px phone in the new face,
+     so the prefix moved to a kicker above the name rather than the type
+     shrinking. What is left is a unit name, and every unit name fits. */
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .fm-search { width: 100%; border: 2px solid var(--line2); border-radius: 14px; padding: 12px; font-size: 15px; font-family: inherit; background: var(--card); margin-bottom: 12px; }
 .fm-list { display: flex; flex-direction: column; gap: 12px; }
 .fm-libcard { background: var(--card); border: 2px solid var(--line2); border-radius: 18px; padding: 12px 14px; position: relative; }
@@ -498,8 +505,12 @@ body { background: var(--ds-page, #FAF4E9); }
 .fm-scenecard { background: var(--saffron-s); border: 0; border-radius: 18px; box-shadow: none; padding: 18px 16px; margin-bottom: 14px; }
 .fm-sceneline { margin: 0 0 10px; text-align: center; }
 .fm-player { position: sticky; top: 0; z-index: 4; display: flex; align-items: center; gap: 10px; background: var(--card); border: 1.5px solid var(--line2); border-radius: 16px; padding: 8px 10px; margin-bottom: 12px; box-shadow: 0 1px 2px rgba(43, 29, 20, .04), 0 10px 22px -18px rgba(43, 29, 20, .5); }
-.fm-player .fm-cta { margin: 0; padding: 9px 16px; font-size: 15px; width: auto; flex: 0 0 auto; }
-.fm-player .fm-plabel { margin: 0; font-size: 13px; color: var(--dim2); flex: 1 1 auto; min-width: 0; text-align: start; }
+.fm-player .fm-cta { margin: 0; padding: 9px 12px; font-size: 15px; width: auto; flex: 0 0 auto; }
+.fm-player .fm-plabel { margin: 0; font-size: 12px; color: var(--dim2); flex: 1 1 auto; min-width: 0; text-align: start;
+  /* the pill is one line, always: Readex Pro is wider than Plex and the
+     longest dialogue title wrapped inside the chip, which reads worse than
+     a slightly smaller line. Ellipsis is the backstop, not the plan. */
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .fm-playerbox { position: sticky; top: 0; z-index: 4; background: var(--cream, #FBF6EC); padding-bottom: 6px; }
 
 /* A short English phrase must not be split across two lines: a bracket cut in

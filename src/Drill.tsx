@@ -100,7 +100,10 @@ export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }
         <div className="fm-screen fm-fill">
             <div className="fm-screentop">
                 <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
-                <h2 className="fm-screenh">تدريب الكلمات · {unit.title_ar || unitId}</h2>
+                <div className="fm-screentop-txt">
+                    <p className="fm-kicker">تدريب الكلمات</p>
+                    <h2 className="fm-screenh">{unit.title_ar || unitId}</h2>
+                </div>
             </div>
             <div className="fm-body">
                 <div className="fm-lbar fm-lbar2"><i style={{ width: pct + '%' }} /></div>
