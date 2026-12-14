@@ -9457,6 +9457,7 @@ export const CORE: any = {
     "units": [
         {
             "id": "U1",
+            "level": "A1",
             "title_ar": "التحيات والتعريف بالنفس",
             "title_en": "Greetings and introductions",
             "goal_ar": "تسلّم، تعرّف بنفسك، وتسأل عن الشخص الآخر في أول دقيقة من أي لقاء.",
@@ -9520,6 +9521,7 @@ export const CORE: any = {
         },
         {
             "id": "U2",
+            "level": "A1",
             "title_ar": "العائلة والناس",
             "title_en": "Family and people",
             "goal_ar": "تتكلم عن عائلتك وأقاربك وأعمارهم، وتعرف من هو من.",
@@ -9583,6 +9585,7 @@ export const CORE: any = {
         },
         {
             "id": "U3",
+            "level": "A1",
             "title_ar": "الوقت والمال",
             "title_en": "Time and money",
             "goal_ar": "تقول الساعة والتاريخ والثمن، وتسأل عن الوقت والموعد.",
@@ -9644,6 +9647,7 @@ export const CORE: any = {
         },
         {
             "id": "U4",
+            "level": "A1",
             "title_ar": "الطعام والشراب",
             "title_en": "Food and drink",
             "goal_ar": "تطلب أكلًا وشربًا، وتسأل عن السعر، وتعبر عمّا تحب وما لا تحب.",
@@ -9713,6 +9717,7 @@ export const CORE: any = {
         },
         {
             "id": "U5",
+            "level": "A1",
             "title_ar": "البيت والأشياء اليومية",
             "title_en": "The house and everyday objects",
             "goal_ar": "تسمّي غرف بيتك وأثاثه وأدواته، وتقول أين الأشياء.",
@@ -9776,6 +9781,7 @@ export const CORE: any = {
         },
         {
             "id": "U6",
+            "level": "A1",
             "title_ar": "الملابس والشراء",
             "title_en": "Clothes and shopping",
             "goal_ar": "تشتري ملابس، تسأل عن المقاس واللون والسعر، وتدفع.",
@@ -9845,6 +9851,7 @@ export const CORE: any = {
         },
         {
             "id": "U7",
+            "level": "A1",
             "title_ar": "الجسم والصحة والشعور",
             "title_en": "Body, health and feelings",
             "goal_ar": "تقول ما يؤلمك، وتشتري دواء، وتعبر عن شعورك.",
@@ -9910,6 +9917,7 @@ export const CORE: any = {
         },
         {
             "id": "U8",
+            "level": "A1",
             "title_ar": "العمل والدراسة والمواصلات",
             "title_en": "Work, school and getting around",
             "goal_ar": "تتكلم عن عملك ودراستك، وتسأل عن الطريق والتذكرة والمواصلات.",
@@ -9996,6 +10004,7 @@ export const CORE: any = {
 ,
         {
             "id": "U9",
+            "level": "A1",
             "title_ar": "الماضي: ما حدث",
             "title_en": "the past",
             "goal_ar": "أن تحكي ما حدث أمس، وتسأل عنه، وتنفيه.",
