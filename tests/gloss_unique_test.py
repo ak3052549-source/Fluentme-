@@ -2,7 +2,9 @@
 """No two headwords in the bank share an Arabic gloss unless the pair is approved.
 
 Two tiles with the same gloss teach that two different English words mean one
-thing, which is wrong for light and lamp and right for baggage and luggage. The
+thing, which is wrong for light and lamp and right for baggage and luggage. One
+headword may hold two senses (its own note_ar), but two headwords may not share
+one primary gloss, so the check reads headwords and their `ar`, never note_ar. The
 test cannot tell the two cases apart, so every shared pair has to be listed in
 docs/gloss-synonyms.md with its reason, and an unlisted pair fails the build.
 

@@ -181,3 +181,20 @@ pass.
 Fields that take breaks: rule_ar, common_mistake_ar, why, prompt_ar, tip.
 Fields that must never take one, because they are chips, titles or recorded
 text: title_ar, title_en, frame, when_ar, ar, ex_en, ex_ar, scene_ar, goal_ar.
+
+## One headword may hold two senses, two headwords may never share one gloss
+
+Decided 14 December, on the user's own instruction.
+
+A headword with two common senses carries both on its tile: the primary gloss in
+`ar` and the second sense in `note_ar`, as light does with ضوء and النور. What is
+forbidden is two different headwords whose glosses are the same word, because
+then two tiles teach one meaning and the learner cannot tell what the difference
+is. The check reads headwords, not glosses: `tests/gloss_unique_test.py` fails
+when two headwords share a primary gloss and the pair is not listed in
+`docs/gloss-synonyms.md`.
+
+A second sense in `note_ar` does not count as a claim by the headword, so a note
+may name a sense another headword owns only when that is what the sentence in
+front of the learner means. Where it can be avoided, it is avoided: light carries
+النور rather than المصباح, because lamp owns مصباح.
