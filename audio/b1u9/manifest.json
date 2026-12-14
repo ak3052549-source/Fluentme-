@@ -532,7 +532,7 @@
   },
   {
    "file": "public/wordaudio/B1U9G-20-gloss.mp3",
-   "text": "مريح",
+   "text": "ملائم",
    "voice": "Orus"
   },
   {
@@ -798,5 +798,844 @@
    "voice": "Charon"
   }
  ],
- "dialogues": []
+ "dialogues": [
+  {
+   "id": "D93",
+   "file": "src/assets/listen/D93.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "Did you listen to the episode about the market?"
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "Not yet. Is it good?"
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "The plot is thin, but the last ten minutes are about our street."
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "Our street?"
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "Our shop. They said the owner had sold the building."
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "Before you knew?"
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "Three days before. I heard it on the podcast."
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "That is a strange way to find out."
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "It is. Then the manager called me."
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "What did he say?"
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "He declared that we would close at seven from Sunday."
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "That is a sudden change."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "It is. He said it was urgent, so I answered at once."
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "Did he say why?"
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "He said the buyer wanted the building empty by March."
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "He told you that?"
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "He did. He informed me before he told the others."
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "So you knew first."
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "I did. He insisted that I keep it private for a day."
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "Did he know about the podcast?"
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "He did not. I told him, and he interrupted me before I finished."
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "What did he want to know?"
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "Who had made it. Two students, it turns out. It is part of a documentary about the market."
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "Which channel is it on?"
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "None. It is only online."
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "So there was no headline anywhere."
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "There was one, in the local paper. One line, on page four."
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "That is how it goes."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "He said the whole street was following a trend."
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "That is a cold thing to say."
+    },
+    {
+     "i": 31,
+     "who": "A",
+     "text": "It is. He said there was no connection between the podcast and the sale."
+    },
+    {
+     "i": 32,
+     "who": "B",
+     "text": "And you believed him?"
+    },
+    {
+     "i": 33,
+     "who": "A",
+     "text": "I did not, but I said nothing."
+    },
+    {
+     "i": 34,
+     "who": "B",
+     "text": "Did you take it seriously?"
+    },
+    {
+     "i": 35,
+     "who": "A",
+     "text": "I did. That is why I asked about the late shift."
+    },
+    {
+     "i": 36,
+     "who": "B",
+     "text": "And what did he say about it?"
+    },
+    {
+     "i": 37,
+     "who": "A",
+     "text": "He said it was not urgent. Then I said I needed a day to think."
+    },
+    {
+     "i": 38,
+     "who": "B",
+     "text": "And?"
+    },
+    {
+     "i": 39,
+     "who": "A",
+     "text": "He said that was not a good excuse."
+    },
+    {
+     "i": 40,
+     "who": "B",
+     "text": "So he wanted an answer at once."
+    },
+    {
+     "i": 41,
+     "who": "A",
+     "text": "He did. He sent an apology in the evening."
+    },
+    {
+     "i": 42,
+     "who": "B",
+     "text": "He did?"
+    },
+    {
+     "i": 43,
+     "who": "A",
+     "text": "A short message. He said he had been under pressure."
+    },
+    {
+     "i": 44,
+     "who": "B",
+     "text": "Did you answer it?"
+    },
+    {
+     "i": 45,
+     "who": "A",
+     "text": "I was silent for an hour, then I wrote one line."
+    },
+    {
+     "i": 46,
+     "who": "B",
+     "text": "What did you write?"
+    },
+    {
+     "i": 47,
+     "who": "A",
+     "text": "I said I would take the shift until March."
+    },
+    {
+     "i": 48,
+     "who": "B",
+     "text": "Good. And the enquiry about the other job?"
+    },
+    {
+     "i": 49,
+     "who": "A",
+     "text": "I sent it on Monday. They said they would answer in a week."
+    },
+    {
+     "i": 50,
+     "who": "B",
+     "text": "Personally, I would wait for both answers."
+    },
+    {
+     "i": 51,
+     "who": "A",
+     "text": "I am. There is a performance at the market on Saturday."
+    },
+    {
+     "i": 52,
+     "who": "B",
+     "text": "A poem?"
+    },
+    {
+     "i": 53,
+     "who": "A",
+     "text": "A poem and two songs. The woman who read it said the market had been there for a hundred years."
+    },
+    {
+     "i": 54,
+     "who": "B",
+     "text": "So it is not a horror story."
+    },
+    {
+     "i": 55,
+     "who": "A",
+     "text": "None. That is why I liked it. Good communication, and no shouting."
+    },
+    {
+     "i": 56,
+     "who": "B",
+     "text": "I will come with you."
+    },
+    {
+     "i": 57,
+     "who": "A",
+     "text": "Come. It is the last one before they close the doors."
+    }
+   ]
+  },
+  {
+   "id": "D94",
+   "file": "src/assets/listen/D94.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "You look tired."
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "I slept badly. I had a long talk with the neighbour."
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "About the noise?"
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "About the wall. He declared that the damp came from our side."
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "Could he prove it?"
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "He said he could, and he did. Three photos."
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "What did you say?"
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "I came to the same conclusion he had. It is our side."
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "Was he angry?"
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "Not angry. He was uncomfortable, and so was I."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "Did he blame you?"
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "He did not blame me, but I felt guilty all evening."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "That is not fair on you."
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "I know. He said he was unable to sleep either."
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "So you are both tired."
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "We are. Then he asked if we could share the cost."
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "That is the proper way to do it."
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "It is. I admired the way he said it. No shouting, no blame."
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "Is Monday convenient for you both?"
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "He asked if Tuesday was convenient for me. I said Tuesday was fine."
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "Did he say how much?"
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "He had various prices and said the first one was too high."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "Plenty of builders do that."
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "He said the main issue was the wait, not the money."
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "How long?"
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "Six weeks. He said it was not urgent, but winter would make it worse."
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "Did he ask about the wall itself?"
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "He asked whether we had ever had water on it before."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "And you said?"
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "I said no. That was not true."
+    },
+    {
+     "i": 31,
+     "who": "A",
+     "text": "Why did you say that?"
+    },
+    {
+     "i": 32,
+     "who": "B",
+     "text": "Because it was private, and I did not want him to know."
+    },
+    {
+     "i": 33,
+     "who": "A",
+     "text": "Know what?"
+    },
+    {
+     "i": 34,
+     "who": "B",
+     "text": "That my father had fixed it himself years ago."
+    },
+    {
+     "i": 35,
+     "who": "A",
+     "text": "So the wall is your family's work."
+    },
+    {
+     "i": 36,
+     "who": "B",
+     "text": "It is. I told him this morning. He was silent for a moment."
+    },
+    {
+     "i": 37,
+     "who": "A",
+     "text": "And then?"
+    },
+    {
+     "i": 38,
+     "who": "B",
+     "text": "Then he said it did not change anything."
+    },
+    {
+     "i": 39,
+     "who": "A",
+     "text": "He is a good neighbour."
+    },
+    {
+     "i": 40,
+     "who": "B",
+     "text": "He is. He said he would rather fix it with me than argue."
+    },
+    {
+     "i": 41,
+     "who": "A",
+     "text": "Did he insist on half the cost?"
+    },
+    {
+     "i": 42,
+     "who": "B",
+     "text": "He insisted on half, and he informed the builder himself."
+    },
+    {
+     "i": 43,
+     "who": "A",
+     "text": "That is quick work."
+    },
+    {
+     "i": 44,
+     "who": "B",
+     "text": "It is. He asked if I had made an enquiry about the builder."
+    },
+    {
+     "i": 45,
+     "who": "A",
+     "text": "Had you?"
+    },
+    {
+     "i": 46,
+     "who": "B",
+     "text": "I had. Two of them. He said the second was better."
+    },
+    {
+     "i": 47,
+     "who": "A",
+     "text": "Did he say anything else?"
+    },
+    {
+     "i": 48,
+     "who": "B",
+     "text": "He said he owed me an apology for the way he started."
+    },
+    {
+     "i": 49,
+     "who": "A",
+     "text": "For the first sentence?"
+    },
+    {
+     "i": 50,
+     "who": "B",
+     "text": "For the first sentence. He said the problem was sudden, and it had made him short with me."
+    },
+    {
+     "i": 51,
+     "who": "A",
+     "text": "Was there an excuse for the way he started?"
+    },
+    {
+     "i": 52,
+     "who": "B",
+     "text": "None. And I said I was sorry too."
+    },
+    {
+     "i": 53,
+     "who": "A",
+     "text": "Personally, I would have said that first."
+    },
+    {
+     "i": 54,
+     "who": "B",
+     "text": "I know. I took it seriously afterwards, but not at the time."
+    },
+    {
+     "i": 55,
+     "who": "A",
+     "text": "And now?"
+    },
+    {
+     "i": 56,
+     "who": "B",
+     "text": "Now we are friends again. He said he would interrupt me less."
+    }
+   ]
+  },
+  {
+   "id": "D95",
+   "file": "src/assets/listen/D95.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "I finished the series last night."
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "The one about the river?"
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "That one. The last episode is the best."
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "I stopped at four. The plot was slow."
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "It is slow, but the ending is worth it."
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "Did they prove the factory was the cause?"
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "They did. Two samples, one upstream and one downstream."
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "That is a proper answer."
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "It is. Their conclusion is short: the water changed in June."
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "Was anyone guilty?"
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "Nobody was named. The owner refused to speak."
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "That is where these things usually end."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "It is. I admired the way they left it open."
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "Did you hear the interview at the end?"
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "With the fisherman?"
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "Yes. He was uncomfortable, I thought."
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "He was. He said he was unable to sell his boat."
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "That is a hard thing to say on a channel like that."
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "It is. He said the offers were not proper ones."
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "Were there plenty of offers?"
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "Various people, he said, and none of them serious."
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "Did they say when the next series starts?"
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "In spring, on the same channel."
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "Is there a connection between the two series?"
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "The same family made both. That is the only connection."
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "Then the second one will be good too."
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "I think so. Their communication is simple. Nothing is rushed."
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "That is rare now."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "It is. There is a trend for long, quiet documentaries."
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "It is the opposite of a horror film."
+    },
+    {
+     "i": 31,
+     "who": "A",
+     "text": "Exactly. Just the water and the people."
+    },
+    {
+     "i": 32,
+     "who": "B",
+     "text": "Did you see the performance at the market?"
+    },
+    {
+     "i": 33,
+     "who": "A",
+     "text": "The poem?"
+    },
+    {
+     "i": 34,
+     "who": "B",
+     "text": "Yes. She read it without notes."
+    },
+    {
+     "i": 35,
+     "who": "A",
+     "text": "I missed it. My sister said it was good."
+    },
+    {
+     "i": 36,
+     "who": "B",
+     "text": "She said the whole market went quiet."
+    },
+    {
+     "i": 37,
+     "who": "A",
+     "text": "That is a poem worth hearing twice."
+    },
+    {
+     "i": 38,
+     "who": "B",
+     "text": "It is on the podcast if you want it."
+    },
+    {
+     "i": 39,
+     "who": "A",
+     "text": "Which one?"
+    },
+    {
+     "i": 40,
+     "who": "B",
+     "text": "The fifth episode. They put the headline first, then the poem."
+    },
+    {
+     "i": 41,
+     "who": "A",
+     "text": "I will find it tonight."
+    },
+    {
+     "i": 42,
+     "who": "B",
+     "text": "Do. And tell me what you think."
+    },
+    {
+     "i": 43,
+     "who": "A",
+     "text": "Is it convenient for you to send me the link now?"
+    },
+    {
+     "i": 44,
+     "who": "B",
+     "text": "It is. I will send it when I get home."
+    },
+    {
+     "i": 45,
+     "who": "A",
+     "text": "Do you think they will make a documentary about our street?"
+    },
+    {
+     "i": 46,
+     "who": "B",
+     "text": "Somebody asked me that last week."
+    },
+    {
+     "i": 47,
+     "who": "A",
+     "text": "Who?"
+    },
+    {
+     "i": 48,
+     "who": "B",
+     "text": "My cousin. He said the street was private, so nobody would film it."
+    },
+    {
+     "i": 49,
+     "who": "A",
+     "text": "He is wrong. Nobody cares about private things when there is a story."
+    },
+    {
+     "i": 50,
+     "who": "B",
+     "text": "Perhaps. He said the main issue was the noise."
+    },
+    {
+     "i": 51,
+     "who": "A",
+     "text": "He is right about that."
+    }
+   ]
+  }
+ ]
 }

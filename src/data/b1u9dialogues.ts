@@ -284,8 +284,8 @@ export const B1U9_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "There is no horror in that.",
-                "ar": "لا رعب في ذلك."
+                "en": "So it is not a horror story.",
+                "ar": "إذن هي ليست قصة رعب."
             },
             {
                 "who": "A",
@@ -393,8 +393,8 @@ export const B1U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That sounds proper.",
-                "ar": "هذا يبدو مناسبًا."
+                "en": "That is the proper way to do it.",
+                "ar": "هذه هي الطريقة المناسبة لفعل ذلك."
             },
             {
                 "who": "B",
@@ -404,12 +404,12 @@ export const B1U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Is Monday convenient for you both?",
-                "ar": "هل الاثنين مريح لكما؟"
+                "ar": "هل الاثنين ملائم لكما؟"
             },
             {
                 "who": "B",
                 "en": "He asked if Tuesday was convenient for me. I said Tuesday was fine.",
-                "ar": "سأل إن كان الثلاثاء مريحًا لي. قلت إن الثلاثاء مناسب."
+                "ar": "سأل إن كان الثلاثاء ملائمًا لي. قلت إن الثلاثاء مناسب."
             },
             {
                 "who": "A",
@@ -563,13 +563,13 @@ export const B1U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Did you give him an excuse?",
-                "ar": "هل أعطيته عذرًا؟"
+                "en": "Was there an excuse for the way he started?",
+                "ar": "هل كان هناك عذر للطريقة التي بدأ بها؟"
             },
             {
                 "who": "B",
-                "en": "I did not need one. I said I was sorry too.",
-                "ar": "لم أكن أحتاج عذرًا. قلت إنني آسف أيضًا."
+                "en": "None. And I said I was sorry too.",
+                "ar": "لا شيء. وقلت إنني آسف أيضًا."
             },
             {
                 "who": "A",
@@ -632,7 +632,7 @@ export const B1U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "They did. Two samples, one upstream and one down.",
+                "en": "They did. Two samples, one upstream and one downstream.",
                 "ar": "أثبتوا. عينتان، واحدة من أعلى النهر وواحدة من أسفله."
             },
             {
@@ -747,13 +747,13 @@ export const B1U9_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I noticed. No music, no horror.",
-                "ar": "لاحظت. بلا موسيقى، بلا رعب."
+                "en": "It is the opposite of a horror film.",
+                "ar": "هو عكس فيلم رعب."
             },
             {
                 "who": "A",
-                "en": "None. Just the water and the people.",
-                "ar": "لا شيء. فقط الماء والناس."
+                "en": "Exactly. Just the water and the people.",
+                "ar": "بالضبط. فقط الماء والناس."
             },
             {
                 "who": "B",
@@ -813,7 +813,7 @@ export const B1U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Is it convenient for you to send me the link now?",
-                "ar": "هل هو مريح لك أن ترسل لي الرابط الآن؟"
+                "ar": "هل هو ملائم لك أن ترسل لي الرابط الآن؟"
             },
             {
                 "who": "B",

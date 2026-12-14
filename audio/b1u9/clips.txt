@@ -1,0 +1,323 @@
+# B1U9 clip list
+
+## words, slow then natural (voice Charon), 72 files
+public/wordaudio/B1U9-1-slow.mp3	declare
+public/wordaudio/B1U9-1-natural.mp3	declare
+public/wordaudio/B1U9-2-slow.mp3	insist
+public/wordaudio/B1U9-2-natural.mp3	insist
+public/wordaudio/B1U9-3-slow.mp3	interrupt
+public/wordaudio/B1U9-3-natural.mp3	interrupt
+public/wordaudio/B1U9-4-slow.mp3	inform
+public/wordaudio/B1U9-4-natural.mp3	inform
+public/wordaudio/B1U9-5-slow.mp3	apology
+public/wordaudio/B1U9-5-natural.mp3	apology
+public/wordaudio/B1U9-6-slow.mp3	excuse
+public/wordaudio/B1U9-6-natural.mp3	excuse
+public/wordaudio/B1U9-7-slow.mp3	enquiry
+public/wordaudio/B1U9-7-natural.mp3	enquiry
+public/wordaudio/B1U9-8-slow.mp3	urgent
+public/wordaudio/B1U9-8-natural.mp3	urgent
+public/wordaudio/B1U9-9-slow.mp3	personally
+public/wordaudio/B1U9-9-natural.mp3	personally
+public/wordaudio/B1U9-10-slow.mp3	seriously
+public/wordaudio/B1U9-10-natural.mp3	seriously
+public/wordaudio/B1U9-11-slow.mp3	silent
+public/wordaudio/B1U9-11-natural.mp3	silent
+public/wordaudio/B1U9-12-slow.mp3	sudden
+public/wordaudio/B1U9-12-natural.mp3	sudden
+public/wordaudio/B1U9-13-slow.mp3	prove
+public/wordaudio/B1U9-13-natural.mp3	prove
+public/wordaudio/B1U9-14-slow.mp3	conclusion
+public/wordaudio/B1U9-14-natural.mp3	conclusion
+public/wordaudio/B1U9-15-slow.mp3	guilty
+public/wordaudio/B1U9-15-natural.mp3	guilty
+public/wordaudio/B1U9-16-slow.mp3	admire
+public/wordaudio/B1U9-16-natural.mp3	admire
+public/wordaudio/B1U9-17-slow.mp3	uncomfortable
+public/wordaudio/B1U9-17-natural.mp3	uncomfortable
+public/wordaudio/B1U9-18-slow.mp3	unable
+public/wordaudio/B1U9-18-natural.mp3	unable
+public/wordaudio/B1U9-19-slow.mp3	proper
+public/wordaudio/B1U9-19-natural.mp3	proper
+public/wordaudio/B1U9-20-slow.mp3	convenient
+public/wordaudio/B1U9-20-natural.mp3	convenient
+public/wordaudio/B1U9-21-slow.mp3	private
+public/wordaudio/B1U9-21-natural.mp3	private
+public/wordaudio/B1U9-22-slow.mp3	plenty
+public/wordaudio/B1U9-22-natural.mp3	plenty
+public/wordaudio/B1U9-23-slow.mp3	various
+public/wordaudio/B1U9-23-natural.mp3	various
+public/wordaudio/B1U9-24-slow.mp3	issue
+public/wordaudio/B1U9-24-natural.mp3	issue
+public/wordaudio/B1U9-25-slow.mp3	communication
+public/wordaudio/B1U9-25-natural.mp3	communication
+public/wordaudio/B1U9-26-slow.mp3	connection
+public/wordaudio/B1U9-26-natural.mp3	connection
+public/wordaudio/B1U9-27-slow.mp3	headline
+public/wordaudio/B1U9-27-natural.mp3	headline
+public/wordaudio/B1U9-28-slow.mp3	episode
+public/wordaudio/B1U9-28-natural.mp3	episode
+public/wordaudio/B1U9-29-slow.mp3	channel
+public/wordaudio/B1U9-29-natural.mp3	channel
+public/wordaudio/B1U9-30-slow.mp3	documentary
+public/wordaudio/B1U9-30-natural.mp3	documentary
+public/wordaudio/B1U9-31-slow.mp3	podcast
+public/wordaudio/B1U9-31-natural.mp3	podcast
+public/wordaudio/B1U9-32-slow.mp3	plot
+public/wordaudio/B1U9-32-natural.mp3	plot
+public/wordaudio/B1U9-33-slow.mp3	poem
+public/wordaudio/B1U9-33-natural.mp3	poem
+public/wordaudio/B1U9-34-slow.mp3	performance
+public/wordaudio/B1U9-34-natural.mp3	performance
+public/wordaudio/B1U9-35-slow.mp3	trend
+public/wordaudio/B1U9-35-natural.mp3	trend
+public/wordaudio/B1U9-36-slow.mp3	horror
+public/wordaudio/B1U9-36-natural.mp3	horror
+
+## glosses (voice Orus), 36
+public/wordaudio/B1U9G-1-gloss.mp3	يُصرّح
+public/wordaudio/B1U9G-2-gloss.mp3	يُصرّ
+public/wordaudio/B1U9G-3-gloss.mp3	يُقاطع
+public/wordaudio/B1U9G-4-gloss.mp3	يُبلغ
+public/wordaudio/B1U9G-5-gloss.mp3	اعتذار
+public/wordaudio/B1U9G-6-gloss.mp3	عُذر
+public/wordaudio/B1U9G-7-gloss.mp3	استفسار
+public/wordaudio/B1U9G-8-gloss.mp3	عاجل
+public/wordaudio/B1U9G-9-gloss.mp3	شخصيًا
+public/wordaudio/B1U9G-10-gloss.mp3	بجدية
+public/wordaudio/B1U9G-11-gloss.mp3	صامت
+public/wordaudio/B1U9G-12-gloss.mp3	مفاجئ
+public/wordaudio/B1U9G-13-gloss.mp3	يُثبت
+public/wordaudio/B1U9G-14-gloss.mp3	استنتاج
+public/wordaudio/B1U9G-15-gloss.mp3	مذنب
+public/wordaudio/B1U9G-16-gloss.mp3	يُعجب بـ
+public/wordaudio/B1U9G-17-gloss.mp3	غير مرتاح
+public/wordaudio/B1U9G-18-gloss.mp3	غير قادر
+public/wordaudio/B1U9G-19-gloss.mp3	مناسب
+public/wordaudio/B1U9G-20-gloss.mp3	ملائم
+public/wordaudio/B1U9G-21-gloss.mp3	خاص
+public/wordaudio/B1U9G-22-gloss.mp3	وفير
+public/wordaudio/B1U9G-23-gloss.mp3	متنوع
+public/wordaudio/B1U9G-24-gloss.mp3	مسألة
+public/wordaudio/B1U9G-25-gloss.mp3	تواصل
+public/wordaudio/B1U9G-26-gloss.mp3	صلة
+public/wordaudio/B1U9G-27-gloss.mp3	عنوان رئيسي
+public/wordaudio/B1U9G-28-gloss.mp3	حلقة
+public/wordaudio/B1U9G-29-gloss.mp3	قناة
+public/wordaudio/B1U9G-30-gloss.mp3	فيلم وثائقي
+public/wordaudio/B1U9G-31-gloss.mp3	بودكاست
+public/wordaudio/B1U9G-32-gloss.mp3	حبكة
+public/wordaudio/B1U9G-33-gloss.mp3	قصيدة
+public/wordaudio/B1U9G-34-gloss.mp3	أداء
+public/wordaudio/B1U9G-35-gloss.mp3	اتجاه
+public/wordaudio/B1U9G-36-gloss.mp3	رعب
+
+## example sentences (voice Charon), 36
+public/wordaudio/B1U9S-1-sentence.mp3	He declared that nothing had changed.
+public/wordaudio/B1U9S-2-sentence.mp3	She insisted that I stay for dinner.
+public/wordaudio/B1U9S-3-sentence.mp3	Please do not interrupt me while I am talking.
+public/wordaudio/B1U9S-4-sentence.mp3	Please inform me when the time changes.
+public/wordaudio/B1U9S-5-sentence.mp3	He sent me an apology the next day.
+public/wordaudio/B1U9S-6-sentence.mp3	That is not a good excuse.
+public/wordaudio/B1U9S-7-sentence.mp3	I sent an enquiry about the price.
+public/wordaudio/B1U9S-8-sentence.mp3	Is this urgent, or can I call you later?
+public/wordaudio/B1U9S-9-sentence.mp3	Personally, I would wait a day.
+public/wordaudio/B1U9S-10-sentence.mp3	He said it seriously, so I believed him.
+public/wordaudio/B1U9S-11-sentence.mp3	She was silent for a moment and then answered.
+public/wordaudio/B1U9S-12-sentence.mp3	There was a sudden change in his voice.
+public/wordaudio/B1U9S-13-sentence.mp3	He said he could prove it.
+public/wordaudio/B1U9S-14-sentence.mp3	I came to the same conclusion.
+public/wordaudio/B1U9S-15-sentence.mp3	He felt guilty about what he had said.
+public/wordaudio/B1U9S-16-sentence.mp3	I admire the way she answered.
+public/wordaudio/B1U9S-17-sentence.mp3	The question made me uncomfortable.
+public/wordaudio/B1U9S-18-sentence.mp3	I was unable to answer.
+public/wordaudio/B1U9S-19-sentence.mp3	That is not the proper way to say it.
+public/wordaudio/B1U9S-20-sentence.mp3	Is ten o'clock convenient for you?
+public/wordaudio/B1U9S-21-sentence.mp3	That is a private conversation.
+public/wordaudio/B1U9S-22-sentence.mp3	There is plenty of time.
+public/wordaudio/B1U9S-23-sentence.mp3	I heard various answers.
+public/wordaudio/B1U9S-24-sentence.mp3	The main issue is the time.
+public/wordaudio/B1U9S-25-sentence.mp3	Good communication saves time.
+public/wordaudio/B1U9S-26-sentence.mp3	There is no connection between the two messages.
+public/wordaudio/B1U9S-27-sentence.mp3	The headline said the shop was closing.
+public/wordaudio/B1U9S-28-sentence.mp3	I watched the last episode twice.
+public/wordaudio/B1U9S-29-sentence.mp3	Which channel is the match on?
+public/wordaudio/B1U9S-30-sentence.mp3	We watched a documentary about the river.
+public/wordaudio/B1U9S-31-sentence.mp3	I listen to a podcast on the way to work.
+public/wordaudio/B1U9S-32-sentence.mp3	The plot was easy to follow.
+public/wordaudio/B1U9S-33-sentence.mp3	She read a poem about the sea.
+public/wordaudio/B1U9S-34-sentence.mp3	The performance starts at eight.
+public/wordaudio/B1U9S-35-sentence.mp3	I do not follow every trend.
+public/wordaudio/B1U9S-36-sentence.mp3	I do not watch horror films alone.
+
+## dialogues (two voices, one file each)
+
+### D93 — 57 lines
+A: Did you listen to the episode about the market?
+B: Not yet. Is it good?
+A: The plot is thin, but the last ten minutes are about our street.
+B: Our street?
+A: Our shop. They said the owner had sold the building.
+B: Before you knew?
+A: Three days before. I heard it on the podcast.
+B: That is a strange way to find out.
+A: It is. Then the manager called me.
+B: What did he say?
+A: He declared that we would close at seven from Sunday.
+B: That is a sudden change.
+A: It is. He said it was urgent, so I answered at once.
+B: Did he say why?
+A: He said the buyer wanted the building empty by March.
+B: He told you that?
+A: He did. He informed me before he told the others.
+B: So you knew first.
+A: I did. He insisted that I keep it private for a day.
+B: Did he know about the podcast?
+A: He did not. I told him, and he interrupted me before I finished.
+B: What did he want to know?
+A: Who had made it. Two students, it turns out. It is part of a documentary about the market.
+B: Which channel is it on?
+A: None. It is only online.
+B: So there was no headline anywhere.
+A: There was one, in the local paper. One line, on page four.
+B: That is how it goes.
+A: He said the whole street was following a trend.
+B: That is a cold thing to say.
+A: It is. He said there was no connection between the podcast and the sale.
+B: And you believed him?
+A: I did not, but I said nothing.
+B: Did you take it seriously?
+A: I did. That is why I asked about the late shift.
+B: And what did he say about it?
+A: He said it was not urgent. Then I said I needed a day to think.
+B: And?
+A: He said that was not a good excuse.
+B: So he wanted an answer at once.
+A: He did. He sent an apology in the evening.
+B: He did?
+A: A short message. He said he had been under pressure.
+B: Did you answer it?
+A: I was silent for an hour, then I wrote one line.
+B: What did you write?
+A: I said I would take the shift until March.
+B: Good. And the enquiry about the other job?
+A: I sent it on Monday. They said they would answer in a week.
+B: Personally, I would wait for both answers.
+A: I am. There is a performance at the market on Saturday.
+B: A poem?
+A: A poem and two songs. The woman who read it said the market had been there for a hundred years.
+B: So it is not a horror story.
+A: None. That is why I liked it. Good communication, and no shouting.
+B: I will come with you.
+A: Come. It is the last one before they close the doors.
+
+### D94 — 56 lines
+A: You look tired.
+B: I slept badly. I had a long talk with the neighbour.
+A: About the noise?
+B: About the wall. He declared that the damp came from our side.
+A: Could he prove it?
+B: He said he could, and he did. Three photos.
+A: What did you say?
+B: I came to the same conclusion he had. It is our side.
+A: Was he angry?
+B: Not angry. He was uncomfortable, and so was I.
+A: Did he blame you?
+B: He did not blame me, but I felt guilty all evening.
+A: That is not fair on you.
+B: I know. He said he was unable to sleep either.
+A: So you are both tired.
+B: We are. Then he asked if we could share the cost.
+A: That is the proper way to do it.
+B: It is. I admired the way he said it. No shouting, no blame.
+A: Is Monday convenient for you both?
+B: He asked if Tuesday was convenient for me. I said Tuesday was fine.
+A: Did he say how much?
+B: He had various prices and said the first one was too high.
+A: Plenty of builders do that.
+B: He said the main issue was the wait, not the money.
+A: How long?
+B: Six weeks. He said it was not urgent, but winter would make it worse.
+A: Did he ask about the wall itself?
+B: He asked whether we had ever had water on it before.
+A: And you said?
+B: I said no. That was not true.
+A: Why did you say that?
+B: Because it was private, and I did not want him to know.
+A: Know what?
+B: That my father had fixed it himself years ago.
+A: So the wall is your family's work.
+B: It is. I told him this morning. He was silent for a moment.
+A: And then?
+B: Then he said it did not change anything.
+A: He is a good neighbour.
+B: He is. He said he would rather fix it with me than argue.
+A: Did he insist on half the cost?
+B: He insisted on half, and he informed the builder himself.
+A: That is quick work.
+B: It is. He asked if I had made an enquiry about the builder.
+A: Had you?
+B: I had. Two of them. He said the second was better.
+A: Did he say anything else?
+B: He said he owed me an apology for the way he started.
+A: For the first sentence?
+B: For the first sentence. He said the problem was sudden, and it had made him short with me.
+A: Was there an excuse for the way he started?
+B: None. And I said I was sorry too.
+A: Personally, I would have said that first.
+B: I know. I took it seriously afterwards, but not at the time.
+A: And now?
+B: Now we are friends again. He said he would interrupt me less.
+
+### D95 — 51 lines
+A: I finished the series last night.
+B: The one about the river?
+A: That one. The last episode is the best.
+B: I stopped at four. The plot was slow.
+A: It is slow, but the ending is worth it.
+B: Did they prove the factory was the cause?
+A: They did. Two samples, one upstream and one downstream.
+B: That is a proper answer.
+A: It is. Their conclusion is short: the water changed in June.
+B: Was anyone guilty?
+A: Nobody was named. The owner refused to speak.
+B: That is where these things usually end.
+A: It is. I admired the way they left it open.
+B: Did you hear the interview at the end?
+A: With the fisherman?
+B: Yes. He was uncomfortable, I thought.
+A: He was. He said he was unable to sell his boat.
+B: That is a hard thing to say on a channel like that.
+A: It is. He said the offers were not proper ones.
+B: Were there plenty of offers?
+A: Various people, he said, and none of them serious.
+B: Did they say when the next series starts?
+A: In spring, on the same channel.
+B: Is there a connection between the two series?
+A: The same family made both. That is the only connection.
+B: Then the second one will be good too.
+A: I think so. Their communication is simple. Nothing is rushed.
+B: That is rare now.
+A: It is. There is a trend for long, quiet documentaries.
+B: It is the opposite of a horror film.
+A: Exactly. Just the water and the people.
+B: Did you see the performance at the market?
+A: The poem?
+B: Yes. She read it without notes.
+A: I missed it. My sister said it was good.
+B: She said the whole market went quiet.
+A: That is a poem worth hearing twice.
+B: It is on the podcast if you want it.
+A: Which one?
+B: The fifth episode. They put the headline first, then the poem.
+A: I will find it tonight.
+B: Do. And tell me what you think.
+A: Is it convenient for you to send me the link now?
+B: It is. I will send it when I get home.
+A: Do you think they will make a documentary about our street?
+B: Somebody asked me that last week.
+A: Who?
+B: My cousin. He said the street was private, so nobody would film it.
+A: He is wrong. Nobody cares about private things when there is a story.
+B: Perhaps. He said the main issue was the noise.
+A: He is right about that.
