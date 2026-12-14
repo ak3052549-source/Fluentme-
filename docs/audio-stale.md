@@ -43,3 +43,20 @@ U3G-5, U3G-6, U3G-7, U3G-8, U3G-9, U3G-10, U3G-11, U3G-12, U3G-13, U3G-14, U3G-1
 U4:
 
 U4G-1, U4G-2, U4G-3, U4G-4, U4G-5, U4G-6, U4G-7, U4G-8, U4G-9, U4G-10, U4G-11, U4G-12, U4G-13, U4G-14, U4G-15, U4G-17, U4G-18, U4G-19, U4G-20, U4G-21, U4G-22, U4G-23
+
+U5:
+
+U5G-1, U5G-2, U5G-3, U5G-4, U5G-5, U5G-6, U5G-7, U5G-8, U5G-9, U5G-12, U5G-13, U5G-15, U5G-16, U5G-17, U5G-20
+
+## The user heard these and says they are wrong
+
+He listened to the U4 glosses and repeated these two words back, which reads as a
+vowel fault rather than a consonant one. The replacements are being generated with
+the vowel written into the delivery note, and these rows come off when they land.
+The U4 drill still plays the current files, so it is wrong for these two words
+until it is rebuilt.
+
+| clip | text | what he said |
+| --- | --- | --- |
+| U4G-2-gloss.mp3 | أرز | repeated the word, read as أرُزّ with a damma on the rāʾ and a shadda on the zāy |
+| U4G-14-gloss.mp3 | خضروات | repeated the word, read as خُضْرَوات with a damma and a clear wāw |
