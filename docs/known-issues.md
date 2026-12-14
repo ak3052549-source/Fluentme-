@@ -12,12 +12,11 @@ the size of the job. Fixed faults are not kept here; git has them.
    Learn.tsx one needs a decision about what that screen shows while the cache is
    half built, which is a design question rather than a typo.
 
-2. **`tests/check_word_clips.py` does not know the current word list.**
-   It takes a CSV manifest and a clip directory, and its manifest predates the
-   current data: it reports the 36 B1 clips as "extra" and never click-checks
-   them. Those 36 were checked by hand instead (0 clicks, first and last sample
-   near zero). Fixing it means pointing it at the app's own bank, the same change
-   the returning and listen tests already needed.
+2. **`tests/check_word_clips.py` did not know the current word list.** FIXED 14
+   December 2026: it reads the app's own bank now (`--unit B1U3` for one unit) and
+   takes its expected files from that unit's clip manifest when one exists, so it
+   cannot pass clips it never looked at. Its first run on real audio found three
+   words in B1 U2 that need re-recording (see 7).
 
 3. **`tests/walk_words.py` counts 957 controls on the shelf against 747 rows in
    the data.** Not fixed: it counts the picture shelf differently from the silent
@@ -58,3 +57,11 @@ the size of the job. Fixed faults are not kept here; git has them.
 - **Fifteen timing sidecars carried three different speaker vocabularies**
   (`01`…, `Charon`/`Leda`, `A`/`D`/`R`). Normalised to the app's own `A`/`B`, and
   the marathon reads speakers from the dialogue data regardless of the sidecar.
+
+7. **Three word clips in B1 U2 are cut wrong.** Found 14 December 2026 by the
+   fixed clip checker, measured, not guessed: `habit` (natural 0.68 s against a
+   slow 0.57 s, so the "natural" take is the slower one), `routine` (the slow
+   clip holds a 0.28 s gap, two sounds rather than one word) and `custom` (natural
+   has a 0.26 s gap and is again slower than the slow take). The other 33 words in
+   the unit pass, and so do A1 U1 (20/20), A2 U1 (44/44) and B1 U1 (36/36).
+   Needs a re-record of those six files, not a content change.

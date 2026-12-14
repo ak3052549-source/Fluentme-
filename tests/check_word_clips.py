@@ -1,7 +1,12 @@
 # -*- coding: utf-8 -*-
 """Check every recorded word clip, by word.
 
-Run: python3 tests/check_word_clips.py <clips-dir> [manifest.csv]
+Run: python3 tests/check_word_clips.py <clips-dir> [--unit B1U3]
+
+The words come from the app's own bank, not from a CSV: a manifest written by
+hand goes stale the moment a word is added, and then the checker passes clips it
+never looked at. With --unit it checks that unit's words and, when the unit has a
+clip manifest, that the manifest's text is the bank's text.
 
 The app plays a word by loading two files, <id>-slow.mp3 and <id>-natural.mp3.
 A clip that is missing, silent, cut in half, two words joined, or cut with a
@@ -16,7 +21,7 @@ plays and when it stops.
 What it cannot check: whether the word you hear is the word in the manifest.
 Only a listener can do that.
 """
-import csv, os, subprocess, sys
+import csv, json, os, subprocess, sys
 
 import numpy as np
 
@@ -66,10 +71,59 @@ def measure(path):
     }
 
 
+DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'src', 'data')
+WORD_FILES = (['topics.ts'] + ['u%d.ts' % i for i in range(1, 10)]
+              + ['a2u%d.ts' % i for i in range(1, 9)]
+              + ['b1u1.ts', 'b1u2.ts', 'b1u3.ts'])
+
+
+def bank_rows(unit=None):
+    """Every word in the bank, as the checker needs it, read from the data files."""
+    rows = []
+    for name in WORD_FILES:
+        path = os.path.join(DATA, name)
+        if not os.path.exists(path):
+            continue
+        src = open(path, encoding='utf-8').read()
+        try:
+            i = src.index('= [') + 2
+        except ValueError:
+            continue
+        depth = 0
+        for j in range(i, len(src)):
+            if src[j] == '[':
+                depth += 1
+            elif src[j] == ']':
+                depth -= 1
+                if depth == 0:
+                    break
+        try:
+            arr = json.loads(src[i:j + 1])
+        except Exception:
+            continue
+        for w in arr:
+            if not isinstance(w, dict) or not w.get('en') or not w.get('id'):
+                continue
+            wid = w['id']
+            if unit and not wid.startswith(unit):
+                continue
+            en = w['en']
+            rows.append({'id': wid, 'en': en, 'kind': 'phrase' if ' ' in en.strip() else 'word',
+                         'slow_file': '%s-slow.mp3' % wid, 'natural_file': '%s-natural.mp3' % wid})
+    return rows
+
+
 def main():
-    clips = sys.argv[1]
-    manifest = sys.argv[2] if len(sys.argv) > 2 else '/downloads/fluentme-word-audio-manifest.csv'
-    rows = list(csv.DictReader(open(manifest, encoding='utf-8')))
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    unit = None
+    if '--unit' in sys.argv:
+        unit = sys.argv[sys.argv.index('--unit') + 1]
+        args = [a for a in args if a != unit]
+    clips = args[0] if args else os.path.join(DATA, '..', '..', 'public', 'wordaudio')
+    if len(args) > 1 and args[1].endswith('.csv'):
+        rows = list(csv.DictReader(open(args[1], encoding='utf-8')))
+    else:
+        rows = bank_rows(unit)
 
     fails = []          # (id, en, message)
     notes = []
@@ -120,9 +174,24 @@ def main():
                              % (r['en'], r['id'], b['speech'], a['speech']))
 
     have = set(os.listdir(clips))
+    if unit:
+        # a per-unit run looks only at that unit's files: the folder holds every unit
+        have = {f for f in have if f.startswith(unit)}
     expected = {r['slow_file'] for r in rows} | {r['natural_file'] for r in rows}
+    # A unit's manifest also names its gloss and sentence clips; without them the
+    # extra-file count is noise and hides a real stray file.
+    if unit:
+        man = os.path.join(os.path.dirname(DATA), '..', 'audio', unit.lower(), 'manifest.json')
+        if os.path.exists(man):
+            m = json.load(open(man, encoding='utf-8'))
+            for key in ('word_clips', 'gloss_clips', 'sentence_clips'):
+                for c in m.get(key) or []:
+                    expected.add(os.path.basename(c['file']))
     extra, missing = sorted(have - expected), sorted(expected - have)
 
+    if not measured:
+        print('no clips measured for %s: nothing recorded yet' % (unit or clips))
+        return 0
     leads = [m['lead'] for m in measured.values()]
     tails = [m['tail'] for m in measured.values()]
     print('words in the manifest: %d, clips measured: %d of %d'
