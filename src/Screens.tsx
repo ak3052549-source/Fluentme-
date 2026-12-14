@@ -57,12 +57,15 @@ function grammarGroups(q?: string) {
             String(g.rule_ar || '').toLowerCase().indexOf(needle) >= 0
     );
     const groups: any[] = [];
-    const loose = all.filter((g) => !g.unit);
-    if (loose.length) groups.push({ id: 'base', title: 'القواعد الأساسية', points: loose });
     ((D.units || []) as any[]).forEach((u) => {
         const pts = all.filter((g) => g.unit === u.id);
         if (pts.length) groups.push({ id: u.id, title: u.title_ar, points: pts });
     });
+    // The nine book chapters are a reference appendix, not a lesson. They carry
+    // no unit, so no unit's path or exam can reach them, and they sit last with
+    // the practice button gone: what a unit teaches, the unit teaches.
+    const loose = all.filter((g) => !g.unit);
+    if (loose.length) groups.push({ id: 'base', title: 'ملحق القواعد', points: loose, appendix: true });
     return groups;
 }
 
@@ -241,7 +244,9 @@ export function Library({ onExit, onGrammarAnswer, initialQuery }: { onExit: () 
                                             })}
                                         </div>
                                     )}
-                                    {g.exercises && g.exercises.length > 0 ? (
+                                    {g.reference ? (
+                                        <p className="fm-dim fm-small">مرجع سريع. القاعدة تُدرَّس في وحدتها، وهذه بطاقة للرجوع إليها.</p>
+                                    ) : g.exercises && g.exercises.length > 0 ? (
                                         <>
                                             <button type="button" className="fm-cta" onClick={() => setRunId(g.id)}>ابدأ التمارين الستة</button>
                                             <p className="fm-dim fm-small">{questionNoun(g.exercises.length)}: اختيار، وتصحيح، وترتيب، وجواب قصير، وما تقوله</p>

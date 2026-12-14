@@ -17,7 +17,7 @@ export const CORE: any = {
     },
     "grammar": [
         {
-            "id": "G1",
+            "id": "G1", "reference": true,
             "order": 1,
             "level": "A1",
             "title_ar": "الضمائر الشخصية والملكية",
@@ -51,7 +51,7 @@ export const CORE: any = {
             ]
         },
         {
-            "id": "G2",
+            "id": "G2", "reference": true,
             "order": 2,
             "level": "A1",
             "title_ar": "فعل الكينونة في المضارع",
@@ -85,7 +85,7 @@ export const CORE: any = {
             ]
         },
         {
-            "id": "G3",
+            "id": "G3", "reference": true,
             "order": 3,
             "level": "A1",
             "title_ar": "أدوات التعريف والتنكير",
@@ -119,7 +119,7 @@ export const CORE: any = {
             ]
         },
         {
-            "id": "G4",
+            "id": "G4", "reference": true,
             "order": 4,
             "level": "A1",
             "title_ar": "هذا / ذلك والجمع",
@@ -157,7 +157,7 @@ export const CORE: any = {
             ]
         },
         {
-            "id": "G5",
+            "id": "G5", "reference": true,
             "order": 5,
             "level": "A1",
             "title_ar": "have / has للتعبير عن الملك",
@@ -191,7 +191,7 @@ export const CORE: any = {
             ]
         },
         {
-            "id": "G6",
+            "id": "G6", "reference": true,
             "order": 6,
             "level": "A1",
             "title_ar": "المضارع البسيط",
@@ -227,7 +227,7 @@ export const CORE: any = {
             ]
         },
         {
-            "id": "G7",
+            "id": "G7", "reference": true,
             "order": 7,
             "level": "A1",
             "title_ar": "المضارع المستمر",
@@ -261,7 +261,7 @@ export const CORE: any = {
             ]
         },
         {
-            "id": "G8",
+            "id": "G8", "reference": true,
             "order": 8,
             "level": "A1",
             "title_ar": "can للقدرة والطلب",
@@ -294,7 +294,7 @@ export const CORE: any = {
             ]
         },
         {
-            "id": "G9",
+            "id": "G9", "reference": true,
             "order": 9,
             "level": "A1",
             "title_ar": "حروف الجر للمكان والزمان",
