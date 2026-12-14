@@ -95,12 +95,13 @@ def main():
 
     p = os.path.join(ROOT, 'src/data/drill.ts')
     s = open(p, encoding='utf-8').read()
-    pat = re.compile(r'\n    %s: \{\n        duration: [0-9.]+,\n        entries: \[\n(?:            \{ i: \d+, id: "[^"]+", start: [0-9.]+ \},\n)+        \],\n    \},' % re.escape(unit))
+    pat = re.compile(r'\n( +)%s: \{\n        duration: [0-9.]+,\n        entries: \[\n(?:            \{ i: \d+, id: "[^"]+", start: [0-9.]+ \},\n)+        \],\n    \},' % re.escape(unit))
     hits = pat.findall(s)
     if len(hits) != 1:
         print('refusing to patch: %d blocks matched %s' % (len(hits), unit))
         return 1
-    s = pat.sub('\n' + block, s, count=1)
+    # keep the indentation the block already had
+    s = pat.sub(lambda m: '\n' + m.group(1) + block, s, count=1)
     open(p, 'w', encoding='utf-8').write(s)
 
     mp = os.path.join(ROOT, 'public/drill/manifest.json')
