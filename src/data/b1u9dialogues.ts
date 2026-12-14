@@ -289,8 +289,8 @@ export const B1U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "None. That is why I liked it. Good communication, and no shouting.",
-                "ar": "لا شيء. لهذا أحببته. تواصل جيد، وبلا صراخ."
+                "en": "No. That is why I liked it.",
+                "ar": "لا. لهذا أحببته."
             },
             {
                 "who": "B",
