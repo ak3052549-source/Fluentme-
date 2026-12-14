@@ -794,13 +794,9 @@ export const CORE: any = {
                     "example": "Because it was late, I went home."
                 }
             ],
-            "common_mistake_ar": "because و so تؤديان المعنى نفسه، فلا تجتمعان في جملة\nالخطأ|\nBecause I was tired, so I went home\nالصواب|\nBecause I was tired, I went home\n",
+            "common_mistake_ar": "because و so تؤديان المعنى نفسه، فلا تجتمعان في جملة\nالخطأ|\nBecause I am tired, so I go home\nالصواب|\nBecause I am tired, I go home\n",
             "example": "I am tired because I work a lot. / I study English because I want a better job.",
-            "examples": [
-                "I am tired because I work a lot.",
-                "I study English because I want a better job.",
-                "Because it was late, I went home."
-            ],
+            "examples": ["I am tired because I work a lot.","I study English because I want a better job.","Because it is late, I go home."],
             "exercises": [
                 {
                     "kind": "choice",
@@ -1006,35 +1002,14 @@ export const CORE: any = {
             "unit": "U8",
             "block": "E",
             "family": "G8",
-            "title_ar": "can مرة أخرى: الطلب والإذن",
-            "title_en": "can for requests and permission",
+            "title_ar": "can: الإذن",
+            "title_en": "can for permission",
             "book_ref": "",
-            "rule_ar": "لطلب شيء نبدأ بـ Can I\n: Can I have the menu\n, please? وللإذن:\nCan I open the window?\nوالجواب Yes,\nof course\nأو Sorry,\nnot now.\nوللطلب من شخص آخر:\nCan you help me?\nوبعد can يأتي الفعل في المصدر بلا to.",
-            "forms": [
-                {
-                    "label": "طلب شيء",
-                    "example": "Can I have the menu, please? / Can I have some water?"
-                },
-                {
-                    "label": "إذن",
-                    "example": "Can I open the window? / Can I sit here?"
-                },
-                {
-                    "label": "طلب من شخص",
-                    "example": "Can you help me? / Can you say that again?"
-                },
-                {
-                    "label": "الجواب",
-                    "example": "Yes, of course. / Sorry, not now."
-                }
-            ],
+            "rule_ar": "للإذن نسأل بـ\nCan I\n:\nCan I open the window?\nو\nCan I sit here?\nوالجواب Yes,\nof course\nأو Sorry,\nnot now. وبعد can يأتي الفعل في المصدر بلا to.",
+            "forms": [{"label":"إذن","example":"Can I open the window? / Can I sit here?"},{"label":"جواب","example":"Yes, of course. / Sorry, not now."}],
             "common_mistake_ar": "بدء الطلب بـ\nI can.\nالخطأ|\nI can have the bill\nالصواب|\nCan I have the bill?\n",
-            "example": "Can I have the bill, please? / Can you help me? / Yes, of course.",
-            "examples": [
-                "Can I have the bill, please?",
-                "Can I sit here?",
-                "Can you help me?"
-            ],
+            "example": "Can I open the window? / Can I sit here? / Sorry, not now.",
+            "examples": ["Can I open the window?","Can I sit here?","Sorry, not now."],
             "exercises": [
                 {
                     "kind": "choice",
@@ -2535,12 +2510,8 @@ export const CORE: any = {
                 }
             ],
             "common_mistake_ar": "العدد أكثر من واحد يحتاج اسمًا في الجمع\nالخطأ|\ntwo brother\nالصواب|\ntwo brothers\n",
-            "example": "She has two brothers. / My aunt has three children.",
-            "examples": [
-                "She has two brothers.",
-                "My aunt has three children.",
-                "The children are at home."
-            ],
+            "example": "brothers / boxes / families",
+            "examples": ["My two brothers live here.","The boxes are heavy.","The families meet on Friday."],
             "exercises": [
                 {
                     "kind": "choice",
@@ -2642,12 +2613,8 @@ export const CORE: any = {
                 }
             ],
             "common_mistake_ar": "كلمة children جمع في أصلها، فلا نضيف لها s\nالخطأ|\ntwo childrens\nالصواب|\ntwo children\n",
-            "example": "My aunt has three children. / The children are at home.",
-            "examples": [
-                "My aunt has three children.",
-                "The children are at home.",
-                "She has two children."
-            ],
+            "example": "children / men / women",
+            "examples": ["The men work here.","The women sit together.","The children are at school."],
             "exercises": [
                 {
                     "kind": "choice",
@@ -4562,7 +4529,7 @@ export const CORE: any = {
             "title_ar": "الطلب بـ Can I",
             "title_en": "can for requests",
             "book_ref": "",
-            "rule_ar": "للطلب المهذب نسأل بـ\nCan I\n:\nCan I have the menu?\nو\nCan I have the bill?\nوالجواب Yes,\nof course.",
+            "rule_ar": "للطلب المهذب نسأل بـ\nCan I\n:\nCan I have the menu?\nو\nCan I have the bill?\nوالجواب Yes,\nof course. وبعد can يأتي الفعل في المصدر بلا to.",
             "forms": [
                 {
                     "label": "طلب",
