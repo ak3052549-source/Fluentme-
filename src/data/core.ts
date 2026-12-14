@@ -23,7 +23,7 @@ export const CORE: any = {
             "title_ar": "الضمائر الشخصية والملكية",
             "title_en": "Subject, object and possessive pronouns",
             "book_ref": "book p132-133",
-            "rule_ar": "الضمير الفاعل يحل مكان الاسم قبل الفعل: I, you, he, she, it, we, they. وضمير المفعول يأتي بعد الفعل أو بعد حرف الجر: me, you, him, her, it, us, them. وضمير الملكية يقف وحده بدل الاسم: mine, yours, his, hers, ours, theirs. وصفة الملكية تأتي قبل الاسم: my, your, his, her, its, our, their.",
+            "rule_ar": "الضمير الفاعل يحل مكان الاسم قبل الفعل: I, you, he, she, it, we, they. وضمير المفعول يأتي بعد الفعل أو بعد حرف الجر: me, you, him, her, it, us, them. وضمير الملكية يقف وحده بدل الاسم: mine, yours, his, hers, ours, theirs. وصفة الملكية تأتي قبل الاسم: my, your, his, her, its, our, their."ملاحظة: هذه بطاقة مرجعية للقراءة فقط، وليست درسًا في أي وحدة.\n,
             "forms": [
                 {
                     "label": "فاعل",
@@ -57,7 +57,7 @@ export const CORE: any = {
             "title_ar": "فعل الكينونة في المضارع",
             "title_en": "The verb to be: am / is / are",
             "book_ref": "book p134, 138",
-            "rule_ar": "نستخدم am مع I، و is مع he/she/it، و are مع you/we/they. للنفي نضيف not بعد الفعل. للسؤال نقدّم الفعل على الفاعل.",
+            "rule_ar": "نستخدم am مع I، و is مع he/she/it، و are مع you/we/they. للنفي نضيف not بعد الفعل. للسؤال نقدّم الفعل على الفاعل."ملاحظة: هذه بطاقة مرجعية للقراءة فقط، وليست درسًا في أي وحدة.\n,
             "forms": [
                 {
                     "label": "مثبت",
@@ -91,7 +91,7 @@ export const CORE: any = {
             "title_ar": "أدوات التعريف والتنكير",
             "title_en": "Articles: a / an / the",
             "book_ref": "book p145-146",
-            "rule_ar": "نستخدم a قبل الاسم المفرد الذي يبدأ بحرف ساكن، و an قبل حرف متحرك (a, e, i, o, u). ونستخدم the عندما يكون الشيء معروفًا أو ذُكر قبل ذلك. ولا نستخدم أداة قبل الجمع العام أو الأسماء غير المعدودة.",
+            "rule_ar": "نستخدم a قبل الاسم المفرد الذي يبدأ بحرف ساكن، و an قبل حرف متحرك (a, e, i, o, u). ونستخدم the عندما يكون الشيء معروفًا أو ذُكر قبل ذلك. ولا نستخدم أداة قبل الجمع العام أو الأسماء غير المعدودة."ملاحظة: هذه بطاقة مرجعية للقراءة فقط، وليست درسًا في أي وحدة.\n,
             "forms": [
                 {
                     "label": "a",
@@ -125,7 +125,7 @@ export const CORE: any = {
             "title_ar": "هذا / ذلك والجمع",
             "title_en": "this / that / these / those and plurals",
             "book_ref": "added",
-            "rule_ar": "this للمفرد القريب، that للمفرد البعيد، these للجمع القريب، those للجمع البعيد. والجمع عادةً بإضافة s، وأحيانًا es، وبعض الكلمات شاذة.",
+            "rule_ar": "this للمفرد القريب، that للمفرد البعيد، these للجمع القريب، those للجمع البعيد. والجمع عادةً بإضافة s، وأحيانًا es، وبعض الكلمات شاذة."ملاحظة: هذه بطاقة مرجعية للقراءة فقط، وليست درسًا في أي وحدة.\n,
             "forms": [
                 {
                     "label": "مفرد قريب",
@@ -163,7 +163,7 @@ export const CORE: any = {
             "title_ar": "have / has للتعبير عن الملك",
             "title_en": "have / has got",
             "book_ref": "book p136-137",
-            "rule_ar": "نستخدم have مع I/you/we/they، و has مع he/she/it. للنفي: don't have أو doesn't have، أو haven't got أو hasn't got. وللسؤال: Do you have...? أو Have you got...?",
+            "rule_ar": "نستخدم have مع I/you/we/they، و has مع he/she/it. للنفي: don't have أو doesn't have، أو haven't got أو hasn't got. وللسؤال: Do you have...? أو Have you got...?"ملاحظة: هذه بطاقة مرجعية للقراءة فقط، وليست درسًا في أي وحدة.\n,
             "forms": [
                 {
                     "label": "مثبت",
@@ -197,7 +197,7 @@ export const CORE: any = {
             "title_ar": "المضارع البسيط",
             "title_en": "Present simple",
             "book_ref": "book p138",
-            "rule_ar": "للعادات والحقائق. نضيف s للفاعل he/she/it فقط. وللنفي والسؤال نستخدم do/does + الفعل في المصدر.",
+            "rule_ar": "للعادات والحقائق. نضيف s للفاعل he/she/it فقط. وللنفي والسؤال نستخدم do/does + الفعل في المصدر."ملاحظة: هذه بطاقة مرجعية للقراءة فقط، وليست درسًا في أي وحدة.\n,
             "forms": [
                 {
                     "label": "مثبت",
@@ -233,7 +233,7 @@ export const CORE: any = {
             "title_ar": "المضارع المستمر",
             "title_en": "Present continuous",
             "book_ref": "book p138-139",
-            "rule_ar": "لما يحدث الآن. التكوين: am/is/are + الفعل + ing. للنفي نضيف not بعد الفعل المساعد. وللسؤال نقدّم الفعل المساعد.",
+            "rule_ar": "لما يحدث الآن. التكوين: am/is/are + الفعل + ing. للنفي نضيف not بعد الفعل المساعد. وللسؤال نقدّم الفعل المساعد."ملاحظة: هذه بطاقة مرجعية للقراءة فقط، وليست درسًا في أي وحدة.\n,
             "forms": [
                 {
                     "label": "مثبت",
@@ -267,7 +267,7 @@ export const CORE: any = {
             "title_ar": "can للقدرة والطلب",
             "title_en": "can / can't",
             "book_ref": "added",
-            "rule_ar": "can تعني «يستطيع» ولا تتغير مع الضمائر. بعدها الفعل في المصدر بدون to. وللنفي can't، وللسؤال نقدّم can.",
+            "rule_ar": "can تعني «يستطيع» ولا تتغير مع الضمائر. بعدها الفعل في المصدر بدون to. وللنفي can't، وللسؤال نقدّم can."ملاحظة: هذه بطاقة مرجعية للقراءة فقط، وليست درسًا في أي وحدة.\n,
             "forms": [
                 {
                     "label": "مثبت",
@@ -300,7 +300,7 @@ export const CORE: any = {
             "title_ar": "حروف الجر للمكان والزمان",
             "title_en": "Prepositions: in / on / at",
             "book_ref": "book p147-150",
-            "rule_ar": "at للمكان المحدد والوقت المحدد، on للسطح وللأيام والتواريخ، in للمساحة المغلقة وللشهور والسنوات والفترات الطويلة.",
+            "rule_ar": "at للمكان المحدد والوقت المحدد، on للسطح وللأيام والتواريخ، in للمساحة المغلقة وللشهور والسنوات والفترات الطويلة."ملاحظة: هذه بطاقة مرجعية للقراءة فقط، وليست درسًا في أي وحدة.\n,
             "forms": [
                 {
                     "label": "مكان",
