@@ -61,7 +61,10 @@ body { background: var(--ds-page, #FAF4E9); }
 .fm-warn { margin-top: 18px; font-size: 12.5px; }
 
 /* top bar */
-.fm-top { display: flex; align-items: center; gap: 6px; }
+/* Readex Pro is wider than Plex: the stat row and its chips now reach past
+   the edge on a 330px phone, so the row wraps instead of clipping. */
+.fm-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; row-gap: 6px; }
+.fm-top > * { min-width: 0; }
 .fm-pill { background: var(--card); border: 1.5px solid var(--line2); border-radius: 999px; padding: 7px 12px; font-size: 14px; display: flex; gap: 5px; align-items: center; }
 .fm-pill b { font-size: 15px; color: var(--clay); }
 .fm-level { flex: 1 1 auto; min-width: 0; overflow: hidden; }
