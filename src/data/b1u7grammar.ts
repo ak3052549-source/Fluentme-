@@ -220,10 +220,10 @@ export const B1U7_GRAMMAR: any[] = [
         "unit": "B1U7",
         "block": "H",
         "family": "A2-60",
-        "title_ar": "المبني للمجهول في الحاضر التام",
+        "title_ar": "المبني للمجهول",
         "title_en": "the present perfect passive",
         "book_ref": "book B1 unit 1, p30-31",
-        "rule_ar": "المبني للمجهول في الحاضر التام يُبنى من has أو have ثم been ثم التصريف الثالث:\nThe window has been broken.\nنستخدمه حين يكون المهم ما حدث لا من فعله، ويأتي الفاعل بعد by إن احتجناه:\nThe road has been closed by the council.\nوالنفي:\nDinner has not been served yet.\nوالسؤال:\nHas the room been cleaned yet?",
+        "rule_ar": "هذا هو المبني للمجهول في الحاضر التام. نبدأ بـ have أو has، ثم been، ثم التصريف الثالث للفعل:\nThe window has been broken.\nنستخدمه حين يكون المهم ما حدث لا من فعله، ويأتي الفاعل بعد by إن احتجناه:\nThe road has been closed by the council.\nوالنفي:\nDinner has not been served yet.\nوالسؤال:\nHas the room been cleaned yet?",
         "forms": [
             {
                 "label": "مثبت",
