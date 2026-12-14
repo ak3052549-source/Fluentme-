@@ -159,10 +159,10 @@ export const U9: any[] = [
         "id": "U9-17",
         "unit": "U9",
         "en": "somebody",
-        "ar": "أحدهم",
+        "ar": "شخص ما",
         "pos": "ضمير",
         "ex_en": "Somebody called you.",
-        "ex_ar": "اتصل بك أحدهم.",
+        "ex_ar": "اتصل بك شخص ما.",
         "src": "added",
         "section": "U9S2"
     },
