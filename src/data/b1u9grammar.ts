@@ -159,7 +159,7 @@ export const B1U9_GRAMMAR: any[] = [
             },
             {
                 "kind": "choice",
-                "q": "She asked me where I ___.",
+                "q": "She asked me where I ___ when I was a child.",
                 "options": [
                     "lived",
                     "did live",
@@ -167,7 +167,7 @@ export const B1U9_GRAMMAR: any[] = [
                     "live"
                 ],
                 "answer": 0,
-                "why": "لا did في السؤال المنقول، والزمن يرجع خطوة إلى lived."
+                "why": "لا did في السؤال المنقول، و when I was a child تثبت الماضي، فيرجع الزمن إلى lived."
             },
             {
                 "kind": "choice",
