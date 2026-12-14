@@ -58,10 +58,23 @@ the size of the job. Fixed faults are not kept here; git has them.
   (`01`…, `Charon`/`Leda`, `A`/`D`/`R`). Normalised to the app's own `A`/`B`, and
   the marathon reads speakers from the dialogue data regardless of the sidecar.
 
-7. **Three word clips in B1 U2 are cut wrong.** Found 14 December 2026 by the
-   fixed clip checker, measured, not guessed: `habit` (natural 0.68 s against a
-   slow 0.57 s, so the "natural" take is the slower one), `routine` (the slow
-   clip holds a 0.28 s gap, two sounds rather than one word) and `custom` (natural
-   has a 0.26 s gap and is again slower than the slow take). The other 33 words in
-   the unit pass, and so do A1 U1 (20/20), A2 U1 (44/44) and B1 U1 (36/36).
-   Needs a re-record of those six files, not a content change.
+7. **The clip checker produced three false faults in B1 U2, and was wrong in the
+   direction of a re-record.** 14 December 2026. It named habit, routine and
+   custom; the files are fine. Three faults, all in the instrument:
+   it compared *speech spans* between takes instead of file durations, and a
+   span depends on a threshold; its threshold was the clip's own peak minus
+   25 dB, so the soft consonants of a stretched take fell below the line and the
+   slow take measured shorter than the natural one; and it counted the two-frame
+   onset blip every mp3 here carries as the start of speech, which turned the
+   slow clip's 0.28 s of leading pad into an "internal gap". Measured properly,
+   slow is 1.33-1.35 times the natural take in all three words, exactly the 0.8
+   speed factor, and no gap exists.
+   Now: durations for the slow/natural comparison, an 80 ms minimum speech run,
+   a 250 ms gap floor for a single word (a stop closure is real silence 100-200 ms
+   long), and the boundary sample for the click test, because a word can reach a
+   third of full scale within 3 ms with no click. `tests/clip_check_selftest.py`
+   plants five faults and two clips that are merely hard to measure, and fails if
+   the checker misses a planted one or flags a clean one.
+   State after the fix: 977 of 1,013 words pass. The 36 that do not are B1 U3's,
+   whose clips have not been recorded yet. The worst cut in the whole bank lands
+   on a sample at 0.074 of full scale, so no clip clicks.

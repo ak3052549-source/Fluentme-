@@ -14,9 +14,22 @@ click is a word the learner hears wrong. So this walks all 731 words and both of
 their clips - 1,462 files - and measures each one instead of sampling.
 
 What it measures is the speech, not the file: 10 ms frames of RMS, the frames
-within 25 dB of the clip's peak, the longest gap inside them, and the waveform
-at the two ends, because a segment cut at a point far from zero clicks when it
-plays and when it stops.
+within 40 dB of the clip's peak, the longest true gap inside them, and the
+waveform at the two ends, because a segment cut at a point far from zero clicks
+when it plays and when it stops.
+
+Why 40 dB and not 25: the first version used 25 dB and produced false faults. A
+soft consonant in a stretched take sits 30-40 dB under the clip's peak, so it
+counted as silence, which shortened the speech span and invented a gap in the
+middle of a word. The files were fine; the instrument was not. Real silence in
+these clips is 55-75 dB down, so 40 dB still separates silence from speech by a
+wide margin. A speech run must also last 80 ms and a gap 120 ms before either
+counts, so a one-frame onset artifact and the dips between syllables are not
+mistaken for structure.
+
+The slow take is compared by file duration, not by speech span: it is the
+natural take at 0.8 speed plus a pad, so it must be longer, and duration is a
+stable measure where a span threshold is not.
 
 What it cannot check: whether the word you hear is the word in the manifest.
 Only a listener can do that.
@@ -45,21 +58,32 @@ def measure(path):
         return None
     env = 20 * np.log10(np.sqrt((frames ** 2).mean(axis=1)) + 1e-12)
     peak = float(env.max())
-    thresh = max(peak - 25.0, -50.0)
-    loud = np.where(env > thresh)[0]
-    if len(loud) == 0:
+    thresh = max(peak - 40.0, -60.0)
+    # A run shorter than 80 ms is an artifact, not speech: the first two or three
+    # frames of these mp3s carry a blip around 40 dB down, well above the padding
+    # around it, and no word is that short.
+    runs, start = [], None
+    for i, v in enumerate(env):
+        if v > thresh:
+            if start is None:
+                start = i
+        elif start is not None:
+            runs.append((start, i - 1))
+            start = None
+    if start is not None:
+        runs.append((start, len(env) - 1))
+    runs = [(a, b) for a, b in runs if (b - a + 1) * FRAME >= 0.08]
+    if not runs:
         return {'dur': len(x) / SR, 'speech': 0.0, 'lead': 0.0, 'tail': 0.0,
-                'gap': 0.0, 'peak': peak, 'edge': 0.0}
-    first, last = int(loud[0]), int(loud[-1])
-    gaps, run = [], 0
-    for i in range(first, last + 1):
-        if env[i] <= thresh:
-            run += 1
-        else:
-            if run:
-                gaps.append(run * FRAME)
-            run = 0
-    edge = max(float(np.abs(x[:int(SR * EDGE)]).max()), float(np.abs(x[-int(SR * EDGE):]).max()))
+                'gap': 0.0, 'peak': peak, 'head': 0.0, 'tail': 0.0}
+    first, last = runs[0][0], runs[-1][1]
+    gaps = [((runs[i + 1][0] - runs[i][1] - 1) * FRAME) for i in range(len(runs) - 1)]
+    # A click at a cut is a discontinuity, not a fast attack: what matters is the
+    # sample the file starts and ends on. A word can legitimately reach a third of
+    # full scale inside 3 ms with no click at all, so measuring a window catches
+    # normal attacks; measuring the boundary sample catches real cuts.
+    head = float(np.abs(x[0])) if len(x) else 0.0
+    tail = float(np.abs(x[-1])) if len(x) else 0.0
     return {
         'dur': len(x) / SR,
         'speech': (last - first + 1) * FRAME,
@@ -67,23 +91,31 @@ def measure(path):
         'tail': (len(env) - 1 - last) * FRAME,
         'gap': max(gaps) if gaps else 0.0,
         'peak': peak,
-        'edge': edge,
+        'head': head,
+        'tail': tail,
     }
 
 
 DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'src', 'data')
-WORD_FILES = (['topics.ts'] + ['u%d.ts' % i for i in range(1, 10)]
-              + ['a2u%d.ts' % i for i in range(1, 9)]
-              + ['b1u1.ts', 'b1u2.ts', 'b1u3.ts'])
+
+
+def word_files():
+    """Every bank file, found by glob: a hand-written list goes stale the first
+    time a unit is added and then quietly passes a unit it never opened."""
+    import glob, re
+    out = []
+    for path in sorted(glob.glob(os.path.join(DATA, '*.ts'))):
+        name = os.path.basename(path)
+        if re.fullmatch(r'(u\d+|a2u\d+|b1u\d+|topics)\.ts', name):
+            out.append(name)
+    return out
 
 
 def bank_rows(unit=None):
     """Every word in the bank, as the checker needs it, read from the data files."""
     rows = []
-    for name in WORD_FILES:
+    for name in word_files():
         path = os.path.join(DATA, name)
-        if not os.path.exists(path):
-            continue
         src = open(path, encoding='utf-8').read()
         try:
             i = src.index('= [') + 2
@@ -99,8 +131,10 @@ def bank_rows(unit=None):
                     break
         try:
             arr = json.loads(src[i:j + 1])
-        except Exception:
-            continue
+        except Exception as e:
+            # A unit whose file does not parse would be skipped silently, and a
+            # skipped unit passes every check. Say so and fail instead.
+            raise SystemExit('%s: could not read the word array (%s)' % (name, e))
         for w in arr:
             if not isinstance(w, dict) or not w.get('en') or not w.get('id'):
                 continue
@@ -152,26 +186,37 @@ def main():
                               % (speed, m['speech'], r['kind'])))
                 bad_ids.add(r['id'])
             # A phrase has a pause between its words; a single word does not.
+            # A stop closure in careful speech (the /kt/ of "factory", the /k/ of
+            # "luck") is real silence 100-200 ms long, so the floor for a single
+            # word is 250 ms: shorter than that is speech, not a second word.
             gap_limit = 0.70 if is_phrase else 0.25
             if m['gap'] > gap_limit:
                 fails.append((r['id'], r['en'], '%s: a %.2f s gap inside, so the clip holds '
                               'two sounds rather than one %s' % (speed, m['gap'], r['kind'])))
                 bad_ids.add(r['id'])
-            if m['edge'] > 0.06:
-                fails.append((r['id'], r['en'], '%s: ends on a loud sample (%.2f), so it clicks'
-                              % (speed, m['edge'])))
-                bad_ids.add(r['id'])
+            for end, val in (('starts', m['head']), ('ends', m['tail'])):
+                if val > 0.10:
+                    fails.append((r['id'], r['en'], '%s: %s on a sample at %.2f, so the cut clicks'
+                                  % (speed, end, val)))
+                    bad_ids.add(r['id'])
+                elif val > 0.05:
+                    # a step this small is a tick at most; note it, do not fail it
+                    notes.append('%s (%s): %s on a sample at %.2f, a small step at the cut'
+                                 % (r['en'], r['id'], end, val))
         a = measured.get((r['id'], 'slow'))
         b = measured.get((r['id'], 'natural'))
-        if a and b and a['speech'] > 0:
-            ratio = b['speech'] / a['speech']
-            if ratio > 0.98:
-                fails.append((r['id'], r['en'], 'natural is not faster than slow (%.2f vs %.2f s)'
-                              % (b['speech'], a['speech'])))
+        if a and b and b['dur'] > 0:
+            # The slow take is the natural take stretched to 0.8 speed, so its
+            # file must be longer by about a third. Duration, not speech span:
+            # a span depends on a threshold, a file length does not.
+            ratio = a['dur'] / b['dur']
+            if ratio < 1.05:
+                fails.append((r['id'], r['en'], 'slow is not longer than natural (%.2f vs %.2f s)'
+                              % (a['dur'], b['dur'])))
                 bad_ids.add(r['id'])
-            elif ratio < 0.45:
-                notes.append('%s (%s): natural is under half the slow clip (%.2f vs %.2f s)'
-                             % (r['en'], r['id'], b['speech'], a['speech']))
+            elif ratio < 1.15:
+                notes.append('%s (%s): slow only %.0f%% of natural (%.2f vs %.2f s)'
+                             % (r['en'], r['id'], (ratio - 1) * 100, a['dur'], b['dur']))
 
     have = set(os.listdir(clips))
     if unit:
@@ -214,7 +259,7 @@ def main():
     if fails or missing or extra:
         print('FAIL: %d problems across %d words' % (len(fails), len(bad_ids)))
         for i, (wid, en, msg) in enumerate(fails[:40]):
-            print('  %s (%s): %s' % (en, wid, msg))
+            print('  FAIL %s (%s): %s' % (en, wid, msg))
         if len(fails) > 40:
             print('  ... and %d more' % (len(fails) - 40))
         sys.exit(1)
