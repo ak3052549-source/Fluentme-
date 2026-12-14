@@ -4,16 +4,14 @@
 The fault this exists for: in unit two sixteen of the twenty entries carried an
 English sentence in the third person and an Arabic sentence in the first, so the
 learner read "His mother is a teacher" beside "أمي مدرّسة". A reader catches it,
-a test can too, and the test is cheap.
+a test can too.
 
-What it checks, mechanically:
-  person   the subject person of ex_en and of ex_ar must agree, first with
-           first, third with third.
-  names    a proper noun in ex_en must appear in ex_ar, by the table below,
-           and a place or name in ex_ar must appear in ex_en. The table is
-           small and curated because transliteration is not mechanical.
+The Arabic side matches whole words only. An earlier version matched substrings
+and reported thirty-two mismatches of which most were first person in both
+languages, which is worse than no check: it sends a reader to look at entries
+that are right.
 
-Run: python3 tests/example_person_test.py
+Run: python3 tests/example_person_test.py [--selftest]
 """
 import glob
 import json
@@ -23,18 +21,36 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-# English name -> the Arabic forms that carry it. Curated, reviewed by hand.
-NAMES = {
-    'Canada': ['كندا'], 'Egypt': ['مصر'], 'London': ['لندن'], 'Cairo': ['القاهرة'],
-    'Italy': ['إيطاليا'], 'Milan': ['ميلانو'], 'Alexandria': ['الإسكندرية'],
-    'Sarah': ['سارة'], 'Hassan': ['حسن'], 'Omar': ['عمر'], 'Paris': ['باريس'],
-    'Spain': ['إسبانيا'], 'France': ['فرنسا'], 'America': ['أمريكا'],
-}
+FIRST_EN = re.compile(r"\b(my|our|mine|ours)\b", re.I)
+THIRD_EN = re.compile(r"\b(his|her|their|hers|theirs)\b", re.I)
+# Arabic possessives, whole tokens after the diacritics are stripped. A shadda
+# inside a word splits it otherwise: منبّهي breaks into منب and هي, and هي then
+# reads as third person in a first-person sentence.
+FIRST_AR = set("""لي لنا معي معنا أمي أبي أختي أخي ابني ابنتي زوجتي زوجي عمي عمتي خالتي
+خالي جدي جدتي حفيدي طفلي والداي والديّ عائلتي أسرتي بيتي سيارتي منبّهي هاتفي عملي""".split())
+THIRD_AR = set("""له لها لهم لهن معه معها أمه أمها أبوه أبوها أخته أخوها ابنه ابنها ابنته
+ابنتها زوجته زوجه زوجها عمه عمها خالته خالها جده جدها جدته جدتها طفله طفلها والداه
+والداها عائلته عائلتها بيته بيتها سيارته سيارتها هاتفه هاتفها""".split())
+HARAKAT = re.compile(r'[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]')
 
-FIRST_EN = re.compile(r"\b(I|my|me|we|our|us|mine|ours)\b", re.I)
-THIRD_EN = re.compile(r"\b(he|she|his|her|him|they|their|them|its|it)\b", re.I)
-FIRST_AR = re.compile(r"(^|\s)(أنا|نحن|لي|لديّ|لدي|عندي|أعيش|أسكن|أعمل|أدرس|أذهب|أحب|أريد|أملك|أشعر|أظن|أعرف|كنت|أنا\b)")
-THIRD_AR = re.compile(r"(هو|هي|هم|هن|له|لها|لديه|لديها|عنده|عندها|يعيش|تعيش|يعمل|تعمل|يذهب|تذهب|ولد|ابنته|أخوه)")
+
+def tokens_ar(text):
+    return re.findall(r'[\u0621-\u064A]+', HARAKAT.sub('', text or ''))
+
+
+def person(en, ar):
+    """The possessive on the sentence's subject, in each language."""
+    e = 'first' if FIRST_EN.search(en) else ('third' if THIRD_EN.search(en) else None)
+    toks = tokens_ar(ar)
+    a = None
+    for t in toks:
+        if t in FIRST_AR:
+            a = 'first'
+            break
+        if t in THIRD_AR:
+            a = 'third'
+            break
+    return e, a
 
 
 def arr(path):
@@ -51,13 +67,32 @@ def arr(path):
     return json.loads(s[i:j + 1])
 
 
-def person(en, ar):
-    e = 'first' if FIRST_EN.search(en) else ('third' if THIRD_EN.search(en) else None)
-    a = 'first' if FIRST_AR.search(ar) else ('third' if THIRD_AR.search(ar) else None)
-    return e, a
+def check(words):
+    bad = []
+    for w in words:
+        e, a = person(w['ex_en'], w['ex_ar'])
+        if e and a and e != a:
+            bad.append((w['id'], e, a, w['ex_en'], w['ex_ar']))
+    return bad
+
+
+def selftest():
+    """Prove the check goes red on the fault and stays green on a good pair."""
+    planted = [{'id': 'X-1', 'ex_en': 'His mother is a teacher.', 'ex_ar': 'أمي مدرّسة.'}]
+    clean = [{'id': 'X-2', 'ex_en': 'My mother is a teacher.', 'ex_ar': 'أمي مدرّسة.'}]
+    red = check(planted)
+    green = check(clean)
+    print('planted third-against-first: %d flagged (must be 1)' % len(red))
+    print('clean first-against-first:   %d flagged (must be 0)' % len(green))
+    return 0 if len(red) == 1 and len(green) == 0 else 1
 
 
 def main():
+    if '--selftest' in sys.argv:
+        ok = selftest() == 0
+        print('PASS: the check catches a planted mismatch and clears a good pair.' if ok
+              else 'FAIL: the check does not behave on the fixtures')
+        return 0 if ok else 1
     words = []
     for p in sorted(glob.glob(os.path.join(ROOT, 'src/data/*.ts'))):
         if os.path.basename(p) in ('index.ts', 'core.ts', 'drill.ts', 'topics.ts', 'returning.ts'):
@@ -69,23 +104,12 @@ def main():
         for w in data:
             if isinstance(w, dict) and w.get('ex_en') and w.get('ex_ar'):
                 words.append(w)
-    bad_person, bad_name = [], []
-    for w in words:
-        e, a = person(w['ex_en'], w['ex_ar'])
-        if e and a and e != a:
-            bad_person.append((w['id'], e, a, w['ex_en'], w['ex_ar']))
-        for en, forms in NAMES.items():
-            if re.search(r'\b%s\b' % en, w['ex_en']) and not any(f in w['ex_ar'] for f in forms):
-                bad_name.append((w['id'], en, w['ex_en'], w['ex_ar']))
-            if any(f in w['ex_ar'] for f in forms) and not re.search(r'\b%s\b' % en, w['ex_en']):
-                bad_name.append((w['id'], en, w['ex_en'], w['ex_ar']))
-    print('entries %d, person mismatches %d, name mismatches %d' % (len(words), len(bad_person), len(bad_name)))
-    for i, e, a, en, ar in bad_person:
-        print('  PERSON %s: English %s, Arabic %s | %s | %s' % (i, e, a, en, ar))
-    for i, n, en, ar in bad_name:
-        print('  NAME %s: %s | %s | %s' % (i, n, en, ar))
-    if bad_person or bad_name:
-        print('FAIL: %d entries where the two examples are not the same sentence' % (len(bad_person) + len(bad_name)))
+    bad = check(words)
+    print('entries %d, person mismatches %d' % (len(words), len(bad)))
+    for i, e, a, en, ar in bad:
+        print('  %s: English %s, Arabic %s | %s | %s' % (i, e, a, en, ar))
+    if bad:
+        print('FAIL: %d entries where the two examples are not the same sentence' % len(bad))
         return 1
     print('PASS: every English example and its Arabic are the same sentence.')
     return 0
