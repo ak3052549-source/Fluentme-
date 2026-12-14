@@ -3773,10 +3773,10 @@ export const TOPIC_WORDS: any[] = [
         "unit": null,
         "topic": "T29",
         "en": "it",
-        "ar": "ضمير لغير العاقل",
+        "ar": "ضمير يعود على شيء",
         "pos": "ضمير",
-        "ex_en": "It is very cold today.",
-        "ex_ar": "الجو بارد جدًا اليوم.",
+        "ex_en": "Where is my book? It is on the table.",
+        "ex_ar": "أين كتابي؟ إنه على الطاولة.",
         "src": "added"
     },
     {

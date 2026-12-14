@@ -14163,10 +14163,10 @@ var TOPIC_WORDS = [
 		"unit": null,
 		"topic": "T29",
 		"en": "it",
-		"ar": "ضمير لغير العاقل",
+		"ar": "ضمير يعود على شيء",
 		"pos": "ضمير",
-		"ex_en": "It is very cold today.",
-		"ex_ar": "الجو بارد جدًا اليوم.",
+		"ex_en": "Where is my book? It is on the table.",
+		"ex_ar": "أين كتابي؟ إنه على الطاولة.",
 		"src": "added"
 	},
 	{
@@ -17192,7 +17192,8 @@ var A2U1 = [
 		"id": "A2U1-38",
 		"unit": "A2U1",
 		"en": "free",
-		"ar": "متفرّغ (أيضًا: مجاني)",
+		"ar": "متفرّغ",
+		"note_ar": "أيضًا مجاني: free of charge.",
 		"pos": "صفة",
 		"ex_en": "Are you free after lunch?",
 		"ex_ar": "هل أنت متفرّغ بعد الغداء؟",
