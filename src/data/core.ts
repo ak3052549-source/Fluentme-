@@ -3841,11 +3841,7 @@ export const CORE: any = {
                 {
                     "kind": "choice",
                     "q": "I work ___ nine o'clock.",
-                    "options": [
-                        "at",
-                        "on",
-                        "in"
-                    ],
+                    "options": ["at", "on", "in", "with"],
                     "answer": 0,
                     "why": "الساعة تأخذ at."
                 },
@@ -4375,11 +4371,7 @@ export const CORE: any = {
                 {
                     "kind": "choice",
                     "q": "She ___ tea.",
-                    "options": [
-                        "drinks",
-                        "drink",
-                        "drinking"
-                    ],
+                    "options": ["drinks", "drink", "drinking", "to drink"],
                     "answer": 0,
                     "why": "she تأخذ s."
                 },
@@ -4693,11 +4685,7 @@ export const CORE: any = {
                 {
                     "kind": "choice",
                     "q": "The ___ is small.",
-                    "options": [
-                        "bedroom",
-                        "room bed",
-                        "bed room"
-                    ],
+                    "options": ["bedroom", "room bed", "bed room", "rooms bed"],
                     "answer": 0,
                     "why": "bed قبل room."
                 },
@@ -5334,11 +5322,7 @@ export const CORE: any = {
                 {
                     "kind": "choice",
                     "q": "I have a ___ shirt.",
-                    "options": [
-                        "red",
-                        "shirt red",
-                        "redly"
-                    ],
+                    "options": ["red", "shirt red", "redly", "reds"],
                     "answer": 0,
                     "why": "الصفة قبل الاسم."
                 },
@@ -5443,11 +5427,7 @@ export const CORE: any = {
                 {
                     "kind": "choice",
                     "q": "I don't have ___ money.",
-                    "options": [
-                        "much",
-                        "many",
-                        "a"
-                    ],
+                    "options": ["much", "many", "a", "some"],
                     "answer": 0,
                     "why": "money غير معدود: much."
                 },
@@ -5548,11 +5528,7 @@ export const CORE: any = {
                 {
                     "kind": "choice",
                     "q": "This shirt is ___ than that one.",
-                    "options": [
-                        "cheaper",
-                        "more cheap",
-                        "cheapest"
-                    ],
+                    "options": ["cheaper", "more cheap", "cheapest", "most cheap"],
                     "answer": 0,
                     "why": "cheap القصيرة تأخذ er."
                 },

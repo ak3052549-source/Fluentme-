@@ -25,8 +25,28 @@ for (const u of D.units) {
     const keys = Object.keys(seen);
     const ok = keys.length === 1 && keys[0] === '13:{"word":5,"grammar":3,"pattern":2,"listen":3}';
     if (!ok) { bad += 1; console.log('UNSTABLE ' + u.id + ' ' + JSON.stringify(seen)); }
+    // every item must offer exactly four options, on every build
+    for (let i = 0; i < 20; i += 1) {
+        for (const it of U.buildItems(u.id)) {
+            const n = Array.isArray(it.options) ? it.options.length : -1;
+            if (n !== 4) { bad += 1; console.log('OPTIONS ' + u.id + ' ' + it.kind + ' "' + it.prompt + '" has ' + n); }
+        }
+    }
 }
 console.log('stable thirteen on ' + RUNS + ' builds: ' + (D.units.length - bad) + ' of ' + D.units.length);
+const L = require(process.env.EXAMBUILD + '/listening.js');
+let lq = 0, lbad = 0;
+for (const id of Object.keys(L.LISTEN_QUESTIONS || {})) {
+    for (const q of L.LISTEN_QUESTIONS[id]) {
+        lq += 1;
+        if (!Array.isArray(q.options) || q.options.length !== 4) {
+            lbad += 1;
+            console.log('OPTIONS ' + id + ' listening "' + q.q + '" has ' + (q.options ? q.options.length : 0));
+        }
+    }
+}
+console.log('listening questions ' + lq + ', not four options: ' + lbad);
+if (lbad) bad += lbad;
 const starved = [{ id: 'X-1', unit: 'X', en: 'cat', ar: 'قطة', pos: 'اسم' },
                  { id: 'X-2', unit: 'X', en: 'dog', ar: 'كلب', pos: 'اسم' }];
 let threw = false;
