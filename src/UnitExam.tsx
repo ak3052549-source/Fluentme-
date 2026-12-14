@@ -282,7 +282,7 @@ export function UnitExam({
         it.kind === 'pattern' ? 'ماذا تقول؟' :
         /\?/.test(it.prompt) ? 'ماذا تقول؟' : 'أكمل';
     return (
-        <div className="fm-screen fm-fill">
+        <div className="fm-screen fm-fill fm-exam">
             {head}
             <div className="fm-body">
                 <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(total)}</p>
@@ -298,7 +298,6 @@ export function UnitExam({
                         </button>
                     )}
                     <p className={'fm-ptext' + (it.en ? ' fm-pillword' : '')} dir={it.en ? 'ltr' : undefined}><Mixed text={it.prompt} /></p>
-                    <div className="fm-prule" />
                 </div>
                 <div className="fm-answers">
                 {it.options.map((o, n) => (

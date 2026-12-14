@@ -112,7 +112,7 @@ export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }
                     {fmt(at + 1)} من {fmt(entries.length)} · {mmss(t)} من {mmss(drill.duration)}
                 </p>
 
-                <div className="fm-bigcard fm-center">
+                <div className="fm-bigcard fm-center fm-focus">
                     <p className="fm-kicker">اسمع وردّد</p>
                     <h2 className="fm-bigh fm-en" dir="ltr"><Mixed text={word ? word.en : ''} /></h2>
                     <p className="fm-ask">{word ? word.ar : ''}</p>
