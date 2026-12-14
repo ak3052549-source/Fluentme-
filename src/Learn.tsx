@@ -8,6 +8,7 @@ import { Progress, today } from './progress';
 import { orderOptions } from './optorder';
 import { avoidGlosses, sameGloss } from './meaning';
 import { BANDS, Band, BAND_LABEL, PItem, bank } from './placement';
+import { playCue, unlockSound } from './sfx';
 import { dueList, Grade, splitKey } from './srs';
 import { SOUND_GROUPS, Pair } from './sounds';
 import { LISTEN_QUESTIONS, LISTEN_ROLES } from './listening';
@@ -316,6 +317,8 @@ export function Review({
                     disabled={pick !== null}
                     className={'fm-choice fm-ar' + (pick !== null && n === answer ? ' fm-ok' : '') + (pick !== null && n === pick && n !== answer ? ' fm-no' : '')}
                     onClick={() => {
+                        unlockSound();
+                        playCue(n === answer ? 'correct' : 'wrong');
                         setPick(n);
                         if (n === answer) setOk(ok + 1);
                     }}

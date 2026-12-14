@@ -6,6 +6,7 @@
 import React, { useState } from 'react';
 import { D } from './data';
 import { Icon } from './icons';
+import { playCue, unlockSound } from './sfx';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
 import { orderOptions } from './optorder';
@@ -115,6 +116,8 @@ export function GrammarRun({
         if (isChoice) good = picked === od.ans;
         else if (ex.kind === 'fix') good = (ex.accept || []).some((a: string) => norm(a) === norm(typed));
         else if (ex.kind === 'order') good = norm(sentence) === norm(ex.answer);
+        unlockSound();
+        playCue(good ? 'correct' : 'wrong');
         setOk(good);
         setChecked(true);
         if (good) setScore(score + 1);

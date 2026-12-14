@@ -10,6 +10,7 @@ import { fmt } from './ar';
 import { Mixed } from './bidi';
 import { WORDS, sameShape, metBefore } from './types';
 import { UNIT_TEXTS, UNIT_DIALOGUE } from './pathmap';
+import { playCue, unlockSound } from './sfx';
 import { DLG_AUDIO } from './listenAudio';
 import { LISTEN_QUESTIONS } from './listening';
 import { TitleText } from './unitTitle';
@@ -337,6 +338,11 @@ export function UnitExam({
                         className={'fm-cta' + (pick === null ? ' fm-cta-off' : '')}
                         disabled={pick === null}
                         onClick={() => {
+                            // The same two tones as the lesson: a learner should
+                            // not have to learn four different ways of being told
+                            // they were right.
+                            unlockSound();
+                            playCue(pick === it.answer ? 'correct' : 'wrong');
                             setChecked(true);
                             if (pick === it.answer) setScore(score + 1);
                         }}
