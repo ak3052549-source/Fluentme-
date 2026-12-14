@@ -48,3 +48,23 @@ must close within 10 ms, and it closes to under 2 ms on all nine tracks.
 
 Per-entry start times live in `public/drill/manifest.json` and `src/data/drill.ts`; a test
 keeps the two in step.
+
+## The marathon
+
+`public/drill/marathon.mp3` is the nine unit tracks back to back, three seconds of
+silence where one unit ends and the next begins: 27:19, 186 entries, 8.2 MB. It is
+built from the same nine files, so it is the same audio and the same entry times
+shifted by each unit's start; `public/drill/marathon.json` and `MARATHON` in
+`src/data/drill.ts` carry those times, and `tests/drill_test.py` checks that every
+unit starts exactly where the unit before it ends and that its entries line up.
+
+The screen is `Marathon` in `src/Drill.tsx`, reached from the home screen's tools
+row. It shows which unit of nine is playing, that unit's title, the entry inside it
+and the word being said, and it uses the same audio element as the unit drill.
+
+**Seeking needs a host that serves byte ranges.** While testing I served the app
+from Python's built-in server, which ignores `Range` requests, and the seek buttons
+did nothing at all: `currentTime` past the buffered data is silently refused when a
+response has no `Accept-Ranges`. With a range-capable server the same click lands on
+the right unit. Vercel serves ranges, so the deployed app is fine, but a static host
+that does not would leave "next unit" looking broken.

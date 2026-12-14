@@ -19,6 +19,7 @@ const GrammarRun = React.lazy(() => import('./GrammarRun').then((m) => ({ defaul
 const UnitExam = React.lazy(() => import('./UnitExam').then((m) => ({ default: m.UnitExam })));
 const UnitTalk = React.lazy(() => import('./UnitTalk').then((m) => ({ default: m.UnitTalk })));
 const Drill = React.lazy(() => import('./Drill').then((m) => ({ default: m.Drill })));
+const Marathon = React.lazy(() => import('./Drill').then((m) => ({ default: m.Marathon })));
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
 import { loadNewest as load, save, writePlace, askPersistent, touchDay, markWord, Progress, persists, today, dayKey } from './progress';
 import { DEMO, seeded } from './demo';
@@ -29,7 +30,7 @@ import { Icon, IconName } from './icons';
 import { GrammarReturn } from './GrammarReturn';
 import { answersText, fmt, lessonNoun, lessonNounAcc, pointUnit, streakText, weekLetter, dueText } from './ar';
 
-type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics';
+type Screen = 'home' | 'lesson' | 'library' | 'exam' | 'placement' | 'review' | 'sounds' | 'progress' | 'listening' | 'topics' | 'marathon';
 
 const MISSION_GOAL = 3;
 const MISSION_XP = 50;
@@ -41,6 +42,7 @@ const TOOLS: { go: Screen; icon: IconName; label: string }[] = [
     { go: 'exam', icon: 'target', label: 'امتحان' },
     { go: 'sounds', icon: 'sounds', label: 'أصوات' },
     { go: 'listening', icon: 'headphones', label: 'استماع' },
+    { go: 'marathon', icon: 'playing', label: 'ماراثون' },
     { go: 'placement', icon: 'compass', label: 'مستواي' },
     { go: 'progress', icon: 'progress', label: 'تقدّمي' },
 ];
@@ -311,6 +313,7 @@ export function App() {
                     />
                 )}
                 {screen === 'listening' && <Listening onExit={home} />}
+                {screen === 'marathon' && <Marathon onExit={home} />}
                 {screen === 'exam' && <ExamScreen onExit={home} />}
                 {screen === 'sounds' && <Sounds onExit={home} />}
                 {screen === 'topics' && <Topics onExit={home} seen={p.seen} />}

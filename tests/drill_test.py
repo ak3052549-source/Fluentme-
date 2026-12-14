@@ -95,12 +95,44 @@ def main():
         if ids != [e['id'] for e in m['entries']]:
             fails.append('%s: src/data/drill.ts lists different entries' % unit)
 
+    # the marathon is the nine tracks back to back
+    mpath = os.path.join(ROOT, 'public/drill/marathon.json')
+    if not os.path.exists(mpath):
+        fails.append('no marathon manifest')
+    else:
+        mm = json.load(open(mpath, encoding='utf-8'))
+        track = os.path.join(ROOT, 'public/drill/marathon.mp3')
+        if not os.path.exists(track):
+            fails.append('no marathon track')
+        else:
+            length = measured(track)
+            if abs(length - mm['duration']) > 0.1:
+                fails.append('marathon: the track is %.2f s, the manifest says %.2f' % (length, mm['duration']))
+            order = [u['unit'] for u in mm['units']]
+            if order != sorted(units, key=lambda x: int(x[1:])):
+                fails.append('marathon: the units are not in course order')
+            last_end = 0.0
+            for u in mm['units']:
+                src = manifest['units'].get(u['unit'])
+                if not src:
+                    fails.append('marathon: %s is not a unit drill' % u['unit'])
+                    continue
+                if abs(u['start'] - last_end) > 0.05 and last_end:
+                    fails.append('marathon: %s starts at %.2f, the unit before ends at %.2f' % (u['unit'], u['start'], last_end))
+                if [e['id'] for e in u['entries']] != [e['id'] for e in src['entries']]:
+                    fails.append('marathon: %s carries different entries than its unit drill' % u['unit'])
+                for a, b in zip(u['entries'], src['entries']):
+                    if abs((a['start'] - u['start']) - b['start']) > 0.02:
+                        fails.append('marathon: %s entry %d is not where the unit drill puts it' % (u['unit'], a['i']))
+                last_end = u['start'] + src['duration'] + mm.get('gap_between_units', 3)
+            print('marathon: %7.2f s  %d units  %d entries' % (length, len(mm['units']), sum(len(u['entries']) for u in mm['units'])))
+
     print('total entries: %d' % total)
     if fails:
         for f in fails:
             print('FAIL: ' + f)
         return 1
-    print('PASS: nine tracks, lengths and entry times match the manifest and the bank.')
+    print('PASS: nine tracks and the marathon, lengths and entry times match the manifests and the bank.')
     return 0
 
 
