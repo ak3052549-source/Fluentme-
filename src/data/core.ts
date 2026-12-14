@@ -791,7 +791,7 @@ export const CORE: any = {
                 },
                 {
                     "label": "السبب في البداية",
-                    "example": "Because it was late, I went home."
+                    "example": "Because it is late, I go home."
                 }
             ],
             "common_mistake_ar": "because و so تؤديان المعنى نفسه، فلا تجتمعان في جملة\nالخطأ|\nBecause I am tired, so I go home\nالصواب|\nBecause I am tired, I go home\n",
@@ -1005,7 +1005,7 @@ export const CORE: any = {
             "title_ar": "can: الإذن",
             "title_en": "can for permission",
             "book_ref": "",
-            "rule_ar": "للإذن نسأل بـ\nCan I\n:\nCan I open the window?\nو\nCan I sit here?\nوالجواب Yes,\nof course\nأو Sorry,\nnot now. وبعد can يأتي الفعل في المصدر بلا to.",
+            "rule_ar": "للإذن نسأل بـ\nCan I\n:\nCan I open the window?\nو\nCan I sit here?\nوالجواب Yes,\nof course\nأو Sorry,\nnot now.",
             "forms": [{"label":"إذن","example":"Can I open the window? / Can I sit here?"},{"label":"جواب","example":"Yes, of course. / Sorry, not now."}],
             "common_mistake_ar": "بدء الطلب بـ\nI can.\nالخطأ|\nI can have the bill\nالصواب|\nCan I have the bill?\n",
             "example": "Can I open the window? / Can I sit here? / Sorry, not now.",
@@ -1529,7 +1529,7 @@ export const CORE: any = {
                     "example": "write -> wrote / speak -> spoke / know -> knew"
                 },
                 {
-                    "label": "لا تتغير",
+                    "label": "يُحفظ كل فعل وحده",
                     "example": "tell -> told / sit -> sat"
                 }
             ],
