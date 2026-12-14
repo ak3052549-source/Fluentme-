@@ -16,7 +16,7 @@ const SEED_ON = false;
 // throwaway build names the state here instead.
 const SEED_STATE: SeedState | null = null;
 
-export type SeedState = 'b1' | 'b1list' | 'b1words' | 'b1talk' | 'b1exam' | 'b1drill' | 'b1return' | 'b1grammar' | 'b1marathon' | 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam' | 'u5drill' | 'u6' | 'u6list' | 'u6talk' | 'u6exam' | 'u6drill' | 'u7drill' | 'u7' | 'u7list' | 'u7talk' | 'u7exam' | 'u8list' | 'u8talk' | 'u8exam' | 'u8drill';
+export type SeedState = 'b1u2list' | 'b1u2words' | 'b1u2talk' | 'b1u2exam' | 'b1u2drill' | 'b1u2grammar' | 'b1' | 'b1list' | 'b1words' | 'b1talk' | 'b1exam' | 'b1drill' | 'b1return' | 'b1grammar' | 'b1marathon' | 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam' | 'u5drill' | 'u6' | 'u6list' | 'u6talk' | 'u6exam' | 'u6drill' | 'u7drill' | 'u7' | 'u7list' | 'u7talk' | 'u7exam' | 'u8list' | 'u8talk' | 'u8exam' | 'u8drill';
 
 // A seeded state can also open the screen being reviewed, so a screenshot of a
 // grammar card or a dialogue costs one build and no clicking.
@@ -24,6 +24,12 @@ export type SeedScreen = { screen?: string; grammarId?: string; examUnit?: strin
 
 export function seedScreen(): SeedScreen {
     if (!SEED_ON) return {};
+    if (SEED_STATE === 'b1u2list') return { screen: 'home', wordsUnit: 'B1U2' };
+    if (SEED_STATE === 'b1u2words') return { screen: 'lesson', lessonUnit: 'B1U2' };
+    if (SEED_STATE === 'b1u2talk') return { screen: 'home', talkUnit: 'B1U2' };
+    if (SEED_STATE === 'b1u2exam') return { screen: 'home', examUnit: 'B1U2' };
+    if (SEED_STATE === 'b1u2drill') return { screen: 'home', drillUnit: 'B1U2' };
+    if (SEED_STATE === 'b1u2grammar') return { screen: 'home', grammarId: 'B1G3' };
     if (SEED_STATE === 'b1list') return { screen: 'home', wordsUnit: 'B1U1' };
     if (SEED_STATE === 'b1words') return { screen: 'lesson', lessonUnit: 'B1U1' };
     if (SEED_STATE === 'b1talk') return { screen: 'home', talkUnit: 'B1U1' };
@@ -193,6 +199,11 @@ export function seedFromUrl(): Progress | null {
         units.filter((u) => u !== 'A2U1').forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
         p.placement = 'A1';
         if (state === 'a2words') p.xp = 300;
+        return p;
+    }
+    if (state === 'b1u2list' || state === 'b1u2words' || state === 'b1u2talk' || state === 'b1u2exam' || state === 'b1u2drill' || state === 'b1u2grammar') {
+        units.filter((u) => u !== 'B1U2').forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
+        p.placement = 'B1';
         return p;
     }
     if (state === 'b1' || state === 'b1list' || state === 'b1words' || state === 'b1talk' || state === 'b1exam' || state === 'b1drill' || state === 'b1return' || state === 'b1grammar' || state === 'b1marathon') {

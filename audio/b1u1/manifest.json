@@ -802,101 +802,124 @@
   {
    "id": "D69",
    "file": "src/assets/listen/D69.mp3",
-   "voices": "A/B, same two as the level",
    "lines": [
     {
+     "i": 1,
      "who": "A",
      "text": "How was the test?"
     },
     {
+     "i": 2,
      "who": "B",
      "text": "Hard. I finished at four and I am still tired."
     },
     {
+     "i": 3,
      "who": "A",
      "text": "I passed. I have just seen the result on the board."
     },
     {
+     "i": 4,
      "who": "B",
      "text": "I failed. I had bad luck with the last two questions."
     },
     {
+     "i": 5,
      "who": "A",
      "text": "I am sorry. I was delighted when I passed, but I know how you feel."
     },
     {
+     "i": 6,
      "who": "B",
      "text": "Thank you. My brother is going to help me next week."
     },
     {
+     "i": 7,
      "who": "A",
      "text": "This course has been a real challenge for me too."
     },
     {
+     "i": 8,
      "who": "B",
      "text": "I studied every evening for a month. It was not enough."
     },
     {
+     "i": 9,
      "who": "A",
      "text": "What are you doing now?"
     },
     {
+     "i": 10,
      "who": "B",
      "text": "I am waiting for the teacher. I want to ask for another opportunity."
     },
     {
+     "i": 11,
      "who": "A",
      "text": "That is a good decision. I asked for one last year."
     },
     {
+     "i": 12,
      "who": "B",
      "text": "I have never failed a test before."
     },
     {
+     "i": 13,
      "who": "A",
      "text": "You have improved since Monday. I saw your first paper."
     },
     {
+     "i": 14,
      "who": "B",
      "text": "I was nervous this morning. I could not sleep."
     },
     {
+     "i": 15,
      "who": "A",
      "text": "The room was very quiet. Were the others from the competition there?"
     },
     {
+     "i": 16,
      "who": "B",
      "text": "Yes, two of them. They left immediately after the test."
     },
     {
+     "i": 17,
      "who": "A",
      "text": "One of them won a prize last year. She is very confident."
     },
     {
+     "i": 18,
      "who": "B",
      "text": "I am curious about how she prepares. I am a little jealous. I have wondered about her results."
     },
     {
+     "i": 19,
      "who": "A",
      "text": "I have known the teacher for ages. She will help you."
     },
     {
+     "i": 20,
      "who": "B",
      "text": "She has had a good year with this group. I have had a bad one."
     },
     {
+     "i": 21,
      "who": "A",
      "text": "You will succeed next time. Passing it will be a real achievement."
     },
     {
+     "i": 22,
      "who": "B",
      "text": "I have just realised something. I have no experience of tests like this."
     },
     {
+     "i": 23,
      "who": "A",
      "text": "The journey home takes two hours. I answered my messages on the way here."
     },
     {
+     "i": 24,
      "who": "B",
      "text": "I will keep this moment as a memory. I have recently discovered that I like tests."
     }
@@ -905,133 +928,164 @@
   {
    "id": "D70",
    "file": "src/assets/listen/D70.mp3",
-   "voices": "A/B, same two as the level",
    "lines": [
     {
+     "i": 1,
      "who": "A",
      "text": "When did you start here?"
     },
     {
+     "i": 2,
      "who": "B",
      "text": "I started in 2019. I have known this street for ages."
     },
     {
+     "i": 3,
      "who": "A",
      "text": "Did you always live in this city?"
     },
     {
+     "i": 4,
      "who": "B",
      "text": "I moved here twelve years ago. Before that I lived in the south."
     },
     {
+     "i": 5,
      "who": "A",
      "text": "Did anyone give you an opportunity at the start?"
     },
     {
+     "i": 6,
      "who": "B",
      "text": "A neighbour gave me the first one. I have recently thanked him for it."
     },
     {
+     "i": 7,
      "who": "A",
      "text": "What was your biggest achievement in that time?"
     },
     {
+     "i": 8,
      "who": "B",
      "text": "I opened two small shops. That was my best achievement."
     },
     {
+     "i": 9,
      "who": "A",
      "text": "Did you have any failures?"
     },
     {
+     "i": 10,
      "who": "B",
      "text": "I failed twice. I was disappointed with myself."
     },
     {
+     "i": 11,
      "who": "A",
      "text": "What did you discover about yourself?"
     },
     {
+     "i": 12,
      "who": "B",
      "text": "I discovered that I work better with people."
     },
     {
+     "i": 13,
      "who": "A",
      "text": "Was there a lucky moment?"
     },
     {
+     "i": 14,
      "who": "B",
      "text": "I have had a lot of luck. I have never forgotten one occasion."
     },
     {
+     "i": 15,
      "who": "A",
      "text": "Was the journey difficult?"
     },
     {
+     "i": 16,
      "who": "B",
      "text": "It was a long journey. I enjoyed every moment."
     },
     {
+     "i": 17,
      "who": "A",
      "text": "Are you proud of the second shop?"
     },
     {
+     "i": 18,
      "who": "B",
      "text": "I am proud of it, but I am not confident about the design."
     },
     {
+     "i": 19,
      "who": "A",
      "text": "What changed?"
     },
     {
+     "i": 20,
      "who": "B",
      "text": "I have just realised it. I did not have the experience to plan well."
     },
     {
+     "i": 21,
      "who": "A",
      "text": "Did you get the success you wanted?"
     },
     {
+     "i": 22,
      "who": "B",
      "text": "I have had some success. I am satisfied with what I have achieved."
     },
     {
+     "i": 23,
      "who": "A",
      "text": "Were you amazed by your own start?"
     },
     {
+     "i": 24,
      "who": "B",
      "text": "I was amazed by the first month. I was embarrassed by my mistakes too."
     },
     {
+     "i": 25,
      "who": "A",
      "text": "Did the result change your decision?"
     },
     {
+     "i": 26,
      "who": "B",
      "text": "It did. I saw the result. I improved after that."
     },
     {
+     "i": 27,
      "who": "A",
      "text": "What was the hardest part?"
     },
     {
+     "i": 28,
      "who": "B",
      "text": "The money was the challenge. I did not succeed at first."
     },
     {
+     "i": 29,
      "who": "A",
      "text": "Do you still feel the same about the work?"
     },
     {
+     "i": 30,
      "who": "B",
      "text": "I feel relieved now. I was worried for two years."
     },
     {
+     "i": 31,
      "who": "A",
      "text": "Who impressed you most in those years?"
     },
     {
+     "i": 32,
      "who": "B",
      "text": "My wife. She was there every morning."
     }
@@ -1040,93 +1094,114 @@
   {
    "id": "D71",
    "file": "src/assets/listen/D71.mp3",
-   "voices": "A/B, same two as the level",
    "lines": [
     {
+     "i": 1,
      "who": "A",
      "text": "Did you hear the news?"
     },
     {
+     "i": 2,
      "who": "B",
      "text": "I heard it an hour ago. I am still amazed."
     },
     {
+     "i": 3,
      "who": "A",
      "text": "Have you won a prize before?"
     },
     {
+     "i": 4,
      "who": "B",
      "text": "Never. This is the first time, and it is a big success for me."
     },
     {
+     "i": 5,
      "who": "A",
      "text": "I was delighted when I read it."
     },
     {
+     "i": 6,
      "who": "B",
      "text": "I feel relieved now. I did not sleep well this week."
     },
     {
+     "i": 7,
      "who": "A",
      "text": "Did you tell your family?"
     },
     {
+     "i": 8,
      "who": "B",
      "text": "I called them immediately. My mother is curious about everything."
     },
     {
+     "i": 9,
      "who": "A",
      "text": "Were you embarrassed by all this attention?"
     },
     {
+     "i": 10,
      "who": "B",
      "text": "A little. I have never liked big occasions."
     },
     {
+     "i": 11,
      "who": "A",
      "text": "Your answers impressed me this morning."
     },
     {
+     "i": 12,
      "who": "B",
      "text": "I practised for months. I was nervous at the start."
     },
     {
+     "i": 13,
      "who": "A",
      "text": "Are you going to celebrate?"
     },
     {
+     "i": 14,
      "who": "B",
      "text": "Tomorrow. I want to keep today as a memory first."
     },
     {
+     "i": 15,
      "who": "A",
      "text": "I was wondering if you will try the competition again."
     },
     {
+     "i": 16,
      "who": "B",
      "text": "Yes. I have already decided."
     },
     {
+     "i": 17,
      "who": "A",
      "text": "I was a little jealous, I must say."
     },
     {
+     "i": 18,
      "who": "B",
      "text": "I was disappointed last year. That made me work harder."
     },
     {
+     "i": 19,
      "who": "A",
      "text": "Have you realised how far you have come?"
     },
     {
+     "i": 20,
      "who": "B",
      "text": "I have. I achieved what I wanted. I am satisfied with what I did."
     },
     {
+     "i": 21,
      "who": "A",
      "text": "I am proud of you."
     },
     {
+     "i": 22,
      "who": "B",
      "text": "You have been a good friend all year. I have told everyone about you."
     }

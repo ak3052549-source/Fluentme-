@@ -1,5 +1,8 @@
 // Generated. Pre-rendered dialogue audio: one file per dialogue, two voices inside.
 // Imported statically so the bundle never depends on import.meta at runtime.
+import D72Src from './assets/listen/D72.mp3';
+import D73Src from './assets/listen/D73.mp3';
+import D74Src from './assets/listen/D74.mp3';
 import D69Src from './assets/listen/D69.mp3';
 import D70Src from './assets/listen/D70.mp3';
 import D71Src from './assets/listen/D71.mp3';
@@ -212,6 +215,9 @@ export const DLG_AUDIO: Record<string, string> = {
     D69: D69Src,
     D70: D70Src,
     D71: D71Src,
+    D72: D72Src,
+    D73: D73Src,
+    D74: D74Src,
 };
 
 export const DLG_TIMING: Record<string, { duration: number; lines: { i: number; who: string; start: number }[] }> = {

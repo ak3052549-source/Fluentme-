@@ -34,6 +34,16 @@ the size of the job. Fixed faults are not kept here; git has them.
    third-party mirror. Not done from a secondary source on purpose: a level
    claim taken from a blog is worse than no claim. Its own job.
 
+6. **A voice reads "Did you use to ...?" as "Did you used to ...".** Measured in
+   unit two: the plain spelling came out 40 ms from the wrong spelling, so the
+   audio modelled the mistake the unit corrects. The five question-form lines in
+   B1 U2 were re-recorded with a pronunciation direction, and
+   `scripts/make_clip_manifest.py` now writes that direction into the manifest
+   for any line where the written "use" is spoken as the noun, so a re-record
+   carries the fix. Checked every other unit: no A1, A2 or B1 U1 line has the
+   form, and no word example does either. A unit that adds it later gets the
+   direction automatically.
+
 ## Fixed during a review pass, for the record
 
 - **A2 U8 named a returning word its texts never say** (`T22-22 start`, not in

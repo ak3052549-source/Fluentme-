@@ -1,4 +1,4 @@
-# B1 U2 clip list
+# B1U2 clip list
 
 ## words, slow then natural (voice Charon), 72 files
 public/wordaudio/B1U2-1-slow.mp3	habit
@@ -154,6 +154,7 @@ public/wordaudio/B1U2S-36-sentence.mp3	My teacher was calm.
 
 ### D72 — 22 lines
 A: Did you use to get up early?
+   SAY: Say 'use' as the noun that rhymes with 'loose', not as 'used'. The sentence is a past-habit question, so the sound is 'yoos tuh'.
 B: Yes. My alarm rang at five every morning.
 A: Mine too. I used to be lazy in the morning.
 B: I had a habit of walking to the bakery daily.
@@ -180,12 +181,14 @@ B: We have a regular walk with the old neighbours.
 A: Where did you spend your childhood?
 B: In a village near the river.
 A: What did you use to do there?
+   SAY: Say 'use' as the noun that rhymes with 'loose', not as 'used'. The sentence is a past-habit question, so the sound is 'yoos tuh'.
 B: I used to swim regularly.
 A: Were you a lazy student?
 B: I was not. My teacher was calm. He was never rude.
 A: What did you do as a teenager?
 B: I worked in a shop and shared a room with my brother.
 A: Did you use to save money?
+   SAY: Say 'use' as the noun that rhymes with 'loose', not as 'used'. The sentence is a past-habit question, so the sound is 'yoos tuh'.
 B: A little. I saved for a bicycle.
 A: When did your career start?
 B: In 1998, in a factory. I earned little at first.
@@ -200,6 +203,7 @@ B: I get up at six, even on Sundays.
 A: Do you still keep your old letters?
 B: I do. I keep every one of them.
 A: Did you use to waste your weekends?
+   SAY: Say 'use' as the noun that rhymes with 'loose', not as 'used'. The sentence is a past-habit question, so the sound is 'yoos tuh'.
 B: We had a regular Sunday with the family.
 A: Children grow up fast, don't they?
 B: They do. My son is taller than me now, and his room is never tidy.
@@ -210,6 +214,7 @@ B: I am going to travel with my wife.
 
 ### D74 — 20 lines
 A: Did you use to live in the countryside?
+   SAY: Say 'use' as the noun that rhymes with 'loose', not as 'used'. The sentence is a past-habit question, so the sound is 'yoos tuh'.
 B: Yes, for twenty years.
 A: Was it quiet?
 B: Very. The village was calm, but everyone was polite.

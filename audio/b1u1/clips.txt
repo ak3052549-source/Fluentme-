@@ -1,4 +1,4 @@
-# B1 U1 clip list
+# B1U1 clip list
 
 ## words, slow then natural (voice Charon), 72 files
 public/wordaudio/B1U1-1-slow.mp3	amazed
