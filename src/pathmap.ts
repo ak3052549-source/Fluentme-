@@ -22,6 +22,7 @@ export const UNIT_DIALOGUE: Record<string, string> = {
     A2U8: 'D66',
     B1U1: 'D69',
     B1U2: 'D72',
+    B1U3: 'D75',
 };
 
 // A unit can carry more than one listening text. The order is the order the
@@ -38,4 +39,5 @@ export const UNIT_TEXTS: Record<string, string[]> = {
     A2U8: ['D66', 'D67', 'D68'],
     B1U1: ['D69', 'D70', 'D71'],
     B1U2: ['D72', 'D73', 'D74'],
+    B1U3: ['D75', 'D76', 'D77'],
 };

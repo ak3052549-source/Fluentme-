@@ -1164,6 +1164,24 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "How long did he save for the flat?", options: ["ten years", "two years", "twenty years", "one year"], answer: 0, why: "\"I have saved for ten years.\"" },
         { q: "When does he walk?", options: ["daily after work", "every Sunday morning", "before breakfast", "at midnight"], answer: 0, why: "\"I walk daily after work.\"" },
     ],
+    D75: [
+        { q: "What did the second speaker do with his old job?", options: ["he quit it", "he kept it", "he changed the hours", "he sold it"], answer: 0, why: "\"I quit my old job.\"" },
+        { q: "How many people does the company employ?", options: ["forty", "four", "fourteen", "a hundred"], answer: 0, why: "\"They employ forty people.\"" },
+        { q: "What is the friend's job at the company?", options: ["an engineer", "a designer", "a secretary", "a driver"], answer: 0, why: "\"She is an experienced engineer.\"" },
+        { q: "How long is the training?", options: ["two weeks", "two days", "one month", "six weeks"], answer: 0, why: "\"Two weeks. They teach you the system.\"" },
+    ],
+    D76: [
+        { q: "When is trade slow?", options: ["in summer", "in winter", "on Sundays", "in the morning"], answer: 0, why: "\"Trade is slow in summer.\"" },
+        { q: "How does the shopkeeper advertise?", options: ["online", "in a newspaper", "on the radio", "by post"], answer: 0, why: "\"I keep advertising online.\"" },
+        { q: "What does he do every Sunday?", options: ["he writes a short report", "he pays the rent", "he pays tax", "he closes the shop"], answer: 0, why: "\"I write a short report every Sunday.\"" },
+        { q: "When does he pay the rent?", options: ["on the first day of the month", "at the end of the month", "twice a year", "every Sunday"], answer: 0, why: "\"I pay the rent on the first day of the month.\"" },
+    ],
+    D77: [
+        { q: "What is the second speaker's profession?", options: ["a journalist", "a lawyer", "a designer", "an engineer"], answer: 0, why: "\"I am a journalist.\"" },
+        { q: "How long did he work for the small paper?", options: ["six years", "two years", "six months", "sixteen years"], answer: 0, why: "\"I worked for a small paper for six years.\"" },
+        { q: "Why did he leave his last job?", options: ["he disliked working nights", "the pay was low", "the office was far", "he wanted to travel"], answer: 0, why: "\"I disliked working nights, so I quit.\"" },
+        { q: "What does he think of the office?", options: ["the work is worth more than the chairs", "it is too old to work in", "it needs a new designer", "it is better than the last one"], answer: 0, why: "\"The office is old, but the work is worth more than the chairs.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
@@ -1241,4 +1259,7 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?
     D72: { a: 'أنت', b: 'الجار' },
     D73: { a: 'أنت', b: 'صاحب الحكاية' },
     D74: { a: 'أنت', b: 'الجار' },
+    D75: { a: 'أنت', b: 'صديقك' },
+    D76: { a: 'أنت', b: 'صاحب الدكان' },
+    D77: { a: 'أنت', b: 'المسؤول في المكتب' },
 };

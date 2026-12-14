@@ -30,6 +30,12 @@ export function seedScreen(): SeedScreen {
     if (SEED_STATE === 'b1u2exam') return { screen: 'home', examUnit: 'B1U2' };
     if (SEED_STATE === 'b1u2drill') return { screen: 'home', drillUnit: 'B1U2' };
     if (SEED_STATE === 'b1u2grammar') return { screen: 'home', grammarId: 'B1G3' };
+    if (SEED_STATE === 'b1u3list') return { screen: 'home', wordsUnit: 'B1U3' };
+    if (SEED_STATE === 'b1u3words') return { screen: 'lesson', lessonUnit: 'B1U3' };
+    if (SEED_STATE === 'b1u3talk') return { screen: 'home', talkUnit: 'B1U3' };
+    if (SEED_STATE === 'b1u3exam') return { screen: 'home', examUnit: 'B1U3' };
+    if (SEED_STATE === 'b1u3drill') return { screen: 'home', drillUnit: 'B1U3' };
+    if (SEED_STATE === 'b1u3grammar') return { screen: 'home', grammarId: 'B1G5' };
     if (SEED_STATE === 'b1list') return { screen: 'home', wordsUnit: 'B1U1' };
     if (SEED_STATE === 'b1words') return { screen: 'lesson', lessonUnit: 'B1U1' };
     if (SEED_STATE === 'b1talk') return { screen: 'home', talkUnit: 'B1U1' };

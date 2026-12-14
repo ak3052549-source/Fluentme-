@@ -1,0 +1,231 @@
+# B1U3 clip list
+
+## words, slow then natural (voice Charon), 72 files
+public/wordaudio/B1U3-1-slow.mp3	mind
+public/wordaudio/B1U3-1-natural.mp3	mind
+public/wordaudio/B1U3-2-slow.mp3	suggest
+public/wordaudio/B1U3-2-natural.mp3	suggest
+public/wordaudio/B1U3-3-slow.mp3	hope
+public/wordaudio/B1U3-3-natural.mp3	hope
+public/wordaudio/B1U3-4-slow.mp3	agree
+public/wordaudio/B1U3-4-natural.mp3	agree
+public/wordaudio/B1U3-5-slow.mp3	manage
+public/wordaudio/B1U3-5-natural.mp3	manage
+public/wordaudio/B1U3-6-slow.mp3	expect
+public/wordaudio/B1U3-6-natural.mp3	expect
+public/wordaudio/B1U3-7-slow.mp3	teach
+public/wordaudio/B1U3-7-natural.mp3	teach
+public/wordaudio/B1U3-8-slow.mp3	dislike
+public/wordaudio/B1U3-8-natural.mp3	dislike
+public/wordaudio/B1U3-9-slow.mp3	quit
+public/wordaudio/B1U3-9-natural.mp3	quit
+public/wordaudio/B1U3-10-slow.mp3	afford
+public/wordaudio/B1U3-10-natural.mp3	afford
+public/wordaudio/B1U3-11-slow.mp3	apply
+public/wordaudio/B1U3-11-natural.mp3	apply
+public/wordaudio/B1U3-12-slow.mp3	complain
+public/wordaudio/B1U3-12-natural.mp3	complain
+public/wordaudio/B1U3-13-slow.mp3	employee
+public/wordaudio/B1U3-13-natural.mp3	employee
+public/wordaudio/B1U3-14-slow.mp3	employ
+public/wordaudio/B1U3-14-natural.mp3	employ
+public/wordaudio/B1U3-15-slow.mp3	training
+public/wordaudio/B1U3-15-natural.mp3	training
+public/wordaudio/B1U3-16-slow.mp3	skill
+public/wordaudio/B1U3-16-natural.mp3	skill
+public/wordaudio/B1U3-17-slow.mp3	experienced
+public/wordaudio/B1U3-17-natural.mp3	experienced
+public/wordaudio/B1U3-18-slow.mp3	profession
+public/wordaudio/B1U3-18-natural.mp3	profession
+public/wordaudio/B1U3-19-slow.mp3	engineer
+public/wordaudio/B1U3-19-natural.mp3	engineer
+public/wordaudio/B1U3-20-slow.mp3	lawyer
+public/wordaudio/B1U3-20-natural.mp3	lawyer
+public/wordaudio/B1U3-21-slow.mp3	journalist
+public/wordaudio/B1U3-21-natural.mp3	journalist
+public/wordaudio/B1U3-22-slow.mp3	secretary
+public/wordaudio/B1U3-22-natural.mp3	secretary
+public/wordaudio/B1U3-23-slow.mp3	report
+public/wordaudio/B1U3-23-natural.mp3	report
+public/wordaudio/B1U3-24-slow.mp3	project
+public/wordaudio/B1U3-24-natural.mp3	project
+public/wordaudio/B1U3-25-slow.mp3	tax
+public/wordaudio/B1U3-25-natural.mp3	tax
+public/wordaudio/B1U3-26-slow.mp3	account
+public/wordaudio/B1U3-26-natural.mp3	account
+public/wordaudio/B1U3-27-slow.mp3	coin
+public/wordaudio/B1U3-27-natural.mp3	coin
+public/wordaudio/B1U3-28-slow.mp3	value
+public/wordaudio/B1U3-28-natural.mp3	value
+public/wordaudio/B1U3-29-slow.mp3	market
+public/wordaudio/B1U3-29-natural.mp3	market
+public/wordaudio/B1U3-30-slow.mp3	advertise
+public/wordaudio/B1U3-30-natural.mp3	advertise
+public/wordaudio/B1U3-31-slow.mp3	promote
+public/wordaudio/B1U3-31-natural.mp3	promote
+public/wordaudio/B1U3-32-slow.mp3	company
+public/wordaudio/B1U3-32-natural.mp3	company
+public/wordaudio/B1U3-33-slow.mp3	trade
+public/wordaudio/B1U3-33-natural.mp3	trade
+public/wordaudio/B1U3-34-slow.mp3	designer
+public/wordaudio/B1U3-34-natural.mp3	designer
+public/wordaudio/B1U3-35-slow.mp3	rent
+public/wordaudio/B1U3-35-natural.mp3	rent
+public/wordaudio/B1U3-36-slow.mp3	worth
+public/wordaudio/B1U3-36-natural.mp3	worth
+
+## glosses (voice Orus), 36
+public/wordaudio/B1U3G-1-gloss.mp3	يمانع
+public/wordaudio/B1U3G-2-gloss.mp3	يقترح
+public/wordaudio/B1U3G-3-gloss.mp3	يأمل
+public/wordaudio/B1U3G-4-gloss.mp3	يوافق
+public/wordaudio/B1U3G-5-gloss.mp3	ينجح في
+public/wordaudio/B1U3G-6-gloss.mp3	يتوقّع
+public/wordaudio/B1U3G-7-gloss.mp3	يعلّم
+public/wordaudio/B1U3G-8-gloss.mp3	لا يحب
+public/wordaudio/B1U3G-9-gloss.mp3	يترك العمل
+public/wordaudio/B1U3G-10-gloss.mp3	يتحمّل التكلفة
+public/wordaudio/B1U3G-11-gloss.mp3	يتقدّم بطلب
+public/wordaudio/B1U3G-12-gloss.mp3	يشتكي
+public/wordaudio/B1U3G-13-gloss.mp3	موظف
+public/wordaudio/B1U3G-14-gloss.mp3	يوظّف
+public/wordaudio/B1U3G-15-gloss.mp3	تدريب
+public/wordaudio/B1U3G-16-gloss.mp3	مهارة
+public/wordaudio/B1U3G-17-gloss.mp3	ذو خبرة
+public/wordaudio/B1U3G-18-gloss.mp3	مهنة
+public/wordaudio/B1U3G-19-gloss.mp3	مهندس
+public/wordaudio/B1U3G-20-gloss.mp3	محامٍ
+public/wordaudio/B1U3G-21-gloss.mp3	صحفي
+public/wordaudio/B1U3G-22-gloss.mp3	سكرتير
+public/wordaudio/B1U3G-23-gloss.mp3	تقرير
+public/wordaudio/B1U3G-24-gloss.mp3	مشروع
+public/wordaudio/B1U3G-25-gloss.mp3	ضريبة
+public/wordaudio/B1U3G-26-gloss.mp3	حساب بنكي
+public/wordaudio/B1U3G-27-gloss.mp3	عملة معدنية
+public/wordaudio/B1U3G-28-gloss.mp3	قيمة
+public/wordaudio/B1U3G-29-gloss.mp3	سوق
+public/wordaudio/B1U3G-30-gloss.mp3	يعلن
+public/wordaudio/B1U3G-31-gloss.mp3	يرقّي
+public/wordaudio/B1U3G-32-gloss.mp3	شركة
+public/wordaudio/B1U3G-33-gloss.mp3	تجارة
+public/wordaudio/B1U3G-34-gloss.mp3	مصمّم
+public/wordaudio/B1U3G-35-gloss.mp3	إيجار
+public/wordaudio/B1U3G-36-gloss.mp3	يستحق
+
+## example sentences (voice Charon), 36
+public/wordaudio/B1U3S-1-sentence.mp3	Do you mind waiting a minute?
+public/wordaudio/B1U3S-2-sentence.mp3	I suggest asking the manager.
+public/wordaudio/B1U3S-3-sentence.mp3	I hope to find a better job.
+public/wordaudio/B1U3S-4-sentence.mp3	We agreed to start early.
+public/wordaudio/B1U3S-5-sentence.mp3	I managed to finish the report.
+public/wordaudio/B1U3S-6-sentence.mp3	I expect to hear from them.
+public/wordaudio/B1U3S-7-sentence.mp3	She teaches people to drive.
+public/wordaudio/B1U3S-8-sentence.mp3	I dislike working late.
+public/wordaudio/B1U3S-9-sentence.mp3	He quit his job last year.
+public/wordaudio/B1U3S-10-sentence.mp3	I cannot afford to move.
+public/wordaudio/B1U3S-11-sentence.mp3	I applied for a new job.
+public/wordaudio/B1U3S-12-sentence.mp3	They complained about the noise.
+public/wordaudio/B1U3S-13-sentence.mp3	The company has forty employees.
+public/wordaudio/B1U3S-14-sentence.mp3	They employ young engineers.
+public/wordaudio/B1U3S-15-sentence.mp3	The training lasts two weeks.
+public/wordaudio/B1U3S-16-sentence.mp3	Design is a useful skill.
+public/wordaudio/B1U3S-17-sentence.mp3	She is an experienced lawyer.
+public/wordaudio/B1U3S-18-sentence.mp3	Teaching is a hard profession.
+public/wordaudio/B1U3S-19-sentence.mp3	My brother is an engineer.
+public/wordaudio/B1U3S-20-sentence.mp3	The lawyer read the report.
+public/wordaudio/B1U3S-21-sentence.mp3	A journalist called me.
+public/wordaudio/B1U3S-22-sentence.mp3	The secretary answered the phone.
+public/wordaudio/B1U3S-23-sentence.mp3	I finished the report last night.
+public/wordaudio/B1U3S-24-sentence.mp3	I am working on a new project.
+public/wordaudio/B1U3S-25-sentence.mp3	I pay tax every year.
+public/wordaudio/B1U3S-26-sentence.mp3	I opened a bank account.
+public/wordaudio/B1U3S-27-sentence.mp3	I keep coins in a jar.
+public/wordaudio/B1U3S-28-sentence.mp3	The value of the house went up.
+public/wordaudio/B1U3S-29-sentence.mp3	The market opens at eight.
+public/wordaudio/B1U3S-30-sentence.mp3	They advertise on the radio.
+public/wordaudio/B1U3S-31-sentence.mp3	They promoted her last month.
+public/wordaudio/B1U3S-32-sentence.mp3	I work for a small company.
+public/wordaudio/B1U3S-33-sentence.mp3	Trade between the two cities is good.
+public/wordaudio/B1U3S-34-sentence.mp3	She works as a designer.
+public/wordaudio/B1U3S-35-sentence.mp3	I pay the rent on the first day.
+public/wordaudio/B1U3S-36-sentence.mp3	The flat is worth the money.
+
+## dialogues (two voices, one file each)
+
+### D75 — 22 lines
+A: You look happy today. What happened?
+B: I quit my old job. The hours were too long.
+A: Did you find something new?
+B: I applied for a job at a design company.
+A: Do you mind telling me what they do?
+B: They employ forty people. I would be another employee on a big project.
+A: What is the job?
+B: Junior designer. My friend works there. She is an experienced engineer.
+A: Do you expect to get it?
+B: I hope to hear this week.
+A: Is the pay good?
+B: They did not say, and nobody mentioned tax. The market is good, so I suggest asking the secretary on Friday.
+A: Do you agree with their rules about working late?
+B: I do not mind staying late sometimes.
+A: Can you afford the travel every day?
+B: The bus is cheap. I keep coins in my pocket for it, so I can manage.
+A: When do you start?
+B: If all goes well, next month.
+A: What about your old boss?
+B: I dislike him, but I will not complain about him. I left quietly.
+A: Is there training?
+B: Two weeks. They teach you the system.
+
+### D76 — 30 lines
+A: Is this your shop?
+B: It is. The company is mine. I opened it three years ago.
+A: What do you sell?
+B: Bread and coffee. The market here is good.
+A: Do customers complain about the prices?
+B: Sometimes. Trade is slow in summer, so I keep them low.
+A: How do you advertise?
+B: I keep advertising online. It costs very little.
+A: Did a journalist write about the shop?
+B: One did. I promoted it on a local page last month.
+A: Who else works here?
+B: One employee. She has worked here for two years.
+A: Is the rent high?
+B: Very. I pay the rent on the first day of the month.
+A: And tax?
+B: I pay tax twice a year.
+A: Do you keep a record of the money?
+B: Everything goes into one book. I write a short report every Sunday. I also check my bank account.
+A: Do people still pay in cash?
+B: Rarely. People prefer paying by card now, so nobody carries coins.
+A: Is the shop worth a lot?
+B: The value is in the customers, not in the furniture.
+A: My cousin is a designer. He wants to open a shop, but he cannot afford it.
+B: Then he should ask a lawyer first. He will read the contract before your cousin signs it.
+A: He is an engineer. It is a good profession, but he knows nothing about trade.
+B: I suggest starting small. Nobody teaches you this skill at school.
+A: He hopes to be rich in a year.
+B: Everyone does. I expected to lose money at the start.
+A: Did you?
+B: I did. Now I manage the accounts myself. One day I will employ someone to help.
+
+### D77 — 20 lines
+A: Come in. You applied for the reporter job. We cover trade and money.
+B: Yes. I sent my papers last week.
+A: Our secretary passed them to me this morning. What is your profession?
+B: I am a journalist. I worked for a small paper for six years.
+A: Why did you leave?
+B: I disliked working nights, so I quit.
+A: Can you write a report quickly?
+B: I can. Writing is my best skill. I write three reports a week.
+A: Do you work well with other people?
+B: I do. I finished a big project with four experienced people last year.
+A: We employ a designer here. Two lawyers work with him. Do you mind legal work?
+B: Not at all. I am interested in learning it.
+A: The training starts in March. I will teach you the system myself.
+B: Good. I am ready to begin.
+A: What do you expect us to pay? We promote people quickly, so the number can grow.
+B: I hope to get a fair salary. The rent here is high, so every pound in my account matters.
+A: We agreed on the number before we advertised the job.
+B: Then I know the value of the offer.
+A: One more thing. Do you have any questions?
+B: The office is old, but the work is worth more than the chairs.
