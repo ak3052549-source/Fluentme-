@@ -109,7 +109,7 @@ export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }
             <div className="fm-body">
                 <div className="fm-lbar fm-lbar2"><i style={{ width: pct + '%' }} /></div>
                 <p className="fm-dim fm-small">
-                    {fmt(at + 1)} من {fmt(entries.length)} · {mmss(t)} من {mmss(drill.duration)}
+                    {fmt(at + 1)} / {fmt(entries.length)} · {mmss(t)} من {mmss(drill.duration)}
                 </p>
 
                 <div className="fm-bigcard fm-center fm-focus">

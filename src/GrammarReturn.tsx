@@ -156,7 +156,7 @@ export function GrammarReturn({ unitId, onExit, onDone }: { unitId: string; onEx
         <div className="fm-screen fm-fill">
             {head}
             <div className="fm-body">
-                <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(items.length)}</p>
+                <p className="fm-ask fm-dim">{fmt(i + 1)} / {fmt(items.length)}</p>
                 <p className="fm-dim fm-small">{it.pointTitle}</p>
                 <div className="fm-prompt">
                     <p className="fm-kicker">أكمل</p>

@@ -297,7 +297,7 @@ export function Review({
             <div className="fm-lbar fm-lbar2"><i style={{ width: Math.round(((i + 1) / Math.max(1, queue.length)) * 100) + '%' }} /></div>
             <div className="fm-body">
             {msg && <p className="fm-vmsg">{msg}</p>}
-            <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(queue.length)}</p>
+            <p className="fm-ask fm-dim">{fmt(i + 1)} / {fmt(queue.length)}</p>
             <p className="fm-ask">
                 {word ? 'ما معنى هذه الكلمة؟' : 'قاعدة: ' + (gram ? gram.title_ar : '')}
             </p>

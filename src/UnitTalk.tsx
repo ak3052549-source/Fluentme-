@@ -155,7 +155,7 @@ export function UnitTalk({
                 {i === 0 && !checked && (
                     <p className="fm-dim fm-small fm-sceneline">{d.scene_ar}</p>
                 )}
-                <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(total)}</p>
+                <p className="fm-ask fm-dim">{fmt(i + 1)} / {fmt(total)}</p>
                 <div className="fm-prompt">
                     <p className="fm-kicker">اسمع ثم أجب</p>
                     <p className="fm-ptext" dir="ltr"><Mixed text={q.q} /></p>

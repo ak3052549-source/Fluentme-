@@ -157,7 +157,7 @@ export function LessonRun({
             <div className="fm-lessontop">
                 <button type="button" className="fm-x" onClick={onExit} aria-label="خروج"><Icon name="cross" /></button>
                 <Bar pct={Math.round((i / total) * 100)} />
-                <span className="fm-count">{fmt(i + 1)}/{fmt(total)}</span>
+                <span className="fm-count">{fmt(i + 1)} / {fmt(total)}</span>
                 <button
                     type="button"
                     className="fm-mute"

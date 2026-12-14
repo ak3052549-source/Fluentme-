@@ -285,7 +285,7 @@ export function UnitExam({
         <div className="fm-screen fm-fill fm-exam">
             {head}
             <div className="fm-body">
-                <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(total)}</p>
+                <p className="fm-ask fm-dim">{fmt(i + 1)} / {fmt(total)}</p>
                 <div className="fm-prompt">
                     <p className="fm-kicker">{kicker}</p>
                     {it.audioId && (

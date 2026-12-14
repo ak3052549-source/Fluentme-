@@ -134,7 +134,7 @@ export function GrammarRun({
         <div className="fm-screen">
             {head}
             <div className="fm-body">
-                <p className="fm-ask fm-dim">{fmt(i + 1)} من {fmt(total)}</p>
+                <p className="fm-ask fm-dim">{fmt(i + 1)} / {fmt(total)}</p>
                 {ex.kind === 'fix' ? (
                     <>
                         <p className="fm-ask fm-ask2">صحّح الجملة</p>
