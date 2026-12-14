@@ -214,7 +214,7 @@ export const B1U4_GRAMMAR: any[] = [
         "unit": "B1U4",
         "block": "H",
         "family": "A2-60",
-        "title_ar": "الحاضر التام أم المضارع المستمر",
+        "title_ar": "ما تمّ وما زال يجري",
         "title_en": "the present perfect or the present continuous",
         "book_ref": "book B1 unit 1, p33",
         "rule_ar": "الحاضر التام يقول إن الأمر تمّ:\nI have sent the email.\nوالمضارع المستمر يقول إنه ما زال يجري:\nI am still writing the email.\nوكلمة still علامة على المضارع المستمر، لأن العمل لم ينتهِ.\nوalready و just علامتان على الحاضر التام، لأن العمل انتهى:\nI have just finished.",

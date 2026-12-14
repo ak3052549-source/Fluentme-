@@ -153,7 +153,7 @@ export const B1U1_GRAMMAR: any[] = [
         "unit": "B1U1",
         "block": "H",
         "family": "A2-60",
-        "title_ar": "been أم gone",
+        "title_ar": "been و gone",
         "title_en": "been to or gone to",
         "book_ref": "book B1 unit 1, p33",
         "rule_ar": "been to تعني أنه ذهب وعاد، فهو ليس هناك الآن:\nMy brother has been to Alexandria. He is back now.\nوgone to تعني أنه ذهب وما زال هناك:\nMy brother has gone to Alexandria. He is still there.\nفإذا كان في البيت الآن فقل\nhas been to\nوإذا لم يعد فقل\nhas gone to\nوالسؤال\nWhere has your sister gone?\nيسأل عن مكان هي فيه الآن.",

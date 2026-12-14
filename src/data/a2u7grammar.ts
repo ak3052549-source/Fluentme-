@@ -77,7 +77,7 @@ export const A2U7_GRAMMAR: any[] = [
         "unit": "A2U7",
         "block": "F",
         "family": "G52",
-        "title_ar": "الماضي البسيط أم المستمر: while و when",
+        "title_ar": "ما حدث مرة وما كان يجري",
         "title_en": "past simple against past continuous",
         "book_ref": "",
         "rule_ar": "الحدث الطويل الذي كان جاريًا يأخذ الماضي المستمر، والحدث القصير الذي قطعه يأخذ الماضي البسيط:\nI was cooking when the phone rang.\nومع while نستخدم عادةً الماضي المستمر:\nWhile I was cooking\n,\nthe phone rang.\nومع when نستخدم الماضي البسيط للحدث القصير:\nWhen the phone rang\n,\nI was cooking.",
