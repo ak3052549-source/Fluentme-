@@ -1,13 +1,15 @@
 // Short cues made in-house with ffmpeg (triangle tones, soft envelopes), so
 // there is no third-party audio licence to worry about. Kept quiet by default
 // and only started from a real tap, which is what iOS needs to allow sound.
-// The right and wrong cues are the two synthesised tones Ahmed asked for: sine
-// sweeps, 880 to 1320 Hz up for right and 330 to 220 Hz down for wrong, faded at
-// both ends so neither clicks. Original, no licence, nothing from a library.
+// All four cues are synthesised tones Ahmed asked for: 880 to 1320 Hz up for
+// right, 330 to 220 Hz down for wrong, three rising notes for a finished lesson
+// and two warmer ones for a streak. Faded at both ends so none of them clicks,
+// and the streak sits quieter than a correct answer so it cannot shout over one.
+// Original, no licence, nothing from a library.
 import correctSrc from './assets/sfx/answer-ok.mp3';
 import wrongSrc from './assets/sfx/answer-no.mp3';
-import completeSrc from './assets/sfx/complete.mp3';
-import streakSrc from './assets/sfx/streak.mp3';
+import completeSrc from './assets/sfx/lesson-complete.mp3';
+import streakSrc from './assets/sfx/streak-new.mp3';
 
 export type Cue = 'correct' | 'wrong' | 'complete' | 'streak';
 

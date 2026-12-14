@@ -59,7 +59,10 @@ function grammarGroups(q?: string) {
     const groups: any[] = [];
     ((D.units || []) as any[]).forEach((u) => {
         const pts = all.filter((g) => g.unit === u.id);
-        if (pts.length) groups.push({ id: u.id, title: u.title_ar, points: pts });
+        // The level rides on the heading, as its own element ahead of the title:
+        // an Arabic reader starts at the right, so a level inside the same run
+        // would trail the title instead of leading it.
+        if (pts.length) groups.push({ id: u.id, level: u.level || '', title: u.title_ar, points: pts });
     });
     // The nine book chapters are a reference appendix, not a lesson. They carry
     // no unit, so no unit's path or exam can reach them, and they sit last with
@@ -213,7 +216,10 @@ export function Library({ onExit, onGrammarAnswer, initialQuery }: { onExit: () 
                     )}
                     {grammarGroups(q).map((grp: any) => (
                         <div key={grp.id}>
-                            <h3 className="fm-h3">{grp.title}</h3>
+                            <h3 className="fm-h3">
+                                {grp.level ? <><span className="fm-dim fm-small">{grp.level}</span>{' · '}</> : null}
+                                {grp.title}
+                            </h3>
                             {grp.points.map((g: any) => (
                                 <div className="fm-bigcard" key={g.id}>
                                     <div className="fm-soundhead">
