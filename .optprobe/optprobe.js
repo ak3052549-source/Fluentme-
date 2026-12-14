@@ -31014,7 +31014,7 @@ var B1U6 = [
 		"ar": "مرتاح",
 		"pos": "صفة",
 		"ex_en": "I feel relaxed when I walk by the sea.",
-		"ex_ar": "أشعر بالراحة عندما أسير بجانب البحر.",
+		"ex_ar": "أشعر بأني مرتاح عندما أسير بجانب البحر.",
 		"text": "D86",
 		"group": "كيف تشعر",
 		"src": "added",
@@ -37499,7 +37499,10 @@ var DLG_AUDIO = {
 	D80: "/assets/D80-D_igvVdw.mp3",
 	D81: "/assets/D81-ia06Z6_-.mp3",
 	D82: "/assets/D82-BLpDepiA.mp3",
-	D83: "/assets/D83-RIstTHnf.mp3"
+	D83: "/assets/D83-RIstTHnf.mp3",
+	D84: "/assets/D84-BdEY7E3Q.mp3",
+	D85: "/assets/D85-CQjU5ZZE.mp3",
+	D86: "/assets/D86-CsKbZGEu.mp3"
 };
 // src/Learn.tsx
 function wordOptions(w) {
