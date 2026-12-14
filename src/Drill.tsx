@@ -10,6 +10,14 @@ import { fmt } from './ar';
 import { Mixed } from './bidi';
 import { wordById } from './types';
 import { DRILL, drillUrl, MARATHON, marathonUrl } from './data/drill';
+import { LISTEN_ROLES } from './listening';
+
+// Two digits, in the app's own numerals, so a clock never mixes Arabic-Indic
+// minutes with Latin seconds.
+function pad2(n: number): string {
+    const s = fmt(n);
+    return s.length < 2 ? '٠' + s : s;
+}
 
 export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }) {
     const unit = (D.units || []).find((u: any) => u.id === unitId) || {};
@@ -86,7 +94,7 @@ export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }
     }
 
     const pct = drill.duration > 0 ? Math.min(100, Math.round((t / drill.duration) * 100)) : 0;
-    const mmss = (s: number) => fmt(Math.floor(s / 60)) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+    const mmss = (s: number) => fmt(Math.floor(s / 60)) + ':' + pad2(Math.floor(s % 60));
 
     return (
         <div className="fm-screen fm-fill">
@@ -148,43 +156,53 @@ export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }
     );
 }
 
-// The marathon is the same player over the whole course: nine units, one after
-// another, twenty-seven minutes. It shows which unit is being heard and which
-// word, so a glance tells you where you are in the sitting.
+// The marathon walks the course one unit at a time: that unit's conversation,
+// three seconds, then that unit's drill, then the next unit. The screen says
+// which half of the unit is playing. In the drill it shows the word; in the
+// conversation there is no single word, so it shows the line and who is
+// speaking, which is the most it can honestly say about a scene.
 export function Marathon({ onExit }: { onExit: () => void }) {
     const audio = useRef<HTMLAudioElement | null>(null);
     const [playing, setPlaying] = useState(false);
     const [started, setStarted] = useState(false);
     const [t, setT] = useState(0);
 
-    // Which unit, and which entry inside it, is being heard now.
     let ui = 0;
     for (let i = 0; i < MARATHON.units.length; i += 1) if (t >= MARATHON.units[i].start) ui = i;
     const u = MARATHON.units[ui];
+    const talk = u ? (u.parts.find((p) => p.kind === 'talk') as any) : null;
+    const drillPart = u ? (u.parts.find((p) => p.kind === 'drill') as any) : null;
+    const inTalk = !!(talk && t < talk.start + talk.duration);
+    const part = inTalk ? talk : drillPart;
+
     let at = 0;
-    if (u) for (let i = 0; i < u.entries.length; i += 1) if (t >= u.entries[i].start) at = i;
-    const word = u ? wordById(u.entries[at] ? u.entries[at].id : '') : null;
+    if (part) {
+        const starts = part.kind === 'talk' ? part.lines.map((l: any) => l.start) : part.entries.map((e: any) => e.start);
+        for (let i = 0; i < starts.length; i += 1) if (t >= starts[i]) at = i;
+    }
+    const word = !inTalk && drillPart ? wordById(drillPart.entries[at] ? drillPart.entries[at].id : '') : null;
     const unitTitle = u ? ((D.units || []).find((x: any) => x.id === u.unit) || {}).title_ar || u.unit : '';
+    const roles: any = talk ? LISTEN_ROLES[talk.dialogue] || {} : {};
+    const speaker = talk && talk.lines[at] ? (talk.lines[at].who === 'B' ? roles.b || 'B' : roles.a || 'A') : '';
+    const dlgTitle = talk ? ((D.dialogues || []).find((d: any) => d.id === talk.dialogue) || {}).title_ar || '' : '';
 
     useEffect(() => {
-        if (!('mediaSession' in navigator) || !word) return;
+        if (!('mediaSession' in navigator)) return;
         try {
             navigator.mediaSession.metadata = new window.MediaMetadata({
-                title: word.en,
+                title: inTalk ? (dlgTitle || 'حوار') : (word ? word.en : unitTitle),
                 artist: unitTitle,
                 album: 'FluentMe · الماراثون',
             });
         } catch (e) { /* older browser keeps the default */ }
-    }, [word, unitTitle]);
+    }, [inTalk, word, unitTitle, dlgTitle]);
 
-    function seekTo(unit: number, entry: number) {
+    function seekUnit(k: number) {
         const a = audio.current;
         if (!a) return;
-        const k = Math.max(0, Math.min(MARATHON.units.length - 1, unit));
-        const uu = MARATHON.units[k];
-        const e = Math.max(0, Math.min(uu.entries.length - 1, entry));
-        a.currentTime = uu.entries[e].start;
-        setT(uu.entries[e].start);
+        const j = Math.max(0, Math.min(MARATHON.units.length - 1, k));
+        a.currentTime = MARATHON.units[j].start;
+        setT(MARATHON.units[j].start);
     }
 
     function toggle() {
@@ -194,7 +212,7 @@ export function Marathon({ onExit }: { onExit: () => void }) {
     }
 
     const pct = MARATHON.duration > 0 ? Math.min(100, Math.round((t / MARATHON.duration) * 100)) : 0;
-    const mmss = (s: number) => fmt(Math.floor(s / 60)) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+    const mmss = (x: number) => fmt(Math.floor(x / 60)) + ':' + pad2(Math.floor(x % 60));
 
     return (
         <div className="fm-screen fm-fill">
@@ -205,29 +223,39 @@ export function Marathon({ onExit }: { onExit: () => void }) {
             <div className="fm-body">
                 <div className="fm-lbar fm-lbar2"><i style={{ width: pct + '%' }} /></div>
                 <p className="fm-dim fm-small">
-                    {mmss(t)} من {mmss(MARATHON.duration)} · {unitTitle} · {fmt(at + 1)} من {fmt(u ? u.entries.length : 0)}
+                    {mmss(t)} من {mmss(MARATHON.duration)} · {unitTitle} · {inTalk ? 'الحوار' : 'التدريب'}
                 </p>
 
-                <div className="fm-bigcard fm-center">
-                    <p className="fm-kicker">اسمع وردّد</p>
-                    <h2 className="fm-bigh fm-en" dir="ltr"><Mixed text={word ? word.en : ''} /></h2>
-                    <p className="fm-ask">{word ? word.ar : ''}</p>
-                    {word && word.ex_en ? <p className="fm-dim fm-en fm-small" dir="ltr"><Mixed text={word.ex_en} /></p> : null}
-                </div>
+                {inTalk ? (
+                    <div className="fm-bigcard fm-center">
+                        <p className="fm-kicker">استمع إلى الحوار</p>
+                        <h2 className="fm-bigh">{speaker}</h2>
+                        <p className="fm-ask">{dlgTitle}</p>
+                        <p className="fm-dim fm-small">
+                            السطر {fmt(at + 1)} من {fmt(talk ? talk.lines.length : 0)}
+                        </p>
+                    </div>
+                ) : (
+                    <div className="fm-bigcard fm-center">
+                        <p className="fm-kicker">اسمع وردّد</p>
+                        <h2 className="fm-bigh fm-en" dir="ltr"><Mixed text={word ? word.en : ''} /></h2>
+                        <p className="fm-ask">{word ? word.ar : ''}</p>
+                        {word && word.ex_en ? <p className="fm-dim fm-en fm-small" dir="ltr"><Mixed text={word.ex_en} /></p> : null}
+                    </div>
+                )}
 
                 <div className="fm-scenecard">
                     <p className="fm-dim fm-small">
-                        تسع وحدات ورا بعض، من U1 إلى U9، بنفس ترتيب الكلمات. يمكنك إطفاء الشاشة والتسجيل يكمل،
-                        والصوت يرجع لنفس المكان لو خرجت.
+                        كل وحدة: حوارها كاملًا، ثم تدريب كلماتها، ثم الوحدة التالية. يمكنك إطفاء الشاشة والتسجيل يكمل.
                     </p>
                 </div>
 
                 <div className="fm-grades">
-                    <button type="button" className="fm-segbtn" onClick={() => seekTo(ui - 1, 0)} aria-label="الوحدة السابقة">الوحدة السابقة</button>
+                    <button type="button" className="fm-segbtn" onClick={() => seekUnit(ui - 1)} aria-label="الوحدة السابقة">الوحدة السابقة</button>
                     <button type="button" className="fm-cta" onClick={toggle} aria-label={playing ? 'إيقاف' : 'تشغيل'}>
                         {playing ? 'إيقاف مؤقت' : started ? 'أكمل' : 'ابدأ الماراثون'}
                     </button>
-                    <button type="button" className="fm-segbtn" onClick={() => seekTo(ui + 1, 0)} aria-label="الوحدة التالية">الوحدة التالية</button>
+                    <button type="button" className="fm-segbtn" onClick={() => seekUnit(ui + 1)} aria-label="الوحدة التالية">الوحدة التالية</button>
                 </div>
 
                 <audio
