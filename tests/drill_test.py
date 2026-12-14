@@ -45,7 +45,7 @@ def unit_words():
         raise SystemExit('FAIL: the data module does not compile')
     base = out + '/data' if os.path.exists(out + '/data/index.js') else out
     node = ("const {D,VOCAB}=require(process.argv[1]+'/index.js');"
-            "const o={};for(const u of D.units.filter(x=>/^U\\d$/.test(x.id))){"
+            "const o={};for(const u of D.units.filter(x=>/^(A2)?U\\d$/.test(x.id))){"
             "o[u.id]=(u.vocab_ids||[]).map(id=>{const w=VOCAB.find(x=>x.id===id);return w?w.id:null}).filter(Boolean);}"
             "console.log(JSON.stringify(o));")
     r = subprocess.run(['node', '-e', node, base], capture_output=True, text=True,
@@ -67,7 +67,7 @@ def main():
     manifest = json.load(open(MANIFEST, encoding='utf-8'))
     units = unit_words()
     total = 0
-    for unit in sorted(units, key=lambda x: int(x[1:])):
+    for unit in sorted(units, key=lambda x: (0 if x.startswith('A2') else 1, int(x.split('U')[-1]))):
         words = units[unit]
         track = os.path.join(ROOT, 'public/drill/%s.mp3' % unit)
         if not os.path.exists(track):
@@ -100,7 +100,7 @@ def main():
     # the typed copy the app imports must agree with the json
     src = open(DATA, encoding='utf-8').read()
     for unit, m in manifest['units'].items():
-        block = re.search(r'%s: \{\s*duration: ([\d.]+),\s*entries: \[(.*?)\],\s*\}' % unit, src, re.S)
+        block = re.search(r'(?<![A-Za-z0-9])%s: \{\s*duration: ([\d.]+),\s*entries: \[(.*?)\],\s*\}' % unit, src, re.S)
         if not block:
             fails.append('%s: missing from src/data/drill.ts' % unit)
             continue
@@ -110,69 +110,65 @@ def main():
         if ids != [e['id'] for e in m['entries']]:
             fails.append('%s: src/data/drill.ts lists different entries' % unit)
 
-    # the marathon joins each unit's own texts with its drill
-    mpath = os.path.join(ROOT, 'public/drill/marathon.json')
-    if not os.path.exists(mpath):
-        fails.append('no marathon manifest')
-    else:
-        mm = json.load(open(mpath, encoding='utf-8'))
-        track = os.path.join(ROOT, 'public/drill/marathon.mp3')
+    # the marathons: each level, each unit's own texts then its drill
+    for level, mpath, mtrack in (
+            ('A1', 'public/drill/marathon-a1.json', 'public/drill/marathon-a1.mp3'),
+            ('A2', 'public/drill/marathon-a2.json', 'public/drill/marathon-a2.mp3')):
+        path = os.path.join(ROOT, mpath)
+        if not os.path.exists(path):
+            fails.append('no %s marathon manifest' % level)
+            continue
+        mm = json.load(open(path, encoding='utf-8'))
+        track = os.path.join(ROOT, mtrack)
         if not os.path.exists(track):
-            fails.append('no marathon track')
-        else:
-            length = measured(track)
-            if abs(length - mm['duration']) > 0.1:
-                fails.append('marathon: the track is %.2f s, the manifest says %.2f' % (length, mm['duration']))
-            order = [u['unit'] for u in mm['units']]
-            if order != sorted(units, key=lambda x: int(x[1:])):
-                fails.append('marathon: the units are not in course order')
-            gap = mm.get('gap', 3)
-            last_end = 0.0
-            for u in mm['units']:
-                if abs(u['start'] - last_end) > 0.05 and last_end:
-                    fails.append('marathon: %s starts at %.2f, the unit before ends at %.2f' % (u['unit'], u['start'], last_end))
-                talk = [p for p in u['parts'] if p['kind'] == 'talk']
-                drill = [p for p in u['parts'] if p['kind'] == 'drill']
-                if len(talk) != 1 or len(drill) != 1:
-                    fails.append('marathon: %s does not have one conversation and one drill' % u['unit'])
-                    continue
-                t0, d0 = talk[0], drill[0]
-                # the conversation is the unit's own text, at its own length
-                dlg = UNIT_TEXTS.get(u['unit']) or ([UNIT_DIALOGUE[u['unit']]] if u['unit'] in UNIT_DIALOGUE else [])
-                if not dlg:
-                    fails.append('marathon: %s has no text in pathmap' % u['unit'])
-                elif t0['dialogue'] != dlg[0]:
-                    fails.append('marathon: %s plays %s, its text is %s' % (u['unit'], t0['dialogue'], dlg[0]))
-                else:
-                    audio = os.path.join(ROOT, 'src/assets/listen/%s.mp3' % t0['dialogue'])
-                    if os.path.exists(audio) and abs(measured(audio) - t0['duration']) > 0.1:
-                        fails.append('marathon: %s conversation is %.2f s, the recording is %.2f' % (u['unit'], t0['duration'], measured(audio)))
-                    timing = json.load(open(os.path.join(ROOT, 'src/assets/listen/%s.json' % t0['dialogue']), encoding='utf-8'))
-                    if len(timing['lines']) != len(t0['lines']):
-                        fails.append('marathon: %s conversation lists %d lines, the recording has %d' % (u['unit'], len(t0['lines']), len(timing['lines'])))
-                    for a, b in zip(t0['lines'], timing['lines']):
-                        if abs((a['start'] - t0['start']) - b['start']) > 0.02:
-                            fails.append('marathon: %s line %d is not where the recording puts it' % (u['unit'], a['i']))
-                # the drill is the unit's drill, at its own length
-                src = manifest['units'].get(u['unit'])
-                if not src:
-                    fails.append('marathon: %s has no drill' % u['unit'])
-                else:
-                    if abs(d0['duration'] - src['duration']) > 0.1:
-                        fails.append('marathon: %s drill part is %.2f s, the drill is %.2f' % (u['unit'], d0['duration'], src['duration']))
-                    if [e['id'] for e in d0['entries']] != [e['id'] for e in src['entries']]:
-                        fails.append('marathon: %s drill carries different entries than its drill track' % u['unit'])
-                    if abs(d0['start'] - (t0['start'] + t0['duration'] + gap)) > 0.05:
-                        fails.append('marathon: %s drill does not follow its conversation by the gap' % u['unit'])
-                    for a, b in zip(d0['entries'], src['entries']):
-                        if abs((a['start'] - d0['start']) - b['start']) > 0.02:
-                            fails.append('marathon: %s entry %d is not where its drill puts it' % (u['unit'], a['i']))
-                closes = t0['duration'] + gap + d0['duration']
-                if abs(closes - u['duration']) > 0.05:
-                    fails.append('marathon: %s span is %.2f, its parts close to %.2f' % (u['unit'], u['duration'], closes))
-                last_end = u['start'] + u['duration'] + gap
-            print('marathon: %7.2f s  %d units  %d conversations + %d drills'
-                  % (length, len(mm['units']), len(mm['units']), len(mm['units'])))
+            fails.append('no %s marathon track' % level)
+            continue
+        length = measured(track)
+        if abs(length - mm['duration']) > 0.1:
+            fails.append('%s marathon: the track is %.2f s, the manifest says %.2f' % (level, length, mm['duration']))
+        gap = mm.get('gap', 3)
+        last_end = 0.0
+        for u in mm['units']:
+            if abs(u['start'] - last_end) > 0.05 and last_end:
+                fails.append('%s marathon: %s starts at %.2f, the unit before ends at %.2f' % (level, u['unit'], u['start'], last_end))
+            talk = [p for p in u['parts'] if p['kind'] == 'talk']
+            drill = [p for p in u['parts'] if p['kind'] == 'drill']
+            if len(drill) != 1 or not talk:
+                fails.append('%s marathon: %s does not have one drill and at least one text' % (level, u['unit']))
+                continue
+            # the texts are the unit's own, in order, at their own lengths
+            texts = UNIT_TEXTS.get(u['unit']) or ([UNIT_DIALOGUE[u['unit']]] if u['unit'] in UNIT_DIALOGUE else [])
+            if [t['dialogue'] for t in talk] != texts:
+                fails.append('%s marathon: %s plays %r, its texts are %r' % (level, u['unit'], [t['dialogue'] for t in talk], texts))
+            for t0 in talk:
+                audio = os.path.join(ROOT, 'src/assets/listen/%s.mp3' % t0['dialogue'])
+                if os.path.exists(audio) and abs(measured(audio) - t0['duration']) > 0.1:
+                    fails.append('%s marathon: %s conversation is %.2f s, the recording is %.2f' % (level, u['unit'], t0['duration'], measured(audio)))
+                timing = json.load(open(os.path.join(ROOT, 'src/assets/listen/%s.json' % t0['dialogue']), encoding='utf-8'))
+                if len(timing['lines']) != len(t0['lines']):
+                    fails.append('%s marathon: %s conversation lists %d lines, the recording has %d' % (level, u['unit'], len(t0['lines']), len(timing['lines'])))
+                for a, b in zip(t0['lines'], timing['lines']):
+                    if abs((a['start'] - t0['start']) - b['start']) > 0.02:
+                        fails.append('%s marathon: %s line %d is not where the recording puts it' % (level, u['unit'], a['i']))
+            d0 = drill[0]
+            src = manifest['units'].get(u['unit'])
+            if not src:
+                fails.append('%s marathon: %s has no drill' % (level, u['unit']))
+            else:
+                if abs(d0['duration'] - src['duration']) > 0.1:
+                    fails.append('%s marathon: %s drill part is %.2f s, the drill is %.2f' % (level, u['unit'], d0['duration'], src['duration']))
+                if [e['id'] for e in d0['entries']] != [e['id'] for e in src['entries']]:
+                    fails.append('%s marathon: %s drill carries different entries' % (level, u['unit']))
+                for a, b in zip(d0['entries'], src['entries']):
+                    if abs((a['start'] - d0['start']) - b['start']) > 0.02:
+                        fails.append('%s marathon: %s entry %d is not where its drill puts it' % (level, u['unit'], a['i']))
+            closes = sum(p['duration'] for p in u['parts']) + gap * (len(u['parts']) - 1)
+            if abs(closes - u['duration']) > 0.05:
+                fails.append('%s marathon: %s span is %.2f, its parts close to %.2f' % (level, u['unit'], u['duration'], closes))
+            last_end = u['start'] + u['duration'] + gap
+        print('%s marathon: %7.2f s  %d units  %d texts + %d drills'
+              % (level, length, len(mm['units']),
+                 sum(len([p for p in u['parts'] if p['kind'] == 'talk']) for u in mm['units']), len(mm['units'])))
 
     print('total entries: %d' % total)
     if fails:

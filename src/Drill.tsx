@@ -9,7 +9,7 @@ import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
 import { wordById } from './types';
-import { DRILL, drillUrl, MARATHON, marathonUrl } from './data/drill';
+import { DRILL, drillUrl, MARATHONS, marathonUrl } from './data/drill';
 import { LISTEN_ROLES } from './listening';
 
 // Two digits, in the app's own numerals, so a clock never mixes Arabic-Indic
@@ -161,7 +161,9 @@ export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }
 // which half of the unit is playing. In the drill it shows the word; in the
 // conversation there is no single word, so it shows the line and who is
 // speaking, which is the most it can honestly say about a scene.
-export function Marathon({ onExit }: { onExit: () => void }) {
+export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?: 'A1' | 'A2' }) {
+    const [lvl, setLvl] = useState<'A1' | 'A2'>(level);
+    const MARATHON = MARATHONS[lvl];
     const audio = useRef<HTMLAudioElement | null>(null);
     const [playing, setPlaying] = useState(false);
     const [started, setStarted] = useState(false);
@@ -170,8 +172,8 @@ export function Marathon({ onExit }: { onExit: () => void }) {
     let ui = 0;
     for (let i = 0; i < MARATHON.units.length; i += 1) if (t >= MARATHON.units[i].start) ui = i;
     const u = MARATHON.units[ui];
-    const talk = u ? (u.parts.find((p) => p.kind === 'talk') as any) : null;
-    const drillPart = u ? (u.parts.find((p) => p.kind === 'drill') as any) : null;
+    const talk = u ? (u.parts.find((p: any) => p.kind === 'talk') as any) : null;
+    const drillPart = u ? (u.parts.find((p: any) => p.kind === 'drill') as any) : null;
     const inTalk = !!(talk && t < talk.start + talk.duration);
     const part = inTalk ? talk : drillPart;
 
@@ -220,6 +222,24 @@ export function Marathon({ onExit }: { onExit: () => void }) {
                 <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
                 <h2 className="fm-screenh">الماراثون · الوحدة {fmt(ui + 1)} من {fmt(MARATHON.units.length)}</h2>
             </div>
+            <div className="fm-grades">
+                {(['A1', 'A2'] as const).map((k) => (
+                    <button
+                        key={k}
+                        type="button"
+                        className={'fm-segbtn' + (lvl === k ? ' fm-segbtn-on' : '')}
+                        onClick={() => {
+                            const a = audio.current;
+                            if (a) a.pause();
+                            setLvl(k);
+                            setT(0);
+                            setPlaying(false);
+                        }}
+                    >
+                        {k === 'A1' ? 'مستوى A1' : 'مستوى A2'}
+                    </button>
+                ))}
+            </div>
             <div className="fm-body">
                 <div className="fm-lbar fm-lbar2"><i style={{ width: pct + '%' }} /></div>
                 <p className="fm-dim fm-small">
@@ -260,7 +280,7 @@ export function Marathon({ onExit }: { onExit: () => void }) {
 
                 <audio
                     ref={audio}
-                    src={marathonUrl()}
+                    src={marathonUrl(level)}
                     preload="metadata"
                     onPlay={() => setPlaying(true)}
                     onPause={() => setPlaying(false)}
