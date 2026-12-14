@@ -39,3 +39,7 @@ them. If a native ear goes over the app, these come first.
 U3's single-word glosses are in the same state, waiting for a listening pass:
 
 U3G-5, U3G-6, U3G-7, U3G-8, U3G-9, U3G-10, U3G-11, U3G-12, U3G-13, U3G-14, U3G-16, U3G-17, U3G-18, U3G-19, U3G-20
+
+U4:
+
+U4G-1, U4G-2, U4G-3, U4G-4, U4G-5, U4G-6, U4G-7, U4G-8, U4G-9, U4G-10, U4G-11, U4G-12, U4G-13, U4G-14, U4G-15, U4G-17, U4G-18, U4G-19, U4G-20, U4G-21, U4G-22, U4G-23
