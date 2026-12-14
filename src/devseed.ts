@@ -11,10 +11,10 @@ import { Progress, dayKey, today } from './progress';
 import { buildLessons } from './Lesson';
 import { D } from './data';
 
-const SEED_ON = true;
+const SEED_ON = false;
 // The preview runs the app inside a frame whose URL cannot carry a query, so a
 // throwaway build names the state here instead.
-const SEED_STATE: SeedState | null = 'a2list';
+const SEED_STATE: SeedState | null = null;
 
 export type SeedState = 'b1u2list' | 'b1u2words' | 'b1u2talk' | 'b1u2exam' | 'b1u2drill' | 'b1u2grammar' | 'b1' | 'b1list' | 'b1words' | 'b1talk' | 'b1exam' | 'b1drill' | 'b1return' | 'b1grammar' | 'b1marathon' | 'b1u3list' | 'b1u3words' | 'b1u3talk' | 'b1u3exam' | 'b1u3drill' | 'b1u3grammar' | 'b1u4list' | 'b1u4words' | 'b1u4talk' | 'b1u4exam' | 'b1u4drill' | 'b1u4grammar' | 'b1u5list' | 'b1u5words' | 'b1u5talk' | 'b1u5exam' | 'b1u5drill' | 'b1u5grammar' | 'b1u6list' | 'b1u6words' | 'b1u6talk' | 'b1u6exam' | 'b1u6drill' | 'b1u6grammar' | 'b1u7list' | 'b1u7words' | 'b1u7talk' | 'b1u7exam' | 'b1u7drill' | 'b1u7grammar' | 'b1u8list' | 'b1u8words' | 'b1u8talk' | 'b1u8exam' | 'b1u8drill' | 'b1u8grammar' | 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam' | 'u5drill' | 'u6' | 'u6list' | 'u6talk' | 'u6exam' | 'u6drill' | 'u7drill' | 'u7' | 'u7list' | 'u7talk' | 'u7exam' | 'u8list' | 'u8talk' | 'u8exam' | 'u8drill';
 
