@@ -1,0 +1,450 @@
+{
+ "unit": "U2",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/U2-1-slow.mp3",
+   "text": "mother",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-1-natural.mp3",
+   "text": "mother",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-2-slow.mp3",
+   "text": "father",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-2-natural.mp3",
+   "text": "father",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-3-slow.mp3",
+   "text": "sister",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-3-natural.mp3",
+   "text": "sister",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-4-slow.mp3",
+   "text": "brother",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-4-natural.mp3",
+   "text": "brother",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-5-slow.mp3",
+   "text": "son",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-5-natural.mp3",
+   "text": "son",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-6-slow.mp3",
+   "text": "daughter",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-6-natural.mp3",
+   "text": "daughter",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-7-slow.mp3",
+   "text": "wife",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-7-natural.mp3",
+   "text": "wife",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-8-slow.mp3",
+   "text": "husband",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-8-natural.mp3",
+   "text": "husband",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-9-slow.mp3",
+   "text": "uncle",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-9-natural.mp3",
+   "text": "uncle",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-10-slow.mp3",
+   "text": "aunt",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-10-natural.mp3",
+   "text": "aunt",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-11-slow.mp3",
+   "text": "grandfather",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-11-natural.mp3",
+   "text": "grandfather",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-12-slow.mp3",
+   "text": "grandmother",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-12-natural.mp3",
+   "text": "grandmother",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-13-slow.mp3",
+   "text": "cousin",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-13-natural.mp3",
+   "text": "cousin",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-14-slow.mp3",
+   "text": "child",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-14-natural.mp3",
+   "text": "child",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-15-slow.mp3",
+   "text": "children",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-15-natural.mp3",
+   "text": "children",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-16-slow.mp3",
+   "text": "parents",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-16-natural.mp3",
+   "text": "parents",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-17-slow.mp3",
+   "text": "siblings",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-17-natural.mp3",
+   "text": "siblings",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-18-slow.mp3",
+   "text": "family",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-18-natural.mp3",
+   "text": "family",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-19-slow.mp3",
+   "text": "how old",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-19-natural.mp3",
+   "text": "how old",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U2-20-slow.mp3",
+   "text": "birthday",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U2-20-natural.mp3",
+   "text": "birthday",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/U2G-1-gloss.mp3",
+   "text": "أم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-2-gloss.mp3",
+   "text": "أب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-3-gloss.mp3",
+   "text": "أخت",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-4-gloss.mp3",
+   "text": "أخ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-5-gloss.mp3",
+   "text": "ابن",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-6-gloss.mp3",
+   "text": "ابنة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-7-gloss.mp3",
+   "text": "زوجة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-8-gloss.mp3",
+   "text": "زوج",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-9-gloss.mp3",
+   "text": "عم أو خال",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-10-gloss.mp3",
+   "text": "عمة أو خالة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-11-gloss.mp3",
+   "text": "جد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-12-gloss.mp3",
+   "text": "جدة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-13-gloss.mp3",
+   "text": "ابن العم أو الخال",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-14-gloss.mp3",
+   "text": "طفل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-15-gloss.mp3",
+   "text": "أطفال",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-16-gloss.mp3",
+   "text": "الوالدان",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-17-gloss.mp3",
+   "text": "الإخوة والأخوات",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-18-gloss.mp3",
+   "text": "عائلة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-19-gloss.mp3",
+   "text": "كم عمر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U2G-20-gloss.mp3",
+   "text": "عيد ميلاد",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/U2S-1-sentence.mp3",
+   "text": "His mother is a teacher.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-2-sentence.mp3",
+   "text": "My father works in a bank.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-3-sentence.mp3",
+   "text": "My sister is two years younger than me.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-4-sentence.mp3",
+   "text": "Her brother shares a room with her.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-5-sentence.mp3",
+   "text": "My son is five years old.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-6-sentence.mp3",
+   "text": "Their daughter is at school.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-7-sentence.mp3",
+   "text": "My wife is from Italy.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-8-sentence.mp3",
+   "text": "My husband cooks very well.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-9-sentence.mp3",
+   "text": "His uncle lives in Alexandria.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-10-sentence.mp3",
+   "text": "My aunt has three children.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-11-sentence.mp3",
+   "text": "Her grandfather is eighty.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-12-sentence.mp3",
+   "text": "My grandmother lives with us.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-13-sentence.mp3",
+   "text": "His cousin is a doctor.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-14-sentence.mp3",
+   "text": "My child is three years old.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-15-sentence.mp3",
+   "text": "They have two children.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-16-sentence.mp3",
+   "text": "Her parents live in Cairo.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-17-sentence.mp3",
+   "text": "Do you have siblings?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-18-sentence.mp3",
+   "text": "This is my family.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-19-sentence.mp3",
+   "text": "How old are you?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U2S-20-sentence.mp3",
+   "text": "Happy birthday!",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": []
+}
