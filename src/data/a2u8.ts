@@ -48,3 +48,30 @@ export const A2U8: any[] = [
     { "id": "A2U8-43", "unit": "A2U8", "en": "gym", "ar": "صالة رياضة", "pos": "اسم", "ex_en": "The gym class is weekly.", "ex_ar": "درس الصالة الرياضية أسبوعي.", "text": "D67", "group": "المواعيد الشخصية", "src": "added", "section": "A2U8S2" },
     { "id": "A2U8-44", "unit": "A2U8", "en": "weekly", "ar": "أسبوعي", "pos": "صفة", "ex_en": "I have a weekly class.", "ex_ar": "لديّ درس أسبوعي.", "text": "D67", "group": "المواعيد الشخصية", "src": "added", "section": "A2U8S2" }
 ];
+
+export const A2U8_PATTERNS = [
+    { "id": "A2U8-P1", "unit": "A2U8", "en": "I would like to arrange an appointment.", "ar": "أريد أن أرتّب موعدًا.", "when_ar": "تحجز موعدًا بالهاتف", "src": "added" },
+    { "id": "A2U8-P2", "unit": "A2U8", "en": "Are you free on Tuesday?", "ar": "هل أنت متفرّغ الثلاثاء؟", "when_ar": "تسأل عن يوم يناسب شخصًا", "src": "added" },
+    { "id": "A2U8-P3", "unit": "A2U8", "en": "Can you spare an hour on Thursday?", "ar": "هل يمكنك أن تتيح ساعة الخميس؟", "when_ar": "تطلب وقتًا محددًا", "src": "added" },
+    { "id": "A2U8-P4", "unit": "A2U8", "en": "Thursday at noon is free.", "ar": "الخميس عند الظهر متاح.", "when_ar": "تعرض موعدًا متاحًا", "src": "added" },
+    { "id": "A2U8-P5", "unit": "A2U8", "en": "Please remind me the day before.", "ar": "من فضلك ذكّرني قبل الموعد بيوم.", "when_ar": "تطلب تذكيرًا", "src": "added" },
+    { "id": "A2U8-P6", "unit": "A2U8", "en": "Can you postpone it to Friday?", "ar": "هل يمكنك تأجيله إلى الجمعة؟", "when_ar": "تؤجّل موعدًا", "src": "added" },
+    { "id": "A2U8-P7", "unit": "A2U8", "en": "I need to reschedule the interview.", "ar": "أحتاج أن أعيد تحديد موعد المقابلة.", "when_ar": "تغيّر موعدًا قائمًا", "src": "added" },
+    { "id": "A2U8-P8", "unit": "A2U8", "en": "The two appointments clash.", "ar": "الموعدان يتعارضان.", "when_ar": "تشرح تعارضًا في الجدول", "src": "added" },
+    { "id": "A2U8-P9", "unit": "A2U8", "en": "My sister's wedding is on Saturday.", "ar": "زفاف أختي يوم السبت.", "when_ar": "تخبر بموعد مناسبة", "src": "added" },
+    { "id": "A2U8-P10", "unit": "A2U8", "en": "I am meeting the dentist at six.", "ar": "أقابل طبيب الأسنان في السادسة.", "when_ar": "تخبر بموعد متفق عليه", "src": "added" }
+];
+
+export const A2U8_UNIT = {
+    "id": "A2U8",
+    "level": "A2",
+    "title_ar": "الأسبوع القادم",
+    "title_en": "Next week",
+    "goal_ar": "ترتّب موعدًا، وتغيّر موعدًا، وتحكي أسبوعك القادم بلغة واضحة.",
+    "book_ref": "",
+    "vocab_ids": A2U8.map((w) => w.id),
+    "sections": [
+        { "id": "A2U8S1", "title_ar": "الخطة والموعد", "vocab_ids": A2U8.slice(0, 22).map((w) => w.id) },
+        { "id": "A2U8S2", "title_ar": "المناسبات والزيارات", "vocab_ids": A2U8.slice(22).map((w) => w.id) }
+    ]
+};

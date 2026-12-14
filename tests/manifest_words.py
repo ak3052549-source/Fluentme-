@@ -22,7 +22,7 @@ import csv, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
 
-FILES = ['topics.ts'] + ['u%d.ts' % i for i in range(1, 10)] + ['a2u%d.ts' % i for i in range(1, 5)]
+FILES = ['topics.ts'] + ['u%d.ts' % i for i in range(1, 10)] + ['a2u%d.ts' % i for i in range(1, 9)]
 
 
 def load_first_array(path):

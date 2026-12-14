@@ -18,7 +18,7 @@ import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
 
-FILES = ['topics.ts'] + ['u%d.ts' % i for i in range(1, 10)] + ['a2u%d.ts' % i for i in range(1, 5)]
+FILES = ['topics.ts'] + ['u%d.ts' % i for i in range(1, 10)] + ['a2u%d.ts' % i for i in range(1, 9)]
 
 # A headword is voiceable when it is English letters, spaces and the marks that
 # appear inside a word. A slash, a bracket or a digit is a note to the reader,

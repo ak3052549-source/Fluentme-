@@ -1107,9 +1107,33 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "How long did the repair man work?", options: ["a whole hour", "ten minutes", "two hours", "all night"], answer: 0, why: "\"He worked for a whole hour.\"" },
         { q: "Why did the neighbour walk this morning?", options: ["she did not catch the bus", "the bus was full", "she wanted to walk", "the metro was closed"], answer: 0, why: "\"I did not catch the bus this morning, so I walked instead.\"" },
     ],
+    D66: [
+        { q: "What does the man want to arrange?", options: ["an appointment with the dentist", "a haircut", "an interview", "a flight"], answer: 0, why: "\"I would like to arrange an appointment with the dentist.\"" },
+        { q: "Why can he not come on Tuesday?", options: ["Tuesday is a weekday and he is at work", "he is away on holiday", "the dentist is closed", "he has an interview"], answer: 0, why: "\"Tuesday is a weekday, so I am at work.\"" },
+        { q: "What time is the appointment?", options: ["six", "five", "noon", "nine"], answer: 0, why: "\"Yes, at six sharp.\"" },
+        { q: "How much does it cost?", options: ["fifty dollars", "fifteen dollars", "twelve dollars", "five dollars"], answer: 0, why: "\"Fifty dollars.\"" },
+        { q: "How will he pay?", options: ["at the desk on the day", "in advance", "by voicemail", "he will not pay"], answer: 0, why: "\"No, I will pay at the desk.\"" },
+    ],
+    D67: [
+        { q: "Which day is free at the dentist?", options: ["Thursday at noon", "Tuesday morning", "Monday at nine", "Friday afternoon"], answer: 0, why: "\"Tuesday is full, but Thursday at noon is free.\"" },
+        { q: "What will the assistant send him?", options: ["a voicemail reminder", "a new calendar", "a ticket", "a message to his aunt"], answer: 0, why: "\"I will leave a voicemail to remind you\"" },
+        { q: "Which of the two will he attend?", options: ["the wedding", "the concert", "both of them", "neither of them"], answer: 0, why: "\"I will accept the invitation and refuse the concert ticket\"" },
+        { q: "What happens to the haircut?", options: ["it moves to Friday", "it is cancelled", "it stays on Tuesday", "it moves to Sunday"], answer: 0, why: "\"Do you want me to postpone the haircut to the Friday?\"" },
+        { q: "When is the interview?", options: ["nine sharp on Monday", "noon on Thursday", "six on Tuesday", "four on Sunday"], answer: 0, why: "\"The interview is at nine sharp on Monday\"" },
+    ],
+    D68: [
+        { q: "When is the dentist appointment?", options: ["Thursday at noon", "Friday at six", "Monday at nine", "Saturday at five"], answer: 0, why: "\"Yes, on Thursday at noon\"" },
+        { q: "Who will host the wedding?", options: ["his aunt", "his sister", "Omar", "the clinic"], answer: 0, why: "\"My aunt will host it\"" },
+        { q: "What time does the ceremony start?", options: ["five sharp", "six sharp", "nine sharp", "noon"], answer: 0, why: "\"the ceremony starts at five sharp.\"" },
+        { q: "Why did he refuse the concert ticket?", options: ["it clashes with the wedding", "it is too expensive", "he is abroad", "the venue is far"], answer: 0, why: "\"I decided to refuse the ticket, because it clashes with the wedding.\"" },
+        { q: "Who will get the ticket instead?", options: ["Omar", "his aunt", "his sister", "the dentist"], answer: 0, why: "\"I will leave a voicemail and offer the ticket to Omar.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
+    D66: { a: 'أنت', b: 'موظف الاستقبال في العيادة' },
+    D67: { a: 'أنت', b: 'مساعدك' },
+    D68: { a: 'أنت', b: 'صديقك' },
     D63: { a: 'أنت', b: 'صديقك' },
     D64: { a: 'أنت', b: 'صديقك' },
     D65: { a: 'أنت', b: 'جارك' },
