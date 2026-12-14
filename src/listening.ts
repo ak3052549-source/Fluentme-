@@ -11,14 +11,14 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What did she write back to him?", options: ["that she would take the shift until March", "that she would leave at once", "that she wanted more money", "that she would not answer"], answer: 0, why: "\"I said I would take the shift until March.\"" },
     ],
     D94: [
-        { q: "What did the neighbour say about the damp?", options: ["it came from her side", "it came from his side", "it came from the roof", "it had just appeared on the ceiling"], answer: 0, why: "\"He declared that the damp came from our side.\"" },
-        { q: "What had her father done years ago?", options: ["fixed the wall himself", "painted the wall", "built the wall", "sold the flat"], answer: 0, why: "\"That my father had fixed it himself years ago.\"" },
-        { q: "What did the neighbour say after she told him the truth?", options: ["that it did not change anything", "that he was angry", "that he wanted the money back", "that he would move out"], answer: 0, why: "\"Then he said it did not change anything.\"" },
+        { q: "What did the neighbour say about the damp?", options: ["it came from his side", "it came from the kitchen wall", "it came from the roof", "it had just appeared on the ceiling"], answer: 0, why: "\"He declared that the damp came from our side.\"" },
+        { q: "What had his father done years ago?", options: ["fixed the wall himself", "painted the wall", "built the wall", "sold the flat"], answer: 0, why: "\"That my father had fixed it himself years ago.\"" },
+        { q: "What did the neighbour say after he told him the truth?", options: ["that it did not change anything", "that he was angry", "that he wanted the money back", "that he would move out"], answer: 0, why: "\"Then he said it did not change anything.\"" },
     ],
     D95: [
         { q: "What did the two samples prove?", options: ["that the factory was the cause", "that the water was clean", "that the river had moved", "that the fish had gone"], answer: 0, why: "\"Two samples, one upstream and one down.\"" },
         { q: "Why was the fisherman uncomfortable?", options: ["he was unable to sell his boat", "he had lost his nets", "he did not want to be filmed", "he had sold his boat already"], answer: 0, why: "\"He said he was unable to sell his boat.\"" },
-        { q: "What did her cousin say about the street?", options: ["that it was private, so nobody would film it", "that it was too noisy", "that it was famous", "that it was empty"], answer: 0, why: "\"He said the street was private, so nobody would film it.\"" },
+        { q: "What did his cousin say about the street?", options: ["that it was private, so nobody would film it", "that it was too noisy", "that it was famous", "that it was empty"], answer: 0, why: "\"He said the street was private, so nobody would film it.\"" },
     ],
 
     D1: [
