@@ -15,6 +15,9 @@ import D83Src from './assets/listen/D83.mp3';
 import D84Src from './assets/listen/D84.mp3';
 import D85Src from './assets/listen/D85.mp3';
 import D86Src from './assets/listen/D86.mp3';
+import D87Src from './assets/listen/D87.mp3';
+import D88Src from './assets/listen/D88.mp3';
+import D89Src from './assets/listen/D89.mp3';
 import D69Src from './assets/listen/D69.mp3';
 import D70Src from './assets/listen/D70.mp3';
 import D71Src from './assets/listen/D71.mp3';
@@ -174,6 +177,9 @@ export const DLG_AUDIO: Record<string, string> = {
     D84: D84Src,
     D85: D85Src,
     D86: D86Src,
+    D87: D87Src,
+    D88: D88Src,
+    D89: D89Src,
 };
 
 export const DLG_TIMING: Record<string, { duration: number; lines: { i: number; who: string; start: number }[] }> = {
