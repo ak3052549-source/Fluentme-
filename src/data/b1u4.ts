@@ -490,7 +490,7 @@ export const B1U4_PATTERNS = [
         "frame": "I have been + -ing + since.",
         "en": "I have been waiting since seven.",
         "ar": "أنتظر منذ السابعة.",
-        "when_ar": "ماضٍ مستمر مستمر إلى الآن",
+        "when_ar": "المضارع التام المستمر إلى الآن",
         "src": "added"
     },
     {
@@ -571,7 +571,7 @@ export const B1U4_PATTERNS = [
         "frame": "The bus has been running late all week.",
         "en": "The bus has been running late all week.",
         "ar": "الأتوبيس متأخر طوال الأسبوع.",
-        "when_ar": "ماضٍ مستمر مستمر مع all week",
+        "when_ar": "المضارع التام المستمر مع all week",
         "src": "added"
     }
 ];

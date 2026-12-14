@@ -2024,7 +2024,7 @@ export const CORE: any = {
                         "They"
                     ],
                     "answer": 0,
-                    "why": "sister أنثى، فنستخدم She."
+                    "why": "الجملة تحتاج ضمير فاعل مفرد يعود على شخص، وهو She."
                 },
                 {
                     "kind": "choice",

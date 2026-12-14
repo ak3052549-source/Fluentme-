@@ -77,7 +77,7 @@ export const A2U1_GRAMMAR: any[] = [
         "unit": "A2U1",
         "block": "B",
         "family": "G1",
-        "title_ar": "الضمائر الانعكاسية: myself و yourself",
+        "title_ar": "الضمائر الانعكاسية: myself و yourself و herself",
         "title_en": "reflexive pronouns",
         "book_ref": "",
         "rule_ar": "نستخدم الضمير الانعكاسي حين يكون الفاعل والمفعول شخصًا واحدًا:\nI introduced myself.\nوبعد by تعني أنك فعلت الشيء وحدك بلا مساعدة:\nI did it by myself.\nولا نضيفها بعد فعل لا يحتاج مفعولًا، فنقول\nI woke up\nوليس\nI woke up myself.",
