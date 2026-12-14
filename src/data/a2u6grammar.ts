@@ -13,7 +13,7 @@ export const A2U6_GRAMMAR: any[] = [
         "title_ar": "حروف الجر للحركة: through و across و along",
         "title_en": "prepositions of movement",
         "book_ref": "",
-        "rule_ar": "حروف الجر للمكان تقول أين أنت، وحروف الحركة تقول من أين إلى أين تمشي. نقول go to the station و go into the tunnel و come out of the station. و through تعني داخل شيء ثم خارجه: through the tunnel. و across تعني على سطح تعبره: across the road. و along تعني بمحاذاة: along the street. و past تعني تمر بشيء وتتركه: past the roundabout. و over و under فوق وتحت.",
+        "rule_ar": "حروف الجر للمكان تقول أين أنت، وحروف الحركة تقول من أين إلى أين تمشي. نقول\ngo to the station\nو\ngo into the tunnel\nو\ncome out of the station.\nو through تعني داخل شيء ثم خارجه:\nthrough the tunnel.\nو across تعني على سطح تعبره:\nacross the road.\nو along تعني بمحاذاة:\nalong the street.\nو past تعني تمر بشيء وتتركه:\npast the roundabout.\nو over و under فوق وتحت.",
         "forms": [
             { "label": "إلى داخل", "example": "Go into the station. / Come out of the tunnel." },
             { "label": "عبر", "example": "Walk through the tunnel. / Cross across the road." },
@@ -21,7 +21,7 @@ export const A2U6_GRAMMAR: any[] = [
             { "label": "بعد شيء", "example": "Go past the roundabout. / The bank is past the square." },
             { "label": "فوق وتحت", "example": "The bus goes over the bridge. / The metro goes under it." }
         ],
-        "common_mistake_ar": "الخطأ|Go across the tunnel.\nالصواب|Go through the tunnel.",
+        "common_mistake_ar": "الخطأ|\nGo across the tunnel.\nالصواب|\nGo through the tunnel.\n",
         "example": "Go through the tunnel and along the street. / The bus goes over the bridge. / Walk past the roundabout.",
         "examples": [
             "Go through the tunnel and along the street.",
@@ -65,7 +65,7 @@ export const A2U6_GRAMMAR: any[] = [
                 "q": "Come ___ of the station and turn left.",
                 "options": ["out", "over", "along", "past"],
                 "answer": 0,
-                "why": "الخروج من المحطة: out of."
+                "why": "الخروج من المحطة:\nout of."
             },
             {
                 "kind": "say",
@@ -86,14 +86,14 @@ export const A2U6_GRAMMAR: any[] = [
         "title_ar": "when و before و after: الجملة الزمنية",
         "title_en": "when, before and after",
         "book_ref": "",
-        "rule_ar": "الجملة الزمنية تقول متى يحدث الشيء: when تحدد الوقت، و before تعني قبل، و after تعني بعد. وبعد when و before و after يأتي فعل في المضارع حتى لو كان الكلام عن الغد: When I arrive, I will call you، ولا نقول When I will arrive. ويمكن أن يأتي بعدها اسم فقط: before lunch و after work.",
+        "rule_ar": "الجملة الزمنية تقول متى يحدث الشيء: when تحدد الوقت، و before تعني قبل، و after تعني بعد. وبعد when و before و after يأتي فعل في المضارع حتى لو كان الكلام عن الغد:\nWhen I arrive\n,\nI will call you\n، ولا نقول\nWhen I will arrive.\nويمكن أن يأتي بعدها اسم فقط:\nbefore lunch\nو\nafter work.",
         "forms": [
             { "label": "when", "example": "When you arrive, call me. / When I am late, I take the metro." },
             { "label": "before", "example": "Call me before you leave. / before lunch" },
             { "label": "after", "example": "After I eat, I go back to work. / after work" },
             { "label": "مع اسم فقط", "example": "before the meeting / after the film" }
         ],
-        "common_mistake_ar": "الخطأ|When I will arrive, I will call you.\nالصواب|When I arrive, I will call you.",
+        "common_mistake_ar": "الخطأ|\nWhen I will arrive, I will call you.\nالصواب|\nWhen I arrive, I will call you.\n",
         "example": "When you reach the square, turn left. / Call me before you leave. / After work, I go home.",
         "examples": [
             "When you reach the square, turn left.",
@@ -147,7 +147,7 @@ export const A2U6_GRAMMAR: any[] = [
                 "Along"
             ],
                 "answer": 0,
-                "why": "بعد العمل: After work."
+                "why": "بعد العمل:\nAfter work."
             },
             {
                 "kind": "say",

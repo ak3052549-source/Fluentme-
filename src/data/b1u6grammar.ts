@@ -11,7 +11,7 @@ export const B1U6_GRAMMAR: any[] = [
         "title_ar": "الصفة بـ -ed والصفة بـ -ing",
         "title_en": "adjectives ending in -ed and -ing",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "الصفة التي تنتهي بـ -ed تصف من يشعر: I was annoyed. والصفة التي تنتهي بـ -ing تصف الشيء الذي جعل الشخص يشعر بذلك: The noise was annoying. الشخص يشعر، والشيء يُشعِر. ولا نقول I was annoying إن أردنا أنفسنا منزعجين، لأنها تعني أننا نُزعج الآخرين.",
+        "rule_ar": "الصفة التي تنتهي بـ -ed تصف من يشعر:\nI was annoyed.\nوالصفة التي تنتهي بـ -ing تصف الشيء الذي جعل الشخص يشعر بذلك:\nThe noise was annoying.\nالشخص يشعر، والشيء يُشعِر. ولا نقول\nI was annoying\nإن أردنا أنفسنا منزعجين، لأنها تعني أننا نُزعج الآخرين.",
         "forms": [
             {
                 "label": "من يشعر (‑ed)",
@@ -26,7 +26,7 @@ export const B1U6_GRAMMAR: any[] = [
                 "example": "She was disappointed. The result was disappointing."
             }
         ],
-        "common_mistake_ar": "الخطأ|I was frightening when the alarm went off.\nالصواب|I was frightened when the alarm went off.",
+        "common_mistake_ar": "الخطأ|\nI was frightening when the alarm went off.\nالصواب|\nI was frightened when the alarm went off.\n",
         "example": "I was frightened when the alarm went off. / The alarm was frightening. / She was disappointed. The result was disappointing.",
         "examples": [
             "I was frightened when the alarm went off.",
@@ -110,7 +110,7 @@ export const B1U6_GRAMMAR: any[] = [
         "title_ar": "so و such: شدة الصفة",
         "title_en": "so and such",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "نستخدم so مع الصفة وحدها: The timetable is so confusing. ونستخدم such مع الاسم: It was such a confusing timetable. فإذا جاء بعد الفراغ اسم مفرد نضع such a، وإذا جاءت صفة وحدها نضع so. ويمكن أن نكمل بـ that: He was so annoyed that he left.",
+        "rule_ar": "نستخدم so مع الصفة وحدها:\nThe timetable is so confusing.\nونستخدم such مع الاسم:\nIt was such a confusing timetable.\nفإذا جاء بعد الفراغ اسم مفرد نضع\nsuch a\n، وإذا جاءت صفة وحدها نضع so. ويمكن أن نكمل بـ that:\nHe was so annoyed that he left.",
         "forms": [
             {
                 "label": "so + صفة",
@@ -125,7 +125,7 @@ export const B1U6_GRAMMAR: any[] = [
                 "example": "He was so annoyed that he left."
             }
         ],
-        "common_mistake_ar": "الخطأ|It was so confusing timetable.\nالصواب|It was such a confusing timetable.",
+        "common_mistake_ar": "الخطأ|\nIt was so confusing timetable.\nالصواب|\nIt was such a confusing timetable.\n",
         "example": "The timetable is so confusing. / It was such a confusing timetable. / He was so annoyed that he left.",
         "examples": [
             "The timetable is so confusing.",
@@ -155,7 +155,7 @@ export const B1U6_GRAMMAR: any[] = [
                     "so a"
                 ],
                 "answer": 0,
-                "why": "بعد الفراغ اسم مفرد، فنستخدم such a."
+                "why": "بعد الفراغ اسم مفرد، فنستخدم\nsuch a."
             },
             {
                 "kind": "fix",
@@ -163,7 +163,7 @@ export const B1U6_GRAMMAR: any[] = [
                 "accept": [
                     "It was such a confusing timetable."
                 ],
-                "why": "so لا تأتي قبل اسم، ومع الاسم المفرد نقول such a."
+                "why": "so لا تأتي قبل اسم، ومع الاسم المفرد نقول\nsuch a."
             },
             {
                 "kind": "order",
@@ -176,7 +176,7 @@ export const B1U6_GRAMMAR: any[] = [
                     "timetable"
                 ],
                 "answer": "It was such a confusing timetable.",
-                "why": "such a قبل الاسم."
+                "why": "such a\nقبل الاسم."
             },
             {
                 "kind": "choice",
@@ -188,7 +188,7 @@ export const B1U6_GRAMMAR: any[] = [
                     "so much"
                 ],
                 "answer": 0,
-                "why": "صفة وحدها بعد الفراغ، ثم that: so annoyed that."
+                "why": "صفة وحدها بعد الفراغ، ثم that:\nso annoyed that."
             },
             {
                 "kind": "say",
@@ -197,7 +197,7 @@ export const B1U6_GRAMMAR: any[] = [
                     "The timetable is so annoying. It is such an annoying timetable.",
                     "The timetable is so annoying."
                 ],
-                "why": "so مع الصفة، و such a مع الاسم."
+                "why": "so مع الصفة، و\nsuch a\nمع الاسم."
             }
         ]
     }

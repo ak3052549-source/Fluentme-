@@ -13,14 +13,14 @@ export const A2U7_GRAMMAR: any[] = [
         "title_ar": "الماضي المستمر: ما كنت أفعله",
         "title_en": "the past continuous",
         "book_ref": "",
-        "rule_ar": "الماضي المستمر يصف شيئًا كان جاريًا في وقت مضى: I was cooking. يُبنى من was أو were ثم الفعل مع ing، ويُستخدم حين يقطع حدث قصير ما كنت تفعله: I was cooking when the phone rang. والنفي: I was not cooking. والسؤال: Were you cooking?",
+        "rule_ar": "الماضي المستمر يصف شيئًا كان جاريًا في وقت مضى:\nI was cooking.\nيُبنى من was أو were ثم الفعل مع ing، ويُستخدم حين يقطع حدث قصير ما كنت تفعله:\nI was cooking when the phone rang.\nوالنفي:\nI was not cooking.\nوالسؤال:\nWere you cooking?",
         "forms": [
             { "label": "مثبت", "example": "I was cooking. / They were waiting outside." },
             { "label": "نفي", "example": "I was not cooking. / We were not asleep." },
             { "label": "سؤال", "example": "Were you cooking? / Was she awake?" },
             { "label": "مع when", "example": "I was cooking when the phone rang." }
         ],
-        "common_mistake_ar": "الخطأ|I was cook when the phone rang.\nالصواب|I was cooking when the phone rang.",
+        "common_mistake_ar": "الخطأ|\nI was cook when the phone rang.\nالصواب|\nI was cooking when the phone rang.\n",
         "example": "I was cooking when the phone rang. / They were waiting outside. / Was she awake at midnight?",
         "examples": [
             "I was cooking when the phone rang.",
@@ -80,14 +80,14 @@ export const A2U7_GRAMMAR: any[] = [
         "title_ar": "الماضي البسيط أم المستمر: while و when",
         "title_en": "past simple against past continuous",
         "book_ref": "",
-        "rule_ar": "الحدث الطويل الذي كان جاريًا يأخذ الماضي المستمر، والحدث القصير الذي قطعه يأخذ الماضي البسيط: I was cooking when the phone rang. ومع while نستخدم عادةً الماضي المستمر: While I was cooking, the phone rang. ومع when نستخدم الماضي البسيط للحدث القصير: When the phone rang, I was cooking.",
+        "rule_ar": "الحدث الطويل الذي كان جاريًا يأخذ الماضي المستمر، والحدث القصير الذي قطعه يأخذ الماضي البسيط:\nI was cooking when the phone rang.\nومع while نستخدم عادةً الماضي المستمر:\nWhile I was cooking\n,\nthe phone rang.\nومع when نستخدم الماضي البسيط للحدث القصير:\nWhen the phone rang\n,\nI was cooking.",
         "forms": [
             { "label": "الحدث الطويل", "example": "I was cooking. / They were sleeping." },
             { "label": "الحدث القصير", "example": "The phone rang. / She knocked at the door." },
             { "label": "while", "example": "While I was cooking, the phone rang." },
             { "label": "when", "example": "When the phone rang, I was cooking." }
         ],
-        "common_mistake_ar": "الخطأ|While I cooked, the phone rang.\nالصواب|While I was cooking, the phone rang.",
+        "common_mistake_ar": "الخطأ|\nWhile I cooked, the phone rang.\nالصواب|\nWhile I was cooking, the phone rang.\n",
         "example": "While I was cooking, the phone rang. / When she arrived, we were eating. / I was asleep when he knocked.",
         "examples": [
             "While I was cooking, the phone rang.",
@@ -107,7 +107,7 @@ export const A2U7_GRAMMAR: any[] = [
                 "q": "When she arrived, we ___ dinner.",
                 "options": ["were eating", "ate", "eat", "are eating"],
                 "answer": 0,
-                "why": "الحدث الجاري وقت وصولها: were eating."
+                "why": "الحدث الجاري وقت وصولها:\nwere eating."
             },
             {
                 "kind": "fix",

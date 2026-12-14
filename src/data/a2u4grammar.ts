@@ -11,7 +11,7 @@ export const A2U4_GRAMMAR: any[] = [{
     "unit": "A2U4",
     "title_ar": "المضارع المستمر: ما يحدث الآن",
     "title_en": "Present continuous: happening now",
-    "rule_ar": "المضارع المستمر يُبنى من am أو is أو are ثم الفعل مع ing، ويصف ما يحدث الآن أو ترتيبًا مؤقتًا: I am staying in this hotel for two nights. والنفي: I am not staying tonight. والسؤال: Are you staying tonight?",
+    "rule_ar": "المضارع المستمر يُبنى من am أو is أو are ثم الفعل مع ing، ويصف ما يحدث الآن أو ترتيبًا مؤقتًا:\nI am staying in this hotel for two nights.\nوالنفي:\nI am not staying tonight.\nوالسؤال:\nAre you staying tonight?",
     "forms": [
         {
             "label": "إيجاب",
@@ -26,7 +26,7 @@ export const A2U4_GRAMMAR: any[] = [{
             "example": "Are you staying tonight?"
         }
     ],
-    "common_mistake_ar": "بعد am أو is أو are يأتي الفعل مع ing.\nالخطأ|I am stay in room twelve.\nالصواب|I am staying in room twelve.",
+    "common_mistake_ar": "بعد am أو is أو are يأتي الفعل مع ing.\nالخطأ|\nI am stay in room twelve.\nالصواب|\nI am staying in room twelve.\n",
     "example": "I am staying in this hotel for two nights, and my friend is waiting in the room.",
     "examples": [
         "I am staying for two nights.",
@@ -110,7 +110,7 @@ export const A2U4_GRAMMAR: any[] = [{
     "unit": "A2U4",
     "title_ar": "there is و there are",
     "title_en": "there is and there are",
-    "rule_ar": "there is مع المفرد وغير المعدود: There is a towel. There is a lot of luggage. و there are مع الجمع: There are two towels. والنفي: There isn't و There aren't. والسؤال: Is there...? و Are there...?",
+    "rule_ar": "there is\nمع المفرد وغير المعدود:\nThere is a towel.\nThere is a lot of luggage.\nو\nthere are\nمع الجمع:\nThere are two towels.\nوالنفي:\nThere isn't\nو\nThere aren't.\nوالسؤال:\nIs there.\n..? و\nAre there.\n..?",
     "forms": [
         {
             "label": "مفرد",
@@ -125,7 +125,7 @@ export const A2U4_GRAMMAR: any[] = [{
             "example": "Is there a garage?"
         }
     ],
-    "common_mistake_ar": "مع الجمع نستخدم there are.\nالخطأ|There is two towels in the room.\nالصواب|There are two towels in the room.",
+    "common_mistake_ar": "مع الجمع نستخدم\nthere are.\nالخطأ|\nThere is two towels in the room.\nالصواب|\nThere are two towels in the room.\n",
     "example": "There is a lot of luggage in the car, and there are two towels in the room.",
     "examples": [
         "There is a towel in the room.",
@@ -143,7 +143,7 @@ export const A2U4_GRAMMAR: any[] = [{
                 "They are"
             ],
             "answer": 0,
-            "why": "المفرد: There is."
+            "why": "المفرد:\nThere is."
         },
         {
             "kind": "choice",
@@ -155,7 +155,7 @@ export const A2U4_GRAMMAR: any[] = [{
                 "There be"
             ],
             "answer": 0,
-            "why": "الجمع: There are."
+            "why": "الجمع:\nThere are."
         },
         {
             "kind": "fix",
@@ -163,7 +163,7 @@ export const A2U4_GRAMMAR: any[] = [{
             "accept": [
                 "There are two towels in the room."
             ],
-            "why": "مع الجمع there are."
+            "why": "مع الجمع\nthere are."
         },
         {
             "kind": "order",
@@ -174,7 +174,7 @@ export const A2U4_GRAMMAR: any[] = [{
                 "garage"
             ],
             "answer": "There is a garage.",
-            "why": "There is ثم المفرد."
+            "why": "There is\nثم المفرد."
         },
         {
             "kind": "choice",
@@ -186,7 +186,7 @@ export const A2U4_GRAMMAR: any[] = [{
                 "Has there"
             ],
             "answer": 0,
-            "why": "luggage غير معدود: Is there."
+            "why": "luggage غير معدود:\nIs there."
         },
         {
             "kind": "say",

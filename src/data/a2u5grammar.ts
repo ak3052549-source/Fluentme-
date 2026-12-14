@@ -13,14 +13,14 @@ export const A2U5_GRAMMAR: any[] = [
         "title_ar": "المعدود وغير المعدود: much و many",
         "title_en": "countable and uncountable in negatives and questions",
         "book_ref": "",
-        "rule_ar": "الأسماء غير المعدودة مثل water و bread و rice و sugar لا تُجمع ولا نضع قبلها a، ونسأل عنها بـ How much. والأسماء المعدودة مثل egg و plate لها جمع، ونسأل عنها بـ How many. وفي النفي نقول I don't want much rice و I don't want many eggs. و How much وحدها تسأل عن السعر أيضًا: How much is the soup؟",
+        "rule_ar": "الأسماء غير المعدودة مثل water و bread و rice و sugar لا تُجمع ولا نضع قبلها a، ونسأل عنها بـ\nHow much.\nوالأسماء المعدودة مثل egg و plate لها جمع، ونسأل عنها بـ\nHow many.\nوفي النفي نقول\nI don't want much rice\nو\nI don't want many eggs.\nو\nHow much\nوحدها تسأل عن السعر أيضًا:\nHow much is the soup\n؟",
         "forms": [
             { "label": "غير معدود", "example": "How much water? / Not much. / I don't want much sugar." },
             { "label": "معدود", "example": "How many eggs? / Not many. / There aren't many plates." },
             { "label": "المثبت", "example": "I want a lot of rice. / There are a lot of eggs." },
             { "label": "السعر", "example": "How much is the soup? / How much are the eggs?" }
         ],
-        "common_mistake_ar": "الخطأ|How much eggs do you want?\nالصواب|How many eggs do you want?",
+        "common_mistake_ar": "الخطأ|\nHow much eggs do you want?\nالصواب|\nHow many eggs do you want?\n",
         "example": "How much water do you want? / How many eggs are there? / I don't want much sugar.",
         "examples": [
             "How much water do you want?",
@@ -33,14 +33,14 @@ export const A2U5_GRAMMAR: any[] = [
                 "q": "___ water do you want?",
                 "options": ["How much", "How many", "How long", "How often"],
                 "answer": 0,
-                "why": "water غير معدود، فنسأل عنه بـ How much."
+                "why": "water غير معدود، فنسأل عنه بـ\nHow much."
             },
             {
                 "kind": "choice",
                 "q": "How ___ eggs are there in the kitchen?",
                 "options": ["many", "much", "long", "old"],
                 "answer": 0,
-                "why": "eggs جمع معدود، فنسأل عنه بـ How many."
+                "why": "eggs جمع معدود، فنسأل عنه بـ\nHow many."
             },
             {
                 "kind": "fix",
@@ -59,7 +59,7 @@ export const A2U5_GRAMMAR: any[] = [
                 "q": "How ___ is the soup? Twelve pounds.",
                 "options": ["much", "many", "long", "far"],
                 "answer": 0,
-                "why": "السعر نسأل عنه بـ How much."
+                "why": "السعر نسأل عنه بـ\nHow much."
             },
             {
                 "kind": "say",
@@ -80,14 +80,14 @@ export const A2U5_GRAMMAR: any[] = [
         "title_ar": "some و any: العرض والطلب",
         "title_en": "some and any in offers and requests",
         "book_ref": "",
-        "rule_ar": "نستخدم some في العرض والطلب حين نتوقع أن الجواب نعم: Would you like some bread؟ و Can I have some water؟ ونستخدم any في النفي والسؤال الذي لا نعرف جوابه: I don't want any sugar. و Is there any ice؟ فالفرق ليس في الجملة بل في نيتك: some حين تريد أن يُقبل الطلب، و any حين تسأل ولا تدري.",
+        "rule_ar": "نستخدم some في العرض والطلب حين نتوقع أن الجواب نعم:\nWould you like some bread\n؟ و\nCan I have some water\n؟ ونستخدم any في النفي والسؤال الذي لا نعرف جوابه:\nI don't want any sugar.\nو\nIs there any ice\n؟ فالفرق ليس في الجملة بل في نيتك: some حين تريد أن يُقبل الطلب، و any حين تسأل ولا تدري.",
         "forms": [
             { "label": "عرض", "example": "Would you like some coffee? / Would you like some bread?" },
             { "label": "طلب", "example": "Can I have some water, please? / Could I have some sauce?" },
             { "label": "نفي", "example": "I don't want any sugar. / There isn't any ice." },
             { "label": "سؤال", "example": "Is there any milk? / Are there any nuts in this dish?" }
         ],
-        "common_mistake_ar": "الخطأ|I don't want some pepper.\nالصواب|I don't want any pepper.",
+        "common_mistake_ar": "الخطأ|\nI don't want some pepper.\nالصواب|\nI don't want any pepper.\n",
         "example": "Would you like some bread? / Can I have some water, please? / I don't want any sugar.",
         "examples": [
             "Would you like some bread?",
@@ -124,7 +124,7 @@ export const A2U5_GRAMMAR: any[] = [
                 "kind": "order",
                 "tokens": ["any", "nuts", "there", "the", "Are", "sauce", "?", "in"],
                 "answer": "Are there any nuts in the sauce?",
-                "why": "السؤال يبدأ بـ Are there ثم any ثم الاسم."
+                "why": "السؤال يبدأ بـ\nAre there\nثم any ثم الاسم."
             },
             {
                 "kind": "choice",

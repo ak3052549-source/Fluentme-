@@ -53,21 +53,32 @@ function segments(text: string): Seg[] {
     return out;
 }
 
+// A newline in a content string is a line break, not a space. The grammar cards
+// put an English example on its own line so it is not read as part of the Arabic
+// sentence around it, and a card that wants that writes \n where the break goes.
 export function Mixed({ text, className }: { text: string; className?: string }) {
     if (!text) return null;
-    const segs = segments(String(text));
-    const nodes = segs.map((s, n) =>
-        s.latin ? (
-            <bdi
-                key={n}
-                dir="ltr"
-                className={'fm-iso' + (oneWord(s.text) ? ' fm-iso-nw' : '')}
-            >
-                {s.text}
-            </bdi>
-        ) : (
-            <React.Fragment key={n}>{s.text}</React.Fragment>
-        )
-    );
+    const nodes: React.ReactNode[] = [];
+    String(text)
+        .split('\n')
+        .forEach((line, i) => {
+            if (i) nodes.push(<br key={'br' + i} />);
+            segments(line).forEach((s, n) => {
+                const key = i + ':' + n;
+                nodes.push(
+                    s.latin ? (
+                        <bdi
+                            key={key}
+                            dir="ltr"
+                            className={'fm-iso' + (oneWord(s.text) ? ' fm-iso-nw' : '')}
+                        >
+                            {s.text}
+                        </bdi>
+                    ) : (
+                        <React.Fragment key={key}>{s.text}</React.Fragment>
+                    )
+                );
+            });
+        });
     return className ? <span className={className}>{nodes}</span> : <>{nodes}</>;
 }

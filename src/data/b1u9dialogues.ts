@@ -55,7 +55,7 @@ export const B1U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is a strange way to find out.",
-                "ar": "هذه طريقة غريبة لتعرف."
+                "ar": "هذه طريقة غريبة لمعرفة ذلك."
             },
             {
                 "who": "A",
@@ -75,7 +75,7 @@ export const B1U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is a sudden change.",
-                "ar": "هذا تغير مفاجئ."
+                "ar": "هذا تغيّر مفاجئ."
             },
             {
                 "who": "A",
@@ -194,8 +194,8 @@ export const B1U9_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "What did he say?",
-                "ar": "وماذا قال؟"
+                "en": "And what did he say about it?",
+                "ar": "وماذا قال عن ذلك؟"
             },
             {
                 "who": "A",
@@ -633,7 +633,7 @@ export const B1U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "They did. Two samples, one upstream and one down.",
-                "ar": "أثبتوا. عينتان، واحدة في الأعلى وواحدة في الأسفل."
+                "ar": "أثبتوا. عينتان، واحدة من أعلى النهر وواحدة من أسفله."
             },
             {
                 "who": "B",
@@ -733,7 +733,7 @@ export const B1U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I think so. Their communication is simple. Nothing is rushed.",
-                "ar": "أظن ذلك. تواصلهم بسيط. لا شيء متعجل."
+                "ar": "أظن ذلك. تواصلهم بسيط. لا شيء فيه عجلة."
             },
             {
                 "who": "B",
@@ -842,8 +842,8 @@ export const B1U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "He is wrong. Nobody cares about private when there is a story.",
-                "ar": "هو مخطئ. لا أحد يهتم بالخاص حين تكون هناك قصة."
+                "en": "He is wrong. Nobody cares about private things when there is a story.",
+                "ar": "هو مخطئ. لا أحد يهتم بالأمور الخاصة حين تكون هناك قصة."
             },
             {
                 "who": "B",

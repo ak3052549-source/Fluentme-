@@ -14,14 +14,14 @@ export const A2U8_GRAMMAR: any[] = [
         "title_ar": "going to: الخطة التي قرّرتها",
         "title_en": "be going to: plans and intentions",
         "book_ref": "",
-        "rule_ar": "نستخدم going to للخطة التي قرّرتها قبل أن تتكلم، وللشيء الذي تراه واضحًا أمامك: I am going to book the ticket. ويُبنى من am أو is أو are ثم going to ثم المصدر. والنفي: I am not going to attend. والسؤال: Are you going to attend? ولا نستخدم will هنا، لأن will قرار اللحظة.",
+        "rule_ar": "نستخدم\ngoing to\nللخطة التي قرّرتها قبل أن تتكلم، وللشيء الذي تراه واضحًا أمامك:\nI am going to book the ticket.\nويُبنى من am أو is أو are ثم\ngoing to\nثم المصدر. والنفي:\nI am not going to attend.\nوالسؤال:\nAre you going to attend?\nولا نستخدم will هنا، لأن will قرار اللحظة.",
         "forms": [
             { "label": "مثبت", "example": "I am going to arrange an appointment." },
             { "label": "نفي", "example": "I am not going to attend the concert." },
             { "label": "سؤال", "example": "Are you going to accept the invitation?" },
             { "label": "مع الغائب", "example": "She is going to postpone the interview." }
         ],
-        "common_mistake_ar": "الخطأ|I going to book the ticket.\nالصواب|I am going to book the ticket.",
+        "common_mistake_ar": "الخطأ|\nI going to book the ticket.\nالصواب|\nI am going to book the ticket.\n",
         "example": "I am going to arrange an appointment. / We are not going to attend. / Is she going to accept?",
         "examples": [
             "I am going to arrange an appointment.",
@@ -34,7 +34,7 @@ export const A2U8_GRAMMAR: any[] = [
                 "q": "I ___ going to book the ticket tonight.",
                 "options": ["am", "is", "are", "be"],
                 "answer": 0,
-                "why": "مع I نستخدم am ثم going to ثم المصدر."
+                "why": "مع I نستخدم am ثم\ngoing to\nثم المصدر."
             },
             {
                 "kind": "choice",
@@ -47,13 +47,13 @@ export const A2U8_GRAMMAR: any[] = [
                 "kind": "fix",
                 "wrong": "I going to arrange an appointment.",
                 "accept": ["I am going to arrange an appointment."],
-                "why": "going to لا تأتي وحدها، بل تحتاج am أو is أو are قبلها."
+                "why": "going to\nلا تأتي وحدها، بل تحتاج am أو is أو are قبلها."
             },
             {
                 "kind": "order",
                 "tokens": ["I", "plan", "to", ".", "going", "am", "week", "my"],
                 "answer": "I am going to plan my week.",
-                "why": "الفاعل ثم am ثم going to ثم المصدر."
+                "why": "الفاعل ثم am ثم\ngoing to\nثم المصدر."
             },
             {
                 "kind": "choice",
@@ -81,14 +81,14 @@ export const A2U8_GRAMMAR: any[] = [
         "title_ar": "المضارع المستمر للموعد المتفق عليه",
         "title_en": "present continuous for future arrangements",
         "book_ref": "",
-        "rule_ar": "المضارع المستمر يصف موعدًا اتُّفق عليه مع شخص آخر في وقت محدد: I am meeting the dentist at six. الفرق أنه ليس خطة في رأسك وحدك، بل شيء ثبت في التقويم. ويُبنى من am أو is أو are ثم الفعل مع ing، ويأتي معه وقت أو يوم: on Tuesday, at noon. وللخطة وحدها نستخدم going to: I am going to plan my week. والسؤال: Are you meeting him at noon?",
+        "rule_ar": "المضارع المستمر يصف موعدًا اتُّفق عليه مع شخص آخر في وقت محدد:\nI am meeting the dentist at six.\nالفرق أنه ليس خطة في رأسك وحدك، بل شيء ثبت في التقويم. ويُبنى من am أو is أو are ثم الفعل مع ing، ويأتي معه وقت أو يوم:\non Tuesday\n,\nat noon.\nوللخطة وحدها نستخدم\ngoing to\n:\nI am going to plan my week.\nوالسؤال:\nAre you meeting him at noon?",
         "forms": [
             { "label": "موعد", "example": "I am meeting the dentist at six." },
             { "label": "نفي", "example": "She is not coming to the concert." },
             { "label": "سؤال", "example": "Are you meeting him at noon?" },
             { "label": "الفرق", "example": "I am going to plan it. (خطة) / I am meeting him at six. (موعد)" }
         ],
-        "common_mistake_ar": "الخطأ|I meeting the dentist on Tuesday.\nالصواب|I am meeting the dentist on Tuesday.",
+        "common_mistake_ar": "الخطأ|\nI meeting the dentist on Tuesday.\nالصواب|\nI am meeting the dentist on Tuesday.\n",
         "example": "I am meeting the dentist at six. / She is not coming to the concert. / Are you meeting him at noon?",
         "examples": [
             "I am meeting the dentist at six.",

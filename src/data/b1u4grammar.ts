@@ -12,7 +12,7 @@ export const B1U4_GRAMMAR: any[] = [
         "title_ar": "المضارع التام المستمر: ماذا تفعل حتى الآن",
         "title_en": "the present perfect continuous",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "نتكلم عن شيء بدأ في الماضي وما زال مستمرًا الآن: have أو has + been + الفعل + ing. مع since نذكر نقطة البداية (since seven)، ومع for نذكر المدة (for two hours). الشكل لا يتغير مع الضمائر: I have been waiting، و he has been working.",
+        "rule_ar": "نتكلم عن شيء بدأ في الماضي وما زال مستمرًا الآن: have أو has + been + الفعل + ing. مع since نذكر نقطة البداية\nsince seven\n، ومع for نذكر المدة\nfor two hours\n. الشكل لا يتغير مع الضمائر:\nI have been waiting\n، و\nhe has been working.",
         "forms": [
             {
                 "label": "since + نقطة بداية",
@@ -27,7 +27,7 @@ export const B1U4_GRAMMAR: any[] = [
                 "example": "How long have you been waiting?"
             }
         ],
-        "common_mistake_ar": "الخطأ|I am waiting since seven.\nالصواب|I have been waiting since seven.",
+        "common_mistake_ar": "الخطأ|\nI am waiting since seven.\nالصواب|\nI have been waiting since seven.\n",
         "example": "I have been waiting since seven. / She has been working since nine. / How long have you been waiting?",
         "examples": [
             "I have been waiting since seven.",
@@ -45,7 +45,7 @@ export const B1U4_GRAMMAR: any[] = [
                     "waited"
                 ],
                 "answer": 0,
-                "why": "بدأ في الماضي وما زال مستمرًا: have been + -ing."
+                "why": "بدأ في الماضي وما زال مستمرًا:\nhave been\n+ -ing."
             },
             {
                 "kind": "choice",
@@ -57,7 +57,7 @@ export const B1U4_GRAMMAR: any[] = [
                     "worked"
                 ],
                 "answer": 0,
-                "why": "مع she نستخدم has been + -ing."
+                "why": "مع she نستخدم\nhas been\n+ -ing."
             },
             {
                 "kind": "fix",
@@ -65,7 +65,7 @@ export const B1U4_GRAMMAR: any[] = [
                 "accept": [
                     "I have been waiting for you since this morning."
                 ],
-                "why": "مع since نستخدم have been + -ing، لا المضارع المستمر."
+                "why": "مع since نستخدم\nhave been\n+ -ing، لا المضارع المستمر."
             },
             {
                 "kind": "order",
@@ -78,7 +78,7 @@ export const B1U4_GRAMMAR: any[] = [
                     "seven"
                 ],
                 "answer": "I have been waiting since seven.",
-                "why": "الترتيب: الفاعل، ثم have been، ثم الفعل + ing، ثم since."
+                "why": "الترتيب: الفاعل، ثم\nhave been\n، ثم الفعل + ing، ثم since."
             },
             {
                 "kind": "choice",
@@ -99,7 +99,7 @@ export const B1U4_GRAMMAR: any[] = [
                     "I have been waiting for the bus since seven.",
                     "I have been waiting since seven."
                 ],
-                "why": "have been + -ing مع since."
+                "why": "have been\n+ -ing مع since."
             }
         ],
         "quiz_ids": []
@@ -114,7 +114,7 @@ export const B1U4_GRAMMAR: any[] = [
         "title_ar": "السؤال القصير في آخر الجملة",
         "title_en": "question tags",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "نضيف سؤالًا قصيرًا في آخر الجملة عندما نكون شبه متأكدين ونريد التأكيد. الجملة المثبتة تأخذ سؤالًا منفيًا: You take off at four, don't you? والجملة المنفية تأخذ سؤالًا مثبتًا: You haven't been waiting long, have you? نعيد نفس الفعل المساعد: is, are, was, were, do, does, did, have, has, can, will.",
+        "rule_ar": "نضيف سؤالًا قصيرًا في آخر الجملة عندما نكون شبه متأكدين ونريد التأكيد. الجملة المثبتة تأخذ سؤالًا منفيًا:\nYou take off at four\n,\ndon't you?\nوالجملة المنفية تأخذ سؤالًا مثبتًا:\nYou haven't been waiting long\n,\nhave you?\nنعيد نفس الفعل المساعد: is, are, was, were, do, does, did, have, has, can, will.",
         "forms": [
             {
                 "label": "مثبت ثم منفي",
@@ -129,7 +129,7 @@ export const B1U4_GRAMMAR: any[] = [
                 "example": "Text me when you land, will you?"
             }
         ],
-        "common_mistake_ar": "الخطأ|You take off at four, don't it?\nالصواب|You take off at four, don't you?",
+        "common_mistake_ar": "الخطأ|\nYou take off at four, don't it?\nالصواب|\nYou take off at four, don't you?\n",
         "example": "It arrived this morning, didn't it? / You haven't been waiting long, have you? / Text me when you land, will you?",
         "examples": [
             "It arrived this morning, didn't it?",

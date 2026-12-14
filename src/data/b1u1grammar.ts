@@ -19,14 +19,14 @@ export const B1U1_GRAMMAR: any[] = [
         "title_ar": "الحاضر التام: ما هو ومتى نستخدمه",
         "title_en": "the present perfect: what it is and when",
         "book_ref": "book B1 unit 1, p29",
-        "rule_ar": "الحاضر التام يربط الماضي بالآن: عمل حدث في وقت غير محدد، أو بدأ في الماضي وما زال، أو انتهى الآن وأثره أمامنا. يُبنى من have أو has ثم التصريف الثالث للفعل: I have watched the match. والنفي: I have not watched it. والسؤال: Have you watched it? ولا نذكر وقتًا منتهيًا معه: لا نقول yesterday مع الحاضر التام.",
+        "rule_ar": "الحاضر التام يربط الماضي بالآن: عمل حدث في وقت غير محدد، أو بدأ في الماضي وما زال، أو انتهى الآن وأثره أمامنا. يُبنى من have أو has ثم التصريف الثالث للفعل:\nI have watched the match.\nوالنفي:\nI have not watched it.\nوالسؤال:\nHave you watched it?\nولا نذكر وقتًا منتهيًا معه: لا نقول yesterday مع الحاضر التام.",
         "forms": [
             { "label": "مثبت", "example": "I have watched the match. / She has eaten lunch." },
             { "label": "نفي", "example": "I have not watched it. / He has not finished." },
             { "label": "سؤال", "example": "Have you watched it? / Has she eaten?" },
             { "label": "التصريف الثالث", "example": "watched / eaten / been / gone / written" }
         ],
-        "common_mistake_ar": "الخطأ|I have watched the match yesterday.\nالصواب|I watched the match yesterday.",
+        "common_mistake_ar": "الخطأ|\nI have watched the match yesterday.\nالصواب|\nI watched the match yesterday.\n",
         "example": "I have watched the match. / She has eaten lunch. / Have you finished your homework?",
         "examples": [
             "I have watched the match.",
@@ -65,7 +65,7 @@ export const B1U1_GRAMMAR: any[] = [
                 "q": "Have you finished your homework?",
                 "options": ["Yes, I have.", "Yes, I do.", "Yes, I am.", "Yes, I did."],
                 "answer": 0,
-                "why": "الجواب القصير يعيد have نفسها: Yes, I have."
+                "why": "الجواب القصير يعيد have نفسها: Yes,\nI have."
             },
             {
                 "kind": "say",
@@ -86,14 +86,14 @@ export const B1U1_GRAMMAR: any[] = [
         "title_ar": "for و since و just و already و yet",
         "title_en": "for, since, just, already and yet",
         "book_ref": "book B1 unit 1, keyword pages",
-        "rule_ar": "for تأخذ مدة: for two hours, for ten years. وsince تأخذ نقطة بداية: since 2016, since Sunday, since I was five. وjust و already يقفان بين have و التصريف الثالث: I have just eaten. وalready يمكن أن تأتي في آخر الجملة للتأكيد، وفي السؤال للتعبير عن الدهشة: Have you finished already? وyet تأتي في آخر النفي والسؤال: I have not finished yet. / Has he arrived yet?",
+        "rule_ar": "for تأخذ مدة:\nfor two hours\n,\nfor ten years.\nوsince تأخذ نقطة بداية: since 2016,\nsince Sunday\n,\nsince I was five.\nوjust و already يقفان بين have و التصريف الثالث:\nI have just eaten.\nوalready يمكن أن تأتي في آخر الجملة للتأكيد، وفي السؤال للتعبير عن الدهشة:\nHave you finished already?\nوyet تأتي في آخر النفي والسؤال:\nI have not finished yet.\n/\nHas he arrived yet?",
         "forms": [
             { "label": "for", "example": "I have lived here for ten years." },
             { "label": "since", "example": "I have lived here since 2016." },
             { "label": "just / already", "example": "I have just eaten. / I have already eaten." },
             { "label": "yet", "example": "I have not eaten yet. / Have you eaten yet?" }
         ],
-        "common_mistake_ar": "الخطأ|I have lived here since ten years.\nالصواب|I have lived here for ten years.",
+        "common_mistake_ar": "الخطأ|\nI have lived here since ten years.\nالصواب|\nI have lived here for ten years.\n",
         "example": "I have lived here for ten years. / I have lived here since 2016. / Have you eaten yet?",
         "examples": [
             "I have lived here for ten years.",
@@ -106,7 +106,7 @@ export const B1U1_GRAMMAR: any[] = [
                 "q": "I have lived here ___ ten years.",
                 "options": ["for", "since", "from", "during"],
                 "answer": 0,
-                "why": "ten years مدة، فتأخذ for."
+                "why": "ten years\nمدة، فتأخذ for."
             },
             {
                 "kind": "choice",

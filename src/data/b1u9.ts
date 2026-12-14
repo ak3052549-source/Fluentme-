@@ -158,7 +158,7 @@ export const B1U9: any[] = [
         "ar": "مفاجئ",
         "pos": "صفة",
         "ex_en": "There was a sudden change in his voice.",
-        "ex_ar": "كان في صوته تغير مفاجئ.",
+        "ex_ar": "حدث تغيّر مفاجئ في صوته.",
         "text": "D93",
         "group": "ما قاله شخص لك",
         "src": "added",

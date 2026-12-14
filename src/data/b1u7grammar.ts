@@ -15,7 +15,7 @@ export const B1U7_GRAMMAR: any[] = [
         "title_ar": "المبني للمجهول: is made و was built",
         "title_en": "the passive: is made and was built",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "نستخدم المبني للمجهول حين يكون الشيء أهم من الفاعل، أو حين لا نعرف الفاعل. يُبنى من فعل be في الزمن نفسه ثم التصريف الثالث للفعل: The parts are made here. وفي الماضي: The hall was built in 1962. ولا نقول The parts are make، ولا نسقط be: The parts made here تعني أن الأجزاء صنعت شيئًا آخر.",
+        "rule_ar": "نستخدم المبني للمجهول حين يكون الشيء أهم من الفاعل، أو حين لا نعرف الفاعل. يُبنى من فعل be في الزمن نفسه ثم التصريف الثالث للفعل:\nThe parts are made here.\nوفي الماضي:\nThe hall was built in\n1962. ولا نقول\nThe parts are make\n، ولا نسقط be:\nThe parts made here\nتعني أن الأجزاء صنعت شيئًا آخر.",
         "forms": [
             {
                 "label": "الحاضر",
@@ -30,7 +30,7 @@ export const B1U7_GRAMMAR: any[] = [
                 "example": "The software was written by the team."
             }
         ],
-        "common_mistake_ar": "الخطأ|The boxes are fold by hand.\nالصواب|The boxes are folded by hand.",
+        "common_mistake_ar": "الخطأ|\nThe boxes are fold by hand.\nالصواب|\nThe boxes are folded by hand.\n",
         "example": "The parts are made in this room. / The first hall was built in 1962. / The software was written by the team.",
         "examples": [
             "The parts are made in this room.",
@@ -60,7 +60,7 @@ export const B1U7_GRAMMAR: any[] = [
                     "spoke"
                 ],
                 "answer": 0,
-                "why": "اللغة لا تتكلم، بل تُتكلم، فالحاضر للمجهول is spoken."
+                "why": "اللغة لا تتكلم، بل تُتكلم، فالحاضر للمجهول\nis spoken."
             },
             {
                 "kind": "fix",
@@ -93,7 +93,7 @@ export const B1U7_GRAMMAR: any[] = [
                     "makes"
                 ],
                 "answer": 0,
-                "why": "yesterday ماضٍ، والفاعل مذكور بعد by، فنستخدم was made."
+                "why": "yesterday ماضٍ، والفاعل مذكور بعد by، فنستخدم\nwas made."
             },
             {
                 "kind": "say",
@@ -116,7 +116,7 @@ export const B1U7_GRAMMAR: any[] = [
         "title_ar": "must و mustn't و have to و don't have to",
         "title_en": "must, mustn't, have to and don't have to",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "must و have to يقولان إن شيئًا لازم، ولا فرق بينهما في المعنى هنا. الفرق الحقيقي في النفي: mustn't تعني أن الشيء ممنوع، و don't have to تعني أنه غير لازم، أي مسموح لكن غير مطلوب. You mustn't pay تعني لا تدفع أبدًا، و You don't have to pay تعني الدفع ممكن لكنه ليس لازمًا.",
+        "rule_ar": "must و\nhave to\nيقولان إن شيئًا لازم، ولا فرق بينهما في المعنى هنا. الفرق الحقيقي في النفي: mustn't تعني أن الشيء ممنوع، و\ndon't have to\nتعني أنه غير لازم، أي مسموح لكن غير مطلوب.\nYou mustn't pay\nتعني لا تدفع أبدًا، و\nYou don't have to pay\nتعني الدفع ممكن لكنه ليس لازمًا.",
         "forms": [
             {
                 "label": "لازم",
@@ -131,7 +131,7 @@ export const B1U7_GRAMMAR: any[] = [
                 "example": "You don't have to wear them outside."
             }
         ],
-        "common_mistake_ar": "الخطأ|You don't have to touch the hot plate. It is dangerous.\nالصواب|You mustn't touch the hot plate. It is dangerous.",
+        "common_mistake_ar": "الخطأ|\nYou don't have to touch the hot plate. It is dangerous.\nالصواب|\nYou mustn't touch the hot plate. It is dangerous.\n",
         "example": "You mustn't touch the machines. / You don't have to wear them outside. / Everyone has to wear glasses here.",
         "examples": [
             "You mustn't touch the machines.",
@@ -169,7 +169,7 @@ export const B1U7_GRAMMAR: any[] = [
                 "accept": [
                     "You mustn't touch the hot plate. It is dangerous."
                 ],
-                "why": "الخطر يعني منعًا، والمنع mustn't لا don't have to."
+                "why": "الخطر يعني منعًا، والمنع mustn't لا\ndon't have to."
             },
             {
                 "kind": "order",
@@ -204,7 +204,7 @@ export const B1U7_GRAMMAR: any[] = [
                 "accept": [
                     "You don't have to wait. You mustn't touch the machine."
                 ],
-                "why": "don't have to لغير اللازم، و mustn't للممنوع."
+                "why": "don't have to\nلغير اللازم، و mustn't للممنوع."
             }
         ]
     }

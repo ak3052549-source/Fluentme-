@@ -13,14 +13,14 @@ export const A2U1_GRAMMAR: any[] = [
         "title_ar": "Could: الطلب المؤدب",
         "title_en": "could for polite requests",
         "book_ref": "",
-        "rule_ar": "للطلب بلطف نستخدم Could بدل Can: Could you help me? ولطلب شيء لنفسك: Could I borrow your pen? و Could أهدأ من Can، فنستخدمها مع من لا نعرفه أو مع المدير، و can تبقى مع الأصدقاء. وبعد Could يأتي الفعل في المصدر بلا to.",
+        "rule_ar": "للطلب بلطف نستخدم Could بدل Can:\nCould you help me?\nولطلب شيء لنفسك:\nCould I borrow your pen?\nو Could أهدأ من Can، فنستخدمها مع من لا نعرفه أو مع المدير، و can تبقى مع الأصدقاء. وبعد Could يأتي الفعل في المصدر بلا to.",
         "forms": [
             { "label": "طلب من شخص", "example": "Could you help me? / Could you say that again?" },
             { "label": "طلب شيء لنفسك", "example": "Could I borrow your pen? / Could I have a glass of water?" },
             { "label": "موافقة", "example": "Sure. / Of course. / Yes, here you are." },
             { "label": "رفض مؤدب", "example": "Sorry, I can't. / Sorry, not now." }
         ],
-        "common_mistake_ar": "الخطأ|Could you to help me?\nالصواب|Could you help me?",
+        "common_mistake_ar": "الخطأ|\nCould you to help me?\nالصواب|\nCould you help me?\n",
         "example": "Could you help me with this form? / Could I borrow your pen? / Sorry, I can't right now.",
         "examples": [
             "Could you help me with this form?",
@@ -33,14 +33,14 @@ export const A2U1_GRAMMAR: any[] = [
                 "q": "___ you open the window, please?",
                 "options": ["Could", "Do", "Are", "Is"],
                 "answer": 0,
-                "why": "الطلب المؤدب يبدأ بـ Could you."
+                "why": "الطلب المؤدب يبدأ بـ\nCould you."
             },
             {
                 "kind": "choice",
                 "q": "___ I use your phone for a minute?",
                 "options": ["Could", "Am", "Do", "Have"],
                 "answer": 0,
-                "why": "لطلب شيء لنفسك: Could I."
+                "why": "لطلب شيء لنفسك:\nCould I."
             },
             {
                 "kind": "fix",
@@ -59,7 +59,7 @@ export const A2U1_GRAMMAR: any[] = [
                 "q": "Could you say that again? — ___.",
                 "options": ["Of course", "Not at all", "You're welcome", "Yes, I am"],
                 "answer": 0,
-                "why": "الموافقة على الطلب: Of course."
+                "why": "الموافقة على الطلب:\nOf course."
             },
             {
                 "kind": "say",
@@ -80,14 +80,14 @@ export const A2U1_GRAMMAR: any[] = [
         "title_ar": "الضمائر الانعكاسية: myself و yourself",
         "title_en": "reflexive pronouns",
         "book_ref": "",
-        "rule_ar": "نستخدم الضمير الانعكاسي حين يكون الفاعل والمفعول شخصًا واحدًا: I introduced myself. وبعد by تعني أنك فعلت الشيء وحدك بلا مساعدة: I did it by myself. ولا نضيفها بعد فعل لا يحتاج مفعولًا، فنقول I woke up وليس I woke up myself.",
+        "rule_ar": "نستخدم الضمير الانعكاسي حين يكون الفاعل والمفعول شخصًا واحدًا:\nI introduced myself.\nوبعد by تعني أنك فعلت الشيء وحدك بلا مساعدة:\nI did it by myself.\nولا نضيفها بعد فعل لا يحتاج مفعولًا، فنقول\nI woke up\nوليس\nI woke up myself.",
         "forms": [
             { "label": "أنا", "example": "I introduced myself. / I did it by myself." },
             { "label": "أنت", "example": "Help yourself to coffee. / Did you paint it by yourself?" },
             { "label": "هو وهي", "example": "He hurt himself. / She introduced herself." },
             { "label": "نحن وهم", "example": "We enjoyed ourselves. / They introduced themselves." }
         ],
-        "common_mistake_ar": "الخطأ|I introduced me to the team.\nالصواب|I introduced myself to the team.",
+        "common_mistake_ar": "الخطأ|\nI introduced me to the team.\nالصواب|\nI introduced myself to the team.\n",
         "example": "I introduced myself to the team. / She introduced herself to the manager. / Did you do it by yourself?",
         "examples": [
             "I introduced myself to the team.",

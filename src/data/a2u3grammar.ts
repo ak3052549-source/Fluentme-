@@ -11,7 +11,7 @@ export const A2U3_GRAMMAR: any[] = [{
     "unit": "A2U3",
     "title_ar": "should: النصيحة",
     "title_en": "should: advice",
-    "rule_ar": "should تأتي مع كل الضمائر بلا تغيير، وبعدها الفعل في المصدر بلا to. للإيجاب: You should rest. وللنفي: You shouldn't work. وللسؤال: Should I take it? ولا نضيف s مع he أو she.",
+    "rule_ar": "should تأتي مع كل الضمائر بلا تغيير، وبعدها الفعل في المصدر بلا to. للإيجاب:\nYou should rest.\nوللنفي:\nYou shouldn't work.\nوللسؤال:\nShould I take it?\nولا نضيف s مع he أو she.",
     "forms": [
         {
             "label": "إيجاب",
@@ -26,7 +26,7 @@ export const A2U3_GRAMMAR: any[] = [{
             "example": "Should I take it?"
         }
     ],
-    "common_mistake_ar": "بعد should يأتي المصدر بلا to.\nالخطأ|You should to rest.\nالصواب|You should rest.",
+    "common_mistake_ar": "بعد should يأتي المصدر بلا to.\nالخطأ|\nYou should to rest.\nالصواب|\nYou should rest.\n",
     "example": "You should rest, and you shouldn't carry heavy bags. Should I take the tablets?",
     "examples": [
         "You should rest.",
@@ -110,7 +110,7 @@ export const A2U3_GRAMMAR: any[] = [{
     "unit": "A2U3",
     "title_ar": "to و because و so: الغرض والسبب والنتيجة",
     "title_en": "to, because and so",
-    "rule_ar": "to تأتي قبل الفعل لتقول الغرض: I came to see the doctor. و because تشرح السبب وتأتي بعدها جملة كاملة: I am here because I have a pain. و so تقول النتيجة وتأتي بعدها جملة كاملة: I was tired, so I went home.",
+    "rule_ar": "to تأتي قبل الفعل لتقول الغرض:\nI came to see the doctor.\nو because تشرح السبب وتأتي بعدها جملة كاملة:\nI am here because I have a pain.\nو so تقول النتيجة وتأتي بعدها جملة كاملة:\nI was tired\n,\nso I went home.",
     "forms": [
         {
             "label": "الغرض",
@@ -125,7 +125,7 @@ export const A2U3_GRAMMAR: any[] = [{
             "example": "I was tired, so I went home."
         }
     ],
-    "common_mistake_ar": "بعد to يأتي فعل بلا فاعل.\nالخطأ|I came to I see the doctor.\nالصواب|I came to see the doctor.",
+    "common_mistake_ar": "بعد to يأتي فعل بلا فاعل.\nالخطأ|\nI came to I see the doctor.\nالصواب|\nI came to see the doctor.\n",
     "example": "I came to see the doctor because my back hurts, so I took the morning off.",
     "examples": [
         "I came to see the doctor.",

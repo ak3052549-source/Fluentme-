@@ -16,7 +16,7 @@ export const B1U8_GRAMMAR: any[] = [
         "title_ar": "الشرط الثاني: if مع الماضي و would",
         "title_en": "the second conditional: if with the past, would with the verb",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "نستخدم الشرط الثاني للأشياء غير الواقعية في الحاضر أو المستقبل: If ثم الماضي البسيط، ثم would والفعل. If I had more time, I would call them. ولا نستخدم will بعد if: لا نقول If I will have more time.",
+        "rule_ar": "نستخدم الشرط الثاني للأشياء غير الواقعية في الحاضر أو المستقبل: If ثم الماضي البسيط، ثم would والفعل.\nIf I had more time\n,\nI would call them.\nولا نستخدم will بعد if: لا نقول\nIf I will have more time.",
         "forms": [
             {
                 "label": "الشرط",
@@ -31,7 +31,7 @@ export const B1U8_GRAMMAR: any[] = [
                 "example": "Would you go if they offered it again?"
             }
         ],
-        "common_mistake_ar": "الخطأ|If I had more money, I will buy a car.\nالصواب|If I had more money, I would buy a car.",
+        "common_mistake_ar": "الخطأ|\nIf I had more money, I will buy a car.\nالصواب|\nIf I had more money, I would buy a car.\n",
         "example": "If I had more time, I would call them. / Would you go if they offered it again?",
         "examples": [
             "If I had more time, I would call them.",
@@ -117,7 +117,7 @@ export const B1U8_GRAMMAR: any[] = [
         "title_ar": "الماضي التام: had مع التصريف الثالث",
         "title_en": "the past perfect: had with the past participle",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "نستخدم الماضي التام (had ثم التصريف الثالث) للحدث الذي وقع قبل حدث آخر في الماضي. When I arrived, the shop had closed. الإغلاق وقع أولًا، ثم الوصول. ولا نقول has closed في جملة ماضيها ماضٍ.",
+        "rule_ar": "نستخدم الماضي التام (had ثم التصريف الثالث) للحدث الذي وقع قبل حدث آخر في الماضي.\nWhen I arrived\n,\nthe shop had closed.\nالإغلاق وقع أولًا، ثم الوصول. ولا نقول\nhas closed\nفي جملة ماضيها ماضٍ.",
         "forms": [
             {
                 "label": "الحدث الأول",
@@ -132,7 +132,7 @@ export const B1U8_GRAMMAR: any[] = [
                 "example": "The shop had closed before I arrived."
             }
         ],
-        "common_mistake_ar": "الخطأ|When I came home, my brother has eaten the cake.\nالصواب|When I came home, my brother had eaten the cake.",
+        "common_mistake_ar": "الخطأ|\nWhen I came home, my brother has eaten the cake.\nالصواب|\nWhen I came home, my brother had eaten the cake.\n",
         "example": "The shop had closed before I arrived. / She had already left when I called.",
         "examples": [
             "The shop had closed before I arrived.",
@@ -149,7 +149,7 @@ export const B1U8_GRAMMAR: any[] = [
                     "was closing"
                 ],
                 "answer": 0,
-                "why": "الإغلاق وقع قبل الوصول، فهو الحدث الأول: had closed."
+                "why": "الإغلاق وقع قبل الوصول، فهو الحدث الأول:\nhad closed."
             },
             {
                 "kind": "choice",
@@ -161,7 +161,7 @@ export const B1U8_GRAMMAR: any[] = [
                     "was calling"
                 ],
                 "answer": 0,
-                "why": "الحدث الثاني في الماضي البسيط called، والأول في had left."
+                "why": "الحدث الثاني في الماضي البسيط called، والأول في\nhad left."
             },
             {
                 "kind": "fix",
@@ -193,7 +193,7 @@ export const B1U8_GRAMMAR: any[] = [
                     "was sending"
                 ],
                 "answer": 0,
-                "why": "before I asked يجعله حدثًا أسبق، فيأخذ had sent."
+                "why": "before I asked\nيجعله حدثًا أسبق، فيأخذ\nhad sent."
             },
             {
                 "kind": "say",
@@ -202,7 +202,7 @@ export const B1U8_GRAMMAR: any[] = [
                     "The train had left before I arrived.",
                     "The train had already left before I arrived."
                 ],
-                "why": "الحدث الأسبق had left، ثم before I arrived."
+                "why": "الحدث الأسبق\nhad left\n، ثم\nbefore I arrived."
             }
         ]
     }

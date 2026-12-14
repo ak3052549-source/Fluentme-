@@ -42,7 +42,7 @@ export const CORE: any = {
                     "example": "my / your / his / her / its / our / their"
                 }
             ],
-            "common_mistake_ar": "بعد حرف الجر نستخدم ضمير المفعول.\nالخطأ|with I\nالصواب|with me",
+            "common_mistake_ar": "بعد حرف الجر نستخدم ضمير المفعول.\nالخطأ|\nwith I\nالصواب|\nwith me\n",
             "example": "This is my friend. She is a teacher. I live with her. That book is mine.",
             "quiz_ids": [
                 "Q61",
@@ -76,7 +76,7 @@ export const CORE: any = {
                     "example": "I'm / he's / she's / it's / we're / they're / isn't / aren't"
                 }
             ],
-            "common_mistake_ar": "نسيان الفعل مع الصفة أو الاسم.\nالخطأ|She tired\nالصواب|She is tired",
+            "common_mistake_ar": "نسيان الفعل مع الصفة أو الاسم.\nالخطأ|\nShe tired\nالصواب|\nShe is tired\n",
             "example": "I am from Canada. My friend is a doctor. We are at home.",
             "quiz_ids": [
                 "Q3",
@@ -110,7 +110,7 @@ export const CORE: any = {
                     "example": "I like coffee. / Cats are nice."
                 }
             ],
-            "common_mistake_ar": "حرف a قبل صوت ساكن، و an قبل صوت متحرك\nالخطأ|a hour\nالصواب|an hour",
+            "common_mistake_ar": "حرف a قبل صوت ساكن، و an قبل صوت متحرك\nالخطأ|\na hour\nالصواب|\nan hour\n",
             "example": "I want to buy an umbrella. Have you got a pen? The pen on the table is mine.",
             "quiz_ids": [
                 "Q64",
@@ -148,7 +148,7 @@ export const CORE: any = {
                     "example": "child → children / man → men / woman → women / person → people"
                 }
             ],
-            "common_mistake_ar": "this مع الجمع.\nالخطأ|This are my books\nالصواب|These are my books",
+            "common_mistake_ar": "this مع الجمع.\nالخطأ|\nThis are my books\nالصواب|\nThese are my books\n",
             "example": "This is my phone. Those are their children. These shoes are nice.",
             "quiz_ids": [
                 "Q53",
@@ -163,7 +163,7 @@ export const CORE: any = {
             "title_ar": "have / has للتعبير عن الملك",
             "title_en": "have / has got",
             "book_ref": "book p136-137",
-            "rule_ar": "نستخدم have مع I/you/we/they، و has مع he/she/it. للنفي: don't have / doesn't have، أو haven't got / hasn't got. وللسؤال: Do you have...? / Have you got...?",
+            "rule_ar": "نستخدم have مع I/you/we/they، و has مع he/she/it. للنفي:\ndon't have\n/\ndoesn't have\n، أو\nhaven't got\n/\nhasn't got.\nوللسؤال:\nDo you have.\n..? /\nHave you got.\n..?",
             "forms": [
                 {
                     "label": "مثبت",
@@ -182,7 +182,7 @@ export const CORE: any = {
                     "example": "I've got a car. / She's got a car."
                 }
             ],
-            "common_mistake_ar": "has مع I أو have مع she.\nالخطأ|She have\nالصواب|She has",
+            "common_mistake_ar": "has مع I أو have مع she.\nالخطأ|\nShe have\nالصواب|\nShe has\n",
             "example": "I have two sisters. Does he have a car? We've got a small house.",
             "quiz_ids": [
                 "Q8",
@@ -216,7 +216,7 @@ export const CORE: any = {
                     "example": "always / usually / often / sometimes / never"
                 }
             ],
-            "common_mistake_ar": "حذف s مع he/she/it، أو إضافتها بعد does.\nالخطأ|Does he likes\nالصواب|Does he like",
+            "common_mistake_ar": "حذف s مع he/she/it، أو إضافتها بعد does.\nالخطأ|\nDoes he likes\nالصواب|\nDoes he like\n",
             "example": "I work in a bank. She studies English every day. They don't live here. Do you speak Arabic?",
             "quiz_ids": [
                 "Q12",
@@ -252,7 +252,7 @@ export const CORE: any = {
                     "example": "run → running / make → making / lie → lying"
                 }
             ],
-            "common_mistake_ar": "نسيان الفعل المساعد.\nالخطأ|She reading\nالصواب|She is reading",
+            "common_mistake_ar": "نسيان الفعل المساعد.\nالخطأ|\nShe reading\nالصواب|\nShe is reading\n",
             "example": "I am learning English now. What are you doing? They are not working today.",
             "quiz_ids": [
                 "Q49",
@@ -286,7 +286,7 @@ export const CORE: any = {
                     "example": "Can I have the bill, please?"
                 }
             ],
-            "common_mistake_ar": "إضافة to أو s.\nالخطأ|She can swims ولا She can to swim\nالصواب|She can swim",
+            "common_mistake_ar": "إضافة to أو s.\nالخطأ|\nShe can swims\nولا\nShe can to swim\nالصواب|\nShe can swim\n",
             "example": "Can you speak English? I can't find my keys. Can I pay by card?",
             "quiz_ids": [
                 "Q38",
@@ -315,7 +315,7 @@ export const CORE: any = {
                     "example": "at night / in the morning / in the afternoon / in the evening"
                 }
             ],
-            "common_mistake_ar": "أيام الأسبوع تأخذ on، والمواقف تأخذ at\nالخطأ|in Sunday\nالصواب|on Sunday",
+            "common_mistake_ar": "أيام الأسبوع تأخذ on، والمواقف تأخذ at\nالخطأ|\nin Sunday\nالصواب|\non Sunday\n",
             "example": "I get up at seven in the morning. We meet on Friday. The keys are on the table.",
             "quiz_ids": [
                 "Q31",
@@ -332,7 +332,7 @@ export const CORE: any = {
             "title_ar": "الماضي: was و were",
             "title_en": "was / were",
             "book_ref": "",
-            "rule_ar": "was و were هما كان و كانت. was مع I و he و she و it، و were مع you و we و they، وبلا فعل مساعد: نقول I was tired لا I am tired yesterday.",
+            "rule_ar": "was و were هما كان و كانت. was مع I و he و she و it، و were مع you و we و they، وبلا فعل مساعد: نقول\nI was tired\nلا\nI am tired yesterday.",
             "forms": [
                 {
                     "label": "مثبت",
@@ -351,7 +351,7 @@ export const CORE: any = {
                     "example": "Yes, she was. / No, she wasn't. / Yes, we were. / No, they weren't."
                 }
             ],
-            "common_mistake_ar": "الفعل was يأتي مع I\nالخطأ|I were tired\nالصواب|I was tired",
+            "common_mistake_ar": "الفعل was يأتي مع I\nالخطأ|\nI were tired\nالصواب|\nI was tired\n",
             "example": "I was at work yesterday. / The children were at home. / Were you sick yesterday.",
             "examples": [
                 "I was at work yesterday.",
@@ -449,7 +449,7 @@ export const CORE: any = {
             "title_ar": "توكيد الصفة وربط صفتين",
             "title_en": "very + adjective: and / but",
             "book_ref": "",
-            "rule_ar": "very تأتي قبل الصفة: very tired. و and تجمع صفتين متوافقتين، و but تفصل بين صفتين متعارضتين: tired but happy.",
+            "rule_ar": "very تأتي قبل الصفة:\nvery tired.\nو and تجمع صفتين متوافقتين، و but تفصل بين صفتين متعارضتين:\ntired but happy.",
             "forms": [
                 {
                     "label": "very + صفة",
@@ -464,7 +464,7 @@ export const CORE: any = {
                     "example": "small but clean"
                 }
             ],
-            "common_mistake_ar": "very تصف الصفة لا الفعل\nالخطأ|I very like it\nالصواب|I really like it",
+            "common_mistake_ar": "very تصف الصفة لا الفعل\nالخطأ|\nI very like it\nالصواب|\nI really like it\n",
             "example": "I am very tired today. / She is tired but happy. / The room is small but clean.",
             "examples": [
                 "I am very tired today.",
@@ -566,7 +566,7 @@ export const CORE: any = {
             "title_ar": "المضارع المستمر: السؤال والجواب القصير",
             "title_en": "Present continuous: questions and short answers",
             "book_ref": "",
-            "rule_ar": "السؤال بتقديم am/is/are على الفاعل: Are you working? والجواب القصير يعيد الفعل المساعد نفسه: Yes, I am / No, I'm not.",
+            "rule_ar": "السؤال بتقديم am/is/are على الفاعل:\nAre you working?\nوالجواب القصير يعيد الفعل المساعد نفسه: Yes,\nI am\n/ No,\nI'm not.",
             "forms": [
                 {
                     "label": "سؤال",
@@ -577,7 +577,7 @@ export const CORE: any = {
                     "example": "Yes, I am. / No, I'm not. / Yes, she is. / No, she isn't."
                 }
             ],
-            "common_mistake_ar": "سؤال المضارع المستمر يبدأ بـ Are\nالخطأ|Do you working?\nالصواب|Are you working?",
+            "common_mistake_ar": "سؤال المضارع المستمر يبدأ بـ Are\nالخطأ|\nDo you working?\nالصواب|\nAre you working?\n",
             "example": "Are you working now? / What are you doing? / Is she eating?",
             "examples": [
                 "Are you working now?",
@@ -673,7 +673,7 @@ export const CORE: any = {
             "title_ar": "المضارع البسيط: السؤال بأداة استفهام",
             "title_en": "Present simple: wh-questions",
             "book_ref": "",
-            "rule_ar": "السؤال يبدأ بأداة السؤال ثم do أو does ثم الفاعل ثم الفعل في المصدر: Where do you work? What does she want?",
+            "rule_ar": "السؤال يبدأ بأداة السؤال ثم do أو does ثم الفاعل ثم الفعل في المصدر:\nWhere do you work?\nWhat does she want?",
             "forms": [
                 {
                     "label": "do مع I/you/we/they",
@@ -684,7 +684,7 @@ export const CORE: any = {
                     "example": "What does she want? / Where does he live?"
                 }
             ],
-            "common_mistake_ar": "السؤال في المضارع البسيط يحتاج do بعد الأداة\nالخطأ|Where you work?\nالصواب|Where do you work?",
+            "common_mistake_ar": "السؤال في المضارع البسيط يحتاج do بعد الأداة\nالخطأ|\nWhere you work?\nالصواب|\nWhere do you work?\n",
             "example": "Where do you work? / What does she want? / When do you study?",
             "examples": [
                 "Where do you work?",
@@ -783,7 +783,7 @@ export const CORE: any = {
             "title_ar": "السبب بـ because",
             "title_en": "because",
             "book_ref": "",
-            "rule_ar": "because تصل السبب بالنتيجة: I am tired because I work a lot. ولا تجتمع مع so في الجملة نفسها.",
+            "rule_ar": "because تصل السبب بالنتيجة:\nI am tired because I work a lot.\nولا تجتمع مع so في الجملة نفسها.",
             "forms": [
                 {
                     "label": "السبب بعد النتيجة",
@@ -794,7 +794,7 @@ export const CORE: any = {
                     "example": "Because it was late, I went home."
                 }
             ],
-            "common_mistake_ar": "because و so تؤديان المعنى نفسه، فلا تجتمعان في جملة\nالخطأ|Because I was tired, so I went home\nالصواب|Because I was tired, I went home",
+            "common_mistake_ar": "because و so تؤديان المعنى نفسه، فلا تجتمعان في جملة\nالخطأ|\nBecause I was tired, so I went home\nالصواب|\nBecause I was tired, I went home\n",
             "example": "I am tired because I work a lot. / I study English because I want a better job.",
             "examples": [
                 "I am tired because I work a lot.",
@@ -909,7 +909,7 @@ export const CORE: any = {
                     "example": "study -> studied / carry -> carried"
                 }
             ],
-            "common_mistake_ar": "yesterday تحتاج ماضيًا\nالخطأ|I study English yesterday\nالصواب|I studied English yesterday",
+            "common_mistake_ar": "yesterday تحتاج ماضيًا\nالخطأ|\nI study English yesterday\nالصواب|\nI studied English yesterday\n",
             "example": "I worked at home yesterday. / She studied English last week.",
             "examples": [
                 "I worked at home yesterday.",
@@ -972,7 +972,7 @@ export const CORE: any = {
                         "visits"
                     ],
                     "answer": 0,
-                    "why": "last week ماضٍ، و visit تصبح visited."
+                    "why": "last week\nماضٍ، و visit تصبح visited."
                 },
                 {
                     "kind": "say",
@@ -1009,7 +1009,7 @@ export const CORE: any = {
             "title_ar": "can مرة أخرى: الطلب والإذن",
             "title_en": "can for requests and permission",
             "book_ref": "",
-            "rule_ar": "لطلب شيء نبدأ بـ Can I: Can I have the menu, please? وللإذن: Can I open the window? والجواب Yes, of course أو Sorry, not now. وللطلب من شخص آخر: Can you help me? وبعد can يأتي الفعل في المصدر بلا to.",
+            "rule_ar": "لطلب شيء نبدأ بـ\nCan I\n:\nCan I have the menu\n, please? وللإذن:\nCan I open the window?\nوالجواب Yes,\nof course\nأو Sorry,\nnot now.\nوللطلب من شخص آخر:\nCan you help me?\nوبعد can يأتي الفعل في المصدر بلا to.",
             "forms": [
                 {
                     "label": "طلب شيء",
@@ -1028,7 +1028,7 @@ export const CORE: any = {
                     "example": "Yes, of course. / Sorry, not now."
                 }
             ],
-            "common_mistake_ar": "بدء الطلب بـ I can.\nالخطأ|I can have the bill\nالصواب|Can I have the bill?",
+            "common_mistake_ar": "بدء الطلب بـ\nI can.\nالخطأ|\nI can have the bill\nالصواب|\nCan I have the bill?\n",
             "example": "Can I have the bill, please? / Can you help me? / Yes, of course.",
             "examples": [
                 "Can I have the bill, please?",
@@ -1046,7 +1046,7 @@ export const CORE: any = {
                         "Is"
                     ],
                     "answer": 0,
-                    "why": "الطلب يبدأ بـ Can I."
+                    "why": "الطلب يبدأ بـ\nCan I."
                 },
                 {
                     "kind": "choice",
@@ -1058,7 +1058,7 @@ export const CORE: any = {
                         "not now"
                     ],
                     "answer": 0,
-                    "why": "الموافقة: Yes, of course."
+                    "why": "الموافقة: Yes,\nof course."
                 },
                 {
                     "kind": "fix",
@@ -1067,7 +1067,7 @@ export const CORE: any = {
                         "Can I have the bill?",
                         "Can I have the bill, please?"
                     ],
-                    "why": "الطلب سؤال يبدأ بـ Can I."
+                    "why": "الطلب سؤال يبدأ بـ\nCan I."
                 },
                 {
                     "kind": "order",
@@ -1085,7 +1085,7 @@ export const CORE: any = {
                         "Is"
                     ],
                     "answer": 0,
-                    "why": "الطلب من شخص آخر يبدأ بـ Can you."
+                    "why": "الطلب من شخص آخر يبدأ بـ\nCan you."
                 },
                 {
                     "kind": "say",
@@ -1110,7 +1110,7 @@ export const CORE: any = {
             "title_ar": "الاقتراح بـ let's",
             "title_en": "Let's + verb",
             "book_ref": "",
-            "rule_ar": "let's + الفعل في المصدر للاقتراح: Let's go. والنفي Let's not go.",
+            "rule_ar": "let's + الفعل في المصدر للاقتراح:\nLet's go.\nوالنفي\nLet's not go.",
             "forms": [
                 {
                     "label": "اقتراح",
@@ -1121,7 +1121,7 @@ export const CORE: any = {
                     "example": "Let's not go now."
                 }
             ],
-            "common_mistake_ar": "بعد let's يجيء الفعل بلا to\nالخطأ|Let's to go\nالصواب|Let's go",
+            "common_mistake_ar": "بعد let's يجيء الفعل بلا to\nالخطأ|\nLet's to go\nالصواب|\nLet's go\n",
             "example": "Let's go home. / Let's study together. / Let's take a taxi.",
             "examples": [
                 "Let's go home.",
@@ -1151,7 +1151,7 @@ export const CORE: any = {
                         "not to go"
                     ],
                     "answer": 0,
-                    "why": "نفي الاقتراح بـ Let's not."
+                    "why": "نفي الاقتراح بـ\nLet's not."
                 },
                 {
                     "kind": "fix",
@@ -1217,7 +1217,7 @@ export const CORE: any = {
             "title_ar": "must للالتزام",
             "title_en": "must / must not",
             "book_ref": "",
-            "rule_ar": "must للالتزام: I must study. والنفي must not يمنع الفعل: You must not eat here.",
+            "rule_ar": "must للالتزام:\nI must study.\nوالنفي\nmust not\nيمنع الفعل:\nYou must not eat here.",
             "forms": [
                 {
                     "label": "التزام",
@@ -1228,7 +1228,7 @@ export const CORE: any = {
                     "example": "You must not eat in the classroom."
                 }
             ],
-            "common_mistake_ar": "بعد must يجيء الفعل بلا to\nالخطأ|I must to study\nالصواب|I must study",
+            "common_mistake_ar": "بعد must يجيء الفعل بلا to\nالخطأ|\nI must to study\nالصواب|\nI must study\n",
             "example": "I must study tonight. / You must not eat in the classroom.",
             "examples": [
                 "I must study tonight.",
@@ -1258,7 +1258,7 @@ export const CORE: any = {
                         "don't must"
                     ],
                     "answer": 0,
-                    "why": "must not تمنع الفعل."
+                    "why": "must not\nتمنع الفعل."
                 },
                 {
                     "kind": "fix",
@@ -1325,7 +1325,7 @@ export const CORE: any = {
             "title_ar": "will للمستقبل",
             "title_en": "will: plans and intentions",
             "book_ref": "",
-            "rule_ar": "will للمستقبل، ولا تتغير مع الضمائر، وبعدها المصدر: I will call you tomorrow. والنفي won't.",
+            "rule_ar": "will للمستقبل، ولا تتغير مع الضمائر، وبعدها المصدر:\nI will call you tomorrow.\nوالنفي won't.",
             "forms": [
                 {
                     "label": "مثبت",
@@ -1340,7 +1340,7 @@ export const CORE: any = {
                     "example": "Will you come tomorrow?"
                 }
             ],
-            "common_mistake_ar": "بعد will يجيء الفعل بلا to\nالخطأ|I will to call\nالصواب|I will call",
+            "common_mistake_ar": "بعد will يجيء الفعل بلا to\nالخطأ|\nI will to call\nالصواب|\nI will call\n",
             "example": "I will call you tomorrow. / She will come next week.",
             "examples": [
                 "I will call you tomorrow.",
@@ -1435,7 +1435,7 @@ export const CORE: any = {
             "title_ar": "المضارع البسيط أم المستمر",
             "title_en": "Present simple vs present continuous",
             "book_ref": "",
-            "rule_ar": "المضارع البسيط للعادة، والمستمر لما يحدث الآن: I work every day, but I am working now.",
+            "rule_ar": "المضارع البسيط للعادة، والمستمر لما يحدث الآن:\nI work every day\n,\nbut I am working now.",
             "forms": [
                 {
                     "label": "عادة",
@@ -1446,7 +1446,7 @@ export const CORE: any = {
                     "example": "I am working now. / She is studying now."
                 }
             ],
-            "common_mistake_ar": "العادة تأخذ المضارع البسيط بلا am\nالخطأ|I am work every day\nالصواب|I work every day",
+            "common_mistake_ar": "العادة تأخذ المضارع البسيط بلا am\nالخطأ|\nI am work every day\nالصواب|\nI work every day\n",
             "example": "I work every day, but today I am working at home.",
             "examples": [
                 "I work every day, but today I am working at home.",
@@ -1464,7 +1464,7 @@ export const CORE: any = {
                         "works"
                     ],
                     "answer": 0,
-                    "why": "every day عادة، فتأخذ المضارع البسيط."
+                    "why": "every day\nعادة، فتأخذ المضارع البسيط."
                 },
                 {
                     "kind": "choice",
@@ -1558,7 +1558,7 @@ export const CORE: any = {
                     "example": "tell -> told / sit -> sat"
                 }
             ],
-            "common_mistake_ar": "ماضي go هو went\nالخطأ|I goed\nالصواب|I went",
+            "common_mistake_ar": "ماضي go هو went\nالخطأ|\nI goed\nالصواب|\nI went\n",
             "example": "I went home early. / I saw my friend at the station. / We had a small car last year.",
             "examples": [
                 "I went home early.",
@@ -1659,7 +1659,7 @@ export const CORE: any = {
             "title_ar": "النفي في الماضي بـ didn't",
             "title_en": "Past simple: negative with did not",
             "book_ref": "",
-            "rule_ar": "النفي في الماضي بـ didn't ثم الفعل في المصدر: I didn't go. والفعل بعدها لا يأخذ ed.",
+            "rule_ar": "النفي في الماضي بـ didn't ثم الفعل في المصدر:\nI didn't go.\nوالفعل بعدها لا يأخذ ed.",
             "forms": [
                 {
                     "label": "منفي",
@@ -1670,7 +1670,7 @@ export const CORE: any = {
                     "example": "did not -> didn't"
                 }
             ],
-            "common_mistake_ar": "بعد didn't يعود الفعل إلى المصدر\nالخطأ|I didn't went\nالصواب|I didn't go",
+            "common_mistake_ar": "بعد didn't يعود الفعل إلى المصدر\nالخطأ|\nI didn't went\nالصواب|\nI didn't go\n",
             "example": "I didn't go to work yesterday. / She didn't see the message.",
             "examples": [
                 "I didn't go to work yesterday.",
@@ -1768,7 +1768,7 @@ export const CORE: any = {
             "title_ar": "السؤال في الماضي بـ Did",
             "title_en": "Past simple: questions with did",
             "book_ref": "",
-            "rule_ar": "السؤال بـ Did ثم الفاعل ثم المصدر: Did you go? والجواب القصير Yes, I did / No, I didn't.",
+            "rule_ar": "السؤال بـ Did ثم الفاعل ثم المصدر:\nDid you go?\nوالجواب القصير Yes,\nI did\n/ No,\nI didn't.",
             "forms": [
                 {
                     "label": "سؤال",
@@ -1783,7 +1783,7 @@ export const CORE: any = {
                     "example": "Yes, I did. / No, I didn't. / Yes, she did."
                 }
             ],
-            "common_mistake_ar": "بعد Did يعود الفعل إلى المصدر\nالخطأ|Did you went?\nالصواب|Did you go?",
+            "common_mistake_ar": "بعد Did يعود الفعل إلى المصدر\nالخطأ|\nDid you went?\nالصواب|\nDid you go?\n",
             "example": "Did you go to work yesterday? / Where did you go?",
             "examples": [
                 "Did you go to work yesterday?",
@@ -1877,7 +1877,7 @@ export const CORE: any = {
             "title_ar": "الضمائر غير المحددة",
             "title_en": "something / anything / nothing",
             "book_ref": "",
-            "rule_ar": "something و someone في الإثبات، و anything و anyone في النفي والسؤال، و nothing و nobody تنفي وحدها: I have something / I don't have anything / I have nothing.",
+            "rule_ar": "something و someone في الإثبات، و anything و anyone في النفي والسؤال، و nothing و nobody تنفي وحدها:\nI have something\n/\nI don't have anything\n/\nI have nothing.",
             "forms": [
                 {
                     "label": "إثبات",
@@ -1892,7 +1892,7 @@ export const CORE: any = {
                     "example": "I have nothing. / Nobody is in the office."
                 }
             ],
-            "common_mistake_ar": "نفيان في جملة واحدة خطأ\nالخطأ|I don't have nothing\nالصواب|I don't have anything",
+            "common_mistake_ar": "نفيان في جملة واحدة خطأ\nالخطأ|\nI don't have nothing\nالصواب|\nI don't have anything\n",
             "example": "I want something cold. / I don't have anything to say. / Nobody is in the office.",
             "examples": [
                 "I want something cold.",
@@ -2006,7 +2006,7 @@ export const CORE: any = {
                     "example": "we / you / they"
                 }
             ],
-            "common_mistake_ar": "الصديق شخص، والضمير المناسب له هو he\nالخطأ|It is my friend\nالصواب|He is my friend",
+            "common_mistake_ar": "الصديق شخص، والضمير المناسب له هو he\nالخطأ|\nIt is my friend\nالصواب|\nHe is my friend\n",
             "example": "I am a student. / She is my friend. / They are students.",
             "examples": [
                 "I am a student.",
@@ -2114,7 +2114,7 @@ export const CORE: any = {
                     "example": "I'm a student. / She's a teacher. / They're friends."
                 }
             ],
-            "common_mistake_ar": "الجملة تحتاج فعل الكينونة is قبل الاسم\nالخطأ|She teacher\nالصواب|She is a teacher",
+            "common_mistake_ar": "الجملة تحتاج فعل الكينونة is قبل الاسم\nالخطأ|\nShe teacher\nالصواب|\nShe is a teacher\n",
             "example": "I am from Canada. / She is my friend. / We are students.",
             "examples": [
                 "I am from Canada.",
@@ -2207,7 +2207,7 @@ export const CORE: any = {
             "title_ar": "فعل الكينونة: المنفي",
             "title_en": "be: negative",
             "book_ref": "",
-            "rule_ar": "النفي بإضافة not بعد am أو is أو are: I am not late، و She isn't here، و They aren't students.",
+            "rule_ar": "النفي بإضافة not بعد am أو is أو are:\nI am not late\n، و\nShe isn't here\n، و\nThey aren't students.",
             "forms": [
                 {
                     "label": "كامل",
@@ -2218,7 +2218,7 @@ export const CORE: any = {
                     "example": "I'm not late. / She isn't here. / They aren't students."
                 }
             ],
-            "common_mistake_ar": "النفي في جملة الكينونة يكون بـ not بعد الفعل\nالخطأ|I no late\nالصواب|I am not late",
+            "common_mistake_ar": "النفي في جملة الكينونة يكون بـ not بعد الفعل\nالخطأ|\nI no late\nالصواب|\nI am not late\n",
             "example": "I am not late. / She isn't a teacher. / They aren't late.",
             "examples": [
                 "I am not late.",
@@ -2236,7 +2236,7 @@ export const CORE: any = {
                         "no"
                     ],
                     "answer": 0,
-                    "why": "I تأخذ am not."
+                    "why": "I تأخذ\nam not."
                 },
                 {
                     "kind": "choice",
@@ -2311,7 +2311,7 @@ export const CORE: any = {
             "title_ar": "فعل الكينونة: السؤال",
             "title_en": "be: yes/no questions",
             "book_ref": "",
-            "rule_ar": "السؤال بتقديم am أو is أو are على الفاعل: Are you a student? والجواب القصير Yes, I am أو No, I'm not.",
+            "rule_ar": "السؤال بتقديم am أو is أو are على الفاعل:\nAre you a student?\nوالجواب القصير Yes,\nI am\nأو No,\nI'm not.",
             "forms": [
                 {
                     "label": "سؤال",
@@ -2322,7 +2322,7 @@ export const CORE: any = {
                     "example": "Yes, I am. / No, I'm not. / Yes, she is. / No, they aren't."
                 }
             ],
-            "common_mistake_ar": "فعل الكينونة يسأل بتقديم are على الفاعل\nالخطأ|Do you are a student\nالصواب|Are you a student?",
+            "common_mistake_ar": "فعل الكينونة يسأل بتقديم are على الفاعل\nالخطأ|\nDo you are a student\nالصواب|\nAre you a student?\n",
             "example": "Are you a student? / Is she your friend? / Are they late?",
             "examples": [
                 "Are you a student?",
@@ -2427,7 +2427,7 @@ export const CORE: any = {
                     "example": "These are my friends. / Those are my friends."
                 }
             ],
-            "common_mistake_ar": "friends جمع، والجمع القريب يأخذ these\nالخطأ|This are my friends\nالصواب|These are my friends",
+            "common_mistake_ar": "friends جمع، والجمع القريب يأخذ these\nالخطأ|\nThis are my friends\nالصواب|\nThese are my friends\n",
             "example": "This is my friend. / These are my friends.",
             "examples": [
                 "This is my friend.",
@@ -2500,7 +2500,7 @@ export const CORE: any = {
                         "Those is my friend."
                     ],
                     "answer": 0,
-                    "why": "مفرد قريب: this is."
+                    "why": "مفرد قريب:\nthis is."
                 }
             ],
             "words_used": [
@@ -2534,7 +2534,7 @@ export const CORE: any = {
                     "example": "family -> families"
                 }
             ],
-            "common_mistake_ar": "العدد أكثر من واحد يحتاج اسمًا في الجمع\nالخطأ|two brother\nالصواب|two brothers",
+            "common_mistake_ar": "العدد أكثر من واحد يحتاج اسمًا في الجمع\nالخطأ|\ntwo brother\nالصواب|\ntwo brothers\n",
             "example": "She has two brothers. / My aunt has three children.",
             "examples": [
                 "She has two brothers.",
@@ -2594,7 +2594,7 @@ export const CORE: any = {
                         "sisteres"
                     ],
                     "answer": 0,
-                    "why": "how many يأخذ جمعًا."
+                    "why": "how many\nيأخذ جمعًا."
                 },
                 {
                     "kind": "say",
@@ -2641,7 +2641,7 @@ export const CORE: any = {
                     "example": "cousin -> cousins"
                 }
             ],
-            "common_mistake_ar": "كلمة children جمع في أصلها، فلا نضيف لها s\nالخطأ|two childrens\nالصواب|two children",
+            "common_mistake_ar": "كلمة children جمع في أصلها، فلا نضيف لها s\nالخطأ|\ntwo childrens\nالصواب|\ntwo children\n",
             "example": "My aunt has three children. / The children are at home.",
             "examples": [
                 "My aunt has three children.",
@@ -2700,7 +2700,7 @@ export const CORE: any = {
                         "childrens"
                     ],
                     "answer": 0,
-                    "why": "how many مع الجمع الشاذ children."
+                    "why": "how many\nمع الجمع الشاذ children."
                 },
                 {
                     "kind": "say",
@@ -2735,7 +2735,7 @@ export const CORE: any = {
             "title_ar": "أدوات التنكير: a و an",
             "title_en": "a / an",
             "book_ref": "",
-            "rule_ar": "a قبل الاسم المفرد الذي يبدأ بصوت ساكن، و an قبل صوت متحرك: a brother، و an uncle.",
+            "rule_ar": "a قبل الاسم المفرد الذي يبدأ بصوت ساكن، و an قبل صوت متحرك:\na brother\n، و\nan uncle.",
             "forms": [
                 {
                     "label": "a",
@@ -2746,7 +2746,7 @@ export const CORE: any = {
                     "example": "an uncle / an aunt"
                 }
             ],
-            "common_mistake_ar": "كلمة uncle تبدأ بصوت متحرك، فتأخذ an لا a\nالخطأ|a uncle\nالصواب|an uncle",
+            "common_mistake_ar": "كلمة uncle تبدأ بصوت متحرك، فتأخذ an لا a\nالخطأ|\na uncle\nالصواب|\nan uncle\n",
             "example": "She has a brother. / He has an aunt.",
             "examples": [
                 "She has a brother.",
@@ -2840,7 +2840,7 @@ export const CORE: any = {
             "title_ar": "أداة التعريف: the",
             "title_en": "the",
             "book_ref": "",
-            "rule_ar": "the للشيء المعروف أو المذكور قبل ذلك: I have a brother. The brother is a student. ولا نضيف the قبل my أو your.",
+            "rule_ar": "the للشيء المعروف أو المذكور قبل ذلك:\nI have a brother.\nThe brother is a student.\nولا نضيف the قبل my أو your.",
             "forms": [
                 {
                     "label": "معروف أو مذكور",
@@ -2851,7 +2851,7 @@ export const CORE: any = {
                     "example": "my family / your brother"
                 }
             ],
-            "common_mistake_ar": "my تحدد الاسم وحدها، فلا تجتمع مع the\nالخطأ|the my family\nالصواب|my family",
+            "common_mistake_ar": "my تحدد الاسم وحدها، فلا تجتمع مع the\nالخطأ|\nthe my family\nالصواب|\nmy family\n",
             "example": "The children are at home. / The family is small.",
             "examples": [
                 "The children are at home.",
@@ -2947,7 +2947,7 @@ export const CORE: any = {
             "title_ar": "الملكية: my و 's",
             "title_en": "Possessives: my, your, 's",
             "book_ref": "",
-            "rule_ar": "my و your و his و her و our و their تأتي قبل الاسم، و 's تضيف ملكية: my friend's name. ولا نقول my friend name.",
+            "rule_ar": "my و your و his و her و our و their تأتي قبل الاسم، و 's تضيف ملكية:\nmy friend's name.\nولا نقول\nmy friend name.",
             "forms": [
                 {
                     "label": "صفة ملكية",
@@ -2958,7 +2958,7 @@ export const CORE: any = {
                     "example": "my friend's name / his friend's job"
                 }
             ],
-            "common_mistake_ar": "الملكية تحتاج 's بعد الاسم\nالخطأ|my friend name\nالصواب|my friend's name",
+            "common_mistake_ar": "الملكية تحتاج 's بعد الاسم\nالخطأ|\nmy friend name\nالصواب|\nmy friend's name\n",
             "example": "What is your sister's name? / His family is small.",
             "examples": [
                 "What is your sister's name?",
@@ -3054,7 +3054,7 @@ export const CORE: any = {
             "title_ar": "السؤال بأداة استفهام",
             "title_en": "be: wh-questions",
             "book_ref": "",
-            "rule_ar": "أداة السؤال ثم am أو is أو are ثم الفاعل: Where are you from? و How old is she?",
+            "rule_ar": "أداة السؤال ثم am أو is أو are ثم الفاعل:\nWhere are you from?\nو\nHow old is she?",
             "forms": [
                 {
                     "label": "سؤال",
@@ -3065,7 +3065,7 @@ export const CORE: any = {
                     "example": "I am from Canada. / She is ten."
                 }
             ],
-            "common_mistake_ar": "في السؤال يتقدم الفعل على الفاعل\nالخطأ|Where you are from\nالصواب|Where are you from?",
+            "common_mistake_ar": "في السؤال يتقدم الفعل على الفاعل\nالخطأ|\nWhere you are from\nالصواب|\nWhere are you from?\n",
             "example": "Where are you from? / How old is she?",
             "examples": [
                 "Where are you from?",
@@ -3137,7 +3137,7 @@ export const CORE: any = {
                         "How old is you?"
                     ],
                     "answer": 0,
-                    "why": "how old ثم are ثم you."
+                    "why": "how old\nثم are ثم you."
                 }
             ],
             "words_used": [
@@ -3159,7 +3159,7 @@ export const CORE: any = {
             "title_ar": "ضمائر المفعول",
             "title_en": "Object pronouns",
             "book_ref": "",
-            "rule_ar": "بعد الفعل أو حرف الجر نستخدم me و you و him و her و it و us و them: I know him، و This is for her.",
+            "rule_ar": "بعد الفعل أو حرف الجر نستخدم me و you و him و her و it و us و them:\nI know him\n، و\nThis is for her.",
             "forms": [
                 {
                     "label": "بعد الفعل",
@@ -3170,7 +3170,7 @@ export const CORE: any = {
                     "example": "with me / for her / to them"
                 }
             ],
-            "common_mistake_ar": "بعد حرف الجر نستخدم ضمير المفعول\nالخطأ|This is for I\nالصواب|This is for me",
+            "common_mistake_ar": "بعد حرف الجر نستخدم ضمير المفعول\nالخطأ|\nThis is for I\nالصواب|\nThis is for me\n",
             "example": "I know him. / She helps us. / This is for her.",
             "examples": [
                 "I know him.",
@@ -3264,7 +3264,7 @@ export const CORE: any = {
             "title_ar": "الملكية: have و has",
             "title_en": "have / has (and have got)",
             "book_ref": "",
-            "rule_ar": "have مع I و you و we و they، و has مع he و she و it: She has a brother، و He has two children. والنفي don't have و doesn't have.",
+            "rule_ar": "have مع I و you و we و they، و has مع he و she و it:\nShe has a brother\n، و\nHe has two children.\nوالنفي\ndon't have\nو\ndoesn't have.",
             "forms": [
                 {
                     "label": "have / has",
@@ -3279,7 +3279,7 @@ export const CORE: any = {
                     "example": "I don't have a car. / Do you have a sister?"
                 }
             ],
-            "common_mistake_ar": "she تأخذ has لا have\nالخطأ|She have a brother\nالصواب|She has a brother",
+            "common_mistake_ar": "she تأخذ has لا have\nالخطأ|\nShe have a brother\nالصواب|\nShe has a brother\n",
             "example": "She has two brothers. / Do you have a sister?",
             "examples": [
                 "She has two brothers.",
@@ -3376,7 +3376,7 @@ export const CORE: any = {
             "title_ar": "أدوات السؤال",
             "title_en": "Question words",
             "book_ref": "",
-            "rule_ar": "who للشخص، و what للشيء، و where للمكان، و when للزمن، و how old للعمر، و how many للعدد.",
+            "rule_ar": "who للشخص، و what للشيء، و where للمكان، و when للزمن، و\nhow old\nللعمر، و\nhow many\nللعدد.",
             "forms": [
                 {
                     "label": "who / what",
@@ -3391,7 +3391,7 @@ export const CORE: any = {
                     "example": "How old is she? / How many brothers do you have?"
                 }
             ],
-            "common_mistake_ar": "السؤال عن العمر يكون بـ how old\nالخطأ|How many old are you\nالصواب|How old are you?",
+            "common_mistake_ar": "السؤال عن العمر يكون بـ\nhow old\nالخطأ|\nHow many old are you\nالصواب|\nHow old are you?\n",
             "example": "Who is he? / Where are you from? / When is your birthday?",
             "examples": [
                 "Who is he?",
@@ -3441,7 +3441,7 @@ export const CORE: any = {
                     "accept": [
                         "How old are you?"
                     ],
-                    "why": "للعمر how old لا how many."
+                    "why": "للعمر\nhow old\nلا\nhow many."
                 },
                 {
                     "kind": "order",
@@ -3490,7 +3490,7 @@ export const CORE: any = {
             "title_ar": "الربط: and و but و or",
             "title_en": "and / but / or",
             "book_ref": "",
-            "rule_ar": "and تجمع، و but تعارض، و or تخيّر: my teacher and my friend، و small but nice، و tea or coffee.",
+            "rule_ar": "and تجمع، و but تعارض، و or تخيّر:\nmy teacher and my friend\n، و\nsmall but nice\n، و\ntea or coffee.",
             "forms": [
                 {
                     "label": "and",
@@ -3505,7 +3505,7 @@ export const CORE: any = {
                     "example": "a brother or a sister"
                 }
             ],
-            "common_mistake_ar": "الاسم المعطوف يحتاج and بين الاسمين\nالخطأ|My teacher my friend are here\nالصواب|My teacher and my friend are here",
+            "common_mistake_ar": "الاسم المعطوف يحتاج and بين الاسمين\nالخطأ|\nMy teacher my friend are here\nالصواب|\nMy teacher and my friend are here\n",
             "example": "My teacher and my friend are here. / Is it a cat or a dog?",
             "examples": [
                 "My teacher and my friend are here.",
@@ -3602,7 +3602,7 @@ export const CORE: any = {
             "title_ar": "الأعداد والقياس",
             "title_en": "Numbers and measure words",
             "book_ref": "",
-            "rule_ar": "العدد يأتي قبل الاسم، والاسم بعده جمع إذا كان العدد أكثر من واحد: two hours، و three days. والعدد نفسه من one إلى twenty ثم hundred.",
+            "rule_ar": "العدد يأتي قبل الاسم، والاسم بعده جمع إذا كان العدد أكثر من واحد:\ntwo hours\n، و\nthree days.\nوالعدد نفسه من one إلى twenty ثم hundred.",
             "forms": [
                 {
                     "label": "الأعداد",
@@ -3613,7 +3613,7 @@ export const CORE: any = {
                     "example": "two hours / three days / five minutes"
                 }
             ],
-            "common_mistake_ar": "العدد فوق الواحد يترك الاسم في الجمع\nالخطأ|two hour\nالصواب|two hours",
+            "common_mistake_ar": "العدد فوق الواحد يترك الاسم في الجمع\nالخطأ|\ntwo hour\nالصواب|\ntwo hours\n",
             "example": "The lesson is two hours. / I have five minutes.",
             "examples": [
                 "The lesson is two hours.",
@@ -3709,7 +3709,7 @@ export const CORE: any = {
             "title_ar": "it للوقت والجو",
             "title_en": "it as an empty subject",
             "book_ref": "",
-            "rule_ar": "نستخدم it للوقت والجو بلا فاعل حقيقي: It is nine o'clock، و It is hot today.",
+            "rule_ar": "نستخدم it للوقت والجو بلا فاعل حقيقي:\nIt is nine o'clock\n، و\nIt is hot today.",
             "forms": [
                 {
                     "label": "الوقت",
@@ -3720,7 +3720,7 @@ export const CORE: any = {
                     "example": "It is hot today."
                 }
             ],
-            "common_mistake_ar": "الجملة تحتاج فاعلًا، والوقت يأخذ it\nالخطأ|Is nine o'clock\nالصواب|It is nine o'clock",
+            "common_mistake_ar": "الجملة تحتاج فاعلًا، والوقت يأخذ it\nالخطأ|\nIs nine o'clock\nالصواب|\nIt is nine o'clock\n",
             "example": "It is nine o'clock. / What time is it? / It is hot today.",
             "examples": [
                 "It is nine o'clock.",
@@ -3793,7 +3793,7 @@ export const CORE: any = {
                         "How time is it?"
                     ],
                     "answer": 0,
-                    "why": "what time ثم is ثم it."
+                    "why": "what time\nثم is ثم it."
                 }
             ],
             "words_used": [
@@ -3815,7 +3815,7 @@ export const CORE: any = {
             "title_ar": "حروف الجر للزمن",
             "title_en": "Prepositions of time: in / on / at",
             "book_ref": "",
-            "rule_ar": "at للساعة، و on لليوم والتاريخ، و in للشهر والسنة وفترات اليوم: at nine، و on Monday، و in the morning.",
+            "rule_ar": "at للساعة، و on لليوم والتاريخ، و in للشهر والسنة وفترات اليوم:\nat nine\n، و\non Monday\n، و\nin the morning.",
             "forms": [
                 {
                     "label": "at",
@@ -3830,7 +3830,7 @@ export const CORE: any = {
                     "example": "in the morning / in the afternoon / in the evening"
                 }
             ],
-            "common_mistake_ar": "أيام الأسبوع تأخذ on لا in\nالخطأ|My birthday is in Monday\nالصواب|on Monday",
+            "common_mistake_ar": "أيام الأسبوع تأخذ on لا in\nالخطأ|\nMy birthday is in Monday\nالصواب|\non Monday\n",
             "example": "I work at nine o'clock. / My birthday is on Monday.",
             "examples": [
                 "I work at nine o'clock.",
@@ -3923,7 +3923,7 @@ export const CORE: any = {
             "title_ar": "ظروف الزمن والمكان",
             "title_en": "Adverbs of time and place",
             "book_ref": "",
-            "rule_ar": "today و tomorrow و yesterday للزمن، و here و there للمكان، وتأتي في نهاية الجملة: I am here today.",
+            "rule_ar": "today و tomorrow و yesterday للزمن، و here و there للمكان، وتأتي في نهاية الجملة:\nI am here today.",
             "forms": [
                 {
                     "label": "زمن",
@@ -3934,7 +3934,7 @@ export const CORE: any = {
                     "example": "here / there"
                 }
             ],
-            "common_mistake_ar": "المكان يجيء قبل الزمن في الجملة\nالخطأ|I am today here\nالصواب|I am here today",
+            "common_mistake_ar": "المكان يجيء قبل الزمن في الجملة\nالخطأ|\nI am today here\nالصواب|\nI am here today\n",
             "example": "I am here today. / We are there tomorrow.",
             "examples": [
                 "I am here today.",
@@ -4033,7 +4033,7 @@ export const CORE: any = {
             "title_ar": "ظروف التكرار",
             "title_en": "Adverbs of frequency",
             "book_ref": "",
-            "rule_ar": "always و often و sometimes و never تأتي قبل الفعل الأساسي، وبعد فعل الكينونة: I always study، و She is always here. و never تنفي وحدها بلا don't: I never study تعني لا أدرس أبدًا.",
+            "rule_ar": "always و often و sometimes و never تأتي قبل الفعل الأساسي، وبعد فعل الكينونة:\nI always study\n، و\nShe is always here.\nو never تنفي وحدها بلا don't:\nI never study\nتعني لا أدرس أبدًا.",
             "forms": [
                 {
                     "label": "قبل الفعل",
@@ -4044,7 +4044,7 @@ export const CORE: any = {
                     "example": "She is always here. / I am never late."
                 }
             ],
-            "common_mistake_ar": "ظرف التكرار يجيء قبل الفعل الأساسي\nالخطأ|I study always\nالصواب|I always study",
+            "common_mistake_ar": "ظرف التكرار يجيء قبل الفعل الأساسي\nالخطأ|\nI study always\nالصواب|\nI always study\n",
             "example": "I always study in the morning. / I am never late.",
             "examples": [
                 "I always study in the morning.",
@@ -4141,7 +4141,7 @@ export const CORE: any = {
             "title_ar": "some و any",
             "title_en": "some / any",
             "book_ref": "",
-            "rule_ar": "some في الإثبات، و any في النفي والسؤال: I have some bread، و I don't have any milk، و Do you have any water?",
+            "rule_ar": "some في الإثبات، و any في النفي والسؤال:\nI have some bread\n، و\nI don't have any milk\n، و\nDo you have any water?",
             "forms": [
                 {
                     "label": "some",
@@ -4152,7 +4152,7 @@ export const CORE: any = {
                     "example": "I don't have any bread. / Do you have any water?"
                 }
             ],
-            "common_mistake_ar": "النفي يأخذ any لا some\nالخطأ|I don't have some milk\nالصواب|I don't have any milk",
+            "common_mistake_ar": "النفي يأخذ any لا some\nالخطأ|\nI don't have some milk\nالصواب|\nI don't have any milk\n",
             "example": "I have some bread. / Do you have any water?",
             "examples": [
                 "I have some bread.",
@@ -4247,7 +4247,7 @@ export const CORE: any = {
             "title_ar": "المضارع البسيط: المثبت",
             "title_en": "Present simple: affirmative",
             "book_ref": "",
-            "rule_ar": "المضارع البسيط للعادة، والفعل لا يتغير مع I و you و we و they: I eat bread every day.",
+            "rule_ar": "المضارع البسيط للعادة، والفعل لا يتغير مع I و you و we و they:\nI eat bread every day.",
             "forms": [
                 {
                     "label": "مثبت",
@@ -4258,7 +4258,7 @@ export const CORE: any = {
                     "example": "They eat rice every day."
                 }
             ],
-            "common_mistake_ar": "العادة في المضارع البسيط بلا ing\nالخطأ|I eating bread\nالصواب|I eat bread",
+            "common_mistake_ar": "العادة في المضارع البسيط بلا ing\nالخطأ|\nI eating bread\nالصواب|\nI eat bread\n",
             "example": "I eat bread every day. / We drink tea in the morning.",
             "examples": [
                 "I eat bread every day.",
@@ -4353,7 +4353,7 @@ export const CORE: any = {
             "title_ar": "المضارع البسيط: he و she",
             "title_en": "Present simple: third person -s",
             "book_ref": "",
-            "rule_ar": "مع he و she و it نضيف s إلى الفعل: she drinks، و he eats. والفعل المنتهي بـ o أو sh أو ch يأخذ es: goes، و watches.",
+            "rule_ar": "مع he و she و it نضيف s إلى الفعل:\nshe drinks\n، و\nhe eats.\nوالفعل المنتهي بـ o أو sh أو ch يأخذ es: goes، و watches.",
             "forms": [
                 {
                     "label": "+ s",
@@ -4364,7 +4364,7 @@ export const CORE: any = {
                     "example": "go -> goes / watch -> watches"
                 }
             ],
-            "common_mistake_ar": "الفعل مع she يأخذ s\nالخطأ|She drink tea\nالصواب|She drinks tea",
+            "common_mistake_ar": "الفعل مع she يأخذ s\nالخطأ|\nShe drink tea\nالصواب|\nShe drinks tea\n",
             "example": "She drinks tea. / He eats rice every day.",
             "examples": [
                 "She drinks tea.",
@@ -4458,7 +4458,7 @@ export const CORE: any = {
             "title_ar": "like و would like",
             "title_en": "like / love / hate + -ing: would like",
             "book_ref": "",
-            "rule_ar": "بعد like و love و hate يأتي اسم أو فعل مع ing: I like tea، و I like reading. و would like للطلب: I would like some water.",
+            "rule_ar": "بعد like و love و hate يأتي اسم أو فعل مع ing:\nI like tea\n، و\nI like reading.\nو\nwould like\nللطلب:\nI would like some water.",
             "forms": [
                 {
                     "label": "+ اسم",
@@ -4473,7 +4473,7 @@ export const CORE: any = {
                     "example": "I would like some water."
                 }
             ],
-            "common_mistake_ar": "الفعل بعد like يأخذ ing\nالخطأ|I like read\nالصواب|I like reading",
+            "common_mistake_ar": "الفعل بعد like يأخذ ing\nالخطأ|\nI like read\nالصواب|\nI like reading\n",
             "example": "I like tea. / I like reading. / I would like some water.",
             "examples": [
                 "I like tea.",
@@ -4521,7 +4521,7 @@ export const CORE: any = {
                         "like"
                     ],
                     "answer": "I would like some water.",
-                    "why": "would like ثم الاسم."
+                    "why": "would like\nثم الاسم."
                 },
                 {
                     "kind": "choice",
@@ -4544,7 +4544,7 @@ export const CORE: any = {
                         "I will like some water."
                     ],
                     "answer": 0,
-                    "why": "would like للطلب."
+                    "why": "would like\nللطلب."
                 }
             ],
             "words_used": [
@@ -4570,7 +4570,7 @@ export const CORE: any = {
             "title_ar": "الطلب بـ Can I",
             "title_en": "can for requests",
             "book_ref": "",
-            "rule_ar": "للطلب المهذب نسأل بـ Can I: Can I have the menu? و Can I have the bill? والجواب Yes, of course.",
+            "rule_ar": "للطلب المهذب نسأل بـ\nCan I\n:\nCan I have the menu?\nو\nCan I have the bill?\nوالجواب Yes,\nof course.",
             "forms": [
                 {
                     "label": "طلب",
@@ -4581,7 +4581,7 @@ export const CORE: any = {
                     "example": "Yes, of course. / Here you are."
                 }
             ],
-            "common_mistake_ar": "الطلب سؤال يبدأ بـ Can\nالخطأ|I can have the bill?\nالصواب|Can I have the bill?",
+            "common_mistake_ar": "الطلب سؤال يبدأ بـ Can\nالخطأ|\nI can have the bill?\nالصواب|\nCan I have the bill?\n",
             "example": "Can I have the menu? / Can I have the bill?",
             "examples": [
                 "Can I have the menu?",
@@ -4642,7 +4642,7 @@ export const CORE: any = {
                         "Yes, am I."
                     ],
                     "answer": 0,
-                    "why": "الجواب المهذب: Yes, of course."
+                    "why": "الجواب المهذب: Yes,\nof course."
                 },
                 {
                     "kind": "say",
@@ -4682,7 +4682,7 @@ export const CORE: any = {
                     "example": "bed + room = bedroom / bath + room = bathroom"
                 }
             ],
-            "common_mistake_ar": "في الكلمة المركبة يجيء الوصف أولًا\nالخطأ|the room bed\nالصواب|the bedroom",
+            "common_mistake_ar": "في الكلمة المركبة يجيء الوصف أولًا\nالخطأ|\nthe room bed\nالصواب|\nthe bedroom\n",
             "example": "The bedroom is small. / The bathroom is clean.",
             "examples": [
                 "The bedroom is small.",
@@ -4731,7 +4731,7 @@ export const CORE: any = {
                         "room"
                     ],
                     "answer": "I am in the living room.",
-                    "why": "living room كلمة واحدة."
+                    "why": "living room\nكلمة واحدة."
                 },
                 {
                     "kind": "choice",
@@ -4780,7 +4780,7 @@ export const CORE: any = {
             "title_ar": "there is و there are",
             "title_en": "there is / there are",
             "book_ref": "",
-            "rule_ar": "there is للمفرد، و there are للجمع: There is a bed in the room، و There are two chairs.",
+            "rule_ar": "there is\nللمفرد، و\nthere are\nللجمع:\nThere is a bed in the room\n، و\nThere are two chairs.",
             "forms": [
                 {
                     "label": "there is",
@@ -4795,7 +4795,7 @@ export const CORE: any = {
                     "example": "There isn't a table. / Are there any chairs?"
                 }
             ],
-            "common_mistake_ar": "chairs جمع، والجمع يأخذ there are\nالخطأ|There is two chairs\nالصواب|There are two chairs",
+            "common_mistake_ar": "chairs جمع، والجمع يأخذ\nthere are\nالخطأ|\nThere is two chairs\nالصواب|\nThere are two chairs\n",
             "example": "There is a bed in the room. / There are two chairs.",
             "examples": [
                 "There is a bed in the room.",
@@ -4813,7 +4813,7 @@ export const CORE: any = {
                         "There have"
                     ],
                     "answer": 0,
-                    "why": "المفرد يأخذ there is."
+                    "why": "المفرد يأخذ\nthere is."
                 },
                 {
                     "kind": "choice",
@@ -4824,7 +4824,7 @@ export const CORE: any = {
                         "It are"
                     ],
                     "answer": 0,
-                    "why": "الجمع يأخذ there are."
+                    "why": "الجمع يأخذ\nthere are."
                 },
                 {
                     "kind": "fix",
@@ -4832,7 +4832,7 @@ export const CORE: any = {
                     "accept": [
                         "There are two chairs."
                     ],
-                    "why": "الجمع يأخذ there are."
+                    "why": "الجمع يأخذ\nthere are."
                 },
                 {
                     "kind": "order",
@@ -4843,7 +4843,7 @@ export const CORE: any = {
                         "is"
                     ],
                     "answer": "There is a table.",
-                    "why": "there is ثم الاسم المفرد."
+                    "why": "there is\nثم الاسم المفرد."
                 },
                 {
                     "kind": "choice",
@@ -4854,7 +4854,7 @@ export const CORE: any = {
                         "There are"
                     ],
                     "answer": 0,
-                    "why": "السؤال عن الجمع: Are there."
+                    "why": "السؤال عن الجمع:\nAre there."
                 },
                 {
                     "kind": "say",
@@ -4866,7 +4866,7 @@ export const CORE: any = {
                         "There have a bed in the room."
                     ],
                     "answer": 0,
-                    "why": "المفرد: there is."
+                    "why": "المفرد:\nthere is."
                 }
             ],
             "words_used": [
@@ -4889,7 +4889,7 @@ export const CORE: any = {
             "title_ar": "الأمر",
             "title_en": "Imperatives",
             "book_ref": "",
-            "rule_ar": "الأمر بالفعل في المصدر بلا فاعل: Open the door. والنفي بـ Don't: Don't close the window.",
+            "rule_ar": "الأمر بالفعل في المصدر بلا فاعل:\nOpen the door.\nوالنفي بـ Don't:\nDon't close the window.",
             "forms": [
                 {
                     "label": "أمر",
@@ -4900,7 +4900,7 @@ export const CORE: any = {
                     "example": "Don't open the window."
                 }
             ],
-            "common_mistake_ar": "الأمر لا يحتاج فاعلًا\nالخطأ|You close the door\nالصواب|Close the door",
+            "common_mistake_ar": "الأمر لا يحتاج فاعلًا\nالخطأ|\nYou close the door\nالصواب|\nClose the door\n",
             "example": "Open the door. / Close the window.",
             "examples": [
                 "Open the door.",
@@ -4992,7 +4992,7 @@ export const CORE: any = {
             "title_ar": "حروف الجر للمكان",
             "title_en": "Prepositions of place",
             "book_ref": "",
-            "rule_ar": "in داخل، و on على، و at عند، و next to بجانب، و between بين: in the room، و on the table، و between the chairs.",
+            "rule_ar": "in داخل، و on على، و at عند، و\nnext to\nبجانب، و between بين:\nin the room\n، و\non the table\n، و\nbetween the chairs.",
             "forms": [
                 {
                     "label": "in / on / at",
@@ -5003,7 +5003,7 @@ export const CORE: any = {
                     "example": "next to the window / between the chairs"
                 }
             ],
-            "common_mistake_ar": "المفتاح على سطح الطاولة لا داخلها\nالخطأ|The key is in the table\nالصواب|on the table",
+            "common_mistake_ar": "المفتاح على سطح الطاولة لا داخلها\nالخطأ|\nThe key is in the table\nالصواب|\non the table\n",
             "example": "The key is on the table. / The phone is in the room.",
             "examples": [
                 "The key is on the table.",
@@ -5064,7 +5064,7 @@ export const CORE: any = {
                         "window"
                     ],
                     "answer": "The chair is next to the window.",
-                    "why": "next to ثم الاسم."
+                    "why": "next to\nثم الاسم."
                 },
                 {
                     "kind": "say",
@@ -5099,7 +5099,7 @@ export const CORE: any = {
             "title_ar": "المضارع البسيط: المنفي",
             "title_en": "Present simple: negative",
             "book_ref": "",
-            "rule_ar": "النفي في المضارع البسيط بـ don't أو doesn't ثم المصدر: I don't drink coffee، و She doesn't eat meat.",
+            "rule_ar": "النفي في المضارع البسيط بـ don't أو doesn't ثم المصدر:\nI don't drink coffee\n، و\nShe doesn't eat meat.",
             "forms": [
                 {
                     "label": "don't",
@@ -5110,7 +5110,7 @@ export const CORE: any = {
                     "example": "She doesn't eat meat."
                 }
             ],
-            "common_mistake_ar": "بعد doesn't يعود الفعل إلى المصدر\nالخطأ|She doesn't eats meat\nالصواب|She doesn't eat meat",
+            "common_mistake_ar": "بعد doesn't يعود الفعل إلى المصدر\nالخطأ|\nShe doesn't eats meat\nالصواب|\nShe doesn't eat meat\n",
             "example": "I don't drink coffee. / She doesn't eat meat.",
             "examples": [
                 "I don't drink coffee.",
@@ -5179,7 +5179,7 @@ export const CORE: any = {
                         "I don't drinks coffee."
                     ],
                     "answer": 0,
-                    "why": "I don't ثم المصدر."
+                    "why": "I don't\nثم المصدر."
                 }
             ],
             "words_used": [
@@ -5203,7 +5203,7 @@ export const CORE: any = {
             "title_ar": "المضارع البسيط: السؤال",
             "title_en": "Present simple: yes/no questions",
             "book_ref": "",
-            "rule_ar": "السؤال بـ Do أو Does ثم الفاعل ثم المصدر: Do you drink tea? و Does she eat meat? والجواب Yes, I do أو No, she doesn't.",
+            "rule_ar": "السؤال بـ Do أو Does ثم الفاعل ثم المصدر:\nDo you drink tea?\nو\nDoes she eat meat?\nوالجواب Yes,\nI do\nأو No,\nshe doesn't.",
             "forms": [
                 {
                     "label": "Do",
@@ -5218,7 +5218,7 @@ export const CORE: any = {
                     "example": "Yes, I do. / No, she doesn't."
                 }
             ],
-            "common_mistake_ar": "بعد Does يعود الفعل إلى المصدر\nالخطأ|Does she eats meat?\nالصواب|Does she eat meat?",
+            "common_mistake_ar": "بعد Does يعود الفعل إلى المصدر\nالخطأ|\nDoes she eats meat?\nالصواب|\nDoes she eat meat?\n",
             "example": "Do you drink tea? / Does she eat meat?",
             "examples": [
                 "Do you drink tea?",
@@ -5312,7 +5312,7 @@ export const CORE: any = {
             "title_ar": "الصفة قبل الاسم وبعده",
             "title_en": "Adjectives before a noun and after be",
             "book_ref": "",
-            "rule_ar": "الصفة تأتي قبل الاسم أو بعد be: a red shirt، و The shirt is red. ولا تتغير مع الجمع.",
+            "rule_ar": "الصفة تأتي قبل الاسم أو بعد be:\na red shirt\n، و\nThe shirt is red.\nولا تتغير مع الجمع.",
             "forms": [
                 {
                     "label": "قبل الاسم",
@@ -5323,7 +5323,7 @@ export const CORE: any = {
                     "example": "The shirt is red. / The shoes are black."
                 }
             ],
-            "common_mistake_ar": "الصفة تجيء قبل الاسم في الإنجليزية\nالخطأ|a shirt red\nالصواب|a red shirt",
+            "common_mistake_ar": "الصفة تجيء قبل الاسم في الإنجليزية\nالخطأ|\na shirt red\nالصواب|\na red shirt\n",
             "example": "I have a red shirt. / The shirt is cheap.",
             "examples": [
                 "I have a red shirt.",
@@ -5417,7 +5417,7 @@ export const CORE: any = {
             "title_ar": "much و many و a lot of",
             "title_en": "much / many / a lot of",
             "book_ref": "",
-            "rule_ar": "many مع المعدود، و much مع غير المعدود، و a lot of مع الاثنين: many shoes، و much money، و a lot of water.",
+            "rule_ar": "many مع المعدود، و much مع غير المعدود، و\na lot of\nمع الاثنين:\nmany shoes\n، و\nmuch money\n، و\na lot of water.",
             "forms": [
                 {
                     "label": "many",
@@ -5432,7 +5432,7 @@ export const CORE: any = {
                     "example": "a lot of shoes / a lot of water"
                 }
             ],
-            "common_mistake_ar": "كلمة money غير معدودة، فتأخذ much لا many\nالخطأ|I don't have many money\nالصواب|much money",
+            "common_mistake_ar": "كلمة money غير معدودة، فتأخذ much لا many\nالخطأ|\nI don't have many money\nالصواب|\nmuch money\n",
             "example": "I don't have much money. / There are many shoes.",
             "examples": [
                 "I don't have much money.",
@@ -5471,7 +5471,7 @@ export const CORE: any = {
                         "much of"
                     ],
                     "answer": 0,
-                    "why": "a lot of مع الاثنين."
+                    "why": "a lot of\nمع الاثنين."
                 },
                 {
                     "kind": "fix",
@@ -5489,7 +5489,7 @@ export const CORE: any = {
                         "many"
                     ],
                     "answer": 0,
-                    "why": "السعر: how much."
+                    "why": "السعر:\nhow much."
                 },
                 {
                     "kind": "say",
@@ -5526,7 +5526,7 @@ export const CORE: any = {
             "title_ar": "المقارنة بـ than",
             "title_en": "Comparative adjectives",
             "book_ref": "",
-            "rule_ar": "المقارنة بإضافة er للصفة القصيرة أو more للطويلة ثم than: cheaper than، و more expensive than.",
+            "rule_ar": "المقارنة بإضافة er للصفة القصيرة أو more للطويلة ثم than:\ncheaper than\n، و\nmore expensive than.",
             "forms": [
                 {
                     "label": "-er + than",
@@ -5537,7 +5537,7 @@ export const CORE: any = {
                     "example": "expensive -> more expensive than"
                 }
             ],
-            "common_mistake_ar": "الصفة القصيرة مثل cheap تأخذ er وحدها ولا تجمعها مع more\nالخطأ|more cheaper\nالصواب|cheaper",
+            "common_mistake_ar": "الصفة القصيرة مثل cheap تأخذ er وحدها ولا تجمعها مع more\nالخطأ|\nmore cheaper\nالصواب|\ncheaper\n",
             "example": "This shirt is cheaper than that one. / The bag is more expensive than the shoes.",
             "examples": [
                 "This shirt is cheaper than that one.",
@@ -5631,7 +5631,7 @@ export const CORE: any = {
             "title_ar": "التفضيل بـ the",
             "title_en": "Superlative adjectives",
             "book_ref": "",
-            "rule_ar": "التفضيل بإضافة est للصفة القصيرة أو most للطويلة مع the: the cheapest، و the most expensive.",
+            "rule_ar": "التفضيل بإضافة est للصفة القصيرة أو most للطويلة مع the:\nthe cheapest\n، و\nthe most expensive.",
             "forms": [
                 {
                     "label": "the -est",
@@ -5642,7 +5642,7 @@ export const CORE: any = {
                     "example": "the most expensive"
                 }
             ],
-            "common_mistake_ar": "الصفة القصيرة تأخذ est وحدها ولا تجمعها مع most\nالخطأ|the most cheapest\nالصواب|the cheapest",
+            "common_mistake_ar": "الصفة القصيرة تأخذ est وحدها ولا تجمعها مع most\nالخطأ|\nthe most cheapest\nالصواب|\nthe cheapest\n",
             "example": "This is the cheapest shirt. / That is the most expensive bag.",
             "examples": [
                 "This is the cheapest shirt.",
@@ -5736,14 +5736,14 @@ export const CORE: any = {
             "title_ar": "المضارع المستمر: المثبت",
             "title_en": "Present continuous: affirmative",
             "book_ref": "",
-            "rule_ar": "المضارع المستمر لما يحدث الآن: am أو is أو are ثم الفعل + ing: I am looking for a shirt.",
+            "rule_ar": "المضارع المستمر لما يحدث الآن: am أو is أو are ثم الفعل + ing:\nI am looking for a shirt.",
             "forms": [
                 {
                     "label": "am/is/are + ing",
                     "example": "I am looking. / She is trying on a jacket. / They are waiting."
                 }
             ],
-            "common_mistake_ar": "المضارع المستمر يحتاج am قبل الفعل\nالخطأ|I looking for a shirt\nالصواب|I am looking for a shirt",
+            "common_mistake_ar": "المضارع المستمر يحتاج am قبل الفعل\nالخطأ|\nI looking for a shirt\nالصواب|\nI am looking for a shirt\n",
             "example": "I am looking for a shirt. / She is trying on a jacket.",
             "examples": [
                 "I am looking for a shirt.",
@@ -5836,7 +5836,7 @@ export const CORE: any = {
             "title_ar": "المضارع المستمر: المنفي",
             "title_en": "Present continuous: negative",
             "book_ref": "",
-            "rule_ar": "النفي بإضافة not بعد am أو is أو are: I am not working today، و She isn't buying anything.",
+            "rule_ar": "النفي بإضافة not بعد am أو is أو are:\nI am not working today\n، و\nShe isn't buying anything.",
             "forms": [
                 {
                     "label": "not",
@@ -5847,7 +5847,7 @@ export const CORE: any = {
                     "example": "She isn't buying anything. / They aren't waiting."
                 }
             ],
-            "common_mistake_ar": "النفي في المضارع المستمر يكون بعد am\nالخطأ|I not working today\nالصواب|I am not working today",
+            "common_mistake_ar": "النفي في المضارع المستمر يكون بعد am\nالخطأ|\nI not working today\nالصواب|\nI am not working today\n",
             "example": "I am not working today. / She isn't buying anything.",
             "examples": [
                 "I am not working today.",
@@ -5918,7 +5918,7 @@ export const CORE: any = {
                         "I am not work today."
                     ],
                     "answer": 0,
-                    "why": "am not ثم الفعل + ing."
+                    "why": "am not\nثم الفعل + ing."
                 }
             ],
             "words_used": [

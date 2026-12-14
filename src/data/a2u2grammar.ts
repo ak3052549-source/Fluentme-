@@ -11,14 +11,14 @@ export const A2U2_GRAMMAR: any[] = [
         "title_ar": "one و ones بدل تكرار الاسم",
         "title_en": "one and ones instead of repeating the noun",
         "book_ref": "",
-        "rule_ar": "نستخدم one بدل الاسم المفرد الذي ذكرناه من قبل، و ones بدل الجمع: I'd like the blue one. وبعد الصفة أو بعد this و that و the نضع one ولا نكرر الاسم: the small one، these ones. وفي السؤال عن الاختيار نقول which one؟",
+        "rule_ar": "نستخدم one بدل الاسم المفرد الذي ذكرناه من قبل، و ones بدل الجمع:\nI'd like the blue one.\nوبعد الصفة أو بعد this و that و the نضع one ولا نكرر الاسم:\nthe small one\n،\nthese ones.\nوفي السؤال عن الاختيار نقول\nwhich one\n؟",
         "forms": [
             { "label": "مفرد", "example": "the blue one / a small one / this one" },
             { "label": "جمع", "example": "the blue ones / larger ones / these ones" },
             { "label": "سؤال", "example": "Which one? / Which ones do you want?" },
             { "label": "بعد صفة", "example": "I'd like a larger one. / Do you have cheaper ones?" }
         ],
-        "common_mistake_ar": "الخطأ|I'd like the blue.\nالصواب|I'd like the blue one.",
+        "common_mistake_ar": "الخطأ|\nI'd like the blue.\nالصواب|\nI'd like the blue one.\n",
         "example": "I'd like the blue one. / These are too small. Do you have larger ones? / Which one do you prefer?",
         "examples": [
             "I'd like the blue one.",
@@ -29,7 +29,7 @@ export const A2U2_GRAMMAR: any[] = [
             { "kind": "choice", "q": "I'd like the blue ___.", "options": ["one", "ones", "it", "them"], "answer": 0, "why": "المفرد المذكور سابقًا يعود بـ one." },
             { "kind": "choice", "q": "These shoes are small. Do you have larger ___?", "options": ["ones", "one", "them", "some"], "answer": 0, "why": "الجمع يعود بـ ones." },
             { "kind": "fix", "wrong": "I'd like the black.", "accept": ["I'd like the black one.", "I'd like the black one"], "why": "بعد الصفة نضع one بدل تكرار الاسم." },
-            { "kind": "order", "tokens": ["do", "you", "one", "Which", "?", "prefer"], "answer": "Which one do you prefer?", "why": "السؤال عن الاختيار: Which one." },
+            { "kind": "order", "tokens": ["do", "you", "one", "Which", "?", "prefer"], "answer": "Which one do you prefer?", "why": "السؤال عن الاختيار:\nWhich one." },
             { "kind": "choice", "q": "This shirt is too big. Could I see a smaller ___?", "options": ["one", "ones", "it", "this"], "answer": 0, "why": "المفرد يعود بـ one." },
             { "kind": "say", "prompt_ar": "تطلب من البائع مقاسًا أكبر من دون تكرار كلمة القميص.", "accept": ["Do you have a larger one?", "Could I have a larger one?", "Do you have larger ones?"], "why": "Do you have a larger one?" }
         ],
@@ -45,14 +45,14 @@ export const A2U2_GRAMMAR: any[] = [
         "title_ar": "too و enough",
         "title_en": "too and enough",
         "book_ref": "",
-        "rule_ar": "too تعني أكثر من اللازم، فتقول إن الشيء لا يناسبك: It's too tight. و enough تعني بالقدر الكافي، وتأتي بعد الصفة: It's not big enough. ولا نستخدم very مكان too، لأن very تصف ولا تشكو.",
+        "rule_ar": "too تعني أكثر من اللازم، فتقول إن الشيء لا يناسبك:\nIt's too tight.\nو enough تعني بالقدر الكافي، وتأتي بعد الصفة:\nIt's not big enough.\nولا نستخدم very مكان too، لأن very تصف ولا تشكو.",
         "forms": [
             { "label": "أكثر من اللازم", "example": "It's too tight. / These are too small." },
             { "label": "ليس بالقدر الكافي", "example": "It's not big enough. / The queue is not short enough." },
             { "label": "كمية", "example": "too much money / too many people" },
             { "label": "بعدها", "example": "too + صفة / صفة + enough" }
         ],
-        "common_mistake_ar": "الخطأ|It's very tight for me.\nالصواب|It's too tight for me.",
+        "common_mistake_ar": "الخطأ|\nIt's very tight for me.\nالصواب|\nIt's too tight for me.\n",
         "example": "It's too tight. / It's not big enough. / These shoes are too small for me.",
         "examples": [
             "It's too tight.",
@@ -64,7 +64,7 @@ export const A2U2_GRAMMAR: any[] = [
             { "kind": "choice", "q": "The shirt is not big ___.", "options": ["enough", "too", "very", "much"], "answer": 0, "why": "enough تأتي بعد الصفة." },
             { "kind": "fix", "wrong": "It's very expensive for me.", "accept": ["It's too expensive for me."], "why": "الشكوى من السعر تكون بـ too لا very." },
             { "kind": "order", "tokens": ["enough", "not", "It's", "big"], "answer": "It's not big enough.", "why": "not ثم الصفة ثم enough." },
-            { "kind": "choice", "q": "There are ___ people in the queue today.", "options": ["too many", "too much", "enough many", "very much"], "answer": 0, "why": "مع الجمع المعدود نستخدم too many." },
+            { "kind": "choice", "q": "There are ___ people in the queue today.", "options": ["too many", "too much", "enough many", "very much"], "answer": 0, "why": "مع الجمع المعدود نستخدم\ntoo many." },
             { "kind": "say", "prompt_ar": "تقول للبائع إن المقاس ضيّق جدًا.", "accept": ["It's too tight.", "This one is too tight.", "It is too tight."], "why": "It's too tight." }
         ],
         "quiz_ids": []

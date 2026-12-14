@@ -11,7 +11,7 @@ export const B1U5_GRAMMAR: any[] = [
         "title_ar": "الجملة الواصلة: who و which و where",
         "title_en": "relative clauses: who, which and where",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "نضع جملة صغيرة بعد الاسم لنقول أي شخص أو أي شيء أو أي مكان نقصده. للأشخاص who، وللأشياء which أو that، وللأماكن where. ولا نعيد الاسم بعدها: نقول the teacher who taught us، لا the teacher who he taught us.",
+        "rule_ar": "نضع جملة صغيرة بعد الاسم لنقول أي شخص أو أي شيء أو أي مكان نقصده. للأشخاص who، وللأشياء which أو that، وللأماكن where. ولا نعيد الاسم بعدها: نقول\nthe teacher who taught us\n، لا\nthe teacher who he taught us.",
         "forms": [
             {
                 "label": "للشخص",
@@ -26,7 +26,7 @@ export const B1U5_GRAMMAR: any[] = [
                 "example": "The library where I study is quiet."
             }
         ],
-        "common_mistake_ar": "الخطأ|The teacher who he taught us was kind.\nالصواب|The teacher who taught us was kind.",
+        "common_mistake_ar": "الخطأ|\nThe teacher who he taught us was kind.\nالصواب|\nThe teacher who taught us was kind.\n",
         "example": "The lecturer who teaches us is new. / The book that helped me is cheap. / The library where I study is quiet.",
         "examples": [
             "The lecturer who teaches us is new.",
@@ -115,7 +115,7 @@ export const B1U5_GRAMMAR: any[] = [
         "title_ar": "الشرط الأول: إن فعلت هذا، سيحدث ذاك",
         "title_en": "the first conditional",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "نتكلم عن شيء محتمل في المستقبل: if + المضارع البسيط، ثم will + المصدر. لا نستخدم will بعد if: نقول if you revise, you will pass، لا if you will revise. والجزء الثاني يمكن أن يكون can أو أمرًا.",
+        "rule_ar": "نتكلم عن شيء محتمل في المستقبل: if + المضارع البسيط، ثم will + المصدر. لا نستخدم will بعد if: نقول\nif you revise\n,\nyou will pass\n، لا\nif you will revise.\nوالجزء الثاني يمكن أن يكون can أو أمرًا.",
         "forms": [
             {
                 "label": "if + مضارع، will",
@@ -130,7 +130,7 @@ export const B1U5_GRAMMAR: any[] = [
                 "example": "If you read aloud, correct the spelling."
             }
         ],
-        "common_mistake_ar": "الخطأ|If you will revise, you will pass.\nالصواب|If you revise, you will pass.",
+        "common_mistake_ar": "الخطأ|\nIf you will revise, you will pass.\nالصواب|\nIf you revise, you will pass.\n",
         "example": "If you revise every week, you will pass. / If you take biology, you can study medicine. / If you read aloud, correct the spelling.",
         "examples": [
             "If you revise every week, you will pass.",
