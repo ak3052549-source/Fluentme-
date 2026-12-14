@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { AppFrame } from './shell';
 import { D } from './data';
 import { DRILL } from './data/drill';
+import { StartDay } from './StartDay';
 import { buildLessons, migrateLessons, Lesson, LessonRun } from './Lesson';
 import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
 // The screens a learner does not open on the first tap are loaded when they are
@@ -375,6 +376,8 @@ export function App() {
                 <p className="fm-hellosub" data-rev style={{ '--d': '320ms' } as any}>
                     {doneCount === 0 ? 'ثلاثة دروس اليوم، كل درس ثمانية أسئلة. ابدأ بالأول.' : `أتممت ${lessonNounAcc(doneCount)} من ${fmt(lessons.length)}. تابع من حيث توقفت.`}
                 </p>
+
+                <StartDay start={p.start || ''} onSet={(d) => commit({ ...p, start: d })} />
 
                 <section className="fm-mission" data-rev style={{ '--d': '360ms' } as any}>
                     <div className="fm-mission-head">

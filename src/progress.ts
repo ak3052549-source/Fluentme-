@@ -18,13 +18,16 @@ export type Progress = {
     // Steps finished inside a unit: a grammar point's id, or "D:<unit>" for its
     // conversation. The exam is read from units, not from here.
     steps: Record<string, number>;
+    // The day the learner says they started the course, as a local day key.
+    // Empty means they have not said, and the app asks rather than guessing.
+    start: string;
 };
 
 const KEY = 'fm3';
 // Saved places are versioned: an older object is migrated on read, never
 // discarded, and a newer one is left alone rather than overwritten blindly.
 const STORAGE_VERSION = 2;
-const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: false, srs: {}, units: {}, steps: {} };
+const blank: Progress = { xp: 0, streak: 0, lastDay: '', lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: false, srs: {}, units: {}, steps: {}, start: '' };
 
 let memory: Progress | null = null;
 let storageOk = true;
@@ -133,7 +136,8 @@ export function packPlace(p: Progress, now = Date.now()): string {
         // the schedule is rebuilt from what is done.
         l: p.lessons,
         st: p.steps,
-        u: p.units
+        u: p.units,
+        sd: p.start || ''
     };
     return b64e(JSON.stringify(slim));
 }
@@ -154,6 +158,7 @@ export function unpackPlace(token: string): { progress: Progress; at: number } |
                 lessons: o.l || {},
                 steps: o.st || {},
                 units: o.u || {},
+                start: String(o.sd || ''),
                 srs: {},
                 days: {}
             }

@@ -41,7 +41,7 @@ export function seedScreen(): SeedScreen {
 }
 
 function base(): Progress {
-    return { xp: 0, streak: 0, lastDay: today(), lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: true, srs: {}, units: {}, steps: {} };
+    return { xp: 0, streak: 0, lastDay: today(), lessons: {}, weak: {}, seen: {}, placement: '', days: {}, paid: {}, placed: true, srs: {}, units: {}, steps: {}, start: '' };
 }
 
 function finishUnit(p: Progress, u: string) {
