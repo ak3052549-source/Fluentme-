@@ -22,10 +22,31 @@ export function dayNumber(start: string, now: Date = new Date()): number | null 
     return days + 1;
 }
 
+// The learner writes a date the way a person writes one here: day, month, year.
+// The label pads to two digits so 6/12 and 06/12 never look like two different
+// shapes of the same day.
 export function startLabel(start: string): string {
     const m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(start);
     if (!m) return start;
-    return Number(m[3]) + '/' + Number(m[2]) + '/' + m[1];
+    const two = (n: string) => (n.length < 2 ? '0' + n : n);
+    return two(m[3]) + '/' + two(m[2]) + '/' + m[1];
+}
+
+// The date field takes day/month/year, in either digit set: the interface writes
+// Arabic-Indic digits and a phone keyboard may send Latin ones, and a pasted
+// date may carry dashes or dots instead of slashes. It returns the day key the
+// counter uses, or null for anything that is not a real day up to today -
+// dayNumber is the one place that knows what a real, non-future day is.
+export function parseDMY(text: string, now: Date = new Date()): string | null {
+    const latin = String(text || '').replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
+    const m = /^\s*(\d{1,2})\s*[\/\-.]\s*(\d{1,2})\s*[\/\-.]\s*(\d{4})\s*$/.exec(latin);
+    if (!m) return null;
+    const d = Number(m[1]);
+    const mo = Number(m[2]);
+    const y = Number(m[3]);
+    if (y < 1900 || y > 2200) return null;
+    const key = y + '-' + mo + '-' + d;
+    return dayNumber(key, now) === null ? null : key;
 }
 
 export function todayKey(now: Date = new Date()): string {

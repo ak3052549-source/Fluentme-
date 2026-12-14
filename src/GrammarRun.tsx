@@ -9,6 +9,7 @@ import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
 import { orderOptions } from './optorder';
+import { TitleText } from './unitTitle';
 
 type Ex = any;
 
@@ -62,7 +63,7 @@ export function GrammarRun({
             <div className="fm-screen fm-fill">
                 <div className="fm-screentop">
                     <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
-                    <h2 className="fm-screenh">{g ? g.title_ar : ''}</h2>
+                    <h2 className="fm-screenh"><TitleText text={g ? g.title_ar : ''} /></h2>
                 </div>
                 <div className="fm-body">
                     <div className="fm-bigcard fm-center">
@@ -77,7 +78,7 @@ export function GrammarRun({
     const head = (
         <div className="fm-screentop">
             <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
-            <h2 className="fm-screenh">{g.title_ar}</h2>
+            <h2 className="fm-screenh"><TitleText text={g.title_ar} /></h2>
         </div>
     );
 

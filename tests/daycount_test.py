@@ -29,8 +29,24 @@ const cases = [
 ];
 const out = cases.map(([s, want]) => ({ s, want, got: m.dayNumber(s, now) }));
 out.push({ s: 'startLabel', got: m.startLabel('2026-12-06') });
+// The field takes day/month/year, in either digit set, and refuses what is not a
+// real day up to today. A wrong day one is worse than no day one. The key it
+// returns is the same shape todayKey() writes, so a start day and a streak day
+// are the same string when they are the same day.
+const dmy = [
+  ['06/12/2026', '2026-12-6'],
+  ['\u0660\u0666/\u0661\u0662/\u0662\u0660\u0662\u0666', '2026-12-6'],
+  ['6-12-2026', '2026-12-6'],
+  ['06.12.2026', '2026-12-6'],
+  ['31/02/2026', null],
+  ['15/12/2026', null],
+  ['06/12/26', null],
+  ['', null],
+  ['nope', null],
+];
+const dmyOut = dmy.map(([t, want]) => ({ t, want, got: m.parseDMY(t, now) }));
 out.push({ s: 'todayKey', got: m.todayKey(now) });
-console.log(JSON.stringify(out));
+console.log(JSON.stringify({ out, dmyOut }));
 '''
 
 
@@ -67,12 +83,13 @@ console.log(JSON.stringify({ start: back && back.progress.start, xp: back && bac
         print('FAIL: the fragment round trip did not run')
         return 1
     frag = json.loads(rt.stdout)
-    rows = json.loads(r.stdout)
+    payload = json.loads(r.stdout)
+    rows = payload['out']
     fails = []
     for row in rows:
         if row['s'] == 'startLabel':
-            if row['got'] != '6/12/2026':
-                fails.append('startLabel gave %r' % row['got'])
+            if row['got'] != '06/12/2026':
+                fails.append('startLabel gave %r, wanted 06/12/2026' % row['got'])
             continue
         if row['s'] == 'todayKey':
             if row['got'] != '2026-12-14':
@@ -82,6 +99,11 @@ console.log(JSON.stringify({ start: back && back.progress.start, xp: back && bac
             fails.append('%r gave %r, wanted %r' % (row['s'], row['got'], row['want']))
         else:
             print('%-12s -> %s' % (row['s'] or '(empty)', row['got']))
+    for row in payload['dmyOut']:
+        if row['got'] != row['want']:
+            fails.append('parseDMY(%r) gave %r, wanted %r' % (row['t'], row['got'], row['want']))
+        else:
+            print('%-12s -> %s' % (row['t'] or '(empty)', row['got']))
     if frag['start'] != '2026-12-06' or frag['xp'] != 5:
         fails.append('the address fragment lost the start day: %r' % frag)
     else:
