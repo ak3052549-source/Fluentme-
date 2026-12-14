@@ -86,7 +86,7 @@ export const U5: any[] = [
         "en": "kitchen",
         "ar": "مطبخ",
         "pos": "اسم",
-        "ex_en": "Her mother is in the kitchen.",
+        "ex_en": "My mother is in the kitchen.",
         "ex_ar": "أمي في المطبخ.",
         "src": "book p53",
         "section": "U5S1"

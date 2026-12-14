@@ -243,7 +243,7 @@ export const U8: any[] = [
         "ar": "كل يوم",
         "pos": "ظرف زمان",
         "ex_en": "I study English at home every day.",
-        "ex_ar": "أدرس الإنجليزية كل يوم.",
+        "ex_ar": "أدرس الإنجليزية في البيت كل يوم.",
         "src": "added",
         "section": "U8S3"
     },
