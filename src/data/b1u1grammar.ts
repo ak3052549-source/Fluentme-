@@ -86,12 +86,14 @@ export const B1U1_GRAMMAR: any[] = [
         "title_ar": "for و since و just و already و yet",
         "title_en": "for, since, just, already and yet",
         "book_ref": "book B1 unit 1, keyword pages",
-        "rule_ar": "for تأخذ مدة:\nfor two hours\n,\nfor ten years.\nوsince تأخذ نقطة بداية: since 2016,\nsince Sunday\n,\nsince I was five.\nوjust و already يقفان بين have و التصريف الثالث:\nI have just eaten.\nوalready يمكن أن تأتي في آخر الجملة للتأكيد، وفي السؤال للتعبير عن الدهشة:\nHave you finished already?\nوyet تأتي في آخر النفي والسؤال:\nI have not finished yet.\n/\nHas he arrived yet?",
+        "rule_ar": "for تأخذ مدة:\nfor two hours\n,\nfor ten years.\nوsince تأخذ نقطة بداية: since 2016,\nsince Sunday\n,\nsince I was five.\nوjust و already يقفان بين have و التصريف الثالث:\nI have just eaten.\nوalready يمكن أن تأتي في آخر الجملة للتأكيد، وفي السؤال للتعبير عن الدهشة:\nHave you finished already?\nوyet تأتي في آخر النفي والسؤال:\nI have not finished yet.\n/\nHas he arrived yet?\nوever تسأل عن تجربة في أي وقت:\nHave you ever eaten sushi?\nوnever تنفي التجربة نفيًا قاطعًا:\nI have never eaten sushi.\nوrecently و lately لوقت قريب من الآن:\nI have recently started a new job.",
         "forms": [
             { "label": "for", "example": "I have lived here for ten years." },
             { "label": "since", "example": "I have lived here since 2016." },
             { "label": "just / already", "example": "I have just eaten. / I have already eaten." },
-            { "label": "yet", "example": "I have not eaten yet. / Have you eaten yet?" }
+            { "label": "yet", "example": "I have not eaten yet. / Have you eaten yet?" },
+            { "label": "ever / never", "example": "Have you ever eaten sushi? / I have never eaten sushi." },
+            { "label": "recently / lately", "example": "I have recently started a new job." }
         ],
         "common_mistake_ar": "الخطأ|\nI have lived here since ten years.\nالصواب|\nI have lived here for ten years.\n",
         "example": "I have lived here for ten years. / I have lived here since 2016. / Have you eaten yet?",
@@ -122,10 +124,11 @@ export const B1U1_GRAMMAR: any[] = [
                 "why": "المدة تأخذ for، والنقطة الزمنية تأخذ since."
             },
             {
-                "kind": "order",
-                "tokens": ["eaten", "have", "I", "already"],
-                "answer": "I have already eaten.",
-                "why": "already بين have والتصريف الثالث."
+                "kind": "choice",
+                "q": "Have you ___ eaten sushi?",
+                "options": ["ever", "never", "yet", "already"],
+                "answer": 0,
+                "why": "السؤال عن تجربة يأخذ ever."
             },
             {
                 "kind": "choice",
@@ -139,6 +142,111 @@ export const B1U1_GRAMMAR: any[] = [
                 "prompt_ar": "تقول إنك تسكن هنا منذ عام ٢٠١٦.",
                 "accept": ["I have lived here since 2016.", "I have lived here since two thousand and sixteen."],
                 "why": "I have lived here since 2016."
+            }
+        ],
+        "quiz_ids": []
+    },
+{
+        "id": "B1G19",
+        "order": 96,
+        "level": "B1",
+        "unit": "B1U1",
+        "block": "H",
+        "family": "A2-60",
+        "title_ar": "been أم gone",
+        "title_en": "been to or gone to",
+        "book_ref": "book B1 unit 1, p33",
+        "rule_ar": "been to تعني أنه ذهب وعاد، فهو ليس هناك الآن:\nMy brother has been to Alexandria. He is back now.\nوgone to تعني أنه ذهب وما زال هناك:\nMy brother has gone to Alexandria. He is still there.\nفإذا كان في البيت الآن فقل\nhas been to\nوإذا لم يعد فقل\nhas gone to\nوالسؤال\nWhere has your sister gone?\nيسأل عن مكان هي فيه الآن.",
+        "forms": [
+            {
+                "label": "been to",
+                "example": "My brother has been to Alexandria. He is back now."
+            },
+            {
+                "label": "gone to",
+                "example": "My brother has gone to Alexandria. He is still there."
+            },
+            {
+                "label": "سؤال",
+                "example": "Where has your sister gone?"
+            },
+            {
+                "label": "خبرة",
+                "example": "I have been to Rome twice."
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nHe has been to the office, and he is still there.\nالصواب|\nHe has gone to the office, and he is still there.\n",
+        "example": "My brother has been to Alexandria. / My brother has gone to Alexandria. / Where has your sister gone?",
+        "examples": [
+            "My brother has been to Alexandria. He is back now.",
+            "My brother has gone to Alexandria. He is still there.",
+            "Where has your sister gone?"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "She is at home now. She has ___ to the market.",
+                "options": [
+                    "been",
+                    "gone",
+                    "go",
+                    "went"
+                ],
+                "answer": 0,
+                "why": "عادت فهي في البيت، فنستخدم been."
+            },
+            {
+                "kind": "choice",
+                "q": "He is not here. He has ___ to the office.",
+                "options": [
+                    "gone",
+                    "been",
+                    "go",
+                    "be"
+                ],
+                "answer": 0,
+                "why": "ما زال في المكتب، فنستخدم gone."
+            },
+            {
+                "kind": "fix",
+                "wrong": "She has gone to the market and now she is back.",
+                "accept": [
+                    "She has been to the market and now she is back."
+                ],
+                "why": "إذا عاد فالفعل been."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "has",
+                    "My",
+                    "gone",
+                    "brother",
+                    "to",
+                    "Alexandria"
+                ],
+                "answer": "My brother has gone to Alexandria.",
+                "why": "gone مع شخص ما زال هناك."
+            },
+            {
+                "kind": "choice",
+                "q": "___ you ever been to London?",
+                "options": [
+                    "Have",
+                    "Has",
+                    "Are",
+                    "Did"
+                ],
+                "answer": 0,
+                "why": "مع you نستخدم Have."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إن أخاك ذهب إلى الإسكندرية وما زال هناك.",
+                "accept": [
+                    "My brother has gone to Alexandria."
+                ],
+                "why": "My brother has gone to Alexandria."
             }
         ],
         "quiz_ids": []

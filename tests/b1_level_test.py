@@ -99,8 +99,13 @@ def main():
             fails.append('%s has %d words, outside the 28-44 the level allows' % (uid, len(words)))
         if len(pats) != 10:
             fails.append('%s has %d patterns, not 10' % (uid, len(pats)))
-        if len(points) != 2:
-            fails.append('%s has %d grammar points, not 2' % (uid, len(points)))
+        # Two is the shape. Three is allowed where a unit was completed against
+        # its own source pages: B1U1 gained been/gone, B1U4 gained the present
+        # perfect against the present continuous, B1U7 gained the present perfect
+        # passive. Each carries six exercises of its own, so the six-exercise
+        # promise per point still holds.
+        if len(points) not in (2, 3):
+            fails.append('%s has %d grammar points, not 2 or 3' % (uid, len(points)))
         if uid not in drill:
             fails.append('%s has no drill' % uid)
         # sections must partition the unit's own word list exactly

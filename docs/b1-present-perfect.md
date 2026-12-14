@@ -77,16 +77,44 @@ thing a learner asks about.
 **7. The keyword list, given as a set:** for, since, ever, never, just, already, yet,
 recently, lately. This matches the earlier note exactly.
 
-**Left out on purpose, and this is now a departure from the book rather than a gap in
-it:** the pages teach the passive present perfect in full — a Passive Form block with
-affirmative, negative and question tables (*My car has been stolen since last week*,
-*Lunch hasn't been served yet*, *Has the car been fixed yet?*) and two exercises on it.
-Ahmed's instruction is to leave it out of B1 unless he asks for it. So the unit omits a
-section the book contains, deliberately, and the reason lives here rather than being
-rediscovered later as an omission.
+**Changed 14 December 2026: the passive is now in.** Ahmed asked for the level to be
+completed against these pages, so the three things this file records as present in the
+book and absent from the unit are now taught. The passive present perfect is B1G21 in
+B1U7, beside the passive the unit already taught. been against gone is B1G19 in B1U1.
+The present perfect against the present continuous, which the page shows with "they are
+still watching", is B1G20 in B1U4. And B1G2 now carries all nine keywords the page
+lists, ever, never, recently and lately included. Each new point carries six exercises
+of its own, so the six-exercise promise per point holds, and the level test now allows a
+unit three points where a unit was completed against its source pages.
 
-**Examples:** modelled on the book's own, not invented fresh. The book's examples are
-the pattern the unit writes to.
+**The basis for the four additions, checked on 14 December 2026.** Ahmed's rule is
+that the Cambridge B1 vocabulary list is the standard and a coursebook is only a
+source of examples, so each addition is justified against the B1 Preliminary
+inventory of grammatical areas in the *B1 Preliminary Handbook for teachers*, and not
+against the photographed pages. Two of the four sit inside named lines of that
+inventory and two do not, and the difference is recorded here rather than blurred.
+
+- **The keyword set, ever and never.** Named: the inventory's tense line reads
+  "Present perfect simple: recent past with just, indefinite past with yet, already,
+  never, ever; unfinished past with for and since". `recently` and `lately` are not
+  named on that line, though the adverbs section carries "Indefinite time: already,
+  just, yet, etc.". So B1G2 teaches a named set plus two adverbs of the same kind.
+- **been to against gone to.** Not named as a contrast. It is the experience use of
+  the present perfect, which the "indefinite past" line of the same entry covers, so
+  the point is inside the syllabus but the contrast is ours.
+- **Present perfect against the present continuous.** Not named as a contrast. Both
+  tenses are named separately, present continuous for "present actions and future
+  meaning", so the pair is built from two named areas rather than from one.
+- **The passive present perfect.** Not named. The inventory lists "Passive forms:
+  present and past simple" and "Modal passive", so the present perfect passive is one
+  step past the named passive line. It is in the app because Ahmed asked for the
+  four gaps closed, and this file says plainly that the syllabus does not name it.
+
+**Examples:** ours, in our own words, on 14 December 2026. The first drafts of the
+three new points were modelled on the photographed page's own sentences, which Ahmed's
+instruction of that evening forbids, so every example, form line, mistake pair and
+exercise in B1G19, B1G20 and B1G21 was rewritten. The vocabulary and the grammar area
+come from Cambridge. The wording, the sentences and the audio are ours.
 
 ## The rule that comes with these pages
 

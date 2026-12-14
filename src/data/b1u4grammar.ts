@@ -206,5 +206,108 @@ export const B1U4_GRAMMAR: any[] = [
             }
         ],
         "quiz_ids": []
+    },
+{
+        "id": "B1G20",
+        "order": 97,
+        "level": "B1",
+        "unit": "B1U4",
+        "block": "H",
+        "family": "A2-60",
+        "title_ar": "الحاضر التام أم المضارع المستمر",
+        "title_en": "the present perfect or the present continuous",
+        "book_ref": "book B1 unit 1, p33",
+        "rule_ar": "الحاضر التام يقول إن الأمر تمّ:\nI have sent the email.\nوالمضارع المستمر يقول إنه ما زال يجري:\nI am still writing the email.\nوكلمة still علامة على المضارع المستمر، لأن العمل لم ينتهِ.\nوalready و just علامتان على الحاضر التام، لأن العمل انتهى:\nI have just finished.",
+        "forms": [
+            {
+                "label": "تمّ",
+                "example": "I have sent the email."
+            },
+            {
+                "label": "ما زال يجري",
+                "example": "I am still writing the email."
+            },
+            {
+                "label": "علامة التام",
+                "example": "I have already eaten. / I have just arrived."
+            },
+            {
+                "label": "علامة المستمر",
+                "example": "He is still working."
+            }
+        ],
+        "common_mistake_ar": "الخطأ|\nI am knowing him for ten years.\nالصواب|\nI have known him for ten years.\n",
+        "example": "I have sent the email. / I am still writing the email. / I have just finished.",
+        "examples": [
+            "I have sent the email.",
+            "I am still writing the email.",
+            "I have just finished."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "The match is over. We ___ watched all of it.",
+                "options": [
+                    "have",
+                    "are",
+                    "is",
+                    "were"
+                ],
+                "answer": 0,
+                "why": "انتهى الفيلم، فنستخدم الحاضر التام."
+            },
+            {
+                "kind": "choice",
+                "q": "I am ___ reading the book you lent me.",
+                "options": [
+                    "still",
+                    "yet",
+                    "already",
+                    "just"
+                ],
+                "answer": 0,
+                "why": "still علامة على أن العمل ما زال يجري."
+            },
+            {
+                "kind": "fix",
+                "wrong": "I am knowing him for ten years.",
+                "accept": [
+                    "I have known him for ten years."
+                ],
+                "why": "know لا تأتي في المستمر مع مدة، بل في الحاضر التام."
+            },
+            {
+                "kind": "order",
+                "tokens": [
+                    "still",
+                    "She",
+                    "is",
+                    "waiting"
+                ],
+                "answer": "She is still waiting.",
+                "why": "still بين is والفعل."
+            },
+            {
+                "kind": "choice",
+                "q": "I have ___ finished, so the report is ready.",
+                "options": [
+                    "just",
+                    "still",
+                    "yet",
+                    "now"
+                ],
+                "answer": 0,
+                "why": "just علامة على أن العمل انتهى الآن."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إنك ما زلت تكتب التقرير.",
+                "accept": [
+                    "I am still writing the report."
+                ],
+                "why": "I am still writing the report."
+            }
+        ],
+        "quiz_ids": []
     }
 ];
