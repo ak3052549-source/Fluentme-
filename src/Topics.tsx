@@ -11,16 +11,25 @@
 import React, { useState } from 'react';
 import { D } from './data';
 import { fmt, glossPlain, wordNoun } from './ar';
-import { speak } from './audio';
+import { speak, speakWord } from './audio';
 import { Icon } from './icons';
 import { ArtDefs, WordArt, hasArt, isWordOnly } from './art';
-import { Word, WORDS } from './types';
+import { Word, WORDS, wordById } from './types';
 
 type Section = { id: string; title_ar: string; vocab_ids: string[] };
 type Unit = { id: string; title_ar: string; title_en?: string; sections?: Section[] };
 type Topic = { id: string; title: string; words: Word[]; sections: { id: string; title: string; words: Word[] }[] };
 
+// The words a unit teaches, in the unit's own order. Read from the unit's
+// vocab_ids and resolved through the alias map, so a word the unit shares with
+// an earlier unit is still one of its words: filtering the bank by the word's
+// own unit field loses every shared word, and the unit's picture grid comes up
+// short without saying so.
 function wordsOf(unitId: string): Word[] {
+    const unit = (D.units || []).find((u: any) => u.id === unitId);
+    if (unit && unit.vocab_ids && unit.vocab_ids.length) {
+        return (unit.vocab_ids as string[]).map((id) => wordById(id)).filter(Boolean) as Word[];
+    }
     return WORDS.filter((w) => w.unit === unitId);
 }
 
@@ -50,7 +59,7 @@ function Tile({ w, onOpen, seen }: { w: Word; onOpen: (w: Word) => void; seen?: 
     const drawn = hasArt(w.id);
     if (!drawn && isWordOnly(w.id)) {
         return (
-            <button type="button" className="fm-tile fm-tile-word" onClick={() => onOpen(w)}>
+            <button type="button" className="fm-tile fm-tile-word" data-wid={w.id} onClick={() => onOpen(w)}>
                 <span className="fm-tile-wordface">
                     <span className="fm-tile-en fm-en fm-tile-enbig">{w.en}</span>
                     <span className="fm-tile-ar">{glossPlain(w.ar)}</span>
@@ -60,14 +69,14 @@ function Tile({ w, onOpen, seen }: { w: Word; onOpen: (w: Word) => void; seen?: 
         );
     }
     return (
-        <button type="button" className={'fm-tile' + (drawn ? '' : ' fm-tile-off')} onClick={() => drawn && onOpen(w)}>
+        <button type="button" className={'fm-tile' + (drawn ? '' : ' fm-tile-off')} data-wid={w.id} onClick={() => onOpen(w)}>
             <span className="fm-tile-art">
                 {drawn ? <WordArt id={w.id} /> : <span className="fm-tile-none">بالصور قريبًا</span>}
             </span>
             <span className="fm-tile-en fm-en">{w.en}</span>
             <span className="fm-tile-ar">{glossPlain(w.ar)}</span>
             {seen && <span className="fm-tile-seen" aria-label="رأيتها في درس">•</span>}
-            {drawn && <span className="fm-tile-spk"><Icon name="speaker" /></span>}
+            <span className="fm-tile-spk"><Icon name="speaker" /></span>
         </button>
     );
 }
@@ -86,7 +95,7 @@ function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
                 ) : null}
                 <div className={'fm-wchead' + (drawn ? '' : ' fm-wchead-lead')}>
                     <span className="fm-wcen fm-en">{w.en}</span>
-                    <button type="button" className="fm-wcspk" onClick={() => speak(w.en)} aria-label="اسمع الكلمة">
+                    <button type="button" className="fm-wcspk" onClick={() => speakWord(w.en)} aria-label="اسمع الكلمة">
                         <Icon name="speaker" />
                     </button>
                 </div>
@@ -147,7 +156,7 @@ export function Topics({ onExit, seen }: { onExit: () => void; seen?: Record<str
                         {sec.title ? <h3 className="fm-secth">{sec.title}</h3> : null}
                         <div className="fm-tiles">
                             {sec.words.map((w) => (
-                                <Tile key={w.id} w={w} seen={!!(seen && seen[w.id])} onOpen={(x) => { setCard(x); speak(x.en); }} />
+                                <Tile key={w.id} w={w} seen={!!(seen && seen[w.id])} onOpen={(x) => { setCard(x); speakWord(x.en); }} />
                             ))}
                         </div>
                     </div>

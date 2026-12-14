@@ -538,7 +538,11 @@ body { background: var(--ds-page, #FAF4E9); }
 
 /* The unit's word list, grouped by the text that says each word. */
 .fm-wordgroup { margin-bottom: 12px; }
-.fm-wordrow { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line2); }
+.fm-wordrow { display: flex; align-items: center; gap: 10px; width: 100%; padding: 9px 0; border: 0; border-top: 1px solid var(--line2); background: none; font-family: inherit; color: inherit; text-align: start; cursor: pointer; }
+.fm-wordrow-txt { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex: 1; min-width: 0; }
 .fm-wordrow .fm-en { font-weight: 700; }
+.fm-wrowspk { flex: 0 0 18px; width: 18px; height: 18px; display: inline-flex; align-items: center; justify-content: center; color: var(--clay); opacity: .55; }
+.fm-wrowspk svg { width: 16px; height: 16px; }
+.fm-wordrow:active .fm-wrowspk, .fm-wordrow-on .fm-wrowspk { opacity: 1; }
 
 .fm-examaudio { width: auto; margin: 0 auto 10px; display: block; padding: 10px 22px; font-size: 15px; }

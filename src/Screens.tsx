@@ -4,7 +4,7 @@ import { Mixed } from './bidi';
 import { Icon } from './icons';
 import { wordById } from './types';
 import { fmt, pointUnit, questionNoun, streakText } from './ar';
-import { speak, VOICE_MESSAGE, VoiceState } from './audio';
+import { speak, speakWord, VOICE_MESSAGE, VoiceState } from './audio';
 import { Progress, weakList } from './progress';
 import { GrammarRun } from './GrammarRun';
 import { drillFor } from './grammar';
@@ -12,17 +12,21 @@ import { drillFor } from './grammar';
 function useVoice() {
     const [state, setState] = useState<VoiceState>('idle');
     const [msg, setMsg] = useState('');
+    const note = (s: VoiceState) => {
+        setState(s);
+        if (s === 'blocked' || s === 'novoice') setMsg(VOICE_MESSAGE[s]);
+    };
     const play = (t: string, slow?: boolean) => {
         setMsg('');
-        speak(t, {
-            rate: slow ? 0.6 : 0.9,
-            onState: (s) => {
-                setState(s);
-                if (s === 'blocked' || s === 'novoice') setMsg(VOICE_MESSAGE[s]);
-            },
-        });
+        speak(t, { rate: slow ? 0.6 : 0.9, onState: note });
     };
-    return { state, msg, play };
+    // A single word plays slow then natural, so the row teaches the sound and
+    // not only the spelling.
+    const playWord = (t: string) => {
+        setMsg('');
+        speakWord(t, { onState: note });
+    };
+    return { state, msg, play, playWord };
 }
 
 function Top({ title, onExit }: { title: string; onExit: () => void }) {
@@ -63,26 +67,49 @@ function grammarGroups(q?: string) {
 // column with no place attached.
 export function UnitWords({ unitId, onExit }: { unitId: string; onExit: () => void }) {
     const unit = (D.units || []).find((u: any) => u.id === unitId) || {};
-    const words = (unit.vocab_ids || []).map((id: string) => (D.vocab || []).find((w: any) => w.id === id)).filter(Boolean);
-    const texts = (D.dialogues || []).filter((d: any) => (D.phrases || []).some((p: any) => p.unit === unitId) || true);
-    const keyOf = (w: any) => w.group || w.text;
+    const { state, msg, playWord } = useVoice();
+    // wordById follows the alias a repeated headword leaves behind, so a unit
+    // lists every word it teaches instead of silently losing the repeats.
+    const words = (unit.vocab_ids || []).map((id: string) => wordById(id)).filter(Boolean) as any[];
+    const texts = D.dialogues || [];
+    const sections = unit.sections || [];
+    // An A2 word names the text it is spoken in; an A1 word names its section.
+    // Without the section fallback an A1 unit's list came up empty, which is
+    // the worst version of this screen: a heading and no words under it.
+    const keyOf = (w: any) => w.group || w.text || w.section || 'all';
     const order: string[] = [];
-    words.forEach((w: any) => { const k = keyOf(w); if (k && order.indexOf(k) < 0) order.push(k); });
+    words.forEach((w: any) => { const k = keyOf(w); if (order.indexOf(k) < 0) order.push(k); });
+    const groupTitle = (tid: string) => {
+        const d = texts.find((x: any) => x.id === tid);
+        if (d) return d.title_ar;
+        const s = sections.find((x: any) => x.id === tid);
+        return s ? s.title_ar : tid === 'all' ? unit.title_ar || 'كلمات الوحدة' : tid;
+    };
     return (
         <div className="fm-screen">
             <Top title={unit.title_ar || 'كلمات الوحدة'} onExit={onExit} />
-            <p className="fm-dim fm-small">{fmt(words.length)} كلمة، مرتبة حسب المشهد الذي تسمع فيه كل كلمة.</p>
+            <p className="fm-dim fm-small">{fmt(words.length)} كلمة، مرتبة حسب المشهد الذي تسمع فيه كل كلمة. اضغط أي كلمة تسمعها مرتين: ببطء ثم بالسرعة الطبيعية.</p>
+            {msg ? <p className="fm-dim fm-small">{msg}</p> : null}
             {order.map((tid: string) => {
-                const d = texts.find((x: any) => x.id === tid);
                 const group = words.filter((w: any) => keyOf(w) === tid);
                 return (
                     <div key={tid} className="fm-bigcard fm-wordgroup">
-                        <h3 className="fm-h3">{d ? d.title_ar : tid}</h3>
+                        <h3 className="fm-h3">{groupTitle(tid)}</h3>
                         {group.map((w: any) => (
-                            <div key={w.id} className="fm-wordrow">
-                                <span className="fm-en" dir="ltr"><Mixed text={w.en} /></span>
-                                <span className="fm-dim"><Mixed text={w.ar} /></span>
-                            </div>
+                            <button
+                                type="button"
+                                key={w.id}
+                                data-wid={w.id}
+                                className={'fm-wordrow' + (state === 'speaking' ? ' fm-wordrow-on' : '')}
+                                onClick={() => playWord(w.en)}
+                                aria-label={'اسمع ' + w.en}
+                            >
+                                <span className="fm-wordrow-txt">
+                                    <span className="fm-en" dir="ltr"><Mixed text={w.en} /></span>
+                                    <span className="fm-dim"><Mixed text={w.ar} /></span>
+                                </span>
+                                <span className="fm-wrowspk"><Icon name="speaker" /></span>
+                            </button>
                         ))}
                     </div>
                 );

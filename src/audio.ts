@@ -123,3 +123,67 @@ export const VOICE_MESSAGE: Record<string, string> = {
     novoice:
         'هاتفك لا يحتوي على صوت إنجليزي مثبّت. من إعدادات الصوت في الهاتف أضف English (United States).',
 };
+
+// One word, twice: slow, then at the speed a person says it. Both utterances
+// are created inside the same tap and queued, so the second follows without a
+// second gesture. A word is short enough to hear twice without losing the
+// thread, which is what turns a word list into a place to learn the sound
+// rather than a place to read spellings.
+export function speakWord(
+    text: string,
+    opts: { onState?: (s: VoiceState) => void; slowRate?: number; rate?: number; slot?: number } = {},
+) {
+    const onState = opts.onState || (() => {});
+    const word = (text || '').trim();
+    if (!word) {
+        onState('novoice');
+        return;
+    }
+    primeVoices();
+    let started = false;
+    try {
+        const synth = window.speechSynthesis;
+        if (!synth) {
+            onState('blocked');
+            return;
+        }
+        try {
+            synth.resume();
+        } catch (e) {
+            /* ignore */
+        }
+        const en = englishVoices();
+        const slot = opts.slot || 0;
+        const rates = [opts.slowRate || 0.6, opts.rate || 0.9];
+        synth.cancel();
+        rates.forEach((rate, i) => {
+            const u = new SpeechSynthesisUtterance(word);
+            u.lang = 'en-US';
+            u.rate = rate;
+            u.pitch = 1;
+            if (en.length) {
+                const pick = en[Math.min(slot, en.length - 1)] || en[0];
+                u.voice = pick;
+                if (slot > 0 && en.length === 1) u.pitch = 0.85;
+            }
+            u.onstart = () => {
+                started = true;
+                onState('speaking');
+            };
+            // The pair is one sound: stay in "speaking" until the second ends.
+            u.onend = () => {
+                if (i === rates.length - 1) onState('idle');
+            };
+            u.onerror = (e: any) => {
+                const err = (e && e.error) || 'unknown';
+                onState(/not-allowed/i.test(err) ? 'blocked' : 'novoice');
+            };
+            synth.speak(u);
+        });
+        window.setTimeout(() => {
+            if (!started) onState(hasEnglishVoice() ? 'blocked' : 'novoice');
+        }, 700);
+    } catch (e) {
+        onState('blocked');
+    }
+}

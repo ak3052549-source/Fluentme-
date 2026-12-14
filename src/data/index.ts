@@ -57,13 +57,22 @@ const UNITS = [
     A2U4,
 ];
 
-const seen = new Set<string>();
+const seen = new Map<string, string>();
 export const VOCAB: any[] = [];
 UNITS.forEach((list) => {
     (list || []).forEach((w: any) => {
         const key = String(w.en || '').trim().toLowerCase();
-        if (!key || seen.has(key)) return;
-        seen.add(key);
+        if (!key) return;
+        const kept = seen.get(key);
+        if (kept) {
+            // Keep the promise the comment above makes: the dropped id is
+            // pointed at the entry that survived. Without this line the repeat
+            // simply disappears and every screen that lists the unit by id
+            // loses a word with no error anywhere.
+            if (!ALIAS[w.id]) ALIAS[w.id] = kept;
+            return;
+        }
+        seen.set(key, w.id);
         VOCAB.push(w);
     });
 });

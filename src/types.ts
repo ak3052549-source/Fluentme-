@@ -1,6 +1,6 @@
 // Typed view of the generated content bank. D is untyped JSON, so these give
 // the screens a real shape to read.
-import { D } from './data';
+import { D, ALIAS } from './data';
 
 export type Word = {
     id: string;
@@ -21,7 +21,16 @@ export type Word = {
 export const WORDS: Word[] = (D.vocab || []) as Word[];
 
 export function wordById(id: string): Word | null {
-    return WORDS.find((w) => w.id === id) || null;
+    const direct = WORDS.find((w) => w.id === id);
+    if (direct) return direct;
+    // A headword appears once in the bank. When a unit lists a word an earlier
+    // unit already carries, the repeat is dropped at assembly and its id is
+    // pointed at the entry that survived. A lookup that does not follow that
+    // pointer loses the row: the unit says forty-four words and the learner
+    // counts fewer, with no error anywhere.
+    const target = ALIAS[id];
+    if (!target) return null;
+    return WORDS.find((w) => w.id === target) || null;
 }
 
 // A learner who knows nothing should not be able to pick the answer by its
