@@ -389,7 +389,7 @@ export const B1U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The course gave you knowledge you can use at work.",
-                "ar": "أعطاك الكورس معرفة تستطيع استخدامها في العمل."
+                "ar": "أعطاك الدورة معرفة تستطيع استخدامها في العمل."
             },
             {
                 "who": "B",

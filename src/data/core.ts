@@ -6387,7 +6387,7 @@ export const CORE: any = {
                 {
                     "who": "A",
                     "en": "Is it safe for children?",
-                    "ar": "ينفع للأطفال؟"
+                    "ar": "هل هو آمن للأطفال؟"
                 },
                 {
                     "who": "B",
@@ -6754,7 +6754,7 @@ export const CORE: any = {
                 {
                     "who": "B",
                     "en": "Are you ready to order?",
-                    "ar": "جاهز تطلب؟"
+                    "ar": "هل أنت مستعد للطلب؟"
                 },
                 {
                     "who": "A",
@@ -7004,7 +7004,7 @@ export const CORE: any = {
                 {
                     "who": "B",
                     "en": "At six in the morning.",
-                    "ar": "ستة الصبح."
+                    "ar": "السادسة صباحًا."
                 }
             ]
         },
@@ -7243,7 +7243,7 @@ export const CORE: any = {
                 {
                     "who": "B",
                     "en": "Shall I trim your beard?",
-                    "ar": "أظبّط اللحية؟"
+                    "ar": "أهذّب اللحية؟"
                 },
                 {
                     "who": "A",
@@ -7432,13 +7432,13 @@ export const CORE: any = {
             "id": "D30",
             "title_ar": "مكتب الكلية",
             "title_en": "At the school or university office",
-            "scene_ar": "في مكتب الكلية. تريد التسجيل في كورس إنجليزي.",
+            "scene_ar": "في مكتب الكلية. تريد التسجيل في دورة إنجليزي.",
             "book_ref": "added",
             "lines": [
                 {
                     "who": "A",
                     "en": "Good morning. I'd like to register for the English course.",
-                    "ar": "صباح الخير. أريد التسجيل في كورس الإنجليزية."
+                    "ar": "صباح الخير. أريد التسجيل في دورة الإنجليزية."
                 },
                 {
                     "who": "B",
@@ -7634,7 +7634,7 @@ export const CORE: any = {
                 {
                     "who": "A",
                     "en": "Thank you. Can I try it on?",
-                    "ar": "شكرًا. ممكن أقيسه؟"
+                    "ar": "شكرًا. هل يمكنني قياسه؟"
                 },
                 {
                     "who": "B",
@@ -7746,7 +7746,7 @@ export const CORE: any = {
                 {
                     "who": "A",
                     "en": "Are you ready to go?",
-                    "ar": "جاهز تمشي؟"
+                    "ar": "هل أنت مستعد للذهاب؟"
                 },
                 {
                     "who": "B",
