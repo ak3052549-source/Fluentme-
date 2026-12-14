@@ -188,7 +188,13 @@ export function UnitExam({
     const head = (
         <div className="fm-screentop">
             <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
-            <h2 className="fm-screenh">امتحان {unit ? unit.title_ar : ''}</h2>
+            {/* The prefix sits above the name, as on the drill: a unit name is
+                already the longest header in the app, and "امتحان" in front of it
+                pushed the name past the edge on a narrow phone. */}
+            <div className="fm-screentop-txt">
+                <p className="fm-kicker">امتحان الوحدة</p>
+                <h2 className="fm-screenh">{unit ? unit.title_ar : ''}</h2>
+            </div>
         </div>
     );
 
