@@ -69,9 +69,16 @@ still being generated at that moment and are not covered by this statement: U7, 
 and U9 are not installed yet, and each batch joins this file as it lands.
 
 **Re-read this paragraph every time a batch of clips lands.** The sentence above is
-true of the clips that exist and not of the 133 A1 clips that do not, so it must be
-checked against the app rather than assumed. When U7 lands, this paragraph is wrong
-until U7's glosses are either heard or transcribed.
+true of the clips that exist and not of the A1 clips that do not, so it must be
+checked against the app rather than assumed. U7 landed on 14 December with 18 glosses
+nobody has heard, and the state described above is false for those 18 until he
+answers. 272 of the 370 A1 clips are installed. U8, 56 clips, and U9, 41, are not.
+
+U7, 18 clips, nobody has heard them yet. Every gloss in the unit is a single word,
+so the whole Arabic side goes to him rather than through the machine. All 18 are in
+band, 1.12 to 1.76 s, and the 18 sentences were transcribed back word for word:
+
+U7G-1, U7G-2, U7G-3, U7G-4, U7G-5, U7G-6, U7G-7, U7G-8, U7G-9, U7G-10, U7G-11, U7G-12, U7G-13, U7G-14, U7G-15, U7G-16, U7G-17, U7G-18
 
 ## The user heard these and says they are wrong
 

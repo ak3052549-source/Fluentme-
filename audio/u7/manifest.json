@@ -1,0 +1,406 @@
+{
+ "unit": "U7",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/U7-1-slow.mp3",
+   "text": "head",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-1-natural.mp3",
+   "text": "head",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-2-slow.mp3",
+   "text": "hand",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-2-natural.mp3",
+   "text": "hand",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-3-slow.mp3",
+   "text": "eye",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-3-natural.mp3",
+   "text": "eye",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-4-slow.mp3",
+   "text": "stomach",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-4-natural.mp3",
+   "text": "stomach",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-5-slow.mp3",
+   "text": "tooth",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-5-natural.mp3",
+   "text": "tooth",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-6-slow.mp3",
+   "text": "back",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-6-natural.mp3",
+   "text": "back",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-7-slow.mp3",
+   "text": "sick",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-7-natural.mp3",
+   "text": "sick",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-8-slow.mp3",
+   "text": "pain",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-8-natural.mp3",
+   "text": "pain",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-9-slow.mp3",
+   "text": "doctor",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-9-natural.mp3",
+   "text": "doctor",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-10-slow.mp3",
+   "text": "medicine",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-10-natural.mp3",
+   "text": "medicine",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-11-slow.mp3",
+   "text": "pharmacy",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-11-natural.mp3",
+   "text": "pharmacy",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-12-slow.mp3",
+   "text": "tired",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-12-natural.mp3",
+   "text": "tired",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-13-slow.mp3",
+   "text": "happy",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-13-natural.mp3",
+   "text": "happy",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-14-slow.mp3",
+   "text": "sad",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-14-natural.mp3",
+   "text": "sad",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-15-slow.mp3",
+   "text": "angry",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-15-natural.mp3",
+   "text": "angry",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-16-slow.mp3",
+   "text": "afraid",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-16-natural.mp3",
+   "text": "afraid",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-17-slow.mp3",
+   "text": "help",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-17-natural.mp3",
+   "text": "help",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U7-18-slow.mp3",
+   "text": "feel",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U7-18-natural.mp3",
+   "text": "feel",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/U7G-1-gloss.mp3",
+   "text": "رأس",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-2-gloss.mp3",
+   "text": "يد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-3-gloss.mp3",
+   "text": "عين",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-4-gloss.mp3",
+   "text": "معدة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-5-gloss.mp3",
+   "text": "سن",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-6-gloss.mp3",
+   "text": "ظهر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-7-gloss.mp3",
+   "text": "مريض",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-8-gloss.mp3",
+   "text": "ألم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-9-gloss.mp3",
+   "text": "طبيب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-10-gloss.mp3",
+   "text": "دواء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-11-gloss.mp3",
+   "text": "صيدلية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-12-gloss.mp3",
+   "text": "متعب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-13-gloss.mp3",
+   "text": "سعيد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-14-gloss.mp3",
+   "text": "حزين",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-15-gloss.mp3",
+   "text": "غاضب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-16-gloss.mp3",
+   "text": "خائف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-17-gloss.mp3",
+   "text": "يساعد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U7G-18-gloss.mp3",
+   "text": "يشعر",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/U7S-1-sentence.mp3",
+   "text": "My head hurts.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-2-sentence.mp3",
+   "text": "Wash your hands, please.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-3-sentence.mp3",
+   "text": "My eyes are tired.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-4-sentence.mp3",
+   "text": "My stomach hurts.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-5-sentence.mp3",
+   "text": "My tooth hurts.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-6-sentence.mp3",
+   "text": "My back hurts after work.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-7-sentence.mp3",
+   "text": "I feel sick today.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-8-sentence.mp3",
+   "text": "I have a pain in my leg.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-9-sentence.mp3",
+   "text": "You should go to the doctor.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-10-sentence.mp3",
+   "text": "I take this medicine every morning.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-11-sentence.mp3",
+   "text": "Is there a pharmacy near here?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-12-sentence.mp3",
+   "text": "I'm very tired.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-13-sentence.mp3",
+   "text": "I'm happy to meet you.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-14-sentence.mp3",
+   "text": "Why are you sad?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-15-sentence.mp3",
+   "text": "Please don't be angry.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-16-sentence.mp3",
+   "text": "I'm afraid of dogs.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-17-sentence.mp3",
+   "text": "Can you help me, please?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U7S-18-sentence.mp3",
+   "text": "How do you feel today?",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": []
+}
