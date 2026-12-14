@@ -16,3 +16,4 @@ whether the two English words mean the same thing to a learner.
 | someone | somebody | شخص ما | one word in two forms, no difference to teach |
 | sick | patient | مريض | one is the adjective and one the noun, so the tiles differ by part of speech |
 | quiet | calm | هادئ | both are the absence of noise or agitation, and the difference is register, not meaning |
+| fix | repair | يُصلح | one act, two words, and the Arabic has the one verb for it |
