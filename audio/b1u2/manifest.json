@@ -1,0 +1,1109 @@
+{
+ "unit": "B1U2",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B1U2-1-slow.mp3",
+   "text": "habit",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-1-natural.mp3",
+   "text": "habit",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-2-slow.mp3",
+   "text": "routine",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-2-natural.mp3",
+   "text": "routine",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-3-slow.mp3",
+   "text": "custom",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-3-natural.mp3",
+   "text": "custom",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-4-slow.mp3",
+   "text": "regularly",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-4-natural.mp3",
+   "text": "regularly",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-5-slow.mp3",
+   "text": "daily",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-5-natural.mp3",
+   "text": "daily",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-6-slow.mp3",
+   "text": "regular",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-6-natural.mp3",
+   "text": "regular",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-7-slow.mp3",
+   "text": "rarely",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-7-natural.mp3",
+   "text": "rarely",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-8-slow.mp3",
+   "text": "usually",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-8-natural.mp3",
+   "text": "usually",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-9-slow.mp3",
+   "text": "tidy",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-9-natural.mp3",
+   "text": "tidy",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-10-slow.mp3",
+   "text": "crowded",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-10-natural.mp3",
+   "text": "crowded",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-11-slow.mp3",
+   "text": "mess",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-11-natural.mp3",
+   "text": "mess",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-12-slow.mp3",
+   "text": "alarm",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-12-natural.mp3",
+   "text": "alarm",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-13-slow.mp3",
+   "text": "childhood",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-13-natural.mp3",
+   "text": "childhood",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-14-slow.mp3",
+   "text": "teenager",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-14-natural.mp3",
+   "text": "teenager",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-15-slow.mp3",
+   "text": "grow",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-15-natural.mp3",
+   "text": "grow",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-16-slow.mp3",
+   "text": "retire",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-16-natural.mp3",
+   "text": "retire",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-17-slow.mp3",
+   "text": "marriage",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-17-natural.mp3",
+   "text": "marriage",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-18-slow.mp3",
+   "text": "married",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-18-natural.mp3",
+   "text": "married",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-19-slow.mp3",
+   "text": "continue",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-19-natural.mp3",
+   "text": "continue",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-20-slow.mp3",
+   "text": "prefer",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-20-natural.mp3",
+   "text": "prefer",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-21-slow.mp3",
+   "text": "move",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-21-natural.mp3",
+   "text": "move",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-22-slow.mp3",
+   "text": "keep",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-22-natural.mp3",
+   "text": "keep",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-23-slow.mp3",
+   "text": "save",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-23-natural.mp3",
+   "text": "save",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-24-slow.mp3",
+   "text": "waste",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-24-natural.mp3",
+   "text": "waste",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-25-slow.mp3",
+   "text": "career",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-25-natural.mp3",
+   "text": "career",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-26-slow.mp3",
+   "text": "salary",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-26-natural.mp3",
+   "text": "salary",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-27-slow.mp3",
+   "text": "factory",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-27-natural.mp3",
+   "text": "factory",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-28-slow.mp3",
+   "text": "earn",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-28-natural.mp3",
+   "text": "earn",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-29-slow.mp3",
+   "text": "own",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-29-natural.mp3",
+   "text": "own",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-30-slow.mp3",
+   "text": "share",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-30-natural.mp3",
+   "text": "share",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-31-slow.mp3",
+   "text": "allow",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-31-natural.mp3",
+   "text": "allow",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-32-slow.mp3",
+   "text": "promise",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-32-natural.mp3",
+   "text": "promise",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-33-slow.mp3",
+   "text": "polite",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-33-natural.mp3",
+   "text": "polite",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-34-slow.mp3",
+   "text": "rude",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-34-natural.mp3",
+   "text": "rude",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-35-slow.mp3",
+   "text": "lazy",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-35-natural.mp3",
+   "text": "lazy",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-36-slow.mp3",
+   "text": "calm",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-36-natural.mp3",
+   "text": "calm",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/B1U2G-1-gloss.mp3",
+   "text": "عادة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-2-gloss.mp3",
+   "text": "روتين",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-3-gloss.mp3",
+   "text": "تقليد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-4-gloss.mp3",
+   "text": "بانتظام",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-5-gloss.mp3",
+   "text": "يوميًا",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-6-gloss.mp3",
+   "text": "منتظم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-7-gloss.mp3",
+   "text": "نادرًا",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-8-gloss.mp3",
+   "text": "عادةً",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-9-gloss.mp3",
+   "text": "مرتّب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-10-gloss.mp3",
+   "text": "مزدحم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-11-gloss.mp3",
+   "text": "فوضى",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-12-gloss.mp3",
+   "text": "منبّه",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-13-gloss.mp3",
+   "text": "طفولة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-14-gloss.mp3",
+   "text": "مراهق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-15-gloss.mp3",
+   "text": "ينمو",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-16-gloss.mp3",
+   "text": "يتقاعد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-17-gloss.mp3",
+   "text": "زواج",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-18-gloss.mp3",
+   "text": "متزوج",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-19-gloss.mp3",
+   "text": "يستمر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-20-gloss.mp3",
+   "text": "يفضّل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-21-gloss.mp3",
+   "text": "ينتقل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-22-gloss.mp3",
+   "text": "يحتفظ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-23-gloss.mp3",
+   "text": "يوفّر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-24-gloss.mp3",
+   "text": "يهدر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-25-gloss.mp3",
+   "text": "مسار مهني",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-26-gloss.mp3",
+   "text": "راتب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-27-gloss.mp3",
+   "text": "مصنع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-28-gloss.mp3",
+   "text": "يكسب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-29-gloss.mp3",
+   "text": "يملك",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-30-gloss.mp3",
+   "text": "يشارك",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-31-gloss.mp3",
+   "text": "يسمح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-32-gloss.mp3",
+   "text": "يوعد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-33-gloss.mp3",
+   "text": "مهذّب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-34-gloss.mp3",
+   "text": "وقح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-35-gloss.mp3",
+   "text": "كسول",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-36-gloss.mp3",
+   "text": "هادئ",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B1U2S-1-sentence.mp3",
+   "text": "I have a habit of walking every morning.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-2-sentence.mp3",
+   "text": "My routine used to be different.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-3-sentence.mp3",
+   "text": "It is a custom in my family.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-4-sentence.mp3",
+   "text": "I used to run regularly.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-5-sentence.mp3",
+   "text": "I read the news daily.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-6-sentence.mp3",
+   "text": "We have a regular meeting.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-7-sentence.mp3",
+   "text": "I rarely watch television now.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-8-sentence.mp3",
+   "text": "I usually get up at six.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-9-sentence.mp3",
+   "text": "My desk is always tidy.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-10-sentence.mp3",
+   "text": "My street used to be crowded.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-11-sentence.mp3",
+   "text": "The kitchen was a mess.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-12-sentence.mp3",
+   "text": "My alarm rings at five.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-13-sentence.mp3",
+   "text": "I spent my childhood in a small town.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-14-sentence.mp3",
+   "text": "As a teenager, I played football every day.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-15-sentence.mp3",
+   "text": "Children grow fast.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-16-sentence.mp3",
+   "text": "My father retired last year.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-17-sentence.mp3",
+   "text": "Their marriage is strong.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-18-sentence.mp3",
+   "text": "I have been married for ten years.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-19-sentence.mp3",
+   "text": "I continued to work after the move.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-20-sentence.mp3",
+   "text": "I prefer the city now.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-21-sentence.mp3",
+   "text": "We moved here in 2015.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-22-sentence.mp3",
+   "text": "I keep my old letters.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-23-sentence.mp3",
+   "text": "I save a little every month.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-24-sentence.mp3",
+   "text": "I used to waste a lot of time.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-25-sentence.mp3",
+   "text": "My career started in a factory.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-26-sentence.mp3",
+   "text": "My salary is better now.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-27-sentence.mp3",
+   "text": "She works in a factory.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-28-sentence.mp3",
+   "text": "I earn enough for the family.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-29-sentence.mp3",
+   "text": "We own a small flat.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-30-sentence.mp3",
+   "text": "I share the flat with my brother.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-31-sentence.mp3",
+   "text": "They do not allow pets here.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-32-sentence.mp3",
+   "text": "He promised to visit.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-33-sentence.mp3",
+   "text": "The neighbours are polite.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-34-sentence.mp3",
+   "text": "The driver was rude.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-35-sentence.mp3",
+   "text": "I used to be lazy in the morning.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-36-sentence.mp3",
+   "text": "My teacher was calm.",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "D72",
+   "file": "src/assets/listen/D72.mp3",
+   "lines": [
+    {
+     "who": "A",
+     "text": "Did you use to get up early?"
+    },
+    {
+     "who": "B",
+     "text": "Yes. My alarm rang at five every morning."
+    },
+    {
+     "who": "A",
+     "text": "Mine too. I used to be lazy in the morning."
+    },
+    {
+     "who": "B",
+     "text": "I had a habit of walking to the bakery daily."
+    },
+    {
+     "who": "A",
+     "text": "There used to be a bakery on this corner."
+    },
+    {
+     "who": "B",
+     "text": "It was ours. My family owned it."
+    },
+    {
+     "who": "A",
+     "text": "My routine used to be simple."
+    },
+    {
+     "who": "B",
+     "text": "I used to waste an hour in the morning before work."
+    },
+    {
+     "who": "A",
+     "text": "Did you start your career in the factory?"
+    },
+    {
+     "who": "B",
+     "text": "I did. I earned a small salary before I retired."
+    },
+    {
+     "who": "A",
+     "text": "I used to promise myself I would study."
+    },
+    {
+     "who": "B",
+     "text": "Everyone did. Nobody kept it."
+    },
+    {
+     "who": "A",
+     "text": "My street used to be crowded."
+    },
+    {
+     "who": "B",
+     "text": "Mine was a mess. I was never tidy."
+    },
+    {
+     "who": "A",
+     "text": "They allow visits on Fridays. It is a custom here."
+    },
+    {
+     "who": "B",
+     "text": "We used to visit my grandmother every Friday, even as a teenager."
+    },
+    {
+     "who": "A",
+     "text": "She was polite. She told me about her childhood."
+    },
+    {
+     "who": "B",
+     "text": "Their marriage lasted fifty years."
+    },
+    {
+     "who": "A",
+     "text": "Do you still walk in the morning?"
+    },
+    {
+     "who": "B",
+     "text": "Rarely. I usually take the bus now."
+    },
+    {
+     "who": "A",
+     "text": "I run regularly now, but I prefer walking."
+    },
+    {
+     "who": "B",
+     "text": "We have a regular meeting with the old neighbours."
+    }
+   ]
+  },
+  {
+   "id": "D73",
+   "file": "src/assets/listen/D73.mp3",
+   "lines": [
+    {
+     "who": "A",
+     "text": "Where did you spend your childhood?"
+    },
+    {
+     "who": "B",
+     "text": "In a village near the river."
+    },
+    {
+     "who": "A",
+     "text": "What did you use to do there?"
+    },
+    {
+     "who": "B",
+     "text": "I used to swim regularly."
+    },
+    {
+     "who": "A",
+     "text": "Were you a lazy student?"
+    },
+    {
+     "who": "B",
+     "text": "I was not. My teacher was calm. He was never rude."
+    },
+    {
+     "who": "A",
+     "text": "What did you do as a teenager?"
+    },
+    {
+     "who": "B",
+     "text": "I worked in a shop and shared a room with my brother."
+    },
+    {
+     "who": "A",
+     "text": "Did you use to save money?"
+    },
+    {
+     "who": "B",
+     "text": "A little. I saved for a bicycle."
+    },
+    {
+     "who": "A",
+     "text": "When did your career start?"
+    },
+    {
+     "who": "B",
+     "text": "In 1998, in a factory. I earned little at first."
+    },
+    {
+     "who": "A",
+     "text": "How long did you stay there?"
+    },
+    {
+     "who": "B",
+     "text": "Twelve years. I continued to study at night."
+    },
+    {
+     "who": "A",
+     "text": "When did you get married?"
+    },
+    {
+     "who": "B",
+     "text": "In 2005. Our marriage has been happy."
+    },
+    {
+     "who": "A",
+     "text": "Did you move house?"
+    },
+    {
+     "who": "B",
+     "text": "Twice. We moved here in 2015."
+    },
+    {
+     "who": "A",
+     "text": "What is your routine now?"
+    },
+    {
+     "who": "B",
+     "text": "I get up at six, even on Sundays."
+    },
+    {
+     "who": "A",
+     "text": "Do you still keep your old letters?"
+    },
+    {
+     "who": "B",
+     "text": "I do. I keep every one of them."
+    },
+    {
+     "who": "A",
+     "text": "Did you use to waste your weekends?"
+    },
+    {
+     "who": "B",
+     "text": "We had a regular Sunday with the family."
+    },
+    {
+     "who": "A",
+     "text": "Children grow up fast, don't they?"
+    },
+    {
+     "who": "B",
+     "text": "They do. My son is taller than me now."
+    },
+    {
+     "who": "A",
+     "text": "When did you retire?"
+    },
+    {
+     "who": "B",
+     "text": "Last year. My salary stopped. My alarm stopped too."
+    },
+    {
+     "who": "A",
+     "text": "What will you do next?"
+    },
+    {
+     "who": "B",
+     "text": "I am going to travel with my wife."
+    }
+   ]
+  },
+  {
+   "id": "D74",
+   "file": "src/assets/listen/D74.mp3",
+   "lines": [
+    {
+     "who": "A",
+     "text": "Did you use to live in the countryside?"
+    },
+    {
+     "who": "B",
+     "text": "Yes, for twenty years."
+    },
+    {
+     "who": "A",
+     "text": "Was it quiet?"
+    },
+    {
+     "who": "B",
+     "text": "Very. The village was calm, but everyone was polite."
+    },
+    {
+     "who": "A",
+     "text": "Here they are rude sometimes."
+    },
+    {
+     "who": "B",
+     "text": "I share a wall with a married couple."
+    },
+    {
+     "who": "A",
+     "text": "Do you own your flat?"
+    },
+    {
+     "who": "B",
+     "text": "I do. I have saved for ten years. It is small but tidy."
+    },
+    {
+     "who": "A",
+     "text": "The street here is always crowded. It is a mess."
+    },
+    {
+     "who": "B",
+     "text": "I usually clean on Sundays. I continue until lunch."
+    },
+    {
+     "who": "A",
+     "text": "Do they allow dogs in your building?"
+    },
+    {
+     "who": "B",
+     "text": "No. I rarely see a dog here."
+    },
+    {
+     "who": "A",
+     "text": "I prefer the village."
+    },
+    {
+     "who": "B",
+     "text": "So do I. But I moved here for work."
+    },
+    {
+     "who": "A",
+     "text": "There it is a custom to sit outside in the evening."
+    },
+    {
+     "who": "B",
+     "text": "We used to sit until midnight and watch the children grow."
+    },
+    {
+     "who": "A",
+     "text": "Do you have a habit of walking?"
+    },
+    {
+     "who": "B",
+     "text": "Yes. I walk daily after work."
+    },
+    {
+     "who": "A",
+     "text": "Then we can walk together."
+    },
+    {
+     "who": "B",
+     "text": "Good. I promise I will wait at seven."
+    }
+   ]
+  }
+ ]
+}

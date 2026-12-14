@@ -1,0 +1,231 @@
+# B1 U2 clip list
+
+## words, slow then natural (voice Charon), 72 files
+public/wordaudio/B1U2-1-slow.mp3	habit
+public/wordaudio/B1U2-1-natural.mp3	habit
+public/wordaudio/B1U2-2-slow.mp3	routine
+public/wordaudio/B1U2-2-natural.mp3	routine
+public/wordaudio/B1U2-3-slow.mp3	custom
+public/wordaudio/B1U2-3-natural.mp3	custom
+public/wordaudio/B1U2-4-slow.mp3	regularly
+public/wordaudio/B1U2-4-natural.mp3	regularly
+public/wordaudio/B1U2-5-slow.mp3	daily
+public/wordaudio/B1U2-5-natural.mp3	daily
+public/wordaudio/B1U2-6-slow.mp3	regular
+public/wordaudio/B1U2-6-natural.mp3	regular
+public/wordaudio/B1U2-7-slow.mp3	rarely
+public/wordaudio/B1U2-7-natural.mp3	rarely
+public/wordaudio/B1U2-8-slow.mp3	usually
+public/wordaudio/B1U2-8-natural.mp3	usually
+public/wordaudio/B1U2-9-slow.mp3	tidy
+public/wordaudio/B1U2-9-natural.mp3	tidy
+public/wordaudio/B1U2-10-slow.mp3	crowded
+public/wordaudio/B1U2-10-natural.mp3	crowded
+public/wordaudio/B1U2-11-slow.mp3	mess
+public/wordaudio/B1U2-11-natural.mp3	mess
+public/wordaudio/B1U2-12-slow.mp3	alarm
+public/wordaudio/B1U2-12-natural.mp3	alarm
+public/wordaudio/B1U2-13-slow.mp3	childhood
+public/wordaudio/B1U2-13-natural.mp3	childhood
+public/wordaudio/B1U2-14-slow.mp3	teenager
+public/wordaudio/B1U2-14-natural.mp3	teenager
+public/wordaudio/B1U2-15-slow.mp3	grow
+public/wordaudio/B1U2-15-natural.mp3	grow
+public/wordaudio/B1U2-16-slow.mp3	retire
+public/wordaudio/B1U2-16-natural.mp3	retire
+public/wordaudio/B1U2-17-slow.mp3	marriage
+public/wordaudio/B1U2-17-natural.mp3	marriage
+public/wordaudio/B1U2-18-slow.mp3	married
+public/wordaudio/B1U2-18-natural.mp3	married
+public/wordaudio/B1U2-19-slow.mp3	continue
+public/wordaudio/B1U2-19-natural.mp3	continue
+public/wordaudio/B1U2-20-slow.mp3	prefer
+public/wordaudio/B1U2-20-natural.mp3	prefer
+public/wordaudio/B1U2-21-slow.mp3	move
+public/wordaudio/B1U2-21-natural.mp3	move
+public/wordaudio/B1U2-22-slow.mp3	keep
+public/wordaudio/B1U2-22-natural.mp3	keep
+public/wordaudio/B1U2-23-slow.mp3	save
+public/wordaudio/B1U2-23-natural.mp3	save
+public/wordaudio/B1U2-24-slow.mp3	waste
+public/wordaudio/B1U2-24-natural.mp3	waste
+public/wordaudio/B1U2-25-slow.mp3	career
+public/wordaudio/B1U2-25-natural.mp3	career
+public/wordaudio/B1U2-26-slow.mp3	salary
+public/wordaudio/B1U2-26-natural.mp3	salary
+public/wordaudio/B1U2-27-slow.mp3	factory
+public/wordaudio/B1U2-27-natural.mp3	factory
+public/wordaudio/B1U2-28-slow.mp3	earn
+public/wordaudio/B1U2-28-natural.mp3	earn
+public/wordaudio/B1U2-29-slow.mp3	own
+public/wordaudio/B1U2-29-natural.mp3	own
+public/wordaudio/B1U2-30-slow.mp3	share
+public/wordaudio/B1U2-30-natural.mp3	share
+public/wordaudio/B1U2-31-slow.mp3	allow
+public/wordaudio/B1U2-31-natural.mp3	allow
+public/wordaudio/B1U2-32-slow.mp3	promise
+public/wordaudio/B1U2-32-natural.mp3	promise
+public/wordaudio/B1U2-33-slow.mp3	polite
+public/wordaudio/B1U2-33-natural.mp3	polite
+public/wordaudio/B1U2-34-slow.mp3	rude
+public/wordaudio/B1U2-34-natural.mp3	rude
+public/wordaudio/B1U2-35-slow.mp3	lazy
+public/wordaudio/B1U2-35-natural.mp3	lazy
+public/wordaudio/B1U2-36-slow.mp3	calm
+public/wordaudio/B1U2-36-natural.mp3	calm
+
+## glosses (voice Orus), 36
+public/wordaudio/B1U2G-1-gloss.mp3	عادة
+public/wordaudio/B1U2G-2-gloss.mp3	روتين
+public/wordaudio/B1U2G-3-gloss.mp3	تقليد
+public/wordaudio/B1U2G-4-gloss.mp3	بانتظام
+public/wordaudio/B1U2G-5-gloss.mp3	يوميًا
+public/wordaudio/B1U2G-6-gloss.mp3	منتظم
+public/wordaudio/B1U2G-7-gloss.mp3	نادرًا
+public/wordaudio/B1U2G-8-gloss.mp3	عادةً
+public/wordaudio/B1U2G-9-gloss.mp3	مرتّب
+public/wordaudio/B1U2G-10-gloss.mp3	مزدحم
+public/wordaudio/B1U2G-11-gloss.mp3	فوضى
+public/wordaudio/B1U2G-12-gloss.mp3	منبّه
+public/wordaudio/B1U2G-13-gloss.mp3	طفولة
+public/wordaudio/B1U2G-14-gloss.mp3	مراهق
+public/wordaudio/B1U2G-15-gloss.mp3	ينمو
+public/wordaudio/B1U2G-16-gloss.mp3	يتقاعد
+public/wordaudio/B1U2G-17-gloss.mp3	زواج
+public/wordaudio/B1U2G-18-gloss.mp3	متزوج
+public/wordaudio/B1U2G-19-gloss.mp3	يستمر
+public/wordaudio/B1U2G-20-gloss.mp3	يفضّل
+public/wordaudio/B1U2G-21-gloss.mp3	ينتقل
+public/wordaudio/B1U2G-22-gloss.mp3	يحتفظ
+public/wordaudio/B1U2G-23-gloss.mp3	يوفّر
+public/wordaudio/B1U2G-24-gloss.mp3	يهدر
+public/wordaudio/B1U2G-25-gloss.mp3	مسار مهني
+public/wordaudio/B1U2G-26-gloss.mp3	راتب
+public/wordaudio/B1U2G-27-gloss.mp3	مصنع
+public/wordaudio/B1U2G-28-gloss.mp3	يكسب
+public/wordaudio/B1U2G-29-gloss.mp3	يملك
+public/wordaudio/B1U2G-30-gloss.mp3	يشارك
+public/wordaudio/B1U2G-31-gloss.mp3	يسمح
+public/wordaudio/B1U2G-32-gloss.mp3	يوعد
+public/wordaudio/B1U2G-33-gloss.mp3	مهذّب
+public/wordaudio/B1U2G-34-gloss.mp3	وقح
+public/wordaudio/B1U2G-35-gloss.mp3	كسول
+public/wordaudio/B1U2G-36-gloss.mp3	هادئ
+
+## example sentences (voice Charon), 36
+public/wordaudio/B1U2S-1-sentence.mp3	I have a habit of walking every morning.
+public/wordaudio/B1U2S-2-sentence.mp3	My routine used to be different.
+public/wordaudio/B1U2S-3-sentence.mp3	It is a custom in my family.
+public/wordaudio/B1U2S-4-sentence.mp3	I used to run regularly.
+public/wordaudio/B1U2S-5-sentence.mp3	I read the news daily.
+public/wordaudio/B1U2S-6-sentence.mp3	We have a regular meeting.
+public/wordaudio/B1U2S-7-sentence.mp3	I rarely watch television now.
+public/wordaudio/B1U2S-8-sentence.mp3	I usually get up at six.
+public/wordaudio/B1U2S-9-sentence.mp3	My desk is always tidy.
+public/wordaudio/B1U2S-10-sentence.mp3	My street used to be crowded.
+public/wordaudio/B1U2S-11-sentence.mp3	The kitchen was a mess.
+public/wordaudio/B1U2S-12-sentence.mp3	My alarm rings at five.
+public/wordaudio/B1U2S-13-sentence.mp3	I spent my childhood in a small town.
+public/wordaudio/B1U2S-14-sentence.mp3	As a teenager, I played football every day.
+public/wordaudio/B1U2S-15-sentence.mp3	Children grow fast.
+public/wordaudio/B1U2S-16-sentence.mp3	My father retired last year.
+public/wordaudio/B1U2S-17-sentence.mp3	Their marriage is strong.
+public/wordaudio/B1U2S-18-sentence.mp3	I have been married for ten years.
+public/wordaudio/B1U2S-19-sentence.mp3	I continued to work after the move.
+public/wordaudio/B1U2S-20-sentence.mp3	I prefer the city now.
+public/wordaudio/B1U2S-21-sentence.mp3	We moved here in 2015.
+public/wordaudio/B1U2S-22-sentence.mp3	I keep my old letters.
+public/wordaudio/B1U2S-23-sentence.mp3	I save a little every month.
+public/wordaudio/B1U2S-24-sentence.mp3	I used to waste a lot of time.
+public/wordaudio/B1U2S-25-sentence.mp3	My career started in a factory.
+public/wordaudio/B1U2S-26-sentence.mp3	My salary is better now.
+public/wordaudio/B1U2S-27-sentence.mp3	She works in a factory.
+public/wordaudio/B1U2S-28-sentence.mp3	I earn enough for the family.
+public/wordaudio/B1U2S-29-sentence.mp3	We own a small flat.
+public/wordaudio/B1U2S-30-sentence.mp3	I share the flat with my brother.
+public/wordaudio/B1U2S-31-sentence.mp3	They do not allow pets here.
+public/wordaudio/B1U2S-32-sentence.mp3	He promised to visit.
+public/wordaudio/B1U2S-33-sentence.mp3	The neighbours are polite.
+public/wordaudio/B1U2S-34-sentence.mp3	The driver was rude.
+public/wordaudio/B1U2S-35-sentence.mp3	I used to be lazy in the morning.
+public/wordaudio/B1U2S-36-sentence.mp3	My teacher was calm.
+
+## dialogues (two voices, one file each)
+
+### D72 — 22 lines
+A: Did you use to get up early?
+B: Yes. My alarm rang at five every morning.
+A: Mine too. I used to be lazy in the morning.
+B: I had a habit of walking to the bakery daily.
+A: There used to be a bakery on this corner.
+B: It was ours. My family owned it.
+A: My routine used to be simple.
+B: I used to waste an hour in the morning before work.
+A: Did you start your career in the factory?
+B: I did. I earned a small salary before I retired.
+A: I used to promise myself I would study.
+B: Everyone did. Nobody kept it.
+A: My street used to be crowded.
+B: Mine was a mess. I was never tidy.
+A: They allow visits on Fridays. It is a custom here.
+B: We used to visit my grandmother every Friday, even as a teenager.
+A: She was polite. She told me about her childhood.
+B: Their marriage lasted fifty years.
+A: Do you still walk in the morning?
+B: Rarely. I usually take the bus now.
+A: I run regularly now, but I prefer walking.
+B: We have a regular meeting with the old neighbours.
+
+### D73 — 30 lines
+A: Where did you spend your childhood?
+B: In a village near the river.
+A: What did you use to do there?
+B: I used to swim regularly.
+A: Were you a lazy student?
+B: I was not. My teacher was calm. He was never rude.
+A: What did you do as a teenager?
+B: I worked in a shop and shared a room with my brother.
+A: Did you use to save money?
+B: A little. I saved for a bicycle.
+A: When did your career start?
+B: In 1998, in a factory. I earned little at first.
+A: How long did you stay there?
+B: Twelve years. I continued to study at night.
+A: When did you get married?
+B: In 2005. Our marriage has been happy.
+A: Did you move house?
+B: Twice. We moved here in 2015.
+A: What is your routine now?
+B: I get up at six, even on Sundays.
+A: Do you still keep your old letters?
+B: I do. I keep every one of them.
+A: Did you use to waste your weekends?
+B: We had a regular Sunday with the family.
+A: Children grow up fast, don't they?
+B: They do. My son is taller than me now.
+A: When did you retire?
+B: Last year. My salary stopped. My alarm stopped too.
+A: What will you do next?
+B: I am going to travel with my wife.
+
+### D74 — 20 lines
+A: Did you use to live in the countryside?
+B: Yes, for twenty years.
+A: Was it quiet?
+B: Very. The village was calm, but everyone was polite.
+A: Here they are rude sometimes.
+B: I share a wall with a married couple.
+A: Do you own your flat?
+B: I do. I have saved for ten years. It is small but tidy.
+A: The street here is always crowded. It is a mess.
+B: I usually clean on Sundays. I continue until lunch.
+A: Do they allow dogs in your building?
+B: No. I rarely see a dog here.
+A: I prefer the village.
+B: So do I. But I moved here for work.
+A: There it is a custom to sit outside in the evening.
+B: We used to sit until midnight and watch the children grow.
+A: Do you have a habit of walking?
+B: Yes. I walk daily after work.
+A: Then we can walk together.
+B: Good. I promise I will wait at seven.
