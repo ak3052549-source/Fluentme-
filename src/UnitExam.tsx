@@ -22,6 +22,10 @@ type Item = {
     answer: number;
     why: string;
     en?: boolean;
+    // A word item that carries the word's own frame ("Who leads the department?")
+    // asks a question, not for a translation, so it cannot wear the label the
+    // plain "choose the meaning" items wear.
+    asked?: boolean;
 };
 
 function shuffle<T>(a: T[]): T[] {
@@ -59,6 +63,7 @@ export function buildItems(unitId: string): Item[] {
             kind: 'word',
             prompt: a.prompt,
             en: true,
+            asked: true,
             options: opts,
             answer: opts.indexOf(a.options[a.answer]),
             why: a.why || (w.en + ' = ' + w.ar + '.'),
@@ -252,7 +257,7 @@ export function UnitExam({
 
     const it = items[i];
     const kicker =
-        it.kind === 'word' ? 'اختر المعنى' :
+        it.kind === 'word' ? (it.asked ? (/\?/.test(it.prompt) ? 'أجب عن السؤال' : 'أكمل') : 'اختر المعنى') :
         it.kind === 'listen' ? 'اسمع ثم أجب' :
         it.kind === 'pattern' ? 'ماذا تقول؟' :
         /\?/.test(it.prompt) ? 'ماذا تقول؟' : 'أكمل';
