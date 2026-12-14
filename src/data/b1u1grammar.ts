@@ -19,19 +19,19 @@ export const B1U1_GRAMMAR: any[] = [
         "title_ar": "المضارع التام: ما هو ومتى نستخدمه",
         "title_en": "the present perfect: what it is and when",
         "book_ref": "book B1 unit 1, p29",
-        "rule_ar": "المضارع التام يربط الماضي بالآن: عمل حدث في وقت غير محدد، أو بدأ في الماضي وما زال، أو انتهى الآن وأثره أمامنا. يُبنى من have أو has ثم التصريف الثالث للفعل:\nI have watched the match.\nوالنفي:\nI have not watched it.\nوالسؤال:\nHave you watched it?\nولا نذكر وقتًا منتهيًا معه: لا نقول yesterday مع المضارع التام.",
+        "rule_ar": "المضارع التام يربط الماضي بالآن: عمل حدث في وقت غير محدد، أو بدأ في الماضي وما زال، أو انتهى الآن وأثره أمامنا. يُبنى من have أو has ثم التصريف الثالث للفعل:\nI have discovered the answer.\nوالنفي:\nI have not discovered the answer.\nوالسؤال:\nHave you discovered the answer?\nولا نذكر وقتًا منتهيًا معه: لا نقول yesterday مع المضارع التام.",
         "forms": [
-            { "label": "مثبت", "example": "I have watched the match. / She has eaten lunch." },
-            { "label": "نفي", "example": "I have not watched it. / He has not finished." },
-            { "label": "سؤال", "example": "Have you watched it? / Has she eaten?" },
-            { "label": "التصريف الثالث", "example": "watched / eaten / been / gone / written" }
+            { "label": "مثبت", "example": "I have achieved my goal. / She has improved a lot." },
+            { "label": "نفي", "example": "I have not achieved it yet. / He has not improved." },
+            { "label": "سؤال", "example": "Have you achieved your goal? / Has she improved?" },
+            { "label": "التصريف الثالث", "example": "achieved / improved / discovered / been / gone / written" }
         ],
-        "common_mistake_ar": "الخطأ|\nI have watched the match yesterday.\nالصواب|\nI watched the match yesterday.\n",
-        "example": "I have watched the match. / She has eaten lunch. / Have you finished your homework?",
+        "common_mistake_ar": "الخطأ|\nI have discovered the answer yesterday.\nالصواب|\nI discovered the answer yesterday.\n",
+        "example": "I have discovered the answer. / She has improved a lot. / Have you achieved your goal?",
         "examples": [
-            "I have watched the match.",
-            "She has eaten lunch.",
-            "Have you finished your homework?"
+            "I have discovered the answer.",
+            "She has improved a lot.",
+            "Have you achieved your goal?"
         ],
         "exercises": [
             {
@@ -50,8 +50,8 @@ export const B1U1_GRAMMAR: any[] = [
             },
             {
                 "kind": "fix",
-                "wrong": "I have watched the match yesterday.",
-                "accept": ["I watched the match yesterday."],
+                "wrong": "I have discovered the answer yesterday.",
+                "accept": ["I discovered the answer yesterday."],
                 "why": "مع وقت منتهٍ مثل yesterday نستخدم الماضي البسيط، لا المضارع التام."
             },
             {
@@ -62,7 +62,7 @@ export const B1U1_GRAMMAR: any[] = [
             },
             {
                 "kind": "answer",
-                "q": "Have you finished your homework?",
+                "q": "Have you achieved your goal?",
                 "options": ["Yes, I have.", "Yes, I do.", "Yes, I am.", "Yes, I did."],
                 "answer": 0,
                 "why": "الجواب القصير يعيد have نفسها: Yes, I have."
@@ -70,8 +70,8 @@ export const B1U1_GRAMMAR: any[] = [
             {
                 "kind": "say",
                 "prompt_ar": "تقول إنك شاهدت المباراة، دون ذكر وقت.",
-                "accept": ["I have watched the match.", "I have watched the match already."],
-                "why": "I have watched the match."
+                "accept": ["I have discovered the answer.", "I have watched the match already."],
+                "why": "I have discovered the answer."
             }
         ],
         "quiz_ids": []
@@ -86,14 +86,14 @@ export const B1U1_GRAMMAR: any[] = [
         "title_ar": "for و since و just و already و yet",
         "title_en": "for, since, just, already and yet",
         "book_ref": "book B1 unit 1, keyword pages",
-        "rule_ar": "for تأخذ مدة:\nfor two hours\n,\nfor ten years.\nوsince تأخذ نقطة بداية: since 2016,\nsince Sunday\n,\nsince I was five.\nوjust و already يقفان بين have و التصريف الثالث:\nI have just eaten.\nوalready يمكن أن تأتي في آخر الجملة للتأكيد، وفي السؤال للتعبير عن الدهشة:\nHave you finished already?\nوyet تأتي في آخر النفي والسؤال:\nI have not finished yet.\n/\nHas he arrived yet?\nوever تسأل عن تجربة في أي وقت:\nHave you ever eaten sushi?\nوnever تنفي التجربة نفيًا قاطعًا:\nI have never eaten sushi.\nوrecently و lately لوقت قريب من الآن:\nI have recently started a new job.",
+        "rule_ar": "for تأخذ مدة:\nfor two hours, for ten years.\nوsince تأخذ نقطة بداية:\nsince 2016, since Sunday, since I was five.\nوjust و already يقفان بين have و التصريف الثالث:\nI have just eaten.\nوalready يمكن أن تأتي في آخر الجملة للتأكيد، وفي السؤال للتعبير عن الدهشة:\nHave you finished already?\nوyet تأتي في آخر النفي والسؤال:\nI have not finished yet.\n/\nHas he arrived yet?\nوever تسأل عن تجربة في أي وقت:\nHave you ever eaten sushi?\nوnever تنفي التجربة نفيًا قاطعًا:\nI have never eaten sushi.\nوrecently و lately لوقت قريب من الآن:\nI have recently started a new job.",
         "forms": [
-            { "label": "for", "example": "I have lived here for ten years." },
-            { "label": "since", "example": "I have lived here since 2016." },
-            { "label": "just / already", "example": "I have just eaten. / I have already eaten." },
-            { "label": "yet", "example": "I have not eaten yet. / Have you eaten yet?" },
-            { "label": "ever / never", "example": "Have you ever eaten sushi? / I have never eaten sushi." },
-            { "label": "recently / lately", "example": "I have recently started a new job." }
+            { "label": "for", "example": "I have known about this opportunity for two weeks." },
+            { "label": "since", "example": "I have been nervous since the competition started." },
+            { "label": "just / already", "example": "I have just realised the result. / I have already made my decision." },
+            { "label": "yet", "example": "I have not decided yet. / Have you made your decision yet?" },
+            { "label": "ever / never", "example": "Have you ever won a prize? / I have never felt so proud." },
+            { "label": "recently / lately", "example": "I have discovered a new opportunity recently." }
         ],
         "common_mistake_ar": "الخطأ|\nI have lived here since ten years.\nالصواب|\nI have lived here for ten years.\n",
         "example": "I have lived here for ten years. / I have lived here since 2016. / Have you eaten yet?",
