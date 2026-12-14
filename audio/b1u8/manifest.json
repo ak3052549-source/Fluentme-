@@ -1,0 +1,1556 @@
+{
+ "unit": "B1U8",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B1U8-1-slow.mp3",
+   "text": "ambition",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-1-natural.mp3",
+   "text": "ambition",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-2-slow.mp3",
+   "text": "choice",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-2-natural.mp3",
+   "text": "choice",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-3-slow.mp3",
+   "text": "purpose",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-3-natural.mp3",
+   "text": "purpose",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-4-slow.mp3",
+   "text": "intend",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-4-natural.mp3",
+   "text": "intend",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-5-slow.mp3",
+   "text": "effort",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-5-natural.mp3",
+   "text": "effort",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-6-slow.mp3",
+   "text": "regret",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-6-natural.mp3",
+   "text": "regret",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-7-slow.mp3",
+   "text": "blame",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-7-natural.mp3",
+   "text": "blame",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-8-slow.mp3",
+   "text": "advise",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-8-natural.mp3",
+   "text": "advise",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-9-slow.mp3",
+   "text": "difficulty",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-9-natural.mp3",
+   "text": "difficulty",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-10-slow.mp3",
+   "text": "disadvantage",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-10-natural.mp3",
+   "text": "disadvantage",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-11-slow.mp3",
+   "text": "pleasure",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-11-natural.mp3",
+   "text": "pleasure",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-12-slow.mp3",
+   "text": "lack",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-12-natural.mp3",
+   "text": "lack",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-13-slow.mp3",
+   "text": "previous",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-13-natural.mp3",
+   "text": "previous",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-14-slow.mp3",
+   "text": "meanwhile",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-14-natural.mp3",
+   "text": "meanwhile",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-15-slow.mp3",
+   "text": "hardly",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-15-natural.mp3",
+   "text": "hardly",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-16-slow.mp3",
+   "text": "remain",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-16-natural.mp3",
+   "text": "remain",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-17-slow.mp3",
+   "text": "sight",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-17-natural.mp3",
+   "text": "sight",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-18-slow.mp3",
+   "text": "path",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-18-natural.mp3",
+   "text": "path",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-19-slow.mp3",
+   "text": "edge",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-19-natural.mp3",
+   "text": "edge",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-20-slow.mp3",
+   "text": "attract",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-20-natural.mp3",
+   "text": "attract",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-21-slow.mp3",
+   "text": "judge",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-21-natural.mp3",
+   "text": "judge",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-22-slow.mp3",
+   "text": "truth",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-22-natural.mp3",
+   "text": "truth",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-23-slow.mp3",
+   "text": "essential",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-23-natural.mp3",
+   "text": "essential",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-24-slow.mp3",
+   "text": "valuable",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-24-natural.mp3",
+   "text": "valuable",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-25-slow.mp3",
+   "text": "unless",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-25-natural.mp3",
+   "text": "unless",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-26-slow.mp3",
+   "text": "whether",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-26-natural.mp3",
+   "text": "whether",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-27-slow.mp3",
+   "text": "suppose",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-27-natural.mp3",
+   "text": "suppose",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-28-slow.mp3",
+   "text": "obvious",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-28-natural.mp3",
+   "text": "obvious",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-29-slow.mp3",
+   "text": "unlikely",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-29-natural.mp3",
+   "text": "unlikely",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-30-slow.mp3",
+   "text": "suffer",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-30-natural.mp3",
+   "text": "suffer",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-31-slow.mp3",
+   "text": "limit",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-31-natural.mp3",
+   "text": "limit",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-32-slow.mp3",
+   "text": "mystery",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-32-natural.mp3",
+   "text": "mystery",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-33-slow.mp3",
+   "text": "talent",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-33-natural.mp3",
+   "text": "talent",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-34-slow.mp3",
+   "text": "trick",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-34-natural.mp3",
+   "text": "trick",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-35-slow.mp3",
+   "text": "unfair",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-35-natural.mp3",
+   "text": "unfair",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U8-36-slow.mp3",
+   "text": "equal",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U8-36-natural.mp3",
+   "text": "equal",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/B1U8G-1-gloss.mp3",
+   "text": "طموح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-2-gloss.mp3",
+   "text": "خيار",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-3-gloss.mp3",
+   "text": "غرض",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-4-gloss.mp3",
+   "text": "ينوي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-5-gloss.mp3",
+   "text": "جهد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-6-gloss.mp3",
+   "text": "يندم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-7-gloss.mp3",
+   "text": "يلوم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-8-gloss.mp3",
+   "text": "ينصح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-9-gloss.mp3",
+   "text": "صعوبة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-10-gloss.mp3",
+   "text": "عيب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-11-gloss.mp3",
+   "text": "متعة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-12-gloss.mp3",
+   "text": "ينقص",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-13-gloss.mp3",
+   "text": "سابق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-14-gloss.mp3",
+   "text": "في هذه الأثناء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-15-gloss.mp3",
+   "text": "بالكاد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-16-gloss.mp3",
+   "text": "يظل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-17-gloss.mp3",
+   "text": "بصر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-18-gloss.mp3",
+   "text": "درب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-19-gloss.mp3",
+   "text": "حافة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-20-gloss.mp3",
+   "text": "يجذب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-21-gloss.mp3",
+   "text": "يحكم على",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-22-gloss.mp3",
+   "text": "حقيقة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-23-gloss.mp3",
+   "text": "ضروري",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-24-gloss.mp3",
+   "text": "ثمين",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-25-gloss.mp3",
+   "text": "ما لم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-26-gloss.mp3",
+   "text": "سواء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-27-gloss.mp3",
+   "text": "يفترض",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-28-gloss.mp3",
+   "text": "بديهي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-29-gloss.mp3",
+   "text": "غير محتمل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-30-gloss.mp3",
+   "text": "يعاني",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-31-gloss.mp3",
+   "text": "حد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-32-gloss.mp3",
+   "text": "لغز",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-33-gloss.mp3",
+   "text": "موهبة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-34-gloss.mp3",
+   "text": "حيلة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-35-gloss.mp3",
+   "text": "غير عادل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U8G-36-gloss.mp3",
+   "text": "متساوٍ",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B1U8S-1-sentence.mp3",
+   "text": "My ambition is to run my own business.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-2-sentence.mp3",
+   "text": "You made the right choice.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-3-sentence.mp3",
+   "text": "What is the purpose of this meeting?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-4-sentence.mp3",
+   "text": "I intend to finish it tonight.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-5-sentence.mp3",
+   "text": "The effort was worth it.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-6-sentence.mp3",
+   "text": "I regret not calling her.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-7-sentence.mp3",
+   "text": "Do not blame yourself.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-8-sentence.mp3",
+   "text": "I advise you to wait.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-9-sentence.mp3",
+   "text": "The difficulty is the money.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-10-sentence.mp3",
+   "text": "The disadvantage is the price.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-11-sentence.mp3",
+   "text": "It was a pleasure to help you.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-12-sentence.mp3",
+   "text": "We lack the time.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-13-sentence.mp3",
+   "text": "The previous owner kept the keys.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-14-sentence.mp3",
+   "text": "Meanwhile, I will wait here.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-15-sentence.mp3",
+   "text": "I hardly slept last night.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-16-sentence.mp3",
+   "text": "Two places remain.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-17-sentence.mp3",
+   "text": "My sight is weak in one eye.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-18-sentence.mp3",
+   "text": "The path by the river is quiet.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-19-sentence.mp3",
+   "text": "Do not stand near the edge.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-20-sentence.mp3",
+   "text": "This sign attracts a lot of people.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-21-sentence.mp3",
+   "text": "Do not judge the plan by its price.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-22-sentence.mp3",
+   "text": "Tell me the truth.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-23-sentence.mp3",
+   "text": "Water is essential for life.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-24-sentence.mp3",
+   "text": "This advice is valuable.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-25-sentence.mp3",
+   "text": "I will wait unless you call.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-26-sentence.mp3",
+   "text": "Whether you come or not, I will be there.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-27-sentence.mp3",
+   "text": "Suppose the train is late.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-28-sentence.mp3",
+   "text": "It is obvious that he is tired.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-29-sentence.mp3",
+   "text": "It is unlikely that it will rain.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-30-sentence.mp3",
+   "text": "I suffer from headaches.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-31-sentence.mp3",
+   "text": "There is a limit to my patience.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-32-sentence.mp3",
+   "text": "It is a mystery to me.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-33-sentence.mp3",
+   "text": "She has a talent for singing.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-34-sentence.mp3",
+   "text": "That is an old trick.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-35-sentence.mp3",
+   "text": "That is unfair on the small shops.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U8S-36-sentence.mp3",
+   "text": "The two chances are equal.",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "D90",
+   "file": "src/assets/listen/D90.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "You still talk about that job in Dubai."
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "I do. I had already packed my bags when they called."
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "What did they say?"
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "The contract had changed. They wanted someone with more experience."
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "That is hard."
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "It is. I had told everyone I was going."
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "If you were there now, you would earn twice as much."
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "Probably. But I would not see my family."
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "Would you go if they offered it again?"
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "I would think about it. The difficulty is my father's health."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "You had a choice, and you made it."
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "I did. My ambition was always to work abroad."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "Do you regret it?"
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "Sometimes. I regret the effort I wasted on the papers."
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "You did not waste it. You learned how to apply."
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "Maybe. I blame the agency. They had promised a decision in a week."
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "Meanwhile you had turned down the other offer."
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "I had. That is the part I regret most."
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "I advise you to write to them again."
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "I intended to, and then I forgot."
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "If you wrote now, they would still remember you."
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "Perhaps. I hardly remember the manager's name."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "His name is on the previous letter."
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "I kept it. It is in a drawer somewhere."
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "You are unlikely to find it in that drawer."
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "True. I had put everything in one box."
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "What is the purpose of keeping it?"
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "It is proof that I was chosen."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "Whether they answer or not, you should write."
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "I will. Unless they have moved."
+    },
+    {
+     "i": 31,
+     "who": "A",
+     "text": "Suppose they have. You would find them online."
+    },
+    {
+     "i": 32,
+     "who": "B",
+     "text": "The truth is I am afraid of the answer."
+    },
+    {
+     "i": 33,
+     "who": "A",
+     "text": "That is obvious to everyone but you."
+    },
+    {
+     "i": 34,
+     "who": "B",
+     "text": "I know. My sister says the same."
+    },
+    {
+     "i": 35,
+     "who": "A",
+     "text": "She advises you well."
+    },
+    {
+     "i": 36,
+     "who": "B",
+     "text": "She does. She has more talent for this than I have."
+    },
+    {
+     "i": 37,
+     "who": "A",
+     "text": "Talent is not the same as courage."
+    },
+    {
+     "i": 38,
+     "who": "B",
+     "text": "No. But it is valuable in an interview."
+    },
+    {
+     "i": 39,
+     "who": "A",
+     "text": "If you had more courage, you would call them today."
+    },
+    {
+     "i": 40,
+     "who": "B",
+     "text": "I would. Give me the letter and I will read the name."
+    },
+    {
+     "i": 41,
+     "who": "A",
+     "text": "Here. His address is in the last line."
+    },
+    {
+     "i": 42,
+     "who": "B",
+     "text": "I see it. I had not read that part."
+    },
+    {
+     "i": 43,
+     "who": "A",
+     "text": "Nobody reads the last line."
+    },
+    {
+     "i": 44,
+     "who": "B",
+     "text": "It is a mystery why we write them at all."
+    },
+    {
+     "i": 45,
+     "who": "A",
+     "text": "Write tonight. Meanwhile I will ask my cousin about them."
+    },
+    {
+     "i": 46,
+     "who": "B",
+     "text": "Thank you. I will do the same for you one day."
+    }
+   ]
+  },
+  {
+   "id": "D91",
+   "file": "src/assets/listen/D91.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "You had practised for months before the competition."
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "I had. Every evening after work."
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "And then you did not enter."
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "I did not. I lacked the confidence."
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "The lack of confidence was the only thing in your way."
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "That is what my teacher said."
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "If you entered this year, you would have a real chance."
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "I am too old for that competition."
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "Whether you enter or not, practise."
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "It is a mystery to me why I wait."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "It is obvious you want to enter."
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "Two places remain, and one is mine if I send the video."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "It is unlikely that they refuse a good song."
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "Then the chances are equal."
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "There is no age limit."
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "There is an unfair rule about the video."
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "What rule?"
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "The video must be under two minutes. Mine was four."
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "That is not unfair. That is a limit."
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "It is a disadvantage for people like me."
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "People like you?"
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "People who talk slowly."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "A judge watches forty videos a day."
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "So?"
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "So the first ten seconds attract them or lose them."
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "Then I would start with the song."
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "That is the trick. Start with the song."
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "If I started with the song, they would listen."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "Exactly. The edge is in the first ten seconds."
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "You make it sound easy."
+    },
+    {
+     "i": 31,
+     "who": "A",
+     "text": "It is not easy. But it is simple."
+    },
+    {
+     "i": 32,
+     "who": "B",
+     "text": "I had a friend who won two years ago."
+    },
+    {
+     "i": 33,
+     "who": "A",
+     "text": "What did she do?"
+    },
+    {
+     "i": 34,
+     "who": "B",
+     "text": "She sang on the path by the river in the video."
+    },
+    {
+     "i": 35,
+     "who": "A",
+     "text": "That is why she won. The sight of a street is stronger than a room."
+    },
+    {
+     "i": 36,
+     "who": "B",
+     "text": "She had talent and courage."
+    },
+    {
+     "i": 37,
+     "who": "A",
+     "text": "You have talent. You lack the courage."
+    },
+    {
+     "i": 38,
+     "who": "B",
+     "text": "I suffer from that."
+    },
+    {
+     "i": 39,
+     "who": "A",
+     "text": "Everyone suffers from something."
+    },
+    {
+     "i": 40,
+     "who": "B",
+     "text": "Some people get pleasure from a stage. I get fear."
+    },
+    {
+     "i": 41,
+     "who": "A",
+     "text": "Then practise until the fear is smaller."
+    },
+    {
+     "i": 42,
+     "who": "B",
+     "text": "If I practised every day, would that help?"
+    },
+    {
+     "i": 43,
+     "who": "A",
+     "text": "It would. And the pleasure would come later."
+    },
+    {
+     "i": 44,
+     "who": "B",
+     "text": "The previous winner gave me her notes."
+    },
+    {
+     "i": 45,
+     "who": "A",
+     "text": "Read them. They are essential."
+    },
+    {
+     "i": 46,
+     "who": "B",
+     "text": "They are in a box. I had put them away."
+    },
+    {
+     "i": 47,
+     "who": "A",
+     "text": "Find them tonight."
+    },
+    {
+     "i": 48,
+     "who": "B",
+     "text": "I will. Unless I find another excuse."
+    },
+    {
+     "i": 49,
+     "who": "A",
+     "text": "You will not. You have run out of excuses."
+    },
+    {
+     "i": 50,
+     "who": "B",
+     "text": "The truth is I am afraid."
+    },
+    {
+     "i": 51,
+     "who": "A",
+     "text": "I know. Do it afraid."
+    }
+   ]
+  },
+  {
+   "id": "D92",
+   "file": "src/assets/listen/D92.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "The shop had been open for two weeks when the road closed."
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "Two weeks. That is nothing."
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "We had ordered stock for three months."
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "And the customers could not reach you."
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "They could not. The path to the door was blocked."
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "If the road were open, you would still be there."
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "I would. We were equal partners, my brother and I."
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "What did you do with the stock?"
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "Some of it remains in my garage."
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "What remains is worth little now."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "I know. That is the disadvantage of selling clothes."
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "The other disadvantage was the rent."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "The rent was the smaller difficulty."
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "If you opened again, would you choose the same street?"
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "I would choose a corner, not a middle."
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "A corner gives you two sight lines."
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "Exactly. People see you from two directions."
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "Do you regret closing?"
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "I regret waiting. We had waited four months."
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "Meanwhile the debt grew."
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "It did. I hardly slept."
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "Suppose you had a partner with money."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "I would not take one. My brother and I disagreed enough."
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "Disagreement is normal."
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "It is. But it cost us the shop."
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "What is your purpose now?"
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "To pay the debt and start again smaller."
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "If you started smaller, you would sleep better."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "I would. And the ambition is still there."
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "Good. Ambition is essential in this work."
+    },
+    {
+     "i": 31,
+     "who": "A",
+     "text": "It is valuable, too."
+    },
+    {
+     "i": 32,
+     "who": "B",
+     "text": "Write the plan. I will read it."
+    },
+    {
+     "i": 33,
+     "who": "A",
+     "text": "I intend to. Unless the bank says no again."
+    },
+    {
+     "i": 34,
+     "who": "B",
+     "text": "The bank will say yes if the plan is honest."
+    },
+    {
+     "i": 35,
+     "who": "A",
+     "text": "Then I will be honest about the previous failure."
+    },
+    {
+     "i": 36,
+     "who": "B",
+     "text": "Do not blame the road for everything."
+    },
+    {
+     "i": 37,
+     "who": "A",
+     "text": "I do not. But the effort was wasted."
+    },
+    {
+     "i": 38,
+     "who": "B",
+     "text": "What was the limit? Money or time?"
+    },
+    {
+     "i": 39,
+     "who": "A",
+     "text": "Money. We lacked it from the start."
+    },
+    {
+     "i": 40,
+     "who": "B",
+     "text": "Then the trick is a smaller shop."
+    },
+    {
+     "i": 41,
+     "who": "A",
+     "text": "A smaller shop at the edge of the town."
+    },
+    {
+     "i": 42,
+     "who": "B",
+     "text": "A sign attracts people from the main road."
+    },
+    {
+     "i": 43,
+     "who": "A",
+     "text": "A sign costs money too."
+    },
+    {
+     "i": 44,
+     "who": "B",
+     "text": "I advise you to borrow the money."
+    },
+    {
+     "i": 45,
+     "who": "A",
+     "text": "I would rather wait. It is a pleasure to own something, not to owe it."
+    },
+    {
+     "i": 46,
+     "who": "B",
+     "text": "Do not judge the plan by the street."
+    },
+    {
+     "i": 47,
+     "who": "A",
+     "text": "I do not. But the corner shops suffer more."
+    },
+    {
+     "i": 48,
+     "who": "B",
+     "text": "It is unfair, and it is true."
+    },
+    {
+     "i": 49,
+     "who": "A",
+     "text": "So the choice is between the corner and nothing."
+    },
+    {
+     "i": 50,
+     "who": "B",
+     "text": "That is the part the bank respects."
+    }
+   ]
+  }
+ ]
+}

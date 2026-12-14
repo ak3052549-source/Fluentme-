@@ -1,0 +1,306 @@
+# B1U8 clip list
+
+## words, slow then natural (voice Charon), 72 files
+public/wordaudio/B1U8-1-slow.mp3	ambition
+public/wordaudio/B1U8-1-natural.mp3	ambition
+public/wordaudio/B1U8-2-slow.mp3	choice
+public/wordaudio/B1U8-2-natural.mp3	choice
+public/wordaudio/B1U8-3-slow.mp3	purpose
+public/wordaudio/B1U8-3-natural.mp3	purpose
+public/wordaudio/B1U8-4-slow.mp3	intend
+public/wordaudio/B1U8-4-natural.mp3	intend
+public/wordaudio/B1U8-5-slow.mp3	effort
+public/wordaudio/B1U8-5-natural.mp3	effort
+public/wordaudio/B1U8-6-slow.mp3	regret
+public/wordaudio/B1U8-6-natural.mp3	regret
+public/wordaudio/B1U8-7-slow.mp3	blame
+public/wordaudio/B1U8-7-natural.mp3	blame
+public/wordaudio/B1U8-8-slow.mp3	advise
+public/wordaudio/B1U8-8-natural.mp3	advise
+public/wordaudio/B1U8-9-slow.mp3	difficulty
+public/wordaudio/B1U8-9-natural.mp3	difficulty
+public/wordaudio/B1U8-10-slow.mp3	disadvantage
+public/wordaudio/B1U8-10-natural.mp3	disadvantage
+public/wordaudio/B1U8-11-slow.mp3	pleasure
+public/wordaudio/B1U8-11-natural.mp3	pleasure
+public/wordaudio/B1U8-12-slow.mp3	lack
+public/wordaudio/B1U8-12-natural.mp3	lack
+public/wordaudio/B1U8-13-slow.mp3	previous
+public/wordaudio/B1U8-13-natural.mp3	previous
+public/wordaudio/B1U8-14-slow.mp3	meanwhile
+public/wordaudio/B1U8-14-natural.mp3	meanwhile
+public/wordaudio/B1U8-15-slow.mp3	hardly
+public/wordaudio/B1U8-15-natural.mp3	hardly
+public/wordaudio/B1U8-16-slow.mp3	remain
+public/wordaudio/B1U8-16-natural.mp3	remain
+public/wordaudio/B1U8-17-slow.mp3	sight
+public/wordaudio/B1U8-17-natural.mp3	sight
+public/wordaudio/B1U8-18-slow.mp3	path
+public/wordaudio/B1U8-18-natural.mp3	path
+public/wordaudio/B1U8-19-slow.mp3	edge
+public/wordaudio/B1U8-19-natural.mp3	edge
+public/wordaudio/B1U8-20-slow.mp3	attract
+public/wordaudio/B1U8-20-natural.mp3	attract
+public/wordaudio/B1U8-21-slow.mp3	judge
+public/wordaudio/B1U8-21-natural.mp3	judge
+public/wordaudio/B1U8-22-slow.mp3	truth
+public/wordaudio/B1U8-22-natural.mp3	truth
+public/wordaudio/B1U8-23-slow.mp3	essential
+public/wordaudio/B1U8-23-natural.mp3	essential
+public/wordaudio/B1U8-24-slow.mp3	valuable
+public/wordaudio/B1U8-24-natural.mp3	valuable
+public/wordaudio/B1U8-25-slow.mp3	unless
+public/wordaudio/B1U8-25-natural.mp3	unless
+public/wordaudio/B1U8-26-slow.mp3	whether
+public/wordaudio/B1U8-26-natural.mp3	whether
+public/wordaudio/B1U8-27-slow.mp3	suppose
+public/wordaudio/B1U8-27-natural.mp3	suppose
+public/wordaudio/B1U8-28-slow.mp3	obvious
+public/wordaudio/B1U8-28-natural.mp3	obvious
+public/wordaudio/B1U8-29-slow.mp3	unlikely
+public/wordaudio/B1U8-29-natural.mp3	unlikely
+public/wordaudio/B1U8-30-slow.mp3	suffer
+public/wordaudio/B1U8-30-natural.mp3	suffer
+public/wordaudio/B1U8-31-slow.mp3	limit
+public/wordaudio/B1U8-31-natural.mp3	limit
+public/wordaudio/B1U8-32-slow.mp3	mystery
+public/wordaudio/B1U8-32-natural.mp3	mystery
+public/wordaudio/B1U8-33-slow.mp3	talent
+public/wordaudio/B1U8-33-natural.mp3	talent
+public/wordaudio/B1U8-34-slow.mp3	trick
+public/wordaudio/B1U8-34-natural.mp3	trick
+public/wordaudio/B1U8-35-slow.mp3	unfair
+public/wordaudio/B1U8-35-natural.mp3	unfair
+public/wordaudio/B1U8-36-slow.mp3	equal
+public/wordaudio/B1U8-36-natural.mp3	equal
+
+## glosses (voice Orus), 36
+public/wordaudio/B1U8G-1-gloss.mp3	طموح
+public/wordaudio/B1U8G-2-gloss.mp3	خيار
+public/wordaudio/B1U8G-3-gloss.mp3	غرض
+public/wordaudio/B1U8G-4-gloss.mp3	ينوي
+public/wordaudio/B1U8G-5-gloss.mp3	جهد
+public/wordaudio/B1U8G-6-gloss.mp3	يندم
+public/wordaudio/B1U8G-7-gloss.mp3	يلوم
+public/wordaudio/B1U8G-8-gloss.mp3	ينصح
+public/wordaudio/B1U8G-9-gloss.mp3	صعوبة
+public/wordaudio/B1U8G-10-gloss.mp3	عيب
+public/wordaudio/B1U8G-11-gloss.mp3	متعة
+public/wordaudio/B1U8G-12-gloss.mp3	ينقص
+public/wordaudio/B1U8G-13-gloss.mp3	سابق
+public/wordaudio/B1U8G-14-gloss.mp3	في هذه الأثناء
+public/wordaudio/B1U8G-15-gloss.mp3	بالكاد
+public/wordaudio/B1U8G-16-gloss.mp3	يظل
+public/wordaudio/B1U8G-17-gloss.mp3	بصر
+public/wordaudio/B1U8G-18-gloss.mp3	درب
+public/wordaudio/B1U8G-19-gloss.mp3	حافة
+public/wordaudio/B1U8G-20-gloss.mp3	يجذب
+public/wordaudio/B1U8G-21-gloss.mp3	يحكم على
+public/wordaudio/B1U8G-22-gloss.mp3	حقيقة
+public/wordaudio/B1U8G-23-gloss.mp3	ضروري
+public/wordaudio/B1U8G-24-gloss.mp3	ثمين
+public/wordaudio/B1U8G-25-gloss.mp3	ما لم
+public/wordaudio/B1U8G-26-gloss.mp3	سواء
+public/wordaudio/B1U8G-27-gloss.mp3	يفترض
+public/wordaudio/B1U8G-28-gloss.mp3	بديهي
+public/wordaudio/B1U8G-29-gloss.mp3	غير محتمل
+public/wordaudio/B1U8G-30-gloss.mp3	يعاني
+public/wordaudio/B1U8G-31-gloss.mp3	حد
+public/wordaudio/B1U8G-32-gloss.mp3	لغز
+public/wordaudio/B1U8G-33-gloss.mp3	موهبة
+public/wordaudio/B1U8G-34-gloss.mp3	حيلة
+public/wordaudio/B1U8G-35-gloss.mp3	غير عادل
+public/wordaudio/B1U8G-36-gloss.mp3	متساوٍ
+
+## example sentences (voice Charon), 36
+public/wordaudio/B1U8S-1-sentence.mp3	My ambition is to run my own business.
+public/wordaudio/B1U8S-2-sentence.mp3	You made the right choice.
+public/wordaudio/B1U8S-3-sentence.mp3	What is the purpose of this meeting?
+public/wordaudio/B1U8S-4-sentence.mp3	I intend to finish it tonight.
+public/wordaudio/B1U8S-5-sentence.mp3	The effort was worth it.
+public/wordaudio/B1U8S-6-sentence.mp3	I regret not calling her.
+public/wordaudio/B1U8S-7-sentence.mp3	Do not blame yourself.
+public/wordaudio/B1U8S-8-sentence.mp3	I advise you to wait.
+public/wordaudio/B1U8S-9-sentence.mp3	The difficulty is the money.
+public/wordaudio/B1U8S-10-sentence.mp3	The disadvantage is the price.
+public/wordaudio/B1U8S-11-sentence.mp3	It was a pleasure to help you.
+public/wordaudio/B1U8S-12-sentence.mp3	We lack the time.
+public/wordaudio/B1U8S-13-sentence.mp3	The previous owner kept the keys.
+public/wordaudio/B1U8S-14-sentence.mp3	Meanwhile, I will wait here.
+public/wordaudio/B1U8S-15-sentence.mp3	I hardly slept last night.
+public/wordaudio/B1U8S-16-sentence.mp3	Two places remain.
+public/wordaudio/B1U8S-17-sentence.mp3	My sight is weak in one eye.
+public/wordaudio/B1U8S-18-sentence.mp3	The path by the river is quiet.
+public/wordaudio/B1U8S-19-sentence.mp3	Do not stand near the edge.
+public/wordaudio/B1U8S-20-sentence.mp3	This sign attracts a lot of people.
+public/wordaudio/B1U8S-21-sentence.mp3	Do not judge the plan by its price.
+public/wordaudio/B1U8S-22-sentence.mp3	Tell me the truth.
+public/wordaudio/B1U8S-23-sentence.mp3	Water is essential for life.
+public/wordaudio/B1U8S-24-sentence.mp3	This advice is valuable.
+public/wordaudio/B1U8S-25-sentence.mp3	I will wait unless you call.
+public/wordaudio/B1U8S-26-sentence.mp3	Whether you come or not, I will be there.
+public/wordaudio/B1U8S-27-sentence.mp3	Suppose the train is late.
+public/wordaudio/B1U8S-28-sentence.mp3	It is obvious that he is tired.
+public/wordaudio/B1U8S-29-sentence.mp3	It is unlikely that it will rain.
+public/wordaudio/B1U8S-30-sentence.mp3	I suffer from headaches.
+public/wordaudio/B1U8S-31-sentence.mp3	There is a limit to my patience.
+public/wordaudio/B1U8S-32-sentence.mp3	It is a mystery to me.
+public/wordaudio/B1U8S-33-sentence.mp3	She has a talent for singing.
+public/wordaudio/B1U8S-34-sentence.mp3	That is an old trick.
+public/wordaudio/B1U8S-35-sentence.mp3	That is unfair on the small shops.
+public/wordaudio/B1U8S-36-sentence.mp3	The two chances are equal.
+
+## dialogues (two voices, one file each)
+
+### D90 — 46 lines
+A: You still talk about that job in Dubai.
+B: I do. I had already packed my bags when they called.
+A: What did they say?
+B: The contract had changed. They wanted someone with more experience.
+A: That is hard.
+B: It is. I had told everyone I was going.
+A: If you were there now, you would earn twice as much.
+B: Probably. But I would not see my family.
+A: Would you go if they offered it again?
+B: I would think about it. The difficulty is my father's health.
+A: You had a choice, and you made it.
+B: I did. My ambition was always to work abroad.
+A: Do you regret it?
+B: Sometimes. I regret the effort I wasted on the papers.
+A: You did not waste it. You learned how to apply.
+B: Maybe. I blame the agency. They had promised a decision in a week.
+A: Meanwhile you had turned down the other offer.
+B: I had. That is the part I regret most.
+A: I advise you to write to them again.
+B: I intended to, and then I forgot.
+A: If you wrote now, they would still remember you.
+B: Perhaps. I hardly remember the manager's name.
+A: His name is on the previous letter.
+B: I kept it. It is in a drawer somewhere.
+A: You are unlikely to find it in that drawer.
+B: True. I had put everything in one box.
+A: What is the purpose of keeping it?
+B: It is proof that I was chosen.
+A: Whether they answer or not, you should write.
+B: I will. Unless they have moved.
+A: Suppose they have. You would find them online.
+B: The truth is I am afraid of the answer.
+A: That is obvious to everyone but you.
+B: I know. My sister says the same.
+A: She advises you well.
+B: She does. She has more talent for this than I have.
+A: Talent is not the same as courage.
+B: No. But it is valuable in an interview.
+A: If you had more courage, you would call them today.
+B: I would. Give me the letter and I will read the name.
+A: Here. His address is in the last line.
+B: I see it. I had not read that part.
+A: Nobody reads the last line.
+B: It is a mystery why we write them at all.
+A: Write tonight. Meanwhile I will ask my cousin about them.
+B: Thank you. I will do the same for you one day.
+
+### D91 — 51 lines
+A: You had practised for months before the competition.
+B: I had. Every evening after work.
+A: And then you did not enter.
+B: I did not. I lacked the confidence.
+A: The lack of confidence was the only thing in your way.
+B: That is what my teacher said.
+A: If you entered this year, you would have a real chance.
+B: I am too old for that competition.
+A: Whether you enter or not, practise.
+B: It is a mystery to me why I wait.
+A: It is obvious you want to enter.
+B: Two places remain, and one is mine if I send the video.
+A: It is unlikely that they refuse a good song.
+B: Then the chances are equal.
+A: There is no age limit.
+B: There is an unfair rule about the video.
+A: What rule?
+B: The video must be under two minutes. Mine was four.
+A: That is not unfair. That is a limit.
+B: It is a disadvantage for people like me.
+A: People like you?
+B: People who talk slowly.
+A: A judge watches forty videos a day.
+B: So?
+A: So the first ten seconds attract them or lose them.
+B: Then I would start with the song.
+A: That is the trick. Start with the song.
+B: If I started with the song, they would listen.
+A: Exactly. The edge is in the first ten seconds.
+B: You make it sound easy.
+A: It is not easy. But it is simple.
+B: I had a friend who won two years ago.
+A: What did she do?
+B: She sang on the path by the river in the video.
+A: That is why she won. The sight of a street is stronger than a room.
+B: She had talent and courage.
+A: You have talent. You lack the courage.
+B: I suffer from that.
+A: Everyone suffers from something.
+B: Some people get pleasure from a stage. I get fear.
+A: Then practise until the fear is smaller.
+B: If I practised every day, would that help?
+A: It would. And the pleasure would come later.
+B: The previous winner gave me her notes.
+A: Read them. They are essential.
+B: They are in a box. I had put them away.
+A: Find them tonight.
+B: I will. Unless I find another excuse.
+A: You will not. You have run out of excuses.
+B: The truth is I am afraid.
+A: I know. Do it afraid.
+
+### D92 — 50 lines
+A: The shop had been open for two weeks when the road closed.
+B: Two weeks. That is nothing.
+A: We had ordered stock for three months.
+B: And the customers could not reach you.
+A: They could not. The path to the door was blocked.
+B: If the road were open, you would still be there.
+A: I would. We were equal partners, my brother and I.
+B: What did you do with the stock?
+A: Some of it remains in my garage.
+B: What remains is worth little now.
+A: I know. That is the disadvantage of selling clothes.
+B: The other disadvantage was the rent.
+A: The rent was the smaller difficulty.
+B: If you opened again, would you choose the same street?
+A: I would choose a corner, not a middle.
+B: A corner gives you two sight lines.
+A: Exactly. People see you from two directions.
+B: Do you regret closing?
+A: I regret waiting. We had waited four months.
+B: Meanwhile the debt grew.
+A: It did. I hardly slept.
+B: Suppose you had a partner with money.
+A: I would not take one. My brother and I disagreed enough.
+B: Disagreement is normal.
+A: It is. But it cost us the shop.
+B: What is your purpose now?
+A: To pay the debt and start again smaller.
+B: If you started smaller, you would sleep better.
+A: I would. And the ambition is still there.
+B: Good. Ambition is essential in this work.
+A: It is valuable, too.
+B: Write the plan. I will read it.
+A: I intend to. Unless the bank says no again.
+B: The bank will say yes if the plan is honest.
+A: Then I will be honest about the previous failure.
+B: Do not blame the road for everything.
+A: I do not. But the effort was wasted.
+B: What was the limit? Money or time?
+A: Money. We lacked it from the start.
+B: Then the trick is a smaller shop.
+A: A smaller shop at the edge of the town.
+B: A sign attracts people from the main road.
+A: A sign costs money too.
+B: I advise you to borrow the money.
+A: I would rather wait. It is a pleasure to own something, not to owe it.
+B: Do not judge the plan by the street.
+A: I do not. But the corner shops suffer more.
+B: It is unfair, and it is true.
+A: So the choice is between the corner and nothing.
+B: That is the part the bank respects.

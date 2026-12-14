@@ -1254,6 +1254,24 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does the repair cost?", options: ["nothing", "twenty pounds", "five pounds", "the price of a keyboard"], answer: 0, why: "\"You don't have to pay anything.\"" },
         { q: "Where did the cafe start?", options: ["in a garage", "in a school", "in a shop", "in a laboratory"], answer: 0, why: "\"It started in a garage, with one table.\"" },
     ],
+    D90: [
+        { q: "What had changed when they called?", options: ["the contract", "the salary", "the city", "the manager"], answer: 0, why: "\"The contract had changed.\"" },
+        { q: "What is the difficulty now?", options: ["his father's health", "the money", "the language", "the visa"], answer: 0, why: "\"The difficulty is my father's health.\"" },
+        { q: "Who does he blame?", options: ["the agency", "his brother", "the manager", "himself"], answer: 0, why: "\"I blame the agency.\"" },
+        { q: "What does she advise him to do?", options: ["write to them", "call the agency", "take the other offer", "forget it"], answer: 0, why: "\"I advise you to write to them again.\"" },
+    ],
+    D91: [
+        { q: "Why did he not enter?", options: ["he lacked confidence", "he was too old", "the video was late", "the song was wrong"], answer: 0, why: "\"I lacked the confidence.\"" },
+        { q: "What is the rule about the video?", options: ["under two minutes", "under four minutes", "with a song", "in a street"], answer: 0, why: "\"The video must be under two minutes.\"" },
+        { q: "What do the first ten seconds do?", options: ["attract the judge or lose him", "decide the prize", "show the talent", "cost money"], answer: 0, why: "\"the first ten seconds attract them or lose them.\"" },
+        { q: "Where did the friend sing?", options: ["on the path by the river", "on a stage", "in a room", "in a street"], answer: 0, why: "\"She sang on the path by the river in the video.\"" },
+    ],
+    D92: [
+        { q: "How long had the shop been open?", options: ["two weeks", "two months", "four months", "a year"], answer: 0, why: "\"The shop had been open for two weeks when the road closed.\"" },
+        { q: "Why could customers not reach it?", options: ["the road was closed", "the door was locked", "the stock was gone", "the rent was high"], answer: 0, why: "\"The path to the door was blocked.\"" },
+        { q: "What was the bigger difficulty?", options: ["the money", "the rent", "the road", "the brother"], answer: 0, why: "\"The rent was the smaller difficulty.\"" },
+        { q: "What does he intend to do?", options: ["pay the debt and start smaller", "open on the corner", "sell the garage", "borrow from the bank"], answer: 0, why: "\"To pay the debt and start again smaller.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
@@ -1346,4 +1364,7 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?
     D87: { a: 'أنت', b: 'المرشد في المصنع' },
     D88: { a: 'أنت', b: 'زميلك في الشقة' },
     D89: { a: 'أنت', b: 'متطوع في المقهى' },
+    D90: { a: 'أنت', b: 'صديقك' },
+    D91: { a: 'أنت', b: 'صديقتك' },
+    D92: { a: 'أنت', b: 'صديقك' },
 };
