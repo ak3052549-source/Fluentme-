@@ -157,6 +157,27 @@ def main():
         if parts != len(UNITS) * 4:
             fails.append('the B1 marathon has %d parts, not four per unit' % parts)
 
+    # 5b. a word cut from a unit never comes back as an option. The list is short
+    # and it is the only place a cut is recorded, because the bank has no memory
+    # of what it used to hold; without it, "mark" returns as a distractor the
+    # moment a hand-written item feels like it needs one.
+    CUT = {'B1U5': ['mark']}
+    # the probe is rebuilt here rather than reused: a cached build would check
+    # the exam as it was before the last edit, which is how a check like this
+    # passes while the fault it names is sitting in the data
+    build_probe()
+    exam_by_unit = {e['unit']: e for e in exams()}
+    for uid, cut in CUT.items():
+        e = exam_by_unit.get(uid)
+        if not e:
+            continue
+        for it in e['items']:
+            for opt in (it.get('options') or []):
+                low = str(opt).lower().strip()
+                for c in cut:
+                    if low == c or low == c + 's' or low == c + 'ing':
+                        fails.append('%s: a cut word (%s) is an option in "%s"' % (uid, c, it.get('prompt')))
+
     # 6. every exam is thirteen, five word, three grammar, two pattern, three ear
     build_probe()
     exam = {e['unit']: e for e in exams()}

@@ -28,7 +28,7 @@ export const B1U5: any[] = [
 "options": [
 "subjects",
 "topics",
-"marks",
+"exams",
 "lessons"
 ],
 "answer": 0,
