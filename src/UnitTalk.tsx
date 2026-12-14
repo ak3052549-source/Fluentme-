@@ -7,6 +7,7 @@ import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
+import { orderOptions } from './optorder';
 import { LISTEN_QUESTIONS, LISTEN_ROLES, LQ } from './listening';
 import { DLG_AUDIO } from './listenAudio';
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
@@ -136,6 +137,7 @@ export function UnitTalk({
     }
 
     const q = all[i];
+    const od = orderOptions(dialogueId + '#' + i, q.options || [], q.answer);
     return (
         <div className="fm-screen fm-fill">
             {head}
@@ -159,17 +161,17 @@ export function UnitTalk({
                     <div className="fm-prule" />
                 </div>
                 <div className="fm-answers">
-                {q.options.map((o, n) => (
+                {od.opts.map((o, n) => (
                     <button
                         type="button"
                         key={n}
                         disabled={checked}
-                        className={'fm-choice fm-ar' + (checked && n === q.answer ? ' fm-ok' : '') + (checked && n === pick && n !== q.answer ? ' fm-no' : '')}
+                        className={'fm-choice fm-ar' + (checked && n === od.ans ? ' fm-ok' : '') + (checked && n === pick && n !== od.ans ? ' fm-no' : '')}
                         onClick={() => setPick(n)}
                     >
                         <Mixed text={o} />
-                        {checked && n === q.answer && <span className="fm-mark"><Icon name="check" /></span>}
-                        {checked && n === pick && n !== q.answer && <span className="fm-mark"><Icon name="cross" /></span>}
+                        {checked && n === od.ans && <span className="fm-mark"><Icon name="check" /></span>}
+                        {checked && n === pick && n !== od.ans && <span className="fm-mark"><Icon name="cross" /></span>}
                     </button>
                 ))}
                 </div>
@@ -192,7 +194,7 @@ export function UnitTalk({
                         disabled={pick === null}
                         onClick={() => {
                             setChecked(true);
-                            if (pick === q.answer) setScore(score + 1);
+                            if (pick === od.ans) setScore(score + 1);
                         }}
                     >
                         تحقّق

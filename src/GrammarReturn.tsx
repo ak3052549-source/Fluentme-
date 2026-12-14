@@ -28,6 +28,8 @@ type Item = {
 // him about, because they carry no unit and no exercises of their own.
 const EARLY = ['G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7', 'G8', 'G9'];
 
+import { orderOptions } from './optorder';
+
 function shuffle<T>(a: T[]): T[] {
     const out = a.slice();
     for (let i = out.length - 1; i > 0; i -= 1) {
@@ -81,13 +83,14 @@ function buildItems(unitId: string): Item[] {
         const ex = choices.length ? shuffle(choices)[0] : undefined;
         if (!ex) continue;
         used.add(ex.q);
+        const od = orderOptions(pt.id + '#' + ex.q, ex.options || [], ex.answer);
         items.push({
             pointId: pt.id,
             pointTitle: pt.title_ar || '',
             pointUnit: pt.unit || '',
             prompt: ex.q,
-            options: ex.options,
-            answer: ex.answer,
+            options: od.opts,
+            answer: od.ans,
             why: ex.why || '',
         });
     }

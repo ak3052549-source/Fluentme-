@@ -8,6 +8,7 @@ import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
+import { orderOptions } from './optorder';
 
 type Ex = any;
 
@@ -103,12 +104,14 @@ export function GrammarRun({
     const tokens: number[] = i === 0 && ex.kind === 'order' ? order : (ex.tokens || []).map((_: string, n: number) => n);
     const sentence = built.map((n) => ex.tokens[n]).join(' ');
     const mark = String(ex.answer || '').trim().endsWith('?') ? '?' : '';
+    // The stored index is always 0, so the options are ordered from the item's own key.
+    const od = isChoice ? orderOptions(pointId + '#' + i, ex.options || [], ex.answer) : { opts: [], ans: -1 };
 
     const canCheck = checked ? true : isChoice ? picked !== null : ex.kind === 'fix' ? typed.trim().length > 0 : built.length > 0;
 
     function check() {
         let good = false;
-        if (isChoice) good = picked === ex.answer;
+        if (isChoice) good = picked === od.ans;
         else if (ex.kind === 'fix') good = (ex.accept || []).some((a: string) => norm(a) === norm(typed));
         else if (ex.kind === 'order') good = norm(sentence) === norm(ex.answer);
         setOk(good);
@@ -181,17 +184,17 @@ export function GrammarRun({
                 ) : (
                     <>
                         <p className="fm-ask fm-en" dir="ltr">{prompt}</p>
-                        {ex.options.map((o: string, n: number) => (
+                        {od.opts.map((o: string, n: number) => (
                             <button
                                 type="button"
                                 key={n}
                                 disabled={checked}
-                                className={'fm-choice fm-en' + (checked && n === ex.answer ? ' fm-ok' : '') + (checked && n === picked && n !== ex.answer ? ' fm-no' : '')}
+                                className={'fm-choice fm-en' + (checked && n === od.ans ? ' fm-ok' : '') + (checked && n === picked && n !== od.ans ? ' fm-no' : '')}
                                 onClick={() => setPicked(n)}
                             >
                                 <Mixed text={o} />
-                                {checked && n === ex.answer && <span className="fm-mark"><Icon name="check" /></span>}
-                                {checked && n === picked && n !== ex.answer && <span className="fm-mark"><Icon name="cross" /></span>}
+                                {checked && n === od.ans && <span className="fm-mark"><Icon name="check" /></span>}
+                                {checked && n === picked && n !== od.ans && <span className="fm-mark"><Icon name="cross" /></span>}
                             </button>
                         ))}
                     </>

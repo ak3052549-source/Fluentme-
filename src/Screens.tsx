@@ -3,6 +3,7 @@ import { D } from './data';
 import { Mixed } from './bidi';
 import { Icon } from './icons';
 import { wordById } from './types';
+import { orderOptions } from './optorder';
 import { fmt, pointUnit, questionNoun, streakText } from './ar';
 import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE, VoiceState } from './audio';
 import { playWordAudio } from './wordAudio';
@@ -202,15 +203,16 @@ export function Library({ onExit, onGrammarAnswer, initialQuery }: { onExit: () 
                                         </>
                                     ) : (() => {
                                         const d = drillFor(g.id);
-                                        return d ? (
+                                        const od = d ? orderOptions('drill#' + g.id, d.options || [], d.answer) : null;
+                                        return d && od ? (
                                             <div className="fm-grammarq">
                                                 <p className="fm-ask fm-en" dir="ltr"><Mixed text={d.q} /></p>
-                                                {d.options.map((o: string, n: number) => (
+                                                {od.opts.map((o: string, n: number) => (
                                                     <button
                                                         type="button"
                                                         key={n}
                                                         className="fm-choice fm-en"
-                                                        onClick={() => onGrammarAnswer(g.id, n === d.answer)}
+                                                        onClick={() => onGrammarAnswer(g.id, n === od.ans)}
                                                     >
                                                         {o}
                                                     </button>
@@ -312,6 +314,7 @@ export function ExamScreen({ onExit }: { onExit: () => void }) {
         );
     }
     const q = D.quiz[order[i]];
+    const od = orderOptions('quiz#' + q.id, q.options || [], q.answer);
     return (
         <div className="fm-screen">
             <Top title="امتحان A1" onExit={onExit} />
@@ -325,15 +328,15 @@ export function ExamScreen({ onExit }: { onExit: () => void }) {
                     <p className={'fm-qtext' + (q.type === 'phrase' || q.type === 'm2w' ? '' : ' fm-en')}>{q.prompt}</p>
                 )}
             </div>
-            {q.options.map((o: string, n: number) => (
+            {od.opts.map((o: string, n: number) => (
                 <button
                     type="button"
                     key={n}
                     disabled={pick !== null}
-                    className={'fm-choice' + (pick !== null && n === q.answer ? ' fm-ok' : '') + (pick !== null && n === pick && n !== q.answer ? ' fm-no' : '') + (q.type === 'm2w' || q.type === 'gap' ? ' fm-en' : ' fm-ar')}
+                    className={'fm-choice' + (pick !== null && n === od.ans ? ' fm-ok' : '') + (pick !== null && n === pick && n !== od.ans ? ' fm-no' : '') + (q.type === 'm2w' || q.type === 'gap' ? ' fm-en' : ' fm-ar')}
                     onClick={() => {
                         setPick(n);
-                        if (n === q.answer) setScore(score + 1);
+                        if (n === od.ans) setScore(score + 1);
                     }}
                 >
                     {o}

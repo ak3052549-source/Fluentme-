@@ -5,6 +5,7 @@ import { Icon } from './icons';
 import { answersText, fmt, missCardText, missLeftText } from './ar';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { Progress, today } from './progress';
+import { orderOptions } from './optorder';
 import { BANDS, Band, BAND_LABEL, PItem, bank } from './placement';
 import { dueList, Grade, splitKey } from './srs';
 import { SOUND_GROUPS, Pair } from './sounds';
@@ -590,24 +591,27 @@ export function Listening({ onExit }: { onExit: () => void }) {
                             <div className="fm-scenecard" key={key}>
                                 <p className="fm-dim fm-small">{d.title_ar}</p>
                                 <p className="fm-qtext fm-qen"><Mixed text={q.q} /></p>
-                                {q.options.map((o: string, n: number) => (
+                                {(() => {
+                                    const od = orderOptions(m.d + '#' + m.q, q.options || [], q.answer);
+                                    return od.opts.map((o: string, n: number) => (
                                     <button
                                         type="button"
                                         key={n}
                                         disabled={locked}
-                                        className={'fm-choice fm-en' + (locked && n === q.answer ? ' fm-ok' : '') + (locked && n === chosen && n !== q.answer ? ' fm-no' : '')}
+                                        className={'fm-choice fm-en' + (locked && n === od.ans ? ' fm-ok' : '') + (locked && n === chosen && n !== od.ans ? ' fm-no' : '')}
                                         onClick={() => {
                                             setRp({ ...rp, [key]: n });
-                                            if (n === q.answer) clearMiss(m.d, m.q);
+                                            if (n === od.ans) clearMiss(m.d, m.q);
                                             else addMiss(m.d, m.q);
                                             setMisses(loadMisses());
                                         }}
                                     >
                                         {o}
-                                        {locked && n === q.answer && <span className="fm-mark"><Icon name="check" /></span>}
-                                        {locked && n === chosen && n !== q.answer && <span className="fm-mark"><Icon name="cross" /></span>}
+                                        {locked && n === od.ans && <span className="fm-mark"><Icon name="check" /></span>}
+                                        {locked && n === chosen && n !== od.ans && <span className="fm-mark"><Icon name="cross" /></span>}
                                     </button>
-                                ))}
+                                    ));
+                                })()}
                                 {locked && <p className="fm-why"><Mixed text={q.why} /></p>}
                             </div>
                         );
@@ -757,7 +761,9 @@ export function Listening({ onExit }: { onExit: () => void }) {
                 return (
                 <div className="fm-scenecard" key={qi}>
                     <p className="fm-qtext fm-qen"><Mixed text={q.q} /></p>
-                    {q.options.map((o, n) => {
+                    {(() => {
+                        const od = orderOptions(dlg.id + '#' + qi, q.options || [], q.answer);
+                        return od.opts.map((o, n) => {
                         const chosen = pick[qi];
                         const locked = chosen !== undefined;
                         return (
@@ -765,21 +771,22 @@ export function Listening({ onExit }: { onExit: () => void }) {
                                 type="button"
                                 key={n}
                                 disabled={locked}
-                                className={'fm-choice fm-en' + (locked && n === q.answer ? ' fm-ok' : '') + (locked && n === chosen && n !== q.answer ? ' fm-no' : '')}
+                                className={'fm-choice fm-en' + (locked && n === od.ans ? ' fm-ok' : '') + (locked && n === chosen && n !== od.ans ? ' fm-no' : '')}
                                 onClick={() => {
                                     setPick({ ...pick, [qi]: n });
-                                    if (n !== q.answer) {
+                                    if (n !== od.ans) {
                                         addMiss(dlg.id, qi);
                                         setMisses(loadMisses());
                                     }
                                 }}
                             >
                                 {o}
-                                {locked && n === q.answer && <span className="fm-mark"><Icon name="check" /></span>}
-                                {locked && n === chosen && n !== q.answer && <span className="fm-mark"><Icon name="cross" /></span>}
+                                {locked && n === od.ans && <span className="fm-mark"><Icon name="check" /></span>}
+                                {locked && n === chosen && n !== od.ans && <span className="fm-mark"><Icon name="cross" /></span>}
                             </button>
                         );
-                    })}
+                        });
+                    })()}
                     {pick[qi] !== undefined && <p className="fm-why"><Mixed text={q.why} /></p>}
                 </div>
                 );
