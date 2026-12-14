@@ -1044,9 +1044,9 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
         ],
     },
     A2: {
-        duration: 4792.29,
-        gap: 3.0,
-        units: [
+        "duration": 4792.29,
+        "gap": 3.0,
+        "units": [
             {
                 "unit": "A2U1",
                 "start": 0.0,
@@ -1981,7 +1981,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "R",
+                                "who": "B",
                                 "start": 1200.72
                             },
                             {
@@ -1991,7 +1991,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 2,
-                                "who": "R",
+                                "who": "B",
                                 "start": 1205.98
                             },
                             {
@@ -2001,7 +2001,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 4,
-                                "who": "R",
+                                "who": "B",
                                 "start": 1214.84
                             },
                             {
@@ -2011,7 +2011,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 6,
-                                "who": "R",
+                                "who": "B",
                                 "start": 1220.26
                             },
                             {
@@ -2021,12 +2021,12 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 8,
-                                "who": "R",
+                                "who": "B",
                                 "start": 1229.72
                             },
                             {
                                 "i": 9,
-                                "who": "D",
+                                "who": "B",
                                 "start": 1232.63
                             },
                             {
@@ -2044,7 +2044,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "R",
+                                "who": "B",
                                 "start": 1245.34
                             },
                             {
@@ -2054,7 +2054,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 2,
-                                "who": "R",
+                                "who": "B",
                                 "start": 1252.48
                             },
                             {
@@ -2064,7 +2064,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 4,
-                                "who": "R",
+                                "who": "B",
                                 "start": 1267.3
                             },
                             {
@@ -2074,12 +2074,12 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 6,
-                                "who": "D",
+                                "who": "B",
                                 "start": 1278.28
                             },
                             {
                                 "i": 7,
-                                "who": "D",
+                                "who": "B",
                                 "start": 1283.63
                             },
                             {
@@ -2089,7 +2089,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 9,
-                                "who": "D",
+                                "who": "B",
                                 "start": 1292.61
                             },
                             {
@@ -2099,7 +2099,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 11,
-                                "who": "D",
+                                "who": "B",
                                 "start": 1303.75
                             },
                             {
@@ -2109,7 +2109,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 13,
-                                "who": "D",
+                                "who": "B",
                                 "start": 1312.81
                             },
                             {
@@ -2132,7 +2132,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 1,
-                                "who": "D",
+                                "who": "B",
                                 "start": 1333.79
                             },
                             {
@@ -2142,7 +2142,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 3,
-                                "who": "D",
+                                "who": "B",
                                 "start": 1340.93
                             },
                             {
@@ -2152,7 +2152,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 5,
-                                "who": "D",
+                                "who": "B",
                                 "start": 1348.99
                             },
                             {
@@ -2162,7 +2162,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 7,
-                                "who": "D",
+                                "who": "B",
                                 "start": 1358.09
                             },
                             {
@@ -2172,7 +2172,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 9,
-                                "who": "D",
+                                "who": "B",
                                 "start": 1368.71
                             },
                             {
@@ -2182,7 +2182,7 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                             },
                             {
                                 "i": 11,
-                                "who": "D",
+                                "who": "B",
                                 "start": 1381.41
                             }
                         ]
@@ -2837,62 +2837,62 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2260.44
                             },
                             {
                                 "i": 1,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2262.53
                             },
                             {
                                 "i": 2,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2265.47
                             },
                             {
                                 "i": 3,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2270.97
                             },
                             {
                                 "i": 4,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2274.34
                             },
                             {
                                 "i": 5,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2275.78
                             },
                             {
                                 "i": 6,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2280.53
                             },
                             {
                                 "i": 7,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2288.41
                             },
                             {
                                 "i": 8,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2297.61
                             },
                             {
                                 "i": 9,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2301.58
                             },
                             {
                                 "i": 10,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2313.65
                             },
                             {
                                 "i": 11,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2322.39
                             }
                         ]
@@ -2905,102 +2905,102 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2327.39
                             },
                             {
                                 "i": 1,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2331.01
                             },
                             {
                                 "i": 2,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2334.95
                             },
                             {
                                 "i": 3,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2340.47
                             },
                             {
                                 "i": 4,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2343.72
                             },
                             {
                                 "i": 5,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2346.45
                             },
                             {
                                 "i": 6,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2350.18
                             },
                             {
                                 "i": 7,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2355.74
                             },
                             {
                                 "i": 8,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2363.63
                             },
                             {
                                 "i": 9,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2369.59
                             },
                             {
                                 "i": 10,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2376.49
                             },
                             {
                                 "i": 11,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2381.38
                             },
                             {
                                 "i": 12,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2387.58
                             },
                             {
                                 "i": 13,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2391.61
                             },
                             {
                                 "i": 14,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2398.14
                             },
                             {
                                 "i": 15,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2404.97
                             },
                             {
                                 "i": 16,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2410.44
                             },
                             {
                                 "i": 17,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2415.63
                             },
                             {
                                 "i": 18,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2422.76
                             },
                             {
                                 "i": 19,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2427.48
                             }
                         ]
@@ -3013,72 +3013,72 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2438.98
                             },
                             {
                                 "i": 1,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2441.05
                             },
                             {
                                 "i": 2,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2443.49
                             },
                             {
                                 "i": 3,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2448.55
                             },
                             {
                                 "i": 4,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2453.11
                             },
                             {
                                 "i": 5,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2458.99
                             },
                             {
                                 "i": 6,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2463.57
                             },
                             {
                                 "i": 7,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2469.48
                             },
                             {
                                 "i": 8,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2473.62
                             },
                             {
                                 "i": 9,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2478.51
                             },
                             {
                                 "i": 10,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2483.62
                             },
                             {
                                 "i": 11,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2487.8
                             },
                             {
                                 "i": 12,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2492.33
                             },
                             {
                                 "i": 13,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2496.84
                             }
                         ]
@@ -3325,62 +3325,62 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2897.96
                             },
                             {
                                 "i": 1,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2903.04
                             },
                             {
                                 "i": 2,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2909.44
                             },
                             {
                                 "i": 3,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2914.61
                             },
                             {
                                 "i": 4,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2922.27
                             },
                             {
                                 "i": 5,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2925.98
                             },
                             {
                                 "i": 6,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2932.99
                             },
                             {
                                 "i": 7,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2935.46
                             },
                             {
                                 "i": 8,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2946.23
                             },
                             {
                                 "i": 9,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2950.68
                             },
                             {
                                 "i": 10,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2961.03
                             },
                             {
                                 "i": 11,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2970.1
                             }
                         ]
@@ -3393,102 +3393,102 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2979.99
                             },
                             {
                                 "i": 1,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2983.65
                             },
                             {
                                 "i": 2,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2988.01
                             },
                             {
                                 "i": 3,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 2992.36
                             },
                             {
                                 "i": 4,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 2998.6
                             },
                             {
                                 "i": 5,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3003.43
                             },
                             {
                                 "i": 6,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3009.85
                             },
                             {
                                 "i": 7,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3016.09
                             },
                             {
                                 "i": 8,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3024.26
                             },
                             {
                                 "i": 9,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3028.02
                             },
                             {
                                 "i": 10,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3033.33
                             },
                             {
                                 "i": 11,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3035.81
                             },
                             {
                                 "i": 12,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3039.7
                             },
                             {
                                 "i": 13,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3042.32
                             },
                             {
                                 "i": 14,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3049.48
                             },
                             {
                                 "i": 15,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3052.25
                             },
                             {
                                 "i": 16,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3058.69
                             },
                             {
                                 "i": 17,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3065.62
                             },
                             {
                                 "i": 18,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3070.03
                             },
                             {
                                 "i": 19,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3074.83
                             }
                         ]
@@ -3501,72 +3501,72 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3085.83
                             },
                             {
                                 "i": 1,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3088.18
                             },
                             {
                                 "i": 2,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3093.9
                             },
                             {
                                 "i": 3,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3095.25
                             },
                             {
                                 "i": 4,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3099.32
                             },
                             {
                                 "i": 5,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3104.61
                             },
                             {
                                 "i": 6,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3107.83
                             },
                             {
                                 "i": 7,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3110.18
                             },
                             {
                                 "i": 8,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3115.23
                             },
                             {
                                 "i": 9,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3119.64
                             },
                             {
                                 "i": 10,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3124.82
                             },
                             {
                                 "i": 11,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3126.67
                             },
                             {
                                 "i": 12,
-                                "who": "Leda",
+                                "who": "A",
                                 "start": 3129.64
                             },
                             {
                                 "i": 13,
-                                "who": "Charon",
+                                "who": "B",
                                 "start": 3134.94
                             }
                         ]
@@ -3803,67 +3803,67 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "01",
+                                "who": "B",
                                 "start": 3518.37
                             },
                             {
                                 "i": 1,
-                                "who": "02",
+                                "who": "A",
                                 "start": 3521.01
                             },
                             {
                                 "i": 2,
-                                "who": "03",
+                                "who": "B",
                                 "start": 3525.95
                             },
                             {
                                 "i": 3,
-                                "who": "04",
+                                "who": "A",
                                 "start": 3527.36
                             },
                             {
                                 "i": 4,
-                                "who": "05",
+                                "who": "B",
                                 "start": 3532.81
                             },
                             {
                                 "i": 5,
-                                "who": "06",
+                                "who": "A",
                                 "start": 3534.46
                             },
                             {
                                 "i": 6,
-                                "who": "07",
+                                "who": "B",
                                 "start": 3543.37
                             },
                             {
                                 "i": 7,
-                                "who": "08",
+                                "who": "A",
                                 "start": 3545.23
                             },
                             {
                                 "i": 8,
-                                "who": "09",
+                                "who": "B",
                                 "start": 3552.75
                             },
                             {
                                 "i": 9,
-                                "who": "10",
+                                "who": "A",
                                 "start": 3553.7
                             },
                             {
                                 "i": 10,
-                                "who": "11",
+                                "who": "A",
                                 "start": 3558.18
                             },
                             {
                                 "i": 11,
-                                "who": "12",
+                                "who": "B",
                                 "start": 3566.14
                             },
                             {
                                 "i": 12,
-                                "who": "13",
+                                "who": "A",
                                 "start": 3568.19
                             }
                         ]
@@ -3876,102 +3876,102 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "01",
+                                "who": "B",
                                 "start": 3576.96
                             },
                             {
                                 "i": 1,
-                                "who": "02",
+                                "who": "A",
                                 "start": 3580.02
                             },
                             {
                                 "i": 2,
-                                "who": "03",
+                                "who": "B",
                                 "start": 3586.67
                             },
                             {
                                 "i": 3,
-                                "who": "04",
+                                "who": "A",
                                 "start": 3587.74
                             },
                             {
                                 "i": 4,
-                                "who": "05",
+                                "who": "B",
                                 "start": 3592.66
                             },
                             {
                                 "i": 5,
-                                "who": "06",
+                                "who": "A",
                                 "start": 3593.94
                             },
                             {
                                 "i": 6,
-                                "who": "07",
+                                "who": "B",
                                 "start": 3599.89
                             },
                             {
                                 "i": 7,
-                                "who": "08",
+                                "who": "A",
                                 "start": 3604.06
                             },
                             {
                                 "i": 8,
-                                "who": "09",
+                                "who": "B",
                                 "start": 3611.96
                             },
                             {
                                 "i": 9,
-                                "who": "10",
+                                "who": "A",
                                 "start": 3613.41
                             },
                             {
                                 "i": 10,
-                                "who": "11",
+                                "who": "B",
                                 "start": 3620.32
                             },
                             {
                                 "i": 11,
-                                "who": "12",
+                                "who": "A",
                                 "start": 3622.39
                             },
                             {
                                 "i": 12,
-                                "who": "13",
+                                "who": "B",
                                 "start": 3631.56
                             },
                             {
                                 "i": 13,
-                                "who": "14",
+                                "who": "A",
                                 "start": 3632.83
                             },
                             {
                                 "i": 14,
-                                "who": "15",
+                                "who": "B",
                                 "start": 3637.97
                             },
                             {
                                 "i": 15,
-                                "who": "16",
+                                "who": "A",
                                 "start": 3639.47
                             },
                             {
                                 "i": 16,
-                                "who": "17",
+                                "who": "B",
                                 "start": 3650.6
                             },
                             {
                                 "i": 17,
-                                "who": "18",
+                                "who": "A",
                                 "start": 3652.21
                             },
                             {
                                 "i": 18,
-                                "who": "19",
+                                "who": "B",
                                 "start": 3659.95
                             },
                             {
                                 "i": 19,
-                                "who": "20",
+                                "who": "A",
                                 "start": 3665.23
                             }
                         ]
@@ -3984,72 +3984,72 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "01",
+                                "who": "A",
                                 "start": 3680.08
                             },
                             {
                                 "i": 1,
-                                "who": "02",
+                                "who": "B",
                                 "start": 3682.42
                             },
                             {
                                 "i": 2,
-                                "who": "03",
+                                "who": "A",
                                 "start": 3685.28
                             },
                             {
                                 "i": 3,
-                                "who": "04",
+                                "who": "B",
                                 "start": 3686.8
                             },
                             {
                                 "i": 4,
-                                "who": "05",
+                                "who": "A",
                                 "start": 3692.53
                             },
                             {
                                 "i": 5,
-                                "who": "06",
+                                "who": "B",
                                 "start": 3694.87
                             },
                             {
                                 "i": 6,
-                                "who": "07",
+                                "who": "A",
                                 "start": 3698.53
                             },
                             {
                                 "i": 7,
-                                "who": "08",
+                                "who": "B",
                                 "start": 3699.72
                             },
                             {
                                 "i": 8,
-                                "who": "09",
+                                "who": "A",
                                 "start": 3706.85
                             },
                             {
                                 "i": 9,
-                                "who": "10",
+                                "who": "B",
                                 "start": 3708.23
                             },
                             {
                                 "i": 10,
-                                "who": "11",
+                                "who": "A",
                                 "start": 3715.63
                             },
                             {
                                 "i": 11,
-                                "who": "12",
+                                "who": "B",
                                 "start": 3716.75
                             },
                             {
                                 "i": 12,
-                                "who": "13",
+                                "who": "A",
                                 "start": 3727.69
                             },
                             {
                                 "i": 13,
-                                "who": "14",
+                                "who": "B",
                                 "start": 3731.21
                             }
                         ]
@@ -4296,62 +4296,62 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "01",
+                                "who": "A",
                                 "start": 4140.51
                             },
                             {
                                 "i": 1,
-                                "who": "02",
+                                "who": "B",
                                 "start": 4145.2
                             },
                             {
                                 "i": 2,
-                                "who": "03",
+                                "who": "A",
                                 "start": 4148.09
                             },
                             {
                                 "i": 3,
-                                "who": "04",
+                                "who": "B",
                                 "start": 4155.61
                             },
                             {
                                 "i": 4,
-                                "who": "05",
+                                "who": "A",
                                 "start": 4160.1
                             },
                             {
                                 "i": 5,
-                                "who": "06",
+                                "who": "B",
                                 "start": 4164.5
                             },
                             {
                                 "i": 6,
-                                "who": "07",
+                                "who": "A",
                                 "start": 4169.89
                             },
                             {
                                 "i": 7,
-                                "who": "08",
+                                "who": "B",
                                 "start": 4172.83
                             },
                             {
                                 "i": 8,
-                                "who": "09",
+                                "who": "A",
                                 "start": 4176.63
                             },
                             {
                                 "i": 9,
-                                "who": "10",
+                                "who": "B",
                                 "start": 4181.28
                             },
                             {
                                 "i": 10,
-                                "who": "11",
+                                "who": "A",
                                 "start": 4186.14
                             },
                             {
                                 "i": 11,
-                                "who": "12",
+                                "who": "B",
                                 "start": 4189.08
                             }
                         ]
@@ -4364,102 +4364,102 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "01",
+                                "who": "A",
                                 "start": 4195.39
                             },
                             {
                                 "i": 1,
-                                "who": "02",
+                                "who": "B",
                                 "start": 4199.65
                             },
                             {
                                 "i": 2,
-                                "who": "03",
+                                "who": "A",
                                 "start": 4201.84
                             },
                             {
                                 "i": 3,
-                                "who": "04",
+                                "who": "B",
                                 "start": 4207.54
                             },
                             {
                                 "i": 4,
-                                "who": "05",
+                                "who": "A",
                                 "start": 4212.83
                             },
                             {
                                 "i": 5,
-                                "who": "06",
+                                "who": "B",
                                 "start": 4218.47
                             },
                             {
                                 "i": 6,
-                                "who": "07",
+                                "who": "A",
                                 "start": 4223.19
                             },
                             {
                                 "i": 7,
-                                "who": "08",
+                                "who": "B",
                                 "start": 4229.66
                             },
                             {
                                 "i": 8,
-                                "who": "09",
+                                "who": "A",
                                 "start": 4233.67
                             },
                             {
                                 "i": 9,
-                                "who": "10",
+                                "who": "B",
                                 "start": 4238.54
                             },
                             {
                                 "i": 10,
-                                "who": "11",
+                                "who": "A",
                                 "start": 4240.29
                             },
                             {
                                 "i": 11,
-                                "who": "12",
+                                "who": "B",
                                 "start": 4245.96
                             },
                             {
                                 "i": 12,
-                                "who": "13",
+                                "who": "A",
                                 "start": 4250.21
                             },
                             {
                                 "i": 13,
-                                "who": "14",
+                                "who": "B",
                                 "start": 4255.95
                             },
                             {
                                 "i": 14,
-                                "who": "15",
+                                "who": "A",
                                 "start": 4261.1
                             },
                             {
                                 "i": 15,
-                                "who": "16",
+                                "who": "B",
                                 "start": 4265.34
                             },
                             {
                                 "i": 16,
-                                "who": "17",
+                                "who": "A",
                                 "start": 4269.76
                             },
                             {
                                 "i": 17,
-                                "who": "18",
+                                "who": "B",
                                 "start": 4275.36
                             },
                             {
                                 "i": 18,
-                                "who": "19",
+                                "who": "A",
                                 "start": 4285.93
                             },
                             {
                                 "i": 19,
-                                "who": "20",
+                                "who": "B",
                                 "start": 4293.65
                             }
                         ]
@@ -4472,72 +4472,72 @@ export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
                         "lines": [
                             {
                                 "i": 0,
-                                "who": "01",
+                                "who": "A",
                                 "start": 4302.52
                             },
                             {
                                 "i": 1,
-                                "who": "02",
+                                "who": "B",
                                 "start": 4307.32
                             },
                             {
                                 "i": 2,
-                                "who": "03",
+                                "who": "A",
                                 "start": 4313.55
                             },
                             {
                                 "i": 3,
-                                "who": "04",
+                                "who": "B",
                                 "start": 4316.53
                             },
                             {
                                 "i": 4,
-                                "who": "05",
+                                "who": "A",
                                 "start": 4322.89
                             },
                             {
                                 "i": 5,
-                                "who": "06",
+                                "who": "B",
                                 "start": 4325.19
                             },
                             {
                                 "i": 6,
-                                "who": "07",
+                                "who": "A",
                                 "start": 4328.93
                             },
                             {
                                 "i": 7,
-                                "who": "08",
+                                "who": "B",
                                 "start": 4332.61
                             },
                             {
                                 "i": 8,
-                                "who": "09",
+                                "who": "A",
                                 "start": 4336.42
                             },
                             {
                                 "i": 9,
-                                "who": "10",
+                                "who": "B",
                                 "start": 4339.17
                             },
                             {
                                 "i": 10,
-                                "who": "11",
+                                "who": "A",
                                 "start": 4343.3
                             },
                             {
                                 "i": 11,
-                                "who": "12",
+                                "who": "B",
                                 "start": 4346.18
                             },
                             {
                                 "i": 12,
-                                "who": "13",
+                                "who": "A",
                                 "start": 4354.87
                             },
                             {
                                 "i": 13,
-                                "who": "14",
+                                "who": "B",
                                 "start": 4361.4
                             }
                         ]

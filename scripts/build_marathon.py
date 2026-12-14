@@ -17,6 +17,7 @@ the MARATHONS block for src/data/drill.ts.
 
 Run: python3 scripts/build_marathon.py A2 A2U1 A2U2 A2U3 A2U4 A2U5
 """
+import glob
 import json
 import os
 import re
@@ -36,6 +37,31 @@ def pcm(path):
     return np.frombuffer(out.stdout, dtype='<i2').astype(np.float32) / 32768.0
 
 
+def speakers():
+    """Which voice says each line, from the app's own dialogue data.
+
+    The timing files beside each recording disagree about how to name a
+    speaker: some say A and B, some carry the line number, some name the voice
+    (Charon, Leda) and some carry a role letter. The marathon needs one answer,
+    so the speakers come from the dialogue the app plays and the timing file is
+    used only for times. Read from the source text rather than by parsing the
+    arrays as JSON: the grammar files carry trailing commas, and a parse that
+    silently fails would leave the labels wrong again.
+    """
+    out = {}
+    files = ['src/data/core.ts'] + sorted(glob.glob('src/data/*dialogues*.ts')) + \
+        sorted(glob.glob('src/data/a2u*grammar.ts'))
+    for f in files:
+        s = open(os.path.join(ROOT, f), encoding='utf-8').read()
+        marks = [(m.start(), m.group(1)) for m in re.finditer(r'"id":\s*"(D\d+)"', s)]
+        for k, (pos, did) in enumerate(marks):
+            end = marks[k + 1][0] if k + 1 < len(marks) else len(s)
+            who = re.findall(r'"who":\s*"([A-Za-z]+)"', s[pos:end])
+            if who:
+                out[did] = who
+    return out
+
+
 def unit_texts():
     pm = open(os.path.join(ROOT, 'src/pathmap.ts'), encoding='utf-8').read()
     multi = {}
@@ -53,6 +79,7 @@ def main():
     level = sys.argv[1]
     units = sys.argv[2:]
     texts = unit_texts()
+    SPEAKERS = speakers()
     man = json.load(open(os.path.join(ROOT, 'public/drill/manifest.json'), encoding='utf-8'))
     # The level is now over an hour of audio: at 24 kHz float32 that is more
     # memory than the box has, so the parts are streamed to a raw file and
@@ -77,7 +104,10 @@ def main():
             jpath = os.path.join(ROOT, 'src/assets/listen/%s.json' % did)
             if os.path.exists(jpath):
                 timing = json.load(open(jpath, encoding='utf-8'))
-                marks = [{'i': l['i'], 'who': l['who'], 'start': round(t + l['start'], 2)} for l in timing['lines']]
+                spk = SPEAKERS.get(did) or []
+                marks = [{'i': l['i'],
+                          'who': spk[l['i']] if l['i'] < len(spk) else l['who'],
+                          'start': round(t + l['start'], 2)} for l in timing['lines']]
             else:
                 marks = []
                 print('  %s has no line timing: the part carries no line marks' % did)
