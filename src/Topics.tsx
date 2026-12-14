@@ -15,7 +15,7 @@ import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE } from './audio';
 import { playWordAudio } from './wordAudio';
 import { Mixed } from './bidi';
 import { Icon } from './icons';
-import { ArtDefs, WordArt, hasArt, isWordOnly } from './art';
+import { ArtDefs, WordArt, hasArt } from './art';
 import { Word, WORDS, wordById } from './types';
 
 type Section = { id: string; title_ar: string; vocab_ids: string[] };
@@ -60,7 +60,11 @@ function topicsOf(units: Unit[]): Topic[] {
 function Tile({ w, onOpen, seen }: { w: Word; onOpen: (w: Word) => void; seen?: boolean }) {
     const drawn = hasArt(w.id);
     const broken = useVoiceFailure();
-    if (!drawn && isWordOnly(w.id)) {
+    // A word with no drawing is a word tile, full stop. The shelf used to show a
+    // dimmed tile promising a picture for the words that had neither a drawing
+    // nor a word-only mark; the pictures are not coming, so the promise is gone
+    // and the word is shown the way the word-only words already were.
+    if (!drawn) {
         return (
             <button type="button" className="fm-tile fm-tile-word" data-wid={w.id} onClick={() => onOpen(w)}>
                 <span className="fm-tile-wordface">
@@ -74,9 +78,9 @@ function Tile({ w, onOpen, seen }: { w: Word; onOpen: (w: Word) => void; seen?: 
         );
     }
     return (
-        <button type="button" className={'fm-tile' + (drawn ? '' : ' fm-tile-off')} data-wid={w.id} onClick={() => onOpen(w)}>
+        <button type="button" className="fm-tile" data-wid={w.id} onClick={() => onOpen(w)}>
             <span className="fm-tile-art">
-                {drawn ? <WordArt id={w.id} /> : <span className="fm-tile-none">بالصور قريبًا</span>}
+                <WordArt id={w.id} />
             </span>
             <span className="fm-tile-en fm-en">{w.en}</span>
             <span className="fm-tile-ar">{glossPlain(w.ar)}</span>
