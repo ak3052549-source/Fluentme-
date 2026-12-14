@@ -109,6 +109,31 @@ for k in sorted(art_keys):
     if k not in ids:
         fails.append('drawing %s has no word in the bank' % k)
 
+# Two more identity faults, both of which teach a word twice or leave a lesson
+# pointing at nothing:
+#   a headword the bank holds twice, so a unit teaches a word the learner has
+#   already met and the second copy is invisible in the app (the bank keeps one);
+#   a unit that names a word id the bank does not hold, which used to reach the
+#   exercise builder as undefined and throw in front of the learner.
+ids = {w['id'] for w in words}
+by_head = {}
+for w in words:
+    by_head.setdefault(str(w.get('en') or '').strip().lower(), []).append(w)
+twice = {k: v for k, v in by_head.items() if len(v) > 1}
+for k, v in sorted(twice.items()):
+    fails.append('headword taught twice: %s (%s)' % (k, ', '.join(x['id'] for x in v)))
+named = 0
+for u in core['units']:
+    for wid in (u.get('vocab_ids') or []):
+        named += 1
+        if wid not in ids and wid not in alias:
+            fails.append('%s names %s, which the bank does not hold' % (u['id'], wid))
+    for sec in (u.get('sections') or []):
+        for wid in (sec.get('vocab_ids') or []):
+            if wid not in ids and wid not in alias:
+                fails.append('%s names %s, which the bank does not hold' % (sec['id'], wid))
+print('unit word ids named: %d, headwords held twice: %d' % (named, len(twice)))
+
 print('drawings: %d' % len(art_keys))
 
 counts = core.get('counts', {})

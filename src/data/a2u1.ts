@@ -53,7 +53,7 @@ export const A2U1: any[] = [
 // two of them are produced again in the unit's exam.
 export const A2U1_PATTERNS = [
     { "id": "A2U1-P1", "unit": "A2U1", "en": "Could you help me with this form?", "ar": "هل يمكنك مساعدتي في هذا النموذج؟", "when_ar": "تطلب مساعدة بلطف من زميل أو موظف", "src": "added" },
-    { "id": "A2U1-P2", "unit": "A2U1", "en": "Nice to meet you.", "ar": "سعيد بلقائك.", "when_ar": "في أول لقاء بعد التعريف بالاسم", "src": "added" },
+    { "id": "A2U1-P2", "unit": "A2U1", "en": "Let me introduce you to the team.", "ar": "دعني أعرّفك على الفريق.", "when_ar": "تقدّم شخصًا إلى آخرين", "src": "added" },
     { "id": "A2U1-P3", "unit": "A2U1", "en": "I'm here for my first day.", "ar": "أنا هنا من أجل يومي الأول.", "when_ar": "تشرح سبب وجودك في مكان جديد", "src": "added" },
     { "id": "A2U1-P4", "unit": "A2U1", "en": "Sorry, could you say that again?", "ar": "عذرًا، هل يمكنك أن تقول ذلك مرة أخرى؟", "when_ar": "لم تسمع ما قيل لك", "src": "added" },
     { "id": "A2U1-P5", "unit": "A2U1", "en": "Help yourself to coffee.", "ar": "تفضل وخذ قهوة بنفسك.", "when_ar": "تدعو أحدًا ليأخذ ما يريد بنفسه", "src": "added" },

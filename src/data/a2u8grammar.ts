@@ -51,7 +51,7 @@ export const A2U8_GRAMMAR: any[] = [
             },
             {
                 "kind": "order",
-                "tokens": ["going", "am", "I", "to plan my week"],
+                "tokens": ["I", "plan", "to", ".", "going", "am", "week", "my"],
                 "answer": "I am going to plan my week.",
                 "why": "الفاعل ثم am ثم going to ثم المصدر."
             },
@@ -118,7 +118,7 @@ export const A2U8_GRAMMAR: any[] = [
             },
             {
                 "kind": "order",
-                "tokens": ["meeting", "am", "I", "the dentist at noon"],
+                "tokens": ["noon", "the", "meeting", "at", "dentist", ".", "I", "am"],
                 "answer": "I am meeting the dentist at noon.",
                 "why": "الفاعل ثم am ثم الفعل مع ing ثم الموعد."
             },

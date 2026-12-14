@@ -90,3 +90,49 @@ not something to average away. `tests/word_levels.py` holds the line.
 What the two sources give us is the level, the word and the order of the grammar.
 Never their sentences, dialogues, exercises, definitions or example lines. That is
 what the originality rule above protects, and `tests/plagiarism_test.py` measures.
+
+## Two answers that are both right
+
+Set 14 December 2026, after Ahmed found it on his own phone: "ما هو أهلًا زي مرحبًا".
+The question offered hello with both مرحبًا and أهلًا, so a learner who picked the
+other correct answer was marked wrong.
+
+The rules, in his terms:
+
+- **No question may have two options that are both correct answers.** A learner who
+  picks the other right answer must never be marked wrong.
+- **A distractor has to be wrong for a reason you can say out loud.** "Some is also
+  fine in 'Do you have ___ water?'" is a reason the distractor fails; so is a
+  pronoun question whose prompt does not fix the gender, and so is a gap where
+  "and" and "but" both read.
+
+How it is held:
+
+- the distractors a screen draws are chosen through `src/meaning.ts`, which knows
+  the words that share a meaning (`hello`/`hi`, `bye`/`goodbye`, `من فضلك`/`لو سمحت`)
+  and skips a candidate whose meaning matches the key's;
+- `tests/two_correct_test.py` dumps every option set the screens can show, from the
+  screens' own builders, and fails on two options that mean the same thing. It is
+  proven able to fail by a planted pair;
+- a sentence-level ambiguity - a gap where two options are both grammatical - cannot
+  be judged by a string check, so it is read by a person, and the fix is to replace
+  the distractor rather than the prompt unless the prompt is what makes it ambiguous.
+
+## English answers build left to right
+
+Set 14 December 2026, in his words: "الترتيب يتكتب من الشمال، يبقى من الشمال الكلمة
+تظهر في الشمال مش اليمين".
+
+An English sentence inside the Arabic page runs left to right. The answer row of a
+word-order exercise carries `dir="ltr"` on the row itself - not on the tiles, not
+per screen - and the first tile tapped lands in the leftmost slot. The tile set is
+exactly the answer's words, one word per tile, so nothing the learner cannot move
+sits inside a tile.
+
+## One tile, one meaning
+
+Set earlier, and applied again on 14 December 2026 to twelve glosses: a word tile
+carries one meaning, because a beginner cannot hold آسف / معذرة on one card. Where
+Arabic splits one English word into two relations (`uncle` = عم أو خال) the tile
+says so in words; the second sense of a word that has two lives goes on the word
+card as a note, not on the tile.

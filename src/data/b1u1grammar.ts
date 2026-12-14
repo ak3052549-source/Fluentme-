@@ -56,7 +56,7 @@ export const B1U1_GRAMMAR: any[] = [
             },
             {
                 "kind": "order",
-                "tokens": ["finished", "have", "I", "my homework"],
+                "tokens": ["homework", "my", ".", "I", "have", "finished"],
                 "answer": "I have finished my homework.",
                 "why": "الفاعل ثم have ثم التصريف الثالث ثم المفعول."
             },

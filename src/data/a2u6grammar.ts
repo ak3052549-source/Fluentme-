@@ -39,7 +39,12 @@ export const A2U6_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "The bus goes ___ the bridge.",
-                "options": ["over", "under", "along", "into"],
+                "options": [
+                "over",
+                "at",
+                "of",
+                "into"
+            ],
                 "answer": 0,
                 "why": "الأتوبيس يمر فوق الجسر، فنستخدم over."
             },
@@ -51,7 +56,7 @@ export const A2U6_GRAMMAR: any[] = [
             },
             {
                 "kind": "order",
-                "tokens": ["the roundabout", "go", "past"],
+                "tokens": ["Go", "the", "past", "roundabout", "."],
                 "answer": "Go past the roundabout.",
                 "why": "الفعل ثم past ثم الشيء الذي تمر به."
             },
@@ -99,14 +104,24 @@ export const A2U6_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "___ you arrive at the station, call me.",
-                "options": ["When", "Before", "After", "Until"],
+                "options": [
+                "When",
+                "Although",
+                "During",
+                "Despite"
+            ],
                 "answer": 0,
                 "why": "الوقت الذي تصل فيه: When."
             },
             {
                 "kind": "choice",
                 "q": "I will call you ___ I leave the office.",
-                "options": ["before", "when", "after", "past"],
+                "options": [
+                "before",
+                "although",
+                "despite",
+                "past"
+            ],
                 "answer": 0,
                 "why": "المكالمة قبل الخروج، فنستخدم before."
             },
@@ -125,7 +140,12 @@ export const A2U6_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "___ work, I go home and eat.",
-                "options": ["After", "Before", "When", "Along"],
+                "options": [
+                "After",
+                "Past",
+                "When",
+                "Along"
+            ],
                 "answer": 0,
                 "why": "بعد العمل: After work."
             },

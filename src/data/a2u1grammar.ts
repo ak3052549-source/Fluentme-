@@ -50,7 +50,7 @@ export const A2U1_GRAMMAR: any[] = [
             },
             {
                 "kind": "order",
-                "tokens": ["your pen", "Could", "lend", "you", "me"],
+                "tokens": ["lend", "me", "?", "your", "you", "pen", "Could"],
                 "answer": "Could you lend me your pen?",
                 "why": "Could ثم you ثم الفعل ثم me ثم الشيء."
             },
@@ -117,7 +117,7 @@ export const A2U1_GRAMMAR: any[] = [
             },
             {
                 "kind": "order",
-                "tokens": ["myself", "I", "introduced", "to the team"],
+                "tokens": ["the", ".", "introduced", "myself", "to", "I", "team"],
                 "answer": "I introduced myself to the team.",
                 "why": "الفعل ثم الضمير الانعكاسي ثم to."
             },

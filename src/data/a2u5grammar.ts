@@ -105,7 +105,12 @@ export const A2U5_GRAMMAR: any[] = [
             {
                 "kind": "choice",
                 "q": "Is there ___ ice in the water?",
-                "options": ["any", "some", "many", "a"],
+                "options": [
+                "any",
+                "many",
+                "an",
+                "a"
+            ],
                 "answer": 0,
                 "why": "سؤال لا نعرف جوابه، فنستخدم any."
             },
@@ -117,7 +122,7 @@ export const A2U5_GRAMMAR: any[] = [
             },
             {
                 "kind": "order",
-                "tokens": ["any", "there", "nuts", "are", "in the sauce"],
+                "tokens": ["any", "nuts", "there", "the", "Are", "sauce", "?", "in"],
                 "answer": "Are there any nuts in the sauce?",
                 "why": "السؤال يبدأ بـ Are there ثم any ثم الاسم."
             },

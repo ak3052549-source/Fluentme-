@@ -1,4 +1,4 @@
-import { D } from './data';
+import { D, ALIAS } from './data';
 
 export type Lesson = { id: string; unitId: string; title: string; words: string[]; n: number };
 
@@ -17,9 +17,20 @@ function chunks(ids: string[]): string[][] {
 export function buildLessons(): Lesson[] {
     const out: Lesson[] = [];
     let n = 0;
+    // An id a unit names but the bank does not hold used to reach the exercise
+    // builder as undefined and throw there, so the lesson broke in front of the
+    // learner instead of teaching. Resolve the ids first and keep only the ones
+    // that exist: a missing word is a word to fix in the data, not a screen to
+    // crash on.
+    const exists = new Set(((D.vocab || []) as any[]).map((w: any) => w.id));
+    // A unit may name an id the bank dropped as a repeat; ALIAS points it at the
+    // word the bank kept, and the lesson wants the kept word.
+    const resolve = (id: string) => (exists.has(id) ? id : (ALIAS as any)[id]);
     D.units.forEach((u: any) => {
-        const ids: string[] = u.vocab_ids;
-        const sections: any[] = (u.sections || []).filter((sec: any) => (sec.vocab_ids || []).length >= 4);
+        const ids: string[] = (u.vocab_ids || []).map(resolve).filter((id: string) => id && exists.has(id));
+        const sections: any[] = (u.sections || [])
+            .map((sec: any) => ({ ...sec, vocab_ids: (sec.vocab_ids || []).map(resolve).filter((id: string) => id && exists.has(id)) }))
+            .filter((sec: any) => (sec.vocab_ids || []).length >= 4);
         const parts: string[][] = [];
         if (sections.length > 0 && sections.reduce((a: number, sec: any) => a + sec.vocab_ids.length, 0) === ids.length) {
             sections.forEach((sec: any) => {

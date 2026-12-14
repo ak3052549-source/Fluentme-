@@ -3,6 +3,7 @@
 // points taken from the point exercises themselves, and two pattern items ask
 // which sentence he would say in a given moment. Seven of ten passes the unit.
 import React, { useState } from 'react';
+import { sameEnglish, sameGloss } from './meaning';
 import { D } from './data';
 import { Icon } from './icons';
 import { fmt } from './ar';
@@ -46,7 +47,9 @@ export function buildItems(unitId: string): Item[] {
     const fair = pool.filter((w: any) => sameShape(pool, w, 3, metWords).length >= 3);
     const picked = shuffle(fair.length >= 5 ? fair : pool).slice(0, 5);
     for (const w of picked) {
-        const wrong = shuffle(sameShape(pool, w, 3, metWords)).map((x: any) => x.ar);
+        const wrong = shuffle(sameShape(pool, w, 3, metWords))
+            .filter((x: any) => !sameGloss(x.ar, w.ar) && !sameEnglish(x.en, w.en))
+            .map((x: any) => x.ar);
         if (wrong.length < 3) continue;
         const options = shuffle([w.ar, ...wrong]);
         wordItems.push({
@@ -103,7 +106,15 @@ export function buildItems(unitId: string): Item[] {
     const patternItems: Item[] = [];
     if (patterns.length >= 4) {
         for (const pt of patterns.slice(0, 2)) {
-            const wrong = shuffle(patterns.filter((x: any) => keyOf(x) !== keyOf(pt))).slice(0, 3).map((x: any) => x.en);
+            // A distractor that says the same sentence as the key is the key.
+            // Two phrases can carry one sentence (A1's "Nice to meet you" and a
+            // later unit's), so compare the words, not the id.
+            const say = (x: any) => String(x.en || '').toLowerCase().replace(/[^a-z ]+/g, '').replace(/\s+/g, ' ').trim();
+            const wrong = shuffle(patterns
+                .filter((x: any) => keyOf(x) !== keyOf(pt))
+                .filter((x: any) => say(x) !== say(pt)))
+                .slice(0, 3)
+                .map((x: any) => x.en);
             const options = shuffle([pt.en, ...wrong]);
             patternItems.push({
                 kind: 'pattern',

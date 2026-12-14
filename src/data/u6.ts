@@ -207,8 +207,8 @@ export const U6: any[] = [
         "en": "try on",
         "ar": "يقيس (ملابس)",
         "pos": "فعل",
-        "ex_en": "Can I try it on?",
-        "ex_ar": "هل يمكنني قياسه؟",
+        "ex_en": "Can I try on this jacket?",
+        "ex_ar": "هل يمكنني قياس هذا الجاكيت؟",
         "src": "added",
         "section": "U6S3"
     },

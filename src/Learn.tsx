@@ -6,6 +6,7 @@ import { answersText, fmt, missCardText, missLeftText } from './ar';
 import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { Progress, today } from './progress';
 import { orderOptions } from './optorder';
+import { avoidGlosses, sameGloss } from './meaning';
 import { BANDS, Band, BAND_LABEL, PItem, bank } from './placement';
 import { dueList, Grade, splitKey } from './srs';
 import { SOUND_GROUPS, Pair } from './sounds';
@@ -176,7 +177,7 @@ export function Placement({ onExit, onResult }: { onExit: () => void; onResult: 
 
 /* ------------------------------------------------------------------- review */
 
-function wordOptions(w: any) {
+export function wordOptions(w: any) {
     // A distractor has to be the same kind of thing as the answer. A learner who
     // can rule an option out by its shape - a particle among nouns, a phrase
     // among single words - answers without knowing the word.
@@ -184,14 +185,20 @@ function wordOptions(w: any) {
     const sameShape = D.vocab.filter((x: any) => x.id !== w.id && shape(x) === shape(w));
     const samePos = D.vocab.filter((x: any) => x.id !== w.id && x.pos === w.pos);
     const pool = sameShape.length >= 3 ? sameShape : samePos.length >= 3 ? samePos : D.vocab.filter((x: any) => x.id !== w.id);
-    const others = pool.map((x: any) => x.ar);
+    // A distractor that means the same as the answer marks a right answer
+    // wrong, so the pool drops every word that shares this word's meaning.
+    const avoid = new Set(avoidGlosses(w).map((g: string) => String(g)));
+    const others = pool.filter((x: any) => !avoid.has(String(x.ar))).map((x: any) => x.ar);
     const picks: string[] = [];
     let s = (w.id.length * 977 + w.en.length * 131) % 1000;
     while (picks.length < 3 && others.length) {
         s = (s * 9301 + 49297) % 233280;
         const idx = Math.floor((s / 233280) * others.length);
         const v = others.splice(idx, 1)[0];
-        if (v !== w.ar && picks.indexOf(v) < 0) picks.push(v);
+        // no two options may mean the same thing, the key included: هم and ـهم
+        // beside each other is one meaning wearing two spellings.
+        const clash = sameGloss(v, w.ar) || picks.some((p) => sameGloss(p, v));
+        if (v !== w.ar && picks.indexOf(v) < 0 && !clash) picks.push(v);
     }
     const list = [w.ar].concat(picks);
     for (let i = list.length - 1; i > 0; i--) {

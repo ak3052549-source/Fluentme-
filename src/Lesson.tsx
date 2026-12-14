@@ -6,6 +6,7 @@ import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { playCue, unlockSound, isMuted, setMuted } from './sfx';
 import { Bar } from './motion';
 import { fmt, glossPlain } from './ar';
+import { sameEnglish, sameGloss } from './meaning';
 import { Mixed } from './bidi';
 
 export { buildLessons, legacyLessons, migrateLessons, type Lesson } from './chunk';
@@ -47,7 +48,11 @@ export function buildExercises(lesson: Lesson): Ex[] {
         const right = askEn ? glossPlain(w.ar) : w.en;
         // Same shape first: three verbs and one noun beside each other lets a
         // learner answer by grammar shape without knowing the word.
-        const others = shuffle(sameShape(pool, w, 8, WORDS), seed + w.id.length).filter((x: any) => (askEn ? glossPlain(x.ar) : x.en) !== right);
+        const others = shuffle(sameShape(pool, w, 8, WORDS), seed + w.id.length)
+            .filter((x: any) => (askEn ? glossPlain(x.ar) : x.en) !== right)
+            // a distractor that means the same as the answer marks a right
+            // answer wrong, whichever side of the language it sits on
+            .filter((x: any) => (askEn ? !sameGloss(glossPlain(x.ar), right) : !sameEnglish(x.en, right)));
         const list = [right];
         for (let k = 0; k < others.length && list.length < 4; k++) {
             const v = askEn ? glossPlain(others[k].ar) : others[k].en;

@@ -16,7 +16,7 @@ const SEED_ON = false;
 // throwaway build names the state here instead.
 const SEED_STATE: SeedState | null = null;
 
-export type SeedState = 'b1u2list' | 'b1u2words' | 'b1u2talk' | 'b1u2exam' | 'b1u2drill' | 'b1u2grammar' | 'b1' | 'b1list' | 'b1words' | 'b1talk' | 'b1exam' | 'b1drill' | 'b1return' | 'b1grammar' | 'b1marathon' | 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam' | 'u5drill' | 'u6' | 'u6list' | 'u6talk' | 'u6exam' | 'u6drill' | 'u7drill' | 'u7' | 'u7list' | 'u7talk' | 'u7exam' | 'u8list' | 'u8talk' | 'u8exam' | 'u8drill';
+export type SeedState = 'b1u2list' | 'b1u2words' | 'b1u2talk' | 'b1u2exam' | 'b1u2drill' | 'b1u2grammar' | 'b1' | 'b1list' | 'b1words' | 'b1talk' | 'b1exam' | 'b1drill' | 'b1return' | 'b1grammar' | 'b1marathon' | 'b1u3list' | 'b1u3words' | 'b1u3talk' | 'b1u3exam' | 'b1u3drill' | 'b1u3grammar' | 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam' | 'u5drill' | 'u6' | 'u6list' | 'u6talk' | 'u6exam' | 'u6drill' | 'u7drill' | 'u7' | 'u7list' | 'u7talk' | 'u7exam' | 'u8list' | 'u8talk' | 'u8exam' | 'u8drill';
 
 // A seeded state can also open the screen being reviewed, so a screenshot of a
 // grammar card or a dialogue costs one build and no clicking.
@@ -209,6 +209,11 @@ export function seedFromUrl(): Progress | null {
     }
     if (state === 'b1u2list' || state === 'b1u2words' || state === 'b1u2talk' || state === 'b1u2exam' || state === 'b1u2drill' || state === 'b1u2grammar') {
         units.filter((u) => u !== 'B1U2').forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
+        p.placement = 'B1';
+        return p;
+    }
+    if (state === 'b1u3list' || state === 'b1u3words' || state === 'b1u3talk' || state === 'b1u3exam' || state === 'b1u3drill' || state === 'b1u3grammar') {
+        units.filter((u) => u !== 'B1U3').forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
         p.placement = 'B1';
         return p;
     }

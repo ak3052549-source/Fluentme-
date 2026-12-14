@@ -50,7 +50,7 @@ export const A2U7_GRAMMAR: any[] = [
             },
             {
                 "kind": "order",
-                "tokens": ["cooking", "was", "I", "when the phone rang"],
+                "tokens": ["cooking", "the", "rang", "phone", "when", ".", "was", "I"],
                 "answer": "I was cooking when the phone rang.",
                 "why": "الفاعل ثم was ثم الفعل مع ing ثم when والحدث القصير."
             },
@@ -117,14 +117,19 @@ export const A2U7_GRAMMAR: any[] = [
             },
             {
                 "kind": "order",
-                "tokens": ["asleep", "was", "I", "when he knocked"],
+                "tokens": ["I", "knocked", "he", ".", "asleep", "was", "when"],
                 "answer": "I was asleep when he knocked.",
                 "why": "الحالة الطويلة ثم when ثم الحدث القصير."
             },
             {
                 "kind": "choice",
                 "q": "I was walking home when it ___ to rain.",
-                "options": ["started", "was starting", "starts", "start"],
+                "options": [
+                "started",
+                "will start",
+                "starts",
+                "start"
+            ],
                 "answer": 0,
                 "why": "الحدث القصير الذي قطع المشي: started."
             },

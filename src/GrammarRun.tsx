@@ -162,10 +162,22 @@ export function GrammarRun({
                 ) : ex.kind === 'order' ? (
                     <>
                         <p className="fm-ask fm-ask2">رتّب الكلمات</p>
-                        <div className="fm-bigcard">
-                            <p className="fm-en fm-exline" dir="ltr">{sentence ? sentence + mark : '—'}</p>
+                        {/* The answer is an English sentence inside an Arabic page, so
+                            the row itself carries dir="ltr": the first tile picked
+                            lands in the leftmost slot and the sentence reads the way
+                            English reads. Set on the row, not per tile. */}
+                        <div className="fm-answerslots" dir="ltr">
+                            {ex.tokens.map((_: string, n: number) => {
+                                const at = built.indexOf(n);
+                                return (
+                                    <span key={n} className={'fm-slot fm-en' + (at >= 0 ? ' fm-slot-on' : '')}>
+                                        {at >= 0 ? ex.tokens[n] : ''}
+                                    </span>
+                                );
+                            })}
+                            {mark ? <span className="fm-slot fm-slot-fixed fm-en">{mark}</span> : null}
                         </div>
-                        <div className="fm-grades">
+                        <div className="fm-grades" dir="ltr">
                             {tokens.filter((n) => built.indexOf(n) < 0).map((n) => (
                                 <button type="button" key={n} className="fm-chip2 fm-en" disabled={checked} onClick={() => setBuilt([...built, n])}>
                                     {ex.tokens[n]}

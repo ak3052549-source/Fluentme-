@@ -488,8 +488,8 @@ export const CORE: any = {
                     "kind": "choice",
                     "q": "The room is small ___ clean.",
                     "options": [
-                        "and",
                         "but",
+                        "so",
                         "or",
                         "because"
                     ],
@@ -501,7 +501,7 @@ export const CORE: any = {
                     "q": "I am hungry ___ tired.",
                     "options": [
                         "and",
-                        "but",
+                        "so",
                         "or",
                         "because"
                     ],
@@ -807,9 +807,9 @@ export const CORE: any = {
                     "q": "I am tired ___ I work a lot.",
                     "options": [
                         "because",
-                        "but",
-                        "or",
-                        "so"
+                        "because of",
+                        "despite",
+                        "during"
                     ],
                     "answer": 0,
                     "why": "because تشرح السبب."
@@ -819,9 +819,9 @@ export const CORE: any = {
                     "q": "It was late, ___ I went home.",
                     "options": [
                         "so",
-                        "because",
-                        "but",
-                        "or"
+                        "because of",
+                        "despite",
+                        "during"
                     ],
                     "answer": 0,
                     "why": "so للنتيجة، و because للسبب."
@@ -1071,12 +1071,7 @@ export const CORE: any = {
                 },
                 {
                     "kind": "order",
-                    "tokens": [
-                        "the menu",
-                        "I",
-                        "have",
-                        "Can"
-                    ],
+                    "tokens": ["I", "Can", "?", "have", "the", "menu"],
                     "answer": "Can I have the menu?",
                     "why": "Can ثم الفاعل ثم الفعل."
                 },
@@ -1258,7 +1253,7 @@ export const CORE: any = {
                     "q": "You ___ eat in the classroom.",
                     "options": [
                         "must not",
-                        "must",
+                        "musted",
                         "not must",
                         "don't must"
                     ],
@@ -1834,12 +1829,7 @@ export const CORE: any = {
                 },
                 {
                     "kind": "order",
-                    "tokens": [
-                        "the message",
-                        "Did",
-                        "see",
-                        "you"
-                    ],
+                    "tokens": ["?", "see", "the", "Did", "you", "message"],
                     "answer": "Did you see the message?",
                     "why": "Did ثم الفاعل ثم المصدر."
                 },
@@ -1949,8 +1939,8 @@ export const CORE: any = {
                     "options": [
                         "Nobody",
                         "Anybody",
-                        "Somebody",
-                        "Everyone"
+                        "Everywhere",
+                        "Anything"
                     ],
                     "answer": 0,
                     "why": "nobody تنفي وحدها."
@@ -2029,8 +2019,8 @@ export const CORE: any = {
                     "q": "My friend is a teacher. ___ is from Canada.",
                     "options": [
                         "She",
-                        "He",
                         "It",
+                        "Her",
                         "They"
                     ],
                     "answer": 0,
@@ -2929,9 +2919,9 @@ export const CORE: any = {
                     "prompt_ar": "تصف عائلة صديقك: العائلة صغيرة.",
                     "options": [
                         "The family is small.",
-                        "A family is small.",
                         "Family the is small.",
-                        "The family are small."
+                        "The family are small.",
+                        "The family small is."
                     ],
                     "answer": 0,
                     "why": "the ثم الاسم المفرد."
@@ -3550,7 +3540,7 @@ export const CORE: any = {
                     "q": "The family is small ___ nice.",
                     "options": [
                         "but",
-                        "and",
+                        "so",
                         "or"
                     ],
                     "answer": 0,
@@ -4199,8 +4189,9 @@ export const CORE: any = {
                     "q": "Do you have ___ water?",
                     "options": [
                         "any",
-                        "some",
-                        "a"
+                        "many",
+                        "a",
+                        "an"
                     ],
                     "answer": 0,
                     "why": "السؤال يأخذ any."
@@ -4495,8 +4486,8 @@ export const CORE: any = {
                     "q": "I like ___.",
                     "options": [
                         "tea",
-                        "teas",
-                        "a tea"
+                        "an tea",
+                        "a teas"
                     ],
                     "answer": 0,
                     "why": "tea غير معدود."
@@ -9154,8 +9145,9 @@ export const CORE: any = {
             "prompt": "This is my friend. ___ is a teacher.",
             "options": [
                 "She",
-                "He",
-                "Her"
+                "It",
+                "Her",
+                "Him"
             ],
             "answer": 0,
             "why_ar": "الضمير الفاعل يحل مكان الاسم، والمؤنث هو She."

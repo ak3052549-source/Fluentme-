@@ -303,6 +303,14 @@ body { background: var(--ds-page, #FAF4E9); }
 .fm-tag2 { font-size: 11.5px; background: var(--saffron-s); color: var(--clay-d); border-radius: 999px; padding: 3px 10px; }
 .fm-skip { display: block; margin: 16px auto 4px; background: none; border: 0; color: var(--dim2); font-family: inherit; font-size: 13px; text-decoration: underline; cursor: pointer; padding: 8px; }
 
+/* ---------- building an English sentence in an Arabic page ---------- */
+/* The row is English, so it runs left to right even though the page is rtl:
+   the first tile picked takes the leftmost slot. */
+.fm-answerslots { display: flex; gap: 6px; flex-wrap: wrap; direction: ltr; justify-content: flex-start; margin: 10px 0 4px; }
+.fm-slot { box-sizing: border-box; min-width: 46px; min-height: 40px; display: inline-flex; align-items: center; justify-content: center; border: 2px dashed #D8C3A0; border-radius: 12px; padding: 8px 10px; font-size: 15px; color: var(--ink2); background: #FBF6EC; direction: ltr; unicode-bidi: isolate; }
+.fm-slot-on { border-style: solid; box-shadow: 0 2px 0 #EADCC6; }
+.fm-slot-fixed { border: 0; background: none; min-width: 0; padding: 8px 2px; color: var(--dim2); }
+
 /* ---------- review grades ---------- */
 .fm-grades { display: flex; gap: 8px; margin: 10px 0 4px; flex-wrap: wrap; }
 .fm-grade { flex: 1 1 0; min-width: 68px; border: 1.5px solid var(--line2); background: var(--card); border-radius: 999px; padding: 11px 10px; font-family: inherit; font-size: 13.5px; font-weight: 700; color: var(--ink2); cursor: pointer; box-shadow: 0 1px 2px rgba(43, 29, 20, .04); transition: transform .1s ease; }
