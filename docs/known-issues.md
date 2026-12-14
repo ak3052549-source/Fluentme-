@@ -78,3 +78,13 @@ the size of the job. Fixed faults are not kept here; git has them.
    State after the fix: 977 of 1,013 words pass. The 36 that do not are B1 U3's,
    whose clips have not been recorded yet. The worst cut in the whole bank lands
    on a sample at 0.074 of full scale, so no clip clicks.
+
+## A zero has to say what it counted
+
+Three checks in one evening reported nothing wrong while seeing a fraction of the data:
+a scan that parsed 108 of 321 word rows because half the units write a word across
+several lines, a pattern test that had passed for weeks until a draw hit the pair it
+could not see, and a listening quote check whose failures were real but rare. So a
+check that reports a count of zero prints the number of rows it read next to the zero,
+and a reader can tell "nothing is wrong" from "nothing was looked at". Any check in
+this repo that cannot print its own denominator is not finished.
