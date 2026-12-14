@@ -68,11 +68,16 @@ B1U4G-27 and B1U7G-33 were the last two and he confirmed both. The 370 A1 clips 
 still being generated at that moment and are not covered by this statement: U7, U8
 and U9 are not installed yet, and each batch joins this file as it lands.
 
-**Re-read this paragraph every time a batch of clips lands.** The sentence above is
-true of the clips that exist and not of the A1 clips that do not, so it must be
-checked against the app rather than assumed. U7 landed on 14 December with 18 glosses
-nobody has heard, and U8 with 21, so the state described above is false for those 39
-until he answers. 328 of the 370 A1 clips are installed. U9, 41 clips, is the last.
+**Re-read this paragraph every time a batch of clips lands.** U9 landed on 14 December
+and A1 is complete: all nine units are installed. The state described above is false
+for 49 clips until he answers, U7's 18, U8's 21 and U9's 10 single-word glosses.
+
+Two clips in the app were never in any batch he was sent, and they are counted here
+rather than left to be found later: U5G-14 (ضوء) and U9G-1 (لديه). Both files are
+dated 19:37, from a generation before the map was followed, and both units' delivered
+zips were short by exactly those one file each, which is why the app holds 372 A1
+clips and not 370. Nobody has heard either one and transcription cannot check a single
+Arabic word, so they are in the same position as the 49 and go to him with them.
 
 U7, 18 clips, nobody has heard them yet. Every gloss in the unit is a single word,
 so the whole Arabic side goes to him rather than through the machine. All 18 are in
@@ -85,6 +90,14 @@ than one word, and those seven were transcribed back correctly, as were all 28
 sentences. The 21 below are the single words, all in band 1.12 to 2.20 s:
 
 U8G-1, U8G-2, U8G-3, U8G-4, U8G-5, U8G-6, U8G-8, U8G-9, U8G-10, U8G-11, U8G-12, U8G-14, U8G-15, U8G-16, U8G-17, U8G-18, U8G-19, U8G-20, U8G-21, U8G-22, U8G-29
+
+U9, 10 clips, nobody has heard them yet. The unit has 21 glosses, ten of them more
+than one word and those ten were transcribed back correctly, as were all 21 sentences.
+The ten below are the single words, in band 1.08 to 1.92 s. كم appears twice, as U9G-19
+and U9G-20, and شخص ما twice, as U9G-13 and U9G-17, because the tile disambiguates and
+the clip speaks the headword alone. Two identical texts are correct there:
+
+U9G-2, U9G-3, U9G-4, U9G-5, U9G-6, U9G-7, U9G-8, U9G-18, U9G-19, U9G-20
 
 ## The user heard these and says they are wrong
 
