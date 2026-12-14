@@ -30927,6 +30927,582 @@ var B1U5_UNIT = {
 		}
 	]
 };
+// src/data/b1u6.ts
+var B1U6 = [
+	{
+		"id": "B1U6-1",
+		"unit": "B1U6",
+		"en": "annoyed",
+		"ar": "منزعج",
+		"pos": "صفة",
+		"ex_en": "I was annoyed with myself for forgetting her birthday.",
+		"ex_ar": "كنت منزعجًا من نفسي لأني نسيت عيد ميلادها.",
+		"text": "D84",
+		"group": "كيف تشعر",
+		"src": "added",
+		"section": "B1U6S1"
+	},
+	{
+		"id": "B1U6-2",
+		"unit": "B1U6",
+		"en": "confused",
+		"ar": "مرتبك",
+		"pos": "صفة",
+		"ex_en": "I'm confused about the new timetable.",
+		"ex_ar": "أنا مرتبك من الجدول الجديد.",
+		"text": "D84",
+		"group": "كيف تشعر",
+		"src": "added",
+		"section": "B1U6S1"
+	},
+	{
+		"id": "B1U6-3",
+		"unit": "B1U6",
+		"en": "frightened",
+		"ar": "خائف",
+		"pos": "صفة",
+		"ex_en": "I was frightened when the alarm went off.",
+		"ex_ar": "كنت خائفًا عندما انطلق الإنذار.",
+		"text": "D84",
+		"group": "كيف تشعر",
+		"src": "added",
+		"section": "B1U6S1"
+	},
+	{
+		"id": "B1U6-4",
+		"unit": "B1U6",
+		"en": "frightening",
+		"ar": "مخيف",
+		"pos": "صفة",
+		"ex_en": "The film was frightening, so we left early.",
+		"ex_ar": "كان الفيلم مخيفًا، فخرجنا مبكرًا.",
+		"text": "D86",
+		"group": "كيف تشعر",
+		"src": "added",
+		"section": "B1U6S1"
+	},
+	{
+		"id": "B1U6-5",
+		"unit": "B1U6",
+		"en": "embarrassing",
+		"ar": "محرج",
+		"pos": "صفة",
+		"ex_en": "It was an embarrassing mistake in front of everyone.",
+		"ex_ar": "كان خطأً محرجًا أمام الجميع.",
+		"text": "D84",
+		"group": "كيف تشعر",
+		"src": "added",
+		"section": "B1U6S1"
+	},
+	{
+		"id": "B1U6-6",
+		"unit": "B1U6",
+		"en": "disappointing",
+		"ar": "مخيّب للآمال",
+		"pos": "صفة",
+		"ex_en": "The result was disappointing, but I'll try again.",
+		"ex_ar": "كانت النتيجة مخيّبة للآمال، لكني سأحاول مرة أخرى.",
+		"text": "D84",
+		"group": "كيف تشعر",
+		"src": "added",
+		"section": "B1U6S1"
+	},
+	{
+		"id": "B1U6-7",
+		"unit": "B1U6",
+		"en": "relaxed",
+		"ar": "مرتاح",
+		"pos": "صفة",
+		"ex_en": "I feel relaxed when I walk by the sea.",
+		"ex_ar": "أشعر بالراحة عندما أسير بجانب البحر.",
+		"text": "D86",
+		"group": "كيف تشعر",
+		"src": "added",
+		"section": "B1U6S1"
+	},
+	{
+		"id": "B1U6-8",
+		"unit": "B1U6",
+		"en": "grateful",
+		"ar": "ممتن",
+		"pos": "صفة",
+		"ex_en": "I'm grateful for your help.",
+		"ex_ar": "أنا ممتن لمساعدتك.",
+		"text": "D84",
+		"group": "كيف تشعر",
+		"src": "added",
+		"section": "B1U6S1"
+	},
+	{
+		"id": "B1U6-9",
+		"unit": "B1U6",
+		"en": "lonely",
+		"ar": "وحيد",
+		"pos": "صفة",
+		"ex_en": "I felt lonely in the new city.",
+		"ex_ar": "شعرت بالوحدة في المدينة الجديدة.",
+		"text": "D84",
+		"group": "كيف تشعر",
+		"src": "added",
+		"section": "B1U6S1"
+	},
+	{
+		"id": "B1U6-10",
+		"unit": "B1U6",
+		"en": "mood",
+		"ar": "مزاج",
+		"pos": "اسم",
+		"ex_en": "My mood changes when it rains.",
+		"ex_ar": "يتغير مزاجي عندما تمطر.",
+		"text": "D84",
+		"group": "كيف تشعر",
+		"src": "added",
+		"section": "B1U6S1"
+	},
+	{
+		"id": "B1U6-11",
+		"unit": "B1U6",
+		"en": "pale",
+		"ar": "شاحب",
+		"pos": "صفة",
+		"ex_en": "You look pale. Sit down and drink some water.",
+		"ex_ar": "تبدو شاحبًا. اجلس واشرب بعض الماء.",
+		"text": "D86",
+		"group": "كيف تشعر",
+		"src": "added",
+		"section": "B1U6S1"
+	},
+	{
+		"id": "B1U6-12",
+		"unit": "B1U6",
+		"en": "brave",
+		"ar": "شجاع",
+		"pos": "صفة",
+		"ex_en": "It was a brave decision to move alone.",
+		"ex_ar": "كان قرارًا شجاعًا أن تنتقل وحدك.",
+		"text": "D85",
+		"group": "الشخصية والمواقف",
+		"src": "added",
+		"section": "B1U6S2"
+	},
+	{
+		"id": "B1U6-13",
+		"unit": "B1U6",
+		"en": "cheerful",
+		"ar": "بشوش",
+		"pos": "صفة",
+		"ex_en": "He is cheerful every morning, even on Monday.",
+		"ex_ar": "هو بشوش كل صباح، حتى يوم الاثنين.",
+		"text": "D85",
+		"group": "الشخصية والمواقف",
+		"src": "added",
+		"section": "B1U6S2"
+	},
+	{
+		"id": "B1U6-14",
+		"unit": "B1U6",
+		"en": "careless",
+		"ar": "مهمل",
+		"pos": "صفة",
+		"ex_en": "I was careless with my keys again.",
+		"ex_ar": "كنت مهملًا بمفاتيحي مرة أخرى.",
+		"text": "D85",
+		"group": "الشخصية والمواقف",
+		"src": "added",
+		"section": "B1U6S2"
+	},
+	{
+		"id": "B1U6-15",
+		"unit": "B1U6",
+		"en": "cruel",
+		"ar": "قاسٍ",
+		"pos": "صفة",
+		"ex_en": "It was a cruel thing to say to her.",
+		"ex_ar": "كان كلامًا قاسيًا أن تقوله لها.",
+		"text": "D85",
+		"group": "الشخصية والمواقف",
+		"src": "added",
+		"section": "B1U6S2"
+	},
+	{
+		"id": "B1U6-16",
+		"unit": "B1U6",
+		"en": "generous",
+		"ar": "كريم",
+		"pos": "صفة",
+		"ex_en": "My uncle is generous with his time.",
+		"ex_ar": "عمي كريم بوقته.",
+		"text": "D85",
+		"group": "الشخصية والمواقف",
+		"src": "added",
+		"section": "B1U6S2"
+	},
+	{
+		"id": "B1U6-17",
+		"unit": "B1U6",
+		"en": "gentle",
+		"ar": "رقيق",
+		"pos": "صفة",
+		"ex_en": "She has a gentle voice on the phone.",
+		"ex_ar": "صوتها رقيق على الهاتف.",
+		"text": "D85",
+		"group": "الشخصية والمواقف",
+		"src": "added",
+		"section": "B1U6S2"
+	},
+	{
+		"id": "B1U6-18",
+		"unit": "B1U6",
+		"en": "honest",
+		"ar": "صادق",
+		"pos": "صفة",
+		"ex_en": "Be honest with me, even if it's bad news.",
+		"ex_ar": "كن صادقًا معي، حتى لو كان الخبر سيئًا.",
+		"text": "D84",
+		"group": "الشخصية والمواقف",
+		"src": "added",
+		"section": "B1U6S2"
+	},
+	{
+		"id": "B1U6-19",
+		"unit": "B1U6",
+		"en": "shy",
+		"ar": "خجول",
+		"pos": "صفة",
+		"ex_en": "I was too shy to ask for help.",
+		"ex_ar": "كنت خجولًا جدًا لأطلب المساعدة.",
+		"text": "D85",
+		"group": "الشخصية والمواقف",
+		"src": "added",
+		"section": "B1U6S2"
+	},
+	{
+		"id": "B1U6-20",
+		"unit": "B1U6",
+		"en": "silly",
+		"ar": "سخيف",
+		"pos": "صفة",
+		"ex_en": "It sounds silly, but I miss my old room.",
+		"ex_ar": "يبدو سخيفًا، لكني أفتقد غرفتي القديمة.",
+		"text": "D86",
+		"group": "الشخصية والمواقف",
+		"src": "added",
+		"section": "B1U6S2"
+	},
+	{
+		"id": "B1U6-21",
+		"unit": "B1U6",
+		"en": "sensible",
+		"ar": "عاقل",
+		"pos": "صفة",
+		"ex_en": "It's sensible to ask before you decide.",
+		"ex_ar": "من العاقل أن تسأل قبل أن تقرر.",
+		"text": "D85",
+		"group": "الشخصية والمواقف",
+		"src": "added",
+		"section": "B1U6S2"
+	},
+	{
+		"id": "B1U6-22",
+		"unit": "B1U6",
+		"en": "keen",
+		"ar": "متحمّس",
+		"pos": "صفة",
+		"ex_en": "He is keen to start his new job.",
+		"ex_ar": "هو متحمّس ليبدأ عمله الجديد.",
+		"text": "D85",
+		"group": "الشخصية والمواقف",
+		"src": "added",
+		"section": "B1U6S2"
+	},
+	{
+		"id": "B1U6-23",
+		"unit": "B1U6",
+		"en": "attitude",
+		"ar": "موقف",
+		"pos": "اسم",
+		"ex_en": "His attitude to work has changed this year.",
+		"ex_ar": "تغيّر موقفه من العمل هذا العام.",
+		"text": "D86",
+		"group": "الشخصية والمواقف",
+		"src": "added",
+		"section": "B1U6S2"
+	},
+	{
+		"id": "B1U6-24",
+		"unit": "B1U6",
+		"en": "admit",
+		"ar": "يعترف",
+		"pos": "فعل",
+		"ex_en": "I admit I was wrong about him.",
+		"ex_ar": "أعترف بأنني كنت مخطئًا بشأنه.",
+		"text": "D84",
+		"group": "التعامل مع الناس",
+		"src": "added",
+		"section": "B1U6S3"
+	},
+	{
+		"id": "B1U6-25",
+		"unit": "B1U6",
+		"en": "annoy",
+		"ar": "يُزعج",
+		"pos": "فعل",
+		"ex_en": "The noise from upstairs annoys me at night.",
+		"ex_ar": "الضوضاء من الأعلى تُزعجني في الليل.",
+		"text": "D85",
+		"group": "التعامل مع الناس",
+		"src": "added",
+		"section": "B1U6S3"
+	},
+	{
+		"id": "B1U6-26",
+		"unit": "B1U6",
+		"en": "doubt",
+		"ar": "يشكّ",
+		"pos": "فعل",
+		"ex_en": "I doubt he will answer tonight.",
+		"ex_ar": "أشك في أنه سيجيب الليلة.",
+		"text": "D86",
+		"group": "التعامل مع الناس",
+		"src": "added",
+		"section": "B1U6S3"
+	},
+	{
+		"id": "B1U6-27",
+		"unit": "B1U6",
+		"en": "encourage",
+		"ar": "يُشجّع",
+		"pos": "فعل",
+		"ex_en": "My mother encouraged me to ask.",
+		"ex_ar": "شجعتني أمي على أن أسأل.",
+		"text": "D86",
+		"group": "التعامل مع الناس",
+		"src": "added",
+		"section": "B1U6S3"
+	},
+	{
+		"id": "B1U6-28",
+		"unit": "B1U6",
+		"en": "respect",
+		"ar": "يحترم",
+		"pos": "فعل",
+		"ex_en": "I respect him for telling the truth.",
+		"ex_ar": "أحترمه لأنه قال الحقيقة.",
+		"text": "D85",
+		"group": "التعامل مع الناس",
+		"src": "added",
+		"section": "B1U6S3"
+	},
+	{
+		"id": "B1U6-29",
+		"unit": "B1U6",
+		"en": "ignore",
+		"ar": "يتجاهل",
+		"pos": "فعل",
+		"ex_en": "Don't ignore the message from your teacher.",
+		"ex_ar": "لا تتجاهل رسالة معلّمك.",
+		"text": "D86",
+		"group": "التعامل مع الناس",
+		"src": "added",
+		"section": "B1U6S3"
+	},
+	{
+		"id": "B1U6-30",
+		"unit": "B1U6",
+		"en": "influence",
+		"ar": "تأثير",
+		"pos": "اسم",
+		"ex_en": "He has a good influence on the new staff.",
+		"ex_ar": "له تأثير جيد على الموظفين الجدد.",
+		"text": "D86",
+		"group": "التعامل مع الناس",
+		"src": "added",
+		"section": "B1U6S3"
+	},
+	{
+		"id": "B1U6-31",
+		"unit": "B1U6",
+		"en": "pleasant",
+		"ar": "لطيف",
+		"pos": "صفة",
+		"ex_en": "He is more pleasant after lunch.",
+		"ex_ar": "هو ألطف بعد الغداء.",
+		"text": "D86",
+		"group": "التعامل مع الناس",
+		"src": "added",
+		"section": "B1U6S3"
+	},
+	{
+		"id": "B1U6-32",
+		"unit": "B1U6",
+		"en": "warn",
+		"ar": "يُحذّر",
+		"pos": "فعل",
+		"ex_en": "I warned him about the traffic.",
+		"ex_ar": "حذّرته من الزحام.",
+		"text": "D85",
+		"group": "التعامل مع الناس",
+		"src": "added",
+		"section": "B1U6S3"
+	},
+	{
+		"id": "B1U6-33",
+		"unit": "B1U6",
+		"en": "persuade",
+		"ar": "يُقنع",
+		"pos": "فعل",
+		"ex_en": "I persuaded my brother to come with us.",
+		"ex_ar": "أقنعت أخي أن يأتي معنا.",
+		"text": "D85",
+		"group": "التعامل مع الناس",
+		"src": "added",
+		"section": "B1U6S3"
+	},
+	{
+		"id": "B1U6-34",
+		"unit": "B1U6",
+		"en": "reliable",
+		"ar": "موثوق",
+		"pos": "صفة",
+		"ex_en": "She is reliable. She always arrives on time.",
+		"ex_ar": "هي موثوقة. تصل دائمًا في الوقت.",
+		"text": "D86",
+		"group": "التعامل مع الناس",
+		"src": "added",
+		"section": "B1U6S3"
+	},
+	{
+		"id": "B1U6-35",
+		"unit": "B1U6",
+		"en": "responsible",
+		"ar": "مسؤول",
+		"pos": "صفة",
+		"ex_en": "He is responsible for the new staff.",
+		"ex_ar": "هو مسؤول عن الموظفين الجدد.",
+		"text": "D86",
+		"group": "التعامل مع الناس",
+		"src": "added",
+		"section": "B1U6S3"
+	}
+];
+var B1U6_PATTERNS = [
+	{
+		"id": "B1U6-P1",
+		"unit": "B1U6",
+		"frame": "I'm confused about + noun",
+		"en": "I'm confused about the new timetable.",
+		"ar": "أنا مرتبك من الجدول الجديد.",
+		"when_ar": "حين لا تفهم شيئًا",
+		"src": "added"
+	},
+	{
+		"id": "B1U6-P2",
+		"unit": "B1U6",
+		"frame": "I was annoyed with myself for + -ing",
+		"en": "I was annoyed with myself for forgetting her birthday.",
+		"ar": "كنت منزعجًا من نفسي لأني نسيت عيد ميلادها.",
+		"when_ar": "حين تلوم نفسك",
+		"src": "added"
+	},
+	{
+		"id": "B1U6-P3",
+		"unit": "B1U6",
+		"frame": "I feel lonely when + clause",
+		"en": "I feel lonely when the flat is quiet.",
+		"ar": "أشعر بالوحدة عندما تسكن الشقة.",
+		"when_ar": "حين تكون وحدك",
+		"src": "added"
+	},
+	{
+		"id": "B1U6-P4",
+		"unit": "B1U6",
+		"frame": "It's sensible to + verb",
+		"en": "It's sensible to ask before you decide.",
+		"ar": "من العاقل أن تسأل قبل أن تقرر.",
+		"when_ar": "حين تنصح أحدًا",
+		"src": "added"
+	},
+	{
+		"id": "B1U6-P5",
+		"unit": "B1U6",
+		"frame": "I doubt (that) + clause",
+		"en": "I doubt he will answer tonight.",
+		"ar": "أشك في أنه سيجيب الليلة.",
+		"when_ar": "حين لا تتوقع شيئًا",
+		"src": "added"
+	},
+	{
+		"id": "B1U6-P6",
+		"unit": "B1U6",
+		"frame": "I admit (that) + clause",
+		"en": "I admit I was wrong about him.",
+		"ar": "أعترف بأنني كنت مخطئًا بشأنه.",
+		"when_ar": "حين تعترف بشيء",
+		"src": "added"
+	},
+	{
+		"id": "B1U6-P7",
+		"unit": "B1U6",
+		"frame": "I'm grateful for + noun",
+		"en": "I'm grateful for your help.",
+		"ar": "أنا ممتن لمساعدتك.",
+		"when_ar": "حين تشكر أحدًا",
+		"src": "added"
+	},
+	{
+		"id": "B1U6-P8",
+		"unit": "B1U6",
+		"frame": "have a good influence on + person",
+		"en": "He has a good influence on the new staff.",
+		"ar": "له تأثير جيد على الموظفين الجدد.",
+		"when_ar": "حين تصف أثر شخص",
+		"src": "added"
+	},
+	{
+		"id": "B1U6-P9",
+		"unit": "B1U6",
+		"frame": "Don't ignore + noun",
+		"en": "Don't ignore the message from your teacher.",
+		"ar": "لا تتجاهل رسالة معلّمك.",
+		"when_ar": "حين تحذّر أحدًا",
+		"src": "added"
+	},
+	{
+		"id": "B1U6-P10",
+		"unit": "B1U6",
+		"frame": "I respect someone for + -ing",
+		"en": "I respect him for telling the truth.",
+		"ar": "أحترمه لأنه قال الحقيقة.",
+		"when_ar": "حين تُعجب بسلوك",
+		"src": "added"
+	}
+];
+var B1U6_UNIT = {
+	"id": "B1U6",
+	"level": "B1",
+	"title_ar": "المشاعر والشخصية: frightened و frightening و so و such",
+	"title_en": "Feelings and personality: -ed and -ing adjectives, so and such",
+	"goal_ar": "تتحدث عن شعورك وعن شخصية من تعرف: ما أزعجك، ومن تشعر معه بالراحة، وكيف تصف الناس.",
+	"book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+	"vocab_ids": B1U6.map((w) => w.id),
+	"sections": [
+		{
+			"id": "B1U6S1",
+			"title_ar": "كيف تشعر",
+			"vocab_ids": B1U6.filter((w) => w.section === "B1U6S1").map((w) => w.id)
+		},
+		{
+			"id": "B1U6S2",
+			"title_ar": "الشخصية والمواقف",
+			"vocab_ids": B1U6.filter((w) => w.section === "B1U6S2").map((w) => w.id)
+		},
+		{
+			"id": "B1U6S3",
+			"title_ar": "التعامل مع الناس",
+			"vocab_ids": B1U6.filter((w) => w.section === "B1U6S3").map((w) => w.id)
+		}
+	]
+};
 // src/data/b1u5grammar.ts
 var B1U5_GRAMMAR = [{
 	"id": "B1G9",
@@ -31121,6 +31697,196 @@ var B1U5_GRAMMAR = [{
 		}
 	],
 	"quiz_ids": []
+}];
+// src/data/b1u6grammar.ts
+var B1U6_GRAMMAR = [{
+	"id": "B1G11",
+	"order": 88,
+	"level": "B1",
+	"unit": "B1U6",
+	"block": "H",
+	"family": "",
+	"title_ar": "الصفة بـ -ed والصفة بـ -ing",
+	"title_en": "adjectives ending in -ed and -ing",
+	"book_ref": "Cambridge B1 Preliminary list, August 2025",
+	"rule_ar": "الصفة التي تنتهي بـ -ed تصف من يشعر: I was annoyed. والصفة التي تنتهي بـ -ing تصف الشيء الذي جعل الشخص يشعر بذلك: The noise was annoying. الشخص يشعر، والشيء يُشعِر. ولا نقول I was annoying إن أردنا أنفسنا منزعجين، لأنها تعني أننا نُزعج الآخرين.",
+	"forms": [
+		{
+			"label": "من يشعر (‑ed)",
+			"example": "I was frightened when the alarm went off."
+		},
+		{
+			"label": "ما يُشعِر (‑ing)",
+			"example": "The alarm was frightening."
+		},
+		{
+			"label": "زوجان آخران",
+			"example": "She was disappointed. The result was disappointing."
+		}
+	],
+	"common_mistake_ar": "الخطأ|I was frightening when the alarm went off.\nالصواب|I was frightened when the alarm went off.",
+	"example": "I was frightened when the alarm went off. / The alarm was frightening. / She was disappointed. The result was disappointing.",
+	"examples": [
+		"I was frightened when the alarm went off.",
+		"The alarm was frightening.",
+		"She was disappointed. The result was disappointing."
+	],
+	"exercises": [
+		{
+			"kind": "choice",
+			"q": "The film was ___ , so we left early.",
+			"options": [
+				"frightening",
+				"frightened",
+				"frighten",
+				"fright"
+			],
+			"answer": 0,
+			"why": "الفيلم هو ما جعلنا نخاف، فنستخدم -ing."
+		},
+		{
+			"kind": "choice",
+			"q": "I was ___ when the alarm went off.",
+			"options": [
+				"frightened",
+				"frightening",
+				"fright",
+				"frighten"
+			],
+			"answer": 0,
+			"why": "أنا من شعرت بالخوف، فنستخدم -ed."
+		},
+		{
+			"kind": "fix",
+			"wrong": "I was frightening when the alarm went off.",
+			"accept": ["I was frightened when the alarm went off."],
+			"why": "الشخص الذي يشعر يأخذ -ed، و -ing للشيء الذي يُشعِر."
+		},
+		{
+			"kind": "order",
+			"tokens": [
+				"was",
+				"The",
+				"frightening",
+				"film"
+			],
+			"answer": "The film was frightening.",
+			"why": "‑ing تصف الفيلم."
+		},
+		{
+			"kind": "choice",
+			"q": "The result was ___ , and she did not speak.",
+			"options": [
+				"disappointing",
+				"disappointed",
+				"disappoint",
+				"disappointment"
+			],
+			"answer": 0,
+			"why": "النتيجة هي ما سببت الخيبة، فنستخدم -ing."
+		},
+		{
+			"kind": "say",
+			"prompt_ar": "قل إنك كنت منزعجًا من الضوضاء، وإن الضوضاء كانت مزعجة.",
+			"accept": ["I was annoyed by the noise. The noise was annoying.", "I was annoyed. The noise was annoying."],
+			"why": "‑ed لمن يشعر، و ‑ing لما يُشعِر."
+		}
+	]
+}, {
+	"id": "B1G12",
+	"order": 89,
+	"level": "B1",
+	"unit": "B1U6",
+	"block": "H",
+	"family": "",
+	"title_ar": "so و such: شدة الصفة",
+	"title_en": "so and such",
+	"book_ref": "Cambridge B1 Preliminary list, August 2025",
+	"rule_ar": "نستخدم so مع الصفة وحدها: The timetable is so confusing. ونستخدم such مع الاسم: It was such a confusing timetable. فإذا جاء بعد الفراغ اسم مفرد نضع such a، وإذا جاءت صفة وحدها نضع so. ويمكن أن نكمل بـ that: He was so annoyed that he left.",
+	"forms": [
+		{
+			"label": "so + صفة",
+			"example": "The timetable is so confusing."
+		},
+		{
+			"label": "such a + اسم",
+			"example": "It was such a confusing timetable."
+		},
+		{
+			"label": "so + صفة + that",
+			"example": "He was so annoyed that he left."
+		}
+	],
+	"common_mistake_ar": "الخطأ|It was so confusing timetable.\nالصواب|It was such a confusing timetable.",
+	"example": "The timetable is so confusing. / It was such a confusing timetable. / He was so annoyed that he left.",
+	"examples": [
+		"The timetable is so confusing.",
+		"It was such a confusing timetable.",
+		"He was so annoyed that he left."
+	],
+	"exercises": [
+		{
+			"kind": "choice",
+			"q": "The timetable is ___ confusing.",
+			"options": [
+				"so",
+				"such",
+				"such a",
+				"too much"
+			],
+			"answer": 0,
+			"why": "بعد الفراغ صفة وحدها، فنستخدم so."
+		},
+		{
+			"kind": "choice",
+			"q": "It was ___ confusing timetable.",
+			"options": [
+				"such a",
+				"so",
+				"such",
+				"so a"
+			],
+			"answer": 0,
+			"why": "بعد الفراغ اسم مفرد، فنستخدم such a."
+		},
+		{
+			"kind": "fix",
+			"wrong": "It was so confusing timetable.",
+			"accept": ["It was such a confusing timetable."],
+			"why": "so لا تأتي قبل اسم؛ مع الاسم المفرد نقول such a."
+		},
+		{
+			"kind": "order",
+			"tokens": [
+				"such",
+				"It",
+				"a",
+				"was",
+				"confusing",
+				"timetable"
+			],
+			"answer": "It was such a confusing timetable.",
+			"why": "such a قبل الاسم."
+		},
+		{
+			"kind": "choice",
+			"q": "He was ___ annoyed that he left the room.",
+			"options": [
+				"so",
+				"such",
+				"such a",
+				"so much"
+			],
+			"answer": 0,
+			"why": "صفة وحدها بعد الفراغ، ثم that: so annoyed that."
+		},
+		{
+			"kind": "say",
+			"prompt_ar": "قل إن الجدول مزعج جدًا، وإنه جدول مزعج.",
+			"accept": ["The timetable is so annoying. It is such an annoying timetable.", "The timetable is so annoying."],
+			"why": "so مع الصفة، و such a مع الاسم."
+		}
+	]
 }];
 // src/data/b1u5dialogues.ts
 var B1U5_DIALOGUES = [
@@ -31632,6 +32398,606 @@ var B1U5_DIALOGUES = [
 		]
 	}
 ];
+// src/data/b1u6dialogues.ts
+var B1U6_DIALOGUES = [
+	{
+		"id": "D84",
+		"title_ar": "مدينة جديدة",
+		"title_en": "A new city",
+		"scene_ar": "صديقان يتكلمان عن عمل جديد في مدينة جديدة، وعن أول أسبوع فيه.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "You look pale. Have you eaten today?",
+				"ar": "تبدو شاحبًا. هل أكلت اليوم؟"
+			},
+			{
+				"who": "B",
+				"en": "I had breakfast. I'm just tired, that's all.",
+				"ar": "أكلت الفطور. أنا متعب فقط، هذا كل شيء."
+			},
+			{
+				"who": "A",
+				"en": "It's not only tired. You've been in such a bad mood all week.",
+				"ar": "ليس التعب وحده. مزاجك سيئ جدًا طوال الأسبوع."
+			},
+			{
+				"who": "B",
+				"en": "I know. I'm confused about the new job, and I can't sleep.",
+				"ar": "أعرف. أنا مرتبك من العمل الجديد، ولا أستطيع النوم."
+			},
+			{
+				"who": "A",
+				"en": "What confuses you about it?",
+				"ar": "ما الذي يربكك فيه؟"
+			},
+			{
+				"who": "B",
+				"en": "The timetable is confusing. Nobody explains anything.",
+				"ar": "الجدول مربك. لا أحد يشرح أي شيء."
+			},
+			{
+				"who": "A",
+				"en": "That sounds annoying.",
+				"ar": "هذا يبدو مزعجًا."
+			},
+			{
+				"who": "B",
+				"en": "It is. I was annoyed with myself for accepting so quickly.",
+				"ar": "إنه كذلك. كنت منزعجًا من نفسي لأني قبلت بسرعة."
+			},
+			{
+				"who": "A",
+				"en": "Don't be so hard on yourself.",
+				"ar": "لا تكن قاسيًا على نفسك."
+			},
+			{
+				"who": "B",
+				"en": "I feel lonely too. I don't know anyone here.",
+				"ar": "أشعر بالوحدة أيضًا. لا أعرف أحدًا هنا."
+			},
+			{
+				"who": "A",
+				"en": "You know me.",
+				"ar": "أنت تعرفني."
+			},
+			{
+				"who": "B",
+				"en": "I'm grateful for that. I really am.",
+				"ar": "أنا ممتن لذلك. حقًا."
+			},
+			{
+				"who": "A",
+				"en": "What happened on Monday? You looked frightened.",
+				"ar": "ماذا حدث يوم الاثنين؟ بدوت خائفًا."
+			},
+			{
+				"who": "B",
+				"en": "I was frightened. The alarm went off and nobody moved.",
+				"ar": "كنت خائفًا. انطلق الإنذار ولم يتحرك أحد."
+			},
+			{
+				"who": "A",
+				"en": "That was frightening for everyone.",
+				"ar": "كان ذلك مخيفًا للجميع."
+			},
+			{
+				"who": "B",
+				"en": "Then I made an embarrassing mistake in the meeting.",
+				"ar": "ثم ارتكبت خطأً محرجًا في الاجتماع."
+			},
+			{
+				"who": "A",
+				"en": "What did you say?",
+				"ar": "ماذا قلت؟"
+			},
+			{
+				"who": "B",
+				"en": "I called the manager by the wrong name. Everyone heard.",
+				"ar": "ناديت المدير باسم خاطئ. سمع الجميع."
+			},
+			{
+				"who": "A",
+				"en": "That happens to everybody.",
+				"ar": "هذا يحدث لكل شخص."
+			},
+			{
+				"who": "B",
+				"en": "The training was disappointing too. I expected more.",
+				"ar": "كان التدريب مخيّبًا أيضًا. توقعت أكثر."
+			},
+			{
+				"who": "A",
+				"en": "I doubt it was all bad.",
+				"ar": "أشك في أنه كان سيئًا كله."
+			},
+			{
+				"who": "B",
+				"en": "I admit the first week was hard. I nearly left.",
+				"ar": "أعترف بأن الأسبوع الأول كان صعبًا. كدت أترك العمل."
+			},
+			{
+				"who": "A",
+				"en": "Why didn't you ask for help?",
+				"ar": "لماذا لم تطلب المساعدة؟"
+			},
+			{
+				"who": "B",
+				"en": "I was too shy to ask. The others seemed so confident.",
+				"ar": "كنت خجولًا جدًا لأطلب. بدا الآخرون واثقين جدًا."
+			},
+			{
+				"who": "A",
+				"en": "That was a brave move. You moved to a new city alone.",
+				"ar": "كانت خطوة شجاعة. انتقلت إلى مدينة جديدة وحدك."
+			},
+			{
+				"who": "B",
+				"en": "The team has been kind to me, at least.",
+				"ar": "كان الفريق لطيفًا معي على الأقل."
+			},
+			{
+				"who": "A",
+				"en": "And the manager?",
+				"ar": "والمدير؟"
+			},
+			{
+				"who": "B",
+				"en": "He's honest, which I like. He isn't keen on long meetings.",
+				"ar": "هو صادق، وهذا يعجبني. ليس متحمّسًا للاجتماعات الطويلة."
+			},
+			{
+				"who": "A",
+				"en": "Then be honest with him about the timetable. And don't ignore his emails.",
+				"ar": "إذًا كن صادقًا معه بشأن الجدول. ولا تتجاهل رسائله."
+			},
+			{
+				"who": "B",
+				"en": "I don't. I answer them in the morning, before the meetings.",
+				"ar": "لا أتجاهلها. أجيب عنها في الصباح، قبل الاجتماعات."
+			},
+			{
+				"who": "A",
+				"en": "Then you're ready.",
+				"ar": "إذًا أنت مستعد."
+			},
+			{
+				"who": "B",
+				"en": "I feel more relaxed today, actually.",
+				"ar": "أشعر براحة أكبر اليوم، في الحقيقة."
+			},
+			{
+				"who": "A",
+				"en": "Good. Come and sit with us on Friday.",
+				"ar": "جيد. تعال واجلس معنا يوم الجمعة."
+			},
+			{
+				"who": "B",
+				"en": "I will. Thanks.",
+				"ar": "سأفعل. شكرًا."
+			}
+		]
+	},
+	{
+		"id": "D85",
+		"title_ar": "رفيق الشقة",
+		"title_en": "The flatmate",
+		"scene_ar": "صديقان يتكلمان عن شخص سيتشارك معه أحدهما الشقة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I'm going to share the flat with Karim.",
+				"ar": "سأشارك الشقة مع كريم."
+			},
+			{
+				"who": "B",
+				"en": "Do you know him well?",
+				"ar": "هل تعرفه جيدًا؟"
+			},
+			{
+				"who": "A",
+				"en": "Not well. He's a friend of my cousin.",
+				"ar": "ليس جيدًا. هو صديق ابن عمي."
+			},
+			{
+				"who": "B",
+				"en": "What's he like?",
+				"ar": "كيف هو؟"
+			},
+			{
+				"who": "A",
+				"en": "He's cheerful. He laughs at everything.",
+				"ar": "هو بشوش. يضحك من كل شيء."
+			},
+			{
+				"who": "B",
+				"en": "Cheerful is good. Is he reliable?",
+				"ar": "البشاشة جيدة. هل هو موثوق؟"
+			},
+			{
+				"who": "A",
+				"en": "My cousin says he is. He pays his rent on time.",
+				"ar": "يقول ابن عمي إنه كذلك. يدفع إيجاره في الوقت."
+			},
+			{
+				"who": "B",
+				"en": "And is he responsible with money?",
+				"ar": "وهل هو مسؤول في المال؟"
+			},
+			{
+				"who": "A",
+				"en": "He's careful with money, but he's careless with keys.",
+				"ar": "هو حذر في المال، لكنه مهمل في المفاتيح."
+			},
+			{
+				"who": "B",
+				"en": "Everybody loses a key sometimes.",
+				"ar": "كل شخص يفقد مفتاحًا أحيانًا."
+			},
+			{
+				"who": "A",
+				"en": "He lost three in one month.",
+				"ar": "فقد ثلاثة في شهر واحد."
+			},
+			{
+				"who": "B",
+				"en": "That's silly, but it isn't such a big problem.",
+				"ar": "هذا سخيف، لكنه ليس مشكلة كبيرة."
+			},
+			{
+				"who": "A",
+				"en": "He's so generous that he gives his own things away.",
+				"ar": "هو كريم جدًا حتى إنه يعطي أشياءه."
+			},
+			{
+				"who": "B",
+				"en": "I like generous people.",
+				"ar": "يعجبني الناس الكرماء."
+			},
+			{
+				"who": "A",
+				"en": "And he's honest. He tells you what he thinks.",
+				"ar": "وهو صادق. يقول لك ما يفكر فيه."
+			},
+			{
+				"who": "B",
+				"en": "Honest is good, unless he's cruel about it.",
+				"ar": "الصدق جيد، إلا إذا كان قاسيًا فيه."
+			},
+			{
+				"who": "A",
+				"en": "He isn't cruel. He has a gentle voice.",
+				"ar": "ليس قاسيًا. صوته رقيق."
+			},
+			{
+				"who": "B",
+				"en": "What's his attitude to work?",
+				"ar": "ما موقفه من العمل؟"
+			},
+			{
+				"who": "A",
+				"en": "He's keen. He starts early and finishes late.",
+				"ar": "هو متحمّس. يبدأ مبكرًا وينتهي متأخرًا."
+			},
+			{
+				"who": "B",
+				"en": "Keen is better than lazy.",
+				"ar": "التحمّس أفضل من الكسل."
+			},
+			{
+				"who": "A",
+				"en": "He's shy, though. He says little at first.",
+				"ar": "لكنه خجول. يتكلم قليلًا في البداية."
+			},
+			{
+				"who": "B",
+				"en": "It's sensible to ask before you share a flat with someone.",
+				"ar": "من العاقل أن تسأل قبل أن تشارك شقة مع أحد."
+			},
+			{
+				"who": "A",
+				"en": "He seems sensible to me.",
+				"ar": "يبدو عاقلًا لي."
+			},
+			{
+				"who": "B",
+				"en": "Did anyone warn you about him?",
+				"ar": "هل حذّرك أحد منه؟"
+			},
+			{
+				"who": "A",
+				"en": "My cousin warned me about his music.",
+				"ar": "حذّرني ابن عمي من موسيقاه."
+			},
+			{
+				"who": "B",
+				"en": "So he isn't a pleasant flatmate at night?",
+				"ar": "إذًا ليس رفيق شقة لطيفًا في الليل؟"
+			},
+			{
+				"who": "A",
+				"en": "He plays the drums at midnight.",
+				"ar": "يعزف على الطبول في منتصف الليل."
+			},
+			{
+				"who": "B",
+				"en": "That would annoy me.",
+				"ar": "هذا سيُزعجني."
+			},
+			{
+				"who": "A",
+				"en": "It annoyed the neighbours too.",
+				"ar": "أزعج الجيران أيضًا."
+			},
+			{
+				"who": "B",
+				"en": "Then persuade him to stop.",
+				"ar": "إذًا أقنعه أن يتوقف."
+			},
+			{
+				"who": "A",
+				"en": "I can't persuade him. He doesn't listen.",
+				"ar": "لا أستطيع إقناعه. لا يسمع."
+			},
+			{
+				"who": "B",
+				"en": "Then encourage him to use headphones.",
+				"ar": "إذًا شجعه على استخدام السماعات."
+			},
+			{
+				"who": "A",
+				"en": "I'll try. I respect him too much to argue.",
+				"ar": "سأحاول. أحترمه أكثر من أن أجادل."
+			},
+			{
+				"who": "B",
+				"en": "You respect a man who plays drums at midnight?",
+				"ar": "تحترم رجلًا يعزف الطبول في منتصف الليل؟"
+			},
+			{
+				"who": "A",
+				"en": "I respect his honesty. And he's brave; he moved here alone, and he was lonely for months.",
+				"ar": "أحترم صدقه. وهو شجاع؛ انتقل إلى هنا وحده، وكان وحيدًا لأشهر."
+			},
+			{
+				"who": "B",
+				"en": "Then he'll be a good influence on you.",
+				"ar": "إذًا سيكون له تأثير جيد عليك."
+			}
+		]
+	},
+	{
+		"id": "D86",
+		"title_ar": "طلب إجازة",
+		"title_en": "Asking for a day off",
+		"scene_ar": "صديقان يتدربان على طلب إجازة من المدير.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I'm going to ask my manager for Friday off.",
+				"ar": "سأطلب من مديري إجازة يوم الجمعة."
+			},
+			{
+				"who": "B",
+				"en": "Have you asked him before?",
+				"ar": "هل طلبت منه من قبل؟"
+			},
+			{
+				"who": "A",
+				"en": "No. I'm frightened of him, honestly.",
+				"ar": "لا. أنا خائف منه، بصراحة."
+			},
+			{
+				"who": "B",
+				"en": "Why? He isn't frightening.",
+				"ar": "لماذا؟ هو ليس مخيفًا."
+			},
+			{
+				"who": "A",
+				"en": "He's quiet, and quiet people frighten me.",
+				"ar": "هو هادئ، والهادئون يخيفونني."
+			},
+			{
+				"who": "B",
+				"en": "Sit down. You look pale.",
+				"ar": "اجلس. تبدو شاحبًا."
+			},
+			{
+				"who": "A",
+				"en": "I'm fine. I just want to ask him before I lose my nerve.",
+				"ar": "أنا بخير. أريد أن أسأله قبل أن أفقد جرأتي."
+			},
+			{
+				"who": "B",
+				"en": "That's silly.",
+				"ar": "هذا سخيف."
+			},
+			{
+				"who": "A",
+				"en": "I know it's silly, but my mood changes when he walks in.",
+				"ar": "أعرف أنه سخيف، لكن مزاجي يتغير عندما يدخل."
+			},
+			{
+				"who": "B",
+				"en": "Then change your attitude before you knock. And don't let his mood influence you.",
+				"ar": "إذًا غيّر موقفك قبل أن تطرق. ولا تدع مزاجه يؤثر فيك."
+			},
+			{
+				"who": "A",
+				"en": "I've been trying. I'm still confused about what to say.",
+				"ar": "كنت أحاول. ما زلت مرتبكًا بشأن ما أقوله."
+			},
+			{
+				"who": "B",
+				"en": "Say it in one sentence, then stop talking.",
+				"ar": "قل ما تريد في جملة واحدة، ثم توقف عن الكلام."
+			},
+			{
+				"who": "A",
+				"en": "Last time I said too much, and it was embarrassing.",
+				"ar": "المرة الماضية تكلمت كثيرًا، وكان ذلك محرجًا."
+			},
+			{
+				"who": "B",
+				"en": "What happened?",
+				"ar": "ماذا حدث؟"
+			},
+			{
+				"who": "A",
+				"en": "I spilled coffee on his desk in my first week.",
+				"ar": "سكبت القهوة على مكتبه في أسبوعي الأول."
+			},
+			{
+				"who": "B",
+				"en": "That was embarrassing, but he's forgotten it.",
+				"ar": "كان ذلك محرجًا، لكنه نسيه."
+			},
+			{
+				"who": "A",
+				"en": "I doubt that. He remembers everything.",
+				"ar": "أشك في ذلك. هو يتذكر كل شيء."
+			},
+			{
+				"who": "B",
+				"en": "I admit he's careful with details.",
+				"ar": "أعترف بأنه دقيق في التفاصيل."
+			},
+			{
+				"who": "A",
+				"en": "He's responsible, and he expects us to be responsible too.",
+				"ar": "هو مسؤول، ويتوقع منا أن نكون مسؤولين أيضًا."
+			},
+			{
+				"who": "B",
+				"en": "Then show him you're reliable.",
+				"ar": "إذًا أظهر له أنك موثوق."
+			},
+			{
+				"who": "A",
+				"en": "I'm reliable. I've never been late.",
+				"ar": "أنا موثوق. لم أتأخر قط."
+			},
+			{
+				"who": "B",
+				"en": "Ask him after lunch. He's more pleasant then.",
+				"ar": "اسأله بعد الغداء. يكون ألطف حينها."
+			},
+			{
+				"who": "A",
+				"en": "And if he says no?",
+				"ar": "وإن قال لا؟"
+			},
+			{
+				"who": "B",
+				"en": "Then he says no, and you still have a job.",
+				"ar": "إذًا يقول لا، وتبقى في عملك."
+			},
+			{
+				"who": "A",
+				"en": "He isn't generous with days off, you know.",
+				"ar": "هو ليس كريمًا في الإجازات، كما تعرف."
+			},
+			{
+				"who": "B",
+				"en": "Then keep the request short.",
+				"ar": "إذًا اجعل طلبك قصيرًا."
+			},
+			{
+				"who": "A",
+				"en": "You make it sound easy. You're always cheerful.",
+				"ar": "تجعله يبدو سهلًا. أنت بشوش دائمًا."
+			},
+			{
+				"who": "B",
+				"en": "I'm cheerful because I'm not the one asking.",
+				"ar": "أنا بشوش لأني لست من يسأل."
+			},
+			{
+				"who": "A",
+				"en": "My brother tried to persuade me to wait until next month.",
+				"ar": "حاول أخي أن يقنعني بالانتظار إلى الشهر القادم."
+			},
+			{
+				"who": "B",
+				"en": "Why?",
+				"ar": "لماذا؟"
+			},
+			{
+				"who": "A",
+				"en": "He said my last email was careless, and he's right.",
+				"ar": "قال إن رسالتي الأخيرة كانت مهملة، وهو محق."
+			},
+			{
+				"who": "B",
+				"en": "That was careless, but it was one email.",
+				"ar": "كان ذلك إهمالًا، لكنها كانت رسالة واحدة."
+			},
+			{
+				"who": "A",
+				"en": "He warned me that the manager is busy this week. He also said the answer would be disappointing.",
+				"ar": "حذّرني بأن المدير مشغول هذا الأسبوع. وقال أيضًا إن الجواب سيكون مخيّبًا."
+			},
+			{
+				"who": "B",
+				"en": "He might be right, but asking costs nothing. It isn't so difficult, and you'll feel relaxed once it's done.",
+				"ar": "قد يكون محقًا، لكن السؤال لا يكلف شيئًا. ليس صعبًا جدًا، وستشعر بالراحة بعد أن تنتهي."
+			},
+			{
+				"who": "A",
+				"en": "And if he's cruel about it?",
+				"ar": "وإن كان قاسيًا في رده؟"
+			},
+			{
+				"who": "B",
+				"en": "He isn't cruel. He was gentle with the last person who asked, and he respects people who ask early.",
+				"ar": "هو ليس قاسيًا. كان رقيقًا مع آخر شخص سأل، وهو يحترم من يسأل مبكرًا."
+			},
+			{
+				"who": "A",
+				"en": "My mother encouraged me to ask last week. I didn't listen.",
+				"ar": "شجعتني أمي على أن أسأل الأسبوع الماضي. لم أسمع كلامها."
+			},
+			{
+				"who": "B",
+				"en": "Then listen now.",
+				"ar": "إذًا اسمع الآن."
+			},
+			{
+				"who": "A",
+				"en": "I'm grateful, honestly.",
+				"ar": "أنا ممتن، بصراحة."
+			},
+			{
+				"who": "B",
+				"en": "Don't ignore the fear. Just don't let it speak for you.",
+				"ar": "لا تتجاهل الخوف. فقط لا تدعه يتكلم بدلًا عنك."
+			},
+			{
+				"who": "A",
+				"en": "I'll knock on his door at nine, before the meetings start.",
+				"ar": "سأطرق بابه في التاسعة، قبل أن تبدأ الاجتماعات."
+			},
+			{
+				"who": "B",
+				"en": "Good. And be sensible about the day you choose.",
+				"ar": "جيد. وكن عاقلًا في اليوم الذي تختاره."
+			},
+			{
+				"who": "A",
+				"en": "Friday. Not Monday, when everything is late.",
+				"ar": "الجمعة. لا الاثنين، حين يكون كل شيء متأخرًا."
+			},
+			{
+				"who": "B",
+				"en": "Then you've thought about it. Go.",
+				"ar": "إذًا فكرت في الأمر. اذهب."
+			}
+		]
+	}
+];
 // src/data/index.ts
 var ALIAS = {
 	"U8-7": "U1-18",
@@ -31667,7 +33033,8 @@ var UNITS = [
 	B1U2,
 	B1U3,
 	B1U4,
-	B1U5
+	B1U5,
+	B1U6
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -31701,7 +33068,8 @@ var D = {
 		B1U2_UNIT,
 		B1U3_UNIT,
 		B1U4_UNIT,
-		B1U5_UNIT
+		B1U5_UNIT,
+		B1U6_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -31717,7 +33085,8 @@ var D = {
 		...B1U2_GRAMMAR,
 		...B1U3_GRAMMAR,
 		...B1U4_GRAMMAR,
-		...B1U5_GRAMMAR
+		...B1U5_GRAMMAR,
+		...B1U6_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -31733,7 +33102,8 @@ var D = {
 		...B1U2_DIALOGUES,
 		...B1U3_DIALOGUES,
 		...B1U4_DIALOGUES,
-		...B1U5_DIALOGUES
+		...B1U5_DIALOGUES,
+		...B1U6_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -31749,7 +33119,8 @@ var D = {
 		...B1U2_PATTERNS,
 		...B1U3_PATTERNS,
 		...B1U4_PATTERNS,
-		...B1U5_PATTERNS
+		...B1U5_PATTERNS,
+		...B1U6_PATTERNS
 	]
 };
 // src/ar.ts
@@ -35530,6 +36901,144 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"The office is old, but the work is worth more than the chairs.\""
 		}
+	],
+	D84: [
+		{
+			q: "Why is he in a bad mood?",
+			options: [
+				"the new job is confusing",
+				"the manager shouted at him",
+				"he lost his keys",
+				"he moved house"
+			],
+			answer: 0,
+			why: "\"I'm confused about the new job, and I can't sleep.\""
+		},
+		{
+			q: "What mistake did he make in the meeting?",
+			options: [
+				"he used the wrong name",
+				"he arrived late",
+				"he forgot the file",
+				"he spilled coffee"
+			],
+			answer: 0,
+			why: "\"I called the manager by the wrong name.\""
+		},
+		{
+			q: "How long has the bad mood lasted?",
+			options: [
+				"all week",
+				"one day",
+				"a month",
+				"since Monday"
+			],
+			answer: 0,
+			why: "\"You've been in such a bad mood all week.\""
+		},
+		{
+			q: "What is the manager not keen on?",
+			options: [
+				"long meetings",
+				"new staff",
+				"emails",
+				"working on Friday"
+			],
+			answer: 0,
+			why: "\"He isn't keen on long meetings.\""
+		}
+	],
+	D85: [
+		{
+			q: "Who is Karim?",
+			options: [
+				"a friend of his cousin",
+				"a neighbour",
+				"his manager",
+				"his teacher"
+			],
+			answer: 0,
+			why: "\"He's a friend of my cousin.\""
+		},
+		{
+			q: "What is Karim careless with?",
+			options: [
+				"keys",
+				"money",
+				"time",
+				"music"
+			],
+			answer: 0,
+			why: "\"He's careful with money, but he's careless with keys.\""
+		},
+		{
+			q: "What does Karim do at midnight?",
+			options: [
+				"he plays the drums",
+				"he watches films",
+				"he calls the neighbours",
+				"he studies"
+			],
+			answer: 0,
+			why: "\"He plays the drums at midnight.\""
+		},
+		{
+			q: "What does he respect Karim for?",
+			options: [
+				"his honesty",
+				"his music",
+				"his money",
+				"his job"
+			],
+			answer: 0,
+			why: "\"I respect his honesty.\""
+		}
+	],
+	D86: [
+		{
+			q: "What does he want from his manager?",
+			options: [
+				"Friday off",
+				"a new job",
+				"a longer lunch",
+				"Monday off"
+			],
+			answer: 0,
+			why: "\"I'm going to ask my manager for Friday off.\""
+		},
+		{
+			q: "What happened in his first week?",
+			options: [
+				"he spilled coffee",
+				"he arrived late",
+				"he lost a file",
+				"he forgot a name"
+			],
+			answer: 0,
+			why: "\"I spilled coffee on his desk in my first week.\""
+		},
+		{
+			q: "When is the manager more pleasant?",
+			options: [
+				"after lunch",
+				"in the morning",
+				"on Friday",
+				"after the meetings"
+			],
+			answer: 0,
+			why: "\"Ask him after lunch. He's more pleasant then.\""
+		},
+		{
+			q: "What did his brother warn him about?",
+			options: [
+				"the manager is busy",
+				"the email was late",
+				"Friday is a holiday",
+				"the request is too long"
+			],
+			answer: 0,
+			why: "\"He warned me that the manager is busy this week.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -35872,6 +37381,18 @@ var LISTEN_ROLES = {
 	D83: {
 		a: "أنت",
 		b: "صديقك"
+	},
+	D84: {
+		a: "أنت",
+		b: "صديقك"
+	},
+	D85: {
+		a: "أنت",
+		b: "صديقك"
+	},
+	D86: {
+		a: "أنت",
+		b: "زميلك"
 	}
 };
 // src/types.ts
@@ -36132,7 +37653,8 @@ var UNIT_DIALOGUE = {
 	A2U8: "D66",
 	B1U1: "D69",
 	B1U2: "D72",
-	B1U3: "D75"
+	B1U3: "D75",
+	B1U6: "D84"
 };
 var UNIT_TEXTS = {
 	A2U1: [
@@ -36199,6 +37721,11 @@ var UNIT_TEXTS = {
 		"D81",
 		"D82",
 		"D83"
+	],
+	B1U6: [
+		"D84",
+		"D85",
+		"D86"
 	]
 };
 // src/UnitExam.tsx

@@ -1,0 +1,1369 @@
+{
+ "unit": "B1U6",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B1U6-1-slow.mp3",
+   "text": "annoyed",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-1-natural.mp3",
+   "text": "annoyed",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-2-slow.mp3",
+   "text": "confused",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-2-natural.mp3",
+   "text": "confused",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-3-slow.mp3",
+   "text": "frightened",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-3-natural.mp3",
+   "text": "frightened",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-4-slow.mp3",
+   "text": "frightening",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-4-natural.mp3",
+   "text": "frightening",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-5-slow.mp3",
+   "text": "embarrassing",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-5-natural.mp3",
+   "text": "embarrassing",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-6-slow.mp3",
+   "text": "disappointing",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-6-natural.mp3",
+   "text": "disappointing",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-7-slow.mp3",
+   "text": "relaxed",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-7-natural.mp3",
+   "text": "relaxed",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-8-slow.mp3",
+   "text": "grateful",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-8-natural.mp3",
+   "text": "grateful",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-9-slow.mp3",
+   "text": "lonely",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-9-natural.mp3",
+   "text": "lonely",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-10-slow.mp3",
+   "text": "mood",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-10-natural.mp3",
+   "text": "mood",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-11-slow.mp3",
+   "text": "pale",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-11-natural.mp3",
+   "text": "pale",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-12-slow.mp3",
+   "text": "brave",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-12-natural.mp3",
+   "text": "brave",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-13-slow.mp3",
+   "text": "cheerful",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-13-natural.mp3",
+   "text": "cheerful",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-14-slow.mp3",
+   "text": "careless",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-14-natural.mp3",
+   "text": "careless",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-15-slow.mp3",
+   "text": "cruel",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-15-natural.mp3",
+   "text": "cruel",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-16-slow.mp3",
+   "text": "generous",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-16-natural.mp3",
+   "text": "generous",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-17-slow.mp3",
+   "text": "gentle",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-17-natural.mp3",
+   "text": "gentle",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-18-slow.mp3",
+   "text": "honest",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-18-natural.mp3",
+   "text": "honest",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-19-slow.mp3",
+   "text": "shy",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-19-natural.mp3",
+   "text": "shy",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-20-slow.mp3",
+   "text": "silly",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-20-natural.mp3",
+   "text": "silly",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-21-slow.mp3",
+   "text": "sensible",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-21-natural.mp3",
+   "text": "sensible",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-22-slow.mp3",
+   "text": "keen",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-22-natural.mp3",
+   "text": "keen",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-23-slow.mp3",
+   "text": "attitude",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-23-natural.mp3",
+   "text": "attitude",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-24-slow.mp3",
+   "text": "admit",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-24-natural.mp3",
+   "text": "admit",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-25-slow.mp3",
+   "text": "annoy",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-25-natural.mp3",
+   "text": "annoy",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-26-slow.mp3",
+   "text": "doubt",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-26-natural.mp3",
+   "text": "doubt",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-27-slow.mp3",
+   "text": "encourage",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-27-natural.mp3",
+   "text": "encourage",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-28-slow.mp3",
+   "text": "respect",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-28-natural.mp3",
+   "text": "respect",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-29-slow.mp3",
+   "text": "ignore",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-29-natural.mp3",
+   "text": "ignore",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-30-slow.mp3",
+   "text": "influence",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-30-natural.mp3",
+   "text": "influence",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-31-slow.mp3",
+   "text": "pleasant",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-31-natural.mp3",
+   "text": "pleasant",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-32-slow.mp3",
+   "text": "warn",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-32-natural.mp3",
+   "text": "warn",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-33-slow.mp3",
+   "text": "persuade",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-33-natural.mp3",
+   "text": "persuade",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-34-slow.mp3",
+   "text": "reliable",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-34-natural.mp3",
+   "text": "reliable",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U6-35-slow.mp3",
+   "text": "responsible",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U6-35-natural.mp3",
+   "text": "responsible",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/B1U6G-1-gloss.mp3",
+   "text": "منزعج",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-2-gloss.mp3",
+   "text": "مرتبك",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-3-gloss.mp3",
+   "text": "خائف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-4-gloss.mp3",
+   "text": "مخيف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-5-gloss.mp3",
+   "text": "محرج",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-6-gloss.mp3",
+   "text": "مخيّب للآمال",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-7-gloss.mp3",
+   "text": "مرتاح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-8-gloss.mp3",
+   "text": "ممتن",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-9-gloss.mp3",
+   "text": "وحيد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-10-gloss.mp3",
+   "text": "مزاج",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-11-gloss.mp3",
+   "text": "شاحب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-12-gloss.mp3",
+   "text": "شجاع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-13-gloss.mp3",
+   "text": "بشوش",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-14-gloss.mp3",
+   "text": "مهمل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-15-gloss.mp3",
+   "text": "قاسٍ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-16-gloss.mp3",
+   "text": "كريم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-17-gloss.mp3",
+   "text": "رقيق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-18-gloss.mp3",
+   "text": "صادق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-19-gloss.mp3",
+   "text": "خجول",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-20-gloss.mp3",
+   "text": "سخيف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-21-gloss.mp3",
+   "text": "عاقل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-22-gloss.mp3",
+   "text": "متحمّس",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-23-gloss.mp3",
+   "text": "موقف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-24-gloss.mp3",
+   "text": "يعترف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-25-gloss.mp3",
+   "text": "يُزعج",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-26-gloss.mp3",
+   "text": "يشكّ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-27-gloss.mp3",
+   "text": "يُشجّع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-28-gloss.mp3",
+   "text": "يحترم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-29-gloss.mp3",
+   "text": "يتجاهل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-30-gloss.mp3",
+   "text": "تأثير",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-31-gloss.mp3",
+   "text": "لطيف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-32-gloss.mp3",
+   "text": "يُحذّر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-33-gloss.mp3",
+   "text": "يُقنع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-34-gloss.mp3",
+   "text": "موثوق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U6G-35-gloss.mp3",
+   "text": "مسؤول",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B1U6S-1-sentence.mp3",
+   "text": "I was annoyed with myself for forgetting her birthday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-2-sentence.mp3",
+   "text": "I'm confused about the new timetable.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-3-sentence.mp3",
+   "text": "I was frightened when the alarm went off.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-4-sentence.mp3",
+   "text": "The film was frightening, so we left early.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-5-sentence.mp3",
+   "text": "It was an embarrassing mistake in front of everyone.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-6-sentence.mp3",
+   "text": "The result was disappointing, but I'll try again.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-7-sentence.mp3",
+   "text": "I feel relaxed when I walk by the sea.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-8-sentence.mp3",
+   "text": "I'm grateful for your help.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-9-sentence.mp3",
+   "text": "I felt lonely in the new city.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-10-sentence.mp3",
+   "text": "My mood changes when it rains.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-11-sentence.mp3",
+   "text": "You look pale. Sit down and drink some water.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-12-sentence.mp3",
+   "text": "It was a brave decision to move alone.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-13-sentence.mp3",
+   "text": "He is cheerful every morning, even on Monday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-14-sentence.mp3",
+   "text": "I was careless with my keys again.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-15-sentence.mp3",
+   "text": "It was a cruel thing to say to her.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-16-sentence.mp3",
+   "text": "My uncle is generous with his time.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-17-sentence.mp3",
+   "text": "She has a gentle voice on the phone.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-18-sentence.mp3",
+   "text": "Be honest with me, even if it's bad news.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-19-sentence.mp3",
+   "text": "I was too shy to ask for help.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-20-sentence.mp3",
+   "text": "It sounds silly, but I miss my old room.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-21-sentence.mp3",
+   "text": "It's sensible to ask before you decide.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-22-sentence.mp3",
+   "text": "He is keen to start his new job.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-23-sentence.mp3",
+   "text": "His attitude to work has changed this year.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-24-sentence.mp3",
+   "text": "I admit I was wrong about him.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-25-sentence.mp3",
+   "text": "The noise from upstairs annoys me at night.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-26-sentence.mp3",
+   "text": "I doubt he will answer tonight.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-27-sentence.mp3",
+   "text": "My mother encouraged me to ask.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-28-sentence.mp3",
+   "text": "I respect him for telling the truth.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-29-sentence.mp3",
+   "text": "Don't ignore the message from your teacher.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-30-sentence.mp3",
+   "text": "He has a good influence on the new staff.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-31-sentence.mp3",
+   "text": "He is more pleasant after lunch.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-32-sentence.mp3",
+   "text": "I warned him about the traffic.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-33-sentence.mp3",
+   "text": "I persuaded my brother to come with us.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-34-sentence.mp3",
+   "text": "She is reliable. She always arrives on time.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U6S-35-sentence.mp3",
+   "text": "He is responsible for the new staff.",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "D84",
+   "file": "src/assets/listen/D84.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "You look pale. Have you eaten today?"
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "I had breakfast. I'm just tired, that's all."
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "It's not only tired. You've been in such a bad mood all week."
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "I know. I'm confused about the new job, and I can't sleep."
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "What confuses you about it?"
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "The timetable is confusing. Nobody explains anything."
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "That sounds annoying."
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "It is. I was annoyed with myself for accepting so quickly."
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "Don't be so hard on yourself."
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "I feel lonely too. I don't know anyone here."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "You know me."
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "I'm grateful for that. I really am."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "What happened on Monday? You looked frightened."
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "I was frightened. The alarm went off and nobody moved."
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "That was frightening for everyone."
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "Then I made an embarrassing mistake in the meeting."
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "What did you say?"
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "I called the manager by the wrong name. Everyone heard."
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "That happens to everybody."
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "The training was disappointing too. I expected more."
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "I doubt it was all bad."
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "I admit the first week was hard. I nearly left."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "Why didn't you ask for help?"
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "I was too shy to ask. The others seemed so confident."
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "That was a brave move. You moved to a new city alone."
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "The team has been kind to me, at least."
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "And the manager?"
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "He's honest, which I like. He isn't keen on long meetings."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "Then be honest with him about the timetable. And don't ignore his emails."
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "I don't. I answer them in the morning, before the meetings."
+    },
+    {
+     "i": 31,
+     "who": "A",
+     "text": "Then you're ready."
+    },
+    {
+     "i": 32,
+     "who": "B",
+     "text": "I feel more relaxed today, actually."
+    },
+    {
+     "i": 33,
+     "who": "A",
+     "text": "Good. Come and sit with us on Friday."
+    },
+    {
+     "i": 34,
+     "who": "B",
+     "text": "I will. Thanks."
+    }
+   ]
+  },
+  {
+   "id": "D85",
+   "file": "src/assets/listen/D85.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "I'm going to share the flat with Karim."
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "Do you know him well?"
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "Not well. He's a friend of my cousin."
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "What's he like?"
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "He's cheerful. He laughs at everything."
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "Cheerful is good. Is he reliable?"
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "My cousin says he is. He pays his rent on time."
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "And is he responsible with money?"
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "He's careful with money, but he's careless with keys."
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "Everybody loses a key sometimes."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "He lost three in one month."
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "That's silly, but it isn't such a big problem."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "He's so generous that he gives his own things away."
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "I like generous people."
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "And he's honest. He tells you what he thinks."
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "Honest is good, unless he's cruel about it."
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "He isn't cruel. He has a gentle voice."
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "What's his attitude to work?"
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "He's keen. He starts early and finishes late."
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "Keen is better than lazy."
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "He's shy, though. He says little at first."
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "It's sensible to ask before you share a flat with someone."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "He seems sensible to me."
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "Did anyone warn you about him?"
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "My cousin warned me about his music."
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "So he isn't a pleasant flatmate at night?"
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "He plays the drums at midnight."
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "That would annoy me."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "It annoyed the neighbours too."
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "Then persuade him to stop."
+    },
+    {
+     "i": 31,
+     "who": "A",
+     "text": "I can't persuade him. He doesn't listen."
+    },
+    {
+     "i": 32,
+     "who": "B",
+     "text": "Then encourage him to use headphones."
+    },
+    {
+     "i": 33,
+     "who": "A",
+     "text": "I'll try. I respect him too much to argue."
+    },
+    {
+     "i": 34,
+     "who": "B",
+     "text": "You respect a man who plays drums at midnight?"
+    },
+    {
+     "i": 35,
+     "who": "A",
+     "text": "I respect his honesty. And he's brave; he moved here alone, and he was lonely for months."
+    },
+    {
+     "i": 36,
+     "who": "B",
+     "text": "Then he'll be a good influence on you."
+    }
+   ]
+  },
+  {
+   "id": "D86",
+   "file": "src/assets/listen/D86.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "I'm going to ask my manager for Friday off."
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "Have you asked him before?"
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "No. I'm frightened of him, honestly."
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "Why? He isn't frightening."
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "He's quiet, and quiet people frighten me."
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "Sit down. You look pale."
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "I'm fine. I just want to ask him before I lose my nerve."
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "That's silly."
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "I know it's silly, but my mood changes when he walks in."
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "Then change your attitude before you knock. And don't let his mood influence you."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "I've been trying. I'm still confused about what to say."
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "Say it in one sentence, then stop talking."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "Last time I said too much, and it was embarrassing."
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "What happened?"
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "I spilled coffee on his desk in my first week."
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "That was embarrassing, but he's forgotten it."
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "I doubt that. He remembers everything."
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "I admit he's careful with details."
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "He's responsible, and he expects us to be responsible too."
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "Then show him you're reliable."
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "I'm reliable. I've never been late."
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "Ask him after lunch. He's more pleasant then."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "And if he says no?"
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "Then he says no, and you still have a job."
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "He isn't generous with days off, you know."
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "Then keep the request short."
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "You make it sound easy. You're always cheerful."
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "I'm cheerful because I'm not the one asking."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "My brother tried to persuade me to wait until next month."
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "Why?"
+    },
+    {
+     "i": 31,
+     "who": "A",
+     "text": "He said my last email was careless, and he's right."
+    },
+    {
+     "i": 32,
+     "who": "B",
+     "text": "That was careless, but it was one email."
+    },
+    {
+     "i": 33,
+     "who": "A",
+     "text": "He warned me that the manager is busy this week. He also said the answer would be disappointing."
+    },
+    {
+     "i": 34,
+     "who": "B",
+     "text": "He might be right, but asking costs nothing. It isn't so difficult, and you'll feel relaxed once it's done."
+    },
+    {
+     "i": 35,
+     "who": "A",
+     "text": "And if he's cruel about it?"
+    },
+    {
+     "i": 36,
+     "who": "B",
+     "text": "He isn't cruel. He was gentle with the last person who asked, and he respects people who ask early."
+    },
+    {
+     "i": 37,
+     "who": "A",
+     "text": "My mother encouraged me to ask last week. I didn't listen."
+    },
+    {
+     "i": 38,
+     "who": "B",
+     "text": "Then listen now."
+    },
+    {
+     "i": 39,
+     "who": "A",
+     "text": "I'm grateful, honestly."
+    },
+    {
+     "i": 40,
+     "who": "B",
+     "text": "Don't ignore the fear. Just don't let it speak for you."
+    },
+    {
+     "i": 41,
+     "who": "A",
+     "text": "I'll knock on his door at nine, before the meetings start."
+    },
+    {
+     "i": 42,
+     "who": "B",
+     "text": "Good. And be sensible about the day you choose."
+    },
+    {
+     "i": 43,
+     "who": "A",
+     "text": "Friday. Not Monday, when everything is late."
+    },
+    {
+     "i": 44,
+     "who": "B",
+     "text": "Then you've thought about it. Go."
+    }
+   ]
+  }
+ ]
+}

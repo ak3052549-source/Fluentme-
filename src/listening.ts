@@ -1218,6 +1218,24 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why did he leave his last job?", options: ["he disliked working nights", "the pay was low", "the office was far", "he wanted to travel"], answer: 0, why: "\"I disliked working nights, so I quit.\"" },
         { q: "What does he think of the office?", options: ["the work is worth more than the chairs", "it is too old to work in", "it needs a new designer", "it is better than the last one"], answer: 0, why: "\"The office is old, but the work is worth more than the chairs.\"" },
     ],
+    D84: [
+        { q: "Why is he in a bad mood?", options: ["the new job is confusing", "the manager shouted at him", "he lost his keys", "he moved house"], answer: 0, why: "\"I'm confused about the new job, and I can't sleep.\"" },
+        { q: "What mistake did he make in the meeting?", options: ["he used the wrong name", "he arrived late", "he forgot the file", "he spilled coffee"], answer: 0, why: "\"I called the manager by the wrong name.\"" },
+        { q: "How long has the bad mood lasted?", options: ["all week", "one day", "a month", "since Monday"], answer: 0, why: "\"You've been in such a bad mood all week.\"" },
+        { q: "What is the manager not keen on?", options: ["long meetings", "new staff", "emails", "working on Friday"], answer: 0, why: "\"He isn't keen on long meetings.\"" },
+    ],
+    D85: [
+        { q: "Who is Karim?", options: ["a friend of his cousin", "a neighbour", "his manager", "his teacher"], answer: 0, why: "\"He's a friend of my cousin.\"" },
+        { q: "What is Karim careless with?", options: ["keys", "money", "time", "music"], answer: 0, why: "\"He's careful with money, but he's careless with keys.\"" },
+        { q: "What does Karim do at midnight?", options: ["he plays the drums", "he watches films", "he calls the neighbours", "he studies"], answer: 0, why: "\"He plays the drums at midnight.\"" },
+        { q: "What does he respect Karim for?", options: ["his honesty", "his music", "his money", "his job"], answer: 0, why: "\"I respect his honesty.\"" },
+    ],
+    D86: [
+        { q: "What does he want from his manager?", options: ["Friday off", "a new job", "a longer lunch", "Monday off"], answer: 0, why: "\"I'm going to ask my manager for Friday off.\"" },
+        { q: "What happened in his first week?", options: ["he spilled coffee", "he arrived late", "he lost a file", "he forgot a name"], answer: 0, why: "\"I spilled coffee on his desk in my first week.\"" },
+        { q: "When is the manager more pleasant?", options: ["after lunch", "in the morning", "on Friday", "after the meetings"], answer: 0, why: "\"Ask him after lunch. He's more pleasant then.\"" },
+        { q: "What did his brother warn him about?", options: ["the manager is busy", "the email was late", "Friday is a holiday", "the request is too long"], answer: 0, why: "\"He warned me that the manager is busy this week.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
@@ -1304,4 +1322,7 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?
     D81: { a: 'أنت', b: 'المرشد' },
     D82: { a: 'أنت', b: 'زميلك' },
     D83: { a: 'أنت', b: 'صديقك' },
+    D84: { a: 'أنت', b: 'صديقك' },
+    D85: { a: 'أنت', b: 'صديقك' },
+    D86: { a: 'أنت', b: 'زميلك' },
 };

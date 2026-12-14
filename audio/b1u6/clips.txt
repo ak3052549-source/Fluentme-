@@ -1,0 +1,269 @@
+# B1U6 clip list
+
+## words, slow then natural (voice Charon), 70 files
+public/wordaudio/B1U6-1-slow.mp3	annoyed
+public/wordaudio/B1U6-1-natural.mp3	annoyed
+public/wordaudio/B1U6-2-slow.mp3	confused
+public/wordaudio/B1U6-2-natural.mp3	confused
+public/wordaudio/B1U6-3-slow.mp3	frightened
+public/wordaudio/B1U6-3-natural.mp3	frightened
+public/wordaudio/B1U6-4-slow.mp3	frightening
+public/wordaudio/B1U6-4-natural.mp3	frightening
+public/wordaudio/B1U6-5-slow.mp3	embarrassing
+public/wordaudio/B1U6-5-natural.mp3	embarrassing
+public/wordaudio/B1U6-6-slow.mp3	disappointing
+public/wordaudio/B1U6-6-natural.mp3	disappointing
+public/wordaudio/B1U6-7-slow.mp3	relaxed
+public/wordaudio/B1U6-7-natural.mp3	relaxed
+public/wordaudio/B1U6-8-slow.mp3	grateful
+public/wordaudio/B1U6-8-natural.mp3	grateful
+public/wordaudio/B1U6-9-slow.mp3	lonely
+public/wordaudio/B1U6-9-natural.mp3	lonely
+public/wordaudio/B1U6-10-slow.mp3	mood
+public/wordaudio/B1U6-10-natural.mp3	mood
+public/wordaudio/B1U6-11-slow.mp3	pale
+public/wordaudio/B1U6-11-natural.mp3	pale
+public/wordaudio/B1U6-12-slow.mp3	brave
+public/wordaudio/B1U6-12-natural.mp3	brave
+public/wordaudio/B1U6-13-slow.mp3	cheerful
+public/wordaudio/B1U6-13-natural.mp3	cheerful
+public/wordaudio/B1U6-14-slow.mp3	careless
+public/wordaudio/B1U6-14-natural.mp3	careless
+public/wordaudio/B1U6-15-slow.mp3	cruel
+public/wordaudio/B1U6-15-natural.mp3	cruel
+public/wordaudio/B1U6-16-slow.mp3	generous
+public/wordaudio/B1U6-16-natural.mp3	generous
+public/wordaudio/B1U6-17-slow.mp3	gentle
+public/wordaudio/B1U6-17-natural.mp3	gentle
+public/wordaudio/B1U6-18-slow.mp3	honest
+public/wordaudio/B1U6-18-natural.mp3	honest
+public/wordaudio/B1U6-19-slow.mp3	shy
+public/wordaudio/B1U6-19-natural.mp3	shy
+public/wordaudio/B1U6-20-slow.mp3	silly
+public/wordaudio/B1U6-20-natural.mp3	silly
+public/wordaudio/B1U6-21-slow.mp3	sensible
+public/wordaudio/B1U6-21-natural.mp3	sensible
+public/wordaudio/B1U6-22-slow.mp3	keen
+public/wordaudio/B1U6-22-natural.mp3	keen
+public/wordaudio/B1U6-23-slow.mp3	attitude
+public/wordaudio/B1U6-23-natural.mp3	attitude
+public/wordaudio/B1U6-24-slow.mp3	admit
+public/wordaudio/B1U6-24-natural.mp3	admit
+public/wordaudio/B1U6-25-slow.mp3	annoy
+public/wordaudio/B1U6-25-natural.mp3	annoy
+public/wordaudio/B1U6-26-slow.mp3	doubt
+public/wordaudio/B1U6-26-natural.mp3	doubt
+public/wordaudio/B1U6-27-slow.mp3	encourage
+public/wordaudio/B1U6-27-natural.mp3	encourage
+public/wordaudio/B1U6-28-slow.mp3	respect
+public/wordaudio/B1U6-28-natural.mp3	respect
+public/wordaudio/B1U6-29-slow.mp3	ignore
+public/wordaudio/B1U6-29-natural.mp3	ignore
+public/wordaudio/B1U6-30-slow.mp3	influence
+public/wordaudio/B1U6-30-natural.mp3	influence
+public/wordaudio/B1U6-31-slow.mp3	pleasant
+public/wordaudio/B1U6-31-natural.mp3	pleasant
+public/wordaudio/B1U6-32-slow.mp3	warn
+public/wordaudio/B1U6-32-natural.mp3	warn
+public/wordaudio/B1U6-33-slow.mp3	persuade
+public/wordaudio/B1U6-33-natural.mp3	persuade
+public/wordaudio/B1U6-34-slow.mp3	reliable
+public/wordaudio/B1U6-34-natural.mp3	reliable
+public/wordaudio/B1U6-35-slow.mp3	responsible
+public/wordaudio/B1U6-35-natural.mp3	responsible
+
+## glosses (voice Orus), 35
+public/wordaudio/B1U6G-1-gloss.mp3	منزعج
+public/wordaudio/B1U6G-2-gloss.mp3	مرتبك
+public/wordaudio/B1U6G-3-gloss.mp3	خائف
+public/wordaudio/B1U6G-4-gloss.mp3	مخيف
+public/wordaudio/B1U6G-5-gloss.mp3	محرج
+public/wordaudio/B1U6G-6-gloss.mp3	مخيّب للآمال
+public/wordaudio/B1U6G-7-gloss.mp3	مرتاح
+public/wordaudio/B1U6G-8-gloss.mp3	ممتن
+public/wordaudio/B1U6G-9-gloss.mp3	وحيد
+public/wordaudio/B1U6G-10-gloss.mp3	مزاج
+public/wordaudio/B1U6G-11-gloss.mp3	شاحب
+public/wordaudio/B1U6G-12-gloss.mp3	شجاع
+public/wordaudio/B1U6G-13-gloss.mp3	بشوش
+public/wordaudio/B1U6G-14-gloss.mp3	مهمل
+public/wordaudio/B1U6G-15-gloss.mp3	قاسٍ
+public/wordaudio/B1U6G-16-gloss.mp3	كريم
+public/wordaudio/B1U6G-17-gloss.mp3	رقيق
+public/wordaudio/B1U6G-18-gloss.mp3	صادق
+public/wordaudio/B1U6G-19-gloss.mp3	خجول
+public/wordaudio/B1U6G-20-gloss.mp3	سخيف
+public/wordaudio/B1U6G-21-gloss.mp3	عاقل
+public/wordaudio/B1U6G-22-gloss.mp3	متحمّس
+public/wordaudio/B1U6G-23-gloss.mp3	موقف
+public/wordaudio/B1U6G-24-gloss.mp3	يعترف
+public/wordaudio/B1U6G-25-gloss.mp3	يُزعج
+public/wordaudio/B1U6G-26-gloss.mp3	يشكّ
+public/wordaudio/B1U6G-27-gloss.mp3	يُشجّع
+public/wordaudio/B1U6G-28-gloss.mp3	يحترم
+public/wordaudio/B1U6G-29-gloss.mp3	يتجاهل
+public/wordaudio/B1U6G-30-gloss.mp3	تأثير
+public/wordaudio/B1U6G-31-gloss.mp3	لطيف
+public/wordaudio/B1U6G-32-gloss.mp3	يُحذّر
+public/wordaudio/B1U6G-33-gloss.mp3	يُقنع
+public/wordaudio/B1U6G-34-gloss.mp3	موثوق
+public/wordaudio/B1U6G-35-gloss.mp3	مسؤول
+
+## example sentences (voice Charon), 35
+public/wordaudio/B1U6S-1-sentence.mp3	I was annoyed with myself for forgetting her birthday.
+public/wordaudio/B1U6S-2-sentence.mp3	I'm confused about the new timetable.
+public/wordaudio/B1U6S-3-sentence.mp3	I was frightened when the alarm went off.
+public/wordaudio/B1U6S-4-sentence.mp3	The film was frightening, so we left early.
+public/wordaudio/B1U6S-5-sentence.mp3	It was an embarrassing mistake in front of everyone.
+public/wordaudio/B1U6S-6-sentence.mp3	The result was disappointing, but I'll try again.
+public/wordaudio/B1U6S-7-sentence.mp3	I feel relaxed when I walk by the sea.
+public/wordaudio/B1U6S-8-sentence.mp3	I'm grateful for your help.
+public/wordaudio/B1U6S-9-sentence.mp3	I felt lonely in the new city.
+public/wordaudio/B1U6S-10-sentence.mp3	My mood changes when it rains.
+public/wordaudio/B1U6S-11-sentence.mp3	You look pale. Sit down and drink some water.
+public/wordaudio/B1U6S-12-sentence.mp3	It was a brave decision to move alone.
+public/wordaudio/B1U6S-13-sentence.mp3	He is cheerful every morning, even on Monday.
+public/wordaudio/B1U6S-14-sentence.mp3	I was careless with my keys again.
+public/wordaudio/B1U6S-15-sentence.mp3	It was a cruel thing to say to her.
+public/wordaudio/B1U6S-16-sentence.mp3	My uncle is generous with his time.
+public/wordaudio/B1U6S-17-sentence.mp3	She has a gentle voice on the phone.
+public/wordaudio/B1U6S-18-sentence.mp3	Be honest with me, even if it's bad news.
+public/wordaudio/B1U6S-19-sentence.mp3	I was too shy to ask for help.
+public/wordaudio/B1U6S-20-sentence.mp3	It sounds silly, but I miss my old room.
+public/wordaudio/B1U6S-21-sentence.mp3	It's sensible to ask before you decide.
+public/wordaudio/B1U6S-22-sentence.mp3	He is keen to start his new job.
+public/wordaudio/B1U6S-23-sentence.mp3	His attitude to work has changed this year.
+public/wordaudio/B1U6S-24-sentence.mp3	I admit I was wrong about him.
+public/wordaudio/B1U6S-25-sentence.mp3	The noise from upstairs annoys me at night.
+public/wordaudio/B1U6S-26-sentence.mp3	I doubt he will answer tonight.
+public/wordaudio/B1U6S-27-sentence.mp3	My mother encouraged me to ask.
+public/wordaudio/B1U6S-28-sentence.mp3	I respect him for telling the truth.
+public/wordaudio/B1U6S-29-sentence.mp3	Don't ignore the message from your teacher.
+public/wordaudio/B1U6S-30-sentence.mp3	He has a good influence on the new staff.
+public/wordaudio/B1U6S-31-sentence.mp3	He is more pleasant after lunch.
+public/wordaudio/B1U6S-32-sentence.mp3	I warned him about the traffic.
+public/wordaudio/B1U6S-33-sentence.mp3	I persuaded my brother to come with us.
+public/wordaudio/B1U6S-34-sentence.mp3	She is reliable. She always arrives on time.
+public/wordaudio/B1U6S-35-sentence.mp3	He is responsible for the new staff.
+
+## dialogues (two voices, one file each)
+
+### D84 — 34 lines
+A: You look pale. Have you eaten today?
+B: I had breakfast. I'm just tired, that's all.
+A: It's not only tired. You've been in such a bad mood all week.
+B: I know. I'm confused about the new job, and I can't sleep.
+A: What confuses you about it?
+B: The timetable is confusing. Nobody explains anything.
+A: That sounds annoying.
+B: It is. I was annoyed with myself for accepting so quickly.
+A: Don't be so hard on yourself.
+B: I feel lonely too. I don't know anyone here.
+A: You know me.
+B: I'm grateful for that. I really am.
+A: What happened on Monday? You looked frightened.
+B: I was frightened. The alarm went off and nobody moved.
+A: That was frightening for everyone.
+B: Then I made an embarrassing mistake in the meeting.
+A: What did you say?
+B: I called the manager by the wrong name. Everyone heard.
+A: That happens to everybody.
+B: The training was disappointing too. I expected more.
+A: I doubt it was all bad.
+B: I admit the first week was hard. I nearly left.
+A: Why didn't you ask for help?
+B: I was too shy to ask. The others seemed so confident.
+A: That was a brave move. You moved to a new city alone.
+B: The team has been kind to me, at least.
+A: And the manager?
+B: He's honest, which I like. He isn't keen on long meetings.
+A: Then be honest with him about the timetable. And don't ignore his emails.
+B: I don't. I answer them in the morning, before the meetings.
+A: Then you're ready.
+B: I feel more relaxed today, actually.
+A: Good. Come and sit with us on Friday.
+B: I will. Thanks.
+
+### D85 — 36 lines
+A: I'm going to share the flat with Karim.
+B: Do you know him well?
+A: Not well. He's a friend of my cousin.
+B: What's he like?
+A: He's cheerful. He laughs at everything.
+B: Cheerful is good. Is he reliable?
+A: My cousin says he is. He pays his rent on time.
+B: And is he responsible with money?
+A: He's careful with money, but he's careless with keys.
+B: Everybody loses a key sometimes.
+A: He lost three in one month.
+B: That's silly, but it isn't such a big problem.
+A: He's so generous that he gives his own things away.
+B: I like generous people.
+A: And he's honest. He tells you what he thinks.
+B: Honest is good, unless he's cruel about it.
+A: He isn't cruel. He has a gentle voice.
+B: What's his attitude to work?
+A: He's keen. He starts early and finishes late.
+B: Keen is better than lazy.
+A: He's shy, though. He says little at first.
+B: It's sensible to ask before you share a flat with someone.
+A: He seems sensible to me.
+B: Did anyone warn you about him?
+A: My cousin warned me about his music.
+B: So he isn't a pleasant flatmate at night?
+A: He plays the drums at midnight.
+B: That would annoy me.
+A: It annoyed the neighbours too.
+B: Then persuade him to stop.
+A: I can't persuade him. He doesn't listen.
+B: Then encourage him to use headphones.
+A: I'll try. I respect him too much to argue.
+B: You respect a man who plays drums at midnight?
+A: I respect his honesty. And he's brave; he moved here alone, and he was lonely for months.
+B: Then he'll be a good influence on you.
+
+### D86 — 44 lines
+A: I'm going to ask my manager for Friday off.
+B: Have you asked him before?
+A: No. I'm frightened of him, honestly.
+B: Why? He isn't frightening.
+A: He's quiet, and quiet people frighten me.
+B: Sit down. You look pale.
+A: I'm fine. I just want to ask him before I lose my nerve.
+B: That's silly.
+A: I know it's silly, but my mood changes when he walks in.
+B: Then change your attitude before you knock. And don't let his mood influence you.
+A: I've been trying. I'm still confused about what to say.
+B: Say it in one sentence, then stop talking.
+A: Last time I said too much, and it was embarrassing.
+B: What happened?
+A: I spilled coffee on his desk in my first week.
+B: That was embarrassing, but he's forgotten it.
+A: I doubt that. He remembers everything.
+B: I admit he's careful with details.
+A: He's responsible, and he expects us to be responsible too.
+B: Then show him you're reliable.
+A: I'm reliable. I've never been late.
+B: Ask him after lunch. He's more pleasant then.
+A: And if he says no?
+B: Then he says no, and you still have a job.
+A: He isn't generous with days off, you know.
+B: Then keep the request short.
+A: You make it sound easy. You're always cheerful.
+B: I'm cheerful because I'm not the one asking.
+A: My brother tried to persuade me to wait until next month.
+B: Why?
+A: He said my last email was careless, and he's right.
+B: That was careless, but it was one email.
+A: He warned me that the manager is busy this week. He also said the answer would be disappointing.
+B: He might be right, but asking costs nothing. It isn't so difficult, and you'll feel relaxed once it's done.
+A: And if he's cruel about it?
+B: He isn't cruel. He was gentle with the last person who asked, and he respects people who ask early.
+A: My mother encouraged me to ask last week. I didn't listen.
+B: Then listen now.
+A: I'm grateful, honestly.
+B: Don't ignore the fear. Just don't let it speak for you.
+A: I'll knock on his door at nine, before the meetings start.
+B: Good. And be sensible about the day you choose.
+A: Friday. Not Monday, when everything is late.
+B: Then you've thought about it. Go.
