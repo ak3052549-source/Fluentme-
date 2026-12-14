@@ -163,7 +163,7 @@ export const CORE: any = {
             "title_ar": "have / has للتعبير عن الملك",
             "title_en": "have / has got",
             "book_ref": "book p136-137",
-            "rule_ar": "نستخدم have مع I/you/we/they، و has مع he/she/it. للنفي:\ndon't have\n/\ndoesn't have\n، أو\nhaven't got\n/\nhasn't got.\nوللسؤال:\nDo you have.\n..? /\nHave you got.\n..?",
+            "rule_ar": "نستخدم have مع I/you/we/they، و has مع he/she/it. للنفي: don't have أو doesn't have، أو haven't got أو hasn't got. وللسؤال: Do you have...? أو Have you got...?",
             "forms": [
                 {
                     "label": "مثبت",
@@ -1009,7 +1009,7 @@ export const CORE: any = {
             "title_ar": "can مرة أخرى: الطلب والإذن",
             "title_en": "can for requests and permission",
             "book_ref": "",
-            "rule_ar": "لطلب شيء نبدأ بـ\nCan I\n:\nCan I have the menu\n, please? وللإذن:\nCan I open the window?\nوالجواب Yes,\nof course\nأو Sorry,\nnot now.\nوللطلب من شخص آخر:\nCan you help me?\nوبعد can يأتي الفعل في المصدر بلا to.",
+            "rule_ar": "لطلب شيء نبدأ بـ Can I\n: Can I have the menu\n, please? وللإذن:\nCan I open the window?\nوالجواب Yes,\nof course\nأو Sorry,\nnot now.\nوللطلب من شخص آخر:\nCan you help me?\nوبعد can يأتي الفعل في المصدر بلا to.",
             "forms": [
                 {
                     "label": "طلب شيء",
@@ -3376,7 +3376,7 @@ export const CORE: any = {
             "title_ar": "أدوات السؤال",
             "title_en": "Question words",
             "book_ref": "",
-            "rule_ar": "who للشخص، و what للشيء، و where للمكان، و when للزمن، و\nhow old\nللعمر، و\nhow many\nللعدد.",
+            "rule_ar": "who للشخص، و what للشيء، و where للمكان، و when للزمن، و how old\nللعمر، و\nhow many\nللعدد.",
             "forms": [
                 {
                     "label": "who / what",
@@ -4768,7 +4768,7 @@ export const CORE: any = {
             "title_ar": "there is و there are",
             "title_en": "there is / there are",
             "book_ref": "",
-            "rule_ar": "there is\nللمفرد، و\nthere are\nللجمع:\nThere is a bed in the room\n، و\nThere are two chairs.",
+            "rule_ar": "there is\nللمفرد، و there are\nللجمع:\nThere is a bed in the room\n، و\nThere are two chairs.",
             "forms": [
                 {
                     "label": "there is",
@@ -4980,7 +4980,7 @@ export const CORE: any = {
             "title_ar": "حروف الجر للمكان",
             "title_en": "Prepositions of place",
             "book_ref": "",
-            "rule_ar": "in داخل، و on على، و at عند، و\nnext to\nبجانب، و between بين:\nin the room\n، و\non the table\n، و\nbetween the chairs.",
+            "rule_ar": "in للمساحة المغلقة، و on للسطح، و at للمكان المحدد، و next to بجانب، و between بين شيئين. الأمثلة تحت كل حرف.",
             "forms": [
                 {
                     "label": "in / on / at",
@@ -5401,7 +5401,7 @@ export const CORE: any = {
             "title_ar": "much و many و a lot of",
             "title_en": "much / many / a lot of",
             "book_ref": "",
-            "rule_ar": "many مع المعدود، و much مع غير المعدود، و\na lot of\nمع الاثنين:\nmany shoes\n، و\nmuch money\n، و\na lot of water.",
+            "rule_ar": "many مع المعدود، و much مع غير المعدود، و a lot of\nمع الاثنين:\nmany shoes\n، و\nmuch money\n، و\na lot of water.",
             "forms": [
                 {
                     "label": "many",

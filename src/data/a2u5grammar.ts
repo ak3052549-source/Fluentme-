@@ -13,7 +13,7 @@ export const A2U5_GRAMMAR: any[] = [
         "title_ar": "المعدود وغير المعدود: much و many",
         "title_en": "countable and uncountable in negatives and questions",
         "book_ref": "",
-        "rule_ar": "الأسماء غير المعدودة مثل water و bread و rice و sugar لا تُجمع ولا نضع قبلها a، ونسأل عنها بـ\nHow much.\nوالأسماء المعدودة مثل egg و plate لها جمع، ونسأل عنها بـ\nHow many.\nوفي النفي نقول\nI don't want much rice\nو\nI don't want many eggs.\nو\nHow much\nوحدها تسأل عن السعر أيضًا:\nHow much is the soup\n؟",
+        "rule_ar": "الأسماء غير المعدودة مثل water و bread و rice و sugar لا تُجمع ولا نضع قبلها a، ونسأل عنها بـ How much.\nوالأسماء المعدودة مثل egg و plate لها جمع، ونسأل عنها بـ\nHow many.\nوفي النفي نقول\nI don't want much rice\nو\nI don't want many eggs.\nو\nHow much\nوحدها تسأل عن السعر أيضًا:\nHow much is the soup\n؟",
         "forms": [
             { "label": "غير معدود", "example": "How much water? / Not much. / I don't want much sugar." },
             { "label": "معدود", "example": "How many eggs? / Not many. / There aren't many plates." },
@@ -80,7 +80,7 @@ export const A2U5_GRAMMAR: any[] = [
         "title_ar": "some و any: العرض والطلب",
         "title_en": "some and any in offers and requests",
         "book_ref": "",
-        "rule_ar": "نستخدم some في العرض والطلب حين نتوقع أن الجواب نعم:\nWould you like some bread\n؟ و\nCan I have some water\n؟ ونستخدم any في النفي والسؤال الذي لا نعرف جوابه:\nI don't want any sugar.\nو\nIs there any ice\n؟ فالفرق ليس في الجملة بل في نيتك: some حين تريد أن يُقبل الطلب، و any حين تسأل ولا تدري.",
+        "rule_ar": "نستخدم some في العرض والطلب حين نتوقع أن الجواب نعم:\nWould you like some bread\n؟ و Can I have some water\n؟ ونستخدم any في النفي والسؤال الذي لا نعرف جوابه:\nI don't want any sugar.\nو\nIs there any ice\n؟ فالفرق ليس في الجملة بل في نيتك: some حين تريد أن يُقبل الطلب، و any حين تسأل ولا تدري.",
         "forms": [
             { "label": "عرض", "example": "Would you like some coffee? / Would you like some bread?" },
             { "label": "طلب", "example": "Can I have some water, please? / Could I have some sauce?" },

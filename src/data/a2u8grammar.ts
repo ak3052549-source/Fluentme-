@@ -14,7 +14,7 @@ export const A2U8_GRAMMAR: any[] = [
         "title_ar": "going to: الخطة التي قرّرتها",
         "title_en": "be going to: plans and intentions",
         "book_ref": "",
-        "rule_ar": "نستخدم\ngoing to\nللخطة التي قرّرتها قبل أن تتكلم، وللشيء الذي تراه واضحًا أمامك:\nI am going to book the ticket.\nويُبنى من am أو is أو are ثم\ngoing to\nثم المصدر. والنفي:\nI am not going to attend.\nوالسؤال:\nAre you going to attend?\nولا نستخدم will هنا، لأن will قرار اللحظة.",
+        "rule_ar": "نستخدم going to\nللخطة التي قرّرتها قبل أن تتكلم، وللشيء الذي تراه واضحًا أمامك:\nI am going to book the ticket.\nويُبنى من am أو is أو are ثم\ngoing to\nثم المصدر. والنفي:\nI am not going to attend.\nوالسؤال:\nAre you going to attend?\nولا نستخدم will هنا، لأن will قرار اللحظة.",
         "forms": [
             { "label": "مثبت", "example": "I am going to arrange an appointment." },
             { "label": "نفي", "example": "I am not going to attend the concert." },

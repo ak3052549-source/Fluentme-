@@ -110,7 +110,7 @@ export const A2U4_GRAMMAR: any[] = [{
     "unit": "A2U4",
     "title_ar": "there is و there are",
     "title_en": "there is and there are",
-    "rule_ar": "there is\nمع المفرد وغير المعدود:\nThere is a towel.\nThere is a lot of luggage.\nو\nthere are\nمع الجمع:\nThere are two towels.\nوالنفي:\nThere isn't\nو\nThere aren't.\nوالسؤال:\nIs there.\n..? و\nAre there.\n..?",
+    "rule_ar": "there is\nمع المفرد وغير المعدود:\nThere is a towel.\nThere is a lot of luggage.\nو there are\nمع الجمع:\nThere are two towels.\nوالنفي:\nThere isn't\nو\nThere aren't.\nوالسؤال:\nIs there.\n..? و\nAre there.\n..?",
     "forms": [
         {
             "label": "مفرد",
