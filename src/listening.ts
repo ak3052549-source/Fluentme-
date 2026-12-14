@@ -1025,7 +1025,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
 };
 
-export const LISTEN_ROLES: Record<string, { a: string; b: string }> = {
+export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
     D45: { a: 'أنت', b: 'زميلك الجديد' },
     D48: { a: 'أنت', b: 'الموظف في المتجر' },
     D49: { a: 'أنت', b: 'الموظف في المتجر' },
@@ -1076,7 +1076,7 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string }> = {
     D42: { a: 'أنت', b: 'البائع' },
     D43: { a: 'أنت', b: 'الزائر' },
     D44: { a: 'أنت', b: 'صديقك' },
-    D51: { a: 'أنت', b: 'موظف الاستقبال والطبيب' },
-    D52: { a: 'أنت', b: 'موظف الاستقبال والطبيب' },
-    D53: { a: 'أنت', b: 'الطبيب' },
+    D51: { a: 'أنت', b: 'موظف الاستقبال', r: 'موظف الاستقبال', d: 'الطبيب' },
+    D52: { a: 'أنت', b: 'موظف الاستقبال', r: 'موظف الاستقبال', d: 'الطبيب' },
+    D53: { a: 'أنت', b: 'الطبيب', d: 'الطبيب' },
 };

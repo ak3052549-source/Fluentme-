@@ -9,6 +9,18 @@ import { BANDS, Band, BAND_LABEL, PItem, bank } from './placement';
 import { dueList, Grade, splitKey } from './srs';
 import { SOUND_GROUPS, Pair } from './sounds';
 import { LISTEN_QUESTIONS, LISTEN_ROLES } from './listening';
+
+// A dialogue can hold three voices, not two: a clinic has a receptionist and a
+// doctor in the same conversation, and "your temperature is high" in the
+// receptionist's voice is a comprehension problem rather than a detail. The
+// timing file carries the speaker code per line, so the label is looked up per
+// line instead of assumed from a single A/B split.
+function roleOf(dialogueId: string, who: string): string {
+    const r: any = LISTEN_ROLES[dialogueId] || {};
+    if (who === 'A') return r.a ?? 'أنت';
+    const key = String(who || '').toLowerCase();
+    return r[key] ?? r.b ?? 'الشخص الآخر';
+}
 import { addMiss, clearMiss, loadMisses, Miss } from './listenReview';
 import * as offline from './listenOffline';
 import { GrammarRun } from './GrammarRun';
@@ -711,7 +723,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
                 </div>
                 {lineIdx >= 0 && (
                         <p className="fm-dim fm-center">
-                            يتحدث الآن: {dlg.lines[lineIdx].who === 'A' ? LISTEN_ROLES[dlg.id]?.a ?? 'أنت' : LISTEN_ROLES[dlg.id]?.b ?? 'الشخص الآخر'}
+                            يتحدث الآن: {roleOf(dlg.id, dlg.lines[lineIdx].who)}
                         </p>
                     )}
             </div>
@@ -725,7 +737,7 @@ export function Listening({ onExit }: { onExit: () => void }) {
                             key={n}
                             onClick={() => playLine(n, lineRate)}
                         >
-                            <span className="fm-who">{l.who === 'A' ? LISTEN_ROLES[dlg.id]?.a ?? 'أنت' : LISTEN_ROLES[dlg.id]?.b ?? 'الشخص الآخر'}</span>
+                            <span className="fm-who">{roleOf(dlg.id, l.who)}</span>
                             <div>
                                 <div className="fm-en fm-line-en">{l.en}</div>
                                 <div className="fm-dim fm-line-ar">{l.ar}</div>
