@@ -14,13 +14,14 @@ even-numbered lines (role B), and the separation between them.
 
 A dialogue is a suspect in two separate ways, and the report keeps them apart:
 
-  casting    the odd group's median is the low one. This was the fault in unit
-             nine, where two of three dialogues were cast with A in the male
-             voice and B in the female one. Whether it is a fault depends on the
-             convention, so the count is reported and nothing is changed.
-  separation the two groups do not separate, or many lines sit nearer the other
-             group's median, which means the listener cannot tell the speakers
-             apart.
+  one voice   the two groups are spectrally the same voice, so one voice reads
+              both roles. This is the fault that matters, and it is what unit
+              nine's swap looked like from the audio.
+  separation  the two groups are different voices but sit too close in pitch,
+              so the listener may not tell them apart.
+
+Which voice plays the learner's part is not a fault and is not flagged: the
+decision on that is the product owner's, taken on 14 December.
 
 What it cannot do, stated plainly: it measures pitch, not identity. Two lines
 of the same voice can differ by 30 Hz through intonation, so a single mis-cast
@@ -172,8 +173,7 @@ def cast(did, mp3, timing):
         out['wrong_side'] = round(share, 3)
         if abs(sep) < MIN_SEPARATION:
             reasons.append('the groups do not separate')
-        elif sep < 0:
-            reasons.append('A is the low voice')
+
         if share > MAX_WRONG_SIDE:
             reasons.append('the groups overlap')
     if len(odd) < FEW_LINES or len(even) < FEW_LINES:

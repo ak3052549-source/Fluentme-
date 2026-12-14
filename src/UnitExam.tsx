@@ -41,6 +41,41 @@ function shuffle<T>(a: T[]): T[] {
 }
 
 // Exported so a test can count an exam's items without rendering it.
+// The five word items, chosen so that five is what comes out. The old way took
+// five candidates and then dropped any whose three distractors did not survive
+// the repeated-gloss filter, so a thin pool silently produced a four-item exam
+// and a twelve-item exam, and which one the learner got depended on the draw.
+// Here every candidate is qualified by its own distractors first, the pool is
+// taken from until the count is met, and a pool that cannot fill the five
+// throws instead of shrinking the exam.
+export function pickWordItems(pool: any[], metWords: any[], askedIds: Set<string>, need: number): Item[] {
+    if (need <= 0) return [];
+    const candidates: { w: any; wrong: string[] }[] = [];
+    for (const w of shuffle(pool.filter((x: any) => !askedIds.has(x.id)))) {
+        const wrong = shuffle(sameShape(pool, w, 3, metWords))
+            .filter((x: any) => !sameGloss(x.ar, w.ar) && !sameEnglish(x.en, w.en))
+            .map((x: any) => x.ar);
+        if (wrong.length >= 3) candidates.push({ w, wrong });
+    }
+    if (candidates.length < need) {
+        throw new Error('exam: word pool holds ' + candidates.length
+            + ' words that can be asked fairly, and the exam needs ' + need);
+    }
+    const out: Item[] = [];
+    for (const { w, wrong } of candidates.slice(0, need)) {
+        const options = shuffle([w.ar, ...wrong]);
+        out.push({
+            kind: 'word',
+            prompt: w.en,
+            en: true,
+            options,
+            answer: options.indexOf(w.ar),
+            why: w.en + ' = ' + w.ar + '.',
+        });
+    }
+    return out;
+}
+
 export function buildItems(unitId: string): Item[] {
     const unitWords = WORDS.filter((w: any) => w.unit === unitId);
     const pool = unitWords.filter((w: any) => w.en && w.ar);
@@ -71,23 +106,7 @@ export function buildItems(unitId: string): Item[] {
         });
     }
     const askedIds = new Set(asked.map((w: any) => w.id));
-    const picked = shuffle((fair.length >= 5 ? fair : pool).filter((w: any) => !askedIds.has(w.id)))
-        .slice(0, Math.max(0, 5 - wordItems.length));
-    for (const w of picked) {
-        const wrong = shuffle(sameShape(pool, w, 3, metWords))
-            .filter((x: any) => !sameGloss(x.ar, w.ar) && !sameEnglish(x.en, w.en))
-            .map((x: any) => x.ar);
-        if (wrong.length < 3) continue;
-        const options = shuffle([w.ar, ...wrong]);
-        wordItems.push({
-            kind: 'word',
-            prompt: w.en,
-            en: true,
-            options,
-            answer: options.indexOf(w.ar),
-            why: w.en + ' = ' + w.ar + '.',
-        });
-    }
+    wordItems.push(...pickWordItems(pool, metWords, askedIds, Math.max(0, 5 - wordItems.length)));
     const points = (D.grammar || []).filter((g: any) => g.unit === unitId && g.exercises);
     const grammarItems: Item[] = [];
     const usable = (ex: any) => ex.kind === 'choice' || ex.kind === 'answer' || ex.kind === 'say';
