@@ -36,14 +36,14 @@ export const B1U1_GRAMMAR: any[] = [
         "exercises": [
             {
                 "kind": "choice",
-                "q": "I ___ watched the match.",
+                "q": "I ___ discovered the answer.",
                 "options": ["have", "has", "am", "do"],
                 "answer": 0,
                 "why": "مع I نستخدم have ثم التصريف الثالث."
             },
             {
                 "kind": "choice",
-                "q": "She ___ eaten lunch.",
+                "q": "She ___ improved a lot.",
                 "options": ["has", "have", "is", "does"],
                 "answer": 0,
                 "why": "مع she نستخدم has."
@@ -56,8 +56,8 @@ export const B1U1_GRAMMAR: any[] = [
             },
             {
                 "kind": "order",
-                "tokens": ["homework", "my", ".", "I", "have", "finished"],
-                "answer": "I have finished my homework.",
+                "tokens": ["goal", "my", ".", "I", "have", "achieved"],
+                "answer": "I have achieved my goal.",
                 "why": "الفاعل ثم have ثم التصريف الثالث ثم المفعول."
             },
             {
@@ -69,8 +69,8 @@ export const B1U1_GRAMMAR: any[] = [
             },
             {
                 "kind": "say",
-                "prompt_ar": "تقول إنك شاهدت المباراة، دون ذكر وقت.",
-                "accept": ["I have discovered the answer.", "I have watched the match already."],
+                "prompt_ar": "تقول إنك اكتشفت الجواب، دون ذكر وقت.",
+                "accept": ["I have discovered the answer."],
                 "why": "I have discovered the answer."
             }
         ],
@@ -95,53 +95,53 @@ export const B1U1_GRAMMAR: any[] = [
             { "label": "ever / never", "example": "Have you ever won a prize? / I have never felt so proud." },
             { "label": "recently / lately", "example": "I have discovered a new opportunity recently." }
         ],
-        "common_mistake_ar": "الخطأ|\nI have lived here since ten years.\nالصواب|\nI have lived here for ten years.\n",
-        "example": "I have lived here for ten years. / I have lived here since 2016. / Have you eaten yet?",
+        "common_mistake_ar": "الخطأ|\nI have been nervous since two weeks.\nالصواب|\nI have been nervous for two weeks.\n",
+        "example": "I have known about this opportunity for two weeks. / I have been nervous since the competition started. / Have you ever won a prize?",
         "examples": [
-            "I have lived here for ten years.",
-            "I have lived here since 2016.",
-            "Have you eaten yet?"
+            "I have known about this opportunity for two weeks.",
+            "I have been nervous since the competition started.",
+            "Have you ever won a prize?"
         ],
         "exercises": [
             {
                 "kind": "choice",
-                "q": "I have lived here ___ ten years.",
+                "q": "I have been nervous ___ two weeks.",
                 "options": ["for", "since", "from", "during"],
                 "answer": 0,
-                "why": "ten years مدة، فتأخذ for."
+                "why": "two weeks مدة، فتأخذ for."
             },
             {
                 "kind": "choice",
-                "q": "I have lived here ___ 2016.",
+                "q": "I have been nervous ___ the competition started.",
                 "options": ["since", "for", "in", "at"],
                 "answer": 0,
-                "why": "2016 نقطة بداية، فتأخذ since."
+                "why": "the competition started نقطة بداية، فتأخذ since."
             },
             {
                 "kind": "fix",
-                "wrong": "I have lived here since ten years.",
-                "accept": ["I have lived here for ten years."],
+                "wrong": "I have been nervous since two weeks.",
+                "accept": ["I have been nervous for two weeks."],
                 "why": "المدة تأخذ for، والنقطة الزمنية تأخذ since."
             },
             {
                 "kind": "choice",
-                "q": "Have you ___ eaten sushi?",
+                "q": "Have you ___ won a prize?",
                 "options": ["ever", "never", "yet", "already"],
                 "answer": 0,
                 "why": "السؤال عن تجربة يأخذ ever."
             },
             {
                 "kind": "choice",
-                "q": "He has not finished his homework ___.",
+                "q": "He has not made his decision ___.",
                 "options": ["yet", "already", "just", "since"],
                 "answer": 0,
                 "why": "في النفي تأتي yet في آخر الجملة."
             },
             {
                 "kind": "say",
-                "prompt_ar": "تقول إنك تسكن هنا منذ عام ٢٠١٦.",
-                "accept": ["I have lived here since 2016.", "I have lived here since two thousand and sixteen."],
-                "why": "I have lived here since 2016."
+                "prompt_ar": "تقول إنك متوتر منذ بدأت المسابقة.",
+                "accept": ["I have been nervous since the competition started."],
+                "why": "I have been nervous since the competition started."
             }
         ],
         "quiz_ids": []
