@@ -449,7 +449,7 @@ export function Sounds({ onExit }: { onExit: () => void }) {
                                             else nextRound(d);
                                         }}
                                     >
-                                        {d.round >= 3 ? 'أتممت (' + fmt(d.score) + ' من ٣)' : 'التالي'}
+                                        {d.round >= 3 ? 'أتممت (' + fmt(d.score) + ' من ' + fmt(d.round) + ')' : 'التالي'}
                                     </button>
                                 )}
                             </div>
