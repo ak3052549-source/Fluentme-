@@ -1,0 +1,978 @@
+{
+ "unit": "A2U1",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/A2U1-1-slow.mp3",
+   "text": "colleague",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-1-natural.mp3",
+   "text": "colleague",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-2-slow.mp3",
+   "text": "manager",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-2-natural.mp3",
+   "text": "manager",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-3-slow.mp3",
+   "text": "boss",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-3-natural.mp3",
+   "text": "boss",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-4-slow.mp3",
+   "text": "team",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-4-natural.mp3",
+   "text": "team",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-5-slow.mp3",
+   "text": "meeting",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-5-natural.mp3",
+   "text": "meeting",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-6-slow.mp3",
+   "text": "entrance",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-6-natural.mp3",
+   "text": "entrance",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-7-slow.mp3",
+   "text": "badge",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-7-natural.mp3",
+   "text": "badge",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-8-slow.mp3",
+   "text": "visitor",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-8-natural.mp3",
+   "text": "visitor",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-9-slow.mp3",
+   "text": "customer",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-9-natural.mp3",
+   "text": "customer",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-10-slow.mp3",
+   "text": "staff",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-10-natural.mp3",
+   "text": "staff",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-11-slow.mp3",
+   "text": "glad",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-11-natural.mp3",
+   "text": "glad",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-12-slow.mp3",
+   "text": "introduce",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-12-natural.mp3",
+   "text": "introduce",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-13-slow.mp3",
+   "text": "sure",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-13-natural.mp3",
+   "text": "sure",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-14-slow.mp3",
+   "text": "favour",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-14-natural.mp3",
+   "text": "favour",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-15-slow.mp3",
+   "text": "form",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-15-natural.mp3",
+   "text": "form",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-16-slow.mp3",
+   "text": "document",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-16-natural.mp3",
+   "text": "document",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-17-slow.mp3",
+   "text": "signature",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-17-natural.mp3",
+   "text": "signature",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-18-slow.mp3",
+   "text": "sign",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-18-natural.mp3",
+   "text": "sign",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-19-slow.mp3",
+   "text": "printer",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-19-natural.mp3",
+   "text": "printer",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-20-slow.mp3",
+   "text": "email",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-20-natural.mp3",
+   "text": "email",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-21-slow.mp3",
+   "text": "repeat",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-21-natural.mp3",
+   "text": "repeat",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-22-slow.mp3",
+   "text": "slowly",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-22-natural.mp3",
+   "text": "slowly",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-23-slow.mp3",
+   "text": "borrow",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-23-natural.mp3",
+   "text": "borrow",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-24-slow.mp3",
+   "text": "lend",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-24-natural.mp3",
+   "text": "lend",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-25-slow.mp3",
+   "text": "explain",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-25-natural.mp3",
+   "text": "explain",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-26-slow.mp3",
+   "text": "understand",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-26-natural.mp3",
+   "text": "understand",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-27-slow.mp3",
+   "text": "mean",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-27-natural.mp3",
+   "text": "mean",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-28-slow.mp3",
+   "text": "spell",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-28-natural.mp3",
+   "text": "spell",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-29-slow.mp3",
+   "text": "hear",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-29-natural.mp3",
+   "text": "hear",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-30-slow.mp3",
+   "text": "else",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-30-natural.mp3",
+   "text": "else",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-31-slow.mp3",
+   "text": "myself",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-31-natural.mp3",
+   "text": "myself",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-32-slow.mp3",
+   "text": "yourself",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-32-natural.mp3",
+   "text": "yourself",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-33-slow.mp3",
+   "text": "worry",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-33-natural.mp3",
+   "text": "worry",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-34-slow.mp3",
+   "text": "mistake",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-34-natural.mp3",
+   "text": "mistake",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-35-slow.mp3",
+   "text": "quiet",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-35-natural.mp3",
+   "text": "quiet",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-36-slow.mp3",
+   "text": "loud",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-36-natural.mp3",
+   "text": "loud",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-37-slow.mp3",
+   "text": "busy",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-37-natural.mp3",
+   "text": "busy",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-38-slow.mp3",
+   "text": "free",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-38-natural.mp3",
+   "text": "free",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-39-slow.mp3",
+   "text": "early",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-39-natural.mp3",
+   "text": "early",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-40-slow.mp3",
+   "text": "break",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-40-natural.mp3",
+   "text": "break",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-41-slow.mp3",
+   "text": "photocopy",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-41-natural.mp3",
+   "text": "photocopy",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-42-slow.mp3",
+   "text": "reception",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-42-natural.mp3",
+   "text": "reception",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-43-slow.mp3",
+   "text": "notice",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-43-natural.mp3",
+   "text": "notice",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U1-44-slow.mp3",
+   "text": "clear",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U1-44-natural.mp3",
+   "text": "clear",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/A2U1G-1-gloss.mp3",
+   "text": "زميل في العمل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-2-gloss.mp3",
+   "text": "مدير",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-3-gloss.mp3",
+   "text": "رئيس في العمل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-4-gloss.mp3",
+   "text": "فريق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-5-gloss.mp3",
+   "text": "اجتماع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-6-gloss.mp3",
+   "text": "مدخل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-7-gloss.mp3",
+   "text": "بطاقة تعريف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-8-gloss.mp3",
+   "text": "زائر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-9-gloss.mp3",
+   "text": "عميل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-10-gloss.mp3",
+   "text": "الطاقم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-11-gloss.mp3",
+   "text": "مسرور",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-12-gloss.mp3",
+   "text": "يُقدّم شخصًا لآخر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-13-gloss.mp3",
+   "text": "بالتأكيد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-14-gloss.mp3",
+   "text": "معروف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-15-gloss.mp3",
+   "text": "نموذج",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-16-gloss.mp3",
+   "text": "مستند",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-17-gloss.mp3",
+   "text": "توقيع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-18-gloss.mp3",
+   "text": "يوقّع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-19-gloss.mp3",
+   "text": "طابعة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-20-gloss.mp3",
+   "text": "بريد إلكتروني",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-21-gloss.mp3",
+   "text": "يعيد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-22-gloss.mp3",
+   "text": "ببطء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-23-gloss.mp3",
+   "text": "يستعير",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-24-gloss.mp3",
+   "text": "يُقرض",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-25-gloss.mp3",
+   "text": "يشرح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-26-gloss.mp3",
+   "text": "يفهم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-27-gloss.mp3",
+   "text": "يعني",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-28-gloss.mp3",
+   "text": "يتهجّى",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-29-gloss.mp3",
+   "text": "يسمع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-30-gloss.mp3",
+   "text": "آخر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-31-gloss.mp3",
+   "text": "نفسي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-32-gloss.mp3",
+   "text": "نفسك",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-33-gloss.mp3",
+   "text": "يقلق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-34-gloss.mp3",
+   "text": "خطأ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-35-gloss.mp3",
+   "text": "هادئ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-36-gloss.mp3",
+   "text": "مرتفع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-37-gloss.mp3",
+   "text": "مشغول",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-38-gloss.mp3",
+   "text": "متفرّغ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-39-gloss.mp3",
+   "text": "مبكّر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-40-gloss.mp3",
+   "text": "استراحة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-41-gloss.mp3",
+   "text": "نسخة مصوّرة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-42-gloss.mp3",
+   "text": "الاستقبال",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-43-gloss.mp3",
+   "text": "يلاحظ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U1G-44-gloss.mp3",
+   "text": "واضح",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/A2U1S-1-sentence.mp3",
+   "text": "Are you our new colleague?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-2-sentence.mp3",
+   "text": "Could I speak to the manager, please?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-3-sentence.mp3",
+   "text": "My boss is in a meeting now.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-4-sentence.mp3",
+   "text": "Our team has five people.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-5-sentence.mp3",
+   "text": "The meeting starts at ten.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-6-sentence.mp3",
+   "text": "The entrance is next to the lift.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-7-sentence.mp3",
+   "text": "Could I have my badge, please?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-8-sentence.mp3",
+   "text": "A visitor is waiting at the entrance.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-9-sentence.mp3",
+   "text": "The customer is waiting for an answer.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-10-sentence.mp3",
+   "text": "The staff have a meeting every Monday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-11-sentence.mp3",
+   "text": "I'm glad to meet you.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-12-sentence.mp3",
+   "text": "Could you introduce me to the team?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-13-sentence.mp3",
+   "text": "Sure, no problem at all.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-14-sentence.mp3",
+   "text": "Could you do me a favour?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-15-sentence.mp3",
+   "text": "Could you help me with this form?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-16-sentence.mp3",
+   "text": "I have the document on my phone.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-17-sentence.mp3",
+   "text": "Could I have your signature here?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-18-sentence.mp3",
+   "text": "Please sign here.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-19-sentence.mp3",
+   "text": "The printer is not working today.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-20-sentence.mp3",
+   "text": "I sent you an email this morning.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-21-sentence.mp3",
+   "text": "Could you repeat that, please?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-22-sentence.mp3",
+   "text": "Could you speak slowly, please?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-23-sentence.mp3",
+   "text": "Could I borrow your pen?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-24-sentence.mp3",
+   "text": "Could you lend me your phone?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-25-sentence.mp3",
+   "text": "Could you explain that again?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-26-sentence.mp3",
+   "text": "I don't understand this word.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-27-sentence.mp3",
+   "text": "What does this word mean?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-28-sentence.mp3",
+   "text": "How do you spell your name?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-29-sentence.mp3",
+   "text": "I can't hear you well.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-30-sentence.mp3",
+   "text": "Anything else?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-31-sentence.mp3",
+   "text": "I introduced myself to the staff this morning.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-32-sentence.mp3",
+   "text": "Please help yourself to coffee.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-33-sentence.mp3",
+   "text": "Don't worry about it.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-34-sentence.mp3",
+   "text": "Sorry, that was my mistake.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-35-sentence.mp3",
+   "text": "The office is quiet in the morning.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-36-sentence.mp3",
+   "text": "The music is too loud.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-37-sentence.mp3",
+   "text": "I'm busy this morning.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-38-sentence.mp3",
+   "text": "Are you free after lunch?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-39-sentence.mp3",
+   "text": "I came early on my first day.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-40-sentence.mp3",
+   "text": "We have a break at eleven.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-41-sentence.mp3",
+   "text": "Could I have a photocopy, please?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-42-sentence.mp3",
+   "text": "Reception is on the ground floor.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-43-sentence.mp3",
+   "text": "I didn't notice the sign.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U1S-44-sentence.mp3",
+   "text": "Is that clear?",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": []
+}

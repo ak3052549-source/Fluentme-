@@ -1,0 +1,978 @@
+{
+ "unit": "A2U7",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/A2U7-1-slow.mp3",
+   "text": "while",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-1-natural.mp3",
+   "text": "while",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-2-slow.mp3",
+   "text": "during",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-2-natural.mp3",
+   "text": "during",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-3-slow.mp3",
+   "text": "suddenly",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-3-natural.mp3",
+   "text": "suddenly",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-4-slow.mp3",
+   "text": "happen",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-4-natural.mp3",
+   "text": "happen",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-5-slow.mp3",
+   "text": "ago",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-5-natural.mp3",
+   "text": "ago",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-6-slow.mp3",
+   "text": "almost",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-6-natural.mp3",
+   "text": "almost",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-7-slow.mp3",
+   "text": "nearly",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-7-natural.mp3",
+   "text": "nearly",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-8-slow.mp3",
+   "text": "alone",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-8-natural.mp3",
+   "text": "alone",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-9-slow.mp3",
+   "text": "instead",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-9-natural.mp3",
+   "text": "instead",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-10-slow.mp3",
+   "text": "lucky",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-10-natural.mp3",
+   "text": "lucky",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-11-slow.mp3",
+   "text": "midnight",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-11-natural.mp3",
+   "text": "midnight",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-12-slow.mp3",
+   "text": "whole",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-12-natural.mp3",
+   "text": "whole",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-13-slow.mp3",
+   "text": "leak",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-13-natural.mp3",
+   "text": "leak",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-14-slow.mp3",
+   "text": "tap",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-14-natural.mp3",
+   "text": "tap",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-15-slow.mp3",
+   "text": "flood",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-15-natural.mp3",
+   "text": "flood",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-16-slow.mp3",
+   "text": "wet",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-16-natural.mp3",
+   "text": "wet",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-17-slow.mp3",
+   "text": "dry",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-17-natural.mp3",
+   "text": "dry",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-18-slow.mp3",
+   "text": "repair",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-18-natural.mp3",
+   "text": "repair",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-19-slow.mp3",
+   "text": "switch",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-19-natural.mp3",
+   "text": "switch",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-20-slow.mp3",
+   "text": "power",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-20-natural.mp3",
+   "text": "power",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-21-slow.mp3",
+   "text": "electricity",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-21-natural.mp3",
+   "text": "electricity",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-22-slow.mp3",
+   "text": "cut",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-22-natural.mp3",
+   "text": "cut",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-23-slow.mp3",
+   "text": "torch",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-23-natural.mp3",
+   "text": "torch",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-24-slow.mp3",
+   "text": "candle",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-24-natural.mp3",
+   "text": "candle",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-25-slow.mp3",
+   "text": "asleep",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-25-natural.mp3",
+   "text": "asleep",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-26-slow.mp3",
+   "text": "awake",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-26-natural.mp3",
+   "text": "awake",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-27-slow.mp3",
+   "text": "dream",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-27-natural.mp3",
+   "text": "dream",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-28-slow.mp3",
+   "text": "ring",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-28-natural.mp3",
+   "text": "ring",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-29-slow.mp3",
+   "text": "knock",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-29-natural.mp3",
+   "text": "knock",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-30-slow.mp3",
+   "text": "doorbell",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-30-natural.mp3",
+   "text": "doorbell",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-31-slow.mp3",
+   "text": "noise",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-31-natural.mp3",
+   "text": "noise",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-32-slow.mp3",
+   "text": "shout",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-32-natural.mp3",
+   "text": "shout",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-33-slow.mp3",
+   "text": "laugh",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-33-natural.mp3",
+   "text": "laugh",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-34-slow.mp3",
+   "text": "cry",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-34-natural.mp3",
+   "text": "cry",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-35-slow.mp3",
+   "text": "fall",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-35-natural.mp3",
+   "text": "fall",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-36-slow.mp3",
+   "text": "burn",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-36-natural.mp3",
+   "text": "burn",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-37-slow.mp3",
+   "text": "spill",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-37-natural.mp3",
+   "text": "spill",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-38-slow.mp3",
+   "text": "catch",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-38-natural.mp3",
+   "text": "catch",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-39-slow.mp3",
+   "text": "lock",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-39-natural.mp3",
+   "text": "lock",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-40-slow.mp3",
+   "text": "storm",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-40-natural.mp3",
+   "text": "storm",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-41-slow.mp3",
+   "text": "wind",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-41-natural.mp3",
+   "text": "wind",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-42-slow.mp3",
+   "text": "umbrella",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-42-natural.mp3",
+   "text": "umbrella",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-43-slow.mp3",
+   "text": "neighbour",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-43-natural.mp3",
+   "text": "neighbour",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U7-44-slow.mp3",
+   "text": "accident",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U7-44-natural.mp3",
+   "text": "accident",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/A2U7G-1-gloss.mp3",
+   "text": "بينما",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-2-gloss.mp3",
+   "text": "خلال",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-3-gloss.mp3",
+   "text": "فجأة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-4-gloss.mp3",
+   "text": "يحدث",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-5-gloss.mp3",
+   "text": "قبل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-6-gloss.mp3",
+   "text": "تقريبًا",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-7-gloss.mp3",
+   "text": "يكاد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-8-gloss.mp3",
+   "text": "وحدك",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-9-gloss.mp3",
+   "text": "بدلًا من ذلك",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-10-gloss.mp3",
+   "text": "محظوظ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-11-gloss.mp3",
+   "text": "منتصف الليل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-12-gloss.mp3",
+   "text": "كامل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-13-gloss.mp3",
+   "text": "تسريب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-14-gloss.mp3",
+   "text": "صنبور",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-15-gloss.mp3",
+   "text": "فيضان",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-16-gloss.mp3",
+   "text": "مبلل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-17-gloss.mp3",
+   "text": "جاف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-18-gloss.mp3",
+   "text": "يُصلح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-19-gloss.mp3",
+   "text": "يُطفئ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-20-gloss.mp3",
+   "text": "كهرباء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-21-gloss.mp3",
+   "text": "تيار الكهرباء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-22-gloss.mp3",
+   "text": "يقطع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-23-gloss.mp3",
+   "text": "مصباح يدوي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-24-gloss.mp3",
+   "text": "شمعة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-25-gloss.mp3",
+   "text": "نائم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-26-gloss.mp3",
+   "text": "مستيقظ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-27-gloss.mp3",
+   "text": "يحلم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-28-gloss.mp3",
+   "text": "يرن",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-29-gloss.mp3",
+   "text": "يقرع الباب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-30-gloss.mp3",
+   "text": "جرس الباب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-31-gloss.mp3",
+   "text": "ضوضاء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-32-gloss.mp3",
+   "text": "يصيح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-33-gloss.mp3",
+   "text": "يضحك",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-34-gloss.mp3",
+   "text": "يبكي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-35-gloss.mp3",
+   "text": "يسقط",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-36-gloss.mp3",
+   "text": "يحرق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-37-gloss.mp3",
+   "text": "يُريق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-38-gloss.mp3",
+   "text": "يلحق بـ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-39-gloss.mp3",
+   "text": "يقفل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-40-gloss.mp3",
+   "text": "عاصفة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-41-gloss.mp3",
+   "text": "ريح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-42-gloss.mp3",
+   "text": "مظلة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-43-gloss.mp3",
+   "text": "جار",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U7G-44-gloss.mp3",
+   "text": "حادث",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/A2U7S-1-sentence.mp3",
+   "text": "I was cooking while the radio was on.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-2-sentence.mp3",
+   "text": "I slept during the storm.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-3-sentence.mp3",
+   "text": "Suddenly the lights went off.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-4-sentence.mp3",
+   "text": "What happened last night?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-5-sentence.mp3",
+   "text": "The storm finished an hour ago.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-6-sentence.mp3",
+   "text": "I was almost asleep.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-7-sentence.mp3",
+   "text": "I nearly fell on the wet floor.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-8-sentence.mp3",
+   "text": "I was alone at home.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-9-sentence.mp3",
+   "text": "I walked to work instead.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-10-sentence.mp3",
+   "text": "You were lucky he came.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-11-sentence.mp3",
+   "text": "He came at midnight.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-12-sentence.mp3",
+   "text": "He worked for a whole hour.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-13-sentence.mp3",
+   "text": "There is a leak under the tap.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-14-sentence.mp3",
+   "text": "Please turn off the tap.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-15-sentence.mp3",
+   "text": "We had a small flood in the kitchen.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-16-sentence.mp3",
+   "text": "The floor is wet.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-17-sentence.mp3",
+   "text": "Now the tap is dry.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-18-sentence.mp3",
+   "text": "Did he repair the leak?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-19-sentence.mp3",
+   "text": "I switched off the electricity.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-20-sentence.mp3",
+   "text": "The power went off at eight.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-21-sentence.mp3",
+   "text": "Water and electricity are dangerous together.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-22-sentence.mp3",
+   "text": "They cut the electricity at eight.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-23-sentence.mp3",
+   "text": "My torch was in the car.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-24-sentence.mp3",
+   "text": "I lit a candle.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-25-sentence.mp3",
+   "text": "I was almost asleep on the chair.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-26-sentence.mp3",
+   "text": "I was awake until two.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-27-sentence.mp3",
+   "text": "I dreamt about water all night.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-28-sentence.mp3",
+   "text": "The phone rang while I was cooking.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-29-sentence.mp3",
+   "text": "Someone knocked at the door.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-30-sentence.mp3",
+   "text": "The doorbell rang at midnight.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-31-sentence.mp3",
+   "text": "I could not hear her over the noise.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-32-sentence.mp3",
+   "text": "She was shouting on the phone.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-33-sentence.mp3",
+   "text": "The children were laughing outside.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-34-sentence.mp3",
+   "text": "My daughter was crying about the water.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-35-sentence.mp3",
+   "text": "I nearly fell on the wet floor.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-36-sentence.mp3",
+   "text": "Be careful not to burn your hand.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-37-sentence.mp3",
+   "text": "I spilled water on the floor.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-38-sentence.mp3",
+   "text": "I did not catch the bus this morning.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-39-sentence.mp3",
+   "text": "I locked the door.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-40-sentence.mp3",
+   "text": "The storm woke me up.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-41-sentence.mp3",
+   "text": "The wind was very strong.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-42-sentence.mp3",
+   "text": "My umbrella is broken.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-43-sentence.mp3",
+   "text": "My neighbour called me.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U7S-44-sentence.mp3",
+   "text": "Was it an accident?",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": []
+}

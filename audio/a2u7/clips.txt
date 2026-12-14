@@ -1,0 +1,185 @@
+# A2U7 clip list
+
+## words, slow then natural (voice Charon), 88 files
+public/wordaudio/A2U7-1-slow.mp3	while
+public/wordaudio/A2U7-1-natural.mp3	while
+public/wordaudio/A2U7-2-slow.mp3	during
+public/wordaudio/A2U7-2-natural.mp3	during
+public/wordaudio/A2U7-3-slow.mp3	suddenly
+public/wordaudio/A2U7-3-natural.mp3	suddenly
+public/wordaudio/A2U7-4-slow.mp3	happen
+public/wordaudio/A2U7-4-natural.mp3	happen
+public/wordaudio/A2U7-5-slow.mp3	ago
+public/wordaudio/A2U7-5-natural.mp3	ago
+public/wordaudio/A2U7-6-slow.mp3	almost
+public/wordaudio/A2U7-6-natural.mp3	almost
+public/wordaudio/A2U7-7-slow.mp3	nearly
+public/wordaudio/A2U7-7-natural.mp3	nearly
+public/wordaudio/A2U7-8-slow.mp3	alone
+public/wordaudio/A2U7-8-natural.mp3	alone
+public/wordaudio/A2U7-9-slow.mp3	instead
+public/wordaudio/A2U7-9-natural.mp3	instead
+public/wordaudio/A2U7-10-slow.mp3	lucky
+public/wordaudio/A2U7-10-natural.mp3	lucky
+public/wordaudio/A2U7-11-slow.mp3	midnight
+public/wordaudio/A2U7-11-natural.mp3	midnight
+public/wordaudio/A2U7-12-slow.mp3	whole
+public/wordaudio/A2U7-12-natural.mp3	whole
+public/wordaudio/A2U7-13-slow.mp3	leak
+public/wordaudio/A2U7-13-natural.mp3	leak
+public/wordaudio/A2U7-14-slow.mp3	tap
+public/wordaudio/A2U7-14-natural.mp3	tap
+public/wordaudio/A2U7-15-slow.mp3	flood
+public/wordaudio/A2U7-15-natural.mp3	flood
+public/wordaudio/A2U7-16-slow.mp3	wet
+public/wordaudio/A2U7-16-natural.mp3	wet
+public/wordaudio/A2U7-17-slow.mp3	dry
+public/wordaudio/A2U7-17-natural.mp3	dry
+public/wordaudio/A2U7-18-slow.mp3	repair
+public/wordaudio/A2U7-18-natural.mp3	repair
+public/wordaudio/A2U7-19-slow.mp3	switch
+public/wordaudio/A2U7-19-natural.mp3	switch
+public/wordaudio/A2U7-20-slow.mp3	power
+public/wordaudio/A2U7-20-natural.mp3	power
+public/wordaudio/A2U7-21-slow.mp3	electricity
+public/wordaudio/A2U7-21-natural.mp3	electricity
+public/wordaudio/A2U7-22-slow.mp3	cut
+public/wordaudio/A2U7-22-natural.mp3	cut
+public/wordaudio/A2U7-23-slow.mp3	torch
+public/wordaudio/A2U7-23-natural.mp3	torch
+public/wordaudio/A2U7-24-slow.mp3	candle
+public/wordaudio/A2U7-24-natural.mp3	candle
+public/wordaudio/A2U7-25-slow.mp3	asleep
+public/wordaudio/A2U7-25-natural.mp3	asleep
+public/wordaudio/A2U7-26-slow.mp3	awake
+public/wordaudio/A2U7-26-natural.mp3	awake
+public/wordaudio/A2U7-27-slow.mp3	dream
+public/wordaudio/A2U7-27-natural.mp3	dream
+public/wordaudio/A2U7-28-slow.mp3	ring
+public/wordaudio/A2U7-28-natural.mp3	ring
+public/wordaudio/A2U7-29-slow.mp3	knock
+public/wordaudio/A2U7-29-natural.mp3	knock
+public/wordaudio/A2U7-30-slow.mp3	doorbell
+public/wordaudio/A2U7-30-natural.mp3	doorbell
+public/wordaudio/A2U7-31-slow.mp3	noise
+public/wordaudio/A2U7-31-natural.mp3	noise
+public/wordaudio/A2U7-32-slow.mp3	shout
+public/wordaudio/A2U7-32-natural.mp3	shout
+public/wordaudio/A2U7-33-slow.mp3	laugh
+public/wordaudio/A2U7-33-natural.mp3	laugh
+public/wordaudio/A2U7-34-slow.mp3	cry
+public/wordaudio/A2U7-34-natural.mp3	cry
+public/wordaudio/A2U7-35-slow.mp3	fall
+public/wordaudio/A2U7-35-natural.mp3	fall
+public/wordaudio/A2U7-36-slow.mp3	burn
+public/wordaudio/A2U7-36-natural.mp3	burn
+public/wordaudio/A2U7-37-slow.mp3	spill
+public/wordaudio/A2U7-37-natural.mp3	spill
+public/wordaudio/A2U7-38-slow.mp3	catch
+public/wordaudio/A2U7-38-natural.mp3	catch
+public/wordaudio/A2U7-39-slow.mp3	lock
+public/wordaudio/A2U7-39-natural.mp3	lock
+public/wordaudio/A2U7-40-slow.mp3	storm
+public/wordaudio/A2U7-40-natural.mp3	storm
+public/wordaudio/A2U7-41-slow.mp3	wind
+public/wordaudio/A2U7-41-natural.mp3	wind
+public/wordaudio/A2U7-42-slow.mp3	umbrella
+public/wordaudio/A2U7-42-natural.mp3	umbrella
+public/wordaudio/A2U7-43-slow.mp3	neighbour
+public/wordaudio/A2U7-43-natural.mp3	neighbour
+public/wordaudio/A2U7-44-slow.mp3	accident
+public/wordaudio/A2U7-44-natural.mp3	accident
+
+## glosses (voice Orus), 44
+public/wordaudio/A2U7G-1-gloss.mp3	بينما
+public/wordaudio/A2U7G-2-gloss.mp3	خلال
+public/wordaudio/A2U7G-3-gloss.mp3	فجأة
+public/wordaudio/A2U7G-4-gloss.mp3	يحدث
+public/wordaudio/A2U7G-5-gloss.mp3	قبل
+public/wordaudio/A2U7G-6-gloss.mp3	تقريبًا
+public/wordaudio/A2U7G-7-gloss.mp3	يكاد
+public/wordaudio/A2U7G-8-gloss.mp3	وحدك
+public/wordaudio/A2U7G-9-gloss.mp3	بدلًا من ذلك
+public/wordaudio/A2U7G-10-gloss.mp3	محظوظ
+public/wordaudio/A2U7G-11-gloss.mp3	منتصف الليل
+public/wordaudio/A2U7G-12-gloss.mp3	كامل
+public/wordaudio/A2U7G-13-gloss.mp3	تسريب
+public/wordaudio/A2U7G-14-gloss.mp3	صنبور
+public/wordaudio/A2U7G-15-gloss.mp3	فيضان
+public/wordaudio/A2U7G-16-gloss.mp3	مبلل
+public/wordaudio/A2U7G-17-gloss.mp3	جاف
+public/wordaudio/A2U7G-18-gloss.mp3	يُصلح
+public/wordaudio/A2U7G-19-gloss.mp3	يُطفئ
+public/wordaudio/A2U7G-20-gloss.mp3	كهرباء
+public/wordaudio/A2U7G-21-gloss.mp3	تيار الكهرباء
+public/wordaudio/A2U7G-22-gloss.mp3	يقطع
+public/wordaudio/A2U7G-23-gloss.mp3	مصباح يدوي
+public/wordaudio/A2U7G-24-gloss.mp3	شمعة
+public/wordaudio/A2U7G-25-gloss.mp3	نائم
+public/wordaudio/A2U7G-26-gloss.mp3	مستيقظ
+public/wordaudio/A2U7G-27-gloss.mp3	يحلم
+public/wordaudio/A2U7G-28-gloss.mp3	يرن
+public/wordaudio/A2U7G-29-gloss.mp3	يقرع الباب
+public/wordaudio/A2U7G-30-gloss.mp3	جرس الباب
+public/wordaudio/A2U7G-31-gloss.mp3	ضوضاء
+public/wordaudio/A2U7G-32-gloss.mp3	يصيح
+public/wordaudio/A2U7G-33-gloss.mp3	يضحك
+public/wordaudio/A2U7G-34-gloss.mp3	يبكي
+public/wordaudio/A2U7G-35-gloss.mp3	يسقط
+public/wordaudio/A2U7G-36-gloss.mp3	يحرق
+public/wordaudio/A2U7G-37-gloss.mp3	يُريق
+public/wordaudio/A2U7G-38-gloss.mp3	يلحق بـ
+public/wordaudio/A2U7G-39-gloss.mp3	يقفل
+public/wordaudio/A2U7G-40-gloss.mp3	عاصفة
+public/wordaudio/A2U7G-41-gloss.mp3	ريح
+public/wordaudio/A2U7G-42-gloss.mp3	مظلة
+public/wordaudio/A2U7G-43-gloss.mp3	جار
+public/wordaudio/A2U7G-44-gloss.mp3	حادث
+
+## example sentences (voice Charon), 44
+public/wordaudio/A2U7S-1-sentence.mp3	I was cooking while the radio was on.
+public/wordaudio/A2U7S-2-sentence.mp3	I slept during the storm.
+public/wordaudio/A2U7S-3-sentence.mp3	Suddenly the lights went off.
+public/wordaudio/A2U7S-4-sentence.mp3	What happened last night?
+public/wordaudio/A2U7S-5-sentence.mp3	The storm finished an hour ago.
+public/wordaudio/A2U7S-6-sentence.mp3	I was almost asleep.
+public/wordaudio/A2U7S-7-sentence.mp3	I nearly fell on the wet floor.
+public/wordaudio/A2U7S-8-sentence.mp3	I was alone at home.
+public/wordaudio/A2U7S-9-sentence.mp3	I walked to work instead.
+public/wordaudio/A2U7S-10-sentence.mp3	You were lucky he came.
+public/wordaudio/A2U7S-11-sentence.mp3	He came at midnight.
+public/wordaudio/A2U7S-12-sentence.mp3	He worked for a whole hour.
+public/wordaudio/A2U7S-13-sentence.mp3	There is a leak under the tap.
+public/wordaudio/A2U7S-14-sentence.mp3	Please turn off the tap.
+public/wordaudio/A2U7S-15-sentence.mp3	We had a small flood in the kitchen.
+public/wordaudio/A2U7S-16-sentence.mp3	The floor is wet.
+public/wordaudio/A2U7S-17-sentence.mp3	Now the tap is dry.
+public/wordaudio/A2U7S-18-sentence.mp3	Did he repair the leak?
+public/wordaudio/A2U7S-19-sentence.mp3	I switched off the electricity.
+public/wordaudio/A2U7S-20-sentence.mp3	The power went off at eight.
+public/wordaudio/A2U7S-21-sentence.mp3	Water and electricity are dangerous together.
+public/wordaudio/A2U7S-22-sentence.mp3	They cut the electricity at eight.
+public/wordaudio/A2U7S-23-sentence.mp3	My torch was in the car.
+public/wordaudio/A2U7S-24-sentence.mp3	I lit a candle.
+public/wordaudio/A2U7S-25-sentence.mp3	I was almost asleep on the chair.
+public/wordaudio/A2U7S-26-sentence.mp3	I was awake until two.
+public/wordaudio/A2U7S-27-sentence.mp3	I dreamt about water all night.
+public/wordaudio/A2U7S-28-sentence.mp3	The phone rang while I was cooking.
+public/wordaudio/A2U7S-29-sentence.mp3	Someone knocked at the door.
+public/wordaudio/A2U7S-30-sentence.mp3	The doorbell rang at midnight.
+public/wordaudio/A2U7S-31-sentence.mp3	I could not hear her over the noise.
+public/wordaudio/A2U7S-32-sentence.mp3	She was shouting on the phone.
+public/wordaudio/A2U7S-33-sentence.mp3	The children were laughing outside.
+public/wordaudio/A2U7S-34-sentence.mp3	My daughter was crying about the water.
+public/wordaudio/A2U7S-35-sentence.mp3	I nearly fell on the wet floor.
+public/wordaudio/A2U7S-36-sentence.mp3	Be careful not to burn your hand.
+public/wordaudio/A2U7S-37-sentence.mp3	I spilled water on the floor.
+public/wordaudio/A2U7S-38-sentence.mp3	I did not catch the bus this morning.
+public/wordaudio/A2U7S-39-sentence.mp3	I locked the door.
+public/wordaudio/A2U7S-40-sentence.mp3	The storm woke me up.
+public/wordaudio/A2U7S-41-sentence.mp3	The wind was very strong.
+public/wordaudio/A2U7S-42-sentence.mp3	My umbrella is broken.
+public/wordaudio/A2U7S-43-sentence.mp3	My neighbour called me.
+public/wordaudio/A2U7S-44-sentence.mp3	Was it an accident?
+
+## dialogues (two voices, one file each)

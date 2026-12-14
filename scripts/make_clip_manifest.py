@@ -57,7 +57,11 @@ def main():
     unit = sys.argv[1]
     low = unit.lower()
     words = arr(os.path.join(ROOT, 'src/data/%s.ts' % low))
-    dlg = arr(os.path.join(ROOT, 'src/data/%sdialogues.ts' % low))
+    # A1 and A2 keep their dialogues in the shared core file rather than one file
+    # per unit, so the dialogue block is optional: the word, gloss and sentence
+    # clips are what a drill needs, and those come from the unit's own words.
+    dlgpath = os.path.join(ROOT, 'src/data/%sdialogues.ts' % low)
+    dlg = arr(dlgpath) if os.path.exists(dlgpath) else []
     man = {'unit': unit, 'word_clips': [], 'gloss_clips': [], 'sentence_clips': [], 'dialogues': []}
     for w in words:
         n = w['id'].split('-')[1]

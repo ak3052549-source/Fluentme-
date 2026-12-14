@@ -1,0 +1,185 @@
+# A2U1 clip list
+
+## words, slow then natural (voice Charon), 88 files
+public/wordaudio/A2U1-1-slow.mp3	colleague
+public/wordaudio/A2U1-1-natural.mp3	colleague
+public/wordaudio/A2U1-2-slow.mp3	manager
+public/wordaudio/A2U1-2-natural.mp3	manager
+public/wordaudio/A2U1-3-slow.mp3	boss
+public/wordaudio/A2U1-3-natural.mp3	boss
+public/wordaudio/A2U1-4-slow.mp3	team
+public/wordaudio/A2U1-4-natural.mp3	team
+public/wordaudio/A2U1-5-slow.mp3	meeting
+public/wordaudio/A2U1-5-natural.mp3	meeting
+public/wordaudio/A2U1-6-slow.mp3	entrance
+public/wordaudio/A2U1-6-natural.mp3	entrance
+public/wordaudio/A2U1-7-slow.mp3	badge
+public/wordaudio/A2U1-7-natural.mp3	badge
+public/wordaudio/A2U1-8-slow.mp3	visitor
+public/wordaudio/A2U1-8-natural.mp3	visitor
+public/wordaudio/A2U1-9-slow.mp3	customer
+public/wordaudio/A2U1-9-natural.mp3	customer
+public/wordaudio/A2U1-10-slow.mp3	staff
+public/wordaudio/A2U1-10-natural.mp3	staff
+public/wordaudio/A2U1-11-slow.mp3	glad
+public/wordaudio/A2U1-11-natural.mp3	glad
+public/wordaudio/A2U1-12-slow.mp3	introduce
+public/wordaudio/A2U1-12-natural.mp3	introduce
+public/wordaudio/A2U1-13-slow.mp3	sure
+public/wordaudio/A2U1-13-natural.mp3	sure
+public/wordaudio/A2U1-14-slow.mp3	favour
+public/wordaudio/A2U1-14-natural.mp3	favour
+public/wordaudio/A2U1-15-slow.mp3	form
+public/wordaudio/A2U1-15-natural.mp3	form
+public/wordaudio/A2U1-16-slow.mp3	document
+public/wordaudio/A2U1-16-natural.mp3	document
+public/wordaudio/A2U1-17-slow.mp3	signature
+public/wordaudio/A2U1-17-natural.mp3	signature
+public/wordaudio/A2U1-18-slow.mp3	sign
+public/wordaudio/A2U1-18-natural.mp3	sign
+public/wordaudio/A2U1-19-slow.mp3	printer
+public/wordaudio/A2U1-19-natural.mp3	printer
+public/wordaudio/A2U1-20-slow.mp3	email
+public/wordaudio/A2U1-20-natural.mp3	email
+public/wordaudio/A2U1-21-slow.mp3	repeat
+public/wordaudio/A2U1-21-natural.mp3	repeat
+public/wordaudio/A2U1-22-slow.mp3	slowly
+public/wordaudio/A2U1-22-natural.mp3	slowly
+public/wordaudio/A2U1-23-slow.mp3	borrow
+public/wordaudio/A2U1-23-natural.mp3	borrow
+public/wordaudio/A2U1-24-slow.mp3	lend
+public/wordaudio/A2U1-24-natural.mp3	lend
+public/wordaudio/A2U1-25-slow.mp3	explain
+public/wordaudio/A2U1-25-natural.mp3	explain
+public/wordaudio/A2U1-26-slow.mp3	understand
+public/wordaudio/A2U1-26-natural.mp3	understand
+public/wordaudio/A2U1-27-slow.mp3	mean
+public/wordaudio/A2U1-27-natural.mp3	mean
+public/wordaudio/A2U1-28-slow.mp3	spell
+public/wordaudio/A2U1-28-natural.mp3	spell
+public/wordaudio/A2U1-29-slow.mp3	hear
+public/wordaudio/A2U1-29-natural.mp3	hear
+public/wordaudio/A2U1-30-slow.mp3	else
+public/wordaudio/A2U1-30-natural.mp3	else
+public/wordaudio/A2U1-31-slow.mp3	myself
+public/wordaudio/A2U1-31-natural.mp3	myself
+public/wordaudio/A2U1-32-slow.mp3	yourself
+public/wordaudio/A2U1-32-natural.mp3	yourself
+public/wordaudio/A2U1-33-slow.mp3	worry
+public/wordaudio/A2U1-33-natural.mp3	worry
+public/wordaudio/A2U1-34-slow.mp3	mistake
+public/wordaudio/A2U1-34-natural.mp3	mistake
+public/wordaudio/A2U1-35-slow.mp3	quiet
+public/wordaudio/A2U1-35-natural.mp3	quiet
+public/wordaudio/A2U1-36-slow.mp3	loud
+public/wordaudio/A2U1-36-natural.mp3	loud
+public/wordaudio/A2U1-37-slow.mp3	busy
+public/wordaudio/A2U1-37-natural.mp3	busy
+public/wordaudio/A2U1-38-slow.mp3	free
+public/wordaudio/A2U1-38-natural.mp3	free
+public/wordaudio/A2U1-39-slow.mp3	early
+public/wordaudio/A2U1-39-natural.mp3	early
+public/wordaudio/A2U1-40-slow.mp3	break
+public/wordaudio/A2U1-40-natural.mp3	break
+public/wordaudio/A2U1-41-slow.mp3	photocopy
+public/wordaudio/A2U1-41-natural.mp3	photocopy
+public/wordaudio/A2U1-42-slow.mp3	reception
+public/wordaudio/A2U1-42-natural.mp3	reception
+public/wordaudio/A2U1-43-slow.mp3	notice
+public/wordaudio/A2U1-43-natural.mp3	notice
+public/wordaudio/A2U1-44-slow.mp3	clear
+public/wordaudio/A2U1-44-natural.mp3	clear
+
+## glosses (voice Orus), 44
+public/wordaudio/A2U1G-1-gloss.mp3	زميل في العمل
+public/wordaudio/A2U1G-2-gloss.mp3	مدير
+public/wordaudio/A2U1G-3-gloss.mp3	رئيس في العمل
+public/wordaudio/A2U1G-4-gloss.mp3	فريق
+public/wordaudio/A2U1G-5-gloss.mp3	اجتماع
+public/wordaudio/A2U1G-6-gloss.mp3	مدخل
+public/wordaudio/A2U1G-7-gloss.mp3	بطاقة تعريف
+public/wordaudio/A2U1G-8-gloss.mp3	زائر
+public/wordaudio/A2U1G-9-gloss.mp3	عميل
+public/wordaudio/A2U1G-10-gloss.mp3	الطاقم
+public/wordaudio/A2U1G-11-gloss.mp3	مسرور
+public/wordaudio/A2U1G-12-gloss.mp3	يُقدّم شخصًا لآخر
+public/wordaudio/A2U1G-13-gloss.mp3	بالتأكيد
+public/wordaudio/A2U1G-14-gloss.mp3	معروف
+public/wordaudio/A2U1G-15-gloss.mp3	نموذج
+public/wordaudio/A2U1G-16-gloss.mp3	مستند
+public/wordaudio/A2U1G-17-gloss.mp3	توقيع
+public/wordaudio/A2U1G-18-gloss.mp3	يوقّع
+public/wordaudio/A2U1G-19-gloss.mp3	طابعة
+public/wordaudio/A2U1G-20-gloss.mp3	بريد إلكتروني
+public/wordaudio/A2U1G-21-gloss.mp3	يعيد
+public/wordaudio/A2U1G-22-gloss.mp3	ببطء
+public/wordaudio/A2U1G-23-gloss.mp3	يستعير
+public/wordaudio/A2U1G-24-gloss.mp3	يُقرض
+public/wordaudio/A2U1G-25-gloss.mp3	يشرح
+public/wordaudio/A2U1G-26-gloss.mp3	يفهم
+public/wordaudio/A2U1G-27-gloss.mp3	يعني
+public/wordaudio/A2U1G-28-gloss.mp3	يتهجّى
+public/wordaudio/A2U1G-29-gloss.mp3	يسمع
+public/wordaudio/A2U1G-30-gloss.mp3	آخر
+public/wordaudio/A2U1G-31-gloss.mp3	نفسي
+public/wordaudio/A2U1G-32-gloss.mp3	نفسك
+public/wordaudio/A2U1G-33-gloss.mp3	يقلق
+public/wordaudio/A2U1G-34-gloss.mp3	خطأ
+public/wordaudio/A2U1G-35-gloss.mp3	هادئ
+public/wordaudio/A2U1G-36-gloss.mp3	مرتفع
+public/wordaudio/A2U1G-37-gloss.mp3	مشغول
+public/wordaudio/A2U1G-38-gloss.mp3	متفرّغ
+public/wordaudio/A2U1G-39-gloss.mp3	مبكّر
+public/wordaudio/A2U1G-40-gloss.mp3	استراحة
+public/wordaudio/A2U1G-41-gloss.mp3	نسخة مصوّرة
+public/wordaudio/A2U1G-42-gloss.mp3	الاستقبال
+public/wordaudio/A2U1G-43-gloss.mp3	يلاحظ
+public/wordaudio/A2U1G-44-gloss.mp3	واضح
+
+## example sentences (voice Charon), 44
+public/wordaudio/A2U1S-1-sentence.mp3	Are you our new colleague?
+public/wordaudio/A2U1S-2-sentence.mp3	Could I speak to the manager, please?
+public/wordaudio/A2U1S-3-sentence.mp3	My boss is in a meeting now.
+public/wordaudio/A2U1S-4-sentence.mp3	Our team has five people.
+public/wordaudio/A2U1S-5-sentence.mp3	The meeting starts at ten.
+public/wordaudio/A2U1S-6-sentence.mp3	The entrance is next to the lift.
+public/wordaudio/A2U1S-7-sentence.mp3	Could I have my badge, please?
+public/wordaudio/A2U1S-8-sentence.mp3	A visitor is waiting at the entrance.
+public/wordaudio/A2U1S-9-sentence.mp3	The customer is waiting for an answer.
+public/wordaudio/A2U1S-10-sentence.mp3	The staff have a meeting every Monday.
+public/wordaudio/A2U1S-11-sentence.mp3	I'm glad to meet you.
+public/wordaudio/A2U1S-12-sentence.mp3	Could you introduce me to the team?
+public/wordaudio/A2U1S-13-sentence.mp3	Sure, no problem at all.
+public/wordaudio/A2U1S-14-sentence.mp3	Could you do me a favour?
+public/wordaudio/A2U1S-15-sentence.mp3	Could you help me with this form?
+public/wordaudio/A2U1S-16-sentence.mp3	I have the document on my phone.
+public/wordaudio/A2U1S-17-sentence.mp3	Could I have your signature here?
+public/wordaudio/A2U1S-18-sentence.mp3	Please sign here.
+public/wordaudio/A2U1S-19-sentence.mp3	The printer is not working today.
+public/wordaudio/A2U1S-20-sentence.mp3	I sent you an email this morning.
+public/wordaudio/A2U1S-21-sentence.mp3	Could you repeat that, please?
+public/wordaudio/A2U1S-22-sentence.mp3	Could you speak slowly, please?
+public/wordaudio/A2U1S-23-sentence.mp3	Could I borrow your pen?
+public/wordaudio/A2U1S-24-sentence.mp3	Could you lend me your phone?
+public/wordaudio/A2U1S-25-sentence.mp3	Could you explain that again?
+public/wordaudio/A2U1S-26-sentence.mp3	I don't understand this word.
+public/wordaudio/A2U1S-27-sentence.mp3	What does this word mean?
+public/wordaudio/A2U1S-28-sentence.mp3	How do you spell your name?
+public/wordaudio/A2U1S-29-sentence.mp3	I can't hear you well.
+public/wordaudio/A2U1S-30-sentence.mp3	Anything else?
+public/wordaudio/A2U1S-31-sentence.mp3	I introduced myself to the staff this morning.
+public/wordaudio/A2U1S-32-sentence.mp3	Please help yourself to coffee.
+public/wordaudio/A2U1S-33-sentence.mp3	Don't worry about it.
+public/wordaudio/A2U1S-34-sentence.mp3	Sorry, that was my mistake.
+public/wordaudio/A2U1S-35-sentence.mp3	The office is quiet in the morning.
+public/wordaudio/A2U1S-36-sentence.mp3	The music is too loud.
+public/wordaudio/A2U1S-37-sentence.mp3	I'm busy this morning.
+public/wordaudio/A2U1S-38-sentence.mp3	Are you free after lunch?
+public/wordaudio/A2U1S-39-sentence.mp3	I came early on my first day.
+public/wordaudio/A2U1S-40-sentence.mp3	We have a break at eleven.
+public/wordaudio/A2U1S-41-sentence.mp3	Could I have a photocopy, please?
+public/wordaudio/A2U1S-42-sentence.mp3	Reception is on the ground floor.
+public/wordaudio/A2U1S-43-sentence.mp3	I didn't notice the sign.
+public/wordaudio/A2U1S-44-sentence.mp3	Is that clear?
+
+## dialogues (two voices, one file each)
