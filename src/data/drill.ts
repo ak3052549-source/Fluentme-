@@ -626,6 +626,47 @@ export const DRILL: Record<string, DrillUnit> = {
             { i: 44, id: "A2U8-44", start: 414.69 },
         ],
     },
+B1U1: {
+        duration: 422.03,
+        entries: [
+            { i: 1, id: "B1U1-1", start: 0.0 },
+            { i: 2, id: "B1U1-2", start: 12.07 },
+            { i: 3, id: "B1U1-3", start: 24.96 },
+            { i: 4, id: "B1U1-4", start: 37.6 },
+            { i: 5, id: "B1U1-5", start: 49.53 },
+            { i: 6, id: "B1U1-6", start: 61.43 },
+            { i: 7, id: "B1U1-7", start: 71.89 },
+            { i: 8, id: "B1U1-8", start: 83.65 },
+            { i: 9, id: "B1U1-9", start: 95.23 },
+            { i: 10, id: "B1U1-10", start: 106.4 },
+            { i: 11, id: "B1U1-11", start: 118.8 },
+            { i: 12, id: "B1U1-12", start: 131.72 },
+            { i: 13, id: "B1U1-13", start: 142.61 },
+            { i: 14, id: "B1U1-14", start: 155.01 },
+            { i: 15, id: "B1U1-15", start: 166.98 },
+            { i: 16, id: "B1U1-16", start: 180.69 },
+            { i: 17, id: "B1U1-17", start: 191.81 },
+            { i: 18, id: "B1U1-18", start: 203.33 },
+            { i: 19, id: "B1U1-19", start: 213.35 },
+            { i: 20, id: "B1U1-20", start: 225.12 },
+            { i: 21, id: "B1U1-21", start: 236.27 },
+            { i: 22, id: "B1U1-22", start: 248.77 },
+            { i: 23, id: "B1U1-23", start: 259.4 },
+            { i: 24, id: "B1U1-24", start: 271.08 },
+            { i: 25, id: "B1U1-25", start: 283.39 },
+            { i: 26, id: "B1U1-26", start: 294.03 },
+            { i: 27, id: "B1U1-27", start: 307.14 },
+            { i: 28, id: "B1U1-28", start: 319.82 },
+            { i: 29, id: "B1U1-29", start: 332.2 },
+            { i: 30, id: "B1U1-30", start: 343.42 },
+            { i: 31, id: "B1U1-31", start: 354.75 },
+            { i: 32, id: "B1U1-32", start: 366.53 },
+            { i: 33, id: "B1U1-33", start: 378.77 },
+            { i: 34, id: "B1U1-34", start: 390.73 },
+            { i: 35, id: "B1U1-35", start: 402.46 },
+            { i: 36, id: "B1U1-36", start: 413.47 },
+        ],
+    },
 };
 
 export function drillUrl(unit: string): string {
@@ -639,7 +680,7 @@ export type MarathonPart =
 export type MarathonUnit = { unit: string; start: number; duration: number; parts: MarathonPart[] };
 export type Marathon = { duration: number; gap: number; units: MarathonUnit[] };
 
-export const MARATHONS: Record<'A1' | 'A2', Marathon> = {
+export const MARATHONS: Record<'A1' | 'A2' | 'B1', Marathon> = {
     A1: {
         duration: 1841.63,
         gap: 3.0,
@@ -4732,8 +4773,229 @@ export const MARATHONS: Record<'A1' | 'A2', Marathon> = {
             }
         ]
     },
+    B1: {
+        "duration": 725.56,
+        "gap": 3.0,
+        "units": [
+            {
+                "unit": "B1U1",
+                "start": 0.0,
+                "duration": 725.56,
+                "parts": [
+                    {
+                        "kind": "talk",
+                        "dialogue": "D69",
+                        "start": 0.0,
+                        "duration": 103.53,
+                        "lines": []
+                    },
+                    {
+                        "kind": "talk",
+                        "dialogue": "D70",
+                        "start": 106.53,
+                        "duration": 112.61,
+                        "lines": []
+                    },
+                    {
+                        "kind": "talk",
+                        "dialogue": "D71",
+                        "start": 222.14,
+                        "duration": 78.39,
+                        "lines": []
+                    },
+                    {
+                        "kind": "drill",
+                        "start": 303.53,
+                        "duration": 422.03,
+                        "entries": [
+                            {
+                                "i": 1,
+                                "id": "B1U1-1",
+                                "start": 303.53
+                            },
+                            {
+                                "i": 2,
+                                "id": "B1U1-2",
+                                "start": 315.6
+                            },
+                            {
+                                "i": 3,
+                                "id": "B1U1-3",
+                                "start": 328.49
+                            },
+                            {
+                                "i": 4,
+                                "id": "B1U1-4",
+                                "start": 341.13
+                            },
+                            {
+                                "i": 5,
+                                "id": "B1U1-5",
+                                "start": 353.06
+                            },
+                            {
+                                "i": 6,
+                                "id": "B1U1-6",
+                                "start": 364.96
+                            },
+                            {
+                                "i": 7,
+                                "id": "B1U1-7",
+                                "start": 375.42
+                            },
+                            {
+                                "i": 8,
+                                "id": "B1U1-8",
+                                "start": 387.18
+                            },
+                            {
+                                "i": 9,
+                                "id": "B1U1-9",
+                                "start": 398.76
+                            },
+                            {
+                                "i": 10,
+                                "id": "B1U1-10",
+                                "start": 409.93
+                            },
+                            {
+                                "i": 11,
+                                "id": "B1U1-11",
+                                "start": 422.33
+                            },
+                            {
+                                "i": 12,
+                                "id": "B1U1-12",
+                                "start": 435.25
+                            },
+                            {
+                                "i": 13,
+                                "id": "B1U1-13",
+                                "start": 446.14
+                            },
+                            {
+                                "i": 14,
+                                "id": "B1U1-14",
+                                "start": 458.54
+                            },
+                            {
+                                "i": 15,
+                                "id": "B1U1-15",
+                                "start": 470.51
+                            },
+                            {
+                                "i": 16,
+                                "id": "B1U1-16",
+                                "start": 484.22
+                            },
+                            {
+                                "i": 17,
+                                "id": "B1U1-17",
+                                "start": 495.34
+                            },
+                            {
+                                "i": 18,
+                                "id": "B1U1-18",
+                                "start": 506.86
+                            },
+                            {
+                                "i": 19,
+                                "id": "B1U1-19",
+                                "start": 516.88
+                            },
+                            {
+                                "i": 20,
+                                "id": "B1U1-20",
+                                "start": 528.65
+                            },
+                            {
+                                "i": 21,
+                                "id": "B1U1-21",
+                                "start": 539.8
+                            },
+                            {
+                                "i": 22,
+                                "id": "B1U1-22",
+                                "start": 552.3
+                            },
+                            {
+                                "i": 23,
+                                "id": "B1U1-23",
+                                "start": 562.93
+                            },
+                            {
+                                "i": 24,
+                                "id": "B1U1-24",
+                                "start": 574.61
+                            },
+                            {
+                                "i": 25,
+                                "id": "B1U1-25",
+                                "start": 586.92
+                            },
+                            {
+                                "i": 26,
+                                "id": "B1U1-26",
+                                "start": 597.56
+                            },
+                            {
+                                "i": 27,
+                                "id": "B1U1-27",
+                                "start": 610.67
+                            },
+                            {
+                                "i": 28,
+                                "id": "B1U1-28",
+                                "start": 623.35
+                            },
+                            {
+                                "i": 29,
+                                "id": "B1U1-29",
+                                "start": 635.73
+                            },
+                            {
+                                "i": 30,
+                                "id": "B1U1-30",
+                                "start": 646.95
+                            },
+                            {
+                                "i": 31,
+                                "id": "B1U1-31",
+                                "start": 658.28
+                            },
+                            {
+                                "i": 32,
+                                "id": "B1U1-32",
+                                "start": 670.06
+                            },
+                            {
+                                "i": 33,
+                                "id": "B1U1-33",
+                                "start": 682.3
+                            },
+                            {
+                                "i": 34,
+                                "id": "B1U1-34",
+                                "start": 694.26
+                            },
+                            {
+                                "i": 35,
+                                "id": "B1U1-35",
+                                "start": 705.99
+                            },
+                            {
+                                "i": 36,
+                                "id": "B1U1-36",
+                                "start": 717.0
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
 };
 
-export function marathonUrl(level: 'A1' | 'A2'): string {
+export function marathonUrl(level: 'A1' | 'A2' | 'B1'): string {
     return '/drill/marathon-' + level.toLowerCase() + '.mp3';
 }

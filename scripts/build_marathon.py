@@ -71,10 +71,18 @@ def main():
         for did in texts.get(unit, []):
             path = os.path.join(ROOT, 'src/assets/listen/%s.mp3' % did)
             x = pcm(path)
-            timing = json.load(open(os.path.join(ROOT, 'src/assets/listen/%s.json' % did), encoding='utf-8'))
+            # A text whose line timing has not been measured yet still plays:
+            # the part keeps its own duration and simply carries no line marks,
+            # and the run says so rather than inventing times.
+            jpath = os.path.join(ROOT, 'src/assets/listen/%s.json' % did)
+            if os.path.exists(jpath):
+                timing = json.load(open(jpath, encoding='utf-8'))
+                marks = [{'i': l['i'], 'who': l['who'], 'start': round(t + l['start'], 2)} for l in timing['lines']]
+            else:
+                marks = []
+                print('  %s has no line timing: the part carries no line marks' % did)
             u_parts.append({'kind': 'talk', 'dialogue': did, 'start': round(t, 2),
-                            'duration': round(len(x) / SR, 2),
-                            'lines': [{'i': l['i'], 'who': l['who'], 'start': round(t + l['start'], 2)} for l in timing['lines']]})
+                            'duration': round(len(x) / SR, 2), 'lines': marks})
             emit(x)
             emit(gap)
             t += len(x) / SR + GAP

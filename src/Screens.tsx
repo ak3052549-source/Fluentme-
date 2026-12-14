@@ -136,11 +136,15 @@ export function UnitWords({ unitId, onExit, onDrill }: { unitId: string; onExit:
             {(() => {
                 const ret = (RETURNING[unitId] || []).map((r: any) => ({ r, w: wordById(r.id) })).filter((x: any) => x.w);
                 if (!ret.length) return null;
+                // A review reaches back one level at a time, so the heading
+                // names the levels this list actually draws on: an A2 unit's
+                // list is A1 only, a B1 unit's list is A1 and A2 together.
+                const lv = ret.some(({ r }: any) => String(r.id).indexOf('A2') === 0) ? 'A1 و A2' : 'A1';
                 return (
                     <div className="fm-bigcard fm-wordgroup">
-                        <h3 className="fm-h3">كلمات من A1 تعود في هذه الوحدة</h3>
+                        <h3 className="fm-h3">{'كلمات من ' + lv + ' تعود في هذه الوحدة'}</h3>
                         <p className="fm-dim fm-small">
-                            كلمات درستها في A1 وتسمعها مرة أخرى في حوارات هذه الوحدة. اضغط أي كلمة تسمعها من جديد.
+                            {'كلمات درستها في ' + lv + ' وتسمعها مرة أخرى في حوارات هذه الوحدة. اضغط أي كلمة تسمعها من جديد.'}
                         </p>
                         {ret.map(({ r, w }: any) => (
                             <button

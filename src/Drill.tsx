@@ -164,8 +164,8 @@ export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }
 // which half of the unit is playing. In the drill it shows the word; in the
 // conversation there is no single word, so it shows the line and who is
 // speaking, which is the most it can honestly say about a scene.
-export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?: 'A1' | 'A2' }) {
-    const [lvl, setLvl] = useState<'A1' | 'A2'>(level);
+export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?: 'A1' | 'A2' | 'B1' }) {
+    const [lvl, setLvl] = useState<'A1' | 'A2' | 'B1'>(level);
     const MARATHON = MARATHONS[lvl];
     const audio = useRef<HTMLAudioElement | null>(null);
     const [playing, setPlaying] = useState(false);
@@ -226,7 +226,7 @@ export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?:
                 <h2 className="fm-screenh">الماراثون · الوحدة {fmt(ui + 1)} من {fmt(MARATHON.units.length)}</h2>
             </div>
             <div className="fm-grades">
-                {(['A1', 'A2'] as const).map((k) => (
+                {(['A1', 'A2', 'B1'] as const).map((k) => (
                     <button
                         key={k}
                         type="button"
@@ -239,7 +239,7 @@ export function Marathon({ onExit, level = 'A1' }: { onExit: () => void; level?:
                             setPlaying(false);
                         }}
                     >
-                        {k === 'A1' ? 'مستوى A1' : 'مستوى A2'}
+                        {'مستوى ' + k}
                     </button>
                 ))}
             </div>

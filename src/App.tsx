@@ -59,7 +59,7 @@ export function App() {
     const [talkUnit, setTalkUnit] = useState<string | null>(seedView.talkUnit || null);
     const [wordsUnit, setWordsUnit] = useState<string | null>(seedView.wordsUnit || null);
     const [drillUnit, setDrillUnit] = useState<string | null>(seedView.drillUnit || null);
-    const [returnUnit, setReturnUnit] = useState<string | null>(null);
+    const [returnUnit, setReturnUnit] = useState<string | null>(seedView.returnUnit || null);
     const [talkDlg, setTalkDlg] = useState<string | null>(
         seedView.talkUnit ? (UNIT_TEXTS[seedView.talkUnit] || [UNIT_DIALOGUE[seedView.talkUnit]])[0] : null
     );
@@ -314,7 +314,7 @@ export function App() {
                     />
                 )}
                 {screen === 'listening' && <Listening onExit={home} />}
-                {screen === 'marathon' && <Marathon onExit={home} />}
+                {screen === 'marathon' && <Marathon onExit={home} level={seedView.marathon || 'A1'} />}
                 {screen === 'exam' && <ExamScreen onExit={home} />}
                 {screen === 'sounds' && <Sounds onExit={home} />}
                 {screen === 'topics' && <Topics onExit={home} seen={p.seen} />}
