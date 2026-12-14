@@ -919,7 +919,7 @@ export const CORE: any = {
             "exercises": [
                 {
                     "kind": "choice",
-                    "q": "I ___ at home yesterday.",
+                    "q": "We ___ at home last Sunday.",
                     "options": [
                         "worked",
                         "work",
@@ -2651,7 +2651,7 @@ export const CORE: any = {
             "exercises": [
                 {
                     "kind": "choice",
-                    "q": "She has two ___.",
+                    "q": "My aunt has two ___.",
                     "options": [
                         "children",
                         "childs",
@@ -5932,22 +5932,78 @@ export const CORE: any = {
         {
             "en": "See you later",
             "ar": "أراك لاحقًا",
-            "when_ar": "وداع بين الأصدقاء والزملاء",
+            "when_ar": "وداع شخص ستراه في اليوم نفسه",
             "unit": "U1",
             "src": "added"
         },
         {
             "en": "Have a nice day",
             "ar": "يومًا سعيدًا",
-            "when_ar": "وداع مهذب في محل أو مكتب",
+            "when_ar": "وداع زبون بعد خدمة في محل",
             "unit": "U1",
             "src": "added"
         },
         {
             "en": "Take care",
             "ar": "اعتني بنفسك",
-            "when_ar": "وداع ودود",
+            "when_ar": "وداع شخص مسافر أو مريض",
             "unit": "U1",
+            "src": "added"
+        },
+        {
+            "en": "Thank you for coming.",
+            "ar": "شكرًا لحضورك.",
+            "when_ar": "تشكر ضيفًا وصل إلى مناسبة",
+            "unit": "U2",
+            "src": "added"
+        },
+        {
+            "en": "How do you know the family?",
+            "ar": "كيف تعرف العائلة؟",
+            "when_ar": "تسأل ضيفًا عن صلته بالعائلة",
+            "unit": "U2",
+            "src": "added"
+        },
+        {
+            "en": "I can't find my keys.",
+            "ar": "لا أجد مفاتيحي.",
+            "when_ar": "تخبر أنك فقدت شيئًا",
+            "unit": "U5",
+            "src": "added"
+        },
+        {
+            "en": "Have you seen my keys?",
+            "ar": "هل رأيت مفاتيحي؟",
+            "when_ar": "تسأل عن شيء ضاع منك",
+            "unit": "U5",
+            "src": "added"
+        },
+        {
+            "en": "I have a headache.",
+            "ar": "عندي صداع.",
+            "when_ar": "تصف عارضًا للطبيب",
+            "unit": "U7",
+            "src": "added"
+        },
+        {
+            "en": "Take this medicine twice a day.",
+            "ar": "خذ هذا الدواء مرتين يوميًا.",
+            "when_ar": "الطبيب يعطيك دواءً",
+            "unit": "U7",
+            "src": "added"
+        },
+        {
+            "en": "Where did you go yesterday?",
+            "ar": "أين ذهبت أمس؟",
+            "when_ar": "تسأل عن مكان ذهب إليه شخص",
+            "unit": "U9",
+            "src": "added"
+        },
+        {
+            "en": "Did you write back?",
+            "ar": "هل رددت عليه بالكتابة؟",
+            "when_ar": "تسأل هل أجاب أحد على رسالة",
+            "unit": "U9",
             "src": "added"
         },
         {
