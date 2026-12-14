@@ -40,13 +40,13 @@ export const A2U6_DIALOGUES = [
             { "who": "A", "en": "Good. I have a map, but the directions are not clear. What is the distance?", "ar": "جيد. لديّ خريطة، لكن الاتجاهات غير واضحة. ما المسافة؟" },
             { "who": "B", "en": "It is about six blocks, one kilometre, and there is a crossing every two hundred metres. The pavement is good all the way.", "ar": "إنها نحو ست عمارات، كيلومتر واحد، وهناك معبر كل مئتي متر. الرصيف جيد على الطول كله." },
             { "who": "A", "en": "I am in a hurry, so I will take the bus. Where is the stop?", "ar": "أنا في عجلة، فسآخذ الأتوبيس. أين الموقف؟" },
-            { "who": "B", "en": "On the other side, past the roundabout. The route number is twelve, and the bus goes through the centre and downtown.", "ar": "على الجانب الآخر، بعد الدوّار. رقم خط السير اثنا عشر، والأتوبيس يمر بالمركز ووسط المدينة." },
+            { "who": "B", "en": "On the other side, past the roundabout. The route number is twelve, and the bus goes through the centre.", "ar": "على الجانب الآخر، بعد الدوّار. رقم خط السير اثنا عشر، والأتوبيس يمر بالمركز." },
             { "who": "A", "en": "Do I need a ticket from the driver?", "ar": "هل أحتاج تذكرة من السائق؟" },
-            { "who": "B", "en": "Yes, or you can pay at the stop. The fare is ten pounds.", "ar": "نعم، أو من الماكينة عند الموقف. الأجرة عشرة جنيهات." },
+            { "who": "B", "en": "Yes, or you can pay at the stop. The fare is ten dollars.", "ar": "نعم، أو من الماكينة عند الموقف. الأجرة عشرة دولارات." },
             { "who": "A", "en": "And where is the platform for the metro?", "ar": "وأين رصيف المترو؟" },
             { "who": "B", "en": "On the first floor, on the left. The timetable is on the wall, and the last train leaves late in the evening.", "ar": "في الأسفل، على اليسار. جدول المواعيد على الحائط، وآخر قطار في منتصف الليل." },
             { "who": "A", "en": "Is the metro faster than the bus to the centre?", "ar": "هل المترو أسرع من الأتوبيس إلى المركز؟" },
-            { "who": "B", "en": "Yes, but the bus goes over the bridge, and the metro goes through it. The journey is ten minutes.", "ar": "نعم، لكن الأتوبيس يعبر فوق الجسر، والمترو يمر عبره. الرحلة عشر دقائق." },
+            { "who": "B", "en": "Yes, but the bus goes over the bridge, and the metro goes through it. The trip is ten minutes.", "ar": "نعم، لكن الأتوبيس يعبر فوق الجسر، والمترو يمر عبره. الرحلة عشر دقائق." },
             { "who": "A", "en": "Tomorrow I want to go to the port. It is a long trip, so is there a ferry?", "ar": "غدًا أريد الذهاب إلى الميناء. إنها رحلة طويلة، فهل هناك معدية؟" },
             { "who": "B", "en": "Yes, and the port is north of the centre, near the motorway exit.", "ar": "نعم، والميناء شمال المركز، قريبًا من مخرج الطريق السريع." },
             { "who": "A", "en": "Good. Where can I hire a bicycle? I do not want a car.", "ar": "جيد. من أين أستأجر دراجة؟ لا أريد أن أقود سيارة." },
@@ -61,9 +61,9 @@ export const A2U6_DIALOGUES = [
         "book_ref": "",
         "lines": [
             { "who": "A", "en": "Good morning. Is this the port?", "ar": "صباح الخير. هل هذا الميناء؟" },
-            { "who": "B", "en": "Yes. The ferry to the island leaves at nine, and the bus downtown leaves at eight.", "ar": "نعم. المعدية إلى الجزيرة تنطلق في التاسعة، والأتوبيس إلى وسط المدينة في الثامنة." },
+            { "who": "B", "en": "Yes. The ferry to the island leaves at nine, and the bus to the centre leaves at eight.", "ar": "نعم. المعدية إلى الجزيرة تنطلق في التاسعة، والأتوبيس إلى المركز في الثامنة." },
             { "who": "A", "en": "How much is the fare?", "ar": "كم الأجرة؟" },
-            { "who": "B", "en": "Twenty pounds for one person, and a bicycle is five more.", "ar": "عشرون جنيهًا للشخص الواحد، والدراجة بخمسة جنيهات إضافية." },
+            { "who": "B", "en": "Twenty dollars for one person, and a bicycle is five more.", "ar": "عشرون دولارًا للشخص الواحد، والدراجة بخمسة دولارات إضافية." },
             { "who": "A", "en": "Good. I want to hire a bicycle for the day. Is there a shop near here?", "ar": "جيد. أريد استئجار دراجة لليوم. هل هناك متجر قريب من هنا؟" },
             { "who": "B", "en": "Yes, next to the petrol station, north of the port.", "ar": "نعم، بجوار محطة البنزين، شمال الميناء." },
             { "who": "A", "en": "And the motorway, is it far?", "ar": "والطريق السريع، هل هو بعيد؟" },
@@ -73,7 +73,7 @@ export const A2U6_DIALOGUES = [
             { "who": "A", "en": "Is there a guide on the ferry?", "ar": "هل هناك مرشد على المعدية؟" },
             { "who": "B", "en": "Yes, and a tour of the island in the afternoon.", "ar": "نعم، وجولة في الجزيرة بعد الظهر." },
             { "who": "A", "en": "Good. I will take the bicycle and the tour. What time does the ferry come back?", "ar": "جيد. سآخذ الدراجة والجولة. في أي ساعة تعود المعدية؟" },
-            { "who": "B", "en": "At six. The timetable is at the exit, and the journey back is faster.", "ar": "في السادسة. جدول المواعيد عند المخرج، والرحلة في العودة أسرع." }
+            { "who": "B", "en": "At six. The timetable is at the exit, and the trip back is faster.", "ar": "في السادسة. جدول المواعيد عند المخرج، والرحلة في العودة أسرع." }
         ]
     }
 ];

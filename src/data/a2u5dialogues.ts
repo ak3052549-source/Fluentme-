@@ -73,7 +73,7 @@ export const A2U5_DIALOGUES = [
             { "who": "A", "en": "No snack, thank you. Can I have a refill of the coffee later?", "ar": "لا وجبة خفيفة، شكرًا. هل يمكنني الحصول على إعادة تعبئة للقهوة لاحقًا؟" },
             { "who": "B", "en": "Yes. Is this table for one? You can reserve it for tomorrow too.", "ar": "نعم. هل هذه الطاولة لشخص واحد؟ يمكنك حجزها للغد أيضًا." },
             { "who": "A", "en": "Good. The cake tastes very good. What is the bill?", "ar": "جيد. الكعكة طعمها جيد جدًا. كم الحساب؟" },
-            { "who": "B", "en": "Twelve pounds, and the tip is in the bill.", "ar": "اثنا عشر جنيهًا، والبقشيش مشمول." }
+            { "who": "B", "en": "Twelve dollars, and the tip is in the bill.", "ar": "اثنا عشر دولارًا، والبقشيش في الحساب." }
         ]
     }
 ];
