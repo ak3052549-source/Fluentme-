@@ -120,23 +120,23 @@ export const B1U7_GRAMMAR: any[] = [
         "forms": [
             {
                 "label": "لازم",
-                "example": "Everyone has to wear glasses here."
+                "example": "The robot has to measure the width."
             },
             {
                 "label": "ممنوع",
-                "example": "You mustn't touch the machines."
+                "example": "You mustn't press this button."
             },
             {
                 "label": "غير لازم",
-                "example": "You don't have to wear them outside."
+                "example": "You don't have to update the software every day."
             }
         ],
-        "common_mistake_ar": "الخطأ|\nYou don't have to touch the hot plate. It is dangerous.\nالصواب|\nYou mustn't touch the hot plate. It is dangerous.\n",
-        "example": "You mustn't touch the machines. / You don't have to wear them outside. / Everyone has to wear glasses here.",
+        "common_mistake_ar": "الخطأ|\nYou don't have to press this button. It is dangerous.\nالصواب|\nYou mustn't press this button. It is dangerous.\n",
+        "example": "You mustn't press this button. / You don't have to update the software every day. / The robot has to measure the width.",
         "examples": [
-            "You mustn't touch the machines.",
-            "You don't have to wear them outside.",
-            "Everyone has to wear glasses here."
+            "You mustn't press this button.",
+            "You don't have to update the software every day.",
+            "The robot has to measure the width."
         ],
         "exercises": [
             {

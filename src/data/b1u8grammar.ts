@@ -16,26 +16,26 @@ export const B1U8_GRAMMAR: any[] = [
         "title_ar": "الشرط الثاني: if مع الماضي و would",
         "title_en": "the second conditional: if with the past, would with the verb",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "نستخدم الشرط الثاني للأشياء غير الواقعية في الحاضر أو المستقبل: If ثم الماضي البسيط، ثم would والفعل.\nIf I had more time\n,\nI would call them.\nولا نستخدم will بعد if: لا نقول\nIf I will have more time.",
+        "rule_ar": "نستخدم الشرط الثاني للأشياء غير الواقعية في الحاضر أو المستقبل: If ثم الماضي البسيط، ثم would والفعل.\nIf I had a choice\n,\nI would remain here.\nولا نستخدم will بعد if: لا نقول\nIf I will have a choice.",
         "forms": [
             {
                 "label": "الشرط",
-                "example": "If I had more time,"
+                "example": "If I had a choice,"
             },
             {
                 "label": "النتيجة",
-                "example": "I would call them."
+                "example": "I would remain here."
             },
             {
                 "label": "سؤال",
-                "example": "Would you go if they offered it again?"
+                "example": "Would you blame me if I made a mistake?"
             }
         ],
-        "common_mistake_ar": "الخطأ|\nIf I had more money, I will buy a car.\nالصواب|\nIf I had more money, I would buy a car.\n",
-        "example": "If I had more time, I would call them. / Would you go if they offered it again?",
+        "common_mistake_ar": "الخطأ|\nIf I had a choice, I will remain here.\nالصواب|\nIf I had a choice, I would remain here.\n",
+        "example": "If I had a choice, I would remain here. / Would you blame me if I made a mistake?",
         "examples": [
-            "If I had more time, I would call them.",
-            "Would you go if they offered it again?"
+            "If I had a choice, I would remain here.",
+            "Would you blame me if I made a mistake?"
         ],
         "exercises": [
             {
@@ -117,26 +117,26 @@ export const B1U8_GRAMMAR: any[] = [
         "title_ar": "الماضي التام: had مع التصريف الثالث",
         "title_en": "the past perfect: had with the past participle",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "نستخدم الماضي التام (had ثم التصريف الثالث) للحدث الذي وقع قبل حدث آخر في الماضي.\nWhen I arrived\n,\nthe shop had closed.\nالإغلاق وقع أولًا، ثم الوصول. ولا نقول\nhas closed\nفي جملة ماضيها ماضٍ.",
+        "rule_ar": "نستخدم الماضي التام (had ثم التصريف الثالث) للحدث الذي وقع قبل حدث آخر في الماضي.\nWhen I arrived\n,\nthe meeting had started.\nالبداية وقعت أولًا، ثم الوصول. ولا نقول\nhas closed\nفي جملة ماضيها ماضٍ.",
         "forms": [
             {
                 "label": "الحدث الأول",
-                "example": "The shop had closed."
+                "example": "The previous plan had failed."
             },
             {
                 "label": "الحدث الثاني",
-                "example": "I arrived."
+                "example": "We began."
             },
             {
                 "label": "الترتيب",
-                "example": "The shop had closed before I arrived."
+                "example": "The previous plan had failed before we began."
             }
         ],
-        "common_mistake_ar": "الخطأ|\nWhen I came home, my brother has eaten the cake.\nالصواب|\nWhen I came home, my brother had eaten the cake.\n",
-        "example": "The shop had closed before I arrived. / She had already left when I called.",
+        "common_mistake_ar": "الخطأ|\nWhen I arrived, the meeting has started.\nالصواب|\nWhen I arrived, the meeting had started.\n",
+        "example": "I had hardly arrived when the meeting started. / The previous plan had failed before we began.",
         "examples": [
-            "The shop had closed before I arrived.",
-            "She had already left when I called."
+            "The previous plan had failed before we began.",
+            "I had hardly arrived when the meeting started."
         ],
         "exercises": [
             {

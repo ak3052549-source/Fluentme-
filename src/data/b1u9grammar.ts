@@ -19,27 +19,27 @@ export const B1U9_GRAMMAR: any[] = [
         "title_ar": "الكلام المنقول: said و told والزمن يرجع خطوة",
         "title_en": "reported statements: said and told, one step back",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "لنقل كلام شخص نستخدم said أو told. بعد told نذكر الشخص:\nHe told me.\nوبعد said لا نذكره:\nHe said that he was tired.\nونرجع الزمن خطوة إلى الوراء: am و is تصيران was، و will تصير would، و can تصير could، والماضي البسيط يصير had ثم التصريف الثالث.",
+        "rule_ar": "لنقل كلام شخص نستخدم said أو told. بعد told نذكر الشخص:\nHe told me.\nوبعد said لا نذكره:\nShe said that the issue was urgent.\nونرجع الزمن خطوة إلى الوراء: am و is تصيران was، و will تصير would، و can تصير could، والماضي البسيط يصير had ثم التصريف الثالث.",
         "forms": [
             {
                 "label": "said + that",
-                "example": "He said that he was tired."
+                "example": "She said that the issue was urgent."
             },
             {
                 "label": "told + الشخص",
-                "example": "He told me that he was tired."
+                "example": "She told me that the issue was urgent."
             },
             {
                 "label": "الزمن يرجع خطوة",
-                "example": "I will call you. She said she would call me."
+                "example": "I will inform you. He said he would inform me."
             }
         ],
-        "common_mistake_ar": "الخطأ|\nHe said me that he was tired.\nالصواب|\nHe told me that he was tired.\n",
-        "example": "He told me that he was tired. / She said she would call me.",
+        "common_mistake_ar": "الخطأ|\nHe said me that the issue was urgent.\nالصواب|\nHe told me that the issue was urgent.\n",
+        "example": "She told me that the issue was urgent. / He said he would inform the police.",
         "examples": [
-            "He told me that he was tired.",
-            "She said she would call me.",
-            "He said he had finished the work."
+            "She told me that the issue was urgent.",
+            "He said he would inform the police.",
+            "He said he had finished the documentary."
         ],
         "exercises": [
             {
@@ -122,15 +122,15 @@ export const B1U9_GRAMMAR: any[] = [
         "title_ar": "السؤال المنقول: asked و if وترتيب الجملة",
         "title_en": "reported questions: asked, if and statement order",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "لنقل سؤال نستخدم asked. إن كان السؤال بلا أداة استفهام نضع if أو whether:\nHe asked me if I was ready.\nوإن كان فيه أداة استفهام نبدأ بها:\nShe asked me where I lived.\nولا نستخدم do و does و did في السؤال المنقول، ويبقى ترتيب الجملة خبرًا لا سؤالًا.",
+        "rule_ar": "لنقل سؤال نستخدم asked. إن كان السؤال بلا أداة استفهام نضع if أو whether:\nHe asked me if the enquiry was urgent.\nوإن كان فيه أداة استفهام نبدأ بها:\nShe asked me when the episode started.\nولا نستخدم do و does و did في السؤال المنقول، ويبقى ترتيب الجملة خبرًا لا سؤالًا.",
         "forms": [
             {
                 "label": "asked + if",
-                "example": "He asked me if I was ready."
+                "example": "He asked me if the enquiry was urgent."
             },
             {
                 "label": "asked + أداة الاستفهام",
-                "example": "She asked me where I lived."
+                "example": "She asked me when the episode started."
             },
             {
                 "label": "بلا do و did",
@@ -138,11 +138,11 @@ export const B1U9_GRAMMAR: any[] = [
             }
         ],
         "common_mistake_ar": "الخطأ|\nHe asked me where did I live.\nالصواب|\nHe asked me where I lived.\n",
-        "example": "He asked me if I was ready. / She asked me where I lived.",
+        "example": "He asked me if the enquiry was urgent. / She asked me when the episode started.",
         "examples": [
-            "He asked me if I was ready.",
-            "She asked me where I lived.",
-            "They asked us whether we had finished."
+            "He asked me if the enquiry was urgent.",
+            "She asked me when the episode started.",
+            "They asked us whether the documentary was private."
         ],
         "exercises": [
             {
