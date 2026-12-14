@@ -16,40 +16,26 @@ queued. A clip that disagrees and is not there fails the build.
 The five that were here were recorded on 14 Dec: B1U3S-4, B1U4G-27, B1U6G-7,
 B1U7G-33 and B1U9G-35.
 
+## Confirmed by the user's ear
+
+On 14 Dec the user listened to the single-word glosses of U1 and U2 as one file and
+said every one is correct. That is a stronger confirmation than anything a
+transcriber can give, so it is recorded here rather than folded in with the
+machine checks.
+
+U1: U1G-1, U1G-2, U1G-8, U1G-11, U1G-12, U1G-13, U1G-15, U1G-16, U1G-17, U1G-18, U1G-19, U1G-20
+U2: U2G-1, U2G-2, U2G-3, U2G-4, U2G-5, U2G-6, U2G-7, U2G-8, U2G-11, U2G-12, U2G-14, U2G-15, U2G-18
+
 ## Recorded, but nobody has heard them
 
 These say what the bank says as far as anyone can tell, and no ear has confirmed
-them. All of them are single short Arabic words, which is the class the
-transcriber cannot check: it switches language or romanises instead of
-transcribing, so a failure there is a failure of the instrument, not evidence
-about the clip. If a native ear ever goes over the app, these come first.
+them. If a native ear goes over the app, these come first.
 
 | clip | text | why it is here |
 | --- | --- | --- |
 | B1U4G-27-gloss.mp3 | يحلّ محل | transcribed back as "يا حلو محلا", neither the phrase nor the stale word يستبدل |
 | B1U7G-33-gloss.mp3 | يصبّ | transcribed back as "Io so boh", neither the word nor the stale word يسكب |
-| U1G-1-gloss.mp3 | مرحبًا | single word, in band, transcriber blind |
-| U1G-2-gloss.mp3 | أهلًا | single word, in band, transcriber blind |
-| U1G-8-gloss.mp3 | آسف | single word, in band, transcriber blind |
-| U1G-11-gloss.mp3 | اسم | single word, in band, transcriber blind |
-| U1G-12-gloss.mp3 | يقابل | single word, in band, transcriber blind |
-| U1G-13-gloss.mp3 | صديق | single word, in band, transcriber blind |
-| U1G-15-gloss.mp3 | بخير | single word, in band, transcriber blind |
-| U1G-16-gloss.mp3 | من | single word, in band, transcriber blind |
-| U1G-17-gloss.mp3 | يسكن | single word, in band, transcriber blind |
-| U1G-18-gloss.mp3 | يعمل | single word, in band, transcriber blind |
-| U1G-19-gloss.mp3 | طالب | single word, in band, transcriber blind |
-| U1G-20-gloss.mp3 | وظيفة | single word, in band, transcriber blind |
-| U2G-1-gloss.mp3 | أم | single word, in band, transcriber blind |
-| U2G-2-gloss.mp3 | أب | single word, in band, transcriber blind |
-| U2G-3-gloss.mp3 | أخت | single word, in band, transcriber blind |
-| U2G-4-gloss.mp3 | أخ | single word, in band, transcriber blind |
-| U2G-5-gloss.mp3 | ابن | single word, in band, transcriber blind |
-| U2G-6-gloss.mp3 | ابنة | single word, in band, transcriber blind |
-| U2G-7-gloss.mp3 | زوجة | single word, in band, transcriber blind |
-| U2G-8-gloss.mp3 | زوج | single word, in band, transcriber blind |
-| U2G-11-gloss.mp3 | جد | single word, in band, transcriber blind |
-| U2G-12-gloss.mp3 | جدة | single word, in band, transcriber blind |
-| U2G-14-gloss.mp3 | طفل | single word, in band, transcriber blind |
-| U2G-15-gloss.mp3 | أطفال | single word, in band, transcriber blind |
-| U2G-18-gloss.mp3 | عائلة | single word, in band, transcriber blind |
+
+U3's single-word glosses are in the same state, waiting for a listening pass:
+
+U3G-5, U3G-6, U3G-7, U3G-8, U3G-9, U3G-10, U3G-11, U3G-12, U3G-13, U3G-14, U3G-16, U3G-17, U3G-18, U3G-19, U3G-20
