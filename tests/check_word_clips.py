@@ -97,9 +97,11 @@ def main():
                 fails.append((r['id'], r['en'], '%s: %.2f s of speech, too long for one %s'
                               % (speed, m['speech'], r['kind'])))
                 bad_ids.add(r['id'])
-            if m['gap'] > 0.25:
-                fails.append((r['id'], r['en'], '%s: a %.2f s gap inside, two words joined'
-                              % (speed, m['gap'])))
+            # A phrase has a pause between its words; a single word does not.
+            gap_limit = 0.70 if is_phrase else 0.25
+            if m['gap'] > gap_limit:
+                fails.append((r['id'], r['en'], '%s: a %.2f s gap inside, so the clip holds '
+                              'two sounds rather than one %s' % (speed, m['gap'], r['kind'])))
                 bad_ids.add(r['id'])
             if m['edge'] > 0.06:
                 fails.append((r['id'], r['en'], '%s: ends on a loud sample (%.2f), so it clicks'
