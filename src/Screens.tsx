@@ -4,6 +4,7 @@ import { Mixed } from './bidi';
 import { Icon } from './icons';
 import { wordById } from './types';
 import { orderOptions } from './optorder';
+import { RETURNING } from './data/returning';
 import { fmt, pointUnit, questionNoun, streakText } from './ar';
 import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE, VoiceState } from './audio';
 import { playWordAudio } from './wordAudio';
@@ -124,6 +125,36 @@ export function UnitWords({ unitId, onExit }: { unitId: string; onExit: () => vo
                     </div>
                 );
             })}
+            {(() => {
+                const ret = (RETURNING[unitId] || []).map((r: any) => ({ r, w: wordById(r.id) })).filter((x: any) => x.w);
+                if (!ret.length) return null;
+                return (
+                    <div className="fm-bigcard fm-wordgroup">
+                        <h3 className="fm-h3">كلمات من A1 تعود في هذه الوحدة</h3>
+                        <p className="fm-dim fm-small">
+                            كلمات درستها في A1 وتسمعها مرة أخرى في حوارات هذه الوحدة. اضغط أي كلمة تسمعها من جديد.
+                        </p>
+                        {ret.map(({ r, w }: any) => (
+                            <button
+                                type="button"
+                                key={r.id}
+                                data-wid={w.id}
+                                className={'fm-wordrow' + (state === 'speaking' ? ' fm-wordrow-on' : '')}
+                                onClick={() => playWord(w.id, w.en)}
+                                aria-label={'اسمع ' + w.en}
+                            >
+                                <span className="fm-wordrow-txt">
+                                    <span className="fm-en" dir="ltr"><Mixed text={w.en} /></span>
+                                    <span className="fm-dim"><Mixed text={w.ar} /></span>
+                                </span>
+                                <span className={'fm-wrowspk' + (broken ? ' fm-wrowspk-off' : '')}>
+                                    <Icon name={broken ? 'mute' : 'speaker'} />
+                                </span>
+                            </button>
+                        ))}
+                    </div>
+                );
+            })()}
         </div>
     );
 }

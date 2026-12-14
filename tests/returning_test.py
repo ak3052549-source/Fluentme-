@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""The A1 words a unit says again must actually be said by that unit's audio.
+
+Every entry in src/data/returning.ts names the exact form heard in the text, so
+this compares that form against the dialogue lines of the unit's own texts,
+taken from src/pathmap.ts - the same map listen_test uses, so there is one
+answer to "which texts does this unit have".
+"""
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = '/tmp/returning_build'
+
+NODE = r'''
+// tsc puts the files under data/ or flat depending on the common root it picks.
+const fs = require('fs');
+const base = fs.existsSync(process.argv[1] + '/data/index.js') ? process.argv[1] + '/data' : process.argv[1];
+const D = require(base + '/index.js').D;
+const V = require(base + '/index.js').VOCAB;
+const { RETURNING } = require(base + '/returning.js');
+const byId = {};
+for (const w of V) byId[w.id] = w;
+const lines = {};
+for (const d of D.dialogues || []) lines[d.id] = (d.lines || []).map((l) => l.en || '');
+console.log(JSON.stringify({ RETURNING, words: Object.keys(byId).map((k) => [k, byId[k].en, byId[k].ar]), lines }));
+'''
+
+
+def unit_texts():
+    pm = open(os.path.join(ROOT, 'src/pathmap.ts')).read()
+    multi = {}
+    for m in re.finditer(r"(\w+): \[([^\]]*)\]", pm):
+        ids = re.findall(r"'(D\d+)'", m.group(2))
+        if ids:
+            multi[m.group(1)] = ids
+    return multi
+
+
+def main():
+    if os.path.isdir(OUT):
+        shutil.rmtree(OUT)
+    tsc = subprocess.run(
+        ['npx', 'tsc', 'src/data/index.ts', 'src/data/returning.ts',
+         '--ignoreConfig', '--outDir', OUT, '--module', 'commonjs', '--target', 'es2020',
+         '--skipLibCheck', '--esModuleInterop'],
+        cwd=ROOT, capture_output=True, text=True)
+    if tsc.returncode != 0:
+        print(tsc.stdout + tsc.stderr)
+        print('FAIL: the data modules do not compile')
+        return 1
+    run = subprocess.run(['node', '-e', NODE, OUT], capture_output=True, text=True)
+    if run.returncode != 0:
+        print(run.stderr)
+        print('FAIL: the check did not run')
+        return 1
+    data = json.loads(run.stdout)
+    words = {k: (en, ar) for k, en, ar in data['words']}
+    texts = unit_texts()
+    fails = []
+    seen = {}
+    total = 0
+    for unit in ('A2U1', 'A2U2', 'A2U3', 'A2U4'):
+        rows = data['RETURNING'].get(unit) or []
+        ids = texts.get(unit) or []
+        if not ids:
+            fails.append('%s: no texts in pathmap' % unit)
+            continue
+        heard = ' '.join(' '.join(data['lines'].get(d, [])) for d in ids).lower()
+        tokens = set(re.findall(r"[a-z']+", heard))
+        if not rows:
+            fails.append('%s: no returning words named' % unit)
+            continue
+        for r in rows:
+            wid, form = r['id'], r['as']
+            if wid not in words:
+                fails.append('%s: %s is not a word in the bank' % (unit, wid))
+                continue
+            if wid.startswith('A2'):
+                fails.append('%s: %s is an A2 word, not a returning A1 word' % (unit, wid))
+            seen[wid] = seen.get(wid, 0) + 1
+            if not re.search(r'(?<![a-z])%s(?![a-z])' % re.escape(form.lower()), heard):
+                fails.append('%s: %s (%s) is not said in %s' % (unit, wid, form, ' '.join(ids)))
+        total += len(rows)
+        print('%s: %2d returning words, texts %s' % (unit, len(rows), ' '.join(ids)))
+        if len(rows) < 25:
+            fails.append('%s: only %d returning words named' % (unit, len(rows)))
+    print('total named: %d, %d distinct A1 words across the four units' % (total, len(seen)))
+    if fails:
+        for f in fails:
+            print('FAIL: ' + f)
+        return 1
+    print('PASS: every returning word is an A1 bank word that this unit\'s own texts say.')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
