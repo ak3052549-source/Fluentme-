@@ -38,3 +38,35 @@ here names the test that fails when it is broken, or says plainly that no test h
 yet.
 
 - No rewrite exercises: `tests/exercise_kind_test.py`.
+
+## Nothing is reproduced from a source
+
+Set 14 December 2026, in Ahmed's words: "خلي المواضيع مختلفه عشان حقوق الملكية متنساش ده". Every
+sentence the app teaches is written here, by us.
+
+What may be taken from a book, a website or a video: **the level, the word, and the order of the
+grammar.** Nothing else. In particular none of these may be reproduced, whole or in part:
+
+- a text or a dialogue, including a transcript of a video or a listening script;
+- an exercise item, a question, or a set of options;
+- a definition, a gloss, or an example sentence;
+- a topic taken whole from one source.
+
+A topic may be ours while its subject appears in ten courses: food is not anyone's property, but
+"Unit 4: Food, page 32, the dialogue at the market" is. The test is whether a sentence could be
+traced back to one source, not whether a subject is shared.
+
+Where this bites in practice: a course's unit list is read for order and register and then closed.
+A video watched for how a natural B1 exchange sounds is closed after the shape is noted, and the
+text is written from scratch afterwards.
+
+### What holds it
+
+`tests/plagiarism_test.py` cuts every English sentence the app ships into seven-word shingles, and
+does the same to every reference document in the workspace that carries a text layer, then fails
+when a run appears in both. Seven words is the shortest run that is a phrase rather than an
+accident of grammar; a shorter one would flag "I have been to" and be useless.
+
+The limit, said plainly: a scanned book has no text layer and cannot be compared, and a video or a
+website is not in the workspace at all. The check covers what is in front of it and guarantees
+nothing about what is not. The rule is the guarantee; this is the tripwire.
