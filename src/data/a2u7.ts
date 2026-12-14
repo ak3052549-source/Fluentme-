@@ -49,3 +49,30 @@ export const A2U7: any[] = [
     { "id": "A2U7-43", "unit": "A2U7", "en": "neighbour", "ar": "جار", "pos": "اسم", "ex_en": "My neighbour called me.", "ex_ar": "اتصل بي جاري.", "text": "D64", "group": "الليل والنوم", "src": "added", "section": "A2U7S2" },
     { "id": "A2U7-44", "unit": "A2U7", "en": "accident", "ar": "حادث", "pos": "اسم", "ex_en": "Was it an accident?", "ex_ar": "هل كان حادثًا؟", "text": "D64", "group": "الليل والنوم", "src": "added", "section": "A2U7S2" }
 ];
+
+export const A2U7_PATTERNS = [
+    { "id": "A2U7-P1", "unit": "A2U7", "en": "What happened?", "ar": "ماذا حدث؟", "when_ar": "تسأل عن شيء وقع", "src": "added" },
+    { "id": "A2U7-P2", "unit": "A2U7", "en": "I was cooking when the phone rang.", "ar": "كنت أطبخ حين رنّ الهاتف.", "when_ar": "تحكي ما كنت تفعله", "src": "added" },
+    { "id": "A2U7-P3", "unit": "A2U7", "en": "What were you doing?", "ar": "ماذا كنت تفعل؟", "when_ar": "تسأل عن حدث ماضٍ", "src": "added" },
+    { "id": "A2U7-P4", "unit": "A2U7", "en": "I was almost asleep.", "ar": "كنت على وشك النوم.", "when_ar": "تصف حالتك", "src": "added" },
+    { "id": "A2U7-P5", "unit": "A2U7", "en": "While I was cooking, the phone rang.", "ar": "بينما كنت أطبخ، رنّ الهاتف.", "when_ar": "تربط حدثين", "src": "added" },
+    { "id": "A2U7-P6", "unit": "A2U7", "en": "There was a leak under the tap.", "ar": "كان هناك تسريب تحت الصنبور.", "when_ar": "تشرح عطلًا", "src": "added" },
+    { "id": "A2U7-P7", "unit": "A2U7", "en": "The electricity was cut.", "ar": "انقطع التيار.", "when_ar": "تصف انقطاعًا", "src": "added" },
+    { "id": "A2U7-P8", "unit": "A2U7", "en": "I called a repair man.", "ar": "اتصلت برجل إصلاح.", "when_ar": "تقول ماذا فعلت", "src": "added" },
+    { "id": "A2U7-P9", "unit": "A2U7", "en": "I nearly fell on the wet floor.", "ar": "كدت أسقط على الأرض المبللة.", "when_ar": "تحكي ما كاد يحدث", "src": "added" },
+    { "id": "A2U7-P10", "unit": "A2U7", "en": "I was awake until two.", "ar": "بقيت مستيقظًا حتى الثانية.", "when_ar": "تصف ليلة صعبة", "src": "added" }
+];
+
+export const A2U7_UNIT = {
+    "id": "A2U7",
+    "level": "A2",
+    "title_ar": "الأمس",
+    "title_en": "Yesterday",
+    "goal_ar": "تحكي ما كنت تفعله حين حدث شيء، وتشرح عطلًا في البيت بلغة واضحة.",
+    "book_ref": "",
+    "vocab_ids": A2U7.map((w) => w.id),
+    "sections": [
+        { "id": "A2U7S1", "title_ar": "ماذا كنت تفعل", "vocab_ids": A2U7.slice(0, 16).map((w) => w.id) },
+        { "id": "A2U7S2", "title_ar": "الليل والعطل", "vocab_ids": A2U7.slice(16).map((w) => w.id) }
+    ]
+};

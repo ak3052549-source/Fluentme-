@@ -74,7 +74,7 @@ def named(path, name):
     return json.loads(s[i:j + 1])
 
 
-dlg = {d['id']: ' '.join(l['en'] for l in d['lines']) for d in named(os.path.join(ROOT, 'src/data/a2u7dialogues.ts'), 'A2U7_DIALOGUES')}
+dlg = {d['id']: ' '.join(l['en'] for l in d['lines']) for d in named(os.path.join(ROOT, 'src/data/a2u7grammar.ts'), 'A2U7_DIALOGUES')}
 texts = ['D63', 'D64', 'D65']
 print('words:', len(words), 'texts:', {k: len(v.split()) for k, v in dlg.items()})
 

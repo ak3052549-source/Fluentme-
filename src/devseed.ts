@@ -16,7 +16,7 @@ const SEED_ON = false;
 // throwaway build names the state here instead.
 const SEED_STATE: SeedState | null = null;
 
-export type SeedState = 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam' | 'u5drill' | 'u6' | 'u6list' | 'u6talk' | 'u6exam' | 'u6drill';
+export type SeedState = 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam' | 'u5drill' | 'u6' | 'u6list' | 'u6talk' | 'u6exam' | 'u6drill' | 'u7' | 'u7list' | 'u7talk' | 'u7exam';
 
 // A seeded state can also open the screen being reviewed, so a screenshot of a
 // grammar card or a dialogue costs one build and no clicking.
@@ -39,6 +39,9 @@ export function seedScreen(): SeedScreen {
     if (SEED_STATE === 'u6drill') return { screen: 'home', drillUnit: 'A2U6' };
     if (SEED_STATE === 'u6talk') return { screen: 'home', talkUnit: 'A2U6' };
     if (SEED_STATE === 'u6exam') return { screen: 'home', examUnit: 'A2U6' };
+    if (SEED_STATE === 'u7list') return { screen: 'home', wordsUnit: 'A2U7' };
+    if (SEED_STATE === 'u7talk') return { screen: 'home', talkUnit: 'A2U7' };
+    if (SEED_STATE === 'u7exam') return { screen: 'home', examUnit: 'A2U7' };
     if (SEED_STATE === 'u5talk') return { screen: 'home', talkUnit: 'A2U5' };
     if (SEED_STATE === 'u5exam') return { screen: 'home', examUnit: 'A2U5' };
     if (SEED_STATE === 'u5') return { screen: 'home' };
@@ -142,6 +145,12 @@ export function seedFromUrl(): Progress | null {
     if (state === 'u6' || state === 'u6list' || state === 'u6talk' || state === 'u6exam' || state === 'u6drill') {
         // A1 done, A2 U1 to U5 done, A2 U6 open.
         units.filter((u) => u !== 'A2U6').forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
+        p.placement = 'A1';
+        return p;
+    }
+    if (state === 'u7' || state === 'u7list' || state === 'u7talk' || state === 'u7exam') {
+        // A1 done, A2 U1 to U6 done, A2 U7 open.
+        units.filter((u) => u !== 'A2U7').forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
         p.placement = 'A1';
         return p;
     }

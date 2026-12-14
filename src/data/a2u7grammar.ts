@@ -1,6 +1,144 @@
-// A2 U7's three texts, on the level's pass structure: D63 the phone call at a
-// slow pace, D64 the same night at natural speed carrying every one of the
-// unit's 44 words, D65 the next morning at the neighbour's door.
+// A2 U7's two points. Written to the A1 standard: the rule opens with the
+// meaning and its second sentence carries the insight, the forms table is what
+// the learner copies, the mistake is written wrong form first, and the six
+// exercises cover choice, fix, order and say.
+export const A2U7_GRAMMAR: any[] = [
+    {
+        "id": "A2G13",
+        "order": 71,
+        "level": "A2",
+        "unit": "A2U7",
+        "block": "F",
+        "family": "G45",
+        "title_ar": "الماضي المستمر: ما كنت أفعله",
+        "title_en": "the past continuous",
+        "book_ref": "",
+        "rule_ar": "الماضي المستمر يصف شيئًا كان جاريًا في وقت مضى: I was cooking. يُبنى من was أو were ثم الفعل مع ing، ويُستخدم حين يقطع حدث قصير ما كنت تفعله: I was cooking when the phone rang. والنفي: I was not cooking. والسؤال: Were you cooking?",
+        "forms": [
+            { "label": "مثبت", "example": "I was cooking. / They were waiting outside." },
+            { "label": "نفي", "example": "I was not cooking. / We were not asleep." },
+            { "label": "سؤال", "example": "Were you cooking? / Was she awake?" },
+            { "label": "مع when", "example": "I was cooking when the phone rang." }
+        ],
+        "common_mistake_ar": "الخطأ|I was cook when the phone rang.\nالصواب|I was cooking when the phone rang.",
+        "example": "I was cooking when the phone rang. / They were waiting outside. / Was she awake at midnight?",
+        "examples": [
+            "I was cooking when the phone rang.",
+            "They were waiting outside.",
+            "Was she awake at midnight?"
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "I ___ cooking when the phone rang.",
+                "options": ["was", "were", "am", "did"],
+                "answer": 0,
+                "why": "مع I نستخدم was ثم الفعل مع ing."
+            },
+            {
+                "kind": "choice",
+                "q": "They ___ waiting outside the door.",
+                "options": ["were", "was", "are", "did"],
+                "answer": 0,
+                "why": "مع they نستخدم were."
+            },
+            {
+                "kind": "fix",
+                "wrong": "She was cook when I arrived.",
+                "accept": ["She was cooking when I arrived."],
+                "why": "بعد was يأتي الفعل مع ing."
+            },
+            {
+                "kind": "order",
+                "tokens": ["cooking", "was", "I", "when the phone rang"],
+                "answer": "I was cooking when the phone rang.",
+                "why": "الفاعل ثم was ثم الفعل مع ing ثم when والحدث القصير."
+            },
+            {
+                "kind": "choice",
+                "q": "___ you sleeping at midnight?",
+                "options": ["Were", "Was", "Did", "Are"],
+                "answer": 0,
+                "why": "السؤال يبدأ بـ Were مع you."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إنك كنت تطبخ حين رنّ الهاتف.",
+                "accept": ["I was cooking when the phone rang.", "I was cooking when the phone rang at midnight."],
+                "why": "I was cooking when the phone rang."
+            }
+        ],
+        "quiz_ids": []
+    },
+    {
+        "id": "A2G14",
+        "order": 72,
+        "level": "A2",
+        "unit": "A2U7",
+        "block": "F",
+        "family": "G52",
+        "title_ar": "الماضي البسيط أم المستمر: while و when",
+        "title_en": "past simple against past continuous",
+        "book_ref": "",
+        "rule_ar": "الحدث الطويل الذي كان جاريًا يأخذ الماضي المستمر، والحدث القصير الذي قطعه يأخذ الماضي البسيط: I was cooking when the phone rang. ومع while نستخدم عادةً الماضي المستمر: While I was cooking, the phone rang. ومع when نستخدم الماضي البسيط للحدث القصير: When the phone rang, I was cooking.",
+        "forms": [
+            { "label": "الحدث الطويل", "example": "I was cooking. / They were sleeping." },
+            { "label": "الحدث القصير", "example": "The phone rang. / She knocked at the door." },
+            { "label": "while", "example": "While I was cooking, the phone rang." },
+            { "label": "when", "example": "When the phone rang, I was cooking." }
+        ],
+        "common_mistake_ar": "الخطأ|While I cooked, the phone rang.\nالصواب|While I was cooking, the phone rang.",
+        "example": "While I was cooking, the phone rang. / When she arrived, we were eating. / I was asleep when he knocked.",
+        "examples": [
+            "While I was cooking, the phone rang.",
+            "When she arrived, we were eating.",
+            "I was asleep when he knocked."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "While I ___ dinner, the phone rang.",
+                "options": ["was cooking", "cooked", "cook", "am cooking"],
+                "answer": 0,
+                "why": "بعد while يأتي الحدث الطويل في الماضي المستمر."
+            },
+            {
+                "kind": "choice",
+                "q": "When she arrived, we ___ dinner.",
+                "options": ["were eating", "ate", "eat", "are eating"],
+                "answer": 0,
+                "why": "الحدث الجاري وقت وصولها: were eating."
+            },
+            {
+                "kind": "fix",
+                "wrong": "While I cooked, the phone rang.",
+                "accept": ["While I was cooking, the phone rang."],
+                "why": "بعد while نستخدم الماضي المستمر."
+            },
+            {
+                "kind": "order",
+                "tokens": ["asleep", "was", "I", "when he knocked"],
+                "answer": "I was asleep when he knocked.",
+                "why": "الحالة الطويلة ثم when ثم الحدث القصير."
+            },
+            {
+                "kind": "choice",
+                "q": "I was walking home when it ___ to rain.",
+                "options": ["started", "was starting", "starts", "start"],
+                "answer": 0,
+                "why": "الحدث القصير الذي قطع المشي: started."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إنك كنت نائمًا حين قرع الباب.",
+                "accept": ["I was asleep when he knocked.", "I was sleeping when he knocked at the door."],
+                "why": "I was asleep when he knocked."
+            }
+        ],
+        "quiz_ids": []
+    }
+];
+
 export const A2U7_DIALOGUES = [
     {
         "id": "D63",
