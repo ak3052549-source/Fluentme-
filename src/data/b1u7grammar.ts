@@ -60,7 +60,7 @@ export const B1U7_GRAMMAR: any[] = [
                     "spoke"
                 ],
                 "answer": 0,
-                "why": "اللغة لا تتكلم، بل تُتكلم، فالحاضر للمجهول\nis spoken."
+                "why": "اللغة لا تتكلم، بل تُتكلم، فالحاضر للمجهول is spoken."
             },
             {
                 "kind": "fix",
@@ -93,7 +93,7 @@ export const B1U7_GRAMMAR: any[] = [
                     "makes"
                 ],
                 "answer": 0,
-                "why": "yesterday ماضٍ، والفاعل مذكور بعد by، فنستخدم\nwas made."
+                "why": "yesterday ماضٍ، والفاعل مذكور بعد by، فنستخدم was made."
             },
             {
                 "kind": "say",
@@ -149,7 +149,7 @@ export const B1U7_GRAMMAR: any[] = [
                     "have to"
                 ],
                 "answer": 0,
-                "why": "الجملة الثانية تحذّر من السرقة، فالمعنى منع لا مجرد عدم حاجة."
+                "why": "الجملة الثانية تحذّر من السرقة، فالمعنى منع لا مجرد عدم إلزام."
             },
             {
                 "kind": "choice",
@@ -169,7 +169,7 @@ export const B1U7_GRAMMAR: any[] = [
                 "accept": [
                     "You mustn't touch the hot plate. It is dangerous."
                 ],
-                "why": "الخطر يعني منعًا، والمنع mustn't لا\ndon't have to."
+                "why": "الخطر يعني منعًا، والمنع mustn't لا don't have to."
             },
             {
                 "kind": "order",
@@ -204,7 +204,7 @@ export const B1U7_GRAMMAR: any[] = [
                 "accept": [
                     "You don't have to wait. You mustn't touch the machine."
                 ],
-                "why": "don't have to\nلغير اللازم، و mustn't للممنوع."
+                "why": "don't have to لغير اللازم، و mustn't للممنوع."
             }
         ]
     }

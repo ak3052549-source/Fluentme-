@@ -107,7 +107,7 @@ export const A2U7_GRAMMAR: any[] = [
                 "q": "When she arrived, we ___ dinner.",
                 "options": ["were eating", "ate", "eat", "are eating"],
                 "answer": 0,
-                "why": "الحدث الجاري وقت وصولها:\nwere eating."
+                "why": "الحدث الجاري وقت وصولها: were eating."
             },
             {
                 "kind": "fix",

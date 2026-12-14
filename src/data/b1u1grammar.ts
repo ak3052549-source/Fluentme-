@@ -65,7 +65,7 @@ export const B1U1_GRAMMAR: any[] = [
                 "q": "Have you finished your homework?",
                 "options": ["Yes, I have.", "Yes, I do.", "Yes, I am.", "Yes, I did."],
                 "answer": 0,
-                "why": "الجواب القصير يعيد have نفسها: Yes,\nI have."
+                "why": "الجواب القصير يعيد have نفسها: Yes, I have."
             },
             {
                 "kind": "say",
@@ -106,7 +106,7 @@ export const B1U1_GRAMMAR: any[] = [
                 "q": "I have lived here ___ ten years.",
                 "options": ["for", "since", "from", "during"],
                 "answer": 0,
-                "why": "ten years\nمدة، فتأخذ for."
+                "why": "ten years مدة، فتأخذ for."
             },
             {
                 "kind": "choice",

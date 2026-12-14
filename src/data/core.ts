@@ -972,7 +972,7 @@ export const CORE: any = {
                         "visits"
                     ],
                     "answer": 0,
-                    "why": "last week\nماضٍ، و visit تصبح visited."
+                    "why": "last week ماضٍ، و visit تصبح visited."
                 },
                 {
                     "kind": "say",
@@ -1046,7 +1046,7 @@ export const CORE: any = {
                         "Is"
                     ],
                     "answer": 0,
-                    "why": "الطلب يبدأ بـ\nCan I."
+                    "why": "الطلب يبدأ بـ Can I."
                 },
                 {
                     "kind": "choice",
@@ -1058,7 +1058,7 @@ export const CORE: any = {
                         "not now"
                     ],
                     "answer": 0,
-                    "why": "الموافقة: Yes,\nof course."
+                    "why": "الموافقة: Yes, of course."
                 },
                 {
                     "kind": "fix",
@@ -1067,7 +1067,7 @@ export const CORE: any = {
                         "Can I have the bill?",
                         "Can I have the bill, please?"
                     ],
-                    "why": "الطلب سؤال يبدأ بـ\nCan I."
+                    "why": "الطلب سؤال يبدأ بـ Can I."
                 },
                 {
                     "kind": "order",
@@ -1085,7 +1085,7 @@ export const CORE: any = {
                         "Is"
                     ],
                     "answer": 0,
-                    "why": "الطلب من شخص آخر يبدأ بـ\nCan you."
+                    "why": "الطلب من شخص آخر يبدأ بـ Can you."
                 },
                 {
                     "kind": "say",
@@ -1151,7 +1151,7 @@ export const CORE: any = {
                         "not to go"
                     ],
                     "answer": 0,
-                    "why": "نفي الاقتراح بـ\nLet's not."
+                    "why": "نفي الاقتراح بـ Let's not."
                 },
                 {
                     "kind": "fix",
@@ -1258,7 +1258,7 @@ export const CORE: any = {
                         "don't must"
                     ],
                     "answer": 0,
-                    "why": "must not\nتمنع الفعل."
+                    "why": "must not تمنع الفعل."
                 },
                 {
                     "kind": "fix",
@@ -1464,7 +1464,7 @@ export const CORE: any = {
                         "works"
                     ],
                     "answer": 0,
-                    "why": "every day\nعادة، فتأخذ المضارع البسيط."
+                    "why": "every day عادة، فتأخذ المضارع البسيط."
                 },
                 {
                     "kind": "choice",
@@ -2236,7 +2236,7 @@ export const CORE: any = {
                         "no"
                     ],
                     "answer": 0,
-                    "why": "I تأخذ\nam not."
+                    "why": "I تأخذ am not."
                 },
                 {
                     "kind": "choice",
@@ -2500,7 +2500,7 @@ export const CORE: any = {
                         "Those is my friend."
                     ],
                     "answer": 0,
-                    "why": "مفرد قريب:\nthis is."
+                    "why": "مفرد قريب: this is."
                 }
             ],
             "words_used": [
@@ -2594,7 +2594,7 @@ export const CORE: any = {
                         "sisteres"
                     ],
                     "answer": 0,
-                    "why": "how many\nيأخذ جمعًا."
+                    "why": "how many يأخذ جمعًا."
                 },
                 {
                     "kind": "say",
@@ -2700,7 +2700,7 @@ export const CORE: any = {
                         "childrens"
                     ],
                     "answer": 0,
-                    "why": "how many\nمع الجمع الشاذ children."
+                    "why": "how many مع الجمع الشاذ children."
                 },
                 {
                     "kind": "say",
@@ -3137,7 +3137,7 @@ export const CORE: any = {
                         "How old is you?"
                     ],
                     "answer": 0,
-                    "why": "how old\nثم are ثم you."
+                    "why": "how old ثم are ثم you."
                 }
             ],
             "words_used": [
@@ -3441,7 +3441,7 @@ export const CORE: any = {
                     "accept": [
                         "How old are you?"
                     ],
-                    "why": "للعمر\nhow old\nلا\nhow many."
+                    "why": "للعمر how old لا how many."
                 },
                 {
                     "kind": "order",
@@ -3793,7 +3793,7 @@ export const CORE: any = {
                         "How time is it?"
                     ],
                     "answer": 0,
-                    "why": "what time\nثم is ثم it."
+                    "why": "what time ثم is ثم it."
                 }
             ],
             "words_used": [
@@ -4513,7 +4513,7 @@ export const CORE: any = {
                         "like"
                     ],
                     "answer": "I would like some water.",
-                    "why": "would like\nثم الاسم."
+                    "why": "would like ثم الاسم."
                 },
                 {
                     "kind": "choice",
@@ -4536,7 +4536,7 @@ export const CORE: any = {
                         "I will like some water."
                     ],
                     "answer": 0,
-                    "why": "would like\nللطلب."
+                    "why": "would like للطلب."
                 }
             ],
             "words_used": [
@@ -4634,7 +4634,7 @@ export const CORE: any = {
                         "Yes, am I."
                     ],
                     "answer": 0,
-                    "why": "الجواب المهذب: Yes,\nof course."
+                    "why": "الجواب المهذب: Yes, of course."
                 },
                 {
                     "kind": "say",
@@ -4719,7 +4719,7 @@ export const CORE: any = {
                         "room"
                     ],
                     "answer": "I am in the living room.",
-                    "why": "living room\nكلمة واحدة."
+                    "why": "living room كلمة واحدة."
                 },
                 {
                     "kind": "choice",
@@ -4801,7 +4801,7 @@ export const CORE: any = {
                         "There have"
                     ],
                     "answer": 0,
-                    "why": "المفرد يأخذ\nthere is."
+                    "why": "المفرد يأخذ there is."
                 },
                 {
                     "kind": "choice",
@@ -4812,7 +4812,7 @@ export const CORE: any = {
                         "It are"
                     ],
                     "answer": 0,
-                    "why": "الجمع يأخذ\nthere are."
+                    "why": "الجمع يأخذ there are."
                 },
                 {
                     "kind": "fix",
@@ -4820,7 +4820,7 @@ export const CORE: any = {
                     "accept": [
                         "There are two chairs."
                     ],
-                    "why": "الجمع يأخذ\nthere are."
+                    "why": "الجمع يأخذ there are."
                 },
                 {
                     "kind": "order",
@@ -4831,7 +4831,7 @@ export const CORE: any = {
                         "is"
                     ],
                     "answer": "There is a table.",
-                    "why": "there is\nثم الاسم المفرد."
+                    "why": "there is ثم الاسم المفرد."
                 },
                 {
                     "kind": "choice",
@@ -4842,7 +4842,7 @@ export const CORE: any = {
                         "There are"
                     ],
                     "answer": 0,
-                    "why": "السؤال عن الجمع:\nAre there."
+                    "why": "السؤال عن الجمع: Are there."
                 },
                 {
                     "kind": "say",
@@ -4854,7 +4854,7 @@ export const CORE: any = {
                         "There have a bed in the room."
                     ],
                     "answer": 0,
-                    "why": "المفرد:\nthere is."
+                    "why": "المفرد: there is."
                 }
             ],
             "words_used": [
@@ -5052,7 +5052,7 @@ export const CORE: any = {
                         "window"
                     ],
                     "answer": "The chair is next to the window.",
-                    "why": "next to\nثم الاسم."
+                    "why": "next to ثم الاسم."
                 },
                 {
                     "kind": "say",
@@ -5167,7 +5167,7 @@ export const CORE: any = {
                         "I don't drinks coffee."
                     ],
                     "answer": 0,
-                    "why": "I don't\nثم المصدر."
+                    "why": "I don't ثم المصدر."
                 }
             ],
             "words_used": [
@@ -5451,7 +5451,7 @@ export const CORE: any = {
                         "much of"
                     ],
                     "answer": 0,
-                    "why": "a lot of\nمع الاثنين."
+                    "why": "a lot of مع الاثنين."
                 },
                 {
                     "kind": "fix",
@@ -5469,7 +5469,7 @@ export const CORE: any = {
                         "many"
                     ],
                     "answer": 0,
-                    "why": "السعر:\nhow much."
+                    "why": "السعر: how much."
                 },
                 {
                     "kind": "say",
@@ -5894,7 +5894,7 @@ export const CORE: any = {
                         "I am not work today."
                     ],
                     "answer": 0,
-                    "why": "am not\nثم الفعل + ing."
+                    "why": "am not ثم الفعل + ing."
                 }
             ],
             "words_used": [

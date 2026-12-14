@@ -29,7 +29,7 @@ export const A2U2_GRAMMAR: any[] = [
             { "kind": "choice", "q": "I'd like the blue ___.", "options": ["one", "ones", "it", "them"], "answer": 0, "why": "المفرد المذكور سابقًا يعود بـ one." },
             { "kind": "choice", "q": "These shoes are small. Do you have larger ___?", "options": ["ones", "one", "them", "some"], "answer": 0, "why": "الجمع يعود بـ ones." },
             { "kind": "fix", "wrong": "I'd like the black.", "accept": ["I'd like the black one.", "I'd like the black one"], "why": "بعد الصفة نضع one بدل تكرار الاسم." },
-            { "kind": "order", "tokens": ["do", "you", "one", "Which", "?", "prefer"], "answer": "Which one do you prefer?", "why": "السؤال عن الاختيار:\nWhich one." },
+            { "kind": "order", "tokens": ["do", "you", "one", "Which", "?", "prefer"], "answer": "Which one do you prefer?", "why": "السؤال عن الاختيار: Which one." },
             { "kind": "choice", "q": "This shirt is too big. Could I see a smaller ___?", "options": ["one", "ones", "it", "this"], "answer": 0, "why": "المفرد يعود بـ one." },
             { "kind": "say", "prompt_ar": "تطلب من البائع مقاسًا أكبر من دون تكرار كلمة القميص.", "accept": ["Do you have a larger one?", "Could I have a larger one?", "Do you have larger ones?"], "why": "Do you have a larger one?" }
         ],
@@ -64,7 +64,7 @@ export const A2U2_GRAMMAR: any[] = [
             { "kind": "choice", "q": "The shirt is not big ___.", "options": ["enough", "too", "very", "much"], "answer": 0, "why": "enough تأتي بعد الصفة." },
             { "kind": "fix", "wrong": "It's very expensive for me.", "accept": ["It's too expensive for me."], "why": "الشكوى من السعر تكون بـ too لا very." },
             { "kind": "order", "tokens": ["enough", "not", "It's", "big"], "answer": "It's not big enough.", "why": "not ثم الصفة ثم enough." },
-            { "kind": "choice", "q": "There are ___ people in the queue today.", "options": ["too many", "too much", "enough many", "very much"], "answer": 0, "why": "مع الجمع المعدود نستخدم\ntoo many." },
+            { "kind": "choice", "q": "There are ___ people in the queue today.", "options": ["too many", "too much", "enough many", "very much"], "answer": 0, "why": "مع الجمع المعدود نستخدم too many." },
             { "kind": "say", "prompt_ar": "تقول للبائع إن المقاس ضيّق جدًا.", "accept": ["It's too tight.", "This one is too tight.", "It is too tight."], "why": "It's too tight." }
         ],
         "quiz_ids": []

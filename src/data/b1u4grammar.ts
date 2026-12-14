@@ -45,7 +45,7 @@ export const B1U4_GRAMMAR: any[] = [
                     "waited"
                 ],
                 "answer": 0,
-                "why": "بدأ في الماضي وما زال مستمرًا:\nhave been\n+ -ing."
+                "why": "بدأ في الماضي وما زال مستمرًا: have been + -ing."
             },
             {
                 "kind": "choice",
@@ -57,7 +57,7 @@ export const B1U4_GRAMMAR: any[] = [
                     "worked"
                 ],
                 "answer": 0,
-                "why": "مع she نستخدم\nhas been\n+ -ing."
+                "why": "مع she نستخدم has been + -ing."
             },
             {
                 "kind": "fix",
@@ -65,7 +65,7 @@ export const B1U4_GRAMMAR: any[] = [
                 "accept": [
                     "I have been waiting for you since this morning."
                 ],
-                "why": "مع since نستخدم\nhave been\n+ -ing، لا المضارع المستمر."
+                "why": "مع since نستخدم have been + -ing، لا المضارع المستمر."
             },
             {
                 "kind": "order",
@@ -78,7 +78,7 @@ export const B1U4_GRAMMAR: any[] = [
                     "seven"
                 ],
                 "answer": "I have been waiting since seven.",
-                "why": "الترتيب: الفاعل، ثم\nhave been\n، ثم الفعل + ing، ثم since."
+                "why": "الترتيب: الفاعل، ثم have been ، ثم الفعل + ing، ثم since."
             },
             {
                 "kind": "choice",
@@ -99,7 +99,7 @@ export const B1U4_GRAMMAR: any[] = [
                     "I have been waiting for the bus since seven.",
                     "I have been waiting since seven."
                 ],
-                "why": "have been\n+ -ing مع since."
+                "why": "have been + -ing مع since."
             }
         ],
         "quiz_ids": []

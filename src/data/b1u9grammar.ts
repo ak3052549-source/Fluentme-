@@ -52,7 +52,7 @@ export const B1U9_GRAMMAR: any[] = [
                     "has been"
                 ],
                 "answer": 0,
-                "why": "that morning\nتثبت أن الكلام عن الماضي، فيرجع الزمن إلى was."
+                "why": "that morning تثبت أن الكلام عن الماضي، فيرجع الزمن إلى was."
             },
             {
                 "kind": "choice",
@@ -167,7 +167,7 @@ export const B1U9_GRAMMAR: any[] = [
                     "live"
                 ],
                 "answer": 0,
-                "why": "لا did في السؤال المنقول، و\nwhen I was a child\nتثبت الماضي، فيرجع الزمن إلى lived."
+                "why": "لا did في السؤال المنقول، و when I was a child تثبت الماضي، فيرجع الزمن إلى lived."
             },
             {
                 "kind": "choice",

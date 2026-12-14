@@ -34,7 +34,7 @@ export const A2U8_GRAMMAR: any[] = [
                 "q": "I ___ going to book the ticket tonight.",
                 "options": ["am", "is", "are", "be"],
                 "answer": 0,
-                "why": "مع I نستخدم am ثم\ngoing to\nثم المصدر."
+                "why": "مع I نستخدم am ثم going to ثم المصدر."
             },
             {
                 "kind": "choice",
@@ -47,13 +47,13 @@ export const A2U8_GRAMMAR: any[] = [
                 "kind": "fix",
                 "wrong": "I going to arrange an appointment.",
                 "accept": ["I am going to arrange an appointment."],
-                "why": "going to\nلا تأتي وحدها، بل تحتاج am أو is أو are قبلها."
+                "why": "going to لا تأتي وحدها، بل تحتاج am أو is أو are قبلها."
             },
             {
                 "kind": "order",
                 "tokens": ["I", "plan", "to", ".", "going", "am", "week", "my"],
                 "answer": "I am going to plan my week.",
-                "why": "الفاعل ثم am ثم\ngoing to\nثم المصدر."
+                "why": "الفاعل ثم am ثم going to ثم المصدر."
             },
             {
                 "kind": "choice",

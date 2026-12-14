@@ -33,14 +33,14 @@ export const A2U5_GRAMMAR: any[] = [
                 "q": "___ water do you want?",
                 "options": ["How much", "How many", "How long", "How often"],
                 "answer": 0,
-                "why": "water غير معدود، فنسأل عنه بـ\nHow much."
+                "why": "water غير معدود، فنسأل عنه بـ How much."
             },
             {
                 "kind": "choice",
                 "q": "How ___ eggs are there in the kitchen?",
                 "options": ["many", "much", "long", "old"],
                 "answer": 0,
-                "why": "eggs جمع معدود، فنسأل عنه بـ\nHow many."
+                "why": "eggs جمع معدود، فنسأل عنه بـ How many."
             },
             {
                 "kind": "fix",
@@ -59,7 +59,7 @@ export const A2U5_GRAMMAR: any[] = [
                 "q": "How ___ is the soup? Twelve pounds.",
                 "options": ["much", "many", "long", "far"],
                 "answer": 0,
-                "why": "السعر نسأل عنه بـ\nHow much."
+                "why": "السعر نسأل عنه بـ How much."
             },
             {
                 "kind": "say",
@@ -124,7 +124,7 @@ export const A2U5_GRAMMAR: any[] = [
                 "kind": "order",
                 "tokens": ["any", "nuts", "there", "the", "Are", "sauce", "?", "in"],
                 "answer": "Are there any nuts in the sauce?",
-                "why": "السؤال يبدأ بـ\nAre there\nثم any ثم الاسم."
+                "why": "السؤال يبدأ بـ Are there ثم any ثم الاسم."
             },
             {
                 "kind": "choice",

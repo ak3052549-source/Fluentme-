@@ -143,7 +143,7 @@ export const A2U4_GRAMMAR: any[] = [{
                 "They are"
             ],
             "answer": 0,
-            "why": "المفرد:\nThere is."
+            "why": "المفرد: There is."
         },
         {
             "kind": "choice",
@@ -155,7 +155,7 @@ export const A2U4_GRAMMAR: any[] = [{
                 "There be"
             ],
             "answer": 0,
-            "why": "الجمع:\nThere are."
+            "why": "الجمع: There are."
         },
         {
             "kind": "fix",
@@ -163,7 +163,7 @@ export const A2U4_GRAMMAR: any[] = [{
             "accept": [
                 "There are two towels in the room."
             ],
-            "why": "مع الجمع\nthere are."
+            "why": "مع الجمع there are."
         },
         {
             "kind": "order",
@@ -174,7 +174,7 @@ export const A2U4_GRAMMAR: any[] = [{
                 "garage"
             ],
             "answer": "There is a garage.",
-            "why": "There is\nثم المفرد."
+            "why": "There is ثم المفرد."
         },
         {
             "kind": "choice",
@@ -186,7 +186,7 @@ export const A2U4_GRAMMAR: any[] = [{
                 "Has there"
             ],
             "answer": 0,
-            "why": "luggage غير معدود:\nIs there."
+            "why": "luggage غير معدود: Is there."
         },
         {
             "kind": "say",

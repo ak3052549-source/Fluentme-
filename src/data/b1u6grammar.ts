@@ -155,7 +155,7 @@ export const B1U6_GRAMMAR: any[] = [
                     "so a"
                 ],
                 "answer": 0,
-                "why": "بعد الفراغ اسم مفرد، فنستخدم\nsuch a."
+                "why": "بعد الفراغ اسم مفرد، فنستخدم such a."
             },
             {
                 "kind": "fix",
@@ -163,7 +163,7 @@ export const B1U6_GRAMMAR: any[] = [
                 "accept": [
                     "It was such a confusing timetable."
                 ],
-                "why": "so لا تأتي قبل اسم، ومع الاسم المفرد نقول\nsuch a."
+                "why": "so لا تأتي قبل اسم، ومع الاسم المفرد نقول such a."
             },
             {
                 "kind": "order",
@@ -176,7 +176,7 @@ export const B1U6_GRAMMAR: any[] = [
                     "timetable"
                 ],
                 "answer": "It was such a confusing timetable.",
-                "why": "such a\nقبل الاسم."
+                "why": "such a قبل الاسم."
             },
             {
                 "kind": "choice",
@@ -188,7 +188,7 @@ export const B1U6_GRAMMAR: any[] = [
                     "so much"
                 ],
                 "answer": 0,
-                "why": "صفة وحدها بعد الفراغ، ثم that:\nso annoyed that."
+                "why": "صفة وحدها بعد الفراغ، ثم that: so annoyed that."
             },
             {
                 "kind": "say",
@@ -197,7 +197,7 @@ export const B1U6_GRAMMAR: any[] = [
                     "The timetable is so annoying. It is such an annoying timetable.",
                     "The timetable is so annoying."
                 ],
-                "why": "so مع الصفة، و\nsuch a\nمع الاسم."
+                "why": "so مع الصفة، و such a مع الاسم."
             }
         ]
     }

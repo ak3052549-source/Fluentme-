@@ -65,7 +65,7 @@ export const A2U6_GRAMMAR: any[] = [
                 "q": "Come ___ of the station and turn left.",
                 "options": ["out", "over", "along", "past"],
                 "answer": 0,
-                "why": "الخروج من المحطة:\nout of."
+                "why": "الخروج من المحطة: out of."
             },
             {
                 "kind": "say",
@@ -147,7 +147,7 @@ export const A2U6_GRAMMAR: any[] = [
                 "Along"
             ],
                 "answer": 0,
-                "why": "بعد العمل:\nAfter work."
+                "why": "بعد العمل: After work."
             },
             {
                 "kind": "say",

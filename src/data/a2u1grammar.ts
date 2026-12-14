@@ -33,14 +33,14 @@ export const A2U1_GRAMMAR: any[] = [
                 "q": "___ you open the window, please?",
                 "options": ["Could", "Do", "Are", "Is"],
                 "answer": 0,
-                "why": "الطلب المؤدب يبدأ بـ\nCould you."
+                "why": "الطلب المؤدب يبدأ بـ Could you."
             },
             {
                 "kind": "choice",
                 "q": "___ I use your phone for a minute?",
                 "options": ["Could", "Am", "Do", "Have"],
                 "answer": 0,
-                "why": "لطلب شيء لنفسك:\nCould I."
+                "why": "لطلب شيء لنفسك: Could I."
             },
             {
                 "kind": "fix",
@@ -59,7 +59,7 @@ export const A2U1_GRAMMAR: any[] = [
                 "q": "Could you say that again? — ___.",
                 "options": ["Of course", "Not at all", "You're welcome", "Yes, I am"],
                 "answer": 0,
-                "why": "الموافقة على الطلب:\nOf course."
+                "why": "الموافقة على الطلب: Of course."
             },
             {
                 "kind": "say",

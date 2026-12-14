@@ -149,7 +149,7 @@ export const B1U8_GRAMMAR: any[] = [
                     "was closing"
                 ],
                 "answer": 0,
-                "why": "الإغلاق وقع قبل الوصول، فهو الحدث الأول:\nhad closed."
+                "why": "الإغلاق وقع قبل الوصول، فهو الحدث الأول: had closed."
             },
             {
                 "kind": "choice",
@@ -161,7 +161,7 @@ export const B1U8_GRAMMAR: any[] = [
                     "was calling"
                 ],
                 "answer": 0,
-                "why": "الحدث الثاني في الماضي البسيط called، والأول في\nhad left."
+                "why": "الحدث الثاني في الماضي البسيط called، والأول في had left."
             },
             {
                 "kind": "fix",
@@ -193,7 +193,7 @@ export const B1U8_GRAMMAR: any[] = [
                     "was sending"
                 ],
                 "answer": 0,
-                "why": "before I asked\nيجعله حدثًا أسبق، فيأخذ\nhad sent."
+                "why": "before I asked يجعله حدثًا أسبق، فيأخذ had sent."
             },
             {
                 "kind": "say",
@@ -202,7 +202,7 @@ export const B1U8_GRAMMAR: any[] = [
                     "The train had left before I arrived.",
                     "The train had already left before I arrived."
                 ],
-                "why": "الحدث الأسبق\nhad left\n، ثم\nbefore I arrived."
+                "why": "الحدث الأسبق had left ، ثم before I arrived."
             }
         ]
     }
