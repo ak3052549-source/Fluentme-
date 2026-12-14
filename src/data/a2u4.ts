@@ -42,7 +42,7 @@ export const A2U4: any[] = [
     { "id": "A2U4-40", "unit": "A2U4", "en": "cancel", "ar": "يلغي", "pos": "فعل", "ex_en": "I would like to cancel the extra night.", "ex_ar": "أريد إلغاء الليلة الإضافية.", "text": "D56", "src": "added", "group": "المشكلة والحل", "section": "A2U4S3" },
     { "id": "A2U4-41", "unit": "A2U4", "en": "extra", "ar": "إضافي", "pos": "صفة", "ex_en": "Is there an extra charge?", "ex_ar": "هل هناك رسوم إضافية؟", "text": "D56", "src": "added", "group": "المشكلة والحل", "section": "A2U4S3" },
     { "id": "A2U4-42", "unit": "A2U4", "en": "include", "ar": "يشمل", "pos": "فعل", "ex_en": "Is breakfast included?", "ex_ar": "هل الفطور مشمول؟", "text": "D56", "src": "added", "group": "المشكلة والحل", "section": "A2U4S3" },
-    { "id": "A2U4-43", "unit": "A2U4", "en": "charge", "ar": "رسم", "pos": "اسم", "ex_en": "There is no charge for the garage.", "ex_ar": "لا توجد رسوم للمرآب.", "text": "D56", "src": "added", "group": "المشكلة والحل", "section": "A2U4S3" },
+    { "id": "A2U4-43", "unit": "A2U4", "en": "charge", "ar": "تكلفة", "pos": "اسم", "ex_en": "There is no charge for the garage.", "ex_ar": "لا توجد تكلفة للمرآب.", "text": "D56", "src": "added", "group": "المشكلة والحل", "section": "A2U4S3" },
     { "id": "A2U4-44", "unit": "A2U4", "en": "complaint", "ar": "شكوى", "pos": "اسم", "ex_en": "I have a complaint about my room.", "ex_ar": "لدي شكوى عن غرفتي.", "text": "D56", "src": "added", "group": "المشكلة والحل", "section": "A2U4S3" }
 ];
 

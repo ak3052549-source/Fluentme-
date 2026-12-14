@@ -5,10 +5,10 @@ export const U9: any[] = [
         "id": "U9-1",
         "unit": "U9",
         "en": "have",
-        "ar": "يملك",
+        "ar": "لديه",
         "pos": "فعل",
         "ex_en": "I had a small car last year.",
-        "ex_ar": "كنت أملك سيارة صغيرة العام الماضي.",
+        "ex_ar": "كان لديّ سيارة صغيرة العام الماضي.",
         "src": "added",
         "section": "U9S1"
     },
