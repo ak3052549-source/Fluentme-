@@ -509,11 +509,12 @@ export function Listening({ onExit }: { onExit: () => void }) {
 
     async function downloadAudio() {
         setDlNote('');
-        setDl({ done: 0, total: Object.keys(DLG_AUDIO).length });
+        const total = Object.keys(DLG_AUDIO).length;
+        setDl({ done: 0, total });
         const got = await offline.downloadAll(DLG_AUDIO, (p) => setDl({ done: p.done, total: p.total }));
         setOffUrls((prev) => ({ ...prev, ...got.urls }));
         setDl(null);
-        if (got.failed.length) setDlNote('تم تنزيل ' + fmt(got.total - got.failed.length) + ' من ' + fmt(got.total) + '، والباقي يحتاج إنترنت.');
+        if (got.failed.length) setDlNote('تم تنزيل ' + fmt(total - got.failed.length) + ' من ' + fmt(total) + '، والباقي يحتاج إنترنت.');
         else setDlNote('');
     }
     const audioRef = useRef<HTMLAudioElement | null>(null);

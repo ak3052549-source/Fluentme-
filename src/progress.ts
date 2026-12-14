@@ -44,26 +44,32 @@ export function today(): string {
 
 export function load(): Progress {
     if (memory) return memory;
+    // Every branch builds the value in a local and hands that same value back,
+    // so the return is a Progress and not a Progress-or-null the compiler has to
+    // take on trust.
+    let next: Progress = { ...blank };
     try {
         const raw = window.localStorage.getItem(KEY);
         if (raw) {
             try {
                 const parsed = JSON.parse(raw);
                 const obj = parsed && parsed.v === STORAGE_VERSION && parsed.p ? parsed.p : parsed;
-                memory = { ...blank, ...obj };
+                next = { ...blank, ...obj };
                 memoryStamp = Number(window.localStorage.getItem(KEY + '.at')) || 0;
-                return memory;
+                memory = next;
+                return next;
             } catch {
                 /* fall through to the plain read below */
             }
         }
         memoryStamp = Number(window.localStorage.getItem(KEY + '.at')) || 0;
-        memory = raw ? { ...blank, ...JSON.parse(raw) } : { ...blank };
+        next = raw ? { ...blank, ...JSON.parse(raw) } : { ...blank };
     } catch (e) {
         storageOk = false;
-        memory = { ...blank };
+        next = { ...blank };
     }
-    return memory;
+    memory = next;
+    return next;
 }
 
 let memoryStamp = 0;
