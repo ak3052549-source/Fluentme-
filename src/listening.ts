@@ -1023,6 +1023,27 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "How long should you keep resting?", options: ["one more week", "two days", "a month", "no more"], answer: 0, why: "\"Keep the rest for one more week\"" },
         { q: "When should you come back to the clinic?", options: ["only if it gets worse", "every week", "tomorrow", "in a month"], answer: 0, why: "\"Come back to the clinic only if it gets worse.\"" },
     ],
+    D54: [
+        { q: "What does the receptionist ask for?", options: ["the passport", "the key", "the money", "the form"], answer: 0, why: "\"Here is my passport.\"" },
+        { q: "Which room does the guest want?", options: ["a double", "a single", "two singles", "a family room"], answer: 0, why: "\"A double, please.\"" },
+        { q: "Is a room free tonight?", options: ["yes, one room", "no, the hotel is full", "only tomorrow", "only next week"], answer: 0, why: "\"Yes, one room is free.\"" },
+        { q: "Where is the lift?", options: ["behind him, next to the stairs", "in front of the desk", "in the room", "outside the hotel"], answer: 0, why: "\"Behind you, next to the stairs.\"" },
+        { q: "What is in the room?", options: ["towels, soap, a pillow, a blanket and a sheet", "only towels", "nothing", "a television"], answer: 0, why: "\"Are there towels and soap in the room?\"" },
+    ],
+    D55: [
+        { q: "How many nights is the booking for?", options: ["two", "one", "three", "four"], answer: 0, why: "\"Yes, for two nights.\"" },
+        { q: "Where is the guest's luggage?", options: ["in the car", "in the room", "at the desk", "in the garage"], answer: 0, why: "\"is your luggage in the car?\"" },
+        { q: "What is the view from the room?", options: ["the garden", "the street", "the sea", "the garage"], answer: 0, why: "\"a small balcony with a view of the garden\"" },
+        { q: "Where is the password?", options: ["on the card", "on the door", "at the desk", "in the room"], answer: 0, why: "\"the password is on the card\"" },
+        { q: "Who is at the hotel until six?", options: ["the manager", "the receptionist", "the guest", "the driver"], answer: 0, why: "\"The manager is here until six.\"" },
+    ],
+    D56: [
+        { q: "What is the complaint about?", options: ["a noisy room and a broken heater", "a cold breakfast", "a late key", "a lost suitcase"], answer: 0, why: "\"It is noisy at night, and the heater is broken.\"" },
+        { q: "What else does not work?", options: ["the lamp and the remote", "the lift", "the shower", "the door"], answer: 0, why: "\"The lamp and the remote do not work either.\"" },
+        { q: "What does the new room have?", options: ["a balcony and a view of the garden", "a garage", "a big television", "two beds"], answer: 0, why: "\"It has a balcony and a view of the garden.\"" },
+        { q: "What is included?", options: ["the wifi", "the laundry", "the garage", "the iron"], answer: 0, why: "\"Yes, it is included.\"" },
+        { q: "When must the guest cancel to avoid a charge?", options: ["before noon", "before ten", "after noon", "at checkout"], answer: 0, why: "\"tell me before noon, and there is no charge.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
@@ -1079,4 +1100,7 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?
     D51: { a: 'أنت', b: 'موظف الاستقبال', r: 'موظف الاستقبال', d: 'الطبيب' },
     D52: { a: 'أنت', b: 'موظف الاستقبال', r: 'موظف الاستقبال', d: 'الطبيب' },
     D53: { a: 'أنت', b: 'الطبيب', d: 'الطبيب' },
+    D54: { a: 'أنت', b: 'موظف الاستقبال', r: 'موظف الاستقبال' },
+    D55: { a: 'أنت', b: 'موظف الاستقبال', r: 'موظف الاستقبال' },
+    D56: { a: 'أنت', b: 'موظف الاستقبال', r: 'موظف الاستقبال' },
 };

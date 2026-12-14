@@ -16,7 +16,7 @@ const SEED_ON = false;
 // throwaway build names the state here instead.
 const SEED_STATE: SeedState | null = null;
 
-export type SeedState = 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list';
+export type SeedState = 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list';
 
 // A seeded state can also open the screen being reviewed, so a screenshot of a
 // grammar card or a dialogue costs one build and no clicking.
@@ -32,8 +32,10 @@ export function seedScreen(): SeedScreen {
     if (SEED_STATE === 'a2list') return { screen: 'home', wordsUnit: 'A2U1' };
     if (SEED_STATE === 'u2list') return { screen: 'home', wordsUnit: 'A2U2' };
     if (SEED_STATE === 'u3list') return { screen: 'home', wordsUnit: 'A2U3' };
+    if (SEED_STATE === 'u4list') return { screen: 'home', wordsUnit: 'A2U4' };
     if (SEED_STATE === 'u2') return { screen: 'home' };
     if (SEED_STATE === 'u3') return { screen: 'home' };
+    if (SEED_STATE === 'u4') return { screen: 'home' };
     if (SEED_STATE === 'exam') return { screen: 'home', examUnit: 'U1' };
     return {};
 }
@@ -113,6 +115,13 @@ export function seedFromUrl(): Progress | null {
         [0, 1, 2, 3, 4, 5, 6].forEach((back) => { days[dayKey(back)] = 1; });
         p.days = days;
         p.streak = 7;
+        return p;
+    }
+    if (state === 'u4' || state === 'u4list') {
+        // A1 done, A2 U1 to U3 done, A2 U4 open.
+        units.filter((u) => ['A2U1','A2U2','A2U3','A2U4'].indexOf(u) < 0).forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
+        ['A2U1', 'A2U2', 'A2U3'].forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
+        p.placement = 'A1';
         return p;
     }
     if (state === 'u3' || state === 'u3list') {

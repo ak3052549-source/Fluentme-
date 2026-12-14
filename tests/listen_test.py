@@ -51,7 +51,7 @@ for did, n in sets.items():
 # A1's dialogues live in core.ts; A2's live in their own unit files, so the walk
 # has to read both or it would pass a level it never looked at.
 dialogues = [x['id'] for x in C['dialogues']]
-for f in ('src/data/a2u1grammar.ts', 'src/data/a2u2grammar.ts', 'src/data/a2u3grammar.ts'):
+for f in ('src/data/a2u1grammar.ts', 'src/data/a2u2grammar.ts', 'src/data/a2u3grammar.ts', 'src/data/a2u4grammar.ts'):
     try:
         dialogues += re.findall(r'"id": "(D\d+)"', open(f).read())
     except FileNotFoundError:
