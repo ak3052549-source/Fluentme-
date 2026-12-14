@@ -29,6 +29,7 @@ import { A2U3_GRAMMAR, A2U3_DIALOGUES } from './a2u3grammar';
 import { A2U4_GRAMMAR, A2U4_DIALOGUES } from './a2u4grammar';
 import { A2U2_GRAMMAR, A2U2_DIALOGUES } from './a2u2grammar';
 import { A2U5_GRAMMAR, A2U5_DIALOGUES } from './a2u5grammar';
+import { A2U6_GRAMMAR, A2U6_DIALOGUES } from './a2u6grammar';
 
 export const ALIAS: Record<string, string> = {
     "U8-7": "U1-18",
@@ -86,7 +87,7 @@ export const D: any = {
     ...CORE,
     vocab: VOCAB,
     units: [...(CORE.units || []), A2U1_UNIT, A2U2_UNIT, A2U3_UNIT, A2U4_UNIT, A2U5_UNIT],
-    grammar: [...(CORE.grammar || []), ...A2U1_GRAMMAR, ...A2U2_GRAMMAR, ...A2U3_GRAMMAR, ...A2U4_GRAMMAR, ...A2U5_GRAMMAR],
-    dialogues: [...(CORE.dialogues || []), ...A2U1_DIALOGUES, ...A2U2_DIALOGUES, ...A2U3_DIALOGUES, ...A2U4_DIALOGUES, ...A2U5_DIALOGUES],
+    grammar: [...(CORE.grammar || []), ...A2U1_GRAMMAR, ...A2U2_GRAMMAR, ...A2U3_GRAMMAR, ...A2U4_GRAMMAR, ...A2U5_GRAMMAR, ...A2U6_GRAMMAR],
+    dialogues: [...(CORE.dialogues || []), ...A2U1_DIALOGUES, ...A2U2_DIALOGUES, ...A2U3_DIALOGUES, ...A2U4_DIALOGUES, ...A2U5_DIALOGUES, ...A2U6_DIALOGUES],
     phrases: [...(CORE.phrases || []), ...A2U1_PATTERNS, ...A2U2_PATTERNS, ...A2U3_PATTERNS, ...A2U4_PATTERNS, ...A2U5_PATTERNS],
 };

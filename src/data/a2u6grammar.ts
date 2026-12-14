@@ -1,7 +1,145 @@
-// A2 U6's three texts, on the level's pass structure: D60 asking the way at a
-// slow pace, D61 the same errand at natural speed carrying every one of the
-// unit's 44 words, D62 a new short text at the port the next morning that
-// reuses the words the learner needs again: the fare, the timetable, the hire.
+// A2 U6's two points. Written to the A1 standard: the rule opens with the
+// meaning and its second sentence carries the insight, the forms table is what
+// the learner copies, the mistake is written wrong form first, and the six
+// exercises cover choice, fix, order and say.
+export const A2U6_GRAMMAR: any[] = [
+    {
+        "id": "A2G11",
+        "order": 69,
+        "level": "A2",
+        "unit": "A2U6",
+        "block": "A",
+        "family": "G38",
+        "title_ar": "حروف الجر للحركة: through و across و along",
+        "title_en": "prepositions of movement",
+        "book_ref": "",
+        "rule_ar": "حروف الجر للمكان تقول أين أنت، وحروف الحركة تقول من أين إلى أين تمشي. نقول go to the station و go into the tunnel و come out of the station. و through تعني داخل شيء ثم خارجه: through the tunnel. و across تعني على سطح تعبره: across the road. و along تعني بمحاذاة: along the street. و past تعني تمر بشيء وتتركه: past the roundabout. و over و under فوق وتحت.",
+        "forms": [
+            { "label": "إلى داخل", "example": "Go into the station. / Come out of the tunnel." },
+            { "label": "عبر", "example": "Walk through the tunnel. / Cross across the road." },
+            { "label": "بمحاذاة", "example": "Go along this street." },
+            { "label": "بعد شيء", "example": "Go past the roundabout. / The bank is past the square." },
+            { "label": "فوق وتحت", "example": "The bus goes over the bridge. / The metro goes under it." }
+        ],
+        "common_mistake_ar": "الخطأ|Go across the tunnel.\nالصواب|Go through the tunnel.",
+        "example": "Go through the tunnel and along the street. / The bus goes over the bridge. / Walk past the roundabout.",
+        "examples": [
+            "Go through the tunnel and along the street.",
+            "The bus goes over the bridge.",
+            "Walk past the roundabout."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "Go ___ the tunnel and you will see the station.",
+                "options": ["through", "across", "on", "at"],
+                "answer": 0,
+                "why": "النفق شيء تدخل فيه ثم تخرج، فنستخدم through."
+            },
+            {
+                "kind": "choice",
+                "q": "The bus goes ___ the bridge.",
+                "options": ["over", "under", "along", "into"],
+                "answer": 0,
+                "why": "الأتوبيس يمر فوق الجسر، فنستخدم over."
+            },
+            {
+                "kind": "fix",
+                "wrong": "Walk across the street to the corner.",
+                "accept": ["Walk along the street to the corner."],
+                "why": "المشي بمحاذاة الشارع حتى الناصية، فنستخدم along."
+            },
+            {
+                "kind": "order",
+                "tokens": ["the roundabout", "go", "past"],
+                "answer": "Go past the roundabout.",
+                "why": "الفعل ثم past ثم الشيء الذي تمر به."
+            },
+            {
+                "kind": "choice",
+                "q": "Come ___ of the station and turn left.",
+                "options": ["out", "over", "along", "past"],
+                "answer": 0,
+                "why": "الخروج من المحطة: out of."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تشرح لصديقك أنه يمشي في النفق ثم على طول الشارع.",
+                "accept": ["Go through the tunnel and along the street.", "Walk through the tunnel and along the street."],
+                "why": "Go through the tunnel and along the street."
+            }
+        ],
+        "quiz_ids": []
+    },
+    {
+        "id": "A2G12",
+        "order": 70,
+        "level": "A2",
+        "unit": "A2U6",
+        "block": "H",
+        "family": "G9",
+        "title_ar": "when و before و after: الجملة الزمنية",
+        "title_en": "when, before and after",
+        "book_ref": "",
+        "rule_ar": "الجملة الزمنية تقول متى يحدث الشيء: when تحدد الوقت، و before تعني قبل، و after تعني بعد. وبعد when و before و after يأتي فعل في المضارع حتى لو كان الكلام عن الغد: When I arrive, I will call you، ولا نقول When I will arrive. ويمكن أن يأتي بعدها اسم فقط: before lunch و after work.",
+        "forms": [
+            { "label": "when", "example": "When you arrive, call me. / When I am late, I take the metro." },
+            { "label": "before", "example": "Call me before you leave. / before lunch" },
+            { "label": "after", "example": "After I eat, I go back to work. / after work" },
+            { "label": "مع اسم فقط", "example": "before the meeting / after the film" }
+        ],
+        "common_mistake_ar": "الخطأ|When I will arrive, I will call you.\nالصواب|When I arrive, I will call you.",
+        "example": "When you reach the square, turn left. / Call me before you leave. / After work, I go home.",
+        "examples": [
+            "When you reach the square, turn left.",
+            "Call me before you leave.",
+            "After work, I go home."
+        ],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "___ you arrive at the station, call me.",
+                "options": ["When", "Before", "After", "Until"],
+                "answer": 0,
+                "why": "الوقت الذي تصل فيه: When."
+            },
+            {
+                "kind": "choice",
+                "q": "I will call you ___ I leave the office.",
+                "options": ["before", "when", "after", "past"],
+                "answer": 0,
+                "why": "المكالمة قبل الخروج، فنستخدم before."
+            },
+            {
+                "kind": "fix",
+                "wrong": "When I will arrive, I will call you.",
+                "accept": ["When I arrive, I will call you."],
+                "why": "بعد when نستخدم المضارع لا will."
+            },
+            {
+                "kind": "order",
+                "tokens": ["lunch", "call", "me", "before"],
+                "answer": "Call me before lunch.",
+                "why": "before ثم الاسم مباشرة."
+            },
+            {
+                "kind": "choice",
+                "q": "___ work, I go home and eat.",
+                "options": ["After", "Before", "When", "Along"],
+                "answer": 0,
+                "why": "بعد العمل: After work."
+            },
+            {
+                "kind": "say",
+                "prompt_ar": "تقول إنك ستتصل بصديقك حين تصل إلى المحطة.",
+                "accept": ["When I arrive at the station, I will call you.", "I will call you when I arrive at the station."],
+                "why": "When I arrive at the station, I will call you."
+            }
+        ],
+        "quiz_ids": []
+    }
+];
+
 export const A2U6_DIALOGUES = [
     {
         "id": "D60",
@@ -17,7 +155,7 @@ export const A2U6_DIALOGUES = [
             { "who": "A", "en": "Is there a crossing before the square?", "ar": "هل هناك معبر قبل الميدان؟" },
             { "who": "B", "en": "Yes, after the bridge. Cross there, not at the corner, and never in the lane.", "ar": "نعم، بعد الجسر. اعبر هناك، لا عند الناصية، ولا في الحارة المرورية أبدًا." },
             { "who": "A", "en": "And after the crossing?", "ar": "وبعد المعبر؟" },
-            { "who": "B", "en": "Go through the tunnel under the bridge, and the entrance is on your right, after the junction. The platform is on the first floor.", "ar": "امشِ عبر النفق تحت الجسر، والمدخل على يمينك بعد التقاطع. رصيف المحطة في الأسفل." },
+            { "who": "B", "en": "Go through the tunnel under the bridge, and the entrance is on your right, after the junction. The platform is on the ground floor.", "ar": "امشِ عبر النفق تحت الجسر، والمدخل على يمينك بعد التقاطع. رصيف المحطة في الأسفل." },
             { "who": "A", "en": "Through the tunnel. What is the distance from here?", "ar": "عبر النفق. ما المسافة من هنا؟" },
             { "who": "B", "en": "About one kilometre. If you are in a hurry, take the bus. The stop is on the other side, past the roundabout.", "ar": "نحو كيلومتر. إن كنت في عجلة، خذ الأتوبيس. الموقف على الجانب الآخر، بعد الدوّار." },
             { "who": "A", "en": "I have a map, but the directions are not clear. The pavement is good, so I will walk.", "ar": "لديّ خريطة، لكن الاتجاهات غير واضحة. الرصيف جيد، فسأمشي." },
@@ -42,9 +180,9 @@ export const A2U6_DIALOGUES = [
             { "who": "A", "en": "I am in a hurry, so I will take the bus. Where is the stop?", "ar": "أنا في عجلة، فسآخذ الأتوبيس. أين الموقف؟" },
             { "who": "B", "en": "On the other side, past the roundabout. The route number is twelve, and the bus goes through the centre.", "ar": "على الجانب الآخر، بعد الدوّار. رقم خط السير اثنا عشر، والأتوبيس يمر بالمركز." },
             { "who": "A", "en": "Do I need a ticket from the driver?", "ar": "هل أحتاج تذكرة من السائق؟" },
-            { "who": "B", "en": "Yes, or you can pay at the stop. The fare is ten dollars.", "ar": "نعم، أو من الماكينة عند الموقف. الأجرة عشرة دولارات." },
+            { "who": "B", "en": "Yes, or you can pay at the stop. The fare is ten dollars.", "ar": "نعم، أو يمكنك الدفع عند الموقف. الأجرة عشرة دولارات." },
             { "who": "A", "en": "And where is the platform for the metro?", "ar": "وأين رصيف المترو؟" },
-            { "who": "B", "en": "On the first floor, on the left. The timetable is on the wall, and the last train leaves late in the evening.", "ar": "في الأسفل، على اليسار. جدول المواعيد على الحائط، وآخر قطار في منتصف الليل." },
+            { "who": "B", "en": "On the ground floor, on the left. The timetable is on the wall, and the last train leaves late in the evening.", "ar": "في الأسفل، على اليسار. جدول المواعيد على الحائط، وآخر قطار يغادر في وقت متأخر من المساء." },
             { "who": "A", "en": "Is the metro faster than the bus to the centre?", "ar": "هل المترو أسرع من الأتوبيس إلى المركز؟" },
             { "who": "B", "en": "Yes, but the bus goes over the bridge, and the metro goes through it. The trip is ten minutes.", "ar": "نعم، لكن الأتوبيس يعبر فوق الجسر، والمترو يمر عبره. الرحلة عشر دقائق." },
             { "who": "A", "en": "Tomorrow I want to go to the port. It is a long trip, so is there a ferry?", "ar": "غدًا أريد الذهاب إلى الميناء. إنها رحلة طويلة، فهل هناك معدية؟" },

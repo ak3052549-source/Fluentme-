@@ -48,3 +48,30 @@ export const A2U6: any[] = [
     { "id": "A2U6-41", "unit": "A2U6", "en": "tour", "ar": "جولة", "pos": "اسم", "ex_en": "We took a tour of the old town.", "ex_ar": "أخذنا جولة في المدينة القديمة.", "text": "D62", "group": "الميناء والرحلة", "src": "added", "section": "A2U6S2" },
     { "id": "A2U6-42", "unit": "A2U6", "en": "guide", "ar": "مرشد", "pos": "اسم", "ex_en": "The guide speaks English.", "ex_ar": "المرشد يتحدث الإنجليزية.", "text": "D62", "group": "الميناء والرحلة", "src": "added", "section": "A2U6S2" }
 ];
+
+export const A2U6_PATTERNS = [
+    { "id": "A2U6-P1", "unit": "A2U6", "en": "Could you tell me the way to the station?", "ar": "هل يمكنك أن تدلني على طريق المحطة؟", "when_ar": "تسأل عن الطريق", "src": "added" },
+    { "id": "A2U6-P2", "unit": "A2U6", "en": "Is it far?", "ar": "هل هي بعيدة؟", "when_ar": "تسأل عن المسافة", "src": "added" },
+    { "id": "A2U6-P3", "unit": "A2U6", "en": "Go straight and turn left.", "ar": "امشِ على طول ثم انعطف يسارًا.", "when_ar": "تعطي الاتجاه", "src": "added" },
+    { "id": "A2U6-P4", "unit": "A2U6", "en": "Where is the bus stop?", "ar": "أين موقف الأتوبيس؟", "when_ar": "تسأل عن الموقف", "src": "added" },
+    { "id": "A2U6-P5", "unit": "A2U6", "en": "Which bus goes to the centre?", "ar": "أي أتوبيس يذهب إلى المركز؟", "when_ar": "تسأل عن خط السير", "src": "added" },
+    { "id": "A2U6-P6", "unit": "A2U6", "en": "How much is the fare?", "ar": "كم الأجرة؟", "when_ar": "تسأل عن السعر", "src": "added" },
+    { "id": "A2U6-P7", "unit": "A2U6", "en": "Do I need a ticket?", "ar": "هل أحتاج تذكرة؟", "when_ar": "تسأل عن التذكرة", "src": "added" },
+    { "id": "A2U6-P8", "unit": "A2U6", "en": "Get off at the next stop.", "ar": "انزل عند الموقف التالي.", "when_ar": "تقول متى تنزل", "src": "added" },
+    { "id": "A2U6-P9", "unit": "A2U6", "en": "What time does the ferry leave?", "ar": "في أي ساعة تنطلق المعدية؟", "when_ar": "تسأل عن الموعد", "src": "added" },
+    { "id": "A2U6-P10", "unit": "A2U6", "en": "I am in a hurry.", "ar": "أنا في عجلة.", "when_ar": "تقول إنك مستعجل", "src": "added" }
+];
+
+export const A2U6_UNIT = {
+    "id": "A2U6",
+    "level": "A2",
+    "title_ar": "الطريق والمواصلات",
+    "title_en": "The way and transport",
+    "goal_ar": "تسأل عن الطريق، وتفهم الاتجاهات، وتأخذ أتوبيسًا أو مترو وتدفع الأجرة.",
+    "book_ref": "",
+    "vocab_ids": A2U6.map((w) => w.id),
+    "sections": [
+        { "id": "A2U6S1", "title_ar": "السؤال عن الطريق", "vocab_ids": A2U6.slice(0, 26).map((w) => w.id) },
+        { "id": "A2U6S2", "title_ar": "المواصلات والميناء", "vocab_ids": A2U6.slice(26).map((w) => w.id) }
+    ]
+};

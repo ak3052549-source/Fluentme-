@@ -1065,9 +1065,33 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does the customer ask about the coffee?", options: ["a refill later", "a second cup now", "sugar", "milk"], answer: 0, why: "\"Can I have a refill of the coffee later?\"" },
         { q: "How much is the bill?", options: ["twelve dollars", "twenty dollars", "ten dollars", "eighteen dollars"], answer: 0, why: "\"Twelve dollars, and the tip is in the bill.\"" },
     ],
+    D60: [
+        { q: "What is the man looking for?", options: ["the metro station", "the bus stop", "a taxi", "the park"], answer: 0, why: "\"Could you tell me the way to the metro station?\"" },
+        { q: "Where does he turn left?", options: ["at the traffic lights", "at the bridge", "at the park", "at the square"], answer: 0, why: "\"then turn left at the traffic lights.\"" },
+        { q: "How far is the station?", options: ["three blocks", "three kilometres", "ten blocks", "one minute"], answer: 0, why: "\"Three blocks, about five hundred metres.\"" },
+        { q: "Where is the entrance?", options: ["on the right, after the junction", "on the left, before the bridge", "opposite the park", "next to the tunnel"], answer: 0, why: "\"the entrance is on your right, after the junction.\"" },
+        { q: "Why does he decide to walk?", options: ["the pavement is good", "the bus is late", "he has no money", "the station is closed"], answer: 0, why: "\"The pavement is good, so I will walk.\"" },
+    ],
+    D61: [
+        { q: "Where is the station?", options: ["opposite the square, next to a park", "behind the bridge", "in the square", "next to the motorway"], answer: 0, why: "\"the station is opposite the square, next to a park.\"" },
+        { q: "Where should he cross?", options: ["at the crossing by the corner", "in the middle of the lane", "at the roundabout", "under the bridge"], answer: 0, why: "\"Cross there, not in the middle of the lane.\"" },
+        { q: "What is the bus route number?", options: ["twelve", "twenty", "two", "four"], answer: 0, why: "\"The route number is twelve.\"" },
+        { q: "How much is the fare?", options: ["ten dollars", "twelve dollars", "twenty dollars", "five dollars"], answer: 0, why: "\"The fare is ten dollars.\"" },
+        { q: "Where is the metro platform?", options: ["on the ground floor, on the left", "outside the station", "on the bridge", "at the roundabout"], answer: 0, why: "\"On the ground floor, on the left.\"" },
+    ],
+    D62: [
+        { q: "When does the ferry leave?", options: ["at nine", "at eight", "at six", "at ten"], answer: 0, why: "\"The ferry to the island leaves at nine.\"" },
+        { q: "How much does the bicycle cost?", options: ["five dollars more", "twenty dollars", "ten dollars", "nothing"], answer: 0, why: "\"Twenty dollars for one person, and a bicycle is five more.\"" },
+        { q: "Where is the bicycle shop?", options: ["next to the petrol station", "in the port", "at the exit", "north of the motorway"], answer: 0, why: "\"Yes, next to the petrol station, north of the port.\"" },
+        { q: "How long is the trip to the island?", options: ["forty minutes", "ten minutes", "one hour", "two hours"], answer: 0, why: "\"the trip takes forty minutes.\"" },
+        { q: "What is at the exit?", options: ["the timetable", "the ferry", "the bicycle shop", "the guide"], answer: 0, why: "\"The timetable is at the exit.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
+    D60: { a: 'أنت', b: 'رجل في الشارع' },
+    D61: { a: 'أنت', b: 'رجل في الشارع' },
+    D62: { a: 'أنت', b: 'الموظف في الميناء' },
     D57: { a: 'أنت', b: 'النادل' },
     D58: { a: 'أنت', b: 'النادل' },
     D59: { a: 'أنت', b: 'النادل' },
