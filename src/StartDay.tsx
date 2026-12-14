@@ -45,7 +45,7 @@ export function StartDay({ start, onSet }: { start: string; onSet: (day: string)
                 </p>
                 <button
                     type="button"
-                    className="fm-cta"
+                    className={'fm-cta' + (key ? '' : ' fm-cta-off')}
                     disabled={!key}
                     onClick={() => { if (key) { onSet(key); setOpen(false); setPick(''); } }}
                 >
