@@ -66,6 +66,26 @@ def dialogues():
     return out
 
 
+IRREG = {
+    'ring': ['rang', 'rung'], 'fall': ['fell', 'fallen'], 'dream': ['dreamt', 'dreamed'],
+    'catch': ['caught'], 'burn': ['burnt', 'burned'], 'spill': ['spilt', 'spilled'],
+    'break': ['broke', 'broken'], 'wake': ['woke', 'woken'], 'take': ['took', 'taken'],
+    'go': ['went', 'gone'], 'do': ['did', 'done'], 'have': ['had'], 'get': ['got'],
+    'buy': ['bought'], 'bring': ['brought'], 'think': ['thought'], 'tell': ['told'],
+    'say': ['said'], 'see': ['saw', 'seen'], 'eat': ['ate', 'eaten'], 'drink': ['drank', 'drunk'],
+    'give': ['gave', 'given'], 'make': ['made'], 'come': ['came'], 'find': ['found'],
+    'leave': ['left'], 'lose': ['lost'], 'meet': ['met'], 'pay': ['paid'], 'put': ['put'],
+    'read': ['read'], 'run': ['ran'], 'sit': ['sat'], 'sleep': ['slept'], 'speak': ['spoke', 'spoken'],
+    'stand': ['stood'], 'swim': ['swam'], 'write': ['wrote', 'written'], 'feel': ['felt'],
+    'keep': ['kept'], 'know': ['knew', 'known'], 'hear': ['heard'], 'send': ['sent'],
+    'spend': ['spent'], 'teach': ['taught'], 'understand': ['understood'], 'wear': ['wore', 'worn'],
+    'win': ['won'], 'become': ['became'], 'begin': ['began', 'begun'], 'hold': ['held'],
+    'hit': ['hit'], 'hurt': ['hurt'], 'cut': ['cut'], 'shut': ['shut'], 'cost': ['cost'],
+    'fly': ['flew', 'flown'], 'forget': ['forgot', 'forgotten'], 'choose': ['chose', 'chosen'],
+    'drive': ['drove', 'driven'], 'ride': ['rode', 'ridden'], 'sing': ['sang', 'sung'],
+    'throw': ['threw', 'thrown'], 'wake up': ['woke up', 'woken up'],
+}
+
 STEMS = {'is': 'is', 'are': 'are', 'was': 'was', 'were': 'were', 'go': 'go', 'do': 'do',
          'have': 'have', 'has': 'has', 'get': 'get', 'buy': 'buy', 'take': 'take'}
 
@@ -77,7 +97,7 @@ def said(text, word):
     if ' ' in w:
         return w in t
     base = STEMS.get(w, w)
-    for cand in {base, base + 's', base + 'es', base + 'ed', base + 'd', base + 'ing'}:
+    for cand in {base, base + 's', base + 'es', base + 'ed', base + 'd', base + 'ing'} | set(IRREG.get(base, [])):
         if re.search(r'\b' + re.escape(cand) + r'\b', t):
             return True
     # a word ending in e drops it before ing, and y turns to ies
