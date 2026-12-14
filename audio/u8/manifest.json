@@ -1,0 +1,626 @@
+{
+ "unit": "U8",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/U8-1-slow.mp3",
+   "text": "teacher",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-1-natural.mp3",
+   "text": "teacher",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-2-slow.mp3",
+   "text": "school",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-2-natural.mp3",
+   "text": "school",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-3-slow.mp3",
+   "text": "book",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-3-natural.mp3",
+   "text": "book",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-4-slow.mp3",
+   "text": "pen",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-4-natural.mp3",
+   "text": "pen",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-5-slow.mp3",
+   "text": "learn",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-5-natural.mp3",
+   "text": "learn",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-6-slow.mp3",
+   "text": "study",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-6-natural.mp3",
+   "text": "study",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-8-slow.mp3",
+   "text": "office",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-8-natural.mp3",
+   "text": "office",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-9-slow.mp3",
+   "text": "bus",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-9-natural.mp3",
+   "text": "bus",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-10-slow.mp3",
+   "text": "train",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-10-natural.mp3",
+   "text": "train",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-11-slow.mp3",
+   "text": "ticket",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-11-natural.mp3",
+   "text": "ticket",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-12-slow.mp3",
+   "text": "car",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-12-natural.mp3",
+   "text": "car",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-13-slow.mp3",
+   "text": "taxi",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-13-natural.mp3",
+   "text": "taxi",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-14-slow.mp3",
+   "text": "street",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-14-natural.mp3",
+   "text": "street",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-15-slow.mp3",
+   "text": "left",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-15-natural.mp3",
+   "text": "left",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-16-slow.mp3",
+   "text": "right",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-16-natural.mp3",
+   "text": "right",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-17-slow.mp3",
+   "text": "near",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-17-natural.mp3",
+   "text": "near",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-18-slow.mp3",
+   "text": "far",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-18-natural.mp3",
+   "text": "far",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-19-slow.mp3",
+   "text": "go",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-19-natural.mp3",
+   "text": "go",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-20-slow.mp3",
+   "text": "come",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-20-natural.mp3",
+   "text": "come",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-21-slow.mp3",
+   "text": "travel",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-21-natural.mp3",
+   "text": "travel",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-22-slow.mp3",
+   "text": "airport",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-22-natural.mp3",
+   "text": "airport",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-23-slow.mp3",
+   "text": "every day",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-23-natural.mp3",
+   "text": "every day",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-24-slow.mp3",
+   "text": "at the moment",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-24-natural.mp3",
+   "text": "at the moment",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-25-slow.mp3",
+   "text": "last night",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-25-natural.mp3",
+   "text": "last night",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-26-slow.mp3",
+   "text": "last week",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-26-natural.mp3",
+   "text": "last week",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-27-slow.mp3",
+   "text": "next week",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-27-natural.mp3",
+   "text": "next week",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-28-slow.mp3",
+   "text": "next month",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-28-natural.mp3",
+   "text": "next month",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/U8-29-slow.mp3",
+   "text": "arrive",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/U8-29-natural.mp3",
+   "text": "arrive",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/U8G-1-gloss.mp3",
+   "text": "مدرّس",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-2-gloss.mp3",
+   "text": "مدرسة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-3-gloss.mp3",
+   "text": "كتاب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-4-gloss.mp3",
+   "text": "قلم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-5-gloss.mp3",
+   "text": "يتعلم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-6-gloss.mp3",
+   "text": "يدرس",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-8-gloss.mp3",
+   "text": "مكتب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-9-gloss.mp3",
+   "text": "حافلة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-10-gloss.mp3",
+   "text": "قطار",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-11-gloss.mp3",
+   "text": "تذكرة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-12-gloss.mp3",
+   "text": "سيارة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-13-gloss.mp3",
+   "text": "سيارة أجرة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-14-gloss.mp3",
+   "text": "شارع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-15-gloss.mp3",
+   "text": "يسار",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-16-gloss.mp3",
+   "text": "يمين",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-17-gloss.mp3",
+   "text": "قريب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-18-gloss.mp3",
+   "text": "بعيد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-19-gloss.mp3",
+   "text": "يذهب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-20-gloss.mp3",
+   "text": "يأتي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-21-gloss.mp3",
+   "text": "يسافر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-22-gloss.mp3",
+   "text": "مطار",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-23-gloss.mp3",
+   "text": "كل يوم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-24-gloss.mp3",
+   "text": "في هذه اللحظة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-25-gloss.mp3",
+   "text": "ليلة أمس",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-26-gloss.mp3",
+   "text": "الأسبوع الماضي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-27-gloss.mp3",
+   "text": "الأسبوع القادم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-28-gloss.mp3",
+   "text": "الشهر القادم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/U8G-29-gloss.mp3",
+   "text": "يصل",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/U8S-1-sentence.mp3",
+   "text": "My teacher is very good.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-2-sentence.mp3",
+   "text": "The school is near my house.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-3-sentence.mp3",
+   "text": "I read a book every month.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-4-sentence.mp3",
+   "text": "Can I borrow your pen?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-5-sentence.mp3",
+   "text": "I want to learn English.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-6-sentence.mp3",
+   "text": "I study English every day.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-8-sentence.mp3",
+   "text": "My office is in the city centre.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-9-sentence.mp3",
+   "text": "Which bus goes to the airport?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-10-sentence.mp3",
+   "text": "The train leaves at six.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-11-sentence.mp3",
+   "text": "I'd like a ticket, please.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-12-sentence.mp3",
+   "text": "I need a car for two days.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-13-sentence.mp3",
+   "text": "I need a taxi to the airport.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-14-sentence.mp3",
+   "text": "I live on a quiet street.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-15-sentence.mp3",
+   "text": "Turn left at the lights.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-16-sentence.mp3",
+   "text": "The bank is on the right.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-17-sentence.mp3",
+   "text": "There is a supermarket near the school.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-18-sentence.mp3",
+   "text": "The airport is far from the city.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-19-sentence.mp3",
+   "text": "I go to school by bus.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-20-sentence.mp3",
+   "text": "Please come at seven.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-21-sentence.mp3",
+   "text": "I travel to the sea every summer.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-22-sentence.mp3",
+   "text": "We arrived at the airport early.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-23-sentence.mp3",
+   "text": "I study English at home every day.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-24-sentence.mp3",
+   "text": "I am working at the moment.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-25-sentence.mp3",
+   "text": "I was at home last night.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-26-sentence.mp3",
+   "text": "We were at the museum last week.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-27-sentence.mp3",
+   "text": "I will travel next week.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-28-sentence.mp3",
+   "text": "She will start next month.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/U8S-29-sentence.mp3",
+   "text": "We arrive at the station at nine.",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": []
+}
