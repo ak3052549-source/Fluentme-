@@ -208,7 +208,7 @@ export const U8: any[] = [
         "ar": "يأتي",
         "pos": "فعل",
         "ex_en": "Please come at seven.",
-        "ex_ar": "تعال في السابعة، من فضلك.",
+        "ex_ar": "أرجو أن تأتي في السابعة.",
         "src": "added",
         "section": "U8S2"
     },

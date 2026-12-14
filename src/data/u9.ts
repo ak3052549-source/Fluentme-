@@ -8,7 +8,7 @@ export const U9: any[] = [
         "ar": "يملك",
         "pos": "فعل",
         "ex_en": "I had a small car last year.",
-        "ex_ar": "كانت لديّ سيارة صغيرة العام الماضي.",
+        "ex_ar": "كنت أملك سيارة صغيرة العام الماضي.",
         "src": "added",
         "section": "U9S1"
     },
@@ -129,7 +129,7 @@ export const U9: any[] = [
         "ar": "أي شخص",
         "pos": "ضمير",
         "ex_en": "Is anyone at home?",
-        "ex_ar": "هل من أحد في البيت؟",
+        "ex_ar": "هل أي شخص في البيت؟",
         "src": "added",
         "section": "U9S2"
     },

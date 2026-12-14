@@ -164,7 +164,7 @@ export const U6: any[] = [
         "ar": "يشتري",
         "pos": "فعل",
         "ex_en": "I want to buy this.",
-        "ex_ar": "أريد شراء هذا.",
+        "ex_ar": "أريد أن أشتري هذا.",
         "src": "added",
         "section": "U6S3"
     },

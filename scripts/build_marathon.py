@@ -54,8 +54,15 @@ def main():
     units = sys.argv[2:]
     texts = unit_texts()
     man = json.load(open(os.path.join(ROOT, 'public/drill/manifest.json'), encoding='utf-8'))
-    parts_audio = []
+    # The level is now over an hour of audio: at 24 kHz float32 that is more
+    # memory than the box has, so the parts are streamed to a raw file and
+    # encoded from it. Nothing is held whole.
+    rawpath = '/tmp/marathon-%s.raw' % level.lower()
+    raw = open(rawpath, 'wb')
     gap = np.zeros(int(GAP * SR), dtype=np.float32)
+
+    def emit(x):
+        raw.write(np.clip(x * 32767.0, -32768, 32767).astype('<i2').tobytes())
     t = 0.0
     out_units = []
     for unit in units:
@@ -68,7 +75,8 @@ def main():
             u_parts.append({'kind': 'talk', 'dialogue': did, 'start': round(t, 2),
                             'duration': round(len(x) / SR, 2),
                             'lines': [{'i': l['i'], 'who': l['who'], 'start': round(t + l['start'], 2)} for l in timing['lines']]})
-            parts_audio += [x, gap]
+            emit(x)
+            emit(gap)
             t += len(x) / SR + GAP
         dpath = os.path.join(ROOT, 'public/drill/%s.mp3' % unit)
         dx = pcm(dpath)
@@ -76,18 +84,18 @@ def main():
                         'duration': round(len(dx) / SR, 2),
                         'entries': [{'i': e['i'], 'id': e['id'], 'start': round(t + e['start'], 2)}
                                     for e in man['units'][unit]['entries']]})
-        parts_audio += [dx, gap]
+        emit(dx)
+        emit(gap)
         t += len(dx) / SR + GAP
         out_units.append({'unit': unit, 'start': round(u_start, 2),
                           'duration': round(t - GAP - u_start, 2), 'parts': u_parts})
-    parts_audio = parts_audio[:-1]
-    audio = np.concatenate(parts_audio)
+    raw.truncate(raw.tell() - int(GAP * SR) * 2)  # no gap after the last part
+    raw.close()
     t -= GAP
     out = os.path.join(ROOT, 'public/drill/marathon-%s.mp3' % level.lower())
-    pcm16 = np.clip(audio * 32767.0, -32768, 32767).astype('<i2')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1',
-                    '-i', '-', '-c:a', 'libmp3lame', '-b:a', '40k', out],
-                   input=pcm16.tobytes(), check=True)
+                    '-i', rawpath, '-c:a', 'libmp3lame', '-b:a', '40k', out], check=True)
+    os.remove(rawpath)
     measured = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
                                      '-of', 'default=nw=1:nk=1', out], capture_output=True, text=True).stdout.strip())
     doc = {'duration': round(measured, 2), 'gap': GAP, 'units': out_units}

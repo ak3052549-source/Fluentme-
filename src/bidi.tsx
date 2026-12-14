@@ -10,6 +10,14 @@ import React from 'react';
 const JOIN = /[A-Za-z0-9'’\-.,!?;:()\/&%$@"+=*_]/;
 const WORDY = /[A-Za-z0-9]/;
 
+// A single word must not break across lines; a phrase or a sentence must, or a
+// long question runs off the side of a phone instead of wrapping. The old rule
+// was a character count, and "What does the man want to arrange?" is exactly
+// thirty-four of them, so it was held on one line and cut off at the edge.
+function oneWord(text: string): boolean {
+    return !/\s/.test(text.trim());
+}
+
 type Seg = { latin: boolean; text: string };
 
 function segments(text: string): Seg[] {
@@ -50,7 +58,11 @@ export function Mixed({ text, className }: { text: string; className?: string })
     const segs = segments(String(text));
     const nodes = segs.map((s, n) =>
         s.latin ? (
-            <bdi key={n} dir="ltr" className={'fm-iso' + (s.text.trim().length <= 34 ? ' fm-iso-nw' : '')}>
+            <bdi
+                key={n}
+                dir="ltr"
+                className={'fm-iso' + (oneWord(s.text) ? ' fm-iso-nw' : '')}
+            >
                 {s.text}
             </bdi>
         ) : (

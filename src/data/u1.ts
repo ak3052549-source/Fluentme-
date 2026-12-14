@@ -131,7 +131,7 @@ export const U1: any[] = [
         "ar": "يقابل / يتعرّف على",
         "pos": "فعل",
         "ex_en": "Nice to meet you.",
-        "ex_ar": "سعيد بلقائك.",
+        "ex_ar": "سعيد بأن أقابلك.",
         "src": "book p92",
         "section": "U1S2"
     },

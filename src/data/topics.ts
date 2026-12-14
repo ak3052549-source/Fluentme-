@@ -311,7 +311,7 @@ export const TOPIC_WORDS: any[] = [
         "ar": "أحد الوالدين",
         "pos": "اسم",
         "ex_en": "Every parent needs some time to rest.",
-        "ex_ar": "كل أب أو أم يحتاج إلى وقت للراحة.",
+        "ex_ar": "أحد الوالدين يحتاج إلى وقت للراحة.",
         "src": "added"
     },
     {
@@ -498,7 +498,7 @@ export const TOPIC_WORDS: any[] = [
         "ar": "داكن",
         "pos": "صفة",
         "ex_en": "It is dark outside now.",
-        "ex_ar": "الجو مظلم في الخارج الآن.",
+        "ex_ar": "الجو داكن في الخارج الآن.",
         "src": "added"
     },
     {
@@ -2760,7 +2760,7 @@ export const TOPIC_WORDS: any[] = [
         "id": "T27-8",
         "unit": null,
         "topic": "T27",
-        "en": "tv",
+        "en": "TV",
         "ar": "تلفاز",
         "pos": "اسم",
         "ex_en": "We watch the news on TV.",
@@ -2819,7 +2819,7 @@ export const TOPIC_WORDS: any[] = [
         "ar": "اثنان",
         "pos": "عدد",
         "ex_en": "I have two brothers.",
-        "ex_ar": "لدي أخوان.",
+        "ex_ar": "لدي اثنان من الإخوة.",
         "src": "added"
     },
     {
@@ -2863,7 +2863,7 @@ export const TOPIC_WORDS: any[] = [
         "ar": "ستة",
         "pos": "عدد",
         "ex_en": "The class starts at six.",
-        "ex_ar": "يبدأ الدرس في السادسة.",
+        "ex_ar": "يبدأ الدرس في الساعة ستة.",
         "src": "added"
     },
     {
@@ -3820,7 +3820,7 @@ export const TOPIC_WORDS: any[] = [
         "ar": "أكثر",
         "pos": "ظرف",
         "ex_en": "I want more rice.",
-        "ex_ar": "أريد المزيد من الأرز.",
+        "ex_ar": "أريد أكثر من الأرز.",
         "src": "added"
     },
     {
@@ -4051,7 +4051,7 @@ export const TOPIC_WORDS: any[] = [
         "ar": "أعلى",
         "pos": "ظرف اتجاه",
         "ex_en": "I climb up the hill.",
-        "ex_ar": "أصعد التل.",
+        "ex_ar": "أصعد أعلى التل.",
         "src": "added"
     },
     {
@@ -4128,7 +4128,7 @@ export const TOPIC_WORDS: any[] = [
         "ar": "سوف",
         "pos": "فعل مساعد",
         "ex_en": "I will call you tomorrow.",
-        "ex_ar": "سأهاتفك غدًا.",
+        "ex_ar": "سوف أهاتفك غدًا.",
         "src": "added"
     },
     {

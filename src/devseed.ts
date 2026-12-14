@@ -16,7 +16,7 @@ const SEED_ON = false;
 // throwaway build names the state here instead.
 const SEED_STATE: SeedState | null = null;
 
-export type SeedState = 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam' | 'u5drill' | 'u6' | 'u6list' | 'u6talk' | 'u6exam' | 'u6drill' | 'u7drill' | 'u7' | 'u7list' | 'u7talk' | 'u7exam' | 'u8list' | 'u8talk' | 'u8exam';
+export type SeedState = 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam' | 'u5drill' | 'u6' | 'u6list' | 'u6talk' | 'u6exam' | 'u6drill' | 'u7drill' | 'u7' | 'u7list' | 'u7talk' | 'u7exam' | 'u8list' | 'u8talk' | 'u8exam' | 'u8drill';
 
 // A seeded state can also open the screen being reviewed, so a screenshot of a
 // grammar card or a dialogue costs one build and no clicking.
@@ -41,6 +41,7 @@ export function seedScreen(): SeedScreen {
     if (SEED_STATE === 'u8list') return { screen: 'home', wordsUnit: 'A2U8' };
     if (SEED_STATE === 'u8talk') return { screen: 'home', talkUnit: 'A2U8' };
     if (SEED_STATE === 'u8exam') return { screen: 'home', examUnit: 'A2U8' };
+    if (SEED_STATE === 'u8drill') return { screen: 'home', drillUnit: 'A2U8' };
     if (SEED_STATE === 'u6talk') return { screen: 'home', talkUnit: 'A2U6' };
     if (SEED_STATE === 'u6exam') return { screen: 'home', examUnit: 'A2U6' };
     if (SEED_STATE === 'u7list') return { screen: 'home', wordsUnit: 'A2U7' };
@@ -152,7 +153,7 @@ export function seedFromUrl(): Progress | null {
         p.placement = 'A1';
         return p;
     }
-    if (state === 'u8list' || state === 'u8talk' || state === 'u8exam') {
+    if (state === 'u8list' || state === 'u8talk' || state === 'u8exam' || state === 'u8drill') {
         // A1 done, A2 U1 to U7 done, A2 U8 open.
         units.filter((u) => u !== 'A2U8').forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
         p.placement = 'A1';

@@ -32,7 +32,7 @@ export const U3: any[] = [
         "ar": "وقت",
         "pos": "اسم",
         "ex_en": "What time is it?",
-        "ex_ar": "كم الساعة؟",
+        "ex_ar": "كم الوقت الآن؟",
         "src": "book p10",
         "section": "U3S2"
     },
@@ -142,7 +142,7 @@ export const U3: any[] = [
         "ar": "ليل",
         "pos": "اسم",
         "ex_en": "Good night, sleep well.",
-        "ex_ar": "تصبح على خير، نم جيدًا.",
+        "ex_ar": "ليلة سعيدة، نم جيدًا.",
         "src": "book p11",
         "section": "U3S3"
     },
