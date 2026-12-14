@@ -4,7 +4,7 @@ import { buildItems } from '../src/UnitExam';
 import { D } from '../src/data';
 
 const out: any[] = [];
-const units = (D.units || []).filter((u: any) => String(u.id).indexOf('A2U') === 0);
+const units = (D.units || []).filter((u: any) => /^(A2U|B1U)/.test(String(u.id)));
 for (const u of units) {
     const items = buildItems(u.id);
     const kinds: Record<string, number> = {};

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The A1 words a unit says again must actually be said by that unit's audio.
+"""The earlier-level words a unit says again must actually be said by its audio.
 
 Every entry in src/data/returning.ts names the exact form heard in the text, so
 this compares that form against the dialogue lines of the unit's own texts,
@@ -64,7 +64,7 @@ def main():
     fails = []
     seen = {}
     total = 0
-    for unit in ('A2U1', 'A2U2', 'A2U3', 'A2U4', 'A2U5', 'A2U6', 'A2U7'):
+    for unit in ('A2U1', 'A2U2', 'A2U3', 'A2U4', 'A2U5', 'A2U6', 'A2U7', 'A2U8', 'B1U1'):
         rows = data['RETURNING'].get(unit) or []
         ids = texts.get(unit) or []
         if not ids:
@@ -80,8 +80,12 @@ def main():
             if wid not in words:
                 fails.append('%s: %s is not a word in the bank' % (unit, wid))
                 continue
-            if wid.startswith('A2'):
+            # A review reaches back one level, not into the level being taught:
+            # an A2 unit reviews A1 only, and a B1 unit may review A1 and A2.
+            if unit.startswith('A2') and wid.startswith('A2'):
                 fails.append('%s: %s is an A2 word, not a returning A1 word' % (unit, wid))
+            if unit.startswith('B1') and wid.startswith('B1'):
+                fails.append('%s: %s is a B1 word, not a returning word' % (unit, wid))
             seen[wid] = seen.get(wid, 0) + 1
             if not re.search(r'(?<![a-z])%s(?![a-z])' % re.escape(form.lower()), heard):
                 fails.append('%s: %s (%s) is not said in %s' % (unit, wid, form, ' '.join(ids)))
@@ -89,7 +93,7 @@ def main():
         print('%s: %2d returning words, texts %s' % (unit, len(rows), ' '.join(ids)))
         if len(rows) < 25:
             fails.append('%s: only %d returning words named' % (unit, len(rows)))
-    print('total named: %d, %d distinct A1 words across the four units' % (total, len(seen)))
+    print('total named: %d, %d distinct earlier-level words across the units' % (total, len(seen)))
     if fails:
         for f in fails:
             print('FAIL: ' + f)
