@@ -31057,7 +31057,18 @@ var B1U6 = [
 		"text": "D84",
 		"group": "كيف تشعر",
 		"src": "added",
-		"section": "B1U6S1"
+		"section": "B1U6S1",
+		"ask": {
+			"prompt": "Nothing has gone wrong today, but she's in a terrible ______. She'll be fine after lunch.",
+			"options": [
+				"mood",
+				"attitude",
+				"doubt",
+				"influence"
+			],
+			"answer": 0,
+			"why": "attitude takes \"a terrible attitude\", not \"in a terrible attitude\", and the frame says it will pass by lunch, which is what a mood does."
+		}
 	},
 	{
 		"id": "B1U6-11",
@@ -31369,7 +31380,18 @@ var B1U6 = [
 		"text": "D86",
 		"group": "التعامل مع الناس",
 		"src": "added",
-		"section": "B1U6S3"
+		"section": "B1U6S3",
+		"ask": {
+			"prompt": "Amira's bus has arrived at seven every morning for ten years. It is the most ______ bus in the city.",
+			"options": [
+				"reliable",
+				"responsible",
+				"careless",
+				"sensible"
+			],
+			"answer": 0,
+			"why": "responsible is a duty a person carries, so it cannot describe a bus; a careless bus does not arrive at seven for ten years."
+		}
 	},
 	{
 		"id": "B1U6-35",
