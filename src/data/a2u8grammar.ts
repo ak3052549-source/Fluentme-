@@ -47,7 +47,7 @@ export const A2U8_GRAMMAR: any[] = [
                 "kind": "fix",
                 "wrong": "I going to arrange an appointment.",
                 "accept": ["I am going to arrange an appointment."],
-                "why": "going to لا تأتي وحدها؛ تحتاج am أو is أو are قبلها."
+                "why": "going to لا تأتي وحدها، بل تحتاج am أو is أو are قبلها."
             },
             {
                 "kind": "order",

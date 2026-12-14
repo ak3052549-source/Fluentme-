@@ -163,7 +163,7 @@ export const B1U6_GRAMMAR: any[] = [
                 "accept": [
                     "It was such a confusing timetable."
                 ],
-                "why": "so لا تأتي قبل اسم؛ مع الاسم المفرد نقول such a."
+                "why": "so لا تأتي قبل اسم، ومع الاسم المفرد نقول such a."
             },
             {
                 "kind": "order",

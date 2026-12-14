@@ -369,8 +369,8 @@ export const B1U6_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I respect his honesty. And he's brave; he moved here alone, and he was lonely for months.",
-                "ar": "أحترم صدقه. وهو شجاع؛ انتقل إلى هنا وحده، وكان وحيدًا لأشهر."
+                "en": "I respect his honesty. And he's brave. He moved here alone, and he was lonely for months.",
+                "ar": "أحترم صدقه. وهو شجاع. انتقل إلى هنا وحده، وكان وحيدًا لأشهر."
             },
             {
                 "who": "B",

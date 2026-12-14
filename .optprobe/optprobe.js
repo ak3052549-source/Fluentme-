@@ -23261,7 +23261,7 @@ var A2U2_GRAMMAR = [{
 		}
 	],
 	"common_mistake_ar": "الخطأ|I'd like the blue.\nالصواب|I'd like the blue one.",
-	"example": "I'd like the blue one. / These are too small; do you have larger ones? / Which one do you prefer?",
+	"example": "I'd like the blue one. / These are too small. Do you have larger ones? / Which one do you prefer?",
 	"examples": [
 		"I'd like the blue one.",
 		"Do you have larger ones?",
@@ -31230,10 +31230,10 @@ var B1U6 = [
 		"id": "B1U6-23",
 		"unit": "B1U6",
 		"en": "attitude",
-		"ar": "موقف",
+		"ar": "توجّه",
 		"pos": "اسم",
 		"ex_en": "His attitude to work has changed this year.",
-		"ex_ar": "تغيّر موقفه من العمل هذا العام.",
+		"ex_ar": "تغيّر توجّهه نحو العمل هذا العام.",
 		"text": "D86",
 		"group": "الشخصية والمواقف",
 		"src": "added",
@@ -31390,7 +31390,7 @@ var B1U6 = [
 				"sensible"
 			],
 			"answer": 0,
-			"why": "responsible is a duty a person carries, so it cannot describe a bus; a careless bus does not arrive at seven for ten years."
+			"why": "responsible is a duty a person carries, so it cannot describe a bus. A careless bus does not arrive at seven for ten years."
 		}
 	},
 	{
@@ -32780,8 +32780,8 @@ var B1U6_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "I respect his honesty. And he's brave; he moved here alone, and he was lonely for months.",
-				"ar": "أحترم صدقه. وهو شجاع؛ انتقل إلى هنا وحده، وكان وحيدًا لأشهر."
+				"en": "I respect his honesty. And he's brave. He moved here alone, and he was lonely for months.",
+				"ar": "أحترم صدقه. وهو شجاع. انتقل إلى هنا وحده، وكان وحيدًا لأشهر."
 			},
 			{
 				"who": "B",

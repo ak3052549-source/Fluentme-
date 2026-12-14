@@ -447,7 +447,7 @@ export const CORE: any = {
             "block": "A",
             "family": "",
             "title_ar": "توكيد الصفة وربط صفتين",
-            "title_en": "very + adjective; and / but",
+            "title_en": "very + adjective: and / but",
             "book_ref": "",
             "rule_ar": "very تأتي قبل الصفة: very tired. و and تجمع صفتين متوافقتين، و but تفصل بين صفتين متعارضتين: tired but happy.",
             "forms": [
@@ -4456,7 +4456,7 @@ export const CORE: any = {
             "block": "C",
             "family": "G6",
             "title_ar": "like و would like",
-            "title_en": "like / love / hate + -ing; would like",
+            "title_en": "like / love / hate + -ing: would like",
             "book_ref": "",
             "rule_ar": "بعد like و love و hate يأتي اسم أو فعل مع ing: I like tea، و I like reading. و would like للطلب: I would like some water.",
             "forms": [

@@ -310,10 +310,10 @@ export const B1U6: any[] = [
         "id": "B1U6-23",
         "unit": "B1U6",
         "en": "attitude",
-        "ar": "موقف",
+        "ar": "توجّه",
         "pos": "اسم",
         "ex_en": "His attitude to work has changed this year.",
-        "ex_ar": "تغيّر موقفه من العمل هذا العام.",
+        "ex_ar": "تغيّر توجّهه نحو العمل هذا العام.",
         "text": "D86",
         "group": "الشخصية والمواقف",
         "src": "added",
@@ -470,7 +470,7 @@ export const B1U6: any[] = [
                 "sensible"
             ],
             "answer": 0,
-            "why": "responsible is a duty a person carries, so it cannot describe a bus; a careless bus does not arrive at seven for ten years."
+            "why": "responsible is a duty a person carries, so it cannot describe a bus. A careless bus does not arrive at seven for ten years."
         }
     },
     {

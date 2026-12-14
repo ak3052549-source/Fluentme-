@@ -19,7 +19,7 @@ export const A2U2_GRAMMAR: any[] = [
             { "label": "بعد صفة", "example": "I'd like a larger one. / Do you have cheaper ones?" }
         ],
         "common_mistake_ar": "الخطأ|I'd like the blue.\nالصواب|I'd like the blue one.",
-        "example": "I'd like the blue one. / These are too small; do you have larger ones? / Which one do you prefer?",
+        "example": "I'd like the blue one. / These are too small. Do you have larger ones? / Which one do you prefer?",
         "examples": [
             "I'd like the blue one.",
             "Do you have larger ones?",
