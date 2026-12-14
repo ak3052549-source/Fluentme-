@@ -15,17 +15,17 @@ export const A2U5_GRAMMAR: any[] = [
         "book_ref": "",
         "rule_ar": "الأسماء غير المعدودة مثل water و bread و rice و sugar لا تُجمع ولا نضع قبلها a، ونسأل عنها بـ How much.\nوالأسماء المعدودة مثل egg و plate لها جمع، ونسأل عنها بـ\nHow many.\nوفي النفي نقول\nI don't want much rice\nو\nI don't want many eggs.\nو\nHow much\nوحدها تسأل عن السعر أيضًا:\nHow much is the soup\n؟",
         "forms": [
-            { "label": "غير معدود", "example": "How much water? / Not much. / I don't want much sugar." },
-            { "label": "معدود", "example": "How many eggs? / Not many. / There aren't many plates." },
-            { "label": "المثبت", "example": "I want a lot of rice. / There are a lot of eggs." },
-            { "label": "السعر", "example": "How much is the soup? / How much are the eggs?" }
+            { "label": "غير معدود", "example": "How much sauce? / Not much. / I don't want much pepper." },
+            { "label": "معدود", "example": "How many plates? / Not many. / There aren't many forks." },
+            { "label": "المثبت", "example": "I want a lot of pasta. / There are a lot of nuts." },
+            { "label": "السعر", "example": "How much is the salad? / How much are the starters?" }
         ],
-        "common_mistake_ar": "الخطأ|\nHow much eggs do you want?\nالصواب|\nHow many eggs do you want?\n",
-        "example": "How much water do you want? / How many eggs are there? / I don't want much sugar.",
+        "common_mistake_ar": "الخطأ|\nHow much plates do you want?\nالصواب|\nHow many plates do you want?\n",
+        "example": "How much sauce do you want? / How many plates are there? / I don't want much pepper.",
         "examples": [
-            "How much water do you want?",
-            "How many eggs are there?",
-            "I don't want much sugar."
+            "How much sauce do you want?",
+            "How many plates are there?",
+            "I don't want much pepper."
         ],
         "exercises": [
             {

@@ -23,8 +23,10 @@ WORDS = {'A1': ['src/data/u%d.ts' % i for i in range(1, 10)],
 GRAMMAR = {'A1': ['src/data/core.ts'],
            'A2': sorted(glob.glob('src/data/a2u*grammar.ts')),
            'B1': sorted(glob.glob('src/data/b1u*grammar.ts'))}
-DIALOGUES = {'A1': [], 'A2': sorted(glob.glob('src/data/a2u*dialogues.ts')),
-             'B1': sorted(glob.glob('src/data/b1u*dialogues.ts'))}
+DIALOGUES = {'A1': ['src/data/core.ts'],
+             'A2': sorted(glob.glob('src/data/a2u[0-9].ts')) + sorted(glob.glob('src/data/a2u*grammar.ts'))
+                   + sorted(glob.glob('src/data/a2u*dialogues.ts')),
+             'B1': sorted(glob.glob('src/data/b1u[0-9].ts')) + sorted(glob.glob('src/data/b1u*dialogues.ts'))}
 
 
 def read(paths):
@@ -48,6 +50,19 @@ def word_rows(level):
     return rows
 
 
+IRREGULAR_PAST = {'ring': 'rang', 'fall': 'fell', 'go': 'went', 'have': 'had', 'see': 'saw',
+                   'know': 'knew', 'write': 'wrote', 'speak': 'spoke', 'tell': 'told', 'sit': 'sat',
+                   'take': 'took', 'give': 'gave', 'make': 'made', 'come': 'came', 'get': 'got',
+                   'buy': 'bought', 'think': 'thought', 'find': 'found', 'eat': 'ate', 'drink': 'drank',
+                   'run': 'ran', 'say': 'said', 'pay': 'paid', 'meet': 'met', 'leave': 'left',
+                   'feel': 'felt', 'keep': 'kept', 'sleep': 'slept', 'teach': 'taught', 'bring': 'brought',
+                   'send': 'sent', 'spend': 'spent', 'lose': 'lost', 'win': 'won', 'begin': 'began',
+                   'break': 'broke', 'choose': 'chose', 'drive': 'drove', 'ride': 'rode', 'sing': 'sang',
+                   'swim': 'swam', 'wear': 'wore', 'fly': 'flew', 'grow': 'grew', 'hold': 'held',
+                   'hear': 'heard', 'stand': 'stood', 'wake': 'woke', 'sell': 'sold', 'forget': 'forgot',
+                   'throw': 'threw', 'cut': 'cut', 'put': 'put', 'hit': 'hit', 'let': 'let', 'set': 'set'}
+
+
 def stem(w):
     w = w.lower()
     for suf in ('ing', 'ed', 'es', 's', 'd'):
@@ -65,7 +80,8 @@ def check_words(level):
         if r['en'] and r['ex']:
             head = r['en'].split()[0].lower()
             ex = r['ex'].lower()
-            if stem(head) not in ex and head[:2] not in ex:
+            past = IRREGULAR_PAST.get(head)
+            if stem(head) not in ex and head[:2] not in ex and not (past and re.search(r'\b%s\b' % past, ex)):
                 bad.append('%s: %r is not used in %r' % (r['id'], r['en'], r['ex']))
             elif stem(head) not in ex:
                 soft.append('%s: %r may be there as an irregular form in %r' % (r['id'], r['en'], r['ex']))
@@ -116,15 +132,32 @@ def check_grammar(level, rows_by_unit):
     return len(pts), bad
 
 
+def dialogue_objects(text):
+    out = []
+    for m in re.finditer(r'"id": "(D\d+)"', text):
+        start = text.rindex('{', 0, m.start())
+        depth = 0
+        for j in range(start, len(text)):
+            if text[j] == '{':
+                depth += 1
+            elif text[j] == '}':
+                depth -= 1
+                if depth == 0:
+                    break
+        try:
+            out.append(json.loads(text[start:j + 1]))
+        except ValueError:
+            continue
+    return out
+
+
 def check_dialogues(level):
     rows = []
     for p, s in read(DIALOGUES[level]):
-        for chunk in s.split('"id": "')[1:]:
-            if not re.match(r'D\d+"', chunk[:8]):
-                continue
-            did = chunk.split('"', 1)[0]
-            lines = re.findall(r'"who": "([AB])",\s*\n\s*"en": "((?:[^"\\]|\\.)*)"', chunk)
-            rows.append((did, lines))
+        for d in dialogue_objects(s):
+            lines = [(ln.get('who'), ln.get('en')) for ln in (d.get('lines') or [])]
+            if lines:
+                rows.append((d.get('id'), lines))
     bad = []
     for did, lines in rows:
         seen = set()
@@ -163,9 +196,10 @@ def check_exams(level):
     bad = []
     if not ok or good != units:
         bad.append('exam_count_test failed: %s' % out.stdout.strip().splitlines()[-1])
-    print('               note exams: %d units, thirteen items each, %d items per build, %d builds'
-          % (units, units * 13, builds))
-    return units * 13, bad
+    own = len({r['id'].rsplit('-', 1)[0] for r in word_rows(level)})
+    print('               note exams: this level %d units, thirteen items each, %d items; '
+          'the test built all %d units, %d builds' % (own, own * 13, units, builds))
+    return own * 13, bad
 
 
 def check_patterns(level):

@@ -78,7 +78,7 @@ export const A2U8_GRAMMAR: any[] = [
         "unit": "A2U8",
         "block": "H",
         "family": "A2-57",
-        "title_ar": "المضارع المستمر",
+        "title_ar": "موعد اتفقنا عليه",
         "title_en": "present continuous for future arrangements",
         "book_ref": "",
         "rule_ar": "المضارع المستمر يصف موعدًا اتُّفق عليه مع شخص آخر في وقت محدد:\nI am meeting the dentist at six.\nالفرق أنه ليس خطة في رأسك وحدك، بل شيء ثبت في التقويم. ويُبنى من am أو is أو are ثم الفعل مع ing، ويأتي معه وقت أو يوم:\non Tuesday, at noon.\nوللخطة وحدها نستخدم\ngoing to\n:\nI am going to plan my week.\nوالسؤال:\nAre you meeting him at noon?",

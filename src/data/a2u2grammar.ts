@@ -13,17 +13,17 @@ export const A2U2_GRAMMAR: any[] = [
         "book_ref": "",
         "rule_ar": "نستخدم one بدل الاسم المفرد الذي ذكرناه من قبل، و ones بدل الجمع:\nI'd like the blue one.\nوبعد الصفة أو بعد this و that و the نضع one ولا نكرر الاسم:\nthe small one\n،\nthese ones.\nوفي السؤال عن الاختيار نقول\nwhich one\n؟",
         "forms": [
-            { "label": "مفرد", "example": "the blue one / a small one / this one" },
-            { "label": "جمع", "example": "the blue ones / larger ones / these ones" },
+            { "label": "مفرد", "example": "the leather one / a large one / this one" },
+            { "label": "جمع", "example": "the wool ones / looser ones / these ones" },
             { "label": "سؤال", "example": "Which one? / Which ones do you want?" },
-            { "label": "بعد صفة", "example": "I'd like a larger one. / Do you have cheaper ones?" }
+            { "label": "بعد صفة", "example": "I'd like a large one. / Do you have cotton ones?" }
         ],
-        "common_mistake_ar": "الخطأ|\nI'd like the blue.\nالصواب|\nI'd like the blue one.\n",
-        "example": "I'd like the blue one. / These are too small. Do you have larger ones? / Which one do you prefer?",
+        "common_mistake_ar": "الخطأ|\nI'd like the leather.\nالصواب|\nI'd like the leather one.\n",
+        "example": "I'd like the leather one. / These socks are too tight. Do you have looser ones? / Which one do you prefer, the cotton or the wool?",
         "examples": [
-            "I'd like the blue one.",
-            "Do you have larger ones?",
-            "Which one do you prefer?"
+            "I'd like the leather one.",
+            "These socks are too tight. Do you have looser ones?",
+            "Which one do you prefer, the cotton or the wool?"
         ],
         "exercises": [
             { "kind": "choice", "q": "I'd like the blue ___.", "options": ["one", "ones", "it", "them"], "answer": 0, "why": "المفرد المذكور سابقًا يعود بـ one." },
