@@ -73,11 +73,43 @@ def words_of(unit):
     return json.loads(s[i:j + 1])
 
 
+def clip_paths(unit):
+    """The unit's gloss and sentence clips, in word order.
+
+    Two shapes exist: a recording drop with every clip named <prefix>-<nn>.mp3, and
+    a unit manifest that lists each clip by its own file name. Reading the manifest
+    is the one that survives a re-record, because the names come from the file that
+    says what each clip is, not from a convention the drop has to remember.
+    """
+    man = os.path.join(ROOT, 'audio', unit.lower(), 'manifest.json')
+    if not os.path.exists(man):
+        return None
+    m = json.load(open(man, encoding='utf-8'))
+
+    def ordered(key):
+        out = []
+        for c in m.get(key) or []:
+            n = int(re.search(r'-(\d+)-', c['file']).group(1))
+            out.append((n, os.path.join(ROOT, c['file'])))
+        return [p for _, p in sorted(out)]
+
+    return ordered('gloss_clips'), ordered('sentence_clips')
+
+
 def main():
-    if len(sys.argv) < 5:
+    if len(sys.argv) < 5 and '--manifest' not in sys.argv:
         print(__doc__)
         return 2
-    unit, clipdir, gpre, spre = sys.argv[1:5]
+    unit = sys.argv[1]
+    from_manifest = clip_paths(unit)
+    if '--manifest' in sys.argv or from_manifest:
+        if not from_manifest:
+            print('no manifest at audio/%s/manifest.json' % unit.lower())
+            return 1
+        gpaths, spaths = from_manifest
+    else:
+        clipdir, gpre, spre = sys.argv[2:5]
+        gpaths = spaths = None
     words = words_of(unit)
     parts = []
     starts = []
@@ -86,8 +118,11 @@ def main():
     for k, w in enumerate(words, 1):
         wid = w['id']
         wpath = os.path.join(ROOT, 'public/wordaudio/%s-natural.mp3' % wid)
-        gpath = os.path.join(clipdir, '%s-%02d.mp3' % (gpre, k))
-        spath = os.path.join(clipdir, '%s-%02d.mp3' % (spre, k))
+        if gpaths:
+            gpath, spath = gpaths[k - 1], spaths[k - 1]
+        else:
+            gpath = os.path.join(clipdir, '%s-%02d.mp3' % (gpre, k))
+            spath = os.path.join(clipdir, '%s-%02d.mp3' % (spre, k))
         for p in (wpath, gpath, spath):
             if not os.path.exists(p):
                 print('missing clip: %s' % p)

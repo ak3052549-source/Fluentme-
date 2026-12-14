@@ -1,0 +1,524 @@
+{
+ "D75": {
+  "id": "D75",
+  "duration": 70.83,
+  "lines": [
+   {
+    "line": 1,
+    "who": "A",
+    "start": 0.0,
+    "end": 2.92,
+    "text": "You look happy today. What happened?"
+   },
+   {
+    "line": 2,
+    "who": "B",
+    "start": 3.27,
+    "end": 6.47,
+    "text": "I quit my old job. The hours were too long."
+   },
+   {
+    "line": 3,
+    "who": "A",
+    "start": 6.82,
+    "end": 8.66,
+    "text": "Did you find something new?"
+   },
+   {
+    "line": 4,
+    "who": "B",
+    "start": 9.01,
+    "end": 11.41,
+    "text": "I applied for a job at a design company."
+   },
+   {
+    "line": 5,
+    "who": "A",
+    "start": 11.76,
+    "end": 13.88,
+    "text": "Do you mind telling me what they do?"
+   },
+   {
+    "line": 6,
+    "who": "B",
+    "start": 14.23,
+    "end": 19.87,
+    "text": "They employ forty people. I would be another employee on a big project."
+   },
+   {
+    "line": 7,
+    "who": "A",
+    "start": 20.22,
+    "end": 22.26,
+    "text": "What is the job?"
+   },
+   {
+    "line": 8,
+    "who": "B",
+    "start": 22.61,
+    "end": 27.49,
+    "text": "Junior designer. My friend works there. She is an experienced engineer."
+   },
+   {
+    "line": 9,
+    "who": "A",
+    "start": 27.84,
+    "end": 29.52,
+    "text": "Do you expect to get it?"
+   },
+   {
+    "line": 10,
+    "who": "B",
+    "start": 29.87,
+    "end": 31.67,
+    "text": "I hope to hear this week."
+   },
+   {
+    "line": 11,
+    "who": "A",
+    "start": 32.02,
+    "end": 33.42,
+    "text": "Is the pay good?"
+   },
+   {
+    "line": 12,
+    "who": "B",
+    "start": 33.77,
+    "end": 40.57,
+    "text": "They did not say, and nobody mentioned tax. The market is good, so I suggest asking the secretary on Friday."
+   },
+   {
+    "line": 13,
+    "who": "A",
+    "start": 40.92,
+    "end": 43.84,
+    "text": "Do you agree with their rules about working late?"
+   },
+   {
+    "line": 14,
+    "who": "B",
+    "start": 44.19,
+    "end": 46.71,
+    "text": "I do not mind staying late sometimes."
+   },
+   {
+    "line": 15,
+    "who": "A",
+    "start": 47.06,
+    "end": 49.3,
+    "text": "Can you afford the travel every day?"
+   },
+   {
+    "line": 16,
+    "who": "B",
+    "start": 49.65,
+    "end": 54.45,
+    "text": "The bus is cheap. I keep coins in my pocket for it, so I can manage."
+   },
+   {
+    "line": 17,
+    "who": "A",
+    "start": 54.8,
+    "end": 56.16,
+    "text": "When do you start?"
+   },
+   {
+    "line": 18,
+    "who": "B",
+    "start": 56.51,
+    "end": 59.07,
+    "text": "If all goes well, next month."
+   },
+   {
+    "line": 19,
+    "who": "A",
+    "start": 59.42,
+    "end": 61.26,
+    "text": "What about your old boss?"
+   },
+   {
+    "line": 20,
+    "who": "B",
+    "start": 61.61,
+    "end": 66.25,
+    "text": "I dislike him, but I will not complain about him. I left quietly."
+   },
+   {
+    "line": 21,
+    "who": "A",
+    "start": 66.6,
+    "end": 68.04,
+    "text": "Is there training?"
+   },
+   {
+    "line": 22,
+    "who": "B",
+    "start": 68.39,
+    "end": 70.83,
+    "text": "Two weeks. They teach you the system."
+   }
+  ]
+ },
+ "D76": {
+  "id": "D76",
+  "duration": 108.87,
+  "lines": [
+   {
+    "line": 1,
+    "who": "A",
+    "start": 0.0,
+    "end": 1.96,
+    "text": "Is this your shop?"
+   },
+   {
+    "line": 2,
+    "who": "B",
+    "start": 2.31,
+    "end": 6.35,
+    "text": "It is. The company is mine. I opened it three years ago."
+   },
+   {
+    "line": 3,
+    "who": "A",
+    "start": 6.7,
+    "end": 8.02,
+    "text": "What do you sell?"
+   },
+   {
+    "line": 4,
+    "who": "B",
+    "start": 8.37,
+    "end": 11.61,
+    "text": "Bread and coffee. The market here is good."
+   },
+   {
+    "line": 5,
+    "who": "A",
+    "start": 11.96,
+    "end": 14.68,
+    "text": "Do customers complain about the prices?"
+   },
+   {
+    "line": 6,
+    "who": "B",
+    "start": 15.03,
+    "end": 19.03,
+    "text": "Sometimes. Trade is slow in summer, so I keep them low."
+   },
+   {
+    "line": 7,
+    "who": "A",
+    "start": 19.38,
+    "end": 21.22,
+    "text": "How do you advertise?"
+   },
+   {
+    "line": 8,
+    "who": "B",
+    "start": 21.57,
+    "end": 25.13,
+    "text": "I keep advertising online. It costs very little."
+   },
+   {
+    "line": 9,
+    "who": "A",
+    "start": 25.48,
+    "end": 28.08,
+    "text": "Did a journalist write about the shop?"
+   },
+   {
+    "line": 10,
+    "who": "B",
+    "start": 28.43,
+    "end": 32.19,
+    "text": "One did. I promoted it on a local page last month."
+   },
+   {
+    "line": 11,
+    "who": "A",
+    "start": 32.54,
+    "end": 34.1,
+    "text": "Who else works here?"
+   },
+   {
+    "line": 12,
+    "who": "B",
+    "start": 34.45,
+    "end": 38.81,
+    "text": "One employee. She has worked here for two years."
+   },
+   {
+    "line": 13,
+    "who": "A",
+    "start": 39.16,
+    "end": 40.84,
+    "text": "Is the rent high?"
+   },
+   {
+    "line": 14,
+    "who": "B",
+    "start": 41.19,
+    "end": 44.47,
+    "text": "Very. I pay the rent on the first day of the month."
+   },
+   {
+    "line": 15,
+    "who": "A",
+    "start": 44.82,
+    "end": 46.42,
+    "text": "And tax?"
+   },
+   {
+    "line": 16,
+    "who": "B",
+    "start": 46.77,
+    "end": 48.89,
+    "text": "I pay tax twice a year."
+   },
+   {
+    "line": 17,
+    "who": "A",
+    "start": 49.24,
+    "end": 51.12,
+    "text": "Do you keep a record of the money?"
+   },
+   {
+    "line": 18,
+    "who": "B",
+    "start": 51.47,
+    "end": 57.95,
+    "text": "Everything goes into one book. I write a short report every Sunday. I also check my bank account."
+   },
+   {
+    "line": 19,
+    "who": "A",
+    "start": 58.3,
+    "end": 60.7,
+    "text": "Do people still pay in cash?"
+   },
+   {
+    "line": 20,
+    "who": "B",
+    "start": 61.05,
+    "end": 65.77,
+    "text": "Rarely. People prefer paying by card now, so nobody carries coins."
+   },
+   {
+    "line": 21,
+    "who": "A",
+    "start": 66.12,
+    "end": 68.6,
+    "text": "Is the shop worth a lot?"
+   },
+   {
+    "line": 22,
+    "who": "B",
+    "start": 68.95,
+    "end": 72.31,
+    "text": "The value is in the customers, not in the furniture."
+   },
+   {
+    "line": 23,
+    "who": "A",
+    "start": 72.66,
+    "end": 78.06,
+    "text": "My cousin is a designer. He wants to open a shop, but he cannot afford it."
+   },
+   {
+    "line": 24,
+    "who": "B",
+    "start": 78.41,
+    "end": 83.93,
+    "text": "Then he should ask a lawyer first. He will read the contract before your cousin signs it."
+   },
+   {
+    "line": 25,
+    "who": "A",
+    "start": 84.28,
+    "end": 90.08,
+    "text": "He is an engineer. It is a good profession, but he knows nothing about trade."
+   },
+   {
+    "line": 26,
+    "who": "B",
+    "start": 90.43,
+    "end": 94.63,
+    "text": "I suggest starting small. Nobody teaches you this skill at school."
+   },
+   {
+    "line": 27,
+    "who": "A",
+    "start": 94.98,
+    "end": 97.38,
+    "text": "He hopes to be rich in a year."
+   },
+   {
+    "line": 28,
+    "who": "B",
+    "start": 97.73,
+    "end": 100.97,
+    "text": "Everyone does. I expected to lose money at the start."
+   },
+   {
+    "line": 29,
+    "who": "A",
+    "start": 101.32,
+    "end": 102.36,
+    "text": "Did you?"
+   },
+   {
+    "line": 30,
+    "who": "B",
+    "start": 102.71,
+    "end": 108.87,
+    "text": "I did. Now I manage the accounts myself. One day I will employ someone to help."
+   }
+  ]
+ },
+ "D77": {
+  "id": "D77",
+  "duration": 81.41,
+  "lines": [
+   {
+    "line": 1,
+    "who": "A",
+    "start": 0.0,
+    "end": 5.76,
+    "text": "Come in. You applied for the reporter job. We cover trade and money."
+   },
+   {
+    "line": 2,
+    "who": "B",
+    "start": 6.11,
+    "end": 8.83,
+    "text": "Yes. I sent my papers last week."
+   },
+   {
+    "line": 3,
+    "who": "A",
+    "start": 9.18,
+    "end": 13.86,
+    "text": "Our secretary passed them to me this morning. What is your profession?"
+   },
+   {
+    "line": 4,
+    "who": "B",
+    "start": 14.21,
+    "end": 18.17,
+    "text": "I am a journalist. I worked for a small paper for six years."
+   },
+   {
+    "line": 5,
+    "who": "A",
+    "start": 18.52,
+    "end": 20.16,
+    "text": "Why did you leave?"
+   },
+   {
+    "line": 6,
+    "who": "B",
+    "start": 20.51,
+    "end": 23.35,
+    "text": "I disliked working nights, so I quit."
+   },
+   {
+    "line": 7,
+    "who": "A",
+    "start": 23.7,
+    "end": 26.06,
+    "text": "Can you write a report quickly?"
+   },
+   {
+    "line": 8,
+    "who": "B",
+    "start": 26.41,
+    "end": 31.33,
+    "text": "I can. Writing is my best skill. I write three reports a week."
+   },
+   {
+    "line": 9,
+    "who": "A",
+    "start": 31.68,
+    "end": 33.72,
+    "text": "Do you work well with other people?"
+   },
+   {
+    "line": 10,
+    "who": "B",
+    "start": 34.07,
+    "end": 38.31,
+    "text": "I do. I finished a big project with four experienced people last year."
+   },
+   {
+    "line": 11,
+    "who": "A",
+    "start": 38.66,
+    "end": 44.06,
+    "text": "We employ a designer here. Two lawyers work with him. Do you mind legal work?"
+   },
+   {
+    "line": 12,
+    "who": "B",
+    "start": 44.41,
+    "end": 47.89,
+    "text": "Not at all. I am interested in learning it."
+   },
+   {
+    "line": 13,
+    "who": "A",
+    "start": 48.24,
+    "end": 52.68,
+    "text": "The training starts in March. I will teach you the system myself."
+   },
+   {
+    "line": 14,
+    "who": "B",
+    "start": 53.03,
+    "end": 55.87,
+    "text": "Good. I am ready to begin."
+   },
+   {
+    "line": 15,
+    "who": "A",
+    "start": 56.22,
+    "end": 61.1,
+    "text": "What do you expect us to pay? We promote people quickly, so the number can grow."
+   },
+   {
+    "line": 16,
+    "who": "B",
+    "start": 61.45,
+    "end": 67.09,
+    "text": "I hope to get a fair salary. The rent here is high, so every pound in my account matters."
+   },
+   {
+    "line": 17,
+    "who": "A",
+    "start": 67.44,
+    "end": 71.24,
+    "text": "We agreed on the number before we advertised the job."
+   },
+   {
+    "line": 18,
+    "who": "B",
+    "start": 71.59,
+    "end": 73.91,
+    "text": "Then I know the value of the offer."
+   },
+   {
+    "line": 19,
+    "who": "A",
+    "start": 74.26,
+    "end": 77.18,
+    "text": "One more thing. Do you have any questions?"
+   },
+   {
+    "line": 20,
+    "who": "B",
+    "start": 77.53,
+    "end": 81.41,
+    "text": "The office is old, but the work is worth more than the chairs."
+   }
+  ]
+ }
+}

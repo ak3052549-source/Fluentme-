@@ -33073,7 +33073,10 @@ var DLG_AUDIO = {
 	D71: "/assets/D71-B0604oxu.mp3",
 	D72: "/assets/D72-L8B9fBgD.mp3",
 	D73: "/assets/D73-ZCovEsft.mp3",
-	D74: "/assets/D74-DEFHdkzU.mp3"
+	D74: "/assets/D74-DEFHdkzU.mp3",
+	D75: "/assets/D75-DwSqUYvt.mp3",
+	D76: "/assets/D76-Ce1pTn3r.mp3",
+	D77: "/assets/D77-zEDWNElS.mp3"
 };
 // src/Learn.tsx
 function wordOptions(w) {

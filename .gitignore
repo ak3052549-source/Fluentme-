@@ -20,3 +20,8 @@ npm-debug.log*
 .idea/
 __pycache__/
 /tmp/
+
+# probe builds
+.optprobe/
+.examprobe/
+.lprobe/
