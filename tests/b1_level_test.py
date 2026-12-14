@@ -24,7 +24,10 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = '/tmp/b1level_build'
 PROBE = os.path.join(ROOT, '.probe')
-UNITS = ['B1U%d' % i for i in range(1, 4)]
+# The level's units come from the data, not from a list written by hand: a
+# hand-written list goes stale the moment a unit is added, and then the test
+# checks the level it remembers instead of the level that ships.
+UNITS: list = []
 EARLIER = ['A1', 'A2']
 
 
@@ -71,6 +74,9 @@ def main():
     data = compiled()
     vocab, units, grammar, phrases = data['vocab'], data['units'], data['grammar'], data['phrases']
     returning, drill, marathons = data['returning'], data['drill'], data['marathons']
+    global UNITS
+    UNITS = sorted((str(u['id']) for u in units if str(u['id']).startswith('B1U')),
+                   key=lambda x: int(x.split('U')[-1]))
     by_id = {u['id']: u for u in units}
     b1_units = [u for u in units if u['id'] in UNITS]
     earlier_words = [w for w in vocab if not str(w.get('unit') or '').startswith('B1U')]

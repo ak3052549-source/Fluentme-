@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The nine A1 drill tracks must match the bank and their own manifest.
+"""Every drill track must match the bank and its own manifest.
 
 Checks, per unit: a track exists, its measured length matches the manifest, the
 entries are the unit's words in the unit's order, every entry has a word clip to
@@ -45,7 +45,7 @@ def unit_words():
         raise SystemExit('FAIL: the data module does not compile')
     base = out + '/data' if os.path.exists(out + '/data/index.js') else out
     node = ("const {D,VOCAB}=require(process.argv[1]+'/index.js');"
-            "const o={};for(const u of D.units.filter(x=>/^(A2)?U\\d$/.test(x.id))){"
+            "const o={};for(const u of D.units.filter(x=>/^(A2|B1)?U\\d$/.test(x.id))){"
             "o[u.id]=(u.vocab_ids||[]).map(id=>{const w=VOCAB.find(x=>x.id===id);return w?w.id:null}).filter(Boolean);}"
             "console.log(JSON.stringify(o));")
     r = subprocess.run(['node', '-e', node, base], capture_output=True, text=True,
@@ -68,7 +68,11 @@ def main():
     manifest = json.load(open(MANIFEST, encoding='utf-8'))
     units = unit_words()
     total = 0
-    for unit in sorted(units, key=lambda x: (0 if x.startswith('A2') else 1, int(x.split('U')[-1]))):
+    def order(u):
+        # A1, then A2, then B1: the order a learner meets them, so a missing
+        # track stands out where it belongs rather than at the end of a list.
+        return (0 if u.startswith('U') else (1 if u.startswith('A') else 2), int(u.split('U')[-1]))
+    for unit in sorted(units, key=order):
         words = units[unit]
         track = os.path.join(ROOT, 'public/drill/%s.mp3' % unit)
         if not os.path.exists(track):
@@ -122,7 +126,8 @@ def main():
     # the marathons: each level, each unit's own texts then its drill
     for level, mpath, mtrack in (
             ('A1', 'public/drill/marathon-a1.json', 'public/drill/marathon-a1.mp3'),
-            ('A2', 'public/drill/marathon-a2.json', 'public/drill/marathon-a2.mp3')):
+            ('A2', 'public/drill/marathon-a2.json', 'public/drill/marathon-a2.mp3'),
+            ('B1', 'public/drill/marathon-b1.json', 'public/drill/marathon-b1.mp3')):
         path = os.path.join(ROOT, mpath)
         if not os.path.exists(path):
             fails.append('no %s marathon manifest' % level)
@@ -186,7 +191,8 @@ def main():
         return 1
     for unit in pending:
         print('%s: no drill yet, waiting on its clips' % unit)
-    print('PASS: nine tracks and the marathon, lengths and entry times match the manifests and the bank.')
+    print('PASS: %d tracks and %d marathons, lengths and entry times match the manifests and the bank.'
+          % (len([u for u in units if u not in pending]), 3))
     return 0
 
 
