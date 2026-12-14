@@ -890,7 +890,7 @@ export const CORE: any = {
             "title_ar": "الماضي المنتظم",
             "title_en": "Past simple: regular verbs (-ed)",
             "book_ref": "",
-            "rule_ar": "الماضي المنتظم بإضافة ed إلى الفعل: work تصبح worked، و live تصبح lived. والفعل المنتهي بحرف ساكن ثم y يقلبها إلى i: study تصبح studied.",
+            "rule_ar": "الفعل في الماضي نوعان: منتظم يأخذ ed، وشاذ يُحفظ كما هو. والمنتظم بإضافة ed إلى الفعل: work تصبح worked، و live تصبح lived. والفعل المنتهي بحرف ساكن ثم y يقلبها إلى i: study تصبح studied.",
             "forms": [
                 {
                     "label": "+ ed",
