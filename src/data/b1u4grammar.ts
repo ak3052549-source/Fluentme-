@@ -217,7 +217,7 @@ export const B1U4_GRAMMAR: any[] = [
         "title_ar": "ما تمّ وما زال يجري",
         "title_en": "the present perfect or the present continuous",
         "book_ref": "book B1 unit 1, p33",
-        "rule_ar": "الحاضر التام يقول إن الأمر تمّ:\nI have sent the email.\nوالمضارع المستمر يقول إنه ما زال يجري:\nI am still writing the email.\nوكلمة still علامة على المضارع المستمر، لأن العمل لم ينتهِ.\nوalready و just علامتان على الحاضر التام، لأن العمل انتهى:\nI have just finished.",
+        "rule_ar": "المضارع التام يقول إن الأمر تمّ:\nI have sent the email.\nوالمضارع المستمر يقول إنه ما زال يجري:\nI am still writing the email.\nوكلمة still علامة على المضارع المستمر، لأن العمل لم ينتهِ.\nوalready و just علامتان على المضارع التام، لأن العمل انتهى:\nI have just finished.",
         "forms": [
             {
                 "label": "تمّ",
@@ -254,7 +254,7 @@ export const B1U4_GRAMMAR: any[] = [
                     "were"
                 ],
                 "answer": 0,
-                "why": "انتهى الفيلم، فنستخدم الحاضر التام."
+                "why": "انتهى الفيلم، فنستخدم المضارع التام."
             },
             {
                 "kind": "choice",
@@ -274,7 +274,7 @@ export const B1U4_GRAMMAR: any[] = [
                 "accept": [
                     "I have known him for ten years."
                 ],
-                "why": "know لا تأتي في المستمر مع مدة، بل في الحاضر التام."
+                "why": "know لا تأتي في المستمر مع مدة، بل في المضارع التام."
             },
             {
                 "kind": "order",

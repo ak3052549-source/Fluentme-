@@ -223,7 +223,7 @@ export const B1U7_GRAMMAR: any[] = [
         "title_ar": "المبني للمجهول: has been و have been",
         "title_en": "the present perfect passive",
         "book_ref": "book B1 unit 1, p30-31",
-        "rule_ar": "هذا هو المبني للمجهول في الحاضر التام. نبدأ بـ have أو has، ثم been، ثم التصريف الثالث للفعل:\nThe window has been broken.\nنستخدمه حين يكون المهم ما حدث لا من فعله، ويأتي الفاعل بعد by إن احتجناه:\nThe road has been closed by the council.\nوالنفي:\nDinner has not been served yet.\nوالسؤال:\nHas the room been cleaned yet?",
+        "rule_ar": "هذا هو المبني للمجهول في المضارع التام. نبدأ بـ have أو has، ثم been، ثم التصريف الثالث للفعل:\nThe window has been broken.\nنستخدمه حين يكون المهم ما حدث لا من فعله، ويأتي الفاعل بعد by إن احتجناه:\nThe road has been closed by the council.\nوالنفي:\nDinner has not been served yet.\nوالسؤال:\nHas the room been cleaned yet?",
         "forms": [
             {
                 "label": "مثبت",
@@ -260,7 +260,7 @@ export const B1U7_GRAMMAR: any[] = [
                     "have been"
                 ],
                 "answer": 0,
-                "why": "المجهول في الحاضر التام: has been ثم التصريف الثالث."
+                "why": "المجهول في المضارع التام: has been ثم التصريف الثالث."
             },
             {
                 "kind": "choice",

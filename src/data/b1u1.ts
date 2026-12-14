@@ -72,7 +72,7 @@ export const B1U1_PATTERNS = [
 export const B1U1_UNIT = {
     "id": "B1U1",
     "level": "B1",
-    "title_ar": "الحاضر التام: الخبرة",
+    "title_ar": "المضارع التام: الخبرة",
     "title_en": "The present perfect: experience",
     "goal_ar": "تتحدث عن تجاربك: ما فعلته في حياتك، وما لم تفعله بعد، ومنذ متى، وكيف شعرت.",
     "book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",

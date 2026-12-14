@@ -16,10 +16,10 @@ export const B1U1_GRAMMAR: any[] = [
         "unit": "B1U1",
         "block": "H",
         "family": "A2-59",
-        "title_ar": "الحاضر التام: ما هو ومتى نستخدمه",
+        "title_ar": "المضارع التام: ما هو ومتى نستخدمه",
         "title_en": "the present perfect: what it is and when",
         "book_ref": "book B1 unit 1, p29",
-        "rule_ar": "الحاضر التام يربط الماضي بالآن: عمل حدث في وقت غير محدد، أو بدأ في الماضي وما زال، أو انتهى الآن وأثره أمامنا. يُبنى من have أو has ثم التصريف الثالث للفعل:\nI have watched the match.\nوالنفي:\nI have not watched it.\nوالسؤال:\nHave you watched it?\nولا نذكر وقتًا منتهيًا معه: لا نقول yesterday مع الحاضر التام.",
+        "rule_ar": "المضارع التام يربط الماضي بالآن: عمل حدث في وقت غير محدد، أو بدأ في الماضي وما زال، أو انتهى الآن وأثره أمامنا. يُبنى من have أو has ثم التصريف الثالث للفعل:\nI have watched the match.\nوالنفي:\nI have not watched it.\nوالسؤال:\nHave you watched it?\nولا نذكر وقتًا منتهيًا معه: لا نقول yesterday مع المضارع التام.",
         "forms": [
             { "label": "مثبت", "example": "I have watched the match. / She has eaten lunch." },
             { "label": "نفي", "example": "I have not watched it. / He has not finished." },
@@ -52,7 +52,7 @@ export const B1U1_GRAMMAR: any[] = [
                 "kind": "fix",
                 "wrong": "I have watched the match yesterday.",
                 "accept": ["I watched the match yesterday."],
-                "why": "مع وقت منتهٍ مثل yesterday نستخدم الماضي البسيط، لا الحاضر التام."
+                "why": "مع وقت منتهٍ مثل yesterday نستخدم الماضي البسيط، لا المضارع التام."
             },
             {
                 "kind": "order",
