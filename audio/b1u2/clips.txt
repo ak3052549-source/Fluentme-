@@ -166,7 +166,7 @@ B: I did. I earned a small salary before I retired.
 A: I used to promise myself I would study.
 B: Everyone did. Nobody kept it.
 A: My street used to be crowded.
-B: Mine was a mess. I was never tidy.
+B: Mine was too. It was always a mess.
 A: They allow visits on Fridays. It is a custom here.
 B: We used to visit my grandmother every Friday, even as a teenager.
 A: She was polite. She told me about her childhood.
@@ -174,7 +174,7 @@ B: Their marriage lasted fifty years.
 A: Do you still walk in the morning?
 B: Rarely. I usually take the bus now.
 A: I run regularly now, but I prefer walking.
-B: We have a regular meeting with the old neighbours.
+B: We have a regular walk with the old neighbours.
 
 ### D73 — 30 lines
 A: Where did you spend your childhood?
@@ -202,7 +202,7 @@ B: I do. I keep every one of them.
 A: Did you use to waste your weekends?
 B: We had a regular Sunday with the family.
 A: Children grow up fast, don't they?
-B: They do. My son is taller than me now.
+B: They do. My son is taller than me now, and his room is never tidy.
 A: When did you retire?
 B: Last year. My salary stopped. My alarm stopped too.
 A: What will you do next?
@@ -218,13 +218,13 @@ B: I share a wall with a married couple.
 A: Do you own your flat?
 B: I do. I have saved for ten years. It is small but tidy.
 A: The street here is always crowded. It is a mess.
-B: I usually clean on Sundays. I continue until lunch.
+B: I usually clean on Sundays, sometimes until lunch.
 A: Do they allow dogs in your building?
 B: No. I rarely see a dog here.
 A: I prefer the village.
 B: So do I. But I moved here for work.
 A: There it is a custom to sit outside in the evening.
-B: We used to sit until midnight and watch the children grow.
+B: We used to sit until midnight. The children continued to grow.
 A: Do you have a habit of walking?
 B: Yes. I walk daily after work.
 A: Then we can walk together.

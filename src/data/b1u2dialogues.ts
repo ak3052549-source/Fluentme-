@@ -29,7 +29,7 @@ export const B1U2_DIALOGUES = [
             {"who": "A", "en": "I used to promise myself I would study.", "ar": "كنت أوعد نفسي بأنني سأدرس."},
             {"who": "B", "en": "Everyone did. Nobody kept it.", "ar": "الكل كان يفعل ذلك. ولم يحفظه أحد."},
             {"who": "A", "en": "My street used to be crowded.", "ar": "كان شارعي مزدحمًا."},
-            {"who": "B", "en": "Mine was a mess. I was never tidy.", "ar": "كانت غرفتي في فوضى. لم أكن مرتّبًا أبدًا."},
+            {"who": "B", "en": "Mine was too. It was always a mess.", "ar": "شارعي أيضًا. كان دائمًا في فوضى."},
             {"who": "A", "en": "They allow visits on Fridays. It is a custom here.", "ar": "يسمحون بالزيارات يوم الجمعة. إنه تقليد هنا."},
             {"who": "B", "en": "We used to visit my grandmother every Friday, even as a teenager.", "ar": "كنّا نزور جدّتي كل جمعة، حتى في المراهقة."},
             {"who": "A", "en": "She was polite. She told me about her childhood.", "ar": "كانت مهذّبة. حكت لي عن طفولتها."},
@@ -37,7 +37,7 @@ export const B1U2_DIALOGUES = [
             {"who": "A", "en": "Do you still walk in the morning?", "ar": "هل ما زلت تمشي صباحًا؟"},
             {"who": "B", "en": "Rarely. I usually take the bus now.", "ar": "نادرًا. عادةً آخذ الحافلة الآن."},
             {"who": "A", "en": "I run regularly now, but I prefer walking.", "ar": "أجري بانتظام الآن، لكنني أفضّل المشي."},
-            {"who": "B", "en": "We have a regular meeting with the old neighbours.", "ar": "لدينا لقاء منتظم مع الجيران القدامى."}
+            {"who": "B", "en": "We have a regular walk with the old neighbours.", "ar": "لدينا مشي منتظم مع الجيران القدامى."}
         ]
     },
     {
@@ -72,7 +72,7 @@ export const B1U2_DIALOGUES = [
             {"who": "A", "en": "Did you use to waste your weekends?", "ar": "هل كنت تهدر عطلاتك؟"},
             {"who": "B", "en": "We had a regular Sunday with the family.", "ar": "كان لدينا أحد منتظم مع العائلة."},
             {"who": "A", "en": "Children grow up fast, don't they?", "ar": "الأطفال ينمون بسرعة، أليس كذلك؟"},
-            {"who": "B", "en": "They do. My son is taller than me now.", "ar": "بلى. ابني أطول منّي الآن."},
+            {"who": "B", "en": "They do. My son is taller than me now, and his room is never tidy.", "ar": "بلى. ابني أطول منّي الآن، وغرفته لا تكون مرتّبة أبدًا."},
             {"who": "A", "en": "When did you retire?", "ar": "متى تقاعدت؟"},
             {"who": "B", "en": "Last year. My salary stopped. My alarm stopped too.", "ar": "العام الماضي. توقّف راتبي. وتوقّف منبّهي أيضًا."},
             {"who": "A", "en": "What will you do next?", "ar": "ماذا ستفعل بعد ذلك؟"},
@@ -95,13 +95,13 @@ export const B1U2_DIALOGUES = [
             {"who": "A", "en": "Do you own your flat?", "ar": "هل تملك شقتك؟"},
             {"who": "B", "en": "I do. I have saved for ten years. It is small but tidy.", "ar": "نعم. وفّرت عشر سنوات. إنها صغيرة لكنها مرتّبة."},
             {"who": "A", "en": "The street here is always crowded. It is a mess.", "ar": "الشارع هنا مزدحم دائمًا. إنه في فوضى."},
-            {"who": "B", "en": "I usually clean on Sundays. I continue until lunch.", "ar": "عادةً أنظّف يوم الأحد. وأستمر حتى الغداء."},
+            {"who": "B", "en": "I usually clean on Sundays, sometimes until lunch.", "ar": "عادةً أنظّف يوم الأحد، وأحيانًا حتى الغداء."},
             {"who": "A", "en": "Do they allow dogs in your building?", "ar": "هل يسمحون بالكلاب في مبناك؟"},
             {"who": "B", "en": "No. I rarely see a dog here.", "ar": "لا. نادرًا ما أرى كلبًا هنا."},
             {"who": "A", "en": "I prefer the village.", "ar": "أفضّل القرية."},
             {"who": "B", "en": "So do I. But I moved here for work.", "ar": "وأنا كذلك. لكنني انتقلت إلى هنا من أجل العمل."},
             {"who": "A", "en": "There it is a custom to sit outside in the evening.", "ar": "هناك تقليد أن نجلس في الخارج مساءً."},
-            {"who": "B", "en": "We used to sit until midnight and watch the children grow.", "ar": "كنّا نجلس حتى منتصف الليل ونشاهد الأطفال ينمون."},
+            {"who": "B", "en": "We used to sit until midnight. The children continued to grow.", "ar": "كنّا نجلس حتى منتصف الليل. وكان الأطفال يستمرون في النمو."},
             {"who": "A", "en": "Do you have a habit of walking?", "ar": "هل لديك عادة المشي؟"},
             {"who": "B", "en": "Yes. I walk daily after work.", "ar": "نعم. أمشي يوميًا بعد العمل."},
             {"who": "A", "en": "Then we can walk together.", "ar": "إذن يمكننا المشي معًا."},
