@@ -32,10 +32,7 @@ same part of speech, the count is sixteen, and those are below.
 | myself | yourself | نفسي | نفسك | a reflexive pair, and the ending is the whole lesson |
 | teach | advertise | يعلّم | يعلن | different roots, both are verbs of a B1U3 lesson |
 | repair | shout | يُصلح | يصيح | different roots |
-| declare | insist | يُصرّح | يُصرّ | different roots, and the ح is the difference, but the pair is the closest on this page |
-| repeat | lend | يعيد | يُعير | different roots, and the ع is the difference, but the pair is the closest on this page |
 
-The last two are the ones I would change if a re-record is cheap: `insist` could
-read يُلحّ and `lend` could read يُقرض, both correct and neither one letter from
-its neighbour. Each costs one gloss clip, so I have not changed them without a
-word from him.
+Two rows left this page on 14 Dec when Ahmed approved the change: `insist` now
+reads يُلحّ and `lend` reads يُقرض, both correct and neither one letter from its
+neighbour any more. The clips for both were recorded with the change.
