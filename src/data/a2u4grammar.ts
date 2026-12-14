@@ -4,6 +4,10 @@
 // makes you use on the first night.
 export const A2U4_GRAMMAR: any[] = [{
     "id": "A2G7",
+    "order": 68,
+    "level": "A2",
+    "block": "A",
+    "family": "",
     "unit": "A2U4",
     "title_ar": "المضارع المستمر: ما يحدث الآن",
     "title_en": "Present continuous: happening now",
@@ -24,6 +28,11 @@ export const A2U4_GRAMMAR: any[] = [{
     ],
     "common_mistake_ar": "بعد am أو is أو are يأتي الفعل مع ing.\nالخطأ|I am stay in room twelve.\nالصواب|I am staying in room twelve.",
     "example": "I am staying in this hotel for two nights, and my friend is waiting in the room.",
+    "examples": [
+        "I am staying for two nights.",
+        "I am not staying tonight.",
+        "Are you staying tonight?"
+],
     "exercises": [
         {
             "kind": "choice",
@@ -94,6 +103,10 @@ export const A2U4_GRAMMAR: any[] = [{
 },
 {
     "id": "A2G8",
+    "order": 69,
+    "level": "A2",
+    "block": "A",
+    "family": "",
     "unit": "A2U4",
     "title_ar": "there is و there are",
     "title_en": "there is and there are",
@@ -114,6 +127,11 @@ export const A2U4_GRAMMAR: any[] = [{
     ],
     "common_mistake_ar": "مع الجمع نستخدم there are.\nالخطأ|There is two towels in the room.\nالصواب|There are two towels in the room.",
     "example": "There is a lot of luggage in the car, and there are two towels in the room.",
+    "examples": [
+        "There is a towel in the room.",
+        "There are two towels in the room.",
+        "Is there a garage?"
+],
     "exercises": [
         {
             "kind": "choice",

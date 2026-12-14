@@ -4,6 +4,10 @@
 // and where he has to say why he came.
 export const A2U3_GRAMMAR: any[] = [{
     "id": "A2G5",
+    "order": 66,
+    "level": "A2",
+    "block": "A",
+    "family": "",
     "unit": "A2U3",
     "title_ar": "should: النصيحة",
     "title_en": "should: advice",
@@ -24,6 +28,11 @@ export const A2U3_GRAMMAR: any[] = [{
     ],
     "common_mistake_ar": "بعد should يأتي المصدر بلا to.\nالخطأ|You should to rest.\nالصواب|You should rest.",
     "example": "You should rest, and you shouldn't carry heavy bags. Should I take the tablets?",
+    "examples": [
+        "You should rest.",
+        "You shouldn't work.",
+        "Should I take it?"
+],
     "exercises": [
         {
             "kind": "choice",
@@ -94,6 +103,10 @@ export const A2U3_GRAMMAR: any[] = [{
 },
 {
     "id": "A2G6",
+    "order": 67,
+    "level": "A2",
+    "block": "A",
+    "family": "",
     "unit": "A2U3",
     "title_ar": "to و because و so: الغرض والسبب والنتيجة",
     "title_en": "to, because and so",
@@ -114,6 +127,11 @@ export const A2U3_GRAMMAR: any[] = [{
     ],
     "common_mistake_ar": "بعد to يأتي فعل بلا فاعل.\nالخطأ|I came to I see the doctor.\nالصواب|I came to see the doctor.",
     "example": "I came to see the doctor because my back hurts, so I took the morning off.",
+    "examples": [
+        "I came to see the doctor.",
+        "I am here because I have a pain.",
+        "I was tired, so I went home."
+],
     "exercises": [
         {
             "kind": "choice",

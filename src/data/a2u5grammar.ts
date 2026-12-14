@@ -5,7 +5,7 @@
 export const A2U5_GRAMMAR: any[] = [
     {
         "id": "A2G9",
-        "order": 67,
+        "order": 70,
         "level": "A2",
         "unit": "A2U5",
         "block": "A",
@@ -72,7 +72,7 @@ export const A2U5_GRAMMAR: any[] = [
     },
     {
         "id": "A2G10",
-        "order": 68,
+        "order": 71,
         "level": "A2",
         "unit": "A2U5",
         "block": "A",
