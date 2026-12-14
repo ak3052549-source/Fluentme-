@@ -10,7 +10,7 @@ export const A2U7_GRAMMAR: any[] = [
         "unit": "A2U7",
         "block": "F",
         "family": "G45",
-        "title_ar": "الماضي المستمر: ما كنت أفعله",
+        "title_ar": "الماضي المستمر",
         "title_en": "the past continuous",
         "book_ref": "",
         "rule_ar": "الماضي المستمر يصف شيئًا كان جاريًا في وقت مضى:\nI was cooking.\nيُبنى من was أو were ثم الفعل مع ing، ويُستخدم حين يقطع حدث قصير ما كنت تفعله:\nI was cooking when the phone rang.\nوالنفي:\nI was not cooking.\nوالسؤال:\nWere you cooking?",

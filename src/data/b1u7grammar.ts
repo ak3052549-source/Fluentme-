@@ -18,7 +18,7 @@ export const B1U7_GRAMMAR: any[] = [
         "rule_ar": "نستخدم المبني للمجهول حين يكون الشيء أهم من الفاعل، أو حين لا نعرف الفاعل. يُبنى من فعل be في الزمن نفسه ثم التصريف الثالث للفعل:\nThe parts are made here.\nوفي الماضي:\nThe hall was built in\n1962. ولا نقول\nThe parts are make\n، ولا نسقط be:\nThe parts made here\nتعني أن الأجزاء صنعت شيئًا آخر.",
         "forms": [
             {
-                "label": "الحاضر",
+                "label": "المضارع",
                 "example": "The parts are made in this room."
             },
             {

@@ -9,7 +9,7 @@ export const A2U4_GRAMMAR: any[] = [{
     "block": "A",
     "family": "",
     "unit": "A2U4",
-    "title_ar": "المضارع المستمر: ما يحدث الآن",
+    "title_ar": "المضارع المستمر",
     "title_en": "Present continuous: happening now",
     "rule_ar": "المضارع المستمر يُبنى من am أو is أو are ثم الفعل مع ing، ويصف ما يحدث الآن أو ترتيبًا مؤقتًا:\nI am staying in this hotel for two nights.\nوالنفي:\nI am not staying tonight.\nوالسؤال:\nAre you staying tonight?",
     "forms": [
