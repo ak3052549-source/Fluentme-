@@ -1,0 +1,670 @@
+{
+ "unit": "A2U3",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/A2U3-1-slow.mp3",
+   "text": "appointment",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-1-natural.mp3",
+   "text": "appointment",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-3-slow.mp3",
+   "text": "nurse",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-3-natural.mp3",
+   "text": "nurse",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-4-slow.mp3",
+   "text": "patient",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-4-natural.mp3",
+   "text": "patient",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-7-slow.mp3",
+   "text": "insurance",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-7-natural.mp3",
+   "text": "insurance",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-8-slow.mp3",
+   "text": "symptom",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-8-natural.mp3",
+   "text": "symptom",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-10-slow.mp3",
+   "text": "hurt",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-10-natural.mp3",
+   "text": "hurt",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-11-slow.mp3",
+   "text": "headache",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-11-natural.mp3",
+   "text": "headache",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-12-slow.mp3",
+   "text": "sore throat",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-12-natural.mp3",
+   "text": "sore throat",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-13-slow.mp3",
+   "text": "throat",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-13-natural.mp3",
+   "text": "throat",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-16-slow.mp3",
+   "text": "cough",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-16-natural.mp3",
+   "text": "cough",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-17-slow.mp3",
+   "text": "fever",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-17-natural.mp3",
+   "text": "fever",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-19-slow.mp3",
+   "text": "examine",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-19-natural.mp3",
+   "text": "examine",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-20-slow.mp3",
+   "text": "lie down",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-20-natural.mp3",
+   "text": "lie down",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-21-slow.mp3",
+   "text": "breathe",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-21-natural.mp3",
+   "text": "breathe",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-22-slow.mp3",
+   "text": "chest",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-22-natural.mp3",
+   "text": "chest",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-23-slow.mp3",
+   "text": "temperature",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-23-natural.mp3",
+   "text": "temperature",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-24-slow.mp3",
+   "text": "blood pressure",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-24-natural.mp3",
+   "text": "blood pressure",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-26-slow.mp3",
+   "text": "allergy",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-26-natural.mp3",
+   "text": "allergy",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-27-slow.mp3",
+   "text": "prescription",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-27-natural.mp3",
+   "text": "prescription",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-28-slow.mp3",
+   "text": "tablet",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-28-natural.mp3",
+   "text": "tablet",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-29-slow.mp3",
+   "text": "dose",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-29-natural.mp3",
+   "text": "dose",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-30-slow.mp3",
+   "text": "twice",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-30-natural.mp3",
+   "text": "twice",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-32-slow.mp3",
+   "text": "rest",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-32-natural.mp3",
+   "text": "rest",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-36-slow.mp3",
+   "text": "worse",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-36-natural.mp3",
+   "text": "worse",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-37-slow.mp3",
+   "text": "avoid",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-37-natural.mp3",
+   "text": "avoid",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-38-slow.mp3",
+   "text": "heavy",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-38-natural.mp3",
+   "text": "heavy",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-40-slow.mp3",
+   "text": "exercise",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-40-natural.mp3",
+   "text": "exercise",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-42-slow.mp3",
+   "text": "clinic",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-42-natural.mp3",
+   "text": "clinic",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-43-slow.mp3",
+   "text": "healthy",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-43-natural.mp3",
+   "text": "healthy",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U3-44-slow.mp3",
+   "text": "advice",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U3-44-natural.mp3",
+   "text": "advice",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/A2U3G-1-gloss.mp3",
+   "text": "موعد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-3-gloss.mp3",
+   "text": "ممرض",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-4-gloss.mp3",
+   "text": "مريض",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-7-gloss.mp3",
+   "text": "تأمين",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-8-gloss.mp3",
+   "text": "عَرَض مرضي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-10-gloss.mp3",
+   "text": "يؤلم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-11-gloss.mp3",
+   "text": "صداع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-12-gloss.mp3",
+   "text": "التهاب الحلق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-13-gloss.mp3",
+   "text": "حلق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-16-gloss.mp3",
+   "text": "سعال",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-17-gloss.mp3",
+   "text": "حُمّى",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-19-gloss.mp3",
+   "text": "يفحص",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-20-gloss.mp3",
+   "text": "يستلقي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-21-gloss.mp3",
+   "text": "يتنفس",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-22-gloss.mp3",
+   "text": "صدر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-23-gloss.mp3",
+   "text": "درجة الحرارة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-24-gloss.mp3",
+   "text": "ضغط الدم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-26-gloss.mp3",
+   "text": "حساسية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-27-gloss.mp3",
+   "text": "وصفة طبية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-28-gloss.mp3",
+   "text": "حبة دواء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-29-gloss.mp3",
+   "text": "جرعة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-30-gloss.mp3",
+   "text": "مرتين",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-32-gloss.mp3",
+   "text": "يرتاح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-36-gloss.mp3",
+   "text": "أسوأ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-37-gloss.mp3",
+   "text": "يتجنب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-38-gloss.mp3",
+   "text": "ثقيل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-40-gloss.mp3",
+   "text": "رياضة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-42-gloss.mp3",
+   "text": "عيادة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-43-gloss.mp3",
+   "text": "صحي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U3G-44-gloss.mp3",
+   "text": "نصيحة",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/A2U3S-1-sentence.mp3",
+   "text": "I'd like to make an appointment.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-3-sentence.mp3",
+   "text": "The nurse is very kind.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-4-sentence.mp3",
+   "text": "There is one patient before me.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-7-sentence.mp3",
+   "text": "I have insurance.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-8-sentence.mp3",
+   "text": "I have one more symptom.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-10-sentence.mp3",
+   "text": "My back hurts.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-11-sentence.mp3",
+   "text": "I have a headache.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-12-sentence.mp3",
+   "text": "I have a sore throat.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-13-sentence.mp3",
+   "text": "My throat hurts.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-16-sentence.mp3",
+   "text": "I have a cough at night.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-17-sentence.mp3",
+   "text": "Do I have a fever?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-19-sentence.mp3",
+   "text": "Could you examine my throat?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-20-sentence.mp3",
+   "text": "Should I lie down?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-21-sentence.mp3",
+   "text": "It hurts when I breathe.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-22-sentence.mp3",
+   "text": "My chest hurts at night.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-23-sentence.mp3",
+   "text": "My temperature is high.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-24-sentence.mp3",
+   "text": "The nurse checked my blood pressure.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-26-sentence.mp3",
+   "text": "I have an allergy to aspirin.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-27-sentence.mp3",
+   "text": "Could I have the prescription, please?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-28-sentence.mp3",
+   "text": "How many tablets a day?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-29-sentence.mp3",
+   "text": "What is the dose?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-30-sentence.mp3",
+   "text": "I take it twice a day.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-32-sentence.mp3",
+   "text": "I should rest today.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-36-sentence.mp3",
+   "text": "It is worse at night.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-37-sentence.mp3",
+   "text": "I avoid sugar.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-38-sentence.mp3",
+   "text": "I don't carry heavy bags.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-40-sentence.mp3",
+   "text": "I do light exercise.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-42-sentence.mp3",
+   "text": "The clinic opens at nine.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-43-sentence.mp3",
+   "text": "Vegetables are healthy.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U3S-44-sentence.mp3",
+   "text": "Thank you for your advice.",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": []
+}

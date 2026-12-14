@@ -1,0 +1,978 @@
+{
+ "unit": "A2U2",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/A2U2-1-slow.mp3",
+   "text": "medium",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-1-natural.mp3",
+   "text": "medium",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-2-slow.mp3",
+   "text": "large",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-2-natural.mp3",
+   "text": "large",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-3-slow.mp3",
+   "text": "tight",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-3-natural.mp3",
+   "text": "tight",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-4-slow.mp3",
+   "text": "loose",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-4-natural.mp3",
+   "text": "loose",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-5-slow.mp3",
+   "text": "fit",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-5-natural.mp3",
+   "text": "fit",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-6-slow.mp3",
+   "text": "try",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-6-natural.mp3",
+   "text": "try",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-7-slow.mp3",
+   "text": "mirror",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-7-natural.mp3",
+   "text": "mirror",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-8-slow.mp3",
+   "text": "fitting",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-8-natural.mp3",
+   "text": "fitting",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-9-slow.mp3",
+   "text": "assistant",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-9-natural.mp3",
+   "text": "assistant",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-10-slow.mp3",
+   "text": "shelf",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-10-natural.mp3",
+   "text": "shelf",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-11-slow.mp3",
+   "text": "label",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-11-natural.mp3",
+   "text": "label",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-12-slow.mp3",
+   "text": "tag",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-12-natural.mp3",
+   "text": "tag",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-13-slow.mp3",
+   "text": "boots",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-13-natural.mp3",
+   "text": "boots",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-14-slow.mp3",
+   "text": "socks",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-14-natural.mp3",
+   "text": "socks",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-15-slow.mp3",
+   "text": "belt",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-15-natural.mp3",
+   "text": "belt",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-16-slow.mp3",
+   "text": "receipt",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-16-natural.mp3",
+   "text": "receipt",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-17-slow.mp3",
+   "text": "cash",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-17-natural.mp3",
+   "text": "cash",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-18-slow.mp3",
+   "text": "card",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-18-natural.mp3",
+   "text": "card",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-19-slow.mp3",
+   "text": "cashier",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-19-natural.mp3",
+   "text": "cashier",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-20-slow.mp3",
+   "text": "counter",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-20-natural.mp3",
+   "text": "counter",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-21-slow.mp3",
+   "text": "queue",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-21-natural.mp3",
+   "text": "queue",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-22-slow.mp3",
+   "text": "total",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-22-natural.mp3",
+   "text": "total",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-23-slow.mp3",
+   "text": "sale",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-23-natural.mp3",
+   "text": "sale",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-24-slow.mp3",
+   "text": "discount",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-24-natural.mp3",
+   "text": "discount",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-25-slow.mp3",
+   "text": "wallet",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-25-natural.mp3",
+   "text": "wallet",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-26-slow.mp3",
+   "text": "basket",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-26-natural.mp3",
+   "text": "basket",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-27-slow.mp3",
+   "text": "trolley",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-27-natural.mp3",
+   "text": "trolley",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-28-slow.mp3",
+   "text": "store",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-28-natural.mp3",
+   "text": "store",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-29-slow.mp3",
+   "text": "mall",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-29-natural.mp3",
+   "text": "mall",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-30-slow.mp3",
+   "text": "spend",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-30-natural.mp3",
+   "text": "spend",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-31-slow.mp3",
+   "text": "refund",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-31-natural.mp3",
+   "text": "refund",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-32-slow.mp3",
+   "text": "return",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-32-natural.mp3",
+   "text": "return",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-33-slow.mp3",
+   "text": "exchange",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-33-natural.mp3",
+   "text": "exchange",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-34-slow.mp3",
+   "text": "warranty",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-34-natural.mp3",
+   "text": "warranty",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-35-slow.mp3",
+   "text": "service",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-35-natural.mp3",
+   "text": "service",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-36-slow.mp3",
+   "text": "offer",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-36-natural.mp3",
+   "text": "offer",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-37-slow.mp3",
+   "text": "sell",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-37-natural.mp3",
+   "text": "sell",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-38-slow.mp3",
+   "text": "choose",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-38-natural.mp3",
+   "text": "choose",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-39-slow.mp3",
+   "text": "pick",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-39-natural.mp3",
+   "text": "pick",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-40-slow.mp3",
+   "text": "brand",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-40-natural.mp3",
+   "text": "brand",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-41-slow.mp3",
+   "text": "quality",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-41-natural.mp3",
+   "text": "quality",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-42-slow.mp3",
+   "text": "cotton",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-42-natural.mp3",
+   "text": "cotton",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-43-slow.mp3",
+   "text": "wool",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-43-natural.mp3",
+   "text": "wool",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U2-44-slow.mp3",
+   "text": "leather",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U2-44-natural.mp3",
+   "text": "leather",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/A2U2G-1-gloss.mp3",
+   "text": "مقاس وسط",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-2-gloss.mp3",
+   "text": "مقاس كبير",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-3-gloss.mp3",
+   "text": "ضيّق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-4-gloss.mp3",
+   "text": "واسع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-5-gloss.mp3",
+   "text": "يناسب المقاس",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-6-gloss.mp3",
+   "text": "يجرّب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-7-gloss.mp3",
+   "text": "مرآة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-8-gloss.mp3",
+   "text": "غرفة القياس",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-9-gloss.mp3",
+   "text": "موظف في المتجر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-10-gloss.mp3",
+   "text": "رف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-11-gloss.mp3",
+   "text": "بطاقة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-12-gloss.mp3",
+   "text": "بطاقة معلّقة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-13-gloss.mp3",
+   "text": "حذاء طويل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-14-gloss.mp3",
+   "text": "جوارب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-15-gloss.mp3",
+   "text": "حزام",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-16-gloss.mp3",
+   "text": "إيصال",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-17-gloss.mp3",
+   "text": "نقد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-18-gloss.mp3",
+   "text": "بطاقة دفع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-19-gloss.mp3",
+   "text": "أمين الصندوق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-20-gloss.mp3",
+   "text": "منضدة الدفع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-21-gloss.mp3",
+   "text": "طابور",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-22-gloss.mp3",
+   "text": "المجموع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-23-gloss.mp3",
+   "text": "تخفيضات",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-24-gloss.mp3",
+   "text": "خصم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-25-gloss.mp3",
+   "text": "محفظة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-26-gloss.mp3",
+   "text": "سلّة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-27-gloss.mp3",
+   "text": "عربة تسوّق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-28-gloss.mp3",
+   "text": "متجر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-29-gloss.mp3",
+   "text": "مركز تجاري",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-30-gloss.mp3",
+   "text": "يصرف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-31-gloss.mp3",
+   "text": "استرداد المال",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-32-gloss.mp3",
+   "text": "يُرجع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-33-gloss.mp3",
+   "text": "يستبدل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-34-gloss.mp3",
+   "text": "ضمان",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-35-gloss.mp3",
+   "text": "خدمة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-36-gloss.mp3",
+   "text": "عرض",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-37-gloss.mp3",
+   "text": "يبيع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-38-gloss.mp3",
+   "text": "يختار",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-39-gloss.mp3",
+   "text": "يختار",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-40-gloss.mp3",
+   "text": "ماركة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-41-gloss.mp3",
+   "text": "جودة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-42-gloss.mp3",
+   "text": "قطن",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-43-gloss.mp3",
+   "text": "صوف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U2G-44-gloss.mp3",
+   "text": "جلد",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/A2U2S-1-sentence.mp3",
+   "text": "Do you have this in a medium?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-2-sentence.mp3",
+   "text": "Do you have this in a large?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-3-sentence.mp3",
+   "text": "It's too tight around the shoulders.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-4-sentence.mp3",
+   "text": "This one is loose, but I like it.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-5-sentence.mp3",
+   "text": "Does it fit well?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-6-sentence.mp3",
+   "text": "Could I try it on?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-7-sentence.mp3",
+   "text": "The mirror is over there.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-8-sentence.mp3",
+   "text": "The fitting room is next to the mirror.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-9-sentence.mp3",
+   "text": "The assistant is very helpful.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-10-sentence.mp3",
+   "text": "The socks are on the top shelf.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-11-sentence.mp3",
+   "text": "The label says medium.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-12-sentence.mp3",
+   "text": "Could you take the tag off?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-13-sentence.mp3",
+   "text": "These boots are for winter.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-14-sentence.mp3",
+   "text": "I need two pairs of socks.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-15-sentence.mp3",
+   "text": "Could I see that brown belt?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-16-sentence.mp3",
+   "text": "Could I have a receipt, please?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-17-sentence.mp3",
+   "text": "Can I pay in cash?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-18-sentence.mp3",
+   "text": "Can I pay by card?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-19-sentence.mp3",
+   "text": "The cashier is at the counter.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-20-sentence.mp3",
+   "text": "Please pay at the counter.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-21-sentence.mp3",
+   "text": "There is a long queue today.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-22-sentence.mp3",
+   "text": "The total is forty pounds.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-23-sentence.mp3",
+   "text": "Is this on sale?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-24-sentence.mp3",
+   "text": "There is a discount on the second one.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-25-sentence.mp3",
+   "text": "I left my wallet at home.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-26-sentence.mp3",
+   "text": "Take a basket near the door.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-27-sentence.mp3",
+   "text": "The trolley is too heavy.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-28-sentence.mp3",
+   "text": "The store closes at nine.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-29-sentence.mp3",
+   "text": "The mall is full on Friday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-30-sentence.mp3",
+   "text": "I don't want to spend too much.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-31-sentence.mp3",
+   "text": "Could I have a refund, please?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-32-sentence.mp3",
+   "text": "I'd like to return this shirt.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-33-sentence.mp3",
+   "text": "Can I exchange it for a larger one?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-34-sentence.mp3",
+   "text": "Is there a warranty with it?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-35-sentence.mp3",
+   "text": "The service here is good.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-36-sentence.mp3",
+   "text": "There is an offer on these.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-37-sentence.mp3",
+   "text": "Do you sell winter coats?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-38-sentence.mp3",
+   "text": "I can't choose between the two.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-39-sentence.mp3",
+   "text": "Could you pick a smaller one for me?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-40-sentence.mp3",
+   "text": "Do you have this brand?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-41-sentence.mp3",
+   "text": "The quality is good for the price.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-42-sentence.mp3",
+   "text": "Is this cotton?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-43-sentence.mp3",
+   "text": "This jacket is wool.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U2S-44-sentence.mp3",
+   "text": "These shoes are real leather.",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": []
+}

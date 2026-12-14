@@ -1,0 +1,934 @@
+{
+ "unit": "A2U6",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/A2U6-1-slow.mp3",
+   "text": "way",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-1-natural.mp3",
+   "text": "way",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-2-slow.mp3",
+   "text": "direction",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-2-natural.mp3",
+   "text": "direction",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-3-slow.mp3",
+   "text": "map",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-3-natural.mp3",
+   "text": "map",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-4-slow.mp3",
+   "text": "straight",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-4-natural.mp3",
+   "text": "straight",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-5-slow.mp3",
+   "text": "turn",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-5-natural.mp3",
+   "text": "turn",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-6-slow.mp3",
+   "text": "corner",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-6-natural.mp3",
+   "text": "corner",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-7-slow.mp3",
+   "text": "crossing",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-7-natural.mp3",
+   "text": "crossing",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-8-slow.mp3",
+   "text": "traffic",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-8-natural.mp3",
+   "text": "traffic",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-9-slow.mp3",
+   "text": "roundabout",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-9-natural.mp3",
+   "text": "roundabout",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-10-slow.mp3",
+   "text": "bridge",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-10-natural.mp3",
+   "text": "bridge",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-11-slow.mp3",
+   "text": "square",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-11-natural.mp3",
+   "text": "square",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-12-slow.mp3",
+   "text": "tunnel",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-12-natural.mp3",
+   "text": "tunnel",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-13-slow.mp3",
+   "text": "exit",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-13-natural.mp3",
+   "text": "exit",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-14-slow.mp3",
+   "text": "opposite",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-14-natural.mp3",
+   "text": "opposite",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-15-slow.mp3",
+   "text": "along",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-15-natural.mp3",
+   "text": "along",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-16-slow.mp3",
+   "text": "through",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-16-natural.mp3",
+   "text": "through",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-17-slow.mp3",
+   "text": "cross",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-17-natural.mp3",
+   "text": "cross",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-18-slow.mp3",
+   "text": "pavement",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-18-natural.mp3",
+   "text": "pavement",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-19-slow.mp3",
+   "text": "junction",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-19-natural.mp3",
+   "text": "junction",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-20-slow.mp3",
+   "text": "lane",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-20-natural.mp3",
+   "text": "lane",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-21-slow.mp3",
+   "text": "distance",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-21-natural.mp3",
+   "text": "distance",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-22-slow.mp3",
+   "text": "kilometre",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-22-natural.mp3",
+   "text": "kilometre",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-23-slow.mp3",
+   "text": "metre",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-23-natural.mp3",
+   "text": "metre",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-24-slow.mp3",
+   "text": "block",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-24-natural.mp3",
+   "text": "block",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-25-slow.mp3",
+   "text": "hurry",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-25-natural.mp3",
+   "text": "hurry",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-26-slow.mp3",
+   "text": "park",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-26-natural.mp3",
+   "text": "park",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-27-slow.mp3",
+   "text": "platform",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-27-natural.mp3",
+   "text": "platform",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-28-slow.mp3",
+   "text": "timetable",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-28-natural.mp3",
+   "text": "timetable",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-29-slow.mp3",
+   "text": "route",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-29-natural.mp3",
+   "text": "route",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-30-slow.mp3",
+   "text": "metro",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-30-natural.mp3",
+   "text": "metro",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-31-slow.mp3",
+   "text": "fare",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-31-natural.mp3",
+   "text": "fare",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-32-slow.mp3",
+   "text": "trip",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-32-natural.mp3",
+   "text": "trip",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-33-slow.mp3",
+   "text": "centre",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-33-natural.mp3",
+   "text": "centre",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-34-slow.mp3",
+   "text": "north",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-34-natural.mp3",
+   "text": "north",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-35-slow.mp3",
+   "text": "port",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-35-natural.mp3",
+   "text": "port",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-36-slow.mp3",
+   "text": "ferry",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-36-natural.mp3",
+   "text": "ferry",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-37-slow.mp3",
+   "text": "bicycle",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-37-natural.mp3",
+   "text": "bicycle",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-38-slow.mp3",
+   "text": "hire",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-38-natural.mp3",
+   "text": "hire",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-39-slow.mp3",
+   "text": "petrol",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-39-natural.mp3",
+   "text": "petrol",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-40-slow.mp3",
+   "text": "motorway",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-40-natural.mp3",
+   "text": "motorway",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-41-slow.mp3",
+   "text": "tour",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-41-natural.mp3",
+   "text": "tour",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U6-42-slow.mp3",
+   "text": "guide",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U6-42-natural.mp3",
+   "text": "guide",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/A2U6G-1-gloss.mp3",
+   "text": "طريق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-2-gloss.mp3",
+   "text": "اتجاه",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-3-gloss.mp3",
+   "text": "خريطة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-4-gloss.mp3",
+   "text": "على طول",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-5-gloss.mp3",
+   "text": "ينعطف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-6-gloss.mp3",
+   "text": "ناصية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-7-gloss.mp3",
+   "text": "معبر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-8-gloss.mp3",
+   "text": "حركة المرور",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-9-gloss.mp3",
+   "text": "دوّار",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-10-gloss.mp3",
+   "text": "جسر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-11-gloss.mp3",
+   "text": "ميدان",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-12-gloss.mp3",
+   "text": "نفق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-13-gloss.mp3",
+   "text": "مخرج",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-14-gloss.mp3",
+   "text": "مقابل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-15-gloss.mp3",
+   "text": "على امتداد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-16-gloss.mp3",
+   "text": "عبر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-17-gloss.mp3",
+   "text": "يعبر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-18-gloss.mp3",
+   "text": "رصيف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-19-gloss.mp3",
+   "text": "تقاطع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-20-gloss.mp3",
+   "text": "حارة مرورية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-21-gloss.mp3",
+   "text": "مسافة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-22-gloss.mp3",
+   "text": "كيلومتر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-23-gloss.mp3",
+   "text": "متر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-24-gloss.mp3",
+   "text": "عمارة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-25-gloss.mp3",
+   "text": "عجلة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-26-gloss.mp3",
+   "text": "حديقة عامة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-27-gloss.mp3",
+   "text": "رصيف المحطة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-28-gloss.mp3",
+   "text": "جدول المواعيد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-29-gloss.mp3",
+   "text": "خط سير",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-30-gloss.mp3",
+   "text": "مترو الأنفاق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-31-gloss.mp3",
+   "text": "أجرة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-32-gloss.mp3",
+   "text": "رحلة قصيرة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-33-gloss.mp3",
+   "text": "المركز",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-34-gloss.mp3",
+   "text": "شمال",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-35-gloss.mp3",
+   "text": "ميناء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-36-gloss.mp3",
+   "text": "معدية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-37-gloss.mp3",
+   "text": "دراجة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-38-gloss.mp3",
+   "text": "يستأجر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-39-gloss.mp3",
+   "text": "بنزين",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-40-gloss.mp3",
+   "text": "طريق سريع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-41-gloss.mp3",
+   "text": "جولة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U6G-42-gloss.mp3",
+   "text": "مرشد",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/A2U6S-1-sentence.mp3",
+   "text": "Could you tell me the way to the station?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-2-sentence.mp3",
+   "text": "The directions were not clear.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-3-sentence.mp3",
+   "text": "I have a map on my phone.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-4-sentence.mp3",
+   "text": "Go straight along this street.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-5-sentence.mp3",
+   "text": "Turn left at the lights.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-6-sentence.mp3",
+   "text": "The shop is on the corner.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-7-sentence.mp3",
+   "text": "Cross at the crossing.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-8-sentence.mp3",
+   "text": "The traffic is heavy now.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-9-sentence.mp3",
+   "text": "Go past the roundabout.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-10-sentence.mp3",
+   "text": "The bus goes over the bridge.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-11-sentence.mp3",
+   "text": "The station is opposite the square.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-12-sentence.mp3",
+   "text": "Go through the tunnel under the bridge.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-13-sentence.mp3",
+   "text": "The exit is on the left.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-14-sentence.mp3",
+   "text": "The bank is opposite the station.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-15-sentence.mp3",
+   "text": "Walk along the pavement.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-16-sentence.mp3",
+   "text": "The metro goes through the tunnel.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-17-sentence.mp3",
+   "text": "Cross the street at the lights.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-18-sentence.mp3",
+   "text": "The pavement is good here.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-19-sentence.mp3",
+   "text": "Turn left at the junction.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-20-sentence.mp3",
+   "text": "Do not walk in the lane.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-21-sentence.mp3",
+   "text": "What is the distance from here?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-22-sentence.mp3",
+   "text": "It is one kilometre from here.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-23-sentence.mp3",
+   "text": "The station is two hundred metres away.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-24-sentence.mp3",
+   "text": "The station is three blocks from here.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-25-sentence.mp3",
+   "text": "I am in a hurry.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-26-sentence.mp3",
+   "text": "There is a park next to the station.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-27-sentence.mp3",
+   "text": "The platform is downstairs.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-28-sentence.mp3",
+   "text": "The timetable is on the wall.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-29-sentence.mp3",
+   "text": "Which route goes to the centre?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-30-sentence.mp3",
+   "text": "The metro is faster than the bus.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-31-sentence.mp3",
+   "text": "How much is the fare?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-32-sentence.mp3",
+   "text": "Have a good trip.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-33-sentence.mp3",
+   "text": "The bus goes to the centre.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-34-sentence.mp3",
+   "text": "The port is north of the centre.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-35-sentence.mp3",
+   "text": "The ferry leaves from the port.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-36-sentence.mp3",
+   "text": "The ferry goes to the island.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-37-sentence.mp3",
+   "text": "I want to hire a bicycle.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-38-sentence.mp3",
+   "text": "Where can I hire a bicycle?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-39-sentence.mp3",
+   "text": "The shop is next to the petrol station.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-40-sentence.mp3",
+   "text": "The motorway is faster.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-41-sentence.mp3",
+   "text": "We took a tour of the old town.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U6S-42-sentence.mp3",
+   "text": "The guide speaks English.",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": []
+}

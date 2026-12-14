@@ -1,0 +1,978 @@
+{
+ "unit": "A2U8",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/A2U8-1-slow.mp3",
+   "text": "arrange",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-1-natural.mp3",
+   "text": "arrange",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-2-slow.mp3",
+   "text": "plan",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-2-natural.mp3",
+   "text": "plan",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-3-slow.mp3",
+   "text": "decide",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-3-natural.mp3",
+   "text": "decide",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-4-slow.mp3",
+   "text": "spare",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-4-natural.mp3",
+   "text": "spare",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-5-slow.mp3",
+   "text": "weekday",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-5-natural.mp3",
+   "text": "weekday",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-6-slow.mp3",
+   "text": "fortnight",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-6-natural.mp3",
+   "text": "fortnight",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-7-slow.mp3",
+   "text": "diary",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-7-natural.mp3",
+   "text": "diary",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-8-slow.mp3",
+   "text": "calendar",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-8-natural.mp3",
+   "text": "calendar",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-9-slow.mp3",
+   "text": "schedule",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-9-natural.mp3",
+   "text": "schedule",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-10-slow.mp3",
+   "text": "slot",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-10-natural.mp3",
+   "text": "slot",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-11-slow.mp3",
+   "text": "advance",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-11-natural.mp3",
+   "text": "advance",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-12-slow.mp3",
+   "text": "noon",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-12-natural.mp3",
+   "text": "noon",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-13-slow.mp3",
+   "text": "postpone",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-13-natural.mp3",
+   "text": "postpone",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-14-slow.mp3",
+   "text": "reschedule",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-14-natural.mp3",
+   "text": "reschedule",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-15-slow.mp3",
+   "text": "delay",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-15-natural.mp3",
+   "text": "delay",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-16-slow.mp3",
+   "text": "refuse",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-16-natural.mp3",
+   "text": "refuse",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-17-slow.mp3",
+   "text": "accept",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-17-natural.mp3",
+   "text": "accept",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-18-slow.mp3",
+   "text": "remind",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-18-natural.mp3",
+   "text": "remind",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-19-slow.mp3",
+   "text": "forget",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-19-natural.mp3",
+   "text": "forget",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-20-slow.mp3",
+   "text": "reply",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-20-natural.mp3",
+   "text": "reply",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-21-slow.mp3",
+   "text": "voicemail",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-21-natural.mp3",
+   "text": "voicemail",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-22-slow.mp3",
+   "text": "clash",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-22-natural.mp3",
+   "text": "clash",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-23-slow.mp3",
+   "text": "invite",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-23-natural.mp3",
+   "text": "invite",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-24-slow.mp3",
+   "text": "wedding",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-24-natural.mp3",
+   "text": "wedding",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-25-slow.mp3",
+   "text": "anniversary",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-25-natural.mp3",
+   "text": "anniversary",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-26-slow.mp3",
+   "text": "ceremony",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-26-natural.mp3",
+   "text": "ceremony",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-27-slow.mp3",
+   "text": "concert",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-27-natural.mp3",
+   "text": "concert",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-28-slow.mp3",
+   "text": "theatre",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-28-natural.mp3",
+   "text": "theatre",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-29-slow.mp3",
+   "text": "match",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-29-natural.mp3",
+   "text": "match",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-30-slow.mp3",
+   "text": "gallery",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-30-natural.mp3",
+   "text": "gallery",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-31-slow.mp3",
+   "text": "venue",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-31-natural.mp3",
+   "text": "venue",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-32-slow.mp3",
+   "text": "attend",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-32-natural.mp3",
+   "text": "attend",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-33-slow.mp3",
+   "text": "host",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-33-natural.mp3",
+   "text": "host",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-34-slow.mp3",
+   "text": "abroad",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-34-natural.mp3",
+   "text": "abroad",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-35-slow.mp3",
+   "text": "flight",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-35-natural.mp3",
+   "text": "flight",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-36-slow.mp3",
+   "text": "booking",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-36-natural.mp3",
+   "text": "booking",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-37-slow.mp3",
+   "text": "row",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-37-natural.mp3",
+   "text": "row",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-38-slow.mp3",
+   "text": "sharp",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-38-natural.mp3",
+   "text": "sharp",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-39-slow.mp3",
+   "text": "hold",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-39-natural.mp3",
+   "text": "hold",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-40-slow.mp3",
+   "text": "dentist",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-40-natural.mp3",
+   "text": "dentist",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-41-slow.mp3",
+   "text": "haircut",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-41-natural.mp3",
+   "text": "haircut",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-42-slow.mp3",
+   "text": "interview",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-42-natural.mp3",
+   "text": "interview",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-43-slow.mp3",
+   "text": "gym",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-43-natural.mp3",
+   "text": "gym",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/A2U8-44-slow.mp3",
+   "text": "weekly",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/A2U8-44-natural.mp3",
+   "text": "weekly",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/A2U8G-1-gloss.mp3",
+   "text": "يرتّب موعدًا",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-2-gloss.mp3",
+   "text": "يخطّط",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-3-gloss.mp3",
+   "text": "يقرّر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-4-gloss.mp3",
+   "text": "يتيح وقتًا",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-5-gloss.mp3",
+   "text": "يوم عمل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-6-gloss.mp3",
+   "text": "أسبوعان",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-7-gloss.mp3",
+   "text": "مفكّرة المواعيد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-8-gloss.mp3",
+   "text": "تقويم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-9-gloss.mp3",
+   "text": "جدول أعمال",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-10-gloss.mp3",
+   "text": "موعد متاح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-11-gloss.mp3",
+   "text": "مسبقًا",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-12-gloss.mp3",
+   "text": "الظهر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-13-gloss.mp3",
+   "text": "يؤجّل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-14-gloss.mp3",
+   "text": "يعيد تحديد الموعد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-15-gloss.mp3",
+   "text": "تأخير",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-16-gloss.mp3",
+   "text": "يرفض",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-17-gloss.mp3",
+   "text": "يقبل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-18-gloss.mp3",
+   "text": "يُذكّر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-19-gloss.mp3",
+   "text": "ينسى",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-20-gloss.mp3",
+   "text": "يردّ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-21-gloss.mp3",
+   "text": "رسالة صوتية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-22-gloss.mp3",
+   "text": "يتعارض",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-23-gloss.mp3",
+   "text": "يدعو",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-24-gloss.mp3",
+   "text": "زفاف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-25-gloss.mp3",
+   "text": "ذكرى سنوية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-26-gloss.mp3",
+   "text": "مراسم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-27-gloss.mp3",
+   "text": "حفل موسيقي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-28-gloss.mp3",
+   "text": "مسرح",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-29-gloss.mp3",
+   "text": "مباراة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-30-gloss.mp3",
+   "text": "صالة عرض",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-31-gloss.mp3",
+   "text": "مكان إقامة المناسبة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-32-gloss.mp3",
+   "text": "يحضر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-33-gloss.mp3",
+   "text": "يستضيف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-34-gloss.mp3",
+   "text": "في بلد أجنبي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-35-gloss.mp3",
+   "text": "رحلة جوية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-36-gloss.mp3",
+   "text": "حجز",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-37-gloss.mp3",
+   "text": "صفّ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-38-gloss.mp3",
+   "text": "بالضبط",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-39-gloss.mp3",
+   "text": "يحتفظ بالحجز",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-40-gloss.mp3",
+   "text": "طبيب أسنان",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-41-gloss.mp3",
+   "text": "حلاقة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-42-gloss.mp3",
+   "text": "مقابلة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-43-gloss.mp3",
+   "text": "صالة رياضة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/A2U8G-44-gloss.mp3",
+   "text": "أسبوعي",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/A2U8S-1-sentence.mp3",
+   "text": "I would like to arrange an appointment.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-2-sentence.mp3",
+   "text": "I need to plan my week.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-3-sentence.mp3",
+   "text": "I have to decide which one to attend.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-4-sentence.mp3",
+   "text": "Can you spare an hour on Thursday?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-5-sentence.mp3",
+   "text": "Tuesday is a weekday, so I am at work.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-6-sentence.mp3",
+   "text": "The wedding is a fortnight from now.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-7-sentence.mp3",
+   "text": "Shall I write it in the diary?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-8-sentence.mp3",
+   "text": "I have the calendar open.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-9-sentence.mp3",
+   "text": "I will make a schedule for you.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-10-sentence.mp3",
+   "text": "Is there a slot after six?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-11-sentence.mp3",
+   "text": "Do you want to pay in advance?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-12-sentence.mp3",
+   "text": "Thursday at noon is free.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-13-sentence.mp3",
+   "text": "Can you postpone the haircut to Friday?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-14-sentence.mp3",
+   "text": "I need to reschedule the interview.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-15-sentence.mp3",
+   "text": "There is a delay on the train.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-16-sentence.mp3",
+   "text": "I will refuse the concert ticket.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-17-sentence.mp3",
+   "text": "I will accept the wedding invitation.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-18-sentence.mp3",
+   "text": "Please remind me on Wednesday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-19-sentence.mp3",
+   "text": "I always forget the date.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-20-sentence.mp3",
+   "text": "I will reply to your message today.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-21-sentence.mp3",
+   "text": "I will leave a voicemail.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-22-sentence.mp3",
+   "text": "The two appointments clash.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-23-sentence.mp3",
+   "text": "I will invite a friend instead.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-24-sentence.mp3",
+   "text": "My sister's wedding is on Saturday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-25-sentence.mp3",
+   "text": "The anniversary is on Sunday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-26-sentence.mp3",
+   "text": "The ceremony starts at five.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-27-sentence.mp3",
+   "text": "The concert is the same day.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-28-sentence.mp3",
+   "text": "We are going to the theatre on Wednesday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-29-sentence.mp3",
+   "text": "The match is on Thursday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-30-sentence.mp3",
+   "text": "The gallery is open on Friday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-31-sentence.mp3",
+   "text": "The venue is far from here.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-32-sentence.mp3",
+   "text": "Which one will you attend?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-33-sentence.mp3",
+   "text": "My aunt will host the lunch.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-34-sentence.mp3",
+   "text": "The flight abroad is at four.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-35-sentence.mp3",
+   "text": "My flight is on Monday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-36-sentence.mp3",
+   "text": "I will check every booking.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-37-sentence.mp3",
+   "text": "I want a seat in the front row.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-38-sentence.mp3",
+   "text": "The interview is at nine sharp.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-39-sentence.mp3",
+   "text": "Could you hold a seat for me?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-40-sentence.mp3",
+   "text": "I have an appointment with the dentist.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-41-sentence.mp3",
+   "text": "I need a haircut before the wedding.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-42-sentence.mp3",
+   "text": "My interview is on Monday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-43-sentence.mp3",
+   "text": "The gym class is weekly.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/A2U8S-44-sentence.mp3",
+   "text": "I have a weekly class.",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": []
+}
