@@ -32,14 +32,25 @@ def bare(x):
 
 
 def listed():
-    """Clips whose audio says an older line, recorded and waiting to be redone."""
+    """Clips whose audio says an older line, from the re-record table only.
+
+    The page has a second table of clips that say the right thing but that nobody
+    has heard, and those must not be excused from the comparison: they already
+    match the bank, so allowing them to differ would hide a real drift.
+    """
     out = set()
-    if os.path.exists(STALE):
-        for line in open(STALE, encoding='utf-8'):
-            if line.startswith('|'):
-                cells = [c.strip() for c in line.strip().strip('|').split('|')]
-                if len(cells) > 1 and cells[0] not in ('clip', '') and not re.fullmatch(r'-+', cells[0]):
-                    out.add(cells[0])
+    if not os.path.exists(STALE):
+        return out
+    inside = False
+    for line in open(STALE, encoding='utf-8'):
+        if line.startswith('## '):
+            inside = 're-record' in line
+            continue
+        if not inside or not line.startswith('|'):
+            continue
+        cells = [c.strip() for c in line.strip().strip('|').split('|')]
+        if len(cells) > 1 and cells[0] not in ('clip', '(none)', '') and not re.fullmatch(r'-+', cells[0]):
+            out.add(cells[0])
     return out
 
 
