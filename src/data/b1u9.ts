@@ -25,7 +25,7 @@ export const B1U9: any[] = [
         "id": "B1U9-2",
         "unit": "B1U9",
         "en": "insist",
-        "ar": "يُصر",
+        "ar": "يُصرّ",
         "pos": "فعل",
         "ex_en": "She insisted that I stay for dinner.",
         "ex_ar": "أصرّت على أن أبقى للعشاء.",
