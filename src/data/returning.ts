@@ -156,5 +156,17 @@ export const RETURNING: Record<string, Returning[]> = {
         { id: "T24-14", as: "good" },
         { id: "U8-12", as: "car" },
         { id: "T16-1", as: "bag" },
-    ],
+
+        { id: "T29-37", as: "next" },
+        { id: "T22-16", as: "Look" },
+        { id: "T24-20", as: "last" },
+        { id: "U8-9", as: "bus" },
+        { id: "U8-22", as: "airport" },
+        { id: "U8-19", as: "go" },
+        { id: "T22-15", as: "leave" },
+        { id: "U7-17", as: "help" },
+        { id: "U7-6", as: "back" },
+        { id: "U5-15", as: "clean" },
+        { id: "U8-20", as: "comes" },
+        { id: "T23-20", as: "note" },    ],
 };

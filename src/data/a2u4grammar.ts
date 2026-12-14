@@ -227,7 +227,9 @@ export const A2U4_DIALOGUES = [    {
             { "who": "B", "en": "I will send them up. If the heater or the lamp is broken, call me and we will fix it. The manager is here until six.", "ar": "سأرسلها إلى الأعلى. إذا كانت المدفأة أو المصباح معطلًا، اتصل بي وسنصلحه. المدير هنا حتى السادسة." },
             { "who": "A", "en": "One more thing: where is the remote, and does the curtain close?", "ar": "شيء آخر: أين جهاز التحكم، وهل تُغلق الستارة؟" },
             { "who": "B", "en": "The remote is next to the lamp. If you want to cancel the extra night, tell me before noon, and I will note your complaint.", "ar": "جهاز التحكم بجانب المصباح. إذا أردت إلغاء الليلة الإضافية، أخبرني قبل الظهر، وسأسجل شكواك." },
-            { "who": "A", "en": "Good. What time do I check out?", "ar": "جيد. في أي ساعة أسجل المغادرة؟" }
+            { "who": "A", "en": "Good. What time do I check out?", "ar": "جيد. في أي ساعة أسجل المغادرة؟" },
+            { "who": "B", "en": "Check out is at noon, and the next bus to the airport is at one. Look at the board in reception: the last bus is at nine.", "ar": "تسجيل المغادرة عند الظهر، والحافلة القادمة إلى المطار في الواحدة. انظر إلى اللوحة عند الاستقبال: الحافلة الأخيرة في التاسعة." },
+            { "who": "A", "en": "Thank you. I go to the airport at two, and I leave on Friday. Could you help me with my bag? It is heavy, and my back hurts.", "ar": "شكرًا. أذهب إلى المطار في الثانية، وأغادر يوم الجمعة. هل يمكنك مساعدتي في حقيبتي؟ إنها ثقيلة، وظهري يؤلمني." }
         ]
     },
     {
@@ -249,7 +251,8 @@ export const A2U4_DIALOGUES = [    {
             { "who": "B", "en": "The adaptor is at the desk, and the hanger is in the cupboard. Is there a car in the garage?", "ar": "المحول عند المكتب، وعلاقة الملابس في الخزانة. هل هناك سيارة في المرآب؟" },
             { "who": "A", "en": "Yes. I have laundry and an iron in my bag.", "ar": "نعم. لدي غسيل ومكواة في حقيبتي." },
             { "who": "B", "en": "The corridor is quiet after ten. If you want to cancel the extra night, tell me before noon, and there is no charge.", "ar": "الممر هادئ بعد العاشرة. إذا أردت إلغاء الليلة الإضافية، أخبرني قبل الظهر، ولا توجد رسوم." },
-            { "who": "A", "en": "Good. And what time do I check out?", "ar": "جيد. وفي أي ساعة أسجل المغادرة؟" }
+            { "who": "A", "en": "Good. And what time do I check out?", "ar": "جيد. وفي أي ساعة أسجل المغادرة؟" },
+            { "who": "B", "en": "At noon. We clean the room after that, and the cleaner comes at nine. I will write a note for the manager about the heater.", "ar": "في الظهر. ننظف الغرفة بعد ذلك، وعامل النظافة يأتي في التاسعة. سأكتب ملاحظة للمدير عن المدفأة." }
         ]
     }
 ];
