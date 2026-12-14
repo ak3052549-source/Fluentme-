@@ -70,3 +70,23 @@ accident of grammar; a shorter one would flag "I have been to" and be useless.
 The limit, said plainly: a scanned book has no text layer and cannot be compared, and a video or a
 website is not in the workspace at all. The check covers what is in front of it and guarantees
 nothing about what is not. The rule is the guarantee; this is the tripwire.
+
+## Where a word may come from
+
+Set 14 December 2026, in Ahmed's words: "أهم حاجة نجيب النصوص والكلمات من مصادر رسمية
+موثوقة وقوية زي أكسفورد أو كامبريدج، وفي نفس الوقت نحافظ على موضوع حقوق الملكية".
+
+A B1 headword is taught only if both published lists put it at B1 or below:
+
+- the **Cambridge B1 Preliminary Vocabulary List** (August 2025) carries it, which
+  is how every B1 word is chosen; and
+- the **Oxford 3000 / Oxford 5000 by CEFR level** gives it A1, A2 or B1.
+
+Where the two disagree, the word may still be taught, but only as a named
+exception in `docs/sources/word-levels.json` with the reason beside it, because a
+disagreement between two published level judgements is a fact about the word and
+not something to average away. `tests/word_levels.py` holds the line.
+
+What the two sources give us is the level, the word and the order of the grammar.
+Never their sentences, dialogues, exercises, definitions or example lines. That is
+what the originality rule above protects, and `tests/plagiarism_test.py` measures.

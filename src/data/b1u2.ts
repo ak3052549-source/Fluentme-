@@ -15,11 +15,11 @@ export const B1U2: any[] = [
     {"id": "B1U2-3", "unit": "B1U2", "en": "custom", "ar": "تقليد", "pos": "اسم", "ex_en": "It is a custom in my family.", "ex_ar": "إنه تقليد في عائلتي.", "text": "D72", "group": "عادات وروتين", "src": "added", "section": "B1U2S1"},
     {"id": "B1U2-4", "unit": "B1U2", "en": "regularly", "ar": "بانتظام", "pos": "ظرف", "ex_en": "I used to run regularly.", "ex_ar": "كنت أجري بانتظام.", "text": "D73", "group": "عادات وروتين", "src": "added", "section": "B1U2S1"},
     {"id": "B1U2-5", "unit": "B1U2", "en": "daily", "ar": "يوميًا", "pos": "ظرف", "ex_en": "I read the news daily.", "ex_ar": "أقرأ الأخبار يوميًا.", "text": "D72", "group": "عادات وروتين", "src": "added", "section": "B1U2S1"},
-    {"id": "B1U2-6", "unit": "B1U2", "en": "monthly", "ar": "شهريًا", "pos": "ظرف", "ex_en": "We meet monthly.", "ex_ar": "نتقابل شهريًا.", "text": "D73", "group": "عادات وروتين", "src": "added", "section": "B1U2S1"},
+    {"id": "B1U2-6", "unit": "B1U2", "en": "regular", "ar": "منتظم", "pos": "ظرف", "ex_en": "We have a regular meeting.", "ex_ar": "لدينا لقاء منتظم.", "text": "D73", "group": "عادات وروتين", "src": "added", "section": "B1U2S1"},
     {"id": "B1U2-7", "unit": "B1U2", "en": "rarely", "ar": "نادرًا", "pos": "ظرف", "ex_en": "I rarely watch television now.", "ex_ar": "نادرًا ما أشاهد التلفاز الآن.", "text": "D74", "group": "عادات وروتين", "src": "added", "section": "B1U2S1"},
     {"id": "B1U2-8", "unit": "B1U2", "en": "usually", "ar": "عادةً", "pos": "ظرف", "ex_en": "I usually get up at six.", "ex_ar": "عادةً أستيقظ في السادسة.", "text": "D74", "group": "عادات وروتين", "src": "added", "section": "B1U2S1"},
     {"id": "B1U2-9", "unit": "B1U2", "en": "tidy", "ar": "مرتّب", "pos": "صفة", "ex_en": "My desk is always tidy.", "ex_ar": "مكتبي مرتّب دائمًا.", "text": "D74", "group": "عادات وروتين", "src": "added", "section": "B1U2S1"},
-    {"id": "B1U2-10", "unit": "B1U2", "en": "untidy", "ar": "غير مرتّب", "pos": "صفة", "ex_en": "My room used to be untidy.", "ex_ar": "كانت غرفتي غير مرتّبة.", "text": "D72", "group": "عادات وروتين", "src": "added", "section": "B1U2S1"},
+    {"id": "B1U2-10", "unit": "B1U2", "en": "crowded", "ar": "مزدحم", "pos": "صفة", "ex_en": "My street used to be crowded.", "ex_ar": "كان شارعي مزدحمًا.", "text": "D72", "group": "عادات وروتين", "src": "added", "section": "B1U2S1"},
     {"id": "B1U2-11", "unit": "B1U2", "en": "mess", "ar": "فوضى", "pos": "اسم", "ex_en": "The kitchen was a mess.", "ex_ar": "كان المطبخ في فوضى.", "text": "D74", "group": "عادات وروتين", "src": "added", "section": "B1U2S1"},
     {"id": "B1U2-12", "unit": "B1U2", "en": "alarm", "ar": "منبّه", "pos": "اسم", "ex_en": "My alarm rings at five.", "ex_ar": "يرنّ منبّهي في الخامسة.", "text": "D72", "group": "عادات وروتين", "src": "added", "section": "B1U2S1"},
     {"id": "B1U2-13", "unit": "B1U2", "en": "childhood", "ar": "طفولة", "pos": "اسم", "ex_en": "I spent my childhood in a small town.", "ex_ar": "قضيت طفولتي في بلدة صغيرة.", "text": "D73", "group": "مراحل الحياة", "src": "added", "section": "B1U2S2"},
@@ -45,7 +45,7 @@ export const B1U2: any[] = [
     {"id": "B1U2-33", "unit": "B1U2", "en": "polite", "ar": "مهذّب", "pos": "صفة", "ex_en": "The neighbours are polite.", "ex_ar": "الجيران مهذّبون.", "text": "D74", "group": "العمل والصفات", "src": "added", "section": "B1U2S3"},
     {"id": "B1U2-34", "unit": "B1U2", "en": "rude", "ar": "وقح", "pos": "صفة", "ex_en": "The driver was rude.", "ex_ar": "كان السائق وقحًا.", "text": "D74", "group": "العمل والصفات", "src": "added", "section": "B1U2S3"},
     {"id": "B1U2-35", "unit": "B1U2", "en": "lazy", "ar": "كسول", "pos": "صفة", "ex_en": "I used to be lazy in the morning.", "ex_ar": "كنت كسولًا في الصباح.", "text": "D72", "group": "العمل والصفات", "src": "added", "section": "B1U2S3"},
-    {"id": "B1U2-36", "unit": "B1U2", "en": "strict", "ar": "صارم", "pos": "صفة", "ex_en": "My teacher was strict.", "ex_ar": "كان معلّمي صارمًا.", "text": "D73", "group": "العمل والصفات", "src": "added", "section": "B1U2S3"}
+    {"id": "B1U2-36", "unit": "B1U2", "en": "calm", "ar": "هادئ", "pos": "صفة", "ex_en": "My teacher was calm.", "ex_ar": "كان معلّمي هادئًا.", "text": "D73", "group": "العمل والصفات", "src": "added", "section": "B1U2S3"}
 ];
 
 // The ten patterns of the unit: the shapes of "used to", plus the one frame a

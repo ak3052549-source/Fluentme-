@@ -27,6 +27,13 @@ the size of the job. Fixed faults are not kept here; git has them.
    Not fixed: it may be a phrase that belongs in the bank or a row that should be
    dropped, and only the A1 U2 content decision settles it.
 
+5. **The grammar order is not yet checked against the Cambridge English Grammar
+   Profile.** The ten-unit order stands on the Cambridge B1 syllabus and on the
+   photographed present-perfect pages, but the Profile itself is an interactive
+   database, and the only ways to read it here are its own interface or a
+   third-party mirror. Not done from a secondary source on purpose: a level
+   claim taken from a blog is worse than no claim. Its own job.
+
 ## Fixed during a review pass, for the record
 
 - **A2 U8 named a returning word its texts never say** (`T22-22 start`, not in
