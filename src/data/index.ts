@@ -36,6 +36,9 @@ import { A2U6_GRAMMAR, A2U6_DIALOGUES } from './a2u6grammar';
 import { A2U7_GRAMMAR, A2U7_DIALOGUES } from './a2u7grammar';
 import { A2U8_GRAMMAR } from './a2u8grammar';
 import { A2U8_DIALOGUES } from './a2u8dialogues';
+import { B1U1, B1U1_UNIT, B1U1_PATTERNS } from './b1u1';
+import { B1U1_GRAMMAR } from './b1u1grammar';
+import { B1U1_DIALOGUES } from './b1u1dialogues';
 
 export const ALIAS: Record<string, string> = {
     "U8-7": "U1-18",
@@ -68,6 +71,7 @@ const UNITS = [
     A2U6,
     A2U7,
     A2U8,
+    B1U1,
 ];
 
 const seen = new Map<string, string>();
@@ -95,8 +99,8 @@ UNITS.forEach((list) => {
 export const D: any = {
     ...CORE,
     vocab: VOCAB,
-    units: [...(CORE.units || []), A2U1_UNIT, A2U2_UNIT, A2U3_UNIT, A2U4_UNIT, A2U5_UNIT, A2U6_UNIT, A2U7_UNIT, A2U8_UNIT],
-    grammar: [...(CORE.grammar || []), ...A2U1_GRAMMAR, ...A2U2_GRAMMAR, ...A2U3_GRAMMAR, ...A2U4_GRAMMAR, ...A2U5_GRAMMAR, ...A2U6_GRAMMAR, ...A2U7_GRAMMAR, ...A2U8_GRAMMAR],
-    dialogues: [...(CORE.dialogues || []), ...A2U1_DIALOGUES, ...A2U2_DIALOGUES, ...A2U3_DIALOGUES, ...A2U4_DIALOGUES, ...A2U5_DIALOGUES, ...A2U6_DIALOGUES, ...A2U7_DIALOGUES, ...A2U8_DIALOGUES],
-    phrases: [...(CORE.phrases || []), ...A2U1_PATTERNS, ...A2U2_PATTERNS, ...A2U3_PATTERNS, ...A2U4_PATTERNS, ...A2U5_PATTERNS, ...A2U6_PATTERNS, ...A2U7_PATTERNS, ...A2U8_PATTERNS],
+    units: [...(CORE.units || []), A2U1_UNIT, A2U2_UNIT, A2U3_UNIT, A2U4_UNIT, A2U5_UNIT, A2U6_UNIT, A2U7_UNIT, A2U8_UNIT, B1U1_UNIT],
+    grammar: [...(CORE.grammar || []), ...A2U1_GRAMMAR, ...A2U2_GRAMMAR, ...A2U3_GRAMMAR, ...A2U4_GRAMMAR, ...A2U5_GRAMMAR, ...A2U6_GRAMMAR, ...A2U7_GRAMMAR, ...A2U8_GRAMMAR, ...B1U1_GRAMMAR],
+    dialogues: [...(CORE.dialogues || []), ...A2U1_DIALOGUES, ...A2U2_DIALOGUES, ...A2U3_DIALOGUES, ...A2U4_DIALOGUES, ...A2U5_DIALOGUES, ...A2U6_DIALOGUES, ...A2U7_DIALOGUES, ...A2U8_DIALOGUES, ...B1U1_DIALOGUES],
+    phrases: [...(CORE.phrases || []), ...A2U1_PATTERNS, ...A2U2_PATTERNS, ...A2U3_PATTERNS, ...A2U4_PATTERNS, ...A2U5_PATTERNS, ...A2U6_PATTERNS, ...A2U7_PATTERNS, ...A2U8_PATTERNS, ...B1U1_PATTERNS],
 };

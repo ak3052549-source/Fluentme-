@@ -1128,6 +1128,24 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why did he refuse the concert ticket?", options: ["it clashes with the wedding", "it is too expensive", "he is abroad", "the venue is far"], answer: 0, why: "\"I decided to refuse the ticket, because it clashes with the wedding.\"" },
         { q: "Who will get the ticket instead?", options: ["Omar", "his aunt", "his sister", "the dentist"], answer: 0, why: "\"I will leave a voicemail and offer the ticket to Omar.\"" },
     ],
+    D69: [
+        { q: "Which test has the second speaker passed?", options: ["the second test", "the first test", "both tests", "no test yet"], answer: 0, why: "\"I have succeeded in the second test.\"" },
+        { q: "What has the first speaker decided to do?", options: ["take the test again", "leave the course", "ask for another teacher", "stop training"], answer: 0, why: "\"I have made a decision. I will take it again.\"" },
+        { q: "How long has the first speaker known the teacher?", options: ["for ages", "since Monday", "for two weeks", "since the morning"], answer: 0, why: "\"I have known the teacher for ages.\"" },
+        { q: "Who has just arrived?", options: ["the others from the competition", "the teacher", "the first speaker's family", "nobody"], answer: 0, why: "\"Have you met the others from the competition? They have just arrived.\"" },
+    ],
+    D70: [
+        { q: "How long has the shopkeeper worked there?", options: ["since 2019", "for twelve years", "since Monday", "for two years"], answer: 0, why: "\"I have worked here since 2019.\"" },
+        { q: "How many shops has the shopkeeper opened?", options: ["two", "one", "three", "twelve"], answer: 0, why: "\"I have opened two small shops.\"" },
+        { q: "What has the shopkeeper not been satisfied with?", options: ["the design", "the money", "the street", "the second test"], answer: 0, why: "\"I have not been satisfied with the design.\"" },
+        { q: "What has the shopkeeper discovered about himself?", options: ["he works better with people", "he works better alone", "he needs more money", "he should close the shops"], answer: 0, why: "\"I have discovered that I work better with people.\"" },
+    ],
+    D71: [
+        { q: "What has the second speaker won?", options: ["a prize", "a shop", "a course", "a test"], answer: 0, why: "\"I have never won a prize, so this is the first time.\"" },
+        { q: "When did the second speaker call the family?", options: ["immediately", "in the morning", "next year", "after lunch"], answer: 0, why: "\"I have called them immediately.\"" },
+        { q: "What has the second speaker decided?", options: ["to try the competition again next year", "to stop training", "to move to the south", "to sell the shop"], answer: 0, why: "\"I have decided to try again next year.\"" },
+        { q: "Why has the second speaker not celebrated yet?", options: ["there has been no time", "the family is away", "the prize is small", "the friend is busy"], answer: 0, why: "\"Have you had time to celebrate?\" \"Not yet.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
@@ -1199,4 +1217,7 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?
     D54: { a: 'أنت', b: 'موظف الاستقبال', r: 'موظف الاستقبال' },
     D55: { a: 'أنت', b: 'موظف الاستقبال', r: 'موظف الاستقبال' },
     D56: { a: 'أنت', b: 'موظف الاستقبال', r: 'موظف الاستقبال' },
+    D69: { a: 'أنت', b: 'الشخص الآخر' },
+    D70: { a: 'أنت', b: 'صاحب المتجر' },
+    D71: { a: 'أنت', b: 'صديقك' },
 };
