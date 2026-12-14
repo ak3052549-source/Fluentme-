@@ -185,7 +185,7 @@ export const A2U5_DIALOGUES = [
             { "who": "A", "en": "Potato, please, and the salad with no onion. I am allergic to nuts, so are there nuts in the sauce?", "ar": "بطاطس من فضلك، والسلطة بلا بصل. لديّ حساسية من المكسرات، فهل في الصلصة مكسرات؟" },
             { "who": "B", "en": "No, the sauce has no nuts. It is a little spicy, not sweet.", "ar": "لا، الصلصة بلا مكسرات. إنها حارة قليلًا وليست حلوة." },
             { "who": "A", "en": "That is fine. I like spicy food. Could I have a fork, a knife, and a spoon, with a napkin?", "ar": "هذا حسن. أحب الطعام الحار. هل يمكنني الحصول على شوكة وسكين وملعقة، مع منديل؟" },
-            { "who": "B", "en": "Of course. Here is a plate for the bread, and a bowl for the soup.", "ar": "بالتأكيد. هذا طبق للخبز، ووعاء للشوربة." },
+            { "who": "B", "en": "Of course. Here is a plate for the bread, and a bowl for the soup.", "ar": "بالتأكيد. هذا طبق للخبز، وسلطانية للشوربة." },
             { "who": "A", "en": "Thank you. Is the pasta fresh? My friend is vegetarian, and she wants a dish with no meat.", "ar": "شكرًا. هل المعكرونة طازجة؟ صديقتي نباتية، وتريد طبقًا بلا لحم." },
             { "who": "B", "en": "It is fresh. The vegetarian dish is pasta with tomato sauce, and the potato is fried, not grilled.", "ar": "إنها طازجة. الطبق النباتي معكرونة بصلصة طماطم، والبطاطس مقلية لا مشوية." },
             { "who": "A", "en": "Good. Could we have a slice of lemon with the meat? And some ice in the water?", "ar": "جيد. هل يمكننا الحصول على شريحة ليمون مع اللحم؟ وبعض الثلج في الماء؟" },
