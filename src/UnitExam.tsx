@@ -34,7 +34,8 @@ function shuffle<T>(a: T[]): T[] {
     return out;
 }
 
-function buildItems(unitId: string): Item[] {
+// Exported so a test can count an exam's items without rendering it.
+export function buildItems(unitId: string): Item[] {
     const unitWords = WORDS.filter((w: any) => w.unit === unitId);
     const pool = unitWords.filter((w: any) => w.en && w.ar);
     const wordItems: Item[] = [];
