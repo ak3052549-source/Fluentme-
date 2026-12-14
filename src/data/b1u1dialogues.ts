@@ -1,3 +1,5 @@
+// ON HOLD: these texts are built on the on-hold word list, so they wait with it.
+// The tense work in them is right; the words are not grounded yet.
 // B1 U1's three texts, on the level's pass structure: D69 the invitation at a
 // slow pace, D70 the same conversation at natural speed carrying the unit's
 // words, D71 the garden after lunch, a new short text that says them again.

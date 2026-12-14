@@ -1,3 +1,6 @@
+// ON HOLD: the words are ungrounded. The booklet they came from is not Ahmed's
+// book ("ده مش كتابي"), so no screen may use this list and no sentence may be
+// built on it until his unit-one pages arrive. The grammar beside it stands.
 // B1 U1: الطعام والتجربة. The unit's words come from the book's own B1 word
 // lists: the revision booklet's Unit 1 "Food, Nature and Culture", the
 // Must-Know Vocabulary page (33 exam-core words) and the verb table behind it.
@@ -44,3 +47,37 @@ export const B1U1: any[] = [
     { "id": "B1U1-42", "unit": "B1U1", "en": "survive", "ar": "يبقى حيًّا", "pos": "فعل", "ex_en": "The plant has survived the hot summer.", "ex_ar": "بقيت النبتة حيّة في الصيف الحار.", "text": "D70", "group": "الطعام والثقافة", "src": "added", "section": "B1U1S2" },
     { "id": "B1U1-43", "unit": "B1U1", "en": "play an important role", "ar": "يقوم بدور هام", "pos": "تعبير", "ex_en": "Bread has played an important role in our food.", "ex_ar": "قام الخبز بدور هام في طعامنا.", "text": "D70", "group": "الطعام والثقافة", "src": "added", "section": "B1U1S2" }
 ];
+
+// The ten patterns of the unit. Written as frames first, because at B1 the
+// learner needs the shape he can reuse, with one natural sentence under each so
+// the exam's "which would you say" items still have something to ask.
+export const B1U1_PATTERNS = [
+    { "id": "B1U1-P1", "unit": "B1U1", "frame": "Have you ever + past participle?", "en": "Have you ever eaten koshari?", "ar": "هل أكلت الكشري من قبل؟", "when_ar": "تسأل عن تجربة في العمر كله", "src": "added" },
+    { "id": "B1U1-P2", "unit": "B1U1", "frame": "I have never + past participle.", "en": "I have never seen a crocodile.", "ar": "لم أرَ تمساحًا قط.", "when_ar": "تنفي تجربة كاملة", "src": "added" },
+    { "id": "B1U1-P3", "unit": "B1U1", "frame": "I have just + past participle.", "en": "I have just finished cooking.", "ar": "أنهيت الطبخ الآن.", "when_ar": "تخبر بشيء انتهى قبل لحظة", "src": "added" },
+    { "id": "B1U1-P4", "unit": "B1U1", "frame": "I have already + past participle.", "en": "I have already bought the ingredients.", "ar": "اشتريت المكوّنات بالفعل.", "when_ar": "تخبر أن الأمر سبق وانتهى", "src": "added" },
+    { "id": "B1U1-P5", "unit": "B1U1", "frame": "I have not + past participle + yet.", "en": "I have not eaten yet.", "ar": "لم آكل بعد.", "when_ar": "تقول إن الأمر لم يحدث حتى الآن", "src": "added" },
+    { "id": "B1U1-P6", "unit": "B1U1", "frame": "I have + past participle + for + period.", "en": "I have lived here for ten years.", "ar": "أسكن هنا منذ عشر سنوات.", "when_ar": "تذكر مدة مستمرة", "src": "added" },
+    { "id": "B1U1-P7", "unit": "B1U1", "frame": "I have + past participle + since + point in time.", "en": "I have worked here since 2016.", "ar": "أعمل هنا منذ عام ٢٠١٦.", "when_ar": "تذكر بداية ممتدة إلى الآن", "src": "added" },
+    { "id": "B1U1-P8", "unit": "B1U1", "frame": "How long have you + past participle?", "en": "How long have you lived here?", "ar": "منذ متى تسكن هنا؟", "when_ar": "تسأل عن مدة", "src": "added" },
+    { "id": "B1U1-P9", "unit": "B1U1", "frame": "Have you + past participle + yet?", "en": "Have you finished your homework yet?", "ar": "هل أنهيت واجبك بعد؟", "when_ar": "تسأل هل انتهى الأمر", "src": "added" },
+    { "id": "B1U1-P10", "unit": "B1U1", "frame": "It is the first time I have + past participle.", "en": "It is the first time I have cooked this.", "ar": "هذه أول مرة أطبخ هذا.", "when_ar": "تعلّق على تجربة أولى", "src": "added" }
+];
+
+// The unit block. It reads its word ids from the list above rather than naming
+// them, so a swap of list moves the block with it and nothing here needs an
+// edit. The title names what the unit teaches, because the theme follows
+// whichever list the book gives us.
+export const B1U1_UNIT = {
+    "id": "B1U1",
+    "level": "B1",
+    "title_ar": "الحاضر التام: الخبرة",
+    "title_en": "The present perfect: experience",
+    "goal_ar": "تتحدث عن تجاربك: ما فعلته في حياتك، وما لم تفعله، ومنذ متى، وما انتهى الآن.",
+    "book_ref": "book B1 unit 1",
+    "vocab_ids": B1U1.map((w) => w.id),
+    "sections": [
+        { "id": "B1U1S1", "title_ar": "في المطبخ", "vocab_ids": B1U1.filter((w) => w.section === 'B1U1S1').map((w) => w.id) },
+        { "id": "B1U1S2", "title_ar": "خارج البيت", "vocab_ids": B1U1.filter((w) => w.section === 'B1U1S2').map((w) => w.id) }
+    ]
+};
