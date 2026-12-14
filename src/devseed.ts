@@ -16,7 +16,7 @@ const SEED_ON = true;
 // throwaway build names the state here instead.
 const SEED_STATE: SeedState | null = 'a2list';
 
-export type SeedState = 'b1u2list' | 'b1u2words' | 'b1u2talk' | 'b1u2exam' | 'b1u2drill' | 'b1u2grammar' | 'b1' | 'b1list' | 'b1words' | 'b1talk' | 'b1exam' | 'b1drill' | 'b1return' | 'b1grammar' | 'b1marathon' | 'b1u3list' | 'b1u3words' | 'b1u3talk' | 'b1u3exam' | 'b1u3drill' | 'b1u3grammar' | 'b1u4list' | 'b1u4words' | 'b1u4talk' | 'b1u4exam' | 'b1u4drill' | 'b1u4grammar' | 'b1u5list' | 'b1u5words' | 'b1u5talk' | 'b1u5exam' | 'b1u5drill' | 'b1u5grammar' | 'b1u6list' | 'b1u6words' | 'b1u6talk' | 'b1u6exam' | 'b1u6drill' | 'b1u6grammar' | 'b1u7list' | 'b1u7words' | 'b1u7talk' | 'b1u7exam' | 'b1u7drill' | 'b1u7grammar' | 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam' | 'u5drill' | 'u6' | 'u6list' | 'u6talk' | 'u6exam' | 'u6drill' | 'u7drill' | 'u7' | 'u7list' | 'u7talk' | 'u7exam' | 'u8list' | 'u8talk' | 'u8exam' | 'u8drill';
+export type SeedState = 'b1u2list' | 'b1u2words' | 'b1u2talk' | 'b1u2exam' | 'b1u2drill' | 'b1u2grammar' | 'b1' | 'b1list' | 'b1words' | 'b1talk' | 'b1exam' | 'b1drill' | 'b1return' | 'b1grammar' | 'b1marathon' | 'b1u3list' | 'b1u3words' | 'b1u3talk' | 'b1u3exam' | 'b1u3drill' | 'b1u3grammar' | 'b1u4list' | 'b1u4words' | 'b1u4talk' | 'b1u4exam' | 'b1u4drill' | 'b1u4grammar' | 'b1u5list' | 'b1u5words' | 'b1u5talk' | 'b1u5exam' | 'b1u5drill' | 'b1u5grammar' | 'b1u6list' | 'b1u6words' | 'b1u6talk' | 'b1u6exam' | 'b1u6drill' | 'b1u6grammar' | 'b1u7list' | 'b1u7words' | 'b1u7talk' | 'b1u7exam' | 'b1u7drill' | 'b1u7grammar' | 'b1u8list' | 'b1u8words' | 'b1u8talk' | 'b1u8exam' | 'b1u8drill' | 'b1u8grammar' | 'empty' | 'lesson' | 'unit' | 'exam' | 'review' | 'all' | 'a2' | 'a2words' | 'a2grammar' | 'a2talk' | 'a2exam' | 'a2card' | 'a2list' | 'u2' | 'u2list' | 'u3' | 'u3list' | 'u4' | 'u4list' | 'u5' | 'u5list' | 'u5talk' | 'u5exam' | 'u5drill' | 'u6' | 'u6list' | 'u6talk' | 'u6exam' | 'u6drill' | 'u7drill' | 'u7' | 'u7list' | 'u7talk' | 'u7exam' | 'u8list' | 'u8talk' | 'u8exam' | 'u8drill';
 
 // A seeded state can also open the screen being reviewed, so a screenshot of a
 // grammar card or a dialogue costs one build and no clicking.
@@ -60,6 +60,12 @@ export function seedScreen(): SeedScreen {
     if (SEED_STATE === 'b1u7exam') return { screen: 'home', examUnit: 'B1U7' };
     if (SEED_STATE === 'b1u7drill') return { screen: 'home', drillUnit: 'B1U7' };
     if (SEED_STATE === 'b1u7grammar') return { screen: 'home', grammarId: 'B1G13' };
+    if (SEED_STATE === 'b1u8list') return { screen: 'home', wordsUnit: 'B1U8' };
+    if (SEED_STATE === 'b1u8words') return { screen: 'lesson', lessonUnit: 'B1U8' };
+    if (SEED_STATE === 'b1u8talk') return { screen: 'home', talkUnit: 'B1U8' };
+    if (SEED_STATE === 'b1u8exam') return { screen: 'home', examUnit: 'B1U8' };
+    if (SEED_STATE === 'b1u8drill') return { screen: 'home', drillUnit: 'B1U8' };
+    if (SEED_STATE === 'b1u8grammar') return { screen: 'home', grammarId: 'B1G15' };
     if (SEED_STATE === 'b1list') return { screen: 'home', wordsUnit: 'B1U1' };
     if (SEED_STATE === 'b1words') return { screen: 'lesson', lessonUnit: 'B1U1' };
     if (SEED_STATE === 'b1talk') return { screen: 'home', talkUnit: 'B1U1' };
@@ -258,6 +264,11 @@ export function seedFromUrl(): Progress | null {
     }
     if (state === 'b1u7list' || state === 'b1u7words' || state === 'b1u7talk' || state === 'b1u7exam' || state === 'b1u7drill' || state === 'b1u7grammar') {
         units.filter((u) => u !== 'B1U7').forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
+        p.placement = 'B1';
+        return p;
+    }
+    if (state === 'b1u8list' || state === 'b1u8words' || state === 'b1u8talk' || state === 'b1u8exam' || state === 'b1u8drill' || state === 'b1u8grammar') {
+        units.filter((u) => u !== 'B1U8').forEach((u) => { finishUnit(p, u); p.units[u] = { passed: true, day: today() }; });
         p.placement = 'B1';
         return p;
     }
