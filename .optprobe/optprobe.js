@@ -30324,7 +30324,7 @@ var B1U5 = [
 			"options": [
 				"subjects",
 				"topics",
-				"marks",
+				"exams",
 				"lessons"
 			],
 			"answer": 0,
@@ -35975,7 +35975,10 @@ var DLG_AUDIO = {
 	D77: "/assets/D77-zEDWNElS.mp3",
 	D78: "/assets/D78-lxJR1Bnv.mp3",
 	D79: "/assets/D79-BUGUwewo.mp3",
-	D80: "/assets/D80-D_igvVdw.mp3"
+	D80: "/assets/D80-D_igvVdw.mp3",
+	D81: "/assets/D81-ia06Z6_-.mp3",
+	D82: "/assets/D82-BLpDepiA.mp3",
+	D83: "/assets/D83-RIstTHnf.mp3"
 };
 // src/Learn.tsx
 function wordOptions(w) {

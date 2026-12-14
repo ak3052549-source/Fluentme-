@@ -9,6 +9,9 @@ import D77Src from './assets/listen/D77.mp3';
 import D78Src from './assets/listen/D78.mp3';
 import D79Src from './assets/listen/D79.mp3';
 import D80Src from './assets/listen/D80.mp3';
+import D81Src from './assets/listen/D81.mp3';
+import D82Src from './assets/listen/D82.mp3';
+import D83Src from './assets/listen/D83.mp3';
 import D69Src from './assets/listen/D69.mp3';
 import D70Src from './assets/listen/D70.mp3';
 import D71Src from './assets/listen/D71.mp3';
@@ -55,57 +58,10 @@ import D40Src from './assets/listen/D40.mp3';
 import D41Src from './assets/listen/D41.mp3';
 import D42Src from './assets/listen/D42.mp3';
 import D43Src from './assets/listen/D43.mp3';
-import D1Timing from './assets/listen/D1.json';
-import D2Timing from './assets/listen/D2.json';
-import D3Timing from './assets/listen/D3.json';
-import D4Timing from './assets/listen/D4.json';
-import D5Timing from './assets/listen/D5.json';
-import D6Timing from './assets/listen/D6.json';
-import D7Timing from './assets/listen/D7.json';
-import D8Timing from './assets/listen/D8.json';
-import D9Timing from './assets/listen/D9.json';
-import D10Timing from './assets/listen/D10.json';
-import D11Timing from './assets/listen/D11.json';
-import D12Timing from './assets/listen/D12.json';
-import D13Timing from './assets/listen/D13.json';
-import D14Timing from './assets/listen/D14.json';
-import D15Timing from './assets/listen/D15.json';
-import D16Timing from './assets/listen/D16.json';
-import D17Timing from './assets/listen/D17.json';
-import D18Timing from './assets/listen/D18.json';
-import D19Timing from './assets/listen/D19.json';
-import D20Timing from './assets/listen/D20.json';
-import D21Timing from './assets/listen/D21.json';
-import D22Timing from './assets/listen/D22.json';
-import D23Timing from './assets/listen/D23.json';
-import D24Timing from './assets/listen/D24.json';
-import D25Timing from './assets/listen/D25.json';
-import D26Timing from './assets/listen/D26.json';
-import D27Timing from './assets/listen/D27.json';
-import D28Timing from './assets/listen/D28.json';
-import D29Timing from './assets/listen/D29.json';
-import D30Timing from './assets/listen/D30.json';
-import D31Timing from './assets/listen/D31.json';
-import D32Timing from './assets/listen/D32.json';
-import D33Timing from './assets/listen/D33.json';
-import D34Timing from './assets/listen/D34.json';
-import D35Timing from './assets/listen/D35.json';
-import D36Timing from './assets/listen/D36.json';
-import D37Timing from './assets/listen/D37.json';
-import D38Timing from './assets/listen/D38.json';
-import D39Timing from './assets/listen/D39.json';
-import D40Timing from './assets/listen/D40.json';
-import D41Timing from './assets/listen/D41.json';
-import D42Timing from './assets/listen/D42.json';
-import D43Timing from './assets/listen/D43.json';
 import D44Src from './assets/listen/D44.mp3';
-import D44Timing from './assets/listen/D44.json';
 import D48Src from './assets/listen/D48.mp3';
 import D49Src from './assets/listen/D49.mp3';
 import D50Src from './assets/listen/D50.mp3';
-import D48Timing from './assets/listen/D48.json';
-import D49Timing from './assets/listen/D49.json';
-import D50Timing from './assets/listen/D50.json';
 import D51Src from './assets/listen/D51.mp3';
 import D52Src from './assets/listen/D52.mp3';
 import D53Src from './assets/listen/D53.mp3';
@@ -127,27 +83,6 @@ import D68Src from './assets/listen/D68.mp3';
 import D45Src from './assets/listen/D45.mp3';
 import D46Src from './assets/listen/D46.mp3';
 import D47Src from './assets/listen/D47.mp3';
-import D51Timing from './assets/listen/D51.json';
-import D52Timing from './assets/listen/D52.json';
-import D53Timing from './assets/listen/D53.json';
-import D55Timing from './assets/listen/D55.json';
-import D54Timing from './assets/listen/D54.json';
-import D56Timing from './assets/listen/D56.json';
-import D57Timing from './assets/listen/D57.json';
-import D58Timing from './assets/listen/D58.json';
-import D59Timing from './assets/listen/D59.json';
-import D60Timing from './assets/listen/D60.json';
-import D61Timing from './assets/listen/D61.json';
-import D62Timing from './assets/listen/D62.json';
-import D63Timing from './assets/listen/D63.json';
-import D64Timing from './assets/listen/D64.json';
-import D65Timing from './assets/listen/D65.json';
-import D66Timing from './assets/listen/D66.json';
-import D67Timing from './assets/listen/D67.json';
-import D68Timing from './assets/listen/D68.json';
-import D45Timing from './assets/listen/D45.json';
-import D46Timing from './assets/listen/D46.json';
-import D47Timing from './assets/listen/D47.json';
 
 export const DLG_AUDIO: Record<string, string> = {
     D1: D1Src,
@@ -230,77 +165,12 @@ export const DLG_AUDIO: Record<string, string> = {
     D78: D78Src,
     D79: D79Src,
     D80: D80Src,
+    D81: D81Src,
+    D82: D82Src,
+    D83: D83Src,
 };
 
 export const DLG_TIMING: Record<string, { duration: number; lines: { i: number; who: string; start: number }[] }> = {
-    D1: D1Timing,
-    D2: D2Timing,
-    D3: D3Timing,
-    D4: D4Timing,
-    D5: D5Timing,
-    D6: D6Timing,
-    D7: D7Timing,
-    D8: D8Timing,
-    D9: D9Timing,
-    D10: D10Timing,
-    D11: D11Timing,
-    D12: D12Timing,
-    D13: D13Timing,
-    D14: D14Timing,
-    D15: D15Timing,
-    D16: D16Timing,
-    D17: D17Timing,
-    D18: D18Timing,
-    D19: D19Timing,
-    D20: D20Timing,
-    D21: D21Timing,
-    D22: D22Timing,
-    D23: D23Timing,
-    D24: D24Timing,
-    D25: D25Timing,
-    D26: D26Timing,
-    D27: D27Timing,
-    D28: D28Timing,
-    D29: D29Timing,
-    D30: D30Timing,
-    D31: D31Timing,
-    D32: D32Timing,
-    D33: D33Timing,
-    D34: D34Timing,
-    D35: D35Timing,
-    D36: D36Timing,
-    D37: D37Timing,
-    D38: D38Timing,
-    D39: D39Timing,
-    D40: D40Timing,
-    D41: D41Timing,
-    D42: D42Timing,
-    D43: D43Timing,
-    D44: D44Timing,
-    D48: D48Timing,
-    D49: D49Timing,
-    D50: D50Timing,
-    D51: D51Timing,
-    D52: D52Timing,
-    D53: D53Timing,
-    D55: D55Timing,
-    D54: D54Timing,
-    D56: D56Timing,
-    D45: D45Timing,
-    D46: D46Timing,
-    D47: D47Timing,
-    D57: D57Timing,
-    D58: D58Timing,
-    D59: D59Timing,
-    D60: D60Timing,
-    D61: D61Timing,
-    D62: D62Timing,
-    D63: D63Timing,
-    D64: D64Timing,
-    D65: D65Timing,
-    D66: D66Timing,
-    D67: D67Timing,
-    D68: D68Timing,
 };
 
 // Byte sizes of the audio files, so the download button can show the size
