@@ -11,6 +11,7 @@ import { Mixed } from './bidi';
 import { wordById } from './types';
 import { DRILL, drillUrl, MARATHONS, marathonUrl } from './data/drill';
 import { LISTEN_ROLES } from './listening';
+import { TitleText } from './unitTitle';
 
 // Two digits, in the app's own numerals, so a clock never mixes Arabic-Indic
 // minutes with Latin seconds.
@@ -81,7 +82,7 @@ export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }
             <div className="fm-screen fm-fill">
                 <div className="fm-screentop">
                     <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
-                    <h2 className="fm-screenh">{unit.title_ar || 'تدريب الكلمات'}</h2>
+                    <h2 className="fm-screenh"><TitleText text={unit.title_ar || 'تدريب الكلمات'} /></h2>
                 </div>
                 <div className="fm-body">
                     <div className="fm-bigcard fm-center">
@@ -102,7 +103,7 @@ export function Drill({ unitId, onExit }: { unitId: string; onExit: () => void }
                 <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
                 <div className="fm-screentop-txt">
                     <p className="fm-kicker">تدريب الكلمات</p>
-                    <h2 className="fm-screenh">{unit.title_ar || unitId}</h2>
+                    <h2 className="fm-screenh"><TitleText text={unit.title_ar || unitId} /></h2>
                 </div>
             </div>
             <div className="fm-body">

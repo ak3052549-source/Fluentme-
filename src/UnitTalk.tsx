@@ -11,6 +11,7 @@ import { orderOptions } from './optorder';
 import { LISTEN_QUESTIONS, LISTEN_ROLES, LQ } from './listening';
 import { DLG_AUDIO } from './listenAudio';
 import { UNIT_DIALOGUE, UNIT_TEXTS } from './pathmap';
+import { TitleText } from './unitTitle';
 
 // A dialogue can hold three voices: the timing file carries the speaker code for
 // each line, so the label is looked up per line rather than assumed from an A/B
@@ -57,7 +58,7 @@ export function UnitTalk({
     const head = (
         <div className="fm-screentop">
             <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
-            <h2 className="fm-screenh">{unitTitle}</h2>
+            <h2 className="fm-screenh"><TitleText text={unitTitle} /></h2>
         </div>
     );
 

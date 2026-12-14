@@ -28,6 +28,7 @@ import * as offline from './listenOffline';
 import { GrammarRun } from './GrammarRun';
 import { wordById } from './types';
 import { DLG_AUDIO, DLG_TIMING, DLG_BYTES } from './listenAudio';
+import { TitleText } from './unitTitle';
 
 function useVoice() {
     const [state, setState] = useState<VoiceState>('idle');
@@ -49,7 +50,7 @@ function Top({ title, onExit }: { title: string; onExit: () => void }) {
     return (
         <div className="fm-screentop">
             <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
-            <h2 className="fm-screenh">{title}</h2>
+            <h2 className="fm-screenh"><TitleText text={title} /></h2>
         </div>
     );
 }

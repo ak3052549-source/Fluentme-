@@ -12,6 +12,7 @@ import { WORDS, sameShape, metBefore } from './types';
 import { UNIT_TEXTS, UNIT_DIALOGUE } from './pathmap';
 import { DLG_AUDIO } from './listenAudio';
 import { LISTEN_QUESTIONS } from './listening';
+import { TitleText } from './unitTitle';
 
 type Item = {
     kind: 'word' | 'grammar' | 'pattern' | 'listen';
@@ -219,7 +220,7 @@ export function UnitExam({
                 pushed the name past the edge on a narrow phone. */}
             <div className="fm-screentop-txt">
                 <p className="fm-kicker">امتحان الوحدة</p>
-                <h2 className="fm-screenh">{unit ? unit.title_ar : ''}</h2>
+                <h2 className="fm-screenh"><TitleText text={unit ? unit.title_ar : ''} /></h2>
             </div>
         </div>
     );
