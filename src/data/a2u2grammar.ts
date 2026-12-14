@@ -11,7 +11,7 @@ export const A2U2_GRAMMAR: any[] = [
         "title_ar": "one و ones بدل تكرار الاسم",
         "title_en": "one and ones instead of repeating the noun",
         "book_ref": "",
-        "rule_ar": "نستخدم one بدل الاسم المفرد الذي ذكرناه من قبل، و ones بدل الجمع:\nI'd like the blue one.\nوبعد الصفة أو بعد this و that و the نضع one ولا نكرر الاسم:\nthe small one\n،\nthese ones.\nوفي السؤال عن الاختيار نقول\nwhich one\n؟",
+        "rule_ar": "نستخدم one بدل الاسم المفرد الذي ذكرناه من قبل، و ones بدل الجمع:\nI'd like the leather one.\nوبعد الصفة أو بعد this و that و the نضع one ولا نكرر الاسم:\nthe large one\n،\nthese ones.\nوفي السؤال عن الاختيار نقول\nwhich one\n؟",
         "forms": [
             { "label": "مفرد", "example": "the leather one / a large one / this one" },
             { "label": "جمع", "example": "the wool ones / looser ones / these ones" },

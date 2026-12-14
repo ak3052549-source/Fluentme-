@@ -13,7 +13,7 @@ export const A2U5_GRAMMAR: any[] = [
         "title_ar": "المعدود وغير المعدود: much و many",
         "title_en": "countable and uncountable in negatives and questions",
         "book_ref": "",
-        "rule_ar": "الأسماء غير المعدودة مثل water و bread و rice و sugar لا تُجمع ولا نضع قبلها a، ونسأل عنها بـ How much.\nوالأسماء المعدودة مثل egg و plate لها جمع، ونسأل عنها بـ\nHow many.\nوفي النفي نقول\nI don't want much rice\nو\nI don't want many eggs.\nو\nHow much\nوحدها تسأل عن السعر أيضًا:\nHow much is the soup\n؟",
+        "rule_ar": "الأسماء غير المعدودة مثل sauce و pasta و pepper لا تُجمع ولا نضع قبلها a، ونسأل عنها بـ How much.\nوالأسماء المعدودة مثل plate و fork لها جمع، ونسأل عنها بـ\nHow many.\nوفي النفي نقول\nI don't want much pepper\nو\nI don't want many plates.\nو\nHow much\nوحدها تسأل عن السعر أيضًا:\nHow much is the salad\n؟",
         "forms": [
             { "label": "غير معدود", "example": "How much sauce? / Not much. / I don't want much pepper." },
             { "label": "معدود", "example": "How many plates? / Not many. / There aren't many forks." },

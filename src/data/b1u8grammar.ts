@@ -117,7 +117,7 @@ export const B1U8_GRAMMAR: any[] = [
         "title_ar": "الماضي التام: had مع التصريف الثالث",
         "title_en": "the past perfect: had with the past participle",
         "book_ref": "Cambridge B1 Preliminary list, August 2025",
-        "rule_ar": "نستخدم الماضي التام (had ثم التصريف الثالث) للحدث الذي وقع قبل حدث آخر في الماضي.\nWhen I arrived\n,\nthe meeting had started.\nالبداية وقعت أولًا، ثم الوصول. ولا نقول\nhas closed\nفي جملة ماضيها ماضٍ.",
+        "rule_ar": "نستخدم الماضي التام (had ثم التصريف الثالث) للحدث الذي وقع قبل حدث آخر في الماضي.\nWhen I arrived\n,\nthe meeting had started.\nالبداية وقعت أولًا، ثم الوصول. ولا نقول\nhas started\nفي جملة ماضيها ماضٍ.",
         "forms": [
             {
                 "label": "الحدث الأول",
