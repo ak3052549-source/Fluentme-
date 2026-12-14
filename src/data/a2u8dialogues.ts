@@ -30,7 +30,7 @@ export const A2U8_DIALOGUES = [
         "scene_ar": "نفس المكالمة ونفس الأسبوع، بسرعة الكلام العادية، وفيه الزفاف والحفل والمقابلة والرحلة.",
         "book_ref": "",
         "lines": [
-            { "who": "A", "en": "Hello, it is Sami. I am calling about next week. I want to arrange two things.", "ar": "أهلًا، أنا سامي. أتصل بخصوص الأسبوع القادم. أريد أن أرتّب أمرين." },
+            { "who": "A", "en": "Hello, it is about next week. I want to arrange two things.", "ar": "أهلًا، الأمر بخصوص الأسبوع القادم. أريد أن أرتّب أمرين." },
             { "who": "B", "en": "Go ahead. I have the calendar open.", "ar": "تفضّل. التقويم مفتوح أمامي." },
             { "who": "A", "en": "First, the dentist. I need an appointment, and I would like a slot in the morning if you have one.", "ar": "أولًا، طبيب الأسنان. أحتاج موعدًا، وأريد موعدًا متاحًا في الصباح إن كان عندك." },
             { "who": "B", "en": "Tuesday is full, but Thursday at noon is free. Is that a weekday you can spare?", "ar": "الثلاثاء مكتمل، لكن الخميس عند الظهر متاح. هل هذا يوم عمل تستطيع أن تتيحه؟" },
@@ -68,7 +68,7 @@ export const A2U8_DIALOGUES = [
             { "who": "A", "en": "What about the concert and the match? Will you attend either of them?", "ar": "وماذا عن الحفل الموسيقي والمباراة؟ هل ستحضر أحدهما؟" },
             { "who": "B", "en": "I decided to refuse the ticket, because it clashes with the wedding.", "ar": "قرّرت أن أرفض التذكرة، لأنها تتعارض مع الزفاف." },
             { "who": "A", "en": "Good. Do you want to invite a friend instead?", "ar": "جيد. تريد أن تدعو صديقًا بدلًا من ذلك؟" },
-            { "who": "B", "en": "Yes. I will leave a voicemail and offer the ticket to Rana.", "ar": "نعم. سأترك رسالة صوتية وأعرض التذكرة على رنا." },
+            { "who": "B", "en": "Yes. I will leave a voicemail and offer the ticket to Omar.", "ar": "نعم. سأترك رسالة صوتية وأعرض التذكرة على عمر." },
             { "who": "A", "en": "And your diary? Is the week full?", "ar": "ومفكّرة مواعيدك؟ هل الأسبوع مكتمل؟" },
             { "who": "B", "en": "Very full. I made a schedule: the gym is weekly, the gallery is monthly, the theatre is on Wednesday, and the flight abroad is on Sunday.", "ar": "مكتمل جدًا. وضعت جدولًا: الصالة الرياضية أسبوعية، وصالة العرض شهرية، والمسرح يوم الأربعاء، والرحلة إلى الخارج يوم الأحد." },
             { "who": "A", "en": "Then plan carefully, reschedule what you can, expect a delay, and do not be late.", "ar": "إذن خطّط بعناية، وأعد تحديد ما تستطيع، وتوقّع تأخيرًا، ولا تتأخر." },
