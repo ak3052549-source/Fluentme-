@@ -121,7 +121,7 @@ screens = open(os.path.join(ROOT, 'src', 'Screens.tsx'), encoding='utf-8').read(
 i = screens.index('export function UnitWords')
 body = screens[i:screens.index('export function Library')]
 for need, why in [
-    ('onClick={() => playWord(w.en)}', 'the unit word row is not wired to the player'),
+    ('onClick={() => playWord(w.id, w.en)}', 'the unit word row is not wired to the player'),
     ('data-wid=', 'a row does not carry the word it plays'),
     ('className={\'fm-wordrow', 'the row is not rendered as a control'),
 ]:
@@ -129,8 +129,35 @@ for need, why in [
         fails.append('Screens.tsx UnitWords: %s (%s)' % (why, need))
 
 voice = screens[screens.index('function useVoice'):screens.index('function Top(')]
-if 'speakWord(' not in voice:
-    fails.append('Screens.tsx useVoice: playWord does not reach speakWord, so the row plays nothing')
+if 'playWordAudio(' not in voice:
+    fails.append('Screens.tsx useVoice: playWord does not reach the clip player')
+
+# The clip player: two speeds from two files, with the phone voice as fallback.
+wp = os.path.join(ROOT, 'src', 'wordAudio.ts')
+if not os.path.exists(wp):
+    fails.append('src/wordAudio.ts is missing, so a row has no clips to play')
+else:
+    wsrc = open(wp, encoding='utf-8').read()
+    for need, why in [
+        ("clipUrl(id, 'slow')", 'the clip player does not play the slow file first'),
+        ("clipUrl(id, 'natural')", 'the clip player does not play the natural file second'),
+        ("+ '-' + speed + '.mp3'", 'the clip file names do not follow <id>-<speed>.mp3'),
+        ('speakWord(', 'the clip player has no fallback to the phone voice'),
+    ]:
+        if need not in wsrc:
+            fails.append('wordAudio.ts: %s (%s)' % (why, need))
+
+# Every word must have both recorded clips on disk.
+CLIPS = os.path.join(ROOT, 'public', 'wordaudio')
+if not os.path.isdir(CLIPS):
+    fails.append('public/wordaudio is missing: no word has a recording')
+else:
+    have = set(os.listdir(CLIPS))
+    for w in vocab:
+        for speed in ('slow', 'natural'):
+            name = '%s-%s.mp3' % (w['id'], speed)
+            if name not in have:
+                fails.append('%s: no %s clip on disk' % (w.get('en'), speed))
 
 audio = open(os.path.join(ROOT, 'src', 'audio.ts'), encoding='utf-8').read()
 j = audio.find('export function speakWord')

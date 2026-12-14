@@ -12,6 +12,7 @@ import React, { useState } from 'react';
 import { D } from './data';
 import { fmt, glossPlain, wordNoun } from './ar';
 import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE } from './audio';
+import { playWordAudio } from './wordAudio';
 import { Mixed } from './bidi';
 import { Icon } from './icons';
 import { ArtDefs, WordArt, hasArt, isWordOnly } from './art';
@@ -102,7 +103,7 @@ function WordCard({ w, onClose }: { w: Word; onClose: () => void }) {
                 ) : null}
                 <div className={'fm-wchead' + (drawn ? '' : ' fm-wchead-lead')}>
                     <span className="fm-wcen fm-en">{w.en}</span>
-                    <button type="button" className="fm-wcspk" onClick={() => speakWord(w.en)} aria-label="اسمع الكلمة">
+                    <button type="button" className="fm-wcspk" onClick={() => playWordAudio(w.id, w.en)} aria-label="اسمع الكلمة">
                         <Icon name="speaker" />
                     </button>
                 </div>
@@ -170,7 +171,7 @@ export function Topics({ onExit, seen }: { onExit: () => void; seen?: Record<str
                         {sec.title ? <h3 className="fm-secth">{sec.title}</h3> : null}
                         <div className="fm-tiles">
                             {sec.words.map((w) => (
-                                <Tile key={w.id} w={w} seen={!!(seen && seen[w.id])} onOpen={(x) => { setCard(x); speakWord(x.en); }} />
+                                <Tile key={w.id} w={w} seen={!!(seen && seen[w.id])} onOpen={(x) => { setCard(x); playWordAudio(x.id, x.en); }} />
                             ))}
                         </div>
                     </div>

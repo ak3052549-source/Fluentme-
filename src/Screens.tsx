@@ -5,6 +5,7 @@ import { Icon } from './icons';
 import { wordById } from './types';
 import { fmt, pointUnit, questionNoun, streakText } from './ar';
 import { speak, speakWord, useVoiceFailure, VOICE_MESSAGE, VoiceState } from './audio';
+import { playWordAudio } from './wordAudio';
 import { Progress, weakList } from './progress';
 import { GrammarRun } from './GrammarRun';
 import { drillFor } from './grammar';
@@ -20,11 +21,12 @@ function useVoice() {
         setMsg('');
         speak(t, { rate: slow ? 0.6 : 0.9, onState: note });
     };
-    // A single word plays slow then natural, so the row teaches the sound and
-    // not only the spelling.
-    const playWord = (t: string) => {
+    // A single word plays its recorded clip slow then natural, so the row
+    // teaches the sound and not only the spelling. The phone's voice is the
+    // fallback when a clip cannot be loaded.
+    const playWord = (id: string, text: string) => {
         setMsg('');
-        speakWord(t, { onState: note });
+        playWordAudio(id, text, { onState: note });
     };
     return { state, msg, play, playWord };
 }
@@ -106,7 +108,7 @@ export function UnitWords({ unitId, onExit }: { unitId: string; onExit: () => vo
                                 key={w.id}
                                 data-wid={w.id}
                                 className={'fm-wordrow' + (state === 'speaking' ? ' fm-wordrow-on' : '')}
-                                onClick={() => playWord(w.en)}
+                                onClick={() => playWord(w.id, w.en)}
                                 aria-label={'اسمع ' + w.en}
                             >
                                 <span className="fm-wordrow-txt">
