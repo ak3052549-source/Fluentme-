@@ -56,7 +56,7 @@ export const A2U5_GRAMMAR: any[] = [
             },
             {
                 "kind": "choice",
-                "q": "How ___ is the soup? — Twelve pounds.",
+                "q": "How ___ is the soup? Twelve pounds.",
                 "options": ["much", "many", "long", "far"],
                 "answer": 0,
                 "why": "السعر نسأل عنه بـ How much."
