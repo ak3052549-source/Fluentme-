@@ -7,6 +7,7 @@ faults that produce that.
 
 Run: python3 tests/listen_test.py
 """
+import os
 import json, re, sys
 
 def core():
@@ -64,6 +65,35 @@ for did in dialogues:
         fails.append(f'{did}: dialogue with no role line')
     if did not in audio:
         fails.append(f'{did}: dialogue with no recording')
+
+# A recording is only right for the text it was made from: if a line is added,
+# cut or reworded, the old clips no longer match what the learner reads. The
+# timing file carries one entry per spoken line, so the count is the cheap check.
+import json as _json
+timing = set(re.findall(r'^    (D\d+): D\d+Timing,', open('src/listenAudio.ts').read(), re.M))
+line_counts = {}
+for m in re.finditer(r'"id": "(D\d+)"', open('src/data/a2u1grammar.ts').read()):
+    did = m.group(1)
+    j = open('src/data/a2u1grammar.ts').read().find('"lines": [', m.start())
+    block = open('src/data/a2u1grammar.ts').read()
+    k = block.find(']', j)
+    line_counts[did] = block[j:k].count('"who"')
+for f in ('src/data/a2u2grammar.ts', 'src/data/a2u3grammar.ts', 'src/data/a2u4grammar.ts'):
+    block = open(f).read()
+    for m in re.finditer(r'"id": "(D\d+)"', block):
+        did = m.group(1)
+        j = block.find('"lines": [', m.start())
+        k = block.find(']', j)
+        line_counts[did] = block[j:k].count('"who"')
+for did in sorted(timing):
+    path = 'src/assets/listen/%s.json' % did
+    if not os.path.exists(path):
+        fails.append(f'{did}: timing file is missing')
+        continue
+    n = len(_json.load(open(path)).get('lines', []))
+    want = line_counts.get(did)
+    if want is not None and n != want:
+        fails.append(f'{did}: the recording has {n} lines, the text has {want}')
 
 pm = open('src/pathmap.ts').read()
 multi = {}

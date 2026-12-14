@@ -66,13 +66,20 @@ export function buildItems(unitId: string): Item[] {
         for (const g of points) {
             const ex = (g.exercises || []).filter(usable)[round];
             if (ex) {
+                // The bank's exercises all carry their answer at index 0, so an
+                // exam that shows the options in stored order has the right one
+                // first every time. Shuffle, and move the answer with them.
+                const opts = Array.isArray(ex.options) ? (shuffle(ex.options.slice()) as string[]) : ex.options;
+                const ans = Array.isArray(ex.options) && typeof ex.answer === 'number'
+                    ? opts.indexOf(ex.options[ex.answer])
+                    : ex.answer;
                 grammarItems.push({
                     kind: 'grammar',
                     prompt: ex.kind === 'say' ? ex.prompt_ar : ex.q,
                     promptAr: g.title_ar,
                     en: ex.kind !== 'say',
-                    options: ex.options,
-                    answer: ex.answer,
+                    options: opts,
+                    answer: ans,
                     why: ex.why,
                 });
             }
@@ -119,12 +126,15 @@ export function buildItems(unitId: string): Item[] {
     const addAudio = (dId: string, q: any) => {
         if (!q || !DLG_AUDIO[dId] || audioItems.length >= 3) return;
         if (audioItems.some((it) => it.audioId === dId && it.prompt === q.q)) return;
+        // Same as the grammar items: the stored answer is always the first
+        // option, so it is shuffled and the answer index moved with it.
+        const opts = shuffle(q.options.slice()) as string[];
         audioItems.push({
             kind: 'listen',
             prompt: q.q,
             en: true,
-            options: q.options,
-            answer: q.answer,
+            options: opts,
+            answer: opts.indexOf(q.options[q.answer]),
             why: q.why,
             audioId: dId,
         });

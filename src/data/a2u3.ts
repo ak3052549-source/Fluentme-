@@ -16,8 +16,8 @@ export const A2U3: any[] = [
     { "id": "A2U3-13", "unit": "A2U3", "en": "throat", "ar": "حلق", "pos": "اسم", "ex_en": "My throat hurts.", "ex_ar": "حلقي يؤلمني.", "text": "D51", "src": "added", "group": "في العيادة: الموعد", "section": "A2U3S1" },
     { "id": "A2U3-14", "unit": "A2U3", "en": "stomach", "ar": "معدة", "pos": "اسم", "ex_en": "My stomach hurts after food.", "ex_ar": "معدتي تؤلمني بعد الأكل.", "text": "D51", "src": "added", "group": "في العيادة: الموعد", "section": "A2U3S1" },
     { "id": "A2U3-15", "unit": "A2U3", "en": "back", "ar": "ظهر", "pos": "اسم", "ex_en": "My back hurts when I sit.", "ex_ar": "ظهري يؤلمني عندما أجلس.", "text": "D51", "src": "added", "group": "في العيادة: الموعد", "section": "A2U3S1" },
-    { "id": "A2U3-16", "unit": "A2U3", "en": "cough", "ar": "كحة", "pos": "اسم", "ex_en": "I have a cough at night.", "ex_ar": "عندي كحة في الليل.", "text": "D51", "src": "added", "group": "عند الطبيب: الفحص", "section": "A2U3S2" },
-    { "id": "A2U3-17", "unit": "A2U3", "en": "fever", "ar": "سخونة", "pos": "اسم", "ex_en": "Do I have a fever?", "ex_ar": "هل عندي سخونة؟", "text": "D51", "src": "added", "group": "عند الطبيب: الفحص", "section": "A2U3S2" },
+    { "id": "A2U3-16", "unit": "A2U3", "en": "cough", "ar": "سعال", "pos": "اسم", "ex_en": "I have a cough at night.", "ex_ar": "عندي سعال في الليل.", "text": "D51", "src": "added", "group": "عند الطبيب: الفحص", "section": "A2U3S2" },
+    { "id": "A2U3-17", "unit": "A2U3", "en": "fever", "ar": "حُمّى", "pos": "اسم", "ex_en": "Do I have a fever?", "ex_ar": "هل عندي حُمّى؟", "text": "D51", "src": "added", "group": "عند الطبيب: الفحص", "section": "A2U3S2" },
     { "id": "A2U3-18", "unit": "A2U3", "en": "doctor", "ar": "طبيب", "pos": "اسم", "ex_en": "I need to see a doctor.", "ex_ar": "أحتاج أن أرى طبيبًا.", "text": "D51", "src": "added", "group": "عند الطبيب: الفحص", "section": "A2U3S2" },
     { "id": "A2U3-19", "unit": "A2U3", "en": "examine", "ar": "يفحص", "pos": "فعل", "ex_en": "Could you examine my throat?", "ex_ar": "هل يمكنك فحص حلقي؟", "text": "D51", "src": "added", "group": "عند الطبيب: الفحص", "section": "A2U3S2" },
     { "id": "A2U3-20", "unit": "A2U3", "en": "lie down", "ar": "يستلقي", "pos": "فعل", "ex_en": "Should I lie down?", "ex_ar": "هل يجب أن أستلقي؟", "text": "D51", "src": "added", "group": "عند الطبيب: الفحص", "section": "A2U3S2" },
@@ -43,7 +43,7 @@ export const A2U3: any[] = [
     { "id": "A2U3-40", "unit": "A2U3", "en": "exercise", "ar": "رياضة", "pos": "اسم", "ex_en": "I do light exercise.", "ex_ar": "أمارس رياضة خفيفة.", "text": "D52", "src": "added", "group": "بعد أسبوع: النصيحة", "section": "A2U3S3" },
     { "id": "A2U3-41", "unit": "A2U3", "en": "week", "ar": "أسبوع", "pos": "اسم", "ex_en": "I come back in a week.", "ex_ar": "أعود بعد أسبوع.", "text": "D52", "src": "added", "group": "بعد أسبوع: النصيحة", "section": "A2U3S3" },
     { "id": "A2U3-42", "unit": "A2U3", "en": "clinic", "ar": "عيادة", "pos": "اسم", "ex_en": "The clinic opens at nine.", "ex_ar": "العيادة تفتح في التاسعة.", "text": "D52", "src": "added", "group": "بعد أسبوع: النصيحة", "section": "A2U3S3" },
-    { "id": "A2U3-43", "unit": "A2U3", "en": "healthy", "ar": "صحي", "pos": "صفة", "ex_en": "Sleep is healthy.", "ex_ar": "النوم صحي.", "text": "D52", "src": "added", "group": "بعد أسبوع: النصيحة", "section": "A2U3S3" },
+    { "id": "A2U3-43", "unit": "A2U3", "en": "healthy", "ar": "صحي", "pos": "صفة", "ex_en": "Vegetables are healthy.", "ex_ar": "الخضروات صحية.", "text": "D52", "src": "added", "group": "بعد أسبوع: النصيحة", "section": "A2U3S3" },
     { "id": "A2U3-44", "unit": "A2U3", "en": "advice", "ar": "نصيحة", "pos": "اسم", "ex_en": "Thank you for your advice.", "ex_ar": "شكرًا على نصيحتك.", "text": "D52", "src": "added", "group": "بعد أسبوع: النصيحة", "section": "A2U3S3" }
 ];
 
@@ -52,7 +52,7 @@ export const A2U3_PATTERNS = [
     { "id": "A2U3-P1", "unit": "A2U3", "en": "I'd like to make an appointment.", "ar": "أريد حجز موعد.", "when_ar": "تطلب موعدًا في عيادة أو مكتب", "src": "added" },
     { "id": "A2U3-P2", "unit": "A2U3", "en": "I have a pain in my back.", "ar": "عندي ألم في ظهري.", "when_ar": "تصف مكان الألم", "src": "added" },
     { "id": "A2U3-P3", "unit": "A2U3", "en": "It hurts when I breathe.", "ar": "يؤلمني عندما أتنفس.", "when_ar": "تصف متى يظهر الألم", "src": "added" },
-    { "id": "A2U3-P4", "unit": "A2U3", "en": "Do I have a fever?", "ar": "هل عندي سخونة؟", "when_ar": "تسأل الطبيب عن الحرارة", "src": "added" },
+    { "id": "A2U3-P4", "unit": "A2U3", "en": "Do I have a fever?", "ar": "هل عندي حُمّى؟", "when_ar": "تسأل الطبيب عن الحرارة", "src": "added" },
     { "id": "A2U3-P5", "unit": "A2U3", "en": "You should rest for two days.", "ar": "يجب أن ترتاح يومين.", "when_ar": "تقول نصيحة لمن يعمل كثيرًا", "src": "added" },
     { "id": "A2U3-P6", "unit": "A2U3", "en": "You shouldn't drink coffee.", "ar": "لا يجب أن تشرب القهوة.", "when_ar": "تنهى عن شيء مؤقتًا", "src": "added" },
     { "id": "A2U3-P7", "unit": "A2U3", "en": "Do you have any allergies?", "ar": "هل لديك أي حساسية؟", "when_ar": "تسأل عن الحساسية", "src": "added" },

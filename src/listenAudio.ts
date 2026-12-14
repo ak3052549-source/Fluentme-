@@ -43,9 +43,6 @@ import D40Src from './assets/listen/D40.mp3';
 import D41Src from './assets/listen/D41.mp3';
 import D42Src from './assets/listen/D42.mp3';
 import D43Src from './assets/listen/D43.mp3';
-import D45Src from './assets/listen/D45.mp3';
-import D46Src from './assets/listen/D46.mp3';
-import D47Src from './assets/listen/D47.mp3';
 import D1Timing from './assets/listen/D1.json';
 import D2Timing from './assets/listen/D2.json';
 import D3Timing from './assets/listen/D3.json';
@@ -91,9 +88,6 @@ import D42Timing from './assets/listen/D42.json';
 import D43Timing from './assets/listen/D43.json';
 import D44Src from './assets/listen/D44.mp3';
 import D44Timing from './assets/listen/D44.json';
-import D45Timing from './assets/listen/D45.json';
-import D46Timing from './assets/listen/D46.json';
-import D47Timing from './assets/listen/D47.json';
 import D48Src from './assets/listen/D48.mp3';
 import D49Src from './assets/listen/D49.mp3';
 import D50Src from './assets/listen/D50.mp3';
@@ -154,9 +148,6 @@ export const DLG_AUDIO: Record<string, string> = {
     D42: D42Src,
     D43: D43Src,
     D44: D44Src,
-    D45: D45Src,
-    D46: D46Src,
-    D47: D47Src,
     D48: D48Src,
     D49: D49Src,
     D50: D50Src,
@@ -211,9 +202,6 @@ export const DLG_TIMING: Record<string, { duration: number; lines: { i: number; 
     D42: D42Timing,
     D43: D43Timing,
     D44: D44Timing,
-    D45: D45Timing,
-    D46: D46Timing,
-    D47: D47Timing,
     D48: D48Timing,
     D49: D49Timing,
     D50: D50Timing,
