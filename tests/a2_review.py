@@ -28,6 +28,7 @@ UNIT_TEXTS = {
     'A2U2': ['D48', 'D49', 'D50'],
     'A2U3': ['D51', 'D52', 'D53'],
     'A2U4': ['D54', 'D55', 'D56'],
+    'A2U5': ['D57', 'D58', 'D59'],
 }
 
 
@@ -48,7 +49,7 @@ def load_first_array(path):
 def dialogues():
     """Every dialogue line, by dialogue id."""
     out = {}
-    for uid in ['a2u1', 'a2u2', 'a2u3', 'a2u4']:
+    for uid in ['a2u1', 'a2u2', 'a2u3', 'a2u4', 'a2u5']:
         s = open(os.path.join(DATA, uid + 'grammar.ts'), encoding='utf-8').read()
         for m in re.finditer(r'"id": "(D\d+)"', s):
             did = m.group(1)
@@ -92,7 +93,7 @@ def said(text, word):
 def main():
     glosses = '--glosses' in sys.argv
     rows = []
-    for uid in ['a2u1', 'a2u2', 'a2u3', 'a2u4']:
+    for uid in ['a2u1', 'a2u2', 'a2u3', 'a2u4', 'a2u5']:
         for w in load_first_array(os.path.join(DATA, uid + '.ts')):
             w['_unit'] = uid.upper()
             rows.append(w)

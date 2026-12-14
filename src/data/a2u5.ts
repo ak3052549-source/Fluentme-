@@ -49,3 +49,30 @@ export const A2U5: any[] = [
     { "id": "A2U5-43", "unit": "A2U5", "en": "spoon", "ar": "ملعقة", "pos": "اسم", "ex_en": "I need a spoon for the soup.", "ex_ar": "أحتاج ملعقة للشوربة.", "text": "D58", "group": "الحساب والخروج", "src": "added", "section": "A2U5S2" },
     { "id": "A2U5-44", "unit": "A2U5", "en": "thirsty", "ar": "عطشان", "pos": "صفة", "ex_en": "I am thirsty.", "ex_ar": "أنا عطشان.", "text": "D59", "group": "الحساب والخروج", "src": "added", "section": "A2U5S2" }
 ];
+
+export const A2U5_PATTERNS = [
+    { "id": "A2U5-P1", "unit": "A2U5", "en": "Can I have the soup, please?", "ar": "هل يمكنني الحصول على الشوربة من فضلك؟", "when_ar": "تطلب طبقًا", "src": "added" },
+    { "id": "A2U5-P2", "unit": "A2U5", "en": "Anything else?", "ar": "أي شيء آخر؟", "when_ar": "تسأل هل يريد شيئًا آخر", "src": "added" },
+    { "id": "A2U5-P3", "unit": "A2U5", "en": "What is in this dish?", "ar": "ماذا في هذا الطبق؟", "when_ar": "تسأل عن مكونات الطبق", "src": "added" },
+    { "id": "A2U5-P4", "unit": "A2U5", "en": "Could we have the bill, please?", "ar": "هل يمكننا الحصول على الحساب من فضلك؟", "when_ar": "تطلب الحساب", "src": "added" },
+    { "id": "A2U5-P5", "unit": "A2U5", "en": "That is all, thanks.", "ar": "هذا كل شيء، شكرًا.", "when_ar": "تنهي طلبك", "src": "added" },
+    { "id": "A2U5-P6", "unit": "A2U5", "en": "A table for two, please.", "ar": "طاولة لشخصين من فضلك.", "when_ar": "تطلب طاولة", "src": "added" },
+    { "id": "A2U5-P7", "unit": "A2U5", "en": "What do you recommend?", "ar": "بماذا تنصح؟", "when_ar": "تسأل عن اقتراح", "src": "added" },
+    { "id": "A2U5-P8", "unit": "A2U5", "en": "Is it spicy?", "ar": "هل هو حار؟", "when_ar": "تسأل عن طعم الطبق", "src": "added" },
+    { "id": "A2U5-P9", "unit": "A2U5", "en": "Can I have this as a takeaway?", "ar": "هل يمكنني أخذ هذا طلبًا خارجيًا؟", "when_ar": "تطلب ما تبقى في علبة", "src": "added" },
+    { "id": "A2U5-P10", "unit": "A2U5", "en": "I am allergic to nuts.", "ar": "لديّ حساسية من المكسرات.", "when_ar": "تحذر النادل قبل الطلب", "src": "added" }
+];
+
+export const A2U5_UNIT = {
+    "id": "A2U5",
+    "level": "A2",
+    "title_ar": "المطعم والقهوة",
+    "title_en": "The restaurant and the coffee",
+    "goal_ar": "تطلب طعامًا وشرابًا، وتسأل عما في الطبق، وتنهي الحساب بلغة واضحة.",
+    "book_ref": "",
+    "vocab_ids": A2U5.map((w) => w.id),
+    "sections": [
+        { "id": "A2U5S1", "title_ar": "الطلب من القائمة", "vocab_ids": A2U5.slice(0, 22).map((w) => w.id) },
+        { "id": "A2U5S2", "title_ar": "الحساب والخروج", "vocab_ids": A2U5.slice(22).map((w) => w.id) }
+    ]
+};

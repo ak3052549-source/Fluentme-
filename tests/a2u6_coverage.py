@@ -39,13 +39,28 @@ def said(text, word):
 
 
 words = arr(os.path.join(ROOT, 'src/data/a2u6.ts'))
-dlg = {d['id']: ' '.join(l['en'] for l in d['lines']) for d in arr(os.path.join(ROOT, 'src/data/a2u6dialogues.ts'))}
+def named(path, name):
+    s = open(path, encoding='utf-8').read()
+    i = s.index('export const ' + name)
+    i = s.index('= [', i) + 2
+    d = 0
+    for j in range(i, len(s)):
+        if s[j] == '[':
+            d += 1
+        elif s[j] == ']':
+            d -= 1
+            if d == 0:
+                break
+    return json.loads(s[i:j + 1])
+
+
+dlg = {d['id']: ' '.join(l['en'] for l in d['lines']) for d in named(os.path.join(ROOT, 'src/data/a2u6dialogues.ts'), 'A2U6_DIALOGUES')}
 texts = ['D60', 'D61', 'D62']
 print('words:', len(words), 'texts:', {k: len(v.split()) for k, v in dlg.items()})
 
 bank = set()
 for f in glob.glob(os.path.join(ROOT, 'src/data/*.ts')):
-    if f.endswith('a2u6.ts') or f.endswith('a2u6dialogues.ts'):
+    if f.endswith('a2u6.ts') or f.endswith('a2u6grammar.ts'):
         continue
     try:
         rows = arr(f)

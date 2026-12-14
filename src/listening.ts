@@ -1044,9 +1044,33 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What is included?", options: ["the wifi", "the laundry", "the garage", "the iron"], answer: 0, why: "\"Yes, it is included.\"" },
         { q: "When must the guest cancel to avoid a charge?", options: ["before noon", "before ten", "after noon", "at checkout"], answer: 0, why: "\"tell me before noon, and there is no charge.\"" },
     ],
+    D57: [
+        { q: "What does the customer ask for first?", options: ["a table for two", "the bill", "a coffee", "the menu"], answer: 0, why: "\"A table for two?\" — \"Yes, please.\"" },
+        { q: "What water does the customer want?", options: ["still water in a bottle", "sparkling water in a glass", "two glasses of sparkling water", "no water"], answer: 0, why: "\"Still water, please. A bottle, not a glass.\"" },
+        { q: "What is the soup today?", options: ["tomato soup", "chicken soup", "pasta soup", "no soup"], answer: 0, why: "\"Tomato soup, in a bowl.\"" },
+        { q: "How does the customer want the meat?", options: ["rare", "well done", "fried", "cold"], answer: 0, why: "\"the meat, rare, as a main.\"" },
+        { q: "Why does the friend want the pasta?", options: ["she is vegetarian", "she is hungry", "she does not like soup", "she is in a hurry"], answer: 0, why: "\"My friend is vegetarian, so she wants the pasta.\"" },
+    ],
+    D58: [
+        { q: "What does the customer ask before ordering?", options: ["what the waiter recommends", "the bill", "the tip", "the exit"], answer: 0, why: "\"What do you recommend tonight?\"" },
+        { q: "What is in the sauce?", options: ["no nuts", "nuts and onion", "pepper and nuts", "lemon"], answer: 0, why: "\"No, the sauce has no nuts.\"" },
+        { q: "What is the customer allergic to?", options: ["nuts", "onion", "pepper", "lemon"], answer: 0, why: "\"I am allergic to nuts.\"" },
+        { q: "Which side dish does the customer choose?", options: ["potato", "rice", "salad", "pasta"], answer: 0, why: "\"Potato, please, and the salad with no onion.\"" },
+        { q: "What does the customer want to reserve?", options: ["a table for Friday", "a room for two nights", "a seat outside", "a taxi"], answer: 0, why: "\"could we reserve a table for Friday?\"" },
+    ],
+    D59: [
+        { q: "What is the special today?", options: ["a lemon cake", "tomato soup", "fresh bread", "a snack"], answer: 0, why: "\"The special today is a lemon cake.\"" },
+        { q: "Why does the customer ask about meat and nuts?", options: ["he is vegetarian and allergic to nuts", "he does not like cake", "he wants a big portion", "he is in a hurry"], answer: 0, why: "\"I am vegetarian and allergic to nuts.\"" },
+        { q: "What does the customer ask for with the cake?", options: ["a fork, a knife and a spoon", "a bottle of water", "two plates", "a takeaway box only"], answer: 0, why: "\"can I have a fork, a knife, and a spoon?\"" },
+        { q: "What does the customer ask about the coffee?", options: ["a refill later", "a second cup now", "sugar", "milk"], answer: 0, why: "\"Can I have a refill of the coffee later?\"" },
+        { q: "How much is the bill?", options: ["twelve dollars", "twenty dollars", "ten dollars", "eighteen dollars"], answer: 0, why: "\"Twelve dollars, and the tip is in the bill.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
+    D57: { a: 'أنت', b: 'النادل' },
+    D58: { a: 'أنت', b: 'النادل' },
+    D59: { a: 'أنت', b: 'النادل' },
     D45: { a: 'أنت', b: 'عمر، زميلك الجديد' },
     D48: { a: 'أنت', b: 'الموظف في المتجر' },
     D49: { a: 'أنت', b: 'الموظف في المتجر' },

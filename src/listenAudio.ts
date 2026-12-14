@@ -100,6 +100,9 @@ import D53Src from './assets/listen/D53.mp3';
 import D55Src from './assets/listen/D55.mp3';
 import D54Src from './assets/listen/D54.mp3';
 import D56Src from './assets/listen/D56.mp3';
+import D57Src from './assets/listen/D57.mp3';
+import D58Src from './assets/listen/D58.mp3';
+import D59Src from './assets/listen/D59.mp3';
 import D45Src from './assets/listen/D45.mp3';
 import D46Src from './assets/listen/D46.mp3';
 import D47Src from './assets/listen/D47.mp3';
@@ -109,6 +112,9 @@ import D53Timing from './assets/listen/D53.json';
 import D55Timing from './assets/listen/D55.json';
 import D54Timing from './assets/listen/D54.json';
 import D56Timing from './assets/listen/D56.json';
+import D57Timing from './assets/listen/D57.json';
+import D58Timing from './assets/listen/D58.json';
+import D59Timing from './assets/listen/D59.json';
 import D45Timing from './assets/listen/D45.json';
 import D46Timing from './assets/listen/D46.json';
 import D47Timing from './assets/listen/D47.json';
@@ -167,6 +173,9 @@ export const DLG_AUDIO: Record<string, string> = {
     D55: D55Src,
     D54: D54Src,
     D56: D56Src,
+    D57: D57Src,
+    D58: D58Src,
+    D59: D59Src,
     D45: D45Src,
     D46: D46Src,
     D47: D47Src,
@@ -229,6 +238,9 @@ export const DLG_TIMING: Record<string, { duration: number; lines: { i: number; 
     D45: D45Timing,
     D46: D46Timing,
     D47: D47Timing,
+    D57: D57Timing,
+    D58: D58Timing,
+    D59: D59Timing,
 };
 
 // Byte sizes of the audio files, so the download button can show the size
@@ -287,4 +299,7 @@ export const DLG_BYTES: Record<string, number> = {
     D51: 333784,
     D52: 653105,
     D53: 443080,
+    D57: 768045,
+    D58: 1304077,
+    D59: 724472,
 };
