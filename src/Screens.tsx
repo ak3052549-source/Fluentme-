@@ -147,7 +147,7 @@ export function UnitWords({ unitId, onExit, onDrill }: { unitId: string; onExit:
                                 type="button"
                                 key={r.id}
                                 data-wid={w.id}
-                                className={'fm-wordrow' + (state === 'speaking' ? ' fm-wordrow-on' : '')}
+                                className={'fm-retrow' + (state === 'speaking' ? ' fm-wordrow-on' : '')}
                                 onClick={() => playWord(w.id, w.en)}
                                 aria-label={'اسمع ' + w.en}
                             >
