@@ -40,4 +40,5 @@ export const UNIT_TEXTS: Record<string, string[]> = {
     B1U1: ['D69', 'D70', 'D71'],
     B1U2: ['D72', 'D73', 'D74'],
     B1U3: ['D75', 'D76', 'D77'],
+    B1U4: ['D78', 'D79', 'D80'],
 };

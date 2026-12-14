@@ -1,0 +1,1266 @@
+{
+ "unit": "B1U4",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B1U4-1-slow.mp3",
+   "text": "departure",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-1-natural.mp3",
+   "text": "departure",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-2-slow.mp3",
+   "text": "arrival",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-2-natural.mp3",
+   "text": "arrival",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-3-slow.mp3",
+   "text": "destination",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-3-natural.mp3",
+   "text": "destination",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-4-slow.mp3",
+   "text": "delayed",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-4-natural.mp3",
+   "text": "delayed",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-5-slow.mp3",
+   "text": "take off",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-5-natural.mp3",
+   "text": "take off",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-6-slow.mp3",
+   "text": "passenger",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-6-natural.mp3",
+   "text": "passenger",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-7-slow.mp3",
+   "text": "crew",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-7-natural.mp3",
+   "text": "crew",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-8-slow.mp3",
+   "text": "baggage",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-8-natural.mp3",
+   "text": "baggage",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-9-slow.mp3",
+   "text": "customs",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-9-natural.mp3",
+   "text": "customs",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-10-slow.mp3",
+   "text": "visa",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-10-natural.mp3",
+   "text": "visa",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-11-slow.mp3",
+   "text": "currency",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-11-natural.mp3",
+   "text": "currency",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-12-slow.mp3",
+   "text": "gate",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-12-natural.mp3",
+   "text": "gate",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-13-slow.mp3",
+   "text": "accommodation",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-13-natural.mp3",
+   "text": "accommodation",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-14-slow.mp3",
+   "text": "hostel",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-14-natural.mp3",
+   "text": "hostel",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-15-slow.mp3",
+   "text": "campsite",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-15-natural.mp3",
+   "text": "campsite",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-16-slow.mp3",
+   "text": "resort",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-16-natural.mp3",
+   "text": "resort",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-17-slow.mp3",
+   "text": "seaside",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-17-natural.mp3",
+   "text": "seaside",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-18-slow.mp3",
+   "text": "attraction",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-18-natural.mp3",
+   "text": "attraction",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-19-slow.mp3",
+   "text": "souvenir",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-19-natural.mp3",
+   "text": "souvenir",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-20-slow.mp3",
+   "text": "postcard",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-20-natural.mp3",
+   "text": "postcard",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-21-slow.mp3",
+   "text": "cruise",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-21-natural.mp3",
+   "text": "cruise",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-22-slow.mp3",
+   "text": "harbour",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-22-natural.mp3",
+   "text": "harbour",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-23-slow.mp3",
+   "text": "transfer",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-23-natural.mp3",
+   "text": "transfer",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-24-slow.mp3",
+   "text": "backpack",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-24-natural.mp3",
+   "text": "backpack",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-25-slow.mp3",
+   "text": "deliver",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-25-natural.mp3",
+   "text": "deliver",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-26-slow.mp3",
+   "text": "install",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-26-natural.mp3",
+   "text": "install",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-27-slow.mp3",
+   "text": "replace",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-27-natural.mp3",
+   "text": "replace",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-28-slow.mp3",
+   "text": "mechanic",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-28-natural.mp3",
+   "text": "mechanic",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-29-slow.mp3",
+   "text": "hairdresser",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-29-natural.mp3",
+   "text": "hairdresser",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-30-slow.mp3",
+   "text": "parcel",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-30-natural.mp3",
+   "text": "parcel",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-31-slow.mp3",
+   "text": "envelope",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-31-natural.mp3",
+   "text": "envelope",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-32-slow.mp3",
+   "text": "licence",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-32-natural.mp3",
+   "text": "licence",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-33-slow.mp3",
+   "text": "contract",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-33-natural.mp3",
+   "text": "contract",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-34-slow.mp3",
+   "text": "fee",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-34-natural.mp3",
+   "text": "fee",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-35-slow.mp3",
+   "text": "branch",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-35-natural.mp3",
+   "text": "branch",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U4-36-slow.mp3",
+   "text": "announcement",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U4-36-natural.mp3",
+   "text": "announcement",
+   "voice": "Charon",
+   "speed": "natural"
+  }
+ ],
+ "gloss_clips": [
+  {
+   "file": "public/wordaudio/B1U4G-1-gloss.mp3",
+   "text": "مغادرة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-2-gloss.mp3",
+   "text": "وصول",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-3-gloss.mp3",
+   "text": "وجهة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-4-gloss.mp3",
+   "text": "متأخر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-5-gloss.mp3",
+   "text": "يقلع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-6-gloss.mp3",
+   "text": "مسافر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-7-gloss.mp3",
+   "text": "طاقم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-8-gloss.mp3",
+   "text": "أمتعة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-9-gloss.mp3",
+   "text": "الجمارك",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-10-gloss.mp3",
+   "text": "تأشيرة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-11-gloss.mp3",
+   "text": "عملة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-12-gloss.mp3",
+   "text": "بوابة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-13-gloss.mp3",
+   "text": "إقامة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-14-gloss.mp3",
+   "text": "بيت شباب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-15-gloss.mp3",
+   "text": "مخيّم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-16-gloss.mp3",
+   "text": "منتجع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-17-gloss.mp3",
+   "text": "ساحل البحر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-18-gloss.mp3",
+   "text": "مكان جذب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-19-gloss.mp3",
+   "text": "تذكار",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-20-gloss.mp3",
+   "text": "بطاقة بريدية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-21-gloss.mp3",
+   "text": "رحلة بحرية",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-22-gloss.mp3",
+   "text": "ميناء",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-23-gloss.mp3",
+   "text": "نقل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-24-gloss.mp3",
+   "text": "حقيبة ظهر",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-25-gloss.mp3",
+   "text": "يوصّل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-26-gloss.mp3",
+   "text": "يركّب",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-27-gloss.mp3",
+   "text": "يستبدل",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-28-gloss.mp3",
+   "text": "ميكانيكي",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-29-gloss.mp3",
+   "text": "حلّاق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-30-gloss.mp3",
+   "text": "طرد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-31-gloss.mp3",
+   "text": "ظرف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-32-gloss.mp3",
+   "text": "رخصة",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-33-gloss.mp3",
+   "text": "عقد",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-34-gloss.mp3",
+   "text": "رسم",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-35-gloss.mp3",
+   "text": "فرع",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U4G-36-gloss.mp3",
+   "text": "إعلان",
+   "voice": "Orus"
+  }
+ ],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B1U4S-1-sentence.mp3",
+   "text": "Our departure is at six in the morning.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-2-sentence.mp3",
+   "text": "The arrival time is on the ticket.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-3-sentence.mp3",
+   "text": "My destination is on the booking.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-4-sentence.mp3",
+   "text": "The bus was delayed for an hour.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-5-sentence.mp3",
+   "text": "We take off at four in the afternoon.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-6-sentence.mp3",
+   "text": "The passenger next to me was reading.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-7-sentence.mp3",
+   "text": "The crew were very kind to us.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-8-sentence.mp3",
+   "text": "My baggage is too heavy.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-9-sentence.mp3",
+   "text": "Customs checked my bag twice.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-10-sentence.mp3",
+   "text": "I need a visa for that country.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-11-sentence.mp3",
+   "text": "Where can I change currency?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-12-sentence.mp3",
+   "text": "Which gate does the plane leave from?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-13-sentence.mp3",
+   "text": "The accommodation was clean and cheap.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-14-sentence.mp3",
+   "text": "We stayed in a hostel near the harbour.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-15-sentence.mp3",
+   "text": "The campsite is full in summer.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-16-sentence.mp3",
+   "text": "The resort has a pool and a beach.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-17-sentence.mp3",
+   "text": "We walked along the seaside road.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-18-sentence.mp3",
+   "text": "The old castle is the main attraction.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-19-sentence.mp3",
+   "text": "I bought a souvenir for my sister.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-20-sentence.mp3",
+   "text": "I'll send you a postcard from the coast.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-21-sentence.mp3",
+   "text": "The cruise leaves at nine.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-22-sentence.mp3",
+   "text": "The boats are in the harbour.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-23-sentence.mp3",
+   "text": "The transfer from the airport takes an hour.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-24-sentence.mp3",
+   "text": "My backpack is small, so it goes with me.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-25-sentence.mp3",
+   "text": "Can you deliver it to my house?",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-26-sentence.mp3",
+   "text": "They installed the machine last week.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-27-sentence.mp3",
+   "text": "We have to replace the old shower.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-28-sentence.mp3",
+   "text": "The mechanic is working on my car.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-29-sentence.mp3",
+   "text": "The hairdresser has a space at six.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-30-sentence.mp3",
+   "text": "A parcel came for you this morning.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-31-sentence.mp3",
+   "text": "The key is in the envelope.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-32-sentence.mp3",
+   "text": "You cannot drive without a licence.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-33-sentence.mp3",
+   "text": "I signed the contract for one year.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-34-sentence.mp3",
+   "text": "There is a fee for the extra bag.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-35-sentence.mp3",
+   "text": "The bank has a branch near the harbour.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U4S-36-sentence.mp3",
+   "text": "There was an announcement about the flight.",
+   "voice": "Charon"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "D78",
+   "file": "src/assets/listen/D78.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "Sorry I'm late. Have you been waiting long?"
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "Since seven. I've been watching the departure board."
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "Is the flight delayed?"
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "Twenty minutes, the screen says. The weather is bad."
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "Which gate?"
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "Twelve. There has been no announcement yet."
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "Is the arrival time still the same?"
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "Ten past six. You take off at four, don't you?"
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "If the crew is ready. Where do I show my visa?"
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "At customs, after you land. Not here."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "My baggage is heavy. This backpack can go with me, can't it?"
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "One bag, yes. You've been packing all morning."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "Since five. Is there a bank for currency before security?"
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "After security, and the rate is better there."
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "I hope so. I've been saving for this trip for a year. Is there a branch of my bank at the airport?"
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "One, near the gate. Have you paid the fee for the extra bag?"
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "At check-in. My licence and visa are in the same envelope, so it is quick."
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "Good. And your destination is Faro. Where are you staying?"
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "A guest house near the harbour. The transfer from the airport goes there, and the hostel was full."
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "Have you been there before?"
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "Once, as a child. I don't remember the harbour at all."
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "Then buy a souvenir at the harbour before you go. The shops there are cheap."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "I will. The passenger at the desk has been waiting longer than me."
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "They're boarding. Go on. You'll be in Faro before the cruise leaves, won't you?"
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "Thanks for waiting with me."
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "Text me when you land, will you?"
+    }
+   ]
+  },
+  {
+   "id": "D79",
+   "file": "src/assets/listen/D79.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "Good evening. I've been trying to call since this morning."
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "I'm sorry. The phone has been broken all day."
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "I booked a room with a view of the harbour."
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "You booked a double, didn't you? Room eight, and your baggage is already upstairs."
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "Good. Is breakfast in the fee?"
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "It is, and we deliver it to the room. Guests can also use the campsite behind us."
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "Campsite? I booked accommodation, not a tent."
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "The campsite is separate. Guests use the pool there. The hostel next door sends people too."
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "Is there a resort near the seaside?"
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "Ten minutes on foot. The main attraction is the old castle."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "I've been reading about it. Where can I buy a souvenir?"
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "The shop by the branch of the bank sells them. And the hairdresser is on the same street, if you need one."
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "I do. I have a wedding on Saturday."
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "Then book her early. She is busy all summer."
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "Can I pay by card?"
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "Of course. The machine is new. We installed it last week."
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "And the contract for the room?"
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "One night, and you can extend it. You're staying three nights, aren't you?"
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "If the weather holds. We took off two hours late and the transfer took an hour, so I'm tired."
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "Your arrival was yesterday, wasn't it?"
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "Yesterday morning. Customs kept me two hours and my visa was checked twice. I came in at gate twelve."
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "I'll send someone up for your backpack. Nothing goes missing here."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "Thank you. Is there a mechanic near here? My car is at the garage."
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "Next door. They replaced the shower in room six last week, so they are quick."
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "Good. A parcel came for me, I think."
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "It is behind the desk. The envelope with your key is inside it."
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "And the cruise? Is there a boat tonight?"
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "At nine. The crew take it out from the harbour."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "Then I'll walk. The seaside road is short, isn't it?"
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "Twenty minutes. Take a postcard from the desk, they are free."
+    }
+   ]
+  },
+  {
+   "id": "D80",
+   "file": "src/assets/listen/D80.mp3",
+   "lines": [
+    {
+     "i": 1,
+     "who": "A",
+     "text": "Hello. I've been waiting for a parcel since Monday."
+    },
+    {
+     "i": 2,
+     "who": "B",
+     "text": "It arrived this morning, didn't it? The van was delayed at the depot."
+    },
+    {
+     "i": 3,
+     "who": "A",
+     "text": "The tracking said Friday. I've been checking every day."
+    },
+    {
+     "i": 4,
+     "who": "B",
+     "text": "Not our fault, I'm afraid."
+    },
+    {
+     "i": 5,
+     "who": "A",
+     "text": "The envelope is torn."
+    },
+    {
+     "i": 6,
+     "who": "B",
+     "text": "The envelope, or what is inside it?"
+    },
+    {
+     "i": 7,
+     "who": "A",
+     "text": "The envelope. The parcel itself is fine, and my visa was in there too."
+    },
+    {
+     "i": 8,
+     "who": "B",
+     "text": "Good. Now, about your car. The mechanic has been working on it since nine."
+    },
+    {
+     "i": 9,
+     "who": "A",
+     "text": "What is wrong with it?"
+    },
+    {
+     "i": 10,
+     "who": "B",
+     "text": "The brakes. We have to replace two parts, and we install them this afternoon."
+    },
+    {
+     "i": 11,
+     "who": "A",
+     "text": "How long will that take? I've been without a car all week."
+    },
+    {
+     "i": 12,
+     "who": "B",
+     "text": "Until four. You'll need a taxi, won't you?"
+    },
+    {
+     "i": 13,
+     "who": "A",
+     "text": "I'll take the bus from the stop on the corner. The passenger next to me on the flight said it goes near the harbour. Is the branch on the corner still open?"
+    },
+    {
+     "i": 14,
+     "who": "B",
+     "text": "It closes at five. There is a fee for the delivery, by the way."
+    },
+    {
+     "i": 15,
+     "who": "A",
+     "text": "How much? I have no local currency."
+    },
+    {
+     "i": 16,
+     "who": "B",
+     "text": "Ten euros. You can pay by card, can't you?"
+    },
+    {
+     "i": 17,
+     "who": "A",
+     "text": "I can. My accommodation is near the harbour, so I'll walk back."
+    },
+    {
+     "i": 18,
+     "who": "B",
+     "text": "The seaside road is quicker. The cruise bus stops there."
+    },
+    {
+     "i": 19,
+     "who": "A",
+     "text": "My friend is at the campsite tonight, so I'm going to meet her."
+    },
+    {
+     "i": 20,
+     "who": "B",
+     "text": "Then take the coast road. The attraction is on the way, and the old resort too."
+    },
+    {
+     "i": 21,
+     "who": "A",
+     "text": "I've been meaning to see it. Is the hostel near it?"
+    },
+    {
+     "i": 22,
+     "who": "B",
+     "text": "Beside the souvenir shop. And the hairdresser is two doors down, if you need one before Saturday."
+    },
+    {
+     "i": 23,
+     "who": "A",
+     "text": "I do, and she's been calling me all morning, hasn't she?"
+    },
+    {
+     "i": 24,
+     "who": "B",
+     "text": "Twice. Two of the mechanics will drive the car over at five."
+    },
+    {
+     "i": 25,
+     "who": "A",
+     "text": "To the guest house? That would help. Can you deliver it there?"
+    },
+    {
+     "i": 26,
+     "who": "B",
+     "text": "We can. The destination on the delivery note is the guest house, so it goes straight there."
+    },
+    {
+     "i": 27,
+     "who": "A",
+     "text": "Good."
+    },
+    {
+     "i": 28,
+     "who": "B",
+     "text": "But we need your licence first. We can't release the car without it."
+    },
+    {
+     "i": 29,
+     "who": "A",
+     "text": "Here it is. I'll send a postcard from the harbour before I go."
+    },
+    {
+     "i": 30,
+     "who": "B",
+     "text": "Good. What about the departure time for your flight?"
+    },
+    {
+     "i": 31,
+     "who": "A",
+     "text": "Two hours earlier than I booked. There was an announcement this morning, and my baggage is still at the guest house."
+    },
+    {
+     "i": 32,
+     "who": "B",
+     "text": "Then you have to pack. Sign the contract and it is done."
+    },
+    {
+     "i": 33,
+     "who": "A",
+     "text": "The take off is at four, so I have time."
+    }
+   ]
+  }
+ ]
+}

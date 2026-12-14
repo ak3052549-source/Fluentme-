@@ -1,0 +1,248 @@
+# B1U4 clip list
+
+## words, slow then natural (voice Charon), 72 files
+public/wordaudio/B1U4-1-slow.mp3	departure
+public/wordaudio/B1U4-1-natural.mp3	departure
+public/wordaudio/B1U4-2-slow.mp3	arrival
+public/wordaudio/B1U4-2-natural.mp3	arrival
+public/wordaudio/B1U4-3-slow.mp3	destination
+public/wordaudio/B1U4-3-natural.mp3	destination
+public/wordaudio/B1U4-4-slow.mp3	delayed
+public/wordaudio/B1U4-4-natural.mp3	delayed
+public/wordaudio/B1U4-5-slow.mp3	take off
+public/wordaudio/B1U4-5-natural.mp3	take off
+public/wordaudio/B1U4-6-slow.mp3	passenger
+public/wordaudio/B1U4-6-natural.mp3	passenger
+public/wordaudio/B1U4-7-slow.mp3	crew
+public/wordaudio/B1U4-7-natural.mp3	crew
+public/wordaudio/B1U4-8-slow.mp3	baggage
+public/wordaudio/B1U4-8-natural.mp3	baggage
+public/wordaudio/B1U4-9-slow.mp3	customs
+public/wordaudio/B1U4-9-natural.mp3	customs
+public/wordaudio/B1U4-10-slow.mp3	visa
+public/wordaudio/B1U4-10-natural.mp3	visa
+public/wordaudio/B1U4-11-slow.mp3	currency
+public/wordaudio/B1U4-11-natural.mp3	currency
+public/wordaudio/B1U4-12-slow.mp3	gate
+public/wordaudio/B1U4-12-natural.mp3	gate
+public/wordaudio/B1U4-13-slow.mp3	accommodation
+public/wordaudio/B1U4-13-natural.mp3	accommodation
+public/wordaudio/B1U4-14-slow.mp3	hostel
+public/wordaudio/B1U4-14-natural.mp3	hostel
+public/wordaudio/B1U4-15-slow.mp3	campsite
+public/wordaudio/B1U4-15-natural.mp3	campsite
+public/wordaudio/B1U4-16-slow.mp3	resort
+public/wordaudio/B1U4-16-natural.mp3	resort
+public/wordaudio/B1U4-17-slow.mp3	seaside
+public/wordaudio/B1U4-17-natural.mp3	seaside
+public/wordaudio/B1U4-18-slow.mp3	attraction
+public/wordaudio/B1U4-18-natural.mp3	attraction
+public/wordaudio/B1U4-19-slow.mp3	souvenir
+public/wordaudio/B1U4-19-natural.mp3	souvenir
+public/wordaudio/B1U4-20-slow.mp3	postcard
+public/wordaudio/B1U4-20-natural.mp3	postcard
+public/wordaudio/B1U4-21-slow.mp3	cruise
+public/wordaudio/B1U4-21-natural.mp3	cruise
+public/wordaudio/B1U4-22-slow.mp3	harbour
+public/wordaudio/B1U4-22-natural.mp3	harbour
+public/wordaudio/B1U4-23-slow.mp3	transfer
+public/wordaudio/B1U4-23-natural.mp3	transfer
+public/wordaudio/B1U4-24-slow.mp3	backpack
+public/wordaudio/B1U4-24-natural.mp3	backpack
+public/wordaudio/B1U4-25-slow.mp3	deliver
+public/wordaudio/B1U4-25-natural.mp3	deliver
+public/wordaudio/B1U4-26-slow.mp3	install
+public/wordaudio/B1U4-26-natural.mp3	install
+public/wordaudio/B1U4-27-slow.mp3	replace
+public/wordaudio/B1U4-27-natural.mp3	replace
+public/wordaudio/B1U4-28-slow.mp3	mechanic
+public/wordaudio/B1U4-28-natural.mp3	mechanic
+public/wordaudio/B1U4-29-slow.mp3	hairdresser
+public/wordaudio/B1U4-29-natural.mp3	hairdresser
+public/wordaudio/B1U4-30-slow.mp3	parcel
+public/wordaudio/B1U4-30-natural.mp3	parcel
+public/wordaudio/B1U4-31-slow.mp3	envelope
+public/wordaudio/B1U4-31-natural.mp3	envelope
+public/wordaudio/B1U4-32-slow.mp3	licence
+public/wordaudio/B1U4-32-natural.mp3	licence
+public/wordaudio/B1U4-33-slow.mp3	contract
+public/wordaudio/B1U4-33-natural.mp3	contract
+public/wordaudio/B1U4-34-slow.mp3	fee
+public/wordaudio/B1U4-34-natural.mp3	fee
+public/wordaudio/B1U4-35-slow.mp3	branch
+public/wordaudio/B1U4-35-natural.mp3	branch
+public/wordaudio/B1U4-36-slow.mp3	announcement
+public/wordaudio/B1U4-36-natural.mp3	announcement
+
+## glosses (voice Orus), 36
+public/wordaudio/B1U4G-1-gloss.mp3	مغادرة
+public/wordaudio/B1U4G-2-gloss.mp3	وصول
+public/wordaudio/B1U4G-3-gloss.mp3	وجهة
+public/wordaudio/B1U4G-4-gloss.mp3	متأخر
+public/wordaudio/B1U4G-5-gloss.mp3	يقلع
+public/wordaudio/B1U4G-6-gloss.mp3	مسافر
+public/wordaudio/B1U4G-7-gloss.mp3	طاقم
+public/wordaudio/B1U4G-8-gloss.mp3	أمتعة
+public/wordaudio/B1U4G-9-gloss.mp3	الجمارك
+public/wordaudio/B1U4G-10-gloss.mp3	تأشيرة
+public/wordaudio/B1U4G-11-gloss.mp3	عملة
+public/wordaudio/B1U4G-12-gloss.mp3	بوابة
+public/wordaudio/B1U4G-13-gloss.mp3	إقامة
+public/wordaudio/B1U4G-14-gloss.mp3	بيت شباب
+public/wordaudio/B1U4G-15-gloss.mp3	مخيّم
+public/wordaudio/B1U4G-16-gloss.mp3	منتجع
+public/wordaudio/B1U4G-17-gloss.mp3	ساحل البحر
+public/wordaudio/B1U4G-18-gloss.mp3	مكان جذب
+public/wordaudio/B1U4G-19-gloss.mp3	تذكار
+public/wordaudio/B1U4G-20-gloss.mp3	بطاقة بريدية
+public/wordaudio/B1U4G-21-gloss.mp3	رحلة بحرية
+public/wordaudio/B1U4G-22-gloss.mp3	ميناء
+public/wordaudio/B1U4G-23-gloss.mp3	نقل
+public/wordaudio/B1U4G-24-gloss.mp3	حقيبة ظهر
+public/wordaudio/B1U4G-25-gloss.mp3	يوصّل
+public/wordaudio/B1U4G-26-gloss.mp3	يركّب
+public/wordaudio/B1U4G-27-gloss.mp3	يستبدل
+public/wordaudio/B1U4G-28-gloss.mp3	ميكانيكي
+public/wordaudio/B1U4G-29-gloss.mp3	حلّاق
+public/wordaudio/B1U4G-30-gloss.mp3	طرد
+public/wordaudio/B1U4G-31-gloss.mp3	ظرف
+public/wordaudio/B1U4G-32-gloss.mp3	رخصة
+public/wordaudio/B1U4G-33-gloss.mp3	عقد
+public/wordaudio/B1U4G-34-gloss.mp3	رسم
+public/wordaudio/B1U4G-35-gloss.mp3	فرع
+public/wordaudio/B1U4G-36-gloss.mp3	إعلان
+
+## example sentences (voice Charon), 36
+public/wordaudio/B1U4S-1-sentence.mp3	Our departure is at six in the morning.
+public/wordaudio/B1U4S-2-sentence.mp3	The arrival time is on the ticket.
+public/wordaudio/B1U4S-3-sentence.mp3	My destination is on the booking.
+public/wordaudio/B1U4S-4-sentence.mp3	The bus was delayed for an hour.
+public/wordaudio/B1U4S-5-sentence.mp3	We take off at four in the afternoon.
+public/wordaudio/B1U4S-6-sentence.mp3	The passenger next to me was reading.
+public/wordaudio/B1U4S-7-sentence.mp3	The crew were very kind to us.
+public/wordaudio/B1U4S-8-sentence.mp3	My baggage is too heavy.
+public/wordaudio/B1U4S-9-sentence.mp3	Customs checked my bag twice.
+public/wordaudio/B1U4S-10-sentence.mp3	I need a visa for that country.
+public/wordaudio/B1U4S-11-sentence.mp3	Where can I change currency?
+public/wordaudio/B1U4S-12-sentence.mp3	Which gate does the plane leave from?
+public/wordaudio/B1U4S-13-sentence.mp3	The accommodation was clean and cheap.
+public/wordaudio/B1U4S-14-sentence.mp3	We stayed in a hostel near the harbour.
+public/wordaudio/B1U4S-15-sentence.mp3	The campsite is full in summer.
+public/wordaudio/B1U4S-16-sentence.mp3	The resort has a pool and a beach.
+public/wordaudio/B1U4S-17-sentence.mp3	We walked along the seaside road.
+public/wordaudio/B1U4S-18-sentence.mp3	The old castle is the main attraction.
+public/wordaudio/B1U4S-19-sentence.mp3	I bought a souvenir for my sister.
+public/wordaudio/B1U4S-20-sentence.mp3	I'll send you a postcard from the coast.
+public/wordaudio/B1U4S-21-sentence.mp3	The cruise leaves at nine.
+public/wordaudio/B1U4S-22-sentence.mp3	The boats are in the harbour.
+public/wordaudio/B1U4S-23-sentence.mp3	The transfer from the airport takes an hour.
+public/wordaudio/B1U4S-24-sentence.mp3	My backpack is small, so it goes with me.
+public/wordaudio/B1U4S-25-sentence.mp3	Can you deliver it to my house?
+public/wordaudio/B1U4S-26-sentence.mp3	They installed the machine last week.
+public/wordaudio/B1U4S-27-sentence.mp3	We have to replace the old shower.
+public/wordaudio/B1U4S-28-sentence.mp3	The mechanic is working on my car.
+public/wordaudio/B1U4S-29-sentence.mp3	The hairdresser has a space at six.
+public/wordaudio/B1U4S-30-sentence.mp3	A parcel came for you this morning.
+public/wordaudio/B1U4S-31-sentence.mp3	The key is in the envelope.
+public/wordaudio/B1U4S-32-sentence.mp3	You cannot drive without a licence.
+public/wordaudio/B1U4S-33-sentence.mp3	I signed the contract for one year.
+public/wordaudio/B1U4S-34-sentence.mp3	There is a fee for the extra bag.
+public/wordaudio/B1U4S-35-sentence.mp3	The bank has a branch near the harbour.
+public/wordaudio/B1U4S-36-sentence.mp3	There was an announcement about the flight.
+
+## dialogues (two voices, one file each)
+
+### D78 — 26 lines
+A: Sorry I'm late. Have you been waiting long?
+B: Since seven. I've been watching the departure board.
+A: Is the flight delayed?
+B: Twenty minutes, the screen says. The weather is bad.
+A: Which gate?
+B: Twelve. There has been no announcement yet.
+A: Is the arrival time still the same?
+B: Ten past six. You take off at four, don't you?
+A: If the crew is ready. Where do I show my visa?
+B: At customs, after you land. Not here.
+A: My baggage is heavy. This backpack can go with me, can't it?
+B: One bag, yes. You've been packing all morning.
+A: Since five. Is there a bank for currency before security?
+B: After security, and the rate is better there.
+A: I hope so. I've been saving for this trip for a year. Is there a branch of my bank at the airport?
+B: One, near the gate. Have you paid the fee for the extra bag?
+A: At check-in. My licence and visa are in the same envelope, so it is quick.
+B: Good. And your destination is Faro. Where are you staying?
+A: A guest house near the harbour. The transfer from the airport goes there, and the hostel was full.
+B: Have you been there before?
+A: Once, as a child. I don't remember the harbour at all.
+B: Then buy a souvenir at the harbour before you go. The shops there are cheap.
+A: I will. The passenger at the desk has been waiting longer than me.
+B: They're boarding. Go on. You'll be in Faro before the cruise leaves, won't you?
+A: Thanks for waiting with me.
+B: Text me when you land, will you?
+
+### D79 — 30 lines
+A: Good evening. I've been trying to call since this morning.
+B: I'm sorry. The phone has been broken all day.
+A: I booked a room with a view of the harbour.
+B: You booked a double, didn't you? Room eight, and your baggage is already upstairs.
+A: Good. Is breakfast in the fee?
+B: It is, and we deliver it to the room. Guests can also use the campsite behind us.
+A: Campsite? I booked accommodation, not a tent.
+B: The campsite is separate. Guests use the pool there. The hostel next door sends people too.
+A: Is there a resort near the seaside?
+B: Ten minutes on foot. The main attraction is the old castle.
+A: I've been reading about it. Where can I buy a souvenir?
+B: The shop by the branch of the bank sells them. And the hairdresser is on the same street, if you need one.
+A: I do. I have a wedding on Saturday.
+B: Then book her early. She is busy all summer.
+A: Can I pay by card?
+B: Of course. The machine is new. We installed it last week.
+A: And the contract for the room?
+B: One night, and you can extend it. You're staying three nights, aren't you?
+A: If the weather holds. We took off two hours late and the transfer took an hour, so I'm tired.
+B: Your arrival was yesterday, wasn't it?
+A: Yesterday morning. Customs kept me two hours and my visa was checked twice. I came in at gate twelve.
+B: I'll send someone up for your backpack. Nothing goes missing here.
+A: Thank you. Is there a mechanic near here? My car is at the garage.
+B: Next door. They replaced the shower in room six last week, so they are quick.
+A: Good. A parcel came for me, I think.
+B: It is behind the desk. The envelope with your key is inside it.
+A: And the cruise? Is there a boat tonight?
+B: At nine. The crew take it out from the harbour.
+A: Then I'll walk. The seaside road is short, isn't it?
+B: Twenty minutes. Take a postcard from the desk, they are free.
+
+### D80 — 33 lines
+A: Hello. I've been waiting for a parcel since Monday.
+B: It arrived this morning, didn't it? The van was delayed at the depot.
+A: The tracking said Friday. I've been checking every day.
+B: Not our fault, I'm afraid.
+A: The envelope is torn.
+B: The envelope, or what is inside it?
+A: The envelope. The parcel itself is fine, and my visa was in there too.
+B: Good. Now, about your car. The mechanic has been working on it since nine.
+A: What is wrong with it?
+B: The brakes. We have to replace two parts, and we install them this afternoon.
+A: How long will that take? I've been without a car all week.
+B: Until four. You'll need a taxi, won't you?
+A: I'll take the bus from the stop on the corner. The passenger next to me on the flight said it goes near the harbour. Is the branch on the corner still open?
+B: It closes at five. There is a fee for the delivery, by the way.
+A: How much? I have no local currency.
+B: Ten euros. You can pay by card, can't you?
+A: I can. My accommodation is near the harbour, so I'll walk back.
+B: The seaside road is quicker. The cruise bus stops there.
+A: My friend is at the campsite tonight, so I'm going to meet her.
+B: Then take the coast road. The attraction is on the way, and the old resort too.
+A: I've been meaning to see it. Is the hostel near it?
+B: Beside the souvenir shop. And the hairdresser is two doors down, if you need one before Saturday.
+A: I do, and she's been calling me all morning, hasn't she?
+B: Twice. Two of the mechanics will drive the car over at five.
+A: To the guest house? That would help. Can you deliver it there?
+B: We can. The destination on the delivery note is the guest house, so it goes straight there.
+A: Good.
+B: But we need your licence first. We can't release the car without it.
+A: Here it is. I'll send a postcard from the harbour before I go.
+B: Good. What about the departure time for your flight?
+A: Two hours earlier than I booked. There was an announcement this morning, and my baggage is still at the guest house.
+B: Then you have to pack. Sign the contract and it is done.
+A: The take off is at four, so I have time.

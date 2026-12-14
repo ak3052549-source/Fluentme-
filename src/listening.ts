@@ -1176,6 +1176,24 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does he do every Sunday?", options: ["he writes a short report", "he pays the rent", "he pays tax", "he closes the shop"], answer: 0, why: "\"I write a short report every Sunday.\"" },
         { q: "When does he pay the rent?", options: ["on the first day of the month", "at the end of the month", "twice a year", "every Sunday"], answer: 0, why: "\"I pay the rent on the first day of the month.\"" },
     ],
+    D79: [
+        { q: "Which room is the traveller in?", options: ["eight", "six", "twelve", "three"], answer: 0, why: "\"Room eight, and your baggage is already upstairs.\"" },
+        { q: "What is included in the fee?", options: ["breakfast", "the cruise", "the car", "the hairdresser"], answer: 0, why: "\"Is breakfast in the fee?\" \"It is.\"" },
+        { q: "When is the wedding?", options: ["on Saturday", "on Sunday", "on Monday", "next month"], answer: 0, why: "\"I have a wedding on Saturday.\"" },
+        { q: "What time does the boat leave?", options: ["nine", "eight", "ten", "seven"], answer: 0, why: "\"At nine. The crew take it out from the harbour.\"" },
+    ],
+    D80: [
+        { q: "When did the parcel arrive?", options: ["this morning", "on Friday", "on Monday", "last week"], answer: 0, why: "\"It arrived this morning, didn't it?\"" },
+        { q: "What is wrong with the car?", options: ["the brakes", "the engine", "the lights", "the tyres"], answer: 0, why: "\"The brakes. We have to replace two parts.\"" },
+        { q: "What does the assistant need before releasing the car?", options: ["the licence", "the envelope", "the contract", "the fee"], answer: 0, why: "\"We can't release the car without it.\"" },
+        { q: "Why is the flight earlier than booked?", options: ["there was an announcement", "the weather changed", "the gate changed", "the crew called"], answer: 0, why: "\"There was an announcement this morning.\"" },
+    ],
+    D78: [
+        { q: "How long has the second speaker been waiting?", options: ["since seven", "since five", "since six", "for twenty minutes"], answer: 0, why: "\"Since seven. I've been watching the departure board.\"" },
+        { q: "Which gate does the flight leave from?", options: ["twelve", "two", "ten", "twenty"], answer: 0, why: "\"Which gate?\" \"Twelve.\"" },
+        { q: "Where does the traveller show his visa?", options: ["at customs, after he lands", "at the gate", "at the bank", "in the shop"], answer: 0, why: "\"At customs, after you land. Not here.\"" },
+        { q: "What does the second speaker tell him to buy at the harbour?", options: ["a souvenir", "a postcard", "a ticket", "a backpack"], answer: 0, why: "\"Then buy a souvenir at the harbour before you go.\"" },
+    ],
     D77: [
         { q: "What is the second speaker's profession?", options: ["a journalist", "a lawyer", "a designer", "an engineer"], answer: 0, why: "\"I am a journalist.\"" },
         { q: "How long did he work for the small paper?", options: ["six years", "two years", "six months", "sixteen years"], answer: 0, why: "\"I worked for a small paper for six years.\"" },
@@ -1262,4 +1280,7 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?
     D75: { a: 'أنت', b: 'صديقك' },
     D76: { a: 'أنت', b: 'صاحب الدكان' },
     D77: { a: 'أنت', b: 'المسؤول في المكتب' },
+    D78: { a: 'أنت', b: 'صديقك' },
+    D79: { a: 'أنت', b: 'صاحبة بيت الضيافة' },
+    D80: { a: 'أنت', b: 'عامل الورشة' },
 };

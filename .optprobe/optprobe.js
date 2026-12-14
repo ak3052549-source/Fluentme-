@@ -29046,6 +29046,1265 @@ var B1U3_DIALOGUES = [
 		]
 	}
 ];
+// src/data/b1u4.ts
+var B1U4 = [
+	{
+		"id": "B1U4-1",
+		"unit": "B1U4",
+		"en": "departure",
+		"ar": "مغادرة",
+		"pos": "اسم",
+		"ex_en": "Our departure is at six in the morning.",
+		"ex_ar": "موعد مغادرتنا في السادسة صباحًا.",
+		"text": "D78",
+		"group": "المطار والرحلة",
+		"src": "added",
+		"section": "B1U4S1"
+	},
+	{
+		"id": "B1U4-2",
+		"unit": "B1U4",
+		"en": "arrival",
+		"ar": "وصول",
+		"pos": "اسم",
+		"ex_en": "The arrival time is on the ticket.",
+		"ex_ar": "موعد الوصول مكتوب على التذكرة.",
+		"text": "D78",
+		"group": "المطار والرحلة",
+		"src": "added",
+		"section": "B1U4S1"
+	},
+	{
+		"id": "B1U4-3",
+		"unit": "B1U4",
+		"en": "destination",
+		"ar": "وجهة",
+		"pos": "اسم",
+		"ex_en": "My destination is on the booking.",
+		"ex_ar": "الوجهة مكتوبة في الحجز.",
+		"text": "D78",
+		"group": "المطار والرحلة",
+		"src": "added",
+		"section": "B1U4S1"
+	},
+	{
+		"id": "B1U4-4",
+		"unit": "B1U4",
+		"en": "delayed",
+		"ar": "متأخر",
+		"pos": "صفة",
+		"ex_en": "The bus was delayed for an hour.",
+		"ex_ar": "تأخر الأتوبيس ساعة.",
+		"text": "D78",
+		"group": "المطار والرحلة",
+		"src": "added",
+		"section": "B1U4S1"
+	},
+	{
+		"id": "B1U4-5",
+		"unit": "B1U4",
+		"en": "take off",
+		"ar": "يقلع",
+		"pos": "فعل مركب",
+		"ex_en": "We take off at four in the afternoon.",
+		"ex_ar": "نقلع في الرابعة بعد الظهر.",
+		"text": "D78",
+		"group": "المطار والرحلة",
+		"src": "added",
+		"section": "B1U4S1"
+	},
+	{
+		"id": "B1U4-6",
+		"unit": "B1U4",
+		"en": "passenger",
+		"ar": "مسافر",
+		"pos": "اسم",
+		"ex_en": "The passenger next to me was reading.",
+		"ex_ar": "المسافر الذي بجانبي كان يقرأ.",
+		"text": "D78",
+		"group": "المطار والرحلة",
+		"src": "added",
+		"section": "B1U4S1"
+	},
+	{
+		"id": "B1U4-7",
+		"unit": "B1U4",
+		"en": "crew",
+		"ar": "طاقم",
+		"pos": "اسم",
+		"ex_en": "The crew were very kind to us.",
+		"ex_ar": "كان الطاقم لطيفًا جدًا معنا.",
+		"text": "D79",
+		"group": "المطار والرحلة",
+		"src": "added",
+		"section": "B1U4S1"
+	},
+	{
+		"id": "B1U4-8",
+		"unit": "B1U4",
+		"en": "baggage",
+		"ar": "أمتعة",
+		"pos": "اسم",
+		"ex_en": "My baggage is too heavy.",
+		"ex_ar": "أمتعتي ثقيلة جدًا.",
+		"text": "D78",
+		"group": "المطار والرحلة",
+		"src": "added",
+		"section": "B1U4S1"
+	},
+	{
+		"id": "B1U4-9",
+		"unit": "B1U4",
+		"en": "customs",
+		"ar": "الجمارك",
+		"pos": "اسم",
+		"ex_en": "Customs checked my bag twice.",
+		"ex_ar": "فحصت الجمارك حقيبتي مرتين.",
+		"text": "D78",
+		"group": "المطار والرحلة",
+		"src": "added",
+		"section": "B1U4S1"
+	},
+	{
+		"id": "B1U4-10",
+		"unit": "B1U4",
+		"en": "visa",
+		"ar": "تأشيرة",
+		"pos": "اسم",
+		"ex_en": "I need a visa for that country.",
+		"ex_ar": "أحتاج تأشيرة لهذا البلد.",
+		"text": "D78",
+		"group": "المطار والرحلة",
+		"src": "added",
+		"section": "B1U4S1"
+	},
+	{
+		"id": "B1U4-11",
+		"unit": "B1U4",
+		"en": "currency",
+		"ar": "عملة",
+		"pos": "اسم",
+		"ex_en": "Where can I change currency?",
+		"ex_ar": "أين أستطيع تغيير العملة؟",
+		"text": "D78",
+		"group": "المطار والرحلة",
+		"src": "added",
+		"section": "B1U4S1"
+	},
+	{
+		"id": "B1U4-12",
+		"unit": "B1U4",
+		"en": "gate",
+		"ar": "بوابة",
+		"pos": "اسم",
+		"ex_en": "Which gate does the plane leave from?",
+		"ex_ar": "من أي بوابة تقلع الطائرة؟",
+		"text": "D78",
+		"group": "المطار والرحلة",
+		"src": "added",
+		"section": "B1U4S1"
+	},
+	{
+		"id": "B1U4-13",
+		"unit": "B1U4",
+		"en": "accommodation",
+		"ar": "إقامة",
+		"pos": "اسم",
+		"ex_en": "The accommodation was clean and cheap.",
+		"ex_ar": "كان مكان الإقامة نظيفًا ورخيصًا.",
+		"text": "D79",
+		"group": "الإقامة والأماكن",
+		"src": "added",
+		"section": "B1U4S2"
+	},
+	{
+		"id": "B1U4-14",
+		"unit": "B1U4",
+		"en": "hostel",
+		"ar": "بيت شباب",
+		"pos": "اسم",
+		"ex_en": "We stayed in a hostel near the harbour.",
+		"ex_ar": "سكنّا في بيت شباب قريب من الميناء.",
+		"text": "D78",
+		"group": "الإقامة والأماكن",
+		"src": "added",
+		"section": "B1U4S2"
+	},
+	{
+		"id": "B1U4-15",
+		"unit": "B1U4",
+		"en": "campsite",
+		"ar": "مخيّم",
+		"pos": "اسم",
+		"ex_en": "The campsite is full in summer.",
+		"ex_ar": "المخيّم ممتلئ في الصيف.",
+		"text": "D79",
+		"group": "الإقامة والأماكن",
+		"src": "added",
+		"section": "B1U4S2"
+	},
+	{
+		"id": "B1U4-16",
+		"unit": "B1U4",
+		"en": "resort",
+		"ar": "منتجع",
+		"pos": "اسم",
+		"ex_en": "The resort has a pool and a beach.",
+		"ex_ar": "المنتجع فيه مسبح وشاطئ.",
+		"text": "D79",
+		"group": "الإقامة والأماكن",
+		"src": "added",
+		"section": "B1U4S2"
+	},
+	{
+		"id": "B1U4-17",
+		"unit": "B1U4",
+		"en": "seaside",
+		"ar": "ساحل البحر",
+		"pos": "اسم",
+		"ex_en": "We walked along the seaside road.",
+		"ex_ar": "مشينا على طريق الساحل.",
+		"text": "D79",
+		"group": "الإقامة والأماكن",
+		"src": "added",
+		"section": "B1U4S2"
+	},
+	{
+		"id": "B1U4-18",
+		"unit": "B1U4",
+		"en": "attraction",
+		"ar": "مكان جذب",
+		"pos": "اسم",
+		"ex_en": "The old castle is the main attraction.",
+		"ex_ar": "القلعة القديمة هي مكان الجذب الرئيسي.",
+		"text": "D79",
+		"group": "الإقامة والأماكن",
+		"src": "added",
+		"section": "B1U4S2"
+	},
+	{
+		"id": "B1U4-19",
+		"unit": "B1U4",
+		"en": "souvenir",
+		"ar": "تذكار",
+		"pos": "اسم",
+		"ex_en": "I bought a souvenir for my sister.",
+		"ex_ar": "اشتريت تذكارًا لأختي.",
+		"text": "D78",
+		"group": "الإقامة والأماكن",
+		"src": "added",
+		"section": "B1U4S2"
+	},
+	{
+		"id": "B1U4-20",
+		"unit": "B1U4",
+		"en": "postcard",
+		"ar": "بطاقة بريدية",
+		"pos": "اسم",
+		"ex_en": "I'll send you a postcard from the coast.",
+		"ex_ar": "سأرسل لك بطاقة بريدية من الساحل.",
+		"text": "D79",
+		"group": "الإقامة والأماكن",
+		"src": "added",
+		"section": "B1U4S2"
+	},
+	{
+		"id": "B1U4-21",
+		"unit": "B1U4",
+		"en": "cruise",
+		"ar": "رحلة بحرية",
+		"pos": "اسم",
+		"ex_en": "The cruise leaves at nine.",
+		"ex_ar": "تبدأ الرحلة البحرية في التاسعة.",
+		"text": "D78",
+		"group": "الإقامة والأماكن",
+		"src": "added",
+		"section": "B1U4S2"
+	},
+	{
+		"id": "B1U4-22",
+		"unit": "B1U4",
+		"en": "harbour",
+		"ar": "ميناء",
+		"pos": "اسم",
+		"ex_en": "The boats are in the harbour.",
+		"ex_ar": "القوارب في الميناء.",
+		"text": "D78",
+		"group": "الإقامة والأماكن",
+		"src": "added",
+		"section": "B1U4S2"
+	},
+	{
+		"id": "B1U4-23",
+		"unit": "B1U4",
+		"en": "transfer",
+		"ar": "نقل",
+		"pos": "اسم",
+		"ex_en": "The transfer from the airport takes an hour.",
+		"ex_ar": "النقل من المطار يستغرق ساعة.",
+		"text": "D78",
+		"group": "الإقامة والأماكن",
+		"src": "added",
+		"section": "B1U4S2"
+	},
+	{
+		"id": "B1U4-24",
+		"unit": "B1U4",
+		"en": "backpack",
+		"ar": "حقيبة ظهر",
+		"pos": "اسم",
+		"ex_en": "My backpack is small, so it goes with me.",
+		"ex_ar": "حقيبة ظهري صغيرة، لذلك تصعد معي.",
+		"text": "D78",
+		"group": "الإقامة والأماكن",
+		"src": "added",
+		"section": "B1U4S2"
+	},
+	{
+		"id": "B1U4-25",
+		"unit": "B1U4",
+		"en": "deliver",
+		"ar": "يوصّل",
+		"pos": "فعل",
+		"ex_en": "Can you deliver it to my house?",
+		"ex_ar": "هل يمكنك توصيله إلى بيتي؟",
+		"text": "D79",
+		"group": "الخدمات والورق",
+		"src": "added",
+		"section": "B1U4S3"
+	},
+	{
+		"id": "B1U4-26",
+		"unit": "B1U4",
+		"en": "install",
+		"ar": "يركّب",
+		"pos": "فعل",
+		"ex_en": "They installed the machine last week.",
+		"ex_ar": "ركّبوا الجهاز الأسبوع الماضي.",
+		"text": "D79",
+		"group": "الخدمات والورق",
+		"src": "added",
+		"section": "B1U4S3"
+	},
+	{
+		"id": "B1U4-27",
+		"unit": "B1U4",
+		"en": "replace",
+		"ar": "يستبدل",
+		"pos": "فعل",
+		"ex_en": "We have to replace the old shower.",
+		"ex_ar": "علينا استبدال الدش القديم.",
+		"text": "D80",
+		"group": "الخدمات والورق",
+		"src": "added",
+		"section": "B1U4S3"
+	},
+	{
+		"id": "B1U4-28",
+		"unit": "B1U4",
+		"en": "mechanic",
+		"ar": "ميكانيكي",
+		"pos": "اسم",
+		"ex_en": "The mechanic is working on my car.",
+		"ex_ar": "الميكانيكي يعمل على سيارتي.",
+		"text": "D80",
+		"group": "الخدمات والورق",
+		"src": "added",
+		"section": "B1U4S3"
+	},
+	{
+		"id": "B1U4-29",
+		"unit": "B1U4",
+		"en": "hairdresser",
+		"ar": "حلّاق",
+		"pos": "اسم",
+		"ex_en": "The hairdresser has a space at six.",
+		"ex_ar": "عند الحلّاق موعد في السادسة.",
+		"text": "D79",
+		"group": "الخدمات والورق",
+		"src": "added",
+		"section": "B1U4S3"
+	},
+	{
+		"id": "B1U4-30",
+		"unit": "B1U4",
+		"en": "parcel",
+		"ar": "طرد",
+		"pos": "اسم",
+		"ex_en": "A parcel came for you this morning.",
+		"ex_ar": "وصل طرد لك هذا الصباح.",
+		"text": "D80",
+		"group": "الخدمات والورق",
+		"src": "added",
+		"section": "B1U4S3"
+	},
+	{
+		"id": "B1U4-31",
+		"unit": "B1U4",
+		"en": "envelope",
+		"ar": "ظرف",
+		"pos": "اسم",
+		"ex_en": "The key is in the envelope.",
+		"ex_ar": "المفتاح داخل الظرف.",
+		"text": "D78",
+		"group": "الخدمات والورق",
+		"src": "added",
+		"section": "B1U4S3"
+	},
+	{
+		"id": "B1U4-32",
+		"unit": "B1U4",
+		"en": "licence",
+		"ar": "رخصة",
+		"pos": "اسم",
+		"ex_en": "You cannot drive without a licence.",
+		"ex_ar": "لا تستطيع القيادة بدون رخصة.",
+		"text": "D78",
+		"group": "الخدمات والورق",
+		"src": "added",
+		"section": "B1U4S3"
+	},
+	{
+		"id": "B1U4-33",
+		"unit": "B1U4",
+		"en": "contract",
+		"ar": "عقد",
+		"pos": "اسم",
+		"ex_en": "I signed the contract for one year.",
+		"ex_ar": "وقّعت العقد لمدة سنة.",
+		"text": "D79",
+		"group": "الخدمات والورق",
+		"src": "added",
+		"section": "B1U4S3"
+	},
+	{
+		"id": "B1U4-34",
+		"unit": "B1U4",
+		"en": "fee",
+		"ar": "رسم",
+		"pos": "اسم",
+		"ex_en": "There is a fee for the extra bag.",
+		"ex_ar": "هناك رسم على الحقيبة الإضافية.",
+		"text": "D78",
+		"group": "الخدمات والورق",
+		"src": "added",
+		"section": "B1U4S3"
+	},
+	{
+		"id": "B1U4-35",
+		"unit": "B1U4",
+		"en": "branch",
+		"ar": "فرع",
+		"pos": "اسم",
+		"ex_en": "The bank has a branch near the harbour.",
+		"ex_ar": "للبنك فرع قريب من الميناء.",
+		"text": "D78",
+		"group": "الخدمات والورق",
+		"src": "added",
+		"section": "B1U4S3"
+	},
+	{
+		"id": "B1U4-36",
+		"unit": "B1U4",
+		"en": "announcement",
+		"ar": "إعلان",
+		"pos": "اسم",
+		"ex_en": "There was an announcement about the flight.",
+		"ex_ar": "كان هناك إعلان عن الرحلة.",
+		"text": "D78",
+		"group": "الخدمات والورق",
+		"src": "added",
+		"section": "B1U4S3"
+	}
+];
+var B1U4_PATTERNS = [
+	{
+		"id": "B1U4-P1",
+		"unit": "B1U4",
+		"frame": "I have been + -ing + since.",
+		"en": "I have been waiting since seven.",
+		"ar": "أنتظر منذ السابعة.",
+		"when_ar": "ماضٍ مستمر مستمر إلى الآن",
+		"src": "added"
+	},
+	{
+		"id": "B1U4-P2",
+		"unit": "B1U4",
+		"frame": "How long have you been + -ing?",
+		"en": "How long have you been waiting?",
+		"ar": "منذ متى وأنت تنتظر؟",
+		"when_ar": "سؤال عن المدة",
+		"src": "added"
+	},
+	{
+		"id": "B1U4-P3",
+		"unit": "B1U4",
+		"frame": "I have been + -ing + for + مدة.",
+		"en": "I have been saving for a year.",
+		"ar": "أوفّر منذ سنة.",
+		"when_ar": "مدة كاملة",
+		"src": "added"
+	},
+	{
+		"id": "B1U4-P4",
+		"unit": "B1U4",
+		"frame": "You take off at four, don't you?",
+		"en": "You take off at four, don't you?",
+		"ar": "أنت تقلع في الرابعة، أليس كذلك؟",
+		"when_ar": "تأكيد بعد جملة مثبتة",
+		"src": "added"
+	},
+	{
+		"id": "B1U4-P5",
+		"unit": "B1U4",
+		"frame": "It arrived this morning, didn't it?",
+		"en": "It arrived this morning, didn't it?",
+		"ar": "وصل هذا الصباح، أليس كذلك؟",
+		"when_ar": "تأكيد بعد الماضي",
+		"src": "added"
+	},
+	{
+		"id": "B1U4-P6",
+		"unit": "B1U4",
+		"frame": "You can pay by card, can't you?",
+		"en": "You can pay by card, can't you?",
+		"ar": "تستطيع الدفع بالبطاقة، أليس كذلك؟",
+		"when_ar": "تأكيد بعد can",
+		"src": "added"
+	},
+	{
+		"id": "B1U4-P7",
+		"unit": "B1U4",
+		"frame": "She has been calling, hasn't she?",
+		"en": "She has been calling all morning, hasn't she?",
+		"ar": "هي تتصل طوال الصباح، أليس كذلك؟",
+		"when_ar": "تأكيد بعد المضارع التام",
+		"src": "added"
+	},
+	{
+		"id": "B1U4-P8",
+		"unit": "B1U4",
+		"frame": "You haven't been waiting long, have you?",
+		"en": "You haven't been waiting long, have you?",
+		"ar": "لم تنتظر طويلًا، أليس كذلك؟",
+		"when_ar": "تأكيد بعد جملة منفية",
+		"src": "added"
+	},
+	{
+		"id": "B1U4-P9",
+		"unit": "B1U4",
+		"frame": "Text me when you land, will you?",
+		"en": "Text me when you land, will you?",
+		"ar": "أرسل لي رسالة عندما تهبط، هل تفعل؟",
+		"when_ar": "طلب مؤدب",
+		"src": "added"
+	},
+	{
+		"id": "B1U4-P10",
+		"unit": "B1U4",
+		"frame": "The bus has been running late all week.",
+		"en": "The bus has been running late all week.",
+		"ar": "الأتوبيس متأخر طوال الأسبوع.",
+		"when_ar": "ماضٍ مستمر مستمر مع all week",
+		"src": "added"
+	}
+];
+var B1U4_UNIT = {
+	"id": "B1U4",
+	"level": "B1",
+	"title_ar": "السفر والخدمات: have been و question tags",
+	"title_en": "Travel and services: present perfect continuous and question tags",
+	"goal_ar": "تتحدث عن سفرك وخدمات مدينتك: ماذا تفعل منذ متى، وتؤكد ما تعرفه بسؤال قصير.",
+	"book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+	"vocab_ids": B1U4.map((w) => w.id),
+	"sections": [
+		{
+			"id": "B1U4S1",
+			"title_ar": "المطار والرحلة",
+			"vocab_ids": B1U4.filter((w) => w.section === "B1U4S1").map((w) => w.id)
+		},
+		{
+			"id": "B1U4S2",
+			"title_ar": "الإقامة والأماكن",
+			"vocab_ids": B1U4.filter((w) => w.section === "B1U4S2").map((w) => w.id)
+		},
+		{
+			"id": "B1U4S3",
+			"title_ar": "الخدمات والورق",
+			"vocab_ids": B1U4.filter((w) => w.section === "B1U4S3").map((w) => w.id)
+		}
+	]
+};
+// src/data/b1u4grammar.ts
+var B1U4_GRAMMAR = [{
+	"id": "B1G7",
+	"order": 84,
+	"level": "B1",
+	"unit": "B1U4",
+	"block": "H",
+	"family": "",
+	"title_ar": "المضارع التام المستمر: ماذا تفعل حتى الآن",
+	"title_en": "the present perfect continuous",
+	"book_ref": "Cambridge B1 Preliminary list, August 2025",
+	"rule_ar": "نتكلم عن شيء بدأ في الماضي وما زال مستمرًا الآن: have أو has + been + الفعل + ing. مع since نذكر نقطة البداية (since seven)، ومع for نذكر المدة (for two hours). الشكل لا يتغير مع الضمائر: I have been waiting، و he has been working.",
+	"forms": [
+		{
+			"label": "since + نقطة بداية",
+			"example": "I have been waiting since seven."
+		},
+		{
+			"label": "for + مدة",
+			"example": "I have been saving for a year."
+		},
+		{
+			"label": "سؤال",
+			"example": "How long have you been waiting?"
+		}
+	],
+	"common_mistake_ar": "الخطأ|I am waiting since seven.\nالصواب|I have been waiting since seven.",
+	"example": "I have been waiting since seven. / She has been working since nine. / How long have you been waiting?",
+	"examples": [
+		"I have been waiting since seven.",
+		"She has been working since nine.",
+		"How long have you been waiting?"
+	],
+	"exercises": [
+		{
+			"kind": "choice",
+			"q": "I ___ for the bus since seven.",
+			"options": [
+				"have been waiting",
+				"am waiting",
+				"wait",
+				"waited"
+			],
+			"answer": 0,
+			"why": "بدأ في الماضي وما زال مستمرًا: have been + -ing."
+		},
+		{
+			"kind": "choice",
+			"q": "She ___ on the car since nine.",
+			"options": [
+				"has been working",
+				"is working",
+				"works",
+				"worked"
+			],
+			"answer": 0,
+			"why": "مع she نستخدم has been + -ing."
+		},
+		{
+			"kind": "fix",
+			"wrong": "I am waiting for you since this morning.",
+			"accept": ["I have been waiting for you since this morning."],
+			"why": "مع since نستخدم have been + -ing، لا المضارع المستمر."
+		},
+		{
+			"kind": "order",
+			"tokens": [
+				"have",
+				"waiting",
+				"I",
+				"been",
+				"since",
+				"seven"
+			],
+			"answer": "I have been waiting since seven.",
+			"why": "الترتيب: الفاعل، ثم have been، ثم الفعل + ing، ثم since."
+		},
+		{
+			"kind": "choice",
+			"q": "How long ___ here?",
+			"options": [
+				"have you been waiting",
+				"are you waiting",
+				"do you wait",
+				"did you wait"
+			],
+			"answer": 0,
+			"why": "سؤال عن مدة مستمرة إلى الآن."
+		},
+		{
+			"kind": "say",
+			"prompt_ar": "تقول إنك تنتظر الأتوبيس منذ السابعة.",
+			"accept": ["I have been waiting for the bus since seven.", "I have been waiting since seven."],
+			"why": "have been + -ing مع since."
+		}
+	],
+	"quiz_ids": []
+}, {
+	"id": "B1G8",
+	"order": 85,
+	"level": "B1",
+	"unit": "B1U4",
+	"block": "H",
+	"family": "",
+	"title_ar": "السؤال القصير في آخر الجملة",
+	"title_en": "question tags",
+	"book_ref": "Cambridge B1 Preliminary list, August 2025",
+	"rule_ar": "نضيف سؤالًا قصيرًا في آخر الجملة عندما نكون شبه متأكدين ونريد التأكيد. الجملة المثبتة تأخذ سؤالًا منفيًا: You take off at four, don't you? والجملة المنفية تأخذ سؤالًا مثبتًا: You haven't been waiting long, have you? نعيد نفس الفعل المساعد: is, are, was, were, do, does, did, have, has, can, will.",
+	"forms": [
+		{
+			"label": "مثبت ثم منفي",
+			"example": "It arrived this morning, didn't it?"
+		},
+		{
+			"label": "منفي ثم مثبت",
+			"example": "You haven't been waiting long, have you?"
+		},
+		{
+			"label": "طلب مؤدب",
+			"example": "Text me when you land, will you?"
+		}
+	],
+	"common_mistake_ar": "الخطأ|You take off at four, don't it?\nالصواب|You take off at four, don't you?",
+	"example": "It arrived this morning, didn't it? / You haven't been waiting long, have you? / Text me when you land, will you?",
+	"examples": [
+		"It arrived this morning, didn't it?",
+		"You haven't been waiting long, have you?",
+		"Text me when you land, will you?"
+	],
+	"exercises": [
+		{
+			"kind": "choice",
+			"q": "You can pay by card, ___?",
+			"options": [
+				"can't you",
+				"can you",
+				"don't you",
+				"isn't it"
+			],
+			"answer": 0,
+			"why": "الجملة مثبتة وفيها can، فالسؤال منفي بـ can't."
+		},
+		{
+			"kind": "choice",
+			"q": "It arrived this morning, ___?",
+			"options": [
+				"didn't it",
+				"did it",
+				"doesn't it",
+				"wasn't it"
+			],
+			"answer": 0,
+			"why": "الماضي البسيط يأخذ didn't."
+		},
+		{
+			"kind": "fix",
+			"wrong": "She has been calling all morning, isn't she?",
+			"accept": ["She has been calling all morning, hasn't she?"],
+			"why": "الفعل المساعد هو has، فيعود في السؤال القصير."
+		},
+		{
+			"kind": "order",
+			"tokens": [
+				"take",
+				"don't",
+				"You",
+				"off",
+				"at",
+				"four",
+				"you"
+			],
+			"answer": "You take off at four, don't you?",
+			"why": "الجملة أولًا، ثم السؤال القصير في آخرها."
+		},
+		{
+			"kind": "choice",
+			"q": "The bus has been delayed, ___?",
+			"options": [
+				"hasn't it",
+				"has it",
+				"didn't it",
+				"isn't it"
+			],
+			"answer": 0,
+			"why": "المضارع التام يأخذ hasn't."
+		},
+		{
+			"kind": "say",
+			"prompt_ar": "تؤكد أن صديقك يقلع في الرابعة، وأنه حجز غرفة مزدوجة.",
+			"accept": ["You take off at four, don't you? You booked a double, didn't you?", "You take off at four, don't you?"],
+			"why": "جملة مثبتة ثم سؤال قصير منفي."
+		}
+	],
+	"quiz_ids": []
+}];
+// src/data/b1u4dialogues.ts
+var B1U4_DIALOGUES = [
+	{
+		"id": "D78",
+		"title_ar": "عند البوابة",
+		"title_en": "At the gate",
+		"scene_ar": "مسافران أمام لوحة المغادرة: أحدهما مسافر، والآخر أوصله إلى المطار وينتظر معه.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Sorry I'm late. Have you been waiting long?",
+				"ar": "آسف على التأخير. هل كنت تنتظر طويلًا؟"
+			},
+			{
+				"who": "B",
+				"en": "Since seven. I've been watching the departure board.",
+				"ar": "منذ السابعة. كنت أراقب لوحة المغادرة."
+			},
+			{
+				"who": "A",
+				"en": "Is the flight delayed?",
+				"ar": "هل الرحلة متأخرة؟"
+			},
+			{
+				"who": "B",
+				"en": "Twenty minutes, the screen says. The weather is bad.",
+				"ar": "عشرون دقيقة، كما تقول الشاشة. الطقس سيئ."
+			},
+			{
+				"who": "A",
+				"en": "Which gate?",
+				"ar": "أي بوابة؟"
+			},
+			{
+				"who": "B",
+				"en": "Twelve. There has been no announcement yet.",
+				"ar": "الثانية عشرة. لم يصدر إعلان بعد."
+			},
+			{
+				"who": "A",
+				"en": "Is the arrival time still the same?",
+				"ar": "هل موعد الوصول ما زال نفسه؟"
+			},
+			{
+				"who": "B",
+				"en": "Ten past six. You take off at four, don't you?",
+				"ar": "السادسة وعشر دقائق. أنت تقلع في الرابعة، أليس كذلك؟"
+			},
+			{
+				"who": "A",
+				"en": "If the crew is ready. Where do I show my visa?",
+				"ar": "إن كان الطاقم جاهزًا. أين أُظهر تأشيرتي؟"
+			},
+			{
+				"who": "B",
+				"en": "At customs, after you land. Not here.",
+				"ar": "في الجمارك، بعد الهبوط. ليس هنا."
+			},
+			{
+				"who": "A",
+				"en": "My baggage is heavy. This backpack can go with me, can't it?",
+				"ar": "أمتعتي ثقيلة. حقيبة الظهر هذه يمكن أن تصعد معي، أليس كذلك؟"
+			},
+			{
+				"who": "B",
+				"en": "One bag, yes. You've been packing all morning.",
+				"ar": "حقيبة واحدة، نعم. أنت تحزم منذ الصباح."
+			},
+			{
+				"who": "A",
+				"en": "Since five. Is there a bank for currency before security?",
+				"ar": "منذ الخامسة. هل يوجد بنك للعملة قبل التفتيش؟"
+			},
+			{
+				"who": "B",
+				"en": "After security, and the rate is better there.",
+				"ar": "بعد التفتيش، والسعر أفضل هناك."
+			},
+			{
+				"who": "A",
+				"en": "I hope so. I've been saving for this trip for a year. Is there a branch of my bank at the airport?",
+				"ar": "آمل ذلك. أوفّر لهذه الرحلة منذ سنة. هل يوجد فرع لبنكي في المطار؟"
+			},
+			{
+				"who": "B",
+				"en": "One, near the gate. Have you paid the fee for the extra bag?",
+				"ar": "فرع واحد، قرب البوابة. هل دفعت رسم الحقيبة الإضافية؟"
+			},
+			{
+				"who": "A",
+				"en": "At check-in. My licence and visa are in the same envelope, so it is quick.",
+				"ar": "عند تسجيل الوصول. رخصتي وتأشيرتي في الظرف نفسه، لذلك الأمر سريع."
+			},
+			{
+				"who": "B",
+				"en": "Good. And your destination is Faro. Where are you staying?",
+				"ar": "جيد. ووجهتك فارو. أين ستقيم؟"
+			},
+			{
+				"who": "A",
+				"en": "A guest house near the harbour. The transfer from the airport goes there, and the hostel was full.",
+				"ar": "بيت ضيافة قرب الميناء. النقل من المطار يذهب إلى هناك، وبيت الشباب كان ممتلئًا."
+			},
+			{
+				"who": "B",
+				"en": "Have you been there before?",
+				"ar": "هل سافرت إلى هناك من قبل؟"
+			},
+			{
+				"who": "A",
+				"en": "Once, as a child. I don't remember the harbour at all.",
+				"ar": "مرة واحدة، في طفولتي. لا أتذكر الميناء إطلاقًا."
+			},
+			{
+				"who": "B",
+				"en": "Then buy a souvenir at the harbour before you go. The shops there are cheap.",
+				"ar": "إذن اشترِ تذكارًا من الميناء قبل أن تذهب. المحلات هناك رخيصة."
+			},
+			{
+				"who": "A",
+				"en": "I will. The passenger at the desk has been waiting longer than me.",
+				"ar": "سأفعل. المسافر عند المكتب ينتظر أكثر مني."
+			},
+			{
+				"who": "B",
+				"en": "They're boarding. Go on. You'll be in Faro before the cruise leaves, won't you?",
+				"ar": "هم يصعدون الآن. اذهب. ستكون في فارو قبل أن تنطلق الرحلة البحرية، أليس كذلك؟"
+			},
+			{
+				"who": "A",
+				"en": "Thanks for waiting with me.",
+				"ar": "شكرًا لانتظارك معي."
+			},
+			{
+				"who": "B",
+				"en": "Text me when you land, will you?",
+				"ar": "أرسل لي رسالة عندما تهبط، هل تفعل؟"
+			}
+		]
+	},
+	{
+		"id": "D79",
+		"title_ar": "في بيت الضيافة",
+		"title_en": "At the guest house",
+		"scene_ar": "مسافر يصل مساءً إلى بيت ضيافة قرب الميناء، ويسأل صاحبة البيت عن الغرفة والخدمات حوله.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Good evening. I've been trying to call since this morning.",
+				"ar": "مساء الخير. أحاول الاتصال منذ هذا الصباح."
+			},
+			{
+				"who": "B",
+				"en": "I'm sorry. The phone has been broken all day.",
+				"ar": "أعتذر. الهاتف معطل طوال اليوم."
+			},
+			{
+				"who": "A",
+				"en": "I booked a room with a view of the harbour.",
+				"ar": "حجزت غرفة تطل على الميناء."
+			},
+			{
+				"who": "B",
+				"en": "You booked a double, didn't you? Room eight, and your baggage is already upstairs.",
+				"ar": "أنت حجزت غرفة مزدوجة، أليس كذلك؟ الغرفة ثمانية، وأمتعتك في الأعلى."
+			},
+			{
+				"who": "A",
+				"en": "Good. Is breakfast in the fee?",
+				"ar": "جيد. هل الفطور داخل الرسم؟"
+			},
+			{
+				"who": "B",
+				"en": "It is, and we deliver it to the room. Guests can also use the campsite behind us.",
+				"ar": "نعم، ونوصّله إلى الغرفة. يمكن للضيوف أيضًا استخدام المخيّم خلفنا."
+			},
+			{
+				"who": "A",
+				"en": "Campsite? I booked accommodation, not a tent.",
+				"ar": "مخيّم؟ حجزت إقامة، لا خيمة."
+			},
+			{
+				"who": "B",
+				"en": "The campsite is separate. Guests use the pool there. The hostel next door sends people too.",
+				"ar": "المخيّم منفصل. الضيوف يستخدمون المسبح هناك. بيت الشباب المجاور يرسل ناسًا أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "Is there a resort near the seaside?",
+				"ar": "هل يوجد منتجع قريب من الساحل؟"
+			},
+			{
+				"who": "B",
+				"en": "Ten minutes on foot. The main attraction is the old castle.",
+				"ar": "عشر دقائق سيرًا. مكان الجذب الرئيسي هو القلعة القديمة."
+			},
+			{
+				"who": "A",
+				"en": "I've been reading about it. Where can I buy a souvenir?",
+				"ar": "أقرأ عنه منذ فترة. أين أستطيع شراء تذكار؟"
+			},
+			{
+				"who": "B",
+				"en": "The shop by the branch of the bank sells them. And the hairdresser is on the same street, if you need one.",
+				"ar": "المحل بجوار فرع البنك يبيعها. والحلّاق في الشارع نفسه، إن كنت تحتاج واحدًا."
+			},
+			{
+				"who": "A",
+				"en": "I do. I have a wedding on Saturday.",
+				"ar": "أحتاج فعلًا. عندي حفل زفاف السبت."
+			},
+			{
+				"who": "B",
+				"en": "Then book her early. She is busy all summer.",
+				"ar": "إذن احجز عندها مبكرًا. هي مشغولة طوال الصيف."
+			},
+			{
+				"who": "A",
+				"en": "Can I pay by card?",
+				"ar": "هل أستطيع الدفع بالبطاقة؟"
+			},
+			{
+				"who": "B",
+				"en": "Of course. The machine is new. We installed it last week.",
+				"ar": "بالطبع. الجهاز جديد. ركّبناه الأسبوع الماضي."
+			},
+			{
+				"who": "A",
+				"en": "And the contract for the room?",
+				"ar": "والعقد الخاص بالغرفة؟"
+			},
+			{
+				"who": "B",
+				"en": "One night, and you can extend it. You're staying three nights, aren't you?",
+				"ar": "ليلة واحدة، ويمكنك تمديدها. أنت ستقيم ثلاث ليالٍ، أليس كذلك؟"
+			},
+			{
+				"who": "A",
+				"en": "If the weather holds. We took off two hours late and the transfer took an hour, so I'm tired.",
+				"ar": "إن استمر الطقس جيدًا. أقلعنا متأخرين ساعتين، والنقل استغرق ساعة، لذلك أنا متعب."
+			},
+			{
+				"who": "B",
+				"en": "Your arrival was yesterday, wasn't it?",
+				"ar": "وصولك كان أمس، أليس كذلك؟"
+			},
+			{
+				"who": "A",
+				"en": "Yesterday morning. Customs kept me two hours and my visa was checked twice. I came in at gate twelve.",
+				"ar": "صباح أمس. أوقفتني الجمارك ساعتين وفُحصت تأشيرتي مرتين. دخلت من البوابة الثانية عشرة."
+			},
+			{
+				"who": "B",
+				"en": "I'll send someone up for your backpack. Nothing goes missing here.",
+				"ar": "سأرسل أحدًا ليصعد بحقيبة ظهرك. لا شيء يضيع هنا."
+			},
+			{
+				"who": "A",
+				"en": "Thank you. Is there a mechanic near here? My car is at the garage.",
+				"ar": "شكرًا. هل يوجد ميكانيكي قريب؟ سيارتي في الورشة."
+			},
+			{
+				"who": "B",
+				"en": "Next door. They replaced the shower in room six last week, so they are quick.",
+				"ar": "في المبنى المجاور. استبدلوا دش الغرفة ستة الأسبوع الماضي، لذلك هم سريعون."
+			},
+			{
+				"who": "A",
+				"en": "Good. A parcel came for me, I think.",
+				"ar": "جيد. أظن أن طردًا وصل لي."
+			},
+			{
+				"who": "B",
+				"en": "It is behind the desk. The envelope with your key is inside it.",
+				"ar": "إنه خلف المكتب. الظرف الذي فيه مفتاحك داخله."
+			},
+			{
+				"who": "A",
+				"en": "And the cruise? Is there a boat tonight?",
+				"ar": "والرحلة البحرية؟ هل هناك قارب الليلة؟"
+			},
+			{
+				"who": "B",
+				"en": "At nine. The crew take it out from the harbour.",
+				"ar": "في التاسعة. الطاقم يخرج به من الميناء."
+			},
+			{
+				"who": "A",
+				"en": "Then I'll walk. The seaside road is short, isn't it?",
+				"ar": "إذن سأمشي. طريق الساحل قصير، أليس كذلك؟"
+			},
+			{
+				"who": "B",
+				"en": "Twenty minutes. Take a postcard from the desk, they are free.",
+				"ar": "عشرون دقيقة. خذ بطاقة بريدية من المكتب، فهي مجانية."
+			}
+		]
+	},
+	{
+		"id": "D80",
+		"title_ar": "في الورشة والمحل",
+		"title_en": "At the garage and the shop",
+		"scene_ar": "مسافر يستلم طردًا في محل، ثم يسأل عن سيارته في الورشة المجاورة، ويتكلم عن بقية يومه.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Hello. I've been waiting for a parcel since Monday.",
+				"ar": "مرحبًا. أنتظر طردًا منذ الاثنين."
+			},
+			{
+				"who": "B",
+				"en": "It arrived this morning, didn't it? The van was delayed at the depot.",
+				"ar": "وصل هذا الصباح، أليس كذلك؟ تأخرت الشاحنة في المستودع."
+			},
+			{
+				"who": "A",
+				"en": "The tracking said Friday. I've been checking every day.",
+				"ar": "التتبع قال الجمعة. أتحقق كل يوم."
+			},
+			{
+				"who": "B",
+				"en": "Not our fault, I'm afraid.",
+				"ar": "ليس خطأنا، للأسف."
+			},
+			{
+				"who": "A",
+				"en": "The envelope is torn.",
+				"ar": "الظرف ممزق."
+			},
+			{
+				"who": "B",
+				"en": "The envelope, or what is inside it?",
+				"ar": "الظرف، أم ما بداخله؟"
+			},
+			{
+				"who": "A",
+				"en": "The envelope. The parcel itself is fine, and my visa was in there too.",
+				"ar": "الظرف. الطرد نفسه سليم، وكانت تأشيرتي بداخله أيضًا."
+			},
+			{
+				"who": "B",
+				"en": "Good. Now, about your car. The mechanic has been working on it since nine.",
+				"ar": "جيد. الآن بخصوص سيارتك. الميكانيكي يعمل عليها منذ التاسعة."
+			},
+			{
+				"who": "A",
+				"en": "What is wrong with it?",
+				"ar": "ما المشكلة فيها؟"
+			},
+			{
+				"who": "B",
+				"en": "The brakes. We have to replace two parts, and we install them this afternoon.",
+				"ar": "الفرامل. علينا استبدال قطعتين، ونركّبهما بعد الظهر."
+			},
+			{
+				"who": "A",
+				"en": "How long will that take? I've been without a car all week.",
+				"ar": "كم سيستغرق ذلك؟ أنا بدون سيارة طوال الأسبوع."
+			},
+			{
+				"who": "B",
+				"en": "Until four. You'll need a taxi, won't you?",
+				"ar": "حتى الرابعة. ستحتاج سيارة أجرة، أليس كذلك؟"
+			},
+			{
+				"who": "A",
+				"en": "I'll take the bus from the stop on the corner. The passenger next to me on the flight said it goes near the harbour. Is the branch on the corner still open?",
+				"ar": "سآخذ الأتوبيس من الموقف عند الناصية. المسافر الذي كان بجانبي في الطائرة قال إنه يمر قرب الميناء. هل الفرع الذي في الناصية ما زال مفتوحًا؟"
+			},
+			{
+				"who": "B",
+				"en": "It closes at five. There is a fee for the delivery, by the way.",
+				"ar": "يغلق في الخامسة. هناك رسم على التوصيل، بالمناسبة."
+			},
+			{
+				"who": "A",
+				"en": "How much? I have no local currency.",
+				"ar": "كم؟ ليس معي عملة محلية."
+			},
+			{
+				"who": "B",
+				"en": "Ten euros. You can pay by card, can't you?",
+				"ar": "عشرة يوروات. تستطيع الدفع بالبطاقة، أليس كذلك؟"
+			},
+			{
+				"who": "A",
+				"en": "I can. My accommodation is near the harbour, so I'll walk back.",
+				"ar": "أستطيع. مكان إقامتي قريب من الميناء، لذلك سأعود ماشيًا."
+			},
+			{
+				"who": "B",
+				"en": "The seaside road is quicker. The cruise bus stops there.",
+				"ar": "طريق الساحل أسرع. أتوبيس الرحلة البحرية يقف هناك."
+			},
+			{
+				"who": "A",
+				"en": "My friend is at the campsite tonight, so I'm going to meet her.",
+				"ar": "صديقتي في المخيّم الليلة، لذلك سأقابلها."
+			},
+			{
+				"who": "B",
+				"en": "Then take the coast road. The attraction is on the way, and the old resort too.",
+				"ar": "إذن خذ طريق الساحل. مكان الجذب في الطريق، والمنتجع القديم أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "I've been meaning to see it. Is the hostel near it?",
+				"ar": "كنت أنوي رؤيته. هل بيت الشباب قريب منه؟"
+			},
+			{
+				"who": "B",
+				"en": "Beside the souvenir shop. And the hairdresser is two doors down, if you need one before Saturday.",
+				"ar": "بجوار محل التذكارات. والحلّاق على بعد بابين، إن كنت تحتاج واحدًا قبل السبت."
+			},
+			{
+				"who": "A",
+				"en": "I do, and she's been calling me all morning, hasn't she?",
+				"ar": "أحتاج، وهي تتصل بي طوال الصباح، أليس كذلك؟"
+			},
+			{
+				"who": "B",
+				"en": "Twice. Two of the mechanics will drive the car over at five.",
+				"ar": "مرتين. اثنان من الميكانيكيين سيقودان السيارة إليك في الخامسة."
+			},
+			{
+				"who": "A",
+				"en": "To the guest house? That would help. Can you deliver it there?",
+				"ar": "إلى بيت الضيافة؟ سيساعد ذلك. هل يمكنكم توصيلها إلى هناك؟"
+			},
+			{
+				"who": "B",
+				"en": "We can. The destination on the delivery note is the guest house, so it goes straight there.",
+				"ar": "نستطيع. الوجهة المكتوبة في ورقة التوصيل هي بيت الضيافة، فتذهب مباشرة إلى هناك."
+			},
+			{
+				"who": "A",
+				"en": "Good.",
+				"ar": "جيد."
+			},
+			{
+				"who": "B",
+				"en": "But we need your licence first. We can't release the car without it.",
+				"ar": "لكن نحتاج رخصتك أولًا. لا يمكننا تسليم السيارة بدونها."
+			},
+			{
+				"who": "A",
+				"en": "Here it is. I'll send a postcard from the harbour before I go.",
+				"ar": "ها هي. سأرسل بطاقة بريدية من الميناء قبل أن أذهب."
+			},
+			{
+				"who": "B",
+				"en": "Good. What about the departure time for your flight?",
+				"ar": "جيد. وماذا عن موعد مغادرة رحلتك؟"
+			},
+			{
+				"who": "A",
+				"en": "Two hours earlier than I booked. There was an announcement this morning, and my baggage is still at the guest house.",
+				"ar": "قبل الموعد الذي حجزته بساعتين. كان هناك إعلان هذا الصباح، وأمتعتي ما زالت في بيت الضيافة."
+			},
+			{
+				"who": "B",
+				"en": "Then you have to pack. Sign the contract and it is done.",
+				"ar": "إذن عليك أن تحزم. وقّع العقد وينتهي الأمر."
+			},
+			{
+				"who": "A",
+				"en": "The take off is at four, so I have time.",
+				"ar": "الإقلاع في الرابعة، فلدي وقت."
+			}
+		]
+	}
+];
 // src/data/index.ts
 var ALIAS = {
 	"U8-7": "U1-18",
@@ -29079,7 +30338,8 @@ var UNITS = [
 	A2U8,
 	B1U1,
 	B1U2,
-	B1U3
+	B1U3,
+	B1U4
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -29111,7 +30371,8 @@ var D = {
 		A2U8_UNIT,
 		B1U1_UNIT,
 		B1U2_UNIT,
-		B1U3_UNIT
+		B1U3_UNIT,
+		B1U4_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -29125,7 +30386,8 @@ var D = {
 		...A2U8_GRAMMAR,
 		...B1U1_GRAMMAR,
 		...B1U2_GRAMMAR,
-		...B1U3_GRAMMAR
+		...B1U3_GRAMMAR,
+		...B1U4_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -29139,7 +30401,8 @@ var D = {
 		...A2U8_DIALOGUES,
 		...B1U1_DIALOGUES,
 		...B1U2_DIALOGUES,
-		...B1U3_DIALOGUES
+		...B1U3_DIALOGUES,
+		...B1U4_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -29153,7 +30416,8 @@ var D = {
 		...A2U8_PATTERNS,
 		...B1U1_PATTERNS,
 		...B1U2_PATTERNS,
-		...B1U3_PATTERNS
+		...B1U3_PATTERNS,
+		...B1U4_PATTERNS
 	]
 };
 // src/ar.ts
@@ -32613,6 +33877,144 @@ var LISTEN_QUESTIONS = {
 			why: "\"I pay the rent on the first day of the month.\""
 		}
 	],
+	D79: [
+		{
+			q: "Which room is the traveller in?",
+			options: [
+				"eight",
+				"six",
+				"twelve",
+				"three"
+			],
+			answer: 0,
+			why: "\"Room eight, and your baggage is already upstairs.\""
+		},
+		{
+			q: "What is included in the fee?",
+			options: [
+				"breakfast",
+				"the cruise",
+				"the car",
+				"the hairdresser"
+			],
+			answer: 0,
+			why: "\"Is breakfast in the fee?\" \"It is.\""
+		},
+		{
+			q: "When is the wedding?",
+			options: [
+				"on Saturday",
+				"on Sunday",
+				"on Monday",
+				"next month"
+			],
+			answer: 0,
+			why: "\"I have a wedding on Saturday.\""
+		},
+		{
+			q: "What time does the boat leave?",
+			options: [
+				"nine",
+				"eight",
+				"ten",
+				"seven"
+			],
+			answer: 0,
+			why: "\"At nine. The crew take it out from the harbour.\""
+		}
+	],
+	D80: [
+		{
+			q: "When did the parcel arrive?",
+			options: [
+				"this morning",
+				"on Friday",
+				"on Monday",
+				"last week"
+			],
+			answer: 0,
+			why: "\"It arrived this morning, didn't it?\""
+		},
+		{
+			q: "What is wrong with the car?",
+			options: [
+				"the brakes",
+				"the engine",
+				"the lights",
+				"the tyres"
+			],
+			answer: 0,
+			why: "\"The brakes. We have to replace two parts.\""
+		},
+		{
+			q: "What does the assistant need before releasing the car?",
+			options: [
+				"the licence",
+				"the envelope",
+				"the contract",
+				"the fee"
+			],
+			answer: 0,
+			why: "\"We can't release the car without it.\""
+		},
+		{
+			q: "Why is the flight earlier than booked?",
+			options: [
+				"there was an announcement",
+				"the weather changed",
+				"the gate changed",
+				"the crew called"
+			],
+			answer: 0,
+			why: "\"There was an announcement this morning.\""
+		}
+	],
+	D78: [
+		{
+			q: "How long has the second speaker been waiting?",
+			options: [
+				"since seven",
+				"since five",
+				"since six",
+				"for twenty minutes"
+			],
+			answer: 0,
+			why: "\"Since seven. I've been watching the departure board.\""
+		},
+		{
+			q: "Which gate does the flight leave from?",
+			options: [
+				"twelve",
+				"two",
+				"ten",
+				"twenty"
+			],
+			answer: 0,
+			why: "\"Which gate?\" \"Twelve.\""
+		},
+		{
+			q: "Where does the traveller show his visa?",
+			options: [
+				"at customs, after he lands",
+				"at the gate",
+				"at the bank",
+				"in the shop"
+			],
+			answer: 0,
+			why: "\"At customs, after you land. Not here.\""
+		},
+		{
+			q: "What does the second speaker tell him to buy at the harbour?",
+			options: [
+				"a souvenir",
+				"a postcard",
+				"a ticket",
+				"a backpack"
+			],
+			answer: 0,
+			why: "\"Then buy a souvenir at the harbour before you go.\""
+		}
+	],
 	D77: [
 		{
 			q: "What is the second speaker's profession?",
@@ -32976,6 +34378,18 @@ var LISTEN_ROLES = {
 	D77: {
 		a: "أنت",
 		b: "المسؤول في المكتب"
+	},
+	D78: {
+		a: "أنت",
+		b: "صديقك"
+	},
+	D79: {
+		a: "أنت",
+		b: "صاحبة بيت الضيافة"
+	},
+	D80: {
+		a: "أنت",
+		b: "عامل الورشة"
 	}
 };
 // src/types.ts
@@ -33287,6 +34701,11 @@ var UNIT_TEXTS = {
 		"D75",
 		"D76",
 		"D77"
+	],
+	B1U4: [
+		"D78",
+		"D79",
+		"D80"
 	]
 };
 // src/UnitExam.tsx
