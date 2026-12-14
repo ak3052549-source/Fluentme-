@@ -64,7 +64,9 @@ def main():
     fails = []
     seen = {}
     total = 0
-    for unit in ('A2U1', 'A2U2', 'A2U3', 'A2U4', 'A2U5', 'A2U6', 'A2U7', 'A2U8', 'B1U1'):
+    # every unit the app ships, found rather than listed: a unit added later
+    # must not need this test edited before its returning list is checked.
+    for unit in sorted(data['RETURNING']):
         rows = data['RETURNING'].get(unit) or []
         ids = texts.get(unit) or []
         if not ids:

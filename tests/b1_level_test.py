@@ -24,7 +24,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = '/tmp/b1level_build'
 PROBE = os.path.join(ROOT, '.probe')
-UNITS = ['B1U%d' % i for i in range(1, 2)]
+UNITS = ['B1U%d' % i for i in range(1, 3)]
 EARLIER = ['A1', 'A2']
 
 

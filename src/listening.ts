@@ -1146,6 +1146,24 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What has the second speaker decided?", options: ["to try the competition again next year", "to stop training", "to move to the south", "to sell the shop"], answer: 0, why: "\"I have decided to try again next year.\"" },
         { q: "Why has the second speaker not celebrated yet?", options: ["there has been no time", "the family is away", "the prize is small", "the friend is busy"], answer: 0, why: "\"Have you had time to celebrate?\" \"Not yet.\"" },
     ],
+    D72: [
+        { q: "What did the second speaker do every morning?", options: ["walked to the bakery", "drove to work", "ran in the park", "took the bus"], answer: 0, why: "\"I had a habit of walking to the bakery daily.\"" },
+        { q: "What was on the corner?", options: ["a bakery", "a factory", "a school", "a shop"], answer: 0, why: "\"There used to be a bakery on this corner.\"" },
+        { q: "Who did the second speaker visit every Friday?", options: ["his grandmother", "his brother", "his teacher", "his manager"], answer: 0, why: "\"We used to visit my grandmother every Friday.\"" },
+        { q: "How often do they meet the old neighbours now?", options: ["monthly", "weekly", "every day", "once a year"], answer: 0, why: "\"We have a regular meeting with the old neighbours.\"" },
+    ],
+    D73: [
+        { q: "Where did the second speaker spend his childhood?", options: ["in a village near the river", "in a factory town", "in the city", "near the sea"], answer: 0, why: "\"In a village near the river.\"" },
+        { q: "When did his career start?", options: ["in 1998", "in 2005", "in 2015", "last year"], answer: 0, why: "\"In 1998, in a factory.\"" },
+        { q: "How long did he stay at the factory?", options: ["twelve years", "two years", "twenty years", "fifty years"], answer: 0, why: "\"Twelve years.\"" },
+        { q: "What is he going to do next?", options: ["travel with his wife", "open a shop", "buy a house", "study at night"], answer: 0, why: "\"I am going to travel with my wife.\"" },
+    ],
+    D74: [
+        { q: "Where did the second speaker live for twenty years?", options: ["in the countryside", "in the city", "near the factory", "in a flat"], answer: 0, why: "\"Did you use to live in the countryside?\" \"Yes, for twenty years.\"" },
+        { q: "Who does he share a wall with?", options: ["a married couple", "his brother", "a family of six", "nobody"], answer: 0, why: "\"I share a wall with a married couple.\"" },
+        { q: "How long did he save for the flat?", options: ["ten years", "two years", "twenty years", "one year"], answer: 0, why: "\"I have saved for ten years.\"" },
+        { q: "When does he walk?", options: ["daily after work", "every Sunday morning", "before breakfast", "at midnight"], answer: 0, why: "\"I walk daily after work.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
@@ -1220,4 +1238,7 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?
     D69: { a: 'أنت', b: 'الشخص الآخر' },
     D70: { a: 'أنت', b: 'صاحب المتجر' },
     D71: { a: 'أنت', b: 'صديقك' },
+    D72: { a: 'أنت', b: 'الجار' },
+    D73: { a: 'أنت', b: 'صاحب الحكاية' },
+    D74: { a: 'أنت', b: 'الجار' },
 };
