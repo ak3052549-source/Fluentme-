@@ -215,6 +215,7 @@ export function GrammarRun({
 
                 {checked && (
                     <div className="fm-bigcard">
+                        <b>{ok ? <>صحيح <Icon name="check" /></> : 'غير صحيح'}</b>
                         <p className="fm-why"><Mixed text={ex.why} /></p>
                     </div>
                 )}

@@ -314,7 +314,12 @@ export function UnitExam({
                     </button>
                 ))}
                 </div>
-                {checked && <div className="fm-bigcard"><p className="fm-why"><Mixed text={it.why} /></p></div>}
+                {checked && (
+                    <div className="fm-bigcard">
+                        <b>{pick === it.answer ? <>صحيح <Icon name="check" /></> : 'غير صحيح'}</b>
+                        <p className="fm-why"><Mixed text={it.why} /></p>
+                    </div>
+                )}
                 {checked ? (
                     <button
                         type="button"
