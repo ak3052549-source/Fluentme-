@@ -1402,6 +1402,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "How much does the adviser suggest she set aside each month?", options: ["Five hundred.", "Two hundred.", "One thousand.", "Eleven thousand."], answer: 0, why: "\"Five hundred a month, and the fund stays closed for the first year.\"" },
         { q: "What does the adviser say about the pot at home?", options: ["It does not grow and it is easy to open.", "It is safer than a bank.", "It is the best place for savings.", "It grows faster than an account."], answer: 0, why: "\"A pot at home is a start, but it does not grow, and it is easy to open.\"" },
     ],
+    D132: [
+        { q: "In Listening 1, why do people walk into the shop, according to Nour?", options: ["Because the bus stops there.", "Because the sign is good.", "Because the prices are low.", "Because the shop is new."], answer: 0, why: "\"They walk in because the bus stops there, not because of the shop.\"" },
+        { q: "Why is the rent two thousand rather than four?", options: ["There is no parking in front.", "The shop is the smallest they saw.", "The street is a side street.", "The landlord is a friend."], answer: 0, why: "\"There is none, and that is why the rent is two thousand and not four.\"" },
+        { q: "What does Sami plan to do about the back window?", options: ["Board it and put the second fridge against that wall.", "Replace it with a door.", "Leave it and argue at the inspection.", "Ask the landlord to open it."], answer: 0, why: "\"We board the window and put the second fridge against that wall.\"" },
+    ],
+    D133: [
+        { q: "What is the first thing the inspector looks at in the back room?", options: ["That the stock is off the floor.", "That the window is open.", "That the shelves are new.", "That the room is painted."], answer: 0, why: "\"Off the floor is the first thing we look at.\"" },
+        { q: "Why does the drawing fail?", options: ["It shows one sink and the kitchen needs two.", "It has no back room.", "It shows two sinks and needs one.", "It is missing the sign."], answer: 0, why: "\"Then the kitchen needs a second sink, and this drawing has one.\"" },
+        { q: "What does the inspector say about the sign over the door?", options: ["It is part of the inspection, not of the marketing.", "It can wait until after the launch.", "It belongs to the landlord.", "It must carry the slogan."], answer: 0, why: "\"The sign is part of the inspection, not of the marketing.\"" },
+    ],
+    D134: [
+        { q: "How many customers bought in the first morning?", options: ["Four.", "Eleven.", "Seven.", "One."], answer: 0, why: "\"Eleven, and four of them bought.\"" },
+        { q: "Why does Nour want to end the promotion?", options: ["The free coffee costs more than the sandwich earns.", "Nobody comes in.", "The coffee is finished.", "The advert is too expensive."], answer: 0, why: "\"The free coffee costs more than the sandwich earns.\"" },
+        { q: "What did the landlord come for at ten?", options: ["The second month's rent.", "To buy a sandwich.", "To change the sign.", "To meet the inspector."], answer: 0, why: "\"The landlord came at ten and asked for the second month.\"" },
+    ],
 };
 
 // a and b are optional because a dialogue may be cast on another pair of the
@@ -1516,6 +1531,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D129: { a: 'منى', b: 'طارق' },
     D130: { b: 'طارق', c: 'موظف البنك' },
     D131: { a: 'نادية', c: 'موظفة البنك' },
+    D132: { a: 'صامي', b: 'نور' },
+    D133: { a: 'صامي', c: 'المفتش' },
+    D134: { a: 'صامي', b: 'نور' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },
