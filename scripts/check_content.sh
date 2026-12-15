@@ -46,6 +46,7 @@ for t in \
     resume_test \
     credit_test \
     verify_rules_test \
+    asr_exceptions_test \
     ledger_test \
     tool_shape_test
 do

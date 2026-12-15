@@ -1,2 +1,7 @@
 clip	reason	evidence
+# A limit on this file, so it cannot become where hard clips go to die:
+# one exception per word per unit. If the same word needs a second exception
+# in the same unit, it is no longer the recogniser: rewrite the line or
+# re-record the word, and do not add a row here. tests/asr_exceptions_test.py
+# holds that limit.
 D121-08-A.mp3	the recogniser hears "rota" as "road it"; the word is British and rare in its vocabulary, and three other lines with the same word (D120-19, D121-11, D122-02) transcribe with it intact, so the engine says the word and the instrument mishears this one	see audio/b2u9/lines/transcripts.json
