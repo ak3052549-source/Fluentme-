@@ -77,11 +77,12 @@ def write_allowances(rows):
                 if len(cells) >= 4 and cells[3] == 'word':
                     kept.append(row)
         with open(path, 'w', encoding='utf-8') as fh:
-            fh.write('clip\texpected\theard\tsource\n')
+            fh.write('clip\texpected\theard\tsource\treason\n')
             for row in kept:
                 fh.write(row + '\n')
             for name, expected, heard in items:
-                fh.write('%s\t%s\t%s\tdialogue\n' % (name, expected, heard))
+                fh.write('%s\t%s\t%s\tdialogue\t%s\n'
+                         % (name, expected, heard, V.allowance_reason(expected, heard)))
         print('allowance written to %s (%d dialogue row(s))' % (path, len(items)))
 
 

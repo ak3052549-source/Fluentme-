@@ -1,14 +1,8 @@
-clip	expected	heard	source
-D135-05-B.mp3	The glass went up, and the transport went up with it.	the glass went up and the transport went up with it.	dialogue
-D135-06-A.mp3	My price is competitive now. After this it will not be.	My price is competitive now. After this, it will not be.	dialogue
-D135-14-A.mp3	What if I purchase the whole pallet now, and you keep it until I ask?	What if I purchase the whole palette now, and you keep it until I ask?	dialogue
-D135-17-B.mp3	I will send it tonight. And the quantity on the invoice is one pallet.	I will send it tonight, and the quantity on the invoice is one palette.	dialogue
-D135-18-A.mp3	One pallet, two months, today's price.	One Palette, two months, today's price.	dialogue
-D135-19-B.mp3	And if the glass goes up again, the next pallet is a new price.	And if the glass goes up again, the next palette is a new price.	dialogue
-D136-14-C.mp3	The producer said the season was short this year.	The producers said the season was short this year.	dialogue
-D136-16-C.mp3	What about the pallets from Bassem?	What about the palettes from Bassem?	dialogue
-D137-04-A.mp3	It is not, because the second jar is the one that carries the profit.	It is not because the second jar is the one that carries the profit.	dialogue
-D137-12-A.mp3	I want the discount on the pallet, not on the jar.	I want the discount on the palette, not on the jar.	dialogue
-D137-15-B.mp3	Then take five per cent on two pallets and stop the jar offer.	then take 5% on two pallets and stop the jar offer.	dialogue
-D137-16-A.mp3	Five per cent, and the price holds until the season ends.	5% and the price holds until the season ends.	dialogue
-D137-17-B.mp3	Until the season ends. After that the price recovers or it does not.	until the season ends. After that, the price recovers or it does not.	dialogue
+clip	expected	heard	source	reason
+D135-14-A.mp3	What if I purchase the whole pallet now, and you keep it until I ask?	What if I purchase the whole palette now, and you keep it until I ask?	word	sound
+D135-17-B.mp3	I will send it tonight. And the quantity on the invoice is one pallet.	I will send it tonight, and the quantity on the invoice is one palette.	word	sound
+D135-18-A.mp3	One pallet, two months, today's price.	One Palette, two months, today's price.	word	sound
+D135-19-B.mp3	And if the glass goes up again, the next pallet is a new price.	And if the glass goes up again, the next palette is a new price.	word	sound
+D136-14-C.mp3	The producer said the season was short this year.	The producers said the season was short this year.	word	sound
+D136-16-C.mp3	What about the pallets from Bassem?	What about the palettes from Bassem?	word	sound
+D137-12-A.mp3	I want the discount on the pallet, not on the jar.	I want the discount on the palette, not on the jar.	word	sound

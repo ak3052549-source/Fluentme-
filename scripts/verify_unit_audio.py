@@ -187,11 +187,26 @@ def _ordinal(n):
     return _ordinal_word(w)
 
 
+PUNCT = re.compile(r"[\u2018\u2019\u201c\u201d\"'`.,;:!?()\[\]\u2014\u2013-]")
+
+
+def _punct(text):
+    """Punctuation is not sound. The recogniser writes its own commas, drops
+    apostrophes and ends sentences its own way, and none of that is the clip
+    saying something different, so it is stripped from both sides before either
+    is phonemised. A rule, not an allowance."""
+    text = PUNCT.sub(' ', text or '')
+    return re.sub(r'\s+', ' ', text).strip()
+
+
 def _numbers(text):
     """"""
     # A currency sign is notation: the line says "three thousand two hundred" and
     # the transcript writes "$3,200".
     text = re.sub(r'[$\u00a3\u20ac]\s*(?=\d)', '', text or '')
+    # A percent sign is notation: the line says "five per cent" and the transcript
+    # writes "5%". Expanded before the digits are spelled, so the two agree.
+    text = re.sub(r'\s*%', ' per cent', text)
     text = re.sub(r'\b(\d+)(st|nd|rd|th)\b', lambda m: _ordinal(int(m.group(1))), text)
     text = re.sub(r'(?<=\d),(?=\d{3}\b)', '', text)
     return re.sub(r'\d+', lambda m: _words(int(m.group(0))), text)
@@ -256,6 +271,18 @@ def _bare(words):
     return ''.join(words).replace('\u02c8', '').replace('\u02cc', '')
 
 
+def allowance_reason(expected_text, heard_text):
+    """Why an allowance was taken: `sound` or `notation`.
+
+    Sound means two spellings of one pronunciation ("pallet" heard as "palette"),
+    which is a limit of the recogniser and worth counting. Notation means the two
+    texts are the same once punctuation and symbols are normalised, which is a
+    rule that should have handled it, so it must not reach here at all.
+    """
+    same = _numbers(_punct(expected_text)).casefold() == _numbers(_punct(heard_text)).casefold()
+    return 'notation' if same else 'sound'
+
+
 def phon_close(expected_text, heard_text):
     """Exact phonemes pass. Otherwise one word may differ, by two phonemes or less.
 
@@ -267,8 +294,10 @@ def phon_close(expected_text, heard_text):
 
     Returns (ok, note) where note describes the allowance, or None on an exact match.
     """
-    a = phon_words(expected_text)
-    b = phon_words(heard_text)
+    # Punctuation is stripped from both sides first: it is notation, and a comma
+    # the recogniser inserted is not a word the clip got wrong.
+    a = phon_words(_punct(expected_text))
+    b = phon_words(_punct(heard_text))
     if a == b:
         return True, None
     # The recogniser writes "infer" as "in fur" and "a cross" as "across". The
@@ -473,9 +502,9 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
             if len(cells) >= 4 and cells[3] != 'word':
                 kept.append(row)
     with open(path, 'w', encoding='utf-8') as fh:
-        fh.write('clip\texpected\theard\tsource\n')
+        fh.write('clip\texpected\theard\tsource\treason\n')
         for name, want, got in allowed:
-            fh.write('%s\t%s\t%s\tword\n' % (name, want, got))
+            fh.write('%s\t%s\t%s\tword\t%s\n' % (name, want, got, allowance_reason(want, got)))
         for row in kept:
             fh.write(row + '\n')
     if allowed:

@@ -1,4 +1,4 @@
-clip	expected	heard
-B2U9-34-natural.mp3	thewordishandover	thewordishandover | word split or stress only, 0 phoneme(s): 'hˈænd ˈoʊvɚ' vs 'hˈændoʊvɚ'
-B2U9-34-slow.mp3	thewordishandover	thewordishandover | word split or stress only, 0 phoneme(s): 'hˈænd ˈoʊvɚ' vs 'hˈændoʊvɚ'
-B2U9S-31-sentence.mp3	thenewrotaisonthenoticeboardbythelift	thenewrotaisonthenoticeboardbythelift | word split or stress only, 0 phoneme(s): 'ðə nˈuː ɹˈoʊɾə ɪz ɔnðə nˈoʊɾɪsbˌɔːɹd baɪ ðə lˈɪft' vs 'ðə nˈuː ɹˈoʊɾə ɪz ɔnðə nˈoʊɾɪs bˈɔːɹd baɪ ðə lˈɪft'
+clip	expected	heard	source	reason
+B2U9-34-natural.mp3	thewordishandover	thewordishandover | word split or stress only, 0 phoneme(s): 'hˈænd ˈoʊvɚ' vs 'hˈændoʊvɚ'	word	sound
+B2U9-34-slow.mp3	thewordishandover	thewordishandover | word split or stress only, 0 phoneme(s): 'hˈænd ˈoʊvɚ' vs 'hˈændoʊvɚ'	word	sound
+B2U9S-31-sentence.mp3	thenewrotaisonthenoticeboardbythelift	thenewrotaisonthenoticeboardbythelift | word split or stress only, 0 phoneme(s): 'ðə nˈuː ɹˈoʊɾə ɪz ɔnðə nˈoʊɾɪsbˌɔːɹd baɪ ðə lˈɪft' vs 'ðə nˈuː ɹˈoʊɾə ɪz ɔnðə nˈoʊɾɪs bˈɔːɹd baɪ ðə lˈɪft'	word	sound
