@@ -187,6 +187,13 @@ def en_forms(word):
     return out
 
 
+# An irregular past is the same word in another form. The rule is that the
+# example shows the card's word; "ran up" shows run up, and rewriting the card to
+# suit this test would be the tail wagging the dog.
+IRREGULAR = {'run': ['ran'], 'run up': ['ran up'], 'set aside': ['set aside'],
+             'owe': ['owed'], 'repay': ['repaid']}
+
+
 def shows_en(sentence, word):
     text = (sentence or '').lower()
     if any(re.search(r'\b' + re.escape(f) + r'\b', text) for f in en_forms(word)):
@@ -196,6 +203,11 @@ def shows_en(sentence, word):
     if len(tokens) > 1:
         pos = -1
         for t in tokens:
+            if pos < 0 and t in IRREGULAR:
+                m = re.compile(r'\b(?:' + '|'.join(re.escape(f) for f in [t] + IRREGULAR[t]) + r')\b').search(text)
+                if m:
+                    pos = m.start()
+                    continue
             m = re.compile(r'\b' + re.escape(t) + r'\w*\b').search(text, pos + 1)
             if not m:
                 return False

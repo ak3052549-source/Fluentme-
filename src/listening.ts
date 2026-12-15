@@ -1404,7 +1404,11 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
 };
 
-export const LISTEN_ROLES: Record<string, { a: string; b: string; c?: string; r?: string; d?: string }> = {
+// a and b are optional because a dialogue may be cast on another pair of the
+// three recorded voices: B2U12's bank call is B and C, and its savings visit is
+// A and C. The screens read this through `any`, so a missing letter is a line
+// with no label rather than a crash.
+export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; r?: string; d?: string }> = {
     D66: { a: 'أنت', b: 'موظف الاستقبال في العيادة' },
     D67: { a: 'أنت', b: 'مساعدك' },
     D68: { a: 'أنت', b: 'صديقك' },
@@ -1509,6 +1513,9 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; c?: string; r?
     D126: { a: 'فريدة', b: 'حسن' },
     D127: { a: 'فريدة', b: 'حسن' },
     D128: { a: 'فريدة', b: 'حسن', c: 'المدير' },
+    D129: { a: 'منى', b: 'طارق' },
+    D130: { b: 'طارق', c: 'موظف البنك' },
+    D131: { a: 'نادية', c: 'موظفة البنك' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },

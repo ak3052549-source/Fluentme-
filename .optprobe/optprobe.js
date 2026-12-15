@@ -21317,6 +21317,1029 @@ var B2U11_AR = {
 	"B2U11-35": "يتراجع عن مطلبه",
 	"B2U11-36": "يرفض عرضًا"
 };
+// src/data/b2u12.ts
+var B2U12 = [
+	{
+		"id": "B2U12-1",
+		"unit": "B2U12",
+		"en": "income",
+		"pos": "اسم",
+		"sense": "the money that comes in each month",
+		"ex_en": "Our income is the same every month, but the bills are not",
+		"ex_ar": "دخلنا هو نفسه كل شهر، لكن الفواتير ليست كذلك.",
+		"section": "B2U12S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-2",
+		"unit": "B2U12",
+		"en": "wage",
+		"pos": "اسم",
+		"sense": "money paid for work, usually by the hour or the week",
+		"ex_en": "His wage is paid every Friday, and it changes with the shifts",
+		"ex_ar": "يُدفع أجره كل جمعة، ويتغيّر مع الورديات.",
+		"section": "B2U12S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-3",
+		"unit": "B2U12",
+		"en": "allowance",
+		"pos": "اسم",
+		"sense": "a fixed amount given regularly for a purpose",
+		"ex_en": "We give each child a monthly allowance for the bus and the phone",
+		"ex_ar": "نعطي كل طفل مبلغًا شهريًا مخصّصًا للمواصلات والهاتف.",
+		"section": "B2U12S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-4",
+		"unit": "B2U12",
+		"en": "pension",
+		"pos": "اسم",
+		"sense": "money paid to someone who has stopped working",
+		"ex_en": "Her pension covers the rent and very little else",
+		"ex_ar": "معاشها يغطّي الإيجار وقليلًا جدًا غيره.",
+		"section": "B2U12S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-5",
+		"unit": "B2U12",
+		"en": "savings",
+		"pos": "اسم",
+		"sense": "money kept aside for later",
+		"ex_en": "Our savings are for the summer, and we do not touch them in winter",
+		"ex_ar": "مدّخراتنا للصيف، ولا نمسّها في الشتاء.",
+		"section": "B2U12S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-6",
+		"unit": "B2U12",
+		"en": "fund",
+		"pos": "اسم",
+		"sense": "money kept or collected for one purpose",
+		"ex_en": "The building fund pays for the stairs and the lift",
+		"ex_ar": "صندوق العمارة يدفع ثمن السلّم والمصعد.",
+		"section": "B2U12S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-7",
+		"unit": "B2U12",
+		"en": "pot",
+		"pos": "اسم",
+		"sense": "an amount of money collected for something small",
+		"ex_en": "There is a small pot for tea and coffee in the office",
+		"ex_ar": "هناك مبلغ صغير مجمّع للشاي والقهوة في المكتب.",
+		"section": "B2U12S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-8",
+		"unit": "B2U12",
+		"en": "cushion",
+		"pos": "اسم",
+		"sense": "money kept so that a shock does not hurt",
+		"ex_en": "Keep a cushion of one month's expenses before you invest anything",
+		"ex_ar": "احتفظ باحتياطي يغطّي مصروف شهر قبل أن تستثمر أي شيء.",
+		"section": "B2U12S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-9",
+		"unit": "B2U12",
+		"en": "invest",
+		"pos": "فعل",
+		"sense": "put money into something to get more later",
+		"ex_en": "We invest the extra in the children's school, not in the flat",
+		"ex_ar": "نستثمر الفائض في مدرسة الأطفال، لا في الشقة.",
+		"section": "B2U12S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-10",
+		"unit": "B2U12",
+		"en": "amount",
+		"pos": "اسم",
+		"sense": "how much of something there is",
+		"ex_en": "The amount left on the twenty-fifth decides the rest of the month",
+		"ex_ar": "المبلغ المتبقي في الخامس والعشرين يحدّد بقية الشهر.",
+		"section": "B2U12S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-11",
+		"unit": "B2U12",
+		"en": "increase",
+		"pos": "اسم",
+		"sense": "a rise in size, number or price",
+		"ex_en": "The increase in the electricity bill was forty pounds",
+		"ex_ar": "الزيادة في فاتورة الكهرباء كانت أربعين جنيهًا.",
+		"section": "B2U12S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-12",
+		"unit": "B2U12",
+		"en": "reduce",
+		"pos": "فعل",
+		"sense": "make something smaller",
+		"ex_en": "We reduce the food budget in Ramadan and spend it on visits",
+		"ex_ar": "نقلّل ميزانية الطعام في رمضان ونصرفها على الزيارات.",
+		"section": "B2U12S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-13",
+		"unit": "B2U12",
+		"en": "rise",
+		"pos": "اسم",
+		"sense": "an increase in price or level",
+		"ex_en": "The rise in bread prices came in the same week as the rent",
+		"ex_ar": "جاء ارتفاع أسعار الخبز في الأسبوع نفسه الذي جاء فيه الإيجار.",
+		"section": "B2U12S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-14",
+		"unit": "B2U12",
+		"en": "monthly",
+		"pos": "صفة",
+		"sense": "happening once a month",
+		"ex_en": "Our monthly total is written on the last page of the notebook",
+		"ex_ar": "إجمالينا الشهري مكتوب في الصفحة الأخيرة من الدفتر.",
+		"section": "B2U12S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-15",
+		"unit": "B2U12",
+		"en": "annual",
+		"pos": "صفة",
+		"sense": "happening once a year",
+		"ex_en": "The annual insurance payment is the one that hurts",
+		"ex_ar": "دفعة التأمين السنوية هي التي تُوجع.",
+		"section": "B2U12S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-16",
+		"unit": "B2U12",
+		"en": "household",
+		"pos": "اسم",
+		"sense": "all the people who live in one home",
+		"ex_en": "A household of five uses more water than the meter expects",
+		"ex_ar": "أُسرة من خمسة أفراد تستهلك ماءً أكثر مما يتوقّعه العدّاد.",
+		"section": "B2U12S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-17",
+		"unit": "B2U12",
+		"en": "budget",
+		"pos": "صفة",
+		"sense": "cheap enough for a fixed plan",
+		"ex_en": "We booked a budget hotel and put the difference into the tickets",
+		"ex_ar": "حجزنا فندقًا اقتصاديًا ووضعنا الفرق في التذاكر.",
+		"section": "B2U12S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-18",
+		"unit": "B2U12",
+		"en": "deficit",
+		"pos": "اسم",
+		"sense": "the amount by which spending is more than income",
+		"ex_en": "The deficit this month is small, but it is the third in a row",
+		"ex_ar": "العجز هذا الشهر صغير، لكنه الثالث على التوالي.",
+		"section": "B2U12S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-19",
+		"unit": "B2U12",
+		"en": "economy",
+		"pos": "اسم",
+		"sense": "careful use of money so that nothing is wasted",
+		"ex_en": "The economy of cooking at home is not only about money",
+		"ex_ar": "اقتصاد الطبخ في البيت ليس في المال وحده.",
+		"section": "B2U12S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-20",
+		"unit": "B2U12",
+		"en": "finance",
+		"pos": "اسم",
+		"sense": "the management of money",
+		"ex_en": "He studies finance and keeps his own accounts in a notebook",
+		"ex_ar": "يدرس إدارة المال ويحتفظ بحساباته في دفتر.",
+		"section": "B2U12S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-21",
+		"unit": "B2U12",
+		"en": "economical",
+		"pos": "صفة",
+		"sense": "using little money or fuel for what it does",
+		"ex_en": "A small economical car costs less than the bus every month",
+		"ex_ar": "سيارة صغيرة موفّرة تكلّف شهريًا أقل من المواصلات.",
+		"section": "B2U12S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-22",
+		"unit": "B2U12",
+		"en": "wasteful",
+		"pos": "صفة",
+		"sense": "using more than is needed",
+		"ex_en": "Leaving the water running is wasteful, and the bill shows it",
+		"ex_ar": "ترك الماء جاريًا إسراف، والفاتورة تُظهر ذلك.",
+		"section": "B2U12S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-23",
+		"unit": "B2U12",
+		"en": "mortgage",
+		"pos": "اسم",
+		"sense": "a loan taken to buy a home",
+		"ex_en": "The mortgage takes a third of their income for twenty years",
+		"ex_ar": "القرض العقاري يأخذ ثلث دخلهما لمدة عشرين سنة.",
+		"section": "B2U12S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-24",
+		"unit": "B2U12",
+		"en": "loan",
+		"pos": "اسم",
+		"sense": "money borrowed and paid back over time",
+		"ex_en": "We took a small loan for the car and paid it in a year",
+		"ex_ar": "أخذنا قرضًا صغيرًا للسيارة وسدّدناه في سنة.",
+		"section": "B2U12S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-25",
+		"unit": "B2U12",
+		"en": "debt",
+		"pos": "اسم",
+		"sense": "money that you owe",
+		"ex_en": "The debt is not large, but the interest makes it grow",
+		"ex_ar": "الدَّين ليس كبيرًا، لكن الفائدة تجعله يكبر.",
+		"section": "B2U12S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-26",
+		"unit": "B2U12",
+		"en": "owe",
+		"pos": "فعل",
+		"sense": "have to pay money to someone",
+		"ex_en": "I owe the pharmacy sixty pounds until Thursday",
+		"ex_ar": "عليّ للصيدلية ستون جنيهًا حتى الخميس.",
+		"section": "B2U12S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-27",
+		"unit": "B2U12",
+		"en": "repay",
+		"pos": "فعل",
+		"sense": "pay money back",
+		"ex_en": "We repay the loan on the first of the month, before anything else",
+		"ex_ar": "نسدّد القرض في أول الشهر، قبل أي شيء آخر.",
+		"section": "B2U12S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-28",
+		"unit": "B2U12",
+		"en": "debit",
+		"pos": "اسم",
+		"sense": "money taken out of an account",
+		"ex_en": "Every debit on the statement is small, and together they are the problem",
+		"ex_ar": "كل خصم في الكشف صغير، ومجموعها هو المشكلة.",
+		"section": "B2U12S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-29",
+		"unit": "B2U12",
+		"en": "financial",
+		"pos": "صفة",
+		"sense": "connected with money",
+		"ex_en": "The financial year here ends in June, not December",
+		"ex_ar": "السنة المالية هنا تنتهي في يونيو، لا في ديسمبر.",
+		"section": "B2U12S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-30",
+		"unit": "B2U12",
+		"en": "luxury",
+		"pos": "اسم",
+		"sense": "something pleasant that you do not need",
+		"ex_en": "The weekly taxi is the one luxury we kept",
+		"ex_ar": "التاكسي الأسبوعي هو الرفاهية الوحيدة التي أبقيناها.",
+		"section": "B2U12S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-31",
+		"unit": "B2U12",
+		"en": "stingy",
+		"pos": "صفة",
+		"sense": "unwilling to spend money",
+		"ex_en": "He is not stingy; he is paying a loan and he says so",
+		"ex_ar": "ليس بخيلًا؛ إنه يسدّد قرضًا ويقول ذلك.",
+		"section": "B2U12S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-32",
+		"unit": "B2U12",
+		"en": "wealthy",
+		"pos": "صفة",
+		"sense": "having a lot of money",
+		"ex_en": "The wealthy families in the street pay the same for water",
+		"ex_ar": "العائلات الثرية في الشارع تدفع نفس ثمن الماء.",
+		"section": "B2U12S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-33",
+		"unit": "B2U12",
+		"en": "bankrupt",
+		"pos": "فعل",
+		"sense": "make someone unable to pay their debts",
+		"ex_en": "One bad season can bankrupt a small shop",
+		"ex_ar": "موسم سيئ واحد قد يُفلِس متجرًا صغيرًا.",
+		"section": "B2U12S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-34",
+		"unit": "B2U12",
+		"en": "factor in",
+		"pos": "فعل مركب",
+		"sense": "include something in your plan",
+		"ex_en": "Factor in the school fees before you decide on the flat",
+		"ex_ar": "ضع مصاريف المدرسة في الحساب قبل أن تقرّر أمر الشقة.",
+		"section": "B2U12S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-35",
+		"unit": "B2U12",
+		"en": "run up",
+		"pos": "فعل مركب",
+		"sense": "let a bill or a debt grow",
+		"ex_en": "They ran up a bill on the phone and paid it in three parts",
+		"ex_ar": "راكموا فاتورة على الهاتف وسدّدوها على ثلاث دفعات.",
+		"section": "B2U12S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U12-36",
+		"unit": "B2U12",
+		"en": "set aside",
+		"pos": "فعل مركب",
+		"sense": "keep money for a purpose",
+		"ex_en": "Set aside the rent on the first day, and the rest is easier",
+		"ex_ar": "اعزل الإيجار جانبًا في اليوم الأول، والباقي يصبح أسهل.",
+		"section": "B2U12S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U12_PATTERNS = [{
+	"id": "B2U12-P1",
+	"unit": "B2U12",
+	"frame": "go down",
+	"title_ar": "ينخفض",
+	"en": "The electricity bill went down after we changed the bulbs.",
+	"ar": "انخفضت فاتورة الكهرباء بعد أن غيّرنا اللمبات.",
+	"when_ar": "نستخدم go down لرقم أو سعر أو فاتورة تنخفض. والفعل لازم، فلا يأتي بعده مفعول: الفاتورة هي التي تنخفض، لا نحن من ينخفضها.",
+	"examples": [
+		{
+			"en": "The electricity bill went down after we changed the bulbs.",
+			"ok": true
+		},
+		{
+			"en": "Prices go down in the last week of the month.",
+			"ok": true
+		},
+		{
+			"en": "Our monthly total has gone down by two hundred pounds.",
+			"ok": true
+		},
+		{
+			"en": "We went down the bill by changing the bulbs.",
+			"ok": false,
+			"why_ar": "go down لا تأخذ مفعولًا؛ الصواب The bill went down"
+		},
+		{
+			"en": "The bill was went down last month.",
+			"ok": false,
+			"why_ar": "go down فعل لازم، ولا يُبنى للمجهول"
+		}
+	]
+}, {
+	"id": "B2U12-P2",
+	"unit": "B2U12",
+	"frame": "the more … the less",
+	"title_ar": "كلما … كلما قلّ",
+	"en": "The more you set aside on the first day, the less the deficit is at the end.",
+	"ar": "كلما عزلت في اليوم الأول أكثر، قلّ العجز في النهاية.",
+	"when_ar": "نستخدم the more … the less لربط زيادة شيء بنقصان شيء آخر، بمعنى «كلما … كلما قلّ». كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة، والجزء الأول شرط والثاني نتيجته، ولا نستخدم if معها.",
+	"examples": [
+		{
+			"en": "The more you set aside on the first day, the less the deficit is at the end.",
+			"ok": true
+		},
+		{
+			"en": "The more we cook at home, the less the monthly total is.",
+			"ok": true
+		},
+		{
+			"en": "The less you owe on the card, the less interest you pay.",
+			"ok": true
+		},
+		{
+			"en": "The more you set aside, the deficit is less.",
+			"ok": false,
+			"why_ar": "الجزء الثاني يبدأ بـ the أيضًا: the less the deficit is"
+		},
+		{
+			"en": "If you set aside more, you have less deficit.",
+			"ok": false,
+			"why_ar": "الصيغة المطلوبة the more … the less، ولا تُستخدم if معها"
+		}
+	]
+}];
+var B2U12_UNIT = {
+	"id": "B2U12",
+	"level": "B2",
+	"title_ar": "إدارة مصروفات الشهر",
+	"title_en": "Manage a monthly budget",
+	"goal_ar": "تدير مصروف الشهر: ترى ما يدخل وما يخرج، وتعزل المال قبل أن يختفي، وتتحدث عن الدَّين والمدّخرات بلا تخمين.",
+	"vocab_ids": [
+		"B2U12-1",
+		"B2U12-2",
+		"B2U12-3",
+		"B2U12-4",
+		"B2U12-5",
+		"B2U12-6",
+		"B2U12-7",
+		"B2U12-8",
+		"B2U12-9",
+		"B2U12-10",
+		"B2U12-11",
+		"B2U12-12",
+		"B2U12-13",
+		"B2U12-14",
+		"B2U12-15",
+		"B2U12-16",
+		"B2U12-17",
+		"B2U12-18",
+		"B2U12-19",
+		"B2U12-20",
+		"B2U12-21",
+		"B2U12-22",
+		"B2U12-23",
+		"B2U12-24",
+		"B2U12-25",
+		"B2U12-26",
+		"B2U12-27",
+		"B2U12-28",
+		"B2U12-29",
+		"B2U12-30",
+		"B2U12-31",
+		"B2U12-32",
+		"B2U12-33",
+		"B2U12-34",
+		"B2U12-35",
+		"B2U12-36"
+	],
+	"sections": [
+		{
+			"id": "B2U12S1",
+			"title_ar": "ندخل الشهر بما عندنا",
+			"vocab_ids": [
+				"B2U12-1",
+				"B2U12-2",
+				"B2U12-3",
+				"B2U12-4",
+				"B2U12-5",
+				"B2U12-6",
+				"B2U12-7",
+				"B2U12-8",
+				"B2U12-9"
+			]
+		},
+		{
+			"id": "B2U12S2",
+			"title_ar": "نقيس الشهر",
+			"vocab_ids": [
+				"B2U12-10",
+				"B2U12-11",
+				"B2U12-12",
+				"B2U12-13",
+				"B2U12-14",
+				"B2U12-15"
+			]
+		},
+		{
+			"id": "B2U12S3",
+			"title_ar": "نضبط الإنفاق",
+			"vocab_ids": [
+				"B2U12-16",
+				"B2U12-17",
+				"B2U12-18",
+				"B2U12-19",
+				"B2U12-20",
+				"B2U12-21",
+				"B2U12-22"
+			]
+		},
+		{
+			"id": "B2U12S4",
+			"title_ar": "ما علينا",
+			"vocab_ids": [
+				"B2U12-23",
+				"B2U12-24",
+				"B2U12-25",
+				"B2U12-26",
+				"B2U12-27",
+				"B2U12-28",
+				"B2U12-29"
+			]
+		},
+		{
+			"id": "B2U12S5",
+			"title_ar": "نختار ما نبقيه",
+			"vocab_ids": [
+				"B2U12-30",
+				"B2U12-31",
+				"B2U12-32",
+				"B2U12-33",
+				"B2U12-34",
+				"B2U12-35",
+				"B2U12-36"
+			]
+		}
+	]
+};
+// src/data/b2u12grammar.ts
+var B2U12_GRAMMAR = [{
+	"id": "B2G12",
+	"unit": "B2U12",
+	"level": "B2",
+	"order": 109,
+	"guide_before_practice": true,
+	"title_ar": "the more … the less",
+	"title_en": "the more … the less",
+	"rule_ar": "نستخدم the more … the less لربط زيادة شيء بنقصان شيء آخر، بمعنى «كلما … كلما قلّ». كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة، والجزء الأول شرط والثاني نتيجته، ولا نستخدم if معها.",
+	"forms": [
+		{
+			"label": "الجزء الأول شرطًا",
+			"example": "The more you set aside on the first day, the less the deficit is at the end."
+		},
+		{
+			"label": "وصف مكانيّ في الجزء الثاني",
+			"example": "The more we cook at home, the less the monthly total is."
+		},
+		{
+			"label": "مع الأفعال",
+			"example": "The less you owe on the card, the less interest you pay."
+		}
+	],
+	"examples": [
+		"The more you set aside on the first day, the less the deficit is at the end.",
+		"The more we cook at home, the less the monthly total is.",
+		"The less you owe on the card, the less interest you pay."
+	],
+	"example": "The more you set aside on the first day, the less the deficit is at the end. / The more we cook at home, the less the monthly total is. / The less you owe on the card, the less interest you pay.",
+	"common_mistake_ar": "الخطأ|\nThe more you set aside, the deficit is less.\nالصواب|\nThe more you set aside, the less the deficit is.\n",
+	"words_used": [
+		"B2U12-14",
+		"B2U12-18",
+		"B2U12-26",
+		"B2U12-36"
+	],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence is correct?",
+		"options": [
+			"The more you set aside, the less the deficit is.",
+			"The more you set aside, the deficit is less.",
+			"More you set aside, less the deficit is.",
+			"The more you set aside, the less is the deficit cost."
+		],
+		"answer": 0,
+		"why": "Both halves take the + comparative."
+	}, {
+		"kind": "choice",
+		"q": "The less you owe on the card, the less interest you pay. What does this mean?",
+		"options": [
+			"You pay less interest when you owe less on the card.",
+			"You pay more interest when you owe less on the card.",
+			"Owing less has nothing to do with interest.",
+			"You pay no interest at all."
+		],
+		"answer": 0,
+		"why": "The first half is the condition and the second is its result."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u12dialogues.ts
+var B2U12_DIALOGUES = [
+	{
+		"id": "D129",
+		"title_ar": "الميزانية",
+		"title_en": "The budget",
+		"scene_ar": "أول الشهر: منى وطارق على طاولة المطبخ مع الراتب والدفتر.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The salary came in last night, and the notebook is open.",
+				"ar": "نزل الراتب ليلة أمس، والدفتر مفتوح."
+			},
+			{
+				"who": "B",
+				"en": "Then start with the rent, before anything else.",
+				"ar": "إذن ابدأ بالإيجار، قبل أي شيء آخر."
+			},
+			{
+				"who": "A",
+				"en": "The rent is set aside already. It left the account this morning.",
+				"ar": "الإيجار معزول بالفعل. خرج من الحساب هذا الصباح."
+			},
+			{
+				"who": "B",
+				"en": "Good. What is the amount left?",
+				"ar": "جيد. كم المبلغ المتبقي؟"
+			},
+			{
+				"who": "A",
+				"en": "Four thousand two hundred, and that is less than last month.",
+				"ar": "أربعة آلاف ومئتان، وهذا أقل من الشهر الماضي."
+			},
+			{
+				"who": "B",
+				"en": "Less because the electricity went up, not because we spent more.",
+				"ar": "أقل لأن الكهرباء ارتفعت، لا لأننا صرفنا أكثر."
+			},
+			{
+				"who": "A",
+				"en": "The increase was forty pounds, and the water came with it.",
+				"ar": "الزيادة كانت أربعين جنيهًا، والماء جاء معها."
+			},
+			{
+				"who": "B",
+				"en": "Factor in the school fees before we divide anything.",
+				"ar": "ضع مصاريف المدرسة في الحساب قبل أن نقسّم أي شيء."
+			},
+			{
+				"who": "A",
+				"en": "They are due on the tenth, and they are the largest line.",
+				"ar": "موعدها العاشر، وهي أكبر بند."
+			},
+			{
+				"who": "B",
+				"en": "So the food budget goes down this month, and we cook more.",
+				"ar": "إذن ميزانية الطعام تنخفض هذا الشهر، ونطبخ أكثر."
+			},
+			{
+				"who": "A",
+				"en": "The more we cook at home, the less the food bill is. That is not new.",
+				"ar": "كلما طبخنا في البيت أكثر، قلّت فاتورة الطعام. هذا ليس جديدًا."
+			},
+			{
+				"who": "B",
+				"en": "Then write it down as a rule, not as a hope.",
+				"ar": "إذن اكتبها قاعدة، لا أمنية."
+			},
+			{
+				"who": "A",
+				"en": "I will. And the taxi?",
+				"ar": "سأفعل. والتاكسي؟"
+			},
+			{
+				"who": "B",
+				"en": "One a week, and the rest by bus.",
+				"ar": "واحد في الأسبوع، والباقي بالمواصلات."
+			},
+			{
+				"who": "A",
+				"en": "That is the only luxury I kept last month, and it cost us three hundred.",
+				"ar": "هذه الرفاهية الوحيدة التي أبقيتها الشهر الماضي، وكلّفتنا ثلاثمئة."
+			},
+			{
+				"who": "B",
+				"en": "Keep it. A month with no luxury is a month people give up on.",
+				"ar": "أبقها. الشهر الذي لا رفاهية فيه هو شهر يستسلم فيه الناس."
+			},
+			{
+				"who": "A",
+				"en": "Then the deficit is small, and it is the third month in a row.",
+				"ar": "إذن العجز صغير، وهو الشهر الثالث على التوالي."
+			},
+			{
+				"who": "B",
+				"en": "Small three times is not small. Look at the total, not the month.",
+				"ar": "صغير ثلاث مرات ليس صغيرًا. انظر إلى الإجمالي، لا إلى الشهر."
+			},
+			{
+				"who": "A",
+				"en": "The monthly total is on the last page. It has gone down twice this year.",
+				"ar": "الإجمالي الشهري في الصفحة الأخيرة. انخفض مرتين هذا العام."
+			},
+			{
+				"who": "B",
+				"en": "Then we are doing something right. Close the notebook, and we start again on the twenty-fifth.",
+				"ar": "إذن نحن نفعل شيئًا صحيحًا. أغلق الدفتر، ونبدأ من جديد في الخامس والعشرين."
+			}
+		]
+	},
+	{
+		"id": "D130",
+		"title_ar": "الدَّين",
+		"title_en": "The debt",
+		"scene_ar": "في الرابع عشر، يتصل طارق بالبنك عن قرض سيارة أخذه قبل سنتين وفاتورة بطاقة لم يتابعها.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "C",
+				"en": "Good morning, how can I help?",
+				"ar": "صباح الخير، كيف أساعدك؟"
+			},
+			{
+				"who": "B",
+				"en": "I want the amount I still owe on the car loan.",
+				"ar": "أريد المبلغ المتبقي عليّ من قرض السيارة."
+			},
+			{
+				"who": "C",
+				"en": "One moment. The balance is eleven thousand, and the next payment is on the first.",
+				"ar": "لحظة. الرصيد أحد عشر ألفًا، والدفعة القادمة في الأول."
+			},
+			{
+				"who": "B",
+				"en": "That matches what I have. Now the card.",
+				"ar": "هذا يطابق ما لديّ. والآن البطاقة."
+			},
+			{
+				"who": "C",
+				"en": "The card shows a debit of six hundred this month that you did not repay.",
+				"ar": "على البطاقة خصم بستمئة هذا الشهر لم تسدّده."
+			},
+			{
+				"who": "B",
+				"en": "Six hundred? I paid the card in full on the third.",
+				"ar": "ستمئة؟ لقد سدّدت البطاقة كاملة في الثالث."
+			},
+			{
+				"who": "C",
+				"en": "You paid the amount you saw, and two charges came after it.",
+				"ar": "سدّدت المبلغ الذي رأيته، وجاء خصمان بعده."
+			},
+			{
+				"who": "B",
+				"en": "So I ran up a bill without noticing.",
+				"ar": "إذن راكمت فاتورة دون أن أنتبه."
+			},
+			{
+				"who": "C",
+				"en": "It happens when the card is used for small things.",
+				"ar": "يحدث ذلك حين تُستخدم البطاقة في أشياء صغيرة."
+			},
+			{
+				"who": "B",
+				"en": "Small things are the problem. I will repay it this week.",
+				"ar": "الأشياء الصغيرة هي المشكلة. سأسدّدها هذا الأسبوع."
+			},
+			{
+				"who": "C",
+				"en": "There is also a fee for the late payment.",
+				"ar": "هناك أيضًا رسم على الدفع المتأخر."
+			},
+			{
+				"who": "B",
+				"en": "How much?",
+				"ar": "كم؟"
+			},
+			{
+				"who": "C",
+				"en": "Fifty pounds, and it goes on the next statement.",
+				"ar": "خمسون جنيهًا، وتُضاف إلى الكشف القادم."
+			},
+			{
+				"who": "B",
+				"en": "Fine. And if I want to repay the loan earlier?",
+				"ar": "حسنًا. وإن أردت سدّاد القرض قبل موعده؟"
+			},
+			{
+				"who": "C",
+				"en": "You can, and the interest goes down when you do.",
+				"ar": "يمكنك، وتنخفض الفائدة حين تفعل."
+			},
+			{
+				"who": "B",
+				"en": "How much less?",
+				"ar": "كم أقل؟"
+			},
+			{
+				"who": "C",
+				"en": "The less time you take, the less interest you pay. I can send the figure.",
+				"ar": "كلما أخذت وقتًا أقل، دفعت فائدة أقل. أستطيع إرسال الرقم."
+			},
+			{
+				"who": "B",
+				"en": "Send it. And stop the card until I see the statement.",
+				"ar": "أرسله. وأوقف البطاقة حتى أرى الكشف."
+			},
+			{
+				"who": "C",
+				"en": "I can stop it today. The debt stays as it is until you pay.",
+				"ar": "أستطيع إيقافها اليوم. الدَّين يبقى كما هو حتى تسدّد."
+			},
+			{
+				"who": "B",
+				"en": "Then stop it. I would rather owe one thing I can see than ten I cannot.",
+				"ar": "إذن أوقفها. أفضّل أن أكون مدينًا بشيء واحد أراه على عشرة لا أراها."
+			},
+			{
+				"who": "C",
+				"en": "Done. The confirmation will reach you by message within the hour.",
+				"ar": "تم. سيصلك التأكيد برسالة خلال ساعة."
+			}
+		]
+	},
+	{
+		"id": "D131",
+		"title_ar": "المدّخرات",
+		"title_en": "The savings",
+		"scene_ar": "يوم سبت، نادية أخت منى تفتح حساب مدّخرات، والموظف يسألها سؤالًا لا تعرف جوابه.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "C",
+				"en": "You want an account for savings. How much can you set aside each month?",
+				"ar": "تريدين حسابًا للمدّخرات. كم تستطيعين أن تعزلي كل شهر؟"
+			},
+			{
+				"who": "A",
+				"en": "I do not know the number. That is why I am here.",
+				"ar": "لا أعرف الرقم. لهذا أنا هنا."
+			},
+			{
+				"who": "C",
+				"en": "Then let us find it. What comes in?",
+				"ar": "إذن لنجده. كم يدخل؟"
+			},
+			{
+				"who": "A",
+				"en": "My wage is fixed, and there is a small allowance from my father.",
+				"ar": "أجري ثابت، وهناك مبلغ مخصّص صغير من أبي."
+			},
+			{
+				"who": "C",
+				"en": "And what goes out that you cannot change?",
+				"ar": "وما يخرج ولا يمكنك تغييره؟"
+			},
+			{
+				"who": "A",
+				"en": "The rent, the loan on the washing machine, and the pension I pay for my mother.",
+				"ar": "الإيجار، وقرض الغسالة، والمعاش الذي أدفعه لأمي."
+			},
+			{
+				"who": "C",
+				"en": "That is a household of two, and the fixed part is more than half.",
+				"ar": "هذه أُسرة من فردين، والجزء الثابت أكثر من النصف."
+			},
+			{
+				"who": "A",
+				"en": "It is. The rest goes in small amounts and disappears.",
+				"ar": "نعم. الباقي يذهب في مبالغ صغيرة ويختفي."
+			},
+			{
+				"who": "C",
+				"en": "Then the first step is not saving, it is seeing. Keep every receipt for one month.",
+				"ar": "إذن الخطوة الأولى ليست الادخار، بل الرؤية. احتفظي بكل إيصال لشهر."
+			},
+			{
+				"who": "A",
+				"en": "One month of receipts?",
+				"ar": "شهر من الإيصالات؟"
+			},
+			{
+				"who": "C",
+				"en": "One month. The more you see, the less you guess.",
+				"ar": "شهر واحد. كلما رأيت أكثر، خمّنت أقل."
+			},
+			{
+				"who": "A",
+				"en": "And after that?",
+				"ar": "وبعد ذلك؟"
+			},
+			{
+				"who": "C",
+				"en": "We take the smallest amount that hurts, and we set it aside on the first day.",
+				"ar": "نأخذ أصغر مبلغ يُوجع، ونعزله في اليوم الأول."
+			},
+			{
+				"who": "A",
+				"en": "If it hurts, I will stop after two months.",
+				"ar": "إن كان يُوجع، سأتوقف بعد شهرين."
+			},
+			{
+				"who": "C",
+				"en": "That is why it must be small. A cushion is built slowly or not at all.",
+				"ar": "لهذا يجب أن يكون صغيرًا. الاحتياطي يُبنى ببطء أو لا يُبنى."
+			},
+			{
+				"who": "A",
+				"en": "How much would you suggest?",
+				"ar": "كم تقترح؟"
+			},
+			{
+				"who": "C",
+				"en": "Five hundred a month, and the fund stays closed for the first year.",
+				"ar": "خمس مئة في الشهر، ويبقى الصندوق مغلقًا في السنة الأولى."
+			},
+			{
+				"who": "A",
+				"en": "And if I need it in an emergency?",
+				"ar": "وإن احتجته في طارئ؟"
+			},
+			{
+				"who": "C",
+				"en": "Then you use it, and you start again. That is not failure.",
+				"ar": "إذن تستخدمينه، وتبدأين من جديد. هذا ليس فشلًا."
+			},
+			{
+				"who": "A",
+				"en": "My sister keeps her savings in a pot at home. She says banks are for the wealthy.",
+				"ar": "أختي تحتفظ بمدّخراتها في حصّالة في البيت. تقول إن البنوك للأثرياء."
+			},
+			{
+				"who": "C",
+				"en": "A pot at home is a start, but it does not grow, and it is easy to open.",
+				"ar": "الحصّالة في البيت بداية، لكنها لا تنمو، ومن السهل فتحها."
+			},
+			{
+				"who": "A",
+				"en": "Then open the account. I will bring the receipts in a month, and we will see the number.",
+				"ar": "إذن افتح الحساب. سأحضر الإيصالات بعد شهر، ونرى الرقم."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u12.ts
+var B2U12_AR = {
+	"B2U12-1": "دخل",
+	"B2U12-2": "أجر",
+	"B2U12-3": "مبلغ مخصّص",
+	"B2U12-4": "معاش",
+	"B2U12-5": "مدّخرات",
+	"B2U12-6": "صندوق مالي",
+	"B2U12-7": "مبلغ مجمّع",
+	"B2U12-8": "احتياطي مالي",
+	"B2U12-9": "يستثمر",
+	"B2U12-10": "مبلغ",
+	"B2U12-11": "زيادة",
+	"B2U12-12": "يقلّل",
+	"B2U12-13": "ارتفاع",
+	"B2U12-14": "شهري",
+	"B2U12-15": "سنوي",
+	"B2U12-16": "أُسرة المنزل",
+	"B2U12-17": "اقتصادي",
+	"B2U12-18": "عجز",
+	"B2U12-19": "اقتصاد",
+	"B2U12-20": "إدارة المال",
+	"B2U12-21": "موفّر",
+	"B2U12-22": "مُسرِف",
+	"B2U12-23": "قرض عقاري",
+	"B2U12-24": "قرض",
+	"B2U12-25": "دَين",
+	"B2U12-26": "يدين بـ",
+	"B2U12-27": "يسدّد",
+	"B2U12-28": "خصم من الحساب",
+	"B2U12-29": "مالي",
+	"B2U12-30": "رفاهية",
+	"B2U12-31": "بخيل",
+	"B2U12-32": "ثري",
+	"B2U12-33": "يُفلِس",
+	"B2U12-34": "يضع في الحساب",
+	"B2U12-35": "يراكم دَينًا أو فاتورة",
+	"B2U12-36": "يعزل جانبًا"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -49020,7 +50043,8 @@ var UNITS = [
 	B2U8,
 	B2U9,
 	B2U10,
-	B2U11
+	B2U11,
+	B2U12
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -49047,7 +50071,8 @@ var AR_FILES = {
 	B2U8: B2U8_AR,
 	B2U9: B2U9_AR,
 	B2U10: B2U10_AR,
-	B2U11: B2U11_AR
+	B2U11: B2U11_AR,
+	B2U12: B2U12_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -49085,7 +50110,8 @@ var D = {
 		B2U8_UNIT,
 		B2U9_UNIT,
 		B2U10_UNIT,
-		B2U11_UNIT
+		B2U11_UNIT,
+		B2U12_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -49116,7 +50142,8 @@ var D = {
 		...B2U8_GRAMMAR,
 		...B2U9_GRAMMAR,
 		...B2U10_GRAMMAR,
-		...B2U11_GRAMMAR
+		...B2U11_GRAMMAR,
+		...B2U12_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -49147,7 +50174,8 @@ var D = {
 		...B2U8_DIALOGUES,
 		...B2U9_DIALOGUES,
 		...B2U10_DIALOGUES,
-		...B2U11_DIALOGUES
+		...B2U11_DIALOGUES,
+		...B2U12_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -49178,7 +50206,8 @@ var D = {
 		...B2U8_PATTERNS,
 		...B2U9_PATTERNS,
 		...B2U10_PATTERNS,
-		...B2U11_PATTERNS
+		...B2U11_PATTERNS,
+		...B2U12_PATTERNS
 	]
 };
 // src/ar.ts
@@ -53841,6 +54870,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"To pay the debt and start again smaller.\""
 		}
+	],
+	D129: [
+		{
+			q: "In Listening 1, what is already set aside before the two start dividing the money?",
+			options: [
+				"The rent.",
+				"The school fees.",
+				"The taxi money.",
+				"The water bill."
+			],
+			answer: 0,
+			why: "\"The rent is set aside already. It left the account this morning.\""
+		},
+		{
+			q: "Why is the amount left smaller than last month?",
+			options: [
+				"The electricity bill went up.",
+				"They spent more on food.",
+				"The salary came late.",
+				"The rent was raised."
+			],
+			answer: 0,
+			why: "\"Less because the electricity went up, not because we spent more.\""
+		},
+		{
+			q: "What does Tarek say about the weekly taxi?",
+			options: [
+				"Keep it, because a month with no luxury is a month people give up on.",
+				"Cut it, because it costs three hundred.",
+				"Replace it with two bus trips.",
+				"Keep it only in winter."
+			],
+			answer: 0,
+			why: "\"Keep it. A month with no luxury is a month people give up on.\""
+		}
+	],
+	D130: [
+		{
+			q: "What does the clerk say Tarek still owes on the car loan?",
+			options: [
+				"Eleven thousand.",
+				"Six hundred.",
+				"Fifty pounds.",
+				"Four thousand two hundred."
+			],
+			answer: 0,
+			why: "\"The balance is eleven thousand, and the next payment is on the first.\""
+		},
+		{
+			q: "Why does the card show a debit of six hundred?",
+			options: [
+				"Two charges came after he paid the amount he saw.",
+				"He never paid the card at all.",
+				"The bank charged him twice for the loan.",
+				"He used the card abroad."
+			],
+			answer: 0,
+			why: "\"You paid the amount you saw, and two charges came after it.\""
+		},
+		{
+			q: "What does Tarek ask the clerk to do with the card?",
+			options: [
+				"Stop it until he sees the statement.",
+				"Raise its limit.",
+				"Move it to another account.",
+				"Pay the fee for him."
+			],
+			answer: 0,
+			why: "\"Send it. And stop the card until I see the statement.\""
+		}
+	],
+	D131: [
+		{
+			q: "What does the adviser ask Nadia to do first?",
+			options: [
+				"Keep every receipt for one month.",
+				"Open the account with five hundred.",
+				"Close the pot at home.",
+				"Bring her sister to the bank."
+			],
+			answer: 0,
+			why: "\"Then the first step is not saving, it is seeing. Keep every receipt for one month.\""
+		},
+		{
+			q: "How much does the adviser suggest she set aside each month?",
+			options: [
+				"Five hundred.",
+				"Two hundred.",
+				"One thousand.",
+				"Eleven thousand."
+			],
+			answer: 0,
+			why: "\"Five hundred a month, and the fund stays closed for the first year.\""
+		},
+		{
+			q: "What does the adviser say about the pot at home?",
+			options: [
+				"It does not grow and it is easy to open.",
+				"It is safer than a bank.",
+				"It is the best place for savings.",
+				"It grows faster than an account."
+			],
+			answer: 0,
+			why: "\"A pot at home is a start, but it does not grow, and it is easy to open.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -54271,6 +55405,18 @@ var LISTEN_ROLES = {
 		b: "حسن",
 		c: "المدير"
 	},
+	D129: {
+		a: "منى",
+		b: "طارق"
+	},
+	D130: {
+		b: "طارق",
+		c: "موظف البنك"
+	},
+	D131: {
+		a: "نادية",
+		c: "موظفة البنك"
+	},
 	D123: {
 		a: "سلمى",
 		b: "يوسف"
@@ -54405,6 +55551,9 @@ var DLG_AUDIO = {
 	D126: "/assets/D126-BWuuZcoD.mp3",
 	D127: "/assets/D127-DnDkjtlZ.mp3",
 	D128: "/assets/D128-DZK9iDSZ.mp3",
+	D129: "/assets/D129-BfJV_jpA.mp3",
+	D130: "/assets/D130-DtN-FKGQ.mp3",
+	D131: "/assets/D131-uLVUOqOI.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
 	D124: "/assets/D124-CKgzDM4i.mp3",
 	D125: "/assets/D125-BF7l3EUB.mp3",
@@ -56610,6 +57759,181 @@ var B2U11_EXAM = [
 		"audioId": "D128"
 	}
 ];
+// src/data/b2u12exam.ts
+var B2U12_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Our ___ is the same every month, but the bills are not.",
+		"options": [
+			"debit",
+			"income",
+			"deficit",
+			"loan"
+		],
+		"answer": 1,
+		"why": "Income is the money that comes in each month, and the bills are not."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Keep a ___ of one month's expenses before you invest anything.",
+		"options": [
+			"pot",
+			"wage",
+			"cushion",
+			"rise"
+		],
+		"answer": 2,
+		"why": "A cushion is money kept so that a shock does not hurt."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "We ___ the food budget in Ramadan and spend it on visits.",
+		"options": [
+			"reduce",
+			"repay",
+			"owe",
+			"invest"
+		],
+		"answer": 0,
+		"why": "Reduce means make something smaller."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Every ___ on the statement is small, and together they are the problem.",
+		"options": [
+			"allowance",
+			"pension",
+			"fund",
+			"debit"
+		],
+		"answer": 3,
+		"why": "A debit is money taken out of an account."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Leaving the water running is ___, and the bill shows it.",
+		"options": [
+			"economical",
+			"wasteful",
+			"monthly",
+			"annual"
+		],
+		"answer": 1,
+		"why": "Wasteful means using more than is needed."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "They ___ a bill on the phone and paid it in three parts.",
+		"options": [
+			"ran up",
+			"set aside",
+			"factored in",
+			"went down"
+		],
+		"answer": 0,
+		"why": "Ran up means let a bill or a debt grow; here it is the phone bill."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence is correct?",
+		"options": [
+			"More we cook at home, less the food bill is.",
+			"The more we cook at home, the food bill is less.",
+			"The more we cook at home, the less the food bill is.",
+			"The more we cook at home, the less is the food bill cost."
+		],
+		"answer": 2,
+		"why": "Both halves start with the: the more we cook at home, the less the food bill is."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“The less time you take, the less interest you pay.” What does this mean?",
+		"options": [
+			"You pay less interest if you take more time.",
+			"Time and interest are not connected.",
+			"You pay no interest at all.",
+			"Taking less time means paying less interest."
+		],
+		"answer": 3,
+		"why": "Taking less time means paying less interest, because the first half is the condition."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "The electricity bill was four hundred last month and three hundred and sixty now. What do you say?",
+		"options": [
+			"The bill went down by forty pounds.",
+			"We went down the bill by forty pounds.",
+			"The bill was went down by forty pounds.",
+			"We went the bill down by forty pounds."
+		],
+		"answer": 0,
+		"why": "The bill went down by forty pounds: go down takes no object."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **go down** correctly?",
+		"options": [
+			"We go down the prices in the last week.",
+			"Prices go down in the last week of the month.",
+			"The prices are gone down in the last week.",
+			"Prices go down them in the last week."
+		],
+		"answer": 1,
+		"why": "Prices go down in the last week of the month; go down takes no object."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why is the amount left smaller than last month?",
+		"options": [
+			"They spent more on food.",
+			"The salary came late.",
+			"The electricity bill went up.",
+			"The rent was raised."
+		],
+		"answer": 2,
+		"why": "\"Less because the electricity went up, not because we spent more.\"",
+		"audioId": "D129"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, why does Tarek owe six hundred on the card?",
+		"options": [
+			"Two charges came after he paid the amount he saw.",
+			"He forgot to pay the card at all.",
+			"The bank charged him twice for the loan.",
+			"He used the card abroad."
+		],
+		"answer": 0,
+		"why": "\"You paid the amount you saw, and two charges came after it.\"",
+		"audioId": "D130"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does the adviser ask Nadia to do first?",
+		"options": [
+			"Open the account and pay five hundred.",
+			"Close the pot at home.",
+			"Bring her sister to the bank.",
+			"Keep every receipt for one month."
+		],
+		"answer": 3,
+		"why": "\"Then the first step is not saving, it is seeing. Keep every receipt for one month.\"",
+		"audioId": "D131"
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -56648,7 +57972,8 @@ var UNIT_DIALOGUE = {
 	B2U8: "D117",
 	B2U9: "D120",
 	B2U10: "D123",
-	B2U11: "D126"
+	B2U11: "D126",
+	B2U12: "D129"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -56852,6 +58177,11 @@ var UNIT_TEXTS = {
 		"D126",
 		"D127",
 		"D128"
+	],
+	B2U12: [
+		"D129",
+		"D130",
+		"D131"
 	]
 };
 // src/UnitExam.tsx
@@ -56891,6 +58221,15 @@ function pickWordItems(pool, metWords, askedIds, need) {
 	return out;
 }
 function buildItems(unitId) {
+	if (unitId === "B2U12") return B2U12_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
 	if (unitId === "B2U11") return B2U11_EXAM.map((item) => {
 		const options = shuffle(item.options);
 		return {
