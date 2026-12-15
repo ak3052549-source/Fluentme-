@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D105: [
+        { q: "In Listening 1, why did the father line the sisters up every August?", options: ["To measure their height on the wall.", "To photograph them on the same wall for their birthdays.", "To give them the trophy from the semi-final.", "To practise the school play with them."], answer: 1, why: "\"That was the summer we photographed every birthday on the same wall.\"" },
+    ],
+    D106: [
+        { q: "In Listening 2, what does the teacher call the pupil's “bravery of a quiet kind”?", options: ["She spoke in front of the whole school.", "She won the assessment.", "She came back after the holiday and worked twice as hard.", "She refused to take the maths tuition."], answer: 2, why: "\"Then you came back after the holiday and worked twice as hard.\"" },
+    ],
+    D107: [
+        { q: "In Listening 3, what did Nour want to be at fifteen?", options: ["A nurse.", "A teacher.", "A photographer.", "A pilot."], answer: 2, why: "\"My aspiration at fifteen was to be a photographer.\"" },
+    ],
     D102: [
         { q: "In Listening 1, what do the three housemates agree about the kitchen?", options: ["One person will clean it every day.", "They will take turns, with one cooking, one cleaning and one resting, changing every Sunday.", "They will pay someone to clean it.", "They will stop cooking and order food."], answer: 1, why: "\"What if we alternate: one cooks, one cleans, one rests?\"" },
     ],
@@ -1419,6 +1428,9 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; c?: string; r?
     D102: { a: 'رنا', b: 'يوسف', c: 'دينا' },
     D103: { a: 'دينا', b: 'يوسف' },
     D104: { a: 'يوسف', b: 'رنا' },
+    D105: { a: 'مريم', b: 'سلمى' },
+    D106: { a: 'المدرّسة', b: 'التلميذة' },
+    D107: { a: 'كريم', b: 'نور' },
     D90: { a: 'أنت', b: 'صديقك' },
     D91: { a: 'أنت', b: 'صديقتك' },
     D92: { a: 'أنت', b: 'صديقك' },

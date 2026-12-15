@@ -96,6 +96,58 @@ def clip_paths(unit):
     return ordered('gloss_clips'), ordered('sentence_clips')
 
 
+def rewrite_drill_ts(path, man):
+    """Rebuild the DRILL record's body from the manifest, and nothing else.
+
+    The first two versions of this writer each damaged the file: one appended a
+    unit block into the marathon record, and the next one's regex, run again over
+    that misplaced block, ate everything to the next matching line. A file that
+    holds a record of records is not a place for line matching.
+
+    So the whole body is regenerated from public/drill/manifest.json, which is the
+    record of every track that was measured, and the write is refused unless the
+    file still has the parts this function does not own.
+    """
+    ts = open(path, encoding='utf-8').read()
+    start = ts.index('export const DRILL:')
+    open_at = ts.index('{', start)
+    depth, i = 0, open_at
+    while True:
+        if ts[i] == '{':
+            depth += 1
+        elif ts[i] == '}':
+            depth -= 1
+            if depth == 0:
+                break
+        i += 1
+    close_at = i
+    if ts[close_at + 1:close_at + 3].strip() != ';':
+        raise SystemExit('drill.ts: the DRILL record does not end in }; - not touching it')
+    order = [m.group(1) for m in re.finditer(r'^    ([A-Za-z0-9]+): \{$', ts[open_at:close_at], re.M)]
+    units = list(man['units'])
+    ordered = [u for u in order if u in units] + [u for u in units if u not in order]
+    blocks = []
+    for unit in ordered:
+        entry = man['units'][unit]
+        block = ['    %s: {' % unit, '        duration: %s,' % json.dumps(entry['duration']), '        entries: [']
+        block += ['            { i: %d, id: "%s", start: %s },' % (e['i'], e['id'], e['start'])
+                  for e in entry['entries']]
+        block += ['        ],', '    },']
+        blocks.append('\n'.join(block))
+    body = '\n' + '\n'.join(blocks) + '\n'
+    out = ts[:open_at + 1] + body + ts[close_at:]
+    for marker in ('export function drillUrl', 'export const MARATHONS:', 'export type Marathon'):
+        if marker not in out:
+            raise SystemExit('drill.ts: the rewrite would lose %r - not written' % marker)
+    if out.count('{') - out.count('}') != ts.count('{') - ts.count('}'):
+        raise SystemExit('drill.ts: the rewrite would leave the braces unbalanced - not written')
+    if len(out) < len(ts) * 0.5:
+        raise SystemExit('drill.ts: the rewrite would drop half the file - not written')
+    tmp = path + '.tmp'
+    open(tmp, 'w', encoding='utf-8').write(out)
+    os.replace(tmp, path)
+
+
 def main():
     if len(sys.argv) < 5 and '--manifest' not in sys.argv:
         print(__doc__)
@@ -180,31 +232,7 @@ def main():
         with open(man_path, 'w', encoding='utf-8') as fh:
             json.dump(man, fh, ensure_ascii=False, indent=1, sort_keys=True)
         ts_path = os.path.join(ROOT, 'src/data/drill.ts')
-        ts = open(ts_path, encoding='utf-8').read()
-        block = ['    %s: {' % unit, '        duration: %.2f,' % measured, '        entries: [']
-        block += ['            { i: %d, id: "%s", start: %s },' % (e['i'], e['id'], e['start']) for e in entries]
-        block += ['        ],', '    },']
-        block = '\n'.join(block)
-        pat = re.compile(r'    %s: \{\n.*?\n    \},\n' % unit, re.S)
-        if pat.search(ts):
-            ts = pat.sub(block + '\n', ts, count=1)
-        else:
-            # Find the DRILL record's own closing brace by counting braces. The
-            # file also holds the marathon tracks, and a block dropped into the
-            # wrong record compiles as a key of the wrong type.
-            start = ts.index('export const DRILL:')
-            i = ts.index('{', start)
-            depth = 0
-            while True:
-                if ts[i] == '{':
-                    depth += 1
-                elif ts[i] == '}':
-                    depth -= 1
-                    if depth == 0:
-                        break
-                i += 1
-            ts = ts[:i] + block + ts[i:]
-        open(ts_path, 'w', encoding='utf-8').write(ts)
+        rewrite_drill_ts(ts_path, man)
         print('wrote public/drill/manifest.json and src/data/drill.ts')
     return 0
 

@@ -177,7 +177,31 @@ def main():
         n = w['id'].split('-')[1]
         pos = english_pos(w['pos'])
         multiword = ' ' in w['en'].strip()
-        if multiword:
+        hyphenated = (not multiword) and '-' in w['en'].strip()
+        if hyphenated:
+            # A compound written with a hyphen (semi-final) has no CMUdict entry
+            # under that spelling, though each part does. The model phonemises the
+            # whole word from the part-of-speech phrase, and the dictionary vouches
+            # for the parts, which is the same arrangement a phrasal verb gets.
+            missing_parts = [x for x in re.split(r'-', w['en'].strip()) if x and x not in d]
+            if missing_parts:
+                failures.append('%s (%s): part(s) not in CMUdict: %s'
+                                % (w['en'], w['id'], ', '.join(missing_parts)))
+                continue
+            # The dictionary is the better source when it has the compound written
+            # without the hyphen: it spells out each vowel. Left to the model,
+            # "semi-final" came out 'sˈɛmaɪfˈaɪnəl' - sem-eye-final - and the
+            # recogniser heard the real word instead, which is how it was caught.
+            joined = w['en'].replace('-', '')
+            entry, note = arpabet.by_pos(d, joined, pos)
+            if entry is not None:
+                word_phon = arpabet.to_ipa(entry)
+                note = 'hyphenated compound: phonemes from CMUdict %r' % joined
+            else:
+                phrase = FORCE.get(pos, '%s') % w['en']
+                word_phon = strip_article(phon(phrase), w['en'])
+                note = 'hyphenated compound: model phonemes, dictionary checks the parts'
+        elif multiword:
             # A phrasal verb has no dictionary entry, and "a pull out" forces the
             # wrong sense. The model phonemises the phrase "to pull out" itself and
             # the leading "to" is dropped, which keeps its own two-stress pattern.
@@ -240,7 +264,13 @@ def main():
             to_mp3(wav, os.path.join(dest, name))
             os.remove(wav)
             bucket = man['sentence_clips'] if slot == 'sentence' else man['word_clips']
-            if not any(c['file'] == entry_man['file'] for c in bucket):
+            # Upsert: a re-recorded clip must carry its current text, or the
+            # manifest describes the words that used to be in the file.
+            for i, c in enumerate(bucket):
+                if c['file'] == entry_man['file']:
+                    bucket[i] = entry_man
+                    break
+            else:
                 bucket.append(entry_man)
             ledger[name] = {'sha256': sha256(os.path.join(dest, name)),
                             'bytes': os.path.getsize(os.path.join(dest, name)),

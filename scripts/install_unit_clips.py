@@ -51,6 +51,13 @@ def main():
     ws = words_of(unit)
     outdir = os.path.join(ROOT, 'audio', unit.lower())
     os.makedirs(outdir, exist_ok=True)
+    # The generator keeps its manifest and ledger beside the clips it made. They
+    # are the record of what was recorded, so they are carried into the repo
+    # rather than rebuilt from the card list by a second writer.
+    for name in ('manifest.json', 'installed-sha256.json', 'phoneme-notes.json'):
+        src = os.path.join(clipdir, name)
+        if os.path.exists(src):
+            shutil.copy(src, os.path.join(outdir, name))
     man_path = os.path.join(outdir, 'manifest.json')
     man = None
     if os.path.exists(man_path):

@@ -114,6 +114,12 @@ import D103Src from './assets/listen/D103.mp3';
 import D103Timing from './assets/listen/D103.json';
 import D104Src from './assets/listen/D104.mp3';
 import D104Timing from './assets/listen/D104.json';
+import D105Src from './assets/listen/D105.mp3';
+import D105Timing from './assets/listen/D105.json';
+import D106Src from './assets/listen/D106.mp3';
+import D106Timing from './assets/listen/D106.json';
+import D107Src from './assets/listen/D107.mp3';
+import D107Timing from './assets/listen/D107.json';
 export const DLG_AUDIO: Record<string, string> = {
     D96: D96Src,
     D97: D97Src,
@@ -124,6 +130,9 @@ export const DLG_AUDIO: Record<string, string> = {
     D102: D102Src,
     D103: D103Src,
     D104: D104Src,
+    D105: D105Src,
+    D106: D106Src,
+    D107: D107Src,
     D1: D1Src,
     D2: D2Src,
     D3: D3Src,
@@ -231,6 +240,9 @@ export const DLG_TIMING: Record<string, { duration: number; lines: { i: number; 
     D102: D102Timing,
     D103: D103Timing,
     D104: D104Timing,
+    D105: D105Timing,
+    D106: D106Timing,
+    D107: D107Timing,
 };
 
 // Byte sizes of the audio files, so the download button can show the size
@@ -245,6 +257,9 @@ export const DLG_BYTES: Record<string, number> = {
     D102: 1189974,
     D103: 977442,
     D104: 1097187,
+    D105: 947036,
+    D106: 1054556,
+    D107: 1104084,
     D1: 224279,
     D2: 183737,
     D3: 219681,

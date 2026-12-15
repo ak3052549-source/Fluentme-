@@ -1,0 +1,681 @@
+{
+    "unit": "B2U4",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U4-1-natural.mp3",
+            "text": "nursery",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈɜːsɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U4-1-slow.mp3",
+            "text": "nursery",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈɜːsɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U4-2-natural.mp3",
+            "text": "upbringing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "əpbɹɪŋɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-2-slow.mp3",
+            "text": "upbringing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "əpbɹɪŋɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-3-natural.mp3",
+            "text": "discipline",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɪsɪplˌɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U4-3-slow.mp3",
+            "text": "discipline",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɪsɪplˌɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U4-4-natural.mp3",
+            "text": "obey",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "oʊbˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-4-slow.mp3",
+            "text": "obey",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "oʊbˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-5-natural.mp3",
+            "text": "secondary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛkəndɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U4-5-slow.mp3",
+            "text": "secondary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛkəndɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U4-6-natural.mp3",
+            "text": "peer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-6-slow.mp3",
+            "text": "peer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-7-natural.mp3",
+            "text": "gang",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈæŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-7-slow.mp3",
+            "text": "gang",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈæŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-8-natural.mp3",
+            "text": "bully",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈʊli"
+        },
+        {
+            "file": "public/wordaudio/B2U4-8-slow.mp3",
+            "text": "bully",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈʊli"
+        },
+        {
+            "file": "public/wordaudio/B2U4-9-natural.mp3",
+            "text": "tease",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈiːz"
+        },
+        {
+            "file": "public/wordaudio/B2U4-9-slow.mp3",
+            "text": "tease",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈiːz"
+        },
+        {
+            "file": "public/wordaudio/B2U4-10-natural.mp3",
+            "text": "cheat",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈiːt"
+        },
+        {
+            "file": "public/wordaudio/B2U4-10-slow.mp3",
+            "text": "cheat",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈiːt"
+        },
+        {
+            "file": "public/wordaudio/B2U4-11-natural.mp3",
+            "text": "assessment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈɛsmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U4-11-slow.mp3",
+            "text": "assessment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈɛsmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U4-12-natural.mp3",
+            "text": "tuition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tuːˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U4-12-slow.mp3",
+            "text": "tuition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tuːˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U4-13-natural.mp3",
+            "text": "diploma",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪplˈoʊmə"
+        },
+        {
+            "file": "public/wordaudio/B2U4-13-slow.mp3",
+            "text": "diploma",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪplˈoʊmə"
+        },
+        {
+            "file": "public/wordaudio/B2U4-14-natural.mp3",
+            "text": "mentor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɛntɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-14-slow.mp3",
+            "text": "mentor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɛntɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-15-natural.mp3",
+            "text": "rehearsal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻhˈɜːsəl"
+        },
+        {
+            "file": "public/wordaudio/B2U4-15-slow.mp3",
+            "text": "rehearsal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻhˈɜːsəl"
+        },
+        {
+            "file": "public/wordaudio/B2U4-16-natural.mp3",
+            "text": "trophy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈoʊfi"
+        },
+        {
+            "file": "public/wordaudio/B2U4-16-slow.mp3",
+            "text": "trophy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈoʊfi"
+        },
+        {
+            "file": "public/wordaudio/B2U4-17-natural.mp3",
+            "text": "coach",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈoʊtʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-17-slow.mp3",
+            "text": "coach",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈoʊtʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-18-natural.mp3",
+            "text": "semifinal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˌɛmɪfˈaɪnəl"
+        },
+        {
+            "file": "public/wordaudio/B2U4-18-slow.mp3",
+            "text": "semifinal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˌɛmɪfˈaɪnəl"
+        },
+        {
+            "file": "public/wordaudio/B2U4-19-natural.mp3",
+            "text": "defeat",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻfˈiːt"
+        },
+        {
+            "file": "public/wordaudio/B2U4-19-slow.mp3",
+            "text": "defeat",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻfˈiːt"
+        },
+        {
+            "file": "public/wordaudio/B2U4-20-natural.mp3",
+            "text": "scar",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈɑːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-20-slow.mp3",
+            "text": "scar",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈɑːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-21-natural.mp3",
+            "text": "bravery",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈeɪvɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U4-21-slow.mp3",
+            "text": "bravery",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈeɪvɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U4-22-natural.mp3",
+            "text": "aspiration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌæspɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U4-22-slow.mp3",
+            "text": "aspiration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌæspɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U4-23-natural.mp3",
+            "text": "rebellious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻbˈɛliəs"
+        },
+        {
+            "file": "public/wordaudio/B2U4-23-slow.mp3",
+            "text": "rebellious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻbˈɛliəs"
+        },
+        {
+            "file": "public/wordaudio/B2U4-24-natural.mp3",
+            "text": "youthful",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "jˈuːθfəl"
+        },
+        {
+            "file": "public/wordaudio/B2U4-24-slow.mp3",
+            "text": "youthful",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "jˈuːθfəl"
+        },
+        {
+            "file": "public/wordaudio/B2U4-25-natural.mp3",
+            "text": "independently",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪndᵻpˈɛndəntli"
+        },
+        {
+            "file": "public/wordaudio/B2U4-25-slow.mp3",
+            "text": "independently",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪndᵻpˈɛndəntli"
+        },
+        {
+            "file": "public/wordaudio/B2U4-26-natural.mp3",
+            "text": "impulse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪmpʌls"
+        },
+        {
+            "file": "public/wordaudio/B2U4-26-slow.mp3",
+            "text": "impulse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪmpʌls"
+        },
+        {
+            "file": "public/wordaudio/B2U4-27-natural.mp3",
+            "text": "reflective",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻflˈɛktɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U4-27-slow.mp3",
+            "text": "reflective",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻflˈɛktɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U4-28-natural.mp3",
+            "text": "ponder",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɑːndɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-28-slow.mp3",
+            "text": "ponder",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɑːndɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U4-29-natural.mp3",
+            "text": "fictional",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɪkʃənəl"
+        },
+        {
+            "file": "public/wordaudio/B2U4-29-slow.mp3",
+            "text": "fictional",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɪkʃənəl"
+        },
+        {
+            "file": "public/wordaudio/B2U4-30-natural.mp3",
+            "text": "legend",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛdʒənd"
+        },
+        {
+            "file": "public/wordaudio/B2U4-30-slow.mp3",
+            "text": "legend",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛdʒənd"
+        },
+        {
+            "file": "public/wordaudio/B2U4-31-natural.mp3",
+            "text": "photograph",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈoʊɾəɡɹˌæf"
+        },
+        {
+            "file": "public/wordaudio/B2U4-31-slow.mp3",
+            "text": "photograph",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈoʊɾəɡɹˌæf"
+        },
+        {
+            "file": "public/wordaudio/B2U4-32-natural.mp3",
+            "text": "reward",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻwˈɔːɹd"
+        },
+        {
+            "file": "public/wordaudio/B2U4-32-slow.mp3",
+            "text": "reward",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻwˈɔːɹd"
+        },
+        {
+            "file": "public/wordaudio/B2U4-33-natural.mp3",
+            "text": "grow up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹˈoʊ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U4-33-slow.mp3",
+            "text": "grow up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹˈoʊ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U4-34-natural.mp3",
+            "text": "believe in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bᵻlˈiːv ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U4-34-slow.mp3",
+            "text": "believe in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bᵻlˈiːv ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U4-35-natural.mp3",
+            "text": "wind up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈaɪnd ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U4-35-slow.mp3",
+            "text": "wind up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈaɪnd ˈʌp"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U4S-1-sentence.mp3",
+            "text": "He started at a nursery two streets away and cried for a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-2-sentence.mp3",
+            "text": "My upbringing was strict about homework and late nights.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-3-sentence.mp3",
+            "text": "There was discipline at home, but very little shouting.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-4-sentence.mp3",
+            "text": "We obeyed the nine o'clock bedtime until I was twelve.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-5-sentence.mp3",
+            "text": "I moved to a secondary school across town at eleven.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-6-sentence.mp3",
+            "text": "Peer pressure decided which shoes we wore that year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-7-sentence.mp3",
+            "text": "Our gang met at the same corner every evening.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-8-sentence.mp3",
+            "text": "A boy bullied him for a term and nobody told a teacher.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-9-sentence.mp3",
+            "text": "They teased me about my glasses, and then it stopped.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-10-sentence.mp3",
+            "text": "He cheated once in a test and never tried it again.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-11-sentence.mp3",
+            "text": "The first assessment decided which class you joined.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-12-sentence.mp3",
+            "text": "My parents paid for tuition in maths every Saturday.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-13-sentence.mp3",
+            "text": "She left with a diploma and a place at university.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-14-sentence.mp3",
+            "text": "A science teacher became my mentor for three years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-15-sentence.mp3",
+            "text": "Rehearsals took every Tuesday and Thursday.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-16-sentence.mp3",
+            "text": "The trophy from that summer is still on my parents' shelf.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-17-sentence.mp3",
+            "text": "My father coached the under-twelve team for nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-19-sentence.mp3",
+            "text": "That defeat felt like the end of the world at eleven.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-20-sentence.mp3",
+            "text": "I still have a scar from falling off my bike.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-21-sentence.mp3",
+            "text": "Nobody expected that bravery from the quietest child in the class.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-22-sentence.mp3",
+            "text": "My aspiration was to fly, not to teach.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-23-sentence.mp3",
+            "text": "At fifteen I was rebellious and dyed my hair.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-24-sentence.mp3",
+            "text": "The photo shows a youthful face I hardly recognise.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-25-sentence.mp3",
+            "text": "By nine she was travelling to school independently.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-26-sentence.mp3",
+            "text": "On impulse I signed up for the school play.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-27-sentence.mp3",
+            "text": "The reunion made me reflective about the years in between.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-28-sentence.mp3",
+            "text": "I pondered the choice for a week and then said no.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-29-sentence.mp3",
+            "text": "My fictional hero was a pilot with no fear.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-30-sentence.mp3",
+            "text": "The old goalkeeper was a legend in our town.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-31-sentence.mp3",
+            "text": "We photographed every birthday on the same wall.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-32-sentence.mp3",
+            "text": "My parents rewarded good marks with a trip to the sea.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-33-sentence.mp3",
+            "text": "I want my children to grow up in a flat like this one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-34-sentence.mp3",
+            "text": "She believed in me when nobody else did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-35-sentence.mp3",
+            "text": "We always wind up in the same class by accident.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-18-sentence.mp3",
+            "text": "We lost the semifinal on penalties.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
