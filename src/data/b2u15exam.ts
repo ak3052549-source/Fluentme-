@@ -1,0 +1,176 @@
+// The 13-item unit exam for B2U15: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// Every vocabulary item asks the sense its own card teaches.
+export const B2U15_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "One ___ failed, and it is the cheapest one in the box.",
+        "options": [
+            "component",
+            "standard",
+            "trial",
+            "bracket"
+        ],
+        "answer": 0,
+        "why": "A component is one part of a larger device, and it failed."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ is in the design, so every unit has it.",
+        "options": [
+            "bolt",
+            "flaw",
+            "cable",
+            "seal"
+        ],
+        "answer": 1,
+        "why": "A flaw is a fault in the design itself, so every unit carries it."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "A small ___ in the bracket makes the lid stick.",
+        "options": [
+            "pump",
+            "gear",
+            "twist",
+            "filter"
+        ],
+        "answer": 2,
+        "why": "A twist is a turn that should not be there, and it makes the lid stick."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "___ the bolts by hand, not with the drill.",
+        "options": [
+            "Tighten",
+            "Modify",
+            "Cast",
+            "Upgrade"
+        ],
+        "answer": 0,
+        "why": "Tighten means turn until firm, and here it is done by hand."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ is fine in the lab and useless in the heat.",
+        "options": [
+            "seal",
+            "engine",
+            "motor",
+            "hammer"
+        ],
+        "answer": 0,
+        "why": "The seal is the part that stops air or water, and the heat defeats it."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ is four pages, and page three is wrong.",
+        "options": [
+            "manual",
+            "instruction",
+            "standard",
+            "model"
+        ],
+        "answer": 0,
+        "why": "The manual is the book that explains the device, and page three is wrong."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence means that somebody else replaced the seal for us?",
+        "options": [
+            "We had the seal replaced before the trial.",
+            "We had replaced the seal before the trial.",
+            "We had the seal replace before the trial.",
+            "We were had the seal replaced before the trial."
+        ],
+        "answer": 0,
+        "why": "Have + object + past participle puts the work on someone else."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "“I got the bracket tightened at the workshop.” What does this mean?",
+        "options": [
+            "I tightened the bracket myself.",
+            "Somebody at the workshop tightened the bracket for me.",
+            "The bracket tightened the workshop.",
+            "The bracket was never tightened."
+        ],
+        "answer": 1,
+        "why": "Get + object + past participle, with the doer left unstated."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "The lid separates from the box when it is full. What do you say?",
+        "options": [
+            "The lid comes off when the box is full.",
+            "We come off the lid when the box is full.",
+            "The lid was come off when the box is full.",
+            "We come the lid off when the box is full."
+        ],
+        "answer": 0,
+        "why": "Come off takes no object: the lid comes off."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **put in** correctly?",
+        "options": [
+            "Put in the seal a second before the trial.",
+            "Put in a second seal before the trial.",
+            "We put the second seal in the trial.",
+            "The second seal was put in the trial."
+        ],
+        "answer": 1,
+        "why": "Put in takes the part as its object: put in a second seal."
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, why does the lid come off?",
+        "options": [
+            "The glue is old.",
+            "The weight of the full box pulls it.",
+            "The bolts are too long.",
+            "The rubber strip is missing."
+        ],
+        "answer": 1,
+        "why": "\"It comes off when the box is full. The weight pulls the lid.\"",
+        "audioId": "D132"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, what does the inspector require before the next unit goes out?",
+        "options": [
+            "A new motor.",
+            "A longer cable.",
+            "The manual corrected.",
+            "A second trial in the lab."
+        ],
+        "answer": 2,
+        "why": "\"Then write it in the manual before the next unit goes out.\"",
+        "audioId": "D133"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, why does Dalia accept the steel gear?",
+        "options": [
+            "A returned unit costs more than the gear does.",
+            "The buyer asked for steel.",
+            "Steel is lighter.",
+            "The plastic gear is out of stock."
+        ],
+        "answer": 0,
+        "why": "\"And a returned unit costs us eighty. Two returns and we lose.\"",
+        "audioId": "D134"
+    }
+];

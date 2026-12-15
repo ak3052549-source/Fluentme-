@@ -1432,6 +1432,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does Bassem offer instead?", options: ["Five per cent on two pallets.", "Ten per cent on the second jar.", "A free pallet in March.", "A lower transport price."], answer: 0, why: "\"Then take five per cent on two pallets and stop the jar offer.\"" },
         { q: "Why does Hala order only one pallet?", options: ["She will order the second when the first sells out.", "She has no room for two.", "The price is too high.", "Bassem refused to send two."], answer: 0, why: "\"I will order one, and the second when the first sells out.\"" },
     ],
+    D138: [
+        { q: "In Listening 1, why does the lid come off?", options: ["The weight of the full box pulls it.", "The glue is old.", "The bolts are too long.", "The rubber strip is missing."], answer: 0, why: "\"It comes off when the box is full. The weight pulls the lid.\"" },
+        { q: "Where does the bend in the frame come from?", options: ["From the cast, where it is thin.", "From the drop in the van.", "From the drill.", "From the buyer's inspection."], answer: 0, why: "\"From the cast. It is thin at that corner.\"" },
+        { q: "What does Karim decide to do before Thursday?", options: ["Have the corner reinforced by hand.", "Change the whole mould.", "Cancel the trial.", "Build a new model."], answer: 0, why: "\"Then we have the corner reinforced by hand for Thursday.\"" },
+    ],
+    D139: [
+        { q: "In Listening 2, what does the inspector require before the next unit goes out?", options: ["The manual corrected.", "A new motor.", "A longer cable.", "A second trial in the lab."], answer: 0, why: "\"Then write it in the manual before the next unit goes out.\"" },
+        { q: "What was the second fault, according to Karim?", options: ["The gear, not the motor.", "The motor, not the gear.", "The cable.", "The filter."], answer: 0, why: "\"That is the gear, not the motor. One gear is plastic.\"" },
+        { q: "What was the cause of the noise at the start?", options: ["The filter was never changed.", "The motor was too small.", "The cable was loose.", "The seal was missing."], answer: 0, why: "\"The filter. It was never changed, and the pump was working against dirt.\"" },
+    ],
+    D140: [
+        { q: "In Listening 3, why does Dalia accept the steel gear?", options: ["A returned unit costs more than the gear does.", "The buyer asked for steel.", "Steel is lighter.", "The plastic gear is out of stock."], answer: 0, why: "\"And a returned unit costs us eighty. Two returns and we lose.\"" },
+        { q: "How many units did they modify by hand?", options: ["Six.", "Four.", "Thirty-four.", "Forty."], answer: 0, why: "\"Six. Four for the buyer and two we keep.\"" },
+        { q: "What does Dalia decide about the short cable?", options: ["It belongs to their bench, not the design, so it stays.", "It must be replaced in every unit.", "It goes into the new mould.", "It should be written into the manual."], answer: 0, why: "\"The cable is our bench, not the design. Leave it.\"" },
+    ],
 };
 
 // a and b are optional because a dialogue may be cast on another pair of the
@@ -1552,6 +1567,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D135: { a: 'هالة', b: 'باسم' },
     D136: { a: 'هالة', c: 'نور' },
     D137: { a: 'هالة', b: 'باسم' },
+    D138: { a: 'كريم', b: 'داليا' },
+    D139: { a: 'كريم', c: 'المفتش' },
+    D140: { a: 'كريم', b: 'داليا' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },
