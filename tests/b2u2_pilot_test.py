@@ -1,0 +1,140 @@
+#!/usr/bin/env python3
+"""Validate B2U2's exact content, its Arabic layer, and its checked recording set."""
+import argparse
+import hashlib
+import json
+import re
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / 'src/data'
+
+
+def load_ts(file):
+    content = file.read_text(encoding='utf-8')
+    return json.JSONDecoder().raw_decode(content[content.index('= ') + 2:])[0]
+
+
+def canonical(s):
+    return re.sub(r'[\u064b-\u065f\u0670\u0640]', '', s).strip().casefold()
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def check(no_audio):
+    words = load_ts(DATA / 'b2u2.ts')
+    lang = load_ts(DATA / 'lang/ar/b2u2.ts')
+    grammar, = load_ts(DATA / 'b2u2grammar.ts')
+    dialogues = load_ts(DATA / 'b2u2dialogues.ts')
+    exam = load_ts(DATA / 'b2u2exam.ts')
+    media = json.loads((ROOT / 'audio/b2u2/manifest.json').read_text())
+    expected = {'word': 6, 'grammar': 2, 'pattern': 2, 'listen': 3}
+
+    assert len(words) == 36, len(words)
+    assert sum(w['pos'] == 'فعل مركب' for w in words) == 3
+    assert len({w['id'] for w in words}) == 36
+    assert len({canonical(w['en']) for w in words}) == 36
+    # The meaning lives in the language file, keyed by card id, and every card
+    # must have one: a card with no Arabic is a card the learner cannot read.
+    assert len(lang) == 36 and {w['id'] for w in words} == set(lang)
+    assert len({canonical(v) for v in lang.values()}) == 36
+    assert Counter(w['section'] for w in words) == {'B2U2S1': 7, 'B2U2S2': 7,
+                                                    'B2U2S3': 7, 'B2U2S4': 7, 'B2U2S5': 8}
+    prior_en = set()
+    for file in DATA.iterdir():
+        if re.fullmatch(r'(u\d+|a2u\d+|b1u\d+|topics)\.ts', file.name):
+            for prior in load_ts(file):
+                prior_en.add(canonical(prior['en']))
+    for word in words:
+        for key in ('sense', 'en', 'pos', 'ex_en', 'ex_ar'):
+            assert word[key].strip(), (word['id'], key)
+        assert 'ar' not in word, 'the gloss belongs in the language file, not on the card: %s' % word['id']
+        assert canonical(word['en']) not in prior_en, word
+        head = word['en'].split()[0]
+        stem = head[:-1] if head.endswith('y') else head
+        assert re.search(r'\b' + re.escape(stem) + r'\w*\b', word['ex_en'], re.I), word
+    print('Vocabulary: 36 cards (33 single, 3 phrasal), 36 Arabic glosses in the language file,'
+          ' zero duplicated headwords, none seen in an earlier unit.')
+
+    assert grammar['id'] == 'B2G2' and len(grammar['examples']) == len(grammar['forms']) == 3
+    assert [e['example'] for e in grammar['forms']] == grammar['examples']
+    assert grammar['example'] == ' / '.join(grammar['examples'])
+    assert grammar['rule_ar'].strip()
+    print('Grammar: 1 point (the passive reduced relative), 3 examples, 5 synchronized fields.')
+
+    src = (DATA / 'b2u2.ts').read_text()
+    patterns = re.findall(r'"id": "B2U2-P\d+"', src)
+    assert patterns == ['"id": "B2U2-P1"', '"id": "B2U2-P2"'], patterns
+    boxes = json.loads(src[src.index('B2U2_PATTERNS = ') + len('B2U2_PATTERNS = '):].split(';\n')[0])
+    assert len(boxes) == 2 and all(b['examples'] for b in boxes)
+    assert all(any(e['ok'] for e in b['examples']) and any(not e['ok'] for e in b['examples']) for b in boxes)
+    print('Patterns: 2 boxes, each with right and wrong examples.')
+
+    assert [len(d['lines']) for d in dialogues] == [20, 22, 19]
+    assert len({x['en'].casefold().strip() for d in dialogues for x in d['lines']}) == 61
+    for d in dialogues:
+        who = [l['who'] for l in d['lines']]
+        assert who == ['A' if i % 2 == 0 else 'B' for i in range(len(who))], (d['id'], who[:6])
+        assert all(l['ar'].strip() and l['en'].strip() for l in d['lines'])
+    print('Dialogues: 3 scripts, 61 bilingual turns, strict A/B alternation, zero repeated English lines.')
+
+    count = Counter(i['kind'] for i in exam)
+    assert count == expected and len(exam) == 13
+    assert len({q['prompt'].casefold() for q in exam}) == 13
+    for item in exam:
+        assert item['en'] and len(item['options']) == 4
+        assert 0 <= item['answer'] < 4 and len({x.casefold() for x in item['options']}) == 4
+        assert not any(re.search(r'[\u0621-\u064a]', g) for g in [item['prompt'], *item['options']])
+    assert [q['audioId'] for q in exam if q['kind'] == 'listen'] == ['D99', 'D100', 'D101']
+    print('Exam: 13 unique English questions, exact 6/2/2/3 mix, four distinct options per item.')
+
+    def by_id(items, pat):
+        return {(re.search(pat, m['file']).group(1), m.get('speed')): m for m in items}
+    mwords = by_id(media['word_clips'], r'B2U2-(\d+)-')
+    msents = by_id(media['sentence_clips'], r'B2U2S-(\d+)-')
+    assert (len(mwords), len(media.get('gloss_clips') or []), len(msents)) == (72, 0, 36)
+    expected_paths = set()
+    for k, w in enumerate(words, 1):
+        for item, field in [(mwords[(str(k), 'natural')], 'en'), (mwords[(str(k), 'slow')], 'en'),
+                            (msents[(str(k), None)], 'ex_en')]:
+            assert item['text'] == w[field] and item['voice'] == 'af_heart', (w['id'], field)
+            expected_paths.add(item['file'])
+    assert len(expected_paths) == 108, len(expected_paths)
+    print('Recording script: 108 unique path/text/voice pairs, three slots, no Arabic gloss clip.')
+
+    if no_audio:
+        print('Audio files intentionally not checked in structural mode.')
+        return
+    log = json.loads((ROOT / 'audio/b2u2/installed-sha256.json').read_text())
+    names = {k for k in log if not k.endswith('.carrier.wav')}
+    assert {p.split('/')[-1] for p in expected_paths} == names, (len(names), len(expected_paths))
+    for name, a in log.items():
+        if name.endswith('.carrier.wav'):
+            continue
+        assert a['sha256'] == sha(ROOT / ('public/wordaudio/' + name)), name
+    assert len({a['sha256'] for k, a in log.items() if not k.endswith('.carrier.wav')}) == 108
+    print('Installed word audio: 108/108 SHA-256 matches against the ledger, no duplicate content.')
+    for d in dialogues:
+        name = d['id']
+        side = json.loads((ROOT / ('src/assets/listen/%s.json' % name)).read_text())
+        assert len(side['lines']) == len(d['lines'])
+        assert [ln['who'] for ln in side['lines']] == [ln['who'] for ln in d['lines']]
+        t = [ln['start'] for ln in side['lines']]
+        assert t[0] == 0 and sorted(set(t)) == t and t[-1] < side['duration']
+        assert (ROOT / ('src/assets/listen/%s.mp3' % name)).stat().st_size > 1000
+    print('Assembled audio: 3 dialogues, 61 turn timings, all strictly increasing inside the file.')
+    # A drill track needs the Arabic gloss clip that B2 units no longer have, so
+    # B2U2 ships without one. Asserted rather than assumed, so the day a drill
+    # appears this line fails and the pilot test is updated with it.
+    drills = json.loads((ROOT / 'public/drill/manifest.json').read_text())['units']
+    assert 'B2U2' not in drills
+    print('Drill: none for B2U2 (the builder wants an Arabic gloss clip; recorded as a known gap).')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--structural', action='store_true')
+    check(parser.parse_args().structural)

@@ -6,6 +6,7 @@ import React, { useState } from 'react';
 import { sameEnglish, sameGloss } from './meaning';
 import { D } from './data';
 import { B2U1_EXAM } from './data/b2u1exam';
+import { B2U2_EXAM } from './data/b2u2exam';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
@@ -80,6 +81,12 @@ export function pickWordItems(pool: any[], metWords: any[], askedIds: Set<string
 }
 
 export function buildItems(unitId: string): Item[] {
+    if (unitId === 'B2U2') {
+        return B2U2_EXAM.map((item) => {
+            const options = shuffle(item.options);
+            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
+        });
+    }
     if (unitId === 'B2U1') {
         // Keep the approved authored questions and exact mix. Shuffle only the
         // options, then move the answer index with its option.

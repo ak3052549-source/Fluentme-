@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D99: [
+        { q: "In Listening 1, what does the agent say about the mark on the ceiling?", options: ["It is new and still wet.", "It came from an old leak that was repaired.", "It was caused by the last tenant's microwave.", "It is paint from the workshop years."], answer: 1, why: "\"That is from an old leak in the flat above. It was repaired and the boiler is guaranteed for two years.\"" },
+    ],
+    D100: [
+        { q: "In Listening 2, why does the agent want photos of the crack and the scratch?", options: ["To send them to the owner as a complaint.", "To record the condition so Samir is not charged for damage he did not cause.", "To prove the flat was not vacant.", "To cancel the lease before he moves in."], answer: 1, why: "\"Include it. Anything damaged before today is on the owner, not on you.\"" },
+    ],
+    D101: [
+        { q: "In Listening 3, why will the owner replace the microwave instead of repairing it?", options: ["The door is loose and he cannot guarantee a repair.", "It uses too much electricity.", "The lease does not allow repairs.", "The plumber is already coming for it."], answer: 0, why: "\"Leave it and I will replace it. I would rather not have a repair I cannot guarantee.\"" },
+    ],
     D96: [
         { q: "In Listening 1, where will the workshop take place?", options: ["Room 12", "At the back entrance", "By the front door", "Room 21"], answer: 3, why: "\"Room 21 is free and your tutor is already there.\"" },
     ],
@@ -1299,7 +1308,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
 };
 
-export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?: string }> = {
+export const LISTEN_ROLES: Record<string, { a: string; b: string; c?: string; r?: string; d?: string }> = {
     D66: { a: 'أنت', b: 'موظف الاستقبال في العيادة' },
     D67: { a: 'أنت', b: 'مساعدك' },
     D68: { a: 'أنت', b: 'صديقك' },
@@ -1395,6 +1404,9 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?
     D96: { a: 'المشارك', b: 'موظّف الاستقبال' },
     D97: { a: 'العميل', b: 'موظّف المتجر' },
     D98: { a: 'العميل', b: 'الفنّي' },
+    D99: { a: 'الوسيط', b: 'الزوجان' },
+    D100: { a: 'الوسيط', b: 'سامر' },
+    D101: { a: 'المالك', b: 'سامر' },
     D90: { a: 'أنت', b: 'صديقك' },
     D91: { a: 'أنت', b: 'صديقتك' },
     D92: { a: 'أنت', b: 'صديقك' },

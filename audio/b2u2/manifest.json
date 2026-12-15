@@ -1,700 +1,700 @@
 {
-    "unit": "B2U2",
-    "word_clips": [
-        {
-            "file": "public/wordaudio/B2U2-1-natural.mp3",
-            "text": "resident",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɛzᵻdənt"
-        },
-        {
-            "file": "public/wordaudio/B2U2-1-slow.mp3",
-            "text": "resident",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɛzᵻdənt"
-        },
-        {
-            "file": "public/wordaudio/B2U2-2-natural.mp3",
-            "text": "suburb",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈʌbɜːb"
-        },
-        {
-            "file": "public/wordaudio/B2U2-2-slow.mp3",
-            "text": "suburb",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈʌbɜːb"
-        },
-        {
-            "file": "public/wordaudio/B2U2-3-natural.mp3",
-            "text": "surroundings",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sɚɹˈaʊndɪŋz"
-        },
-        {
-            "file": "public/wordaudio/B2U2-3-slow.mp3",
-            "text": "surroundings",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sɚɹˈaʊndɪŋz"
-        },
-        {
-            "file": "public/wordaudio/B2U2-4-natural.mp3",
-            "text": "previously",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɹˈiːviəsli"
-        },
-        {
-            "file": "public/wordaudio/B2U2-4-slow.mp3",
-            "text": "previously",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɹˈiːviəsli"
-        },
-        {
-            "file": "public/wordaudio/B2U2-5-natural.mp3",
-            "text": "originally",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɚɹˈɪdʒɪnəli"
-        },
-        {
-            "file": "public/wordaudio/B2U2-5-slow.mp3",
-            "text": "originally",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɚɹˈɪdʒɪnəli"
-        },
-        {
-            "file": "public/wordaudio/B2U2-6-natural.mp3",
-            "text": "convert",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kənvˈɜːt"
-        },
-        {
-            "file": "public/wordaudio/B2U2-6-slow.mp3",
-            "text": "convert",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kənvˈɜːt"
-        },
-        {
-            "file": "public/wordaudio/B2U2-7-natural.mp3",
-            "text": "feature",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "fˈiːtʃɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U2-7-slow.mp3",
-            "text": "feature",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "fˈiːtʃɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U2-8-natural.mp3",
-            "text": "vacant",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "vˈeɪkənt"
-        },
-        {
-            "file": "public/wordaudio/B2U2-8-slow.mp3",
-            "text": "vacant",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "vˈeɪkənt"
-        },
-        {
-            "file": "public/wordaudio/B2U2-9-natural.mp3",
-            "text": "overall",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˌoʊvɚɹˈɔːl"
-        },
-        {
-            "file": "public/wordaudio/B2U2-9-slow.mp3",
-            "text": "overall",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˌoʊvɚɹˈɔːl"
-        },
-        {
-            "file": "public/wordaudio/B2U2-10-natural.mp3",
-            "text": "actual",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈæktʃuːəl"
-        },
-        {
-            "file": "public/wordaudio/B2U2-10-slow.mp3",
-            "text": "actual",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈæktʃuːəl"
-        },
-        {
-            "file": "public/wordaudio/B2U2-11-natural.mp3",
-            "text": "extensive",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɛkstˈɛnsɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U2-11-slow.mp3",
-            "text": "extensive",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɛkstˈɛnsɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U2-12-natural.mp3",
-            "text": "detect",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dɪtˈɛkt"
-        },
-        {
-            "file": "public/wordaudio/B2U2-12-slow.mp3",
-            "text": "detect",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dɪtˈɛkt"
-        },
-        {
-            "file": "public/wordaudio/B2U2-13-natural.mp3",
-            "text": "ceiling",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈiːlɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U2-13-slow.mp3",
-            "text": "ceiling",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈiːlɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U2-14-natural.mp3",
-            "text": "crack",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kɹˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U2-14-slow.mp3",
-            "text": "crack",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kɹˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U2-15-natural.mp3",
-            "text": "stain",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stˈeɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U2-15-slow.mp3",
-            "text": "stain",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stˈeɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U2-16-natural.mp3",
-            "text": "scratch",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "skɹˈætʃ"
-        },
-        {
-            "file": "public/wordaudio/B2U2-16-slow.mp3",
-            "text": "scratch",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "skɹˈætʃ"
-        },
-        {
-            "file": "public/wordaudio/B2U2-17-natural.mp3",
-            "text": "utility",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "juːtˈɪlᵻɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U2-17-slow.mp3",
-            "text": "utility",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "juːtˈɪlᵻɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U2-18-natural.mp3",
-            "text": "broadband",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bɹˈɔːdbænd"
-        },
-        {
-            "file": "public/wordaudio/B2U2-18-slow.mp3",
-            "text": "broadband",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bɹˈɔːdbænd"
-        },
-        {
-            "file": "public/wordaudio/B2U2-19-natural.mp3",
-            "text": "drain",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dɹˈeɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U2-19-slow.mp3",
-            "text": "drain",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dɹˈeɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U2-20-natural.mp3",
-            "text": "access",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈæksɛs"
-        },
-        {
-            "file": "public/wordaudio/B2U2-20-slow.mp3",
-            "text": "access",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈæksɛs"
-        },
-        {
-            "file": "public/wordaudio/B2U2-21-natural.mp3",
-            "text": "lease",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈiːs"
-        },
-        {
-            "file": "public/wordaudio/B2U2-21-slow.mp3",
-            "text": "lease",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈiːs"
-        },
-        {
-            "file": "public/wordaudio/B2U2-22-natural.mp3",
-            "text": "adequate",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈædɪkwət"
-        },
-        {
-            "file": "public/wordaudio/B2U2-22-slow.mp3",
-            "text": "adequate",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈædɪkwət"
-        },
-        {
-            "file": "public/wordaudio/B2U2-23-natural.mp3",
-            "text": "long-term",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈɔŋtˈɜːm"
-        },
-        {
-            "file": "public/wordaudio/B2U2-23-slow.mp3",
-            "text": "long-term",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈɔŋtˈɜːm"
-        },
-        {
-            "file": "public/wordaudio/B2U2-24-natural.mp3",
-            "text": "restriction",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻstɹˈɪkʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U2-24-slow.mp3",
-            "text": "restriction",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻstɹˈɪkʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U2-25-natural.mp3",
-            "text": "reference",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɛfɹəns"
-        },
-        {
-            "file": "public/wordaudio/B2U2-25-slow.mp3",
-            "text": "reference",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɛfɹəns"
-        },
-        {
-            "file": "public/wordaudio/B2U2-26-natural.mp3",
-            "text": "concern",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kənsˈɜːn"
-        },
-        {
-            "file": "public/wordaudio/B2U2-26-slow.mp3",
-            "text": "concern",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kənsˈɜːn"
-        },
-        {
-            "file": "public/wordaudio/B2U2-27-natural.mp3",
-            "text": "withdraw",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wɪθdɹˈɔː"
-        },
-        {
-            "file": "public/wordaudio/B2U2-27-slow.mp3",
-            "text": "withdraw",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wɪθdɹˈɔː"
-        },
-        {
-            "file": "public/wordaudio/B2U2-28-natural.mp3",
-            "text": "submit",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "səbmˈɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U2-28-slow.mp3",
-            "text": "submit",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "səbmˈɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U2-29-natural.mp3",
-            "text": "belongings",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bᵻlˈɔŋɪŋz"
-        },
-        {
-            "file": "public/wordaudio/B2U2-29-slow.mp3",
-            "text": "belongings",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bᵻlˈɔŋɪŋz"
-        },
-        {
-            "file": "public/wordaudio/B2U2-30-natural.mp3",
-            "text": "paperwork",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˈeɪpɚwˌɜːk"
-        },
-        {
-            "file": "public/wordaudio/B2U2-30-slow.mp3",
-            "text": "paperwork",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˈeɪpɚwˌɜːk"
-        },
-        {
-            "file": "public/wordaudio/B2U2-31-natural.mp3",
-            "text": "microwave",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈaɪkɹoʊwˌeɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U2-31-slow.mp3",
-            "text": "microwave",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈaɪkɹoʊwˌeɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U2-32-natural.mp3",
-            "text": "guarantee",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɡˌæɹəntˈiː"
-        },
-        {
-            "file": "public/wordaudio/B2U2-32-slow.mp3",
-            "text": "guarantee",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɡˌæɹəntˈiː"
-        },
-        {
-            "file": "public/wordaudio/B2U2-33-natural.mp3",
-            "text": "additionally",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɐdˈɪʃənəli"
-        },
-        {
-            "file": "public/wordaudio/B2U2-33-slow.mp3",
-            "text": "additionally",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɐdˈɪʃənəli"
-        },
-        {
-            "file": "public/wordaudio/B2U2-34-natural.mp3",
-            "text": "move in",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈuːv ˈɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U2-34-slow.mp3",
-            "text": "move in",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈuːv ˈɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U2-35-natural.mp3",
-            "text": "walk around",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈɔːk ɚɹˈaʊnd"
-        },
-        {
-            "file": "public/wordaudio/B2U2-35-slow.mp3",
-            "text": "walk around",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈɔːk ɚɹˈaʊnd"
-        },
-        {
-            "file": "public/wordaudio/B2U2-36-natural.mp3",
-            "text": "put up",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˌʊt ˈʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U2-36-slow.mp3",
-            "text": "put up",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˌʊt ˈʌp"
-        }
-    ],
-    "gloss_clips": [],
-    "sentence_clips": [
-        {
-            "file": "public/wordaudio/B2U2S-1-sentence.mp3",
-            "text": "The residents share one bin store behind the building.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-2-sentence.mp3",
-            "text": "The flat is in a quiet suburb with a direct bus to the centre.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-3-sentence.mp3",
-            "text": "The surroundings are quiet in the evening, which matters to us.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-4-sentence.mp3",
-            "text": "The room was previously used as an office, so it has no wardrobe.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-5-sentence.mp3",
-            "text": "The building was originally a workshop, and the windows are still high.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-6-sentence.mp3",
-            "text": "The owner converted the garage into a small office.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-7-sentence.mp3",
-            "text": "The flat features a small balcony off the kitchen.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-8-sentence.mp3",
-            "text": "The flat is vacant from the middle of June.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-9-sentence.mp3",
-            "text": "The overall condition is good, but the bathroom needs work.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-10-sentence.mp3",
-            "text": "The actual width of the second room is smaller than the plan shows.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-11-sentence.mp3",
-            "text": "The report mentions extensive repairs to the roof.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-12-sentence.mp3",
-            "text": "The inspector detected damp behind the paint in the hall.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-13-sentence.mp3",
-            "text": "There is a brown mark on the ceiling above the shower.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-14-sentence.mp3",
-            "text": "There is a crack in the tile next to the bath.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-15-sentence.mp3",
-            "text": "There is an old stain on the bedroom carpet.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-16-sentence.mp3",
-            "text": "The floor was scratched when the sofa came through the door.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-17-sentence.mp3",
-            "text": "The rent covers all utilities except electricity.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-18-sentence.mp3",
-            "text": "Broadband is already connected, but the account is in the owner's name.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-19-sentence.mp3",
-            "text": "The drain outside the kitchen smells in hot weather.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-20-sentence.mp3",
-            "text": "You access the storage cupboard from the hallway, not from the bedroom.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-21-sentence.mp3",
-            "text": "The lease runs for twelve months and starts on the first of July.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-22-sentence.mp3",
-            "text": "The heating is adequate, but the hot water takes a while.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-23-sentence.mp3",
-            "text": "They want a long-term tenant, not someone for six months.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-24-sentence.mp3",
-            "text": "There is a restriction on keeping pets in the building.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-25-sentence.mp3",
-            "text": "The agent asked for a reference from my last landlord.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-26-sentence.mp3",
-            "text": "The second page concerns the deposit and the notice period.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-27-sentence.mp3",
-            "text": "We withdrew our offer after the second viewing.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-28-sentence.mp3",
-            "text": "I submitted the signed contract on Monday morning.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-29-sentence.mp3",
-            "text": "Our belongings arrive on Friday morning.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-30-sentence.mp3",
-            "text": "There is a lot of paperwork before you get the keys.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-31-sentence.mp3",
-            "text": "The microwave and the fridge stay with the flat.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-32-sentence.mp3",
-            "text": "The boiler is guaranteed for two years from March.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-33-sentence.mp3",
-            "text": "Additionally, water and gas are included in the rent.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-34-sentence.mp3",
-            "text": "We move in on Saturday, once the keys are handed over.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-35-sentence.mp3",
-            "text": "Can we walk around the flat before we decide?",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U2S-36-sentence.mp3",
-            "text": "The owner is happy for us to put up shelves in the hall.",
-            "voice": "af_heart"
-        }
-    ],
-    "dialogues": [],
-    "engine": "kokoro",
-    "voice": "af_heart",
-    "slots": [
-        "natural",
-        "slow",
-        "sentence"
-    ]
+ "unit": "B2U2",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B2U2-1-natural.mp3",
+   "text": "resident",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈɛzᵻdənt"
+  },
+  {
+   "file": "public/wordaudio/B2U2-1-slow.mp3",
+   "text": "resident",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈɛzᵻdənt"
+  },
+  {
+   "file": "public/wordaudio/B2U2-2-natural.mp3",
+   "text": "suburb",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈʌbɜːb"
+  },
+  {
+   "file": "public/wordaudio/B2U2-2-slow.mp3",
+   "text": "suburb",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈʌbɜːb"
+  },
+  {
+   "file": "public/wordaudio/B2U2-3-natural.mp3",
+   "text": "surroundings",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sɚɹˈaʊndɪŋz"
+  },
+  {
+   "file": "public/wordaudio/B2U2-3-slow.mp3",
+   "text": "surroundings",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sɚɹˈaʊndɪŋz"
+  },
+  {
+   "file": "public/wordaudio/B2U2-4-natural.mp3",
+   "text": "previously",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pɹˈiːviəsli"
+  },
+  {
+   "file": "public/wordaudio/B2U2-4-slow.mp3",
+   "text": "previously",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pɹˈiːviəsli"
+  },
+  {
+   "file": "public/wordaudio/B2U2-5-natural.mp3",
+   "text": "originally",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɚɹˈɪdʒɪnəli"
+  },
+  {
+   "file": "public/wordaudio/B2U2-5-slow.mp3",
+   "text": "originally",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɚɹˈɪdʒɪnəli"
+  },
+  {
+   "file": "public/wordaudio/B2U2-6-natural.mp3",
+   "text": "convert",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kənvˈɜːt"
+  },
+  {
+   "file": "public/wordaudio/B2U2-6-slow.mp3",
+   "text": "convert",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kənvˈɜːt"
+  },
+  {
+   "file": "public/wordaudio/B2U2-7-natural.mp3",
+   "text": "feature",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "fˈiːtʃɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U2-7-slow.mp3",
+   "text": "feature",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "fˈiːtʃɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U2-8-natural.mp3",
+   "text": "vacant",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "vˈeɪkənt"
+  },
+  {
+   "file": "public/wordaudio/B2U2-8-slow.mp3",
+   "text": "vacant",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "vˈeɪkənt"
+  },
+  {
+   "file": "public/wordaudio/B2U2-9-natural.mp3",
+   "text": "overall",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˌoʊvɚɹˈɔːl"
+  },
+  {
+   "file": "public/wordaudio/B2U2-9-slow.mp3",
+   "text": "overall",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˌoʊvɚɹˈɔːl"
+  },
+  {
+   "file": "public/wordaudio/B2U2-10-natural.mp3",
+   "text": "actual",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈæktʃuːəl"
+  },
+  {
+   "file": "public/wordaudio/B2U2-10-slow.mp3",
+   "text": "actual",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈæktʃuːəl"
+  },
+  {
+   "file": "public/wordaudio/B2U2-11-natural.mp3",
+   "text": "extensive",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɛkstˈɛnsɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U2-11-slow.mp3",
+   "text": "extensive",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɛkstˈɛnsɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U2-12-natural.mp3",
+   "text": "detect",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dɪtˈɛkt"
+  },
+  {
+   "file": "public/wordaudio/B2U2-12-slow.mp3",
+   "text": "detect",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dɪtˈɛkt"
+  },
+  {
+   "file": "public/wordaudio/B2U2-13-natural.mp3",
+   "text": "ceiling",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈiːlɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U2-13-slow.mp3",
+   "text": "ceiling",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈiːlɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U2-14-natural.mp3",
+   "text": "crack",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kɹˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U2-14-slow.mp3",
+   "text": "crack",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kɹˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U2-15-natural.mp3",
+   "text": "stain",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "stˈeɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U2-15-slow.mp3",
+   "text": "stain",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "stˈeɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U2-16-natural.mp3",
+   "text": "scratch",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "skɹˈætʃ"
+  },
+  {
+   "file": "public/wordaudio/B2U2-16-slow.mp3",
+   "text": "scratch",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "skɹˈætʃ"
+  },
+  {
+   "file": "public/wordaudio/B2U2-17-natural.mp3",
+   "text": "utility",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "juːtˈɪlᵻɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U2-17-slow.mp3",
+   "text": "utility",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "juːtˈɪlᵻɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U2-18-natural.mp3",
+   "text": "broadband",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bɹˈɔːdbænd"
+  },
+  {
+   "file": "public/wordaudio/B2U2-18-slow.mp3",
+   "text": "broadband",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bɹˈɔːdbænd"
+  },
+  {
+   "file": "public/wordaudio/B2U2-19-natural.mp3",
+   "text": "drain",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dɹˈeɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U2-19-slow.mp3",
+   "text": "drain",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dɹˈeɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U2-20-natural.mp3",
+   "text": "access",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈæksɛs"
+  },
+  {
+   "file": "public/wordaudio/B2U2-20-slow.mp3",
+   "text": "access",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈæksɛs"
+  },
+  {
+   "file": "public/wordaudio/B2U2-21-natural.mp3",
+   "text": "lease",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "lˈiːs"
+  },
+  {
+   "file": "public/wordaudio/B2U2-21-slow.mp3",
+   "text": "lease",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "lˈiːs"
+  },
+  {
+   "file": "public/wordaudio/B2U2-22-natural.mp3",
+   "text": "adequate",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈædɪkwət"
+  },
+  {
+   "file": "public/wordaudio/B2U2-22-slow.mp3",
+   "text": "adequate",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈædɪkwət"
+  },
+  {
+   "file": "public/wordaudio/B2U2-23-natural.mp3",
+   "text": "long-term",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "lˈɔŋtˈɜːm"
+  },
+  {
+   "file": "public/wordaudio/B2U2-23-slow.mp3",
+   "text": "long-term",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "lˈɔŋtˈɜːm"
+  },
+  {
+   "file": "public/wordaudio/B2U2-24-natural.mp3",
+   "text": "restriction",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹᵻstɹˈɪkʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U2-24-slow.mp3",
+   "text": "restriction",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹᵻstɹˈɪkʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U2-25-natural.mp3",
+   "text": "reference",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈɛfɹəns"
+  },
+  {
+   "file": "public/wordaudio/B2U2-25-slow.mp3",
+   "text": "reference",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈɛfɹəns"
+  },
+  {
+   "file": "public/wordaudio/B2U2-26-natural.mp3",
+   "text": "concern",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kənsˈɜːn"
+  },
+  {
+   "file": "public/wordaudio/B2U2-26-slow.mp3",
+   "text": "concern",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kənsˈɜːn"
+  },
+  {
+   "file": "public/wordaudio/B2U2-27-natural.mp3",
+   "text": "withdraw",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "wɪθdɹˈɔː"
+  },
+  {
+   "file": "public/wordaudio/B2U2-27-slow.mp3",
+   "text": "withdraw",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "wɪθdɹˈɔː"
+  },
+  {
+   "file": "public/wordaudio/B2U2-28-natural.mp3",
+   "text": "submit",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "səbmˈɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U2-28-slow.mp3",
+   "text": "submit",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "səbmˈɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U2-29-natural.mp3",
+   "text": "belongings",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bᵻlˈɔŋɪŋz"
+  },
+  {
+   "file": "public/wordaudio/B2U2-29-slow.mp3",
+   "text": "belongings",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bᵻlˈɔŋɪŋz"
+  },
+  {
+   "file": "public/wordaudio/B2U2-30-natural.mp3",
+   "text": "paperwork",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˈeɪpɚwˌɜːk"
+  },
+  {
+   "file": "public/wordaudio/B2U2-30-slow.mp3",
+   "text": "paperwork",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˈeɪpɚwˌɜːk"
+  },
+  {
+   "file": "public/wordaudio/B2U2-31-natural.mp3",
+   "text": "microwave",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈaɪkɹoʊwˌeɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U2-31-slow.mp3",
+   "text": "microwave",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈaɪkɹoʊwˌeɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U2-32-natural.mp3",
+   "text": "guarantee",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɡˌæɹəntˈiː"
+  },
+  {
+   "file": "public/wordaudio/B2U2-32-slow.mp3",
+   "text": "guarantee",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɡˌæɹəntˈiː"
+  },
+  {
+   "file": "public/wordaudio/B2U2-33-natural.mp3",
+   "text": "additionally",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɐdˈɪʃənəli"
+  },
+  {
+   "file": "public/wordaudio/B2U2-33-slow.mp3",
+   "text": "additionally",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɐdˈɪʃənəli"
+  },
+  {
+   "file": "public/wordaudio/B2U2-34-natural.mp3",
+   "text": "move in",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈuːv ˈɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U2-34-slow.mp3",
+   "text": "move in",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈuːv ˈɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U2-35-natural.mp3",
+   "text": "walk around",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "wˈɔːk ɚɹˈaʊnd"
+  },
+  {
+   "file": "public/wordaudio/B2U2-35-slow.mp3",
+   "text": "walk around",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "wˈɔːk ɚɹˈaʊnd"
+  },
+  {
+   "file": "public/wordaudio/B2U2-36-natural.mp3",
+   "text": "put up",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˌʊt ˈʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U2-36-slow.mp3",
+   "text": "put up",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˌʊt ˈʌp"
+  }
+ ],
+ "gloss_clips": [],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B2U2S-1-sentence.mp3",
+   "text": "The residents share one bin store behind the building.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-2-sentence.mp3",
+   "text": "The flat is in a quiet suburb with a direct bus to the centre.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-3-sentence.mp3",
+   "text": "The surroundings are quiet in the evening, which matters to us.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-4-sentence.mp3",
+   "text": "The room was previously used as an office, so it has no wardrobe.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-5-sentence.mp3",
+   "text": "The building was originally a workshop, and the windows are still high.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-6-sentence.mp3",
+   "text": "The owner converted the garage into a small office.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-7-sentence.mp3",
+   "text": "The flat features a small balcony off the kitchen.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-8-sentence.mp3",
+   "text": "The flat is vacant from the middle of June.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-9-sentence.mp3",
+   "text": "The overall condition is good, but the bathroom needs work.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-10-sentence.mp3",
+   "text": "The actual width of the second room is smaller than the plan shows.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-11-sentence.mp3",
+   "text": "The report mentions extensive repairs to the roof.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-12-sentence.mp3",
+   "text": "The inspector detected damp behind the paint in the hall.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-13-sentence.mp3",
+   "text": "There is a brown mark on the ceiling above the shower.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-14-sentence.mp3",
+   "text": "There is a crack in the tile next to the bath.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-15-sentence.mp3",
+   "text": "There is an old stain on the bedroom carpet.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-16-sentence.mp3",
+   "text": "The floor was scratched when the sofa came through the door.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-17-sentence.mp3",
+   "text": "The rent covers all utilities except electricity.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-18-sentence.mp3",
+   "text": "Broadband is already connected, but the account is in the owner's name.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-19-sentence.mp3",
+   "text": "The drain outside the kitchen smells in hot weather.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-20-sentence.mp3",
+   "text": "You access the storage cupboard from the hallway, not from the bedroom.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-21-sentence.mp3",
+   "text": "The lease runs for twelve months and starts on the first of July.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-22-sentence.mp3",
+   "text": "The heating is adequate, but the hot water takes a while.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-23-sentence.mp3",
+   "text": "They want a long-term tenant, not someone for six months.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-24-sentence.mp3",
+   "text": "There is a restriction on keeping pets in the building.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-25-sentence.mp3",
+   "text": "The agent asked for a reference from my last landlord.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-26-sentence.mp3",
+   "text": "The second page concerns the deposit and the notice period.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-27-sentence.mp3",
+   "text": "We can withdraw our offer after the second viewing.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-28-sentence.mp3",
+   "text": "I submitted the signed contract on Monday morning.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-29-sentence.mp3",
+   "text": "Our belongings arrive on Friday morning.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-30-sentence.mp3",
+   "text": "There is a lot of paperwork before you get the keys.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-31-sentence.mp3",
+   "text": "The microwave and the fridge stay with the flat.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-32-sentence.mp3",
+   "text": "The boiler is guaranteed for two years from March.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-33-sentence.mp3",
+   "text": "Additionally, water and gas are included in the rent.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-34-sentence.mp3",
+   "text": "We move in on Saturday, once the keys are handed over.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-35-sentence.mp3",
+   "text": "Can we walk around the flat before we decide?",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U2S-36-sentence.mp3",
+   "text": "The owner is happy for us to put up shelves in the hall.",
+   "voice": "af_heart"
+  }
+ ],
+ "dialogues": [],
+ "engine": "kokoro",
+ "voice": "af_heart",
+ "slots": [
+  "natural",
+  "slow",
+  "sentence"
+ ]
 }
