@@ -19,6 +19,7 @@ var CORE = {
 	"grammar": [
 		{
 			"id": "G1",
+			"reference": true,
 			"order": 1,
 			"level": "A1",
 			"title_ar": "الضمائر الشخصية والملكية",
@@ -43,7 +44,7 @@ var CORE = {
 					"example": "my / your / his / her / its / our / their"
 				}
 			],
-			"common_mistake_ar": "بعد حرف الجر نستخدم ضمير المفعول.\nالخطأ|with I\nالصواب|with me",
+			"common_mistake_ar": "بعد حرف الجر نستخدم ضمير المفعول.\nالخطأ|\nwith I\nالصواب|\nwith me\n",
 			"example": "This is my friend. She is a teacher. I live with her. That book is mine.",
 			"quiz_ids": [
 				"Q61",
@@ -53,6 +54,7 @@ var CORE = {
 		},
 		{
 			"id": "G2",
+			"reference": true,
 			"order": 2,
 			"level": "A1",
 			"title_ar": "فعل الكينونة في المضارع",
@@ -77,7 +79,7 @@ var CORE = {
 					"example": "I'm / he's / she's / it's / we're / they're / isn't / aren't"
 				}
 			],
-			"common_mistake_ar": "نسيان الفعل مع الصفة أو الاسم.\nالخطأ|She tired\nالصواب|She is tired",
+			"common_mistake_ar": "نسيان الفعل مع الصفة أو الاسم.\nالخطأ|\nShe tired\nالصواب|\nShe is tired\n",
 			"example": "I am from Canada. My friend is a doctor. We are at home.",
 			"quiz_ids": [
 				"Q3",
@@ -87,6 +89,7 @@ var CORE = {
 		},
 		{
 			"id": "G3",
+			"reference": true,
 			"order": 3,
 			"level": "A1",
 			"title_ar": "أدوات التعريف والتنكير",
@@ -111,7 +114,7 @@ var CORE = {
 					"example": "I like coffee. / Cats are nice."
 				}
 			],
-			"common_mistake_ar": "حرف a قبل صوت ساكن، و an قبل صوت متحرك\nالخطأ|a hour\nالصواب|an hour",
+			"common_mistake_ar": "حرف a قبل صوت ساكن، و an قبل صوت متحرك\nالخطأ|\na hour\nالصواب|\nan hour\n",
 			"example": "I want to buy an umbrella. Have you got a pen? The pen on the table is mine.",
 			"quiz_ids": [
 				"Q64",
@@ -121,6 +124,7 @@ var CORE = {
 		},
 		{
 			"id": "G4",
+			"reference": true,
 			"order": 4,
 			"level": "A1",
 			"title_ar": "هذا / ذلك والجمع",
@@ -149,7 +153,7 @@ var CORE = {
 					"example": "child → children / man → men / woman → women / person → people"
 				}
 			],
-			"common_mistake_ar": "this مع الجمع.\nالخطأ|This are my books\nالصواب|These are my books",
+			"common_mistake_ar": "this مع الجمع.\nالخطأ|\nThis are my books\nالصواب|\nThese are my books\n",
 			"example": "This is my phone. Those are their children. These shoes are nice.",
 			"quiz_ids": [
 				"Q53",
@@ -159,12 +163,13 @@ var CORE = {
 		},
 		{
 			"id": "G5",
+			"reference": true,
 			"order": 5,
 			"level": "A1",
 			"title_ar": "have / has للتعبير عن الملك",
 			"title_en": "have / has got",
 			"book_ref": "book p136-137",
-			"rule_ar": "نستخدم have مع I/you/we/they، و has مع he/she/it. للنفي: don't have / doesn't have، أو haven't got / hasn't got. وللسؤال: Do you have...? / Have you got...?",
+			"rule_ar": "نستخدم have مع I/you/we/they، و has مع he/she/it. للنفي: don't have أو doesn't have، أو haven't got أو hasn't got. وللسؤال: Do you have...? أو Have you got...?",
 			"forms": [
 				{
 					"label": "مثبت",
@@ -183,7 +188,7 @@ var CORE = {
 					"example": "I've got a car. / She's got a car."
 				}
 			],
-			"common_mistake_ar": "has مع I أو have مع she.\nالخطأ|She have\nالصواب|She has",
+			"common_mistake_ar": "has مع I أو have مع she.\nالخطأ|\nShe have\nالصواب|\nShe has\n",
 			"example": "I have two sisters. Does he have a car? We've got a small house.",
 			"quiz_ids": [
 				"Q8",
@@ -193,6 +198,7 @@ var CORE = {
 		},
 		{
 			"id": "G6",
+			"reference": true,
 			"order": 6,
 			"level": "A1",
 			"title_ar": "المضارع البسيط",
@@ -217,7 +223,7 @@ var CORE = {
 					"example": "always / usually / often / sometimes / never"
 				}
 			],
-			"common_mistake_ar": "حذف s مع he/she/it، أو إضافتها بعد does.\nالخطأ|Does he likes\nالصواب|Does he like",
+			"common_mistake_ar": "حذف s مع he/she/it، أو إضافتها بعد does.\nالخطأ|\nDoes he likes\nالصواب|\nDoes he like\n",
 			"example": "I work in a bank. She studies English every day. They don't live here. Do you speak Arabic?",
 			"quiz_ids": [
 				"Q12",
@@ -229,6 +235,7 @@ var CORE = {
 		},
 		{
 			"id": "G7",
+			"reference": true,
 			"order": 7,
 			"level": "A1",
 			"title_ar": "المضارع المستمر",
@@ -253,7 +260,7 @@ var CORE = {
 					"example": "run → running / make → making / lie → lying"
 				}
 			],
-			"common_mistake_ar": "نسيان الفعل المساعد.\nالخطأ|She reading\nالصواب|She is reading",
+			"common_mistake_ar": "نسيان الفعل المساعد.\nالخطأ|\nShe reading\nالصواب|\nShe is reading\n",
 			"example": "I am learning English now. What are you doing? They are not working today.",
 			"quiz_ids": [
 				"Q49",
@@ -263,6 +270,7 @@ var CORE = {
 		},
 		{
 			"id": "G8",
+			"reference": true,
 			"order": 8,
 			"level": "A1",
 			"title_ar": "can للقدرة والطلب",
@@ -287,12 +295,13 @@ var CORE = {
 					"example": "Can I have the bill, please?"
 				}
 			],
-			"common_mistake_ar": "إضافة to أو s.\nالخطأ|She can swims ولا She can to swim\nالصواب|She can swim",
+			"common_mistake_ar": "إضافة to أو s.\nالخطأ|\nShe can swims\nولا\nShe can to swim\nالصواب|\nShe can swim\n",
 			"example": "Can you speak English? I can't find my keys. Can I pay by card?",
 			"quiz_ids": ["Q38", "Q46"]
 		},
 		{
 			"id": "G9",
+			"reference": true,
 			"order": 9,
 			"level": "A1",
 			"title_ar": "حروف الجر للمكان والزمان",
@@ -313,7 +322,7 @@ var CORE = {
 					"example": "at night / in the morning / in the afternoon / in the evening"
 				}
 			],
-			"common_mistake_ar": "أيام الأسبوع تأخذ on، والمواقف تأخذ at\nالخطأ|in Sunday\nالصواب|on Sunday",
+			"common_mistake_ar": "أيام الأسبوع تأخذ on، والمواقف تأخذ at\nالخطأ|\nin Sunday\nالصواب|\non Sunday\n",
 			"example": "I get up at seven in the morning. We meet on Friday. The keys are on the table.",
 			"quiz_ids": ["Q31", "Q41"]
 		},
@@ -327,7 +336,7 @@ var CORE = {
 			"title_ar": "الماضي: was و were",
 			"title_en": "was / were",
 			"book_ref": "",
-			"rule_ar": "was و were هما كان و كانت. was مع I و he و she و it، و were مع you و we و they، وبلا فعل مساعد: نقول I was tired لا I am tired yesterday.",
+			"rule_ar": "was و were هما كان و كانت. was مع I و he و she و it، و were مع you و we و they، وبلا فعل مساعد: نقول\nI was tired\nلا\nI am tired yesterday.",
 			"forms": [
 				{
 					"label": "مثبت",
@@ -346,7 +355,7 @@ var CORE = {
 					"example": "Yes, she was. / No, she wasn't. / Yes, we were. / No, they weren't."
 				}
 			],
-			"common_mistake_ar": "الفعل was يأتي مع I\nالخطأ|I were tired\nالصواب|I was tired",
+			"common_mistake_ar": "الفعل was يأتي مع I\nالخطأ|\nI were tired\nالصواب|\nI was tired\n",
 			"example": "I was at work yesterday. / The children were at home. / Were you sick yesterday.",
 			"examples": [
 				"I was at work yesterday.",
@@ -442,7 +451,7 @@ var CORE = {
 			"title_ar": "توكيد الصفة وربط صفتين",
 			"title_en": "very + adjective: and / but",
 			"book_ref": "",
-			"rule_ar": "very تأتي قبل الصفة: very tired. و and تجمع صفتين متوافقتين، و but تفصل بين صفتين متعارضتين: tired but happy.",
+			"rule_ar": "very تأتي قبل الصفة:\nvery tired.\nو and تجمع صفتين متوافقتين، و but تفصل بين صفتين متعارضتين:\ntired but happy.",
 			"forms": [
 				{
 					"label": "very + صفة",
@@ -457,7 +466,7 @@ var CORE = {
 					"example": "small but clean"
 				}
 			],
-			"common_mistake_ar": "very تصف الصفة لا الفعل\nالخطأ|I very like it\nالصواب|I really like it",
+			"common_mistake_ar": "very تصف الصفة لا الفعل\nالخطأ|\nI very like it\nالصواب|\nI really like it\n",
 			"example": "I am very tired today. / She is tired but happy. / The room is small but clean.",
 			"examples": [
 				"I am very tired today.",
@@ -556,7 +565,7 @@ var CORE = {
 			"title_ar": "المضارع المستمر: السؤال والجواب القصير",
 			"title_en": "Present continuous: questions and short answers",
 			"book_ref": "",
-			"rule_ar": "السؤال بتقديم am/is/are على الفاعل: Are you working? والجواب القصير يعيد الفعل المساعد نفسه: Yes, I am / No, I'm not.",
+			"rule_ar": "السؤال بتقديم am/is/are على الفاعل:\nAre you working?\nوالجواب القصير يعيد الفعل المساعد نفسه: Yes,\nI am\n/ No,\nI'm not.",
 			"forms": [{
 				"label": "سؤال",
 				"example": "Are you working now? / Is she eating? / What are you doing?"
@@ -564,7 +573,7 @@ var CORE = {
 				"label": "جواب قصير",
 				"example": "Yes, I am. / No, I'm not. / Yes, she is. / No, she isn't."
 			}],
-			"common_mistake_ar": "سؤال المضارع المستمر يبدأ بـ Are\nالخطأ|Do you working?\nالصواب|Are you working?",
+			"common_mistake_ar": "سؤال المضارع المستمر يبدأ بـ Are\nالخطأ|\nDo you working?\nالصواب|\nAre you working?\n",
 			"example": "Are you working now? / What are you doing? / Is she eating?",
 			"examples": [
 				"Are you working now?",
@@ -658,7 +667,7 @@ var CORE = {
 			"title_ar": "المضارع البسيط: السؤال بأداة استفهام",
 			"title_en": "Present simple: wh-questions",
 			"book_ref": "",
-			"rule_ar": "السؤال يبدأ بأداة السؤال ثم do أو does ثم الفاعل ثم الفعل في المصدر: Where do you work? What does she want?",
+			"rule_ar": "السؤال يبدأ بأداة السؤال ثم do أو does ثم الفاعل ثم الفعل في المصدر:\nWhere do you work?\nWhat does she want?",
 			"forms": [{
 				"label": "do مع I/you/we/they",
 				"example": "Where do you work? / When do you study?"
@@ -666,7 +675,7 @@ var CORE = {
 				"label": "does مع he/she/it",
 				"example": "What does she want? / Where does he live?"
 			}],
-			"common_mistake_ar": "السؤال في المضارع البسيط يحتاج do بعد الأداة\nالخطأ|Where you work?\nالصواب|Where do you work?",
+			"common_mistake_ar": "السؤال في المضارع البسيط يحتاج do بعد الأداة\nالخطأ|\nWhere you work?\nالصواب|\nWhere do you work?\n",
 			"example": "Where do you work? / What does she want? / When do you study?",
 			"examples": [
 				"Where do you work?",
@@ -763,20 +772,20 @@ var CORE = {
 			"title_ar": "السبب بـ because",
 			"title_en": "because",
 			"book_ref": "",
-			"rule_ar": "because تصل السبب بالنتيجة: I am tired because I work a lot. ولا تجتمع مع so في الجملة نفسها.",
+			"rule_ar": "because تصل السبب بالنتيجة:\nI am tired because I work a lot.\nولا تجتمع مع so في الجملة نفسها.",
 			"forms": [{
 				"label": "السبب بعد النتيجة",
 				"example": "I am tired because I work a lot."
 			}, {
 				"label": "السبب في البداية",
-				"example": "Because it was late, I went home."
+				"example": "Because it is late, I go home."
 			}],
-			"common_mistake_ar": "because و so تؤديان المعنى نفسه، فلا تجتمعان في جملة\nالخطأ|Because I was tired, so I went home\nالصواب|Because I was tired, I went home",
+			"common_mistake_ar": "because و so تؤديان المعنى نفسه، فلا تجتمعان في جملة\nالخطأ|\nBecause I am tired, so I go home\nالصواب|\nBecause I am tired, I go home\n",
 			"example": "I am tired because I work a lot. / I study English because I want a better job.",
 			"examples": [
 				"I am tired because I work a lot.",
 				"I study English because I want a better job.",
-				"Because it was late, I went home."
+				"Because it is late, I go home."
 			],
 			"exercises": [
 				{
@@ -868,7 +877,7 @@ var CORE = {
 			"title_ar": "الماضي المنتظم",
 			"title_en": "Past simple: regular verbs (-ed)",
 			"book_ref": "",
-			"rule_ar": "الماضي المنتظم بإضافة ed إلى الفعل: work تصبح worked، و live تصبح lived. والفعل المنتهي بحرف ساكن ثم y يقلبها إلى i: study تصبح studied.",
+			"rule_ar": "الفعل في الماضي نوعان: منتظم يأخذ ed، وشاذ يُحفظ كما هو. والمنتظم بإضافة ed إلى الفعل: work تصبح worked، و live تصبح lived. والفعل المنتهي بحرف ساكن ثم y يقلبها إلى i: study تصبح studied.",
 			"forms": [
 				{
 					"label": "+ ed",
@@ -883,7 +892,7 @@ var CORE = {
 					"example": "study -> studied / carry -> carried"
 				}
 			],
-			"common_mistake_ar": "yesterday تحتاج ماضيًا\nالخطأ|I study English yesterday\nالصواب|I studied English yesterday",
+			"common_mistake_ar": "yesterday تحتاج ماضيًا\nالخطأ|\nI study English yesterday\nالصواب|\nI studied English yesterday\n",
 			"example": "I worked at home yesterday. / She studied English last week.",
 			"examples": [
 				"I worked at home yesterday.",
@@ -893,7 +902,7 @@ var CORE = {
 			"exercises": [
 				{
 					"kind": "choice",
-					"q": "I ___ at home yesterday.",
+					"q": "We ___ at home last Sunday.",
 					"options": [
 						"worked",
 						"work",
@@ -978,34 +987,23 @@ var CORE = {
 			"unit": "U8",
 			"block": "E",
 			"family": "G8",
-			"title_ar": "can مرة أخرى: الطلب والإذن",
-			"title_en": "can for requests and permission",
+			"title_ar": "can: الإذن",
+			"title_en": "can for permission",
 			"book_ref": "",
-			"rule_ar": "لطلب شيء نبدأ بـ Can I: Can I have the menu, please? وللإذن: Can I open the window? والجواب Yes, of course أو Sorry, not now. وللطلب من شخص آخر: Can you help me? وبعد can يأتي الفعل في المصدر بلا to.",
-			"forms": [
-				{
-					"label": "طلب شيء",
-					"example": "Can I have the menu, please? / Can I have some water?"
-				},
-				{
-					"label": "إذن",
-					"example": "Can I open the window? / Can I sit here?"
-				},
-				{
-					"label": "طلب من شخص",
-					"example": "Can you help me? / Can you say that again?"
-				},
-				{
-					"label": "الجواب",
-					"example": "Yes, of course. / Sorry, not now."
-				}
-			],
-			"common_mistake_ar": "بدء الطلب بـ I can.\nالخطأ|I can have the bill\nالصواب|Can I have the bill?",
-			"example": "Can I have the bill, please? / Can you help me? / Yes, of course.",
+			"rule_ar": "للإذن نسأل بـ\nCan I\n:\nCan I open the window?\nو\nCan I sit here?\nوالجواب Yes,\nof course\nأو Sorry,\nnot now.",
+			"forms": [{
+				"label": "إذن",
+				"example": "Can I open the window? / Can I sit here?"
+			}, {
+				"label": "جواب",
+				"example": "Yes, of course. / Sorry, not now."
+			}],
+			"common_mistake_ar": "بدء الطلب بـ\nI can.\nالخطأ|\nI can have the bill\nالصواب|\nCan I have the bill?\n",
+			"example": "Can I open the window? / Can I sit here? / Sorry, not now.",
 			"examples": [
-				"Can I have the bill, please?",
+				"Can I open the window?",
 				"Can I sit here?",
-				"Can you help me?"
+				"Sorry, not now."
 			],
 			"exercises": [
 				{
@@ -1092,7 +1090,7 @@ var CORE = {
 			"title_ar": "الاقتراح بـ let's",
 			"title_en": "Let's + verb",
 			"book_ref": "",
-			"rule_ar": "let's + الفعل في المصدر للاقتراح: Let's go. والنفي Let's not go.",
+			"rule_ar": "let's + الفعل في المصدر للاقتراح:\nLet's go.\nوالنفي\nLet's not go.",
 			"forms": [{
 				"label": "اقتراح",
 				"example": "Let's go. / Let's study together."
@@ -1100,7 +1098,7 @@ var CORE = {
 				"label": "نفي",
 				"example": "Let's not go now."
 			}],
-			"common_mistake_ar": "بعد let's يجيء الفعل بلا to\nالخطأ|Let's to go\nالصواب|Let's go",
+			"common_mistake_ar": "بعد let's يجيء الفعل بلا to\nالخطأ|\nLet's to go\nالصواب|\nLet's go\n",
 			"example": "Let's go home. / Let's study together. / Let's take a taxi.",
 			"examples": [
 				"Let's go home.",
@@ -1194,7 +1192,7 @@ var CORE = {
 			"title_ar": "must للالتزام",
 			"title_en": "must / must not",
 			"book_ref": "",
-			"rule_ar": "must للالتزام: I must study. والنفي must not يمنع الفعل: You must not eat here.",
+			"rule_ar": "must للالتزام:\nI must study.\nوالنفي\nmust not\nيمنع الفعل:\nYou must not eat here.",
 			"forms": [{
 				"label": "التزام",
 				"example": "I must study tonight. / You must wear a coat."
@@ -1202,7 +1200,7 @@ var CORE = {
 				"label": "منع",
 				"example": "You must not eat in the classroom."
 			}],
-			"common_mistake_ar": "بعد must يجيء الفعل بلا to\nالخطأ|I must to study\nالصواب|I must study",
+			"common_mistake_ar": "بعد must يجيء الفعل بلا to\nالخطأ|\nI must to study\nالصواب|\nI must study\n",
 			"example": "I must study tonight. / You must not eat in the classroom.",
 			"examples": [
 				"I must study tonight.",
@@ -1297,7 +1295,7 @@ var CORE = {
 			"title_ar": "will للمستقبل",
 			"title_en": "will: plans and intentions",
 			"book_ref": "",
-			"rule_ar": "will للمستقبل، ولا تتغير مع الضمائر، وبعدها المصدر: I will call you tomorrow. والنفي won't.",
+			"rule_ar": "will للمستقبل، ولا تتغير مع الضمائر، وبعدها المصدر:\nI will call you tomorrow.\nوالنفي won't.",
 			"forms": [
 				{
 					"label": "مثبت",
@@ -1312,7 +1310,7 @@ var CORE = {
 					"example": "Will you come tomorrow?"
 				}
 			],
-			"common_mistake_ar": "بعد will يجيء الفعل بلا to\nالخطأ|I will to call\nالصواب|I will call",
+			"common_mistake_ar": "بعد will يجيء الفعل بلا to\nالخطأ|\nI will to call\nالصواب|\nI will call\n",
 			"example": "I will call you tomorrow. / She will come next week.",
 			"examples": [
 				"I will call you tomorrow.",
@@ -1405,7 +1403,7 @@ var CORE = {
 			"title_ar": "المضارع البسيط أم المستمر",
 			"title_en": "Present simple vs present continuous",
 			"book_ref": "",
-			"rule_ar": "المضارع البسيط للعادة، والمستمر لما يحدث الآن: I work every day, but I am working now.",
+			"rule_ar": "المضارع البسيط للعادة، والمستمر لما يحدث الآن:\nI work every day\n,\nbut I am working now.",
 			"forms": [{
 				"label": "عادة",
 				"example": "I work every day. / She studies in the morning."
@@ -1413,7 +1411,7 @@ var CORE = {
 				"label": "الآن",
 				"example": "I am working now. / She is studying now."
 			}],
-			"common_mistake_ar": "العادة تأخذ المضارع البسيط بلا am\nالخطأ|I am work every day\nالصواب|I work every day",
+			"common_mistake_ar": "العادة تأخذ المضارع البسيط بلا am\nالخطأ|\nI am work every day\nالصواب|\nI work every day\n",
 			"example": "I work every day, but today I am working at home.",
 			"examples": [
 				"I work every day, but today I am working at home.",
@@ -1519,11 +1517,11 @@ var CORE = {
 					"example": "write -> wrote / speak -> spoke / know -> knew"
 				},
 				{
-					"label": "لا تتغير",
+					"label": "يُحفظ كل فعل وحده",
 					"example": "tell -> told / sit -> sat"
 				}
 			],
-			"common_mistake_ar": "ماضي go هو went\nالخطأ|I goed\nالصواب|I went",
+			"common_mistake_ar": "ماضي go هو went\nالخطأ|\nI goed\nالصواب|\nI went\n",
 			"example": "I went home early. / I saw my friend at the station. / We had a small car last year.",
 			"examples": [
 				"I went home early.",
@@ -1622,7 +1620,7 @@ var CORE = {
 			"title_ar": "النفي في الماضي بـ didn't",
 			"title_en": "Past simple: negative with did not",
 			"book_ref": "",
-			"rule_ar": "النفي في الماضي بـ didn't ثم الفعل في المصدر: I didn't go. والفعل بعدها لا يأخذ ed.",
+			"rule_ar": "النفي في الماضي بـ didn't ثم الفعل في المصدر:\nI didn't go.\nوالفعل بعدها لا يأخذ ed.",
 			"forms": [{
 				"label": "منفي",
 				"example": "I didn't go. / She didn't see the message."
@@ -1630,7 +1628,7 @@ var CORE = {
 				"label": "اختصار",
 				"example": "did not -> didn't"
 			}],
-			"common_mistake_ar": "بعد didn't يعود الفعل إلى المصدر\nالخطأ|I didn't went\nالصواب|I didn't go",
+			"common_mistake_ar": "بعد didn't يعود الفعل إلى المصدر\nالخطأ|\nI didn't went\nالصواب|\nI didn't go\n",
 			"example": "I didn't go to work yesterday. / She didn't see the message.",
 			"examples": [
 				"I didn't go to work yesterday.",
@@ -1726,7 +1724,7 @@ var CORE = {
 			"title_ar": "السؤال في الماضي بـ Did",
 			"title_en": "Past simple: questions with did",
 			"book_ref": "",
-			"rule_ar": "السؤال بـ Did ثم الفاعل ثم المصدر: Did you go? والجواب القصير Yes, I did / No, I didn't.",
+			"rule_ar": "السؤال بـ Did ثم الفاعل ثم المصدر:\nDid you go?\nوالجواب القصير Yes,\nI did\n/ No,\nI didn't.",
 			"forms": [
 				{
 					"label": "سؤال",
@@ -1741,7 +1739,7 @@ var CORE = {
 					"example": "Yes, I did. / No, I didn't. / Yes, she did."
 				}
 			],
-			"common_mistake_ar": "بعد Did يعود الفعل إلى المصدر\nالخطأ|Did you went?\nالصواب|Did you go?",
+			"common_mistake_ar": "بعد Did يعود الفعل إلى المصدر\nالخطأ|\nDid you went?\nالصواب|\nDid you go?\n",
 			"example": "Did you go to work yesterday? / Where did you go?",
 			"examples": [
 				"Did you go to work yesterday?",
@@ -1840,7 +1838,7 @@ var CORE = {
 			"title_ar": "الضمائر غير المحددة",
 			"title_en": "something / anything / nothing",
 			"book_ref": "",
-			"rule_ar": "something و someone في الإثبات، و anything و anyone في النفي والسؤال، و nothing و nobody تنفي وحدها: I have something / I don't have anything / I have nothing.",
+			"rule_ar": "something و someone في الإثبات، و anything و anyone في النفي والسؤال، و nothing و nobody تنفي وحدها:\nI have something\n/\nI don't have anything\n/\nI have nothing.",
 			"forms": [
 				{
 					"label": "إثبات",
@@ -1855,7 +1853,7 @@ var CORE = {
 					"example": "I have nothing. / Nobody is in the office."
 				}
 			],
-			"common_mistake_ar": "نفيان في جملة واحدة خطأ\nالخطأ|I don't have nothing\nالصواب|I don't have anything",
+			"common_mistake_ar": "نفيان في جملة واحدة خطأ\nالخطأ|\nI don't have nothing\nالصواب|\nI don't have anything\n",
 			"example": "I want something cold. / I don't have anything to say. / Nobody is in the office.",
 			"examples": [
 				"I want something cold.",
@@ -1963,7 +1961,7 @@ var CORE = {
 				"label": "جمع",
 				"example": "we / you / they"
 			}],
-			"common_mistake_ar": "الصديق شخص، والضمير المناسب له هو he\nالخطأ|It is my friend\nالصواب|He is my friend",
+			"common_mistake_ar": "الصديق شخص، والضمير المناسب له هو he\nالخطأ|\nIt is my friend\nالصواب|\nHe is my friend\n",
 			"example": "I am a student. / She is my friend. / They are students.",
 			"examples": [
 				"I am a student.",
@@ -1981,7 +1979,7 @@ var CORE = {
 						"They"
 					],
 					"answer": 0,
-					"why": "sister أنثى، فنستخدم She."
+					"why": "الجملة تحتاج ضمير فاعل مفرد يعود على شخص، وهو She."
 				},
 				{
 					"kind": "choice",
@@ -2066,7 +2064,7 @@ var CORE = {
 				"label": "مختصر",
 				"example": "I'm a student. / She's a teacher. / They're friends."
 			}],
-			"common_mistake_ar": "الجملة تحتاج فعل الكينونة is قبل الاسم\nالخطأ|She teacher\nالصواب|She is a teacher",
+			"common_mistake_ar": "الجملة تحتاج فعل الكينونة is قبل الاسم\nالخطأ|\nShe teacher\nالصواب|\nShe is a teacher\n",
 			"example": "I am from Canada. / She is my friend. / We are students.",
 			"examples": [
 				"I am from Canada.",
@@ -2157,7 +2155,7 @@ var CORE = {
 			"title_ar": "فعل الكينونة: المنفي",
 			"title_en": "be: negative",
 			"book_ref": "",
-			"rule_ar": "النفي بإضافة not بعد am أو is أو are: I am not late، و She isn't here، و They aren't students.",
+			"rule_ar": "النفي بإضافة not بعد am أو is أو are:\nI am not late\n، و\nShe isn't here\n، و\nThey aren't students.",
 			"forms": [{
 				"label": "كامل",
 				"example": "I am not late. / She is not here. / They are not students."
@@ -2165,7 +2163,7 @@ var CORE = {
 				"label": "مختصر",
 				"example": "I'm not late. / She isn't here. / They aren't students."
 			}],
-			"common_mistake_ar": "النفي في جملة الكينونة يكون بـ not بعد الفعل\nالخطأ|I no late\nالصواب|I am not late",
+			"common_mistake_ar": "النفي في جملة الكينونة يكون بـ not بعد الفعل\nالخطأ|\nI no late\nالصواب|\nI am not late\n",
 			"example": "I am not late. / She isn't a teacher. / They aren't late.",
 			"examples": [
 				"I am not late.",
@@ -2256,7 +2254,7 @@ var CORE = {
 			"title_ar": "فعل الكينونة: السؤال",
 			"title_en": "be: yes/no questions",
 			"book_ref": "",
-			"rule_ar": "السؤال بتقديم am أو is أو are على الفاعل: Are you a student? والجواب القصير Yes, I am أو No, I'm not.",
+			"rule_ar": "السؤال بتقديم am أو is أو are على الفاعل:\nAre you a student?\nوالجواب القصير Yes,\nI am\nأو No,\nI'm not.",
 			"forms": [{
 				"label": "سؤال",
 				"example": "Are you a student? / Is she your friend? / Are they here?"
@@ -2264,7 +2262,7 @@ var CORE = {
 				"label": "جواب قصير",
 				"example": "Yes, I am. / No, I'm not. / Yes, she is. / No, they aren't."
 			}],
-			"common_mistake_ar": "فعل الكينونة يسأل بتقديم are على الفاعل\nالخطأ|Do you are a student\nالصواب|Are you a student?",
+			"common_mistake_ar": "فعل الكينونة يسأل بتقديم are على الفاعل\nالخطأ|\nDo you are a student\nالصواب|\nAre you a student?\n",
 			"example": "Are you a student? / Is she your friend? / Are they late?",
 			"examples": [
 				"Are you a student?",
@@ -2364,7 +2362,7 @@ var CORE = {
 				"label": "جمع",
 				"example": "These are my friends. / Those are my friends."
 			}],
-			"common_mistake_ar": "friends جمع، والجمع القريب يأخذ these\nالخطأ|This are my friends\nالصواب|These are my friends",
+			"common_mistake_ar": "friends جمع، والجمع القريب يأخذ these\nالخطأ|\nThis are my friends\nالصواب|\nThese are my friends\n",
 			"example": "This is my friend. / These are my friends.",
 			"examples": [
 				"This is my friend.",
@@ -2466,12 +2464,12 @@ var CORE = {
 					"example": "family -> families"
 				}
 			],
-			"common_mistake_ar": "العدد أكثر من واحد يحتاج اسمًا في الجمع\nالخطأ|two brother\nالصواب|two brothers",
-			"example": "She has two brothers. / My aunt has three children.",
+			"common_mistake_ar": "العدد أكثر من واحد يحتاج اسمًا في الجمع\nالخطأ|\ntwo brother\nالصواب|\ntwo brothers\n",
+			"example": "brothers / boxes / families",
 			"examples": [
-				"She has two brothers.",
-				"My aunt has three children.",
-				"The children are at home."
+				"My two brothers live here.",
+				"The boxes are heavy.",
+				"The families meet on Friday."
 			],
 			"exercises": [
 				{
@@ -2568,17 +2566,17 @@ var CORE = {
 				"label": "للمقارنة",
 				"example": "cousin -> cousins"
 			}],
-			"common_mistake_ar": "كلمة children جمع في أصلها، فلا نضيف لها s\nالخطأ|two childrens\nالصواب|two children",
-			"example": "My aunt has three children. / The children are at home.",
+			"common_mistake_ar": "كلمة children جمع في أصلها، فلا نضيف لها s\nالخطأ|\ntwo childrens\nالصواب|\ntwo children\n",
+			"example": "children / men / women",
 			"examples": [
-				"My aunt has three children.",
-				"The children are at home.",
-				"She has two children."
+				"The men work here.",
+				"The women sit together.",
+				"The children are at school."
 			],
 			"exercises": [
 				{
 					"kind": "choice",
-					"q": "She has two ___.",
+					"q": "My aunt has two ___.",
 					"options": [
 						"children",
 						"childs",
@@ -2660,7 +2658,7 @@ var CORE = {
 			"title_ar": "أدوات التنكير: a و an",
 			"title_en": "a / an",
 			"book_ref": "",
-			"rule_ar": "a قبل الاسم المفرد الذي يبدأ بصوت ساكن، و an قبل صوت متحرك: a brother، و an uncle.",
+			"rule_ar": "a قبل الاسم المفرد الذي يبدأ بصوت ساكن، و an قبل صوت متحرك:\na brother\n، و\nan uncle.",
 			"forms": [{
 				"label": "a",
 				"example": "a brother / a cousin / a family"
@@ -2668,7 +2666,7 @@ var CORE = {
 				"label": "an",
 				"example": "an uncle / an aunt"
 			}],
-			"common_mistake_ar": "كلمة uncle تبدأ بصوت متحرك، فتأخذ an لا a\nالخطأ|a uncle\nالصواب|an uncle",
+			"common_mistake_ar": "كلمة uncle تبدأ بصوت متحرك، فتأخذ an لا a\nالخطأ|\na uncle\nالصواب|\nan uncle\n",
 			"example": "She has a brother. / He has an aunt.",
 			"examples": [
 				"She has a brother.",
@@ -2760,7 +2758,7 @@ var CORE = {
 			"title_ar": "أداة التعريف: the",
 			"title_en": "the",
 			"book_ref": "",
-			"rule_ar": "the للشيء المعروف أو المذكور قبل ذلك: I have a brother. The brother is a student. ولا نضيف the قبل my أو your.",
+			"rule_ar": "the للشيء المعروف أو المذكور قبل ذلك:\nI have a brother.\nThe brother is a student.\nولا نضيف the قبل my أو your.",
 			"forms": [{
 				"label": "معروف أو مذكور",
 				"example": "The children are at home. / The family is small."
@@ -2768,7 +2766,7 @@ var CORE = {
 				"label": "مع my و your",
 				"example": "my family / your brother"
 			}],
-			"common_mistake_ar": "my تحدد الاسم وحدها، فلا تجتمع مع the\nالخطأ|the my family\nالصواب|my family",
+			"common_mistake_ar": "my تحدد الاسم وحدها، فلا تجتمع مع the\nالخطأ|\nthe my family\nالصواب|\nmy family\n",
 			"example": "The children are at home. / The family is small.",
 			"examples": [
 				"The children are at home.",
@@ -2862,7 +2860,7 @@ var CORE = {
 			"title_ar": "الملكية: my و 's",
 			"title_en": "Possessives: my, your, 's",
 			"book_ref": "",
-			"rule_ar": "my و your و his و her و our و their تأتي قبل الاسم، و 's تضيف ملكية: my friend's name. ولا نقول my friend name.",
+			"rule_ar": "my و your و his و her و our و their تأتي قبل الاسم، و 's تضيف ملكية:\nmy friend's name.\nولا نقول\nmy friend name.",
 			"forms": [{
 				"label": "صفة ملكية",
 				"example": "my / your / his / her / our / their"
@@ -2870,7 +2868,7 @@ var CORE = {
 				"label": "'s",
 				"example": "my friend's name / his friend's job"
 			}],
-			"common_mistake_ar": "الملكية تحتاج 's بعد الاسم\nالخطأ|my friend name\nالصواب|my friend's name",
+			"common_mistake_ar": "الملكية تحتاج 's بعد الاسم\nالخطأ|\nmy friend name\nالصواب|\nmy friend's name\n",
 			"example": "What is your sister's name? / His family is small.",
 			"examples": [
 				"What is your sister's name?",
@@ -2964,7 +2962,7 @@ var CORE = {
 			"title_ar": "السؤال بأداة استفهام",
 			"title_en": "be: wh-questions",
 			"book_ref": "",
-			"rule_ar": "أداة السؤال ثم am أو is أو are ثم الفاعل: Where are you from? و How old is she?",
+			"rule_ar": "أداة السؤال ثم am أو is أو are ثم الفاعل:\nWhere are you from?\nو\nHow old is she?",
 			"forms": [{
 				"label": "سؤال",
 				"example": "Where are you from? / How old is she? / Who is he?"
@@ -2972,7 +2970,7 @@ var CORE = {
 				"label": "جواب",
 				"example": "I am from Canada. / She is ten."
 			}],
-			"common_mistake_ar": "في السؤال يتقدم الفعل على الفاعل\nالخطأ|Where you are from\nالصواب|Where are you from?",
+			"common_mistake_ar": "في السؤال يتقدم الفعل على الفاعل\nالخطأ|\nWhere you are from\nالصواب|\nWhere are you from?\n",
 			"example": "Where are you from? / How old is she?",
 			"examples": [
 				"Where are you from?",
@@ -3064,7 +3062,7 @@ var CORE = {
 			"title_ar": "ضمائر المفعول",
 			"title_en": "Object pronouns",
 			"book_ref": "",
-			"rule_ar": "بعد الفعل أو حرف الجر نستخدم me و you و him و her و it و us و them: I know him، و This is for her.",
+			"rule_ar": "بعد الفعل أو حرف الجر نستخدم me و you و him و her و it و us و them:\nI know him\n، و\nThis is for her.",
 			"forms": [{
 				"label": "بعد الفعل",
 				"example": "I know him. / She helps us."
@@ -3072,7 +3070,7 @@ var CORE = {
 				"label": "بعد حرف الجر",
 				"example": "with me / for her / to them"
 			}],
-			"common_mistake_ar": "بعد حرف الجر نستخدم ضمير المفعول\nالخطأ|This is for I\nالصواب|This is for me",
+			"common_mistake_ar": "بعد حرف الجر نستخدم ضمير المفعول\nالخطأ|\nThis is for I\nالصواب|\nThis is for me\n",
 			"example": "I know him. / She helps us. / This is for her.",
 			"examples": [
 				"I know him.",
@@ -3164,7 +3162,7 @@ var CORE = {
 			"title_ar": "الملكية: have و has",
 			"title_en": "have / has (and have got)",
 			"book_ref": "",
-			"rule_ar": "have مع I و you و we و they، و has مع he و she و it: She has a brother، و He has two children. والنفي don't have و doesn't have.",
+			"rule_ar": "have مع I و you و we و they، و has مع he و she و it:\nShe has a brother\n، و\nHe has two children.\nوالنفي\ndon't have\nو\ndoesn't have.",
 			"forms": [
 				{
 					"label": "have / has",
@@ -3179,7 +3177,7 @@ var CORE = {
 					"example": "I don't have a car. / Do you have a sister?"
 				}
 			],
-			"common_mistake_ar": "she تأخذ has لا have\nالخطأ|She have a brother\nالصواب|She has a brother",
+			"common_mistake_ar": "she تأخذ has لا have\nالخطأ|\nShe have a brother\nالصواب|\nShe has a brother\n",
 			"example": "She has two brothers. / Do you have a sister?",
 			"examples": [
 				"She has two brothers.",
@@ -3274,7 +3272,7 @@ var CORE = {
 			"title_ar": "أدوات السؤال",
 			"title_en": "Question words",
 			"book_ref": "",
-			"rule_ar": "who للشخص، و what للشيء، و where للمكان، و when للزمن، و how old للعمر، و how many للعدد.",
+			"rule_ar": "who للشخص، و what للشيء، و where للمكان، و when للزمن، و how old\nللعمر، و\nhow many\nللعدد.",
 			"forms": [
 				{
 					"label": "who / what",
@@ -3289,7 +3287,7 @@ var CORE = {
 					"example": "How old is she? / How many brothers do you have?"
 				}
 			],
-			"common_mistake_ar": "السؤال عن العمر يكون بـ how old\nالخطأ|How many old are you\nالصواب|How old are you?",
+			"common_mistake_ar": "السؤال عن العمر يكون بـ\nhow old\nالخطأ|\nHow many old are you\nالصواب|\nHow old are you?\n",
 			"example": "Who is he? / Where are you from? / When is your birthday?",
 			"examples": [
 				"Who is he?",
@@ -3386,7 +3384,7 @@ var CORE = {
 			"title_ar": "الربط: and و but و or",
 			"title_en": "and / but / or",
 			"book_ref": "",
-			"rule_ar": "and تجمع، و but تعارض، و or تخيّر: my teacher and my friend، و small but nice، و tea or coffee.",
+			"rule_ar": "and تجمع، و but تعارض، و or تخيّر:\nmy teacher and my friend\n، و\nsmall but nice\n، و\ntea or coffee.",
 			"forms": [
 				{
 					"label": "and",
@@ -3401,7 +3399,7 @@ var CORE = {
 					"example": "a brother or a sister"
 				}
 			],
-			"common_mistake_ar": "الاسم المعطوف يحتاج and بين الاسمين\nالخطأ|My teacher my friend are here\nالصواب|My teacher and my friend are here",
+			"common_mistake_ar": "الاسم المعطوف يحتاج and بين الاسمين\nالخطأ|\nMy teacher my friend are here\nالصواب|\nMy teacher and my friend are here\n",
 			"example": "My teacher and my friend are here. / Is it a cat or a dog?",
 			"examples": [
 				"My teacher and my friend are here.",
@@ -3496,7 +3494,7 @@ var CORE = {
 			"title_ar": "الأعداد والقياس",
 			"title_en": "Numbers and measure words",
 			"book_ref": "",
-			"rule_ar": "العدد يأتي قبل الاسم، والاسم بعده جمع إذا كان العدد أكثر من واحد: two hours، و three days. والعدد نفسه من one إلى twenty ثم hundred.",
+			"rule_ar": "العدد يأتي قبل الاسم، والاسم بعده جمع إذا كان العدد أكثر من واحد:\ntwo hours\n، و\nthree days.\nوالعدد نفسه من one إلى twenty ثم hundred.",
 			"forms": [{
 				"label": "الأعداد",
 				"example": "one, two, three ... twenty, hundred"
@@ -3504,7 +3502,7 @@ var CORE = {
 				"label": "مع الاسم",
 				"example": "two hours / three days / five minutes"
 			}],
-			"common_mistake_ar": "العدد فوق الواحد يترك الاسم في الجمع\nالخطأ|two hour\nالصواب|two hours",
+			"common_mistake_ar": "العدد فوق الواحد يترك الاسم في الجمع\nالخطأ|\ntwo hour\nالصواب|\ntwo hours\n",
 			"example": "The lesson is two hours. / I have five minutes.",
 			"examples": [
 				"The lesson is two hours.",
@@ -3598,7 +3596,7 @@ var CORE = {
 			"title_ar": "it للوقت والجو",
 			"title_en": "it as an empty subject",
 			"book_ref": "",
-			"rule_ar": "نستخدم it للوقت والجو بلا فاعل حقيقي: It is nine o'clock، و It is hot today.",
+			"rule_ar": "نستخدم it للوقت والجو بلا فاعل حقيقي:\nIt is nine o'clock\n، و\nIt is hot today.",
 			"forms": [{
 				"label": "الوقت",
 				"example": "It is nine o'clock. / What time is it?"
@@ -3606,7 +3604,7 @@ var CORE = {
 				"label": "الجو",
 				"example": "It is hot today."
 			}],
-			"common_mistake_ar": "الجملة تحتاج فاعلًا، والوقت يأخذ it\nالخطأ|Is nine o'clock\nالصواب|It is nine o'clock",
+			"common_mistake_ar": "الجملة تحتاج فاعلًا، والوقت يأخذ it\nالخطأ|\nIs nine o'clock\nالصواب|\nIt is nine o'clock\n",
 			"example": "It is nine o'clock. / What time is it? / It is hot today.",
 			"examples": [
 				"It is nine o'clock.",
@@ -3699,7 +3697,7 @@ var CORE = {
 			"title_ar": "حروف الجر للزمن",
 			"title_en": "Prepositions of time: in / on / at",
 			"book_ref": "",
-			"rule_ar": "at للساعة، و on لليوم والتاريخ، و in للشهر والسنة وفترات اليوم: at nine، و on Monday، و in the morning.",
+			"rule_ar": "at للساعة، و on لليوم والتاريخ، و in للشهر والسنة وفترات اليوم:\nat nine\n، و\non Monday\n، و\nin the morning.",
 			"forms": [
 				{
 					"label": "at",
@@ -3714,7 +3712,7 @@ var CORE = {
 					"example": "in the morning / in the afternoon / in the evening"
 				}
 			],
-			"common_mistake_ar": "أيام الأسبوع تأخذ on لا in\nالخطأ|My birthday is in Monday\nالصواب|on Monday",
+			"common_mistake_ar": "أيام الأسبوع تأخذ on لا in\nالخطأ|\nMy birthday is in Monday\nالصواب|\non Monday\n",
 			"example": "I work at nine o'clock. / My birthday is on Monday.",
 			"examples": [
 				"I work at nine o'clock.",
@@ -3728,7 +3726,8 @@ var CORE = {
 					"options": [
 						"at",
 						"on",
-						"in"
+						"in",
+						"with"
 					],
 					"answer": 0,
 					"why": "الساعة تأخذ at."
@@ -3805,7 +3804,7 @@ var CORE = {
 			"title_ar": "ظروف الزمن والمكان",
 			"title_en": "Adverbs of time and place",
 			"book_ref": "",
-			"rule_ar": "today و tomorrow و yesterday للزمن، و here و there للمكان، وتأتي في نهاية الجملة: I am here today.",
+			"rule_ar": "today و tomorrow و yesterday للزمن، و here و there للمكان، وتأتي في نهاية الجملة:\nI am here today.",
 			"forms": [{
 				"label": "زمن",
 				"example": "today / tomorrow / yesterday / now"
@@ -3813,7 +3812,7 @@ var CORE = {
 				"label": "مكان",
 				"example": "here / there"
 			}],
-			"common_mistake_ar": "المكان يجيء قبل الزمن في الجملة\nالخطأ|I am today here\nالصواب|I am here today",
+			"common_mistake_ar": "المكان يجيء قبل الزمن في الجملة\nالخطأ|\nI am today here\nالصواب|\nI am here today\n",
 			"example": "I am here today. / We are there tomorrow.",
 			"examples": [
 				"I am here today.",
@@ -3910,7 +3909,7 @@ var CORE = {
 			"title_ar": "ظروف التكرار",
 			"title_en": "Adverbs of frequency",
 			"book_ref": "",
-			"rule_ar": "always و often و sometimes و never تأتي قبل الفعل الأساسي، وبعد فعل الكينونة: I always study، و She is always here. و never تنفي وحدها بلا don't: I never study تعني لا أدرس أبدًا.",
+			"rule_ar": "always و often و sometimes و never تأتي قبل الفعل الأساسي، وبعد فعل الكينونة:\nI always study\n، و\nShe is always here.\nو never تنفي وحدها بلا don't:\nI never study\nتعني لا أدرس أبدًا.",
 			"forms": [{
 				"label": "قبل الفعل",
 				"example": "I always study in the morning."
@@ -3918,7 +3917,7 @@ var CORE = {
 				"label": "بعد be",
 				"example": "She is always here. / I am never late."
 			}],
-			"common_mistake_ar": "ظرف التكرار يجيء قبل الفعل الأساسي\nالخطأ|I study always\nالصواب|I always study",
+			"common_mistake_ar": "ظرف التكرار يجيء قبل الفعل الأساسي\nالخطأ|\nI study always\nالصواب|\nI always study\n",
 			"example": "I always study in the morning. / I am never late.",
 			"examples": [
 				"I always study in the morning.",
@@ -4013,7 +4012,7 @@ var CORE = {
 			"title_ar": "some و any",
 			"title_en": "some / any",
 			"book_ref": "",
-			"rule_ar": "some في الإثبات، و any في النفي والسؤال: I have some bread، و I don't have any milk، و Do you have any water?",
+			"rule_ar": "some في الإثبات، و any في النفي والسؤال:\nI have some bread\n، و\nI don't have any milk\n، و\nDo you have any water?",
 			"forms": [{
 				"label": "some",
 				"example": "I have some bread. / There is some water."
@@ -4021,7 +4020,7 @@ var CORE = {
 				"label": "any",
 				"example": "I don't have any bread. / Do you have any water?"
 			}],
-			"common_mistake_ar": "النفي يأخذ any لا some\nالخطأ|I don't have some milk\nالصواب|I don't have any milk",
+			"common_mistake_ar": "النفي يأخذ any لا some\nالخطأ|\nI don't have some milk\nالصواب|\nI don't have any milk\n",
 			"example": "I have some bread. / Do you have any water?",
 			"examples": [
 				"I have some bread.",
@@ -4114,7 +4113,7 @@ var CORE = {
 			"title_ar": "المضارع البسيط: المثبت",
 			"title_en": "Present simple: affirmative",
 			"book_ref": "",
-			"rule_ar": "المضارع البسيط للعادة، والفعل لا يتغير مع I و you و we و they: I eat bread every day.",
+			"rule_ar": "المضارع البسيط للعادة، والفعل لا يتغير مع I و you و we و they:\nI eat bread every day.",
 			"forms": [{
 				"label": "مثبت",
 				"example": "I eat bread every day. / We drink tea in the morning."
@@ -4122,7 +4121,7 @@ var CORE = {
 				"label": "مع الجمع",
 				"example": "They eat rice every day."
 			}],
-			"common_mistake_ar": "العادة في المضارع البسيط بلا ing\nالخطأ|I eating bread\nالصواب|I eat bread",
+			"common_mistake_ar": "العادة في المضارع البسيط بلا ing\nالخطأ|\nI eating bread\nالصواب|\nI eat bread\n",
 			"example": "I eat bread every day. / We drink tea in the morning.",
 			"examples": [
 				"I eat bread every day.",
@@ -4215,7 +4214,7 @@ var CORE = {
 			"title_ar": "المضارع البسيط: he و she",
 			"title_en": "Present simple: third person -s",
 			"book_ref": "",
-			"rule_ar": "مع he و she و it نضيف s إلى الفعل: she drinks، و he eats. والفعل المنتهي بـ o أو sh أو ch يأخذ es: goes، و watches.",
+			"rule_ar": "مع he و she و it نضيف s إلى الفعل:\nshe drinks\n، و\nhe eats.\nوالفعل المنتهي بـ o أو sh أو ch يأخذ es: goes، و watches.",
 			"forms": [{
 				"label": "+ s",
 				"example": "drink -> drinks / eat -> eats"
@@ -4223,7 +4222,7 @@ var CORE = {
 				"label": "+ es",
 				"example": "go -> goes / watch -> watches"
 			}],
-			"common_mistake_ar": "الفعل مع she يأخذ s\nالخطأ|She drink tea\nالصواب|She drinks tea",
+			"common_mistake_ar": "الفعل مع she يأخذ s\nالخطأ|\nShe drink tea\nالصواب|\nShe drinks tea\n",
 			"example": "She drinks tea. / He eats rice every day.",
 			"examples": [
 				"She drinks tea.",
@@ -4237,7 +4236,8 @@ var CORE = {
 					"options": [
 						"drinks",
 						"drink",
-						"drinking"
+						"drinking",
+						"to drink"
 					],
 					"answer": 0,
 					"why": "she تأخذ s."
@@ -4315,7 +4315,7 @@ var CORE = {
 			"title_ar": "like و would like",
 			"title_en": "like / love / hate + -ing: would like",
 			"book_ref": "",
-			"rule_ar": "بعد like و love و hate يأتي اسم أو فعل مع ing: I like tea، و I like reading. و would like للطلب: I would like some water.",
+			"rule_ar": "بعد like و love و hate يأتي اسم أو فعل مع ing:\nI like tea\n، و\nI like reading.\nو\nwould like\nللطلب:\nI would like some water.",
 			"forms": [
 				{
 					"label": "+ اسم",
@@ -4330,7 +4330,7 @@ var CORE = {
 					"example": "I would like some water."
 				}
 			],
-			"common_mistake_ar": "الفعل بعد like يأخذ ing\nالخطأ|I like read\nالصواب|I like reading",
+			"common_mistake_ar": "الفعل بعد like يأخذ ing\nالخطأ|\nI like read\nالصواب|\nI like reading\n",
 			"example": "I like tea. / I like reading. / I would like some water.",
 			"examples": [
 				"I like tea.",
@@ -4425,7 +4425,7 @@ var CORE = {
 			"title_ar": "الطلب بـ Can I",
 			"title_en": "can for requests",
 			"book_ref": "",
-			"rule_ar": "للطلب المهذب نسأل بـ Can I: Can I have the menu? و Can I have the bill? والجواب Yes, of course.",
+			"rule_ar": "للطلب المهذب نسأل بـ\nCan I\n:\nCan I have the menu?\nو\nCan I have the bill?\nوالجواب Yes,\nof course. وبعد can يأتي الفعل في المصدر بلا to.",
 			"forms": [{
 				"label": "طلب",
 				"example": "Can I have the menu? / Can I have the bill?"
@@ -4433,7 +4433,7 @@ var CORE = {
 				"label": "جواب",
 				"example": "Yes, of course. / Here you are."
 			}],
-			"common_mistake_ar": "الطلب سؤال يبدأ بـ Can\nالخطأ|I can have the bill?\nالصواب|Can I have the bill?",
+			"common_mistake_ar": "الطلب سؤال يبدأ بـ Can\nالخطأ|\nI can have the bill?\nالصواب|\nCan I have the bill?\n",
 			"example": "Can I have the menu? / Can I have the bill?",
 			"examples": [
 				"Can I have the menu?",
@@ -4530,7 +4530,7 @@ var CORE = {
 				"label": "اسم + اسم",
 				"example": "bed + room = bedroom / bath + room = bathroom"
 			}],
-			"common_mistake_ar": "في الكلمة المركبة يجيء الوصف أولًا\nالخطأ|the room bed\nالصواب|the bedroom",
+			"common_mistake_ar": "في الكلمة المركبة يجيء الوصف أولًا\nالخطأ|\nthe room bed\nالصواب|\nthe bedroom\n",
 			"example": "The bedroom is small. / The bathroom is clean.",
 			"examples": [
 				"The bedroom is small.",
@@ -4544,7 +4544,8 @@ var CORE = {
 					"options": [
 						"bedroom",
 						"room bed",
-						"bed room"
+						"bed room",
+						"rooms bed"
 					],
 					"answer": 0,
 					"why": "bed قبل room."
@@ -4626,7 +4627,7 @@ var CORE = {
 			"title_ar": "there is و there are",
 			"title_en": "there is / there are",
 			"book_ref": "",
-			"rule_ar": "there is للمفرد، و there are للجمع: There is a bed in the room، و There are two chairs.",
+			"rule_ar": "there is\nللمفرد، و there are\nللجمع:\nThere is a bed in the room\n، و\nThere are two chairs.",
 			"forms": [
 				{
 					"label": "there is",
@@ -4641,7 +4642,7 @@ var CORE = {
 					"example": "There isn't a table. / Are there any chairs?"
 				}
 			],
-			"common_mistake_ar": "chairs جمع، والجمع يأخذ there are\nالخطأ|There is two chairs\nالصواب|There are two chairs",
+			"common_mistake_ar": "chairs جمع، والجمع يأخذ\nthere are\nالخطأ|\nThere is two chairs\nالصواب|\nThere are two chairs\n",
 			"example": "There is a bed in the room. / There are two chairs.",
 			"examples": [
 				"There is a bed in the room.",
@@ -4733,7 +4734,7 @@ var CORE = {
 			"title_ar": "الأمر",
 			"title_en": "Imperatives",
 			"book_ref": "",
-			"rule_ar": "الأمر بالفعل في المصدر بلا فاعل: Open the door. والنفي بـ Don't: Don't close the window.",
+			"rule_ar": "الأمر بالفعل في المصدر بلا فاعل:\nOpen the door.\nوالنفي بـ Don't:\nDon't close the window.",
 			"forms": [{
 				"label": "أمر",
 				"example": "Open the door. / Close the window."
@@ -4741,7 +4742,7 @@ var CORE = {
 				"label": "نفي",
 				"example": "Don't open the window."
 			}],
-			"common_mistake_ar": "الأمر لا يحتاج فاعلًا\nالخطأ|You close the door\nالصواب|Close the door",
+			"common_mistake_ar": "الأمر لا يحتاج فاعلًا\nالخطأ|\nYou close the door\nالصواب|\nClose the door\n",
 			"example": "Open the door. / Close the window.",
 			"examples": [
 				"Open the door.",
@@ -4831,7 +4832,7 @@ var CORE = {
 			"title_ar": "حروف الجر للمكان",
 			"title_en": "Prepositions of place",
 			"book_ref": "",
-			"rule_ar": "in داخل، و on على، و at عند، و next to بجانب، و between بين: in the room، و on the table، و between the chairs.",
+			"rule_ar": "in للمساحة المغلقة، و on للسطح، و at للمكان المحدد، و next to بجانب، و between بين شيئين. الأمثلة تحت كل حرف.",
 			"forms": [{
 				"label": "in / on / at",
 				"example": "in the room / on the table / at the door"
@@ -4839,7 +4840,7 @@ var CORE = {
 				"label": "next to / between",
 				"example": "next to the window / between the chairs"
 			}],
-			"common_mistake_ar": "المفتاح على سطح الطاولة لا داخلها\nالخطأ|The key is in the table\nالصواب|on the table",
+			"common_mistake_ar": "المفتاح على سطح الطاولة لا داخلها\nالخطأ|\nThe key is in the table\nالصواب|\non the table\n",
 			"example": "The key is on the table. / The phone is in the room.",
 			"examples": [
 				"The key is on the table.",
@@ -4933,7 +4934,7 @@ var CORE = {
 			"title_ar": "المضارع البسيط: المنفي",
 			"title_en": "Present simple: negative",
 			"book_ref": "",
-			"rule_ar": "النفي في المضارع البسيط بـ don't أو doesn't ثم المصدر: I don't drink coffee، و She doesn't eat meat.",
+			"rule_ar": "النفي في المضارع البسيط بـ don't أو doesn't ثم المصدر:\nI don't drink coffee\n، و\nShe doesn't eat meat.",
 			"forms": [{
 				"label": "don't",
 				"example": "I don't drink coffee."
@@ -4941,7 +4942,7 @@ var CORE = {
 				"label": "doesn't",
 				"example": "She doesn't eat meat."
 			}],
-			"common_mistake_ar": "بعد doesn't يعود الفعل إلى المصدر\nالخطأ|She doesn't eats meat\nالصواب|She doesn't eat meat",
+			"common_mistake_ar": "بعد doesn't يعود الفعل إلى المصدر\nالخطأ|\nShe doesn't eats meat\nالصواب|\nShe doesn't eat meat\n",
 			"example": "I don't drink coffee. / She doesn't eat meat.",
 			"examples": [
 				"I don't drink coffee.",
@@ -5029,7 +5030,7 @@ var CORE = {
 			"title_ar": "المضارع البسيط: السؤال",
 			"title_en": "Present simple: yes/no questions",
 			"book_ref": "",
-			"rule_ar": "السؤال بـ Do أو Does ثم الفاعل ثم المصدر: Do you drink tea? و Does she eat meat? والجواب Yes, I do أو No, she doesn't.",
+			"rule_ar": "السؤال بـ Do أو Does ثم الفاعل ثم المصدر:\nDo you drink tea?\nو\nDoes she eat meat?\nوالجواب Yes,\nI do\nأو No,\nshe doesn't.",
 			"forms": [
 				{
 					"label": "Do",
@@ -5044,7 +5045,7 @@ var CORE = {
 					"example": "Yes, I do. / No, she doesn't."
 				}
 			],
-			"common_mistake_ar": "بعد Does يعود الفعل إلى المصدر\nالخطأ|Does she eats meat?\nالصواب|Does she eat meat?",
+			"common_mistake_ar": "بعد Does يعود الفعل إلى المصدر\nالخطأ|\nDoes she eats meat?\nالصواب|\nDoes she eat meat?\n",
 			"example": "Do you drink tea? / Does she eat meat?",
 			"examples": [
 				"Do you drink tea?",
@@ -5136,7 +5137,7 @@ var CORE = {
 			"title_ar": "الصفة قبل الاسم وبعده",
 			"title_en": "Adjectives before a noun and after be",
 			"book_ref": "",
-			"rule_ar": "الصفة تأتي قبل الاسم أو بعد be: a red shirt، و The shirt is red. ولا تتغير مع الجمع.",
+			"rule_ar": "الصفة تأتي قبل الاسم أو بعد be:\na red shirt\n، و\nThe shirt is red.\nولا تتغير مع الجمع.",
 			"forms": [{
 				"label": "قبل الاسم",
 				"example": "a red shirt / a cheap bag"
@@ -5144,7 +5145,7 @@ var CORE = {
 				"label": "بعد be",
 				"example": "The shirt is red. / The shoes are black."
 			}],
-			"common_mistake_ar": "الصفة تجيء قبل الاسم في الإنجليزية\nالخطأ|a shirt red\nالصواب|a red shirt",
+			"common_mistake_ar": "الصفة تجيء قبل الاسم في الإنجليزية\nالخطأ|\na shirt red\nالصواب|\na red shirt\n",
 			"example": "I have a red shirt. / The shirt is cheap.",
 			"examples": [
 				"I have a red shirt.",
@@ -5158,7 +5159,8 @@ var CORE = {
 					"options": [
 						"red",
 						"shirt red",
-						"redly"
+						"redly",
+						"reds"
 					],
 					"answer": 0,
 					"why": "الصفة قبل الاسم."
@@ -5236,7 +5238,7 @@ var CORE = {
 			"title_ar": "much و many و a lot of",
 			"title_en": "much / many / a lot of",
 			"book_ref": "",
-			"rule_ar": "many مع المعدود، و much مع غير المعدود، و a lot of مع الاثنين: many shoes، و much money، و a lot of water.",
+			"rule_ar": "many مع المعدود، و much مع غير المعدود، و a lot of\nمع الاثنين:\nmany shoes\n، و\nmuch money\n، و\na lot of water.",
 			"forms": [
 				{
 					"label": "many",
@@ -5251,7 +5253,7 @@ var CORE = {
 					"example": "a lot of shoes / a lot of water"
 				}
 			],
-			"common_mistake_ar": "كلمة money غير معدودة، فتأخذ much لا many\nالخطأ|I don't have many money\nالصواب|much money",
+			"common_mistake_ar": "كلمة money غير معدودة، فتأخذ much لا many\nالخطأ|\nI don't have many money\nالصواب|\nmuch money\n",
 			"example": "I don't have much money. / There are many shoes.",
 			"examples": [
 				"I don't have much money.",
@@ -5265,7 +5267,8 @@ var CORE = {
 					"options": [
 						"much",
 						"many",
-						"a"
+						"a",
+						"some"
 					],
 					"answer": 0,
 					"why": "money غير معدود: much."
@@ -5340,7 +5343,7 @@ var CORE = {
 			"title_ar": "المقارنة بـ than",
 			"title_en": "Comparative adjectives",
 			"book_ref": "",
-			"rule_ar": "المقارنة بإضافة er للصفة القصيرة أو more للطويلة ثم than: cheaper than، و more expensive than.",
+			"rule_ar": "المقارنة بإضافة er للصفة القصيرة أو more للطويلة ثم than:\ncheaper than\n، و\nmore expensive than.",
 			"forms": [{
 				"label": "-er + than",
 				"example": "cheap -> cheaper than / small -> smaller than"
@@ -5348,7 +5351,7 @@ var CORE = {
 				"label": "more + than",
 				"example": "expensive -> more expensive than"
 			}],
-			"common_mistake_ar": "الصفة القصيرة مثل cheap تأخذ er وحدها ولا تجمعها مع more\nالخطأ|more cheaper\nالصواب|cheaper",
+			"common_mistake_ar": "الصفة القصيرة مثل cheap تأخذ er وحدها ولا تجمعها مع more\nالخطأ|\nmore cheaper\nالصواب|\ncheaper\n",
 			"example": "This shirt is cheaper than that one. / The bag is more expensive than the shoes.",
 			"examples": [
 				"This shirt is cheaper than that one.",
@@ -5362,7 +5365,8 @@ var CORE = {
 					"options": [
 						"cheaper",
 						"more cheap",
-						"cheapest"
+						"cheapest",
+						"most cheap"
 					],
 					"answer": 0,
 					"why": "cheap القصيرة تأخذ er."
@@ -5440,7 +5444,7 @@ var CORE = {
 			"title_ar": "التفضيل بـ the",
 			"title_en": "Superlative adjectives",
 			"book_ref": "",
-			"rule_ar": "التفضيل بإضافة est للصفة القصيرة أو most للطويلة مع the: the cheapest، و the most expensive.",
+			"rule_ar": "التفضيل بإضافة est للصفة القصيرة أو most للطويلة مع the:\nthe cheapest\n، و\nthe most expensive.",
 			"forms": [{
 				"label": "the -est",
 				"example": "the cheapest / the smallest"
@@ -5448,7 +5452,7 @@ var CORE = {
 				"label": "the most",
 				"example": "the most expensive"
 			}],
-			"common_mistake_ar": "الصفة القصيرة تأخذ est وحدها ولا تجمعها مع most\nالخطأ|the most cheapest\nالصواب|the cheapest",
+			"common_mistake_ar": "الصفة القصيرة تأخذ est وحدها ولا تجمعها مع most\nالخطأ|\nthe most cheapest\nالصواب|\nthe cheapest\n",
 			"example": "This is the cheapest shirt. / That is the most expensive bag.",
 			"examples": [
 				"This is the cheapest shirt.",
@@ -5540,12 +5544,12 @@ var CORE = {
 			"title_ar": "المضارع المستمر: المثبت",
 			"title_en": "Present continuous: affirmative",
 			"book_ref": "",
-			"rule_ar": "المضارع المستمر لما يحدث الآن: am أو is أو are ثم الفعل + ing: I am looking for a shirt.",
+			"rule_ar": "المضارع المستمر لما يحدث الآن: am أو is أو are ثم الفعل + ing:\nI am looking for a shirt.",
 			"forms": [{
 				"label": "am/is/are + ing",
 				"example": "I am looking. / She is trying on a jacket. / They are waiting."
 			}],
-			"common_mistake_ar": "المضارع المستمر يحتاج am قبل الفعل\nالخطأ|I looking for a shirt\nالصواب|I am looking for a shirt",
+			"common_mistake_ar": "المضارع المستمر يحتاج am قبل الفعل\nالخطأ|\nI looking for a shirt\nالصواب|\nI am looking for a shirt\n",
 			"example": "I am looking for a shirt. / She is trying on a jacket.",
 			"examples": [
 				"I am looking for a shirt.",
@@ -5636,7 +5640,7 @@ var CORE = {
 			"title_ar": "المضارع المستمر: المنفي",
 			"title_en": "Present continuous: negative",
 			"book_ref": "",
-			"rule_ar": "النفي بإضافة not بعد am أو is أو are: I am not working today، و She isn't buying anything.",
+			"rule_ar": "النفي بإضافة not بعد am أو is أو are:\nI am not working today\n، و\nShe isn't buying anything.",
 			"forms": [{
 				"label": "not",
 				"example": "I am not working today."
@@ -5644,7 +5648,7 @@ var CORE = {
 				"label": "مختصر",
 				"example": "She isn't buying anything. / They aren't waiting."
 			}],
-			"common_mistake_ar": "النفي في المضارع المستمر يكون بعد am\nالخطأ|I not working today\nالصواب|I am not working today",
+			"common_mistake_ar": "النفي في المضارع المستمر يكون بعد am\nالخطأ|\nI not working today\nالصواب|\nI am not working today\n",
 			"example": "I am not working today. / She isn't buying anything.",
 			"examples": [
 				"I am not working today.",
@@ -5751,22 +5755,78 @@ var CORE = {
 		{
 			"en": "See you later",
 			"ar": "أراك لاحقًا",
-			"when_ar": "وداع بين الأصدقاء والزملاء",
+			"when_ar": "وداع شخص ستراه في اليوم نفسه",
 			"unit": "U1",
 			"src": "added"
 		},
 		{
 			"en": "Have a nice day",
 			"ar": "يومًا سعيدًا",
-			"when_ar": "وداع مهذب في محل أو مكتب",
+			"when_ar": "وداع زبون بعد خدمة في محل",
 			"unit": "U1",
 			"src": "added"
 		},
 		{
 			"en": "Take care",
 			"ar": "اعتني بنفسك",
-			"when_ar": "وداع ودود",
+			"when_ar": "وداع شخص مسافر أو مريض",
 			"unit": "U1",
+			"src": "added"
+		},
+		{
+			"en": "Thank you for coming.",
+			"ar": "شكرًا لحضورك.",
+			"when_ar": "تشكر ضيفًا وصل إلى مناسبة",
+			"unit": "U2",
+			"src": "added"
+		},
+		{
+			"en": "How do you know the family?",
+			"ar": "كيف تعرف العائلة؟",
+			"when_ar": "تسأل ضيفًا عن صلته بالعائلة",
+			"unit": "U2",
+			"src": "added"
+		},
+		{
+			"en": "I can't find my keys.",
+			"ar": "لا أجد مفاتيحي.",
+			"when_ar": "تخبر أنك فقدت شيئًا",
+			"unit": "U5",
+			"src": "added"
+		},
+		{
+			"en": "Have you seen my keys?",
+			"ar": "هل رأيت مفاتيحي؟",
+			"when_ar": "تسأل عن شيء ضاع منك",
+			"unit": "U5",
+			"src": "added"
+		},
+		{
+			"en": "I have a headache.",
+			"ar": "عندي صداع.",
+			"when_ar": "تصف عارضًا للطبيب",
+			"unit": "U7",
+			"src": "added"
+		},
+		{
+			"en": "Take this medicine twice a day.",
+			"ar": "خذ هذا الدواء مرتين يوميًا.",
+			"when_ar": "الطبيب يعطيك دواءً",
+			"unit": "U7",
+			"src": "added"
+		},
+		{
+			"en": "Where did you go yesterday?",
+			"ar": "أين ذهبت أمس؟",
+			"when_ar": "تسأل عن مكان ذهب إليه شخص",
+			"unit": "U9",
+			"src": "added"
+		},
+		{
+			"en": "Did you write back?",
+			"ar": "هل رددت عليه بالكتابة؟",
+			"when_ar": "تسأل هل أجاب أحد على رسالة",
+			"unit": "U9",
 			"src": "added"
 		},
 		{
@@ -5824,7 +5884,7 @@ var CORE = {
 		{
 			"en": "Where is the bathroom?",
 			"ar": "أين الحمّام؟",
-			"when_ar": "في مطعم أو مكان عَامّ",
+			"when_ar": "في مطعم أو مكان عامّ",
 			"unit": "U5",
 			"src": "added"
 		},
@@ -6206,7 +6266,7 @@ var CORE = {
 				{
 					"who": "A",
 					"en": "Is it safe for children?",
-					"ar": "ينفع للأطفال؟"
+					"ar": "هل هو آمن للأطفال؟"
 				},
 				{
 					"who": "B",
@@ -6573,7 +6633,7 @@ var CORE = {
 				{
 					"who": "B",
 					"en": "Are you ready to order?",
-					"ar": "جاهز تطلب؟"
+					"ar": "هل أنت مستعد للطلب؟"
 				},
 				{
 					"who": "A",
@@ -6823,7 +6883,7 @@ var CORE = {
 				{
 					"who": "B",
 					"en": "At six in the morning.",
-					"ar": "ستة الصبح."
+					"ar": "السادسة صباحًا."
 				}
 			]
 		},
@@ -7062,7 +7122,7 @@ var CORE = {
 				{
 					"who": "B",
 					"en": "Shall I trim your beard?",
-					"ar": "أظبّط اللحية؟"
+					"ar": "أهذّب اللحية؟"
 				},
 				{
 					"who": "A",
@@ -7251,13 +7311,13 @@ var CORE = {
 			"id": "D30",
 			"title_ar": "مكتب الكلية",
 			"title_en": "At the school or university office",
-			"scene_ar": "في مكتب الكلية. تريد التسجيل في كورس إنجليزي.",
+			"scene_ar": "في مكتب الكلية. تريد التسجيل في دورة إنجليزي.",
 			"book_ref": "added",
 			"lines": [
 				{
 					"who": "A",
 					"en": "Good morning. I'd like to register for the English course.",
-					"ar": "صباح الخير. أريد التسجيل في كورس الإنجليزية."
+					"ar": "صباح الخير. أريد التسجيل في دورة الإنجليزية."
 				},
 				{
 					"who": "B",
@@ -7267,7 +7327,7 @@ var CORE = {
 				{
 					"who": "A",
 					"en": "I'm not sure. Maybe A2.",
-					"ar": "لست متأكدًا. ربما A2."
+					"ar": "لست متأكدًا. ربما المستوى الثاني."
 				},
 				{
 					"who": "B",
@@ -7453,7 +7513,7 @@ var CORE = {
 				{
 					"who": "A",
 					"en": "Thank you. Can I try it on?",
-					"ar": "شكرًا. ممكن أقيسه؟"
+					"ar": "شكرًا. هل يمكنني قياسه؟"
 				},
 				{
 					"who": "B",
@@ -7565,7 +7625,7 @@ var CORE = {
 				{
 					"who": "A",
 					"en": "Are you ready to go?",
-					"ar": "جاهز تمشي؟"
+					"ar": "هل أنت مستعد للذهاب؟"
 				},
 				{
 					"who": "B",
@@ -7720,7 +7780,7 @@ var CORE = {
 			"id": "D41",
 			"title_ar": "تستعير شاحن هاتف",
 			"title_en": "Borrowing a phone charger",
-			"scene_ar": "في مكان عَامّ. فرغ شحن هاتفك وتستعير شاحنًا من أحدهم.",
+			"scene_ar": "في مكان عامّ. فرغ شحن هاتفك وتستعير شاحنًا من أحدهم.",
 			"book_ref": "added",
 			"lines": [
 				{
@@ -8541,10 +8601,10 @@ var CORE = {
 			"type": "w2m",
 			"prompt": "back",
 			"options": [
-				"ظَهْر",
+				"ظهر",
 				"رأس",
 				"يد",
-				"سِنّ"
+				"سن"
 			],
 			"answer": 0,
 			"why_ar": "back الظهر، head الرأس."
@@ -8572,7 +8632,7 @@ var CORE = {
 				"دواء",
 				"طبيب",
 				"صيدلية",
-				"أَلَم"
+				"ألم"
 			],
 			"answer": 0,
 			"why_ar": "medicine دواء، doctor طبيب."
@@ -9220,6 +9280,7 @@ var CORE = {
 	"units": [
 		{
 			"id": "U1",
+			"level": "A1",
 			"title_ar": "التحيات والتعريف بالنفس",
 			"title_en": "Greetings and introductions",
 			"goal_ar": "تسلّم، تعرّف بنفسك، وتسأل عن الشخص الآخر في أول دقيقة من أي لقاء.",
@@ -9280,6 +9341,7 @@ var CORE = {
 		},
 		{
 			"id": "U2",
+			"level": "A1",
 			"title_ar": "العائلة والناس",
 			"title_en": "Family and people",
 			"goal_ar": "تتكلم عن عائلتك وأقاربك وأعمارهم، وتعرف من هو من.",
@@ -9340,6 +9402,7 @@ var CORE = {
 		},
 		{
 			"id": "U3",
+			"level": "A1",
 			"title_ar": "الوقت والمال",
 			"title_en": "Time and money",
 			"goal_ar": "تقول الساعة والتاريخ والثمن، وتسأل عن الوقت والموعد.",
@@ -9398,6 +9461,7 @@ var CORE = {
 		},
 		{
 			"id": "U4",
+			"level": "A1",
 			"title_ar": "الطعام والشراب",
 			"title_en": "Food and drink",
 			"goal_ar": "تطلب أكلًا وشربًا، وتسأل عن السعر، وتعبر عمّا تحب وما لا تحب.",
@@ -9464,6 +9528,7 @@ var CORE = {
 		},
 		{
 			"id": "U5",
+			"level": "A1",
 			"title_ar": "البيت والأشياء اليومية",
 			"title_en": "The house and everyday objects",
 			"goal_ar": "تسمّي غرف بيتك وأثاثه وأدواته، وتقول أين الأشياء.",
@@ -9524,6 +9589,7 @@ var CORE = {
 		},
 		{
 			"id": "U6",
+			"level": "A1",
 			"title_ar": "الملابس والشراء",
 			"title_en": "Clothes and shopping",
 			"goal_ar": "تشتري ملابس، تسأل عن المقاس واللون والسعر، وتدفع.",
@@ -9593,6 +9659,7 @@ var CORE = {
 		},
 		{
 			"id": "U7",
+			"level": "A1",
 			"title_ar": "الجسم والصحة والشعور",
 			"title_en": "Body, health and feelings",
 			"goal_ar": "تقول ما يؤلمك، وتشتري دواء، وتعبر عن شعورك.",
@@ -9658,6 +9725,7 @@ var CORE = {
 		},
 		{
 			"id": "U8",
+			"level": "A1",
 			"title_ar": "العمل والدراسة والمواصلات",
 			"title_en": "Work, school and getting around",
 			"goal_ar": "تتكلم عن عملك ودراستك، وتسأل عن الطريق والتذكرة والمواصلات.",
@@ -9744,6 +9812,7 @@ var CORE = {
 		},
 		{
 			"id": "U9",
+			"level": "A1",
 			"title_ar": "الماضي: ما حدث",
 			"title_en": "the past",
 			"goal_ar": "أن تحكي ما حدث أمس، وتسأل عنه، وتنفيه.",
@@ -10393,6 +10462,4840 @@ var CORE = {
 			]
 		}
 	]
+};
+// src/data/b2u1.ts
+var B2U1 = [
+	{
+		"id": "B2U1-1",
+		"unit": "B2U1",
+		"en": "clarify",
+		"ar": "يوضّح",
+		"pos": "فعل",
+		"sense": "make a confusing detail clear",
+		"ex_en": "Could you clarify which room we should go to?",
+		"ex_ar": "هل يمكنك توضيح القاعة التي ينبغي أن نذهب إليها؟",
+		"section": "B2U1S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-2",
+		"unit": "B2U1",
+		"en": "misunderstand",
+		"ar": "يسيء الفهم",
+		"pos": "فعل",
+		"sense": "get the wrong idea about what someone means",
+		"ex_en": "I misunderstood your message and waited downstairs.",
+		"ex_ar": "أسأت فهم رسالتك وانتظرت في الطابق السفلي.",
+		"section": "B2U1S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-3",
+		"unit": "B2U1",
+		"en": "overlook",
+		"ar": "يغفل عن",
+		"pos": "فعل",
+		"sense": "fail to notice a detail that was there",
+		"ex_en": "I overlooked the note at the bottom of the form.",
+		"ex_ar": "غفلت عن الملاحظة في أسفل الاستمارة.",
+		"section": "B2U1S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-4",
+		"unit": "B2U1",
+		"en": "interpret",
+		"ar": "يفسّر",
+		"pos": "فعل",
+		"sense": "decide what a message or sign means",
+		"ex_en": "How should I interpret the note next to my name?",
+		"ex_ar": "كيف أفسّر الملاحظة بجوار اسمي؟",
+		"section": "B2U1S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-5",
+		"unit": "B2U1",
+		"en": "identify",
+		"ar": "يحدّد",
+		"pos": "فعل",
+		"sense": "work out exactly which person, thing or cause it is",
+		"ex_en": "Can you identify which payment appears twice?",
+		"ex_ar": "هل يمكنك تحديد الدفعة التي تظهر مرتين؟",
+		"section": "B2U1S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-6",
+		"unit": "B2U1",
+		"en": "relevant",
+		"ar": "ذو صلة",
+		"pos": "صفة",
+		"sense": "useful for answering the question you are dealing with",
+		"ex_en": "I sent the two pages that were relevant to my query.",
+		"ex_ar": "أرسلت الصفحتين اللتين لهما صلة باستفساري.",
+		"section": "B2U1S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-7",
+		"unit": "B2U1",
+		"en": "query",
+		"ar": "استعلام",
+		"pos": "اسم",
+		"sense": "a question asking for information or an explanation",
+		"ex_en": "I have a query about the charge on my bill.",
+		"ex_ar": "لدي استعلام عن هذه الرسوم في فاتورتي.",
+		"section": "B2U1S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-8",
+		"unit": "B2U1",
+		"en": "specify",
+		"ar": "يذكر بالتحديد",
+		"pos": "فعل",
+		"sense": "state an exact detail instead of leaving it open",
+		"ex_en": "Could you specify which entrance I should use?",
+		"ex_ar": "هل يمكنك تحديد المدخل الذي ينبغي أن أستخدمه؟",
+		"section": "B2U1S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-9",
+		"unit": "B2U1",
+		"en": "genuine",
+		"ar": "أصلي",
+		"pos": "صفة",
+		"sense": "real, rather than an imitation or a fake",
+		"ex_en": "How can I tell if this email from the shop is genuine?",
+		"ex_ar": "كيف أعرف إن كانت هذه الرسالة من المتجر أصلية؟",
+		"section": "B2U1S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-10",
+		"unit": "B2U1",
+		"en": "suspicious",
+		"ar": "مثير للريبة",
+		"pos": "صفة",
+		"sense": "giving you a reason to think something may be wrong",
+		"ex_en": "That link looks suspicious, so I'll call the shop instead.",
+		"ex_ar": "هذا الرابط يثير الريبة، لذا سأتصل بالمتجر بدلًا من فتحه.",
+		"section": "B2U1S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-11",
+		"unit": "B2U1",
+		"en": "consistent",
+		"ar": "متوافق",
+		"pos": "صفة",
+		"sense": "in agreement with the other information",
+		"ex_en": "What you told me is consistent with the time on my receipt.",
+		"ex_ar": "ما أخبرتني به يتوافق مع الوقت الوارد في إيصال الدفع.",
+		"section": "B2U1S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-12",
+		"unit": "B2U1",
+		"en": "contradiction",
+		"ar": "تناقض",
+		"pos": "اسم",
+		"sense": "a conflict between statements that cannot both be true",
+		"ex_en": "There's a contradiction between the two messages about where to meet.",
+		"ex_ar": "هناك تناقض بين الرسالتين بشأن مكان اللقاء.",
+		"section": "B2U1S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-13",
+		"unit": "B2U1",
+		"en": "infer",
+		"ar": "يستنتج من القرائن",
+		"pos": "فعل",
+		"sense": "reach a conclusion from clues rather than being told directly",
+		"ex_en": "What can I infer from the time on this receipt?",
+		"ex_ar": "ماذا أستنتج من الوقت الوارد في هذا الإيصال؟",
+		"section": "B2U1S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-14",
+		"unit": "B2U1",
+		"en": "trace",
+		"ar": "يتتبّع المصدر",
+		"pos": "فعل",
+		"sense": "follow a series of clues to find where something started",
+		"ex_en": "I traced the extra charge back to an order I'd forgotten about.",
+		"ex_ar": "تتبّعت مصدر الرسوم الإضافية حتى وجدت أنها تخصّ طلبًا كنت قد نسيته.",
+		"section": "B2U1S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-15",
+		"unit": "B2U1",
+		"en": "investigate",
+		"ar": "يتحرّى",
+		"pos": "فعل",
+		"sense": "look into what happened to find the facts",
+		"ex_en": "Could you investigate why my payment appears twice?",
+		"ex_ar": "هل يمكنك أن تتحرّى سبب ظهور دفعتي مرتين؟",
+		"section": "B2U1S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-16",
+		"unit": "B2U1",
+		"en": "assess",
+		"ar": "يقيّم",
+		"pos": "فعل",
+		"sense": "judge how serious a situation is before acting",
+		"ex_en": "I need to assess the damage before I decide whether to repair the bike.",
+		"ex_ar": "أحتاج إلى تقييم الضرر قبل أن أقرّر ما إذا كنت سأصلح الدراجة.",
+		"section": "B2U1S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-17",
+		"unit": "B2U1",
+		"en": "estimate",
+		"ar": "تقدير مبدئي",
+		"pos": "اسم",
+		"sense": "an approximate amount, not an agreed final figure",
+		"ex_en": "Is that an estimate, or is it the final price?",
+		"ex_ar": "هل هذا تقدير مبدئي أم السعر النهائي؟",
+		"section": "B2U1S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-18",
+		"unit": "B2U1",
+		"en": "underestimate",
+		"ar": "يقدّر بأقلّ من اللازم",
+		"pos": "فعل",
+		"sense": "think something will take less time, money or effort than it does",
+		"ex_en": "I underestimated how long the repair would take.",
+		"ex_ar": "قدّرت مدة الإصلاح بأقلّ مما استغرقه فعلًا.",
+		"section": "B2U1S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-19",
+		"unit": "B2U1",
+		"en": "priority",
+		"ar": "أولوية",
+		"pos": "اسم",
+		"sense": "what matters most or needs attention first",
+		"ex_en": "My priority is to get home before the last bus leaves.",
+		"ex_ar": "الأولوية أن أصل إلى المنزل قبل مغادرة الحافلة الأخيرة.",
+		"section": "B2U1S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-20",
+		"unit": "B2U1",
+		"en": "setback",
+		"ar": "عثرة تؤخّر التقدّم",
+		"pos": "اسم",
+		"sense": "a problem that delays progress without ending the effort",
+		"ex_en": "Losing the room was a setback, but we found another place to meet.",
+		"ex_ar": "كان فقدان القاعة عثرة أخّرتنا، لكننا وجدنا مكانًا آخر للقاء.",
+		"section": "B2U1S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-21",
+		"unit": "B2U1",
+		"en": "potential",
+		"ar": "محتمل",
+		"pos": "صفة",
+		"sense": "possible but not yet certain or real",
+		"ex_en": "I can see one potential problem with meeting on Friday.",
+		"ex_ar": "أرى مشكلة محتملة واحدة في عقد اللقاء يوم الجمعة.",
+		"section": "B2U1S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-22",
+		"unit": "B2U1",
+		"en": "implication",
+		"ar": "أثر مترتّب",
+		"pos": "اسم",
+		"sense": "a likely consequence that follows from a decision or fact",
+		"ex_en": "One implication of moving the meeting is that I'll need to change my train.",
+		"ex_ar": "من آثار نقل موعد الاجتماع أنني سأحتاج إلى تغيير موعد قطاري.",
+		"section": "B2U1S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-23",
+		"unit": "B2U1",
+		"en": "justify",
+		"ar": "يسوّغ",
+		"pos": "فعل",
+		"sense": "give a good enough reason for a choice or cost",
+		"ex_en": "Can you justify charging me twice for a single delivery?",
+		"ex_ar": "ما الذي يسوّغ أن تفرض عليّ رسوم التوصيل مرتين لشحنة واحدة؟",
+		"section": "B2U1S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-24",
+		"unit": "B2U1",
+		"en": "valid",
+		"ar": "صالح للاستخدام",
+		"pos": "صفة",
+		"sense": "still accepted for its intended use",
+		"ex_en": "Is my ticket still valid if I take the later train?",
+		"ex_ar": "هل تظل تذكرتي صالحة إذا استقللت القطار التالي؟",
+		"section": "B2U1S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-25",
+		"unit": "B2U1",
+		"en": "dismiss",
+		"ar": "يرفض من دون نظر كافٍ",
+		"pos": "فعل",
+		"sense": "reject an idea or concern without taking it seriously",
+		"ex_en": "I wouldn't dismiss that idea before hearing how it would work.",
+		"ex_ar": "لن أرفض الفكرة قبل أن أسمع كيف يمكن تنفيذها.",
+		"section": "B2U1S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-26",
+		"unit": "B2U1",
+		"en": "inspect",
+		"ar": "يفحص عن قرب",
+		"pos": "فعل",
+		"sense": "look closely at something to check its condition",
+		"ex_en": "Can I inspect the box before I accept the delivery?",
+		"ex_ar": "هل يمكنني فحص الصندوق قبل أن أستلم الشحنة؟",
+		"section": "B2U1S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-27",
+		"unit": "B2U1",
+		"en": "reminder",
+		"ar": "تذكير",
+		"pos": "اسم",
+		"sense": "a message or cue that helps you remember something",
+		"ex_en": "I'll set a reminder to call the repair shop tomorrow.",
+		"ex_ar": "سأضبط تذكيرًا بالاتصال بمحل الإصلاح غدًا.",
+		"section": "B2U1S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-28",
+		"unit": "B2U1",
+		"en": "availability",
+		"ar": "مدى التوفّر",
+		"pos": "اسم",
+		"sense": "whether a person, room or service is free when needed",
+		"ex_en": "Could you check the room's availability for Friday afternoon?",
+		"ex_ar": "هل يمكنك التحقّق من توفّر القاعة بعد ظهر يوم الجمعة؟",
+		"section": "B2U1S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-29",
+		"unit": "B2U1",
+		"en": "promptly",
+		"ar": "دون تأخير",
+		"pos": "ظرف",
+		"sense": "without unnecessary delay",
+		"ex_en": "They replied promptly, so I had time to change my plans.",
+		"ex_ar": "ردّوا دون تأخير، فأتيح لي الوقت لتغيير خططي.",
+		"section": "B2U1S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-30",
+		"unit": "B2U1",
+		"en": "supplier",
+		"ar": "مورّد",
+		"pos": "اسم",
+		"sense": "a person or company that provides goods to a business",
+		"ex_en": "I'll ask our supplier whether they can send the parts tomorrow.",
+		"ex_ar": "سأسأل مورّدنا إن كان بإمكانه إرسال القطع غدًا.",
+		"section": "B2U1S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-31",
+		"unit": "B2U1",
+		"en": "compensation",
+		"ar": "تعويض",
+		"pos": "اسم",
+		"sense": "money paid to make up for damage, loss or poor service",
+		"ex_en": "Can I ask for compensation for the damage to my bag?",
+		"ex_ar": "هل يمكنني طلب تعويض عن الضرر الذي لحق بحقيبتي؟",
+		"section": "B2U1S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-32",
+		"unit": "B2U1",
+		"en": "replacement",
+		"ar": "بديل",
+		"pos": "اسم",
+		"sense": "a new item provided in place of one that was lost or faulty",
+		"ex_en": "The charger stopped working, so I asked for a replacement.",
+		"ex_ar": "توقّف الشاحن عن العمل، فطلبت بديلًا.",
+		"section": "B2U1S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U1-33",
+		"unit": "B2U1",
+		"en": "figure out",
+		"ar": "يفهم بعد التفكير أو التحقّق",
+		"pos": "فعل مركب",
+		"sense": "understand what happened by thinking or checking",
+		"ex_en": "I can't figure out why the two receipts show different amounts.",
+		"ex_ar": "لا أستطيع أن أفهم بعد التفكير سبب اختلاف المبلغ في الإيصالين.",
+		"section": "B2U1S5",
+		"src": "open-corpus-selection"
+	},
+	{
+		"id": "B2U1-34",
+		"unit": "B2U1",
+		"en": "rule out",
+		"ar": "يستبعد احتمالًا",
+		"pos": "فعل مركب",
+		"sense": "decide a possible explanation does not fit the evidence",
+		"ex_en": "Once I saw the receipt, I could rule out a second payment.",
+		"ex_ar": "ما إن رأيت الإيصال حتى استطعت استبعاد احتمال وجود دفعة ثانية.",
+		"section": "B2U1S5",
+		"src": "open-corpus-selection"
+	},
+	{
+		"id": "B2U1-35",
+		"unit": "B2U1",
+		"en": "follow up",
+		"ar": "يتابع الأمر بالتواصل مجددًا",
+		"pos": "فعل مركب",
+		"sense": "contact someone again to check what happened after a first message or request",
+		"ex_en": "I'll follow up with the shop if I don't hear back by Thursday.",
+		"ex_ar": "سأتابع الأمر مع المتجر إن لم يصلني ردّ بحلول يوم الخميس.",
+		"section": "B2U1S5",
+		"src": "open-corpus-selection"
+	}
+];
+var B2U1_PATTERNS = [{
+	"id": "B2U1-P1",
+	"unit": "B2U1",
+	"frame": "pull + noun + out / pull out + noun / pull + pronoun + out",
+	"title_ar": "أين نضع المفعول مع pull out؟",
+	"en": "I pulled it out.",
+	"ar": "سحبته إلى الخارج.",
+	"when_ar": "مع الفعل المركّب القابل للفصل، مثل pull out، يمكن أن يأتي المفعول إذا كان اسمًا بين الفعل والجزء الثاني أو بعدهما. أمّا إذا كان ضميرًا مثل it أو them، فلا بدّ أن يأتي بينهما.",
+	"examples": [
+		{
+			"en": "I pulled the receipt out.",
+			"ok": true
+		},
+		{
+			"en": "I pulled out the receipt.",
+			"ok": true
+		},
+		{
+			"en": "I pulled it out.",
+			"ok": true
+		},
+		{
+			"en": "I pulled out it.",
+			"ok": false
+		},
+		{
+			"en": "I pulled them out.",
+			"ok": true
+		}
+	],
+	"src": "added"
+}];
+var B2U1_UNIT = {
+	"id": "B2U1",
+	"level": "B2",
+	"title_ar": "قبل أن تحكم، تحقّق",
+	"title_en": "Check before you decide",
+	"goal_ar": "توضّح ما حدث، وتفرّق بين ما تعرفه وما تستنتجه، وتتفق على الخطوة التالية.",
+	"vocab_ids": B2U1.map((w) => w.id),
+	"sections": [
+		{
+			"id": "B2U1S1",
+			"title_ar": "نفهم الرسالة",
+			"vocab_ids": B2U1.filter((w) => w.section === "B2U1S1").map((w) => w.id)
+		},
+		{
+			"id": "B2U1S2",
+			"title_ar": "نتحقّق من المعلومات",
+			"vocab_ids": B2U1.filter((w) => w.section === "B2U1S2").map((w) => w.id)
+		},
+		{
+			"id": "B2U1S3",
+			"title_ar": "نقدّر الموقف",
+			"vocab_ids": B2U1.filter((w) => w.section === "B2U1S3").map((w) => w.id)
+		},
+		{
+			"id": "B2U1S4",
+			"title_ar": "نقرّر ما يلزم",
+			"vocab_ids": B2U1.filter((w) => w.section === "B2U1S4").map((w) => w.id)
+		},
+		{
+			"id": "B2U1S5",
+			"title_ar": "نتابع الحل",
+			"vocab_ids": B2U1.filter((w) => w.section === "B2U1S5").map((w) => w.id)
+		}
+	]
+};
+// src/data/b2u1grammar.ts
+var B2U1_GRAMMAR = [{
+	"id": "B2G1",
+	"unit": "B2U1",
+	"level": "B2",
+	"order": 98,
+	"guide_before_practice": true,
+	"title_ar": "كيف نستنتج ما حدث في الماضي؟",
+	"title_en": "Making deductions about the past",
+	"rule_ar": "للاستنتاج عن الماضي، نستخدم التصريف الثالث بعد must have إذا كانت القرائن قوية، وبعد might have إذا كان الأمر محتملًا، وبعد can't have إذا كانت القرائن تستبعده.",
+	"forms": [
+		{
+			"label": "قرائن قوية",
+			"example": "They must have changed the room, because the new sign has our group name on it."
+		},
+		{
+			"label": "احتمال",
+			"example": "I might have saved the old version, because I downloaded it before lunch."
+		},
+		{
+			"label": "استبعاد",
+			"example": "I can't have signed for the parcel at the office at ten, because I was on the train then."
+		}
+	],
+	"examples": [
+		"They must have changed the room, because the new sign has our group name on it.",
+		"I might have saved the old version, because I downloaded it before lunch.",
+		"I can't have signed for the parcel at the office at ten, because I was on the train then."
+	],
+	"example": "They must have changed the room, because the new sign has our group name on it. / I might have saved the old version, because I downloaded it before lunch. / I can't have signed for the parcel at the office at ten, because I was on the train then.",
+	"common_mistake_ar": "الخطأ|\nThey must have change the room.\nالصواب|\nThey must have changed the room.\n",
+	"words_used": [
+		"U5-2",
+		"U1-11",
+		"U8-8",
+		"U8-10"
+	],
+	"exercises": [{
+		"kind": "choice",
+		"q": "The edit log shows that the room list changed under a reception login. I'm almost certain one of the receptionists updated it. Which sentence makes that deduction in the correct form?",
+		"options": [
+			"One of the receptionists must have updated it.",
+			"One of the receptionists must has updated it.",
+			"One of the receptionists must have update it.",
+			"One of the receptionists must updated it."
+		],
+		"answer": 0,
+		"why": "A strong deduction about the past uses must have and the past participle."
+	}, {
+		"kind": "choice",
+		"q": "“I might have saved the old version.” What does the speaker mean?",
+		"options": [
+			"Saving the old version was against the rules.",
+			"They are sure they saved the latest version.",
+			"It's possible they saved the old version, but they aren't sure.",
+			"They still need to save a version later."
+		],
+		"answer": 2,
+		"why": "Might have means it is possible but not certain."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u1dialogues.ts
+var B2U1_DIALOGUES = [
+	{
+		"id": "D96",
+		"title_ar": "الرسالتان والقاعة الواحدة",
+		"title_en": "The two room numbers",
+		"scene_ar": "تصل لحضور ورشة كتابة، لكن رسالتي الحجز والتذكير تذكران قاعتين مختلفتين.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Could you clarify where the writing workshop is?",
+				"ar": "هل يمكنك توضيح مكان ورشة الكتابة؟"
+			},
+			{
+				"who": "B",
+				"en": "Of course. What room does your message give?",
+				"ar": "بالتأكيد. ما رقم القاعة في رسالتك؟"
+			},
+			{
+				"who": "A",
+				"en": "My booking says Room 12, but this morning's reminder says Room 21.",
+				"ar": "حجزي يشير إلى القاعة ١٢، لكن تذكير هذا الصباح يشير إلى القاعة ٢١."
+			},
+			{
+				"who": "B",
+				"en": "Can I see the dates on both messages?",
+				"ar": "هل يمكنني رؤية تاريخ كل رسالة؟"
+			},
+			{
+				"who": "A",
+				"en": "The booking came last week. The reminder arrived at eight today.",
+				"ar": "وصل الحجز الأسبوع الماضي، ووصل التذكير في الثامنة اليوم."
+			},
+			{
+				"who": "B",
+				"en": "They must have moved the group after the first message. Let me check.",
+				"ar": "لا بد أنهم نقلوا المجموعة بعد الرسالة الأولى. دعني أتحقّق."
+			},
+			{
+				"who": "A",
+				"en": "I thought I might have misunderstood the number.",
+				"ar": "ظننت أنني ربما أخطأت في فهم الرقم."
+			},
+			{
+				"who": "B",
+				"en": "No, there is a contradiction. You've read both messages correctly.",
+				"ar": "لا، هناك تناقض. لقد قرأت الرسالتين قراءة صحيحة."
+			},
+			{
+				"who": "A",
+				"en": "Does the new message specify an entrance?",
+				"ar": "هل تذكر الرسالة الجديدة مدخلًا محددًا؟"
+			},
+			{
+				"who": "B",
+				"en": "It mentions the back entrance, but that note is not relevant today.",
+				"ar": "تذكر المدخل الخلفي، لكن تلك الملاحظة لا تنطبق اليوم."
+			},
+			{
+				"who": "A",
+				"en": "How should I interpret the arrow next to Room 21?",
+				"ar": "كيف أفهم السهم بجوار القاعة ٢١؟"
+			},
+			{
+				"who": "B",
+				"en": "It points to the stairs behind me. The lift is there too.",
+				"ar": "إنه يشير إلى السلالم خلفي. والمصعد هناك أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "I'm meeting a friend at the front door. Can I wait here for her?",
+				"ar": "سألتقي صديقة عند الباب الأمامي. هل يمكنني انتظارها هنا؟"
+			},
+			{
+				"who": "B",
+				"en": "Yes. I'll check the room's availability before you both go up.",
+				"ar": "نعم. سأتحقّق من توفّر القاعة قبل أن تصعدا."
+			},
+			{
+				"who": "A",
+				"en": "Thanks. The last thing I want is to walk into a different class.",
+				"ar": "شكرًا. آخر ما أريده هو أن أدخل درسًا آخر."
+			},
+			{
+				"who": "B",
+				"en": "I've found the room list. Room 21 is free and your tutor is already there.",
+				"ar": "وجدت قائمة القاعات. القاعة ٢١ متاحة، ومدرّسكم هناك بالفعل."
+			},
+			{
+				"who": "A",
+				"en": "That is consistent with what the tutor said about using a larger room.",
+				"ar": "هذا يتوافق مع ما قاله المدرّس عن استخدام قاعة أكبر."
+			},
+			{
+				"who": "B",
+				"en": "Right. The old room only seats twelve people.",
+				"ar": "صحيح. القاعة القديمة لا تتّسع إلا لاثني عشر شخصًا."
+			},
+			{
+				"who": "A",
+				"en": "Should I tell the others to ignore the old room number?",
+				"ar": "هل أخبر الآخرين بأن يتجاهلوا رقم القاعة القديم؟"
+			},
+			{
+				"who": "B",
+				"en": "Yes. I'll put up a sign too, so everyone sees the change.",
+				"ar": "نعم. وسأعلّق لافتة أيضًا، ليرى الجميع التغيير."
+			},
+			{
+				"who": "A",
+				"en": "I'll send them the new number as soon as my friend gets here.",
+				"ar": "سأرسل إليهم الرقم الجديد حالما تصل صديقتي."
+			},
+			{
+				"who": "B",
+				"en": "Good. The workshop starts in five minutes, so you've still got time.",
+				"ar": "جيد. تبدأ الورشة بعد خمس دقائق، فلا يزال لديك وقت."
+			}
+		]
+	},
+	{
+		"id": "D97",
+		"title_ar": "دفعت ثمن طلب واحد",
+		"title_en": "One order, one payment",
+		"scene_ar": "تتصل بمتجر بعد أن تلقيت رسالة تطلب منك دفع رسوم التوصيل مرة أخرى.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I have a query about an email asking me to pay for delivery again.",
+				"ar": "لدي استفسار عن رسالة تطلب مني أن أدفع تكلفة التوصيل مرة أخرى."
+			},
+			{
+				"who": "B",
+				"en": "Can you identify the order number on your original receipt?",
+				"ar": "هل يمكنك تحديد رقم الطلب في إيصالك الأصلي؟"
+			},
+			{
+				"who": "A",
+				"en": "One second. I'll pull the receipt out of my bag.",
+				"ar": "لحظة واحدة. سأسحب الإيصال من حقيبتي."
+			},
+			{
+				"who": "B",
+				"en": "Take your time. I can investigate it once I have the number.",
+				"ar": "خذ وقتك. يمكنني التحقّق من الأمر عندما أعرف الرقم."
+			},
+			{
+				"who": "A",
+				"en": "It's order 86. The receipt shows one payment, including delivery.",
+				"ar": "إنه الطلب ٨٦. يظهر الإيصال دفعة واحدة تشمل التوصيل."
+			},
+			{
+				"who": "B",
+				"en": "I see the same payment here. Did you click the link in the second email?",
+				"ar": "أرى الدفعة نفسها هنا. هل ضغطت على الرابط في الرسالة الثانية؟"
+			},
+			{
+				"who": "A",
+				"en": "No. It looked suspicious because the sender's address was different.",
+				"ar": "لا. أثارت الرسالة ريبتي لأن عنوان المرسل كان مختلفًا."
+			},
+			{
+				"who": "B",
+				"en": "That was sensible. Our payment emails always show the order number.",
+				"ar": "كان ذلك تصرّفًا سليمًا. رسائل الدفع التي نرسلها تعرض رقم الطلب دائمًا."
+			},
+			{
+				"who": "A",
+				"en": "This one didn't. Can we infer that it wasn't genuine?",
+				"ar": "هذه لم تعرض الرقم. هل يمكننا أن نستنتج أنها لم تكن أصلية؟"
+			},
+			{
+				"who": "B",
+				"en": "It's a useful clue, but I wouldn't dismiss the email based on that alone.",
+				"ar": "إنها قرينة مفيدة، لكنني لن أستبعد الرسالة بناءً على ذلك وحده."
+			},
+			{
+				"who": "A",
+				"en": "Is there a chance the supplier sent it instead of you?",
+				"ar": "هل يُحتمل أن يكون المورّد قد أرسلها بدلًا منكم؟"
+			},
+			{
+				"who": "B",
+				"en": "We can rule that out. The supplier sends goods to us, not bills to customers.",
+				"ar": "يمكننا استبعاد ذلك. يرسل المورّد البضائع إلينا، لا الفواتير إلى العملاء."
+			},
+			{
+				"who": "A",
+				"en": "Then can you trace where the email came from?",
+				"ar": "إذن هل يمكنك تتبّع مصدر الرسالة؟"
+			},
+			{
+				"who": "B",
+				"en": "I can check whether we sent it. I can't tell who wrote it if it's not from us.",
+				"ar": "يمكنني التحقّق مما إذا كنا أرسلناها، لكنني لن أعرف من كتبها إن لم تكن منّا."
+			},
+			{
+				"who": "A",
+				"en": "I also want to make sure my original order is still valid.",
+				"ar": "وأريد أيضًا التأكّد من أن طلبي الأصلي لا يزال صالحًا."
+			},
+			{
+				"who": "B",
+				"en": "It is. It's ready to go out tomorrow. You don't owe us anything else.",
+				"ar": "نعم. هو جاهز للإرسال غدًا، ولا تدين لنا بأي مبلغ آخر."
+			},
+			{
+				"who": "A",
+				"en": "Good. I was worried the email meant my order might be delayed.",
+				"ar": "جيد. خشيت أن تعني الرسالة أن طلبي قد يتأخر."
+			},
+			{
+				"who": "B",
+				"en": "No delay on our side. Is there a second charge on your bank statement?",
+				"ar": "لا يوجد تأخير من جانبنا. هل تظهر دفعة ثانية في كشف حسابك؟"
+			},
+			{
+				"who": "A",
+				"en": "No, there's just the original amount. I checked before I called.",
+				"ar": "لا، لا يظهر إلا المبلغ الأصلي. تحقّقت من ذلك قبل الاتصال."
+			},
+			{
+				"who": "B",
+				"en": "Then you haven't paid twice. If you see a second charge later, tell us right away.",
+				"ar": "إذن لم تدفع مرتين. إذا ظهرت رسوم ثانية لاحقًا، فأخبرنا على الفور."
+			},
+			{
+				"who": "A",
+				"en": "All right. I thought I might have overlooked a separate charge.",
+				"ar": "حسنًا. ظننت أنني ربما غفلت عن رسوم منفصلة."
+			},
+			{
+				"who": "B",
+				"en": "The order page is the place to check. It shows the total and any real changes.",
+				"ar": "راجع صفحة الطلب. فهي تعرض الإجمالي وأي تغييرات فعلية."
+			},
+			{
+				"who": "A",
+				"en": "Does the price ever change after a customer pays?",
+				"ar": "هل يتغيّر السعر أحيانًا بعد أن يدفع العميل؟"
+			},
+			{
+				"who": "B",
+				"en": "No, and even a price change would not justify a second charge on this order. Delivery was included.",
+				"ar": "لا، وحتى لو تغيّر السعر، فلا يسوّغ ذلك فرض رسوم ثانية على هذا الطلب. كانت تكلفة التوصيل مشمولة."
+			},
+			{
+				"who": "A",
+				"en": "Thanks. My priority was to find out whether I owed anything.",
+				"ar": "شكرًا. كانت أولويتي أن أعرف ما إذا كنت مدينًا بأي مبلغ."
+			},
+			{
+				"who": "B",
+				"en": "One practical step: don't reply to that email. Keep the original receipt.",
+				"ar": "إليك خطوة عملية: لا تردّ على تلك الرسالة، واحتفظ بالإيصال الأصلي."
+			},
+			{
+				"who": "A",
+				"en": "I'll do that. Could you follow up if you find out where it came from?",
+				"ar": "سأفعل ذلك. هل يمكنك متابعة الأمر معي إذا عرفت مصدرها؟"
+			},
+			{
+				"who": "B",
+				"en": "Yes. If we find that it came from us, we'll contact you promptly through your order page.",
+				"ar": "نعم. إن تبيّن أنها من عندنا، فسنتواصل معك دون تأخير عبر صفحة طلبك."
+			},
+			{
+				"who": "A",
+				"en": "Then I'll look there, not in the new email.",
+				"ar": "سأنظر هناك إذن، لا في الرسالة الجديدة."
+			},
+			{
+				"who": "B",
+				"en": "Exactly. Your delivery is still due tomorrow.",
+				"ar": "بالضبط. لا يزال موعد توصيل طلبك غدًا."
+			}
+		]
+	},
+	{
+		"id": "D98",
+		"title_ar": "إصلاح الشاحن من دون تبديل الحاسوب",
+		"title_en": "The charger, not the laptop",
+		"scene_ar": "تحتاج إلى حاسوبك لدرس الغد، فتذهب إلى محل الإصلاح لمعرفة سبب توقف الشحن.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "My laptop won't charge. Can you help me figure out why?",
+				"ar": "حاسوبي المحمول لا يشحن. هل يمكنك مساعدتي في معرفة السبب؟"
+			},
+			{
+				"who": "B",
+				"en": "I'll inspect the cable first. Do you have the charger with you?",
+				"ar": "سأفحص الكابل أولًا. هل أحضرت الشاحن معك؟"
+			},
+			{
+				"who": "A",
+				"en": "Yes. Let me pull it out of this pocket.",
+				"ar": "نعم. دعني أسحبه من هذا الجيب."
+			},
+			{
+				"who": "B",
+				"en": "Thanks. I can see a split in the cable near the plug.",
+				"ar": "شكرًا. أرى شقًّا في الكابل قرب القابس."
+			},
+			{
+				"who": "A",
+				"en": "I might have pulled it too hard when I moved the desk.",
+				"ar": "ربما جذبته بقوة زائدة عندما حرّكت المكتب."
+			},
+			{
+				"who": "B",
+				"en": "That could explain the split. First I need to assess whether the laptop itself still charges.",
+				"ar": "قد يفسّر ذلك الشقّ. أحتاج أولًا إلى تقييم ما إذا كان الحاسوب نفسه لا يزال يشحن."
+			},
+			{
+				"who": "A",
+				"en": "If I need a new battery, could you give me an estimate before you replace it?",
+				"ar": "إذا احتجت إلى بطارية جديدة، فهل يمكنك أن تعطيني تقديرًا للسعر قبل أن تستبدلها؟"
+			},
+			{
+				"who": "B",
+				"en": "Of course. Let me try this spare charger.",
+				"ar": "بالتأكيد. دعني أجرّب هذا الشاحن الاحتياطي."
+			},
+			{
+				"who": "A",
+				"en": "The light just came on. That's a relief.",
+				"ar": "أضاء المصباح للتو. هذا مطمئن."
+			},
+			{
+				"who": "B",
+				"en": "It's charging now. The fault was in the charger.",
+				"ar": "إنه يشحن الآن. كان العطل في الشاحن."
+			},
+			{
+				"who": "A",
+				"en": "Can I use this one for tomorrow's class?",
+				"ar": "هل يمكنني استخدام هذا الشاحن في درس الغد؟"
+			},
+			{
+				"who": "B",
+				"en": "You can borrow it for today. I can order a replacement that will be yours to keep.",
+				"ar": "يمكنك استعارته اليوم. ويمكنني طلب شاحن بديل يبقى لك."
+			},
+			{
+				"who": "A",
+				"en": "My priority is to have one tomorrow morning.",
+				"ar": "أولويتي أن يكون لديّ شاحن صباح الغد."
+			},
+			{
+				"who": "B",
+				"en": "I'll check. I underestimated how quickly these would sell this week.",
+				"ar": "سأتحقّق. لم أقدّر مدى سرعة بيع هذه الشواحن هذا الأسبوع تقديرًا كافيًا."
+			},
+			{
+				"who": "A",
+				"en": "If the replacement comes late, can I keep the spare until tomorrow afternoon?",
+				"ar": "إذا تأخر البديل، فهل يمكنني الاحتفاظ بالشاحن الاحتياطي حتى ظهر الغد؟"
+			},
+			{
+				"who": "B",
+				"en": "Yes. But there's one implication: you'll need to bring it back before we close.",
+				"ar": "نعم، لكن يترتّب على ذلك أن تعيده قبل أن نغلق."
+			},
+			{
+				"who": "A",
+				"en": "That's fine. I can come after my class.",
+				"ar": "لا بأس. يمكنني الحضور بعد درسي."
+			},
+			{
+				"who": "B",
+				"en": "I'll leave a reminder on the order so the next person knows what we agreed.",
+				"ar": "سأترك تذكيرًا في الطلب ليعرف من يتابعه ما اتفقنا عليه."
+			},
+			{
+				"who": "A",
+				"en": "Thanks. This looked like a setback this morning, but it won't stop me going to class.",
+				"ar": "شكرًا. بدا هذا عائقًا في الصباح، لكنه لن يمنعني من حضور الدرس."
+			},
+			{
+				"who": "B",
+				"en": "You're welcome. And don't use the damaged charger again.",
+				"ar": "على الرحب والسعة. ولا تستخدم الشاحن التالف مرة أخرى."
+			}
+		]
+	}
+];
+// src/data/b2u2.ts
+var B2U2 = [
+	{
+		"id": "B2U2-1",
+		"unit": "B2U2",
+		"en": "resident",
+		"pos": "اسم",
+		"sense": "a person who lives in a building or area",
+		"ex_en": "The residents share one bin store behind the building.",
+		"ex_ar": "السكان يتشاركون غرفة قمامة واحدة خلف المبنى.",
+		"section": "B2U2S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-2",
+		"unit": "B2U2",
+		"en": "suburb",
+		"pos": "اسم",
+		"sense": "an area of a city away from the centre",
+		"ex_en": "The flat is in a quiet suburb with a direct bus to the centre.",
+		"ex_ar": "الشقة في ضاحية هادئة مع باص مباشر إلى المركز.",
+		"section": "B2U2S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-3",
+		"unit": "B2U2",
+		"en": "surroundings",
+		"pos": "اسم",
+		"sense": "the buildings and area around a place",
+		"ex_en": "The surroundings are quiet in the evening, which matters to us.",
+		"ex_ar": "محيط المكان هادئ في المساء، وهذا يهمّنا.",
+		"section": "B2U2S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-4",
+		"unit": "B2U2",
+		"en": "previously",
+		"pos": "ظرف",
+		"sense": "at an earlier time, before the present arrangement",
+		"ex_en": "The room was previously used as an office, so it has no wardrobe.",
+		"ex_ar": "الغرفة كانت في السابق مكتبًا، ولهذا ليس فيها خزانة.",
+		"section": "B2U2S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-5",
+		"unit": "B2U2",
+		"en": "originally",
+		"pos": "ظرف",
+		"sense": "at the start, before later changes",
+		"ex_en": "The building was originally a workshop, and the windows are still high.",
+		"ex_ar": "كان المبنى في الأصل ورشة، ولهذا السقف مرتفع.",
+		"section": "B2U2S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-6",
+		"unit": "B2U2",
+		"en": "convert",
+		"pos": "فعل",
+		"sense": "change a room or building so it can be used for something else",
+		"ex_en": "The owner converted the garage into a small office.",
+		"ex_ar": "حوّل المالك المرآب إلى غرفة، أي غيّر استخدام المكان قبل عامين.",
+		"section": "B2U2S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-7",
+		"unit": "B2U2",
+		"en": "feature",
+		"pos": "فعل",
+		"sense": "include something noticeable as part of the place",
+		"ex_en": "The flat features a small balcony off the kitchen.",
+		"ex_ar": "هل تتضمّن الشقة أي مساحة خارجية؟",
+		"section": "B2U2S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-8",
+		"unit": "B2U2",
+		"en": "vacant",
+		"pos": "صفة",
+		"sense": "empty and available to move into",
+		"ex_en": "The flat is vacant from the middle of June.",
+		"ex_ar": "الشقة خالية الآن، فيمكننا التجول دون إزعاج أحد.",
+		"section": "B2U2S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-9",
+		"unit": "B2U2",
+		"en": "overall",
+		"pos": "صفة",
+		"sense": "considering everything, not one detail",
+		"ex_en": "The overall condition is good, but the bathroom needs work.",
+		"ex_ar": "الحالة الإجمالية أفضل مما توقّعت.",
+		"section": "B2U2S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-10",
+		"unit": "B2U2",
+		"en": "actual",
+		"pos": "صفة",
+		"sense": "real and measured, not what a plan or a photo suggests",
+		"ex_en": "The actual width of the second room is smaller than the plan shows.",
+		"ex_ar": "بدت الصور مشرقة، لكن الغرف الفعلية عادة أصغر.",
+		"section": "B2U2S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-11",
+		"unit": "B2U2",
+		"en": "extensive",
+		"pos": "صفة",
+		"sense": "covering a large amount or area",
+		"ex_en": "The report mentions extensive repairs to the roof.",
+		"ex_ar": "الأعمال الواسعة مسؤولية المالك.",
+		"section": "B2U2S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-12",
+		"unit": "B2U2",
+		"en": "detect",
+		"pos": "فعل",
+		"sense": "notice something that is not easy to see",
+		"ex_en": "The inspector detected damp behind the paint in the hall.",
+		"ex_ar": "رصد الفاحص الشقّ الشهر الماضي.",
+		"section": "B2U2S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-13",
+		"unit": "B2U2",
+		"en": "ceiling",
+		"pos": "اسم",
+		"sense": "the top inside surface of a room",
+		"ex_en": "There is a brown mark on the ceiling above the shower.",
+		"ex_ar": "السقف مرتفع لأن المبنى كان ورشة.",
+		"section": "B2U2S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-14",
+		"unit": "B2U2",
+		"en": "crack",
+		"pos": "اسم",
+		"sense": "a line where something has broken but not come apart",
+		"ex_en": "There is a crack in the tile next to the bath.",
+		"ex_ar": "أرى شقًّا في البلاط قرب حوض الاستحمام.",
+		"section": "B2U2S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-15",
+		"unit": "B2U2",
+		"en": "stain",
+		"pos": "اسم",
+		"sense": "a mark left by dirt or liquid",
+		"ex_en": "There is an old stain on the bedroom carpet.",
+		"ex_ar": "هناك بقعة بنّية على السقف فوق الدش.",
+		"section": "B2U2S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-16",
+		"unit": "B2U2",
+		"en": "scratch",
+		"pos": "فعل",
+		"sense": "make a thin mark on a hard surface",
+		"ex_en": "The floor was scratched when the sofa came through the door.",
+		"ex_ar": "الأرضية مخدوشة قرب الباب أيضًا.",
+		"section": "B2U2S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-17",
+		"unit": "B2U2",
+		"en": "utility",
+		"pos": "اسم",
+		"sense": "a service supplied to a home, such as water, gas or electricity",
+		"ex_en": "The rent covers all utilities except electricity.",
+		"ex_ar": "يشمل الإيجار جميع المرافق ما عدا الكهرباء.",
+		"section": "B2U2S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-18",
+		"unit": "B2U2",
+		"en": "broadband",
+		"pos": "اسم",
+		"sense": "the internet connection supplied to a building",
+		"ex_en": "Broadband is already connected, but the account is in the owner's name.",
+		"ex_ar": "الإنترنت موصول، لكن الحساب يبقى باسم المالك حاليًا.",
+		"section": "B2U2S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-19",
+		"unit": "B2U2",
+		"en": "drain",
+		"pos": "اسم",
+		"sense": "a pipe that carries dirty water away",
+		"ex_en": "The drain outside the kitchen smells in hot weather.",
+		"ex_ar": "المصرف خارج المطبخ سليم.",
+		"section": "B2U2S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-20",
+		"unit": "B2U2",
+		"en": "access",
+		"pos": "فعل",
+		"sense": "reach or get into a place",
+		"ex_en": "You access the storage cupboard from the hallway, not from the bedroom.",
+		"ex_ar": "من أين أنفذ إلى العدّادات؟",
+		"section": "B2U2S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-21",
+		"unit": "B2U2",
+		"en": "lease",
+		"pos": "اسم",
+		"sense": "the written agreement to rent a place for a period",
+		"ex_en": "The lease runs for twelve months and starts on the first of July.",
+		"ex_ar": "قدّمت عقد الإيجار عبر الإنترنت ليلة أمس.",
+		"section": "B2U2S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-22",
+		"unit": "B2U2",
+		"en": "adequate",
+		"pos": "صفة",
+		"sense": "enough for what is needed, without being generous",
+		"ex_en": "The heating is adequate, but the hot water takes a while.",
+		"ex_ar": "التدفئة كافية والوضع العام جيد.",
+		"section": "B2U2S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-23",
+		"unit": "B2U2",
+		"en": "long-term",
+		"pos": "صفة",
+		"sense": "lasting a long time",
+		"ex_en": "They want a long-term tenant, not someone for six months.",
+		"ex_ar": "يريدون مستأجرًا طويل الأمد.",
+		"section": "B2U2S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-24",
+		"unit": "B2U2",
+		"en": "restriction",
+		"pos": "اسم",
+		"sense": "a rule that limits what you may do",
+		"ex_en": "There is a restriction on keeping pets in the building.",
+		"ex_ar": "هل هناك أي قيد على الحيوانات؟",
+		"section": "B2U2S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-25",
+		"unit": "B2U2",
+		"en": "reference",
+		"pos": "اسم",
+		"sense": "a short statement from a former landlord or employer about you",
+		"ex_en": "The agent asked for a reference from my last landlord.",
+		"ex_ar": "يمكننا تقديم تزكية من مالكنا السابق.",
+		"section": "B2U2S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-26",
+		"unit": "B2U2",
+		"en": "concern",
+		"pos": "فعل",
+		"sense": "be about a particular subject",
+		"ex_en": "The second page concerns the deposit and the notice period.",
+		"ex_ar": "الصفحة الثانية تتعلّق بالترميم.",
+		"section": "B2U2S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-27",
+		"unit": "B2U2",
+		"en": "withdraw",
+		"pos": "فعل",
+		"sense": "take back an offer or application",
+		"ex_en": "We can withdraw our offer after the second viewing.",
+		"ex_ar": "يمكننا سحب عرضنا بعد المشاهدة الثانية.",
+		"section": "B2U2S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-28",
+		"unit": "B2U2",
+		"en": "submit",
+		"pos": "فعل",
+		"sense": "send an official document to be checked",
+		"ex_en": "I submitted the signed contract on Monday morning.",
+		"ex_ar": "سلّمت النموذج اليوم ليُسجّل.",
+		"section": "B2U2S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-29",
+		"unit": "B2U2",
+		"en": "belongings",
+		"pos": "اسم",
+		"sense": "the things you own",
+		"ex_en": "Our belongings arrive on Friday morning.",
+		"ex_ar": "أشيائي الشخصية في الشاحنة، وأريد الانتقال اليوم.",
+		"section": "B2U2S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-30",
+		"unit": "B2U2",
+		"en": "paperwork",
+		"pos": "اسم",
+		"sense": "the forms and documents needed for an official step",
+		"ex_en": "There is a lot of paperwork before you get the keys.",
+		"ex_ar": "كرسيان في المدخل وبعض الأوراق في درج.",
+		"section": "B2U2S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-31",
+		"unit": "B2U2",
+		"en": "microwave",
+		"pos": "اسم",
+		"sense": "an oven that heats food quickly",
+		"ex_en": "The microwave and the fridge stay with the flat.",
+		"ex_ar": "الميكروويف المتروك يعمل، لكن بابه مرتخٍ.",
+		"section": "B2U2S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-32",
+		"unit": "B2U2",
+		"en": "guarantee",
+		"pos": "فعل",
+		"sense": "promise to repair or replace something for a period",
+		"ex_en": "The boiler is guaranteed for two years from March.",
+		"ex_ar": "يتعهّد المالك بإصلاح السخّان لعامين.",
+		"section": "B2U2S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-33",
+		"unit": "B2U2",
+		"en": "additionally",
+		"pos": "ظرف",
+		"sense": "as one more point",
+		"ex_en": "Additionally, water and gas are included in the rent.",
+		"ex_ar": "إضافةً إلى ذلك، هل يمكنك إرسال تكاليف المرافق كتابةً؟",
+		"section": "B2U2S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-34",
+		"unit": "B2U2",
+		"en": "move in",
+		"pos": "فعل مركب",
+		"sense": "start living in a new home, with your things",
+		"ex_en": "We move in on Saturday, once the keys are handed over.",
+		"ex_ar": "ننتقل للسكن هنا يوم السبت بعد تسليم المفاتيح.",
+		"section": "B2U2S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-35",
+		"unit": "B2U2",
+		"en": "walk around",
+		"pos": "فعل مركب",
+		"sense": "move through a place on foot to see what it is like",
+		"ex_en": "Can we walk around the flat before we decide?",
+		"ex_ar": "هل يمكننا أن نتجوّل في الشقة قبل أن نقرّر؟",
+		"section": "B2U2S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U2-36",
+		"unit": "B2U2",
+		"en": "put up",
+		"pos": "فعل مركب",
+		"sense": "fix something such as a shelf or a picture to a wall",
+		"ex_en": "The owner is happy for us to put up shelves in the hall.",
+		"ex_ar": "أريد تثبيت رفّين في المدخل فوق الخزانة.",
+		"section": "B2U2S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U2_PATTERNS = [{
+	"id": "B2U2-P1",
+	"unit": "B2U2",
+	"frame": "move out of + place / move in + into or to + place",
+	"title_ar": "الخروج من مسكن والدخول إلى آخر",
+	"en": "The last tenant moved out of the flat on Sunday.",
+	"ar": "غادر المستأجر السابق الشقة يوم الأحد.",
+	"when_ar": "نستخدم move out عندما نترك مسكنًا نهائيًا، ونذكر المكان الذي نتركه بعد of. ومع move in يأتي المكان الذي ندخله بعد into أو to. أدوات الاتجاه هذه مراجعة من A2، والجديد هو الصيغتان مع الفعل نفسه.",
+	"examples": [
+		{
+			"en": "The last tenant moved out of the flat on Sunday.",
+			"ok": true
+		},
+		{
+			"en": "We move out of our old place on Friday and move in here on Saturday.",
+			"ok": true
+		},
+		{
+			"en": "They moved out last week.",
+			"ok": true
+		},
+		{
+			"en": "The last tenant moved out from the flat on Sunday.",
+			"ok": false,
+			"why_ar": "الصواب out of وليس out from"
+		},
+		{
+			"en": "We move in the flat on Saturday.",
+			"ok": false,
+			"why_ar": "بعد move in يأتي into قبل المكان"
+		}
+	]
+}, {
+	"id": "B2U2-P2",
+	"unit": "B2U2",
+	"frame": "leave + thing + behind / leave behind + thing",
+	"title_ar": "ترك شيء في المكان القديم",
+	"en": "The previous tenant left behind a microwave and two chairs.",
+	"ar": "ترك المستأجر السابق ميكروويف وكرسيين.",
+	"when_ar": "نستخدم leave behind عندما يبقى الشيء في المكان القديم ولا ينتقل معنا. له استعمالان يوميان: أن ننساه، أو أن نتركه عن قصد لمن يأتي بعدنا. الشيء يقع بين leave و behind أو بعدهما.",
+	"examples": [
+		{
+			"en": "The previous tenant left behind a microwave and two chairs.",
+			"ok": true
+		},
+		{
+			"en": "They left the chairs behind on purpose.",
+			"ok": true
+		},
+		{
+			"en": "I left my keys behind and had to go back up the stairs.",
+			"ok": true
+		},
+		{
+			"en": "The previous tenant left behind of a microwave.",
+			"ok": false,
+			"why_ar": "لا نضع of بعد behind"
+		}
+	]
+}];
+var B2U2_UNIT = {
+	"id": "B2U2",
+	"level": "B2",
+	"title_ar": "الانتقال إلى منزل جديد",
+	"title_en": "Moving into a new home",
+	"goal_ar": "تعاين مسكنًا، وتتفق على الشروط، وتتحقّق من التفاصيل قبل أن تنتقل.",
+	"vocab_ids": B2U2.map((w) => w.id),
+	"sections": [
+		{
+			"id": "B2U2S1",
+			"title_ar": "نعاين المسكن",
+			"vocab_ids": B2U2.filter((w) => w.section === "B2U2S1").map((w) => w.id)
+		},
+		{
+			"id": "B2U2S2",
+			"title_ar": "نتفق على الشروط",
+			"vocab_ids": B2U2.filter((w) => w.section === "B2U2S2").map((w) => w.id)
+		},
+		{
+			"id": "B2U2S3",
+			"title_ar": "نتحقّق من التفاصيل",
+			"vocab_ids": B2U2.filter((w) => w.section === "B2U2S3").map((w) => w.id)
+		},
+		{
+			"id": "B2U2S4",
+			"title_ar": "نتعامل مع المشكلات",
+			"vocab_ids": B2U2.filter((w) => w.section === "B2U2S4").map((w) => w.id)
+		},
+		{
+			"id": "B2U2S5",
+			"title_ar": "نثبّت ونرتّب",
+			"vocab_ids": B2U2.filter((w) => w.section === "B2U2S5").map((w) => w.id)
+		}
+	]
+};
+// src/data/b2u2grammar.ts
+var B2U2_GRAMMAR = [{
+	"id": "B2G2",
+	"unit": "B2U2",
+	"level": "B2",
+	"order": 99,
+	"guide_before_practice": true,
+	"title_ar": "نصف شيئًا بما حدث له",
+	"title_en": "Describing something by what happened to it",
+	"rule_ar": "لوصف شيء بما جرى له، نضع التصريف الثالث مباشرة بعد الاسم من دون who أو which أو that ومن دون فعل be، ثم نذكر الفاعل بعد by أو المكان أو الزمان.",
+	"forms": [
+		{
+			"label": "الفاعل مذكور",
+			"example": "The flat rented by the previous tenant has a new boiler."
+		},
+		{
+			"label": "المكان",
+			"example": "We checked every door damaged in the move."
+		},
+		{
+			"label": "من فعلها",
+			"example": "The shelves put up by the owner are still in the hall."
+		}
+	],
+	"examples": [
+		"The flat rented by the previous tenant has a new boiler.",
+		"We checked every door damaged in the move.",
+		"The shelves put up by the owner are still in the hall."
+	],
+	"example": "The flat rented by the previous tenant has a new boiler. / We checked every door damaged in the move. / The shelves put up by the owner are still in the hall.",
+	"common_mistake_ar": "الخطأ|\nThe flat which rented by the previous tenant has a new boiler.\nالصواب|\nThe flat rented by the previous tenant has a new boiler.\n",
+	"words_used": ["B2U2-36"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence puts the participle directly after the noun, with no relative pronoun and no be?",
+		"options": [
+			"The flat which rented by the previous tenant has a new boiler.",
+			"The flat rented by the previous tenant has a new boiler.",
+			"The flat was rented by the previous tenant has a new boiler.",
+			"The flat renting by the previous tenant has a new boiler."
+		],
+		"answer": 1,
+		"why": "The participle rented sits straight after the noun flat, with no which and no be."
+	}, {
+		"kind": "choice",
+		"q": "“We checked every door damaged in the move.” What does this mean?",
+		"options": [
+			"We damaged every door during the move.",
+			"We checked the doors before the move started.",
+			"We checked every door that was damaged during the move.",
+			"Every door will be damaged in the move."
+		],
+		"answer": 2,
+		"why": "The participle damaged describes the doors: the ones that were damaged in the move."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u2dialogues.ts
+var B2U2_DIALOGUES = [
+	{
+		"id": "D99",
+		"title_ar": "المشاهدة",
+		"title_en": "The viewing",
+		"scene_ar": "زوجان يعاينان شقة مع وسيط. مهتمّان، لكنهما حذران.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The flat is vacant now, so we can walk around without disturbing anyone.",
+				"ar": "الشقة خالية الآن، فيمكننا التجول دون إزعاج أحد."
+			},
+			{
+				"who": "B",
+				"en": "Good. The photos looked bright, but the actual rooms are usually smaller.",
+				"ar": "جيد. بدت الصور مشرقة، لكن الغرف الفعلية عادة أصغر."
+			},
+			{
+				"who": "A",
+				"en": "This is the main room. The building was originally a workshop, which is why the ceiling is high.",
+				"ar": "هذه الغرفة الرئيسية. كان المبنى في الأصل ورشة، ولهذا السقف مرتفع."
+			},
+			{
+				"who": "C",
+				"en": "That explains the windows. What was this smaller room previously?",
+				"ar": "هذا يفسّر النوافذ. ماذا كانت هذه الغرفة الصغيرة في السابق؟"
+			},
+			{
+				"who": "A",
+				"en": "It was an office. The owner converted the garage into it two years ago.",
+				"ar": "كانت مكتبًا. حوّل المالك المرآب إليها قبل عامين."
+			},
+			{
+				"who": "B",
+				"en": "Does the flat feature any outside space?",
+				"ar": "هل تتضمّن الشقة أي مساحة خارجية؟"
+			},
+			{
+				"who": "A",
+				"en": "A small balcony off the kitchen, and the surroundings are quiet in the evening.",
+				"ar": "شرفة صغيرة قرب المطبخ، ومحيط المكان هادئ في المساء."
+			},
+			{
+				"who": "C",
+				"en": "I can see a crack in the tile next to the bath. Is that recent?",
+				"ar": "أرى شقًّا في البلاط قرب حوض الاستحمام. هل هو حديث؟"
+			},
+			{
+				"who": "A",
+				"en": "The inspector detected it last month. He says it is only in the surface.",
+				"ar": "رصدها الفاحص الشهر الماضي. يقول إنها في السطح فقط."
+			},
+			{
+				"who": "B",
+				"en": "And there is a brown mark on the ceiling above the shower.",
+				"ar": "وهناك أثر بنّي على السقف فوق الدش."
+			},
+			{
+				"who": "A",
+				"en": "That is from an old leak in the flat above. It was repaired and the boiler is guaranteed for two years.",
+				"ar": "ذلك من تسرّب قديم في الشقة أعلاه. أُصلح، والسخّان مضمون لعامين."
+			},
+			{
+				"who": "C",
+				"en": "The overall condition is better than I expected. What about the carpet stain?",
+				"ar": "الحالة الإجمالية أفضل مما توقّعت. وماذا عن البقعة على السجادة؟"
+			},
+			{
+				"who": "A",
+				"en": "That stain came from the last tenant. We cleaned the carpet after they moved out, but the mark stayed.",
+				"ar": "تلك البقعة من المستأجر السابق. نظّفنا السجادة بعد خروجهم، لكن الأثر بقي."
+			},
+			{
+				"who": "B",
+				"en": "The floor was scratched near the door too. Does the lease mention repairs?",
+				"ar": "الأرضية مخدوشة قرب الباب أيضًا. هل يذكر عقد الإيجار الترميم؟"
+			},
+			{
+				"who": "A",
+				"en": "The second page concerns repairs. Extensive work is the owner's responsibility.",
+				"ar": "الصفحة الثانية تتعلّق بالترميم. الأعمال الواسعة مسؤولية المالك."
+			},
+			{
+				"who": "C",
+				"en": "Is there any restriction we should know about before we submit an application?",
+				"ar": "هل هناك أي قيد يجب أن نعرفه قبل أن نقدّم طلبًا؟"
+			},
+			{
+				"who": "A",
+				"en": "No pets, and no short rentals under six months. They want a long-term tenant.",
+				"ar": "لا حيوانات، ولا إيجار قصير أقل من ستة أشهر. يريدون مستأجرًا طويل الأمد."
+			},
+			{
+				"who": "B",
+				"en": "We can give a reference from our last landlord. Additionally, could you send the utility costs in writing?",
+				"ar": "يمكننا تقديم تزكية من مالكنا السابق. إضافةً إلى ذلك، هل يمكنك إرسال تكاليف المرافق كتابةً؟"
+			},
+			{
+				"who": "A",
+				"en": "Of course. Broadband is connected, but the account stays in the owner's name for now.",
+				"ar": "بالتأكيد. الإنترنت موصول، لكن الحساب يبقى باسم المالك حاليًا."
+			},
+			{
+				"who": "C",
+				"en": "Then we would like to see it once more before we withdraw or confirm.",
+				"ar": "إذن نريد رؤيتها مرة أخرى قبل أن نسحب أو نؤكّد."
+			}
+		]
+	},
+	{
+		"id": "D100",
+		"title_ar": "المفاتيح",
+		"title_en": "The keys",
+		"scene_ar": "يوم تسليم المفاتيح. المستأجر أمامه شاحنة وعشرون دقيقة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Here are the keys, one for the front door and two for the flat.",
+				"ar": "هذه المفاتيح، واحد للباب الأمامي واثنان للشقة."
+			},
+			{
+				"who": "B",
+				"en": "Thanks. My belongings are in the van, so I would like to move in today.",
+				"ar": "شكرًا. أغراضي في الشاحنة، وأريد الانتقال للسكن اليوم."
+			},
+			{
+				"who": "A",
+				"en": "That is fine. The last tenant moved out of the flat on Sunday.",
+				"ar": "لا مشكلة. خرج المستأجر السابق من الشقة يوم الأحد."
+			},
+			{
+				"who": "B",
+				"en": "Did they leave anything behind?",
+				"ar": "هل تركوا شيئًا خلفهم؟"
+			},
+			{
+				"who": "A",
+				"en": "Two chairs in the hall and some paperwork in a drawer. Nothing valuable.",
+				"ar": "كرسيان في المدخل وبعض الأوراق في درج. لا شيء ثمين."
+			},
+			{
+				"who": "B",
+				"en": "I will leave the chairs for now. Where do I access the meters?",
+				"ar": "سأترك الكرسيين حاليًا. من أين أنفذ إلى العدّادات؟"
+			},
+			{
+				"who": "A",
+				"en": "The electricity meter is in the cupboard you access from the hallway.",
+				"ar": "عدّاد الكهرباء في الخزانة التي تصل إليها من المدخل."
+			},
+			{
+				"who": "B",
+				"en": "And the drain outside the kitchen? I noticed the smell when I walked around the flat this morning.",
+				"ar": "والمصرف خارج المطبخ؟ لاحظت الرائحة عندما تجوّلت في الشقة هذا الصباح."
+			},
+			{
+				"who": "A",
+				"en": "I will ask someone to look at it this week. Please submit the form today so it is logged.",
+				"ar": "سأطلب من أحدهم فحصه هذا الأسبوع. سلّم النموذج اليوم ليُسجّل."
+			},
+			{
+				"who": "B",
+				"en": "I submitted the lease online last night. Do I need to sign another copy?",
+				"ar": "سلّمت عقد الإيجار عبر الإنترنت ليلة أمس. هل أحتاج إلى توقيع نسخة أخرى؟"
+			},
+			{
+				"who": "A",
+				"en": "One paper copy, yes. The page that concerns the deposit is the one to sign.",
+				"ar": "نسخة ورقية واحدة، نعم. الصفحة التي تتعلّق بالتأمين هي التي تُوقّع."
+			},
+			{
+				"who": "B",
+				"en": "Understood. Can I put up shelves in the hall, or does that need permission?",
+				"ar": "مفهوم. هل يمكنني تثبيت رفوف في المدخل، أم يحتاج ذلك إلى إذن؟"
+			},
+			{
+				"who": "A",
+				"en": "Small shelves are fine. Drilling into the wall needs the owner's agreement in writing.",
+				"ar": "الرفوف الصغيرة لا مشكلة فيها. الثقب في الحائط يحتاج موافقة المالك كتابةً."
+			},
+			{
+				"who": "B",
+				"en": "I will send an email then. What about broadband? The previous tenant's router is still here.",
+				"ar": "سأرسل بريدًا إذن. وماذا عن الإنترنت؟ جهاز المستأجر السابق لا يزال هنا."
+			},
+			{
+				"who": "A",
+				"en": "Keep it until Friday. The line stays active, and you can change the account later.",
+				"ar": "احتفظ به حتى الجمعة. الخط يبقى فعّالًا، ويمكنك تغيير الحساب لاحقًا."
+			},
+			{
+				"who": "B",
+				"en": "One more thing. The ceiling in the bathroom has a stain that was not in the photos.",
+				"ar": "شيء آخر. سقف الحمام فيه بقعة لم تكن في الصور."
+			},
+			{
+				"who": "A",
+				"en": "I noted that at the viewing. It is old and dry, but I will add it to the handover list.",
+				"ar": "سجّلت ذلك في المشاهدة. إنها قديمة وجافة، لكنني سأضيفها إلى قائمة التسليم."
+			},
+			{
+				"who": "B",
+				"en": "Good. I do not want to be charged for a stain I did not make.",
+				"ar": "جيد. لا أريد أن أُحاسَب على بقعة لم أسببها."
+			},
+			{
+				"who": "A",
+				"en": "That is why we list the condition today. Take photos of the crack in the tile as well.",
+				"ar": "لهذا نسجّل الحالة اليوم. صوّر الشق في البلاط أيضًا."
+			},
+			{
+				"who": "B",
+				"en": "I will. And the scratch on the floor near the door?",
+				"ar": "سأفعل. والخدش في الأرضية قرب الباب؟"
+			},
+			{
+				"who": "A",
+				"en": "Include it. Anything damaged before today is on the owner, not on you.",
+				"ar": "أدرجه. أي تلف قبل اليوم على المالك، لا عليك."
+			},
+			{
+				"who": "B",
+				"en": "Perfect. I will start bringing things up now.",
+				"ar": "ممتاز. سأبدأ إدخال الأشياء الآن."
+			}
+		]
+	},
+	{
+		"id": "D101",
+		"title_ar": "الرفوف",
+		"title_en": "The shelves",
+		"scene_ar": "بعد شهر. يتصل المستأجر بالمالك بشأن الرفوف وبعض الإصلاحات الصغيرة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Hello Samir. Is the flat working out?",
+				"ar": "مرحبًا سامر. هل الشقة مناسبة؟"
+			},
+			{
+				"who": "B",
+				"en": "Mostly, yes. The residents are friendly and the suburb is quiet.",
+				"ar": "في الغالب، نعم. السكّان ودودون والضاحية هادئة."
+			},
+			{
+				"who": "A",
+				"en": "Good. You wanted to ask about the shelves.",
+				"ar": "جيد. أردت السؤال عن الرفوف."
+			},
+			{
+				"who": "B",
+				"en": "I did. I want to put up two shelves in the hall, above the cupboard.",
+				"ar": "نعم. أريد تثبيت رفّين في المدخل فوق الخزانة."
+			},
+			{
+				"who": "A",
+				"en": "That wall is solid, so it will hold. Send me a photo of the place first.",
+				"ar": "ذلك الحائط صلب، فسيتحمّل. أرسل لي صورة للمكان أولًا."
+			},
+			{
+				"who": "B",
+				"en": "I will. There is also a small leak under the kitchen tap.",
+				"ar": "سأفعل. وهناك تسرّب صغير تحت صنبور المطبخ."
+			},
+			{
+				"who": "A",
+				"en": "Is it the tap or the pipe? The boiler is guaranteed, but the tap is older.",
+				"ar": "هل هو الصنبور أم الأنبوب؟ السخّان مضمون، لكن الصنبور أقدم."
+			},
+			{
+				"who": "B",
+				"en": "The tap, I think. The drain is fine.",
+				"ar": "الصنبور، أظن. المصرف سليم."
+			},
+			{
+				"who": "A",
+				"en": "I will send a plumber. It is a small job, not extensive work.",
+				"ar": "سأرسل سبّاكًا. العمل صغير وليس ترميمًا واسعًا."
+			},
+			{
+				"who": "B",
+				"en": "Thank you. One more thing: the restriction on pets. Does it cover a small cat?",
+				"ar": "شكرًا. شيء آخر: القيد على الحيوانات. هل يشمل قطة صغيرة؟"
+			},
+			{
+				"who": "A",
+				"en": "It does, I am afraid. The building decided that years ago.",
+				"ar": "نعم، للأسف. قرّر المبنى ذلك قبل سنوات."
+			},
+			{
+				"who": "B",
+				"en": "Understood. I will not submit a request then.",
+				"ar": "مفهوم. لن أقدّم طلبًا إذن."
+			},
+			{
+				"who": "A",
+				"en": "Sorry. Anything else in the flat that concerns you?",
+				"ar": "آسف. هل هناك شيء آخر في الشقة يقلقك؟"
+			},
+			{
+				"who": "B",
+				"en": "The microwave that was left behind works, but the door is loose.",
+				"ar": "الميكروويف المتروك يعمل، لكن بابه مرتخٍ."
+			},
+			{
+				"who": "A",
+				"en": "Leave it and I will replace it. I would rather not have a repair I cannot guarantee.",
+				"ar": "اتركه وسأستبدله. أفضّل ألّا أقوم بترميم لا أستطيع ضمانه."
+			},
+			{
+				"who": "B",
+				"en": "That is generous. The heating is adequate and the overall condition is still good after a month of living here.",
+				"ar": "هذا كرم منك. التدفئة كافية والحالة الإجمالية لا تزال جيدة بعد شهر من السكن."
+			},
+			{
+				"who": "A",
+				"en": "I am glad. If you decide to move out early, tell me two months before.",
+				"ar": "يسعدني ذلك. إن قرّرت الخروج مبكرًا، فأخبرني قبل شهرين."
+			},
+			{
+				"who": "B",
+				"en": "I will. I am not planning to leave. My belongings are barely unpacked.",
+				"ar": "سأفعل. لا أخطّط للرحيل. أغراضي لم تُفرّغ بعد."
+			},
+			{
+				"who": "A",
+				"en": "Then we are both happy. Send the photo tonight and I will book the plumber.",
+				"ar": "إذن كلانا راضٍ. أرسل الصورة الليلة وسأحجز السبّاك."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u2.ts
+var B2U2_AR = {
+	"B2U2-1": "ساكن",
+	"B2U2-2": "ضاحية",
+	"B2U2-3": "محيط المكان",
+	"B2U2-4": "في السابق",
+	"B2U2-5": "في الأصل",
+	"B2U2-6": "يحوّل استخدام المكان",
+	"B2U2-7": "يتضمّن",
+	"B2U2-8": "خالٍ وجاهز للسكن",
+	"B2U2-9": "إجمالي",
+	"B2U2-10": "فعلي",
+	"B2U2-11": "واسع النطاق",
+	"B2U2-12": "يرصد أثرًا خفيًا",
+	"B2U2-13": "سقف",
+	"B2U2-14": "شق",
+	"B2U2-15": "بقعة",
+	"B2U2-16": "يخدش",
+	"B2U2-17": "خدمة تُوصَّل إلى المنزل مثل الماء والكهرباء",
+	"B2U2-18": "إنترنت عريض النطاق",
+	"B2U2-19": "مصرف",
+	"B2U2-20": "ينفذ إلى",
+	"B2U2-21": "عقد إيجار",
+	"B2U2-22": "كافٍ",
+	"B2U2-23": "طويل الأمد",
+	"B2U2-24": "قيد",
+	"B2U2-25": "تزكية",
+	"B2U2-26": "يتعلّق بـ",
+	"B2U2-27": "يسحب عرضًا أو طلبًا",
+	"B2U2-28": "يسلّم مستندًا إلى الجهة",
+	"B2U2-29": "الأشياء الشخصية",
+	"B2U2-30": "أوراق رسمية",
+	"B2U2-31": "ميكروويف",
+	"B2U2-32": "يتعهّد بالإصلاح",
+	"B2U2-33": "إضافةً إلى ذلك",
+	"B2U2-34": "ينتقل للسكن في مكان جديد",
+	"B2U2-35": "يتجوّل سيرًا في المكان",
+	"B2U2-36": "يثبّت شيئًا على الحائط"
+};
+// src/data/b2u3.ts
+var B2U3 = [
+	{
+		"id": "B2U3-1",
+		"unit": "B2U3",
+		"en": "split",
+		"pos": "فعل",
+		"sense": "share a cost or a task between people",
+		"ex_en": "We split the electricity bill three ways at the end of each month.",
+		"ex_ar": "نقسّم فاتورة الكهرباء ثلاثة أقسام آخر كل شهر.",
+		"section": "B2U3S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-2",
+		"unit": "B2U3",
+		"en": "expectation",
+		"pos": "اسم",
+		"sense": "what you believe another person should do",
+		"ex_en": "We wrote our expectations about cleaning on a sheet on the fridge.",
+		"ex_ar": "كتبنا توقّعاتنا عن التنظيف على ورقة على الثلاجة.",
+		"section": "B2U3S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-3",
+		"unit": "B2U3",
+		"en": "willing",
+		"pos": "صفة",
+		"sense": "ready to do something if it is asked of you",
+		"ex_en": "Is everyone willing to take one weekend a month?",
+		"ex_ar": "هل الجميع مستعد لأخذ عطلة نهاية أسبوع واحدة في الشهر؟",
+		"section": "B2U3S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-4",
+		"unit": "B2U3",
+		"en": "dispute",
+		"pos": "اسم",
+		"sense": "a disagreement that has not been settled",
+		"ex_en": "A small dispute about the bathroom turned into two days of silence.",
+		"ex_ar": "خلاف صغير على الحمام تحوّل إلى يومين من الصمت.",
+		"section": "B2U3S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-5",
+		"unit": "B2U3",
+		"en": "division",
+		"pos": "اسم",
+		"sense": "the way work or money is shared out between people",
+		"ex_en": "The division of the chores was never discussed, so nobody did them.",
+		"ex_ar": "توزيع المهام لم يُناقش قط، فلم يفعلها أحد.",
+		"section": "B2U3S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-6",
+		"unit": "B2U3",
+		"en": "laptop",
+		"pos": "اسم",
+		"sense": "a small computer you carry with you",
+		"ex_en": "His laptop sits on the kitchen table all week.",
+		"ex_ar": "حاسوبه على طاولة المطبخ طوال الأسبوع.",
+		"section": "B2U3S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-7",
+		"unit": "B2U3",
+		"en": "flexibility",
+		"pos": "اسم",
+		"sense": "willingness to change a plan when it helps someone",
+		"ex_en": "There is some flexibility about which night you cook.",
+		"ex_ar": "هناك استعداد لتغيير الليلة التي تطبخ فيها.",
+		"section": "B2U3S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-8",
+		"unit": "B2U3",
+		"en": "mature",
+		"pos": "صفة",
+		"sense": "behaving in a sensible adult way in a difficult moment",
+		"ex_en": "The mature thing is to say it before you are angry.",
+		"ex_ar": "التصرّف الناضج هو أن تقولها قبل أن تغضب.",
+		"section": "B2U3S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-9",
+		"unit": "B2U3",
+		"en": "alternate",
+		"pos": "فعل",
+		"sense": "take turns, one after the other",
+		"ex_en": "We alternate the cleaning week by week.",
+		"ex_ar": "نتبادل التنظيف أسبوعًا بأسبوع.",
+		"section": "B2U3S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-10",
+		"unit": "B2U3",
+		"en": "reluctant",
+		"pos": "صفة",
+		"sense": "not wanting to do something, so you delay it",
+		"ex_en": "He was reluctant to bring up the dishes a third time.",
+		"ex_ar": "كان غير راغب في إثارة موضوع الأطباق مرة ثالثة.",
+		"section": "B2U3S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-11",
+		"unit": "B2U3",
+		"en": "shift",
+		"pos": "اسم",
+		"sense": "a period of work, often at night",
+		"ex_en": "She works night shifts, so she sleeps in the afternoon.",
+		"ex_ar": "تعمل في فترة ليلية، فتنام بعد الظهر.",
+		"section": "B2U3S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-12",
+		"unit": "B2U3",
+		"en": "tolerate",
+		"pos": "فعل",
+		"sense": "accept something you do not like without complaining",
+		"ex_en": "I can tolerate noise until eleven, not after midnight.",
+		"ex_ar": "أستطيع أن أتقبّل الضجيج حتى الحادية عشرة، لا بعد منتصف الليل.",
+		"section": "B2U3S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-13",
+		"unit": "B2U3",
+		"en": "nightmare",
+		"pos": "اسم",
+		"sense": "a situation that is very unpleasant to deal with",
+		"ex_en": "The first month was a nightmare until we wrote the rules down.",
+		"ex_ar": "كان الشهر الأول كابوسًا حتى كتبنا القواعد على ورقة.",
+		"section": "B2U3S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-14",
+		"unit": "B2U3",
+		"en": "insult",
+		"pos": "اسم",
+		"sense": "a rude remark that hurts the person it is about",
+		"ex_en": "A note on the fridge felt like an insult.",
+		"ex_ar": "ملاحظة على الثلاجة شعرتُ أنها إهانة.",
+		"section": "B2U3S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-15",
+		"unit": "B2U3",
+		"en": "offend",
+		"pos": "فعل",
+		"sense": "make someone feel hurt or angry",
+		"ex_en": "I did not mean to offend him by moving his things.",
+		"ex_ar": "لم أقصد أن أجرح شعوره حين نقلتُ أشياءه.",
+		"section": "B2U3S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-16",
+		"unit": "B2U3",
+		"en": "unacceptable",
+		"pos": "صفة",
+		"sense": "too bad to be allowed or accepted",
+		"ex_en": "Leaving the front door open at night is unacceptable.",
+		"ex_ar": "ترك الباب الأمامي مفتوحًا ليلًا غير مقبول.",
+		"section": "B2U3S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-17",
+		"unit": "B2U3",
+		"en": "commute",
+		"pos": "فعل",
+		"sense": "travel regularly between home and work",
+		"ex_en": "I commute an hour each way, so I am out of the flat by seven.",
+		"ex_ar": "أتنقّل ساعة في كل اتجاه، فأخرج من الشقة قبل السابعة.",
+		"section": "B2U3S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-18",
+		"unit": "B2U3",
+		"en": "resolution",
+		"pos": "اسم",
+		"sense": "a decision that ends a disagreement",
+		"ex_en": "We reached a resolution without a quarrel.",
+		"ex_ar": "وصلنا إلى قرار يُنهي الخلاف دون مشاجرة.",
+		"section": "B2U3S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-19",
+		"unit": "B2U3",
+		"en": "seldom",
+		"pos": "ظرف",
+		"sense": "almost never",
+		"ex_en": "He seldom washes up after himself.",
+		"ex_ar": "قلّما يغسل أطباقه بعده.",
+		"section": "B2U3S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-20",
+		"unit": "B2U3",
+		"en": "unwilling",
+		"pos": "صفة",
+		"sense": "not ready to do something, even when asked",
+		"ex_en": "He is unwilling to change his hours, so we changed ours.",
+		"ex_ar": "هو غير مستعد لتغيير ساعاته، فغيّرنا ساعاتنا.",
+		"section": "B2U3S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-21",
+		"unit": "B2U3",
+		"en": "compromise",
+		"pos": "فعل",
+		"sense": "each side gives up a little to reach an agreement",
+		"ex_en": "We compromised on two nights each.",
+		"ex_ar": "تنازل كل منا قليلًا واتفقنا على ليلتين لكل واحد.",
+		"section": "B2U3S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-22",
+		"unit": "B2U3",
+		"en": "frankly",
+		"pos": "ظرف",
+		"sense": "honestly, even when it is uncomfortable",
+		"ex_en": "Frankly, the kitchen was left in a state again.",
+		"ex_ar": "بصراحة، المطبخ تُرك في حالة سيئة مرة أخرى.",
+		"section": "B2U3S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-23",
+		"unit": "B2U3",
+		"en": "abruptly",
+		"pos": "ظرف",
+		"sense": "suddenly, with no warning",
+		"ex_en": "He moved out abruptly in the middle of the month.",
+		"ex_ar": "انتقل فجأة في منتصف الشهر.",
+		"section": "B2U3S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-24",
+		"unit": "B2U3",
+		"en": "distraction",
+		"pos": "اسم",
+		"sense": "something that pulls your attention away",
+		"ex_en": "The television is a distraction when I study at the kitchen table.",
+		"ex_ar": "التلفاز تشتيت عندما أدرس على طاولة المطبخ.",
+		"section": "B2U3S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-25",
+		"unit": "B2U3",
+		"en": "gently",
+		"pos": "ظرف",
+		"sense": "in a calm and kind way",
+		"ex_en": "Say it gently the first time, or he will hear it as an attack.",
+		"ex_ar": "قلها بلطف في المرة الأولى، وإلا سمعها هجومًا.",
+		"section": "B2U3S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-26",
+		"unit": "B2U3",
+		"en": "generosity",
+		"pos": "اسم",
+		"sense": "giving more than people expect",
+		"ex_en": "His generosity with food made the flat friendly from the start.",
+		"ex_ar": "عطاؤه في الطعام جعل الشقة ودودة من البداية.",
+		"section": "B2U3S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-27",
+		"unit": "B2U3",
+		"en": "thoughtful",
+		"pos": "صفة",
+		"sense": "thinking about what other people need",
+		"ex_en": "A thoughtful housemate warns you before guests arrive.",
+		"ex_ar": "الزميل المراعي لمشاعر الآخرين يخبرك قبل وصول الضيوف.",
+		"section": "B2U3S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-28",
+		"unit": "B2U3",
+		"en": "overtime",
+		"pos": "اسم",
+		"sense": "extra hours worked beyond the normal day",
+		"ex_en": "Overtime pays well, but it leaves no evening for the flat.",
+		"ex_ar": "ساعات العمل الإضافية تُدفع جيدًا، لكنها لا تترك مساءً للشقة.",
+		"section": "B2U3S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-29",
+		"unit": "B2U3",
+		"en": "quarrel",
+		"pos": "اسم",
+		"sense": "an angry argument between people who know each other",
+		"ex_en": "A quarrel about the bin lasted three days.",
+		"ex_ar": "مشاجرة على سلة القمامة استمرت ثلاثة أيام.",
+		"section": "B2U3S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-30",
+		"unit": "B2U3",
+		"en": "interruption",
+		"pos": "اسم",
+		"sense": "something that stops you while you are speaking or working",
+		"ex_en": "Constant interruptions made it hard to finish my essay.",
+		"ex_ar": "المقاطعات المستمرة جعلت إنهاء مقالي صعبًا.",
+		"section": "B2U3S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-31",
+		"unit": "B2U3",
+		"en": "neat",
+		"pos": "صفة",
+		"sense": "tidy and in order",
+		"ex_en": "The flat stays neat when everyone does ten minutes a day.",
+		"ex_ar": "تبقى الشقة خالية من الفوضى عندما يفعل الجميع عشر دقائق يوميًا.",
+		"section": "B2U3S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-32",
+		"unit": "B2U3",
+		"en": "unreasonable",
+		"pos": "صفة",
+		"sense": "not fair or sensible to expect",
+		"ex_en": "It is unreasonable to expect silence all day in a shared flat.",
+		"ex_ar": "من غير المعقول أن نتوقع الهدوء طوال اليوم في شقة مشتركة.",
+		"section": "B2U3S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-33",
+		"unit": "B2U3",
+		"en": "fit in",
+		"pos": "فعل مركب",
+		"sense": "feel accepted and comfortable with a group",
+		"ex_en": "It took me a month to fit in with the other two.",
+		"ex_ar": "احتاج شهرًا لأن أندمج مع الآخرين.",
+		"section": "B2U3S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-34",
+		"unit": "B2U3",
+		"en": "hang out",
+		"pos": "فعل مركب",
+		"sense": "spend time with people in a relaxed way, without a plan",
+		"ex_en": "We hang out in the kitchen most evenings.",
+		"ex_ar": "نمضي وقتًا مرتاحًا في المطبخ معظم الأمسيات.",
+		"section": "B2U3S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U3-35",
+		"unit": "B2U3",
+		"en": "fall out",
+		"pos": "فعل مركب",
+		"sense": "stop being friendly with someone after an argument",
+		"ex_en": "We fall out over the cleaning rota about once a month.",
+		"ex_ar": "نتخاصم على جدول التنظيف مرة في الشهر تقريبًا.",
+		"section": "B2U3S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U3_PATTERNS = [{
+	"id": "B2U3-P1",
+	"unit": "B2U3",
+	"frame": "drop in (on + person)",
+	"title_ar": "المرور على أحدهم من دون موعد",
+	"en": "My sister dropped in on Sunday with some bread.",
+	"ar": "مرّت أختي يوم الأحد بزيارة قصيرة ومعها خبز.",
+	"when_ar": "نستخدم drop in لزيارة قصيرة لم نرتبها مسبقًا. والشخص الذي نزوره يأتي بعد on. وهي ودودة وغير رسمية، وليست stay التي تعني النوم عندهم ليلة أو أكثر.",
+	"examples": [
+		{
+			"en": "My sister dropped in on Sunday with some bread.",
+			"ok": true
+		},
+		{
+			"en": "Drop in on us if you are passing, but send a message first.",
+			"ok": true
+		},
+		{
+			"en": "He dropped in for ten minutes and left before dinner.",
+			"ok": true
+		},
+		{
+			"en": "Drop on in me if you are passing.",
+			"ok": false,
+			"why_ar": "الصواب drop in on me وليس drop on in me"
+		},
+		{
+			"en": "He dropped in me for ten minutes.",
+			"ok": false,
+			"why_ar": "بعد drop in يأتي on قبل الشخص"
+		}
+	]
+}];
+var B2U3_UNIT = {
+	"id": "B2U3",
+	"level": "B2",
+	"title_ar": "الحياة مع زملاء السكن",
+	"title_en": "Living with housemates",
+	"goal_ar": "تتفق على توقّعات واضحة مع من تسكن معهم، وتطرح المشكلة مبكرًا بلطف، وتصل إلى حدّ يقبله الجميع.",
+	"vocab_ids": [
+		"B2U3-1",
+		"B2U3-2",
+		"B2U3-3",
+		"B2U3-4",
+		"B2U3-5",
+		"B2U3-6",
+		"B2U3-7",
+		"B2U3-8",
+		"B2U3-9",
+		"B2U3-10",
+		"B2U3-11",
+		"B2U3-12",
+		"B2U3-13",
+		"B2U3-14",
+		"B2U3-15",
+		"B2U3-16",
+		"B2U3-17",
+		"B2U3-18",
+		"B2U3-19",
+		"B2U3-20",
+		"B2U3-21",
+		"B2U3-22",
+		"B2U3-23",
+		"B2U3-24",
+		"B2U3-25",
+		"B2U3-26",
+		"B2U3-27",
+		"B2U3-28",
+		"B2U3-29",
+		"B2U3-30",
+		"B2U3-31",
+		"B2U3-32",
+		"B2U3-33",
+		"B2U3-34",
+		"B2U3-35"
+	],
+	"sections": [
+		{
+			"id": "B2U3S1",
+			"title_ar": "نتفق على التوقعات",
+			"vocab_ids": [
+				"B2U3-1",
+				"B2U3-2",
+				"B2U3-3",
+				"B2U3-4",
+				"B2U3-5",
+				"B2U3-6",
+				"B2U3-7"
+			]
+		},
+		{
+			"id": "B2U3S2",
+			"title_ar": "نوزّع المهام",
+			"vocab_ids": [
+				"B2U3-8",
+				"B2U3-9",
+				"B2U3-10",
+				"B2U3-11",
+				"B2U3-12",
+				"B2U3-13",
+				"B2U3-14"
+			]
+		},
+		{
+			"id": "B2U3S3",
+			"title_ar": "نتحمّل ونتجاوز",
+			"vocab_ids": [
+				"B2U3-15",
+				"B2U3-16",
+				"B2U3-17",
+				"B2U3-18",
+				"B2U3-19",
+				"B2U3-20",
+				"B2U3-21"
+			]
+		},
+		{
+			"id": "B2U3S4",
+			"title_ar": "نطرح المشكلة بلطف",
+			"vocab_ids": [
+				"B2U3-22",
+				"B2U3-23",
+				"B2U3-24",
+				"B2U3-25",
+				"B2U3-26",
+				"B2U3-27",
+				"B2U3-28"
+			]
+		},
+		{
+			"id": "B2U3S5",
+			"title_ar": "نعيش معًا",
+			"vocab_ids": [
+				"B2U3-29",
+				"B2U3-30",
+				"B2U3-31",
+				"B2U3-32",
+				"B2U3-33",
+				"B2U3-34",
+				"B2U3-35"
+			]
+		}
+	]
+};
+// src/data/b2u3grammar.ts
+var B2U3_GRAMMAR = [{
+	"id": "B2G3",
+	"unit": "B2U3",
+	"level": "B2",
+	"order": 100,
+	"guide_before_practice": true,
+	"title_ar": "كلٌّ يفعل الشيء نفسه للآخر",
+	"title_en": "each other and one another",
+	"rule_ar": "عندما يفعل شخصان الشيء نفسه لبعضهما نستخدم each other، وعندما يكونون أكثر من اثنين نستخدم one another، ولا نستخدم themselves لهذا المعنى لأنها تعني أن كل واحد فعل الشيء لنفسه.",
+	"forms": [
+		{
+			"label": "شخصان",
+			"example": "We text each other before we bring guests."
+		},
+		{
+			"label": "أكثر من اثنين",
+			"example": "The three of them borrow one another's things without asking."
+		},
+		{
+			"label": "الفرق عن themselves",
+			"example": "They blamed themselves for the mess, not each other."
+		}
+	],
+	"examples": [
+		"We text each other before we bring guests.",
+		"The three of them borrow one another's things without asking.",
+		"They blamed themselves for the mess, not each other."
+	],
+	"example": "We text each other before we bring guests. / The three of them borrow one another's things without asking. / They blamed themselves for the mess, not each other.",
+	"common_mistake_ar": "الخطأ|\nWe text themselves before we bring guests.\nالصواب|\nWe text each other before we bring guests.\n",
+	"words_used": ["B2U3-1"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence is correct when two people do the same thing to one another?",
+		"options": [
+			"We text themselves before we bring guests.",
+			"We text each other before we bring guests.",
+			"We text each other's before we bring guests.",
+			"We text one another's before we bring guests."
+		],
+		"answer": 1,
+		"why": "Two people, reciprocal action, and the pronoun stands alone: each other."
+	}, {
+		"kind": "choice",
+		"q": "“The three of them borrow one another's things.” What does this mean?",
+		"options": [
+			"Each of the three borrows things from the others.",
+			"They borrow things only from themselves.",
+			"Only two of the three borrow things.",
+			"They never borrow anything from anyone."
+		],
+		"answer": 0,
+		"why": "One another with three people means each borrows from the others."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u3dialogues.ts
+var B2U3_DIALOGUES = [
+	{
+		"id": "D102",
+		"title_ar": "المطبخ",
+		"title_en": "The kitchen",
+		"scene_ar": "يجلس ثلاثة زملاء سكن بعد أسبوع من علب الطعام الجاهز. رنا تريد جدولًا، ويوسف يريد كلامًا أقل، ودينا تريد عدلًا.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Before anyone leaves, can we settle the kitchen? Frankly, it was a nightmare this week.",
+				"ar": "قبل أن يخرج أحد، هل نرتّب أمر المطبخ؟ بصراحة، كان كابوسًا هذا الأسبوع."
+			},
+			{
+				"who": "B",
+				"en": "I know. I came back from a night shift and there was nothing clean.",
+				"ar": "أعرف. عدت من وردية ليلية ولم يكن هناك شيء نظيف."
+			},
+			{
+				"who": "C",
+				"en": "My laptop was on the table for two days, so some of that is mine.",
+				"ar": "كان حاسوبي على الطاولة يومين، فجزء من ذلك خطئي."
+			},
+			{
+				"who": "A",
+				"en": "I am not looking for an apology. I want an expectation we all accept.",
+				"ar": "لا أبحث عن اعتذار. أريد توقّعًا نقبله جميعًا."
+			},
+			{
+				"who": "B",
+				"en": "Then say it plainly, because a note on the fridge felt like an insult.",
+				"ar": "قلها بوضوح إذن، فملاحظة على الثلاجة شعرت أنها إهانة."
+			},
+			{
+				"who": "A",
+				"en": "That was not my intention, and I am sorry it came across that way.",
+				"ar": "لم يكن ذلك قصدي، وأنا آسفة لأنها وصلت هكذا."
+			},
+			{
+				"who": "C",
+				"en": "The division of the chores was never discussed, so nobody did them.",
+				"ar": "توزيع المهام لم يُناقش قط، فلم يفعلها أحد."
+			},
+			{
+				"who": "B",
+				"en": "I am willing to cook, but I am unwilling to clean the bathroom every week.",
+				"ar": "أنا مستعد للطبخ، لكنني غير مستعد لتنظيف الحمام كل أسبوع."
+			},
+			{
+				"who": "A",
+				"en": "Nobody is asking that. What if we alternate: one cooks, one cleans, one rests?",
+				"ar": "لا أحد يطلب ذلك. ما رأيكم أن نتبادل: واحد يطبخ، وواحد ينظّف، وواحد يرتاح؟"
+			},
+			{
+				"who": "C",
+				"en": "That works if we shift it every Sunday. I seldom have evenings free otherwise.",
+				"ar": "هذا يناسبني إن غيّرناها كل أحد. نادرًا ما تكون أمسياتي فارغة لولا ذلك."
+			},
+			{
+				"who": "B",
+				"en": "Sunday is fine. I do overtime on Mondays, so I cannot start a meal then.",
+				"ar": "الأحد مناسب. أعمل ساعات إضافية الاثنين، فلا أستطيع بدء طبخ حينها."
+			},
+			{
+				"who": "A",
+				"en": "Then Monday is mine. There is flexibility on the night, as long as it is agreed.",
+				"ar": "إذن الاثنين لي. هناك مرونة في الليلة، ما دام الأمر متفقًا عليه."
+			},
+			{
+				"who": "C",
+				"en": "Can we also agree a limit on noise? I can tolerate music until eleven.",
+				"ar": "هل نتفق أيضًا على حدّ للصوت؟ أستطيع تحمّل الموسيقى حتى الحادية عشرة."
+			},
+			{
+				"who": "B",
+				"en": "Eleven is fine by me. After that, headphones.",
+				"ar": "الحادية عشرة مناسبة لي. بعدها سماعات."
+			},
+			{
+				"who": "A",
+				"en": "Good. That is a compromise I can live with, and it took ten minutes.",
+				"ar": "جيد. هذا حل وسط أستطيع التعايش معه، ولم يستغرق عشر دقائق."
+			},
+			{
+				"who": "C",
+				"en": "One more thing. When friends drop in, they should not stay in the kitchen all evening.",
+				"ar": "شيء آخر. عندما يمرّ الأصدقاء، لا ينبغي أن يبقوا في المطبخ طوال المساء."
+			},
+			{
+				"who": "B",
+				"en": "Agreed. A thoughtful guest goes home before midnight.",
+				"ar": "موافق. الضيف المراعي لحاجات الآخرين يعود قبل منتصف الليل."
+			},
+			{
+				"who": "A",
+				"en": "And if someone is unhappy, they say it gently the first time, not after a month.",
+				"ar": "وإن كان أحد غير راضٍ، فليقله بلطف أول مرة، لا بعد شهر."
+			},
+			{
+				"who": "B",
+				"en": "That is the mature part. I am reluctant to bring things up, which is my problem.",
+				"ar": "هذا هو الجزء الناضج. أنا متردّد في طرح الأمور، وهذه مشكلتي."
+			},
+			{
+				"who": "C",
+				"en": "Then we all agree to be a little more direct and a little less offended.",
+				"ar": "إذن نتفق جميعًا على أن نكون أكثر مباشرة وأقل انفعالًا."
+			},
+			{
+				"who": "A",
+				"en": "I will write it on a sheet and put it up tonight. No quarrel needed.",
+				"ar": "سأكتبه على ورقة وأعلّقها الليلة. لا حاجة إلى مشاجرة."
+			},
+			{
+				"who": "C",
+				"en": "And whoever cooks tomorrow, please leave the sink neat.",
+				"ar": "ومن يطبخ غدًا، فليترك الحوض مرتّبًا."
+			}
+		]
+	},
+	{
+		"id": "D103",
+		"title_ar": "الصوت",
+		"title_en": "The sound",
+		"scene_ar": "في وقت متأخر من مساء الثلاثاء، تطرق دينا باب يوسف. لا تريد شجارًا، وهو لا يريد موعظة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Sorry to knock so late. Is the television still on?",
+				"ar": "آسفة على الطرق المتأخر. هل التلفاز لا يزال يعمل؟"
+			},
+			{
+				"who": "B",
+				"en": "It is. I did not realise it carried through the wall.",
+				"ar": "نعم. لم أدرك أن الصوت يصل عبر الحائط."
+			},
+			{
+				"who": "A",
+				"en": "It does, and I start at seven tomorrow. It is a distraction I cannot sleep through.",
+				"ar": "يصل، وأنا أبدأ في السابعة غدًا. إنه تشتيت لا أستطيع النوم معه."
+			},
+			{
+				"who": "B",
+				"en": "I will turn it down now. I am not unwilling to change it.",
+				"ar": "سأخفضه الآن. أنا لست غير مستعد لتغييره."
+			},
+			{
+				"who": "A",
+				"en": "Thank you. I did not want to offend you by knocking.",
+				"ar": "شكرًا. لم أرد أن أجرح شعورك بالطرق."
+			},
+			{
+				"who": "B",
+				"en": "You did not. I would rather hear it from you than find another note.",
+				"ar": "لم تجرحيني. أفضّل أن أسمعه منك على أن أجد ملاحظة أخرى."
+			},
+			{
+				"who": "A",
+				"en": "The last note caused a quarrel between the other two, and it lasted three days.",
+				"ar": "الملاحظة السابقة سبّبت مشاجرة بين الآخرين، واستمرت ثلاثة أيام."
+			},
+			{
+				"who": "B",
+				"en": "I remember. A dispute over a bin, of all things.",
+				"ar": "أتذكر. خلاف على سلة قمامة، من بين كل الأشياء."
+			},
+			{
+				"who": "A",
+				"en": "So let us do it differently. Can we say eleven on weekdays and one at weekends?",
+				"ar": "فلنفعلها بطريقة مختلفة. هل نتفق على الحادية عشرة في أيام العمل والواحدة في نهاية الأسبوع؟"
+			},
+			{
+				"who": "B",
+				"en": "That is reasonable, and it is not an unreasonable request.",
+				"ar": "هذا معقول، وليس طلبًا غير معقول."
+			},
+			{
+				"who": "A",
+				"en": "I know my shifts make it awkward. When I work late, I am the noisy one.",
+				"ar": "أعرف أن وردياتي تجعل الأمر محرجًا. عندما أعمل متأخرًا، أكون أنا مصدر الصوت."
+			},
+			{
+				"who": "B",
+				"en": "Then we alternate the rule as well: whoever works late, keeps it quiet the next morning.",
+				"ar": "إذن نتبادل القاعدة أيضًا: من يعمل متأخرًا يحافظ على الهدوء في الصباح التالي."
+			},
+			{
+				"who": "A",
+				"en": "Agreed. And I will not knock after midnight again.",
+				"ar": "موافق. ولن أطرق بعد منتصف الليل مرة أخرى."
+			},
+			{
+				"who": "B",
+				"en": "Knock if it is unacceptable. That is different from a small annoyance.",
+				"ar": "اطرقي إن كان الأمر غير مقبول. هذا يختلف عن إزعاج صغير."
+			},
+			{
+				"who": "A",
+				"en": "Then we have a resolution and no one had to raise their voice.",
+				"ar": "إذن لدينا حل ولم يضطر أحد إلى رفع صوته."
+			},
+			{
+				"who": "B",
+				"en": "We do. Frankly, I expected this conversation to be worse.",
+				"ar": "نعم. بصراحة، توقّعت هذه المحادثة أسوأ."
+			},
+			{
+				"who": "A",
+				"en": "So did I. Interruptions at night are easier to discuss in the morning, though.",
+				"ar": "وأنا أيضًا. لكن المقاطعات ليلًا أسهل في النقاش صباحًا."
+			},
+			{
+				"who": "B",
+				"en": "Next time, message me at seven and I will answer.",
+				"ar": "إذن في المرة القادمة أرسلي لي رسالة في السابعة وسأجيب."
+			},
+			{
+				"who": "A",
+				"en": "I will. And thank you for not taking it as an insult.",
+				"ar": "سأفعل. وشكرًا لأنك لم تأخذها كإهانة."
+			},
+			{
+				"who": "B",
+				"en": "It was not one. Good night, and I will keep it down.",
+				"ar": "لم تكن كذلك. ليلة سعيدة، وسأخفض الصوت."
+			}
+		]
+	},
+	{
+		"id": "D104",
+		"title_ar": "الضيوف",
+		"title_en": "The guests",
+		"scene_ar": "صديقة رنا تنام على الأريكة منذ ست ليالٍ. يوسف يطرح الأمر، ورنا تدافع، ثم يتفقان على موعد.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Can we talk about the sofa? It has been six nights.",
+				"ar": "هل يمكننا التحدث عن الأريكة؟ مضت ست ليالٍ."
+			},
+			{
+				"who": "B",
+				"en": "I know. Her flat is being painted and she has nowhere else.",
+				"ar": "أعرف. شقتها تُدهن ولا مكان آخر لها."
+			},
+			{
+				"who": "A",
+				"en": "I understand, and your generosity has been real. But it changes the flat.",
+				"ar": "أتفهّم، وكرمك كان حقيقيًا. لكنه يغيّر الشقة."
+			},
+			{
+				"who": "B",
+				"en": "Which part is the problem, the bathroom or the noise?",
+				"ar": "أي جزء هو المشكلة، الحمام أم الصوت؟"
+			},
+			{
+				"who": "A",
+				"en": "Both, and the fact that nobody asked me. A guest who drops in is fine. A week is not dropping in.",
+				"ar": "كلاهما، وأن أحدًا لم يسألني. الضيف الذي يمرّ لا مشكلة. أسبوع ليس مرورًا."
+			},
+			{
+				"who": "B",
+				"en": "That is fair. I should have asked instead of telling you after.",
+				"ar": "هذا منصف. كان عليّ أن أسأل بدل أن أخبرك بعدها."
+			},
+			{
+				"who": "A",
+				"en": "I am not unwilling to help. I am unwilling to find out on day six.",
+				"ar": "أنا لست غير مستعد للمساعدة. أنا غير مستعد لأن أعرف في اليوم السادس."
+			},
+			{
+				"who": "B",
+				"en": "So let us set a limit now. What can you tolerate?",
+				"ar": "فلنضع حدًّا الآن. ما الذي تستطيع تحمّله؟"
+			},
+			{
+				"who": "A",
+				"en": "Two more nights, until Thursday, and then she looks for somewhere else.",
+				"ar": "ليلتان أخريان، حتى الخميس، ثم تبحث عن مكان آخر."
+			},
+			{
+				"who": "B",
+				"en": "Thursday is realistic. I will tell her tonight, gently, and I will help her look.",
+				"ar": "الخميس واقعي. سأخبرها الليلة بلطف، وسأساعدها في البحث."
+			},
+			{
+				"who": "A",
+				"en": "Thank you. And next time, a message before the second night, not the sixth.",
+				"ar": "شكرًا. وفي المرة القادمة رسالة قبل الليلة الثانية، لا السادسة."
+			},
+			{
+				"who": "B",
+				"en": "Agreed. I was reluctant to raise it with you because you had been so easy about everything.",
+				"ar": "موافق. كنت متردّدة في طرحه معك لأنك كنت متساهلًا في كل شيء."
+			},
+			{
+				"who": "A",
+				"en": "Being easy is not the same as agreeing. That is the expectation I need.",
+				"ar": "التساهل ليس موافقة. هذا هو التوقّع الذي أحتاجه."
+			},
+			{
+				"who": "B",
+				"en": "Understood. And when my sister drops in next month, one night, is that all right?",
+				"ar": "مفهوم. وعندما تمرّ أختي الشهر القادم، ليلة واحدة، هل هذا مقبول؟"
+			},
+			{
+				"who": "A",
+				"en": "One night is fine, if I know before she arrives.",
+				"ar": "ليلة واحدة لا مشكلة، إن عرفت قبل وصولها."
+			},
+			{
+				"who": "B",
+				"en": "Then we have a rule that works both ways, and we did not fall out over it.",
+				"ar": "إذن لدينا قاعدة تعمل في الاتجاهين، ولم نتخاصم بسببها."
+			},
+			{
+				"who": "A",
+				"en": "We did not, and I am glad. Frankly, I expected a quarrel.",
+				"ar": "لم نتخاصم، وأنا سعيد. بصراحة، توقّعت مشاجرة."
+			},
+			{
+				"who": "B",
+				"en": "So did I. The last time I raised something, it ended abruptly with a door.",
+				"ar": "وأنا أيضًا. آخر مرة طرحت فيها أمرًا، انتهت فجأة بصفير الباب."
+			},
+			{
+				"who": "A",
+				"en": "Not this time. We compromised, and neither of us lost.",
+				"ar": "ليس هذه المرة. توصلنا إلى حل وسط، ولم يخسر أحد منّا."
+			},
+			{
+				"who": "B",
+				"en": "I will text her now. And I will tell Dina before she hears it from the hallway.",
+				"ar": "سأراسلها الآن. وسأخبر دينا قبل أن تسمعها في الممر."
+			},
+			{
+				"who": "A",
+				"en": "Good. A thoughtful flat is a quiet flat.",
+				"ar": "جيد. الشقة المراعية هي الشقة الهادئة."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u3.ts
+var B2U3_AR = {
+	"B2U3-1": "يقسّم المبلغ أو العمل بين طرفين",
+	"B2U3-2": "توقّع",
+	"B2U3-3": "مستعد لفعل شيء إن طُلب منه",
+	"B2U3-4": "خلاف لم يُحلّ بعد",
+	"B2U3-5": "توزيع المهام بين الأشخاص",
+	"B2U3-6": "حاسوب صغير يُحمل معك",
+	"B2U3-7": "استعداد لتغيير الخطط عند الحاجة",
+	"B2U3-8": "ناضج",
+	"B2U3-9": "يتبادل الأدوار واحدًا بعد الآخر",
+	"B2U3-10": "غير راغب في فعل شيء",
+	"B2U3-11": "فترة عمل، وقد تكون ليلية",
+	"B2U3-12": "يتقبّل ما يزعجه",
+	"B2U3-13": "كابوس",
+	"B2U3-14": "إهانة",
+	"B2U3-15": "يجرح شعور أحدهم",
+	"B2U3-16": "غير مقبول",
+	"B2U3-17": "يتنقّل بانتظام بين البيت والعمل",
+	"B2U3-18": "قرار يُنهي خلافًا",
+	"B2U3-19": "قلّما",
+	"B2U3-20": "غير مستعد للقيام بشيء",
+	"B2U3-21": "يتنازل كل طرف قليلًا للوصول إلى اتفاق",
+	"B2U3-22": "بصراحة قد تكون غير مريحة",
+	"B2U3-23": "فجأة ومن دون تحضير",
+	"B2U3-24": "تشتيت للانتباه",
+	"B2U3-25": "بلطف ومن دون حدّة",
+	"B2U3-26": "عطاء أكثر مما يُتوقّع",
+	"B2U3-27": "مراعٍ لمشاعر الآخرين",
+	"B2U3-28": "ساعات عمل إضافية بعد الدوام",
+	"B2U3-29": "مشاجرة بين أشخاص يعرفون بعضهم",
+	"B2U3-30": "مقاطعة",
+	"B2U3-31": "خالٍ من الفوضى",
+	"B2U3-32": "غير معقول ولا منصف",
+	"B2U3-33": "يندمج مع المجموعة",
+	"B2U3-34": "يمضي وقتًا مرتاحًا مع الآخرين",
+	"B2U3-35": "يتخاصم مع من كان صديقًا"
+};
+// src/data/b2u4.ts
+var B2U4 = [
+	{
+		"id": "B2U4-1",
+		"unit": "B2U4",
+		"en": "nursery",
+		"pos": "اسم",
+		"sense": "a school or care setting for very young children",
+		"ex_en": "He started at a nursery two streets away and cried for a week.",
+		"ex_ar": "بدأ في حضانة على بعد شارعين وبكى أسبوعًا.",
+		"section": "B2U4S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-2",
+		"unit": "B2U4",
+		"en": "upbringing",
+		"pos": "اسم",
+		"sense": "the way a family raises a child",
+		"ex_en": "My upbringing was strict about homework and late nights.",
+		"ex_ar": "كانت تنشئتي صارمة في الواجبات والسهر.",
+		"section": "B2U4S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-3",
+		"unit": "B2U4",
+		"en": "discipline",
+		"pos": "اسم",
+		"sense": "the practice of training people to follow rules",
+		"ex_en": "There was discipline at home, but very little shouting.",
+		"ex_ar": "كان هناك انضباط في البيت، لكن صراخًا قليلًا جدًا.",
+		"section": "B2U4S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-4",
+		"unit": "B2U4",
+		"en": "obey",
+		"pos": "فعل",
+		"sense": "do what a rule or a person tells you",
+		"ex_en": "We obeyed the nine o'clock bedtime until I was twelve.",
+		"ex_ar": "أطعنا موعد النوم التاسعة حتى بلغت الثانية عشرة.",
+		"section": "B2U4S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-5",
+		"unit": "B2U4",
+		"en": "secondary",
+		"pos": "صفة",
+		"sense": "relating to school for older children",
+		"ex_en": "I moved to a secondary school across town at eleven.",
+		"ex_ar": "انتقلت إلى مدرسة ثانوية في الطرف الآخر من المدينة في الحادية عشرة.",
+		"section": "B2U4S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-6",
+		"unit": "B2U4",
+		"en": "peer",
+		"pos": "اسم",
+		"sense": "someone of your own age or position",
+		"ex_en": "Peer pressure decided which shoes we wore that year.",
+		"ex_ar": "ضغط النظراء في العمر نفسه قرّر أي حذاء لبسنا ذلك العام.",
+		"section": "B2U4S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-7",
+		"unit": "B2U4",
+		"en": "gang",
+		"pos": "اسم",
+		"sense": "a group of friends who go around together",
+		"ex_en": "Our gang met at the same corner every evening.",
+		"ex_ar": "كانت شلّتنا تلتقي عند الزاوية نفسها كل مساء.",
+		"section": "B2U4S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-8",
+		"unit": "B2U4",
+		"en": "bully",
+		"pos": "فعل",
+		"sense": "frighten or hurt someone weaker than you",
+		"ex_en": "A boy bullied him for a term and nobody told a teacher.",
+		"ex_ar": "تنمّر فتى عليه فصلًا كاملًا ولم يخبر أحد مدرّسًا.",
+		"section": "B2U4S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-9",
+		"unit": "B2U4",
+		"en": "tease",
+		"pos": "فعل",
+		"sense": "laugh at someone in a playful or unkind way",
+		"ex_en": "They teased me about my glasses, and then it stopped.",
+		"ex_ar": "سخروا من نظارتي، ثم توقّفوا.",
+		"section": "B2U4S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-10",
+		"unit": "B2U4",
+		"en": "cheat",
+		"pos": "فعل",
+		"sense": "break a rule to get an advantage",
+		"ex_en": "He cheated once in a test and never tried it again.",
+		"ex_ar": "غشّ مرة في اختبار ولم يحاولها ثانية.",
+		"section": "B2U4S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-11",
+		"unit": "B2U4",
+		"en": "assessment",
+		"pos": "اسم",
+		"sense": "a check of how much someone has learned",
+		"ex_en": "The first assessment decided which class you joined.",
+		"ex_ar": "أول تقييم هو الذي حدّد الصف الذي تلتحق به.",
+		"section": "B2U4S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-12",
+		"unit": "B2U4",
+		"en": "tuition",
+		"pos": "اسم",
+		"sense": "extra teaching that someone pays for",
+		"ex_en": "My parents paid for tuition in maths every Saturday.",
+		"ex_ar": "دفع والداي لدروس خصوصية في الرياضيات كل سبت.",
+		"section": "B2U4S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-13",
+		"unit": "B2U4",
+		"en": "diploma",
+		"pos": "اسم",
+		"sense": "a qualification given at the end of a course",
+		"ex_en": "She left with a diploma and a place at university.",
+		"ex_ar": "تركت المدرسة بدبلوم ومقعد في الجامعة.",
+		"section": "B2U4S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-14",
+		"unit": "B2U4",
+		"en": "mentor",
+		"pos": "اسم",
+		"sense": "an older person who advises and supports you",
+		"ex_en": "A science teacher became my mentor for three years.",
+		"ex_ar": "أصبح مدرّس العلوم مرشدي ثلاث سنوات.",
+		"section": "B2U4S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-15",
+		"unit": "B2U4",
+		"en": "rehearsal",
+		"pos": "اسم",
+		"sense": "a practice session for a performance",
+		"ex_en": "Rehearsals took every Tuesday and Thursday.",
+		"ex_ar": "كانت البروفات كل ثلاثاء وخميس.",
+		"section": "B2U4S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-16",
+		"unit": "B2U4",
+		"en": "trophy",
+		"pos": "اسم",
+		"sense": "a prize object given for winning",
+		"ex_en": "The trophy from that summer is still on my parents' shelf.",
+		"ex_ar": "الكأس من ذلك الصيف لا يزال على رفّ والديّ.",
+		"section": "B2U4S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-17",
+		"unit": "B2U4",
+		"en": "coach",
+		"pos": "فعل",
+		"sense": "train a person or a team",
+		"ex_en": "My father coached the under-twelve team for nothing.",
+		"ex_ar": "كان أبي يدرّب فريق تحت الثانية عشرة بلا مقابل.",
+		"section": "B2U4S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-18",
+		"unit": "B2U4",
+		"en": "semi-final",
+		"pos": "اسم",
+		"sense": "the match before the final",
+		"ex_en": "We lost the semi-final on penalties.",
+		"ex_ar": "خسرنا نصف النهائي بركلات الترجيح.",
+		"section": "B2U4S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-19",
+		"unit": "B2U4",
+		"en": "defeat",
+		"pos": "اسم",
+		"sense": "the act of losing a match or a contest",
+		"ex_en": "That defeat felt like the end of the world at eleven.",
+		"ex_ar": "شعرت بتلك الهزيمة كنهاية العالم في الحادية عشرة.",
+		"section": "B2U4S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-20",
+		"unit": "B2U4",
+		"en": "scar",
+		"pos": "اسم",
+		"sense": "a mark left on the skin after it heals",
+		"ex_en": "I still have a scar from falling off my bike.",
+		"ex_ar": "لا تزال عندي ندبة من سقوطي عن الدرّاجة.",
+		"section": "B2U4S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-21",
+		"unit": "B2U4",
+		"en": "bravery",
+		"pos": "اسم",
+		"sense": "courage in a difficult or frightening moment",
+		"ex_en": "Nobody expected that bravery from the quietest child in the class.",
+		"ex_ar": "لم يتوقّع أحد تلك الشجاعة من أهدأ طفل في الصف.",
+		"section": "B2U4S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-22",
+		"unit": "B2U4",
+		"en": "aspiration",
+		"pos": "اسم",
+		"sense": "a strong hope to achieve something",
+		"ex_en": "My aspiration was to fly, not to teach.",
+		"ex_ar": "كان تطلّعي أن أطير، لا أن أدرّس.",
+		"section": "B2U4S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-23",
+		"unit": "B2U4",
+		"en": "rebellious",
+		"pos": "صفة",
+		"sense": "refusing to obey rules or adults",
+		"ex_en": "At fifteen I was rebellious and dyed my hair.",
+		"ex_ar": "في الخامسة عشرة كنت متمرّدًا وصبغت شعري.",
+		"section": "B2U4S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-24",
+		"unit": "B2U4",
+		"en": "youthful",
+		"pos": "صفة",
+		"sense": "typical of young people, or looking young",
+		"ex_en": "The photo shows a youthful face I hardly recognise.",
+		"ex_ar": "الصورة تُظهر وجهًا شبابيًا بالكاد أتعرّف عليه.",
+		"section": "B2U4S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-25",
+		"unit": "B2U4",
+		"en": "independently",
+		"pos": "ظرف",
+		"sense": "without help from other people",
+		"ex_en": "By nine she was travelling to school independently.",
+		"ex_ar": "في التاسعة كانت تذهب إلى المدرسة باستقلال.",
+		"section": "B2U4S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-26",
+		"unit": "B2U4",
+		"en": "impulse",
+		"pos": "اسم",
+		"sense": "a sudden wish to do something, without planning",
+		"ex_en": "On impulse I signed up for the school play.",
+		"ex_ar": "باندفاع مفاجئ سجّلت في مسرحية المدرسة.",
+		"section": "B2U4S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-27",
+		"unit": "B2U4",
+		"en": "reflective",
+		"pos": "صفة",
+		"sense": "thinking carefully about your own life and past",
+		"ex_en": "The reunion made me reflective about the years in between.",
+		"ex_ar": "جعلني لقاء الأصدقاء متأمّلًا في السنوات بيننا.",
+		"section": "B2U4S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-28",
+		"unit": "B2U4",
+		"en": "ponder",
+		"pos": "فعل",
+		"sense": "think about a choice for a long time",
+		"ex_en": "I pondered the choice for a week and then said no.",
+		"ex_ar": "تأمّلت الخيار أسبوعًا ثم قلت لا.",
+		"section": "B2U4S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-29",
+		"unit": "B2U4",
+		"en": "fictional",
+		"pos": "صفة",
+		"sense": "invented in a story, not real",
+		"ex_en": "My fictional hero was a pilot with no fear.",
+		"ex_ar": "كان بطلي الخيالي طيّارًا بلا خوف.",
+		"section": "B2U4S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-30",
+		"unit": "B2U4",
+		"en": "legend",
+		"pos": "اسم",
+		"sense": "a famous person or story that people remember",
+		"ex_en": "The old goalkeeper was a legend in our town.",
+		"ex_ar": "كان حارس المرمى القديم أسطورة في مدينتنا.",
+		"section": "B2U4S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-31",
+		"unit": "B2U4",
+		"en": "photograph",
+		"pos": "فعل",
+		"sense": "take a picture of something",
+		"ex_en": "We photographed every birthday on the same wall.",
+		"ex_ar": "صوّرنا كل عيد ميلاد على الحائط نفسه.",
+		"section": "B2U4S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-32",
+		"unit": "B2U4",
+		"en": "reward",
+		"pos": "فعل",
+		"sense": "give something good in return for effort",
+		"ex_en": "My parents rewarded good marks with a trip to the sea.",
+		"ex_ar": "كان والداي يكافئانني على الدرجات الجيدة برحلة إلى البحر.",
+		"section": "B2U4S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-33",
+		"unit": "B2U4",
+		"en": "grow up",
+		"pos": "فعل مركب",
+		"sense": "spend your childhood somewhere and become an adult",
+		"ex_en": "I want my children to grow up in a flat like this one.",
+		"ex_ar": "أريد أن يكبر أطفالي في شقة مثل هذه.",
+		"section": "B2U4S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-34",
+		"unit": "B2U4",
+		"en": "believe in",
+		"pos": "فعل مركب",
+		"sense": "be sure that a person or an idea is good and worth supporting",
+		"ex_en": "She believed in me when nobody else did.",
+		"ex_ar": "كانت تؤمن بي حين لم يؤمن أحد.",
+		"section": "B2U4S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U4-35",
+		"unit": "B2U4",
+		"en": "wind up",
+		"pos": "فعل مركب",
+		"sense": "end up in a place or situation you did not plan",
+		"ex_en": "We always wind up in the same class by accident.",
+		"ex_ar": "ينتهي الأمر بنا دائمًا في الصف نفسه بالصدفة.",
+		"section": "B2U4S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U4_PATTERNS = [{
+	"id": "B2U4-P1",
+	"unit": "B2U4",
+	"frame": "look back (on/at + period or event)",
+	"title_ar": "نتذكّر الماضي وننظر إليه",
+	"en": "When I look back on my school years, I remember the noise more than the lessons.",
+	"ar": "عندما أتذكّر سنوات المدرسة، أتذكّر الضجيج أكثر من الدروس.",
+	"when_ar": "نستخدم look back عندما نفكّر في الماضي من موقعنا الآن، ونذكر الفترة بعد on أو at. واصطلاح يجب فصله: never looked back لا تعني أنه لم يتذكّر، بل أنه واصل النجاح بعد تغيير.",
+	"examples": [
+		{
+			"en": "When I look back on my school years, I remember the noise more than the lessons.",
+			"ok": true
+		},
+		{
+			"en": "She looked back at the photo and laughed.",
+			"ok": true
+		},
+		{
+			"en": "He moved to the city at twenty and never looked back.",
+			"ok": true
+		},
+		{
+			"en": "When I look back my school years, I remember the noise.",
+			"ok": false,
+			"why_ar": "بعد look back يأتي on قبل الفترة"
+		},
+		{
+			"en": "She looked back on the photo and laughed.",
+			"ok": false,
+			"why_ar": "الصواب look back at وليس look back on مع الصورة"
+		}
+	]
+}];
+var B2U4_UNIT = {
+	"id": "B2U4",
+	"level": "B2",
+	"title_ar": "الطفولة وتغيّر الخطط",
+	"title_en": "Childhood and changed plans",
+	"goal_ar": "تحكي ما كنت تفعله بانتظام في طفولتك، وما توقّعته حينها، ولماذا لم يحدث المستقبل الذي تصوّرته.",
+	"vocab_ids": [
+		"B2U4-1",
+		"B2U4-2",
+		"B2U4-3",
+		"B2U4-4",
+		"B2U4-5",
+		"B2U4-6",
+		"B2U4-7",
+		"B2U4-8",
+		"B2U4-9",
+		"B2U4-10",
+		"B2U4-11",
+		"B2U4-12",
+		"B2U4-13",
+		"B2U4-14",
+		"B2U4-15",
+		"B2U4-16",
+		"B2U4-17",
+		"B2U4-18",
+		"B2U4-19",
+		"B2U4-20",
+		"B2U4-21",
+		"B2U4-22",
+		"B2U4-23",
+		"B2U4-24",
+		"B2U4-25",
+		"B2U4-26",
+		"B2U4-27",
+		"B2U4-28",
+		"B2U4-29",
+		"B2U4-30",
+		"B2U4-31",
+		"B2U4-32",
+		"B2U4-33",
+		"B2U4-34",
+		"B2U4-35"
+	],
+	"sections": [
+		{
+			"id": "B2U4S1",
+			"title_ar": "نتذكّر البيت والمدرسة",
+			"vocab_ids": [
+				"B2U4-1",
+				"B2U4-2",
+				"B2U4-3",
+				"B2U4-4",
+				"B2U4-5",
+				"B2U4-6",
+				"B2U4-7"
+			]
+		},
+		{
+			"id": "B2U4S2",
+			"title_ar": "نتذكّر الضغط والامتحانات",
+			"vocab_ids": [
+				"B2U4-8",
+				"B2U4-9",
+				"B2U4-10",
+				"B2U4-11",
+				"B2U4-12",
+				"B2U4-13",
+				"B2U4-14"
+			]
+		},
+		{
+			"id": "B2U4S3",
+			"title_ar": "نتذكّر الفريق والمسرح",
+			"vocab_ids": [
+				"B2U4-15",
+				"B2U4-16",
+				"B2U4-17",
+				"B2U4-18",
+				"B2U4-19",
+				"B2U4-20",
+				"B2U4-21"
+			]
+		},
+		{
+			"id": "B2U4S4",
+			"title_ar": "نتذكّر الخطط والشباب",
+			"vocab_ids": [
+				"B2U4-22",
+				"B2U4-23",
+				"B2U4-24",
+				"B2U4-25",
+				"B2U4-26",
+				"B2U4-27",
+				"B2U4-28"
+			]
+		},
+		{
+			"id": "B2U4S5",
+			"title_ar": "ننظر إلى ما صرنا إليه",
+			"vocab_ids": [
+				"B2U4-29",
+				"B2U4-30",
+				"B2U4-31",
+				"B2U4-32",
+				"B2U4-33",
+				"B2U4-34",
+				"B2U4-35"
+			]
+		}
+	]
+};
+// src/data/b2u4grammar.ts
+var B2U4_GRAMMAR = [{
+	"id": "B2G4",
+	"unit": "B2U4",
+	"level": "B2",
+	"order": 101,
+	"guide_before_practice": true,
+	"title_ar": "عادة متكرّرة في الماضي",
+	"title_en": "would for repeated past actions",
+	"rule_ar": "نستخدم would + المصدر المجرّد لفعل كان يتكرّر في الماضي، ولا نستخدمها مع الحالات الثابتة مثل السكن أو المعرفة أو الحب؛ تلك تبقى في الماضي البسيط أو مع used to.",
+	"forms": [
+		{
+			"label": "عادة متكرّرة",
+			"example": "Every summer we would walk to the river and stay until dark."
+		},
+		{
+			"label": "تكرار مع شخص",
+			"example": "My grandmother would tell the same story on every birthday."
+		},
+		{
+			"label": "حالة ثابتة: الماضي البسيط",
+			"example": "We lived in a small flat, not: we would live."
+		}
+	],
+	"examples": [
+		"Every summer we would walk to the river and stay until dark.",
+		"My grandmother would tell the same story on every birthday.",
+		"We lived in a small flat, not: we would live."
+	],
+	"example": "Every summer we would walk to the river and stay until dark. / My grandmother would tell the same story on every birthday. / We lived in a small flat, not: we would live.",
+	"common_mistake_ar": "الخطأ|\nWe would live in a small flat near the school.\nالصواب|\nWe lived in a small flat near the school.\n",
+	"words_used": ["B2U4-1"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence uses would correctly for a repeated past action?",
+		"options": [
+			"We would live in a small flat near the school.",
+			"Every summer we would walk to the river and stay until dark.",
+			"I would know the answer then.",
+			"She would have a bike at nine."
+		],
+		"answer": 1,
+		"why": "A repeated action takes would; living and knowing are states, which stay in the past simple."
+	}, {
+		"kind": "choice",
+		"q": "“My grandmother would tell the same story on every birthday.” What does this mean?",
+		"options": [
+			"She told the story once.",
+			"She will tell it again next year.",
+			"She told it repeatedly in the past.",
+			"She refused to tell it."
+		],
+		"answer": 2,
+		"why": "Would here marks a habit repeated many times in the past."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u4dialogues.ts
+var B2U4_DIALOGUES = [
+	{
+		"id": "D105",
+		"title_ar": "الصورة",
+		"title_en": "The photograph",
+		"scene_ar": "أختان تقلبان صندوق صور قديمة في شقة والديهما. دفء وسخرية وحزن خفيف.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Look at this one. You are about six, and your hair is a disaster.",
+				"ar": "انظري إلى هذه. عمرك نحو ست سنوات، وشعرك كارثة."
+			},
+			{
+				"who": "B",
+				"en": "That was the summer we photographed every birthday on the same wall.",
+				"ar": "كان ذلك الصيف الذي صوّرنا فيه كل عيد ميلاد على الحائط نفسه."
+			},
+			{
+				"who": "A",
+				"en": "It was. Every August, Dad would line us up and count to three.",
+				"ar": "صحيح. كل أغسطس كان أبي يصطفّنا ويعدّ إلى ثلاثة."
+			},
+			{
+				"who": "B",
+				"en": "And you would cry because your dress was too tight.",
+				"ar": "وكنتِ تبكين لأن فستانك ضيّق."
+			},
+			{
+				"who": "A",
+				"en": "I would not.",
+				"ar": "لم أكن أفعل ذلك."
+			},
+			{
+				"who": "B",
+				"en": "You would. Then he would reward us with ice cream and all was forgiven.",
+				"ar": "كنتِ تفعلين. ثم كان يكافئنا بالمثلجات فيُغفر كل شيء."
+			},
+			{
+				"who": "A",
+				"en": "That is a youthful face I hardly recognise now.",
+				"ar": "هذا وجه شبابي بالكاد أتعرّف عليه الآن."
+			},
+			{
+				"who": "B",
+				"en": "You still have the same frown. Look, there is the trophy from the school semi-final.",
+				"ar": "لا يزال عبوسك نفسه. انظري، هذه كأس نصف النهائي المدرسي."
+			},
+			{
+				"who": "A",
+				"en": "We lost that semi-final on penalties, and I cried for two days.",
+				"ar": "خسرنا ذلك النصف النهائي بالركلات الترجيحية، وبكيت يومين."
+			},
+			{
+				"who": "B",
+				"en": "That defeat felt like the end of the world at eleven.",
+				"ar": "شعرنا أن تلك الهزيمة نهاية العالم ونحن في الحادية عشرة."
+			},
+			{
+				"who": "A",
+				"en": "Dad coached the under-twelve team that year, which made it worse.",
+				"ar": "كان أبي يدرّب فريق تحت الثانية عشرة ذلك العام، وهذا زاد الأمر سوءًا."
+			},
+			{
+				"who": "B",
+				"en": "He never shouted, though. There was discipline at home, but not about football.",
+				"ar": "لكنه لم يصرخ قط. كان هناك انضباط في البيت، لكن ليس في كرة القدم."
+			},
+			{
+				"who": "A",
+				"en": "He believed in us more than the coach did.",
+				"ar": "كان يؤمن بنا أكثر من المدرّب."
+			},
+			{
+				"who": "B",
+				"en": "He believed in you. You were the one with an aspiration to fly.",
+				"ar": "كان يؤمن بك أنتِ. كنتِ صاحبة الطموح إلى الطيران."
+			},
+			{
+				"who": "A",
+				"en": "And I wound up teaching maths. Nobody plans that.",
+				"ar": "وانتهى بي الأمر أدرّس الرياضيات. لا أحد يخطّط لذلك."
+			},
+			{
+				"who": "B",
+				"en": "On impulse, or after a long ponder?",
+				"ar": "باندفاع مفاجئ أم بعد تأمّل طويل؟"
+			},
+			{
+				"who": "A",
+				"en": "After a long ponder. I pondered it for a year.",
+				"ar": "بعد تأمّل طويل. تأمّلت الأمر سنة كاملة."
+			},
+			{
+				"who": "B",
+				"en": "When I look back on those years, I remember the noise, not the lessons. By nine you were travelling to school independently.",
+				"ar": "عندما أتذكّر تلك السنوات، أتذكّر الضجيج لا الدروس. وفي التاسعة كنتِ تذهبين إلى المدرسة باستقلال."
+			},
+			{
+				"who": "A",
+				"en": "So do I. And I remember being rebellious at fifteen and thinking I was original.",
+				"ar": "وأنا أيضًا. وأتذكّر تمردي في الخامسة عشرة وظنّي أنني مبتكرة."
+			},
+			{
+				"who": "B",
+				"en": "You were not. But you were brave, and that bravery is in this photo too.",
+				"ar": "لم تكوني كذلك. لكنك كنتِ شجاعة، وتلك الشجاعة في هذه الصورة أيضًا."
+			}
+		]
+	},
+	{
+		"id": "D106",
+		"title_ar": "المدرسة",
+		"title_en": "The school",
+		"scene_ar": "تلميذة سابقة تزور مدرستها القديمة في يوم مفتوح وتلتقي المدرّسة التي كانت ترشدها. أدب ورسمية وتأمّل.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I remember the face, but not the year. Help me.",
+				"ar": "أتذكّر الوجه لا السنة. ساعديني."
+			},
+			{
+				"who": "B",
+				"en": "I left twelve years ago. You taught me in the last year of secondary school.",
+				"ar": "تركت المدرسة قبل اثني عشر عامًا. درّستِني في السنة الأخيرة من الثانوية."
+			},
+			{
+				"who": "A",
+				"en": "Now I have it. You sat by the window and never put your hand up.",
+				"ar": "تذكّرت الآن. كنتِ تجلسين قرب النافذة ولا ترفعين يدك أبدًا."
+			},
+			{
+				"who": "B",
+				"en": "I was quiet. My upbringing was strict about speaking to adults, and one boy bullied anyone who answered.",
+				"ar": "كنت هادئة. كانت تنشئتي صارمة في الكلام مع الكبار، وكان فتى يتنمّر على كل من يجيب."
+			},
+			{
+				"who": "A",
+				"en": "You were not quiet in the rehearsals. You were the loudest voice in the hall.",
+				"ar": "لم تكوني هادئة في البروفات. كنتِ أعلى صوت في القاعة."
+			},
+			{
+				"who": "B",
+				"en": "That was the only place I was not afraid of my peers.",
+				"ar": "كان ذلك المكان الوحيد الذي لا أخاف فيه من نظيراتي."
+			},
+			{
+				"who": "A",
+				"en": "I remember one assessment where you wrote four pages and answered a different question.",
+				"ar": "أتذكّر تقييمًا كتبتِ فيه أربع صفحات وأجبتِ عن سؤال آخر."
+			},
+			{
+				"who": "B",
+				"en": "I remember that too. I thought I had failed, and I nearly stopped.",
+				"ar": "أتذكّر ذلك أيضًا. ظننت أنني رسبت، وكدت أتوقّف."
+			},
+			{
+				"who": "A",
+				"en": "Then you came back after the holiday and worked twice as hard. That was bravery of a quiet kind.",
+				"ar": "ثم عدتِ بعد العطلة وعملتِ ضعف ما كنت تعملين. كانت شجاعة من نوع هادئ."
+			},
+			{
+				"who": "B",
+				"en": "You became my mentor that year, whether you meant to or not.",
+				"ar": "أصبحتِ مرشدي ذلك العام، سواء قصدتِ ذلك أم لا."
+			},
+			{
+				"who": "A",
+				"en": "I remember writing to your parents about tuition. They paid for maths lessons every Saturday.",
+				"ar": "أتذكّر أنني كتبت إلى والديك عن الدروس الخصوصية. دفعا لدروس الرياضيات كل سبت."
+			},
+			{
+				"who": "B",
+				"en": "They did. I obeyed for a year and then negotiated.",
+				"ar": "فعلًا. أطعت سنة ثم تفاوضت."
+			},
+			{
+				"who": "A",
+				"en": "And the diploma at the end?",
+				"ar": "والدبلوم في النهاية؟"
+			},
+			{
+				"who": "B",
+				"en": "I got it, plus a place at university. Then I changed direction completely.",
+				"ar": "حصلت عليه، وإلى جانبه مقعد في الجامعة. ثم غيّرت الاتجاه كليًا."
+			},
+			{
+				"who": "A",
+				"en": "Most of them do. What do you do now?",
+				"ar": "معظمهم يفعل ذلك. ماذا تعملين الآن؟"
+			},
+			{
+				"who": "B",
+				"en": "I train teachers. I coach new staff in their first year.",
+				"ar": "أدرّب المدرّسين. أدرّب الموظفين الجدد في عامهم الأول."
+			},
+			{
+				"who": "A",
+				"en": "So the hall was not the last stage, then.",
+				"ar": "إذن لم تكن القاعة آخر خشبة مسرح."
+			},
+			{
+				"who": "B",
+				"en": "No. When I look back at that year, I see a girl who was scared of being teased.",
+				"ar": "لا. عندما أنظر إلى تلك السنة، أرى فتاة كانت تخاف أن يسخر منها أحد."
+			},
+			{
+				"who": "A",
+				"en": "And now?",
+				"ar": "والآن؟"
+			},
+			{
+				"who": "B",
+				"en": "Now I photograph the new teachers on their first day, so they have something to look at in ten years.",
+				"ar": "الآن أصوّر المدرّسين الجدد في يومهم الأول، ليكون لديهم ما ينظرون إليه بعد عشر سنوات."
+			},
+			{
+				"who": "A",
+				"en": "Then you learned the important thing, which is not on any diploma.",
+				"ar": "إذن تعلّمتِ الأمر المهم، وهو ليس على أي دبلوم."
+			}
+		]
+	},
+	{
+		"id": "D107",
+		"title_ar": "اللقاء",
+		"title_en": "The reunion",
+		"scene_ar": "زميلان سابقان يلتقيان مصادفة في محطة بعد ثمانية عشر عامًا. مزاح وارتباك خفيف ومقارنة بين ما حدث وما خطّطا له.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I know that face. You sat behind me in secondary school.",
+				"ar": "أعرف هذا الوجه. كنتِ تجلسين خلفي في الثانوية."
+			},
+			{
+				"who": "B",
+				"en": "And you cheated in the chemistry test and blamed the boy next to you.",
+				"ar": "وأنت غششت في اختبار الكيمياء وألقيت اللوم على من بجانبك."
+			},
+			{
+				"who": "A",
+				"en": "I did not cheat. I looked at his answers, which is different.",
+				"ar": "لم أغش. نظرت إلى إجاباته، وهذا مختلف."
+			},
+			{
+				"who": "B",
+				"en": "That is exactly what a legend would say. Everyone believed you.",
+				"ar": "هذا ما يقوله أسطورة تمامًا. صدّقك الجميع."
+			},
+			{
+				"who": "A",
+				"en": "Everyone except the teacher, who gave me a talk about discipline and then said nothing.",
+				"ar": "الجميع إلا المدرّس، الذي تحدّث معي عن الانضباط ثم لم يقل شيئًا."
+			},
+			{
+				"who": "B",
+				"en": "You were the rebellious one. I was the one who obeyed everything.",
+				"ar": "كنتَ المتمرّد. وأنا كنت أطيع كل شيء."
+			},
+			{
+				"who": "A",
+				"en": "And now? What did you become?",
+				"ar": "والآن؟ ماذا أصبحتِ؟"
+			},
+			{
+				"who": "B",
+				"en": "A nurse. My aspiration at fifteen was to be a photographer.",
+				"ar": "ممرضة. كان طموحي في الخامسة عشرة أن أصبح مصوّرة."
+			},
+			{
+				"who": "A",
+				"en": "So the plan changed.",
+				"ar": "إذن تغيّرت الخطة."
+			},
+			{
+				"who": "B",
+				"en": "It did. I wound up in a hospital because of one summer job, on impulse.",
+				"ar": "تغيّرت. انتهى بي الأمر في مستشفى بسبب عمل صيفي واحد، باندفاع مفاجئ."
+			},
+			{
+				"who": "A",
+				"en": "Nobody I knew became what they said at fifteen. Not one.",
+				"ar": "لا أحد ممن عرفت أصبح ما قاله في الخامسة عشرة. ولا واحد."
+			},
+			{
+				"who": "B",
+				"en": "Did you want to be a pilot? I remember the fictional hero you drew on your folder.",
+				"ar": "هل أردت أن تصبح طيّارًا؟ أتذكّر البطل الخيالي الذي رسمته على ملفك."
+			},
+			{
+				"who": "A",
+				"en": "I wanted to be him, not a pilot. I grew up in a flat above a bakery and drew aeroplanes.",
+				"ar": "أردت أن أكونه، لا أن أكون طيارًا. كبرت في شقة فوق مخبز وكنت أرسم الطائرات."
+			},
+			{
+				"who": "B",
+				"en": "And now you do something with computers, I heard.",
+				"ar": "وسمعت أنك تعمل الآن في شيء يتعلّق بالحاسوب."
+			},
+			{
+				"who": "A",
+				"en": "I fix them. Every Tuesday I would go to my uncle's shop after school and take machines apart.",
+				"ar": "أصلحها. كل ثلاثاء كنت أذهب إلى دكان عمي بعد المدرسة وأفكّك الأجهزة."
+			},
+			{
+				"who": "B",
+				"en": "So the plan did not change as much as you think.",
+				"ar": "إذن لم تتغيّر الخطة كما تظن."
+			},
+			{
+				"who": "A",
+				"en": "That is a kind way to put it. When I look back on school, I mostly remember being bored.",
+				"ar": "هذه طريقة لطيفة للقول. عندما أتذكّر المدرسة، أتذكّر الملل غالبًا."
+			},
+			{
+				"who": "B",
+				"en": "I remember the gang by the gate and the same jokes every day.",
+				"ar": "أتذكّر الشلّة عند البوابة والنكات نفسها كل يوم."
+			},
+			{
+				"who": "A",
+				"en": "And the trophies that nobody won. We lost the semi-final every single year.",
+				"ar": "والكؤوس التي لم يفز بها أحد. كنا نخسر نصف النهائي كل عام."
+			},
+			{
+				"who": "B",
+				"en": "Some of us peaked at that defeat and never recovered.",
+				"ar": "بعضنا وصل قمّته عند تلك الهزيمة ولم يتعافَ."
+			},
+			{
+				"who": "A",
+				"en": "I pondered that for years, honestly. Then I stopped and bought a laptop.",
+				"ar": "تأمّلت ذلك سنوات، بصراحة. ثم توقّفت واشتريت حاسوبًا محمولًا."
+			},
+			{
+				"who": "B",
+				"en": "And here we are, photographing ourselves at a station, eighteen years later.",
+				"ar": "وها نحن نصوّر أنفسنا في محطة، بعد ثمانية عشر عامًا."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u4.ts
+var B2U4_AR = {
+	"B2U4-1": "حضانة",
+	"B2U4-2": "تنشئة",
+	"B2U4-3": "انضباط",
+	"B2U4-4": "يطيع",
+	"B2U4-5": "ثانوي",
+	"B2U4-6": "نظير في العمر",
+	"B2U4-7": "شلّة أصدقاء",
+	"B2U4-8": "يتنمّر على",
+	"B2U4-9": "يسخر من",
+	"B2U4-10": "يغش",
+	"B2U4-11": "تقييم دراسي",
+	"B2U4-12": "دروس خصوصية",
+	"B2U4-13": "دبلوم",
+	"B2U4-14": "مرشد",
+	"B2U4-15": "بروفة",
+	"B2U4-16": "كأس",
+	"B2U4-17": "يدرّب",
+	"B2U4-18": "نصف النهائي",
+	"B2U4-19": "هزيمة",
+	"B2U4-20": "ندبة",
+	"B2U4-21": "شجاعة",
+	"B2U4-22": "تطلّع إلى هدف بعيد",
+	"B2U4-23": "متمرّد",
+	"B2U4-24": "شبابي",
+	"B2U4-25": "باستقلال",
+	"B2U4-26": "اندفاع مفاجئ",
+	"B2U4-27": "متأمّل لحياته",
+	"B2U4-28": "يتأمّل مطولًا",
+	"B2U4-29": "خيالي",
+	"B2U4-30": "أسطورة",
+	"B2U4-31": "يصوّر",
+	"B2U4-32": "يكافئ",
+	"B2U4-33": "يكبر في مكان معيّن حتى يصبح راشدًا",
+	"B2U4-34": "يؤمن بشخص أو بفكرة",
+	"B2U4-35": "ينتهي به الأمر في مكان أو حال لم يخطّط له"
+};
+// src/data/b2u5.ts
+var B2U5 = [
+	{
+		"id": "B2U5-1",
+		"unit": "B2U5",
+		"en": "quote",
+		"pos": "اسم",
+		"sense": "a written price given before a course or a job starts",
+		"ex_en": "Ask for a written quote before you pay anything.",
+		"ex_ar": "اطلب عرض سعر مكتوبًا قبل أن تدفع أي شيء.",
+		"section": "B2U5S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-2",
+		"unit": "B2U5",
+		"en": "outcome",
+		"pos": "اسم",
+		"sense": "the final result of a process or a test",
+		"ex_en": "The outcome of your interview arrives by email within a week.",
+		"ex_ar": "حصيلة مقابلتك تصل بالبريد خلال أسبوع.",
+		"section": "B2U5S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-3",
+		"unit": "B2U5",
+		"en": "translation",
+		"pos": "اسم",
+		"sense": "a text changed from one language into another",
+		"ex_en": "A translation of your diploma is enough for the office.",
+		"ex_ar": "ترجمة مكتوبة لدبلومك تكفي المكتب.",
+		"section": "B2U5S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-4",
+		"unit": "B2U5",
+		"en": "provision",
+		"pos": "اسم",
+		"sense": "an arrangement in a plan for a particular need",
+		"ex_en": "There is a provision for students who work night shifts.",
+		"ex_ar": "هناك ترتيب خاص للطلاب الذين يعملون في ورديات ليلية.",
+		"section": "B2U5S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-5",
+		"unit": "B2U5",
+		"en": "recommendation",
+		"pos": "اسم",
+		"sense": "a statement that supports an application",
+		"ex_en": "The application needs one recommendation from a teacher.",
+		"ex_ar": "الطلب يحتاج توصية واحدة من مدرّس.",
+		"section": "B2U5S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-6",
+		"unit": "B2U5",
+		"en": "prospect",
+		"pos": "اسم",
+		"sense": "the hope that something good may happen",
+		"ex_en": "The prospect of evening classes made the fee easier to accept.",
+		"ex_ar": "احتمال الدراسة المسائية جعل الرسم أسهل قبولًا.",
+		"section": "B2U5S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-7",
+		"unit": "B2U5",
+		"en": "faculty",
+		"pos": "اسم",
+		"sense": "a department of a university",
+		"ex_en": "The faculty office is on the second floor of the old building.",
+		"ex_ar": "مكتب الكلية في الطابق الثاني من المبنى القديم.",
+		"section": "B2U5S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-8",
+		"unit": "B2U5",
+		"en": "eligible",
+		"pos": "صفة",
+		"sense": "allowed to apply because you meet the conditions",
+		"ex_en": "Are you eligible for the reduced fee this year?",
+		"ex_ar": "هل أنت مستوفٍ للشروط للرسم المخفّض هذا العام؟",
+		"section": "B2U5S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-9",
+		"unit": "B2U5",
+		"en": "correspond",
+		"pos": "فعل",
+		"sense": "match something else exactly",
+		"ex_en": "The name on the form must correspond to your passport.",
+		"ex_ar": "يجب أن يطابق الاسم في النموذج جواز سفرك.",
+		"section": "B2U5S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-10",
+		"unit": "B2U5",
+		"en": "evaluate",
+		"pos": "فعل",
+		"sense": "judge the level or quality of something",
+		"ex_en": "They evaluate your writing before they place you in a group.",
+		"ex_ar": "يصنّفون كتابتك قبل أن يضعوك في مجموعة.",
+		"section": "B2U5S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-11",
+		"unit": "B2U5",
+		"en": "attendance",
+		"pos": "اسم",
+		"sense": "being present at the sessions of a course",
+		"ex_en": "Attendance below eighty per cent means no certificate.",
+		"ex_ar": "حضور الجلسات أقل من ثمانين بالمئة يعني لا شهادة.",
+		"section": "B2U5S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-12",
+		"unit": "B2U5",
+		"en": "scan",
+		"pos": "فعل",
+		"sense": "copy a document into a computer with a scanner or a phone",
+		"ex_en": "Scan the pages and send them in one file.",
+		"ex_ar": "امسح الصفحات ضوئيًا وأرسلها في ملف واحد.",
+		"section": "B2U5S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-13",
+		"unit": "B2U5",
+		"en": "process",
+		"pos": "فعل",
+		"sense": "deal with an application through the official steps",
+		"ex_en": "They process applications in the order they arrive.",
+		"ex_ar": "يعالجون الطلبات رسميًا بترتيب وصولها.",
+		"section": "B2U5S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-14",
+		"unit": "B2U5",
+		"en": "sponsor",
+		"pos": "فعل",
+		"sense": "pay for someone's course officially, as a company or a person",
+		"ex_en": "My employer sponsors the fee, so I need the invoice in the company's name.",
+		"ex_ar": "شركتي تكفل الرسم ماليًا، فأحتاج الفاتورة باسم الشركة.",
+		"section": "B2U5S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-15",
+		"unit": "B2U5",
+		"en": "guideline",
+		"pos": "اسم",
+		"sense": "an official piece of advice about how to do something",
+		"ex_en": "The guidelines say to apply two weeks before the start.",
+		"ex_ar": "تقول الإرشادات كإرشاد رسمي أن نقدّم قبل أسبوعين من البداية.",
+		"section": "B2U5S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-16",
+		"unit": "B2U5",
+		"en": "affordable",
+		"pos": "صفة",
+		"sense": "cheap enough for your budget",
+		"ex_en": "They offer affordable instalments over four months.",
+		"ex_ar": "يقدّمون أقساطًا في متناول الميزانية على أربعة أشهر.",
+		"section": "B2U5S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-17",
+		"unit": "B2U5",
+		"en": "clause",
+		"pos": "اسم",
+		"sense": "one separate part of a contract",
+		"ex_en": "Read the clause about changing groups before you sign.",
+		"ex_ar": "اقرأ البند في العقد الخاص بتغيير المجموعات قبل أن توقّع.",
+		"section": "B2U5S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-18",
+		"unit": "B2U5",
+		"en": "preliminary",
+		"pos": "صفة",
+		"sense": "coming before the main part or the real test",
+		"ex_en": "There is a preliminary test on the website, free of charge.",
+		"ex_ar": "هناك اختبار تمهيدي على الموقع مجانًا.",
+		"section": "B2U5S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-19",
+		"unit": "B2U5",
+		"en": "certify",
+		"pos": "فعل",
+		"sense": "state officially that a document is genuine",
+		"ex_en": "The copies must be certified by a lawyer or a bank.",
+		"ex_ar": "يجب أن يوثّق محامٍ أو بنك النسخ.",
+		"section": "B2U5S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-20",
+		"unit": "B2U5",
+		"en": "correspondence",
+		"pos": "اسم",
+		"sense": "letters or emails exchanged about an official matter",
+		"ex_en": "All correspondence goes to the address you gave us.",
+		"ex_ar": "كل المراسلات الرسمية تذهب إلى العنوان الذي أعطيتنا.",
+		"section": "B2U5S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-21",
+		"unit": "B2U5",
+		"en": "applicant",
+		"pos": "اسم",
+		"sense": "someone who has applied for a place",
+		"ex_en": "Each applicant brings one document with a photograph.",
+		"ex_ar": "كل مقدّم طلب يحضر مستندًا واحدًا فيه صورة.",
+		"section": "B2U5S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-22",
+		"unit": "B2U5",
+		"en": "compulsory",
+		"pos": "صفة",
+		"sense": "must be done, not a choice",
+		"ex_en": "The induction morning is compulsory, even for part-time students.",
+		"ex_ar": "صباح التعريف إلزامي حتى للطلاب بدوام جزئي.",
+		"section": "B2U5S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-23",
+		"unit": "B2U5",
+		"en": "optional",
+		"pos": "صفة",
+		"sense": "not required, and you may choose it",
+		"ex_en": "There are two optional workshops on Friday afternoon.",
+		"ex_ar": "هناك ورشتان اختياريتان بعد ظهر الجمعة.",
+		"section": "B2U5S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-24",
+		"unit": "B2U5",
+		"en": "obligation",
+		"pos": "اسم",
+		"sense": "something you must do because you agreed to it",
+		"ex_en": "There is an obligation to attend the first three sessions.",
+		"ex_ar": "هناك التزام مطلوب بحضور الجلسات الثلاث الأولى.",
+		"section": "B2U5S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-25",
+		"unit": "B2U5",
+		"en": "competent",
+		"pos": "صفة",
+		"sense": "good enough at something to do it safely",
+		"ex_en": "You need to be competent in writing before level three.",
+		"ex_ar": "تحتاج أن تكون كفؤًا في الكتابة قبل المستوى الثالث.",
+		"section": "B2U5S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-26",
+		"unit": "B2U5",
+		"en": "advancement",
+		"pos": "اسم",
+		"sense": "a move up to a higher level",
+		"ex_en": "Advancement to level two depends on attendance as well as marks.",
+		"ex_ar": "التدرّج إلى مستوى أعلى، أي الثاني، يعتمد على الحضور والدرجات.",
+		"section": "B2U5S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-27",
+		"unit": "B2U5",
+		"en": "bureaucracy",
+		"pos": "اسم",
+		"sense": "the forms and rules of an institution",
+		"ex_en": "There is some bureaucracy, but the staff at the desk help.",
+		"ex_ar": "هناك بعض الروتين الإداري، لكن الموظفين في المكتب يساعدون.",
+		"section": "B2U5S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-28",
+		"unit": "B2U5",
+		"en": "rejection",
+		"pos": "اسم",
+		"sense": "a decision that an application will not be accepted",
+		"ex_en": "A rejection letter arrived in April, so I applied again in June.",
+		"ex_ar": "وصل خطاب رفض للطلب في أبريل، فقدّمت مرة أخرى في يونيو.",
+		"section": "B2U5S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-29",
+		"unit": "B2U5",
+		"en": "consult",
+		"pos": "فعل",
+		"sense": "look at a document or ask a person for information",
+		"ex_en": "Consult the handbook before you call the office.",
+		"ex_ar": "استشر الدليل كمرجع قبل أن تتصل بالمكتب.",
+		"section": "B2U5S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-30",
+		"unit": "B2U5",
+		"en": "profile",
+		"pos": "اسم",
+		"sense": "the record of your details on a system",
+		"ex_en": "Your profile shows which level you were placed in.",
+		"ex_ar": "ملفك التعريفي يُظهر المستوى الذي وُضعت فيه.",
+		"section": "B2U5S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-31",
+		"unit": "B2U5",
+		"en": "tutor",
+		"pos": "اسم",
+		"sense": "a teacher who works with a small group",
+		"ex_en": "Your tutor confirms your level on the first morning.",
+		"ex_ar": "مدرّس المجموعة الصغيرة يؤكّد مستواك في الصباح الأول.",
+		"section": "B2U5S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-32",
+		"unit": "B2U5",
+		"en": "interpreter",
+		"pos": "اسم",
+		"sense": "a person who translates speech as it happens",
+		"ex_en": "An interpreter can join the interview if you need one.",
+		"ex_ar": "يمكن لمترجم فوري أن يحضر المقابلة إن احتجت.",
+		"section": "B2U5S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-33",
+		"unit": "B2U5",
+		"en": "certification",
+		"pos": "اسم",
+		"sense": "an official document that proves you finished a course",
+		"ex_en": "The course ends with certification, not a degree.",
+		"ex_ar": "تنتهي الدورة بشهادة معتمدة، لا بدرجة جامعية.",
+		"section": "B2U5S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-34",
+		"unit": "B2U5",
+		"en": "sign up",
+		"pos": "فعل مركب",
+		"sense": "register for a course or a service",
+		"ex_en": "I signed up for the evening course in March.",
+		"ex_ar": "حجزت مقعدي في دورة المساء في مارس.",
+		"section": "B2U5S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-35",
+		"unit": "B2U5",
+		"en": "sign in",
+		"pos": "فعل مركب",
+		"sense": "record that you have arrived, at a desk or on a screen",
+		"ex_en": "Sign in at reception before the first session.",
+		"ex_ar": "سجّل حضورك عند الاستقبال قبل الجلسة الأولى.",
+		"section": "B2U5S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U5-36",
+		"unit": "B2U5",
+		"en": "fill in",
+		"pos": "فعل مركب",
+		"sense": "write the needed information in the spaces on a form",
+		"ex_en": "Fill in the form and bring two photographs.",
+		"ex_ar": "املأ النموذج وأحضر صورتين.",
+		"section": "B2U5S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U5_PATTERNS = [{
+	"id": "B2U5-P1",
+	"unit": "B2U5",
+	"frame": "file in / file out (of + place) / file into + place",
+	"title_ar": "الدخول بالترتيب والخروج به",
+	"en": "The students filed in and took the seats near the window.",
+	"ar": "دخل الطلاب واحدًا بعد الآخر وجلسوا قرب النافذة.",
+	"when_ar": "نستخدم file in عندما يدخل الناس واحدًا خلف الآخر في صف، وfile out عندما يخرجون بالطريقة نفسها. والمكان يأتي بعد into أو out of. الأمر يتعلّق بترتيب حركة الناس، لا بامتلاء القاعة.",
+	"examples": [
+		{
+			"en": "The students filed in and took the seats near the window.",
+			"ok": true
+		},
+		{
+			"en": "We filed out of the hall without speaking.",
+			"ok": true
+		},
+		{
+			"en": "Please file in quietly and have your documents ready.",
+			"ok": true
+		},
+		{
+			"en": "We filed out the hall without speaking.",
+			"ok": false,
+			"why_ar": "بعد file out يأتي of قبل المكان"
+		},
+		{
+			"en": "Please file in the room quietly.",
+			"ok": false,
+			"why_ar": "بعد file in يأتي into قبل المكان"
+		}
+	]
+}, {
+	"id": "B2U5-P2",
+	"unit": "B2U5",
+	"frame": "line up (outside + place / for + reason)",
+	"title_ar": "الوقوف في صف",
+	"en": "Line up outside the office at nine, and bring your passport.",
+	"ar": "قفوا في صف خارج المكتب في التاسعة، وأحضروا جواز سفركم.",
+	"when_ar": "نستخدم line up عندما يقف الناس في صف أو طابور وينتظرون، وكذلك عندما نرتّب أشياء في صف عن قصد. والسبب أو المكان يأتي بعد for أو outside.",
+	"examples": [
+		{
+			"en": "Line up outside the office at nine, and bring your passport.",
+			"ok": true
+		},
+		{
+			"en": "Thirty people were lining up for the last three places.",
+			"ok": true
+		},
+		{
+			"en": "She lined the forms up on the desk in the order she needed them.",
+			"ok": true
+		},
+		{
+			"en": "Line up on outside the office at nine.",
+			"ok": false,
+			"why_ar": "لا نضع on قبل outside"
+		},
+		{
+			"en": "Thirty people were lining up on the last three places.",
+			"ok": false,
+			"why_ar": "الصواب line up for وليس line up on مع السبب"
+		}
+	]
+}];
+var B2U5_UNIT = {
+	"id": "B2U5",
+	"level": "B2",
+	"title_ar": "التسجيل في دورة",
+	"title_en": "Enrolling on a course",
+	"goal_ar": "تسأل عن دورة، وتتحقّق من شروطها وأوراقها، وتفهم ما هو إلزامي وما هو اختياري قبل أن تدفع.",
+	"vocab_ids": [
+		"B2U5-1",
+		"B2U5-2",
+		"B2U5-3",
+		"B2U5-4",
+		"B2U5-5",
+		"B2U5-6",
+		"B2U5-7",
+		"B2U5-8",
+		"B2U5-9",
+		"B2U5-10",
+		"B2U5-11",
+		"B2U5-12",
+		"B2U5-13",
+		"B2U5-14",
+		"B2U5-15",
+		"B2U5-16",
+		"B2U5-17",
+		"B2U5-18",
+		"B2U5-19",
+		"B2U5-20",
+		"B2U5-21",
+		"B2U5-22",
+		"B2U5-23",
+		"B2U5-24",
+		"B2U5-25",
+		"B2U5-26",
+		"B2U5-27",
+		"B2U5-28",
+		"B2U5-29",
+		"B2U5-30",
+		"B2U5-31",
+		"B2U5-32",
+		"B2U5-33",
+		"B2U5-34",
+		"B2U5-35",
+		"B2U5-36"
+	],
+	"sections": [
+		{
+			"id": "B2U5S1",
+			"title_ar": "نسأل عن التسجيل",
+			"vocab_ids": [
+				"B2U5-1",
+				"B2U5-2",
+				"B2U5-3",
+				"B2U5-4",
+				"B2U5-5",
+				"B2U5-6",
+				"B2U5-7"
+			]
+		},
+		{
+			"id": "B2U5S2",
+			"title_ar": "نتحقّق من الشروط",
+			"vocab_ids": [
+				"B2U5-8",
+				"B2U5-9",
+				"B2U5-10",
+				"B2U5-11",
+				"B2U5-12",
+				"B2U5-13",
+				"B2U5-14"
+			]
+		},
+		{
+			"id": "B2U5S3",
+			"title_ar": "نقرأ الورق",
+			"vocab_ids": [
+				"B2U5-15",
+				"B2U5-16",
+				"B2U5-17",
+				"B2U5-18",
+				"B2U5-19",
+				"B2U5-20",
+				"B2U5-21"
+			]
+		},
+		{
+			"id": "B2U5S4",
+			"title_ar": "نفهم الالتزامات",
+			"vocab_ids": [
+				"B2U5-22",
+				"B2U5-23",
+				"B2U5-24",
+				"B2U5-25",
+				"B2U5-26",
+				"B2U5-27",
+				"B2U5-28"
+			]
+		},
+		{
+			"id": "B2U5S5",
+			"title_ar": "نكمل الإجراءات",
+			"vocab_ids": [
+				"B2U5-29",
+				"B2U5-30",
+				"B2U5-31",
+				"B2U5-32",
+				"B2U5-33",
+				"B2U5-34",
+				"B2U5-35",
+				"B2U5-36"
+			]
+		}
+	]
+};
+// src/data/b2u5grammar.ts
+var B2U5_GRAMMAR = [{
+	"id": "B2G5",
+	"unit": "B2U5",
+	"level": "B2",
+	"order": 102,
+	"guide_before_practice": true,
+	"title_ar": "بعد require نستخدم that والفعل المجرّد",
+	"title_en": "require that + base verb",
+	"rule_ar": "بعد require أو request أو insist نستخدم that ثم الفاعل ثم الفعل في صورته المجرّدة، من دون s ومن دون to، حتى لو كان الفاعل مفردًا، والنفي يكون بـ not + الفعل المجرّد.",
+	"forms": [
+		{
+			"label": "فاعل مفرد والفعل مجرّد",
+			"example": "The regulations require that every applicant attend the induction."
+		},
+		{
+			"label": "be تبقى مجرّدة",
+			"example": "They require that the fee be paid before the first session."
+		},
+		{
+			"label": "النفي",
+			"example": "The faculty requires that a student not miss more than two sessions."
+		}
+	],
+	"examples": [
+		"The regulations require that every applicant attend the induction.",
+		"They require that the fee be paid before the first session.",
+		"The faculty requires that a student not miss more than two sessions."
+	],
+	"example": "The regulations require that every applicant attend the induction. / They require that the fee be paid before the first session. / The faculty requires that a student not miss more than two sessions.",
+	"common_mistake_ar": "الخطأ|\nThe regulations require that every applicant attends the induction.\nالصواب|\nThe regulations require that every applicant attend the induction.\n",
+	"words_used": ["B2U5-21"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence is correct after require?",
+		"options": [
+			"The regulations require that every applicant attends the induction.",
+			"The regulations require that every applicant attend the induction.",
+			"The regulations require that every applicant to attend the induction.",
+			"The regulations require that every applicant attending the induction."
+		],
+		"answer": 1,
+		"why": "After require that, the verb stays bare whatever the subject."
+	}, {
+		"kind": "choice",
+		"q": "“The faculty requires that a student not miss more than two sessions.” What does this mean?",
+		"options": [
+			"A student must not miss more than two sessions.",
+			"A student may miss any number of sessions.",
+			"The faculty will not miss two sessions.",
+			"A student did not miss two sessions."
+		],
+		"answer": 0,
+		"why": "The negative is not + bare verb, and it states a rule."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u5dialogues.ts
+var B2U5_DIALOGUES = [
+	{
+		"id": "D108",
+		"title_ar": "التسجيل",
+		"title_en": "Enrolment",
+		"scene_ar": "متقدّم على مكتب التسجيل ومعه ملف أوراق، قبل عشر دقائق من إغلاق المكتب.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I would like to sign up for the evening English course that starts in October.",
+				"ar": "أريد التسجيل في دورة الإنجليزية المسائية التي تبدأ في أكتوبر."
+			},
+			{
+				"who": "B",
+				"en": "Certainly. Are you eligible for the reduced fee, or will you pay the full amount?",
+				"ar": "بالتأكيد. هل أنت مستوفٍ لشروط الرسم المخفّض أم ستدفع المبلغ الكامل؟"
+			},
+			{
+				"who": "A",
+				"en": "I am not sure. I work full time and I have a diploma from another country.",
+				"ar": "لست متأكدًا. أعمل بدوام كامل ولديّ دبلوم من بلد آخر."
+			},
+			{
+				"who": "B",
+				"en": "Then the reduced fee depends on your income. The guidelines are on that wall.",
+				"ar": "إذن الرسم المخفّض يعتمد على دخلك. الإرشادات على ذلك الحائط."
+			},
+			{
+				"who": "A",
+				"en": "I read them. They say the office requires that every applicant submit two documents.",
+				"ar": "قرأتها. تقول إن المكتب يشترط أن يقدّم كل متقدّم مستندين."
+			},
+			{
+				"who": "B",
+				"en": "That is right: your passport and one document with a photograph.",
+				"ar": "صحيح: جواز سفرك ومستند واحد فيه صورة."
+			},
+			{
+				"who": "A",
+				"en": "Do the copies need to be certified?",
+				"ar": "هل يجب توثيق النسخ؟"
+			},
+			{
+				"who": "B",
+				"en": "They do. You can certify them at a bank, and a translation is needed if they are not in English.",
+				"ar": "نعم. يمكنك توثيقها في بنك، وتحتاج ترجمة إن لم تكن بالإنجليزية."
+			},
+			{
+				"who": "A",
+				"en": "I have the translation with me. Can I scan the pages here?",
+				"ar": "الترجمة معي. هل يمكنني مسح الصفحات ضوئيًا هنا؟"
+			},
+			{
+				"who": "B",
+				"en": "There is a scanner behind you. Send them to the address in the guidelines.",
+				"ar": "هناك ماسح خلفك. أرسلها إلى العنوان المذكور في الإرشادات."
+			},
+			{
+				"who": "A",
+				"en": "And the fee? I would like a written quote before I pay.",
+				"ar": "والرسوم؟ أريد عرض سعر مكتوب قبل أن أدفع."
+			},
+			{
+				"who": "B",
+				"en": "Here it is. It is affordable if you pay in four instalments, but read the clause about refunds.",
+				"ar": "تفضّل. إنه في متناول الميزانية إن دفعت على أربعة أقساط، لكن اقرأ البند الخاص بالاسترداد."
+			},
+			{
+				"who": "A",
+				"en": "I will. My employer may sponsor the fee. Would the invoice go to the company?",
+				"ar": "سأفعل. قد يكفل صاحب العمل الرسوم. هل تُرسل الفاتورة إلى الشركة؟"
+			},
+			{
+				"who": "B",
+				"en": "It can. Then the correspondence goes to your employer as well as to you.",
+				"ar": "يمكن ذلك. حينها تُرسل المراسلات إلى صاحب العمل وإليك أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "That is more bureaucracy than I expected.",
+				"ar": "هذا روتين إداري أكثر مما توقّعت."
+			},
+			{
+				"who": "B",
+				"en": "It is, but it protects you. Nothing is charged without your signature.",
+				"ar": "صحيح، لكنه يحميك. لا يُخصم شيء من دون توقيعك."
+			},
+			{
+				"who": "A",
+				"en": "Fair enough. Do I need a recommendation from a teacher?",
+				"ar": "مفهوم. هل أحتاج توصية من مدرّس؟"
+			},
+			{
+				"who": "B",
+				"en": "Not for this course. That is only for the advanced level.",
+				"ar": "لا لهذه الدورة. ذلك للمستوى المتقدّم فقط."
+			},
+			{
+				"who": "A",
+				"en": "Then I will fill in the form now and bring the certified copies tomorrow.",
+				"ar": "إذن سأملأ النموذج الآن وأحضر النسخ الموثّقة غدًا."
+			},
+			{
+				"who": "B",
+				"en": "Good. You will get an email when we process it, and the outcome within a week.",
+				"ar": "جيد. ستصلك رسالة عندما نعالج الطلب، والنتيجة خلال أسبوع."
+			}
+		]
+	},
+	{
+		"id": "D109",
+		"title_ar": "الاستقبال",
+		"title_en": "Reception",
+		"scene_ar": "أول صباح. الممر مزدحم، والمكتب مشغول، وكل واحد يُرسل إلى مكان.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Good morning. Are you here for the placement morning?",
+				"ar": "صباح الخير. هل أنت هنا من أجل صباح تحديد المستوى؟"
+			},
+			{
+				"who": "B",
+				"en": "Yes. I signed up in September, but I have not received a room number.",
+				"ar": "نعم. سجّلت في سبتمبر، لكن لم يصلني رقم القاعة."
+			},
+			{
+				"who": "A",
+				"en": "That is normal. Sign in first, then we will tell you where to go.",
+				"ar": "هذا طبيعي. سجّل حضورك أولًا، ثم نخبرك إلى أين تذهب."
+			},
+			{
+				"who": "B",
+				"en": "Where do I sign in?",
+				"ar": "أين أسجّل حضوري؟"
+			},
+			{
+				"who": "A",
+				"en": "At that desk, and please have your profile number ready.",
+				"ar": "على ذلك المكتب، وجهّز رقم ملفك التعريفي."
+			},
+			{
+				"who": "B",
+				"en": "I have it on my phone. The line is very long.",
+				"ar": "رقمي على هاتفي. الصف طويل جدًا."
+			},
+			{
+				"who": "A",
+				"en": "It moves quickly. Line up on the left, not in front of the door.",
+				"ar": "إنه يتقدّم بسرعة. قف في الصف على اليسار، لا أمام الباب."
+			},
+			{
+				"who": "B",
+				"en": "Sorry. Should I fill in anything while I wait?",
+				"ar": "آسف. هل أملأ أي شيء أثناء الانتظار؟"
+			},
+			{
+				"who": "A",
+				"en": "Only the top of the green form, and the tutor will help with the rest.",
+				"ar": "أعلى النموذج الأخضر فقط، وسيساعدك المدرّس في الباقي."
+			},
+			{
+				"who": "B",
+				"en": "Is the tutor the same person for the whole course?",
+				"ar": "هل المدرّس هو نفسه طوال الدورة؟"
+			},
+			{
+				"who": "A",
+				"en": "For your group, yes. Your tutor confirms your level this morning.",
+				"ar": "لمجموعتك، نعم. مدرّس مجموعتك يؤكّد مستواك هذا الصباح."
+			},
+			{
+				"who": "B",
+				"en": "And if my level is wrong?",
+				"ar": "وإن كان مستواي غير مناسب؟"
+			},
+			{
+				"who": "A",
+				"en": "The preliminary test decides, not the interview. There is a clause about changing groups.",
+				"ar": "الاختبار التمهيدي هو الذي يحدّد، لا المقابلة. وهناك بند عن تغيير المجموعات."
+			},
+			{
+				"who": "B",
+				"en": "I see. Do we file in through this door?",
+				"ar": "فهمت. هل ندخل من هذا الباب واحدًا بعد الآخر؟"
+			},
+			{
+				"who": "A",
+				"en": "Not yet. When the bell goes, file in quietly and sit anywhere in the first four rows.",
+				"ar": "ليس بعد. عندما يدق الجرس، ادخلوا بهدوء واحدًا بعد الآخر واجلسوا في أي مكان في الصفوف الأربعة الأولى."
+			},
+			{
+				"who": "B",
+				"en": "Will there be an interpreter for the first talk?",
+				"ar": "هل سيكون هناك مترجم فوري للمحاضرة الأولى؟"
+			},
+			{
+				"who": "A",
+				"en": "Only if someone asks in advance. The talk is in English, but it is slow.",
+				"ar": "فقط إن طلب أحد مسبقًا. المحاضرة بالإنجليزية، لكنها بطيئة."
+			},
+			{
+				"who": "B",
+				"en": "My writing is competent, but I am slower when people speak quickly.",
+				"ar": "كتابتي كفء، لكنني أبطأ عندما يتحدث الناس بسرعة."
+			},
+			{
+				"who": "A",
+				"en": "Then sit near the front and consult the handbook afterwards. It repeats everything.",
+				"ar": "اجلس قرب المقدّمة وراجع الدليل بعدها. فهو يكرّر كل شيء."
+			},
+			{
+				"who": "B",
+				"en": "Thank you. And where do I collect the certification at the end?",
+				"ar": "شكرًا. ومن أين أستلم الشهادة في النهاية؟"
+			},
+			{
+				"who": "A",
+				"en": "Same desk, in July. Now please sign in, the line is waiting.",
+				"ar": "المكتب نفسه، في يوليو. الآن سجّل حضورك، فالصف ينتظر."
+			}
+		]
+	},
+	{
+		"id": "D110",
+		"title_ar": "يوم التعريف",
+		"title_en": "The induction session",
+		"scene_ar": "جلسة التعريف. يشرح المدرّب ما تتوقّعه الدورة، ويسأل طالبان عن العمل والمال والشهادة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Welcome. This morning is compulsory for everyone, including part-time students.",
+				"ar": "أهلًا بكم. هذا الصباح إلزامي للجميع، بما فيهم طلاب الدوام الجزئي."
+			},
+			{
+				"who": "B",
+				"en": "Is attendance taken every session?",
+				"ar": "هل يُسجّل الحضور في كل جلسة؟"
+			},
+			{
+				"who": "A",
+				"en": "Yes, and the faculty requires that a student attend at least eighty per cent.",
+				"ar": "نعم، وتشترط الكلية أن يحضر الطالب ثمانين في المئة على الأقل."
+			},
+			{
+				"who": "B",
+				"en": "What happens below eighty per cent?",
+				"ar": "وماذا يحدث تحت الثمانين؟"
+			},
+			{
+				"who": "A",
+				"en": "You do not receive certification. You may sit the course again, but you pay again.",
+				"ar": "لا تحصل على الشهادة. يمكنك إعادة الدورة، لكنك تدفع مرة أخرى."
+			},
+			{
+				"who": "C",
+				"en": "I work night shifts twice a week. Is there a provision for that?",
+				"ar": "أعمل ورديات ليلية مرتين أسبوعيًا. هل هناك ترتيب خاص لذلك؟"
+			},
+			{
+				"who": "A",
+				"en": "There is. You can join the Saturday group for those two weeks, and it is optional, not a replacement.",
+				"ar": "نعم. يمكنك الانضمام إلى مجموعة السبت في هذين الأسبوعين، وهو اختياري لا بديل."
+			},
+			{
+				"who": "C",
+				"en": "Do I need to tell anyone in advance?",
+				"ar": "هل يجب أن أخبر أحدًا مسبقًا؟"
+			},
+			{
+				"who": "A",
+				"en": "The office requires that you inform your tutor before the Friday.",
+				"ar": "يشترط المكتب أن تخبر مدرّسك قبل الجمعة."
+			},
+			{
+				"who": "C",
+				"en": "And the fee? Mine was sponsored by my company.",
+				"ar": "والرسوم؟ رسومي كفلها صاحب العمل."
+			},
+			{
+				"who": "A",
+				"en": "Then the obligation is theirs as well as yours. If you leave early, they are told first.",
+				"ar": "إذن الالتزام عليهم وعليك. إن انسحبت مبكرًا، يُبلَّغون أولًا."
+			},
+			{
+				"who": "C",
+				"en": "That was not in the quote they gave me.",
+				"ar": "لم يكن ذلك في عرض السعر الذي أعطوني إياه."
+			},
+			{
+				"who": "A",
+				"en": "It is in the clause on withdrawal. Read it tonight, and consult the office if it is unclear.",
+				"ar": "إنه في بند الانسحاب. اقرأه الليلة، وراجع المكتب إن كان غير واضح."
+			},
+			{
+				"who": "B",
+				"en": "Is the certificate the same as a diploma?",
+				"ar": "هل الشهادة هي نفسها الدبلوم؟"
+			},
+			{
+				"who": "A",
+				"en": "No. This is certification of attendance and level, not a diploma and not a degree.",
+				"ar": "لا. هذه شهادة حضور ومستوى، لا دبلوم ولا درجة جامعية."
+			},
+			{
+				"who": "C",
+				"en": "Will the tutor evaluate us during the course or only at the end?",
+				"ar": "هل يقيّمنا المدرّس أثناء الدورة أم في النهاية فقط؟"
+			},
+			{
+				"who": "A",
+				"en": "Both. There is continuous assessment, and the final test decides advancement.",
+				"ar": "كلاهما. هناك تقييم مستمر، والاختبار النهائي يحدّد التدرّج إلى مستوى أعلى."
+			},
+			{
+				"who": "C",
+				"en": "What is the prospect of finishing in one year?",
+				"ar": "ما احتمال إنهاء الدورة في سنة واحدة؟"
+			},
+			{
+				"who": "A",
+				"en": "Good, if you attend and if you are competent in writing by March.",
+				"ar": "جيد، إن حضرت وإن كنت كفء في الكتابة بحلول مارس."
+			},
+			{
+				"who": "B",
+				"en": "I had a rejection last year from another school. It made me careful.",
+				"ar": "رُفض طلبي العام الماضي من مدرسة أخرى. جعلني ذلك حذرًا."
+			},
+			{
+				"who": "A",
+				"en": "Careful is useful. Fill in the green form before you leave, and sign in at the desk each morning.",
+				"ar": "الحذر مفيد. املأ النموذج الأخضر قبل أن تغادر، وسجّل حضورك عند المكتب كل صباح."
+			},
+			{
+				"who": "C",
+				"en": "Understood. And the outcome of today?",
+				"ar": "مفهوم. ونتيجة اليوم؟"
+			},
+			{
+				"who": "A",
+				"en": "Your tutor emails it tonight. Now, please file in to the next room in order.",
+				"ar": "مدرّسك يرسلها بالبريد الليلة. الآن، ادخلوا القاعة التالية بالترتيب واحدًا بعد الآخر."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u5.ts
+var B2U5_AR = {
+	"B2U5-1": "عرض سعر مكتوب",
+	"B2U5-2": "حصيلة الأمر",
+	"B2U5-3": "ترجمة مكتوبة",
+	"B2U5-4": "ترتيب خاص",
+	"B2U5-5": "توصية",
+	"B2U5-6": "احتمال مرغوب في المستقبل",
+	"B2U5-7": "كلية جامعية",
+	"B2U5-8": "مستوفٍ للشروط",
+	"B2U5-9": "يطابق",
+	"B2U5-10": "يصنّف مستوى الشيء",
+	"B2U5-11": "حضور الجلسات",
+	"B2U5-12": "يمسح مستندًا ضوئيًا",
+	"B2U5-13": "يعالج الطلب رسميًا",
+	"B2U5-14": "يكفل ماليًا",
+	"B2U5-15": "إرشاد رسمي",
+	"B2U5-16": "في متناول الميزانية",
+	"B2U5-17": "بند في عقد",
+	"B2U5-18": "تمهيدي",
+	"B2U5-19": "يوثّق مستندًا",
+	"B2U5-20": "مراسلات رسمية",
+	"B2U5-21": "مقدّم الطلب",
+	"B2U5-22": "إلزامي",
+	"B2U5-23": "اختياري",
+	"B2U5-24": "التزام مطلوب",
+	"B2U5-25": "كفء",
+	"B2U5-26": "تدرّج إلى مستوى أعلى",
+	"B2U5-27": "روتين إداري",
+	"B2U5-28": "رفض للطلب",
+	"B2U5-29": "يستشير مرجعًا",
+	"B2U5-30": "ملف تعريفي",
+	"B2U5-31": "مدرّس مجموعة صغيرة",
+	"B2U5-32": "مترجم فوري",
+	"B2U5-33": "شهادة معتمدة",
+	"B2U5-34": "يحجز مقعده في دورة",
+	"B2U5-35": "يسجّل حضوره عند الوصول",
+	"B2U5-36": "يملأ النموذج"
 };
 // src/data/topics.ts
 var TOPIC_WORDS = [
@@ -12293,7 +17196,7 @@ var TOPIC_WORDS = [
 		"unit": null,
 		"topic": "T23",
 		"en": "lesson",
-		"ar": "دَرْس",
+		"ar": "درس",
 		"pos": "اسم",
 		"ex_en": "The lesson is easy today.",
 		"ex_ar": "الدرس سهل اليوم.",
@@ -14640,7 +19543,7 @@ var U1 = [
 		"en": "hi",
 		"ar": "أهلًا (غير رسمية)",
 		"pos": "تحية",
-		"ex_en": "Hi, how are you?",
+		"ex_en": "Hi Sarah, how are you?",
 		"ex_ar": "أهلًا سارة، كيف حالك؟",
 		"src": "added",
 		"section": "U1S1"
@@ -14651,7 +19554,7 @@ var U1 = [
 		"en": "good morning",
 		"ar": "صباح الخير",
 		"pos": "تحية",
-		"ex_en": "Good morning, sir.",
+		"ex_en": "Good morning, Mr Hassan.",
 		"ex_ar": "صباح الخير يا أستاذ حسن.",
 		"src": "book p91",
 		"section": "U1S1"
@@ -14729,7 +19632,7 @@ var U1 = [
 		"en": "welcome",
 		"ar": "أهلًا وسهلًا",
 		"pos": "عبارة",
-		"ex_en": "Welcome to my home!",
+		"ex_en": "Welcome to Cairo!",
 		"ex_ar": "أهلًا بك في القاهرة!",
 		"src": "added",
 		"section": "U1S1"
@@ -14763,7 +19666,7 @@ var U1 = [
 		"en": "friend",
 		"ar": "صديق",
 		"pos": "اسم",
-		"ex_en": "She is a friend of mine.",
+		"ex_en": "Sarah is a friend of mine.",
 		"ex_ar": "سارة من أصدقائي.",
 		"src": "book p92",
 		"section": "U1S2"
@@ -14796,7 +19699,7 @@ var U1 = [
 		"en": "from",
 		"ar": "من (بلد/مكان)",
 		"pos": "حرف جر",
-		"ex_en": "I'm from Canada.",
+		"ex_en": "I'm from Egypt.",
 		"ex_ar": "أنا من مصر.",
 		"src": "book p91",
 		"section": "U1S2"
@@ -14808,7 +19711,7 @@ var U1 = [
 		"ar": "يسكن",
 		"note_ar": "أيضًا يعيش.",
 		"pos": "فعل",
-		"ex_en": "I live on a quiet street.",
+		"ex_en": "I live in London.",
 		"ex_ar": "أنا أسكن في لندن.",
 		"src": "book p94",
 		"section": "U1S2"
@@ -14857,7 +19760,7 @@ var U2 = [
 		"ar": "أم",
 		"pos": "اسم",
 		"ex_en": "His mother is a teacher.",
-		"ex_ar": "أمي مدرّسة.",
+		"ex_ar": "أمه مدرّسة.",
 		"src": "book p18",
 		"section": "U2S1"
 	},
@@ -14867,7 +19770,7 @@ var U2 = [
 		"en": "father",
 		"ar": "أب",
 		"pos": "اسم",
-		"ex_en": "Her father works in a bank.",
+		"ex_en": "My father works in a bank.",
 		"ex_ar": "أبي يعمل في بنك.",
 		"src": "book p18",
 		"section": "U2S1"
@@ -14878,7 +19781,7 @@ var U2 = [
 		"en": "sister",
 		"ar": "أخت",
 		"pos": "اسم",
-		"ex_en": "His sister is two years younger than him.",
+		"ex_en": "My sister is two years younger than me.",
 		"ex_ar": "أختي أصغر مني بسنتين.",
 		"src": "book p92",
 		"section": "U2S1"
@@ -14889,8 +19792,8 @@ var U2 = [
 		"en": "brother",
 		"ar": "أخ",
 		"pos": "اسم",
-		"ex_en": "His brother shares a room with him.",
-		"ex_ar": "أخي وأنا نتشارك غرفة.",
+		"ex_en": "Her brother shares a room with her.",
+		"ex_ar": "أخوها يشاركها الغرفة.",
 		"src": "book p92",
 		"section": "U2S1"
 	},
@@ -14900,7 +19803,7 @@ var U2 = [
 		"en": "son",
 		"ar": "ابن",
 		"pos": "اسم",
-		"ex_en": "Her son is five years old.",
+		"ex_en": "My son is five years old.",
 		"ex_ar": "ابني عمره خمس سنوات.",
 		"src": "book p92",
 		"section": "U2S1"
@@ -14912,7 +19815,7 @@ var U2 = [
 		"ar": "ابنة",
 		"pos": "اسم",
 		"ex_en": "Their daughter is at school.",
-		"ex_ar": "ابنتي في المدرسة.",
+		"ex_ar": "ابنتهم في المدرسة.",
 		"src": "book p18",
 		"section": "U2S1"
 	},
@@ -14922,7 +19825,7 @@ var U2 = [
 		"en": "wife",
 		"ar": "زوجة",
 		"pos": "اسم",
-		"ex_en": "His wife works in a hospital.",
+		"ex_en": "My wife is from Italy.",
 		"ex_ar": "زوجتي من إيطاليا.",
 		"src": "book p18",
 		"section": "U2S1"
@@ -14933,7 +19836,7 @@ var U2 = [
 		"en": "husband",
 		"ar": "زوج",
 		"pos": "اسم",
-		"ex_en": "Her husband cooks very well.",
+		"ex_en": "My husband cooks very well.",
 		"ex_ar": "زوجي يطبخ جيدًا.",
 		"src": "book p92",
 		"section": "U2S1"
@@ -14945,8 +19848,8 @@ var U2 = [
 		"ar": "عم أو خال",
 		"note_ar": "الكلمة الإنجليزية واحدة للأقارب من جهة الأب والأم.",
 		"pos": "اسم",
-		"ex_en": "His uncle lives in another city.",
-		"ex_ar": "عمي يعيش في الإسكندرية.",
+		"ex_en": "His uncle lives in Alexandria.",
+		"ex_ar": "عمه يعيش في الإسكندرية.",
 		"src": "book p18",
 		"section": "U2S2"
 	},
@@ -14957,7 +19860,7 @@ var U2 = [
 		"ar": "عمة أو خالة",
 		"note_ar": "الكلمة الإنجليزية واحدة للأقارب من جهة الأب والأم.",
 		"pos": "اسم",
-		"ex_en": "Her aunt has three children.",
+		"ex_en": "My aunt has three children.",
 		"ex_ar": "خالتي لديها ثلاثة أطفال.",
 		"src": "book p18",
 		"section": "U2S2"
@@ -14966,10 +19869,10 @@ var U2 = [
 		"id": "U2-11",
 		"unit": "U2",
 		"en": "grandfather",
-		"ar": "جَدّ",
+		"ar": "جد",
 		"pos": "اسم",
-		"ex_en": "His grandfather is eighty.",
-		"ex_ar": "جدي عمره ثمانون سَنَة.",
+		"ex_en": "Her grandfather is eighty.",
+		"ex_ar": "جدها عمره ثمانون سنة.",
 		"src": "book p18",
 		"section": "U2S2"
 	},
@@ -14979,7 +19882,7 @@ var U2 = [
 		"en": "grandmother",
 		"ar": "جدة",
 		"pos": "اسم",
-		"ex_en": "His grandmother lives with them.",
+		"ex_en": "My grandmother lives with us.",
 		"ex_ar": "جدتي تعيش معنا.",
 		"src": "book p18",
 		"section": "U2S2"
@@ -14991,8 +19894,8 @@ var U2 = [
 		"ar": "ابن العم أو الخال",
 		"note_ar": "وتشمل ابنة العم أو الخال، وأبناء العمة والخالة.",
 		"pos": "اسم",
-		"ex_en": "Her cousin is a doctor.",
-		"ex_ar": "ابن عمي طبيب.",
+		"ex_en": "His cousin is a doctor.",
+		"ex_ar": "ابن عمه طبيب.",
 		"src": "book p18",
 		"section": "U2S2"
 	},
@@ -15002,7 +19905,7 @@ var U2 = [
 		"en": "child",
 		"ar": "طفل",
 		"pos": "اسم",
-		"ex_en": "Their child is three years old.",
+		"ex_en": "My child is three years old.",
 		"ex_ar": "طفلي عمره ثلاث سنوات.",
 		"src": "book p19",
 		"section": "U2S2"
@@ -15014,7 +19917,7 @@ var U2 = [
 		"ar": "أطفال",
 		"pos": "اسم",
 		"ex_en": "They have two children.",
-		"ex_ar": "لدي طفلان.",
+		"ex_ar": "لديهم طفلان.",
 		"src": "book p19",
 		"section": "U2S2"
 	},
@@ -15024,8 +19927,8 @@ var U2 = [
 		"en": "parents",
 		"ar": "الوالدان",
 		"pos": "اسم",
-		"ex_en": "Her parents live in another city.",
-		"ex_ar": "والداي يعيشان في القاهرة.",
+		"ex_en": "Her parents live in Cairo.",
+		"ex_ar": "والداها يعيشان في القاهرة.",
 		"src": "book p19",
 		"section": "U2S2"
 	},
@@ -15046,7 +19949,7 @@ var U2 = [
 		"en": "family",
 		"ar": "عائلة",
 		"pos": "اسم",
-		"ex_en": "How many people are in your family?",
+		"ex_en": "This is my family.",
 		"ex_ar": "هذه عائلتي.",
 		"src": "added",
 		"section": "U2S2"
@@ -15168,10 +20071,10 @@ var U3 = [
 		"id": "U3-13",
 		"unit": "U3",
 		"en": "year",
-		"ar": "سَنَة",
+		"ar": "سنة",
 		"pos": "اسم",
-		"ex_en": "We go to the sea every year.",
-		"ex_ar": "نذهب إلى مصر كل سَنَة.",
+		"ex_en": "We go to Egypt every year.",
+		"ex_ar": "نذهب إلى مصر كل سنة.",
 		"src": "book p10",
 		"section": "U3S2"
 	},
@@ -15595,7 +20498,7 @@ var U5 = [
 		"en": "kitchen",
 		"ar": "مطبخ",
 		"pos": "اسم",
-		"ex_en": "Her mother is in the kitchen.",
+		"ex_en": "My mother is in the kitchen.",
 		"ex_ar": "أمي في المطبخ.",
 		"src": "book p53",
 		"section": "U5S1"
@@ -15659,11 +20562,11 @@ var U5 = [
 		"id": "U5-14",
 		"unit": "U5",
 		"en": "light",
-		"ar": "مصباح",
-		"note_ar": "أيضًا ضوء.",
+		"ar": "ضوء",
+		"note_ar": "أيضًا النور.",
 		"pos": "اسم",
 		"ex_en": "Please turn on the light.",
-		"ex_ar": "أضئ المصباح، من فضلك.",
+		"ex_ar": "أضئ الضوء، من فضلك.",
 		"src": "added",
 		"section": "U5S2"
 	},
@@ -16007,7 +20910,7 @@ var U7 = [
 		"id": "U7-5",
 		"unit": "U7",
 		"en": "tooth",
-		"ar": "سِنّ",
+		"ar": "سن",
 		"pos": "اسم",
 		"ex_en": "My tooth hurts.",
 		"ex_ar": "عندي ألم في الأسنان.",
@@ -16018,7 +20921,7 @@ var U7 = [
 		"id": "U7-6",
 		"unit": "U7",
 		"en": "back",
-		"ar": "ظَهْر",
+		"ar": "ظهر",
 		"pos": "اسم",
 		"ex_en": "My back hurts after work.",
 		"ex_ar": "ظهري يؤلمني بعد العمل.",
@@ -16040,7 +20943,7 @@ var U7 = [
 		"id": "U7-8",
 		"unit": "U7",
 		"en": "pain",
-		"ar": "أَلَم",
+		"ar": "ألم",
 		"pos": "اسم",
 		"ex_en": "I have a pain in my leg.",
 		"ex_ar": "عندي ألم في ساقي.",
@@ -16399,7 +21302,7 @@ var U8 = [
 		"ar": "كل يوم",
 		"pos": "ظرف زمان",
 		"ex_en": "I study English at home every day.",
-		"ex_ar": "أدرس الإنجليزية كل يوم.",
+		"ex_ar": "أدرس الإنجليزية في البيت كل يوم.",
 		"src": "added",
 		"section": "U8S3"
 	},
@@ -16476,10 +21379,10 @@ var U9 = [
 		"id": "U9-1",
 		"unit": "U9",
 		"en": "have",
-		"ar": "يملك",
+		"ar": "لديه",
 		"pos": "فعل",
 		"ex_en": "I had a small car last year.",
-		"ex_ar": "كنت أملك سيارة صغيرة العام الماضي.",
+		"ex_ar": "كان لديّ سيارة صغيرة العام الماضي.",
 		"src": "added",
 		"section": "U9S1"
 	},
@@ -16879,10 +21782,10 @@ var A2U1 = [
 		"id": "A2U1-14",
 		"unit": "A2U1",
 		"en": "favour",
-		"ar": "خدمة",
+		"ar": "معروف",
 		"pos": "اسم",
 		"ex_en": "Could you do me a favour?",
-		"ex_ar": "هل يمكنك أن تسدي لي خدمة؟",
+		"ex_ar": "هل يمكنك أن تسدي لي معروفًا؟",
 		"text": "D46",
 		"group": "الاستراحة والفريق",
 		"src": "added",
@@ -17010,10 +21913,10 @@ var A2U1 = [
 		"id": "A2U1-24",
 		"unit": "A2U1",
 		"en": "lend",
-		"ar": "يُعير",
+		"ar": "يُقرض",
 		"pos": "فعل",
 		"ex_en": "Could you lend me your phone?",
-		"ex_ar": "هل يمكنك أن تعيرني هاتفك؟",
+		"ex_ar": "هل يمكنك أن تقرضني هاتفك؟",
 		"text": "D46",
 		"group": "النموذج والتوقيع",
 		"src": "added",
@@ -17400,7 +22303,7 @@ var A2U1_GRAMMAR = [{
 	"title_ar": "Could: الطلب المؤدب",
 	"title_en": "could for polite requests",
 	"book_ref": "",
-	"rule_ar": "للطلب بلطف نستخدم Could بدل Can: Could you help me? ولطلب شيء لنفسك: Could I borrow your pen? و Could أهدأ من Can، فنستخدمها مع من لا نعرفه أو مع المدير، و can تبقى مع الأصدقاء. وبعد Could يأتي الفعل في المصدر بلا to.",
+	"rule_ar": "للطلب بلطف نستخدم Could بدل Can:\nCould you help me?\nولطلب شيء لنفسك:\nCould I borrow your pen?\nو Could أهدأ من Can، فنستخدمها مع من لا نعرفه أو مع المدير، و can تبقى مع الأصدقاء. وبعد Could يأتي الفعل في المصدر بلا to.",
 	"forms": [
 		{
 			"label": "طلب من شخص",
@@ -17419,7 +22322,7 @@ var A2U1_GRAMMAR = [{
 			"example": "Sorry, I can't. / Sorry, not now."
 		}
 	],
-	"common_mistake_ar": "الخطأ|Could you to help me?\nالصواب|Could you help me?",
+	"common_mistake_ar": "الخطأ|\nCould you to help me?\nالصواب|\nCould you help me?\n",
 	"example": "Could you help me with this form? / Could I borrow your pen? / Sorry, I can't right now.",
 	"examples": [
 		"Could you help me with this form?",
@@ -17503,10 +22406,10 @@ var A2U1_GRAMMAR = [{
 	"unit": "A2U1",
 	"block": "B",
 	"family": "G1",
-	"title_ar": "الضمائر الانعكاسية: myself و yourself",
+	"title_ar": "الضمائر الانعكاسية: myself و yourself و herself",
 	"title_en": "reflexive pronouns",
 	"book_ref": "",
-	"rule_ar": "نستخدم الضمير الانعكاسي حين يكون الفاعل والمفعول شخصًا واحدًا: I introduced myself. وبعد by تعني أنك فعلت الشيء وحدك بلا مساعدة: I did it by myself. ولا نضيفها بعد فعل لا يحتاج مفعولًا، فنقول I woke up وليس I woke up myself.",
+	"rule_ar": "نستخدم الضمير الانعكاسي حين يكون الفاعل والمفعول شخصًا واحدًا:\nI introduced myself.\nوبعد by تعني أنك فعلت الشيء وحدك بلا مساعدة:\nI did it by myself.\nولا نضيفها بعد فعل لا يحتاج مفعولًا، فنقول\nI woke up\nوليس\nI woke up myself.",
 	"forms": [
 		{
 			"label": "أنا",
@@ -17525,7 +22428,7 @@ var A2U1_GRAMMAR = [{
 			"example": "We enjoyed ourselves. / They introduced themselves."
 		}
 	],
-	"common_mistake_ar": "الخطأ|I introduced me to the team.\nالصواب|I introduced myself to the team.",
+	"common_mistake_ar": "الخطأ|\nI introduced me to the team.\nالصواب|\nI introduced myself to the team.\n",
 	"example": "I introduced myself to the team. / She introduced herself to the manager. / Did you do it by yourself?",
 	"examples": [
 		"I introduced myself to the team.",
@@ -18352,10 +23255,10 @@ var A2U2 = [
 		"id": "A2U2-39",
 		"unit": "A2U2",
 		"en": "pick",
-		"ar": "يختار",
+		"ar": "ينتقي",
 		"pos": "فعل",
 		"ex_en": "Could you pick a smaller one for me?",
-		"ex_ar": "هل يمكنك أن تختار لي واحدًا أصغر؟",
+		"ex_ar": "هل يمكنك أن تنتقي لي واحدًا أصغر؟",
 		"text": "D49",
 		"src": "added",
 		"group": "الإرجاع والاستبدال",
@@ -19042,7 +23945,7 @@ var A2U4 = [
 		"id": "A2U4-1",
 		"unit": "A2U4",
 		"en": "reservation",
-		"ar": "حجز",
+		"ar": "حجز مُسبق",
 		"pos": "اسم",
 		"ex_en": "I have a reservation for tonight.",
 		"ex_ar": "لدي حجز لليلة.",
@@ -19458,10 +24361,10 @@ var A2U4 = [
 		"id": "A2U4-34",
 		"unit": "A2U4",
 		"en": "check out",
-		"ar": "يسجل المغادرة",
+		"ar": "يُنهي التسجيل عند المغادرة",
 		"pos": "فعل",
 		"ex_en": "What time do I check out?",
-		"ex_ar": "في أي ساعة أسجل المغادرة؟",
+		"ex_ar": "في أي ساعة أنهي التسجيل عند المغادرة؟",
 		"text": "D56",
 		"src": "added",
 		"group": "المشكلة والحل",
@@ -19575,10 +24478,10 @@ var A2U4 = [
 		"id": "A2U4-43",
 		"unit": "A2U4",
 		"en": "charge",
-		"ar": "رسم",
+		"ar": "تكلفة",
 		"pos": "اسم",
 		"ex_en": "There is no charge for the garage.",
-		"ex_ar": "لا توجد رسوم للمرآب.",
+		"ex_ar": "لا توجد تكلفة للمرآب.",
 		"text": "D56",
 		"src": "added",
 		"group": "المشكلة والحل",
@@ -21257,10 +26160,10 @@ var A2U7 = [
 		"id": "A2U7-18",
 		"unit": "A2U7",
 		"en": "repair",
-		"ar": "يصلح",
+		"ar": "يرمّم ما تعطّل",
 		"pos": "فعل",
 		"ex_en": "Did he repair the leak?",
-		"ex_ar": "هل أصلح التسريب؟",
+		"ex_ar": "هل رمّم ما تعطّل في التسريب؟",
 		"text": "D64",
 		"group": "البيت والعطل",
 		"src": "added",
@@ -21504,10 +26407,10 @@ var A2U7 = [
 		"id": "A2U7-37",
 		"unit": "A2U7",
 		"en": "spill",
-		"ar": "يسكب",
+		"ar": "يُريق",
 		"pos": "فعل",
 		"ex_en": "I spilled water on the floor.",
-		"ex_ar": "سكبت ماءً على الأرض.",
+		"ex_ar": "أرقت ماءً على الأرض.",
 		"text": "D64",
 		"group": "الليل والنوم",
 		"src": "added",
@@ -21880,10 +26783,10 @@ var A2U8 = [
 		"id": "A2U8-14",
 		"unit": "A2U8",
 		"en": "reschedule",
-		"ar": "يعيد تحديد الموعد",
+		"ar": "يحدّد موعدًا جديدًا",
 		"pos": "فعل",
 		"ex_en": "I need to reschedule the interview.",
-		"ex_ar": "أحتاج أن أعيد تحديد موعد المقابلة.",
+		"ex_ar": "أحتاج أن أحدّد موعدًا جديدًا للمقابلة.",
 		"text": "D67",
 		"group": "التغيير والإلغاء",
 		"src": "added",
@@ -22140,10 +27043,10 @@ var A2U8 = [
 		"id": "A2U8-34",
 		"unit": "A2U8",
 		"en": "abroad",
-		"ar": "في الخارج",
+		"ar": "في بلد أجنبي",
 		"pos": "ظرف",
 		"ex_en": "The flight abroad is at four.",
-		"ex_ar": "الرحلة إلى الخارج في الرابعة.",
+		"ex_ar": "الرحلة إلى بلد أجنبي في الرابعة.",
 		"text": "D67",
 		"group": "المناسبات والزيارات",
 		"src": "added",
@@ -22260,7 +27163,7 @@ var A2U8 = [
 		"ar": "صالة رياضة",
 		"pos": "اسم",
 		"ex_en": "The gym class is weekly.",
-		"ex_ar": "دَرْس الصالة الرياضية أسبوعي.",
+		"ex_ar": "درس الصالة الرياضية أسبوعي.",
 		"text": "D67",
 		"group": "المواعيد الشخصية",
 		"src": "added",
@@ -22273,7 +27176,7 @@ var A2U8 = [
 		"ar": "أسبوعي",
 		"pos": "صفة",
 		"ex_en": "I have a weekly class.",
-		"ex_ar": "لديّ دَرْس أسبوعي.",
+		"ex_ar": "لديّ درس أسبوعي.",
 		"text": "D67",
 		"group": "المواعيد الشخصية",
 		"src": "added",
@@ -22390,7 +27293,7 @@ var A2U3_GRAMMAR = [{
 	"unit": "A2U3",
 	"title_ar": "should: النصيحة",
 	"title_en": "should: advice",
-	"rule_ar": "should تأتي مع كل الضمائر بلا تغيير، وبعدها الفعل في المصدر بلا to. للإيجاب: You should rest. وللنفي: You shouldn't work. وللسؤال: Should I take it? ولا نضيف s مع he أو she.",
+	"rule_ar": "should تأتي مع كل الضمائر بلا تغيير، وبعدها الفعل في المصدر بلا to. للإيجاب:\nYou should rest.\nوللنفي:\nYou shouldn't work.\nوللسؤال:\nShould I take it?\nولا نضيف s مع he أو she.",
 	"forms": [
 		{
 			"label": "إيجاب",
@@ -22405,7 +27308,7 @@ var A2U3_GRAMMAR = [{
 			"example": "Should I take it?"
 		}
 	],
-	"common_mistake_ar": "بعد should يأتي المصدر بلا to.\nالخطأ|You should to rest.\nالصواب|You should rest.",
+	"common_mistake_ar": "بعد should يأتي المصدر بلا to.\nالخطأ|\nYou should to rest.\nالصواب|\nYou should rest.\n",
 	"example": "You should rest, and you shouldn't carry heavy bags. Should I take the tablets?",
 	"examples": [
 		"You should rest.",
@@ -22483,7 +27386,7 @@ var A2U3_GRAMMAR = [{
 	"unit": "A2U3",
 	"title_ar": "to و because و so: الغرض والسبب والنتيجة",
 	"title_en": "to, because and so",
-	"rule_ar": "to تأتي قبل الفعل لتقول الغرض: I came to see the doctor. و because تشرح السبب وتأتي بعدها جملة كاملة: I am here because I have a pain. و so تقول النتيجة وتأتي بعدها جملة كاملة: I was tired, so I went home.",
+	"rule_ar": "to تأتي قبل الفعل لتقول الغرض:\nI came to see the doctor.\nو because تشرح السبب وتأتي بعدها جملة كاملة:\nI am here because I have a pain.\nو so تقول النتيجة وتأتي بعدها جملة كاملة:\nI was tired\n,\nso I went home.",
 	"forms": [
 		{
 			"label": "الغرض",
@@ -22498,7 +27401,7 @@ var A2U3_GRAMMAR = [{
 			"example": "I was tired, so I went home."
 		}
 	],
-	"common_mistake_ar": "بعد to يأتي فعل بلا فاعل.\nالخطأ|I came to I see the doctor.\nالصواب|I came to see the doctor.",
+	"common_mistake_ar": "بعد to يأتي فعل بلا فاعل.\nالخطأ|\nI came to I see the doctor.\nالصواب|\nI came to see the doctor.\n",
 	"example": "I came to see the doctor because my back hurts, so I took the morning off.",
 	"examples": [
 		"I came to see the doctor.",
@@ -22796,9 +27699,9 @@ var A2U4_GRAMMAR = [{
 	"block": "A",
 	"family": "",
 	"unit": "A2U4",
-	"title_ar": "المضارع المستمر: ما يحدث الآن",
+	"title_ar": "المضارع المستمر",
 	"title_en": "Present continuous: happening now",
-	"rule_ar": "المضارع المستمر يُبنى من am أو is أو are ثم الفعل مع ing، ويصف ما يحدث الآن أو ترتيبًا مؤقتًا: I am staying in this hotel for two nights. والنفي: I am not staying tonight. والسؤال: Are you staying tonight?",
+	"rule_ar": "المضارع المستمر يُبنى من am أو is أو are ثم الفعل مع ing، ويصف ما يحدث الآن أو ترتيبًا مؤقتًا:\nI am staying in this hotel for two nights.\nوالنفي:\nI am not staying tonight.\nوالسؤال:\nAre you staying tonight?",
 	"forms": [
 		{
 			"label": "إيجاب",
@@ -22813,7 +27716,7 @@ var A2U4_GRAMMAR = [{
 			"example": "Are you staying tonight?"
 		}
 	],
-	"common_mistake_ar": "بعد am أو is أو are يأتي الفعل مع ing.\nالخطأ|I am stay in room twelve.\nالصواب|I am staying in room twelve.",
+	"common_mistake_ar": "بعد am أو is أو are يأتي الفعل مع ing.\nالخطأ|\nI am stay in room twelve.\nالصواب|\nI am staying in room twelve.\n",
 	"example": "I am staying in this hotel for two nights, and my friend is waiting in the room.",
 	"examples": [
 		"I am staying for two nights.",
@@ -22891,7 +27794,7 @@ var A2U4_GRAMMAR = [{
 	"unit": "A2U4",
 	"title_ar": "there is و there are",
 	"title_en": "there is and there are",
-	"rule_ar": "there is مع المفرد وغير المعدود: There is a towel. There is a lot of luggage. و there are مع الجمع: There are two towels. والنفي: There isn't و There aren't. والسؤال: Is there...? و Are there...?",
+	"rule_ar": "there is\nمع المفرد وغير المعدود:\nThere is a towel.\nThere is a lot of luggage.\nو there are\nمع الجمع:\nThere are two towels.\nوالنفي:\nThere isn't\nو\nThere aren't.\nوالسؤال:\nIs there.\n..? و\nAre there.\n..?",
 	"forms": [
 		{
 			"label": "مفرد",
@@ -22906,7 +27809,7 @@ var A2U4_GRAMMAR = [{
 			"example": "Is there a garage?"
 		}
 	],
-	"common_mistake_ar": "مع الجمع نستخدم there are.\nالخطأ|There is two towels in the room.\nالصواب|There are two towels in the room.",
+	"common_mistake_ar": "مع الجمع نستخدم\nthere are.\nالخطأ|\nThere is two towels in the room.\nالصواب|\nThere are two towels in the room.\n",
 	"example": "There is a lot of luggage in the car, and there are two towels in the room.",
 	"examples": [
 		"There is a towel in the room.",
@@ -23241,15 +28144,15 @@ var A2U2_GRAMMAR = [{
 	"title_ar": "one و ones بدل تكرار الاسم",
 	"title_en": "one and ones instead of repeating the noun",
 	"book_ref": "",
-	"rule_ar": "نستخدم one بدل الاسم المفرد الذي ذكرناه من قبل، و ones بدل الجمع: I'd like the blue one. وبعد الصفة أو بعد this و that و the نضع one ولا نكرر الاسم: the small one، these ones. وفي السؤال عن الاختيار نقول which one؟",
+	"rule_ar": "نستخدم one بدل الاسم المفرد الذي ذكرناه من قبل، و ones بدل الجمع:\nI'd like the leather one.\nوبعد الصفة أو بعد this و that و the نضع one ولا نكرر الاسم:\nthe large one\n،\nthese ones.\nوفي السؤال عن الاختيار نقول\nwhich one\n؟",
 	"forms": [
 		{
 			"label": "مفرد",
-			"example": "the blue one / a small one / this one"
+			"example": "the leather one / a large one / this one"
 		},
 		{
 			"label": "جمع",
-			"example": "the blue ones / larger ones / these ones"
+			"example": "the wool ones / looser ones / these ones"
 		},
 		{
 			"label": "سؤال",
@@ -23257,15 +28160,15 @@ var A2U2_GRAMMAR = [{
 		},
 		{
 			"label": "بعد صفة",
-			"example": "I'd like a larger one. / Do you have cheaper ones?"
+			"example": "I'd like a large one. / Do you have cotton ones?"
 		}
 	],
-	"common_mistake_ar": "الخطأ|I'd like the blue.\nالصواب|I'd like the blue one.",
-	"example": "I'd like the blue one. / These are too small. Do you have larger ones? / Which one do you prefer?",
+	"common_mistake_ar": "الخطأ|\nI'd like the leather.\nالصواب|\nI'd like the leather one.\n",
+	"example": "I'd like the leather one. / These socks are too tight. Do you have looser ones? / Which one do you prefer, the cotton or the wool?",
 	"examples": [
-		"I'd like the blue one.",
-		"Do you have larger ones?",
-		"Which one do you prefer?"
+		"I'd like the leather one.",
+		"These socks are too tight. Do you have looser ones?",
+		"Which one do you prefer, the cotton or the wool?"
 	],
 	"exercises": [
 		{
@@ -23345,7 +28248,7 @@ var A2U2_GRAMMAR = [{
 	"title_ar": "too و enough",
 	"title_en": "too and enough",
 	"book_ref": "",
-	"rule_ar": "too تعني أكثر من اللازم، فتقول إن الشيء لا يناسبك: It's too tight. و enough تعني بالقدر الكافي، وتأتي بعد الصفة: It's not big enough. ولا نستخدم very مكان too، لأن very تصف ولا تشكو.",
+	"rule_ar": "too تعني أكثر من اللازم، فتقول إن الشيء لا يناسبك:\nIt's too tight.\nو enough تعني بالقدر الكافي، وتأتي بعد الصفة:\nIt's not big enough.\nولا نستخدم very مكان too، لأن very تصف ولا تشكو.",
 	"forms": [
 		{
 			"label": "أكثر من اللازم",
@@ -23364,7 +28267,7 @@ var A2U2_GRAMMAR = [{
 			"example": "too + صفة / صفة + enough"
 		}
 	],
-	"common_mistake_ar": "الخطأ|It's very tight for me.\nالصواب|It's too tight for me.",
+	"common_mistake_ar": "الخطأ|\nIt's very tight for me.\nالصواب|\nIt's too tight for me.\n",
 	"example": "It's too tight. / It's not big enough. / These shoes are too small for me.",
 	"examples": [
 		"It's too tight.",
@@ -23658,31 +28561,31 @@ var A2U5_GRAMMAR = [{
 	"title_ar": "المعدود وغير المعدود: much و many",
 	"title_en": "countable and uncountable in negatives and questions",
 	"book_ref": "",
-	"rule_ar": "الأسماء غير المعدودة مثل water و bread و rice و sugar لا تُجمع ولا نضع قبلها a، ونسأل عنها بـ How much. والأسماء المعدودة مثل egg و plate لها جمع، ونسأل عنها بـ How many. وفي النفي نقول I don't want much rice و I don't want many eggs. و How much وحدها تسأل عن السعر أيضًا: How much is the soup؟",
+	"rule_ar": "الأسماء غير المعدودة مثل sauce و pasta و pepper لا تُجمع ولا نضع قبلها a، ونسأل عنها بـ How much.\nوالأسماء المعدودة مثل plate و fork لها جمع، ونسأل عنها بـ\nHow many.\nوفي النفي نقول\nI don't want much pepper\nو\nI don't want many plates.\nو\nHow much\nوحدها تسأل عن السعر أيضًا:\nHow much is the salad\n؟",
 	"forms": [
 		{
 			"label": "غير معدود",
-			"example": "How much water? / Not much. / I don't want much sugar."
+			"example": "How much sauce? / Not much. / I don't want much pepper."
 		},
 		{
 			"label": "معدود",
-			"example": "How many eggs? / Not many. / There aren't many plates."
+			"example": "How many plates? / Not many. / There aren't many forks."
 		},
 		{
 			"label": "المثبت",
-			"example": "I want a lot of rice. / There are a lot of eggs."
+			"example": "I want a lot of pasta. / There are a lot of nuts."
 		},
 		{
 			"label": "السعر",
-			"example": "How much is the soup? / How much are the eggs?"
+			"example": "How much is the salad? / How much are the starters?"
 		}
 	],
-	"common_mistake_ar": "الخطأ|How much eggs do you want?\nالصواب|How many eggs do you want?",
-	"example": "How much water do you want? / How many eggs are there? / I don't want much sugar.",
+	"common_mistake_ar": "الخطأ|\nHow much plates do you want?\nالصواب|\nHow many plates do you want?\n",
+	"example": "How much sauce do you want? / How many plates are there? / I don't want much pepper.",
 	"examples": [
-		"How much water do you want?",
-		"How many eggs are there?",
-		"I don't want much sugar."
+		"How much sauce do you want?",
+		"How many plates are there?",
+		"I don't want much pepper."
 	],
 	"exercises": [
 		{
@@ -23757,7 +28660,7 @@ var A2U5_GRAMMAR = [{
 	"title_ar": "some و any: العرض والطلب",
 	"title_en": "some and any in offers and requests",
 	"book_ref": "",
-	"rule_ar": "نستخدم some في العرض والطلب حين نتوقع أن الجواب نعم: Would you like some bread؟ و Can I have some water؟ ونستخدم any في النفي والسؤال الذي لا نعرف جوابه: I don't want any sugar. و Is there any ice؟ فالفرق ليس في الجملة بل في نيتك: some حين تريد أن يُقبل الطلب، و any حين تسأل ولا تدري.",
+	"rule_ar": "نستخدم some في العرض والطلب حين نتوقع أن الجواب نعم:\nWould you like some bread\n؟ و Can I have some water\n؟ ونستخدم any في النفي والسؤال الذي لا نعرف جوابه:\nI don't want any sugar.\nو\nIs there any ice\n؟ فالفرق ليس في الجملة بل في نيتك: some حين تريد أن يُقبل الطلب، و any حين تسأل ولا تدري.",
 	"forms": [
 		{
 			"label": "عرض",
@@ -23776,7 +28679,7 @@ var A2U5_GRAMMAR = [{
 			"example": "Is there any milk? / Are there any nuts in this dish?"
 		}
 	],
-	"common_mistake_ar": "الخطأ|I don't want some pepper.\nالصواب|I don't want any pepper.",
+	"common_mistake_ar": "الخطأ|\nI don't want some pepper.\nالصواب|\nI don't want any pepper.\n",
 	"example": "Would you like some bread? / Can I have some water, please? / I don't want any sugar.",
 	"examples": [
 		"Would you like some bread?",
@@ -24120,7 +29023,7 @@ var A2U6_GRAMMAR = [{
 	"title_ar": "حروف الجر للحركة: through و across و along",
 	"title_en": "prepositions of movement",
 	"book_ref": "",
-	"rule_ar": "حروف الجر للمكان تقول أين أنت، وحروف الحركة تقول من أين إلى أين تمشي. نقول go to the station و go into the tunnel و come out of the station. و through تعني داخل شيء ثم خارجه: through the tunnel. و across تعني على سطح تعبره: across the road. و along تعني بمحاذاة: along the street. و past تعني تمر بشيء وتتركه: past the roundabout. و over و under فوق وتحت.",
+	"rule_ar": "حروف الجر للمكان تقول أين أنت، وحروف الحركة تقول من أين إلى أين تمشي. نقول\ngo to the station\nو\ngo into the tunnel\nو\ncome out of the station.\nو through تعني داخل شيء ثم خارجه:\nthrough the tunnel.\nو across تعني على سطح تعبره:\nacross the road.\nو along تعني بمحاذاة:\nalong the street.\nو past تعني تمر بشيء وتتركه:\npast the roundabout.\nو over و under فوق وتحت.",
 	"forms": [
 		{
 			"label": "إلى داخل",
@@ -24143,7 +29046,7 @@ var A2U6_GRAMMAR = [{
 			"example": "The bus goes over the bridge. / The metro goes under it."
 		}
 	],
-	"common_mistake_ar": "الخطأ|Go across the tunnel.\nالصواب|Go through the tunnel.",
+	"common_mistake_ar": "الخطأ|\nGo across the tunnel.\nالصواب|\nGo through the tunnel.\n",
 	"example": "Go through the tunnel and along the street. / The bus goes over the bridge. / Walk past the roundabout.",
 	"examples": [
 		"Go through the tunnel and along the street.",
@@ -24223,7 +29126,7 @@ var A2U6_GRAMMAR = [{
 	"title_ar": "when و before و after: الجملة الزمنية",
 	"title_en": "when, before and after",
 	"book_ref": "",
-	"rule_ar": "الجملة الزمنية تقول متى يحدث الشيء: when تحدد الوقت، و before تعني قبل، و after تعني بعد. وبعد when و before و after يأتي فعل في المضارع حتى لو كان الكلام عن الغد: When I arrive, I will call you، ولا نقول When I will arrive. ويمكن أن يأتي بعدها اسم فقط: before lunch و after work.",
+	"rule_ar": "الجملة الزمنية تقول متى يحدث الشيء: when تحدد الوقت، و before تعني قبل، و after تعني بعد. وبعد when و before و after يأتي فعل في المضارع حتى لو كان الكلام عن الغد:\nWhen I arrive\n,\nI will call you\n، ولا نقول\nWhen I will arrive.\nويمكن أن يأتي بعدها اسم فقط:\nbefore lunch\nو\nafter work.",
 	"forms": [
 		{
 			"label": "when",
@@ -24242,7 +29145,7 @@ var A2U6_GRAMMAR = [{
 			"example": "before the meeting / after the film"
 		}
 	],
-	"common_mistake_ar": "الخطأ|When I will arrive, I will call you.\nالصواب|When I arrive, I will call you.",
+	"common_mistake_ar": "الخطأ|\nWhen I will arrive, I will call you.\nالصواب|\nWhen I arrive, I will call you.\n",
 	"example": "When you reach the square, turn left. / Call me before you leave. / After work, I go home.",
 	"examples": [
 		"When you reach the square, turn left.",
@@ -24579,10 +29482,10 @@ var A2U7_GRAMMAR = [{
 	"unit": "A2U7",
 	"block": "F",
 	"family": "G45",
-	"title_ar": "الماضي المستمر: ما كنت أفعله",
+	"title_ar": "الماضي المستمر",
 	"title_en": "the past continuous",
 	"book_ref": "",
-	"rule_ar": "الماضي المستمر يصف شيئًا كان جاريًا في وقت مضى: I was cooking. يُبنى من was أو were ثم الفعل مع ing، ويُستخدم حين يقطع حدث قصير ما كنت تفعله: I was cooking when the phone rang. والنفي: I was not cooking. والسؤال: Were you cooking?",
+	"rule_ar": "الماضي المستمر يصف شيئًا كان جاريًا في وقت مضى:\nI was cooking.\nيُبنى من was أو were ثم الفعل مع ing، ويُستخدم حين يقطع حدث قصير ما كنت تفعله:\nI was cooking when the phone rang.\nوالنفي:\nI was not cooking.\nوالسؤال:\nWere you cooking?",
 	"forms": [
 		{
 			"label": "مثبت",
@@ -24601,7 +29504,7 @@ var A2U7_GRAMMAR = [{
 			"example": "I was cooking when the phone rang."
 		}
 	],
-	"common_mistake_ar": "الخطأ|I was cook when the phone rang.\nالصواب|I was cooking when the phone rang.",
+	"common_mistake_ar": "الخطأ|\nI was cook when the phone rang.\nالصواب|\nI was cooking when the phone rang.\n",
 	"example": "I was cooking when the phone rang. / They were waiting outside. / Was she awake at midnight?",
 	"examples": [
 		"I was cooking when the phone rang.",
@@ -24681,10 +29584,10 @@ var A2U7_GRAMMAR = [{
 	"unit": "A2U7",
 	"block": "F",
 	"family": "G52",
-	"title_ar": "الماضي البسيط أم المستمر: while و when",
+	"title_ar": "ما حدث مرة وما كان يجري",
 	"title_en": "past simple against past continuous",
 	"book_ref": "",
-	"rule_ar": "الحدث الطويل الذي كان جاريًا يأخذ الماضي المستمر، والحدث القصير الذي قطعه يأخذ الماضي البسيط: I was cooking when the phone rang. ومع while نستخدم عادةً الماضي المستمر: While I was cooking, the phone rang. ومع when نستخدم الماضي البسيط للحدث القصير: When the phone rang, I was cooking.",
+	"rule_ar": "الحدث الطويل الذي كان جاريًا يأخذ الماضي المستمر، والحدث القصير الذي قطعه يأخذ الماضي البسيط:\nI was cooking when the phone rang.\nومع while نستخدم عادةً الماضي المستمر:\nWhile I was cooking\n,\nthe phone rang.\nومع when نستخدم الماضي البسيط للحدث القصير:\nWhen the phone rang\n,\nI was cooking.",
 	"forms": [
 		{
 			"label": "الحدث الطويل",
@@ -24703,7 +29606,7 @@ var A2U7_GRAMMAR = [{
 			"example": "When the phone rang, I was cooking."
 		}
 	],
-	"common_mistake_ar": "الخطأ|While I cooked, the phone rang.\nالصواب|While I was cooking, the phone rang.",
+	"common_mistake_ar": "الخطأ|\nWhile I cooked, the phone rang.\nالصواب|\nWhile I was cooking, the phone rang.\n",
 	"example": "While I was cooking, the phone rang. / When she arrived, we were eating. / I was asleep when he knocked.",
 	"examples": [
 		"While I was cooking, the phone rang.",
@@ -25051,7 +29954,7 @@ var A2U8_GRAMMAR = [{
 	"title_ar": "going to: الخطة التي قرّرتها",
 	"title_en": "be going to: plans and intentions",
 	"book_ref": "",
-	"rule_ar": "نستخدم going to للخطة التي قرّرتها قبل أن تتكلم، وللشيء الذي تراه واضحًا أمامك: I am going to book the ticket. ويُبنى من am أو is أو are ثم going to ثم المصدر. والنفي: I am not going to attend. والسؤال: Are you going to attend? ولا نستخدم will هنا، لأن will قرار اللحظة.",
+	"rule_ar": "نستخدم going to\nللخطة التي قرّرتها قبل أن تتكلم، وللشيء الذي تراه واضحًا أمامك:\nI am going to book the ticket.\nويُبنى من am أو is أو are ثم\ngoing to\nثم المصدر. والنفي:\nI am not going to attend.\nوالسؤال:\nAre you going to attend?\nولا نستخدم will هنا، لأن will قرار اللحظة.",
 	"forms": [
 		{
 			"label": "مثبت",
@@ -25070,7 +29973,7 @@ var A2U8_GRAMMAR = [{
 			"example": "She is going to postpone the interview."
 		}
 	],
-	"common_mistake_ar": "الخطأ|I going to book the ticket.\nالصواب|I am going to book the ticket.",
+	"common_mistake_ar": "الخطأ|\nI going to book the ticket.\nالصواب|\nI am going to book the ticket.\n",
 	"example": "I am going to arrange an appointment. / We are not going to attend. / Is she going to accept?",
 	"examples": [
 		"I am going to arrange an appointment.",
@@ -25150,10 +30053,10 @@ var A2U8_GRAMMAR = [{
 	"unit": "A2U8",
 	"block": "H",
 	"family": "A2-57",
-	"title_ar": "المضارع المستمر للموعد المتفق عليه",
+	"title_ar": "موعد اتفقنا عليه",
 	"title_en": "present continuous for future arrangements",
 	"book_ref": "",
-	"rule_ar": "المضارع المستمر يصف موعدًا اتُّفق عليه مع شخص آخر في وقت محدد: I am meeting the dentist at six. الفرق أنه ليس خطة في رأسك وحدك، بل شيء ثبت في التقويم. ويُبنى من am أو is أو are ثم الفعل مع ing، ويأتي معه وقت أو يوم: on Tuesday, at noon. وللخطة وحدها نستخدم going to: I am going to plan my week. والسؤال: Are you meeting him at noon?",
+	"rule_ar": "المضارع المستمر يصف موعدًا اتُّفق عليه مع شخص آخر في وقت محدد:\nI am meeting the dentist at six.\nالفرق أنه ليس خطة في رأسك وحدك، بل شيء ثبت في التقويم. ويُبنى من am أو is أو are ثم الفعل مع ing، ويأتي معه وقت أو يوم:\non Tuesday, at noon.\nوللخطة وحدها نستخدم\ngoing to\n:\nI am going to plan my week.\nوالسؤال:\nAre you meeting him at noon?",
 	"forms": [
 		{
 			"label": "موعد",
@@ -25172,7 +30075,7 @@ var A2U8_GRAMMAR = [{
 			"example": "I am going to plan it. (خطة) / I am meeting him at six. (موعد)"
 		}
 	],
-	"common_mistake_ar": "الخطأ|I meeting the dentist on Tuesday.\nالصواب|I am meeting the dentist on Tuesday.",
+	"common_mistake_ar": "الخطأ|\nI meeting the dentist on Tuesday.\nالصواب|\nI am meeting the dentist on Tuesday.\n",
 	"example": "I am meeting the dentist at six. / She is not coming to the concert. / Are you meeting him at noon?",
 	"examples": [
 		"I am meeting the dentist at six.",
@@ -25412,7 +30315,7 @@ var A2U8_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "That is a lot, and the venue is far. The gym class is weekly, the gallery visit is monthly, and the concert is annual, so this week is unusual.",
-				"ar": "هذا كثير، والمكان بعيد. دَرْس الصالة أسبوعي، وزيارة صالة العرض شهرية، والحفل الموسيقي سنوي، فهذا الأسبوع غير معتاد."
+				"ar": "هذا كثير، والمكان بعيد. درس الصالة أسبوعي، وزيارة صالة العرض شهرية، والحفل الموسيقي سنوي، فهذا الأسبوع غير معتاد."
 			},
 			{
 				"who": "A",
@@ -25538,10 +30441,10 @@ var B1U1 = [
 		"id": "B1U1-3",
 		"unit": "B1U1",
 		"en": "embarrassed",
-		"ar": "محرَج",
+		"ar": "خَجِل",
 		"pos": "صفة",
 		"ex_en": "I have never felt so embarrassed.",
-		"ex_ar": "لم أشعر يومًا أنني محرَج هكذا.",
+		"ex_ar": "لم أشعر يومًا أنني خَجِل هكذا.",
 		"text": "D71",
 		"group": "الشعور بعد التجربة",
 		"src": "added",
@@ -26037,7 +30940,7 @@ var B1U1_PATTERNS = [
 		"unit": "B1U1",
 		"frame": "I have + past participle + since + point in time.",
 		"en": "I have worked here since 2019.",
-		"ar": "أعمل هنا منذ عَام ٢٠١٩.",
+		"ar": "أعمل هنا منذ عام ٢٠١٩.",
 		"when_ar": "تذكر بداية ممتدة إلى الآن",
 		"src": "added"
 	},
@@ -26072,7 +30975,7 @@ var B1U1_PATTERNS = [
 var B1U1_UNIT = {
 	"id": "B1U1",
 	"level": "B1",
-	"title_ar": "الحاضر التام: الخبرة",
+	"title_ar": "المضارع التام: الخبرة",
 	"title_en": "The present perfect: experience",
 	"goal_ar": "تتحدث عن تجاربك: ما فعلته في حياتك، وما لم تفعله بعد، ومنذ متى، وكيف شعرت.",
 	"book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
@@ -26096,205 +30999,318 @@ var B1U1_UNIT = {
 	]
 };
 // src/data/b1u1grammar.ts
-var B1U1_GRAMMAR = [{
-	"id": "B1G1",
-	"order": 78,
-	"level": "B1",
-	"unit": "B1U1",
-	"block": "H",
-	"family": "A2-59",
-	"title_ar": "الحاضر التام: ما هو ومتى نستخدمه",
-	"title_en": "the present perfect: what it is and when",
-	"book_ref": "book B1 unit 1, p29",
-	"rule_ar": "الحاضر التام يربط الماضي بالآن: عمل حدث في وقت غير محدد، أو بدأ في الماضي وما زال، أو انتهى الآن وأثره أمامنا. يُبنى من have أو has ثم التصريف الثالث للفعل: I have watched the match. والنفي: I have not watched it. والسؤال: Have you watched it? ولا نذكر وقتًا منتهيًا معه: لا نقول yesterday مع الحاضر التام.",
-	"forms": [
-		{
-			"label": "مثبت",
-			"example": "I have watched the match. / She has eaten lunch."
-		},
-		{
-			"label": "نفي",
-			"example": "I have not watched it. / He has not finished."
-		},
-		{
-			"label": "سؤال",
-			"example": "Have you watched it? / Has she eaten?"
-		},
-		{
-			"label": "التصريف الثالث",
-			"example": "watched / eaten / been / gone / written"
-		}
-	],
-	"common_mistake_ar": "الخطأ|I have watched the match yesterday.\nالصواب|I watched the match yesterday.",
-	"example": "I have watched the match. / She has eaten lunch. / Have you finished your homework?",
-	"examples": [
-		"I have watched the match.",
-		"She has eaten lunch.",
-		"Have you finished your homework?"
-	],
-	"exercises": [
-		{
-			"kind": "choice",
-			"q": "I ___ watched the match.",
-			"options": [
-				"have",
-				"has",
-				"am",
-				"do"
-			],
-			"answer": 0,
-			"why": "مع I نستخدم have ثم التصريف الثالث."
-		},
-		{
-			"kind": "choice",
-			"q": "She ___ eaten lunch.",
-			"options": [
-				"has",
-				"have",
-				"is",
-				"does"
-			],
-			"answer": 0,
-			"why": "مع she نستخدم has."
-		},
-		{
-			"kind": "fix",
-			"wrong": "I have watched the match yesterday.",
-			"accept": ["I watched the match yesterday."],
-			"why": "مع وقت منتهٍ مثل yesterday نستخدم الماضي البسيط، لا الحاضر التام."
-		},
-		{
-			"kind": "order",
-			"tokens": [
-				"homework",
-				"my",
-				".",
-				"I",
-				"have",
-				"finished"
-			],
-			"answer": "I have finished my homework.",
-			"why": "الفاعل ثم have ثم التصريف الثالث ثم المفعول."
-		},
-		{
-			"kind": "answer",
-			"q": "Have you finished your homework?",
-			"options": [
-				"Yes, I have.",
-				"Yes, I do.",
-				"Yes, I am.",
-				"Yes, I did."
-			],
-			"answer": 0,
-			"why": "الجواب القصير يعيد have نفسها: Yes, I have."
-		},
-		{
-			"kind": "say",
-			"prompt_ar": "تقول إنك شاهدت المباراة، دون ذكر وقت.",
-			"accept": ["I have watched the match.", "I have watched the match already."],
-			"why": "I have watched the match."
-		}
-	],
-	"quiz_ids": []
-}, {
-	"id": "B1G2",
-	"order": 79,
-	"level": "B1",
-	"unit": "B1U1",
-	"block": "H",
-	"family": "A2-60",
-	"title_ar": "for و since و just و already و yet",
-	"title_en": "for, since, just, already and yet",
-	"book_ref": "book B1 unit 1, keyword pages",
-	"rule_ar": "for تأخذ مدة: for two hours, for ten years. وsince تأخذ نقطة بداية: since 2016, since Sunday, since I was five. وjust و already يقفان بين have و التصريف الثالث: I have just eaten. وalready يمكن أن تأتي في آخر الجملة للتأكيد، وفي السؤال للتعبير عن الدهشة: Have you finished already? وyet تأتي في آخر النفي والسؤال: I have not finished yet. / Has he arrived yet?",
-	"forms": [
-		{
-			"label": "for",
-			"example": "I have lived here for ten years."
-		},
-		{
-			"label": "since",
-			"example": "I have lived here since 2016."
-		},
-		{
-			"label": "just / already",
-			"example": "I have just eaten. / I have already eaten."
-		},
-		{
-			"label": "yet",
-			"example": "I have not eaten yet. / Have you eaten yet?"
-		}
-	],
-	"common_mistake_ar": "الخطأ|I have lived here since ten years.\nالصواب|I have lived here for ten years.",
-	"example": "I have lived here for ten years. / I have lived here since 2016. / Have you eaten yet?",
-	"examples": [
-		"I have lived here for ten years.",
-		"I have lived here since 2016.",
-		"Have you eaten yet?"
-	],
-	"exercises": [
-		{
-			"kind": "choice",
-			"q": "I have lived here ___ ten years.",
-			"options": [
-				"for",
-				"since",
-				"from",
-				"during"
-			],
-			"answer": 0,
-			"why": "ten years مدة، فتأخذ for."
-		},
-		{
-			"kind": "choice",
-			"q": "I have lived here ___ 2016.",
-			"options": [
-				"since",
-				"for",
-				"in",
-				"at"
-			],
-			"answer": 0,
-			"why": "2016 نقطة بداية، فتأخذ since."
-		},
-		{
-			"kind": "fix",
-			"wrong": "I have lived here since ten years.",
-			"accept": ["I have lived here for ten years."],
-			"why": "المدة تأخذ for، والنقطة الزمنية تأخذ since."
-		},
-		{
-			"kind": "order",
-			"tokens": [
-				"eaten",
-				"have",
-				"I",
-				"already"
-			],
-			"answer": "I have already eaten.",
-			"why": "already بين have والتصريف الثالث."
-		},
-		{
-			"kind": "choice",
-			"q": "He has not finished his homework ___.",
-			"options": [
-				"yet",
-				"already",
-				"just",
-				"since"
-			],
-			"answer": 0,
-			"why": "في النفي تأتي yet في آخر الجملة."
-		},
-		{
-			"kind": "say",
-			"prompt_ar": "تقول إنك تسكن هنا منذ عَام ٢٠١٦.",
-			"accept": ["I have lived here since 2016.", "I have lived here since two thousand and sixteen."],
-			"why": "I have lived here since 2016."
-		}
-	],
-	"quiz_ids": []
-}];
+var B1U1_GRAMMAR = [
+	{
+		"id": "B1G1",
+		"order": 78,
+		"level": "B1",
+		"unit": "B1U1",
+		"block": "H",
+		"family": "A2-59",
+		"title_ar": "المضارع التام: ما هو ومتى نستخدمه",
+		"title_en": "the present perfect: what it is and when",
+		"book_ref": "book B1 unit 1, p29",
+		"rule_ar": "المضارع التام يربط الماضي بالآن: عمل حدث في وقت غير محدد، أو بدأ في الماضي وما زال، أو انتهى الآن وأثره أمامنا. يُبنى من have أو has ثم التصريف الثالث للفعل:\nI have discovered the answer.\nوالنفي:\nI have not discovered the answer.\nوالسؤال:\nHave you discovered the answer?\nولا نذكر وقتًا منتهيًا معه: لا نقول yesterday مع المضارع التام.",
+		"forms": [
+			{
+				"label": "مثبت",
+				"example": "I have achieved my goal. / She has improved a lot."
+			},
+			{
+				"label": "نفي",
+				"example": "I have not achieved it yet. / He has not improved."
+			},
+			{
+				"label": "سؤال",
+				"example": "Have you achieved your goal? / Has she improved?"
+			},
+			{
+				"label": "التصريف الثالث",
+				"example": "achieved / improved / discovered / been / gone / written"
+			}
+		],
+		"common_mistake_ar": "الخطأ|\nI have discovered the answer yesterday.\nالصواب|\nI discovered the answer yesterday.\n",
+		"example": "I have discovered the answer. / She has improved a lot. / Have you achieved your goal?",
+		"examples": [
+			"I have discovered the answer.",
+			"She has improved a lot.",
+			"Have you achieved your goal?"
+		],
+		"exercises": [
+			{
+				"kind": "choice",
+				"q": "I ___ discovered the answer.",
+				"options": [
+					"have",
+					"has",
+					"am",
+					"do"
+				],
+				"answer": 0,
+				"why": "مع I نستخدم have ثم التصريف الثالث."
+			},
+			{
+				"kind": "choice",
+				"q": "She ___ improved a lot.",
+				"options": [
+					"has",
+					"have",
+					"is",
+					"does"
+				],
+				"answer": 0,
+				"why": "مع she نستخدم has."
+			},
+			{
+				"kind": "fix",
+				"wrong": "I have discovered the answer yesterday.",
+				"accept": ["I discovered the answer yesterday."],
+				"why": "مع وقت منتهٍ مثل yesterday نستخدم الماضي البسيط، لا المضارع التام."
+			},
+			{
+				"kind": "order",
+				"tokens": [
+					"goal",
+					"my",
+					".",
+					"I",
+					"have",
+					"achieved"
+				],
+				"answer": "I have achieved my goal.",
+				"why": "الفاعل ثم have ثم التصريف الثالث ثم المفعول."
+			},
+			{
+				"kind": "answer",
+				"q": "Have you achieved your goal?",
+				"options": [
+					"Yes, I have.",
+					"Yes, I do.",
+					"Yes, I am.",
+					"Yes, I did."
+				],
+				"answer": 0,
+				"why": "الجواب القصير يعيد have نفسها: Yes, I have."
+			},
+			{
+				"kind": "say",
+				"prompt_ar": "تقول إنك اكتشفت الجواب، دون ذكر وقت.",
+				"accept": ["I have discovered the answer."],
+				"why": "I have discovered the answer."
+			}
+		],
+		"quiz_ids": []
+	},
+	{
+		"id": "B1G2",
+		"order": 79,
+		"level": "B1",
+		"unit": "B1U1",
+		"block": "H",
+		"family": "A2-60",
+		"title_ar": "for و since و just و already و yet",
+		"title_en": "for, since, just, already and yet",
+		"book_ref": "book B1 unit 1, keyword pages",
+		"rule_ar": "for تأخذ مدة:\nfor two hours, for ten years.\nوsince تأخذ نقطة بداية:\nsince 2016, since Sunday, since I was five.\nوjust و already يقفان بين have و التصريف الثالث:\nI have just eaten.\nوalready يمكن أن تأتي في آخر الجملة للتأكيد، وفي السؤال للتعبير عن الدهشة:\nHave you finished already?\nوyet تأتي في آخر النفي والسؤال:\nI have not finished yet.\n/\nHas he arrived yet?\nوever تسأل عن تجربة في أي وقت:\nHave you ever eaten sushi?\nوnever تنفي التجربة نفيًا قاطعًا:\nI have never eaten sushi.\nوrecently و lately لوقت قريب من الآن:\nI have recently started a new job.",
+		"forms": [
+			{
+				"label": "for",
+				"example": "I have known about this opportunity for two weeks."
+			},
+			{
+				"label": "since",
+				"example": "I have been nervous since the competition started."
+			},
+			{
+				"label": "just / already",
+				"example": "I have just realised the result. / I have already made my decision."
+			},
+			{
+				"label": "yet",
+				"example": "I have not decided yet. / Have you made your decision yet?"
+			},
+			{
+				"label": "ever / never",
+				"example": "Have you ever won a prize? / I have never felt so proud."
+			},
+			{
+				"label": "recently / lately",
+				"example": "I have discovered a new opportunity recently."
+			}
+		],
+		"common_mistake_ar": "الخطأ|\nI have been nervous since two weeks.\nالصواب|\nI have been nervous for two weeks.\n",
+		"example": "I have known about this opportunity for two weeks. / I have been nervous since the competition started. / Have you ever won a prize?",
+		"examples": [
+			"I have known about this opportunity for two weeks.",
+			"I have been nervous since the competition started.",
+			"Have you ever won a prize?"
+		],
+		"exercises": [
+			{
+				"kind": "choice",
+				"q": "I have been nervous ___ two weeks.",
+				"options": [
+					"for",
+					"since",
+					"from",
+					"during"
+				],
+				"answer": 0,
+				"why": "two weeks مدة، فتأخذ for."
+			},
+			{
+				"kind": "choice",
+				"q": "I have been nervous ___ the competition started.",
+				"options": [
+					"since",
+					"for",
+					"in",
+					"at"
+				],
+				"answer": 0,
+				"why": "the competition started نقطة بداية، فتأخذ since."
+			},
+			{
+				"kind": "fix",
+				"wrong": "I have been nervous since two weeks.",
+				"accept": ["I have been nervous for two weeks."],
+				"why": "المدة تأخذ for، والنقطة الزمنية تأخذ since."
+			},
+			{
+				"kind": "choice",
+				"q": "Have you ___ won a prize?",
+				"options": [
+					"ever",
+					"never",
+					"yet",
+					"already"
+				],
+				"answer": 0,
+				"why": "السؤال عن تجربة يأخذ ever."
+			},
+			{
+				"kind": "choice",
+				"q": "He has not made his decision ___.",
+				"options": [
+					"yet",
+					"already",
+					"just",
+					"since"
+				],
+				"answer": 0,
+				"why": "في النفي تأتي yet في آخر الجملة."
+			},
+			{
+				"kind": "say",
+				"prompt_ar": "تقول إنك متوتر منذ بدأت المسابقة.",
+				"accept": ["I have been nervous since the competition started."],
+				"why": "I have been nervous since the competition started."
+			}
+		],
+		"quiz_ids": []
+	},
+	{
+		"id": "B1G19",
+		"order": 96,
+		"level": "B1",
+		"unit": "B1U1",
+		"block": "H",
+		"family": "A2-60",
+		"title_ar": "been و gone",
+		"title_en": "been to or gone to",
+		"book_ref": "book B1 unit 1, p33",
+		"rule_ar": "been to تعني أنه ذهب وعاد، فهو ليس هناك الآن:\nShe has been to the competition. She is back now.\nوgone to تعني أنه ذهب وما زال هناك:\nShe has gone to the competition. She is still there.\nفإذا كان في البيت الآن فقل\nhas been to\nوإذا لم يعد فقل\nhas gone to\nوالسؤال\nWhere has she gone?\nيسأل عن مكان هي فيه الآن.",
+		"forms": [
+			{
+				"label": "been to",
+				"example": "She has been to the competition. She is back now."
+			},
+			{
+				"label": "gone to",
+				"example": "She has gone to the competition. She is still there."
+			},
+			{
+				"label": "سؤال",
+				"example": "Where has she gone?"
+			},
+			{
+				"label": "خبرة",
+				"example": "I have been to two competitions this year."
+			}
+		],
+		"common_mistake_ar": "الخطأ|\nHe has been to the competition, and he is still there.\nالصواب|\nHe has gone to the competition, and he is still there.\n",
+		"example": "She has been to the competition. / She has gone to the competition. / Where has she gone?",
+		"examples": [
+			"She has been to the competition. She is back now.",
+			"She has gone to the competition. She is still there.",
+			"Where has she gone?"
+		],
+		"exercises": [
+			{
+				"kind": "choice",
+				"q": "She is at home now. She has ___ to the market.",
+				"options": [
+					"been",
+					"gone",
+					"go",
+					"went"
+				],
+				"answer": 0,
+				"why": "عادت فهي في البيت، فنستخدم been."
+			},
+			{
+				"kind": "choice",
+				"q": "He is not here. He has ___ to the office.",
+				"options": [
+					"gone",
+					"been",
+					"go",
+					"be"
+				],
+				"answer": 0,
+				"why": "ما زال في المكتب، فنستخدم gone."
+			},
+			{
+				"kind": "fix",
+				"wrong": "She has gone to the market and now she is back.",
+				"accept": ["She has been to the market and now she is back."],
+				"why": "إذا عاد فالفعل been."
+			},
+			{
+				"kind": "order",
+				"tokens": [
+					"has",
+					"My",
+					"gone",
+					"brother",
+					"to",
+					"Alexandria"
+				],
+				"answer": "My brother has gone to Alexandria.",
+				"why": "gone مع شخص ما زال هناك."
+			},
+			{
+				"kind": "choice",
+				"q": "___ you ever been to London?",
+				"options": [
+					"Have",
+					"Has",
+					"Are",
+					"Did"
+				],
+				"answer": 0,
+				"why": "مع you نستخدم Have."
+			},
+			{
+				"kind": "say",
+				"prompt_ar": "تقول إن أخاك ذهب إلى الإسكندرية وما زال هناك.",
+				"accept": ["My brother has gone to Alexandria."],
+				"why": "My brother has gone to Alexandria."
+			}
+		],
+		"quiz_ids": []
+	}
+];
 // src/data/b1u1dialogues.ts
 var B1U1_DIALOGUES = [
 	{
@@ -26441,7 +31457,7 @@ var B1U1_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "I started in 2019. I have known this street for ages.",
-				"ar": "بدأت عَام ٢٠١٩. أعرف هذا الشارع منذ سنوات طويلة."
+				"ar": "بدأت عام ٢٠١٩. أعرف هذا الشارع منذ سنوات طويلة."
 			},
 			{
 				"who": "A",
@@ -26812,10 +31828,10 @@ var B1U2 = [
 		"id": "B1U2-8",
 		"unit": "B1U2",
 		"en": "usually",
-		"ar": "عادةً",
+		"ar": "في العادة",
 		"pos": "ظرف",
 		"ex_en": "I usually get up at six.",
-		"ex_ar": "عادةً أستيقظ في السادسة.",
+		"ex_ar": "في العادة أستيقظ في السادسة.",
 		"text": "D74",
 		"group": "عادات وروتين",
 		"src": "added",
@@ -26984,7 +32000,7 @@ var B1U2 = [
 		"ar": "ينتقل",
 		"pos": "فعل",
 		"ex_en": "We moved here in 2015.",
-		"ex_ar": "انتقلنا إلى هنا عَام ٢٠١٥.",
+		"ex_ar": "انتقلنا إلى هنا عام ٢٠١٥.",
 		"text": "D73",
 		"group": "مراحل الحياة",
 		"src": "added",
@@ -27184,6 +32200,32 @@ var B1U2 = [
 		"group": "العمل والصفات",
 		"src": "added",
 		"section": "B1U2S3"
+	},
+	{
+		"id": "B1U2-37",
+		"unit": "B1U2",
+		"en": "countryside",
+		"ar": "الريف",
+		"pos": "اسم",
+		"ex_en": "We go to the countryside every Friday.",
+		"ex_ar": "نذهب إلى الريف كل جمعة.",
+		"text": null,
+		"group": "من التمارين",
+		"src": "added",
+		"section": "B1U2S3"
+	},
+	{
+		"id": "B1U2-38",
+		"unit": "B1U2",
+		"en": "use",
+		"ar": "يستخدم",
+		"pos": "فعل",
+		"ex_en": "I use my phone for the news.",
+		"ex_ar": "أستخدم هاتفي للأخبار.",
+		"text": null,
+		"group": "من التمارين",
+		"src": "added",
+		"section": "B1U2S3"
 	}
 ];
 var B1U2_PATTERNS = [
@@ -27265,7 +32307,7 @@ var B1U2_PATTERNS = [
 		"frame": "People used to + verb, but they do not any more.",
 		"en": "People used to write letters.",
 		"ar": "كان الناس يكتبون الرسائل.",
-		"when_ar": "تحكي عن تغيّر عَامّ",
+		"when_ar": "تحكي عن تغيّر عامّ",
 		"src": "added"
 	},
 	{
@@ -27315,27 +32357,27 @@ var B1U2_GRAMMAR = [{
 	"title_ar": "used to: العادات القديمة",
 	"title_en": "used to: past habits",
 	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "used to + المصدر تحكي عن عادة كانت في الماضي وتوقفت. النفي: did not use to. السؤال: Did you use to …؟ ولا تستخدم used to مع الحاضر: للحال الآن تستخدم المضارع البسيط.",
+	"rule_ar": "used to\n+ المصدر تحكي عن عادة كانت في الماضي وتوقفت. النفي:\ndid not use to.\nالسؤال: Did you use to...؟ ولا تستخدم\nused to\nمع الحاضر: للحال الآن تستخدم المضارع البسيط.",
 	"forms": [
 		{
 			"label": "used to + مصدر",
-			"example": "I used to walk to school."
+			"example": "I used to keep my room tidy."
 		},
 		{
 			"label": "النفي",
-			"example": "I did not use to drink coffee."
+			"example": "I did not use to earn much in my first job."
 		},
 		{
 			"label": "السؤال",
-			"example": "Did you use to live here?"
+			"example": "Did you use to have a daily routine?"
 		}
 	],
-	"common_mistake_ar": "الخطأ|I used to walked to school.\nالصواب|I used to walk to school.",
-	"example": "I used to walk to school. / I did not use to drink coffee. / Did you use to live here?",
+	"common_mistake_ar": "الخطأ|\nI used to kept my room tidy.\nالصواب|\nI used to keep my room tidy.\n",
+	"example": "I used to keep my room tidy. / I did not use to earn much in my first job. / Did you use to have a daily routine?",
 	"examples": [
-		"I used to walk to school.",
-		"I did not use to drink coffee.",
-		"Did you use to live here?"
+		"I used to keep my room tidy.",
+		"I did not use to earn much in my first job.",
+		"Did you use to have a daily routine?"
 	],
 	"exercises": [
 		{
@@ -27410,17 +32452,17 @@ var B1U2_GRAMMAR = [{
 	"title_ar": "used to أم الماضي البسيط؟",
 	"title_en": "used to or the past simple",
 	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "used to للعادة المتكررة في الماضي: I used to play football. والماضي البسيط للحدث الواحد الذي وقع في زمن معروف: I played football last Friday. ووجود زمن محدد في الجملة يرجّح الماضي البسيط.",
+	"rule_ar": "used to\nللعادة المتكررة في الماضي:\nI used to walk to the factory.\nوالماضي البسيط للحدث الواحد الذي وقع في زمن معروف:\nI moved to a new flat last Friday.\nووجود زمن محدد في الجملة يرجّح الماضي البسيط.",
 	"forms": [{
 		"label": "عادة متكررة",
-		"example": "I used to play football every day."
+		"example": "I used to walk to the factory every day."
 	}, {
 		"label": "حدث واحد",
-		"example": "I played football last Friday."
+		"example": "I moved to a new flat last Friday."
 	}],
-	"common_mistake_ar": "الخطأ|I used to play football last Friday.\nالصواب|I played football last Friday.",
-	"example": "I used to play football every day. / I played football last Friday.",
-	"examples": ["I used to play football every day.", "I played football last Friday."],
+	"common_mistake_ar": "الخطأ|\nI used to move to a new flat last Friday.\nالصواب|\nI moved to a new flat last Friday.\n",
+	"example": "I used to walk to the factory every day. / I moved to a new flat last Friday.",
+	"examples": ["I used to walk to the factory every day.", "I moved to a new flat last Friday."],
 	"exercises": [
 		{
 			"kind": "choice",
@@ -27671,7 +32713,7 @@ var B1U2_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "In 1998, in a factory. I earned little at first.",
-				"ar": "عَام ١٩٩٨، في مصنع. كنت أكسب قليلًا في البداية."
+				"ar": "عام ١٩٩٨، في مصنع. كنت أكسب قليلًا في البداية."
 			},
 			{
 				"who": "A",
@@ -27691,7 +32733,7 @@ var B1U2_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "In 2005. Our marriage has been happy.",
-				"ar": "عَام ٢٠٠٥. كان زواجنا سعيدًا."
+				"ar": "عام ٢٠٠٥. كان زواجنا سعيدًا."
 			},
 			{
 				"who": "A",
@@ -27701,7 +32743,7 @@ var B1U2_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Twice. We moved here in 2015.",
-				"ar": "مرتين. انتقلنا إلى هنا عَام ٢٠١٥."
+				"ar": "مرتين. انتقلنا إلى هنا عام ٢٠١٥."
 			},
 			{
 				"who": "A",
@@ -27933,10 +32975,10 @@ var B1U3 = [
 		"id": "B1U3-5",
 		"unit": "B1U3",
 		"en": "manage",
-		"ar": "ينجح في",
+		"ar": "يتمكّن من فعل شيء",
 		"pos": "فعل",
 		"ex_en": "I managed to finish the report.",
-		"ex_ar": "نجحت في إنهاء التقرير.",
+		"ex_ar": "تمكّنت من إنهاء التقرير.",
 		"text": "D75",
 		"group": "أفعال المصدر والـ-ing",
 		"src": "added",
@@ -28196,7 +33238,7 @@ var B1U3 = [
 		"ar": "ضريبة",
 		"pos": "اسم",
 		"ex_en": "I pay tax every year.",
-		"ex_ar": "أدفع الضريبة كل عَام.",
+		"ex_ar": "أدفع الضريبة كل عام.",
 		"text": "D75",
 		"group": "الفلوس والسوق",
 		"src": "added",
@@ -28344,6 +33386,19 @@ var B1U3 = [
 		"group": "الفلوس والسوق",
 		"src": "added",
 		"section": "B1U3S3"
+	},
+	{
+		"id": "B1U3-37",
+		"unit": "B1U3",
+		"en": "smoke",
+		"ar": "يدخّن",
+		"pos": "فعل",
+		"ex_en": "You mustn't smoke in this building.",
+		"ex_ar": "يجب ألا تدخّن في هذا المبنى.",
+		"text": null,
+		"group": "من التمارين",
+		"src": "added",
+		"section": "B1U3S3"
 	}
 ];
 var B1U3_PATTERNS = [
@@ -28413,10 +33468,10 @@ var B1U3_PATTERNS = [
 	{
 		"id": "B1U3-P8",
 		"unit": "B1U3",
-		"frame": "I am interested in + -ing.",
+		"frame": "I am interested in + noun.",
 		"en": "I am interested in design.",
 		"ar": "أنا مهتم بالتصميم.",
-		"when_ar": "بعد حرف الجر تأتي -ing",
+		"when_ar": "بعد حرف الجر يأتي اسم",
 		"src": "added"
 	},
 	{
@@ -28475,7 +33530,7 @@ var B1U3_GRAMMAR = [{
 	"title_ar": "بعد الفعل: -ing أم to؟",
 	"title_en": "gerund or infinitive after a verb",
 	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "بعض الأفعال يأتي بعدها الفعل بـ -ing: enjoy, mind, suggest, dislike, finish, keep, stop. وبعضها يأتي بعدها to + المصدر: want, hope, expect, agree, manage, afford, decide. وبعد حرف الجر تأتي -ing دائمًا: good at working, interested in learning.",
+	"rule_ar": "بعض الأفعال يأتي بعدها الفعل بـ -ing: enjoy, mind, suggest, dislike, finish, keep, stop. وبعضها يأتي بعدها to + المصدر: want, hope, expect, agree, manage, afford, decide. وبعد حرف الجر تأتي -ing دائمًا:\ngood at working\n,\ninterested in learning.",
 	"forms": [
 		{
 			"label": "فعل + -ing",
@@ -28490,7 +33545,7 @@ var B1U3_GRAMMAR = [{
 			"example": "I am good at selling."
 		}
 	],
-	"common_mistake_ar": "الخطأ|I enjoy to work with people.\nالصواب|I enjoy working with people.",
+	"common_mistake_ar": "الخطأ|\nI enjoy to work with people.\nالصواب|\nI enjoy working with people.\n",
 	"example": "I enjoy working with people. / I hope to find a better job. / I am good at selling.",
 	"examples": [
 		"I enjoy working with people.",
@@ -28570,27 +33625,27 @@ var B1U3_GRAMMAR = [{
 	"title_ar": "stop -ing أم stop to؟",
 	"title_en": "stop doing or stop to do",
 	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "stop + -ing تعني التوقف عن شيء: I stopped working at night. و stop + to تعني التوقف لكي تفعل شيئًا آخر: I stopped to buy bread. وكذلك remember: remember doing شيء حدث، و remember to do شيء عليك أن تفعله.",
+	"rule_ar": "stop + -ing تعني التوقف عن شيء:\nI stopped working for that company.\nو stop + to تعني التوقف لكي تفعل شيئًا آخر:\nI stopped to apply for the job.\nوكذلك remember:\nremember doing\nشيء حدث، و\nremember to do\nشيء عليك أن تفعله.",
 	"forms": [
 		{
 			"label": "stop + -ing",
-			"example": "I stopped working at night."
+			"example": "I stopped working for that company."
 		},
 		{
 			"label": "stop + to + مصدر",
-			"example": "I stopped to buy bread."
+			"example": "I stopped to apply for the job."
 		},
 		{
 			"label": "remember + -ing / to",
-			"example": "I remember locking the door. / Remember to lock the door."
+			"example": "I remember sending the report. / Remember to send the report."
 		}
 	],
-	"common_mistake_ar": "الخطأ|I stopped to work at night, so I sleep better now.\nالصواب|I stopped working at night, so I sleep better now.",
-	"example": "I stopped working at night. / I stopped to buy bread.",
+	"common_mistake_ar": "الخطأ|\nI stopped to work for that company.\nالصواب|\nI stopped working for that company.\n",
+	"example": "I stopped working for that company. / I stopped to apply for the job.",
 	"examples": [
-		"I stopped working at night.",
-		"I stopped to buy bread.",
-		"Remember to lock the door."
+		"I stopped working for that company.",
+		"I stopped to apply for the job.",
+		"Remember to send the report."
 	],
 	"exercises": [
 		{
@@ -28917,7 +33972,7 @@ var B1U3_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "He hopes to be rich in a year.",
-				"ar": "هو يأمل أن يصبح غنيًا في سَنَة."
+				"ar": "هو يأمل أن يصبح غنيًا في سنة."
 			},
 			{
 				"who": "B",
@@ -29351,10 +34406,10 @@ var B1U4 = [
 		"id": "B1U4-24",
 		"unit": "B1U4",
 		"en": "backpack",
-		"ar": "حقيبة ظَهْر",
+		"ar": "حقيبة ظهر",
 		"pos": "اسم",
 		"ex_en": "My backpack is small, so it goes with me.",
-		"ex_ar": "حقيبة ظَهْري صغيرة، لذلك تصعد معي.",
+		"ex_ar": "حقيبة ظهري صغيرة، لذلك تصعد معي.",
 		"text": "D78",
 		"group": "الإقامة والأماكن",
 		"src": "added",
@@ -29390,10 +34445,10 @@ var B1U4 = [
 		"id": "B1U4-27",
 		"unit": "B1U4",
 		"en": "replace",
-		"ar": "يستبدل",
+		"ar": "يحلّ محل",
 		"pos": "فعل",
 		"ex_en": "We have to replace the old shower.",
-		"ex_ar": "علينا استبدال الدش القديم.",
+		"ex_ar": "علينا أن نحلّ محل الدش القديم.",
 		"text": "D80",
 		"group": "الخدمات والورق",
 		"src": "added",
@@ -29468,10 +34523,10 @@ var B1U4 = [
 		"id": "B1U4-33",
 		"unit": "B1U4",
 		"en": "contract",
-		"ar": "عَقْد",
+		"ar": "عقد",
 		"pos": "اسم",
 		"ex_en": "I signed the contract for one year.",
-		"ex_ar": "وقّعت العقد لمدة سَنَة.",
+		"ex_ar": "وقّعت العقد لمدة سنة.",
 		"text": "D79",
 		"group": "الخدمات والورق",
 		"src": "added",
@@ -29524,7 +34579,7 @@ var B1U4_PATTERNS = [
 		"frame": "I have been + -ing + since.",
 		"en": "I have been waiting since seven.",
 		"ar": "أنتظر منذ السابعة.",
-		"when_ar": "ماضٍ مستمر مستمر إلى الآن",
+		"when_ar": "المضارع التام المستمر إلى الآن",
 		"src": "added"
 	},
 	{
@@ -29541,7 +34596,7 @@ var B1U4_PATTERNS = [
 		"unit": "B1U4",
 		"frame": "I have been + -ing + for + مدة.",
 		"en": "I have been saving for a year.",
-		"ar": "أوفّر منذ سَنَة.",
+		"ar": "أوفّر منذ سنة.",
 		"when_ar": "مدة كاملة",
 		"src": "added"
 	},
@@ -29605,7 +34660,7 @@ var B1U4_PATTERNS = [
 		"frame": "The bus has been running late all week.",
 		"en": "The bus has been running late all week.",
 		"ar": "الأتوبيس متأخر طوال الأسبوع.",
-		"when_ar": "ماضٍ مستمر مستمر مع all week",
+		"when_ar": "المضارع التام المستمر مع all week",
 		"src": "added"
 	}
 ];
@@ -29636,200 +34691,302 @@ var B1U4_UNIT = {
 	]
 };
 // src/data/b1u4grammar.ts
-var B1U4_GRAMMAR = [{
-	"id": "B1G7",
-	"order": 84,
-	"level": "B1",
-	"unit": "B1U4",
-	"block": "H",
-	"family": "",
-	"title_ar": "المضارع التام المستمر: ماذا تفعل حتى الآن",
-	"title_en": "the present perfect continuous",
-	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "نتكلم عن شيء بدأ في الماضي وما زال مستمرًا الآن: have أو has + been + الفعل + ing. مع since نذكر نقطة البداية (since seven)، ومع for نذكر المدة (for two hours). الشكل لا يتغير مع الضمائر: I have been waiting، و he has been working.",
-	"forms": [
-		{
-			"label": "since + نقطة بداية",
-			"example": "I have been waiting since seven."
-		},
-		{
-			"label": "for + مدة",
-			"example": "I have been saving for a year."
-		},
-		{
-			"label": "سؤال",
-			"example": "How long have you been waiting?"
-		}
-	],
-	"common_mistake_ar": "الخطأ|I am waiting since seven.\nالصواب|I have been waiting since seven.",
-	"example": "I have been waiting since seven. / She has been working since nine. / How long have you been waiting?",
-	"examples": [
-		"I have been waiting since seven.",
-		"She has been working since nine.",
-		"How long have you been waiting?"
-	],
-	"exercises": [
-		{
-			"kind": "choice",
-			"q": "I ___ for the bus since seven.",
-			"options": [
-				"have been waiting",
-				"am waiting",
-				"wait",
-				"waited"
-			],
-			"answer": 0,
-			"why": "بدأ في الماضي وما زال مستمرًا: have been + -ing."
-		},
-		{
-			"kind": "choice",
-			"q": "She ___ on the car since nine.",
-			"options": [
-				"has been working",
-				"is working",
-				"works",
-				"worked"
-			],
-			"answer": 0,
-			"why": "مع she نستخدم has been + -ing."
-		},
-		{
-			"kind": "fix",
-			"wrong": "I am waiting for you since this morning.",
-			"accept": ["I have been waiting for you since this morning."],
-			"why": "مع since نستخدم have been + -ing، لا المضارع المستمر."
-		},
-		{
-			"kind": "order",
-			"tokens": [
-				"have",
-				"waiting",
-				"I",
-				"been",
-				"since",
-				"seven"
-			],
-			"answer": "I have been waiting since seven.",
-			"why": "الترتيب: الفاعل، ثم have been، ثم الفعل + ing، ثم since."
-		},
-		{
-			"kind": "choice",
-			"q": "How long ___ here? I'm sorry I'm late.",
-			"options": [
-				"have you been waiting",
-				"are you waiting",
-				"do you wait",
-				"did you wait"
-			],
-			"answer": 0,
-			"why": "سؤال عن مدة مستمرة إلى الآن."
-		},
-		{
-			"kind": "say",
-			"prompt_ar": "تقول إنك تنتظر الأتوبيس منذ السابعة.",
-			"accept": ["I have been waiting for the bus since seven.", "I have been waiting since seven."],
-			"why": "have been + -ing مع since."
-		}
-	],
-	"quiz_ids": []
-}, {
-	"id": "B1G8",
-	"order": 85,
-	"level": "B1",
-	"unit": "B1U4",
-	"block": "H",
-	"family": "",
-	"title_ar": "السؤال القصير في آخر الجملة",
-	"title_en": "question tags",
-	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "نضيف سؤالًا قصيرًا في آخر الجملة عندما نكون شبه متأكدين ونريد التأكيد. الجملة المثبتة تأخذ سؤالًا منفيًا: You take off at four, don't you? والجملة المنفية تأخذ سؤالًا مثبتًا: You haven't been waiting long, have you? نعيد نفس الفعل المساعد: is, are, was, were, do, does, did, have, has, can, will.",
-	"forms": [
-		{
-			"label": "مثبت ثم منفي",
-			"example": "It arrived this morning, didn't it?"
-		},
-		{
-			"label": "منفي ثم مثبت",
-			"example": "You haven't been waiting long, have you?"
-		},
-		{
-			"label": "طلب مؤدب",
-			"example": "Text me when you land, will you?"
-		}
-	],
-	"common_mistake_ar": "الخطأ|You take off at four, don't it?\nالصواب|You take off at four, don't you?",
-	"example": "It arrived this morning, didn't it? / You haven't been waiting long, have you? / Text me when you land, will you?",
-	"examples": [
-		"It arrived this morning, didn't it?",
-		"You haven't been waiting long, have you?",
-		"Text me when you land, will you?"
-	],
-	"exercises": [
-		{
-			"kind": "choice",
-			"q": "You can pay by card, ___?",
-			"options": [
-				"can't you",
-				"can you",
-				"don't you",
-				"isn't it"
-			],
-			"answer": 0,
-			"why": "الجملة مثبتة وفيها can، فالسؤال منفي بـ can't."
-		},
-		{
-			"kind": "choice",
-			"q": "It arrived this morning, ___?",
-			"options": [
-				"didn't it",
-				"did it",
-				"doesn't it",
-				"wasn't it"
-			],
-			"answer": 0,
-			"why": "الماضي البسيط يأخذ didn't."
-		},
-		{
-			"kind": "fix",
-			"wrong": "She has been calling all morning, isn't she?",
-			"accept": ["She has been calling all morning, hasn't she?"],
-			"why": "الفعل المساعد هو has، فيعود في السؤال القصير."
-		},
-		{
-			"kind": "order",
-			"tokens": [
-				"take",
-				"don't",
-				"You",
-				"off",
-				"at",
-				"four",
-				"you"
-			],
-			"answer": "You take off at four, don't you?",
-			"why": "الجملة أولًا، ثم السؤال القصير في آخرها."
-		},
-		{
-			"kind": "choice",
-			"q": "The bus has been delayed, ___?",
-			"options": [
-				"hasn't it",
-				"has it",
-				"didn't it",
-				"isn't it"
-			],
-			"answer": 0,
-			"why": "المضارع التام يأخذ hasn't."
-		},
-		{
-			"kind": "say",
-			"prompt_ar": "تؤكد أن صديقك يقلع في الرابعة، وأنه حجز غرفة مزدوجة.",
-			"accept": ["You take off at four, don't you? You booked a double, didn't you?", "You take off at four, don't you?"],
-			"why": "جملة مثبتة ثم سؤال قصير منفي."
-		}
-	],
-	"quiz_ids": []
-}];
+var B1U4_GRAMMAR = [
+	{
+		"id": "B1G7",
+		"order": 84,
+		"level": "B1",
+		"unit": "B1U4",
+		"block": "H",
+		"family": "",
+		"title_ar": "المضارع التام المستمر",
+		"title_en": "the present perfect continuous",
+		"book_ref": "Cambridge B1 Preliminary list, August 2025",
+		"rule_ar": "نتكلم عن شيء بدأ في الماضي وما زال مستمرًا الآن: have أو has + been + الفعل + ing. مع since نذكر نقطة البداية\nsince six\n، ومع for نذكر المدة\nfor two hours\n. الشكل لا يتغير مع الضمائر:\nI have been waiting\n، و\nhe has been working.",
+		"forms": [
+			{
+				"label": "since + نقطة بداية",
+				"example": "I have been waiting at the gate since six."
+			},
+			{
+				"label": "for + مدة",
+				"example": "The crew has been working for two hours."
+			},
+			{
+				"label": "سؤال",
+				"example": "How long have you been waiting for your baggage?"
+			}
+		],
+		"common_mistake_ar": "الخطأ|\nI am waiting at the gate since six.\nالصواب|\nI have been waiting at the gate since six.\n",
+		"example": "I have been waiting at the gate since six. / The crew has been working for two hours. / How long have you been waiting for your baggage?",
+		"examples": [
+			"I have been waiting at the gate since six.",
+			"The crew has been working for two hours.",
+			"How long have you been waiting for your baggage?"
+		],
+		"exercises": [
+			{
+				"kind": "choice",
+				"q": "I ___ for the bus since seven.",
+				"options": [
+					"have been waiting",
+					"am waiting",
+					"wait",
+					"waited"
+				],
+				"answer": 0,
+				"why": "بدأ في الماضي وما زال مستمرًا: have been + -ing."
+			},
+			{
+				"kind": "choice",
+				"q": "She ___ on the car since nine.",
+				"options": [
+					"has been working",
+					"is working",
+					"works",
+					"worked"
+				],
+				"answer": 0,
+				"why": "مع she نستخدم has been + -ing."
+			},
+			{
+				"kind": "fix",
+				"wrong": "I am waiting for you since this morning.",
+				"accept": ["I have been waiting for you since this morning."],
+				"why": "مع since نستخدم have been + -ing، لا المضارع المستمر."
+			},
+			{
+				"kind": "order",
+				"tokens": [
+					"have",
+					"waiting",
+					"I",
+					"been",
+					"since",
+					"seven"
+				],
+				"answer": "I have been waiting since seven.",
+				"why": "الترتيب: الفاعل، ثم have been ، ثم الفعل + ing، ثم since."
+			},
+			{
+				"kind": "choice",
+				"q": "How long ___ here? I'm sorry I'm late.",
+				"options": [
+					"have you been waiting",
+					"are you waiting",
+					"do you wait",
+					"did you wait"
+				],
+				"answer": 0,
+				"why": "سؤال عن مدة مستمرة إلى الآن."
+			},
+			{
+				"kind": "say",
+				"prompt_ar": "تقول إنك تنتظر الأتوبيس منذ السابعة.",
+				"accept": ["I have been waiting for the bus since seven.", "I have been waiting since seven."],
+				"why": "have been + -ing مع since."
+			}
+		],
+		"quiz_ids": []
+	},
+	{
+		"id": "B1G8",
+		"order": 85,
+		"level": "B1",
+		"unit": "B1U4",
+		"block": "H",
+		"family": "",
+		"title_ar": "السؤال القصير في آخر الجملة",
+		"title_en": "question tags",
+		"book_ref": "Cambridge B1 Preliminary list, August 2025",
+		"rule_ar": "نضيف سؤالًا قصيرًا في آخر الجملة عندما نكون شبه متأكدين ونريد التأكيد. الجملة المثبتة تأخذ سؤالًا منفيًا:\nThe flight is delayed\n,\nisn't it?\nوالجملة المنفية تأخذ سؤالًا مثبتًا:\nYou haven't lost your baggage\n,\nhave you?\nنعيد نفس الفعل المساعد: is, are, was, were, do, does, did, have, has, can, will.",
+		"forms": [
+			{
+				"label": "مثبت ثم منفي",
+				"example": "The flight is delayed, isn't it?"
+			},
+			{
+				"label": "منفي ثم مثبت",
+				"example": "You haven't lost your baggage, have you?"
+			},
+			{
+				"label": "طلب مؤدب",
+				"example": "Send me a postcard, will you?"
+			}
+		],
+		"common_mistake_ar": "الخطأ|\nThe flight is delayed, doesn't it?\nالصواب|\nThe flight is delayed, isn't it?\n",
+		"example": "The flight is delayed, isn't it? / You haven't lost your baggage, have you? / Send me a postcard, will you?",
+		"examples": [
+			"The flight is delayed, isn't it?",
+			"You haven't lost your baggage, have you?",
+			"Send me a postcard, will you?"
+		],
+		"exercises": [
+			{
+				"kind": "choice",
+				"q": "You can pay by card, ___?",
+				"options": [
+					"can't you",
+					"can you",
+					"don't you",
+					"isn't it"
+				],
+				"answer": 0,
+				"why": "الجملة مثبتة وفيها can، فالسؤال منفي بـ can't."
+			},
+			{
+				"kind": "choice",
+				"q": "It arrived this morning, ___?",
+				"options": [
+					"didn't it",
+					"did it",
+					"doesn't it",
+					"wasn't it"
+				],
+				"answer": 0,
+				"why": "الماضي البسيط يأخذ didn't."
+			},
+			{
+				"kind": "fix",
+				"wrong": "She has been calling all morning, isn't she?",
+				"accept": ["She has been calling all morning, hasn't she?"],
+				"why": "الفعل المساعد هو has، فيعود في السؤال القصير."
+			},
+			{
+				"kind": "order",
+				"tokens": [
+					"take",
+					"don't",
+					"You",
+					"off",
+					"at",
+					"four",
+					"you"
+				],
+				"answer": "You take off at four, don't you?",
+				"why": "الجملة أولًا، ثم السؤال القصير في آخرها."
+			},
+			{
+				"kind": "choice",
+				"q": "The bus has been delayed, ___?",
+				"options": [
+					"hasn't it",
+					"has it",
+					"didn't it",
+					"isn't it"
+				],
+				"answer": 0,
+				"why": "المضارع التام يأخذ hasn't."
+			},
+			{
+				"kind": "say",
+				"prompt_ar": "تؤكد أن صديقك يقلع في الرابعة، وأنه حجز غرفة مزدوجة.",
+				"accept": ["You take off at four, don't you? You booked a double, didn't you?", "You take off at four, don't you?"],
+				"why": "جملة مثبتة ثم سؤال قصير منفي."
+			}
+		],
+		"quiz_ids": []
+	},
+	{
+		"id": "B1G20",
+		"order": 97,
+		"level": "B1",
+		"unit": "B1U4",
+		"block": "H",
+		"family": "A2-60",
+		"title_ar": "ما تمّ وما زال يجري",
+		"title_en": "the present perfect or the present continuous",
+		"book_ref": "book B1 unit 1, p33",
+		"rule_ar": "المضارع التام يقول إن الأمر تمّ:\nI have delivered the parcel.\nوالمضارع المستمر يقول إنه ما زال يجري:\nThe mechanic is still fixing the car.\nوكلمة still علامة على المضارع المستمر، لأن العمل لم ينتهِ.\nوalready و just علامتان على المضارع التام، لأن العمل انتهى:\nI have just signed the contract. وأفعال الحالة مثل know لا تأخذ ing، فنقول I have known him for ten years ولا نقول I am knowing.",
+		"forms": [
+			{
+				"label": "تمّ",
+				"example": "I have delivered the parcel."
+			},
+			{
+				"label": "ما زال يجري",
+				"example": "The mechanic is still fixing the car."
+			},
+			{
+				"label": "علامة التام",
+				"example": "I have already paid the fee. / I have just signed the contract."
+			},
+			{
+				"label": "علامة المستمر",
+				"example": "He is still working at the branch."
+			}
+		],
+		"common_mistake_ar": "الخطأ|\nI am knowing him for ten years.\nالصواب|\nI have known him for ten years.\n",
+		"example": "I have delivered the parcel. / The mechanic is still fixing the car. / I have just signed the contract.",
+		"examples": [
+			"I have delivered the parcel.",
+			"The mechanic is still fixing the car.",
+			"I have just signed the contract."
+		],
+		"exercises": [
+			{
+				"kind": "choice",
+				"q": "The match is over. We ___ watched all of it.",
+				"options": [
+					"have",
+					"are",
+					"is",
+					"were"
+				],
+				"answer": 0,
+				"why": "انتهى الفيلم، فنستخدم المضارع التام."
+			},
+			{
+				"kind": "choice",
+				"q": "I am ___ reading the book you lent me.",
+				"options": [
+					"still",
+					"yet",
+					"already",
+					"just"
+				],
+				"answer": 0,
+				"why": "still علامة على أن العمل ما زال يجري."
+			},
+			{
+				"kind": "fix",
+				"wrong": "I am knowing him for ten years.",
+				"accept": ["I have known him for ten years."],
+				"why": "know لا تأتي في المستمر مع مدة، بل في المضارع التام."
+			},
+			{
+				"kind": "order",
+				"tokens": [
+					"still",
+					"She",
+					"is",
+					"waiting"
+				],
+				"answer": "She is still waiting.",
+				"why": "still بين is والفعل."
+			},
+			{
+				"kind": "choice",
+				"q": "I have ___ finished, so the report is ready.",
+				"options": [
+					"just",
+					"still",
+					"yet",
+					"now"
+				],
+				"answer": 0,
+				"why": "just علامة على أن العمل انتهى الآن."
+			},
+			{
+				"kind": "say",
+				"prompt_ar": "تقول إنك ما زلت تكتب التقرير.",
+				"accept": ["I am still writing the report."],
+				"why": "I am still writing the report."
+			}
+		],
+		"quiz_ids": []
+	}
+];
 // src/data/b1u4dialogues.ts
 var B1U4_DIALOGUES = [
 	{
@@ -30338,7 +35495,7 @@ var B1U5 = [
 		"ar": "موضوع",
 		"pos": "اسم",
 		"ex_en": "Today's lesson is about volcanoes, so the topic is volcanoes.",
-		"ex_ar": "دَرْس اليوم عن البراكين، فالموضوع هو البراكين.",
+		"ex_ar": "درس اليوم عن البراكين، فالموضوع هو البراكين.",
 		"text": "D81",
 		"group": "في الصف",
 		"src": "added",
@@ -30518,7 +35675,7 @@ var B1U5 = [
 		"ar": "مؤهل",
 		"pos": "اسم",
 		"ex_en": "This course leads to a qualification.",
-		"ex_ar": "هذا الكورس يؤدي إلى مؤهل.",
+		"ex_ar": "هذا الدورة يؤدي إلى مؤهل.",
 		"text": "D82",
 		"group": "بعد المدرسة",
 		"src": "added",
@@ -30737,7 +35894,7 @@ var B1U5 = [
 		"ar": "معرفة",
 		"pos": "اسم",
 		"ex_en": "The course gave me knowledge I use at work.",
-		"ex_ar": "أعطاني الكورس معرفة أستخدمها في العمل.",
+		"ex_ar": "أعطاني الدورة معرفة أستخدمها في العمل.",
 		"text": "D83",
 		"group": "المواد والنتائج",
 		"src": "added",
@@ -30842,7 +35999,7 @@ var B1U5_PATTERNS = [
 		"unit": "B1U5",
 		"frame": "The course which + verb",
 		"en": "The course which starts in June is full.",
-		"ar": "الكورس الذي يبدأ في يونيو ممتلئ.",
+		"ar": "الدورة الذي يبدأ في يونيو ممتلئ.",
 		"when_ar": "which للشيء",
 		"src": "added"
 	},
@@ -31011,10 +36168,10 @@ var B1U6 = [
 		"id": "B1U6-7",
 		"unit": "B1U6",
 		"en": "relaxed",
-		"ar": "مرتاح",
+		"ar": "مسترخٍ",
 		"pos": "صفة",
 		"ex_en": "I feel relaxed when I walk by the sea.",
-		"ex_ar": "أشعر بأني مرتاح عندما أسير بجانب البحر.",
+		"ex_ar": "أشعر بأني مسترخٍ عندما أسير بجانب البحر.",
 		"text": "D86",
 		"group": "كيف تشعر",
 		"src": "added",
@@ -31536,7 +36693,7 @@ var B1U5_GRAMMAR = [{
 	"title_ar": "الجملة الواصلة: who و which و where",
 	"title_en": "relative clauses: who, which and where",
 	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "نضع جملة صغيرة بعد الاسم لنقول أي شخص أو أي شيء أو أي مكان نقصده. للأشخاص who، وللأشياء which أو that، وللأماكن where. ولا نعيد الاسم بعدها: نقول the teacher who taught us، لا the teacher who he taught us.",
+	"rule_ar": "نضع جملة صغيرة بعد الاسم لنقول أي شخص أو أي شيء أو أي مكان نقصده. للأشخاص who، وللأشياء which أو that، وللأماكن where. ولا نعيد الاسم بعدها: نقول\nthe teacher who taught us\n، لا\nthe teacher who he taught us.",
 	"forms": [
 		{
 			"label": "للشخص",
@@ -31551,7 +36708,7 @@ var B1U5_GRAMMAR = [{
 			"example": "The library where I study is quiet."
 		}
 	],
-	"common_mistake_ar": "الخطأ|The teacher who he taught us was kind.\nالصواب|The teacher who taught us was kind.",
+	"common_mistake_ar": "الخطأ|\nThe teacher who he taught us was kind.\nالصواب|\nThe teacher who taught us was kind.\n",
 	"example": "The lecturer who teaches us is new. / The book that helped me is cheap. / The library where I study is quiet.",
 	"examples": [
 		"The lecturer who teaches us is new.",
@@ -31633,7 +36790,7 @@ var B1U5_GRAMMAR = [{
 	"title_ar": "الشرط الأول: إن فعلت هذا، سيحدث ذاك",
 	"title_en": "the first conditional",
 	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "نتكلم عن شيء محتمل في المستقبل: if + المضارع البسيط، ثم will + المصدر. لا نستخدم will بعد if: نقول if you revise, you will pass، لا if you will revise. والجزء الثاني يمكن أن يكون can أو أمرًا.",
+	"rule_ar": "نتكلم عن شيء محتمل في المستقبل: if + المضارع البسيط، ثم will + المصدر. لا نستخدم will بعد if: نقول\nif you revise\n,\nyou will pass\n، لا\nif you will revise.\nوالجزء الثاني يمكن أن يكون can أو أمرًا.",
 	"forms": [
 		{
 			"label": "if + مضارع، will",
@@ -31648,7 +36805,7 @@ var B1U5_GRAMMAR = [{
 			"example": "If you read aloud, correct the spelling."
 		}
 	],
-	"common_mistake_ar": "الخطأ|If you will revise, you will pass.\nالصواب|If you revise, you will pass.",
+	"common_mistake_ar": "الخطأ|\nIf you will revise, you will pass.\nالصواب|\nIf you revise, you will pass.\n",
 	"example": "If you revise every week, you will pass. / If you take biology, you can study medicine. / If you read aloud, correct the spelling.",
 	"examples": [
 		"If you revise every week, you will pass.",
@@ -31731,7 +36888,7 @@ var B1U6_GRAMMAR = [{
 	"title_ar": "الصفة بـ -ed والصفة بـ -ing",
 	"title_en": "adjectives ending in -ed and -ing",
 	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "الصفة التي تنتهي بـ -ed تصف من يشعر: I was annoyed. والصفة التي تنتهي بـ -ing تصف الشيء الذي جعل الشخص يشعر بذلك: The noise was annoying. الشخص يشعر، والشيء يُشعِر. ولا نقول I was annoying إن أردنا أنفسنا منزعجين، لأنها تعني أننا نُزعج الآخرين.",
+	"rule_ar": "الصفة التي تنتهي بـ -ed تصف من يشعر:\nI was annoyed.\nوالصفة التي تنتهي بـ -ing تصف الشيء الذي جعل الشخص يشعر بذلك:\nThe noise was annoying.\nالشخص يشعر، والشيء يُشعِر. ولا نقول\nI was annoying\nإن أردنا أنفسنا منزعجين، لأنها تعني أننا نُزعج الآخرين.",
 	"forms": [
 		{
 			"label": "من يشعر (‑ed)",
@@ -31746,7 +36903,7 @@ var B1U6_GRAMMAR = [{
 			"example": "She was disappointed. The result was disappointing."
 		}
 	],
-	"common_mistake_ar": "الخطأ|I was frightening when the alarm went off.\nالصواب|I was frightened when the alarm went off.",
+	"common_mistake_ar": "الخطأ|\nI was frightening when the alarm went off.\nالصواب|\nI was frightened when the alarm went off.\n",
 	"example": "I was frightened when the alarm went off. / The alarm was frightening. / She was disappointed. The result was disappointing.",
 	"examples": [
 		"I was frightened when the alarm went off.",
@@ -31824,7 +36981,7 @@ var B1U6_GRAMMAR = [{
 	"title_ar": "so و such: شدة الصفة",
 	"title_en": "so and such",
 	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "نستخدم so مع الصفة وحدها: The timetable is so confusing. ونستخدم such مع الاسم: It was such a confusing timetable. فإذا جاء بعد الفراغ اسم مفرد نضع such a، وإذا جاءت صفة وحدها نضع so. ويمكن أن نكمل بـ that: He was so annoyed that he left.",
+	"rule_ar": "نستخدم so مع الصفة وحدها:\nThe timetable is so confusing.\nونستخدم such مع الاسم:\nIt was such a confusing timetable.\nفإذا جاء بعد الفراغ اسم مفرد نضع\nsuch a\n، وإذا جاءت صفة وحدها نضع so. ويمكن أن نكمل بـ that:\nHe was so annoyed that he left.",
 	"forms": [
 		{
 			"label": "so + صفة",
@@ -31839,7 +36996,7 @@ var B1U6_GRAMMAR = [{
 			"example": "He was so annoyed that he left."
 		}
 	],
-	"common_mistake_ar": "الخطأ|It was so confusing timetable.\nالصواب|It was such a confusing timetable.",
+	"common_mistake_ar": "الخطأ|\nIt was so confusing timetable.\nالصواب|\nIt was such a confusing timetable.\n",
 	"example": "The timetable is so confusing. / It was such a confusing timetable. / He was so annoyed that he left.",
 	"examples": [
 		"The timetable is so confusing.",
@@ -31987,7 +37144,7 @@ var B1U5_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "No, the professor leads the department. He has been here for twenty years.",
-				"ar": "لا، الأستاذ الجامعي يرأس القسم. هو هنا منذ عشرين سَنَة."
+				"ar": "لا، الأستاذ الجامعي يرأس القسم. هو هنا منذ عشرين سنة."
 			},
 			{
 				"who": "A",
@@ -32290,7 +37447,7 @@ var B1U5_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "The course gave you knowledge you can use at work.",
-				"ar": "أعطاك الكورس معرفة تستطيع استخدامها في العمل."
+				"ar": "أعطاك الدورة معرفة تستطيع استخدامها في العمل."
 			},
 			{
 				"who": "B",
@@ -33169,7 +38326,7 @@ var B1U7 = [
 		"id": "B1U7-12",
 		"unit": "B1U7",
 		"en": "laboratory",
-		"ar": "مُخْتَبَر",
+		"ar": "مختبر",
 		"pos": "اسم",
 		"ex_en": "The samples are tested in the laboratory.",
 		"ex_ar": "تُفحص العينات في المختبر.",
@@ -33224,7 +38381,7 @@ var B1U7 = [
 		"ar": "تطوير",
 		"pos": "اسم",
 		"ex_en": "The development of the app took a year.",
-		"ex_ar": "استغرق تطوير التطبيق سَنَة.",
+		"ex_ar": "استغرق تطوير التطبيق سنة.",
 		"text": "D87",
 		"group": "في المصنع والمختبر",
 		"src": "added",
@@ -33325,10 +38482,10 @@ var B1U7 = [
 		"id": "B1U7-24",
 		"unit": "B1U7",
 		"en": "attach",
-		"ar": "يثبّت",
+		"ar": "يُرفق",
 		"pos": "فعل",
 		"ex_en": "Attach the photo to the form.",
-		"ex_ar": "ثبّت الصورة على النموذج.",
+		"ex_ar": "أرفق الصورة بالنموذج.",
 		"text": "D88",
 		"group": "الأدوات والأجزاء",
 		"src": "added",
@@ -33392,8 +38549,8 @@ var B1U7 = [
 		"en": "chain",
 		"ar": "سلسلة",
 		"pos": "اسم",
-		"ex_en": "The gate is kept on a chain at night.",
-		"ex_ar": "البوابة تُربط بسلسلة في الليل.",
+		"ex_en": "They lock the gate with a chain at night.",
+		"ex_ar": "يربطون البوابة بسلسلة في الليل.",
 		"text": "D89",
 		"group": "الأدوات والأجزاء",
 		"src": "added",
@@ -33442,10 +38599,10 @@ var B1U7 = [
 		"id": "B1U7-33",
 		"unit": "B1U7",
 		"en": "pour",
-		"ar": "يسكب",
+		"ar": "يصبّ",
 		"pos": "فعل",
 		"ex_en": "Pour the water slowly.",
-		"ex_ar": "اسكب الماء ببطء.",
+		"ex_ar": "صبّ الماء ببطء.",
 		"text": "D88",
 		"group": "الأدوات والأجزاء",
 		"src": "added",
@@ -33461,6 +38618,32 @@ var B1U7 = [
 		"ex_ar": "الطاولة ملساء وسهلة التنظيف.",
 		"text": "D89",
 		"group": "الأدوات والأجزاء",
+		"src": "added",
+		"section": "B1U7S3"
+	},
+	{
+		"id": "B1U7-37",
+		"unit": "B1U7",
+		"en": "machine",
+		"ar": "آلة",
+		"pos": "اسم",
+		"ex_en": "This machine takes cards.",
+		"ex_ar": "هذه الآلة تقبل البطاقات.",
+		"text": null,
+		"group": "من التمارين",
+		"src": "added",
+		"section": "B1U7S3"
+	},
+	{
+		"id": "B1U7-38",
+		"unit": "B1U7",
+		"en": "touch",
+		"ar": "يلمس",
+		"pos": "فعل",
+		"ex_en": "Please do not touch the machine.",
+		"ex_ar": "من فضلك لا تلمس الآلة.",
+		"text": null,
+		"group": "من التمارين",
 		"src": "added",
 		"section": "B1U7S3"
 	}
@@ -33480,7 +38663,7 @@ var B1U7_PATTERNS = [
 		"unit": "B1U7",
 		"frame": "was/were + التصريف الثالث",
 		"en": "The first hall was built in 1962.",
-		"ar": "بُني أول قاعة سَنَة 1962.",
+		"ar": "بُني أول قاعة سنة 1962.",
 		"when_ar": "حين تتحدث عن شيء فُعل في الماضي",
 		"src": "added"
 	},
@@ -33490,7 +38673,7 @@ var B1U7_PATTERNS = [
 		"frame": "It is used for + -ing",
 		"en": "It is used for cutting metal.",
 		"ar": "يُستخدم لقطع المعدن.",
-		"when_ar": "حين تشرح وظيفة شيء",
+		"when_ar": "حين تشرح وظيفة شيء ثم كلمة تنتهي بـ ing",
 		"src": "added"
 	},
 	{
@@ -33499,7 +38682,7 @@ var B1U7_PATTERNS = [
 		"frame": "It is used to + verb",
 		"en": "It is used to pull the trolley.",
 		"ar": "يُستخدم لسحب العربة.",
-		"when_ar": "حين تشرح وظيفة شيء",
+		"when_ar": "حين تشرح وظيفة شيء ثم to وفعل",
 		"src": "added"
 	},
 	{
@@ -33594,10 +38777,10 @@ var B1U7_GRAMMAR = [{
 	"title_ar": "المبني للمجهول: is made و was built",
 	"title_en": "the passive: is made and was built",
 	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "نستخدم المبني للمجهول حين يكون الشيء أهم من الفاعل، أو حين لا نعرف الفاعل. يُبنى من فعل be في الزمن نفسه ثم التصريف الثالث للفعل: The parts are made here. وفي الماضي: The hall was built in 1962. ولا نقول The parts are make، ولا نسقط be: The parts made here تعني أن الأجزاء صنعت شيئًا آخر.",
+	"rule_ar": "نستخدم المبني للمجهول حين يكون الشيء أهم من الفاعل، أو حين لا نعرف الفاعل. يُبنى من فعل be في الزمن نفسه ثم التصريف الثالث للفعل:\nThe parts are made here.\nوفي الماضي:\nThe hall was built in\n1962. ولا نقول\nThe parts are make\n، ولا نسقط be:\nThe parts made here\nتعني أن الأجزاء صنعت شيئًا آخر.",
 	"forms": [
 		{
-			"label": "الحاضر",
+			"label": "المضارع\nملاحظة: هذا المبني للمجهول في المضارع التام. نبدأ بـ have أو has، ثم been، ثم التصريف الثالث للفعل:\nThe window has been broken.\nوالنفي:\nDinner has not been served yet.\nوالسؤال:\nHas the room been cleaned yet?",
 			"example": "The parts are made in this room."
 		},
 		{
@@ -33609,7 +38792,7 @@ var B1U7_GRAMMAR = [{
 			"example": "The software was written by the team."
 		}
 	],
-	"common_mistake_ar": "الخطأ|The boxes are fold by hand.\nالصواب|The boxes are folded by hand.",
+	"common_mistake_ar": "الخطأ|\nThe boxes are fold by hand.\nالصواب|\nThe boxes are folded by hand.\n",
 	"example": "The parts are made in this room. / The first hall was built in 1962. / The software was written by the team.",
 	"examples": [
 		"The parts are made in this room.",
@@ -33689,27 +38872,27 @@ var B1U7_GRAMMAR = [{
 	"title_ar": "must و mustn't و have to و don't have to",
 	"title_en": "must, mustn't, have to and don't have to",
 	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "must و have to يقولان إن شيئًا لازم، ولا فرق بينهما في المعنى هنا. الفرق الحقيقي في النفي: mustn't تعني أن الشيء ممنوع، و don't have to تعني أنه غير لازم، أي مسموح لكن غير مطلوب. You mustn't pay تعني لا تدفع أبدًا، و You don't have to pay تعني الدفع ممكن لكنه ليس لازمًا.",
+	"rule_ar": "must و have to\nيقولان إن شيئًا لازم، ولا فرق بينهما في المعنى هنا. الفرق الحقيقي في النفي: mustn't تعني أن الشيء ممنوع، و don't have to\nتعني أنه غير لازم، أي مسموح لكن غير مطلوب.\nYou mustn't press it\nتعني لا تضغطه أبدًا، و\nYou don't have to press it\nتعني الضغط ممكن لكنه ليس لازمًا.",
 	"forms": [
 		{
 			"label": "لازم",
-			"example": "Everyone has to wear glasses here."
+			"example": "The robot has to measure the width."
 		},
 		{
 			"label": "ممنوع",
-			"example": "You mustn't touch the machines."
+			"example": "You mustn't press this button."
 		},
 		{
 			"label": "غير لازم",
-			"example": "You don't have to wear them outside."
+			"example": "You don't have to update the software every day."
 		}
 	],
-	"common_mistake_ar": "الخطأ|You don't have to touch the hot plate. It is dangerous.\nالصواب|You mustn't touch the hot plate. It is dangerous.",
-	"example": "You mustn't touch the machines. / You don't have to wear them outside. / Everyone has to wear glasses here.",
+	"common_mistake_ar": "الخطأ|\nYou don't have to press this button. It is dangerous.\nالصواب|\nYou mustn't press this button. It is dangerous.\n",
+	"example": "You mustn't press this button. / You don't have to update the software every day. / The robot has to measure the width.",
 	"examples": [
-		"You mustn't touch the machines.",
-		"You don't have to wear them outside.",
-		"Everyone has to wear glasses here."
+		"You mustn't press this button.",
+		"You don't have to update the software every day.",
+		"The robot has to measure the width."
 	],
 	"exercises": [
 		{
@@ -33722,7 +38905,7 @@ var B1U7_GRAMMAR = [{
 				"have to"
 			],
 			"answer": 0,
-			"why": "الجملة الثانية تحذّر من السرقة، فالمعنى منع لا مجرد عدم حاجة."
+			"why": "الجملة الثانية تحذّر من السرقة، فالمعنى منع لا مجرد عدم إلزام."
 		},
 		{
 			"kind": "choice",
@@ -33919,12 +39102,12 @@ var B1U7_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Is there a laboratory here?",
-				"ar": "هل يوجد مُخْتَبَر هنا؟"
+				"ar": "هل يوجد مختبر هنا؟"
 			},
 			{
 				"who": "B",
 				"en": "A small one. The scientific work is done there, and new ideas are tested before anything is built.",
-				"ar": "مُخْتَبَر صغير. يُنجز العمل العلمي هناك، وتُختبر الأفكار الجديدة قبل أن يُبنى أي شيء."
+				"ar": "مختبر صغير. يُنجز العمل العلمي هناك، وتُختبر الأفكار الجديدة قبل أن يُبنى أي شيء."
 			},
 			{
 				"who": "A",
@@ -33974,7 +39157,7 @@ var B1U7_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "The first hall was built in 1962. This one was added in 2015.",
-				"ar": "بُني أول قاعة سَنَة 1962. وأُضيفت هذه سَنَة 2015."
+				"ar": "بُني أول قاعة سنة 1962. وأُضيفت هذه سنة 2015."
 			},
 			{
 				"who": "A",
@@ -34427,7 +39610,7 @@ var B1U7_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "It was opened in 2019, and the development took six years.",
-				"ar": "افتُتح سَنَة 2019، واستغرق التطوير ست سنوات."
+				"ar": "افتُتح سنة 2019، واستغرق التطوير ست سنوات."
 			},
 			{
 				"who": "A",
@@ -34971,6 +40154,19 @@ var B1U8 = [
 		"group": "لو حدث كذا",
 		"src": "added",
 		"section": "B1U8S3"
+	},
+	{
+		"id": "B1U8-37",
+		"unit": "B1U8",
+		"en": "send",
+		"ar": "يرسل",
+		"pos": "فعل",
+		"ex_en": "I send the report by email.",
+		"ex_ar": "أرسل التقرير بالبريد الإلكتروني.",
+		"text": null,
+		"group": "من التمارين",
+		"src": "added",
+		"section": "B1U8S3"
 	}
 ];
 var B1U8_PATTERNS = [
@@ -35091,6 +40287,671 @@ var B1U8_UNIT = {
 		}
 	]
 };
+// src/data/b1u9.ts
+var B1U9 = [
+	{
+		"id": "B1U9-1",
+		"unit": "B1U9",
+		"en": "declare",
+		"ar": "يُصرّح",
+		"pos": "فعل",
+		"ex_en": "He declared that nothing had changed.",
+		"ex_ar": "صرّح بأن شيئًا لم يتغير.",
+		"text": "D93",
+		"group": "ما قاله شخص لك",
+		"src": "added",
+		"section": "B1U9S1"
+	},
+	{
+		"id": "B1U9-2",
+		"unit": "B1U9",
+		"en": "insist",
+		"ar": "يُلحّ",
+		"pos": "فعل",
+		"ex_en": "She insisted that I stay for dinner.",
+		"ex_ar": "ألحّت على أن أبقى للعشاء.",
+		"text": "D93",
+		"group": "ما قاله شخص لك",
+		"src": "added",
+		"section": "B1U9S1"
+	},
+	{
+		"id": "B1U9-3",
+		"unit": "B1U9",
+		"en": "interrupt",
+		"ar": "يُقاطع",
+		"pos": "فعل",
+		"ex_en": "Please do not interrupt me while I am talking.",
+		"ex_ar": "من فضلك لا تقاطعني وأنا أتكلم.",
+		"text": "D93",
+		"group": "ما قاله شخص لك",
+		"src": "added",
+		"section": "B1U9S1"
+	},
+	{
+		"id": "B1U9-4",
+		"unit": "B1U9",
+		"en": "inform",
+		"ar": "يُبلغ",
+		"pos": "فعل",
+		"ex_en": "Please inform me when the time changes.",
+		"ex_ar": "من فضلك أبلغني عندما يتغير الوقت.",
+		"text": "D93",
+		"group": "ما قاله شخص لك",
+		"src": "added",
+		"section": "B1U9S1"
+	},
+	{
+		"id": "B1U9-5",
+		"unit": "B1U9",
+		"en": "apology",
+		"ar": "اعتذار",
+		"pos": "اسم",
+		"ex_en": "He sent me an apology the next day.",
+		"ex_ar": "أرسل لي اعتذارًا في اليوم التالي.",
+		"text": "D93",
+		"group": "ما قاله شخص لك",
+		"src": "added",
+		"section": "B1U9S1"
+	},
+	{
+		"id": "B1U9-6",
+		"unit": "B1U9",
+		"en": "excuse",
+		"ar": "عُذر",
+		"pos": "اسم",
+		"ex_en": "That is not a good excuse.",
+		"ex_ar": "هذا ليس عذرًا جيدًا.",
+		"text": "D93",
+		"group": "ما قاله شخص لك",
+		"src": "added",
+		"section": "B1U9S1"
+	},
+	{
+		"id": "B1U9-7",
+		"unit": "B1U9",
+		"en": "enquiry",
+		"ar": "استفسار",
+		"pos": "اسم",
+		"ex_en": "I sent an enquiry about the price.",
+		"ex_ar": "أرسلت استفسارًا عن السعر.",
+		"text": "D93",
+		"group": "ما قاله شخص لك",
+		"src": "added",
+		"section": "B1U9S1"
+	},
+	{
+		"id": "B1U9-8",
+		"unit": "B1U9",
+		"en": "urgent",
+		"ar": "عاجل",
+		"pos": "صفة",
+		"ex_en": "Is this urgent, or can I call you later?",
+		"ex_ar": "هل هذا عاجل، أم أستطيع الاتصال بك لاحقًا؟",
+		"text": "D93",
+		"group": "ما قاله شخص لك",
+		"src": "added",
+		"section": "B1U9S1"
+	},
+	{
+		"id": "B1U9-9",
+		"unit": "B1U9",
+		"en": "personally",
+		"ar": "شخصيًا",
+		"pos": "ظرف",
+		"ex_en": "Personally, I would wait a day.",
+		"ex_ar": "شخصيًا، كنت سأنتظر يومًا.",
+		"text": "D93",
+		"group": "ما قاله شخص لك",
+		"src": "added",
+		"section": "B1U9S1"
+	},
+	{
+		"id": "B1U9-10",
+		"unit": "B1U9",
+		"en": "seriously",
+		"ar": "بجدية",
+		"pos": "ظرف",
+		"ex_en": "He said it seriously, so I believed him.",
+		"ex_ar": "قالها بجدية، فصدقته.",
+		"text": "D93",
+		"group": "ما قاله شخص لك",
+		"src": "added",
+		"section": "B1U9S1"
+	},
+	{
+		"id": "B1U9-11",
+		"unit": "B1U9",
+		"en": "silent",
+		"ar": "صامت",
+		"pos": "صفة",
+		"ex_en": "She was silent for a moment and then answered.",
+		"ex_ar": "كانت صامتة لحظة ثم أجابت.",
+		"text": "D93",
+		"group": "ما قاله شخص لك",
+		"src": "added",
+		"section": "B1U9S1"
+	},
+	{
+		"id": "B1U9-12",
+		"unit": "B1U9",
+		"en": "sudden",
+		"ar": "مفاجئ",
+		"pos": "صفة",
+		"ex_en": "There was a sudden change in his voice.",
+		"ex_ar": "حدث تغيّر مفاجئ في صوته.",
+		"text": "D93",
+		"group": "ما قاله شخص لك",
+		"src": "added",
+		"section": "B1U9S1"
+	},
+	{
+		"id": "B1U9-13",
+		"unit": "B1U9",
+		"en": "prove",
+		"ar": "يُثبت",
+		"pos": "فعل",
+		"ex_en": "He said he could prove it.",
+		"ex_ar": "قال إنه يستطيع أن يثبت ذلك.",
+		"text": "D94",
+		"group": "ما فهمته من كلامه",
+		"src": "added",
+		"section": "B1U9S2"
+	},
+	{
+		"id": "B1U9-14",
+		"unit": "B1U9",
+		"en": "conclusion",
+		"ar": "استنتاج",
+		"pos": "اسم",
+		"ex_en": "I came to the same conclusion.",
+		"ex_ar": "وصلت إلى الاستنتاج نفسه.",
+		"text": "D94",
+		"group": "ما فهمته من كلامه",
+		"src": "added",
+		"section": "B1U9S2"
+	},
+	{
+		"id": "B1U9-15",
+		"unit": "B1U9",
+		"en": "guilty",
+		"ar": "مذنب",
+		"pos": "صفة",
+		"ex_en": "He felt guilty about what he had said.",
+		"ex_ar": "شعر بالذنب مما قاله.",
+		"text": "D94",
+		"group": "ما فهمته من كلامه",
+		"src": "added",
+		"section": "B1U9S2"
+	},
+	{
+		"id": "B1U9-16",
+		"unit": "B1U9",
+		"en": "admire",
+		"ar": "يُعجب بـ",
+		"pos": "فعل",
+		"ex_en": "I admire the way she answered.",
+		"ex_ar": "أُعجب بالطريقة التي أجابت بها.",
+		"text": "D94",
+		"group": "ما فهمته من كلامه",
+		"src": "added",
+		"section": "B1U9S2"
+	},
+	{
+		"id": "B1U9-17",
+		"unit": "B1U9",
+		"en": "uncomfortable",
+		"ar": "غير مرتاح",
+		"pos": "صفة",
+		"ex_en": "The question made me uncomfortable.",
+		"ex_ar": "جعلني السؤال غير مرتاح.",
+		"text": "D94",
+		"group": "ما فهمته من كلامه",
+		"src": "added",
+		"section": "B1U9S2"
+	},
+	{
+		"id": "B1U9-18",
+		"unit": "B1U9",
+		"en": "unable",
+		"ar": "غير قادر",
+		"pos": "صفة",
+		"ex_en": "I was unable to answer.",
+		"ex_ar": "كنت غير قادر على الإجابة.",
+		"text": "D94",
+		"group": "ما فهمته من كلامه",
+		"src": "added",
+		"section": "B1U9S2"
+	},
+	{
+		"id": "B1U9-19",
+		"unit": "B1U9",
+		"en": "proper",
+		"ar": "مناسب",
+		"pos": "صفة",
+		"ex_en": "That is not the proper way to say it.",
+		"ex_ar": "هذه ليست الطريقة المناسبة لقولها.",
+		"text": "D94",
+		"group": "ما فهمته من كلامه",
+		"src": "added",
+		"section": "B1U9S2"
+	},
+	{
+		"id": "B1U9-20",
+		"unit": "B1U9",
+		"en": "convenient",
+		"ar": "ملائم",
+		"pos": "صفة",
+		"ex_en": "Is ten o'clock convenient for you?",
+		"ex_ar": "هل العاشرة ملائمة لك؟",
+		"text": "D94",
+		"group": "ما فهمته من كلامه",
+		"src": "added",
+		"section": "B1U9S2"
+	},
+	{
+		"id": "B1U9-21",
+		"unit": "B1U9",
+		"en": "private",
+		"ar": "خاص",
+		"pos": "صفة",
+		"ex_en": "That is a private conversation.",
+		"ex_ar": "هذا حديث خاص.",
+		"text": "D94",
+		"group": "ما فهمته من كلامه",
+		"src": "added",
+		"section": "B1U9S2"
+	},
+	{
+		"id": "B1U9-22",
+		"unit": "B1U9",
+		"en": "plenty",
+		"ar": "وفير",
+		"pos": "اسم",
+		"ex_en": "There is plenty of time.",
+		"ex_ar": "هناك وقت وفير.",
+		"text": "D94",
+		"group": "ما فهمته من كلامه",
+		"src": "added",
+		"section": "B1U9S2"
+	},
+	{
+		"id": "B1U9-23",
+		"unit": "B1U9",
+		"en": "various",
+		"ar": "متنوع",
+		"pos": "صفة",
+		"ex_en": "I heard various answers.",
+		"ex_ar": "سمعت إجابات متنوعة.",
+		"text": "D94",
+		"group": "ما فهمته من كلامه",
+		"src": "added",
+		"section": "B1U9S2"
+	},
+	{
+		"id": "B1U9-24",
+		"unit": "B1U9",
+		"en": "issue",
+		"ar": "مسألة",
+		"pos": "اسم",
+		"ex_en": "The main issue is the time.",
+		"ex_ar": "المسألة الرئيسية هي الوقت.",
+		"text": "D94",
+		"group": "ما فهمته من كلامه",
+		"src": "added",
+		"section": "B1U9S2"
+	},
+	{
+		"id": "B1U9-25",
+		"unit": "B1U9",
+		"en": "communication",
+		"ar": "تواصل",
+		"pos": "اسم",
+		"ex_en": "Good communication saves time.",
+		"ex_ar": "التواصل الجيد يوفر الوقت.",
+		"text": "D95",
+		"group": "الكلام الذي ينتشر",
+		"src": "added",
+		"section": "B1U9S3"
+	},
+	{
+		"id": "B1U9-26",
+		"unit": "B1U9",
+		"en": "connection",
+		"ar": "صلة",
+		"pos": "اسم",
+		"ex_en": "There is no connection between the two messages.",
+		"ex_ar": "لا توجد صلة بين الرسالتين.",
+		"text": "D95",
+		"group": "الكلام الذي ينتشر",
+		"src": "added",
+		"section": "B1U9S3"
+	},
+	{
+		"id": "B1U9-27",
+		"unit": "B1U9",
+		"en": "headline",
+		"ar": "عنوان رئيسي",
+		"pos": "اسم",
+		"ex_en": "The headline said the shop was closing.",
+		"ex_ar": "قال العنوان الرئيسي إن الدكان سيُغلق.",
+		"text": "D95",
+		"group": "الكلام الذي ينتشر",
+		"src": "added",
+		"section": "B1U9S3"
+	},
+	{
+		"id": "B1U9-28",
+		"unit": "B1U9",
+		"en": "episode",
+		"ar": "حلقة",
+		"pos": "اسم",
+		"ex_en": "I watched the last episode twice.",
+		"ex_ar": "شاهدت الحلقة الأخيرة مرتين.",
+		"text": "D95",
+		"group": "الكلام الذي ينتشر",
+		"src": "added",
+		"section": "B1U9S3"
+	},
+	{
+		"id": "B1U9-29",
+		"unit": "B1U9",
+		"en": "channel",
+		"ar": "قناة",
+		"pos": "اسم",
+		"ex_en": "Which channel is the match on?",
+		"ex_ar": "على أي قناة المباراة؟",
+		"text": "D95",
+		"group": "الكلام الذي ينتشر",
+		"src": "added",
+		"section": "B1U9S3"
+	},
+	{
+		"id": "B1U9-30",
+		"unit": "B1U9",
+		"en": "documentary",
+		"ar": "فيلم وثائقي",
+		"pos": "اسم",
+		"ex_en": "We watched a documentary about the river.",
+		"ex_ar": "شاهدنا فيلمًا وثائقيًا عن النهر.",
+		"text": "D95",
+		"group": "الكلام الذي ينتشر",
+		"src": "added",
+		"section": "B1U9S3"
+	},
+	{
+		"id": "B1U9-31",
+		"unit": "B1U9",
+		"en": "podcast",
+		"ar": "بودكاست",
+		"pos": "اسم",
+		"ex_en": "I listen to a podcast on the way to work.",
+		"ex_ar": "أستمع إلى بودكاست في الطريق إلى العمل.",
+		"text": "D95",
+		"group": "الكلام الذي ينتشر",
+		"src": "added",
+		"section": "B1U9S3"
+	},
+	{
+		"id": "B1U9-32",
+		"unit": "B1U9",
+		"en": "plot",
+		"ar": "حبكة",
+		"pos": "اسم",
+		"ex_en": "The plot was easy to follow.",
+		"ex_ar": "كانت الحبكة سهلة المتابعة.",
+		"text": "D95",
+		"group": "الكلام الذي ينتشر",
+		"src": "added",
+		"section": "B1U9S3"
+	},
+	{
+		"id": "B1U9-33",
+		"unit": "B1U9",
+		"en": "poem",
+		"ar": "قصيدة",
+		"pos": "اسم",
+		"ex_en": "She read a poem about the sea.",
+		"ex_ar": "قرأت قصيدة عن البحر.",
+		"text": "D95",
+		"group": "الكلام الذي ينتشر",
+		"src": "added",
+		"section": "B1U9S3"
+	},
+	{
+		"id": "B1U9-34",
+		"unit": "B1U9",
+		"en": "performance",
+		"ar": "أداء",
+		"pos": "اسم",
+		"ex_en": "The performance starts at eight.",
+		"ex_ar": "يبدأ الأداء في الثامنة.",
+		"text": "D95",
+		"group": "الكلام الذي ينتشر",
+		"src": "added",
+		"section": "B1U9S3"
+	},
+	{
+		"id": "B1U9-35",
+		"unit": "B1U9",
+		"en": "trend",
+		"ar": "نزعة",
+		"pos": "اسم",
+		"ex_en": "I do not follow every trend.",
+		"ex_ar": "لا أتابع كل نزعة.",
+		"text": "D95",
+		"group": "الكلام الذي ينتشر",
+		"src": "added",
+		"section": "B1U9S3"
+	},
+	{
+		"id": "B1U9-36",
+		"unit": "B1U9",
+		"en": "horror",
+		"ar": "رعب",
+		"pos": "اسم",
+		"ex_en": "I do not watch horror films alone.",
+		"ex_ar": "لا أشاهد أفلام الرعب وحدي.",
+		"text": "D95",
+		"group": "الكلام الذي ينتشر",
+		"src": "added",
+		"section": "B1U9S3"
+	}
+];
+var B1U9_PATTERNS = [
+	{
+		"id": "B1U9-P1",
+		"unit": "B1U9",
+		"frame": "said + that + clause",
+		"en": "He said that he was busy.",
+		"ar": "قال إنه كان مشغولًا.",
+		"when_ar": "حين تنقل كلامًا بلا ذكر الشخص",
+		"src": "added"
+	},
+	{
+		"id": "B1U9-P2",
+		"unit": "B1U9",
+		"frame": "told + شخص + that",
+		"en": "She told me that the shop had closed.",
+		"ar": "قالت لي إن الدكان قد أغلق.",
+		"when_ar": "حين تذكر الشخص الذي قيل له الكلام",
+		"src": "added"
+	},
+	{
+		"id": "B1U9-P3",
+		"unit": "B1U9",
+		"frame": "said + would",
+		"en": "He said he would call me.",
+		"ar": "قال إنه سيتصل بي.",
+		"when_ar": "حين تنقل وعدًا",
+		"src": "added"
+	},
+	{
+		"id": "B1U9-P4",
+		"unit": "B1U9",
+		"frame": "asked + if",
+		"en": "He asked me if I was ready.",
+		"ar": "سألني إن كنت مستعدًا.",
+		"when_ar": "حين تنقل سؤالًا بلا أداة استفهام",
+		"src": "added"
+	},
+	{
+		"id": "B1U9-P5",
+		"unit": "B1U9",
+		"frame": "asked + whether",
+		"en": "She asked me whether I had time.",
+		"ar": "سألتني إن كان لدي وقت.",
+		"when_ar": "حين تنقل سؤالًا وتريد صيغة أهدأ",
+		"src": "added"
+	},
+	{
+		"id": "B1U9-P6",
+		"unit": "B1U9",
+		"frame": "asked + أداة الاستفهام",
+		"en": "She asked me where I lived.",
+		"ar": "سألتني أين أسكن.",
+		"when_ar": "حين تنقل سؤالًا فيه أداة استفهام",
+		"src": "added"
+	},
+	{
+		"id": "B1U9-P7",
+		"unit": "B1U9",
+		"frame": "told + شخص + to + مصدر",
+		"en": "He told me to wait.",
+		"ar": "قال لي أن أنتظر.",
+		"when_ar": "حين تنقل أمرًا",
+		"src": "added"
+	},
+	{
+		"id": "B1U9-P8",
+		"unit": "B1U9",
+		"frame": "asked + شخص + to + مصدر",
+		"en": "She asked me to help her.",
+		"ar": "طلبت مني أن أساعدها.",
+		"when_ar": "حين تنقل طلبًا",
+		"src": "added"
+	},
+	{
+		"id": "B1U9-P9",
+		"unit": "B1U9",
+		"frame": "said + had + التصريف الثالث",
+		"en": "He said he had finished the work.",
+		"ar": "قال إنه قد أنهى العمل.",
+		"when_ar": "حين تنقل شيئًا وقع قبل الكلام",
+		"src": "added"
+	},
+	{
+		"id": "B1U9-P10",
+		"unit": "B1U9",
+		"frame": "I heard that + clause",
+		"en": "I heard that the shop was closing.",
+		"ar": "سمعت أن الدكان سيغلق.",
+		"when_ar": "حين تنقل خبرًا سمعته",
+		"src": "added"
+	}
+];
+var B1U9_UNIT = {
+	"id": "B1U9",
+	"level": "B1",
+	"title_ar": "ما قاله لي أحد: said و told و asked",
+	"title_en": "Reported speech: statements and questions",
+	"goal_ar": "تنقل ما قاله شخص آخر بكلماتك أنت، وتسأل عما قيل لك، وتفرّق بين ما قيل لك وما فهمته منه.",
+	"book_ref": "Cambridge B1 Preliminary vocabulary list, August 2025",
+	"vocab_ids": [
+		"B1U9-1",
+		"B1U9-2",
+		"B1U9-3",
+		"B1U9-4",
+		"B1U9-5",
+		"B1U9-6",
+		"B1U9-7",
+		"B1U9-8",
+		"B1U9-9",
+		"B1U9-10",
+		"B1U9-11",
+		"B1U9-12",
+		"B1U9-13",
+		"B1U9-14",
+		"B1U9-15",
+		"B1U9-16",
+		"B1U9-17",
+		"B1U9-18",
+		"B1U9-19",
+		"B1U9-20",
+		"B1U9-21",
+		"B1U9-22",
+		"B1U9-23",
+		"B1U9-24",
+		"B1U9-25",
+		"B1U9-26",
+		"B1U9-27",
+		"B1U9-28",
+		"B1U9-29",
+		"B1U9-30",
+		"B1U9-31",
+		"B1U9-32",
+		"B1U9-33",
+		"B1U9-34",
+		"B1U9-35",
+		"B1U9-36"
+	],
+	"sections": [
+		{
+			"id": "B1U9S1",
+			"title_ar": "ما قاله شخص لك",
+			"vocab_ids": [
+				"B1U9-1",
+				"B1U9-2",
+				"B1U9-3",
+				"B1U9-4",
+				"B1U9-5",
+				"B1U9-6",
+				"B1U9-7",
+				"B1U9-8",
+				"B1U9-9",
+				"B1U9-10",
+				"B1U9-11",
+				"B1U9-12"
+			]
+		},
+		{
+			"id": "B1U9S2",
+			"title_ar": "ما فهمته من كلامه",
+			"vocab_ids": [
+				"B1U9-13",
+				"B1U9-14",
+				"B1U9-15",
+				"B1U9-16",
+				"B1U9-17",
+				"B1U9-18",
+				"B1U9-19",
+				"B1U9-20",
+				"B1U9-21",
+				"B1U9-22",
+				"B1U9-23",
+				"B1U9-24"
+			]
+		},
+		{
+			"id": "B1U9S3",
+			"title_ar": "الكلام الذي ينتشر",
+			"vocab_ids": [
+				"B1U9-25",
+				"B1U9-26",
+				"B1U9-27",
+				"B1U9-28",
+				"B1U9-29",
+				"B1U9-30",
+				"B1U9-31",
+				"B1U9-32",
+				"B1U9-33",
+				"B1U9-34",
+				"B1U9-35",
+				"B1U9-36"
+			]
+		}
+	]
+};
 // src/data/b1u8grammar.ts
 var B1U8_GRAMMAR = [{
 	"id": "B1G15",
@@ -35102,24 +40963,24 @@ var B1U8_GRAMMAR = [{
 	"title_ar": "الشرط الثاني: if مع الماضي و would",
 	"title_en": "the second conditional: if with the past, would with the verb",
 	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "نستخدم الشرط الثاني للأشياء غير الواقعية في الحاضر أو المستقبل: If ثم الماضي البسيط، ثم would والفعل. If I had more time, I would call them. ولا نستخدم will بعد if: لا نقول If I will have more time.",
+	"rule_ar": "نستخدم الشرط الثاني للأشياء غير الواقعية في الحاضر أو المستقبل: If ثم الماضي البسيط، ثم would والفعل.\nIf I had a choice\n,\nI would remain here.\nولا نستخدم will بعد if: لا نقول\nIf I will have a choice.",
 	"forms": [
 		{
 			"label": "الشرط",
-			"example": "If I had more time,"
+			"example": "If I had a choice,"
 		},
 		{
 			"label": "النتيجة",
-			"example": "I would call them."
+			"example": "I would remain here."
 		},
 		{
 			"label": "سؤال",
-			"example": "Would you go if they offered it again?"
+			"example": "Would you blame me if I made a mistake?"
 		}
 	],
-	"common_mistake_ar": "الخطأ|If I had more money, I will buy a car.\nالصواب|If I had more money, I would buy a car.",
-	"example": "If I had more time, I would call them. / Would you go if they offered it again?",
-	"examples": ["If I had more time, I would call them.", "Would you go if they offered it again?"],
+	"common_mistake_ar": "الخطأ|\nIf I had a choice, I will remain here.\nالصواب|\nIf I had a choice, I would remain here.\n",
+	"example": "If I had a choice, I would remain here. / Would you blame me if I made a mistake?",
+	"examples": ["If I had a choice, I would remain here.", "Would you blame me if I made a mistake?"],
 	"exercises": [
 		{
 			"kind": "choice",
@@ -35194,24 +41055,24 @@ var B1U8_GRAMMAR = [{
 	"title_ar": "الماضي التام: had مع التصريف الثالث",
 	"title_en": "the past perfect: had with the past participle",
 	"book_ref": "Cambridge B1 Preliminary list, August 2025",
-	"rule_ar": "نستخدم الماضي التام (had ثم التصريف الثالث) للحدث الذي وقع قبل حدث آخر في الماضي. When I arrived, the shop had closed. الإغلاق وقع أولًا، ثم الوصول. ولا نقول has closed في جملة ماضيها ماضٍ.",
+	"rule_ar": "نستخدم الماضي التام (had ثم التصريف الثالث) للحدث الذي وقع قبل حدث آخر في الماضي.\nWhen I arrived\n,\nthe meeting had started.\nالبداية وقعت أولًا، ثم الوصول. ولا نقول\nhas started\nفي جملة ماضيها ماضٍ.",
 	"forms": [
 		{
 			"label": "الحدث الأول",
-			"example": "The shop had closed."
+			"example": "The previous plan had failed."
 		},
 		{
 			"label": "الحدث الثاني",
-			"example": "I arrived."
+			"example": "We began."
 		},
 		{
 			"label": "الترتيب",
-			"example": "The shop had closed before I arrived."
+			"example": "The previous plan had failed before we began."
 		}
 	],
-	"common_mistake_ar": "الخطأ|When I came home, my brother has eaten the cake.\nالصواب|When I came home, my brother had eaten the cake.",
-	"example": "The shop had closed before I arrived. / She had already left when I called.",
-	"examples": ["The shop had closed before I arrived.", "She had already left when I called."],
+	"common_mistake_ar": "الخطأ|\nWhen I arrived, the meeting has started.\nالصواب|\nWhen I arrived, the meeting had started.\n",
+	"example": "I had hardly arrived when the meeting started. / The previous plan had failed before we began.",
+	"examples": ["The previous plan had failed before we began.", "I had hardly arrived when the meeting started."],
 	"exercises": [
 		{
 			"kind": "choice",
@@ -35271,9 +41132,208 @@ var B1U8_GRAMMAR = [{
 			"kind": "say",
 			"prompt_ar": "قل إن القطار كان قد غادر قبل أن تصل.",
 			"accept": ["The train had left before I arrived.", "The train had already left before I arrived."],
-			"why": "الحدث الأسبق had left، ثم before I arrived."
+			"why": "الحدث الأسبق had left ، ثم before I arrived."
 		}
 	]
+}];
+// src/data/b1u9grammar.ts
+var B1U9_GRAMMAR = [{
+	"id": "B1G17",
+	"order": 94,
+	"level": "B1",
+	"unit": "B1U9",
+	"block": "H",
+	"family": "",
+	"title_ar": "الكلام المنقول: said و told والزمن يرجع خطوة",
+	"title_en": "reported statements: said and told, one step back",
+	"book_ref": "Cambridge B1 Preliminary list, August 2025",
+	"rule_ar": "لنقل كلام شخص نستخدم said أو told. بعد told نذكر الشخص:\nHe told me.\nوبعد said لا نذكره:\nShe said that the issue was urgent.\nونرجع الزمن خطوة إلى الوراء: am و is تصيران was، و will تصير would، و can تصير could، والماضي البسيط يصير had ثم التصريف الثالث.",
+	"forms": [
+		{
+			"label": "said + that",
+			"example": "She said that the issue was urgent."
+		},
+		{
+			"label": "told + الشخص",
+			"example": "She told me that the issue was urgent."
+		},
+		{
+			"label": "الزمن يرجع خطوة",
+			"example": "I will inform you. He said he would inform me."
+		}
+	],
+	"common_mistake_ar": "الخطأ|\nHe said me that the issue was urgent.\nالصواب|\nHe told me that the issue was urgent.\n",
+	"example": "She told me that the issue was urgent. / He said he would inform the police.",
+	"examples": [
+		"She told me that the issue was urgent.",
+		"He said he would inform the police.",
+		"He said he had finished the documentary."
+	],
+	"exercises": [
+		{
+			"kind": "choice",
+			"q": "She said she ___ tired that morning.",
+			"options": [
+				"was",
+				"is",
+				"will be",
+				"has been"
+			],
+			"answer": 0,
+			"why": "that morning تثبت أن الكلام عن الماضي، فيرجع الزمن إلى was."
+		},
+		{
+			"kind": "choice",
+			"q": "He ___ me that the shop had closed.",
+			"options": [
+				"told",
+				"said",
+				"spoke",
+				"talked"
+			],
+			"answer": 0,
+			"why": "بعد told نذكر الشخص، وبعد said لا نذكره."
+		},
+		{
+			"kind": "choice",
+			"q": "They said they ___ come later, but they never came.",
+			"options": [
+				"would",
+				"will",
+				"are",
+				"have"
+			],
+			"answer": 0,
+			"why": "الكلام عن وعد في الماضي، فـ will تصير would."
+		},
+		{
+			"kind": "fix",
+			"wrong": "He said me that he was busy.",
+			"accept": ["He told me that he was busy."],
+			"why": "مع ذكر الشخص نستخدم told لا said."
+		},
+		{
+			"kind": "order",
+			"tokens": [
+				"said",
+				"She",
+				"that",
+				"she",
+				"had",
+				"finished"
+			],
+			"answer": "She said that she had finished.",
+			"why": "said ثم that ثم الجملة، والماضي البسيط صار had ثم التصريف الثالث."
+		},
+		{
+			"kind": "say",
+			"prompt_ar": "قل إن المدير قال إنه سيتصل بك غدًا.",
+			"accept": [
+				"The manager said he would call me tomorrow.",
+				"The manager said that he would call me tomorrow.",
+				"The manager said he would call me tomorrow"
+			],
+			"why": "will تصير would بعد said."
+		}
+	],
+	"quiz_ids": []
+}, {
+	"id": "B1G18",
+	"order": 95,
+	"level": "B1",
+	"unit": "B1U9",
+	"block": "H",
+	"family": "",
+	"title_ar": "السؤال المنقول: asked و if وترتيب الجملة",
+	"title_en": "reported questions: asked, if and statement order",
+	"book_ref": "Cambridge B1 Preliminary list, August 2025",
+	"rule_ar": "لنقل سؤال نستخدم asked. إن كان السؤال بلا أداة استفهام نضع if أو whether:\nHe asked me if the enquiry was urgent.\nوإن كان فيه أداة استفهام نبدأ بها:\nShe asked me when the episode started.\nولا نستخدم do و does و did في السؤال المنقول، ويبقى ترتيب الجملة خبرًا لا سؤالًا.",
+	"forms": [
+		{
+			"label": "asked + if",
+			"example": "He asked me if the enquiry was urgent."
+		},
+		{
+			"label": "asked + أداة الاستفهام",
+			"example": "She asked me when the episode started."
+		},
+		{
+			"label": "بلا do و did",
+			"example": "He asked me where I worked."
+		}
+	],
+	"common_mistake_ar": "الخطأ|\nHe asked me where did I live.\nالصواب|\nHe asked me where I lived.\n",
+	"example": "He asked me if the enquiry was urgent. / She asked me when the episode started.",
+	"examples": [
+		"He asked me if the enquiry was urgent.",
+		"She asked me when the episode started.",
+		"They asked us whether the documentary was private."
+	],
+	"exercises": [
+		{
+			"kind": "choice",
+			"q": "He asked me ___ I was ready.",
+			"options": [
+				"if",
+				"that",
+				"what",
+				"do"
+			],
+			"answer": 0,
+			"why": "سؤال بلا أداة استفهام يأخذ if أو whether."
+		},
+		{
+			"kind": "choice",
+			"q": "She asked me where I ___ when I was a child.",
+			"options": [
+				"lived",
+				"did live",
+				"do live",
+				"live"
+			],
+			"answer": 0,
+			"why": "لا did في السؤال المنقول، و when I was a child تثبت الماضي، فيرجع الزمن إلى lived."
+		},
+		{
+			"kind": "choice",
+			"q": "They asked us ___ we had finished.",
+			"options": [
+				"whether",
+				"that",
+				"what",
+				"did"
+			],
+			"answer": 0,
+			"why": "whether مثل if لسؤال بلا أداة استفهام."
+		},
+		{
+			"kind": "fix",
+			"wrong": "He asked me where did I work.",
+			"accept": ["He asked me where I worked."],
+			"why": "بعد أداة الاستفهام يأتي ترتيب الجملة خبرًا، وبلا did."
+		},
+		{
+			"kind": "order",
+			"tokens": [
+				"asked",
+				"She",
+				"if",
+				"me",
+				"was",
+				"I",
+				"ready"
+			],
+			"answer": "She asked me if I was ready.",
+			"why": "asked ثم الشخص ثم if ثم الجملة بترتيبها العادي."
+		},
+		{
+			"kind": "say",
+			"prompt_ar": "قل إنها سألتك إن كنت تستطيع المجيء.",
+			"accept": ["She asked me if I could come.", "She asked me whether I could come."],
+			"why": "can تصير could، والسؤال بلا أداة استفهام يأخذ if."
+		}
+	],
+	"quiz_ids": []
 }];
 // src/data/b1u8dialogues.ts
 var B1U8_DIALOGUES = [
@@ -36040,6 +42100,856 @@ var B1U8_DIALOGUES = [
 		]
 	}
 ];
+// src/data/b1u9dialogues.ts
+var B1U9_DIALOGUES = [
+	{
+		"id": "D93",
+		"title_ar": "الخبر الذي وصل متأخرًا",
+		"title_en": "The news that arrived late",
+		"scene_ar": "صديقتان تتكلمان عن دكان سيغلق، وعن خبر سمعتاه في بودكاست قبل أن يخبرهما المدير.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Did you listen to the episode about the market?",
+				"ar": "هل استمعت إلى الحلقة التي تتحدث عن السوق؟"
+			},
+			{
+				"who": "B",
+				"en": "Not yet. Is it good?",
+				"ar": "ليس بعد. هل هي جيدة؟"
+			},
+			{
+				"who": "A",
+				"en": "The plot is thin, but the last ten minutes are about our street.",
+				"ar": "الحبكة ضعيفة، لكن العشر دقائق الأخيرة عن شارعنا."
+			},
+			{
+				"who": "B",
+				"en": "Our street?",
+				"ar": "شارعنا؟"
+			},
+			{
+				"who": "A",
+				"en": "Our shop. They said the owner had sold the building.",
+				"ar": "دكاننا. قالوا إن المالك باع المبنى."
+			},
+			{
+				"who": "B",
+				"en": "Before you knew?",
+				"ar": "قبل أن تعرف؟"
+			},
+			{
+				"who": "A",
+				"en": "Three days before. I heard it on the podcast.",
+				"ar": "بثلاثة أيام. سمعته في البودكاست."
+			},
+			{
+				"who": "B",
+				"en": "That is a strange way to find out.",
+				"ar": "هذه طريقة غريبة لمعرفة ذلك."
+			},
+			{
+				"who": "A",
+				"en": "It is. Then the manager called me.",
+				"ar": "هي كذلك. ثم اتصل بي المدير."
+			},
+			{
+				"who": "B",
+				"en": "What did he say?",
+				"ar": "ماذا قال؟"
+			},
+			{
+				"who": "A",
+				"en": "He declared that we would close at seven from Sunday.",
+				"ar": "صرّح بأننا سنغلق في السابعة من الأحد."
+			},
+			{
+				"who": "B",
+				"en": "That is a sudden change.",
+				"ar": "هذا تغيّر مفاجئ."
+			},
+			{
+				"who": "A",
+				"en": "It is. He said it was urgent, so I answered at once.",
+				"ar": "هو كذلك. قال إن الأمر عاجل، فأجبت في الحال."
+			},
+			{
+				"who": "B",
+				"en": "Did he say why?",
+				"ar": "هل قال لماذا؟"
+			},
+			{
+				"who": "A",
+				"en": "He said the buyer wanted the building empty by March.",
+				"ar": "قال إن المشتري يريد المبنى فارغًا بحلول مارس."
+			},
+			{
+				"who": "B",
+				"en": "He told you that?",
+				"ar": "هو قال لك ذلك؟"
+			},
+			{
+				"who": "A",
+				"en": "He did. He informed me before he told the others.",
+				"ar": "نعم. أبلغني قبل أن يخبر الآخرين."
+			},
+			{
+				"who": "B",
+				"en": "So you knew first.",
+				"ar": "إذن أنت عرفت أولًا."
+			},
+			{
+				"who": "A",
+				"en": "I did. He insisted that I keep it private for a day.",
+				"ar": "نعم. أصرّ على أن أبقيه خاصًا ليوم."
+			},
+			{
+				"who": "B",
+				"en": "Did he know about the podcast?",
+				"ar": "هل كان يعرف عن البودكاست؟"
+			},
+			{
+				"who": "A",
+				"en": "He did not. I told him, and he interrupted me before I finished.",
+				"ar": "لم يكن. أخبرته، فقاطعني قبل أن أنهي."
+			},
+			{
+				"who": "B",
+				"en": "What did he want to know?",
+				"ar": "ماذا أراد أن يعرف؟"
+			},
+			{
+				"who": "A",
+				"en": "Who had made it. Two students, it turns out. It is part of a documentary about the market.",
+				"ar": "من صنعه. طالبان، كما اتضح. هو جزء من فيلم وثائقي عن السوق."
+			},
+			{
+				"who": "B",
+				"en": "Which channel is it on?",
+				"ar": "على أي قناة هو؟"
+			},
+			{
+				"who": "A",
+				"en": "None. It is only online.",
+				"ar": "لا قناة. هو على الإنترنت فقط."
+			},
+			{
+				"who": "B",
+				"en": "So there was no headline anywhere.",
+				"ar": "إذن لم يكن هناك عنوان رئيسي في أي مكان."
+			},
+			{
+				"who": "A",
+				"en": "There was one, in the local paper. One line, on page four.",
+				"ar": "كان هناك واحد، في الصحيفة المحلية. سطر واحد، في الصفحة الرابعة."
+			},
+			{
+				"who": "B",
+				"en": "That is how it goes.",
+				"ar": "هكذا تسير الأمور."
+			},
+			{
+				"who": "A",
+				"en": "He said the whole street was following a trend.",
+				"ar": "قال إن الشارع كله يتبع اتجاهًا."
+			},
+			{
+				"who": "B",
+				"en": "That is a cold thing to say.",
+				"ar": "هذا كلام قاسٍ."
+			},
+			{
+				"who": "A",
+				"en": "It is. He said there was no connection between the podcast and the sale.",
+				"ar": "هو كذلك. قال إنه لا توجد صلة بين البودكاست والبيع."
+			},
+			{
+				"who": "B",
+				"en": "And you believed him?",
+				"ar": "وصدقته؟"
+			},
+			{
+				"who": "A",
+				"en": "I did not, but I said nothing.",
+				"ar": "لم أصدقه، لكنني لم أقل شيئًا."
+			},
+			{
+				"who": "B",
+				"en": "Did you take it seriously?",
+				"ar": "هل أخذته بجدية؟"
+			},
+			{
+				"who": "A",
+				"en": "I did. That is why I asked about the late shift.",
+				"ar": "أخذته. لهذا سألت عن الوردية المتأخرة."
+			},
+			{
+				"who": "B",
+				"en": "And what did he say about it?",
+				"ar": "وماذا قال عن ذلك؟"
+			},
+			{
+				"who": "A",
+				"en": "He said it was not urgent. Then I said I needed a day to think.",
+				"ar": "قال إن الأمر ليس عاجلًا. ثم قلت إنني أحتاج يومًا لأفكر."
+			},
+			{
+				"who": "B",
+				"en": "And?",
+				"ar": "ثم؟"
+			},
+			{
+				"who": "A",
+				"en": "He said that was not a good excuse.",
+				"ar": "قال إن هذا ليس عذرًا جيدًا."
+			},
+			{
+				"who": "B",
+				"en": "So he wanted an answer at once.",
+				"ar": "إذن أراد جوابًا في الحال."
+			},
+			{
+				"who": "A",
+				"en": "He did. He sent an apology in the evening.",
+				"ar": "أراد. أرسل اعتذارًا في المساء."
+			},
+			{
+				"who": "B",
+				"en": "He did?",
+				"ar": "أرسل؟"
+			},
+			{
+				"who": "A",
+				"en": "A short message. He said he had been under pressure.",
+				"ar": "رسالة قصيرة. قال إنه كان تحت ضغط."
+			},
+			{
+				"who": "B",
+				"en": "Did you answer it?",
+				"ar": "هل رددت عليها؟"
+			},
+			{
+				"who": "A",
+				"en": "I was silent for an hour, then I wrote one line.",
+				"ar": "كنت صامتة ساعة، ثم كتبت سطرًا واحدًا."
+			},
+			{
+				"who": "B",
+				"en": "What did you write?",
+				"ar": "ماذا كتبت؟"
+			},
+			{
+				"who": "A",
+				"en": "I said I would take the shift until March.",
+				"ar": "قلت إنني سآخذ الوردية حتى مارس."
+			},
+			{
+				"who": "B",
+				"en": "Good. And the enquiry about the other job?",
+				"ar": "جيد. والاستفسار عن العمل الآخر؟"
+			},
+			{
+				"who": "A",
+				"en": "I sent it on Monday. They said they would answer in a week.",
+				"ar": "أرسلته يوم الاثنين. قالوا إنهم سيجيبون في أسبوع."
+			},
+			{
+				"who": "B",
+				"en": "Personally, I would wait for both answers.",
+				"ar": "شخصيًا، كنت سأنتظر الجوابين."
+			},
+			{
+				"who": "A",
+				"en": "I am. There is a performance at the market on Saturday.",
+				"ar": "أنا أنتظر. هناك أداء في السوق يوم السبت."
+			},
+			{
+				"who": "B",
+				"en": "A poem?",
+				"ar": "قصيدة؟"
+			},
+			{
+				"who": "A",
+				"en": "A poem and two songs. The woman who read it said the market had been there for a hundred years.",
+				"ar": "قصيدة وأغنيتان. المرأة التي قرأتها قالت إن السوق موجود منذ مئة سنة."
+			},
+			{
+				"who": "B",
+				"en": "So it is not a horror story.",
+				"ar": "إذن هي ليست قصة رعب."
+			},
+			{
+				"who": "A",
+				"en": "No. That is why I liked it.",
+				"ar": "لا. لهذا أحببته."
+			},
+			{
+				"who": "B",
+				"en": "I will come with you.",
+				"ar": "سآتي معك."
+			},
+			{
+				"who": "A",
+				"en": "Come. It is the last one before they close the doors.",
+				"ar": "تعال. هو الأخير قبل أن يغلقوا الأبواب."
+			}
+		]
+	},
+	{
+		"id": "D94",
+		"title_ar": "ما بقي بعد الكلام",
+		"title_en": "What was left after the words",
+		"scene_ar": "جاران يتكلمان عن رطوبة في الحائط، وعن اعتذار تأخر، وعن كلام لم يُقل في وقته.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "You look tired.",
+				"ar": "تبدو متعبًا."
+			},
+			{
+				"who": "B",
+				"en": "I slept badly. I had a long talk with the neighbour.",
+				"ar": "نمت سيئًا. تحدثت طويلًا مع الجار."
+			},
+			{
+				"who": "A",
+				"en": "About the noise?",
+				"ar": "عن الضجيج؟"
+			},
+			{
+				"who": "B",
+				"en": "About the wall. He declared that the damp came from our side.",
+				"ar": "عن الحائط. صرّح بأن الرطوبة تأتي من جهتنا."
+			},
+			{
+				"who": "A",
+				"en": "Could he prove it?",
+				"ar": "هل يستطيع أن يثبت ذلك؟"
+			},
+			{
+				"who": "B",
+				"en": "He said he could, and he did. Three photos.",
+				"ar": "قال إنه يستطيع، وقد أثبت. ثلاث صور."
+			},
+			{
+				"who": "A",
+				"en": "What did you say?",
+				"ar": "وماذا قلت؟"
+			},
+			{
+				"who": "B",
+				"en": "I came to the same conclusion he had. It is our side.",
+				"ar": "وصلت إلى الاستنتاج نفسه الذي وصل إليه. الأمر من جهتنا."
+			},
+			{
+				"who": "A",
+				"en": "Was he angry?",
+				"ar": "هل كان غاضبًا؟"
+			},
+			{
+				"who": "B",
+				"en": "Not angry. He was uncomfortable, and so was I.",
+				"ar": "لم يكن غاضبًا. كان غير مرتاح، وكنت كذلك."
+			},
+			{
+				"who": "A",
+				"en": "Did he blame you?",
+				"ar": "هل لامك؟"
+			},
+			{
+				"who": "B",
+				"en": "He did not blame me, but I felt guilty all evening.",
+				"ar": "لم يلمني، لكنني شعرت بالذنب طوال المساء."
+			},
+			{
+				"who": "A",
+				"en": "That is not fair on you.",
+				"ar": "هذا ليس عدلًا معك."
+			},
+			{
+				"who": "B",
+				"en": "I know. He said he was unable to sleep either.",
+				"ar": "أعرف. قال إنه غير قادر على النوم هو أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "So you are both tired.",
+				"ar": "إذن كلاكما متعب."
+			},
+			{
+				"who": "B",
+				"en": "We are. Then he asked if we could share the cost.",
+				"ar": "نعم. ثم سأل إن كان يمكننا أن نتقاسم التكلفة."
+			},
+			{
+				"who": "A",
+				"en": "That is the proper way to do it.",
+				"ar": "هذه هي الطريقة المناسبة لفعل ذلك."
+			},
+			{
+				"who": "B",
+				"en": "It is. I admired the way he said it. No shouting, no blame.",
+				"ar": "هو كذلك. أعجبت بالطريقة التي قالها بها. بلا صراخ، وبلا لوم."
+			},
+			{
+				"who": "A",
+				"en": "Is Monday convenient for you both?",
+				"ar": "هل الاثنين ملائم لكما؟"
+			},
+			{
+				"who": "B",
+				"en": "He asked if Tuesday was convenient for me. I said Tuesday was fine.",
+				"ar": "سأل إن كان الثلاثاء ملائمًا لي. قلت إن الثلاثاء مناسب."
+			},
+			{
+				"who": "A",
+				"en": "Did he say how much?",
+				"ar": "هل قال كم؟"
+			},
+			{
+				"who": "B",
+				"en": "He had various prices and said the first one was too high.",
+				"ar": "كان لديه أسعار متنوعة، وقال إن الأول مرتفع جدًا."
+			},
+			{
+				"who": "A",
+				"en": "Plenty of builders do that.",
+				"ar": "كثير من البنائين يفعلون ذلك."
+			},
+			{
+				"who": "B",
+				"en": "He said the main issue was the wait, not the money.",
+				"ar": "قال إن المسألة الرئيسية هي الانتظار، لا المال."
+			},
+			{
+				"who": "A",
+				"en": "How long?",
+				"ar": "كم المدة؟"
+			},
+			{
+				"who": "B",
+				"en": "Six weeks. He said it was not urgent, but winter would make it worse.",
+				"ar": "ستة أسابيع. قال إن الأمر ليس عاجلًا، لكن الشتاء سيجعله أسوأ."
+			},
+			{
+				"who": "A",
+				"en": "Did he ask about the wall itself?",
+				"ar": "هل سأل عن الحائط نفسه؟"
+			},
+			{
+				"who": "B",
+				"en": "He asked whether we had ever had water on it before.",
+				"ar": "سأل إن كان قد وصل إليه ماء من قبل."
+			},
+			{
+				"who": "A",
+				"en": "And you said?",
+				"ar": "وماذا قلت؟"
+			},
+			{
+				"who": "B",
+				"en": "I said no. That was not true.",
+				"ar": "قلت لا. ولم يكن ذلك صحيحًا."
+			},
+			{
+				"who": "A",
+				"en": "Why did you say that?",
+				"ar": "لماذا قلت ذلك؟"
+			},
+			{
+				"who": "B",
+				"en": "Because it was private, and I did not want him to know.",
+				"ar": "لأنه أمر خاص، ولم أرد أن يعرف."
+			},
+			{
+				"who": "A",
+				"en": "Know what?",
+				"ar": "يعرف ماذا؟"
+			},
+			{
+				"who": "B",
+				"en": "That my father had fixed it himself years ago.",
+				"ar": "أن أبي أصلحه بنفسه قبل سنوات."
+			},
+			{
+				"who": "A",
+				"en": "So the wall is your family's work.",
+				"ar": "إذن الحائط من عمل عائلتك."
+			},
+			{
+				"who": "B",
+				"en": "It is. I told him this morning. He was silent for a moment.",
+				"ar": "نعم. أخبرته هذا الصباح. كان صامتًا لحظة."
+			},
+			{
+				"who": "A",
+				"en": "And then?",
+				"ar": "ثم؟"
+			},
+			{
+				"who": "B",
+				"en": "Then he said it did not change anything.",
+				"ar": "ثم قال إن ذلك لا يغير شيئًا."
+			},
+			{
+				"who": "A",
+				"en": "He is a good neighbour.",
+				"ar": "هو جار طيب."
+			},
+			{
+				"who": "B",
+				"en": "He is. He said he would rather fix it with me than argue.",
+				"ar": "هو كذلك. قال إنه يفضل أن يصلحه معي على أن يتجادل."
+			},
+			{
+				"who": "A",
+				"en": "Did he insist on half the cost?",
+				"ar": "هل أصرّ على نصف التكلفة؟"
+			},
+			{
+				"who": "B",
+				"en": "He insisted on half, and he informed the builder himself.",
+				"ar": "أصرّ على النصف، وأبلغ البنّاء بنفسه."
+			},
+			{
+				"who": "A",
+				"en": "That is quick work.",
+				"ar": "هذا عمل سريع."
+			},
+			{
+				"who": "B",
+				"en": "It is. He asked if I had made an enquiry about the builder.",
+				"ar": "هو كذلك. سأل إن كنت قد أرسلت استفسارًا عن البنّاء."
+			},
+			{
+				"who": "A",
+				"en": "Had you?",
+				"ar": "وهل أرسلت؟"
+			},
+			{
+				"who": "B",
+				"en": "I had. Two of them. He said the second was better.",
+				"ar": "أرسلت. اثنين. قال إن الثاني أفضل."
+			},
+			{
+				"who": "A",
+				"en": "Did he say anything else?",
+				"ar": "هل قال شيئًا آخر؟"
+			},
+			{
+				"who": "B",
+				"en": "He said he owed me an apology for the way he started.",
+				"ar": "قال إنه مدين لي باعتذار عن الطريقة التي بدأ بها."
+			},
+			{
+				"who": "A",
+				"en": "For the first sentence?",
+				"ar": "عن الجملة الأولى؟"
+			},
+			{
+				"who": "B",
+				"en": "For the first sentence. He said the problem was sudden, and it had made him short with me.",
+				"ar": "عن الجملة الأولى. قال إن المشكلة كانت مفاجئة، وإنها جعلته حادًا معي."
+			},
+			{
+				"who": "A",
+				"en": "Was there an excuse for the way he started?",
+				"ar": "هل كان هناك عذر للطريقة التي بدأ بها؟"
+			},
+			{
+				"who": "B",
+				"en": "None. And I said I was sorry too.",
+				"ar": "لا شيء. وقلت إنني آسف أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "Personally, I would have said that first.",
+				"ar": "شخصيًا، كنت سأقول ذلك أولًا."
+			},
+			{
+				"who": "B",
+				"en": "I know. I took it seriously afterwards, but not at the time.",
+				"ar": "أعرف. أخذته بجدية بعد ذلك، لا في حينه."
+			},
+			{
+				"who": "A",
+				"en": "And now?",
+				"ar": "والآن؟"
+			},
+			{
+				"who": "B",
+				"en": "Now we are friends again. He said he would interrupt me less.",
+				"ar": "الآن عدنا صديقين. قال إنه سيقاطعني أقل."
+			}
+		]
+	},
+	{
+		"id": "D95",
+		"title_ar": "الكلام الذي ينتشر",
+		"title_en": "The words that spread",
+		"scene_ar": "صديقان يتكلمان عن مسلسل وثائقي وعن قصيدة في السوق، وعن خبر سمعه أحدهما من قريبه.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I finished the series last night.",
+				"ar": "أنهيت المسلسل الليلة الماضية."
+			},
+			{
+				"who": "B",
+				"en": "The one about the river?",
+				"ar": "الذي عن النهر؟"
+			},
+			{
+				"who": "A",
+				"en": "That one. The last episode is the best.",
+				"ar": "ذاك. الحلقة الأخيرة هي الأفضل."
+			},
+			{
+				"who": "B",
+				"en": "I stopped at four. The plot was slow.",
+				"ar": "توقفت عند الرابعة. كانت الحبكة بطيئة."
+			},
+			{
+				"who": "A",
+				"en": "It is slow, but the ending is worth it.",
+				"ar": "هي بطيئة، لكن النهاية تستحق."
+			},
+			{
+				"who": "B",
+				"en": "Did they prove the factory was the cause?",
+				"ar": "هل أثبتوا أن المصنع هو السبب؟"
+			},
+			{
+				"who": "A",
+				"en": "They did. Two samples, one upstream and one downstream.",
+				"ar": "أثبتوا. عينتان، واحدة من أعلى النهر وواحدة من أسفله."
+			},
+			{
+				"who": "B",
+				"en": "That is a proper answer.",
+				"ar": "هذا جواب مناسب."
+			},
+			{
+				"who": "A",
+				"en": "It is. Their conclusion is short: the water changed in June.",
+				"ar": "هو كذلك. استنتاجهم قصير: الماء تغير في يونيو."
+			},
+			{
+				"who": "B",
+				"en": "Was anyone guilty?",
+				"ar": "هل كان أحد مذنبًا؟"
+			},
+			{
+				"who": "A",
+				"en": "Nobody was named. The owner refused to speak.",
+				"ar": "لم يُذكر أحد. المالك رفض أن يتكلم."
+			},
+			{
+				"who": "B",
+				"en": "That is where these things usually end.",
+				"ar": "هكذا تنتهي هذه الأمور عادة."
+			},
+			{
+				"who": "A",
+				"en": "It is. I admired the way they left it open.",
+				"ar": "هي كذلك. أعجبت بالطريقة التي تركوها بها مفتوحة."
+			},
+			{
+				"who": "B",
+				"en": "Did you hear the interview at the end?",
+				"ar": "هل سمعت المقابلة في النهاية؟"
+			},
+			{
+				"who": "A",
+				"en": "With the fisherman?",
+				"ar": "مع الصياد؟"
+			},
+			{
+				"who": "B",
+				"en": "Yes. He was uncomfortable, I thought.",
+				"ar": "نعم. كان غير مرتاح، في رأيي."
+			},
+			{
+				"who": "A",
+				"en": "He was. He said he was unable to sell his boat.",
+				"ar": "كان كذلك. قال إنه غير قادر على بيع قاربه."
+			},
+			{
+				"who": "B",
+				"en": "That is a hard thing to say on a channel like that.",
+				"ar": "هذا شيء صعب أن تقوله على قناة كهذه."
+			},
+			{
+				"who": "A",
+				"en": "It is. He said the offers were not proper ones.",
+				"ar": "هو كذلك. قال إن العروض لم تكن مناسبة."
+			},
+			{
+				"who": "B",
+				"en": "Were there plenty of offers?",
+				"ar": "وهل كانت هناك عروض كثيرة؟"
+			},
+			{
+				"who": "A",
+				"en": "Various people, he said, and none of them serious.",
+				"ar": "أشخاص متنوعون، كما قال، ولا أحد منهم جاد."
+			},
+			{
+				"who": "B",
+				"en": "Did they say when the next series starts?",
+				"ar": "هل قالوا متى يبدأ المسلسل التالي؟"
+			},
+			{
+				"who": "A",
+				"en": "In spring, on the same channel.",
+				"ar": "في الربيع، على القناة نفسها."
+			},
+			{
+				"who": "B",
+				"en": "Is there a connection between the two series?",
+				"ar": "هل هناك صلة بين المسلسلين؟"
+			},
+			{
+				"who": "A",
+				"en": "The same family made both. That is the only connection.",
+				"ar": "العائلة نفسها صنعتهما. تلك هي الصلة الوحيدة."
+			},
+			{
+				"who": "B",
+				"en": "Then the second one will be good too.",
+				"ar": "إذن الثاني سيكون جيدًا أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "I think so. Their communication is simple. Nothing is rushed.",
+				"ar": "أظن ذلك. تواصلهم بسيط. لا شيء فيه عجلة."
+			},
+			{
+				"who": "B",
+				"en": "That is rare now.",
+				"ar": "هذا نادر الآن."
+			},
+			{
+				"who": "A",
+				"en": "It is. There is a trend for long, quiet documentaries.",
+				"ar": "هو كذلك. هناك اتجاه إلى الأفلام الوثائقية الطويلة الهادئة."
+			},
+			{
+				"who": "B",
+				"en": "It is the opposite of a horror film.",
+				"ar": "هو عكس فيلم رعب."
+			},
+			{
+				"who": "A",
+				"en": "Exactly. Just the water and the people.",
+				"ar": "بالضبط. فقط الماء والناس."
+			},
+			{
+				"who": "B",
+				"en": "Did you see the performance at the market?",
+				"ar": "هل رأيت الأداء في السوق؟"
+			},
+			{
+				"who": "A",
+				"en": "The poem?",
+				"ar": "القصيدة؟"
+			},
+			{
+				"who": "B",
+				"en": "Yes. She read it without notes.",
+				"ar": "نعم. قرأتها بلا أوراق."
+			},
+			{
+				"who": "A",
+				"en": "I missed it. My sister said it was good.",
+				"ar": "فاتتني. قالت أختي إنها كانت جيدة."
+			},
+			{
+				"who": "B",
+				"en": "She said the whole market went quiet.",
+				"ar": "قالت إن السوق كله صمت."
+			},
+			{
+				"who": "A",
+				"en": "That is a poem worth hearing twice.",
+				"ar": "هذه قصيدة تستحق أن تُسمع مرتين."
+			},
+			{
+				"who": "B",
+				"en": "It is on the podcast if you want it.",
+				"ar": "هي في البودكاست إن أردت."
+			},
+			{
+				"who": "A",
+				"en": "Which one?",
+				"ar": "أي واحد؟"
+			},
+			{
+				"who": "B",
+				"en": "The fifth episode. They put the headline first, then the poem.",
+				"ar": "الحلقة الخامسة. وضعوا العنوان الرئيسي أولًا، ثم القصيدة."
+			},
+			{
+				"who": "A",
+				"en": "I will find it tonight.",
+				"ar": "سأجدها الليلة."
+			},
+			{
+				"who": "B",
+				"en": "Do. And tell me what you think.",
+				"ar": "افعل. وأخبرني برأيك."
+			},
+			{
+				"who": "A",
+				"en": "Is it convenient for you to send me the link now?",
+				"ar": "هل هو ملائم لك أن ترسل لي الرابط الآن؟"
+			},
+			{
+				"who": "B",
+				"en": "It is. I will send it when I get home.",
+				"ar": "هو كذلك. سأرسله عندما أصل البيت."
+			},
+			{
+				"who": "A",
+				"en": "Do you think they will make a documentary about our street?",
+				"ar": "هل تعتقد أنهم سيصنعون فيلمًا وثائقيًا عن شارعنا؟"
+			},
+			{
+				"who": "B",
+				"en": "Somebody asked me that last week.",
+				"ar": "سألني أحدهم ذلك الأسبوع الماضي."
+			},
+			{
+				"who": "A",
+				"en": "Who?",
+				"ar": "من؟"
+			},
+			{
+				"who": "B",
+				"en": "My cousin. He said the street was private, so nobody would film it.",
+				"ar": "ابن عمي. قال إن الشارع خاص، فلن يصوره أحد."
+			},
+			{
+				"who": "A",
+				"en": "He is wrong. Nobody cares about private things when there is a story.",
+				"ar": "هو مخطئ. لا أحد يهتم بالأمور الخاصة حين تكون هناك قصة."
+			},
+			{
+				"who": "B",
+				"en": "Perhaps. He said the main issue was the noise.",
+				"ar": "ربما. قال إن المسألة الرئيسية هي الضجيج."
+			},
+			{
+				"who": "A",
+				"en": "He is right about that.",
+				"ar": "هو محق في ذلك."
+			}
+		]
+	}
+];
 // src/data/index.ts
 var ALIAS = {
 	"U8-7": "U1-18",
@@ -36078,7 +42988,13 @@ var UNITS = [
 	B1U5,
 	B1U6,
 	B1U7,
-	B1U8
+	B1U8,
+	B1U9,
+	B2U1,
+	B2U2,
+	B2U3,
+	B2U4,
+	B2U5
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -36095,6 +43011,16 @@ UNITS.forEach((list) => {
 		VOCAB.push(w);
 	});
 });
+var AR_FILES = {
+	B2U2: B2U2_AR,
+	B2U3: B2U3_AR,
+	B2U4: B2U4_AR,
+	B2U5: B2U5_AR
+};
+for (const v of VOCAB) {
+	const file = AR_FILES[v.unit];
+	if (file && !v.ar) v.ar = file[v.id] || "";
+}
 var D = {
 	...CORE,
 	vocab: VOCAB,
@@ -36115,7 +43041,13 @@ var D = {
 		B1U5_UNIT,
 		B1U6_UNIT,
 		B1U7_UNIT,
-		B1U8_UNIT
+		B1U8_UNIT,
+		B1U9_UNIT,
+		B2U1_UNIT,
+		B2U2_UNIT,
+		B2U3_UNIT,
+		B2U4_UNIT,
+		B2U5_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -36134,7 +43066,13 @@ var D = {
 		...B1U5_GRAMMAR,
 		...B1U6_GRAMMAR,
 		...B1U7_GRAMMAR,
-		...B1U8_GRAMMAR
+		...B1U8_GRAMMAR,
+		...B1U9_GRAMMAR,
+		...B2U1_GRAMMAR,
+		...B2U2_GRAMMAR,
+		...B2U3_GRAMMAR,
+		...B2U4_GRAMMAR,
+		...B2U5_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -36153,7 +43091,13 @@ var D = {
 		...B1U5_DIALOGUES,
 		...B1U6_DIALOGUES,
 		...B1U7_DIALOGUES,
-		...B1U8_DIALOGUES
+		...B1U8_DIALOGUES,
+		...B1U9_DIALOGUES,
+		...B2U1_DIALOGUES,
+		...B2U2_DIALOGUES,
+		...B2U3_DIALOGUES,
+		...B2U4_DIALOGUES,
+		...B2U5_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -36172,7 +43116,13 @@ var D = {
 		...B1U5_PATTERNS,
 		...B1U6_PATTERNS,
 		...B1U7_PATTERNS,
-		...B1U8_PATTERNS
+		...B1U8_PATTERNS,
+		...B1U9_PATTERNS,
+		...B2U1_PATTERNS,
+		...B2U2_PATTERNS,
+		...B2U3_PATTERNS,
+		...B2U4_PATTERNS,
+		...B2U5_PATTERNS
 	]
 };
 // src/ar.ts
@@ -36356,6 +43306,276 @@ function avoidGlosses(w) {
 }
 // src/listening.ts
 var LISTEN_QUESTIONS = {
+	D108: [{
+		q: "In Listening 1, what do the regulations require of every applicant?",
+		options: [
+			"That every applicant pays in four instalments.",
+			"That every applicant submit two documents.",
+			"That every applicant bring a recommendation.",
+			"That every applicant take the preliminary test."
+		],
+		answer: 1,
+		why: "\"They say the office requires that every applicant submit two documents.\""
+	}],
+	D109: [{
+		q: "In Listening 2, what decides the student's level?",
+		options: [
+			"The interview with the tutor.",
+			"The preliminary test.",
+			"The number of years spent at school.",
+			"The green form."
+		],
+		answer: 1,
+		why: "\"The preliminary test decides, not the interview.\""
+	}],
+	D110: [{
+		q: "In Listening 3, what happens if attendance falls below eighty per cent?",
+		options: [
+			"The student pays a fine.",
+			"The student receives a warning letter.",
+			"The student does not receive certification.",
+			"The student moves to the Saturday group."
+		],
+		answer: 2,
+		why: "\"You do not receive certification.\""
+	}],
+	D105: [{
+		q: "In Listening 1, why did the father line the sisters up every August?",
+		options: [
+			"To measure their height on the wall.",
+			"To photograph them on the same wall for their birthdays.",
+			"To give them the trophy from the semi-final.",
+			"To practise the school play with them."
+		],
+		answer: 1,
+		why: "\"That was the summer we photographed every birthday on the same wall.\""
+	}],
+	D106: [{
+		q: "In Listening 2, what does the teacher call the pupil's “bravery of a quiet kind”?",
+		options: [
+			"She spoke in front of the whole school.",
+			"She won the assessment.",
+			"She came back after the holiday and worked twice as hard.",
+			"She refused to take the maths tuition."
+		],
+		answer: 2,
+		why: "\"Then you came back after the holiday and worked twice as hard.\""
+	}],
+	D107: [{
+		q: "In Listening 3, what did Nour want to be at fifteen?",
+		options: [
+			"A nurse.",
+			"A teacher.",
+			"A photographer.",
+			"A pilot."
+		],
+		answer: 2,
+		why: "\"My aspiration at fifteen was to be a photographer.\""
+	}],
+	D102: [{
+		q: "In Listening 1, what do the three housemates agree about the kitchen?",
+		options: [
+			"One person will clean it every day.",
+			"They will take turns, with one cooking, one cleaning and one resting, changing every Sunday.",
+			"They will pay someone to clean it.",
+			"They will stop cooking and order food."
+		],
+		answer: 1,
+		why: "\"What if we alternate: one cooks, one cleans, one rests?\""
+	}],
+	D103: [{
+		q: "In Listening 2, why does Youssef say he prefers that Dina knocked on his door?",
+		options: [
+			"He would rather hear it from her than find another note.",
+			"He did not hear the television.",
+			"He wanted her to join him.",
+			"He had already turned the sound off."
+		],
+		answer: 0,
+		why: "\"I would rather hear it from you than find another note.\""
+	}],
+	D104: [{
+		q: "In Listening 3, what limit do Youssef and Rana agree for the guest?",
+		options: [
+			"She can stay as long as she needs.",
+			"She must leave that night.",
+			"She can stay two more nights, until Thursday.",
+			"She can stay until the end of the month."
+		],
+		answer: 2,
+		why: "\"Two more nights, until Thursday, and then she looks for somewhere else.\""
+	}],
+	D99: [{
+		q: "In Listening 1, what does the agent say about the mark on the ceiling?",
+		options: [
+			"It is new and still wet.",
+			"It came from an old leak that was repaired.",
+			"It was caused by the last tenant's microwave.",
+			"It is paint from the workshop years."
+		],
+		answer: 1,
+		why: "\"That is from an old leak in the flat above. It was repaired and the boiler is guaranteed for two years.\""
+	}],
+	D100: [{
+		q: "In Listening 2, why does the agent want photos of the crack and the scratch?",
+		options: [
+			"To send them to the owner as a complaint.",
+			"To record the condition so Samir is not charged for damage he did not cause.",
+			"To prove the flat was not vacant.",
+			"To cancel the lease before he moves in."
+		],
+		answer: 1,
+		why: "\"Include it. Anything damaged before today is on the owner, not on you.\""
+	}],
+	D101: [{
+		q: "In Listening 3, why will the owner replace the microwave instead of repairing it?",
+		options: [
+			"The door is loose and he cannot guarantee a repair.",
+			"It uses too much electricity.",
+			"The lease does not allow repairs.",
+			"The plumber is already coming for it."
+		],
+		answer: 0,
+		why: "\"Leave it and I will replace it. I would rather not have a repair I cannot guarantee.\""
+	}],
+	D96: [{
+		q: "In Listening 1, where will the workshop take place?",
+		options: [
+			"Room 12",
+			"At the back entrance",
+			"By the front door",
+			"Room 21"
+		],
+		answer: 3,
+		why: "\"Room 21 is free and your tutor is already there.\""
+	}],
+	D97: [{
+		q: "In Listening 2, what has the customer already checked with their bank?",
+		options: [
+			"The bank shows only one payment.",
+			"A second payment has been refunded.",
+			"The delivery fee was paid separately.",
+			"The original payment was cancelled."
+		],
+		answer: 0,
+		why: "\"No, there's just the original amount.\""
+	}],
+	D98: [{
+		q: "In Listening 3, what shows that the customer's laptop can still charge?",
+		options: [
+			"The cable has a split near the plug.",
+			"The technician tests it with a spare charger and the light comes on.",
+			"The technician agrees to order a replacement battery.",
+			"The customer agrees to return the spare before closing."
+		],
+		answer: 1,
+		why: "\"Let me try this spare charger.\" ... \"The light just came on.\""
+	}],
+	D93: [
+		{
+			q: "Where did she hear the news first?",
+			options: [
+				"on a podcast",
+				"from the manager",
+				"in the local paper",
+				"from a student"
+			],
+			answer: 0,
+			why: "\"I heard it on the podcast.\""
+		},
+		{
+			q: "What did the manager say about the closing time?",
+			options: [
+				"they would close at seven from Sunday",
+				"they would open later",
+				"they would stay open all summer",
+				"they would move to another street"
+			],
+			answer: 0,
+			why: "\"He declared that we would close at seven from Sunday.\""
+		},
+		{
+			q: "What did she write back to him?",
+			options: [
+				"that she would take the shift until March",
+				"that she would leave at once",
+				"that she wanted more money",
+				"that she would not answer"
+			],
+			answer: 0,
+			why: "\"I said I would take the shift until March.\""
+		}
+	],
+	D94: [
+		{
+			q: "What did the neighbour say about the damp?",
+			options: [
+				"it came from his side",
+				"it came from the kitchen wall",
+				"it came from the roof",
+				"it had just appeared on the ceiling"
+			],
+			answer: 0,
+			why: "\"He declared that the damp came from our side.\""
+		},
+		{
+			q: "What had his father done years ago?",
+			options: [
+				"fixed the wall himself",
+				"painted the wall",
+				"built the wall",
+				"sold the flat"
+			],
+			answer: 0,
+			why: "\"That my father had fixed it himself years ago.\""
+		},
+		{
+			q: "What did the neighbour say after he told him the truth?",
+			options: [
+				"that it did not change anything",
+				"that he was angry",
+				"that he wanted the money back",
+				"that he would move out"
+			],
+			answer: 0,
+			why: "\"Then he said it did not change anything.\""
+		}
+	],
+	D95: [
+		{
+			q: "What did the two samples prove?",
+			options: [
+				"that the factory was the cause",
+				"that the water was clean",
+				"that the river had moved",
+				"that the fish had gone"
+			],
+			answer: 0,
+			why: "\"Two samples, one upstream and one down.\""
+		},
+		{
+			q: "Why was the fisherman uncomfortable?",
+			options: [
+				"he was unable to sell his boat",
+				"he had lost his nets",
+				"he did not want to be filmed",
+				"he had sold his boat already"
+			],
+			answer: 0,
+			why: "\"He said he was unable to sell his boat.\""
+		},
+		{
+			q: "What did his cousin say about the street?",
+			options: [
+				"that it was private, so nobody would film it",
+				"that it was too noisy",
+				"that it was famous",
+				"that it was empty"
+			],
+			answer: 0,
+			why: "\"He said the street was private, so nobody would film it.\""
+		}
+	],
 	D1: [
 		{
 			q: "Where is the man at the conference from?",
@@ -39266,26 +46486,26 @@ var LISTEN_QUESTIONS = {
 	],
 	D69: [
 		{
-			q: "Which test has the second speaker passed?",
+			q: "What was the second speaker's result?",
 			options: [
-				"the second test",
-				"the first test",
-				"both tests",
-				"no test yet"
+				"he failed",
+				"he passed",
+				"he was absent",
+				"he has not sat it"
 			],
 			answer: 0,
-			why: "\"I have succeeded in the second test.\""
+			why: "\"I failed. I had bad luck with the last two questions.\""
 		},
 		{
-			q: "What has the first speaker decided to do?",
+			q: "What does the second speaker want from the teacher?",
 			options: [
-				"take the test again",
-				"leave the course",
-				"ask for another teacher",
-				"stop training"
+				"another opportunity",
+				"his paper back",
+				"a new course",
+				"a longer break"
 			],
 			answer: 0,
-			why: "\"I have made a decision. I will take it again.\""
+			why: "\"I want to ask for another opportunity.\""
 		},
 		{
 			q: "How long has the first speaker known the teacher?",
@@ -39299,15 +46519,15 @@ var LISTEN_QUESTIONS = {
 			why: "\"I have known the teacher for ages.\""
 		},
 		{
-			q: "Who has just arrived?",
+			q: "What did the others do after the test?",
 			options: [
-				"the others from the competition",
-				"the teacher",
-				"the first speaker's family",
-				"nobody"
+				"they left immediately",
+				"they waited for the teacher",
+				"they took the test again",
+				"they went to the competition"
 			],
 			answer: 0,
-			why: "\"Have you met the others from the competition? They have just arrived.\""
+			why: "\"They left immediately after the test.\""
 		}
 	],
 	D70: [
@@ -39320,7 +46540,7 @@ var LISTEN_QUESTIONS = {
 				"for two years"
 			],
 			answer: 0,
-			why: "\"I have worked here since 2019.\""
+			why: "\"I started in 2019.\""
 		},
 		{
 			q: "How many shops has the shopkeeper opened?",
@@ -39331,18 +46551,18 @@ var LISTEN_QUESTIONS = {
 				"twelve"
 			],
 			answer: 0,
-			why: "\"I have opened two small shops.\""
+			why: "\"I opened two small shops.\""
 		},
 		{
-			q: "What has the shopkeeper not been satisfied with?",
+			q: "What is the shopkeeper not confident about?",
 			options: [
 				"the design",
 				"the money",
 				"the street",
-				"the second test"
+				"the second shop"
 			],
 			answer: 0,
-			why: "\"I have not been satisfied with the design.\""
+			why: "\"I am proud of it, but I am not confident about the design.\""
 		},
 		{
 			q: "What has the shopkeeper discovered about himself?",
@@ -39353,7 +46573,7 @@ var LISTEN_QUESTIONS = {
 				"he should close the shops"
 			],
 			answer: 0,
-			why: "\"I have discovered that I work better with people.\""
+			why: "\"I discovered that I work better with people.\""
 		}
 	],
 	D71: [
@@ -39366,7 +46586,7 @@ var LISTEN_QUESTIONS = {
 				"a test"
 			],
 			answer: 0,
-			why: "\"I have never won a prize, so this is the first time.\""
+			why: "\"Never. This is the first time, and it is a big success for me.\""
 		},
 		{
 			q: "When did the second speaker call the family?",
@@ -39377,7 +46597,7 @@ var LISTEN_QUESTIONS = {
 				"after lunch"
 			],
 			answer: 0,
-			why: "\"I have called them immediately.\""
+			why: "\"I called them immediately.\""
 		},
 		{
 			q: "What has the second speaker decided?",
@@ -39388,18 +46608,18 @@ var LISTEN_QUESTIONS = {
 				"to sell the shop"
 			],
 			answer: 0,
-			why: "\"I have decided to try again next year.\""
+			why: "\"Yes. I have already decided.\""
 		},
 		{
-			q: "Why has the second speaker not celebrated yet?",
+			q: "When is the second speaker going to celebrate?",
 			options: [
-				"there has been no time",
-				"the family is away",
-				"the prize is small",
-				"the friend is busy"
+				"tomorrow",
+				"today",
+				"next week",
+				"after the competition"
 			],
 			answer: 0,
-			why: "\"Have you had time to celebrate?\" \"Not yet.\""
+			why: "\"Tomorrow. I want to keep today as a memory first.\""
 		}
 	],
 	D72: [
@@ -39437,15 +46657,15 @@ var LISTEN_QUESTIONS = {
 			why: "\"We used to visit my grandmother every Friday.\""
 		},
 		{
-			q: "How often do they meet the old neighbours now?",
+			q: "What do they do with the old neighbours now?",
 			options: [
-				"monthly",
-				"weekly",
-				"every day",
-				"once a year"
+				"a regular walk",
+				"a weekly meeting",
+				"a monthly visit",
+				"a daily call"
 			],
 			answer: 0,
-			why: "\"We have a regular meeting with the old neighbours.\""
+			why: "\"We have a regular walk with the old neighbours.\""
 		}
 	],
 	D73: [
@@ -40734,6 +47954,81 @@ var LISTEN_ROLES = {
 		a: "أنت",
 		b: "متطوع في المقهى"
 	},
+	D93: {
+		a: "أنت",
+		b: "صديقتك"
+	},
+	D94: {
+		a: "أنت",
+		b: "صديقك"
+	},
+	D95: {
+		a: "أنت",
+		b: "صديقك"
+	},
+	D96: {
+		a: "المشارك",
+		b: "موظّف الاستقبال"
+	},
+	D97: {
+		a: "العميل",
+		b: "موظّف المتجر"
+	},
+	D98: {
+		a: "العميل",
+		b: "الفنّي"
+	},
+	D99: {
+		a: "الوسيط",
+		b: "كريم",
+		c: "هدى"
+	},
+	D100: {
+		a: "الوسيط",
+		b: "سامر"
+	},
+	D101: {
+		a: "المالك",
+		b: "سامر"
+	},
+	D102: {
+		a: "رنا",
+		b: "يوسف",
+		c: "دينا"
+	},
+	D103: {
+		a: "دينا",
+		b: "يوسف"
+	},
+	D104: {
+		a: "يوسف",
+		b: "رنا"
+	},
+	D108: {
+		a: "المتقدّم",
+		b: "موظف التسجيل"
+	},
+	D109: {
+		a: "موظف الاستقبال",
+		b: "الطالب"
+	},
+	D110: {
+		a: "المدرّب",
+		b: "طالب",
+		c: "طالب يعمل ليلًا"
+	},
+	D105: {
+		a: "مريم",
+		b: "سلمى"
+	},
+	D106: {
+		a: "المدرّسة",
+		b: "التلميذة"
+	},
+	D107: {
+		a: "كريم",
+		b: "نور"
+	},
 	D90: {
 		a: "أنت",
 		b: "صديقك"
@@ -40769,6 +48064,21 @@ function metBefore(unitId) {
 }
 // src/listenAudio.ts
 var DLG_AUDIO = {
+	D96: "/assets/D96-CbBteFHM.mp3",
+	D97: "/assets/D97-BZ0QS0BE.mp3",
+	D98: "/assets/D98-BBlpAGST.mp3",
+	D99: "/assets/D99-Bq7UMsHk.mp3",
+	D100: "/assets/D100-Bq9_Y9K4.mp3",
+	D101: "/assets/D101-6dilpPJ8.mp3",
+	D102: "/assets/D102-BFRMWjdj.mp3",
+	D103: "/assets/D103-DPFeRM8s.mp3",
+	D104: "/assets/D104-B2SVa19H.mp3",
+	D108: "/assets/D108-7aHRVBy6.mp3",
+	D109: "/assets/D109-BV2DZVhO.mp3",
+	D110: "/assets/D110-CU4MY2tW.mp3",
+	D105: "/assets/D105-DJTX4MNS.mp3",
+	D106: "/assets/D106-DRDvertz.mp3",
+	D107: "/assets/D107-8btIZ6gN.mp3",
 	D1: "/assets/D1-DrhymgNH.mp3",
 	D2: "/assets/D2-Cn5U9oeC.mp3",
 	D3: "/assets/D3-DOce-0jd.mp3",
@@ -40857,7 +48167,13 @@ var DLG_AUDIO = {
 	D86: "/assets/D86-CsKbZGEu.mp3",
 	D87: "/assets/D87-0GC3j7mr.mp3",
 	D88: "/assets/D88-DrNt2M_Z.mp3",
-	D89: "/assets/D89-DD6Eo3-v.mp3"
+	D89: "/assets/D89-DD6Eo3-v.mp3",
+	D90: "/assets/D90-KnhIhL0N.mp3",
+	D91: "/assets/D91-BZ-MhHWC.mp3",
+	D92: "/assets/D92-D_WExyHw.mp3",
+	D93: "/assets/D93-CHdqlJAJ.mp3",
+	D94: "/assets/D94-D5hOkyec.mp3",
+	D95: "/assets/D95-NRSMl4Eq.mp3"
 };
 // src/Learn.tsx
 function wordOptions(w) {
@@ -40990,6 +48306,913 @@ function buildExercises(lesson) {
 		mk(pick(7), true, "mcq")
 	];
 }
+// src/data/b2u1exam.ts
+var B2U1_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The shop says the repair will cost about $80, but they haven't opened the laptop yet. What did they give me?",
+		"options": [
+			"a reminder",
+			"an estimate",
+			"a replacement",
+			"compensation"
+		],
+		"answer": 1,
+		"why": "The amount is approximate, not a final price.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The number on the receipt matches the number in the shop's records. The two records are ___.",
+		"options": [
+			"unrelated",
+			"suspicious",
+			"inconsistent",
+			"consistent"
+		],
+		"answer": 3,
+		"why": "The two records agree.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "I read the whole form but didn't notice the note at the bottom. I ___ it.",
+		"options": [
+			"overlooked",
+			"specified",
+			"interpreted",
+			"justified"
+		],
+		"answer": 0,
+		"why": "The note was there, but the reader did not notice it.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The shop needs to ___ the damage before deciding whether a repair is worth doing.",
+		"options": [
+			"dismiss",
+			"underestimate",
+			"assess",
+			"misunderstand"
+		],
+		"answer": 2,
+		"why": "The shop needs to judge how serious the damage is.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The bank shows only one payment, so I can ___ a second payment as the cause of this problem.",
+		"options": [
+			"follow up",
+			"rule out",
+			"ask for",
+			"figure out"
+		],
+		"answer": 1,
+		"why": "One payment means a second payment can be excluded.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "I emailed the repair shop on Monday. If they haven't replied by Thursday, I'll ___ with them.",
+		"options": [
+			"rule out",
+			"pull out",
+			"overlook",
+			"follow up"
+		],
+		"answer": 3,
+		"why": "This is another contact after the first message.",
+		"asked": true
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "The edit log shows that the room list changed under a reception login. I'm almost certain one of the receptionists updated it. Which sentence makes that deduction in the correct form?",
+		"options": [
+			"One of the receptionists must have updated it.",
+			"One of the receptionists must has updated it.",
+			"One of the receptionists must have update it.",
+			"One of the receptionists must updated it."
+		],
+		"answer": 0,
+		"why": "A strong deduction about the past uses must have and the past participle."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“I might have saved the old version.” What does the speaker mean?",
+		"options": [
+			"Saving the old version was against the rules.",
+			"They are sure they saved the latest version.",
+			"It's possible they saved the old version, but they aren't sure.",
+			"They still need to save a version later."
+		],
+		"answer": 2,
+		"why": "Might have means it is possible but not certain."
+	},
+	{
+		"kind": "pattern",
+		"patternId": "B2U1-P1",
+		"en": true,
+		"prompt": "The receipt is inside your bag. You want to take it by hand, bring it outside and show it. What can you say?",
+		"options": [
+			"I'll put the receipt into my bag.",
+			"I'll pull the receipt out of my bag.",
+			"I'll leave the receipt inside my bag.",
+			"I'll pull my bag out of the cupboard."
+		],
+		"answer": 1,
+		"why": "The receipt moves from inside the bag to outside it."
+	},
+	{
+		"kind": "pattern",
+		"patternId": "B2U1-P1",
+		"en": true,
+		"prompt": "The cable is inside the drawer. Which sentence uses it correctly?",
+		"options": [
+			"I pulled out it of the drawer.",
+			"I pulled the drawer out of it.",
+			"I pulled it out of the drawer.",
+			"I pulled it out the drawer of."
+		],
+		"answer": 2,
+		"why": "With it, the pronoun goes between pull and out."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, where will the workshop take place?",
+		"options": [
+			"Room 12",
+			"At the back entrance",
+			"By the front door",
+			"Room 21"
+		],
+		"answer": 3,
+		"why": "\"Room 21 is free and your tutor is already there.\"",
+		"audioId": "D96"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what has the customer already checked with their bank?",
+		"options": [
+			"The bank shows only one payment.",
+			"A second payment has been refunded.",
+			"The delivery fee was paid separately.",
+			"The original payment was cancelled."
+		],
+		"answer": 0,
+		"why": "\"No, there's just the original amount.\"",
+		"audioId": "D97"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what shows that the customer's laptop can still charge?",
+		"options": [
+			"The cable has a split near the plug.",
+			"The technician tests it with a spare charger and the light comes on.",
+			"The technician agrees to order a replacement battery.",
+			"The customer agrees to return the spare before closing."
+		],
+		"answer": 1,
+		"why": "\"Let me try this spare charger.\" ... \"The light just came on.\"",
+		"audioId": "D98"
+	}
+];
+// src/data/b2u2exam.ts
+var B2U2_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The plan says the room is 3.2 metres wide, but the ___ width is 2.9 metres.",
+		"options": [
+			"overall",
+			"actual",
+			"vacant",
+			"long-term"
+		],
+		"answer": 1,
+		"why": "Actual means measured and real, not what the plan says.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The roof needs ___ repairs, not a small patch.",
+		"options": [
+			"extensive",
+			"actual",
+			"long-term",
+			"vacant"
+		],
+		"answer": 0,
+		"why": "Extensive covers a large area, which a small patch does not.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The inspector ___ damp behind the paint in the hall.",
+		"options": [
+			"detected",
+			"converted",
+			"withdrew",
+			"submitted"
+		],
+		"answer": 0,
+		"why": "Detect means notice something that is not easy to see.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "There is a ___ on keeping pets in the building, so I cannot bring my cat.",
+		"options": [
+			"reference",
+			"lease",
+			"restriction",
+			"utility"
+		],
+		"answer": 2,
+		"why": "A restriction is a rule that limits what you may do.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "We ___ on Saturday, once the keys are handed over.",
+		"options": [
+			"move out",
+			"move in",
+			"put up",
+			"leave behind"
+		],
+		"answer": 1,
+		"why": "Move in means start living in the new home.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The owner is happy for us to ___ shelves in the hall, as long as we send a photo first.",
+		"options": [
+			"put up",
+			"move in",
+			"convert",
+			"access"
+		],
+		"answer": 0,
+		"why": "Put up means fix something to a wall.",
+		"asked": true
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence puts the participle directly after the noun, with no relative pronoun and no be?",
+		"options": [
+			"The flat which rented by the previous tenant has a new boiler.",
+			"The flat rented by the previous tenant has a new boiler.",
+			"The flat was rented by the previous tenant has a new boiler.",
+			"The flat renting by the previous tenant has a new boiler."
+		],
+		"answer": 1,
+		"why": "The participle rented follows the noun flat with no which and no be."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“We checked every door damaged in the move.” What does this mean?",
+		"options": [
+			"We damaged every door during the move.",
+			"We checked the doors before the move started.",
+			"We checked every door that was damaged during the move.",
+			"Every door will be damaged in the move."
+		],
+		"answer": 2,
+		"why": "The participle damaged names which doors: the ones damaged in the move."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "The previous tenant did not want the chairs, so they stayed in the flat for us. Which sentence says this?",
+		"options": [
+			"They left the chairs behind.",
+			"They left the chairs for the move.",
+			"They put the chairs up.",
+			"They moved the chairs in."
+		],
+		"answer": 0,
+		"why": "Leave behind means the thing stays in the old place instead of travelling with you."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "The last tenant ___ the flat on Sunday, and we move in on Saturday.",
+		"options": [
+			"moved out of",
+			"moved out from",
+			"moved in of",
+			"moved out to"
+		],
+		"answer": 0,
+		"why": "Move out takes of before the place you leave."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what does the agent say about the mark on the ceiling?",
+		"options": [
+			"It is new and still wet.",
+			"It came from an old leak that was repaired.",
+			"It was caused by the last tenant's microwave.",
+			"It is paint from the workshop years."
+		],
+		"answer": 1,
+		"why": "\"That is from an old leak in the flat above. It was repaired and the boiler is guaranteed for two years.\"",
+		"audioId": "D99"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, why does the agent want photos of the crack and the scratch?",
+		"options": [
+			"To send them to the owner as a complaint.",
+			"To record the condition so Samir is not charged for damage he did not cause.",
+			"To prove the flat was not vacant.",
+			"To cancel the lease before he moves in."
+		],
+		"answer": 1,
+		"why": "\"Include it. Anything damaged before today is on the owner, not on you.\"",
+		"audioId": "D100"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, why will the owner replace the microwave instead of repairing it?",
+		"options": [
+			"The door is loose and he cannot guarantee a repair.",
+			"It uses too much electricity.",
+			"The lease does not allow repairs.",
+			"The plumber is already coming for it."
+		],
+		"answer": 0,
+		"why": "\"Leave it and I will replace it. I would rather not have a repair I cannot guarantee.\"",
+		"audioId": "D101"
+	}
+];
+// src/data/b2u3exam.ts
+var B2U3_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "We ___ the electricity bill three ways at the end of each month.",
+		"options": [
+			"split",
+			"offend",
+			"alternate",
+			"tolerate"
+		],
+		"answer": 0,
+		"why": "Split means share a cost between people.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "We wrote our ___ about cleaning on a sheet on the fridge.",
+		"options": [
+			"generosity",
+			"expectations",
+			"interruptions",
+			"shifts"
+		],
+		"answer": 1,
+		"why": "An expectation is what you believe another person should do.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "I can ___ noise until eleven, but not after midnight.",
+		"options": [
+			"offend",
+			"tolerate",
+			"split",
+			"commute"
+		],
+		"answer": 1,
+		"why": "Tolerate means accept something you do not like without complaining.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Leaving the front door open at night is ___ in a shared flat.",
+		"options": [
+			"neat",
+			"thoughtful",
+			"unacceptable",
+			"mature"
+		],
+		"answer": 2,
+		"why": "Unacceptable means too bad to be allowed.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "We ___ over the cleaning rota and did not speak for a week.",
+		"options": [
+			"fell out",
+			"fitted in",
+			"hung out",
+			"dropped in"
+		],
+		"answer": 0,
+		"why": "Fall out means stop being friendly after an argument.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "It took me a month to ___ with the other two.",
+		"options": [
+			"fall out",
+			"fit in",
+			"hang out",
+			"drop in"
+		],
+		"answer": 1,
+		"why": "Fit in means feel accepted by the group.",
+		"asked": true
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence is correct when two people do the same thing to one another?",
+		"options": [
+			"We text themselves before we bring guests.",
+			"We text each other before we bring guests.",
+			"We text each other's before we bring guests.",
+			"We text one another's before we bring guests."
+		],
+		"answer": 1,
+		"why": "Two people and a reciprocal action take each other, standing alone."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“The three of them borrow one another's things.” What does this mean?",
+		"options": [
+			"Each of the three borrows things from the others.",
+			"They borrow things only from themselves.",
+			"Only two of the three borrow things.",
+			"They never borrow anything from anyone."
+		],
+		"answer": 0,
+		"why": "One another with three people means each borrows from the others."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "A friend visits for ten minutes without arranging it. Which sentence describes this?",
+		"options": [
+			"She dropped in on Sunday.",
+			"She moved in on Sunday.",
+			"She stayed in on Sunday.",
+			"She put up on Sunday."
+		],
+		"answer": 0,
+		"why": "Drop in is a short visit you did not arrange."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses drop in correctly?",
+		"options": [
+			"Drop on in me if you are passing.",
+			"Drop me on in if you are passing.",
+			"Drop in on me if you are passing.",
+			"Drop in me on if you are passing."
+		],
+		"answer": 2,
+		"why": "Drop in takes on before the person you visit."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what do the three housemates agree about the kitchen?",
+		"options": [
+			"One person will clean it every day.",
+			"They will take turns, with one cooking, one cleaning and one resting, changing every Sunday.",
+			"They will pay someone to clean it.",
+			"They will stop cooking and order food."
+		],
+		"answer": 1,
+		"why": "\"What if we alternate: one cooks, one cleans, one rests?\"",
+		"audioId": "D102"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, why does Youssef say he prefers that Dina knocked on his door?",
+		"options": [
+			"He would rather hear it from her than find another note.",
+			"He did not hear the television.",
+			"He wanted her to join him.",
+			"He had already turned the sound off."
+		],
+		"answer": 0,
+		"why": "\"I would rather hear it from you than find another note.\"",
+		"audioId": "D103"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what limit do Youssef and Rana agree for the guest?",
+		"options": [
+			"She can stay as long as she needs.",
+			"She must leave that night.",
+			"She can stay two more nights, until Thursday.",
+			"She can stay until the end of the month."
+		],
+		"answer": 2,
+		"why": "\"Two more nights, until Thursday, and then she looks for somewhere else.\"",
+		"audioId": "D104"
+	}
+];
+// src/data/b2u4exam.ts
+var B2U4_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "My ___ was strict about homework and late nights.",
+		"options": [
+			"upbringing",
+			"rehearsal",
+			"trophy",
+			"nursery"
+		],
+		"answer": 0,
+		"why": "Upbringing is the way a family raises a child.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ pressure decided which shoes we wore that year.",
+		"options": [
+			"Peer",
+			"Diploma",
+			"Legend",
+			"Impulse"
+		],
+		"answer": 0,
+		"why": "Peer pressure comes from people your own age.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "My ___ was to fly, not to teach.",
+		"options": [
+			"defeat",
+			"scar",
+			"aspiration",
+			"discipline"
+		],
+		"answer": 2,
+		"why": "An aspiration is a strong hope to achieve something.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "At fifteen I was ___, so I dyed my hair and stopped listening.",
+		"options": [
+			"youthful",
+			"rebellious",
+			"reflective",
+			"fictional"
+		],
+		"answer": 1,
+		"why": "Rebellious means refusing to obey rules or adults.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "I ___ in a flat above a bakery.",
+		"options": [
+			"grew up",
+			"wound up",
+			"believed in",
+			"looked back"
+		],
+		"answer": 0,
+		"why": "Grow up means spend your childhood somewhere.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "We ___ in the same class by accident, and that is how we met.",
+		"options": [
+			"grew up",
+			"wound up",
+			"believed in",
+			"looked back"
+		],
+		"answer": 1,
+		"why": "Wind up means end up somewhere you did not plan.",
+		"asked": true
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses would correctly for a repeated past action?",
+		"options": [
+			"We would live in a small flat near the school.",
+			"Every summer we would walk to the river and stay until dark.",
+			"I would know the answer then.",
+			"She would have a bike at nine."
+		],
+		"answer": 1,
+		"why": "A repeated action takes would; states stay in the past simple."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“My grandmother would tell the same story on every birthday.” What does this mean?",
+		"options": [
+			"She told the story once.",
+			"She will tell it again next year.",
+			"She told it repeatedly in the past.",
+			"She refused to tell it."
+		],
+		"answer": 2,
+		"why": "Would marks a habit repeated many times in the past."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence means that he kept succeeding after the change?",
+		"options": [
+			"He moved to the city and never looked back.",
+			"He moved to the city and looked back at the flat.",
+			"He looked back on the city from the train.",
+			"He never looked at the back of the letter."
+		],
+		"answer": 0,
+		"why": "Never looked back means he kept succeeding after the change."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence is correct?",
+		"options": [
+			"When I look back my school years, I remember the noise.",
+			"When I look back to on my school years, I remember the noise.",
+			"When I look back at on my school years, I remember the noise.",
+			"When I look back on my school years, I remember the noise."
+		],
+		"answer": 3,
+		"why": "Look back takes on before the period you remember."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why did the father line the sisters up every August?",
+		"options": [
+			"To measure their height on the wall.",
+			"To photograph them on the same wall for their birthdays.",
+			"To give them the trophy from the semi-final.",
+			"To practise the school play with them."
+		],
+		"answer": 1,
+		"why": "\"That was the summer we photographed every birthday on the same wall.\"",
+		"audioId": "D105"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does the teacher call the pupil's “bravery of a quiet kind”?",
+		"options": [
+			"She spoke in front of the whole school.",
+			"She won the assessment.",
+			"She came back after the holiday and worked twice as hard.",
+			"She refused to take the maths tuition."
+		],
+		"answer": 2,
+		"why": "\"Then you came back after the holiday and worked twice as hard.\"",
+		"audioId": "D106"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what did Nour want to be at fifteen?",
+		"options": [
+			"A nurse.",
+			"A teacher.",
+			"A photographer.",
+			"A pilot."
+		],
+		"answer": 2,
+		"why": "\"My aspiration at fifteen was to be a photographer.\"",
+		"audioId": "D107"
+	}
+];
+// src/data/b2u5exam.ts
+var B2U5_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Are you ___ for the reduced fee, or will you pay the full amount?",
+		"options": [
+			"eligible",
+			"compulsory",
+			"optional",
+			"affordable"
+		],
+		"answer": 0,
+		"why": "Eligible means you meet the conditions to apply.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The office needs a ___ of your diploma, because it is not in English.",
+		"options": [
+			"clause",
+			"translation",
+			"provision",
+			"rejection"
+		],
+		"answer": 1,
+		"why": "A translation is the same text in another language.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Attendance below eighty per cent means no ___.",
+		"options": [
+			"quote",
+			"profile",
+			"certification",
+			"obligation"
+		],
+		"answer": 2,
+		"why": "Certification is the official document that proves you finished.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "My employer ___ the fee, so the invoice goes to the company.",
+		"options": [
+			"sponsors",
+			"consults",
+			"processes",
+			"evaluates"
+		],
+		"answer": 0,
+		"why": "Sponsor means pay for someone's course officially.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "I ___ for the evening course in March, and the first class is in October.",
+		"options": [
+			"signed up",
+			"signed in",
+			"filled in",
+			"filed in"
+		],
+		"answer": 0,
+		"why": "Sign up means register for a course.",
+		"asked": true
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ in at reception before the first session, and bring your profile number.",
+		"options": [
+			"Sign up",
+			"Sign",
+			"Fill",
+			"File"
+		],
+		"answer": 1,
+		"why": "Sign in means record that you have arrived.",
+		"asked": true
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence is correct after require?",
+		"options": [
+			"The regulations require that every applicant attends the induction.",
+			"The regulations require that every applicant attend the induction.",
+			"The regulations require that every applicant to attend the induction.",
+			"The regulations require that every applicant attending the induction."
+		],
+		"answer": 1,
+		"why": "After require that the verb stays bare whatever the subject."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“The faculty requires that a student not miss more than two sessions.” What does this mean?",
+		"options": [
+			"A student must not miss more than two sessions.",
+			"A student may miss any number of sessions.",
+			"The faculty will not miss two sessions.",
+			"A student did not miss two sessions."
+		],
+		"answer": 0,
+		"why": "Not + bare verb states a rule, not a past event."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "The corridor is crowded and the officer wants people to enter one behind another. What does she say?",
+		"options": [
+			"Please file in quietly.",
+			"Please line up quietly.",
+			"Please sign in quietly.",
+			"Please fill in quietly."
+		],
+		"answer": 0,
+		"why": "File in is entering one behind another."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "You want people to stand in a row outside the office and wait. What do you say?",
+		"options": [
+			"File up outside the office.",
+			"Line up outside the office.",
+			"Sign up outside the office.",
+			"Fill up outside the office."
+		],
+		"answer": 1,
+		"why": "Line up is standing in a row to wait."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what do the regulations require of every applicant?",
+		"options": [
+			"That every applicant pays in four instalments.",
+			"That every applicant submit two documents.",
+			"That every applicant bring a recommendation.",
+			"That every applicant take the preliminary test."
+		],
+		"answer": 1,
+		"why": "\"They say the office requires that every applicant submit two documents.\"",
+		"audioId": "D108"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what decides the student's level?",
+		"options": [
+			"The interview with the tutor.",
+			"The preliminary test.",
+			"The number of years spent at school.",
+			"The green form."
+		],
+		"answer": 1,
+		"why": "\"The preliminary test decides, not the interview.\"",
+		"audioId": "D109"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what happens if attendance falls below eighty per cent?",
+		"options": [
+			"The student pays a fine.",
+			"The student receives a warning letter.",
+			"The student does not receive certification.",
+			"The student moves to the Saturday group."
+		],
+		"answer": 2,
+		"why": "\"You do not receive certification.\"",
+		"audioId": "D110"
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -41016,9 +49239,77 @@ var UNIT_DIALOGUE = {
 	B1U5: "D81",
 	B1U6: "D84",
 	B1U7: "D87",
-	B1U8: "D90"
+	B1U8: "D90",
+	B1U9: "D93",
+	B2U1: "D96",
+	B2U2: "D99",
+	B2U3: "D102",
+	B2U4: "D105",
+	B2U5: "D108"
 };
 var UNIT_TEXTS = {
+	U1: [
+		"D1",
+		"D16",
+		"D17",
+		"D40",
+		"D43"
+	],
+	U2: [
+		"D31",
+		"D18",
+		"D27",
+		"D28",
+		"D29"
+	],
+	U3: [
+		"D20",
+		"D11",
+		"D13",
+		"D19"
+	],
+	U4: [
+		"D14",
+		"D2",
+		"D32",
+		"D35"
+	],
+	U5: [
+		"D36",
+		"D23",
+		"D37",
+		"D38",
+		"D41"
+	],
+	U6: [
+		"D3",
+		"D25",
+		"D34",
+		"D42"
+	],
+	U7: [
+		"D5",
+		"D6",
+		"D21",
+		"D39"
+	],
+	U8: [
+		"D12",
+		"D4",
+		"D7",
+		"D8",
+		"D26",
+		"D30",
+		"D33"
+	],
+	U9: [
+		"D44",
+		"D9",
+		"D10",
+		"D15",
+		"D22",
+		"D24"
+	],
 	A2U1: [
 		"D45",
 		"D46",
@@ -41098,6 +49389,36 @@ var UNIT_TEXTS = {
 		"D90",
 		"D91",
 		"D92"
+	],
+	B1U9: [
+		"D93",
+		"D94",
+		"D95"
+	],
+	B2U1: [
+		"D96",
+		"D97",
+		"D98"
+	],
+	B2U2: [
+		"D99",
+		"D100",
+		"D101"
+	],
+	B2U3: [
+		"D102",
+		"D103",
+		"D104"
+	],
+	B2U4: [
+		"D105",
+		"D106",
+		"D107"
+	],
+	B2U5: [
+		"D108",
+		"D109",
+		"D110"
 	]
 };
 // src/UnitExam.tsx
@@ -41111,11 +49432,81 @@ function shuffle(a) {
 	}
 	return out;
 }
+function pickWordItems(pool, metWords, askedIds, need) {
+	if (need <= 0) return [];
+	const candidates = [];
+	for (const w of shuffle(pool.filter((x) => !askedIds.has(x.id)))) {
+		const wrong = shuffle(sameShape(pool, w, 3, metWords)).filter((x) => !sameGloss(x.ar, w.ar) && !sameEnglish(x.en, w.en)).map((x) => x.ar);
+		if (wrong.length >= 3) candidates.push({
+			w,
+			wrong
+		});
+	}
+	if (candidates.length < need) throw new Error("exam: word pool holds " + candidates.length + " words that can be asked fairly, and the exam needs " + need);
+	const out = [];
+	for (const { w, wrong } of candidates.slice(0, need)) {
+		const options = shuffle([w.ar, ...wrong]);
+		out.push({
+			kind: "word",
+			prompt: w.en,
+			en: true,
+			options,
+			answer: options.indexOf(w.ar),
+			why: w.en + " = " + w.ar + "."
+		});
+	}
+	return out;
+}
 function buildItems(unitId) {
+	if (unitId === "B2U5") return B2U5_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
+	if (unitId === "B2U4") return B2U4_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
+	if (unitId === "B2U3") return B2U3_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
+	if (unitId === "B2U2") return B2U2_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
+	if (unitId === "B2U1") return B2U1_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
 	const pool = WORDS.filter((w) => w.unit === unitId).filter((w) => w.en && w.ar);
 	const wordItems = [];
 	const metWords = metBefore(unitId);
-	const fair = pool.filter((w) => sameShape(pool, w, 3, metWords).length >= 3);
+	pool.filter((w) => sameShape(pool, w, 3, metWords).length >= 3);
 	const asked = shuffle(pool.filter((w) => w.ask && Array.isArray(w.ask.options)));
 	for (const w of asked) {
 		if (wordItems.length >= 5) break;
@@ -41132,20 +49523,7 @@ function buildItems(unitId) {
 		});
 	}
 	const askedIds = new Set(asked.map((w) => w.id));
-	const picked = shuffle((fair.length >= 5 ? fair : pool).filter((w) => !askedIds.has(w.id))).slice(0, Math.max(0, 5 - wordItems.length));
-	for (const w of picked) {
-		const wrong = shuffle(sameShape(pool, w, 3, metWords)).filter((x) => !sameGloss(x.ar, w.ar) && !sameEnglish(x.en, w.en)).map((x) => x.ar);
-		if (wrong.length < 3) continue;
-		const options = shuffle([w.ar, ...wrong]);
-		wordItems.push({
-			kind: "word",
-			prompt: w.en,
-			en: true,
-			options,
-			answer: options.indexOf(w.ar),
-			why: w.en + " = " + w.ar + "."
-		});
-	}
+	wordItems.push(...pickWordItems(pool, metWords, askedIds, Math.max(0, 5 - wordItems.length)));
 	const points = (D.grammar || []).filter((g) => g.unit === unitId && g.exercises);
 	const grammarItems = [];
 	const usable = (ex) => ex.kind === "choice" || ex.kind === "answer" || ex.kind === "say";

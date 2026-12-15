@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D108: [
+        { q: "In Listening 1, what do the regulations require of every applicant?", options: ["That every applicant pays in four instalments.", "That every applicant submit two documents.", "That every applicant bring a recommendation.", "That every applicant take the preliminary test."], answer: 1, why: "\"They say the office requires that every applicant submit two documents.\"" },
+    ],
+    D109: [
+        { q: "In Listening 2, what decides the student's level?", options: ["The interview with the tutor.", "The preliminary test.", "The number of years spent at school.", "The green form."], answer: 1, why: "\"The preliminary test decides, not the interview.\"" },
+    ],
+    D110: [
+        { q: "In Listening 3, what happens if attendance falls below eighty per cent?", options: ["The student pays a fine.", "The student receives a warning letter.", "The student does not receive certification.", "The student moves to the Saturday group."], answer: 2, why: "\"You do not receive certification.\"" },
+    ],
     D105: [
         { q: "In Listening 1, why did the father line the sisters up every August?", options: ["To measure their height on the wall.", "To photograph them on the same wall for their birthdays.", "To give them the trophy from the semi-final.", "To practise the school play with them."], answer: 1, why: "\"That was the summer we photographed every birthday on the same wall.\"" },
     ],
@@ -1428,6 +1437,9 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; c?: string; r?
     D102: { a: 'رنا', b: 'يوسف', c: 'دينا' },
     D103: { a: 'دينا', b: 'يوسف' },
     D104: { a: 'يوسف', b: 'رنا' },
+    D108: { a: 'المتقدّم', b: 'موظف التسجيل' },
+    D109: { a: 'موظف الاستقبال', b: 'الطالب' },
+    D110: { a: 'المدرّب', b: 'طالب', c: 'طالب يعمل ليلًا' },
     D105: { a: 'مريم', b: 'سلمى' },
     D106: { a: 'المدرّسة', b: 'التلميذة' },
     D107: { a: 'كريم', b: 'نور' },

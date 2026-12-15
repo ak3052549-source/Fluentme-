@@ -290,6 +290,17 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
         # Sound, not spelling: the phoneme comparison decides, and the string
         # normalisation above only exists to hand the phonemiser clean text.
         heard_for_check = got if slot == 'sentence' else re.sub(r'(?i)^the word is', '', got)
+        # A hyphen in a transcript is punctuation, and which side of the card it
+        # belongs to decides what it means. "sign in" is two words and a
+        # recogniser that writes "sign-in" has heard the same two words; the
+        # compound "semi-final" is one word and its hyphen is spelling. Without
+        # this, the two-word card was compared as one word and failed on
+        # orthography rather than sound.
+        if slot != 'sentence':
+            if ' ' in info['text'].strip():
+                heard_for_check = heard_for_check.replace('-', ' ')
+            else:
+                heard_for_check = _compound_text(heard_for_check)
         ok, note = phon_close(info['text'], heard_for_check)
         old_ok = _old_verdict(slot, info['text'], got)
         rows.append((name, old_ok, ok, note, entry.get('src', '?')))

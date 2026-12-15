@@ -398,3 +398,185 @@ export const B2U5 = [
         "src": "open-profile-selection"
     }
 ];
+export const B2U5_PATTERNS = [
+    {
+        "id": "B2U5-P1",
+        "unit": "B2U5",
+        "frame": "file in / file out (of + place) / file into + place",
+        "title_ar": "الدخول بالترتيب والخروج به",
+        "en": "The students filed in and took the seats near the window.",
+        "ar": "دخل الطلاب واحدًا بعد الآخر وجلسوا قرب النافذة.",
+        "when_ar": "نستخدم file in عندما يدخل الناس واحدًا خلف الآخر في صف، وfile out عندما يخرجون بالطريقة نفسها. والمكان يأتي بعد into أو out of. الأمر يتعلّق بترتيب حركة الناس، لا بامتلاء القاعة.",
+        "examples": [
+            {
+                "en": "The students filed in and took the seats near the window.",
+                "ok": true
+            },
+            {
+                "en": "We filed out of the hall without speaking.",
+                "ok": true
+            },
+            {
+                "en": "Please file in quietly and have your documents ready.",
+                "ok": true
+            },
+            {
+                "en": "We filed out the hall without speaking.",
+                "ok": false,
+                "why_ar": "بعد file out يأتي of قبل المكان"
+            },
+            {
+                "en": "Please file in the room quietly.",
+                "ok": false,
+                "why_ar": "بعد file in يأتي into قبل المكان"
+            }
+        ]
+    },
+    {
+        "id": "B2U5-P2",
+        "unit": "B2U5",
+        "frame": "line up (outside + place / for + reason)",
+        "title_ar": "الوقوف في صف",
+        "en": "Line up outside the office at nine, and bring your passport.",
+        "ar": "قفوا في صف خارج المكتب في التاسعة، وأحضروا جواز سفركم.",
+        "when_ar": "نستخدم line up عندما يقف الناس في صف أو طابور وينتظرون، وكذلك عندما نرتّب أشياء في صف عن قصد. والسبب أو المكان يأتي بعد for أو outside.",
+        "examples": [
+            {
+                "en": "Line up outside the office at nine, and bring your passport.",
+                "ok": true
+            },
+            {
+                "en": "Thirty people were lining up for the last three places.",
+                "ok": true
+            },
+            {
+                "en": "She lined the forms up on the desk in the order she needed them.",
+                "ok": true
+            },
+            {
+                "en": "Line up on outside the office at nine.",
+                "ok": false,
+                "why_ar": "لا نضع on قبل outside"
+            },
+            {
+                "en": "Thirty people were lining up on the last three places.",
+                "ok": false,
+                "why_ar": "الصواب line up for وليس line up on مع السبب"
+            }
+        ]
+    }
+];
+
+export const B2U5_UNIT = {
+    "id": "B2U5",
+    "level": "B2",
+    "title_ar": "التسجيل في دورة",
+    "title_en": "Enrolling on a course",
+    "goal_ar": "تسأل عن دورة، وتتحقّق من شروطها وأوراقها، وتفهم ما هو إلزامي وما هو اختياري قبل أن تدفع.",
+    "vocab_ids": [
+        "B2U5-1",
+        "B2U5-2",
+        "B2U5-3",
+        "B2U5-4",
+        "B2U5-5",
+        "B2U5-6",
+        "B2U5-7",
+        "B2U5-8",
+        "B2U5-9",
+        "B2U5-10",
+        "B2U5-11",
+        "B2U5-12",
+        "B2U5-13",
+        "B2U5-14",
+        "B2U5-15",
+        "B2U5-16",
+        "B2U5-17",
+        "B2U5-18",
+        "B2U5-19",
+        "B2U5-20",
+        "B2U5-21",
+        "B2U5-22",
+        "B2U5-23",
+        "B2U5-24",
+        "B2U5-25",
+        "B2U5-26",
+        "B2U5-27",
+        "B2U5-28",
+        "B2U5-29",
+        "B2U5-30",
+        "B2U5-31",
+        "B2U5-32",
+        "B2U5-33",
+        "B2U5-34",
+        "B2U5-35",
+        "B2U5-36"
+    ],
+    "sections": [
+        {
+            "id": "B2U5S1",
+            "title_ar": "نسأل عن التسجيل",
+            "vocab_ids": [
+                "B2U5-1",
+                "B2U5-2",
+                "B2U5-3",
+                "B2U5-4",
+                "B2U5-5",
+                "B2U5-6",
+                "B2U5-7"
+            ]
+        },
+        {
+            "id": "B2U5S2",
+            "title_ar": "نتحقّق من الشروط",
+            "vocab_ids": [
+                "B2U5-8",
+                "B2U5-9",
+                "B2U5-10",
+                "B2U5-11",
+                "B2U5-12",
+                "B2U5-13",
+                "B2U5-14"
+            ]
+        },
+        {
+            "id": "B2U5S3",
+            "title_ar": "نقرأ الورق",
+            "vocab_ids": [
+                "B2U5-15",
+                "B2U5-16",
+                "B2U5-17",
+                "B2U5-18",
+                "B2U5-19",
+                "B2U5-20",
+                "B2U5-21"
+            ]
+        },
+        {
+            "id": "B2U5S4",
+            "title_ar": "نفهم الالتزامات",
+            "vocab_ids": [
+                "B2U5-22",
+                "B2U5-23",
+                "B2U5-24",
+                "B2U5-25",
+                "B2U5-26",
+                "B2U5-27",
+                "B2U5-28"
+            ]
+        },
+        {
+            "id": "B2U5S5",
+            "title_ar": "نكمل الإجراءات",
+            "vocab_ids": [
+                "B2U5-29",
+                "B2U5-30",
+                "B2U5-31",
+                "B2U5-32",
+                "B2U5-33",
+                "B2U5-34",
+                "B2U5-35",
+                "B2U5-36"
+            ]
+        }
+    ]
+};

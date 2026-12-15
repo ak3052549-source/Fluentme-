@@ -1,0 +1,700 @@
+{
+    "unit": "B2U5",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U5-1-natural.mp3",
+            "text": "quote",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˈoʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-1-slow.mp3",
+            "text": "quote",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˈoʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-2-natural.mp3",
+            "text": "outcome",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaʊtkʌm"
+        },
+        {
+            "file": "public/wordaudio/B2U5-2-slow.mp3",
+            "text": "outcome",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaʊtkʌm"
+        },
+        {
+            "file": "public/wordaudio/B2U5-3-natural.mp3",
+            "text": "translation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹænslˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U5-3-slow.mp3",
+            "text": "translation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹænslˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U5-4-natural.mp3",
+            "text": "provision",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹəvˈɪʒən"
+        },
+        {
+            "file": "public/wordaudio/B2U5-4-slow.mp3",
+            "text": "provision",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹəvˈɪʒən"
+        },
+        {
+            "file": "public/wordaudio/B2U5-5-natural.mp3",
+            "text": "recommendation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛkəmɛndˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U5-5-slow.mp3",
+            "text": "recommendation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛkəmɛndˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U5-6-natural.mp3",
+            "text": "prospect",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɑːspɛkt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-6-slow.mp3",
+            "text": "prospect",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɑːspɛkt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-7-natural.mp3",
+            "text": "faculty",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈækəlti"
+        },
+        {
+            "file": "public/wordaudio/B2U5-7-slow.mp3",
+            "text": "faculty",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈækəlti"
+        },
+        {
+            "file": "public/wordaudio/B2U5-8-natural.mp3",
+            "text": "eligible",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛlɪdʒəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U5-8-slow.mp3",
+            "text": "eligible",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛlɪdʒəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U5-9-natural.mp3",
+            "text": "correspond",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɔːɹɪspˈɑːnd"
+        },
+        {
+            "file": "public/wordaudio/B2U5-9-slow.mp3",
+            "text": "correspond",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɔːɹɪspˈɑːnd"
+        },
+        {
+            "file": "public/wordaudio/B2U5-10-natural.mp3",
+            "text": "evaluate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪvˈæljuːˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-10-slow.mp3",
+            "text": "evaluate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪvˈæljuːˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-11-natural.mp3",
+            "text": "attendance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐtˈɛndəns"
+        },
+        {
+            "file": "public/wordaudio/B2U5-11-slow.mp3",
+            "text": "attendance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐtˈɛndəns"
+        },
+        {
+            "file": "public/wordaudio/B2U5-12-natural.mp3",
+            "text": "scan",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈæn"
+        },
+        {
+            "file": "public/wordaudio/B2U5-12-slow.mp3",
+            "text": "scan",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈæn"
+        },
+        {
+            "file": "public/wordaudio/B2U5-13-natural.mp3",
+            "text": "process",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɑːsɛs"
+        },
+        {
+            "file": "public/wordaudio/B2U5-13-slow.mp3",
+            "text": "process",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɑːsɛs"
+        },
+        {
+            "file": "public/wordaudio/B2U5-14-natural.mp3",
+            "text": "sponsor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɑːnsɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U5-14-slow.mp3",
+            "text": "sponsor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɑːnsɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U5-15-natural.mp3",
+            "text": "guideline",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈaɪdlaɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U5-15-slow.mp3",
+            "text": "guideline",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈaɪdlaɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U5-16-natural.mp3",
+            "text": "affordable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐfˈɔːɹdəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U5-16-slow.mp3",
+            "text": "affordable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐfˈɔːɹdəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U5-17-natural.mp3",
+            "text": "clause",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈɔːz"
+        },
+        {
+            "file": "public/wordaudio/B2U5-17-slow.mp3",
+            "text": "clause",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈɔːz"
+        },
+        {
+            "file": "public/wordaudio/B2U5-18-natural.mp3",
+            "text": "preliminary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹɪlˈɪmɪnˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U5-18-slow.mp3",
+            "text": "preliminary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹɪlˈɪmɪnˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U5-19-natural.mp3",
+            "text": "certify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɜːɾᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U5-19-slow.mp3",
+            "text": "certify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɜːɾᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U5-20-natural.mp3",
+            "text": "correspondence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɔːɹɪspˈɑːndəns"
+        },
+        {
+            "file": "public/wordaudio/B2U5-20-slow.mp3",
+            "text": "correspondence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɔːɹɪspˈɑːndəns"
+        },
+        {
+            "file": "public/wordaudio/B2U5-21-natural.mp3",
+            "text": "applicant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæplɪkənt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-21-slow.mp3",
+            "text": "applicant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæplɪkənt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-22-natural.mp3",
+            "text": "compulsory",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmpˈʌlsɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U5-22-slow.mp3",
+            "text": "compulsory",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmpˈʌlsɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U5-23-natural.mp3",
+            "text": "optional",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːpʃənəl"
+        },
+        {
+            "file": "public/wordaudio/B2U5-23-slow.mp3",
+            "text": "optional",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːpʃənəl"
+        },
+        {
+            "file": "public/wordaudio/B2U5-24-natural.mp3",
+            "text": "obligation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɑːblɪɡˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U5-24-slow.mp3",
+            "text": "obligation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɑːblɪɡˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U5-25-natural.mp3",
+            "text": "competent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːmpɪtənt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-25-slow.mp3",
+            "text": "competent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːmpɪtənt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-26-natural.mp3",
+            "text": "advancement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐdvˈænsmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-26-slow.mp3",
+            "text": "advancement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐdvˈænsmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-27-natural.mp3",
+            "text": "bureaucracy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bjʊɹɹˈɑːkɹəsi"
+        },
+        {
+            "file": "public/wordaudio/B2U5-27-slow.mp3",
+            "text": "bureaucracy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bjʊɹɹˈɑːkɹəsi"
+        },
+        {
+            "file": "public/wordaudio/B2U5-28-natural.mp3",
+            "text": "rejection",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻdʒˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U5-28-slow.mp3",
+            "text": "rejection",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻdʒˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U5-29-natural.mp3",
+            "text": "consult",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈʌlt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-29-slow.mp3",
+            "text": "consult",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈʌlt"
+        },
+        {
+            "file": "public/wordaudio/B2U5-30-natural.mp3",
+            "text": "profile",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈoʊfaɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U5-30-slow.mp3",
+            "text": "profile",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈoʊfaɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U5-31-natural.mp3",
+            "text": "tutor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈuːɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U5-31-slow.mp3",
+            "text": "tutor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈuːɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U5-32-natural.mp3",
+            "text": "interpreter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntˈɜːpɹɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U5-32-slow.mp3",
+            "text": "interpreter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntˈɜːpɹɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U5-33-natural.mp3",
+            "text": "certification",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˌɜːɾɪfɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U5-33-slow.mp3",
+            "text": "certification",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˌɜːɾɪfɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U5-34-natural.mp3",
+            "text": "sign up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈaɪn ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U5-34-slow.mp3",
+            "text": "sign up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈaɪn ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U5-35-natural.mp3",
+            "text": "sign in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈaɪn ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U5-35-slow.mp3",
+            "text": "sign in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈaɪn ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U5-36-natural.mp3",
+            "text": "fill in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɪl ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U5-36-slow.mp3",
+            "text": "fill in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɪl ˈɪn"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U5S-1-sentence.mp3",
+            "text": "Ask for a written quote before you pay anything.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-2-sentence.mp3",
+            "text": "The outcome of your interview arrives by email within a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-3-sentence.mp3",
+            "text": "A translation of your diploma is enough for the office.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-4-sentence.mp3",
+            "text": "There is a provision for students who work night shifts.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-5-sentence.mp3",
+            "text": "The application needs one recommendation from a teacher.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-6-sentence.mp3",
+            "text": "The prospect of evening classes made the fee easier to accept.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-7-sentence.mp3",
+            "text": "The faculty office is on the second floor of the old building.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-8-sentence.mp3",
+            "text": "Are you eligible for the reduced fee this year?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-9-sentence.mp3",
+            "text": "The name on the form must correspond to your passport.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-10-sentence.mp3",
+            "text": "They evaluate your writing before they place you in a group.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-11-sentence.mp3",
+            "text": "Attendance below eighty per cent means no certificate.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-12-sentence.mp3",
+            "text": "Scan the pages and send them in one file.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-13-sentence.mp3",
+            "text": "They process applications in the order they arrive.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-14-sentence.mp3",
+            "text": "My employer sponsors the fee, so I need the invoice in the company's name.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-15-sentence.mp3",
+            "text": "The guidelines say to apply two weeks before the start.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-16-sentence.mp3",
+            "text": "They offer affordable instalments over four months.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-17-sentence.mp3",
+            "text": "Read the clause about changing groups before you sign.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-18-sentence.mp3",
+            "text": "There is a preliminary test on the website, free of charge.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-19-sentence.mp3",
+            "text": "The copies must be certified by a lawyer or a bank.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-20-sentence.mp3",
+            "text": "All correspondence goes to the address you gave us.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-21-sentence.mp3",
+            "text": "Each applicant brings one document with a photograph.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-22-sentence.mp3",
+            "text": "The induction morning is compulsory, even for part-time students.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-23-sentence.mp3",
+            "text": "There are two optional workshops on Friday afternoon.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-24-sentence.mp3",
+            "text": "There is an obligation to attend the first three sessions.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-25-sentence.mp3",
+            "text": "You need to be competent in writing before level three.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-26-sentence.mp3",
+            "text": "Advancement to level two depends on attendance as well as marks.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-27-sentence.mp3",
+            "text": "There is some bureaucracy, but the staff at the desk help.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-28-sentence.mp3",
+            "text": "A rejection letter arrived in April, so I applied again in June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-29-sentence.mp3",
+            "text": "Consult the handbook before you call the office.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-30-sentence.mp3",
+            "text": "Your profile shows which level you were placed in.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-31-sentence.mp3",
+            "text": "Your tutor confirms your level on the first morning.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-32-sentence.mp3",
+            "text": "An interpreter can join the interview if you need one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-33-sentence.mp3",
+            "text": "The course ends with certification, not a degree.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-34-sentence.mp3",
+            "text": "I signed up for the evening course in March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-35-sentence.mp3",
+            "text": "Sign in at reception before the first session.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U5S-36-sentence.mp3",
+            "text": "Fill in the form and bring two photographs.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
