@@ -241,17 +241,17 @@
         },
         {
             "file": "public/wordaudio/B2U4-18-natural.mp3",
-            "text": "semifinal",
+            "text": "semi-final",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˌɛmɪfˈaɪnəl"
+            "phonemes": "ˌsɛmiːˈfaɪnəl"
         },
         {
             "file": "public/wordaudio/B2U4-18-slow.mp3",
-            "text": "semifinal",
+            "text": "semi-final",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˌɛmɪfˈaɪnəl"
+            "phonemes": "ˌsɛmiːˈfaɪnəl"
         },
         {
             "file": "public/wordaudio/B2U4-19-natural.mp3",
@@ -666,7 +666,7 @@
         },
         {
             "file": "public/wordaudio/B2U4S-18-sentence.mp3",
-            "text": "We lost the semifinal on penalties.",
+            "text": "We lost the semi-final on penalties.",
             "voice": "af_heart"
         }
     ],

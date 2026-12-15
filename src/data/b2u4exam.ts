@@ -143,7 +143,7 @@ export const B2U4_EXAM = [
         "options": [
             "To measure their height on the wall.",
             "To photograph them on the same wall for their birthdays.",
-            "To give them the trophy from the semifinal.",
+            "To give them the trophy from the semi-final.",
             "To practise the school play with them."
         ],
         "answer": 1,

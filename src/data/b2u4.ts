@@ -191,10 +191,10 @@ export const B2U4 = [
     {
         "id": "B2U4-18",
         "unit": "B2U4",
-        "en": "semifinal",
+        "en": "semi-final",
         "pos": "اسم",
         "sense": "the match before the final",
-        "ex_en": "We lost the semifinal on penalties.",
+        "ex_en": "We lost the semi-final on penalties.",
         "ex_ar": "خسرنا نصف النهائي بركلات الترجيح.",
         "section": "B2U4S3",
         "src": "open-profile-selection"

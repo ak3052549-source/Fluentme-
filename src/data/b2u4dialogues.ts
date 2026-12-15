@@ -45,12 +45,12 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "You still have the same frown. Look, there is the trophy from the school semifinal.",
+                "en": "You still have the same frown. Look, there is the trophy from the school semi-final.",
                 "ar": "لا يزال عبوسك نفسه. انظري، هذه كأس نصف النهائي المدرسي."
             },
             {
                 "who": "A",
-                "en": "We lost that semifinal on penalties, and I cried for two days.",
+                "en": "We lost that semi-final on penalties, and I cried for two days.",
                 "ar": "خسرنا ذلك النصف النهائي بالركلات الترجيحية، وبكيت يومين."
             },
             {
@@ -323,7 +323,7 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And the trophies that nobody won. We lost the semifinal every single year.",
+                "en": "And the trophies that nobody won. We lost the semi-final every single year.",
                 "ar": "والكؤوس التي لم يفز بها أحد. كنا نخسر نصف النهائي كل عام."
             },
             {

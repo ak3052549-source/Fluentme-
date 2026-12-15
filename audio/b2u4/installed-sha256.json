@@ -162,22 +162,22 @@
   "text": "the word is coach"
  },
  "B2U4-18-natural.mp3": {
-  "bytes": 15508,
-  "sha256": "5b22986ce629b41c4783ee045206a9b05730227e8799048218ef6455101dc1cd",
+  "bytes": 16762,
+  "sha256": "78698bec561156e7f34ba4835f9a99691e9f84017a7843e3e2a009189e6f03df",
   "slot": "natural",
-  "text": "semifinal"
+  "text": "semi-final"
  },
  "B2U4-18-slow.mp3": {
-  "bytes": 20106,
-  "sha256": "5d8d95ea06bbaf4e2628c731624b9d5c90f7fa3951a823d6235d022edb442ba3",
+  "bytes": 22195,
+  "sha256": "26932822723fd1f558034b8e6d29a57b01c4a387d2e7fdb44e86cf6c0e875a72",
   "slot": "slow",
-  "text": "semifinal"
+  "text": "semi-final"
  },
  "B2U4-18.carrier.wav": {
   "bytes": 0,
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is semifinal"
+  "text": "the word is semi-final"
  },
  "B2U4-19-natural.mp3": {
   "bytes": 14254,
@@ -684,10 +684,10 @@
   "text": "My father coached the under-twelve team for nothing."
  },
  "B2U4S-18-sentence.mp3": {
-  "bytes": 33898,
-  "sha256": "3c0c29448e87978d3b18be4adb8be62ec0097cfe66ca7a73249554e1b7e429f5",
+  "bytes": 35152,
+  "sha256": "3b1bd01918c89650e50bb36bc2cb38b5b37b1665b8a8fd76a1558ab2defc8726",
   "slot": "sentence",
-  "text": "We lost the semifinal on penalties."
+  "text": "We lost the semi-final on penalties."
  },
  "B2U4S-19-sentence.mp3": {
   "bytes": 43929,

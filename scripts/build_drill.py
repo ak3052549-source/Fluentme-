@@ -141,8 +141,13 @@ def rewrite_drill_ts(path, man):
             raise SystemExit('drill.ts: the rewrite would lose %r - not written' % marker)
     if out.count('{') - out.count('}') != ts.count('{') - ts.count('}'):
         raise SystemExit('drill.ts: the rewrite would leave the braces unbalanced - not written')
-    if len(out) < len(ts) * 0.5:
-        raise SystemExit('drill.ts: the rewrite would drop half the file - not written')
+    # A size floor as well as the symbols: the damage that nearly shipped deleted
+    # 693 lines and kept every marker the earlier guard looked for. Adding or
+    # replacing one unit's block cannot remove lines, so anything close to a
+    # shorter file is refused.
+    if out.count('\n') < ts.count('\n') - 5:
+        raise SystemExit('drill.ts: the rewrite would remove lines (%d -> %d) - not written'
+                         % (ts.count('\n'), out.count('\n')))
     tmp = path + '.tmp'
     open(tmp, 'w', encoding='utf-8').write(out)
     os.replace(tmp, path)

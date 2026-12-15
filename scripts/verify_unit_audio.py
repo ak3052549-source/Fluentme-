@@ -95,6 +95,17 @@ def phon_words(text):
     return out
 
 
+def _compound_text(text):
+    """Drop the hyphen inside a compound before phonemising.
+
+    "semi-final" is one word; the hyphen is spelling, and the phonemiser reads the
+    two halves separately if it is left in ("sˈɛmaɪfˈaɪnəl"). Removing it compares
+    the word the clip was made from. This is orthography, like spelling out a
+    digit, not a relaxation of the comparison.
+    """
+    return re.sub(r'(?<=[A-Za-z])-(?=[A-Za-z])', '', text or '')
+
+
 def phon(text):
     """Phonemise with the same model that made the clip, so the comparison is
     about sound and not about spelling: "cupboard" and "cubbed" are far apart as
@@ -103,7 +114,7 @@ def phon(text):
     if _PHON is None:
         from kokoro_onnx.tokenizer import Tokenizer
         _PHON = Tokenizer()
-    return ' '.join(_PHON.phonemize(text, 'en-us').split())
+    return ' '.join(_PHON.phonemize(_compound_text(text), 'en-us').split())
 
 
 def dist(a, b):
@@ -130,6 +141,12 @@ def _bare(words):
 def phon_close(expected_text, heard_text):
     """Exact phonemes pass. Otherwise one word may differ, by two phonemes or less.
 
+    The recogniser also splits a word in two: "semi-final" comes back as "semia
+    final", which is the same word with an extra schwa and not two words that
+    both differ. So the one allowance is spent on one step of an alignment, and a
+    step may be a word against a word or a word against two words joined. Every
+    inexact step is still two phonemes or fewer, and there is still only one.
+
     Returns (ok, note) where note describes the allowance, or None on an exact match.
     """
     a = phon_words(expected_text)
@@ -140,12 +157,43 @@ def phon_close(expected_text, heard_text):
     # sound is the same, so the phoneme string without word breaks decides first.
     if _bare(a) == _bare(b):
         return True, 'word split or stress only, 0 phoneme(s): %r vs %r' % (' '.join(a), ' '.join(b))
-    if len(a) != len(b):
-        return False, None
-    diffs = [(i, dist(a[i], b[i])) for i in range(len(a)) if a[i] != b[i]]
-    if len(diffs) == 1 and diffs[0][1] <= 2:
-        i, d = diffs[0]
-        return True, 'word %d: %r vs %r, %d phoneme(s)' % (i + 1, a[i], b[i], d)
+    n, m = len(a), len(b)
+    big = 99
+    # cost[i][j] = fewest inexact steps aligning a[:i] with b[:j]; note keeps the
+    # first inexact step so a pass can say which word it spent the allowance on.
+    cost = [[big] * (m + 1) for _ in range(n + 1)]
+    note = [[None] * (m + 1) for _ in range(n + 1)]
+    cost[0][0] = 0
+    for i in range(n + 1):
+        for j in range(m + 1):
+            if cost[i][j] >= big:
+                continue
+            if i < n and j < m:
+                if a[i] == b[j]:
+                    if cost[i][j] < cost[i + 1][j + 1]:
+                        cost[i + 1][j + 1] = cost[i][j]
+                        note[i + 1][j + 1] = note[i][j]
+                else:
+                    d = dist(a[i], b[j])
+                    if d <= 2 and cost[i][j] + 1 < cost[i + 1][j + 1]:
+                        cost[i + 1][j + 1] = cost[i][j] + 1
+                        note[i + 1][j + 1] = note[i][j] or 'word %d: %r vs %r, %d phoneme(s)' % (i + 1, a[i], b[j], d)
+            # one word of the text against two words of the transcript
+            if i < n and j + 1 < m:
+                joined = b[j] + b[j + 1]
+                d = dist(a[i], joined)
+                if d <= 2 and cost[i][j] + 1 < cost[i + 1][j + 2]:
+                    cost[i + 1][j + 2] = cost[i][j] + 1
+                    note[i + 1][j + 2] = note[i][j] or 'word %d split in two: %r vs %r + %r, %d phoneme(s)' % (i + 1, a[i], b[j], b[j + 1], d)
+            # two words of the text against one of the transcript
+            if i + 1 < n and j < m:
+                joined = a[i] + a[i + 1]
+                d = dist(joined, b[j])
+                if d <= 2 and cost[i][j] + 1 < cost[i + 2][j + 1]:
+                    cost[i + 2][j + 1] = cost[i][j] + 1
+                    note[i + 2][j + 1] = note[i][j] or 'words %d-%d joined: %r + %r vs %r, %d phoneme(s)' % (i + 1, i + 2, a[i], a[i + 1], b[j], d)
+    if cost[n][m] <= 1:
+        return True, note[n][m]
     return False, None
 
 
