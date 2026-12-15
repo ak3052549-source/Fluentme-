@@ -143,7 +143,7 @@ export const B2U14_EXAM = [
         ],
         "answer": 0,
         "why": "\"I can hold the old price on two pallets, and only on two.\"",
-        "audioId": "D135"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -157,7 +157,7 @@ export const B2U14_EXAM = [
         ],
         "answer": 2,
         "why": "\"Then the quantity is not the problem. The writing is.\"",
-        "audioId": "D136"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -171,6 +171,6 @@ export const B2U14_EXAM = [
         ],
         "answer": 1,
         "why": "\"I want the discount on the pallet, not on the jar.\"",
-        "audioId": "D137"
+        "listenIndex": 3
     }
 ];

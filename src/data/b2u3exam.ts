@@ -148,7 +148,7 @@ export const B2U3_EXAM = [
         ],
         "answer": 1,
         "why": "\"What if we alternate: one cooks, one cleans, one rests?\"",
-        "audioId": "D102"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -162,7 +162,7 @@ export const B2U3_EXAM = [
         ],
         "answer": 0,
         "why": "\"I would rather hear it from you than find another note.\"",
-        "audioId": "D103"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -176,6 +176,6 @@ export const B2U3_EXAM = [
         ],
         "answer": 2,
         "why": "\"Two more nights, until Thursday, and then she looks for somewhere else.\"",
-        "audioId": "D104"
+        "listenIndex": 3
     }
 ];

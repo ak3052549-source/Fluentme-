@@ -150,7 +150,7 @@ export const B2U2_EXAM = [
         ],
         "answer": 1,
         "why": "\"That is from an old leak in the flat above. It was repaired and the boiler is guaranteed for two years.\"",
-        "audioId": "D99"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -164,7 +164,7 @@ export const B2U2_EXAM = [
         ],
         "answer": 1,
         "why": "\"Include it. Anything damaged before today is on the owner, not on you.\"",
-        "audioId": "D100"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -178,6 +178,6 @@ export const B2U2_EXAM = [
         ],
         "answer": 0,
         "why": "\"Leave it and I will replace it. I would rather not have a repair I cannot guarantee.\"",
-        "audioId": "D101"
+        "listenIndex": 3
     }
 ];

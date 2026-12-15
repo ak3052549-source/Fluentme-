@@ -143,7 +143,7 @@ export const B2U16_EXAM = [
         ],
         "answer": 1,
         "why": "\"It can go, if we roll out to ten per cent first.\"",
-        "audioId": "D141"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -157,7 +157,7 @@ export const B2U16_EXAM = [
         ],
         "answer": 1,
         "why": "\"The network is the problem: the office connection dropped twice.\"",
-        "audioId": "D142"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -171,6 +171,6 @@ export const B2U16_EXAM = [
         ],
         "answer": 0,
         "why": "\"A second way to send the file, by message, for the old phones.\"",
-        "audioId": "D143"
+        "listenIndex": 3
     }
 ];

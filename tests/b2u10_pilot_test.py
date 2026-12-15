@@ -102,7 +102,7 @@ def check(no_audio):
         assert item['en'] and len(item['options']) == 4
         assert 0 <= item['answer'] < 4 and len({x.casefold() for x in item['options']}) == 4
         assert not any(re.search(r'[\u0621-\u064a]', g) for g in [item['prompt'], *item['options']])
-    assert [q['audioId'] for q in exam if q['kind'] == 'listen'] == ['D123', 'D124', 'D125']
+    assert [q['listenIndex'] for q in exam if q['kind'] == 'listen'] == [1, 2, 3]
     print('Exam: 13 unique English questions, exact 6/2/2/3 mix, four distinct options per item.')
     # A vocabulary item must ask the sense its own card teaches: the answer has to
     # be a headword of this unit, and the card has to be one the unit teaches.

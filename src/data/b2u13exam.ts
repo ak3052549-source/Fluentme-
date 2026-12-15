@@ -143,7 +143,7 @@ export const B2U13_EXAM = [
         ],
         "answer": 0,
         "why": "\"They walk in because the bus stops there, not because of the shop.\"",
-        "audioId": "D132"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -157,7 +157,7 @@ export const B2U13_EXAM = [
         ],
         "answer": 2,
         "why": "\"The licence comes before opening. That is the order.\"",
-        "audioId": "D133"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -171,6 +171,6 @@ export const B2U13_EXAM = [
         ],
         "answer": 1,
         "why": "\"The free coffee costs more than the sandwich earns.\"",
-        "audioId": "D134"
+        "listenIndex": 3
     }
 ];

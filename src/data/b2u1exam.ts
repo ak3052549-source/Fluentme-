@@ -149,7 +149,7 @@ export const B2U1_EXAM = [
         ],
         "answer": 3,
         "why": "\"Room 21 is free and your tutor is already there.\"",
-        "audioId": "D96"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -163,7 +163,7 @@ export const B2U1_EXAM = [
         ],
         "answer": 0,
         "why": "\"No, there's just the original amount.\"",
-        "audioId": "D97"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -177,6 +177,6 @@ export const B2U1_EXAM = [
         ],
         "answer": 1,
         "why": "\"Let me try this spare charger.\" ... \"The light just came on.\"",
-        "audioId": "D98"
+        "listenIndex": 3
     }
 ];

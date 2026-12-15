@@ -60522,7 +60522,7 @@ var B2U1_EXAM = [
 		],
 		"answer": 3,
 		"why": "\"Room 21 is free and your tutor is already there.\"",
-		"audioId": "D96"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -60536,7 +60536,7 @@ var B2U1_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"No, there's just the original amount.\"",
-		"audioId": "D97"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -60550,7 +60550,7 @@ var B2U1_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"Let me try this spare charger.\" ... \"The light just came on.\"",
-		"audioId": "D98"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u2exam.ts
@@ -60703,7 +60703,7 @@ var B2U2_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"That is from an old leak in the flat above. It was repaired and the boiler is guaranteed for two years.\"",
-		"audioId": "D99"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -60717,7 +60717,7 @@ var B2U2_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"Include it. Anything damaged before today is on the owner, not on you.\"",
-		"audioId": "D100"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -60731,7 +60731,7 @@ var B2U2_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"Leave it and I will replace it. I would rather not have a repair I cannot guarantee.\"",
-		"audioId": "D101"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u3exam.ts
@@ -60884,7 +60884,7 @@ var B2U3_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"What if we alternate: one cooks, one cleans, one rests?\"",
-		"audioId": "D102"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -60898,7 +60898,7 @@ var B2U3_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"I would rather hear it from you than find another note.\"",
-		"audioId": "D103"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -60912,7 +60912,7 @@ var B2U3_EXAM = [
 		],
 		"answer": 2,
 		"why": "\"Two more nights, until Thursday, and then she looks for somewhere else.\"",
-		"audioId": "D104"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u4exam.ts
@@ -61065,7 +61065,7 @@ var B2U4_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"That was the summer we photographed every birthday on the same wall.\"",
-		"audioId": "D105"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -61079,7 +61079,7 @@ var B2U4_EXAM = [
 		],
 		"answer": 2,
 		"why": "\"Then you came back after the holiday and worked twice as hard.\"",
-		"audioId": "D106"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -61093,7 +61093,7 @@ var B2U4_EXAM = [
 		],
 		"answer": 2,
 		"why": "\"My aspiration at fifteen was to be a photographer.\"",
-		"audioId": "D107"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u5exam.ts
@@ -61246,7 +61246,7 @@ var B2U5_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"They say the office requires that every applicant submit two documents.\"",
-		"audioId": "D108"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -61260,7 +61260,7 @@ var B2U5_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"The preliminary test decides, not the interview.\"",
-		"audioId": "D109"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -61274,7 +61274,7 @@ var B2U5_EXAM = [
 		],
 		"answer": 2,
 		"why": "\"You do not receive certification.\"",
-		"audioId": "D110"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u6exam.ts
@@ -61421,7 +61421,7 @@ var B2U6_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"The barrier is the supervision, not the invoices.\"",
-		"audioId": "D111"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -61435,7 +61435,7 @@ var B2U6_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"The figures are not in, and a margin is not a promise.\"",
-		"audioId": "D112"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -61449,7 +61449,7 @@ var B2U6_EXAM = [
 		],
 		"answer": 2,
 		"why": "\"I gave them five hours of supervision a day when one was enough.\"",
-		"audioId": "D113"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u7exam.ts
@@ -61596,7 +61596,7 @@ var B2U7_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"Others hear the word charity and close the door.\" then \"we send out a shorter leaflet\".",
-		"audioId": "D114"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -61610,7 +61610,7 @@ var B2U7_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"I will go with them on Friday and show them the two stops.\"",
-		"audioId": "D115"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -61624,7 +61624,7 @@ var B2U7_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"And their consent for the photograph? They said no.\" then \"Then no photograph.\"",
-		"audioId": "D116"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u8exam.ts
@@ -61771,7 +61771,7 @@ var B2U8_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"If the catering is late, we go ahead with the second session and eat after.\"",
-		"audioId": "D117"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -61785,7 +61785,7 @@ var B2U8_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"A wheelchair is coming at seven, and the boxes are in it.\"",
-		"audioId": "D118"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -61799,7 +61799,7 @@ var B2U8_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"The thanks stay, the questions go to two.\"",
-		"audioId": "D119"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u9exam.ts
@@ -61946,7 +61946,7 @@ var B2U9_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"You are to keep the codes in the safe, not in the log.\"",
-		"audioId": "D120"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -61960,7 +61960,7 @@ var B2U9_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"Be careful with that sentence. It sounds like a threat in this room.\"",
-		"audioId": "D121"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -61974,7 +61974,7 @@ var B2U9_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"The post had the responsibility without the authority.\"",
-		"audioId": "D122"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u10exam.ts
@@ -62121,7 +62121,7 @@ var B2U10_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"What the room remembers is one number, so the fourth is that number alone.\"",
-		"audioId": "D123"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -62135,7 +62135,7 @@ var B2U10_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"Then use it twice, not four times, and drop it before it wears out.\"",
-		"audioId": "D124"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -62149,7 +62149,7 @@ var B2U10_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"The numbers informed; the story convinced.\"",
-		"audioId": "D125"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u11exam.ts
@@ -62296,7 +62296,7 @@ var B2U11_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"The incentive is on payment: two per cent if you pay within ten days.\"",
-		"audioId": "D126"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -62310,7 +62310,7 @@ var B2U11_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"Then do not move the date. Move the deposit instead.\" then \"Lower the deposit from twenty to ten per cent?\"",
-		"audioId": "D127"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -62324,7 +62324,7 @@ var B2U11_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"An appendix is not a term. Put it in the body or it will be forgotten.\"",
-		"audioId": "D128"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u12exam.ts
@@ -62471,7 +62471,7 @@ var B2U12_EXAM = [
 		],
 		"answer": 2,
 		"why": "\"Less because the electricity went up, not because we spent more.\"",
-		"audioId": "D129"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -62485,7 +62485,7 @@ var B2U12_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"You paid the amount you saw, and two charges came after it.\"",
-		"audioId": "D130"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -62499,7 +62499,7 @@ var B2U12_EXAM = [
 		],
 		"answer": 3,
 		"why": "\"Then the first step is not saving, it is seeing. Keep every receipt for one month.\"",
-		"audioId": "D131"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u13exam.ts
@@ -62646,7 +62646,7 @@ var B2U13_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"They walk in because the bus stops there, not because of the shop.\"",
-		"audioId": "D132"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -62660,7 +62660,7 @@ var B2U13_EXAM = [
 		],
 		"answer": 2,
 		"why": "\"The licence comes before opening. That is the order.\"",
-		"audioId": "D133"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -62674,7 +62674,7 @@ var B2U13_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"The free coffee costs more than the sandwich earns.\"",
-		"audioId": "D134"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u14exam.ts
@@ -62821,7 +62821,7 @@ var B2U14_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"I can hold the old price on two pallets, and only on two.\"",
-		"audioId": "D135"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -62835,7 +62835,7 @@ var B2U14_EXAM = [
 		],
 		"answer": 2,
 		"why": "\"Then the quantity is not the problem. The writing is.\"",
-		"audioId": "D136"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -62849,7 +62849,7 @@ var B2U14_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"I want the discount on the pallet, not on the jar.\"",
-		"audioId": "D137"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u15exam.ts
@@ -62996,7 +62996,7 @@ var B2U15_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"It comes off when the box is full. The weight pulls the lid.\"",
-		"audioId": "D138"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -63010,7 +63010,7 @@ var B2U15_EXAM = [
 		],
 		"answer": 2,
 		"why": "\"Then write it in the manual before the next unit goes out.\"",
-		"audioId": "D139"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -63024,7 +63024,7 @@ var B2U15_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"And a returned unit costs us eighty. Two returns and we lose.\"",
-		"audioId": "D140"
+		"listenIndex": 3
 	}
 ];
 // src/data/b2u16exam.ts
@@ -63171,7 +63171,7 @@ var B2U16_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"It can go, if we roll out to ten per cent first.\"",
-		"audioId": "D141"
+		"listenIndex": 1
 	},
 	{
 		"kind": "listen",
@@ -63185,7 +63185,7 @@ var B2U16_EXAM = [
 		],
 		"answer": 1,
 		"why": "\"The network is the problem: the office connection dropped twice.\"",
-		"audioId": "D142"
+		"listenIndex": 2
 	},
 	{
 		"kind": "listen",
@@ -63199,7 +63199,7 @@ var B2U16_EXAM = [
 		],
 		"answer": 0,
 		"why": "\"A second way to send the file, by message, for the old phones.\"",
-		"audioId": "D143"
+		"listenIndex": 3
 	}
 ];
 // src/pathmap.ts
@@ -63513,150 +63513,34 @@ function pickWordItems(pool, metWords, askedIds, need) {
 	return out;
 }
 function buildItems(unitId) {
-	if (unitId === "B2U16") return B2U16_EXAM.map((item) => {
+	const resolveStored = (item) => {
 		const options = shuffle(item.options);
+		const texts = UNIT_TEXTS[unitId] || [];
+		const audioId = item.audioId || (item.listenIndex ? texts[item.listenIndex - 1] : void 0);
 		return {
 			...item,
+			audioId,
 			kind: item.kind,
 			options,
 			answer: options.indexOf(item.options[item.answer])
 		};
-	});
-	if (unitId === "B2U15") return B2U15_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U14") return B2U14_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U13") return B2U13_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U12") return B2U12_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U11") return B2U11_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U10") return B2U10_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U9") return B2U9_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U8") return B2U8_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U7") return B2U7_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U6") return B2U6_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U5") return B2U5_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U4") return B2U4_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U3") return B2U3_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U2") return B2U2_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
-	if (unitId === "B2U1") return B2U1_EXAM.map((item) => {
-		const options = shuffle(item.options);
-		return {
-			...item,
-			kind: item.kind,
-			options,
-			answer: options.indexOf(item.options[item.answer])
-		};
-	});
+	};
+	if (unitId === "B2U16") return B2U16_EXAM.map(resolveStored);
+	if (unitId === "B2U15") return B2U15_EXAM.map(resolveStored);
+	if (unitId === "B2U14") return B2U14_EXAM.map(resolveStored);
+	if (unitId === "B2U13") return B2U13_EXAM.map(resolveStored);
+	if (unitId === "B2U12") return B2U12_EXAM.map(resolveStored);
+	if (unitId === "B2U11") return B2U11_EXAM.map(resolveStored);
+	if (unitId === "B2U10") return B2U10_EXAM.map(resolveStored);
+	if (unitId === "B2U9") return B2U9_EXAM.map(resolveStored);
+	if (unitId === "B2U8") return B2U8_EXAM.map(resolveStored);
+	if (unitId === "B2U7") return B2U7_EXAM.map(resolveStored);
+	if (unitId === "B2U6") return B2U6_EXAM.map(resolveStored);
+	if (unitId === "B2U5") return B2U5_EXAM.map(resolveStored);
+	if (unitId === "B2U4") return B2U4_EXAM.map(resolveStored);
+	if (unitId === "B2U3") return B2U3_EXAM.map(resolveStored);
+	if (unitId === "B2U2") return B2U2_EXAM.map(resolveStored);
+	if (unitId === "B2U1") return B2U1_EXAM.map(resolveStored);
 	const pool = WORDS.filter((w) => w.unit === unitId).filter((w) => w.en && w.ar);
 	const wordItems = [];
 	const metWords = metBefore(unitId);

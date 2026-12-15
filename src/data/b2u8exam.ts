@@ -143,7 +143,7 @@ export const B2U8_EXAM = [
         ],
         "answer": 1,
         "why": "\"If the catering is late, we go ahead with the second session and eat after.\"",
-        "audioId": "D117"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -157,7 +157,7 @@ export const B2U8_EXAM = [
         ],
         "answer": 0,
         "why": "\"A wheelchair is coming at seven, and the boxes are in it.\"",
-        "audioId": "D118"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -171,6 +171,6 @@ export const B2U8_EXAM = [
         ],
         "answer": 1,
         "why": "\"The thanks stay, the questions go to two.\"",
-        "audioId": "D119"
+        "listenIndex": 3
     }
 ];

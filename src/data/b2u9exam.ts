@@ -143,7 +143,7 @@ export const B2U9_EXAM = [
         ],
         "answer": 1,
         "why": "\"You are to keep the codes in the safe, not in the log.\"",
-        "audioId": "D120"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -157,7 +157,7 @@ export const B2U9_EXAM = [
         ],
         "answer": 0,
         "why": "\"Be careful with that sentence. It sounds like a threat in this room.\"",
-        "audioId": "D121"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -171,6 +171,6 @@ export const B2U9_EXAM = [
         ],
         "answer": 1,
         "why": "\"The post had the responsibility without the authority.\"",
-        "audioId": "D122"
+        "listenIndex": 3
     }
 ];

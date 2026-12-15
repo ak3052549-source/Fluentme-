@@ -95,103 +95,66 @@ export function pickWordItems(pool: any[], metWords: any[], askedIds: Set<string
 }
 
 export function buildItems(unitId: string): Item[] {
+    // A stored exam names its listening item by position in the unit's own
+    // dialogue list, never by id: an id copied from another unit's file is a
+    // wrong recording that no count would notice, and a position cannot be
+    // copied wrong without landing on a recording this unit does not have.
+    const resolveStored = (item: any) => {
+        const options = shuffle(item.options);
+        const texts = UNIT_TEXTS[unitId] || [];
+        const audioId = item.audioId || (item.listenIndex ? texts[item.listenIndex - 1] : undefined);
+        return { ...item, audioId, kind: item.kind as Item['kind'], options,
+                 answer: options.indexOf(item.options[item.answer]) };
+    };
     if (unitId === 'B2U16') {
-        return B2U16_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U16_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U15') {
-        return B2U15_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U15_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U14') {
-        return B2U14_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U14_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U13') {
-        return B2U13_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U13_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U12') {
-        return B2U12_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U12_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U11') {
-        return B2U11_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U11_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U10') {
-        return B2U10_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U10_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U9') {
-        return B2U9_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U9_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U8') {
-        return B2U8_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U8_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U7') {
-        return B2U7_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U7_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U6') {
-        return B2U6_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U6_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U5') {
-        return B2U5_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U5_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U4') {
-        return B2U4_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U4_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U3') {
-        return B2U3_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U3_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U2') {
-        return B2U2_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U2_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U1') {
         // Keep the approved authored questions and exact mix. Shuffle only the
         // options, then move the answer index with its option.
-        return B2U1_EXAM.map((item) => {
-            const options = shuffle(item.options);
-            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
-        });
+        return B2U1_EXAM.map(resolveStored);
     }
     const unitWords = WORDS.filter((w: any) => w.unit === unitId);
     const pool = unitWords.filter((w: any) => w.en && w.ar);

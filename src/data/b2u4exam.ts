@@ -148,7 +148,7 @@ export const B2U4_EXAM = [
         ],
         "answer": 1,
         "why": "\"That was the summer we photographed every birthday on the same wall.\"",
-        "audioId": "D105"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -162,7 +162,7 @@ export const B2U4_EXAM = [
         ],
         "answer": 2,
         "why": "\"Then you came back after the holiday and worked twice as hard.\"",
-        "audioId": "D106"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -176,6 +176,6 @@ export const B2U4_EXAM = [
         ],
         "answer": 2,
         "why": "\"My aspiration at fifteen was to be a photographer.\"",
-        "audioId": "D107"
+        "listenIndex": 3
     }
 ];

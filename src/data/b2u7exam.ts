@@ -143,7 +143,7 @@ export const B2U7_EXAM = [
         ],
         "answer": 1,
         "why": "\"Others hear the word charity and close the door.\" then \"we send out a shorter leaflet\".",
-        "audioId": "D114"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -157,7 +157,7 @@ export const B2U7_EXAM = [
         ],
         "answer": 1,
         "why": "\"I will go with them on Friday and show them the two stops.\"",
-        "audioId": "D115"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -171,6 +171,6 @@ export const B2U7_EXAM = [
         ],
         "answer": 1,
         "why": "\"And their consent for the photograph? They said no.\" then \"Then no photograph.\"",
-        "audioId": "D116"
+        "listenIndex": 3
     }
 ];

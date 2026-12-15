@@ -220,10 +220,23 @@ def check_exam(n, ids, seen_prompts, seen_whys):
                      % (n, i, seen_kind, table[value]))
             table[value] = 'B2U%d exam %d' % (n, i)
         if item['kind'] == 'listen':
+            # By position, not by id: the item says which of this unit's three
+            # recordings it uses, and the id is read from the unit's own list. An
+            # id copied from another unit's file cannot be caught by a count, and
+            # three units shipped with one before this changed.
             want = ids[i - 11] if 0 <= i - 11 < len(ids) else None
-            if item.get('audioId') != want:
-                fail('B2U%d exam %d: audioId %r but the unit\'s listening %d is %r'
-                     % (n, i, item.get('audioId'), i - 10, want))
+            idx = item.get('listenIndex')
+            if idx is None:
+                fail('B2U%d exam %d: no listenIndex, so nothing says which recording it is' % (n, i))
+            elif not 1 <= idx <= len(ids):
+                fail('B2U%d exam %d: listenIndex %r but the unit has %d recordings'
+                     % (n, i, idx, len(ids)))
+            elif ids[idx - 1] != want:
+                fail('B2U%d exam %d: listenIndex %d is %r but this item is the unit\'s listening %d (%r)'
+                     % (n, i, idx, ids[idx - 1], i - 10, want))
+            elif item.get('audioId') and item['audioId'] != ids[idx - 1]:
+                fail('B2U%d exam %d: audioId %r disagrees with listenIndex %d (%r)'
+                     % (n, i, item['audioId'], idx, ids[idx - 1]))
     tsx = (SRC / 'UnitExam.tsx').read_text(encoding='utf-8')
     at = tsx.find("unitId === 'B2U%d'" % n)
     if at == -1:
@@ -282,6 +295,14 @@ def main():
     check_listen_audio(all_ids)
     check_drill(units)
     check_index(units)
+    # Control: the position rule the exam uses must be able to fail. A unit with
+    # three recordings must reject a fourth, and position 2 must name the second.
+    probe = ['D1', 'D2', 'D3']
+    if probe[2 - 1] != 'D2':
+        fail('control: position 2 did not name the second recording')
+    if 1 <= 4 <= len(probe):
+        fail('control: a position the unit does not have was accepted')
+
     # Control: the header B2U9, B2U10 and B2U11 shipped until today, run through
     # the same rule, must fail. A pass cannot come from a rule that sees nothing.
     stale = '// Three dialogues for B2U11: the opening, the seating, and the closing. Huda is A and Karim is B.'

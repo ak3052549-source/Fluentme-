@@ -142,7 +142,7 @@ export const B2U6_EXAM = [
         ],
         "answer": 1,
         "why": "\"The barrier is the supervision, not the invoices.\"",
-        "audioId": "D111"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -156,7 +156,7 @@ export const B2U6_EXAM = [
         ],
         "answer": 1,
         "why": "\"The figures are not in, and a margin is not a promise.\"",
-        "audioId": "D112"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -170,6 +170,6 @@ export const B2U6_EXAM = [
         ],
         "answer": 2,
         "why": "\"I gave them five hours of supervision a day when one was enough.\"",
-        "audioId": "D113"
+        "listenIndex": 3
     }
 ];

@@ -143,7 +143,7 @@ export const B2U11_EXAM = [
         ],
         "answer": 0,
         "why": "\"The incentive is on payment: two per cent if you pay within ten days.\"",
-        "audioId": "D126"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -157,7 +157,7 @@ export const B2U11_EXAM = [
         ],
         "answer": 1,
         "why": "\"Then do not move the date. Move the deposit instead.\" then \"Lower the deposit from twenty to ten per cent?\"",
-        "audioId": "D127"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -171,6 +171,6 @@ export const B2U11_EXAM = [
         ],
         "answer": 0,
         "why": "\"An appendix is not a term. Put it in the body or it will be forgotten.\"",
-        "audioId": "D128"
+        "listenIndex": 3
     }
 ];

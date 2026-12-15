@@ -148,7 +148,7 @@ export const B2U5_EXAM = [
         ],
         "answer": 1,
         "why": "\"They say the office requires that every applicant submit two documents.\"",
-        "audioId": "D108"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -162,7 +162,7 @@ export const B2U5_EXAM = [
         ],
         "answer": 1,
         "why": "\"The preliminary test decides, not the interview.\"",
-        "audioId": "D109"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -176,6 +176,6 @@ export const B2U5_EXAM = [
         ],
         "answer": 2,
         "why": "\"You do not receive certification.\"",
-        "audioId": "D110"
+        "listenIndex": 3
     }
 ];

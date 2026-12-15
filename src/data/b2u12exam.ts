@@ -143,7 +143,7 @@ export const B2U12_EXAM = [
         ],
         "answer": 2,
         "why": "\"Less because the electricity went up, not because we spent more.\"",
-        "audioId": "D129"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -157,7 +157,7 @@ export const B2U12_EXAM = [
         ],
         "answer": 0,
         "why": "\"You paid the amount you saw, and two charges came after it.\"",
-        "audioId": "D130"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -171,6 +171,6 @@ export const B2U12_EXAM = [
         ],
         "answer": 3,
         "why": "\"Then the first step is not saving, it is seeing. Keep every receipt for one month.\"",
-        "audioId": "D131"
+        "listenIndex": 3
     }
 ];

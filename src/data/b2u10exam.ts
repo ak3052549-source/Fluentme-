@@ -143,7 +143,7 @@ export const B2U10_EXAM = [
         ],
         "answer": 1,
         "why": "\"What the room remembers is one number, so the fourth is that number alone.\"",
-        "audioId": "D123"
+        "listenIndex": 1
     },
     {
         "kind": "listen",
@@ -157,7 +157,7 @@ export const B2U10_EXAM = [
         ],
         "answer": 0,
         "why": "\"Then use it twice, not four times, and drop it before it wears out.\"",
-        "audioId": "D124"
+        "listenIndex": 2
     },
     {
         "kind": "listen",
@@ -171,6 +171,6 @@ export const B2U10_EXAM = [
         ],
         "answer": 1,
         "why": "\"The numbers informed; the story convinced.\"",
-        "audioId": "D125"
+        "listenIndex": 3
     }
 ];
