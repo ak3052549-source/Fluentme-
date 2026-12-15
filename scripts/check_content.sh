@@ -42,6 +42,7 @@ for t in \
     b2u6_pilot_test \
     b2u7_pilot_test \
     resume_test \
+    credit_test \
     ledger_test \
     tool_shape_test
 do
