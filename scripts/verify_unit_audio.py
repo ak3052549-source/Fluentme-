@@ -138,7 +138,33 @@ def _no_articles(text):
     return re.sub(r'(?i)\b(a|an|the)\b', ' ', text or '')
 
 
+def article_pass(expected_text, heard_text):
+    """A transcript that is MISSING an article, and nothing else.
+
+    The phonemiser fuses "for a" into one reduced token while the transcript keeps
+    "for", so a correct line can never match strictly. Only a missing article is
+    the recogniser's habit: a different article, or an extra one, is the clip
+    saying something the card does not, and it fails, because in a language app
+    the article is the content. Everything else must still match exactly.
+    """
+    art = r'(?i)\b(a|an|the)\b'
+    ea = re.findall(art, expected_text or '')
+    ha = re.findall(art, heard_text or '')
+    if len(ha) >= len(ea):
+        return False, None
+    it = iter(ea)
+    if not all(any(x.lower() == y.lower() for y in it) for x in ha):
+        return False, None
+    ok, _ = phon_close(_no_articles(expected_text), _no_articles(heard_text))
+    if ok:
+        return True, 'article missing from the transcript (recogniser), not from the line'
+    return False, None
+
+
 def _numbers(text):
+    """"""
+    text = re.sub(r'(?<=\d),(?=\d{3}\b)', '', text or '')
+    return re.sub(r'\d+', lambda m: _words(int(m.group(0))), text)
     """Spell a bare digit run in a transcript before it is phonemised.
 
     The recogniser writes "200" where the line says "two hundred", and the
@@ -146,7 +172,6 @@ def _numbers(text):
     digits are notation, so the notation is spelled here, in the same British
     form the cards use ("two hundred and ten"). The card is never touched.
     """
-    return re.sub(r'\d+', lambda m: _words(int(m.group(0))), text or '')
 
 
 def _times(text):
@@ -163,6 +188,7 @@ def _times(text):
     # A time written without a separator ("at 715") is the same notation with the
     # point dropped. Only after "at" is a four-digit run a time rather than a
     # number, so the rule stays where it can be checked.
+    text = re.sub(r'(\d+)\.(\d+)\b', lambda m: _words(int(m.group(1))) + ' point ' + ' '.join(_words(int(d)) for d in m.group(2)), text)
     return re.sub(r'\b(at )?(\d{1,2})(\d{2})\b',
                   lambda m: (m.group(1) or '') + _words(int(m.group(2))) + ' ' + _words(int(m.group(3)))
                   if m.group(1) else m.group(0), text)
@@ -223,18 +249,6 @@ def phon_close(expected_text, heard_text):
     # back as "for shorter interval"). The word is in the line and in the audio;
     # it is the transcript that lost it, so exactly one article may be missing and
     # the pass says so. Nothing else may go missing.
-    ARTICLES = ('ə', 'ən', 'ðə', 'ði')
-    # The phonemiser fuses "for a" into one reduced token ('fɚɹə') while the
-    # transcript's "for" keeps its full vowel. Articles carry no meaning for this
-    # check, so both sides lose them and the rest must still match exactly.
-    def strip_articles(words):
-        return [w for w in words if w not in ARTICLES]
-    if strip_articles(a) == strip_articles(b) and a != b:
-        return True, 'article fused or dropped by the recogniser (reduction)'
-    if len(b) == len(a) - 1:
-        for i in range(len(a)):
-            if a[:i] + a[i + 1:] == b and a[i] in ARTICLES:
-                return True, 'article dropped by the recogniser at word %d: %r' % (i + 1, a[i])
     n, m = len(a), len(b)
     big = 99
     # cost[i][j] = fewest inexact steps aligning a[:i] with b[:j]; note keeps the
@@ -381,10 +395,10 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
                 heard_for_check = _compound_text(heard_for_check)
         ok, note = phon_close(info['text'], heard_for_check)
         if not ok:
-            # Only now are articles set aside, and the pass says so.
-            ok2, _ = phon_close(_no_articles(info['text']), _no_articles(heard_for_check))
+            # Only now is a missing article set aside, and the pass says so.
+            ok2, note2 = article_pass(info['text'], heard_for_check)
             if ok2:
-                ok, note = True, 'article(s) reduced or dropped by the recogniser'
+                ok, note = True, note2
         old_ok = _old_verdict(slot, info['text'], got)
         rows.append((name, old_ok, ok, note, entry.get('src', '?')))
         if ok and note:
@@ -412,12 +426,15 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
         print('transcripts from: %s' % ', '.join(srcs))
     for name, want, got in fails[:40]:
         print('  FAIL %-28s expected %r got %r' % (name, want, got))
+    # Written even when it is empty: an allowance file left over from an earlier
+    # run describes clips that may no longer need an allowance, and a stale one
+    # reads as evidence.
+    path = os.path.join(d, 'asr-allowances.tsv')
+    with open(path, 'w', encoding='utf-8') as fh:
+        fh.write('clip\texpected\theard\n')
+        for name, want, got in allowed:
+            fh.write('%s\t%s\t%s\n' % (name, want, got))
     if allowed:
-        path = os.path.join(d, 'asr-allowances.tsv')
-        with open(path, 'w', encoding='utf-8') as fh:
-            fh.write('clip\texpected\theard\n')
-            for name, want, got in allowed:
-                fh.write('%s\t%s\t%s\n' % (name, want, got))
         print('allowance used on %d clip(s), written to %s' % (len(allowed), os.path.basename(path)))
         for name, want, got in allowed:
             print('  ALLOWED %-26s expected %r heard %r' % (name, want, got))
