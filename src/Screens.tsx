@@ -122,9 +122,14 @@ export function UnitWords({ unitId, onExit, onDrill }: { unitId: string; onExit:
                     <h3 className="fm-h3"><Mixed text={box.title_ar} /></h3>
                     <p className="fm-patwhen"><Mixed text={box.when_ar} /></p>
                     {box.examples.map((example: any) => (
-                        <p key={example.en} className="fm-en" dir="ltr">
-                            <span aria-label={example.ok ? 'صحيح' : 'خطأ'}>{example.ok ? '✓' : '✗'}</span> {example.en}
-                        </p>
+                        <div key={example.en}>
+                            <p className="fm-en" dir="ltr">
+                                <span aria-label={example.ok ? 'صحيح' : 'خطأ'}>{example.ok ? '✓' : '✗'}</span> {example.en}
+                            </p>
+                            {!example.ok && example.why_ar ? (
+                                <p className="fm-dim fm-small"><Mixed text={example.why_ar} /></p>
+                            ) : null}
+                        </div>
                     ))}
                 </div>
             ))}

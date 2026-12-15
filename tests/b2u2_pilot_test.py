@@ -71,6 +71,13 @@ def check(no_audio):
     boxes = json.loads(src[src.index('B2U2_PATTERNS = ') + len('B2U2_PATTERNS = '):].split(';\n')[0])
     assert len(boxes) == 2 and all(b['examples'] for b in boxes)
     assert all(any(e['ok'] for e in b['examples']) and any(not e['ok'] for e in b['examples']) for b in boxes)
+    # A cross with no reason teaches nothing: every wrong example says in Arabic
+    # what breaks, in the same voice as the box.
+    for box in boxes:
+        for example in box['examples']:
+            if not example['ok']:
+                assert (example.get('why_ar') or '').strip(), (box['id'], example['en'])
+                assert re.search(r'[\u0621-\u064a]', example['why_ar']), (box['id'], example['en'])
     print('Patterns: 2 boxes, each with right and wrong examples.')
 
     assert [len(d['lines']) for d in dialogues] == [20, 22, 19]

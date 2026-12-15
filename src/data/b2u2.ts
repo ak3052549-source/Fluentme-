@@ -421,11 +421,13 @@ export const B2U2_PATTERNS = [
             },
             {
                 "en": "The last tenant moved out from the flat on Sunday.",
-                "ok": false
+                "ok": false,
+                "why_ar": "الصواب out of لا out from"
             },
             {
                 "en": "We move in the flat on Saturday.",
-                "ok": false
+                "ok": false,
+                "why_ar": "move in يحتاج into قبل المكان"
             }
         ]
     },
@@ -452,7 +454,8 @@ export const B2U2_PATTERNS = [
             },
             {
                 "en": "The previous tenant left behind of a microwave.",
-                "ok": false
+                "ok": false,
+                "why_ar": "لا نضع of بعد behind"
             }
         ]
     }
