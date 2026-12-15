@@ -75,7 +75,7 @@ export const B2U1 = [
         "id": "B2U1-7",
         "unit": "B2U1",
         "en": "query",
-        "ar": "استفسار",
+        "ar": "استعلام",
         "pos": "اسم",
         "sense": "a question asking for information or an explanation",
         "ex_en": "I have a query about the charge on my bill.",
