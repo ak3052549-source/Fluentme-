@@ -85,5 +85,25 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 35. **lay out** (phrasal verb) | **Sense:** arrange things in a planned way | يرتّب أشياء بترتيب مخطط | Lay out the slides so the eye moves left to right.
    - ar: رتّب الشرائح حتى تتحرّك العين من اليسار إلى اليمين.
 
+### Two pattern boxes
+
+**Box 1 | set out** | نعرض شيئًا بالتفصيل
+- She set out the three reasons in the first minute. | عرضت الأسباب الثلاثة في الدقيقة الأولى.
+- Set out the plan before you show the slides. | اعرض الخطة قبل أن تُظهر الشرائح.
+- The report sets out what changed and why. | يعرض التقرير ما تغيّر ولماذا.
+- wrong: She set out with the three reasons in the first minute. | set out هنا فعل متعدٍّ لا يحتاج with.
+- wrong: She set the three reasons out of the first minute. | الصواب set out + المفعول، لا out of.
+
+**Box 2 | what-cleft** | نسلّط الضوء على جزء من الجملة
+- What the room remembers is one number. | ما تتذكّره الغرفة رقم واحد.
+- What changed the talk was the story at the start. | ما غيّر الحديث هو القصة في البداية.
+- What we need is four slides, not twenty. | ما نحتاجه أربع شرائح، لا عشرون.
+
+### One grammar point | what-cleft
+**Rule:** نستخدم what-cleft لتسليط الضوء على جزء من الجملة: نبدأ بـ What ثم فعل be ثم الجزء المهم، ويكون الفعل مفردًا لأن What تعني «الشيء الذي».
+- What the room remembers is one number. | ما تتذكّره الغرفة رقم واحد.
+- What changed the talk was the story at the start. | ما غيّر الحديث هو القصة في البداية.
+- What we need is four slides, not twenty. | ما نحتاجه أربع شرائح، لا عشرون.
+
 ### Status
-All 35 cards written. Pattern boxes, grammar, dialogues and the exam remain.
+All 35 cards, two pattern boxes and the grammar point written. Dialogues and the exam remain.
