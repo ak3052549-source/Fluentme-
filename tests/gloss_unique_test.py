@@ -75,6 +75,36 @@ def strip_marks(s):
     return ''.join(c for c in s if not (0x064B <= ord(c) <= 0x0652 or ord(c) in (0x0670, 0x0640))).strip()
 
 
+
+def first_word(gloss):
+    words = re.findall(r'[\u0600-\u06ff]+', strip_marks(gloss))
+    return words[0] if words else ''
+
+
+def stem_first(gloss):
+    """The first Arabic word of a gloss, reduced to letters a learner would call the same word.
+
+    يقيّم and يقيّم المستوى are one word with a qualifier bolted on, and exact-match
+    uniqueness cannot see it, so the stem pass compares this instead.
+    """
+    words = re.findall(r'[\u0600-\u06ff]+', strip_marks(gloss))
+    if not words:
+        return ''
+    w = words[0]
+    for pre in ('وال', 'بال', 'كال', 'فال', 'ال'):
+        if w.startswith(pre) and len(w) > len(pre) + 2:
+            w = w[len(pre):]
+            break
+    for pre in ('ي', 'ت', 'ن', 'أ'):
+        if w.startswith(pre) and len(w) > 3:
+            w = w[1:]
+            break
+    for suf in ('هما', 'هم', 'ها', 'كم', 'نا', 'ات', 'ون', 'ين', 'ة', 'ي'):
+        if w.endswith(suf) and len(w) > len(suf) + 2:
+            w = w[:-len(suf)]
+            break
+    return w
+
 def one_edit(a, b):
     """0 when equal, 1 when a single insertion, deletion or substitution away, 2 otherwise."""
     if a == b:
@@ -99,6 +129,26 @@ def one_edit(a, b):
     return seen + (len(b) - j)
 
 
+POS_AR = {'verb': 'فعل', 'phrasal verb': 'فعل مركب', 'noun': 'اسم', 'adjective': 'صفة', 'adverb': 'ظرف'}
+
+
+def draft_words(paths):
+    """Word rows from a review draft, so a unit is checked before it is code.
+
+    The drafts carry one card per line: 12. **headword** (pos) | sense | gloss | example.
+    """
+    rows = []
+    for path in paths:
+        unit = os.path.basename(path)
+        for line in open(path, encoding='utf-8'):
+            m = re.match(r'^\d+\. \*\*([^*]+)\*\* \(([^)]+)\) \| ([^|]+)\| ([^|]+)\|', line)
+            if not m:
+                continue
+            en, pos, _sense, ar = [x.strip() for x in m.groups()]
+            rows.append({'en': en, 'ar': ar, 'pos': POS_AR.get(pos, pos), 'id': '%s:%s' % (unit, en), 'unit': unit})
+    return rows
+
+
 def main():
     words = []
     for p in sorted(glob.glob(os.path.join(ROOT, 'src/data/*.ts'))):
@@ -112,6 +162,12 @@ def main():
         for w in data:
             if isinstance(w, dict) and w.get('en') and w.get('ar'):
                 words.append(w)
+    drafts = [a for a in sys.argv[1:] if a.endswith('.md')]
+    if drafts:
+        code_en = {w['en'] for w in words}
+        extra = [w for w in draft_words(drafts) if w['en'] not in code_en]
+        words.extend(extra)
+        print('drafts: %d cards from %d file(s)' % (len(extra), len(drafts)))
     by = defaultdict(list)
     for w in words:
         by[w['ar'].strip()].append(w)
@@ -151,16 +207,46 @@ def main():
     for ga, gb, e1, i1, e2, i2 in near:
         print('  %s and %s are one letter apart in one unit: %s (%s) and %s (%s)' % (ga, gb, e1, i1, e2, i2))
 
+    # pass three: one gloss built on another's first word (يقيّم / يقيّم المستوى)
+    stems = []
+    for w in words:
+        st = stem_first(w['ar'])
+        if len(st) >= 3:
+            stems.append((st, w))
+    overlap = []
+    ok = approved()
+    look = lookalikes()
+    for i, (sa, a) in enumerate(stems):
+        for sb, b in stems[i + 1:]:
+            if a['en'] == b['en']:
+                continue
+            pair = frozenset((a['en'], b['en']))
+            if pair in ok or pair in look:
+                continue
+            if a.get('pos') != b.get('pos'):
+                continue
+            # Only verb-first glosses: a compound noun (غرفة النوم) or a negated
+            # phrase (غير قادر) shares its first word for reasons that teach nothing.
+            if not (re.match(r'^[يتنأ]', first_word(a['ar'])) and re.match(r'^[يتنأ]', first_word(b['ar']))):
+                continue
+            if sa == sb or (len(sa) >= 3 and len(sb) >= 3 and (sa.startswith(sb) or sb.startswith(sa))):
+                overlap.append((a['ar'], b['ar'], a['en'], a['id'], b['en'], b['id']))
+    print('stem pass: %d pair(s) build on the same first word, %d pairs reviewed' % (len(overlap), len(look)))
+    for ga, gb, e1, i1, e2, i2 in overlap:
+        print('  %s and %s share their first word: %s (%s) and %s (%s)' % (ga, gb, e1, i1, e2, i2))
+
     if bad:
         print('FAIL: %d pair(s) share a gloss without being listed in docs/gloss-synonyms.md' % len(bad))
     if same:
         print('FAIL: %d pair(s) read as one gloss once the diacritics are stripped' % len(same))
     if near:
         print('FAIL: %d pair(s) are one edit apart in the same unit and are not on docs/gloss-lookalikes.md' % len(near))
-    if bad or same or near:
+    if overlap:
+        print('FAIL: %d pair(s) build one gloss on another\'s first word and are not reviewed' % len(overlap))
+    if bad or same or near or overlap:
         return 1
     print('PASS: every shared gloss is an approved synonym pair, no two glosses read the same once stripped, '
-          'and every close pair inside a unit is on the reviewed list.')
+          'no gloss is built on another\'s first word, and every close pair inside a unit is on the reviewed list.')
     return 0
 
 
