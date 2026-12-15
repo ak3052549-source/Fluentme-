@@ -422,12 +422,12 @@ export const B2U2_PATTERNS = [
             {
                 "en": "The last tenant moved out from the flat on Sunday.",
                 "ok": false,
-                "why_ar": "الصواب out of لا out from"
+                "why_ar": "الصواب out of وليس out from"
             },
             {
                 "en": "We move in the flat on Saturday.",
                 "ok": false,
-                "why_ar": "move in يحتاج into قبل المكان"
+                "why_ar": "بعد move in يأتي into قبل المكان"
             }
         ]
     },
