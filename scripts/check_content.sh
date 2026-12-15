@@ -57,6 +57,7 @@ for t in \
     b2u21_pilot_test \
     b2u22_pilot_test \
     b2u23_pilot_test \
+    b2u24_pilot_test \
     example_shows_headword_test \
     vocab_render_test \
     resume_test \

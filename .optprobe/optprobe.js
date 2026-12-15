@@ -33323,6 +33323,978 @@ var B2U23_AR = {
 	"B2U23-34": "يترقّى",
 	"B2U23-35": "يحضر للمشاهدة والتعلّم"
 };
+// src/data/b2u24.ts
+var B2U24 = [
+	{
+		"id": "B2U24-1",
+		"unit": "B2U24",
+		"en": "wheelchair",
+		"pos": "اسم",
+		"sense": "the chair with wheels, and the reason for the rest",
+		"ex_en": "A wheelchair needs ninety centimetres, and the doorway has eighty",
+		"ex_ar": "يحتاج الكرسي المتحرّك تسعين سنتيمترًا، وفي المدخل ثمانون.",
+		"section": "B2U24S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-2",
+		"unit": "B2U24",
+		"en": "ramp",
+		"pos": "اسم",
+		"sense": "the slope that replaces a step",
+		"ex_en": "The ramp is at the side door, and the side door is locked after eight",
+		"ex_ar": "المنحدر عند الباب الجانبي، والباب الجانبي يُقفل بعد الثامنة.",
+		"section": "B2U24S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-3",
+		"unit": "B2U24",
+		"en": "doorway",
+		"pos": "اسم",
+		"sense": "the frame you pass through",
+		"ex_en": "The doorway is the whole argument, and it is eighty centimetres wide",
+		"ex_ar": "المدخل هو الخلاف كله، وعرضه ثمانون سنتيمترًا.",
+		"section": "B2U24S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-4",
+		"unit": "B2U24",
+		"en": "stair",
+		"pos": "اسم",
+		"sense": "one step of a flight",
+		"ex_en": "There are eleven stairs to the hall and no other way in",
+		"ex_ar": "هناك إحدى عشرة درجة إلى القاعة ولا طريق آخر للدخول.",
+		"section": "B2U24S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-5",
+		"unit": "B2U24",
+		"en": "slope",
+		"pos": "اسم",
+		"sense": "the ground that rises, and how much",
+		"ex_en": "The slope is one in eight, which is a ramp for a chair and a wall for a person pushing it",
+		"ex_ar": "الميل واحد إلى ثمانية، وهو منحدر للكرسي وجدار لمن يدفعه.",
+		"section": "B2U24S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-6",
+		"unit": "B2U24",
+		"en": "width",
+		"pos": "اسم",
+		"sense": "how wide it is, measured",
+		"ex_en": "The width is written on the plan and the plan is not the door",
+		"ex_ar": "العرض مكتوب في المخطط، والمخطط ليس الباب.",
+		"section": "B2U24S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-7",
+		"unit": "B2U24",
+		"en": "narrow",
+		"pos": "صفة",
+		"sense": "not wide enough, said of a doorway",
+		"ex_en": "The doorway is narrow by ten centimetres, and ten centimetres is a person",
+		"ex_ar": "المدخل ضيّق بعشرة سنتيمترات، وعشرة سنتيمترات تعني شخصًا.",
+		"section": "B2U24S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-8",
+		"unit": "B2U24",
+		"en": "wide",
+		"pos": "صفة",
+		"sense": "wide enough, said of the same doorway",
+		"ex_en": "The other entrance is wide, and it is the one the staff use",
+		"ex_ar": "المدخل الآخر واسع، وهو الذي يستخدمه العاملون.",
+		"section": "B2U24S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-9",
+		"unit": "B2U24",
+		"en": "widen",
+		"pos": "فعل",
+		"sense": "to make it wide enough",
+		"ex_en": "Widening the door costs less than the sign that says it is accessible",
+		"ex_ar": "توسيع الباب أقل تكلفة من اللافتة التي تقول إنه مهيّأ.",
+		"section": "B2U24S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-10",
+		"unit": "B2U24",
+		"en": "aisle",
+		"pos": "اسم",
+		"sense": "the gap between rows",
+		"ex_en": "The aisle is ninety centimetres and the chair is seventy-five, and the interval is the point",
+		"ex_ar": "الممرّ تسعون سنتيمترًا والكرسي خمسة وسبعون، والفرق هو المقصود.",
+		"section": "B2U24S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-11",
+		"unit": "B2U24",
+		"en": "stage",
+		"pos": "اسم",
+		"sense": "the raised floor the audience looks at",
+		"ex_en": "The stage is a metre high and there is no way up but the front",
+		"ex_ar": "المسرح علوه متر ولا طريق إليه إلا من المقدّمة.",
+		"section": "B2U24S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-12",
+		"unit": "B2U24",
+		"en": "audience",
+		"pos": "اسم",
+		"sense": "the people in the seats",
+		"ex_en": "The audience was three hundred, and one of them came in through the kitchen",
+		"ex_ar": "كان الجمهور ثلاث مئة، وأحدهم دخل من المطبخ.",
+		"section": "B2U24S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-13",
+		"unit": "B2U24",
+		"en": "crowd",
+		"pos": "اسم",
+		"sense": "too many people in too little space",
+		"ex_en": "The crowd at the side door is the reason the side door is closed",
+		"ex_ar": "الحشد عند الباب الجانبي هو سبب إغلاق الباب الجانبي.",
+		"section": "B2U24S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-14",
+		"unit": "B2U24",
+		"en": "step",
+		"pos": "اسم",
+		"sense": "one step up, and the thing that stops a chair",
+		"ex_en": "One step, fifteen centimetres, and the whole evening is decided by it",
+		"ex_ar": "درجة واحدة، خمسة عشر سنتيمترًا، والأمسية كلها تتحدّد بها.",
+		"section": "B2U24S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-15",
+		"unit": "B2U24",
+		"en": "assist",
+		"pos": "فعل",
+		"sense": "to help, in the formal word on the sign",
+		"ex_en": "Staff can assist, and the sign does not say where they are",
+		"ex_ar": "يستطيع العاملون المساعدة، واللافتة لا تقول أين هم.",
+		"section": "B2U24S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-16",
+		"unit": "B2U24",
+		"en": "helper",
+		"pos": "اسم",
+		"sense": "the person who helps",
+		"ex_en": "The helper is a volunteer, which means the help depends on a rota",
+		"ex_ar": "المساعد متطوّع، وهذا يعني أن المساعدة تعتمد على جدول.",
+		"section": "B2U24S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-17",
+		"unit": "B2U24",
+		"en": "helpful",
+		"pos": "صفة",
+		"sense": "giving help",
+		"ex_en": "The staff were helpful and the building was not, and both are true",
+		"ex_ar": "كان العاملون مفيدين والمبنى لم يكن، والاثنان صحيحان.",
+		"section": "B2U24S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-18",
+		"unit": "B2U24",
+		"en": "unhelpful",
+		"pos": "صفة",
+		"sense": "the opposite, and the word used in a complaint",
+		"ex_en": "The answer was unhelpful: they said the ramp exists and did not say it is locked",
+		"ex_ar": "كان الجواب غير مفيد: قالوا إن المنحدر موجود ولم يقولوا إنه مقفل.",
+		"section": "B2U24S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-19",
+		"unit": "B2U24",
+		"en": "helpless",
+		"pos": "صفة",
+		"sense": "unable to do it alone, which is a fact",
+		"ex_en": "Nobody wants to be helpless at the door of a theatre they paid for",
+		"ex_ar": "لا أحد يريد أن يكون عاجزًا عند باب مسرح دفع ثمنه.",
+		"section": "B2U24S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-20",
+		"unit": "B2U24",
+		"en": "support",
+		"pos": "اسم",
+		"sense": "the help itself",
+		"ex_en": "The support is written into the licence, which is why it happens at all",
+		"ex_ar": "الدعم مكتوب في الترخيص، ولهذا يحدث أصلًا.",
+		"section": "B2U24S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-21",
+		"unit": "B2U24",
+		"en": "supportive",
+		"pos": "صفة",
+		"sense": "said of a person or a policy that gives it",
+		"ex_en": "The council is supportive in June and quiet in December",
+		"ex_ar": "المجلس داعم في يونيو وصامت في ديسمبر.",
+		"section": "B2U24S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-22",
+		"unit": "B2U24",
+		"en": "disabled",
+		"pos": "صفة",
+		"sense": "said of a person with an impairment",
+		"ex_en": "Two hundred disabled residents signed, and the letter says \"users of the building\"",
+		"ex_ar": "وقّع مئتا مقيم من ذوي الإعاقة، والرسالة تقول «مستخدمو المبنى».",
+		"section": "B2U24S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-23",
+		"unit": "B2U24",
+		"en": "blind",
+		"pos": "صفة",
+		"sense": "without sight",
+		"ex_en": "A blind visitor needs the route described, not the sign enlarged",
+		"ex_ar": "الزائر الكفيف يحتاج وصف الطريق، لا تكبير اللافتة.",
+		"section": "B2U24S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-24",
+		"unit": "B2U24",
+		"en": "deaf",
+		"pos": "صفة",
+		"sense": "without hearing",
+		"ex_en": "A deaf visitor needs the announcement written, and the screen is behind the pillar",
+		"ex_ar": "الزائر الأصمّ يحتاج الإعلان مكتوبًا، والشاشة خلف العمود.",
+		"section": "B2U24S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-25",
+		"unit": "B2U24",
+		"en": "blindness",
+		"pos": "اسم",
+		"sense": "the condition",
+		"ex_en": "Blindness is not the barrier here; the corridor is",
+		"ex_ar": "العمى ليس الحاجز هنا؛ الممرّ هو الحاجز.",
+		"section": "B2U24S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-26",
+		"unit": "B2U24",
+		"en": "eyesight",
+		"pos": "اسم",
+		"sense": "how well you see",
+		"ex_en": "Her eyesight is poor and the programme is printed in six point",
+		"ex_ar": "بصرها ضعيف والبرنامج مطبوع بخط ستة.",
+		"section": "B2U24S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-27",
+		"unit": "B2U24",
+		"en": "impair",
+		"pos": "فعل",
+		"sense": "to weaken a sense or a function",
+		"ex_en": "The echo impairs hearing for everyone in the back six rows",
+		"ex_ar": "الصدى يضعف السمع لكل من في الصفوف الستة الأخيرة.",
+		"section": "B2U24S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-28",
+		"unit": "B2U24",
+		"en": "caption",
+		"pos": "اسم",
+		"sense": "the words on the screen for a film",
+		"ex_en": "The captions are on one night a month, and the night is a Tuesday",
+		"ex_ar": "التعليقات المكتوبة ليلة واحدة في الشهر، والليلة ثلاثاء.",
+		"section": "B2U24S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-29",
+		"unit": "B2U24",
+		"en": "subtitle",
+		"pos": "اسم",
+		"sense": "the same words for a translation",
+		"ex_en": "Subtitles are for the language and captions are for the sound, and the venue confuses them",
+		"ex_ar": "الترجمة للغة والتعليق للصوت، والمكان يخلط بينهما.",
+		"section": "B2U24S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-30",
+		"unit": "B2U24",
+		"en": "elderly",
+		"pos": "صفة",
+		"sense": "old, said politely",
+		"ex_en": "The elderly audience comes at six and the doors open at six",
+		"ex_ar": "الجمهور المسنّ يأتي السادسة والأبواب تُفتح السادسة.",
+		"section": "B2U24S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-31",
+		"unit": "B2U24",
+		"en": "companion",
+		"pos": "اسم",
+		"sense": "the person who comes with you",
+		"ex_en": "A companion ticket is free, and the form for it is online only",
+		"ex_ar": "تذكرة المرافق مجانية، واستمارتها على الإنترنت فقط.",
+		"section": "B2U24S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-32",
+		"unit": "B2U24",
+		"en": "accompany",
+		"pos": "فعل",
+		"sense": "to come with them",
+		"ex_en": "Staff will accompany you to the seat, if you find the staff",
+		"ex_ar": "سيرافقك العاملون إلى المقعد، إن وجدت العاملين.",
+		"section": "B2U24S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-33",
+		"unit": "B2U24",
+		"en": "accessibility",
+		"pos": "اسم",
+		"sense": "the whole question, in one word",
+		"ex_en": "Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is",
+		"ex_ar": "الإتاحة ليست منحدرًا؛ إنها منحدر مفتوح وشخص يعرف أين هو.",
+		"section": "B2U24S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-34",
+		"unit": "B2U24",
+		"en": "step in",
+		"pos": "فعل مركب",
+		"sense": "take action to help",
+		"ex_en": "The council stepped in when the theatre would not answer the letter",
+		"ex_ar": "تدخّل المجلس حين لم يجب المسرح عن الرسالة.",
+		"section": "B2U24S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U24-35",
+		"unit": "B2U24",
+		"en": "back up",
+		"pos": "فعل مركب",
+		"sense": "support a claim or a person",
+		"ex_en": "The photographs back up every sentence in the letter",
+		"ex_ar": "الصور تدعم كل جملة في الرسالة.",
+		"section": "B2U24S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U24_PATTERNS = [{
+	"id": "B2U24-P1",
+	"unit": "B2U24",
+	"frame": "go in",
+	"title_ar": "يدخل ويستوعب",
+	"en": "The chair goes in through the side door, and the side door is locked.",
+	"ar": "يدخل الكرسي من الباب الجانبي، والباب الجانبي مقفل.",
+	"when_ar": "نستخدم go in للدخول إلى مكان، وتأتي through للطريق الذي تمرّ منه. والفعل لازم، فلا يأتي بعده مفعولان.",
+	"examples": [
+		{
+			"en": "The chair goes in through the side door, and the side door is locked.",
+			"ok": true
+		},
+		{
+			"en": "Two hundred people went in on Friday and the aisle held.",
+			"ok": true
+		},
+		{
+			"en": "The sentence goes in after the date, not before it.",
+			"ok": true
+		},
+		{
+			"en": "The chair goes in the side door the side door is locked.",
+			"ok": false,
+			"why_ar": "go in تحتاج through للطريق: goes in through the side door"
+		},
+		{
+			"en": "They went in the hall the chairs.",
+			"ok": false,
+			"why_ar": "go in لا تأخذ مفعولين؛ الصواب they took the chairs into the hall"
+		}
+	]
+}];
+var B2U24_UNIT = {
+	"id": "B2U24",
+	"level": "B2",
+	"title_ar": "إتاحة الأماكن للجميع",
+	"title_en": "Discuss venue accessibility",
+	"goal_ar": "تناقش إتاحة الأماكن: تقيس المدخل، وتقول من يُستثنى منه، وتطلب التغيير دون أن تطلبه مرتين.",
+	"vocab_ids": [
+		"B2U24-1",
+		"B2U24-2",
+		"B2U24-3",
+		"B2U24-4",
+		"B2U24-5",
+		"B2U24-6",
+		"B2U24-7",
+		"B2U24-8",
+		"B2U24-9",
+		"B2U24-10",
+		"B2U24-11",
+		"B2U24-12",
+		"B2U24-13",
+		"B2U24-14",
+		"B2U24-15",
+		"B2U24-16",
+		"B2U24-17",
+		"B2U24-18",
+		"B2U24-19",
+		"B2U24-20",
+		"B2U24-21",
+		"B2U24-22",
+		"B2U24-23",
+		"B2U24-24",
+		"B2U24-25",
+		"B2U24-26",
+		"B2U24-27",
+		"B2U24-28",
+		"B2U24-29",
+		"B2U24-30",
+		"B2U24-31",
+		"B2U24-32",
+		"B2U24-33",
+		"B2U24-34",
+		"B2U24-35"
+	],
+	"sections": [
+		{
+			"id": "B2U24S1",
+			"title_ar": "المدخل",
+			"vocab_ids": [
+				"B2U24-1",
+				"B2U24-2",
+				"B2U24-3",
+				"B2U24-4",
+				"B2U24-5",
+				"B2U24-6",
+				"B2U24-7"
+			]
+		},
+		{
+			"id": "B2U24S2",
+			"title_ar": "المكان",
+			"vocab_ids": [
+				"B2U24-8",
+				"B2U24-9",
+				"B2U24-10",
+				"B2U24-11",
+				"B2U24-12",
+				"B2U24-13",
+				"B2U24-14"
+			]
+		},
+		{
+			"id": "B2U24S3",
+			"title_ar": "المساعدة",
+			"vocab_ids": [
+				"B2U24-15",
+				"B2U24-16",
+				"B2U24-17",
+				"B2U24-18",
+				"B2U24-19",
+				"B2U24-20",
+				"B2U24-21"
+			]
+		},
+		{
+			"id": "B2U24S4",
+			"title_ar": "من يحتاج",
+			"vocab_ids": [
+				"B2U24-22",
+				"B2U24-23",
+				"B2U24-24",
+				"B2U24-25",
+				"B2U24-26",
+				"B2U24-27"
+			]
+		},
+		{
+			"id": "B2U24S5",
+			"title_ar": "الوسائل",
+			"vocab_ids": [
+				"B2U24-28",
+				"B2U24-29",
+				"B2U24-30",
+				"B2U24-31",
+				"B2U24-32",
+				"B2U24-33",
+				"B2U24-34",
+				"B2U24-35"
+			]
+		}
+	]
+};
+// src/data/b2u24grammar.ts
+var B2U24_GRAMMAR = [{
+	"id": "B2G24",
+	"unit": "B2U24",
+	"level": "B2",
+	"order": 121,
+	"guide_before_practice": true,
+	"title_ar": "جملة الوصل غير المحدِّدة",
+	"title_en": "non-defining relative clauses",
+	"rule_ar": "جملة الوصل غير المحدِّدة تضيف معلومة عن شيء معروف أصلًا، وتوضع بين فاصلتين، ولا نستخدم فيها that. ومعناها أن المعلومة إضافية: لو حذفناها بقي المعنى قائمًا.",
+	"forms": [
+		{
+			"label": "which بين فاصلتين",
+			"example": "The side door, which is locked after eight, is the only entrance for a chair."
+		},
+		{
+			"label": "who بين فاصلتين",
+			"example": "The manager, who had not measured the doorway, promised a ramp."
+		},
+		{
+			"label": "الجملة كاملة بين فاصلتين",
+			"example": "The letter, which two hundred people signed, asked for one thing."
+		}
+	],
+	"examples": [
+		"The side door, which is locked after eight, is the only entrance for a chair.",
+		"The manager, who had not measured the doorway, promised a ramp.",
+		"The letter, which two hundred people signed, asked for one thing."
+	],
+	"example": "The side door, which is locked after eight, is the only entrance for a chair. / The manager, who had not measured the doorway, promised a ramp. / The letter, which two hundred people signed, asked for one thing.",
+	"common_mistake_ar": "الخطأ|\nThe side door, that is locked after eight, is the only entrance.\nالصواب|\nThe side door, which is locked after eight, is the only entrance.\n",
+	"words_used": ["B2U24-2", "B2U24-3"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence uses a non-defining relative clause correctly?",
+		"options": [
+			"The side door, which is locked after eight, is the only entrance for a chair.",
+			"The side door, which is locked after eight, are the only entrance for a chair.",
+			"The side door, that is locked after eight, is the only entrance for a chair.",
+			"The side door, which is locked after eight, it is the only entrance for a chair."
+		],
+		"answer": 0,
+		"why": "Two commas and no that: the clause is extra information."
+	}, {
+		"kind": "choice",
+		"q": "\"The manager, who had not measured the doorway, promised a ramp.\" What does the clause tell us?",
+		"options": [
+			"Extra information about a manager already identified.",
+			"Which of several managers promised the ramp.",
+			"That the manager measured the doorway.",
+			"That the ramp was promised by somebody else."
+		],
+		"answer": 0,
+		"why": "A non-defining clause adds information; it does not identify."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u24dialogues.ts
+var B2U24_DIALOGUES = [
+	{
+		"id": "D165",
+		"title_ar": "المدخل",
+		"title_en": "The entrance",
+		"scene_ar": "الاثنين، بهو مسرح، وشريط قياس على الأرض.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The doorway is eighty centimetres.",
+				"ar": "عرض المدخل ثمانون سنتيمترًا."
+			},
+			{
+				"who": "B",
+				"en": "The plan says ninety.",
+				"ar": "المخطط يقول تسعين."
+			},
+			{
+				"who": "A",
+				"en": "The plan is not the door, and the chair is eighty-five.",
+				"ar": "المخطط ليس الباب، والكرسي خمسة وثمانون."
+			},
+			{
+				"who": "B",
+				"en": "Then the chair does not go in through the front.",
+				"ar": "إذن الكرسي لا يدخل من المقدّمة."
+			},
+			{
+				"who": "A",
+				"en": "The chair goes in through the side door, and the side door is locked after eight.",
+				"ar": "الكرسي يدخل من الباب الجانبي، والباب الجانبي يُقفل بعد الثامنة."
+			},
+			{
+				"who": "B",
+				"en": "The side door is for deliveries.",
+				"ar": "الباب الجانبي للتوصيل."
+			},
+			{
+				"who": "A",
+				"en": "It is for deliveries and it is the only door that works.",
+				"ar": "هو للتوصيل وهو الباب الوحيد الذي يعمل."
+			},
+			{
+				"who": "B",
+				"en": "There is a ramp at the side.",
+				"ar": "هناك منحدر في الجانب."
+			},
+			{
+				"who": "A",
+				"en": "The ramp is one in eight. That is a wall for one person pushing.",
+				"ar": "الميل واحد إلى ثمانية. هذا جدار لشخص يدفع."
+			},
+			{
+				"who": "B",
+				"en": "One in eight is the regulation.",
+				"ar": "واحد إلى ثمانية هو اللائحة."
+			},
+			{
+				"who": "A",
+				"en": "One in twelve is the regulation, and one in eight is what is there.",
+				"ar": "واحد إلى اثني عشر هو اللائحة، وواحد إلى ثمانية هو الموجود."
+			},
+			{
+				"who": "B",
+				"en": "I will look at the plan again.",
+				"ar": "سأنظر في المخطط مرة أخرى."
+			},
+			{
+				"who": "A",
+				"en": "Look at the door, not the plan.",
+				"ar": "انظر إلى الباب، لا إلى المخطط."
+			},
+			{
+				"who": "B",
+				"en": "What do you want exactly?",
+				"ar": "وماذا تريدين بالضبط؟"
+			},
+			{
+				"who": "A",
+				"en": "One door that is open at eight, and a width of ninety.",
+				"ar": "باب واحد مفتوح في الثامنة، وعرض تسعين."
+			},
+			{
+				"who": "B",
+				"en": "The door can be open. The width is a builder.",
+				"ar": "يمكن أن يكون الباب مفتوحًا. أما العرض فبَنّاء."
+			},
+			{
+				"who": "A",
+				"en": "Then the door open this week and the builder this year.",
+				"ar": "إذن الباب هذا الأسبوع والبَنّاء هذا العام."
+			},
+			{
+				"who": "B",
+				"en": "That is two promises.",
+				"ar": "هذان وعدان."
+			},
+			{
+				"who": "A",
+				"en": "That is one promise in two parts, and I am writing both down.",
+				"ar": "هذا وعد واحد في جزأين، وأنا أكتب الاثنين."
+			},
+			{
+				"who": "B",
+				"en": "Write them down, and send the letter to me, not the office.",
+				"ar": "اكتبيهما، وأرسلي الرسالة إليّ، لا إلى المكتب."
+			}
+		]
+	},
+	{
+		"id": "D166",
+		"title_ar": "القاعة",
+		"title_en": "The auditorium",
+		"scene_ar": "الأربعاء، القاعة، وبروفة بثلاث مئة مقعد.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The aisle is ninety and the chair is seventy-five.",
+				"ar": "الممرّ تسعون والكرسي خمسة وسبعون."
+			},
+			{
+				"who": "B",
+				"en": "So the chair goes in.",
+				"ar": "إذن الكرسي يدخل."
+			},
+			{
+				"who": "A",
+				"en": "It goes in and it cannot turn.",
+				"ar": "يدخل ولا يستطيع أن يستدير."
+			},
+			{
+				"who": "B",
+				"en": "Where would it turn?",
+				"ar": "وأين يستدير؟"
+			},
+			{
+				"who": "A",
+				"en": "At the front, which is where the stage is a metre high.",
+				"ar": "في المقدّمة، حيث المسرح علوه متر."
+			},
+			{
+				"who": "B",
+				"en": "The stage has steps at the side.",
+				"ar": "للمسرح درجات في الجانب."
+			},
+			{
+				"who": "A",
+				"en": "Eleven stairs at the side, and no ramp.",
+				"ar": "إحدى عشرة درجة في الجانب، ولا منحدر."
+			},
+			{
+				"who": "B",
+				"en": "The audience comes to watch, not to go up.",
+				"ar": "الجمهور يأتي للمشاهدة، لا للصعود."
+			},
+			{
+				"who": "A",
+				"en": "Two of the performers use a chair.",
+				"ar": "اثنان من المؤدّين يستخدمان كرسيًا."
+			},
+			{
+				"who": "B",
+				"en": "That is not possible.",
+				"ar": "هذا غير ممكن."
+			},
+			{
+				"who": "A",
+				"en": "It is in the programme, which was printed in June.",
+				"ar": "إنه في البرنامج، وقد طُبع في يونيو."
+			},
+			{
+				"who": "B",
+				"en": "Then we move the performance to the floor.",
+				"ar": "إذن ننقل العرض إلى الأرض."
+			},
+			{
+				"who": "A",
+				"en": "You move it to the floor and the audience of three hundred cannot see.",
+				"ar": "تنقلونه إلى الأرض وجمهور الثلاث مئة لا يرى."
+			},
+			{
+				"who": "B",
+				"en": "Then a low stage with a ramp at the side.",
+				"ar": "إذن مسرح منخفض بمنحدر في الجانب."
+			},
+			{
+				"who": "A",
+				"en": "A low stage, a ramp, and the aisle cleared of the two chairs.",
+				"ar": "مسرح منخفض، ومنحدر، والممرّ خالٍ من الكرسيين."
+			},
+			{
+				"who": "B",
+				"en": "The two chairs are for the sponsors.",
+				"ar": "الكرسيان للرعاة."
+			},
+			{
+				"who": "A",
+				"en": "The sponsors can sit in row two.",
+				"ar": "يمكن للرعاة الجلوس في الصف الثاني."
+			},
+			{
+				"who": "B",
+				"en": "You are asking me to move the sponsors.",
+				"ar": "أنت تطلبين مني نقل الرعاة."
+			},
+			{
+				"who": "A",
+				"en": "I am asking you to move two chairs one row.",
+				"ar": "أطلب منك نقل كرسيين صفًّا واحدًا."
+			},
+			{
+				"who": "B",
+				"en": "Fine. And the echo?",
+				"ar": "حسنًا. والصدى؟"
+			},
+			{
+				"who": "A",
+				"en": "The echo impairs hearing for the back six rows, and the captions are on a Tuesday.",
+				"ar": "الصدى يضعف السمع في الصفوف الستة الأخيرة، والتعليق المكتوب ليلة ثلاثاء."
+			}
+		]
+	},
+	{
+		"id": "D167",
+		"title_ar": "المساعدة",
+		"title_en": "The assistance",
+		"scene_ar": "الجمعة، منضدة المساعدة، واستمارة على الإنترنت فقط.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The form for the companion ticket is online only.",
+				"ar": "استمارة تذكرة المرافق على الإنترنت فقط."
+			},
+			{
+				"who": "B",
+				"en": "It is online and it takes two minutes.",
+				"ar": "إنها على الإنترنت وتستغرق دقيقتين."
+			},
+			{
+				"who": "A",
+				"en": "The person who needs it does not use the internet.",
+				"ar": "الشخص الذي يحتاجها لا يستخدم الإنترنت."
+			},
+			{
+				"who": "B",
+				"en": "Then somebody helps them.",
+				"ar": "إذن يساعده أحد."
+			},
+			{
+				"who": "A",
+				"en": "That is the answer I get every time, and it is unhelpful.",
+				"ar": "هذا الجواب الذي أحصل عليه كل مرة، وهو غير مفيد."
+			},
+			{
+				"who": "B",
+				"en": "What would be helpful?",
+				"ar": "وما المفيد إذن؟"
+			},
+			{
+				"who": "A",
+				"en": "A paper form at this desk, which is where the person already is.",
+				"ar": "استمارة ورقية على هذه المنضدة، حيث الشخص موجود أصلًا."
+			},
+			{
+				"who": "B",
+				"en": "We do not have a printer.",
+				"ar": "ليس لدينا طابعة."
+			},
+			{
+				"who": "A",
+				"en": "The office upstairs has three.",
+				"ar": "في المكتب بالأعلى ثلاث."
+			},
+			{
+				"who": "B",
+				"en": "I will ask.",
+				"ar": "سأسأل."
+			},
+			{
+				"who": "A",
+				"en": "Ask, and while you ask, write the answer on this paper.",
+				"ar": "اسأل، وبينما تسأل، اكتب الجواب على هذه الورقة."
+			},
+			{
+				"who": "B",
+				"en": "What answer?",
+				"ar": "أيّ جواب؟"
+			},
+			{
+				"who": "A",
+				"en": "That staff will accompany a visitor from the door to the seat.",
+				"ar": "أن العاملين سيرافقون الزائر من الباب إلى المقعد."
+			},
+			{
+				"who": "B",
+				"en": "We do that already.",
+				"ar": "نفعل ذلك أصلًا."
+			},
+			{
+				"who": "A",
+				"en": "You do it, and the sign at the door does not say so.",
+				"ar": "تفعلونه، واللافتة عند الباب لا تقول ذلك."
+			},
+			{
+				"who": "B",
+				"en": "The sign is old.",
+				"ar": "اللافتة قديمة."
+			},
+			{
+				"who": "A",
+				"en": "The sign is the only thing a blind visitor can be told about, and it is wrong.",
+				"ar": "اللافتة هي الشيء الوحيد الذي يمكن إخبار الزائر الكفيف عنه، وهي خاطئة."
+			},
+			{
+				"who": "B",
+				"en": "I will have it reprinted.",
+				"ar": "سأطلب إعادة طبعها."
+			},
+			{
+				"who": "A",
+				"en": "Reprint it with three lines: the door that is open, the desk that is here, and the person who will walk with you.",
+				"ar": "أعد طبعها بثلاثة أسطر: الباب المفتوح، والمنضدة التي هنا، والشخص الذي سيمشي معك."
+			},
+			{
+				"who": "B",
+				"en": "Three lines.",
+				"ar": "ثلاثة أسطر."
+			},
+			{
+				"who": "A",
+				"en": "Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.",
+				"ar": "الإتاحة ليست منحدرًا؛ إنها منحدر مفتوح وشخص يعرف أين هو."
+			},
+			{
+				"who": "B",
+				"en": "I will send you the proof before it goes to print.",
+				"ar": "سأرسل لك المسوّدة قبل الطبع."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u24.ts
+var B2U24_AR = {
+	"B2U24-1": "كرسي متحرّك",
+	"B2U24-2": "منحدر",
+	"B2U24-3": "مدخل",
+	"B2U24-4": "درجة سلم",
+	"B2U24-5": "ميل",
+	"B2U24-6": "عرض",
+	"B2U24-7": "ضيّق",
+	"B2U24-8": "واسع",
+	"B2U24-9": "يوسّع",
+	"B2U24-10": "ممرّ",
+	"B2U24-11": "مسرح",
+	"B2U24-12": "جمهور",
+	"B2U24-13": "حشد",
+	"B2U24-14": "عتبة ودرجة",
+	"B2U24-15": "يساعد",
+	"B2U24-16": "مساعد",
+	"B2U24-17": "مفيد",
+	"B2U24-18": "غير مفيد",
+	"B2U24-19": "عاجز عن التصرّف",
+	"B2U24-20": "دعم",
+	"B2U24-21": "داعم",
+	"B2U24-22": "من ذوي الإعاقة",
+	"B2U24-23": "كفيف",
+	"B2U24-24": "أصمّ",
+	"B2U24-25": "العمى",
+	"B2U24-26": "قوّة البصر",
+	"B2U24-27": "يضعف",
+	"B2U24-28": "تعليق مكتوب",
+	"B2U24-29": "ترجمة مكتوبة",
+	"B2U24-30": "مسنّ",
+	"B2U24-31": "مرافق",
+	"B2U24-32": "يرافق",
+	"B2U24-33": "إتاحة",
+	"B2U24-34": "يتدخّل",
+	"B2U24-35": "يدعم ويسند"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -61038,7 +62010,8 @@ var UNITS = [
 	B2U20,
 	B2U21,
 	B2U22,
-	B2U23
+	B2U23,
+	B2U24
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -61077,7 +62050,8 @@ var AR_FILES = {
 	B2U20: B2U20_AR,
 	B2U21: B2U21_AR,
 	B2U22: B2U22_AR,
-	B2U23: B2U23_AR
+	B2U23: B2U23_AR,
+	B2U24: B2U24_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -61127,7 +62101,8 @@ var D = {
 		B2U20_UNIT,
 		B2U21_UNIT,
 		B2U22_UNIT,
-		B2U23_UNIT
+		B2U23_UNIT,
+		B2U24_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -61170,7 +62145,8 @@ var D = {
 		...B2U20_GRAMMAR,
 		...B2U21_GRAMMAR,
 		...B2U22_GRAMMAR,
-		...B2U23_GRAMMAR
+		...B2U23_GRAMMAR,
+		...B2U24_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -61213,7 +62189,8 @@ var D = {
 		...B2U20_DIALOGUES,
 		...B2U21_DIALOGUES,
 		...B2U22_DIALOGUES,
-		...B2U23_DIALOGUES
+		...B2U23_DIALOGUES,
+		...B2U24_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -61256,7 +62233,8 @@ var D = {
 		...B2U20_PATTERNS,
 		...B2U21_PATTERNS,
 		...B2U22_PATTERNS,
-		...B2U23_PATTERNS
+		...B2U23_PATTERNS,
+		...B2U24_PATTERNS
 	]
 };
 // src/ar.ts
@@ -67179,6 +68157,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"That is a fair request.\""
 		}
+	],
+	D165: [
+		{
+			q: "In Listening 1, what does Nadia ask for this week and this year?",
+			options: [
+				"The door open this week and the builder this year.",
+				"The ramp this week and the door this year.",
+				"A new plan this week and a builder this year.",
+				"A sign this week and a ramp this year."
+			],
+			answer: 0,
+			why: "\"Then the door open this week and the builder this year.\""
+		},
+		{
+			q: "Why does Nadia tell the manager to look at the door rather than the plan?",
+			options: [
+				"The plan says ninety and the door measures eighty.",
+				"The plan is out of date.",
+				"The door has been replaced.",
+				"The plan belongs to another building."
+			],
+			answer: 0,
+			why: "\"The plan is not the door.\""
+		},
+		{
+			q: "What does Nadia say the one-in-eight slope is like?",
+			options: [
+				"A wall for one person pushing.",
+				"A ramp for two people.",
+				"A regulation slope.",
+				"A stair with a handrail."
+			],
+			answer: 0,
+			why: "\"That is a wall for one person pushing.\""
+		}
+	],
+	D166: [
+		{
+			q: "In Listening 2, why does the aisle have to be cleared?",
+			options: [
+				"Two chairs for the sponsors are standing in it.",
+				"The aisle is too narrow for the seats.",
+				"The performers need it for the stage.",
+				"The audience walks through it at the interval."
+			],
+			answer: 0,
+			why: "\"the aisle cleared of the two chairs\" and \"The sponsors can sit in row two.\""
+		},
+		{
+			q: "What does Nadia say about the performers?",
+			options: [
+				"Two of them use a chair.",
+				"They need a higher stage.",
+				"They cannot hear the echo.",
+				"They asked for more lighting."
+			],
+			answer: 0,
+			why: "\"Two of the performers use a chair.\""
+		},
+		{
+			q: "What does the echo do?",
+			options: [
+				"It impairs hearing for the back six rows.",
+				"It makes the stage too loud.",
+				"It stops the captions working.",
+				"It empties the balcony."
+			],
+			answer: 0,
+			why: "\"The echo impairs hearing for the back six rows.\""
+		}
+	],
+	D167: [
+		{
+			q: "In Listening 3, what does Nadia ask to be written on the new sign?",
+			options: [
+				"The door that is open, the desk that is here, and the person who will walk with you.",
+				"The opening hours and the ticket price.",
+				"The regulation on ramp slopes.",
+				"The name of the manager."
+			],
+			answer: 0,
+			why: "\"the door that is open, the desk that is here, and the person who will walk with you.\""
+		},
+		{
+			q: "Why is the online-only form a problem?",
+			options: [
+				"The person who needs it does not use the internet.",
+				"The website is broken.",
+				"The form is in the wrong language.",
+				"The form asks for too much."
+			],
+			answer: 0,
+			why: "\"The person who needs it does not use the internet.\""
+		},
+		{
+			q: "What does Nadia say accessibility is?",
+			options: [
+				"A ramp that is open and a person who knows where it is.",
+				"A ramp of the right slope.",
+				"A sign at the door.",
+				"A form at the desk."
+			],
+			answer: 0,
+			why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -67754,6 +68837,18 @@ var LISTEN_ROLES = {
 		a: "هنا",
 		b: "المدير"
 	},
+	D165: {
+		a: "نادية",
+		b: "المدير"
+	},
+	D166: {
+		a: "نادية",
+		b: "المدير"
+	},
+	D167: {
+		a: "نادية",
+		b: "الموظّف"
+	},
 	D123: {
 		a: "سلمى",
 		b: "يوسف"
@@ -67922,6 +69017,9 @@ var DLG_AUDIO = {
 	D162: "/assets/D162-CHlFsofV.mp3",
 	D163: "/assets/D163-Bnwz1F_B.mp3",
 	D164: "/assets/D164-LnKtWfhr.mp3",
+	D165: "/assets/D165-B1fgXM18.mp3",
+	D166: "/assets/D166-B10q-Xt3.mp3",
+	D167: "/assets/D167-kckqXWpu.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -72229,6 +73327,181 @@ var B2U23_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u24exam.ts
+var B2U24_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "A wheelchair needs ninety centimetres, and the ___ has eighty.",
+		"options": [
+			"doorway",
+			"aisle",
+			"slope",
+			"stage"
+		],
+		"answer": 0,
+		"why": "The doorway is the frame you pass through, and how wide it is."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is at the side door, and the side door is locked after eight.",
+		"options": [
+			"ramp",
+			"stair",
+			"crowd",
+			"width"
+		],
+		"answer": 0,
+		"why": "A ramp is the slope that replaces a step."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is written on the plan and the plan is not the door.",
+		"options": [
+			"width",
+			"slope",
+			"audience",
+			"support"
+		],
+		"answer": 0,
+		"why": "The width is how wide it is, measured."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The answer was ___: they said the ramp exists and did not say it is locked.",
+		"options": [
+			"unhelpful",
+			"supportive",
+			"helpful",
+			"helpless"
+		],
+		"answer": 0,
+		"why": "Unhelpful means it gives no help, and the answer here gives none."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The echo ___ hearing for everyone in the back six rows.",
+		"options": [
+			"impairs",
+			"assists",
+			"widens",
+			"backs up"
+		],
+		"answer": 0,
+		"why": "To impair is to weaken a sense or a function."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ are for the language and captions are for the sound.",
+		"options": [
+			"Subtitles",
+			"Stairs",
+			"Companions",
+			"Aisles"
+		],
+		"answer": 0,
+		"why": "Subtitles are for the language and captions are for the sound."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The photographs ___ every sentence in the letter.",
+		"options": [
+			"back up",
+			"step in",
+			"go in",
+			"widen"
+		],
+		"answer": 0,
+		"why": "To back up is to support a claim or a person."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses a non-defining relative clause correctly?",
+		"options": [
+			"The side door, which is locked after eight, is the only entrance for a chair.",
+			"The side door, which is locked after eight, are the only entrance for a chair.",
+			"The side door, that is locked after eight, is the only entrance for a chair.",
+			"The side door, which is locked after eight, it is the only entrance for a chair."
+		],
+		"answer": 0,
+		"why": "Two commas and no that: the clause is extra information."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“The manager, who had not measured the doorway, promised a ramp.” What does the clause tell us?",
+		"options": [
+			"Extra information about a manager already identified.",
+			"Which of several managers promised the ramp.",
+			"That the manager measured the doorway.",
+			"That the ramp was promised by somebody else."
+		],
+		"answer": 0,
+		"why": "A non-defining clause adds information; it does not identify."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **go in** correctly?",
+		"options": [
+			"The chair goes in through the side door.",
+			"The chair goes in the side door the side door is locked.",
+			"They went in the hall the chairs.",
+			"The chair goes in to the side door through."
+		],
+		"answer": 0,
+		"why": "Go in takes through for the way in, and no double object."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what does Nadia ask for this week and this year?",
+		"options": [
+			"The door open this week and the builder this year.",
+			"The ramp this week and the door this year.",
+			"A new plan this week and a builder this year.",
+			"A sign this week and a ramp this year."
+		],
+		"answer": 0,
+		"why": "\"Then the door open this week and the builder this year.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, why does the aisle have to be cleared?",
+		"options": [
+			"Two chairs for the sponsors are standing in it.",
+			"The aisle is too narrow for the seats.",
+			"The performers need it for the stage.",
+			"The audience walks through it at the interval."
+		],
+		"answer": 0,
+		"why": "\"the aisle cleared of the two chairs\" and \"The sponsors can sit in row two.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does Nadia ask to be written on the new sign?",
+		"options": [
+			"The door that is open, the desk that is here, and the person who will walk with you.",
+			"The opening hours and the ticket price.",
+			"The regulation on ramp slopes.",
+			"The name of the manager."
+		],
+		"answer": 0,
+		"why": "\"the door that is open, the desk that is here, and the person who will walk with you.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -72279,7 +73552,8 @@ var UNIT_DIALOGUE = {
 	B2U20: "D153",
 	B2U21: "D156",
 	B2U22: "D159",
-	B2U23: "D162"
+	B2U23: "D162",
+	B2U24: "D165"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -72543,6 +73817,11 @@ var UNIT_TEXTS = {
 		"D162",
 		"D163",
 		"D164"
+	],
+	B2U24: [
+		"D165",
+		"D166",
+		"D167"
 	]
 };
 // src/UnitExam.tsx
@@ -72594,6 +73873,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U24") return B2U24_EXAM.map(resolveStored);
 	if (unitId === "B2U23") return B2U23_EXAM.map(resolveStored);
 	if (unitId === "B2U22") return B2U22_EXAM.map(resolveStored);
 	if (unitId === "B2U21") return B2U21_EXAM.map(resolveStored);

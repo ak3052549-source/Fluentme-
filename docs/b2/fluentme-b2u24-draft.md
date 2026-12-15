@@ -198,9 +198,9 @@ Answer key is for review, not shown during the exam. The listening items refer t
 
 8. Which sentence uses a non-defining relative clause correctly?
    A. The side door, which is locked after eight, is the only entrance for a chair.
-   B. The side door which is locked after eight is the only entrance for a chair.
+   B. The side door, which is locked after eight, are the only entrance for a chair.
    C. The side door, that is locked after eight, is the only entrance for a chair.
-   D. The side door, which is locked after eight is the only entrance for a chair.
+   D. The side door, which is locked after eight, it is the only entrance for a chair.
 
 9. “The manager, who had not measured the doorway, promised a ramp.” What does the clause tell us?
    A. Extra information about a manager already identified.

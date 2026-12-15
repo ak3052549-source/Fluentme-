@@ -98,9 +98,9 @@ export const B2U24_EXAM = [
         "prompt": "Which sentence uses a non-defining relative clause correctly?",
         "options": [
             "The side door, which is locked after eight, is the only entrance for a chair.",
-            "The side door which is locked after eight is the only entrance for a chair.",
+            "The side door, which is locked after eight, are the only entrance for a chair.",
             "The side door, that is locked after eight, is the only entrance for a chair.",
-            "The side door, which is locked after eight is the only entrance for a chair."
+            "The side door, which is locked after eight, it is the only entrance for a chair."
         ],
         "answer": 0,
         "why": "Two commas and no that: the clause is extra information."
