@@ -1,0 +1,34 @@
+n	headword	pos	cefrj_level	status	note
+1	fault	noun	A2	candidate	
+2	malfunction	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
+3	glitch	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+4	freeze	verb	A2	candidate	
+5	crash	verb	B1	candidate	
+6	reboot	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
+7	restart	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
+8	reset	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
+9	firmware	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+10	socket	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+11	plug	noun	B1	candidate	
+12	fuse	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+13	charger	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+14	sensor	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+15	blockage	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+16	clog	verb	B2	candidate	
+17	wrench	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+18	screwdriver	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+19	technician	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+20	diagnose	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
+21	intermittent	adjective	not in CEFR-J (needs the B2 First cross-check)	candidate	
+22	overload	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
+23	voltage	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+24	worn	adjective	B1	candidate	
+25	jam	verb	A2	candidate	
+26	stuck	adjective	B1	candidate	
+27	respond	verb	B1	candidate	
+28	unplug	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
+29	reinstall	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
+30	appliance	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+31	boiler	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+32	thermostat	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
+33	corroded	adjective	not in CEFR-J (needs the B2 First cross-check)	candidate	
