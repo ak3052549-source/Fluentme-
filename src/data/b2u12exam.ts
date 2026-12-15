@@ -1,0 +1,176 @@
+// The 13-item unit exam for B2U12: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// Every vocabulary item asks the sense its own card teaches.
+export const B2U12_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Our ___ is the same every month, but the bills are not.",
+        "options": [
+            "debit",
+            "income",
+            "deficit",
+            "loan"
+        ],
+        "answer": 1,
+        "why": "Income is the money that comes in each month, and the bills are not."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Keep a ___ of one month's expenses before you invest anything.",
+        "options": [
+            "pot",
+            "wage",
+            "cushion",
+            "rise"
+        ],
+        "answer": 2,
+        "why": "A cushion is money kept so that a shock does not hurt."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "We ___ the food budget in Ramadan and spend it on visits.",
+        "options": [
+            "reduce",
+            "repay",
+            "owe",
+            "invest"
+        ],
+        "answer": 0,
+        "why": "Reduce means make something smaller."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Every ___ on the statement is small, and together they are the problem.",
+        "options": [
+            "allowance",
+            "pension",
+            "fund",
+            "debit"
+        ],
+        "answer": 3,
+        "why": "A debit is money taken out of an account."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Leaving the water running is ___, and the bill shows it.",
+        "options": [
+            "economical",
+            "wasteful",
+            "monthly",
+            "annual"
+        ],
+        "answer": 1,
+        "why": "Wasteful means using more than is needed."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "They ___ a bill on the phone and paid it in three parts.",
+        "options": [
+            "ran up",
+            "set aside",
+            "factored in",
+            "went down"
+        ],
+        "answer": 0,
+        "why": "Ran up means let a bill or a debt grow; here it is the phone bill."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence is correct?",
+        "options": [
+            "More we cook at home, less the food bill is.",
+            "The more we cook at home, the food bill is less.",
+            "The more we cook at home, the less the food bill is.",
+            "The more we cook at home, the less is the food bill cost."
+        ],
+        "answer": 2,
+        "why": "Both halves start with the: the more we cook at home, the less the food bill is."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "“The less time you take, the less interest you pay.” What does this mean?",
+        "options": [
+            "You pay less interest if you take more time.",
+            "Time and interest are not connected.",
+            "You pay no interest at all.",
+            "Taking less time means paying less interest."
+        ],
+        "answer": 3,
+        "why": "Taking less time means paying less interest, because the first half is the condition."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "The electricity bill was four hundred last month and three hundred and sixty now. What do you say?",
+        "options": [
+            "The bill went down by forty pounds.",
+            "We went down the bill by forty pounds.",
+            "The bill was went down by forty pounds.",
+            "We went the bill down by forty pounds."
+        ],
+        "answer": 0,
+        "why": "The bill went down by forty pounds: go down takes no object."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **go down** correctly?",
+        "options": [
+            "We go down the prices in the last week.",
+            "Prices go down in the last week of the month.",
+            "The prices are gone down in the last week.",
+            "Prices go down them in the last week."
+        ],
+        "answer": 1,
+        "why": "Prices go down in the last week of the month; go down takes no object."
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, why is the amount left smaller than last month?",
+        "options": [
+            "They spent more on food.",
+            "The salary came late.",
+            "The electricity bill went up.",
+            "The rent was raised."
+        ],
+        "answer": 2,
+        "why": "\"Less because the electricity went up, not because we spent more.\"",
+        "audioId": "D129"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, why does Tarek owe six hundred on the card?",
+        "options": [
+            "Two charges came after he paid the amount he saw.",
+            "He forgot to pay the card at all.",
+            "The bank charged him twice for the loan.",
+            "He used the card abroad."
+        ],
+        "answer": 0,
+        "why": "\"You paid the amount you saw, and two charges came after it.\"",
+        "audioId": "D130"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, what does the adviser ask Nadia to do first?",
+        "options": [
+            "Open the account and pay five hundred.",
+            "Close the pot at home.",
+            "Bring her sister to the bank.",
+            "Keep every receipt for one month."
+        ],
+        "answer": 3,
+        "why": "\"Then the first step is not saving, it is seeing. Keep every receipt for one month.\"",
+        "audioId": "D131"
+    }
+];

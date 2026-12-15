@@ -186,7 +186,7 @@ def check_listen_audio(ids):
             fail('%s: no timing in listenAudio.ts' % d)
 
 
-def check_exam(n, ids):
+def check_exam(n, ids, seen_prompts, seen_whys):
     file = DATA / ('b2u%dexam.ts' % n)
     if not file.exists():
         return
@@ -202,11 +202,23 @@ def check_exam(n, ids):
         if not 0 <= item['answer'] < 4:
             fail('B2U%d exam %d: answer out of range' % (n, i))
             continue
-        right = opts[item['answer']].lower()
-        why = (item.get('why') or '').lower()
-        if not any(w in right or w in why for w in words(why) if len(w) >= 5):
-            fail('B2U%d exam %d: the explanation %r says nothing about the answer %r'
-                 % (n, i, item.get('why'), opts[item['answer']]))
+        # Identity, not pedagogy: a copied exam repeats another unit's prompt or
+        # its explanation word for word. What the explanation says is the
+        # author's business; that it is this unit's is not.
+        prompt = (item.get('prompt') or '').strip()
+        why = (item.get('why') or '').strip()
+        if not why:
+            fail('B2U%d exam %d: no explanation' % (n, i))
+        for seen_kind, value, table in (('prompt', prompt, seen_prompts),
+                                        ('why', why, seen_whys)):
+            # "Which sentence is correct?" is a stem any unit may use; a longer
+            # prompt repeating across units is a copied item.
+            if seen_kind == 'prompt' and len(prompt.split()) < 6:
+                continue
+            if value in table:
+                fail('B2U%d exam %d: its %s is the same as %s'
+                     % (n, i, seen_kind, table[value]))
+            table[value] = 'B2U%d exam %d' % (n, i)
         if item['kind'] == 'listen':
             want = ids[i - 11] if 0 <= i - 11 < len(ids) else None
             if item.get('audioId') != want:
@@ -261,11 +273,12 @@ def main():
     pm_texts = {k: re.findall(r"'(D\d+)'", v) for k, v in
                 re.findall(r"(\w+): \[([^\]]*)\]", pm[pm.index('UNIT_TEXTS'):])}
     seen_ar, seen_en, all_ids = {}, {}, []
+    seen_prompts, seen_whys = {}, {}
     check_unit_names(units, seen_ar, seen_en)
     for n in units:
         ids = check_dialogues(n, pm_dialogue, pm_texts)
         all_ids.extend(ids)
-        check_exam(n, ids)
+        check_exam(n, ids, seen_prompts, seen_whys)
     check_listen_audio(all_ids)
     check_drill(units)
     check_index(units)

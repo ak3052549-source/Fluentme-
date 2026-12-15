@@ -24,6 +24,7 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
    - ar: نستثمر الفائض في مدرسة الأطفال، لا في الشقة.
 
 ### Section 2 | نقيس الشهر
+
 10. **amount** (noun) | how much of something there is | مبلغ | The amount left on the twenty-fifth decides the rest of the month.
    - ar: المبلغ المتبقي في الخامس والعشرين يحدّد بقية الشهر.
 11. **increase** (noun) | a rise in size, number or price | زيادة | The increase in the electricity bill was forty pounds.
@@ -36,38 +37,43 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
    - ar: إجمالينا الشهري مكتوب في الصفحة الأخيرة من الدفتر.
 15. **annual** (adjective) | happening once a year | سنوي | The annual insurance payment is the one that hurts.
    - ar: دفعة التأمين السنوية هي التي تُوجع.
+
+### Section 3 | نضبط الإنفاق
+
 16. **household** (noun) | all the people who live in one home | أُسرة المنزل | A household of five uses more water than the meter expects.
    - ar: أُسرة من خمسة أفراد تستهلك ماءً أكثر مما يتوقّعه العدّاد.
 17. **budget** (adjective) | cheap enough for a fixed plan | اقتصادي | We booked a budget hotel and put the difference into the tickets.
    - ar: حجزنا فندقًا اقتصاديًا ووضعنا الفرق في التذاكر.
 18. **deficit** (noun) | the amount by which spending is more than income | عجز | The deficit this month is small, but it is the third in a row.
    - ar: العجز هذا الشهر صغير، لكنه الثالث على التوالي.
+19. **economy** (noun) | careful use of money so that nothing is wasted | اقتصاد | The economy of cooking at home is not only about money.
+   - ar: اقتصاد الطبخ في البيت ليس في المال وحده.
+20. **finance** (noun) | the management of money | إدارة المال | He studies finance and keeps his own accounts in a notebook.
+   - ar: يدرس إدارة المال ويحتفظ بحساباته في دفتر.
+21. **economical** (adjective) | using little money or fuel for what it does | موفّر | A small economical car costs less than the bus every month.
+   - ar: سيارة صغيرة موفّرة تكلّف شهريًا أقل من المواصلات.
+22. **wasteful** (adjective) | using more than is needed | مُسرِف | Leaving the water running is wasteful, and the bill shows it.
+   - ar: ترك الماء جاريًا إسراف، والفاتورة تُظهر ذلك.
 
-### Section 3 | ما علينا
-19. **mortgage** (noun) | a loan taken to buy a home | قرض عقاري | The mortgage takes a third of their income for twenty years.
+### Section 4 | ما علينا
+
+23. **mortgage** (noun) | a loan taken to buy a home | قرض عقاري | The mortgage takes a third of their income for twenty years.
    - ar: القرض العقاري يأخذ ثلث دخلهما لمدة عشرين سنة.
-20. **loan** (noun) | money borrowed and paid back over time | قرض | We took a small loan for the car and paid it in a year.
+24. **loan** (noun) | money borrowed and paid back over time | قرض | We took a small loan for the car and paid it in a year.
    - ar: أخذنا قرضًا صغيرًا للسيارة وسدّدناه في سنة.
-21. **debt** (noun) | money that you owe | دَين | The debt is not large, but the interest makes it grow.
+25. **debt** (noun) | money that you owe | دَين | The debt is not large, but the interest makes it grow.
    - ar: الدَّين ليس كبيرًا، لكن الفائدة تجعله يكبر.
-22. **owe** (verb) | have to pay money to someone | يدين بـ | I owe the pharmacy sixty pounds until Thursday.
+26. **owe** (verb) | have to pay money to someone | يدين بـ | I owe the pharmacy sixty pounds until Thursday.
    - ar: عليّ للصيدلية ستون جنيهًا حتى الخميس.
-23. **repay** (verb) | pay money back | يسدّد | We repay the loan on the first of the month, before anything else.
+27. **repay** (verb) | pay money back | يسدّد | We repay the loan on the first of the month, before anything else.
    - ar: نسدّد القرض في أول الشهر، قبل أي شيء آخر.
-24. **debit** (noun) | money taken out of an account | خصم من الحساب | Every debit on the statement is small, and together they are the problem.
+28. **debit** (noun) | money taken out of an account | خصم من الحساب | Every debit on the statement is small, and together they are the problem.
    - ar: كل خصم في الكشف صغير، ومجموعها هو المشكلة.
-25. **financial** (adjective) | connected with money | مالي | The financial year here ends in June, not December.
+29. **financial** (adjective) | connected with money | مالي | The financial year here ends in June, not December.
    - ar: السنة المالية هنا تنتهي في يونيو، لا في ديسمبر.
 
-### Section 4 | كيف نصرف
-26. **economy** (noun) | careful use of money so that nothing is wasted | اقتصاد | The economy of cooking at home is not only about money.
-   - ar: اقتصاد الطبخ في البيت ليس في المال وحده.
-27. **finance** (noun) | the management of money | إدارة المال | He studies finance and keeps his own accounts in a notebook.
-   - ar: يدرس إدارة المال ويحتفظ بحساباته في دفتر.
-28. **economical** (adjective) | using little money or fuel for what it does | موفّر | A small economical car costs less than the bus every month.
-   - ar: سيارة صغيرة موفّرة تكلّف شهريًا أقل من المواصلات.
-29. **wasteful** (adjective) | using more than is needed | مُسرِف | Leaving the water running is wasteful, and the bill shows it.
-   - ar: ترك الماء جاريًا إسراف، والفاتورة تُظهر ذلك.
+### Section 5 | نختار ما نبقيه
+
 30. **luxury** (noun) | something pleasant that you do not need | رفاهية | The weekly taxi is the one luxury we kept.
    - ar: التاكسي الأسبوعي هو الرفاهية الوحيدة التي أبقيناها.
 31. **stingy** (adjective) | unwilling to spend money | بخيل | He is not stingy; he is paying a loan and he says so.
@@ -84,7 +90,6 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
    - ar: راكموا فاتورة على الهاتف وسدّدوها على ثلاث دفعات.
 36. **set aside** (phrasal verb) | **Sense:** keep money for a purpose | يعزل جانبًا | Set aside the rent on the first day, and the rest is easier.
    - ar: اعزل الإيجار جانبًا في اليوم الأول، والباقي يصبح أسهل.
-
 ### Two pattern boxes
 
 **Box 1 | go down** | ينخفض
@@ -95,15 +100,15 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 - wrong: The bill was went down last month. | go down فعل لازم، ولا يُبنى للمجهول.
 
 **Box 2 | the more … the less** | كلما … كلما قلّ
-- The more you track, the less you spend at the end of the month. | كلما تتبّعت أكثر، قلّ ما تصرفه في نهاية الشهر.
-- The more we cook at home, the less the food bill is. | كلما طبخنا في البيت أكثر، قلّت فاتورة الطعام.
-- The less time you take, the less interest you pay. | كلما أخذت وقتًا أقل، دفعت فائدة أقل.
+- The more you set aside on the first day, the less the deficit is at the end. | كلما عزلت في اليوم الأول أكثر، قلّ العجز في النهاية.
+- The more we cook at home, the less the monthly total is. | كلما طبخنا في البيت أكثر، قلّ الإجمالي الشهري.
+- The less you owe on the card, the less interest you pay. | كلما قلّ ما عليك على البطاقة، قلّت الفائدة التي تدفعها.
 
 ### One grammar point | the more … the less
 **Rule:** نستخدم the more … the less لربط زيادة شيء بنقصان شيء آخر، بمعنى «كلما … كلما قلّ». كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة، والجزء الأول هو الشرط والثاني هو النتيجة، ولا نستخدم if معها.
-- The more you track, the less you spend at the end of the month. | كلما تتبّعت أكثر، قلّ ما تصرفه في نهاية الشهر.
-- The more we cook at home, the less the food bill is. | كلما طبخنا في البيت أكثر، قلّت فاتورة الطعام.
-- The less time you take, the less interest you pay. | كلما أخذت وقتًا أقل، دفعت فائدة أقل.
+- The more you set aside on the first day, the less the deficit is at the end. | كلما عزلت في اليوم الأول أكثر، قلّ العجز في النهاية.
+- The more we cook at home, the less the monthly total is. | كلما طبخنا في البيت أكثر، قلّ الإجمالي الشهري.
+- The less you owe on the card, the less interest you pay. | كلما قلّ ما عليك على البطاقة، قلّت الفائدة التي تدفعها.
 
 ### Listening 1 | الميزانية (20 turns)
 _On the first of the month, Mona and Tarek sit at the kitchen table with the salary and a notebook._

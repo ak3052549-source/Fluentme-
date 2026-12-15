@@ -1387,6 +1387,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What was the bigger difficulty?", options: ["the money", "the rent", "the road", "the brother"], answer: 0, why: "\"The rent was the smaller difficulty.\"" },
         { q: "What does he intend to do?", options: ["pay the debt and start smaller", "open on the corner", "sell the garage", "borrow from the bank"], answer: 0, why: "\"To pay the debt and start again smaller.\"" },
     ],
+    D129: [
+        { q: "In Listening 1, what is already set aside before the two start dividing the money?", options: ["The rent.", "The school fees.", "The taxi money.", "The water bill."], answer: 0, why: "\"The rent is set aside already. It left the account this morning.\"" },
+        { q: "Why is the amount left smaller than last month?", options: ["The electricity bill went up.", "They spent more on food.", "The salary came late.", "The rent was raised."], answer: 0, why: "\"Less because the electricity went up, not because we spent more.\"" },
+        { q: "What does Tarek say about the weekly taxi?", options: ["Keep it, because a month with no luxury is a month people give up on.", "Cut it, because it costs three hundred.", "Replace it with two bus trips.", "Keep it only in winter."], answer: 0, why: "\"Keep it. A month with no luxury is a month people give up on.\"" },
+    ],
+    D130: [
+        { q: "What does the clerk say Tarek still owes on the car loan?", options: ["Eleven thousand.", "Six hundred.", "Fifty pounds.", "Four thousand two hundred."], answer: 0, why: "\"The balance is eleven thousand, and the next payment is on the first.\"" },
+        { q: "Why does the card show a debit of six hundred?", options: ["Two charges came after he paid the amount he saw.", "He never paid the card at all.", "The bank charged him twice for the loan.", "He used the card abroad."], answer: 0, why: "\"You paid the amount you saw, and two charges came after it.\"" },
+        { q: "What does Tarek ask the clerk to do with the card?", options: ["Stop it until he sees the statement.", "Raise its limit.", "Move it to another account.", "Pay the fee for him."], answer: 0, why: "\"Send it. And stop the card until I see the statement.\"" },
+    ],
+    D131: [
+        { q: "What does the adviser ask Nadia to do first?", options: ["Keep every receipt for one month.", "Open the account with five hundred.", "Close the pot at home.", "Bring her sister to the bank."], answer: 0, why: "\"Then the first step is not saving, it is seeing. Keep every receipt for one month.\"" },
+        { q: "How much does the adviser suggest she set aside each month?", options: ["Five hundred.", "Two hundred.", "One thousand.", "Eleven thousand."], answer: 0, why: "\"Five hundred a month, and the fund stays closed for the first year.\"" },
+        { q: "What does the adviser say about the pot at home?", options: ["It does not grow and it is easy to open.", "It is safer than a bank.", "It is the best place for savings.", "It grows faster than an account."], answer: 0, why: "\"A pot at home is a start, but it does not grow, and it is easy to open.\"" },
+    ],
 };
 
 export const LISTEN_ROLES: Record<string, { a: string; b: string; c?: string; r?: string; d?: string }> = {
