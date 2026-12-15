@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+# The content checks that must pass before a commit.
+#
+# Every test in tests/ used to run only when someone remembered to run it, and
+# two of them were failing on a unit that had already shipped: a duplicate gloss
+# and five Arabic examples that did not use the word they glossed. So the cheap
+# ones run here, from scripts/precommit.sh, on every commit.
+#
+# The build-heavy ones stay out of the hook and belong in a slower path:
+# exam_count_test (about 27s, builds 200 exams) and pattern_pool_test (about 20s).
+# Everything below costs about nine seconds together.
+set -u
+cd "$(dirname "$0")/.." || exit 1
+
+fail() { printf 'check_content: %s\n' "$1" >&2; exit 1; }
+
+for t in \
+    id_test \
+    bank_test \
+    gloss_unique_test \
+    example_person_test \
+    optpos_test \
+    exercise_kind_test \
+    two_correct_test \
+    returning_test \
+    reading_test \
+    appendix_test \
+    num_test \
+    word_audio_test \
+    dialogue_parity_test \
+    listen_quote_test \
+    b2u1_pilot_test
+do
+    python3 "tests/$t.py" >"/tmp/content-$t.log" 2>&1 || {
+        tail -20 "/tmp/content-$t.log" >&2
+        fail "tests/$t.py failed"
+    }
+    printf 'check_content: %-20s ok\n' "$t"
+done
+
+printf 'check_content: all content checks passed\n'

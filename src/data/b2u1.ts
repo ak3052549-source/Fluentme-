@@ -43,7 +43,7 @@ export const B2U1 = [
         "pos": "فعل",
         "sense": "decide what a message or sign means",
         "ex_en": "How should I interpret the note next to my name?",
-        "ex_ar": "كيف أفهم الملاحظة بجوار اسمي؟",
+        "ex_ar": "كيف أفسّر الملاحظة بجوار اسمي؟",
         "section": "B2U1S1",
         "src": "open-profile-selection"
     },
@@ -79,7 +79,7 @@ export const B2U1 = [
         "pos": "اسم",
         "sense": "a question asking for information or an explanation",
         "ex_en": "I have a query about the charge on my bill.",
-        "ex_ar": "لدي استفسار عن هذه الرسوم في فاتورتي.",
+        "ex_ar": "لدي استعلام عن هذه الرسوم في فاتورتي.",
         "section": "B2U1S1",
         "src": "open-profile-selection"
     },
@@ -175,7 +175,7 @@ export const B2U1 = [
         "pos": "فعل",
         "sense": "look into what happened to find the facts",
         "ex_en": "Could you investigate why my payment appears twice?",
-        "ex_ar": "هل يمكنك التحقّق من سبب ظهور دفعتي مرتين؟",
+        "ex_ar": "هل يمكنك أن تتحرّى سبب ظهور دفعتي مرتين؟",
         "section": "B2U1S3",
         "src": "open-profile-selection"
     },
@@ -223,7 +223,7 @@ export const B2U1 = [
         "pos": "اسم",
         "sense": "what matters most or needs attention first",
         "ex_en": "My priority is to get home before the last bus leaves.",
-        "ex_ar": "أولويتي أن أصل إلى المنزل قبل مغادرة الحافلة الأخيرة.",
+        "ex_ar": "الأولوية أن أصل إلى المنزل قبل مغادرة الحافلة الأخيرة.",
         "section": "B2U1S3",
         "src": "open-profile-selection"
     },
@@ -391,7 +391,7 @@ export const B2U1 = [
         "pos": "فعل مركب",
         "sense": "understand what happened by thinking or checking",
         "ex_en": "I can't figure out why the two receipts show different amounts.",
-        "ex_ar": "لا أستطيع معرفة سبب اختلاف المبلغ في الإيصالين.",
+        "ex_ar": "لا أستطيع أن أفهم بعد التفكير سبب اختلاف المبلغ في الإيصالين.",
         "section": "B2U1S5",
         "src": "open-corpus-selection"
     },
