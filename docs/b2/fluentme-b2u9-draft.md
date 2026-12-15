@@ -85,6 +85,26 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 35. **step down** (phrasal verb) | **Sense:** leave a senior job, usually without retiring | يتنازل عن منصبه | She steps down in June but stays as an adviser.
    - ar: تتنازل عن منصبها في يونيو لكنها تبقى مستشارة.
 
+### Two pattern boxes
+
+**Box 1 | call in** | نتّصل بالمكتب لنبلّغ بشيء
+- Call in before eight if you cannot come. | اتصل قبل الثامنة إن لم تستطع الحضور.
+- She called in sick on the morning of the handover. | اتصلت لتقول إنها مريضة صباح يوم التسليم.
+- Call in the figures before the meeting starts. | أبلغ الأرقام هاتفيًّا قبل أن يبدأ الاجتماع.
+- wrong: Call in to the office for say you are late. | بعد to يأتي المصدر بلا for: call in to say you are late.
+- wrong: I called in sickly this morning. | الصواب called in sick، وهي عبارة ثابتة.
+
+**Box 2 | be to + المصدر** | تعليمات وترتيبات رسمية
+- You are to hand over the keys before you leave. | عليك أن تسلّم المفاتيح قبل أن تغادر.
+- Staff are not to change the rota without approval. | ليس للموظفين أن يغيّروا الجدول بلا موافقة.
+- The trainee is to shadow the deputy for two weeks. | على المتدرّب أن يتابع عمل النائب أسبوعين.
+
+### One grammar point | be to + المصدر
+**Rule:** نستخدم be to + المصدر للحديث عن تعليمات أو ترتيبات رسمية، بمعنى «عليه أن» أو «من المقرّر أن»، وغالبًا في التعليمات المكتوبة والإعلانات الرسمية، والنفي يكون be not to + المصدر.
+- You are to hand over the keys before you leave. | عليك أن تسلّم المفاتيح قبل أن تغادر.
+- Staff are not to change the rota without approval. | ليس للموظفين أن يغيّروا الجدول بلا موافقة.
+- The trainee is to shadow the deputy for two weeks. | على المتدرّب أن يتابع عمل النائب أسبوعين.
+
 ### Status
-All 35 cards written. Pattern boxes, grammar, dialogues and the exam remain.
+All 35 cards, two pattern boxes and the grammar point written. Dialogues and the exam remain.
 Nothing installed and nothing wired.
