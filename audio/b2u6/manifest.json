@@ -1,0 +1,681 @@
+{
+    "unit": "B2U6",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U6-1-natural.mp3",
+            "text": "client",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈaɪənt"
+        },
+        {
+            "file": "public/wordaudio/B2U6-1-slow.mp3",
+            "text": "client",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈaɪənt"
+        },
+        {
+            "file": "public/wordaudio/B2U6-2-natural.mp3",
+            "text": "output",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaʊtpʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U6-2-slow.mp3",
+            "text": "output",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaʊtpʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U6-3-natural.mp3",
+            "text": "approach",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐpɹˈoʊtʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U6-3-slow.mp3",
+            "text": "approach",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐpɹˈoʊtʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U6-4-natural.mp3",
+            "text": "review",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻvjˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U6-4-slow.mp3",
+            "text": "review",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻvjˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U6-5-natural.mp3",
+            "text": "barrier",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈæɹiɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U6-5-slow.mp3",
+            "text": "barrier",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈæɹiɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U6-6-natural.mp3",
+            "text": "resume",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻzˈuːm"
+        },
+        {
+            "file": "public/wordaudio/B2U6-6-slow.mp3",
+            "text": "resume",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻzˈuːm"
+        },
+        {
+            "file": "public/wordaudio/B2U6-7-natural.mp3",
+            "text": "load",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈoʊd"
+        },
+        {
+            "file": "public/wordaudio/B2U6-7-slow.mp3",
+            "text": "load",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈoʊd"
+        },
+        {
+            "file": "public/wordaudio/B2U6-8-natural.mp3",
+            "text": "feedback",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈiːdbæk"
+        },
+        {
+            "file": "public/wordaudio/B2U6-8-slow.mp3",
+            "text": "feedback",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈiːdbæk"
+        },
+        {
+            "file": "public/wordaudio/B2U6-9-natural.mp3",
+            "text": "track",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈæk"
+        },
+        {
+            "file": "public/wordaudio/B2U6-9-slow.mp3",
+            "text": "track",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈæk"
+        },
+        {
+            "file": "public/wordaudio/B2U6-10-natural.mp3",
+            "text": "stress",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɹˈɛs"
+        },
+        {
+            "file": "public/wordaudio/B2U6-10-slow.mp3",
+            "text": "stress",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɹˈɛs"
+        },
+        {
+            "file": "public/wordaudio/B2U6-11-natural.mp3",
+            "text": "stack",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈæk"
+        },
+        {
+            "file": "public/wordaudio/B2U6-11-slow.mp3",
+            "text": "stack",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈæk"
+        },
+        {
+            "file": "public/wordaudio/B2U6-12-natural.mp3",
+            "text": "projection",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹədʒˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U6-12-slow.mp3",
+            "text": "projection",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹədʒˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U6-13-natural.mp3",
+            "text": "margin",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɑːɹdʒɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U6-13-slow.mp3",
+            "text": "margin",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɑːɹdʒɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U6-14-natural.mp3",
+            "text": "phase",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈeɪz"
+        },
+        {
+            "file": "public/wordaudio/B2U6-14-slow.mp3",
+            "text": "phase",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈeɪz"
+        },
+        {
+            "file": "public/wordaudio/B2U6-15-natural.mp3",
+            "text": "backup",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈækʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U6-15-slow.mp3",
+            "text": "backup",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈækʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U6-16-natural.mp3",
+            "text": "balance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈæləns"
+        },
+        {
+            "file": "public/wordaudio/B2U6-16-slow.mp3",
+            "text": "balance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈæləns"
+        },
+        {
+            "file": "public/wordaudio/B2U6-17-natural.mp3",
+            "text": "cope",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈoʊp"
+        },
+        {
+            "file": "public/wordaudio/B2U6-17-slow.mp3",
+            "text": "cope",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈoʊp"
+        },
+        {
+            "file": "public/wordaudio/B2U6-18-natural.mp3",
+            "text": "struggle",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɹˈʌɡəl"
+        },
+        {
+            "file": "public/wordaudio/B2U6-18-slow.mp3",
+            "text": "struggle",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɹˈʌɡəl"
+        },
+        {
+            "file": "public/wordaudio/B2U6-19-natural.mp3",
+            "text": "optimistic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɑːptɪmˈɪstɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U6-19-slow.mp3",
+            "text": "optimistic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɑːptɪmˈɪstɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U6-20-natural.mp3",
+            "text": "sort",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/B2U6-20-slow.mp3",
+            "text": "sort",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/B2U6-21-natural.mp3",
+            "text": "distract",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪstɹˈækt"
+        },
+        {
+            "file": "public/wordaudio/B2U6-21-slow.mp3",
+            "text": "distract",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪstɹˈækt"
+        },
+        {
+            "file": "public/wordaudio/B2U6-22-natural.mp3",
+            "text": "supervise",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈuːpɚvˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/B2U6-22-slow.mp3",
+            "text": "supervise",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈuːpɚvˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/B2U6-23-natural.mp3",
+            "text": "supervision",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "suːpɚvˈɪʒən"
+        },
+        {
+            "file": "public/wordaudio/B2U6-23-slow.mp3",
+            "text": "supervision",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "suːpɚvˈɪʒən"
+        },
+        {
+            "file": "public/wordaudio/B2U6-24-natural.mp3",
+            "text": "heap",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈiːp"
+        },
+        {
+            "file": "public/wordaudio/B2U6-24-slow.mp3",
+            "text": "heap",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈiːp"
+        },
+        {
+            "file": "public/wordaudio/B2U6-25-natural.mp3",
+            "text": "outline",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaʊtlaɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U6-25-slow.mp3",
+            "text": "outline",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaʊtlaɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U6-26-natural.mp3",
+            "text": "objective",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɑːbdʒˈɛktɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U6-26-slow.mp3",
+            "text": "objective",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɑːbdʒˈɛktɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U6-27-natural.mp3",
+            "text": "chunk",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈʌŋk"
+        },
+        {
+            "file": "public/wordaudio/B2U6-27-slow.mp3",
+            "text": "chunk",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈʌŋk"
+        },
+        {
+            "file": "public/wordaudio/B2U6-28-natural.mp3",
+            "text": "consultant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈʌltənt"
+        },
+        {
+            "file": "public/wordaudio/B2U6-28-slow.mp3",
+            "text": "consultant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈʌltənt"
+        },
+        {
+            "file": "public/wordaudio/B2U6-29-natural.mp3",
+            "text": "urgently",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɜːdʒəntli"
+        },
+        {
+            "file": "public/wordaudio/B2U6-29-slow.mp3",
+            "text": "urgently",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɜːdʒəntli"
+        },
+        {
+            "file": "public/wordaudio/B2U6-30-natural.mp3",
+            "text": "risk",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɪsk"
+        },
+        {
+            "file": "public/wordaudio/B2U6-30-slow.mp3",
+            "text": "risk",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɪsk"
+        },
+        {
+            "file": "public/wordaudio/B2U6-31-natural.mp3",
+            "text": "spread",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spɹˈɛd"
+        },
+        {
+            "file": "public/wordaudio/B2U6-31-slow.mp3",
+            "text": "spread",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spɹˈɛd"
+        },
+        {
+            "file": "public/wordaudio/B2U6-32-natural.mp3",
+            "text": "spreadsheet",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spɹˈɛdʃiːt"
+        },
+        {
+            "file": "public/wordaudio/B2U6-32-slow.mp3",
+            "text": "spreadsheet",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spɹˈɛdʃiːt"
+        },
+        {
+            "file": "public/wordaudio/B2U6-33-natural.mp3",
+            "text": "catch up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈætʃ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U6-33-slow.mp3",
+            "text": "catch up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈætʃ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U6-34-natural.mp3",
+            "text": "keep up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈiːp ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U6-34-slow.mp3",
+            "text": "keep up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈiːp ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U6-35-natural.mp3",
+            "text": "get through",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɛt θɹˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U6-35-slow.mp3",
+            "text": "get through",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɛt θɹˈuː"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U6S-1-sentence.mp3",
+            "text": "The client wants the report by Thursday, not Friday",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-2-sentence.mp3",
+            "text": "Our output halved in the week when two people were ill",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-3-sentence.mp3",
+            "text": "I approached the backlog one client at a time",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-4-sentence.mp3",
+            "text": "Someone has to review the drafts before they go out",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-5-sentence.mp3",
+            "text": "The barrier is not the work, it is waiting for approvals",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-6-sentence.mp3",
+            "text": "We resume on Monday, once the figures arrive",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-7-sentence.mp3",
+            "text": "Load the numbers first, then the charts update themselves",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-8-sentence.mp3",
+            "text": "Her feedback on the first draft saved me two days",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-9-sentence.mp3",
+            "text": "I track every request on one sheet",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-10-sentence.mp3",
+            "text": "He stressed that the date cannot move again",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-11-sentence.mp3",
+            "text": "There is a stack of invoices on the corner of my desk",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-12-sentence.mp3",
+            "text": "My projection says we finish on Wednesday, not Friday",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-13-sentence.mp3",
+            "text": "Leave a margin of one day for the client's comments",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-14-sentence.mp3",
+            "text": "The second phase starts when the data is clean",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-15-sentence.mp3",
+            "text": "Keep a backup of the sheet before you edit it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-16-sentence.mp3",
+            "text": "I balance the urgent calls against the quiet work",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-17-sentence.mp3",
+            "text": "Two of us cannot cope with this volume alone",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-18-sentence.mp3",
+            "text": "I struggle to finish anything before the phone starts",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-19-sentence.mp3",
+            "text": "I am optimistic about Thursday, not about Friday",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-20-sentence.mp3",
+            "text": "Sort the requests by client before you start",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-21-sentence.mp3",
+            "text": "The open-plan desk distracts me more than the work does",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-22-sentence.mp3",
+            "text": "She supervises the two new starters until March",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-23-sentence.mp3",
+            "text": "The work needs supervision, not another meeting",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-24-sentence.mp3",
+            "text": "The heap of unanswered email is the real backlog",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-25-sentence.mp3",
+            "text": "Send me an outline by Monday and I will approve it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-26-sentence.mp3",
+            "text": "Give me an objective estimate, not a hopeful one",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-27-sentence.mp3",
+            "text": "Take the report in chunks of one section a day",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-28-sentence.mp3",
+            "text": "A consultant reviewed the process in October",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-29-sentence.mp3",
+            "text": "Two of these need answering urgently today",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-30-sentence.mp3",
+            "text": "I will not risk the date by starting the charts late",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-31-sentence.mp3",
+            "text": "Spread the calls across the week instead of Monday",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-32-sentence.mp3",
+            "text": "The spreadsheet is the only place the dates are correct",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-33-sentence.mp3",
+            "text": "I need a quiet week to catch up on the reports",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-34-sentence.mp3",
+            "text": "Two people left, and the rest of us cannot keep up",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U6S-35-sentence.mp3",
+            "text": "I get through more before nine than in the whole afternoon",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

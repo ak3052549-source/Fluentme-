@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D111: [
+        { q: "In Listening 1, what does Hala say is the real barrier?", options: ["The number of invoices.", "The supervision that is taking Omar's mornings.", "The client's calls.", "The open-plan desk."], answer: 1, why: "\"That is the barrier, not the invoices. Supervision is taking your mornings.\"" },
+    ],
+    D112: [
+        { q: "In Listening 2, why does Omar refuse to promise Friday?", options: ["He wants a longer holiday.", "The figures have not arrived and a margin is not a promise.", "The client changed the format.", "He has no consultant."], answer: 1, why: "\"Because a margin is not a promise.\"" },
+    ],
+    D113: [
+        { q: "In Listening 3, what does Omar say the problem was with the new starters?", options: ["They need more training in writing.", "They are leaving the company.", "He gave them five hours of supervision a day when one was enough.", "They changed the spreadsheet format."], answer: 2, why: "\"One hour of supervision a day is enough, and I gave them five.\"" },
+    ],
     D108: [
         { q: "In Listening 1, what do the regulations require of every applicant?", options: ["That every applicant pays in four instalments.", "That every applicant submit two documents.", "That every applicant bring a recommendation.", "That every applicant take the preliminary test."], answer: 1, why: "\"They say the office requires that every applicant submit two documents.\"" },
     ],
@@ -1437,6 +1446,9 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; c?: string; r?
     D102: { a: 'رنا', b: 'يوسف', c: 'دينا' },
     D103: { a: 'دينا', b: 'يوسف' },
     D104: { a: 'يوسف', b: 'رنا' },
+    D111: { a: 'هالة', b: 'عمر' },
+    D112: { a: 'العميل', b: 'عمر' },
+    D113: { a: 'المدير', b: 'عمر' },
     D108: { a: 'المتقدّم', b: 'موظف التسجيل' },
     D109: { a: 'موظف الاستقبال', b: 'الطالب' },
     D110: { a: 'المدرّب', b: 'طالب', c: 'طالب يعمل ليلًا' },
