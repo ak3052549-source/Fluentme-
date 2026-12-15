@@ -1,33 +1,33 @@
 n	headword	pos	cefrj_level	status	note
-1	accusation	noun	B2	selected	the claim that someone did it, made to their face
-2	accuse	verb	B1	selected	to say someone did it
-3	acknowledge	verb	B1	selected	to admit that a point is true
-4	admittedly	adverb	B2	selected	a word that admits a point before answering it
-5	argue	verb	A2	selected	to give reasons for a position
-6	argument	noun	A2	selected	the reasons, and sometimes the fight
-7	assert	verb	B2	selected	to state something firmly, without proving it
-8	awkward	adjective	B1	selected	uncomfortable in a way everybody can see
-9	challenging	adjective	B1	selected	difficult in a way that tests you, said of a question
-10	concede	verb	B2	selected	to admit a point you would rather not
-11	confront	verb	B2	selected	to put the question to someone directly
-12	contradict	verb	B2	selected	to say the opposite of what was said
-13	contradictory	adjective	B2	selected	said of two statements that cannot both be true
-14	convinced	adjective	B2	selected	sure, after hearing the reasons
-15	correspondent	noun	B2	selected	the reporter who covers one subject or place
-16	criticism	noun	B2	selected	the judgement that something is wrong
-17	criticise	verb	A2	selected	to say what is wrong with it
-18	defence	noun	B1	selected	what you say when you are challenged
-19	demanding	adjective	B2	selected	asking a lot of you, said of a question or a person
-20	deny	verb	B1	selected	to say it is not true
-21	dissident	noun	B2	selected	someone who publicly disagrees with the authority
+1	interviewer	noun	A1	selected	the person asking
+2	correspondent	noun	B2	selected	the reporter who covers one subject or place
+3	challenging	adjective	B1	selected	difficult in a way that tests you, said of a question
+4	demanding	adjective	B2	selected	asking a lot of you, said of a question or a person
+5	sharply	adverb	B2	selected	in a way that cuts, said of a question or an answer
+6	intense	adjective	B1	selected	very strong, with no let-up
+7	awkward	adjective	B1	selected	uncomfortable in a way everybody can see
+8	accusation	noun	B2	selected	the claim that someone did it, made to their face
+9	accuse	verb	B1	selected	to say someone did it
+10	deny	verb	B1	selected	to say it is not true
+11	acknowledge	verb	B1	selected	to admit that a point is true
+12	concede	verb	B2	selected	to admit a point you would rather not
+13	defence	noun	B1	selected	what you say when you are challenged
+14	assert	verb	B2	selected	to state something firmly, without proving it
+15	contradict	verb	B2	selected	to say the opposite of what was said
+16	contradictory	adjective	B2	selected	said of two statements that cannot both be true
+17	refute	verb	B2	selected	to prove the claim wrong, not merely deny it
+18	criticism	noun	B2	selected	the judgement that something is wrong
+19	criticise	verb	A2	selected	to say what is wrong with it
+20	argument	noun	A2	selected	the reasons, and sometimes the fight
+21	argue	verb	A2	selected	to give reasons for a position
 22	hesitate	verb	B1	selected	to pause before answering, and the pause is the answer
 23	hesitation	noun	B2	selected	the pause itself
-24	intense	adjective	B1	selected	very strong, with no let-up
-25	interviewer	noun	A1	selected	the person asking
-26	nervously	adverb	B2	selected	in a way that shows the strain
-27	refusal	noun	B1	selected	the answer that is no
-28	refute	verb	B2	selected	to prove the claim wrong, not merely deny it
-29	repeatedly	adverb	B1	selected	again and again
-30	sharply	adverb	B2	selected	in a way that cuts, said of a question or an answer
-31	silence	noun	A2	selected	the pause that says more than the answer
-32	tense	adjective	B1	selected	tight, with something about to break
+24	silence	noun	A2	selected	the pause that says more than the answer
+25	nervously	adverb	B2	selected	in a way that shows the strain
+26	tense	adjective	B1	selected	tight, with something about to break
+27	convinced	adjective	B2	selected	sure, after hearing the reasons
+28	admittedly	adverb	B2	selected	a word that admits a point before answering it
+29	confront	verb	B2	selected	to put the question to someone directly
+30	refusal	noun	B1	selected	the answer that is no
+31	repeatedly	adverb	B1	selected	again and again
+32	dissident	noun	B2	selected	someone who publicly disagrees with the authority

@@ -29,10 +29,10 @@ challenged".
 ## Sections
 Five, 7/7/7/7/7:
 1. `السؤال` (1-7): interviewer, correspondent, challenging, demanding, sharply, intense, awkward
-2. `الاتّهام` (8-14): accusation, accuse, deny, acknowledge, admit? no: concede, defence, assert
+2. `الاتّهام` (8-14): accusation, accuse, deny, acknowledge, concede, defence, assert
 3. `التناقض` (15-21): contradict, contradictory, refute, criticism, criticise, argument, argue
 4. `الهدوء` (22-28): hesitate, hesitation, silence, nervously, tense, convinced, admittedly
-5. `المواجهة` (29-35): refusal, repeatedly, dissident, point out, bring up, shoot down, go away is the box
+5. `المواجهة` (29-35): confront, refusal, repeatedly, dissident, point out, bring up, shoot down
 
 ## Still to write
 32 cards and the three phrasal cards, one pattern box (go away) with a reason in

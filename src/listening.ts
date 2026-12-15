@@ -1522,6 +1522,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Where was the correction due to run?", options: ["Page nineteen, under the weather.", "The front page.", "Page four.", "It was not going to run."], answer: 0, why: "\"Page nineteen, under the weather.\"" },
         { q: "What does Mariam want changed?", options: ["The correction on page one and the sixty in the headline.", "A longer correction.", "An apology from the ministry.", "Nothing; the story was right."], answer: 0, why: "\"The correction on page one, and the sixty in the headline.\"" },
     ],
+    D156: [
+        { q: "In Listening 1, what does the interviewer catch the minister doing?", options: ["Giving a second date after giving a first.", "Refusing to answer at all.", "Reading from the letter.", "Blaming the interviewer."], answer: 0, why: "\"That is the second date you have given.\"" },
+        { q: "What did the interviewer actually ask for?", options: ["When the minister knew, not when the correction was published.", "The correction itself.", "The name of the official.", "An apology."], answer: 0, why: "\"I did ask when you knew, not when you published.\"" },
+        { q: "Which date does the minister finally give?", options: ["Wednesday.", "Thursday.", "Friday.", "He gives none."], answer: 0, why: "\"Wednesday. We knew on Wednesday.\"" },
+    ],
+    D157: [
+        { q: "In Listening 2, what does the deputy concede?", options: ["That there was one letter, dated the ninth.", "That the letter decided the matter.", "That he wrote the letter.", "That no letter exists."], answer: 0, why: "\"Then the answer is one.\" and \"One letter, one date.\"" },
+        { q: "What does the correspondent point out about the date?", options: ["It is the day before the decision.", "It is after the decision.", "It is unreadable.", "It is the same as the correction."], answer: 0, why: "\"The ninth is the day before the decision.\"" },
+        { q: "How long was the refusal?", options: ["Four days.", "One day.", "Nine days.", "There was no refusal."], answer: 0, why: "\"a refusal for four days.\"" },
+    ],
+    D158: [
+        { q: "In Listening 3, what would end the story, according to the correspondent?", options: ["One date, on the record, from the minister.", "A written apology.", "A second correction.", "Nothing; the story is over."], answer: 0, why: "\"One date, on the record, from the minister.\"" },
+        { q: "What does the press office want to talk about?", options: ["The impression the article gave.", "The letter's contents.", "The minister's health.", "The correction date."], answer: 0, why: "\"We do think the impression matters.\"" },
+        { q: "How long has the story been running?", options: ["Nine days.", "Four days.", "Two days.", "A month."], answer: 0, why: "\"The story has been going for nine days.\"" },
+    ],
 };
 
 // a and b are optional because a dialogue may be cast on another pair of the
@@ -1660,6 +1675,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D153: { a: 'مريم', b: 'طارق' },
     D154: { a: 'مريم', c: 'المحرّر' },
     D155: { a: 'مريم', b: 'طارق' },
+    D156: { a: 'المحاوِر', b: 'الوزير' },
+    D157: { a: 'المراسل', b: 'النائب' },
+    D158: { a: 'المراسل', b: 'النائب' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },
