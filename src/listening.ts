@@ -1447,6 +1447,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "How many units did they modify by hand?", options: ["Six.", "Four.", "Thirty-four.", "Forty."], answer: 0, why: "\"Six. Four for the buyer and two we keep.\"" },
         { q: "What does Dalia decide about the short cable?", options: ["It belongs to their bench, not the design, so it stays.", "It must be replaced in every unit.", "It goes into the new mould.", "It should be written into the manual."], answer: 0, why: "\"The cable is our bench, not the design. Leave it.\"" },
     ],
+    D141: [
+        { q: "In Listening 1, how many critical faults are there?", options: ["One.", "Eleven.", "Three.", "None."], answer: 0, why: "\"Eleven small ones and one critical.\"" },
+        { q: "Why can the release still go on Thursday?", options: ["They roll out to a small group first and monitor.", "The critical fault was fixed overnight.", "The old phones are no longer supported.", "The approval came early."], answer: 0, why: "\"It can go, if we roll out to ten per cent first.\"" },
+        { q: "What does Omar ask Rania to write?", options: ["The warning in Arabic and English.", "A new patch for the form.", "A letter to the old phones.", "A report on the migration."], answer: 0, why: "\"Write the warning in Arabic and English, and I will read both.\"" },
+    ],
+    D142: [
+        { q: "In Listening 2, what is Omar doing at nine?", options: ["Watching the queue.", "On the phones.", "Writing the status page.", "Running the migration."], answer: 0, why: "\"At nine you will be watching the queue, and I will be on the phones.\"" },
+        { q: "What causes the slow response time?", options: ["The office network dropping.", "The migration running twice.", "The database being too small.", "Too many users at once."], answer: 0, why: "\"The network is the problem: the office connection dropped twice.\"" },
+        { q: "What does the status line say?", options: ["Slow response for twenty minutes, caused by the office network.", "The release failed and is withdrawn.", "The database is down.", "The old phones are blocked."], answer: 0, why: "\"Slow response for twenty minutes. Cause: office network. Not the release.\"" },
+    ],
+    D143: [
+        { q: "In Listening 3, what do nine of the eleven calls have in common?", options: ["They cannot upload the file.", "They cannot log in.", "They want a refund.", "They are on the new phones."], answer: 0, why: "\"Nine of the eleven are the same thing: they cannot upload the file.\"" },
+        { q: "What does Nadia ask for?", options: ["A second way to send the file, by message.", "A new browser for the old phones.", "The release to be withdrawn.", "More people on the support line."], answer: 0, why: "\"A second way to send the file, by message, for the old phones.\"" },
+        { q: "Where does Omar want the privacy answer to live?", options: ["In the application itself.", "In the support script only.", "In the release note.", "On the status page."], answer: 0, why: "\"And put it in the application itself, so the next person does not have to ask.\"" },
+    ],
 };
 
 // a and b are optional because a dialogue may be cast on another pair of the
@@ -1570,6 +1585,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D138: { a: 'كريم', b: 'داليا' },
     D139: { a: 'كريم', c: 'المفتش' },
     D140: { a: 'كريم', b: 'داليا' },
+    D141: { a: 'رانيا', b: 'عمر' },
+    D142: { b: 'عمر', a: 'رانيا' },
+    D143: { c: 'نادية', b: 'عمر' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },
