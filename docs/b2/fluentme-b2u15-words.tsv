@@ -1,0 +1,34 @@
+n	headword	pos	cefrj_level	status	note
+1	assembly	noun	B2	selected	assemble is the same stem
+2	component	noun	B2	selected	
+3	model	noun	B1	selected	the verb is B1 and the same stem
+4	design	verb	B1	selected	the noun is A2
+5	device	noun	B1	selected	
+6	trial	noun	B2	selected	try is A1 and already taught
+7	standard	noun	B1	selected	the adjective is B2 and the same stem
+8	faulty	adjective	B2	selected	fault is the same stem
+9	flaw	noun	B2	selected	
+10	damage	noun	B1	selected	the verb is B1 and the same stem
+11	bend	noun	B2	selected	the verb is A2
+12	twist	noun	B1	selected	the verb is B1 and the same stem
+13	seal	noun	B2	selected	the verb is B2 and the same stem
+14	tighten	verb	B1	selected	tight is taught
+15	bolt	noun	B2	selected	the verb is B2 and the same stem
+16	screw	verb	B2	selected	the noun is A2
+17	hammer	noun	B1	selected	the verb is B2 and the same stem
+18	cast	verb	B2	selected	the noun is B2 and the same stem
+19	plastic	noun	B1	selected	
+20	steel	noun	B1	selected	
+21	rubber	noun	B1	selected	
+22	engine	noun	B1	selected	
+23	motor	noun	B1	selected	
+24	gear	noun	B2	selected	
+25	cable	noun	B2	selected	
+26	wire	noun	B1	selected	the verb is B2 and the same stem
+27	pump	noun	B1	selected	
+28	modify	verb	B1	selected	modification is the same stem
+29	upgrade	verb	B2	selected	the noun is B2 and the same stem
+30	manual	noun	B2	selected	the adjective is B2 and the same stem
+31	instruction	noun	B1	selected	instruct is the same stem
+32	bracket	noun	B2	selected	
+33	filter	noun	B1	selected	
