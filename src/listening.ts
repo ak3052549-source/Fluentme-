@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D126: [
+        { q: "In Listening 1, what is the incentive Hassan describes?", options: ["Two per cent off if they pay within ten days.", "A lower price on the second pallet.", "Free delivery in May.", "A longer warranty."], answer: 0, why: "\"The incentive is on payment: two per cent if you pay within ten days.\"" },
+    ],
+    D127: [
+        { q: "In Listening 2, what does Farida offer instead of moving the payment date?", options: ["A larger deposit.", "A lower deposit.", "A higher penalty.", "A shorter warranty."], answer: 1, why: "\"Then do not move the date. Move the deposit instead.\"" },
+    ],
+    D128: [
+        { q: "In Listening 3, what does the manager say about the appendix?", options: ["An appendix is not a term and must go in the body.", "The appendix is the best part of the offer.", "The appendix should be removed.", "The appendix replaces the warranty."], answer: 0, why: "\"An appendix is not a term. Put it in the body or it will be forgotten.\"" },
+    ],
     D123: [
         { q: "In Listening 1, what does Youssef say the fourth slide should be?", options: ["The graph with three years on it.", "One number alone.", "The diagram of the process.", "The list of bullets."], answer: 1, why: "\"What the room remembers is one number, so the fourth is that number alone.\"" },
     ],
@@ -1482,6 +1491,9 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; c?: string; r?
     D102: { a: 'رنا', b: 'يوسف', c: 'دينا' },
     D103: { a: 'دينا', b: 'يوسف' },
     D104: { a: 'يوسف', b: 'رنا' },
+    D126: { a: 'فريدة', b: 'حسن' },
+    D127: { a: 'فريدة', b: 'حسن' },
+    D128: { a: 'فريدة', b: 'حسن', c: 'المدير' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },

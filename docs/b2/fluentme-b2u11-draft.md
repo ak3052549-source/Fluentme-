@@ -80,12 +80,12 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
    - ar: الحافز على الدفع المبكر تخفيض اثنين في المئة.
 
 ### Three phrasal-verb cards
-34. **win over** (phrasal verb) | **Sense:** persuade someone to agree with you | يكسب تأييد أحد | We won them over with the delivery date, not the price.
-   - ar: كسبنا تأييدهم بتاريخ التسليم، لا بالسعر.
-35. **back down** (phrasal verb) | **Sense:** stop insisting on a demand | يتراجع عن مطلبه | They backed down on the penalty after the third meeting.
-   - ar: تراجعوا عن الغرامة بعد الاجتماع الثالث.
-36. **turn down** (phrasal verb) | **Sense:** refuse an offer | يرفض عرضًا | We turned down the first offer and asked for a quotation again.
-   - ar: رفضنا العرض الأول وطلبنا عرض سعر مرة أخرى.
+34. **win over** (phrasal verb) | **Sense:** persuade someone to agree with you | يكسب تأييد أحد | We win them over with the delivery date, not the price.
+   - ar: نكسب تأييدهم بتاريخ التسليم، لا بالسعر.
+35. **back down** (phrasal verb) | **Sense:** stop insisting on a demand | يتراجع عن مطلبه | They always back down on the penalty after the third meeting.
+   - ar: هم يتراجعون دائمًا عن الغرامة بعد الاجتماع الثالث.
+36. **turn down** (phrasal verb) | **Sense:** refuse an offer | يرفض عرضًا | We turn down the first offer and ask for a quotation again.
+   - ar: نرفض العرض الأول ونطلب عرض سعر مرة أخرى.
 
 ### Two pattern boxes
 
@@ -123,7 +123,7 @@ _The quotation arrives by email on a Tuesday morning, and the two figures in it 
 11. Hassan: It can start in May, provided that the deposit arrives this week. | يمكن أن يبدأ في مايو، بشرط أن يصل العربون هذا الأسبوع.
 12. Farida: May is acceptable. Now the penalty for late delivery. | مايو مقبول. والآن غرامة التأخير في التسليم.
 13. Hassan: One per cent a week, up to five per cent. | واحد في المئة في الأسبوع، حتى خمسة في المئة.
-14. Farida: We pushed back on that in March and you agreed to a fixed sum. | دفعنا بموقف مضاد تجاه ذلك في مارس ووافقتم على مبلغ ثابت.
+14. Farida: We pushed back on that in March and you agreed to a fixed amount. | دفعنا بموقف مضاد تجاه ذلك في مارس ووافقتم على مبلغ ثابت.
 15. Hassan: A fixed sum is possible, but then the maximum order drops to five hundred. | المبلغ الثابت ممكن، لكن أقصى طلب ينخفض إلى خمسمئة.
 16. Farida: Put both versions in writing and I will take them to my manager. | اكتب النسختين وأنا آخذهما إلى مديري.
 17. Hassan: I will send the formal offer tonight and an informal summary now. | سأرسل العرض الرسمي الليلة وملخّصًا غير رسمي الآن.
@@ -144,7 +144,7 @@ _One week later, the same table, and the objection is not the one anybody expect
 8. Hassan: That is two concessions from us and one from you. | هذا تنازلان منّا وتنازل واحد منكم.
 9. Farida: The one from me is the penalty, and it is worth more than a deposit. | التنازل مني هو الغرامة، وهو أثمن من عربون.
 10. Hassan: I will take it to my partner. He is the one who will object. | سآخذه إلى شريكي. هو من سيعترض.
-11. Farida: What will he object to? | علامَ سيعترض؟
+11. Farida: What will your partner object to? | علامَ سيعترض شريكك؟
 12. Hassan: The mutual risk. If you cancel in May, we hold two pallets. | المخاطرة المتبادلة. إن ألغيتم في مايو، نبقى بمنصّتين.
 13. Farida: Then write a cancellation term: we pay the expense of the pallets, not the full order. | إذن اكتب بند إلغاء: ندفع مصروف المنصّتين، لا الطلب كله.
 14. Hassan: That is fair, and it is cheaper for us than a court. | هذا منصف، وهو أرخص لنا من محكمة.
@@ -163,7 +163,7 @@ _Two weeks later, four pages on the table and a manager who reads the appendix l
 2. Farida: The one page we agreed is in there as an appendix. | الصفحة الواحدة التي اتفقنا عليها موجودة كملحق.
 3. Manager: An appendix is not a term. Put it in the body or it will be forgotten. | الملحق ليس بندًا. ضعه في المتن وإلا سيُنسى.
 4. Farida: I will ask them to extend the appendix into the second page. | سأطلب منهم أن يمدّدوا الملحق إلى الصفحة الثانية.
-5. Manager: What did we win over them on? | في أي شيء كسبنا تأييدهم؟
+5. Manager: Which point did we win them over on? | في أي نقطة كسبنا تأييدهم؟
 6. Farida: The payment date, fifteen days, and the deposit at ten per cent. | تاريخ الدفع، خمسة عشر يومًا، والعربون عشرة في المئة.
 7. Manager: And what did we give up? | وماذا تنازلنا عنه؟
 8. Farida: The penalty. It stays at one per cent a week. | الغرامة. تبقى واحدًا في المئة في الأسبوع.

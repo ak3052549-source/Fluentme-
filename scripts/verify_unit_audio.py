@@ -189,7 +189,10 @@ def _ordinal(n):
 
 def _numbers(text):
     """"""
-    text = re.sub(r'\b(\d+)(st|nd|rd|th)\b', lambda m: _ordinal(int(m.group(1))), text or '')
+    # A currency sign is notation: the line says "three thousand two hundred" and
+    # the transcript writes "$3,200".
+    text = re.sub(r'[$\u00a3\u20ac]\s*(?=\d)', '', text or '')
+    text = re.sub(r'\b(\d+)(st|nd|rd|th)\b', lambda m: _ordinal(int(m.group(1))), text)
     text = re.sub(r'(?<=\d),(?=\d{3}\b)', '', text)
     return re.sub(r'\d+', lambda m: _words(int(m.group(0))), text)
     """Spell a bare digit run in a transcript before it is phonemised.

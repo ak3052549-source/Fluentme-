@@ -20299,6 +20299,1024 @@ var B2U10_AR = {
 	"B2U10-34": "يجمع شيئًا من أجزاء",
 	"B2U10-35": "يرتّب أشياء بترتيب مخطط"
 };
+// src/data/b2u11.ts
+var B2U11 = [
+	{
+		"id": "B2U11-1",
+		"unit": "B2U11",
+		"en": "agreement",
+		"pos": "اسم",
+		"sense": "a shared decision that both sides accept",
+		"ex_en": "The agreement is two pages, and both sides sign both pages",
+		"ex_ar": "الاتفاق صفحتان، ويوقّع الطرفان على الصفحتين.",
+		"section": "B2U11S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-2",
+		"unit": "B2U11",
+		"en": "negotiate",
+		"pos": "فعل",
+		"sense": "discuss terms until both sides accept",
+		"ex_en": "We negotiate the price before we discuss the delivery date",
+		"ex_ar": "نتفاوض على السعر قبل أن نناقش تاريخ التسليم.",
+		"section": "B2U11S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-3",
+		"unit": "B2U11",
+		"en": "proposal",
+		"pos": "اسم",
+		"sense": "a plan put forward for the other side to accept",
+		"ex_en": "Their proposal is cheaper but it leaves out the warranty",
+		"ex_ar": "اقتراحهم أرخص لكنه يستبعد الضمان.",
+		"section": "B2U11S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-4",
+		"unit": "B2U11",
+		"en": "term",
+		"pos": "اسم",
+		"sense": "one condition in an agreement",
+		"ex_en": "Every term has a number beside it, and the number is what we argue about",
+		"ex_ar": "لكل بند رقم بجانبه، والرقم هو ما نتناقش فيه.",
+		"section": "B2U11S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-5",
+		"unit": "B2U11",
+		"en": "interest",
+		"pos": "فعل",
+		"sense": "want to buy or take part",
+		"ex_en": "Two suppliers are interested in the smaller order",
+		"ex_ar": "مورّدان يهتمان بالطلب الأصغر.",
+		"section": "B2U11S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-6",
+		"unit": "B2U11",
+		"en": "formal",
+		"pos": "صفة",
+		"sense": "following the official rules and forms",
+		"ex_en": "A formal offer has to come in writing, not on the phone",
+		"ex_ar": "العرض الرسمي يجب أن يأتي كتابةً، لا على الهاتف.",
+		"section": "B2U11S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-7",
+		"unit": "B2U11",
+		"en": "informal",
+		"pos": "صفة",
+		"sense": "relaxed and without the official forms",
+		"ex_en": "We began with an informal talk, and nothing was binding",
+		"ex_ar": "بدأنا بحديث غير رسمي، ولم يكن أي شيء ملزمًا.",
+		"section": "B2U11S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-8",
+		"unit": "B2U11",
+		"en": "requirement",
+		"pos": "اسم",
+		"sense": "something that must be met",
+		"ex_en": "Our one requirement is that the work starts before June",
+		"ex_ar": "شرطنا الذي لابد منه أن يبدأ العمل قبل يونيو.",
+		"section": "B2U11S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-9",
+		"unit": "B2U11",
+		"en": "quotation",
+		"pos": "اسم",
+		"sense": "a written price for a stated job",
+		"ex_en": "Ask for a quotation with the delivery included",
+		"ex_ar": "اطلب عرض سعر مكتوب يشمل التسليم.",
+		"section": "B2U11S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-10",
+		"unit": "B2U11",
+		"en": "payment",
+		"pos": "اسم",
+		"sense": "money paid, or the act of paying",
+		"ex_en": "Payment is in three parts, and the last one comes after delivery",
+		"ex_ar": "الدفع على ثلاث دفعات، والأخيرة بعد التسليم.",
+		"section": "B2U11S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-11",
+		"unit": "B2U11",
+		"en": "expense",
+		"pos": "اسم",
+		"sense": "money spent on something",
+		"ex_en": "The travel is an expense we did not plan for",
+		"ex_ar": "السفر مصروف لم نخطّط له.",
+		"section": "B2U11S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-12",
+		"unit": "B2U11",
+		"en": "percentage",
+		"pos": "اسم",
+		"sense": "an amount out of a hundred",
+		"ex_en": "The penalty is a percentage of the whole order, not a fixed sum",
+		"ex_ar": "الغرامة نسبة مئوية من الطلب كله، لا مبلغ ثابت.",
+		"section": "B2U11S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-13",
+		"unit": "B2U11",
+		"en": "penalty",
+		"pos": "اسم",
+		"sense": "a charge for breaking a term",
+		"ex_en": "There is a penalty for late delivery, and it is written down",
+		"ex_ar": "هناك غرامة على التأخير في التسليم، وهي مكتوبة.",
+		"section": "B2U11S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-14",
+		"unit": "B2U11",
+		"en": "deposit",
+		"pos": "اسم",
+		"sense": "part of the money paid in advance",
+		"ex_en": "They want a deposit of twenty per cent before they start",
+		"ex_ar": "يريدون عربونًا بنسبة عشرين في المئة قبل أن يبدأوا.",
+		"section": "B2U11S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-15",
+		"unit": "B2U11",
+		"en": "object",
+		"pos": "اسم",
+		"sense": "a reason you give against something",
+		"ex_en": "My object is not the price, it is the payment date",
+		"ex_ar": "اعتراضي ليس على السعر، بل على تاريخ الدفع.",
+		"section": "B2U11S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-16",
+		"unit": "B2U11",
+		"en": "concession",
+		"pos": "اسم",
+		"sense": "something you give up to reach agreement",
+		"ex_en": "We made one concession: they pay in four parts instead of three",
+		"ex_ar": "قدّمنا تنازلًا واحدًا: يدفعون على أربع دفعات بدلًا من ثلاث.",
+		"section": "B2U11S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-17",
+		"unit": "B2U11",
+		"en": "mutual",
+		"pos": "صفة",
+		"sense": "felt or done by both sides",
+		"ex_en": "The mutual benefit is the reason the deal holds",
+		"ex_ar": "المنفعة المتبادلة هي سبب صمود الاتفاق.",
+		"section": "B2U11S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-18",
+		"unit": "B2U11",
+		"en": "bargain",
+		"pos": "فعل",
+		"sense": "discuss a price to get it lower",
+		"ex_en": "They bargained for an hour and moved the figure by two per cent",
+		"ex_ar": "ساوموا ساعة وحرّكوا الرقم اثنين في المئة.",
+		"section": "B2U11S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-19",
+		"unit": "B2U11",
+		"en": "settle",
+		"pos": "فعل",
+		"sense": "reach agreement and end the discussion",
+		"ex_en": "We settled at the end of the second meeting",
+		"ex_ar": "سوّينا الأمر في نهاية الاجتماع الثاني.",
+		"section": "B2U11S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-20",
+		"unit": "B2U11",
+		"en": "withdrawal",
+		"pos": "اسم",
+		"sense": "the act of taking an offer back",
+		"ex_en": "Their withdrawal came after we had already told our own team",
+		"ex_ar": "جاء انسحابهم بعد أن كنا أخبرنا فريقنا بالفعل.",
+		"section": "B2U11S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-21",
+		"unit": "B2U11",
+		"en": "reject",
+		"pos": "فعل",
+		"sense": "refuse to accept something",
+		"ex_en": "We rejected the first figure and asked for a quotation again",
+		"ex_ar": "رفضنا الرقم الأول وطلبنا عرض سعر مرة أخرى.",
+		"section": "B2U11S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-22",
+		"unit": "B2U11",
+		"en": "maximum",
+		"pos": "صفة",
+		"sense": "the largest allowed",
+		"ex_en": "The maximum order is six hundred units a month",
+		"ex_ar": "أقصى طلب ستمئة وحدة في الشهر.",
+		"section": "B2U11S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-23",
+		"unit": "B2U11",
+		"en": "minimum",
+		"pos": "صفة",
+		"sense": "the smallest allowed",
+		"ex_en": "The minimum term is one year, and we cannot go below it",
+		"ex_ar": "أدنى مدة سنة واحدة، ولا نستطيع النزول تحتها.",
+		"section": "B2U11S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-24",
+		"unit": "B2U11",
+		"en": "lower",
+		"pos": "فعل",
+		"sense": "make a figure smaller",
+		"ex_en": "They will lower the price if we take two pallets",
+		"ex_ar": "سيخفّضون السعر إن أخذنا منصّتين.",
+		"section": "B2U11S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-25",
+		"unit": "B2U11",
+		"en": "limitation",
+		"pos": "اسم",
+		"sense": "a rule that limits what is possible",
+		"ex_en": "The limitation on the warranty is one year, not three",
+		"ex_ar": "القيد على الضمان سنة واحدة، لا ثلاث.",
+		"section": "B2U11S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-26",
+		"unit": "B2U11",
+		"en": "costly",
+		"pos": "صفة",
+		"sense": "expensive, often more than it is worth",
+		"ex_en": "The delay was more costly than the discount",
+		"ex_ar": "كان التأخير أكثر تكلفة من الخصم.",
+		"section": "B2U11S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-27",
+		"unit": "B2U11",
+		"en": "worthwhile",
+		"pos": "صفة",
+		"sense": "worth the time or money",
+		"ex_en": "The second meeting was worthwhile, even though it moved only one term",
+		"ex_ar": "كان الاجتماع الثاني يستحق العناء، مع أنه حرّك بندًا واحدًا.",
+		"section": "B2U11S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-28",
+		"unit": "B2U11",
+		"en": "extend",
+		"pos": "فعل",
+		"sense": "make a period longer",
+		"ex_en": "They agreed to extend the deadline by ten days",
+		"ex_ar": "وافقوا على تمديد الموعد النهائي عشرة أيام.",
+		"section": "B2U11S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-29",
+		"unit": "B2U11",
+		"en": "renew",
+		"pos": "فعل",
+		"sense": "arrange for something to continue",
+		"ex_en": "We renew in March, and the price is fixed until then",
+		"ex_ar": "نجدّد في مارس، والسعر ثابت حتى ذلك الحين.",
+		"section": "B2U11S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-30",
+		"unit": "B2U11",
+		"en": "acceptance",
+		"pos": "اسم",
+		"sense": "the act of agreeing to an offer",
+		"ex_en": "Acceptance is a signature on the last page, nothing less",
+		"ex_ar": "القبول توقيع على الصفحة الأخيرة، ولا شيء أقل من ذلك.",
+		"section": "B2U11S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-31",
+		"unit": "B2U11",
+		"en": "bid",
+		"pos": "فعل",
+		"sense": "offer a price for work",
+		"ex_en": "Three companies bid for the contract and two of them were too high",
+		"ex_ar": "ثلاث شركات قدّمت عرضًا بالعقد وكانت اثنتان منها مرتفعة جدًا.",
+		"section": "B2U11S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-32",
+		"unit": "B2U11",
+		"en": "verbal",
+		"pos": "صفة",
+		"sense": "spoken rather than written",
+		"ex_en": "A verbal promise is not a term of the agreement",
+		"ex_ar": "الوعد الشفهي ليس بندًا في الاتفاق.",
+		"section": "B2U11S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-33",
+		"unit": "B2U11",
+		"en": "incentive",
+		"pos": "اسم",
+		"sense": "something that makes a deal worth doing",
+		"ex_en": "The incentive for paying early is a two per cent reduction",
+		"ex_ar": "الحافز على الدفع المبكر تخفيض اثنين في المئة.",
+		"section": "B2U11S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-34",
+		"unit": "B2U11",
+		"en": "win over",
+		"pos": "فعل مركب",
+		"sense": "persuade someone to agree with you",
+		"ex_en": "We win them over with the delivery date, not the price",
+		"ex_ar": "نكسب تأييدهم بتاريخ التسليم، لا بالسعر.",
+		"section": "B2U11S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-35",
+		"unit": "B2U11",
+		"en": "back down",
+		"pos": "فعل مركب",
+		"sense": "stop insisting on a demand",
+		"ex_en": "They always back down on the penalty after the third meeting",
+		"ex_ar": "هم يتراجعون دائمًا عن الغرامة بعد الاجتماع الثالث.",
+		"section": "B2U11S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U11-36",
+		"unit": "B2U11",
+		"en": "turn down",
+		"pos": "فعل مركب",
+		"sense": "refuse an offer",
+		"ex_en": "We turn down the first offer and ask for a quotation again",
+		"ex_ar": "نرفض العرض الأول ونطلب عرض سعر مرة أخرى.",
+		"section": "B2U11S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U11_PATTERNS = [{
+	"id": "B2U11-P1",
+	"unit": "B2U11",
+	"frame": "push back (on + topic)",
+	"title_ar": "ندفع بموقف مضاد بلطف",
+	"en": "We pushed back on the penalty and they moved it.",
+	"ar": "دفعنا بموقف مضاد تجاه الغرامة فحرّكوها.",
+	"when_ar": "نستخدم push back للتعبير عن مقاومة طلب أو شرط بهدوء. والموضوع يأتي بعد on، ولا يأتي مفعول شخصي بعدها.",
+	"examples": [
+		{
+			"en": "We pushed back on the penalty and they moved it.",
+			"ok": true
+		},
+		{
+			"en": "If they push back on the date, offer the smaller order first.",
+			"ok": true
+		},
+		{
+			"en": "She pushed back politely, and the meeting stayed calm.",
+			"ok": true
+		},
+		{
+			"en": "We pushed back the penalty and they moved it.",
+			"ok": false,
+			"why_ar": "push back لا تأخذ المفعول هنا؛ الصواب push back on + الموضوع"
+		},
+		{
+			"en": "We pushed back on them the penalty.",
+			"ok": false,
+			"why_ar": "الترتيب الصواب push back on the penalty، بلا مفعول شخصي"
+		}
+	]
+}, {
+	"id": "B2U11-P2",
+	"unit": "B2U11",
+	"frame": "provided that + clause",
+	"title_ar": "بشرط أن",
+	"en": "We accept the price, provided that delivery stays in June.",
+	"ar": "نقبل السعر بشرط أن يبقى التسليم في يونيو.",
+	"when_ar": "نستخدم provided that لبيان الشرط الذي نقبل به شيئًا، بمعنى «بشرط أن». ويأتي بعدها فاعل وفعل كاملان، ويمكن أن تبدأ الجملة أو تأتي وسطها.",
+	"examples": [
+		{
+			"en": "We accept the price, provided that delivery stays in June.",
+			"ok": true
+		},
+		{
+			"en": "Provided that the deposit is paid, the work starts on Monday.",
+			"ok": true
+		},
+		{
+			"en": "They signed, provided that the warranty covers two years.",
+			"ok": true
+		},
+		{
+			"en": "We accept the price, provided that delivery stay in June.",
+			"ok": false,
+			"why_ar": "بعد that يأتي فاعل وفعل كامل: delivery stays"
+		},
+		{
+			"en": "We accept the price, provided to delivery in June.",
+			"ok": false,
+			"why_ar": "الصواب provided that + جملة، لا provided to"
+		}
+	]
+}];
+var B2U11_UNIT = {
+	"id": "B2U11",
+	"level": "B2",
+	"title_ar": "إدارة فعالية من البداية للنهاية",
+	"title_en": "Hosting a live event",
+	"goal_ar": "تدير فعالية من أول ترتيب إلى آخر كرسي: ما هو مقرّر أن يحدث ومتى، ومن يدخل وأين يجلس، وكيف تنتهي.",
+	"vocab_ids": [
+		"B2U11-1",
+		"B2U11-2",
+		"B2U11-3",
+		"B2U11-4",
+		"B2U11-5",
+		"B2U11-6",
+		"B2U11-7",
+		"B2U11-8",
+		"B2U11-9",
+		"B2U11-10",
+		"B2U11-11",
+		"B2U11-12",
+		"B2U11-13",
+		"B2U11-14",
+		"B2U11-15",
+		"B2U11-16",
+		"B2U11-17",
+		"B2U11-18",
+		"B2U11-19",
+		"B2U11-20",
+		"B2U11-21",
+		"B2U11-22",
+		"B2U11-23",
+		"B2U11-24",
+		"B2U11-25",
+		"B2U11-26",
+		"B2U11-27",
+		"B2U11-28",
+		"B2U11-29",
+		"B2U11-30",
+		"B2U11-31",
+		"B2U11-32",
+		"B2U11-33",
+		"B2U11-34",
+		"B2U11-35",
+		"B2U11-36"
+	],
+	"sections": [
+		{
+			"id": "B2U11S1",
+			"title_ar": "نخطّط للفعالية",
+			"vocab_ids": [
+				"B2U11-1",
+				"B2U11-2",
+				"B2U11-3",
+				"B2U11-4",
+				"B2U11-5",
+				"B2U11-6",
+				"B2U11-7"
+			]
+		},
+		{
+			"id": "B2U11S2",
+			"title_ar": "نجهّز القاعة",
+			"vocab_ids": [
+				"B2U11-8",
+				"B2U11-9",
+				"B2U11-10",
+				"B2U11-11",
+				"B2U11-12",
+				"B2U11-13",
+				"B2U11-14"
+			]
+		},
+		{
+			"id": "B2U11S3",
+			"title_ar": "نستقبل الناس",
+			"vocab_ids": [
+				"B2U11-15",
+				"B2U11-16",
+				"B2U11-17",
+				"B2U11-18",
+				"B2U11-19",
+				"B2U11-20",
+				"B2U11-21"
+			]
+		},
+		{
+			"id": "B2U11S4",
+			"title_ar": "نضبط الأمن والوقت",
+			"vocab_ids": [
+				"B2U11-22",
+				"B2U11-23",
+				"B2U11-24",
+				"B2U11-25",
+				"B2U11-26",
+				"B2U11-27",
+				"B2U11-28"
+			]
+		},
+		{
+			"id": "B2U11S5",
+			"title_ar": "نبدأ وننهي",
+			"vocab_ids": [
+				"B2U11-29",
+				"B2U11-30",
+				"B2U11-31",
+				"B2U11-32",
+				"B2U11-33",
+				"B2U11-34",
+				"B2U11-35",
+				"B2U11-36"
+			]
+		}
+	]
+};
+// src/data/b2u11grammar.ts
+var B2U11_GRAMMAR = [{
+	"id": "B2G11",
+	"unit": "B2U11",
+	"level": "B2",
+	"order": 108,
+	"guide_before_practice": true,
+	"title_ar": "provided that",
+	"title_en": "provided that",
+	"rule_ar": "نستخدم provided that لبيان الشرط الذي نقبل به شيئًا، بمعنى «بشرط أن»، ويأتي بعدها فاعل وفعل كاملان، ويمكن أن تبدأ الجملة أو تأتي في وسطها.",
+	"forms": [
+		{
+			"label": "وسط الجملة",
+			"example": "We accept the price, provided that delivery stays in June."
+		},
+		{
+			"label": "أول الجملة",
+			"example": "Provided that the deposit is paid, the work starts on Monday."
+		},
+		{
+			"label": "في الماضي",
+			"example": "They signed, provided that the warranty covers two years."
+		}
+	],
+	"examples": [
+		"We accept the price, provided that delivery stays in June.",
+		"Provided that the deposit is paid, the work starts on Monday.",
+		"They signed, provided that the warranty covers two years."
+	],
+	"example": "We accept the price, provided that delivery stays in June. / Provided that the deposit is paid, the work starts on Monday. / They signed, provided that the warranty covers two years.",
+	"common_mistake_ar": "الخطأ|\nWe accept the price, provided that delivery stay in June.\nالصواب|\nWe accept the price, provided that delivery stays in June.\n",
+	"words_used": ["B2U11-1"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence states a condition you accept?",
+		"options": [
+			"We accept the price, provided that delivery stays in June.",
+			"We accept the price, provided delivery staying in June.",
+			"We accept the price, provided that delivery stay in June.",
+			"We accept the price, provided to delivery in June."
+		],
+		"answer": 0,
+		"why": "Provided that is followed by a subject and a full verb."
+	}, {
+		"kind": "choice",
+		"q": "Provided that the deposit is paid, the work starts on Monday. What does this mean?",
+		"options": [
+			"The work starts on Monday only if the deposit is paid.",
+			"The work starts on Monday whatever happens.",
+			"The deposit is paid on Monday.",
+			"The work cannot start at all."
+		],
+		"answer": 0,
+		"why": "Provided that names the condition the other clause depends on."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u11dialogues.ts
+var B2U11_DIALOGUES = [
+	{
+		"id": "D126",
+		"title_ar": "العرض",
+		"title_en": "The offer",
+		"scene_ar": "عرض السعر يصل بالبريد صباح الثلاثاء، والرقمان فيه لا يطابقان حديث الأسبوع الماضي.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "The quotation is ready, and the price holds until the end of the month.",
+				"ar": "عرض السعر جاهز، والسعر ثابت حتى نهاية الشهر."
+			},
+			{
+				"who": "A",
+				"en": "The price is higher than the figure we discussed.",
+				"ar": "السعر أعلى من الرقم الذي ناقشناه."
+			},
+			{
+				"who": "B",
+				"en": "The figure you discussed was for one pallet, and this is two.",
+				"ar": "الرقم الذي ناقشتموه كان لمنصّة واحدة، وهذا لمنصّتين."
+			},
+			{
+				"who": "A",
+				"en": "Then set out the two prices side by side so I can see the difference.",
+				"ar": "إذن اعرض السعرين جنبًا إلى جنب حتى أرى الفرق."
+			},
+			{
+				"who": "B",
+				"en": "One pallet is four thousand, two are seven thousand two hundred.",
+				"ar": "المنصّة الواحدة أربعة آلاف، والمنصّتان سبعة آلاف ومئتان."
+			},
+			{
+				"who": "A",
+				"en": "So the second pallet costs three thousand two hundred. That is not the incentive you described.",
+				"ar": "إذن المنصّة الثانية تكلّف ثلاثة آلاف ومئتين. هذا ليس الحافز الذي وصفته."
+			},
+			{
+				"who": "B",
+				"en": "The incentive is on payment: two per cent if you pay within ten days.",
+				"ar": "الحافز على الدفع: اثنان في المئة إن دفعتم خلال عشرة أيام."
+			},
+			{
+				"who": "A",
+				"en": "And the deposit?",
+				"ar": "والعربون؟"
+			},
+			{
+				"who": "B",
+				"en": "Twenty per cent, and the rest on delivery.",
+				"ar": "عشرون في المئة، والباقي عند التسليم."
+			},
+			{
+				"who": "A",
+				"en": "Our requirement is that the work starts before June.",
+				"ar": "شرطنا الذي لابد منه أن يبدأ العمل قبل يونيو."
+			},
+			{
+				"who": "B",
+				"en": "It can start in May, provided that the deposit arrives this week.",
+				"ar": "يمكن أن يبدأ في مايو، بشرط أن يصل العربون هذا الأسبوع."
+			},
+			{
+				"who": "A",
+				"en": "May is acceptable. Now the penalty for late delivery.",
+				"ar": "مايو مقبول. والآن غرامة التأخير في التسليم."
+			},
+			{
+				"who": "B",
+				"en": "One per cent a week, up to five per cent.",
+				"ar": "واحد في المئة في الأسبوع، حتى خمسة في المئة."
+			},
+			{
+				"who": "A",
+				"en": "We pushed back on that in March and you agreed to a fixed amount.",
+				"ar": "دفعنا بموقف مضاد تجاه ذلك في مارس ووافقتم على مبلغ ثابت."
+			},
+			{
+				"who": "B",
+				"en": "A fixed sum is possible, but then the maximum order drops to five hundred.",
+				"ar": "المبلغ الثابت ممكن، لكن أقصى طلب ينخفض إلى خمسمئة."
+			},
+			{
+				"who": "A",
+				"en": "Put both versions in writing and I will take them to my manager.",
+				"ar": "اكتب النسختين وأنا آخذهما إلى مديري."
+			},
+			{
+				"who": "B",
+				"en": "I will send the formal offer tonight and an informal summary now.",
+				"ar": "سأرسل العرض الرسمي الليلة وملخّصًا غير رسمي الآن."
+			},
+			{
+				"who": "A",
+				"en": "Good. And the warranty, is it still one year?",
+				"ar": "جيد. والضمان، هل ما زال سنة؟"
+			},
+			{
+				"who": "B",
+				"en": "It is, and the limitation is on parts, not on labour.",
+				"ar": "نعم، والقيد على قطع الغيار، لا على العمل."
+			},
+			{
+				"who": "A",
+				"en": "Then I have what I need for the first meeting.",
+				"ar": "إذن لديّ ما أحتاجه للاجتماع الأول."
+			}
+		]
+	},
+	{
+		"id": "D127",
+		"title_ar": "الاعتراض",
+		"title_en": "The objection",
+		"scene_ar": "بعد أسبوع، الطاولة نفسها، والاعتراض ليس الذي توقّعه أحد.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "My object is not the price, it is the payment date.",
+				"ar": "اعتراضي ليس على السعر، بل على تاريخ الدفع."
+			},
+			{
+				"who": "B",
+				"en": "The date is thirty days, which is standard.",
+				"ar": "التاريخ ثلاثون يومًا، وهذا هو المعتاد."
+			},
+			{
+				"who": "A",
+				"en": "Standard for you. For us the money leaves before the goods arrive.",
+				"ar": "معتاد عندكم. عندنا يخرج المال قبل وصول البضاعة."
+			},
+			{
+				"who": "B",
+				"en": "If we move to fifteen days, the price has to rise.",
+				"ar": "إن انتقلنا إلى خمسة عشر يومًا، فعلى السعر أن يرتفع."
+			},
+			{
+				"who": "A",
+				"en": "Then do not move the date. Move the deposit instead.",
+				"ar": "إذن لا تحرّك التاريخ. حرّك العربون بدلًا من ذلك."
+			},
+			{
+				"who": "B",
+				"en": "Lower the deposit from twenty to ten per cent?",
+				"ar": "أخفّض العربون من عشرين إلى عشرة في المئة؟"
+			},
+			{
+				"who": "A",
+				"en": "Ten, provided that the penalty stays as it is.",
+				"ar": "عشرة، بشرط أن تبقى الغرامة كما هي."
+			},
+			{
+				"who": "B",
+				"en": "That is two concessions from us and one from you.",
+				"ar": "هذا تنازلان منّا وتنازل واحد منكم."
+			},
+			{
+				"who": "A",
+				"en": "The one from me is the penalty, and it is worth more than a deposit.",
+				"ar": "التنازل مني هو الغرامة، وهو أثمن من عربون."
+			},
+			{
+				"who": "B",
+				"en": "I will take it to my partner. He is the one who will object.",
+				"ar": "سآخذه إلى شريكي. هو من سيعترض."
+			},
+			{
+				"who": "A",
+				"en": "What will your partner object to?",
+				"ar": "علامَ سيعترض شريكك؟"
+			},
+			{
+				"who": "B",
+				"en": "The mutual risk. If you cancel in May, we hold two pallets.",
+				"ar": "المخاطرة المتبادلة. إن ألغيتم في مايو، نبقى بمنصّتين."
+			},
+			{
+				"who": "A",
+				"en": "Then write a cancellation term: we pay the expense of the pallets, not the full order.",
+				"ar": "إذن اكتب بند إلغاء: ندفع مصروف المنصّتين، لا الطلب كله."
+			},
+			{
+				"who": "B",
+				"en": "That is fair, and it is cheaper for us than a court.",
+				"ar": "هذا منصف، وهو أرخص لنا من محكمة."
+			},
+			{
+				"who": "A",
+				"en": "It is cheaper for both of us, which is why it will hold.",
+				"ar": "إنه أرخص لنا جميعًا، ولهذا سيصمد."
+			},
+			{
+				"who": "B",
+				"en": "The percentage matters. Twenty per cent of the order?",
+				"ar": "النسبة المئوية مهمة. عشرون في المئة من الطلب؟"
+			},
+			{
+				"who": "A",
+				"en": "Twenty, and the deposit counts against it.",
+				"ar": "عشرون، ويُحسب منها العربون."
+			},
+			{
+				"who": "B",
+				"en": "Agreed. I will put the three terms in one page.",
+				"ar": "اتفقنا. سأضع البنود الثلاثة في صفحة واحدة."
+			},
+			{
+				"who": "A",
+				"en": "One page is worthwhile, even if it takes a second meeting.",
+				"ar": "صفحة واحدة تستحق العناء، حتى لو احتاجت اجتماعًا ثانيًا."
+			},
+			{
+				"who": "B",
+				"en": "It will take a second meeting. He will bargain over the twenty.",
+				"ar": "سيحتاج اجتماعًا ثانيًا. سيساوم على العشرين."
+			},
+			{
+				"who": "A",
+				"en": "Then let him. The number that matters is the date, not the percentage.",
+				"ar": "فليفعل. الرقم المهم هو التاريخ، لا النسبة."
+			}
+		]
+	},
+	{
+		"id": "D128",
+		"title_ar": "الاتفاق",
+		"title_en": "The agreement",
+		"scene_ar": "بعد أسبوعين، أربع صفحات على الطاولة، ومدير يقرأ الملحق أخيرًا.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "C",
+				"en": "The supplier has sent the formal offer, and it is four pages.",
+				"ar": "أرسل المورّد العرض الرسمي، وهو أربع صفحات."
+			},
+			{
+				"who": "A",
+				"en": "The one page we agreed is in there as an appendix.",
+				"ar": "الصفحة الواحدة التي اتفقنا عليها موجودة كملحق."
+			},
+			{
+				"who": "C",
+				"en": "An appendix is not a term. Put it in the body or it will be forgotten.",
+				"ar": "الملحق ليس بندًا. ضعه في المتن وإلا سيُنسى."
+			},
+			{
+				"who": "A",
+				"en": "I will ask them to extend the appendix into the second page.",
+				"ar": "سأطلب منهم أن يمدّدوا الملحق إلى الصفحة الثانية."
+			},
+			{
+				"who": "C",
+				"en": "Which point did we win them over on?",
+				"ar": "في أي نقطة كسبنا تأييدهم؟"
+			},
+			{
+				"who": "A",
+				"en": "The payment date, fifteen days, and the deposit at ten per cent.",
+				"ar": "تاريخ الدفع، خمسة عشر يومًا، والعربون عشرة في المئة."
+			},
+			{
+				"who": "C",
+				"en": "And what did we give up?",
+				"ar": "وماذا تنازلنا عنه؟"
+			},
+			{
+				"who": "A",
+				"en": "The penalty. It stays at one per cent a week.",
+				"ar": "الغرامة. تبقى واحدًا في المئة في الأسبوع."
+			},
+			{
+				"who": "C",
+				"en": "That was a costly concession if the delivery slips.",
+				"ar": "كان ذلك تنازلًا مكلفًا إن تأخّر التسليم."
+			},
+			{
+				"who": "A",
+				"en": "It was the only way to keep the date, and the date is what we need.",
+				"ar": "كان الطريق الوحيد للحفاظ على التاريخ، والتاريخ هو ما نحتاجه."
+			},
+			{
+				"who": "C",
+				"en": "What about the warranty?",
+				"ar": "وماذا عن الضمان؟"
+			},
+			{
+				"who": "A",
+				"en": "One year on parts, and labour is included.",
+				"ar": "سنة على قطع الغيار، والعمل مشمول."
+			},
+			{
+				"who": "C",
+				"en": "Is that written?",
+				"ar": "هل ذلك مكتوب؟"
+			},
+			{
+				"who": "A",
+				"en": "It is, on the third page, in the same term as the limitation.",
+				"ar": "نعم، في الصفحة الثالثة، في البند نفسه الذي فيه القيد."
+			},
+			{
+				"who": "C",
+				"en": "Good. Now the bid from the other company.",
+				"ar": "جيد. والآن عرض الشركة الأخرى."
+			},
+			{
+				"who": "A",
+				"en": "They bid lower, but they turned down the June date.",
+				"ar": "قدّموا عرضًا أقل، لكنهم رفضوا تاريخ يونيو."
+			},
+			{
+				"who": "C",
+				"en": "Then they are not cheaper, they are later.",
+				"ar": "إذن ليسوا أرخص، بل متأخرين."
+			},
+			{
+				"who": "A",
+				"en": "That is what I told them, and they backed down on the date after that.",
+				"ar": "هذا ما قلته لهم، وتراجعوا عن موقفهم في التاريخ بعد ذلك."
+			},
+			{
+				"who": "C",
+				"en": "Did they? Then ask for a second quotation from them as well.",
+				"ar": "فعلًا؟ إذن اطلب عرض سعر ثانيًا منهم أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "I will. A verbal promise is not a term, and I want it in writing.",
+				"ar": "سأفعل. الوعد الشفهي ليس بندًا، وأريده كتابةً."
+			},
+			{
+				"who": "C",
+				"en": "And the acceptance? Who signs for us?",
+				"ar": "والقبول؟ من يوقّع عنّا؟"
+			},
+			{
+				"who": "A",
+				"en": "You sign, and I witness. The agreement is renewed in March either way.",
+				"ar": "أنت توقّع، وأنا أشهد. والاتفاق يجدّد في مارس على أي حال."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u11.ts
+var B2U11_AR = {
+	"B2U11-1": "اتفاق",
+	"B2U11-2": "يتفاوض",
+	"B2U11-3": "اقتراح",
+	"B2U11-4": "بند",
+	"B2U11-5": "يهتم بشراء أو مشاركة",
+	"B2U11-6": "رسمي",
+	"B2U11-7": "غير رسمي",
+	"B2U11-8": "شرط لابد منه",
+	"B2U11-9": "عرض سعر مكتوب",
+	"B2U11-10": "دفعة",
+	"B2U11-11": "مصروف",
+	"B2U11-12": "نسبة مئوية",
+	"B2U11-13": "غرامة",
+	"B2U11-14": "عربون",
+	"B2U11-15": "اعتراض",
+	"B2U11-16": "تنازل",
+	"B2U11-17": "متبادل",
+	"B2U11-18": "يساوم",
+	"B2U11-19": "يسوّي",
+	"B2U11-20": "انسحاب",
+	"B2U11-21": "يرفض",
+	"B2U11-22": "أقصى",
+	"B2U11-23": "أدنى",
+	"B2U11-24": "يخفّض",
+	"B2U11-25": "قيد",
+	"B2U11-26": "مكلف",
+	"B2U11-27": "يستحق العناء",
+	"B2U11-28": "يمدّد",
+	"B2U11-29": "يجدّد",
+	"B2U11-30": "قبول",
+	"B2U11-31": "يقدّم عرضًا بسعر",
+	"B2U11-32": "شفهي",
+	"B2U11-33": "حافز",
+	"B2U11-34": "يكسب تأييد أحد",
+	"B2U11-35": "يتراجع عن مطلبه",
+	"B2U11-36": "يرفض عرضًا"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -48001,7 +49019,8 @@ var UNITS = [
 	B2U7,
 	B2U8,
 	B2U9,
-	B2U10
+	B2U10,
+	B2U11
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -48027,7 +49046,8 @@ var AR_FILES = {
 	B2U7: B2U7_AR,
 	B2U8: B2U8_AR,
 	B2U9: B2U9_AR,
-	B2U10: B2U10_AR
+	B2U10: B2U10_AR,
+	B2U11: B2U11_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -48064,7 +49084,8 @@ var D = {
 		B2U7_UNIT,
 		B2U8_UNIT,
 		B2U9_UNIT,
-		B2U10_UNIT
+		B2U10_UNIT,
+		B2U11_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -48094,7 +49115,8 @@ var D = {
 		...B2U7_GRAMMAR,
 		...B2U8_GRAMMAR,
 		...B2U9_GRAMMAR,
-		...B2U10_GRAMMAR
+		...B2U10_GRAMMAR,
+		...B2U11_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -48124,7 +49146,8 @@ var D = {
 		...B2U7_DIALOGUES,
 		...B2U8_DIALOGUES,
 		...B2U9_DIALOGUES,
-		...B2U10_DIALOGUES
+		...B2U10_DIALOGUES,
+		...B2U11_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -48154,7 +49177,8 @@ var D = {
 		...B2U7_PATTERNS,
 		...B2U8_PATTERNS,
 		...B2U9_PATTERNS,
-		...B2U10_PATTERNS
+		...B2U10_PATTERNS,
+		...B2U11_PATTERNS
 	]
 };
 // src/ar.ts
@@ -48338,6 +49362,39 @@ function avoidGlosses(w) {
 }
 // src/listening.ts
 var LISTEN_QUESTIONS = {
+	D126: [{
+		q: "In Listening 1, what is the incentive Hassan describes?",
+		options: [
+			"Two per cent off if they pay within ten days.",
+			"A lower price on the second pallet.",
+			"Free delivery in May.",
+			"A longer warranty."
+		],
+		answer: 0,
+		why: "\"The incentive is on payment: two per cent if you pay within ten days.\""
+	}],
+	D127: [{
+		q: "In Listening 2, what does Farida offer instead of moving the payment date?",
+		options: [
+			"A larger deposit.",
+			"A lower deposit.",
+			"A higher penalty.",
+			"A shorter warranty."
+		],
+		answer: 1,
+		why: "\"Then do not move the date. Move the deposit instead.\""
+	}],
+	D128: [{
+		q: "In Listening 3, what does the manager say about the appendix?",
+		options: [
+			"An appendix is not a term and must go in the body.",
+			"The appendix is the best part of the offer.",
+			"The appendix should be removed.",
+			"The appendix replaces the warranty."
+		],
+		answer: 0,
+		why: "\"An appendix is not a term. Put it in the body or it will be forgotten.\""
+	}],
 	D123: [{
 		q: "In Listening 1, what does Youssef say the fourth slide should be?",
 		options: [
@@ -53201,6 +54258,19 @@ var LISTEN_ROLES = {
 		a: "يوسف",
 		b: "رنا"
 	},
+	D126: {
+		a: "فريدة",
+		b: "حسن"
+	},
+	D127: {
+		a: "فريدة",
+		b: "حسن"
+	},
+	D128: {
+		a: "فريدة",
+		b: "حسن",
+		c: "المدير"
+	},
 	D123: {
 		a: "سلمى",
 		b: "يوسف"
@@ -53332,6 +54402,9 @@ var DLG_AUDIO = {
 	D102: "/assets/D102-BFRMWjdj.mp3",
 	D103: "/assets/D103-DPFeRM8s.mp3",
 	D104: "/assets/D104-B2SVa19H.mp3",
+	D126: "/assets/D126-BWuuZcoD.mp3",
+	D127: "/assets/D127-DnDkjtlZ.mp3",
+	D128: "/assets/D128-DZK9iDSZ.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
 	D124: "/assets/D124-CKgzDM4i.mp3",
 	D125: "/assets/D125-BF7l3EUB.mp3",
@@ -55362,6 +56435,181 @@ var B2U10_EXAM = [
 		"audioId": "D125"
 	}
 ];
+// src/data/b2u11exam.ts
+var B2U11_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Their ___ is cheaper, but it leaves out the warranty.",
+		"options": [
+			"proposal",
+			"penalty",
+			"deposit",
+			"bid"
+		],
+		"answer": 0,
+		"why": "A proposal is a plan put forward for the other side."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Ask for a ___ with the delivery included.",
+		"options": [
+			"quotation",
+			"payment",
+			"expense",
+			"term"
+		],
+		"answer": 0,
+		"why": "A quotation is a written price for a stated job."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ for late delivery is one per cent a week.",
+		"options": [
+			"penalty",
+			"incentive",
+			"concession",
+			"interest"
+		],
+		"answer": 0,
+		"why": "A penalty is a charge for breaking a term."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "We made one ___: they pay in four parts instead of three.",
+		"options": [
+			"concession",
+			"agreement",
+			"limitation",
+			"withdrawal"
+		],
+		"answer": 0,
+		"why": "A concession is something given up to reach agreement."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Two suppliers are ___ in the smaller order.",
+		"options": [
+			"interested",
+			"mutual",
+			"formal",
+			"worthwhile"
+		],
+		"answer": 0,
+		"why": "Interested means wanting to buy or take part."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "They agreed to ___ the deadline by ten days.",
+		"options": [
+			"extend",
+			"renew",
+			"settle",
+			"lower"
+		],
+		"answer": 0,
+		"why": "Extend means make a period longer."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence states a condition you accept?",
+		"options": [
+			"We accept the price, provided that delivery stays in June.",
+			"We accept the price, provided delivery staying in June.",
+			"We accept the price, provided that delivery stay in June.",
+			"We accept the price, provided to delivery in June."
+		],
+		"answer": 0,
+		"why": "Provided that is followed by a subject and a full verb."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“Provided that the deposit is paid, the work starts on Monday.” What does this mean?",
+		"options": [
+			"The work starts on Monday only if the deposit is paid.",
+			"The work starts on Monday whatever happens.",
+			"The deposit is paid on Monday.",
+			"The work cannot start at all."
+		],
+		"answer": 0,
+		"why": "Provided that names the condition the other clause depends on."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "The supplier's penalty is too high and you want it changed. What do you say?",
+		"options": [
+			"We pushed back on the penalty.",
+			"We pushed back the penalty.",
+			"We pushed back on them the penalty.",
+			"We pushed the penalty back on."
+		],
+		"answer": 0,
+		"why": "Push back takes on and the topic, with no personal object."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **push back** correctly?",
+		"options": [
+			"If they push back on the date, offer the smaller order first.",
+			"If they push back the date, offer the smaller order first.",
+			"If they push back on the date them, offer the smaller order.",
+			"If they push the date back on, offer the smaller order."
+		],
+		"answer": 0,
+		"why": "Push back on + topic is the fixed shape."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what is the incentive Hassan describes?",
+		"options": [
+			"Two per cent off if they pay within ten days.",
+			"A lower price on the second pallet.",
+			"Free delivery in May.",
+			"A longer warranty."
+		],
+		"answer": 0,
+		"why": "\"The incentive is on payment: two per cent if you pay within ten days.\"",
+		"audioId": "D126"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does Farida offer instead of moving the payment date?",
+		"options": [
+			"A larger deposit.",
+			"A lower deposit.",
+			"A higher penalty.",
+			"A shorter warranty."
+		],
+		"answer": 1,
+		"why": "\"Then do not move the date. Move the deposit instead.\" then \"Lower the deposit from twenty to ten per cent?\"",
+		"audioId": "D127"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does the manager say about the appendix?",
+		"options": [
+			"An appendix is not a term and must go in the body.",
+			"The appendix is the best part of the offer.",
+			"The appendix should be removed.",
+			"The appendix replaces the warranty."
+		],
+		"answer": 0,
+		"why": "\"An appendix is not a term. Put it in the body or it will be forgotten.\"",
+		"audioId": "D128"
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -55399,7 +56647,8 @@ var UNIT_DIALOGUE = {
 	B2U7: "D114",
 	B2U8: "D117",
 	B2U9: "D120",
-	B2U10: "D123"
+	B2U10: "D123",
+	B2U11: "D126"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -55598,6 +56847,11 @@ var UNIT_TEXTS = {
 		"D123",
 		"D124",
 		"D125"
+	],
+	B2U11: [
+		"D126",
+		"D127",
+		"D128"
 	]
 };
 // src/UnitExam.tsx
@@ -55637,6 +56891,15 @@ function pickWordItems(pool, metWords, askedIds, need) {
 	return out;
 }
 function buildItems(unitId) {
+	if (unitId === "B2U11") return B2U11_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
 	if (unitId === "B2U10") return B2U10_EXAM.map((item) => {
 		const options = shuffle(item.options);
 		return {

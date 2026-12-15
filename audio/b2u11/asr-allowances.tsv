@@ -1,0 +1,7 @@
+clip	expected	heard
+B2U11-36-natural.mp3	thewordisturndown	thewordisturneddown | word 1: 'tˈɜːn' vs 'tˈɜːnd', 1 phoneme(s)
+B2U11-36-slow.mp3	thewordisturndown	thewordisturneddown | word 1: 'tˈɜːn' vs 'tˈɜːnd', 1 phoneme(s)
+B2U11S-14-sentence.mp3	theywantadepositoftwentypercentbeforetheystart	theywantadepositoftwentypercentbeforetheystart | word split or stress only, 0 phoneme(s): 'ðeɪ wˈɔnt ɐ dᵻpˈɑːzɪt ʌv twˈɛnti pɚ sˈɛnt bᵻfˌɔːɹ ðeɪ stˈɑːɹt' vs 'ðeɪ wˈɔnt ɐ dᵻpˈɑːzɪt ʌv twˈɛnti pɚsˈɛnt bᵻfˌɔːɹ ðeɪ stˈɑːɹt'
+B2U11S-18-sentence.mp3	theybargainedforanhourandmovedthefigurebytwopercent	theybargainedforanhourandmovedthefigurebytwo | word split or stress only, 0 phoneme(s): 'ðeɪ bˈɑːɹɡɪnd fɚɹən ˈaʊɚ ænd mˈuːvd ðə fˈɪɡjɚ baɪ tˈuː pɚ sˈɛnt' vs 'ðeɪ bˈɑːɹɡɪnd fɚɹən ˈaʊɚ ænd mˈuːvd ðə fˈɪɡjɚ baɪ tˈuː pɚsˈɛnt'
+B2U11S-33-sentence.mp3	theincentiveforpayingearlyisatwopercenterduction	theincentiveforpayingearlyisatworeduction | word split or stress only, 0 phoneme(s): 'ðɪ ɪnsˈɛntɪv fɔːɹ pˈeɪɪŋ ˈɜːli ɪz ɐ tˈuː pɚ sˈɛnt ɹᵻdˈʌkʃən' vs 'ðɪ ɪnsˈɛntɪv fɔːɹ pˈeɪɪŋ ˈɜːli ɪz ɐ tˈuː pɚsˈɛnt ɹᵻdˈʌkʃən'
+B2U11S-9-sentence.mp3	askforaquotationwiththedeliveryincluded	askforquotationwiththedeliveryincluded | article missing from the transcript (recogniser), not from the line
