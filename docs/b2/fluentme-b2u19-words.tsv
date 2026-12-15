@@ -1,0 +1,33 @@
+n	headword	pos	cefrj_level	status	note
+1	source	noun	A2	selected	where a claim comes from
+2	evidence	noun	A2	selected	what shows a claim is true
+3	accurate	adjective	B1	selected	right in the detail, said of a figure or a quotation
+4	accuracy	noun	B1	selected	the noun for it
+5	authoritative	adjective	B2	selected	worth trusting because of who wrote it
+6	catalogue	noun	B2	selected	the list of what a library holds
+7	claim	noun	B1	selected	something said as true and not yet checked
+8	edition	noun	B1	selected	one printing of a book, and the one to cite
+9	editor	noun	A2	selected	the person who decides what is published
+10	editorial	noun	B2	selected	the page that gives the paper's own view
+11	extract	noun	B2	selected	a short piece taken out of a longer text
+12	footnote	noun	B2	selected	the note at the bottom that gives the source
+13	inaccurate	adjective	B2	selected	wrong in the detail, the polite word for wrong
+14	index	noun	B2	selected	the list at the back that finds a topic
+15	journal	noun	B1	selected	the serious magazine for one subject
+16	journalism	noun	B2	selected	the work of reporting, and its standards
+17	librarian	noun	B1	selected	the person who knows where it is
+18	origin	noun	B1	selected	where a thing started
+19	original	adjective	A2	selected	the first one, not a copy
+20	originality	noun	B2	selected	the quality of being new
+21	originate	verb	B2	selected	to start in a place or a person
+22	primary	adjective	B2	selected	first-hand, said of a source
+23	publisher	noun	B1	selected	the company that prints it
+24	quotable	adjective	B2	selected	short and strong enough to be quoted
+25	transcript	noun	B2	selected	the written record of what was said
+26	unreliable	adjective	B2	selected	cannot be trusted to be right
+27	dated	adjective	B2	selected	showing its age, out of date
+28	draft	noun	B2	selected	a first version, not the final one
+29	edit	noun	B2	selected	to change a text before it is published
+30	researcher	noun	B1	selected	the person who does the work of finding out
+31	rumour	noun	A2	selected	something said by people with no proof
+32	recording	noun	B1	selected	the sound or video kept of an event
