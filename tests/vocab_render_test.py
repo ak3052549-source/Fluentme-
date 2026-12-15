@@ -33,8 +33,18 @@ def build():
         raise SystemExit('could not compile the data: ' + r.stderr[-1200:])
     node = ("const m=require(process.argv[1]+'/index.js');"
             "const units=m.D.units.map(u=>({id:u.id,declared:(u.vocab_ids||[]).length}));"
+            "const cards={};"
+            "m.D.units.forEach(u=>(u.vocab_ids||[]).forEach(id=>{cards[id]={id:id,unit:u.id};}));"
+            "const path=require('path');"
+            "Object.keys(cards).forEach(id=>{const u=cards[id].unit;"
+            "const n=/^B2U(\\d+)$/.exec(u);if(!n)return;"
+            "try{const mod=require(path.join(process.argv[1],'b2u'+n[1]+'.js'));"
+            "Object.keys(mod).forEach(k=>{if(Array.isArray(mod[k]))mod[k].forEach(w=>{"
+            "if(w&&w.id===id){cards[id].en=w.en;cards[id].pos=w.pos;}});});}catch(e){}});"
+            "const owner={};m.VOCAB.forEach(w=>{owner[String(w.en||'').trim().toLowerCase()]="
+            "{id:w.id,unit:w.unit,en:w.en};});"
             "console.log(JSON.stringify({vocab:m.VOCAB.map(w=>({id:w.id,unit:w.unit,en:w.en})),"
-            "units:units,alias:m.ALIAS||{}}));")
+            "units:units,alias:m.ALIAS||{},cards:Object.values(cards),owner:owner}));")
     got = subprocess.run(['node', '-e', node, base], capture_output=True, text=True,
                          env={**os.environ, 'NODE_PATH': os.path.join(ROOT, 'node_modules')})
     if got.returncode != 0:
@@ -71,6 +81,30 @@ def audit(vocab, units, alias, quiet=False):
     return dupes, short, b2_alias
 
 
+def dropped_cards(cards, vocab, owner):
+    """Every card the app does not keep, named, with the entry that holds its key.
+
+    The app keys VOCAB on `en.trim().toLowerCase()` across every list in UNITS, and
+    UNITS includes the topic words. So a unit card whose headword differs from an
+    existing entry only by case is not a duplicate the learner sees twice: it is a
+    card that disappears, and the audio build counts one word fewer than the unit
+    declares. B2U30 shipped "march" against the topic word "March" exactly this way.
+    """
+    kept = {w['id'] for w in vocab}
+    out = []
+    for c in cards:
+        if c['id'] in kept:
+            continue
+        if not str(c.get('unit') or '').startswith('B2'):
+            continue
+        if not str(c.get('en') or '').strip():
+            continue
+        key = str(c.get('en') or '').strip().lower()
+        out.append({'id': c['id'], 'unit': c['unit'], 'en': c.get('en'),
+                    'key': key, 'held_by': owner.get(key)})
+    return out
+
+
 def control():
     """The shape B2U18 actually shipped: a card the app drops, so the unit builds
     one card fewer than it declares. If this comes back empty, the check proves
@@ -89,6 +123,16 @@ def control():
     vocab[2]['en'] = 'CRASH\t'
     assert audit(vocab, units, {})[0], 'the comparison is not the app\'s comparison'
     print('Control: the shipped shape (crash twice, 2 declared, 1 built) is caught on all three rules.')
+    cards = [{'id': 'B2U30-29', 'unit': 'B2U30', 'en': 'march'},
+             {'id': 'B2U30-30', 'unit': 'B2U30', 'en': 'public'}]
+    vocab2 = [{'id': 'T-31', 'unit': None, 'en': 'March'},
+              {'id': 'B2U30-30', 'unit': 'B2U30', 'en': 'public'}]
+    owner2 = {'march': {'id': 'T-31', 'unit': None, 'en': 'March'},
+              'public': {'id': 'B2U30-30', 'unit': 'B2U30', 'en': 'public'}}
+    drops = dropped_cards(cards, vocab2, owner2)
+    assert len(drops) == 1 and drops[0]['id'] == 'B2U30-29', drops
+    assert drops[0]['held_by']['id'] == 'T-31', drops
+    print('Control: a card whose key a topic word holds is named, not silently dropped.')
 
 
 def check():
@@ -102,6 +146,14 @@ def check():
     for key, kept, dropped in dupes:
         print('FAIL duplicate headword %r: %s kept, %s dropped' % (key, kept, dropped))
     assert not dupes, '%d duplicated headword(s) across the level' % len(dupes)
+
+    # 1b. A card the app does not keep is named, with the entry that holds its key.
+    drops = dropped_cards(data['cards'], vocab, data['owner'])
+    for d in drops:
+        held = d['held_by'] or {}
+        print('FAIL %s card %r (%s) is not in the built vocabulary: its key %r is held by %s in %s'
+              % (d['unit'], d['en'], d['id'], d['key'], held.get('id'), held.get('unit') or 'the topic words'))
+    assert not drops, '%d card(s) the app does not keep' % len(drops)
 
     # 2. What the learner gets equals what the unit declares.
     rendered = {}
