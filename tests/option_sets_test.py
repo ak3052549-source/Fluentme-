@@ -1,0 +1,83 @@
+"""A practice item and an exam item must not be the same question.
+
+B2U24's grammar practice offered the exam's own four options, because one had been
+written from the other. Practice is where the learner meets the pattern and the exam
+is where it is tested, so sharing the options wastes one of them and tells the
+learner the exam answer before the exam does.
+
+The rule: within a unit, no two items may offer the same set of options, compared
+after trimming and casefolding each option and sorting the set.
+"""
+import json
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+DATA = os.path.join(ROOT, 'src/data')
+
+
+def load(path, name):
+    s = open(path, encoding='utf-8').read()
+    head = 'export const %s' % name
+    i = s.index(head) + len(head)
+    opens = [x for x in (s.find('[', i), s.find('{', i)) if x != -1]
+    return json.JSONDecoder().raw_decode(s[min(opens):])[0]
+
+
+def sets_of_unit(n):
+    out = []
+    g = os.path.join(DATA, 'b2u%dgrammar.ts' % n)
+    e = os.path.join(DATA, 'b2u%dexam.ts' % n)
+    if not (os.path.exists(g) and os.path.exists(e)):
+        return out
+    for point in load(g, 'B2U%d_GRAMMAR' % n):
+        for ex in point.get('exercises', []):
+            out.append(('%s practice' % point['id'], ex.get('q', ''),
+                        tuple(sorted(o.strip().casefold() for o in ex['options']))))
+    for i, item in enumerate(load(e, 'B2U%d_EXAM' % n), 1):
+        out.append(('exam item %d' % i, item.get('prompt', ''),
+                    tuple(sorted(o.strip().casefold() for o in item['options']))))
+    return out
+
+
+def control():
+    """The exact shape B2U24 shipped: one practice item and one exam item offering
+    the same four strings. If this comes back clean the check proves nothing."""
+    items = [('B2G99 practice', 'Which sentence is right?',
+              tuple(sorted(['a, b, c.', 'a, that b, c.', 'a, b, c, it is.', 'a, b, are c.']))),
+             ('exam item 8', 'Which sentence is right?',
+              tuple(sorted(['a, b, c.', 'a, that b, c.', 'a, b, c, it is.', 'a, b, are c.'])))]
+    shared = shared_sets(items)
+    assert shared == [(0, 1)], shared
+    print('Control: the shipped shape (practice and exam sharing four options) is caught.')
+
+
+def shared_sets(items):
+    out = []
+    for i in range(len(items)):
+        for j in range(i + 1, len(items)):
+            if items[i][2] == items[j][2]:
+                out.append((i, j))
+    return out
+
+
+def check():
+    control()
+    bad = []
+    units = 0
+    for n in range(1, 41):
+        items = sets_of_unit(n)
+        if not items:
+            continue
+        units += 1
+        for i, j in shared_sets(items):
+            bad.append((n, items[i][0], items[j][0]))
+    for n, a, b in bad:
+        print('FAIL B2U%d: %s and %s offer the same options' % (n, a, b))
+    print('Option sets: %d unit(s) checked, %d shared set(s).' % (units, len(bad)))
+    assert not bad, '%d pair(s) of items sharing their options' % len(bad)
+
+
+if __name__ == '__main__':
+    check()

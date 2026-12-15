@@ -37,24 +37,24 @@ export const B2U24_GRAMMAR = [
         "exercises": [
             {
                 "kind": "choice",
-                "q": "Which sentence uses a non-defining relative clause correctly?",
+                "q": "Which sentence adds extra information between commas?",
                 "options": [
-                    "The side door, which is locked after eight, is the only entrance for a chair.",
-                    "The side door, which is locked after eight, are the only entrance for a chair.",
-                    "The side door, that is locked after eight, is the only entrance for a chair.",
-                    "The side door, which is locked after eight, it is the only entrance for a chair."
+                    "The manager, who had not measured the doorway, promised a ramp.",
+                    "The manager, that had not measured the doorway, promised a ramp.",
+                    "The manager, who had not measured the doorway, he promised a ramp.",
+                    "The manager, who had not measured the doorway, were promising a ramp."
                 ],
                 "answer": 0,
-                "why": "Two commas and no that: the clause is extra information."
+                "why": "Two commas and no that: the clause adds information rather than identifying."
             },
             {
                 "kind": "choice",
-                "q": "\"The manager, who had not measured the doorway, promised a ramp.\" What does the clause tell us?",
+                "q": "\"The letter, which two hundred people signed, asked for one thing.\" What does the clause tell us?",
                 "options": [
-                    "Extra information about a manager already identified.",
-                    "Which of several managers promised the ramp.",
-                    "That the manager measured the doorway.",
-                    "That the ramp was promised by somebody else."
+                    "Extra information about a letter already identified.",
+                    "Which of two letters was signed.",
+                    "That the two hundred people wrote the letter.",
+                    "That the letter asked for several things."
                 ],
                 "answer": 0,
                 "why": "A non-defining clause adds information; it does not identify."
