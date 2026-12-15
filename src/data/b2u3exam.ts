@@ -1,0 +1,181 @@
+// The 13-item unit exam for B2U3: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+export const B2U3_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "We ___ the electricity bill three ways at the end of each month.",
+        "options": [
+            "split",
+            "offend",
+            "alternate",
+            "tolerate"
+        ],
+        "answer": 0,
+        "why": "Split means share a cost between people.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "We wrote our ___ about cleaning on a sheet on the fridge.",
+        "options": [
+            "generosity",
+            "expectations",
+            "interruptions",
+            "shifts"
+        ],
+        "answer": 1,
+        "why": "An expectation is what you believe another person should do.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "I can ___ noise until eleven, but not after midnight.",
+        "options": [
+            "offend",
+            "tolerate",
+            "split",
+            "commute"
+        ],
+        "answer": 1,
+        "why": "Tolerate means accept something you do not like without complaining.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Leaving the front door open at night is ___ in a shared flat.",
+        "options": [
+            "neat",
+            "thoughtful",
+            "unacceptable",
+            "mature"
+        ],
+        "answer": 2,
+        "why": "Unacceptable means too bad to be allowed.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "We ___ over the cleaning rota and did not speak for a week.",
+        "options": [
+            "fell out",
+            "fitted in",
+            "hung out",
+            "dropped in"
+        ],
+        "answer": 0,
+        "why": "Fall out means stop being friendly after an argument.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "It took me a month to ___ with the other two.",
+        "options": [
+            "fall out",
+            "fit in",
+            "hang out",
+            "drop in"
+        ],
+        "answer": 1,
+        "why": "Fit in means feel accepted by the group.",
+        "asked": true
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence is correct when two people do the same thing to one another?",
+        "options": [
+            "We text themselves before we bring guests.",
+            "We text each other before we bring guests.",
+            "We text each other's before we bring guests.",
+            "We text one another's before we bring guests."
+        ],
+        "answer": 1,
+        "why": "Two people and a reciprocal action take each other, standing alone."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "“The three of them borrow one another's things.” What does this mean?",
+        "options": [
+            "Each of the three borrows things from the others.",
+            "They borrow things only from themselves.",
+            "Only two of the three borrow things.",
+            "They never borrow anything from anyone."
+        ],
+        "answer": 0,
+        "why": "One another with three people means each borrows from the others."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "A friend visits for ten minutes without arranging it. Which sentence describes this?",
+        "options": [
+            "She dropped in on Sunday.",
+            "She moved in on Sunday.",
+            "She stayed in on Sunday.",
+            "She put up on Sunday."
+        ],
+        "answer": 0,
+        "why": "Drop in is a short visit you did not arrange."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses drop in correctly?",
+        "options": [
+            "Drop on in me if you are passing.",
+            "Drop me on in if you are passing.",
+            "Drop in on me if you are passing.",
+            "Drop in me on if you are passing."
+        ],
+        "answer": 2,
+        "why": "Drop in takes on before the person you visit."
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, what do the three housemates agree about the kitchen?",
+        "options": [
+            "One person will clean it every day.",
+            "They will take turns, with one cooking, one cleaning and one resting, changing every Sunday.",
+            "They will pay someone to clean it.",
+            "They will stop cooking and order food."
+        ],
+        "answer": 1,
+        "why": "\"What if we alternate: one cooks, one cleans, one rests?\"",
+        "audioId": "D102"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, why does Youssef say he prefers that Dina knocked on his door?",
+        "options": [
+            "He would rather hear it from her than find another note.",
+            "He did not hear the television.",
+            "He wanted her to join him.",
+            "He had already turned the sound off."
+        ],
+        "answer": 0,
+        "why": "\"I would rather hear it from you than find another note.\"",
+        "audioId": "D103"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, what limit do Youssef and Rana agree for the guest?",
+        "options": [
+            "She can stay as long as she needs.",
+            "She must leave that night.",
+            "She can stay two more nights, until Thursday.",
+            "She can stay until the end of the month."
+        ],
+        "answer": 2,
+        "why": "\"Two more nights, until Thursday, and then she looks for somewhere else.\"",
+        "audioId": "D104"
+    }
+];

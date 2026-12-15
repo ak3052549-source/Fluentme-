@@ -189,11 +189,21 @@ def main():
         if pat.search(ts):
             ts = pat.sub(block + '\n', ts, count=1)
         else:
-            # Insert into the DRILL record itself, not the last object in the file:
-            # the file also holds the marathon tracks, and a block dropped there
-            # compiles as a key of the wrong record.
-            cut = ts.index('\n};', ts.index('export const DRILL:'))
-            ts = ts[:cut + 1] + block + ts[cut + 1:]
+            # Find the DRILL record's own closing brace by counting braces. The
+            # file also holds the marathon tracks, and a block dropped into the
+            # wrong record compiles as a key of the wrong type.
+            start = ts.index('export const DRILL:')
+            i = ts.index('{', start)
+            depth = 0
+            while True:
+                if ts[i] == '{':
+                    depth += 1
+                elif ts[i] == '}':
+                    depth -= 1
+                    if depth == 0:
+                        break
+                i += 1
+            ts = ts[:i] + block + ts[i:]
         open(ts_path, 'w', encoding='utf-8').write(ts)
         print('wrote public/drill/manifest.json and src/data/drill.ts')
     return 0

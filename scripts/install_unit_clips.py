@@ -58,12 +58,14 @@ def main():
             man = json.load(open(man_path, encoding='utf-8'))
         except Exception:
             man = None
-    if man and man.get('engine') == 'kokoro':
-        # The Kokoro generator wrote this manifest from the same card list, with
-        # the clip text and the voice that recorded it. Building it again here
-        # would replace that with the old engine's names and invent gloss clips
-        # for a level whose gloss is text. So the generator's manifest is kept.
-        print('%s: keeping the generator\'s manifest' % unit)
+    if man is not None:
+        # Any manifest that exists was written by the generator that made the
+        # clips, with the clip text and the voice that recorded them. Building it
+        # again here would replace that with the old engine's names and invent
+        # gloss clips for a level whose gloss is text. So an existing manifest is
+        # kept, whatever engine it names: this script copies clips and builds the
+        # drill, and it does not decide what a unit's audio is.
+        print('%s: keeping the existing manifest (%s)' % (unit, man.get('engine') or 'no engine field'))
     else:
         import make_clip_manifest
         man, _flagged = make_clip_manifest.build_manifest(unit)
@@ -86,31 +88,17 @@ def main():
             print('  ' + f)
         return 1
 
-    r = subprocess.run(['python3', 'scripts/build_drill.py', unit, '--manifest'], cwd=ROOT,
-                       capture_output=True, text=True)
+    # One writer for the track and for the two files that describe it: build_drill
+    # --write updates public/drill/manifest.json and the DRILL block in
+    # src/data/drill.ts from the same measurement, and adds the block when the
+    # unit is new. Patching drill.ts here as well meant two writers and a refusal
+    # the first time a unit did not already have a block.
+    r = subprocess.run(['python3', 'scripts/build_drill.py', unit, '--manifest', '--write'],
+                       cwd=ROOT, capture_output=True, text=True)
     print(r.stdout.splitlines()[0] if r.stdout else r.stderr)
     if r.returncode != 0:
         return 1
-    txt = r.stdout
-    block = txt.split('-- src/data/drill.ts block --\n', 1)[1].strip('\n')
-    block = '\n'.join([block.splitlines()[0].lstrip()] + block.splitlines()[1:])
-    entry = json.loads(txt.split('-- manifest entry --\n', 1)[1].split('\n-- src/data')[0].strip())
-
-    p = os.path.join(ROOT, 'src/data/drill.ts')
-    s = open(p, encoding='utf-8').read()
-    pat = re.compile(r'\n( +)%s: \{\n        duration: [0-9.]+,\n        entries: \[\n(?:            \{ i: \d+, id: "[^"]+", start: [0-9.]+ \},\n)+        \],\n    \},' % re.escape(unit))
-    hits = pat.findall(s)
-    if len(hits) != 1:
-        print('refusing to patch: %d blocks matched %s' % (len(hits), unit))
-        return 1
-    # keep the indentation the block already had
-    s = pat.sub(lambda m: '\n' + m.group(1) + block, s, count=1)
-    open(p, 'w', encoding='utf-8').write(s)
-
-    mp = os.path.join(ROOT, 'public/drill/manifest.json')
-    m = json.load(open(mp, encoding='utf-8'))
-    m['units'][unit] = entry
-    json.dump(m, open(mp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    entry = json.loads(r.stdout.split('-- manifest entry --\n', 1)[1].split('\n-- src/data')[0].strip())
     print('%s: %d entries, %.2f s, installed %d clips, manifest and drill.ts updated'
           % (unit, len(entry['entries']), entry['duration'], installed))
     return 0

@@ -29,10 +29,23 @@ SPEAKER_VOICE = {'A': 'af_heart', 'B': 'am_michael', 'C': 'af_bella'}
 
 
 def dialogues(ids):
-    path = os.path.join(ROOT, 'src/data/b2u2dialogues.ts')
-    s = open(path, encoding='utf-8').read()
-    allof = json.loads(s.split('= ', 1)[1].rstrip().rstrip(';'))
-    return [d for d in allof if not ids or d['id'] in ids]
+    """The dialogue data for the ids asked for, from whichever unit file holds them.
+
+    Each unit keeps its dialogues in its own file, so the file is found rather
+    than named: an id is enough to record it.
+    """
+    found = []
+    data = os.path.join(ROOT, 'src/data')
+    for name in sorted(os.listdir(data)):
+        if not name.endswith('dialogues.ts'):
+            continue
+        s = open(os.path.join(data, name), encoding='utf-8').read()
+        allof = json.loads(s.split('= ', 1)[1].rstrip().rstrip(';'))
+        found += [d for d in allof if not ids or d['id'] in ids]
+    missing = set(ids) - {d['id'] for d in found}
+    if missing:
+        raise SystemExit('no dialogue data for: %s' % ', '.join(sorted(missing)))
+    return found
 
 
 def main():

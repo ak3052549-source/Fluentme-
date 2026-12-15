@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D102: [
+        { q: "In Listening 1, what do the three housemates agree about the kitchen?", options: ["One person will clean it every day.", "They will take turns, with one cooking, one cleaning and one resting, changing every Sunday.", "They will pay someone to clean it.", "They will stop cooking and order food."], answer: 1, why: "\"What if we alternate: one cooks, one cleans, one rests?\"" },
+    ],
+    D103: [
+        { q: "In Listening 2, why does Youssef say he prefers that Dina knocked on his door?", options: ["He would rather hear it from her than find another note.", "He did not hear the television.", "He wanted her to join him.", "He had already turned the sound off."], answer: 0, why: "\"I would rather hear it from you than find another note.\"" },
+    ],
+    D104: [
+        { q: "In Listening 3, what limit do Youssef and Rana agree for the guest?", options: ["She can stay as long as she needs.", "She must leave that night.", "She can stay two more nights, until Thursday.", "She can stay until the end of the month."], answer: 2, why: "\"Two more nights, until Thursday, and then she looks for somewhere else.\"" },
+    ],
     D99: [
         { q: "In Listening 1, what does the agent say about the mark on the ceiling?", options: ["It is new and still wet.", "It came from an old leak that was repaired.", "It was caused by the last tenant's microwave.", "It is paint from the workshop years."], answer: 1, why: "\"That is from an old leak in the flat above. It was repaired and the boiler is guaranteed for two years.\"" },
     ],
@@ -1407,6 +1416,9 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; c?: string; r?
     D99: { a: 'الوسيط', b: 'كريم', c: 'هدى' },
     D100: { a: 'الوسيط', b: 'سامر' },
     D101: { a: 'المالك', b: 'سامر' },
+    D102: { a: 'رنا', b: 'يوسف', c: 'دينا' },
+    D103: { a: 'دينا', b: 'يوسف' },
+    D104: { a: 'يوسف', b: 'رنا' },
     D90: { a: 'أنت', b: 'صديقك' },
     D91: { a: 'أنت', b: 'صديقتك' },
     D92: { a: 'أنت', b: 'صديقك' },

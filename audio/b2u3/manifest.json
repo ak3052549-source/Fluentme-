@@ -1,0 +1,607 @@
+{
+ "unit": "B2U3",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B2U3-1-natural.mp3",
+   "text": "split",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-1-slow.mp3",
+   "text": "split",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-2-natural.mp3",
+   "text": "expectation",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-2-slow.mp3",
+   "text": "expectation",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-3-natural.mp3",
+   "text": "willing",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-3-slow.mp3",
+   "text": "willing",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-4-natural.mp3",
+   "text": "dispute",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-4-slow.mp3",
+   "text": "dispute",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-5-natural.mp3",
+   "text": "division",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-5-slow.mp3",
+   "text": "division",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-6-natural.mp3",
+   "text": "laptop",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-6-slow.mp3",
+   "text": "laptop",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-7-natural.mp3",
+   "text": "flexibility",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-7-slow.mp3",
+   "text": "flexibility",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-8-natural.mp3",
+   "text": "mature",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-8-slow.mp3",
+   "text": "mature",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-9-natural.mp3",
+   "text": "alternate",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-9-slow.mp3",
+   "text": "alternate",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-10-natural.mp3",
+   "text": "reluctant",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-10-slow.mp3",
+   "text": "reluctant",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-11-natural.mp3",
+   "text": "shift",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-11-slow.mp3",
+   "text": "shift",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-12-natural.mp3",
+   "text": "tolerate",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-12-slow.mp3",
+   "text": "tolerate",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-13-natural.mp3",
+   "text": "nightmare",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-13-slow.mp3",
+   "text": "nightmare",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-14-natural.mp3",
+   "text": "insult",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-14-slow.mp3",
+   "text": "insult",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-15-natural.mp3",
+   "text": "offend",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-15-slow.mp3",
+   "text": "offend",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-16-natural.mp3",
+   "text": "unacceptable",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-16-slow.mp3",
+   "text": "unacceptable",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-17-natural.mp3",
+   "text": "commute",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-17-slow.mp3",
+   "text": "commute",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-18-natural.mp3",
+   "text": "resolution",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-18-slow.mp3",
+   "text": "resolution",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-19-natural.mp3",
+   "text": "seldom",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-19-slow.mp3",
+   "text": "seldom",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-20-natural.mp3",
+   "text": "unwilling",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-20-slow.mp3",
+   "text": "unwilling",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-21-natural.mp3",
+   "text": "compromise",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-21-slow.mp3",
+   "text": "compromise",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-22-natural.mp3",
+   "text": "frankly",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-22-slow.mp3",
+   "text": "frankly",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-23-natural.mp3",
+   "text": "abruptly",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-23-slow.mp3",
+   "text": "abruptly",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-24-natural.mp3",
+   "text": "distraction",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-24-slow.mp3",
+   "text": "distraction",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-25-natural.mp3",
+   "text": "gently",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-25-slow.mp3",
+   "text": "gently",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-26-natural.mp3",
+   "text": "generosity",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-26-slow.mp3",
+   "text": "generosity",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-27-natural.mp3",
+   "text": "thoughtful",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-27-slow.mp3",
+   "text": "thoughtful",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-28-natural.mp3",
+   "text": "overtime",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-28-slow.mp3",
+   "text": "overtime",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-29-natural.mp3",
+   "text": "quarrel",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-29-slow.mp3",
+   "text": "quarrel",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-30-natural.mp3",
+   "text": "interruption",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-30-slow.mp3",
+   "text": "interruption",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-31-natural.mp3",
+   "text": "neat",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-31-slow.mp3",
+   "text": "neat",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-32-natural.mp3",
+   "text": "unreasonable",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-32-slow.mp3",
+   "text": "unreasonable",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-33-natural.mp3",
+   "text": "fit in",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-33-slow.mp3",
+   "text": "fit in",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-34-natural.mp3",
+   "text": "hang out",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-34-slow.mp3",
+   "text": "hang out",
+   "voice": "af_heart",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B2U3-35-natural.mp3",
+   "text": "fall out",
+   "voice": "af_heart",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B2U3-35-slow.mp3",
+   "text": "fall out",
+   "voice": "af_heart",
+   "speed": "slow"
+  }
+ ],
+ "gloss_clips": [],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B2U3S-1-sentence.mp3",
+   "text": "We split the electricity bill three ways at the end of each month.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-2-sentence.mp3",
+   "text": "We wrote our expectations about cleaning on a sheet on the fridge.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-3-sentence.mp3",
+   "text": "Is everyone willing to take one weekend a month?",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-4-sentence.mp3",
+   "text": "A small dispute about the bathroom turned into two days of silence.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-5-sentence.mp3",
+   "text": "The division of the chores was never discussed, so nobody did them.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-6-sentence.mp3",
+   "text": "His laptop sits on the kitchen table all week.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-7-sentence.mp3",
+   "text": "There is some flexibility about which night you cook.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-8-sentence.mp3",
+   "text": "The mature thing is to say it before you are angry.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-9-sentence.mp3",
+   "text": "We alternate the cleaning week by week.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-10-sentence.mp3",
+   "text": "He was reluctant to bring up the dishes a third time.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-11-sentence.mp3",
+   "text": "She works night shifts, so she sleeps in the afternoon.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-12-sentence.mp3",
+   "text": "I can tolerate noise until eleven, not after midnight.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-13-sentence.mp3",
+   "text": "The first month was a nightmare until we wrote the rules down.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-14-sentence.mp3",
+   "text": "A note on the fridge felt like an insult.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-15-sentence.mp3",
+   "text": "I did not mean to offend him by moving his things.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-16-sentence.mp3",
+   "text": "Leaving the front door open at night is unacceptable.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-17-sentence.mp3",
+   "text": "I commute an hour each way, so I am out of the flat by seven.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-18-sentence.mp3",
+   "text": "We reached a resolution without a quarrel.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-19-sentence.mp3",
+   "text": "He seldom washes up after himself.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-20-sentence.mp3",
+   "text": "He is unwilling to change his hours, so we changed ours.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-21-sentence.mp3",
+   "text": "We compromised on two nights each.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-22-sentence.mp3",
+   "text": "Frankly, the kitchen was left in a state again.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-23-sentence.mp3",
+   "text": "He moved out abruptly in the middle of the month.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-24-sentence.mp3",
+   "text": "The television is a distraction when I study at the kitchen table.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-25-sentence.mp3",
+   "text": "Say it gently the first time, or he will hear it as an attack.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-26-sentence.mp3",
+   "text": "His generosity with food made the flat friendly from the start.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-27-sentence.mp3",
+   "text": "A thoughtful housemate warns you before guests arrive.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-28-sentence.mp3",
+   "text": "Overtime pays well, but it leaves no evening for the flat.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-29-sentence.mp3",
+   "text": "A quarrel about the bin lasted three days.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-30-sentence.mp3",
+   "text": "Constant interruptions made it hard to finish my essay.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-31-sentence.mp3",
+   "text": "The flat stays neat when everyone does ten minutes a day.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-32-sentence.mp3",
+   "text": "It is unreasonable to expect silence all day in a shared flat.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-33-sentence.mp3",
+   "text": "It took me a month to fit in with the other two.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-34-sentence.mp3",
+   "text": "We hang out in the kitchen most evenings.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U3S-35-sentence.mp3",
+   "text": "We fall out over the cleaning rota about once a month.",
+   "voice": "af_heart"
+  }
+ ],
+ "dialogues": [],
+ "engine": "kokoro",
+ "voice": "af_heart",
+ "slots": 3
+}
