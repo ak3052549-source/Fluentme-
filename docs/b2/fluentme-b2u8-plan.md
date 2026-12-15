@@ -17,7 +17,12 @@ stall) rather than filler.
 One stem, one card: "amplifier" is in and "amplify" is out for that reason, and
 "refreshments" is in while the B2 noun "refresh" is out.
 
-## Still to write
+## Written and installed
+All 35 cards, two pattern boxes, grammar B2G8, three dialogues at 20/21/22
+turns, and a 13-item exam at 6/2/2/3. Recorded and verified: 105 word clips
+and 63 dialogue lines.
+
+## Original plan, kept for the record
 32 cards (sense, English example, Arabic example, short gloss), the three phrasal
 cards, two pattern boxes with a reason in Arabic on every wrong example, grammar
 B2G8, three dialogues, a 13-item exam, then the machine half.

@@ -12,6 +12,7 @@ import { B2U4_EXAM } from './data/b2u4exam';
 import { B2U5_EXAM } from './data/b2u5exam';
 import { B2U6_EXAM } from './data/b2u6exam';
 import { B2U7_EXAM } from './data/b2u7exam';
+import { B2U8_EXAM } from './data/b2u8exam';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
@@ -86,6 +87,12 @@ export function pickWordItems(pool: any[], metWords: any[], askedIds: Set<string
 }
 
 export function buildItems(unitId: string): Item[] {
+    if (unitId === 'B2U8') {
+        return B2U8_EXAM.map((item) => {
+            const options = shuffle(item.options);
+            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
+        });
+    }
     if (unitId === 'B2U7') {
         return B2U7_EXAM.map((item) => {
             const options = shuffle(item.options);

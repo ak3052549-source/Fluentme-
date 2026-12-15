@@ -17287,6 +17287,1010 @@ var B2U7_AR = {
 	"B2U7-35": "يتشارك مع أحد في عمل",
 	"B2U7-36": "يتواصل مع الناس ليسأل أو يعرض"
 };
+// src/data/b2u8.ts
+var B2U8 = [
+	{
+		"id": "B2U8-1",
+		"unit": "B2U8",
+		"en": "arrangement",
+		"pos": "اسم",
+		"sense": "the plan for how something will be done",
+		"ex_en": "The arrangement is simple: one door in, one door out",
+		"ex_ar": "الترتيب بسيط: باب للدخول وباب للخروج.",
+		"section": "B2U8S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-2",
+		"unit": "B2U8",
+		"en": "invitation",
+		"pos": "اسم",
+		"sense": "a written or spoken request to come",
+		"ex_en": "The invitation says seven, but the doors open at six thirty",
+		"ex_ar": "تقول الدعوة السابعة، لكن الأبواب تفتح في السادسة والنصف.",
+		"section": "B2U8S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-3",
+		"unit": "B2U8",
+		"en": "capacity",
+		"pos": "اسم",
+		"sense": "the most people a place can hold",
+		"ex_en": "The hall's capacity is two hundred, and we have sold two hundred and ten",
+		"ex_ar": "سعة القاعة مئتا شخص، وقد بعنا مئتين وعشرة.",
+		"section": "B2U8S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-4",
+		"unit": "B2U8",
+		"en": "entry",
+		"pos": "اسم",
+		"sense": "the act of going in, or the way in",
+		"ex_en": "Entry is free for students with a card",
+		"ex_ar": "الدخول مجاني للطلاب الذين معهم بطاقة.",
+		"section": "B2U8S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-5",
+		"unit": "B2U8",
+		"en": "opening",
+		"pos": "اسم",
+		"sense": "the first part of an event, when it starts officially",
+		"ex_en": "The opening is at seven sharp, with two short speeches",
+		"ex_ar": "الافتتاح في السابعة تمامًا، بخطابين قصيرين.",
+		"section": "B2U8S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-6",
+		"unit": "B2U8",
+		"en": "session",
+		"pos": "اسم",
+		"sense": "one period of an event with its own activity",
+		"ex_en": "The second session is the panel, and it lasts an hour",
+		"ex_ar": "الجلسة الثانية هي الحوار، وتستمر ساعة.",
+		"section": "B2U8S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-7",
+		"unit": "B2U8",
+		"en": "register",
+		"pos": "اسم",
+		"sense": "an official list of names",
+		"ex_en": "Your name is on the register at the door",
+		"ex_ar": "اسمك في السجل عند الباب.",
+		"section": "B2U8S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-8",
+		"unit": "B2U8",
+		"en": "workshop",
+		"pos": "اسم",
+		"sense": "a session where people learn by doing",
+		"ex_en": "The morning workshop needs thirty chairs and one long table",
+		"ex_ar": "تحتاج ورشة العمل الصباحية ثلاثين كرسيًّا وطاولة طويلة.",
+		"section": "B2U8S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-9",
+		"unit": "B2U8",
+		"en": "closure",
+		"pos": "اسم",
+		"sense": "the act of shutting a place, or the time it shuts",
+		"ex_en": "The closure of the road starts at six, so tell the guests to come from the north",
+		"ex_ar": "إغلاق الطريق يبدأ في السادسة، فأخبر الضيوف أن يأتوا من الشمال.",
+		"section": "B2U8S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-10",
+		"unit": "B2U8",
+		"en": "facilities",
+		"pos": "اسم",
+		"sense": "the rooms and equipment a place provides",
+		"ex_en": "The hall's facilities include two kitchens and a lift",
+		"ex_ar": "مرافق القاعة تشمل مطبخين ومصعدًا.",
+		"section": "B2U8S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-11",
+		"unit": "B2U8",
+		"en": "technical",
+		"pos": "صفة",
+		"sense": "connected with the machines and equipment",
+		"ex_en": "The technical check is at four, two hours before the doors",
+		"ex_ar": "الفحص التقني في الرابعة، قبل فتح الأبواب بساعتين.",
+		"section": "B2U8S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-12",
+		"unit": "B2U8",
+		"en": "lighting",
+		"pos": "اسم",
+		"sense": "the way a place is lit",
+		"ex_en": "The lighting is too bright for the film, so we lower it at eight",
+		"ex_ar": "الإضاءة قوية جدًا على الفيلم، فنخفضها في الثامنة.",
+		"section": "B2U8S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-13",
+		"unit": "B2U8",
+		"en": "microphone",
+		"pos": "اسم",
+		"sense": "the thing you speak into so everyone hears",
+		"ex_en": "Hand the microphone to whoever asks the second question",
+		"ex_ar": "مرّر الميكروفون إلى من يسأل السؤال الثاني.",
+		"section": "B2U8S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-14",
+		"unit": "B2U8",
+		"en": "amplifier",
+		"pos": "اسم",
+		"sense": "the machine that makes sound louder",
+		"ex_en": "The amplifier hums when the lights are on the same line",
+		"ex_ar": "يصدر مضخّم الصوت طنينًا حين تكون الأضواء على الخط نفسه.",
+		"section": "B2U8S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-15",
+		"unit": "B2U8",
+		"en": "screen",
+		"pos": "فعل",
+		"sense": "show a film or pictures on a screen",
+		"ex_en": "We screen the short film at half past seven",
+		"ex_ar": "نعرض الفيلم القصير في السابعة والنصف.",
+		"section": "B2U8S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-16",
+		"unit": "B2U8",
+		"en": "usher",
+		"pos": "فعل",
+		"sense": "show people to their seats",
+		"ex_en": "Two students usher the guests to the front rows",
+		"ex_ar": "طالبان يُدخلان الضيوف إلى الصفوف الأمامية.",
+		"section": "B2U8S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-17",
+		"unit": "B2U8",
+		"en": "handout",
+		"pos": "اسم",
+		"sense": "a sheet given to people at an event",
+		"ex_en": "Put the handout on every seat before the doors open",
+		"ex_ar": "ضع الورقة الموزَّعة على كل مقعد قبل فتح الأبواب.",
+		"section": "B2U8S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-18",
+		"unit": "B2U8",
+		"en": "leaflet",
+		"pos": "اسم",
+		"sense": "a printed sheet with information",
+		"ex_en": "The leaflet about next month's event is at the door",
+		"ex_ar": "منشور فعالية الشهر القادم عند الباب.",
+		"section": "B2U8S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-19",
+		"unit": "B2U8",
+		"en": "display",
+		"pos": "فعل",
+		"sense": "put something where people can see it",
+		"ex_en": "We display the sponsors' names above the stage",
+		"ex_ar": "نعرض أسماء الرعاة فوق المسرح.",
+		"section": "B2U8S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-20",
+		"unit": "B2U8",
+		"en": "refreshments",
+		"pos": "اسم",
+		"sense": "small food and drink at an event",
+		"ex_en": "Refreshments are in the back room, not in the hall",
+		"ex_ar": "المرطّبات في الغرفة الخلفية، لا في القاعة.",
+		"section": "B2U8S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-21",
+		"unit": "B2U8",
+		"en": "security",
+		"pos": "اسم",
+		"sense": "the people and measures that keep an event safe",
+		"ex_en": "Security counts the room twice before the opening",
+		"ex_ar": "الأمن يعدّ الحاضرين مرتين قبل الافتتاح.",
+		"section": "B2U8S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-22",
+		"unit": "B2U8",
+		"en": "applause",
+		"pos": "اسم",
+		"sense": "the sound of people clapping",
+		"ex_en": "The applause lasted longer than the speech",
+		"ex_ar": "استمرّ التصفيق أطول من الخطاب.",
+		"section": "B2U8S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-23",
+		"unit": "B2U8",
+		"en": "facilitate",
+		"pos": "فعل",
+		"sense": "make something easier to happen",
+		"ex_en": "A second door would facilitate the entry at seven",
+		"ex_ar": "باب ثانٍ يسهّل الدخول في السابعة.",
+		"section": "B2U8S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-24",
+		"unit": "B2U8",
+		"en": "supervisor",
+		"pos": "اسم",
+		"sense": "the person in charge of a group of workers",
+		"ex_en": "The supervisor decides when the doors open, not the speakers",
+		"ex_ar": "المشرف يقرّر متى تُفتح الأبواب، لا المتحدثون.",
+		"section": "B2U8S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-25",
+		"unit": "B2U8",
+		"en": "brief",
+		"pos": "صفة",
+		"sense": "short and to the point",
+		"ex_en": "The brief note on the door says the hall is full",
+		"ex_ar": "الملاحظة الموجزة على الباب تقول إن القاعة ممتلئة.",
+		"section": "B2U8S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-26",
+		"unit": "B2U8",
+		"en": "grant",
+		"pos": "اسم",
+		"sense": "money given for a purpose",
+		"ex_en": "The grant paid for the lighting and the amplifier",
+		"ex_ar": "المنحة دفعت ثمن الإضاءة ومضخّم الصوت.",
+		"section": "B2U8S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-27",
+		"unit": "B2U8",
+		"en": "permit",
+		"pos": "فعل",
+		"sense": "allow something officially",
+		"ex_en": "The council permits two hundred people in this hall",
+		"ex_ar": "المجلس المحلي يسمح بمئتي شخص في هذه القاعة.",
+		"section": "B2U8S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-28",
+		"unit": "B2U8",
+		"en": "safety",
+		"pos": "اسم",
+		"sense": "being protected from danger",
+		"ex_en": "Safety comes before the programme: two exits stay clear",
+		"ex_ar": "السلامة قبل البرنامج: يبقى مخرجان خاليين.",
+		"section": "B2U8S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-29",
+		"unit": "B2U8",
+		"en": "interval",
+		"pos": "اسم",
+		"sense": "the break in the middle of an event",
+		"ex_en": "The interval is twenty minutes, and the film starts after it",
+		"ex_ar": "الفاصل عشرون دقيقة، ويبدأ الفيلم بعده.",
+		"section": "B2U8S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-30",
+		"unit": "B2U8",
+		"en": "catering",
+		"pos": "اسم",
+		"sense": "the food and drink provided at an event",
+		"ex_en": "The catering arrives at five and leaves at ten",
+		"ex_ar": "يصل تقديم الطعام في الخامسة ويغادر في العاشرة.",
+		"section": "B2U8S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-31",
+		"unit": "B2U8",
+		"en": "slide",
+		"pos": "فعل",
+		"sense": "move smoothly over a surface",
+		"ex_en": "The banner slides down if the rope is loose",
+		"ex_ar": "تنزلق اللافتة إلى الأسفل إن كان الحبل مرتخيًا.",
+		"section": "B2U8S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-32",
+		"unit": "B2U8",
+		"en": "stall",
+		"pos": "اسم",
+		"sense": "a small stand where things are sold or shown",
+		"ex_en": "The book stall is in the corridor, not in the hall",
+		"ex_ar": "كشك الكتب في الممر، لا في القاعة.",
+		"section": "B2U8S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-33",
+		"unit": "B2U8",
+		"en": "kick off",
+		"pos": "فعل مركب",
+		"sense": "begin an event or a session",
+		"ex_en": "We kick off at seven with two short speeches",
+		"ex_ar": "نبدأ في السابعة بخطابين قصيرين.",
+		"section": "B2U8S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-34",
+		"unit": "B2U8",
+		"en": "go ahead",
+		"pos": "فعل مركب",
+		"sense": "happen as planned",
+		"ex_en": "The outdoor part goes ahead only if the rain stops",
+		"ex_ar": "يمضي الجزء الخارجي كما هو مخطط فقط إن توقّف المطر.",
+		"section": "B2U8S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U8-35",
+		"unit": "B2U8",
+		"en": "wrap up",
+		"pos": "فعل مركب",
+		"sense": "finish something, especially by summarising",
+		"ex_en": "I will wrap up at nine and thank the volunteers",
+		"ex_ar": "سأنهي في التاسعة وأشكر المتطوّعين.",
+		"section": "B2U8S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U8_PATTERNS = [{
+	"id": "B2U8-P1",
+	"unit": "B2U8",
+	"frame": "come in (into + place)",
+	"title_ar": "يدخل الناس إلى مكان",
+	"en": "Come in and take the first free seat.",
+	"ar": "ادخل وخُذ أول مقعد فارغ.",
+	"when_ar": "نستخدم come in عندما يدخل الناس إلى مكان. ولا يأتي المكان مباشرة بعد come in، بل بعد into، أو يُذكر المكان في جملة أخرى.",
+	"examples": [
+		{
+			"en": "Come in and take the first free seat.",
+			"ok": true
+		},
+		{
+			"en": "The guests come in through the north door.",
+			"ok": true
+		},
+		{
+			"en": "They came in quietly, ten minutes after the opening.",
+			"ok": true
+		},
+		{
+			"en": "Come in the hall and take a seat.",
+			"ok": false,
+			"why_ar": "بعد come in لا يأتي المكان مباشرة؛ نقول come into the hall"
+		},
+		{
+			"en": "Enter in the hall quietly.",
+			"ok": false,
+			"why_ar": "enter لا تحتاج in؛ الصواب enter the hall"
+		}
+	]
+}, {
+	"id": "B2U8-P2",
+	"unit": "B2U8",
+	"frame": "sit down (no object, no on)",
+	"title_ar": "يجلس الناس في أماكنهم",
+	"en": "Sit down anywhere except the first two rows.",
+	"ar": "اجلس في أي مكان إلا الصفين الأولين.",
+	"when_ar": "نستخدم sit down عندما يجلس الناس بعد وقوف أو انتظار، وهو فعل لا يحتاج مفعولًا ولا حرف جر مع المقعد.",
+	"examples": [
+		{
+			"en": "Sit down anywhere except the first two rows.",
+			"ok": true
+		},
+		{
+			"en": "We sit down at seven, when the doors close.",
+			"ok": true
+		},
+		{
+			"en": "Ask them to sit down before the speeches.",
+			"ok": true
+		},
+		{
+			"en": "Sit down on the chair and wait.",
+			"ok": false,
+			"why_ar": "sit down لا تحتاج on the chair؛ الفعل يكفي"
+		},
+		{
+			"en": "We sit down us at seven.",
+			"ok": false,
+			"why_ar": "sit فعل لازم هنا، ولا يأخذ مفعولًا"
+		}
+	]
+}];
+var B2U8_UNIT = {
+	"id": "B2U8",
+	"level": "B2",
+	"title_ar": "إدارة فعالية من البداية للنهاية",
+	"title_en": "Hosting a live event",
+	"goal_ar": "تدير فعالية من أول ترتيب إلى آخر كرسي: ما هو مقرّر أن يحدث ومتى، ومن يدخل وأين يجلس، وكيف تنتهي.",
+	"vocab_ids": [
+		"B2U8-1",
+		"B2U8-2",
+		"B2U8-3",
+		"B2U8-4",
+		"B2U8-5",
+		"B2U8-6",
+		"B2U8-7",
+		"B2U8-8",
+		"B2U8-9",
+		"B2U8-10",
+		"B2U8-11",
+		"B2U8-12",
+		"B2U8-13",
+		"B2U8-14",
+		"B2U8-15",
+		"B2U8-16",
+		"B2U8-17",
+		"B2U8-18",
+		"B2U8-19",
+		"B2U8-20",
+		"B2U8-21",
+		"B2U8-22",
+		"B2U8-23",
+		"B2U8-24",
+		"B2U8-25",
+		"B2U8-26",
+		"B2U8-27",
+		"B2U8-28",
+		"B2U8-29",
+		"B2U8-30",
+		"B2U8-31",
+		"B2U8-32",
+		"B2U8-33",
+		"B2U8-34",
+		"B2U8-35"
+	],
+	"sections": [
+		{
+			"id": "B2U8S1",
+			"title_ar": "نخطّط للفعالية",
+			"vocab_ids": [
+				"B2U8-1",
+				"B2U8-2",
+				"B2U8-3",
+				"B2U8-4",
+				"B2U8-5",
+				"B2U8-6",
+				"B2U8-7"
+			]
+		},
+		{
+			"id": "B2U8S2",
+			"title_ar": "نجهّز القاعة",
+			"vocab_ids": [
+				"B2U8-8",
+				"B2U8-9",
+				"B2U8-10",
+				"B2U8-11",
+				"B2U8-12",
+				"B2U8-13",
+				"B2U8-14"
+			]
+		},
+		{
+			"id": "B2U8S3",
+			"title_ar": "نستقبل الناس",
+			"vocab_ids": [
+				"B2U8-15",
+				"B2U8-16",
+				"B2U8-17",
+				"B2U8-18",
+				"B2U8-19",
+				"B2U8-20",
+				"B2U8-21"
+			]
+		},
+		{
+			"id": "B2U8S4",
+			"title_ar": "نضبط الأمن والوقت",
+			"vocab_ids": [
+				"B2U8-22",
+				"B2U8-23",
+				"B2U8-24",
+				"B2U8-25",
+				"B2U8-26",
+				"B2U8-27",
+				"B2U8-28"
+			]
+		},
+		{
+			"id": "B2U8S5",
+			"title_ar": "نبدأ وننهي",
+			"vocab_ids": [
+				"B2U8-29",
+				"B2U8-30",
+				"B2U8-31",
+				"B2U8-32",
+				"B2U8-33",
+				"B2U8-34",
+				"B2U8-35"
+			]
+		}
+	]
+};
+// src/data/b2u8grammar.ts
+var B2U8_GRAMMAR = [{
+	"id": "B2G8",
+	"unit": "B2U8",
+	"level": "B2",
+	"order": 105,
+	"guide_before_practice": true,
+	"title_ar": "be due to + المصدر",
+	"title_en": "be due to + infinitive",
+	"rule_ar": "نستخدم be due to + المصدر للحديث عن شيء مقرّر أن يحدث في وقت معيّن، غالبًا وفق جدول أو موعد رسمي.",
+	"forms": [
+		{
+			"label": "الجمع",
+			"example": "The doors are due to open at six thirty."
+		},
+		{
+			"label": "المفرد",
+			"example": "The film is due to start at half past seven."
+		},
+		{
+			"label": "الماضي",
+			"example": "The catering was due to arrive at five, and it did."
+		}
+	],
+	"examples": [
+		"The doors are due to open at six thirty.",
+		"The film is due to start at half past seven.",
+		"The catering was due to arrive at five, and it did."
+	],
+	"example": "The doors are due to open at six thirty. / The film is due to start at half past seven. / The catering was due to arrive at five, and it did.",
+	"common_mistake_ar": "الخطأ|\nThe doors are due open at six thirty.\nالصواب|\nThe doors are due to open at six thirty.\n",
+	"words_used": ["B2U8-5"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence says that something is scheduled to happen?",
+		"options": [
+			"The doors are due to open at six thirty.",
+			"The doors are due open at six thirty.",
+			"The doors are due to opening at six thirty.",
+			"The doors due to open at six thirty."
+		],
+		"answer": 0,
+		"why": "Due takes to + the bare infinitive, and the event is fixed by the timetable."
+	}, {
+		"kind": "choice",
+		"q": "“The catering was due to arrive at five, and it did.” What does this mean?",
+		"options": [
+			"It arrived at five, as planned.",
+			"It did not arrive at all.",
+			"It arrived earlier than planned.",
+			"It is arriving now."
+		],
+		"answer": 0,
+		"why": "Be due to states the expected time, and the second clause says it happened."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u8dialogues.ts
+var B2U8_DIALOGUES = [
+	{
+		"id": "D117",
+		"title_ar": "الافتتاح",
+		"title_en": "The opening",
+		"scene_ar": "عشرون دقيقة قبل فتح الأبواب. ميكروفون ما زال في صندوقه، وقاعة تسع مئتي شخص وفي السجل مئتان وعشرة أسماء.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The doors are due to open in twenty minutes and the microphone is still in the box.",
+				"ar": "من المقرّر أن تُفتح الأبواب بعد عشرين دقيقة والميكروفون ما زال في صندوقه."
+			},
+			{
+				"who": "B",
+				"en": "Technical is on it. The amplifier is on, and the lighting check is at six.",
+				"ar": "القسم التقني يعمل عليه. مضخّم الصوت يعمل، وفحص الإضاءة في السادسة."
+			},
+			{
+				"who": "A",
+				"en": "Good. The arrangement for entry is one door in, the north one, and the south door stays closed.",
+				"ar": "جيد. ترتيب الدخول باب واحد، الشمالي، ويبقى الباب الجنوبي مغلقًا."
+			},
+			{
+				"who": "B",
+				"en": "Two of my students will usher from six thirty, and they have the register.",
+				"ar": "طالبان من طلابي سيُدخلان الناس من السادسة والنصف، ومعهما السجل."
+			},
+			{
+				"who": "A",
+				"en": "The capacity is two hundred, and the register has two hundred and ten names.",
+				"ar": "السعة مئتا شخص، وفي السجل مئتان وعشرة أسماء."
+			},
+			{
+				"who": "B",
+				"en": "Then we count at the door, and whoever comes without a name waits outside.",
+				"ar": "إذن نعدّ عند الباب، ومن يأتي بلا اسم ينتظر في الخارج."
+			},
+			{
+				"who": "A",
+				"en": "Not outside. The stall is there, and the book table blocks the way.",
+				"ar": "لا في الخارج. الكشك هناك، وطاولة الكتب تسدّ الطريق."
+			},
+			{
+				"who": "B",
+				"en": "Move the stall to the back room, beside the refreshments.",
+				"ar": "انقل الكشك إلى الغرفة الخلفية، بجانب المرطّبات."
+			},
+			{
+				"who": "A",
+				"en": "That works. And the handout goes on every seat before they come in.",
+				"ar": "هذا يناسب. والورقة الموزَّعة تُوضع على كل مقعد قبل أن يدخلوا."
+			},
+			{
+				"who": "B",
+				"en": "The leaflets for next month are at the door, on the small table.",
+				"ar": "منشورات الشهر القادم عند الباب، على الطاولة الصغيرة."
+			},
+			{
+				"who": "A",
+				"en": "The opening is at seven sharp. Two speeches, eight minutes each, no more.",
+				"ar": "الافتتاح في السابعة تمامًا. خطابان، ثماني دقائق لكل واحد، لا أكثر."
+			},
+			{
+				"who": "B",
+				"en": "Who is briefed on the timing?",
+				"ar": "من اطّلع على التوقيت؟"
+			},
+			{
+				"who": "A",
+				"en": "The supervisor knows, and I will stand at the side with the microphone.",
+				"ar": "المشرف يعرف، وسأقف على الجانب بالميكروفون."
+			},
+			{
+				"who": "B",
+				"en": "The workshop at nine needs thirty chairs, and the hall has forty.",
+				"ar": "ورشة التاسعة تحتاج ثلاثين كرسيًّا، وفي القاعة أربعون."
+			},
+			{
+				"who": "A",
+				"en": "Then we take ten from the front rows during the interval, not before.",
+				"ar": "إذن نأخذ عشرة من الصفوف الأمامية في الفاصل، لا قبل ذلك."
+			},
+			{
+				"who": "B",
+				"en": "The interval is at eight. The catering is due to arrive at seven thirty.",
+				"ar": "الفاصل في الثامنة. من المقرّر أن يصل تقديم الطعام في السابعة والنصف."
+			},
+			{
+				"who": "A",
+				"en": "If the catering is late, we go ahead with the second session and eat after.",
+				"ar": "إن تأخّر تقديم الطعام، نمضي في الجلسة الثانية ونأكل بعدها."
+			},
+			{
+				"who": "B",
+				"en": "And if the rain comes, the outdoor part does not go ahead at all.",
+				"ar": "وإن جاء المطر، لا يمضي الجزء الخارجي إطلاقًا."
+			},
+			{
+				"who": "A",
+				"en": "Then it is cancelled at the door, with a note on the leaflet.",
+				"ar": "إذن يُلغى عند الباب، مع ملاحظة على المنشور."
+			},
+			{
+				"who": "B",
+				"en": "Understood. I will kick off at seven, and you take over after the first speech.",
+				"ar": "مفهوم. سأبدأ في السابعة، وأنتِ تكمّلين بعد الخطاب الأول."
+			}
+		]
+	},
+	{
+		"id": "D118",
+		"title_ar": "الجلوس",
+		"title_en": "Seating",
+		"scene_ar": "السابعة إلا عشر دقائق. الصفوف الأمامية تمتلئ بغير أهلها، والممر فيه صناديق، والسجل أبطأ من الصف.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "The first two rows are for the speakers' families, and people are sitting there already.",
+				"ar": "الصفان الأولان لعائلات المتحدثين، وقد جلس فيهما الناس بالفعل."
+			},
+			{
+				"who": "A",
+				"en": "Ask them to sit down at the side instead, and keep the front clear.",
+				"ar": "اطلب منهم أن يجلسوا على الجانب بدلًا من ذلك، وأبقِ المقدّمة خالية."
+			},
+			{
+				"who": "B",
+				"en": "I did, and one man said he was invited by the speaker herself.",
+				"ar": "فعلت، وقال رجل إن المتحدثة نفسها دعته."
+			},
+			{
+				"who": "A",
+				"en": "Then he stays, and we move the reserved sign to the third row.",
+				"ar": "إذن يبقى، وننقل لافتة الحجز إلى الصف الثالث."
+			},
+			{
+				"who": "B",
+				"en": "The entry is getting slow because the register is on one page.",
+				"ar": "صار الدخول بطيئًا لأن السجل في صفحة واحدة."
+			},
+			{
+				"who": "A",
+				"en": "There are two copies. Put the second one at the north door.",
+				"ar": "هناك نسختان. ضع الثانية عند الباب الشمالي."
+			},
+			{
+				"who": "B",
+				"en": "Done. Now the aisle: a wheelchair is coming at seven, and the boxes are in it.",
+				"ar": "تمّ. والآن الممر: كرسي متحرك سيأتي في السابعة، والصناديق في الممر."
+			},
+			{
+				"who": "A",
+				"en": "Move the boxes behind the screen, and leave the aisle clear from the door to the front.",
+				"ar": "انقل الصناديق خلف الشاشة، واترك الممر خاليًا من الباب إلى المقدّمة."
+			},
+			{
+				"who": "B",
+				"en": "Safety first, and the supervisor will check the two exits at ten to seven.",
+				"ar": "السلامة أولًا، وسيفحص المشرف المخرجين في السابعة إلا عشر دقائق."
+			},
+			{
+				"who": "A",
+				"en": "Also, the workshop group is arriving together and they will want to sit as one.",
+				"ar": "كذلك مجموعة الورشة تصل معًا وستريد الجلوس في مكان واحد."
+			},
+			{
+				"who": "B",
+				"en": "Then I will keep the last three rows for them and tell them where to come in.",
+				"ar": "إذن سأحفظ الصفوف الثلاثة الأخيرة لهم وأخبرهم من أين يدخلون."
+			},
+			{
+				"who": "A",
+				"en": "Ask them to come in quietly, because the first speech has started by then.",
+				"ar": "اطلب منهم أن يدخلوا بهدوء، لأن الخطاب الأول يكون قد بدأ حينها."
+			},
+			{
+				"who": "B",
+				"en": "The applause after the first speech was long, and it pushed the timing.",
+				"ar": "كان التصفيق بعد الخطاب الأول طويلًا، وقد أخّر التوقيت."
+			},
+			{
+				"who": "A",
+				"en": "I know. We cut the second speech by two minutes and keep the interval at eight.",
+				"ar": "أعرف. نقصّ الخطاب الثاني دقيقتين ونُبقي الفاصل في الثامنة."
+			},
+			{
+				"who": "B",
+				"en": "A family at the door has no invitation and no name on the register.",
+				"ar": "أسرة عند الباب ليس معها دعوة ولا اسمها في السجل."
+			},
+			{
+				"who": "A",
+				"en": "The capacity is the limit, not the list. If there is a free seat, they come in.",
+				"ar": "السعة هي الحدّ، لا القائمة. إن كان هناك مقعد فارغ، فليدخلوا."
+			},
+			{
+				"who": "B",
+				"en": "There are four free seats at the back, and one of them is beside the amplifier.",
+				"ar": "هناك أربعة مقاعد فارغة في الخلف، وأحدها بجانب مضخّم الصوت."
+			},
+			{
+				"who": "A",
+				"en": "Put them in the three, and leave the one by the amplifier empty.",
+				"ar": "ضعهم في الثلاثة، واترك المقعد الذي بجانب مضخّم الصوت فارغًا."
+			},
+			{
+				"who": "B",
+				"en": "The stall has sold out of the leaflets, and people are asking for more.",
+				"ar": "نفدت المنشورات من الكشك، والناس يطلبون المزيد."
+			},
+			{
+				"who": "A",
+				"en": "Send someone to the office for the box, and put it beside the register.",
+				"ar": "أرسل أحدهم إلى المكتب ليأتي بالصندوق، وضعه بجانب السجل."
+			},
+			{
+				"who": "B",
+				"en": "I will. And when the doors close at seven fifteen, nobody else comes in.",
+				"ar": "سأفعل. وحين تُغلق الأبواب في السابعة والربع، لا يدخل أحد آخر."
+			}
+		]
+	},
+	{
+		"id": "D119",
+		"title_ar": "الختام",
+		"title_en": "Closing",
+		"scene_ar": "التاسعة. الجلسة الأخيرة متأخرة، والكراسي تنتظر، وملاحظة الشهر القادم تُكتب في رأسهما بالفعل.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "We wrap up at nine, and the last session is running five minutes late.",
+				"ar": "ننهي في التاسعة، والجلسة الأخيرة متأخرة خمس دقائق."
+			},
+			{
+				"who": "B",
+				"en": "Do we cut the questions or the thanks?",
+				"ar": "هل نقصّ الأسئلة أم الشكر؟"
+			},
+			{
+				"who": "A",
+				"en": "The thanks stay, the questions go to two. The grant was given for the evening, not for the speeches.",
+				"ar": "الشكر يبقى، والأسئلة تُقصّ إلى اثنين. المنحة كانت لهذه الأمسية، لا للخطابات."
+			},
+			{
+				"who": "B",
+				"en": "The supervisor wants the hall clear by ten, and the catering leaves at ten.",
+				"ar": "يريد المشرف أن تكون القاعة خالية في العاشرة، وتقديم الطعام يغادر في العاشرة."
+			},
+			{
+				"who": "A",
+				"en": "Then the chairs go first, and the amplifier last.",
+				"ar": "إذن الكراسي أولًا، ومضخّم الصوت أخيرًا."
+			},
+			{
+				"who": "B",
+				"en": "The applause at the end will wake the neighbours if we keep the doors open.",
+				"ar": "سوق التصفيق في النهاية الجيران إن أبقينا الأبواب مفتوحة."
+			},
+			{
+				"who": "A",
+				"en": "Close the south door before the last speech, and keep the north one open.",
+				"ar": "أغلق الباب الجنوبي قبل الخطاب الأخير، وأبقِ الشمالي مفتوحًا."
+			},
+			{
+				"who": "B",
+				"en": "The register shows one hundred and ninety-six people came in.",
+				"ar": "يُظهر السجل أن مئة وستة وتسعين شخصًا دخلوا."
+			},
+			{
+				"who": "A",
+				"en": "That is under capacity by four, and nobody was turned away.",
+				"ar": "هذا أقل من السعة بأربعة، ولم يُردّ أحد."
+			},
+			{
+				"who": "B",
+				"en": "The technical check found a loose cable under the stage.",
+				"ar": "وجد الفحص التقني سلكًا مرتخيًا تحت المسرح."
+			},
+			{
+				"who": "A",
+				"en": "Write it in the note for next month, with the lighting problem.",
+				"ar": "اكتبه في ملاحظة الشهر القادم، مع مشكلة الإضاءة."
+			},
+			{
+				"who": "B",
+				"en": "The stall took more than the grant cost, and the rest goes to the workshop.",
+				"ar": "جمع الكشك أكثر من تكلفة المنحة، والباقي يذهب إلى ورشة العمل."
+			},
+			{
+				"who": "A",
+				"en": "Good. That is the arrangement for the next event, then: the stall pays for the workshop.",
+				"ar": "جيد. هذا هو ترتيب الفعالية القادمة إذن: الكشك يدفع ثمن ورشة العمل."
+			},
+			{
+				"who": "B",
+				"en": "Two volunteers have already said they will help out again.",
+				"ar": "متطوّعان قالا بالفعل إنهما سيساعدان مرة أخرى."
+			},
+			{
+				"who": "A",
+				"en": "Tell them the date before they forget. It is due to be the first Saturday.",
+				"ar": "أخبرهما بالتاريخ قبل أن ينسيا. من المقرّر أن يكون السبت الأول."
+			},
+			{
+				"who": "B",
+				"en": "I will send it out tonight, with the leaflet as an attachment.",
+				"ar": "سأرسله الليلة، مع المنشور مرفقًا."
+			},
+			{
+				"who": "A",
+				"en": "And the feedback forms? Did we hand them out at the door?",
+				"ar": "ونماذج الملاحظات؟ هل وزّعناها عند الباب؟"
+			},
+			{
+				"who": "B",
+				"en": "We did, and forty came back. Most of them ask for a shorter interval.",
+				"ar": "وزّعناها، وعادت أربعون. معظمها يطلب فاصلًا أقصر."
+			},
+			{
+				"who": "A",
+				"en": "Note it. The interval stays at twenty minutes, but the catering moves to the back room.",
+				"ar": "سجّل ذلك. الفاصل يبقى عشرين دقيقة، لكن تقديم الطعام ينتقل إلى الغرفة الخلفية."
+			},
+			{
+				"who": "B",
+				"en": "The last of the chairs is stacked, and the amplifier is in the cupboard.",
+				"ar": "آخر الكراسي مرصوص، ومضخّم الصوت في الخزانة."
+			},
+			{
+				"who": "A",
+				"en": "Thank you. Write the note tonight while it is fresh, and I will read it tomorrow.",
+				"ar": "شكرًا. اكتب الملاحظة الليلة وهي طازجة، وسأقرأها غدًا."
+			},
+			{
+				"who": "B",
+				"en": "It will be in your inbox before ten.",
+				"ar": "ستكون في بريدك قبل العاشرة."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u8.ts
+var B2U8_AR = {
+	"B2U8-1": "ترتيب",
+	"B2U8-2": "دعوة",
+	"B2U8-3": "سعة",
+	"B2U8-4": "دخول",
+	"B2U8-5": "افتتاح",
+	"B2U8-6": "جلسة",
+	"B2U8-7": "سجل",
+	"B2U8-8": "ورشة عمل",
+	"B2U8-9": "إغلاق",
+	"B2U8-10": "مرافق",
+	"B2U8-11": "تقني",
+	"B2U8-12": "إضاءة",
+	"B2U8-13": "ميكروفون",
+	"B2U8-14": "مضخّم صوت",
+	"B2U8-15": "يعرض على الشاشة",
+	"B2U8-16": "يُدخل الناس إلى مقاعدهم",
+	"B2U8-17": "ورقة تُوزَّع",
+	"B2U8-18": "منشور",
+	"B2U8-19": "يعرض",
+	"B2U8-20": "مرطّبات",
+	"B2U8-21": "أمن",
+	"B2U8-22": "تصفيق",
+	"B2U8-23": "يسهّل",
+	"B2U8-24": "مشرف",
+	"B2U8-25": "موجز",
+	"B2U8-26": "منحة",
+	"B2U8-27": "يسمح",
+	"B2U8-28": "سلامة",
+	"B2U8-29": "فاصل",
+	"B2U8-30": "تقديم الطعام",
+	"B2U8-31": "ينزلق",
+	"B2U8-32": "كشك",
+	"B2U8-33": "يبدأ الفعالية",
+	"B2U8-34": "يمضي كما هو مخطط",
+	"B2U8-35": "ينهي مختتمًا"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -44986,7 +45990,8 @@ var UNITS = [
 	B2U4,
 	B2U5,
 	B2U6,
-	B2U7
+	B2U7,
+	B2U8
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -45009,7 +46014,8 @@ var AR_FILES = {
 	B2U4: B2U4_AR,
 	B2U5: B2U5_AR,
 	B2U6: B2U6_AR,
-	B2U7: B2U7_AR
+	B2U7: B2U7_AR,
+	B2U8: B2U8_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -45043,7 +46049,8 @@ var D = {
 		B2U4_UNIT,
 		B2U5_UNIT,
 		B2U6_UNIT,
-		B2U7_UNIT
+		B2U7_UNIT,
+		B2U8_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -45070,7 +46077,8 @@ var D = {
 		...B2U4_GRAMMAR,
 		...B2U5_GRAMMAR,
 		...B2U6_GRAMMAR,
-		...B2U7_GRAMMAR
+		...B2U7_GRAMMAR,
+		...B2U8_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -45097,7 +46105,8 @@ var D = {
 		...B2U4_DIALOGUES,
 		...B2U5_DIALOGUES,
 		...B2U6_DIALOGUES,
-		...B2U7_DIALOGUES
+		...B2U7_DIALOGUES,
+		...B2U8_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -45124,7 +46133,8 @@ var D = {
 		...B2U4_PATTERNS,
 		...B2U5_PATTERNS,
 		...B2U6_PATTERNS,
-		...B2U7_PATTERNS
+		...B2U7_PATTERNS,
+		...B2U8_PATTERNS
 	]
 };
 // src/ar.ts
@@ -45308,6 +46318,39 @@ function avoidGlosses(w) {
 }
 // src/listening.ts
 var LISTEN_QUESTIONS = {
+	D117: [{
+		q: "In Listening 1, what happens if the catering is late?",
+		options: [
+			"The evening is cancelled.",
+			"They go ahead with the second session and eat afterwards.",
+			"The interval is cancelled.",
+			"The catering is sent back."
+		],
+		answer: 1,
+		why: "\"If the catering is late, we go ahead with the second session and eat after.\""
+	}],
+	D118: [{
+		q: "In Listening 2, why is the aisle cleared?",
+		options: [
+			"A wheelchair is coming at seven.",
+			"The boxes are too heavy to move later.",
+			"The supervisor asked for it at six.",
+			"The screen is in the way."
+		],
+		answer: 0,
+		why: "\"A wheelchair is coming at seven, and the boxes are in it.\""
+	}],
+	D119: [{
+		q: "In Listening 3, what does Huda decide about the questions and the thanks?",
+		options: [
+			"She cuts both.",
+			"She keeps the thanks and cuts the questions to two.",
+			"She cuts the thanks and keeps the questions.",
+			"She moves both to the interval."
+		],
+		answer: 1,
+		why: "\"The thanks stay, the questions go to two.\""
+	}],
 	D114: [{
 		q: "In Listening 1, why does Tarek want a shorter leaflet?",
 		options: [
@@ -50072,6 +51115,18 @@ var LISTEN_ROLES = {
 		a: "يوسف",
 		b: "رنا"
 	},
+	D117: {
+		a: "هدى",
+		b: "كريم"
+	},
+	D118: {
+		a: "هدى",
+		b: "كريم"
+	},
+	D119: {
+		a: "هدى",
+		b: "كريم"
+	},
 	D114: {
 		a: "نادية",
 		b: "طارق"
@@ -50165,6 +51220,9 @@ var DLG_AUDIO = {
 	D102: "/assets/D102-BFRMWjdj.mp3",
 	D103: "/assets/D103-DPFeRM8s.mp3",
 	D104: "/assets/D104-B2SVa19H.mp3",
+	D117: "/assets/D117-CMFyV9wh.mp3",
+	D118: "/assets/D118-BCmqiIXk.mp3",
+	D119: "/assets/D119-DR73fMw9.mp3",
 	D114: "/assets/D114-C3SKAlbp.mp3",
 	D115: "/assets/D115-B2RA64Sm.mp3",
 	D116: "/assets/D116-BQBL7wZb.mp3",
@@ -51661,6 +52719,181 @@ var B2U7_EXAM = [
 		"audioId": "D116"
 	}
 ];
+// src/data/b2u8exam.ts
+var B2U8_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The hall's ___ is two hundred, and we have sold two hundred and ten.",
+		"options": [
+			"capacity",
+			"interval",
+			"entry",
+			"closure"
+		],
+		"answer": 0,
+		"why": "Capacity is the most a place can hold."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is on every seat before the doors open.",
+		"options": [
+			"handout",
+			"stall",
+			"amplifier",
+			"supervisor"
+		],
+		"answer": 0,
+		"why": "A handout is the sheet given to people at an event."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Two students ___ the guests to the front rows.",
+		"options": [
+			"usher",
+			"facilitate",
+			"slide",
+			"display"
+		],
+		"answer": 0,
+		"why": "Usher means show people to their seats."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ paid for the lighting and the amplifier.",
+		"options": [
+			"grant",
+			"register",
+			"session",
+			"applause"
+		],
+		"answer": 0,
+		"why": "A grant is money given for a purpose."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ for the evening was ordered from the restaurant on the corner.",
+		"options": [
+			"catering",
+			"refreshments",
+			"stall",
+			"workshop"
+		],
+		"answer": 0,
+		"why": "Catering is the food and drink provided for the event."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The council ___ two hundred people in this hall.",
+		"options": [
+			"permits",
+			"facilitates",
+			"displays",
+			"slides"
+		],
+		"answer": 0,
+		"why": "Permit means allow officially."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence says that something is scheduled to happen?",
+		"options": [
+			"The doors are due to open at six thirty.",
+			"The doors are due open at six thirty.",
+			"The doors are due to opening at six thirty.",
+			"The doors due to open at six thirty."
+		],
+		"answer": 0,
+		"why": "Due takes to + the bare infinitive, and the timetable fixes the event."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“The catering was due to arrive at five, and it did.” What does this mean?",
+		"options": [
+			"It arrived at five, as planned.",
+			"It did not arrive at all.",
+			"It arrived earlier than planned.",
+			"It is arriving now."
+		],
+		"answer": 0,
+		"why": "Be due to states the expected time, and the second clause says it happened."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "The guests are at the door and the hall is ready. What do you say?",
+		"options": [
+			"Come in and take the first free seat.",
+			"Come in the hall and take a seat.",
+			"Enter in and take a seat.",
+			"Come into and take a seat."
+		],
+		"answer": 0,
+		"why": "Come in takes no place of its own; the place needs into."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **sit down** correctly?",
+		"options": [
+			"Sit down on the chair and wait.",
+			"Sit down and wait for the first speech.",
+			"We sit down us at seven.",
+			"Sit down yourself the chair."
+		],
+		"answer": 1,
+		"why": "Sit down needs no object and no preposition with the chair."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what happens if the catering is late?",
+		"options": [
+			"The evening is cancelled.",
+			"They go ahead with the second session and eat afterwards.",
+			"The interval is cancelled.",
+			"The catering is sent back."
+		],
+		"answer": 1,
+		"why": "\"If the catering is late, we go ahead with the second session and eat after.\"",
+		"audioId": "D117"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, why is the aisle cleared?",
+		"options": [
+			"A wheelchair is coming at seven.",
+			"The boxes are too heavy to move later.",
+			"The supervisor asked for it at six.",
+			"The screen is in the way."
+		],
+		"answer": 0,
+		"why": "\"A wheelchair is coming at seven, and the boxes are in it.\"",
+		"audioId": "D118"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does Huda decide about the questions and the thanks?",
+		"options": [
+			"She cuts both.",
+			"She keeps the thanks and cuts the questions to two.",
+			"She cuts the thanks and keeps the questions.",
+			"She moves both to the interval."
+		],
+		"answer": 1,
+		"why": "\"The thanks stay, the questions go to two.\"",
+		"audioId": "D119"
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -51695,7 +52928,8 @@ var UNIT_DIALOGUE = {
 	B2U4: "D105",
 	B2U5: "D108",
 	B2U6: "D111",
-	B2U7: "D114"
+	B2U7: "D114",
+	B2U8: "D117"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -51879,6 +53113,11 @@ var UNIT_TEXTS = {
 		"D114",
 		"D115",
 		"D116"
+	],
+	B2U8: [
+		"D117",
+		"D118",
+		"D119"
 	]
 };
 // src/UnitExam.tsx
@@ -51918,6 +53157,15 @@ function pickWordItems(pool, metWords, askedIds, need) {
 	return out;
 }
 function buildItems(unitId) {
+	if (unitId === "B2U8") return B2U8_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
 	if (unitId === "B2U7") return B2U7_EXAM.map((item) => {
 		const options = shuffle(item.options);
 		return {

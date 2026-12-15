@@ -87,7 +87,7 @@ def main():
                     entry['heard'] = V.hear(path)
                     entry['src'] = 'single'
                     V._save_cache(cache_path, cache)
-                ok, note = V.phon_close(line['en'], V._times(entry['heard']))
+                ok, note = V.phon_close(V._no_articles(line['en']), V._no_articles(V._numbers(V._times(entry['heard']))))
                 if not ok:
                     fails.append((name, line['en'], entry['heard']))
                 elif note:

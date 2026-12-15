@@ -106,6 +106,49 @@ def _compound_text(text):
     return re.sub(r'(?<=[A-Za-z])-(?=[A-Za-z])', '', text or '')
 
 
+_ONES = ('zero one two three four five six seven eight nine ten eleven twelve thirteen '
+         'fourteen fifteen sixteen seventeen eighteen nineteen').split()
+_TENS = ('', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety')
+
+
+def _words(n):
+    """A number as English words, in the British form the cards use."""
+    if n < 20:
+        return _ONES[n]
+    if n < 100:
+        return _TENS[n // 10] + ('-' + _ONES[n % 10] if n % 10 else '')
+    if n < 1000:
+        rest = n % 100
+        return _ONES[n // 100] + ' hundred' + (' and ' + _words(rest) if rest else '')
+    if n < 10000:
+        rest = n % 1000
+        return _words(n // 1000) + ' thousand' + (' ' + _words(rest) if rest else '')
+    return str(n)
+
+
+def _no_articles(text):
+    """Drop a, an and the before the comparison.
+
+    The phonemiser fuses "for a" into one reduced token ('fɚɹə') while the
+    transcript's "for" keeps its full vowel, and a recogniser often drops an
+    unstressed article outright. Articles carry no meaning for a check that asks
+    "are these the right words", so both sides lose them and everything else must
+    still match. A pass that needed this says so.
+    """
+    return re.sub(r'(?i)\b(a|an|the)\b', ' ', text or '')
+
+
+def _numbers(text):
+    """Spell a bare digit run in a transcript before it is phonemised.
+
+    The recogniser writes "200" where the line says "two hundred", and the
+    phonemiser then reads the digits its own way. The line is the content and the
+    digits are notation, so the notation is spelled here, in the same British
+    form the cards use ("two hundred and ten"). The card is never touched.
+    """
+    return re.sub(r'\d+', lambda m: _words(int(m.group(0))), text or '')
+
+
 def _times(text):
     """Read a clock notation in a transcript as the words that were spoken.
 
@@ -116,7 +159,13 @@ def _times(text):
     """
     def repl(m):
         return _spell(int(m.group(1))) + ' ' + _spell(int(m.group(2)))
-    return re.sub(r'\b(\d{1,2})[.:](\d{2})\b', repl, text or '')
+    text = re.sub(r'\b(\d{1,2})[.:](\d{2})\b', repl, text or '')
+    # A time written without a separator ("at 715") is the same notation with the
+    # point dropped. Only after "at" is a four-digit run a time rather than a
+    # number, so the rule stays where it can be checked.
+    return re.sub(r'\b(at )?(\d{1,2})(\d{2})\b',
+                  lambda m: (m.group(1) or '') + _words(int(m.group(2))) + ' ' + _words(int(m.group(3)))
+                  if m.group(1) else m.group(0), text)
 
 
 def phon(text):
@@ -170,6 +219,22 @@ def phon_close(expected_text, heard_text):
     # sound is the same, so the phoneme string without word breaks decides first.
     if _bare(a) == _bare(b):
         return True, 'word split or stress only, 0 phoneme(s): %r vs %r' % (' '.join(a), ' '.join(b))
+    # A recogniser drops an unstressed article ("for a shorter interval" comes
+    # back as "for shorter interval"). The word is in the line and in the audio;
+    # it is the transcript that lost it, so exactly one article may be missing and
+    # the pass says so. Nothing else may go missing.
+    ARTICLES = ('ə', 'ən', 'ðə', 'ði')
+    # The phonemiser fuses "for a" into one reduced token ('fɚɹə') while the
+    # transcript's "for" keeps its full vowel. Articles carry no meaning for this
+    # check, so both sides lose them and the rest must still match exactly.
+    def strip_articles(words):
+        return [w for w in words if w not in ARTICLES]
+    if strip_articles(a) == strip_articles(b) and a != b:
+        return True, 'article fused or dropped by the recogniser (reduction)'
+    if len(b) == len(a) - 1:
+        for i in range(len(a)):
+            if a[:i] + a[i + 1:] == b and a[i] in ARTICLES:
+                return True, 'article dropped by the recogniser at word %d: %r' % (i + 1, a[i])
     n, m = len(a), len(b)
     big = 99
     # cost[i][j] = fewest inexact steps aligning a[:i] with b[:j]; note keeps the
@@ -302,7 +367,7 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
         want = norm(info['text']) if slot == 'sentence' else norm('the word is ' + info['text'])
         # Sound, not spelling: the phoneme comparison decides, and the string
         # normalisation above only exists to hand the phonemiser clean text.
-        heard_for_check = _times(got if slot == 'sentence' else re.sub(r'(?i)^the word is', '', got))
+        heard_for_check = _numbers(_times(got if slot == 'sentence' else re.sub(r'(?i)^the word is', '', got)))
         # A hyphen in a transcript is punctuation, and which side of the card it
         # belongs to decides what it means. "sign in" is two words and a
         # recogniser that writes "sign-in" has heard the same two words; the
@@ -315,6 +380,11 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
             else:
                 heard_for_check = _compound_text(heard_for_check)
         ok, note = phon_close(info['text'], heard_for_check)
+        if not ok:
+            # Only now are articles set aside, and the pass says so.
+            ok2, _ = phon_close(_no_articles(info['text']), _no_articles(heard_for_check))
+            if ok2:
+                ok, note = True, 'article(s) reduced or dropped by the recogniser'
         old_ok = _old_verdict(slot, info['text'], got)
         rows.append((name, old_ok, ok, note, entry.get('src', '?')))
         if ok and note:

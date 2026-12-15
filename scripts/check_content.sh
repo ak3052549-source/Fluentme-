@@ -41,6 +41,7 @@ for t in \
     b2u5_pilot_test \
     b2u6_pilot_test \
     b2u7_pilot_test \
+    b2u8_pilot_test \
     resume_test \
     credit_test \
     ledger_test \
