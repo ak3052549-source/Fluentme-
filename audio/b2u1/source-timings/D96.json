@@ -1,0 +1,206 @@
+{
+ "id": "D96",
+ "title_ar": "الرسالتان والقاعة الواحدة",
+ "duration": 89.231,
+ "gap": 0.35,
+ "turns": [
+  {
+   "index": 1,
+   "who": "A",
+   "role": "Attendee",
+   "file": "D96-01.mp3",
+   "start": 0.0,
+   "end": 2.84,
+   "en": "Could you clarify where the writing workshop is?"
+  },
+  {
+   "index": 2,
+   "who": "B",
+   "role": "Receptionist",
+   "file": "D96-02.mp3",
+   "start": 3.19,
+   "end": 6.23,
+   "en": "Of course. What room does your message give?"
+  },
+  {
+   "index": 3,
+   "who": "A",
+   "role": "Attendee",
+   "file": "D96-03.mp3",
+   "start": 6.58,
+   "end": 11.38,
+   "en": "My booking says Room 12, but this morning's reminder says Room 21."
+  },
+  {
+   "index": 4,
+   "who": "B",
+   "role": "Receptionist",
+   "file": "D96-04.mp3",
+   "start": 11.73,
+   "end": 14.45,
+   "en": "Can I see the dates on both messages?"
+  },
+  {
+   "index": 5,
+   "who": "A",
+   "role": "Attendee",
+   "file": "D96-05.mp3",
+   "start": 14.8,
+   "end": 18.96,
+   "en": "The booking came last week. The reminder arrived at eight today."
+  },
+  {
+   "index": 6,
+   "who": "B",
+   "role": "Receptionist",
+   "file": "D96-06.mp3",
+   "start": 19.31,
+   "end": 23.83,
+   "en": "They must have moved the group after the first message. Let me check."
+  },
+  {
+   "index": 7,
+   "who": "A",
+   "role": "Attendee",
+   "file": "D96-07.mp3",
+   "start": 24.18,
+   "end": 26.82,
+   "en": "I thought I might have misunderstood the number."
+  },
+  {
+   "index": 8,
+   "who": "B",
+   "role": "Receptionist",
+   "file": "D96-08.mp3",
+   "start": 27.17,
+   "end": 31.25,
+   "en": "No, there is a contradiction. You've read both messages correctly."
+  },
+  {
+   "index": 9,
+   "who": "A",
+   "role": "Attendee",
+   "file": "D96-09.mp3",
+   "start": 31.6,
+   "end": 34.12,
+   "en": "Does the new message specify an entrance?"
+  },
+  {
+   "index": 10,
+   "who": "B",
+   "role": "Receptionist",
+   "file": "D96-10.mp3",
+   "start": 34.47,
+   "end": 38.99,
+   "en": "It mentions the back entrance, but that note is not relevant today."
+  },
+  {
+   "index": 11,
+   "who": "A",
+   "role": "Attendee",
+   "file": "D96-11.mp3",
+   "start": 39.34,
+   "end": 43.06,
+   "en": "How should I interpret the arrow next to Room 21?"
+  },
+  {
+   "index": 12,
+   "who": "B",
+   "role": "Receptionist",
+   "file": "D96-12.mp3",
+   "start": 43.41,
+   "end": 47.25,
+   "en": "It points to the stairs behind me. The lift is there too."
+  },
+  {
+   "index": 13,
+   "who": "A",
+   "role": "Attendee",
+   "file": "D96-13.mp3",
+   "start": 47.6,
+   "end": 51.16,
+   "en": "I'm meeting a friend at the front door. Can I wait here for her?"
+  },
+  {
+   "index": 14,
+   "who": "B",
+   "role": "Receptionist",
+   "file": "D96-14.mp3",
+   "start": 51.51,
+   "end": 55.55,
+   "en": "Yes. I'll check the room's availability before you both go up."
+  },
+  {
+   "index": 15,
+   "who": "A",
+   "role": "Attendee",
+   "file": "D96-15.mp3",
+   "start": 55.9,
+   "end": 59.78,
+   "en": "Thanks. The last thing I want is to walk into a different class."
+  },
+  {
+   "index": 16,
+   "who": "B",
+   "role": "Receptionist",
+   "file": "D96-16.mp3",
+   "start": 60.13,
+   "end": 65.49,
+   "en": "I've found the room list. Room 21 is free and your tutor is already there."
+  },
+  {
+   "index": 17,
+   "who": "A",
+   "role": "Attendee",
+   "file": "D96-17.mp3",
+   "start": 65.84,
+   "end": 69.84,
+   "en": "That is consistent with what the tutor said about using a larger room."
+  },
+  {
+   "index": 18,
+   "who": "B",
+   "role": "Receptionist",
+   "file": "D96-18.mp3",
+   "start": 70.19,
+   "end": 73.47,
+   "en": "Right. The old room only seats twelve people."
+  },
+  {
+   "index": 19,
+   "who": "A",
+   "role": "Attendee",
+   "file": "D96-19.mp3",
+   "start": 73.82,
+   "end": 76.78,
+   "en": "Should I tell the others to ignore the old room number?"
+  },
+  {
+   "index": 20,
+   "who": "B",
+   "role": "Receptionist",
+   "file": "D96-20.mp3",
+   "start": 77.13,
+   "end": 80.97,
+   "en": "Yes. I'll put up a sign too, so everyone sees the change."
+  },
+  {
+   "index": 21,
+   "who": "A",
+   "role": "Attendee",
+   "file": "D96-21.mp3",
+   "start": 81.32,
+   "end": 84.561,
+   "en": "I'll send them the new number as soon as my friend gets here."
+  },
+  {
+   "index": 22,
+   "who": "B",
+   "role": "Receptionist",
+   "file": "D96-22.mp3",
+   "start": 84.911,
+   "end": 89.231,
+   "en": "Good. The workshop starts in five minutes, so you've still got time."
+  }
+ ]
+}

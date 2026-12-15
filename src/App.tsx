@@ -458,7 +458,7 @@ export function App() {
                             >
                                 {first && (
                                     <>
-                                        <div className="fm-unitlabel">{unit.title_ar}</div>
+                                        <div className="fm-unitlabel">{unit.level === 'B2' ? <><bdi>B2</bdi> · </> : null}{unit.title_ar}</div>
                                         {!open && <p className="fm-unitlock">يُفتح بعد اجتياز امتحان الوحدة السابقة.</p>}
                                     </>
                                 )}

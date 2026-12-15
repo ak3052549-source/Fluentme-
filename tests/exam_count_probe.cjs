@@ -23,7 +23,8 @@ for (const u of D.units) {
         seen[sig] = (seen[sig] || 0) + 1;
     }
     const keys = Object.keys(seen);
-    const ok = keys.length === 1 && keys[0] === '13:{"word":5,"grammar":3,"pattern":2,"listen":3}';
+    const expected = u.id === 'B2U1' ? {word:6, grammar:2, pattern:2, listen:3} : {word:5, grammar:3, pattern:2, listen:3};
+    const ok = keys.length === 1 && keys[0] === '13:' + JSON.stringify(expected);
     if (!ok) { bad += 1; console.log('UNSTABLE ' + u.id + ' ' + JSON.stringify(seen)); }
     // every item must offer exactly four options, on every build
     for (let i = 0; i < 20; i += 1) {

@@ -675,3 +675,18 @@ body { background: var(--ds-page, #F3F4F8); }
    looked like a progress indicator that was not doing its job. The prompt is
    already separated by the kicker and the spacing. */
 .fm-prule { display: none; }
+
+/* Full B2 word cards use their own stacked layout. Do not squeeze the sense,
+   example and translation into the earlier levels' two-column word row. */
+.fm-wordrow-detail {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+    align-items: start;
+    justify-content: initial;
+    text-align: start;
+    overflow-wrap: anywhere;
+}
+.fm-wordrow-detail .fm-en[dir="ltr"] { text-align: left; }
+.fm-wordrow-detail .fm-en.fm-small { font-weight: 500; }
+.fm-b2-grammar-guide .fm-iso { white-space: nowrap; }

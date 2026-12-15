@@ -106,7 +106,7 @@ def word_files():
     out = []
     for path in sorted(glob.glob(os.path.join(DATA, '*.ts'))):
         name = os.path.basename(path)
-        if re.fullmatch(r'(u\d+|a2u\d+|b1u\d+|topics)\.ts', name):
+        if re.fullmatch(r'(u\d+|a2u\d+|b1u\d+|b2u\d+|topics)\.ts', name):
             out.append(name)
     return out
 

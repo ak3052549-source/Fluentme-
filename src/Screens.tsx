@@ -90,6 +90,7 @@ export function UnitWords({ unitId, onExit, onDrill }: { unitId: string; onExit:
     const words = (unit.vocab_ids || []).map((id: string) => wordById(id)).filter(Boolean) as any[];
     const texts = D.dialogues || [];
     const sections = unit.sections || [];
+    const patternBoxes = (D.phrases || []).filter((x: any) => x.unit === unitId && Array.isArray(x.examples));
     // An A2 word names the text it is spoken in; an A1 word names its section.
     // Without the section fallback an A1 unit's list came up empty, which is
     // the worst version of this screen: a heading and no words under it.
@@ -105,7 +106,7 @@ export function UnitWords({ unitId, onExit, onDrill }: { unitId: string; onExit:
     return (
         <div className="fm-screen">
             <Top title={unit.title_ar || 'كلمات الوحدة'} onExit={onExit} />
-            <p className="fm-dim fm-small">{fmt(words.length)} كلمة، مرتبة حسب المشهد الذي تسمع فيه كل كلمة. اضغط أي كلمة تسمعها مرتين: ببطء ثم بالسرعة الطبيعية.</p>
+            <p className="fm-dim fm-small">{fmt(words.length)} كلمة{unit.level === 'B2' ? ' في هذه الوحدة.' : '، مرتبة حسب المشهد الذي تسمع فيه كل كلمة.'} اضغط أي كلمة تسمعها مرتين: ببطء ثم بالسرعة الطبيعية.</p>
             {voiceNote ? <p className="fm-dim fm-small fm-voicenote"><Mixed text={voiceNote} /></p> : null}
             {onDrill ? (
                 <div className="fm-bigcard">
@@ -115,6 +116,18 @@ export function UnitWords({ unitId, onExit, onDrill }: { unitId: string; onExit:
                     <button type="button" className="fm-cta" onClick={onDrill}>شغّل التدريب الصوتي</button>
                 </div>
             ) : null}
+            {patternBoxes.map((box: any) => (
+                <div className="fm-bigcard fm-patterns" key={box.id}>
+                    <p className="fm-kicker">صندوق الصيغة</p>
+                    <h3 className="fm-h3"><Mixed text={box.title_ar} /></h3>
+                    <p className="fm-patwhen"><Mixed text={box.when_ar} /></p>
+                    {box.examples.map((example: any) => (
+                        <p key={example.en} className="fm-en" dir="ltr">
+                            <span aria-label={example.ok ? 'صحيح' : 'خطأ'}>{example.ok ? '✓' : '✗'}</span> {example.en}
+                        </p>
+                    ))}
+                </div>
+            ))}
             {order.map((tid: string) => {
                 const group = words.filter((w: any) => keyOf(w) === tid);
                 return (
@@ -129,9 +142,17 @@ export function UnitWords({ unitId, onExit, onDrill }: { unitId: string; onExit:
                                 onClick={() => playWord(w.id, w.en)}
                                 aria-label={'اسمع ' + w.en}
                             >
-                                <span className="fm-wordrow-txt">
+                                <span className={"fm-wordrow-txt" + (w.sense ? " fm-wordrow-detail" : "")}>
                                     <span className="fm-en" dir="ltr"><Mixed text={w.en} /></span>
                                     <span className="fm-dim"><Mixed text={w.ar} /></span>
+                                    {w.sense ? (
+                                        <>
+                                            <span className="fm-dim fm-small">{w.pos}</span>
+                                            <span className="fm-en fm-small" dir="ltr">{w.sense}</span>
+                                            <span className="fm-en fm-small" dir="ltr">{w.ex_en}</span>
+                                            <span className="fm-dim fm-small"><Mixed text={w.ex_ar} /></span>
+                                        </>
+                                    ) : null}
                                 </span>
                                 <span className={'fm-wrowspk' + (broken ? ' fm-wrowspk-off' : '')}>
                                     <Icon name={broken ? 'mute' : 'speaker'} />

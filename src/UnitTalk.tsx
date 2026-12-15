@@ -41,10 +41,10 @@ export function UnitTalk({
         Object.keys(UNIT_TEXTS).find((k) => UNIT_TEXTS[k].indexOf(dialogueId) >= 0) ||
         Object.keys(UNIT_DIALOGUE).find((k) => UNIT_DIALOGUE[k] === dialogueId) ||
         '';
-    const pats = (D.phrases || []).filter((x: any) => x.unit === unitId);
+    const pats = (D.phrases || []).filter((x: any) => x.unit === unitId && !Array.isArray(x.examples));
     const all: LQ[] = LISTEN_QUESTIONS[dialogueId] || [];
     const total = all.length;
-    const need = Math.max(2, Math.ceil(total * 0.6));
+    const need = Math.min(total, Math.max(2, Math.ceil(total * 0.6)));
 
     const [i, setI] = useState(0);
     const [pick, setPick] = useState<number | null>(null);

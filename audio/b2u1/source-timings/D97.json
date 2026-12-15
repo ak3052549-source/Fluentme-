@@ -1,0 +1,278 @@
+{
+ "id": "D97",
+ "title_ar": "دفعت ثمن طلب واحد",
+ "duration": 138.47,
+ "gap": 0.35,
+ "turns": [
+  {
+   "index": 1,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-01.mp3",
+   "start": 0.0,
+   "end": 5.0,
+   "en": "I have a query about an email asking me to pay for delivery again."
+  },
+  {
+   "index": 2,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-02.mp3",
+   "start": 5.35,
+   "end": 8.91,
+   "en": "Can you identify the order number on your original receipt?"
+  },
+  {
+   "index": 3,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-03.mp3",
+   "start": 9.26,
+   "end": 12.38,
+   "en": "One second. I'll pull the receipt out of my bag."
+  },
+  {
+   "index": 4,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-04.mp3",
+   "start": 12.73,
+   "end": 16.25,
+   "en": "Take your time. I can investigate it once I have the number."
+  },
+  {
+   "index": 5,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-05.mp3",
+   "start": 16.6,
+   "end": 21.96,
+   "en": "It's order 86. The receipt shows one payment, including delivery."
+  },
+  {
+   "index": 6,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-06.mp3",
+   "start": 22.31,
+   "end": 26.71,
+   "en": "I see the same payment here. Did you click the link in the second email?"
+  },
+  {
+   "index": 7,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-07.mp3",
+   "start": 27.06,
+   "end": 31.58,
+   "en": "No. It looked suspicious because the sender's address was different."
+  },
+  {
+   "index": 8,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-08.mp3",
+   "start": 31.93,
+   "end": 36.13,
+   "en": "That was sensible. Our payment emails always show the order number."
+  },
+  {
+   "index": 9,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-09.mp3",
+   "start": 36.48,
+   "end": 40.32,
+   "en": "This one didn't. Can we infer that it wasn't genuine?"
+  },
+  {
+   "index": 10,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-10.mp3",
+   "start": 40.67,
+   "end": 45.51,
+   "en": "It's a useful clue, but I wouldn't dismiss the email based on that alone."
+  },
+  {
+   "index": 11,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-11.mp3",
+   "start": 45.86,
+   "end": 49.14,
+   "en": "Is there a chance the supplier sent it instead of you?"
+  },
+  {
+   "index": 12,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-12.mp3",
+   "start": 49.49,
+   "end": 54.53,
+   "en": "We can rule that out. The supplier sends goods to us, not bills to customers."
+  },
+  {
+   "index": 13,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-13.mp3",
+   "start": 54.88,
+   "end": 57.92,
+   "en": "Then can you trace where the email came from?"
+  },
+  {
+   "index": 14,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-14.mp3",
+   "start": 58.27,
+   "end": 62.79,
+   "en": "I can check whether we sent it. I can't tell who wrote it if it's not from us."
+  },
+  {
+   "index": 15,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-15.mp3",
+   "start": 63.14,
+   "end": 67.18,
+   "en": "I also want to make sure my original order is still valid."
+  },
+  {
+   "index": 16,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-16.mp3",
+   "start": 67.53,
+   "end": 71.97,
+   "en": "It is. It's ready to go out tomorrow. You don't owe us anything else."
+  },
+  {
+   "index": 17,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-17.mp3",
+   "start": 72.32,
+   "end": 76.48,
+   "en": "Good. I was worried the email meant my order might be delayed."
+  },
+  {
+   "index": 18,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-18.mp3",
+   "start": 76.83,
+   "end": 81.15,
+   "en": "No delay on our side. Is there a second charge on your bank statement?"
+  },
+  {
+   "index": 19,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-19.mp3",
+   "start": 81.5,
+   "end": 85.7,
+   "en": "No, there's just the original amount. I checked before I called."
+  },
+  {
+   "index": 20,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-20.mp3",
+   "start": 86.05,
+   "end": 91.21,
+   "en": "Then you haven't paid twice. If you see a second charge later, tell us right away."
+  },
+  {
+   "index": 21,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-21.mp3",
+   "start": 91.56,
+   "end": 95.24,
+   "en": "All right. I thought I might have overlooked a separate charge."
+  },
+  {
+   "index": 22,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-22.mp3",
+   "start": 95.59,
+   "end": 100.51,
+   "en": "The order page is the place to check. It shows the total and any real changes."
+  },
+  {
+   "index": 23,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-23.mp3",
+   "start": 100.86,
+   "end": 104.3,
+   "en": "Does the price ever change after a customer pays?"
+  },
+  {
+   "index": 24,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-24.mp3",
+   "start": 104.65,
+   "end": 111.29,
+   "en": "No, and even a price change would not justify a second charge on this order. Delivery was included."
+  },
+  {
+   "index": 25,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-25.mp3",
+   "start": 111.64,
+   "end": 115.64,
+   "en": "Thanks. My priority was to find out whether I owed anything."
+  },
+  {
+   "index": 26,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-26.mp3",
+   "start": 115.99,
+   "end": 121.39,
+   "en": "One practical step: don't reply to that email. Keep the original receipt."
+  },
+  {
+   "index": 27,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-27.mp3",
+   "start": 121.74,
+   "end": 125.58,
+   "en": "I'll do that. Could you follow up if you find out where it came from?"
+  },
+  {
+   "index": 28,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-28.mp3",
+   "start": 125.93,
+   "end": 131.49,
+   "en": "Yes. If we find that it came from us, we'll contact you promptly through your order page."
+  },
+  {
+   "index": 29,
+   "who": "A",
+   "role": "Customer",
+   "file": "D97-29.mp3",
+   "start": 131.84,
+   "end": 134.56,
+   "en": "Then I'll look there, not in the new email."
+  },
+  {
+   "index": 30,
+   "who": "B",
+   "role": "Shop assistant",
+   "file": "D97-30.mp3",
+   "start": 134.91,
+   "end": 138.47,
+   "en": "Exactly. Your delivery is still due tomorrow."
+  }
+ ]
+}
