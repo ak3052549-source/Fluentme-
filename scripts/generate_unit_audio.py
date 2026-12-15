@@ -37,6 +37,7 @@ import wave
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import arpabet
+import stress_gate
 from phoneme_table import FORCE, nuclei, stress_pos, strip_article  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -105,6 +106,8 @@ def sha256(path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('unit')
+    ap.add_argument('--dry-run', action='store_true', help='check the word list and the stress gate, synthesise nothing')
+    ap.add_argument('--plant-stress', help='give this word the dictionary phonemes of its other part of speech, to prove the gate red')
     ap.add_argument('--voice', default='af_heart')
     ap.add_argument('--out', default='/downloads/b2audio')
     ap.add_argument('--slots', default='natural,slow,sentence')
@@ -168,19 +171,27 @@ def main():
                 continue
             phrase = FORCE.get(pos, '%s') % w['en']
             word_phon = strip_article(phon(phrase), w['en'])
-            # The dictionary overrules the model only when it offers rival entries.
-            # On a single entry the model wins: CMUdict marks "overlook" with the
-            # stress on the first syllable and the verb is ˌoʊvɚlˈʊk.
-            if len(arpabet.variants(d, w['en'])) > 1 and len({arpabet.stress_of(e) for e in arpabet.variants(d, w['en'])}) > 1:
-                if stress_pos(word_phon) != arpabet.stress_of(entry):
-                    failures.append('%s (%s): stress %d from the model, %d from the dictionary'
-                                    % (w['en'], pos, stress_pos(word_phon), arpabet.stress_of(entry)))
-                    continue
+            if a.plant_stress and w['en'] == a.plant_stress:
+                rival = [e for e in arpabet.variants(d, w['en'])
+                         if arpabet.stress_of(e) != arpabet.stress_of(entry)]
+                if rival:
+                    word_phon = arpabet.to_ipa(rival[0])
+            # Stress is checked here, before a clip exists, because this is where
+            # it is knowable. The recogniser check is stress-insensitive on
+            # purpose: it answers "are these the right sounds", and it cannot tell
+            # `object` the noun from `object` the verb. See scripts/stress_gate.py.
+            bad = stress_gate.verdict(w['en'], pos, word_phon, d)
+            if bad:
+                failures.append('%s [%s]' % (bad, w['id']))
+                continue
             # The model is non-rhotic on a word-final stressed ER: "infer" came out
             # ɪnfˈɜː and read back as "in fur". The dictionary says the word ends in
             # ER, so the r is restored.
             if entry.split()[-1] == 'ER1' and word_phon.endswith('ɜː'):
                 word_phon += 'ɹ'
+        if a.dry_run:
+            notes.append('%s: %s' % (w['en'], note))
+            continue
         notes.append('%s: %s' % (w['en'], note))
         for slot in slots:
             if slot == 'sentence':

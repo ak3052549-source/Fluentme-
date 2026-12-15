@@ -25,3 +25,25 @@ with a named blocker.
 
    Status: waiting on Ahmed's word. OCR is wanted before he publishes, not before
    the placement build.
+
+
+## What each audio check can and cannot see
+
+Two checks, two questions. Neither one is allowed to pretend to be the other.
+
+**Does the audio say the right sounds?** `scripts/verify_unit_audio.py`, one clip
+at a time, transcribed by faster-whisper small.en through the carrier phrase and
+compared with the phonemes of the expected text. It is deliberately
+stress-insensitive: the recogniser is not reliable about stress, and putting
+stress into this comparison fails good clips. It cannot tell `object` the noun
+from `object` the verb, because those are the same sounds.
+
+**Is the stress on the right syllable?** `scripts/stress_gate.py`, before a clip
+is synthesised, with no recogniser involved. The phonemes handed to the model
+must carry the primary stress where CMUdict puts it for the card's part of
+speech. It speaks only where the dictionary has rival stress patterns, which is
+exactly where the part of speech decides which word this is. Proven red by
+`tests/stress_gate_test.py`: the noun phonemes on the verb card fail, naming the
+card.
+
+A clip can pass the first and be wrong for the second. That is why both run.

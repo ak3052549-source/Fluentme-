@@ -33,7 +33,8 @@ for t in \
     placement_key_test \
     placement_test \
     audio_files_test \
-    audio_voice_test
+    audio_voice_test \
+    stress_gate_test
 do
     python3 "tests/$t.py" >"/tmp/content-$t.log" 2>&1 || {
         tail -20 "/tmp/content-$t.log" >&2
