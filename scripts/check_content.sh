@@ -32,6 +32,7 @@ for t in \
     b2u1_pilot_test \
     placement_key_test \
     placement_test \
+    exam_shuffle_test \
     audio_files_test \
     audio_voice_test \
     stress_gate_test \
