@@ -18291,6 +18291,1010 @@ var B2U8_AR = {
 	"B2U8-34": "يمضي كما هو مخطط",
 	"B2U8-35": "ينهي مختتمًا"
 };
+// src/data/b2u9.ts
+var B2U9 = [
+	{
+		"id": "B2U9-1",
+		"unit": "B2U9",
+		"en": "responsibility",
+		"pos": "اسم",
+		"sense": "a duty you are answerable for",
+		"ex_en": "The responsibility for the keys passes to you on Monday",
+		"ex_ar": "المسؤولية عن المفاتيح تنتقل إليك الاثنين.",
+		"section": "B2U9S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-2",
+		"unit": "B2U9",
+		"en": "duty",
+		"pos": "اسم",
+		"sense": "something you must do because of your job",
+		"ex_en": "My first duty each morning is the delivery log",
+		"ex_ar": "واجبي الوظيفي الأول كل صباح هو سجل التسليمات.",
+		"section": "B2U9S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-3",
+		"unit": "B2U9",
+		"en": "authority",
+		"pos": "اسم",
+		"sense": "the right to decide or to order something",
+		"ex_en": "You have the authority to sign up to two hundred pounds",
+		"ex_ar": "لديك الصلاحية للتوقيع حتى مئتي جنيه.",
+		"section": "B2U9S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-4",
+		"unit": "B2U9",
+		"en": "function",
+		"pos": "اسم",
+		"sense": "the purpose or job something has",
+		"ex_en": "The function of this sheet is to show who is on call",
+		"ex_ar": "وظيفة هذه الورقة أن تُظهر من يكون في الخدمة.",
+		"section": "B2U9S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-5",
+		"unit": "B2U9",
+		"en": "leadership",
+		"pos": "اسم",
+		"sense": "the act of leading a group",
+		"ex_en": "Leadership of the team moves to Huda in April",
+		"ex_ar": "قيادة الفريق تنتقل إلى هدى في أبريل.",
+		"section": "B2U9S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-6",
+		"unit": "B2U9",
+		"en": "management",
+		"pos": "اسم",
+		"sense": "the people who run a company or team",
+		"ex_en": "Management wants the handover finished before the holiday",
+		"ex_ar": "الإدارة تريد إنهاء التسليم قبل العطلة.",
+		"section": "B2U9S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-7",
+		"unit": "B2U9",
+		"en": "administration",
+		"pos": "اسم",
+		"sense": "the work of organising an office or system",
+		"ex_en": "The administration of the rota takes one hour a week",
+		"ex_ar": "الأعمال الإدارية للجدول تستغرق ساعة في الأسبوع.",
+		"section": "B2U9S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-8",
+		"unit": "B2U9",
+		"en": "administrative",
+		"pos": "صفة",
+		"sense": "connected with organising an office",
+		"ex_en": "The administrative work is the part I am handing over first",
+		"ex_ar": "العمل الإداري هو الجزء الذي أسلّمه أولًا.",
+		"section": "B2U9S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-9",
+		"unit": "B2U9",
+		"en": "deadline",
+		"pos": "اسم",
+		"sense": "the time by which something must be done",
+		"ex_en": "The deadline for the change is the last Friday of the month",
+		"ex_ar": "الموعد النهائي للتغيير هو الجمعة الأخيرة من الشهر.",
+		"section": "B2U9S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-10",
+		"unit": "B2U9",
+		"en": "approval",
+		"pos": "اسم",
+		"sense": "official agreement to something",
+		"ex_en": "Nothing goes out without the manager's approval",
+		"ex_ar": "لا يخرج شيء من دون موافقة المدير الرسمية.",
+		"section": "B2U9S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-11",
+		"unit": "B2U9",
+		"en": "delegate",
+		"pos": "اسم",
+		"sense": "someone sent to act for a group",
+		"ex_en": "Each department sends one delegate to the meeting",
+		"ex_ar": "كل قسم يرسل مندوبًا واحدًا إلى الاجتماع.",
+		"section": "B2U9S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-12",
+		"unit": "B2U9",
+		"en": "department",
+		"pos": "اسم",
+		"sense": "one part of a large organisation",
+		"ex_en": "The department keeps its own copy of the record",
+		"ex_ar": "القسم يحتفظ بنسخته من السجل.",
+		"section": "B2U9S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-13",
+		"unit": "B2U9",
+		"en": "record",
+		"pos": "اسم",
+		"sense": "information kept so it can be checked later",
+		"ex_en": "Keep a record of every call for six months",
+		"ex_ar": "احفظ سجلًا مكتوبًا لكل مكالمة ستة أشهر.",
+		"section": "B2U9S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-14",
+		"unit": "B2U9",
+		"en": "log",
+		"pos": "اسم",
+		"sense": "a written list of what happened and when",
+		"ex_en": "The delivery log is the only place the times are correct",
+		"ex_ar": "دفتر تسجيل التسليمات هو المكان الوحيد الذي تصحّ فيه الأوقات.",
+		"section": "B2U9S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-15",
+		"unit": "B2U9",
+		"en": "shadow",
+		"pos": "فعل",
+		"sense": "follow someone at work to learn the job",
+		"ex_en": "You will shadow me for two weeks before you take the calls",
+		"ex_ar": "ستتابع عملي أسبوعين قبل أن تتولّى المكالمات.",
+		"section": "B2U9S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-16",
+		"unit": "B2U9",
+		"en": "trainee",
+		"pos": "اسم",
+		"sense": "someone being taught a job",
+		"ex_en": "The trainee answers the simple calls from the second week",
+		"ex_ar": "المتدرّب يردّ على المكالمات البسيطة من الأسبوع الثاني.",
+		"section": "B2U9S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-17",
+		"unit": "B2U9",
+		"en": "trainer",
+		"pos": "اسم",
+		"sense": "the person who teaches a job",
+		"ex_en": "The trainer writes the checklist with me, not for me",
+		"ex_ar": "المدرّب يكتب قائمة التحقّق معي، لا عني.",
+		"section": "B2U9S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-18",
+		"unit": "B2U9",
+		"en": "coaching",
+		"pos": "اسم",
+		"sense": "regular teaching and support at work",
+		"ex_en": "Coaching takes an hour a week and saves three",
+		"ex_ar": "التدريب المستمر يستغرق ساعة في الأسبوع ويوفّر ثلاثًا.",
+		"section": "B2U9S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-19",
+		"unit": "B2U9",
+		"en": "teammate",
+		"pos": "اسم",
+		"sense": "another person in your team",
+		"ex_en": "A teammate covers the phones while you read the file",
+		"ex_ar": "زميل في الفريق يغطّي الهواتف بينما تقرأ الملف.",
+		"section": "B2U9S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-20",
+		"unit": "B2U9",
+		"en": "teamwork",
+		"pos": "اسم",
+		"sense": "working together well as a group",
+		"ex_en": "The handover worked because the teamwork was already there",
+		"ex_ar": "نجح التسليم لأن العمل الجماعي كان قائمًا أصلًا.",
+		"section": "B2U9S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-21",
+		"unit": "B2U9",
+		"en": "absence",
+		"pos": "اسم",
+		"sense": "a time when someone is not at work",
+		"ex_en": "During my absence, everything goes to the deputy",
+		"ex_ar": "في أثناء غيابي، يذهب كل شيء إلى النائب.",
+		"section": "B2U9S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-22",
+		"unit": "B2U9",
+		"en": "transition",
+		"pos": "اسم",
+		"sense": "the change from one state to another",
+		"ex_en": "The transition takes six weeks, not two days",
+		"ex_ar": "الانتقال يستغرق ستة أسابيع، لا يومين.",
+		"section": "B2U9S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-23",
+		"unit": "B2U9",
+		"en": "overlap",
+		"pos": "اسم",
+		"sense": "time when two people do the same job",
+		"ex_en": "We need one week of overlap so nothing is dropped",
+		"ex_ar": "نحتاج أسبوعًا من التداخل في الوقت حتى لا يسقط شيء.",
+		"section": "B2U9S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-24",
+		"unit": "B2U9",
+		"en": "temporary",
+		"pos": "صفة",
+		"sense": "lasting for a limited time",
+		"ex_en": "A temporary arrangement covers the summer",
+		"ex_ar": "ترتيب مؤقت يغطّي الصيف.",
+		"section": "B2U9S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-25",
+		"unit": "B2U9",
+		"en": "deputy",
+		"pos": "اسم",
+		"sense": "the person who acts for a senior one",
+		"ex_en": "The deputy signs while the manager is away",
+		"ex_ar": "النائب يوقّع في غياب المدير.",
+		"section": "B2U9S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-26",
+		"unit": "B2U9",
+		"en": "superior",
+		"pos": "صفة",
+		"sense": "higher in rank",
+		"ex_en": "Ask your superior before you change the rota",
+		"ex_ar": "اسأل من هو أعلى رتبة قبل أن تغيّر الجدول.",
+		"section": "B2U9S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-27",
+		"unit": "B2U9",
+		"en": "successive",
+		"pos": "صفة",
+		"sense": "following one after another",
+		"ex_en": "Three successive managers left the post in two years",
+		"ex_ar": "ثلاثة مديرين متعاقبين تركوا المنصب في عامين.",
+		"section": "B2U9S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-28",
+		"unit": "B2U9",
+		"en": "relief",
+		"pos": "اسم",
+		"sense": "someone who takes over another's duty",
+		"ex_en": "The relief arrives at seven and stays until three",
+		"ex_ar": "البديل يصل في السابعة ويبقى حتى الثالثة.",
+		"section": "B2U9S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-29",
+		"unit": "B2U9",
+		"en": "resignation",
+		"pos": "اسم",
+		"sense": "the act of formally leaving a job",
+		"ex_en": "Her resignation takes effect at the end of March",
+		"ex_ar": "استقالتها تسري في نهاية مارس.",
+		"section": "B2U9S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-30",
+		"unit": "B2U9",
+		"en": "retirement",
+		"pos": "اسم",
+		"sense": "the time when someone stops working for good",
+		"ex_en": "His retirement is in June, and the post is already advertised",
+		"ex_ar": "تقاعده في يونيو، والوظيفة معلنة بالفعل.",
+		"section": "B2U9S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-31",
+		"unit": "B2U9",
+		"en": "noticeboard",
+		"pos": "اسم",
+		"sense": "a board where notices are put up",
+		"ex_en": "The new rota is on the noticeboard by the lift",
+		"ex_ar": "الجدول الجديد على لوحة الإعلانات بجانب المصعد.",
+		"section": "B2U9S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-32",
+		"unit": "B2U9",
+		"en": "agenda",
+		"pos": "اسم",
+		"sense": "the list of things to discuss at a meeting",
+		"ex_en": "The handover is the first item on the agenda",
+		"ex_ar": "التسليم هو البند الأول في جدول الأعمال.",
+		"section": "B2U9S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-33",
+		"unit": "B2U9",
+		"en": "take over",
+		"pos": "فعل مركب",
+		"sense": "begin to do a job someone else was doing",
+		"ex_en": "I take over the calls on the first of April",
+		"ex_ar": "أتولّى المكالمات في الأول من أبريل.",
+		"section": "B2U9S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-34",
+		"unit": "B2U9",
+		"en": "hand over",
+		"pos": "فعل مركب",
+		"sense": "give a job or an object to someone else",
+		"ex_en": "Hand over the keys and the log on the same day",
+		"ex_ar": "سلّم المفاتيح والدفتر في اليوم نفسه.",
+		"section": "B2U9S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U9-35",
+		"unit": "B2U9",
+		"en": "step down",
+		"pos": "فعل مركب",
+		"sense": "leave a senior job, usually without retiring",
+		"ex_en": "She steps down in June but stays as an adviser",
+		"ex_ar": "تتنازل عن منصبها في يونيو لكنها تبقى مستشارة.",
+		"section": "B2U9S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U9_PATTERNS = [{
+	"id": "B2U9-P1",
+	"unit": "B2U9",
+	"frame": "call in (to + place / to + verb)",
+	"title_ar": "نتّصل بالمكتب لنبلّغ بشيء",
+	"en": "Call in before eight if you cannot come.",
+	"ar": "اتصل قبل الثامنة إن لم تستطع الحضور.",
+	"when_ar": "نستخدم call in عندما يتّصل الشخص بمكان عمله ليبلّغ بأمر يخصّ حضوره أو ببيانات يحتاجها المكتب. ويأتي بعدها الظرف أو to + المصدر، وsick عبارة ثابتة معها.",
+	"examples": [
+		{
+			"en": "Call in before eight if you cannot come.",
+			"ok": true
+		},
+		{
+			"en": "She called in sick on the morning of the handover.",
+			"ok": true
+		},
+		{
+			"en": "Call in the figures before the meeting starts.",
+			"ok": true
+		},
+		{
+			"en": "Call in to the office for say you are late.",
+			"ok": false,
+			"why_ar": "بعد to يأتي المصدر بلا for: call in to say you are late"
+		},
+		{
+			"en": "I called in sickly this morning.",
+			"ok": false,
+			"why_ar": "الصواب called in sick، وهي عبارة ثابتة"
+		}
+	]
+}, {
+	"id": "B2U9-P2",
+	"unit": "B2U9",
+	"frame": "be to + bare verb (instruction)",
+	"title_ar": "تعليمات وترتيبات رسمية",
+	"en": "You are to hand over the keys before you leave.",
+	"ar": "عليك أن تسلّم المفاتيح قبل أن تغادر.",
+	"when_ar": "نستخدم be to + المصدر للتعليمات والترتيبات الرسمية، بمعنى «عليه أن»، والنفي يكون be not to + المصدر. وهي أشبه بتعليمات مكتوبة من كلام عادي.",
+	"examples": [
+		{
+			"en": "You are to hand over the keys before you leave.",
+			"ok": true
+		},
+		{
+			"en": "Staff are not to change the rota without approval.",
+			"ok": true
+		},
+		{
+			"en": "The trainee is to shadow the deputy for two weeks.",
+			"ok": true
+		},
+		{
+			"en": "You are to handing over the keys before you leave.",
+			"ok": false,
+			"why_ar": "بعد to يأتي المصدر بلا ing: are to hand over"
+		},
+		{
+			"en": "You are not to changes the rota.",
+			"ok": false,
+			"why_ar": "بعد to المصدر المجرّد بلا s: are not to change"
+		}
+	]
+}];
+var B2U9_UNIT = {
+	"id": "B2U9",
+	"level": "B2",
+	"title_ar": "إدارة فعالية من البداية للنهاية",
+	"title_en": "Hosting a live event",
+	"goal_ar": "تدير فعالية من أول ترتيب إلى آخر كرسي: ما هو مقرّر أن يحدث ومتى، ومن يدخل وأين يجلس، وكيف تنتهي.",
+	"vocab_ids": [
+		"B2U9-1",
+		"B2U9-2",
+		"B2U9-3",
+		"B2U9-4",
+		"B2U9-5",
+		"B2U9-6",
+		"B2U9-7",
+		"B2U9-8",
+		"B2U9-9",
+		"B2U9-10",
+		"B2U9-11",
+		"B2U9-12",
+		"B2U9-13",
+		"B2U9-14",
+		"B2U9-15",
+		"B2U9-16",
+		"B2U9-17",
+		"B2U9-18",
+		"B2U9-19",
+		"B2U9-20",
+		"B2U9-21",
+		"B2U9-22",
+		"B2U9-23",
+		"B2U9-24",
+		"B2U9-25",
+		"B2U9-26",
+		"B2U9-27",
+		"B2U9-28",
+		"B2U9-29",
+		"B2U9-30",
+		"B2U9-31",
+		"B2U9-32",
+		"B2U9-33",
+		"B2U9-34",
+		"B2U9-35"
+	],
+	"sections": [
+		{
+			"id": "B2U9S1",
+			"title_ar": "نخطّط للفعالية",
+			"vocab_ids": [
+				"B2U9-1",
+				"B2U9-2",
+				"B2U9-3",
+				"B2U9-4",
+				"B2U9-5",
+				"B2U9-6",
+				"B2U9-7"
+			]
+		},
+		{
+			"id": "B2U9S2",
+			"title_ar": "نجهّز القاعة",
+			"vocab_ids": [
+				"B2U9-8",
+				"B2U9-9",
+				"B2U9-10",
+				"B2U9-11",
+				"B2U9-12",
+				"B2U9-13",
+				"B2U9-14"
+			]
+		},
+		{
+			"id": "B2U9S3",
+			"title_ar": "نستقبل الناس",
+			"vocab_ids": [
+				"B2U9-15",
+				"B2U9-16",
+				"B2U9-17",
+				"B2U9-18",
+				"B2U9-19",
+				"B2U9-20",
+				"B2U9-21"
+			]
+		},
+		{
+			"id": "B2U9S4",
+			"title_ar": "نضبط الأمن والوقت",
+			"vocab_ids": [
+				"B2U9-22",
+				"B2U9-23",
+				"B2U9-24",
+				"B2U9-25",
+				"B2U9-26",
+				"B2U9-27",
+				"B2U9-28"
+			]
+		},
+		{
+			"id": "B2U9S5",
+			"title_ar": "نبدأ وننهي",
+			"vocab_ids": [
+				"B2U9-29",
+				"B2U9-30",
+				"B2U9-31",
+				"B2U9-32",
+				"B2U9-33",
+				"B2U9-34",
+				"B2U9-35"
+			]
+		}
+	]
+};
+// src/data/b2u9grammar.ts
+var B2U9_GRAMMAR = [{
+	"id": "B2G9",
+	"unit": "B2U9",
+	"level": "B2",
+	"order": 106,
+	"guide_before_practice": true,
+	"title_ar": "be to + المصدر",
+	"title_en": "be to + infinitive",
+	"rule_ar": "نستخدم be to + المصدر للحديث عن تعليمات أو ترتيبات رسمية، بمعنى «عليه أن» أو «من المقرّر أن»، وغالبًا في التعليمات المكتوبة والإعلانات الرسمية، والنفي يكون be not to + المصدر.",
+	"forms": [
+		{
+			"label": "تعليم",
+			"example": "You are to hand over the keys before you leave."
+		},
+		{
+			"label": "نفي",
+			"example": "Staff are not to change the rota without approval."
+		},
+		{
+			"label": "ترتيب رسمي",
+			"example": "The trainee is to shadow the deputy for two weeks."
+		}
+	],
+	"examples": [
+		"You are to hand over the keys before you leave.",
+		"Staff are not to change the rota without approval.",
+		"The trainee is to shadow the deputy for two weeks."
+	],
+	"example": "You are to hand over the keys before you leave. / Staff are not to change the rota without approval. / The trainee is to shadow the deputy for two weeks.",
+	"common_mistake_ar": "الخطأ|\nYou are to handing over the keys before you leave.\nالصواب|\nYou are to hand over the keys before you leave.\n",
+	"words_used": ["B2U9-33"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence gives a formal instruction?",
+		"options": [
+			"You are to hand over the keys before you leave.",
+			"You are handing over the keys before you leave.",
+			"You are to handing over the keys before you leave.",
+			"You hand over to the keys before you leave."
+		],
+		"answer": 0,
+		"why": "Be to + the bare infinitive is the formal instruction form."
+	}, {
+		"kind": "choice",
+		"q": "Staff are not to change the rota without approval. What does this mean?",
+		"options": [
+			"Staff must not change the rota without approval.",
+			"Staff have already changed the rota.",
+			"Staff may change the rota freely.",
+			"Staff do not want to change the rota."
+		],
+		"answer": 0,
+		"why": "The negative be to states a rule, not a past event."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u9dialogues.ts
+var B2U9_DIALOGUES = [
+	{
+		"id": "D120",
+		"title_ar": "التسليم",
+		"title_en": "The handover",
+		"scene_ar": "الأسبوع الأخير قبل التسليم. الدفتر مفتوح على الطاولة بينهما، والمفاتيح ما زالت في درجه.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The handover is on Friday, and the log is the part I am worried about.",
+				"ar": "التسليم يوم الجمعة، والدفتر هو الجزء الذي يقلقني."
+			},
+			{
+				"who": "B",
+				"en": "I have read the last three months. It is complete, but the codes are not in it.",
+				"ar": "قرأت الأشهر الثلاثة الأخيرة. الدفتر كامل، لكن الأرقام السرّية ليست فيه."
+			},
+			{
+				"who": "A",
+				"en": "You are to keep the codes in the safe, not in the log. That is the rule.",
+				"ar": "عليك أن تحفظي الأرقام السرّية في الخزنة، لا في الدفتر. هذه هي القاعدة."
+			},
+			{
+				"who": "B",
+				"en": "Then write that on the first page, or the next person will look for them here.",
+				"ar": "إذن اكتب ذلك في الصفحة الأولى، وإلا سيبحث عنها الشخص القادم هنا."
+			},
+			{
+				"who": "A",
+				"en": "Fair. I will add a note before I hand over the file.",
+				"ar": "عدل. سأضيف ملاحظة قبل أن أسلّم الملف."
+			},
+			{
+				"who": "B",
+				"en": "Who calls in when the delivery is late?",
+				"ar": "من يتصل عندما يتأخر التسليم؟"
+			},
+			{
+				"who": "A",
+				"en": "You do, to the depot, before eight. The number is on the noticeboard.",
+				"ar": "أنتِ، إلى المخزن، قبل الثامنة. الرقم على لوحة الإعلانات."
+			},
+			{
+				"who": "B",
+				"en": "And if the depot does not answer?",
+				"ar": "وإن لم يردّ المخزن؟"
+			},
+			{
+				"who": "A",
+				"en": "Call in the deputy and let him decide. You have the authority to stop a delivery.",
+				"ar": "اتصل بالنائب ودعيه يقرّر. لديك الصلاحية لإيقاف تسليم."
+			},
+			{
+				"who": "B",
+				"en": "I did not know that was mine.",
+				"ar": "لم أكن أعرف أن ذلك من حقي."
+			},
+			{
+				"who": "A",
+				"en": "It is now. The responsibility moves with the keys.",
+				"ar": "صار من حقك الآن. المسؤولية تنتقل مع المفاتيح."
+			},
+			{
+				"who": "B",
+				"en": "What about the trainees? They shadow me from Monday.",
+				"ar": "وماذا عن المتدرّبين؟ سيتابعون عملي من الاثنين."
+			},
+			{
+				"who": "A",
+				"en": "They shadow you, and the trainer writes their checklist with you.",
+				"ar": "يتابعون عملك، والمدرّب يكتب قائمة التحقّق معك."
+			},
+			{
+				"who": "B",
+				"en": "How long is the overlap?",
+				"ar": "كم يستمر التداخل في الوقت؟"
+			},
+			{
+				"who": "A",
+				"en": "Two weeks, and one of them is temporary while Ahmed is away.",
+				"ar": "أسبوعان، وأحدهما مؤقت أثناء غياب أحمد."
+			},
+			{
+				"who": "B",
+				"en": "Then I want the first week to be calls only, and the second week the log.",
+				"ar": "إذن أريد الأسبوع الأول للمكالمات وحدها، والثاني للدفتر."
+			},
+			{
+				"who": "A",
+				"en": "That is what I would do. Write it down and send it to management today.",
+				"ar": "هذا ما كنت سأفعله. اكتبيه وأرسليه إلى الإدارة اليوم."
+			},
+			{
+				"who": "B",
+				"en": "I will. And your resignation takes effect on the last Friday?",
+				"ar": "سأفعل. واستقالتك تسري في الجمعة الأخيرة؟"
+			},
+			{
+				"who": "A",
+				"en": "It does, but I step down from the rota a week before, so you own it while I am still here.",
+				"ar": "نعم، لكنني أتنازل عن الجدول قبلها بأسبوع، فتكونين مسؤولة عنه وأنا ما زلت هنا."
+			},
+			{
+				"who": "B",
+				"en": "Good. Then nothing is dropped on the day.",
+				"ar": "جيد. إذن لا يسقط شيء في اليوم نفسه."
+			}
+		]
+	},
+	{
+		"id": "D121",
+		"title_ar": "الإحاطة",
+		"title_en": "The briefing",
+		"scene_ar": "عشرون دقيقة قبل الإحاطة. الغرفة تمتلئ ببطء، وفي جدول الأعمال بند زائد.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "This morning is the briefing, and I want it to take twenty minutes, not an hour.",
+				"ar": "هذا الصباح هو الإحاطة، وأريدها عشرين دقيقة، لا ساعة."
+			},
+			{
+				"who": "A",
+				"en": "Then start with what changes for them, not with the process.",
+				"ar": "إذن ابدئي بما يتغيّر لهم، لا بالإجراء."
+			},
+			{
+				"who": "B",
+				"en": "Agreed. First item on the agenda: the calls come to me from Monday.",
+				"ar": "اتفقنا. البند الأول في جدول الأعمال: المكالمات تصل إليّ من الاثنين."
+			},
+			{
+				"who": "A",
+				"en": "Say who they call when you are on leave.",
+				"ar": "قولي من يتصلون به في إجازتك."
+			},
+			{
+				"who": "B",
+				"en": "The deputy, and his number goes on the noticeboard today.",
+				"ar": "النائب، ورقمه على لوحة الإعلانات اليوم."
+			},
+			{
+				"who": "A",
+				"en": "Second item: the deadline for the log. Is it still six o'clock?",
+				"ar": "البند الثاني: الموعد النهائي للدفتر. هل ما زال السادسة؟"
+			},
+			{
+				"who": "B",
+				"en": "It is, and the approval comes from me, not from the depot.",
+				"ar": "نعم، والموافقة الرسمية مني، لا من المخزن."
+			},
+			{
+				"who": "A",
+				"en": "Someone will ask whether the rota changes.",
+				"ar": "سيسأل أحدهم هل يتغيّر الجدول."
+			},
+			{
+				"who": "B",
+				"en": "It does not change for four weeks, and after that it is mine to change.",
+				"ar": "لا يتغيّر أربعة أسابيع، وبعدها يكون تغييره من حقي."
+			},
+			{
+				"who": "A",
+				"en": "Be careful with that sentence. It sounds like a threat in this room.",
+				"ar": "انتبهي لتلك الجملة. تبدو تهديدًا في هذه الغرفة."
+			},
+			{
+				"who": "B",
+				"en": "Then say it plainly: I will not change the rota without asking each of you first.",
+				"ar": "إذن أقولها بوضوح: لن أغيّر الجدول قبل أن أسأل كل واحد منكم."
+			},
+			{
+				"who": "A",
+				"en": "Better. Now the trainees.",
+				"ar": "أفضل. والآن المتدرّبون."
+			},
+			{
+				"who": "B",
+				"en": "They shadow for two weeks, and their coaching stays with you until April.",
+				"ar": "يتابعون العمل أسبوعين، وتدريبهم المستمر يبقى معك حتى أبريل."
+			},
+			{
+				"who": "A",
+				"en": "I am to finish their coaching before I go, so that is in my last month.",
+				"ar": "عليّ أن أنهي تدريبهم قبل أن أرحل، فذلك في شهري الأخير."
+			},
+			{
+				"who": "B",
+				"en": "Write it into the handover file with the date.",
+				"ar": "اكتبه في ملف التسليم مع التاريخ."
+			},
+			{
+				"who": "A",
+				"en": "I will. And the teamwork point: the department has done this before, in 2019.",
+				"ar": "سأفعل. ونقطة العمل الجماعي: القسم فعل ذلك من قبل، في 2019."
+			},
+			{
+				"who": "B",
+				"en": "Mention that. People relax when they hear it worked last time.",
+				"ar": "اذكر ذلك. يطمئن الناس حين يسمعون أنه نجح في المرة الماضية."
+			},
+			{
+				"who": "A",
+				"en": "The last item should be the questions, not the thanks.",
+				"ar": "البند الأخير يجب أن يكون الأسئلة، لا الشكر."
+			},
+			{
+				"who": "B",
+				"en": "Then questions first, and I will stay behind for anyone who does not want to ask in the room.",
+				"ar": "إذن الأسئلة أولًا، وسأبقى لمن لا يريد أن يسأل أمام الغرفة."
+			},
+			{
+				"who": "A",
+				"en": "Good. And the record of this briefing goes to management tonight.",
+				"ar": "جيد. وسجل هذه الإحاطة يذهب إلى الإدارة الليلة."
+			},
+			{
+				"who": "B",
+				"en": "I will send it before I leave, with the two dates in it.",
+				"ar": "سأرسله قبل أن أغادر، وفيه التاريخان."
+			}
+		]
+	},
+	{
+		"id": "D122",
+		"title_ar": "الخلافة",
+		"title_en": "Succession",
+		"scene_ar": "مكتب صغير وخطة مطبوعة ومدير رأى مديرين يتركان هذا المنصب في ثلاث سنوات.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "C",
+				"en": "Your resignation is accepted, and we need the succession plan this week.",
+				"ar": "استقالتك مقبولة، ونحتاج خطة الخلافة هذا الأسبوع."
+			},
+			{
+				"who": "A",
+				"en": "The plan is written. Rania takes over on the first, and I step down from the rota a week before.",
+				"ar": "الخطة مكتوبة. رانيا تتولّى في الأول، وأتنازل عن الجدول قبلها بأسبوع."
+			},
+			{
+				"who": "C",
+				"en": "Two successive managers left this post in three years. I do not want a third.",
+				"ar": "مديران متعاقبان تركا هذا المنصب في ثلاث سنوات. لا أريد ثالثًا."
+			},
+			{
+				"who": "A",
+				"en": "Then the reason has to be in the plan, not in a conversation.",
+				"ar": "إذن يجب أن يكون السبب في الخطة، لا في محادثة."
+			},
+			{
+				"who": "C",
+				"en": "What was the reason, in your view?",
+				"ar": "وما السبب في رأيك؟"
+			},
+			{
+				"who": "A",
+				"en": "The post had the responsibility without the authority. I could not approve anything.",
+				"ar": "كان في المنصب مسؤولية بلا صلاحية. لم أستطع أن أوافق على شيء."
+			},
+			{
+				"who": "C",
+				"en": "And now?",
+				"ar": "والآن؟"
+			},
+			{
+				"who": "A",
+				"en": "Now the approval is hers, up to a limit we agreed.",
+				"ar": "الآن الموافقة الرسمية من حقها، حتى حدّ اتفقنا عليه."
+			},
+			{
+				"who": "C",
+				"en": "Put the limit in writing.",
+				"ar": "ضع الحدّ كتابةً."
+			},
+			{
+				"who": "A",
+				"en": "It is in the file, on the second page.",
+				"ar": "هو في الملف، في الصفحة الثانية."
+			},
+			{
+				"who": "C",
+				"en": "What about the overlap? One week or two?",
+				"ar": "وماذا عن التداخل في الوقت؟ أسبوع أم أسبوعان؟"
+			},
+			{
+				"who": "A",
+				"en": "Two, and the second week she runs it while I watch.",
+				"ar": "أسبوعان، وفي الثاني تديرها وأنا أراقب."
+			},
+			{
+				"who": "C",
+				"en": "Who covers her old duties in those two weeks?",
+				"ar": "من يغطّي واجباتها القديمة في هذين الأسبوعين؟"
+			},
+			{
+				"who": "A",
+				"en": "A temporary arrangement with the deputy, and the relief comes in on the Fridays.",
+				"ar": "ترتيب مؤقت مع النائب، والبديل يأتي أيام الجمعة."
+			},
+			{
+				"who": "C",
+				"en": "That is three people doing two jobs. Is it affordable?",
+				"ar": "هؤلاء ثلاثة يقومون بعملين. هل هذا في الميزانية؟"
+			},
+			{
+				"who": "A",
+				"en": "It is cheaper than an empty post in April, and the department has the budget.",
+				"ar": "هو أرخص من منصب فارغ في أبريل، والقسم لديه الميزانية."
+			},
+			{
+				"who": "C",
+				"en": "The retirement in June is the other gap. Who covers that?",
+				"ar": "التقاعد في يونيو هو الفراغ الآخر. من يغطّيه؟"
+			},
+			{
+				"who": "A",
+				"en": "The trainee, if the coaching finishes in time. That is why the dates matter.",
+				"ar": "المتدرّب، إن انتهى التدريب المستمر في الوقت. لهذا التواريخ مهمة."
+			},
+			{
+				"who": "C",
+				"en": "Then I want the handover file and the succession plan as one document.",
+				"ar": "إذن أريد ملف التسليم وخطة الخلافة مستندًا واحدًا."
+			},
+			{
+				"who": "A",
+				"en": "They are one document already. The transition is the same job seen twice.",
+				"ar": "هما مستند واحد بالفعل. الانتقال هو العمل نفسه منظورًا إليه مرتين."
+			},
+			{
+				"who": "C",
+				"en": "Send it to me before Friday, and I will take it to the board on Monday.",
+				"ar": "أرسله إليّ قبل الجمعة، وسأأخذه إلى مجلس الإدارة الاثنين."
+			},
+			{
+				"who": "A",
+				"en": "It will be with you on Thursday, with the two dates and the limit in it.",
+				"ar": "سيكون عندك الخميس، وفيه التاريخان والحدّ."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u9.ts
+var B2U9_AR = {
+	"B2U9-1": "مسؤولية",
+	"B2U9-2": "واجب وظيفي",
+	"B2U9-3": "صلاحية",
+	"B2U9-4": "وظيفة",
+	"B2U9-5": "قيادة",
+	"B2U9-6": "إدارة",
+	"B2U9-7": "أعمال إدارية",
+	"B2U9-8": "إداري",
+	"B2U9-9": "موعد نهائي",
+	"B2U9-10": "موافقة رسمية",
+	"B2U9-11": "مندوب",
+	"B2U9-12": "قسم",
+	"B2U9-13": "سجل مكتوب",
+	"B2U9-14": "دفتر تسجيل",
+	"B2U9-15": "يتابع عمل غيره ليتعلّم",
+	"B2U9-16": "متدرّب",
+	"B2U9-17": "مدرّب",
+	"B2U9-18": "تدريب مستمر",
+	"B2U9-19": "زميل في الفريق",
+	"B2U9-20": "عمل جماعي",
+	"B2U9-21": "غياب",
+	"B2U9-22": "انتقال",
+	"B2U9-23": "تداخل في الوقت",
+	"B2U9-24": "مؤقت",
+	"B2U9-25": "نائب",
+	"B2U9-26": "أعلى رتبة",
+	"B2U9-27": "متعاقب",
+	"B2U9-28": "بديل في العمل",
+	"B2U9-29": "استقالة",
+	"B2U9-30": "تقاعد",
+	"B2U9-31": "لوحة إعلانات",
+	"B2U9-32": "جدول أعمال",
+	"B2U9-33": "يتولّى عمل غيره",
+	"B2U9-34": "يسلّم عملًا لغيره",
+	"B2U9-35": "يتنازل عن منصبه"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -45991,7 +46995,8 @@ var UNITS = [
 	B2U5,
 	B2U6,
 	B2U7,
-	B2U8
+	B2U8,
+	B2U9
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -46015,7 +47020,8 @@ var AR_FILES = {
 	B2U5: B2U5_AR,
 	B2U6: B2U6_AR,
 	B2U7: B2U7_AR,
-	B2U8: B2U8_AR
+	B2U8: B2U8_AR,
+	B2U9: B2U9_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -46050,7 +47056,8 @@ var D = {
 		B2U5_UNIT,
 		B2U6_UNIT,
 		B2U7_UNIT,
-		B2U8_UNIT
+		B2U8_UNIT,
+		B2U9_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -46078,7 +47085,8 @@ var D = {
 		...B2U5_GRAMMAR,
 		...B2U6_GRAMMAR,
 		...B2U7_GRAMMAR,
-		...B2U8_GRAMMAR
+		...B2U8_GRAMMAR,
+		...B2U9_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -46106,7 +47114,8 @@ var D = {
 		...B2U5_DIALOGUES,
 		...B2U6_DIALOGUES,
 		...B2U7_DIALOGUES,
-		...B2U8_DIALOGUES
+		...B2U8_DIALOGUES,
+		...B2U9_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -46134,7 +47143,8 @@ var D = {
 		...B2U5_PATTERNS,
 		...B2U6_PATTERNS,
 		...B2U7_PATTERNS,
-		...B2U8_PATTERNS
+		...B2U8_PATTERNS,
+		...B2U9_PATTERNS
 	]
 };
 // src/ar.ts
@@ -46318,6 +47328,39 @@ function avoidGlosses(w) {
 }
 // src/listening.ts
 var LISTEN_QUESTIONS = {
+	D120: [{
+		q: "In Listening 1, where are the codes to be kept?",
+		options: [
+			"In the log.",
+			"In the safe.",
+			"On the noticeboard.",
+			"With the deputy."
+		],
+		answer: 1,
+		why: "\"You are to keep the codes in the safe, not in the log.\""
+	}],
+	D121: [{
+		q: "In Listening 2, why does Nabil tell Rania to be careful with one sentence?",
+		options: [
+			"It sounds like a threat in that room.",
+			"It is too long for the briefing.",
+			"It repeats the first agenda item.",
+			"It is written in the wrong language."
+		],
+		answer: 0,
+		why: "\"Be careful with that sentence. It sounds like a threat in this room.\""
+	}],
+	D122: [{
+		q: "In Listening 3, what was the reason the post failed before?",
+		options: [
+			"The pay was too low for the work.",
+			"It carried responsibility without authority.",
+			"The department had no budget for cover.",
+			"The managers reached retirement together."
+		],
+		answer: 1,
+		why: "\"The post had the responsibility without the authority.\""
+	}],
 	D117: [{
 		q: "In Listening 1, what happens if the catering is late?",
 		options: [
@@ -51115,6 +52158,19 @@ var LISTEN_ROLES = {
 		a: "يوسف",
 		b: "رنا"
 	},
+	D120: {
+		a: "نبيل",
+		b: "رانيا"
+	},
+	D121: {
+		a: "نبيل",
+		b: "رانيا"
+	},
+	D122: {
+		a: "نبيل",
+		b: "رانيا",
+		c: "المدير"
+	},
 	D117: {
 		a: "هدى",
 		b: "كريم"
@@ -51220,6 +52276,9 @@ var DLG_AUDIO = {
 	D102: "/assets/D102-BFRMWjdj.mp3",
 	D103: "/assets/D103-DPFeRM8s.mp3",
 	D104: "/assets/D104-B2SVa19H.mp3",
+	D120: "/assets/D120-Dq5jU8iq.mp3",
+	D121: "/assets/D121-DwsrTsjx.mp3",
+	D122: "/assets/D122-DSSAYEGN.mp3",
 	D117: "/assets/D117-CMFyV9wh.mp3",
 	D118: "/assets/D118-BCmqiIXk.mp3",
 	D119: "/assets/D119-DR73fMw9.mp3",
@@ -52894,6 +53953,181 @@ var B2U8_EXAM = [
 		"audioId": "D119"
 	}
 ];
+// src/data/b2u9exam.ts
+var B2U9_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ for the keys passes to you on Monday.",
+		"options": [
+			"responsibility",
+			"approval",
+			"function",
+			"absence"
+		],
+		"answer": 0,
+		"why": "Responsibility is the duty you are answerable for."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "You have the ___ to sign up to two hundred pounds.",
+		"options": [
+			"authority",
+			"record",
+			"transition",
+			"coaching"
+		],
+		"answer": 0,
+		"why": "Authority is the right to decide."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Keep a ___ of every call for six months.",
+		"options": [
+			"record",
+			"overlap",
+			"delegate",
+			"deadline"
+		],
+		"answer": 0,
+		"why": "A record is information kept so it can be checked later."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ answers the simple calls from the second week.",
+		"options": [
+			"trainee",
+			"trainer",
+			"deputy",
+			"relief"
+		],
+		"answer": 0,
+		"why": "A trainee is being taught the job."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Her ___ takes effect at the end of March.",
+		"options": [
+			"resignation",
+			"retirement",
+			"transition",
+			"absence"
+		],
+		"answer": 0,
+		"why": "Resignation is formally leaving a job."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Three ___ managers left the post in two years.",
+		"options": [
+			"successive",
+			"temporary",
+			"superior",
+			"administrative"
+		],
+		"answer": 0,
+		"why": "Successive means following one after another."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence gives a formal instruction?",
+		"options": [
+			"You are to hand over the keys before you leave.",
+			"You are handing over the keys before you leave.",
+			"You are to handing over the keys before you leave.",
+			"You hand over to the keys before you leave."
+		],
+		"answer": 0,
+		"why": "Be to + the bare infinitive is the formal instruction form."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“Staff are not to change the rota without approval.” What does this mean?",
+		"options": [
+			"Staff must not change the rota without approval.",
+			"Staff have already changed the rota.",
+			"Staff may change the rota freely.",
+			"Staff do not want to change the rota."
+		],
+		"answer": 0,
+		"why": "The negative be to states a rule, not a past event."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "You cannot come to work because you are ill. What do you do?",
+		"options": [
+			"Call in before eight and say you are sick.",
+			"Call in to the office for say you are sick.",
+			"Call in sickly before eight.",
+			"Call in the office before eight sick."
+		],
+		"answer": 0,
+		"why": "Call in sick is the fixed phrase for reporting illness by phone."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **call in** correctly?",
+		"options": [
+			"Call in the figures before the meeting starts.",
+			"Call in to the figures before the meeting.",
+			"Call the figures in out before the meeting.",
+			"Call in on the figures before the meeting."
+		],
+		"answer": 0,
+		"why": "Call in takes the thing reported or to + verb, never a separated particle."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, where are the codes to be kept?",
+		"options": [
+			"In the log.",
+			"In the safe.",
+			"On the noticeboard.",
+			"With the deputy."
+		],
+		"answer": 1,
+		"why": "\"You are to keep the codes in the safe, not in the log.\"",
+		"audioId": "D120"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, why does Nabil tell Rania to be careful with one sentence?",
+		"options": [
+			"It sounds like a threat in that room.",
+			"It is too long for the briefing.",
+			"It repeats the first agenda item.",
+			"It is written in the wrong language."
+		],
+		"answer": 0,
+		"why": "\"Be careful with that sentence. It sounds like a threat in this room.\"",
+		"audioId": "D121"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what was the reason the post failed before?",
+		"options": [
+			"The pay was too low for the work.",
+			"It carried responsibility without authority.",
+			"The department had no budget for cover.",
+			"The managers reached retirement together."
+		],
+		"answer": 1,
+		"why": "\"The post had the responsibility without the authority.\"",
+		"audioId": "D122"
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -52929,7 +54163,8 @@ var UNIT_DIALOGUE = {
 	B2U5: "D108",
 	B2U6: "D111",
 	B2U7: "D114",
-	B2U8: "D117"
+	B2U8: "D117",
+	B2U9: "D120"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -53118,6 +54353,11 @@ var UNIT_TEXTS = {
 		"D117",
 		"D118",
 		"D119"
+	],
+	B2U9: [
+		"D120",
+		"D121",
+		"D122"
 	]
 };
 // src/UnitExam.tsx
@@ -53157,6 +54397,15 @@ function pickWordItems(pool, metWords, askedIds, need) {
 	return out;
 }
 function buildItems(unitId) {
+	if (unitId === "B2U9") return B2U9_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
 	if (unitId === "B2U8") return B2U8_EXAM.map((item) => {
 		const options = shuffle(item.options);
 		return {

@@ -161,9 +161,36 @@ def article_pass(expected_text, heard_text):
     return False, None
 
 
+_ORD = {1: 'first', 2: 'second', 3: 'third', 5: 'fifth', 8: 'eighth', 9: 'ninth', 12: 'twelfth'}
+
+
+_ORD_WORD = {'one': 'first', 'two': 'second', 'three': 'third', 'five': 'fifth',
+             'eight': 'eighth', 'nine': 'ninth', 'twelve': 'twelfth'}
+
+
+def _ordinal_word(w):
+    if w in _ORD_WORD:
+        return _ORD_WORD[w]
+    if w.endswith('y'):
+        return w[:-1] + 'ieth'
+    return w + 'th'
+
+
+def _ordinal(n):
+    """A number as an ordinal, the way a card writes a date ("the first of April")."""
+    if n in _ORD:
+        return _ORD[n]
+    w = _words(n)
+    if '-' in w:
+        head, last = w.rsplit('-', 1)
+        return head + '-' + _ordinal_word(last)
+    return _ordinal_word(w)
+
+
 def _numbers(text):
     """"""
-    text = re.sub(r'(?<=\d),(?=\d{3}\b)', '', text or '')
+    text = re.sub(r'\b(\d+)(st|nd|rd|th)\b', lambda m: _ordinal(int(m.group(1))), text or '')
+    text = re.sub(r'(?<=\d),(?=\d{3}\b)', '', text)
     return re.sub(r'\d+', lambda m: _words(int(m.group(0))), text)
     """Spell a bare digit run in a transcript before it is phonemised.
 

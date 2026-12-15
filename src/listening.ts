@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D120: [
+        { q: "In Listening 1, where are the codes to be kept?", options: ["In the log.", "In the safe.", "On the noticeboard.", "With the deputy."], answer: 1, why: "\"You are to keep the codes in the safe, not in the log.\"" },
+    ],
+    D121: [
+        { q: "In Listening 2, why does Nabil tell Rania to be careful with one sentence?", options: ["It sounds like a threat in that room.", "It is too long for the briefing.", "It repeats the first agenda item.", "It is written in the wrong language."], answer: 0, why: "\"Be careful with that sentence. It sounds like a threat in this room.\"" },
+    ],
+    D122: [
+        { q: "In Listening 3, what was the reason the post failed before?", options: ["The pay was too low for the work.", "It carried responsibility without authority.", "The department had no budget for cover.", "The managers reached retirement together."], answer: 1, why: "\"The post had the responsibility without the authority.\"" },
+    ],
     D117: [
         { q: "In Listening 1, what happens if the catering is late?", options: ["The evening is cancelled.", "They go ahead with the second session and eat afterwards.", "The interval is cancelled.", "The catering is sent back."], answer: 1, why: "\"If the catering is late, we go ahead with the second session and eat after.\"" },
     ],
@@ -1464,6 +1473,9 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; c?: string; r?
     D102: { a: 'رنا', b: 'يوسف', c: 'دينا' },
     D103: { a: 'دينا', b: 'يوسف' },
     D104: { a: 'يوسف', b: 'رنا' },
+    D120: { a: 'نبيل', b: 'رانيا' },
+    D121: { a: 'نبيل', b: 'رانيا' },
+    D122: { a: 'نبيل', b: 'رانيا', c: 'المدير' },
     D117: { a: 'هدى', b: 'كريم' },
     D118: { a: 'هدى', b: 'كريم' },
     D119: { a: 'هدى', b: 'كريم' },

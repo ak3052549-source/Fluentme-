@@ -1,0 +1,176 @@
+// The 13-item unit exam for B2U9: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// Every vocabulary item asks the sense its own card teaches.
+export const B2U9_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ for the keys passes to you on Monday.",
+        "options": [
+            "responsibility",
+            "approval",
+            "function",
+            "absence"
+        ],
+        "answer": 0,
+        "why": "Responsibility is the duty you are answerable for."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "You have the ___ to sign up to two hundred pounds.",
+        "options": [
+            "authority",
+            "record",
+            "transition",
+            "coaching"
+        ],
+        "answer": 0,
+        "why": "Authority is the right to decide."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Keep a ___ of every call for six months.",
+        "options": [
+            "record",
+            "overlap",
+            "delegate",
+            "deadline"
+        ],
+        "answer": 0,
+        "why": "A record is information kept so it can be checked later."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ answers the simple calls from the second week.",
+        "options": [
+            "trainee",
+            "trainer",
+            "deputy",
+            "relief"
+        ],
+        "answer": 0,
+        "why": "A trainee is being taught the job."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Her ___ takes effect at the end of March.",
+        "options": [
+            "resignation",
+            "retirement",
+            "transition",
+            "absence"
+        ],
+        "answer": 0,
+        "why": "Resignation is formally leaving a job."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Three ___ managers left the post in two years.",
+        "options": [
+            "successive",
+            "temporary",
+            "superior",
+            "administrative"
+        ],
+        "answer": 0,
+        "why": "Successive means following one after another."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence gives a formal instruction?",
+        "options": [
+            "You are to hand over the keys before you leave.",
+            "You are handing over the keys before you leave.",
+            "You are to handing over the keys before you leave.",
+            "You hand over to the keys before you leave."
+        ],
+        "answer": 0,
+        "why": "Be to + the bare infinitive is the formal instruction form."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "“Staff are not to change the rota without approval.” What does this mean?",
+        "options": [
+            "Staff must not change the rota without approval.",
+            "Staff have already changed the rota.",
+            "Staff may change the rota freely.",
+            "Staff do not want to change the rota."
+        ],
+        "answer": 0,
+        "why": "The negative be to states a rule, not a past event."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "You cannot come to work because you are ill. What do you do?",
+        "options": [
+            "Call in before eight and say you are sick.",
+            "Call in to the office for say you are sick.",
+            "Call in sickly before eight.",
+            "Call in the office before eight sick."
+        ],
+        "answer": 0,
+        "why": "Call in sick is the fixed phrase for reporting illness by phone."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **call in** correctly?",
+        "options": [
+            "Call in the figures before the meeting starts.",
+            "Call in to the figures before the meeting.",
+            "Call the figures in out before the meeting.",
+            "Call in on the figures before the meeting."
+        ],
+        "answer": 0,
+        "why": "Call in takes the thing reported or to + verb, never a separated particle."
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, where are the codes to be kept?",
+        "options": [
+            "In the log.",
+            "In the safe.",
+            "On the noticeboard.",
+            "With the deputy."
+        ],
+        "answer": 1,
+        "why": "\"You are to keep the codes in the safe, not in the log.\"",
+        "audioId": "D120"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, why does Nabil tell Rania to be careful with one sentence?",
+        "options": [
+            "It sounds like a threat in that room.",
+            "It is too long for the briefing.",
+            "It repeats the first agenda item.",
+            "It is written in the wrong language."
+        ],
+        "answer": 0,
+        "why": "\"Be careful with that sentence. It sounds like a threat in this room.\"",
+        "audioId": "D121"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, what was the reason the post failed before?",
+        "options": [
+            "The pay was too low for the work.",
+            "It carried responsibility without authority.",
+            "The department had no budget for cover.",
+            "The managers reached retirement together."
+        ],
+        "answer": 1,
+        "why": "\"The post had the responsibility without the authority.\"",
+        "audioId": "D122"
+    }
+];

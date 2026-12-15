@@ -24,6 +24,9 @@ def main():
     assert read('1,200') == 'one thousand two hundred', read('1,200')
     assert read('196') == 'one hundred and ninety-six', read('196')
     assert read('40') == 'forty', read('40')
+    assert read('the 1st of April') == 'the first of April', read('the 1st of April')
+    assert read('the 22nd') == 'the twenty-second', read('the 22nd')
+    assert read('the 3rd') == 'the third', read('the 3rd')
 
     # A clock notation is a time, not a decimal, and only after "at" is a bare
     # digit run a time rather than a number.

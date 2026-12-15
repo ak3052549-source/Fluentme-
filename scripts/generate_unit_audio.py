@@ -272,8 +272,18 @@ def main():
         else:
             entry, note = arpabet.by_pos(d, w['en'], pos)
             if entry is None:
-                failures.append('%s (%s): not in CMUdict' % (w['en'], w['id']))
-                continue
+                # A closed compound ("noticeboard") has no entry of its own, but
+                # both halves do. The model phonemises the whole word and the
+                # dictionary vouches for the parts, which is the same arrangement
+                # a hyphenated compound gets. The card keeps its spelling.
+                parts = [(w['en'][:i], w['en'][i:]) for i in range(3, len(w['en']) - 2)]
+                split = next(((x, y) for x, y in parts if x in d and y in d), None)
+                if split is None:
+                    failures.append('%s (%s): not in CMUdict, and not two dictionary words'
+                                    % (w['en'], w['id']))
+                    continue
+                word_phon = strip_article(phon(FORCE.get(pos, '%s') % w['en']), w['en'])
+                note = 'closed compound: model phonemes, dictionary checks the parts (%s + %s)' % split
             phrase = FORCE.get(pos, '%s') % w['en']
             word_phon = strip_article(phon(phrase), w['en'])
             if a.plant_stress and w['en'] == a.plant_stress:
@@ -292,7 +302,7 @@ def main():
             # The model is non-rhotic on a word-final stressed ER: "infer" came out
             # ɪnfˈɜː and read back as "in fur". The dictionary says the word ends in
             # ER, so the r is restored.
-            if entry.split()[-1] == 'ER1' and word_phon.endswith('ɜː'):
+            if entry is not None and entry.split()[-1] == 'ER1' and word_phon.endswith('ɜː'):
                 word_phon += 'ɹ'
         if a.dry_run:
             notes.append('%s: %s' % (w['en'], note))

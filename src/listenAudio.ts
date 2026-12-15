@@ -114,6 +114,12 @@ import D103Src from './assets/listen/D103.mp3';
 import D103Timing from './assets/listen/D103.json';
 import D104Src from './assets/listen/D104.mp3';
 import D104Timing from './assets/listen/D104.json';
+import D120Src from './assets/listen/D120.mp3';
+import D120Timing from './assets/listen/D120.json';
+import D121Src from './assets/listen/D121.mp3';
+import D121Timing from './assets/listen/D121.json';
+import D122Src from './assets/listen/D122.mp3';
+import D122Timing from './assets/listen/D122.json';
 import D117Src from './assets/listen/D117.mp3';
 import D117Timing from './assets/listen/D117.json';
 import D118Src from './assets/listen/D118.mp3';
@@ -154,6 +160,9 @@ export const DLG_AUDIO: Record<string, string> = {
     D102: D102Src,
     D103: D103Src,
     D104: D104Src,
+    D120: D120Src,
+    D121: D121Src,
+    D122: D122Src,
     D117: D117Src,
     D118: D118Src,
     D119: D119Src,
@@ -276,6 +285,9 @@ export const DLG_TIMING: Record<string, { duration: number; lines: { i: number; 
     D102: D102Timing,
     D103: D103Timing,
     D104: D104Timing,
+    D120: D120Timing,
+    D121: D121Timing,
+    D122: D122Timing,
     D117: D117Timing,
     D118: D118Timing,
     D119: D119Timing,
@@ -305,6 +317,9 @@ export const DLG_BYTES: Record<string, number> = {
     D102: 1189974,
     D103: 977442,
     D104: 1097187,
+    D120: 887476,
+    D121: 1010983,
+    D122: 972740,
     D117: 1045151,
     D118: 1141387,
     D119: 1079947,
