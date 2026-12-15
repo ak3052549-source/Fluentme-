@@ -1,0 +1,681 @@
+{
+    "unit": "B2U19",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U19-1-natural.mp3",
+            "text": "source",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɔːɹs"
+        },
+        {
+            "file": "public/wordaudio/B2U19-1-slow.mp3",
+            "text": "source",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɔːɹs"
+        },
+        {
+            "file": "public/wordaudio/B2U19-2-natural.mp3",
+            "text": "evidence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛvɪdəns"
+        },
+        {
+            "file": "public/wordaudio/B2U19-2-slow.mp3",
+            "text": "evidence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛvɪdəns"
+        },
+        {
+            "file": "public/wordaudio/B2U19-3-natural.mp3",
+            "text": "claim",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/B2U19-3-slow.mp3",
+            "text": "claim",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/B2U19-4-natural.mp3",
+            "text": "rumour",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈuːmɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U19-4-slow.mp3",
+            "text": "rumour",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈuːmɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U19-5-natural.mp3",
+            "text": "origin",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɔːɹɪdʒˌɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U19-5-slow.mp3",
+            "text": "origin",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɔːɹɪdʒˌɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U19-6-natural.mp3",
+            "text": "original",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɚɹˈɪdʒɪnəl"
+        },
+        {
+            "file": "public/wordaudio/B2U19-6-slow.mp3",
+            "text": "original",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɚɹˈɪdʒɪnəl"
+        },
+        {
+            "file": "public/wordaudio/B2U19-7-natural.mp3",
+            "text": "primary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈaɪmɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U19-7-slow.mp3",
+            "text": "primary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈaɪmɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U19-8-natural.mp3",
+            "text": "catalogue",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæɾɐlˌɑːɡ"
+        },
+        {
+            "file": "public/wordaudio/B2U19-8-slow.mp3",
+            "text": "catalogue",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæɾɐlˌɑːɡ"
+        },
+        {
+            "file": "public/wordaudio/B2U19-9-natural.mp3",
+            "text": "index",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪndɛks"
+        },
+        {
+            "file": "public/wordaudio/B2U19-9-slow.mp3",
+            "text": "index",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪndɛks"
+        },
+        {
+            "file": "public/wordaudio/B2U19-10-natural.mp3",
+            "text": "librarian",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "laɪbɹˈɛɹiən"
+        },
+        {
+            "file": "public/wordaudio/B2U19-10-slow.mp3",
+            "text": "librarian",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "laɪbɹˈɛɹiən"
+        },
+        {
+            "file": "public/wordaudio/B2U19-11-natural.mp3",
+            "text": "journal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈɜːnəl"
+        },
+        {
+            "file": "public/wordaudio/B2U19-11-slow.mp3",
+            "text": "journal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈɜːnəl"
+        },
+        {
+            "file": "public/wordaudio/B2U19-12-natural.mp3",
+            "text": "edition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ᵻdˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U19-12-slow.mp3",
+            "text": "edition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ᵻdˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U19-13-natural.mp3",
+            "text": "publisher",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʌblɪʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U19-13-slow.mp3",
+            "text": "publisher",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʌblɪʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U19-14-natural.mp3",
+            "text": "extract",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛkstɹækt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-14-slow.mp3",
+            "text": "extract",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛkstɹækt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-15-natural.mp3",
+            "text": "footnote",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈʊtnoʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-15-slow.mp3",
+            "text": "footnote",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈʊtnoʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-16-natural.mp3",
+            "text": "transcript",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈænskɹɪpt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-16-slow.mp3",
+            "text": "transcript",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈænskɹɪpt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-17-natural.mp3",
+            "text": "recording",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻkˈɔːɹdɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U19-17-slow.mp3",
+            "text": "recording",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻkˈɔːɹdɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U19-18-natural.mp3",
+            "text": "editorial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɛdɪtˈɔːɹɪəl"
+        },
+        {
+            "file": "public/wordaudio/B2U19-18-slow.mp3",
+            "text": "editorial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɛdɪtˈɔːɹɪəl"
+        },
+        {
+            "file": "public/wordaudio/B2U19-19-natural.mp3",
+            "text": "journalism",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈɜːnəlˌɪzəm"
+        },
+        {
+            "file": "public/wordaudio/B2U19-19-slow.mp3",
+            "text": "journalism",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈɜːnəlˌɪzəm"
+        },
+        {
+            "file": "public/wordaudio/B2U19-20-natural.mp3",
+            "text": "edit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛdɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-20-slow.mp3",
+            "text": "edit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛdɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-21-natural.mp3",
+            "text": "draft",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɹˈæft"
+        },
+        {
+            "file": "public/wordaudio/B2U19-21-slow.mp3",
+            "text": "draft",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɹˈæft"
+        },
+        {
+            "file": "public/wordaudio/B2U19-22-natural.mp3",
+            "text": "accurate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈækjʊɹət"
+        },
+        {
+            "file": "public/wordaudio/B2U19-22-slow.mp3",
+            "text": "accurate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈækjʊɹət"
+        },
+        {
+            "file": "public/wordaudio/B2U19-23-natural.mp3",
+            "text": "accuracy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈækjʊɹəsi"
+        },
+        {
+            "file": "public/wordaudio/B2U19-23-slow.mp3",
+            "text": "accuracy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈækjʊɹəsi"
+        },
+        {
+            "file": "public/wordaudio/B2U19-24-natural.mp3",
+            "text": "inaccurate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnˈækjʊɹət"
+        },
+        {
+            "file": "public/wordaudio/B2U19-24-slow.mp3",
+            "text": "inaccurate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnˈækjʊɹət"
+        },
+        {
+            "file": "public/wordaudio/B2U19-25-natural.mp3",
+            "text": "unreliable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌʌnɹᵻlˈaɪəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U19-25-slow.mp3",
+            "text": "unreliable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌʌnɹᵻlˈaɪəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U19-26-natural.mp3",
+            "text": "dated",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/B2U19-26-slow.mp3",
+            "text": "dated",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/B2U19-27-natural.mp3",
+            "text": "quotable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˈoʊɾəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U19-27-slow.mp3",
+            "text": "quotable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˈoʊɾəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U19-28-natural.mp3",
+            "text": "originality",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɚɹˌɪdʒɪnˈælᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U19-28-slow.mp3",
+            "text": "originality",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɚɹˌɪdʒɪnˈælᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U19-29-natural.mp3",
+            "text": "authoritative",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐθˈɔɹᵻtˌeɪɾɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U19-29-slow.mp3",
+            "text": "authoritative",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐθˈɔɹᵻtˌeɪɾɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U19-30-natural.mp3",
+            "text": "editor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛdɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U19-30-slow.mp3",
+            "text": "editor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛdɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U19-31-natural.mp3",
+            "text": "researcher",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻsˈɜːtʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U19-31-slow.mp3",
+            "text": "researcher",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻsˈɜːtʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U19-32-natural.mp3",
+            "text": "originate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɚɹˈɪdʒᵻnˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-32-slow.mp3",
+            "text": "originate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɚɹˈɪdʒᵻnˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-33-natural.mp3",
+            "text": "look up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈʊk ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U19-33-slow.mp3",
+            "text": "look up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈʊk ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U19-34-natural.mp3",
+            "text": "find out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈaɪnd ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-34-slow.mp3",
+            "text": "find out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈaɪnd ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-35-natural.mp3",
+            "text": "seek out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈiːk ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U19-35-slow.mp3",
+            "text": "seek out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈiːk ˈaʊt"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U19S-1-sentence.mp3",
+            "text": "The source is a government report, and the report is online",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-2-sentence.mp3",
+            "text": "The evidence is three photographs and a signed statement",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-3-sentence.mp3",
+            "text": "The claim was in the first line, and the evidence was in the last",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-4-sentence.mp3",
+            "text": "The rumour came from a group chat and reached the newspaper by lunch",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-5-sentence.mp3",
+            "text": "The origin of the figure is one survey from 2019",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-6-sentence.mp3",
+            "text": "The original document is in the archive, and the copy is on the website",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-7-sentence.mp3",
+            "text": "A primary source is the letter itself, not the book about the letter",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-8-sentence.mp3",
+            "text": "The catalogue says the book is here, and the shelf says it is not",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-9-sentence.mp3",
+            "text": "The index gives two pages for the word, and neither has it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-10-sentence.mp3",
+            "text": "The librarian found it in ten minutes and I had looked for two days",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-11-sentence.mp3",
+            "text": "The journal publishes four times a year and the article waited eight months",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-12-sentence.mp3",
+            "text": "Cite the edition, because the page numbers change between them",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-13-sentence.mp3",
+            "text": "The publisher has the rights, so the archive cannot put it online",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-14-sentence.mp3",
+            "text": "The extract is four lines, and those four lines are the whole argument",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-15-sentence.mp3",
+            "text": "The footnote is where the claim is actually supported, and nobody reads it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-16-sentence.mp3",
+            "text": "The transcript of the interview is forty pages and the quote is on page nine",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-17-sentence.mp3",
+            "text": "The recording is the evidence, and the transcript is only a help",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-18-sentence.mp3",
+            "text": "The editorial says what the paper thinks, and it is not a source for a fact",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-19-sentence.mp3",
+            "text": "Good journalism names the source, and bad journalism names the mood",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-20-sentence.mp3",
+            "text": "They edited the paragraph until it said less and meant more",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-21-sentence.mp3",
+            "text": "The draft had the number, and the final version had a range",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-22-sentence.mp3",
+            "text": "The figure is accurate to the second decimal and wrong by a factor of ten",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-23-sentence.mp3",
+            "text": "Accuracy here means the date, the page and the spelling of the name",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-24-sentence.mp3",
+            "text": "The sentence is inaccurate in one word, and the word is \"all\"",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-25-sentence.mp3",
+            "text": "The website is unreliable: it was right twice and wrong four times",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-26-sentence.mp3",
+            "text": "The study is dated, and the world it measured has changed",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-27-sentence.mp3",
+            "text": "The best line in the report is not the most quotable one",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-28-sentence.mp3",
+            "text": "Originality is not the same as being right, and the internet confuses the two",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-29-sentence.mp3",
+            "text": "An authoritative source is one that would correct itself in public",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-30-sentence.mp3",
+            "text": "The editor asked for the source, and the writer had none",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-31-sentence.mp3",
+            "text": "The researcher kept every draft, which is why the claim could be checked",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-32-sentence.mp3",
+            "text": "The story originated in one tweet and grew a source on the way",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-33-sentence.mp3",
+            "text": "Look up the word in the index before you trust the memory",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-34-sentence.mp3",
+            "text": "She found out that the number came from a press release",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U19S-35-sentence.mp3",
+            "text": "Seek out the original, even when the summary is easier to read",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

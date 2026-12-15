@@ -192,7 +192,9 @@ def en_forms(word):
 # suit this test would be the tail wagging the dog.
 IRREGULAR = {'run': ['ran'], 'run up': ['ran up'], 'set aside': ['set aside'],
              'owe': ['owed'], 'repay': ['repaid'], 'pay': ['paid'],
-             'go': ['went'], 'sell': ['sold']}
+             'go': ['went'], 'sell': ['sold'], 'find': ['found'],
+             'build': ['built'], 'catch': ['caught'], 'seek': ['sought'],
+             'bring': ['brought'], 'hold': ['held'], 'keep': ['kept']}
 
 
 def shows_en(sentence, word):

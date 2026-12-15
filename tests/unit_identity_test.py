@@ -192,8 +192,21 @@ def check_exam(n, ids, seen_prompts, seen_whys):
         return
     items = load_export(file, 'B2U%d_EXAM' % n)
     kinds = [i['kind'] for i in items]
-    if kinds != ['word'] * 6 + ['grammar'] * 2 + ['pattern'] * 2 + ['listen'] * 3:
-        fail('B2U%d: exam kinds are %r' % (n, kinds))
+    # The mix is 6/2/2/3, except where the unit's own spine gives it one pattern
+    # box instead of two (B2U19: go back). Then the pattern item is one and the
+    # seventh vocabulary item takes its place, so the exam is still thirteen. The
+    # second shape is allowed only when the unit really has one box, counted from
+    # its own PATTERNS export rather than assumed.
+    standard = ['word'] * 6 + ['grammar'] * 2 + ['pattern'] * 2 + ['listen'] * 3
+    boxes = 2
+    try:
+        boxes = len(load_export(DATA / ('b2u%d.ts' % n), 'B2U%d_PATTERNS' % n))
+    except Exception:
+        pass
+    single = ['word'] * 7 + ['grammar'] * 2 + ['pattern'] * 1 + ['listen'] * 3
+    if kinds != standard and not (boxes == 1 and kinds == single):
+        fail('B2U%d: exam kinds are %r, expected %r (%d pattern box(es))'
+             % (n, kinds, standard if boxes != 1 else single, boxes))
     for i, item in enumerate(items, 1):
         opts = item.get('options') or []
         if len(opts) != 4:

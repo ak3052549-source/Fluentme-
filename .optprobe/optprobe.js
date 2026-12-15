@@ -28445,6 +28445,978 @@ var B2U18_AR = {
 	"B2U18-35": "صبر",
 	"B2U18-36": "يُطفئ"
 };
+// src/data/b2u19.ts
+var B2U19 = [
+	{
+		"id": "B2U19-1",
+		"unit": "B2U19",
+		"en": "source",
+		"pos": "اسم",
+		"sense": "where a claim comes from",
+		"ex_en": "The source is a government report, and the report is online",
+		"ex_ar": "المصدر تقرير حكومي، والتقرير على الإنترنت.",
+		"section": "B2U19S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-2",
+		"unit": "B2U19",
+		"en": "evidence",
+		"pos": "اسم",
+		"sense": "what shows a claim is true",
+		"ex_en": "The evidence is three photographs and a signed statement",
+		"ex_ar": "الدليل ثلاث صور وإفادة موقّعة.",
+		"section": "B2U19S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-3",
+		"unit": "B2U19",
+		"en": "claim",
+		"pos": "اسم",
+		"sense": "something said as true and not yet checked",
+		"ex_en": "The claim was in the first line, and the evidence was in the last",
+		"ex_ar": "كان الادّعاء في السطر الأول، والدليل في الأخير.",
+		"section": "B2U19S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-4",
+		"unit": "B2U19",
+		"en": "rumour",
+		"pos": "اسم",
+		"sense": "something people repeat with no proof",
+		"ex_en": "The rumour came from a group chat and reached the newspaper by lunch",
+		"ex_ar": "جاءت الشائعة من محادثة جماعية ووصلت الصحيفة قبل الغداء.",
+		"section": "B2U19S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-5",
+		"unit": "B2U19",
+		"en": "origin",
+		"pos": "اسم",
+		"sense": "where a thing started",
+		"ex_en": "The origin of the figure is one survey from 2019",
+		"ex_ar": "أصل الرقم مسح واحد من 2019.",
+		"section": "B2U19S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-6",
+		"unit": "B2U19",
+		"en": "original",
+		"pos": "صفة",
+		"sense": "the first one, not a copy",
+		"ex_en": "The original document is in the archive, and the copy is on the website",
+		"ex_ar": "الوثيقة الأصلية في الأرشيف، والنسخة على الموقع.",
+		"section": "B2U19S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-7",
+		"unit": "B2U19",
+		"en": "primary",
+		"pos": "صفة",
+		"sense": "first-hand, said of a source",
+		"ex_en": "A primary source is the letter itself, not the book about the letter",
+		"ex_ar": "المصدر الأوّلي هو الرسالة نفسها، لا الكتاب الذي يتحدّث عنها.",
+		"section": "B2U19S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-8",
+		"unit": "B2U19",
+		"en": "catalogue",
+		"pos": "اسم",
+		"sense": "the list of what a library holds",
+		"ex_en": "The catalogue says the book is here, and the shelf says it is not",
+		"ex_ar": "يقول فهرس المكتبة إن الكتاب موجود، والرفّ يقول إنه ليس كذلك.",
+		"section": "B2U19S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-9",
+		"unit": "B2U19",
+		"en": "index",
+		"pos": "اسم",
+		"sense": "the list at the back of a book that finds a topic",
+		"ex_en": "The index gives two pages for the word, and neither has it",
+		"ex_ar": "يعطي الكشاف صفحتين للكلمة، وليس فيها هي.",
+		"section": "B2U19S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-10",
+		"unit": "B2U19",
+		"en": "librarian",
+		"pos": "اسم",
+		"sense": "the person who knows where a thing is",
+		"ex_en": "The librarian found it in ten minutes and I had looked for two days",
+		"ex_ar": "وجده أمين المكتبة في عشر دقائق وكنت أبحث يومين.",
+		"section": "B2U19S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-11",
+		"unit": "B2U19",
+		"en": "journal",
+		"pos": "اسم",
+		"sense": "a serious magazine for one subject",
+		"ex_en": "The journal publishes four times a year and the article waited eight months",
+		"ex_ar": "تنشر الدورية أربع مرات في السنة، وانتظر المقال ثمانية أشهر.",
+		"section": "B2U19S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-12",
+		"unit": "B2U19",
+		"en": "edition",
+		"pos": "اسم",
+		"sense": "one printing of a book",
+		"ex_en": "Cite the edition, because the page numbers change between them",
+		"ex_ar": "اذكر الطبعة، لأن أرقام الصفحات تتغيّر بينها.",
+		"section": "B2U19S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-13",
+		"unit": "B2U19",
+		"en": "publisher",
+		"pos": "اسم",
+		"sense": "the company that prints it",
+		"ex_en": "The publisher has the rights, so the archive cannot put it online",
+		"ex_ar": "الناشر يملك الحقوق، ولذلك لا يستطيع الأرشيف نشرها.",
+		"section": "B2U19S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-14",
+		"unit": "B2U19",
+		"en": "extract",
+		"pos": "اسم",
+		"sense": "a short piece taken out of a longer text",
+		"ex_en": "The extract is four lines, and those four lines are the whole argument",
+		"ex_ar": "المقتطف أربعة أسطر، وتلك الأسطر الأربعة هي الحجة كلها.",
+		"section": "B2U19S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-15",
+		"unit": "B2U19",
+		"en": "footnote",
+		"pos": "اسم",
+		"sense": "the note at the bottom that gives the source",
+		"ex_en": "The footnote is where the claim is actually supported, and nobody reads it",
+		"ex_ar": "الحاشية هي حيث يُدعَم الادّعاء فعلًا، ولا يقرأها أحد.",
+		"section": "B2U19S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-16",
+		"unit": "B2U19",
+		"en": "transcript",
+		"pos": "اسم",
+		"sense": "the written record of what was said",
+		"ex_en": "The transcript of the interview is forty pages and the quote is on page nine",
+		"ex_ar": "نصّ المقابلة أربعون صفحة، والاقتباس في الصفحة التاسعة.",
+		"section": "B2U19S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-17",
+		"unit": "B2U19",
+		"en": "recording",
+		"pos": "اسم",
+		"sense": "the sound or video kept of an event",
+		"ex_en": "The recording is the evidence, and the transcript is only a help",
+		"ex_ar": "التسجيل هو الدليل، والنصّ المكتوب مجرّد مساعدة.",
+		"section": "B2U19S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-18",
+		"unit": "B2U19",
+		"en": "editorial",
+		"pos": "اسم",
+		"sense": "the page that gives the paper's own view",
+		"ex_en": "The editorial says what the paper thinks, and it is not a source for a fact",
+		"ex_ar": "الافتتاحية تقول رأي الصحيفة، وليست مصدرًا لواقعة.",
+		"section": "B2U19S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-19",
+		"unit": "B2U19",
+		"en": "journalism",
+		"pos": "اسم",
+		"sense": "the work of reporting, and its standards",
+		"ex_en": "Good journalism names the source, and bad journalism names the mood",
+		"ex_ar": "الصحافة الجيدة تسمّي المصدر، والصحافة السيئة تسمّي المزاج.",
+		"section": "B2U19S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-20",
+		"unit": "B2U19",
+		"en": "edit",
+		"pos": "فعل",
+		"sense": "to change a text before it is published",
+		"ex_en": "They edited the paragraph until it said less and meant more",
+		"ex_ar": "حرّروا الفقرة حتى قالت أقلّ وعنت أكثر.",
+		"section": "B2U19S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-21",
+		"unit": "B2U19",
+		"en": "draft",
+		"pos": "اسم",
+		"sense": "a first version, not the final one",
+		"ex_en": "The draft had the number, and the final version had a range",
+		"ex_ar": "في المسوّدة كان الرقم، وفي النسخة النهائية كان مدى.",
+		"section": "B2U19S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-22",
+		"unit": "B2U19",
+		"en": "accurate",
+		"pos": "صفة",
+		"sense": "right in the detail",
+		"ex_en": "The figure is accurate to the second decimal and wrong by a factor of ten",
+		"ex_ar": "الرقم دقيق إلى العلامة العشرية الثانية وخاطئ بعشرة أضعاف.",
+		"section": "B2U19S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-23",
+		"unit": "B2U19",
+		"en": "accuracy",
+		"pos": "اسم",
+		"sense": "the noun for being right in the detail",
+		"ex_en": "Accuracy here means the date, the page and the spelling of the name",
+		"ex_ar": "الدقّة هنا تعني التاريخ والصفحة وكتابة الاسم.",
+		"section": "B2U19S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-24",
+		"unit": "B2U19",
+		"en": "inaccurate",
+		"pos": "صفة",
+		"sense": "wrong in the detail",
+		"ex_en": "The sentence is inaccurate in one word, and the word is \"all\"",
+		"ex_ar": "الجملة غير دقيقة في كلمة واحدة، والكلمة هي «كلّ».",
+		"section": "B2U19S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-25",
+		"unit": "B2U19",
+		"en": "unreliable",
+		"pos": "صفة",
+		"sense": "cannot be trusted to be right",
+		"ex_en": "The website is unreliable: it was right twice and wrong four times",
+		"ex_ar": "الموقع غير موثوق: كان صحيحًا مرتين وخاطئًا أربعًا.",
+		"section": "B2U19S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-26",
+		"unit": "B2U19",
+		"en": "dated",
+		"pos": "صفة",
+		"sense": "showing its age, out of date",
+		"ex_en": "The study is dated, and the world it measured has changed",
+		"ex_ar": "الدراسة قديمة الطراز، والعالم الذي قاسته تغيّر.",
+		"section": "B2U19S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-27",
+		"unit": "B2U19",
+		"en": "quotable",
+		"pos": "صفة",
+		"sense": "short and strong enough to be quoted",
+		"ex_en": "The best line in the report is not the most quotable one",
+		"ex_ar": "أفضل سطر في التقرير ليس أكثرها قابلية للاقتباس.",
+		"section": "B2U19S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-28",
+		"unit": "B2U19",
+		"en": "originality",
+		"pos": "اسم",
+		"sense": "the quality of being new",
+		"ex_en": "Originality is not the same as being right, and the internet confuses the two",
+		"ex_ar": "الأصالة ليست الشيء نفسه أن تكون محقًا، والإنترنت يخلط بينهما.",
+		"section": "B2U19S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-29",
+		"unit": "B2U19",
+		"en": "authoritative",
+		"pos": "صفة",
+		"sense": "worth trusting because of who wrote it",
+		"ex_en": "An authoritative source is one that would correct itself in public",
+		"ex_ar": "المصدر الموثوق به هو الذي يصحّح نفسه علنًا.",
+		"section": "B2U19S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-30",
+		"unit": "B2U19",
+		"en": "editor",
+		"pos": "اسم",
+		"sense": "the person who decides what is published",
+		"ex_en": "The editor asked for the source, and the writer had none",
+		"ex_ar": "طلب المحرّر المصدر، ولم يكن لدى الكاتب مصدر.",
+		"section": "B2U19S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-31",
+		"unit": "B2U19",
+		"en": "researcher",
+		"pos": "اسم",
+		"sense": "the person who does the work of finding out",
+		"ex_en": "The researcher kept every draft, which is why the claim could be checked",
+		"ex_ar": "احتفظ الباحث بكل مسوّدة، ولهذا أمكن التحقّق من الادّعاء.",
+		"section": "B2U19S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-32",
+		"unit": "B2U19",
+		"en": "originate",
+		"pos": "فعل",
+		"sense": "to start in a place or a person",
+		"ex_en": "The story originated in one tweet and grew a source on the way",
+		"ex_ar": "نشأت القصة في تغريدة واحدة واكتسبت مصدرًا في الطريق.",
+		"section": "B2U19S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-33",
+		"unit": "B2U19",
+		"en": "look up",
+		"pos": "فعل مركب",
+		"sense": "find a fact in a book or a list",
+		"ex_en": "Look up the word in the index before you trust the memory",
+		"ex_ar": "ابحث عن الكلمة في الكشاف قبل أن تثق بالذاكرة.",
+		"section": "B2U19S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-34",
+		"unit": "B2U19",
+		"en": "find out",
+		"pos": "فعل مركب",
+		"sense": "discover a fact you did not know",
+		"ex_en": "She found out that the number came from a press release",
+		"ex_ar": "اكتشفت أن الرقم جاء من بيان صحفي.",
+		"section": "B2U19S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U19-35",
+		"unit": "B2U19",
+		"en": "seek out",
+		"pos": "فعل مركب",
+		"sense": "look for something deliberately, and go to it",
+		"ex_en": "Seek out the original, even when the summary is easier to read",
+		"ex_ar": "ابحث عن الأصل عن عمد، ولو كان الملخّص أسهل قراءة.",
+		"section": "B2U19S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U19_PATTERNS = [{
+	"id": "B2U19-P1",
+	"unit": "B2U19",
+	"frame": "go back",
+	"title_ar": "يعود إلى",
+	"en": "Go back to the source before you quote the summary.",
+	"ar": "ارجع إلى المصدر قبل أن تقتبس الملخّص.",
+	"when_ar": "نستخدم go back للعودة إلى مكان أو إلى شيء سبق أن بدأت منه، وتأخذ to قبل الشيء الذي تعود إليه. وتُستخدم أيضًا مع over لمراجعة شيء بالتفصيل: go back over the transcript.",
+	"examples": [
+		{
+			"en": "Go back to the source before you quote the summary.",
+			"ok": true
+		},
+		{
+			"en": "The figure goes back to a survey in 2019, and the survey is gone.",
+			"ok": true
+		},
+		{
+			"en": "I went back over the transcript and the quote was not there.",
+			"ok": true
+		},
+		{
+			"en": "Go back the source before you quote the summary.",
+			"ok": false,
+			"why_ar": "go back تحتاج to قبل المكان أو الشيء: go back to the source"
+		},
+		{
+			"en": "The figure is gone back to a survey in 2019.",
+			"ok": false,
+			"why_ar": "go back فعل حركة لا يُبنى للمجهول هنا"
+		}
+	]
+}];
+var B2U19_UNIT = {
+	"id": "B2U19",
+	"level": "B2",
+	"title_ar": "البحث عن مصادر موثوقة",
+	"title_en": "Find and cite evidence",
+	"goal_ar": "تبحث عن الدليل وتستشهد به: تقول من أين جاء الادّعاء، وتحكم على المصدر، وتجد الصفحة، وتعطي الإسناد حتى يستطيع غيرك التحقّق.",
+	"vocab_ids": [
+		"B2U19-1",
+		"B2U19-2",
+		"B2U19-3",
+		"B2U19-4",
+		"B2U19-5",
+		"B2U19-6",
+		"B2U19-7",
+		"B2U19-8",
+		"B2U19-9",
+		"B2U19-10",
+		"B2U19-11",
+		"B2U19-12",
+		"B2U19-13",
+		"B2U19-14",
+		"B2U19-15",
+		"B2U19-16",
+		"B2U19-17",
+		"B2U19-18",
+		"B2U19-19",
+		"B2U19-20",
+		"B2U19-21",
+		"B2U19-22",
+		"B2U19-23",
+		"B2U19-24",
+		"B2U19-25",
+		"B2U19-26",
+		"B2U19-27",
+		"B2U19-28",
+		"B2U19-29",
+		"B2U19-30",
+		"B2U19-31",
+		"B2U19-32",
+		"B2U19-33",
+		"B2U19-34",
+		"B2U19-35"
+	],
+	"sections": [
+		{
+			"id": "B2U19S1",
+			"title_ar": "المصدر",
+			"vocab_ids": [
+				"B2U19-1",
+				"B2U19-2",
+				"B2U19-3",
+				"B2U19-4",
+				"B2U19-5",
+				"B2U19-6",
+				"B2U19-7"
+			]
+		},
+		{
+			"id": "B2U19S2",
+			"title_ar": "المكتبة",
+			"vocab_ids": [
+				"B2U19-8",
+				"B2U19-9",
+				"B2U19-10",
+				"B2U19-11",
+				"B2U19-12",
+				"B2U19-13",
+				"B2U19-14"
+			]
+		},
+		{
+			"id": "B2U19S3",
+			"title_ar": "القراءة",
+			"vocab_ids": [
+				"B2U19-15",
+				"B2U19-16",
+				"B2U19-17",
+				"B2U19-18",
+				"B2U19-19",
+				"B2U19-20",
+				"B2U19-21"
+			]
+		},
+		{
+			"id": "B2U19S4",
+			"title_ar": "الدقّة",
+			"vocab_ids": [
+				"B2U19-22",
+				"B2U19-23",
+				"B2U19-24",
+				"B2U19-25",
+				"B2U19-26",
+				"B2U19-27",
+				"B2U19-28"
+			]
+		},
+		{
+			"id": "B2U19S5",
+			"title_ar": "الإسناد",
+			"vocab_ids": [
+				"B2U19-29",
+				"B2U19-30",
+				"B2U19-31",
+				"B2U19-32",
+				"B2U19-33",
+				"B2U19-34",
+				"B2U19-35"
+			]
+		}
+	]
+};
+// src/data/b2u19grammar.ts
+var B2U19_GRAMMAR = [{
+	"id": "B2G19",
+	"unit": "B2U19",
+	"level": "B2",
+	"order": 116,
+	"guide_before_practice": true,
+	"title_ar": "تقديم حرف الجرّ في جملة الوصل",
+	"title_en": "preposition fronting in relative clauses",
+	"rule_ar": "في الأسلوب الرسمي نقدّم حرف الجرّ على أداة الوصل: on which و to whom و in which، بدل which … on أو who … to. وهذا هو الشكل المطلوب في الكتابة الأكاديمية والإسناد، ولا نستخدمه في الكلام العادي.",
+	"forms": [
+		{
+			"label": "on which",
+			"example": "The journal on which the study appeared is not indexed."
+		},
+		{
+			"label": "to whom",
+			"example": "The colleague to whom I sent the draft has not replied."
+		},
+		{
+			"label": "in which",
+			"example": "The archive in which the letters are kept opens twice a week."
+		}
+	],
+	"examples": [
+		"The journal on which the study appeared is not indexed.",
+		"The colleague to whom I sent the draft has not replied.",
+		"The archive in which the letters are kept opens twice a week."
+	],
+	"example": "The journal on which the study appeared is not indexed. / The colleague to whom I sent the draft has not replied. / The archive in which the letters are kept opens twice a week.",
+	"common_mistake_ar": "الخطأ|\nThe journal which the study appeared on it is not indexed.\nالصواب|\nThe journal on which the study appeared is not indexed.\n",
+	"words_used": ["B2U19-11", "B2U19-21"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence fronts the preposition correctly?",
+		"options": [
+			"The journal on which the study appeared is not indexed.",
+			"The journal which the study appeared on it is not indexed.",
+			"The journal on which the study appeared on is not indexed.",
+			"The journal which on the study appeared is not indexed."
+		],
+		"answer": 0,
+		"why": "The preposition moves to the front and the pronoun is not repeated."
+	}, {
+		"kind": "choice",
+		"q": "\"The colleague to whom I sent the draft has not replied.\" Who has not replied?",
+		"options": [
+			"The colleague.",
+			"The draft.",
+			"The sender.",
+			"Nobody."
+		],
+		"answer": 0,
+		"why": "The relative clause describes the colleague, who is the subject of the main clause."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u19dialogues.ts
+var B2U19_DIALOGUES = [
+	{
+		"id": "D150",
+		"title_ar": "المكتبة",
+		"title_en": "The library",
+		"scene_ar": "الثلاثاء، قاعة القراءة، وكتاب يعد به الفهرس.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The catalogue says it is here, and the shelf says it is not.",
+				"ar": "يقول الفهرس إنه هنا، والرفّ يقول إنه ليس كذلك."
+			},
+			{
+				"who": "B",
+				"en": "Which edition does the catalogue list?",
+				"ar": "أيّ طبعة يسردها الفهرس؟"
+			},
+			{
+				"who": "A",
+				"en": "The second, and the shelf has the first.",
+				"ar": "الثانية، والرفّ عليه الأولى."
+			},
+			{
+				"who": "B",
+				"en": "Then the page numbers in your notes are wrong.",
+				"ar": "إذن أرقام الصفحات في ملاحظاتك خاطئة."
+			},
+			{
+				"who": "A",
+				"en": "They are wrong by six pages, which is not nothing.",
+				"ar": "خاطئة بستّ صفحات، وهذا ليس شيئًا صغيرًا."
+			},
+			{
+				"who": "B",
+				"en": "Ask the librarian. She knows what the catalogue does not.",
+				"ar": "اسأل أمين المكتبة. تعرف ما لا يعرفه الفهرس."
+			},
+			{
+				"who": "A",
+				"en": "She is not at the desk.",
+				"ar": "ليست عند المنضدة."
+			},
+			{
+				"who": "B",
+				"en": "Then look it up in the index at the back of the third edition.",
+				"ar": "إذن ابحث عنه في الكشاف في آخر الطبعة الثالثة."
+			},
+			{
+				"who": "A",
+				"en": "The third edition is in the reserve.",
+				"ar": "الطبعة الثالثة في المحفوظات."
+			},
+			{
+				"who": "B",
+				"en": "Everything useful is in the reserve.",
+				"ar": "كل شيء مفيد في المحفوظات."
+			},
+			{
+				"who": "A",
+				"en": "And the journal article?",
+				"ar": "والمقال في الدورية؟"
+			},
+			{
+				"who": "B",
+				"en": "The journal is online, and the library pays for it.",
+				"ar": "الدورية على الإنترنت، والمكتبة تدفع ثمنها."
+			},
+			{
+				"who": "A",
+				"en": "So I can read it tonight.",
+				"ar": "إذن أستطيع قراءته الليلة."
+			},
+			{
+				"who": "B",
+				"en": "You can read the extract tonight. The full article is behind a login.",
+				"ar": "تستطيع قراءة المقتطف الليلة. المقال الكامل خلف تسجيل دخول."
+			},
+			{
+				"who": "A",
+				"en": "And the login?",
+				"ar": "وتسجيل الدخول؟"
+			},
+			{
+				"who": "B",
+				"en": "Ask the librarian, and ask her for the edition as well.",
+				"ar": "اسأل أمين المكتبة، واطلب منها الطبعة أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "Two questions, one desk.",
+				"ar": "سؤالان، منضدة واحدة."
+			},
+			{
+				"who": "B",
+				"en": "One desk, one person, and she is on her break until four.",
+				"ar": "منضدة واحدة، وشخص واحد، وهي في استراحتها إلى الرابعة."
+			},
+			{
+				"who": "A",
+				"en": "Then I will go back to the shelf and count the pages myself.",
+				"ar": "إذن سأعود إلى الرفّ وأعدّ الصفحات بنفسي."
+			},
+			{
+				"who": "B",
+				"en": "Count them, and write the edition at the top of the page.",
+				"ar": "عُدّها، واكتب الطبعة في أعلى الصفحة."
+			}
+		]
+	},
+	{
+		"id": "D151",
+		"title_ar": "الأرشيف",
+		"title_en": "The archive",
+		"scene_ar": "الخميس، غرفة في القبو، وصندوق لم يفتح منذ 1998.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "C",
+				"en": "You asked for the original letters.",
+				"ar": "طلبت الرسائل الأصلية."
+			},
+			{
+				"who": "A",
+				"en": "I did. The book quotes them and I want to see the quotes.",
+				"ar": "نعم. الكتاب يقتبسها وأريد أن أرى الاقتباسات."
+			},
+			{
+				"who": "C",
+				"en": "The book is the secondary source. These are the primary one.",
+				"ar": "الكتاب مصدر ثانوي. هذه هي المصدر الأوّلي."
+			},
+			{
+				"who": "A",
+				"en": "And the box?",
+				"ar": "والصندوق؟"
+			},
+			{
+				"who": "C",
+				"en": "One box, four hundred letters, no catalogue beyond a list of years.",
+				"ar": "صندوق واحد، أربع مئة رسالة، ولا فهرس بعد قائمة بالسنوات."
+			},
+			{
+				"who": "A",
+				"en": "So I read four hundred letters.",
+				"ar": "إذن أقرأ أربع مئة رسالة."
+			},
+			{
+				"who": "C",
+				"en": "You read the years that matter. Which claim are you checking?",
+				"ar": "تقرأ السنوات المهمة. أيّ ادّعاء تتحقّقين منه؟"
+			},
+			{
+				"who": "A",
+				"en": "That the decision was taken in March.",
+				"ar": "أن القرار اتُّخذ في مارس."
+			},
+			{
+				"who": "C",
+				"en": "Then start in February and go back one year.",
+				"ar": "إذن ابدئي من فبراير وارجعي سنة إلى الوراء."
+			},
+			{
+				"who": "A",
+				"en": "Why a year?",
+				"ar": "ولماذا سنة؟"
+			},
+			{
+				"who": "C",
+				"en": "Because decisions are discussed before they are taken.",
+				"ar": "لأن القرارات تُناقش قبل أن تُتّخذ."
+			},
+			{
+				"who": "A",
+				"en": "And the rumour that it was taken in secret?",
+				"ar": "والشائعة بأنه اتُّخذ سرًّا؟"
+			},
+			{
+				"who": "C",
+				"en": "The letters will not settle a rumour. They settle a date.",
+				"ar": "الرسائل لا تحسم شائعة. إنها تحسم تاريخًا."
+			},
+			{
+				"who": "A",
+				"en": "A date is enough.",
+				"ar": "التاريخ يكفي."
+			},
+			{
+				"who": "C",
+				"en": "A date, a page and a box number. Write all three.",
+				"ar": "تاريخ وصفحة ورقم صندوق. اكتبي الثلاثة."
+			},
+			{
+				"who": "A",
+				"en": "Can I photograph them?",
+				"ar": "هل أستطيع تصويرها؟"
+			},
+			{
+				"who": "C",
+				"en": "You can photograph, and you cannot publish. The publisher holds the rights.",
+				"ar": "تستطيعين التصوير، ولا تستطيعين النشر. الناشر يملك الحقوق."
+			},
+			{
+				"who": "A",
+				"en": "So the citation will say the archive, not the letters.",
+				"ar": "إذن سيقول الإسناد الأرشيف، لا الرسائل."
+			},
+			{
+				"who": "C",
+				"en": "The citation says the archive, the box and the letter. That is how the next person finds it.",
+				"ar": "الإسناد يقول الأرشيف والصندوق والرسالة. هكذا يجدها الشخص التالي."
+			},
+			{
+				"who": "A",
+				"en": "And if the next person is a researcher in ten years?",
+				"ar": "وإن كان الشخص التالي باحثًا بعد عشر سنوات؟"
+			},
+			{
+				"who": "C",
+				"en": "Then the box number is the only thing that saves her a week.",
+				"ar": "إذن رقم الصندوق هو الشيء الوحيد الذي يوفّر عليها أسبوعًا."
+			}
+		]
+	},
+	{
+		"id": "D152",
+		"title_ar": "الإسناد",
+		"title_en": "The citation",
+		"scene_ar": "الجمعة، مكتب، وجملة تحتاج مصدرًا قبل السادسة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The sentence is accurate and I cannot source it.",
+				"ar": "الجملة دقيقة ولا أجد لها مصدرًا."
+			},
+			{
+				"who": "B",
+				"en": "Then it is not accurate. It is only true as far as you know.",
+				"ar": "إذن ليست دقيقة. هي صحيحة بقدر ما تعرفين فقط."
+			},
+			{
+				"who": "A",
+				"en": "The number is in the editorial.",
+				"ar": "الرقم في الافتتاحية."
+			},
+			{
+				"who": "B",
+				"en": "An editorial is an opinion. It is not a source for a figure.",
+				"ar": "الافتتاحية رأي. وليست مصدرًا لرقم."
+			},
+			{
+				"who": "A",
+				"en": "The editorial quotes a report.",
+				"ar": "الافتتاحية تقتبس تقريرًا."
+			},
+			{
+				"who": "B",
+				"en": "Then go back to the report.",
+				"ar": "إذن ارجعي إلى التقرير."
+			},
+			{
+				"who": "A",
+				"en": "The report is dated and the figure has moved.",
+				"ar": "التقرير قديم الطراز والرقم تغيّر."
+			},
+			{
+				"who": "B",
+				"en": "How far has it moved?",
+				"ar": "وكم تغيّر؟"
+			},
+			{
+				"who": "A",
+				"en": "Two per cent, in the same direction.",
+				"ar": "اثنان في المئة، في الاتجاه نفسه."
+			},
+			{
+				"who": "B",
+				"en": "Then say the old figure and say it is old. That is accurate.",
+				"ar": "إذن اذكري الرقم القديم وقولي إنه قديم. هذا دقيق."
+			},
+			{
+				"who": "A",
+				"en": "And the interview?",
+				"ar": "والمقابلة؟"
+			},
+			{
+				"who": "B",
+				"en": "The recording is the evidence. The transcript is a help.",
+				"ar": "التسجيل هو الدليل. والنصّ المكتوب مساعدة."
+			},
+			{
+				"who": "A",
+				"en": "I have the transcript and not the recording.",
+				"ar": "عندي النصّ المكتوب وليس التسجيل."
+			},
+			{
+				"who": "B",
+				"en": "Then ask for the recording, and quote the turn number.",
+				"ar": "إذن اطلبي التسجيل، واذكري رقم الدور."
+			},
+			{
+				"who": "A",
+				"en": "The editor wants it in an hour.",
+				"ar": "المحرّر يريده بعد ساعة."
+			},
+			{
+				"who": "B",
+				"en": "The editor wants it right. Those are not always the same hour.",
+				"ar": "المحرّر يريده صحيحًا. وهذان ليسا الساعة نفسها دائمًا."
+			},
+			{
+				"who": "A",
+				"en": "So I write the sentence with the source I have.",
+				"ar": "إذن أكتب الجملة بالمصدر الذي عندي."
+			},
+			{
+				"who": "B",
+				"en": "You write the sentence the source supports, which is a shorter sentence.",
+				"ar": "تكتبين الجملة التي يدعمها المصدر، وهي جملة أقصر."
+			},
+			{
+				"who": "A",
+				"en": "Shorter and defensible.",
+				"ar": "أقصر ويمكن الدفاع عنها."
+			},
+			{
+				"who": "B",
+				"en": "Shorter, defensible, and quotable, which is the only reason anyone will read it.",
+				"ar": "أقصر، ويمكن الدفاع عنها، وقابلة للاقتباس، وهذا السبب الوحيد الذي سيجعل أحدًا يقرأها."
+			},
+			{
+				"who": "A",
+				"en": "And the rumour?",
+				"ar": "والشائعة؟"
+			},
+			{
+				"who": "B",
+				"en": "The rumour stays out. A rumour with a date is still a rumour.",
+				"ar": "الشائعة تبقى خارجًا. الشائعة بتاريخ تبقى شائعة."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u19.ts
+var B2U19_AR = {
+	"B2U19-1": "مصدر",
+	"B2U19-2": "دليل",
+	"B2U19-3": "ادّعاء",
+	"B2U19-4": "شائعة",
+	"B2U19-5": "أصل",
+	"B2U19-6": "أصلي",
+	"B2U19-7": "أوّلي",
+	"B2U19-8": "فهرس المكتبة",
+	"B2U19-9": "كشاف",
+	"B2U19-10": "أمين المكتبة",
+	"B2U19-11": "دورية علمية",
+	"B2U19-12": "طبعة",
+	"B2U19-13": "ناشر",
+	"B2U19-14": "مقتطف",
+	"B2U19-15": "حاشية",
+	"B2U19-16": "نصّ مكتوب",
+	"B2U19-17": "تسجيل",
+	"B2U19-18": "افتتاحية",
+	"B2U19-19": "صحافة",
+	"B2U19-20": "يحرّر",
+	"B2U19-21": "مسوّدة",
+	"B2U19-22": "دقيق",
+	"B2U19-23": "دقّة",
+	"B2U19-24": "غير دقيق",
+	"B2U19-25": "غير موثوق",
+	"B2U19-26": "قديم الطراز",
+	"B2U19-27": "قابل للاقتباس",
+	"B2U19-28": "أصالة",
+	"B2U19-29": "موثوق به",
+	"B2U19-30": "محرّر",
+	"B2U19-31": "باحث",
+	"B2U19-32": "ينشأ",
+	"B2U19-33": "يبحث عن معلومة",
+	"B2U19-34": "يكتشف",
+	"B2U19-35": "يبحث عن عمد"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -56155,7 +57127,8 @@ var UNITS = [
 	B2U15,
 	B2U16,
 	B2U17,
-	B2U18
+	B2U18,
+	B2U19
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -56189,7 +57162,8 @@ var AR_FILES = {
 	B2U15: B2U15_AR,
 	B2U16: B2U16_AR,
 	B2U17: B2U17_AR,
-	B2U18: B2U18_AR
+	B2U18: B2U18_AR,
+	B2U19: B2U19_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -56234,7 +57208,8 @@ var D = {
 		B2U15_UNIT,
 		B2U16_UNIT,
 		B2U17_UNIT,
-		B2U18_UNIT
+		B2U18_UNIT,
+		B2U19_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -56272,7 +57247,8 @@ var D = {
 		...B2U15_GRAMMAR,
 		...B2U16_GRAMMAR,
 		...B2U17_GRAMMAR,
-		...B2U18_GRAMMAR
+		...B2U18_GRAMMAR,
+		...B2U19_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -56310,7 +57286,8 @@ var D = {
 		...B2U15_DIALOGUES,
 		...B2U16_DIALOGUES,
 		...B2U17_DIALOGUES,
-		...B2U18_DIALOGUES
+		...B2U18_DIALOGUES,
+		...B2U19_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -56348,7 +57325,8 @@ var D = {
 		...B2U15_PATTERNS,
 		...B2U16_PATTERNS,
 		...B2U17_PATTERNS,
-		...B2U18_PATTERNS
+		...B2U18_PATTERNS,
+		...B2U19_PATTERNS
 	]
 };
 // src/ar.ts
@@ -61746,6 +62724,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"Write the dates, not the feelings.\""
 		}
+	],
+	D150: [
+		{
+			q: "In Listening 1, why are the page numbers in Hala's notes wrong?",
+			options: [
+				"The catalogue lists the second edition and the shelf has the first.",
+				"The book was reprinted with new pages.",
+				"The librarian moved the book.",
+				"She copied them from a summary."
+			],
+			answer: 0,
+			why: "\"The catalogue says it is here, and the shelf says it is not.\" then \"Which edition does the catalogue list?\""
+		},
+		{
+			q: "What does Youssef tell her to do when the librarian is not at the desk?",
+			options: [
+				"Look it up in the index of the third edition.",
+				"Wait until four.",
+				"Order the book online.",
+				"Ask the publisher."
+			],
+			answer: 0,
+			why: "\"Then look it up in the index at the back of the third edition.\""
+		},
+		{
+			q: "What can Hala read tonight?",
+			options: [
+				"The extract, not the full article.",
+				"The full article.",
+				"The third edition.",
+				"Nothing."
+			],
+			answer: 0,
+			why: "\"You can read the extract tonight. The full article is behind a login.\""
+		}
+	],
+	D151: [
+		{
+			q: "In Listening 2, what is the difference between the book and the letters?",
+			options: [
+				"The book is a secondary source and the letters are the primary one.",
+				"The book is older.",
+				"The letters are copies.",
+				"The book is not published."
+			],
+			answer: 0,
+			why: "\"The book is the secondary source. These are the primary one.\""
+		},
+		{
+			q: "Why does the archivist say to start a year earlier?",
+			options: [
+				"Decisions are discussed before they are taken.",
+				"The box is arranged by year.",
+				"The letters from March are missing.",
+				"The catalogue only lists whole years."
+			],
+			answer: 0,
+			why: "\"Because decisions are discussed before they are taken.\""
+		},
+		{
+			q: "Why can Hala photograph the letters but not publish them?",
+			options: [
+				"The publisher holds the rights.",
+				"The archive forbids photographs.",
+				"The letters are too old.",
+				"The box is not catalogued."
+			],
+			answer: 0,
+			why: "\"The publisher holds the rights.\""
+		}
+	],
+	D152: [
+		{
+			q: "In Listening 3, why can the editorial not be the source for the figure?",
+			options: [
+				"An editorial is an opinion, not a source for a figure.",
+				"The editorial is too old to use.",
+				"The editorial quotes no numbers.",
+				"The editor refused permission."
+			],
+			answer: 0,
+			why: "\"An editorial is an opinion. It is not a source for a figure.\""
+		},
+		{
+			q: "What does Youssef say is the evidence, and what is only a help?",
+			options: [
+				"The recording is the evidence and the transcript is a help.",
+				"The transcript is the evidence and the recording is a help.",
+				"Both are evidence.",
+				"Neither is evidence."
+			],
+			answer: 0,
+			why: "\"The recording is the evidence. The transcript is a help.\""
+		},
+		{
+			q: "What does Youssef say a rumour with a date is?",
+			options: [
+				"Still a rumour.",
+				"A primary source.",
+				"A correction.",
+				"An editorial."
+			],
+			answer: 0,
+			why: "\"A rumour with a date is still a rumour.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -62260,6 +63343,18 @@ var LISTEN_ROLES = {
 		a: "سمير",
 		b: "نور"
 	},
+	D150: {
+		a: "هالة",
+		b: "يوسف"
+	},
+	D151: {
+		a: "هالة",
+		c: "أمين الأرشيف"
+	},
+	D152: {
+		a: "هالة",
+		b: "يوسف"
+	},
 	D123: {
 		a: "سلمى",
 		b: "يوسف"
@@ -62413,6 +63508,9 @@ var DLG_AUDIO = {
 	D147: "/assets/D147-BMHmLBy9.mp3",
 	D148: "/assets/D148-C2bxb0AQ.mp3",
 	D149: "/assets/D149-CI4-wjMo.mp3",
+	D150: "/assets/D150-CXy69US1.mp3",
+	D151: "/assets/D151-kB97J2JN.mp3",
+	D152: "/assets/D152-DSRdRq1p.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -65845,6 +66943,181 @@ var B2U18_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u19exam.ts
+var B2U19_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is a government report, and the report is online.",
+		"options": [
+			"source",
+			"index",
+			"draft",
+			"extract"
+		],
+		"answer": 0,
+		"why": "A source is where a claim comes from."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The evidence is three photographs and a signed statement, and the ___ is in the drawer.",
+		"options": [
+			"recording",
+			"rumour",
+			"edition",
+			"footnote"
+		],
+		"answer": 0,
+		"why": "The recording is the evidence kept of what was said, and the statement is signed."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Cite the ___, because the page numbers change between them.",
+		"options": [
+			"edition",
+			"publisher",
+			"librarian",
+			"catalogue"
+		],
+		"answer": 0,
+		"why": "Cite the edition, because the page numbers change between them."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The website is ___: it was right twice and wrong four times.",
+		"options": [
+			"unreliable",
+			"accurate",
+			"quotable",
+			"primary"
+		],
+		"answer": 0,
+		"why": "Unreliable means it cannot be trusted to be right."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "An ___ source is one that would correct itself in public.",
+		"options": [
+			"authoritative",
+			"inaccurate",
+			"original",
+			"dated"
+		],
+		"answer": 0,
+		"why": "An authoritative source is worth trusting because of who wrote it."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "She ___ that the number came from a press release.",
+		"options": [
+			"found out",
+			"looked up",
+			"went back",
+			"sought out"
+		],
+		"answer": 0,
+		"why": "To find out is to discover a fact you did not know."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ of the interview is forty pages and the quote is on page nine.",
+		"options": [
+			"transcript",
+			"editorial",
+			"catalogue",
+			"extract"
+		],
+		"answer": 0,
+		"why": "A transcript is the written record of what was said."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence fronts the preposition correctly?",
+		"options": [
+			"The journal on which the study appeared is not indexed.",
+			"The journal which the study appeared on it is not indexed.",
+			"The journal on which the study appeared on is not indexed.",
+			"The journal which on the study appeared is not indexed."
+		],
+		"answer": 0,
+		"why": "The preposition moves to the front and the pronoun is not repeated."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“The colleague to whom I sent the draft has not replied.” Who has not replied?",
+		"options": [
+			"The colleague.",
+			"The draft.",
+			"The sender.",
+			"Nobody."
+		],
+		"answer": 0,
+		"why": "The relative clause describes the colleague, who is the subject."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **go back** correctly?",
+		"options": [
+			"Go back to the source before you quote the summary.",
+			"Go back the source before you quote the summary.",
+			"The figure is gone back to a survey in 2019.",
+			"Go back at the source before you quote the summary."
+		],
+		"answer": 0,
+		"why": "Go back takes to before the thing you go back to."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why are the page numbers in Hala's notes wrong?",
+		"options": [
+			"The catalogue lists the second edition and the shelf has the first.",
+			"The book was reprinted with new pages.",
+			"The librarian moved the book.",
+			"She copied them from a summary."
+		],
+		"answer": 0,
+		"why": "\"The catalogue says it is here, and the shelf says it is not.\" then \"Which edition does the catalogue list?\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, why does the archivist say to start a year earlier?",
+		"options": [
+			"Decisions are discussed before they are taken.",
+			"The box is arranged by year.",
+			"The letters from March are missing.",
+			"The catalogue only lists whole years."
+		],
+		"answer": 0,
+		"why": "\"Because decisions are discussed before they are taken.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, why can the editorial not be the source for the figure?",
+		"options": [
+			"An editorial is an opinion, not a source for a figure.",
+			"The editorial is too old to use.",
+			"The editorial quotes no numbers.",
+			"The editor refused permission."
+		],
+		"answer": 0,
+		"why": "\"An editorial is an opinion. It is not a source for a figure.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -65890,7 +67163,8 @@ var UNIT_DIALOGUE = {
 	B2U15: "D138",
 	B2U16: "D141",
 	B2U17: "D144",
-	B2U18: "D147"
+	B2U18: "D147",
+	B2U19: "D150"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -66129,6 +67403,11 @@ var UNIT_TEXTS = {
 		"D147",
 		"D148",
 		"D149"
+	],
+	B2U19: [
+		"D150",
+		"D151",
+		"D152"
 	]
 };
 // src/UnitExam.tsx
@@ -66180,6 +67459,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U19") return B2U19_EXAM.map(resolveStored);
 	if (unitId === "B2U18") return B2U18_EXAM.map(resolveStored);
 	if (unitId === "B2U17") return B2U17_EXAM.map(resolveStored);
 	if (unitId === "B2U16") return B2U16_EXAM.map(resolveStored);
