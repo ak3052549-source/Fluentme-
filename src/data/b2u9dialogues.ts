@@ -1,5 +1,6 @@
-// Three dialogues for B2U9: the opening, the seating, and the closing.
-// Huda is A and Karim is B in all three, so one person keeps one voice.
+// Three dialogues for B2U9: the handover, the briefing, and the succession.
+// Nabil is A, Rania is B and the manager is C in all three, so one person keeps
+// one voice across the unit.
 export const B2U9_DIALOGUES = [
     {
         "id": "D120",

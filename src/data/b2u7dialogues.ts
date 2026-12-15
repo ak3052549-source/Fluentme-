@@ -1,6 +1,6 @@
 // Three dialogues for B2U7: outreach on a street corner, the roster on
-// Thursday evening, and the pantry on Saturday. A/B are the recorded voices, and
-// Tarek is B in all three so one person keeps one voice across the unit.
+// Thursday evening, and the pantry on Saturday. Amina and Nadia speak in A and
+// Tarek in B, so one person keeps one voice across the unit.
 export const B2U7_DIALOGUES = [
     {
         "id": "D114",

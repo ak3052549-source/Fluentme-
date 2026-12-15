@@ -1,5 +1,6 @@
-// Three dialogues for B2U10: the opening, the seating, and the closing.
-// Huda is A and Karim is B in all three, so one person keeps one voice.
+// Three dialogues for B2U10: the slides, the delivery, and the feedback.
+// Salma is A, Youssef is B and the organiser is C in all three, so one person
+// keeps one voice across the unit.
 export const B2U10_DIALOGUES = [
     {
         "id": "D123",

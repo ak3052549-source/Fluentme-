@@ -1,5 +1,6 @@
-// Three dialogues for B2U11: the opening, the seating, and the closing.
-// Huda is A and Karim is B in all three, so one person keeps one voice.
+// Three dialogues for B2U11: the offer, the objection, and the agreement.
+// Farida is A, Hassan is B and the manager is C in all three, so one person
+// keeps one voice across the unit.
 export const B2U11_DIALOGUES = [
     {
         "id": "D126",
