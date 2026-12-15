@@ -327,6 +327,7 @@ def main():
                 # Same inputs, same file: keep it, and still describe it, so a
                 # resumed unit has a complete manifest in card order.
                 put(bucket, entry_man)
+                save_manifest()
                 kept += 1
                 continue
             if slot == 'sentence':
@@ -344,6 +345,7 @@ def main():
                             'bytes': os.path.getsize(os.path.join(dest, name)),
                             'text': entry_man['text'], 'slot': slot, 'key': key}
             save_ledger()
+            save_manifest()
             made += 1
         # the carrier the verifier reads, from the same phonemes
         carrier = w['id'] + '.carrier.wav'

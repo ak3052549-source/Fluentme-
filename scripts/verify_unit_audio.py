@@ -459,11 +459,25 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
     # Written even when it is empty: an allowance file left over from an earlier
     # run describes clips that may no longer need an allowance, and a stale one
     # reads as evidence.
+    # One allowances file per unit, with a source column, because a widening that
+    # only one writer can see is a tolerance nobody reviews. This writer owns the
+    # rows whose source is `word`; the dialogue recorder owns its own and they are
+    # carried over here rather than dropped.
     path = os.path.join(d, 'asr-allowances.tsv')
+    kept = []
+    if os.path.exists(path):
+        for row in open(path, encoding='utf-8').read().splitlines()[1:]:
+            if not row.strip():
+                continue
+            cells = row.split('\t')
+            if len(cells) >= 4 and cells[3] != 'word':
+                kept.append(row)
     with open(path, 'w', encoding='utf-8') as fh:
-        fh.write('clip\texpected\theard\n')
+        fh.write('clip\texpected\theard\tsource\n')
         for name, want, got in allowed:
-            fh.write('%s\t%s\t%s\n' % (name, want, got))
+            fh.write('%s\t%s\t%s\tword\n' % (name, want, got))
+        for row in kept:
+            fh.write(row + '\n')
     if allowed:
         print('allowance used on %d clip(s), written to %s' % (len(allowed), os.path.basename(path)))
         for name, want, got in allowed:

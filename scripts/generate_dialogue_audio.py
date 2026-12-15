@@ -41,11 +41,48 @@ def dialogues(ids):
             continue
         s = open(os.path.join(data, name), encoding='utf-8').read()
         allof = json.loads(s.split('= ', 1)[1].rstrip().rstrip(';'))
-        found += [d for d in allof if not ids or d['id'] in ids]
+        unit = name.split('dialogues.ts')[0].upper()
+        for d in allof:
+            if not ids or d['id'] in ids:
+                d['_unit'] = unit
+                found.append(d)
     missing = set(ids) - {d['id'] for d in found}
     if missing:
         raise SystemExit('no dialogue data for: %s' % ', '.join(sorted(missing)))
     return found
+
+
+def write_allowances(rows):
+    """Record a dialogue allowance in the unit's own allowances file.
+
+    The file is the reviewable record of every tolerance the build takes, and the
+    word verifier owns the rows whose source is `word`. This writes only the
+    `dialogue` rows, merged into whatever is already there, so neither writer
+    erases the other's evidence.
+    """
+    by_unit = {}
+    for name, expected, heard, unit in rows:
+        if unit:
+            by_unit.setdefault(unit, []).append((name, expected, heard))
+    for unit, items in by_unit.items():
+        d = os.path.join(ROOT, 'audio', unit.lower())
+        os.makedirs(d, exist_ok=True)
+        path = os.path.join(d, 'asr-allowances.tsv')
+        kept = []
+        if os.path.exists(path):
+            for row in open(path, encoding='utf-8').read().splitlines()[1:]:
+                if not row.strip():
+                    continue
+                cells = row.split('\t')
+                if len(cells) >= 4 and cells[3] == 'word':
+                    kept.append(row)
+        with open(path, 'w', encoding='utf-8') as fh:
+            fh.write('clip\texpected\theard\tsource\n')
+            for row in kept:
+                fh.write(row + '\n')
+            for name, expected, heard in items:
+                fh.write('%s\t%s\t%s\tdialogue\n' % (name, expected, heard))
+        print('allowance written to %s (%d dialogue row(s))' % (path, len(items)))
 
 
 def main():
@@ -61,6 +98,7 @@ def main():
     cache_path = os.path.join(a.out, 'transcripts.json')
     cache = V._load_cache(cache_path)
     made, fails = 0, []
+    allowed = []
     for d in dialogues(a.ids):
         for i, line in enumerate(d['lines'], 1):
             name = '%s-%02d-%s.mp3' % (d['id'], i, line['who'])
@@ -95,6 +133,7 @@ def main():
                     passed, why = V.article_pass(line['en'], V._numbers(V._times(entry['heard'])))
                     if passed:
                         ok, note = True, 'article missing from the transcript (recogniser), not from the line: ' + str(why)
+                        allowed.append((name, line['en'], entry['heard'], d.get('_unit')))
                 if not ok:
                     # A word the recogniser cannot hear is a limit of the
                     # instrument, not of the clip, and it is recorded by name with
@@ -115,6 +154,7 @@ def main():
                     print('  ALLOWED %-16s %s' % (name, note))
                 if a.limit and made >= a.limit:
                     break
+    write_allowances(allowed)
     print('%s: %d line(s) recorded' % (', '.join(a.ids) or 'all', made))
     if a.verify:
         print('%d line(s) checked, %d mismatch(es)' % (len(cache), len(fails)))
