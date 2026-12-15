@@ -1,0 +1,700 @@
+{
+    "unit": "B2U15",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U15-1-natural.mp3",
+            "text": "assembly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈɛmbli"
+        },
+        {
+            "file": "public/wordaudio/B2U15-1-slow.mp3",
+            "text": "assembly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈɛmbli"
+        },
+        {
+            "file": "public/wordaudio/B2U15-2-natural.mp3",
+            "text": "component",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmpˈoʊnənt"
+        },
+        {
+            "file": "public/wordaudio/B2U15-2-slow.mp3",
+            "text": "component",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmpˈoʊnənt"
+        },
+        {
+            "file": "public/wordaudio/B2U15-3-natural.mp3",
+            "text": "model",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɑːdəl"
+        },
+        {
+            "file": "public/wordaudio/B2U15-3-slow.mp3",
+            "text": "model",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɑːdəl"
+        },
+        {
+            "file": "public/wordaudio/B2U15-4-natural.mp3",
+            "text": "design",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪzˈaɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U15-4-slow.mp3",
+            "text": "design",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪzˈaɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U15-5-natural.mp3",
+            "text": "device",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪvˈaɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U15-5-slow.mp3",
+            "text": "device",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪvˈaɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U15-6-natural.mp3",
+            "text": "trial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈaɪəl"
+        },
+        {
+            "file": "public/wordaudio/B2U15-6-slow.mp3",
+            "text": "trial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈaɪəl"
+        },
+        {
+            "file": "public/wordaudio/B2U15-7-natural.mp3",
+            "text": "standard",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈændɚd"
+        },
+        {
+            "file": "public/wordaudio/B2U15-7-slow.mp3",
+            "text": "standard",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈændɚd"
+        },
+        {
+            "file": "public/wordaudio/B2U15-8-natural.mp3",
+            "text": "faulty",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔlti"
+        },
+        {
+            "file": "public/wordaudio/B2U15-8-slow.mp3",
+            "text": "faulty",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔlti"
+        },
+        {
+            "file": "public/wordaudio/B2U15-9-natural.mp3",
+            "text": "flaw",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "flˈɔː"
+        },
+        {
+            "file": "public/wordaudio/B2U15-9-slow.mp3",
+            "text": "flaw",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "flˈɔː"
+        },
+        {
+            "file": "public/wordaudio/B2U15-10-natural.mp3",
+            "text": "damage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈæmɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-10-slow.mp3",
+            "text": "damage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈæmɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-11-natural.mp3",
+            "text": "bend",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/B2U15-11-slow.mp3",
+            "text": "bend",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/B2U15-12-natural.mp3",
+            "text": "twist",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "twˈɪst"
+        },
+        {
+            "file": "public/wordaudio/B2U15-12-slow.mp3",
+            "text": "twist",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "twˈɪst"
+        },
+        {
+            "file": "public/wordaudio/B2U15-13-natural.mp3",
+            "text": "seal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈiːl"
+        },
+        {
+            "file": "public/wordaudio/B2U15-13-slow.mp3",
+            "text": "seal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈiːl"
+        },
+        {
+            "file": "public/wordaudio/B2U15-14-natural.mp3",
+            "text": "tighten",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈaɪʔn"
+        },
+        {
+            "file": "public/wordaudio/B2U15-14-slow.mp3",
+            "text": "tighten",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈaɪʔn"
+        },
+        {
+            "file": "public/wordaudio/B2U15-15-natural.mp3",
+            "text": "bolt",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈoʊlt"
+        },
+        {
+            "file": "public/wordaudio/B2U15-15-slow.mp3",
+            "text": "bolt",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈoʊlt"
+        },
+        {
+            "file": "public/wordaudio/B2U15-16-natural.mp3",
+            "text": "screw",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skɹˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U15-16-slow.mp3",
+            "text": "screw",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skɹˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U15-17-natural.mp3",
+            "text": "hammer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈæmɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-17-slow.mp3",
+            "text": "hammer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈæmɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-18-natural.mp3",
+            "text": "cast",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæst"
+        },
+        {
+            "file": "public/wordaudio/B2U15-18-slow.mp3",
+            "text": "cast",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæst"
+        },
+        {
+            "file": "public/wordaudio/B2U15-19-natural.mp3",
+            "text": "plastic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "plˈæstɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U15-19-slow.mp3",
+            "text": "plastic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "plˈæstɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U15-20-natural.mp3",
+            "text": "steel",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈiːl"
+        },
+        {
+            "file": "public/wordaudio/B2U15-20-slow.mp3",
+            "text": "steel",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈiːl"
+        },
+        {
+            "file": "public/wordaudio/B2U15-21-natural.mp3",
+            "text": "rubber",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌbɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-21-slow.mp3",
+            "text": "rubber",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌbɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-22-natural.mp3",
+            "text": "engine",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛndʒɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U15-22-slow.mp3",
+            "text": "engine",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛndʒɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U15-23-natural.mp3",
+            "text": "motor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈoʊɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-23-slow.mp3",
+            "text": "motor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈoʊɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-24-natural.mp3",
+            "text": "gear",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-24-slow.mp3",
+            "text": "gear",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-25-natural.mp3",
+            "text": "cable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈeɪbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U15-25-slow.mp3",
+            "text": "cable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈeɪbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U15-26-natural.mp3",
+            "text": "wire",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-26-slow.mp3",
+            "text": "wire",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-27-natural.mp3",
+            "text": "pump",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʌmp"
+        },
+        {
+            "file": "public/wordaudio/B2U15-27-slow.mp3",
+            "text": "pump",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʌmp"
+        },
+        {
+            "file": "public/wordaudio/B2U15-28-natural.mp3",
+            "text": "modify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɑːdᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-28-slow.mp3",
+            "text": "modify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɑːdᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-29-natural.mp3",
+            "text": "upgrade",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌpɡɹˈeɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U15-29-slow.mp3",
+            "text": "upgrade",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌpɡɹˈeɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U15-30-natural.mp3",
+            "text": "manual",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈænjuːəl"
+        },
+        {
+            "file": "public/wordaudio/B2U15-30-slow.mp3",
+            "text": "manual",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈænjuːəl"
+        },
+        {
+            "file": "public/wordaudio/B2U15-31-natural.mp3",
+            "text": "instruction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnstɹˈʌkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U15-31-slow.mp3",
+            "text": "instruction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnstɹˈʌkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U15-32-natural.mp3",
+            "text": "bracket",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈækɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U15-32-slow.mp3",
+            "text": "bracket",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈækɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U15-33-natural.mp3",
+            "text": "filter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɪltɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-33-slow.mp3",
+            "text": "filter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɪltɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U15-34-natural.mp3",
+            "text": "build in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɪld ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U15-34-slow.mp3",
+            "text": "build in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɪld ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U15-35-natural.mp3",
+            "text": "hold up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈoʊld ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U15-35-slow.mp3",
+            "text": "hold up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈoʊld ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U15-36-natural.mp3",
+            "text": "pull off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʊl ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/B2U15-36-slow.mp3",
+            "text": "pull off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʊl ˈɔf"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U15S-1-sentence.mp3",
+            "text": "The assembly took two hours and came apart in one",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-2-sentence.mp3",
+            "text": "One component failed, and it is the cheapest one in the box",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-3-sentence.mp3",
+            "text": "The second model is lighter, and its seal is worse",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-4-sentence.mp3",
+            "text": "We design the case here and print it two streets away",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-5-sentence.mp3",
+            "text": "The device works on a bench and fails on a table that moves",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-6-sentence.mp3",
+            "text": "The trial lasted a week and produced four pages of faults",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-7-sentence.mp3",
+            "text": "The standard here is the one the buyer wrote, not the one we like",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-8-sentence.mp3",
+            "text": "Two faulty units came back in the same week",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-9-sentence.mp3",
+            "text": "The flaw is in the design, so every unit has it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-10-sentence.mp3",
+            "text": "The damage is at the corner, where the box hits the floor",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-11-sentence.mp3",
+            "text": "There is a bend in the frame after one drop",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-12-sentence.mp3",
+            "text": "A small twist in the bracket makes the lid stick",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-13-sentence.mp3",
+            "text": "The seal is fine in the lab and useless in the heat",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-14-sentence.mp3",
+            "text": "Tighten the bolts by hand, not with the drill",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-15-sentence.mp3",
+            "text": "One bolt was missing, and nobody noticed until the trial",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-16-sentence.mp3",
+            "text": "Screw the panel on last, after the cable is inside",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-17-sentence.mp3",
+            "text": "A hammer is the wrong tool here, and the dent proves it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-18-sentence.mp3",
+            "text": "We cast the bracket in one piece, so it cannot come loose",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-19-sentence.mp3",
+            "text": "Plastic is cheaper and cracks in the cold",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-20-sentence.mp3",
+            "text": "Steel costs twice as much and lasts four times as long",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-21-sentence.mp3",
+            "text": "The rubber under the base is what stops it sliding",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-22-sentence.mp3",
+            "text": "The engine is fine; the problem is the mount under it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-23-sentence.mp3",
+            "text": "The motor turns at half the speed we asked for",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-24-sentence.mp3",
+            "text": "One gear is plastic, and that is the one that strips",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-25-sentence.mp3",
+            "text": "The cable is too short for the bench we use",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-26-sentence.mp3",
+            "text": "A loose wire explains the second fault, not the first",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-27-sentence.mp3",
+            "text": "The pump is noisy at the start and quiet after a minute",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-28-sentence.mp3",
+            "text": "We modify the bracket and keep everything else as it is",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-29-sentence.mp3",
+            "text": "They upgrade the motor for the export order only",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-30-sentence.mp3",
+            "text": "The manual is four pages, and page three is wrong",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-31-sentence.mp3",
+            "text": "The instruction says two people, and we sent one",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-32-sentence.mp3",
+            "text": "The bracket holds the pump and takes all the shaking",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-33-sentence.mp3",
+            "text": "The filter was never changed, and that is the whole of the noise",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-34-sentence.mp3",
+            "text": "Build in a second seal, and the failure cannot happen again",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-35-sentence.mp3",
+            "text": "The frame holds up on the bench and not in a moving van",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U15S-36-sentence.mp3",
+            "text": "They pulled off the repair in one night, before the buyer came",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

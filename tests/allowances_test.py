@@ -27,9 +27,35 @@ REASONS = {'sound', 'notation'}
 SOUND_LIMIT = 15
 
 
+def clip_word(clip):
+    """The card a word clip belongs to. A word row's stored text is normalised
+    without spaces, so the card id is the only honest key: B2U11S-14 and
+    B2U11-14 are the same word."""
+    parts = clip.split('-')
+    if len(parts) < 2:
+        return clip
+    return parts[0].rstrip('S') + '-' + parts[1]
+
+
+def differing_word(expected, heard):
+    """The word the allowance was spent on, from the card's side.
+
+    Six rows for `pallet` heard as `palette` are one word, not six, so the count
+    that describes the engine is distinct words and the row count is only how
+    many clips were touched.
+    """
+    a = V._punct(V._numbers(expected)).casefold().split()
+    b = set(V._punct(V._numbers(heard)).casefold().split())
+    for token in a:
+        if token not in b:
+            return token
+    return a[0] if a else ''
+
+
 def main():
     problems = []
     total_sound = 0
+    all_words = set()
     files = sorted(ROOT.glob('audio/*/asr-allowances.tsv'))
     for path in files:
         unit = path.parent.name
@@ -38,6 +64,7 @@ def main():
             problems.append('%s: header is %r, expected %r' % (unit, lines[0] if lines else '', HEADER))
             continue
         sound = 0
+        words = set()
         for row in lines[1:]:
             cells = row.split('\t')
             if len(cells) != len(HEADER):
@@ -54,10 +81,14 @@ def main():
                 problems.append('%s %s: source %r' % (unit, clip, source))
             if reason == 'sound':
                 sound += 1
+                words.add(clip_word(clip) if source == 'word' else differing_word(expected, heard))
         if sound > SOUND_LIMIT:
             problems.append('%s: %d sound allowances, over the limit of %d'
                             % (unit, sound, SOUND_LIMIT))
         total_sound += sound
+        all_words |= words
+        print('%-8s %2d sound row(s), %2d distinct word(s)%s'
+              % (unit, sound, len(words), (': ' + ', '.join(sorted(words))[:90]) if words else ''))
 
     # Control: the classifier must still see notation when it is there, or the
     # zero above proves nothing.
@@ -73,7 +104,8 @@ def main():
         for p in problems:
             print(p, file=sys.stderr)
         return 1
-    print('allowances: %d file(s), %d sound row(s), no notation row' % (len(files), total_sound))
+    print('allowances: %d file(s), %d sound row(s) covering %d distinct word(s), no notation row'
+          % (len(files), total_sound, len(all_words)))
     return 0
 
 

@@ -24371,6 +24371,1030 @@ var B2U14_AR = {
 	"B2U14-35": "ينفد",
 	"B2U14-36": "يقلّ أو يوصل"
 };
+// src/data/b2u15.ts
+var B2U15 = [
+	{
+		"id": "B2U15-1",
+		"unit": "B2U15",
+		"en": "assembly",
+		"pos": "اسم",
+		"sense": "the parts of a device put together",
+		"ex_en": "The assembly took two hours and came apart in one",
+		"ex_ar": "استغرق التجميع ساعتين وتفكّك في ساعة.",
+		"section": "B2U15S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-2",
+		"unit": "B2U15",
+		"en": "component",
+		"pos": "اسم",
+		"sense": "one part of a larger device",
+		"ex_en": "One component failed, and it is the cheapest one in the box",
+		"ex_ar": "تلف مكوّن واحد، وهو الأرخص في الصندوق.",
+		"section": "B2U15S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-3",
+		"unit": "B2U15",
+		"en": "model",
+		"pos": "اسم",
+		"sense": "one version of a device",
+		"ex_en": "The second model is lighter, and its seal is worse",
+		"ex_ar": "الطراز الثاني أخف، وحشوته أسوأ.",
+		"section": "B2U15S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-4",
+		"unit": "B2U15",
+		"en": "design",
+		"pos": "فعل",
+		"sense": "plan how something will be made",
+		"ex_en": "We design the case here and print it two streets away",
+		"ex_ar": "نصمّم العلبة هنا ونطبعها على بعد شارعين.",
+		"section": "B2U15S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-5",
+		"unit": "B2U15",
+		"en": "device",
+		"pos": "اسم",
+		"sense": "a machine or tool made for one job",
+		"ex_en": "The device works on a bench and fails on a table that moves",
+		"ex_ar": "الجهاز يعمل على طاولة ثابتة ويفشل على طاولة تتحرك.",
+		"section": "B2U15S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-6",
+		"unit": "B2U15",
+		"en": "trial",
+		"pos": "اسم",
+		"sense": "a test of something new",
+		"ex_en": "The trial lasted a week and produced four pages of faults",
+		"ex_ar": "استمرت التجربة أسبوعًا وأنتجت أربع صفحات من العيوب.",
+		"section": "B2U15S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-7",
+		"unit": "B2U15",
+		"en": "standard",
+		"pos": "اسم",
+		"sense": "the level something must reach",
+		"ex_en": "The standard here is the one the buyer wrote, not the one we like",
+		"ex_ar": "المعيار هنا هو ما كتبه المشتري، لا ما نحبّه.",
+		"section": "B2U15S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-8",
+		"unit": "B2U15",
+		"en": "faulty",
+		"pos": "صفة",
+		"sense": "not working as it should",
+		"ex_en": "Two faulty units came back in the same week",
+		"ex_ar": "رجع جهازان معيبان في الأسبوع نفسه.",
+		"section": "B2U15S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-9",
+		"unit": "B2U15",
+		"en": "flaw",
+		"pos": "اسم",
+		"sense": "a fault in the design itself",
+		"ex_en": "The flaw is in the design, so every unit has it",
+		"ex_ar": "العيب في التصميم نفسه، فكل الأجهزة فيها هذا العيب.",
+		"section": "B2U15S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-10",
+		"unit": "B2U15",
+		"en": "damage",
+		"pos": "اسم",
+		"sense": "harm done to something",
+		"ex_en": "The damage is at the corner, where the box hits the floor",
+		"ex_ar": "الضرر عند الزاوية، حيث يصطدم الصندوق بالأرض.",
+		"section": "B2U15S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-11",
+		"unit": "B2U15",
+		"en": "bend",
+		"pos": "اسم",
+		"sense": "a curve that should not be there",
+		"ex_en": "There is a bend in the frame after one drop",
+		"ex_ar": "هناك انحناء في الإطار بعد سقوط واحد.",
+		"section": "B2U15S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-12",
+		"unit": "B2U15",
+		"en": "twist",
+		"pos": "اسم",
+		"sense": "a turn that should not be there",
+		"ex_en": "A small twist in the bracket makes the lid stick",
+		"ex_ar": "ليّ صغير في الحامل يجعل الغطاء يعلق.",
+		"section": "B2U15S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-13",
+		"unit": "B2U15",
+		"en": "seal",
+		"pos": "اسم",
+		"sense": "the part that stops air or water getting in",
+		"ex_en": "The seal is fine in the lab and useless in the heat",
+		"ex_ar": "الحشوة جيدة في المعمل ولا قيمة لها في الحرّ.",
+		"section": "B2U15S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-14",
+		"unit": "B2U15",
+		"en": "tighten",
+		"pos": "فعل",
+		"sense": "turn something until it is firm",
+		"ex_en": "Tighten the bolts by hand, not with the drill",
+		"ex_ar": "اشدد المسامير باليد، لا بالشنيور.",
+		"section": "B2U15S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-15",
+		"unit": "B2U15",
+		"en": "bolt",
+		"pos": "اسم",
+		"sense": "a thick metal pin with a thread",
+		"ex_en": "One bolt was missing, and nobody noticed until the trial",
+		"ex_ar": "كان مسمار تثبيت واحد مفقودًا، ولم يلاحظه أحد حتى التجربة.",
+		"section": "B2U15S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-16",
+		"unit": "B2U15",
+		"en": "screw",
+		"pos": "فعل",
+		"sense": "fasten with a screw",
+		"ex_en": "Screw the panel on last, after the cable is inside",
+		"ex_ar": "ثبّت اللوح أخيرًا، بعد أن يدخل الكابل.",
+		"section": "B2U15S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-17",
+		"unit": "B2U15",
+		"en": "hammer",
+		"pos": "اسم",
+		"sense": "a tool for hitting",
+		"ex_en": "A hammer is the wrong tool here, and the dent proves it",
+		"ex_ar": "المطرقة أداة خاطئة هنا، والانبعاج يثبت ذلك.",
+		"section": "B2U15S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-18",
+		"unit": "B2U15",
+		"en": "cast",
+		"pos": "فعل",
+		"sense": "shape metal by pouring it into a mould",
+		"ex_en": "We cast the bracket in one piece, so it cannot come loose",
+		"ex_ar": "نصبّ الحامل قطعة واحدة، فلا يمكن أن يتحلّل.",
+		"section": "B2U15S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-19",
+		"unit": "B2U15",
+		"en": "plastic",
+		"pos": "اسم",
+		"sense": "a light man-made material",
+		"ex_en": "Plastic is cheaper and cracks in the cold",
+		"ex_ar": "البلاستيك أرخص ويتشقّق في البرد.",
+		"section": "B2U15S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-20",
+		"unit": "B2U15",
+		"en": "steel",
+		"pos": "اسم",
+		"sense": "a strong metal made from iron",
+		"ex_en": "Steel costs twice as much and lasts four times as long",
+		"ex_ar": "الصلب يكلّف الضعف ويبقى أربعة أضعاف.",
+		"section": "B2U15S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-21",
+		"unit": "B2U15",
+		"en": "rubber",
+		"pos": "اسم",
+		"sense": "a soft material that bends and seals",
+		"ex_en": "The rubber under the base is what stops it sliding",
+		"ex_ar": "المطاط تحت القاعدة هو ما يمنعه من الانزلاق.",
+		"section": "B2U15S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-22",
+		"unit": "B2U15",
+		"en": "engine",
+		"pos": "اسم",
+		"sense": "the machine that makes a vehicle move",
+		"ex_en": "The engine is fine; the problem is the mount under it",
+		"ex_ar": "المحرّك سليم؛ المشكلة في القاعدة تحته.",
+		"section": "B2U15S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-23",
+		"unit": "B2U15",
+		"en": "motor",
+		"pos": "اسم",
+		"sense": "the part that turns electricity into movement",
+		"ex_en": "The motor turns at half the speed we asked for",
+		"ex_ar": "الموتور يدور بنصف السرعة التي طلبناها.",
+		"section": "B2U15S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-24",
+		"unit": "B2U15",
+		"en": "gear",
+		"pos": "اسم",
+		"sense": "a wheel with teeth that turns another",
+		"ex_en": "One gear is plastic, and that is the one that strips",
+		"ex_ar": "ترس واحد بلاستيكي، وهو الذي تتآكل أسنانه.",
+		"section": "B2U15S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-25",
+		"unit": "B2U15",
+		"en": "cable",
+		"pos": "اسم",
+		"sense": "a thick wire carrying power",
+		"ex_en": "The cable is too short for the bench we use",
+		"ex_ar": "الكابل أقصر من الطاولة التي نستخدمها.",
+		"section": "B2U15S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-26",
+		"unit": "B2U15",
+		"en": "wire",
+		"pos": "اسم",
+		"sense": "a thin metal thread carrying current",
+		"ex_en": "A loose wire explains the second fault, not the first",
+		"ex_ar": "سلك مرتخٍ يفسّر العيب الثاني، لا الأول.",
+		"section": "B2U15S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-27",
+		"unit": "B2U15",
+		"en": "pump",
+		"pos": "اسم",
+		"sense": "a machine that moves liquid or air",
+		"ex_en": "The pump is noisy at the start and quiet after a minute",
+		"ex_ar": "المضخّة مزعجة في البداية وهادئة بعد دقيقة.",
+		"section": "B2U15S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-28",
+		"unit": "B2U15",
+		"en": "modify",
+		"pos": "فعل",
+		"sense": "change a design slightly",
+		"ex_en": "We modify the bracket and keep everything else as it is",
+		"ex_ar": "نعدّل الحامل ونبقي كل شيء آخر كما هو.",
+		"section": "B2U15S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-29",
+		"unit": "B2U15",
+		"en": "upgrade",
+		"pos": "فعل",
+		"sense": "replace a part with a better one",
+		"ex_en": "They upgrade the motor for the export order only",
+		"ex_ar": "يرقّون الموتور لطلب التصدير فقط.",
+		"section": "B2U15S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-30",
+		"unit": "B2U15",
+		"en": "manual",
+		"pos": "اسم",
+		"sense": "the book that explains a device",
+		"ex_en": "The manual is four pages, and page three is wrong",
+		"ex_ar": "دليل الاستخدام أربع صفحات، والصفحة الثالثة خطأ.",
+		"section": "B2U15S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-31",
+		"unit": "B2U15",
+		"en": "instruction",
+		"pos": "اسم",
+		"sense": "one step you are told to do",
+		"ex_en": "The instruction says two people, and we sent one",
+		"ex_ar": "التعليمات تقول شخصان، وقد أرسلنا واحدًا.",
+		"section": "B2U15S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-32",
+		"unit": "B2U15",
+		"en": "bracket",
+		"pos": "اسم",
+		"sense": "a part that holds something in place",
+		"ex_en": "The bracket holds the pump and takes all the shaking",
+		"ex_ar": "الحامل يثبّت المضخّة ويتحمّل كل الاهتزاز.",
+		"section": "B2U15S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-33",
+		"unit": "B2U15",
+		"en": "filter",
+		"pos": "اسم",
+		"sense": "a part that keeps dirt out",
+		"ex_en": "The filter was never changed, and that is the whole of the noise",
+		"ex_ar": "الفلتر لم يُغيَّر أبدًا، وهذا كل سبب الإزعاج.",
+		"section": "B2U15S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-34",
+		"unit": "B2U15",
+		"en": "build in",
+		"pos": "فعل مركب",
+		"sense": "make something part of the design",
+		"ex_en": "Build in a second seal, and the failure cannot happen again",
+		"ex_ar": "ادمج حشوة ثانية في التصميم، فلن يتكرّر العطل.",
+		"section": "B2U15S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-35",
+		"unit": "B2U15",
+		"en": "hold up",
+		"pos": "فعل مركب",
+		"sense": "stay strong under use or weight",
+		"ex_en": "The frame holds up on the bench and not in a moving van",
+		"ex_ar": "الإطار يصمد على الطاولة، لا في شاحنة تتحرك.",
+		"section": "B2U15S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U15-36",
+		"unit": "B2U15",
+		"en": "pull off",
+		"pos": "فعل مركب",
+		"sense": "manage something difficult",
+		"ex_en": "They pulled off the repair in one night, before the buyer came",
+		"ex_ar": "نجحوا في الإصلاح في ليلة واحدة، قبل أن يأتي المشتري.",
+		"section": "B2U15S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U15_PATTERNS = [{
+	"id": "B2U15-P1",
+	"unit": "B2U15",
+	"frame": "come off",
+	"title_ar": "ينفصل",
+	"en": "The lid comes off when the box is full.",
+	"ar": "ينفصل الغطاء حين يمتلئ الصندوق.",
+	"when_ar": "نستخدم come off لشيء ينفصل عن مكانه. والفعل لازم، فلا يأتي بعده مفعول: الغطاء هو الذي ينفصل، لا نحن من ينفصله.",
+	"examples": [
+		{
+			"en": "The lid comes off when the box is full.",
+			"ok": true
+		},
+		{
+			"en": "One bolt came off in the van, and we found it on the floor.",
+			"ok": true
+		},
+		{
+			"en": "If the seal comes off again, the design is wrong, not the glue.",
+			"ok": true
+		},
+		{
+			"en": "We came off the lid to check the seal.",
+			"ok": false,
+			"why_ar": "come off لا تأخذ مفعولًا؛ الصواب We took the lid off"
+		},
+		{
+			"en": "The lid was come off in the van.",
+			"ok": false,
+			"why_ar": "come off فعل لازم، ولا يُبنى للمجهول"
+		}
+	]
+}, {
+	"id": "B2U15-P2",
+	"unit": "B2U15",
+	"frame": "put in",
+	"title_ar": "يضع داخلًا أو يثبّت",
+	"en": "Put in a second seal before the trial, not after it.",
+	"ar": "ضع حشوة ثانية قبل التجربة، لا بعدها.",
+	"when_ar": "نستخدم put in لإدخال جزء أو تثبيته داخل شيء. ويأتي المفعول بعدها، أو بين put و in إذا كان ضميرًا: put it in.",
+	"examples": [
+		{
+			"en": "Put in a second seal before the trial, not after it.",
+			"ok": true
+		},
+		{
+			"en": "They put in a bigger motor for the export order.",
+			"ok": true
+		},
+		{
+			"en": "We put in two extra bolts where the frame bends.",
+			"ok": true
+		},
+		{
+			"en": "Put in the seal a second before the trial.",
+			"ok": false,
+			"why_ar": "put in تحتاج مفعولًا واضحًا: put a second seal in"
+		},
+		{
+			"en": "We put the second seal in the trial.",
+			"ok": false,
+			"why_ar": "الصواب put in + الجزء، و before the trial للزمن"
+		}
+	]
+}];
+var B2U15_UNIT = {
+	"id": "B2U15",
+	"level": "B2",
+	"title_ar": "اختبار نموذج أولي",
+	"title_en": "Arrange prototype repairs",
+	"goal_ar": "ترتّب إصلاح نموذج أولي: تصف الجهاز وما أصابه، ومن يصلحه وبماذا طُلب منه، وتقرّر هل الإصلاح جيد بما يكفي للتصنيع.",
+	"vocab_ids": [
+		"B2U15-1",
+		"B2U15-2",
+		"B2U15-3",
+		"B2U15-4",
+		"B2U15-5",
+		"B2U15-6",
+		"B2U15-7",
+		"B2U15-8",
+		"B2U15-9",
+		"B2U15-10",
+		"B2U15-11",
+		"B2U15-12",
+		"B2U15-13",
+		"B2U15-14",
+		"B2U15-15",
+		"B2U15-16",
+		"B2U15-17",
+		"B2U15-18",
+		"B2U15-19",
+		"B2U15-20",
+		"B2U15-21",
+		"B2U15-22",
+		"B2U15-23",
+		"B2U15-24",
+		"B2U15-25",
+		"B2U15-26",
+		"B2U15-27",
+		"B2U15-28",
+		"B2U15-29",
+		"B2U15-30",
+		"B2U15-31",
+		"B2U15-32",
+		"B2U15-33",
+		"B2U15-34",
+		"B2U15-35",
+		"B2U15-36"
+	],
+	"sections": [
+		{
+			"id": "B2U15S1",
+			"title_ar": "النموذج الأول",
+			"vocab_ids": [
+				"B2U15-1",
+				"B2U15-2",
+				"B2U15-3",
+				"B2U15-4",
+				"B2U15-5",
+				"B2U15-6",
+				"B2U15-7"
+			]
+		},
+		{
+			"id": "B2U15S2",
+			"title_ar": "ما يفسد",
+			"vocab_ids": [
+				"B2U15-8",
+				"B2U15-9",
+				"B2U15-10",
+				"B2U15-11",
+				"B2U15-12",
+				"B2U15-13",
+				"B2U15-14"
+			]
+		},
+		{
+			"id": "B2U15S3",
+			"title_ar": "الأدوات والمواد",
+			"vocab_ids": [
+				"B2U15-15",
+				"B2U15-16",
+				"B2U15-17",
+				"B2U15-18",
+				"B2U15-19",
+				"B2U15-20",
+				"B2U15-21"
+			]
+		},
+		{
+			"id": "B2U15S4",
+			"title_ar": "ما يحرّكها",
+			"vocab_ids": [
+				"B2U15-22",
+				"B2U15-23",
+				"B2U15-24",
+				"B2U15-25",
+				"B2U15-26",
+				"B2U15-27"
+			]
+		},
+		{
+			"id": "B2U15S5",
+			"title_ar": "الإصلاح والترقية",
+			"vocab_ids": [
+				"B2U15-28",
+				"B2U15-29",
+				"B2U15-30",
+				"B2U15-31",
+				"B2U15-32",
+				"B2U15-33",
+				"B2U15-34",
+				"B2U15-35",
+				"B2U15-36"
+			]
+		}
+	]
+};
+// src/data/b2u15grammar.ts
+var B2U15_GRAMMAR = [{
+	"id": "B2G15",
+	"unit": "B2U15",
+	"level": "B2",
+	"order": 112,
+	"guide_before_practice": true,
+	"title_ar": "have/get + object + past participle",
+	"title_en": "have/get + object + past participle",
+	"rule_ar": "نستخدم have أو get مع المفعول والتصريف الثالث للفعل حين يقوم شخص آخر بالعمل لنا أو حين نطلب إنجازه. الفاعل هو من يطلب، والعمل يقع على المفعول، ولا نذكر من فعله إلا بـ by.",
+	"forms": [
+		{
+			"label": "have + مفعول + تصريف ثالث",
+			"example": "We had the seal replaced before the trial."
+		},
+		{
+			"label": "get + مفعول + تصريف ثالث",
+			"example": "I got the bracket tightened at the workshop."
+		},
+		{
+			"label": "مع التجميع كله",
+			"example": "They had the whole assembly rebuilt after the flaw."
+		}
+	],
+	"examples": [
+		"We had the seal replaced before the trial.",
+		"I got the bracket tightened at the workshop.",
+		"They had the whole assembly rebuilt after the flaw."
+	],
+	"example": "We had the seal replaced before the trial. / I got the bracket tightened at the workshop. / They had the whole assembly rebuilt after the flaw.",
+	"common_mistake_ar": "الخطأ|\nWe had replace the seal.\nالصواب|\nWe had the seal replaced.\n",
+	"words_used": [
+		"B2U15-1",
+		"B2U15-6",
+		"B2U15-9",
+		"B2U15-13",
+		"B2U15-32"
+	],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence means that somebody else replaced the seal for us?",
+		"options": [
+			"We had the seal replaced before the trial.",
+			"We had replaced the seal before the trial.",
+			"We had the seal replace before the trial.",
+			"We were had the seal replaced before the trial."
+		],
+		"answer": 0,
+		"why": "Have + object + past participle puts the work on someone else."
+	}, {
+		"kind": "choice",
+		"q": "I got the bracket tightened at the workshop. What does this mean?",
+		"options": [
+			"I tightened the bracket myself.",
+			"Somebody at the workshop tightened the bracket for me.",
+			"The bracket tightened the workshop.",
+			"The bracket was never tightened."
+		],
+		"answer": 1,
+		"why": "Get + object + past participle, with the doer left unstated."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u15dialogues.ts
+var B2U15_DIALOGUES = [
+	{
+		"id": "D138",
+		"title_ar": "النموذج",
+		"title_en": "The prototype",
+		"scene_ar": "الورشة، الطاولة الثالثة، وقائمة معايير المشتري مفتوحة بجانبها.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "This is the third model, and it is the one we are taking to the trial.",
+				"ar": "هذا الطراز الثالث، وهو الذي نأخذه إلى التجربة."
+			},
+			{
+				"who": "B",
+				"en": "The assembly is lighter than the second, and the seal is worse.",
+				"ar": "التجميع أخف من الثاني، والحشوة أسوأ."
+			},
+			{
+				"who": "A",
+				"en": "Worse how?",
+				"ar": "أسوأ كيف؟"
+			},
+			{
+				"who": "B",
+				"en": "It comes off when the box is full. The weight pulls the lid.",
+				"ar": "تنفصل حين يمتلئ الصندوق. الوزن يشدّ الغطاء."
+			},
+			{
+				"who": "A",
+				"en": "Then the lid is a design problem, not a glue problem.",
+				"ar": "إذن الغطاء مشكلة تصميم، لا مشكلة صمغ."
+			},
+			{
+				"who": "B",
+				"en": "The standard says the lid must hold with the box full.",
+				"ar": "المعيار يقول إن الغطاء يجب أن يصمد والصندوق ممتلئ."
+			},
+			{
+				"who": "A",
+				"en": "How many units failed the trial?",
+				"ar": "كم جهازًا فشل في التجربة؟"
+			},
+			{
+				"who": "B",
+				"en": "Two faulty units and one with a bend in the frame.",
+				"ar": "جهازان معيبان وواحد فيه انحناء في الإطار."
+			},
+			{
+				"who": "A",
+				"en": "Is the bend from the drop or from the cast?",
+				"ar": "الانحناء من السقوط أم من الصبّ؟"
+			},
+			{
+				"who": "B",
+				"en": "From the cast. It is thin at that corner.",
+				"ar": "من الصبّ. إنه رقيق عند تلك الزاوية."
+			},
+			{
+				"who": "A",
+				"en": "Then we modify the mould, and we do not touch anything else.",
+				"ar": "إذن نعدّل القالب، ولا نمسّ أي شيء آخر."
+			},
+			{
+				"who": "B",
+				"en": "That is a week, and the trial is on Thursday.",
+				"ar": "هذا أسبوع، والتجربة الخميس."
+			},
+			{
+				"who": "A",
+				"en": "Then we have the corner reinforced by hand for Thursday.",
+				"ar": "إذن نجعل الزاوية تُقوّى يدويًا للخميس."
+			},
+			{
+				"who": "B",
+				"en": "Who does it?",
+				"ar": "من يفعلها؟"
+			},
+			{
+				"who": "A",
+				"en": "The workshop on the corner, and I will watch them do it.",
+				"ar": "الورشة التي عند الناصية، وسأراقبهم وهم يفعلونها."
+			},
+			{
+				"who": "B",
+				"en": "And the seal?",
+				"ar": "والحشوة؟"
+			},
+			{
+				"who": "A",
+				"en": "Build in a second seal on the next model. For this one, put in a rubber strip.",
+				"ar": "ادمج حشوة ثانية في الطراز القادم. ولهذا، ضع شريط مطاط."
+			},
+			{
+				"who": "B",
+				"en": "A rubber strip is not in the manual.",
+				"ar": "شريط المطاط ليس في دليل الاستخدام."
+			},
+			{
+				"who": "A",
+				"en": "The manual is four pages and page three is wrong. Write the strip in.",
+				"ar": "الدليل أربع صفحات والصفحة الثالثة خطأ. اكتب الشريط فيه."
+			},
+			{
+				"who": "B",
+				"en": "Then Thursday we test the box full, and nothing else.",
+				"ar": "إذن الخميس نختبر الصندوق ممتلئًا، ولا شيء آخر."
+			}
+		]
+	},
+	{
+		"id": "D139",
+		"title_ar": "الحالة",
+		"title_en": "The condition",
+		"scene_ar": "صباح الخميس، الصندوق ممتلئ على الطاولة، ومفتّش المشتري بلوح وقلم ولا عجلة عنده.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "C",
+				"en": "Show me the unit that failed on Tuesday.",
+				"ar": "أرِني الجهاز الذي فشل الثلاثاء."
+			},
+			{
+				"who": "A",
+				"en": "This one. The frame has a bend at the corner.",
+				"ar": "هذا. الإطار فيه انحناء عند الزاوية."
+			},
+			{
+				"who": "C",
+				"en": "And this is the reinforced corner?",
+				"ar": "وهذه هي الزاوية المقوّاة؟"
+			},
+			{
+				"who": "A",
+				"en": "It is. We had it done by hand at the workshop.",
+				"ar": "نعم. جعلناها تُعمل يدويًا في الورشة."
+			},
+			{
+				"who": "C",
+				"en": "Show me the seal with the box full.",
+				"ar": "أرِني الحشوة والصندوق ممتلئ."
+			},
+			{
+				"who": "A",
+				"en": "The box is full now. Watch the lid.",
+				"ar": "الصندوق ممتلئ الآن. راقب الغطاء."
+			},
+			{
+				"who": "C",
+				"en": "It holds. What did you put in?",
+				"ar": "إنه يصمد. ماذا وضعت؟"
+			},
+			{
+				"who": "A",
+				"en": "A rubber strip under the lid, and two extra bolts.",
+				"ar": "شريط مطاط تحت الغطاء، ومسمارا تثبيت إضافيان."
+			},
+			{
+				"who": "C",
+				"en": "That is not in the design.",
+				"ar": "هذا ليس في التصميم."
+			},
+			{
+				"who": "A",
+				"en": "It is not. It is a repair for Thursday, and the next model builds it in.",
+				"ar": "ليس كذلك. إنه إصلاح للخميس، والطراز القادم يدمجه في التصميم."
+			},
+			{
+				"who": "C",
+				"en": "Then write it in the manual before the next unit goes out.",
+				"ar": "إذن اكتبه في دليل الاستخدام قبل خروج الجهاز القادم."
+			},
+			{
+				"who": "A",
+				"en": "I will. Page three is being rewritten anyway.",
+				"ar": "سأفعل. الصفحة الثالثة تُعاد كتابتها على أي حال."
+			},
+			{
+				"who": "C",
+				"en": "Now the second fault. The motor turns at half speed.",
+				"ar": "والآن العيب الثاني. الموتور يدور بنصف السرعة."
+			},
+			{
+				"who": "A",
+				"en": "That is the gear, not the motor. One gear is plastic.",
+				"ar": "هذا الترس، لا الموتور. ترس واحد بلاستيكي."
+			},
+			{
+				"who": "C",
+				"en": "And you changed it?",
+				"ar": "وغيّرته؟"
+			},
+			{
+				"who": "A",
+				"en": "We had it cast in steel, and the speed is right now.",
+				"ar": "جعلناه يُصبّ من الصلب، والسرعة صحيحة الآن."
+			},
+			{
+				"who": "C",
+				"en": "Steel costs more.",
+				"ar": "الصلب يكلّف أكثر."
+			},
+			{
+				"who": "A",
+				"en": "Steel costs twice and holds four times. That is in the trial notes.",
+				"ar": "الصلب يكلّف الضعف ويصمد أربعة أضعاف. هذا في ملاحظات التجربة."
+			},
+			{
+				"who": "C",
+				"en": "And the noise at the start?",
+				"ar": "والإزعاج في البداية؟"
+			},
+			{
+				"who": "A",
+				"en": "The filter. It was never changed, and the pump was working against dirt.",
+				"ar": "الفلتر. لم يُغيَّر أبدًا، والمضخّة كانت تعمل ضد الأوساخ."
+			},
+			{
+				"who": "C",
+				"en": "Then the condition is acceptable, with the manual corrected.",
+				"ar": "إذن الحالة مقبولة، مع تصحيح دليل الاستخدام."
+			}
+		]
+	},
+	{
+		"id": "D140",
+		"title_ar": "الإصلاح",
+		"title_en": "The repair",
+		"scene_ar": "الجمعة، الورشة، والسؤال ليس هل الإصلاح يعمل بل هل يمكن تكراره.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "The repair works. The question is whether we can pull off the same thing on forty units.",
+				"ar": "الإصلاح يعمل. السؤال هل نستطيع أن ننجح في الشيء نفسه على أربعين جهازًا."
+			},
+			{
+				"who": "A",
+				"en": "By hand, no. In the mould, yes.",
+				"ar": "باليد، لا. في القالب، نعم."
+			},
+			{
+				"who": "B",
+				"en": "Then the mould is the repair.",
+				"ar": "إذن القالب هو الإصلاح."
+			},
+			{
+				"who": "A",
+				"en": "The mould takes a week and costs what the first order pays.",
+				"ar": "القالب يأخذ أسبوعًا ويكلّف ما تدفعه أول طلبية."
+			},
+			{
+				"who": "B",
+				"en": "And the rubber strip?",
+				"ar": "وشريط المطاط؟"
+			},
+			{
+				"who": "A",
+				"en": "That is cheap and it holds up. The strip stays in the design.",
+				"ar": "هذا رخيص ويصمد. الشريط يبقى في التصميم."
+			},
+			{
+				"who": "B",
+				"en": "How many units did we modify by hand?",
+				"ar": "كم جهازًا عدّلناه باليد؟"
+			},
+			{
+				"who": "A",
+				"en": "Six. Four for the buyer and two we keep.",
+				"ar": "ستة. أربعة للمشتري واثنان نبقيهما."
+			},
+			{
+				"who": "B",
+				"en": "Then the other thirty-four come off the line next month.",
+				"ar": "إذن الأربعة والثلاثون الأخرى تخرج من الخط الشهر القادم."
+			},
+			{
+				"who": "A",
+				"en": "With the new mould and the second seal built in.",
+				"ar": "بالقالب الجديد والحشوة الثانية مدموجة."
+			},
+			{
+				"who": "B",
+				"en": "What about the gear?",
+				"ar": "وماذا عن الترس؟"
+			},
+			{
+				"who": "A",
+				"en": "Steel in every unit, and the price goes up three pounds.",
+				"ar": "صلب في كل جهاز، ويرتفع السعر ثلاثة جنيهات."
+			},
+			{
+				"who": "B",
+				"en": "Three pounds on forty units is a hundred and twenty.",
+				"ar": "ثلاثة جنيهات على أربعين جهازًا مئة وعشرون."
+			},
+			{
+				"who": "A",
+				"en": "And a returned unit costs us eighty. Two returns and we lose.",
+				"ar": "والجهاز المرتجع يكلّفنا ثمانين. مرتجعان ونخسر."
+			},
+			{
+				"who": "B",
+				"en": "Then steel, and I will write it in the price.",
+				"ar": "إذن الصلب، وأنا سأكتبه في السعر."
+			},
+			{
+				"who": "A",
+				"en": "The buyer will ask why.",
+				"ar": "المشتري سيسأل لماذا."
+			},
+			{
+				"who": "B",
+				"en": "Because a plastic gear strips in the heat, and we have the photographs.",
+				"ar": "لأن الترس البلاستيكي يتآكل في الحرّ، وعندنا الصور."
+			},
+			{
+				"who": "A",
+				"en": "And the cable? The short one?",
+				"ar": "والكابل؟ القصير؟"
+			},
+			{
+				"who": "B",
+				"en": "The cable is our bench, not the design. Leave it.",
+				"ar": "الكابل طاولتنا، لا التصميم. اتركه."
+			},
+			{
+				"who": "A",
+				"en": "Then the trial notes need one more page.",
+				"ar": "إذن ملاحظات التجربة تحتاج صفحة أخرى."
+			},
+			{
+				"who": "B",
+				"en": "Write it tonight, and I will take the whole file to the buyer on Monday.",
+				"ar": "اكتبها الليلة، وأنا آخذ الملف كله إلى المشتري الاثنين."
+			},
+			{
+				"who": "A",
+				"en": "Monday. And then we build the second model properly.",
+				"ar": "الاثنين. وبعدها نبني الطراز الثاني كما يجب."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u15.ts
+var B2U15_AR = {
+	"B2U15-1": "تجميع",
+	"B2U15-2": "مكوّن",
+	"B2U15-3": "طراز",
+	"B2U15-4": "يصمّم",
+	"B2U15-5": "جهاز",
+	"B2U15-6": "تجربة",
+	"B2U15-7": "معيار",
+	"B2U15-8": "معيب",
+	"B2U15-9": "عيب في التصميم",
+	"B2U15-10": "ضرر",
+	"B2U15-11": "انحناء",
+	"B2U15-12": "ليّ",
+	"B2U15-13": "حشوة عازلة",
+	"B2U15-14": "يشدّ",
+	"B2U15-15": "مسمار تثبيت",
+	"B2U15-16": "يثبّت ببرغي",
+	"B2U15-17": "مطرقة",
+	"B2U15-18": "يصبّ",
+	"B2U15-19": "بلاستيك",
+	"B2U15-20": "صلب",
+	"B2U15-21": "مطاط",
+	"B2U15-22": "محرّك",
+	"B2U15-23": "موتور",
+	"B2U15-24": "ترس",
+	"B2U15-25": "كابل",
+	"B2U15-26": "سلك",
+	"B2U15-27": "مضخّة",
+	"B2U15-28": "يعدّل",
+	"B2U15-29": "يرقّي",
+	"B2U15-30": "دليل الاستخدام",
+	"B2U15-31": "تعليمات",
+	"B2U15-32": "حامل",
+	"B2U15-33": "فلتر",
+	"B2U15-34": "يدمج في التصميم",
+	"B2U15-35": "يصمد",
+	"B2U15-36": "ينجح في أمر صعب"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -52077,7 +53101,8 @@ var UNITS = [
 	B2U11,
 	B2U12,
 	B2U13,
-	B2U14
+	B2U14,
+	B2U15
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -52107,7 +53132,8 @@ var AR_FILES = {
 	B2U11: B2U11_AR,
 	B2U12: B2U12_AR,
 	B2U13: B2U13_AR,
-	B2U14: B2U14_AR
+	B2U14: B2U14_AR,
+	B2U15: B2U15_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -52148,7 +53174,8 @@ var D = {
 		B2U11_UNIT,
 		B2U12_UNIT,
 		B2U13_UNIT,
-		B2U14_UNIT
+		B2U14_UNIT,
+		B2U15_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -52182,7 +53209,8 @@ var D = {
 		...B2U11_GRAMMAR,
 		...B2U12_GRAMMAR,
 		...B2U13_GRAMMAR,
-		...B2U14_GRAMMAR
+		...B2U14_GRAMMAR,
+		...B2U15_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -52216,7 +53244,8 @@ var D = {
 		...B2U11_DIALOGUES,
 		...B2U12_DIALOGUES,
 		...B2U13_DIALOGUES,
-		...B2U14_DIALOGUES
+		...B2U14_DIALOGUES,
+		...B2U15_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -52250,7 +53279,8 @@ var D = {
 		...B2U11_PATTERNS,
 		...B2U12_PATTERNS,
 		...B2U13_PATTERNS,
-		...B2U14_PATTERNS
+		...B2U14_PATTERNS,
+		...B2U15_PATTERNS
 	]
 };
 // src/ar.ts
@@ -57228,6 +58258,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"I will order one, and the second when the first sells out.\""
 		}
+	],
+	D138: [
+		{
+			q: "In Listening 1, why does the lid come off?",
+			options: [
+				"The weight of the full box pulls it.",
+				"The glue is old.",
+				"The bolts are too long.",
+				"The rubber strip is missing."
+			],
+			answer: 0,
+			why: "\"It comes off when the box is full. The weight pulls the lid.\""
+		},
+		{
+			q: "Where does the bend in the frame come from?",
+			options: [
+				"From the cast, where it is thin.",
+				"From the drop in the van.",
+				"From the drill.",
+				"From the buyer's inspection."
+			],
+			answer: 0,
+			why: "\"From the cast. It is thin at that corner.\""
+		},
+		{
+			q: "What does Karim decide to do before Thursday?",
+			options: [
+				"Have the corner reinforced by hand.",
+				"Change the whole mould.",
+				"Cancel the trial.",
+				"Build a new model."
+			],
+			answer: 0,
+			why: "\"Then we have the corner reinforced by hand for Thursday.\""
+		}
+	],
+	D139: [
+		{
+			q: "In Listening 2, what does the inspector require before the next unit goes out?",
+			options: [
+				"The manual corrected.",
+				"A new motor.",
+				"A longer cable.",
+				"A second trial in the lab."
+			],
+			answer: 0,
+			why: "\"Then write it in the manual before the next unit goes out.\""
+		},
+		{
+			q: "What was the second fault, according to Karim?",
+			options: [
+				"The gear, not the motor.",
+				"The motor, not the gear.",
+				"The cable.",
+				"The filter."
+			],
+			answer: 0,
+			why: "\"That is the gear, not the motor. One gear is plastic.\""
+		},
+		{
+			q: "What was the cause of the noise at the start?",
+			options: [
+				"The filter was never changed.",
+				"The motor was too small.",
+				"The cable was loose.",
+				"The seal was missing."
+			],
+			answer: 0,
+			why: "\"The filter. It was never changed, and the pump was working against dirt.\""
+		}
+	],
+	D140: [
+		{
+			q: "In Listening 3, why does Dalia accept the steel gear?",
+			options: [
+				"A returned unit costs more than the gear does.",
+				"The buyer asked for steel.",
+				"Steel is lighter.",
+				"The plastic gear is out of stock."
+			],
+			answer: 0,
+			why: "\"And a returned unit costs us eighty. Two returns and we lose.\""
+		},
+		{
+			q: "How many units did they modify by hand?",
+			options: [
+				"Six.",
+				"Four.",
+				"Thirty-four.",
+				"Forty."
+			],
+			answer: 0,
+			why: "\"Six. Four for the buyer and two we keep.\""
+		},
+		{
+			q: "What does Dalia decide about the short cable?",
+			options: [
+				"It belongs to their bench, not the design, so it stays.",
+				"It must be replaced in every unit.",
+				"It goes into the new mould.",
+				"It should be written into the manual."
+			],
+			answer: 0,
+			why: "\"The cable is our bench, not the design. Leave it.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -57694,6 +58829,18 @@ var LISTEN_ROLES = {
 		a: "هالة",
 		b: "باسم"
 	},
+	D138: {
+		a: "كريم",
+		b: "داليا"
+	},
+	D139: {
+		a: "كريم",
+		c: "المفتش"
+	},
+	D140: {
+		a: "كريم",
+		b: "داليا"
+	},
 	D123: {
 		a: "سلمى",
 		b: "يوسف"
@@ -57837,6 +58984,9 @@ var DLG_AUDIO = {
 	D135: "/assets/D135-BtGGV4w3.mp3",
 	D136: "/assets/D136-bGLtSrKc.mp3",
 	D137: "/assets/D137-CYMwtFYb.mp3",
+	D138: "/assets/D138-_5UBYwez.mp3",
+	D139: "/assets/D139-CITLFAwj.mp3",
+	D140: "/assets/D140-CujBlfXK.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
 	D124: "/assets/D124-CKgzDM4i.mp3",
 	D125: "/assets/D125-BF7l3EUB.mp3",
@@ -60567,6 +61717,181 @@ var B2U14_EXAM = [
 		"audioId": "D137"
 	}
 ];
+// src/data/b2u15exam.ts
+var B2U15_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "One ___ failed, and it is the cheapest one in the box.",
+		"options": [
+			"component",
+			"standard",
+			"trial",
+			"bracket"
+		],
+		"answer": 0,
+		"why": "A component is one part of a larger device, and it failed."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is in the design, so every unit has it.",
+		"options": [
+			"bolt",
+			"flaw",
+			"cable",
+			"seal"
+		],
+		"answer": 1,
+		"why": "A flaw is a fault in the design itself, so every unit carries it."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "A small ___ in the bracket makes the lid stick.",
+		"options": [
+			"pump",
+			"gear",
+			"twist",
+			"filter"
+		],
+		"answer": 2,
+		"why": "A twist is a turn that should not be there, and it makes the lid stick."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ the bolts by hand, not with the drill.",
+		"options": [
+			"Tighten",
+			"Modify",
+			"Cast",
+			"Upgrade"
+		],
+		"answer": 0,
+		"why": "Tighten means turn until firm, and here it is done by hand."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is fine in the lab and useless in the heat.",
+		"options": [
+			"seal",
+			"engine",
+			"motor",
+			"hammer"
+		],
+		"answer": 0,
+		"why": "The seal is the part that stops air or water, and the heat defeats it."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is four pages, and page three is wrong.",
+		"options": [
+			"manual",
+			"instruction",
+			"standard",
+			"model"
+		],
+		"answer": 0,
+		"why": "The manual is the book that explains the device, and page three is wrong."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence means that somebody else replaced the seal for us?",
+		"options": [
+			"We had the seal replaced before the trial.",
+			"We had replaced the seal before the trial.",
+			"We had the seal replace before the trial.",
+			"We were had the seal replaced before the trial."
+		],
+		"answer": 0,
+		"why": "Have + object + past participle puts the work on someone else."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“I got the bracket tightened at the workshop.” What does this mean?",
+		"options": [
+			"I tightened the bracket myself.",
+			"Somebody at the workshop tightened the bracket for me.",
+			"The bracket tightened the workshop.",
+			"The bracket was never tightened."
+		],
+		"answer": 1,
+		"why": "Get + object + past participle, with the doer left unstated."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "The lid separates from the box when it is full. What do you say?",
+		"options": [
+			"The lid comes off when the box is full.",
+			"We come off the lid when the box is full.",
+			"The lid was come off when the box is full.",
+			"We come the lid off when the box is full."
+		],
+		"answer": 0,
+		"why": "Come off takes no object: the lid comes off."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **put in** correctly?",
+		"options": [
+			"Put in the seal a second before the trial.",
+			"Put in a second seal before the trial.",
+			"We put the second seal in the trial.",
+			"The second seal was put in the trial."
+		],
+		"answer": 1,
+		"why": "Put in takes the part as its object: put in a second seal."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why does the lid come off?",
+		"options": [
+			"The glue is old.",
+			"The weight of the full box pulls it.",
+			"The bolts are too long.",
+			"The rubber strip is missing."
+		],
+		"answer": 1,
+		"why": "\"It comes off when the box is full. The weight pulls the lid.\"",
+		"audioId": "D138"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does the inspector require before the next unit goes out?",
+		"options": [
+			"A new motor.",
+			"A longer cable.",
+			"The manual corrected.",
+			"A second trial in the lab."
+		],
+		"answer": 2,
+		"why": "\"Then write it in the manual before the next unit goes out.\"",
+		"audioId": "D139"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, why does Dalia accept the steel gear?",
+		"options": [
+			"A returned unit costs more than the gear does.",
+			"The buyer asked for steel.",
+			"Steel is lighter.",
+			"The plastic gear is out of stock."
+		],
+		"answer": 0,
+		"why": "\"And a returned unit costs us eighty. Two returns and we lose.\"",
+		"audioId": "D140"
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -60608,7 +61933,8 @@ var UNIT_DIALOGUE = {
 	B2U11: "D126",
 	B2U12: "D129",
 	B2U13: "D132",
-	B2U14: "D135"
+	B2U14: "D135",
+	B2U15: "D138"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -60827,6 +62153,11 @@ var UNIT_TEXTS = {
 		"D135",
 		"D136",
 		"D137"
+	],
+	B2U15: [
+		"D138",
+		"D139",
+		"D140"
 	]
 };
 // src/UnitExam.tsx
@@ -60866,6 +62197,15 @@ function pickWordItems(pool, metWords, askedIds, need) {
 	return out;
 }
 function buildItems(unitId) {
+	if (unitId === "B2U15") return B2U15_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
 	if (unitId === "B2U14") return B2U14_EXAM.map((item) => {
 		const options = shuffle(item.options);
 		return {

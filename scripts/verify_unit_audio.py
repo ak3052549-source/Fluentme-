@@ -207,6 +207,10 @@ def _numbers(text):
     # A percent sign is notation: the line says "five per cent" and the transcript
     # writes "5%". Expanded before the digits are spelled, so the two agree.
     text = re.sub(r'\s*%', ' per cent', text)
+    # "a hundred and twenty" and "one hundred and twenty" are the same number in
+    # two spellings, and the transcript picks either. Both sides are normalised
+    # to the same one, so this is a rule and not an allowance.
+    text = re.sub(r'\ba hundred\b', 'one hundred', text)
     text = re.sub(r'\b(\d+)(st|nd|rd|th)\b', lambda m: _ordinal(int(m.group(1))), text)
     text = re.sub(r'(?<=\d),(?=\d{3}\b)', '', text)
     return re.sub(r'\d+', lambda m: _words(int(m.group(0))), text)
@@ -296,8 +300,10 @@ def phon_close(expected_text, heard_text):
     """
     # Punctuation is stripped from both sides first: it is notation, and a comma
     # the recogniser inserted is not a word the clip got wrong.
-    a = phon_words(_punct(expected_text))
-    b = phon_words(_punct(heard_text))
+    # Both sides go through the same normaliser: the card is never rewritten, and
+    # a number the transcript spells the other way is not the clip getting it wrong.
+    a = phon_words(_punct(_numbers(expected_text)))
+    b = phon_words(_punct(_numbers(heard_text)))
     if a == b:
         return True, None
     # The recogniser writes "infer" as "in fur" and "a cross" as "across". The
