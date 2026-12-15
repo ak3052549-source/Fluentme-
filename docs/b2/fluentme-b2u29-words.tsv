@@ -1,0 +1,33 @@
+n	headword	pos	cefrj_level	status	note
+1	injury	noun	B1	selected	damage to the body, from an accident or overuse
+2	injure	verb	A2	selected	to do that damage to yourself or someone
+3	wound	noun	B2	selected	the cut or the hole, rather than the strain
+4	bruise	noun	B2	selected	the mark where blood has come up under the skin
+5	strain	noun	B2	selected	the injury you get by asking too much of a muscle
+6	bandage	noun	B1	selected	the cloth that holds the joint still
+7	specialist	noun	B1	selected	the doctor who does only this kind of injury
+8	recovery	noun	B1	selected	the weeks between the injury and the old life
+9	heal	verb	B1	selected	for the body to close the damage by itself
+10	stretch	verb	B1	selected	to take the muscle to its end and hold it there
+11	strengthen	verb	B1	selected	to make the muscle able to do more than before
+12	mobility	noun	B2	selected	how far the joint goes, measured in degrees
+13	gradual	adjective	B2	selected	slow in steps, with nothing skipped
+14	gradually	adverb	A2	selected	in those steps, one at a time
+15	therapy	noun	B2	selected	the sessions that do the work the rest cannot
+16	massage	noun	B2	selected	hands on the muscle, to move what has stopped
+17	limp	verb	B1	selected	to walk badly because one leg will not take the weight
+18	discourage	verb	B1	selected	to take the will out of someone, usually by accident
+19	motivated	adjective	B2	selected	wanting to do the work even when it is boring
+20	motivation	noun	B1	selected	the reason you keep doing it on the bad days
+21	surgery	noun	B1	selected	the operation, and the room it happens in
+22	tenderness	noun	B2	selected	the pain when the place is pressed, and how far it has healed
+23	inflammation	noun	B2	selected	the heat and the swelling that say it is not healed
+24	stiff	adjective	B2	selected	unable to move freely, usually in the morning
+25	sore	adjective	B1	selected	painful when touched, without being serious
+26	weakness	noun	B1	selected	the strength that has not come back yet
+27	joint	noun	B2	selected	the place where two bones meet and move
+28	muscle	noun	B1	selected	the part that does the work and then complains
+29	wrist	noun	B1	selected	the joint between the hand and the arm
+30	elbow	noun	B1	selected	the joint in the middle of the arm
+31	ankle	noun	A2	selected	the joint above the foot, and the one most often turned
+32	ache	noun	B2	selected	the pain that stays and does not shout

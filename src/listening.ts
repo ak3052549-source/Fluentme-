@@ -1582,6 +1582,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
         { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
     ],
+    D180: [
+        { q: "In Listening 1, what does Salma say the swelling is not?", options: ["The measure.", "The bruise.", "The strain.", "The tear."], answer: 0, why: "\"The swelling is not the measure.\"" },
+        { q: "In Listening 1, how long is Rami kept off running?", options: ["Two weeks.", "Four weeks.", "Six weeks.", "Three months."], answer: 2, why: "\"You cannot run on it... That is the six weeks.\"" },
+        { q: "In Listening 1, why does Salma say Rami came to her?", options: ["Because he did not believe his own doctor.", "Because the clinic was nearer.", "Because his doctor was away.", "Because the scan was free."], answer: 0, why: "\"You came here because you did not believe him.\"" },
+    ],
+    D181: [
+        { q: "In Listening 2, what does Tarek say a setback is?", options: ["A morning limp.", "The mobility going backwards.", "Pain after therapy.", "A missed day."], answer: 1, why: "\"A setback is when the mobility goes backwards.\"" },
+        { q: "In Listening 2, how does Tarek tell sore from damaged?", options: ["Sore arrives the next day and leaves in two; damaged arrives at once and stays.", "Sore stays for a week; damaged leaves in a day.", "Sore is in the joint; damaged is in the muscle.", "Sore comes with a bruise; damaged does not."], answer: 0, why: "\"Sore arrives the next day and leaves in two. Damaged arrives at once and stays.\"" },
+        { q: "In Listening 2, what does Tarek say motivation is?", options: ["A feeling.", "A plan.", "A reward.", "A session."], answer: 1, why: "\"Motivation is a plan. Write the six weeks on the wall and tick the days.\"" },
+    ],
+    D182: [
+        { q: "In Listening 3, why does Hana not want to hear the word normal?", options: ["Because normal means the exercises have stopped.", "Because normal is too optimistic.", "Because the clinic cannot promise it.", "Because she prefers almost."], answer: 0, why: "\"Because normal means you have stopped doing the exercises.\"" },
+        { q: "In Listening 3, how far had Mariam run in week six?", options: ["Two kilometres.", "Three kilometres.", "Four kilometres.", "Five kilometres."], answer: 2, why: "\"Four kilometres.\" and Hana calls it two too far." },
+        { q: "In Listening 3, what is Mariam discharged from?", options: ["The clinic, not the exercises.", "The exercises, not the clinic.", "Both the clinic and the exercises.", "Neither."], answer: 0, why: "\"You are discharged from the clinic, not from the exercises.\"" },
+    ],
     D177: [
         { q: "In Listening 1, why does the label call the piece the bridge?", options: ["Because the last curator wrote it and nobody defended a rewrite.", "Because the piece is the whole bridge.", "Because the city ordered the label.", "Because the stone dates back to the bridge."], answer: 0, why: "\"The last curator wrote it and nobody has defended a rewrite.\"" },
         { q: "In Listening 1, what did the museum lose when it cleaned the piece?", options: ["The carving.", "The line where the water ran.", "The inscription.", "The frame."], answer: 1, why: "\"The dust shows where the water ran. We cleaned it once, and lost the line.\"" },
@@ -1802,6 +1817,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D177: { a: 'مريم', b: 'سلمى' },
     D178: { a: 'رامي', b: 'طارق' },
     D179: { a: 'نادية', b: 'هناء' },
+    D180: { a: 'رامي', b: 'سلمى' },
+    D181: { a: 'نادية', b: 'طارق' },
+    D182: { a: 'مريم', b: 'هناء' },
     D169: { a: 'رامي', b: 'سلمى' },
     D170: { a: 'رامي', b: 'الموظّفة' },
     D123: { a: 'سلمى', b: 'يوسف' },

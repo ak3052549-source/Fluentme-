@@ -38225,6 +38225,978 @@ var B2U28_AR = {
 	"B2U28-34": "يعيد",
 	"B2U28-35": "يتوفى"
 };
+// src/data/b2u29.ts
+var B2U29 = [
+	{
+		"id": "B2U29-1",
+		"unit": "B2U29",
+		"en": "injury",
+		"pos": "اسم",
+		"sense": "damage to the body, from an accident or overuse",
+		"ex_en": "The injury is small and the recovery is long, which is the unfair part",
+		"ex_ar": "الإصابة صغيرة والتعافي طويل، وهذا هو الظلم.",
+		"section": "B2U29S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-2",
+		"unit": "B2U29",
+		"en": "injure",
+		"pos": "فعل",
+		"sense": "to do that damage to yourself or someone",
+		"ex_en": "He injured the same knee twice and blamed the second one on the first",
+		"ex_ar": "أُصيبت الركبة نفسها مرتين، وألقى اللوم في الثانية على الأولى.",
+		"section": "B2U29S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-3",
+		"unit": "B2U29",
+		"en": "wound",
+		"pos": "اسم",
+		"sense": "the cut or the hole, rather than the strain",
+		"ex_en": "The wound closed in a week and the leg was useless for a month",
+		"ex_ar": "أُغلق الجرح في أسبوع وبقيت الساق عديمة النفع شهرًا.",
+		"section": "B2U29S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-4",
+		"unit": "B2U29",
+		"en": "bruise",
+		"pos": "اسم",
+		"sense": "the mark where blood has come up under the skin",
+		"ex_en": "The bruise was the only proof that anything had happened",
+		"ex_ar": "الكدمة كانت الدليل الوحيد على أن شيئًا حدث.",
+		"section": "B2U29S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-5",
+		"unit": "B2U29",
+		"en": "strain",
+		"pos": "اسم",
+		"sense": "the injury you get by asking too much of a muscle",
+		"ex_en": "A strain is what you get when you do the right exercise one week too early",
+		"ex_ar": "الشدّ العضلي ما تصيبه حين تؤدي التمرين الصحيح قبل أسبوع.",
+		"section": "B2U29S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-6",
+		"unit": "B2U29",
+		"en": "bandage",
+		"pos": "اسم",
+		"sense": "the cloth that holds the joint still",
+		"ex_en": "The bandage does the work the muscle is not allowed to do",
+		"ex_ar": "الرباط يقوم بالعمل الذي لا يُسمح للعضلة به.",
+		"section": "B2U29S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-7",
+		"unit": "B2U29",
+		"en": "specialist",
+		"pos": "اسم",
+		"sense": "the doctor who does only this kind of injury",
+		"ex_en": "The specialist looked at the scan for a minute and asked about the stairs",
+		"ex_ar": "نظر المختص في الصورة دقيقة وسأل عن السلّم.",
+		"section": "B2U29S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-8",
+		"unit": "B2U29",
+		"en": "recovery",
+		"pos": "اسم",
+		"sense": "the weeks between the injury and the old life",
+		"ex_en": "Recovery is not a rest; it is a job with hours",
+		"ex_ar": "التعافي ليس راحة؛ إنه عمل له ساعات.",
+		"section": "B2U29S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-9",
+		"unit": "B2U29",
+		"en": "heal",
+		"pos": "فعل",
+		"sense": "for the body to close the damage by itself",
+		"ex_en": "The bone heals in six weeks whether you are patient or not",
+		"ex_ar": "العظم يشفى في ستة أسابيع سواء كنت صبورًا أم لا.",
+		"section": "B2U29S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-10",
+		"unit": "B2U29",
+		"en": "stretch",
+		"pos": "فعل",
+		"sense": "to take the muscle to its end and hold it there",
+		"ex_en": "Stretch it until it pulls, and stop before it hurts",
+		"ex_ar": "امدد العضلة حتى تشدّ، وتوقّف قبل أن تؤلم.",
+		"section": "B2U29S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-11",
+		"unit": "B2U29",
+		"en": "strengthen",
+		"pos": "فعل",
+		"sense": "to make the muscle able to do more than before",
+		"ex_en": "We strengthen the ankle before we let you run on it",
+		"ex_ar": "نقوّي الكاحل قبل أن ندعك تجري عليه.",
+		"section": "B2U29S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-12",
+		"unit": "B2U29",
+		"en": "mobility",
+		"pos": "اسم",
+		"sense": "how far the joint goes, measured in degrees",
+		"ex_en": "Mobility came back first, and the strength took another month",
+		"ex_ar": "عاد مدى الحركة أولًا، وأخذت القوة شهرًا آخر.",
+		"section": "B2U29S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-13",
+		"unit": "B2U29",
+		"en": "gradual",
+		"pos": "صفة",
+		"sense": "slow in steps, with nothing skipped",
+		"ex_en": "The return is gradual: walk, then walk faster, then run",
+		"ex_ar": "العودة تدريجية: مشي، ثم مشي أسرع، ثم جري.",
+		"section": "B2U29S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-14",
+		"unit": "B2U29",
+		"en": "gradually",
+		"pos": "ظرف",
+		"sense": "in those steps, one at a time",
+		"ex_en": "Gradually the stairs stopped being an event",
+		"ex_ar": "تدريجيًا توقّف السلّم عن أن يكون حدثًا.",
+		"section": "B2U29S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-15",
+		"unit": "B2U29",
+		"en": "therapy",
+		"pos": "اسم",
+		"sense": "the sessions that do the work the rest cannot",
+		"ex_en": "Therapy is twice a week and the rest of the week is homework",
+		"ex_ar": "العلاج التأهيلي مرتين في الأسبوع وبقية الأسبوع واجب منزلي.",
+		"section": "B2U29S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-16",
+		"unit": "B2U29",
+		"en": "massage",
+		"pos": "اسم",
+		"sense": "hands on the muscle, to move what has stopped",
+		"ex_en": "The massage is not a treat; it is the part that hurts most",
+		"ex_ar": "التدليك ليس ترفًا؛ إنه الجزء الأكثر إيلامًا.",
+		"section": "B2U29S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-17",
+		"unit": "B2U29",
+		"en": "limp",
+		"pos": "فعل",
+		"sense": "to walk badly because one leg will not take the weight",
+		"ex_en": "He limped for three weeks and then forgot he had",
+		"ex_ar": "عرج ثلاثة أسابيع ثم نسي أنه كان يعرج.",
+		"section": "B2U29S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-18",
+		"unit": "B2U29",
+		"en": "discourage",
+		"pos": "فعل",
+		"sense": "to take the will out of someone, usually by accident",
+		"ex_en": "The first week discourages everybody, and nobody warns them",
+		"ex_ar": "الأسبوع الأول يثبّط الجميع، ولا أحد يحذّرهم.",
+		"section": "B2U29S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-19",
+		"unit": "B2U29",
+		"en": "motivated",
+		"pos": "صفة",
+		"sense": "wanting to do the work even when it is boring",
+		"ex_en": "She was motivated on the day of the injury and less so in week five",
+		"ex_ar": "كانت متحمسة يوم الإصابة وأقل حماسًا في الأسبوع الخامس.",
+		"section": "B2U29S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-20",
+		"unit": "B2U29",
+		"en": "motivation",
+		"pos": "اسم",
+		"sense": "the reason you keep doing it on the bad days",
+		"ex_en": "Motivation is a plan, not a feeling",
+		"ex_ar": "الدافع خطة، لا شعور.",
+		"section": "B2U29S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-21",
+		"unit": "B2U29",
+		"en": "surgery",
+		"pos": "اسم",
+		"sense": "the operation, and the room it happens in",
+		"ex_en": "Surgery was an option, and the option was to wait six weeks first",
+		"ex_ar": "كانت الجراحة خيارًا، والخيار كان الانتظار ستة أسابيع أولًا.",
+		"section": "B2U29S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-22",
+		"unit": "B2U29",
+		"en": "tenderness",
+		"pos": "اسم",
+		"sense": "the pain when the place is pressed, and how far it has healed",
+		"ex_en": "The tenderness is in one place, and one place is better news than everywhere",
+		"ex_ar": "الألم عند اللمس في موضع واحد، والموضع الواحد خبر أفضل من كل مكان.",
+		"section": "B2U29S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-23",
+		"unit": "B2U29",
+		"en": "inflammation",
+		"pos": "اسم",
+		"sense": "the heat and the swelling that say it is not healed",
+		"ex_en": "The inflammation went down in four days and the pain stayed",
+		"ex_ar": "نزل الالتهاب في أربعة أيام وبقي الألم.",
+		"section": "B2U29S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-24",
+		"unit": "B2U29",
+		"en": "stiff",
+		"pos": "صفة",
+		"sense": "unable to move freely, usually in the morning",
+		"ex_en": "The knee is stiff for twenty minutes every morning, and then it is fine",
+		"ex_ar": "الركبة متيبّسة عشرين دقيقة كل صباح، ثم تكون بخير.",
+		"section": "B2U29S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-25",
+		"unit": "B2U29",
+		"en": "sore",
+		"pos": "صفة",
+		"sense": "painful when touched, without being serious",
+		"ex_en": "The muscle is sore for two days after therapy, which is the point",
+		"ex_ar": "العضلة مؤلمة يومين بعد العلاج، وهذا هو المقصود.",
+		"section": "B2U29S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-26",
+		"unit": "B2U29",
+		"en": "weakness",
+		"pos": "اسم",
+		"sense": "the strength that has not come back yet",
+		"ex_en": "The weakness is in the calf, not in the knee, and nobody looks there",
+		"ex_ar": "الضعف في السمانة لا في الركبة، ولا أحد ينظر هناك.",
+		"section": "B2U29S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-27",
+		"unit": "B2U29",
+		"en": "joint",
+		"pos": "اسم",
+		"sense": "the place where two bones meet and move",
+		"ex_en": "A joint that has been still for six weeks forgets what it is for",
+		"ex_ar": "المفصل الذي سكن ستة أسابيع ينسى وظيفته.",
+		"section": "B2U29S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-28",
+		"unit": "B2U29",
+		"en": "muscle",
+		"pos": "اسم",
+		"sense": "the part that does the work and then complains",
+		"ex_en": "The muscle came back faster than the confidence did",
+		"ex_ar": "عادت العضلة أسرع مما عادت الثقة.",
+		"section": "B2U29S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-29",
+		"unit": "B2U29",
+		"en": "wrist",
+		"pos": "اسم",
+		"sense": "the joint between the hand and the arm",
+		"ex_en": "A wrist injury is small until you try to open a door",
+		"ex_ar": "إصابة الرسغ صغيرة حتى تحاول فتح باب.",
+		"section": "B2U29S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-30",
+		"unit": "B2U29",
+		"en": "elbow",
+		"pos": "اسم",
+		"sense": "the joint in the middle of the arm",
+		"ex_en": "He rested the elbow on the table and the whole arm went quiet",
+		"ex_ar": "أراح المرفق على الطاولة فسكن الذراع كله.",
+		"section": "B2U29S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-31",
+		"unit": "B2U29",
+		"en": "ankle",
+		"pos": "اسم",
+		"sense": "the joint above the foot, and the one most often turned",
+		"ex_en": "The ankle turned on a flat pavement, which is how it usually happens",
+		"ex_ar": "انقلب الكاحل على رصيف مستوٍ، وهكذا يحدث عادة.",
+		"section": "B2U29S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-32",
+		"unit": "B2U29",
+		"en": "ache",
+		"pos": "اسم",
+		"sense": "the pain that stays and does not shout",
+		"ex_en": "The ache is the last thing to go and the first to come back",
+		"ex_ar": "الوجع آخر ما يذهب وأول ما يعود.",
+		"section": "B2U29S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-33",
+		"unit": "B2U29",
+		"en": "bounce back",
+		"pos": "فعل مركب",
+		"sense": "to return to the old level quickly",
+		"ex_en": "Young players bounce back in a month; the rest of us take a season",
+		"ex_ar": "اللاعبون الشباب يستعيدون عافيتهم في شهر؛ أما بقيتنا فيأخذون موسمًا.",
+		"section": "B2U29S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-34",
+		"unit": "B2U29",
+		"en": "come through",
+		"pos": "فعل مركب",
+		"sense": "to survive something difficult and be all right",
+		"ex_en": "She came through the surgery better than the surgeon expected",
+		"ex_ar": "تجاوزت الجراحة أفضل مما توقّع الجرّاح.",
+		"section": "B2U29S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U29-35",
+		"unit": "B2U29",
+		"en": "go through",
+		"pos": "فعل مركب",
+		"sense": "to live through something unpleasant, without choosing it",
+		"ex_en": "He went through six months of therapy and calls it the best thing that happened",
+		"ex_ar": "مرّ بستة أشهر من العلاج ويسمّيها أفضل ما حدث له.",
+		"section": "B2U29S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U29_PATTERNS = [{
+	"id": "B2U29-P1",
+	"unit": "B2U29",
+	"frame": "stay away",
+	"title_ar": "يبتعد عن",
+	"en": "Stay away from the gym for two weeks.",
+	"ar": "ابتعد عن الصالة أسبوعين.",
+	"when_ar": "نستخدم stay away from + اسم أو -ing للابتعاد عن شيء أو عن فعل. ولا تأخذ مفعولًا مباشرًا: stay away from the gym، لا stay away the gym.",
+	"examples": [
+		{
+			"en": "Stay away from the gym for two weeks.",
+			"ok": true
+		},
+		{
+			"en": "She stayed away from running until the scan was clear.",
+			"ok": true
+		},
+		{
+			"en": "The pain stays away as long as the exercises are done.",
+			"ok": true
+		},
+		{
+			"en": "Stay away the gym for two weeks.",
+			"ok": false,
+			"why_ar": "stay away تأخذ from قبل المكان: stay away from the gym"
+		},
+		{
+			"en": "Stay away to run for two weeks.",
+			"ok": false,
+			"why_ar": "الصيغة stay away from + اسم أو -ing، لا to + المصدر"
+		}
+	]
+}];
+var B2U29_UNIT = {
+	"id": "B2U29",
+	"level": "B2",
+	"title_ar": "التعافي بعد إصابة",
+	"title_en": "Explain recovery decisions",
+	"goal_ar": "تشرح قرارات التعافي: تقول ما الذي أُصيب، وما قرّرته العيادة، ولماذا كان الأسبوع الحكيم هو الأسبوع الصحيح لا الأسبوع الشجاع.",
+	"vocab_ids": [
+		"B2U29-1",
+		"B2U29-2",
+		"B2U29-3",
+		"B2U29-4",
+		"B2U29-5",
+		"B2U29-6",
+		"B2U29-7",
+		"B2U29-8",
+		"B2U29-9",
+		"B2U29-10",
+		"B2U29-11",
+		"B2U29-12",
+		"B2U29-13",
+		"B2U29-14",
+		"B2U29-15",
+		"B2U29-16",
+		"B2U29-17",
+		"B2U29-18",
+		"B2U29-19",
+		"B2U29-20",
+		"B2U29-21",
+		"B2U29-22",
+		"B2U29-23",
+		"B2U29-24",
+		"B2U29-25",
+		"B2U29-26",
+		"B2U29-27",
+		"B2U29-28",
+		"B2U29-29",
+		"B2U29-30",
+		"B2U29-31",
+		"B2U29-32",
+		"B2U29-33",
+		"B2U29-34",
+		"B2U29-35"
+	],
+	"sections": [
+		{
+			"id": "B2U29S1",
+			"title_ar": "العيادة",
+			"vocab_ids": [
+				"B2U29-1",
+				"B2U29-2",
+				"B2U29-3",
+				"B2U29-4",
+				"B2U29-5",
+				"B2U29-6",
+				"B2U29-7"
+			]
+		},
+		{
+			"id": "B2U29S2",
+			"title_ar": "التعافي",
+			"vocab_ids": [
+				"B2U29-8",
+				"B2U29-9",
+				"B2U29-10",
+				"B2U29-11",
+				"B2U29-12",
+				"B2U29-13",
+				"B2U29-14"
+			]
+		},
+		{
+			"id": "B2U29S3",
+			"title_ar": "الفحص",
+			"vocab_ids": [
+				"B2U29-15",
+				"B2U29-16",
+				"B2U29-17",
+				"B2U29-18",
+				"B2U29-19",
+				"B2U29-20",
+				"B2U29-21"
+			]
+		},
+		{
+			"id": "B2U29S4",
+			"title_ar": "الجسد",
+			"vocab_ids": [
+				"B2U29-22",
+				"B2U29-23",
+				"B2U29-24",
+				"B2U29-25",
+				"B2U29-26",
+				"B2U29-27"
+			]
+		},
+		{
+			"id": "B2U29S5",
+			"title_ar": "العودة",
+			"vocab_ids": [
+				"B2U29-28",
+				"B2U29-29",
+				"B2U29-30",
+				"B2U29-31",
+				"B2U29-32",
+				"B2U29-33",
+				"B2U29-34",
+				"B2U29-35"
+			]
+		}
+	]
+};
+// src/data/b2u29grammar.ts
+var B2U29_GRAMMAR = [{
+	"id": "B2G29",
+	"unit": "B2U29",
+	"level": "B2",
+	"order": 126,
+	"guide_before_practice": true,
+	"title_ar": "needn't have + التصريف الثالث",
+	"title_en": "needn't have + past participle",
+	"rule_ar": "نستخدم needn't have + التصريف الثالث حين فعلتَ شيئًا لم يكن ضروريًا: You needn't have come. أي أنك أتيت، ولم يكن عليك. ونستخدم didn't need to + المصدر حين لم يكن ضروريًا ولم تفعله. الفرق في الحدث لا في الضرورة.",
+	"forms": [
+		{
+			"label": "فعلته بلا ضرورة",
+			"example": "You needn't have booked the scan; the clinic had a slot."
+		},
+		{
+			"label": "لم تفعله ولم يكن لازمًا",
+			"example": "I didn't need to book; they took me the same day."
+		},
+		{
+			"label": "نفي الحدث كله",
+			"example": "We needn't have waited three weeks for a letter that was never sent."
+		}
+	],
+	"examples": [
+		"You needn't have booked the scan; the clinic had a slot.",
+		"I didn't need to book; they took me the same day.",
+		"We needn't have waited three weeks for a letter that was never sent."
+	],
+	"example": "You needn't have booked the scan; the clinic had a slot. / I didn't need to book; they took me the same day. / We needn't have waited three weeks for a letter that was never sent.",
+	"common_mistake_ar": "الخطأ|\nYou didn't need to come yesterday; the appointment was moved.\nالصواب|\nYou needn't have come yesterday; the appointment was moved.\n",
+	"words_used": [],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence says the action happened and was not necessary?",
+		"options": [
+			"She needn't have bought the bandage; the clinic gave her one.",
+			"She didn't need to buy the bandage; the clinic gave her one.",
+			"She doesn't need to buy the bandage.",
+			"She needn't buy the bandage."
+		],
+		"answer": 0,
+		"why": "needn't have + past participle: she bought it, and it was not needed."
+	}, {
+		"kind": "choice",
+		"q": "\"I didn't need to take the tablets after the first week.\" What does this mean?",
+		"options": [
+			"I took them after the first week, and it was unnecessary.",
+			"I did not take them after the first week, and it was not necessary.",
+			"I took them because the doctor insisted.",
+			"I did not take them, and the recovery went badly."
+		],
+		"answer": 1,
+		"why": "didn't need to + infinitive: no action, and no necessity."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u29dialogues.ts
+var B2U29_DIALOGUES = [
+	{
+		"id": "D180",
+		"title_ar": "العيادة",
+		"title_en": "The clinic",
+		"scene_ar": "الاثنين، غرفة في العيادة، وصورة أشعة على الشاشة لا ينظر إليها أحد.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "It is a small injury, and I have had worse ones.",
+				"ar": "إصابة صغيرة، وقد أصابني ما هو أسوأ."
+			},
+			{
+				"who": "B",
+				"en": "You have had worse, and this is the one that will keep you out for six weeks.",
+				"ar": "أصابك أسوأ، وهذه هي التي ستبعِدك ستة أسابيع."
+			},
+			{
+				"who": "A",
+				"en": "Six weeks for a strain?",
+				"ar": "ستة أسابيع من أجل شدّ عضلي؟"
+			},
+			{
+				"who": "B",
+				"en": "For this strain. The scan shows the tear at the back of the calf, and the calf is what carries you.",
+				"ar": "من أجل هذا الشدّ. الصورة تُظهر التمزّق في خلف السمانة، والسمانة هي التي تحملك."
+			},
+			{
+				"who": "A",
+				"en": "It did not even swell.",
+				"ar": "لم تتورّم حتى."
+			},
+			{
+				"who": "B",
+				"en": "The swelling is not the measure. The bruise will come up in two days and it will look worse than it is.",
+				"ar": "التورّم ليس المقياس. الكدمة ستظهر بعد يومين وستبدو أسوأ مما هي."
+			},
+			{
+				"who": "A",
+				"en": "Then I can walk on it.",
+				"ar": "إذن أستطيع المشي عليه."
+			},
+			{
+				"who": "B",
+				"en": "You can walk on it. You cannot run on it, and you cannot stand on a ladder, and you cannot carry anything heavy up the stairs.",
+				"ar": "تستطيع المشي عليه. لا تستطيع الجري عليه، ولا الوقوف على سلّم، ولا حمل شيء ثقيل إلى أعلى الدرج."
+			},
+			{
+				"who": "A",
+				"en": "That is most of my week.",
+				"ar": "هذا معظم أسبوعي."
+			},
+			{
+				"who": "B",
+				"en": "That is the six weeks.",
+				"ar": "هذا هو الستة أسابيع."
+			},
+			{
+				"who": "A",
+				"en": "What about therapy?",
+				"ar": "وماذا عن العلاج التأهيلي؟"
+			},
+			{
+				"who": "B",
+				"en": "Twice a week, and the other five days are yours. If you do nothing on the other five days, the twice a week is wasted.",
+				"ar": "مرتين في الأسبوع، والأيام الخمسة الأخرى لك. إن لم تفعل شيئًا فيها، ضاعت المرتان."
+			},
+			{
+				"who": "A",
+				"en": "And the bandage?",
+				"ar": "والرباط؟"
+			},
+			{
+				"who": "B",
+				"en": "The bandage holds the joint still while the muscle decides what it is doing. Wear it for the stairs, not for the sofa.",
+				"ar": "الرباط يثبّت المفصل بينما تقرّر العضلة ما تفعله. البسه للدرج، لا للأريكة."
+			},
+			{
+				"who": "A",
+				"en": "When do I come back?",
+				"ar": "متى أعود؟"
+			},
+			{
+				"who": "B",
+				"en": "In two weeks, and I want to see the exercises written down with the days on them.",
+				"ar": "بعد أسبوعين، وأريد أن أرى التمارين مكتوبة وعليها الأيام."
+			},
+			{
+				"who": "A",
+				"en": "You needn't have given me a specialist; my own doctor could have said this.",
+				"ar": "ما كان عليك أن تحوّلني إلى مختص؛ كان طبيبي يقول هذا."
+			},
+			{
+				"who": "B",
+				"en": "Your own doctor did say it. You came here because you did not believe him.",
+				"ar": "طبيبك قاله فعلًا. أتيت إلى هنا لأنك لم تصدّقه."
+			},
+			{
+				"who": "A",
+				"en": "That is true.",
+				"ar": "هذا صحيح."
+			},
+			{
+				"who": "B",
+				"en": "Then believe the scan, because the scan does not care what you believe.",
+				"ar": "إذن صدّق الصورة، لأن الصورة لا تبالي بما تصدّق."
+			}
+		]
+	},
+	{
+		"id": "D181",
+		"title_ar": "التعافي",
+		"title_en": "The recovery",
+		"scene_ar": "الأربعاء، غرفة العلاج، وقائمة على الحائط فيها ستة أسابيع.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Week three, and I still limp in the morning.",
+				"ar": "الأسبوع الثالث، وما زلت أعرج في الصباح."
+			},
+			{
+				"who": "B",
+				"en": "The morning limp is the last thing to go. It is not a setback.",
+				"ar": "عرَج الصباح آخر ما يذهب. ليس انتكاسة."
+			},
+			{
+				"who": "A",
+				"en": "It feels like a setback.",
+				"ar": "يبدو لي انتكاسة."
+			},
+			{
+				"who": "B",
+				"en": "A setback is when the mobility goes backwards. Yours went from forty degrees to ninety.",
+				"ar": "الانتكاسة أن يتراجع مدى الحركة. مداك انتقل من أربعين درجة إلى تسعين."
+			},
+			{
+				"who": "A",
+				"en": "Then why does it hurt more than last week?",
+				"ar": "إذن لماذا يؤلم أكثر من الأسبوع الماضي؟"
+			},
+			{
+				"who": "B",
+				"en": "Because last week you were doing nothing, and this week you are doing the work. Sore is not the same as damaged.",
+				"ar": "لأنك الأسبوع الماضي كنت لا تفعلين شيئًا، وهذا الأسبوع تؤدين العمل. المؤلم عند اللمس ليس كالتالف."
+			},
+			{
+				"who": "A",
+				"en": "How do I tell the difference?",
+				"ar": "كيف أفرّق بينهما؟"
+			},
+			{
+				"who": "B",
+				"en": "Sore arrives the next day and leaves in two. Damaged arrives at once and stays.",
+				"ar": "المؤلم يصل في اليوم التالي ويذهب في يومين. التالف يصل فورًا ويبقى."
+			},
+			{
+				"who": "A",
+				"en": "And the massage?",
+				"ar": "والتدليك؟"
+			},
+			{
+				"who": "B",
+				"en": "The massage is not a reward. It is the part that moves what the stretching cannot reach.",
+				"ar": "التدليك ليس مكافأة. إنه الجزء الذي يحرّك ما لا يصل إليه المدّ."
+			},
+			{
+				"who": "A",
+				"en": "It is the worst twenty minutes of my week.",
+				"ar": "إنها أسوأ عشرين دقيقة في أسبوعي."
+			},
+			{
+				"who": "B",
+				"en": "It is. And it is the reason you will run in April.",
+				"ar": "هي كذلك. وهي السبب في أنك ستجرين في أبريل."
+			},
+			{
+				"who": "A",
+				"en": "I needn't have waited three weeks to start.",
+				"ar": "ما كان عليّ أن أنتظر ثلاثة أسابيع لأبدأ."
+			},
+			{
+				"who": "B",
+				"en": "You did need to wait three weeks. The tissue was not ready and the exercises would have been a strain.",
+				"ar": "كان عليك أن تنتظري ثلاثة أسابيع. النسيج لم يكن جاهزًا وكانت التمارين ستكون شدًّا."
+			},
+			{
+				"who": "A",
+				"en": "So the waiting was the treatment.",
+				"ar": "إذن الانتظار كان هو العلاج."
+			},
+			{
+				"who": "B",
+				"en": "Half of it. The other half is boring, and boredom is where most people stop.",
+				"ar": "نصفه. النصف الآخر ممل، والملل هو حيث يتوقف معظم الناس."
+			},
+			{
+				"who": "A",
+				"en": "I am motivated.",
+				"ar": "أنا متحمسة."
+			},
+			{
+				"who": "B",
+				"en": "Motivation is a plan. Write the six weeks on the wall and tick the days.",
+				"ar": "الدافع خطة. اكتبي الأسابيع الستة على الحائط وضعي علامة على الأيام."
+			},
+			{
+				"who": "A",
+				"en": "And if I miss a day?",
+				"ar": "وإن فوّتت يومًا؟"
+			},
+			{
+				"who": "B",
+				"en": "Then you missed a day. You did not fail the recovery.",
+				"ar": "إذن فوّتت يومًا. لم تُفشلي التعافي."
+			},
+			{
+				"who": "A",
+				"en": "Week four on Friday, then, with the list and the ticks on it.",
+				"ar": "إذن الأسبوع الرابع الجمعة، ومعي القائمة وعليها العلامات."
+			}
+		]
+	},
+	{
+		"id": "D182",
+		"title_ar": "الفحص",
+		"title_en": "The checkup",
+		"scene_ar": "الجمعة، بعد ستة أسابيع، الغرفة نفسها وكرسي مختلف.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Six weeks, and I feel almost normal.",
+				"ar": "ستة أسابيع، وأشعر أنني طبيعية تقريبًا."
+			},
+			{
+				"who": "B",
+				"en": "Almost is the word I want to hear. Normal is the word I do not.",
+				"ar": "\"تقريبًا\" هي الكلمة التي أريد سماعها. \"طبيعية\" لا."
+			},
+			{
+				"who": "A",
+				"en": "Why not?",
+				"ar": "ولماذا؟"
+			},
+			{
+				"who": "B",
+				"en": "Because normal means you have stopped doing the exercises.",
+				"ar": "لأن \"طبيعية\" تعني أنك توقفت عن التمارين."
+			},
+			{
+				"who": "A",
+				"en": "I have not stopped. I do them badly, but I do them.",
+				"ar": "لم أتوقف. أؤديها بشكل رديء، لكنني أؤديها."
+			},
+			{
+				"who": "B",
+				"en": "Badly is fine at week six. Badly and consistently beats perfectly and twice.",
+				"ar": "الرديء مقبول في الأسبوع السادس. الرديء المنتظم أفضل من المثالي مرتين."
+			},
+			{
+				"who": "A",
+				"en": "The stiffness is gone in the day and back in the morning.",
+				"ar": "التيبّس يذهب في النهار ويعود في الصباح."
+			},
+			{
+				"who": "B",
+				"en": "That is the joint, not the muscle. It will be there for a few months and then it will not.",
+				"ar": "هذا المفصل، لا العضلة. سيبقى شهورًا ثم لن يبقى."
+			},
+			{
+				"who": "A",
+				"en": "And the ache after running?",
+				"ar": "والوجع بعد الجري؟"
+			},
+			{
+				"who": "B",
+				"en": "How far did you run?",
+				"ar": "كم ركضتِ؟"
+			},
+			{
+				"who": "A",
+				"en": "Four kilometres.",
+				"ar": "أربعة كيلومترات."
+			},
+			{
+				"who": "B",
+				"en": "That is two kilometres too far for week six, and you needn't have gone that far to find out.",
+				"ar": "هذا كيلومتران زيادة على الأسبوع السادس، وما كان عليك أن تصلي إلى هذا الحد لتكتشفي ذلك."
+			},
+			{
+				"who": "A",
+				"en": "I felt good.",
+				"ar": "شعرت أنني بخير."
+			},
+			{
+				"who": "B",
+				"en": "Feeling good is what the last kilometre is made of. It is also where the strain happens.",
+				"ar": "الشعور بالخير هو ما يتكوّن منه الكيلومتر الأخير. وهو أيضًا حيث يحدث الشدّ."
+			},
+			{
+				"who": "A",
+				"en": "So what do I do now?",
+				"ar": "إذن ماذا أفعل الآن؟"
+			},
+			{
+				"who": "B",
+				"en": "Stay away from the four kilometres for three weeks. Three, then four, then five.",
+				"ar": "ابتعدي عن الأربعة كيلومترات ثلاثة أسابيع. ثلاثة، ثم أربعة، ثم خمسة."
+			},
+			{
+				"who": "A",
+				"en": "That is slow.",
+				"ar": "هذا بطيء."
+			},
+			{
+				"who": "B",
+				"en": "It is gradual, and gradual is the only speed that has ever worked.",
+				"ar": "إنه تدريجي، والتدريجي هو السرعة الوحيدة التي نجحت يومًا."
+			},
+			{
+				"who": "A",
+				"en": "And the discharge papers?",
+				"ar": "وورقة الخروج؟"
+			},
+			{
+				"who": "B",
+				"en": "You are discharged from the clinic, not from the exercises. The exercises are yours now.",
+				"ar": "أنتِ خارجة من العيادة، لا من التمارين. التمارين لك الآن."
+			},
+			{
+				"who": "A",
+				"en": "For how long?",
+				"ar": "إلى متى؟"
+			},
+			{
+				"who": "B",
+				"en": "For as long as you want to run, which is the honest answer and not the one people like.",
+				"ar": "ما دمتِ تريدين الجري، وهذا الجواب الصادق وليس الذي يعجب الناس."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u29.ts
+var B2U29_AR = {
+	"B2U29-1": "إصابة",
+	"B2U29-2": "يُصاب",
+	"B2U29-3": "جرح",
+	"B2U29-4": "كدمة",
+	"B2U29-5": "شدّ عضلي",
+	"B2U29-6": "رباط",
+	"B2U29-7": "مختص",
+	"B2U29-8": "تعافٍ",
+	"B2U29-9": "يشفى",
+	"B2U29-10": "يمدّ",
+	"B2U29-11": "يقوّي",
+	"B2U29-12": "مدى الحركة",
+	"B2U29-13": "تدريجي",
+	"B2U29-14": "تدريجيًا",
+	"B2U29-15": "علاج تأهيلي",
+	"B2U29-16": "تدليك",
+	"B2U29-17": "يعرج",
+	"B2U29-18": "يُثبّط",
+	"B2U29-19": "متحمّس للعمل",
+	"B2U29-20": "دافع",
+	"B2U29-21": "جراحة",
+	"B2U29-22": "ألم عند اللمس",
+	"B2U29-23": "التهاب",
+	"B2U29-24": "متيبّس",
+	"B2U29-25": "مؤلم عند اللمس",
+	"B2U29-26": "ضعف",
+	"B2U29-27": "مفصل",
+	"B2U29-28": "عضلة",
+	"B2U29-29": "رسغ",
+	"B2U29-30": "مرفق",
+	"B2U29-31": "كاحل",
+	"B2U29-32": "وجع",
+	"B2U29-33": "يستعيد عافيته بسرعة",
+	"B2U29-34": "يتجاوز الأمر بسلام",
+	"B2U29-35": "يمرّ بتجربة صعبة"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -65945,7 +66917,8 @@ var UNITS = [
 	B2U25,
 	B2U26,
 	B2U27,
-	B2U28
+	B2U28,
+	B2U29
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -65989,7 +66962,8 @@ var AR_FILES = {
 	B2U25: B2U25_AR,
 	B2U26: B2U26_AR,
 	B2U27: B2U27_AR,
-	B2U28: B2U28_AR
+	B2U28: B2U28_AR,
+	B2U29: B2U29_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -66044,7 +67018,8 @@ var D = {
 		B2U25_UNIT,
 		B2U26_UNIT,
 		B2U27_UNIT,
-		B2U28_UNIT
+		B2U28_UNIT,
+		B2U29_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -66092,7 +67067,8 @@ var D = {
 		...B2U25_GRAMMAR,
 		...B2U26_GRAMMAR,
 		...B2U27_GRAMMAR,
-		...B2U28_GRAMMAR
+		...B2U28_GRAMMAR,
+		...B2U29_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -66140,7 +67116,8 @@ var D = {
 		...B2U25_DIALOGUES,
 		...B2U26_DIALOGUES,
 		...B2U27_DIALOGUES,
-		...B2U28_DIALOGUES
+		...B2U28_DIALOGUES,
+		...B2U29_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -66188,7 +67165,8 @@ var D = {
 		...B2U25_PATTERNS,
 		...B2U26_PATTERNS,
 		...B2U27_PATTERNS,
-		...B2U28_PATTERNS
+		...B2U28_PATTERNS,
+		...B2U29_PATTERNS
 	]
 };
 // src/ar.ts
@@ -72217,6 +73195,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\""
 		}
 	],
+	D180: [
+		{
+			q: "In Listening 1, what does Salma say the swelling is not?",
+			options: [
+				"The measure.",
+				"The bruise.",
+				"The strain.",
+				"The tear."
+			],
+			answer: 0,
+			why: "\"The swelling is not the measure.\""
+		},
+		{
+			q: "In Listening 1, how long is Rami kept off running?",
+			options: [
+				"Two weeks.",
+				"Four weeks.",
+				"Six weeks.",
+				"Three months."
+			],
+			answer: 2,
+			why: "\"You cannot run on it... That is the six weeks.\""
+		},
+		{
+			q: "In Listening 1, why does Salma say Rami came to her?",
+			options: [
+				"Because he did not believe his own doctor.",
+				"Because the clinic was nearer.",
+				"Because his doctor was away.",
+				"Because the scan was free."
+			],
+			answer: 0,
+			why: "\"You came here because you did not believe him.\""
+		}
+	],
+	D181: [
+		{
+			q: "In Listening 2, what does Tarek say a setback is?",
+			options: [
+				"A morning limp.",
+				"The mobility going backwards.",
+				"Pain after therapy.",
+				"A missed day."
+			],
+			answer: 1,
+			why: "\"A setback is when the mobility goes backwards.\""
+		},
+		{
+			q: "In Listening 2, how does Tarek tell sore from damaged?",
+			options: [
+				"Sore arrives the next day and leaves in two; damaged arrives at once and stays.",
+				"Sore stays for a week; damaged leaves in a day.",
+				"Sore is in the joint; damaged is in the muscle.",
+				"Sore comes with a bruise; damaged does not."
+			],
+			answer: 0,
+			why: "\"Sore arrives the next day and leaves in two. Damaged arrives at once and stays.\""
+		},
+		{
+			q: "In Listening 2, what does Tarek say motivation is?",
+			options: [
+				"A feeling.",
+				"A plan.",
+				"A reward.",
+				"A session."
+			],
+			answer: 1,
+			why: "\"Motivation is a plan. Write the six weeks on the wall and tick the days.\""
+		}
+	],
+	D182: [
+		{
+			q: "In Listening 3, why does Hana not want to hear the word normal?",
+			options: [
+				"Because normal means the exercises have stopped.",
+				"Because normal is too optimistic.",
+				"Because the clinic cannot promise it.",
+				"Because she prefers almost."
+			],
+			answer: 0,
+			why: "\"Because normal means you have stopped doing the exercises.\""
+		},
+		{
+			q: "In Listening 3, how far had Mariam run in week six?",
+			options: [
+				"Two kilometres.",
+				"Three kilometres.",
+				"Four kilometres.",
+				"Five kilometres."
+			],
+			answer: 2,
+			why: "\"Four kilometres.\" and Hana calls it two too far."
+		},
+		{
+			q: "In Listening 3, what is Mariam discharged from?",
+			options: [
+				"The clinic, not the exercises.",
+				"The exercises, not the clinic.",
+				"Both the clinic and the exercises.",
+				"Neither."
+			],
+			answer: 0,
+			why: "\"You are discharged from the clinic, not from the exercises.\""
+		}
+	],
 	D177: [
 		{
 			q: "In Listening 1, why does the label call the piece the bridge?",
@@ -73263,6 +74346,18 @@ var LISTEN_ROLES = {
 		a: "نادية",
 		b: "هناء"
 	},
+	D180: {
+		a: "رامي",
+		b: "سلمى"
+	},
+	D181: {
+		a: "نادية",
+		b: "طارق"
+	},
+	D182: {
+		a: "مريم",
+		b: "هناء"
+	},
 	D169: {
 		a: "رامي",
 		b: "سلمى"
@@ -73454,6 +74549,9 @@ var DLG_AUDIO = {
 	D177: "/assets/D177-DAlUqw3t.mp3",
 	D178: "/assets/D178-DC8Kh_Q-.mp3",
 	D179: "/assets/D179-CN22cM8a.mp3",
+	D180: "/assets/D180-YeXspYLr.mp3",
+	D181: "/assets/D181-BdHz5TA9.mp3",
+	D182: "/assets/D182-CmVlh97z.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -78636,6 +79734,181 @@ var B2U28_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u29exam.ts
+var B2U29_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "A ___ is what you get when you do the right exercise one week too early.",
+		"options": [
+			"strain",
+			"bruise",
+			"bandage",
+			"joint"
+		],
+		"answer": 0,
+		"why": "A strain is what you get by asking too much of a muscle too early."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is in the calf, not in the knee, and nobody looks there.",
+		"options": [
+			"weakness",
+			"mobility",
+			"discharge",
+			"massage"
+		],
+		"answer": 0,
+		"why": "Weakness is the strength that has not come back yet, and it sits in the calf."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ is not a rest; it is a job with hours.",
+		"options": [
+			"Recovery",
+			"Bruise",
+			"Wrist",
+			"Elbow"
+		],
+		"answer": 0,
+		"why": "Recovery is the period between the injury and the old life, and it has hours like a job."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The bone ___ in six weeks whether you are patient or not.",
+		"options": [
+			"heals",
+			"limps",
+			"stretches",
+			"discourages"
+		],
+		"answer": 0,
+		"why": "To heal is for the body to close the damage by itself, in its own time."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ does the work the muscle is not allowed to do.",
+		"options": [
+			"bandage",
+			"ache",
+			"specialist",
+			"surgery"
+		],
+		"answer": 0,
+		"why": "The bandage holds the joint still while the muscle recovers."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The knee is ___ for twenty minutes every morning, and then it is fine.",
+		"options": [
+			"sore",
+			"stiff",
+			"gradual",
+			"motivated"
+		],
+		"answer": 1,
+		"why": "Stiff means unable to move freely, and it is worst in the morning."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence says that something was done and did not need to be done?",
+		"options": [
+			"You didn't need to come yesterday.",
+			"You needn't have come yesterday.",
+			"You don't need to come yesterday.",
+			"You needn't come yesterday."
+		],
+		"answer": 1,
+		"why": "needn't have + past participle: the action happened, and it was not necessary."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“I didn't need to book; they took me the same day.” What does this mean?",
+		"options": [
+			"I booked, and it was not necessary.",
+			"I did not book, and it was not necessary.",
+			"I booked because it was necessary.",
+			"I did not book, and I regretted it."
+		],
+		"answer": 1,
+		"why": "didn't need to + infinitive: no action, and no necessity."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **stay away** correctly?",
+		"options": [
+			"Stay away the gym for two weeks.",
+			"Stay away to run for two weeks.",
+			"Stay away from the gym for two weeks.",
+			"Stay away of the gym for two weeks."
+		],
+		"answer": 2,
+		"why": "stay away takes from before the place: stay away from the gym."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **go through** correctly?",
+		"options": [
+			"He went through six months of therapy.",
+			"He went through the door of therapy.",
+			"He went through to therapy the six months.",
+			"He went six months through."
+		],
+		"answer": 0,
+		"why": "go through means to live through something difficult, and it takes its object directly."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what does Salma say the swelling is not?",
+		"options": [
+			"The measure.",
+			"The bruise.",
+			"The strain.",
+			"The tear."
+		],
+		"answer": 0,
+		"why": "\"The swelling is not the measure.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, how does Tarek tell sore from damaged?",
+		"options": [
+			"Sore arrives the next day and leaves in two; damaged arrives at once and stays.",
+			"Sore stays for a week; damaged leaves in a day.",
+			"Sore is in the joint; damaged is in the muscle.",
+			"Sore comes with a bruise; damaged does not."
+		],
+		"answer": 0,
+		"why": "\"Sore arrives the next day and leaves in two. Damaged arrives at once and stays.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does Hana tell Mariam to do about the four kilometres?",
+		"options": [
+			"Run them twice a week.",
+			"Stay away from them for three weeks.",
+			"Run five instead.",
+			"Stop running altogether."
+		],
+		"answer": 1,
+		"why": "\"Stay away from the four kilometres for three weeks.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -78691,7 +79964,8 @@ var UNIT_DIALOGUE = {
 	B2U25: "D168",
 	B2U26: "D171",
 	B2U27: "D174",
-	B2U28: "D177"
+	B2U28: "D177",
+	B2U29: "D180"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -78980,6 +80254,11 @@ var UNIT_TEXTS = {
 		"D177",
 		"D178",
 		"D179"
+	],
+	B2U29: [
+		"D180",
+		"D181",
+		"D182"
 	]
 };
 // src/UnitExam.tsx
@@ -79031,6 +80310,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U29") return B2U29_EXAM.map(resolveStored);
 	if (unitId === "B2U28") return B2U28_EXAM.map(resolveStored);
 	if (unitId === "B2U27") return B2U27_EXAM.map(resolveStored);
 	if (unitId === "B2U26") return B2U26_EXAM.map(resolveStored);
