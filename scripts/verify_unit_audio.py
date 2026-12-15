@@ -38,13 +38,43 @@ def model():
     return _MODEL
 
 
-def norm(s):
-    """Letters and digits only: word boundaries are not evidence.
+_NUM = {0: 'zero', 1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six',
+        7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten', 11: 'eleven', 12: 'twelve',
+        13: 'thirteen', 14: 'fourteen', 15: 'fifteen', 16: 'sixteen', 17: 'seventeen',
+        18: 'eighteen', 19: 'nineteen', 20: 'twenty', 30: 'thirty', 40: 'forty',
+        50: 'fifty', 60: 'sixty', 70: 'seventy', 80: 'eighty', 90: 'ninety',
+        100: 'hundred', 1000: 'thousand'}
 
-    "setback" comes back as "set back" and "check-in" as "check in"; both are the
-    same word and neither is a fault.
+
+def _spell(n):
+    if n in _NUM:
+        return _NUM[n]
+    if n < 100:
+        return _NUM[n // 10 * 10] + _NUM[n % 10]
+    if n < 1000:
+        return _NUM[n // 100] + 'hundred' + (_spell(n % 100) if n % 100 else '')
+    return str(n)
+
+
+def norm(s):
+    """Letters only, numbers spelled, word boundaries dropped.
+
+    Word boundaries are not evidence: "setback" comes back "set back" and
+    "check-in" as "check in". Numbers are: the clip says "12 months" and the
+    recogniser writes "twelve months", which is the same words spoken, so digits
+    and number words are reduced to the same form rather than counted as a
+    mismatch. Ordinals keep their word: "1st" and "first" agree.
     """
-    return re.sub(r'[^a-z0-9]', '', (s or '').lower().replace('’', "'"))
+    t = (s or '').lower().replace('’', "'")
+    t = re.sub(r'\b(\d+)(st|nd|rd|th)\b', lambda m: {1: 'first', 2: 'second', 3: 'third'}.get(int(m.group(1)), _spell(int(m.group(1))) + 'th'), t)
+    t = re.sub(r'\d+', lambda m: _spell(int(m.group(0))), t)
+    t = re.sub(r'[^a-z]', '', t)
+    # British and American spellings of the same word are the same word: the clip
+    # says "centre" as written and the recogniser writes "center".
+    for a, b in (('centre', 'center'), ('metre', 'meter'), ('theatre', 'theater'),
+                 ('litre', 'liter'), ('fibre', 'fiber'), ('calibre', 'caliber')):
+        t = t.replace(a, b)
+    return t
 
 
 def word_close(expected, heard, allow):
