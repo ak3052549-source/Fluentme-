@@ -1,0 +1,982 @@
+{
+ "B2U28-1-natural.mp3": {
+  "bytes": 15926,
+  "key": "ab6b60dabc56ded97e60bafe3328c918",
+  "sha256": "82d2191adc7bf5f24df2074aeb60caf841ae7fc7306b310d3e3cc493e6816981",
+  "slot": "natural",
+  "text": "heritage"
+ },
+ "B2U28-1-slow.mp3": {
+  "bytes": 21359,
+  "key": "53c00a37c9449381179f7feadb1b2814",
+  "sha256": "d4a1459ff23d69f8ca01cd713cc49a816089aec24d4f0d3ade296eb76f8ab0ac",
+  "slot": "slow",
+  "text": "heritage"
+ },
+ "B2U28-1.carrier.wav": {
+  "bytes": 0,
+  "key": "96843883bcfea92703280043005a8ce0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is heritage"
+ },
+ "B2U28-10-natural.mp3": {
+  "bytes": 14254,
+  "key": "12a7410e47a6c71a95f914c284d12d10",
+  "sha256": "52f57ad810a2a2c0168dd236db021ee0dae7a41ecb77aab4cc31919d9cb2faa9",
+  "slot": "natural",
+  "text": "rebuild"
+ },
+ "B2U28-10-slow.mp3": {
+  "bytes": 15926,
+  "key": "bf74971fd34ef7d764f6d8ee912e13fc",
+  "sha256": "3afeb41c78823b9e9513bbc241964b9c288f5f980045916cfe9ee5a8606d5e5e",
+  "slot": "slow",
+  "text": "rebuild"
+ },
+ "B2U28-10.carrier.wav": {
+  "bytes": 0,
+  "key": "cc5cb038dbdd7ce1facedd841f991f2a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is rebuild"
+ },
+ "B2U28-11-natural.mp3": {
+  "bytes": 14672,
+  "key": "8fb292020765d0248d0f329d063f8348",
+  "sha256": "c6ea75217a2ef10432fe9bf1349ecccb088dd9542cefe598f58421b44237dda5",
+  "slot": "natural",
+  "text": "monument"
+ },
+ "B2U28-11-slow.mp3": {
+  "bytes": 19688,
+  "key": "999cf4d0acd35d2215e0b03d7f255001",
+  "sha256": "c2ab89a89098c34359c9f354b5e88f1464ddf61627478c3f60ce47acd4d7dddd",
+  "slot": "slow",
+  "text": "monument"
+ },
+ "B2U28-11.carrier.wav": {
+  "bytes": 0,
+  "key": "85673bdd01d247ac0497deb7722924d5",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is monument"
+ },
+ "B2U28-12-natural.mp3": {
+  "bytes": 15926,
+  "key": "0363ec439fd8fc1544edaefa8bbd8d20",
+  "sha256": "ed54dffc54f4452c9a8f10c3bdb50bb2b03b2aaa0895260b0239cff8f4ca31f9",
+  "slot": "natural",
+  "text": "inscription"
+ },
+ "B2U28-12-slow.mp3": {
+  "bytes": 20942,
+  "key": "293daa74923f5aa26a6bba4167416668",
+  "sha256": "aa597347496d3adc19e1a6b7557347429243a4b7790d9d3def3468f92100594b",
+  "slot": "slow",
+  "text": "inscription"
+ },
+ "B2U28-12.carrier.wav": {
+  "bytes": 0,
+  "key": "bf1b16e9c00a281071f7a5e9dc4fbf84",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is inscription"
+ },
+ "B2U28-13-natural.mp3": {
+  "bytes": 15508,
+  "key": "8de3833464d84a39c7800be38f122165",
+  "sha256": "474ad5a1e8d334d1d2524fddc2b397655b695722a77ee9bb71adc46827a2475f",
+  "slot": "natural",
+  "text": "replica"
+ },
+ "B2U28-13-slow.mp3": {
+  "bytes": 20106,
+  "key": "b8baee2c4c2644de96e752f74d83c63a",
+  "sha256": "c6369ec6139f7e11c6e0962e1f4f766735701773d9c2f88ef2890e048241b87e",
+  "slot": "slow",
+  "text": "replica"
+ },
+ "B2U28-13.carrier.wav": {
+  "bytes": 0,
+  "key": "e78eb67f6525713823a12b0d1f8d65c4",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is replica"
+ },
+ "B2U28-14-natural.mp3": {
+  "bytes": 12164,
+  "key": "8066ae2bf7eaaefd7b9c1ffb24e28ddc",
+  "sha256": "f0795f8d37d285a5e3cc106351c1b5899a54611108c28acc9652a5402a21197b",
+  "slot": "natural",
+  "text": "wing"
+ },
+ "B2U28-14-slow.mp3": {
+  "bytes": 15926,
+  "key": "1200a73a7c3d4610c625f89b990cf820",
+  "sha256": "18ea6d48dc5e7499ab39dd52905bf93cf64417a2a7bb27af7992d55adf9cc59d",
+  "slot": "slow",
+  "text": "wing"
+ },
+ "B2U28-14.carrier.wav": {
+  "bytes": 0,
+  "key": "bdbb3c78adc1846645ef1c8f5760c9cc",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is wing"
+ },
+ "B2U28-15-natural.mp3": {
+  "bytes": 15090,
+  "key": "26cd26afb5c35f76cd6aadb42fff42d7",
+  "sha256": "dbe666e539afab2e2fc48f805db8def75acde5532259030046ed5c5eec86f534",
+  "slot": "natural",
+  "text": "memorial"
+ },
+ "B2U28-15-slow.mp3": {
+  "bytes": 17180,
+  "key": "413df7be1b57e5f9ac7f8f5ebe3c6906",
+  "sha256": "3ab9a477bfc8d823b378558b5021281fea7a5f550ffcfb9a87ea9a96839d3ebe",
+  "slot": "slow",
+  "text": "memorial"
+ },
+ "B2U28-15.carrier.wav": {
+  "bytes": 0,
+  "key": "055029391861f61486bbaa97517b1f7b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is memorial"
+ },
+ "B2U28-16-natural.mp3": {
+  "bytes": 15508,
+  "key": "1aa4aba08977921f2548415154d3257b",
+  "sha256": "845507064f9ebbc7915db3ad1f019d1eba8237d56f3baf4c6a4d1245d78653be",
+  "slot": "natural",
+  "text": "commemorate"
+ },
+ "B2U28-16-slow.mp3": {
+  "bytes": 18852,
+  "key": "2e6b5002ef10dea9dc52d9126ea1037b",
+  "sha256": "c78ba85eb11d9417adad89c4be6c9aa9a113f7b355326aa5a20c7b9764b2e894",
+  "slot": "slow",
+  "text": "commemorate"
+ },
+ "B2U28-16.carrier.wav": {
+  "bytes": 0,
+  "key": "3f7881b807d1f837ad212f52f881a8e5",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is commemorate"
+ },
+ "B2U28-17-natural.mp3": {
+  "bytes": 12582,
+  "key": "f4839bc990e1132cc75dbb1bf10466fb",
+  "sha256": "85b7e5f7e280463aafec046e71e4437faf19f5243e7ea94fb65eceac606f5b64",
+  "slot": "natural",
+  "text": "era"
+ },
+ "B2U28-17-slow.mp3": {
+  "bytes": 17180,
+  "key": "96344ec028af743e1b45329dd42c5743",
+  "sha256": "b68abccf7c699e762203f91ce83f896dc08f66a7dcaa6991942bf70e9934fcad",
+  "slot": "slow",
+  "text": "era"
+ },
+ "B2U28-17.carrier.wav": {
+  "bytes": 0,
+  "key": "c32bc05c5c0efb624c1efd4937b5b991",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is era"
+ },
+ "B2U28-18-natural.mp3": {
+  "bytes": 14254,
+  "key": "761fcf4896915c541dfb0f2b173fab1b",
+  "sha256": "cdc5197c3e71507c872f31759fd334b54be0e495fb04faf2f462250083e25dc5",
+  "slot": "natural",
+  "text": "century"
+ },
+ "B2U28-18-slow.mp3": {
+  "bytes": 18016,
+  "key": "46118888a9cd2d3a5e9ff5f1a7d1611b",
+  "sha256": "2678b5a34d85549b9dc3f7e44e2f0e3ea7eedeeb84e6c2760c69b5be9b57d337",
+  "slot": "slow",
+  "text": "century"
+ },
+ "B2U28-18.carrier.wav": {
+  "bytes": 0,
+  "key": "6d0d897d5faa6fc9ce4d8aaaaf4cf23f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is century"
+ },
+ "B2U28-19-natural.mp3": {
+  "bytes": 14254,
+  "key": "aaf1c47d79099207a5cdcbb59bc4d177",
+  "sha256": "20285d3ed7bcee98f57b7601cd61f776ca74e8cc050144389f49e77f77163d9a",
+  "slot": "natural",
+  "text": "ancient"
+ },
+ "B2U28-19-slow.mp3": {
+  "bytes": 18016,
+  "key": "bc6c249165a7da24b2c367896d761ea1",
+  "sha256": "4928ad574a4f5771f1e463eb0d6c35bd96286350ef099345825d57b0090e6e00",
+  "slot": "slow",
+  "text": "ancient"
+ },
+ "B2U28-19.carrier.wav": {
+  "bytes": 0,
+  "key": "b9e24a92a8ef236fedf8bd08fa1e5e4a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is ancient"
+ },
+ "B2U28-2-natural.mp3": {
+  "bytes": 16762,
+  "key": "5f4d02f2dedee497db90de7bd4d5b8e2",
+  "sha256": "6d0cc07fdb1b40bdec290a688c3aebe768774d62ee2e31008f170eaa1668dd33",
+  "slot": "natural",
+  "text": "exhibition"
+ },
+ "B2U28-2-slow.mp3": {
+  "bytes": 20524,
+  "key": "126e7c2a7ac00f07a0f4621fd5745afd",
+  "sha256": "e24eaf4ca4ab3b7a5c938f6934c0e0953105712e1f7f3c7c10ed29e22c28b091",
+  "slot": "slow",
+  "text": "exhibition"
+ },
+ "B2U28-2.carrier.wav": {
+  "bytes": 0,
+  "key": "d0dd0ce4041c9c135a95c966ee9e4e4f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is exhibition"
+ },
+ "B2U28-20-natural.mp3": {
+  "bytes": 14672,
+  "key": "3d479d210c303702beb9298a6c1179a5",
+  "sha256": "a7f32c963817cf6df1f3c8e9602a3323021b254d73eb6286928736661620f171",
+  "slot": "natural",
+  "text": "remains"
+ },
+ "B2U28-20-slow.mp3": {
+  "bytes": 16762,
+  "key": "949460c792d7a49ea88bf051ef559aa6",
+  "sha256": "d3091ba8a564a99ae78386f1ed834a1dbc09a6c30554ebc129766b52f843d0c7",
+  "slot": "slow",
+  "text": "remains"
+ },
+ "B2U28-20.carrier.wav": {
+  "bytes": 0,
+  "key": "66aa754bb8bd169fdf7386e3fd9764ec",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is remains"
+ },
+ "B2U28-21-natural.mp3": {
+  "bytes": 13418,
+  "key": "ee94b2f2f62ee6e01283091a1e11ac70",
+  "sha256": "c2fdfc117a6e6be50cc14ea1143dfa6f6e38a5af8b76fa9cdb2074dd491655b2",
+  "slot": "natural",
+  "text": "ruin"
+ },
+ "B2U28-21-slow.mp3": {
+  "bytes": 18016,
+  "key": "0c1efc182d694b910ce886bdef8b8882",
+  "sha256": "a66ee505149321a4e8f5e4804359fe6ea8773ad107bf89eb85b710d56e402261",
+  "slot": "slow",
+  "text": "ruin"
+ },
+ "B2U28-21.carrier.wav": {
+  "bytes": 0,
+  "key": "f002f7d095c50e80e0816d89e8bd2f8d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is ruin"
+ },
+ "B2U28-22-natural.mp3": {
+  "bytes": 16762,
+  "key": "e2df17228c5e7b0223bdea1a51c1aa5f",
+  "sha256": "32cc06b3b7d8bc8676e9fd8649ba0e2d9fb13e2fe1aabb7c1b58a7198e514bc0",
+  "slot": "natural",
+  "text": "tradition"
+ },
+ "B2U28-22-slow.mp3": {
+  "bytes": 18852,
+  "key": "47459cdd2c80748106c8d967d333508b",
+  "sha256": "32b277dec52f14c18722e5363292fdd8cae455caa18313a8dd1ae47dda543d57",
+  "slot": "slow",
+  "text": "tradition"
+ },
+ "B2U28-22.carrier.wav": {
+  "bytes": 0,
+  "key": "b6fcf820be553b23aeae72f8d4efbddf",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is tradition"
+ },
+ "B2U28-23-natural.mp3": {
+  "bytes": 15508,
+  "key": "f0da29a28fdba3b9663db1c32f483f86",
+  "sha256": "9197ee1a9b115e2ff74e45bb1b9f0d06ad550d19d0d39246a7352d7b74137741",
+  "slot": "natural",
+  "text": "traditional"
+ },
+ "B2U28-23-slow.mp3": {
+  "bytes": 19688,
+  "key": "6e9841ec07473a9e4b40a9b353b82909",
+  "sha256": "41a954fa8d072b632e6f71e1819d2e7a62d10745552fa852c339d587ae0379dc",
+  "slot": "slow",
+  "text": "traditional"
+ },
+ "B2U28-23.carrier.wav": {
+  "bytes": 0,
+  "key": "e8ad37e37e35969b040858f7f5306c08",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is traditional"
+ },
+ "B2U28-24-natural.mp3": {
+  "bytes": 16762,
+  "key": "fe6a26a0c4e97d30f14f3f3d01d59021",
+  "sha256": "8e1549383c5483005cd7838af232a0a3c88a474beadff94e35a994559dc07a13",
+  "slot": "natural",
+  "text": "ancestor"
+ },
+ "B2U28-24-slow.mp3": {
+  "bytes": 23031,
+  "key": "b298700f99ca436aa67a41c76469005a",
+  "sha256": "2b2fdd758fcf2ac2cfd30fadb1794efcc412632e3fbef574035a164b7a04a687",
+  "slot": "slow",
+  "text": "ancestor"
+ },
+ "B2U28-24.carrier.wav": {
+  "bytes": 0,
+  "key": "5db0a08cad2e362d2bc5b43307705858",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is ancestor"
+ },
+ "B2U28-25-natural.mp3": {
+  "bytes": 11328,
+  "key": "30e275f63b8cb5400f67233eb96c68ec",
+  "sha256": "a7b827b446bff720432435c14b57e37624c3514ae2b066e6ba85055cf01182ff",
+  "slot": "natural",
+  "text": "myth"
+ },
+ "B2U28-25-slow.mp3": {
+  "bytes": 15508,
+  "key": "ab24a6580ce4ec8528f1cf2efdc4cc3b",
+  "sha256": "08144b844e0c18d7bb2f3c191a86e6026b650c32d22577e220152f044b79f38f",
+  "slot": "slow",
+  "text": "myth"
+ },
+ "B2U28-25.carrier.wav": {
+  "bytes": 0,
+  "key": "c1e15deded41ab34425b60e421a43d75",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is myth"
+ },
+ "B2U28-26-natural.mp3": {
+  "bytes": 13836,
+  "key": "4eff17bc6c57e665b123cddcacaa92e2",
+  "sha256": "dac4bfa3c18a9861885dd2bf9043b8cfab1f61ec60d10304601c7a9f3ef75025",
+  "slot": "natural",
+  "text": "antique"
+ },
+ "B2U28-26-slow.mp3": {
+  "bytes": 19270,
+  "key": "16a937447afb4e5b49f5fabfaf171537",
+  "sha256": "fc87db2f404e6fa2b742de7519a700dbad4744c8835ff7a2df58d86bea79c19c",
+  "slot": "slow",
+  "text": "antique"
+ },
+ "B2U28-26.carrier.wav": {
+  "bytes": 0,
+  "key": "d374f36a07aa6e316c8c015d8135e691",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is antique"
+ },
+ "B2U28-27-natural.mp3": {
+  "bytes": 15926,
+  "key": "fa9cfea3a8bed6309ed7a68e41874300",
+  "sha256": "d1dcd03b75f5e1cc58fb4572cc6c339787bb5fca577791e323610627f077b80f",
+  "slot": "natural",
+  "text": "colonial"
+ },
+ "B2U28-27-slow.mp3": {
+  "bytes": 18852,
+  "key": "b5eac783246b31c393e93b355ca31a45",
+  "sha256": "5c65bae9d3548836728dff5094d5c1e92bec0f2ef6dea72580a832ae7440f0e7",
+  "slot": "slow",
+  "text": "colonial"
+ },
+ "B2U28-27.carrier.wav": {
+  "bytes": 0,
+  "key": "778497f58d7a14f338d2d3fea7e90422",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is colonial"
+ },
+ "B2U28-28-natural.mp3": {
+  "bytes": 13000,
+  "key": "d3377970a95b029c7010a2b855864c6a",
+  "sha256": "3cdff6af388c9d3742f40122725da8e42b43893c8eefc92107c19996cbe93674",
+  "slot": "natural",
+  "text": "site"
+ },
+ "B2U28-28-slow.mp3": {
+  "bytes": 16762,
+  "key": "f9eba9ebf6d803e72aeb6120144fb1a8",
+  "sha256": "9f2bf34c33db9dacdc6959631c08d5b3e62ee76012df3589aee94dc080787514",
+  "slot": "slow",
+  "text": "site"
+ },
+ "B2U28-28.carrier.wav": {
+  "bytes": 0,
+  "key": "9036a7cc15e547e9b4184e1c5eccd5b0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is site"
+ },
+ "B2U28-29-natural.mp3": {
+  "bytes": 14254,
+  "key": "cb16cd6e81eb687efb41089c3ad629e9",
+  "sha256": "0233eb3db64651391fab91ebff243c199843ca52e07ce0c166dd09524abd6a67",
+  "slot": "natural",
+  "text": "statue"
+ },
+ "B2U28-29-slow.mp3": {
+  "bytes": 19688,
+  "key": "80678167a183091342e928ea523b15cd",
+  "sha256": "0c86f7ac028a42d612b08ea943e1e9f5bc4d3c68050343f6c3d1689d64fbff38",
+  "slot": "slow",
+  "text": "statue"
+ },
+ "B2U28-29.carrier.wav": {
+  "bytes": 0,
+  "key": "850a81d4579242e3206b1bab2660c91a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is statue"
+ },
+ "B2U28-3-natural.mp3": {
+  "bytes": 15508,
+  "key": "a00c30935bfecf3a7dd0913aee98dca8",
+  "sha256": "fc72314847cdea449d2379bc96cae93e0dacf7d0025b5d5e0141badc7e23401c",
+  "slot": "natural",
+  "text": "exhibit"
+ },
+ "B2U28-3-slow.mp3": {
+  "bytes": 19688,
+  "key": "fbf814d6cd8cfd4588a46b614780071d",
+  "sha256": "1e0cf2e0c8dc3d544ac33266b907eb2ca19f4def95977d1532abe10e27dfb92b",
+  "slot": "slow",
+  "text": "exhibit"
+ },
+ "B2U28-3.carrier.wav": {
+  "bytes": 0,
+  "key": "bb94ab092e9bf17161b0dc8c2ab23afd",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is exhibit"
+ },
+ "B2U28-30-natural.mp3": {
+  "bytes": 14254,
+  "key": "3c85506173c6176afe15fa31f5831035",
+  "sha256": "12c3635797efabc4b9cb79e61d663baac20296535fba909a459ab2ae96bef101",
+  "slot": "natural",
+  "text": "castle"
+ },
+ "B2U28-30-slow.mp3": {
+  "bytes": 18016,
+  "key": "d7655223f41539a8ba4a96a3117b0d6a",
+  "sha256": "03c3c3b9b880e9a275a78ed43089901b022e0fcc68b3591895d11ea90dcca544",
+  "slot": "slow",
+  "text": "castle"
+ },
+ "B2U28-30.carrier.wav": {
+  "bytes": 0,
+  "key": "fd14991e7a71e7b9439059e01c7e6608",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is castle"
+ },
+ "B2U28-31-natural.mp3": {
+  "bytes": 13000,
+  "key": "1d388d4810ae987af997fcb105d39094",
+  "sha256": "a2e9d9bff9c76eea9050351b5f352ace0b0c565842db7ead6efd0f911c3c6407",
+  "slot": "natural",
+  "text": "tower"
+ },
+ "B2U28-31-slow.mp3": {
+  "bytes": 17598,
+  "key": "62f0864bf68fc92f7e13db6bfea953b8",
+  "sha256": "61ee47ae292cfc6e022d08e10827d2c53431beb390ec1cc31504e5bd6748abdb",
+  "slot": "slow",
+  "text": "tower"
+ },
+ "B2U28-31.carrier.wav": {
+  "bytes": 0,
+  "key": "b7786f3d55e21efe480a767387aeb7f7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is tower"
+ },
+ "B2U28-32-natural.mp3": {
+  "bytes": 13418,
+  "key": "418acab7e26953996cfb06974a7b80a0",
+  "sha256": "48ef8c0c9cf69d9c5a47669f8e9762d803c3ca82e17551f96ea344390ced8e97",
+  "slot": "natural",
+  "text": "temple"
+ },
+ "B2U28-32-slow.mp3": {
+  "bytes": 15926,
+  "key": "1674e894b0abef3dfc9f3f99ae3c5eb8",
+  "sha256": "cee5be6ac100788442d225230e0f126ecaef778eaf2675a0c585de0ed81e2e1b",
+  "slot": "slow",
+  "text": "temple"
+ },
+ "B2U28-32.carrier.wav": {
+  "bytes": 0,
+  "key": "5ab8cfc65de448c3fbe6ef9889dfccf6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is temple"
+ },
+ "B2U28-33-natural.mp3": {
+  "bytes": 15090,
+  "key": "8160c1aa388b46053075840cafc05be4",
+  "sha256": "ccd531aeb6c07baa2470e9c17c02313aa19452ea5325adcbc06d843c38bc017d",
+  "slot": "natural",
+  "text": "date back"
+ },
+ "B2U28-33-slow.mp3": {
+  "bytes": 20524,
+  "key": "9e48ea3c653ac8422dd1496c715fe9f0",
+  "sha256": "4ebf11bd5a04968130f13375cd4d4ff729ae41c33f55f6dfc5fc743ce14afe97",
+  "slot": "slow",
+  "text": "date back"
+ },
+ "B2U28-33.carrier.wav": {
+  "bytes": 0,
+  "key": "8e134b3835308e0c1e216a25461e59db",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is date back"
+ },
+ "B2U28-34-natural.mp3": {
+  "bytes": 14672,
+  "key": "1c4c7d6a176072d2f7e2e5743a6396a2",
+  "sha256": "442b8ddc8a488b4b840eedfc2cbb955a29a63fcc167c112b3c2a1dc1f5eb27ec",
+  "slot": "natural",
+  "text": "bring back"
+ },
+ "B2U28-34-slow.mp3": {
+  "bytes": 20942,
+  "key": "da883a02e455b37a9cef8839d42dd583",
+  "sha256": "62406b9ba7d6e0025d4e2702de2c5a32a5604de5ba6b1314e28d7e1b05805b44",
+  "slot": "slow",
+  "text": "bring back"
+ },
+ "B2U28-34.carrier.wav": {
+  "bytes": 0,
+  "key": "c613d2783669a9d442cc802fe440c645",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is bring back"
+ },
+ "B2U28-35-natural.mp3": {
+  "bytes": 16344,
+  "key": "c3b6a239ad9c245cbdea4dd9a2e2bcc5",
+  "sha256": "db6a57bcfd0c5934c5f9723ef380229c10cff38ca40bd4588c8d17a58fa654be",
+  "slot": "natural",
+  "text": "pass away"
+ },
+ "B2U28-35-slow.mp3": {
+  "bytes": 21777,
+  "key": "e5c64b9117861ee55c628523a9b6d98b",
+  "sha256": "0939e653bffa447f6f8e1814c583f57160c22f91f6b989eb032f62fb4523ebc1",
+  "slot": "slow",
+  "text": "pass away"
+ },
+ "B2U28-35.carrier.wav": {
+  "bytes": 0,
+  "key": "f95dafd5be2ae93ddc17964f0a7f22d4",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is pass away"
+ },
+ "B2U28-4-natural.mp3": {
+  "bytes": 13000,
+  "key": "c47b210789d56647b8125d5a8493f127",
+  "sha256": "81208ddcf489d2fd2967ae156032db28f619026e7487fefeccdad525ca4d947c",
+  "slot": "natural",
+  "text": "relic"
+ },
+ "B2U28-4-slow.mp3": {
+  "bytes": 18434,
+  "key": "c9e45d9a425fa21d5df79d516ad3bf28",
+  "sha256": "6b89df0c9460a36373eb581d70a0f072d70da2046e7f29661517b25e1f82759f",
+  "slot": "slow",
+  "text": "relic"
+ },
+ "B2U28-4.carrier.wav": {
+  "bytes": 0,
+  "key": "36596805d3037f1d7e06a3b606544b07",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is relic"
+ },
+ "B2U28-5-natural.mp3": {
+  "bytes": 14254,
+  "key": "4489a9a0a7aa1d26573ad9d4b1e8c42b",
+  "sha256": "191b973698d1755ac1c837f99fd262e36e1191a9cb61b7fa3a8d9808b50810ba",
+  "slot": "natural",
+  "text": "portrait"
+ },
+ "B2U28-5-slow.mp3": {
+  "bytes": 17598,
+  "key": "a7eba80cd47a971c9dcb6e94595dfed9",
+  "sha256": "724668192573706e2ea411cd5b364e60ac5d24e7bf148f2c6d21b28a62cdd3b9",
+  "slot": "slow",
+  "text": "portrait"
+ },
+ "B2U28-5.carrier.wav": {
+  "bytes": 0,
+  "key": "caa4782608bcf9b281880f55800b705a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is portrait"
+ },
+ "B2U28-6-natural.mp3": {
+  "bytes": 15090,
+  "key": "7fa88ed1ce9590826216906cc915b364",
+  "sha256": "3a33504ece366684526abc542244b9ea0d2d91c9b8fc7c9e8bdffe30d66446bb",
+  "slot": "natural",
+  "text": "cabinet"
+ },
+ "B2U28-6-slow.mp3": {
+  "bytes": 18016,
+  "key": "3f59fd8c5688137c8a2abf7e372b958b",
+  "sha256": "d3f4b263bf40f1547f8acf6cc48fbd48b2d4b02b21dbe79b349ca638d4b3a1c5",
+  "slot": "slow",
+  "text": "cabinet"
+ },
+ "B2U28-6.carrier.wav": {
+  "bytes": 0,
+  "key": "ab64d030e4f6683558b676b8f066804a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is cabinet"
+ },
+ "B2U28-7-natural.mp3": {
+  "bytes": 14254,
+  "key": "26adfda7d307837fd3366a433365d873",
+  "sha256": "3ee188b4ba9c3e28978d1de2e4be62c4b3080a76069caa90799f1d902d91769e",
+  "slot": "natural",
+  "text": "frame"
+ },
+ "B2U28-7-slow.mp3": {
+  "bytes": 18016,
+  "key": "921c8893c0f5af46dc6722117b1fad80",
+  "sha256": "3346dd83401008f494cac4532315c7f1da9c24e91cd23ffc31068e5cb527d27d",
+  "slot": "slow",
+  "text": "frame"
+ },
+ "B2U28-7.carrier.wav": {
+  "bytes": 0,
+  "key": "af8b45d163695a7bb8ffa48f1d29c293",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is frame"
+ },
+ "B2U28-8-natural.mp3": {
+  "bytes": 13418,
+  "key": "358f8d5a3d9dc897bb855e909c842ff7",
+  "sha256": "41d8c816cb744be6b0aab203c0a984a37767548350d09649b5c770e8ae5285b7",
+  "slot": "natural",
+  "text": "preserve"
+ },
+ "B2U28-8-slow.mp3": {
+  "bytes": 18016,
+  "key": "46261100bb9862cd793af96340482530",
+  "sha256": "fc495004e700099ba369d46c3e335837527ed4cdeb47490e1c436da89b19de91",
+  "slot": "slow",
+  "text": "preserve"
+ },
+ "B2U28-8.carrier.wav": {
+  "bytes": 0,
+  "key": "ec5be6a28bc2a3ee5c832cc87ea5b42f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is preserve"
+ },
+ "B2U28-9-natural.mp3": {
+  "bytes": 15508,
+  "key": "f9475eb827596877b5c5adad5d2812bb",
+  "sha256": "0430c34a2399b8a9c0df4fed8e132111938fed4c01cc682dd137a89006c6f4fe",
+  "slot": "natural",
+  "text": "polish"
+ },
+ "B2U28-9-slow.mp3": {
+  "bytes": 19688,
+  "key": "c3346e0358cdbe917ee773a58f466f96",
+  "sha256": "51be34bf97e479c52a56c6bc82cd2873d48d7068ff64a86f9bd2c86245f5fc93",
+  "slot": "slow",
+  "text": "polish"
+ },
+ "B2U28-9.carrier.wav": {
+  "bytes": 0,
+  "key": "693e0625cadcf279b744323ba912cbc2",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is polish"
+ },
+ "B2U28S-1-sentence.mp3": {
+  "bytes": 55214,
+  "key": "3844f9748a1841a50cfbbd3cc41a380c",
+  "sha256": "487219c659941722768bf287bff916fb84e986699db812d9f375631e98369447",
+  "slot": "sentence",
+  "text": "The city calls the bridge heritage and the car park progress"
+ },
+ "B2U28S-10-sentence.mp3": {
+  "bytes": 48945,
+  "key": "540ac876c092de3fecf85e465ddf71ab",
+  "sha256": "2f267818d773d0d110892323d98245dab462cc7bfcf96edeeadeb3b2872326f6",
+  "slot": "sentence",
+  "text": "They rebuilt the gate from the stones that were still in the field"
+ },
+ "B2U28S-11-sentence.mp3": {
+  "bytes": 40168,
+  "key": "c056648060d20459cbc29216d052e9ff",
+  "sha256": "20766daa0ac7a921503eb3d862b61f768f8fe4394d5a6453f67407c9ed30c608",
+  "slot": "sentence",
+  "text": "The monument stands where the market used to stand"
+ },
+ "B2U28S-12-sentence.mp3": {
+  "bytes": 47691,
+  "key": "8c45af383ff95affc3384377d7bd05da",
+  "sha256": "b0d2886e2184cc720a75ff9980903402d8fc251227a8c9eba9c40bf6f47214d2",
+  "slot": "sentence",
+  "text": "The inscription has lost three letters and both dates"
+ },
+ "B2U28S-13-sentence.mp3": {
+  "bytes": 52288,
+  "key": "cec6d90458e22fbd8490cce5acf22c8d",
+  "sha256": "2dd2a252da34e590f7ffc1c44a58e479ef202421452e518aa6ac15adb0b16c6d",
+  "slot": "sentence",
+  "text": "The replica is in the hall and the original is in a vault"
+ },
+ "B2U28S-14-sentence.mp3": {
+  "bytes": 40168,
+  "key": "96a83fc36f59924f27a79bf77f95958d",
+  "sha256": "7db032da14bf1f32857ddc6d0d33e53e409e664e0a44f1b07147bc494546c059",
+  "slot": "sentence",
+  "text": "The new wing holds what the old wing could not"
+ },
+ "B2U28S-15-sentence.mp3": {
+  "bytes": 43093,
+  "key": "04d76bef1b82b894d4f3e9efce2787a8",
+  "sha256": "a3448d92e5d7a38916400ba827e35f4b7734dc70ee9f53f1d38272bdb11700de",
+  "slot": "sentence",
+  "text": "The memorial lists the names in the order they were found"
+ },
+ "B2U28S-16-sentence.mp3": {
+  "bytes": 48527,
+  "key": "7053000cd512c33133c67edfa686528f",
+  "sha256": "42a203ffb810c8870a418381d506c0efeb62af33be843194bf55b32332cb8130",
+  "slot": "sentence",
+  "text": "The city commemorates the fire every year with a silence"
+ },
+ "B2U28S-17-sentence.mp3": {
+  "bytes": 51035,
+  "key": "c78642b9a9c67d04109db454efbd4bb4",
+  "sha256": "ea1f4c4058736f57f8e68a7b46428e54b241a7697b34e9017146f89d01fa4341",
+  "slot": "sentence",
+  "text": "The objects belong to an era that ended with the railway"
+ },
+ "B2U28S-18-sentence.mp3": {
+  "bytes": 49363,
+  "key": "6512e1b97dd7dff54009b3b5069be168",
+  "sha256": "923c737622595168dc9286f00ef5d3ef6cb90102cc5d93e61b2b67969e8e7888",
+  "slot": "sentence",
+  "text": "The wall is a century older than the house it protects"
+ },
+ "B2U28S-19-sentence.mp3": {
+  "bytes": 53124,
+  "key": "036b7c02e11d59429a6617982007d49f",
+  "sha256": "3e308edca6499373bef5097806ad489ddb30ea49b3e3e4f38f8ea284a7a888d8",
+  "slot": "sentence",
+  "text": "The guide says ancient, and the label says second century"
+ },
+ "B2U28S-2-sentence.mp3": {
+  "bytes": 68589,
+  "key": "3b07ea91c08413e6ad6adfdc6fa5727f",
+  "sha256": "84fc913dbdd2a5109c108d48b19c5eabcc997a4480ef1c31836518fac9263a51",
+  "slot": "sentence",
+  "text": "The exhibition runs until March and then the objects go back into the dark"
+ },
+ "B2U28S-20-sentence.mp3": {
+  "bytes": 56468,
+  "key": "a41720c37b29c894ce92af4ca451dca4",
+  "sha256": "84c2d12d5b47f309d6dfb85ef0e0fb23d60104c0c8746a9970678855016ab6ef",
+  "slot": "sentence",
+  "text": "The remains of the wall are two metres high and one metre long"
+ },
+ "B2U28S-21-sentence.mp3": {
+  "bytes": 40586,
+  "key": "9806478fda8c88d27b2f2ec3af88a70b",
+  "sha256": "cac04468c36f530f9be70485ae9a70a1ba6010d3942b1ce2d2e84a4b67e78da8",
+  "slot": "sentence",
+  "text": "A ruin is a building that has stopped pretending"
+ },
+ "B2U28S-22-sentence.mp3": {
+  "bytes": 51453,
+  "key": "8da36bdc50322378764306548c6e810d",
+  "sha256": "2daab3213d06dc7a9adf900df8560e6d94b19383c13b94b0e1c847ee1fdae764",
+  "slot": "sentence",
+  "text": "The tradition is older than the museum that explains it"
+ },
+ "B2U28S-23-sentence.mp3": {
+  "bytes": 62737,
+  "key": "1244c4e669ba86110261d348d14662a6",
+  "sha256": "56e320853c0bc6e0eea9bcda896923bb9dedf9e692014964546a1db8f355f31a",
+  "slot": "sentence",
+  "text": "The traditional roof is the expensive one, which is why it is rare"
+ },
+ "B2U28S-24-sentence.mp3": {
+  "bytes": 45601,
+  "key": "b71a9b6c7c17561e70f3f53298a7b063",
+  "sha256": "e65baaf765ca312f139573cffa712e6fefbdee40055c3f4a4f8ac59e70cf918b",
+  "slot": "sentence",
+  "text": "Her ancestor built the wall and left no name on it"
+ },
+ "B2U28S-25-sentence.mp3": {
+  "bytes": 48945,
+  "key": "77808f306345bee8c702540238394f4e",
+  "sha256": "81bac0a3d5e3675c65ab12ffbb3010f1fce13c8bc68d4b3e017a2a6b6630df95",
+  "slot": "sentence",
+  "text": "The myth says the well never dried, and the well is dry"
+ },
+ "B2U28S-26-sentence.mp3": {
+  "bytes": 59394,
+  "key": "4758a9ec2b359dd7f8220b2e73fc6b2f",
+  "sha256": "7fe7165633b4e792c3cae0dd23c1a4fbc4d6e4c84957cfe2614120d5c275459c",
+  "slot": "sentence",
+  "text": "The chair is antique, which is why nobody is allowed to sit on it"
+ },
+ "B2U28S-27-sentence.mp3": {
+  "bytes": 54378,
+  "key": "1fda313d9a87bacb7f516e54b93f2546",
+  "sha256": "f9d2de14666ab84220fc6c99b68ba7d5ea3c5fa8adc9148fd5b7e2ce9a2a091a",
+  "slot": "sentence",
+  "text": "The colonial building is the one the label does not explain"
+ },
+ "B2U28S-28-sentence.mp3": {
+  "bytes": 61484,
+  "key": "6a8f3996e84e512bed4a32dcecf9bf40",
+  "sha256": "10e075828fcd56517b231cd5842dcbfd3e6bef54cce7c5b65db507cabac99fb5",
+  "slot": "sentence",
+  "text": "The site is a car park now, and the sign is the only stone left"
+ },
+ "B2U28S-29-sentence.mp3": {
+  "bytes": 53124,
+  "key": "00fcf7e44038abaca3d90dc43661c58d",
+  "sha256": "a62c35b28891b438e002918636a937fb9b571712054b15cfb8b7d0c2e6685664",
+  "slot": "sentence",
+  "text": "The statue was moved twice and nobody remembers why"
+ },
+ "B2U28S-3-sentence.mp3": {
+  "bytes": 48109,
+  "key": "e817908696489b60daa48e194001f00e",
+  "sha256": "0a44f8a67daf33ce02d6af61063c58dbd22338de876c881fcb5c9fed54b933da",
+  "slot": "sentence",
+  "text": "They exhibit the letters and keep the envelopes in a drawer"
+ },
+ "B2U28S-30-sentence.mp3": {
+  "bytes": 56050,
+  "key": "3c24de28ad615c6a4285b6a2aafd00a7",
+  "sha256": "abd05b4a520ac20521bcf8b29cf928939092d9b6558ad0053eed749031501bbc",
+  "slot": "sentence",
+  "text": "The castle was built to be seen from the road, not to be lived in"
+ },
+ "B2U28S-31-sentence.mp3": {
+  "bytes": 45183,
+  "key": "b02153f882500595ec964cc46cb66cd9",
+  "sha256": "48d5d40c842d5952cb5a9073780292c00bb0ae584e771a4ed48f31a59f3b7ede",
+  "slot": "sentence",
+  "text": "The tower is the only part the fire did not take"
+ },
+ "B2U28S-32-sentence.mp3": {
+  "bytes": 49363,
+  "key": "4590d1c74094c8aa3d34579fd6059593",
+  "sha256": "655331a879d8c291d84e4fe7bcec1f837cf9eefc82f1a5dbb24980d6073026fe",
+  "slot": "sentence",
+  "text": "The temple became a church, then a store, then a museum"
+ },
+ "B2U28S-33-sentence.mp3": {
+  "bytes": 43929,
+  "key": "9c2af575a407707c1bb4ab8c00c40b10",
+  "sha256": "61f1e34027d9c07d1eb1389ac1d400d5eb47781eec361101c97053c5816fb817",
+  "slot": "sentence",
+  "text": "The letters date back to the year the bridge opened"
+ },
+ "B2U28S-34-sentence.mp3": {
+  "bytes": 74858,
+  "key": "66396d96f27e1d644c75d45196d92378",
+  "sha256": "e9625278ff32f520a4f62c2f96293af4d66956693000d6b8b6253eb960b91577",
+  "slot": "sentence",
+  "text": "The museum will bring back the two panels it borrowed in 1970"
+ },
+ "B2U28S-35-sentence.mp3": {
+  "bytes": 54796,
+  "key": "ecbe00bdede112bd54532efd95aa0f6a",
+  "sha256": "3d75c9bc284e7eb12e74fe48f73174e495955876b18a8fdff73ddf854fef7dd6",
+  "slot": "sentence",
+  "text": "The last man who could read the inscription passed away in March"
+ },
+ "B2U28S-4-sentence.mp3": {
+  "bytes": 56886,
+  "key": "01d6457bc5c88f52af0ac86fe975083f",
+  "sha256": "2b09fac208bd1c13b72de8b21062ad846eb6ff32cdd9a52bdc5ca75b327208b8",
+  "slot": "sentence",
+  "text": "A relic is only a relic because the world around it is missing"
+ },
+ "B2U28S-5-sentence.mp3": {
+  "bytes": 48527,
+  "key": "283986f5575b5f00c7181d7405f4019c",
+  "sha256": "40db8bc9432e4b2c14e1e17b4d684646fbdc54e8a8319359a1fb74b2146ae20b",
+  "slot": "sentence",
+  "text": "The portrait is of a man nobody in the family can name"
+ },
+ "B2U28S-6-sentence.mp3": {
+  "bytes": 51453,
+  "key": "85495d76fe8b05a9e86a139e10710b48",
+  "sha256": "4f6a5133e17dd348f80287e31854b78c5e756e899f68d8a6793a9a26113e6522",
+  "slot": "sentence",
+  "text": "The cabinet keeps the dust off and the object out of reach"
+ },
+ "B2U28S-7-sentence.mp3": {
+  "bytes": 43929,
+  "key": "1b0afe1dda2f1cc8fec872ab56ecc7a2",
+  "sha256": "59b421ded19a3c97381ec9810d4a4d7972bd7b7f7b6ff60ee8d74934cda9da85",
+  "slot": "sentence",
+  "text": "The frame is older than the photograph inside it"
+ },
+ "B2U28S-8-sentence.mp3": {
+  "bytes": 53124,
+  "key": "a5dabc7ea2a3c3cc4b14820f4adcf9cf",
+  "sha256": "6b83816c8f993514e1a9c0f6b416696e33fa71c6635ac1661ff3955a72260293",
+  "slot": "sentence",
+  "text": "We preserve the wood by doing as little as possible to it"
+ },
+ "B2U28S-9-sentence.mp3": {
+  "bytes": 52288,
+  "key": "234c4486626376524f0fe859551d371b",
+  "sha256": "bd9b65a7de4b34d2fe698ffb59e9f2197a217b252d71c882070cae857097a96d",
+  "slot": "sentence",
+  "text": "Do not polish the brass; the marks are the year it was made"
+ }
+}

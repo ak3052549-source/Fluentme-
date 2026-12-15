@@ -20,6 +20,7 @@ IRREGULAR = {
     'break': ['broke', 'broken'],
     'bring': ['brought'],
     'build': ['built'],
+    'rebuild': ['rebuilt'],
     'burn': ['burnt', 'burned'],
     'buy': ['bought'],
     'catch': ['caught'],

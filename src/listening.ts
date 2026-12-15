@@ -1582,6 +1582,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
         { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
     ],
+    D177: [
+        { q: "In Listening 1, why does the label call the piece the bridge?", options: ["Because the last curator wrote it and nobody defended a rewrite.", "Because the piece is the whole bridge.", "Because the city ordered the label.", "Because the stone dates back to the bridge."], answer: 0, why: "\"The last curator wrote it and nobody has defended a rewrite.\"" },
+        { q: "In Listening 1, what did the museum lose when it cleaned the piece?", options: ["The carving.", "The line where the water ran.", "The inscription.", "The frame."], answer: 1, why: "\"The dust shows where the water ran. We cleaned it once, and lost the line.\"" },
+        { q: "In Listening 1, why can the inscription not travel?", options: ["It is too heavy for the van.", "It is cut into the stone, and the stone is the wall.", "The city has refused three loans.", "It belongs to the curator."], answer: 1, why: "\"Because it is cut into the stone, and the stone is the wall.\"" },
+    ],
+    D178: [
+        { q: "In Listening 2, how does Rami know two pieces are not from the frame?", options: ["The grain runs the other way and the polish is newer.", "They are painted a different colour.", "They are heavier than the others.", "The director told him."], answer: 0, why: "\"The grain runs the other way, and the polish is newer than the wood.\"" },
+        { q: "In Listening 2, why does Rami refuse to polish the frame?", options: ["The polish costs too much.", "A broken frame is a document, and a rebuilt one is furniture.", "The board has forbidden it.", "The wood is too new to polish."], answer: 1, why: "\"A broken frame from 1780 is a document, and a rebuilt one is furniture.\"" },
+        { q: "In Listening 2, what will the new wing hold?", options: ["The replicas.", "The originals.", "The workshop.", "The letters."], answer: 0, why: "\"The new wing will hold the replicas, and the originals will stay in the dark.\"" },
+    ],
+    D179: [
+        { q: "In Listening 3, why are there more names on the wall than in the guide?", options: ["The guide lists the ones the city paid for.", "The guide is out of date.", "The wall was built later.", "The guide lists only the survivors."], answer: 0, why: "\"The guide lists the ones the city paid for.\"" },
+        { q: "In Listening 3, what happened to the names that were left out?", options: ["They are in an archive that is not open on Wednesdays.", "They were added in 1990.", "They are on the guide's last page.", "They were cut into the other side."], answer: 0, why: "\"They are in an archive, and the archive is not open on Wednesdays.\"" },
+        { q: "In Listening 3, what does Nadia want?", options: ["The photograph back.", "The two names back on the wall.", "A new guide.", "The archive opened."], answer: 1, why: "\"I want the two names back on the wall, and I would take the photograph as well.\"" },
+    ],
     D174: [
         { q: "In Listening 1, what is the director's note about the entrance?", options: ["Nadia should take one step forward.", "Nadia should stand still and let the room wait.", "Nadia should whisper the first line.", "Nadia should wait for the laugh."], answer: 1, why: "\"The note is: stand still and let the room wait.\"" },
         { q: "In Listening 1, what does the director say about Nadia's trembling hands?", options: ["She should hide them.", "She should hold still with trembling hands.", "She should leave the stage.", "She should take a longer pause."], answer: 1, why: "\"Then hold still with trembling hands. The audience sees the choice, not the hands.\"" },
@@ -1784,6 +1799,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D174: { a: 'نادية', b: 'طارق' },
     D175: { a: 'سلمى', b: 'رامي' },
     D176: { a: 'نادية', b: 'مريم' },
+    D177: { a: 'مريم', b: 'سلمى' },
+    D178: { a: 'رامي', b: 'طارق' },
+    D179: { a: 'نادية', b: 'هناء' },
     D169: { a: 'رامي', b: 'سلمى' },
     D170: { a: 'رامي', b: 'الموظّفة' },
     D123: { a: 'سلمى', b: 'يوسف' },

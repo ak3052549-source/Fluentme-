@@ -37253,6 +37253,978 @@ var B2U27_AR = {
 	"B2U27-34": "يبرز",
 	"B2U27-35": "يمرّ على المشهد ببطء"
 };
+// src/data/b2u28.ts
+var B2U28 = [
+	{
+		"id": "B2U28-1",
+		"unit": "B2U28",
+		"en": "heritage",
+		"pos": "اسم",
+		"sense": "what a city inherits and chooses to keep",
+		"ex_en": "The city calls the bridge heritage and the car park progress",
+		"ex_ar": "تسمّي المدينة الجسر تراثًا والموقف تقدّمًا.",
+		"section": "B2U28S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-2",
+		"unit": "B2U28",
+		"en": "exhibition",
+		"pos": "اسم",
+		"sense": "the show a museum puts on for a season",
+		"ex_en": "The exhibition runs until March and then the objects go back into the dark",
+		"ex_ar": "المعرض مستمر حتى مارس ثم تعود القطع إلى الظلام.",
+		"section": "B2U28S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-3",
+		"unit": "B2U28",
+		"en": "exhibit",
+		"pos": "فعل",
+		"sense": "to show an object to the public",
+		"ex_en": "They exhibit the letters and keep the envelopes in a drawer",
+		"ex_ar": "يعرضون الرسائل ويحفظون الأظرف في درج.",
+		"section": "B2U28S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-4",
+		"unit": "B2U28",
+		"en": "relic",
+		"pos": "اسم",
+		"sense": "the object left from a world that has gone",
+		"ex_en": "A relic is only a relic because the world around it is missing",
+		"ex_ar": "الأثر أثر لأن العالم الذي حوله مفقود.",
+		"section": "B2U28S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-5",
+		"unit": "B2U28",
+		"en": "portrait",
+		"pos": "اسم",
+		"sense": "the picture of one person's face",
+		"ex_en": "The portrait is of a man nobody in the family can name",
+		"ex_ar": "الصورة الشخصية لرجل لا يعرف أحد في العائلة اسمه.",
+		"section": "B2U28S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-6",
+		"unit": "B2U28",
+		"en": "cabinet",
+		"pos": "اسم",
+		"sense": "the glass case an object lives in",
+		"ex_en": "The cabinet keeps the dust off and the object out of reach",
+		"ex_ar": "خزانة العرض تحفظ القطعة من الغبار وتبعدها عن المتناول.",
+		"section": "B2U28S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-7",
+		"unit": "B2U28",
+		"en": "frame",
+		"pos": "اسم",
+		"sense": "what holds a picture and keeps it flat",
+		"ex_en": "The frame is older than the photograph inside it",
+		"ex_ar": "الإطار أقدم من الصورة التي بداخله.",
+		"section": "B2U28S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-8",
+		"unit": "B2U28",
+		"en": "preserve",
+		"pos": "فعل",
+		"sense": "to keep it as it is, against time",
+		"ex_en": "We preserve the wood by doing as little as possible to it",
+		"ex_ar": "نحافظ على الخشب بأن نفعل به أقل ما يمكن.",
+		"section": "B2U28S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-9",
+		"unit": "B2U28",
+		"en": "polish",
+		"pos": "فعل",
+		"sense": "to bring the surface back without taking it away",
+		"ex_en": "Do not polish the brass; the marks are the year it was made",
+		"ex_ar": "لا تصقل النحاس؛ العلامات هي سنة صناعته.",
+		"section": "B2U28S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-10",
+		"unit": "B2U28",
+		"en": "rebuild",
+		"pos": "فعل",
+		"sense": "to build it again from what is left",
+		"ex_en": "They rebuilt the gate from the stones that were still in the field",
+		"ex_ar": "أعادوا بناء البوابة من الحجارة التي كانت ما زالت في الحقل.",
+		"section": "B2U28S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-11",
+		"unit": "B2U28",
+		"en": "monument",
+		"pos": "اسم",
+		"sense": "the stone that makes a memory public",
+		"ex_en": "The monument stands where the market used to stand",
+		"ex_ar": "النصب التذكاري يقف حيث كان السوق.",
+		"section": "B2U28S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-12",
+		"unit": "B2U28",
+		"en": "inscription",
+		"pos": "اسم",
+		"sense": "the words cut into the stone",
+		"ex_en": "The inscription has lost three letters and both dates",
+		"ex_ar": "فقد النقش ثلاثة حروف والتاريخين.",
+		"section": "B2U28S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-13",
+		"unit": "B2U28",
+		"en": "replica",
+		"pos": "اسم",
+		"sense": "the copy, made when the original cannot travel",
+		"ex_en": "The replica is in the hall and the original is in a vault",
+		"ex_ar": "النسخة في القاعة والأصل في خزانة محصّنة.",
+		"section": "B2U28S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-14",
+		"unit": "B2U28",
+		"en": "wing",
+		"pos": "اسم",
+		"sense": "one part of a building, added to the side",
+		"ex_en": "The new wing holds what the old wing could not",
+		"ex_ar": "الجناح الجديد يحمل ما لم يستطع القديم حمله.",
+		"section": "B2U28S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-15",
+		"unit": "B2U28",
+		"en": "memorial",
+		"pos": "اسم",
+		"sense": "the place built so a name is not lost",
+		"ex_en": "The memorial lists the names in the order they were found",
+		"ex_ar": "نصب الذكرى يسرد الأسماء بترتيب العثور عليها.",
+		"section": "B2U28S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-16",
+		"unit": "B2U28",
+		"en": "commemorate",
+		"pos": "فعل",
+		"sense": "to hold a date so it is not forgotten",
+		"ex_en": "The city commemorates the fire every year with a silence",
+		"ex_ar": "تحيي المدينة ذكرى الحريق كل عام بدقيقة صمت.",
+		"section": "B2U28S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-17",
+		"unit": "B2U28",
+		"en": "era",
+		"pos": "اسم",
+		"sense": "a stretch of time with one character",
+		"ex_en": "The objects belong to an era that ended with the railway",
+		"ex_ar": "القطع تنتمي إلى عصر انتهى مع السكة الحديد.",
+		"section": "B2U28S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-18",
+		"unit": "B2U28",
+		"en": "century",
+		"pos": "اسم",
+		"sense": "a hundred years",
+		"ex_en": "The wall is a century older than the house it protects",
+		"ex_ar": "السور أقدم بقرن من البيت الذي يحميه.",
+		"section": "B2U28S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-19",
+		"unit": "B2U28",
+		"en": "ancient",
+		"pos": "صفة",
+		"sense": "from a world before the last few hundred years",
+		"ex_en": "The guide says ancient, and the label says second century",
+		"ex_ar": "يقول المرشد قديم جدًا، ويكتب الملصق القرن الثاني.",
+		"section": "B2U28S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-20",
+		"unit": "B2U28",
+		"en": "remains",
+		"pos": "اسم",
+		"sense": "what is left of a building or a person",
+		"ex_en": "The remains of the wall are two metres high and one metre long",
+		"ex_ar": "بقايا السور متران ارتفاعًا ومتر طولًا.",
+		"section": "B2U28S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-21",
+		"unit": "B2U28",
+		"en": "ruin",
+		"pos": "اسم",
+		"sense": "the part that stands after the rest has gone",
+		"ex_en": "A ruin is a building that has stopped pretending",
+		"ex_ar": "الخرائب بناء توقّف عن التظاهر.",
+		"section": "B2U28S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-22",
+		"unit": "B2U28",
+		"en": "tradition",
+		"pos": "اسم",
+		"sense": "what a place does again every year",
+		"ex_en": "The tradition is older than the museum that explains it",
+		"ex_ar": "التقليد أقدم من المتحف الذي يشرحه.",
+		"section": "B2U28S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-23",
+		"unit": "B2U28",
+		"en": "traditional",
+		"pos": "صفة",
+		"sense": "done the way the place has always done it",
+		"ex_en": "The traditional roof is the expensive one, which is why it is rare",
+		"ex_ar": "السقف التقليدي هو المكلف، ولهذا هو نادر.",
+		"section": "B2U28S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-24",
+		"unit": "B2U28",
+		"en": "ancestor",
+		"pos": "اسم",
+		"sense": "the person in your family before you",
+		"ex_en": "Her ancestor built the wall and left no name on it",
+		"ex_ar": "سلفها بنى السور ولم يترك عليه اسمًا.",
+		"section": "B2U28S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-25",
+		"unit": "B2U28",
+		"en": "myth",
+		"pos": "اسم",
+		"sense": "the story that explains without being true",
+		"ex_en": "The myth says the well never dried, and the well is dry",
+		"ex_ar": "تقول الأسطورة إن البئر لم يجفّ، والبئر جاف.",
+		"section": "B2U28S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-26",
+		"unit": "B2U28",
+		"en": "antique",
+		"pos": "صفة",
+		"sense": "old enough to be worth keeping",
+		"ex_en": "The chair is antique, which is why nobody is allowed to sit on it",
+		"ex_ar": "الكرسي عتيق، ولهذا لا يُسمح لأحد بالجلوس عليه.",
+		"section": "B2U28S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-27",
+		"unit": "B2U28",
+		"en": "colonial",
+		"pos": "صفة",
+		"sense": "built or left by the power that ruled here",
+		"ex_en": "The colonial building is the one the label does not explain",
+		"ex_ar": "المبنى الاستعماري هو الذي لا يشرحه الملصق.",
+		"section": "B2U28S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-28",
+		"unit": "B2U28",
+		"en": "site",
+		"pos": "اسم",
+		"sense": "the place itself, marked on a map",
+		"ex_en": "The site is a car park now, and the sign is the only stone left",
+		"ex_ar": "الموقع موقف سيارات الآن، واللافتة هي الحجر الوحيد الباقي.",
+		"section": "B2U28S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-29",
+		"unit": "B2U28",
+		"en": "statue",
+		"pos": "اسم",
+		"sense": "the person made in stone",
+		"ex_en": "The statue was moved twice and nobody remembers why",
+		"ex_ar": "نُقل التمثال مرتين ولا أحد يتذكر لماذا.",
+		"section": "B2U28S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-30",
+		"unit": "B2U28",
+		"en": "castle",
+		"pos": "اسم",
+		"sense": "the walled house built to be defended",
+		"ex_en": "The castle was built to be seen from the road, not to be lived in",
+		"ex_ar": "بُنيت القلعة لتُرى من الطريق، لا لتُسكن.",
+		"section": "B2U28S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-31",
+		"unit": "B2U28",
+		"en": "tower",
+		"pos": "اسم",
+		"sense": "the part that rises above the rest",
+		"ex_en": "The tower is the only part the fire did not take",
+		"ex_ar": "البرج هو الجزء الوحيد الذي لم تأخذه النار.",
+		"section": "B2U28S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-32",
+		"unit": "B2U28",
+		"en": "temple",
+		"pos": "اسم",
+		"sense": "the building made for a god",
+		"ex_en": "The temple became a church, then a store, then a museum",
+		"ex_ar": "صار المعبد كنيسة، ثم مخزنًا، ثم متحفًا.",
+		"section": "B2U28S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-33",
+		"unit": "B2U28",
+		"en": "date back",
+		"pos": "فعل مركب",
+		"sense": "to have existed since a stated time",
+		"ex_en": "The letters date back to the year the bridge opened",
+		"ex_ar": "الرسائل يعود تاريخها إلى سنة افتتاح الجسر.",
+		"section": "B2U28S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-34",
+		"unit": "B2U28",
+		"en": "bring back",
+		"pos": "فعل مركب",
+		"sense": "to return an object to where it belongs",
+		"ex_en": "The museum will bring back the two panels it borrowed in 1970",
+		"ex_ar": "سيعيد المتحف اللوحتين اللتين استعارهما عام 1970.",
+		"section": "B2U28S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U28-35",
+		"unit": "B2U28",
+		"en": "pass away",
+		"pos": "فعل مركب",
+		"sense": "to die, said politely",
+		"ex_en": "The last man who could read the inscription passed away in March",
+		"ex_ar": "آخر رجل كان يستطيع قراءة النقش توفّي في مارس.",
+		"section": "B2U28S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U28_PATTERNS = [{
+	"id": "B2U28-P1",
+	"unit": "B2U28",
+	"frame": "take down",
+	"title_ar": "ينزل شيئًا من موضعه",
+	"en": "They took down the portrait to clean the wall behind it.",
+	"ar": "أنزلوا الصورة الشخصية لينظّفوا الحائط خلفها.",
+	"when_ar": "نستخدم take down لإزالة شيء معلّق أو قائم. والفعل قابل للفصل: take the sign down أو take down the sign، وإذا كان المفعول ضميرًا وجب الفصل: take it down.",
+	"examples": [
+		{
+			"en": "They took down the portrait to clean the wall behind it.",
+			"ok": true
+		},
+		{
+			"en": "Take the sign down before the visitors arrive.",
+			"ok": true
+		},
+		{
+			"en": "The old map was taken down in 1998 and never replaced.",
+			"ok": true
+		},
+		{
+			"en": "They took down the wall the portrait.",
+			"ok": false,
+			"why_ar": "take down يأخذ الشيء الذي يُنزَل: took down the portrait"
+		},
+		{
+			"en": "They took the portrait down off.",
+			"ok": false,
+			"why_ar": "لا حرف جرّ ثانٍ بعد down: took the portrait down"
+		}
+	]
+}];
+var B2U28_UNIT = {
+	"id": "B2U28",
+	"level": "B2",
+	"title_ar": "تراث المدينة في معرض",
+	"title_en": "Explain a heritage display",
+	"goal_ar": "تشرح تراث المدينة في معرض: تقول ما هي القطعة، وكم عمرها، ولماذا هي في خزانة عرض لا حيث وُجدت.",
+	"vocab_ids": [
+		"B2U28-1",
+		"B2U28-2",
+		"B2U28-3",
+		"B2U28-4",
+		"B2U28-5",
+		"B2U28-6",
+		"B2U28-7",
+		"B2U28-8",
+		"B2U28-9",
+		"B2U28-10",
+		"B2U28-11",
+		"B2U28-12",
+		"B2U28-13",
+		"B2U28-14",
+		"B2U28-15",
+		"B2U28-16",
+		"B2U28-17",
+		"B2U28-18",
+		"B2U28-19",
+		"B2U28-20",
+		"B2U28-21",
+		"B2U28-22",
+		"B2U28-23",
+		"B2U28-24",
+		"B2U28-25",
+		"B2U28-26",
+		"B2U28-27",
+		"B2U28-28",
+		"B2U28-29",
+		"B2U28-30",
+		"B2U28-31",
+		"B2U28-32",
+		"B2U28-33",
+		"B2U28-34",
+		"B2U28-35"
+	],
+	"sections": [
+		{
+			"id": "B2U28S1",
+			"title_ar": "المعرض",
+			"vocab_ids": [
+				"B2U28-1",
+				"B2U28-2",
+				"B2U28-3",
+				"B2U28-4",
+				"B2U28-5",
+				"B2U28-6",
+				"B2U28-7"
+			]
+		},
+		{
+			"id": "B2U28S2",
+			"title_ar": "الترميم",
+			"vocab_ids": [
+				"B2U28-8",
+				"B2U28-9",
+				"B2U28-10",
+				"B2U28-11",
+				"B2U28-12",
+				"B2U28-13",
+				"B2U28-14"
+			]
+		},
+		{
+			"id": "B2U28S3",
+			"title_ar": "النصب",
+			"vocab_ids": [
+				"B2U28-15",
+				"B2U28-16",
+				"B2U28-17",
+				"B2U28-18",
+				"B2U28-19",
+				"B2U28-20",
+				"B2U28-21"
+			]
+		},
+		{
+			"id": "B2U28S4",
+			"title_ar": "الحكاية",
+			"vocab_ids": [
+				"B2U28-22",
+				"B2U28-23",
+				"B2U28-24",
+				"B2U28-25",
+				"B2U28-26",
+				"B2U28-27"
+			]
+		},
+		{
+			"id": "B2U28S5",
+			"title_ar": "المدينة",
+			"vocab_ids": [
+				"B2U28-28",
+				"B2U28-29",
+				"B2U28-30",
+				"B2U28-31",
+				"B2U28-32",
+				"B2U28-33",
+				"B2U28-34",
+				"B2U28-35"
+			]
+		}
+	]
+};
+// src/data/b2u28grammar.ts
+var B2U28_GRAMMAR = [{
+	"id": "B2G28",
+	"unit": "B2U28",
+	"level": "B2",
+	"order": 125,
+	"guide_before_practice": true,
+	"title_ar": "as if / as though + الماضي",
+	"title_en": "as if / as though + past form",
+	"rule_ar": "نستخدم as if / as though + الماضي البسيط حين يكون المظهر غير حقيقي في الحاضر: He talks as if he owned the bridge. ونستخدم as if + الماضي التام حين يشير المظهر إلى ما قبل: She spoke as if she had seen the fire. ولا نستخدم المضارع بعد as if في هذا المعنى.",
+	"forms": [
+		{
+			"label": "مظهر في الحاضر",
+			"example": "The guide talks as if the wall were still standing."
+		},
+		{
+			"label": "مظهر في الماضي",
+			"example": "He described the market as though he had been there."
+		},
+		{
+			"label": "مع it looks",
+			"example": "It looks as if the frame were made for another picture."
+		}
+	],
+	"examples": [
+		"The guide talks as if the wall were still standing.",
+		"He described the market as though he had been there.",
+		"It looks as if the frame were made for another picture."
+	],
+	"example": "The guide talks as if the wall were still standing. / He described the market as though he had been there. / It looks as if the frame were made for another picture.",
+	"common_mistake_ar": "الخطأ|\nHe talks as if he owns the bridge.\nالصواب|\nHe talks as if he owned the bridge.\n",
+	"words_used": ["B2U28-7"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence describes an appearance that is not true now?",
+		"options": [
+			"The visitor speaks as though he had built the wall himself.",
+			"The visitor speaks as though he built the wall.",
+			"The visitor speaks as though he builds the wall.",
+			"The visitor speaks as though he will build the wall."
+		],
+		"answer": 1,
+		"why": "as though + past simple marks an appearance that is not literally true now."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence looks back before the moment of speaking?",
+		"options": [
+			"The restorer behaved as if he had seen the fire.",
+			"The restorer behaved as if he saw the fire.",
+			"The restorer behaved as if he sees the fire.",
+			"The restorer behaved as if he would see the fire."
+		],
+		"answer": 0,
+		"why": "as if + past perfect points to something earlier than the moment described."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u28dialogues.ts
+var B2U28_DIALOGUES = [
+	{
+		"id": "D177",
+		"title_ar": "المعرض",
+		"title_en": "The exhibition",
+		"scene_ar": "السبت، قاعة في المتحف، وخزانة عرض عليها ملصق لم يُعَد كتابته منذ 1994.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Is this the bridge, or a piece of the bridge?",
+				"ar": "هذا الجسر، أم قطعة من الجسر؟"
+			},
+			{
+				"who": "B",
+				"en": "A piece. Four metres of parapet, and the label calls it the bridge.",
+				"ar": "قطعة. أربعة أمتار من السور، والملصق يسمّيها الجسر."
+			},
+			{
+				"who": "A",
+				"en": "Then the label is wrong.",
+				"ar": "إذن الملصق خاطئ."
+			},
+			{
+				"who": "B",
+				"en": "The label is a decision. The last curator wrote it and nobody has defended a rewrite.",
+				"ar": "الملصق قرار. كتبه أمين المتحف السابق ولم يدافع أحد عن إعادة كتابته."
+			},
+			{
+				"who": "A",
+				"en": "How old is the piece?",
+				"ar": "كم عمر القطعة؟"
+			},
+			{
+				"who": "B",
+				"en": "The stone dates back to the eighteenth century, and the carving is later.",
+				"ar": "الحجر يعود إلى القرن الثامن عشر، والنقش متأخر عنه."
+			},
+			{
+				"who": "A",
+				"en": "So two hands, a hundred years apart.",
+				"ar": "إذن يدان تفصلهما مئة سنة."
+			},
+			{
+				"who": "B",
+				"en": "Three hands. The third one repaired it in 1950 and signed nothing.",
+				"ar": "ثلاث أيدٍ. الثالثة أصلحته عام 1950 ولم توقّع."
+			},
+			{
+				"who": "A",
+				"en": "And the portrait beside it?",
+				"ar": "والصورة بجانبها؟"
+			},
+			{
+				"who": "B",
+				"en": "The portrait is of the engineer, and the frame is older than the photograph.",
+				"ar": "الصورة للمهندس، والإطار أقدم من الصورة."
+			},
+			{
+				"who": "A",
+				"en": "That is a strange thing to put in a glass cabinet.",
+				"ar": "هذا شيء غريب لوضعه في خزانة عرض."
+			},
+			{
+				"who": "B",
+				"en": "The cabinet keeps the dust off, and the dust was doing the work.",
+				"ar": "الخزانة تحفظ القطعة من الغبار، والغبار كان يقوم بالعمل."
+			},
+			{
+				"who": "A",
+				"en": "What work?",
+				"ar": "أي عمل؟"
+			},
+			{
+				"who": "B",
+				"en": "The dust shows where the water ran. We cleaned it once, and lost the line.",
+				"ar": "الغبار يبيّن أين جرى الماء. نظّفناه مرة، وفقدنا الخط."
+			},
+			{
+				"who": "A",
+				"en": "So you preserve by leaving things alone.",
+				"ar": "إذن تحافظون بترك الأشياء كما هي."
+			},
+			{
+				"who": "B",
+				"en": "Mostly. And by refusing three loans a year.",
+				"ar": "في الأغلب. وبأن نرفض ثلاث إعارات في السنة."
+			},
+			{
+				"who": "A",
+				"en": "Do people ask to borrow the bridge?",
+				"ar": "هل يطلب الناس استعارة الجسر؟"
+			},
+			{
+				"who": "B",
+				"en": "They ask for the inscription, and the inscription cannot travel.",
+				"ar": "يطلبون النقش، والنقش لا يسافر."
+			},
+			{
+				"who": "A",
+				"en": "Why not?",
+				"ar": "ولماذا؟"
+			},
+			{
+				"who": "B",
+				"en": "Because it is cut into the stone, and the stone is the wall.",
+				"ar": "لأنه محفور في الحجر، والحجر هو السور."
+			}
+		]
+	},
+	{
+		"id": "D178",
+		"title_ar": "الترميم",
+		"title_en": "The restoration",
+		"scene_ar": "الاثنين، ورشة خلف المتحف، وطاولة عليها أربع قطع من إطار.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Four pieces, and two of them are not from this frame.",
+				"ar": "أربع قطع، واثنتان منها ليست من هذا الإطار."
+			},
+			{
+				"who": "B",
+				"en": "How can you tell?",
+				"ar": "كيف تعرف؟"
+			},
+			{
+				"who": "A",
+				"en": "The grain runs the other way, and the polish is newer than the wood.",
+				"ar": "العروق تجري في الاتجاه الآخر، والصقل أحدث من الخشب."
+			},
+			{
+				"who": "B",
+				"en": "So somebody rebuilt it in the fifties.",
+				"ar": "إذن أحدهم أعاد بناءه في الخمسينيات."
+			},
+			{
+				"who": "A",
+				"en": "Somebody rebuilt it badly, which is the same thing and worse.",
+				"ar": "أحدهم أعاده بشكل رديء، وهذا الشيء نفسه وأسوأ."
+			},
+			{
+				"who": "B",
+				"en": "What do you want to do?",
+				"ar": "ماذا تريد أن تفعل؟"
+			},
+			{
+				"who": "A",
+				"en": "Preserve what is here, and stop. No polish, no new wood.",
+				"ar": "أحافظ على ما هو موجود وأتوقف. لا صقل، ولا خشب جديد."
+			},
+			{
+				"who": "B",
+				"en": "The board will ask why the frame is still broken.",
+				"ar": "سيسأل مجلس الإدارة لماذا الإطار ما زال مكسورًا."
+			},
+			{
+				"who": "A",
+				"en": "Then tell them a broken frame from 1780 is a document, and a rebuilt one is furniture.",
+				"ar": "إذن قل لهم إن إطارًا مكسورًا من 1780 وثيقة، وإطارًا معاد البناء أثاث."
+			},
+			{
+				"who": "B",
+				"en": "They will not like it.",
+				"ar": "لن يعجبهم هذا."
+			},
+			{
+				"who": "A",
+				"en": "They will like the invoice less.",
+				"ar": "سيعجبهم الفاتورة أقل."
+			},
+			{
+				"who": "B",
+				"en": "And the portrait itself?",
+				"ar": "والصورة نفسها؟"
+			},
+			{
+				"who": "A",
+				"en": "The portrait stays as it is. It has been in the light for eighty years and it looks as if it were painted yesterday.",
+				"ar": "الصورة تبقى كما هي. كانت في الضوء ثمانين سنة وتبدو كأنها رُسمت أمس."
+			},
+			{
+				"who": "B",
+				"en": "It does not look like yesterday to me.",
+				"ar": "لا تبدو لي كالأمس."
+			},
+			{
+				"who": "A",
+				"en": "That is because you know what it cost. The visitor does not.",
+				"ar": "لأنك تعرف كم كلّفت. الزائر لا يعرف."
+			},
+			{
+				"who": "B",
+				"en": "And the new wing?",
+				"ar": "والجناح الجديد؟"
+			},
+			{
+				"who": "A",
+				"en": "The new wing will hold the replicas, and the originals will stay in the dark.",
+				"ar": "الجناح الجديد سيحمل النسخ، وتبقى الأصلية في الظلام."
+			},
+			{
+				"who": "B",
+				"en": "Visitors will complain about replicas.",
+				"ar": "سيشكو الزوار من النسخ."
+			},
+			{
+				"who": "A",
+				"en": "Visitors complain about glass too, and the glass stays.",
+				"ar": "الزوار يشكون من الزجاج أيضًا، والزجاج يبقى."
+			},
+			{
+				"who": "B",
+				"en": "How long for the frame?",
+				"ar": "كم يستغرق الإطار؟"
+			},
+			{
+				"who": "A",
+				"en": "Three weeks, and two of them are me deciding not to touch it.",
+				"ar": "ثلاثة أسابيع، واثنان منها أنا أقرّر ألا ألمسه."
+			}
+		]
+	},
+	{
+		"id": "D179",
+		"title_ar": "النصب",
+		"title_en": "The memorial",
+		"scene_ar": "الأربعاء، النصب، وقائمة أسماء محفورة في السور.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "There are more names here than in the guide.",
+				"ar": "الأسماء هنا أكثر منها في الدليل."
+			},
+			{
+				"who": "B",
+				"en": "The guide lists the ones the city paid for.",
+				"ar": "الدليل يسرد الأسماء التي دفعت المدينة من أجلها."
+			},
+			{
+				"who": "A",
+				"en": "That is a strange sentence.",
+				"ar": "هذه جملة غريبة."
+			},
+			{
+				"who": "B",
+				"en": "It is a true one. The memorial was rebuilt in 1990 and the list was decided then.",
+				"ar": "لكنها صحيحة. أُعيد بناء النصب عام 1990 وقُرّرت القائمة حينها."
+			},
+			{
+				"who": "A",
+				"en": "And the names that were left out?",
+				"ar": "والأسماء التي استُبعدت؟"
+			},
+			{
+				"who": "B",
+				"en": "They are in an archive, and the archive is not open on Wednesdays.",
+				"ar": "في أرشيف، والأرشيف لا يفتح الأربعاء."
+			},
+			{
+				"who": "A",
+				"en": "My great-grandfather is on this wall.",
+				"ar": "جدّ جدي على هذا السور."
+			},
+			{
+				"who": "B",
+				"en": "Which line?",
+				"ar": "أي سطر؟"
+			},
+			{
+				"who": "A",
+				"en": "Third from the bottom, and the inscription has lost a letter.",
+				"ar": "الثالث من الأسفل، وفقد النقش حرفًا."
+			},
+			{
+				"who": "B",
+				"en": "Then somebody will read it wrong in fifty years.",
+				"ar": "إذن سيقرأه أحدهم خطأ بعد خمسين سنة."
+			},
+			{
+				"who": "A",
+				"en": "Somebody already does. My cousin reads it as a different name.",
+				"ar": "أحدهم يقرأه خطأ الآن. ابن عمي يقرأه اسمًا آخر."
+			},
+			{
+				"who": "B",
+				"en": "Does the city commemorate the date?",
+				"ar": "وهل تحيي المدينة الذكرى؟"
+			},
+			{
+				"who": "A",
+				"en": "Once a year, with a silence, and the silence is shorter every year.",
+				"ar": "مرة في السنة، بدقيقة صمت، والصمت يقصر كل عام."
+			},
+			{
+				"who": "B",
+				"en": "That is how a memorial becomes a monument and then a wall.",
+				"ar": "هكذا يصبح نصب الذكرى نصبًا تذكاريًا ثم سورًا."
+			},
+			{
+				"who": "A",
+				"en": "My grandmother passed away in March, and she was the last one who knew the whole list.",
+				"ar": "توفّيت جدّتي في مارس، وكانت آخر من يعرف القائمة كاملة."
+			},
+			{
+				"who": "B",
+				"en": "Did she write it down?",
+				"ar": "هل كتبتها؟"
+			},
+			{
+				"who": "A",
+				"en": "She wrote it on the back of a photograph, and the photograph is in the cabinet.",
+				"ar": "كتبتها على ظهر صورة، والصورة في خزانة العرض."
+			},
+			{
+				"who": "B",
+				"en": "Then the museum has the list and the wall does not.",
+				"ar": "إذن القائمة عند المتحف وليست على السور."
+			},
+			{
+				"who": "A",
+				"en": "The museum has it, and the museum exhibits what it decides.",
+				"ar": "المتحف يملكها، والمتحف يعرض ما يقرّره."
+			},
+			{
+				"who": "B",
+				"en": "Do you want the photograph back?",
+				"ar": "أتريدين استعادة الصورة؟"
+			},
+			{
+				"who": "A",
+				"en": "I want the two names back on the wall, and I would take the photograph as well.",
+				"ar": "أريد الاسمين عائدين إلى السور، وآخذ الصورة كذلك."
+			},
+			{
+				"who": "B",
+				"en": "Then ask them to bring back the panel and not the photograph.",
+				"ar": "إذن اطلبي منهم أن يعيدوا اللوحة لا الصورة."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u28.ts
+var B2U28_AR = {
+	"B2U28-1": "تراث",
+	"B2U28-2": "معرض",
+	"B2U28-3": "يعرض",
+	"B2U28-4": "أثر",
+	"B2U28-5": "صورة شخصية",
+	"B2U28-6": "خزانة عرض",
+	"B2U28-7": "إطار",
+	"B2U28-8": "يحافظ على",
+	"B2U28-9": "يصقل",
+	"B2U28-10": "يعيد البناء",
+	"B2U28-11": "نصب تذكاري",
+	"B2U28-12": "نقش",
+	"B2U28-13": "نسخة",
+	"B2U28-14": "جناح",
+	"B2U28-15": "نصب للذكرى",
+	"B2U28-16": "يحيي ذكرى",
+	"B2U28-17": "عصر",
+	"B2U28-18": "قرن",
+	"B2U28-19": "قديم جدًا",
+	"B2U28-20": "بقايا",
+	"B2U28-21": "خرائب",
+	"B2U28-22": "تقليد",
+	"B2U28-23": "تقليدي",
+	"B2U28-24": "سلف",
+	"B2U28-25": "أسطورة",
+	"B2U28-26": "عتيق",
+	"B2U28-27": "استعماري",
+	"B2U28-28": "موقع",
+	"B2U28-29": "تمثال",
+	"B2U28-30": "قلعة",
+	"B2U28-31": "برج",
+	"B2U28-32": "معبد",
+	"B2U28-33": "يعود تاريخه إلى",
+	"B2U28-34": "يعيد",
+	"B2U28-35": "يتوفى"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -64972,7 +65944,8 @@ var UNITS = [
 	B2U24,
 	B2U25,
 	B2U26,
-	B2U27
+	B2U27,
+	B2U28
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -65015,7 +65988,8 @@ var AR_FILES = {
 	B2U24: B2U24_AR,
 	B2U25: B2U25_AR,
 	B2U26: B2U26_AR,
-	B2U27: B2U27_AR
+	B2U27: B2U27_AR,
+	B2U28: B2U28_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -65069,7 +66043,8 @@ var D = {
 		B2U24_UNIT,
 		B2U25_UNIT,
 		B2U26_UNIT,
-		B2U27_UNIT
+		B2U27_UNIT,
+		B2U28_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -65116,7 +66091,8 @@ var D = {
 		...B2U24_GRAMMAR,
 		...B2U25_GRAMMAR,
 		...B2U26_GRAMMAR,
-		...B2U27_GRAMMAR
+		...B2U27_GRAMMAR,
+		...B2U28_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -65163,7 +66139,8 @@ var D = {
 		...B2U24_DIALOGUES,
 		...B2U25_DIALOGUES,
 		...B2U26_DIALOGUES,
-		...B2U27_DIALOGUES
+		...B2U27_DIALOGUES,
+		...B2U28_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -65210,7 +66187,8 @@ var D = {
 		...B2U24_PATTERNS,
 		...B2U25_PATTERNS,
 		...B2U26_PATTERNS,
-		...B2U27_PATTERNS
+		...B2U27_PATTERNS,
+		...B2U28_PATTERNS
 	]
 };
 // src/ar.ts
@@ -71239,6 +72217,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\""
 		}
 	],
+	D177: [
+		{
+			q: "In Listening 1, why does the label call the piece the bridge?",
+			options: [
+				"Because the last curator wrote it and nobody defended a rewrite.",
+				"Because the piece is the whole bridge.",
+				"Because the city ordered the label.",
+				"Because the stone dates back to the bridge."
+			],
+			answer: 0,
+			why: "\"The last curator wrote it and nobody has defended a rewrite.\""
+		},
+		{
+			q: "In Listening 1, what did the museum lose when it cleaned the piece?",
+			options: [
+				"The carving.",
+				"The line where the water ran.",
+				"The inscription.",
+				"The frame."
+			],
+			answer: 1,
+			why: "\"The dust shows where the water ran. We cleaned it once, and lost the line.\""
+		},
+		{
+			q: "In Listening 1, why can the inscription not travel?",
+			options: [
+				"It is too heavy for the van.",
+				"It is cut into the stone, and the stone is the wall.",
+				"The city has refused three loans.",
+				"It belongs to the curator."
+			],
+			answer: 1,
+			why: "\"Because it is cut into the stone, and the stone is the wall.\""
+		}
+	],
+	D178: [
+		{
+			q: "In Listening 2, how does Rami know two pieces are not from the frame?",
+			options: [
+				"The grain runs the other way and the polish is newer.",
+				"They are painted a different colour.",
+				"They are heavier than the others.",
+				"The director told him."
+			],
+			answer: 0,
+			why: "\"The grain runs the other way, and the polish is newer than the wood.\""
+		},
+		{
+			q: "In Listening 2, why does Rami refuse to polish the frame?",
+			options: [
+				"The polish costs too much.",
+				"A broken frame is a document, and a rebuilt one is furniture.",
+				"The board has forbidden it.",
+				"The wood is too new to polish."
+			],
+			answer: 1,
+			why: "\"A broken frame from 1780 is a document, and a rebuilt one is furniture.\""
+		},
+		{
+			q: "In Listening 2, what will the new wing hold?",
+			options: [
+				"The replicas.",
+				"The originals.",
+				"The workshop.",
+				"The letters."
+			],
+			answer: 0,
+			why: "\"The new wing will hold the replicas, and the originals will stay in the dark.\""
+		}
+	],
+	D179: [
+		{
+			q: "In Listening 3, why are there more names on the wall than in the guide?",
+			options: [
+				"The guide lists the ones the city paid for.",
+				"The guide is out of date.",
+				"The wall was built later.",
+				"The guide lists only the survivors."
+			],
+			answer: 0,
+			why: "\"The guide lists the ones the city paid for.\""
+		},
+		{
+			q: "In Listening 3, what happened to the names that were left out?",
+			options: [
+				"They are in an archive that is not open on Wednesdays.",
+				"They were added in 1990.",
+				"They are on the guide's last page.",
+				"They were cut into the other side."
+			],
+			answer: 0,
+			why: "\"They are in an archive, and the archive is not open on Wednesdays.\""
+		},
+		{
+			q: "In Listening 3, what does Nadia want?",
+			options: [
+				"The photograph back.",
+				"The two names back on the wall.",
+				"A new guide.",
+				"The archive opened."
+			],
+			answer: 1,
+			why: "\"I want the two names back on the wall, and I would take the photograph as well.\""
+		}
+	],
 	D174: [
 		{
 			q: "In Listening 1, what is the director's note about the entrance?",
@@ -72168,6 +73251,18 @@ var LISTEN_ROLES = {
 		a: "نادية",
 		b: "مريم"
 	},
+	D177: {
+		a: "مريم",
+		b: "سلمى"
+	},
+	D178: {
+		a: "رامي",
+		b: "طارق"
+	},
+	D179: {
+		a: "نادية",
+		b: "هناء"
+	},
 	D169: {
 		a: "رامي",
 		b: "سلمى"
@@ -72356,6 +73451,9 @@ var DLG_AUDIO = {
 	D174: "/assets/D174-CfoKT7l8.mp3",
 	D175: "/assets/D175-DvXMuc7q.mp3",
 	D176: "/assets/D176-BL3abkq8.mp3",
+	D177: "/assets/D177-DAlUqw3t.mp3",
+	D178: "/assets/D178-DC8Kh_Q-.mp3",
+	D179: "/assets/D179-CN22cM8a.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -77363,6 +78461,181 @@ var B2U27_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u28exam.ts
+var B2U28_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The city calls the bridge ___ and the car park progress.",
+		"options": [
+			"heritage",
+			"ruin",
+			"replica",
+			"frame"
+		],
+		"answer": 0,
+		"why": "Heritage is what a city inherits and chooses to keep."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is older than the photograph inside it.",
+		"options": [
+			"exhibition",
+			"frame",
+			"portrait",
+			"polish"
+		],
+		"answer": 1,
+		"why": "The frame is older than the photograph it holds."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "A ___ is the copy, made when the original cannot travel.",
+		"options": [
+			"relic",
+			"replica",
+			"cabinet",
+			"era"
+		],
+		"answer": 1,
+		"why": "A replica is the copy made when the original cannot travel."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ lists the names in the order they were found.",
+		"options": [
+			"memorial",
+			"wing",
+			"frame",
+			"myth"
+		],
+		"answer": 0,
+		"why": "The memorial is the place built so a name is not lost."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The objects belong to an ___ that ended with the railway.",
+		"options": [
+			"era",
+			"inscription",
+			"site",
+			"antique"
+		],
+		"answer": 0,
+		"why": "An era is a stretch of time with one character."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Her ___ built the wall and left no name on it.",
+		"options": [
+			"ancestor",
+			"tradition",
+			"statue",
+			"temple"
+		],
+		"answer": 0,
+		"why": "An ancestor is the person in your family before you."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses as if correctly for something that is not true now?",
+		"options": [
+			"He talks as if he owns the bridge.",
+			"He talks as if he owned the bridge.",
+			"He talks as if he is owning the bridge.",
+			"He talks as if he will own the bridge."
+		],
+		"answer": 1,
+		"why": "as if + past simple marks an appearance that is not true now."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence looks further back than the moment of speaking?",
+		"options": [
+			"The guide talks as if the wall were still standing.",
+			"He described the market as though he had been there.",
+			"It looks as if the frame were made for another picture.",
+			"She behaves as if the museum belonged to her."
+		],
+		"answer": 1,
+		"why": "as though + past perfect points further back than the moment of speaking."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **take down** correctly?",
+		"options": [
+			"They took down the portrait to clean the wall behind it.",
+			"They took down the wall the portrait.",
+			"They took the portrait down off.",
+			"They took down to the portrait."
+		],
+		"answer": 0,
+		"why": "take down takes the object that comes off the wall, and it can be separated."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **date back** correctly?",
+		"options": [
+			"The stone dates back the eighteenth century.",
+			"The stone dates back to the eighteenth century.",
+			"The stone dates the eighteenth century back.",
+			"The stone is dating back from the eighteenth century."
+		],
+		"answer": 1,
+		"why": "date back takes to before the date: dates back to the eighteenth century."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why does the label call the piece “the bridge”?",
+		"options": [
+			"Because the last curator wrote it and nobody defended a rewrite.",
+			"Because the piece is the whole bridge.",
+			"Because the city ordered the label.",
+			"Because the stone dates back to the bridge."
+		],
+		"answer": 0,
+		"why": "\"The last curator wrote it and nobody has defended a rewrite.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, why does Rami refuse to polish the frame?",
+		"options": [
+			"The polish is too expensive.",
+			"A broken frame is a document, and a rebuilt one is furniture.",
+			"The board has forbidden it.",
+			"The wood is too new."
+		],
+		"answer": 1,
+		"why": "\"A broken frame from 1780 is a document, and a rebuilt one is furniture.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does Nadia want the museum to do?",
+		"options": [
+			"Open the archive on Wednesdays.",
+			"Bring back the panel with the two names.",
+			"Give her the photograph.",
+			"Rewrite the guide."
+		],
+		"answer": 1,
+		"why": "\"I want the two names back on the wall\" and she asks them to bring back the panel.",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -77417,7 +78690,8 @@ var UNIT_DIALOGUE = {
 	B2U24: "D165",
 	B2U25: "D168",
 	B2U26: "D171",
-	B2U27: "D174"
+	B2U27: "D174",
+	B2U28: "D177"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -77701,6 +78975,11 @@ var UNIT_TEXTS = {
 		"D174",
 		"D175",
 		"D176"
+	],
+	B2U28: [
+		"D177",
+		"D178",
+		"D179"
 	]
 };
 // src/UnitExam.tsx
@@ -77752,6 +79031,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U28") return B2U28_EXAM.map(resolveStored);
 	if (unitId === "B2U27") return B2U27_EXAM.map(resolveStored);
 	if (unitId === "B2U26") return B2U26_EXAM.map(resolveStored);
 	if (unitId === "B2U25") return B2U25_EXAM.map(resolveStored);

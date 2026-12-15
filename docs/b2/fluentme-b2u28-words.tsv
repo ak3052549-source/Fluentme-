@@ -1,0 +1,33 @@
+n	headword	pos	cefrj_level	status	note
+1	heritage	noun	B2	selected	what a city inherits and chooses to keep
+2	exhibition	noun	A2	selected	the show a museum puts on for a season
+3	exhibit	verb	B2	selected	to show an object to the public
+4	relic	noun	B2	selected	the object left from a world that has gone
+5	portrait	noun	A2	selected	the picture of one person's face
+6	cabinet	noun	B2	selected	the glass case an object lives in
+7	frame	noun	A2	selected	what holds a picture and keeps it flat
+8	preserve	verb	B1	selected	to keep it as it is, against time
+9	polish	verb	B2	selected	to bring the surface back without taking it away
+10	rebuild	verb	B1	selected	to build it again from what is left
+11	monument	noun	B1	selected	the stone that makes a memory public
+12	inscription	noun	B1	selected	the words cut into the stone
+13	replica	noun	B2	selected	the copy, made when the original cannot travel
+14	wing	noun	B1	selected	one part of a building, added to the side
+15	memorial	noun	B2	selected	the place built so a name is not lost
+16	commemorate	verb	B2	selected	to hold a date so it is not forgotten
+17	era	noun	B1	selected	a stretch of time with one character
+18	century	noun	A2	selected	a hundred years
+19	ancient	adjective	A2	selected	from a world before the last few hundred years
+20	remains	noun	B2	selected	what is left of a building or a person
+21	ruin	noun	B1	selected	the part that stands after the rest has gone
+22	tradition	noun	A2	selected	what a place does again every year
+23	traditional	adjective	A2	selected	done the way the place has always done it
+24	ancestor	noun	A2	selected	the person in your family before you
+25	myth	noun	B1	selected	the story that explains without being true
+26	antique	adjective	B2	selected	old enough to be worth keeping
+27	colonial	adjective	B2	selected	built or left by the power that ruled here
+28	site	noun	A1	selected	the place itself, marked on a map
+29	statue	noun	A2	selected	the person made in stone
+30	castle	noun	A2	selected	the walled house built to be defended
+31	tower	noun	A1	selected	the part that rises above the rest
+32	temple	noun	A1	selected	the building made for a god
