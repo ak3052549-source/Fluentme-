@@ -1,0 +1,982 @@
+{
+ "B2U25-1-natural.mp3": {
+  "bytes": 15926,
+  "key": "adf2bd56a8cec2c4ef8ee1bdec511404",
+  "sha256": "6554bc04dd68ddca6e9c02df886685374977673a0b3a53401eed7252fb71ffb4",
+  "slot": "natural",
+  "text": "transmission"
+ },
+ "B2U25-1-slow.mp3": {
+  "bytes": 19688,
+  "key": "d7ba1ff7473178e198d8c121cf0b8b0e",
+  "sha256": "1f6c2b140ef8ac822f3f2a98682c3780489f04c14580705c0af5bd0b887d1917",
+  "slot": "slow",
+  "text": "transmission"
+ },
+ "B2U25-1.carrier.wav": {
+  "bytes": 0,
+  "key": "35bf25c04789e010999d4f014f07df21",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is transmission"
+ },
+ "B2U25-10-natural.mp3": {
+  "bytes": 16762,
+  "key": "cb18748c9eba6026c9d7e7e5d807a6bf",
+  "sha256": "7946cdd306ab4393ae971788c6de114da1fd45e629a4ca9141df6ae6f7ff439c",
+  "slot": "natural",
+  "text": "alternatively"
+ },
+ "B2U25-10-slow.mp3": {
+  "bytes": 23031,
+  "key": "8e6d380427f0fa06fee6dbe0a02f54a6",
+  "sha256": "56acde78a2aa501ec15643081ccba01281257607f14f23744772559f491ccce9",
+  "slot": "slow",
+  "text": "alternatively"
+ },
+ "B2U25-10.carrier.wav": {
+  "bytes": 0,
+  "key": "039015d403b4949f99f6f101ffffeada",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is alternatively"
+ },
+ "B2U25-11-natural.mp3": {
+  "bytes": 18016,
+  "key": "b99aac571e53f150094a0765ab26f489",
+  "sha256": "f26aab9c1e79163bf5ed9171aa2e126a7ae3a671912a03bfb52ecd9433859756",
+  "slot": "natural",
+  "text": "traffic jam"
+ },
+ "B2U25-11-slow.mp3": {
+  "bytes": 21777,
+  "key": "a7ba0c05e3eaca651cb6e2445dfbba6f",
+  "sha256": "045ba06ac5fa49d3d0919c676da36b0fda6b4d97216a313b5360d30b7b8f960f",
+  "slot": "slow",
+  "text": "traffic jam"
+ },
+ "B2U25-11.carrier.wav": {
+  "bytes": 0,
+  "key": "756c5080d481d88a76a5a78f5addb805",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is traffic jam"
+ },
+ "B2U25-12-natural.mp3": {
+  "bytes": 16344,
+  "key": "4b27b46e20e6d413cb29ac044ff28b32",
+  "sha256": "b3580dab1216784ae4b9bd2c3ea23ac3d363ee6c21c531983c025bbcf717278a",
+  "slot": "natural",
+  "text": "rush hour"
+ },
+ "B2U25-12-slow.mp3": {
+  "bytes": 21777,
+  "key": "5efc22123c25ba2b09376d4ef6d0c916",
+  "sha256": "0f44140eb365bb2ae087d33268d6f29f7251b58b6358d1fe5313f170911f1ed5",
+  "slot": "slow",
+  "text": "rush hour"
+ },
+ "B2U25-12.carrier.wav": {
+  "bytes": 0,
+  "key": "37bdadccc33baf7e67e67505acd1801d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is rush hour"
+ },
+ "B2U25-13-natural.mp3": {
+  "bytes": 15508,
+  "key": "0c5f955a41e03a02e40db56c61f59d76",
+  "sha256": "31547dac5da60f9d9dd7a461c4b1c9d66cd896265f08448fa820a4be79456014",
+  "slot": "natural",
+  "text": "indicate"
+ },
+ "B2U25-13-slow.mp3": {
+  "bytes": 18016,
+  "key": "4a104fd343e1892eb0520b26faaf5131",
+  "sha256": "cce133f8c948c08e7dce80179cf12b85bbf3fcb3be4fb2a22338add221960aa7",
+  "slot": "slow",
+  "text": "indicate"
+ },
+ "B2U25-13.carrier.wav": {
+  "bytes": 0,
+  "key": "1c5ad8902a8cf553ae08a501cf07765e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is indicate"
+ },
+ "B2U25-14-natural.mp3": {
+  "bytes": 15090,
+  "key": "15c53a88ac72053b6d8169970bbc3e13",
+  "sha256": "93eca9a923ecb153ebd966f081a3cfb5db374d6f0d56a697a15d830b99dc8c3c",
+  "slot": "natural",
+  "text": "overnight"
+ },
+ "B2U25-14-slow.mp3": {
+  "bytes": 18016,
+  "key": "f1e8d1fd420dc44b9b8baf036cece3a3",
+  "sha256": "5ba71bf415a966148c880151f30aaee3783e13c5922f90201b0631958f520a26",
+  "slot": "slow",
+  "text": "overnight"
+ },
+ "B2U25-14.carrier.wav": {
+  "bytes": 0,
+  "key": "6ae51ece5a6d9cf4df8dcf4765103e87",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is overnight"
+ },
+ "B2U25-15-natural.mp3": {
+  "bytes": 19270,
+  "key": "0f67edecd1ec19fd3abe47d0270d54f5",
+  "sha256": "40c129e06aba0e4393aca7434c48a472a1cc2b7d7e7fda6d9487703158426163",
+  "slot": "natural",
+  "text": "weather forecast"
+ },
+ "B2U25-15-slow.mp3": {
+  "bytes": 23867,
+  "key": "920064e85795411ea9b1650ac26ef251",
+  "sha256": "03243999cf944f39bc0d33dad9ebbadb5905d926f028c22893e19ed53d5d022d",
+  "slot": "slow",
+  "text": "weather forecast"
+ },
+ "B2U25-15.carrier.wav": {
+  "bytes": 0,
+  "key": "32187c2a706b0c6624966dcd6ca94b6d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is weather forecast"
+ },
+ "B2U25-16-natural.mp3": {
+  "bytes": 12164,
+  "key": "76f16a59f5f53402e210e6436dff995c",
+  "sha256": "7e0727e273b634b2fb926f1d53b72d30da825611b52cc3d1b559b207ff3c4f72",
+  "slot": "natural",
+  "text": "fog"
+ },
+ "B2U25-16-slow.mp3": {
+  "bytes": 15926,
+  "key": "b63c160880da711311877447b4fd3f71",
+  "sha256": "2599ffeccbfa372bc1c25756e42b17dcab90bb546a581e9b7ed58c134076fae5",
+  "slot": "slow",
+  "text": "fog"
+ },
+ "B2U25-16.carrier.wav": {
+  "bytes": 0,
+  "key": "91380a3cff21cb57a74ba50e85f4f4b0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is fog"
+ },
+ "B2U25-17-natural.mp3": {
+  "bytes": 14254,
+  "key": "4003ecb5139a0e321d95ba27d6c510ed",
+  "sha256": "6c559805e43d41a17a3e173ae2c4bcabefa31f713802c0c88235a4dfc5db9b3a",
+  "slot": "natural",
+  "text": "stormy"
+ },
+ "B2U25-17-slow.mp3": {
+  "bytes": 20106,
+  "key": "06242fdcb7e3c03f7c1692f38ccf8bd6",
+  "sha256": "e6c6b3b54f74b5abec2f4f9a45be9ffcd676c704ff2d8977a958b4d3b9638fb5",
+  "slot": "slow",
+  "text": "stormy"
+ },
+ "B2U25-17.carrier.wav": {
+  "bytes": 0,
+  "key": "97ebe4510692f52a19d0eaa42cdb6439",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is stormy"
+ },
+ "B2U25-18-natural.mp3": {
+  "bytes": 16344,
+  "key": "9683a9497a11c3a8b3a7ba086a703b14",
+  "sha256": "c0c06a512342a62d5d961683a46d8cd3a6fd06804c264df99deda7dcd3ff579c",
+  "slot": "natural",
+  "text": "snowstorm"
+ },
+ "B2U25-18-slow.mp3": {
+  "bytes": 20524,
+  "key": "278565f87b13877c5884485d4a36d9c2",
+  "sha256": "db5957be10824f7943e29a4d90b5d1be5fec277a107d6ccdb8808f06316900bd",
+  "slot": "slow",
+  "text": "snowstorm"
+ },
+ "B2U25-18.carrier.wav": {
+  "bytes": 0,
+  "key": "851d87efd5ec82c2b87395219698eb86",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is snowstorm"
+ },
+ "B2U25-19-natural.mp3": {
+  "bytes": 14254,
+  "key": "fb2e57685eb372b514dc9d58a9ef8f60",
+  "sha256": "cb43ccb014fddd7a9d148416b06e66894bec12022e1f18bda6004b39bf94f34b",
+  "slot": "natural",
+  "text": "threaten"
+ },
+ "B2U25-19-slow.mp3": {
+  "bytes": 18434,
+  "key": "24650337bc393d6043f92bc738982d1e",
+  "sha256": "ab32c7c6065404e536b0e1f333d28921c78de65b54ff89229a8495ec257707a2",
+  "slot": "slow",
+  "text": "threaten"
+ },
+ "B2U25-19.carrier.wav": {
+  "bytes": 0,
+  "key": "9f51d7ed66a7d70cd6caed3b375e400b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is threaten"
+ },
+ "B2U25-2-natural.mp3": {
+  "bytes": 13836,
+  "key": "ea79a65094a06204e2de5e8dc893053e",
+  "sha256": "663d8d0db473f62a7962a649f5d02137dcdb523aba4f694be5f05c2d35236175",
+  "slot": "natural",
+  "text": "depart"
+ },
+ "B2U25-2-slow.mp3": {
+  "bytes": 16344,
+  "key": "c7a1ee7d9237587c3ff57c87e2211e00",
+  "sha256": "a3f3b8ad8396984c202988946442446ee10dbb881f948a3ef55822287b591de2",
+  "slot": "slow",
+  "text": "depart"
+ },
+ "B2U25-2.carrier.wav": {
+  "bytes": 0,
+  "key": "2b4fef0789093b94c46a890cbd3b08b9",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is depart"
+ },
+ "B2U25-20-natural.mp3": {
+  "bytes": 16344,
+  "key": "52e7015d72ef01c5c660a1c3e75f9eb2",
+  "sha256": "3f4285e496128596f768f23abd79b991059e3524d1030b1c62d074c817325951",
+  "slot": "natural",
+  "text": "evacuate"
+ },
+ "B2U25-20-slow.mp3": {
+  "bytes": 21777,
+  "key": "ef75d60603e1b3b83b02783c4cefbed7",
+  "sha256": "45bc7f22f9ed18002a73e3720ad1990ab59f813dad4bc60f7ec94299e6492d11",
+  "slot": "slow",
+  "text": "evacuate"
+ },
+ "B2U25-20.carrier.wav": {
+  "bytes": 0,
+  "key": "438f326337ca91e58fec58e2da5c2cb9",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is evacuate"
+ },
+ "B2U25-21-natural.mp3": {
+  "bytes": 16344,
+  "key": "e5cd8d000abfd465c7d6021fbe8e3c09",
+  "sha256": "1fc1e644d317a2b99e2c087cbcda07276f5cdfe2aef5bcb1ec46d0401d3ce40b",
+  "slot": "natural",
+  "text": "anticipate"
+ },
+ "B2U25-21-slow.mp3": {
+  "bytes": 20942,
+  "key": "95cb2f5b6f9b3a03065d1e63c0f82e2e",
+  "sha256": "10f13bcd9908ec7fbb41b5973f8355986bd0568756b6ebcb86224c30a5170c09",
+  "slot": "slow",
+  "text": "anticipate"
+ },
+ "B2U25-21.carrier.wav": {
+  "bytes": 0,
+  "key": "c906dcc7eddd975d29194cd2b5aa96b7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is anticipate"
+ },
+ "B2U25-22-natural.mp3": {
+  "bytes": 14672,
+  "key": "d527d2e0884dad6e5b2b60f29dd660b5",
+  "sha256": "614ecbe36a37f9cf5c812eaa07d96902f3131e8b805f9edeafc69356b101edd1",
+  "slot": "natural",
+  "text": "anxious"
+ },
+ "B2U25-22-slow.mp3": {
+  "bytes": 19270,
+  "key": "dfa868e41c390f9ad6d5467124f33ee7",
+  "sha256": "e4540cff64e6e0be3aa9cf78ff0504ec9acda5723ba90eedfa803c3764a3f0de",
+  "slot": "slow",
+  "text": "anxious"
+ },
+ "B2U25-22.carrier.wav": {
+  "bytes": 0,
+  "key": "fc8d37dea4a9caf4897d773ade3bdc55",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is anxious"
+ },
+ "B2U25-23-natural.mp3": {
+  "bytes": 16344,
+  "key": "8b3bc27655b7ef70aa488a4932cd7bbb",
+  "sha256": "54dc5f030486c453bf6a4cf1bc79f0a6322a8a6809398ec6b5c6befd4c6474bd",
+  "slot": "natural",
+  "text": "anxiously"
+ },
+ "B2U25-23-slow.mp3": {
+  "bytes": 18016,
+  "key": "aefa589311cda5ef021d2c6a20dd24e2",
+  "sha256": "3f8c4401429e4556643a470dbdc03caf4830899de1f9c8acade455d0ef574e71",
+  "slot": "slow",
+  "text": "anxiously"
+ },
+ "B2U25-23.carrier.wav": {
+  "bytes": 0,
+  "key": "0c3ade4d245600a2722604648becf630",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is anxiously"
+ },
+ "B2U25-24-natural.mp3": {
+  "bytes": 14672,
+  "key": "ffb3c1e8e4e13780068bcacd2c7c6cd1",
+  "sha256": "26d7e4066243effcdc4bbeec33807934e631d59399dbf0996cc25ebabcfa39f2",
+  "slot": "natural",
+  "text": "annoyance"
+ },
+ "B2U25-24-slow.mp3": {
+  "bytes": 16344,
+  "key": "5f3a9ddc346380b32b68a85331de477f",
+  "sha256": "3e0bebeda7f8d5caec9ceeffbe726d934b7529f2b77eea6b681394d986c5e0a4",
+  "slot": "slow",
+  "text": "annoyance"
+ },
+ "B2U25-24.carrier.wav": {
+  "bytes": 0,
+  "key": "aa6fc3a78d98ad4b16bd4154b8f8cf22",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is annoyance"
+ },
+ "B2U25-25-natural.mp3": {
+  "bytes": 12582,
+  "key": "1d9fe0952f45047dd7980b2b75065383",
+  "sha256": "74ff41016de818a4a855eafe4645a47894d937da5b283db510e6c253b11dc8e3",
+  "slot": "natural",
+  "text": "anger"
+ },
+ "B2U25-25-slow.mp3": {
+  "bytes": 17598,
+  "key": "fffce5f47d47d77bcf7f2951a488ad72",
+  "sha256": "a8571ef7419bd47ba0ac3b74abb07428adeae75d54e74eec1c41fabb683fafda",
+  "slot": "slow",
+  "text": "anger"
+ },
+ "B2U25-25.carrier.wav": {
+  "bytes": 0,
+  "key": "0cd14012ecf8232ce1929a2d7c1c0ceb",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is anger"
+ },
+ "B2U25-26-natural.mp3": {
+  "bytes": 13836,
+  "key": "acc1fd9f2c13c66fa04ac0c7141ae782",
+  "sha256": "ffb1fc8ebd2594f1a9349854a1623505d68134d8c9f64ccef69d97b045886a2b",
+  "slot": "natural",
+  "text": "panic"
+ },
+ "B2U25-26-slow.mp3": {
+  "bytes": 18434,
+  "key": "435c885df05f5f4e2b77578febb19918",
+  "sha256": "d890b2e91c5d87069d0a36e9dd28ca714b9130a13c515ad2dedd0658d66954a9",
+  "slot": "slow",
+  "text": "panic"
+ },
+ "B2U25-26.carrier.wav": {
+  "bytes": 0,
+  "key": "ca6a4c677fb62d92241f4dcf684966b7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is panic"
+ },
+ "B2U25-27-natural.mp3": {
+  "bytes": 15090,
+  "key": "6ea44fd63739e9bdee02f29d6c2b3ebe",
+  "sha256": "de7c1e7bd99ec88822fc6988df41b9c3d56657389264ad71d890ad4dbdbee2e8",
+  "slot": "natural",
+  "text": "desperate"
+ },
+ "B2U25-27-slow.mp3": {
+  "bytes": 17598,
+  "key": "d5746cfa43ec2f11e78dda7d7a14b405",
+  "sha256": "fb8359ff507dbbb411d431d59545ae220d9a82d04c73b59edac8891291b747fd",
+  "slot": "slow",
+  "text": "desperate"
+ },
+ "B2U25-27.carrier.wav": {
+  "bytes": 0,
+  "key": "66771abcd441d21c868db8031eb03293",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is desperate"
+ },
+ "B2U25-28-natural.mp3": {
+  "bytes": 16344,
+  "key": "49c3fda35a8f9082f1516c8e6843ce37",
+  "sha256": "ceb2d2a68b277b92f59e275eb8d8080837e747c43c8fce4cddb831c750a86291",
+  "slot": "natural",
+  "text": "unfortunate"
+ },
+ "B2U25-28-slow.mp3": {
+  "bytes": 21359,
+  "key": "d2da9a6df16df8aa553e2b58728269a9",
+  "sha256": "6463be3289ac20e17501e1c9bdff35bb546943f3f81a9d86a2ef19becc444500",
+  "slot": "slow",
+  "text": "unfortunate"
+ },
+ "B2U25-28.carrier.wav": {
+  "bytes": 0,
+  "key": "1a3f98033408e9357090a65daa62614d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is unfortunate"
+ },
+ "B2U25-29-natural.mp3": {
+  "bytes": 18016,
+  "key": "0603ecfcd95800beca23519a4098e441",
+  "sha256": "4f3f5abd11609fa3ad056ea04fe4c975007d430b0092215d0c5ac9eee8d1eab4",
+  "slot": "natural",
+  "text": "unfortunately"
+ },
+ "B2U25-29-slow.mp3": {
+  "bytes": 23867,
+  "key": "55c057011a37df23cb58b6b70ead81fc",
+  "sha256": "a3087c9ee24a5001b54a3ce1c8ddb6368ffda49ee34f5c4dd1bc77977b211e3d",
+  "slot": "slow",
+  "text": "unfortunately"
+ },
+ "B2U25-29.carrier.wav": {
+  "bytes": 0,
+  "key": "004001b60a71324f209eb413c58c11fd",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is unfortunately"
+ },
+ "B2U25-3-natural.mp3": {
+  "bytes": 14254,
+  "key": "8e11ff3892330b28aaa1c7faff152ed9",
+  "sha256": "38604526fc11e1f2f6bedfd40e6bd467c70d65801d1ce293967185727d9e3ec1",
+  "slot": "natural",
+  "text": "aboard"
+ },
+ "B2U25-3-slow.mp3": {
+  "bytes": 19688,
+  "key": "8ce5861015414221117974fd72c40c8a",
+  "sha256": "287f0bc93b53995a27df2149d2c8c2567e0a7a2a4cb57cf523083eb8ac17fe50",
+  "slot": "slow",
+  "text": "aboard"
+ },
+ "B2U25-3.carrier.wav": {
+  "bytes": 0,
+  "key": "d96c9c184807127b7f62f34a6c9aaec6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is aboard"
+ },
+ "B2U25-30-natural.mp3": {
+  "bytes": 15926,
+  "key": "660c588c25d00a91a8e7a75715e1fbfd",
+  "sha256": "7a9550b1ffd056e30c0e8a21625d6ca95eecbd85e2b262c6da0f863666d4c70a",
+  "slot": "natural",
+  "text": "fortunately"
+ },
+ "B2U25-30-slow.mp3": {
+  "bytes": 19688,
+  "key": "cd66ea81104988c936c0a033016cb76c",
+  "sha256": "15cccbba10a621bdbf1ca5744d54ea3981cbe95aacca73b5d0d7a38c3eff5463",
+  "slot": "slow",
+  "text": "fortunately"
+ },
+ "B2U25-30.carrier.wav": {
+  "bytes": 0,
+  "key": "c8ecffa051affc6f5eb9e866e206a328",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is fortunately"
+ },
+ "B2U25-31-natural.mp3": {
+  "bytes": 14672,
+  "key": "f262bf5ec71fad64a652254e354caaf8",
+  "sha256": "d09aa3072bbfd6bc6c3d6faa1500ce66bca6321aab8935e582f6279171cb27a9",
+  "slot": "natural",
+  "text": "complicate"
+ },
+ "B2U25-31-slow.mp3": {
+  "bytes": 20106,
+  "key": "047a2fc4de434dcaf3b9ec4d7a00514e",
+  "sha256": "e4d13b8b7a4ca41abe6963841883c094cb72db5322666d39f348f9b604fbfe0b",
+  "slot": "slow",
+  "text": "complicate"
+ },
+ "B2U25-31.carrier.wav": {
+  "bytes": 0,
+  "key": "311500766c8164bbc84f2e6f75c46b58",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is complicate"
+ },
+ "B2U25-32-natural.mp3": {
+  "bytes": 15508,
+  "key": "5aa50d81b8ac4a7f0bffc5edd2cc13c6",
+  "sha256": "c22b73943a3f6a92858084f2e2e30204a95634dda3b1bdc8c8c253bf0311904e",
+  "slot": "natural",
+  "text": "complicated"
+ },
+ "B2U25-32-slow.mp3": {
+  "bytes": 20524,
+  "key": "7f5f99360ab3d0739250aa2d50c0c4bd",
+  "sha256": "556dc67653df6f4ac1d8e4250b331b8574cb238e4540eef51f68df80fd2a1bdc",
+  "slot": "slow",
+  "text": "complicated"
+ },
+ "B2U25-32.carrier.wav": {
+  "bytes": 0,
+  "key": "9eedf6b155391f438b4c59dd5323396c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is complicated"
+ },
+ "B2U25-33-natural.mp3": {
+  "bytes": 14672,
+  "key": "4280718274bfb2ec170c810ed27c9535",
+  "sha256": "116084894f794a115afa810e3aa63d1b713cd9167756c4e2a24cd8280c297770",
+  "slot": "natural",
+  "text": "run out"
+ },
+ "B2U25-33-slow.mp3": {
+  "bytes": 18852,
+  "key": "5eddfb5fa58de97b7164744459507daf",
+  "sha256": "b46b19d46aa37b887c5129b6b65cc47790be67cd3ea05fdafb425fe34e8660f1",
+  "slot": "slow",
+  "text": "run out"
+ },
+ "B2U25-33.carrier.wav": {
+  "bytes": 0,
+  "key": "752421726494f58264f2ece4e899cded",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is run out"
+ },
+ "B2U25-34-natural.mp3": {
+  "bytes": 13000,
+  "key": "d0dc40c7d3eba193fcff37a5fcfe413d",
+  "sha256": "b6e35fa153fece2e1be9aa49f6fd561a73a43ba90663915d8ec5651d5dab9e09",
+  "slot": "natural",
+  "text": "end up"
+ },
+ "B2U25-34-slow.mp3": {
+  "bytes": 19270,
+  "key": "e624e2b47b8ba493592bf4bf788d0040",
+  "sha256": "f41ee53470b99906f822333ada2290ffbb0c720361072b09ca18011b249d02fb",
+  "slot": "slow",
+  "text": "end up"
+ },
+ "B2U25-34.carrier.wav": {
+  "bytes": 0,
+  "key": "db6b3be2ed94fde6ef28c990c4a717e8",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is end up"
+ },
+ "B2U25-35-natural.mp3": {
+  "bytes": 15508,
+  "key": "22eb66cacbe9e88bbb10988ba3e69b87",
+  "sha256": "c118ba5aead2d3526dc2170f700d1bafb6e8a49250bb1431ee92eba4b42b1e99",
+  "slot": "natural",
+  "text": "run over"
+ },
+ "B2U25-35-slow.mp3": {
+  "bytes": 20106,
+  "key": "20580a4abb75bf1790f12b63493bf785",
+  "sha256": "dba2e15bb6feb0da19192d2056aa864818c8919250c348acf8e79fbf720f2aed",
+  "slot": "slow",
+  "text": "run over"
+ },
+ "B2U25-35.carrier.wav": {
+  "bytes": 0,
+  "key": "8cf13f18d979abe56c3b5bb69a370934",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is run over"
+ },
+ "B2U25-4-natural.mp3": {
+  "bytes": 15926,
+  "key": "bd658962f7fb95bcb05dd49f8850aa20",
+  "sha256": "dd4fca33ff9e43c16a592cf61345205d8d73a4882943543e8ce570683e85fdfc",
+  "slot": "natural",
+  "text": "conductor"
+ },
+ "B2U25-4-slow.mp3": {
+  "bytes": 19688,
+  "key": "bb263e3e694301861a0f2b070570e3db",
+  "sha256": "479685683d12a3af9a9d0963ea02477ff784b1f58e163c8c5098484593712c13",
+  "slot": "slow",
+  "text": "conductor"
+ },
+ "B2U25-4.carrier.wav": {
+  "bytes": 0,
+  "key": "01113c8cb124989e186ccb8b1dcae647",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is conductor"
+ },
+ "B2U25-5-natural.mp3": {
+  "bytes": 15508,
+  "key": "7d308717652ca8fbdd36d2fb68437837",
+  "sha256": "4cf71c1b908e74a0db511eb1dffbe7eb99bbcdc763bc88fe887d5567d44bdf2d",
+  "slot": "natural",
+  "text": "navigate"
+ },
+ "B2U25-5-slow.mp3": {
+  "bytes": 18852,
+  "key": "92fd1ce0b59ba3a1ac1ccb31ee8b17ba",
+  "sha256": "97353373d21b62f94f0bfeeb3f854b80d880849d484e61190753ef614c8f559a",
+  "slot": "slow",
+  "text": "navigate"
+ },
+ "B2U25-5.carrier.wav": {
+  "bytes": 0,
+  "key": "0b201c480e9db253323ee3ce3b55b0cb",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is navigate"
+ },
+ "B2U25-6-natural.mp3": {
+  "bytes": 14254,
+  "key": "da45421168b55c3fd230cc5eb639ad92",
+  "sha256": "350e802d9709e60fb959a315ae7469d51aaeebded6506996c2b13fa4f37563da",
+  "slot": "natural",
+  "text": "missing"
+ },
+ "B2U25-6-slow.mp3": {
+  "bytes": 15090,
+  "key": "6b9c3f050ae11aca140fa6870b0fd3d8",
+  "sha256": "732e2c0992671d38639a1f4789c18a18f45cfd6c41cd44c4d3064fc04f57519f",
+  "slot": "slow",
+  "text": "missing"
+ },
+ "B2U25-6.carrier.wav": {
+  "bytes": 0,
+  "key": "70443744b24564270672c61ae11b2546",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is missing"
+ },
+ "B2U25-7-natural.mp3": {
+  "bytes": 15926,
+  "key": "9cd469af7b1770d590e78253101cbe13",
+  "sha256": "8d060160ffc4d84a73b73745acf5e95c88c3fac6488749d4ae3b034643089891",
+  "slot": "natural",
+  "text": "crossroads"
+ },
+ "B2U25-7-slow.mp3": {
+  "bytes": 18852,
+  "key": "2826ff5a79df4886eeb2ea2ad03a73ca",
+  "sha256": "9dab54477af5c65f6187265be0988c8256781f3207a7f52860fdf0c5d7fafc31",
+  "slot": "slow",
+  "text": "crossroads"
+ },
+ "B2U25-7.carrier.wav": {
+  "bytes": 0,
+  "key": "9966ad2f538702fefdb3b1b56d3089f7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is crossroads"
+ },
+ "B2U25-8-natural.mp3": {
+  "bytes": 15926,
+  "key": "bcbcac32baf1d201280694f9aeae91b3",
+  "sha256": "7efcef3b5b50c0edd6aae402320c23b928df929b9cc1c650722b5becc8e60445",
+  "slot": "natural",
+  "text": "diversion"
+ },
+ "B2U25-8-slow.mp3": {
+  "bytes": 19688,
+  "key": "c664dd839a46a31b6c32207c9c4a1c47",
+  "sha256": "be30eb03e6792bee82362e0e509d817ace6a791df9ed9a2d7a3091e61f26d5ac",
+  "slot": "slow",
+  "text": "diversion"
+ },
+ "B2U25-8.carrier.wav": {
+  "bytes": 0,
+  "key": "c089c3185877b86b3411faebbafbfb3f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is diversion"
+ },
+ "B2U25-9-natural.mp3": {
+  "bytes": 12582,
+  "key": "79863106d5b10e157a8c9beac4b10d9e",
+  "sha256": "50682eb6fee6a467cdd075ecd2cbf9a244e8b3fc6370b0a2277e624e97091375",
+  "slot": "natural",
+  "text": "alternative"
+ },
+ "B2U25-9-slow.mp3": {
+  "bytes": 16344,
+  "key": "3dee8f51162c6e29907c129964ea7b30",
+  "sha256": "9ec82eabcc85dac003c962d46eff935c6b27f93d321a3acff73c1e8bd2e2a410",
+  "slot": "slow",
+  "text": "alternative"
+ },
+ "B2U25-9.carrier.wav": {
+  "bytes": 0,
+  "key": "0dc7a4e9407fb0d11331de339fb3017f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is alternative"
+ },
+ "B2U25S-1-sentence.mp3": {
+  "bytes": 56886,
+  "key": "bbbe03111e95db735f74c9060e0c8909",
+  "sha256": "ddb31c2dd49f39d10b52f89c923ebb6cdefe2844319ea1b222d640d97b043a74",
+  "slot": "sentence",
+  "text": "The transmission failed on the bridge, and the car rolled to the side"
+ },
+ "B2U25S-10-sentence.mp3": {
+  "bytes": 50199,
+  "key": "95b706a0da5c4574274335e5be4ea8c7",
+  "sha256": "06a484ea80711ccf81182ad25f4fca58e6e8367131c0dd802a02c0ec8be02345",
+  "slot": "sentence",
+  "text": "Alternatively, you can stay the night and travel at six"
+ },
+ "B2U25S-11-sentence.mp3": {
+  "bytes": 55214,
+  "key": "1a1f8cc074914c7e38bb513e6f1f2a46",
+  "sha256": "7c2392a555ed8a85def04dd0db6bf484b073648f868c96e270eb50d0372f3430",
+  "slot": "sentence",
+  "text": "The traffic jam starts at the bridge and ends after the bridge"
+ },
+ "B2U25S-12-sentence.mp3": {
+  "bytes": 60648,
+  "key": "75e7b0433cde4515608e0634044d3715",
+  "sha256": "63712f8ce944833a8e08caa1dd8c36c4f2cde6c9bb294d51d4b837da50baced4",
+  "slot": "sentence",
+  "text": "The diversion runs into rush hour, which is how a delay doubles"
+ },
+ "B2U25S-13-sentence.mp3": {
+  "bytes": 52288,
+  "key": "0c55d62d3551f048bf3d163cc54dea9a",
+  "sha256": "c1a613df7682b8188882583ee6e78bfe81a1576ed1e2f8cd7d8c0bd74336ed87",
+  "slot": "sentence",
+  "text": "The board indicates nothing, which is itself information"
+ },
+ "B2U25S-14-sentence.mp3": {
+  "bytes": 47691,
+  "key": "4335bdf172b938bae7797673fce8d3da",
+  "sha256": "9fe89e6d7a4b97dc9b6ebd105fd555cb233353fcd6801cf5ffc6025041bfcf6a",
+  "slot": "sentence",
+  "text": "An overnight stop costs a hotel and saves a day"
+ },
+ "B2U25S-15-sentence.mp3": {
+  "bytes": 59394,
+  "key": "0bccdf8a18c8dda3a609ff9716cb7511",
+  "sha256": "17976c60d0f2299c9201064ba0c39d49e15c9fd2c3da967e4b68f421a050d74b",
+  "slot": "sentence",
+  "text": "The weather forecast said nothing about the pass, and the pass is closed"
+ },
+ "B2U25S-16-sentence.mp3": {
+  "bytes": 52288,
+  "key": "1b81b1fc36a5785ad31484bb6414137d",
+  "sha256": "786e05dd58a4823a5a730cefa8aad2a0c8435b38761b14c25640379eebb8144c",
+  "slot": "sentence",
+  "text": "The fog closed the airport and the airline called it weather"
+ },
+ "B2U25S-17-sentence.mp3": {
+  "bytes": 53124,
+  "key": "07a6f8cced463470050a735cec1c657c",
+  "sha256": "dbe5b539c943af9ee1c7f5362d0399fa39b4ff8686f765d95cbe1be6be2629ba",
+  "slot": "sentence",
+  "text": "The crossing is stormy from November, and the boat still sails"
+ },
+ "B2U25S-18-sentence.mp3": {
+  "bytes": 60230,
+  "key": "c9b827f1c33ef1452e9d1121a4bcb17d",
+  "sha256": "ddc79fd112ac7b96e88326c20c0af0b2e0c5c8948eae3d237a484528677e4f4f",
+  "slot": "sentence",
+  "text": "The snowstorm closed the road at four and the sign said so at six"
+ },
+ "B2U25S-19-sentence.mp3": {
+  "bytes": 68589,
+  "key": "d790f1ef512f28da4496f2c469702547",
+  "sha256": "1ea423a924913bf6734ae3914b35b3dd6c8a22bcd0a63f80e0202e60f69dc4b4",
+  "slot": "sentence",
+  "text": "The union threatens a strike on Friday, which is the day everyone travels"
+ },
+ "B2U25S-2-sentence.mp3": {
+  "bytes": 67335,
+  "key": "36e9268c135f1688620f79a4afee6361",
+  "sha256": "94d154056b09240795a195e2cd9e77634545958bc604ff7bd60569ed718efeef",
+  "slot": "sentence",
+  "text": "The nine o'clock departs from platform four, and platform four is closed"
+ },
+ "B2U25S-20-sentence.mp3": {
+  "bytes": 47273,
+  "key": "7f168cffbee32db9f81cded465d2cb14",
+  "sha256": "9802be85df841999ebaa140e47df0bc41efa59951d35d951767a85a8ded88ca5",
+  "slot": "sentence",
+  "text": "They evacuated the platform and left the luggage on it"
+ },
+ "B2U25S-21-sentence.mp3": {
+  "bytes": 65663,
+  "key": "e46a147d11aab713dfb48142a865cdbd",
+  "sha256": "a4bb42ca1f47864e4d0477bb0d4cf95d8ecf9b72acdad20d034cdbd5c8136e30",
+  "slot": "sentence",
+  "text": "The company did not anticipate the fog, and the fog comes every December"
+ },
+ "B2U25S-22-sentence.mp3": {
+  "bytes": 61066,
+  "key": "72c1349131fbb5858c14f017db6f0d65",
+  "sha256": "f6167effe0512f27956ebd5166aae24b3f19eb90a6211b229ab6671ae7dae971",
+  "slot": "sentence",
+  "text": "She is anxious about the connection and the connection is the least of it"
+ },
+ "B2U25S-23-sentence.mp3": {
+  "bytes": 48527,
+  "key": "3cc3ea89117561b7a71d8121b3687f2e",
+  "sha256": "ee58a491bca2370f10ebd6f43162bff11c4fb9d4e2d7dc5708333e9b22a09640",
+  "slot": "sentence",
+  "text": "He looked anxiously at the board and the board looked back"
+ },
+ "B2U25S-24-sentence.mp3": {
+  "bytes": 53542,
+  "key": "6a4a116849298e9bfb131ffb65c15bda",
+  "sha256": "46594941c8e587876a133945e59b86f88101340f0ab73eb65585b0530fc868d3",
+  "slot": "sentence",
+  "text": "The annoyance is not the hour, it is the fourth announcement"
+ },
+ "B2U25S-25-sentence.mp3": {
+  "bytes": 58140,
+  "key": "4aa8bf2fad1724d49eec5b301e665c2f",
+  "sha256": "fd71a51d72d30ae12a4c7c70192257c56298031d7232214b6e6bea1f9f7108a5",
+  "slot": "sentence",
+  "text": "The anger came at the desk, and the desk had not decided anything"
+ },
+ "B2U25S-26-sentence.mp3": {
+  "bytes": 60648,
+  "key": "c2c6b6bf07c0b8c9269ad4692e213d33",
+  "sha256": "bc4ea3e46f8a752eaf997ddef638181e1b473e6e51bb2c36267c84181b6e31b8",
+  "slot": "sentence",
+  "text": "The panic started when the word \"evacuate\" was used for a broken door"
+ },
+ "B2U25S-27-sentence.mp3": {
+  "bytes": 45183,
+  "key": "8fb09334ece0c413d73f1c3d8fd05f1b",
+  "sha256": "8114db461a64293c1600f3c84fa65a9dd9ac7a30b49314617307bb64495e8954",
+  "slot": "sentence",
+  "text": "By ten, people were desperate enough to take the coach"
+ },
+ "B2U25S-28-sentence.mp3": {
+  "bytes": 49781,
+  "key": "bd44e22f79b1ce66f2ecdb12a2890b72",
+  "sha256": "9717fd3606ccf19242456c0e80bf8787ac951b31eb795f91d13ac22a440a9471",
+  "slot": "sentence",
+  "text": "The delay is unfortunate and the silence is worse"
+ },
+ "B2U25S-29-sentence.mp3": {
+  "bytes": 56886,
+  "key": "df9fca50dec9370ceb8052344f496786",
+  "sha256": "8f8b4d22eae68ec69a252ac8bf00d81d7bd21e0193ad33e24d5462f29267850f",
+  "slot": "sentence",
+  "text": "Unfortunately the alternative left at six, and it is seven"
+ },
+ "B2U25S-3-sentence.mp3": {
+  "bytes": 53960,
+  "key": "5d760d85f3654c991e624c2ff93c5c6f",
+  "sha256": "99959f12465bda1ae48a324fadcddb28020dbd65ad02cd3159b926bd012f9bf6",
+  "slot": "sentence",
+  "text": "Everyone is aboard and nobody knows why we are not moving"
+ },
+ "B2U25S-30-sentence.mp3": {
+  "bytes": 55214,
+  "key": "c87b3aec64168658e620314069f6b3ec",
+  "sha256": "1202c1c50ffd709de8426b4bbfb41d3dfc55ca7fc4e5181cfcd8286e0619319f",
+  "slot": "sentence",
+  "text": "Fortunately the conductor knew the diversion and said so"
+ },
+ "B2U25S-31-sentence.mp3": {
+  "bytes": 53124,
+  "key": "c77b002b13e8a4d01d23ae7d08264e1c",
+  "sha256": "31d0806c2f2099b2d9144a09a393e3bd4e6dc125b66f3ae5f7a41b1325a30b2c",
+  "slot": "sentence",
+  "text": "One closed road does not complicate a journey; three do"
+ },
+ "B2U25S-32-sentence.mp3": {
+  "bytes": 60648,
+  "key": "2efeeb86201ac57a5293bc082d96cd5c",
+  "sha256": "db265a34819868a6a33608fdef1eaa20fc87b9368cdc2d81fd17178cd0773497",
+  "slot": "sentence",
+  "text": "The plan is complicated because it was written by four offices"
+ },
+ "B2U25S-33-sentence.mp3": {
+  "bytes": 35570,
+  "key": "9d95c58306c0f3313eab4283c54f8be3",
+  "sha256": "13d23719cf2bced69255ae9308100922d3e6986708963f0bb9c30ba44e31c880",
+  "slot": "sentence",
+  "text": "The vouchers ran out before the queue did"
+ },
+ "B2U25S-34-sentence.mp3": {
+  "bytes": 53542,
+  "key": "c4bf99e7515fee6d253dffc6d3d07533",
+  "sha256": "bfb66d6ff77808cd55af3323df878183ac18a0dd30918060a10d2da2b650e81b",
+  "slot": "sentence",
+  "text": "We ended up in a town with one hotel and no timetable"
+ },
+ "B2U25S-35-sentence.mp3": {
+  "bytes": 58976,
+  "key": "17532848a61f76684f1bad8a9c141ad4",
+  "sha256": "e4ba22b175dedecafceb394eee4fd8c92c5649281c5962e17d420ea110c6647a",
+  "slot": "sentence",
+  "text": "The works ran over by two hours and the sign was never changed"
+ },
+ "B2U25S-4-sentence.mp3": {
+  "bytes": 55214,
+  "key": "b4343fbbf1ae5804f00b5d632aa1452e",
+  "sha256": "b7100bbd9b98f1ecb5be45738df85073f54d73be7510ee9a67d54f1bfad77ed0",
+  "slot": "sentence",
+  "text": "The conductor walked the length of the train twice and said nothing"
+ },
+ "B2U25S-5-sentence.mp3": {
+  "bytes": 66499,
+  "key": "30475326741e45b9f449bddafe432a74",
+  "sha256": "0734e057d8287289cac9d2c9f04be9d03b071a61dcf030bb45d4d9bb2f25cd28",
+  "slot": "sentence",
+  "text": "Nobody could navigate the station with two signs pointing at each other"
+ },
+ "B2U25S-6-sentence.mp3": {
+  "bytes": 44765,
+  "key": "aed159e179d2caa32c906a492893640c",
+  "sha256": "9b748619dbe7d383d670293d804234059b2db9635b25b8d55ae80b0b27093a5e",
+  "slot": "sentence",
+  "text": "The bag is missing and the form asks for its weight"
+ },
+ "B2U25S-7-sentence.mp3": {
+  "bytes": 56886,
+  "key": "ad6687fa8e3eb159d51ca439e5a64652",
+  "sha256": "acf5c15b3b520e180259b129e5830ea245cc8dcce9f596e42fd49b2646a9affe",
+  "slot": "sentence",
+  "text": "The crossroads has no sign and the map has no crossroads"
+ },
+ "B2U25S-8-sentence.mp3": {
+  "bytes": 49781,
+  "key": "4b39219166ed553812077bdef8ae99e4",
+  "sha256": "c943de83bfa9a65c694793551e0818ceff63f9fcc72de9d106a176fe14af6bbe",
+  "slot": "sentence",
+  "text": "The diversion adds forty minutes and eleven kilometres"
+ },
+ "B2U25S-9-sentence.mp3": {
+  "bytes": 53124,
+  "key": "de51a337c6b8bf13469366250f0dea27",
+  "sha256": "48a8193a9fd652422120fb2c62a90f637335e0e978aa9db8d59df924c9bd50c7",
+  "slot": "sentence",
+  "text": "The alternative is a coach at six, and it is already full"
+ }
+}

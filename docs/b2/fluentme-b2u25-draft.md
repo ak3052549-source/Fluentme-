@@ -145,7 +145,7 @@ _Tuesday, a car, a closed road, and a sign that has not been changed._
 10. Rami: And the screen? | والشاشة؟
 11. Salma: The screen indicates the closure and not the way round it. | الشاشة تبيّن الإغلاق لا الطريق حوله.
 12. Rami: Then we navigate by the sun. | إذن نهتدي بالشمس.
-13. Salma: The weather forecast says fog by four. | نشرة الطقس تقول ضبابًا الرابعة.
+13. Salma: Fog by four, according to the weather forecast. | ضباب الرابعة، وفق نشرة الطقس.
 14. Rami: Then we navigate by the last sign that was right. | إذن نهتدي بآخر لافتة كانت صحيحة.
 15. Salma: The works ran over by two hours, which is why the sign is stale. | تجاوزت الأعمال ساعتين، ولهذا اللافتة قديمة.
 16. Rami: And the village? | والقرية؟
@@ -186,8 +186,8 @@ Answer key is for review, not shown during the exam. The listening items refer t
 
 **Vocabulary (6)**
 
-1. The ___ leaves at nine, and this train arrives at nine.
-   A. connection · B. diversion · C. conductor · D. crossroads
+1. The ___ failed on the bridge, and the car rolled to the side.
+   A. transmission · B. diversion · C. conductor · D. crossroads
 2. The ___ adds forty minutes and eleven kilometres.
    A. diversion · B. connection · C. fog · D. panic
 3. The board ___ nothing, which is itself information.

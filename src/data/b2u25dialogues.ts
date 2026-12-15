@@ -180,8 +180,8 @@ export const B2U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The weather forecast says fog by four.",
-                "ar": "نشرة الطقس تقول ضبابًا الرابعة."
+                "en": "Fog by four, according to the weather forecast.",
+                "ar": "ضباب الرابعة، وفق نشرة الطقس."
             },
             {
                 "who": "A",

@@ -35101,8 +35101,8 @@ var B2U25_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The weather forecast says fog by four.",
-				"ar": "نشرة الطقس تقول ضبابًا الرابعة."
+				"en": "Fog by four, according to the weather forecast.",
+				"ar": "ضباب الرابعة، وفق نشرة الطقس."
 			},
 			{
 				"who": "A",
@@ -70152,6 +70152,9 @@ var DLG_AUDIO = {
 	D165: "/assets/D165-B1fgXM18.mp3",
 	D166: "/assets/D166-B10q-Xt3.mp3",
 	D167: "/assets/D167-kckqXWpu.mp3",
+	D168: "/assets/D168-BVj2j4LE.mp3",
+	D169: "/assets/D169-D2NQB2bf.mp3",
+	D170: "/assets/D170-CNZsDnw6.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -74639,15 +74642,15 @@ var B2U25_EXAM = [
 	{
 		"kind": "word",
 		"en": true,
-		"prompt": "The ___ leaves at nine, and this train arrives at nine.",
+		"prompt": "The ___ failed on the bridge, and the car rolled to the side.",
 		"options": [
-			"connection",
+			"transmission",
 			"diversion",
 			"conductor",
 			"crossroads"
 		],
 		"answer": 0,
-		"why": "A connection is the second train you must catch."
+		"why": "A transmission is the part of a vehicle that carries the power to the wheels."
 	},
 	{
 		"kind": "word",

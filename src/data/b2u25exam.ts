@@ -4,15 +4,15 @@ export const B2U25_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ leaves at nine, and this train arrives at nine.",
+        "prompt": "The ___ failed on the bridge, and the car rolled to the side.",
         "options": [
-            "connection",
+            "transmission",
             "diversion",
             "conductor",
             "crossroads"
         ],
         "answer": 0,
-        "why": "A connection is the second train you must catch."
+        "why": "A transmission is the part of a vehicle that carries the power to the wheels."
     },
     {
         "kind": "word",
