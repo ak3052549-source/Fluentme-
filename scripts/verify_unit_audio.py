@@ -77,6 +77,78 @@ def norm(s):
     return t
 
 
+_PHON = None
+
+
+# Punctuation is not sound. The phonemiser keeps a sentence-final comma inside the
+# word it follows ("juːtˈɪlᵻɾiz,"), which would otherwise read as a one-phoneme
+# difference and turn a clean clip into a logged allowance.
+_EDGE = ',.!?;:"\u201c\u201d\u2018\u2019\u2026\u2014\u2013()[]{}'
+
+
+def phon_words(text):
+    out = []
+    for w in phon(text).split():
+        w = w.strip(_EDGE)
+        if w:
+            out.append(w)
+    return out
+
+
+def phon(text):
+    """Phonemise with the same model that made the clip, so the comparison is
+    about sound and not about spelling: "cupboard" and "cubbed" are far apart as
+    letters and one phoneme apart as sound."""
+    global _PHON
+    if _PHON is None:
+        from kokoro_onnx.tokenizer import Tokenizer
+        _PHON = Tokenizer()
+    return ' '.join(_PHON.phonemize(text, 'en-us').split())
+
+
+def dist(a, b):
+    prev = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        cur = [i]
+        for j, cb in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca != cb)))
+        prev = cur
+    return prev[-1]
+
+
+def _bare(words):
+    """The sound of an utterance with word breaks and stress marks removed.
+
+    The recogniser re-tokenises what it hears, so it writes "setback" as "set back"
+    and stresses the halves separately. Removing word breaks and stress marks
+    compares the segments themselves, which is what the old string rule compared
+    letters for; stress is left to the word-level allowance below.
+    """
+    return ''.join(words).replace('\u02c8', '').replace('\u02cc', '')
+
+
+def phon_close(expected_text, heard_text):
+    """Exact phonemes pass. Otherwise one word may differ, by two phonemes or less.
+
+    Returns (ok, note) where note describes the allowance, or None on an exact match.
+    """
+    a = phon_words(expected_text)
+    b = phon_words(heard_text)
+    if a == b:
+        return True, None
+    # The recogniser writes "infer" as "in fur" and "a cross" as "across". The
+    # sound is the same, so the phoneme string without word breaks decides first.
+    if _bare(a) == _bare(b):
+        return True, 'word split or stress only, 0 phoneme(s): %r vs %r' % (' '.join(a), ' '.join(b))
+    if len(a) != len(b):
+        return False, None
+    diffs = [(i, dist(a[i], b[i])) for i in range(len(a)) if a[i] != b[i]]
+    if len(diffs) == 1 and diffs[0][1] <= 2:
+        i, d = diffs[0]
+        return True, 'word %d: %r vs %r, %d phoneme(s)' % (i + 1, a[i], b[i], d)
+    return False, None
+
+
 def word_close(expected, heard, allow):
     """Only the target word may differ, by one character, on four letters or more.
 
@@ -108,42 +180,94 @@ def hear(path):
     return ' '.join(s.text.strip() for s in segs).strip()
 
 
-def verify(d, plant=None, quiet=False, skip=0, limit=0):
+def _load_cache(path):
+    if path and os.path.exists(path):
+        return json.load(open(path, encoding='utf-8'))
+    return {}
+
+
+def _save_cache(path, cache):
+    if not path:
+        return
+    tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as fh:
+        json.dump(cache, fh, ensure_ascii=False, indent=0, sort_keys=True)
+    os.replace(tmp, path)
+
+
+def _old_verdict(slot, text, heard):
+    """The verdict the string check gave before the comparison moved to sound.
+
+    Kept so both rules can run over the same transcripts: the phoneme rule
+    replaced it, and a replacement that re-decides a clip has to say so out loud
+    instead of quietly changing what passed.
+    """
+    if slot in ('natural', 'slow'):
+        return word_close(norm('the word is ' + text), norm(heard), True)
+    return norm(heard) == norm(text)
+
+
+def _clips(d, skip=0, limit=0):
     ledger = json.load(open(os.path.join(d, 'installed-sha256.json'), encoding='utf-8'))
     clips = {k: v for k, v in ledger.items() if v.get('slot') != 'carrier'}
     names = sorted(clips)[skip:(skip + limit) if limit else None]
-    fails, checked, skipped, allowed = [], 0, 0, []
-    for name in names:
-        info = clips[name]
+    return [(n, clips[n]) for n in names]
+
+
+def _audio_for(d, name, info):
+    """The file whose transcript is the verdict: the carrier for a bare word."""
+    if info['slot'] in ('natural', 'slow'):
+        return os.path.join(d, '-'.join(name.split('-')[:-1]) + '.carrier.wav')
+    return os.path.join(d, name)
+
+
+def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
+    """Judge stored transcripts. Transcribing nothing is what makes a long unit
+    checkable in pieces: the transcripts are kept, the verdict is recomputed."""
+    fails, skipped, allowed, rows, pending = [], 0, [], [], []
+    for name, info in _clips(d, skip, limit):
         slot = info['slot']
-        if slot in ('natural', 'slow'):
-            carrier = os.path.join(d, '-'.join(name.split('-')[:-1]) + '.carrier.wav')
-            if not os.path.exists(carrier):
-                skipped += 1
-                fails.append((name, norm('the word is ' + info['text']), 'no carrier: a bare word cannot be judged'))
-                continue
-            want = norm('the word is ' + info['text'])
-            got = hear(carrier)
-            bare = hear(os.path.join(d, name))
-            if not quiet:
-                print('  %-28s carrier %r | clip %r' % (name, got, bare))
-        else:
-            want = norm(info['text'])
-            got = hear(os.path.join(d, name))
-            if not quiet:
-                print('  %-28s %r' % (name, got))
-        checked += 1
+        if not os.path.exists(_audio_for(d, name, info)):
+            skipped += 1
+            fails.append((name, norm('the word is ' + info['text']), 'no carrier: a bare word cannot be judged'))
+            continue
+        entry = cache.get(name) or {}
+        got = entry.get('heard')
+        if got is None:
+            pending.append(name)
+            continue
         if plant and name == plant:
-            want = want + ' and now a word that is not there'
-        if slot in ('natural', 'slow'):
-            ok = word_close(want, norm(got), True)
-            if ok and norm(got) != want:
-                allowed.append((name, want, norm(got)))
-        else:
-            ok = norm(got) == want
+            got = got + ' and now a word that is not there'
+        want = norm(info['text']) if slot == 'sentence' else norm('the word is ' + info['text'])
+        # Sound, not spelling: the phoneme comparison decides, and the string
+        # normalisation above only exists to hand the phonemiser clean text.
+        heard_for_check = got if slot == 'sentence' else re.sub(r'(?i)^the word is', '', got)
+        ok, note = phon_close(info['text'], heard_for_check)
+        old_ok = _old_verdict(slot, info['text'], got)
+        rows.append((name, old_ok, ok, note, entry.get('src', '?')))
+        if ok and note:
+            allowed.append((name, want, norm(got) + ' | ' + note))
         if not ok:
             fails.append((name, want, got))
-    print('%s: checked %d clips, skipped %d, mismatches %d' % (os.path.basename(d), checked, skipped, len(fails)))
+        elif not quiet:
+            print('  %-26s %r' % (name, got))
+    print('%s: checked %d clips, skipped %d, mismatches %d%s'
+          % (os.path.basename(d), len(rows), skipped, len(fails),
+             '' if not pending else ', %d not transcribed yet' % len(pending)))
+    if compare and rows:
+        old_pass = sum(1 for r in rows if r[1])
+        new_pass = len(rows) - len(fails)
+        print('old string rule: %d pass / %d fail' % (old_pass, len(rows) - old_pass))
+        print('new phoneme rule: %d pass (%d exact, %d allowed) / %d fail'
+              % (new_pass, new_pass - len(allowed), len(allowed), len(fails)))
+        diff = [r for r in rows if r[1] != r[2]]
+        for n, o, k, note, src in diff:
+            print('  VERDICT CHANGED %-28s old %s new %s %s'
+                  % (n, 'pass' if o else 'fail', 'pass' if k else 'fail', note or ''))
+        if not diff:
+            print('same verdict on every clip: the phoneme rule changed no clip\'s fate')
+        srcs = sorted(set(r[4] for r in rows))
+        print('transcripts from: %s' % ', '.join(srcs))
     for name, want, got in fails[:40]:
         print('  FAIL %-28s expected %r got %r' % (name, want, got))
     if allowed:
@@ -155,12 +279,35 @@ def verify(d, plant=None, quiet=False, skip=0, limit=0):
         print('allowance used on %d clip(s), written to %s' % (len(allowed), os.path.basename(path)))
         for name, want, got in allowed:
             print('  ALLOWED %-26s expected %r heard %r' % (name, want, got))
+    if pending:
+        print('INCOMPLETE: %d clip(s) have no transcript yet' % len(pending))
+        return 2
     if fails:
         print('FAIL: %d clip(s) do not say what they were generated from' % len(fails))
         return 1
     print('PASS: every clip transcribes back to its own text')
     return 0
 
+
+def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
+           compare=False, plant=None):
+    cache = _load_cache(cache_path)
+    if not cache_only:
+        for name, info in _clips(d, skip, limit):
+            entry = cache.setdefault(name, {})
+            if 'heard' in entry:
+                continue
+            path = _audio_for(d, name, info)
+            if not os.path.exists(path):
+                continue
+            entry['heard'] = hear(path)
+            entry['src'] = 'single'
+            if info['slot'] in ('natural', 'slow'):
+                entry['bare'] = hear(os.path.join(d, name))
+            _save_cache(cache_path, cache)
+            if not quiet:
+                print('  heard %-26s %r' % (name, entry['heard']))
+    return judge(d, cache, skip, limit, quiet, compare, plant)
 
 
 def _pcm16k(path):
@@ -172,88 +319,62 @@ def _pcm16k(path):
     return np.frombuffer(r.stdout, dtype='<i2')
 
 
-def verify_batch(d, size=15, plant=None, quiet=False, skip=0, limit=0):
+def verify_batch(d, size=15, skip=0, limit=0, cache_path=None, cache_only=False,
+                 quiet=False, compare=False, plant=None):
     """The same check, transcribed in batches instead of clip by clip.
 
     Ten hours of one-at-a-time checking for a level is not affordable, and lowering
     the model to save time would let a bad clip through. So the clips are joined
     with a fixed silence, transcribed in one pass, and split on the boundaries the
-    join created. Same model, same comparison, fewer passes.
-
-    Proven against the one-at-a-time run on the same unit before it is trusted.
+    join created. Same model, same comparison, fewer passes. The transcripts land
+    in the same cache, so a unit can be checked with either path and judged once.
     """
     import numpy as np
     import wave
-    ledger = json.load(open(os.path.join(d, 'installed-sha256.json'), encoding='utf-8'))
-    clips = {k: v for k, v in ledger.items() if v.get('slot') != 'carrier'}
-    names = sorted(clips)[skip:(skip + limit) if limit else None]
-    todo = []
-    for name in names:
-        info = clips[name]
-        if info['slot'] in ('natural', 'slow'):
-            path = os.path.join(d, '-'.join(name.split('-')[:-1]) + '.carrier.wav')
-            want = norm('the word is ' + info['text'])
-        else:
-            path = os.path.join(d, name)
-            want = norm(info['text'])
-        if os.path.exists(path):
-            todo.append((name, info['slot'], want, path))
-    fails, allowed, checked = [], [], 0
-    gap = np.zeros(int(16000 * 1.0), dtype='<i2')
-    for start in range(0, len(todo), size):
-        chunk = todo[start:start + size]
-        pieces, spans = [gap], []
-        pos = 0
-        for name, slot, want, path in chunk:
-            pcm = _pcm16k(path)
-            if len(pcm) == 0:
-                fails.append((name, want, 'decoded to nothing'))
+    cache = _load_cache(cache_path)
+    if not cache_only:
+        todo = []
+        for name, info in _clips(d, skip, limit):
+            entry = cache.get(name) or {}
+            if 'heard' in entry:
                 continue
-            pieces.append(pcm)
-            pos += len(gap)
-            spans.append((name, slot, want, pos, pos + len(pcm)))
-            pos += len(pcm)
-            pieces.append(gap)
-            pos += len(gap)
-        joined = np.concatenate(pieces)
-        tmp = '/tmp/batch-verify.wav'
-        with wave.open(tmp, 'wb') as w:
-            w.setnchannels(1)
-            w.setsampwidth(2)
-            w.setframerate(16000)
-            w.writeframes(joined.tobytes())
-        segs, _ = model().transcribe(tmp, language='en', beam_size=1, word_timestamps=True)
-        said = []
-        for sg in segs:
-            for w in (sg.words or []):
-                said.append((w.start * 16000, w.end * 16000, w.word))
-        for name, slot, want, a, b in spans:
-            heard = ' '.join(t.strip() for (s0, s1, t) in said if a <= (s0 + s1) / 2 <= b).strip()
-            checked += 1
-            if plant and name == plant:
-                want = want + 'andnowawordthatisnotthere'
-            if slot in ('natural', 'slow'):
-                ok = word_close(want, norm(heard), True)
-                if ok and norm(heard) != want:
-                    allowed.append((name, want, norm(heard)))
-            else:
-                ok = norm(heard) == want
-            if not ok:
-                fails.append((name, want, heard))
-            elif not quiet:
-                print('  %-26s %r' % (name, heard))
-    print('%s (batched, %d per pass): checked %d, mismatches %d'
-          % (os.path.basename(d), size, checked, len(fails)))
-    if allowed:
-        print('allowance used on %d clip(s): %s'
-              % (len(allowed), ', '.join(n for n, _, _ in allowed)))
-    for name, want, got in fails[:20]:
-        print('  FAIL %-26s expected %r got %r' % (name, want, got))
-    if fails:
-        print('FAIL: %d clip(s) do not say what they were generated from' % len(fails))
-        return 1
-    print('PASS: every clip transcribes back to its own text')
-    return 0
+            path = _audio_for(d, name, info)
+            if os.path.exists(path):
+                todo.append((name, path))
+        gap = np.zeros(int(16000 * 1.0), dtype='<i2')
+        for start in range(0, len(todo), size):
+            chunk = todo[start:start + size]
+            pieces, spans, pos = [gap], [], 0
+            for name, path in chunk:
+                pcm = _pcm16k(path)
+                if len(pcm) == 0:
+                    continue
+                pieces.append(pcm)
+                pos += len(gap)
+                spans.append((name, pos, pos + len(pcm)))
+                pos += len(pcm)
+                pieces.append(gap)
+                pos += len(gap)
+            joined = np.concatenate(pieces)
+            tmp = '/tmp/batch-verify.wav'
+            with wave.open(tmp, 'wb') as w:
+                w.setnchannels(1)
+                w.setsampwidth(2)
+                w.setframerate(16000)
+                w.writeframes(joined.tobytes())
+            segs, _ = model().transcribe(tmp, language='en', beam_size=1, word_timestamps=True)
+            said = [(w.start * 16000, w.end * 16000, w.word)
+                    for sg in segs for w in (sg.words or [])]
+            for name, a, b in spans:
+                heard = ' '.join(t.strip() for (s0, s1, t) in said if a <= (s0 + s1) / 2 <= b).strip()
+                entry = cache.setdefault(name, {})
+                entry['heard'] = heard
+                entry['src'] = 'batch'
+                _save_cache(cache_path, cache)
+            if not quiet:
+                print('  pass %d: %d clips transcribed' % (start // size + 1, len(spans)))
+    return judge(d, cache, skip, limit, quiet, compare, plant)
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -263,10 +384,16 @@ def main():
     ap.add_argument('--limit', type=int, default=0)
     ap.add_argument('--batch', type=int, default=0, help='transcribe this many clips per pass')
     ap.add_argument('--skip', type=int, default=0)
+    ap.add_argument('--cache', help='file to keep transcripts in, so a long unit can be checked in pieces')
+    ap.add_argument('--cache-only', action='store_true', help='judge the stored transcripts, transcribe nothing')
+    ap.add_argument('--compare', action='store_true', help='print the old string verdict beside the new one')
     a = ap.parse_args()
+    fn = verify_batch if a.batch else verify
+    kw = dict(skip=a.skip, limit=a.limit, cache_path=a.cache, cache_only=a.cache_only,
+              quiet=a.quiet, compare=a.compare, plant=a.plant)
     if a.batch:
-        return verify_batch(a.dir, a.batch, a.plant, a.quiet, a.skip, a.limit)
-    return verify(a.dir, a.plant, a.quiet, a.skip, a.limit)
+        kw['size'] = a.batch
+    return fn(a.dir, **kw)
 
 
 if __name__ == '__main__':

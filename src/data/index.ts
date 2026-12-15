@@ -132,6 +132,17 @@ UNITS.forEach((list) => {
 
 // A2 is added on top of the A1 core rather than into it, so the A1 bank stays
 // one file of record and a level can be reviewed or removed on its own.
+
+// The meaning is a language layer, not a field on the card: the card carries its
+// English, and the Arabic comes from a language file keyed by card id. Merging it
+// here keeps every screen reading one field, and adding a second language is
+// adding a file rather than migrating every card. See docs/content-rules.md.
+const AR_FILES: Record<string, Record<string, string>> = {};
+for (const v of VOCAB) {
+    const file = AR_FILES[v.unit];
+    if (file && !v.ar) v.ar = file[v.id] || '';
+}
+
 export const D: any = {
     ...CORE,
     vocab: VOCAB,
