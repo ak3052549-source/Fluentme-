@@ -1492,6 +1492,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What did the restart actually do?", options: ["It ruled out half the fault.", "It reset the software.", "It made the screen say something new.", "It was required before the visit."], answer: 0, why: "\"It ruled out half the fault.\"" },
         { q: "What does Nour tell Samir to put in the email?", options: ["The dates, not the feelings.", "The feelings, not the dates.", "Only the fault.", "Only the engineer's name."], answer: 0, why: "\"Write the dates, not the feelings.\"" },
     ],
+    D150: [
+        { q: "In Listening 1, why are the page numbers in Hala's notes wrong?", options: ["The catalogue lists the second edition and the shelf has the first.", "The book was reprinted with new pages.", "The librarian moved the book.", "She copied them from a summary."], answer: 0, why: "\"The catalogue says it is here, and the shelf says it is not.\" then \"Which edition does the catalogue list?\"" },
+        { q: "What does Youssef tell her to do when the librarian is not at the desk?", options: ["Look it up in the index of the third edition.", "Wait until four.", "Order the book online.", "Ask the publisher."], answer: 0, why: "\"Then look it up in the index at the back of the third edition.\"" },
+        { q: "What can Hala read tonight?", options: ["The extract, not the full article.", "The full article.", "The third edition.", "Nothing."], answer: 0, why: "\"You can read the extract tonight. The full article is behind a login.\"" },
+    ],
+    D151: [
+        { q: "In Listening 2, what is the difference between the book and the letters?", options: ["The book is a secondary source and the letters are the primary one.", "The book is older.", "The letters are copies.", "The book is not published."], answer: 0, why: "\"The book is the secondary source. These are the primary one.\"" },
+        { q: "Why does the archivist say to start a year earlier?", options: ["Decisions are discussed before they are taken.", "The box is arranged by year.", "The letters from March are missing.", "The catalogue only lists whole years."], answer: 0, why: "\"Because decisions are discussed before they are taken.\"" },
+        { q: "Why can Hala photograph the letters but not publish them?", options: ["The publisher holds the rights.", "The archive forbids photographs.", "The letters are too old.", "The box is not catalogued."], answer: 0, why: "\"The publisher holds the rights.\"" },
+    ],
+    D152: [
+        { q: "In Listening 3, why can the editorial not be the source for the figure?", options: ["An editorial is an opinion, not a source for a figure.", "The editorial is too old to use.", "The editorial quotes no numbers.", "The editor refused permission."], answer: 0, why: "\"An editorial is an opinion. It is not a source for a figure.\"" },
+        { q: "What does Youssef say is the evidence, and what is only a help?", options: ["The recording is the evidence and the transcript is a help.", "The transcript is the evidence and the recording is a help.", "Both are evidence.", "Neither is evidence."], answer: 0, why: "\"The recording is the evidence. The transcript is a help.\"" },
+        { q: "What does Youssef say a rumour with a date is?", options: ["Still a rumour.", "A primary source.", "A correction.", "An editorial."], answer: 0, why: "\"A rumour with a date is still a rumour.\"" },
+    ],
 };
 
 // a and b are optional because a dialogue may be cast on another pair of the
@@ -1624,6 +1639,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D147: { a: 'سمير', b: 'نور' },
     D148: { c: 'الفنّي', a: 'سمير' },
     D149: { a: 'سمير', b: 'نور' },
+    D150: { a: 'هالة', b: 'يوسف' },
+    D151: { a: 'هالة', c: 'أمين الأرشيف' },
+    D152: { a: 'هالة', b: 'يوسف' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },
