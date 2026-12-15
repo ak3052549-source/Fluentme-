@@ -68,14 +68,18 @@ pair.
 | photocopy | version | نسخة مصوّرة | نسخة | approved, cross-level: a machine copy and one state of a document |
 | pick | move | ينتقي | ينتقل | approved, cross-level: different roots, ن ت ق and ن ق ل |
 
-## Four pairs inside one level that must be fixed
+## Four pairs inside one level, fixed on 15 December
 
-The rule makes these failures, and each needs a new gloss on one side plus a new
-clip, because the tile and the audio have to say the same thing.
+The rule made these failures, and each needed a new gloss on one side plus a new
+clip, because the tile and the audio have to say the same thing. All four are
+installed and hash-verified.
 
-| English | English | Arabic now | Arabic now | proposed | clip needed |
-| --- | --- | --- | --- | --- | --- |
-| fix | repair | يُصلح | يُصلح عطلًا | repair = يرمّم ما تعطّل | A2U7-18-gloss |
-| succeed | manage | ينجح | ينجح في | manage = يتمكّن من فعل شيء | B1U3-5-gloss |
-| repeat | reschedule | يعيد | يعيد تحديد الموعد | reschedule = يحدّد موعدًا جديدًا | A2U8-14-gloss |
-| check in | check out | يسجل الوصول | يسجل المغادرة | check out = يُنهي التسجيل عند المغادرة | A2U4-34-gloss |
+| English | English | Arabic before | Arabic now | clip |
+| --- | --- | --- | --- | --- |
+| fix | repair | يُصلح / يُصلح عطلًا | repair = يرمّم ما تعطّل | A2U7G-18-gloss |
+| succeed | manage | ينجح / ينجح في | manage = يتمكّن من فعل شيء | B1U3G-5-gloss |
+| repeat | reschedule | يعيد / يعيد تحديد الموعد | reschedule = يحدّد موعدًا جديدًا | A2U8G-14-gloss |
+| check in | check out | يسجل الوصول / يسجل المغادرة | check out = يُنهي التسجيل عند المغادرة | A2U4G-34-gloss |
+
+Each card's Arabic example moved with its gloss, so the sentence still uses the
+word the tile teaches. The English examples and their clips did not change.
