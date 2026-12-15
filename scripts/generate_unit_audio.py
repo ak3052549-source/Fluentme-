@@ -133,6 +133,18 @@ def main():
     carrier_phon = phon('the word is')
 
     all_words = bank_words(a.unit)
+    # A short, project-owned list of words whose dictionary IPA the model
+    # mispronounces, with the phonemes written by hand and verified by the
+    # recogniser like every other clip. It is a last resort: the card keeps its
+    # spelling, and the entry says why it exists.
+    exceptions = {}
+    exc_path = os.path.join(ROOT, 'audio/phoneme-exceptions.tsv')
+    if os.path.exists(exc_path):
+        for line in open(exc_path, encoding='utf-8').read().splitlines()[1:]:
+            if line.strip():
+                w, ph = line.split('\t')[:2]
+                exceptions[w] = ph
+
     words = all_words
     if a.skip or a.limit:
         words = words[a.skip:(a.skip + a.limit) if a.limit else None]
@@ -177,8 +189,15 @@ def main():
         n = w['id'].split('-')[1]
         pos = english_pos(w['pos'])
         multiword = ' ' in w['en'].strip()
+        if w['en'] in exceptions:
+            word_phon = exceptions[w['en']]
+            entry, note = None, 'exception list: hand-written phonemes, verified by the recogniser'
+            multiword = False
+            hyphenated = False
         hyphenated = (not multiword) and '-' in w['en'].strip()
-        if hyphenated:
+        if w['en'] in exceptions:
+            pass
+        elif hyphenated:
             # A compound written with a hyphen (semi-final) has no CMUdict entry
             # under that spelling, though each part does. The model phonemises the
             # whole word from the part-of-speech phrase, and the dictionary vouches

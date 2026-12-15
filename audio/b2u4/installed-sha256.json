@@ -162,14 +162,14 @@
   "text": "the word is coach"
  },
  "B2U4-18-natural.mp3": {
-  "bytes": 16762,
-  "sha256": "78698bec561156e7f34ba4835f9a99691e9f84017a7843e3e2a009189e6f03df",
+  "bytes": 15508,
+  "sha256": "5b22986ce629b41c4783ee045206a9b05730227e8799048218ef6455101dc1cd",
   "slot": "natural",
   "text": "semi-final"
  },
  "B2U4-18-slow.mp3": {
-  "bytes": 22195,
-  "sha256": "26932822723fd1f558034b8e6d29a57b01c4a387d2e7fdb44e86cf6c0e875a72",
+  "bytes": 20106,
+  "sha256": "5d8d95ea06bbaf4e2628c731624b9d5c90f7fa3951a823d6235d022edb442ba3",
   "slot": "slow",
   "text": "semi-final"
  },
