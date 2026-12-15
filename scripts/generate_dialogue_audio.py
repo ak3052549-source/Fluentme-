@@ -89,6 +89,13 @@ def main():
                     V._save_cache(cache_path, cache)
                 ok, note = V.phon_close(line['en'], V._numbers(V._times(entry['heard'])))
                 if not ok:
+                    # The same narrow rule the word clips use: a transcript that is
+                    # MISSING an article the line has is the recogniser's habit. A
+                    # different article, or an extra one, still fails.
+                    passed, why = V.article_pass(line['en'], V._numbers(V._times(entry['heard'])))
+                    if passed:
+                        ok, note = True, 'article missing from the transcript (recogniser), not from the line: ' + str(why)
+                if not ok:
                     # A word the recogniser cannot hear is a limit of the
                     # instrument, not of the clip, and it is recorded by name with
                     # the reason rather than waved through.

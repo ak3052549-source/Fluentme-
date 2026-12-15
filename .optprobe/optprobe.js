@@ -22340,6 +22340,1019 @@ var B2U12_AR = {
 	"B2U12-35": "يراكم دَينًا أو فاتورة",
 	"B2U12-36": "يعزل جانبًا"
 };
+// src/data/b2u13.ts
+var B2U13 = [
+	{
+		"id": "B2U13-1",
+		"unit": "B2U13",
+		"en": "entrepreneur",
+		"pos": "اسم",
+		"sense": "someone who starts a business and carries the risk",
+		"ex_en": "The entrepreneur behind the shop is thirty-one and still works nights",
+		"ex_ar": "رائد الأعمال صاحب المتجر في الحادية والثلاثين وما زال يعمل ليلًا.",
+		"section": "B2U13S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-2",
+		"unit": "B2U13",
+		"en": "venture",
+		"pos": "اسم",
+		"sense": "a new business that carries risk",
+		"ex_en": "The venture began with one table at a market in Mansoura",
+		"ex_ar": "بدأ المشروع بطاولة واحدة في سوق في المنصورة.",
+		"section": "B2U13S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-3",
+		"unit": "B2U13",
+		"en": "launch",
+		"pos": "فعل",
+		"sense": "start something new, usually with an announcement",
+		"ex_en": "We launch on the first of May, whether the sign is ready or not",
+		"ex_ar": "نطلق في الأول من مايو، سواء كانت اللافتة جاهزة أم لا.",
+		"section": "B2U13S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-4",
+		"unit": "B2U13",
+		"en": "demand",
+		"pos": "اسم",
+		"sense": "how much people want to buy",
+		"ex_en": "The demand is for small portions, not for the family size",
+		"ex_ar": "الطلب على الحصص الصغيرة، لا على حجم العائلة.",
+		"section": "B2U13S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-5",
+		"unit": "B2U13",
+		"en": "competitor",
+		"pos": "اسم",
+		"sense": "another business selling the same thing",
+		"ex_en": "Our competitor opens at six and we open at eight",
+		"ex_ar": "منافسنا يفتح السادسة ونحن نفتح الثامنة.",
+		"section": "B2U13S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-6",
+		"unit": "B2U13",
+		"en": "rival",
+		"pos": "اسم",
+		"sense": "a competitor you watch closely",
+		"ex_en": "The rival on the same street has been there for twelve years",
+		"ex_ar": "المنافس في الشارع نفسه موجود منذ اثني عشر عامًا.",
+		"section": "B2U13S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-7",
+		"unit": "B2U13",
+		"en": "growth",
+		"pos": "اسم",
+		"sense": "an increase in size or sales",
+		"ex_en": "The growth in the second month was twenty orders a week",
+		"ex_ar": "النمو في الشهر الثاني كان عشرين طلبًا في الأسبوع.",
+		"section": "B2U13S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-8",
+		"unit": "B2U13",
+		"en": "expand",
+		"pos": "فعل",
+		"sense": "make the business bigger",
+		"ex_en": "We expand to the second room only when the first one is full every day",
+		"ex_ar": "نتوسّع إلى الغرفة الثانية فقط حين تمتلئ الأولى كل يوم.",
+		"section": "B2U13S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-9",
+		"unit": "B2U13",
+		"en": "profit",
+		"pos": "اسم",
+		"sense": "money left after costs",
+		"ex_en": "The profit in the first month was four thousand, before the rent",
+		"ex_ar": "الربح في الشهر الأول أربعة آلاف، قبل الإيجار.",
+		"section": "B2U13S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-10",
+		"unit": "B2U13",
+		"en": "loss",
+		"pos": "اسم",
+		"sense": "money lost when costs are higher than sales",
+		"ex_en": "The loss was small, and we knew why it happened",
+		"ex_ar": "كانت الخسارة صغيرة، وكنا نعرف سببها.",
+		"section": "B2U13S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-11",
+		"unit": "B2U13",
+		"en": "revenue",
+		"pos": "اسم",
+		"sense": "the money taken before costs",
+		"ex_en": "Revenue is not profit, and the bank statement shows only the first",
+		"ex_ar": "الإيراد ليس ربحًا، وكشف البنك يُظهر الأول فقط.",
+		"section": "B2U13S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-12",
+		"unit": "B2U13",
+		"en": "investor",
+		"pos": "اسم",
+		"sense": "someone who puts money into a business",
+		"ex_en": "The investor wants a share of the shop, not a loan repaid",
+		"ex_ar": "المستثمر يريد حصة في المتجر، لا قرضًا يُسدّد.",
+		"section": "B2U13S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-13",
+		"unit": "B2U13",
+		"en": "partnership",
+		"pos": "اسم",
+		"sense": "a business owned by two or more people",
+		"ex_en": "The partnership is written on two pages, and both names are on the licence",
+		"ex_ar": "الشراكة مكتوبة في صفحتين، والاسمان على الترخيص.",
+		"section": "B2U13S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-14",
+		"unit": "B2U13",
+		"en": "donation",
+		"pos": "اسم",
+		"sense": "money given without expecting a return",
+		"ex_en": "The first month's equipment came from a donation, not from the bank",
+		"ex_ar": "معدات الشهر الأول جاءت من تبرّع، لا من البنك.",
+		"section": "B2U13S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-15",
+		"unit": "B2U13",
+		"en": "stock",
+		"pos": "اسم",
+		"sense": "the goods a shop holds to sell",
+		"ex_en": "The stock is small on purpose, because the room is cold and damp",
+		"ex_ar": "المخزون صغير بقصد، لأن الغرفة باردة ورطبة.",
+		"section": "B2U13S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-16",
+		"unit": "B2U13",
+		"en": "location",
+		"pos": "اسم",
+		"sense": "the place where the business is",
+		"ex_en": "The location decides more than the price does",
+		"ex_ar": "الموقع يحدّد أكثر مما يحدّد السعر.",
+		"section": "B2U13S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-17",
+		"unit": "B2U13",
+		"en": "parking",
+		"pos": "اسم",
+		"sense": "space where cars can stop",
+		"ex_en": "There is no parking in front, so people stop for a minute and leave",
+		"ex_ar": "لا يوجد موقف أمام المكان، فيتوقف الناس دقيقة ويمضون.",
+		"section": "B2U13S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-18",
+		"unit": "B2U13",
+		"en": "outlet",
+		"pos": "اسم",
+		"sense": "a place where a business sells",
+		"ex_en": "The second outlet is smaller and sells only the two best lines",
+		"ex_ar": "منفذ البيع الثاني أصغر ويبيع أفضل صنفين فقط.",
+		"section": "B2U13S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-19",
+		"unit": "B2U13",
+		"en": "landlord",
+		"pos": "اسم",
+		"sense": "the owner who rents a place to you",
+		"ex_en": "The landlord wants three months in advance and a year in writing",
+		"ex_ar": "صاحب العقار يريد ثلاثة أشهر مقدمًا وسنة مكتوبة.",
+		"section": "B2U13S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-20",
+		"unit": "B2U13",
+		"en": "commercial",
+		"pos": "صفة",
+		"sense": "used for business rather than living",
+		"ex_en": "A commercial licence takes longer than a flat does",
+		"ex_ar": "الترخيص التجاري يأخذ وقتًا أطول من ترخيص شقة.",
+		"section": "B2U13S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-21",
+		"unit": "B2U13",
+		"en": "inspection",
+		"pos": "اسم",
+		"sense": "an official check of the place",
+		"ex_en": "The inspection found one socket and no window in the back room",
+		"ex_ar": "وجد التفتيش مقبسًا واحدًا ولا نافذة في الغرفة الخلفية.",
+		"section": "B2U13S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-22",
+		"unit": "B2U13",
+		"en": "board",
+		"pos": "فعل",
+		"sense": "cover a window or opening with wood",
+		"ex_en": "They boarded the back window and the inspection passed on the second visit",
+		"ex_ar": "سدّوا النافذة الخلفية بألواح فنجح التفتيش في الزيارة الثانية.",
+		"section": "B2U13S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-23",
+		"unit": "B2U13",
+		"en": "promotion",
+		"pos": "اسم",
+		"sense": "an offer to bring people in",
+		"ex_en": "The opening promotion was a free coffee with every sandwich",
+		"ex_ar": "العرض الترويجي للافتتاح كان قهوة مجانية مع كل ساندويتش.",
+		"section": "B2U13S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-24",
+		"unit": "B2U13",
+		"en": "advert",
+		"pos": "اسم",
+		"sense": "a paid notice that sells something",
+		"ex_en": "The advert cost two hundred and brought eleven people",
+		"ex_ar": "الإعلان كلّف مئتين وجاء بأحد عشر شخصًا.",
+		"section": "B2U13S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-25",
+		"unit": "B2U13",
+		"en": "marketing",
+		"pos": "اسم",
+		"sense": "the work of finding and keeping customers",
+		"ex_en": "Marketing here is the sign, the price list and one photograph a day",
+		"ex_ar": "التسويق هنا هو اللافتة وقائمة الأسعار وصورة واحدة كل يوم.",
+		"section": "B2U13S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-26",
+		"unit": "B2U13",
+		"en": "logo",
+		"pos": "اسم",
+		"sense": "the drawing a business is known by",
+		"ex_en": "The logo is one line, so it still reads on a small bag",
+		"ex_ar": "الشعار خط واحد، فيبقى مقروءًا على كيس صغير.",
+		"section": "B2U13S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-27",
+		"unit": "B2U13",
+		"en": "slogan",
+		"pos": "اسم",
+		"sense": "a short phrase a business is known by",
+		"ex_en": "The slogan is three words, and nobody in the shop agrees on them",
+		"ex_ar": "العبارة الدعائية ثلاث كلمات، ولا أحد في المتجر متفق عليها.",
+		"section": "B2U13S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-28",
+		"unit": "B2U13",
+		"en": "loyalty",
+		"pos": "اسم",
+		"sense": "customers coming back because they choose to",
+		"ex_en": "Loyalty is built by the tenth visit, not by the first",
+		"ex_ar": "الولاء يُبنى في الزيارة العاشرة، لا في الأولى.",
+		"section": "B2U13S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-29",
+		"unit": "B2U13",
+		"en": "reputation",
+		"pos": "اسم",
+		"sense": "what people say about the business",
+		"ex_en": "The reputation of the street matters more than the reputation of one shop",
+		"ex_ar": "سمعة الشارع أهم من سمعة متجر واحد.",
+		"section": "B2U13S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-30",
+		"unit": "B2U13",
+		"en": "retail",
+		"pos": "اسم",
+		"sense": "selling to the public in small amounts",
+		"ex_en": "Retail means small sales every day, not one large order a month",
+		"ex_ar": "التجزئة تعني مبيعات صغيرة كل يوم، لا طلبًا كبيرًا في الشهر.",
+		"section": "B2U13S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-31",
+		"unit": "B2U13",
+		"en": "manufacture",
+		"pos": "فعل",
+		"sense": "make goods in quantity",
+		"ex_en": "We manufacture the fillings here and buy the bread from the bakery",
+		"ex_ar": "نصنع الحشوات هنا ونشتري الخبز من الفرن.",
+		"section": "B2U13S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-32",
+		"unit": "B2U13",
+		"en": "flow",
+		"pos": "اسم",
+		"sense": "the steady movement of money or goods",
+		"ex_en": "The cash flow is the reason a busy shop can still fail",
+		"ex_ar": "تدفّق النقد هو سبب فشل متجر مزدحم مع ذلك.",
+		"section": "B2U13S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-33",
+		"unit": "B2U13",
+		"en": "failure",
+		"pos": "اسم",
+		"sense": "a business or attempt that does not work",
+		"ex_en": "The failure of the first branch taught us what to write down",
+		"ex_ar": "فشل الفرع الأول علّمنا ما يجب أن نكتبه.",
+		"section": "B2U13S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-34",
+		"unit": "B2U13",
+		"en": "set up",
+		"pos": "فعل مركب",
+		"sense": "prepare or arrange something so it works",
+		"ex_en": "We set up the tables on Friday and opened on Saturday",
+		"ex_ar": "جهّزنا الطاولات الجمعة وفتحنا السبت.",
+		"section": "B2U13S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-35",
+		"unit": "B2U13",
+		"en": "start up",
+		"pos": "فعل مركب",
+		"sense": "begin a business or machine",
+		"ex_en": "They started up with two hundred pounds and one recipe",
+		"ex_ar": "بدأوا بمئتي جنيه ووصفة واحدة.",
+		"section": "B2U13S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U13-36",
+		"unit": "B2U13",
+		"en": "pay off",
+		"pos": "فعل مركب",
+		"sense": "succeed after effort, or finish paying a debt",
+		"ex_en": "The second year paid off, and the loan was paid off in the third",
+		"ex_ar": "أثمر العام الثاني، وسُدّد القرض في الثالث.",
+		"section": "B2U13S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U13_PATTERNS = [{
+	"id": "B2U13-P1",
+	"unit": "B2U13",
+	"frame": "walk in",
+	"title_ar": "يدخل على غير موعد",
+	"en": "People walk in all morning and nobody buys anything.",
+	"ar": "يدخل الناس طوال الصباح ولا يشتري أحد شيئًا.",
+	"when_ar": "نستخدم walk in لدخول المكان سيرًا، وغالبًا بلا موعد. والفعل لازم، فإذا ذكرنا المكان احتجنا into، لا in.",
+	"examples": [
+		{
+			"en": "People walk in all morning and nobody buys anything.",
+			"ok": true
+		},
+		{
+			"en": "She walked in with a bag and asked for the manager.",
+			"ok": true
+		},
+		{
+			"en": "If someone walks in before eight, take the order and start it.",
+			"ok": true
+		},
+		{
+			"en": "We walked in the shop and looked around.",
+			"ok": false,
+			"why_ar": "walk in لا تأخذ مفعولًا؛ الصواب walk into the shop"
+		},
+		{
+			"en": "They walked in to the shop at nine.",
+			"ok": false,
+			"why_ar": "مع المكان نستخدم into، لا in to"
+		}
+	]
+}, {
+	"id": "B2U13-P2",
+	"unit": "B2U13",
+	"frame": "was/were going to + base verb",
+	"title_ar": "كان ينوي أن",
+	"en": "We were going to open in April, but the licence came late.",
+	"ar": "كنا ننوي أن نفتح في أبريل، لكن الترخيص جاء متأخرًا.",
+	"when_ar": "نستخدم was/were going to للحديث عن خطة في الماضي لم تتحقق أو تغيّرت، بمعنى «كان ينوي أن». ويأتي بعدها الفعل في المصدر بلا to ثانية.",
+	"examples": [
+		{
+			"en": "We were going to open in April, but the licence came late.",
+			"ok": true
+		},
+		{
+			"en": "I was going to print the price list, and then the printer stopped.",
+			"ok": true
+		},
+		{
+			"en": "They were going to take the bigger room, but the landlord refused.",
+			"ok": true
+		},
+		{
+			"en": "We were going to opened in April.",
+			"ok": false,
+			"why_ar": "بعد going to يأتي الفعل مجرّدًا: open"
+		},
+		{
+			"en": "We was going to open in April.",
+			"ok": false,
+			"why_ar": "مع we نستخدم were، لا was"
+		}
+	]
+}];
+var B2U13_UNIT = {
+	"id": "B2U13",
+	"level": "B2",
+	"title_ar": "بدء مشروع صغير",
+	"title_en": "Explain a business launch",
+	"goal_ar": "تشرح مشروعًا صغيرًا: ما هي الفكرة، ومن يبيع مثلها، ومن أين يأتي المال، وماذا يجب أن يوفّره المكان، وكيف كان الشهر الأول.",
+	"vocab_ids": [
+		"B2U13-1",
+		"B2U13-2",
+		"B2U13-3",
+		"B2U13-4",
+		"B2U13-5",
+		"B2U13-6",
+		"B2U13-7",
+		"B2U13-8",
+		"B2U13-9",
+		"B2U13-10",
+		"B2U13-11",
+		"B2U13-12",
+		"B2U13-13",
+		"B2U13-14",
+		"B2U13-15",
+		"B2U13-16",
+		"B2U13-17",
+		"B2U13-18",
+		"B2U13-19",
+		"B2U13-20",
+		"B2U13-21",
+		"B2U13-22",
+		"B2U13-23",
+		"B2U13-24",
+		"B2U13-25",
+		"B2U13-26",
+		"B2U13-27",
+		"B2U13-28",
+		"B2U13-29",
+		"B2U13-30",
+		"B2U13-31",
+		"B2U13-32",
+		"B2U13-33",
+		"B2U13-34",
+		"B2U13-35",
+		"B2U13-36"
+	],
+	"sections": [
+		{
+			"id": "B2U13S1",
+			"title_ar": "الفكرة والسوق",
+			"vocab_ids": [
+				"B2U13-1",
+				"B2U13-2",
+				"B2U13-3",
+				"B2U13-4",
+				"B2U13-5",
+				"B2U13-6",
+				"B2U13-7",
+				"B2U13-8"
+			]
+		},
+		{
+			"id": "B2U13S2",
+			"title_ar": "المال",
+			"vocab_ids": [
+				"B2U13-9",
+				"B2U13-10",
+				"B2U13-11",
+				"B2U13-12",
+				"B2U13-13",
+				"B2U13-14",
+				"B2U13-15"
+			]
+		},
+		{
+			"id": "B2U13S3",
+			"title_ar": "المكان",
+			"vocab_ids": [
+				"B2U13-16",
+				"B2U13-17",
+				"B2U13-18",
+				"B2U13-19",
+				"B2U13-20",
+				"B2U13-21",
+				"B2U13-22"
+			]
+		},
+		{
+			"id": "B2U13S4",
+			"title_ar": "التسويق",
+			"vocab_ids": [
+				"B2U13-23",
+				"B2U13-24",
+				"B2U13-25",
+				"B2U13-26",
+				"B2U13-27",
+				"B2U13-28",
+				"B2U13-29"
+			]
+		},
+		{
+			"id": "B2U13S5",
+			"title_ar": "العمل نفسه",
+			"vocab_ids": [
+				"B2U13-30",
+				"B2U13-31",
+				"B2U13-32",
+				"B2U13-33",
+				"B2U13-34",
+				"B2U13-35",
+				"B2U13-36"
+			]
+		}
+	]
+};
+// src/data/b2u13grammar.ts
+var B2U13_GRAMMAR = [{
+	"id": "B2G13",
+	"unit": "B2U13",
+	"level": "B2",
+	"order": 110,
+	"guide_before_practice": true,
+	"title_ar": "was/were going to",
+	"title_en": "was/were going to",
+	"rule_ar": "نستخدم was/were going to للحديث عن خطة في الماضي لم تتحقق أو تغيّرت، بمعنى «كان ينوي أن». ويأتي بعدها الفعل في المصدر بلا to ثانية، ولا نستخدمها لخطة ما زالت قائمة.",
+	"forms": [
+		{
+			"label": "مع we",
+			"example": "We were going to open in April, but the licence came late."
+		},
+		{
+			"label": "مع I",
+			"example": "I was going to print the price list, and then the printer stopped."
+		},
+		{
+			"label": "مع they",
+			"example": "They were going to take the bigger room, but the landlord refused."
+		}
+	],
+	"examples": [
+		"We were going to open in April, but the licence came late.",
+		"I was going to print the price list, and then the printer stopped.",
+		"They were going to take the bigger room, but the landlord refused."
+	],
+	"example": "We were going to open in April, but the licence came late. / I was going to print the price list, and then the printer stopped. / They were going to take the bigger room, but the landlord refused.",
+	"common_mistake_ar": "الخطأ|\nWe were going to opened in April.\nالصواب|\nWe were going to open in April.\n",
+	"words_used": ["B2U13-19"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence describes a past plan that did not happen?",
+		"options": "We were going to open in April, but the licence came late.",
+		"answer": 0,
+		"why": "Was/were going to marks a plan that was changed or never carried out."
+	}, {
+		"kind": "choice",
+		"q": "I was going to print the price list, and then the printer stopped. What does this mean?",
+		"options": [
+			"The price list is printed.",
+			"The printer is working now.",
+			"The plan to print was interrupted.",
+			"The price list was never planned."
+		],
+		"answer": 2,
+		"why": "The second clause interrupts the plan."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u13dialogues.ts
+var B2U13_DIALOGUES = [
+	{
+		"id": "D132",
+		"title_ar": "الموقع",
+		"title_en": "The location",
+		"scene_ar": "صامي وأخته نور أمام متجر خالٍ في شارع جانبي، والوسيط متأخر.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "This is the third place we look at, and it is the smallest.",
+				"ar": "هذا ثالث مكان نراه، وهو الأصغر."
+			},
+			{
+				"who": "A",
+				"en": "It is small, but people walk in without planning to.",
+				"ar": "إنه صغير، لكن الناس يدخلون دون تخطيط."
+			},
+			{
+				"who": "B",
+				"en": "They walk in because the bus stops there, not because of the shop.",
+				"ar": "يدخلون لأن الباص يقف هناك، لا بسبب المتجر."
+			},
+			{
+				"who": "A",
+				"en": "That is what a location is. Where the bus stops is where we want to be.",
+				"ar": "هذا هو الموقع. حيث يقف الباص هو حيث نريد أن نكون."
+			},
+			{
+				"who": "B",
+				"en": "And the parking? There is none.",
+				"ar": "والموقف؟ لا يوجد."
+			},
+			{
+				"who": "A",
+				"en": "There is none, and that is why the rent is two thousand and not four.",
+				"ar": "لا يوجد، ولهذا الإيجار ألفان لا أربعة."
+			},
+			{
+				"who": "B",
+				"en": "The landlord wants three months in advance.",
+				"ar": "صاحب العقار يريد ثلاثة أشهر مقدمًا."
+			},
+			{
+				"who": "A",
+				"en": "We were going to open in April, and now it will be June.",
+				"ar": "كنا ننوي أن نفتح في أبريل، والآن سيكون يونيو."
+			},
+			{
+				"who": "B",
+				"en": "June is better anyway. The students come back.",
+				"ar": "يونيو أفضل على أي حال. الطلاب يعودون."
+			},
+			{
+				"who": "A",
+				"en": "Is the licence commercial? The agent said commercial.",
+				"ar": "هل الترخيص تجاري؟ قال الوسيط إنه تجاري."
+			},
+			{
+				"who": "B",
+				"en": "It is, and it covers food, not only drinks.",
+				"ar": "نعم، ويشمل الطعام، لا المشروبات فقط."
+			},
+			{
+				"who": "A",
+				"en": "Then the inspection is the next thing.",
+				"ar": "إذن التفتيش هو الخطوة التالية."
+			},
+			{
+				"who": "B",
+				"en": "The back room has one socket and no window.",
+				"ar": "الغرفة الخلفية فيها مقبس واحد ولا نافذة."
+			},
+			{
+				"who": "A",
+				"en": "We board the window and put the second fridge against that wall.",
+				"ar": "نسدّ النافذة بألواح ونضع الثلاجة الثانية عند ذلك الجدار."
+			},
+			{
+				"who": "B",
+				"en": "And the competitor on the corner?",
+				"ar": "والمنافس عند الناصية؟"
+			},
+			{
+				"who": "A",
+				"en": "He has been there twelve years and he is slow in the morning.",
+				"ar": "هو هناك منذ اثني عشر عامًا وهو بطيء في الصباح."
+			},
+			{
+				"who": "B",
+				"en": "That is the gap: we open at seven, he opens at nine.",
+				"ar": "هذه هي الفجوة: نفتح السابعة، وهو يفتح التاسعة."
+			},
+			{
+				"who": "A",
+				"en": "Then the demand is the morning, and the evening is his.",
+				"ar": "إذن الطلب في الصباح، والمساء له."
+			},
+			{
+				"who": "B",
+				"en": "So we take it?",
+				"ar": "إذن نأخذه؟"
+			},
+			{
+				"who": "A",
+				"en": "We take it, and we ask for two months in advance, not three.",
+				"ar": "نأخذه، ونطلب شهرين مقدمًا، لا ثلاثة."
+			}
+		]
+	},
+	{
+		"id": "D133",
+		"title_ar": "الترخيص",
+		"title_en": "The licence",
+		"scene_ar": "بعد أسبوعين، صامي في المكتب بالملف، والمفتش عنده سؤال لا يعرف جوابه.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "C",
+				"en": "You want the food licence for a shop with one back room.",
+				"ar": "تريد ترخيص الطعام لمتجر بغرفة خلفية واحدة."
+			},
+			{
+				"who": "A",
+				"en": "Yes, and the room is only for storage.",
+				"ar": "نعم، والغرفة للتخزين فقط."
+			},
+			{
+				"who": "C",
+				"en": "Then show me where the stock will stand.",
+				"ar": "إذن أرِني أين سيقف المخزون."
+			},
+			{
+				"who": "A",
+				"en": "Along the wall, on two shelves, off the floor.",
+				"ar": "على الجدار، على رفّين، بعيدًا عن الأرض."
+			},
+			{
+				"who": "C",
+				"en": "Off the floor is the first thing we look at.",
+				"ar": "البعد عن الأرض أول ما ننظر إليه."
+			},
+			{
+				"who": "A",
+				"en": "The plan is on the second page.",
+				"ar": "المخطط في الصفحة الثانية."
+			},
+			{
+				"who": "C",
+				"en": "I see it. Who manufactures the fillings?",
+				"ar": "أراه. من يصنع الحشوات؟"
+			},
+			{
+				"who": "A",
+				"en": "We manufacture them here, and the bread comes from the bakery next door.",
+				"ar": "نصنعها هنا، والخبز يأتي من الفرن المجاور."
+			},
+			{
+				"who": "C",
+				"en": "Then the kitchen needs a second sink, and this drawing has one.",
+				"ar": "إذن المطبخ يحتاج حوضًا ثانيًا، وهذا الرسم فيه حوض واحد."
+			},
+			{
+				"who": "A",
+				"en": "We were going to add the sink after opening.",
+				"ar": "كنا ننوي إضافة الحوض بعد الافتتاح."
+			},
+			{
+				"who": "C",
+				"en": "The licence comes before opening. That is the order.",
+				"ar": "الترخيص يأتي قبل الافتتاح. هذا هو الترتيب."
+			},
+			{
+				"who": "A",
+				"en": "Then I will put the sink in this week.",
+				"ar": "إذن سأضع الحوض هذا الأسبوع."
+			},
+			{
+				"who": "C",
+				"en": "And the sign over the door, is it up?",
+				"ar": "واللافتة فوق الباب، هل هي مثبّتة؟"
+			},
+			{
+				"who": "A",
+				"en": "Not yet. The logo is ready, the sign is not.",
+				"ar": "ليس بعد. الشعار جاهز، واللافتة لا."
+			},
+			{
+				"who": "C",
+				"en": "The sign is part of the inspection, not of the marketing.",
+				"ar": "اللافتة جزء من التفتيش، لا من التسويق."
+			},
+			{
+				"who": "A",
+				"en": "I did not know that.",
+				"ar": "لم أكن أعرف ذلك."
+			},
+			{
+				"who": "C",
+				"en": "Nobody does, and everybody learns it here.",
+				"ar": "لا أحد يعرف، والجميع يتعلّمه هنا."
+			},
+			{
+				"who": "A",
+				"en": "How long after the second visit?",
+				"ar": "كم بعد الزيارة الثانية؟"
+			},
+			{
+				"who": "C",
+				"en": "Ten days if the file is complete.",
+				"ar": "عشرة أيام إن كان الملف كاملًا."
+			},
+			{
+				"who": "A",
+				"en": "Then the launch moves to July.",
+				"ar": "إذن الافتتاح ينتقل إلى يوليو."
+			},
+			{
+				"who": "C",
+				"en": "July is a better month for a shop on that street. Ask anyone.",
+				"ar": "يوليو شهر أفضل لمتجر في ذلك الشارع. اسأل أي أحد."
+			}
+		]
+	},
+	{
+		"id": "D134",
+		"title_ar": "الافتتاح",
+		"title_en": "The opening",
+		"scene_ar": "أول صباح، السابعة، والشارع أهدأ مما أوحت به الصور.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "The first customer walked in at seven forty, and bought nothing.",
+				"ar": "أول زبون دخل السابعة وأربعين، ولم يشترِ شيئًا."
+			},
+			{
+				"who": "A",
+				"en": "How many since?",
+				"ar": "كم بعده؟"
+			},
+			{
+				"who": "B",
+				"en": "Eleven, and four of them bought.",
+				"ar": "أحد عشر، وأربعة منهم اشتروا."
+			},
+			{
+				"who": "A",
+				"en": "Four is not bad for a first morning.",
+				"ar": "أربعة ليس سيئًا لصباح أول."
+			},
+			{
+				"who": "B",
+				"en": "The advert brought eleven people, and the advert cost two hundred.",
+				"ar": "الإعلان جاء بأحد عشر شخصًا، والإعلان كلّف مئتين."
+			},
+			{
+				"who": "A",
+				"en": "So the advert paid for itself in one morning.",
+				"ar": "إذن الإعلان دفع ثمن نفسه في صباح واحد."
+			},
+			{
+				"who": "B",
+				"en": "The promotion is the problem. The free coffee costs more than the sandwich earns.",
+				"ar": "العرض الترويجي هو المشكلة. القهوة المجانية تكلّف أكثر مما يكسبه الساندويتش."
+			},
+			{
+				"who": "A",
+				"en": "Then we end it on Friday and keep the price list.",
+				"ar": "إذن ننهيه الجمعة ونبقي قائمة الأسعار."
+			},
+			{
+				"who": "B",
+				"en": "And the slogan on the bag? Nobody has mentioned it.",
+				"ar": "والعبارة الدعائية على الكيس؟ لم يذكرها أحد."
+			},
+			{
+				"who": "A",
+				"en": "Nobody will. The logo they see, the slogan they do not.",
+				"ar": "لن يذكرها أحد. الشعار يرونه، والعبارة لا."
+			},
+			{
+				"who": "B",
+				"en": "Revenue for the morning?",
+				"ar": "إيراد الصباح؟"
+			},
+			{
+				"who": "A",
+				"en": "Six hundred and forty, and the stock cost us two hundred of it.",
+				"ar": "ستمئة وأربعون، والمخزون كلّفنا مئتين منها."
+			},
+			{
+				"who": "B",
+				"en": "So the profit is small today.",
+				"ar": "إذن الربح صغير اليوم."
+			},
+			{
+				"who": "A",
+				"en": "The profit is small every first day. The cash flow is what matters this month.",
+				"ar": "الربح صغير في كل يوم أول. تدفّق النقد هو المهم هذا الشهر."
+			},
+			{
+				"who": "B",
+				"en": "The landlord came at ten and asked for the second month.",
+				"ar": "جاء صاحب العقار العاشرة وطلب الشهر الثاني."
+			},
+			{
+				"who": "A",
+				"en": "We were going to pay him on the fifth, and today is the third.",
+				"ar": "كنا ننوي أن ندفعه الخامس، واليوم الثالث."
+			},
+			{
+				"who": "B",
+				"en": "He knows. He wanted to see the shop busy.",
+				"ar": "هو يعرف. أراد أن يرى المتجر مزدحمًا."
+			},
+			{
+				"who": "A",
+				"en": "And did he see it?",
+				"ar": "وهل رآه؟"
+			},
+			{
+				"who": "B",
+				"en": "He saw eleven people and one free coffee, and he laughed.",
+				"ar": "رأى أحد عشر شخصًا وقهوة مجانية واحدة، وضحك."
+			},
+			{
+				"who": "A",
+				"en": "Then the reputation of the first week is his as well as ours.",
+				"ar": "إذن سمعة الأسبوع الأول له كما هي لنا."
+			},
+			{
+				"who": "B",
+				"en": "Loyalty comes later, he said. He has had the same tenants for nine years.",
+				"ar": "قال إن الولاء يأتي لاحقًا. عنده مستأجرون منذ تسع سنوات."
+			},
+			{
+				"who": "A",
+				"en": "Then we start up properly on Saturday, with the sink, the sign and no free coffee.",
+				"ar": "إذن نبدأ فعليًا السبت، بالحوض واللافتة وبلا قهوة مجانية."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u13.ts
+var B2U13_AR = {
+	"B2U13-1": "رائد أعمال",
+	"B2U13-2": "مشروع جديد",
+	"B2U13-3": "يطلق",
+	"B2U13-4": "طلب",
+	"B2U13-5": "منافس",
+	"B2U13-6": "منافس قريب",
+	"B2U13-7": "نمو",
+	"B2U13-8": "يتوسّع",
+	"B2U13-9": "ربح",
+	"B2U13-10": "خسارة",
+	"B2U13-11": "إيراد",
+	"B2U13-12": "مستثمر",
+	"B2U13-13": "شراكة",
+	"B2U13-14": "تبرّع",
+	"B2U13-15": "مخزون",
+	"B2U13-16": "موقع",
+	"B2U13-17": "موقف سيارات",
+	"B2U13-18": "منفذ بيع",
+	"B2U13-19": "صاحب العقار",
+	"B2U13-20": "تجاري",
+	"B2U13-21": "تفتيش",
+	"B2U13-22": "يسدّ بألواح",
+	"B2U13-23": "عرض ترويجي",
+	"B2U13-24": "إعلان",
+	"B2U13-25": "تسويق",
+	"B2U13-26": "شعار",
+	"B2U13-27": "عبارة دعائية",
+	"B2U13-28": "ولاء العملاء",
+	"B2U13-29": "سمعة",
+	"B2U13-30": "تجزئة",
+	"B2U13-31": "يصنع",
+	"B2U13-32": "تدفّق",
+	"B2U13-33": "فشل",
+	"B2U13-34": "يجهّز",
+	"B2U13-35": "يبدأ مشروعًا",
+	"B2U13-36": "يثمر أو يسدّد"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -50044,7 +51057,8 @@ var UNITS = [
 	B2U9,
 	B2U10,
 	B2U11,
-	B2U12
+	B2U12,
+	B2U13
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -50072,7 +51086,8 @@ var AR_FILES = {
 	B2U9: B2U9_AR,
 	B2U10: B2U10_AR,
 	B2U11: B2U11_AR,
-	B2U12: B2U12_AR
+	B2U12: B2U12_AR,
+	B2U13: B2U13_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -50111,7 +51126,8 @@ var D = {
 		B2U9_UNIT,
 		B2U10_UNIT,
 		B2U11_UNIT,
-		B2U12_UNIT
+		B2U12_UNIT,
+		B2U13_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -50143,7 +51159,8 @@ var D = {
 		...B2U9_GRAMMAR,
 		...B2U10_GRAMMAR,
 		...B2U11_GRAMMAR,
-		...B2U12_GRAMMAR
+		...B2U12_GRAMMAR,
+		...B2U13_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -50175,7 +51192,8 @@ var D = {
 		...B2U9_DIALOGUES,
 		...B2U10_DIALOGUES,
 		...B2U11_DIALOGUES,
-		...B2U12_DIALOGUES
+		...B2U12_DIALOGUES,
+		...B2U13_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -50207,7 +51225,8 @@ var D = {
 		...B2U9_PATTERNS,
 		...B2U10_PATTERNS,
 		...B2U11_PATTERNS,
-		...B2U12_PATTERNS
+		...B2U12_PATTERNS,
+		...B2U13_PATTERNS
 	]
 };
 // src/ar.ts
@@ -54975,6 +55994,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"A pot at home is a start, but it does not grow, and it is easy to open.\""
 		}
+	],
+	D132: [
+		{
+			q: "In Listening 1, why do people walk into the shop, according to Nour?",
+			options: [
+				"Because the bus stops there.",
+				"Because the sign is good.",
+				"Because the prices are low.",
+				"Because the shop is new."
+			],
+			answer: 0,
+			why: "\"They walk in because the bus stops there, not because of the shop.\""
+		},
+		{
+			q: "Why is the rent two thousand rather than four?",
+			options: [
+				"There is no parking in front.",
+				"The shop is the smallest they saw.",
+				"The street is a side street.",
+				"The landlord is a friend."
+			],
+			answer: 0,
+			why: "\"There is none, and that is why the rent is two thousand and not four.\""
+		},
+		{
+			q: "What does Sami plan to do about the back window?",
+			options: [
+				"Board it and put the second fridge against that wall.",
+				"Replace it with a door.",
+				"Leave it and argue at the inspection.",
+				"Ask the landlord to open it."
+			],
+			answer: 0,
+			why: "\"We board the window and put the second fridge against that wall.\""
+		}
+	],
+	D133: [
+		{
+			q: "What is the first thing the inspector looks at in the back room?",
+			options: [
+				"That the stock is off the floor.",
+				"That the window is open.",
+				"That the shelves are new.",
+				"That the room is painted."
+			],
+			answer: 0,
+			why: "\"Off the floor is the first thing we look at.\""
+		},
+		{
+			q: "Why does the drawing fail?",
+			options: [
+				"It shows one sink and the kitchen needs two.",
+				"It has no back room.",
+				"It shows two sinks and needs one.",
+				"It is missing the sign."
+			],
+			answer: 0,
+			why: "\"Then the kitchen needs a second sink, and this drawing has one.\""
+		},
+		{
+			q: "What does the inspector say about the sign over the door?",
+			options: [
+				"It is part of the inspection, not of the marketing.",
+				"It can wait until after the launch.",
+				"It belongs to the landlord.",
+				"It must carry the slogan."
+			],
+			answer: 0,
+			why: "\"The sign is part of the inspection, not of the marketing.\""
+		}
+	],
+	D134: [
+		{
+			q: "How many customers bought in the first morning?",
+			options: [
+				"Four.",
+				"Eleven.",
+				"Seven.",
+				"One."
+			],
+			answer: 0,
+			why: "\"Eleven, and four of them bought.\""
+		},
+		{
+			q: "Why does Nour want to end the promotion?",
+			options: [
+				"The free coffee costs more than the sandwich earns.",
+				"Nobody comes in.",
+				"The coffee is finished.",
+				"The advert is too expensive."
+			],
+			answer: 0,
+			why: "\"The free coffee costs more than the sandwich earns.\""
+		},
+		{
+			q: "What did the landlord come for at ten?",
+			options: [
+				"The second month's rent.",
+				"To buy a sandwich.",
+				"To change the sign.",
+				"To meet the inspector."
+			],
+			answer: 0,
+			why: "\"The landlord came at ten and asked for the second month.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -55417,6 +56541,18 @@ var LISTEN_ROLES = {
 		a: "نادية",
 		c: "موظفة البنك"
 	},
+	D132: {
+		a: "صامي",
+		b: "نور"
+	},
+	D133: {
+		a: "صامي",
+		c: "المفتش"
+	},
+	D134: {
+		a: "صامي",
+		b: "نور"
+	},
 	D123: {
 		a: "سلمى",
 		b: "يوسف"
@@ -55554,6 +56690,9 @@ var DLG_AUDIO = {
 	D129: "/assets/D129-BfJV_jpA.mp3",
 	D130: "/assets/D130-DtN-FKGQ.mp3",
 	D131: "/assets/D131-uLVUOqOI.mp3",
+	D132: "/assets/D132-3zvK8vBj.mp3",
+	D133: "/assets/D133-e8cK6xml.mp3",
+	D134: "/assets/D134-Bikvm54m.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
 	D124: "/assets/D124-CKgzDM4i.mp3",
 	D125: "/assets/D125-BF7l3EUB.mp3",
@@ -57934,6 +59073,181 @@ var B2U12_EXAM = [
 		"audioId": "D131"
 	}
 ];
+// src/data/b2u13exam.ts
+var B2U13_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is for small portions, not for the family size.",
+		"options": [
+			"loss",
+			"demand",
+			"stock",
+			"flow"
+		],
+		"answer": 1,
+		"why": "Demand is how much people want to buy."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ on the same street has been there for twelve years.",
+		"options": [
+			"slogan",
+			"outlet",
+			"landlord",
+			"rival"
+		],
+		"answer": 3,
+		"why": "A rival is a competitor you watch closely."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Revenue is not ___, and the bank statement shows only the first.",
+		"options": [
+			"profit",
+			"growth",
+			"donation",
+			"venture"
+		],
+		"answer": 0,
+		"why": "Profit is what is left after costs; revenue is not profit."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ wants a share of the shop, not a loan repaid.",
+		"options": [
+			"landlord",
+			"competitor",
+			"investor",
+			"entrepreneur"
+		],
+		"answer": 2,
+		"why": "An investor puts money into the business."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ found one socket and no window in the back room.",
+		"options": [
+			"loyalty",
+			"inspection",
+			"marketing",
+			"promotion"
+		],
+		"answer": 1,
+		"why": "The inspection is the official check of the place."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The cash ___ is the reason a busy shop can still fail.",
+		"options": [
+			"flow",
+			"stock",
+			"loss",
+			"board"
+		],
+		"answer": 0,
+		"why": "Cash flow is the movement of money, and a busy shop can still run out."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence describes a past plan that did not happen?",
+		"options": [
+			"We were going to open in April, but the licence came late.",
+			"We were going to opened in April, but the licence came late.",
+			"We was going to open in April, but the licence came late.",
+			"We are going to open in April, but the licence came late."
+		],
+		"answer": 0,
+		"why": "Was/were going to marks a plan that was changed or never carried out."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“I was going to print the price list, and then the printer stopped.” What does this mean?",
+		"options": [
+			"The price list is printed.",
+			"The printer is working now.",
+			"The plan to print was interrupted.",
+			"The price list was never planned."
+		],
+		"answer": 2,
+		"why": "The second clause interrupts the plan to print."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Somebody comes into the shop with no appointment. What do you say?",
+		"options": [
+			"She walked in the shop at nine.",
+			"She walked in at nine with a bag.",
+			"She walked in to the shop at nine.",
+			"She walked into in the shop at nine."
+		],
+		"answer": 1,
+		"why": "Walk in takes no object; with a place it is walk into."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **walk in** correctly?",
+		"options": [
+			"We walked in the shop and looked around.",
+			"They walked in to the shop at nine.",
+			"People walk in all morning and nobody buys anything.",
+			"People walk in the shop all morning."
+		],
+		"answer": 2,
+		"why": "Walk in is the intransitive shape: people walk in, with no object."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why does Sami want this location?",
+		"options": [
+			"Because the bus stops there.",
+			"Because the rent is four thousand.",
+			"Because it has parking.",
+			"Because it is the largest place they saw."
+		],
+		"answer": 0,
+		"why": "\"They walk in because the bus stops there, not because of the shop.\"",
+		"audioId": "D132"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does the inspector say must happen before opening?",
+		"options": [
+			"The sign can wait until after the launch.",
+			"The marketing plan must be ready.",
+			"The second sink and the licence must come first.",
+			"The landlord must pay for the sink."
+		],
+		"answer": 2,
+		"why": "\"The licence comes before opening. That is the order.\"",
+		"audioId": "D133"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does Nour say about the promotion?",
+		"options": [
+			"It brought eleven people and paid for itself.",
+			"The free coffee costs more than the sandwich earns.",
+			"It should run for another month.",
+			"The customers ask for it by name."
+		],
+		"answer": 1,
+		"why": "\"The free coffee costs more than the sandwich earns.\"",
+		"audioId": "D134"
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -57973,7 +59287,8 @@ var UNIT_DIALOGUE = {
 	B2U9: "D120",
 	B2U10: "D123",
 	B2U11: "D126",
-	B2U12: "D129"
+	B2U12: "D129",
+	B2U13: "D132"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -58182,6 +59497,11 @@ var UNIT_TEXTS = {
 		"D129",
 		"D130",
 		"D131"
+	],
+	B2U13: [
+		"D132",
+		"D133",
+		"D134"
 	]
 };
 // src/UnitExam.tsx
@@ -58221,6 +59541,15 @@ function pickWordItems(pool, metWords, askedIds, need) {
 	return out;
 }
 function buildItems(unitId) {
+	if (unitId === "B2U13") return B2U13_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
 	if (unitId === "B2U12") return B2U12_EXAM.map((item) => {
 		const options = shuffle(item.options);
 		return {
