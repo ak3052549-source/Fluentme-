@@ -51,6 +51,38 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 21. **applause** (noun) | the sound of people clapping | تصفيق | The applause lasted longer than the speech.
    - ar: استمرّ التصفيق أطول من الخطاب.
 
+### Section 4 | نضبط الأمن والوقت
+22. **facilitate** (verb) | make something easier to happen | يسهّل | A second door would facilitate the entry at seven.
+   - ar: باب ثانٍ يسهّل الدخول في السابعة.
+23. **supervisor** (noun) | the person in charge of a group of workers | مشرف | The supervisor decides when the doors open, not the speakers.
+   - ar: المشرف يقرّر متى تُفتح الأبواب، لا المتحدثون.
+24. **brief** (adjective) | short and to the point | موجز | The brief note on the door says the hall is full.
+   - ar: الملاحظة الموجزة على الباب تقول إن القاعة ممتلئة.
+25. **grant** (noun) | money given for a purpose | منحة | The grant paid for the lighting and the amplifier.
+   - ar: المنحة دفعت ثمن الإضاءة ومضخّم الصوت.
+26. **permit** (verb) | allow something officially | يسمح | The council permits two hundred people in this hall.
+   - ar: المجلس المحلي يسمح بمئتي شخص في هذه القاعة.
+27. **safety** (noun) | being protected from danger | سلامة | Safety comes before the programme: two exits stay clear.
+   - ar: السلامة قبل البرنامج: يبقى مخرجان خاليين.
+28. **interval** (noun) | the break in the middle of an event | فاصل | The interval is twenty minutes, and the film starts after it.
+   - ar: الفاصل عشرون دقيقة، ويبدأ الفيلم بعده.
+
+### Section 5 | نبدأ وننهي
+29. **catering** (noun) | the food and drink provided at an event | تقديم الطعام | The catering arrives at five and leaves at ten.
+   - ar: يصل تقديم الطعام في الخامسة ويغادر في العاشرة.
+30. **slide** (verb) | move smoothly over a surface | ينزلق | The banner slides down if the rope is loose.
+   - ar: تنزلق اللافتة إلى الأسفل إن كان الحبل مرتخيًا.
+31. **stall** (noun) | a small stand where things are sold or shown | كشك | The book stall is in the corridor, not in the hall.
+   - ar: كشك الكتب في الممر، لا في القاعة.
+
+### Three phrasal-verb cards
+32. **kick off** (phrasal verb) | **Sense:** begin an event or a session | يبدأ الفعالية | We kick off at seven with two short speeches.
+   - ar: نبدأ في السابعة بخطابين قصيرين.
+33. **go ahead** (phrasal verb) | **Sense:** happen as planned | يمضي كما هو مخطط | The outdoor part goes ahead only if the rain stops.
+   - ar: يمضي الجزء الخارجي كما هو مخطط فقط إن توقّف المطر.
+34. **wrap up** (phrasal verb) | **Sense:** finish something, especially by summarising | ينهي مختتمًا | I will wrap up at nine and thank the volunteers.
+   - ar: سأنهي في التاسعة وأشكر المتطوّعين.
+
 ### Status
-Sections 1 to 3 of 5 written (21 of 35 cards). Words from docs/b2/fluentme-b2u8-words.tsv. Nothing
+All 34 cards written (31 single, 3 phrasal). Words from docs/b2/fluentme-b2u8-words.tsv. Nothing
 installed and nothing wired.
