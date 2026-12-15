@@ -1,0 +1,33 @@
+n	headword	pos	cefrj_level	status	note
+1	connection	noun	B1	selected	the second train you must catch, and the one you miss
+2	depart	verb	B1	selected	to leave, said of a train or a plane
+3	diversion	noun	B2	selected	the other road, because the first one is closed
+4	alternative	adjective	B1	selected	the other plan, which exists before you need it
+5	alternatively	adverb	B2	selected	the word that introduces it
+6	aboard	adverb	B1	selected	on the train or the boat
+7	conductor	noun	B2	selected	the person who checks the tickets
+8	navigate	verb	B2	selected	to find the way, and to follow the signs
+9	missing	adjective	A2	selected	not where it should be, said of a passenger or a bag
+10	crossroads	noun	B1	selected	where two roads meet and the sign is wrong
+11	traffic jam	noun	B1	selected	the road that does not move
+12	weather forecast	noun	B1	selected	what the sky is going to do, in words
+13	fog	noun	A2	selected	the cloud at ground level that stops everything
+14	stormy	adjective	B1	selected	said of weather with wind and rain
+15	snowstorm	noun	B1	selected	the storm that closes the pass
+16	overnight	adjective	B1	selected	for the night, and the word that changes a plan
+17	rush hour	noun	B2	selected	the hour when everything is full
+18	anxious	adjective	A2	selected	worried about a thing that has not happened
+19	anxiously	adverb	B1	selected	in a way that shows it
+20	annoyance	noun	B1	selected	the small anger at a small delay
+21	anger	noun	B1	selected	the bigger one, and it does not help
+22	panic	noun	A2	selected	what people do when the announcement is unclear
+23	desperate	adjective	B1	selected	willing to take any way out
+24	unfortunate	adjective	B1	selected	said of a thing that went wrong
+25	unfortunately	adverb	A2	selected	the word that starts the bad news
+26	fortunately	adverb	A2	selected	the word that starts the good news
+27	anticipate	verb	B2	selected	to see it coming and plan for it
+28	evacuate	verb	B2	selected	to empty a place of people
+29	threaten	verb	B2	selected	to say it will happen, of weather or a strike
+30	complicate	verb	B1	selected	to make it harder than it was
+31	complicated	adjective	B1	selected	said of a plan with too many parts
+32	indicate	verb	A2	selected	to show, said of a sign or a board
