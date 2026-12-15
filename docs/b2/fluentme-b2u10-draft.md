@@ -180,5 +180,69 @@ _The organiser's office two days later, with thirty questionnaires on the desk a
 21. Organiser: I will summarise it in four lines and send it out tonight. | سألخّصها في أربعة أسطر وأرسلها الليلة.
 22. Salma: Then the next talk starts from a better place than this one did. | إذن يبدأ الحديث القادم من مكان أفضل مما بدأ منه هذا.
 
+### Unit exam | 13 items
+Answer key is for review, not shown during the exam. The listening items refer to the three scripts above.
+
+**Vocabulary (6)**
+
+1. The ___ has twenty slides and the talk is ten minutes.
+   A. deck · B. diagram · C. bullet · D. finding
+2. ___ each section in one line.
+   A. Summarise · B. Illustrate · C. Conclude · D. Engage
+3. A ___ such as "second point" tells the room where you are.
+   A. signpost · B. metaphor · C. gesture · D. highlight
+4. The main ___ is that people stopped reading the leaflet.
+   A. finding · B. statistics · C. timing · D. pace
+5. Her ___ is calm, and the room believes her.
+   A. delivery · B. anxiety · C. confidence · D. humour
+6. ___ the chart to the two years that matter.
+   A. Simplify · B. Convince · C. Illustrate · D. Engage
+
+**Grammar (2)**
+
+7. Which sentence puts the emphasis on one number?
+   A. What the room remembers is one number.
+   B. The room remembers one number.
+   C. What does the room remember is one number.
+   D. What the room remember is one number.
+8. “What changed the talk was the story at the start.” What does this mean?
+   A. The story at the start was the thing that changed the talk.
+   B. The talk changed the story at the start.
+   C. The start of the talk changed nothing.
+   D. Nothing changed the talk after the start.
+
+**Pattern (2)**
+
+9. You want the plan explained in detail before the slides. What do you say?
+   A. Set out the plan before you show the slides.
+   B. Set out with the plan before you show the slides.
+   C. Set the plan out of the slides.
+   D. Set out to the plan before the slides.
+10. Which sentence uses **set out** correctly?
+    A. The report sets out what changed and why.
+    B. The report sets out with what changed and why.
+    C. The report sets what changed out.
+    D. The report sets out of what changed.
+
+**Listening (3)**
+
+11. In Listening 1, what does Youssef say the fourth slide should be?
+    A. The graph with three years on it.
+    B. One number alone.
+    C. The diagram of the process.
+    D. The list of bullets.
+12. In Listening 2, what does Youssef say about the metaphor?
+    A. Use it twice, not four times.
+    B. Drop it completely.
+    C. Use it on every slide.
+    D. Replace it with a diagram.
+13. In Listening 3, what did the questionnaires say convinced people?
+    A. The numbers.
+    B. The story.
+    C. The diagram.
+    D. The signposts.
+
+**Key:** 1 A, 2 A, 3 A, 4 A, 5 A, 6 A, 7 A, 8 A, 9 A, 10 A, 11 B, 12 A, 13 B. Listening evidence: #11 turn 4, #12 turn 17, #13 turn 9.
+
 ### Status
-All 35 cards, two pattern boxes and the grammar point written. Three dialogues written. The exam remains.
+All 35 cards, two pattern boxes and the grammar point written. Everything is written. Next: the data files, then the machine half.
