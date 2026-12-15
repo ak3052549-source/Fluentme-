@@ -471,9 +471,9 @@ export const B2U11_PATTERNS = [
 export const B2U11_UNIT = {
     "id": "B2U11",
     "level": "B2",
-    "title_ar": "إدارة فعالية من البداية للنهاية",
-    "title_en": "Hosting a live event",
-    "goal_ar": "تدير فعالية من أول ترتيب إلى آخر كرسي: ما هو مقرّر أن يحدث ومتى، ومن يدخل وأين يجلس، وكيف تنتهي.",
+    "title_ar": "التفاوض على اتفاق",
+    "title_en": "Negotiate terms",
+    "goal_ar": "تتفاوض على الشروط وتثبّتها: تقول ما تحتاجه، وتدفع بموقف مضاد من رقم لا تقبله، وتقايض شرطًا بشرط، وتضع الاتفاق كتابةً.",
     "vocab_ids": [
         "B2U11-1",
         "B2U11-2",
@@ -515,7 +515,7 @@ export const B2U11_UNIT = {
     "sections": [
         {
             "id": "B2U11S1",
-            "title_ar": "نخطّط للفعالية",
+            "title_ar": "نفتح التفاوض",
             "vocab_ids": [
                 "B2U11-1",
                 "B2U11-2",
@@ -528,7 +528,7 @@ export const B2U11_UNIT = {
         },
         {
             "id": "B2U11S2",
-            "title_ar": "نجهّز القاعة",
+            "title_ar": "نقول ما نحتاجه",
             "vocab_ids": [
                 "B2U11-8",
                 "B2U11-9",
@@ -541,7 +541,7 @@ export const B2U11_UNIT = {
         },
         {
             "id": "B2U11S3",
-            "title_ar": "نستقبل الناس",
+            "title_ar": "نختلف ونتراجع",
             "vocab_ids": [
                 "B2U11-15",
                 "B2U11-16",
@@ -554,7 +554,7 @@ export const B2U11_UNIT = {
         },
         {
             "id": "B2U11S4",
-            "title_ar": "نضبط الأمن والوقت",
+            "title_ar": "نحدّد الحدود",
             "vocab_ids": [
                 "B2U11-22",
                 "B2U11-23",
@@ -567,7 +567,7 @@ export const B2U11_UNIT = {
         },
         {
             "id": "B2U11S5",
-            "title_ar": "نبدأ وننهي",
+            "title_ar": "نُبرم الاتفاق",
             "vocab_ids": [
                 "B2U11-29",
                 "B2U11-30",

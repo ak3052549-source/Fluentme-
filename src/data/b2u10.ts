@@ -460,9 +460,9 @@ export const B2U10_PATTERNS = [
 export const B2U10_UNIT = {
     "id": "B2U10",
     "level": "B2",
-    "title_ar": "إدارة فعالية من البداية للنهاية",
-    "title_en": "Hosting a live event",
-    "goal_ar": "تدير فعالية من أول ترتيب إلى آخر كرسي: ما هو مقرّر أن يحدث ومتى، ومن يدخل وأين يجلس، وكيف تنتهي.",
+    "title_ar": "التحضير لعرض شفهي",
+    "title_en": "Structure a presentation",
+    "goal_ar": "تحضّر عرضًا قصيرًا وتقدّمه: تحدّد نقطتك الواحدة، وتبني أربع شرائح تحملها، وتقوله بسرعة تستطيع القاعة متابعتها، وتستقبل الملاحظات دون أن تدافع عن كل شيء.",
     "vocab_ids": [
         "B2U10-1",
         "B2U10-2",
@@ -503,7 +503,7 @@ export const B2U10_UNIT = {
     "sections": [
         {
             "id": "B2U10S1",
-            "title_ar": "نخطّط للفعالية",
+            "title_ar": "نخطّط للعرض",
             "vocab_ids": [
                 "B2U10-1",
                 "B2U10-2",
@@ -516,7 +516,7 @@ export const B2U10_UNIT = {
         },
         {
             "id": "B2U10S2",
-            "title_ar": "نجهّز القاعة",
+            "title_ar": "نبني الشرائح",
             "vocab_ids": [
                 "B2U10-8",
                 "B2U10-9",
@@ -529,7 +529,7 @@ export const B2U10_UNIT = {
         },
         {
             "id": "B2U10S3",
-            "title_ar": "نستقبل الناس",
+            "title_ar": "نقدّم أمام الناس",
             "vocab_ids": [
                 "B2U10-15",
                 "B2U10-16",
@@ -542,7 +542,7 @@ export const B2U10_UNIT = {
         },
         {
             "id": "B2U10S4",
-            "title_ar": "نضبط الأمن والوقت",
+            "title_ar": "نستعد ونتدرّب",
             "vocab_ids": [
                 "B2U10-22",
                 "B2U10-23",
@@ -555,7 +555,7 @@ export const B2U10_UNIT = {
         },
         {
             "id": "B2U10S5",
-            "title_ar": "نبدأ وننهي",
+            "title_ar": "نوضّح ونقنع",
             "vocab_ids": [
                 "B2U10-29",
                 "B2U10-30",

@@ -51,6 +51,7 @@ for t in \
     asr_exceptions_test \
     placement_overlap_test \
     ledger_test \
+    unit_titles_test \
     tool_shape_test
 do
     python3 "tests/$t.py" >"/tmp/content-$t.log" 2>&1 || {

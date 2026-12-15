@@ -460,9 +460,9 @@ export const B2U9_PATTERNS = [
 export const B2U9_UNIT = {
     "id": "B2U9",
     "level": "B2",
-    "title_ar": "إدارة فعالية من البداية للنهاية",
-    "title_en": "Hosting a live event",
-    "goal_ar": "تدير فعالية من أول ترتيب إلى آخر كرسي: ما هو مقرّر أن يحدث ومتى، ومن يدخل وأين يجلس، وكيف تنتهي.",
+    "title_ar": "تسليم مسؤوليات الفريق",
+    "title_en": "Hand over responsibilities",
+    "goal_ar": "تسلّم مسؤولياتك كاملة: تقول ما يجب أن يُعمل ومن يعمله، وتنقل العمل دون أن يضيع الخيط، وتنسحب دون أن تترك فراغًا.",
     "vocab_ids": [
         "B2U9-1",
         "B2U9-2",
@@ -503,7 +503,7 @@ export const B2U9_UNIT = {
     "sections": [
         {
             "id": "B2U9S1",
-            "title_ar": "نخطّط للفعالية",
+            "title_ar": "نحدّد المسؤوليات",
             "vocab_ids": [
                 "B2U9-1",
                 "B2U9-2",
@@ -516,7 +516,7 @@ export const B2U9_UNIT = {
         },
         {
             "id": "B2U9S2",
-            "title_ar": "نجهّز القاعة",
+            "title_ar": "نسلّم العمل",
             "vocab_ids": [
                 "B2U9-8",
                 "B2U9-9",
@@ -529,7 +529,7 @@ export const B2U9_UNIT = {
         },
         {
             "id": "B2U9S3",
-            "title_ar": "نستقبل الناس",
+            "title_ar": "ننقل المعرفة",
             "vocab_ids": [
                 "B2U9-15",
                 "B2U9-16",
@@ -542,7 +542,7 @@ export const B2U9_UNIT = {
         },
         {
             "id": "B2U9S4",
-            "title_ar": "نضبط الأمن والوقت",
+            "title_ar": "نغيّر الترتيب",
             "vocab_ids": [
                 "B2U9-22",
                 "B2U9-23",
@@ -555,7 +555,7 @@ export const B2U9_UNIT = {
         },
         {
             "id": "B2U9S5",
-            "title_ar": "نبدأ وننهي",
+            "title_ar": "نسلّم وننسحب",
             "vocab_ids": [
                 "B2U9-29",
                 "B2U9-30",
