@@ -37,6 +37,7 @@ for t in \
     stress_gate_test \
     b2u2_pilot_test \
     b2u3_pilot_test \
+    ledger_test \
     tool_shape_test
 do
     python3 "tests/$t.py" >"/tmp/content-$t.log" 2>&1 || {

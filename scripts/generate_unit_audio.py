@@ -132,19 +132,46 @@ def main():
     phon = lambda t: k.tokenizer.phonemize(t, 'en-us')
     carrier_phon = phon('the word is')
 
-    words = bank_words(a.unit)
+    all_words = bank_words(a.unit)
+    words = all_words
     if a.skip or a.limit:
         words = words[a.skip:(a.skip + a.limit) if a.limit else None]
     dest = os.path.join(a.out, a.unit)
     os.makedirs(dest, exist_ok=True)
-    if a.skip:
-        man = json.load(open(os.path.join(dest, 'manifest.json'), encoding='utf-8'))
-        ledger = json.load(open(os.path.join(dest, 'installed-sha256.json'), encoding='utf-8'))
+    # The ledger is append-only: it is read back whatever slice of the unit this
+    # run covers, because a clip recorded by an earlier run is still on disk and
+    # still needs its row. The manifest is rebuilt on a full run, so its clip
+    # lists cannot accumulate duplicates.
+    ledger_path = os.path.join(dest, 'installed-sha256.json')
+    ledger = json.load(open(ledger_path, encoding='utf-8')) if os.path.exists(ledger_path) else {}
+    man_path = os.path.join(dest, 'manifest.json')
+    if a.skip and os.path.exists(man_path):
+        man = json.load(open(man_path, encoding='utf-8'))
     else:
         man = {'unit': a.unit, 'word_clips': [], 'gloss_clips': [], 'sentence_clips': [],
                'dialogues': [], 'engine': 'kokoro', 'voice': a.voice, 'slots': slots}
-        ledger = {}
     failures, made, notes = [], 0, []
+
+    def save_ledger():
+        """Write the ledger after every clip.
+
+        It used to be written once at the end, so a run that was interrupted or
+        split in halves left clips on disk with no record of them, and the only
+        way back was to prove the engine deterministic and rebuild it by hand.
+        A row lands as its clip does, so a short ledger is always a true one.
+        """
+        tmp = os.path.join(dest, 'installed-sha256.json.tmp')
+        json.dump(ledger, open(tmp, 'w', encoding='utf-8'), indent=1, sort_keys=True)
+        os.replace(tmp, os.path.join(dest, 'installed-sha256.json'))
+
+    def save_manifest():
+        tmp = os.path.join(dest, 'manifest.json.tmp')
+        json.dump(man, open(tmp, 'w', encoding='utf-8'), indent=4, ensure_ascii=False)
+        os.replace(tmp, os.path.join(dest, 'manifest.json'))
+
+    # The manifest describes what the unit should have and needs no audio to be
+    # true, so it is written before the first clip.
+    save_manifest()
 
     for w in words:
         n = w['id'].split('-')[1]
@@ -212,10 +239,13 @@ def main():
             write_wav(wav, samples, sr)
             to_mp3(wav, os.path.join(dest, name))
             os.remove(wav)
-            (man['sentence_clips'] if slot == 'sentence' else man['word_clips']).append(entry_man)
+            bucket = man['sentence_clips'] if slot == 'sentence' else man['word_clips']
+            if not any(c['file'] == entry_man['file'] for c in bucket):
+                bucket.append(entry_man)
             ledger[name] = {'sha256': sha256(os.path.join(dest, name)),
                             'bytes': os.path.getsize(os.path.join(dest, name)),
                             'text': entry_man['text'], 'slot': slot}
+            save_ledger()
             made += 1
         # the carrier the verifier reads, from the same phonemes
         cs, csr = k.create(carrier_phon + ' ' + word_phon, voice=a.voice, speed=a.speed,
@@ -223,11 +253,35 @@ def main():
         write_wav(os.path.join(dest, w['id'] + '.carrier.wav'), cs, csr)
         ledger[w['id'] + '.carrier.wav'] = {'sha256': 'carrier', 'bytes': 0,
                                             'text': 'the word is ' + w['en'], 'slot': 'carrier'}
+        save_ledger()
 
-    json.dump(ledger, open(os.path.join(dest, 'installed-sha256.json'), 'w'), indent=1, sort_keys=True)
-    json.dump(man, open(os.path.join(dest, 'manifest.json'), 'w'), indent=4, ensure_ascii=False)
+    save_manifest()
     print('%s: %d clips for %d words, slots %s, voice %s'
           % (a.unit, made, len(words), ','.join(slots), a.voice))
+    # Reconcile: every clip the unit should have needs a row, and every row needs
+    # a file. A row without a file is a lie in the record; a file without a row is
+    # a clip nobody verified.
+    expected = set()
+    for w in all_words:
+        n = w['id'].split('-')[1]
+        expected.add(w['id'] + '.carrier.wav')
+        for slot in slots:
+            expected.add(('%sS-%s-sentence.mp3' % (a.unit, n)) if slot == 'sentence'
+                         else ('%s-%s.mp3' % (w['id'], slot)))
+    rows = set(ledger)
+    no_row = sorted(expected - rows)
+    no_file = sorted(n for n in rows if not os.path.exists(os.path.join(dest, n)))
+    complete = not (a.skip or a.limit)
+    print('%s: ledger %d rows, %d clip(s) still without a row, %d row(s) without a file%s'
+          % (a.unit, len(rows), len(no_row), len(no_file),
+             '' if complete else ' (partial run: the ledger is short but true)'))
+    if no_file:
+        print('FAIL: %d row(s) name a clip that is not there: %s'
+              % (len(no_file), ', '.join(no_file[:5])))
+        return 1
+    if complete and no_row:
+        print('FAIL: %d clip(s) have no ledger row: %s' % (len(no_row), ', '.join(no_row[:5])))
+        return 1
     json.dump(notes, open(os.path.join(dest, 'phoneme-notes.json'), 'w'), ensure_ascii=False, indent=1)
     if failures:
         print('FAIL: %d words could not be generated' % len(failures))
