@@ -1,48 +1,64 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Generate a unit's clips offline, in the app's format, with a hash ledger.
+"""Generate a unit's clips offline with Kokoro, in the app's format, with a ledger.
 
-Why this exists: the recorded pipeline was the account rate limit, about fifteen
-clips a minute, and a level is thousands. A local engine has no limit, so the
-level can be regenerated whenever its text changes and one voice covers a level.
+Engine: Kokoro 82M ONNX, Apache 2.0, local, no rate limit, so the whole level can
+be regenerated whenever the text changes and a level is one voice.
 
-What it does, per unit:
-  1. reads the unit's words from the bank (same source install_unit_clips.py uses)
-  2. synthesises each slot with a local engine
-  3. converts to 44.1 kHz mono 128 kbps mp3, the app's clip format
-  4. writes the files under public/wordaudio with the app's naming
-  5. writes the unit manifest and installed-sha256.json
+The part that is not obvious: Kokoro phonemises from spelling and gets English
+heteronyms wrong - `conduct` comes out as the noun. So the phonemes are not taken
+from the spelling. CMUdict decides which pronunciation the card's part of speech
+needs, the model's own phonemizer produces them from a phrase that forces that
+part of speech ("a record" / "to record"), and the stress position the model
+produced is checked against the dictionary's. A word missing from CMUdict fails
+the build by name.
 
-Slots are a parameter, because four per word was designed around an engine that
-could afford it. `natural` and `slow` are the headword alone, `sentence` is the
-example, and `gloss` is Arabic, which the English-only engines cannot say: it is
-refused here by name rather than silently skipped.
+Slots: `natural` and `slow` are the headword from its phonemes, `sentence` is the
+example read from text because a whole sentence has no heteronym problem the
+dictionary could settle. `gloss` is Arabic, which this engine does not speak; it
+is refused by name rather than skipped silently.
 
-Verification is a separate stage on purpose: the transcriber is a platform tool,
-not available in this box. scripts/verify_unit_audio.py reads the ledger this
-writes and fails on any clip whose transcript does not match.
+Verification is inside the build: every word clip is rendered again inside
+"The word is X." and every sentence clip is transcribed, with a local recogniser,
+and one mismatch fails the run.
 
-Run: python3 scripts/generate_unit_audio.py B2U1 --voice en_US-lessac-medium \
-        --out /downloads/b2audio --slots natural,slow,sentence
+Run (TTS venv):
+  /downloads/tts-venv/bin/python scripts/generate_unit_audio.py B2U1 \
+      --voice af_heart --out /downloads/b2audio --verify
 """
 import argparse
 import hashlib
 import json
 import os
 import re
-import shutil
 import subprocess
 import sys
-import tempfile
+import wave
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import arpabet
+from phoneme_table import FORCE, nuclei, stress_pos, strip_article  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = '/tmp/gen_unit_build'
-PIPER = os.path.expanduser('~/.local/bin/piper')
-VOICE_DIRS = ['/downloads/piper-voices', '/tmp/voices', '/tmp/v2', os.path.expanduser('~/.local/share/piper')]
+CMU = '/downloads/cmudict.dict'
+MODEL = '/downloads/kokoro/kokoro-v1.0.onnx'
+VOICES = '/downloads/kokoro/voices-v1.0.bin'
+ASR_DIR = '/downloads/asr-models'
+
+
+# The bank labels a word's part of speech in Arabic. The dictionary and the
+# forcing phrase need the English name.
+POS_MAP = {'اسم': 'noun', 'فعل': 'verb', 'صفة': 'adjective', 'ظرف': 'adverb',
+           'حرف': 'preposition', 'عبارة': 'phrase', 'رقم': 'number'}
+
+
+def english_pos(pos):
+    p = (pos or '').strip()
+    return POS_MAP.get(p, p.lower())
 
 
 def bank_words(unit):
-    """The unit's words, from the same compiled bank install_unit_clips.py reads."""
     subprocess.run(['rm', '-rf', DATA], check=False)
     subprocess.run(['npx', 'tsc', 'src/data/index.ts', '--ignoreConfig', '--outDir', DATA,
                     '--module', 'commonjs', '--target', 'es2020', '--skipLibCheck',
@@ -59,20 +75,15 @@ def bank_words(unit):
     return json.loads(r.stdout)
 
 
-def find_voice(name):
-    for d in VOICE_DIRS:
-        p = os.path.join(d, name + '.onnx')
-        if os.path.exists(p):
-            return p
-    raise SystemExit('voice %s not found in %s' % (name, ', '.join(VOICE_DIRS)))
-
-
-def say(text, voice_path, out_wav, length_scale=1.0):
-    r = subprocess.run([PIPER, '--model', voice_path, '--output_file', out_wav,
-                        '--length-scale', str(length_scale)],
-                       input=text, capture_output=True, text=True)
-    if r.returncode != 0 or not os.path.exists(out_wav):
-        raise SystemExit('piper failed on %r: %s' % (text, r.stderr[-800:]))
+def write_wav(path, samples, sr):
+    import numpy as np
+    a = np.clip(np.asarray(samples), -1, 1)
+    pcm = (a * 32767).astype('<i2')
+    with wave.open(path, 'wb') as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(pcm.tobytes())
 
 
 def to_mp3(wav, mp3):
@@ -91,81 +102,129 @@ def sha256(path):
     return h.hexdigest()
 
 
-SLOTS = {
-    # slot: (text picker, length scale, filename suffix)
-    'natural': (lambda w: w['en'], 1.0, '%s-%s.mp3'),
-    'slow': (lambda w: w['en'], 1.35, '%s-%s.mp3'),
-    'sentence': (lambda w: w['ex'], 1.0, '%sS-%s-sentence.mp3'),
-}
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('unit')
-    ap.add_argument('--voice', default='lessac')
+    ap.add_argument('--voice', default='af_heart')
     ap.add_argument('--out', default='/downloads/b2audio')
     ap.add_argument('--slots', default='natural,slow,sentence')
-    ap.add_argument('--limit', type=int, default=0, help='only the first N words, for a smoke test')
-    ap.add_argument('--verify', action='store_true',
-                    help='transcribe every clip back and fail on a mismatch, as part of the build')
-    ap.add_argument('--carriers', action='store_true',
-                    help='also write a carrier wav per word: a bare word cannot be transcribed '
-                         'reliably, but "The word is X." can, and that is what the verifier reads')
+    ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--skip', type=int, default=0)
+    ap.add_argument('--verify', action='store_true')
+    ap.add_argument('--speed', type=float, default=1.0)
+    ap.add_argument('--slow', type=float, default=0.78)
     a = ap.parse_args()
 
     slots = [s.strip() for s in a.slots.split(',') if s.strip()]
+    if 'gloss' in slots:
+        raise SystemExit('gloss clips are Arabic and this engine does not speak it; '
+                         'drop the slot, or add an Arabic engine and a slot for it')
     for s in slots:
-        if s == 'gloss':
-            raise SystemExit('gloss clips are Arabic and no installed voice speaks it; '
-                             'drop the slot or add an Arabic voice and a slot for it')
-        if s not in SLOTS:
-            raise SystemExit('unknown slot %r; known: %s' % (s, ', '.join(sorted(SLOTS))))
+        if s not in ('natural', 'slow', 'sentence'):
+            raise SystemExit('unknown slot %r' % s)
 
-    voice_path = find_voice(a.voice)
+    d = arpabet.load(CMU)
+    from kokoro_onnx import Kokoro
+    k = Kokoro(MODEL, VOICES)
+    phon = lambda t: k.tokenizer.phonemize(t, 'en-us')
+    carrier_phon = phon('the word is')
+
     words = bank_words(a.unit)
-    if a.limit:
-        words = words[:a.limit]
+    if a.skip or a.limit:
+        words = words[a.skip:(a.skip + a.limit) if a.limit else None]
     dest = os.path.join(a.out, a.unit)
     os.makedirs(dest, exist_ok=True)
-    tmp = tempfile.mkdtemp()
+    if a.skip:
+        man = json.load(open(os.path.join(dest, 'manifest.json'), encoding='utf-8'))
+        ledger = json.load(open(os.path.join(dest, 'installed-sha256.json'), encoding='utf-8'))
+    else:
+        man = {'unit': a.unit, 'word_clips': [], 'gloss_clips': [], 'sentence_clips': [],
+               'dialogues': [], 'engine': 'kokoro', 'voice': a.voice, 'slots': slots}
+        ledger = {}
+    failures, made, notes = [], 0, []
 
-    man = {'unit': a.unit, 'word_clips': [], 'gloss_clips': [], 'sentence_clips': [], 'dialogues': [],
-           'engine': 'piper', 'voice': a.voice, 'slots': slots}
-    ledger = {}
-    made = 0
     for w in words:
         n = w['id'].split('-')[1]
-        if a.carriers:
-            carrier = os.path.join(dest, w['id'] + '.carrier.wav')
-            ctext = 'The word is %s.' % w['en']
-            say(ctext, voice_path, carrier, 1.0)
-            ledger[w['id'] + '.carrier.wav'] = {'sha256': sha256(carrier), 'bytes': os.path.getsize(carrier),
-                                                'text': ctext, 'slot': 'carrier'}
-        for slot in slots:
-            pick, scale, pattern = SLOTS[slot]
-            text = pick(w)
-            if not text:
+        pos = english_pos(w['pos'])
+        multiword = ' ' in w['en'].strip()
+        if multiword:
+            # A phrasal verb has no dictionary entry, and "a pull out" forces the
+            # wrong sense. The model phonemises the phrase "to pull out" itself and
+            # the leading "to" is dropped, which keeps its own two-stress pattern.
+            # The dictionary only vouches for the parts.
+            missing_parts = [x for x in w['en'].split() if x not in d]
+            if missing_parts:
+                failures.append('%s (%s): part(s) not in CMUdict: %s'
+                                % (w['en'], w['id'], ', '.join(missing_parts)))
                 continue
-            name = pattern % (w['id'], slot) if slot != 'sentence' else pattern % (a.unit, n)
-            wav = os.path.join(tmp, name.replace('.mp3', '.wav'))
-            mp3 = os.path.join(dest, name)
-            say(text, voice_path, wav, scale)
-            to_mp3(wav, mp3)
-            entry = {'file': 'public/wordaudio/' + name, 'text': text, 'voice': a.voice, 'speed': slot}
+            full = phon('to ' + w['en'])
+            parts = full.split()
+            word_phon = ' '.join(parts[1:]) if parts and parts[0] in ('tə', 'tʊ', 'tu', 'tuː') else full
+            entry, note = None, 'phrasal: model phonemes, dictionary checks the parts'
+        else:
+            entry, note = arpabet.by_pos(d, w['en'], pos)
+            if entry is None:
+                failures.append('%s (%s): not in CMUdict' % (w['en'], w['id']))
+                continue
+            phrase = FORCE.get(pos, '%s') % w['en']
+            word_phon = strip_article(phon(phrase), w['en'])
+            # The dictionary overrules the model only when it offers rival entries.
+            # On a single entry the model wins: CMUdict marks "overlook" with the
+            # stress on the first syllable and the verb is ˌoʊvɚlˈʊk.
+            if len(arpabet.variants(d, w['en'])) > 1 and len({arpabet.stress_of(e) for e in arpabet.variants(d, w['en'])}) > 1:
+                if stress_pos(word_phon) != arpabet.stress_of(entry):
+                    failures.append('%s (%s): stress %d from the model, %d from the dictionary'
+                                    % (w['en'], pos, stress_pos(word_phon), arpabet.stress_of(entry)))
+                    continue
+            # The model is non-rhotic on a word-final stressed ER: "infer" came out
+            # ɪnfˈɜː and read back as "in fur". The dictionary says the word ends in
+            # ER, so the r is restored.
+            if entry.split()[-1] == 'ER1' and word_phon.endswith('ɜː'):
+                word_phon += 'ɹ'
+        notes.append('%s: %s' % (w['en'], note))
+        for slot in slots:
             if slot == 'sentence':
-                man['sentence_clips'].append(entry)
+                text = w['ex']
+                if not text:
+                    continue
+                samples, sr = k.create(text, voice=a.voice, speed=a.speed, lang='en-us')
+                name = '%sS-%s-sentence.mp3' % (a.unit, n)
+                entry_man = {'file': 'public/wordaudio/' + name, 'text': text,
+                             'voice': a.voice, 'speed': 'natural'}
             else:
-                man['word_clips'].append(entry)
-            ledger[name] = {'sha256': sha256(mp3), 'bytes': os.path.getsize(mp3), 'text': text, 'slot': slot}
+                samples, sr = k.create(word_phon, voice=a.voice, lang='en-us',
+                                       speed=a.speed if slot == 'natural' else a.slow,
+                                       is_phonemes=True)
+                name = '%s-%s.mp3' % (w['id'], slot)
+                entry_man = {'file': 'public/wordaudio/' + name, 'text': w['en'],
+                             'voice': a.voice, 'speed': slot, 'phonemes': word_phon}
+            wav = os.path.join(dest, name.replace('.mp3', '.wav'))
+            write_wav(wav, samples, sr)
+            to_mp3(wav, os.path.join(dest, name))
+            os.remove(wav)
+            (man['sentence_clips'] if slot == 'sentence' else man['word_clips']).append(entry_man)
+            ledger[name] = {'sha256': sha256(os.path.join(dest, name)),
+                            'bytes': os.path.getsize(os.path.join(dest, name)),
+                            'text': entry_man['text'], 'slot': slot}
             made += 1
-    shutil.rmtree(tmp, ignore_errors=True)
+        # the carrier the verifier reads, from the same phonemes
+        cs, csr = k.create(carrier_phon + ' ' + word_phon, voice=a.voice, speed=a.speed,
+                           lang='en-us', is_phonemes=True)
+        write_wav(os.path.join(dest, w['id'] + '.carrier.wav'), cs, csr)
+        ledger[w['id'] + '.carrier.wav'] = {'sha256': 'carrier', 'bytes': 0,
+                                            'text': 'the word is ' + w['en'], 'slot': 'carrier'}
 
     json.dump(ledger, open(os.path.join(dest, 'installed-sha256.json'), 'w'), indent=1, sort_keys=True)
     json.dump(man, open(os.path.join(dest, 'manifest.json'), 'w'), indent=4, ensure_ascii=False)
-    print('%s: %d clips for %d words, slots %s, voice %s' % (a.unit, made, len(words), ','.join(slots), a.voice))
-    print('written to %s (manifest.json, installed-sha256.json)' % dest)
+    print('%s: %d clips for %d words, slots %s, voice %s'
+          % (a.unit, made, len(words), ','.join(slots), a.voice))
+    json.dump(notes, open(os.path.join(dest, 'phoneme-notes.json'), 'w'), ensure_ascii=False, indent=1)
+    if failures:
+        print('FAIL: %d words could not be generated' % len(failures))
+        for f in failures[:20]:
+            print('  ' + f)
+        return 1
     if a.verify:
-        sys.path.insert(0, os.path.join(ROOT, 'scripts'))
         from verify_unit_audio import verify
         rc = verify(dest, quiet=True)
         if rc != 0:

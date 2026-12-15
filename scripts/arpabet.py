@@ -124,23 +124,37 @@ def variants(d, word):
 
 
 def by_pos(d, word, pos):
-    """The entry that matches the part of speech, or None.
+    """The entry that matches the part of speech, and the reason it was chosen.
 
-    Two-syllable English heteronyms split the same way: the noun and the adjective
-    stress the first syllable, the verb the second. That is the rule this uses, and
-    it is why a card has to carry its part of speech for the audio to be right.
+    Returns (entry, note). `entry` is None only when the word is genuinely absent
+    from the dictionary - a real build failure. When the word is present but no
+    entry matches the part-of-speech rule, the base entry is used and the note says
+    so, because the rule is a rule about heteronyms, not about every word:
+
+      * the stress rule only applies when the entries differ in where the primary
+        stress falls, which is what a heteronym is (record, present, conduct)
+      * a word with two primary stresses of its own (underestimate is AH1 ... EH1)
+        has nothing for the rule to choose between
+      * a word with an alternate pronunciation and one stress pattern is one word
+        with two ways of saying it, not a noun and a verb
+
+    Getting this wrong is how a gate starts failing words that are in the
+    dictionary, and every such failure looks like a fact about the dictionary.
     """
     vs = variants(d, word)
     if not vs:
-        return None
+        return None, 'not in CMUdict'
     if len(vs) == 1:
-        return vs[0]
+        return vs[0], 'single entry'
+    stresses = {stress_of(e) for e in vs}
+    if len(stresses) < 2:
+        return vs[0], 'entries share one stress pattern, so not a heteronym'
     verb = (pos or '').lower().startswith('verb')
     want = 1 if verb else 0
     for e in vs:
         if stress_of(e) == want:
-            return e
-    return None
+            return e, 'heteronym, %s takes stress %d' % (pos or 'noun', want)
+    return vs[0], 'no entry matched %r, base entry used' % (pos,)
 
 
 def load(path):

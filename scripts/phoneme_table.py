@@ -111,7 +111,7 @@ def stress_pos(phon):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--voice', default='am_michael')
+    ap.add_argument('--voice', default='af_heart')
     ap.add_argument('--speed', type=float, default=1.0)
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
@@ -119,7 +119,7 @@ def main():
     from kokoro_onnx import Kokoro
     from faster_whisper import WhisperModel
     k = Kokoro(MODEL, VOICES)
-    asr = WhisperModel('base.en', device='cpu', compute_type='int8', download_root='/downloads/asr-models')
+    asr = WhisperModel('small.en', device='cpu', compute_type='int8', download_root='/downloads/asr-models')
     phon = lambda t: k.tokenizer.phonemize(t, 'en-us')
 
     carrier_phon = phon('the word is')
