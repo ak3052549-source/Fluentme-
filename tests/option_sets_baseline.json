@@ -1,70 +1,10 @@
 {
- "count": 47,
+ "count": 31,
  "pairs": [
-  [
-   1,
-   "B2G1 practice",
-   "exam item 7"
-  ],
-  [
-   1,
-   "B2G1 practice",
-   "exam item 8"
-  ],
-  [
-   2,
-   "B2G2 practice",
-   "exam item 7"
-  ],
-  [
-   2,
-   "B2G2 practice",
-   "exam item 8"
-  ],
-  [
-   3,
-   "B2G3 practice",
-   "exam item 7"
-  ],
-  [
-   3,
-   "B2G3 practice",
-   "exam item 8"
-  ],
-  [
-   4,
-   "B2G4 practice",
-   "exam item 7"
-  ],
-  [
-   4,
-   "B2G4 practice",
-   "exam item 8"
-  ],
   [
    4,
    "exam item 5",
    "exam item 6"
-  ],
-  [
-   5,
-   "B2G5 practice",
-   "exam item 7"
-  ],
-  [
-   5,
-   "B2G5 practice",
-   "exam item 8"
-  ],
-  [
-   6,
-   "B2G6 practice",
-   "exam item 7"
-  ],
-  [
-   6,
-   "B2G6 practice",
-   "exam item 8"
   ],
   [
    6,
@@ -80,26 +20,6 @@
    6,
    "exam item 5",
    "exam item 6"
-  ],
-  [
-   7,
-   "B2G7 practice",
-   "exam item 7"
-  ],
-  [
-   7,
-   "B2G7 practice",
-   "exam item 8"
-  ],
-  [
-   8,
-   "B2G8 practice",
-   "exam item 7"
-  ],
-  [
-   8,
-   "B2G8 practice",
-   "exam item 8"
   ],
   [
    9,

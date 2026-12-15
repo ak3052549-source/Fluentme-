@@ -10992,26 +10992,26 @@ var B2U1_GRAMMAR = [{
 	],
 	"exercises": [{
 		"kind": "choice",
-		"q": "The edit log shows that the room list changed under a reception login. I'm almost certain one of the receptionists updated it. Which sentence makes that deduction in the correct form?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"One of the receptionists must have updated it.",
-			"One of the receptionists must has updated it.",
-			"One of the receptionists must have update it.",
-			"One of the receptionists must updated it."
+			"the technician must have replaced the cable.",
+			"the technician must has replaced the cable.",
+			"the technician must have replace the cable.",
+			"the technician must replaced the cable."
 		],
 		"answer": 0,
-		"why": "A strong deduction about the past uses must have and the past participle."
+		"why": "Must have takes the past participle: must have replaced."
 	}, {
 		"kind": "choice",
-		"q": "“I might have saved the old version.” What does the speaker mean?",
+		"q": "“They might have sent it twice.” What does the speaker mean?",
 		"options": [
-			"Saving the old version was against the rules.",
-			"They are sure they saved the latest version.",
-			"It's possible they saved the old version, but they aren't sure.",
-			"They still need to save a version later."
+			"it's possible they sent it twice, but they aren't sure.",
+			"they are sure they sent it twice.",
+			"they definitely did not send it twice.",
+			"they will send it twice later."
 		],
-		"answer": 2,
-		"why": "Might have means it is possible but not certain."
+		"answer": 0,
+		"why": "Might have + past participle says something was possible, not certain."
 	}],
 	"quiz_ids": []
 }];
@@ -11933,26 +11933,26 @@ var B2U2_GRAMMAR = [{
 	"words_used": ["B2U2-36"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence puts the participle directly after the noun, with no relative pronoun and no be?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"The flat which rented by the previous tenant has a new boiler.",
-			"The flat rented by the previous tenant has a new boiler.",
-			"The flat was rented by the previous tenant has a new boiler.",
-			"The flat renting by the previous tenant has a new boiler."
+			"the boiler replaced last winter is still under guarantee.",
+			"the boiler replacing last winter is still under guarantee.",
+			"the boiler was replaced last winter is still under guarantee.",
+			"the boiler which replaced last winter is still under guarantee."
 		],
-		"answer": 1,
-		"why": "The participle rented sits straight after the noun flat, with no which and no be."
+		"answer": 0,
+		"why": "A reduced passive relative puts the participle straight after the noun: the boiler replaced last winter."
 	}, {
 		"kind": "choice",
-		"q": "“We checked every door damaged in the move.” What does this mean?",
+		"q": "“The keys handed over on Saturday work.” What does this mean?",
 		"options": [
-			"We damaged every door during the move.",
-			"We checked the doors before the move started.",
-			"We checked every door that was damaged during the move.",
-			"Every door will be damaged in the move."
+			"the keys that were handed over on Saturday work.",
+			"the keys will be handed over on Saturday.",
+			"we handed the keys over and they stopped working.",
+			"the keys were handed over before they worked."
 		],
-		"answer": 2,
-		"why": "The participle damaged describes the doors: the ones that were damaged in the move."
+		"answer": 0,
+		"why": "Handed over is a reduced passive: the keys that were handed over."
 	}],
 	"quiz_ids": []
 }];
@@ -12896,26 +12896,26 @@ var B2U3_GRAMMAR = [{
 	"words_used": ["B2U3-1"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence is correct when two people do the same thing to one another?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"We text themselves before we bring guests.",
-			"We text each other before we bring guests.",
-			"We text each other's before we bring guests.",
-			"We text one another's before we bring guests."
-		],
-		"answer": 1,
-		"why": "Two people, reciprocal action, and the pronoun stands alone: each other."
-	}, {
-		"kind": "choice",
-		"q": "“The three of them borrow one another's things.” What does this mean?",
-		"options": [
-			"Each of the three borrows things from the others.",
-			"They borrow things only from themselves.",
-			"Only two of the three borrow things.",
-			"They never borrow anything from anyone."
+			"the two of them text each other every morning.",
+			"the two of them text themselves every morning to each other.",
+			"the two of them text each others every morning.",
+			"the two of them text one another's every morning."
 		],
 		"answer": 0,
-		"why": "One another with three people means each borrows from the others."
+		"why": "Each other is the reciprocal pronoun for two, and it does not take an apostrophe."
+	}, {
+		"kind": "choice",
+		"q": "“They blamed themselves for the mess.” Who did they blame?",
+		"options": [
+			"each person blamed himself or herself.",
+			"each person blamed the other one.",
+			"nobody was blamed at all.",
+			"somebody outside the group."
+		],
+		"answer": 0,
+		"why": "Themselves is reflexive: the blame falls on each of them, not across them."
 	}],
 	"quiz_ids": []
 }];
@@ -13868,26 +13868,26 @@ var B2U4_GRAMMAR = [{
 	"words_used": ["B2U4-1"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence uses would correctly for a repeated past action?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"We would live in a small flat near the school.",
-			"Every summer we would walk to the river and stay until dark.",
-			"I would know the answer then.",
-			"She would have a bike at nine."
+			"my father would walk to work when the car was broken.",
+			"my father would walked to work when the car was broken.",
+			"my father would walking to work when the car was broken.",
+			"my father would to walk to work when the car was broken."
 		],
-		"answer": 1,
-		"why": "A repeated action takes would; living and knowing are states, which stay in the past simple."
+		"answer": 0,
+		"why": "Would for a repeated past action takes the bare infinitive."
 	}, {
 		"kind": "choice",
-		"q": "“My grandmother would tell the same story on every birthday.” What does this mean?",
+		"q": "Which sentence uses would correctly for the past?",
 		"options": [
-			"She told the story once.",
-			"She will tell it again next year.",
-			"She told it repeatedly in the past.",
-			"She refused to tell it."
+			"every winter we would skate on the canal behind the mill.",
+			"we would live in a small flat near the mill.",
+			"we would have a small flat near the mill for six years.",
+			"we would be born in a small flat near the mill."
 		],
-		"answer": 2,
-		"why": "Would here marks a habit repeated many times in the past."
+		"answer": 0,
+		"why": "Would describes repeated actions, not states: living somewhere is a state, so it takes the past simple."
 	}],
 	"quiz_ids": []
 }];
@@ -14885,26 +14885,26 @@ var B2U5_GRAMMAR = [{
 	"words_used": ["B2U5-21"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence is correct after require?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"The regulations require that every applicant attends the induction.",
-			"The regulations require that every applicant attend the induction.",
-			"The regulations require that every applicant to attend the induction.",
-			"The regulations require that every applicant attending the induction."
-		],
-		"answer": 1,
-		"why": "After require that, the verb stays bare whatever the subject."
-	}, {
-		"kind": "choice",
-		"q": "“The faculty requires that a student not miss more than two sessions.” What does this mean?",
-		"options": [
-			"A student must not miss more than two sessions.",
-			"A student may miss any number of sessions.",
-			"The faculty will not miss two sessions.",
-			"A student did not miss two sessions."
+			"the rules require that each member attend two meetings a year.",
+			"the rules require that each member attends two meetings a year.",
+			"the rules require that each member attending two meetings a year.",
+			"the rules require that each member to attend two meetings a year."
 		],
 		"answer": 0,
-		"why": "The negative is not + bare verb, and it states a rule."
+		"why": "Require that takes the base verb: attend, not attends."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence is correct in the negative?",
+		"options": [
+			"the faculty requires that a student not submit late work.",
+			"the faculty requires that a student doesn't submit late work.",
+			"the faculty requires that a student not to submit late work.",
+			"the faculty requires that a student not submitting late work."
+		],
+		"answer": 0,
+		"why": "The subjunctive negative is not + base verb, with no do-support."
 	}],
 	"quiz_ids": []
 }];
@@ -15863,26 +15863,26 @@ var B2U6_GRAMMAR = [{
 	"words_used": ["B2U6-1"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence says the work will be finished before a future date?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"By Friday I will finish the three reports.",
-			"By Friday I will have finished the three reports.",
-			"By Friday I have finished the three reports.",
-			"By Friday I will be finish the three reports."
+			"by June she will have written the last chapter.",
+			"by June she will has written the last chapter.",
+			"by June she will have wrote the last chapter.",
+			"by June she will have writing the last chapter."
 		],
-		"answer": 1,
-		"why": "Will have + past participle puts the finishing before the deadline."
+		"answer": 0,
+		"why": "Will have takes the past participle: will have written."
 	}, {
 		"kind": "choice",
-		"q": "“She will not have replied by Monday.” What does this mean?",
+		"q": "Which sentence uses by correctly?",
 		"options": [
-			"She replied on Monday.",
-			"She will reply on Monday.",
-			"By Monday, her reply will still not have arrived.",
-			"She refused to reply."
+			"by the end of term we will have read four plays.",
+			"at the end of term we will have read four plays.",
+			"by the end of term we will read four plays already.",
+			"by the end of term we will be read four plays."
 		],
-		"answer": 2,
-		"why": "The negative future perfect says the reply will still be missing at that date."
+		"answer": 0,
+		"why": "By fixes the deadline for a future perfect action."
 	}],
 	"quiz_ids": []
 }];
@@ -16882,24 +16882,24 @@ var B2U7_GRAMMAR = [{
 		"kind": "choice",
 		"q": "Which sentence is correct?",
 		"options": [
-			"Whoever signs the roster take the first shift.",
-			"Whoever signs the roster takes the first shift.",
-			"Whoever sign the roster takes the first shift.",
-			"Whomever signs the roster takes the first shift."
-		],
-		"answer": 1,
-		"why": "Whoever is the subject of signs, and the whole clause is the subject of takes."
-	}, {
-		"kind": "choice",
-		"q": "“Give the keys to whoever arrives first.” What does this mean?",
-		"options": [
-			"Give the keys to the person who arrives first.",
-			"Give the keys to everyone who is there.",
-			"Give the keys before anyone arrives.",
-			"Ask who arrives first, then decide."
+			"whoever finishes first locks the door.",
+			"whomever finishes first locks the door.",
+			"whoever finishes first they lock the door.",
+			"who finishes first locks the door ever."
 		],
 		"answer": 0,
-		"why": "Whoever here is the person, not a question."
+		"why": "Whoever is the subject of its own clause, so it takes whoever, not whomever."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence is correct?",
+		"options": [
+			"give the spare key to whoever is on duty.",
+			"give the spare key to whomever is on duty.",
+			"give the spare key to whoever they are on duty.",
+			"give the spare key to whoever on duty."
+		],
+		"answer": 0,
+		"why": "Even after a preposition, whoever stays the subject of the clause that follows."
 	}],
 	"quiz_ids": []
 }];
@@ -17885,26 +17885,26 @@ var B2U8_GRAMMAR = [{
 	"words_used": ["B2U8-5"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence says that something is scheduled to happen?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"The doors are due to open at six thirty.",
-			"The doors are due open at six thirty.",
-			"The doors are due to opening at six thirty.",
-			"The doors due to open at six thirty."
+			"the train is due to arrive at nine forty.",
+			"the train is due to arriving at nine forty.",
+			"the train is due arrive at nine forty.",
+			"the train is due that it arrives at nine forty."
 		],
 		"answer": 0,
-		"why": "Due takes to + the bare infinitive, and the event is fixed by the timetable."
+		"why": "Be due to takes the infinitive: due to arrive."
 	}, {
 		"kind": "choice",
-		"q": "“The catering was due to arrive at five, and it did.” What does this mean?",
+		"q": "Which sentence uses due to correctly?",
 		"options": [
-			"It arrived at five, as planned.",
-			"It did not arrive at all.",
-			"It arrived earlier than planned.",
-			"It is arriving now."
+			"the results were due to be published on Monday.",
+			"the results were due to publish on Monday by them.",
+			"the results were due publishing on Monday.",
+			"the results were due to publishing on Monday."
 		],
 		"answer": 0,
-		"why": "Be due to states the expected time, and the second clause says it happened."
+		"why": "The passive infinitive is due to be + past participle."
 	}],
 	"quiz_ids": []
 }];
