@@ -133,7 +133,6 @@ def main():
                     passed, why = V.article_pass(line['en'], V._numbers(V._times(entry['heard'])))
                     if passed:
                         ok, note = True, 'article missing from the transcript (recogniser), not from the line: ' + str(why)
-                        allowed.append((name, line['en'], entry['heard'], d.get('_unit')))
                 if not ok:
                     # A word the recogniser cannot hear is a limit of the
                     # instrument, not of the clip, and it is recorded by name with
@@ -148,6 +147,10 @@ def main():
                             clip, reason = row.split('\t')[:2]
                             if clip == name:
                                 ok, note = True, 'recorded exception: ' + reason
+                if ok and note and not note.startswith('recorded exception'):
+                    # Every tolerance is a row, of whatever kind: a widening that
+                    # only the console can see is a widening nobody reviews.
+                    allowed.append((name, line['en'], entry['heard'], d.get('_unit')))
                 if not ok:
                     fails.append((name, line['en'], entry['heard']))
                 elif note:

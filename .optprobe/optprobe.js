@@ -23353,6 +23353,1024 @@ var B2U13_AR = {
 	"B2U13-35": "يبدأ مشروعًا",
 	"B2U13-36": "يثمر أو يسدّد"
 };
+// src/data/b2u14.ts
+var B2U14 = [
+	{
+		"id": "B2U14-1",
+		"unit": "B2U14",
+		"en": "decrease",
+		"pos": "اسم",
+		"sense": "a fall in an amount",
+		"ex_en": "The decrease was small in the price and large in the quantity sold",
+		"ex_ar": "كان الانخفاض صغيرًا في السعر وكبيرًا في الكمية المبيعة.",
+		"section": "B2U14S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-2",
+		"unit": "B2U14",
+		"en": "soar",
+		"pos": "فعل",
+		"sense": "rise very fast to a high level",
+		"ex_en": "Fuel costs soar every winter, and the bread follows a week later",
+		"ex_ar": "ترتفع تكاليف الوقود بحدّة كل شتاء، ويتبعها الخبز بعد أسبوع.",
+		"section": "B2U14S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-3",
+		"unit": "B2U14",
+		"en": "peak",
+		"pos": "اسم",
+		"sense": "the highest point reached",
+		"ex_en": "The peak was in the last week of Ramadan, not in the summer",
+		"ex_ar": "كانت الذروة في الأسبوع الأخير من رمضان، لا في الصيف.",
+		"section": "B2U14S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-4",
+		"unit": "B2U14",
+		"en": "recover",
+		"pos": "فعل",
+		"sense": "return to a normal level after falling",
+		"ex_en": "Prices recovered slowly after the shipment arrived",
+		"ex_ar": "تعافت الأسعار ببطء بعد وصول الشحنة.",
+		"section": "B2U14S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-5",
+		"unit": "B2U14",
+		"en": "slash",
+		"pos": "اسم",
+		"sense": "a very large cut in price or cost",
+		"ex_en": "The slash on the second item brought people in for one day only",
+		"ex_ar": "التخفيض الكبير على الصنف الثاني جاء بالناس ليوم واحد فقط.",
+		"section": "B2U14S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-6",
+		"unit": "B2U14",
+		"en": "competitive",
+		"pos": "صفة",
+		"sense": "as good as or better than the others on price",
+		"ex_en": "Our price is competitive, but our opening hours are not",
+		"ex_ar": "سعرنا تنافسي، لكن مواعيد فتحنا ليست كذلك.",
+		"section": "B2U14S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-7",
+		"unit": "B2U14",
+		"en": "reasonable",
+		"pos": "صفة",
+		"sense": "fair, not too high",
+		"ex_en": "Forty pounds for two kilos is reasonable for this season",
+		"ex_ar": "أربعون جنيهًا لكيلوين سعر معقول في هذا الموسم.",
+		"section": "B2U14S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-8",
+		"unit": "B2U14",
+		"en": "buyer",
+		"pos": "اسم",
+		"sense": "the person or shop that buys",
+		"ex_en": "The buyer asked for a discount before he asked what was in the box",
+		"ex_ar": "طلب المشتري خصمًا قبل أن يسأل عما في الصندوق.",
+		"section": "B2U14S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-9",
+		"unit": "B2U14",
+		"en": "seller",
+		"pos": "اسم",
+		"sense": "the person or shop that sells",
+		"ex_en": "The seller pays for transport, and that is written in the deal",
+		"ex_ar": "البائع يدفع النقل، وهذا مكتوب في الاتفاق.",
+		"section": "B2U14S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-10",
+		"unit": "B2U14",
+		"en": "deal",
+		"pos": "فعل",
+		"sense": "buy and sell, or do business with",
+		"ex_en": "We deal with two farms and one importer, and never with three at once",
+		"ex_ar": "نتعامل مع مزرعتين ومستورد واحد، ولا مع ثلاثة في وقت واحد.",
+		"section": "B2U14S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-11",
+		"unit": "B2U14",
+		"en": "purchase",
+		"pos": "فعل",
+		"sense": "buy, in a formal or business sense",
+		"ex_en": "We purchase in bulk in September and sell small until March",
+		"ex_ar": "نشتري بالجملة في سبتمبر ونبيع بالتجزئة حتى مارس.",
+		"section": "B2U14S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-12",
+		"unit": "B2U14",
+		"en": "quantity",
+		"pos": "اسم",
+		"sense": "how much of something there is",
+		"ex_en": "The quantity on the shelf decides the price more than the cost does",
+		"ex_ar": "الكمية على الرف تحدّد السعر أكثر مما تحدّده التكلفة.",
+		"section": "B2U14S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-13",
+		"unit": "B2U14",
+		"en": "inflation",
+		"pos": "اسم",
+		"sense": "a general rise in prices over time",
+		"ex_en": "Inflation here is felt in bread and transport before it is announced",
+		"ex_ar": "التضخّم هنا يُحسّ في الخبز والمواصلات قبل أن يُعلن.",
+		"section": "B2U14S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-14",
+		"unit": "B2U14",
+		"en": "import",
+		"pos": "فعل",
+		"sense": "bring goods in from another country",
+		"ex_en": "We import the coffee and buy everything else from the same street",
+		"ex_ar": "نستورد القهوة ونشتري كل شيء آخر من الشارع نفسه.",
+		"section": "B2U14S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-15",
+		"unit": "B2U14",
+		"en": "sticker",
+		"pos": "اسم",
+		"sense": "a small label with a price or a name",
+		"ex_en": "The sticker said thirty, and the till said twenty-four",
+		"ex_ar": "الملصق يقول ثلاثين، والكاشير يقول أربعة وعشرين.",
+		"section": "B2U14S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-16",
+		"unit": "B2U14",
+		"en": "package",
+		"pos": "اسم",
+		"sense": "goods wrapped for selling or sending",
+		"ex_en": "The package is small, and half of its price is the wrapping",
+		"ex_ar": "العبوة صغيرة، ونصف سعرها هو التغليف.",
+		"section": "B2U14S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-17",
+		"unit": "B2U14",
+		"en": "pallet",
+		"pos": "اسم",
+		"sense": "a flat base that goods are stacked on",
+		"ex_en": "One pallet holds forty boxes, and the lorry takes twelve pallets",
+		"ex_ar": "المنصّة الواحدة تحمل أربعين صندوقًا، والشاحنة تأخذ اثنتي عشرة منصّة.",
+		"section": "B2U14S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-18",
+		"unit": "B2U14",
+		"en": "jar",
+		"pos": "اسم",
+		"sense": "a glass container with a lid",
+		"ex_en": "The jars sell better in winter, when people cook at home",
+		"ex_ar": "البرطمانات تُبيع أفضل في الشتاء، حين يطبخ الناس في البيت.",
+		"section": "B2U14S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-19",
+		"unit": "B2U14",
+		"en": "canned",
+		"pos": "صفة",
+		"sense": "preserved in a metal container",
+		"ex_en": "Canned goods last two years, and that is why we keep them at the back",
+		"ex_ar": "المعلّبات تبقى سنتين، ولهذا نحفظها في الخلف.",
+		"section": "B2U14S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-20",
+		"unit": "B2U14",
+		"en": "frozen",
+		"pos": "صفة",
+		"sense": "kept very cold to stay good",
+		"ex_en": "The frozen section needs a second meter, and the landlord will not pay for it",
+		"ex_ar": "قسم المجمّدات يحتاج عدّادًا ثانيًا، وصاحب العقار لن يدفع ثمنه.",
+		"section": "B2U14S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-21",
+		"unit": "B2U14",
+		"en": "checkout",
+		"pos": "اسم",
+		"sense": "the place where you pay",
+		"ex_en": "The checkout is one till, so the queue reaches the door on Fridays",
+		"ex_ar": "الكاشير ماكينة واحدة، فيصل الطابور إلى الباب أيام الجمعة.",
+		"section": "B2U14S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-22",
+		"unit": "B2U14",
+		"en": "retailer",
+		"pos": "اسم",
+		"sense": "a business that sells to the public",
+		"ex_en": "The retailer takes thirty per cent and does none of the transport",
+		"ex_ar": "تاجر التجزئة يأخذ ثلاثين في المئة ولا يقوم بأي نقل.",
+		"section": "B2U14S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-23",
+		"unit": "B2U14",
+		"en": "distributor",
+		"pos": "اسم",
+		"sense": "a business that moves goods from maker to shops",
+		"ex_en": "The distributor delivers on Tuesdays, and only on Tuesdays",
+		"ex_ar": "الموزّع يوصّل الثلاثاء، والثلاثاء فقط.",
+		"section": "B2U14S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-24",
+		"unit": "B2U14",
+		"en": "manufacturer",
+		"pos": "اسم",
+		"sense": "the business that makes the goods",
+		"ex_en": "The manufacturer changed the jar, and the shelf no longer fits it",
+		"ex_ar": "غيّر المصنّع البرطمان، فلم يعد الرف يناسبه.",
+		"section": "B2U14S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-25",
+		"unit": "B2U14",
+		"en": "producer",
+		"pos": "اسم",
+		"sense": "the farm or business that grows or makes something",
+		"ex_en": "The producer sells to us at the gate, with no distributor between",
+		"ex_ar": "المنتِج يبيع لنا عند البوابة، بلا موزّع بيننا.",
+		"section": "B2U14S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-26",
+		"unit": "B2U14",
+		"en": "bakery",
+		"pos": "اسم",
+		"sense": "a place that makes and sells bread",
+		"ex_en": "The bakery raises its price every time the flour does",
+		"ex_ar": "المخبز يرفع سعره كلما ارتفع سعر الدقيق.",
+		"section": "B2U14S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-27",
+		"unit": "B2U14",
+		"en": "butcher",
+		"pos": "اسم",
+		"sense": "a person or shop that sells meat",
+		"ex_en": "The butcher gives the same price to the restaurant and to the family",
+		"ex_ar": "الجزّار يعطي السعر نفسه للمطعم وللأسرة.",
+		"section": "B2U14S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-28",
+		"unit": "B2U14",
+		"en": "season",
+		"pos": "اسم",
+		"sense": "the part of the year when something is available",
+		"ex_en": "The season for this fruit is three weeks, and the price falls in the last of them",
+		"ex_ar": "موسم هذه الفاكهة ثلاثة أسابيع، وينخفض السعر في آخرها.",
+		"section": "B2U14S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-29",
+		"unit": "B2U14",
+		"en": "crop",
+		"pos": "اسم",
+		"sense": "the plants grown in one season",
+		"ex_en": "The crop was good and the price was bad, which is the usual pair",
+		"ex_ar": "كان المحصول جيدًا والسعر سيئًا، وهذا هو الزوج المعتاد.",
+		"section": "B2U14S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-30",
+		"unit": "B2U14",
+		"en": "export",
+		"pos": "فعل",
+		"sense": "send goods to another country",
+		"ex_en": "They export the best boxes and keep the rest for the local market",
+		"ex_ar": "يصدّرون أفضل الصناديق ويبقون الباقي للسوق المحلي.",
+		"section": "B2U14S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-31",
+		"unit": "B2U14",
+		"en": "organic",
+		"pos": "صفة",
+		"sense": "grown without chemical fertiliser",
+		"ex_en": "Organic vegetables cost twice as much and last half as long",
+		"ex_ar": "الخضروات العضوية تكلّف الضعف وتبقى نصف المدة.",
+		"section": "B2U14S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-32",
+		"unit": "B2U14",
+		"en": "ripe",
+		"pos": "صفة",
+		"sense": "ready to eat",
+		"ex_en": "Buy it ripe on Friday and it will not last to Monday",
+		"ex_ar": "اشتره ناضجًا الجمعة ولن يبقى إلى الاثنين.",
+		"section": "B2U14S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-33",
+		"unit": "B2U14",
+		"en": "rotten",
+		"pos": "صفة",
+		"sense": "gone bad, not fit to eat",
+		"ex_en": "Two boxes were rotten, and the discount did not cover them",
+		"ex_ar": "صندوقان كانا فاسدين، ولم يغطِّهما الخصم.",
+		"section": "B2U14S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-34",
+		"unit": "B2U14",
+		"en": "go up",
+		"pos": "فعل مركب",
+		"sense": "rise in price or level",
+		"ex_en": "The price went up twice in one month, and nobody explained why",
+		"ex_ar": "ارتفع السعر مرتين في شهر واحد، ولم يفسّره أحد.",
+		"section": "B2U14S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-35",
+		"unit": "B2U14",
+		"en": "sell out",
+		"pos": "فعل مركب",
+		"sense": "sell everything there is",
+		"ex_en": "We sold out of the small jars by noon on Saturday",
+		"ex_ar": "نفدت البرطمانات الصغيرة عندنا قبل الظهر السبت.",
+		"section": "B2U14S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U14-36",
+		"unit": "B2U14",
+		"en": "drop off",
+		"pos": "فعل مركب",
+		"sense": "fall in amount, or deliver something",
+		"ex_en": "Sales drop off after the tenth of the month, and the lorry drops off on Tuesdays",
+		"ex_ar": "تقلّ المبيعات بعد العاشر من الشهر، والشاحنة توصّل الثلاثاء.",
+		"section": "B2U14S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U14_PATTERNS = [{
+	"id": "B2U14-P1",
+	"unit": "B2U14",
+	"frame": "come down",
+	"title_ar": "ينخفض",
+	"en": "The price of the small jar came down in the last week of the season.",
+	"ar": "انخفض سعر البرطمان الصغير في الأسبوع الأخير من الموسم.",
+	"when_ar": "نستخدم come down لسعر أو رقم ينخفض. والفعل لازم، فلا يأتي بعده مفعول: السعر هو الذي ينخفض، لا نحن من ينخفضه.",
+	"examples": [
+		{
+			"en": "The price of the small jar came down in the last week of the season.",
+			"ok": true
+		},
+		{
+			"en": "Prices come down when the crop is good, and never before.",
+			"ok": true
+		},
+		{
+			"en": "The frozen section has come down by ten pounds since June.",
+			"ok": true
+		},
+		{
+			"en": "We came down the price by ten pounds.",
+			"ok": false,
+			"why_ar": "come down لا تأخذ مفعولًا؛ الصواب The price came down"
+		},
+		{
+			"en": "The price was come down last week.",
+			"ok": false,
+			"why_ar": "come down فعل لازم، ولا يُبنى للمجهول"
+		}
+	]
+}, {
+	"id": "B2U14-P2",
+	"unit": "B2U14",
+	"frame": "bring down",
+	"title_ar": "يخفّض شيئًا",
+	"en": "The distributor brought the price down when we took two pallets.",
+	"ar": "خفّض الموزّع السعر حين أخذنا منصّتين.",
+	"when_ar": "نستخدم bring down حين يخفّض شخص أو شيء سعرًا أو رقمًا، وهي تحتاج فاعلًا ومفعولًا: من خفّض، وما خفّضه.",
+	"examples": [
+		{
+			"en": "The distributor brought the price down when we took two pallets.",
+			"ok": true
+		},
+		{
+			"en": "Nothing brings inflation down faster than a good season.",
+			"ok": true
+		},
+		{
+			"en": "Bring the sticker down before the customer reads it, not after.",
+			"ok": true
+		},
+		{
+			"en": "The price brought down last month.",
+			"ok": false,
+			"why_ar": "bring down يحتاج فاعلًا ومفعولًا: The distributor brought the price down"
+		},
+		{
+			"en": "We brought down the price to ten per cent.",
+			"ok": false,
+			"why_ar": "الصواب by ten per cent للمقدار، لا to"
+		}
+	]
+}];
+var B2U14_UNIT = {
+	"id": "B2U14",
+	"level": "B2",
+	"title_ar": "تغيّر الأسعار والمخزون",
+	"title_en": "Describe sales and price change",
+	"goal_ar": "تصف تغيّر الأسعار والمخزون: أي جهة تحرّك السعر، وكم بقي على الرف، وما الذي حرّكه، وكيف انتهى الخصم.",
+	"vocab_ids": [
+		"B2U14-1",
+		"B2U14-2",
+		"B2U14-3",
+		"B2U14-4",
+		"B2U14-5",
+		"B2U14-6",
+		"B2U14-7",
+		"B2U14-8",
+		"B2U14-9",
+		"B2U14-10",
+		"B2U14-11",
+		"B2U14-12",
+		"B2U14-13",
+		"B2U14-14",
+		"B2U14-15",
+		"B2U14-16",
+		"B2U14-17",
+		"B2U14-18",
+		"B2U14-19",
+		"B2U14-20",
+		"B2U14-21",
+		"B2U14-22",
+		"B2U14-23",
+		"B2U14-24",
+		"B2U14-25",
+		"B2U14-26",
+		"B2U14-27",
+		"B2U14-28",
+		"B2U14-29",
+		"B2U14-30",
+		"B2U14-31",
+		"B2U14-32",
+		"B2U14-33",
+		"B2U14-34",
+		"B2U14-35",
+		"B2U14-36"
+	],
+	"sections": [
+		{
+			"id": "B2U14S1",
+			"title_ar": "الأسعار تتحرك",
+			"vocab_ids": [
+				"B2U14-1",
+				"B2U14-2",
+				"B2U14-3",
+				"B2U14-4",
+				"B2U14-5",
+				"B2U14-6",
+				"B2U14-7"
+			]
+		},
+		{
+			"id": "B2U14S2",
+			"title_ar": "الطلب والسوق",
+			"vocab_ids": [
+				"B2U14-8",
+				"B2U14-9",
+				"B2U14-10",
+				"B2U14-11",
+				"B2U14-12",
+				"B2U14-13",
+				"B2U14-14"
+			]
+		},
+		{
+			"id": "B2U14S3",
+			"title_ar": "المخزون",
+			"vocab_ids": [
+				"B2U14-15",
+				"B2U14-16",
+				"B2U14-17",
+				"B2U14-18",
+				"B2U14-19",
+				"B2U14-20",
+				"B2U14-21"
+			]
+		},
+		{
+			"id": "B2U14S4",
+			"title_ar": "من يبيع ومن ينتج",
+			"vocab_ids": [
+				"B2U14-22",
+				"B2U14-23",
+				"B2U14-24",
+				"B2U14-25",
+				"B2U14-26",
+				"B2U14-27"
+			]
+		},
+		{
+			"id": "B2U14S5",
+			"title_ar": "الموسم والجودة",
+			"vocab_ids": [
+				"B2U14-28",
+				"B2U14-29",
+				"B2U14-30",
+				"B2U14-31",
+				"B2U14-32",
+				"B2U14-33",
+				"B2U14-34",
+				"B2U14-35",
+				"B2U14-36"
+			]
+		}
+	]
+};
+// src/data/b2u14grammar.ts
+var B2U14_GRAMMAR = [{
+	"id": "B2G14",
+	"unit": "B2U14",
+	"level": "B2",
+	"order": 111,
+	"guide_before_practice": true,
+	"title_ar": "as much as / as many as",
+	"title_en": "as much as / as many as",
+	"rule_ar": "نستخدم as much as مع غير المعدود و as many as مع المعدود لنقول إن الكمية أكبر مما يتوقّعه السامع، بمعنى «بقدر …» أو «حتى». ولا تُستخدم للتقريب العادي، بل للرقم المفاجئ.",
+	"forms": [
+		{
+			"label": "مع غير المعدود",
+			"example": "The price went up as much as forty pounds in one week."
+		},
+		{
+			"label": "مع المعدود",
+			"example": "As many as three pallets arrived on the same day."
+		},
+		{
+			"label": "مع كمية المخزون",
+			"example": "The decrease was as much as half the stock."
+		}
+	],
+	"examples": [
+		"The price went up as much as forty pounds in one week.",
+		"As many as three pallets arrived on the same day.",
+		"The decrease was as much as half the stock."
+	],
+	"example": "The price went up as much as forty pounds in one week. / As many as three pallets arrived on the same day. / The decrease was as much as half the stock.",
+	"common_mistake_ar": "الخطأ|\nThe price went up as many as forty pounds.\nالصواب|\nThe price went up as much as forty pounds.\n",
+	"words_used": ["B2U14-1"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence uses as much as to mark a surprisingly high amount?",
+		"options": [
+			"The price went up as much as forty pounds in one week.",
+			"The price went up as many as forty pounds in one week.",
+			"The price went up as much forty pounds in one week.",
+			"The price went up so much as forty pounds in one week."
+		],
+		"answer": 0,
+		"why": "Money is uncountable, so the form is as much as."
+	}, {
+		"kind": "choice",
+		"q": "As many as three pallets arrived on the same day. What does this tell you?",
+		"options": [
+			"Three pallets is the usual number.",
+			"Three pallets is more than expected.",
+			"The pallets arrived late.",
+			"Only one pallet arrived."
+		],
+		"answer": 1,
+		"why": "As many as marks the number as surprisingly high."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u14dialogues.ts
+var B2U14_DIALOGUES = [
+	{
+		"id": "D135",
+		"title_ar": "السعر",
+		"title_en": "The price",
+		"scene_ar": "باسم يتصل صباح الثلاثاء، وأول رقم يقوله ليس رقم فاتورة الشهر الماضي.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "The price of the small jar is going up from the first of next month.",
+				"ar": "سعر البرطمان الصغير يرتفع من أول الشهر القادم."
+			},
+			{
+				"who": "A",
+				"en": "By how much?",
+				"ar": "بكم؟"
+			},
+			{
+				"who": "B",
+				"en": "As much as four pounds a jar, and I am sorry to say it on the phone.",
+				"ar": "حتى أربعة جنيهات للبرطمان، وأنا آسف لقولها على الهاتف."
+			},
+			{
+				"who": "A",
+				"en": "Four pounds is a quarter of what I sell it for.",
+				"ar": "أربعة جنيهات ربع ما أبيعه به."
+			},
+			{
+				"who": "B",
+				"en": "The glass went up, and the transport went up with it.",
+				"ar": "ارتفع الزجاج، وارتفع النقل معه."
+			},
+			{
+				"who": "A",
+				"en": "My price is competitive now. After this it will not be.",
+				"ar": "سعري تنافسي الآن. بعد هذا لن يكون."
+			},
+			{
+				"who": "B",
+				"en": "I can hold the old price on two pallets, and only on two.",
+				"ar": "أستطيع تثبيت السعر القديم على منصّتين، وعلى منصّتين فقط."
+			},
+			{
+				"who": "A",
+				"en": "Two pallets is more than I can store, and you know it.",
+				"ar": "منصّتان أكثر مما أستطيع تخزينه، وأنت تعرف ذلك."
+			},
+			{
+				"who": "B",
+				"en": "Then take one and a half and I will bring the rest down in March.",
+				"ar": "إذن خذ منصّة ونصفًا وأخفّض الباقي في مارس."
+			},
+			{
+				"who": "A",
+				"en": "March is when the season ends.",
+				"ar": "مارس هو حين ينتهي الموسم."
+			},
+			{
+				"who": "B",
+				"en": "March is when everyone else's price comes down too.",
+				"ar": "مارس هو حين تنخفض أسعار الجميع أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "So I pay more in the month I sell most.",
+				"ar": "إذن أدفع أكثر في الشهر الذي أبيع فيه أكثر."
+			},
+			{
+				"who": "B",
+				"en": "That is what inflation does. It does not ask.",
+				"ar": "هذا ما يفعله التضخّم. إنه لا يسأل."
+			},
+			{
+				"who": "A",
+				"en": "What if I purchase the whole pallet now, and you keep it until I ask?",
+				"ar": "ماذا لو اشتريت المنصّة كلها الآن، وتبقيها حتى أطلب؟"
+			},
+			{
+				"who": "B",
+				"en": "Then the price is today's, and the storage is mine for two months.",
+				"ar": "إذن السعر سعر اليوم، والتخزين عليّ لشهرين."
+			},
+			{
+				"who": "A",
+				"en": "Write that in the deal, not on the phone.",
+				"ar": "اكتب ذلك في الاتفاق، لا على الهاتف."
+			},
+			{
+				"who": "B",
+				"en": "I will send it tonight. And the quantity on the invoice is one pallet.",
+				"ar": "سأرسله الليلة. والكمية في الفاتورة منصّة واحدة."
+			},
+			{
+				"who": "A",
+				"en": "One pallet, two months, today's price.",
+				"ar": "منصّة واحدة، شهران، سعر اليوم."
+			},
+			{
+				"who": "B",
+				"en": "And if the glass goes up again, the next pallet is a new price.",
+				"ar": "وإن ارتفع الزجاج مرة أخرى، فالمنصّة القادمة بسعر جديد."
+			},
+			{
+				"who": "A",
+				"en": "Agreed. Send it before the tenth, or my buyer signs with someone else.",
+				"ar": "اتفقنا. أرسله قبل العاشر، وإلا وقّع مشتري مع غيرك."
+			}
+		]
+	},
+	{
+		"id": "D136",
+		"title_ar": "المخزون",
+		"title_en": "The stock",
+		"scene_ar": "مساء الخميس، الغرفة الخلفية، والرفّ أخلى مما تقول القائمة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The list says forty jars of the small size, and I count nineteen.",
+				"ar": "القائمة تقول أربعين برطمانًا من الحجم الصغير، وأنا أعدّ تسعة عشر."
+			},
+			{
+				"who": "C",
+				"en": "The list was written on Sunday, before the weekend.",
+				"ar": "كُتبت القائمة الأحد، قبل نهاية الأسبوع."
+			},
+			{
+				"who": "A",
+				"en": "So we sold out twice and nobody wrote it down.",
+				"ar": "إذن نفدت مرتين ولم يكتبها أحد."
+			},
+			{
+				"who": "C",
+				"en": "We sold out on Friday and again on Saturday afternoon.",
+				"ar": "نفدت الجمعة ومرة أخرى السبت بعد الظهر."
+			},
+			{
+				"who": "A",
+				"en": "Then the quantity is not the problem. The writing is.",
+				"ar": "إذن الكمية ليست المشكلة. الكتابة هي المشكلة."
+			},
+			{
+				"who": "C",
+				"en": "The checkout is one till. I cannot count and serve at the same time.",
+				"ar": "الكاشير ماكينة واحدة. لا أستطيع العدّ والخدمة في الوقت نفسه."
+			},
+			{
+				"who": "A",
+				"en": "What did we do with the canned goods?",
+				"ar": "ماذا فعلنا بالمعلّبات؟"
+			},
+			{
+				"who": "C",
+				"en": "Two boxes are still closed, and one is open behind the frozen section.",
+				"ar": "صندوقان ما زالا مغلقين، وواحد مفتوح خلف قسم المجمّدات."
+			},
+			{
+				"who": "A",
+				"en": "Behind the frozen section is where stock goes to be forgotten.",
+				"ar": "خلف قسم المجمّدات هو المكان الذي يُنسى فيه المخزون."
+			},
+			{
+				"who": "C",
+				"en": "The distributor drops off on Tuesdays only, so the gap lasts a week.",
+				"ar": "الموزّع يوصّل الثلاثاء فقط، فالفجوة تستمر أسبوعًا."
+			},
+			{
+				"who": "A",
+				"en": "Then we order on the Tuesday before we need it, not after.",
+				"ar": "إذن نطلب الثلاثاء قبل أن نحتاج، لا بعده."
+			},
+			{
+				"who": "C",
+				"en": "And the rotten boxes? Two from the last delivery.",
+				"ar": "والصناديق الفاسدة؟ اثنان من آخر توصيل."
+			},
+			{
+				"who": "A",
+				"en": "Rotten stock is a loss twice: once when we buy it, once when we throw it.",
+				"ar": "المخزون الفاسد خسارة مرتين: مرة حين نشتريه، ومرة حين نرميه."
+			},
+			{
+				"who": "C",
+				"en": "The producer said the season was short this year.",
+				"ar": "قال المنتِج إن الموسم كان قصيرًا هذا العام."
+			},
+			{
+				"who": "A",
+				"en": "The season is short every year, and every year we buy as if it is long.",
+				"ar": "الموسم قصير كل عام، وكل عام نشتري كأنه طويل."
+			},
+			{
+				"who": "C",
+				"en": "What about the pallets from Bassem?",
+				"ar": "وماذا عن المنصّات من باسم؟"
+			},
+			{
+				"who": "A",
+				"en": "One pallet arrives tomorrow, and it stays in the van until we make room.",
+				"ar": "منصّة واحدة تصل غدًا، وتبقى في الشاحنة حتى نفرغ مكانًا."
+			},
+			{
+				"who": "C",
+				"en": "And the shelf for the jars?",
+				"ar": "ورفّ البرطمانات؟"
+			},
+			{
+				"who": "A",
+				"en": "Move the canned goods down one shelf, and the jars go at eye level.",
+				"ar": "حرّك المعلّبات رفًّا إلى أسفل، والبرطمانات في مستوى النظر."
+			},
+			{
+				"who": "C",
+				"en": "That means moving everything on Saturday morning.",
+				"ar": "هذا يعني تحريك كل شيء صباح السبت."
+			},
+			{
+				"who": "A",
+				"en": "Then we start at six, before the first customer and before the heat.",
+				"ar": "إذن نبدأ السادسة، قبل أول زبون وقبل الحرّ."
+			}
+		]
+	},
+	{
+		"id": "D137",
+		"title_ar": "الخصم",
+		"title_en": "The discount",
+		"scene_ar": "آخر جمعة في الشهر، والخصم الذي كان يفترض أن يجلب الناس جلب غيرهم.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "You wanted a discount on the second jar, and I gave you one.",
+				"ar": "أردت خصمًا على البرطمان الثاني، وقد أعطيتك."
+			},
+			{
+				"who": "A",
+				"en": "You gave me a slash on the price, and the customers took two and asked for three.",
+				"ar": "أعطيتني تخفيضًا كبيرًا على السعر، فأخذ الزبائن اثنين وطلبوا ثلاثة."
+			},
+			{
+				"who": "B",
+				"en": "That is a good problem.",
+				"ar": "هذه مشكلة جيدة."
+			},
+			{
+				"who": "A",
+				"en": "It is not, because the second jar is the one that carries the profit.",
+				"ar": "ليست كذلك، لأن البرطمان الثاني هو الذي يحمل الربح."
+			},
+			{
+				"who": "B",
+				"en": "Then end the offer.",
+				"ar": "إذن أنهِ العرض."
+			},
+			{
+				"who": "A",
+				"en": "I end it tonight, and I lose the people who came for it.",
+				"ar": "أنهيه الليلة، وأخسر من جاءوا من أجله."
+			},
+			{
+				"who": "B",
+				"en": "They will come back when the next discount is on.",
+				"ar": "سيعودون عند الخصم القادم."
+			},
+			{
+				"who": "A",
+				"en": "They will come back for the discount, not for the shop.",
+				"ar": "سيعودون من أجل الخصم، لا من أجل المتجر."
+			},
+			{
+				"who": "B",
+				"en": "A reasonable customer does both.",
+				"ar": "الزبون المعقول يفعل الاثنين."
+			},
+			{
+				"who": "A",
+				"en": "A reasonable customer is the one I want, and he is not the one who buys three jars.",
+				"ar": "الزبون المعقول هو الذي أريده، وليس من يشتري ثلاثة برطمانات."
+			},
+			{
+				"who": "B",
+				"en": "So what do you want from me?",
+				"ar": "إذن ماذا تريد مني؟"
+			},
+			{
+				"who": "A",
+				"en": "I want the discount on the pallet, not on the jar.",
+				"ar": "أريد الخصم على المنصّة، لا على البرطمان."
+			},
+			{
+				"who": "B",
+				"en": "That is a different number, and it is smaller.",
+				"ar": "هذا رقم مختلف، وهو أصغر."
+			},
+			{
+				"who": "A",
+				"en": "It is smaller and it is mine to decide where it goes.",
+				"ar": "إنه أصغر وهو لي لأقرّر أين يذهب."
+			},
+			{
+				"who": "B",
+				"en": "Then take five per cent on two pallets and stop the jar offer.",
+				"ar": "إذن خذ خمسة في المئة على منصّتين وأوقف عرض البرطمان."
+			},
+			{
+				"who": "A",
+				"en": "Five per cent, and the price holds until the season ends.",
+				"ar": "خمسة في المئة، والسعر ثابت حتى ينتهي الموسم."
+			},
+			{
+				"who": "B",
+				"en": "Until the season ends. After that the price recovers or it does not.",
+				"ar": "حتى ينتهي الموسم. بعد ذلك يتعافى السعر أو لا يتعافى."
+			},
+			{
+				"who": "A",
+				"en": "The peak is over anyway. Sales drop off after the tenth.",
+				"ar": "الذروة انتهت على أي حال. تقلّ المبيعات بعد العاشر."
+			},
+			{
+				"who": "B",
+				"en": "Then order the two pallets now, while the price is still low.",
+				"ar": "إذن اطلب المنصّتين الآن، والسعر ما زال منخفضًا."
+			},
+			{
+				"who": "A",
+				"en": "I will order one, and the second when the first sells out.",
+				"ar": "سأطلب واحدة، والثانية حين تنفد الأولى."
+			},
+			{
+				"who": "B",
+				"en": "You are a hard seller, and you know it.",
+				"ar": "أنت بائعة صعبة، وأنت تعرفين ذلك."
+			},
+			{
+				"who": "A",
+				"en": "I am a retailer with one till and no room. That is the whole of it.",
+				"ar": "أنا تاجرة تجزئة بماكينة واحدة وبلا مساحة. هذا كل الأمر."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u14.ts
+var B2U14_AR = {
+	"B2U14-1": "انخفاض",
+	"B2U14-2": "يرتفع بحدّة",
+	"B2U14-3": "ذروة",
+	"B2U14-4": "يتعافى",
+	"B2U14-5": "تخفيض كبير",
+	"B2U14-6": "تنافسي",
+	"B2U14-7": "معقول",
+	"B2U14-8": "مشترٍ",
+	"B2U14-9": "بائع",
+	"B2U14-10": "يتعامل",
+	"B2U14-11": "يشتري",
+	"B2U14-12": "كمية",
+	"B2U14-13": "تضخّم",
+	"B2U14-14": "يستورد",
+	"B2U14-15": "ملصق",
+	"B2U14-16": "عبوة",
+	"B2U14-17": "منصّة تحميل",
+	"B2U14-18": "برطمان",
+	"B2U14-19": "معلّب",
+	"B2U14-20": "مجمّد",
+	"B2U14-21": "كاشير",
+	"B2U14-22": "تاجر تجزئة",
+	"B2U14-23": "موزّع",
+	"B2U14-24": "مصنّع",
+	"B2U14-25": "منتِج",
+	"B2U14-26": "مخبز",
+	"B2U14-27": "جزّار",
+	"B2U14-28": "موسم",
+	"B2U14-29": "محصول",
+	"B2U14-30": "يصدّر",
+	"B2U14-31": "عضوي",
+	"B2U14-32": "ناضج",
+	"B2U14-33": "فاسد",
+	"B2U14-34": "يرتفع",
+	"B2U14-35": "ينفد",
+	"B2U14-36": "يقلّ أو يوصل"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -51058,7 +52076,8 @@ var UNITS = [
 	B2U10,
 	B2U11,
 	B2U12,
-	B2U13
+	B2U13,
+	B2U14
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -51087,7 +52106,8 @@ var AR_FILES = {
 	B2U10: B2U10_AR,
 	B2U11: B2U11_AR,
 	B2U12: B2U12_AR,
-	B2U13: B2U13_AR
+	B2U13: B2U13_AR,
+	B2U14: B2U14_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -51127,7 +52147,8 @@ var D = {
 		B2U10_UNIT,
 		B2U11_UNIT,
 		B2U12_UNIT,
-		B2U13_UNIT
+		B2U13_UNIT,
+		B2U14_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -51160,7 +52181,8 @@ var D = {
 		...B2U10_GRAMMAR,
 		...B2U11_GRAMMAR,
 		...B2U12_GRAMMAR,
-		...B2U13_GRAMMAR
+		...B2U13_GRAMMAR,
+		...B2U14_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -51193,7 +52215,8 @@ var D = {
 		...B2U10_DIALOGUES,
 		...B2U11_DIALOGUES,
 		...B2U12_DIALOGUES,
-		...B2U13_DIALOGUES
+		...B2U13_DIALOGUES,
+		...B2U14_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -51226,7 +52249,8 @@ var D = {
 		...B2U10_PATTERNS,
 		...B2U11_PATTERNS,
 		...B2U12_PATTERNS,
-		...B2U13_PATTERNS
+		...B2U13_PATTERNS,
+		...B2U14_PATTERNS
 	]
 };
 // src/ar.ts
@@ -56099,6 +57123,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"The landlord came at ten and asked for the second month.\""
 		}
+	],
+	D135: [
+		{
+			q: "In Listening 1, by how much is the price of the small jar going up?",
+			options: [
+				"As much as four pounds a jar.",
+				"Two pounds a jar.",
+				"A quarter of the pallet.",
+				"Ten per cent on two pallets."
+			],
+			answer: 0,
+			why: "\"As much as four pounds a jar, and I am sorry to say it on the phone.\""
+		},
+		{
+			q: "What does Bassem offer to keep the old price?",
+			options: [
+				"Two pallets, and only two.",
+				"One pallet and a half.",
+				"Three pallets at today's price.",
+				"A discount on the small jar."
+			],
+			answer: 0,
+			why: "\"I can hold the old price on two pallets, and only on two.\""
+		},
+		{
+			q: "What does Hala agree to buy?",
+			options: [
+				"One pallet at today's price, stored for two months.",
+				"Two pallets delivered in March.",
+				"Three pallets at the old price.",
+				"Half a pallet every Tuesday."
+			],
+			answer: 0,
+			why: "\"One pallet, two months, today's price.\""
+		}
+	],
+	D136: [
+		{
+			q: "In Listening 2, how many small jars does Hala count against the list?",
+			options: [
+				"Nineteen, against forty.",
+				"Forty, against nineteen.",
+				"Twelve, against twenty.",
+				"Two boxes."
+			],
+			answer: 0,
+			why: "\"The list says forty jars of the small size, and I count nineteen.\""
+		},
+		{
+			q: "What does Hala say the real problem is?",
+			options: [
+				"The writing down, not the quantity.",
+				"The distributor's delivery day.",
+				"The price of the canned goods.",
+				"The size of the back room."
+			],
+			answer: 0,
+			why: "\"Then the quantity is not the problem. The writing is.\""
+		},
+		{
+			q: "What does Hala decide about the jars' shelf?",
+			options: [
+				"Move the canned goods down one shelf and put the jars at eye level.",
+				"Move the jars behind the frozen section.",
+				"Keep everything where it is.",
+				"Order a second shelf from Bassem."
+			],
+			answer: 0,
+			why: "\"Move the canned goods down one shelf, and the jars go at eye level.\""
+		}
+	],
+	D137: [
+		{
+			q: "In Listening 3, where does Hala want the discount instead?",
+			options: [
+				"On the pallet, not on the jar.",
+				"On the frozen section.",
+				"On the transport.",
+				"On the second jar."
+			],
+			answer: 0,
+			why: "\"I want the discount on the pallet, not on the jar.\""
+		},
+		{
+			q: "What does Bassem offer instead?",
+			options: [
+				"Five per cent on two pallets.",
+				"Ten per cent on the second jar.",
+				"A free pallet in March.",
+				"A lower transport price."
+			],
+			answer: 0,
+			why: "\"Then take five per cent on two pallets and stop the jar offer.\""
+		},
+		{
+			q: "Why does Hala order only one pallet?",
+			options: [
+				"She will order the second when the first sells out.",
+				"She has no room for two.",
+				"The price is too high.",
+				"Bassem refused to send two."
+			],
+			answer: 0,
+			why: "\"I will order one, and the second when the first sells out.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -56553,6 +57682,18 @@ var LISTEN_ROLES = {
 		a: "صامي",
 		b: "نور"
 	},
+	D135: {
+		a: "هالة",
+		b: "باسم"
+	},
+	D136: {
+		a: "هالة",
+		c: "نور"
+	},
+	D137: {
+		a: "هالة",
+		b: "باسم"
+	},
 	D123: {
 		a: "سلمى",
 		b: "يوسف"
@@ -56693,6 +57834,9 @@ var DLG_AUDIO = {
 	D132: "/assets/D132-3zvK8vBj.mp3",
 	D133: "/assets/D133-e8cK6xml.mp3",
 	D134: "/assets/D134-Bikvm54m.mp3",
+	D135: "/assets/D135-BtGGV4w3.mp3",
+	D136: "/assets/D136-bGLtSrKc.mp3",
+	D137: "/assets/D137-CYMwtFYb.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
 	D124: "/assets/D124-CKgzDM4i.mp3",
 	D125: "/assets/D125-BF7l3EUB.mp3",
@@ -59248,6 +60392,181 @@ var B2U13_EXAM = [
 		"audioId": "D134"
 	}
 ];
+// src/data/b2u14exam.ts
+var B2U14_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ was small in the price and large in the quantity sold.",
+		"options": [
+			"peak",
+			"decrease",
+			"sticker",
+			"season"
+		],
+		"answer": 1,
+		"why": "Decrease is a fall in an amount; the price fell and the quantity sold rose."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Fuel costs ___ every winter, and the bread follows a week later.",
+		"options": [
+			"soar",
+			"recover",
+			"deal",
+			"purchase"
+		],
+		"answer": 0,
+		"why": "Soar means rise very fast to a high level."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Our price is ___, but our opening hours are not.",
+		"options": [
+			"rotten",
+			"canned",
+			"competitive",
+			"ripe"
+		],
+		"answer": 2,
+		"why": "Competitive means as good as or better than the others on price."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ said thirty, and the till said twenty-four.",
+		"options": [
+			"crop",
+			"pallet",
+			"sticker",
+			"jar"
+		],
+		"answer": 2,
+		"why": "A sticker is the small label that carries the price."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ delivers on Tuesdays, and only on Tuesdays.",
+		"options": [
+			"distributor",
+			"bakery",
+			"butcher",
+			"producer"
+		],
+		"answer": 0,
+		"why": "The distributor moves goods from maker to shops."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ was good and the price was bad, which is the usual pair.",
+		"options": [
+			"crop",
+			"checkout",
+			"package",
+			"import"
+		],
+		"answer": 0,
+		"why": "The crop is what one season grows."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses as much as to mark a surprisingly high amount?",
+		"options": [
+			"The price went up as much as forty pounds in one week.",
+			"The price went up as many as forty pounds in one week.",
+			"The price went up as much forty pounds in one week.",
+			"The price went up so much as forty pounds in one week."
+		],
+		"answer": 0,
+		"why": "Money is uncountable, so the form is as much as."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“As many as three pallets arrived on the same day.” What does this tell you?",
+		"options": [
+			"Three pallets is the usual number.",
+			"Three pallets is more than expected.",
+			"The pallets arrived late.",
+			"Only one pallet arrived."
+		],
+		"answer": 1,
+		"why": "As many as marks the number as surprisingly high."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "The price of the small jar fell in the last week of the season. What do you say?",
+		"options": [
+			"The price came down in the last week of the season.",
+			"We came down the price in the last week of the season.",
+			"The price was come down in the last week of the season.",
+			"We came the price down in the last week of the season."
+		],
+		"answer": 0,
+		"why": "Come down takes no object: the price comes down."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **bring down** correctly?",
+		"options": [
+			"The price brought down last month.",
+			"Nothing brings inflation down faster than a good season.",
+			"Nothing brings down inflation fast than a good season.",
+			"The inflation brought down by the good season."
+		],
+		"answer": 1,
+		"why": "Nothing brings inflation down faster than a good season: bring down takes an object."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what does Bassem offer to keep the old price?",
+		"options": [
+			"Two pallets, and only two.",
+			"One pallet and a half, delivered in March.",
+			"Three pallets at today's price.",
+			"A discount on the small jar."
+		],
+		"answer": 0,
+		"why": "\"I can hold the old price on two pallets, and only on two.\"",
+		"audioId": "D135"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does Hala say is the real problem with the stock?",
+		"options": [
+			"The quantity on the shelf.",
+			"The distributor's delivery day.",
+			"The writing down, not the quantity.",
+			"The price of the canned goods."
+		],
+		"answer": 2,
+		"why": "\"Then the quantity is not the problem. The writing is.\"",
+		"audioId": "D136"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, where does Hala want the discount instead?",
+		"options": [
+			"On the second jar.",
+			"On the pallet.",
+			"On the frozen section.",
+			"On the transport."
+		],
+		"answer": 1,
+		"why": "\"I want the discount on the pallet, not on the jar.\"",
+		"audioId": "D137"
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -59288,7 +60607,8 @@ var UNIT_DIALOGUE = {
 	B2U10: "D123",
 	B2U11: "D126",
 	B2U12: "D129",
-	B2U13: "D132"
+	B2U13: "D132",
+	B2U14: "D135"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -59502,6 +60822,11 @@ var UNIT_TEXTS = {
 		"D132",
 		"D133",
 		"D134"
+	],
+	B2U14: [
+		"D135",
+		"D136",
+		"D137"
 	]
 };
 // src/UnitExam.tsx
@@ -59541,6 +60866,15 @@ function pickWordItems(pool, metWords, askedIds, need) {
 	return out;
 }
 function buildItems(unitId) {
+	if (unitId === "B2U14") return B2U14_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
 	if (unitId === "B2U13") return B2U13_EXAM.map((item) => {
 		const options = shuffle(item.options);
 		return {

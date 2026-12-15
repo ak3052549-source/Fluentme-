@@ -191,7 +191,8 @@ def en_forms(word):
 # example shows the card's word; "ran up" shows run up, and rewriting the card to
 # suit this test would be the tail wagging the dog.
 IRREGULAR = {'run': ['ran'], 'run up': ['ran up'], 'set aside': ['set aside'],
-             'owe': ['owed'], 'repay': ['repaid'], 'pay': ['paid']}
+             'owe': ['owed'], 'repay': ['repaid'], 'pay': ['paid'],
+             'go': ['went'], 'sell': ['sold']}
 
 
 def shows_en(sentence, word):

@@ -181,7 +181,7 @@ _The last Friday of the month, and the discount that was meant to bring people i
 18. Hala: The peak is over anyway. Sales drop off after the tenth. | الذروة انتهت على أي حال. تقلّ المبيعات بعد العاشر.
 19. Bassem: Then order the two pallets now, while the price is still low. | إذن اطلب المنصّتين الآن، والسعر ما زال منخفضًا.
 20. Hala: I will order one, and the second when the first sells out. | سأطلب واحدة، والثانية حين تنفد الأولى.
-21. Bassem: You are a hard seller, Hala. | أنت بائعة صعبة يا هالة.
+21. Bassem: You are a hard seller, and you know it. | أنت بائعة صعبة، وأنت تعرفين ذلك.
 22. Hala: I am a retailer with one till and no room. That is the whole of it. | أنا تاجرة تجزئة بماكينة واحدة وبلا مساحة. هذا كل الأمر.
 
 ### Unit exam | 13 items

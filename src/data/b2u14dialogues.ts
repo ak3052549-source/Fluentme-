@@ -333,8 +333,8 @@ export const B2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "You are a hard seller, Hala.",
-                "ar": "أنت بائعة صعبة يا هالة."
+                "en": "You are a hard seller, and you know it.",
+                "ar": "أنت بائعة صعبة، وأنت تعرفين ذلك."
             },
             {
                 "who": "A",

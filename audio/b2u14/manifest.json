@@ -1,0 +1,700 @@
+{
+    "unit": "B2U14",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U14-1-natural.mp3",
+            "text": "decrease",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈiːkɹiːs"
+        },
+        {
+            "file": "public/wordaudio/B2U14-1-slow.mp3",
+            "text": "decrease",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈiːkɹiːs"
+        },
+        {
+            "file": "public/wordaudio/B2U14-2-natural.mp3",
+            "text": "soar",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-2-slow.mp3",
+            "text": "soar",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-3-natural.mp3",
+            "text": "peak",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈiːk"
+        },
+        {
+            "file": "public/wordaudio/B2U14-3-slow.mp3",
+            "text": "peak",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈiːk"
+        },
+        {
+            "file": "public/wordaudio/B2U14-4-natural.mp3",
+            "text": "recover",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻkˈʌvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-4-slow.mp3",
+            "text": "recover",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻkˈʌvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-5-natural.mp3",
+            "text": "slash",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "slˈæʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-5-slow.mp3",
+            "text": "slash",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "slˈæʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-6-natural.mp3",
+            "text": "competitive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmpˈɛɾᵻtˌɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U14-6-slow.mp3",
+            "text": "competitive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmpˈɛɾᵻtˌɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U14-7-natural.mp3",
+            "text": "reasonable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈiːzənəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U14-7-slow.mp3",
+            "text": "reasonable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈiːzənəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U14-8-natural.mp3",
+            "text": "buyer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-8-slow.mp3",
+            "text": "buyer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-9-natural.mp3",
+            "text": "seller",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛlɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-9-slow.mp3",
+            "text": "seller",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛlɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-10-natural.mp3",
+            "text": "deal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈiːl"
+        },
+        {
+            "file": "public/wordaudio/B2U14-10-slow.mp3",
+            "text": "deal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈiːl"
+        },
+        {
+            "file": "public/wordaudio/B2U14-11-natural.mp3",
+            "text": "purchase",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɜːtʃɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U14-11-slow.mp3",
+            "text": "purchase",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɜːtʃɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U14-12-natural.mp3",
+            "text": "quantity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˈɔntᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U14-12-slow.mp3",
+            "text": "quantity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˈɔntᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U14-13-natural.mp3",
+            "text": "inflation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnflˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U14-13-slow.mp3",
+            "text": "inflation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnflˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U14-14-natural.mp3",
+            "text": "import",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmpˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/B2U14-14-slow.mp3",
+            "text": "import",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmpˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/B2U14-15-natural.mp3",
+            "text": "sticker",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɪkɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-15-slow.mp3",
+            "text": "sticker",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɪkɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-16-natural.mp3",
+            "text": "package",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈækɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-16-slow.mp3",
+            "text": "package",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈækɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-17-natural.mp3",
+            "text": "pallet",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈælɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U14-17-slow.mp3",
+            "text": "pallet",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈælɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U14-18-natural.mp3",
+            "text": "jar",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈɑːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-18-slow.mp3",
+            "text": "jar",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈɑːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-19-natural.mp3",
+            "text": "canned",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈænd"
+        },
+        {
+            "file": "public/wordaudio/B2U14-19-slow.mp3",
+            "text": "canned",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈænd"
+        },
+        {
+            "file": "public/wordaudio/B2U14-20-natural.mp3",
+            "text": "frozen",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹˈoʊzən"
+        },
+        {
+            "file": "public/wordaudio/B2U14-20-slow.mp3",
+            "text": "frozen",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹˈoʊzən"
+        },
+        {
+            "file": "public/wordaudio/B2U14-21-natural.mp3",
+            "text": "checkout",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈɛkaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U14-21-slow.mp3",
+            "text": "checkout",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈɛkaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U14-22-natural.mp3",
+            "text": "retailer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈiːteɪlɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-22-slow.mp3",
+            "text": "retailer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈiːteɪlɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-23-natural.mp3",
+            "text": "distributor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪstɹˈɪbjuːɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-23-slow.mp3",
+            "text": "distributor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪstɹˈɪbjuːɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-24-natural.mp3",
+            "text": "manufacturer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˌænjuːfˈæktʃɚɹɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-24-slow.mp3",
+            "text": "manufacturer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˌænjuːfˈæktʃɚɹɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-25-natural.mp3",
+            "text": "producer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹədˈuːsɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-25-slow.mp3",
+            "text": "producer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹədˈuːsɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-26-natural.mp3",
+            "text": "bakery",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈeɪkɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U14-26-slow.mp3",
+            "text": "bakery",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈeɪkɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U14-27-natural.mp3",
+            "text": "butcher",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈʊtʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-27-slow.mp3",
+            "text": "butcher",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈʊtʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U14-28-natural.mp3",
+            "text": "season",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈiːzən"
+        },
+        {
+            "file": "public/wordaudio/B2U14-28-slow.mp3",
+            "text": "season",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈiːzən"
+        },
+        {
+            "file": "public/wordaudio/B2U14-29-natural.mp3",
+            "text": "crop",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈɑːp"
+        },
+        {
+            "file": "public/wordaudio/B2U14-29-slow.mp3",
+            "text": "crop",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈɑːp"
+        },
+        {
+            "file": "public/wordaudio/B2U14-30-natural.mp3",
+            "text": "export",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛkspˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/B2U14-30-slow.mp3",
+            "text": "export",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛkspˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/B2U14-31-natural.mp3",
+            "text": "organic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɔːɹɡˈænɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U14-31-slow.mp3",
+            "text": "organic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɔːɹɡˈænɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U14-32-natural.mp3",
+            "text": "ripe",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈaɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U14-32-slow.mp3",
+            "text": "ripe",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈaɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U14-33-natural.mp3",
+            "text": "rotten",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɑːʔn"
+        },
+        {
+            "file": "public/wordaudio/B2U14-33-slow.mp3",
+            "text": "rotten",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɑːʔn"
+        },
+        {
+            "file": "public/wordaudio/B2U14-34-natural.mp3",
+            "text": "go up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˌoʊ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U14-34-slow.mp3",
+            "text": "go up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˌoʊ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U14-35-natural.mp3",
+            "text": "sell out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛl ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U14-35-slow.mp3",
+            "text": "sell out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛl ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U14-36-natural.mp3",
+            "text": "drop off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɹˈɑːp ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/B2U14-36-slow.mp3",
+            "text": "drop off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɹˈɑːp ˈɔf"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U14S-1-sentence.mp3",
+            "text": "The decrease was small in the price and large in the quantity sold",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-2-sentence.mp3",
+            "text": "Fuel costs soar every winter, and the bread follows a week later",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-3-sentence.mp3",
+            "text": "The peak was in the last week of Ramadan, not in the summer",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-4-sentence.mp3",
+            "text": "Prices recovered slowly after the shipment arrived",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-5-sentence.mp3",
+            "text": "The slash on the second item brought people in for one day only",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-6-sentence.mp3",
+            "text": "Our price is competitive, but our opening hours are not",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-7-sentence.mp3",
+            "text": "Forty pounds for two kilos is reasonable for this season",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-8-sentence.mp3",
+            "text": "The buyer asked for a discount before he asked what was in the box",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-9-sentence.mp3",
+            "text": "The seller pays for transport, and that is written in the deal",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-10-sentence.mp3",
+            "text": "We deal with two farms and one importer, and never with three at once",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-11-sentence.mp3",
+            "text": "We purchase in bulk in September and sell small until March",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-12-sentence.mp3",
+            "text": "The quantity on the shelf decides the price more than the cost does",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-13-sentence.mp3",
+            "text": "Inflation here is felt in bread and transport before it is announced",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-14-sentence.mp3",
+            "text": "We import the coffee and buy everything else from the same street",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-15-sentence.mp3",
+            "text": "The sticker said thirty, and the till said twenty-four",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-16-sentence.mp3",
+            "text": "The package is small, and half of its price is the wrapping",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-17-sentence.mp3",
+            "text": "One pallet holds forty boxes, and the lorry takes twelve pallets",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-18-sentence.mp3",
+            "text": "The jars sell better in winter, when people cook at home",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-19-sentence.mp3",
+            "text": "Canned goods last two years, and that is why we keep them at the back",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-20-sentence.mp3",
+            "text": "The frozen section needs a second meter, and the landlord will not pay for it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-21-sentence.mp3",
+            "text": "The checkout is one till, so the queue reaches the door on Fridays",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-22-sentence.mp3",
+            "text": "The retailer takes thirty per cent and does none of the transport",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-23-sentence.mp3",
+            "text": "The distributor delivers on Tuesdays, and only on Tuesdays",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-24-sentence.mp3",
+            "text": "The manufacturer changed the jar, and the shelf no longer fits it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-25-sentence.mp3",
+            "text": "The producer sells to us at the gate, with no distributor between",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-26-sentence.mp3",
+            "text": "The bakery raises its price every time the flour does",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-27-sentence.mp3",
+            "text": "The butcher gives the same price to the restaurant and to the family",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-28-sentence.mp3",
+            "text": "The season for this fruit is three weeks, and the price falls in the last of them",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-29-sentence.mp3",
+            "text": "The crop was good and the price was bad, which is the usual pair",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-30-sentence.mp3",
+            "text": "They export the best boxes and keep the rest for the local market",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-31-sentence.mp3",
+            "text": "Organic vegetables cost twice as much and last half as long",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-32-sentence.mp3",
+            "text": "Buy it ripe on Friday and it will not last to Monday",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-33-sentence.mp3",
+            "text": "Two boxes were rotten, and the discount did not cover them",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-34-sentence.mp3",
+            "text": "The price went up twice in one month, and nobody explained why",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-35-sentence.mp3",
+            "text": "We sold out of the small jars by noon on Saturday",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U14S-36-sentence.mp3",
+            "text": "Sales drop off after the tenth of the month, and the lorry drops off on Tuesdays",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
