@@ -39197,6 +39197,982 @@ var B2U29_AR = {
 	"B2U29-34": "يتجاوز الأمر بسلام",
 	"B2U29-35": "يمرّ بتجربة صعبة"
 };
+// src/data/b2u30.ts
+var B2U30 = [
+	{
+		"id": "B2U30-1",
+		"unit": "B2U30",
+		"en": "debate",
+		"pos": "اسم",
+		"sense": "the evening when two sides say it out loud",
+		"ex_en": "The debate lasted two hours and the vote took four minutes",
+		"ex_ar": "استمرت المناظرة ساعتين وأخذ التصويت أربع دقائق.",
+		"section": "B2U30S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-2",
+		"unit": "B2U30",
+		"en": "mayor",
+		"pos": "اسم",
+		"sense": "the person the city elected to run it",
+		"ex_en": "The mayor came late and left before the questions",
+		"ex_ar": "جاء العمدة متأخرًا وخرج قبل الأسئلة.",
+		"section": "B2U30S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-3",
+		"unit": "B2U30",
+		"en": "propose",
+		"pos": "فعل",
+		"sense": "to put a plan in front of the room",
+		"ex_en": "They propose to close the road on Sundays, and to open it again in September",
+		"ex_ar": "يقترحون إغلاق الطريق أيام الأحد، وفتحه مرة أخرى في سبتمبر.",
+		"section": "B2U30S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-4",
+		"unit": "B2U30",
+		"en": "scheme",
+		"pos": "اسم",
+		"sense": "the plan with money and dates attached",
+		"ex_en": "The scheme has a budget, a deadline and no address",
+		"ex_ar": "للمشروع ميزانية وموعد نهائي وبلا عنوان.",
+		"section": "B2U30S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-5",
+		"unit": "B2U30",
+		"en": "planning",
+		"pos": "اسم",
+		"sense": "the office that decides what may be built where",
+		"ex_en": "Planning refused the building and approved the car park beside it",
+		"ex_ar": "رفض التخطيط العمراني المبنى ووافق على الموقف الذي بجانبه.",
+		"section": "B2U30S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-6",
+		"unit": "B2U30",
+		"en": "construction",
+		"pos": "اسم",
+		"sense": "the building itself, and the noise it makes",
+		"ex_en": "The construction starts in March and the noise starts in February",
+		"ex_ar": "تبدأ أعمال البناء في مارس ويبدأ الضجيج في فبراير.",
+		"section": "B2U30S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-7",
+		"unit": "B2U30",
+		"en": "consensus",
+		"pos": "اسم",
+		"sense": "the position everyone can live with, not the one they wanted",
+		"ex_en": "The consensus was a smaller building, which nobody had proposed",
+		"ex_ar": "كان التوافق على مبنى أصغر، ولم يكن أحد قد اقترحه.",
+		"section": "B2U30S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-8",
+		"unit": "B2U30",
+		"en": "ballot",
+		"pos": "اسم",
+		"sense": "the paper, and the box it goes into",
+		"ex_en": "The ballot has one question and two boxes, and the second box is smaller",
+		"ex_ar": "ورقة الاقتراع فيها سؤال واحد وصندوقان، والصندوق الثاني أصغر.",
+		"section": "B2U30S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-9",
+		"unit": "B2U30",
+		"en": "vote",
+		"pos": "اسم",
+		"sense": "the mark you put on the paper",
+		"ex_en": "My vote went to the plan I did not like, because the other one was worse",
+		"ex_ar": "ذهب تصويتي إلى الخطة التي لم تعجبني، لأن الأخرى كانت أسوأ.",
+		"section": "B2U30S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-10",
+		"unit": "B2U30",
+		"en": "voter",
+		"pos": "اسم",
+		"sense": "the person the mark belongs to",
+		"ex_en": "The voter who came at nine had read the whole document",
+		"ex_ar": "الناخب الذي جاء التاسعة كان قد قرأ الوثيقة كلها.",
+		"section": "B2U30S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-11",
+		"unit": "B2U30",
+		"en": "election",
+		"pos": "اسم",
+		"sense": "the day the marks are counted",
+		"ex_en": "The election is in May and the promises started in January",
+		"ex_ar": "الانتخابات في مايو والوعود بدأت في يناير.",
+		"section": "B2U30S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-12",
+		"unit": "B2U30",
+		"en": "candidate",
+		"pos": "اسم",
+		"sense": "the person standing to be chosen",
+		"ex_en": "One candidate answered the question and the other answered a different one",
+		"ex_ar": "أجاب مرشح عن السؤال وأجاب الآخر عن سؤال آخر.",
+		"section": "B2U30S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-13",
+		"unit": "B2U30",
+		"en": "majority",
+		"pos": "اسم",
+		"sense": "more than half, and the power that comes with it",
+		"ex_en": "The majority was four votes, and it will be four votes the other way next year",
+		"ex_ar": "كانت الأغلبية أربعة أصوات، وستكون أربعة في الاتجاه الآخر العام القادم.",
+		"section": "B2U30S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-14",
+		"unit": "B2U30",
+		"en": "minority",
+		"pos": "اسم",
+		"sense": "less than half, and the obligation to be heard",
+		"ex_en": "The minority asked for the minutes, and the minutes were late",
+		"ex_ar": "طلبت الأقلية المحضر، وتأخّر المحضر.",
+		"section": "B2U30S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-15",
+		"unit": "B2U30",
+		"en": "motion",
+		"pos": "اسم",
+		"sense": "the sentence the room is asked to agree",
+		"ex_en": "The motion is one sentence, and the argument about it took three meetings",
+		"ex_ar": "الاقتراح جملة واحدة، والجدل حوله أخذ ثلاثة اجتماعات.",
+		"section": "B2U30S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-16",
+		"unit": "B2U30",
+		"en": "approve",
+		"pos": "فعل",
+		"sense": "to say yes to it formally",
+		"ex_en": "The council approved the money and forgot the timetable",
+		"ex_ar": "وافق المجلس على المال ونسي الجدول الزمني.",
+		"section": "B2U30S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-17",
+		"unit": "B2U30",
+		"en": "oppose",
+		"pos": "فعل",
+		"sense": "to say no to it, in public",
+		"ex_en": "Three shopkeepers oppose the scheme and one of them wrote the letter",
+		"ex_ar": "يعارض ثلاثة من أصحاب المتاجر المشروع، وأحدهم كتب الرسالة.",
+		"section": "B2U30S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-18",
+		"unit": "B2U30",
+		"en": "opposition",
+		"pos": "اسم",
+		"sense": "the side that says no, and keeps saying it",
+		"ex_en": "The opposition is not against the plan; it is against the date",
+		"ex_ar": "المعارضة ليست ضد الخطة؛ إنها ضد التاريخ.",
+		"section": "B2U30S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-19",
+		"unit": "B2U30",
+		"en": "objection",
+		"pos": "اسم",
+		"sense": "the specific reason a person says no",
+		"ex_en": "The objection was about the trees, and the answer was about the parking",
+		"ex_ar": "كان الاعتراض على الأشجار، وكان الجواب عن الوقوف.",
+		"section": "B2U30S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-20",
+		"unit": "B2U30",
+		"en": "protest",
+		"pos": "اسم",
+		"sense": "the no that arrives with people and signs",
+		"ex_en": "The protest was smaller than the meeting and louder than the vote",
+		"ex_ar": "كان الاحتجاج أصغر من الاجتماع وأعلى من التصويت.",
+		"section": "B2U30S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-21",
+		"unit": "B2U30",
+		"en": "district",
+		"pos": "اسم",
+		"sense": "one part of the city with its own office",
+		"ex_en": "Each district gets one project and the same amount of money",
+		"ex_ar": "كل حي إداري يحصل على مشروع واحد والمبلغ نفسه.",
+		"section": "B2U30S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-22",
+		"unit": "B2U30",
+		"en": "rate",
+		"pos": "اسم",
+		"sense": "the money a household pays the city each year",
+		"ex_en": "The rate went up by three per cent and the bins went out every other week",
+		"ex_ar": "ارتفعت الضريبة المحلية ثلاثة بالمئة وصار جمع القمامة كل أسبوعين.",
+		"section": "B2U30S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-23",
+		"unit": "B2U30",
+		"en": "litter",
+		"pos": "اسم",
+		"sense": "what people drop, and what the city pays to lift",
+		"ex_en": "The litter is the only item on the agenda that everyone agrees about",
+		"ex_ar": "النفايات المرمية هي البند الوحيد في جدول الأعمال الذي يتفق عليه الجميع.",
+		"section": "B2U30S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-24",
+		"unit": "B2U30",
+		"en": "rubbish",
+		"pos": "اسم",
+		"sense": "the same thing, in the bin and in the argument",
+		"ex_en": "The rubbish collection is the service people notice first and praise last",
+		"ex_ar": "جمع القمامة هو الخدمة التي يلاحظها الناس أولًا ويمدحونها أخيرًا.",
+		"section": "B2U30S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-25",
+		"unit": "B2U30",
+		"en": "facility",
+		"pos": "اسم",
+		"sense": "the building or the service the city provides",
+		"ex_en": "The new facility is a pool with a roof and a queue",
+		"ex_ar": "المرفق الجديد مسبح له سقف وطابور.",
+		"section": "B2U30S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-26",
+		"unit": "B2U30",
+		"en": "playground",
+		"pos": "اسم",
+		"sense": "the fenced ground with the swings",
+		"ex_en": "The playground was built with the money for the library, and both are half finished",
+		"ex_ar": "بُني ملعب الأطفال بمال المكتبة، وكلاهما نصف منتهٍ.",
+		"section": "B2U30S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-27",
+		"unit": "B2U30",
+		"en": "whereas",
+		"pos": "أداة ربط",
+		"sense": "the word that puts two positions side by side",
+		"ex_en": "One side wants a car park, whereas the other wants the trees kept",
+		"ex_ar": "يريد أحد الجانبين موقف سيارات، بينما يريد الآخر الحفاظ على الأشجار.",
+		"section": "B2U30S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-28",
+		"unit": "B2U30",
+		"en": "rally",
+		"pos": "اسم",
+		"sense": "the meeting with the loudest microphones",
+		"ex_en": "The rally filled the square and the meeting filled one room",
+		"ex_ar": "ملأ التجمّع الانتخابي الساحة، وملأ الاجتماع غرفة واحدة.",
+		"section": "B2U30S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-29",
+		"unit": "B2U30",
+		"en": "lobby",
+		"pos": "اسم",
+		"sense": "the group that waits for the councillors outside the room",
+		"ex_en": "The lobby for the market met the mayor before the debate, and the debate changed",
+		"ex_ar": "التقت جماعة ضغط السوق بالعمدة قبل المناظرة، فتغيّرت المناظرة.",
+		"section": "B2U30S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-30",
+		"unit": "B2U30",
+		"en": "public",
+		"pos": "صفة",
+		"sense": "open to everyone, and paid for by everyone",
+		"ex_en": "The public meeting is public until somebody asks about the budget",
+		"ex_ar": "الاجتماع العام عام حتى يسأل أحدهم عن الميزانية.",
+		"section": "B2U30S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-31",
+		"unit": "B2U30",
+		"en": "shopkeeper",
+		"pos": "اسم",
+		"sense": "the person behind the counter on the high street",
+		"ex_en": "The shopkeeper wants the road open and the pavement wider, which is not possible",
+		"ex_ar": "يريد صاحب المتجر الطريق مفتوحًا والرصيف أوسع، وهذا غير ممكن.",
+		"section": "B2U30S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-32",
+		"unit": "B2U30",
+		"en": "speaker",
+		"pos": "اسم",
+		"sense": "the person with the floor and the two minutes",
+		"ex_en": "Each speaker gets two minutes and the second minute is the honest one",
+		"ex_ar": "كل متحدث يأخذ دقيقتين، والدقيقة الثانية هي الصادقة.",
+		"section": "B2U30S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-33",
+		"unit": "B2U30",
+		"en": "speak out",
+		"pos": "فعل مركب",
+		"sense": "to say it publicly, when silence would be easier",
+		"ex_en": "She spoke out at the meeting and lost two customers the same week",
+		"ex_ar": "جاهرت بالقول في الاجتماع وخسرت عميلين في الأسبوع نفسه.",
+		"section": "B2U30S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-34",
+		"unit": "B2U30",
+		"en": "turn up",
+		"pos": "فعل مركب",
+		"sense": "to come, without being sure anyone will",
+		"ex_en": "Forty people said they would come and nine turned up",
+		"ex_ar": "قال أربعون إنهم سيأتون وحضر تسعة.",
+		"section": "B2U30S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U30-35",
+		"unit": "B2U30",
+		"en": "work out",
+		"pos": "فعل مركب",
+		"sense": "to end in a particular way, after the arguing",
+		"ex_en": "The plan worked out cheaper than the car park, which is why it passed",
+		"ex_ar": "انتهت الخطة أرخص من الموقف، ولهذا مرّت.",
+		"section": "B2U30S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U30_PATTERNS = [{
+	"id": "B2U30-P1",
+	"unit": "B2U30",
+	"frame": "vote in",
+	"title_ar": "ينتخب شخصًا للمنصب",
+	"en": "The city voted in a mayor who had never held office.",
+	"ar": "انتخبت المدينة عمدة لم يتولَّ منصبًا من قبل.",
+	"when_ar": "نستخدم vote in + الشخص أو الحزب الذي يُنتخب للمنصب، لا للورقة ولا للتصويت نفسه. والفعل قابل للفصل: voted her in.",
+	"examples": [
+		{
+			"en": "The city voted in a mayor who had never held office.",
+			"ok": true
+		},
+		{
+			"en": "They voted her in by four votes.",
+			"ok": true
+		},
+		{
+			"en": "The council was voted in on a promise about the bins.",
+			"ok": true
+		},
+		{
+			"en": "The city voted in for a mayor.",
+			"ok": false,
+			"why_ar": "vote in تأخذ الشخص مباشرة: voted in a mayor"
+		},
+		{
+			"en": "They voted in her by four votes.",
+			"ok": false,
+			"why_ar": "مع الضمير يوضع بين الفعل والحرف: voted her in"
+		}
+	]
+}];
+var B2U30_UNIT = {
+	"id": "B2U30",
+	"level": "B2",
+	"title_ar": "المشاركة في اجتماع عام",
+	"title_en": "Compare civic proposals",
+	"goal_ar": "تشارك في اجتماع عام: تقول ما يريده كل جانب، وكم يكلّف، وأيّ الاقتراحين تصوّت له ولماذا.",
+	"vocab_ids": [
+		"B2U30-1",
+		"B2U30-2",
+		"B2U30-3",
+		"B2U30-4",
+		"B2U30-5",
+		"B2U30-6",
+		"B2U30-7",
+		"B2U30-8",
+		"B2U30-9",
+		"B2U30-10",
+		"B2U30-11",
+		"B2U30-12",
+		"B2U30-13",
+		"B2U30-14",
+		"B2U30-15",
+		"B2U30-16",
+		"B2U30-17",
+		"B2U30-18",
+		"B2U30-19",
+		"B2U30-20",
+		"B2U30-21",
+		"B2U30-22",
+		"B2U30-23",
+		"B2U30-24",
+		"B2U30-25",
+		"B2U30-26",
+		"B2U30-27",
+		"B2U30-28",
+		"B2U30-29",
+		"B2U30-30",
+		"B2U30-31",
+		"B2U30-32",
+		"B2U30-33",
+		"B2U30-34",
+		"B2U30-35"
+	],
+	"sections": [
+		{
+			"id": "B2U30S1",
+			"title_ar": "المنتدى",
+			"vocab_ids": [
+				"B2U30-1",
+				"B2U30-2",
+				"B2U30-3",
+				"B2U30-4",
+				"B2U30-5",
+				"B2U30-6",
+				"B2U30-7"
+			]
+		},
+		{
+			"id": "B2U30S2",
+			"title_ar": "الاقتراع",
+			"vocab_ids": [
+				"B2U30-8",
+				"B2U30-9",
+				"B2U30-10",
+				"B2U30-11",
+				"B2U30-12",
+				"B2U30-13",
+				"B2U30-14"
+			]
+		},
+		{
+			"id": "B2U30S3",
+			"title_ar": "الاقتراح",
+			"vocab_ids": [
+				"B2U30-15",
+				"B2U30-16",
+				"B2U30-17",
+				"B2U30-18",
+				"B2U30-19",
+				"B2U30-20",
+				"B2U30-21"
+			]
+		},
+		{
+			"id": "B2U30S4",
+			"title_ar": "المدينة",
+			"vocab_ids": [
+				"B2U30-22",
+				"B2U30-23",
+				"B2U30-24",
+				"B2U30-25",
+				"B2U30-26",
+				"B2U30-27"
+			]
+		},
+		{
+			"id": "B2U30S5",
+			"title_ar": "الأصوات",
+			"vocab_ids": [
+				"B2U30-28",
+				"B2U30-29",
+				"B2U30-30",
+				"B2U30-31",
+				"B2U30-32",
+				"B2U30-33",
+				"B2U30-34",
+				"B2U30-35"
+			]
+		}
+	]
+};
+// src/data/b2u30grammar.ts
+var B2U30_GRAMMAR = [{
+	"id": "B2G30",
+	"unit": "B2U30",
+	"level": "B2",
+	"order": 127,
+	"guide_before_practice": true,
+	"title_ar": "whereas + جملة",
+	"title_en": "whereas + clause",
+	"rule_ar": "نستخدم whereas لربط موقفين متضادين في جملة واحدة: One side wants X, whereas the other wants Y. وهي أداة ربط لا ظرف، فلا تبدأ جملة وحدها بمعنى تام، وتحتاج فاصلًا قبلها.",
+	"forms": [
+		{
+			"label": "موقفان في جملة",
+			"example": "The council wants the car park, whereas the residents want the trees."
+		},
+		{
+			"label": "مقابل بين رقمين",
+			"example": "The scheme costs forty thousand, whereas the alternative costs nine."
+		},
+		{
+			"label": "مقابل بين حيّين",
+			"example": "The district gets a pool, whereas the next district gets a room with a roof."
+		}
+	],
+	"examples": [
+		"The council wants the car park, whereas the residents want the trees.",
+		"The scheme costs forty thousand, whereas the alternative costs nine.",
+		"The district gets a pool, whereas the next district gets a room with a roof."
+	],
+	"example": "The council wants the car park, whereas the residents want the trees. / The scheme costs forty thousand, whereas the alternative costs nine. / The district gets a pool, whereas the next district gets a room with a roof.",
+	"common_mistake_ar": "الخطأ|\nWhereas the residents want the trees.\nالصواب|\nThe council wants the car park, whereas the residents want the trees.\n",
+	"words_used": [
+		"B2U30-4",
+		"B2U30-21",
+		"B2U30-27"
+	],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence contrasts two positions in one sentence?",
+		"options": [
+			"The shopkeepers want the road open, whereas the council wants it closed.",
+			"Whereas the shopkeepers want the road open.",
+			"The shopkeepers want the road open whereas wants it closed.",
+			"The shopkeepers want the road open, whereas the road closed."
+		],
+		"answer": 0,
+		"why": "whereas joins two full clauses, with a comma before it."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence uses whereas correctly?",
+		"options": [
+			"The scheme costs forty thousand, whereas the alternative costs nine.",
+			"The scheme costs forty thousand whereas.",
+			"Whereas costs nine.",
+			"The scheme costs forty thousand, whereas costs nine."
+		],
+		"answer": 0,
+		"why": "both halves are complete clauses, and the contrast is between two numbers."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u30dialogues.ts
+var B2U30_DIALOGUES = [
+	{
+		"id": "D183",
+		"title_ar": "المنتدى",
+		"title_en": "The forum",
+		"scene_ar": "الخميس، قاعة مدرسة، أربعون كرسيًا وتسعة أشخاص عليها.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I came because the letter said the road would close.",
+				"ar": "أتيت لأن الرسالة قالت إن الطريق سيُغلق."
+			},
+			{
+				"who": "B",
+				"en": "The letter said the road may close. The difference is the whole meeting.",
+				"ar": "قالت الرسالة إن الطريق قد يُغلق. الفرق هو الاجتماع كله."
+			},
+			{
+				"who": "A",
+				"en": "Then the letter was badly written.",
+				"ar": "إذن كُتبت الرسالة بشكل رديء."
+			},
+			{
+				"who": "B",
+				"en": "The letter was written by planning, and planning writes for other planners.",
+				"ar": "كتب الرسالة قسم التخطيط، والتخطيط يكتب لمخططين آخرين."
+			},
+			{
+				"who": "A",
+				"en": "How many people were told?",
+				"ar": "كم شخصًا أُبلغ؟"
+			},
+			{
+				"who": "B",
+				"en": "Four hundred households, and nine of them turned up.",
+				"ar": "أربعمئة أسرة، وحضر تسعة منها."
+			},
+			{
+				"who": "A",
+				"en": "That is not a mandate for anything.",
+				"ar": "هذا ليس تفويضًا لأي شيء."
+			},
+			{
+				"who": "B",
+				"en": "It is not a mandate. It is a consultation, and consultations count what they hear, not what they send.",
+				"ar": "ليس تفويضًا. إنه استشارة، والاستشارات تُحصي ما تسمعه لا ما ترسله."
+			},
+			{
+				"who": "A",
+				"en": "So the nine decide for the four hundred.",
+				"ar": "إذن التسعة يقرّرون عن الأربعمئة."
+			},
+			{
+				"who": "B",
+				"en": "The nine decide nothing. The committee decides, and the committee reads the letters.",
+				"ar": "التسعة لا يقرّرون شيئًا. اللجنة تقرّر، واللجنة تقرأ الرسائل."
+			},
+			{
+				"who": "A",
+				"en": "I wrote a letter.",
+				"ar": "أنا كتبت رسالة."
+			},
+			{
+				"who": "B",
+				"en": "Then you have done more than the four hundred.",
+				"ar": "إذن فعلتِ أكثر من الأربعمئة."
+			},
+			{
+				"who": "A",
+				"en": "What is the scheme actually for?",
+				"ar": "ما المشروع في الحقيقة؟"
+			},
+			{
+				"who": "B",
+				"en": "A car park for the station, and the road closed on Sundays so the market can breathe.",
+				"ar": "موقف سيارات للمحطة، وإغلاق الطريق أيام الأحد ليتنفّس السوق."
+			},
+			{
+				"who": "A",
+				"en": "The market has breathed on that road for sixty years.",
+				"ar": "السوق يتنفّس على ذلك الطريق ستين سنة."
+			},
+			{
+				"who": "B",
+				"en": "The market has parked on the pavement for sixty years, and one wheelchair has to get through.",
+				"ar": "السوق يركن على الرصيف ستين سنة، وكرسي متحرّك واحد يجب أن يمرّ."
+			},
+			{
+				"who": "A",
+				"en": "That is the first good argument I have heard tonight.",
+				"ar": "هذه أول حجة جيدة أسمعها الليلة."
+			},
+			{
+				"who": "B",
+				"en": "It is the only one I have. The rest is budget.",
+				"ar": "إنها الحجة الوحيدة عندي. والباقي ميزانية."
+			},
+			{
+				"who": "A",
+				"en": "And if the nine say no?",
+				"ar": "وإن قال التسعة لا؟"
+			},
+			{
+				"who": "B",
+				"en": "Then the scheme goes to the ballot anyway, and the four hundred decide with their feet.",
+				"ar": "إذن يذهب المشروع إلى الاقتراع على أي حال، ويقرّر الأربعمئة بأقدامهم."
+			}
+		]
+	},
+	{
+		"id": "D184",
+		"title_ar": "الاقتراع",
+		"title_en": "The ballot",
+		"scene_ar": "السبت، مركز اقتراع في مدرسة، وصندوق في غطائه فتحة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Is this the right room? The sign says gymnasium.",
+				"ar": "هل هذه الغرفة الصحيحة؟ اللافتة تقول صالة رياضة."
+			},
+			{
+				"who": "B",
+				"en": "The gymnasium is the polling station today. The sign is older than the election.",
+				"ar": "الصالة هي مركز الاقتراع اليوم. اللافتة أقدم من الانتخابات."
+			},
+			{
+				"who": "A",
+				"en": "And the ballot?",
+				"ar": "وورقة الاقتراع؟"
+			},
+			{
+				"who": "B",
+				"en": "One paper, one question, two boxes. Fold it once and put it in the slot.",
+				"ar": "ورقة واحدة، وسؤال واحد، وصندوقان. اطوها مرة وضعها في الفتحة."
+			},
+			{
+				"who": "A",
+				"en": "The second box is smaller than the first.",
+				"ar": "الصندوق الثاني أصغر من الأول."
+			},
+			{
+				"who": "B",
+				"en": "The second box is a different question and the printer made it smaller. It is still one vote.",
+				"ar": "الصندوق الثاني سؤال آخر والطابع جعله أصغر. يبقى صوتًا واحدًا."
+			},
+			{
+				"who": "A",
+				"en": "What if I want neither?",
+				"ar": "وإن لم أرد أيًّا منهما؟"
+			},
+			{
+				"who": "B",
+				"en": "Then you write neither across it, and it counts as a spoiled paper, and it is counted.",
+				"ar": "إذن تكتبين \"لا هذا ولا ذاك\" عليها، وتُحسب ورقة مُبطلة، وتُحسب فعلًا."
+			},
+			{
+				"who": "A",
+				"en": "That is more honest than not coming.",
+				"ar": "هذا أصدق من عدم الحضور."
+			},
+			{
+				"who": "B",
+				"en": "It is. The candidates would rather you stayed at home, because a spoiled paper is a number they have to explain.",
+				"ar": "كذلك. المرشحون يفضّلون بقاءك في البيت، لأن الورقة المُبطلة رقم عليهم تفسيره."
+			},
+			{
+				"who": "A",
+				"en": "How many have come?",
+				"ar": "كم جاء؟"
+			},
+			{
+				"who": "B",
+				"en": "Two hundred and eleven, and the day is not over.",
+				"ar": "مئتان وأحد عشر، واليوم لم ينتهِ."
+			},
+			{
+				"who": "A",
+				"en": "Is that good?",
+				"ar": "هل هذا جيد؟"
+			},
+			{
+				"who": "B",
+				"en": "Last time it was three hundred and forty. The weather is better this time.",
+				"ar": "المرة الماضية كانوا ثلاثمئة وأربعين. الطقس أفضل هذه المرة."
+			},
+			{
+				"who": "A",
+				"en": "And the majority last time?",
+				"ar": "والأغلبية المرة الماضية؟"
+			},
+			{
+				"who": "B",
+				"en": "Four votes. Four votes out of three hundred and forty, and the road closed for two years.",
+				"ar": "أربعة أصوات. أربعة من ثلاثمئة وأربعين، وأُغلق الطريق سنتين."
+			},
+			{
+				"who": "A",
+				"en": "Then my vote is worth something.",
+				"ar": "إذن لصوتي قيمة."
+			},
+			{
+				"who": "B",
+				"en": "Your vote is worth one. The four votes were worth four, and they were the ones nobody counted on.",
+				"ar": "صوتك يساوي واحدًا. الأصوات الأربعة كانت تساوي أربعة، وكانت هي التي لم يتوقعها أحد."
+			},
+			{
+				"who": "A",
+				"en": "I have read the whole document.",
+				"ar": "قرأت الوثيقة كلها."
+			},
+			{
+				"who": "B",
+				"en": "Then you are the voter the candidates are afraid of.",
+				"ar": "إذن أنتِ الناخبة التي يخافها المرشحون."
+			},
+			{
+				"who": "A",
+				"en": "I am the voter who is going to be late for work.",
+				"ar": "أنا الناخبة التي ستتأخر عن العمل."
+			}
+		]
+	},
+	{
+		"id": "D185",
+		"title_ar": "الاقتراح",
+		"title_en": "The motion",
+		"scene_ar": "الاثنين، قاعة المجلس، واقتراح واحد على صفحة واحدة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The motion is one sentence and it took three meetings to write it.",
+				"ar": "الاقتراح جملة واحدة وأخذ ثلاثة اجتماعات لكتابتها."
+			},
+			{
+				"who": "B",
+				"en": "That is because the first two versions were honest.",
+				"ar": "لأن النسختين الأوليين كانتا صادقتين."
+			},
+			{
+				"who": "A",
+				"en": "And this one is not?",
+				"ar": "وهذه ليست كذلك؟"
+			},
+			{
+				"who": "B",
+				"en": "This one says the district gets a facility. It does not say which.",
+				"ar": "هذه تقول إن الحي الإداري يحصل على مرفق. ولا تقول أيّ مرفق."
+			},
+			{
+				"who": "A",
+				"en": "It says a facility because the money is not enough for a pool.",
+				"ar": "تقول مرفق لأن المال لا يكفي لمسبح."
+			},
+			{
+				"who": "B",
+				"en": "Then it should say a room with a roof, and people would vote for a room.",
+				"ar": "إذن يجب أن تقول غرفة لها سقف، وسيصوّت الناس لغرفة."
+			},
+			{
+				"who": "A",
+				"en": "People vote for pools.",
+				"ar": "الناس يصوّتون للمسابح."
+			},
+			{
+				"who": "B",
+				"en": "People vote for what they can see. My objection is not to the money.",
+				"ar": "الناس يصوّتون لما يرونه. اعتراضي ليس على المال."
+			},
+			{
+				"who": "A",
+				"en": "What is it to?",
+				"ar": "فعلى ماذا هو؟"
+			},
+			{
+				"who": "B",
+				"en": "It is to the playground. The playground was built with the library money and both are half finished.",
+				"ar": "على ملعب الأطفال. بُني الملعب بمال المكتبة وكلاهما نصف منتهٍ."
+			},
+			{
+				"who": "A",
+				"en": "That was the last council.",
+				"ar": "كان ذلك المجلس السابق."
+			},
+			{
+				"who": "B",
+				"en": "That was the last council and the same officers.",
+				"ar": "كان ذلك المجلس السابق والموظفون أنفسهم."
+			},
+			{
+				"who": "A",
+				"en": "So you oppose the motion.",
+				"ar": "إذن أنت تعارضين الاقتراح."
+			},
+			{
+				"who": "B",
+				"en": "I oppose the wording. I would approve a motion that named the room.",
+				"ar": "أعارض الصياغة. سأوافق على اقتراح يسمّي الغرفة."
+			},
+			{
+				"who": "A",
+				"en": "And if the wording stands?",
+				"ar": "وإن بقيت الصياغة؟"
+			},
+			{
+				"who": "B",
+				"en": "Then the opposition votes no, and the no is about a sentence, which is a stupid reason to lose a room.",
+				"ar": "إذن تصوّت المعارضة بلا، واللا عن جملة، وهذا سبب أحمق لخسارة غرفة."
+			},
+			{
+				"who": "A",
+				"en": "It is not stupid. It is the only power the minority has.",
+				"ar": "ليس أحمق. إنها القوة الوحيدة التي تملكها الأقلية."
+			},
+			{
+				"who": "B",
+				"en": "The minority has the minutes, and the minutes are late.",
+				"ar": "الأقلية تملك المحضر، والمحضر متأخر."
+			},
+			{
+				"who": "A",
+				"en": "The minutes were late because nobody wrote them.",
+				"ar": "تأخّر المحضر لأن أحدًا لم يكتبه."
+			},
+			{
+				"who": "B",
+				"en": "Then the motion should ask for a clerk, and I would vote for that myself.",
+				"ar": "إذن على الاقتراح أن يطلب كاتبًا، وسأصوّت لذلك بنفسي."
+			},
+			{
+				"who": "A",
+				"en": "The clerk costs less than the room.",
+				"ar": "الكاتب يكلّف أقل من الغرفة."
+			},
+			{
+				"who": "B",
+				"en": "Then put the clerk in the sentence, and you will have my vote and the nine residents'.",
+				"ar": "إذن ضع الكاتب في الجملة، وسيكون لك صوتي وصوت السكان التسعة."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u30.ts
+var B2U30_AR = {
+	"B2U30-1": "مناظرة",
+	"B2U30-2": "عمدة",
+	"B2U30-3": "يقترح",
+	"B2U30-4": "مشروع",
+	"B2U30-5": "التخطيط العمراني",
+	"B2U30-6": "أعمال البناء",
+	"B2U30-7": "توافق",
+	"B2U30-8": "ورقة اقتراع",
+	"B2U30-9": "تصويت",
+	"B2U30-10": "ناخب",
+	"B2U30-11": "انتخابات",
+	"B2U30-12": "مرشح",
+	"B2U30-13": "أغلبية",
+	"B2U30-14": "أقلية",
+	"B2U30-15": "اقتراح",
+	"B2U30-16": "يوافق على",
+	"B2U30-17": "يعارض",
+	"B2U30-18": "معارضة",
+	"B2U30-19": "اعتراض",
+	"B2U30-20": "احتجاج",
+	"B2U30-21": "حي إداري",
+	"B2U30-22": "ضريبة محلية",
+	"B2U30-23": "نفايات مرمية",
+	"B2U30-24": "قمامة",
+	"B2U30-25": "مرفق",
+	"B2U30-26": "ملعب أطفال",
+	"B2U30-27": "بينما",
+	"B2U30-28": "تجمّع انتخابي",
+	"B2U30-29": "جماعة ضغط",
+	"B2U30-30": "عام",
+	"B2U30-31": "صاحب متجر",
+	"B2U30-32": "متحدث",
+	"B2U30-33": "يجاهر بالقول",
+	"B2U30-34": "يحضر",
+	"B2U30-35": "ينتهي إلى"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -66918,7 +67894,8 @@ var UNITS = [
 	B2U26,
 	B2U27,
 	B2U28,
-	B2U29
+	B2U29,
+	B2U30
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -66963,7 +67940,8 @@ var AR_FILES = {
 	B2U26: B2U26_AR,
 	B2U27: B2U27_AR,
 	B2U28: B2U28_AR,
-	B2U29: B2U29_AR
+	B2U29: B2U29_AR,
+	B2U30: B2U30_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -67019,7 +67997,8 @@ var D = {
 		B2U26_UNIT,
 		B2U27_UNIT,
 		B2U28_UNIT,
-		B2U29_UNIT
+		B2U29_UNIT,
+		B2U30_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -67068,7 +68047,8 @@ var D = {
 		...B2U26_GRAMMAR,
 		...B2U27_GRAMMAR,
 		...B2U28_GRAMMAR,
-		...B2U29_GRAMMAR
+		...B2U29_GRAMMAR,
+		...B2U30_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -67117,7 +68097,8 @@ var D = {
 		...B2U26_DIALOGUES,
 		...B2U27_DIALOGUES,
 		...B2U28_DIALOGUES,
-		...B2U29_DIALOGUES
+		...B2U29_DIALOGUES,
+		...B2U30_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -67166,7 +68147,8 @@ var D = {
 		...B2U26_PATTERNS,
 		...B2U27_PATTERNS,
 		...B2U28_PATTERNS,
-		...B2U29_PATTERNS
+		...B2U29_PATTERNS,
+		...B2U30_PATTERNS
 	]
 };
 // src/ar.ts
@@ -73195,6 +74177,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\""
 		}
 	],
+	D183: [
+		{
+			q: "In Listening 1, how many households were told about the scheme?",
+			options: [
+				"Nine.",
+				"Forty.",
+				"Four hundred.",
+				"Three hundred and forty."
+			],
+			answer: 2,
+			why: "\"Four hundred households, and nine of them turned up.\""
+		},
+		{
+			q: "In Listening 1, what is the scheme actually for?",
+			options: [
+				"A car park for the station and the road closed on Sundays.",
+				"A new market hall.",
+				"A library and a playground.",
+				"A wider pavement only."
+			],
+			answer: 0,
+			why: "\"A car park for the station, and the road closed on Sundays so the market can breathe.\""
+		},
+		{
+			q: "In Listening 1, what does Tarek say the rest of his argument is?",
+			options: [
+				"Budget.",
+				"The letters.",
+				"The wheelchair.",
+				"The committee."
+			],
+			answer: 0,
+			why: "\"It is the only one I have. The rest is budget.\""
+		}
+	],
+	D184: [
+		{
+			q: "In Listening 2, what happens to a paper with neither written across it?",
+			options: [
+				"It is thrown away.",
+				"It counts as a spoiled paper and is counted.",
+				"It counts as a vote for the first box.",
+				"It is sent back to the voter."
+			],
+			answer: 1,
+			why: "\"It counts as a spoiled paper, and it is counted.\""
+		},
+		{
+			q: "In Listening 2, what was the majority last time?",
+			options: [
+				"Two votes.",
+				"Four votes.",
+				"Forty votes.",
+				"Eleven votes."
+			],
+			answer: 1,
+			why: "\"Four votes. Four votes out of three hundred and forty.\""
+		},
+		{
+			q: "In Listening 2, why would the candidates prefer voters to stay at home?",
+			options: [
+				"Because a spoiled paper is a number they have to explain.",
+				"Because the room is small.",
+				"Because the weather is bad.",
+				"Because the ballot is printed late."
+			],
+			answer: 0,
+			why: "\"The candidates would rather you stayed at home, because a spoiled paper is a number they have to explain.\""
+		}
+	],
+	D185: [
+		{
+			q: "In Listening 3, what is Mariam's objection to the motion?",
+			options: [
+				"The money is not enough.",
+				"It does not name what the facility is.",
+				"The district does not need a facility.",
+				"The clerk costs too much."
+			],
+			answer: 1,
+			why: "\"This one says the district gets a facility. It does not say which.\""
+		},
+		{
+			q: "In Listening 3, what would Mariam vote for?",
+			options: [
+				"A motion that named the room.",
+				"A motion for a pool.",
+				"A motion to delay the vote.",
+				"A motion about the minutes."
+			],
+			answer: 0,
+			why: "\"I would approve a motion that named the room.\""
+		},
+		{
+			q: "In Listening 3, what does Rami say is the minority's only power?",
+			options: [
+				"The minutes.",
+				"Voting no.",
+				"The budget.",
+				"The playground."
+			],
+			answer: 1,
+			why: "\"It is the only power the minority has.\" said of voting no."
+		}
+	],
 	D180: [
 		{
 			q: "In Listening 1, what does Salma say the swelling is not?",
@@ -74358,6 +75445,18 @@ var LISTEN_ROLES = {
 		a: "مريم",
 		b: "هناء"
 	},
+	D183: {
+		a: "هناء",
+		b: "طارق"
+	},
+	D184: {
+		a: "نادية",
+		b: "سلمى"
+	},
+	D185: {
+		a: "رامي",
+		b: "مريم"
+	},
 	D169: {
 		a: "رامي",
 		b: "سلمى"
@@ -74552,6 +75651,9 @@ var DLG_AUDIO = {
 	D180: "/assets/D180-YeXspYLr.mp3",
 	D181: "/assets/D181-BdHz5TA9.mp3",
 	D182: "/assets/D182-CmVlh97z.mp3",
+	D183: "/assets/D183-DfPPW1sF.mp3",
+	D184: "/assets/D184-C1dHALTZ.mp3",
+	D185: "/assets/D185-L8ySjxOx.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -79909,6 +81011,181 @@ var B2U29_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u30exam.ts
+var B2U30_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ has a budget, a deadline and no address.",
+		"options": [
+			"scheme",
+			"voter",
+			"objection",
+			"march"
+		],
+		"answer": 0,
+		"why": "A scheme is the plan with money and dates attached, and no address."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ refused the building and approved the car park beside it.",
+		"options": [
+			"Planning",
+			"Construction",
+			"Consensus",
+			"The rate"
+		],
+		"answer": 0,
+		"why": "Planning is the office that decides what may be built where."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ has one question and two boxes, and the second box is smaller.",
+		"options": [
+			"ballot",
+			"motion",
+			"debate",
+			"district"
+		],
+		"answer": 0,
+		"why": "The ballot is the paper with the question and the two boxes."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ asked for the minutes, and the minutes were late.",
+		"options": [
+			"minority",
+			"majority",
+			"candidate",
+			"speaker"
+		],
+		"answer": 0,
+		"why": "The minority is less than half, and it is the side that asks for the minutes."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ was about the trees, and the answer was about the parking.",
+		"options": [
+			"objection",
+			"protest",
+			"rally",
+			"facility"
+		],
+		"answer": 0,
+		"why": "An objection is the specific reason a person says no."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ went up by three per cent and the bins went out every other week.",
+		"options": [
+			"rate",
+			"litter",
+			"rubbish",
+			"playground"
+		],
+		"answer": 0,
+		"why": "The rate is the money a household pays the city each year."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses whereas correctly?",
+		"options": [
+			"The council wants the car park, whereas the residents want the trees.",
+			"Whereas the residents want the trees.",
+			"The council wants the car park whereas it wants the trees.",
+			"The council wants the car park, whereas wants the trees."
+		],
+		"answer": 0,
+		"why": "whereas joins two complete clauses, with a comma before it."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence compares two costs correctly?",
+		"options": [
+			"The scheme costs forty thousand, whereas the alternative costs nine.",
+			"The scheme costs forty thousand, whereas costs nine.",
+			"Whereas the scheme costs forty thousand.",
+			"The scheme costs forty thousand whereas the alternative."
+		],
+		"answer": 0,
+		"why": "whereas compares two costs, and both halves are full clauses."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **vote in** correctly?",
+		"options": [
+			"The city voted in a mayor who had never held office.",
+			"The city voted in for a mayor.",
+			"The city voted in to a mayor.",
+			"The city voted a mayor in for office."
+		],
+		"answer": 0,
+		"why": "vote in takes the person or the party directly, and separates with a pronoun."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **turn up** correctly?",
+		"options": [
+			"Forty people said they would come and nine turned up.",
+			"Forty people said they would come and nine turned up them.",
+			"Forty people turned up the meeting.",
+			"Forty people turned up to be nine."
+		],
+		"answer": 0,
+		"why": "turn up is intransitive here: nine turned up, with no object."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, how many people came to the meeting?",
+		"options": [
+			"Nine.",
+			"Forty.",
+			"Four hundred.",
+			"Two hundred."
+		],
+		"answer": 0,
+		"why": "\"Four hundred households, and nine of them turned up.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does Salma say a spoiled paper is?",
+		"options": [
+			"A paper nobody counts.",
+			"A number the candidates have to explain.",
+			"A vote for neither candidate that is thrown away.",
+			"A mistake by the voter."
+		],
+		"answer": 1,
+		"why": "\"A spoiled paper is a number they have to explain.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what is Mariam's objection to the motion?",
+		"options": [
+			"The money is not enough.",
+			"It does not name what the facility is.",
+			"The district does not need a facility.",
+			"The clerk costs too much."
+		],
+		"answer": 1,
+		"why": "\"This one says the district gets a facility. It does not say which.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -79965,7 +81242,8 @@ var UNIT_DIALOGUE = {
 	B2U26: "D171",
 	B2U27: "D174",
 	B2U28: "D177",
-	B2U29: "D180"
+	B2U29: "D180",
+	B2U30: "D183"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -80259,6 +81537,11 @@ var UNIT_TEXTS = {
 		"D180",
 		"D181",
 		"D182"
+	],
+	B2U30: [
+		"D183",
+		"D184",
+		"D185"
 	]
 };
 // src/UnitExam.tsx
@@ -80310,6 +81593,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U30") return B2U30_EXAM.map(resolveStored);
 	if (unitId === "B2U29") return B2U29_EXAM.map(resolveStored);
 	if (unitId === "B2U28") return B2U28_EXAM.map(resolveStored);
 	if (unitId === "B2U27") return B2U27_EXAM.map(resolveStored);

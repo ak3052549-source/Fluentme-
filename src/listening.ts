@@ -1582,6 +1582,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
         { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
     ],
+    D183: [
+        { q: "In Listening 1, how many households were told about the scheme?", options: ["Nine.", "Forty.", "Four hundred.", "Three hundred and forty."], answer: 2, why: "\"Four hundred households, and nine of them turned up.\"" },
+        { q: "In Listening 1, what is the scheme actually for?", options: ["A car park for the station and the road closed on Sundays.", "A new market hall.", "A library and a playground.", "A wider pavement only."], answer: 0, why: "\"A car park for the station, and the road closed on Sundays so the market can breathe.\"" },
+        { q: "In Listening 1, what does Tarek say the rest of his argument is?", options: ["Budget.", "The letters.", "The wheelchair.", "The committee."], answer: 0, why: "\"It is the only one I have. The rest is budget.\"" },
+    ],
+    D184: [
+        { q: "In Listening 2, what happens to a paper with neither written across it?", options: ["It is thrown away.", "It counts as a spoiled paper and is counted.", "It counts as a vote for the first box.", "It is sent back to the voter."], answer: 1, why: "\"It counts as a spoiled paper, and it is counted.\"" },
+        { q: "In Listening 2, what was the majority last time?", options: ["Two votes.", "Four votes.", "Forty votes.", "Eleven votes."], answer: 1, why: "\"Four votes. Four votes out of three hundred and forty.\"" },
+        { q: "In Listening 2, why would the candidates prefer voters to stay at home?", options: ["Because a spoiled paper is a number they have to explain.", "Because the room is small.", "Because the weather is bad.", "Because the ballot is printed late."], answer: 0, why: "\"The candidates would rather you stayed at home, because a spoiled paper is a number they have to explain.\"" },
+    ],
+    D185: [
+        { q: "In Listening 3, what is Mariam's objection to the motion?", options: ["The money is not enough.", "It does not name what the facility is.", "The district does not need a facility.", "The clerk costs too much."], answer: 1, why: "\"This one says the district gets a facility. It does not say which.\"" },
+        { q: "In Listening 3, what would Mariam vote for?", options: ["A motion that named the room.", "A motion for a pool.", "A motion to delay the vote.", "A motion about the minutes."], answer: 0, why: "\"I would approve a motion that named the room.\"" },
+        { q: "In Listening 3, what does Rami say is the minority's only power?", options: ["The minutes.", "Voting no.", "The budget.", "The playground."], answer: 1, why: "\"It is the only power the minority has.\" said of voting no." },
+    ],
     D180: [
         { q: "In Listening 1, what does Salma say the swelling is not?", options: ["The measure.", "The bruise.", "The strain.", "The tear."], answer: 0, why: "\"The swelling is not the measure.\"" },
         { q: "In Listening 1, how long is Rami kept off running?", options: ["Two weeks.", "Four weeks.", "Six weeks.", "Three months."], answer: 2, why: "\"You cannot run on it... That is the six weeks.\"" },
@@ -1820,6 +1835,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D180: { a: 'رامي', b: 'سلمى' },
     D181: { a: 'نادية', b: 'طارق' },
     D182: { a: 'مريم', b: 'هناء' },
+    D183: { a: 'هناء', b: 'طارق' },
+    D184: { a: 'نادية', b: 'سلمى' },
+    D185: { a: 'رامي', b: 'مريم' },
     D169: { a: 'رامي', b: 'سلمى' },
     D170: { a: 'رامي', b: 'الموظّفة' },
     D123: { a: 'سلمى', b: 'يوسف' },

@@ -1,0 +1,681 @@
+{
+    "unit": "B2U30",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U30-1-natural.mp3",
+            "text": "debate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻbˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-1-slow.mp3",
+            "text": "debate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻbˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-2-natural.mp3",
+            "text": "mayor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈeɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-2-slow.mp3",
+            "text": "mayor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈeɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-3-natural.mp3",
+            "text": "propose",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹəpˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/B2U30-3-slow.mp3",
+            "text": "propose",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹəpˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/B2U30-4-natural.mp3",
+            "text": "scheme",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈiːm"
+        },
+        {
+            "file": "public/wordaudio/B2U30-4-slow.mp3",
+            "text": "scheme",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈiːm"
+        },
+        {
+            "file": "public/wordaudio/B2U30-5-natural.mp3",
+            "text": "planning",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "plˈænɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-5-slow.mp3",
+            "text": "planning",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "plˈænɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-6-natural.mp3",
+            "text": "construction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənstɹˈʌkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U30-6-slow.mp3",
+            "text": "construction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənstɹˈʌkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U30-7-natural.mp3",
+            "text": "consensus",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈɛnsəs"
+        },
+        {
+            "file": "public/wordaudio/B2U30-7-slow.mp3",
+            "text": "consensus",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈɛnsəs"
+        },
+        {
+            "file": "public/wordaudio/B2U30-8-natural.mp3",
+            "text": "ballot",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈælət"
+        },
+        {
+            "file": "public/wordaudio/B2U30-8-slow.mp3",
+            "text": "ballot",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈælət"
+        },
+        {
+            "file": "public/wordaudio/B2U30-9-natural.mp3",
+            "text": "vote",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈoʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-9-slow.mp3",
+            "text": "vote",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈoʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-10-natural.mp3",
+            "text": "voter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈoʊɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-10-slow.mp3",
+            "text": "voter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈoʊɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-11-natural.mp3",
+            "text": "election",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ᵻlˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U30-11-slow.mp3",
+            "text": "election",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ᵻlˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U30-12-natural.mp3",
+            "text": "candidate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈændᵻdˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-12-slow.mp3",
+            "text": "candidate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈændᵻdˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-13-natural.mp3",
+            "text": "majority",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mədʒˈɔːɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U30-13-slow.mp3",
+            "text": "majority",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mədʒˈɔːɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U30-14-natural.mp3",
+            "text": "minority",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "maɪnˈɔːɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U30-14-slow.mp3",
+            "text": "minority",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "maɪnˈɔːɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U30-15-natural.mp3",
+            "text": "motion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈoʊʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U30-15-slow.mp3",
+            "text": "motion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈoʊʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U30-16-natural.mp3",
+            "text": "approve",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐpɹˈuːv"
+        },
+        {
+            "file": "public/wordaudio/B2U30-16-slow.mp3",
+            "text": "approve",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐpɹˈuːv"
+        },
+        {
+            "file": "public/wordaudio/B2U30-17-natural.mp3",
+            "text": "oppose",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "əpˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/B2U30-17-slow.mp3",
+            "text": "oppose",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "əpˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/B2U30-18-natural.mp3",
+            "text": "opposition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɑːpəzˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U30-18-slow.mp3",
+            "text": "opposition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɑːpəzˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U30-19-natural.mp3",
+            "text": "objection",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɑːbdʒˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U30-19-slow.mp3",
+            "text": "objection",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɑːbdʒˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U30-20-natural.mp3",
+            "text": "protest",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈoʊtɛst"
+        },
+        {
+            "file": "public/wordaudio/B2U30-20-slow.mp3",
+            "text": "protest",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈoʊtɛst"
+        },
+        {
+            "file": "public/wordaudio/B2U30-21-natural.mp3",
+            "text": "district",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɪstɹɪkt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-21-slow.mp3",
+            "text": "district",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɪstɹɪkt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-22-natural.mp3",
+            "text": "rate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-22-slow.mp3",
+            "text": "rate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-23-natural.mp3",
+            "text": "litter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-23-slow.mp3",
+            "text": "litter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-24-natural.mp3",
+            "text": "rubbish",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌbɪʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-24-slow.mp3",
+            "text": "rubbish",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌbɪʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-25-natural.mp3",
+            "text": "facility",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fəsˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U30-25-slow.mp3",
+            "text": "facility",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fəsˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U30-26-natural.mp3",
+            "text": "playground",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "plˈeɪɡɹaʊnd"
+        },
+        {
+            "file": "public/wordaudio/B2U30-26-slow.mp3",
+            "text": "playground",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "plˈeɪɡɹaʊnd"
+        },
+        {
+            "file": "public/wordaudio/B2U30-27-natural.mp3",
+            "text": "whereas",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɛɹæz"
+        },
+        {
+            "file": "public/wordaudio/B2U30-27-slow.mp3",
+            "text": "whereas",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɛɹæz"
+        },
+        {
+            "file": "public/wordaudio/B2U30-28-natural.mp3",
+            "text": "rally",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈæli"
+        },
+        {
+            "file": "public/wordaudio/B2U30-28-slow.mp3",
+            "text": "rally",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈæli"
+        },
+        {
+            "file": "public/wordaudio/B2U30-29-natural.mp3",
+            "text": "lobby",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɑːbi"
+        },
+        {
+            "file": "public/wordaudio/B2U30-29-slow.mp3",
+            "text": "lobby",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɑːbi"
+        },
+        {
+            "file": "public/wordaudio/B2U30-30-natural.mp3",
+            "text": "public",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʌblɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U30-30-slow.mp3",
+            "text": "public",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʌblɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U30-31-natural.mp3",
+            "text": "shopkeeper",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈɑːpkiːpɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-31-slow.mp3",
+            "text": "shopkeeper",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈɑːpkiːpɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-32-natural.mp3",
+            "text": "speaker",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈiːkɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-32-slow.mp3",
+            "text": "speaker",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈiːkɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U30-33-natural.mp3",
+            "text": "speak out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈiːk ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-33-slow.mp3",
+            "text": "speak out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈiːk ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-34-natural.mp3",
+            "text": "turn up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɜːn ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U30-34-slow.mp3",
+            "text": "turn up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɜːn ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U30-35-natural.mp3",
+            "text": "work out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɜːk ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U30-35-slow.mp3",
+            "text": "work out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɜːk ˈaʊt"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U30S-1-sentence.mp3",
+            "text": "The debate lasted two hours and the vote took four minutes",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-2-sentence.mp3",
+            "text": "The mayor came late and left before the questions",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-3-sentence.mp3",
+            "text": "They propose to close the road on Sundays, and to open it again in September",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-4-sentence.mp3",
+            "text": "The scheme has a budget, a deadline and no address",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-5-sentence.mp3",
+            "text": "Planning refused the building and approved the car park beside it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-6-sentence.mp3",
+            "text": "The construction starts in March and the noise starts in February",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-7-sentence.mp3",
+            "text": "The consensus was a smaller building, which nobody had proposed",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-8-sentence.mp3",
+            "text": "The ballot has one question and two boxes, and the second box is smaller",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-9-sentence.mp3",
+            "text": "My vote went to the plan I did not like, because the other one was worse",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-10-sentence.mp3",
+            "text": "The voter who came at nine had read the whole document",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-11-sentence.mp3",
+            "text": "The election is in May and the promises started in January",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-12-sentence.mp3",
+            "text": "One candidate answered the question and the other answered a different one",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-13-sentence.mp3",
+            "text": "The majority was four votes, and it will be four votes the other way next year",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-14-sentence.mp3",
+            "text": "The minority asked for the minutes, and the minutes were late",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-15-sentence.mp3",
+            "text": "The motion is one sentence, and the argument about it took three meetings",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-16-sentence.mp3",
+            "text": "The council approved the money and forgot the timetable",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-17-sentence.mp3",
+            "text": "Three shopkeepers oppose the scheme and one of them wrote the letter",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-18-sentence.mp3",
+            "text": "The opposition is not against the plan; it is against the date",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-19-sentence.mp3",
+            "text": "The objection was about the trees, and the answer was about the parking",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-20-sentence.mp3",
+            "text": "The protest was smaller than the meeting and louder than the vote",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-21-sentence.mp3",
+            "text": "Each district gets one project and the same amount of money",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-22-sentence.mp3",
+            "text": "The rate went up by three per cent and the bins went out every other week",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-23-sentence.mp3",
+            "text": "The litter is the only item on the agenda that everyone agrees about",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-24-sentence.mp3",
+            "text": "The rubbish collection is the service people notice first and praise last",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-25-sentence.mp3",
+            "text": "The new facility is a pool with a roof and a queue",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-26-sentence.mp3",
+            "text": "The playground was built with the money for the library, and both are half finished",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-27-sentence.mp3",
+            "text": "One side wants a car park, whereas the other wants the trees kept",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-28-sentence.mp3",
+            "text": "The rally filled the square and the meeting filled one room",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-29-sentence.mp3",
+            "text": "The lobby for the market met the mayor before the debate, and the debate changed",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-30-sentence.mp3",
+            "text": "The public meeting is public until somebody asks about the budget",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-31-sentence.mp3",
+            "text": "The shopkeeper wants the road open and the pavement wider, which is not possible",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-32-sentence.mp3",
+            "text": "Each speaker gets two minutes and the second minute is the honest one",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-33-sentence.mp3",
+            "text": "She spoke out at the meeting and lost two customers the same week",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-34-sentence.mp3",
+            "text": "Forty people said they would come and nine turned up",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U30S-35-sentence.mp3",
+            "text": "The plan worked out cheaper than the car park, which is why it passed",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
