@@ -32351,6 +32351,978 @@ var B2U22_AR = {
 	"B2U22-35": "ينسحب احتجاجًا",
 	"B2U22-36": "يقاوم ويردّ"
 };
+// src/data/b2u23.ts
+var B2U23 = [
+	{
+		"id": "B2U23-1",
+		"unit": "B2U23",
+		"en": "cover",
+		"pos": "فعل",
+		"sense": "to do somebody's shift while they are away",
+		"ex_en": "I can cover Friday, and I cannot cover the weekend as well",
+		"ex_ar": "أستطيع تغطية الجمعة، ولا أستطيع تغطية نهاية الأسبوع أيضًا.",
+		"section": "B2U23S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-2",
+		"unit": "B2U23",
+		"en": "senior",
+		"pos": "صفة",
+		"sense": "higher in the line, and asked first",
+		"ex_en": "The senior person on the shift decides, and tonight that is nobody",
+		"ex_ar": "الأقدم في الوردية هو من يقرّر، والليلة لا أحد.",
+		"section": "B2U23S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-3",
+		"unit": "B2U23",
+		"en": "junior",
+		"pos": "صفة",
+		"sense": "lower in the line, and asked last",
+		"ex_en": "The junior of the two had been there three weeks and was covering alone",
+		"ex_ar": "الأحدث من الاثنين كان قد أمضى ثلاثة أسابيع ويغطّي وحده.",
+		"section": "B2U23S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-4",
+		"unit": "B2U23",
+		"en": "vacancy",
+		"pos": "اسم",
+		"sense": "the post that is open",
+		"ex_en": "The vacancy was posted internally for a week and then posted outside",
+		"ex_ar": "أُعلنت الوظيفة الشاغرة داخليًا أسبوعًا ثم أُعلنت خارجيًا.",
+		"section": "B2U23S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-5",
+		"unit": "B2U23",
+		"en": "qualified",
+		"pos": "صفة",
+		"sense": "having the paper that allows the job",
+		"ex_en": "She is qualified and she has done the job for a year without the title",
+		"ex_ar": "هي مؤهّلة وقد أدّت العمل سنة بلا مسمّى.",
+		"section": "B2U23S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-6",
+		"unit": "B2U23",
+		"en": "qualify",
+		"pos": "فعل",
+		"sense": "to get that paper",
+		"ex_en": "He qualifies in June, and the rota has him alone in May",
+		"ex_ar": "يتأهّل في يونيو، والجدول يضعه وحده في مايو.",
+		"section": "B2U23S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-7",
+		"unit": "B2U23",
+		"en": "skilled",
+		"pos": "صفة",
+		"sense": "good at it, and proved it",
+		"ex_en": "The work is skilled and the pay says it is not",
+		"ex_ar": "العمل ماهر والأجر يقول إنه ليس كذلك.",
+		"section": "B2U23S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-8",
+		"unit": "B2U23",
+		"en": "inexperienced",
+		"pos": "صفة",
+		"sense": "new at it, which is not the same as bad",
+		"ex_en": "She is inexperienced and she is careful, and careful is what the shift needs",
+		"ex_ar": "هي قليلة الخبرة وهي حريصة، والحرص هو ما تحتاجه الوردية.",
+		"section": "B2U23S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-9",
+		"unit": "B2U23",
+		"en": "initiative",
+		"pos": "اسم",
+		"sense": "doing the next thing without being told",
+		"ex_en": "On a night shift, initiative is the difference between an hour and a night",
+		"ex_ar": "في وردية الليل، المبادرة هي الفرق بين ساعة وليلة.",
+		"section": "B2U23S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-10",
+		"unit": "B2U23",
+		"en": "task",
+		"pos": "اسم",
+		"sense": "one job on the list",
+		"ex_en": "Every task on the sheet has a name beside it, and two names are the same",
+		"ex_ar": "لكل مهمّة على الورقة اسم بجانبها، واسمان منها هما الاسم نفسه.",
+		"section": "B2U23S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-11",
+		"unit": "B2U23",
+		"en": "punctuality",
+		"pos": "اسم",
+		"sense": "arriving on time, as a habit",
+		"ex_en": "Punctuality is the only thing the rota measures, which is why nobody measures the rest",
+		"ex_ar": "الالتزام بالوقت هو الشيء الوحيد الذي يقيسه الجدول، ولهذا لا يقيس أحد الباقي.",
+		"section": "B2U23S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-12",
+		"unit": "B2U23",
+		"en": "part-time",
+		"pos": "صفة",
+		"sense": "fewer hours than the full week",
+		"ex_en": "She is part-time and she covers two full weeks a month",
+		"ex_ar": "هي بدوام جزئي وتغطّي أسبوعين كاملين في الشهر.",
+		"section": "B2U23S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-13",
+		"unit": "B2U23",
+		"en": "full-time",
+		"pos": "صفة",
+		"sense": "the whole week",
+		"ex_en": "The post is full-time on paper and part-time in the rota",
+		"ex_ar": "المنصب بدوام كامل على الورق وبدوام جزئي في الجدول.",
+		"section": "B2U23S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-14",
+		"unit": "B2U23",
+		"en": "flexibly",
+		"pos": "ظرف",
+		"sense": "in hours that move when the work moves",
+		"ex_en": "The advert says you must work flexibly, which means the rota decides and you agree",
+		"ex_ar": "يقول الإعلان إن عليك أن تعمل بمرونة، أي أن الجدول يقرّر وأنت توافق.",
+		"section": "B2U23S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-15",
+		"unit": "B2U23",
+		"en": "rearrange",
+		"pos": "فعل",
+		"sense": "to change the order or the day",
+		"ex_en": "Rearrange the week so the same person is not alone twice",
+		"ex_ar": "أعد ترتيب الأسبوع حتى لا يكون الشخص نفسه وحده مرتين.",
+		"section": "B2U23S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-16",
+		"unit": "B2U23",
+		"en": "eager",
+		"pos": "صفة",
+		"sense": "wanting to start before being asked",
+		"ex_en": "He is eager, and eager is useful for a month",
+		"ex_ar": "هو متلهّف، والتلهّف مفيد لشهر.",
+		"section": "B2U23S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-17",
+		"unit": "B2U23",
+		"en": "ambitious",
+		"pos": "صفة",
+		"sense": "wanting the next post, and saying so",
+		"ex_en": "She is ambitious and she says so in the meeting, which is rarer than it sounds",
+		"ex_ar": "هي طَموحة وتقول ذلك في الاجتماع، وهذا أندر مما يبدو.",
+		"section": "B2U23S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-18",
+		"unit": "B2U23",
+		"en": "dependable",
+		"pos": "صفة",
+		"sense": "you can build a rota on them",
+		"ex_en": "One dependable person is worth three who are available",
+		"ex_ar": "شخص يُعتمد عليه يعادل ثلاثة متاحين.",
+		"section": "B2U23S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-19",
+		"unit": "B2U23",
+		"en": "irresponsible",
+		"pos": "صفة",
+		"sense": "the opposite, and it costs somebody a shift",
+		"ex_en": "Leaving the keys in the door is not a mistake, it is irresponsible",
+		"ex_ar": "ترك المفاتيح في الباب ليس خطأً، بل تصرّف غير مسؤول.",
+		"section": "B2U23S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-20",
+		"unit": "B2U23",
+		"en": "thorough",
+		"pos": "صفة",
+		"sense": "every part of it done",
+		"ex_en": "Her handover is thorough, and a thorough handover is a training course",
+		"ex_ar": "تسليمها شامل، والتسليم الشامل دورة تدريبية.",
+		"section": "B2U23S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-21",
+		"unit": "B2U23",
+		"en": "prepare",
+		"pos": "فعل",
+		"sense": "to get ready before the day",
+		"ex_en": "Prepare the room on Thursday and Friday prepares itself",
+		"ex_ar": "جهّز الغرفة الخميس والجمعة تجهّز نفسها.",
+		"section": "B2U23S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-22",
+		"unit": "B2U23",
+		"en": "preparation",
+		"pos": "اسم",
+		"sense": "the getting ready",
+		"ex_en": "The preparation takes an hour and nobody counts it as work",
+		"ex_ar": "التحضير يستغرق ساعة ولا يحتسبه أحد عملًا.",
+		"section": "B2U23S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-23",
+		"unit": "B2U23",
+		"en": "improvement",
+		"pos": "اسم",
+		"sense": "the change for the better, visible in the rota",
+		"ex_en": "The improvement is one name moved from Friday to Monday",
+		"ex_ar": "التحسّن هو اسم واحد نُقل من الجمعة إلى الاثنين.",
+		"section": "B2U23S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-24",
+		"unit": "B2U23",
+		"en": "learning",
+		"pos": "اسم",
+		"sense": "the doing of it, on the job",
+		"ex_en": "The learning happens in the second week, when nobody is watching",
+		"ex_ar": "التعلّم يحدث في الأسبوع الثاني، حين لا يراقب أحد.",
+		"section": "B2U23S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-25",
+		"unit": "B2U23",
+		"en": "learner",
+		"pos": "اسم",
+		"sense": "the person doing it",
+		"ex_en": "Every learner needs one shift where nothing goes wrong and one where it does",
+		"ex_ar": "كل متعلّم يحتاج وردية لا يحدث فيها شيء ووردية يحدث فيها.",
+		"section": "B2U23S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-26",
+		"unit": "B2U23",
+		"en": "self-confidence",
+		"pos": "اسم",
+		"sense": "the belief that you can, which comes after",
+		"ex_en": "Self-confidence arrives in month four, and nobody tells you that in month one",
+		"ex_ar": "الثقة بالنفس تصل في الشهر الرابع، ولا يقول لك أحد ذلك في الشهر الأول.",
+		"section": "B2U23S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-27",
+		"unit": "B2U23",
+		"en": "confidently",
+		"pos": "ظرف",
+		"sense": "in a way that shows it",
+		"ex_en": "She answered confidently and she was wrong, and that is allowed once",
+		"ex_ar": "أجابت بثقة وكانت مخطئة، وهذا مسموح مرة واحدة.",
+		"section": "B2U23S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-28",
+		"unit": "B2U23",
+		"en": "patiently",
+		"pos": "ظرف",
+		"sense": "without hurrying the person teaching you",
+		"ex_en": "He explained it patiently for the third time, and the third time is the one that works",
+		"ex_ar": "شرحه بصبر للمرة الثالثة، والمرة الثالثة هي التي تنفع.",
+		"section": "B2U23S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-29",
+		"unit": "B2U23",
+		"en": "praise",
+		"pos": "اسم",
+		"sense": "what the manager says when it goes well",
+		"ex_en": "The praise was one sentence in a corridor and it lasted a week",
+		"ex_ar": "كان الثناء جملة واحدة في ممرّ واستمرّ أسبوعًا.",
+		"section": "B2U23S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-30",
+		"unit": "B2U23",
+		"en": "congratulate",
+		"pos": "فعل",
+		"sense": "to say it to the person",
+		"ex_en": "Congratulate her before the rota is published, not after",
+		"ex_ar": "هنّئها قبل نشر الجدول، لا بعده.",
+		"section": "B2U23S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-31",
+		"unit": "B2U23",
+		"en": "exhausted",
+		"pos": "صفة",
+		"sense": "tired past the point of deciding",
+		"ex_en": "By the fourth night everyone is exhausted and the rota still says four",
+		"ex_ar": "بحلول الليلة الرابعة يكون الجميع منهكًا والجدول ما زال يقول أربعًا.",
+		"section": "B2U23S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-32",
+		"unit": "B2U23",
+		"en": "error",
+		"pos": "اسم",
+		"sense": "the mistake, on the record",
+		"ex_en": "The error was two names in one cell, and the cell is the whole case",
+		"ex_ar": "كان الخطأ اسمين في خانة واحدة، والخانة هي القضية كلها.",
+		"section": "B2U23S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-33",
+		"unit": "B2U23",
+		"en": "stand in",
+		"pos": "فعل مركب",
+		"sense": "do somebody's job for a short time",
+		"ex_en": "She stood in for the supervisor for two days and the two days changed the rota",
+		"ex_ar": "نابت عن المشرف يومين، واليومان غيّرا الجدول.",
+		"section": "B2U23S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-34",
+		"unit": "B2U23",
+		"en": "move up",
+		"pos": "فعل مركب",
+		"sense": "go to a higher post or place",
+		"ex_en": "He moved up in March and the rota has not noticed",
+		"ex_ar": "ترقّى في مارس والجدول لم يلاحظ.",
+		"section": "B2U23S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U23-35",
+		"unit": "B2U23",
+		"en": "sit in",
+		"pos": "فعل مركب",
+		"sense": "attend a meeting or a shift to watch and learn",
+		"ex_en": "Sit in on the handover for a week before you take one",
+		"ex_ar": "احضر التسليم أسبوعًا قبل أن تتولّى واحدًا.",
+		"section": "B2U23S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U23_PATTERNS = [{
+	"id": "B2U23-P1",
+	"unit": "B2U23",
+	"frame": "get up",
+	"title_ar": "يستيقظ وينهض",
+	"en": "I get up at four when the early shift is mine.",
+	"ar": "أستيقظ الرابعة حين تكون الوردية المبكرة لي.",
+	"when_ar": "نستخدم get up للنهوض من السرير أو من الكرسي. والفعل لازم في هذا المعنى، فلا يأتي بعده مفعول، بل at + الوقت.",
+	"examples": [
+		{
+			"en": "I get up at four when the early shift is mine.",
+			"ok": true
+		},
+		{
+			"en": "She got up and read the rota before anybody else did.",
+			"ok": true
+		},
+		{
+			"en": "The question got up again at the end of the meeting.",
+			"ok": true
+		},
+		{
+			"en": "I get up the early shift at four.",
+			"ok": false,
+			"why_ar": "get up فعل لازم هنا؛ الصواب I get up at four for the early shift"
+		},
+		{
+			"en": "The rota was got up by the manager.",
+			"ok": false,
+			"why_ar": "get up لا يُبنى للمجهول في هذا المعنى"
+		}
+	]
+}];
+var B2U23_UNIT = {
+	"id": "B2U23",
+	"level": "B2",
+	"title_ar": "الترقّي وتبديل الورديات",
+	"title_en": "Discuss promotion and cover",
+	"goal_ar": "تناقش الترقّي وتغطية الورديات: تقرأ الجدول، وتقول من يغطّي من، وتشرح ما ما زلت تتعوّد عليه في منصب جديد.",
+	"vocab_ids": [
+		"B2U23-1",
+		"B2U23-2",
+		"B2U23-3",
+		"B2U23-4",
+		"B2U23-5",
+		"B2U23-6",
+		"B2U23-7",
+		"B2U23-8",
+		"B2U23-9",
+		"B2U23-10",
+		"B2U23-11",
+		"B2U23-12",
+		"B2U23-13",
+		"B2U23-14",
+		"B2U23-15",
+		"B2U23-16",
+		"B2U23-17",
+		"B2U23-18",
+		"B2U23-19",
+		"B2U23-20",
+		"B2U23-21",
+		"B2U23-22",
+		"B2U23-23",
+		"B2U23-24",
+		"B2U23-25",
+		"B2U23-26",
+		"B2U23-27",
+		"B2U23-28",
+		"B2U23-29",
+		"B2U23-30",
+		"B2U23-31",
+		"B2U23-32",
+		"B2U23-33",
+		"B2U23-34",
+		"B2U23-35"
+	],
+	"sections": [
+		{
+			"id": "B2U23S1",
+			"title_ar": "الوردية",
+			"vocab_ids": [
+				"B2U23-1",
+				"B2U23-2",
+				"B2U23-3",
+				"B2U23-4",
+				"B2U23-5",
+				"B2U23-6",
+				"B2U23-7"
+			]
+		},
+		{
+			"id": "B2U23S2",
+			"title_ar": "الجدول",
+			"vocab_ids": [
+				"B2U23-8",
+				"B2U23-9",
+				"B2U23-10",
+				"B2U23-11",
+				"B2U23-12",
+				"B2U23-13",
+				"B2U23-14"
+			]
+		},
+		{
+			"id": "B2U23S3",
+			"title_ar": "التعلّم",
+			"vocab_ids": [
+				"B2U23-15",
+				"B2U23-16",
+				"B2U23-17",
+				"B2U23-18",
+				"B2U23-19",
+				"B2U23-20",
+				"B2U23-21"
+			]
+		},
+		{
+			"id": "B2U23S4",
+			"title_ar": "التقدّم",
+			"vocab_ids": [
+				"B2U23-22",
+				"B2U23-23",
+				"B2U23-24",
+				"B2U23-25",
+				"B2U23-26",
+				"B2U23-27",
+				"B2U23-28"
+			]
+		},
+		{
+			"id": "B2U23S5",
+			"title_ar": "الكلام",
+			"vocab_ids": [
+				"B2U23-29",
+				"B2U23-30",
+				"B2U23-31",
+				"B2U23-32",
+				"B2U23-33",
+				"B2U23-34",
+				"B2U23-35"
+			]
+		}
+	]
+};
+// src/data/b2u23grammar.ts
+var B2U23_GRAMMAR = [{
+	"id": "B2G23",
+	"unit": "B2U23",
+	"level": "B2",
+	"order": 120,
+	"guide_before_practice": true,
+	"title_ar": "be / get used to",
+	"title_en": "be / get used to + noun or -ing",
+	"rule_ar": "be used to + اسم أو -ing يعني أن شيئًا صار مألوفًا لك. وget used to يعني أنه يصير مألوفًا تدريجيًا، وهو ما يحدث في عمل جديد. ولا نستخدم المصدر بعدهما.",
+	"forms": [
+		{
+			"label": "be used to + اسم",
+			"example": "I am used to the punctuality the early shift needs."
+		},
+		{
+			"label": "get used to + -ing",
+			"example": "She is getting used to working nights."
+		},
+		{
+			"label": "المنفي",
+			"example": "He is not used to covering two posts at once."
+		}
+	],
+	"examples": [
+		"I am used to the punctuality the early shift needs.",
+		"She is getting used to working nights.",
+		"He is not used to covering two posts at once."
+	],
+	"example": "I am used to the punctuality the early shift needs. / She is getting used to working nights. / He is not used to covering two posts at once.",
+	"common_mistake_ar": "الخطأ|\nShe is getting used to work nights.\nالصواب|\nShe is getting used to working nights.\n",
+	"words_used": ["B2U23-11"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence is correct?",
+		"options": [
+			"She is getting used to working nights.",
+			"She is getting used to work nights.",
+			"She is getting used to worked nights.",
+			"She is getting use to working nights."
+		],
+		"answer": 0,
+		"why": "Used to is followed by a noun or an -ing form, never the bare infinitive."
+	}, {
+		"kind": "choice",
+		"q": "\"I am used to the early shift now.\" What does this mean?",
+		"options": [
+			"The early shift has become normal for me.",
+			"I used the early shift last week.",
+			"I am starting to learn the early shift.",
+			"I usually take the early shift but dislike it."
+		],
+		"answer": 0,
+		"why": "Be used to describes a state: it is familiar now."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u23dialogues.ts
+var B2U23_DIALOGUES = [
+	{
+		"id": "D162",
+		"title_ar": "الجدول",
+		"title_en": "The rota",
+		"scene_ar": "الثلاثاء، غرفة الموظفين، وجدول فيه اسم واحد مرتين.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "There is one name in Friday twice and one name in Monday none.",
+				"ar": "هناك اسم في الجمعة مرتين واسم في الاثنين ولا مرة."
+			},
+			{
+				"who": "B",
+				"en": "The sheet was rearranged on Sunday.",
+				"ar": "أُعيد ترتيب الورقة الأحد."
+			},
+			{
+				"who": "A",
+				"en": "By whom?",
+				"ar": "ومن أعادها؟"
+			},
+			{
+				"who": "B",
+				"en": "By me, and I was in a hurry.",
+				"ar": "أنا، وكنت مستعجلًا."
+			},
+			{
+				"who": "A",
+				"en": "The error is two names in one cell, and the cell is the whole week.",
+				"ar": "الخطأ اسمان في خانة واحدة، والخانة هي الأسبوع كله."
+			},
+			{
+				"who": "B",
+				"en": "Then we fix the cell.",
+				"ar": "إذن نصلح الخانة."
+			},
+			{
+				"who": "A",
+				"en": "We fix the cell and we ask the person who is covering alone.",
+				"ar": "نصلح الخانة ونسأل من يغطّي وحده."
+			},
+			{
+				"who": "B",
+				"en": "She is junior. She can do it.",
+				"ar": "هي أحدث. تستطيع ذلك."
+			},
+			{
+				"who": "A",
+				"en": "She is junior and she is inexperienced, and alone is a different question.",
+				"ar": "هي أحدث وقليلة الخبرة، و«وحده» سؤال آخر."
+			},
+			{
+				"who": "B",
+				"en": "The senior person is off.",
+				"ar": "الأقدم في إجازة."
+			},
+			{
+				"who": "A",
+				"en": "Then I cover, and she stands in with me.",
+				"ar": "إذن أنا أغطّي، وهي تنوب معي."
+			},
+			{
+				"who": "B",
+				"en": "That is two people for one shift.",
+				"ar": "هذان شخصان لوردية واحدة."
+			},
+			{
+				"who": "A",
+				"en": "That is two people for one shift, once.",
+				"ar": "شخصان لوردية واحدة، مرة واحدة."
+			},
+			{
+				"who": "B",
+				"en": "And the cost?",
+				"ar": "والتكلفة؟"
+			},
+			{
+				"who": "A",
+				"en": "The cost is one shift and the alternative is a night she remembers.",
+				"ar": "التكلفة وردية واحدة، والبديل ليلة تتذكّرها."
+			},
+			{
+				"who": "B",
+				"en": "Put it in writing and I will sign it.",
+				"ar": "اكتبها وسأوقّعها."
+			},
+			{
+				"who": "A",
+				"en": "I will put it in writing, and I will add the sentence about punctuality.",
+				"ar": "سأكتبها، وسأضيف الجملة عن الالتزام بالوقت."
+			},
+			{
+				"who": "B",
+				"en": "What sentence?",
+				"ar": "أيّ جملة؟"
+			},
+			{
+				"who": "A",
+				"en": "That the rota measures arrival and nothing else.",
+				"ar": "أن الجدول يقيس الحضور ولا شيء آخر."
+			},
+			{
+				"who": "B",
+				"en": "Then the rota is honest about what it is.",
+				"ar": "إذن الجدول صادق في ما هو."
+			}
+		]
+	},
+	{
+		"id": "D163",
+		"title_ar": "المشاهدة",
+		"title_en": "The shadowing",
+		"scene_ar": "الخميس، تسليم يستغرق ساعة، ومتعلّمة تكتب كل شيء.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "Do I write it down or do I watch?",
+				"ar": "أكتبه أم أشاهد؟"
+			},
+			{
+				"who": "A",
+				"en": "Watch first, and write the four things you will forget.",
+				"ar": "شاهدي أولًا، واكتبي أربعة أشياء ستنسينها."
+			},
+			{
+				"who": "B",
+				"en": "I am used to writing everything.",
+				"ar": "أنا معتادة على كتابة كل شيء."
+			},
+			{
+				"who": "A",
+				"en": "Then you are used to the wrong thing.",
+				"ar": "إذن أنت معتادة على الشيء الخطأ."
+			},
+			{
+				"who": "B",
+				"en": "How long before it feels normal?",
+				"ar": "كم قبل أن يصير الأمر طبيعيًا؟"
+			},
+			{
+				"who": "A",
+				"en": "Four months. Nobody tells you that in the first week.",
+				"ar": "أربعة أشهر. لا يقول لك أحد ذلك في الأسبوع الأول."
+			},
+			{
+				"who": "B",
+				"en": "And the night shift?",
+				"ar": "ووردية الليل؟"
+			},
+			{
+				"who": "A",
+				"en": "You get used to the hours in three weeks. You do not get used to being alone.",
+				"ar": "تتعوّدين على الساعات في ثلاثة أسابيع. ولا تتعوّدين على الوحدة."
+			},
+			{
+				"who": "B",
+				"en": "Am I alone on Friday?",
+				"ar": "هل أكون وحدي الجمعة؟"
+			},
+			{
+				"who": "A",
+				"en": "You sit in with me on Friday and you take Monday.",
+				"ar": "تحضرين معي الجمعة وتتولّين الاثنين."
+			},
+			{
+				"who": "B",
+				"en": "That is not what the rota says.",
+				"ar": "هذا ليس ما يقوله الجدول."
+			},
+			{
+				"who": "A",
+				"en": "The rota says Friday. I am telling you Monday.",
+				"ar": "الجدول يقول الجمعة. أنا أقول لك الاثنين."
+			},
+			{
+				"who": "B",
+				"en": "Will the supervisor sign that?",
+				"ar": "هل يوقّع المشرف على ذلك؟"
+			},
+			{
+				"who": "A",
+				"en": "The supervisor signed it this morning, because I put it in writing.",
+				"ar": "وقّع المشرف عليها هذا الصباح، لأنني كتبتها."
+			},
+			{
+				"who": "B",
+				"en": "What do I do on Monday that I cannot do on Friday?",
+				"ar": "ماذا أفعل الاثنين ولا أستطيع فعله الجمعة؟"
+			},
+			{
+				"who": "A",
+				"en": "Monday is quiet and Friday is not. You learn on quiet days.",
+				"ar": "الاثنين هادئ والجمعة ليست كذلك. تتعلّمين في الأيام الهادئة."
+			},
+			{
+				"who": "B",
+				"en": "And if it goes wrong on Monday?",
+				"ar": "وإن ساء الأمر الاثنين؟"
+			},
+			{
+				"who": "A",
+				"en": "Then it goes wrong quietly, and quietly is the whole point.",
+				"ar": "إذن يسوء بهدوء، والهدوء هو الغرض كله."
+			},
+			{
+				"who": "B",
+				"en": "Who do I call?",
+				"ar": "بمن أتصل؟"
+			},
+			{
+				"who": "A",
+				"en": "Me, and I will answer, and I will not sigh.",
+				"ar": "بي، وسأجيب، ولن أتنفّس بضيق."
+			},
+			{
+				"who": "B",
+				"en": "Then I am less nervous than I was an hour ago.",
+				"ar": "إذن أنا أقل توتّرًا مما كنت قبل ساعة."
+			}
+		]
+	},
+	{
+		"id": "D164",
+		"title_ar": "الترقّي",
+		"title_en": "The promotion",
+		"scene_ar": "الجمعة، مكتب، ومنصب يُعرض على من تؤدّيه أصلًا.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "The vacancy is yours if you want it.",
+				"ar": "الوظيفة الشاغرة لك إن أردتها."
+			},
+			{
+				"who": "A",
+				"en": "I have done it for a year without the title.",
+				"ar": "أدّيتها سنة بلا مسمّى."
+			},
+			{
+				"who": "B",
+				"en": "And now it has a title and a salary.",
+				"ar": "والآن لها مسمّى وراتب."
+			},
+			{
+				"who": "A",
+				"en": "Does it have the hours?",
+				"ar": "وهل لها الساعات؟"
+			},
+			{
+				"who": "B",
+				"en": "It is full-time.",
+				"ar": "إنها بدوام كامل."
+			},
+			{
+				"who": "A",
+				"en": "I am part-time and I cover two full weeks a month.",
+				"ar": "أنا بدوام جزئي وأغطّي أسبوعين كاملين في الشهر."
+			},
+			{
+				"who": "B",
+				"en": "Full-time means the rota can rely on you.",
+				"ar": "دوام كامل يعني أن الجدول يستطيع الاعتماد عليك."
+			},
+			{
+				"who": "A",
+				"en": "The rota already relies on me, and it does not pay for it.",
+				"ar": "الجدول يعتمد عليّ أصلًا ولا يدفع ثمن ذلك."
+			},
+			{
+				"who": "B",
+				"en": "Then take the post and change the rota.",
+				"ar": "إذن خذي المنصب وغيّري الجدول."
+			},
+			{
+				"who": "A",
+				"en": "I would be sitting in meetings instead of on the floor.",
+				"ar": "سأكون في الاجتماعات بدلًا من الأرض."
+			},
+			{
+				"who": "B",
+				"en": "That is what moving up means.",
+				"ar": "هذا هو معنى الترقّي."
+			},
+			{
+				"who": "A",
+				"en": "I am used to the floor. I am not used to the meetings.",
+				"ar": "أنا معتادة على الأرض. ولست معتادة على الاجتماعات."
+			},
+			{
+				"who": "B",
+				"en": "You will get used to them in a month.",
+				"ar": "ستتعوّدين عليها في شهر."
+			},
+			{
+				"who": "A",
+				"en": "Everybody says a month. The learner was told four.",
+				"ar": "الجميع يقول شهرًا. قيل للمتعلّمة أربعة."
+			},
+			{
+				"who": "B",
+				"en": "Do you want it or not?",
+				"ar": "تريدينها أم لا؟"
+			},
+			{
+				"who": "A",
+				"en": "I want it with the floor in it.",
+				"ar": "أريدها وفيها الأرض."
+			},
+			{
+				"who": "B",
+				"en": "The post does not come in pieces.",
+				"ar": "المنصب لا يأتي مُقطّعًا."
+			},
+			{
+				"who": "A",
+				"en": "Then I want it, and I want the first month written down.",
+				"ar": "إذن أريدها، وأريد الشهر الأول مكتوبًا."
+			},
+			{
+				"who": "B",
+				"en": "Written down how?",
+				"ar": "مكتوبًا كيف؟"
+			},
+			{
+				"who": "A",
+				"en": "What I am responsible for in week one, and what I am not.",
+				"ar": "ما أنا مسؤولة عنه في الأسبوع الأول، وما لست مسؤولة عنه."
+			},
+			{
+				"who": "B",
+				"en": "That is a fair request.",
+				"ar": "هذا طلب عادل."
+			},
+			{
+				"who": "A",
+				"en": "It is a thorough one, and thorough is what you are promoting.",
+				"ar": "إنه طلب شامل، والشامل هو ما ترقّينه."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u23.ts
+var B2U23_AR = {
+	"B2U23-1": "يغطّي وردية",
+	"B2U23-2": "أقدم وأعلى",
+	"B2U23-3": "أحدث وأدنى",
+	"B2U23-4": "وظيفة شاغرة",
+	"B2U23-5": "مؤهّل",
+	"B2U23-6": "يتأهّل",
+	"B2U23-7": "ماهر",
+	"B2U23-8": "قليل الخبرة",
+	"B2U23-9": "مبادرة",
+	"B2U23-10": "مهمّة",
+	"B2U23-11": "الالتزام بالوقت",
+	"B2U23-12": "بدوام جزئي",
+	"B2U23-13": "بدوام كامل",
+	"B2U23-14": "بمرونة",
+	"B2U23-15": "يعيد ترتيب",
+	"B2U23-16": "متلهّف",
+	"B2U23-17": "طَموح",
+	"B2U23-18": "يُعتمد عليه",
+	"B2U23-19": "غير مسؤول",
+	"B2U23-20": "شامل ودقيق",
+	"B2U23-21": "يجهّز",
+	"B2U23-22": "تحضير",
+	"B2U23-23": "تحسّن",
+	"B2U23-24": "تعلّم",
+	"B2U23-25": "متعلّم",
+	"B2U23-26": "ثقة بالنفس",
+	"B2U23-27": "بثقة",
+	"B2U23-28": "بصبر",
+	"B2U23-29": "ثناء",
+	"B2U23-30": "يهنّئ",
+	"B2U23-31": "منهك",
+	"B2U23-32": "خطأ",
+	"B2U23-33": "ينوب عن",
+	"B2U23-34": "يترقّى",
+	"B2U23-35": "يحضر للمشاهدة والتعلّم"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -60065,7 +61037,8 @@ var UNITS = [
 	B2U19,
 	B2U20,
 	B2U21,
-	B2U22
+	B2U22,
+	B2U23
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -60103,7 +61076,8 @@ var AR_FILES = {
 	B2U19: B2U19_AR,
 	B2U20: B2U20_AR,
 	B2U21: B2U21_AR,
-	B2U22: B2U22_AR
+	B2U22: B2U22_AR,
+	B2U23: B2U23_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -60152,7 +61126,8 @@ var D = {
 		B2U19_UNIT,
 		B2U20_UNIT,
 		B2U21_UNIT,
-		B2U22_UNIT
+		B2U22_UNIT,
+		B2U23_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -60194,7 +61169,8 @@ var D = {
 		...B2U19_GRAMMAR,
 		...B2U20_GRAMMAR,
 		...B2U21_GRAMMAR,
-		...B2U22_GRAMMAR
+		...B2U22_GRAMMAR,
+		...B2U23_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -60236,7 +61212,8 @@ var D = {
 		...B2U19_DIALOGUES,
 		...B2U20_DIALOGUES,
 		...B2U21_DIALOGUES,
-		...B2U22_DIALOGUES
+		...B2U22_DIALOGUES,
+		...B2U23_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -60278,7 +61255,8 @@ var D = {
 		...B2U19_PATTERNS,
 		...B2U20_PATTERNS,
 		...B2U21_PATTERNS,
-		...B2U22_PATTERNS
+		...B2U22_PATTERNS,
+		...B2U23_PATTERNS
 	]
 };
 // src/ar.ts
@@ -66096,6 +67074,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"it will say so in writing.\""
 		}
+	],
+	D162: [
+		{
+			q: "In Listening 1, what is the error in the rota?",
+			options: [
+				"One name appears twice on Friday and one not at all on Monday.",
+				"Two people are on the same shift.",
+				"The senior person was left off.",
+				"Friday and Monday are swapped."
+			],
+			answer: 0,
+			why: "\"There is one name in Friday twice and one name in Monday none.\""
+		},
+		{
+			q: "Why does Hana refuse to leave the junior alone?",
+			options: [
+				"She is junior and inexperienced, and alone is a different question.",
+				"She is on holiday that day.",
+				"The supervisor asked her not to.",
+				"She has not been trained."
+			],
+			answer: 0,
+			why: "\"She is junior and she is inexperienced, and alone is a different question.\""
+		},
+		{
+			q: "What does Hana add to the written note?",
+			options: [
+				"That the rota measures arrival and nothing else.",
+				"That the supervisor was in a hurry.",
+				"That the shift needs two people always.",
+				"That punctuality should not be measured."
+			],
+			answer: 0,
+			why: "\"That the rota measures arrival and nothing else.\""
+		}
+	],
+	D163: [
+		{
+			q: "In Listening 2, why does Hana move the learner from Friday to Monday?",
+			options: [
+				"Monday is quiet, and quiet is where you learn.",
+				"Friday is the learner's day off.",
+				"The supervisor refused to sign Friday.",
+				"The rota changed overnight."
+			],
+			answer: 0,
+			why: "\"Monday is quiet and Friday is not. You learn on quiet days.\""
+		},
+		{
+			q: "What does Hana say you do not get used to?",
+			options: [
+				"Being alone.",
+				"The hours.",
+				"The handover.",
+				"The writing."
+			],
+			answer: 0,
+			why: "\"You get used to the hours in three weeks. You do not get used to being alone.\""
+		},
+		{
+			q: "Why did the supervisor sign the change?",
+			options: [
+				"Because Hana put it in writing.",
+				"Because the learner asked.",
+				"Because the rota was wrong.",
+				"Because Friday was busy."
+			],
+			answer: 0,
+			why: "\"because I put it in writing.\""
+		}
+	],
+	D164: [
+		{
+			q: "In Listening 3, what does Hana ask for before accepting the post?",
+			options: [
+				"The first month's responsibilities written down.",
+				"A higher salary.",
+				"Fewer meetings.",
+				"The rota changed before she starts."
+			],
+			answer: 0,
+			why: "\"I want it, and I want the first month written down.\""
+		},
+		{
+			q: "Why does Hana hesitate about the post?",
+			options: [
+				"It takes her off the floor and into meetings.",
+				"The salary is lower.",
+				"It is part-time.",
+				"It is in another building."
+			],
+			answer: 0,
+			why: "\"I would be sitting in meetings instead of on the floor.\""
+		},
+		{
+			q: "What does the manager call her request?",
+			options: [
+				"A fair request.",
+				"An impossible one.",
+				"A delay.",
+				"A condition of the rota."
+			],
+			answer: 0,
+			why: "\"That is a fair request.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -66659,6 +67742,18 @@ var LISTEN_ROLES = {
 		b: "المحامي",
 		c: "الممثّل"
 	},
+	D162: {
+		a: "هنا",
+		b: "المشرف"
+	},
+	D163: {
+		a: "هنا",
+		b: "المتعلّمة"
+	},
+	D164: {
+		a: "هنا",
+		b: "المدير"
+	},
 	D123: {
 		a: "سلمى",
 		b: "يوسف"
@@ -66824,6 +67919,9 @@ var DLG_AUDIO = {
 	D159: "/assets/D159-bmuAqswm.mp3",
 	D160: "/assets/D160-5GR50Q78.mp3",
 	D161: "/assets/D161-lr8Q6Dbs.mp3",
+	D162: "/assets/D162-CHlFsofV.mp3",
+	D163: "/assets/D163-Bnwz1F_B.mp3",
+	D164: "/assets/D164-LnKtWfhr.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -70956,6 +72054,181 @@ var B2U22_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u23exam.ts
+var B2U23_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "I can ___ Friday, and I cannot cover the weekend as well.",
+		"options": [
+			"cover",
+			"rearrange",
+			"qualify",
+			"congratulate"
+		],
+		"answer": 0,
+		"why": "To cover is to do somebody's shift while they are away."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "She is ___ and she has done the job for a year without the title.",
+		"options": [
+			"qualified",
+			"exhausted",
+			"junior",
+			"eager"
+		],
+		"answer": 0,
+		"why": "Qualified means having the paper that allows the job."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ was posted internally for a week and then posted outside.",
+		"options": [
+			"vacancy",
+			"task",
+			"error",
+			"praise"
+		],
+		"answer": 0,
+		"why": "A vacancy is the post that is open."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The advert says you must work ___, which means the rota decides.",
+		"options": [
+			"flexibly",
+			"patiently",
+			"confidently",
+			"thoroughly"
+		],
+		"answer": 0,
+		"why": "Flexibly means in hours that move when the work moves."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Her handover is ___, and a ___ handover is a training course.",
+		"options": [
+			"thorough",
+			"junior",
+			"part-time",
+			"irresponsible"
+		],
+		"answer": 0,
+		"why": "Thorough means every part of it done."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "She ___ for the supervisor for two days and the two days changed the rota.",
+		"options": [
+			"stood in",
+			"moved up",
+			"sat in",
+			"got up"
+		],
+		"answer": 0,
+		"why": "To stand in is to do somebody's job for a short time."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ on the handover for a week before you take one.",
+		"options": [
+			"Sit in",
+			"Stand in",
+			"Move up",
+			"Get up"
+		],
+		"answer": 0,
+		"why": "To sit in is to attend in order to watch and learn."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence is correct?",
+		"options": [
+			"She is getting used to working nights.",
+			"She is getting used to work nights.",
+			"She is getting used to worked nights.",
+			"She is getting use to working nights."
+		],
+		"answer": 0,
+		"why": "Used to is followed by a noun or an -ing form."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“I am used to the early shift now.” What does this mean?",
+		"options": [
+			"The early shift has become normal for me.",
+			"I used the early shift last week.",
+			"I am starting to learn the early shift.",
+			"I usually take the early shift but dislike it."
+		],
+		"answer": 0,
+		"why": "Be used to describes a state: it is familiar now."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **get up** correctly?",
+		"options": [
+			"I get up at four when the early shift is mine.",
+			"I get up the early shift at four.",
+			"The rota was got up by the manager.",
+			"I get up to four when the early shift is mine."
+		],
+		"answer": 0,
+		"why": "Get up is intransitive here and takes at + time."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what is the error in the rota?",
+		"options": [
+			"One name appears twice on Friday and one not at all on Monday.",
+			"Two people are on the same shift.",
+			"The senior person was left off.",
+			"Friday and Monday are swapped."
+		],
+		"answer": 0,
+		"why": "\"There is one name in Friday twice and one name in Monday none.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, why does Hana move the learner from Friday to Monday?",
+		"options": [
+			"Monday is quiet, and quiet is where you learn.",
+			"Friday is the learner's day off.",
+			"The supervisor refused to sign Friday.",
+			"The rota changed overnight."
+		],
+		"answer": 0,
+		"why": "\"Monday is quiet and Friday is not. You learn on quiet days.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does Hana ask for before accepting the post?",
+		"options": [
+			"The first month's responsibilities written down.",
+			"A higher salary.",
+			"Fewer meetings.",
+			"The rota changed before she starts."
+		],
+		"answer": 0,
+		"why": "\"I want it, and I want the first month written down.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -71005,7 +72278,8 @@ var UNIT_DIALOGUE = {
 	B2U19: "D150",
 	B2U20: "D153",
 	B2U21: "D156",
-	B2U22: "D159"
+	B2U22: "D159",
+	B2U23: "D162"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -71264,6 +72538,11 @@ var UNIT_TEXTS = {
 		"D159",
 		"D160",
 		"D161"
+	],
+	B2U23: [
+		"D162",
+		"D163",
+		"D164"
 	]
 };
 // src/UnitExam.tsx
@@ -71315,6 +72594,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U23") return B2U23_EXAM.map(resolveStored);
 	if (unitId === "B2U22") return B2U22_EXAM.map(resolveStored);
 	if (unitId === "B2U21") return B2U21_EXAM.map(resolveStored);
 	if (unitId === "B2U20") return B2U20_EXAM.map(resolveStored);
