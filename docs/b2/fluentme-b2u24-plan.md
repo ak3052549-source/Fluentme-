@@ -23,15 +23,17 @@ the work on it, and the number; narrow is the complaint. blind and blindness are
 both in because one is the person and the other is the condition; deaf is in and
 deafness is not in the list, so it is absent rather than invented. caption and
 subtitle are both in because one is for the deaf audience and one is for the
-translation, and they are not the same job.
+translation, and they are not the same job. The verb disable is not a card: the
+adjective is the one the sign uses and the verb is already taught in the sense of
+switching something off.
 
 ## Sections
 Five, 7/7/7/6/6 singles and two phrasal cards, 35 in total:
 1. `المدخل` (1-7): wheelchair, ramp, doorway, stair, slope, width, narrow
 2. `المكان` (8-14): wide, widen, aisle, stage, audience, crowd, step
 3. `المساعدة` (15-21): assist, helper, helpful, unhelpful, helpless, support, supportive
-4. `من يحتاج` (22-28): disabled, disable, blind, deaf, blindness, eyesight, impair
-5. `الوسائل` (29-35): caption, subtitle, elderly, companion, accompany, accessibility,
+4. `من يحتاج` (22-27): disabled, blind, deaf, blindness, eyesight, impair
+5. `الوسائل` (28-35): caption, subtitle, elderly, companion, accompany, accessibility,
    then step in and back up
 
 ## Still to write
