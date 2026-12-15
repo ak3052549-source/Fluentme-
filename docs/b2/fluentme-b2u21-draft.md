@@ -114,7 +114,7 @@ _Tuesday, a studio, and a minister who has agreed to twenty minutes._
 10. Minister: That was a mistake at the ground. | كان ذلك خطأً على الأرض.
 11. Interviewer: Admittedly a mistake. Was it reported to you? | مع التسليم بأنه خطأ. هل أُبلغتم به؟
 12. Minister: It reached the office on Wednesday. | وصل المكتب الأربعاء.
-13. Interviewer: So you knew on Wednesday and the country knew on Friday. | إذن عرفتم الأربعاء وعرف البلد الجمعة.
+13. Interviewer: So the office knew on Wednesday and the country knew on Friday. | إذن عرف المكتب الأربعاء وعرف البلد الجمعة.
 14. Minister: The country knew on Thursday. | عرف البلد الخميس.
 15. Interviewer: The paper printed it on Friday. | الصحيفة نشرته الجمعة.
 16. Minister: Then the country knew on Friday. | إذن عرف البلد الجمعة.

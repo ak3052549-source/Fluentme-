@@ -30389,6 +30389,978 @@ var B2U20_AR = {
 	"B2U20-34": "يتبيّن",
 	"B2U20-35": "يظهر فجأة"
 };
+// src/data/b2u21.ts
+var B2U21 = [
+	{
+		"id": "B2U21-1",
+		"unit": "B2U21",
+		"en": "interviewer",
+		"pos": "اسم",
+		"sense": "the person asking the questions",
+		"ex_en": "The interviewer asked it once, quietly, and then waited",
+		"ex_ar": "طرح المحاوِر السؤال مرة واحدة، بهدوء، ثم انتظر.",
+		"section": "B2U21S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-2",
+		"unit": "B2U21",
+		"en": "correspondent",
+		"pos": "اسم",
+		"sense": "the reporter who covers one subject or place",
+		"ex_en": "The correspondent had covered the ministry for nine years and knew the sentence by heart",
+		"ex_ar": "كان المراسل المختصّ يغطّي الوزارة تسع سنوات ويعرف الجملة عن ظهر قلب.",
+		"section": "B2U21S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-3",
+		"unit": "B2U21",
+		"en": "challenging",
+		"pos": "صفة",
+		"sense": "difficult in a way that tests you",
+		"ex_en": "The question was challenging and it was not rude, and that is the craft",
+		"ex_ar": "كان السؤال صعبًا ومحرجًا ولم يكن وقحًا، وهذه هي الصنعة.",
+		"section": "B2U21S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-4",
+		"unit": "B2U21",
+		"en": "demanding",
+		"pos": "صفة",
+		"sense": "asking a lot of you",
+		"ex_en": "He is a demanding interviewer, and the interview is shorter because of it",
+		"ex_ar": "هو محاوِر متطلّب، والمقابلة أقصر بسبب ذلك.",
+		"section": "B2U21S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-5",
+		"unit": "B2U21",
+		"en": "sharply",
+		"pos": "ظرف",
+		"sense": "in a way that cuts",
+		"ex_en": "She asked sharply, once, and the room changed",
+		"ex_ar": "سألت بحِدّة، مرة واحدة، فتغيّرت الغرفة.",
+		"section": "B2U21S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-6",
+		"unit": "B2U21",
+		"en": "intense",
+		"pos": "صفة",
+		"sense": "very strong, with no let-up",
+		"ex_en": "Twenty minutes of intense questions and no water on the table",
+		"ex_ar": "عشرون دقيقة من أسئلة مكثّفة ولا ماء على الطاولة.",
+		"section": "B2U21S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-7",
+		"unit": "B2U21",
+		"en": "awkward",
+		"pos": "صفة",
+		"sense": "uncomfortable in a way everybody can see",
+		"ex_en": "There was an awkward pause and nobody filled it, which was the point",
+		"ex_ar": "كان هناك صمت محرج ولم يملأه أحد، وهذا هو المقصود.",
+		"section": "B2U21S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-8",
+		"unit": "B2U21",
+		"en": "accusation",
+		"pos": "اسم",
+		"sense": "the claim that someone did it, made to their face",
+		"ex_en": "The accusation was in the second question, and the answer never reached it",
+		"ex_ar": "كان الاتّهام في السؤال الثاني، والجواب لم يصله قط.",
+		"section": "B2U21S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-9",
+		"unit": "B2U21",
+		"en": "accuse",
+		"pos": "فعل",
+		"sense": "to say someone did it",
+		"ex_en": "Do not accuse him; ask him what he did on the ninth",
+		"ex_ar": "لا تتّهمه؛ اسأله ماذا فعل في التاسع.",
+		"section": "B2U21S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-10",
+		"unit": "B2U21",
+		"en": "deny",
+		"pos": "فعل",
+		"sense": "to say it is not true",
+		"ex_en": "He denied it twice, and the second time he explained instead",
+		"ex_ar": "نفاه مرتين، وفي المرة الثانية شرح بدلًا من أن ينفي.",
+		"section": "B2U21S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-11",
+		"unit": "B2U21",
+		"en": "acknowledge",
+		"pos": "فعل",
+		"sense": "to admit that a point is true",
+		"ex_en": "He acknowledged the date and not the decision, which is half an answer",
+		"ex_ar": "اعترف بالتاريخ لا بالقرار، وهذا نصف جواب.",
+		"section": "B2U21S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-12",
+		"unit": "B2U21",
+		"en": "concede",
+		"pos": "فعل",
+		"sense": "to admit a point you would rather not",
+		"ex_en": "She conceded the point and then took it back in the next sentence",
+		"ex_ar": "سلّمت بالنقطة ثم استعادتها في الجملة التالية.",
+		"section": "B2U21S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-13",
+		"unit": "B2U21",
+		"en": "defence",
+		"pos": "اسم",
+		"sense": "what you say when you are challenged",
+		"ex_en": "His defence was that everybody did it, which is not a defence",
+		"ex_ar": "كان دفاعه أن الجميع فعلها، وهذا ليس دفاعًا.",
+		"section": "B2U21S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-14",
+		"unit": "B2U21",
+		"en": "assert",
+		"pos": "فعل",
+		"sense": "to state something firmly, without proving it",
+		"ex_en": "He asserted it three times, and three times is not evidence",
+		"ex_ar": "جزم به ثلاث مرات، وثلاث مرات ليست دليلًا.",
+		"section": "B2U21S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-15",
+		"unit": "B2U21",
+		"en": "contradict",
+		"pos": "فعل",
+		"sense": "to say the opposite of what was said",
+		"ex_en": "The second answer contradicts the first, and the first is on tape",
+		"ex_ar": "الجواب الثاني يناقض الأول، والأول مسجّل.",
+		"section": "B2U21S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-16",
+		"unit": "B2U21",
+		"en": "contradictory",
+		"pos": "صفة",
+		"sense": "said of two statements that cannot both be true",
+		"ex_en": "The two statements are contradictory and both were made under his name",
+		"ex_ar": "العبارتان متناقضتان وكلتاهما صدرت باسمه.",
+		"section": "B2U21S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-17",
+		"unit": "B2U21",
+		"en": "refute",
+		"pos": "فعل",
+		"sense": "to prove the claim wrong",
+		"ex_en": "To refute it you need the document, not the tone",
+		"ex_ar": "لدحضه تحتاج الوثيقة، لا النبرة.",
+		"section": "B2U21S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-18",
+		"unit": "B2U21",
+		"en": "criticism",
+		"pos": "اسم",
+		"sense": "the judgement that something is wrong",
+		"ex_en": "The criticism is not that he lied but that he did not check",
+		"ex_ar": "النقد ليس أنه كذب بل أنه لم يتحقّق.",
+		"section": "B2U21S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-19",
+		"unit": "B2U21",
+		"en": "criticise",
+		"pos": "فعل",
+		"sense": "to say what is wrong with it",
+		"ex_en": "You can criticise the decision without criticising the person",
+		"ex_ar": "يمكنك أن تنتقد القرار دون أن تنتقد الشخص.",
+		"section": "B2U21S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-20",
+		"unit": "B2U21",
+		"en": "argument",
+		"pos": "اسم",
+		"sense": "the reasons given for a position",
+		"ex_en": "His argument has three steps and the third one is missing",
+		"ex_ar": "لحجّته ثلاث خطوات والثالثة غائبة.",
+		"section": "B2U21S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-21",
+		"unit": "B2U21",
+		"en": "argue",
+		"pos": "فعل",
+		"sense": "to give reasons for a position",
+		"ex_en": "She argued from the timetable, which nobody could dispute",
+		"ex_ar": "حاجّت بالجدول الزمني، ولم يستطع أحد الطعن فيه.",
+		"section": "B2U21S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-22",
+		"unit": "B2U21",
+		"en": "hesitate",
+		"pos": "فعل",
+		"sense": "to pause before answering",
+		"ex_en": "He hesitated for two seconds, and two seconds is an answer",
+		"ex_ar": "تردّد ثانيتين، والثانيتان جواب.",
+		"section": "B2U21S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-23",
+		"unit": "B2U21",
+		"en": "hesitation",
+		"pos": "اسم",
+		"sense": "the pause itself",
+		"ex_en": "The hesitation came before the name, not before the date",
+		"ex_ar": "جاء التردّد قبل الاسم، لا قبل التاريخ.",
+		"section": "B2U21S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-24",
+		"unit": "B2U21",
+		"en": "silence",
+		"pos": "اسم",
+		"sense": "the pause that says more than the answer",
+		"ex_en": "The silence lasted four seconds and the interviewer let it last",
+		"ex_ar": "استمرّ الصمت أربع ثوانٍ وتركه المحاوِر يستمر.",
+		"section": "B2U21S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-25",
+		"unit": "B2U21",
+		"en": "nervously",
+		"pos": "ظرف",
+		"sense": "in a way that shows the strain",
+		"ex_en": "He laughed nervously and looked at somebody off camera",
+		"ex_ar": "ضحك بتوتّر ونظر إلى أحد خارج الكادر.",
+		"section": "B2U21S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-26",
+		"unit": "B2U21",
+		"en": "tense",
+		"pos": "صفة",
+		"sense": "tight, with something about to break",
+		"ex_en": "The room was tense for a minute and then the questions got easier",
+		"ex_ar": "كانت الغرفة متوتّرة دقيقة ثم صارت الأسئلة أسهل.",
+		"section": "B2U21S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-27",
+		"unit": "B2U21",
+		"en": "convinced",
+		"pos": "صفة",
+		"sense": "sure, after hearing the reasons",
+		"ex_en": "I am not convinced, and I am willing to be",
+		"ex_ar": "لست مقتنعًا، وأنا مستعدّ أن أقتنع.",
+		"section": "B2U21S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-28",
+		"unit": "B2U21",
+		"en": "admittedly",
+		"pos": "ظرف",
+		"sense": "a word that admits a point before answering it",
+		"ex_en": "Admittedly the letter is late, and it is still the only letter",
+		"ex_ar": "مع التسليم بأن الرسالة متأخّرة، وهي مع ذلك الرسالة الوحيدة.",
+		"section": "B2U21S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-29",
+		"unit": "B2U21",
+		"en": "confront",
+		"pos": "فعل",
+		"sense": "to put the question to someone directly",
+		"ex_en": "She confronted him with the date, and he asked for water",
+		"ex_ar": "واجهته بالتاريخ، فطلب ماءً.",
+		"section": "B2U21S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-30",
+		"unit": "B2U21",
+		"en": "refusal",
+		"pos": "اسم",
+		"sense": "the answer that is no",
+		"ex_en": "The refusal was polite, complete, and the fourth one this month",
+		"ex_ar": "كان الرفض مؤدّبًا وكاملًا والرابع هذا الشهر.",
+		"section": "B2U21S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-31",
+		"unit": "B2U21",
+		"en": "repeatedly",
+		"pos": "ظرف",
+		"sense": "again and again",
+		"ex_en": "He was asked repeatedly and answered once",
+		"ex_ar": "سُئل مرارًا وأجاب مرة.",
+		"section": "B2U21S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-32",
+		"unit": "B2U21",
+		"en": "dissident",
+		"pos": "اسم",
+		"sense": "someone who publicly disagrees with the authority",
+		"ex_en": "The dissident said the same thing in 2019 and nobody printed it",
+		"ex_ar": "قال المعارض الشيء نفسه في 2019 ولم ينشره أحد.",
+		"section": "B2U21S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-33",
+		"unit": "B2U21",
+		"en": "point out",
+		"pos": "فعل مركب",
+		"sense": "draw attention to a fact",
+		"ex_en": "She pointed out that the figure had already been corrected",
+		"ex_ar": "أشارت إلى أن الرقم صُحّح أصلًا.",
+		"section": "B2U21S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-34",
+		"unit": "B2U21",
+		"en": "bring up",
+		"pos": "فعل مركب",
+		"sense": "raise a subject for discussion",
+		"ex_en": "He brought up the report and the minister changed the subject",
+		"ex_ar": "أثار التقرير فغيّر الوزير الموضوع.",
+		"section": "B2U21S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U21-35",
+		"unit": "B2U21",
+		"en": "shoot down",
+		"pos": "فعل مركب",
+		"sense": "reject an idea or a claim firmly",
+		"ex_en": "She shot down the excuse in one sentence and moved on",
+		"ex_ar": "رفضت العذر بقوة في جملة واحدة ومضت.",
+		"section": "B2U21S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U21_PATTERNS = [{
+	"id": "B2U21-P1",
+	"unit": "B2U21",
+	"frame": "go away",
+	"title_ar": "يذهب بعيدًا ويزول",
+	"en": "The story will not go away while the date stays wrong.",
+	"ar": "لن تزول القصة ما دام التاريخ خاطئًا.",
+	"when_ar": "نستخدم go away للأشياء التي تزول أو تختفي، كالألم والقلق والقصة التي يريد أحدهم أن تُنسى. والفعل لازم، فلا يأتي بعده مفعول.",
+	"examples": [
+		{
+			"en": "The story will not go away while the date stays wrong.",
+			"ok": true
+		},
+		{
+			"en": "She asked him to go away and come back with the document.",
+			"ok": true
+		},
+		{
+			"en": "The pain went away after the correction, which tells you what the pain was.",
+			"ok": true
+		},
+		{
+			"en": "They went away the story by correcting the date.",
+			"ok": false,
+			"why_ar": "go away لا تأخذ مفعولًا؛ الصواب they made the story go away"
+		},
+		{
+			"en": "The story was gone away by the correction.",
+			"ok": false,
+			"why_ar": "go away فعل لازم في هذا المعنى، ولا يُبنى للمجهول"
+		}
+	]
+}];
+var B2U21_UNIT = {
+	"id": "B2U21",
+	"level": "B2",
+	"title_ar": "إجراء مقابلة نقدية",
+	"title_en": "Challenge a claim in interview",
+	"goal_ar": "تجري مقابلة نقدية: تطرح السؤال الصعب دون إهانة، وتسمع التهرّب كما هو، وتجعل الجواب يقول ما لا يريد قوله.",
+	"vocab_ids": [
+		"B2U21-1",
+		"B2U21-2",
+		"B2U21-3",
+		"B2U21-4",
+		"B2U21-5",
+		"B2U21-6",
+		"B2U21-7",
+		"B2U21-8",
+		"B2U21-9",
+		"B2U21-10",
+		"B2U21-11",
+		"B2U21-12",
+		"B2U21-13",
+		"B2U21-14",
+		"B2U21-15",
+		"B2U21-16",
+		"B2U21-17",
+		"B2U21-18",
+		"B2U21-19",
+		"B2U21-20",
+		"B2U21-21",
+		"B2U21-22",
+		"B2U21-23",
+		"B2U21-24",
+		"B2U21-25",
+		"B2U21-26",
+		"B2U21-27",
+		"B2U21-28",
+		"B2U21-29",
+		"B2U21-30",
+		"B2U21-31",
+		"B2U21-32",
+		"B2U21-33",
+		"B2U21-34",
+		"B2U21-35"
+	],
+	"sections": [
+		{
+			"id": "B2U21S1",
+			"title_ar": "السؤال",
+			"vocab_ids": [
+				"B2U21-1",
+				"B2U21-2",
+				"B2U21-3",
+				"B2U21-4",
+				"B2U21-5",
+				"B2U21-6",
+				"B2U21-7"
+			]
+		},
+		{
+			"id": "B2U21S2",
+			"title_ar": "الاتّهام",
+			"vocab_ids": [
+				"B2U21-8",
+				"B2U21-9",
+				"B2U21-10",
+				"B2U21-11",
+				"B2U21-12",
+				"B2U21-13",
+				"B2U21-14"
+			]
+		},
+		{
+			"id": "B2U21S3",
+			"title_ar": "التناقض",
+			"vocab_ids": [
+				"B2U21-15",
+				"B2U21-16",
+				"B2U21-17",
+				"B2U21-18",
+				"B2U21-19",
+				"B2U21-20",
+				"B2U21-21"
+			]
+		},
+		{
+			"id": "B2U21S4",
+			"title_ar": "الهدوء",
+			"vocab_ids": [
+				"B2U21-22",
+				"B2U21-23",
+				"B2U21-24",
+				"B2U21-25",
+				"B2U21-26",
+				"B2U21-27",
+				"B2U21-28"
+			]
+		},
+		{
+			"id": "B2U21S5",
+			"title_ar": "المواجهة",
+			"vocab_ids": [
+				"B2U21-29",
+				"B2U21-30",
+				"B2U21-31",
+				"B2U21-32",
+				"B2U21-33",
+				"B2U21-34",
+				"B2U21-35"
+			]
+		}
+	]
+};
+// src/data/b2u21grammar.ts
+var B2U21_GRAMMAR = [{
+	"id": "B2G21",
+	"unit": "B2U21",
+	"level": "B2",
+	"order": 118,
+	"guide_before_practice": true,
+	"title_ar": "do/does/did للتوكيد",
+	"title_en": "emphatic do / does / did",
+	"rule_ar": "نستخدم do أو does أو did مع المصدر في الجملة المثبتة للتوكيد أو للردّ على من ينكر، لا للسؤال أو النفي. والمعنى: «إنّي فعلًا…» أو «بلى، حدث».",
+	"forms": [
+		{
+			"label": "did + المصدر في الماضي",
+			"example": "I did ask him about the date."
+		},
+		{
+			"label": "does + المصدر في المضارع",
+			"example": "He does know the number, and he said it on tape."
+		},
+		{
+			"label": "do + المصدر مع الجمع",
+			"example": "They do deny it, and the denial is the story."
+		}
+	],
+	"examples": [
+		"I did ask him about the date.",
+		"He does know the number, and he said it on tape.",
+		"They do deny it, and the denial is the story."
+	],
+	"example": "I did ask him about the date. / He does know the number, and he said it on tape. / They do deny it, and the denial is the story.",
+	"common_mistake_ar": "الخطأ|\nI did asked him about the date.\nالصواب|\nI did ask him about the date.\n",
+	"words_used": ["B2U21-10"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence uses did to insist on something?",
+		"options": [
+			"I did ask him about the date.",
+			"I did not ask him about the date.",
+			"Did I ask him about the date?",
+			"I did asking him about the date."
+		],
+		"answer": 0,
+		"why": "Emphatic do takes the bare infinitive and sits in an affirmative clause."
+	}, {
+		"kind": "choice",
+		"q": "\"They do deny it, and the denial is the story.\" What does do add?",
+		"options": [
+			"Emphasis: they really do deny it.",
+			"A question.",
+			"A negative.",
+			"Nothing; it is a mistake."
+		],
+		"answer": 0,
+		"why": "Do in an affirmative clause adds emphasis, not a question or a negative."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u21dialogues.ts
+var B2U21_DIALOGUES = [
+	{
+		"id": "D156",
+		"title_ar": "المقابلة",
+		"title_en": "The interview",
+		"scene_ar": "الثلاثاء، استوديو، ووزير وافق على عشرين دقيقة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Minister, the figure was four hundred and now it is sixty.",
+				"ar": "معالي الوزير، كان الرقم أربع مئة وصار الآن ستين."
+			},
+			{
+				"who": "B",
+				"en": "The figure was corrected as soon as we knew.",
+				"ar": "صُحّح الرقم بمجرد أن عرفنا."
+			},
+			{
+				"who": "A",
+				"en": "When did you know?",
+				"ar": "ومتى عرفتم؟"
+			},
+			{
+				"who": "B",
+				"en": "The correction was issued on Thursday.",
+				"ar": "صدر التصحيح الخميس."
+			},
+			{
+				"who": "A",
+				"en": "I did ask when you knew, not when you published.",
+				"ar": "سألت متى عرفتم، لا متى نشرتم."
+			},
+			{
+				"who": "B",
+				"en": "Those are close together.",
+				"ar": "هذان أمران متقاربان."
+			},
+			{
+				"who": "A",
+				"en": "They are four days apart.",
+				"ar": "بينهما أربعة أيام."
+			},
+			{
+				"who": "B",
+				"en": "The process is demanding.",
+				"ar": "الإجراء متطلّب."
+			},
+			{
+				"who": "A",
+				"en": "It is. And somebody counted the same gate twice.",
+				"ar": "إنه كذلك. وقد عدّ أحدهم البوّابة نفسها مرتين."
+			},
+			{
+				"who": "B",
+				"en": "That was a mistake at the ground.",
+				"ar": "كان ذلك خطأً على الأرض."
+			},
+			{
+				"who": "A",
+				"en": "Admittedly a mistake. Was it reported to you?",
+				"ar": "مع التسليم بأنه خطأ. هل أُبلغتم به؟"
+			},
+			{
+				"who": "B",
+				"en": "It reached the office on Wednesday.",
+				"ar": "وصل المكتب الأربعاء."
+			},
+			{
+				"who": "A",
+				"en": "So the office knew on Wednesday and the country knew on Friday.",
+				"ar": "إذن عرف المكتب الأربعاء وعرف البلد الجمعة."
+			},
+			{
+				"who": "B",
+				"en": "The country knew on Thursday.",
+				"ar": "عرف البلد الخميس."
+			},
+			{
+				"who": "A",
+				"en": "The paper printed it on Friday.",
+				"ar": "الصحيفة نشرته الجمعة."
+			},
+			{
+				"who": "B",
+				"en": "Then the country knew on Friday.",
+				"ar": "إذن عرف البلد الجمعة."
+			},
+			{
+				"who": "A",
+				"en": "That is the second date you have given.",
+				"ar": "هذا ثاني تاريخ تعطيه."
+			},
+			{
+				"who": "B",
+				"en": "It is one date and I am tired.",
+				"ar": "إنه تاريخ واحد وأنا متعب."
+			},
+			{
+				"who": "A",
+				"en": "I am not accusing you of anything. I am asking which date is true.",
+				"ar": "أنا لا أتّهمك بشيء. أسأل أيّ التاريخين صحيح."
+			},
+			{
+				"who": "B",
+				"en": "Wednesday. We knew on Wednesday.",
+				"ar": "الأربعاء. عرفنا الأربعاء."
+			}
+		]
+	},
+	{
+		"id": "D157",
+		"title_ar": "التحدّي",
+		"title_en": "The challenge",
+		"scene_ar": "الأربعاء، الاستوديو نفسه، ونائب لم يكن يتوقّع الرسالة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "You said the letter did not exist.",
+				"ar": "قلتَ إن الرسالة غير موجودة."
+			},
+			{
+				"who": "B",
+				"en": "I said I had not seen it.",
+				"ar": "قلت إنني لم أرها."
+			},
+			{
+				"who": "A",
+				"en": "You said it did not exist, and here it is.",
+				"ar": "قلتَ إنها غير موجودة، وها هي."
+			},
+			{
+				"who": "B",
+				"en": "Then I was wrong about that.",
+				"ar": "إذن كنت مخطئًا في ذلك."
+			},
+			{
+				"who": "A",
+				"en": "I want to point out that the date on it is the ninth.",
+				"ar": "أريد أن أشير إلى أن التاريخ عليها هو التاسع."
+			},
+			{
+				"who": "B",
+				"en": "The ninth is possible.",
+				"ar": "التاسع ممكن."
+			},
+			{
+				"who": "A",
+				"en": "The ninth is the day before the decision.",
+				"ar": "التاسع هو اليوم السابق للقرار."
+			},
+			{
+				"who": "B",
+				"en": "The decision took weeks.",
+				"ar": "القرار استغرق أسابيع."
+			},
+			{
+				"who": "A",
+				"en": "Then the letter did not decide it.",
+				"ar": "إذن الرسالة لم تحسمه."
+			},
+			{
+				"who": "B",
+				"en": "I did not say it decided it.",
+				"ar": "لم أقل إنها حسمته."
+			},
+			{
+				"who": "A",
+				"en": "You brought it up.",
+				"ar": "أنت أثرتها."
+			},
+			{
+				"who": "B",
+				"en": "Somebody in the office brought it up.",
+				"ar": "أحدهم في المكتب أثارها."
+			},
+			{
+				"who": "A",
+				"en": "And you shot down the suggestion that it mattered.",
+				"ar": "وأنت رفضت بقوة القول بأنها مهمة."
+			},
+			{
+				"who": "B",
+				"en": "I said it was one of many letters.",
+				"ar": "قلت إنها واحدة من رسائل كثيرة."
+			},
+			{
+				"who": "A",
+				"en": "How many were there?",
+				"ar": "وكم كانت؟"
+			},
+			{
+				"who": "B",
+				"en": "I would have to check.",
+				"ar": "عليّ أن أتحقّق."
+			},
+			{
+				"who": "A",
+				"en": "You checked before you came in.",
+				"ar": "أنت تحقّقت قبل أن تدخل."
+			},
+			{
+				"who": "B",
+				"en": "There was a hesitation before that question.",
+				"ar": "كان هناك تردّد قبل ذلك السؤال."
+			},
+			{
+				"who": "A",
+				"en": "There was. It is on tape.",
+				"ar": "كان. وهو في التسجيل."
+			},
+			{
+				"who": "B",
+				"en": "Then the answer is one.",
+				"ar": "إذن الجواب واحدة."
+			},
+			{
+				"who": "A",
+				"en": "One letter, one date, and a refusal for four days.",
+				"ar": "رسالة واحدة، وتاريخ واحد، ورفض أربعة أيام."
+			}
+		]
+	},
+	{
+		"id": "D158",
+		"title_ar": "التوضيح",
+		"title_en": "The clarification",
+		"scene_ar": "الخميس، على الهاتف، ومكتب صحفي يريد أن تزول القصة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "We would like to clarify one point.",
+				"ar": "نريد أن نوضّح نقطة واحدة."
+			},
+			{
+				"who": "A",
+				"en": "Clarify which point?",
+				"ar": "توضّحون أيّ نقطة؟"
+			},
+			{
+				"who": "B",
+				"en": "The letter was not a decision.",
+				"ar": "الرسالة لم تكن قرارًا."
+			},
+			{
+				"who": "A",
+				"en": "Nobody said it was a decision.",
+				"ar": "لم يقل أحد إنها كانت قرارًا."
+			},
+			{
+				"who": "B",
+				"en": "The article said it was.",
+				"ar": "المقال قال ذلك."
+			},
+			{
+				"who": "A",
+				"en": "The article said it came the day before, which is true.",
+				"ar": "المقال قال إنها جاءت في اليوم السابق، وهذا صحيح."
+			},
+			{
+				"who": "B",
+				"en": "The impression was that it was a decision.",
+				"ar": "الانطباع كان أنها قرار."
+			},
+			{
+				"who": "A",
+				"en": "The impression is not a sentence in the article.",
+				"ar": "الانطباع ليس جملة في المقال."
+			},
+			{
+				"who": "B",
+				"en": "We do think the impression matters.",
+				"ar": "نحن نرى فعلًا أن الانطباع مهم."
+			},
+			{
+				"who": "A",
+				"en": "Then say that, and I will print it in one line.",
+				"ar": "إذن قولوا ذلك، وسأنشره في سطر واحد."
+			},
+			{
+				"who": "B",
+				"en": "You will print that we are concerned about the impression.",
+				"ar": "ستنشر أننا قلقون على الانطباع."
+			},
+			{
+				"who": "A",
+				"en": "I will print exactly that, and I will print that the letter exists.",
+				"ar": "سأنشر ذلك بالضبط، وسأنشر أن الرسالة موجودة."
+			},
+			{
+				"who": "B",
+				"en": "The letter exists.",
+				"ar": "الرسالة موجودة."
+			},
+			{
+				"who": "A",
+				"en": "Then the story does not go away.",
+				"ar": "إذن القصة لا تزول."
+			},
+			{
+				"who": "B",
+				"en": "The story has been going for nine days.",
+				"ar": "القصة مستمرة تسعة أيام."
+			},
+			{
+				"who": "A",
+				"en": "It has, and the date has been wrong for eight of them.",
+				"ar": "كذلك، والتاريخ خاطئ في ثمانية منها."
+			},
+			{
+				"who": "B",
+				"en": "What would end it?",
+				"ar": "وما الذي ينهيها؟"
+			},
+			{
+				"who": "A",
+				"en": "One date, on the record, from the minister.",
+				"ar": "تاريخ واحد، على أن يُسجّل، من الوزير."
+			},
+			{
+				"who": "B",
+				"en": "He gave one on Tuesday.",
+				"ar": "أعطى واحدًا الثلاثاء."
+			},
+			{
+				"who": "A",
+				"en": "He gave two, and the second one is the one we printed.",
+				"ar": "أعطى اثنين، والثاني هو الذي نشرناه."
+			},
+			{
+				"who": "B",
+				"en": "I will ask him for one.",
+				"ar": "سأطلب منه واحدًا."
+			},
+			{
+				"who": "A",
+				"en": "Ask him for one, and ask him why it took nine days.",
+				"ar": "اطلب منه واحدًا، واسأله لماذا استغرق تسعة أيام."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u21.ts
+var B2U21_AR = {
+	"B2U21-1": "المحاوِر",
+	"B2U21-2": "مراسل مختصّ",
+	"B2U21-3": "صعب ومُحرِج",
+	"B2U21-4": "شاقّ ومتطلّب",
+	"B2U21-5": "بحِدّة",
+	"B2U21-6": "مكثّف",
+	"B2U21-7": "محرج",
+	"B2U21-8": "اتّهام",
+	"B2U21-9": "يتّهم",
+	"B2U21-10": "ينفي",
+	"B2U21-11": "يعترف بـ",
+	"B2U21-12": "يسلّم بـ",
+	"B2U21-13": "دفاع",
+	"B2U21-14": "يجزِم",
+	"B2U21-15": "يناقض",
+	"B2U21-16": "متناقض",
+	"B2U21-17": "يدحض",
+	"B2U21-18": "نقد",
+	"B2U21-19": "ينتقد",
+	"B2U21-20": "حجّة",
+	"B2U21-21": "يحاجّ",
+	"B2U21-22": "يتردّد",
+	"B2U21-23": "تردّد",
+	"B2U21-24": "صمت",
+	"B2U21-25": "بتوتّر",
+	"B2U21-26": "متوتّر",
+	"B2U21-27": "مقتنع",
+	"B2U21-28": "مع التسليم بـ",
+	"B2U21-29": "يواجه",
+	"B2U21-30": "رفض",
+	"B2U21-31": "مرارًا",
+	"B2U21-32": "معارض",
+	"B2U21-33": "يشير إلى",
+	"B2U21-34": "يثير موضوعًا",
+	"B2U21-35": "يرفض بقوة"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -58101,7 +59073,8 @@ var UNITS = [
 	B2U17,
 	B2U18,
 	B2U19,
-	B2U20
+	B2U20,
+	B2U21
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -58137,7 +59110,8 @@ var AR_FILES = {
 	B2U17: B2U17_AR,
 	B2U18: B2U18_AR,
 	B2U19: B2U19_AR,
-	B2U20: B2U20_AR
+	B2U20: B2U20_AR,
+	B2U21: B2U21_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -58184,7 +59158,8 @@ var D = {
 		B2U17_UNIT,
 		B2U18_UNIT,
 		B2U19_UNIT,
-		B2U20_UNIT
+		B2U20_UNIT,
+		B2U21_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -58224,7 +59199,8 @@ var D = {
 		...B2U17_GRAMMAR,
 		...B2U18_GRAMMAR,
 		...B2U19_GRAMMAR,
-		...B2U20_GRAMMAR
+		...B2U20_GRAMMAR,
+		...B2U21_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -58264,7 +59240,8 @@ var D = {
 		...B2U17_DIALOGUES,
 		...B2U18_DIALOGUES,
 		...B2U19_DIALOGUES,
-		...B2U20_DIALOGUES
+		...B2U20_DIALOGUES,
+		...B2U21_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -58304,7 +59281,8 @@ var D = {
 		...B2U17_PATTERNS,
 		...B2U18_PATTERNS,
 		...B2U19_PATTERNS,
-		...B2U20_PATTERNS
+		...B2U20_PATTERNS,
+		...B2U21_PATTERNS
 	]
 };
 // src/ar.ts
@@ -63912,6 +64890,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"The correction on page one, and the sixty in the headline.\""
 		}
+	],
+	D156: [
+		{
+			q: "In Listening 1, what does the interviewer catch the minister doing?",
+			options: [
+				"Giving a second date after giving a first.",
+				"Refusing to answer at all.",
+				"Reading from the letter.",
+				"Blaming the interviewer."
+			],
+			answer: 0,
+			why: "\"That is the second date you have given.\""
+		},
+		{
+			q: "What did the interviewer actually ask for?",
+			options: [
+				"When the minister knew, not when the correction was published.",
+				"The correction itself.",
+				"The name of the official.",
+				"An apology."
+			],
+			answer: 0,
+			why: "\"I did ask when you knew, not when you published.\""
+		},
+		{
+			q: "Which date does the minister finally give?",
+			options: [
+				"Wednesday.",
+				"Thursday.",
+				"Friday.",
+				"He gives none."
+			],
+			answer: 0,
+			why: "\"Wednesday. We knew on Wednesday.\""
+		}
+	],
+	D157: [
+		{
+			q: "In Listening 2, what does the deputy concede?",
+			options: [
+				"That there was one letter, dated the ninth.",
+				"That the letter decided the matter.",
+				"That he wrote the letter.",
+				"That no letter exists."
+			],
+			answer: 0,
+			why: "\"Then the answer is one.\" and \"One letter, one date.\""
+		},
+		{
+			q: "What does the correspondent point out about the date?",
+			options: [
+				"It is the day before the decision.",
+				"It is after the decision.",
+				"It is unreadable.",
+				"It is the same as the correction."
+			],
+			answer: 0,
+			why: "\"The ninth is the day before the decision.\""
+		},
+		{
+			q: "How long was the refusal?",
+			options: [
+				"Four days.",
+				"One day.",
+				"Nine days.",
+				"There was no refusal."
+			],
+			answer: 0,
+			why: "\"a refusal for four days.\""
+		}
+	],
+	D158: [
+		{
+			q: "In Listening 3, what would end the story, according to the correspondent?",
+			options: [
+				"One date, on the record, from the minister.",
+				"A written apology.",
+				"A second correction.",
+				"Nothing; the story is over."
+			],
+			answer: 0,
+			why: "\"One date, on the record, from the minister.\""
+		},
+		{
+			q: "What does the press office want to talk about?",
+			options: [
+				"The impression the article gave.",
+				"The letter's contents.",
+				"The minister's health.",
+				"The correction date."
+			],
+			answer: 0,
+			why: "\"We do think the impression matters.\""
+		},
+		{
+			q: "How long has the story been running?",
+			options: [
+				"Nine days.",
+				"Four days.",
+				"Two days.",
+				"A month."
+			],
+			answer: 0,
+			why: "\"The story has been going for nine days.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -64450,6 +65533,18 @@ var LISTEN_ROLES = {
 		a: "مريم",
 		b: "طارق"
 	},
+	D156: {
+		a: "المحاوِر",
+		b: "الوزير"
+	},
+	D157: {
+		a: "المراسل",
+		b: "النائب"
+	},
+	D158: {
+		a: "المراسل",
+		b: "النائب"
+	},
 	D123: {
 		a: "سلمى",
 		b: "يوسف"
@@ -64609,6 +65704,9 @@ var DLG_AUDIO = {
 	D153: "/assets/D153-CoMjM_gI.mp3",
 	D154: "/assets/D154-CpZHc_az.mp3",
 	D155: "/assets/D155-B4AGVN8A.mp3",
+	D156: "/assets/D156-pRW3Ls6x.mp3",
+	D157: "/assets/D157-De7YauKM.mp3",
+	D158: "/assets/D158-lkSnUA6v.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -68391,6 +69489,181 @@ var B2U20_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u21exam.ts
+var B2U21_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ asked it once, quietly, and then waited.",
+		"options": [
+			"interviewer",
+			"refusal",
+			"silence",
+			"defence"
+		],
+		"answer": 0,
+		"why": "The interviewer is the person asking the questions."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The question was ___ and it was not rude, and that is the craft.",
+		"options": [
+			"challenging",
+			"awkward",
+			"contradictory",
+			"convinced"
+		],
+		"answer": 0,
+		"why": "Challenging means difficult in a way that tests you, and it is not the same as rude."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Do not ___ him; ask him what he did on the ninth.",
+		"options": [
+			"accuse",
+			"deny",
+			"concede",
+			"assert"
+		],
+		"answer": 0,
+		"why": "To accuse is to say someone did it."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "He ___ the date and not the decision, which is half an answer.",
+		"options": [
+			"acknowledged",
+			"refuted",
+			"criticised",
+			"confronted"
+		],
+		"answer": 0,
+		"why": "To acknowledge is to admit that a point is true."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The two statements are ___ and both were made under his name.",
+		"options": [
+			"contradictory",
+			"intense",
+			"demanding",
+			"convinced"
+		],
+		"answer": 0,
+		"why": "Contradictory means the two statements cannot both be true."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "He ___ for two seconds, and two seconds is an answer.",
+		"options": [
+			"hesitated",
+			"pointed out",
+			"brought up",
+			"shot down"
+		],
+		"answer": 0,
+		"why": "To hesitate is to pause before answering."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "She ___ that the figure had already been corrected.",
+		"options": [
+			"pointed out",
+			"hesitated",
+			"conceded",
+			"argued"
+		],
+		"answer": 0,
+		"why": "To point out is to draw attention to a fact."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses **did** to insist on something?",
+		"options": [
+			"I did ask him about the date.",
+			"I did not ask him about the date.",
+			"Did I ask him about the date?",
+			"I did asking him about the date."
+		],
+		"answer": 0,
+		"why": "Emphatic did takes the bare infinitive in an affirmative clause."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“They do deny it, and the denial is the story.” What does **do** add?",
+		"options": [
+			"Emphasis: they really do deny it.",
+			"A question.",
+			"A negative.",
+			"Nothing; it is a mistake."
+		],
+		"answer": 0,
+		"why": "Do in an affirmative clause adds emphasis, not a question."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **go away** correctly?",
+		"options": [
+			"The story will not go away while the date stays wrong.",
+			"They went away the story by correcting the date.",
+			"The story will not go away the date stays wrong.",
+			"The story was gone away by the correction."
+		],
+		"answer": 0,
+		"why": "Go away is intransitive: the story will not go away."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what does the interviewer catch the minister doing?",
+		"options": [
+			"Giving a second date after giving a first.",
+			"Refusing to answer at all.",
+			"Reading from the letter.",
+			"Blaming the interviewer."
+		],
+		"answer": 0,
+		"why": "\"That is the second date you have given.\" then \"We knew on Wednesday.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does the deputy concede?",
+		"options": [
+			"That there was one letter, dated the ninth.",
+			"That the letter decided the matter.",
+			"That he wrote the letter.",
+			"That no letter exists."
+		],
+		"answer": 0,
+		"why": "\"One letter, one date, and a refusal for four days.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what would end the story, according to the correspondent?",
+		"options": [
+			"One date, on the record, from the minister.",
+			"A written apology.",
+			"A second correction.",
+			"Nothing; the story is over."
+		],
+		"answer": 0,
+		"why": "\"One date, on the record, from the minister.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -68438,7 +69711,8 @@ var UNIT_DIALOGUE = {
 	B2U17: "D144",
 	B2U18: "D147",
 	B2U19: "D150",
-	B2U20: "D153"
+	B2U20: "D153",
+	B2U21: "D156"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -68687,6 +69961,11 @@ var UNIT_TEXTS = {
 		"D153",
 		"D154",
 		"D155"
+	],
+	B2U21: [
+		"D156",
+		"D157",
+		"D158"
 	]
 };
 // src/UnitExam.tsx
@@ -68738,6 +70017,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U21") return B2U21_EXAM.map(resolveStored);
 	if (unitId === "B2U20") return B2U20_EXAM.map(resolveStored);
 	if (unitId === "B2U19") return B2U19_EXAM.map(resolveStored);
 	if (unitId === "B2U18") return B2U18_EXAM.map(resolveStored);

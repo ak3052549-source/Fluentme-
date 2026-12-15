@@ -1,6 +1,6 @@
 // Three dialogues for B2U21: the interview, the challenge and the clarification.
-// The person asking is A and the person answering is B, so one role keeps one
-// side of the table in every script.
+// The Interviewer is A and the Minister is B in the first; the Correspondent is A
+// and the Deputy is B in the other two, so each role keeps one side of the table.
 export const B2U21_DIALOGUES = [
     {
         "id": "D156",
@@ -71,8 +71,8 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "So you knew on Wednesday and the country knew on Friday.",
-                "ar": "إذن عرفتم الأربعاء وعرف البلد الجمعة."
+                "en": "So the office knew on Wednesday and the country knew on Friday.",
+                "ar": "إذن عرف المكتب الأربعاء وعرف البلد الجمعة."
             },
             {
                 "who": "B",

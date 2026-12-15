@@ -83,7 +83,7 @@ IRREGULAR = {
     'speak': ['spoke', 'spoken'],
     'spend': ['spent'],
     'spill': ['spilt', 'spilled'],
-    'spread': ['spread'],
+    'spread': ['spread'], 'shoot': ['shot'],
     'stand': ['stood'],
     'strike': ['struck'],
     'swim': ['swam'],
