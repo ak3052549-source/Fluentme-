@@ -1,34 +1,34 @@
 n	headword	pos	cefrj_level	status	note
-1	fault	noun	A2	candidate	
-2	malfunction	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
-3	glitch	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-4	freeze	verb	A2	candidate	
-5	crash	verb	B1	candidate	
-6	reboot	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
-7	restart	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
-8	reset	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
-9	firmware	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-10	socket	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-11	plug	noun	B1	candidate	
-12	fuse	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-13	charger	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-14	sensor	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-15	blockage	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-16	clog	verb	B2	candidate	
-17	wrench	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-18	screwdriver	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-19	technician	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-20	diagnose	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
-21	intermittent	adjective	not in CEFR-J (needs the B2 First cross-check)	candidate	
-22	overload	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
-23	voltage	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-24	worn	adjective	B1	candidate	
-25	jam	verb	A2	candidate	
-26	stuck	adjective	B1	candidate	
-27	respond	verb	B1	candidate	
-28	unplug	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
-29	reinstall	verb	not in CEFR-J (needs the B2 First cross-check)	candidate	
-30	appliance	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-31	boiler	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-32	thermostat	noun	not in CEFR-J (needs the B2 First cross-check)	candidate	
-33	corroded	adjective	not in CEFR-J (needs the B2 First cross-check)	candidate	
+1	fault	noun	A2	selected	the technical anchor
+2	crash	noun	B1	selected	the machine stops and loses the work
+3	freeze	verb	A2	selected	the screen holds and nothing answers
+4	plug	noun	B1	selected	pulled out and put back
+5	clog	verb	B2	selected	what the filter does when nobody cleans it
+6	worn	adjective	B1	selected	the part is worn, not broken
+7	jam	noun	A2	selected	the drawer sticks, the paper jams
+8	stuck	adjective	B1	selected	the same fault, said of the thing
+9	damaged	adjective	B1	selected	what the engineer writes on the form
+10	mend	verb	B1	selected	the everyday word beside repair, which is A2 and taught
+11	bulb	noun	A2	selected	the cheapest fault in the house
+12	kettle	noun	B1	selected	the thing that fails on a Monday
+13	dishwasher	noun	B1	selected	the appliance with the filter that clogs
+14	refrigerator	noun	A2	selected	the appliance that must not fail
+15	washing machine	noun	A2	selected	the appliance that floods
+16	heating	noun	A2	selected	what fails in the cold week
+17	mechanical	adjective	B1	selected	the kind of fault, not the fault
+18	waterproof	adjective	B2	selected	what the guarantee promises and the fault disproves
+19	self-service	adjective	B1	selected	the counter with nobody at it
+20	respond	verb	B1	selected	what the company does not do
+21	await	verb	B2	selected	the waiting side, formal
+22	appoint	verb	B1	selected	the engineer appoints a time
+23	scheduled	adjective	B2	selected	the visit that was scheduled and did not happen
+24	confirmation	noun	B1	selected	what arrives or does not
+25	proof	noun	B1	selected	what you need to claim anything
+26	unavailable	adjective	B2	selected	the engineer, the part, the answer
+27	annoying	adjective	A2	selected	the human half starts here
+28	frustrated	adjective	B1	selected	after the third call
+29	frustration	noun	B1	selected	the noun for it
+30	furious	adjective	B2	selected	after the fourth
+31	inconvenient	adjective	B1	selected	the polite word for the same thing
+32	useless	adjective	B1	selected	what the hotline is, said plainly
+33	patience	noun	B1	selected	what runs out
