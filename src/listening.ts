@@ -1417,6 +1417,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why does Nour want to end the promotion?", options: ["The free coffee costs more than the sandwich earns.", "Nobody comes in.", "The coffee is finished.", "The advert is too expensive."], answer: 0, why: "\"The free coffee costs more than the sandwich earns.\"" },
         { q: "What did the landlord come for at ten?", options: ["The second month's rent.", "To buy a sandwich.", "To change the sign.", "To meet the inspector."], answer: 0, why: "\"The landlord came at ten and asked for the second month.\"" },
     ],
+    D135: [
+        { q: "In Listening 1, by how much is the price of the small jar going up?", options: ["As much as four pounds a jar.", "Two pounds a jar.", "A quarter of the pallet.", "Ten per cent on two pallets."], answer: 0, why: "\"As much as four pounds a jar, and I am sorry to say it on the phone.\"" },
+        { q: "What does Bassem offer to keep the old price?", options: ["Two pallets, and only two.", "One pallet and a half.", "Three pallets at today's price.", "A discount on the small jar."], answer: 0, why: "\"I can hold the old price on two pallets, and only on two.\"" },
+        { q: "What does Hala agree to buy?", options: ["One pallet at today's price, stored for two months.", "Two pallets delivered in March.", "Three pallets at the old price.", "Half a pallet every Tuesday."], answer: 0, why: "\"One pallet, two months, today's price.\"" },
+    ],
+    D136: [
+        { q: "In Listening 2, how many small jars does Hala count against the list?", options: ["Nineteen, against forty.", "Forty, against nineteen.", "Twelve, against twenty.", "Two boxes."], answer: 0, why: "\"The list says forty jars of the small size, and I count nineteen.\"" },
+        { q: "What does Hala say the real problem is?", options: ["The writing down, not the quantity.", "The distributor's delivery day.", "The price of the canned goods.", "The size of the back room."], answer: 0, why: "\"Then the quantity is not the problem. The writing is.\"" },
+        { q: "What does Hala decide about the jars' shelf?", options: ["Move the canned goods down one shelf and put the jars at eye level.", "Move the jars behind the frozen section.", "Keep everything where it is.", "Order a second shelf from Bassem."], answer: 0, why: "\"Move the canned goods down one shelf, and the jars go at eye level.\"" },
+    ],
+    D137: [
+        { q: "In Listening 3, where does Hala want the discount instead?", options: ["On the pallet, not on the jar.", "On the frozen section.", "On the transport.", "On the second jar."], answer: 0, why: "\"I want the discount on the pallet, not on the jar.\"" },
+        { q: "What does Bassem offer instead?", options: ["Five per cent on two pallets.", "Ten per cent on the second jar.", "A free pallet in March.", "A lower transport price."], answer: 0, why: "\"Then take five per cent on two pallets and stop the jar offer.\"" },
+        { q: "Why does Hala order only one pallet?", options: ["She will order the second when the first sells out.", "She has no room for two.", "The price is too high.", "Bassem refused to send two."], answer: 0, why: "\"I will order one, and the second when the first sells out.\"" },
+    ],
 };
 
 // a and b are optional because a dialogue may be cast on another pair of the
@@ -1534,6 +1549,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D132: { a: 'صامي', b: 'نور' },
     D133: { a: 'صامي', c: 'المفتش' },
     D134: { a: 'صامي', b: 'نور' },
+    D135: { a: 'هالة', b: 'باسم' },
+    D136: { a: 'هالة', c: 'نور' },
+    D137: { a: 'هالة', b: 'باسم' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },

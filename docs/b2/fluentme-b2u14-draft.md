@@ -147,7 +147,7 @@ _Thursday evening, the back room, and the shelf is emptier than the list says it
 9. Hala: Behind the frozen section is where stock goes to be forgotten. | خلف قسم المجمّدات هو المكان الذي يُنسى فيه المخزون.
 10. Nour: The distributor drops off on Tuesdays only, so the gap lasts a week. | الموزّع يوصّل الثلاثاء فقط، فالفجوة تستمر أسبوعًا.
 11. Hala: Then we order on the Tuesday before we need it, not after. | إذن نطلب الثلاثاء قبل أن نحتاج، لا بعده.
-12. Nour: And the rotten boxes? Two from the last delivery. | والصنايق الفاسدة؟ اثنان من آخر توصيل.
+12. Nour: And the rotten boxes? Two from the last delivery. | والصناديق الفاسدة؟ اثنان من آخر توصيل.
 13. Hala: Rotten stock is a loss twice: once when we buy it, once when we throw it. | المخزون الفاسد خسارة مرتين: مرة حين نشتريه، ومرة حين نرميه.
 14. Nour: The producer said the season was short this year. | قال المنتِج إن الموسم كان قصيرًا هذا العام.
 15. Hala: The season is short every year, and every year we buy as if it is long. | الموسم قصير كل عام، وكل عام نشتري كأنه طويل.
