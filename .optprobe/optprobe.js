@@ -18889,26 +18889,26 @@ var B2U9_GRAMMAR = [{
 	"words_used": ["B2U9-33"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence gives a formal instruction?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"You are to hand over the keys before you leave.",
-			"You are handing over the keys before you leave.",
-			"You are to handing over the keys before you leave.",
-			"You hand over to the keys before you leave."
+			"you are to hand in the form at the desk.",
+			"you are to handing in the form at the desk.",
+			"you are hand in the form at the desk.",
+			"you are to handed in the form at the desk."
 		],
 		"answer": 0,
-		"why": "Be to + the bare infinitive is the formal instruction form."
+		"why": "Be to takes the bare infinitive: are to hand in."
 	}, {
 		"kind": "choice",
-		"q": "Staff are not to change the rota without approval. What does this mean?",
+		"q": "Which sentence uses be to correctly?",
 		"options": [
-			"Staff must not change the rota without approval.",
-			"Staff have already changed the rota.",
-			"Staff may change the rota freely.",
-			"Staff do not want to change the rota."
+			"the visitors are to wait in the hall until called.",
+			"the visitors are to waiting in the hall until called.",
+			"the visitors are waiting to in the hall until called.",
+			"the visitors are to be waited in the hall until called."
 		],
 		"answer": 0,
-		"why": "The negative be to states a rule, not a past event."
+		"why": "Be to + infinitive states an instruction, and the infinitive stays active here."
 	}],
 	"quiz_ids": []
 }];
@@ -19893,26 +19893,26 @@ var B2U10_GRAMMAR = [{
 	"words_used": ["B2U10-1"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence puts the emphasis on one number?",
+		"q": "Which sentence is a what-cleft?",
 		"options": [
-			"What the room remembers is one number.",
-			"The room remembers one number.",
-			"What does the room remember is one number.",
-			"What the room remember is one number."
+			"what the room remembers is one number.",
+			"the room remembers what is one number.",
+			"what is the room remembers one number.",
+			"the room what remembers is one number."
 		],
 		"answer": 0,
-		"why": "The what-clause carries the rest of the sentence and be carries the point."
+		"why": "A what-cleft starts with the what-clause and puts the focus after is."
 	}, {
 		"kind": "choice",
-		"q": "What changed the talk was the story at the start. What does this mean?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"The story at the start was the thing that changed the talk.",
-			"The talk changed the story at the start.",
-			"The start of the talk changed nothing.",
-			"Nothing changed the talk after the start."
+			"what we need is a second key for the back door.",
+			"what we need are a second key for the back door.",
+			"what we need it is a second key for the back door.",
+			"what do we need is a second key for the back door."
 		],
 		"answer": 0,
-		"why": "The what-clause names the thing that did the changing."
+		"why": "The what-clause takes a singular verb here, and the focus follows is."
 	}],
 	"quiz_ids": []
 }];
@@ -20910,26 +20910,26 @@ var B2U11_GRAMMAR = [{
 	"words_used": ["B2U11-1"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence states a condition you accept?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"We accept the price, provided that delivery stays in June.",
-			"We accept the price, provided delivery staying in June.",
-			"We accept the price, provided that delivery stay in June.",
-			"We accept the price, provided to delivery in June."
+			"we will sign on Friday, provided that the price holds.",
+			"we will sign on Friday, provided that the price holding.",
+			"we will sign on Friday, provided the price to hold.",
+			"we will sign on Friday, provided that holds the price."
 		],
 		"answer": 0,
-		"why": "Provided that is followed by a subject and a full verb."
+		"why": "Provided that introduces a condition with a full clause after it."
 	}, {
 		"kind": "choice",
-		"q": "Provided that the deposit is paid, the work starts on Monday. What does this mean?",
+		"q": "Which sentence keeps the condition?",
 		"options": [
-			"The work starts on Monday only if the deposit is paid.",
-			"The work starts on Monday whatever happens.",
-			"The deposit is paid on Monday.",
-			"The work cannot start at all."
+			"the order stands provided that the delivery stays in June.",
+			"the order stands provided that the delivery stay in June it does.",
+			"the order stands provided the delivery staying in June.",
+			"the order stands provided that in June the delivery."
 		],
 		"answer": 0,
-		"why": "Provided that names the condition the other clause depends on."
+		"why": "Provided that needs a subject and a verb after it, in that order."
 	}],
 	"quiz_ids": []
 }];
@@ -21935,24 +21935,24 @@ var B2U12_GRAMMAR = [{
 		"kind": "choice",
 		"q": "Which sentence is correct?",
 		"options": [
-			"The more you set aside, the less the deficit is.",
-			"The more you set aside, the deficit is less.",
-			"More you set aside, less the deficit is.",
-			"The more you set aside, the less is the deficit cost."
+			"the earlier you book, the cheaper the ticket is.",
+			"the earlier you book, the more cheap the ticket is.",
+			"the earlier you book, the cheaper is the ticket it is.",
+			"the early you book, the cheaper the ticket is."
 		],
 		"answer": 0,
-		"why": "Both halves take the + comparative."
+		"why": "Both halves take the comparative: the earlier ..., the cheaper ...."
 	}, {
 		"kind": "choice",
-		"q": "The less you owe on the card, the less interest you pay. What does this mean?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"You pay less interest when you owe less on the card.",
-			"You pay more interest when you owe less on the card.",
-			"Owing less has nothing to do with interest.",
-			"You pay no interest at all."
+			"the less we spend in March, the more we can spend in June.",
+			"the less we spend in March, the most we can spend in June.",
+			"the little we spend in March, the more we can spend in June.",
+			"the less we spending in March, the more we can spend in June."
 		],
 		"answer": 0,
-		"why": "The first half is the condition and the second is its result."
+		"why": "The more ... the less ... uses two comparatives, one in each half."
 	}],
 	"quiz_ids": []
 }];
@@ -22951,21 +22951,26 @@ var B2U13_GRAMMAR = [{
 	"words_used": ["B2U13-19"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence describes a past plan that did not happen?",
-		"options": "We were going to open in April, but the licence came late.",
+		"q": "Which sentence is correct?",
+		"options": [
+			"we were going to move the desk, but the lift was broken.",
+			"we were going to moving the desk, but the lift was broken.",
+			"we were go to move the desk, but the lift was broken.",
+			"we were going move the desk, but the lift was broken."
+		],
 		"answer": 0,
-		"why": "Was/were going to marks a plan that was changed or never carried out."
+		"why": "Was going to takes the bare infinitive and describes a plan that did not happen."
 	}, {
 		"kind": "choice",
-		"q": "I was going to print the price list, and then the printer stopped. What does this mean?",
+		"q": "“They were going to print it on Friday.” What does this tell us?",
 		"options": [
-			"The price list is printed.",
-			"The printer is working now.",
-			"The plan to print was interrupted.",
-			"The price list was never planned."
+			"the plan was dropped or blocked.",
+			"the printing certainly happened on Friday.",
+			"they print it every Friday.",
+			"they are printing it now."
 		],
-		"answer": 2,
-		"why": "The second clause interrupts the plan."
+		"answer": 0,
+		"why": "Was going to usually signals that the plan did not happen."
 	}],
 	"quiz_ids": []
 }];
@@ -23964,26 +23969,26 @@ var B2U14_GRAMMAR = [{
 	"words_used": ["B2U14-1"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence uses as much as to mark a surprisingly high amount?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"The price went up as much as forty pounds in one week.",
-			"The price went up as many as forty pounds in one week.",
-			"The price went up as much forty pounds in one week.",
-			"The price went up so much as forty pounds in one week."
+			"we ordered as many chairs as the room holds.",
+			"we ordered as much chairs as the room holds.",
+			"we ordered as many chair as the room holds.",
+			"we ordered as many chairs than the room holds."
 		],
 		"answer": 0,
-		"why": "Money is uncountable, so the form is as much as."
+		"why": "As many as is for countable nouns, and the second as stays."
 	}, {
 		"kind": "choice",
-		"q": "As many as three pallets arrived on the same day. What does this tell you?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"Three pallets is the usual number.",
-			"Three pallets is more than expected.",
-			"The pallets arrived late.",
-			"Only one pallet arrived."
+			"the fee rose as much as fifteen pounds in a week.",
+			"the fee rose as many as fifteen pounds in a week.",
+			"the fee rose as much than fifteen pounds in a week.",
+			"the fee rose as much as fifteen pound in a week."
 		],
-		"answer": 1,
-		"why": "As many as marks the number as surprisingly high."
+		"answer": 0,
+		"why": "As much as is for amounts and uncountable quantities."
 	}],
 	"quiz_ids": []
 }];
@@ -24988,26 +24993,26 @@ var B2U15_GRAMMAR = [{
 	],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence means that somebody else replaced the seal for us?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"We had the seal replaced before the trial.",
-			"We had replaced the seal before the trial.",
-			"We had the seal replace before the trial.",
-			"We were had the seal replaced before the trial."
+			"we had the lock changed after the keys went missing.",
+			"we had the lock change after the keys went missing.",
+			"we had changed the lock the keys went missing.",
+			"we had the lock changing after the keys went missing."
 		],
 		"answer": 0,
-		"why": "Have + object + past participle puts the work on someone else."
+		"why": "Have + object + past participle: the lock was changed by somebody else."
 	}, {
 		"kind": "choice",
-		"q": "I got the bracket tightened at the workshop. What does this mean?",
+		"q": "Which sentence means somebody else did the work?",
 		"options": [
-			"I tightened the bracket myself.",
-			"Somebody at the workshop tightened the bracket for me.",
-			"The bracket tightened the workshop.",
-			"The bracket was never tightened."
+			"she got the windows cleaned before the opening.",
+			"she cleaned the windows before the opening.",
+			"she was cleaning the windows before the opening.",
+			"she has cleaned the windows before the opening."
 		],
-		"answer": 1,
-		"why": "Get + object + past participle, with the doer left unstated."
+		"answer": 0,
+		"why": "Got + object + past participle puts the work on somebody else."
 	}],
 	"quiz_ids": []
 }];
@@ -25998,26 +26003,26 @@ var B2U16_GRAMMAR = [{
 	],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence says what will be in progress at nine on Thursday?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"At nine on Thursday we will be rolling out the patch.",
-			"At nine on Thursday we will rolled out the patch.",
-			"At nine on Thursday we will be rolled out the patch.",
-			"At nine on Thursday we will rolling out the patch."
+			"at nine on Thursday we will be testing the second group.",
+			"at nine on Thursday we will be test the second group.",
+			"at nine on Thursday we will testing the second group.",
+			"at nine on Thursday we will be tested the second group by us."
 		],
 		"answer": 0,
-		"why": "Will be + -ing marks work in progress at a future time."
+		"why": "The future continuous is will be + -ing."
 	}, {
 		"kind": "choice",
-		"q": "While you are at lunch, the server will be running the migration. What does this mean?",
+		"q": "Which sentence uses the future continuous correctly?",
 		"options": [
-			"The migration is finished before lunch.",
-			"The migration will be in progress during lunch.",
-			"The migration will never run.",
-			"The server will be off at lunch."
+			"this time tomorrow she will be travelling to the depot.",
+			"this time tomorrow she will be travelled to the depot.",
+			"this time tomorrow she will travelling to the depot.",
+			"this time tomorrow she will be travel to the depot."
 		],
-		"answer": 1,
-		"why": "The activity is in progress around that time, not completed."
+		"answer": 0,
+		"why": "Will be + -ing describes an action in progress at a future time."
 	}],
 	"quiz_ids": []
 }];
@@ -27020,26 +27025,26 @@ var B2U17_GRAMMAR = [{
 	],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence gives the reason with an -ing clause?",
+		"q": "Which sentence opens with an -ing clause of reason?",
 		"options": [
-			"Facing a second dry winter, the council banned watering in the morning.",
-			"Faced a second dry winter, the council banned watering in the morning.",
-			"Facing a second dry winter, the council was banned watering.",
-			"Because facing a second dry winter, the council banned watering."
+			"having read the report twice, she changed her mind about the vote.",
+			"she changed her mind about the vote having read the report twice.",
+			"having read the report twice, her mind changed about the vote.",
+			"because having read the report twice, she changed her mind."
 		],
 		"answer": 0,
-		"why": "The -ing clause carries the reason and shares the subject."
+		"why": "The -ing clause carries the reason and shares its subject with the main clause."
 	}, {
 		"kind": "choice",
-		"q": "Having lost half the rainfall, the farmers planted barley. Who planted?",
+		"q": "Which sentence keeps one subject in both clauses?",
 		"options": [
-			"The rainfall.",
-			"The farmers.",
-			"The barley.",
-			"Nobody."
+			"knowing the road was closed, we took the longer way round.",
+			"knowing the road was closed, the longer way round was taken by us.",
+			"knowing the road was closed, it took us the longer way round.",
+			"known the road was closed, we took the longer way round."
 		],
-		"answer": 1,
-		"why": "The -ing clause and the main clause share one subject."
+		"answer": 0,
+		"why": "The -ing clause and the main clause must share the same subject: we."
 	}],
 	"quiz_ids": []
 }];
@@ -28038,26 +28043,26 @@ var B2U18_GRAMMAR = [{
 	"words_used": ["B2U18-15"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence says what was expected and did not happen?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"The engineer was supposed to come on Tuesday.",
-			"The engineer supposed to come on Tuesday.",
-			"The engineer was supposing to come on Tuesday.",
-			"The engineer supposed come on Tuesday."
+			"the lift is supposed to reach the top floor in nine seconds.",
+			"the lift is supposed to reaches the top floor in nine seconds.",
+			"the lift is supposed reaching the top floor in nine seconds.",
+			"the lift supposed to reach the top floor in nine seconds."
 		],
 		"answer": 0,
-		"why": "be supposed to takes the verb be in the past to say it was expected and did not happen."
+		"why": "Be supposed to takes the bare infinitive, and be must be present."
 	}, {
 		"kind": "choice",
-		"q": "\"You are not supposed to open up the back.\" What does it mean?",
+		"q": "“The engineer was supposed to come on Tuesday.” What does this tell us?",
 		"options": [
-			"Opening the back is not allowed.",
-			"You do not know how to open the back.",
-			"The back cannot be opened at all.",
-			"You will open the back later."
+			"the visit was expected and did not happen.",
+			"the visit certainly happened on Tuesday.",
+			"the engineer comes every Tuesday.",
+			"the engineer will come next Tuesday."
 		],
 		"answer": 0,
-		"why": "Not supposed to means it is against the rule or the agreement."
+		"why": "Was supposed to in the past usually says the thing did not happen."
 	}],
 	"quiz_ids": []
 }];
@@ -29013,24 +29018,24 @@ var B2U19_GRAMMAR = [{
 		"kind": "choice",
 		"q": "Which sentence fronts the preposition correctly?",
 		"options": [
-			"The journal on which the study appeared is not indexed.",
-			"The journal which the study appeared on it is not indexed.",
-			"The journal on which the study appeared on is not indexed.",
-			"The journal which on the study appeared is not indexed."
+			"the colleague with whom I shared the office has left.",
+			"the colleague with who I shared the office has left.",
+			"the colleague whom I shared the office with him has left.",
+			"the colleague with whom I shared the office with has left."
 		],
 		"answer": 0,
-		"why": "The preposition moves to the front and the pronoun is not repeated."
+		"why": "With whom puts the preposition first and does not repeat it at the end."
 	}, {
 		"kind": "choice",
-		"q": "\"The colleague to whom I sent the draft has not replied.\" Who has not replied?",
+		"q": "Which sentence fronts the preposition correctly?",
 		"options": [
-			"The colleague.",
-			"The draft.",
-			"The sender.",
-			"Nobody."
+			"the drawer in which the keys are kept is locked.",
+			"the drawer which the keys are kept is locked.",
+			"the drawer in which the keys are kept in is locked.",
+			"the drawer in that the keys are kept is locked."
 		],
 		"answer": 0,
-		"why": "The relative clause describes the colleague, who is the subject of the main clause."
+		"why": "In which is the formal fronted form, and that cannot follow a preposition."
 	}],
 	"quiz_ids": []
 }];
@@ -29983,26 +29988,26 @@ var B2U20_GRAMMAR = [{
 	"words_used": ["B2U20-29"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence reports what people say without naming who said it?",
+		"q": "Which sentence reports without naming who said it?",
 		"options": [
-			"It is reported that the figure came from a single survey.",
-			"It reports that the figure came from a single survey.",
-			"It is reporting that the figure came from a single survey.",
-			"It reported that the figure is coming from a single survey."
+			"it is said that the lift fails twice a year.",
+			"it says that the lift fails twice a year.",
+			"it is saying that the lift fails twice a year.",
+			"it said that the lift is failing twice a year."
 		],
 		"answer": 0,
-		"why": "The impersonal passive is it is + past participle + that."
+		"why": "It is said that is the impersonal passive, with the past participle."
 	}, {
 		"kind": "choice",
-		"q": "\"It is believed that the video shows this street.\" Who believes it?",
+		"q": "Which sentence is correct?",
 		"options": [
-			"People in general; the sentence does not say.",
-			"The video.",
-			"The street.",
-			"The speaker only."
+			"it is believed that the repairs will take a week.",
+			"it believes that the repairs will take a week.",
+			"it is believing that the repairs will take a week.",
+			"it is believed the repairs taking a week."
 		],
 		"answer": 0,
-		"why": "The construction leaves the believer unnamed on purpose."
+		"why": "It is believed that + full clause; the verb stays passive and impersonal."
 	}],
 	"quiz_ids": []
 }];
@@ -30955,26 +30960,26 @@ var B2U21_GRAMMAR = [{
 	"words_used": ["B2U21-10"],
 	"exercises": [{
 		"kind": "choice",
-		"q": "Which sentence uses did to insist on something?",
+		"q": "Which sentence uses emphatic did correctly?",
 		"options": [
-			"I did ask him about the date.",
-			"I did not ask him about the date.",
-			"Did I ask him about the date?",
-			"I did asking him about the date."
+			"she did warn us about the delay, and nobody listened.",
+			"she did warned us about the delay, and nobody listened.",
+			"she did warning us about the delay, and nobody listened.",
+			"she did to warn us about the delay, and nobody listened."
 		],
 		"answer": 0,
-		"why": "Emphatic do takes the bare infinitive and sits in an affirmative clause."
+		"why": "Emphatic did takes the bare infinitive in an affirmative clause."
 	}, {
 		"kind": "choice",
-		"q": "\"They do deny it, and the denial is the story.\" What does do add?",
+		"q": "Which sentence uses emphatic do correctly?",
 		"options": [
-			"Emphasis: they really do deny it.",
-			"A question.",
-			"A negative.",
-			"Nothing; it is a mistake."
+			"they do check the meters every quarter.",
+			"they do checking the meters every quarter.",
+			"they do checked the meters every quarter.",
+			"they do to check the meters every quarter."
 		],
 		"answer": 0,
-		"why": "Do in an affirmative clause adds emphasis, not a question or a negative."
+		"why": "Do in an affirmative clause adds emphasis and takes the bare infinitive."
 	}],
 	"quiz_ids": []
 }];
@@ -31946,21 +31951,21 @@ var B2U22_GRAMMAR = [{
 		"kind": "choice",
 		"q": "Which sentence is a third conditional?",
 		"options": [
-			"If they had told the members, the dismissal would have been legal.",
-			"If they told the members, the dismissal would be legal.",
-			"If they tell the members, the dismissal will be legal.",
-			"If they had told the members, the dismissal would be legal."
+			"if the part had arrived, the machine would have run on Monday.",
+			"if the part arrived, the machine would run on Monday.",
+			"if the part arrives, the machine will run on Monday.",
+			"if the part had arrived, the machine would run on Monday."
 		],
 		"answer": 0,
 		"why": "Both halves are past: had + past participle, would have + past participle."
 	}, {
 		"kind": "choice",
-		"q": "\"If she had seen the list, she would have walked out sooner.\" Did she see it?",
+		"q": "“If they had answered the letter, we would have stayed.” Did they answer?",
 		"options": [
-			"No.",
-			"Yes.",
-			"The sentence does not say.",
-			"She saw it but did not walk out."
+			"no, and we left.",
+			"yes, and we stayed.",
+			"the sentence does not say.",
+			"they answered but we left anyway."
 		],
 		"answer": 0,
 		"why": "The third conditional describes a past that did not happen."
@@ -32919,21 +32924,21 @@ var B2U23_GRAMMAR = [{
 		"kind": "choice",
 		"q": "Which sentence is correct?",
 		"options": [
-			"She is getting used to working nights.",
-			"She is getting used to work nights.",
-			"She is getting used to worked nights.",
-			"She is getting use to working nights."
+			"he is getting used to answering the phone in English.",
+			"he is getting used to answer the phone in English.",
+			"he is getting used to answered the phone in English.",
+			"he is getting use to answering the phone in English."
 		],
 		"answer": 0,
 		"why": "Used to is followed by a noun or an -ing form, never the bare infinitive."
 	}, {
 		"kind": "choice",
-		"q": "\"I am used to the early shift now.\" What does this mean?",
+		"q": "“She is used to the night shift.” What does this mean?",
 		"options": [
-			"The early shift has become normal for me.",
-			"I used the early shift last week.",
-			"I am starting to learn the early shift.",
-			"I usually take the early shift but dislike it."
+			"the night shift has become normal for her.",
+			"she worked the night shift once.",
+			"she is learning the night shift now.",
+			"she dislikes the night shift."
 		],
 		"answer": 0,
 		"why": "Be used to describes a state: it is familiar now."
@@ -33891,21 +33896,21 @@ var B2U24_GRAMMAR = [{
 		"kind": "choice",
 		"q": "Which sentence adds extra information between commas?",
 		"options": [
-			"The manager, who had not measured the doorway, promised a ramp.",
-			"The manager, that had not measured the doorway, promised a ramp.",
-			"The manager, who had not measured the doorway, he promised a ramp.",
-			"The manager, who had not measured the doorway, were promising a ramp."
+			"the caretaker, who keeps the keys, lives on the ground floor.",
+			"the caretaker, that keeps the keys, lives on the ground floor.",
+			"the caretaker, who keeps the keys, he lives on the ground floor.",
+			"the caretaker, who keeps the keys, were living on the ground floor."
 		],
 		"answer": 0,
 		"why": "Two commas and no that: the clause adds information rather than identifying."
 	}, {
 		"kind": "choice",
-		"q": "\"The letter, which two hundred people signed, asked for one thing.\" What does the clause tell us?",
+		"q": "“The caretaker, who keeps the keys, lives on the ground floor.” What does the clause do?",
 		"options": [
-			"Extra information about a letter already identified.",
-			"Which of two letters was signed.",
-			"That the two hundred people wrote the letter.",
-			"That the letter asked for several things."
+			"it adds information about a caretaker already identified.",
+			"it tells us which of several caretakers is meant.",
+			"it says the caretaker keeps the keys upstairs.",
+			"it says somebody else keeps the keys."
 		],
 		"answer": 0,
 		"why": "A non-defining clause adds information; it does not identify."
@@ -69880,8 +69885,8 @@ var B2U4_EXAM = [
 		"options": [
 			"grew up",
 			"wound up",
-			"believed in",
-			"looked back"
+			"looked back",
+			"settled down"
 		],
 		"answer": 0,
 		"why": "Grow up means spend your childhood somewhere.",
@@ -69893,11 +69898,11 @@ var B2U4_EXAM = [
 		"prompt": "We ___ in the same class by accident, and that is how we met.",
 		"options": [
 			"grew up",
-			"wound up",
 			"believed in",
-			"looked back"
+			"looked back",
+			"wound up"
 		],
-		"answer": 1,
+		"answer": 0,
 		"why": "Wind up means end up somewhere you did not plan.",
 		"asked": true
 	},
@@ -70224,9 +70229,9 @@ var B2U6_EXAM = [
 		"prompt": "I need a quiet week to ___ on the reports.",
 		"options": [
 			"catch up",
-			"keep up",
 			"get through",
-			"speed up"
+			"keep up",
+			"put off"
 		],
 		"answer": 0,
 		"why": "Catch up is reaching the point you should be at."
@@ -70236,12 +70241,12 @@ var B2U6_EXAM = [
 		"en": true,
 		"prompt": "Two people left, and the rest of us cannot ___.",
 		"options": [
-			"catch up",
 			"keep up",
-			"get through",
-			"speed up"
+			"catch up",
+			"fall behind",
+			"give up"
 		],
-		"answer": 1,
+		"answer": 0,
 		"why": "Keep up is staying at the same speed as the work."
 	},
 	{
@@ -70249,12 +70254,12 @@ var B2U6_EXAM = [
 		"en": true,
 		"prompt": "I ___ more before nine than in the whole afternoon.",
 		"options": [
-			"catch up",
-			"keep up",
 			"get through",
-			"speed up"
+			"catch up",
+			"speed up",
+			"take on"
 		],
-		"answer": 2,
+		"answer": 0,
 		"why": "Get through is finishing a large amount."
 	},
 	{
