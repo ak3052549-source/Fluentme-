@@ -152,6 +152,7 @@ IRREG = {
     'get': ['got'], 'make': ['made'], 'take': ['took', 'taken'], 'know': ['knew', 'known'],
     'think': ['thought'], 'give': ['gave', 'given'], 'find': ['found'], 'tell': ['told'],
     'leave': ['left'], 'feel': ['felt'], 'put': ['put'], 'bring': ['brought'],
+    'mislead': ['misled'], 'seek': ['sought'], 'build': ['built'], 'catch': ['caught'],
     'begin': ['began', 'begun'], 'keep': ['kept'], 'hold': ['held'], 'write': ['wrote', 'written'],
     'stand': ['stood'], 'hear': ['heard'], 'let': ['let'], 'mean': ['meant'], 'set': ['set'],
     'meet': ['met'], 'run': ['ran'], 'pay': ['paid'], 'sit': ['sat'], 'speak': ['spoke', 'spoken'],
@@ -194,7 +195,9 @@ IRREGULAR = {'run': ['ran'], 'run up': ['ran up'], 'set aside': ['set aside'],
              'owe': ['owed'], 'repay': ['repaid'], 'pay': ['paid'],
              'go': ['went'], 'sell': ['sold'], 'find': ['found'],
              'build': ['built'], 'catch': ['caught'], 'seek': ['sought'],
-             'bring': ['brought'], 'hold': ['held'], 'keep': ['kept']}
+             'bring': ['brought'], 'hold': ['held'], 'keep': ['kept'],
+             'come': ['came'], 'mislead': ['misled'], 'rise': ['rose'],
+             'write': ['wrote'], 'give': ['gave'], 'take': ['took']}
 
 
 def shows_en(sentence, word):

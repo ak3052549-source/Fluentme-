@@ -1507,6 +1507,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does Youssef say is the evidence, and what is only a help?", options: ["The recording is the evidence and the transcript is a help.", "The transcript is the evidence and the recording is a help.", "Both are evidence.", "Neither is evidence."], answer: 0, why: "\"The recording is the evidence. The transcript is a help.\"" },
         { q: "What does Youssef say a rumour with a date is?", options: ["Still a rumour.", "A primary source.", "A correction.", "An editorial."], answer: 0, why: "\"A rumour with a date is still a rumour.\"" },
     ],
+    D153: [
+        { q: "In Listening 1, why does Mariam refuse the word \"thousands\"?", options: ["Four hundred were counted, and the report is the paper's own.", "The ministry refuses to comment.", "The crowd was smaller than forty.", "The editor has banned the word."], answer: 0, why: "\"The headline says 'thousands', and the story says four hundred.\"" },
+        { q: "Who counted the four hundred?", options: ["The reporter, on the ground, with a clicker.", "The ministry.", "The photographer.", "The editor."], answer: 0, why: "\"The reporter, on the ground, with a clicker.\"" },
+        { q: "What does Mariam say the headline should quote?", options: ["The ministry, not the crowd.", "The crowd, not the ministry.", "The photographer.", "Nothing at all."], answer: 0, why: "\"Then quote the ministry, not the crowd.\"" },
+    ],
+    D154: [
+        { q: "In Listening 2, how does Mariam know the video is not from here?", options: ["The shadows are two hours out and the ground is dry after rain.", "The account has no name.", "The caption says so.", "A witness recognised the street."], answer: 0, why: "\"The shadow is wrong by two hours\" and \"the ground is dry.\"" },
+        { q: "What is the difficult kind of false story?", options: ["A fake account posting a real video.", "A fake video from a real account.", "A real account with no video.", "A correction with no date."], answer: 0, why: "\"The account is fake. The video is real. That is the difficult kind.\"" },
+        { q: "What does Mariam want to publish?", options: ["The timestamp, the weather and the shadow.", "The nine thousand shares.", "The account's name.", "Only the correction."], answer: 0, why: "\"We publish the timestamp, the weather and the shadow.\"" },
+    ],
+    D155: [
+        { q: "In Listening 3, why was the figure wrong?", options: ["The rest were counted twice at the gate.", "The ministry invented it.", "The reporter miscounted by hand.", "The editor changed it."], answer: 0, why: "\"The rest were counted twice at the gate.\"" },
+        { q: "Where was the correction due to run?", options: ["Page nineteen, under the weather.", "The front page.", "Page four.", "It was not going to run."], answer: 0, why: "\"Page nineteen, under the weather.\"" },
+        { q: "What does Mariam want changed?", options: ["The correction on page one and the sixty in the headline.", "A longer correction.", "An apology from the ministry.", "Nothing; the story was right."], answer: 0, why: "\"The correction on page one, and the sixty in the headline.\"" },
+    ],
 };
 
 // a and b are optional because a dialogue may be cast on another pair of the
@@ -1642,6 +1657,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D150: { a: 'هالة', b: 'يوسف' },
     D151: { a: 'هالة', c: 'أمين الأرشيف' },
     D152: { a: 'هالة', b: 'يوسف' },
+    D153: { a: 'مريم', b: 'طارق' },
+    D154: { a: 'مريم', c: 'المحرّر' },
+    D155: { a: 'مريم', b: 'طارق' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },

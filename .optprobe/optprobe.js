@@ -29417,6 +29417,978 @@ var B2U19_AR = {
 	"B2U19-34": "يكتشف",
 	"B2U19-35": "يبحث عن عمد"
 };
+// src/data/b2u20.ts
+var B2U20 = [
+	{
+		"id": "B2U20-1",
+		"unit": "B2U20",
+		"en": "announce",
+		"pos": "فعل",
+		"sense": "to say something officially and in public",
+		"ex_en": "The ministry announced the figure at nine, and by noon it was a range",
+		"ex_ar": "أعلنت الوزارة الرقم التاسعة، وبحلول الظهر صار مدى.",
+		"section": "B2U20S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-2",
+		"unit": "B2U20",
+		"en": "statement",
+		"pos": "اسم",
+		"sense": "what a person or an office says on the record",
+		"ex_en": "The statement says three sentences and answers none of the questions",
+		"ex_ar": "البيان ثلاثة أسطر ولا يجيب عن أي سؤال.",
+		"section": "B2U20S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-3",
+		"unit": "B2U20",
+		"en": "media",
+		"pos": "اسم",
+		"sense": "the newspapers, channels and sites together",
+		"ex_en": "The media had the story before the family did",
+		"ex_ar": "كانت القصة عند وسائل الإعلام قبل أن تصل إلى الأسرة.",
+		"section": "B2U20S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-4",
+		"unit": "B2U20",
+		"en": "broadcast",
+		"pos": "اسم",
+		"sense": "a programme sent out on air",
+		"ex_en": "The broadcast was nine minutes long and the quote was four seconds of it",
+		"ex_ar": "كان البثّ تسع دقائق، والاقتباس أربع ثوانٍ منه.",
+		"section": "B2U20S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-5",
+		"unit": "B2U20",
+		"en": "broadcaster",
+		"pos": "اسم",
+		"sense": "the company that sends it out",
+		"ex_en": "The broadcaster corrected it on air, which almost nobody does",
+		"ex_ar": "صحّحت هيئة البثّ الخبر على الهواء، وهذا لا يفعله أحد تقريبًا.",
+		"section": "B2U20S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-6",
+		"unit": "B2U20",
+		"en": "reporter",
+		"pos": "اسم",
+		"sense": "the person sent to the place it happened",
+		"ex_en": "The reporter was there for six hours and filed two hundred words",
+		"ex_ar": "كان المراسل هناك ست ساعات وأرسل مئتي كلمة.",
+		"section": "B2U20S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-7",
+		"unit": "B2U20",
+		"en": "clip",
+		"pos": "اسم",
+		"sense": "a short piece taken from a longer recording",
+		"ex_en": "The clip is eleven seconds, and eleven seconds is enough to start a fight",
+		"ex_ar": "المقطع إحدى عشرة ثانية، وإحدى عشرة ثانية تكفي لبدء خلاف.",
+		"section": "B2U20S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-8",
+		"unit": "B2U20",
+		"en": "witness",
+		"pos": "اسم",
+		"sense": "the person who saw it happen",
+		"ex_en": "One witness says the light was red, and one says it was not",
+		"ex_ar": "شاهد يقول إن الضوء كان أحمر، وآخر يقول إنه لم يكن.",
+		"section": "B2U20S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-9",
+		"unit": "B2U20",
+		"en": "interviewee",
+		"pos": "اسم",
+		"sense": "the person being asked the questions",
+		"ex_en": "The interviewee asked to see the questions first, and the answer was no",
+		"ex_ar": "طلب من تُجرى معه المقابلة أن يرى الأسئلة أولًا، وكان الجواب لا.",
+		"section": "B2U20S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-10",
+		"unit": "B2U20",
+		"en": "photographer",
+		"pos": "اسم",
+		"sense": "the person who takes the pictures",
+		"ex_en": "The photographer was closer than the reporter and saw less",
+		"ex_ar": "كان المصوّر أقرب من المراسل ورأى أقلّ.",
+		"section": "B2U20S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-11",
+		"unit": "B2U20",
+		"en": "immediate",
+		"pos": "صفة",
+		"sense": "happening at once",
+		"ex_en": "The immediate version was wrong, and the corrected one took two days",
+		"ex_ar": "النسخة الفورية كانت خاطئة، والمصحّحة استغرقت يومين.",
+		"section": "B2U20S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-12",
+		"unit": "B2U20",
+		"en": "officially",
+		"pos": "ظرف",
+		"sense": "according to the people allowed to say",
+		"ex_en": "Officially nobody was hurt, and the hospital says four",
+		"ex_ar": "رسميًا لم يُصب أحد، والمستشفى يقول أربعة.",
+		"section": "B2U20S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-13",
+		"unit": "B2U20",
+		"en": "unofficial",
+		"pos": "صفة",
+		"sense": "not from the people allowed to say",
+		"ex_en": "The unofficial number is higher, and the unofficial number is usually right",
+		"ex_ar": "الرقم غير الرسمي أعلى، والرقم غير الرسمي عادةً صحيح.",
+		"section": "B2U20S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-14",
+		"unit": "B2U20",
+		"en": "allegation",
+		"pos": "اسم",
+		"sense": "a claim that something wrong happened, not yet proved",
+		"ex_en": "The allegation is in paragraph four, and the proof is nowhere",
+		"ex_ar": "الادّعاء في الفقرة الرابعة، والدليل في لا مكان.",
+		"section": "B2U20S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-15",
+		"unit": "B2U20",
+		"en": "doubtful",
+		"pos": "صفة",
+		"sense": "not likely to be true, said politely",
+		"ex_en": "The source is doubtful, and the story is on the front page anyway",
+		"ex_ar": "المصدر مشكوك فيه، والقصة على الصفحة الأولى مع ذلك.",
+		"section": "B2U20S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-16",
+		"unit": "B2U20",
+		"en": "discredit",
+		"pos": "فعل",
+		"sense": "to make people stop believing a claim or a person",
+		"ex_en": "They discredited the witness instead of checking the video",
+		"ex_ar": "زعزعوا الثقة بالشاهد بدل أن يفحصوا الفيديو.",
+		"section": "B2U20S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-17",
+		"unit": "B2U20",
+		"en": "trust",
+		"pos": "اسم",
+		"sense": "belief that a person or a source is honest",
+		"ex_en": "Trust is built in years and spent in one headline",
+		"ex_ar": "الثقة تُبنى في سنوات وتُنفق في عنوان واحد.",
+		"section": "B2U20S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-18",
+		"unit": "B2U20",
+		"en": "trustworthy",
+		"pos": "صفة",
+		"sense": "worth that belief",
+		"ex_en": "A trustworthy outlet names the person who told it",
+		"ex_ar": "الجهة الجديرة بالثقة تسمّي من أخبرها.",
+		"section": "B2U20S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-19",
+		"unit": "B2U20",
+		"en": "suppress",
+		"pos": "فعل",
+		"sense": "to stop something being seen or said",
+		"ex_en": "The report was suppressed for a week and then published without the table",
+		"ex_ar": "كُبت التقرير أسبوعًا ثم نُشر بلا الجدول.",
+		"section": "B2U20S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-20",
+		"unit": "B2U20",
+		"en": "manipulate",
+		"pos": "فعل",
+		"sense": "to change a picture or a story so it says something else",
+		"ex_en": "The photograph was manipulated, and the shadow gave it away",
+		"ex_ar": "تلاعبوا بالصورة، والظلّ فضحها.",
+		"section": "B2U20S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-21",
+		"unit": "B2U20",
+		"en": "mislead",
+		"pos": "فعل",
+		"sense": "to make someone believe something untrue",
+		"ex_en": "The number was right and the sentence misled, which is the usual trick",
+		"ex_ar": "الرقم كان صحيحًا والجملة ضلّلت، وهذه هي الحيلة المعتادة.",
+		"section": "B2U20S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-22",
+		"unit": "B2U20",
+		"en": "exaggerate",
+		"pos": "فعل",
+		"sense": "to make something sound bigger than it is",
+		"ex_en": "They exaggerated the crowd, and the photograph shows forty people",
+		"ex_ar": "بالغوا في عدد الحشد، والصورة تُظهر أربعين شخصًا.",
+		"section": "B2U20S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-23",
+		"unit": "B2U20",
+		"en": "exaggeration",
+		"pos": "اسم",
+		"sense": "the noun for that",
+		"ex_en": "\"A million people\" is an exaggeration, and everybody in the newsroom knows it",
+		"ex_ar": "«مليون شخص» مبالغة، ويعرف ذلك كل من في غرفة الأخبار.",
+		"section": "B2U20S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-24",
+		"unit": "B2U20",
+		"en": "misleading",
+		"pos": "صفة",
+		"sense": "said of a claim or a picture that misleads",
+		"ex_en": "The headline is misleading and every word in it is true",
+		"ex_ar": "العنوان مضلّل وكل كلمة فيه صحيحة.",
+		"section": "B2U20S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-25",
+		"unit": "B2U20",
+		"en": "fake",
+		"pos": "صفة",
+		"sense": "made to look real and not real",
+		"ex_en": "The account is fake, and it has more followers than the ministry",
+		"ex_ar": "الحساب مزيّف، وله متابعون أكثر من الوزارة.",
+		"section": "B2U20S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-26",
+		"unit": "B2U20",
+		"en": "unbelievable",
+		"pos": "صفة",
+		"sense": "too strange to be believed",
+		"ex_en": "The story is unbelievable and the documents are real, which is worse",
+		"ex_ar": "القصة لا تُصدّق والوثائق حقيقية، وهذا أسوأ.",
+		"section": "B2U20S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-27",
+		"unit": "B2U20",
+		"en": "undoubtedly",
+		"pos": "ظرف",
+		"sense": "without any doubt, in the writer's view",
+		"ex_en": "Undoubtedly the most quoted line, and the only one nobody said",
+		"ex_ar": "بلا شكّ أكثر سطر مُقتبس، وهو الوحيد الذي لم يقله أحد.",
+		"section": "B2U20S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-28",
+		"unit": "B2U20",
+		"en": "incorrect",
+		"pos": "صفة",
+		"sense": "wrong, said of a fact rather than a person",
+		"ex_en": "The date was incorrect, and the correction ran on page nineteen",
+		"ex_ar": "كان التاريخ غير صحيح، ونُشر التصحيح في الصفحة التاسعة عشرة.",
+		"section": "B2U20S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-29",
+		"unit": "B2U20",
+		"en": "correction",
+		"pos": "اسم",
+		"sense": "the note that says what was got wrong",
+		"ex_en": "The correction is three lines at the bottom and it undoes the front page",
+		"ex_ar": "التصحيح ثلاثة أسطر في الأسفل ويلغي الصفحة الأولى.",
+		"section": "B2U20S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-30",
+		"unit": "B2U20",
+		"en": "publish",
+		"pos": "فعل",
+		"sense": "to put it out where everyone can see it",
+		"ex_en": "They published the video, then the date, then an apology",
+		"ex_ar": "نشروا الفيديو، ثم التاريخ، ثم اعتذارًا.",
+		"section": "B2U20S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-31",
+		"unit": "B2U20",
+		"en": "outbreak",
+		"pos": "اسم",
+		"sense": "the sudden start of a disease or a fight",
+		"ex_en": "The outbreak was reported in one district and denied in another",
+		"ex_ar": "أُبلغ عن التفشّي في حيّ ونُفي في حيّ آخر.",
+		"section": "B2U20S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-32",
+		"unit": "B2U20",
+		"en": "breakthrough",
+		"pos": "اسم",
+		"sense": "a sudden step forward in a story or an enquiry",
+		"ex_en": "The breakthrough was a timestamp, and a timestamp is not a headline",
+		"ex_ar": "كان التقدّم الكبير ختمًا زمنيًا، والختم الزمني ليس عنوانًا.",
+		"section": "B2U20S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-33",
+		"unit": "B2U20",
+		"en": "come out",
+		"pos": "فعل مركب",
+		"sense": "become known, of a fact",
+		"ex_en": "The truth came out three weeks later, on a Friday, quietly",
+		"ex_ar": "ظهرت الحقيقة بعد ثلاثة أسابيع، يوم جمعة، بهدوء.",
+		"section": "B2U20S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-34",
+		"unit": "B2U20",
+		"en": "turn out",
+		"pos": "فعل مركب",
+		"sense": "be discovered to be, in the end",
+		"ex_en": "The video turned out to be from another city entirely",
+		"ex_ar": "تبيّن أن الفيديو من مدينة أخرى تمامًا.",
+		"section": "B2U20S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U20-35",
+		"unit": "B2U20",
+		"en": "pop up",
+		"pos": "فعل مركب",
+		"sense": "appear suddenly, of a story or a post",
+		"ex_en": "The same clip pops up every six months with a new caption",
+		"ex_ar": "يظهر المقطع نفسه فجأة كل ستة أشهر بتعليق جديد.",
+		"section": "B2U20S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U20_PATTERNS = [{
+	"id": "B2U20-P1",
+	"unit": "B2U20",
+	"frame": "light up",
+	"title_ar": "يضيء ويتّقد",
+	"en": "The phone lit up with the alert at two in the morning.",
+	"ar": "أضاء الهاتف بالتنبيه الثانية صباحًا.",
+	"when_ar": "نستخدم light up للشيء الذي يضيء، وللوجه الذي يشرق، وللخريطة التي تُظهر النتائج. والفعل لازم في هذا المعنى، فيأتي بعده with أو يقع فاعلًا وحده.",
+	"examples": [
+		{
+			"en": "The phone lit up with the alert at two in the morning.",
+			"ok": true
+		},
+		{
+			"en": "Her face lit up when the correction was read out.",
+			"ok": true
+		},
+		{
+			"en": "The map lights up where the outbreak was reported.",
+			"ok": true
+		},
+		{
+			"en": "The phone lit up the alert at two in the morning.",
+			"ok": false,
+			"why_ar": "light up لا تأخذ التنبيه مفعولًا؛ الصواب lit up with the alert"
+		},
+		{
+			"en": "The alert was lit up by the phone.",
+			"ok": false,
+			"why_ar": "light up هنا فعل لازم، والهاتف هو الذي أضاء"
+		}
+	]
+}];
+var B2U20_UNIT = {
+	"id": "B2U20",
+	"level": "B2",
+	"title_ar": "التحقّق من خبر متداول",
+	"title_en": "Check a developing story",
+	"goal_ar": "تتحقّق من خبر متداول: تقول ما يُذكر ومن ذكره، وتفصل ما رآه الشاهد عمّا يقوله العنوان، وتصحّح ما تبيّن أنه خطأ.",
+	"vocab_ids": [
+		"B2U20-1",
+		"B2U20-2",
+		"B2U20-3",
+		"B2U20-4",
+		"B2U20-5",
+		"B2U20-6",
+		"B2U20-7",
+		"B2U20-8",
+		"B2U20-9",
+		"B2U20-10",
+		"B2U20-11",
+		"B2U20-12",
+		"B2U20-13",
+		"B2U20-14",
+		"B2U20-15",
+		"B2U20-16",
+		"B2U20-17",
+		"B2U20-18",
+		"B2U20-19",
+		"B2U20-20",
+		"B2U20-21",
+		"B2U20-22",
+		"B2U20-23",
+		"B2U20-24",
+		"B2U20-25",
+		"B2U20-26",
+		"B2U20-27",
+		"B2U20-28",
+		"B2U20-29",
+		"B2U20-30",
+		"B2U20-31",
+		"B2U20-32",
+		"B2U20-33",
+		"B2U20-34",
+		"B2U20-35"
+	],
+	"sections": [
+		{
+			"id": "B2U20S1",
+			"title_ar": "الخبر",
+			"vocab_ids": [
+				"B2U20-1",
+				"B2U20-2",
+				"B2U20-3",
+				"B2U20-4",
+				"B2U20-5",
+				"B2U20-6",
+				"B2U20-7"
+			]
+		},
+		{
+			"id": "B2U20S2",
+			"title_ar": "الشاهد",
+			"vocab_ids": [
+				"B2U20-8",
+				"B2U20-9",
+				"B2U20-10",
+				"B2U20-11",
+				"B2U20-12",
+				"B2U20-13",
+				"B2U20-14"
+			]
+		},
+		{
+			"id": "B2U20S3",
+			"title_ar": "الشك",
+			"vocab_ids": [
+				"B2U20-15",
+				"B2U20-16",
+				"B2U20-17",
+				"B2U20-18",
+				"B2U20-19",
+				"B2U20-20",
+				"B2U20-21"
+			]
+		},
+		{
+			"id": "B2U20S4",
+			"title_ar": "المبالغة",
+			"vocab_ids": [
+				"B2U20-22",
+				"B2U20-23",
+				"B2U20-24",
+				"B2U20-25",
+				"B2U20-26",
+				"B2U20-27",
+				"B2U20-28"
+			]
+		},
+		{
+			"id": "B2U20S5",
+			"title_ar": "التصحيح",
+			"vocab_ids": [
+				"B2U20-29",
+				"B2U20-30",
+				"B2U20-31",
+				"B2U20-32",
+				"B2U20-33",
+				"B2U20-34",
+				"B2U20-35"
+			]
+		}
+	]
+};
+// src/data/b2u20grammar.ts
+var B2U20_GRAMMAR = [{
+	"id": "B2G20",
+	"unit": "B2U20",
+	"level": "B2",
+	"order": 117,
+	"guide_before_practice": true,
+	"title_ar": "الإبلاغ المبني للمجهول غير الشخصي",
+	"title_en": "impersonal passive reporting",
+	"rule_ar": "في لغة الأخبار نُبلغ عن كلام الآخرين بتركيب مبني للمجهول غير شخصي: It is reported that … و It is said that … و It is believed that …، فلا نذكر من قال. ونستخدمه حين يكون القائل غير معروف أو غير مهم أو حين لا نريد تحمّل مسؤولية الكلام.",
+	"forms": [
+		{
+			"label": "It is reported that …",
+			"example": "It is reported that the figure came from a single survey."
+		},
+		{
+			"label": "It is said that …",
+			"example": "It is said that the video was filmed in another city."
+		},
+		{
+			"label": "It is believed that …",
+			"example": "It is believed that the correction was ready on Friday."
+		}
+	],
+	"examples": [
+		"It is reported that the figure came from a single survey.",
+		"It is said that the video was filmed in another city.",
+		"It is believed that the correction was ready on Friday."
+	],
+	"example": "It is reported that the figure came from a single survey. / It is said that the video was filmed in another city. / It is believed that the correction was ready on Friday.",
+	"common_mistake_ar": "الخطأ|\nIt reports that the figure came from a single survey.\nالصواب|\nIt is reported that the figure came from a single survey.\n",
+	"words_used": ["B2U20-29"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence reports what people say without naming who said it?",
+		"options": [
+			"It is reported that the figure came from a single survey.",
+			"It reports that the figure came from a single survey.",
+			"It is reporting that the figure came from a single survey.",
+			"It reported that the figure is coming from a single survey."
+		],
+		"answer": 0,
+		"why": "The impersonal passive is it is + past participle + that."
+	}, {
+		"kind": "choice",
+		"q": "\"It is believed that the video shows this street.\" Who believes it?",
+		"options": [
+			"People in general; the sentence does not say.",
+			"The video.",
+			"The street.",
+			"The speaker only."
+		],
+		"answer": 0,
+		"why": "The construction leaves the believer unnamed on purpose."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u20dialogues.ts
+var B2U20_DIALOGUES = [
+	{
+		"id": "D153",
+		"title_ar": "العنوان",
+		"title_en": "The headline",
+		"scene_ar": "الاثنين صباحًا، غرفة أخبار، وعنوان لا يقف أحد خلفه.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The headline says \"thousands\", and the story says four hundred.",
+				"ar": "العنوان يقول «آلاف»، والقصة تقول أربع مئة."
+			},
+			{
+				"who": "B",
+				"en": "The story is right. The headline is a headline.",
+				"ar": "القصة صحيحة. والعنوان عنوان."
+			},
+			{
+				"who": "A",
+				"en": "Then the headline is misleading.",
+				"ar": "إذن العنوان مضلّل."
+			},
+			{
+				"who": "B",
+				"en": "It is not incorrect. Four hundred is thousands if you round up twice.",
+				"ar": "ليس غير صحيح. أربع مئة تصير آلافًا إن قرّبت مرتين."
+			},
+			{
+				"who": "A",
+				"en": "It is reported that the crowd was in the thousands, and the report is us.",
+				"ar": "يُذكر أن الحشد كان بالآلاف، والتقرير هو نحن."
+			},
+			{
+				"who": "B",
+				"en": "That is how it is said everywhere by lunch.",
+				"ar": "هكذا يُقال في كل مكان قبل الغداء."
+			},
+			{
+				"who": "A",
+				"en": "And the photograph?",
+				"ar": "والصورة؟"
+			},
+			{
+				"who": "B",
+				"en": "Forty people, and the photographer was standing at the front.",
+				"ar": "أربعون شخصًا، وكان المصوّر يقف في المقدّمة."
+			},
+			{
+				"who": "A",
+				"en": "So the clip is honest and the words are not.",
+				"ar": "إذن المقطع صادق والكلمات ليست كذلك."
+			},
+			{
+				"who": "B",
+				"en": "The clip is eleven seconds of a two-hour morning.",
+				"ar": "المقطع إحدى عشرة ثانية من صباح من ساعتين."
+			},
+			{
+				"who": "A",
+				"en": "Who counted four hundred?",
+				"ar": "من عدّ أربع مئة؟"
+			},
+			{
+				"who": "B",
+				"en": "The reporter, on the ground, with a clicker.",
+				"ar": "المراسل، على الأرض، بعدّاد."
+			},
+			{
+				"who": "A",
+				"en": "Then we say four hundred and we say who counted.",
+				"ar": "إذن نقول أربع مئة ونقول من عدّ."
+			},
+			{
+				"who": "B",
+				"en": "And the headline?",
+				"ar": "والعنوان؟"
+			},
+			{
+				"who": "A",
+				"en": "The headline says four hundred. It is a smaller number and a bigger story.",
+				"ar": "العنوان يقول أربع مئة. رقم أصغر وقصة أكبر."
+			},
+			{
+				"who": "B",
+				"en": "The editor will want the thousands.",
+				"ar": "المحرّر سيريد الآلاف."
+			},
+			{
+				"who": "A",
+				"en": "The editor can have the thousands when somebody counts them.",
+				"ar": "يمكن للمحرّر أن يأخذ الآلاف حين يعدّها أحد."
+			},
+			{
+				"who": "B",
+				"en": "Officially the ministry says thousands.",
+				"ar": "رسميًا تقول الوزارة آلافًا."
+			},
+			{
+				"who": "A",
+				"en": "Then quote the ministry, not the crowd.",
+				"ar": "إذن اقتبس الوزارة، لا الحشد."
+			},
+			{
+				"who": "B",
+				"en": "One line for the ministry, one for the clicker.",
+				"ar": "سطر للوزارة، وسطر للعدّاد."
+			}
+		]
+	},
+	{
+		"id": "D154",
+		"title_ar": "المقطع",
+		"title_en": "The footage",
+		"scene_ar": "الثلاثاء، مكتب بشاشتين، وفيديو تُشورك تسعة آلاف مرة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "C",
+				"en": "Where was it filmed?",
+				"ar": "أين صُوّر؟"
+			},
+			{
+				"who": "A",
+				"en": "The caption says here. The shadows say somewhere else.",
+				"ar": "التعليق يقول هنا. والظلال تقول مكانًا آخر."
+			},
+			{
+				"who": "C",
+				"en": "How much later?",
+				"ar": "بكم متأخّر؟"
+			},
+			{
+				"who": "A",
+				"en": "The shadow is wrong by two hours, which means another city.",
+				"ar": "الظلّ خاطئ بساعتين، وهذا يعني مدينة أخرى."
+			},
+			{
+				"who": "C",
+				"en": "And the weather?",
+				"ar": "والطقس؟"
+			},
+			{
+				"who": "A",
+				"en": "It rained here that day. In the clip the ground is dry.",
+				"ar": "أمطرت هنا ذلك اليوم. وفي المقطع الأرض جافّة."
+			},
+			{
+				"who": "C",
+				"en": "So it turned out to be from somewhere else.",
+				"ar": "إذن تبيّن أنه من مكان آخر."
+			},
+			{
+				"who": "A",
+				"en": "It turned out to be from last year, in another city, on a dry day.",
+				"ar": "تبيّن أنه من العام الماضي، في مدينة أخرى، في يوم جافّ."
+			},
+			{
+				"who": "C",
+				"en": "Who posted it first?",
+				"ar": "من نشره أولًا؟"
+			},
+			{
+				"who": "A",
+				"en": "An account with no name and nine thousand shares.",
+				"ar": "حساب بلا اسم وتسعة آلاف مشاركة."
+			},
+			{
+				"who": "C",
+				"en": "Fake?",
+				"ar": "مزيّف؟"
+			},
+			{
+				"who": "A",
+				"en": "The account is fake. The video is real. That is the difficult kind.",
+				"ar": "الحساب مزيّف. الفيديو حقيقي. وهذا هو النوع الصعب."
+			},
+			{
+				"who": "C",
+				"en": "What do we publish?",
+				"ar": "وماذا ننشر؟"
+			},
+			{
+				"who": "A",
+				"en": "We publish the timestamp, the weather and the shadow, and we publish that it is not from here.",
+				"ar": "ننشر الختم الزمني والطقس والظلّ، وننشر أنه ليس من هنا."
+			},
+			{
+				"who": "C",
+				"en": "And the nine thousand shares?",
+				"ar": "وتسعة آلاف مشاركة؟"
+			},
+			{
+				"who": "A",
+				"en": "They pop up again in six months with a new caption. They always do.",
+				"ar": "تظهر فجأة بعد ستة أشهر بتعليق جديد. تفعل ذلك دائمًا."
+			},
+			{
+				"who": "C",
+				"en": "It is believed that the video shows this street.",
+				"ar": "يُعتقد أن الفيديو يُظهر هذا الشارع."
+			},
+			{
+				"who": "A",
+				"en": "It is believed by nine thousand people who have not looked at the shadow.",
+				"ar": "يُعتقد من تسعة آلاف شخص لم ينظروا إلى الظلّ."
+			},
+			{
+				"who": "C",
+				"en": "Write the correction before the story, not after.",
+				"ar": "اكتب التصحيح قبل القصة، لا بعدها."
+			},
+			{
+				"who": "A",
+				"en": "The correction goes first, and the story underneath it.",
+				"ar": "التصحيح أولًا، والقصة تحته."
+			},
+			{
+				"who": "C",
+				"en": "And light up the map where it really happened.",
+				"ar": "وأضئ الخريطة حيث حدث فعلًا."
+			}
+		]
+	},
+	{
+		"id": "D155",
+		"title_ar": "التصحيح",
+		"title_en": "The correction",
+		"scene_ar": "الجمعة، الغرفة نفسها، ورقم كان خاطئًا أربعة أيام.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "The ministry has corrected the figure.",
+				"ar": "صحّحت الوزارة الرقم."
+			},
+			{
+				"who": "A",
+				"en": "To what?",
+				"ar": "إلى ماذا؟"
+			},
+			{
+				"who": "B",
+				"en": "From four hundred to sixty.",
+				"ar": "من أربع مئة إلى ستين."
+			},
+			{
+				"who": "A",
+				"en": "Sixty.",
+				"ar": "ستين."
+			},
+			{
+				"who": "B",
+				"en": "Sixty. The rest were counted twice at the gate.",
+				"ar": "ستين. الباقي عُدّ مرتين عند البوّابة."
+			},
+			{
+				"who": "A",
+				"en": "And we ran four hundred for four days.",
+				"ar": "ونشرنا أربع مئة أربعة أيام."
+			},
+			{
+				"who": "B",
+				"en": "We ran it with the word \"officially\" in front of it.",
+				"ar": "نشرناها وكلمة «رسميًا» أمامها."
+			},
+			{
+				"who": "A",
+				"en": "\"Officially\" is not a correction.",
+				"ar": "«رسميًا» ليست تصحيحًا."
+			},
+			{
+				"who": "B",
+				"en": "It is what we had.",
+				"ar": "هو ما كان عندنا."
+			},
+			{
+				"who": "A",
+				"en": "It is what they gave us, and we passed it on without the clicker.",
+				"ar": "هو ما أعطونا، ومرّرناه بلا العدّاد."
+			},
+			{
+				"who": "B",
+				"en": "The correction is written. Three lines.",
+				"ar": "التصحيح مكتوب. ثلاثة أسطر."
+			},
+			{
+				"who": "A",
+				"en": "Where does it run?",
+				"ar": "وأين يُنشر؟"
+			},
+			{
+				"who": "B",
+				"en": "Page nineteen, under the weather.",
+				"ar": "الصفحة التاسعة عشرة، تحت الطقس."
+			},
+			{
+				"who": "A",
+				"en": "The story was on the front page for four days and the correction is under the weather.",
+				"ar": "كانت القصة على الصفحة الأولى أربعة أيام والتصحيح تحت الطقس."
+			},
+			{
+				"who": "B",
+				"en": "That is the rule.",
+				"ar": "هذه هي القاعدة."
+			},
+			{
+				"who": "A",
+				"en": "Then the rule is the problem.",
+				"ar": "إذن القاعدة هي المشكلة."
+			},
+			{
+				"who": "B",
+				"en": "It is said that a correction on page nineteen is the same as no correction.",
+				"ar": "يُقال إن تصحيحًا في الصفحة التاسعة عشرة هو نفسه لا تصحيح."
+			},
+			{
+				"who": "A",
+				"en": "It is said by everyone except the people who write the rule.",
+				"ar": "يُقال من الجميع إلا من يكتبون القاعدة."
+			},
+			{
+				"who": "B",
+				"en": "What do you want?",
+				"ar": "وماذا تريدين؟"
+			},
+			{
+				"who": "A",
+				"en": "The correction on page one, and the sixty in the headline where the four hundred was.",
+				"ar": "التصحيح على الصفحة الأولى، والستون في العنوان حيث كانت الأربع مئة."
+			},
+			{
+				"who": "B",
+				"en": "The editor will say the front page is sold.",
+				"ar": "سيقول المحرّر إن الصفحة الأولى مبيعة."
+			},
+			{
+				"who": "A",
+				"en": "The front page is sold and the trust is not, and we have spent more of the second.",
+				"ar": "الصفحة الأولى مبيعة والثقة ليست كذلك، وقد أنفقنا من الثانية أكثر."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u20.ts
+var B2U20_AR = {
+	"B2U20-1": "يعلن",
+	"B2U20-2": "بيان",
+	"B2U20-3": "وسائل الإعلام",
+	"B2U20-4": "بثّ",
+	"B2U20-5": "هيئة بثّ",
+	"B2U20-6": "مراسل",
+	"B2U20-7": "مقطع",
+	"B2U20-8": "شاهد",
+	"B2U20-9": "من تُجرى معه المقابلة",
+	"B2U20-10": "مصوّر",
+	"B2U20-11": "فوري",
+	"B2U20-12": "رسميًا",
+	"B2U20-13": "غير رسمي",
+	"B2U20-14": "ادّعاء بارتكاب مخالفة",
+	"B2U20-15": "مشكوك فيه",
+	"B2U20-16": "يزعزع الثقة",
+	"B2U20-17": "ثقة",
+	"B2U20-18": "جدير بالثقة",
+	"B2U20-19": "يكبت",
+	"B2U20-20": "يتلاعب بـ",
+	"B2U20-21": "يضلّل",
+	"B2U20-22": "يبالغ",
+	"B2U20-23": "مبالغة",
+	"B2U20-24": "مضلّل",
+	"B2U20-25": "مزيّف",
+	"B2U20-26": "لا يُصدّق",
+	"B2U20-27": "بلا شكّ",
+	"B2U20-28": "غير صحيح",
+	"B2U20-29": "تصحيح",
+	"B2U20-30": "ينشر",
+	"B2U20-31": "تفشٍّ",
+	"B2U20-32": "تقدّم كبير",
+	"B2U20-33": "يظهر ويُعرف",
+	"B2U20-34": "يتبيّن",
+	"B2U20-35": "يظهر فجأة"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -57128,7 +58100,8 @@ var UNITS = [
 	B2U16,
 	B2U17,
 	B2U18,
-	B2U19
+	B2U19,
+	B2U20
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -57163,7 +58136,8 @@ var AR_FILES = {
 	B2U16: B2U16_AR,
 	B2U17: B2U17_AR,
 	B2U18: B2U18_AR,
-	B2U19: B2U19_AR
+	B2U19: B2U19_AR,
+	B2U20: B2U20_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -57209,7 +58183,8 @@ var D = {
 		B2U16_UNIT,
 		B2U17_UNIT,
 		B2U18_UNIT,
-		B2U19_UNIT
+		B2U19_UNIT,
+		B2U20_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -57248,7 +58223,8 @@ var D = {
 		...B2U16_GRAMMAR,
 		...B2U17_GRAMMAR,
 		...B2U18_GRAMMAR,
-		...B2U19_GRAMMAR
+		...B2U19_GRAMMAR,
+		...B2U20_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -57287,7 +58263,8 @@ var D = {
 		...B2U16_DIALOGUES,
 		...B2U17_DIALOGUES,
 		...B2U18_DIALOGUES,
-		...B2U19_DIALOGUES
+		...B2U19_DIALOGUES,
+		...B2U20_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -57326,7 +58303,8 @@ var D = {
 		...B2U16_PATTERNS,
 		...B2U17_PATTERNS,
 		...B2U18_PATTERNS,
-		...B2U19_PATTERNS
+		...B2U19_PATTERNS,
+		...B2U20_PATTERNS
 	]
 };
 // src/ar.ts
@@ -62829,6 +63807,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"A rumour with a date is still a rumour.\""
 		}
+	],
+	D153: [
+		{
+			q: "In Listening 1, why does Mariam refuse the word \"thousands\"?",
+			options: [
+				"Four hundred were counted, and the report is the paper's own.",
+				"The ministry refuses to comment.",
+				"The crowd was smaller than forty.",
+				"The editor has banned the word."
+			],
+			answer: 0,
+			why: "\"The headline says 'thousands', and the story says four hundred.\""
+		},
+		{
+			q: "Who counted the four hundred?",
+			options: [
+				"The reporter, on the ground, with a clicker.",
+				"The ministry.",
+				"The photographer.",
+				"The editor."
+			],
+			answer: 0,
+			why: "\"The reporter, on the ground, with a clicker.\""
+		},
+		{
+			q: "What does Mariam say the headline should quote?",
+			options: [
+				"The ministry, not the crowd.",
+				"The crowd, not the ministry.",
+				"The photographer.",
+				"Nothing at all."
+			],
+			answer: 0,
+			why: "\"Then quote the ministry, not the crowd.\""
+		}
+	],
+	D154: [
+		{
+			q: "In Listening 2, how does Mariam know the video is not from here?",
+			options: [
+				"The shadows are two hours out and the ground is dry after rain.",
+				"The account has no name.",
+				"The caption says so.",
+				"A witness recognised the street."
+			],
+			answer: 0,
+			why: "\"The shadow is wrong by two hours\" and \"the ground is dry.\""
+		},
+		{
+			q: "What is the difficult kind of false story?",
+			options: [
+				"A fake account posting a real video.",
+				"A fake video from a real account.",
+				"A real account with no video.",
+				"A correction with no date."
+			],
+			answer: 0,
+			why: "\"The account is fake. The video is real. That is the difficult kind.\""
+		},
+		{
+			q: "What does Mariam want to publish?",
+			options: [
+				"The timestamp, the weather and the shadow.",
+				"The nine thousand shares.",
+				"The account's name.",
+				"Only the correction."
+			],
+			answer: 0,
+			why: "\"We publish the timestamp, the weather and the shadow.\""
+		}
+	],
+	D155: [
+		{
+			q: "In Listening 3, why was the figure wrong?",
+			options: [
+				"The rest were counted twice at the gate.",
+				"The ministry invented it.",
+				"The reporter miscounted by hand.",
+				"The editor changed it."
+			],
+			answer: 0,
+			why: "\"The rest were counted twice at the gate.\""
+		},
+		{
+			q: "Where was the correction due to run?",
+			options: [
+				"Page nineteen, under the weather.",
+				"The front page.",
+				"Page four.",
+				"It was not going to run."
+			],
+			answer: 0,
+			why: "\"Page nineteen, under the weather.\""
+		},
+		{
+			q: "What does Mariam want changed?",
+			options: [
+				"The correction on page one and the sixty in the headline.",
+				"A longer correction.",
+				"An apology from the ministry.",
+				"Nothing; the story was right."
+			],
+			answer: 0,
+			why: "\"The correction on page one, and the sixty in the headline.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -63354,6 +64437,18 @@ var LISTEN_ROLES = {
 	D152: {
 		a: "هالة",
 		b: "يوسف"
+	},
+	D153: {
+		a: "مريم",
+		b: "طارق"
+	},
+	D154: {
+		a: "مريم",
+		c: "المحرّر"
+	},
+	D155: {
+		a: "مريم",
+		b: "طارق"
 	},
 	D123: {
 		a: "سلمى",
@@ -67118,6 +68213,181 @@ var B2U19_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u20exam.ts
+var B2U20_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ministry ___ the figure at nine, and by noon it was a range.",
+		"options": [
+			"announced",
+			"manipulated",
+			"suppressed",
+			"discredited"
+		],
+		"answer": 0,
+		"why": "To announce is to say something officially and in public."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ says three sentences and answers none of the questions.",
+		"options": [
+			"statement",
+			"clip",
+			"witness",
+			"outbreak"
+		],
+		"answer": 0,
+		"why": "A statement is what a person or an office says on the record."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The headline is ___ and every word in it is true.",
+		"options": [
+			"misleading",
+			"incorrect",
+			"doubtful",
+			"immediate"
+		],
+		"answer": 0,
+		"why": "Misleading means the claim makes you believe something untrue, even when every word is true."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "They ___ the witness instead of checking the video.",
+		"options": [
+			"discredited",
+			"announced",
+			"published",
+			"lit up"
+		],
+		"answer": 0,
+		"why": "To discredit is to make people stop believing a claim or a person."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The video ___ to be from another city entirely.",
+		"options": [
+			"turned out",
+			"came out",
+			"popped up",
+			"lit up"
+		],
+		"answer": 0,
+		"why": "To turn out is to be discovered to be, in the end."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is three lines at the bottom and it undoes the front page.",
+		"options": [
+			"correction",
+			"statement",
+			"allegation",
+			"breakthrough"
+		],
+		"answer": 0,
+		"why": "A correction is the note that says what was got wrong."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "A ___ outlet names the person who told it.",
+		"options": [
+			"trustworthy",
+			"unbelievable",
+			"unofficial",
+			"immediate"
+		],
+		"answer": 0,
+		"why": "Trustworthy means worth that belief."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence reports what people say without naming who said it?",
+		"options": [
+			"It is reported that the figure came from a single survey.",
+			"It reports that the figure came from a single survey.",
+			"It is reporting that the figure came from a single survey.",
+			"It reported that the figure is coming from a single survey."
+		],
+		"answer": 0,
+		"why": "The impersonal passive is it is + past participle + that."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“It is believed that the video shows this street.” Who believes it?",
+		"options": [
+			"People in general; the sentence does not say.",
+			"The video.",
+			"The street.",
+			"The speaker only."
+		],
+		"answer": 0,
+		"why": "The construction leaves the believer unnamed on purpose."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **light up** correctly?",
+		"options": [
+			"The phone lit up with the alert at two in the morning.",
+			"The phone lit up the alert at two in the morning.",
+			"The alert was lit up by the phone.",
+			"The phone lit up to the alert at two in the morning."
+		],
+		"answer": 0,
+		"why": "Light up is intransitive here: the phone lit up with the alert."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why does Mariam refuse the word \"thousands\"?",
+		"options": [
+			"Four hundred were counted, and the report is the paper's own.",
+			"The ministry refuses to comment.",
+			"The crowd was smaller than forty.",
+			"The editor has banned the word."
+		],
+		"answer": 0,
+		"why": "\"The headline says 'thousands', and the story says four hundred.\" then \"It is reported that the crowd was in the thousands, and the report is us.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, how does Mariam know the video is not from here?",
+		"options": [
+			"The shadows are two hours out and the ground is dry after rain.",
+			"The account has no name.",
+			"The caption says so.",
+			"A witness recognised the street."
+		],
+		"answer": 0,
+		"why": "\"The shadow is wrong by two hours, which means another city.\" and \"It rained here that day. In the clip the ground is dry.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, why does Mariam say \"officially\" is not a correction?",
+		"options": [
+			"It passed on a figure without checking it, and left the error standing.",
+			"The ministry never used the word.",
+			"The paper never printed the figure.",
+			"The correction was written too late to print."
+		],
+		"answer": 0,
+		"why": "\"We ran it with the word 'officially' in front of it.\" then \"'Officially' is not a correction.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -67164,7 +68434,8 @@ var UNIT_DIALOGUE = {
 	B2U16: "D141",
 	B2U17: "D144",
 	B2U18: "D147",
-	B2U19: "D150"
+	B2U19: "D150",
+	B2U20: "D153"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -67408,6 +68679,11 @@ var UNIT_TEXTS = {
 		"D150",
 		"D151",
 		"D152"
+	],
+	B2U20: [
+		"D153",
+		"D154",
+		"D155"
 	]
 };
 // src/UnitExam.tsx
@@ -67459,6 +68735,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U20") return B2U20_EXAM.map(resolveStored);
 	if (unitId === "B2U19") return B2U19_EXAM.map(resolveStored);
 	if (unitId === "B2U18") return B2U18_EXAM.map(resolveStored);
 	if (unitId === "B2U17") return B2U17_EXAM.map(resolveStored);
