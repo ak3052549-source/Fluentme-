@@ -87,5 +87,25 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 36. **turn down** (phrasal verb) | **Sense:** refuse an offer | يرفض عرضًا | We turned down the first offer and asked for a quotation again.
    - ar: رفضنا العرض الأول وطلبنا عرض سعر مرة أخرى.
 
+### Two pattern boxes
+
+**Box 1 | push back** | ندفع بموقف مضاد بلطف
+- We pushed back on the penalty and they moved it. | دفعنا بموقف مضاد تجاه الغرامة فحرّكوها.
+- If they push back on the date, offer the smaller order first. | إن دفعوا بموقف مضاد تجاه التاريخ، اعرض الطلب الأصغر أولًا.
+- She pushed back politely, and the meeting stayed calm. | دفعت بموقف مضاد بلطف، وبقي الاجتماع هادئًا.
+- wrong: We pushed back the penalty and they moved it. | push back لا تأخذ المفعول هنا؛ الصواب push back on + الموضوع.
+- wrong: We pushed back on them the penalty. | الترتيب الصواب push back on the penalty، بلا مفعول شخصي.
+
+**Box 2 | provided that** | بشرط أن
+- We accept the price, provided that delivery stays in June. | نقبل السعر بشرط أن يبقى التسليم في يونيو.
+- Provided that the deposit is paid, the work starts on Monday. | بشرط أن يُدفع العربون، يبدأ العمل الاثنين.
+- They signed, provided that the warranty covers two years. | وقّعوا بشرط أن يغطّي الضمان سنتين.
+
+### One grammar point | provided that
+**Rule:** نستخدم provided that لبيان الشرط الذي نقبل به شيئًا، بمعنى «بشرط أن»، ويأتي بعدها فاعل وفعل كاملان، ويمكن أن تأتي في أول الجملة أو وسطها.
+- We accept the price, provided that delivery stays in June. | نقبل السعر بشرط أن يبقى التسليم في يونيو.
+- Provided that the deposit is paid, the work starts on Monday. | بشرط أن يُدفع العربون، يبدأ العمل الاثنين.
+- They signed, provided that the warranty covers two years. | وقّعوا بشرط أن يغطّي الضمان سنتين.
+
 ### Status
-All 36 cards written. Pattern boxes, grammar, dialogues and the exam remain.
+All 36 cards, two pattern boxes and the grammar point written. Dialogues and the exam remain.
