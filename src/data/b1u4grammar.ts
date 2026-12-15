@@ -217,7 +217,7 @@ export const B1U4_GRAMMAR: any[] = [
         "title_ar": "ما تمّ وما زال يجري",
         "title_en": "the present perfect or the present continuous",
         "book_ref": "book B1 unit 1, p33",
-        "rule_ar": "المضارع التام يقول إن الأمر تمّ:\nI have delivered the parcel.\nوالمضارع المستمر يقول إنه ما زال يجري:\nThe mechanic is still fixing the car.\nوكلمة still علامة على المضارع المستمر، لأن العمل لم ينتهِ.\nوalready و just علامتان على المضارع التام، لأن العمل انتهى:\nI have just signed the contract.",
+        "rule_ar": "المضارع التام يقول إن الأمر تمّ:\nI have delivered the parcel.\nوالمضارع المستمر يقول إنه ما زال يجري:\nThe mechanic is still fixing the car.\nوكلمة still علامة على المضارع المستمر، لأن العمل لم ينتهِ.\nوalready و just علامتان على المضارع التام، لأن العمل انتهى:\nI have just signed the contract. وأفعال الحالة مثل know لا تأخذ ing، فنقول I have known him for ten years ولا نقول I am knowing.",
         "forms": [
             {
                 "label": "تمّ",
