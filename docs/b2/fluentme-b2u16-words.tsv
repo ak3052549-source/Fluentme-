@@ -1,0 +1,33 @@
+n	headword	pos	cefrj_level	status	note
+1	release	verb	B1	selected	the noun is B1 and the same stem
+2	application	noun	B1	selected	app is not in CEFR-J at B1 or B2
+3	data	noun	B2	selected	
+4	database	noun	B2	selected	
+5	migration	noun	B2	selected	migrate is the same stem
+6	patch	noun	B2	selected	
+7	status	noun	B1	selected	
+8	crash	noun	B1	selected	the verb is B1 and the same stem
+9	incident	noun	B1	selected	
+10	warning	noun	B1	selected	warn is the same stem
+11	alert	verb	B2	selected	the noun is the same stem
+12	critical	adjective	B1	selected	
+13	monitor	verb	B1	selected	the noun is B1 and the same stem
+14	server	noun	B1	selected	
+15	network	noun	B1	selected	
+16	browser	noun	B2	selected	
+17	hardware	noun	B2	selected	
+18	icon	noun	B2	selected	
+19	download	noun	B2	selected	the verb is A2
+20	upload	verb	B1	selected	the noun is the same stem
+21	restore	verb	B1	selected	restoration is a different word and is taught
+22	resolve	verb	B1	selected	resolution is taught
+23	secure	adjective	B1	selected	security is the same stem
+24	accessible	adjective	B1	selected	access is taught
+25	compatible	adjective	B2	selected	compatibility is the same stem
+26	stability	noun	B2	selected	stable is the same stem
+27	sprint	noun	B2	selected	
+28	adoption	noun	B2	selected	adopt is the same stem
+29	permanent	adjective	B1	selected	
+30	privacy	noun	B1	selected	
+31	speed	verb	B1	selected	the noun is A2
+32	assistance	noun	B1	selected	assist is the same stem
