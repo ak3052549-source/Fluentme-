@@ -76,6 +76,16 @@ def strip_marks(s):
 
 
 
+def level(word):
+    """A1, A2, B1 or B2, from the unit a card belongs to. A bare U3 is A1."""
+    unit = word.get('unit') or ''
+    m = re.match(r'^(A1|A2|B1|B2)', unit)
+    if m:
+        return m.group(1)
+    m = re.match(r'^([A-Za-z]+)?U\d', unit)
+    return 'A1' if m else 'A1'
+
+
 def first_word(gloss):
     words = re.findall(r'[\u0600-\u06ff]+', strip_marks(gloss))
     return words[0] if words else ''
@@ -214,14 +224,12 @@ def main():
         if len(st) >= 3:
             stems.append((st, w))
     overlap = []
+    cross = []
     ok = approved()
     look = lookalikes()
     for i, (sa, a) in enumerate(stems):
         for sb, b in stems[i + 1:]:
             if a['en'] == b['en']:
-                continue
-            pair = frozenset((a['en'], b['en']))
-            if pair in ok or pair in look:
                 continue
             if a.get('pos') != b.get('pos'):
                 continue
@@ -229,9 +237,20 @@ def main():
             # phrase (غير قادر) shares its first word for reasons that teach nothing.
             if not (re.match(r'^[يتنأ]', first_word(a['ar'])) and re.match(r'^[يتنأ]', first_word(b['ar']))):
                 continue
-            if sa == sb or (len(sa) >= 3 and len(sb) >= 3 and (sa.startswith(sb) or sb.startswith(sa))):
+            pair = frozenset((a['en'], b['en']))
+            if not (sa == sb or (len(sa) >= 3 and len(sb) >= 3 and (sa.startswith(sb) or sb.startswith(sa)))):
+                continue
+            # Within one level a shared stem always fails: no doc entry can excuse it.
+            # Across levels it is a warning, and the decision is recorded in the doc.
+            if level(a) == level(b):
                 overlap.append((a['ar'], b['ar'], a['en'], a['id'], b['en'], b['id']))
-    print('stem pass: %d pair(s) build on the same first word, %d pairs reviewed' % (len(overlap), len(look)))
+            elif pair not in ok and pair not in look:
+                cross.append((a['ar'], b['ar'], a['en'], a['id'], b['en'], b['id']))
+    print('stem pass: %d pair(s) inside one level, %d across levels, %d pairs reviewed'
+          % (len(overlap), len(cross), len(look)))
+    for ga, gb, e1, i1, e2, i2 in cross:
+        print('  WARN across levels, record the decision in docs/gloss-lookalikes.md: '
+              '%s and %s share their first word: %s (%s) and %s (%s)' % (ga, gb, e1, i1, e2, i2))
     for ga, gb, e1, i1, e2, i2 in overlap:
         print('  %s and %s share their first word: %s (%s) and %s (%s)' % (ga, gb, e1, i1, e2, i2))
 

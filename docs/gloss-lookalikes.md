@@ -40,29 +40,42 @@ neighbour any more. The clips for both were recorded with the change.
 ## Pairs the stem pass found
 
 `tests/gloss_unique_test.py` gained a third pass on 15 December, after Ahmed saw
-`assess` = يقيّم and `evaluate` = يقيّم المستوى two cards apart: it compares the
-first Arabic word of each gloss, reduced to its stem, and flags any pair of the
-same part of speech where one is built on the other. Exact-match uniqueness could
-never see that, and a qualifier bolted onto the same verb teaches a learner that
-the two English words are one word.
+`assess` = يقيّم and `evaluate` = يقيّم المستوى two cards apart. It compares the
+first Arabic word of each gloss, reduced to its stem, and looks at pairs of the
+same part of speech where one is built on the other. Exact matching could never
+see that, and a qualifier bolted onto the same verb teaches a learner that two
+English words are one word.
 
-The pairs below are the ones the pass finds across the bank. Each is either fine
-as it stands, with the reason, or flagged for a new gloss and clip.
+**The rule the check enforces.** Within one level, two glosses may never share a
+stem, and no entry on this page excuses it: the learner meets both cards in the
+same course, often in the same week. Across levels, a shared stem is flagged for
+a human and the decision is recorded below. A near-synonym across two levels is
+the honest translation, and meeting the second word a level later is a reminder,
+not a collision. Ahmed set that rule on 15 December; do not re-litigate it per
+pair.
 
-| English | English | Arabic | Arabic | why both stay |
+| English | English | Arabic | Arabic | decision |
 | --- | --- | --- | --- | --- |
-| repeat | reschedule | يعيد | يعيد تحديد الموعد | the second names a new time, which is the whole difference, and the qualifier is not a bare repeat |
-| photocopy | version | نسخة مصوّرة | نسخة | a copy made by a machine and one state of a document, different objects |
-| pick | move | ينتقي | ينتقل | different roots, ن ت ق and ن ق ل, and only the prefix letters match |
-| check in | check out | يسجل الوصول | يسجل المغادرة | the pair is the lesson, arrival against departure |
-| weekday | day | يوم عمل | يوم | the compound narrows a day to a working one |
-| fortnight | week | أسبوعان | أسبوع | the dual form is the point, and it carries the number |
-| remind | specify | يُذكّر | يذكر بالتحديد | different roots, ذ ك ر against ذ ك ر with a doubled middle, and different senses |
-| measure | try on | يقيس | يقيس (ملابس) | the parenthesis is on the tile, and trying clothes on is not measuring |
-| examine | inspect | يفحص | يفحص عن قرب | **flagged**: the qualifier carries the difference; new gloss and clip needed |
-| fix | repair | يُصلح | يُصلح عطلًا | **flagged**: the qualifier carries the difference; new gloss and clip needed |
-| advise | recommend | ينصح | ينصح بشيء | **flagged**: the qualifier carries the difference; new gloss and clip needed |
-| refuse | dismiss | يرفض | يرفض من دون نظر كافٍ | **flagged**: the qualifier carries the difference; new gloss and clip needed |
-| hold | keep | يحتفظ بالحجز | يحتفظ | **flagged**: the qualifier carries the difference; new gloss and clip needed |
-| succeed | manage | ينجح | ينجح في | **flagged**: the qualifier carries the difference; new gloss and clip needed |
-| grade | estimate | تقدير | تقدير مبدئي | **flagged**: the qualifier carries the difference; new gloss and clip needed |
+| examine | inspect | يفحص | يفحص عن قرب | approved, cross-level: inspect is the closer look at condition, and B2 is two levels after A2 |
+| advise | recommend | ينصح | ينصح بشيء | approved, cross-level: recommend carries a suggestion, advise carries counsel, and they are a level apart |
+| refuse | dismiss | يرفض | يرفض من دون نظر كافٍ | approved, cross-level: dismiss adds deciding without a fair look, which is the B2 sense, and it sits two levels later |
+| keep | hold | يحتفظ | يحتفظ بالحجز | approved, cross-level: hold a booking is a reservation, keep is possession, and they are a level apart |
+| grade | estimate | تقدير | تقدير مبدئي | approved, cross-level: estimate is a first figure, grade is a mark, and they are a level apart |
+| weekday | day | يوم عمل | يوم | approved, cross-level: the compound narrows a day to a working one |
+| fortnight | week | أسبوعان | أسبوع | approved, cross-level: the dual form carries the number |
+| remind | specify | يُذكّر | يذكر بالتحديد | approved, cross-level: different roots and different senses |
+| measure | try on | يقيس | يقيس (ملابس) | approved, cross-level: the parenthesis is on the tile |
+| photocopy | version | نسخة مصوّرة | نسخة | approved, cross-level: a machine copy and one state of a document |
+| pick | move | ينتقي | ينتقل | approved, cross-level: different roots, ن ت ق and ن ق ل |
+
+## Four pairs inside one level that must be fixed
+
+The rule makes these failures, and each needs a new gloss on one side plus a new
+clip, because the tile and the audio have to say the same thing.
+
+| English | English | Arabic now | Arabic now | proposed | clip needed |
+| --- | --- | --- | --- | --- | --- |
+| fix | repair | يُصلح | يُصلح عطلًا | repair = يرمّم ما تعطّل | A2U7-18-gloss |
+| succeed | manage | ينجح | ينجح في | manage = يتمكّن من فعل شيء | B1U3-5-gloss |
+| repeat | reschedule | يعيد | يعيد تحديد الموعد | reschedule = يحدّد موعدًا جديدًا | A2U8-14-gloss |
+| check in | check out | يسجل الوصول | يسجل المغادرة | check out = يُنهي التسجيل عند المغادرة | A2U4-34-gloss |
