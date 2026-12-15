@@ -247,7 +247,7 @@ Checked before use:
 - **Not in lesson content.** No file imports `placementReading.ts`, and the passages' own phrases appear nowhere else in `src/data`.
 - **One findable, one inference.** True for all nine passages, by the `kind` field and by reading them.
 
-One fault found and not fixed: twelve of the eighteen answers are option A. The run-time shuffle hides it, but a static order would hand out a gift key. That is a data fix inside `placementReading.ts`, and I have not touched code.
+One fault found and fixed: twelve of the eighteen answers were option A, and C and D never appeared. The options have been reordered so the key runs `DCCABABDBCBDADCAAD` (5/4/4/5), with no position three times in a row and no fixed cycle, and every key still points at the same correct answer text. The run-time shuffle hides the static order anyway; this is so a shuffled-off screen is not a gift.
 
 ## Scoring and reporting
 

@@ -1,0 +1,27 @@
+# Release checklist
+
+Things that must be true before the app goes to Ahmed's learners, each one written
+so it cannot quietly disappear. Nothing here is a code change; each item is a check
+with a named blocker.
+
+## Blockers
+
+1. **The three scanned sources have never been compared against the app's text.**
+   The originality rule is enforced by `tests/plagiarism_test.py`, which cuts every
+   sentence into seven-word shingles and compares it against every reference
+   document that carries a text layer. A scan has no text layer, so it is invisible
+   to that check, and three sources are in that state:
+
+   - `English- Pri 5-6bf492a0-cf9bed64.pdf` - present in /downloads, 11.7 MB, made by
+     Adobe Acrobat's "Image Conversion Plug-in"; `pdftotext` returns 0 words.
+   - the El-Moasser workbook scan, named in the 15 December originality audit as the
+     source whose wording verdict was unverified. No copy of it is in /downloads now,
+     so it cannot be compared until the file is back in the workspace.
+   - the commercial Gem scan, also named in that audit. No copy in the workspace.
+
+   Until these are OCR'd and compared, every originality statement about the app is
+   "clean against the sources that carry a text layer". That limit travels with the
+   claim; it is not a release note detail.
+
+   Status: waiting on Ahmed's word. OCR is wanted before he publishes, not before
+   the placement build.
