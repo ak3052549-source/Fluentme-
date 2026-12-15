@@ -1,7 +1,7 @@
 // A2 U4: في الفندق. Forty-four words, each spoken in at least two of the
 // unit's three texts, grouped by the scene that teaches it.
 export const A2U4: any[] = [
-    { "id": "A2U4-1", "unit": "A2U4", "en": "reservation", "ar": "حجز", "pos": "اسم", "ex_en": "I have a reservation for tonight.", "ex_ar": "لدي حجز لليلة.", "text": "D54", "src": "added", "group": "عند الاستقبال: الحجز", "section": "A2U4S1" },
+    { "id": "A2U4-1", "unit": "A2U4", "en": "reservation", "ar": "حجز مُسبق", "pos": "اسم", "ex_en": "I have a reservation for tonight.", "ex_ar": "لدي حجز لليلة.", "text": "D54", "src": "added", "group": "عند الاستقبال: الحجز", "section": "A2U4S1" },
     { "id": "A2U4-2", "unit": "A2U4", "en": "guest", "ar": "ضيف", "pos": "اسم", "ex_en": "I am a guest at this hotel.", "ex_ar": "أنا ضيف في هذا الفندق.", "text": "D54", "src": "added", "group": "عند الاستقبال: الحجز", "section": "A2U4S1" },
     { "id": "A2U4-3", "unit": "A2U4", "en": "passport", "ar": "جواز سفر", "pos": "اسم", "ex_en": "Here is my passport.", "ex_ar": "هذا جواز سفري.", "text": "D54", "src": "added", "group": "عند الاستقبال: الحجز", "section": "A2U4S1" },
     { "id": "A2U4-4", "unit": "A2U4", "en": "single", "ar": "فردي", "pos": "صفة", "ex_en": "I would like a single room.", "ex_ar": "أريد غرفة فردية.", "text": "D54", "src": "added", "group": "عند الاستقبال: الحجز", "section": "A2U4S1" },
