@@ -6,7 +6,7 @@ Four skills, three bands, four items per band, 48 scored items. A band passes at
 
 **Where the vocabulary comes from.** Every vocabulary item names the headword and its CEFR-J v1.6 level in the item data, not on screen. The words are drawn from the A1, A2 and B1 lists rather than from our own banks, so a learner is placed on their level and not on the words we happen to teach. The four bands of the CEFR-J list used here are A1 1,164 rows, A2 1,411, B1 2,446, B2 2,778.
 
-Reading passages are written for placement and are kept out of the lesson content, so a learner who has done the units has not already read them.
+Reading uses the nine passages already in the app (`src/data/placementReading.ts`), which are kept out of the lesson content, so a learner who has done the units has not already read them.
 
 ## Vocabulary | 12 items
 
@@ -227,116 +227,27 @@ Key: C
 A. Thursday is too expensive. · B. She will be out on Thursday. · C. The technician cannot come on Thursday. · D. Thursday is difficult for her and tomorrow is earlier.
 Key: D
 
-## Reading | 6 passages, 12 items, plus 3 in reserve
+## Reading | 12 items from the app's own nine passages
 
-Two passages per band, two questions each. Passages are written for placement, not taken from any unit. Word counts are given so the length per band can be checked at a glance.
+The six passages I drafted are withdrawn, and so are the three reserves I wrote. The app already had nine passages in `src/data/placementReading.ts` (R1 to R9) and nothing imported them, so reading uses those and no new prose is written.
 
-### P1 | A1 | 62 words | A note on the door
-> Dear residents,
-> The water will be off on Tuesday from nine in the morning until three in the afternoon. We are repairing the pipes in the basement. Please keep some water in the kitchen before Tuesday. The shop on the corner is open all day if you need more. Thank you for your help.
-> Building office
+| Band | Scored | Reserve |
+| --- | --- | --- |
+| A1 | R1, R2 | R3 |
+| A2 | R4, R5 | R6 |
+| B1 | R7, R8 | R9 |
 
-**Q1 | A1.** Why will the water be off?
-A. The pipes are being repaired. · B. The building is being cleaned. · C. The shop is closed. · D. Nobody paid the bill.
-Key: A
+Twelve scored items and three in reserve, which is one reserve per band, so a second form is possible without reusing scored text.
 
-**Q2 | A1.** What should residents do before Tuesday?
-A. Go to the shop · B. Leave the building · C. Keep some water in the kitchen · D. Call the office
-Key: C
+What the nine are: 63 to 125 words, a single scene, no names of real people or places, and no cultural references that need explaining. Each passage has two questions, and the split is fixed: the first is answered by a line in the text, the second asks for a reading between the lines. Every question carries a `why` that says where the answer sits, sometimes in Arabic.
 
-### P2 | A1 | 58 words | The corner shop
-> The corner shop opens at seven in the morning and closes at nine in the evening, Monday to Saturday. On Sunday it opens later, at ten, and closes at six. The shop sells bread, milk, fruit and newspapers, but it does not sell meat. There is a small café at the back with four tables. Cards are accepted, but only over ten pounds.
+Checked before use:
 
-**Q3 | A1.** When does the shop open on Sunday?
-A. At six · B. At seven · C. At ten · D. At nine
-Key: C
+- **Originality.** The seven-word shingle test against every readable source passes on all nine. The beginner PDF could not be compared because it is a scan with no text layer, so for that one source this is a reading judgement, not a check.
+- **Not in lesson content.** No file imports `placementReading.ts`, and the passages' own phrases appear nowhere else in `src/data`.
+- **One findable, one inference.** True for all nine passages, by the `kind` field and by reading them.
 
-**Q4 | A1.** What can you buy in the shop?
-A. Meat · B. Coffee only · C. Hot food · D. Fruit
-Key: D
-
-### P3 | A2 | 96 words | An email about a course
-> Hello Nour,
-> Thank you for your message about the evening English course. The course runs for ten weeks, on Tuesdays and Thursdays, from six to eight. It costs 400 pounds, but students who pay before the first week get a discount of fifty pounds. You do not need to buy a book; we give you one on the first evening. Please bring a copy of your passport, and come fifteen minutes early so we can check your details. If you cannot come on Tuesdays, tell me this week and I will move you to the Monday group.
-> Best wishes, Hoda
-
-**Q5 | A2.** How can Nour pay less?
-A. By coming fifteen minutes early · B. By buying the book herself · C. By joining the Monday group · D. By paying before the first week
-Key: D
-
-**Q6 | A2.** Why should Nour come early?
-A. To check her details · B. To meet the teacher · C. To get a book · D. To pay the fee
-Key: A
-
-### P4 | A2 | 104 words | Bikes in the city
-> Three years ago, the city had almost no bicycle lanes. Today there are forty kilometres of them, and the number of people who cycle to work has doubled. The change began with a small experiment: one street in the centre was closed to cars for six months. Shops on that street expected to lose money, but most of them sold more, because people stopped and walked. The city now plans to close two more streets, though some drivers are not happy. The next experiment starts in March and will last a year.
-
-**Q7 | A2.** What happened to the shops on the first street?
-A. They closed. · B. They moved to another street. · C. Most of them sold more. · D. They lost money.
-Key: C
-
-**Q8 | A2.** What will happen in March?
-A. The bike lanes will close. · B. Two more streets will be closed to cars. · C. Drivers will stop using the centre. · D. The experiment will end.
-Key: B
-
-### P5 | B1 | 128 words | Quiet hours at the library
-> The city library has introduced two quiet hours every morning, from nine to eleven, after a survey found that most visitors came to study rather than to borrow books. During quiet hours, staff do not answer the phone at the front desk, and the children's room is closed. The change was not popular with everyone: a group of parents complained that the library had become a place for adults only, and pointed out that many children have nowhere else to go after school. The library has responded by opening the children's room earlier in the afternoon and by moving the story hour to four o'clock. Staff say the number of students using the library has risen by a third since the change, although borrowing has stayed the same.
-
-**Q9 | B1.** Why did the library introduce quiet hours?
-A. Because borrowing had fallen · B. To reduce the number of children · C. To give staff a break · D. Because most visitors came to study
-Key: D
-
-**Q10 | B1.** How did the library answer the parents' complaint?
-A. It cancelled the quiet hours. · B. It closed the front desk all day. · C. It moved the quiet hours to the afternoon. · D. It opened the children's room earlier in the afternoon.
-Key: D
-
-### P6 | B1 | 124 words | A complaint that worked
-> When Maya's washing machine broke for the third time in a year, she did not write an angry email. She wrote one page: the date of each repair, the name of the technician, and the number of days she had been without a machine. She asked for a replacement rather than another repair, and gave the company two weeks to reply. The company answered in four days. It did not replace the machine, but it did agree to extend the guarantee by two years and to pay for the laundry she had used while waiting. Maya says the lesson was simple: a short list of facts is harder to argue with than a long letter about how she felt.
-
-**Q11 | B1.** What did Maya ask the company for?
-A. A refund · B. A replacement machine · C. Free repairs for a year · D. Money for a new machine
-Key: B
-
-**Q12 | B1.** Why does Maya think her letter worked?
-A. It listed facts rather than feelings. · B. It was angry. · C. It was sent to a manager. · D. It was long and detailed.
-Key: A
-
-## Reserve passages | not scored
-
-Held for a second form or a re-test. One per band, two questions each, same shape.
-
-### R1 | A1 | 55 words | A birthday invitation
-> Please come to my birthday party on Friday at seven. My flat is on the second floor, above the bakery. We will eat at eight, and there will be music after that. You do not need to bring anything, but if you want to bring a friend, tell me before Thursday so I can buy enough food. See you on Friday. Layla
-
-**R1Q1 | A1.** When will they eat?
-A. On Thursday · B. At seven · C. At nine · D. At eight
-Key: D
-
-**R1Q2 | A1.** What should you do if you want to bring a friend?
-A. Bring more food · B. Tell Layla before Thursday · C. Come earlier · D. Ask the bakery
-Key: B
-
-### R2 | A2 | 88 words | Changes at the pool
-> From next month, the swimming pool will open at six in the morning instead of seven, because more people asked for an early session. The pool will close one hour earlier in the evening, at nine. Members who pay monthly will not pay more, but single tickets will cost one pound extra. The children's class on Saturday moves from ten to eleven, and the teacher will stay thirty minutes longer for parents who want to ask questions. The changing rooms will be cleaned between twelve and one, so please plan around that hour.
-
-**R2Q1 | A2.** What change affects single tickets?
-A. They are free for members. · B. They are only sold in the morning. · C. They are not available on Saturday. · D. They cost one pound more.
-Key: D
-
-**R2Q2 | A2.** Why will the teacher stay longer on Saturday?
-A. To answer parents' questions · B. To teach a second class · C. To open the pool earlier · D. To clean the changing rooms
-Key: A
-
-### R3 | B1 | 118 words | The Saturday market
-> The Saturday market began with twelve stalls in a car park and now fills the square every week. Its rule is unusual: a stallholder may sell only what they make or grow themselves, which is why there is no stall selling imported fruit. The market charges less for a stall than the shops charge for rent, so prices are lower, but the organisers say the real reason people come is not price. A survey last year found that two thirds of visitors came for the atmosphere rather than for a bargain. That atmosphere is fragile: when the council suggested moving the market to a larger site outside the centre, stallholders argued that the square was the point, and the council withdrew the plan.
-
-**R3Q1 | B1.** What is unusual about the market's rule?
-A. Stallholders must sell only what they make or grow. · B. It is open only in summer. · C. It charges the same as the shops. · D. It sells imported fruit.
-Key: A
-
-**R3Q2 | B1.** Why did the council withdraw its plan?
-A. The new site was too expensive. · B. The market lost money. · C. Visitors stopped coming. · D. Stallholders argued that the square was the point.
-Key: D
+One fault found and not fixed: twelve of the eighteen answers are option A. The run-time shuffle hides it, but a static order would hand out a gift key. That is a data fix inside `placementReading.ts`, and I have not touched code.
 
 ## Scoring and reporting
 
@@ -347,7 +258,7 @@ Two worked examples for the build:
 - Vocabulary passes A1 and A2 and takes 2 of 4 at B1, so its result is A2. Grammar and listening the same. Reading passes A1 and takes 2 of 4 at A2, so its result is A1. Start level A1, driven by reading.
 - Vocabulary, grammar and listening each pass through B1, reading passes A1 and A2 and fails B1 → start level A2, driven by reading.
 
-The three reserve passages exist so a second form can be built without reusing scored text. They are not part of the 48 and are not scored in this version.
+The three reserve passages (R3, R6, R9) exist so a second form can be built without reusing scored text. They are not part of the 48 and are not scored in this version.
 
 ## What I need from you
 
