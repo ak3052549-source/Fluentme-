@@ -48,6 +48,7 @@ for t in \
     credit_test \
     verify_rules_test \
     asr_exceptions_test \
+    placement_overlap_test \
     ledger_test \
     tool_shape_test
 do
