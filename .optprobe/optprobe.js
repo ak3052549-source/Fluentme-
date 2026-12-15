@@ -26404,6 +26404,1029 @@ var B2U16_AR = {
 	"B2U16-34": "ينتبه لـ",
 	"B2U16-35": "يستعين بـ / يُدخل"
 };
+// src/data/b2u17.ts
+var B2U17 = [
+	{
+		"id": "B2U17-1",
+		"unit": "B2U17",
+		"en": "drought",
+		"pos": "اسم",
+		"sense": "a long period with far too little rain",
+		"ex_en": "This is the third drought in six years, and the second one that lasted into winter",
+		"ex_ar": "هذا ثالث جفاف في ست سنوات، والثاني الذي استمر إلى الشتاء.",
+		"section": "B2U17S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-2",
+		"unit": "B2U17",
+		"en": "rainfall",
+		"pos": "اسم",
+		"sense": "the amount of rain that falls",
+		"ex_en": "The rainfall this year is a third of the average, and the average was already low",
+		"ex_ar": "كمية الأمطار هذا العام ثلث المعدّل، والمعدّل كان منخفضًا أصلًا.",
+		"section": "B2U17S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-3",
+		"unit": "B2U17",
+		"en": "climate",
+		"pos": "اسم",
+		"sense": "the usual weather of a place over years",
+		"ex_en": "The climate here has moved half a step drier in one generation",
+		"ex_ar": "تحرّك المناخ هنا نصف درجة نحو الجفاف في جيل واحد.",
+		"section": "B2U17S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-4",
+		"unit": "B2U17",
+		"en": "canal",
+		"pos": "اسم",
+		"sense": "a channel built to carry water",
+		"ex_en": "The canal is lined for six kilometres and open for the rest",
+		"ex_ar": "الترعة مبطّنة لستة كيلومترات ومكشوفة فيما تبقّى.",
+		"section": "B2U17S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-5",
+		"unit": "B2U17",
+		"en": "tank",
+		"pos": "اسم",
+		"sense": "a container that holds water",
+		"ex_en": "The tank on the roof holds two days, and the building has forty flats",
+		"ex_ar": "الخزّان على السطح يكفي يومين، والعمارة فيها أربعون شقة.",
+		"section": "B2U17S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-6",
+		"unit": "B2U17",
+		"en": "moisture",
+		"pos": "اسم",
+		"sense": "a small amount of water in soil or air",
+		"ex_en": "The moisture in the top soil is gone by eleven in the morning",
+		"ex_ar": "رطوبة التربة السطحية تنتهي الحادية عشرة صباحًا.",
+		"section": "B2U17S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-7",
+		"unit": "B2U17",
+		"en": "heat",
+		"pos": "فعل",
+		"sense": "make something warm",
+		"ex_en": "The sun heats the tank until the water is too warm to use at noon",
+		"ex_ar": "تسخّن الشمس الخزّان حتى يصبح الماء دافئًا جدًا للاستخدام ظهرًا.",
+		"section": "B2U17S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-8",
+		"unit": "B2U17",
+		"en": "consumption",
+		"pos": "اسم",
+		"sense": "the amount used",
+		"ex_en": "Household consumption is half the total, and agriculture is the other half",
+		"ex_ar": "استهلاك المنازل نصف الإجمالي، والزراعة النصف الآخر.",
+		"section": "B2U17S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-9",
+		"unit": "B2U17",
+		"en": "usage",
+		"pos": "اسم",
+		"sense": "the way and amount something is used",
+		"ex_en": "The usage per flat is metered now, and the bills changed in one month",
+		"ex_ar": "الاستخدام لكل شقة يُقاس الآن، وتغيّرت الفواتير في شهر واحد.",
+		"section": "B2U17S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-10",
+		"unit": "B2U17",
+		"en": "ration",
+		"pos": "اسم",
+		"sense": "a fixed share allowed to each person",
+		"ex_en": "The ration is two hundred litres a day for a family of five",
+		"ex_ar": "الحصة مئتا لتر يوميًا لأسرة من خمسة.",
+		"section": "B2U17S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-11",
+		"unit": "B2U17",
+		"en": "restrict",
+		"pos": "فعل",
+		"sense": "limit what is allowed",
+		"ex_en": "They restrict watering to the hours before eight",
+		"ex_ar": "يقيّدون الري بالساعات قبل الثامنة.",
+		"section": "B2U17S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-12",
+		"unit": "B2U17",
+		"en": "ban",
+		"pos": "فعل",
+		"sense": "forbid something officially",
+		"ex_en": "The council banned washing cars with a hose for the whole summer",
+		"ex_ar": "حظر المجلس غسل السيارات بالخرطوم طوال الصيف.",
+		"section": "B2U17S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-13",
+		"unit": "B2U17",
+		"en": "regulation",
+		"pos": "اسم",
+		"sense": "an official rule",
+		"ex_en": "The regulation is four pages and nobody in the building has read page four",
+		"ex_ar": "اللائحة أربع صفحات ولم يقرأ أحد في العمارة الصفحة الرابعة.",
+		"section": "B2U17S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-14",
+		"unit": "B2U17",
+		"en": "rule",
+		"pos": "فعل",
+		"sense": "decide officially",
+		"ex_en": "The court ruled that the meter readings must be published monthly",
+		"ex_ar": "قضت المحكمة بأن تُنشر قراءات العدّاد شهريًا.",
+		"section": "B2U17S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-15",
+		"unit": "B2U17",
+		"en": "soil",
+		"pos": "اسم",
+		"sense": "the earth that plants grow in",
+		"ex_en": "The soil holds water for two days where it is deep, and for hours where it is thin",
+		"ex_ar": "التربة تحتفظ بالماء يومين حيث تكون عميقة، وساعات حيث تكون رقيقة.",
+		"section": "B2U17S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-16",
+		"unit": "B2U17",
+		"en": "wheat",
+		"pos": "اسم",
+		"sense": "the grain bread is made from",
+		"ex_en": "The wheat came up short and the price did not",
+		"ex_ar": "جاء القمح قصيرًا والسعر لم يقصر.",
+		"section": "B2U17S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-17",
+		"unit": "B2U17",
+		"en": "barley",
+		"pos": "اسم",
+		"sense": "a grain that needs less water than wheat",
+		"ex_en": "The barley survived on half the water the wheat needed",
+		"ex_ar": "نجا الشعير بنصف الماء الذي احتاجه القمح.",
+		"section": "B2U17S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-18",
+		"unit": "B2U17",
+		"en": "olive",
+		"pos": "اسم",
+		"sense": "the tree and fruit this region is known for",
+		"ex_en": "The olive trees are older than the canal and need less than either",
+		"ex_ar": "أشجار الزيتون أقدم من الترعة وتحتاج أقل من الاثنين.",
+		"section": "B2U17S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-19",
+		"unit": "B2U17",
+		"en": "cattle",
+		"pos": "اسم",
+		"sense": "cows and bulls kept for milk or meat",
+		"ex_en": "The cattle were sold in June, and that is how the family paid for the water",
+		"ex_ar": "بيعت الماشية في يونيو، وهكذا دفعت الأسرة ثمن الماء.",
+		"section": "B2U17S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-20",
+		"unit": "B2U17",
+		"en": "yield",
+		"pos": "فعل",
+		"sense": "produce a crop",
+		"ex_en": "The field yields a third of what it yielded before the canal was lined",
+		"ex_ar": "الحقل يُنتج ثلث ما كان يُنتجه قبل تبطين الترعة.",
+		"section": "B2U17S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-21",
+		"unit": "B2U17",
+		"en": "cultivate",
+		"pos": "فعل",
+		"sense": "prepare and use land for crops",
+		"ex_en": "They cultivate only the low half now, where the moisture stays",
+		"ex_ar": "يزرعون النصف المنخفض فقط الآن، حيث تبقى الرطوبة.",
+		"section": "B2U17S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-22",
+		"unit": "B2U17",
+		"en": "crisis",
+		"pos": "اسم",
+		"sense": "a time when a serious problem must be handled",
+		"ex_en": "The crisis was declared in April, when the reservoir was at a fifth",
+		"ex_ar": "أُعلنت الأزمة في أبريل، حين كان الخزّان عند الخُمس.",
+		"section": "B2U17S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-23",
+		"unit": "B2U17",
+		"en": "aid",
+		"pos": "اسم",
+		"sense": "help given to people who need it",
+		"ex_en": "The aid came as tankers, not as money, and the tankers came twice a week",
+		"ex_ar": "جاءت المساعدة صهاريج لا مالًا، وكانت تأتي مرتين في الأسبوع.",
+		"section": "B2U17S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-24",
+		"unit": "B2U17",
+		"en": "refugee",
+		"pos": "اسم",
+		"sense": "someone forced to leave home to be safe",
+		"ex_en": "The camp has taken in families from the south, and every refugee draws from the same canal",
+		"ex_ar": "استقبل المخيم عائلات من الجنوب، وكل لاجئ يأخذ من الترعة نفسها.",
+		"section": "B2U17S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-25",
+		"unit": "B2U17",
+		"en": "official",
+		"pos": "اسم",
+		"sense": "someone with authority in an organisation",
+		"ex_en": "One official signs the ration list, and forty people carry it out",
+		"ex_ar": "مسؤول واحد يوقّع قائمة الحصص، وأربعون شخصًا ينفّذونها.",
+		"section": "B2U17S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-26",
+		"unit": "B2U17",
+		"en": "inspector",
+		"pos": "اسم",
+		"sense": "someone who checks that rules are followed",
+		"ex_en": "The inspector found eleven buildings with no meter at all",
+		"ex_ar": "وجد المفتّش أحد عشر مبنى بلا عدّاد إطلاقًا.",
+		"section": "B2U17S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-27",
+		"unit": "B2U17",
+		"en": "resource",
+		"pos": "اسم",
+		"sense": "something useful that a place has",
+		"ex_en": "Water is the resource this city has least of and spends fastest",
+		"ex_ar": "الماء هو المورد الذي تملكه هذه المدينة أقل من غيره وتصرفه أسرع من غيره.",
+		"section": "B2U17S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-28",
+		"unit": "B2U17",
+		"en": "energy",
+		"pos": "اسم",
+		"sense": "power used to do work",
+		"ex_en": "Pumping water uphill is where most of the energy goes",
+		"ex_ar": "ضخّ الماء إلى أعلى هو حيث يذهب معظم الطاقة.",
+		"section": "B2U17S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-29",
+		"unit": "B2U17",
+		"en": "solar",
+		"pos": "صفة",
+		"sense": "using the sun's power",
+		"ex_en": "A solar pump costs more in March and nothing in July",
+		"ex_ar": "المضخّة الشمسية تكلّف أكثر في مارس ولا شيء في يوليو.",
+		"section": "B2U17S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-30",
+		"unit": "B2U17",
+		"en": "greenhouse",
+		"pos": "اسم",
+		"sense": "a glass or plastic building for growing plants",
+		"ex_en": "The greenhouse uses a tenth of the water and gives three harvests",
+		"ex_ar": "الصوبة تستهلك عُشر الماء وتعطي ثلاثة محاصيل.",
+		"section": "B2U17S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-31",
+		"unit": "B2U17",
+		"en": "environment",
+		"pos": "اسم",
+		"sense": "the natural world around us",
+		"ex_en": "The environment pays for the short answer, and it pays last",
+		"ex_ar": "البيئة تدفع ثمن الجواب القصير، وتدفع أخيرًا.",
+		"section": "B2U17S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-32",
+		"unit": "B2U17",
+		"en": "conservation",
+		"pos": "اسم",
+		"sense": "the work of not wasting a natural resource",
+		"ex_en": "Conservation here means lining canals before it means asking people to use less",
+		"ex_ar": "حفظ الموارد هنا يعني تبطين الترع قبل أن يعني مطالبة الناس بالاستخدام الأقل.",
+		"section": "B2U17S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-33",
+		"unit": "B2U17",
+		"en": "agriculture",
+		"pos": "اسم",
+		"sense": "farming as a whole",
+		"ex_en": "Agriculture takes seventy per cent of the water and produces a fifth of the income",
+		"ex_ar": "الزراعة تأخذ سبعين في المئة من الماء وتنتج خُمس الدخل.",
+		"section": "B2U17S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-34",
+		"unit": "B2U17",
+		"en": "ramp up",
+		"pos": "فعل مركب",
+		"sense": "increase something quickly",
+		"ex_en": "They ramped up the tanker deliveries when the pressure dropped",
+		"ex_ar": "رفعوا توصيلات الصهاريج بسرعة حين انخفض الضغط.",
+		"section": "B2U17S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-35",
+		"unit": "B2U17",
+		"en": "carry out",
+		"pos": "فعل مركب",
+		"sense": "do a plan or an order",
+		"ex_en": "The council carried out the inspection in three weeks, not three months",
+		"ex_ar": "نفّذ المجلس التفتيش في ثلاثة أسابيع، لا ثلاثة أشهر.",
+		"section": "B2U17S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U17-36",
+		"unit": "B2U17",
+		"en": "build up",
+		"pos": "فعل مركب",
+		"sense": "increase gradually",
+		"ex_en": "The soil builds up moisture again only if nothing is planted for a season",
+		"ex_ar": "تتراكم الرطوبة في التربة من جديد فقط إن لم يُزرع شيء لموسم.",
+		"section": "B2U17S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U17_PATTERNS = [{
+	"id": "B2U17-P1",
+	"unit": "B2U17",
+	"frame": "set in",
+	"title_ar": "يستقر ويستمر",
+	"en": "The drought set in in March and nobody said the word until June.",
+	"ar": "استقرّ الجفاف في مارس ولم يقل أحد الكلمة حتى يونيو.",
+	"when_ar": "نستخدم set in لشيء سيئ أو طويل يستقرّ ويبدأ أن يستمر، كالجفاف أو الحرّ أو الملل. والفعل لازم، فلا يأتي بعده مفعول.",
+	"examples": [
+		{
+			"en": "The drought set in in March and nobody said the word until June.",
+			"ok": true
+		},
+		{
+			"en": "When the heat sets in, the tank loses a third to evaporation.",
+			"ok": true
+		},
+		{
+			"en": "A dry season sets in quietly, and that is why it is missed.",
+			"ok": true
+		},
+		{
+			"en": "The drought set in the city in March.",
+			"ok": false,
+			"why_ar": "set in لا تأخذ مفعولًا؛ الصواب The drought set in in March"
+		},
+		{
+			"en": "The drought was set in in March.",
+			"ok": false,
+			"why_ar": "set in فعل لازم في هذا المعنى، ولا يُبنى للمجهول"
+		}
+	]
+}, {
+	"id": "B2U17-P2",
+	"unit": "B2U17",
+	"frame": "-ing clause of reason",
+	"title_ar": "جملة سبب تبدأ بـ -ing",
+	"en": "Facing a second dry winter, the council banned watering in the morning.",
+	"ar": "إذ واجهت شتاءً جافًا ثانيًا، حظر المجلس الري في الصباح.",
+	"when_ar": "نستخدم جملة تبدأ بـ -ing لبيان سبب الحدث في الجملة الرئيسية، بمعنى «إذ» أو «لأنه». وفاعلها هو فاعل الجملة الرئيسية نفسه.",
+	"examples": [
+		{
+			"en": "Facing a second dry winter, the council banned watering in the morning.",
+			"ok": true
+		},
+		{
+			"en": "Having lost half the rainfall, the farmers planted barley instead of wheat.",
+			"ok": true
+		},
+		{
+			"en": "Knowing the tank was low, they restricted use to four hours a day.",
+			"ok": true
+		},
+		{
+			"en": "Facing a second dry winter, the council was banned watering.",
+			"ok": false,
+			"why_ar": "الفاعل واحد: المجلس هو الذي حظر، لا الذي حُظر عليه"
+		},
+		{
+			"en": "Having lost half the rainfall, the farmers were planted barley.",
+			"ok": false,
+			"why_ar": "بعد -ing يأتي الفاعل وفعله المبني للمعلوم: the farmers planted"
+		}
+	]
+}];
+var B2U17_UNIT = {
+	"id": "B2U17",
+	"level": "B2",
+	"title_ar": "التكيّف مع الجفاف",
+	"title_en": "Explain drought responses",
+	"goal_ar": "تشرح كيف تتعامل مدينة مع الجفاف: حالة الماء، والقيود ومن ينفّذها، وثمنها على الأرض، وما تفعله المدينة حيالها.",
+	"vocab_ids": [
+		"B2U17-1",
+		"B2U17-2",
+		"B2U17-3",
+		"B2U17-4",
+		"B2U17-5",
+		"B2U17-6",
+		"B2U17-7",
+		"B2U17-8",
+		"B2U17-9",
+		"B2U17-10",
+		"B2U17-11",
+		"B2U17-12",
+		"B2U17-13",
+		"B2U17-14",
+		"B2U17-15",
+		"B2U17-16",
+		"B2U17-17",
+		"B2U17-18",
+		"B2U17-19",
+		"B2U17-20",
+		"B2U17-21",
+		"B2U17-22",
+		"B2U17-23",
+		"B2U17-24",
+		"B2U17-25",
+		"B2U17-26",
+		"B2U17-27",
+		"B2U17-28",
+		"B2U17-29",
+		"B2U17-30",
+		"B2U17-31",
+		"B2U17-32",
+		"B2U17-33",
+		"B2U17-34",
+		"B2U17-35",
+		"B2U17-36"
+	],
+	"sections": [
+		{
+			"id": "B2U17S1",
+			"title_ar": "الماء والطقس",
+			"vocab_ids": [
+				"B2U17-1",
+				"B2U17-2",
+				"B2U17-3",
+				"B2U17-4",
+				"B2U17-5",
+				"B2U17-6",
+				"B2U17-7"
+			]
+		},
+		{
+			"id": "B2U17S2",
+			"title_ar": "ما نستهلكه",
+			"vocab_ids": [
+				"B2U17-8",
+				"B2U17-9",
+				"B2U17-10",
+				"B2U17-11",
+				"B2U17-12",
+				"B2U17-13",
+				"B2U17-14"
+			]
+		},
+		{
+			"id": "B2U17S3",
+			"title_ar": "الأرض والزرع",
+			"vocab_ids": [
+				"B2U17-15",
+				"B2U17-16",
+				"B2U17-17",
+				"B2U17-18",
+				"B2U17-19",
+				"B2U17-20",
+				"B2U17-21"
+			]
+		},
+		{
+			"id": "B2U17S4",
+			"title_ar": "من يستجيب",
+			"vocab_ids": [
+				"B2U17-22",
+				"B2U17-23",
+				"B2U17-24",
+				"B2U17-25",
+				"B2U17-26",
+				"B2U17-27"
+			]
+		},
+		{
+			"id": "B2U17S5",
+			"title_ar": "الإطار الأوسع",
+			"vocab_ids": [
+				"B2U17-28",
+				"B2U17-29",
+				"B2U17-30",
+				"B2U17-31",
+				"B2U17-32",
+				"B2U17-33",
+				"B2U17-34",
+				"B2U17-35",
+				"B2U17-36"
+			]
+		}
+	]
+};
+// src/data/b2u17grammar.ts
+var B2U17_GRAMMAR = [{
+	"id": "B2G17",
+	"unit": "B2U17",
+	"level": "B2",
+	"order": 114,
+	"guide_before_practice": true,
+	"title_ar": "the -ing clause of reason",
+	"title_en": "the -ing clause of reason",
+	"rule_ar": "نستخدم جملة تبدأ بـ -ing لبيان سبب الحدث في الجملة الرئيسية، بمعنى «إذ» أو «لأنه». وفاعلها هو فاعل الجملة الرئيسية نفسه، ولا نضع بينهما and أو because.",
+	"forms": [
+		{
+			"label": "بفعل بسيط",
+			"example": "Facing a second dry winter, the council banned watering in the morning."
+		},
+		{
+			"label": "بـ having + تصريف ثالث",
+			"example": "Having lost half the rainfall, the farmers planted barley instead of wheat."
+		},
+		{
+			"label": "مع know",
+			"example": "Knowing the tank was low, they restricted use to four hours a day."
+		}
+	],
+	"examples": [
+		"Facing a second dry winter, the council banned watering in the morning.",
+		"Having lost half the rainfall, the farmers planted barley instead of wheat.",
+		"Knowing the tank was low, they restricted use to four hours a day."
+	],
+	"example": "Facing a second dry winter, the council banned watering in the morning. / Having lost half the rainfall, the farmers planted barley instead of wheat. / Knowing the tank was low, they restricted use to four hours a day.",
+	"common_mistake_ar": "الخطأ|\nBecause facing a second dry winter, the council banned watering.\nالصواب|\nFacing a second dry winter, the council banned watering.\n",
+	"words_used": [
+		"B2U17-2",
+		"B2U17-5",
+		"B2U17-16",
+		"B2U17-17"
+	],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence gives the reason with an -ing clause?",
+		"options": [
+			"Facing a second dry winter, the council banned watering in the morning.",
+			"Faced a second dry winter, the council banned watering in the morning.",
+			"Facing a second dry winter, the council was banned watering.",
+			"Because facing a second dry winter, the council banned watering."
+		],
+		"answer": 0,
+		"why": "The -ing clause carries the reason and shares the subject."
+	}, {
+		"kind": "choice",
+		"q": "Having lost half the rainfall, the farmers planted barley. Who planted?",
+		"options": [
+			"The rainfall.",
+			"The farmers.",
+			"The barley.",
+			"Nobody."
+		],
+		"answer": 1,
+		"why": "The -ing clause and the main clause share one subject."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u17dialogues.ts
+var B2U17_DIALOGUES = [
+	{
+		"id": "D144",
+		"title_ar": "الخزّان",
+		"title_en": "The reservoir",
+		"scene_ar": "مكتب المياه السابعة صباحًا، والمستوى نزل في الليل أكثر مما قاله النموذج.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The reservoir is at eighteen per cent, and the model said twenty-two.",
+				"ar": "الخزّان عند ثمانية عشر في المئة، والنموذج قال اثنين وعشرين."
+			},
+			{
+				"who": "B",
+				"en": "The model has not seen a summer like this one.",
+				"ar": "النموذج لم يرَ صيفًا مثل هذا."
+			},
+			{
+				"who": "A",
+				"en": "The rainfall was a third of average, and the average was already low.",
+				"ar": "كانت الأمطار ثلث المعدّل، والمعدّل كان منخفضًا أصلًا."
+			},
+			{
+				"who": "B",
+				"en": "Then the ration has to change today, not on Sunday.",
+				"ar": "إذن الحصة يجب أن تتغيّر اليوم، لا الأحد."
+			},
+			{
+				"who": "A",
+				"en": "From two hundred litres to a hundred and fifty?",
+				"ar": "من مئتي لتر إلى مئة وخمسين؟"
+			},
+			{
+				"who": "B",
+				"en": "From two hundred to a hundred and twenty, and the hospitals stay as they are.",
+				"ar": "من مئتين إلى مئة وعشرين، والمستشفيات تبقى كما هي."
+			},
+			{
+				"who": "A",
+				"en": "The tankers can carry the difference for two weeks, not four.",
+				"ar": "الصهاريج تستطيع حمل الفرق أسبوعين، لا أربعة."
+			},
+			{
+				"who": "B",
+				"en": "Then we ramp up the deliveries from Monday and see.",
+				"ar": "إذن نرفع التوصيلات بسرعة من الاثنين ونرى."
+			},
+			{
+				"who": "A",
+				"en": "And the canal?",
+				"ar": "والترعة؟"
+			},
+			{
+				"who": "B",
+				"en": "The canal loses more to the sides than to the fields.",
+				"ar": "الترعة تفقد في الجوانب أكثر مما تفقد في الحقول."
+			},
+			{
+				"who": "A",
+				"en": "Lining six kilometres takes a year and a budget we do not have.",
+				"ar": "تبطين ستة كيلومترات يأخذ سنة وميزانية لا نملكها."
+			},
+			{
+				"who": "B",
+				"en": "It takes a year and it saves a fifth every year after that.",
+				"ar": "يأخذ سنة ويوفّر خُمسًا كل سنة بعدها."
+			},
+			{
+				"who": "A",
+				"en": "Meanwhile the soil dries and the wheat comes up short.",
+				"ar": "وفي هذه الأثناء تجفّ التربة ويأتي القمح قصيرًا."
+			},
+			{
+				"who": "B",
+				"en": "The wheat is the wrong crop for this climate now.",
+				"ar": "القمح محصول خاطئ لهذا المناخ الآن."
+			},
+			{
+				"who": "A",
+				"en": "Tell that to a family that has grown it for sixty years.",
+				"ar": "قل ذلك لأسرة زرعته ستين سنة."
+			},
+			{
+				"who": "B",
+				"en": "I am telling it to the office that pays for the water.",
+				"ar": "أنا أقوله للمكتب الذي يدفع ثمن الماء."
+			},
+			{
+				"who": "A",
+				"en": "Then put it in the regulation, not in a meeting.",
+				"ar": "إذن ضعه في اللائحة، لا في اجتماع."
+			},
+			{
+				"who": "B",
+				"en": "The regulation is being rewritten this month.",
+				"ar": "اللائحة تُعاد كتابتها هذا الشهر."
+			},
+			{
+				"who": "A",
+				"en": "With the ration in it?",
+				"ar": "ومعها الحصة؟"
+			},
+			{
+				"who": "B",
+				"en": "With the ration, the barley, and the lining. All three, or none of it works.",
+				"ar": "مع الحصة والشعير والتبطين. الثلاثة معًا، أو لا شيء منها يعمل."
+			}
+		]
+	},
+	{
+		"id": "D145",
+		"title_ar": "التفتيش",
+		"title_en": "The inspection",
+		"scene_ar": "الثلاثاء، عمارة من أربعين شقة، وغرفة العدّادات مقفلة منذ مارس.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "C",
+				"en": "The meter room has been locked since March. Who has the key?",
+				"ar": "غرفة العدّادات مقفلة منذ مارس. من معه المفتاح؟"
+			},
+			{
+				"who": "B",
+				"en": "The doorman, and he is not here today.",
+				"ar": "البوّاب، وهو ليس هنا اليوم."
+			},
+			{
+				"who": "C",
+				"en": "Then I write it down as no access, and that is a finding.",
+				"ar": "إذن أكتبها «لا وصول»، وهذا ملاحظة."
+			},
+			{
+				"who": "B",
+				"en": "It is not a refusal. He comes at two.",
+				"ar": "ليس رفضًا. سيأتي الثانية."
+			},
+			{
+				"who": "C",
+				"en": "I have eleven buildings today and this is the fourth.",
+				"ar": "عندي أحد عشر مبنى اليوم وهذا الرابع."
+			},
+			{
+				"who": "B",
+				"en": "Then come back at two and it will be open.",
+				"ar": "إذن عد الثانية وسيكون مفتوحًا."
+			},
+			{
+				"who": "C",
+				"en": "At two. Meanwhile, the tank on the roof: when was it last cleaned?",
+				"ar": "الثانية. وفي هذه الأثناء، الخزّان على السطح: متى نُظّف آخر مرة؟"
+			},
+			{
+				"who": "B",
+				"en": "In January, and there is a paper for it.",
+				"ar": "في يناير، وهناك ورقة بذلك."
+			},
+			{
+				"who": "C",
+				"en": "There is a paper for January. The regulation says every six months.",
+				"ar": "هناك ورقة لشهر يناير. واللائحة تقول كل ستة أشهر."
+			},
+			{
+				"who": "B",
+				"en": "January to July is six months.",
+				"ar": "يناير إلى يوليو ستة أشهر."
+			},
+			{
+				"who": "C",
+				"en": "Then you are one week late, and I write one week.",
+				"ar": "إذن أنت متأخر أسبوعًا، وأكتب أسبوعًا."
+			},
+			{
+				"who": "B",
+				"en": "One week and the water is the same.",
+				"ar": "أسبوع والماء نفسه."
+			},
+			{
+				"who": "C",
+				"en": "The water is the same and the rule is the rule, or neither is.",
+				"ar": "الماء نفسه والقاعدة قاعدة، أو لا هذا ولا ذاك."
+			},
+			{
+				"who": "B",
+				"en": "What happens with the finding?",
+				"ar": "وماذا يحدث بالملاحظة؟"
+			},
+			{
+				"who": "C",
+				"en": "Nothing, if it is closed in thirty days.",
+				"ar": "لا شيء، إن أُغلقت في ثلاثين يومًا."
+			},
+			{
+				"who": "B",
+				"en": "And if it is not?",
+				"ar": "وإن لم تُغلق؟"
+			},
+			{
+				"who": "C",
+				"en": "Then the building pays the higher tariff, and the higher tariff is not small.",
+				"ar": "إذن تدفع العمارة الشريحة الأعلى، والشريحة الأعلى ليست صغيرة."
+			},
+			{
+				"who": "B",
+				"en": "The doorman will open at two.",
+				"ar": "سيفتح البوّاب الثانية."
+			},
+			{
+				"who": "C",
+				"en": "Then I will read the meter myself, and you will see the number before I leave.",
+				"ar": "إذن سأقرأ العدّاد بنفسي، وسترى الرقم قبل أن أخرج."
+			},
+			{
+				"who": "B",
+				"en": "And the paper for the tank?",
+				"ar": "وورقة الخزّان؟"
+			},
+			{
+				"who": "C",
+				"en": "Clean it in July and the paper will say July, and then we are both right.",
+				"ar": "نظّفه في يوليو وستقول الورقة يوليو، وحينها نكون كلانا على حق."
+			}
+		]
+	},
+	{
+		"id": "D146",
+		"title_ar": "القيود",
+		"title_en": "The restrictions",
+		"scene_ar": "الخميس، قاعة المجلس، والقيد الذي يوافق عليه الجميع هو الذي لا يريد أحد توقيعه.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The restriction is four hours of watering, before eight in the morning.",
+				"ar": "القيد هو أربع ساعات ري، قبل الثامنة صباحًا."
+			},
+			{
+				"who": "B",
+				"en": "The farmers will say the water evaporates by nine.",
+				"ar": "سيقول المزارعون إن الماء يتبخّر التاسعة."
+			},
+			{
+				"who": "A",
+				"en": "It does. That is why the hours are before eight.",
+				"ar": "صحيح. ولهذا الساعات قبل الثامنة."
+			},
+			{
+				"who": "B",
+				"en": "And the ones at the end of the canal, who get nothing in those four hours?",
+				"ar": "والذين في آخر الترعة، ولا يصلهم شيء في تلك الساعات؟"
+			},
+			{
+				"who": "A",
+				"en": "They get nothing now either. The difference is that we will know.",
+				"ar": "لا يصلهم شيء الآن أيضًا. الفرق أننا سنعرف."
+			},
+			{
+				"who": "B",
+				"en": "Knowing is not water.",
+				"ar": "المعرفة ليست ماءً."
+			},
+			{
+				"who": "A",
+				"en": "No, but the lining is, and the lining needs a vote.",
+				"ar": "لا، لكن التبطين ماء، والتبطين يحتاج تصويتًا."
+			},
+			{
+				"who": "B",
+				"en": "Then put the lining in the same paper as the restriction.",
+				"ar": "إذن ضع التبطين في الورقة نفسها مع القيد."
+			},
+			{
+				"who": "A",
+				"en": "One paper, one vote, and the restriction carries the lining through.",
+				"ar": "ورقة واحدة، تصويت واحد، والقيد يمرّر التبطين معه."
+			},
+			{
+				"who": "B",
+				"en": "That is the first sensible thing said today.",
+				"ar": "هذا أول شيء معقول يُقال اليوم."
+			},
+			{
+				"who": "A",
+				"en": "It is also the only thing that will be carried out.",
+				"ar": "وهو أيضًا الشيء الوحيد الذي سيُنفّذ."
+			},
+			{
+				"who": "B",
+				"en": "Who carries it out?",
+				"ar": "ومن ينفّذه؟"
+			},
+			{
+				"who": "A",
+				"en": "The water office, with reports from the inspector every month.",
+				"ar": "مكتب المياه، مع تقارير المفتّش كل شهر."
+			},
+			{
+				"who": "B",
+				"en": "And the aid? The tankers?",
+				"ar": "والمساعدة؟ الصهاريج؟"
+			},
+			{
+				"who": "A",
+				"en": "The tankers are in the same budget line, and the same vote.",
+				"ar": "الصهاريج في بند الميزانية نفسه، والتصويت نفسه."
+			},
+			{
+				"who": "B",
+				"en": "Then the crisis is being managed, not solved.",
+				"ar": "إذن الأزمة تُدار، لا تُحلّ."
+			},
+			{
+				"who": "A",
+				"en": "A drought is not solved. You survive it, and the surviving is the plan.",
+				"ar": "الجفاف لا يُحلّ. يُنجى منه، والنجاة هي الخطة."
+			},
+			{
+				"who": "B",
+				"en": "And the greenhouse?",
+				"ar": "والصوبة؟"
+			},
+			{
+				"who": "A",
+				"en": "The greenhouse uses a tenth of the water and gives three harvests. It pays for itself in two seasons.",
+				"ar": "الصوبة تستهلك عُشر الماء وتعطي ثلاثة محاصيل. تدفع ثمنها في موسمين."
+			},
+			{
+				"who": "B",
+				"en": "Then put money in it this year, not next.",
+				"ar": "إذن ضع فيها مالًا هذا العام، لا العام القادم."
+			},
+			{
+				"who": "A",
+				"en": "I will, and I will say why in one line: conservation is cheaper than tankers.",
+				"ar": "سأفعل، وسأقول لماذا في سطر واحد: حفظ الموارد أرخص من الصهاريج."
+			},
+			{
+				"who": "B",
+				"en": "Sign it, and I will carry it to the meeting myself.",
+				"ar": "وقّعها، وأنا آخذها إلى الاجتماع بنفسي."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u17.ts
+var B2U17_AR = {
+	"B2U17-1": "جفاف",
+	"B2U17-2": "كمية الأمطار",
+	"B2U17-3": "مناخ",
+	"B2U17-4": "ترعة",
+	"B2U17-5": "خزّان",
+	"B2U17-6": "رطوبة",
+	"B2U17-7": "يسخّن",
+	"B2U17-8": "استهلاك",
+	"B2U17-9": "استخدام",
+	"B2U17-10": "حصة",
+	"B2U17-11": "يقيّد",
+	"B2U17-12": "يحظر",
+	"B2U17-13": "لائحة",
+	"B2U17-14": "يقضي",
+	"B2U17-15": "تربة",
+	"B2U17-16": "قمح",
+	"B2U17-17": "شعير",
+	"B2U17-18": "زيتون",
+	"B2U17-19": "ماشية",
+	"B2U17-20": "يُنتج",
+	"B2U17-21": "يزرع",
+	"B2U17-22": "أزمة",
+	"B2U17-23": "مساعدة",
+	"B2U17-24": "لاجئ",
+	"B2U17-25": "مسؤول",
+	"B2U17-26": "مفتّش",
+	"B2U17-27": "مورد",
+	"B2U17-28": "طاقة",
+	"B2U17-29": "شمسي",
+	"B2U17-30": "صوبة",
+	"B2U17-31": "بيئة",
+	"B2U17-32": "حفظ الموارد",
+	"B2U17-33": "زراعة",
+	"B2U17-34": "يرفع بسرعة",
+	"B2U17-35": "ينفّذ",
+	"B2U17-36": "يراكم تدريجيًا"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -54112,7 +55135,8 @@ var UNITS = [
 	B2U13,
 	B2U14,
 	B2U15,
-	B2U16
+	B2U16,
+	B2U17
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -54144,7 +55168,8 @@ var AR_FILES = {
 	B2U13: B2U13_AR,
 	B2U14: B2U14_AR,
 	B2U15: B2U15_AR,
-	B2U16: B2U16_AR
+	B2U16: B2U16_AR,
+	B2U17: B2U17_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -54187,7 +55212,8 @@ var D = {
 		B2U13_UNIT,
 		B2U14_UNIT,
 		B2U15_UNIT,
-		B2U16_UNIT
+		B2U16_UNIT,
+		B2U17_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -54223,7 +55249,8 @@ var D = {
 		...B2U13_GRAMMAR,
 		...B2U14_GRAMMAR,
 		...B2U15_GRAMMAR,
-		...B2U16_GRAMMAR
+		...B2U16_GRAMMAR,
+		...B2U17_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -54259,7 +55286,8 @@ var D = {
 		...B2U13_DIALOGUES,
 		...B2U14_DIALOGUES,
 		...B2U15_DIALOGUES,
-		...B2U16_DIALOGUES
+		...B2U16_DIALOGUES,
+		...B2U17_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -54295,7 +55323,8 @@ var D = {
 		...B2U13_PATTERNS,
 		...B2U14_PATTERNS,
 		...B2U15_PATTERNS,
-		...B2U16_PATTERNS
+		...B2U16_PATTERNS,
+		...B2U17_PATTERNS
 	]
 };
 // src/ar.ts
@@ -59483,6 +60512,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"And put it in the application itself, so the next person does not have to ask.\""
 		}
+	],
+	D144: [
+		{
+			q: "In Listening 1, how much has the reservoir dropped below the model's figure?",
+			options: [
+				"From twenty-two per cent to eighteen.",
+				"From eighteen to twenty-two.",
+				"From a fifth to a tenth.",
+				"From forty to thirty per cent."
+			],
+			answer: 0,
+			why: "\"The reservoir is at eighteen per cent, and the model said twenty-two.\""
+		},
+		{
+			q: "Why does Adel say the ration has to change today?",
+			options: [
+				"The reservoir is lower than predicted.",
+				"The council voted on it overnight.",
+				"The tankers arrived early.",
+				"The farmers asked for it."
+			],
+			answer: 0,
+			why: "\"Then the ration has to change today, not on Sunday.\""
+		},
+		{
+			q: "What does Adel say the canal loses more to?",
+			options: [
+				"The sides, not the fields.",
+				"The fields, not the sides.",
+				"The pumps.",
+				"The tankers."
+			],
+			answer: 0,
+			why: "\"The canal loses more to the sides than to the fields.\""
+		}
+	],
+	D145: [
+		{
+			q: "In Listening 2, what does the inspector write down first?",
+			options: [
+				"No access to the meter room.",
+				"A dirty tank.",
+				"A missing meter.",
+				"A wrong reading."
+			],
+			answer: 0,
+			why: "\"Then I write it down as no access, and that is a finding.\""
+		},
+		{
+			q: "How late is the tank cleaning, according to the regulation?",
+			options: [
+				"One week.",
+				"One month.",
+				"Six months.",
+				"It is not late."
+			],
+			answer: 0,
+			why: "\"Then you are one week late, and I write one week.\""
+		},
+		{
+			q: "What happens if the finding is not closed in thirty days?",
+			options: [
+				"The building pays the higher tariff.",
+				"The water is cut off.",
+				"The building is closed.",
+				"The inspector returns weekly."
+			],
+			answer: 0,
+			why: "\"Then the building pays the higher tariff, and the higher tariff is not small.\""
+		}
+	],
+	D146: [
+		{
+			q: "In Listening 3, why does Hoda put the lining in the same paper as the restriction?",
+			options: [
+				"One vote carries both, and the restriction carries the lining through.",
+				"The lining is cheaper than the restriction.",
+				"The council asked for one paper.",
+				"The inspector requires it."
+			],
+			answer: 0,
+			why: "\"One paper, one vote, and the restriction carries the lining through.\""
+		},
+		{
+			q: "How does Hoda describe a drought?",
+			options: [
+				"You survive it, you do not solve it.",
+				"It is solved by tankers.",
+				"It is a temporary problem.",
+				"It is a matter of price."
+			],
+			answer: 0,
+			why: "\"A drought is not solved. You survive it, and the surviving is the plan.\""
+		},
+		{
+			q: "Why does Hoda want money for the greenhouse this year?",
+			options: [
+				"It pays for itself in two seasons.",
+				"The council has spare money.",
+				"It is cheaper than the canal.",
+				"The farmers asked for it."
+			],
+			answer: 0,
+			why: "\"It pays for itself in two seasons.\" and \"Then put money in it this year, not next.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -59973,6 +61107,18 @@ var LISTEN_ROLES = {
 		c: "نادية",
 		b: "عمر"
 	},
+	D144: {
+		a: "هدى",
+		b: "عادل"
+	},
+	D145: {
+		c: "المفتش",
+		b: "عادل"
+	},
+	D146: {
+		a: "هدى",
+		b: "عادل"
+	},
 	D123: {
 		a: "سلمى",
 		b: "يوسف"
@@ -60120,6 +61266,9 @@ var DLG_AUDIO = {
 	D139: "/assets/D139-CITLFAwj.mp3",
 	D140: "/assets/D140-CujBlfXK.mp3",
 	D141: "/assets/D141-Cw329In-.mp3",
+	D144: "/assets/D144-ncEyAEwe.mp3",
+	D145: "/assets/D145-p1QKGjGn.mp3",
+	D146: "/assets/D146-CrEzdtx5.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -63202,6 +64351,181 @@ var B2U16_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u17exam.ts
+var B2U17_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "This is the third ___ in six years, and the second that lasted into winter.",
+		"options": [
+			"drought",
+			"moisture",
+			"tank",
+			"yield"
+		],
+		"answer": 0,
+		"why": "A drought is a long period with far too little rain."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ this year is a third of the average.",
+		"options": [
+			"rainfall",
+			"canal",
+			"soil",
+			"ration"
+		],
+		"answer": 0,
+		"why": "Rainfall is the amount of rain that falls, and this year it is a third of average."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Household ___ is half the total, and agriculture is the other half.",
+		"options": [
+			"consumption",
+			"regulation",
+			"conservation",
+			"crisis"
+		],
+		"answer": 0,
+		"why": "Consumption is the amount used, half of it in households."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "They ___ watering to the hours before eight.",
+		"options": [
+			"restrict",
+			"cultivate",
+			"heat",
+			"rule"
+		],
+		"answer": 0,
+		"why": "Restrict means limit what is allowed."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ survived on half the water the wheat needed.",
+		"options": [
+			"barley",
+			"olive",
+			"cattle",
+			"greenhouse"
+		],
+		"answer": 0,
+		"why": "Barley needs less water than wheat, and it survived on half."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Water is the ___ this city has least of and spends fastest.",
+		"options": [
+			"resource",
+			"refugee",
+			"official",
+			"inspector"
+		],
+		"answer": 0,
+		"why": "A resource is something useful that a place has, and water is the scarcest one."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence gives the reason with an -ing clause?",
+		"options": [
+			"Facing a second dry winter, the council banned watering in the morning.",
+			"Faced a second dry winter, the council banned watering in the morning.",
+			"Facing a second dry winter, the council was banned watering.",
+			"Because facing a second dry winter, the council banned watering."
+		],
+		"answer": 0,
+		"why": "The -ing clause carries the reason and shares the subject with the main clause."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“Having lost half the rainfall, the farmers planted barley.” Who planted?",
+		"options": [
+			"The rainfall.",
+			"The farmers.",
+			"The barley.",
+			"Nobody."
+		],
+		"answer": 1,
+		"why": "The -ing clause and the main clause share one subject, so the farmers planted."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "The dry season began in March and continued. What do you say?",
+		"options": [
+			"The drought set in in March.",
+			"The drought set in the city in March.",
+			"The drought was set in in March.",
+			"We set in the drought in March."
+		],
+		"answer": 0,
+		"why": "Set in takes no object: the drought set in."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **set in** correctly?",
+		"options": [
+			"When the heat sets in, the tank loses a third.",
+			"When the heat sets in the tank, it loses a third.",
+			"When the heat was set in, the tank lost a third.",
+			"When we set in the heat, the tank loses a third."
+		],
+		"answer": 0,
+		"why": "Set in is intransitive in this sense: when the heat sets in."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why does the ration change today rather than on Sunday?",
+		"options": [
+			"The reservoir is lower than the model predicted.",
+			"The council voted on it overnight.",
+			"The tankers arrived early.",
+			"The farmers asked for it."
+		],
+		"answer": 0,
+		"why": "\"The reservoir is at eighteen per cent, and the model said twenty-two.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does the inspector write down first?",
+		"options": [
+			"No access to the meter room.",
+			"A dirty tank.",
+			"A missing meter.",
+			"A wrong reading."
+		],
+		"answer": 0,
+		"why": "\"The meter room has been locked since March.\" then \"I write it down as no access\".",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, why does Hoda put the lining in the same paper as the restriction?",
+		"options": [
+			"One vote carries both, and the restriction carries the lining through.",
+			"The lining is cheaper than the restriction.",
+			"The council asked for one paper.",
+			"The inspector requires it."
+		],
+		"answer": 0,
+		"why": "\"One paper, one vote, and the restriction carries the lining through.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -63245,7 +64569,8 @@ var UNIT_DIALOGUE = {
 	B2U13: "D132",
 	B2U14: "D135",
 	B2U15: "D138",
-	B2U16: "D141"
+	B2U16: "D141",
+	B2U17: "D144"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -63474,6 +64799,11 @@ var UNIT_TEXTS = {
 		"D141",
 		"D142",
 		"D143"
+	],
+	B2U17: [
+		"D144",
+		"D145",
+		"D146"
 	]
 };
 // src/UnitExam.tsx
@@ -63525,6 +64855,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U17") return B2U17_EXAM.map(resolveStored);
 	if (unitId === "B2U16") return B2U16_EXAM.map(resolveStored);
 	if (unitId === "B2U15") return B2U15_EXAM.map(resolveStored);
 	if (unitId === "B2U14") return B2U14_EXAM.map(resolveStored);

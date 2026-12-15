@@ -209,7 +209,11 @@ def shows_en(sentence, word):
                 if m:
                     pos = m.start()
                     continue
-            m = re.compile(r'\b' + re.escape(t) + r'\w*\b').search(text, pos + 1)
+            # A verb ending in -y writes its past as -ied: "carry out" is used as
+            # "carried out", and the word is the same word.
+            stem = t[:-1] if t.endswith('y') else t
+            m = re.compile(r'\b(?:' + '|'.join(re.escape(f) for f in
+                           [t] + ([stem + 'ied', stem + 'ies'] if t.endswith('y') else [])) + r')\w*\b').search(text, pos + 1)
             if not m:
                 return False
             pos = m.start()

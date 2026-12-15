@@ -1,0 +1,1010 @@
+{
+ "B2U17-1-natural.mp3": {
+  "bytes": 13000,
+  "key": "cc0f2f13c56b5de9b3bafc456e898ae5",
+  "sha256": "a8d5b8616ea2c0574e80ec26354f7822cb9649659aa25d7a07f0c5af0067d382",
+  "slot": "natural",
+  "text": "drought"
+ },
+ "B2U17-1-slow.mp3": {
+  "bytes": 17180,
+  "key": "321987ad437c82281d4c30a0d016397a",
+  "sha256": "4a79f277e7c626394bc4a0ce784bd30a7e5789ccc2409807f1126e19846cb652",
+  "slot": "slow",
+  "text": "drought"
+ },
+ "B2U17-1.carrier.wav": {
+  "bytes": 0,
+  "key": "cc39cc16bd5960cd4fd5839ac52a5902",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is drought"
+ },
+ "B2U17-10-natural.mp3": {
+  "bytes": 14672,
+  "key": "3677f3553b50e9a2ab2f052e77321bd0",
+  "sha256": "2ea5f2b4cd43926f68e9610793c96c5ba2e0701f2843e5a555d4dd3aa255bc78",
+  "slot": "natural",
+  "text": "ration"
+ },
+ "B2U17-10-slow.mp3": {
+  "bytes": 15090,
+  "key": "7d3e3db16de709e801f603056dacb022",
+  "sha256": "d1bed182d2862a52f235643d2ba6c08fcad0d84c58a2b539e4bf154ab0964abc",
+  "slot": "slow",
+  "text": "ration"
+ },
+ "B2U17-10.carrier.wav": {
+  "bytes": 0,
+  "key": "31286894597a54524c35aa323042d8a1",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is ration"
+ },
+ "B2U17-11-natural.mp3": {
+  "bytes": 15926,
+  "key": "d188993b7ba82740eca16815cacc2d40",
+  "sha256": "292a8104be06575d21317a2ae5408320c4b54a19812b75cb4a60eaf59254ed3b",
+  "slot": "natural",
+  "text": "restrict"
+ },
+ "B2U17-11-slow.mp3": {
+  "bytes": 19688,
+  "key": "b887b8b72ab4a3c5f9928118d790ff60",
+  "sha256": "8855bbbfce7116020f56185e26f4336ffe03ecc354ca0b79fae3d8390f45845b",
+  "slot": "slow",
+  "text": "restrict"
+ },
+ "B2U17-11.carrier.wav": {
+  "bytes": 0,
+  "key": "70d7c68343c62e5eb784703e6f3b823d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is restrict"
+ },
+ "B2U17-12-natural.mp3": {
+  "bytes": 11746,
+  "key": "8aac4f7f42e85a89fad11339edd3992c",
+  "sha256": "e91b572918627ac503c0a3be1fb79373ff4614b0888f456494374e5e109585a9",
+  "slot": "natural",
+  "text": "ban"
+ },
+ "B2U17-12-slow.mp3": {
+  "bytes": 15508,
+  "key": "2047e39b7e03e8e94f0dd44e1a2bde41",
+  "sha256": "8935292208518848beadf5f3817f10321e78ed9e64d29712b5956710c20c6707",
+  "slot": "slow",
+  "text": "ban"
+ },
+ "B2U17-12.carrier.wav": {
+  "bytes": 0,
+  "key": "0eb4b303e2caca502631fb19a6e8e648",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is ban"
+ },
+ "B2U17-13-natural.mp3": {
+  "bytes": 17180,
+  "key": "0c2ac559938a75419c405b3573e666a6",
+  "sha256": "983daf551869b291ac502fa2d141c81d841434467a1f577f49482a65956cd284",
+  "slot": "natural",
+  "text": "regulation"
+ },
+ "B2U17-13-slow.mp3": {
+  "bytes": 21359,
+  "key": "c57375a148f95945ae3212cf8a8838ac",
+  "sha256": "739ca24064af9582dc6845cf39be07a30b26d9c9445464fa228fe9bc661b7070",
+  "slot": "slow",
+  "text": "regulation"
+ },
+ "B2U17-13.carrier.wav": {
+  "bytes": 0,
+  "key": "fb37165fa808a3734c0ef5c3aefdf500",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is regulation"
+ },
+ "B2U17-14-natural.mp3": {
+  "bytes": 13000,
+  "key": "e2058bee143f3712b4fab8d50aa039af",
+  "sha256": "4fa36efc572ef4dc714bad41a0fc01a92e0caa4cd9b40e64e27b5bea8c95bb57",
+  "slot": "natural",
+  "text": "rule"
+ },
+ "B2U17-14-slow.mp3": {
+  "bytes": 15508,
+  "key": "5ef3e2edd791c957396d96c245c386be",
+  "sha256": "3df0225cf03afda2529e347052099e2495ec60b444a04490d6cbd431fbad5b3b",
+  "slot": "slow",
+  "text": "rule"
+ },
+ "B2U17-14.carrier.wav": {
+  "bytes": 0,
+  "key": "65a0be5a23f1b6088b30263d6ffd552c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is rule"
+ },
+ "B2U17-15-natural.mp3": {
+  "bytes": 13000,
+  "key": "0f5680d3ca4ab7ee410c2c0153e07fb3",
+  "sha256": "a36f3e3ae00d989725b2ec4e012b927483197f405dc1e50193a5b09a85f531c9",
+  "slot": "natural",
+  "text": "soil"
+ },
+ "B2U17-15-slow.mp3": {
+  "bytes": 16762,
+  "key": "b3bdcc99474731d144a9c50a7a7e151b",
+  "sha256": "ea767a618057fca8da8bb0f0f99986d776a61c2637e56bd7f88cdca05d87bc3a",
+  "slot": "slow",
+  "text": "soil"
+ },
+ "B2U17-15.carrier.wav": {
+  "bytes": 0,
+  "key": "9cd4efca755efadcadbc4994a9ea2df2",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is soil"
+ },
+ "B2U17-16-natural.mp3": {
+  "bytes": 12164,
+  "key": "be1ac23b6beba601a4b1209175cd65ca",
+  "sha256": "147e4000624f9e25bbd1901eb3f424ef5d9989c7803eddf59e35c5862b3696ed",
+  "slot": "natural",
+  "text": "wheat"
+ },
+ "B2U17-16-slow.mp3": {
+  "bytes": 16344,
+  "key": "28130603687dc5ebd4de01b435fb69bb",
+  "sha256": "adb3aab3810865ddf500c5a07908c0e12ec414686cb025a528e8de2f4adaddec",
+  "slot": "slow",
+  "text": "wheat"
+ },
+ "B2U17-16.carrier.wav": {
+  "bytes": 0,
+  "key": "6232004543cafa0dbf0fdb09d4e9812d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is wheat"
+ },
+ "B2U17-17-natural.mp3": {
+  "bytes": 13836,
+  "key": "1cb2ad5e15c28133044b3f06623a2749",
+  "sha256": "bf85089cb3f38fde2101e5cad49160b2f4c4e860804b657b44ff1eafe2daed08",
+  "slot": "natural",
+  "text": "barley"
+ },
+ "B2U17-17-slow.mp3": {
+  "bytes": 18016,
+  "key": "94bc1d8e564d46a8751603f6c786c389",
+  "sha256": "17b75005f6a555772fbd06409d1d3289c5f31329a04b45c75cb09554642b2b19",
+  "slot": "slow",
+  "text": "barley"
+ },
+ "B2U17-17.carrier.wav": {
+  "bytes": 0,
+  "key": "93eebcb3e8c1e80ccaccdeed44ba057c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is barley"
+ },
+ "B2U17-18-natural.mp3": {
+  "bytes": 13000,
+  "key": "1a0aa0dba6fc488c37ea6433fb54d32b",
+  "sha256": "a54c3450e29dc334298a9894b4f8e473a7cb5da21e651679721b5da1ec9785c6",
+  "slot": "natural",
+  "text": "olive"
+ },
+ "B2U17-18-slow.mp3": {
+  "bytes": 18016,
+  "key": "ca43fa2df8f0b25ce97ff0df999590a9",
+  "sha256": "dfd82b4ab653de9566a6a52f75f190cfaa95ef1635c1cd3d095356d1f70d1089",
+  "slot": "slow",
+  "text": "olive"
+ },
+ "B2U17-18.carrier.wav": {
+  "bytes": 0,
+  "key": "99aac575e24d505d75047dc202f697e7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is olive"
+ },
+ "B2U17-19-natural.mp3": {
+  "bytes": 13836,
+  "key": "ecffad2c0120cce796ca40db05352ac1",
+  "sha256": "389b72308616623a26a292da2e8544f30186a57b574f94ff24c3f800a1c26ee8",
+  "slot": "natural",
+  "text": "cattle"
+ },
+ "B2U17-19-slow.mp3": {
+  "bytes": 17598,
+  "key": "7f89be32497a8f40bc0acec60c2b336d",
+  "sha256": "0c71490d7151335e77c31fe6c77e14947f90e5374a716ccf006de708097d48ac",
+  "slot": "slow",
+  "text": "cattle"
+ },
+ "B2U17-19.carrier.wav": {
+  "bytes": 0,
+  "key": "09c93e778a8275135faf00c37a439e47",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is cattle"
+ },
+ "B2U17-2-natural.mp3": {
+  "bytes": 15508,
+  "key": "fdfa588e967e3f125ac8a06ec3a24dd7",
+  "sha256": "c7adc39e1dd768f1e3fe893b4e4a62f55ec01842a3d51dbd2b0cd2e8f72a4461",
+  "slot": "natural",
+  "text": "rainfall"
+ },
+ "B2U17-2-slow.mp3": {
+  "bytes": 17598,
+  "key": "2b185df112d8f1504dac948585f7b09a",
+  "sha256": "0c49e6997f04b479f3921c2b07ab86b0f4ca42efc8016bf2d7aa2f063515f0f4",
+  "slot": "slow",
+  "text": "rainfall"
+ },
+ "B2U17-2.carrier.wav": {
+  "bytes": 0,
+  "key": "67dd692fcd8ddf1dc826d203a817fdee",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is rainfall"
+ },
+ "B2U17-20-natural.mp3": {
+  "bytes": 14254,
+  "key": "ecb9ae4df5993f7aba4f8600c195728c",
+  "sha256": "6b103e4d14ad5aad6acecf370641df30d944cbea5af5846878cb363039411594",
+  "slot": "natural",
+  "text": "yield"
+ },
+ "B2U17-20-slow.mp3": {
+  "bytes": 19270,
+  "key": "520106af0ce6d0df09f116d26a22b688",
+  "sha256": "7709acf354359cb60ec1fcaafb7d6e1410e84b7a0c30248ef500a165d5ced15d",
+  "slot": "slow",
+  "text": "yield"
+ },
+ "B2U17-20.carrier.wav": {
+  "bytes": 0,
+  "key": "4aae4ca39a395ea25eb95bb2063e7d34",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is yield"
+ },
+ "B2U17-21-natural.mp3": {
+  "bytes": 15926,
+  "key": "33c32f48064aca158cbcbf9b2e9851e1",
+  "sha256": "b52a9dd054e44b4c097e34c119e3541b50a22b718aa350c5492fbcb69cd449ec",
+  "slot": "natural",
+  "text": "cultivate"
+ },
+ "B2U17-21-slow.mp3": {
+  "bytes": 18852,
+  "key": "ae3130fefafae56fd86b69db8b89025c",
+  "sha256": "35c0e9dfc7134f93bf80e4d10ea40a0671ebcd7294684d6fceee80af1d4fdb50",
+  "slot": "slow",
+  "text": "cultivate"
+ },
+ "B2U17-21.carrier.wav": {
+  "bytes": 0,
+  "key": "828a37cb4c4da839a476ad785100f4ae",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is cultivate"
+ },
+ "B2U17-22-natural.mp3": {
+  "bytes": 15926,
+  "key": "c7c74948beae8ebadc43b10f9a229d12",
+  "sha256": "15a77701e8818032870ad2e5094a452350e762f3174c23aff671d613c4b85029",
+  "slot": "natural",
+  "text": "crisis"
+ },
+ "B2U17-22-slow.mp3": {
+  "bytes": 17180,
+  "key": "060e44d11baba7f5555a624400bbfdb4",
+  "sha256": "a634cead1d419cefbc2f94f507a14c4e32fffca926fd5e5e107ecbf653e98597",
+  "slot": "slow",
+  "text": "crisis"
+ },
+ "B2U17-22.carrier.wav": {
+  "bytes": 0,
+  "key": "737b7205a57ed3218e8f6cfaafe785b6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is crisis"
+ },
+ "B2U17-23-natural.mp3": {
+  "bytes": 10911,
+  "key": "72e2eaabee0da1fb17deda4ed2de0945",
+  "sha256": "f2d156da0fc8a864c7daca0ffeba775e7ddc947af513845c75bfa15bac137b8d",
+  "slot": "natural",
+  "text": "aid"
+ },
+ "B2U17-23-slow.mp3": {
+  "bytes": 14254,
+  "key": "4c9ddca595364f3cf862bf9242a00ec6",
+  "sha256": "74375cffc48f2afbe43deadc4a452a8cfe62109c949cae896db2d4c250725941",
+  "slot": "slow",
+  "text": "aid"
+ },
+ "B2U17-23.carrier.wav": {
+  "bytes": 0,
+  "key": "99e0e366c34169d9b47d1acba4aefc6d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is aid"
+ },
+ "B2U17-24-natural.mp3": {
+  "bytes": 15090,
+  "key": "0ff584c0a5ad9c9ea4fc603ae11a3c1d",
+  "sha256": "2ebfc61913f97efd09b66c01fcc0f5648106fd51633960c0d3f69b30e25ba169",
+  "slot": "natural",
+  "text": "refugee"
+ },
+ "B2U17-24-slow.mp3": {
+  "bytes": 20524,
+  "key": "77e00348ee76b92e220f71e60b0e1fc4",
+  "sha256": "e2a8c017f75f4cd8852e08aada4df83a7ca3c6a2030b5e126f1a66c16bababa0",
+  "slot": "slow",
+  "text": "refugee"
+ },
+ "B2U17-24.carrier.wav": {
+  "bytes": 0,
+  "key": "c71ebaac7a7f216b1b4213db0916059a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is refugee"
+ },
+ "B2U17-25-natural.mp3": {
+  "bytes": 14672,
+  "key": "d01cc3550096e55f2bfecdbcddf98bf6",
+  "sha256": "aea161cfd16e568fc18b67bdaee3f9dbb03510dbb328b195250deea428f28def",
+  "slot": "natural",
+  "text": "official"
+ },
+ "B2U17-25-slow.mp3": {
+  "bytes": 18016,
+  "key": "564ed1c0d7dc3d9e749fd4a9ffad32ff",
+  "sha256": "9c06a6c6fc4467620953dfd14760ce17a3ff04586633498c526df21f52b85d0e",
+  "slot": "slow",
+  "text": "official"
+ },
+ "B2U17-25.carrier.wav": {
+  "bytes": 0,
+  "key": "98531fe6b59aaea5b0464388626755fd",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is official"
+ },
+ "B2U17-26-natural.mp3": {
+  "bytes": 16762,
+  "key": "5108c29e158f710055554c29502b5fa7",
+  "sha256": "aa74df9e7b53e886759582aca14be89b6691916765708679730cbf8c8e2e6c21",
+  "slot": "natural",
+  "text": "inspector"
+ },
+ "B2U17-26-slow.mp3": {
+  "bytes": 21359,
+  "key": "fa442a82e9d01e15d8b80f05729c79d3",
+  "sha256": "ea5e4ae5174c8042c7105fbfd4d7f9278a6eae9bebfc95c511d4cb93ede53d05",
+  "slot": "slow",
+  "text": "inspector"
+ },
+ "B2U17-26.carrier.wav": {
+  "bytes": 0,
+  "key": "63e1c299fd85cdb9a46ab3fce7aea22f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is inspector"
+ },
+ "B2U17-27-natural.mp3": {
+  "bytes": 16344,
+  "key": "8736c423d7442ac8ec5a1399e9652423",
+  "sha256": "fd1dad3fc2c56499c9a1bc7573009008e9e87caceefecb6eb22f939ee6be7077",
+  "slot": "natural",
+  "text": "resource"
+ },
+ "B2U17-27-slow.mp3": {
+  "bytes": 17598,
+  "key": "aa7b6ed1b9c1d274c72f9d074c3cf27d",
+  "sha256": "09a12dd9e87e1baf9cce86472d755ea13b19a970e4f5a5a9fd1732403aca448f",
+  "slot": "slow",
+  "text": "resource"
+ },
+ "B2U17-27.carrier.wav": {
+  "bytes": 0,
+  "key": "ae09e03d5f71b6d347ccd42cba45b2da",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is resource"
+ },
+ "B2U17-28-natural.mp3": {
+  "bytes": 15090,
+  "key": "16162ebafe90557716da9168d7bdbc5d",
+  "sha256": "33ee5d292c10932f2deb21714bcad5670307fb8192ac3071c907dd5b98a8e3cf",
+  "slot": "natural",
+  "text": "energy"
+ },
+ "B2U17-28-slow.mp3": {
+  "bytes": 17598,
+  "key": "c2fd31021d02552afb221c4a1376b641",
+  "sha256": "9937409478f40b694f709a3198c210a2b738ba89285cd1f67273fa07ac914005",
+  "slot": "slow",
+  "text": "energy"
+ },
+ "B2U17-28.carrier.wav": {
+  "bytes": 0,
+  "key": "fea33675caeb63a0f88645d83450bfc5",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is energy"
+ },
+ "B2U17-29-natural.mp3": {
+  "bytes": 14254,
+  "key": "c1a7109eedeaa313ba9ca60cb8d1880d",
+  "sha256": "1e162e6eecefbf75ec1237313f8b26c9e130aea95324c7725bd857598f499a0f",
+  "slot": "natural",
+  "text": "solar"
+ },
+ "B2U17-29-slow.mp3": {
+  "bytes": 19270,
+  "key": "8288075eea0cf32dad2e8dd69f9a8b2f",
+  "sha256": "c851eef156943a78078eeac0a2eb770e9269c03eef4ca8a03f90ab8abb82fc8d",
+  "slot": "slow",
+  "text": "solar"
+ },
+ "B2U17-29.carrier.wav": {
+  "bytes": 0,
+  "key": "f1d0e308e8ac40df92d71ff19a48beb0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is solar"
+ },
+ "B2U17-3-natural.mp3": {
+  "bytes": 14254,
+  "key": "3a1ad8b1ae02fcf5c2b4e82ac42cad7a",
+  "sha256": "3fc083dd7f6b0aa7822fa484385d1cee22cf184945de4c4a33876774594cfc17",
+  "slot": "natural",
+  "text": "climate"
+ },
+ "B2U17-3-slow.mp3": {
+  "bytes": 18852,
+  "key": "57268090e10816e8f0b6425f5ef22d6a",
+  "sha256": "8fbd0ed41f719fabcd6ccbb8dc7b93a5a9031d1cf753cfa9831808adda2ae646",
+  "slot": "slow",
+  "text": "climate"
+ },
+ "B2U17-3.carrier.wav": {
+  "bytes": 0,
+  "key": "29e30ed883e731253fa289eb1c033842",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is climate"
+ },
+ "B2U17-30-natural.mp3": {
+  "bytes": 15926,
+  "key": "5d681cf46d59846b4e397bda4ff76925",
+  "sha256": "53a34b9763987a81aeb8f65ddcebf0bcbb0232e3c721b9494ee0513708733455",
+  "slot": "natural",
+  "text": "greenhouse"
+ },
+ "B2U17-30-slow.mp3": {
+  "bytes": 18852,
+  "key": "718b67495b4327bb22c66191c62c588d",
+  "sha256": "41bbd98b5261e7852f5652ed67d36c295158eb836afa6e2939fd6b6b06eb5c0a",
+  "slot": "slow",
+  "text": "greenhouse"
+ },
+ "B2U17-30.carrier.wav": {
+  "bytes": 0,
+  "key": "9e3e30c41fd1c9d3ed361db580c0c979",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is greenhouse"
+ },
+ "B2U17-31-natural.mp3": {
+  "bytes": 15508,
+  "key": "82d9ceb91c2d11db91f572da26f620cb",
+  "sha256": "d7e1bd2727dc8be8f4bc00785186f8201bae92e621738b365be92ac925f68bd5",
+  "slot": "natural",
+  "text": "environment"
+ },
+ "B2U17-31-slow.mp3": {
+  "bytes": 20106,
+  "key": "f644daaa50e0cc170d1672e5e5c85f88",
+  "sha256": "7017d6d5b86bef64345299b36cde32ccd3f1ac28f50e188fdbda8a0b3b029240",
+  "slot": "slow",
+  "text": "environment"
+ },
+ "B2U17-31.carrier.wav": {
+  "bytes": 0,
+  "key": "ad9ed527eba6ac70fbb194dd718c3447",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is environment"
+ },
+ "B2U17-32-natural.mp3": {
+  "bytes": 16762,
+  "key": "8383771b5ce9a8aad40cb301c5480bf6",
+  "sha256": "4ea405c885dd0764fe86e988521493339d4b57655a7f4cfc9c614a29810260e3",
+  "slot": "natural",
+  "text": "conservation"
+ },
+ "B2U17-32-slow.mp3": {
+  "bytes": 20106,
+  "key": "635736e8f5d3a4a1c600a4d54ece40e7",
+  "sha256": "9b3caf480c8b3b71045043d480456bcb231e6b70715068c011fbe3102d61c82e",
+  "slot": "slow",
+  "text": "conservation"
+ },
+ "B2U17-32.carrier.wav": {
+  "bytes": 0,
+  "key": "5877eeda7ef5835c28a7d9d0e9ac7926",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is conservation"
+ },
+ "B2U17-33-natural.mp3": {
+  "bytes": 18852,
+  "key": "79605c341a9d13c13643f4138dde18d7",
+  "sha256": "2b403c657a85885b22d7e2dbe5605b9f1d18d6267926019480a0fa8091210805",
+  "slot": "natural",
+  "text": "agriculture"
+ },
+ "B2U17-33-slow.mp3": {
+  "bytes": 23449,
+  "key": "85251e8177e820d976c286993b58c19d",
+  "sha256": "19eaad68145ce0ec539185dd5dc65c6cef38186ff1ebda389fecf09f4c2713ed",
+  "slot": "slow",
+  "text": "agriculture"
+ },
+ "B2U17-33.carrier.wav": {
+  "bytes": 0,
+  "key": "bf742d2fed082cbc7a577c0438710b99",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is agriculture"
+ },
+ "B2U17-34-natural.mp3": {
+  "bytes": 15090,
+  "key": "8760594aa5487071d0ff32a5100c4ab0",
+  "sha256": "4d124200dc21ed88200693907ea9e23da69ea8eecae8b1e8cef0e2d31ebba6aa",
+  "slot": "natural",
+  "text": "ramp up"
+ },
+ "B2U17-34-slow.mp3": {
+  "bytes": 20106,
+  "key": "213be22a71a0bfcea7b986b6c4faab5a",
+  "sha256": "3dccb0a65008499823bcc793629ed4bdc971737be3ff8b064d0909d5f3010e9c",
+  "slot": "slow",
+  "text": "ramp up"
+ },
+ "B2U17-34.carrier.wav": {
+  "bytes": 0,
+  "key": "341c17370c8f74c56845db3e300c8365",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is ramp up"
+ },
+ "B2U17-35-natural.mp3": {
+  "bytes": 15090,
+  "key": "3bdff837403e248ddd346c4798ff7237",
+  "sha256": "d1ada9bb0c5484c8d92776d9fb5fc1a2a3473b2a094988431d6f792523aa8ac8",
+  "slot": "natural",
+  "text": "carry out"
+ },
+ "B2U17-35-slow.mp3": {
+  "bytes": 20524,
+  "key": "270fca226ff50f71a1cb617ec845634a",
+  "sha256": "3d10c5072870fa0531945f7fc7a98c39ea9e764527bd480c23623e59039427d0",
+  "slot": "slow",
+  "text": "carry out"
+ },
+ "B2U17-35.carrier.wav": {
+  "bytes": 0,
+  "key": "f2bd9f5de59712e346c1a9c4977db535",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is carry out"
+ },
+ "B2U17-36-natural.mp3": {
+  "bytes": 14672,
+  "key": "60949cef6daf5655ea769366450f983b",
+  "sha256": "8a38c0df137edc4a9d6cb101db1f37fa0466536fa6c535e890689e6591fad6fd",
+  "slot": "natural",
+  "text": "build up"
+ },
+ "B2U17-36-slow.mp3": {
+  "bytes": 20106,
+  "key": "636f3eaed4ab2d9c97f953e92529be96",
+  "sha256": "89d77d50a80c742bbf6c0b194300528c44357f7c3045486340f88adb3adc37dd",
+  "slot": "slow",
+  "text": "build up"
+ },
+ "B2U17-36.carrier.wav": {
+  "bytes": 0,
+  "key": "afbbd9f3332daee4c07f4579b2319c7e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is build up"
+ },
+ "B2U17-4-natural.mp3": {
+  "bytes": 13418,
+  "key": "a926d74e839db9e38c216d3f028080f6",
+  "sha256": "07e875064dd48d71f34e6423da349aee04ef55864ae55965e8bf47611e7911ef",
+  "slot": "natural",
+  "text": "canal"
+ },
+ "B2U17-4-slow.mp3": {
+  "bytes": 14254,
+  "key": "eb6c0540d15b61a8bc27b651ae07577b",
+  "sha256": "c0f25c67bcd660ecffe936c876208fd913766866240435b17c4a57a203940ba3",
+  "slot": "slow",
+  "text": "canal"
+ },
+ "B2U17-4.carrier.wav": {
+  "bytes": 0,
+  "key": "f770ab436c4bebf839de5362c084f7c7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is canal"
+ },
+ "B2U17-5-natural.mp3": {
+  "bytes": 12164,
+  "key": "403b33cc24277a67e41d56736045e51e",
+  "sha256": "90d9729faec8039e4a7dc9f6c180527143cc732423fdcc2cd006c57b7fed1851",
+  "slot": "natural",
+  "text": "tank"
+ },
+ "B2U17-5-slow.mp3": {
+  "bytes": 15926,
+  "key": "d00ddc3f1d210ad989965abc16700db5",
+  "sha256": "681f3e0a9bb374ea603e19856de13a3d5962a8957da71c0d597a8437cc7db483",
+  "slot": "slow",
+  "text": "tank"
+ },
+ "B2U17-5.carrier.wav": {
+  "bytes": 0,
+  "key": "575d1b256dafe4d00274104a029ae273",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is tank"
+ },
+ "B2U17-6-natural.mp3": {
+  "bytes": 15926,
+  "key": "1ed36d2a98c45b2abebb5098fc2bcfb5",
+  "sha256": "babd9848e71cdebb83721bca46dbb05608f8041ca4722667c5eaf13b5062ca7c",
+  "slot": "natural",
+  "text": "moisture"
+ },
+ "B2U17-6-slow.mp3": {
+  "bytes": 19688,
+  "key": "6ede9ad114b52b4268479a2937695c35",
+  "sha256": "5719487a5b6b78338de313ba2b5a6586b867d11e201e2896924f5e77adb2e5bf",
+  "slot": "slow",
+  "text": "moisture"
+ },
+ "B2U17-6.carrier.wav": {
+  "bytes": 0,
+  "key": "600e82e6c239a6e9c068ed1bab65dfa9",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is moisture"
+ },
+ "B2U17-7-natural.mp3": {
+  "bytes": 12164,
+  "key": "184e34f5938419f1b50bc947163fbae8",
+  "sha256": "e81b956dbbeac1e0e7ce0f032fdcf267748851874485c25bd7e8f2c885277b0d",
+  "slot": "natural",
+  "text": "heat"
+ },
+ "B2U17-7-slow.mp3": {
+  "bytes": 15926,
+  "key": "bee1b112c2130d95175accb26afd5f9f",
+  "sha256": "b73fa77af86c1981fcd3f201775d41c1ffeb4b44fe5ffbad66750f50387a18e7",
+  "slot": "slow",
+  "text": "heat"
+ },
+ "B2U17-7.carrier.wav": {
+  "bytes": 0,
+  "key": "a06b5f0a52f3b3e4ac4b7f1bc8beb86c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is heat"
+ },
+ "B2U17-8-natural.mp3": {
+  "bytes": 15508,
+  "key": "0a814b4e652238fa3cabd3b623de8ad8",
+  "sha256": "94eec2cf174e25fb78d42c3614998022336571a20bfde3dd2717d7629a6ec328",
+  "slot": "natural",
+  "text": "consumption"
+ },
+ "B2U17-8-slow.mp3": {
+  "bytes": 18852,
+  "key": "017aec535efe23b7451773034a31fc7e",
+  "sha256": "f5b1bf1326f52d6b2e7ef651ffed55cfa58e5db226d25857b68f72d4583564c2",
+  "slot": "slow",
+  "text": "consumption"
+ },
+ "B2U17-8.carrier.wav": {
+  "bytes": 0,
+  "key": "cb1248507cf77bb7d3470a3e598e6b21",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is consumption"
+ },
+ "B2U17-9-natural.mp3": {
+  "bytes": 13836,
+  "key": "cb568be0d1dc1a4198de652e3d72ef34",
+  "sha256": "9fb1dbe2172bb6a946954ca408277fa9e459c0fb664867c18e287c74d039be98",
+  "slot": "natural",
+  "text": "usage"
+ },
+ "B2U17-9-slow.mp3": {
+  "bytes": 19270,
+  "key": "7fc6dd11bdfc30c498a8241aaee141a1",
+  "sha256": "7758b6a72becb2e7808a1faabb0c5f02a660406b0a646d3674781901919e7cb3",
+  "slot": "slow",
+  "text": "usage"
+ },
+ "B2U17-9.carrier.wav": {
+  "bytes": 0,
+  "key": "0616f18154485e1b05fd39bc78df2103",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is usage"
+ },
+ "B2U17S-1-sentence.mp3": {
+  "bytes": 74858,
+  "key": "357ab81c22a6da95d76947913666ede2",
+  "sha256": "c8434938ad9b1dce8cc6144ac0b5a874d5587645f0fe0623aeaef526581fd556",
+  "slot": "sentence",
+  "text": "This is the third drought in six years, and the second one that lasted into winter"
+ },
+ "B2U17S-10-sentence.mp3": {
+  "bytes": 56886,
+  "key": "8a4fa9abdd87c8d33a7eaf9006816041",
+  "sha256": "64b21719492a36f647ccc4d226692c1184368d60cb241d10f94aba779502fd29",
+  "slot": "sentence",
+  "text": "The ration is two hundred litres a day for a family of five"
+ },
+ "B2U17S-11-sentence.mp3": {
+  "bytes": 40586,
+  "key": "f6372a0604911a56af9066b5c014ecf2",
+  "sha256": "43b8592093df82abe41cd9c07c7d25716d7cb60ac12488ba5c3c415b74272b7e",
+  "slot": "sentence",
+  "text": "They restrict watering to the hours before eight"
+ },
+ "B2U17S-12-sentence.mp3": {
+  "bytes": 57304,
+  "key": "ba48d16f042eeb54e951a3ae8d94f219",
+  "sha256": "d6847464226f7c5b6b836a6556cd6efd8e38e966af25a61857b8aa0141df8159",
+  "slot": "sentence",
+  "text": "The council banned washing cars with a hose for the whole summer"
+ },
+ "B2U17S-13-sentence.mp3": {
+  "bytes": 74022,
+  "key": "7ce4b11a146128599881fbbf01c93779",
+  "sha256": "100a1cfc6b4879fe76fd51d2d2d334faefc06a07ebbe5d7bbf694bef0ae7949d",
+  "slot": "sentence",
+  "text": "The regulation is four pages and nobody in the building has read page four"
+ },
+ "B2U17S-14-sentence.mp3": {
+  "bytes": 56050,
+  "key": "58d9beb1d500c3e5f996ec4bf36a3ae6",
+  "sha256": "37377c137197cc49de324eb6b50a7a703faa3bfc74ebadd0838ac2f73cec44c3",
+  "slot": "sentence",
+  "text": "The court ruled that the meter readings must be published monthly"
+ },
+ "B2U17S-15-sentence.mp3": {
+  "bytes": 71933,
+  "key": "b5cc00bb8f891e6d06abd35520124167",
+  "sha256": "5c094ab5784cdc0abff4cfaa356fbc56032dce3b86d13ab97826a3efe2bc572b",
+  "slot": "sentence",
+  "text": "The soil holds water for two days where it is deep, and for hours where it is thin"
+ },
+ "B2U17S-16-sentence.mp3": {
+  "bytes": 38496,
+  "key": "000a61ef060f49ffe2e084698cefec55",
+  "sha256": "183d7a047586e9f171e7c396e3a76417f992e44b556276d6ec7ffe25da306606",
+  "slot": "sentence",
+  "text": "The wheat came up short and the price did not"
+ },
+ "B2U17S-17-sentence.mp3": {
+  "bytes": 46855,
+  "key": "f6082c947af691d41c8e875a247f61aa",
+  "sha256": "34edc8186ed9cc1fbc4c66e85780456ff56d1accb47453a5d0e7bf1420339bd1",
+  "slot": "sentence",
+  "text": "The barley survived on half the water the wheat needed"
+ },
+ "B2U17S-18-sentence.mp3": {
+  "bytes": 58976,
+  "key": "b9e065fb6b1e790f4c4acb1f121ddb96",
+  "sha256": "e9270fada0885a5e12b39c0bc455fb2fcc2a18985c7075b6745212b81a56dfe2",
+  "slot": "sentence",
+  "text": "The olive trees are older than the canal and need less than either"
+ },
+ "B2U17S-19-sentence.mp3": {
+  "bytes": 65663,
+  "key": "787b7e1a92375e0e66cecc2fcdf432f1",
+  "sha256": "08c36e7e21a4653a9778f95d205a9e824af8110c23b9aa7fbca54fb00b6b8b8a",
+  "slot": "sentence",
+  "text": "The cattle were sold in June, and that is how the family paid for the water"
+ },
+ "B2U17S-2-sentence.mp3": {
+  "bytes": 69843,
+  "key": "cfada6b52c2fde791326eaec6e4fe684",
+  "sha256": "c7688a0b721c27e7a3880d8af99e97cd4036ad5463bb65dc96fd5b518750a34c",
+  "slot": "sentence",
+  "text": "The rainfall this year is a third of the average, and the average was already low"
+ },
+ "B2U17S-20-sentence.mp3": {
+  "bytes": 62737,
+  "key": "a6464c0b423e3c8d54fe8a04638b33c4",
+  "sha256": "a56e2f9b4fdd7f273bbb52d1d0816034841895ea07c9765707814408cfeaa4ae",
+  "slot": "sentence",
+  "text": "The field yields a third of what it yielded before the canal was lined"
+ },
+ "B2U17S-21-sentence.mp3": {
+  "bytes": 56468,
+  "key": "77e54b9eed3110d7fe158a3df5256479",
+  "sha256": "5247134c78fd4dfff0ebc82091ca95393e523b84d73f7e571f609701f9648462",
+  "slot": "sentence",
+  "text": "They cultivate only the low half now, where the moisture stays"
+ },
+ "B2U17S-22-sentence.mp3": {
+  "bytes": 61066,
+  "key": "607acaa0aadfce5a9d49f47fb153569e",
+  "sha256": "d1edd1e5d32e75b61215cc1c11d7152a4752f492124e8551ea0f55819d0ed055",
+  "slot": "sentence",
+  "text": "The crisis was declared in April, when the reservoir was at a fifth"
+ },
+ "B2U17S-23-sentence.mp3": {
+  "bytes": 68171,
+  "key": "be2263c9fb35b9b3eeaf584f6b414e1f",
+  "sha256": "8890cf3683a280930a94117c530e68ac91fe9d4a15672428c40cf96d84e2b6fa",
+  "slot": "sentence",
+  "text": "The aid came as tankers, not as money, and the tankers came twice a week"
+ },
+ "B2U17S-24-sentence.mp3": {
+  "bytes": 86979,
+  "key": "46357c2d55350dcd90fac13c8ca8f5ef",
+  "sha256": "ed3bc9cb8ad55c86236288467d30b2028f1fbadb8d15d7955667cbb2c764ec75",
+  "slot": "sentence",
+  "text": "The camp has taken in families from the south, and every refugee draws from the same canal"
+ },
+ "B2U17S-25-sentence.mp3": {
+  "bytes": 63991,
+  "key": "e37ec4d93b131a904cd013ea4f6ceb26",
+  "sha256": "f7f6b74ccdd714b12d77c22da9b34e77aa3653a96df9336010bdf4098dd2251c",
+  "slot": "sentence",
+  "text": "One official signs the ration list, and forty people carry it out"
+ },
+ "B2U17S-26-sentence.mp3": {
+  "bytes": 48109,
+  "key": "30236c176f6b3ad7e075f9ff701e550a",
+  "sha256": "94cd315dd442ce7042953a2f48b3ec5639a6744ea988c199b38742ba6b7baea8",
+  "slot": "sentence",
+  "text": "The inspector found eleven buildings with no meter at all"
+ },
+ "B2U17S-27-sentence.mp3": {
+  "bytes": 58558,
+  "key": "be873d9e5d2449abebc9f014a946d25d",
+  "sha256": "b587f3a90c333b52c862ba6aba5f1ef00397b613a97d48c996d786e7c554b92b",
+  "slot": "sentence",
+  "text": "Water is the resource this city has least of and spends fastest"
+ },
+ "B2U17S-28-sentence.mp3": {
+  "bytes": 49363,
+  "key": "166573ea328a0bbc3e83a80fcae4cb41",
+  "sha256": "7fedfb208b3c9afbfe2c88d6df16dcb2534b200278e4dbd74a3e7c22e30c5c09",
+  "slot": "sentence",
+  "text": "Pumping water uphill is where most of the energy goes"
+ },
+ "B2U17S-29-sentence.mp3": {
+  "bytes": 48945,
+  "key": "c8db89f3eb9ad3729bf954ac97632e2d",
+  "sha256": "a277630686b9cfda9d7731d5b9fb70f0f456ec8aace3643ee90ed72cb9923643",
+  "slot": "sentence",
+  "text": "A solar pump costs more in March and nothing in July"
+ },
+ "B2U17S-3-sentence.mp3": {
+  "bytes": 59394,
+  "key": "a928f8d6e6e51440de68a81d295471b6",
+  "sha256": "fbaad5a877eb0774c51e9ef0ebff6b422309402d91990460571b2f615c229f78",
+  "slot": "sentence",
+  "text": "The climate here has moved half a step drier in one generation"
+ },
+ "B2U17S-30-sentence.mp3": {
+  "bytes": 57304,
+  "key": "c2e172907522a3851934a80200b50b98",
+  "sha256": "e7d799ff7bafda33e21aa07c6382762e34c38f9079fa0c70da46aa9f6eb68b79",
+  "slot": "sentence",
+  "text": "The greenhouse uses a tenth of the water and gives three harvests"
+ },
+ "B2U17S-31-sentence.mp3": {
+  "bytes": 54796,
+  "key": "a27dc9ca4ae55f3817389c497baa3b24",
+  "sha256": "b1b489d53a8e1c51f5f62d2c78c05197f90e31785f7dc2052e08c4a9d5d9ab82",
+  "slot": "sentence",
+  "text": "The environment pays for the short answer, and it pays last"
+ },
+ "B2U17S-32-sentence.mp3": {
+  "bytes": 85307,
+  "key": "7a7562e9bcfba47d0d88d91919b1ab86",
+  "sha256": "81903f90c2bdd84598d917bf5513933e064ffdaa11af28f9c2dcc388ca38bb5f",
+  "slot": "sentence",
+  "text": "Conservation here means lining canals before it means asking people to use less"
+ },
+ "B2U17S-33-sentence.mp3": {
+  "bytes": 75694,
+  "key": "bfd8790e0885aea2532418e09d8de0f8",
+  "sha256": "b99ac5a510794a955158822ed9deb99c9f8af500134a433697c7837972826481",
+  "slot": "sentence",
+  "text": "Agriculture takes seventy per cent of the water and produces a fifth of the income"
+ },
+ "B2U17S-34-sentence.mp3": {
+  "bytes": 48527,
+  "key": "75f0733b5159029efb66fad6faa645a5",
+  "sha256": "e5b74d6f8c24381bce04ac57bc64a266f38fd3a199fe4ef937f5889e1ad64c71",
+  "slot": "sentence",
+  "text": "They ramped up the tanker deliveries when the pressure dropped"
+ },
+ "B2U17S-35-sentence.mp3": {
+  "bytes": 58976,
+  "key": "0cb5b4ca8a3a404cc15e051c788c760d",
+  "sha256": "74252fa1097b54ba003e743e76c1e6f397cd47988914a2328ccda71807264336",
+  "slot": "sentence",
+  "text": "The council carried out the inspection in three weeks, not three months"
+ },
+ "B2U17S-36-sentence.mp3": {
+  "bytes": 68589,
+  "key": "fcbc0415eaf1c7331a83d4d8e1b73c97",
+  "sha256": "fa8607860d7cb6d20258577f580531157cf5f8848f0f0958492396d8a9859a03",
+  "slot": "sentence",
+  "text": "The soil builds up moisture again only if nothing is planted for a season"
+ },
+ "B2U17S-4-sentence.mp3": {
+  "bytes": 56886,
+  "key": "119c3753a164e3c05c73c69bc86d4a16",
+  "sha256": "92d621160b5037aea3a3e3282515e3f383c61e2d3cd8b04ad2014639b6e82105",
+  "slot": "sentence",
+  "text": "The canal is lined for six kilometres and open for the rest"
+ },
+ "B2U17S-5-sentence.mp3": {
+  "bytes": 61484,
+  "key": "98d07905a36a6b1e32cb0b29035c11d8",
+  "sha256": "af207594141bc23b8903e7d465fbd58f37bd43e774b9a4be4ac07fd44ae90197",
+  "slot": "sentence",
+  "text": "The tank on the roof holds two days, and the building has forty flats"
+ },
+ "B2U17S-6-sentence.mp3": {
+  "bytes": 51453,
+  "key": "b6b32576fc57478f54645bde2dbbaf1d",
+  "sha256": "8ec2c154a744c983514d917b0f6d7ad4d2f16754efeb5d93ea7b5d74bb5a1186",
+  "slot": "sentence",
+  "text": "The moisture in the top soil is gone by eleven in the morning"
+ },
+ "B2U17S-7-sentence.mp3": {
+  "bytes": 59394,
+  "key": "766cc2748efebf9ee1b9a37e1ae606c7",
+  "sha256": "f6ca3713b77236fb7df6be9c3c079f4a5d3339b5ffb0f071028da163dc79643c",
+  "slot": "sentence",
+  "text": "The sun heats the tank until the water is too warm to use at noon"
+ },
+ "B2U17S-8-sentence.mp3": {
+  "bytes": 70261,
+  "key": "b9260ff94fd64003d9b7c492e66d1c8a",
+  "sha256": "402377b429ce47d80b63cf33c48d5029f9ef122420638016fa2362d2f2b54bb6",
+  "slot": "sentence",
+  "text": "Household consumption is half the total, and agriculture is the other half"
+ },
+ "B2U17S-9-sentence.mp3": {
+  "bytes": 65245,
+  "key": "624c496f176be07d2efbee2eb72c4519",
+  "sha256": "21f11dd847a465c482ff943a8454bbdd0c9fd5bc39437d5c501964ece804d32c",
+  "slot": "sentence",
+  "text": "The usage per flat is metered now, and the bills changed in one month"
+ }
+}

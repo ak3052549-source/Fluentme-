@@ -260,8 +260,8 @@ export const B2U17 = [
         "en": "refugee",
         "pos": "اسم",
         "sense": "someone forced to leave home to be safe",
-        "ex_en": "The camp takes water from the same canal, and the canal has not grown",
-        "ex_ar": "المخيم يأخذ الماء من الترعة نفسها، والترعة لم تكبر.",
+        "ex_en": "The camp has taken in families from the south, and every refugee draws from the same canal",
+        "ex_ar": "استقبل المخيم عائلات من الجنوب، وكل لاجئ يأخذ من الترعة نفسها.",
         "section": "B2U17S4",
         "src": "open-profile-selection"
     },

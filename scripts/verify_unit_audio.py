@@ -223,6 +223,17 @@ def _numbers(text):
     """
 
 
+def _spelling(text):
+    """Spelling is not sound. The cards use British spelling and the recogniser
+    writes the American form of the same word, so the units of measure are
+    folded to one spelling on both sides. A rule, not an allowance: the clip and
+    the line say the same word."""
+    text = re.sub(r'\b(kilo|centi|milli)?meters?\b', lambda m: (m.group(1) or '') + 'metre' + ('s' if m.group(0).endswith('s') else ''), text or '')
+    text = re.sub(r'\b(kilo|centi|milli)?liters?\b', lambda m: (m.group(1) or '') + 'litre' + ('s' if m.group(0).endswith('s') else ''), text)
+    text = re.sub(r'\bcenters?\b', lambda m: 'centre' + ('s' if m.group(0).endswith('s') else ''), text)
+    return text
+
+
 def _times(text):
     """Read a clock notation in a transcript as the words that were spoken.
 
@@ -283,7 +294,7 @@ def allowance_reason(expected_text, heard_text):
     texts are the same once punctuation and symbols are normalised, which is a
     rule that should have handled it, so it must not reach here at all.
     """
-    same = _numbers(_punct(expected_text)).casefold() == _numbers(_punct(heard_text)).casefold()
+    same = _spelling(_numbers(_punct(expected_text))).casefold() == _spelling(_numbers(_punct(heard_text))).casefold()
     return 'notation' if same else 'sound'
 
 
@@ -302,8 +313,8 @@ def phon_close(expected_text, heard_text):
     # the recogniser inserted is not a word the clip got wrong.
     # Both sides go through the same normaliser: the card is never rewritten, and
     # a number the transcript spells the other way is not the clip getting it wrong.
-    a = phon_words(_punct(_numbers(expected_text)))
-    b = phon_words(_punct(_numbers(heard_text)))
+    a = phon_words(_spelling(_punct(_numbers(expected_text))))
+    b = phon_words(_spelling(_punct(_numbers(heard_text))))
     if a == b:
         return True, None
     # The recogniser writes "infer" as "in fur" and "a cross" as "across". The
@@ -446,7 +457,7 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
         want = norm(info['text']) if slot == 'sentence' else norm('the word is ' + info['text'])
         # Sound, not spelling: the phoneme comparison decides, and the string
         # normalisation above only exists to hand the phonemiser clean text.
-        heard_for_check = _numbers(_times(got if slot == 'sentence' else re.sub(r'(?i)^the word is', '', got)))
+        heard_for_check = _spelling(_numbers(_times(got if slot == 'sentence' else re.sub(r'(?i)^the word is', '', got))))
         # A hyphen in a transcript is punctuation, and which side of the card it
         # belongs to decides what it means. "sign in" is two words and a
         # recogniser that writes "sign-in" has heard the same two words; the

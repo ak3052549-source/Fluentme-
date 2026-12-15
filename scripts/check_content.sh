@@ -50,6 +50,7 @@ for t in \
     b2u14_pilot_test \
     b2u15_pilot_test \
     b2u16_pilot_test \
+    b2u17_pilot_test \
     resume_test \
     credit_test \
     verify_rules_test \

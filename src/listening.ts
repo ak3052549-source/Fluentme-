@@ -1474,7 +1474,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D146: [
         { q: "In Listening 3, why does Hoda put the lining in the same paper as the restriction?", options: ["One vote carries both, and the restriction carries the lining through.", "The lining is cheaper than the restriction.", "The council asked for one paper.", "The inspector requires it."], answer: 0, why: "\"One paper, one vote, and the restriction carries the lining through.\"" },
-        { q: "How does Hoda describe a drought?", options: ["It is survived, not solved.", "It is solved by tankers.", "It is a temporary problem.", "It is a matter of price."], answer: 0, why: "\"A drought is not solved. It is survived, and the surviving is the plan.\"" },
+        { q: "How does Hoda describe a drought?", options: ["You survive it, you do not solve it.", "It is solved by tankers.", "It is a temporary problem.", "It is a matter of price."], answer: 0, why: "\"A drought is not solved. You survive it, and the surviving is the plan.\"" },
         { q: "Why does Hoda want money for the greenhouse this year?", options: ["It pays for itself in two seasons.", "The council has spare money.", "It is cheaper than the canal.", "The farmers asked for it."], answer: 0, why: "\"It pays for itself in two seasons.\" and \"Then put money in it this year, not next.\"" },
     ],
 };

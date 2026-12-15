@@ -293,7 +293,7 @@ export const B2U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The water office, with the inspector's reports every month.",
+                "en": "The water office, with reports from the inspector every month.",
                 "ar": "مكتب المياه، مع تقارير المفتّش كل شهر."
             },
             {
@@ -313,7 +313,7 @@ export const B2U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "A drought is not solved. It is survived, and the surviving is the plan.",
+                "en": "A drought is not solved. You survive it, and the surviving is the plan.",
                 "ar": "الجفاف لا يُحلّ. يُنجى منه، والنجاة هي الخطة."
             },
             {
