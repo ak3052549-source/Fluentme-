@@ -77,9 +77,13 @@ def check(no_audio):
     assert len({x['en'].casefold().strip() for d in dialogues for x in d['lines']}) == 61
     for d in dialogues:
         who = [l['who'] for l in d['lines']]
-        assert who == ['A' if i % 2 == 0 else 'B' for i in range(len(who))], (d['id'], who[:6])
+        assert len({s for s in who}) >= 2, (d['id'], who)
+        assert all(w in ('A', 'B', 'C') for w in who), (d['id'], who)
+        assert all(a != b for a, b in zip(who, who[1:])), 'a speaker answers herself: %s' % d['id']
         assert all(l['ar'].strip() and l['en'].strip() for l in d['lines'])
-    print('Dialogues: 3 scripts, 61 bilingual turns, strict A/B alternation, zero repeated English lines.')
+    assert ''.join(l['who'] for l in dialogues[0]['lines']) == 'ABACABACABACABACABAC'
+    print('Dialogues: 3 scripts, 61 bilingual turns, one voice per line, no speaker twice in a row,'
+          ' D99 in three voices.')
 
     count = Counter(i['kind'] for i in exam)
     assert count == expected and len(exam) == 13
@@ -126,12 +130,17 @@ def check(no_audio):
         assert t[0] == 0 and sorted(set(t)) == t and t[-1] < side['duration']
         assert (ROOT / ('src/assets/listen/%s.mp3' % name)).stat().st_size > 1000
     print('Assembled audio: 3 dialogues, 61 turn timings, all strictly increasing inside the file.')
-    # A drill track needs the Arabic gloss clip that B2 units no longer have, so
-    # B2U2 ships without one. Asserted rather than assumed, so the day a drill
-    # appears this line fails and the pilot test is updated with it.
+    # The drill plays the word and then its sentence twice, because a B2 unit has
+    # no Arabic gloss clip to play between them.
     drills = json.loads((ROOT / 'public/drill/manifest.json').read_text())['units']
-    assert 'B2U2' not in drills
-    print('Drill: none for B2U2 (the builder wants an Arabic gloss clip; recorded as a known gap).')
+    unit = drills['B2U2']
+    assert [e['id'] for e in unit['entries']] == [w['id'] for w in words]
+    t = [e['start'] for e in unit['entries']]
+    assert t[0] == 0 and sorted(set(t)) == t and t[-1] < unit['duration']
+    assert (ROOT / 'public/drill/B2U2.mp3').stat().st_size > 1000
+    assert 'B2U2: {' in (ROOT / 'src/data/drill.ts').read_text()
+    print('Drill: 36 entries, timings strictly increasing, word then sentence twice,'
+          ' in both the manifest and drill.ts.')
 
 
 if __name__ == '__main__':

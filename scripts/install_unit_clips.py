@@ -49,20 +49,25 @@ def main():
         return 2
     unit, clipdir = sys.argv[1], sys.argv[2]
     ws = words_of(unit)
-    man = {'unit': unit, 'word_clips': [], 'gloss_clips': [], 'sentence_clips': [], 'dialogues': []}
-    for w in ws:
-        n = w['id'].split('-')[1]
-        for sp in ('slow', 'natural'):
-            man['word_clips'].append({'file': 'public/wordaudio/%s-%s.mp3' % (w['id'], sp),
-                                      'text': w['en'], 'voice': 'Charon', 'speed': sp})
-        man['gloss_clips'].append({'file': 'public/wordaudio/%sG-%s-gloss.mp3' % (unit, n),
-                                   'text': re.split(r'\s*\(', w['ar'])[0].strip(), 'voice': 'Orus'})
-        man['sentence_clips'].append({'file': 'public/wordaudio/%sS-%s-sentence.mp3' % (unit, n),
-                                      'text': w['ex'], 'voice': 'Charon'})
     outdir = os.path.join(ROOT, 'audio', unit.lower())
     os.makedirs(outdir, exist_ok=True)
-    json.dump(man, open(os.path.join(outdir, 'manifest.json'), 'w', encoding='utf-8'),
-              ensure_ascii=False, indent=1)
+    man_path = os.path.join(outdir, 'manifest.json')
+    man = None
+    if os.path.exists(man_path):
+        try:
+            man = json.load(open(man_path, encoding='utf-8'))
+        except Exception:
+            man = None
+    if man and man.get('engine') == 'kokoro':
+        # The Kokoro generator wrote this manifest from the same card list, with
+        # the clip text and the voice that recorded it. Building it again here
+        # would replace that with the old engine's names and invent gloss clips
+        # for a level whose gloss is text. So the generator's manifest is kept.
+        print('%s: keeping the generator\'s manifest' % unit)
+    else:
+        import make_clip_manifest
+        man, _flagged = make_clip_manifest.build_manifest(unit)
+        json.dump(man, open(man_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
     installed = 0
     for f in sorted(os.listdir(clipdir)):
@@ -71,12 +76,10 @@ def main():
             installed += 1
 
     # every clip the drill needs must exist before it is built
-    missing = []
-    for w in ws:
-        n = w['id'].split('-')[1]
-        for f in ('%s-natural.mp3' % w['id'], '%sG-%s-gloss.mp3' % (unit, n), '%sS-%s-sentence.mp3' % (unit, n)):
-            if not os.path.exists(os.path.join(ROOT, 'public/wordaudio', f)):
-                missing.append(f)
+    missing = [c['file'].split('/')[-1]
+               for key in ('word_clips', 'gloss_clips', 'sentence_clips')
+               for c in (man.get(key) or [])
+               if not os.path.exists(os.path.join(ROOT, c['file']))]
     if missing:
         print('installed %d clips, %d missing, drill not built:' % (installed, len(missing)))
         for f in missing[:10]:

@@ -111,6 +111,12 @@ def main():
         clipdir, gpre, spre = sys.argv[2:5]
         gpaths = spaths = None
     words = words_of(unit)
+    # A level whose gloss is text has no Arabic clip to play, so the entry is the
+    # word and then its sentence twice. Reading a gloss it does not have would put
+    # a missing file in the track; playing one it does not ship would be worse.
+    no_gloss = gpaths is not None and not gpaths
+    if no_gloss:
+        print('%s: no gloss clips, the entry is word then sentence twice' % unit)
     parts = []
     starts = []
     t = 0.0
@@ -118,21 +124,28 @@ def main():
     for k, w in enumerate(words, 1):
         wid = w['id']
         wpath = os.path.join(ROOT, 'public/wordaudio/%s-natural.mp3' % wid)
-        if gpaths:
+        if no_gloss:
+            spath = spaths[k - 1]
+            gpath = None
+        elif gpaths:
             gpath, spath = gpaths[k - 1], spaths[k - 1]
         else:
             gpath = os.path.join(clipdir, '%s-%02d.mp3' % (gpre, k))
             spath = os.path.join(clipdir, '%s-%02d.mp3' % (spre, k))
-        for p in (wpath, gpath, spath):
+        for p in [wpath] + ([gpath] if gpath else []) + [spath]:
             if not os.path.exists(p):
                 print('missing clip: %s' % p)
                 return 1
         word = trim(pcm(wpath))
-        gloss = trim(pcm(gpath))
         sent = trim(pcm(spath))
         starts.append(round(t, 2))
-        parts += [word, gaps(GAP_SHORT), gloss, gaps(GAP_SHORT), sent, gaps(GAP_LONG), sent, gaps(GAP_LONG)]
-        t += (len(word) + len(gloss) + 2 * len(sent)) / SR + GAP_SHORT * 2 + GAP_LONG * 2
+        if no_gloss:
+            parts += [word, gaps(GAP_SHORT), sent, gaps(GAP_LONG), sent, gaps(GAP_LONG)]
+            t += (len(word) + 2 * len(sent)) / SR + GAP_SHORT + GAP_LONG * 2
+        else:
+            gloss = trim(pcm(gpath))
+            parts += [word, gaps(GAP_SHORT), gloss, gaps(GAP_SHORT), sent, gaps(GAP_LONG), sent, gaps(GAP_LONG)]
+            t += (len(word) + len(gloss) + 2 * len(sent)) / SR + GAP_SHORT * 2 + GAP_LONG * 2
     parts = parts[:-1]  # no gap after the last repeated sentence
     audio = np.concatenate(parts)
     t -= GAP_LONG
@@ -158,6 +171,31 @@ def main():
     if abs(measured - t) > 0.1:
         print('\nWARNING: computed and measured do not agree; a clip may be missing or doubled.')
         return 1
+    if '--write' in sys.argv:
+        # One command per unit, and the two files that describe the track cannot
+        # disagree with the mp3 they were measured from.
+        man_path = os.path.join(ROOT, 'public/drill/manifest.json')
+        man = json.load(open(man_path, encoding='utf-8'))
+        man.setdefault('units', {})[unit] = {'duration': round(measured, 2), 'entries': entries}
+        with open(man_path, 'w', encoding='utf-8') as fh:
+            json.dump(man, fh, ensure_ascii=False, indent=1, sort_keys=True)
+        ts_path = os.path.join(ROOT, 'src/data/drill.ts')
+        ts = open(ts_path, encoding='utf-8').read()
+        block = ['    %s: {' % unit, '        duration: %.2f,' % measured, '        entries: [']
+        block += ['            { i: %d, id: "%s", start: %s },' % (e['i'], e['id'], e['start']) for e in entries]
+        block += ['        ],', '    },']
+        block = '\n'.join(block)
+        pat = re.compile(r'    %s: \{\n.*?\n    \},\n' % unit, re.S)
+        if pat.search(ts):
+            ts = pat.sub(block + '\n', ts, count=1)
+        else:
+            # Insert into the DRILL record itself, not the last object in the file:
+            # the file also holds the marathon tracks, and a block dropped there
+            # compiles as a key of the wrong record.
+            cut = ts.index('\n};', ts.index('export const DRILL:'))
+            ts = ts[:cut + 1] + block + ts[cut + 1:]
+        open(ts_path, 'w', encoding='utf-8').write(ts)
+        print('wrote public/drill/manifest.json and src/data/drill.ts')
     return 0
 
 

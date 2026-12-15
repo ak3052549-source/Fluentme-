@@ -25,7 +25,7 @@ export const B2U2_DIALOGUES = [
                 "ar": "هذه الغرفة الرئيسية. كان المبنى في الأصل ورشة، ولهذا السقف مرتفع."
             },
             {
-                "who": "B",
+                "who": "C",
                 "en": "That explains the windows. What was this smaller room previously?",
                 "ar": "هذا يفسّر النوافذ. ماذا كانت هذه الغرفة الصغيرة في السابق؟"
             },
@@ -45,7 +45,7 @@ export const B2U2_DIALOGUES = [
                 "ar": "شرفة صغيرة قرب المطبخ، ومحيط المكان هادئ في المساء."
             },
             {
-                "who": "B",
+                "who": "C",
                 "en": "I can see a crack in the tile next to the bath. Is that recent?",
                 "ar": "أرى شقًّا في البلاط قرب حوض الاستحمام. هل هو حديث؟"
             },
@@ -65,7 +65,7 @@ export const B2U2_DIALOGUES = [
                 "ar": "ذلك من تسرّب قديم في الشقة أعلاه. أُصلح، والسخّان مضمون لعامين."
             },
             {
-                "who": "B",
+                "who": "C",
                 "en": "The overall condition is better than I expected. What about the carpet stain?",
                 "ar": "الحالة الإجمالية أفضل مما توقّعت. وماذا عن البقعة على السجادة؟"
             },
@@ -85,7 +85,7 @@ export const B2U2_DIALOGUES = [
                 "ar": "الصفحة الثانية تتعلّق بالترميم. الأعمال الواسعة مسؤولية المالك."
             },
             {
-                "who": "B",
+                "who": "C",
                 "en": "Is there any restriction we should know about before we submit an application?",
                 "ar": "هل هناك أي قيد يجب أن نعرفه قبل أن نقدّم طلبًا؟"
             },
@@ -105,7 +105,7 @@ export const B2U2_DIALOGUES = [
                 "ar": "بالتأكيد. الإنترنت موصول، لكن الحساب يبقى باسم المالك حاليًا."
             },
             {
-                "who": "B",
+                "who": "C",
                 "en": "Then we would like to see it once more before we withdraw or confirm.",
                 "ar": "إذن نريد رؤيتها مرة أخرى قبل أن نسحب أو نؤكّد."
             }

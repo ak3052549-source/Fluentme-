@@ -50,13 +50,50 @@ def needs_use_to(line):
     return ('did' in low) or ('does' in low) or ('do not' in low) or ("don't" in low)
 
 
-def main():
-    if len(sys.argv) < 2:
-        print(__doc__)
-        return 2
-    unit = sys.argv[1]
+def language_glosses(unit):
+    """The Arabic meanings for a unit whose cards do not carry them.
+
+    The gloss used to be a field on the card. It is now a language file keyed by
+    card id, so a tool that reads only the card finds no gloss and either crashes
+    or writes an empty one. Both tools read it from here.
+    """
+    path = os.path.join(ROOT, 'src/data/lang/ar/%s.ts' % unit.lower())
+    if not os.path.exists(path):
+        return {}
+    s = open(path, encoding='utf-8').read()
+    i = s.index('= {') + 2
+    return json.loads(s[i:].rstrip().rstrip(';'))
+
+
+def gloss_audio_shipped(unit):
+    """Whether this unit's Arabic gloss was recorded at all.
+
+    B2's gloss is text: the local engine does not speak Arabic, so those units
+    ship no gloss clip and a manifest that lists one describes a file nobody can
+    produce. Decided by what is on disk, not by the level name.
+    """
+    return os.path.exists(os.path.join(ROOT, 'public/wordaudio/%sG-1-gloss.mp3' % unit))
+
+
+def resolve_gloss(card, lang, unit):
+    """A card's Arabic, from the card or from the unit's language file.
+
+    Raises rather than writing an empty gloss: a manifest with a blank text is a
+    clip nobody can record, and it fails later as a mysterious missing file.
+    """
+    gloss = (card.get('ar') or lang.get(card['id']) or '').strip()
+    if not gloss:
+        raise SystemExit('%s (%s): no Arabic gloss on the card or in the language file'
+                         % (card['id'], unit))
+    return gloss
+
+
+def build_manifest(unit):
+    """The manifest for a unit, without writing it."""
     low = unit.lower()
     words = arr(os.path.join(ROOT, 'src/data/%s.ts' % low))
+    lang = language_glosses(unit)
+    with_gloss = gloss_audio_shipped(unit)
     # A1 and A2 keep their dialogues in the shared core file rather than one file
     # per unit, so the dialogue block is optional: the word, gloss and sentence
     # clips are what a drill needs, and those come from the unit's own words.
@@ -68,8 +105,10 @@ def main():
         for speed in ('slow', 'natural'):
             man['word_clips'].append({'file': 'public/wordaudio/%s-%s.mp3' % (w['id'], speed),
                                       'text': w['en'], 'voice': 'Charon', 'speed': speed})
-        man['gloss_clips'].append({'file': 'public/wordaudio/%sG-%s-gloss.mp3' % (unit, n),
-                                   'text': w['ar'], 'voice': 'Orus'})
+        if with_gloss:
+            gloss = resolve_gloss(w, lang, unit)
+            man['gloss_clips'].append({'file': 'public/wordaudio/%sG-%s-gloss.mp3' % (unit, n),
+                                       'text': gloss, 'voice': 'Orus'})
         man['sentence_clips'].append({'file': 'public/wordaudio/%sS-%s-sentence.mp3' % (unit, n),
                                       'text': w['ex_en'], 'voice': 'Charon'})
     flagged = 0
@@ -82,6 +121,29 @@ def main():
                 flagged += 1
             lines.append(row)
         man['dialogues'].append({'id': d['id'], 'file': 'src/assets/listen/%s.mp3' % d['id'], 'lines': lines})
+    return man, flagged
+
+
+def main():
+    if len(sys.argv) < 2:
+        print(__doc__)
+        return 2
+    unit = sys.argv[1]
+    low = unit.lower()
+    existing = os.path.join(ROOT, 'audio', low, 'manifest.json')
+    if os.path.exists(existing):
+        try:
+            current = json.load(open(existing, encoding='utf-8'))
+        except Exception:
+            current = {}
+        # A Kokoro unit's manifest is written by its generator, with the clip
+        # text and the voice that actually recorded it. Rewriting it from this
+        # script would replace that with the old engine's names.
+        if current.get('engine') == 'kokoro':
+            print('%s: audio/%s/manifest.json belongs to the Kokoro generator; left alone'
+                  % (unit, low))
+            return 0
+    man, flagged = build_manifest(unit)
     outdir = os.path.join(ROOT, 'audio', low)
     os.makedirs(outdir, exist_ok=True)
     json.dump(man, open(os.path.join(outdir, 'manifest.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
