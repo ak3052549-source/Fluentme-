@@ -1582,6 +1582,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
         { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
     ],
+    D171: [
+        { q: "In Listening 1, what does Mariam say about the straight bowls?", options: ["She keeps them on the table.", "They are in the cupboard.", "She sold them at the market.", "The society took them."], answer: 1, why: "\"The straight ones are in the cupboard. These are the ones I keep.\"" },
+        { q: "In Listening 1, why did Mariam choose pottery?", options: ["Because she sits all week and wants her hands to decide.", "Because the gym was too expensive.", "Because the society needed members.", "Because it is the most relaxing hour of her week."], answer: 0, why: "\"I sit all week. Pottery is the only hour when my hands decide.\"" },
+        { q: "In Listening 1, what does the forty cover?", options: ["The kiln and the room.", "Twelve bowls a month.", "The clay and the argument.", "The outing to the quarry."], answer: 2, why: "\"Forty, and it includes the clay and the argument.\"" },
+    ],
+    D172: [
+        { q: "In Listening 2, where are the chessboards during the week?", options: ["On the tables.", "In a cupboard.", "At Tarek's house.", "In the orchestra's hall."], answer: 1, why: "\"The orchestra rehearses here on Wednesdays, so the boards live in that cupboard.\"" },
+        { q: "In Listening 2, what does Tarek say the first evening costs?", options: ["Thirty.", "Nothing.", "Forty.", "A year's fee."], answer: 1, why: "\"Thirty a year, and the first evening is free.\"" },
+        { q: "In Listening 2, what does Tarek say he does at the club?", options: ["He plays in the league every week.", "He is one of the two people who do the work.", "He runs the orchestra.", "He keeps the table."], answer: 1, why: "\"Two people do the work and four people have opinions. I am the two people.\"" },
+    ],
+    D173: [
+        { q: "In Listening 3, what does Hana refuse to allow on Saturday?", options: ["The market.", "An alarm.", "The bread.", "The coast."], answer: 1, why: "\"In that order, and no alarm.\"" },
+        { q: "In Listening 3, what does Hana call browsing the market?", options: ["A plan with a list.", "Walking with money.", "The best part of the day.", "A way to avoid the barbecue."], answer: 1, why: "\"That is not a plan, that is walking with money.\"" },
+        { q: "In Listening 3, what happened the last time Mariam asked Hana to bring something?", options: ["Hana bought bread for eleven people.", "Hana baked bread and nobody believed it was hers.", "Hana forgot the bread.", "Hana brought eleven loaves."], answer: 1, why: "\"I brought it, and I showed off by baking it, and nobody believed it was mine.\"" },
+    ],
     D168: [
         { q: "In Listening 1, why is the connection lost?", options: ["The nine o'clock leaves from a platform that is closed.", "The train is on time and the connection is late.", "The conductor took the wrong ticket.", "The coach leaves from the front."], answer: 0, why: "\"The nine o'clock departs from four, and four is closed.\"" },
         { q: "What is Rami's alternative?", options: ["A coach from the front that leaves in ten minutes.", "The eleven o'clock train.", "A taxi to the coast.", "A night in a hotel."], answer: 0, why: "\"Alternatively you can take the coach from the front.\"" },
@@ -1748,6 +1763,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D166: { a: 'نادية', b: 'المدير' },
     D167: { a: 'نادية', b: 'الموظّف' },
     D168: { a: 'رامي', b: 'المحصّل' },
+    D171: { a: 'هناء', b: 'مريم' },
+    D172: { a: 'هناء', b: 'طارق' },
+    D173: { a: 'رامي', b: 'هناء' },
     D169: { a: 'رامي', b: 'سلمى' },
     D170: { a: 'رامي', b: 'الموظّفة' },
     D123: { a: 'سلمى', b: 'يوسف' },

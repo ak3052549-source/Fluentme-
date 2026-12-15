@@ -35304,6 +35304,983 @@ var B2U25_AR = {
 	"B2U25-34": "ينتهي به الأمر",
 	"B2U25-35": "يتجاوز الوقت المحدّد"
 };
+// src/data/b2u26.ts
+var B2U26 = [
+	{
+		"id": "B2U26-1",
+		"unit": "B2U26",
+		"en": "hobby",
+		"pos": "اسم",
+		"sense": "the thing you do for pleasure, not for work",
+		"ex_en": "His hobby takes two evenings a week and most of his money",
+		"ex_ar": "هوايته تأخذ مساءين في الأسبوع ومعظم نقوده.",
+		"section": "B2U26S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-2",
+		"unit": "B2U26",
+		"en": "leisure",
+		"pos": "اسم",
+		"sense": "the time when you are not working",
+		"ex_en": "He spends his leisure in the garden and his money on seeds",
+		"ex_ar": "يقضي وقت فراغه في الحديقة وينفق نقوده على البذور.",
+		"section": "B2U26S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-3",
+		"unit": "B2U26",
+		"en": "recreation",
+		"pos": "اسم",
+		"sense": "the activity that rests you, rather than the time",
+		"ex_en": "Recreation here means a long walk, not a screen",
+		"ex_ar": "الترفيه هنا يعني مشيًا طويلًا، لا شاشة.",
+		"section": "B2U26S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-4",
+		"unit": "B2U26",
+		"en": "collector",
+		"pos": "اسم",
+		"sense": "the person who keeps a set of one thing",
+		"ex_en": "A collector knows the price of everything in the box and the story of every piece",
+		"ex_ar": "الجامع يعرف سعر كل ما في الصندوق وحكاية كل قطعة.",
+		"section": "B2U26S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-5",
+		"unit": "B2U26",
+		"en": "enthusiast",
+		"pos": "اسم",
+		"sense": "someone who loves a subject and knows too much about it",
+		"ex_en": "An enthusiast will explain the difference between two kinds of clay before you ask",
+		"ex_ar": "المتحمّس يشرح الفرق بين نوعين من الطين قبل أن تسأله.",
+		"section": "B2U26S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-6",
+		"unit": "B2U26",
+		"en": "dedication",
+		"pos": "اسم",
+		"sense": "the time and effort you keep giving",
+		"ex_en": "Pottery asks for dedication: the wheel does not care how you feel",
+		"ex_ar": "الفخّار يطلب تفانيًا: الدولاب لا يبالي بما تشعر.",
+		"section": "B2U26S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-7",
+		"unit": "B2U26",
+		"en": "pursue",
+		"pos": "فعل",
+		"sense": "to keep doing an interest over years",
+		"ex_en": "She pursued photography for ten years before anyone paid for a picture",
+		"ex_ar": "تابعت التصوير عشر سنوات قبل أن يدفع أحد ثمن صورة.",
+		"section": "B2U26S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-8",
+		"unit": "B2U26",
+		"en": "gardening",
+		"pos": "اسم",
+		"sense": "growing plants as a hobby",
+		"ex_en": "Gardening is cheap until you see the price of a good spade",
+		"ex_ar": "البستنة رخيصة حتى ترى سعر مجرفة جيّدة.",
+		"section": "B2U26S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-9",
+		"unit": "B2U26",
+		"en": "pottery",
+		"pos": "اسم",
+		"sense": "making bowls and cups out of clay",
+		"ex_en": "Pottery leaves clay under your nails for two days",
+		"ex_ar": "الفخّار يترك الطين تحت أظافرك يومين.",
+		"section": "B2U26S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-10",
+		"unit": "B2U26",
+		"en": "handicraft",
+		"pos": "اسم",
+		"sense": "things made by hand, as a set of skills",
+		"ex_en": "The handicraft market opens on Friday and closes when the last table is empty",
+		"ex_ar": "سوق الصناعة اليدوية يفتح الجمعة ويغلق حين تفرغ آخر طاولة.",
+		"section": "B2U26S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-11",
+		"unit": "B2U26",
+		"en": "photography",
+		"pos": "اسم",
+		"sense": "taking pictures as a hobby",
+		"ex_en": "Photography is the only hobby where the equipment costs more than the trip",
+		"ex_ar": "التصوير الهواية الوحيدة التي يكلّف فيها الجهاز أكثر من الرحلة.",
+		"section": "B2U26S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-12",
+		"unit": "B2U26",
+		"en": "chess",
+		"pos": "اسم",
+		"sense": "the board game of two armies",
+		"ex_en": "Chess at the club is quiet for an hour and loud for ten minutes",
+		"ex_ar": "الشطرنج في النادي صامت ساعة وصاخب عشر دقائق.",
+		"section": "B2U26S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-13",
+		"unit": "B2U26",
+		"en": "hiking",
+		"pos": "اسم",
+		"sense": "walking a long way for pleasure",
+		"ex_en": "Hiking is walking until the view is worth the walk",
+		"ex_ar": "المشي الجبلي أن تمشي حتى يصبح المنظر مستحقًا للمشية.",
+		"section": "B2U26S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-14",
+		"unit": "B2U26",
+		"en": "craft",
+		"pos": "اسم",
+		"sense": "the skill of making something by hand",
+		"ex_en": "The craft is in the join, not in the paint",
+		"ex_ar": "الحرفة في الوصلة، لا في الطلاء.",
+		"section": "B2U26S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-15",
+		"unit": "B2U26",
+		"en": "society",
+		"pos": "اسم",
+		"sense": "an organised group with one shared interest",
+		"ex_en": "The society meets on Tuesdays and argues about the same three photographs",
+		"ex_ar": "الجمعية تجتمع الثلاثاء وتتجادل في الصور الثلاث نفسها.",
+		"section": "B2U26S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-16",
+		"unit": "B2U26",
+		"en": "committee",
+		"pos": "اسم",
+		"sense": "the small group that runs it",
+		"ex_en": "The committee voted to raise the fee and cut the number of meetings",
+		"ex_ar": "صوّتت اللجنة على رفع الرسم وتقليل عدد الاجتماعات.",
+		"section": "B2U26S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-17",
+		"unit": "B2U26",
+		"en": "choir",
+		"pos": "اسم",
+		"sense": "the group that sings together",
+		"ex_en": "The choir needs tenors more than it needs a new piano",
+		"ex_ar": "الجوقة تحتاج الأصوات الرجالية أكثر من حاجتها إلى بيانو جديد.",
+		"section": "B2U26S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-18",
+		"unit": "B2U26",
+		"en": "orchestra",
+		"pos": "اسم",
+		"sense": "the large group with strings and brass",
+		"ex_en": "The orchestra rehearses in the hall the chess club used to have",
+		"ex_ar": "الأوركسترا تتدرّب في القاعة التي كانت للشطرنج.",
+		"section": "B2U26S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-19",
+		"unit": "B2U26",
+		"en": "tournament",
+		"pos": "اسم",
+		"sense": "a competition of several rounds",
+		"ex_en": "The tournament takes one weekend and eleven months of practice",
+		"ex_ar": "الدورة تأخذ عطلة أسبوع وأحد عشر شهرًا من التدريب.",
+		"section": "B2U26S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-20",
+		"unit": "B2U26",
+		"en": "league",
+		"pos": "اسم",
+		"sense": "the season of matches between clubs",
+		"ex_en": "Our league has six clubs and one table that is always wrong",
+		"ex_ar": "دورينا فيه ستة أندية وجدول واحد دائمًا خاطئ.",
+		"section": "B2U26S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-21",
+		"unit": "B2U26",
+		"en": "participation",
+		"pos": "اسم",
+		"sense": "taking part, counted rather than won",
+		"ex_en": "Participation is the number the club reports, and the number it needs",
+		"ex_ar": "المشاركة هي الرقم الذي يعلنه النادي، والرقم الذي يحتاجه.",
+		"section": "B2U26S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-22",
+		"unit": "B2U26",
+		"en": "rather",
+		"pos": "ظرف",
+		"sense": "the word that puts one choice above another",
+		"ex_en": "I would rather stay in than stand in a queue for a table",
+		"ex_ar": "بالأحرى أن أبقى في البيت على أن أقف في طابور من أجل طاولة.",
+		"section": "B2U26S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-23",
+		"unit": "B2U26",
+		"en": "preference",
+		"pos": "اسم",
+		"sense": "the choice you make when both are possible",
+		"ex_en": "Her preference is a quiet club, and the quiet club closed last year",
+		"ex_ar": "تفضيلها نادٍ هادئ، والنادي الهادئ أُغلق العام الماضي.",
+		"section": "B2U26S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-24",
+		"unit": "B2U26",
+		"en": "fondness",
+		"pos": "اسم",
+		"sense": "a soft liking for something",
+		"ex_en": "He has a fondness for old cameras that nobody else can repair",
+		"ex_ar": "لديه ولع بكاميرات قديمة لا يصلحها أحد غيره.",
+		"section": "B2U26S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-25",
+		"unit": "B2U26",
+		"en": "sociable",
+		"pos": "صفة",
+		"sense": "happy in company, and good at it",
+		"ex_en": "The club is sociable on Friday and silent on Monday",
+		"ex_ar": "النادي اجتماعي الجمعة وصامت الاثنين.",
+		"section": "B2U26S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-26",
+		"unit": "B2U26",
+		"en": "talkative",
+		"pos": "صفة",
+		"sense": "talking more than the moment needs",
+		"ex_en": "He is talkative in the car and silent on the walk",
+		"ex_ar": "كثير الكلام في السيارة وصامت في المشية.",
+		"section": "B2U26S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-27",
+		"unit": "B2U26",
+		"en": "exhausting",
+		"pos": "صفة",
+		"sense": "taking more out of you than it gives",
+		"ex_en": "A whole day of pottery is exhausting in a way a screen is not",
+		"ex_ar": "يوم كامل من الفخّار مُنهِك بطريقة لا تكونها الشاشة.",
+		"section": "B2U26S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-28",
+		"unit": "B2U26",
+		"en": "outing",
+		"pos": "اسم",
+		"sense": "a short trip with a purpose, usually for a group",
+		"ex_en": "The club outing is on Saturday, and it starts at seven, which is the problem",
+		"ex_ar": "نزهة النادي السبت، وتبدأ السابعة، وهذه هي المشكلة.",
+		"section": "B2U26S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-29",
+		"unit": "B2U26",
+		"en": "excursion",
+		"pos": "اسم",
+		"sense": "a longer organised trip",
+		"ex_en": "The excursion costs forty and includes a guide who knows the birds",
+		"ex_ar": "الرحلة المنظّمة تكلّف أربعين وتشمل مرشدًا يعرف الطيور.",
+		"section": "B2U26S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-30",
+		"unit": "B2U26",
+		"en": "barbecue",
+		"pos": "اسم",
+		"sense": "cooking and eating outside over fire",
+		"ex_en": "The barbecue is at Mariam's, and everyone brings what they would rather not share",
+		"ex_ar": "الشواء عند مريم، وكل واحد يحضر ما يفضّل ألا يشاركه.",
+		"section": "B2U26S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-31",
+		"unit": "B2U26",
+		"en": "relax",
+		"pos": "فعل",
+		"sense": "to stop working in your head as well as your hands",
+		"ex_en": "He cannot relax until the last plate is dry",
+		"ex_ar": "لا يسترخي حتى تجفّ آخر طبق.",
+		"section": "B2U26S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-32",
+		"unit": "B2U26",
+		"en": "browse",
+		"pos": "فعل",
+		"sense": "to look without planning to buy",
+		"ex_en": "We browsed the market for an hour and bought two lemons",
+		"ex_ar": "تصفّحنا السوق ساعة واشترينا ليمونتين.",
+		"section": "B2U26S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-33",
+		"unit": "B2U26",
+		"en": "take up",
+		"pos": "فعل مركب",
+		"sense": "to start a hobby",
+		"ex_en": "He took up rowing at forty and stopped at forty-one",
+		"ex_ar": "بدأ التجديف في الأربعين وتوقّف في الحادية والأربعين.",
+		"section": "B2U26S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-34",
+		"unit": "B2U26",
+		"en": "show off",
+		"pos": "فعل مركب",
+		"sense": "to display a skill to get attention",
+		"ex_en": "She showed off her chess opening and lost in twelve moves",
+		"ex_ar": "تفاخرت بافتتاحيتها في الشطرنج وخسرت في اثنتي عشرة نقلة.",
+		"section": "B2U26S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U26-35",
+		"unit": "B2U26",
+		"en": "sleep in",
+		"pos": "فعل مركب",
+		"sense": "to stay in bed later than usual",
+		"ex_en": "On Saturday he sleeps in until the club calls him",
+		"ex_ar": "يوم السبت ينام حتى يتصل به النادي.",
+		"section": "B2U26S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U26_PATTERNS = [{
+	"id": "B2U26-P1",
+	"unit": "B2U26",
+	"frame": "wake up",
+	"title_ar": "يستيقظ",
+	"en": "He wakes up at six, and on Saturday he wakes up at six anyway.",
+	"ar": "يستيقظ السادسة، ويوم السبت يستيقظ السادسة على أي حال.",
+	"when_ar": "نستخدم wake up للاستيقاظ من النوم، ولإيقاظ شخص آخر. وإذا كان المفعول ضميرًا جاء بين الفعل والحرف: woke me up، لا woke up me.",
+	"examples": [
+		{
+			"en": "He wakes up at six, and on Saturday he wakes up at six anyway.",
+			"ok": true
+		},
+		{
+			"en": "The noise woke me up at four.",
+			"ok": true
+		},
+		{
+			"en": "I woke up late and missed the bus.",
+			"ok": true
+		},
+		{
+			"en": "The noise woke up me at four.",
+			"ok": false,
+			"why_ar": "الضمير المفعول يأتي بين الفعل والحرف: woke me up"
+		},
+		{
+			"en": "I woke up myself at six.",
+			"ok": false,
+			"why_ar": "wake up هنا لا تأخذ ضميرًا عائدًا: I woke up at six"
+		}
+	]
+}];
+var B2U26_UNIT = {
+	"id": "B2U26",
+	"level": "B2",
+	"title_ar": "هوايات في عطلة الأسبوع",
+	"title_en": "Talk about weekend preferences",
+	"goal_ar": "تتحدث عن هواياتك في عطلة الأسبوع: ما تفعله للمتعة، وما يكلّفك، وأيّ أمرين جيّدين تفضّل.",
+	"vocab_ids": [
+		"B2U26-1",
+		"B2U26-2",
+		"B2U26-3",
+		"B2U26-4",
+		"B2U26-5",
+		"B2U26-6",
+		"B2U26-7",
+		"B2U26-8",
+		"B2U26-9",
+		"B2U26-10",
+		"B2U26-11",
+		"B2U26-12",
+		"B2U26-13",
+		"B2U26-14",
+		"B2U26-15",
+		"B2U26-16",
+		"B2U26-17",
+		"B2U26-18",
+		"B2U26-19",
+		"B2U26-20",
+		"B2U26-21",
+		"B2U26-22",
+		"B2U26-23",
+		"B2U26-24",
+		"B2U26-25",
+		"B2U26-26",
+		"B2U26-27",
+		"B2U26-28",
+		"B2U26-29",
+		"B2U26-30",
+		"B2U26-31",
+		"B2U26-32",
+		"B2U26-33",
+		"B2U26-34",
+		"B2U26-35"
+	],
+	"sections": [
+		{
+			"id": "B2U26S1",
+			"title_ar": "هواية",
+			"vocab_ids": [
+				"B2U26-1",
+				"B2U26-2",
+				"B2U26-3",
+				"B2U26-4",
+				"B2U26-5",
+				"B2U26-6",
+				"B2U26-7"
+			]
+		},
+		{
+			"id": "B2U26S2",
+			"title_ar": "أنواع",
+			"vocab_ids": [
+				"B2U26-8",
+				"B2U26-9",
+				"B2U26-10",
+				"B2U26-11",
+				"B2U26-12",
+				"B2U26-13",
+				"B2U26-14"
+			]
+		},
+		{
+			"id": "B2U26S3",
+			"title_ar": "النادي",
+			"vocab_ids": [
+				"B2U26-15",
+				"B2U26-16",
+				"B2U26-17",
+				"B2U26-18",
+				"B2U26-19",
+				"B2U26-20",
+				"B2U26-21"
+			]
+		},
+		{
+			"id": "B2U26S4",
+			"title_ar": "التفضيل",
+			"vocab_ids": [
+				"B2U26-22",
+				"B2U26-23",
+				"B2U26-24",
+				"B2U26-25",
+				"B2U26-26",
+				"B2U26-27"
+			]
+		},
+		{
+			"id": "B2U26S5",
+			"title_ar": "نهاية الأسبوع",
+			"vocab_ids": [
+				"B2U26-28",
+				"B2U26-29",
+				"B2U26-30",
+				"B2U26-31",
+				"B2U26-32",
+				"B2U26-33",
+				"B2U26-34",
+				"B2U26-35"
+			]
+		}
+	]
+};
+// src/data/b2u26grammar.ts
+var B2U26_GRAMMAR = [{
+	"id": "B2G26",
+	"unit": "B2U26",
+	"level": "B2",
+	"order": 123,
+	"guide_before_practice": true,
+	"title_ar": "would rather + المصدر",
+	"title_en": "would rather + bare infinitive",
+	"rule_ar": "نستخدم would rather + المصدر بدون to للتعبير عن تفضيل بين أمرين، ونصل بين الاختيارين بـ than + المصدر بدون to. والنفي would rather not + المصدر. وإذا أردنا تفضيلًا لشخص آخر: would rather + الفاعل + الماضي البسيط.",
+	"forms": [
+		{
+			"label": "تفضيل بين أمرين",
+			"example": "I would rather take up pottery than join a gym."
+		},
+		{
+			"label": "النفي",
+			"example": "She would rather not spend the whole Saturday in a queue."
+		},
+		{
+			"label": "تفضيل لشخص آخر",
+			"example": "I would rather you came on the excursion with us."
+		}
+	],
+	"examples": [
+		"I would rather take up pottery than join a gym.",
+		"She would rather not spend the whole Saturday in a queue.",
+		"I would rather you came on the excursion with us."
+	],
+	"example": "I would rather take up pottery than join a gym. / She would rather not spend the whole Saturday in a queue. / I would rather you came on the excursion with us.",
+	"common_mistake_ar": "الخطأ|\nI would rather to stay in than to go out.\nالصواب|\nI would rather stay in than go out.\n",
+	"words_used": [
+		"B2U26-9",
+		"B2U26-22",
+		"B2U26-29",
+		"B2U26-33"
+	],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence puts one activity above another?",
+		"options": [
+			"I would rather cycle than drive.",
+			"I would rather to cycle than drive.",
+			"I would rather cycling than driving.",
+			"I prefer rather cycle than drive."
+		],
+		"answer": 0,
+		"why": "would rather takes the bare infinitive, and than takes the bare infinitive too."
+	}, {
+		"kind": "choice",
+		"q": "\"I would rather you brought the bread.\" What does this mean?",
+		"options": [
+			"I would prefer it if you brought the bread.",
+			"You brought the bread, and I did not.",
+			"I brought the bread instead of you.",
+			"You would rather bring the bread than I would."
+		],
+		"answer": 0,
+		"why": "would rather + subject + past expresses a preference about someone else."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u26dialogues.ts
+var B2U26_DIALOGUES = [
+	{
+		"id": "D171",
+		"title_ar": "الهواية",
+		"title_en": "The hobby",
+		"scene_ar": "الجمعة، مطبخ، وكوب شاي بجانب طين لم يجفّ بعد.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "So this is the pottery everyone is talking about.",
+				"ar": "إذن هذا هو الفخّار الذي يتحدث عنه الجميع."
+			},
+			{
+				"who": "B",
+				"en": "This is one bowl, and it is the fourth one this month.",
+				"ar": "هذا طبق واحد، وهو الرابع هذا الشهر."
+			},
+			{
+				"who": "A",
+				"en": "Four bowls, and not one of them is straight.",
+				"ar": "أربعة أطباق، ولا واحد منها مستقيم."
+			},
+			{
+				"who": "B",
+				"en": "The straight ones are in the cupboard. These are the ones I keep.",
+				"ar": "المستقيمات في الخزانة. هذه هي التي أحتفظ بها."
+			},
+			{
+				"who": "A",
+				"en": "Why pottery? You could have taken up something with a chair.",
+				"ar": "لماذا الفخّار؟ كان يمكنك أن تبدأ شيئًا فيه كرسي."
+			},
+			{
+				"who": "B",
+				"en": "Because I sit all week. Pottery is the only hour when my hands decide.",
+				"ar": "لأنني أجلس الأسبوع كله. الفخّار الساعة الوحيدة التي تقرّر فيها يداي."
+			},
+			{
+				"who": "A",
+				"en": "And the clay under your nails?",
+				"ar": "والطين تحت أظافرك؟"
+			},
+			{
+				"who": "B",
+				"en": "That is the proof I was there.",
+				"ar": "هذا دليل أنني كنت هناك."
+			},
+			{
+				"who": "A",
+				"en": "I would rather do something that ends when it ends.",
+				"ar": "أنا أفضل شيئًا ينتهي حين ينتهي."
+			},
+			{
+				"who": "B",
+				"en": "Nothing ends. The bowl dries, then it goes in the fire, then it cracks.",
+				"ar": "لا شيء ينتهي. الطبق يجفّ، ثم يدخل النار، ثم يتشقّق."
+			},
+			{
+				"who": "A",
+				"en": "So it is not relaxing.",
+				"ar": "إذن هو ليس استرخاءً."
+			},
+			{
+				"who": "B",
+				"en": "It is exhausting in a good way. There is a difference.",
+				"ar": "إنه مُنهِك بطريقة جيّدة. هناك فرق."
+			},
+			{
+				"who": "A",
+				"en": "My kind of exhausting is a long walk with no phone.",
+				"ar": "نوعي من الإنهاء مشية طويلة بلا هاتف."
+			},
+			{
+				"who": "B",
+				"en": "Then come on Saturday. The society is doing an outing to the quarry.",
+				"ar": "إذن تعالي السبت. الجمعية تقوم بنزهة إلى المحجر."
+			},
+			{
+				"who": "A",
+				"en": "The society?",
+				"ar": "الجمعية؟"
+			},
+			{
+				"who": "B",
+				"en": "The pottery society. Twelve people, one kiln, and a committee that argues about the kiln.",
+				"ar": "جمعية الفخّار. اثنا عشر شخصًا، وفرن واحد، ولجنة تتجادل في الفرن."
+			},
+			{
+				"who": "A",
+				"en": "I would rather not join a committee.",
+				"ar": "أنا أفضل ألا أنضم إلى لجنة."
+			},
+			{
+				"who": "B",
+				"en": "You do not join the committee. You join, and then you avoid it for a year.",
+				"ar": "أنت لا تنضم إلى اللجنة. تنضم إلى الجمعية، ثم تتجنّب اللجنة سنة."
+			},
+			{
+				"who": "A",
+				"en": "And the fee?",
+				"ar": "والرسم؟"
+			},
+			{
+				"who": "B",
+				"en": "Forty, and it includes the clay and the argument.",
+				"ar": "أربعون، ويشمل الطين والجدال."
+			}
+		]
+	},
+	{
+		"id": "D172",
+		"title_ar": "النادي",
+		"title_en": "The club",
+		"scene_ar": "السبت، قاعة النادي، ورقعة شطرنج ينقصها قطعة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Is this the chess club, or the room the chess club used to have?",
+				"ar": "هذا نادي الشطرنج، أم القاعة التي كان فيها نادي الشطرنج؟"
+			},
+			{
+				"who": "B",
+				"en": "Both. The orchestra rehearses here on Wednesdays, so the boards live in that cupboard.",
+				"ar": "كلاهما. الأوركسترا تتدرّب هنا الأربعاء، فالرقاع تعيش في تلك الخزانة."
+			},
+			{
+				"who": "A",
+				"en": "And on Saturday?",
+				"ar": "والسبت؟"
+			},
+			{
+				"who": "B",
+				"en": "On Saturday we play, and the orchestra plays somewhere else.",
+				"ar": "السبت نلعب، والأوركسترا تعزف في مكان آخر."
+			},
+			{
+				"who": "A",
+				"en": "I have not played since school.",
+				"ar": "لم ألعب منذ المدرسة."
+			},
+			{
+				"who": "B",
+				"en": "Everyone says that. Then they beat me in twenty moves.",
+				"ar": "الجميع يقول ذلك. ثم يهزمونني في عشرين نقلة."
+			},
+			{
+				"who": "A",
+				"en": "I would rather watch first.",
+				"ar": "أفضل أن أشاهد أولًا."
+			},
+			{
+				"who": "B",
+				"en": "Watching is participation. The club counts it.",
+				"ar": "المشاهدة مشاركة. النادي يحتسبها."
+			},
+			{
+				"who": "A",
+				"en": "Does the club count anything else?",
+				"ar": "وهل يحتسب النادي شيئًا آخر؟"
+			},
+			{
+				"who": "B",
+				"en": "The league. Six clubs, one table, and a tournament in March.",
+				"ar": "الدوري. ستة أندية، وجدول واحد، ودورة في مارس."
+			},
+			{
+				"who": "A",
+				"en": "A tournament sounds serious.",
+				"ar": "الدورة تبدو أمرًا جديًّا."
+			},
+			{
+				"who": "B",
+				"en": "It is a weekend and eleven months of practice. Mostly the practice.",
+				"ar": "هي عطلة أسبوع وأحد عشر شهرًا من التدريب. التدريب في الأغلب."
+			},
+			{
+				"who": "A",
+				"en": "And the committee?",
+				"ar": "واللجنة؟"
+			},
+			{
+				"who": "B",
+				"en": "Two people do the work and four people have opinions. I am the two people.",
+				"ar": "شخصان يقومان بالعمل وأربعة لديهم آراء. أنا الشخصان."
+			},
+			{
+				"who": "A",
+				"en": "What does membership cost?",
+				"ar": "كم يكلّف الانتساب؟"
+			},
+			{
+				"who": "B",
+				"en": "Thirty a year, and the first evening is free.",
+				"ar": "ثلاثون في السنة، والمساء الأول مجاني."
+			},
+			{
+				"who": "A",
+				"en": "What if I am terrible?",
+				"ar": "وإن كنت سيئة؟"
+			},
+			{
+				"who": "B",
+				"en": "Then you will be terrible in company, which is sociable, and cheaper than a gym.",
+				"ar": "إذن تكونين سيئة في صحبة، وهذا اجتماعي، وأرخص من صالة رياضة."
+			},
+			{
+				"who": "A",
+				"en": "That is a strange argument.",
+				"ar": "هذه حجة غريبة."
+			},
+			{
+				"who": "B",
+				"en": "It is the argument that works. Bring a friend, and I will show off my opening.",
+				"ar": "إنها الحجة التي تنجح. أحضري صديقة، وسأتفاخر بافتتاحيتي."
+			},
+			{
+				"who": "A",
+				"en": "Please do not show off. I would rather lose to an honest game.",
+				"ar": "لا تتفاخر، من فضلك. أفضل أن أخسر في لعبة نزيهة."
+			}
+		]
+	},
+	{
+		"id": "D173",
+		"title_ar": "نهاية الأسبوع",
+		"title_en": "The weekend",
+		"scene_ar": "الخميس مساءً، هاتف، وثلاث خطط تتزاحم في يومين.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Saturday. What are we doing?",
+				"ar": "السبت. ماذا نفعل؟"
+			},
+			{
+				"who": "B",
+				"en": "Nothing. That is the plan, and I would rather keep it.",
+				"ar": "لا شيء. هذه هي الخطة، وأفضل أن تبقى كذلك."
+			},
+			{
+				"who": "A",
+				"en": "You say that every Thursday, and every Saturday you are in the car by nine.",
+				"ar": "تقولين ذلك كل خميس، وكل سبت أنت في السيارة قبل التاسعة."
+			},
+			{
+				"who": "B",
+				"en": "Not this Saturday. This Saturday I sleep in.",
+				"ar": "ليس هذا السبت. هذا السبت أنام متأخرة."
+			},
+			{
+				"who": "A",
+				"en": "Until when?",
+				"ar": "إلى متى؟"
+			},
+			{
+				"who": "B",
+				"en": "Until the phone rings, and then I let it ring.",
+				"ar": "إلى أن يرنّ الهاتف، وحينها أتركه يرنّ."
+			},
+			{
+				"who": "A",
+				"en": "The club has an excursion to the coast.",
+				"ar": "النادي لديه رحلة منظّمة إلى الساحل."
+			},
+			{
+				"who": "B",
+				"en": "The club has an excursion every month. The coast will be there next month.",
+				"ar": "النادي لديه رحلة كل شهر. الساحل سيكون هناك الشهر القادم."
+			},
+			{
+				"who": "A",
+				"en": "There is also the barbecue at Mariam's.",
+				"ar": "وهناك أيضًا الشواء عند مريم."
+			},
+			{
+				"who": "B",
+				"en": "The barbecue is at four, which is not morning, so that one survives.",
+				"ar": "الشواء الرابعة، وهذا ليس صباحًا، فهذه الخطة تنجو."
+			},
+			{
+				"who": "A",
+				"en": "And the market before it?",
+				"ar": "والسوق قبل ذلك؟"
+			},
+			{
+				"who": "B",
+				"en": "We could browse the market. That is not a plan, that is walking with money.",
+				"ar": "يمكننا أن نتصفّح السوق. هذه ليست خطة، هذا مشي بالمال."
+			},
+			{
+				"who": "A",
+				"en": "You would rather walk with money than sit at home.",
+				"ar": "أنت تفضلين المشي بالمال على الجلوس في البيت."
+			},
+			{
+				"who": "B",
+				"en": "I would rather do both, and I would rather not choose before nine.",
+				"ar": "أفضل أن أفعل الاثنين، وأفضل ألا أختار قبل التاسعة."
+			},
+			{
+				"who": "A",
+				"en": "So: sleep in, market, barbecue.",
+				"ar": "إذن: النوم متأخرًا، والسوق، والشواء."
+			},
+			{
+				"who": "B",
+				"en": "In that order, and no alarm.",
+				"ar": "بهذا الترتيب، وبلا منبّه."
+			},
+			{
+				"who": "A",
+				"en": "Mariam will ask you to bring something.",
+				"ar": "مريم ستطلب منك أن تحضري شيئًا."
+			},
+			{
+				"who": "B",
+				"en": "She always asks. Last time it was bread for eleven people.",
+				"ar": "تسأل دائمًا. آخر مرة كان خبزًا لأحد عشر شخصًا."
+			},
+			{
+				"who": "A",
+				"en": "And you brought it.",
+				"ar": "وقد أحضرتِه."
+			},
+			{
+				"who": "B",
+				"en": "I brought it, and I showed off by baking it, and nobody believed it was mine.",
+				"ar": "أحضرته، وتفاخرت بخبزه، ولم يصدّق أحد أنه من صنعي."
+			},
+			{
+				"who": "A",
+				"en": "This time bring the bread and say nothing.",
+				"ar": "هذه المرة أحضري الخبز ولا تقولي شيئًا."
+			},
+			{
+				"who": "B",
+				"en": "I would rather say nothing and be asked twice.",
+				"ar": "أفضل ألا أقول شيئًا وأن يُسأل مرتين."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u26.ts
+var B2U26_AR = {
+	"B2U26-1": "هواية",
+	"B2U26-2": "وقت الفراغ",
+	"B2U26-3": "ترفيه",
+	"B2U26-4": "جامع",
+	"B2U26-5": "متحمّس",
+	"B2U26-6": "تفانٍ",
+	"B2U26-7": "يتابع ويمارس",
+	"B2U26-8": "البستنة",
+	"B2U26-9": "الفخّار",
+	"B2U26-10": "صناعة يدوية",
+	"B2U26-11": "التصوير",
+	"B2U26-12": "الشطرنج",
+	"B2U26-13": "المشي الجبلي",
+	"B2U26-14": "حرفة يدوية",
+	"B2U26-15": "جمعية",
+	"B2U26-16": "لجنة",
+	"B2U26-17": "جوقة",
+	"B2U26-18": "أوركسترا",
+	"B2U26-19": "دورة",
+	"B2U26-20": "دوري",
+	"B2U26-21": "مشاركة",
+	"B2U26-22": "بالأحرى",
+	"B2U26-23": "تفضيل",
+	"B2U26-24": "ولع",
+	"B2U26-25": "اجتماعي",
+	"B2U26-26": "كثير الكلام",
+	"B2U26-27": "مُنهِك",
+	"B2U26-28": "نزهة",
+	"B2U26-29": "رحلة منظّمة",
+	"B2U26-30": "شواء",
+	"B2U26-31": "يسترخي",
+	"B2U26-32": "يتصفّح",
+	"B2U26-33": "يبدأ في ممارسة",
+	"B2U26-34": "يتفاخر",
+	"B2U26-35": "ينام متأخرًا"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -63021,7 +63998,8 @@ var UNITS = [
 	B2U22,
 	B2U23,
 	B2U24,
-	B2U25
+	B2U25,
+	B2U26
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -63062,7 +64040,8 @@ var AR_FILES = {
 	B2U22: B2U22_AR,
 	B2U23: B2U23_AR,
 	B2U24: B2U24_AR,
-	B2U25: B2U25_AR
+	B2U25: B2U25_AR,
+	B2U26: B2U26_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -63114,7 +64093,8 @@ var D = {
 		B2U22_UNIT,
 		B2U23_UNIT,
 		B2U24_UNIT,
-		B2U25_UNIT
+		B2U25_UNIT,
+		B2U26_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -63159,7 +64139,8 @@ var D = {
 		...B2U22_GRAMMAR,
 		...B2U23_GRAMMAR,
 		...B2U24_GRAMMAR,
-		...B2U25_GRAMMAR
+		...B2U25_GRAMMAR,
+		...B2U26_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -63204,7 +64185,8 @@ var D = {
 		...B2U22_DIALOGUES,
 		...B2U23_DIALOGUES,
 		...B2U24_DIALOGUES,
-		...B2U25_DIALOGUES
+		...B2U25_DIALOGUES,
+		...B2U26_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -63249,7 +64231,8 @@ var D = {
 		...B2U22_PATTERNS,
 		...B2U23_PATTERNS,
 		...B2U24_PATTERNS,
-		...B2U25_PATTERNS
+		...B2U25_PATTERNS,
+		...B2U26_PATTERNS
 	]
 };
 // src/ar.ts
@@ -69278,6 +70261,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\""
 		}
 	],
+	D171: [
+		{
+			q: "In Listening 1, what does Mariam say about the straight bowls?",
+			options: [
+				"She keeps them on the table.",
+				"They are in the cupboard.",
+				"She sold them at the market.",
+				"The society took them."
+			],
+			answer: 1,
+			why: "\"The straight ones are in the cupboard. These are the ones I keep.\""
+		},
+		{
+			q: "In Listening 1, why did Mariam choose pottery?",
+			options: [
+				"Because she sits all week and wants her hands to decide.",
+				"Because the gym was too expensive.",
+				"Because the society needed members.",
+				"Because it is the most relaxing hour of her week."
+			],
+			answer: 0,
+			why: "\"I sit all week. Pottery is the only hour when my hands decide.\""
+		},
+		{
+			q: "In Listening 1, what does the forty cover?",
+			options: [
+				"The kiln and the room.",
+				"Twelve bowls a month.",
+				"The clay and the argument.",
+				"The outing to the quarry."
+			],
+			answer: 2,
+			why: "\"Forty, and it includes the clay and the argument.\""
+		}
+	],
+	D172: [
+		{
+			q: "In Listening 2, where are the chessboards during the week?",
+			options: [
+				"On the tables.",
+				"In a cupboard.",
+				"At Tarek's house.",
+				"In the orchestra's hall."
+			],
+			answer: 1,
+			why: "\"The orchestra rehearses here on Wednesdays, so the boards live in that cupboard.\""
+		},
+		{
+			q: "In Listening 2, what does Tarek say the first evening costs?",
+			options: [
+				"Thirty.",
+				"Nothing.",
+				"Forty.",
+				"A year's fee."
+			],
+			answer: 1,
+			why: "\"Thirty a year, and the first evening is free.\""
+		},
+		{
+			q: "In Listening 2, what does Tarek say he does at the club?",
+			options: [
+				"He plays in the league every week.",
+				"He is one of the two people who do the work.",
+				"He runs the orchestra.",
+				"He keeps the table."
+			],
+			answer: 1,
+			why: "\"Two people do the work and four people have opinions. I am the two people.\""
+		}
+	],
+	D173: [
+		{
+			q: "In Listening 3, what does Hana refuse to allow on Saturday?",
+			options: [
+				"The market.",
+				"An alarm.",
+				"The bread.",
+				"The coast."
+			],
+			answer: 1,
+			why: "\"In that order, and no alarm.\""
+		},
+		{
+			q: "In Listening 3, what does Hana call browsing the market?",
+			options: [
+				"A plan with a list.",
+				"Walking with money.",
+				"The best part of the day.",
+				"A way to avoid the barbecue."
+			],
+			answer: 1,
+			why: "\"That is not a plan, that is walking with money.\""
+		},
+		{
+			q: "In Listening 3, what happened the last time Mariam asked Hana to bring something?",
+			options: [
+				"Hana bought bread for eleven people.",
+				"Hana baked bread and nobody believed it was hers.",
+				"Hana forgot the bread.",
+				"Hana brought eleven loaves."
+			],
+			answer: 1,
+			why: "\"I brought it, and I showed off by baking it, and nobody believed it was mine.\""
+		}
+	],
 	D168: [
 		{
 			q: "In Listening 1, why is the connection lost?",
@@ -69973,6 +71061,18 @@ var LISTEN_ROLES = {
 		a: "رامي",
 		b: "المحصّل"
 	},
+	D171: {
+		a: "هناء",
+		b: "مريم"
+	},
+	D172: {
+		a: "هناء",
+		b: "طارق"
+	},
+	D173: {
+		a: "رامي",
+		b: "هناء"
+	},
 	D169: {
 		a: "رامي",
 		b: "سلمى"
@@ -70155,6 +71255,9 @@ var DLG_AUDIO = {
 	D168: "/assets/D168-BVj2j4LE.mp3",
 	D169: "/assets/D169-D2NQB2bf.mp3",
 	D170: "/assets/D170-CNZsDnw6.mp3",
+	D171: "/assets/D171-KWyMznZN.mp3",
+	D172: "/assets/D172-C2rQQU2f.mp3",
+	D173: "/assets/D173-CW-QsvKT.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -74812,6 +75915,181 @@ var B2U25_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u26exam.ts
+var B2U26_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ keeps every ticket he has ever bought, in order.",
+		"options": [
+			"collector",
+			"excursion",
+			"committee",
+			"dedication"
+		],
+		"answer": 0,
+		"why": "A collector keeps a set of one thing, and the tickets are the set."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ is the time when you are not working, and it is shorter than it looks.",
+		"options": [
+			"handicraft",
+			"leisure",
+			"participation",
+			"choir"
+		],
+		"answer": 1,
+		"why": "Leisure is the time off, and the sentence is about the time, not the activity."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "She spent a year learning the ___ of joining two pieces of wood.",
+		"options": [
+			"league",
+			"outing",
+			"craft",
+			"fondness"
+		],
+		"answer": 2,
+		"why": "Craft is the skill of making something by hand, and the join is where it shows."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ meets on Tuesdays and argues about the kiln.",
+		"options": [
+			"tournament",
+			"recreation",
+			"committee",
+			"browse"
+		],
+		"answer": 2,
+		"why": "The committee is the small group that runs the club and argues about the kiln."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The club reports its ___ every month: how many came, not who won.",
+		"options": [
+			"preference",
+			"excursion",
+			"pottery",
+			"participation"
+		],
+		"answer": 3,
+		"why": "Participation is taking part, counted rather than won."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Pottery asks for ___: the wheel does not care how you feel.",
+		"options": [
+			"dedication",
+			"leisure",
+			"choir",
+			"browse"
+		],
+		"answer": 0,
+		"why": "Dedication is the effort you keep giving, which is what the wheel asks for."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence is correct?",
+		"options": [
+			"I would rather to stay in than go out.",
+			"I would rather staying in than going out.",
+			"I would rather stay in than go out.",
+			"I would rather stay in than to go out."
+		],
+		"answer": 2,
+		"why": "would rather takes the bare infinitive, and than takes the bare infinitive too."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“I would rather you came on Saturday.” What does this mean?",
+		"options": [
+			"You came on Saturday, and I did not.",
+			"You would rather come on Saturday than I would.",
+			"I came on Saturday instead of you.",
+			"I would prefer it if you came on Saturday."
+		],
+		"answer": 3,
+		"why": "would rather + subject + past is a preference about someone else's action."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **wake up** correctly?",
+		"options": [
+			"The noise woke up me at four.",
+			"The noise woke up at four me.",
+			"The noise woke me up at four.",
+			"The noise woke me at four up."
+		],
+		"answer": 2,
+		"why": "With a pronoun object, the pronoun goes between the verb and up: woke me up."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence needs no extra word with **wake up**?",
+		"options": [
+			"I woke up myself at six.",
+			"I woke up at six and missed the bus.",
+			"I woke up me at six.",
+			"I woke at six up."
+		],
+		"answer": 1,
+		"why": "wake up is not reflexive here: I woke up at six, not I woke up myself."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why does Mariam keep the bowls that are not straight?",
+		"options": [
+			"Because the straight ones are in the cupboard.",
+			"Because the kiln broke them.",
+			"Because the society asked for them.",
+			"Because she has no cupboard."
+		],
+		"answer": 0,
+		"why": "\"The straight ones are in the cupboard. These are the ones I keep.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does Tarek say about the first evening at the club?",
+		"options": [
+			"It costs thirty.",
+			"It is free.",
+			"It is on Wednesday.",
+			"It is a tournament."
+		],
+		"answer": 1,
+		"why": "\"Thirty a year, and the first evening is free.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does Hana say browsing the market is?",
+		"options": [
+			"A plan with a list.",
+			"The best part of Saturday.",
+			"Walking with money.",
+			"A way to avoid the barbecue."
+		],
+		"answer": 2,
+		"why": "\"That is not a plan, that is walking with money.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -74864,7 +76142,8 @@ var UNIT_DIALOGUE = {
 	B2U22: "D159",
 	B2U23: "D162",
 	B2U24: "D165",
-	B2U25: "D168"
+	B2U25: "D168",
+	B2U26: "D171"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -75138,6 +76417,11 @@ var UNIT_TEXTS = {
 		"D168",
 		"D169",
 		"D170"
+	],
+	B2U26: [
+		"D171",
+		"D172",
+		"D173"
 	]
 };
 // src/UnitExam.tsx
@@ -75189,6 +76473,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U26") return B2U26_EXAM.map(resolveStored);
 	if (unitId === "B2U25") return B2U25_EXAM.map(resolveStored);
 	if (unitId === "B2U24") return B2U24_EXAM.map(resolveStored);
 	if (unitId === "B2U23") return B2U23_EXAM.map(resolveStored);

@@ -1,0 +1,681 @@
+{
+    "unit": "B2U26",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U26-1-natural.mp3",
+            "text": "hobby",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɑːbi"
+        },
+        {
+            "file": "public/wordaudio/B2U26-1-slow.mp3",
+            "text": "hobby",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɑːbi"
+        },
+        {
+            "file": "public/wordaudio/B2U26-2-natural.mp3",
+            "text": "leisure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈiːʒɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-2-slow.mp3",
+            "text": "leisure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈiːʒɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-3-natural.mp3",
+            "text": "recreation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛkɹiːˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U26-3-slow.mp3",
+            "text": "recreation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛkɹiːˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U26-4-natural.mp3",
+            "text": "collector",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəlˈɛktɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-4-slow.mp3",
+            "text": "collector",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəlˈɛktɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-5-natural.mp3",
+            "text": "enthusiast",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛnθˈuːziˌæst"
+        },
+        {
+            "file": "public/wordaudio/B2U26-5-slow.mp3",
+            "text": "enthusiast",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛnθˈuːziˌæst"
+        },
+        {
+            "file": "public/wordaudio/B2U26-6-natural.mp3",
+            "text": "dedication",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌɛdɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U26-6-slow.mp3",
+            "text": "dedication",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌɛdɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U26-7-natural.mp3",
+            "text": "pursue",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɚsˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U26-7-slow.mp3",
+            "text": "pursue",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɚsˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U26-8-natural.mp3",
+            "text": "gardening",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈɑːɹdənɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-8-slow.mp3",
+            "text": "gardening",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈɑːɹdənɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-9-natural.mp3",
+            "text": "pottery",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɑːɾɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U26-9-slow.mp3",
+            "text": "pottery",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɑːɾɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U26-10-natural.mp3",
+            "text": "handicraft",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈændɪkɹˌæft"
+        },
+        {
+            "file": "public/wordaudio/B2U26-10-slow.mp3",
+            "text": "handicraft",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈændɪkɹˌæft"
+        },
+        {
+            "file": "public/wordaudio/B2U26-11-natural.mp3",
+            "text": "photography",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fətˈɑːɡɹəfi"
+        },
+        {
+            "file": "public/wordaudio/B2U26-11-slow.mp3",
+            "text": "photography",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fətˈɑːɡɹəfi"
+        },
+        {
+            "file": "public/wordaudio/B2U26-12-natural.mp3",
+            "text": "chess",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈɛs"
+        },
+        {
+            "file": "public/wordaudio/B2U26-12-slow.mp3",
+            "text": "chess",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈɛs"
+        },
+        {
+            "file": "public/wordaudio/B2U26-13-natural.mp3",
+            "text": "hiking",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈaɪkɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-13-slow.mp3",
+            "text": "hiking",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈaɪkɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-14-natural.mp3",
+            "text": "craft",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈæft"
+        },
+        {
+            "file": "public/wordaudio/B2U26-14-slow.mp3",
+            "text": "craft",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈæft"
+        },
+        {
+            "file": "public/wordaudio/B2U26-15-natural.mp3",
+            "text": "society",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səsˈaɪəɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U26-15-slow.mp3",
+            "text": "society",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səsˈaɪəɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U26-16-natural.mp3",
+            "text": "committee",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmˈɪɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U26-16-slow.mp3",
+            "text": "committee",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmˈɪɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U26-17-natural.mp3",
+            "text": "choir",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˈaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-17-slow.mp3",
+            "text": "choir",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˈaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-18-natural.mp3",
+            "text": "orchestra",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɔːɹkᵻstɹə"
+        },
+        {
+            "file": "public/wordaudio/B2U26-18-slow.mp3",
+            "text": "orchestra",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɔːɹkᵻstɹə"
+        },
+        {
+            "file": "public/wordaudio/B2U26-19-natural.mp3",
+            "text": "tournament",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈʊɹnəmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U26-19-slow.mp3",
+            "text": "tournament",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈʊɹnəmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U26-20-natural.mp3",
+            "text": "league",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈiːɡ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-20-slow.mp3",
+            "text": "league",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈiːɡ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-21-natural.mp3",
+            "text": "participation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɑːɹtˈɪsɪpˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U26-21-slow.mp3",
+            "text": "participation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɑːɹtˈɪsɪpˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U26-22-natural.mp3",
+            "text": "rather",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈæðɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-22-slow.mp3",
+            "text": "rather",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈæðɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-23-natural.mp3",
+            "text": "preference",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɛfɹəns"
+        },
+        {
+            "file": "public/wordaudio/B2U26-23-slow.mp3",
+            "text": "preference",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɛfɹəns"
+        },
+        {
+            "file": "public/wordaudio/B2U26-24-natural.mp3",
+            "text": "fondness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɑːndnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U26-24-slow.mp3",
+            "text": "fondness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɑːndnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U26-25-natural.mp3",
+            "text": "sociable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈoʊʃiəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U26-25-slow.mp3",
+            "text": "sociable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈoʊʃiəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U26-26-natural.mp3",
+            "text": "talkative",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɔːkətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U26-26-slow.mp3",
+            "text": "talkative",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɔːkətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U26-27-natural.mp3",
+            "text": "exhausting",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛɡzˈɔːstɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-27-slow.mp3",
+            "text": "exhausting",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛɡzˈɔːstɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-28-natural.mp3",
+            "text": "outing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaʊɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-28-slow.mp3",
+            "text": "outing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaʊɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U26-29-natural.mp3",
+            "text": "excursion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛkskˈɜːʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U26-29-slow.mp3",
+            "text": "excursion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛkskˈɜːʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U26-30-natural.mp3",
+            "text": "barbecue",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɑːɹbɪkjˌuː"
+        },
+        {
+            "file": "public/wordaudio/B2U26-30-slow.mp3",
+            "text": "barbecue",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɑːɹbɪkjˌuː"
+        },
+        {
+            "file": "public/wordaudio/B2U26-31-natural.mp3",
+            "text": "relax",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻlˈæks"
+        },
+        {
+            "file": "public/wordaudio/B2U26-31-slow.mp3",
+            "text": "relax",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻlˈæks"
+        },
+        {
+            "file": "public/wordaudio/B2U26-32-natural.mp3",
+            "text": "browse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈaʊz"
+        },
+        {
+            "file": "public/wordaudio/B2U26-32-slow.mp3",
+            "text": "browse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈaʊz"
+        },
+        {
+            "file": "public/wordaudio/B2U26-33-natural.mp3",
+            "text": "take up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈeɪk ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U26-33-slow.mp3",
+            "text": "take up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈeɪk ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U26-34-natural.mp3",
+            "text": "show off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈoʊ ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/B2U26-34-slow.mp3",
+            "text": "show off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈoʊ ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/B2U26-35-natural.mp3",
+            "text": "sleep in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "slˈiːp ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U26-35-slow.mp3",
+            "text": "sleep in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "slˈiːp ˈɪn"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U26S-1-sentence.mp3",
+            "text": "His hobby takes two evenings a week and most of his money",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-2-sentence.mp3",
+            "text": "He spends his leisure in the garden and his money on seeds",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-3-sentence.mp3",
+            "text": "Recreation here means a long walk, not a screen",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-4-sentence.mp3",
+            "text": "A collector knows the price of everything in the box and the story of every piece",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-5-sentence.mp3",
+            "text": "An enthusiast will explain the difference between two kinds of clay before you ask",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-6-sentence.mp3",
+            "text": "Pottery asks for dedication: the wheel does not care how you feel",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-7-sentence.mp3",
+            "text": "She pursued photography for ten years before anyone paid for a picture",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-8-sentence.mp3",
+            "text": "Gardening is cheap until you see the price of a good spade",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-9-sentence.mp3",
+            "text": "Pottery leaves clay under your nails for two days",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-10-sentence.mp3",
+            "text": "The handicraft market opens on Friday and closes when the last table is empty",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-11-sentence.mp3",
+            "text": "Photography is the only hobby where the equipment costs more than the trip",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-12-sentence.mp3",
+            "text": "Chess at the club is quiet for an hour and loud for ten minutes",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-13-sentence.mp3",
+            "text": "Hiking is walking until the view is worth the walk",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-14-sentence.mp3",
+            "text": "The craft is in the join, not in the paint",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-15-sentence.mp3",
+            "text": "The society meets on Tuesdays and argues about the same three photographs",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-16-sentence.mp3",
+            "text": "The committee voted to raise the fee and cut the number of meetings",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-17-sentence.mp3",
+            "text": "The choir needs tenors more than it needs a new piano",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-18-sentence.mp3",
+            "text": "The orchestra rehearses in the hall the chess club used to have",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-19-sentence.mp3",
+            "text": "The tournament takes one weekend and eleven months of practice",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-20-sentence.mp3",
+            "text": "Our league has six clubs and one table that is always wrong",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-21-sentence.mp3",
+            "text": "Participation is the number the club reports, and the number it needs",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-22-sentence.mp3",
+            "text": "I would rather stay in than stand in a queue for a table",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-23-sentence.mp3",
+            "text": "Her preference is a quiet club, and the quiet club closed last year",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-24-sentence.mp3",
+            "text": "He has a fondness for old cameras that nobody else can repair",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-25-sentence.mp3",
+            "text": "The club is sociable on Friday and silent on Monday",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-26-sentence.mp3",
+            "text": "He is talkative in the car and silent on the walk",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-27-sentence.mp3",
+            "text": "A whole day of pottery is exhausting in a way a screen is not",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-28-sentence.mp3",
+            "text": "The club outing is on Saturday, and it starts at seven, which is the problem",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-29-sentence.mp3",
+            "text": "The excursion costs forty and includes a guide who knows the birds",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-30-sentence.mp3",
+            "text": "The barbecue is at Mariam's, and everyone brings what they would rather not share",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-31-sentence.mp3",
+            "text": "He cannot relax until the last plate is dry",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-32-sentence.mp3",
+            "text": "We browsed the market for an hour and bought two lemons",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-33-sentence.mp3",
+            "text": "He took up rowing at forty and stopped at forty-one",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-34-sentence.mp3",
+            "text": "She showed off her chess opening and lost in twelve moves",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U26S-35-sentence.mp3",
+            "text": "On Saturday he sleeps in until the club calls him",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
