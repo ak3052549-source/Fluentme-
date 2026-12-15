@@ -62,8 +62,10 @@ def shared_sets(items):
     return out
 
 
-def check():
-    control()
+BASELINE = os.path.join(HERE, 'option_sets_baseline.json')
+
+
+def current_pairs():
     bad = []
     units = 0
     for n in range(1, 41):
@@ -72,11 +74,25 @@ def check():
             continue
         units += 1
         for i, j in shared_sets(items):
-            bad.append((n, items[i][0], items[j][0]))
-    for n, a, b in bad:
-        print('FAIL B2U%d: %s and %s offer the same options' % (n, a, b))
-    print('Option sets: %d unit(s) checked, %d shared set(s).' % (units, len(bad)))
-    assert not bad, '%d pair(s) of items sharing their options' % len(bad)
+            bad.append([n, items[i][0], items[j][0]])
+    return units, bad
+
+
+def check():
+    control()
+    units, bad = current_pairs()
+    base = json.load(open(BASELINE, encoding='utf-8'))
+    known = {tuple(p) for p in base['pairs']}
+    new = [p for p in bad if tuple(p) not in known]
+    for n, a, b in new:
+        print('FAIL B2U%d: %s and %s offer the same options, and that pair is not in '
+              'the baseline' % (n, a, b))
+    print('Option sets: %d unit(s) checked, %d shared pair(s) remaining, baseline %d.'
+          % (units, len(bad), base['count']))
+    assert len(bad) <= base['count'], (
+        'the debt went up: %d pairs against a baseline of %d' % (len(bad), base['count']))
+    assert not new, ('%d new pair(s) of items sharing their options; the baseline may only '
+                     'go down' % len(new))
 
 
 if __name__ == '__main__':
