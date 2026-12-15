@@ -1,0 +1,33 @@
+n	headword	pos	cefrj_level	status	note
+1	cover	noun	A1	selected	to do somebody's shift while they are away
+2	senior	adjective	A2	selected	higher in the line, and asked first
+3	junior	adjective	A2	selected	lower in the line, and asked last
+4	vacancy	noun	B1	selected	the post that is open
+5	qualified	adjective	B1	selected	having the paper that allows the job
+6	qualify	verb	B1	selected	to get that paper
+7	skilled	adjective	B2	selected	good at it, and proved it
+8	inexperienced	adjective	B2	selected	new at it, which is not the same as bad
+9	initiative	noun	B2	selected	doing the next thing without being told
+10	task	noun	A2	selected	one job on the list
+11	punctuality	noun	B2	selected	arriving on time, as a habit
+12	part-time	adjective	B1	selected	fewer hours than the full week
+13	full-time	adjective	B1	selected	the whole week
+14	flexibly	adverb	B2	selected	in hours that move when the work moves
+15	rearrange	verb	B1	selected	to change the order or the day
+16	eager	adjective	B1	selected	wanting to start before being asked
+17	ambitious	adjective	B1	selected	wanting the next post, and saying so
+18	dependable	adjective	B2	selected	you can build a rota on them
+19	irresponsible	adjective	B2	selected	the opposite, and it costs somebody a shift
+20	thorough	adjective	B1	selected	every part of it done
+21	prepare	verb	A2	selected	to get ready before the day
+22	preparation	noun	B1	selected	the getting ready
+23	improvement	noun	B1	selected	the change for the better, visible in the rota
+24	learning	noun	B2	selected	the doing of it, on the job
+25	learner	noun	A2	selected	the person doing it
+26	self-confidence	noun	B2	selected	the belief that you can, which comes after
+27	confidently	adverb	B2	selected	in a way that shows it
+28	patiently	adverb	B2	selected	without hurrying the person teaching you
+29	praise	noun	B1	selected	what the manager says when it goes well
+30	congratulate	verb	B1	selected	to say it to the person
+31	exhausted	adjective	B1	selected	tired past the point of deciding
+32	error	noun	A2	selected	the mistake, on the record
