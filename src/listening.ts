@@ -1582,6 +1582,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
         { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
     ],
+    D174: [
+        { q: "In Listening 1, what is the director's note about the entrance?", options: ["Nadia should take one step forward.", "Nadia should stand still and let the room wait.", "Nadia should whisper the first line.", "Nadia should wait for the laugh."], answer: 1, why: "\"The note is: stand still and let the room wait.\"" },
+        { q: "In Listening 1, what does the director say about Nadia's trembling hands?", options: ["She should hide them.", "She should hold still with trembling hands.", "She should leave the stage.", "She should take a longer pause."], answer: 1, why: "\"Then hold still with trembling hands. The audience sees the choice, not the hands.\"" },
+        { q: "In Listening 1, where does the director want the breath taken?", options: ["On the mark.", "In the wings.", "After the door opens.", "After the first line."], answer: 1, why: "\"Take it in the wings, not on the mark.\"" },
+    ],
+    D175: [
+        { q: "In Listening 2, why can Rami not take the cue on the line?", options: ["He cannot hear the line in time from where he stands.", "He does not know the script.", "The line is too quiet for him.", "Salma gives the line herself."], answer: 0, why: "\"The movement is what I can see from here. The line I hear late.\"" },
+        { q: "In Listening 2, what does Salma say about a guessed cue?", options: ["It is better than a late one.", "It is worse than a late one.", "It is the same as a late one.", "It is the only cue in the dark."], answer: 1, why: "\"Never guess a cue; a guessed cue is worse than a late one.\"" },
+        { q: "In Listening 2, when does the blackout come?", options: ["After the last bow.", "Before the last line.", "With the second whistle.", "When the scenery moves."], answer: 0, why: "\"The blackout waits for the last bow.\"" },
+    ],
+    D176: [
+        { q: "In Listening 3, what does Mariam say the fright does?", options: ["It shows for three seconds.", "It lasts the whole first scene.", "It never shows.", "It comes back at the interval."], answer: 0, why: "\"The fright shows for three seconds. Then the scene takes over.\"" },
+        { q: "In Listening 3, what does Mariam tell Nadia to do about the line she cannot recall?", options: ["Write it on her hand.", "Walk through the door and let the line come.", "Ask the stage manager for it now.", "Cut the line."], answer: 1, why: "\"Then do not recall it. Walk through the door and let the line come.\"" },
+        { q: "In Listening 3, what does Mariam say about standing out?", options: ["It is never the one who decided to.", "It is always the loudest actor.", "It happens in the rehearsal.", "It is decided by the playwright."], answer: 0, why: "\"One of us always stands out, and it is never the one who decided to.\"" },
+    ],
     D171: [
         { q: "In Listening 1, what does Mariam say about the straight bowls?", options: ["She keeps them on the table.", "They are in the cupboard.", "She sold them at the market.", "The society took them."], answer: 1, why: "\"The straight ones are in the cupboard. These are the ones I keep.\"" },
         { q: "In Listening 1, why did Mariam choose pottery?", options: ["Because she sits all week and wants her hands to decide.", "Because the gym was too expensive.", "Because the society needed members.", "Because it is the most relaxing hour of her week."], answer: 0, why: "\"I sit all week. Pottery is the only hour when my hands decide.\"" },
@@ -1766,6 +1781,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D171: { a: 'هناء', b: 'مريم' },
     D172: { a: 'هناء', b: 'طارق' },
     D173: { a: 'رامي', b: 'هناء' },
+    D174: { a: 'نادية', b: 'طارق' },
+    D175: { a: 'سلمى', b: 'رامي' },
+    D176: { a: 'نادية', b: 'مريم' },
     D169: { a: 'رامي', b: 'سلمى' },
     D170: { a: 'رامي', b: 'الموظّفة' },
     D123: { a: 'سلمى', b: 'يوسف' },

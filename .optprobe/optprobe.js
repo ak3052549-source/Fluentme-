@@ -36281,6 +36281,978 @@ var B2U26_AR = {
 	"B2U26-34": "يتفاخر",
 	"B2U26-35": "ينام متأخرًا"
 };
+// src/data/b2u27.ts
+var B2U27 = [
+	{
+		"id": "B2U27-1",
+		"unit": "B2U27",
+		"en": "repetition",
+		"pos": "اسم",
+		"sense": "doing it again, on purpose, until it is the same every time",
+		"ex_en": "Repetition is the work: the tenth time is the first time it is the same",
+		"ex_ar": "التكرار هو العمل: المرة العاشرة هي أول مرة يكون فيها الأداء متطابقًا.",
+		"section": "B2U27S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-2",
+		"unit": "B2U27",
+		"en": "prompt",
+		"pos": "فعل",
+		"sense": "to say the next words when the actor has lost them",
+		"ex_en": "When she stopped, the stage manager prompted her from the side",
+		"ex_ar": "حين توقفت، لقّنها مدير المسرح من الجانب.",
+		"section": "B2U27S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-3",
+		"unit": "B2U27",
+		"en": "movement",
+		"pos": "اسم",
+		"sense": "the way a body moves on the stage",
+		"ex_en": "Your movement is too small for a room this size",
+		"ex_ar": "حركتك صغيرة على قاعة بهذا الحجم.",
+		"section": "B2U27S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-4",
+		"unit": "B2U27",
+		"en": "drill",
+		"pos": "اسم",
+		"sense": "a short exercise repeated until it is automatic",
+		"ex_en": "We ran the same drill until the cross needed no thought",
+		"ex_ar": "كرّرنا التدريب نفسه حتى صار العبور بلا تفكير.",
+		"section": "B2U27S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-5",
+		"unit": "B2U27",
+		"en": "adapt",
+		"pos": "فعل",
+		"sense": "to change a book or a play so it works on the stage",
+		"ex_en": "They adapted the novel in three weeks and lost the ending",
+		"ex_ar": "اقتبسوا الرواية في ثلاثة أسابيع وفقدوا النهاية.",
+		"section": "B2U27S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-6",
+		"unit": "B2U27",
+		"en": "recall",
+		"pos": "فعل",
+		"sense": "to bring the words back to mind",
+		"ex_en": "He could recall the first act and nothing after the interval",
+		"ex_ar": "كان يستدعي الفصل الأول ولا شيء بعده.",
+		"section": "B2U27S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-7",
+		"unit": "B2U27",
+		"en": "audition",
+		"pos": "اسم",
+		"sense": "the short try-out where the part is given or not",
+		"ex_en": "The audition lasts four minutes and decides four months",
+		"ex_ar": "اختبار الأداء يستمر أربع دقائق ويقرّر أربعة أشهر.",
+		"section": "B2U27S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-8",
+		"unit": "B2U27",
+		"en": "script",
+		"pos": "اسم",
+		"sense": "the pages with the words and the moves",
+		"ex_en": "The script has two versions, and the director is holding the older one",
+		"ex_ar": "للنص نسختان، والمخرج يحمل الأقدم.",
+		"section": "B2U27S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-9",
+		"unit": "B2U27",
+		"en": "scene",
+		"pos": "اسم",
+		"sense": "one part of the play in one place",
+		"ex_en": "The second scene is played in the dark, which is a choice",
+		"ex_ar": "المشهد الثاني يُلعب في الظلام، وهذا خيار.",
+		"section": "B2U27S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-10",
+		"unit": "B2U27",
+		"en": "costume",
+		"pos": "اسم",
+		"sense": "what the actor wears as the character",
+		"ex_en": "The costume fits the character and not the actor",
+		"ex_ar": "الزيّ يناسب الشخصية لا الممثل.",
+		"section": "B2U27S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-11",
+		"unit": "B2U27",
+		"en": "scenery",
+		"pos": "اسم",
+		"sense": "what stands on the stage and pretends to be a place",
+		"ex_en": "The scenery takes longer to change than the scene takes to play",
+		"ex_ar": "تغيير الديكور يستغرق وقتًا أطول من المشهد نفسه.",
+		"section": "B2U27S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-12",
+		"unit": "B2U27",
+		"en": "mask",
+		"pos": "اسم",
+		"sense": "what covers the face and takes the expression away",
+		"ex_en": "With the mask on, the voice has to do the acting",
+		"ex_ar": "مع القناع، على الصوت أن يقوم بالتمثيل.",
+		"section": "B2U27S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-13",
+		"unit": "B2U27",
+		"en": "playwright",
+		"pos": "اسم",
+		"sense": "the person who wrote the play",
+		"ex_en": "The playwright came to the last rehearsal and said nothing until the end",
+		"ex_ar": "جاء كاتب المسرحية إلى آخر تمرين ولم يقل شيئًا حتى النهاية.",
+		"section": "B2U27S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-14",
+		"unit": "B2U27",
+		"en": "make-up",
+		"pos": "اسم",
+		"sense": "what the face wears under the lights",
+		"ex_en": "Make-up is not vanity here; without it the face disappears at ten metres",
+		"ex_ar": "المكياج هنا ليس زينة؛ بدونه يختفي الوجه على عشرة أمتار.",
+		"section": "B2U27S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-15",
+		"unit": "B2U27",
+		"en": "nod",
+		"pos": "اسم",
+		"sense": "the small movement of the head that means yes or now",
+		"ex_en": "Her nod is the cue, and her hand is the warning before it",
+		"ex_ar": "الإيماءة هي الإشارة، ويدها الإنذار قبلها.",
+		"section": "B2U27S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-16",
+		"unit": "B2U27",
+		"en": "whisper",
+		"pos": "اسم",
+		"sense": "a voice too low for the room to hear",
+		"ex_en": "A whisper on stage has to reach the back row, which is the trick of it",
+		"ex_ar": "الهمسة على الخشبة يجب أن تصل إلى الصف الأخير، وهنا الحيلة.",
+		"section": "B2U27S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-17",
+		"unit": "B2U27",
+		"en": "beat",
+		"pos": "اسم",
+		"sense": "the small silence that holds the line before the answer",
+		"ex_en": "Leave a beat after the question, or the answer sounds prepared",
+		"ex_ar": "اترك وقفة بعد السؤال، وإلا بدا الجواب محفوظًا.",
+		"section": "B2U27S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-18",
+		"unit": "B2U27",
+		"en": "whistle",
+		"pos": "اسم",
+		"sense": "the sound made through the teeth that calls the crew",
+		"ex_en": "Two whistles mean the scenery is moving and the stage is not yours",
+		"ex_ar": "صفيرتان تعنيان أن الديكور يتحرّك وأن الخشبة ليست لك.",
+		"section": "B2U27S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-19",
+		"unit": "B2U27",
+		"en": "volume",
+		"pos": "اسم",
+		"sense": "how loud the voice is",
+		"ex_en": "Volume is not shouting; it is support from the breath",
+		"ex_ar": "علو الصوت ليس صراخًا، بل سند من النفس.",
+		"section": "B2U27S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-20",
+		"unit": "B2U27",
+		"en": "expression",
+		"pos": "اسم",
+		"sense": "what the face says without a word",
+		"ex_en": "The expression is for the room, not for the actor standing beside you",
+		"ex_ar": "التعبير للقاعة، لا للممثل الواقف بجانبك.",
+		"section": "B2U27S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-21",
+		"unit": "B2U27",
+		"en": "breath",
+		"pos": "اسم",
+		"sense": "what you take before the first line",
+		"ex_en": "Take the breath before the door opens, not after",
+		"ex_ar": "خذ النفَس قبل أن يُفتح الباب، لا بعده.",
+		"section": "B2U27S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-22",
+		"unit": "B2U27",
+		"en": "nerves",
+		"pos": "اسم",
+		"sense": "the shaking that arrives before the first line",
+		"ex_en": "The nerves go at the first laugh, and not before",
+		"ex_ar": "التوتّر يذهب عند أول ضحكة، وليس قبلها.",
+		"section": "B2U27S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-23",
+		"unit": "B2U27",
+		"en": "terrified",
+		"pos": "صفة",
+		"sense": "so frightened that the body forgets its training",
+		"ex_en": "He was terrified in the wings and calm on the mark",
+		"ex_ar": "كان مرعوبًا في الكواليس وهادئًا على العلامة.",
+		"section": "B2U27S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-24",
+		"unit": "B2U27",
+		"en": "fright",
+		"pos": "اسم",
+		"sense": "the sudden fear at the moment the lights go up",
+		"ex_en": "The fright lasts three seconds and the scene lasts nine minutes",
+		"ex_ar": "الخوف المفاجئ يستمر ثلاث ثوانٍ والمشهد تسع دقائق.",
+		"section": "B2U27S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-25",
+		"unit": "B2U27",
+		"en": "tremble",
+		"pos": "فعل",
+		"sense": "to shake without deciding to",
+		"ex_en": "Her hands tremble until the first sentence, then they stop",
+		"ex_ar": "ترتجف يداها حتى الجملة الأولى، ثم تتوقفان.",
+		"section": "B2U27S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-26",
+		"unit": "B2U27",
+		"en": "stammer",
+		"pos": "فعل",
+		"sense": "to lose the first sound of a word and repeat it",
+		"ex_en": "He stammers in the rehearsal and never in the performance",
+		"ex_ar": "يتلعثم في التمرين ولا يتلعثم في العرض.",
+		"section": "B2U27S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-27",
+		"unit": "B2U27",
+		"en": "tension",
+		"pos": "اسم",
+		"sense": "what the room holds while the scene is played",
+		"ex_en": "The tension in the second act is built by the pause, not by the shouting",
+		"ex_ar": "التوتر في الفصل الثاني يبنيه الوقف، لا الصراخ.",
+		"section": "B2U27S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-28",
+		"unit": "B2U27",
+		"en": "solo",
+		"pos": "اسم",
+		"sense": "the part sung or played by one person alone",
+		"ex_en": "Her solo is eight bars and the whole evening hangs on it",
+		"ex_ar": "منفردتها ثمانية مقاطع والأمسية كلها معلّقة عليها.",
+		"section": "B2U27S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-29",
+		"unit": "B2U27",
+		"en": "clap",
+		"pos": "فعل",
+		"sense": "to hit the hands together for the actor",
+		"ex_en": "They clapped for the scenery change, which is never a good sign",
+		"ex_ar": "صفّقوا لتغيير الديكور، وهذه ليست علامة جيدة أبدًا.",
+		"section": "B2U27S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-30",
+		"unit": "B2U27",
+		"en": "bow",
+		"pos": "فعل",
+		"sense": "to bend forward at the end, to the room",
+		"ex_en": "The cast bows twice, and the second time is for the crew",
+		"ex_ar": "ينحني الممثلون مرتين، والثانية للطاقم.",
+		"section": "B2U27S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-31",
+		"unit": "B2U27",
+		"en": "cheer",
+		"pos": "فعل",
+		"sense": "to shout approval, louder than clapping",
+		"ex_en": "The back row cheered, and the front row looked at them",
+		"ex_ar": "هتف الصف الأخير، ونظر إليه الصف الأول.",
+		"section": "B2U27S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-32",
+		"unit": "B2U27",
+		"en": "professional",
+		"pos": "صفة",
+		"sense": "paid for the work, and held to a higher standard",
+		"ex_en": "A professional is the same at the fortieth performance as at the first",
+		"ex_ar": "المحترف هو نفسه في العرض الأربعين كما في الأول.",
+		"section": "B2U27S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-33",
+		"unit": "B2U27",
+		"en": "call out",
+		"pos": "فعل مركب",
+		"sense": "to say a line loudly enough for the room",
+		"ex_en": "Call out the last line; the back row has paid for it",
+		"ex_ar": "ارفع صوتك بالجملة الأخيرة؛ الصف الأخير دفع من أجلها.",
+		"section": "B2U27S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-34",
+		"unit": "B2U27",
+		"en": "stand out",
+		"pos": "فعل مركب",
+		"sense": "to be the one the room watches",
+		"ex_en": "One actor stands out in a cast of twelve, and it is not the loudest",
+		"ex_ar": "ممثل واحد يبرز بين اثني عشر، وليس الأعلى صوتًا.",
+		"section": "B2U27S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U27-35",
+		"unit": "B2U27",
+		"en": "walk through",
+		"pos": "فعل مركب",
+		"sense": "to rehearse slowly, step by step, without playing it",
+		"ex_en": "We walk through the scene at half speed before we play it",
+		"ex_ar": "نمرّ على المشهد بنصف السرعة قبل أن نلعبه.",
+		"section": "B2U27S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U27_PATTERNS = [{
+	"id": "B2U27-P1",
+	"unit": "B2U27",
+	"frame": "stand up",
+	"title_ar": "يقف",
+	"en": "He stood up when the director came in.",
+	"ar": "وقف حين دخل المخرج.",
+	"when_ar": "نستخدم stand up للوقوف من الجلوس، وهو فعل لا يحتاج مفعولًا. وللأمر: stand up. ولا نخلطه بـ stand up for someone أي يدافع عن أحد.",
+	"examples": [
+		{
+			"en": "He stood up when the director came in.",
+			"ok": true
+		},
+		{
+			"en": "Stand up straight and find your mark.",
+			"ok": true
+		},
+		{
+			"en": "The whole cast stood up at the end.",
+			"ok": true
+		},
+		{
+			"en": "He stood up him when the director came in.",
+			"ok": false,
+			"why_ar": "stand up هنا لا يأخذ مفعولًا: stood up"
+		},
+		{
+			"en": "She stood up the chair and left.",
+			"ok": false,
+			"why_ar": "أنت تقف، ولا توقف الكرسي: stood up and left"
+		}
+	]
+}];
+var B2U27_UNIT = {
+	"id": "B2U27",
+	"level": "B2",
+	"title_ar": "من التمرين إلى خشبة المسرح",
+	"title_en": "Rehearse a performance",
+	"goal_ar": "تتدرّب على عرض مسرحي: تأخذ الملاحظة، وتحفظ الإشارة، وتدخل حين يقول الضوء ادخل لا حين تقول الأعصاب انتظر.",
+	"vocab_ids": [
+		"B2U27-1",
+		"B2U27-2",
+		"B2U27-3",
+		"B2U27-4",
+		"B2U27-5",
+		"B2U27-6",
+		"B2U27-7",
+		"B2U27-8",
+		"B2U27-9",
+		"B2U27-10",
+		"B2U27-11",
+		"B2U27-12",
+		"B2U27-13",
+		"B2U27-14",
+		"B2U27-15",
+		"B2U27-16",
+		"B2U27-17",
+		"B2U27-18",
+		"B2U27-19",
+		"B2U27-20",
+		"B2U27-21",
+		"B2U27-22",
+		"B2U27-23",
+		"B2U27-24",
+		"B2U27-25",
+		"B2U27-26",
+		"B2U27-27",
+		"B2U27-28",
+		"B2U27-29",
+		"B2U27-30",
+		"B2U27-31",
+		"B2U27-32",
+		"B2U27-33",
+		"B2U27-34",
+		"B2U27-35"
+	],
+	"sections": [
+		{
+			"id": "B2U27S1",
+			"title_ar": "التمرين",
+			"vocab_ids": [
+				"B2U27-1",
+				"B2U27-2",
+				"B2U27-3",
+				"B2U27-4",
+				"B2U27-5",
+				"B2U27-6",
+				"B2U27-7"
+			]
+		},
+		{
+			"id": "B2U27S2",
+			"title_ar": "المسرح",
+			"vocab_ids": [
+				"B2U27-8",
+				"B2U27-9",
+				"B2U27-10",
+				"B2U27-11",
+				"B2U27-12",
+				"B2U27-13",
+				"B2U27-14"
+			]
+		},
+		{
+			"id": "B2U27S3",
+			"title_ar": "الإشارة",
+			"vocab_ids": [
+				"B2U27-15",
+				"B2U27-16",
+				"B2U27-17",
+				"B2U27-18",
+				"B2U27-19",
+				"B2U27-20",
+				"B2U27-21"
+			]
+		},
+		{
+			"id": "B2U27S4",
+			"title_ar": "الأعصاب",
+			"vocab_ids": [
+				"B2U27-22",
+				"B2U27-23",
+				"B2U27-24",
+				"B2U27-25",
+				"B2U27-26",
+				"B2U27-27"
+			]
+		},
+		{
+			"id": "B2U27S5",
+			"title_ar": "الجمهور",
+			"vocab_ids": [
+				"B2U27-28",
+				"B2U27-29",
+				"B2U27-30",
+				"B2U27-31",
+				"B2U27-32",
+				"B2U27-33",
+				"B2U27-34",
+				"B2U27-35"
+			]
+		}
+	]
+};
+// src/data/b2u27grammar.ts
+var B2U27_GRAMMAR = [{
+	"id": "B2G27",
+	"unit": "B2U27",
+	"level": "B2",
+	"order": 124,
+	"guide_before_practice": true,
+	"title_ar": "الجملة الوصفية المختصرة بـ -ing",
+	"title_en": "reduced active relative clauses with -ing",
+	"rule_ar": "إذا كانت الجملة الوصفية فاعلة، نحذف who/which/that + الفعل المساعد ونحوّل الفعل إلى -ing: the actor who is standing تصبح the actor standing. ولا نحذف إذا كانت الجملة في الماضي التام أو في المبني للمجهول.",
+	"forms": [
+		{
+			"label": "حذف who is",
+			"example": "The actor standing by the door is the understudy."
+		},
+		{
+			"label": "حذف which are",
+			"example": "The pages lying on the table are the new script."
+		},
+		{
+			"label": "ماضٍ مستمر",
+			"example": "The woman singing the solo was in the rehearsal yesterday."
+		}
+	],
+	"examples": [
+		"The actor standing by the door is the understudy.",
+		"The pages lying on the table are the new script.",
+		"The woman singing the solo was in the rehearsal yesterday."
+	],
+	"example": "The actor standing by the door is the understudy. / The pages lying on the table are the new script. / The woman singing the solo was in the rehearsal yesterday.",
+	"common_mistake_ar": "الخطأ|\nThe actor who standing by the door is the understudy.\nالصواب|\nThe actor standing by the door is the understudy.\n",
+	"words_used": ["B2U27-8", "B2U27-28"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence reduces the relative clause correctly?",
+		"options": [
+			"The woman singing the solo is my sister.",
+			"The woman who singing the solo is my sister.",
+			"The woman sings the solo is my sister.",
+			"The woman sung the solo is my sister."
+		],
+		"answer": 0,
+		"why": "who is singing becomes singing, and nothing else changes."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence cannot be reduced to an -ing clause?",
+		"options": [
+			"The hall which was built in 1930 is still open.",
+			"The actor who is waiting in the wings is nervous.",
+			"The pages which are lying on the desk are mine.",
+			"The man who is walking to the mark is the director."
+		],
+		"answer": 0,
+		"why": "A passive relative (which was built) cannot take -ing; it would need being built, which is a different structure."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u27dialogues.ts
+var B2U27_DIALOGUES = [
+	{
+		"id": "D174",
+		"title_ar": "التمرين",
+		"title_en": "The rehearsal",
+		"scene_ar": "الاثنين، قاعة فارغة، ومخرج قال الملاحظة نفسها أربع مرات.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Again from the door, or again from the line?",
+				"ar": "مرة أخرى من الباب، أم من الجملة؟"
+			},
+			{
+				"who": "B",
+				"en": "From the door. The entrance is the problem, not the words.",
+				"ar": "من الباب. الدخول هو المشكلة، لا الكلمات."
+			},
+			{
+				"who": "A",
+				"en": "I come in, I stop, I wait for the laugh.",
+				"ar": "أدخل، أتوقف، أنتظر الضحكة."
+			},
+			{
+				"who": "B",
+				"en": "There is no laugh. There is a beat, and you are filling it with a step.",
+				"ar": "لا ضحكة. هناك وقفة، وأنت تملأها بخطوة."
+			},
+			{
+				"who": "A",
+				"en": "A step feels natural.",
+				"ar": "الخطوة تبدو طبيعية."
+			},
+			{
+				"who": "B",
+				"en": "Natural is not the note. The note is: stand still and let the room wait.",
+				"ar": "الطبيعي ليس الملاحظة. الملاحظة: قفي ساكنة ودعي القاعة تنتظر."
+			},
+			{
+				"who": "A",
+				"en": "And if the room does not wait?",
+				"ar": "وإن لم تنتظر القاعة؟"
+			},
+			{
+				"who": "B",
+				"en": "Then the room is wrong, and it is still not your step.",
+				"ar": "إذن القاعة مخطئة، وتبقى الخطوة ليست لك."
+			},
+			{
+				"who": "A",
+				"en": "That is a hard note to take at eleven at night.",
+				"ar": "هذه ملاحظة صعبة في الحادية عشرة ليلًا."
+			},
+			{
+				"who": "B",
+				"en": "Notes are harder at eleven than at nine. Take it now and sleep on it.",
+				"ar": "الملاحظات أصعب في الحادية عشرة منها في التاسعة. خذيها الآن ونامي عليها."
+			},
+			{
+				"who": "A",
+				"en": "My hands tremble when I hold still.",
+				"ar": "يداي ترتجفان حين أقف ساكنة."
+			},
+			{
+				"who": "B",
+				"en": "Then hold still with trembling hands. The audience sees the choice, not the hands.",
+				"ar": "إذن قفي ساكنة ويداك ترتجفان. الجمهور يرى الاختيار، لا اليدين."
+			},
+			{
+				"who": "A",
+				"en": "Fine. From the door, no step.",
+				"ar": "حسنًا. من الباب، بلا خطوة."
+			},
+			{
+				"who": "B",
+				"en": "Better. Now the volume on the last line.",
+				"ar": "أفضل. الآن علو الصوت في الجملة الأخيرة."
+			},
+			{
+				"who": "A",
+				"en": "I thought it was a whisper.",
+				"ar": "ظننته همسة."
+			},
+			{
+				"who": "B",
+				"en": "It is a whisper that the back row has to hear. Whisper with the breath, not with the throat.",
+				"ar": "همسة يجب أن يسمعها الصف الأخير. اهمسي بالنفَس، لا بالحلق."
+			},
+			{
+				"who": "A",
+				"en": "Then I need the breath before the door opens.",
+				"ar": "إذن أحتاج النفَس قبل أن يُفتح الباب."
+			},
+			{
+				"who": "B",
+				"en": "Exactly. Take it in the wings, not on the mark.",
+				"ar": "بالضبط. خذيه في الكواليس، لا على العلامة."
+			},
+			{
+				"who": "A",
+				"en": "And the playwright?",
+				"ar": "وكاتب المسرحية؟"
+			},
+			{
+				"who": "B",
+				"en": "He is coming Thursday, and he will say nothing until the end, which is worse.",
+				"ar": "سيأتي الخميس، ولن يقول شيئًا حتى النهاية، وهذا أسوأ."
+			}
+		]
+	},
+	{
+		"id": "D175",
+		"title_ar": "الإشارة",
+		"title_en": "The cue",
+		"scene_ar": "الثلاثاء، خلف الكواليس، ومكتب عليه نصّ وصفّ من المفاتيح.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Can you give me the cue on the line, not on the movement?",
+				"ar": "تعطيني الإشارة على الجملة، لا على الحركة؟"
+			},
+			{
+				"who": "B",
+				"en": "The movement is what I can see from here. The line I hear late.",
+				"ar": "الحركة هي ما أراه من هنا. الجملة أسمعها متأخرة."
+			},
+			{
+				"who": "A",
+				"en": "Then stand where you can see the mark and hear the door.",
+				"ar": "إذن قف حيث ترى العلامة وتسمع الباب."
+			},
+			{
+				"who": "B",
+				"en": "That is the corner with the ladder in it.",
+				"ar": "هذا الركن الذي فيه السلّم."
+			},
+			{
+				"who": "A",
+				"en": "Move the ladder. The cue matters more than the ladder.",
+				"ar": "انقل السلّم. الإشارة أهم من السلّم."
+			},
+			{
+				"who": "B",
+				"en": "Two whistles for scenery, one for the light. Is that still the rule?",
+				"ar": "صفيرتان للديكور، وواحدة للضوء. هل ما زال هذا هو القاعدة؟"
+			},
+			{
+				"who": "A",
+				"en": "One whistle for the light, two for scenery, and the nod is mine.",
+				"ar": "صفيرة للضوء، وصغيرتان للديكور، والإيماءة لي."
+			},
+			{
+				"who": "B",
+				"en": "And if I miss the nod?",
+				"ar": "وإن فوّتت الإيماءة؟"
+			},
+			{
+				"who": "A",
+				"en": "Then you wait for the line. Never guess a cue; a guessed cue is worse than a late one.",
+				"ar": "إذن تنتظر الجملة. لا تخمّن إشارة أبدًا؛ الإشارة المخمّنة أسوأ من المتأخرة."
+			},
+			{
+				"who": "B",
+				"en": "And the blackout at the end?",
+				"ar": "والظلام في النهاية؟"
+			},
+			{
+				"who": "A",
+				"en": "The blackout waits for the last bow. If you fade early, the cast bows to a dark room.",
+				"ar": "الظلام ينتظر آخر انحناءة. إن أطفأت مبكرًا، ينحني الممثلون على قاعة مظلمة."
+			},
+			{
+				"who": "B",
+				"en": "I would rather be early than late with the light.",
+				"ar": "أفضل أن أكون مبكرًا من متأخرًا في الضوء."
+			},
+			{
+				"who": "A",
+				"en": "I would rather you were neither.",
+				"ar": "أفضل ألا تكون هذا ولا ذاك."
+			},
+			{
+				"who": "B",
+				"en": "How many cues in the second act?",
+				"ar": "كم إشارة في الفصل الثاني؟"
+			},
+			{
+				"who": "A",
+				"en": "Eleven, and four of them are in the dark.",
+				"ar": "إحدى عشرة، وأربع منها في الظلام."
+			},
+			{
+				"who": "B",
+				"en": "In the dark I see nothing.",
+				"ar": "في الظلام لا أرى شيئًا."
+			},
+			{
+				"who": "A",
+				"en": "In the dark you listen. That is why the beat before the door matters.",
+				"ar": "في الظلام تسمع. لهذا الوقفة قبل الباب مهمة."
+			},
+			{
+				"who": "B",
+				"en": "The beat is mine to count?",
+				"ar": "الوقفة لي لأعدّها؟"
+			},
+			{
+				"who": "A",
+				"en": "The beat is the actor's. You take the cue after it, not inside it.",
+				"ar": "الوقفة للممثل. تأخذ الإشارة بعدها، لا داخلها."
+			},
+			{
+				"who": "B",
+				"en": "Understood. And if the scenery sticks?",
+				"ar": "مفهوم. وإن علِق الديكور؟"
+			},
+			{
+				"who": "A",
+				"en": "Then you hold the light, and I will call out the change from the side.",
+				"ar": "إذن تثبّت الضوء، وأنا أرفع صوتي بالتغيير من الجانب."
+			}
+		]
+	},
+	{
+		"id": "D176",
+		"title_ar": "الخشبة",
+		"title_en": "The stage",
+		"scene_ar": "الأربعاء، الكواليس، وخمس دقائق قبل أول ضوء.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Five minutes, and my hands are cold.",
+				"ar": "خمس دقائق، ويداي باردتان."
+			},
+			{
+				"who": "B",
+				"en": "Everyone's hands are cold. Mine have been cold since the audition.",
+				"ar": "يدا الجميع باردتان. يداي باردتان منذ اختبار الأداء."
+			},
+			{
+				"who": "A",
+				"en": "You were terrified at the audition.",
+				"ar": "كنتِ مرعوبة في اختبار الأداء."
+			},
+			{
+				"who": "B",
+				"en": "I was terrified and I got the part, which proves nothing.",
+				"ar": "كنت مرعوبة وحصلت على الدور، وهذا لا يثبت شيئًا."
+			},
+			{
+				"who": "A",
+				"en": "It proves the fright does not show.",
+				"ar": "يثبت أن الخوف المفاجئ لا يظهر."
+			},
+			{
+				"who": "B",
+				"en": "The fright shows for three seconds. Then the scene takes over.",
+				"ar": "الخوف المفاجئ يظهر ثلاث ثوانٍ. ثم يستولي المشهد."
+			},
+			{
+				"who": "A",
+				"en": "And the stammer?",
+				"ar": "والتلعثم؟"
+			},
+			{
+				"who": "B",
+				"en": "I stammer in the rehearsal and never in the performance. The room fixes it.",
+				"ar": "أتلعثم في التمرين ولا أتلعثم في العرض. القاعة تصلحه."
+			},
+			{
+				"who": "A",
+				"en": "I have one line I cannot recall.",
+				"ar": "عندي جملة واحدة لا أستطيع استدعاءها."
+			},
+			{
+				"who": "B",
+				"en": "Which one?",
+				"ar": "أي جملة؟"
+			},
+			{
+				"who": "A",
+				"en": "The one after the beat, when the door opens.",
+				"ar": "التي بعد الوقفة، حين يُفتح الباب."
+			},
+			{
+				"who": "B",
+				"en": "Then do not recall it. Walk through the door and let the line come.",
+				"ar": "إذن لا تستدعيها. اعبر الباب ودعي الجملة تأتي."
+			},
+			{
+				"who": "A",
+				"en": "And if it does not come?",
+				"ar": "وإن لم تأتِ؟"
+			},
+			{
+				"who": "B",
+				"en": "The stage manager will prompt you, and nobody in the room will know.",
+				"ar": "سيلقّنك مدير المسرح، ولن يعرف أحد في القاعة."
+			},
+			{
+				"who": "A",
+				"en": "That is the only reason I agreed to the mask.",
+				"ar": "هذا السبب الوحيد الذي جعلني أوافق على القناع."
+			},
+			{
+				"who": "B",
+				"en": "The mask is why the expression has to be in the voice.",
+				"ar": "القناع هو السبب في أن التعبير يجب أن يكون في الصوت."
+			},
+			{
+				"who": "A",
+				"en": "Then I will call out the last line.",
+				"ar": "إذن سأرفع صوتي بالجملة الأخيرة."
+			},
+			{
+				"who": "B",
+				"en": "Call it out, and let the room see that you chose it.",
+				"ar": "ارفعي صوتك بها، ودعي القاعة ترى أنك اخترتها."
+			},
+			{
+				"who": "A",
+				"en": "Do you think one of us stands out tonight?",
+				"ar": "أتظنين أن أحدنا سيبرز الليلة؟"
+			},
+			{
+				"who": "B",
+				"en": "One of us always stands out, and it is never the one who decided to.",
+				"ar": "أحدنا يبرز دائمًا، وهو ليس من قرّر ذلك أبدًا."
+			},
+			{
+				"who": "A",
+				"en": "The light is going.",
+				"ar": "الضوء يذهب."
+			},
+			{
+				"who": "B",
+				"en": "Take the breath now, in the wings, and not on the mark.",
+				"ar": "خذي النفَس الآن، في الكواليس، لا على العلامة."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u27.ts
+var B2U27_AR = {
+	"B2U27-1": "تكرار",
+	"B2U27-2": "يلقّن",
+	"B2U27-3": "حركة",
+	"B2U27-4": "تدريب متكرر",
+	"B2U27-5": "يقتبس ويعدّل",
+	"B2U27-6": "يتذكّر ويستدعي",
+	"B2U27-7": "اختبار أداء",
+	"B2U27-8": "النص",
+	"B2U27-9": "مشهد",
+	"B2U27-10": "زيّ",
+	"B2U27-11": "ديكور",
+	"B2U27-12": "قناع",
+	"B2U27-13": "كاتب المسرحية",
+	"B2U27-14": "مكياج",
+	"B2U27-15": "إيماءة",
+	"B2U27-16": "همسة",
+	"B2U27-17": "وقفة",
+	"B2U27-18": "صفير",
+	"B2U27-19": "علو الصوت",
+	"B2U27-20": "تعبير",
+	"B2U27-21": "نفَس",
+	"B2U27-22": "توتّر",
+	"B2U27-23": "مرعوب",
+	"B2U27-24": "خوف مفاجئ",
+	"B2U27-25": "يرتجف",
+	"B2U27-26": "يتلعثم",
+	"B2U27-27": "توتّر مشحون",
+	"B2U27-28": "عزف أو غناء منفرد",
+	"B2U27-29": "يصفّق",
+	"B2U27-30": "ينحني",
+	"B2U27-31": "يهتف",
+	"B2U27-32": "محترف",
+	"B2U27-33": "يرفع صوته بالجملة",
+	"B2U27-34": "يبرز",
+	"B2U27-35": "يمرّ على المشهد ببطء"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -63999,7 +64971,8 @@ var UNITS = [
 	B2U23,
 	B2U24,
 	B2U25,
-	B2U26
+	B2U26,
+	B2U27
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -64041,7 +65014,8 @@ var AR_FILES = {
 	B2U23: B2U23_AR,
 	B2U24: B2U24_AR,
 	B2U25: B2U25_AR,
-	B2U26: B2U26_AR
+	B2U26: B2U26_AR,
+	B2U27: B2U27_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -64094,7 +65068,8 @@ var D = {
 		B2U23_UNIT,
 		B2U24_UNIT,
 		B2U25_UNIT,
-		B2U26_UNIT
+		B2U26_UNIT,
+		B2U27_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -64140,7 +65115,8 @@ var D = {
 		...B2U23_GRAMMAR,
 		...B2U24_GRAMMAR,
 		...B2U25_GRAMMAR,
-		...B2U26_GRAMMAR
+		...B2U26_GRAMMAR,
+		...B2U27_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -64186,7 +65162,8 @@ var D = {
 		...B2U23_DIALOGUES,
 		...B2U24_DIALOGUES,
 		...B2U25_DIALOGUES,
-		...B2U26_DIALOGUES
+		...B2U26_DIALOGUES,
+		...B2U27_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -64232,7 +65209,8 @@ var D = {
 		...B2U23_PATTERNS,
 		...B2U24_PATTERNS,
 		...B2U25_PATTERNS,
-		...B2U26_PATTERNS
+		...B2U26_PATTERNS,
+		...B2U27_PATTERNS
 	]
 };
 // src/ar.ts
@@ -70261,6 +71239,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\""
 		}
 	],
+	D174: [
+		{
+			q: "In Listening 1, what is the director's note about the entrance?",
+			options: [
+				"Nadia should take one step forward.",
+				"Nadia should stand still and let the room wait.",
+				"Nadia should whisper the first line.",
+				"Nadia should wait for the laugh."
+			],
+			answer: 1,
+			why: "\"The note is: stand still and let the room wait.\""
+		},
+		{
+			q: "In Listening 1, what does the director say about Nadia's trembling hands?",
+			options: [
+				"She should hide them.",
+				"She should hold still with trembling hands.",
+				"She should leave the stage.",
+				"She should take a longer pause."
+			],
+			answer: 1,
+			why: "\"Then hold still with trembling hands. The audience sees the choice, not the hands.\""
+		},
+		{
+			q: "In Listening 1, where does the director want the breath taken?",
+			options: [
+				"On the mark.",
+				"In the wings.",
+				"After the door opens.",
+				"After the first line."
+			],
+			answer: 1,
+			why: "\"Take it in the wings, not on the mark.\""
+		}
+	],
+	D175: [
+		{
+			q: "In Listening 2, why can Rami not take the cue on the line?",
+			options: [
+				"He cannot hear the line in time from where he stands.",
+				"He does not know the script.",
+				"The line is too quiet for him.",
+				"Salma gives the line herself."
+			],
+			answer: 0,
+			why: "\"The movement is what I can see from here. The line I hear late.\""
+		},
+		{
+			q: "In Listening 2, what does Salma say about a guessed cue?",
+			options: [
+				"It is better than a late one.",
+				"It is worse than a late one.",
+				"It is the same as a late one.",
+				"It is the only cue in the dark."
+			],
+			answer: 1,
+			why: "\"Never guess a cue; a guessed cue is worse than a late one.\""
+		},
+		{
+			q: "In Listening 2, when does the blackout come?",
+			options: [
+				"After the last bow.",
+				"Before the last line.",
+				"With the second whistle.",
+				"When the scenery moves."
+			],
+			answer: 0,
+			why: "\"The blackout waits for the last bow.\""
+		}
+	],
+	D176: [
+		{
+			q: "In Listening 3, what does Mariam say the fright does?",
+			options: [
+				"It shows for three seconds.",
+				"It lasts the whole first scene.",
+				"It never shows.",
+				"It comes back at the interval."
+			],
+			answer: 0,
+			why: "\"The fright shows for three seconds. Then the scene takes over.\""
+		},
+		{
+			q: "In Listening 3, what does Mariam tell Nadia to do about the line she cannot recall?",
+			options: [
+				"Write it on her hand.",
+				"Walk through the door and let the line come.",
+				"Ask the stage manager for it now.",
+				"Cut the line."
+			],
+			answer: 1,
+			why: "\"Then do not recall it. Walk through the door and let the line come.\""
+		},
+		{
+			q: "In Listening 3, what does Mariam say about standing out?",
+			options: [
+				"It is never the one who decided to.",
+				"It is always the loudest actor.",
+				"It happens in the rehearsal.",
+				"It is decided by the playwright."
+			],
+			answer: 0,
+			why: "\"One of us always stands out, and it is never the one who decided to.\""
+		}
+	],
 	D171: [
 		{
 			q: "In Listening 1, what does Mariam say about the straight bowls?",
@@ -71073,6 +72156,18 @@ var LISTEN_ROLES = {
 		a: "رامي",
 		b: "هناء"
 	},
+	D174: {
+		a: "نادية",
+		b: "طارق"
+	},
+	D175: {
+		a: "سلمى",
+		b: "رامي"
+	},
+	D176: {
+		a: "نادية",
+		b: "مريم"
+	},
 	D169: {
 		a: "رامي",
 		b: "سلمى"
@@ -71258,6 +72353,9 @@ var DLG_AUDIO = {
 	D171: "/assets/D171-KWyMznZN.mp3",
 	D172: "/assets/D172-C2rQQU2f.mp3",
 	D173: "/assets/D173-CW-QsvKT.mp3",
+	D174: "/assets/D174-CfoKT7l8.mp3",
+	D175: "/assets/D175-DvXMuc7q.mp3",
+	D176: "/assets/D176-BL3abkq8.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -76090,6 +77188,181 @@ var B2U26_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u27exam.ts
+var B2U27_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ is the work: the tenth time is the first time it is the same.",
+		"options": [
+			"Repetition",
+			"Tension",
+			"Volume",
+			"Scenery"
+		],
+		"answer": 0,
+		"why": "Repetition is doing it again until the tenth time is the same as the first."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The stage manager ___ her from the side when she lost the line.",
+		"options": [
+			"clapped",
+			"prompted",
+			"bowed",
+			"cheered"
+		],
+		"answer": 1,
+		"why": "To prompt is to say the next words when the actor has lost them."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is the small silence that holds the line before the answer.",
+		"options": [
+			"whistle",
+			"mask",
+			"beat",
+			"nod"
+		],
+		"answer": 2,
+		"why": "The beat is the small silence that holds the line before the answer."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "With the ___ on, the voice has to do the acting.",
+		"options": [
+			"script",
+			"mask",
+			"costume",
+			"drill"
+		],
+		"answer": 1,
+		"why": "The mask covers the face, so the voice has to carry the expression."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ came to the last rehearsal and said nothing until the end.",
+		"options": [
+			"playwright",
+			"scenery",
+			"audition",
+			"solo"
+		],
+		"answer": 0,
+		"why": "The playwright is the person who wrote the play."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "A ___ is the same at the fortieth performance as at the first.",
+		"options": [
+			"professional",
+			"terrified",
+			"nervous",
+			"amateur"
+		],
+		"answer": 0,
+		"why": "A professional is held to the same standard at the fortieth performance."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence reduces “the actor who is standing by the door” correctly?",
+		"options": [
+			"The actor who standing by the door is the understudy.",
+			"The actor stands by the door is the understudy.",
+			"The actor standing by the door is the understudy.",
+			"The actor stood by the door is the understudy."
+		],
+		"answer": 2,
+		"why": "who is standing becomes standing: the relative pronoun and the auxiliary both go."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence cannot be reduced to an -ing clause?",
+		"options": [
+			"The pages which are lying on the table are the new script.",
+			"The woman who is singing the solo was here yesterday.",
+			"The play which was written in 1998 is still performed.",
+			"The man who is walking to the mark is the director."
+		],
+		"answer": 2,
+		"why": "A passive relative (which was built) cannot take -ing; it would need being built."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **stand up** correctly?",
+		"options": [
+			"He stood up him when the director came in.",
+			"She stood up the chair and left.",
+			"He stood up when the director came in.",
+			"He stood when up the director came in."
+		],
+		"answer": 2,
+		"why": "stand up takes no object here: he stood up, not he stood up him."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **walk through** to mean rehearse slowly?",
+		"options": [
+			"We walk through the scene at half speed before we play it.",
+			"We walk through the scene to the exit.",
+			"We walk through the scene quickly to catch the bus.",
+			"We walk the scene through at half speed."
+		],
+		"answer": 0,
+		"why": "walk through means to rehearse slowly; the other sentences use walk through as plain movement."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what does the director ask Nadia to do at the entrance?",
+		"options": [
+			"Take one step forward.",
+			"Stand still and let the room wait.",
+			"Whisper the first line.",
+			"Wait for the laugh."
+		],
+		"answer": 1,
+		"why": "\"Stand still and let the room wait.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does Salma say about a guessed cue?",
+		"options": [
+			"It is better than a late one.",
+			"It is worse than a late one.",
+			"It is the same as a late one.",
+			"It is the only cue in the dark."
+		],
+		"answer": 1,
+		"why": "\"Never guess a cue; a guessed cue is worse than a late one.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does Mariam say about standing out?",
+		"options": [
+			"It is never the one who decided to.",
+			"It is always the loudest actor.",
+			"It happens in the rehearsal.",
+			"It is decided by the playwright."
+		],
+		"answer": 0,
+		"why": "\"One of us always stands out, and it is never the one who decided to.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -76143,7 +77416,8 @@ var UNIT_DIALOGUE = {
 	B2U23: "D162",
 	B2U24: "D165",
 	B2U25: "D168",
-	B2U26: "D171"
+	B2U26: "D171",
+	B2U27: "D174"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -76422,6 +77696,11 @@ var UNIT_TEXTS = {
 		"D171",
 		"D172",
 		"D173"
+	],
+	B2U27: [
+		"D174",
+		"D175",
+		"D176"
 	]
 };
 // src/UnitExam.tsx
@@ -76473,6 +77752,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U27") return B2U27_EXAM.map(resolveStored);
 	if (unitId === "B2U26") return B2U26_EXAM.map(resolveStored);
 	if (unitId === "B2U25") return B2U25_EXAM.map(resolveStored);
 	if (unitId === "B2U24") return B2U24_EXAM.map(resolveStored);

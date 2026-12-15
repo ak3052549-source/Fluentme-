@@ -1,0 +1,176 @@
+// The 13-item unit exam for B2U27: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// Every vocabulary item asks the sense its own card teaches.
+export const B2U27_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "___ is the work: the tenth time is the first time it is the same.",
+        "options": [
+            "Repetition",
+            "Tension",
+            "Volume",
+            "Scenery"
+        ],
+        "answer": 0,
+        "why": "Repetition is doing it again until the tenth time is the same as the first."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The stage manager ___ her from the side when she lost the line.",
+        "options": [
+            "clapped",
+            "prompted",
+            "bowed",
+            "cheered"
+        ],
+        "answer": 1,
+        "why": "To prompt is to say the next words when the actor has lost them."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ is the small silence that holds the line before the answer.",
+        "options": [
+            "whistle",
+            "mask",
+            "beat",
+            "nod"
+        ],
+        "answer": 2,
+        "why": "The beat is the small silence that holds the line before the answer."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "With the ___ on, the voice has to do the acting.",
+        "options": [
+            "script",
+            "mask",
+            "costume",
+            "drill"
+        ],
+        "answer": 1,
+        "why": "The mask covers the face, so the voice has to carry the expression."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ came to the last rehearsal and said nothing until the end.",
+        "options": [
+            "playwright",
+            "scenery",
+            "audition",
+            "solo"
+        ],
+        "answer": 0,
+        "why": "The playwright is the person who wrote the play."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "A ___ is the same at the fortieth performance as at the first.",
+        "options": [
+            "professional",
+            "terrified",
+            "nervous",
+            "amateur"
+        ],
+        "answer": 0,
+        "why": "A professional is held to the same standard at the fortieth performance."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence reduces “the actor who is standing by the door” correctly?",
+        "options": [
+            "The actor who standing by the door is the understudy.",
+            "The actor stands by the door is the understudy.",
+            "The actor standing by the door is the understudy.",
+            "The actor stood by the door is the understudy."
+        ],
+        "answer": 2,
+        "why": "who is standing becomes standing: the relative pronoun and the auxiliary both go."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence cannot be reduced to an -ing clause?",
+        "options": [
+            "The pages which are lying on the table are the new script.",
+            "The woman who is singing the solo was here yesterday.",
+            "The play which was written in 1998 is still performed.",
+            "The man who is walking to the mark is the director."
+        ],
+        "answer": 2,
+        "why": "A passive relative (which was built) cannot take -ing; it would need being built."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **stand up** correctly?",
+        "options": [
+            "He stood up him when the director came in.",
+            "She stood up the chair and left.",
+            "He stood up when the director came in.",
+            "He stood when up the director came in."
+        ],
+        "answer": 2,
+        "why": "stand up takes no object here: he stood up, not he stood up him."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **walk through** to mean rehearse slowly?",
+        "options": [
+            "We walk through the scene at half speed before we play it.",
+            "We walk through the scene to the exit.",
+            "We walk through the scene quickly to catch the bus.",
+            "We walk the scene through at half speed."
+        ],
+        "answer": 0,
+        "why": "walk through means to rehearse slowly; the other sentences use walk through as plain movement."
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, what does the director ask Nadia to do at the entrance?",
+        "options": [
+            "Take one step forward.",
+            "Stand still and let the room wait.",
+            "Whisper the first line.",
+            "Wait for the laugh."
+        ],
+        "answer": 1,
+        "why": "\"Stand still and let the room wait.\"",
+        "listenIndex": 1
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, what does Salma say about a guessed cue?",
+        "options": [
+            "It is better than a late one.",
+            "It is worse than a late one.",
+            "It is the same as a late one.",
+            "It is the only cue in the dark."
+        ],
+        "answer": 1,
+        "why": "\"Never guess a cue; a guessed cue is worse than a late one.\"",
+        "listenIndex": 2
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, what does Mariam say about standing out?",
+        "options": [
+            "It is never the one who decided to.",
+            "It is always the loudest actor.",
+            "It happens in the rehearsal.",
+            "It is decided by the playwright."
+        ],
+        "answer": 0,
+        "why": "\"One of us always stands out, and it is never the one who decided to.\"",
+        "listenIndex": 3
+    }
+];

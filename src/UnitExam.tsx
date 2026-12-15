@@ -31,6 +31,7 @@ import { B2U23_EXAM } from './data/b2u23exam';
 import { B2U24_EXAM } from './data/b2u24exam';
 import { B2U25_EXAM } from './data/b2u25exam';
 import { B2U26_EXAM } from './data/b2u26exam';
+import { B2U27_EXAM } from './data/b2u27exam';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
@@ -116,6 +117,9 @@ export function buildItems(unitId: string): Item[] {
         return { ...item, audioId, kind: item.kind as Item['kind'], options,
                  answer: options.indexOf(item.options[item.answer]) };
     };
+    if (unitId === 'B2U27') {
+        return B2U27_EXAM.map(resolveStored);
+    }
     if (unitId === 'B2U26') {
         return B2U26_EXAM.map(resolveStored);
     }

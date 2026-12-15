@@ -1,0 +1,33 @@
+n	headword	pos	cefrj_level	status	note
+1	repetition	noun	B2	selected	doing it again, on purpose, until it is the same every time
+2	prompt	verb	B2	selected	to say the next words when the actor has lost them
+3	movement	noun	B1	selected	the way a body moves on the stage
+4	drill	noun	A2	selected	a short exercise repeated until it is automatic
+5	adapt	verb	B1	selected	to change a book or a play so it works on the stage
+6	recall	verb	B1	selected	to bring the words back to mind
+7	audition	noun	B2	selected	the short try-out where the part is given or not
+8	script	noun	A2	selected	the pages with the words and the moves
+9	scene	noun	A2	selected	one part of the play in one place
+10	costume	noun	B2	selected	what the actor wears as the character
+11	scenery	noun	A2	selected	what stands on the stage and pretends to be a place
+12	mask	noun	B2	selected	what covers the face and takes the expression away
+13	playwright	noun	B2	selected	the person who wrote the play
+14	make-up	noun	A2	selected	what the face wears under the lights
+15	nod	noun	B2	selected	the small movement of the head that means yes or now
+16	whisper	noun	B2	selected	a voice too low for the room to hear
+17	beat	noun	B2	selected	the small silence that holds the line before the answer
+18	whistle	noun	B2	selected	the sound made through the teeth that calls the crew
+19	volume	noun	B1	selected	how loud the voice is
+20	expression	noun	A2	selected	what the face says without a word
+21	breath	noun	B1	selected	what you take before the first line
+22	nerves	noun	B2	selected	the shaking that arrives before the first line
+23	terrified	adjective	B1	selected	so frightened that the body forgets its training
+24	fright	noun	B1	selected	the sudden fear at the moment the lights go up
+25	tremble	verb	B1	selected	to shake without deciding to
+26	stammer	verb	B2	selected	to lose the first sound of a word and repeat it
+27	tension	noun	B1	selected	what the room holds while the scene is played
+28	solo	noun	B2	selected	the part sung or played by one person alone
+29	clap	verb	B2	selected	to hit the hands together for the actor
+30	bow	verb	B1	selected	to bend forward at the end, to the room
+31	cheer	verb	A2	selected	to shout approval, louder than clapping
+32	professional	adjective	B2	selected	paid for the work, and held to a higher standard
