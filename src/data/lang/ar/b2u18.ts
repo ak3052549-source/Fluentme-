@@ -1,7 +1,7 @@
 // Arabic meanings for B2U18, keyed by card id.
 export const B2U18_AR: Record<string, string> = {
     "B2U18-1": "عطل",
-    "B2U18-2": "انهيار",
+    "B2U18-2": "تعطّل",
     "B2U18-3": "يتجمّد",
     "B2U18-4": "قابس",
     "B2U18-5": "ينسدّ",

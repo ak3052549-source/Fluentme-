@@ -1,0 +1,1010 @@
+{
+ "B2U18-1-natural.mp3": {
+  "bytes": 13000,
+  "key": "e951c45f737327cdf63b1c8ea733080d",
+  "sha256": "c7fad833ca33ba2c1439cd89a19cb4b28a31f006da3d442b95a90939aa66bb9f",
+  "slot": "natural",
+  "text": "fault"
+ },
+ "B2U18-1-slow.mp3": {
+  "bytes": 16344,
+  "key": "3c67a8e45099ffa784a05526f6817247",
+  "sha256": "9021033f3fad84490cc3884a2a9d7e3bb6dade48773ef2ce7e0263c2094a24ac",
+  "slot": "slow",
+  "text": "fault"
+ },
+ "B2U18-1.carrier.wav": {
+  "bytes": 0,
+  "key": "e88f71c72b44026dec18b93a776c4dad",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is fault"
+ },
+ "B2U18-10-natural.mp3": {
+  "bytes": 10911,
+  "key": "6a796869f990f3a38df4bbdae367b4eb",
+  "sha256": "d92e77b303957815763ecf5a64e138c897b04796a20e39e34c41df7a6e44bf45",
+  "slot": "natural",
+  "text": "mend"
+ },
+ "B2U18-10-slow.mp3": {
+  "bytes": 14254,
+  "key": "bbf45d0a92367932cfa51ff8d9201c8b",
+  "sha256": "7d7493cd5490aade667afef2b03ccaacfe2eb332448325b96c4ed7b1472f0d58",
+  "slot": "slow",
+  "text": "mend"
+ },
+ "B2U18-10.carrier.wav": {
+  "bytes": 0,
+  "key": "c550ab9344449aaafd351e1c0c793c1e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is mend"
+ },
+ "B2U18-11-natural.mp3": {
+  "bytes": 8403,
+  "key": "c128b89d7778e913763167d5e21dccc3",
+  "sha256": "7e7821a96398efcec2dca36f295984a3fe5572ba38fbf5cfd1d11d91a97ee781",
+  "slot": "natural",
+  "text": "bulb"
+ },
+ "B2U18-11-slow.mp3": {
+  "bytes": 11328,
+  "key": "c6387e6cb33b96df28d5f33912cdc55a",
+  "sha256": "55d4b4699e83739c144e8806f84224987f73a321d545fa221c4ccb8954c3f686",
+  "slot": "slow",
+  "text": "bulb"
+ },
+ "B2U18-11.carrier.wav": {
+  "bytes": 0,
+  "key": "1347d5eccc6dede36573ebaa49b625ee",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is bulb"
+ },
+ "B2U18-12-natural.mp3": {
+  "bytes": 14254,
+  "key": "45f930f63afa692e7392c6e4f2eb7575",
+  "sha256": "5e9b113c9da0dab8703c15b15b4858fe8ddf770cc4c961cc8bf7fcabfc12981b",
+  "slot": "natural",
+  "text": "kettle"
+ },
+ "B2U18-12-slow.mp3": {
+  "bytes": 18434,
+  "key": "7f003c1bfe4048e929644e8e68bc7ba0",
+  "sha256": "da9d62d7716a06cb868f7e476324ef0b58e939447e7963f6821e5370a73e6f51",
+  "slot": "slow",
+  "text": "kettle"
+ },
+ "B2U18-12.carrier.wav": {
+  "bytes": 0,
+  "key": "c348fbe85717c67c6fab1a69746e4481",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is kettle"
+ },
+ "B2U18-13-natural.mp3": {
+  "bytes": 16762,
+  "key": "70581f3cc51b0adbbf11cf7f0755efa6",
+  "sha256": "f98ed111094d16a2834378408da3d7c285e3840f486912830b9d9189a5120015",
+  "slot": "natural",
+  "text": "dishwasher"
+ },
+ "B2U18-13-slow.mp3": {
+  "bytes": 19688,
+  "key": "60cfcdf1bbfe220691e534e60d3989d0",
+  "sha256": "bd9afc3b76e0ae04a1192be23d5147e3342e8616478d6a04539d059ee395ca14",
+  "slot": "slow",
+  "text": "dishwasher"
+ },
+ "B2U18-13.carrier.wav": {
+  "bytes": 0,
+  "key": "877c41f59f6d69b521797bd718f76e19",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is dishwasher"
+ },
+ "B2U18-14-natural.mp3": {
+  "bytes": 18016,
+  "key": "7b753065c9c2eef0c827eb8b85c5e644",
+  "sha256": "26f8b8a0a683e6ed4067483bb1caf5002b027a71603f145a9e66db892998fba5",
+  "slot": "natural",
+  "text": "refrigerator"
+ },
+ "B2U18-14-slow.mp3": {
+  "bytes": 22195,
+  "key": "33db66d75391b61de48a807925e85cb2",
+  "sha256": "ab59dab56a7252e781ae16930ea3a8738357c07096d33da08b6ac1f63bf854eb",
+  "slot": "slow",
+  "text": "refrigerator"
+ },
+ "B2U18-14.carrier.wav": {
+  "bytes": 0,
+  "key": "366b29312c1f47c54f95e2d726962915",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is refrigerator"
+ },
+ "B2U18-15-natural.mp3": {
+  "bytes": 18016,
+  "key": "965054e7f9f2a2adfd937ea9fc979662",
+  "sha256": "987f5ed86ff1867f6e965a1d120e941e0478253cecb17ccbb21ded154d09fc40",
+  "slot": "natural",
+  "text": "washing machine"
+ },
+ "B2U18-15-slow.mp3": {
+  "bytes": 23449,
+  "key": "f8afffecf7c10d83f09384dd530dc3cc",
+  "sha256": "87b49478d3f2b7db443f09cbd5b89bec3b56ec6be2cc88b3e9c9a6033d69f277",
+  "slot": "slow",
+  "text": "washing machine"
+ },
+ "B2U18-15.carrier.wav": {
+  "bytes": 0,
+  "key": "cb5b3f61ca88f50d0f243e32221e031c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is washing machine"
+ },
+ "B2U18-16-natural.mp3": {
+  "bytes": 14254,
+  "key": "7ae8eba96b9ab56c24d4b5d9ad1acd7f",
+  "sha256": "7f3bb615f2492f2f97592bc01ec9f8767432ced782d7d2ddd3dd68f8bf05e157",
+  "slot": "natural",
+  "text": "heating"
+ },
+ "B2U18-16-slow.mp3": {
+  "bytes": 18434,
+  "key": "dd9227e1e75d144a9f32ec239df66859",
+  "sha256": "edbbb9cb745dba3158bd9e99962025e054ca2a4f53767fac3f10913eed64159c",
+  "slot": "slow",
+  "text": "heating"
+ },
+ "B2U18-16.carrier.wav": {
+  "bytes": 0,
+  "key": "2d0713a31ab62e6e7cb570abb23b163e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is heating"
+ },
+ "B2U18-17-natural.mp3": {
+  "bytes": 15926,
+  "key": "f228769a23b0b1cbbed8392725647c76",
+  "sha256": "56469790cbdaee65cb29b6ef7ab3fc3bb6875b0ede15fa7ee2215b4ad798b265",
+  "slot": "natural",
+  "text": "mechanical"
+ },
+ "B2U18-17-slow.mp3": {
+  "bytes": 18852,
+  "key": "0009a797dde709ccb6e76e822d87aefd",
+  "sha256": "cf74aad4f649aa34b1f3a2d94a397b75ffffcaa9699037c280464986fd59373e",
+  "slot": "slow",
+  "text": "mechanical"
+ },
+ "B2U18-17.carrier.wav": {
+  "bytes": 0,
+  "key": "b10ff2bca6ca498643ff657a4b07cd53",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is mechanical"
+ },
+ "B2U18-18-natural.mp3": {
+  "bytes": 14254,
+  "key": "f50116509f8f104189504d6eda84318b",
+  "sha256": "2c2b3c76338b19590eb4472addff8d53fbbb57877750a937d69005ab0f45649d",
+  "slot": "natural",
+  "text": "waterproof"
+ },
+ "B2U18-18-slow.mp3": {
+  "bytes": 18016,
+  "key": "b6c5e89f5f74f7ff72bf48a37a54d1d0",
+  "sha256": "ecd6e2a7c4769144005fae3464a95e06fd9dfaf34d34541488513621e1338d67",
+  "slot": "slow",
+  "text": "waterproof"
+ },
+ "B2U18-18.carrier.wav": {
+  "bytes": 0,
+  "key": "cd535b84a3655cdc2114dab192855f2b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is waterproof"
+ },
+ "B2U18-19-natural.mp3": {
+  "bytes": 17180,
+  "key": "da34580eb9ce015d9ea49d22d28c4bf4",
+  "sha256": "b84482353dc46d7de01622d0a697b29f7360259fc582201d79b4688b24de6ffb",
+  "slot": "natural",
+  "text": "self-service"
+ },
+ "B2U18-19-slow.mp3": {
+  "bytes": 21359,
+  "key": "5042b8b456b9551de61456e145f25166",
+  "sha256": "b2f6ac282c4d70cf02f213a58ac4c0c17e40bf3c7b12f22967317aa9f0809f7d",
+  "slot": "slow",
+  "text": "self-service"
+ },
+ "B2U18-19.carrier.wav": {
+  "bytes": 0,
+  "key": "1a8081566757d0e29daf41f6845cf65d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is self-service"
+ },
+ "B2U18-2-natural.mp3": {
+  "bytes": 16762,
+  "key": "34d9edf2f20571aa392e1f20b79e9595",
+  "sha256": "b4a1e2aa0c0c54c7ecf42cd80b95755b2a656bb5944a2e786dba5795959aef4f",
+  "slot": "natural",
+  "text": "breakdown"
+ },
+ "B2U18-2-slow.mp3": {
+  "bytes": 20942,
+  "key": "f85549afb8486fb519b8cfa5e0ef2fe3",
+  "sha256": "49786b8010e57a8a4fc5c363dae6f8ffeae1edd9042c5c1354e7723f02f7c685",
+  "slot": "slow",
+  "text": "breakdown"
+ },
+ "B2U18-2.carrier.wav": {
+  "bytes": 0,
+  "key": "e32caeebc83fa275ef54939d1b59b1a9",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is breakdown"
+ },
+ "B2U18-20-natural.mp3": {
+  "bytes": 14672,
+  "key": "486263e5af79c6e765546abfbe567ab3",
+  "sha256": "553abd2edfab75ea6751acd735baf5e801c161f7573b736e032191fc1d55adb0",
+  "slot": "natural",
+  "text": "shut down"
+ },
+ "B2U18-20-slow.mp3": {
+  "bytes": 19688,
+  "key": "a89ffdbc1a78f40929205eda8aec9b54",
+  "sha256": "a611ca46787b3e816c784ffdbf3095ee219c92df4cf7ae689cf0820189ceda5b",
+  "slot": "slow",
+  "text": "shut down"
+ },
+ "B2U18-20.carrier.wav": {
+  "bytes": 0,
+  "key": "f385e0d82d7bf3139991ea9cbc14a098",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is shut down"
+ },
+ "B2U18-21-natural.mp3": {
+  "bytes": 15090,
+  "key": "11cc24f26721084818b2b0abbc9b72e7",
+  "sha256": "53c6ff6fad73926d33df6af8216f4cd9daf479c618a7d478c8003adcb38c5912",
+  "slot": "natural",
+  "text": "break down"
+ },
+ "B2U18-21-slow.mp3": {
+  "bytes": 19688,
+  "key": "7f03f326f2c52bfdcdff29a77bd4919c",
+  "sha256": "d96c6ffff998529ad9ca5bd29814902b88ed6518f6042b36dde16c7146c4bf05",
+  "slot": "slow",
+  "text": "break down"
+ },
+ "B2U18-21.carrier.wav": {
+  "bytes": 0,
+  "key": "1876ab71c8d13f1c57ecce9745f141fc",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is break down"
+ },
+ "B2U18-22-natural.mp3": {
+  "bytes": 15508,
+  "key": "84fed026613747a54539ce74fbe2732c",
+  "sha256": "59b6f5b05eda78f7aebf0681ee77d0ab71cebc55cecde591a0491d69017603dc",
+  "slot": "natural",
+  "text": "respond"
+ },
+ "B2U18-22-slow.mp3": {
+  "bytes": 18016,
+  "key": "22f0c313ce50919a19e464b7d3720833",
+  "sha256": "4a75e26ef94171c1add8df37375dd21c4b12f765ba64267f81b1af3896dd3583",
+  "slot": "slow",
+  "text": "respond"
+ },
+ "B2U18-22.carrier.wav": {
+  "bytes": 0,
+  "key": "232a1483539b7bcef90de5e80b727866",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is respond"
+ },
+ "B2U18-23-natural.mp3": {
+  "bytes": 13836,
+  "key": "d06e7a7213ec0278cbfb54f6e42ee8a1",
+  "sha256": "1aeaa6acd494ea3f9e364adf8eb4ed8e45611ece32bbb8c30f9a787364e62134",
+  "slot": "natural",
+  "text": "await"
+ },
+ "B2U18-23-slow.mp3": {
+  "bytes": 17180,
+  "key": "d78104eb465a28b21bd6c1c88f03a26a",
+  "sha256": "859a7f1cc51560196b0a4d4fd37f16a9d236e57698f25303f94d19a465369383",
+  "slot": "slow",
+  "text": "await"
+ },
+ "B2U18-23.carrier.wav": {
+  "bytes": 0,
+  "key": "1553def6765241004991acb8e856857d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is await"
+ },
+ "B2U18-24-natural.mp3": {
+  "bytes": 14254,
+  "key": "13031095bacf9fa98bf37dbf794ecc28",
+  "sha256": "fea6ec996e1d6566233d0834a9697e10e6864130fda79e0554c17219d5d9365d",
+  "slot": "natural",
+  "text": "appoint"
+ },
+ "B2U18-24-slow.mp3": {
+  "bytes": 18016,
+  "key": "36d210cd164f415a4c2f7865f95f7e96",
+  "sha256": "75486bb23223ad3f9029b3b25d1f08593dc7913188d1bec758efb672308e8319",
+  "slot": "slow",
+  "text": "appoint"
+ },
+ "B2U18-24.carrier.wav": {
+  "bytes": 0,
+  "key": "8e60df83ff1dd3dbed717daf50a08a53",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is appoint"
+ },
+ "B2U18-25-natural.mp3": {
+  "bytes": 15926,
+  "key": "f5e7191f9964537b2f0931771624bfcd",
+  "sha256": "c3d9a05175d53063ca86e96c3c37520fbe694431e7e51591589ecb872f3b0a2b",
+  "slot": "natural",
+  "text": "scheduled"
+ },
+ "B2U18-25-slow.mp3": {
+  "bytes": 20942,
+  "key": "ce7fdbd6c97ea514c36d30f1244d7efe",
+  "sha256": "d507acf9474118f05d69510483e912736d1209621b5b8451f723c2b302e2bf46",
+  "slot": "slow",
+  "text": "scheduled"
+ },
+ "B2U18-25.carrier.wav": {
+  "bytes": 0,
+  "key": "44c5fc6f6ca83b6b5e4107207e38e4ba",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is scheduled"
+ },
+ "B2U18-26-natural.mp3": {
+  "bytes": 15926,
+  "key": "d30c885b907b6a79f980e37f6898d819",
+  "sha256": "a07f31a59112b9e18c4cd94616b750b3a37d78866ca722f98aa1c4e288ea7418",
+  "slot": "natural",
+  "text": "confirmation"
+ },
+ "B2U18-26-slow.mp3": {
+  "bytes": 19688,
+  "key": "036bb59d201dc96ccb82e11c97bdf04b",
+  "sha256": "bd6e6e8eb6229f50728b20fc68cac74c1b492ed564408257299976a46dea7a25",
+  "slot": "slow",
+  "text": "confirmation"
+ },
+ "B2U18-26.carrier.wav": {
+  "bytes": 0,
+  "key": "4542a2efd0a8e367b46250de8151a57c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is confirmation"
+ },
+ "B2U18-27-natural.mp3": {
+  "bytes": 13418,
+  "key": "2a2df7fa41be75ba10e9f8f24ab6cc58",
+  "sha256": "a4a5deb4fbdd1d879a9f247ccd1ff5ec3a7acd8f603d868c029304f5060ebfa6",
+  "slot": "natural",
+  "text": "proof"
+ },
+ "B2U18-27-slow.mp3": {
+  "bytes": 16344,
+  "key": "266ab680e17ed09493699bc24e64b12b",
+  "sha256": "66218fc15192389a422688dd94530e7766752b9125fbbfdeba1837e48abbd8fd",
+  "slot": "slow",
+  "text": "proof"
+ },
+ "B2U18-27.carrier.wav": {
+  "bytes": 0,
+  "key": "ac66f7540f0957e181595074c70d636e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is proof"
+ },
+ "B2U18-28-natural.mp3": {
+  "bytes": 15090,
+  "key": "a338e81984814138f6b3f872154744ff",
+  "sha256": "d28b610637ead483b56cd99994b1dedf6d5eb4b59fa74496fa754f839625a5b8",
+  "slot": "natural",
+  "text": "unavailable"
+ },
+ "B2U18-28-slow.mp3": {
+  "bytes": 18852,
+  "key": "df218e6daa310aaf4924066ddf5fb645",
+  "sha256": "b76b95ca3a1e53f9f07d05d293011d3453f456e2c6fa686ceb4b6da1c33c6c41",
+  "slot": "slow",
+  "text": "unavailable"
+ },
+ "B2U18-28.carrier.wav": {
+  "bytes": 0,
+  "key": "714a464909815cfe0d1d15c8f6e93998",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is unavailable"
+ },
+ "B2U18-29-natural.mp3": {
+  "bytes": 14672,
+  "key": "ac793409eb67d43c8fcad6b1884c8024",
+  "sha256": "820ffd2b81910b1886b72fba761bfd43ad5becc6d6d8dec38764a207925e7c1d",
+  "slot": "natural",
+  "text": "annoying"
+ },
+ "B2U18-29-slow.mp3": {
+  "bytes": 15926,
+  "key": "bbf93b84be2bad649ba698d2b173b83b",
+  "sha256": "9c2e393f362232ab1b8a93b021d5f62b1def433d7178f408a49547898a180b9e",
+  "slot": "slow",
+  "text": "annoying"
+ },
+ "B2U18-29.carrier.wav": {
+  "bytes": 0,
+  "key": "673d1f544e75a2f8953a53b450c3bf83",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is annoying"
+ },
+ "B2U18-3-natural.mp3": {
+  "bytes": 14672,
+  "key": "56e99e95f49111bdb7764e6fbcff8b32",
+  "sha256": "78190f0cb63868e2eae365f0ad94e71b749c72ad093ea34f0e5b812b920ecda4",
+  "slot": "natural",
+  "text": "freeze"
+ },
+ "B2U18-3-slow.mp3": {
+  "bytes": 18852,
+  "key": "c1f3cacd0613d3e89f411aedf4cab0a0",
+  "sha256": "fbf03832d9a987739af6936ad09daa5b451013e50cd2e69d70cdf1837e856c83",
+  "slot": "slow",
+  "text": "freeze"
+ },
+ "B2U18-3.carrier.wav": {
+  "bytes": 0,
+  "key": "a15b11a1dd818bb7084ef93038833314",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is freeze"
+ },
+ "B2U18-30-natural.mp3": {
+  "bytes": 15926,
+  "key": "8492ceedeb78bc3a15430ef65b71baaa",
+  "sha256": "cf0b013a9847685ef35e3df776ea955891ecf39333c331fa7a78c983b9cf2246",
+  "slot": "natural",
+  "text": "frustrated"
+ },
+ "B2U18-30-slow.mp3": {
+  "bytes": 19270,
+  "key": "2ce43b9477d9d895dcb34dfb2b66d330",
+  "sha256": "db0f8c4c1b14f44a08614647888562e6e53442a3f1046107ffbdb7a8d7812c7c",
+  "slot": "slow",
+  "text": "frustrated"
+ },
+ "B2U18-30.carrier.wav": {
+  "bytes": 0,
+  "key": "8fce7f195696f3623b4faf406a0a1cc1",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is frustrated"
+ },
+ "B2U18-31-natural.mp3": {
+  "bytes": 17598,
+  "key": "8b4ffbaa8c1557946e0d634e46189065",
+  "sha256": "d62a5b9e9fdd7b93254b232c78d94919c7942407133b80de90f7447b470c16a1",
+  "slot": "natural",
+  "text": "frustration"
+ },
+ "B2U18-31-slow.mp3": {
+  "bytes": 20942,
+  "key": "268cce76d0df0f129509e931d603017c",
+  "sha256": "7d6ab274a73e58cfed2aa378f714c6cfe827e90a7c441f0d09a8c3bfe8c879df",
+  "slot": "slow",
+  "text": "frustration"
+ },
+ "B2U18-31.carrier.wav": {
+  "bytes": 0,
+  "key": "bee0b164f0d9c4c2b5fff9a04e56d574",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is frustration"
+ },
+ "B2U18-32-natural.mp3": {
+  "bytes": 16344,
+  "key": "ee3f9851e40a6737a5a7c39433c02281",
+  "sha256": "109ee0d64bea397e9bc98853f650be3d562148715d6dbba54b6865e1f11272f8",
+  "slot": "natural",
+  "text": "furious"
+ },
+ "B2U18-32-slow.mp3": {
+  "bytes": 20942,
+  "key": "45dcdd9240ae719f53425fe936d4e2a2",
+  "sha256": "d35692a71768f397509cf3df5446311d2f22ebac9c4cb9a8aa957aed5cdacf28",
+  "slot": "slow",
+  "text": "furious"
+ },
+ "B2U18-32.carrier.wav": {
+  "bytes": 0,
+  "key": "d7b4970599e6455c68e0afb4de770dc1",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is furious"
+ },
+ "B2U18-33-natural.mp3": {
+  "bytes": 17180,
+  "key": "80814a46f232c7d248d9a010c532d9e6",
+  "sha256": "0819a05cacaa6762200da642a8063d5d466d2ad05666759d9e93d41c0a963efd",
+  "slot": "natural",
+  "text": "inconvenient"
+ },
+ "B2U18-33-slow.mp3": {
+  "bytes": 21777,
+  "key": "98872a6466664fba04050cb319c9eb84",
+  "sha256": "0cad6cb8aaca3234b0c73d1f80cb8ffe600959d3cbc413736840a2efdefe9d0b",
+  "slot": "slow",
+  "text": "inconvenient"
+ },
+ "B2U18-33.carrier.wav": {
+  "bytes": 0,
+  "key": "5d56463dad6895313d9e43cb3c16c8ed",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is inconvenient"
+ },
+ "B2U18-34-natural.mp3": {
+  "bytes": 15508,
+  "key": "90533e206d881eb126c8368460d29a5e",
+  "sha256": "d40c9945e2c6010911b7684c0e2f4889638ab0433d00af43b2525aa25a615101",
+  "slot": "natural",
+  "text": "useless"
+ },
+ "B2U18-34-slow.mp3": {
+  "bytes": 20942,
+  "key": "f8f72b4a77bbd44be07f20e81ce62c85",
+  "sha256": "ce2a8045d6b76ecf7ac00a74fa57619e90603a8f54246681bc97175061c23175",
+  "slot": "slow",
+  "text": "useless"
+ },
+ "B2U18-34.carrier.wav": {
+  "bytes": 0,
+  "key": "aeb22224e718ac3079ed9358326d9fe7",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is useless"
+ },
+ "B2U18-35-natural.mp3": {
+  "bytes": 16344,
+  "key": "9c1adb31e879c6c5a9003d2859b8bb08",
+  "sha256": "3c5b3ed131891a40c4ac8cede68921344ce5d1744f24ea2a6e981be6cea5c654",
+  "slot": "natural",
+  "text": "patience"
+ },
+ "B2U18-35-slow.mp3": {
+  "bytes": 21359,
+  "key": "be0ab09afc1c736361daec665662d873",
+  "sha256": "9b2b98ff74fa173d715d230d84ce456905628e54c8e072f51b6ac0471a6879ec",
+  "slot": "slow",
+  "text": "patience"
+ },
+ "B2U18-35.carrier.wav": {
+  "bytes": 0,
+  "key": "25c4996330ead66f3d5edf1b6fd7160c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is patience"
+ },
+ "B2U18-36-natural.mp3": {
+  "bytes": 14672,
+  "key": "516a055ae112f9eff4cd2bad40d35df8",
+  "sha256": "b6ef61fe238a17119d3405e1b73211a7deafbe8554cd4840176b59c213d77b0e",
+  "slot": "natural",
+  "text": "turn off"
+ },
+ "B2U18-36-slow.mp3": {
+  "bytes": 16344,
+  "key": "40287b6ffab93f9c5902f0d5f56c40a1",
+  "sha256": "42f15474d70119727a37e0e1a1b2d34290e524d7e591d154dda356d8c1b2a414",
+  "slot": "slow",
+  "text": "turn off"
+ },
+ "B2U18-36.carrier.wav": {
+  "bytes": 0,
+  "key": "ffe081cd37c091748370763a6949fefb",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is turn off"
+ },
+ "B2U18-4-natural.mp3": {
+  "bytes": 12164,
+  "key": "c1a9b80b017f06e5147d096398782df9",
+  "sha256": "d028b72ea481846508128d18b7ad9d45bd6ce7324e419da3fe0a8cd3b09e9d1a",
+  "slot": "natural",
+  "text": "plug"
+ },
+ "B2U18-4-slow.mp3": {
+  "bytes": 16344,
+  "key": "6bf8c33c7337be29f7cbc2b9f4ef56e1",
+  "sha256": "a22db3016ad236246e201dd66b81411be77b29eb5f58ceef379d7d354fdbeb26",
+  "slot": "slow",
+  "text": "plug"
+ },
+ "B2U18-4.carrier.wav": {
+  "bytes": 0,
+  "key": "40a8521701e2c921f535571b61c9c1c6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is plug"
+ },
+ "B2U18-5-natural.mp3": {
+  "bytes": 13418,
+  "key": "9328510dfb3a411296fa688a5bfbbd9f",
+  "sha256": "fff788e753b326c3338cd994c7f83447a3291314c4b1d759e9026a96e22ae264",
+  "slot": "natural",
+  "text": "clog"
+ },
+ "B2U18-5-slow.mp3": {
+  "bytes": 18016,
+  "key": "ee2e33cc0937d97eed682cec351c7963",
+  "sha256": "74f36a96af5d72eea7bc50347dea0d8bee0a40b23fa0855b572680b507836d7d",
+  "slot": "slow",
+  "text": "clog"
+ },
+ "B2U18-5.carrier.wav": {
+  "bytes": 0,
+  "key": "e6250ba344f39d7bb5b259aa2b2daa1b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is clog"
+ },
+ "B2U18-6-natural.mp3": {
+  "bytes": 12164,
+  "key": "c31fae86d89647ac417b4823647fccb6",
+  "sha256": "d6f09104651643e5303f70abd56be8eaddee02b65a19b280d2bc29812b902ffe",
+  "slot": "natural",
+  "text": "worn"
+ },
+ "B2U18-6-slow.mp3": {
+  "bytes": 15926,
+  "key": "cbbd9dec115e6ab5359cddad00a5888b",
+  "sha256": "68cfd1249a074fedbfcb8ddef2ee13749a513b006d10d515ba9fe16fec9d817f",
+  "slot": "slow",
+  "text": "worn"
+ },
+ "B2U18-6.carrier.wav": {
+  "bytes": 0,
+  "key": "2c8fd088aed6361419cf8eab231a1cc2",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is worn"
+ },
+ "B2U18-7-natural.mp3": {
+  "bytes": 13418,
+  "key": "1aadfdea32c588104cd3a5f5c8ca270b",
+  "sha256": "697adc67bf8ed0f926e2ca729217bcc8d452fc234f106feaef11bc60062e872d",
+  "slot": "natural",
+  "text": "jam"
+ },
+ "B2U18-7-slow.mp3": {
+  "bytes": 18016,
+  "key": "5adf8dad61fd666c0b2bec02bb9f8383",
+  "sha256": "b1eb97c3eb730800d6598752806c5d1329cb637f8f893c47414e3614ce57b492",
+  "slot": "slow",
+  "text": "jam"
+ },
+ "B2U18-7.carrier.wav": {
+  "bytes": 0,
+  "key": "855ac1c3d994c4c94e69b1dd54a22789",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is jam"
+ },
+ "B2U18-8-natural.mp3": {
+  "bytes": 12164,
+  "key": "ce0520d220520718e703c5308f6facad",
+  "sha256": "310c269b63ebef690276229cf7ee35b9a4d459af7315bc17138df27ea43668e9",
+  "slot": "natural",
+  "text": "stuck"
+ },
+ "B2U18-8-slow.mp3": {
+  "bytes": 16762,
+  "key": "f5e01b56e1743a4df944a7639ee42796",
+  "sha256": "e7771705711e3aa03ddf402843bbd001384fa909e76f068efdf2cfe442c02a8b",
+  "slot": "slow",
+  "text": "stuck"
+ },
+ "B2U18-8.carrier.wav": {
+  "bytes": 0,
+  "key": "0ab7e04e93190e159b8be500e4f033d8",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is stuck"
+ },
+ "B2U18-9-natural.mp3": {
+  "bytes": 11746,
+  "key": "58e0c298a9d541fc516aeeafcbc62985",
+  "sha256": "4a2596e97641c7decab96a8acee47934a20bf60224d7c4ef908009106d35f3b7",
+  "slot": "natural",
+  "text": "damaged"
+ },
+ "B2U18-9-slow.mp3": {
+  "bytes": 14672,
+  "key": "96687c97c081abc87377b7c6a208c9ed",
+  "sha256": "26791493bf6cffa8b6682b6978f08f3136da3a607c2c3c2a2351a68931150c2c",
+  "slot": "slow",
+  "text": "damaged"
+ },
+ "B2U18-9.carrier.wav": {
+  "bytes": 0,
+  "key": "2300b07af78d7da2bbb05ab77a72b83c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is damaged"
+ },
+ "B2U18S-1-sentence.mp3": {
+  "bytes": 60648,
+  "key": "fa524888c1b2a126d4f22bbc7ff42d45",
+  "sha256": "0696ab6bb8d33b14ced0324963f5678fad21591737a1bb210989d66791659425",
+  "slot": "sentence",
+  "text": "The fault is in the control board, and the board costs more than the machine"
+ },
+ "B2U18S-10-sentence.mp3": {
+  "bytes": 62319,
+  "key": "fd8743f35cbc28883efe4060ea5065a7",
+  "sha256": "c3da5eb329f791621c3e284ad604cc48d59f5c83dfad09d7ebcb94da117be308",
+  "slot": "sentence",
+  "text": "They mended it in one visit, and the visit was free under the guarantee"
+ },
+ "B2U18S-11-sentence.mp3": {
+  "bytes": 71097,
+  "key": "454a1b3cd2892c95543ff794c4fbf83b",
+  "sha256": "63d6b25cb0cad6113673c85d79fe61389607a0d60993e779d8b6c9d4e9f12d58",
+  "slot": "sentence",
+  "text": "The bulb is the cheapest fault in the house and the one people live with longest"
+ },
+ "B2U18S-12-sentence.mp3": {
+  "bytes": 58140,
+  "key": "426c0eea1577de4efc2a9f7da13748f9",
+  "sha256": "c2a0fea7b2171e9da74298c44dbb8476c890bbe1897f787eaca87e00c3237042",
+  "slot": "sentence",
+  "text": "The kettle stopped on Monday, and the shop had no more of that model"
+ },
+ "B2U18S-13-sentence.mp3": {
+  "bytes": 61066,
+  "key": "a0c3b1a8a3a6a3c4db7a875f70eb8d49",
+  "sha256": "165599250e7ca4663639b55bddb9142c88ce9ada6fe1ee2a0569dfa3c6d08cac",
+  "slot": "sentence",
+  "text": "The dishwasher leaves water at the bottom, and the filter is the reason"
+ },
+ "B2U18S-14-sentence.mp3": {
+  "bytes": 64409,
+  "key": "529d410597d0c85faaed39c70f4c1bb5",
+  "sha256": "da86306bec672388022322eb8a2b73be02e9e8b156b91bd32069888fee8b0258",
+  "slot": "sentence",
+  "text": "The refrigerator is the one machine that cannot wait until Thursday"
+ },
+ "B2U18S-15-sentence.mp3": {
+  "bytes": 48945,
+  "key": "78b1f895b10ba8b98154b45b8fe72059",
+  "sha256": "e3e65ad41c3cc6630dd04a9815821f9eab4580509bff5d1d561da0101f78bc9e",
+  "slot": "sentence",
+  "text": "The washing machine flooded the kitchen on its first wash"
+ },
+ "B2U18S-16-sentence.mp3": {
+  "bytes": 38078,
+  "key": "64e5f3c4ae1c309c23ae948b6b05237b",
+  "sha256": "439793575a0ec720dacce7b3088866512abdba6d21743a48d66e2b4373468c12",
+  "slot": "sentence",
+  "text": "The heating failed in the coldest week of the year"
+ },
+ "B2U18S-17-sentence.mp3": {
+  "bytes": 73604,
+  "key": "194600cc4a9bb31f4af7cfe03453250f",
+  "sha256": "61dd5ab4a54192844fa55b4e6547bb9ac43dc9c94e71c4bc752236455a7e1c30",
+  "slot": "sentence",
+  "text": "The fault is mechanical, not electrical, and the engineer said so at once"
+ },
+ "B2U18S-18-sentence.mp3": {
+  "bytes": 66081,
+  "key": "5d38dd01218efda76b86d69b21535906",
+  "sha256": "e513f6f7ca7d50bd18d12dbd77a05f4e05bc921ae8850ad873220875b621a5fb",
+  "slot": "sentence",
+  "text": "The guarantee says the watch is waterproof, and the fault proves it is not"
+ },
+ "B2U18S-19-sentence.mp3": {
+  "bytes": 66081,
+  "key": "903bd306aa2b4210b412a817e16ae0b8",
+  "sha256": "576e90ed6ffb251f386b0de102537ea68d5f5f75c4f4353aa3e42bc66dbb860c",
+  "slot": "sentence",
+  "text": "The self-service counter has nobody at it, and the queue is at the other one"
+ },
+ "B2U18S-2-sentence.mp3": {
+  "bytes": 68589,
+  "key": "f68209608b23cc78a5a8e82c29d5217a",
+  "sha256": "d30fce0b0ccfb1b0fd377bd883c8bfeda011bcd4cf9d705ff28c64597ae5f91c",
+  "slot": "sentence",
+  "text": "The breakdown came on a Friday, and the company counts Friday as the weekend"
+ },
+ "B2U18S-20-sentence.mp3": {
+  "bytes": 56468,
+  "key": "1e75db7f462d1ba4fe6c0bf9fbe69240",
+  "sha256": "8396a41f1946e8c9b8efb1959336555db5f1ae6586edd96331afc294bf55df63",
+  "slot": "sentence",
+  "text": "They shut down the system for an hour, and the hour became a day"
+ },
+ "B2U18S-21-sentence.mp3": {
+  "bytes": 55632,
+  "key": "72cc9c7cb110c8b01a99f4ff2aa691b4",
+  "sha256": "fadfa5fffb5d5771f3e18774c538b6af958c3a2fcbd92b68ad03a6c9c065be3a",
+  "slot": "sentence",
+  "text": "The lift breaks down twice a year, and both times it is the door"
+ },
+ "B2U18S-22-sentence.mp3": {
+  "bytes": 51453,
+  "key": "50d7a867886505aca0d02b37741fad17",
+  "sha256": "8178c0ad0e1dc029f57cf7a401b64f7bb0a8099dceb907457bff8e72c1864cef",
+  "slot": "sentence",
+  "text": "They respond to email in two days and to the phone never"
+ },
+ "B2U18S-23-sentence.mp3": {
+  "bytes": 54796,
+  "key": "3dd25b7aa57e8e7858b077d173635d90",
+  "sha256": "ebc1f9ad41689e497b2034d71c54d5e4c6490a8c161c6784f9aa1f8c3b0fea86",
+  "slot": "sentence",
+  "text": "We await the part, and everyone with this model is awaiting it"
+ },
+ "B2U18S-24-sentence.mp3": {
+  "bytes": 43929,
+  "key": "9b0544dc92391dfcb03bd5e368a93506",
+  "sha256": "9859a8314380484afd8a63069a5aa533a10a41a3b8fcebc6baee07d5cbef7a7b",
+  "slot": "sentence",
+  "text": "They appointed Tuesday morning, and nobody came"
+ },
+ "B2U18S-25-sentence.mp3": {
+  "bytes": 51035,
+  "key": "2d3f79b823678c341e9205dd48e0237f",
+  "sha256": "d6bcf33c99ed590e66b1f637782cc9e69f22d147d82f23c396c26f893011007f",
+  "slot": "sentence",
+  "text": "The scheduled visit did not happen, and nothing said why"
+ },
+ "B2U18S-26-sentence.mp3": {
+  "bytes": 68171,
+  "key": "437e5ea1f2478c285652537287df62bc",
+  "sha256": "a114e7561f1ad534797bcd88984385ace8a951a83f91cfe8b0b66cc4271b9baf",
+  "slot": "sentence",
+  "text": "The confirmation never arrived, and without it the visit does not exist"
+ },
+ "B2U18S-27-sentence.mp3": {
+  "bytes": 54796,
+  "key": "8dc05acc9376498dae57eb1aa47b54b9",
+  "sha256": "a21d7a9273a1507217529ada59b83aaddd86b8912e6127d049d132c286a648f8",
+  "slot": "sentence",
+  "text": "The proof is the receipt, and the receipt is in a drawer somewhere"
+ },
+ "B2U18S-28-sentence.mp3": {
+  "bytes": 64409,
+  "key": "ebe0a9a2a48b384423671ae69146d109",
+  "sha256": "5fb283caaee418b06848bdc90485632e32e680ed0f89882d22c8d028a4364e99",
+  "slot": "sentence",
+  "text": "The engineer is unavailable until Thursday, and the machine is full"
+ },
+ "B2U18S-29-sentence.mp3": {
+  "bytes": 58976,
+  "key": "eb57bde9b26f2cfaedb7f10c6e444929",
+  "sha256": "90b5b1a3cf041bb5c85fc4b55ee2538c34abf1317e201a270a0f6d1818c7a994",
+  "slot": "sentence",
+  "text": "The most annoying part is not the fault, it is the hold music"
+ },
+ "B2U18S-3-sentence.mp3": {
+  "bytes": 78620,
+  "key": "8a3d7b7a0cf9f4e0c4f5165babd997f7",
+  "sha256": "2093417fbf266d68d0d1f7a24639d44f34b2a4be04bb1ca5525a3ad3ba389f21",
+  "slot": "sentence",
+  "text": "The screen freezes at the same point every time, and the shop says it cannot reproduce it"
+ },
+ "B2U18S-30-sentence.mp3": {
+  "bytes": 47691,
+  "key": "00320d6f57b876b96a10a3a896da609d",
+  "sha256": "fe786839616392247f2687ffe07756117eb982c6ca5a852c8c5b07689022ca85",
+  "slot": "sentence",
+  "text": "By the third call everyone on the line is frustrated"
+ },
+ "B2U18S-31-sentence.mp3": {
+  "bytes": 60230,
+  "key": "dfc024517ccf76014b332907c80af6d7",
+  "sha256": "dde5060878083d7667484cb749cda0047841a621cafd174b1858427d6465feb9",
+  "slot": "sentence",
+  "text": "She wrote the email in plain frustration and sent it to everyone"
+ },
+ "B2U18S-32-sentence.mp3": {
+  "bytes": 35988,
+  "key": "19f65be97d3853badf0bd0cf856b5080",
+  "sha256": "0d673746bcdd76e3567e0f19bd7212581a96552dfb976a13476d3a4fa99059d8",
+  "slot": "sentence",
+  "text": "He was furious, and he was right to be"
+ },
+ "B2U18S-33-sentence.mp3": {
+  "bytes": 85307,
+  "key": "d6f91a1ea2b2867dbbde9e3c8fe2bd09",
+  "sha256": "2c9dbd6e7231ce495f37d2cdcca94d2908d91d5706553e57d39433c3e9b5b746",
+  "slot": "sentence",
+  "text": "The visit is inconvenient, the fault is inconvenient, and neither is an emergency"
+ },
+ "B2U18S-34-sentence.mp3": {
+  "bytes": 41004,
+  "key": "62cfd9d5e45f448fa2e7b3fef6a0b092",
+  "sha256": "1d254d7e701e11921c668bc4f3f3d63c88313a0a384c48a2e0b9a041a12ffc60",
+  "slot": "sentence",
+  "text": "The hotline is useless, and the app is worse"
+ },
+ "B2U18S-35-sentence.mp3": {
+  "bytes": 39332,
+  "key": "dc7242c4ab880d4b894c8562dc2b7d70",
+  "sha256": "4a7909ad93eb369df095fd504c955ff148844e77d5477582050eb95447ee35b6",
+  "slot": "sentence",
+  "text": "Patience runs out before the part arrives"
+ },
+ "B2U18S-36-sentence.mp3": {
+  "bytes": 48527,
+  "key": "327dc414f2c478b24800f6b0e4fc490a",
+  "sha256": "71296a7ab92e78a4ee308b5725f9f5c3d4d79714e308bb121f6c13abed9e9383",
+  "slot": "sentence",
+  "text": "Turn it off at the wall, wait a minute, and turn it on again"
+ },
+ "B2U18S-4-sentence.mp3": {
+  "bytes": 38914,
+  "key": "8ead75dbaa048b47c4cf136381589eee",
+  "sha256": "f0502e92f72929d4600b01f5c525ab253dfea76366f29742f6cdc4afbe2b2c2b",
+  "slot": "sentence",
+  "text": "The plug was loose, and that was the whole fault"
+ },
+ "B2U18S-5-sentence.mp3": {
+  "bytes": 68171,
+  "key": "c70bdd2adf94688c6793c546c8f28107",
+  "sha256": "ca4d4e14d87bf77a687aa55cef26c88e4dfaaa2f1927c9187e3e4ebff0908572",
+  "slot": "sentence",
+  "text": "The filter clogs every three weeks, and nobody in the building knew it had one"
+ },
+ "B2U18S-6-sentence.mp3": {
+  "bytes": 53542,
+  "key": "306178c723114437c03570ef23875c69",
+  "sha256": "a9a86b68032a0a4b44930d50c6dfa4aa65533188f6b0c012598d5b1468009c13",
+  "slot": "sentence",
+  "text": "The belt is worn but not broken, and that is why it slips"
+ },
+ "B2U18S-7-sentence.mp3": {
+  "bytes": 49363,
+  "key": "f9e827cf44c6d2e589d5c3f4ae788e4f",
+  "sha256": "facfaa7a83bd8e153a5b98575e92bc39ce80de4c39d01d1c79a90f3f80eaf6ae",
+  "slot": "sentence",
+  "text": "The jam was in the tray, and the tray had to come out"
+ },
+ "B2U18S-8-sentence.mp3": {
+  "bytes": 58976,
+  "key": "cb0177e261bf2d37934f4c9c40f64fb1",
+  "sha256": "4b6a242cf0358304666d39b52488a59985793c07c9a14a35c1a310f4df96a553",
+  "slot": "sentence",
+  "text": "The drawer is stuck half open, and the machine cannot be used at all"
+ },
+ "B2U18S-9-sentence.mp3": {
+  "bytes": 64409,
+  "key": "7271ac25357bf9c7e5f0435746c6e22b",
+  "sha256": "908497c3d1515b1f39e4cc9f389d9963caa24bbddc7d2d6e1a9169696d56e263",
+  "slot": "sentence",
+  "text": "The damaged part is on the inside, so nobody saw it when it arrived"
+ }
+}

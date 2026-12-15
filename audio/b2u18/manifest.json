@@ -1,0 +1,700 @@
+{
+    "unit": "B2U18",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U18-1-natural.mp3",
+            "text": "fault",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔlt"
+        },
+        {
+            "file": "public/wordaudio/B2U18-1-slow.mp3",
+            "text": "fault",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔlt"
+        },
+        {
+            "file": "public/wordaudio/B2U18-2-natural.mp3",
+            "text": "breakdown",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈeɪkdaʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U18-2-slow.mp3",
+            "text": "breakdown",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈeɪkdaʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U18-3-natural.mp3",
+            "text": "freeze",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹˈiːz"
+        },
+        {
+            "file": "public/wordaudio/B2U18-3-slow.mp3",
+            "text": "freeze",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹˈiːz"
+        },
+        {
+            "file": "public/wordaudio/B2U18-4-natural.mp3",
+            "text": "plug",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "plˈʌɡ"
+        },
+        {
+            "file": "public/wordaudio/B2U18-4-slow.mp3",
+            "text": "plug",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "plˈʌɡ"
+        },
+        {
+            "file": "public/wordaudio/B2U18-5-natural.mp3",
+            "text": "clog",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈɑːɡ"
+        },
+        {
+            "file": "public/wordaudio/B2U18-5-slow.mp3",
+            "text": "clog",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈɑːɡ"
+        },
+        {
+            "file": "public/wordaudio/B2U18-6-natural.mp3",
+            "text": "worn",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɔːɹn"
+        },
+        {
+            "file": "public/wordaudio/B2U18-6-slow.mp3",
+            "text": "worn",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɔːɹn"
+        },
+        {
+            "file": "public/wordaudio/B2U18-7-natural.mp3",
+            "text": "jam",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈæm"
+        },
+        {
+            "file": "public/wordaudio/B2U18-7-slow.mp3",
+            "text": "jam",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈæm"
+        },
+        {
+            "file": "public/wordaudio/B2U18-8-natural.mp3",
+            "text": "stuck",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈʌk"
+        },
+        {
+            "file": "public/wordaudio/B2U18-8-slow.mp3",
+            "text": "stuck",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈʌk"
+        },
+        {
+            "file": "public/wordaudio/B2U18-9-natural.mp3",
+            "text": "damaged",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈæmɪdʒd"
+        },
+        {
+            "file": "public/wordaudio/B2U18-9-slow.mp3",
+            "text": "damaged",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈæmɪdʒd"
+        },
+        {
+            "file": "public/wordaudio/B2U18-10-natural.mp3",
+            "text": "mend",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/B2U18-10-slow.mp3",
+            "text": "mend",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/B2U18-11-natural.mp3",
+            "text": "bulb",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈʌlb"
+        },
+        {
+            "file": "public/wordaudio/B2U18-11-slow.mp3",
+            "text": "bulb",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈʌlb"
+        },
+        {
+            "file": "public/wordaudio/B2U18-12-natural.mp3",
+            "text": "kettle",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɛɾəl"
+        },
+        {
+            "file": "public/wordaudio/B2U18-12-slow.mp3",
+            "text": "kettle",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɛɾəl"
+        },
+        {
+            "file": "public/wordaudio/B2U18-13-natural.mp3",
+            "text": "dishwasher",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɪʃwɑːʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U18-13-slow.mp3",
+            "text": "dishwasher",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɪʃwɑːʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U18-14-natural.mp3",
+            "text": "refrigerator",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻfɹˈɪdʒɚɹˌeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U18-14-slow.mp3",
+            "text": "refrigerator",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻfɹˈɪdʒɚɹˌeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U18-15-natural.mp3",
+            "text": "washing machine",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɑːʃɪŋ məʃˈiːn"
+        },
+        {
+            "file": "public/wordaudio/B2U18-15-slow.mp3",
+            "text": "washing machine",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɑːʃɪŋ məʃˈiːn"
+        },
+        {
+            "file": "public/wordaudio/B2U18-16-natural.mp3",
+            "text": "heating",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈiːɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U18-16-slow.mp3",
+            "text": "heating",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈiːɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U18-17-natural.mp3",
+            "text": "mechanical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mᵻkˈænɪkəl"
+        },
+        {
+            "file": "public/wordaudio/B2U18-17-slow.mp3",
+            "text": "mechanical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mᵻkˈænɪkəl"
+        },
+        {
+            "file": "public/wordaudio/B2U18-18-natural.mp3",
+            "text": "waterproof",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɔːɾɚpɹˌuːf"
+        },
+        {
+            "file": "public/wordaudio/B2U18-18-slow.mp3",
+            "text": "waterproof",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɔːɾɚpɹˌuːf"
+        },
+        {
+            "file": "public/wordaudio/B2U18-19-natural.mp3",
+            "text": "self-service",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛlfsˈɜːvɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U18-19-slow.mp3",
+            "text": "self-service",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛlfsˈɜːvɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U18-20-natural.mp3",
+            "text": "shut down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈʌt dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U18-20-slow.mp3",
+            "text": "shut down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈʌt dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U18-21-natural.mp3",
+            "text": "break down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈeɪk dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U18-21-slow.mp3",
+            "text": "break down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈeɪk dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U18-22-natural.mp3",
+            "text": "respond",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻspˈɑːnd"
+        },
+        {
+            "file": "public/wordaudio/B2U18-22-slow.mp3",
+            "text": "respond",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻspˈɑːnd"
+        },
+        {
+            "file": "public/wordaudio/B2U18-23-natural.mp3",
+            "text": "await",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐwˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U18-23-slow.mp3",
+            "text": "await",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐwˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U18-24-natural.mp3",
+            "text": "appoint",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐpˈɔɪnt"
+        },
+        {
+            "file": "public/wordaudio/B2U18-24-slow.mp3",
+            "text": "appoint",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐpˈɔɪnt"
+        },
+        {
+            "file": "public/wordaudio/B2U18-25-natural.mp3",
+            "text": "scheduled",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈɛdʒuːld"
+        },
+        {
+            "file": "public/wordaudio/B2U18-25-slow.mp3",
+            "text": "scheduled",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈɛdʒuːld"
+        },
+        {
+            "file": "public/wordaudio/B2U18-26-natural.mp3",
+            "text": "confirmation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɑːnfɚmˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U18-26-slow.mp3",
+            "text": "confirmation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɑːnfɚmˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U18-27-natural.mp3",
+            "text": "proof",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈuːf"
+        },
+        {
+            "file": "public/wordaudio/B2U18-27-slow.mp3",
+            "text": "proof",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈuːf"
+        },
+        {
+            "file": "public/wordaudio/B2U18-28-natural.mp3",
+            "text": "unavailable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnɐvˈeɪləbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U18-28-slow.mp3",
+            "text": "unavailable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnɐvˈeɪləbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U18-29-natural.mp3",
+            "text": "annoying",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐnˈɔɪɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U18-29-slow.mp3",
+            "text": "annoying",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐnˈɔɪɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U18-30-natural.mp3",
+            "text": "frustrated",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹʌstɹˈeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/B2U18-30-slow.mp3",
+            "text": "frustrated",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹʌstɹˈeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/B2U18-31-natural.mp3",
+            "text": "frustration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹʌstɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U18-31-slow.mp3",
+            "text": "frustration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹʌstɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U18-32-natural.mp3",
+            "text": "furious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fjˈʊɹɹiəs"
+        },
+        {
+            "file": "public/wordaudio/B2U18-32-slow.mp3",
+            "text": "furious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fjˈʊɹɹiəs"
+        },
+        {
+            "file": "public/wordaudio/B2U18-33-natural.mp3",
+            "text": "inconvenient",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪŋkənvˈiːnɪənt"
+        },
+        {
+            "file": "public/wordaudio/B2U18-33-slow.mp3",
+            "text": "inconvenient",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪŋkənvˈiːnɪənt"
+        },
+        {
+            "file": "public/wordaudio/B2U18-34-natural.mp3",
+            "text": "useless",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "jˈuːsləs"
+        },
+        {
+            "file": "public/wordaudio/B2U18-34-slow.mp3",
+            "text": "useless",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "jˈuːsləs"
+        },
+        {
+            "file": "public/wordaudio/B2U18-35-natural.mp3",
+            "text": "patience",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈeɪʃəns"
+        },
+        {
+            "file": "public/wordaudio/B2U18-35-slow.mp3",
+            "text": "patience",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈeɪʃəns"
+        },
+        {
+            "file": "public/wordaudio/B2U18-36-natural.mp3",
+            "text": "turn off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɜːn ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/B2U18-36-slow.mp3",
+            "text": "turn off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɜːn ˈɔf"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U18S-1-sentence.mp3",
+            "text": "The fault is in the control board, and the board costs more than the machine",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-2-sentence.mp3",
+            "text": "The breakdown came on a Friday, and the company counts Friday as the weekend",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-3-sentence.mp3",
+            "text": "The screen freezes at the same point every time, and the shop says it cannot reproduce it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-4-sentence.mp3",
+            "text": "The plug was loose, and that was the whole fault",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-5-sentence.mp3",
+            "text": "The filter clogs every three weeks, and nobody in the building knew it had one",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-6-sentence.mp3",
+            "text": "The belt is worn but not broken, and that is why it slips",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-7-sentence.mp3",
+            "text": "The jam was in the tray, and the tray had to come out",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-8-sentence.mp3",
+            "text": "The drawer is stuck half open, and the machine cannot be used at all",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-9-sentence.mp3",
+            "text": "The damaged part is on the inside, so nobody saw it when it arrived",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-10-sentence.mp3",
+            "text": "They mended it in one visit, and the visit was free under the guarantee",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-11-sentence.mp3",
+            "text": "The bulb is the cheapest fault in the house and the one people live with longest",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-12-sentence.mp3",
+            "text": "The kettle stopped on Monday, and the shop had no more of that model",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-13-sentence.mp3",
+            "text": "The dishwasher leaves water at the bottom, and the filter is the reason",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-14-sentence.mp3",
+            "text": "The refrigerator is the one machine that cannot wait until Thursday",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-15-sentence.mp3",
+            "text": "The washing machine flooded the kitchen on its first wash",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-16-sentence.mp3",
+            "text": "The heating failed in the coldest week of the year",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-17-sentence.mp3",
+            "text": "The fault is mechanical, not electrical, and the engineer said so at once",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-18-sentence.mp3",
+            "text": "The guarantee says the watch is waterproof, and the fault proves it is not",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-19-sentence.mp3",
+            "text": "The self-service counter has nobody at it, and the queue is at the other one",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-20-sentence.mp3",
+            "text": "They shut down the system for an hour, and the hour became a day",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-21-sentence.mp3",
+            "text": "The lift breaks down twice a year, and both times it is the door",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-22-sentence.mp3",
+            "text": "They respond to email in two days and to the phone never",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-23-sentence.mp3",
+            "text": "We await the part, and everyone with this model is awaiting it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-24-sentence.mp3",
+            "text": "They appointed Tuesday morning, and nobody came",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-25-sentence.mp3",
+            "text": "The scheduled visit did not happen, and nothing said why",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-26-sentence.mp3",
+            "text": "The confirmation never arrived, and without it the visit does not exist",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-27-sentence.mp3",
+            "text": "The proof is the receipt, and the receipt is in a drawer somewhere",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-28-sentence.mp3",
+            "text": "The engineer is unavailable until Thursday, and the machine is full",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-29-sentence.mp3",
+            "text": "The most annoying part is not the fault, it is the hold music",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-30-sentence.mp3",
+            "text": "By the third call everyone on the line is frustrated",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-31-sentence.mp3",
+            "text": "She wrote the email in plain frustration and sent it to everyone",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-32-sentence.mp3",
+            "text": "He was furious, and he was right to be",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-33-sentence.mp3",
+            "text": "The visit is inconvenient, the fault is inconvenient, and neither is an emergency",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-34-sentence.mp3",
+            "text": "The hotline is useless, and the app is worse",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-35-sentence.mp3",
+            "text": "Patience runs out before the part arrives",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U18S-36-sentence.mp3",
+            "text": "Turn it off at the wall, wait a minute, and turn it on again",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

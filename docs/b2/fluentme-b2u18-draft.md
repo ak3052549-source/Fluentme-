@@ -6,8 +6,8 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 
 1. **fault** (noun) | a break or weakness in a machine that stops it working properly | عطل | The fault is in the control board, and the board costs more than the machine.
    - ar: العطل في لوحة التحكّم، واللوحة تكلّف أكثر من الجهاز.
-2. **crash** (noun) | a sudden stop of a computer or program | انهيار | The crash lost two hours of work, and nobody had saved it.
-   - ar: أضاع الانهيار ساعتَي عمل، ولم يكن أحد قد حفظه.
+2. **breakdown** (noun) | a failure of a machine or a system that stops it working | تعطّل | The breakdown came on a Friday, and the company counts Friday as the weekend.
+   - ar: جاء التعطّل يوم جمعة، والشركة تعدّ الجمعة نهاية الأسبوع.
 3. **freeze** (verb) | to stop answering and stop moving, of a screen or program | يتجمّد | The screen freezes at the same point every time, and the shop says it cannot reproduce it.
    - ar: تتجمّد الشاشة عند النقطة نفسها كل مرة، ويقول المتجر إنه لا يستطيع إعادة إنتاج العطل.
 4. **plug** (noun) | the part that joins a machine to the electricity | قابس | The plug was loose, and that was the whole fault.
@@ -68,8 +68,8 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 ### Section 5 | ما نشعر به
 28. **unavailable** (adjective) | not able to be had or reached | غير متاح | The engineer is unavailable until Thursday, and the machine is full.
    - ar: الفنّي غير متاح إلى الخميس، والجهاز ممتلئ.
-29. **annoying** (adjective) | making you slightly angry | مزعج | The worst part is not the fault, it is the hold music.
-   - ar: أسوأ ما في الأمر ليس العطل، بل موسيقى الانتظار.
+29. **annoying** (adjective) | making you slightly angry | مزعج | The most annoying part is not the fault, it is the hold music.
+   - ar: أكثر ما يزعج ليس العطل، بل موسيقى الانتظار.
 30. **frustrated** (adjective) | annoyed because nothing you do works | محبَط | By the third call everyone on the line is frustrated.
    - ar: عند المكالمة الثالثة يكون كل من على الخط محبَطًا.
 31. **frustration** (noun) | the feeling of being blocked | إحباط | She wrote the email in plain frustration and sent it to everyone.

@@ -15,11 +15,11 @@ export const B2U18 = [
     {
         "id": "B2U18-2",
         "unit": "B2U18",
-        "en": "crash",
+        "en": "breakdown",
         "pos": "اسم",
-        "sense": "a sudden stop of a computer or program",
-        "ex_en": "The crash lost two hours of work, and nobody had saved it",
-        "ex_ar": "أضاع الانهيار ساعتَي عمل، ولم يكن أحد قد حفظه.",
+        "sense": "a failure of a machine or a system that stops it working",
+        "ex_en": "The breakdown came on a Friday, and the company counts Friday as the weekend",
+        "ex_ar": "جاء التعطّل يوم جمعة، والشركة تعدّ الجمعة نهاية الأسبوع.",
         "section": "B2U18S1",
         "src": "open-profile-selection"
     },
@@ -315,8 +315,8 @@ export const B2U18 = [
         "en": "annoying",
         "pos": "صفة",
         "sense": "making you slightly angry",
-        "ex_en": "The worst part is not the fault, it is the hold music",
-        "ex_ar": "أسوأ ما في الأمر ليس العطل، بل موسيقى الانتظار.",
+        "ex_en": "The most annoying part is not the fault, it is the hold music",
+        "ex_ar": "أكثر ما يزعج ليس العطل، بل موسيقى الانتظار.",
         "section": "B2U18S5",
         "src": "open-profile-selection"
     },
