@@ -266,6 +266,8 @@ The three reserve passages (R3, R6, R9) exist so a second form can be built with
 
 **Nothing else.** The reading passages, the vocabulary and the grammar items are text only. No clip is needed for a reading question.
 
+**Installed, 15 December.** `PL-L1` to `PL-L6` are in `src/assets/placement/`, two voices per script at natural speed, 16.48s to 27.12s. Every file's sha256 and byte size matches `docs/placement/clips/hashes.tsv`, and the per-line timings are beside them. The clips are bundled with the app, so a learner needs no network to sit the test.
+
 ## Two things to decide before the build
 
 **Timing.** Forty-eight items in twelve to fifteen minutes is about fifteen seconds an item, and the B1 reading passages are around 125 words with two questions each. A learner reading at B1 speed will need closer to two minutes for a passage, which puts the honest total nearer eighteen minutes. I would rather tell you that now than have the first timed run show it: either accept eighteen, or drop one passage per band and run eight reading items instead of twelve.

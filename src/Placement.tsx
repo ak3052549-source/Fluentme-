@@ -82,20 +82,26 @@ function Result({ report, onDone }: { report: Report; onDone: () => void }) {
                     <div className="fm-big"><Icon name="compass" /></div>
                     <h2 className="fm-bigh">تبدأ من {report.start}</h2>
                     <p className="fm-dim">
-                        {report.passed
-                            ? 'أربع مهارات قُسِّمت كل واحدة على ثلاثة مستويات.'
-                            : 'المستوى الذي تبدأ منه هو أضعف مهارة عندك: ' + drivers + '.'}
+                        {report.drivers.length
+                            ? 'المستوى الذي تبدأ منه هو أضعف مهارة عندك: ' + drivers + '.'
+                            : 'أربع مهارات، ووصلت إلى أعلى مستوى في كل واحدة.'}
                     </p>
                     <div className="fm-plrows">
                         {report.skills.map((s) => (
                             <div className="fm-plrow" key={s.skill}>
                                 <span className="fm-plskill">{SKILL_LABEL[s.skill]}</span>
                                 <span className="fm-plpips">
-                                    {s.bands.map((b) => (
-                                        <i key={b.band} className={'fm-pip' + (b.passed ? ' fm-pipon' : '')} title={fmt(b.right) + ' من ' + fmt(b.total)}>
-                                            {b.band}
-                                        </i>
-                                    ))}
+                                    {s.bands.map((b, bi) => {
+                                        // A band above a failed band is not reached, whatever
+                                        // the learner scored in it: the pips show the road
+                                        // walked, not the raw marks.
+                                        const reached = s.bands.slice(0, bi + 1).every((x) => x.passed);
+                                        return (
+                                            <i key={b.band} className={'fm-pip' + (reached ? ' fm-pipon' : '')} title={fmt(b.right) + ' من ' + fmt(b.total)}>
+                                                {b.band}
+                                            </i>
+                                        );
+                                    })}
                                 </span>
                                 <b className="fm-pllevel">
                                     {s.level}
@@ -121,7 +127,7 @@ export type PlacementSeed = { index?: number; plan?: Record<string, number[]> };
 
 export function Placement({ onExit, onResult, seed }: { onExit: () => void; onResult: (level: string) => void; seed?: PlacementSeed }) {
     const [items] = useState<Built[]>(() => buildTest());
-    const [idx, setIdx] = useState(seed && seed.index ? seed.index : 0);
+    const [idx, setIdx] = useState(seed && seed.index !== undefined ? seed.index : 0);
     const [answers, setAnswers] = useState<Answer[]>([]);
     const [report, setReport] = useState<Report | null>(() => {
         if (!seed || !seed.plan) return null;
@@ -135,7 +141,7 @@ export function Placement({ onExit, onResult, seed }: { onExit: () => void; onRe
         }
         return scoreTest(out);
     });
-    const [started, setStarted] = useState(!!(seed && seed.index));
+    const [started, setStarted] = useState(!!(seed && seed.index !== undefined));
     const total = items.length;
     const cur = items[Math.min(idx, total - 1)];
 
