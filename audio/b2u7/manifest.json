@@ -1,0 +1,700 @@
+{
+    "unit": "B2U7",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U7-1-natural.mp3",
+            "text": "community",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmjˈuːnᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U7-1-slow.mp3",
+            "text": "community",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmjˈuːnᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U7-2-natural.mp3",
+            "text": "volunteer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˌɑːləntˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-2-slow.mp3",
+            "text": "volunteer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˌɑːləntˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-3-natural.mp3",
+            "text": "recruit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻkɹˈuːt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-3-slow.mp3",
+            "text": "recruit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻkɹˈuːt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-4-natural.mp3",
+            "text": "donate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "doʊnˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-4-slow.mp3",
+            "text": "donate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "doʊnˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-5-natural.mp3",
+            "text": "packet",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈækɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-5-slow.mp3",
+            "text": "packet",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈækɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-6-natural.mp3",
+            "text": "campaign",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kæmpˈeɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U7-6-slow.mp3",
+            "text": "campaign",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kæmpˈeɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U7-7-natural.mp3",
+            "text": "appeal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐpˈiːl"
+        },
+        {
+            "file": "public/wordaudio/B2U7-7-slow.mp3",
+            "text": "appeal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐpˈiːl"
+        },
+        {
+            "file": "public/wordaudio/B2U7-8-natural.mp3",
+            "text": "benefit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɛnɪfˌɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-8-slow.mp3",
+            "text": "benefit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɛnɪfˌɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-9-natural.mp3",
+            "text": "consent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈɛnt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-9-slow.mp3",
+            "text": "consent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈɛnt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-10-natural.mp3",
+            "text": "equip",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪkwˈɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U7-10-slow.mp3",
+            "text": "equip",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪkwˈɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U7-11-natural.mp3",
+            "text": "flexible",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "flˈɛksɪbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U7-11-slow.mp3",
+            "text": "flexible",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "flˈɛksɪbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U7-12-natural.mp3",
+            "text": "hygiene",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈaɪdʒiːn"
+        },
+        {
+            "file": "public/wordaudio/B2U7-12-slow.mp3",
+            "text": "hygiene",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈaɪdʒiːn"
+        },
+        {
+            "file": "public/wordaudio/B2U7-13-natural.mp3",
+            "text": "neighbouring",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈeɪbɚɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-13-slow.mp3",
+            "text": "neighbouring",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈeɪbɚɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-14-natural.mp3",
+            "text": "panel",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈænəl"
+        },
+        {
+            "file": "public/wordaudio/B2U7-14-slow.mp3",
+            "text": "panel",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈænəl"
+        },
+        {
+            "file": "public/wordaudio/B2U7-15-natural.mp3",
+            "text": "procedure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹəsˈiːdʒɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-15-slow.mp3",
+            "text": "procedure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹəsˈiːdʒɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-16-natural.mp3",
+            "text": "punctual",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʌŋktʃuːəl"
+        },
+        {
+            "file": "public/wordaudio/B2U7-16-slow.mp3",
+            "text": "punctual",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʌŋktʃuːəl"
+        },
+        {
+            "file": "public/wordaudio/B2U7-17-natural.mp3",
+            "text": "safeguard",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈeɪfɡɑːɹd"
+        },
+        {
+            "file": "public/wordaudio/B2U7-17-slow.mp3",
+            "text": "safeguard",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈeɪfɡɑːɹd"
+        },
+        {
+            "file": "public/wordaudio/B2U7-18-natural.mp3",
+            "text": "supply",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səplˈaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-18-slow.mp3",
+            "text": "supply",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səplˈaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-19-natural.mp3",
+            "text": "transport",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹænspˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-19-slow.mp3",
+            "text": "transport",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹænspˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-20-natural.mp3",
+            "text": "contribute",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəntɹˈɪbjuːt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-20-slow.mp3",
+            "text": "contribute",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəntɹˈɪbjuːt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-21-natural.mp3",
+            "text": "charity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈæɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U7-21-slow.mp3",
+            "text": "charity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈæɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U7-22-natural.mp3",
+            "text": "distribute",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɪstɹɪbjˌuːt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-22-slow.mp3",
+            "text": "distribute",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɪstɹɪbjˌuːt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-23-natural.mp3",
+            "text": "equipment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪkwˈɪpmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-23-slow.mp3",
+            "text": "equipment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪkwˈɪpmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-24-natural.mp3",
+            "text": "hardship",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɑːɹdʃɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U7-24-slow.mp3",
+            "text": "hardship",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɑːɹdʃɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U7-25-natural.mp3",
+            "text": "isolation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌaɪsəlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U7-25-slow.mp3",
+            "text": "isolation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌaɪsəlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U7-26-natural.mp3",
+            "text": "neighbourhood",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈeɪbɚhˌʊd"
+        },
+        {
+            "file": "public/wordaudio/B2U7-26-slow.mp3",
+            "text": "neighbourhood",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈeɪbɚhˌʊd"
+        },
+        {
+            "file": "public/wordaudio/B2U7-27-natural.mp3",
+            "text": "shortage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈɔːɹɾɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-27-slow.mp3",
+            "text": "shortage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈɔːɹɾɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-28-natural.mp3",
+            "text": "shelter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈɛltɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-28-slow.mp3",
+            "text": "shelter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈɛltɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-29-natural.mp3",
+            "text": "storage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɔːɹɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-29-slow.mp3",
+            "text": "storage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɔːɹɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U7-30-natural.mp3",
+            "text": "policy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɑːlɪsi"
+        },
+        {
+            "file": "public/wordaudio/B2U7-30-slow.mp3",
+            "text": "policy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɑːlɪsi"
+        },
+        {
+            "file": "public/wordaudio/B2U7-31-natural.mp3",
+            "text": "awareness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐwˈɛɹnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U7-31-slow.mp3",
+            "text": "awareness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐwˈɛɹnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U7-32-natural.mp3",
+            "text": "registration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛdʒɪstɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U7-32-slow.mp3",
+            "text": "registration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛdʒɪstɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U7-33-natural.mp3",
+            "text": "council",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈaʊnsəl"
+        },
+        {
+            "file": "public/wordaudio/B2U7-33-slow.mp3",
+            "text": "council",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈaʊnsəl"
+        },
+        {
+            "file": "public/wordaudio/B2U7-34-natural.mp3",
+            "text": "help out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɛlp ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-34-slow.mp3",
+            "text": "help out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɛlp ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-35-natural.mp3",
+            "text": "team up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈiːm ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U7-35-slow.mp3",
+            "text": "team up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈiːm ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U7-36-natural.mp3",
+            "text": "reach out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈiːtʃ ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U7-36-slow.mp3",
+            "text": "reach out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈiːtʃ ˈaʊt"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U7S-1-sentence.mp3",
+            "text": "The community centre runs a lunch for older people every Friday",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-2-sentence.mp3",
+            "text": "Every volunteer gets a badge and a two-hour briefing",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-3-sentence.mp3",
+            "text": "We need to recruit ten more people before the pantry opens",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-4-sentence.mp3",
+            "text": "Three shops donate the bread that is left at closing time",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-5-sentence.mp3",
+            "text": "Each family gets a packet of rice and two tins",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-6-sentence.mp3",
+            "text": "The winter campaign collects coats for two weeks",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-7-sentence.mp3",
+            "text": "The council appealed for blankets after the storm",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-8-sentence.mp3",
+            "text": "Both sides benefit from a roster that is written down",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-9-sentence.mp3",
+            "text": "We need written consent before we photograph a family",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-10-sentence.mp3",
+            "text": "The council will equip the hall with two fridges before the winter",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-11-sentence.mp3",
+            "text": "A flexible rota keeps the students with us",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-12-sentence.mp3",
+            "text": "Hygiene rules are on the wall beside the sink",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-13-sentence.mp3",
+            "text": "Two neighbouring schools send us their spare books",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-14-sentence.mp3",
+            "text": "A panel of three residents decides who gets a place first",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-15-sentence.mp3",
+            "text": "The procedure for closing the pantry takes ten minutes",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-16-sentence.mp3",
+            "text": "Volunteers have to be punctual, because the van leaves at seven",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-17-sentence.mp3",
+            "text": "Two people stay at the door to safeguard the money box",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-18-sentence.mp3",
+            "text": "One bakery supplies the bread twice a week",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-19-sentence.mp3",
+            "text": "Two drivers transport the boxes on Saturday morning",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-20-sentence.mp3",
+            "text": "Every member contributes two hours a month",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-21-sentence.mp3",
+            "text": "The charity pays for the van and the insurance",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-22-sentence.mp3",
+            "text": "We distribute the boxes from nine until noon",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-23-sentence.mp3",
+            "text": "The equipment lives in the cupboard under the stairs",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-24-sentence.mp3",
+            "text": "Two families are in real hardship after the flood",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-25-sentence.mp3",
+            "text": "Isolation is the problem here, not hunger",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-26-sentence.mp3",
+            "text": "Half the neighbourhood answers the leaflet",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-27-sentence.mp3",
+            "text": "The shortage is milk, not bread",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-28-sentence.mp3",
+            "text": "The shelter opens at eight when it rains",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-29-sentence.mp3",
+            "text": "Storage is the real problem: we have no dry room",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-30-sentence.mp3",
+            "text": "The policy says no food past its date leaves the building",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-31-sentence.mp3",
+            "text": "The leaflet raised awareness but found no volunteers",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-32-sentence.mp3",
+            "text": "Registration takes two minutes at the front desk",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-33-sentence.mp3",
+            "text": "The council gave us the hall for nothing",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-34-sentence.mp3",
+            "text": "Two students help out with the boxes every Saturday",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-35-sentence.mp3",
+            "text": "I team up with Samir on the doors",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U7S-36-sentence.mp3",
+            "text": "We reach out to the buildings on this side of the road",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

@@ -14,7 +14,12 @@ against every card in src/data (3,709 headwords) and absent from all of them.
 Selection rule used: one card per stem (no donate + donation), part of speech as
 CEFR-J lists it, theme fit to a volunteering week.
 
-## Still to write (next runs)
+## Written and installed (see docs/b2/fluentme-b2u7-draft.md)
+All 36 cards, two pattern boxes, grammar B2G7, three dialogues at 20/21/22
+turns, and a 13-item exam at 6/2/2/3. Recorded and verified: 108 word clips
+and 63 dialogue lines.
+
+## Original plan, kept for the record
 - 33 cards: sense, English example, Arabic example, short Arabic gloss.
 - 2 pattern boxes with a reason in Arabic on every wrong example.
 - Grammar B2G6 -> B2G7 (whoever), order 104.

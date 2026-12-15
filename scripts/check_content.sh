@@ -40,6 +40,7 @@ for t in \
     b2u4_pilot_test \
     b2u5_pilot_test \
     b2u6_pilot_test \
+    b2u7_pilot_test \
     resume_test \
     ledger_test \
     tool_shape_test

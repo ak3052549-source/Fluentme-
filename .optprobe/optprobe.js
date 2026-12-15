@@ -16269,6 +16269,1024 @@ var B2U6_AR = {
 	"B2U6-34": "يواكب الوتيرة",
 	"B2U6-35": "ينجز كمية كبيرة"
 };
+// src/data/b2u7.ts
+var B2U7 = [
+	{
+		"id": "B2U7-1",
+		"unit": "B2U7",
+		"en": "community",
+		"pos": "اسم",
+		"sense": "the people who live in the same area and share its life",
+		"ex_en": "The community centre runs a lunch for older people every Friday",
+		"ex_ar": "مجتمع الحي يقدّم غداءً لكبار السن كل جمعة.",
+		"section": "B2U7S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-2",
+		"unit": "B2U7",
+		"en": "volunteer",
+		"pos": "اسم",
+		"sense": "someone who works without being paid",
+		"ex_en": "Every volunteer gets a badge and a two-hour briefing",
+		"ex_ar": "كل متطوّع يحصل على شارة وتعريف مدته ساعتان.",
+		"section": "B2U7S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-3",
+		"unit": "B2U7",
+		"en": "recruit",
+		"pos": "فعل",
+		"sense": "find new people to join a group",
+		"ex_en": "We need to recruit ten more people before the pantry opens",
+		"ex_ar": "نحتاج إلى من يجنّد عشرة أشخاص آخرين قبل أن يُفتح مخزن الطعام.",
+		"section": "B2U7S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-4",
+		"unit": "B2U7",
+		"en": "donate",
+		"pos": "فعل",
+		"sense": "give something to help other people",
+		"ex_en": "Three shops donate the bread that is left at closing time",
+		"ex_ar": "ثلاثة متاجر تتبرّع بالخبز المتبقي عند الإغلاق.",
+		"section": "B2U7S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-5",
+		"unit": "B2U7",
+		"en": "packet",
+		"pos": "اسم",
+		"sense": "a small paper or plastic bag given as one unit",
+		"ex_en": "Each family gets a packet of rice and two tins",
+		"ex_ar": "تحصل كل أسرة على كيس صغير من الأرز وعلبتين.",
+		"section": "B2U7S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-6",
+		"unit": "B2U7",
+		"en": "campaign",
+		"pos": "اسم",
+		"sense": "a planned set of actions for one aim",
+		"ex_en": "The winter campaign collects coats for two weeks",
+		"ex_ar": "حملة الشتاء تجمع المعاطف لأسبوعين.",
+		"section": "B2U7S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-7",
+		"unit": "B2U7",
+		"en": "appeal",
+		"pos": "فعل",
+		"sense": "ask the public for something you need",
+		"ex_en": "The council appealed for blankets after the storm",
+		"ex_ar": "ناشد المجلس المحلي توفير أغطية بعد العاصفة.",
+		"section": "B2U7S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-8",
+		"unit": "B2U7",
+		"en": "benefit",
+		"pos": "فعل",
+		"sense": "be helped by something",
+		"ex_en": "Both sides benefit from a roster that is written down",
+		"ex_ar": "يستفيد الطرفان من جدول مكتوب.",
+		"section": "B2U7S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-9",
+		"unit": "B2U7",
+		"en": "consent",
+		"pos": "اسم",
+		"sense": "permission given before something happens",
+		"ex_en": "We need written consent before we photograph a family",
+		"ex_ar": "نحتاج موافقة مكتوبة قبل أن نصوّر أسرة.",
+		"section": "B2U7S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-10",
+		"unit": "B2U7",
+		"en": "equip",
+		"pos": "فعل",
+		"sense": "give someone the tools they need",
+		"ex_en": "The council will equip the hall with two fridges before the winter",
+		"ex_ar": "جهّز المجلس القاعة بثلاجتين.",
+		"section": "B2U7S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-11",
+		"unit": "B2U7",
+		"en": "flexible",
+		"pos": "صفة",
+		"sense": "able to change to fit the situation",
+		"ex_en": "A flexible rota keeps the students with us",
+		"ex_ar": "الجدول المرن يبقي الطلاب معنا.",
+		"section": "B2U7S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-12",
+		"unit": "B2U7",
+		"en": "hygiene",
+		"pos": "اسم",
+		"sense": "keeping things clean to protect health",
+		"ex_en": "Hygiene rules are on the wall beside the sink",
+		"ex_ar": "قواعد النظافة الصحية على الحائط بجانب الحوض.",
+		"section": "B2U7S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-13",
+		"unit": "B2U7",
+		"en": "neighbouring",
+		"pos": "صفة",
+		"sense": "next to or near the place",
+		"ex_en": "Two neighbouring schools send us their spare books",
+		"ex_ar": "مدرستان مجاورتان ترسلان إلينا كتبهما الزائدة.",
+		"section": "B2U7S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-14",
+		"unit": "B2U7",
+		"en": "panel",
+		"pos": "اسم",
+		"sense": "a small group asked to decide or advise",
+		"ex_en": "A panel of three residents decides who gets a place first",
+		"ex_ar": "لجنة من ثلاثة سكان تقرّر من يحصل على مكان أولًا.",
+		"section": "B2U7S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-15",
+		"unit": "B2U7",
+		"en": "procedure",
+		"pos": "اسم",
+		"sense": "the official way something is done",
+		"ex_en": "The procedure for closing the pantry takes ten minutes",
+		"ex_ar": "إجراء إغلاق المخزن يستغرق عشر دقائق.",
+		"section": "B2U7S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-16",
+		"unit": "B2U7",
+		"en": "punctual",
+		"pos": "صفة",
+		"sense": "arriving at the agreed time",
+		"ex_en": "Volunteers have to be punctual, because the van leaves at seven",
+		"ex_ar": "على المتطوّعين أن يكونوا دقيقين في الموعد، لأن الشاحنة تنطلق في السابعة.",
+		"section": "B2U7S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-17",
+		"unit": "B2U7",
+		"en": "safeguard",
+		"pos": "فعل",
+		"sense": "protect something from harm",
+		"ex_en": "Two people stay at the door to safeguard the money box",
+		"ex_ar": "يبقى شخصان عند الباب لحماية صندوق النقود.",
+		"section": "B2U7S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-18",
+		"unit": "B2U7",
+		"en": "supply",
+		"pos": "فعل",
+		"sense": "give something that is needed",
+		"ex_en": "One bakery supplies the bread twice a week",
+		"ex_ar": "مخبز واحد يورّد الخبز مرتين في الأسبوع.",
+		"section": "B2U7S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-19",
+		"unit": "B2U7",
+		"en": "transport",
+		"pos": "فعل",
+		"sense": "carry people or things from one place to another",
+		"ex_en": "Two drivers transport the boxes on Saturday morning",
+		"ex_ar": "سائقان ينقلان الصناديق صباح السبت.",
+		"section": "B2U7S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-20",
+		"unit": "B2U7",
+		"en": "contribute",
+		"pos": "فعل",
+		"sense": "give money, time or effort to something shared",
+		"ex_en": "Every member contributes two hours a month",
+		"ex_ar": "يسهم كل عضو بساعتين في الشهر.",
+		"section": "B2U7S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-21",
+		"unit": "B2U7",
+		"en": "charity",
+		"pos": "اسم",
+		"sense": "an organisation that helps people who need it",
+		"ex_en": "The charity pays for the van and the insurance",
+		"ex_ar": "الجمعية الخيرية تدفع ثمن الشاحنة والتأمين.",
+		"section": "B2U7S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-22",
+		"unit": "B2U7",
+		"en": "distribute",
+		"pos": "فعل",
+		"sense": "give something out to a number of people",
+		"ex_en": "We distribute the boxes from nine until noon",
+		"ex_ar": "نوزّع الصناديق من التاسعة حتى الظهر.",
+		"section": "B2U7S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-23",
+		"unit": "B2U7",
+		"en": "equipment",
+		"pos": "اسم",
+		"sense": "the things needed for an activity",
+		"ex_en": "The equipment lives in the cupboard under the stairs",
+		"ex_ar": "المعدّات في الخزانة تحت السلّم.",
+		"section": "B2U7S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-24",
+		"unit": "B2U7",
+		"en": "hardship",
+		"pos": "اسم",
+		"sense": "serious difficulty in someone's life",
+		"ex_en": "Two families are in real hardship after the flood",
+		"ex_ar": "أسرتان تعيشان ضائقة حقيقية بعد الفيضان.",
+		"section": "B2U7S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-25",
+		"unit": "B2U7",
+		"en": "isolation",
+		"pos": "اسم",
+		"sense": "the state of being alone with no contact",
+		"ex_en": "Isolation is the problem here, not hunger",
+		"ex_ar": "العزلة هي المشكلة هنا، لا الجوع.",
+		"section": "B2U7S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-26",
+		"unit": "B2U7",
+		"en": "neighbourhood",
+		"pos": "اسم",
+		"sense": "the area around where you live",
+		"ex_en": "Half the neighbourhood answers the leaflet",
+		"ex_ar": "نصف الحي يردّ على المنشور.",
+		"section": "B2U7S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-27",
+		"unit": "B2U7",
+		"en": "shortage",
+		"pos": "اسم",
+		"sense": "a time when there is not enough of something",
+		"ex_en": "The shortage is milk, not bread",
+		"ex_ar": "النقص في الحليب، لا الخبز.",
+		"section": "B2U7S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-28",
+		"unit": "B2U7",
+		"en": "shelter",
+		"pos": "اسم",
+		"sense": "a place that protects people from weather or danger",
+		"ex_en": "The shelter opens at eight when it rains",
+		"ex_ar": "الملجأ يفتح في الثامنة عندما تمطر.",
+		"section": "B2U7S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-29",
+		"unit": "B2U7",
+		"en": "storage",
+		"pos": "اسم",
+		"sense": "space or a place for keeping things",
+		"ex_en": "Storage is the real problem: we have no dry room",
+		"ex_ar": "التخزين هو المشكلة الحقيقية: ليس لدينا غرفة جافّة.",
+		"section": "B2U7S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-30",
+		"unit": "B2U7",
+		"en": "policy",
+		"pos": "اسم",
+		"sense": "an agreed rule for how something is done",
+		"ex_en": "The policy says no food past its date leaves the building",
+		"ex_ar": "تنصّ السياسة على أن لا يخرج طعام منتهي الصلاحية من المبنى.",
+		"section": "B2U7S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-31",
+		"unit": "B2U7",
+		"en": "awareness",
+		"pos": "اسم",
+		"sense": "knowing that something exists and matters",
+		"ex_en": "The leaflet raised awareness but found no volunteers",
+		"ex_ar": "رفع المنشور الوعي لكنه لم يجد متطوّعين.",
+		"section": "B2U7S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-32",
+		"unit": "B2U7",
+		"en": "registration",
+		"pos": "اسم",
+		"sense": "the act of putting a name on an official list",
+		"ex_en": "Registration takes two minutes at the front desk",
+		"ex_ar": "التسجيل يستغرق دقيقتين عند مكتب الاستقبال.",
+		"section": "B2U7S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-33",
+		"unit": "B2U7",
+		"en": "council",
+		"pos": "اسم",
+		"sense": "the local government of a town or area",
+		"ex_en": "The council gave us the hall for nothing",
+		"ex_ar": "أعطانا المجلس المحلي القاعة مجانًا.",
+		"section": "B2U7S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-34",
+		"unit": "B2U7",
+		"en": "help out",
+		"pos": "فعل مركب",
+		"sense": "do part of the work so someone else is not alone",
+		"ex_en": "Two students help out with the boxes every Saturday",
+		"ex_ar": "طالبان يساعدان في الصناديق كل سبت.",
+		"section": "B2U7S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-35",
+		"unit": "B2U7",
+		"en": "team up",
+		"pos": "فعل مركب",
+		"sense": "join with someone to do something together",
+		"ex_en": "I team up with Samir on the doors",
+		"ex_ar": "أتشارك مع سمير على الأبواب.",
+		"section": "B2U7S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U7-36",
+		"unit": "B2U7",
+		"en": "reach out",
+		"pos": "فعل مركب",
+		"sense": "contact people to offer help or ask for it",
+		"ex_en": "We reach out to the buildings on this side of the road",
+		"ex_ar": "نتواصل مع المباني في هذا الجانب من الطريق.",
+		"section": "B2U7S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U7_PATTERNS = [{
+	"id": "B2U7-P1",
+	"unit": "B2U7",
+	"frame": "come together (to + verb)",
+	"title_ar": "يجتمع الناس لفعل شيء",
+	"en": "The whole street came together to clear the hall.",
+	"ar": "اجتمع الحي كله لتنظيف القاعة.",
+	"when_ar": "نستخدم come together عندما يجتمع الناس أو الجماعات ليصنعوا شيئًا معًا. ويأتي بعدها to + المصدر لبيان الغرض، ولا تفصل بين come وtogether.",
+	"examples": [
+		{
+			"en": "The whole street came together to clear the hall.",
+			"ok": true
+		},
+		{
+			"en": "Volunteers come together twice a year for training.",
+			"ok": true
+		},
+		{
+			"en": "What brought them together was the pantry, not the council.",
+			"ok": true
+		},
+		{
+			"en": "The whole street came together for clear the hall.",
+			"ok": false,
+			"why_ar": "بعد come together يأتي to + المصدر، لا for + المصدر"
+		},
+		{
+			"en": "The street together came to clear the hall.",
+			"ok": false,
+			"why_ar": "come تأتي أولًا ثم together، ولا يُفصلان هكذا"
+		}
+	]
+}, {
+	"id": "B2U7-P2",
+	"unit": "B2U7",
+	"frame": "send out (something / it out)",
+	"title_ar": "نرسل شيئًا إلى عدد من الناس",
+	"en": "We send out the leaflet on the first Monday of the month.",
+	"ar": "نرسل المنشور في أول اثنين من الشهر.",
+	"when_ar": "نستخدم send out عندما نرسل شيئًا واحدًا إلى عدد من الناس أو الأماكن، كمنشور أو خطاب أو جدول. والمفعول الطويل يأتي بعد out، والضمير يأتي بين send وout.",
+	"examples": [
+		{
+			"en": "We send out the leaflet on the first Monday of the month.",
+			"ok": true
+		},
+		{
+			"en": "The council sent out a letter to every household.",
+			"ok": true
+		},
+		{
+			"en": "Send the roster out tonight so people can swap shifts.",
+			"ok": true
+		},
+		{
+			"en": "We send out it on Monday.",
+			"ok": false,
+			"why_ar": "الضمير it يأتي بين send وout: send it out"
+		},
+		{
+			"en": "The council sent to every household out a letter.",
+			"ok": false,
+			"why_ar": "send out لا يُفصل بالمكان"
+		}
+	]
+}];
+var B2U7_UNIT = {
+	"id": "B2U7",
+	"level": "B2",
+	"title_ar": "التطوّع في الحي",
+	"title_en": "Organizing volunteers",
+	"goal_ar": "تنظّم متطوّعين لمشروع في الحي: تجد الناس، وتتّفق على ما يفعله كل واحد، وتحفظ الجدول بدقّة، وتقول ما ينقص المخزن.",
+	"vocab_ids": [
+		"B2U7-1",
+		"B2U7-2",
+		"B2U7-3",
+		"B2U7-4",
+		"B2U7-5",
+		"B2U7-6",
+		"B2U7-7",
+		"B2U7-8",
+		"B2U7-9",
+		"B2U7-10",
+		"B2U7-11",
+		"B2U7-12",
+		"B2U7-13",
+		"B2U7-14",
+		"B2U7-15",
+		"B2U7-16",
+		"B2U7-17",
+		"B2U7-18",
+		"B2U7-19",
+		"B2U7-20",
+		"B2U7-21",
+		"B2U7-22",
+		"B2U7-23",
+		"B2U7-24",
+		"B2U7-25",
+		"B2U7-26",
+		"B2U7-27",
+		"B2U7-28",
+		"B2U7-29",
+		"B2U7-30",
+		"B2U7-31",
+		"B2U7-32",
+		"B2U7-33",
+		"B2U7-34",
+		"B2U7-35",
+		"B2U7-36"
+	],
+	"sections": [
+		{
+			"id": "B2U7S1",
+			"title_ar": "نجمع الناس",
+			"vocab_ids": [
+				"B2U7-1",
+				"B2U7-2",
+				"B2U7-3",
+				"B2U7-4",
+				"B2U7-5",
+				"B2U7-6",
+				"B2U7-7"
+			]
+		},
+		{
+			"id": "B2U7S2",
+			"title_ar": "نتّفق على ما نحتاجه",
+			"vocab_ids": [
+				"B2U7-8",
+				"B2U7-9",
+				"B2U7-10",
+				"B2U7-11",
+				"B2U7-12",
+				"B2U7-13",
+				"B2U7-14"
+			]
+		},
+		{
+			"id": "B2U7S3",
+			"title_ar": "نكتب الخطوات",
+			"vocab_ids": [
+				"B2U7-15",
+				"B2U7-16",
+				"B2U7-17",
+				"B2U7-18",
+				"B2U7-19",
+				"B2U7-20",
+				"B2U7-21"
+			]
+		},
+		{
+			"id": "B2U7S4",
+			"title_ar": "نوزّع ونعرف من يحتاج",
+			"vocab_ids": [
+				"B2U7-22",
+				"B2U7-23",
+				"B2U7-24",
+				"B2U7-25",
+				"B2U7-26",
+				"B2U7-27",
+				"B2U7-28"
+			]
+		},
+		{
+			"id": "B2U7S5",
+			"title_ar": "نضبط الورق ونعمل معًا",
+			"vocab_ids": [
+				"B2U7-29",
+				"B2U7-30",
+				"B2U7-31",
+				"B2U7-32",
+				"B2U7-33",
+				"B2U7-34",
+				"B2U7-35",
+				"B2U7-36"
+			]
+		}
+	]
+};
+// src/data/b2u7grammar.ts
+var B2U7_GRAMMAR = [{
+	"id": "B2G7",
+	"unit": "B2U7",
+	"level": "B2",
+	"order": 104,
+	"guide_before_practice": true,
+	"title_ar": "whoever + جملة",
+	"title_en": "whoever + clause",
+	"rule_ar": "نستخدم whoever للدلالة على أي شخص، بمعنى «أيًّا كان من»، وتأتي في بداية الجملة فاعلًا أو مفعولًا، ويتبعها فعل يعود عليها.",
+	"forms": [
+		{
+			"label": "فاعل",
+			"example": "Whoever signs the roster takes the first shift."
+		},
+		{
+			"label": "بعد حرف جر",
+			"example": "Give the keys to whoever arrives first."
+		},
+		{
+			"label": "مفعول مقدّم",
+			"example": "Whoever you ask will say the same thing."
+		}
+	],
+	"examples": [
+		"Whoever signs the roster takes the first shift.",
+		"Give the keys to whoever arrives first.",
+		"Whoever you ask will say the same thing."
+	],
+	"example": "Whoever signs the roster takes the first shift. / Give the keys to whoever arrives first. / Whoever you ask will say the same thing.",
+	"common_mistake_ar": "الخطأ|\nWhoever sign the roster takes the first shift.\nالصواب|\nWhoever signs the roster takes the first shift.\n",
+	"words_used": ["B2U7-2"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence is correct?",
+		"options": [
+			"Whoever signs the roster take the first shift.",
+			"Whoever signs the roster takes the first shift.",
+			"Whoever sign the roster takes the first shift.",
+			"Whomever signs the roster takes the first shift."
+		],
+		"answer": 1,
+		"why": "Whoever is the subject of signs, and the whole clause is the subject of takes."
+	}, {
+		"kind": "choice",
+		"q": "“Give the keys to whoever arrives first.” What does this mean?",
+		"options": [
+			"Give the keys to the person who arrives first.",
+			"Give the keys to everyone who is there.",
+			"Give the keys before anyone arrives.",
+			"Ask who arrives first, then decide."
+		],
+		"answer": 0,
+		"why": "Whoever here is the person, not a question."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u7dialogues.ts
+var B2U7_DIALOGUES = [
+	{
+		"id": "D114",
+		"title_ar": "التواصل مع الناس",
+		"title_en": "Outreach",
+		"scene_ar": "زاوية شارع صباح الثلاثاء. المنشور لم يجلب أحدًا، والاثنان يقرّران ما سيغيّرانه.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "We need three more people for Saturday, and the leaflet is not working.",
+				"ar": "نحتاج ثلاثة أشخاص آخرين للسبت، والمنشور لا يجدي."
+			},
+			{
+				"who": "B",
+				"en": "Then let us reach out to the buildings on this side of the road instead of waiting.",
+				"ar": "إذن لنتواصل مع المباني في هذا الجانب من الطريق بدلًا من الانتظار."
+			},
+			{
+				"who": "A",
+				"en": "Whoever answers the door gets the same question: two hours, one morning, no money.",
+				"ar": "أيًّا كان من يفتح الباب يُسأل السؤال نفسه: ساعتان، صباح واحد، بلا مقابل."
+			},
+			{
+				"who": "B",
+				"en": "And what do we say when they ask what the money is for?",
+				"ar": "وماذا نقول إن سألوا عن الغرض من المال؟"
+			},
+			{
+				"who": "A",
+				"en": "The pantry pays for nothing here. The council supplies the hall and the charity pays for the van.",
+				"ar": "مخزن الطعام لا يدفع شيئًا هنا. المجلس المحلي يورّد القاعة، والجمعية الخيرية تدفع ثمن الشاحنة."
+			},
+			{
+				"who": "B",
+				"en": "That is a good answer. People relax when they hear the council is involved.",
+				"ar": "جواب جيد. يطمئن الناس حين يسمعون أن المجلس المحلي مشارك."
+			},
+			{
+				"who": "A",
+				"en": "Some do. Others hear the word charity and close the door.",
+				"ar": "بعضهم يطمئن. وآخرون يسمعون كلمة جمعية خيرية فيغلقون الباب."
+			},
+			{
+				"who": "B",
+				"en": "Then we send out a shorter leaflet, one side, four lines.",
+				"ar": "إذن نرسل منشورًا أقصر، وجهًا واحدًا، أربعة أسطر."
+			},
+			{
+				"who": "A",
+				"en": "With a photograph of the hall full of boxes?",
+				"ar": "مع صورة للقاعة مليئة بالصناديق؟"
+			},
+			{
+				"who": "B",
+				"en": "With a photograph of the shelves, and the hours underneath.",
+				"ar": "مع صورة للرفوف، والساعات تحتها."
+			},
+			{
+				"who": "A",
+				"en": "I can take that photograph on Thursday, if the light is good.",
+				"ar": "أستطيع أن ألتقط تلك الصورة الخميس، إن كان الضوء جيدًا."
+			},
+			{
+				"who": "B",
+				"en": "Take it in the morning. The hall faces east.",
+				"ar": "التقطها في الصباح. القاعة تطلّ على الشرق."
+			},
+			{
+				"who": "A",
+				"en": "Who writes the four lines?",
+				"ar": "من يكتب الأسطر الأربعة؟"
+			},
+			{
+				"who": "B",
+				"en": "I will. Whoever writes it keeps the Arabic first and the English under it.",
+				"ar": "أنا. أيًّا كان من يكتبه فليضع العربية أولًا والإنجليزية تحتها."
+			},
+			{
+				"who": "A",
+				"en": "Agreed. And the registration table stays open until noon, not eleven.",
+				"ar": "اتفقنا. وطاولة التسجيل تبقى مفتوحة حتى الظهر، لا الحادية عشرة."
+			},
+			{
+				"who": "B",
+				"en": "Two hours is easier to give than one. People come for the whole morning.",
+				"ar": "ساعتان أسهل في العطاء من ساعة. يأتي الناس للصباح كله."
+			},
+			{
+				"who": "A",
+				"en": "Then we need one person at the table and two on the doors.",
+				"ar": "إذن نحتاج شخصًا على الطاولة وشخصين على الأبواب."
+			},
+			{
+				"who": "B",
+				"en": "I will team up with Samir on the doors, and you keep the table.",
+				"ar": "سأتشارك مع سمير على الأبواب، وأنتِ ابقي على الطاولة."
+			},
+			{
+				"who": "A",
+				"en": "Good. Send out the roster tonight so people can swap before Saturday.",
+				"ar": "جيد. أرسل الجدول الليلة حتى يتبادل الناس قبل السبت."
+			},
+			{
+				"who": "B",
+				"en": "I will. And if nobody comes, we help out ourselves and try the next street.",
+				"ar": "سأفعل. وإن لم يأتِ أحد، نساعد بأنفسنا ونجرّب الشارع التالي."
+			}
+		]
+	},
+	{
+		"id": "D115",
+		"title_ar": "جدول الورديات",
+		"title_en": "The roster",
+		"scene_ar": "مساء الخميس، والجدول مفتوح على الطاولة بينهما. فراغان وشاحنة ومتطوّع انسحب للتوّ.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The roster has two holes on Saturday, and one of them is the van driver.",
+				"ar": "في الجدول فراغان يوم السبت، وأحدهما سائق الشاحنة."
+			},
+			{
+				"who": "B",
+				"en": "Which shift is the hole?",
+				"ar": "أي وردية فيها الفراغ؟"
+			},
+			{
+				"who": "A",
+				"en": "The early one, seven until ten, and that is the one nobody wants.",
+				"ar": "الوردية المبكرة، من السابعة حتى العاشرة، وهي التي لا يريدها أحد."
+			},
+			{
+				"who": "B",
+				"en": "I can drive, but I have to leave at nine thirty for my mother.",
+				"ar": "أستطيع القيادة، لكن عليّ أن أغادر في التاسعة والنصف لأجل أمي."
+			},
+			{
+				"who": "A",
+				"en": "Then we need a second driver for the last half hour.",
+				"ar": "إذن نحتاج سائقًا ثانيًا للنصف ساعة الأخير."
+			},
+			{
+				"who": "B",
+				"en": "Whoever takes it should know the route before Saturday, not on the morning.",
+				"ar": "أيًّا كان من يأخذها فعليه أن يعرف الطريق قبل السبت، لا في الصباح."
+			},
+			{
+				"who": "A",
+				"en": "Agreed. I will go with them on Friday and show them the two stops.",
+				"ar": "اتفقنا. سأذهب معهم الجمعة وأُريهم المحطتين."
+			},
+			{
+				"who": "B",
+				"en": "And the pantry door? Who opens it at seven?",
+				"ar": "وباب المخزن؟ من يفتحه في السابعة؟"
+			},
+			{
+				"who": "A",
+				"en": "Samir has the keys, and he is punctual, so the door is not the problem.",
+				"ar": "سمير معه المفاتيح، وهو دقيق في الموعد، فالباب ليس المشكلة."
+			},
+			{
+				"who": "B",
+				"en": "The problem is the table. Registration takes two people, not one.",
+				"ar": "المشكلة في الطاولة. التسجيل يحتاج شخصين، لا شخصًا واحدًا."
+			},
+			{
+				"who": "A",
+				"en": "It took one in October because there were eleven families.",
+				"ar": "احتاج شخصًا واحدًا في أكتوبر لأن الأسر كانت إحدى عشرة."
+			},
+			{
+				"who": "B",
+				"en": "Now there are thirty. One person cannot do thirty registrations and answer the phone.",
+				"ar": "الآن ثلاثون. لا يستطيع شخص واحد أن ينجز ثلاثين تسجيلًا ويردّ على الهاتف."
+			},
+			{
+				"who": "A",
+				"en": "Then I will move Amina from the shelves to the table.",
+				"ar": "إذن سأنقل أمينة من الرفوف إلى الطاولة."
+			},
+			{
+				"who": "B",
+				"en": "She is flexible, and she knows the form better than I do.",
+				"ar": "هي مرنة، وتعرف النموذج أفضل مني."
+			},
+			{
+				"who": "A",
+				"en": "Good. That leaves the shelves short by one.",
+				"ar": "جيد. يبقى على الرفوف نقص بمقدار واحد."
+			},
+			{
+				"who": "B",
+				"en": "Put me there after nine thirty. I cannot drive and stack at the same time.",
+				"ar": "ضعيني هناك بعد التاسعة والنصف. لا أستطيع أن أقود وأرتّب في الوقت نفسه."
+			},
+			{
+				"who": "A",
+				"en": "Done. Now the swaps: people will want to change once the roster goes out.",
+				"ar": "تمّ. والآن التبديلات: سيريد الناس التغيير بمجرد أن يُرسل الجدول."
+			},
+			{
+				"who": "B",
+				"en": "Let them swap, but the swap has to be written down, not agreed in the corridor.",
+				"ar": "فليتبادلوا، لكن التبديل يجب أن يُكتب، لا أن يُتفق عليه في الممر."
+			},
+			{
+				"who": "A",
+				"en": "I will put a line at the bottom: any swap goes through me before Friday night.",
+				"ar": "سأضع سطرًا في الأسفل: أي تبديل يمرّ عليّ قبل ليلة الجمعة."
+			},
+			{
+				"who": "B",
+				"en": "And send out the final version on Friday at six, so nobody arrives to a surprise.",
+				"ar": "وأرسل النسخة النهائية الجمعة في السادسة، حتى لا يصل أحد إلى مفاجأة."
+			},
+			{
+				"who": "A",
+				"en": "Six it is. If the driver falls through, I will do the route myself.",
+				"ar": "في السادسة إذن. وإن تعذّر السائق، سأقوم بالطريق بنفسي."
+			}
+		]
+	},
+	{
+		"id": "D116",
+		"title_ar": "مخزن الطعام",
+		"title_en": "The pantry",
+		"scene_ar": "صباح السبت. المخزن مفتوح، والصفّ عند البوابة، ورفّ واحد يفرغ أسرع من البقية.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "We are short of milk again, and the queue is already at the gate.",
+				"ar": "ينقصنا الحليب مرة أخرى، والصفّ وصل إلى البوابة."
+			},
+			{
+				"who": "B",
+				"en": "How many families today?",
+				"ar": "كم أسرة اليوم؟"
+			},
+			{
+				"who": "A",
+				"en": "Thirty-one registered, and four more came without registration.",
+				"ar": "إحدى وثلاثون مسجّلة، وأربع أتت بلا تسجيل."
+			},
+			{
+				"who": "B",
+				"en": "The policy says we serve registered families first, then whoever is left.",
+				"ar": "تنصّ السياسة على أن نخدم الأسر المسجّلة أولًا، ثم من بقي."
+			},
+			{
+				"who": "A",
+				"en": "I know the policy. I am telling you the milk will not reach the last ten.",
+				"ar": "أعرف السياسة. أقول لك إن الحليب لن يصل إلى العشر الأخيرة."
+			},
+			{
+				"who": "B",
+				"en": "Then we split the packets: one litre each instead of two, and say why.",
+				"ar": "إذن نقسّم الأكياس: لتر واحد لكل أسرة بدلًا من اثنين، ونقول السبب."
+			},
+			{
+				"who": "A",
+				"en": "People accept a reason. They do not accept a closed door.",
+				"ar": "الناس يقبلون السبب. لا يقبلون بابًا مغلقًا."
+			},
+			{
+				"who": "B",
+				"en": "What about the bread?",
+				"ar": "وماذا عن الخبز؟"
+			},
+			{
+				"who": "A",
+				"en": "The bakery supplied forty loaves at seven, and twenty are gone.",
+				"ar": "المخبز ورّد أربعين رغيفًا في السابعة، وذهب عشرون."
+			},
+			{
+				"who": "B",
+				"en": "Call them. They donated the same amount last Saturday.",
+				"ar": "اتصل بهم. لقد تبرّعوا بالمقدار نفسه السبت الماضي."
+			},
+			{
+				"who": "A",
+				"en": "I called at eight. The line was busy, and then the driver arrived with the boxes.",
+				"ar": "اتصلت في الثامنة. كان الخط مشغولًا، ثم وصل السائق بالصناديق."
+			},
+			{
+				"who": "B",
+				"en": "So the shortage is milk only.",
+				"ar": "إذن النقص في الحليب وحده."
+			},
+			{
+				"who": "A",
+				"en": "Milk and sugar. Everything else is on the shelves.",
+				"ar": "الحليب والسكر. كل شيء آخر على الرفوف."
+			},
+			{
+				"who": "B",
+				"en": "Then next week's leaflet says one item per family, and we ask the council for a storage room.",
+				"ar": "إذن منشور الأسبوع القادم يقول صنف واحد لكل أسرة، ونطلب من المجلس المحلي غرفة تخزين."
+			},
+			{
+				"who": "A",
+				"en": "Storage is the real problem. We keep the dry food in the corridor.",
+				"ar": "التخزين هو المشكلة الحقيقية. نحفظ الطعام الجاف في الممر."
+			},
+			{
+				"who": "B",
+				"en": "I will write to the council on Monday. Whoever answers first gets the request.",
+				"ar": "سأكتب إلى المجلس المحلي الاثنين. أيًّا كان من يردّ أولًا فسيأخذ الطلب."
+			},
+			{
+				"who": "A",
+				"en": "There is a family at the gate who came from the flood two weeks ago.",
+				"ar": "هناك أسرة عند البوابة جاءت من الفيضان قبل أسبوعين."
+			},
+			{
+				"who": "B",
+				"en": "Real hardship, or a bad week?",
+				"ar": "ضائقة حقيقية أم أسبوع سيّئ؟"
+			},
+			{
+				"who": "A",
+				"en": "Real. They have no kitchen and they are cooking on one ring.",
+				"ar": "حقيقية. ليس لديهم مطبخ ويطبخون على عين واحدة."
+			},
+			{
+				"who": "B",
+				"en": "Give them two packets and the blankets from the back, and put them on the list for next week.",
+				"ar": "أعطهم كيسين والأغطية من الخلف، وضعهم على قائمة الأسبوع القادم."
+			},
+			{
+				"who": "A",
+				"en": "And their consent for the photograph? They said no.",
+				"ar": "وموافقتهم على الصورة؟ قالوا لا."
+			},
+			{
+				"who": "B",
+				"en": "Then no photograph. We do not use a family's face to raise awareness.",
+				"ar": "إذن لا صورة. لا نستخدم وجه أسرة لرفع الوعي."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u7.ts
+var B2U7_AR = {
+	"B2U7-1": "مجتمع الحي",
+	"B2U7-2": "متطوّع",
+	"B2U7-3": "يجنّد",
+	"B2U7-4": "يتبرّع",
+	"B2U7-5": "كيس صغير",
+	"B2U7-6": "حملة",
+	"B2U7-7": "يناشد",
+	"B2U7-8": "يستفيد",
+	"B2U7-9": "موافقة",
+	"B2U7-10": "يجهّز",
+	"B2U7-11": "مرن",
+	"B2U7-12": "نظافة صحية",
+	"B2U7-13": "مجاور",
+	"B2U7-14": "لجنة",
+	"B2U7-15": "إجراء",
+	"B2U7-16": "دقيق في الموعد",
+	"B2U7-17": "يحمي",
+	"B2U7-18": "يورّد",
+	"B2U7-19": "ينقل",
+	"B2U7-20": "يسهم",
+	"B2U7-21": "جمعية خيرية",
+	"B2U7-22": "يوزّع",
+	"B2U7-23": "معدّات",
+	"B2U7-24": "ضائقة",
+	"B2U7-25": "عزلة",
+	"B2U7-26": "الحي",
+	"B2U7-27": "نقص",
+	"B2U7-28": "ملجأ",
+	"B2U7-29": "تخزين",
+	"B2U7-30": "سياسة",
+	"B2U7-31": "وعي",
+	"B2U7-32": "تسجيل",
+	"B2U7-33": "مجلس محلي",
+	"B2U7-34": "يساعد أحدًا في عمله",
+	"B2U7-35": "يتشارك مع أحد في عمل",
+	"B2U7-36": "يتواصل مع الناس ليسأل أو يعرض"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -43967,7 +44985,8 @@ var UNITS = [
 	B2U3,
 	B2U4,
 	B2U5,
-	B2U6
+	B2U6,
+	B2U7
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -43989,7 +45008,8 @@ var AR_FILES = {
 	B2U3: B2U3_AR,
 	B2U4: B2U4_AR,
 	B2U5: B2U5_AR,
-	B2U6: B2U6_AR
+	B2U6: B2U6_AR,
+	B2U7: B2U7_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -44022,7 +45042,8 @@ var D = {
 		B2U3_UNIT,
 		B2U4_UNIT,
 		B2U5_UNIT,
-		B2U6_UNIT
+		B2U6_UNIT,
+		B2U7_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -44048,7 +45069,8 @@ var D = {
 		...B2U3_GRAMMAR,
 		...B2U4_GRAMMAR,
 		...B2U5_GRAMMAR,
-		...B2U6_GRAMMAR
+		...B2U6_GRAMMAR,
+		...B2U7_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -44074,7 +45096,8 @@ var D = {
 		...B2U3_DIALOGUES,
 		...B2U4_DIALOGUES,
 		...B2U5_DIALOGUES,
-		...B2U6_DIALOGUES
+		...B2U6_DIALOGUES,
+		...B2U7_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -44100,7 +45123,8 @@ var D = {
 		...B2U3_PATTERNS,
 		...B2U4_PATTERNS,
 		...B2U5_PATTERNS,
-		...B2U6_PATTERNS
+		...B2U6_PATTERNS,
+		...B2U7_PATTERNS
 	]
 };
 // src/ar.ts
@@ -44284,6 +45308,39 @@ function avoidGlosses(w) {
 }
 // src/listening.ts
 var LISTEN_QUESTIONS = {
+	D114: [{
+		q: "In Listening 1, why does Tarek want a shorter leaflet?",
+		options: [
+			"The printer is not working.",
+			"People close the door when they hear the word charity, so one side with a photograph is easier to read.",
+			"The council asked for fewer lines.",
+			"Nadia cannot write four lines."
+		],
+		answer: 1,
+		why: "\"Others hear the word charity and close the door.\" then \"Then we send out a shorter leaflet, one side, four lines.\""
+	}],
+	D115: [{
+		q: "In Listening 2, what will Nadia do about the second driver?",
+		options: [
+			"Drive the route herself from the start.",
+			"Go with them on Friday and show them the two stops.",
+			"Cancel the early shift.",
+			"Ask the council for a driver."
+		],
+		answer: 1,
+		why: "\"I will go with them on Friday and show them the two stops.\""
+	}],
+	D116: [{
+		q: "In Listening 3, why does Tarek refuse the photograph?",
+		options: [
+			"The light is bad in the hall.",
+			"The family did not give consent.",
+			"The leaflet is already printed.",
+			"Photographs cost money."
+		],
+		answer: 1,
+		why: "\"And their consent for the photograph? They said no.\" then \"Then no photograph.\""
+	}],
 	D111: [{
 		q: "In Listening 1, what does Hala say is the real barrier?",
 		options: [
@@ -49015,6 +50072,18 @@ var LISTEN_ROLES = {
 		a: "يوسف",
 		b: "رنا"
 	},
+	D114: {
+		a: "نادية",
+		b: "طارق"
+	},
+	D115: {
+		a: "نادية",
+		b: "طارق"
+	},
+	D116: {
+		a: "أمينة",
+		b: "طارق"
+	},
 	D111: {
 		a: "هالة",
 		b: "عمر"
@@ -49096,6 +50165,9 @@ var DLG_AUDIO = {
 	D102: "/assets/D102-BFRMWjdj.mp3",
 	D103: "/assets/D103-DPFeRM8s.mp3",
 	D104: "/assets/D104-B2SVa19H.mp3",
+	D114: "/assets/D114-C3SKAlbp.mp3",
+	D115: "/assets/D115-B2RA64Sm.mp3",
+	D116: "/assets/D116-BQBL7wZb.mp3",
 	D111: "/assets/D111-CHWRdnLH.mp3",
 	D112: "/assets/D112-Br2tOVXm.mp3",
 	D113: "/assets/D113-DmY3nCZm.mp3",
@@ -50414,6 +51486,181 @@ var B2U6_EXAM = [
 		"audioId": "D113"
 	}
 ];
+// src/data/b2u7exam.ts
+var B2U7_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The council will ___ the hall with two fridges before the winter.",
+		"options": [
+			"equip",
+			"donate",
+			"distribute",
+			"transport"
+		],
+		"answer": 0,
+		"why": "Equip means give the tools that are needed."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "We need written ___ before we photograph a family.",
+		"options": [
+			"consent",
+			"policy",
+			"registration",
+			"awareness"
+		],
+		"answer": 0,
+		"why": "Consent is the permission given before something happens."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is milk, not bread.",
+		"options": [
+			"shortage",
+			"storage",
+			"hardship",
+			"isolation"
+		],
+		"answer": 0,
+		"why": "A shortage is a time when there is not enough of something."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Half the ___ answers the leaflet.",
+		"options": [
+			"panel",
+			"neighbourhood",
+			"registration",
+			"hygiene"
+		],
+		"answer": 1,
+		"why": "The neighbourhood is the area around where you live."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "She is ___ and knows the form better than I do.",
+		"options": [
+			"punctual",
+			"flexible",
+			"neighbouring",
+			"reliable"
+		],
+		"answer": 1,
+		"why": "Flexible means able to change to fit the situation."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "One bakery ___ the bread twice a week.",
+		"options": [
+			"supplies",
+			"contributes",
+			"safeguards",
+			"transports"
+		],
+		"answer": 0,
+		"why": "Supply means give something that is needed."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence is correct?",
+		"options": [
+			"Whoever signs the roster take the first shift.",
+			"Whoever signs the roster takes the first shift.",
+			"Whoever sign the roster takes the first shift.",
+			"Whomever signs the roster takes the first shift."
+		],
+		"answer": 1,
+		"why": "Whoever is the subject of its own verb, and the whole clause is the subject of takes."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“Give the keys to whoever arrives first.” What does this mean?",
+		"options": [
+			"Give the keys to the person who arrives first.",
+			"Give the keys to everyone who is there.",
+			"Give the keys before anyone arrives.",
+			"Ask who arrives first, then decide."
+		],
+		"answer": 0,
+		"why": "Whoever here means the person, not a question."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "The whole street wants to clean the hall on Saturday. What do you say?",
+		"options": [
+			"The whole street comes together to clean the hall.",
+			"The whole street comes together for clean the hall.",
+			"The whole street together comes to clean the hall.",
+			"The whole street comes together to cleaning the hall."
+		],
+		"answer": 0,
+		"why": "Come together takes to + verb for the purpose."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **send out** correctly?",
+		"options": [
+			"We send out it on Monday.",
+			"We send it out on Monday.",
+			"We send out on Monday it.",
+			"We send out to Monday it."
+		],
+		"answer": 1,
+		"why": "The pronoun goes between send and out."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why does Tarek want a shorter leaflet?",
+		"options": [
+			"The printer is not working.",
+			"People close the door when they hear the word charity, so one side with a photograph is easier to read.",
+			"The council asked for fewer lines.",
+			"Nadia cannot write four lines."
+		],
+		"answer": 1,
+		"why": "\"Others hear the word charity and close the door.\" then \"we send out a shorter leaflet\".",
+		"audioId": "D114"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what will Nadia do about the second driver?",
+		"options": [
+			"Drive the route herself from the start.",
+			"Go with them on Friday and show them the two stops.",
+			"Cancel the early shift.",
+			"Ask the council for a driver."
+		],
+		"answer": 1,
+		"why": "\"I will go with them on Friday and show them the two stops.\"",
+		"audioId": "D115"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, why does Tarek refuse the photograph?",
+		"options": [
+			"The light is bad in the hall.",
+			"The family did not give consent.",
+			"The leaflet is already printed.",
+			"Photographs cost money."
+		],
+		"answer": 1,
+		"why": "\"And their consent for the photograph? They said no.\" then \"Then no photograph.\"",
+		"audioId": "D116"
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -50447,7 +51694,8 @@ var UNIT_DIALOGUE = {
 	B2U3: "D102",
 	B2U4: "D105",
 	B2U5: "D108",
-	B2U6: "D111"
+	B2U6: "D111",
+	B2U7: "D114"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -50626,6 +51874,11 @@ var UNIT_TEXTS = {
 		"D111",
 		"D112",
 		"D113"
+	],
+	B2U7: [
+		"D114",
+		"D115",
+		"D116"
 	]
 };
 // src/UnitExam.tsx
@@ -50665,6 +51918,15 @@ function pickWordItems(pool, metWords, askedIds, need) {
 	return out;
 }
 function buildItems(unitId) {
+	if (unitId === "B2U7") return B2U7_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
 	if (unitId === "B2U6") return B2U6_EXAM.map((item) => {
 		const options = shuffle(item.options);
 		return {

@@ -1,0 +1,176 @@
+// The 13-item unit exam for B2U7: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// Every vocabulary item asks the sense its own card teaches.
+export const B2U7_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The council will ___ the hall with two fridges before the winter.",
+        "options": [
+            "equip",
+            "donate",
+            "distribute",
+            "transport"
+        ],
+        "answer": 0,
+        "why": "Equip means give the tools that are needed."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "We need written ___ before we photograph a family.",
+        "options": [
+            "consent",
+            "policy",
+            "registration",
+            "awareness"
+        ],
+        "answer": 0,
+        "why": "Consent is the permission given before something happens."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ is milk, not bread.",
+        "options": [
+            "shortage",
+            "storage",
+            "hardship",
+            "isolation"
+        ],
+        "answer": 0,
+        "why": "A shortage is a time when there is not enough of something."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Half the ___ answers the leaflet.",
+        "options": [
+            "panel",
+            "neighbourhood",
+            "registration",
+            "hygiene"
+        ],
+        "answer": 1,
+        "why": "The neighbourhood is the area around where you live."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "She is ___ and knows the form better than I do.",
+        "options": [
+            "punctual",
+            "flexible",
+            "neighbouring",
+            "reliable"
+        ],
+        "answer": 1,
+        "why": "Flexible means able to change to fit the situation."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "One bakery ___ the bread twice a week.",
+        "options": [
+            "supplies",
+            "contributes",
+            "safeguards",
+            "transports"
+        ],
+        "answer": 0,
+        "why": "Supply means give something that is needed."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence is correct?",
+        "options": [
+            "Whoever signs the roster take the first shift.",
+            "Whoever signs the roster takes the first shift.",
+            "Whoever sign the roster takes the first shift.",
+            "Whomever signs the roster takes the first shift."
+        ],
+        "answer": 1,
+        "why": "Whoever is the subject of its own verb, and the whole clause is the subject of takes."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "“Give the keys to whoever arrives first.” What does this mean?",
+        "options": [
+            "Give the keys to the person who arrives first.",
+            "Give the keys to everyone who is there.",
+            "Give the keys before anyone arrives.",
+            "Ask who arrives first, then decide."
+        ],
+        "answer": 0,
+        "why": "Whoever here means the person, not a question."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "The whole street wants to clean the hall on Saturday. What do you say?",
+        "options": [
+            "The whole street comes together to clean the hall.",
+            "The whole street comes together for clean the hall.",
+            "The whole street together comes to clean the hall.",
+            "The whole street comes together to cleaning the hall."
+        ],
+        "answer": 0,
+        "why": "Come together takes to + verb for the purpose."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **send out** correctly?",
+        "options": [
+            "We send out it on Monday.",
+            "We send it out on Monday.",
+            "We send out on Monday it.",
+            "We send out to Monday it."
+        ],
+        "answer": 1,
+        "why": "The pronoun goes between send and out."
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, why does Tarek want a shorter leaflet?",
+        "options": [
+            "The printer is not working.",
+            "People close the door when they hear the word charity, so one side with a photograph is easier to read.",
+            "The council asked for fewer lines.",
+            "Nadia cannot write four lines."
+        ],
+        "answer": 1,
+        "why": "\"Others hear the word charity and close the door.\" then \"we send out a shorter leaflet\".",
+        "audioId": "D114"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, what will Nadia do about the second driver?",
+        "options": [
+            "Drive the route herself from the start.",
+            "Go with them on Friday and show them the two stops.",
+            "Cancel the early shift.",
+            "Ask the council for a driver."
+        ],
+        "answer": 1,
+        "why": "\"I will go with them on Friday and show them the two stops.\"",
+        "audioId": "D115"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, why does Tarek refuse the photograph?",
+        "options": [
+            "The light is bad in the hall.",
+            "The family did not give consent.",
+            "The leaflet is already printed.",
+            "Photographs cost money."
+        ],
+        "answer": 1,
+        "why": "\"And their consent for the photograph? They said no.\" then \"Then no photograph.\"",
+        "audioId": "D116"
+    }
+];

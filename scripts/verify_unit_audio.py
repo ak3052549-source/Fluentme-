@@ -106,6 +106,19 @@ def _compound_text(text):
     return re.sub(r'(?<=[A-Za-z])-(?=[A-Za-z])', '', text or '')
 
 
+def _times(text):
+    """Read a clock notation in a transcript as the words that were spoken.
+
+    The recogniser writes "9.30" or "9:30" where the line says "nine thirty", and
+    the phonemiser then reads the notation as a decimal. The line is right and the
+    notation is punctuation, so it is spelled out here, the same way norm() spells
+    a bare digit. The card's text is never touched.
+    """
+    def repl(m):
+        return _spell(int(m.group(1))) + ' ' + _spell(int(m.group(2)))
+    return re.sub(r'\b(\d{1,2})[.:](\d{2})\b', repl, text or '')
+
+
 def phon(text):
     """Phonemise with the same model that made the clip, so the comparison is
     about sound and not about spelling: "cupboard" and "cubbed" are far apart as
@@ -289,7 +302,7 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
         want = norm(info['text']) if slot == 'sentence' else norm('the word is ' + info['text'])
         # Sound, not spelling: the phoneme comparison decides, and the string
         # normalisation above only exists to hand the phonemiser clean text.
-        heard_for_check = got if slot == 'sentence' else re.sub(r'(?i)^the word is', '', got)
+        heard_for_check = _times(got if slot == 'sentence' else re.sub(r'(?i)^the word is', '', got))
         # A hyphen in a transcript is punctuation, and which side of the card it
         # belongs to decides what it means. "sign in" is two words and a
         # recogniser that writes "sign-in" has heard the same two words; the

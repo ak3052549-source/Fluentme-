@@ -473,7 +473,12 @@ export function ProgressScreen({ p, onExit, lessons }: { p: Progress; onExit: ()
             )}
             <div className="fm-about">
                 <h3 className="fm-h3">الإعدادات</h3>
-                <p className="fm-dim fm-small">الأصوات وُلِّدت بمحرك Piper المفتوح المصدر من تسجيلات في الملك العام.</p>
+                <p className="fm-dim fm-small">الأصوات وُلِّدت محليًا بمحرك Kokoro 82M المفتوح المصدر (Apache 2.0).</p>
+                <p className="fm-dim fm-small">
+                    مستويات الكلمات مأخوذة من CEFR-J Wordlist Version 1.6، إعداد Yukio Tono، جامعة طوكيو
+                    للدراسات الأجنبية، <span dir="ltr">https://www.cefr-j.org/download.html</span>، ويُستخدم
+                    بترخيصه مع هذا الإسناد. المعاني والأمثلة والحوارات من كتابة FluentMe.
+                </p>
             </div>
         </div>
     );

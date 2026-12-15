@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D114: [
+        { q: "In Listening 1, why does Tarek want a shorter leaflet?", options: ["The printer is not working.", "People close the door when they hear the word charity, so one side with a photograph is easier to read.", "The council asked for fewer lines.", "Nadia cannot write four lines."], answer: 1, why: "\"Others hear the word charity and close the door.\" then \"Then we send out a shorter leaflet, one side, four lines.\"" },
+    ],
+    D115: [
+        { q: "In Listening 2, what will Nadia do about the second driver?", options: ["Drive the route herself from the start.", "Go with them on Friday and show them the two stops.", "Cancel the early shift.", "Ask the council for a driver."], answer: 1, why: "\"I will go with them on Friday and show them the two stops.\"" },
+    ],
+    D116: [
+        { q: "In Listening 3, why does Tarek refuse the photograph?", options: ["The light is bad in the hall.", "The family did not give consent.", "The leaflet is already printed.", "Photographs cost money."], answer: 1, why: "\"And their consent for the photograph? They said no.\" then \"Then no photograph.\"" },
+    ],
     D111: [
         { q: "In Listening 1, what does Hala say is the real barrier?", options: ["The number of invoices.", "The supervision that is taking Omar's mornings.", "The client's calls.", "The open-plan desk."], answer: 1, why: "\"That is the barrier, not the invoices. Supervision is taking your mornings.\"" },
     ],
@@ -1446,6 +1455,9 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; c?: string; r?
     D102: { a: 'رنا', b: 'يوسف', c: 'دينا' },
     D103: { a: 'دينا', b: 'يوسف' },
     D104: { a: 'يوسف', b: 'رنا' },
+    D114: { a: 'نادية', b: 'طارق' },
+    D115: { a: 'نادية', b: 'طارق' },
+    D116: { a: 'أمينة', b: 'طارق' },
     D111: { a: 'هالة', b: 'عمر' },
     D112: { a: 'العميل', b: 'عمر' },
     D113: { a: 'المدير', b: 'عمر' },
