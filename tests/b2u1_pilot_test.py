@@ -74,29 +74,38 @@ def check(no_audio):
     def by_id(items, pat):
         return {(re.search(pat, m['file']).group(1), m.get('speed')): m for m in items}
     mwords = by_id(media['word_clips'],r'B2U1-(\d+)-')
-    mgloss = by_id(media['gloss_clips'],r'B2U1G-(\d+)-')
+    mgloss = by_id(media.get('gloss_clips', []),r'B2U1G-(\d+)-')
     msents = by_id(media['sentence_clips'],r'B2U1S-(\d+)-')
-    assert (len(mwords),len(mgloss),len(msents)) == (70,35,35)
+    # Three slots, no Arabic gloss clip: the gloss is text on the card now, because
+    # the local engine does not speak Arabic. The count is asserted rather than
+    # derived, so a slot that quietly disappears is a failure.
+    assert (len(mwords),len(mgloss),len(msents)) == (70,0,35), (len(mwords),len(mgloss),len(msents))
     expected_paths = set()
     for k,w in enumerate(words,1):
-        for item, field, voice in [(mwords[(str(k),'natural')],'en','Charon'),(mwords[(str(k),'slow')],'en','Charon'),(mgloss[(str(k),None)],'ar','Orus'),(msents[(str(k),None)],'ex_en','Charon')]:
+        for item, field, voice in [(mwords[(str(k),'natural')],'en','af_heart'),(mwords[(str(k),'slow')],'en','af_heart'),(msents[(str(k),None)],'ex_en','af_heart')]:
             assert item['text'] == w[field] and item['voice'] == voice, (w['id'],field)
             expected_paths.add(item['file'])
-    assert len(expected_paths)==140
+    assert len(expected_paths)==105, len(expected_paths)
     for d,m in zip(dialogues,media['dialogues']):
         assert d['id']==m['id']
         assert d['lines']==[{k:l[k] for k in ('who','en','ar')} for l in m['lines']]
-    print('Recording script: 140 unique path/text/voice pairs + 72 speaker/turn matches.')
+    print('Recording script: 105 unique path/text/voice pairs + 72 speaker/turn matches.')
     if no_audio:
         print('Audio files intentionally not checked in structural mode.')
         return
     log = json.loads((ROOT / 'audio/b2u1/installed-sha256.json').read_text())
-    by_path={a['path']:a for a in log['word_clips']}
-    assert set(by_path)==expected_paths and len(log['word_clips'])==140
-    for relative,a in by_path.items():
-        assert a['source_sha256']==a['installed_sha256']==sha(ROOT/relative),relative
-    assert len({a['source_sha256'] for a in by_path.values()})==140
-    print('Installed word audio: 140/140 source-to-destination SHA-256 matches, no duplicate content.')
+    names = {k for k in log if not k.endswith('.carrier.wav')}
+    assert {p.split('/')[-1] for p in expected_paths} == names, (len(names), len(expected_paths))
+    missing = [p for p in expected_paths if not (ROOT / p).exists()]
+    assert not missing, 'missing clip files: %s' % missing[:5]
+    # The ledger is keyed by file name and holds the sha256 of the bytes on disk.
+    for name, a in log.items():
+        if name.endswith('.carrier.wav'):
+            continue
+        relative = 'public/wordaudio/' + name
+        assert a['sha256'] == sha(ROOT / relative), relative
+    assert len({a['sha256'] for k, a in log.items() if not k.endswith('.carrier.wav')}) == 105
+    print('Installed word audio: 105/105 SHA-256 matches against the ledger, no duplicate content.')
     for d in dialogues:
         name=d['id']; side=json.loads((ROOT/f'src/assets/listen/{name}.json').read_text()); assert len(side['lines'])==len(d['lines'])
         assert [ln['who'] for ln in side['lines']]==[ln['who'] for ln in d['lines']]

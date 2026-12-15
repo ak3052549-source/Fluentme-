@@ -189,8 +189,7 @@ def main():
                     continue
                 samples, sr = k.create(text, voice=a.voice, speed=a.speed, lang='en-us')
                 name = '%sS-%s-sentence.mp3' % (a.unit, n)
-                entry_man = {'file': 'public/wordaudio/' + name, 'text': text,
-                             'voice': a.voice, 'speed': 'natural'}
+                entry_man = {'file': 'public/wordaudio/' + name, 'text': text, 'voice': a.voice}
             else:
                 samples, sr = k.create(word_phon, voice=a.voice, lang='en-us',
                                        speed=a.speed if slot == 'natural' else a.slow,

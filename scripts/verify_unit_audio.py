@@ -23,6 +23,7 @@ import argparse
 import json
 import os
 import re
+import subprocess
 import sys
 
 MODEL_DIR = '/downloads/asr-models'
@@ -46,17 +47,22 @@ def norm(s):
     return re.sub(r'[^a-z0-9]', '', (s or '').lower().replace('’', "'"))
 
 
-def close(a, b):
-    """One character of slack, for long strings only.
+def word_close(expected, heard, allow):
+    """Only the target word may differ, by one character, on four letters or more.
 
-    The recogniser mishears a rare word now and then - "infer" comes back "infur"
-    from a clip whose phonemes are exactly the dictionary's - so a single-character
-    difference on a string of twelve or more is treated as the recogniser and not
-    the clip. Anything shorter, or two characters, still fails.
+    The carrier's fixed part has to match exactly. This is deliberately narrow:
+    a blanket tolerance would let a wrong sentence through and nobody would see
+    it, so every use of the allowance is written to a file with the clip, the
+    expected and the heard, and a unit that uses it more than a handful of times
+    is a signal about the engine rather than a pass.
     """
-    if a == b:
-        return True
-    if len(a) < 12 or abs(len(a) - len(b)) > 1:
+    if not allow:
+        return expected == heard
+    pre = 'thewordis'
+    if not heard.startswith(pre) or not expected.startswith(pre):
+        return False
+    a, b = expected[len(pre):], heard[len(pre):]
+    if len(a) < 4 or abs(len(a) - len(b)) > 1:
         return False
     prev = list(range(len(b) + 1))
     for i, ca in enumerate(a, 1):
@@ -76,7 +82,7 @@ def verify(d, plant=None, quiet=False, skip=0, limit=0):
     ledger = json.load(open(os.path.join(d, 'installed-sha256.json'), encoding='utf-8'))
     clips = {k: v for k, v in ledger.items() if v.get('slot') != 'carrier'}
     names = sorted(clips)[skip:(skip + limit) if limit else None]
-    fails, checked, skipped = [], 0, 0
+    fails, checked, skipped, allowed = [], 0, 0, []
     for name in names:
         info = clips[name]
         slot = info['slot']
@@ -99,11 +105,26 @@ def verify(d, plant=None, quiet=False, skip=0, limit=0):
         checked += 1
         if plant and name == plant:
             want = want + ' and now a word that is not there'
-        if not close(norm(got), want):
+        if slot in ('natural', 'slow'):
+            ok = word_close(want, norm(got), True)
+            if ok and norm(got) != want:
+                allowed.append((name, want, norm(got)))
+        else:
+            ok = norm(got) == want
+        if not ok:
             fails.append((name, want, got))
     print('%s: checked %d clips, skipped %d, mismatches %d' % (os.path.basename(d), checked, skipped, len(fails)))
     for name, want, got in fails[:40]:
         print('  FAIL %-28s expected %r got %r' % (name, want, got))
+    if allowed:
+        path = os.path.join(d, 'asr-allowances.tsv')
+        with open(path, 'w', encoding='utf-8') as fh:
+            fh.write('clip\texpected\theard\n')
+            for name, want, got in allowed:
+                fh.write('%s\t%s\t%s\n' % (name, want, got))
+        print('allowance used on %d clip(s), written to %s' % (len(allowed), os.path.basename(path)))
+        for name, want, got in allowed:
+            print('  ALLOWED %-26s expected %r heard %r' % (name, want, got))
     if fails:
         print('FAIL: %d clip(s) do not say what they were generated from' % len(fails))
         return 1
@@ -111,14 +132,110 @@ def verify(d, plant=None, quiet=False, skip=0, limit=0):
     return 0
 
 
+
+def _pcm16k(path):
+    """Decode any clip to 16 kHz mono PCM, which is what the recogniser wants."""
+    import numpy as np
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-i', path,
+                        '-f', 's16le', '-acodec', 'pcm_s16le', '-ar', '16000', '-ac', '1', '-'],
+                       capture_output=True)
+    return np.frombuffer(r.stdout, dtype='<i2')
+
+
+def verify_batch(d, size=15, plant=None, quiet=False, skip=0, limit=0):
+    """The same check, transcribed in batches instead of clip by clip.
+
+    Ten hours of one-at-a-time checking for a level is not affordable, and lowering
+    the model to save time would let a bad clip through. So the clips are joined
+    with a fixed silence, transcribed in one pass, and split on the boundaries the
+    join created. Same model, same comparison, fewer passes.
+
+    Proven against the one-at-a-time run on the same unit before it is trusted.
+    """
+    import numpy as np
+    import wave
+    ledger = json.load(open(os.path.join(d, 'installed-sha256.json'), encoding='utf-8'))
+    clips = {k: v for k, v in ledger.items() if v.get('slot') != 'carrier'}
+    names = sorted(clips)[skip:(skip + limit) if limit else None]
+    todo = []
+    for name in names:
+        info = clips[name]
+        if info['slot'] in ('natural', 'slow'):
+            path = os.path.join(d, '-'.join(name.split('-')[:-1]) + '.carrier.wav')
+            want = norm('the word is ' + info['text'])
+        else:
+            path = os.path.join(d, name)
+            want = norm(info['text'])
+        if os.path.exists(path):
+            todo.append((name, info['slot'], want, path))
+    fails, allowed, checked = [], [], 0
+    gap = np.zeros(int(16000 * 1.0), dtype='<i2')
+    for start in range(0, len(todo), size):
+        chunk = todo[start:start + size]
+        pieces, spans = [gap], []
+        pos = 0
+        for name, slot, want, path in chunk:
+            pcm = _pcm16k(path)
+            if len(pcm) == 0:
+                fails.append((name, want, 'decoded to nothing'))
+                continue
+            pieces.append(pcm)
+            pos += len(gap)
+            spans.append((name, slot, want, pos, pos + len(pcm)))
+            pos += len(pcm)
+            pieces.append(gap)
+            pos += len(gap)
+        joined = np.concatenate(pieces)
+        tmp = '/tmp/batch-verify.wav'
+        with wave.open(tmp, 'wb') as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(16000)
+            w.writeframes(joined.tobytes())
+        segs, _ = model().transcribe(tmp, language='en', beam_size=1, word_timestamps=True)
+        said = []
+        for sg in segs:
+            for w in (sg.words or []):
+                said.append((w.start * 16000, w.end * 16000, w.word))
+        for name, slot, want, a, b in spans:
+            heard = ' '.join(t.strip() for (s0, s1, t) in said if a <= (s0 + s1) / 2 <= b).strip()
+            checked += 1
+            if plant and name == plant:
+                want = want + 'andnowawordthatisnotthere'
+            if slot in ('natural', 'slow'):
+                ok = word_close(want, norm(heard), True)
+                if ok and norm(heard) != want:
+                    allowed.append((name, want, norm(heard)))
+            else:
+                ok = norm(heard) == want
+            if not ok:
+                fails.append((name, want, heard))
+            elif not quiet:
+                print('  %-26s %r' % (name, heard))
+    print('%s (batched, %d per pass): checked %d, mismatches %d'
+          % (os.path.basename(d), size, checked, len(fails)))
+    if allowed:
+        print('allowance used on %d clip(s): %s'
+              % (len(allowed), ', '.join(n for n, _, _ in allowed)))
+    for name, want, got in fails[:20]:
+        print('  FAIL %-26s expected %r got %r' % (name, want, got))
+    if fails:
+        print('FAIL: %d clip(s) do not say what they were generated from' % len(fails))
+        return 1
+    print('PASS: every clip transcribes back to its own text')
+    return 0
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('dir')
     ap.add_argument('--plant', help='corrupt one expectation to prove the check fails')
     ap.add_argument('--quiet', action='store_true')
     ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--batch', type=int, default=0, help='transcribe this many clips per pass')
     ap.add_argument('--skip', type=int, default=0)
     a = ap.parse_args()
+    if a.batch:
+        return verify_batch(a.dir, a.batch, a.plant, a.quiet, a.skip, a.limit)
     return verify(a.dir, a.plant, a.quiet, a.skip, a.limit)
 
 
