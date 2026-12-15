@@ -198,3 +198,18 @@ A second sense in `note_ar` does not count as a claim by the headword, so a note
 may name a sense another headword owns only when that is what the sentence in
 front of the learner means. Where it can be avoided, it is avoided: light carries
 النور rather than المصباح, because lamp owns مصباح.
+
+## The meaning is a translation layer, not a field on the card
+
+Set 15 December 2026, after Ahmed's voice note on the B2 gloss ruling: the person
+learning English may not speak Arabic at all, so the Arabic is one language of the
+meaning and not part of the card. English must be right and the written Arabic must
+be right; that is the whole requirement.
+
+So a card carries its English and an id. The meaning lives in a language file keyed
+by that id: `src/data/lang/<lang>/<unit>.ts`, Arabic first. The data index merges the
+file for the active language, so the screens keep reading one field and adding a
+second language is adding a file rather than migrating every card.
+
+U2 onward are built this way. A1 to B1 still carry `ar` on the card, and moving them
+is part of the interface-language work, not a content rewrite.
