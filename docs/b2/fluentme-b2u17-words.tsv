@@ -1,0 +1,34 @@
+n	headword	pos	cefrj_level	status	note
+1	drought	noun	B2	selected	
+2	rainfall	noun	B1	selected	rain is A1 and already taught
+3	climate	noun	B1	selected	
+4	canal	noun	B1	selected	
+5	tank	noun	B1	selected	
+6	moisture	noun	B1	selected	moist is the same stem
+7	heat	verb	B1	selected	the noun is A2
+8	consumption	noun	B1	selected	consume is the same stem
+9	usage	noun	B1	selected	use is A1 and already taught
+10	ration	noun	B1	selected	the verb is the same stem
+11	restrict	verb	B1	selected	restriction is taught
+12	ban	verb	B2	selected	the noun is B2 and the same stem
+13	regulation	noun	B1	selected	regulate is the same stem
+14	rule	verb	B2	selected	the noun is A2
+15	soil	noun	B2	selected	the verb is B1 and the same stem
+16	wheat	noun	B2	selected	
+17	barley	noun	B2	selected	
+18	olive	noun	B2	selected	
+19	cattle	noun	B1	selected	
+20	yield	verb	B2	selected	the noun is the same stem
+21	cultivate	verb	B1	selected	cultivation is the same stem
+22	crisis	noun	B1	selected	
+23	aid	noun	B1	selected	the verb is B1 and the same stem
+24	refugee	noun	B2	selected	
+25	official	noun	B2	selected	the adjective is B1 and the same stem
+26	inspector	noun	B2	selected	inspection is taught
+27	resource	noun	B1	selected	
+28	energy	noun	B2	selected	
+29	solar	adjective	B2	selected	
+30	greenhouse	noun	B1	selected	
+31	environment	noun	B2	selected	
+32	conservation	noun	B1	selected	conserve is the same stem
+33	agriculture	noun	B1	selected	agricultural is the same stem
