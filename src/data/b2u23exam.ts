@@ -1,0 +1,176 @@
+// The 13-item unit exam for B2U23: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// Every vocabulary item asks the sense its own card teaches.
+export const B2U23_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "I can ___ Friday, and I cannot cover the weekend as well.",
+        "options": [
+            "cover",
+            "rearrange",
+            "qualify",
+            "congratulate"
+        ],
+        "answer": 0,
+        "why": "To cover is to do somebody's shift while they are away."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "She is ___ and she has done the job for a year without the title.",
+        "options": [
+            "qualified",
+            "exhausted",
+            "junior",
+            "eager"
+        ],
+        "answer": 0,
+        "why": "Qualified means having the paper that allows the job."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ was posted internally for a week and then posted outside.",
+        "options": [
+            "vacancy",
+            "task",
+            "error",
+            "praise"
+        ],
+        "answer": 0,
+        "why": "A vacancy is the post that is open."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The advert says you must work ___, which means the rota decides.",
+        "options": [
+            "flexibly",
+            "patiently",
+            "confidently",
+            "thoroughly"
+        ],
+        "answer": 0,
+        "why": "Flexibly means in hours that move when the work moves."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Her handover is ___, and a ___ handover is a training course.",
+        "options": [
+            "thorough",
+            "junior",
+            "part-time",
+            "irresponsible"
+        ],
+        "answer": 0,
+        "why": "Thorough means every part of it done."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "She ___ for the supervisor for two days and the two days changed the rota.",
+        "options": [
+            "stood in",
+            "moved up",
+            "sat in",
+            "got up"
+        ],
+        "answer": 0,
+        "why": "To stand in is to do somebody's job for a short time."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "___ on the handover for a week before you take one.",
+        "options": [
+            "Sit in",
+            "Stand in",
+            "Move up",
+            "Get up"
+        ],
+        "answer": 0,
+        "why": "To sit in is to attend in order to watch and learn."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence is correct?",
+        "options": [
+            "She is getting used to working nights.",
+            "She is getting used to work nights.",
+            "She is getting used to worked nights.",
+            "She is getting use to working nights."
+        ],
+        "answer": 0,
+        "why": "Used to is followed by a noun or an -ing form."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "“I am used to the early shift now.” What does this mean?",
+        "options": [
+            "The early shift has become normal for me.",
+            "I used the early shift last week.",
+            "I am starting to learn the early shift.",
+            "I usually take the early shift but dislike it."
+        ],
+        "answer": 0,
+        "why": "Be used to describes a state: it is familiar now."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **get up** correctly?",
+        "options": [
+            "I get up at four when the early shift is mine.",
+            "I get up the early shift at four.",
+            "The rota was got up by the manager.",
+            "I get up to four when the early shift is mine."
+        ],
+        "answer": 0,
+        "why": "Get up is intransitive here and takes at + time."
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, what is the error in the rota?",
+        "options": [
+            "One name appears twice on Friday and one not at all on Monday.",
+            "Two people are on the same shift.",
+            "The senior person was left off.",
+            "Friday and Monday are swapped."
+        ],
+        "answer": 0,
+        "why": "\"There is one name in Friday twice and one name in Monday none.\"",
+        "listenIndex": 1
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, why does Hana move the learner from Friday to Monday?",
+        "options": [
+            "Monday is quiet, and quiet is where you learn.",
+            "Friday is the learner's day off.",
+            "The supervisor refused to sign Friday.",
+            "The rota changed overnight."
+        ],
+        "answer": 0,
+        "why": "\"Monday is quiet and Friday is not. You learn on quiet days.\"",
+        "listenIndex": 2
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, what does Hana ask for before accepting the post?",
+        "options": [
+            "The first month's responsibilities written down.",
+            "A higher salary.",
+            "Fewer meetings.",
+            "The rota changed before she starts."
+        ],
+        "answer": 0,
+        "why": "\"I want it, and I want the first month written down.\"",
+        "listenIndex": 3
+    }
+];

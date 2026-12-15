@@ -1552,6 +1552,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does the chair say a hearing can do?", options: ["Ask, but not order.", "Order, but not ask.", "Neither ask nor order.", "Only listen."], answer: 0, why: "\"I can ask, and I cannot order.\"" },
         { q: "What will the chair do if the list and the calls disagree?", options: ["Say so in writing.", "Close the hearing.", "Order a second hearing.", "Accept the company's version."], answer: 0, why: "\"it will say so in writing.\"" },
     ],
+    D162: [
+        { q: "In Listening 1, what is the error in the rota?", options: ["One name appears twice on Friday and one not at all on Monday.", "Two people are on the same shift.", "The senior person was left off.", "Friday and Monday are swapped."], answer: 0, why: "\"There is one name in Friday twice and one name in Monday none.\"" },
+        { q: "Why does Hana refuse to leave the junior alone?", options: ["She is junior and inexperienced, and alone is a different question.", "She is on holiday that day.", "The supervisor asked her not to.", "She has not been trained."], answer: 0, why: "\"She is junior and she is inexperienced, and alone is a different question.\"" },
+        { q: "What does Hana add to the written note?", options: ["That the rota measures arrival and nothing else.", "That the supervisor was in a hurry.", "That the shift needs two people always.", "That punctuality should not be measured."], answer: 0, why: "\"That the rota measures arrival and nothing else.\"" },
+    ],
+    D163: [
+        { q: "In Listening 2, why does Hana move the learner from Friday to Monday?", options: ["Monday is quiet, and quiet is where you learn.", "Friday is the learner's day off.", "The supervisor refused to sign Friday.", "The rota changed overnight."], answer: 0, why: "\"Monday is quiet and Friday is not. You learn on quiet days.\"" },
+        { q: "What does Hana say you do not get used to?", options: ["Being alone.", "The hours.", "The handover.", "The writing."], answer: 0, why: "\"You get used to the hours in three weeks. You do not get used to being alone.\"" },
+        { q: "Why did the supervisor sign the change?", options: ["Because Hana put it in writing.", "Because the learner asked.", "Because the rota was wrong.", "Because Friday was busy."], answer: 0, why: "\"because I put it in writing.\"" },
+    ],
+    D164: [
+        { q: "In Listening 3, what does Hana ask for before accepting the post?", options: ["The first month's responsibilities written down.", "A higher salary.", "Fewer meetings.", "The rota changed before she starts."], answer: 0, why: "\"I want it, and I want the first month written down.\"" },
+        { q: "Why does Hana hesitate about the post?", options: ["It takes her off the floor and into meetings.", "The salary is lower.", "It is part-time.", "It is in another building."], answer: 0, why: "\"I would be sitting in meetings instead of on the floor.\"" },
+        { q: "What does the manager call her request?", options: ["A fair request.", "An impossible one.", "A delay.", "A condition of the rota."], answer: 0, why: "\"That is a fair request.\"" },
+    ],
 };
 
 // a and b are optional because a dialogue may be cast on another pair of the
@@ -1696,6 +1711,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D159: { a: 'العامل', b: 'المدير' },
     D160: { c: 'الممثّل', a: 'العامل' },
     D161: { a: 'رئيس الجلسة', b: 'المحامي', c: 'الممثّل' },
+    D162: { a: 'هنا', b: 'المشرف' },
+    D163: { a: 'هنا', b: 'المتعلّمة' },
+    D164: { a: 'هنا', b: 'المدير' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },
