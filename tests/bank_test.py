@@ -115,10 +115,10 @@ AR_LABEL = re.compile('(أداة|ضمير|حرف|اسم موصول|ـ)')
 # Arabic hollow and defective verbs lose their middle letter in the past, so a
 # sentence about yesterday shares almost nothing with the present form the gloss
 # teaches. The pairs are named rather than guessed.
-EN_IRREG = {
-    # English past forms the app's headwords take that no suffix rule produces.
-    'misunderstand': ['misunderstood'],
-}
+# The English forms live in one place, tests/word_forms.py, so this test, the
+# example sweep and every pilot test read the same list. EN_IRREG is kept as a name
+# because the Arabic checks below are written against it.
+from word_forms import IRREGULAR as EN_IRREG, shows_en, en_forms  # noqa: E402
 
 
 AR_IRREG = {
@@ -145,85 +145,10 @@ def ar_is_label(gloss):
     g = (gloss or '').strip()
     return bool(AR_LABEL.search(g)) or g in AR_PARTICLE
 
-IRREG = {
-    'be': ['am', 'is', 'are', 'was', 'were', 'been', 'being'],
-    'have': ['has', 'had', 'having'], 'do': ['does', 'did', 'done', 'doing'],
-    'go': ['went', 'gone'], 'say': ['said'], 'see': ['saw', 'seen'], 'come': ['came'],
-    'get': ['got'], 'make': ['made'], 'take': ['took', 'taken'], 'know': ['knew', 'known'],
-    'think': ['thought'], 'give': ['gave', 'given'], 'find': ['found'], 'tell': ['told'],
-    'leave': ['left'], 'feel': ['felt'], 'put': ['put'], 'bring': ['brought'],
-    'mislead': ['misled'], 'seek': ['sought'], 'build': ['built'], 'catch': ['caught'],
-    'begin': ['began', 'begun'], 'keep': ['kept'], 'hold': ['held'], 'write': ['wrote', 'written'],
-    'stand': ['stood'], 'hear': ['heard'], 'let': ['let'], 'mean': ['meant'], 'set': ['set'],
-    'meet': ['met'], 'run': ['ran'], 'pay': ['paid'], 'sit': ['sat'], 'speak': ['spoke', 'spoken'],
-    'lie': ['lay', 'lain'], 'lead': ['led'], 'grow': ['grew', 'grown'], 'lose': ['lost'],
-    'fall': ['fell', 'fallen'], 'send': ['sent'], 'build': ['built'], 'understand': ['understood'],
-    'draw': ['drew', 'drawn'], 'break': ['broke', 'broken'], 'spend': ['spent'], 'cut': ['cut'],
-    'rise': ['rose', 'risen'], 'drive': ['drove', 'driven'], 'buy': ['bought'], 'wear': ['wore', 'worn'],
-    'choose': ['chose', 'chosen'], 'eat': ['ate', 'eaten'], 'drink': ['drank', 'drunk'],
-    'swim': ['swam'], 'sleep': ['slept'], 'wake': ['woke', 'woken'], 'ring': ['rang', 'rung'],
-    'sing': ['sang', 'sung'], 'catch': ['caught'], 'teach': ['taught'], 'fly': ['flew', 'flown'],
-    'forget': ['forgot', 'forgotten'], 'burn': ['burnt', 'burned'], 'spill': ['spilt', 'spilled'],
-    'dream': ['dreamt', 'dreamed'], 'cost': ['cost'], 'hit': ['hit'], 'hurt': ['hurt'],
-    'shut': ['shut'], 'become': ['became'], 'win': ['won'], 'throw': ['threw', 'thrown'],
-    'ride': ['rode', 'ridden'], 'sell': ['sold'], 'fight': ['fought'], 'strike': ['struck'],
-}
 
 
-def en_forms(word):
-    """The forms of an English word that a sentence may use for it."""
-    w = word.strip().lower()
-    out = {w}
-    if ' ' in w:
-        return out
-    out |= {w + 's', w + 'es', w + 'ed', w + 'd', w + 'ing', w + 'er', w + 'est', w + 'ly'}
-    if w.endswith('e'):
-        out |= {w[:-1] + 'ing', w[:-1] + 'ed', w[:-1] + 'er', w[:-1] + 'est'}
-    if w.endswith('y'):
-        out |= {w[:-1] + 'ies', w[:-1] + 'ied', w[:-1] + 'ier', w[:-1] + 'iest'}
-    if len(w) > 2 and w[-1] not in 'aeiou' and w[-2] in 'aeiou' and w[-3] not in 'aeiou':
-        out |= {w + w[-1] + 'ing', w + w[-1] + 'ed', w + w[-1] + 'er'}
-    out |= set(EN_IRREG.get(w, []))
-    out |= set(IRREG.get(w, []))
-    return out
 
 
-# An irregular past is the same word in another form. The rule is that the
-# example shows the card's word; "ran up" shows run up, and rewriting the card to
-# suit this test would be the tail wagging the dog.
-IRREGULAR = {'run': ['ran'], 'run up': ['ran up'], 'set aside': ['set aside'],
-             'owe': ['owed'], 'repay': ['repaid'], 'pay': ['paid'],
-             'go': ['went'], 'sell': ['sold'], 'find': ['found'],
-             'build': ['built'], 'catch': ['caught'], 'seek': ['sought'],
-             'bring': ['brought'], 'hold': ['held'], 'keep': ['kept'],
-             'come': ['came'], 'mislead': ['misled'], 'rise': ['rose'],
-             'write': ['wrote'], 'give': ['gave'], 'take': ['took']}
-
-
-def shows_en(sentence, word):
-    text = (sentence or '').lower()
-    if any(re.search(r'\b' + re.escape(f) + r'\b', text) for f in en_forms(word)):
-        return True
-    # a phrasal verb may be split by its object: "try on" -> "try it on"
-    tokens = [t for t in re.split(r'\s+', word.strip().lower()) if t]
-    if len(tokens) > 1:
-        pos = -1
-        for t in tokens:
-            if pos < 0 and t in IRREGULAR:
-                m = re.compile(r'\b(?:' + '|'.join(re.escape(f) for f in [t] + IRREGULAR[t]) + r')\b').search(text)
-                if m:
-                    pos = m.start()
-                    continue
-            # A verb ending in -y writes its past as -ied: "carry out" is used as
-            # "carried out", and the word is the same word.
-            stem = t[:-1] if t.endswith('y') else t
-            m = re.compile(r'\b(?:' + '|'.join(re.escape(f) for f in
-                           [t] + ([stem + 'ied', stem + 'ies'] if t.endswith('y') else [])) + r')\w*\b').search(text, pos + 1)
-            if not m:
-                return False
-            pos = m.start()
-        return True
-    return False
 
 
 AR_PUNCT = re.compile('[\u060c\u061b\u061f\u066b\u066c\u06d4]')

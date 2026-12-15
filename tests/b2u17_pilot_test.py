@@ -6,6 +6,7 @@ import json
 import re
 from collections import Counter
 from pathlib import Path
+from word_forms import shows_en, past_of
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'src/data'
@@ -53,13 +54,7 @@ def check(no_audio):
             assert word[key].strip(), (word['id'], key)
         assert 'ar' not in word, 'the gloss belongs in the language file, not on the card: %s' % word['id']
         assert canonical(word['en']) not in prior_en, word
-        head = word['en'].split()[0]
-        stem = head[:-1] if head.endswith('y') else head
-        # An irregular past is the same word in another form: run up is used as
-        # "ran up", and the example is right to write it that way.
-        forms = [stem, {'run': 'ran', 'owe': 'owed', 'repay': 'repaid', 'pay': 'paid',
-                                'go': 'went', 'sell': 'sold', 'hold': 'held', 'cast': 'cast'}.get(stem, stem)]
-        assert any(re.search(r'\b' + re.escape(f) + r'\w*\b', word['ex_en'], re.I) for f in forms), word
+        assert shows_en(word['ex_en'], word['en']), word
     unit_block = (DATA / 'b2u17.ts').read_text()
     assert '"title_ar": "التكيّف مع الجفاف"' in unit_block
     assert '"title_en": "Explain drought responses"' in unit_block
@@ -129,8 +124,7 @@ def check(no_audio):
                 return w[:-3] + 'y'
             return w[:-1] if w.endswith('s') and not w.endswith('ss') else w
         # An irregular past in the answer names the same card: "ran up" is run up.
-        plain = re.sub(r'^ran\b', 'run', re.sub(r'^repaid\b', 'repay',
-                re.sub(r'^owed\b', 'owe', re.sub(r'^paid\b', 'pay', answer))))
+        plain = past_of(answer)
         card = heads.get(answer) or heads.get(plain) or heads.get(stem(answer)) or next(
             (heads[h] for h in heads if len(h) >= 3 and stem(answer).startswith(stem(h))), None)
         assert card is not None, 'vocabulary item answers with a word this unit does not teach: %s' % answer

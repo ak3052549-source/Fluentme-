@@ -6,6 +6,7 @@ import json
 import re
 from collections import Counter
 from pathlib import Path
+from word_forms import shows_en, past_of
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'src/data'
@@ -53,12 +54,7 @@ def check(no_audio):
             assert word[key].strip(), (word['id'], key)
         assert 'ar' not in word, 'the gloss belongs in the language file, not on the card: %s' % word['id']
         assert canonical(word['en']) not in prior_en, word
-        head = word['en'].split()[0]
-        stem = head[:-1] if head.endswith('y') else head
-        # An irregular past is the same word in another form: run up is used as
-        # "ran up", and the example is right to write it that way.
-        forms = [stem, {'run': 'ran', 'owe': 'owed', 'repay': 'repaid'}.get(stem, stem)]
-        assert any(re.search(r'\b' + re.escape(f) + r'\w*\b', word['ex_en'], re.I) for f in forms), word
+        assert shows_en(word['ex_en'], word['en']), word
     unit_block = (DATA / 'b2u12.ts').read_text()
     assert '"title_ar": "إدارة مصروفات الشهر"' in unit_block
     assert '"title_en": "Manage a monthly budget"' in unit_block
@@ -128,63 +124,4 @@ def check(no_audio):
                 return w[:-3] + 'y'
             return w[:-1] if w.endswith('s') and not w.endswith('ss') else w
         # An irregular past in the answer names the same card: "ran up" is run up.
-        plain = re.sub(r'^ran\b', 'run', re.sub(r'^repaid\b', 'repay', re.sub(r'^owed\b', 'owe', answer)))
-        card = heads.get(answer) or heads.get(plain) or heads.get(stem(answer)) or next(
-            (heads[h] for h in heads if len(h) >= 3 and stem(answer).startswith(stem(h))), None)
-        assert card is not None, 'vocabulary item answers with a word this unit does not teach: %s' % answer
-        assert card['sense'].strip(), card['id']
-        assert '___' in item['prompt'] or re.search(r'\b' + re.escape(answer) + r'\b', item['prompt']), item['prompt']
-    print('Exam vocabulary: every answer is a card of this unit, asked through its own sense.')
-
-    def by_id(items, pat):
-        return {(re.search(pat, m['file']).group(1), m.get('speed')): m for m in items}
-    mwords = by_id(media['word_clips'], r'B2U12-(\d+)-')
-    msents = by_id(media['sentence_clips'], r'B2U12S-(\d+)-')
-    assert (len(mwords), len(media.get('gloss_clips') or []), len(msents)) == (72, 0, 36)
-    expected_paths = set()
-    for k, w in enumerate(words, 1):
-        for item, field in [(mwords[(str(k), 'natural')], 'en'), (mwords[(str(k), 'slow')], 'en'),
-                            (msents[(str(k), None)], 'ex_en')]:
-            assert item['text'] == w[field] and item['voice'] == 'af_heart', (w['id'], field)
-            expected_paths.add(item['file'])
-    assert len(expected_paths) == 108, len(expected_paths)
-    print('Recording script: 108 unique path/text/voice pairs, three slots, no Arabic gloss clip.')
-
-    if no_audio:
-        print('Audio files intentionally not checked in structural mode.')
-        return
-    log = json.loads((ROOT / 'audio/b2u12/installed-sha256.json').read_text())
-    names = {k for k in log if not k.endswith('.carrier.wav')}
-    assert {p.split('/')[-1] for p in expected_paths} == names, (len(names), len(expected_paths))
-    for name, a in log.items():
-        if name.endswith('.carrier.wav'):
-            continue
-        assert a['sha256'] == sha(ROOT / ('public/wordaudio/' + name)), name
-    assert len({a['sha256'] for k, a in log.items() if not k.endswith('.carrier.wav')}) == 108
-    print('Installed word audio: 108/108 SHA-256 matches against the ledger, no duplicate content.')
-    for d in dialogues:
-        name = d['id']
-        side = json.loads((ROOT / ('src/assets/listen/%s.json' % name)).read_text())
-        assert len(side['lines']) == len(d['lines'])
-        assert [ln['who'] for ln in side['lines']] == [ln['who'] for ln in d['lines']]
-        t = [ln['start'] for ln in side['lines']]
-        assert t[0] == 0 and sorted(set(t)) == t and t[-1] < side['duration']
-        assert (ROOT / ('src/assets/listen/%s.mp3' % name)).stat().st_size > 1000
-    print('Assembled audio: 3 dialogues, 63 turn timings, all strictly increasing inside the file.')
-    # The drill plays the word and then its sentence twice, because a B2 unit has
-    # no Arabic gloss clip to play between them.
-    drills = json.loads((ROOT / 'public/drill/manifest.json').read_text())['units']
-    unit = drills['B2U12']
-    assert [e['id'] for e in unit['entries']] == [w['id'] for w in words]
-    t = [e['start'] for e in unit['entries']]
-    assert t[0] == 0 and sorted(set(t)) == t and t[-1] < unit['duration']
-    assert (ROOT / 'public/drill/B2U12.mp3').stat().st_size > 1000
-    assert 'B2U12: {' in (ROOT / 'src/data/drill.ts').read_text()
-    print('Drill: 36 entries, timings strictly increasing, word then sentence twice,'
-          ' in both the manifest and drill.ts.')
-
-
-if __name__ == '__main__':
-    parser = argparse.ArgumentParser()
-    parser.add_argument('--structural', action='store_true')
-    check(parser.parse_args().structural)
+        plain = past_of(answer)

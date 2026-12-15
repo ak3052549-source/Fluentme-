@@ -6,6 +6,7 @@ import json
 import re
 from collections import Counter
 from pathlib import Path
+from word_forms import shows_en, past_of
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'src/data'

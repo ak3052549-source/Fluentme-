@@ -6,6 +6,7 @@ import json
 import re
 from collections import Counter
 from pathlib import Path
+from word_forms import shows_en, past_of
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'src/data'
@@ -53,9 +54,7 @@ def check(no_audio):
             assert word[key].strip(), (word['id'], key)
         assert 'ar' not in word, 'the gloss belongs in the language file, not on the card: %s' % word['id']
         assert canonical(word['en']) not in prior_en, word
-        head = word['en'].split()[0]
-        stem = head[:-1] if head.endswith('y') else head
-        assert re.search(r'\b' + re.escape(stem) + r'\w*\b', word['ex_en'], re.I), word
+        assert shows_en(word['ex_en'], word['en']), word
     print('Vocabulary: 35 cards (32 single, 3 phrasal), 35 Arabic glosses in the language file,'
           ' zero duplicated headwords, none seen in an earlier unit.')
 
