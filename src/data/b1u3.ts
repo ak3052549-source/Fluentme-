@@ -41,7 +41,8 @@ export const B1U3: any[] = [
     {"id": "B1U3-33", "unit": "B1U3", "en": "trade", "ar": "تجارة", "pos": "اسم", "ex_en": "Trade between the two cities is good.", "ex_ar": "التجارة بين المدينتين جيدة.", "text": "D75", "group": "الفلوس والسوق", "src": "added", "section": "B1U3S3"},
     {"id": "B1U3-34", "unit": "B1U3", "en": "designer", "ar": "مصمّم", "pos": "اسم", "ex_en": "She works as a designer.", "ex_ar": "تعمل كمصمّمة.", "text": "D75", "group": "الفلوس والسوق", "src": "added", "section": "B1U3S3"},
     {"id": "B1U3-35", "unit": "B1U3", "en": "rent", "ar": "إيجار", "pos": "اسم", "ex_en": "I pay the rent on the first day.", "ex_ar": "أدفع الإيجار في أول الشهر.", "text": "D75", "group": "الفلوس والسوق", "src": "added", "section": "B1U3S3"},
-    {"id": "B1U3-36", "unit": "B1U3", "en": "worth", "ar": "يستحق", "pos": "صفة", "ex_en": "The flat is worth the money.", "ex_ar": "الشقة تستحق هذا المال.", "text": "D75", "group": "الفلوس والسوق", "src": "added", "section": "B1U3S3"}
+    {"id": "B1U3-36", "unit": "B1U3", "en": "worth", "ar": "يستحق", "pos": "صفة", "ex_en": "The flat is worth the money.", "ex_ar": "الشقة تستحق هذا المال.", "text": "D75", "group": "الفلوس والسوق", "src": "added", "section": "B1U3S3"},
+    {"id": "B1U3-37", "unit": "B1U3", "en": "smoke", "ar": "يدخّن", "pos": "فعل", "ex_en": "You mustn't smoke in this building.", "ex_ar": "يجب ألا تدخّن في هذا المبنى.", "text": null, "group": "من التمارين", "src": "added", "section": "B1U3S3"}
 ];
 
 // The ten patterns of the unit: the verb patterns a learner needs to talk about

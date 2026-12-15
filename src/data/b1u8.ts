@@ -474,7 +474,8 @@ export const B1U8: any[] = [
         "group": "لو حدث كذا",
         "src": "added",
         "section": "B1U8S3"
-    }
+    },
+    {"id": "B1U8-37", "unit": "B1U8", "en": "send", "ar": "يرسل", "pos": "فعل", "ex_en": "I send the report by email.", "ex_ar": "أرسل التقرير بالبريد الإلكتروني.", "text": null, "group": "من التمارين", "src": "added", "section": "B1U8S3"}
 ];
 
 export const B1U8_PATTERNS: any[] = [

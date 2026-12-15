@@ -432,6 +432,18 @@
    "text": "worth",
    "voice": "Charon",
    "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U3-37-slow.mp3",
+   "text": "smoke",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U3-37-natural.mp3",
+   "text": "smoke",
+   "voice": "Charon",
+   "speed": "natural"
   }
  ],
  "gloss_clips": [
@@ -613,6 +625,11 @@
   {
    "file": "public/wordaudio/B1U3G-36-gloss.mp3",
    "text": "يستحق",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U3G-37-gloss.mp3",
+   "text": "يدخّن",
    "voice": "Orus"
   }
  ],
@@ -796,386 +813,12 @@
    "file": "public/wordaudio/B1U3S-36-sentence.mp3",
    "text": "The flat is worth the money.",
    "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U3S-37-sentence.mp3",
+   "text": "You mustn't smoke in this building.",
+   "voice": "Charon"
   }
  ],
- "dialogues": [
-  {
-   "id": "D75",
-   "file": "src/assets/listen/D75.mp3",
-   "lines": [
-    {
-     "i": 1,
-     "who": "A",
-     "text": "You look happy today. What happened?"
-    },
-    {
-     "i": 2,
-     "who": "B",
-     "text": "I quit my old job. The hours were too long."
-    },
-    {
-     "i": 3,
-     "who": "A",
-     "text": "Did you find something new?"
-    },
-    {
-     "i": 4,
-     "who": "B",
-     "text": "I applied for a job at a design company."
-    },
-    {
-     "i": 5,
-     "who": "A",
-     "text": "Do you mind telling me what they do?"
-    },
-    {
-     "i": 6,
-     "who": "B",
-     "text": "They employ forty people. I would be another employee on a big project."
-    },
-    {
-     "i": 7,
-     "who": "A",
-     "text": "What is the job?"
-    },
-    {
-     "i": 8,
-     "who": "B",
-     "text": "Junior designer. My friend works there. She is an experienced engineer."
-    },
-    {
-     "i": 9,
-     "who": "A",
-     "text": "Do you expect to get it?"
-    },
-    {
-     "i": 10,
-     "who": "B",
-     "text": "I hope to hear this week."
-    },
-    {
-     "i": 11,
-     "who": "A",
-     "text": "Is the pay good?"
-    },
-    {
-     "i": 12,
-     "who": "B",
-     "text": "They did not say, and nobody mentioned tax. The market is good, so I suggest asking the secretary on Friday."
-    },
-    {
-     "i": 13,
-     "who": "A",
-     "text": "Do you agree with their rules about working late?"
-    },
-    {
-     "i": 14,
-     "who": "B",
-     "text": "I do not mind staying late sometimes."
-    },
-    {
-     "i": 15,
-     "who": "A",
-     "text": "Can you afford the travel every day?"
-    },
-    {
-     "i": 16,
-     "who": "B",
-     "text": "The bus is cheap. I keep coins in my pocket for it, so I can manage."
-    },
-    {
-     "i": 17,
-     "who": "A",
-     "text": "When do you start?"
-    },
-    {
-     "i": 18,
-     "who": "B",
-     "text": "If all goes well, next month."
-    },
-    {
-     "i": 19,
-     "who": "A",
-     "text": "What about your old boss?"
-    },
-    {
-     "i": 20,
-     "who": "B",
-     "text": "I dislike him, but I will not complain about him. I left quietly."
-    },
-    {
-     "i": 21,
-     "who": "A",
-     "text": "Is there training?"
-    },
-    {
-     "i": 22,
-     "who": "B",
-     "text": "Two weeks. They teach you the system."
-    }
-   ]
-  },
-  {
-   "id": "D76",
-   "file": "src/assets/listen/D76.mp3",
-   "lines": [
-    {
-     "i": 1,
-     "who": "A",
-     "text": "Is this your shop?"
-    },
-    {
-     "i": 2,
-     "who": "B",
-     "text": "It is. The company is mine. I opened it three years ago."
-    },
-    {
-     "i": 3,
-     "who": "A",
-     "text": "What do you sell?"
-    },
-    {
-     "i": 4,
-     "who": "B",
-     "text": "Bread and coffee. The market here is good."
-    },
-    {
-     "i": 5,
-     "who": "A",
-     "text": "Do customers complain about the prices?"
-    },
-    {
-     "i": 6,
-     "who": "B",
-     "text": "Sometimes. Trade is slow in summer, so I keep them low."
-    },
-    {
-     "i": 7,
-     "who": "A",
-     "text": "How do you advertise?"
-    },
-    {
-     "i": 8,
-     "who": "B",
-     "text": "I keep advertising online. It costs very little."
-    },
-    {
-     "i": 9,
-     "who": "A",
-     "text": "Did a journalist write about the shop?"
-    },
-    {
-     "i": 10,
-     "who": "B",
-     "text": "One did. I promoted it on a local page last month."
-    },
-    {
-     "i": 11,
-     "who": "A",
-     "text": "Who else works here?"
-    },
-    {
-     "i": 12,
-     "who": "B",
-     "text": "One employee. She has worked here for two years."
-    },
-    {
-     "i": 13,
-     "who": "A",
-     "text": "Is the rent high?"
-    },
-    {
-     "i": 14,
-     "who": "B",
-     "text": "Very. I pay the rent on the first day of the month."
-    },
-    {
-     "i": 15,
-     "who": "A",
-     "text": "And tax?"
-    },
-    {
-     "i": 16,
-     "who": "B",
-     "text": "I pay tax twice a year."
-    },
-    {
-     "i": 17,
-     "who": "A",
-     "text": "Do you keep a record of the money?"
-    },
-    {
-     "i": 18,
-     "who": "B",
-     "text": "Everything goes into one book. I write a short report every Sunday. I also check my bank account."
-    },
-    {
-     "i": 19,
-     "who": "A",
-     "text": "Do people still pay in cash?"
-    },
-    {
-     "i": 20,
-     "who": "B",
-     "text": "Rarely. People prefer paying by card now, so nobody carries coins."
-    },
-    {
-     "i": 21,
-     "who": "A",
-     "text": "Is the shop worth a lot?"
-    },
-    {
-     "i": 22,
-     "who": "B",
-     "text": "The value is in the customers, not in the furniture."
-    },
-    {
-     "i": 23,
-     "who": "A",
-     "text": "My cousin is a designer. He wants to open a shop, but he cannot afford it."
-    },
-    {
-     "i": 24,
-     "who": "B",
-     "text": "Then he should ask a lawyer first. He will read the contract before your cousin signs it."
-    },
-    {
-     "i": 25,
-     "who": "A",
-     "text": "He is an engineer. It is a good profession, but he knows nothing about trade."
-    },
-    {
-     "i": 26,
-     "who": "B",
-     "text": "I suggest starting small. Nobody teaches you this skill at school."
-    },
-    {
-     "i": 27,
-     "who": "A",
-     "text": "He hopes to be rich in a year."
-    },
-    {
-     "i": 28,
-     "who": "B",
-     "text": "Everyone does. I expected to lose money at the start."
-    },
-    {
-     "i": 29,
-     "who": "A",
-     "text": "Did you?"
-    },
-    {
-     "i": 30,
-     "who": "B",
-     "text": "I did. Now I manage the accounts myself. One day I will employ someone to help."
-    }
-   ]
-  },
-  {
-   "id": "D77",
-   "file": "src/assets/listen/D77.mp3",
-   "lines": [
-    {
-     "i": 1,
-     "who": "A",
-     "text": "Come in. You applied for the reporter job. We cover trade and money."
-    },
-    {
-     "i": 2,
-     "who": "B",
-     "text": "Yes. I sent my papers last week."
-    },
-    {
-     "i": 3,
-     "who": "A",
-     "text": "Our secretary passed them to me this morning. What is your profession?"
-    },
-    {
-     "i": 4,
-     "who": "B",
-     "text": "I am a journalist. I worked for a small paper for six years."
-    },
-    {
-     "i": 5,
-     "who": "A",
-     "text": "Why did you leave?"
-    },
-    {
-     "i": 6,
-     "who": "B",
-     "text": "I disliked working nights, so I quit."
-    },
-    {
-     "i": 7,
-     "who": "A",
-     "text": "Can you write a report quickly?"
-    },
-    {
-     "i": 8,
-     "who": "B",
-     "text": "I can. Writing is my best skill. I write three reports a week."
-    },
-    {
-     "i": 9,
-     "who": "A",
-     "text": "Do you work well with other people?"
-    },
-    {
-     "i": 10,
-     "who": "B",
-     "text": "I do. I finished a big project with four experienced people last year."
-    },
-    {
-     "i": 11,
-     "who": "A",
-     "text": "We employ a designer here. Two lawyers work with him. Do you mind legal work?"
-    },
-    {
-     "i": 12,
-     "who": "B",
-     "text": "Not at all. I am interested in learning it."
-    },
-    {
-     "i": 13,
-     "who": "A",
-     "text": "The training starts in March. I will teach you the system myself."
-    },
-    {
-     "i": 14,
-     "who": "B",
-     "text": "Good. I am ready to begin."
-    },
-    {
-     "i": 15,
-     "who": "A",
-     "text": "What do you expect us to pay? We promote people quickly, so the number can grow."
-    },
-    {
-     "i": 16,
-     "who": "B",
-     "text": "I hope to get a fair salary. The rent here is high, so every pound in my account matters."
-    },
-    {
-     "i": 17,
-     "who": "A",
-     "text": "We agreed on the number before we advertised the job."
-    },
-    {
-     "i": 18,
-     "who": "B",
-     "text": "Then I know the value of the offer."
-    },
-    {
-     "i": 19,
-     "who": "A",
-     "text": "One more thing. Do you have any questions?"
-    },
-    {
-     "i": 20,
-     "who": "B",
-     "text": "The office is old, but the work is worth more than the chairs."
-    }
-   ]
-  }
- ]
+ "dialogues": []
 }

@@ -432,6 +432,30 @@
    "text": "calm",
    "voice": "Charon",
    "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-37-slow.mp3",
+   "text": "countryside",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-37-natural.mp3",
+   "text": "countryside",
+   "voice": "Charon",
+   "speed": "natural"
+  },
+  {
+   "file": "public/wordaudio/B1U2-38-slow.mp3",
+   "text": "use",
+   "voice": "Charon",
+   "speed": "slow"
+  },
+  {
+   "file": "public/wordaudio/B1U2-38-natural.mp3",
+   "text": "use",
+   "voice": "Charon",
+   "speed": "natural"
   }
  ],
  "gloss_clips": [
@@ -613,6 +637,16 @@
   {
    "file": "public/wordaudio/B1U2G-36-gloss.mp3",
    "text": "هادئ",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-37-gloss.mp3",
+   "text": "الريف",
+   "voice": "Orus"
+  },
+  {
+   "file": "public/wordaudio/B1U2G-38-gloss.mp3",
+   "text": "يستخدم",
    "voice": "Orus"
   }
  ],
@@ -796,391 +830,17 @@
    "file": "public/wordaudio/B1U2S-36-sentence.mp3",
    "text": "My teacher was calm.",
    "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-37-sentence.mp3",
+   "text": "We go to the countryside every Friday.",
+   "voice": "Charon"
+  },
+  {
+   "file": "public/wordaudio/B1U2S-38-sentence.mp3",
+   "text": "I use my phone for the news.",
+   "voice": "Charon"
   }
  ],
- "dialogues": [
-  {
-   "id": "D72",
-   "file": "src/assets/listen/D72.mp3",
-   "lines": [
-    {
-     "i": 1,
-     "who": "A",
-     "text": "Did you use to get up early?",
-     "say": "Say 'use' as the noun that rhymes with 'loose', not as 'used'. The sentence is a past-habit question, so the sound is 'yoos tuh'."
-    },
-    {
-     "i": 2,
-     "who": "B",
-     "text": "Yes. My alarm rang at five every morning."
-    },
-    {
-     "i": 3,
-     "who": "A",
-     "text": "Mine too. I used to be lazy in the morning."
-    },
-    {
-     "i": 4,
-     "who": "B",
-     "text": "I had a habit of walking to the bakery daily."
-    },
-    {
-     "i": 5,
-     "who": "A",
-     "text": "There used to be a bakery on this corner."
-    },
-    {
-     "i": 6,
-     "who": "B",
-     "text": "It was ours. My family owned it."
-    },
-    {
-     "i": 7,
-     "who": "A",
-     "text": "My routine used to be simple."
-    },
-    {
-     "i": 8,
-     "who": "B",
-     "text": "I used to waste an hour in the morning before work."
-    },
-    {
-     "i": 9,
-     "who": "A",
-     "text": "Did you start your career in the factory?"
-    },
-    {
-     "i": 10,
-     "who": "B",
-     "text": "I did. I earned a small salary before I retired."
-    },
-    {
-     "i": 11,
-     "who": "A",
-     "text": "I used to promise myself I would study."
-    },
-    {
-     "i": 12,
-     "who": "B",
-     "text": "Everyone did. Nobody kept it."
-    },
-    {
-     "i": 13,
-     "who": "A",
-     "text": "My street used to be crowded."
-    },
-    {
-     "i": 14,
-     "who": "B",
-     "text": "Mine was too. It was always a mess."
-    },
-    {
-     "i": 15,
-     "who": "A",
-     "text": "They allow visits on Fridays. It is a custom here."
-    },
-    {
-     "i": 16,
-     "who": "B",
-     "text": "We used to visit my grandmother every Friday, even as a teenager."
-    },
-    {
-     "i": 17,
-     "who": "A",
-     "text": "She was polite. She told me about her childhood."
-    },
-    {
-     "i": 18,
-     "who": "B",
-     "text": "Their marriage lasted fifty years."
-    },
-    {
-     "i": 19,
-     "who": "A",
-     "text": "Do you still walk in the morning?"
-    },
-    {
-     "i": 20,
-     "who": "B",
-     "text": "Rarely. I usually take the bus now."
-    },
-    {
-     "i": 21,
-     "who": "A",
-     "text": "I run regularly now, but I prefer walking."
-    },
-    {
-     "i": 22,
-     "who": "B",
-     "text": "We have a regular walk with the old neighbours."
-    }
-   ]
-  },
-  {
-   "id": "D73",
-   "file": "src/assets/listen/D73.mp3",
-   "lines": [
-    {
-     "i": 1,
-     "who": "A",
-     "text": "Where did you spend your childhood?"
-    },
-    {
-     "i": 2,
-     "who": "B",
-     "text": "In a village near the river."
-    },
-    {
-     "i": 3,
-     "who": "A",
-     "text": "What did you use to do there?",
-     "say": "Say 'use' as the noun that rhymes with 'loose', not as 'used'. The sentence is a past-habit question, so the sound is 'yoos tuh'."
-    },
-    {
-     "i": 4,
-     "who": "B",
-     "text": "I used to swim regularly."
-    },
-    {
-     "i": 5,
-     "who": "A",
-     "text": "Were you a lazy student?"
-    },
-    {
-     "i": 6,
-     "who": "B",
-     "text": "I was not. My teacher was calm. He was never rude."
-    },
-    {
-     "i": 7,
-     "who": "A",
-     "text": "What did you do as a teenager?"
-    },
-    {
-     "i": 8,
-     "who": "B",
-     "text": "I worked in a shop and shared a room with my brother."
-    },
-    {
-     "i": 9,
-     "who": "A",
-     "text": "Did you use to save money?",
-     "say": "Say 'use' as the noun that rhymes with 'loose', not as 'used'. The sentence is a past-habit question, so the sound is 'yoos tuh'."
-    },
-    {
-     "i": 10,
-     "who": "B",
-     "text": "A little. I saved for a bicycle."
-    },
-    {
-     "i": 11,
-     "who": "A",
-     "text": "When did your career start?"
-    },
-    {
-     "i": 12,
-     "who": "B",
-     "text": "In 1998, in a factory. I earned little at first."
-    },
-    {
-     "i": 13,
-     "who": "A",
-     "text": "How long did you stay there?"
-    },
-    {
-     "i": 14,
-     "who": "B",
-     "text": "Twelve years. I continued to study at night."
-    },
-    {
-     "i": 15,
-     "who": "A",
-     "text": "When did you get married?"
-    },
-    {
-     "i": 16,
-     "who": "B",
-     "text": "In 2005. Our marriage has been happy."
-    },
-    {
-     "i": 17,
-     "who": "A",
-     "text": "Did you move house?"
-    },
-    {
-     "i": 18,
-     "who": "B",
-     "text": "Twice. We moved here in 2015."
-    },
-    {
-     "i": 19,
-     "who": "A",
-     "text": "What is your routine now?"
-    },
-    {
-     "i": 20,
-     "who": "B",
-     "text": "I get up at six, even on Sundays."
-    },
-    {
-     "i": 21,
-     "who": "A",
-     "text": "Do you still keep your old letters?"
-    },
-    {
-     "i": 22,
-     "who": "B",
-     "text": "I do. I keep every one of them."
-    },
-    {
-     "i": 23,
-     "who": "A",
-     "text": "Did you use to waste your weekends?",
-     "say": "Say 'use' as the noun that rhymes with 'loose', not as 'used'. The sentence is a past-habit question, so the sound is 'yoos tuh'."
-    },
-    {
-     "i": 24,
-     "who": "B",
-     "text": "We had a regular Sunday with the family."
-    },
-    {
-     "i": 25,
-     "who": "A",
-     "text": "Children grow up fast, don't they?"
-    },
-    {
-     "i": 26,
-     "who": "B",
-     "text": "They do. My son is taller than me now, and his room is never tidy."
-    },
-    {
-     "i": 27,
-     "who": "A",
-     "text": "When did you retire?"
-    },
-    {
-     "i": 28,
-     "who": "B",
-     "text": "Last year. My salary stopped. My alarm stopped too."
-    },
-    {
-     "i": 29,
-     "who": "A",
-     "text": "What will you do next?"
-    },
-    {
-     "i": 30,
-     "who": "B",
-     "text": "I am going to travel with my wife."
-    }
-   ]
-  },
-  {
-   "id": "D74",
-   "file": "src/assets/listen/D74.mp3",
-   "lines": [
-    {
-     "i": 1,
-     "who": "A",
-     "text": "Did you use to live in the countryside?",
-     "say": "Say 'use' as the noun that rhymes with 'loose', not as 'used'. The sentence is a past-habit question, so the sound is 'yoos tuh'."
-    },
-    {
-     "i": 2,
-     "who": "B",
-     "text": "Yes, for twenty years."
-    },
-    {
-     "i": 3,
-     "who": "A",
-     "text": "Was it quiet?"
-    },
-    {
-     "i": 4,
-     "who": "B",
-     "text": "Very. The village was calm, but everyone was polite."
-    },
-    {
-     "i": 5,
-     "who": "A",
-     "text": "Here they are rude sometimes."
-    },
-    {
-     "i": 6,
-     "who": "B",
-     "text": "I share a wall with a married couple."
-    },
-    {
-     "i": 7,
-     "who": "A",
-     "text": "Do you own your flat?"
-    },
-    {
-     "i": 8,
-     "who": "B",
-     "text": "I do. I have saved for ten years. It is small but tidy."
-    },
-    {
-     "i": 9,
-     "who": "A",
-     "text": "The street here is always crowded. It is a mess."
-    },
-    {
-     "i": 10,
-     "who": "B",
-     "text": "I usually clean on Sundays, sometimes until lunch."
-    },
-    {
-     "i": 11,
-     "who": "A",
-     "text": "Do they allow dogs in your building?"
-    },
-    {
-     "i": 12,
-     "who": "B",
-     "text": "No. I rarely see a dog here."
-    },
-    {
-     "i": 13,
-     "who": "A",
-     "text": "I prefer the village."
-    },
-    {
-     "i": 14,
-     "who": "B",
-     "text": "So do I. But I moved here for work."
-    },
-    {
-     "i": 15,
-     "who": "A",
-     "text": "There it is a custom to sit outside in the evening."
-    },
-    {
-     "i": 16,
-     "who": "B",
-     "text": "We used to sit until midnight. The children continued to grow."
-    },
-    {
-     "i": 17,
-     "who": "A",
-     "text": "Do you have a habit of walking?"
-    },
-    {
-     "i": 18,
-     "who": "B",
-     "text": "Yes. I walk daily after work."
-    },
-    {
-     "i": 19,
-     "who": "A",
-     "text": "Then we can walk together."
-    },
-    {
-     "i": 20,
-     "who": "B",
-     "text": "Good. I promise I will wait at seven."
-    }
-   ]
-  }
- ]
+ "dialogues": []
 }

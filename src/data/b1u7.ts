@@ -451,7 +451,9 @@ export const B1U7: any[] = [
         "group": "الأدوات والأجزاء",
         "src": "added",
         "section": "B1U7S3"
-    }
+    },
+    {"id": "B1U7-37", "unit": "B1U7", "en": "machine", "ar": "آلة", "pos": "اسم", "ex_en": "This machine takes cards.", "ex_ar": "هذه الآلة تقبل البطاقات.", "text": null, "group": "من التمارين", "src": "added", "section": "B1U7S3"},
+    {"id": "B1U7-38", "unit": "B1U7", "en": "touch", "ar": "يلمس", "pos": "فعل", "ex_en": "Please do not touch the machine.", "ex_ar": "من فضلك لا تلمس الآلة.", "text": null, "group": "من التمارين", "src": "added", "section": "B1U7S3"}
 ];
 
 export const B1U7_PATTERNS: any[] = [

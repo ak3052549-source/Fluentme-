@@ -45,7 +45,9 @@ export const B1U2: any[] = [
     {"id": "B1U2-33", "unit": "B1U2", "en": "polite", "ar": "مهذّب", "pos": "صفة", "ex_en": "The neighbours are polite.", "ex_ar": "الجيران مهذّبون.", "text": "D74", "group": "العمل والصفات", "src": "added", "section": "B1U2S3"},
     {"id": "B1U2-34", "unit": "B1U2", "en": "rude", "ar": "وقح", "pos": "صفة", "ex_en": "The driver was rude.", "ex_ar": "كان السائق وقحًا.", "text": "D74", "group": "العمل والصفات", "src": "added", "section": "B1U2S3"},
     {"id": "B1U2-35", "unit": "B1U2", "en": "lazy", "ar": "كسول", "pos": "صفة", "ex_en": "I used to be lazy in the morning.", "ex_ar": "كنت كسولًا في الصباح.", "text": "D72", "group": "العمل والصفات", "src": "added", "section": "B1U2S3"},
-    {"id": "B1U2-36", "unit": "B1U2", "en": "calm", "ar": "هادئ", "pos": "صفة", "ex_en": "My teacher was calm.", "ex_ar": "كان معلّمي هادئًا.", "text": "D73", "group": "العمل والصفات", "src": "added", "section": "B1U2S3"}
+    {"id": "B1U2-36", "unit": "B1U2", "en": "calm", "ar": "هادئ", "pos": "صفة", "ex_en": "My teacher was calm.", "ex_ar": "كان معلّمي هادئًا.", "text": "D73", "group": "العمل والصفات", "src": "added", "section": "B1U2S3"},
+    {"id": "B1U2-37", "unit": "B1U2", "en": "countryside", "ar": "الريف", "pos": "اسم", "ex_en": "We go to the countryside every Friday.", "ex_ar": "نذهب إلى الريف كل جمعة.", "text": null, "group": "من التمارين", "src": "added", "section": "B1U2S3"},
+    {"id": "B1U2-38", "unit": "B1U2", "en": "use", "ar": "يستخدم", "pos": "فعل", "ex_en": "I use my phone for the news.", "ex_ar": "أستخدم هاتفي للأخبار.", "text": null, "group": "من التمارين", "src": "added", "section": "B1U2S3"}
 ];
 
 // The ten patterns of the unit: the shapes of "used to", plus the one frame a
