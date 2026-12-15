@@ -34300,6 +34300,1010 @@ var B2U24_AR = {
 	"B2U24-34": "يتدخّل",
 	"B2U24-35": "يدعم ويسند"
 };
+// src/data/b2u25.ts
+var B2U25 = [
+	{
+		"id": "B2U25-1",
+		"unit": "B2U25",
+		"en": "transmission",
+		"pos": "اسم",
+		"sense": "the part of a vehicle that carries the power to the wheels",
+		"ex_en": "The transmission failed on the bridge, and the car rolled to the side",
+		"ex_ar": "تعطّل ناقل الحركة على الجسر، فتدحرجت السيارة إلى الجانب.",
+		"section": "B2U25S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-2",
+		"unit": "B2U25",
+		"en": "depart",
+		"pos": "فعل",
+		"sense": "to leave, said of a train or a plane",
+		"ex_en": "The nine o'clock departs from platform four, and platform four is closed",
+		"ex_ar": "قطار التاسعة ينطلق من الرصيف الرابع، والرصيف الرابع مغلق.",
+		"section": "B2U25S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-3",
+		"unit": "B2U25",
+		"en": "aboard",
+		"pos": "ظرف",
+		"sense": "on the train or the boat",
+		"ex_en": "Everyone is aboard and nobody knows why we are not moving",
+		"ex_ar": "الجميع على المتن ولا أحد يعرف لماذا لا نتحرّك.",
+		"section": "B2U25S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-4",
+		"unit": "B2U25",
+		"en": "conductor",
+		"pos": "اسم",
+		"sense": "the person who checks the tickets",
+		"ex_en": "The conductor walked the length of the train twice and said nothing",
+		"ex_ar": "مشى المحصّل طول القطار مرتين ولم يقل شيئًا.",
+		"section": "B2U25S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-5",
+		"unit": "B2U25",
+		"en": "navigate",
+		"pos": "فعل",
+		"sense": "to find the way, and to follow the signs",
+		"ex_en": "Nobody could navigate the station with two signs pointing at each other",
+		"ex_ar": "لم يستطع أحد أن يهتدي في المحطة ولافتتان تشير كل منهما إلى الأخرى.",
+		"section": "B2U25S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-6",
+		"unit": "B2U25",
+		"en": "missing",
+		"pos": "صفة",
+		"sense": "not where it should be",
+		"ex_en": "The bag is missing and the form asks for its weight",
+		"ex_ar": "الحقيبة مفقودة والاستمارة تسأل عن وزنها.",
+		"section": "B2U25S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-7",
+		"unit": "B2U25",
+		"en": "crossroads",
+		"pos": "اسم",
+		"sense": "where two roads meet",
+		"ex_en": "The crossroads has no sign and the map has no crossroads",
+		"ex_ar": "المفرق بلا لافتة والخريطة بلا مفرق.",
+		"section": "B2U25S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-8",
+		"unit": "B2U25",
+		"en": "diversion",
+		"pos": "اسم",
+		"sense": "the other road, because the first is closed",
+		"ex_en": "The diversion adds forty minutes and eleven kilometres",
+		"ex_ar": "التحويلة تضيف أربعين دقيقة وأحد عشر كيلومترًا.",
+		"section": "B2U25S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-9",
+		"unit": "B2U25",
+		"en": "alternative",
+		"pos": "اسم",
+		"sense": "the other plan, which exists before you need it",
+		"ex_en": "The alternative is a coach at six, and it is already full",
+		"ex_ar": "البديل حافلة السادسة، وهي ممتلئة أصلًا.",
+		"section": "B2U25S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-10",
+		"unit": "B2U25",
+		"en": "alternatively",
+		"pos": "ظرف",
+		"sense": "the word that introduces it",
+		"ex_en": "Alternatively, you can stay the night and travel at six",
+		"ex_ar": "أو بدلًا من ذلك، يمكنك أن تبيت وتسافر السادسة.",
+		"section": "B2U25S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-11",
+		"unit": "B2U25",
+		"en": "traffic jam",
+		"pos": "اسم",
+		"sense": "the road that does not move",
+		"ex_en": "The traffic jam starts at the bridge and ends after the bridge",
+		"ex_ar": "يبدأ الازدحام عند الجسر وينتهي بعده.",
+		"section": "B2U25S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-12",
+		"unit": "B2U25",
+		"en": "rush hour",
+		"pos": "اسم",
+		"sense": "the hour when everything is full",
+		"ex_en": "The diversion runs into rush hour, which is how a delay doubles",
+		"ex_ar": "تدخل التحويلة ساعة الذروة، وهكذا يتضاعف التأخير.",
+		"section": "B2U25S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-13",
+		"unit": "B2U25",
+		"en": "indicate",
+		"pos": "فعل",
+		"sense": "to show, said of a sign or a board",
+		"ex_en": "The board indicates nothing, which is itself information",
+		"ex_ar": "اللوحة لا تبيّن شيئًا، وهذا بذاته معلومة.",
+		"section": "B2U25S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-14",
+		"unit": "B2U25",
+		"en": "overnight",
+		"pos": "صفة",
+		"sense": "for the night, and the word that changes a plan",
+		"ex_en": "An overnight stop costs a hotel and saves a day",
+		"ex_ar": "التوقّف الليلي يكلّف فندقًا ويوفّر يومًا.",
+		"section": "B2U25S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-15",
+		"unit": "B2U25",
+		"en": "weather forecast",
+		"pos": "اسم",
+		"sense": "what the sky is going to do, in words",
+		"ex_en": "The weather forecast said nothing about the pass, and the pass is closed",
+		"ex_ar": "لم تقل نشرة الطقس شيئًا عن الممرّ، والممرّ مغلق.",
+		"section": "B2U25S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-16",
+		"unit": "B2U25",
+		"en": "fog",
+		"pos": "اسم",
+		"sense": "the cloud at ground level that stops everything",
+		"ex_en": "The fog closed the airport and the airline called it weather",
+		"ex_ar": "أغلق الضباب المطار وسمّته الشركة طقسًا.",
+		"section": "B2U25S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-17",
+		"unit": "B2U25",
+		"en": "stormy",
+		"pos": "صفة",
+		"sense": "said of weather with wind and rain",
+		"ex_en": "The crossing is stormy from November, and the boat still sails",
+		"ex_ar": "العبّارة عاصفة من نوفمبر، والقارب ما زال يبحر.",
+		"section": "B2U25S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-18",
+		"unit": "B2U25",
+		"en": "snowstorm",
+		"pos": "اسم",
+		"sense": "the storm that closes the pass",
+		"ex_en": "The snowstorm closed the road at four and the sign said so at six",
+		"ex_ar": "أغلقت العاصفة الثلجية الطريق الرابعة وقالت اللافتة ذلك السادسة.",
+		"section": "B2U25S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-19",
+		"unit": "B2U25",
+		"en": "threaten",
+		"pos": "فعل",
+		"sense": "to say it will happen, of weather or a strike",
+		"ex_en": "The union threatens a strike on Friday, which is the day everyone travels",
+		"ex_ar": "تهدّد النقابة بإضراب الجمعة، وهو اليوم الذي يسافر فيه الجميع.",
+		"section": "B2U25S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-20",
+		"unit": "B2U25",
+		"en": "evacuate",
+		"pos": "فعل",
+		"sense": "to empty a place of people",
+		"ex_en": "They evacuated the platform and left the luggage on it",
+		"ex_ar": "أخلَوا الرصيف وتركوا الأمتعة عليه.",
+		"section": "B2U25S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-21",
+		"unit": "B2U25",
+		"en": "anticipate",
+		"pos": "فعل",
+		"sense": "to see it coming and plan for it",
+		"ex_en": "The company did not anticipate the fog, and the fog comes every December",
+		"ex_ar": "لم تتوقّع الشركة الضباب، والضباب يأتي كل ديسمبر.",
+		"section": "B2U25S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-22",
+		"unit": "B2U25",
+		"en": "anxious",
+		"pos": "صفة",
+		"sense": "worried about a thing that has not happened",
+		"ex_en": "She is anxious about the connection and the connection is the least of it",
+		"ex_ar": "هي قلقة على المواصلة، والمواصلة أهون ما في الأمر.",
+		"section": "B2U25S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-23",
+		"unit": "B2U25",
+		"en": "anxiously",
+		"pos": "ظرف",
+		"sense": "in a way that shows it",
+		"ex_en": "He looked anxiously at the board and the board looked back",
+		"ex_ar": "نظر إلى اللوحة بقلق ونظرت اللوحة إليه.",
+		"section": "B2U25S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-24",
+		"unit": "B2U25",
+		"en": "annoyance",
+		"pos": "اسم",
+		"sense": "the small anger at a small delay",
+		"ex_en": "The annoyance is not the hour, it is the fourth announcement",
+		"ex_ar": "الانزعاج ليس من الساعة، بل من الإعلان الرابع.",
+		"section": "B2U25S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-25",
+		"unit": "B2U25",
+		"en": "anger",
+		"pos": "اسم",
+		"sense": "the bigger one, and it does not help",
+		"ex_en": "The anger came at the desk, and the desk had not decided anything",
+		"ex_ar": "جاء الغضب عند المنضدة، والمنضدة لم تقرّر شيئًا.",
+		"section": "B2U25S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-26",
+		"unit": "B2U25",
+		"en": "panic",
+		"pos": "اسم",
+		"sense": "what people do when the announcement is unclear",
+		"ex_en": "The panic started when the word \"evacuate\" was used for a broken door",
+		"ex_ar": "بدأ الذعر حين استُخدمت كلمة «إخلاء» لباب مكسور.",
+		"section": "B2U25S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-27",
+		"unit": "B2U25",
+		"en": "desperate",
+		"pos": "صفة",
+		"sense": "willing to take any way out",
+		"ex_en": "By ten, people were desperate enough to take the coach",
+		"ex_ar": "بحلول العاشرة كان الناس يائسين بما يكفي لأخذ الحافلة.",
+		"section": "B2U25S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-28",
+		"unit": "B2U25",
+		"en": "unfortunate",
+		"pos": "صفة",
+		"sense": "said of a thing that went wrong",
+		"ex_en": "The delay is unfortunate and the silence is worse",
+		"ex_ar": "التأخير مؤسف والصمت أسوأ.",
+		"section": "B2U25S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-29",
+		"unit": "B2U25",
+		"en": "unfortunately",
+		"pos": "ظرف",
+		"sense": "the word that starts the bad news",
+		"ex_en": "Unfortunately the alternative left at six, and it is seven",
+		"ex_ar": "لسوء الحظ انطلق البديل السادسة، والآن السابعة.",
+		"section": "B2U25S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-30",
+		"unit": "B2U25",
+		"en": "fortunately",
+		"pos": "ظرف",
+		"sense": "the word that starts the good news",
+		"ex_en": "Fortunately the conductor knew the diversion and said so",
+		"ex_ar": "لحسن الحظ عرف المحصّل التحويلة وقال ذلك.",
+		"section": "B2U25S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-31",
+		"unit": "B2U25",
+		"en": "complicate",
+		"pos": "فعل",
+		"sense": "to make it harder than it was",
+		"ex_en": "One closed road does not complicate a journey; three do",
+		"ex_ar": "طريق مغلق واحد لا يعقّد الرحلة؛ ثلاثة تعقّدها.",
+		"section": "B2U25S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-32",
+		"unit": "B2U25",
+		"en": "complicated",
+		"pos": "صفة",
+		"sense": "said of a plan with too many parts",
+		"ex_en": "The plan is complicated because it was written by four offices",
+		"ex_ar": "الخطة معقّدة لأن أربعة مكاتب كتبتها.",
+		"section": "B2U25S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-33",
+		"unit": "B2U25",
+		"en": "run out",
+		"pos": "فعل مركب",
+		"sense": "have none left",
+		"ex_en": "The vouchers ran out before the queue did",
+		"ex_ar": "نفدت القسائم قبل أن ينتهي الطابور.",
+		"section": "B2U25S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-34",
+		"unit": "B2U25",
+		"en": "end up",
+		"pos": "فعل مركب",
+		"sense": "arrive somewhere you did not plan",
+		"ex_en": "We ended up in a town with one hotel and no timetable",
+		"ex_ar": "انتهى بنا الأمر في بلدة بفندق واحد ولا جدول فيها.",
+		"section": "B2U25S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U25-35",
+		"unit": "B2U25",
+		"en": "run over",
+		"pos": "فعل مركب",
+		"sense": "take longer than planned",
+		"ex_en": "The works ran over by two hours and the sign was never changed",
+		"ex_ar": "تجاوزت الأعمال ساعتين ولم تُغيَّر اللافتة قط.",
+		"section": "B2U25S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U25_PATTERNS = [{
+	"id": "B2U25-P1",
+	"unit": "B2U25",
+	"frame": "get off",
+	"title_ar": "ينزل من",
+	"en": "Get off at the second stop, not the first.",
+	"ar": "انزل في المحطة الثانية، لا الأولى.",
+	"when_ar": "نستخدم get off للنزول من وسيلة نقل، وتأخذ المفعول مباشرة (get off the train) أو at قبل المحطة.",
+	"examples": [
+		{
+			"en": "Get off at the second stop, not the first.",
+			"ok": true
+		},
+		{
+			"en": "We got off the train and the train left without us.",
+			"ok": true
+		},
+		{
+			"en": "The paint got off the wall with warm water.",
+			"ok": true
+		},
+		{
+			"en": "Get off the second stop, not the first.",
+			"ok": false,
+			"why_ar": "get off تحتاج at قبل المحطة: get off at the second stop"
+		},
+		{
+			"en": "We got off from the train at the bridge.",
+			"ok": false,
+			"why_ar": "get off تأخذ المفعول مباشرة: got off the train"
+		}
+	]
+}, {
+	"id": "B2U25-P2",
+	"unit": "B2U25",
+	"frame": "pass through",
+	"title_ar": "يمرّ عبر",
+	"en": "The line passes through the pass, and the pass closes in snow.",
+	"ar": "يمرّ الخط عبر الممرّ، والممرّ يُغلق في الثلج.",
+	"when_ar": "نستخدم pass through للمرور عبر مكان دون التوقّف فيه، وللشيء الذي ينتقل إلى ما بعده.",
+	"examples": [
+		{
+			"en": "The line passes through the pass, and the pass closes in snow.",
+			"ok": true
+		},
+		{
+			"en": "We passed through three towns without stopping.",
+			"ok": true
+		},
+		{
+			"en": "The delay passed through the whole timetable by nine.",
+			"ok": true
+		},
+		{
+			"en": "The line passes through across the pass.",
+			"ok": false,
+			"why_ar": "pass through لا تحتاج across معها"
+		},
+		{
+			"en": "We passed the three towns through.",
+			"ok": false,
+			"why_ar": "المفعول يأتي بعد through: passed through three towns"
+		}
+	]
+}];
+var B2U25_UNIT = {
+	"id": "B2U25",
+	"level": "B2",
+	"title_ar": "التصرّف عند تعطل الرحلة",
+	"title_en": "Handle a travel disruption",
+	"goal_ar": "تتصرّف عند تعطل الرحلة: تقول ما توقّف، وتحسب ما يكلّفك، وتختار الطريق الآخر قبل أن يختاره الإعلان عنك.",
+	"vocab_ids": [
+		"B2U25-1",
+		"B2U25-2",
+		"B2U25-3",
+		"B2U25-4",
+		"B2U25-5",
+		"B2U25-6",
+		"B2U25-7",
+		"B2U25-8",
+		"B2U25-9",
+		"B2U25-10",
+		"B2U25-11",
+		"B2U25-12",
+		"B2U25-13",
+		"B2U25-14",
+		"B2U25-15",
+		"B2U25-16",
+		"B2U25-17",
+		"B2U25-18",
+		"B2U25-19",
+		"B2U25-20",
+		"B2U25-21",
+		"B2U25-22",
+		"B2U25-23",
+		"B2U25-24",
+		"B2U25-25",
+		"B2U25-26",
+		"B2U25-27",
+		"B2U25-28",
+		"B2U25-29",
+		"B2U25-30",
+		"B2U25-31",
+		"B2U25-32",
+		"B2U25-33",
+		"B2U25-34",
+		"B2U25-35"
+	],
+	"sections": [
+		{
+			"id": "B2U25S1",
+			"title_ar": "الرحلة",
+			"vocab_ids": [
+				"B2U25-1",
+				"B2U25-2",
+				"B2U25-3",
+				"B2U25-4",
+				"B2U25-5",
+				"B2U25-6",
+				"B2U25-7"
+			]
+		},
+		{
+			"id": "B2U25S2",
+			"title_ar": "الطريق",
+			"vocab_ids": [
+				"B2U25-8",
+				"B2U25-9",
+				"B2U25-10",
+				"B2U25-11",
+				"B2U25-12",
+				"B2U25-13",
+				"B2U25-14"
+			]
+		},
+		{
+			"id": "B2U25S3",
+			"title_ar": "الطقس",
+			"vocab_ids": [
+				"B2U25-15",
+				"B2U25-16",
+				"B2U25-17",
+				"B2U25-18",
+				"B2U25-19",
+				"B2U25-20",
+				"B2U25-21"
+			]
+		},
+		{
+			"id": "B2U25S4",
+			"title_ar": "الأعصاب",
+			"vocab_ids": [
+				"B2U25-22",
+				"B2U25-23",
+				"B2U25-24",
+				"B2U25-25",
+				"B2U25-26",
+				"B2U25-27"
+			]
+		},
+		{
+			"id": "B2U25S5",
+			"title_ar": "الكلام",
+			"vocab_ids": [
+				"B2U25-28",
+				"B2U25-29",
+				"B2U25-30",
+				"B2U25-31",
+				"B2U25-32",
+				"B2U25-33",
+				"B2U25-34",
+				"B2U25-35"
+			]
+		}
+	]
+};
+// src/data/b2u25grammar.ts
+var B2U25_GRAMMAR = [{
+	"id": "B2G25",
+	"unit": "B2U25",
+	"level": "B2",
+	"order": 122,
+	"guide_before_practice": true,
+	"title_ar": "الشرط المختلط",
+	"title_en": "the mixed conditional",
+	"rule_ar": "الشرط المختلط يخلط زمنين: سبب في الماضي ونتيجة في الحاضر (if + had + التصريف الثالث، ثم would + المصدر)، أو سبب في الحاضر ونتيجة في الماضي. ونستخدمه حين يكون سبب التعطّل قديمًا وأثره ما زال معنا الآن.",
+	"forms": [
+		{
+			"label": "سبب ماضٍ ونتيجة حاضرة",
+			"example": "If the line had been repaired, we would not be on this coach."
+		},
+		{
+			"label": "سبب ماضٍ ونتيجة حاضرة",
+			"example": "If they had printed the diversion, I would know where I am."
+		},
+		{
+			"label": "سبب حاضر ونتيجة ماضية",
+			"example": "If the pass were open, we would have arrived last night."
+		}
+	],
+	"examples": [
+		"If the line had been repaired, we would not be on this coach.",
+		"If they had printed the diversion, I would know where I am.",
+		"If the pass were open, we would have arrived last night."
+	],
+	"example": "If the line had been repaired, we would not be on this coach. / If they had printed the diversion, I would know where I am. / If the pass were open, we would have arrived last night.",
+	"common_mistake_ar": "الخطأ|\nIf the line had been repaired, we would not have been on this coach.\nالصواب|\nIf the line had been repaired, we would not be on this coach.\n",
+	"words_used": ["B2U25-8"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence mixes a past cause with a present result?",
+		"options": [
+			"If the bridge had been widened, the coach would take this road.",
+			"If the bridge were widened, the coach would take this road.",
+			"If the bridge is widened, the coach will take this road.",
+			"If the bridge had been widened, the coach would have taken this road."
+		],
+		"answer": 0,
+		"why": "Past cause, present result: had been widened, would take."
+	}, {
+		"kind": "choice",
+		"q": "\"If the conductor were here, he would have told us about the coach.\" What does this mean?",
+		"options": [
+			"the conductor is not here, and he did not tell us.",
+			"the conductor is here, and he told us.",
+			"the conductor will come and tell us.",
+			"the conductor was here and said nothing."
+		],
+		"answer": 0,
+		"why": "Present cause, past result: were here, would have told."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u25dialogues.ts
+var B2U25_DIALOGUES = [
+	{
+		"id": "D168",
+		"title_ar": "التعطّل",
+		"title_en": "The breakdown",
+		"scene_ar": "الاثنين، رصيف، وقطار لم يتحرّك أربعين دقيقة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "We have not moved for forty minutes and the board says on time.",
+				"ar": "لم نتحرّك أربعين دقيقة واللوحة تقول في الموعد."
+			},
+			{
+				"who": "B",
+				"en": "The board is wrong.",
+				"ar": "اللوحة مخطئة."
+			},
+			{
+				"who": "A",
+				"en": "Then say what is right.",
+				"ar": "إذن قل ما هو صحيح."
+			},
+			{
+				"who": "B",
+				"en": "There is a fault on the line ahead.",
+				"ar": "هناك عطل في الخط أمامنا."
+			},
+			{
+				"who": "A",
+				"en": "My connection leaves at nine.",
+				"ar": "مواصلتي تنطلق التاسعة."
+			},
+			{
+				"who": "B",
+				"en": "The nine o'clock departs from four, and four is closed.",
+				"ar": "قطار التاسعة ينطلق من الرابع، والرابع مغلق."
+			},
+			{
+				"who": "A",
+				"en": "So the connection is gone.",
+				"ar": "إذن المواصلة ذهبت."
+			},
+			{
+				"who": "B",
+				"en": "The connection is gone and the next one is at eleven.",
+				"ar": "ذهبت المواصلة والتالية الحادية عشرة."
+			},
+			{
+				"who": "A",
+				"en": "If the line had been repaired in March, we would not be here.",
+				"ar": "لو أن الخط أُصلح في مارس لما كنا هنا."
+			},
+			{
+				"who": "B",
+				"en": "It was repaired in March.",
+				"ar": "أُصلح في مارس."
+			},
+			{
+				"who": "A",
+				"en": "Then it was repaired badly.",
+				"ar": "إذن أُصلح بسوء."
+			},
+			{
+				"who": "B",
+				"en": "That is not for me to say.",
+				"ar": "هذا ليس لي أن أقوله."
+			},
+			{
+				"who": "A",
+				"en": "What are my alternatives?",
+				"ar": "وما بدائلي؟"
+			},
+			{
+				"who": "B",
+				"en": "Alternatively you can take the coach from the front, and it leaves in ten minutes.",
+				"ar": "أو بدلًا من ذلك يمكنك أخذ الحافلة من المقدّمة، وتنطلق بعد عشر دقائق."
+			},
+			{
+				"who": "A",
+				"en": "Does it reach the coast?",
+				"ar": "هل تصل إلى الساحل؟"
+			},
+			{
+				"who": "B",
+				"en": "It reaches the coast and it stops eleven times.",
+				"ar": "تصل إلى الساحل وتتوقّف إحدى عشرة مرة."
+			},
+			{
+				"who": "A",
+				"en": "Eleven times and forty minutes late.",
+				"ar": "إحدى عشرة مرة وأربعين دقيقة تأخيرًا."
+			},
+			{
+				"who": "B",
+				"en": "Unfortunately that is the fastest thing moving today.",
+				"ar": "لسوء الحظ هذا أسرع ما يتحرّك اليوم."
+			},
+			{
+				"who": "A",
+				"en": "Then I am aboard the coach and not this train.",
+				"ar": "إذن أنا على متن الحافلة لا هذا القطار."
+			},
+			{
+				"who": "B",
+				"en": "Take the ticket and keep it, because the coach asks for it twice.",
+				"ar": "خذ التذكرة واحفظها، لأن الحافلة تطلبها مرتين."
+			}
+		]
+	},
+	{
+		"id": "D169",
+		"title_ar": "التحويلة",
+		"title_en": "The detour",
+		"scene_ar": "الثلاثاء، سيارة، وطريق مغلق ولافتة لم تُغيَّر.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "The road is closed at the crossroads.",
+				"ar": "الطريق مغلق عند المفرق."
+			},
+			{
+				"who": "A",
+				"en": "The sign says it is open.",
+				"ar": "اللافتة تقول إنه مفتوح."
+			},
+			{
+				"who": "B",
+				"en": "The sign was right on Sunday.",
+				"ar": "كانت اللافتة صحيحة الأحد."
+			},
+			{
+				"who": "A",
+				"en": "Then the diversion adds how long?",
+				"ar": "إذن التحويلة تضيف كم؟"
+			},
+			{
+				"who": "B",
+				"en": "Forty minutes, and it runs into rush hour.",
+				"ar": "أربعين دقيقة، وتدخل ساعة الذروة."
+			},
+			{
+				"who": "A",
+				"en": "So it doubles.",
+				"ar": "إذن تتضاعف."
+			},
+			{
+				"who": "B",
+				"en": "It doubles and there is a traffic jam at the bridge.",
+				"ar": "تتضاعف وهناك ازدحام عند الجسر."
+			},
+			{
+				"who": "A",
+				"en": "If they had printed the diversion, I would know where I am.",
+				"ar": "لو أنهم طبعوا التحويلة لعرفت أين أنا."
+			},
+			{
+				"who": "B",
+				"en": "Nobody prints anything. They indicate it on a screen.",
+				"ar": "لا أحد يطبع شيئًا. يشيرون إليه على شاشة."
+			},
+			{
+				"who": "A",
+				"en": "And the screen?",
+				"ar": "والشاشة؟"
+			},
+			{
+				"who": "B",
+				"en": "The screen indicates the closure and not the way round it.",
+				"ar": "الشاشة تبيّن الإغلاق لا الطريق حوله."
+			},
+			{
+				"who": "A",
+				"en": "Then we navigate by the sun.",
+				"ar": "إذن نهتدي بالشمس."
+			},
+			{
+				"who": "B",
+				"en": "The weather forecast says fog by four.",
+				"ar": "نشرة الطقس تقول ضبابًا الرابعة."
+			},
+			{
+				"who": "A",
+				"en": "Then we navigate by the last sign that was right.",
+				"ar": "إذن نهتدي بآخر لافتة كانت صحيحة."
+			},
+			{
+				"who": "B",
+				"en": "The works ran over by two hours, which is why the sign is stale.",
+				"ar": "تجاوزت الأعمال ساعتين، ولهذا اللافتة قديمة."
+			},
+			{
+				"who": "A",
+				"en": "And the village?",
+				"ar": "والقرية؟"
+			},
+			{
+				"who": "B",
+				"en": "We pass through it, and it costs ten minutes and one photograph.",
+				"ar": "نمرّ بها، وتكلّف عشر دقائق وصورة واحدة."
+			},
+			{
+				"who": "A",
+				"en": "A complicated plan with one good part.",
+				"ar": "خطة معقّدة فيها جزء جيد واحد."
+			},
+			{
+				"who": "B",
+				"en": "The good part is the photograph.",
+				"ar": "الجزء الجيد هو الصورة."
+			},
+			{
+				"who": "A",
+				"en": "Then we end up at the coast by six.",
+				"ar": "إذن ينتهي بنا الأمر عند الساحل السادسة."
+			},
+			{
+				"who": "B",
+				"en": "We end up at the coast by six and the ferry leaves at half past.",
+				"ar": "ينتهي بنا الأمر عند الساحل السادسة والعبّارة تنطلق في النصف."
+			}
+		]
+	},
+	{
+		"id": "D170",
+		"title_ar": "العبّارة",
+		"title_en": "The crossing",
+		"scene_ar": "الأربعاء، عبّارة في طقس، وطابور عند منضدة لم تقرّر شيئًا.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Is the crossing running?",
+				"ar": "هل العبّارة تعمل؟"
+			},
+			{
+				"who": "B",
+				"en": "The crossing is running and the sea is stormy.",
+				"ar": "العبّارة تعمل والبحر عاصف."
+			},
+			{
+				"who": "A",
+				"en": "What does stormy mean here?",
+				"ar": "وماذا تعني عاصف هنا؟"
+			},
+			{
+				"who": "B",
+				"en": "It means two hours instead of one.",
+				"ar": "تعني ساعتين بدلًا من واحدة."
+			},
+			{
+				"who": "A",
+				"en": "And the vouchers?",
+				"ar": "والقسائم؟"
+			},
+			{
+				"who": "B",
+				"en": "The vouchers ran out at noon.",
+				"ar": "نفدت القسائم عند الظهر."
+			},
+			{
+				"who": "A",
+				"en": "Of course they did.",
+				"ar": "بالطبع."
+			},
+			{
+				"who": "B",
+				"en": "The company did not anticipate the storm.",
+				"ar": "لم تتوقّع الشركة العاصفة."
+			},
+			{
+				"who": "A",
+				"en": "The storm was in the forecast on Sunday.",
+				"ar": "العاصفة كانت في النشرة الأحد."
+			},
+			{
+				"who": "B",
+				"en": "The forecast said stormy and not this stormy.",
+				"ar": "قالت النشرة عاصفًا لا بهذه العاصفة."
+			},
+			{
+				"who": "A",
+				"en": "So the delay is unfortunate and the queue is the answer.",
+				"ar": "إذن التأخير مؤسف والطابور هو الجواب."
+			},
+			{
+				"who": "B",
+				"en": "The queue is the answer until the boat comes.",
+				"ar": "الطابور هو الجواب حتى يأتي القارب."
+			},
+			{
+				"who": "A",
+				"en": "Fortunately I have nowhere to be tonight.",
+				"ar": "لحسن الحظ ليس عليّ أن أكون في مكان الليلة."
+			},
+			{
+				"who": "B",
+				"en": "Then you are the only calm person here.",
+				"ar": "إذن أنت الشخص الهادئ الوحيد هنا."
+			},
+			{
+				"who": "A",
+				"en": "Not calm. Anxious, and quietly.",
+				"ar": "لست هادئًا. قلق، وبهدوء."
+			},
+			{
+				"who": "B",
+				"en": "The panic was at eleven, when they evacuated the hall.",
+				"ar": "كان الذعر الحادية عشرة، حين أخلَوا القاعة."
+			},
+			{
+				"who": "A",
+				"en": "Why did they evacuate it?",
+				"ar": "ولماذا أخلَوها؟"
+			},
+			{
+				"who": "B",
+				"en": "A door would not close. One door.",
+				"ar": "باب لم يُغلق. باب واحد."
+			},
+			{
+				"who": "A",
+				"en": "That is the whole story of this week.",
+				"ar": "هذه قصة هذا الأسبوع كلها."
+			},
+			{
+				"who": "B",
+				"en": "The anger came after the panic, and the anger was fair.",
+				"ar": "جاء الغضب بعد الذعر، وكان الغضب عادلًا."
+			},
+			{
+				"who": "A",
+				"en": "And now?",
+				"ar": "والآن؟"
+			},
+			{
+				"who": "B",
+				"en": "Now everybody is desperate and the boat is boarding, which is the same thing on time.",
+				"ar": "الآن الجميع يائس والقارب يُقلع، وهذا الشيء نفسه في الموعد."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u25.ts
+var B2U25_AR = {
+	"B2U25-1": "ناقل الحركة",
+	"B2U25-2": "ينطلق",
+	"B2U25-3": "على متن",
+	"B2U25-4": "المحصّل",
+	"B2U25-5": "يهتدي ويوجّه",
+	"B2U25-6": "مفقود",
+	"B2U25-7": "مفرق",
+	"B2U25-8": "تحويلة",
+	"B2U25-9": "بديل",
+	"B2U25-10": "أو بدلًا من ذلك",
+	"B2U25-11": "ازدحام مروري",
+	"B2U25-12": "ساعة الذروة",
+	"B2U25-13": "يشير ويبيّن",
+	"B2U25-14": "ليلي ومبيت",
+	"B2U25-15": "نشرة الطقس",
+	"B2U25-16": "ضباب",
+	"B2U25-17": "عاصف",
+	"B2U25-18": "عاصفة ثلجية",
+	"B2U25-19": "يهدّد",
+	"B2U25-20": "يُخلي",
+	"B2U25-21": "يتوقّع ويستعد",
+	"B2U25-22": "قلق",
+	"B2U25-23": "بقلق",
+	"B2U25-24": "انزعاج",
+	"B2U25-25": "غضب",
+	"B2U25-26": "ذعر",
+	"B2U25-27": "يائس ومستعد لأي شيء",
+	"B2U25-28": "مؤسف",
+	"B2U25-29": "لسوء الحظ",
+	"B2U25-30": "لحسن الحظ",
+	"B2U25-31": "يعقّد",
+	"B2U25-32": "معقّد",
+	"B2U25-33": "ينفد",
+	"B2U25-34": "ينتهي به الأمر",
+	"B2U25-35": "يتجاوز الوقت المحدّد"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -62016,7 +63020,8 @@ var UNITS = [
 	B2U21,
 	B2U22,
 	B2U23,
-	B2U24
+	B2U24,
+	B2U25
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -62056,7 +63061,8 @@ var AR_FILES = {
 	B2U21: B2U21_AR,
 	B2U22: B2U22_AR,
 	B2U23: B2U23_AR,
-	B2U24: B2U24_AR
+	B2U24: B2U24_AR,
+	B2U25: B2U25_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -62107,7 +63113,8 @@ var D = {
 		B2U21_UNIT,
 		B2U22_UNIT,
 		B2U23_UNIT,
-		B2U24_UNIT
+		B2U24_UNIT,
+		B2U25_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -62151,7 +63158,8 @@ var D = {
 		...B2U21_GRAMMAR,
 		...B2U22_GRAMMAR,
 		...B2U23_GRAMMAR,
-		...B2U24_GRAMMAR
+		...B2U24_GRAMMAR,
+		...B2U25_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -62195,7 +63203,8 @@ var D = {
 		...B2U21_DIALOGUES,
 		...B2U22_DIALOGUES,
 		...B2U23_DIALOGUES,
-		...B2U24_DIALOGUES
+		...B2U24_DIALOGUES,
+		...B2U25_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -62239,7 +63248,8 @@ var D = {
 		...B2U21_PATTERNS,
 		...B2U22_PATTERNS,
 		...B2U23_PATTERNS,
-		...B2U24_PATTERNS
+		...B2U24_PATTERNS,
+		...B2U25_PATTERNS
 	]
 };
 // src/ar.ts
@@ -68267,6 +69277,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\""
 		}
+	],
+	D168: [
+		{
+			q: "In Listening 1, why is the connection lost?",
+			options: [
+				"The nine o'clock leaves from a platform that is closed.",
+				"The train is on time and the connection is late.",
+				"The conductor took the wrong ticket.",
+				"The coach leaves from the front."
+			],
+			answer: 0,
+			why: "\"The nine o'clock departs from four, and four is closed.\""
+		},
+		{
+			q: "What is Rami's alternative?",
+			options: [
+				"A coach from the front that leaves in ten minutes.",
+				"The eleven o'clock train.",
+				"A taxi to the coast.",
+				"A night in a hotel."
+			],
+			answer: 0,
+			why: "\"Alternatively you can take the coach from the front.\""
+		},
+		{
+			q: "How many times does the coach stop?",
+			options: [
+				"Eleven.",
+				"Four.",
+				"None.",
+				"Twenty."
+			],
+			answer: 0,
+			why: "\"It reaches the coast and it stops eleven times.\""
+		}
+	],
+	D169: [
+		{
+			q: "In Listening 2, why is the sign stale?",
+			options: [
+				"The works ran over by two hours and nobody changed it.",
+				"The sign was stolen overnight.",
+				"The diversion was cancelled.",
+				"The crossroads moved."
+			],
+			answer: 0,
+			why: "\"The works ran over by two hours, which is why the sign is stale.\""
+		},
+		{
+			q: "What does the screen show?",
+			options: [
+				"The closure, not the way round it.",
+				"The way round, not the closure.",
+				"Both the closure and the diversion.",
+				"Nothing at all."
+			],
+			answer: 0,
+			why: "\"The screen indicates the closure and not the way round it.\""
+		},
+		{
+			q: "What does the village cost them?",
+			options: [
+				"Ten minutes and one photograph.",
+				"Forty minutes and fuel.",
+				"A toll and a delay.",
+				"Nothing; they pass through."
+			],
+			answer: 0,
+			why: "\"it costs ten minutes and one photograph.\""
+		}
+	],
+	D170: [
+		{
+			q: "In Listening 3, why did the vouchers run out?",
+			options: [
+				"The company did not anticipate a storm this size.",
+				"The desk gave them to the wrong queue.",
+				"The boat took more passengers than usual.",
+				"The vouchers expired at noon by rule."
+			],
+			answer: 0,
+			why: "\"The company did not anticipate the storm.\""
+		},
+		{
+			q: "Why was the hall evacuated?",
+			options: [
+				"A door would not close.",
+				"The boat was boarding.",
+				"The queue was too long.",
+				"The storm broke a window."
+			],
+			answer: 0,
+			why: "\"A door would not close. One door.\""
+		},
+		{
+			q: "How does Rami describe himself?",
+			options: [
+				"Anxious, and quietly.",
+				"Calm and patient.",
+				"Angry and fair.",
+				"Desperate like everyone else."
+			],
+			answer: 0,
+			why: "\"Not calm. Anxious, and quietly.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -68853,6 +69968,18 @@ var LISTEN_ROLES = {
 	D167: {
 		a: "نادية",
 		b: "الموظّف"
+	},
+	D168: {
+		a: "رامي",
+		b: "المحصّل"
+	},
+	D169: {
+		a: "رامي",
+		b: "سلمى"
+	},
+	D170: {
+		a: "رامي",
+		b: "الموظّفة"
 	},
 	D123: {
 		a: "سلمى",
@@ -73507,6 +74634,181 @@ var B2U24_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u25exam.ts
+var B2U25_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ leaves at nine, and this train arrives at nine.",
+		"options": [
+			"connection",
+			"diversion",
+			"conductor",
+			"crossroads"
+		],
+		"answer": 0,
+		"why": "A connection is the second train you must catch."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ adds forty minutes and eleven kilometres.",
+		"options": [
+			"diversion",
+			"connection",
+			"fog",
+			"panic"
+		],
+		"answer": 0,
+		"why": "A diversion is the other road, because the first one is closed."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The board ___ nothing, which is itself information.",
+		"options": [
+			"indicates",
+			"anticipates",
+			"evacuates",
+			"departs"
+		],
+		"answer": 0,
+		"why": "To indicate is to show, said of a sign or a board."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ closed the road at four and the sign said so at six.",
+		"options": [
+			"snowstorm",
+			"annoyance",
+			"anger",
+			"alternative"
+		],
+		"answer": 0,
+		"why": "A snowstorm is the storm that closes the pass."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "By ten, people were ___ enough to take the coach.",
+		"options": [
+			"desperate",
+			"anxious",
+			"missing",
+			"stormy"
+		],
+		"answer": 0,
+		"why": "Desperate means willing to take any way out."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The vouchers ___ before the queue did.",
+		"options": [
+			"ran out",
+			"ended up",
+			"ran over",
+			"passed through"
+		],
+		"answer": 0,
+		"why": "To run out is to have none left."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence is a mixed conditional?",
+		"options": [
+			"If the line had been repaired, we would not be on this coach.",
+			"If the line were repaired, we would not be on this coach.",
+			"If the line is repaired, we will not be on this coach.",
+			"If the line had been repaired, we would not have been on this coach."
+		],
+		"answer": 0,
+		"why": "Past cause, present consequence: had been repaired, would not be."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“If the pass were open, we would have arrived last night.” What does this mean?",
+		"options": [
+			"The pass is closed now, and we did not arrive last night.",
+			"The pass was open, and we arrived.",
+			"The pass will open, and we will arrive.",
+			"The pass is open now, and we arrived last night."
+		],
+		"answer": 0,
+		"why": "Present cause, past consequence: were open, would have arrived."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **get off** correctly?",
+		"options": [
+			"Get off at the second stop, not the first.",
+			"Get off the second stop, not the first.",
+			"Get off from the second stop, not the first.",
+			"Get off to the second stop, not the first."
+		],
+		"answer": 0,
+		"why": "Get off takes at before a stop, and its object directly."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **pass through** correctly?",
+		"options": [
+			"We passed through three towns without stopping.",
+			"We passed the three towns through.",
+			"The line passes through across the pass.",
+			"We passed through to three towns without stopping."
+		],
+		"answer": 0,
+		"why": "Pass through takes its object after through."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why is the connection lost?",
+		"options": [
+			"The nine o'clock leaves from a platform that is closed.",
+			"The train is on time and the connection is late.",
+			"The conductor took the wrong ticket.",
+			"The coach leaves from the front."
+		],
+		"answer": 0,
+		"why": "\"The nine o'clock departs from four, and four is closed.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, why is the sign stale?",
+		"options": [
+			"The works ran over by two hours and nobody changed it.",
+			"The sign was stolen overnight.",
+			"The diversion was cancelled.",
+			"The crossroads moved."
+		],
+		"answer": 0,
+		"why": "\"The works ran over by two hours, which is why the sign is stale.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, why did the vouchers run out?",
+		"options": [
+			"The company did not anticipate a storm this size.",
+			"The desk gave them to the wrong queue.",
+			"The boat took more passengers than usual.",
+			"The vouchers expired at noon by rule."
+		],
+		"answer": 0,
+		"why": "\"The company did not anticipate the storm.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -73558,7 +74860,8 @@ var UNIT_DIALOGUE = {
 	B2U21: "D156",
 	B2U22: "D159",
 	B2U23: "D162",
-	B2U24: "D165"
+	B2U24: "D165",
+	B2U25: "D168"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -73827,6 +75130,11 @@ var UNIT_TEXTS = {
 		"D165",
 		"D166",
 		"D167"
+	],
+	B2U25: [
+		"D168",
+		"D169",
+		"D170"
 	]
 };
 // src/UnitExam.tsx
@@ -73878,6 +75186,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U25") return B2U25_EXAM.map(resolveStored);
 	if (unitId === "B2U24") return B2U24_EXAM.map(resolveStored);
 	if (unitId === "B2U23") return B2U23_EXAM.map(resolveStored);
 	if (unitId === "B2U22") return B2U22_EXAM.map(resolveStored);

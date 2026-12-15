@@ -1582,6 +1582,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
         { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
     ],
+    D168: [
+        { q: "In Listening 1, why is the connection lost?", options: ["The nine o'clock leaves from a platform that is closed.", "The train is on time and the connection is late.", "The conductor took the wrong ticket.", "The coach leaves from the front."], answer: 0, why: "\"The nine o'clock departs from four, and four is closed.\"" },
+        { q: "What is Rami's alternative?", options: ["A coach from the front that leaves in ten minutes.", "The eleven o'clock train.", "A taxi to the coast.", "A night in a hotel."], answer: 0, why: "\"Alternatively you can take the coach from the front.\"" },
+        { q: "How many times does the coach stop?", options: ["Eleven.", "Four.", "None.", "Twenty."], answer: 0, why: "\"It reaches the coast and it stops eleven times.\"" },
+    ],
+    D169: [
+        { q: "In Listening 2, why is the sign stale?", options: ["The works ran over by two hours and nobody changed it.", "The sign was stolen overnight.", "The diversion was cancelled.", "The crossroads moved."], answer: 0, why: "\"The works ran over by two hours, which is why the sign is stale.\"" },
+        { q: "What does the screen show?", options: ["The closure, not the way round it.", "The way round, not the closure.", "Both the closure and the diversion.", "Nothing at all."], answer: 0, why: "\"The screen indicates the closure and not the way round it.\"" },
+        { q: "What does the village cost them?", options: ["Ten minutes and one photograph.", "Forty minutes and fuel.", "A toll and a delay.", "Nothing; they pass through."], answer: 0, why: "\"it costs ten minutes and one photograph.\"" },
+    ],
+    D170: [
+        { q: "In Listening 3, why did the vouchers run out?", options: ["The company did not anticipate a storm this size.", "The desk gave them to the wrong queue.", "The boat took more passengers than usual.", "The vouchers expired at noon by rule."], answer: 0, why: "\"The company did not anticipate the storm.\"" },
+        { q: "Why was the hall evacuated?", options: ["A door would not close.", "The boat was boarding.", "The queue was too long.", "The storm broke a window."], answer: 0, why: "\"A door would not close. One door.\"" },
+        { q: "How does Rami describe himself?", options: ["Anxious, and quietly.", "Calm and patient.", "Angry and fair.", "Desperate like everyone else."], answer: 0, why: "\"Not calm. Anxious, and quietly.\"" },
+    ],
 };
 
 // a and b are optional because a dialogue may be cast on another pair of the
@@ -1732,6 +1747,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D165: { a: 'نادية', b: 'المدير' },
     D166: { a: 'نادية', b: 'المدير' },
     D167: { a: 'نادية', b: 'الموظّف' },
+    D168: { a: 'رامي', b: 'المحصّل' },
+    D169: { a: 'رامي', b: 'سلمى' },
+    D170: { a: 'رامي', b: 'الموظّفة' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },

@@ -1,0 +1,176 @@
+// The 13-item unit exam for B2U25: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// Every vocabulary item asks the sense its own card teaches.
+export const B2U25_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ leaves at nine, and this train arrives at nine.",
+        "options": [
+            "connection",
+            "diversion",
+            "conductor",
+            "crossroads"
+        ],
+        "answer": 0,
+        "why": "A connection is the second train you must catch."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ adds forty minutes and eleven kilometres.",
+        "options": [
+            "diversion",
+            "connection",
+            "fog",
+            "panic"
+        ],
+        "answer": 0,
+        "why": "A diversion is the other road, because the first one is closed."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The board ___ nothing, which is itself information.",
+        "options": [
+            "indicates",
+            "anticipates",
+            "evacuates",
+            "departs"
+        ],
+        "answer": 0,
+        "why": "To indicate is to show, said of a sign or a board."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ closed the road at four and the sign said so at six.",
+        "options": [
+            "snowstorm",
+            "annoyance",
+            "anger",
+            "alternative"
+        ],
+        "answer": 0,
+        "why": "A snowstorm is the storm that closes the pass."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "By ten, people were ___ enough to take the coach.",
+        "options": [
+            "desperate",
+            "anxious",
+            "missing",
+            "stormy"
+        ],
+        "answer": 0,
+        "why": "Desperate means willing to take any way out."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The vouchers ___ before the queue did.",
+        "options": [
+            "ran out",
+            "ended up",
+            "ran over",
+            "passed through"
+        ],
+        "answer": 0,
+        "why": "To run out is to have none left."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence is a mixed conditional?",
+        "options": [
+            "If the line had been repaired, we would not be on this coach.",
+            "If the line were repaired, we would not be on this coach.",
+            "If the line is repaired, we will not be on this coach.",
+            "If the line had been repaired, we would not have been on this coach."
+        ],
+        "answer": 0,
+        "why": "Past cause, present consequence: had been repaired, would not be."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "“If the pass were open, we would have arrived last night.” What does this mean?",
+        "options": [
+            "The pass is closed now, and we did not arrive last night.",
+            "The pass was open, and we arrived.",
+            "The pass will open, and we will arrive.",
+            "The pass is open now, and we arrived last night."
+        ],
+        "answer": 0,
+        "why": "Present cause, past consequence: were open, would have arrived."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **get off** correctly?",
+        "options": [
+            "Get off at the second stop, not the first.",
+            "Get off the second stop, not the first.",
+            "Get off from the second stop, not the first.",
+            "Get off to the second stop, not the first."
+        ],
+        "answer": 0,
+        "why": "Get off takes at before a stop, and its object directly."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **pass through** correctly?",
+        "options": [
+            "We passed through three towns without stopping.",
+            "We passed the three towns through.",
+            "The line passes through across the pass.",
+            "We passed through to three towns without stopping."
+        ],
+        "answer": 0,
+        "why": "Pass through takes its object after through."
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, why is the connection lost?",
+        "options": [
+            "The nine o'clock leaves from a platform that is closed.",
+            "The train is on time and the connection is late.",
+            "The conductor took the wrong ticket.",
+            "The coach leaves from the front."
+        ],
+        "answer": 0,
+        "why": "\"The nine o'clock departs from four, and four is closed.\"",
+        "listenIndex": 1
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, why is the sign stale?",
+        "options": [
+            "The works ran over by two hours and nobody changed it.",
+            "The sign was stolen overnight.",
+            "The diversion was cancelled.",
+            "The crossroads moved."
+        ],
+        "answer": 0,
+        "why": "\"The works ran over by two hours, which is why the sign is stale.\"",
+        "listenIndex": 2
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, why did the vouchers run out?",
+        "options": [
+            "The company did not anticipate a storm this size.",
+            "The desk gave them to the wrong queue.",
+            "The boat took more passengers than usual.",
+            "The vouchers expired at noon by rule."
+        ],
+        "answer": 0,
+        "why": "\"The company did not anticipate the storm.\"",
+        "listenIndex": 3
+    }
+];
