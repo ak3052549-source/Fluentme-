@@ -137,6 +137,14 @@ export function GrammarRun({
         <div className="fm-screen">
             {head}
             <div className="fm-body">
+                {i === 0 && g.guide_before_practice && (
+                    <div className="fm-bigcard fm-patterns fm-b2-grammar-guide">
+                        <p className="fm-patwhen"><Mixed text={g.rule_ar} /></p>
+                        {(g.examples || []).map((example: string) => (
+                            <p key={example} className="fm-en" dir="ltr">{example}</p>
+                        ))}
+                    </div>
+                )}
                 <p className="fm-ask fm-dim">{fmt(i + 1)} / {fmt(total)}</p>
                 {ex.kind === 'fix' ? (
                     <>

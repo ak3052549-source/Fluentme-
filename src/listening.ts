@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D96: [
+        { q: "In Listening 1, where will the workshop take place?", options: ["Room 12", "At the back entrance", "By the front door", "Room 21"], answer: 3, why: "\"Room 21 is free and your tutor is already there.\"" },
+    ],
+    D97: [
+        { q: "In Listening 2, what has the customer already checked with their bank?", options: ["The bank shows only one payment.", "A second payment has been refunded.", "The delivery fee was paid separately.", "The original payment was cancelled."], answer: 0, why: "\"No, there's just the original amount.\"" },
+    ],
+    D98: [
+        { q: "In Listening 3, what shows that the customer's laptop can still charge?", options: ["The cable has a split near the plug.", "The technician tests it with a spare charger and the light comes on.", "The technician agrees to order a replacement battery.", "The customer agrees to return the spare before closing."], answer: 1, why: "\"Let me try this spare charger.\" ... \"The light just came on.\"" },
+    ],
     D93: [
         { q: "Where did she hear the news first?", options: ["on a podcast", "from the manager", "in the local paper", "from a student"], answer: 0, why: "\"I heard it on the podcast.\"" },
         { q: "What did the manager say about the closing time?", options: ["they would close at seven from Sunday", "they would open later", "they would stay open all summer", "they would move to another street"], answer: 0, why: "\"He declared that we would close at seven from Sunday.\"" },
@@ -1383,6 +1392,9 @@ export const LISTEN_ROLES: Record<string, { a: string; b: string; r?: string; d?
     D93: { a: 'أنت', b: 'صديقتك' },
     D94: { a: 'أنت', b: 'صديقك' },
     D95: { a: 'أنت', b: 'صديقك' },
+    D96: { a: 'المشارك', b: 'موظّف الاستقبال' },
+    D97: { a: 'العميل', b: 'موظّف المتجر' },
+    D98: { a: 'العميل', b: 'الفنّي' },
     D90: { a: 'أنت', b: 'صديقك' },
     D91: { a: 'أنت', b: 'صديقتك' },
     D92: { a: 'أنت', b: 'صديقك' },

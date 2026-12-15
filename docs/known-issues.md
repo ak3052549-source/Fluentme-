@@ -88,3 +88,7 @@ could not see, and a listening quote check whose failures were real but rare. So
 check that reports a count of zero prints the number of rows it read next to the zero,
 and a reader can tell "nothing is wrong" from "nothing was looked at". Any check in
 this repo that cannot print its own denominator is not finished.
+
+## Audit notes
+
+- **"Reading zero, there are no passages in the app" was wrong.** The check looked at what the app imports, not at what exists. `src/data/placementReading.ts` has held nine passages all along; nothing imports it, so a search for reading content that follows the import graph reports nothing. Search the repo for the file, not only for its users.

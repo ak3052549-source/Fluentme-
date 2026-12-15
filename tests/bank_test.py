@@ -115,6 +115,12 @@ AR_LABEL = re.compile('(أداة|ضمير|حرف|اسم موصول|ـ)')
 # Arabic hollow and defective verbs lose their middle letter in the past, so a
 # sentence about yesterday shares almost nothing with the present form the gloss
 # teaches. The pairs are named rather than guessed.
+EN_IRREG = {
+    # English past forms the app's headwords take that no suffix rule produces.
+    'misunderstand': ['misunderstood'],
+}
+
+
 AR_IRREG = {
     'يرى': ['رأى', 'رأيت', 'رأينا', 'رأوا'],
     'يقول': ['قال', 'قلت'],
@@ -176,6 +182,7 @@ def en_forms(word):
         out |= {w[:-1] + 'ies', w[:-1] + 'ied', w[:-1] + 'ier', w[:-1] + 'iest'}
     if len(w) > 2 and w[-1] not in 'aeiou' and w[-2] in 'aeiou' and w[-3] not in 'aeiou':
         out |= {w + w[-1] + 'ing', w + w[-1] + 'ed', w + w[-1] + 'er'}
+    out |= set(EN_IRREG.get(w, []))
     out |= set(IRREG.get(w, []))
     return out
 

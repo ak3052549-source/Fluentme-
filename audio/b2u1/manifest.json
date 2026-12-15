@@ -1,0 +1,1462 @@
+{
+    "unit": "B2U1",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U1-1-natural.mp3",
+            "text": "clarify",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-1-slow.mp3",
+            "text": "clarify",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-2-natural.mp3",
+            "text": "misunderstand",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-2-slow.mp3",
+            "text": "misunderstand",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-3-natural.mp3",
+            "text": "overlook",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-3-slow.mp3",
+            "text": "overlook",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-4-natural.mp3",
+            "text": "interpret",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-4-slow.mp3",
+            "text": "interpret",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-5-natural.mp3",
+            "text": "identify",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-5-slow.mp3",
+            "text": "identify",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-6-natural.mp3",
+            "text": "relevant",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-6-slow.mp3",
+            "text": "relevant",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-7-natural.mp3",
+            "text": "query",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-7-slow.mp3",
+            "text": "query",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-8-natural.mp3",
+            "text": "specify",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-8-slow.mp3",
+            "text": "specify",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-9-natural.mp3",
+            "text": "genuine",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-9-slow.mp3",
+            "text": "genuine",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-10-natural.mp3",
+            "text": "suspicious",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-10-slow.mp3",
+            "text": "suspicious",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-11-natural.mp3",
+            "text": "consistent",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-11-slow.mp3",
+            "text": "consistent",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-12-natural.mp3",
+            "text": "contradiction",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-12-slow.mp3",
+            "text": "contradiction",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-13-natural.mp3",
+            "text": "infer",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-13-slow.mp3",
+            "text": "infer",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-14-natural.mp3",
+            "text": "trace",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-14-slow.mp3",
+            "text": "trace",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-15-natural.mp3",
+            "text": "investigate",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-15-slow.mp3",
+            "text": "investigate",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-16-natural.mp3",
+            "text": "assess",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-16-slow.mp3",
+            "text": "assess",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-17-natural.mp3",
+            "text": "estimate",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-17-slow.mp3",
+            "text": "estimate",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-18-natural.mp3",
+            "text": "underestimate",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-18-slow.mp3",
+            "text": "underestimate",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-19-natural.mp3",
+            "text": "priority",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-19-slow.mp3",
+            "text": "priority",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-20-natural.mp3",
+            "text": "setback",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-20-slow.mp3",
+            "text": "setback",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-21-natural.mp3",
+            "text": "potential",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-21-slow.mp3",
+            "text": "potential",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-22-natural.mp3",
+            "text": "implication",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-22-slow.mp3",
+            "text": "implication",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-23-natural.mp3",
+            "text": "justify",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-23-slow.mp3",
+            "text": "justify",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-24-natural.mp3",
+            "text": "valid",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-24-slow.mp3",
+            "text": "valid",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-25-natural.mp3",
+            "text": "dismiss",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-25-slow.mp3",
+            "text": "dismiss",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-26-natural.mp3",
+            "text": "inspect",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-26-slow.mp3",
+            "text": "inspect",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-27-natural.mp3",
+            "text": "reminder",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-27-slow.mp3",
+            "text": "reminder",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-28-natural.mp3",
+            "text": "availability",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-28-slow.mp3",
+            "text": "availability",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-29-natural.mp3",
+            "text": "promptly",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-29-slow.mp3",
+            "text": "promptly",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-30-natural.mp3",
+            "text": "supplier",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-30-slow.mp3",
+            "text": "supplier",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-31-natural.mp3",
+            "text": "compensation",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-31-slow.mp3",
+            "text": "compensation",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-32-natural.mp3",
+            "text": "replacement",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-32-slow.mp3",
+            "text": "replacement",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-33-natural.mp3",
+            "text": "figure out",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-33-slow.mp3",
+            "text": "figure out",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-34-natural.mp3",
+            "text": "rule out",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-34-slow.mp3",
+            "text": "rule out",
+            "voice": "Charon",
+            "speed": "slow"
+        },
+        {
+            "file": "public/wordaudio/B2U1-35-natural.mp3",
+            "text": "follow up",
+            "voice": "Charon",
+            "speed": "natural"
+        },
+        {
+            "file": "public/wordaudio/B2U1-35-slow.mp3",
+            "text": "follow up",
+            "voice": "Charon",
+            "speed": "slow"
+        }
+    ],
+    "gloss_clips": [
+        {
+            "file": "public/wordaudio/B2U1G-1-gloss.mp3",
+            "text": "يوضّح",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-2-gloss.mp3",
+            "text": "يسيء الفهم",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-3-gloss.mp3",
+            "text": "يغفل عن",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-4-gloss.mp3",
+            "text": "يفسّر",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-5-gloss.mp3",
+            "text": "يحدّد",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-6-gloss.mp3",
+            "text": "ذو صلة",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-7-gloss.mp3",
+            "text": "استعلام",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-8-gloss.mp3",
+            "text": "يذكر بالتحديد",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-9-gloss.mp3",
+            "text": "أصلي",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-10-gloss.mp3",
+            "text": "مثير للريبة",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-11-gloss.mp3",
+            "text": "متوافق",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-12-gloss.mp3",
+            "text": "تناقض",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-13-gloss.mp3",
+            "text": "يستنتج من القرائن",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-14-gloss.mp3",
+            "text": "يتتبّع المصدر",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-15-gloss.mp3",
+            "text": "يتحرّى",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-16-gloss.mp3",
+            "text": "يقيّم",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-17-gloss.mp3",
+            "text": "تقدير مبدئي",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-18-gloss.mp3",
+            "text": "يقدّر بأقلّ من اللازم",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-19-gloss.mp3",
+            "text": "أولوية",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-20-gloss.mp3",
+            "text": "عثرة تؤخّر التقدّم",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-21-gloss.mp3",
+            "text": "محتمل",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-22-gloss.mp3",
+            "text": "أثر مترتّب",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-23-gloss.mp3",
+            "text": "يسوّغ",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-24-gloss.mp3",
+            "text": "صالح للاستخدام",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-25-gloss.mp3",
+            "text": "يرفض من دون نظر كافٍ",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-26-gloss.mp3",
+            "text": "يفحص عن قرب",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-27-gloss.mp3",
+            "text": "تذكير",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-28-gloss.mp3",
+            "text": "مدى التوفّر",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-29-gloss.mp3",
+            "text": "دون تأخير",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-30-gloss.mp3",
+            "text": "مورّد",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-31-gloss.mp3",
+            "text": "تعويض",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-32-gloss.mp3",
+            "text": "بديل",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-33-gloss.mp3",
+            "text": "يفهم بعد التفكير أو التحقّق",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-34-gloss.mp3",
+            "text": "يستبعد احتمالًا",
+            "voice": "Orus"
+        },
+        {
+            "file": "public/wordaudio/B2U1G-35-gloss.mp3",
+            "text": "يتابع الأمر بالتواصل مجددًا",
+            "voice": "Orus"
+        }
+    ],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U1S-1-sentence.mp3",
+            "text": "Could you clarify which room we should go to?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-2-sentence.mp3",
+            "text": "I misunderstood your message and waited downstairs.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-3-sentence.mp3",
+            "text": "I overlooked the note at the bottom of the form.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-4-sentence.mp3",
+            "text": "How should I interpret the note next to my name?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-5-sentence.mp3",
+            "text": "Can you identify which payment appears twice?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-6-sentence.mp3",
+            "text": "I sent the two pages that were relevant to my query.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-7-sentence.mp3",
+            "text": "I have a query about the charge on my bill.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-8-sentence.mp3",
+            "text": "Could you specify which entrance I should use?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-9-sentence.mp3",
+            "text": "How can I tell if this email from the shop is genuine?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-10-sentence.mp3",
+            "text": "That link looks suspicious, so I'll call the shop instead.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-11-sentence.mp3",
+            "text": "What you told me is consistent with the time on my receipt.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-12-sentence.mp3",
+            "text": "There's a contradiction between the two messages about where to meet.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-13-sentence.mp3",
+            "text": "What can I infer from the time on this receipt?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-14-sentence.mp3",
+            "text": "I traced the extra charge back to an order I'd forgotten about.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-15-sentence.mp3",
+            "text": "Could you investigate why my payment appears twice?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-16-sentence.mp3",
+            "text": "I need to assess the damage before I decide whether to repair the bike.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-17-sentence.mp3",
+            "text": "Is that an estimate, or is it the final price?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-18-sentence.mp3",
+            "text": "I underestimated how long the repair would take.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-19-sentence.mp3",
+            "text": "My priority is to get home before the last bus leaves.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-20-sentence.mp3",
+            "text": "Losing the room was a setback, but we found another place to meet.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-21-sentence.mp3",
+            "text": "I can see one potential problem with meeting on Friday.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-22-sentence.mp3",
+            "text": "One implication of moving the meeting is that I'll need to change my train.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-23-sentence.mp3",
+            "text": "Can you justify charging me twice for a single delivery?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-24-sentence.mp3",
+            "text": "Is my ticket still valid if I take the later train?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-25-sentence.mp3",
+            "text": "I wouldn't dismiss that idea before hearing how it would work.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-26-sentence.mp3",
+            "text": "Can I inspect the box before I accept the delivery?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-27-sentence.mp3",
+            "text": "I'll set a reminder to call the repair shop tomorrow.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-28-sentence.mp3",
+            "text": "Could you check the room's availability for Friday afternoon?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-29-sentence.mp3",
+            "text": "They replied promptly, so I had time to change my plans.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-30-sentence.mp3",
+            "text": "I'll ask our supplier whether they can send the parts tomorrow.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-31-sentence.mp3",
+            "text": "Can I ask for compensation for the damage to my bag?",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-32-sentence.mp3",
+            "text": "The charger stopped working, so I asked for a replacement.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-33-sentence.mp3",
+            "text": "I can't figure out why the two receipts show different amounts.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-34-sentence.mp3",
+            "text": "Once I saw the receipt, I could rule out a second payment.",
+            "voice": "Charon"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-35-sentence.mp3",
+            "text": "I'll follow up with the shop if I don't hear back by Thursday.",
+            "voice": "Charon"
+        }
+    ],
+    "dialogues": [
+        {
+            "id": "D96",
+            "title_ar": "الرسالتان والقاعة الواحدة",
+            "roles": {
+                "A": "Attendee",
+                "B": "Receptionist"
+            },
+            "file": "src/assets/listen/D96.mp3",
+            "lines": [
+                {
+                    "index": 1,
+                    "who": "A",
+                    "role": "Attendee",
+                    "en": "Could you clarify where the writing workshop is?",
+                    "ar": "هل يمكنك توضيح مكان ورشة الكتابة؟",
+                    "voice": "Charon",
+                    "file": "D96-01.mp3"
+                },
+                {
+                    "index": 2,
+                    "who": "B",
+                    "role": "Receptionist",
+                    "en": "Of course. What room does your message give?",
+                    "ar": "بالتأكيد. ما رقم القاعة في رسالتك؟",
+                    "voice": "Leda",
+                    "file": "D96-02.mp3"
+                },
+                {
+                    "index": 3,
+                    "who": "A",
+                    "role": "Attendee",
+                    "en": "My booking says Room 12, but this morning's reminder says Room 21.",
+                    "ar": "حجزي يشير إلى القاعة ١٢، لكن تذكير هذا الصباح يشير إلى القاعة ٢١.",
+                    "voice": "Charon",
+                    "file": "D96-03.mp3"
+                },
+                {
+                    "index": 4,
+                    "who": "B",
+                    "role": "Receptionist",
+                    "en": "Can I see the dates on both messages?",
+                    "ar": "هل يمكنني رؤية تاريخ كل رسالة؟",
+                    "voice": "Leda",
+                    "file": "D96-04.mp3"
+                },
+                {
+                    "index": 5,
+                    "who": "A",
+                    "role": "Attendee",
+                    "en": "The booking came last week. The reminder arrived at eight today.",
+                    "ar": "وصل الحجز الأسبوع الماضي، ووصل التذكير في الثامنة اليوم.",
+                    "voice": "Charon",
+                    "file": "D96-05.mp3"
+                },
+                {
+                    "index": 6,
+                    "who": "B",
+                    "role": "Receptionist",
+                    "en": "They must have moved the group after the first message. Let me check.",
+                    "ar": "لا بد أنهم نقلوا المجموعة بعد الرسالة الأولى. دعني أتحقّق.",
+                    "voice": "Leda",
+                    "file": "D96-06.mp3"
+                },
+                {
+                    "index": 7,
+                    "who": "A",
+                    "role": "Attendee",
+                    "en": "I thought I might have misunderstood the number.",
+                    "ar": "ظننت أنني ربما أخطأت في فهم الرقم.",
+                    "voice": "Charon",
+                    "file": "D96-07.mp3"
+                },
+                {
+                    "index": 8,
+                    "who": "B",
+                    "role": "Receptionist",
+                    "en": "No, there is a contradiction. You've read both messages correctly.",
+                    "ar": "لا، هناك تناقض. لقد قرأت الرسالتين قراءة صحيحة.",
+                    "voice": "Leda",
+                    "file": "D96-08.mp3"
+                },
+                {
+                    "index": 9,
+                    "who": "A",
+                    "role": "Attendee",
+                    "en": "Does the new message specify an entrance?",
+                    "ar": "هل تذكر الرسالة الجديدة مدخلًا محددًا؟",
+                    "voice": "Charon",
+                    "file": "D96-09.mp3"
+                },
+                {
+                    "index": 10,
+                    "who": "B",
+                    "role": "Receptionist",
+                    "en": "It mentions the back entrance, but that note is not relevant today.",
+                    "ar": "تذكر المدخل الخلفي، لكن تلك الملاحظة لا تنطبق اليوم.",
+                    "voice": "Leda",
+                    "file": "D96-10.mp3"
+                },
+                {
+                    "index": 11,
+                    "who": "A",
+                    "role": "Attendee",
+                    "en": "How should I interpret the arrow next to Room 21?",
+                    "ar": "كيف أفهم السهم بجوار القاعة ٢١؟",
+                    "voice": "Charon",
+                    "file": "D96-11.mp3"
+                },
+                {
+                    "index": 12,
+                    "who": "B",
+                    "role": "Receptionist",
+                    "en": "It points to the stairs behind me. The lift is there too.",
+                    "ar": "إنه يشير إلى السلالم خلفي. والمصعد هناك أيضًا.",
+                    "voice": "Leda",
+                    "file": "D96-12.mp3"
+                },
+                {
+                    "index": 13,
+                    "who": "A",
+                    "role": "Attendee",
+                    "en": "I'm meeting a friend at the front door. Can I wait here for her?",
+                    "ar": "سألتقي صديقة عند الباب الأمامي. هل يمكنني انتظارها هنا؟",
+                    "voice": "Charon",
+                    "file": "D96-13.mp3"
+                },
+                {
+                    "index": 14,
+                    "who": "B",
+                    "role": "Receptionist",
+                    "en": "Yes. I'll check the room's availability before you both go up.",
+                    "ar": "نعم. سأتحقّق من توفّر القاعة قبل أن تصعدا.",
+                    "voice": "Leda",
+                    "file": "D96-14.mp3"
+                },
+                {
+                    "index": 15,
+                    "who": "A",
+                    "role": "Attendee",
+                    "en": "Thanks. The last thing I want is to walk into a different class.",
+                    "ar": "شكرًا. آخر ما أريده هو أن أدخل درسًا آخر.",
+                    "voice": "Charon",
+                    "file": "D96-15.mp3"
+                },
+                {
+                    "index": 16,
+                    "who": "B",
+                    "role": "Receptionist",
+                    "en": "I've found the room list. Room 21 is free and your tutor is already there.",
+                    "ar": "وجدت قائمة القاعات. القاعة ٢١ متاحة، ومدرّسكم هناك بالفعل.",
+                    "voice": "Leda",
+                    "file": "D96-16.mp3"
+                },
+                {
+                    "index": 17,
+                    "who": "A",
+                    "role": "Attendee",
+                    "en": "That is consistent with what the tutor said about using a larger room.",
+                    "ar": "هذا يتوافق مع ما قاله المدرّس عن استخدام قاعة أكبر.",
+                    "voice": "Charon",
+                    "file": "D96-17.mp3"
+                },
+                {
+                    "index": 18,
+                    "who": "B",
+                    "role": "Receptionist",
+                    "en": "Right. The old room only seats twelve people.",
+                    "ar": "صحيح. القاعة القديمة لا تتّسع إلا لاثني عشر شخصًا.",
+                    "voice": "Leda",
+                    "file": "D96-18.mp3"
+                },
+                {
+                    "index": 19,
+                    "who": "A",
+                    "role": "Attendee",
+                    "en": "Should I tell the others to ignore the old room number?",
+                    "ar": "هل أخبر الآخرين بأن يتجاهلوا رقم القاعة القديم؟",
+                    "voice": "Charon",
+                    "file": "D96-19.mp3"
+                },
+                {
+                    "index": 20,
+                    "who": "B",
+                    "role": "Receptionist",
+                    "en": "Yes. I'll put up a sign too, so everyone sees the change.",
+                    "ar": "نعم. وسأعلّق لافتة أيضًا، ليرى الجميع التغيير.",
+                    "voice": "Leda",
+                    "file": "D96-20.mp3"
+                },
+                {
+                    "index": 21,
+                    "who": "A",
+                    "role": "Attendee",
+                    "en": "I'll send them the new number as soon as my friend gets here.",
+                    "ar": "سأرسل إليهم الرقم الجديد حالما تصل صديقتي.",
+                    "voice": "Charon",
+                    "file": "D96-21.mp3"
+                },
+                {
+                    "index": 22,
+                    "who": "B",
+                    "role": "Receptionist",
+                    "en": "Good. The workshop starts in five minutes, so you've still got time.",
+                    "ar": "جيد. تبدأ الورشة بعد خمس دقائق، فلا يزال لديك وقت.",
+                    "voice": "Leda",
+                    "file": "D96-22.mp3"
+                }
+            ]
+        },
+        {
+            "id": "D97",
+            "title_ar": "دفعت ثمن طلب واحد",
+            "roles": {
+                "A": "Customer",
+                "B": "Shop assistant"
+            },
+            "file": "src/assets/listen/D97.mp3",
+            "lines": [
+                {
+                    "index": 1,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "I have a query about an email asking me to pay for delivery again.",
+                    "ar": "لدي استفسار عن رسالة تطلب مني أن أدفع تكلفة التوصيل مرة أخرى.",
+                    "voice": "Leda",
+                    "file": "D97-01.mp3"
+                },
+                {
+                    "index": 2,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "Can you identify the order number on your original receipt?",
+                    "ar": "هل يمكنك تحديد رقم الطلب في إيصالك الأصلي؟",
+                    "voice": "Achird",
+                    "file": "D97-02.mp3"
+                },
+                {
+                    "index": 3,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "One second. I'll pull the receipt out of my bag.",
+                    "ar": "لحظة واحدة. سأسحب الإيصال من حقيبتي.",
+                    "voice": "Leda",
+                    "file": "D97-03.mp3"
+                },
+                {
+                    "index": 4,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "Take your time. I can investigate it once I have the number.",
+                    "ar": "خذ وقتك. يمكنني التحقّق من الأمر عندما أعرف الرقم.",
+                    "voice": "Achird",
+                    "file": "D97-04.mp3"
+                },
+                {
+                    "index": 5,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "It's order 86. The receipt shows one payment, including delivery.",
+                    "ar": "إنه الطلب ٨٦. يظهر الإيصال دفعة واحدة تشمل التوصيل.",
+                    "voice": "Leda",
+                    "file": "D97-05.mp3"
+                },
+                {
+                    "index": 6,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "I see the same payment here. Did you click the link in the second email?",
+                    "ar": "أرى الدفعة نفسها هنا. هل ضغطت على الرابط في الرسالة الثانية؟",
+                    "voice": "Achird",
+                    "file": "D97-06.mp3"
+                },
+                {
+                    "index": 7,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "No. It looked suspicious because the sender's address was different.",
+                    "ar": "لا. أثارت الرسالة ريبتي لأن عنوان المرسل كان مختلفًا.",
+                    "voice": "Leda",
+                    "file": "D97-07.mp3"
+                },
+                {
+                    "index": 8,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "That was sensible. Our payment emails always show the order number.",
+                    "ar": "كان ذلك تصرّفًا سليمًا. رسائل الدفع التي نرسلها تعرض رقم الطلب دائمًا.",
+                    "voice": "Achird",
+                    "file": "D97-08.mp3"
+                },
+                {
+                    "index": 9,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "This one didn't. Can we infer that it wasn't genuine?",
+                    "ar": "هذه لم تعرض الرقم. هل يمكننا أن نستنتج أنها لم تكن أصلية؟",
+                    "voice": "Leda",
+                    "file": "D97-09.mp3"
+                },
+                {
+                    "index": 10,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "It's a useful clue, but I wouldn't dismiss the email based on that alone.",
+                    "ar": "إنها قرينة مفيدة، لكنني لن أستبعد الرسالة بناءً على ذلك وحده.",
+                    "voice": "Achird",
+                    "file": "D97-10.mp3"
+                },
+                {
+                    "index": 11,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "Is there a chance the supplier sent it instead of you?",
+                    "ar": "هل يُحتمل أن يكون المورّد قد أرسلها بدلًا منكم؟",
+                    "voice": "Leda",
+                    "file": "D97-11.mp3"
+                },
+                {
+                    "index": 12,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "We can rule that out. The supplier sends goods to us, not bills to customers.",
+                    "ar": "يمكننا استبعاد ذلك. يرسل المورّد البضائع إلينا، لا الفواتير إلى العملاء.",
+                    "voice": "Achird",
+                    "file": "D97-12.mp3"
+                },
+                {
+                    "index": 13,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "Then can you trace where the email came from?",
+                    "ar": "إذن هل يمكنك تتبّع مصدر الرسالة؟",
+                    "voice": "Leda",
+                    "file": "D97-13.mp3"
+                },
+                {
+                    "index": 14,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "I can check whether we sent it. I can't tell who wrote it if it's not from us.",
+                    "ar": "يمكنني التحقّق مما إذا كنا أرسلناها، لكنني لن أعرف من كتبها إن لم تكن منّا.",
+                    "voice": "Achird",
+                    "file": "D97-14.mp3"
+                },
+                {
+                    "index": 15,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "I also want to make sure my original order is still valid.",
+                    "ar": "وأريد أيضًا التأكّد من أن طلبي الأصلي لا يزال صالحًا.",
+                    "voice": "Leda",
+                    "file": "D97-15.mp3"
+                },
+                {
+                    "index": 16,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "It is. It's ready to go out tomorrow. You don't owe us anything else.",
+                    "ar": "نعم. هو جاهز للإرسال غدًا، ولا تدين لنا بأي مبلغ آخر.",
+                    "voice": "Achird",
+                    "file": "D97-16.mp3"
+                },
+                {
+                    "index": 17,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "Good. I was worried the email meant my order might be delayed.",
+                    "ar": "جيد. خشيت أن تعني الرسالة أن طلبي قد يتأخر.",
+                    "voice": "Leda",
+                    "file": "D97-17.mp3"
+                },
+                {
+                    "index": 18,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "No delay on our side. Is there a second charge on your bank statement?",
+                    "ar": "لا يوجد تأخير من جانبنا. هل تظهر دفعة ثانية في كشف حسابك؟",
+                    "voice": "Achird",
+                    "file": "D97-18.mp3"
+                },
+                {
+                    "index": 19,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "No, there's just the original amount. I checked before I called.",
+                    "ar": "لا، لا يظهر إلا المبلغ الأصلي. تحقّقت من ذلك قبل الاتصال.",
+                    "voice": "Leda",
+                    "file": "D97-19.mp3"
+                },
+                {
+                    "index": 20,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "Then you haven't paid twice. If you see a second charge later, tell us right away.",
+                    "ar": "إذن لم تدفع مرتين. إذا ظهرت رسوم ثانية لاحقًا، فأخبرنا على الفور.",
+                    "voice": "Achird",
+                    "file": "D97-20.mp3"
+                },
+                {
+                    "index": 21,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "All right. I thought I might have overlooked a separate charge.",
+                    "ar": "حسنًا. ظننت أنني ربما غفلت عن رسوم منفصلة.",
+                    "voice": "Leda",
+                    "file": "D97-21.mp3"
+                },
+                {
+                    "index": 22,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "The order page is the place to check. It shows the total and any real changes.",
+                    "ar": "راجع صفحة الطلب. فهي تعرض الإجمالي وأي تغييرات فعلية.",
+                    "voice": "Achird",
+                    "file": "D97-22.mp3"
+                },
+                {
+                    "index": 23,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "Does the price ever change after a customer pays?",
+                    "ar": "هل يتغيّر السعر أحيانًا بعد أن يدفع العميل؟",
+                    "voice": "Leda",
+                    "file": "D97-23.mp3"
+                },
+                {
+                    "index": 24,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "No, and even a price change would not justify a second charge on this order. Delivery was included.",
+                    "ar": "لا، وحتى لو تغيّر السعر، فلا يسوّغ ذلك فرض رسوم ثانية على هذا الطلب. كانت تكلفة التوصيل مشمولة.",
+                    "voice": "Achird",
+                    "file": "D97-24.mp3"
+                },
+                {
+                    "index": 25,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "Thanks. My priority was to find out whether I owed anything.",
+                    "ar": "شكرًا. كانت أولويتي أن أعرف ما إذا كنت مدينًا بأي مبلغ.",
+                    "voice": "Leda",
+                    "file": "D97-25.mp3"
+                },
+                {
+                    "index": 26,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "One practical step: don't reply to that email. Keep the original receipt.",
+                    "ar": "إليك خطوة عملية: لا تردّ على تلك الرسالة، واحتفظ بالإيصال الأصلي.",
+                    "voice": "Achird",
+                    "file": "D97-26.mp3"
+                },
+                {
+                    "index": 27,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "I'll do that. Could you follow up if you find out where it came from?",
+                    "ar": "سأفعل ذلك. هل يمكنك متابعة الأمر معي إذا عرفت مصدرها؟",
+                    "voice": "Leda",
+                    "file": "D97-27.mp3"
+                },
+                {
+                    "index": 28,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "Yes. If we find that it came from us, we'll contact you promptly through your order page.",
+                    "ar": "نعم. إن تبيّن أنها من عندنا، فسنتواصل معك دون تأخير عبر صفحة طلبك.",
+                    "voice": "Achird",
+                    "file": "D97-28.mp3"
+                },
+                {
+                    "index": 29,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "Then I'll look there, not in the new email.",
+                    "ar": "سأنظر هناك إذن، لا في الرسالة الجديدة.",
+                    "voice": "Leda",
+                    "file": "D97-29.mp3"
+                },
+                {
+                    "index": 30,
+                    "who": "B",
+                    "role": "Shop assistant",
+                    "en": "Exactly. Your delivery is still due tomorrow.",
+                    "ar": "بالضبط. لا يزال موعد توصيل طلبك غدًا.",
+                    "voice": "Achird",
+                    "file": "D97-30.mp3"
+                }
+            ]
+        },
+        {
+            "id": "D98",
+            "title_ar": "إصلاح الشاحن من دون تبديل الحاسوب",
+            "roles": {
+                "A": "Customer",
+                "B": "Technician"
+            },
+            "file": "src/assets/listen/D98.mp3",
+            "lines": [
+                {
+                    "index": 1,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "My laptop won't charge. Can you help me figure out why?",
+                    "ar": "حاسوبي المحمول لا يشحن. هل يمكنك مساعدتي في معرفة السبب؟",
+                    "voice": "Achird",
+                    "file": "D98-01.mp3"
+                },
+                {
+                    "index": 2,
+                    "who": "B",
+                    "role": "Technician",
+                    "en": "I'll inspect the cable first. Do you have the charger with you?",
+                    "ar": "سأفحص الكابل أولًا. هل أحضرت الشاحن معك؟",
+                    "voice": "Leda",
+                    "file": "D98-02.mp3"
+                },
+                {
+                    "index": 3,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "Yes. Let me pull it out of this pocket.",
+                    "ar": "نعم. دعني أسحبه من هذا الجيب.",
+                    "voice": "Achird",
+                    "file": "D98-03.mp3"
+                },
+                {
+                    "index": 4,
+                    "who": "B",
+                    "role": "Technician",
+                    "en": "Thanks. I can see a split in the cable near the plug.",
+                    "ar": "شكرًا. أرى شقًّا في الكابل قرب القابس.",
+                    "voice": "Leda",
+                    "file": "D98-04.mp3"
+                },
+                {
+                    "index": 5,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "I might have pulled it too hard when I moved the desk.",
+                    "ar": "ربما جذبته بقوة زائدة عندما حرّكت المكتب.",
+                    "voice": "Achird",
+                    "file": "D98-05.mp3"
+                },
+                {
+                    "index": 6,
+                    "who": "B",
+                    "role": "Technician",
+                    "en": "That could explain the split. First I need to assess whether the laptop itself still charges.",
+                    "ar": "قد يفسّر ذلك الشقّ. أحتاج أولًا إلى تقييم ما إذا كان الحاسوب نفسه لا يزال يشحن.",
+                    "voice": "Leda",
+                    "file": "D98-06.mp3"
+                },
+                {
+                    "index": 7,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "If I need a new battery, could you give me an estimate before you replace it?",
+                    "ar": "إذا احتجت إلى بطارية جديدة، فهل يمكنك أن تعطيني تقديرًا للسعر قبل أن تستبدلها؟",
+                    "voice": "Achird",
+                    "file": "D98-07.mp3"
+                },
+                {
+                    "index": 8,
+                    "who": "B",
+                    "role": "Technician",
+                    "en": "Of course. Let me try this spare charger.",
+                    "ar": "بالتأكيد. دعني أجرّب هذا الشاحن الاحتياطي.",
+                    "voice": "Leda",
+                    "file": "D98-08.mp3"
+                },
+                {
+                    "index": 9,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "The light just came on. That's a relief.",
+                    "ar": "أضاء المصباح للتو. هذا مطمئن.",
+                    "voice": "Achird",
+                    "file": "D98-09.mp3"
+                },
+                {
+                    "index": 10,
+                    "who": "B",
+                    "role": "Technician",
+                    "en": "It's charging now. The fault was in the charger.",
+                    "ar": "إنه يشحن الآن. كان العطل في الشاحن.",
+                    "voice": "Leda",
+                    "file": "D98-10.mp3"
+                },
+                {
+                    "index": 11,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "Can I use this one for tomorrow's class?",
+                    "ar": "هل يمكنني استخدام هذا الشاحن في درس الغد؟",
+                    "voice": "Achird",
+                    "file": "D98-11.mp3"
+                },
+                {
+                    "index": 12,
+                    "who": "B",
+                    "role": "Technician",
+                    "en": "You can borrow it for today. I can order a replacement that will be yours to keep.",
+                    "ar": "يمكنك استعارته اليوم. ويمكنني طلب شاحن بديل يبقى لك.",
+                    "voice": "Leda",
+                    "file": "D98-12.mp3"
+                },
+                {
+                    "index": 13,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "My priority is to have one tomorrow morning.",
+                    "ar": "أولويتي أن يكون لديّ شاحن صباح الغد.",
+                    "voice": "Achird",
+                    "file": "D98-13.mp3"
+                },
+                {
+                    "index": 14,
+                    "who": "B",
+                    "role": "Technician",
+                    "en": "I'll check. I underestimated how quickly these would sell this week.",
+                    "ar": "سأتحقّق. لم أقدّر مدى سرعة بيع هذه الشواحن هذا الأسبوع تقديرًا كافيًا.",
+                    "voice": "Leda",
+                    "file": "D98-14.mp3"
+                },
+                {
+                    "index": 15,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "If the replacement comes late, can I keep the spare until tomorrow afternoon?",
+                    "ar": "إذا تأخر البديل، فهل يمكنني الاحتفاظ بالشاحن الاحتياطي حتى ظهر الغد؟",
+                    "voice": "Achird",
+                    "file": "D98-15.mp3"
+                },
+                {
+                    "index": 16,
+                    "who": "B",
+                    "role": "Technician",
+                    "en": "Yes. But there's one implication: you'll need to bring it back before we close.",
+                    "ar": "نعم، لكن يترتّب على ذلك أن تعيده قبل أن نغلق.",
+                    "voice": "Leda",
+                    "file": "D98-16.mp3"
+                },
+                {
+                    "index": 17,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "That's fine. I can come after my class.",
+                    "ar": "لا بأس. يمكنني الحضور بعد درسي.",
+                    "voice": "Achird",
+                    "file": "D98-17.mp3"
+                },
+                {
+                    "index": 18,
+                    "who": "B",
+                    "role": "Technician",
+                    "en": "I'll leave a reminder on the order so the next person knows what we agreed.",
+                    "ar": "سأترك تذكيرًا في الطلب ليعرف من يتابعه ما اتفقنا عليه.",
+                    "voice": "Leda",
+                    "file": "D98-18.mp3"
+                },
+                {
+                    "index": 19,
+                    "who": "A",
+                    "role": "Customer",
+                    "en": "Thanks. This looked like a setback this morning, but it won't stop me going to class.",
+                    "ar": "شكرًا. بدا هذا عائقًا في الصباح، لكنه لن يمنعني من حضور الدرس.",
+                    "voice": "Achird",
+                    "file": "D98-19.mp3"
+                },
+                {
+                    "index": 20,
+                    "who": "B",
+                    "role": "Technician",
+                    "en": "You're welcome. And don't use the damaged charger again.",
+                    "ar": "على الرحب والسعة. ولا تستخدم الشاحن التالف مرة أخرى.",
+                    "voice": "Leda",
+                    "file": "D98-20.mp3"
+                }
+            ]
+        }
+    ]
+}

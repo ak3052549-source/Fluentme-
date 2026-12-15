@@ -9,7 +9,7 @@ data-side test could see, and the learner could sit an eleven-item exam.
 
 What it does: compiles the app, then builds every unit's exam two hundred times
 and requires thirteen items with the shape five word, three grammar, two
-pattern, three audio every time. Then it hands the word picker a pool of two
+pattern, three audio every time (B2U1: six word, two grammar, two pattern, three audio). Then it hands the word picker a pool of two
 words and requires it to throw rather than return a short list, so the failure
 mode is proven by a fixture and not only by the absence of a bad draw.
 

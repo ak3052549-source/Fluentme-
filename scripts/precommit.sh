@@ -17,7 +17,11 @@ state=$(grep -c '^const SEED_STATE: SeedState | null = null;' src/devseed.ts || 
 # 2. The seed test that reads the module the same way the app does.
 python3 tests/seed_test.py >/tmp/precommit-seed.log 2>&1 || { cat /tmp/precommit-seed.log >&2; fail "tests/seed_test.py failed"; }
 
-# 3. The build has to succeed, because that is what the learner loads.
+# 3. The content checks. They were all outside this path until a duplicate gloss
+#    and five mismatched Arabic examples shipped in B2U1 unnoticed.
+bash scripts/check_content.sh >/tmp/precommit-content.log 2>&1 || { tail -25 /tmp/precommit-content.log >&2; fail "scripts/check_content.sh failed"; }
+
+# 4. The build has to succeed, because that is what the learner loads.
 npm run build >/tmp/precommit-build.log 2>&1 || { tail -30 /tmp/precommit-build.log >&2; fail "npm run build failed"; }
 
 printf 'precommit: shipping build clean\n'

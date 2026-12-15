@@ -1,0 +1,188 @@
+{
+ "id": "D98",
+ "title_ar": "إصلاح الشاحن من دون تبديل الحاسوب",
+ "duration": 84.011,
+ "gap": 0.35,
+ "turns": [
+  {
+   "index": 1,
+   "who": "A",
+   "role": "Customer",
+   "file": "D98-01.mp3",
+   "start": 0.0,
+   "end": 3.8,
+   "en": "My laptop won't charge. Can you help me figure out why?"
+  },
+  {
+   "index": 2,
+   "who": "B",
+   "role": "Technician",
+   "file": "D98-02.mp3",
+   "start": 4.15,
+   "end": 7.99,
+   "en": "I'll inspect the cable first. Do you have the charger with you?"
+  },
+  {
+   "index": 3,
+   "who": "A",
+   "role": "Customer",
+   "file": "D98-03.mp3",
+   "start": 8.34,
+   "end": 10.98,
+   "en": "Yes. Let me pull it out of this pocket."
+  },
+  {
+   "index": 4,
+   "who": "B",
+   "role": "Technician",
+   "file": "D98-04.mp3",
+   "start": 11.33,
+   "end": 15.65,
+   "en": "Thanks. I can see a split in the cable near the plug."
+  },
+  {
+   "index": 5,
+   "who": "A",
+   "role": "Customer",
+   "file": "D98-05.mp3",
+   "start": 16.0,
+   "end": 19.36,
+   "en": "I might have pulled it too hard when I moved the desk."
+  },
+  {
+   "index": 6,
+   "who": "B",
+   "role": "Technician",
+   "file": "D98-06.mp3",
+   "start": 19.71,
+   "end": 25.75,
+   "en": "That could explain the split. First I need to assess whether the laptop itself still charges."
+  },
+  {
+   "index": 7,
+   "who": "A",
+   "role": "Customer",
+   "file": "D98-07.mp3",
+   "start": 26.1,
+   "end": 30.1,
+   "en": "If I need a new battery, could you give me an estimate before you replace it?"
+  },
+  {
+   "index": 8,
+   "who": "B",
+   "role": "Technician",
+   "file": "D98-08.mp3",
+   "start": 30.45,
+   "end": 33.73,
+   "en": "Of course. Let me try this spare charger."
+  },
+  {
+   "index": 9,
+   "who": "A",
+   "role": "Customer",
+   "file": "D98-09.mp3",
+   "start": 34.08,
+   "end": 36.72,
+   "en": "The light just came on. That's a relief."
+  },
+  {
+   "index": 10,
+   "who": "B",
+   "role": "Technician",
+   "file": "D98-10.mp3",
+   "start": 37.07,
+   "end": 40.35,
+   "en": "It's charging now. The fault was in the charger."
+  },
+  {
+   "index": 11,
+   "who": "A",
+   "role": "Customer",
+   "file": "D98-11.mp3",
+   "start": 40.7,
+   "end": 43.38,
+   "en": "Can I use this one for tomorrow's class?"
+  },
+  {
+   "index": 12,
+   "who": "B",
+   "role": "Technician",
+   "file": "D98-12.mp3",
+   "start": 43.73,
+   "end": 48.65,
+   "en": "You can borrow it for today. I can order a replacement that will be yours to keep."
+  },
+  {
+   "index": 13,
+   "who": "A",
+   "role": "Customer",
+   "file": "D98-13.mp3",
+   "start": 49.0,
+   "end": 51.6,
+   "en": "My priority is to have one tomorrow morning."
+  },
+  {
+   "index": 14,
+   "who": "B",
+   "role": "Technician",
+   "file": "D98-14.mp3",
+   "start": 51.95,
+   "end": 56.67,
+   "en": "I'll check. I underestimated how quickly these would sell this week."
+  },
+  {
+   "index": 15,
+   "who": "A",
+   "role": "Customer",
+   "file": "D98-15.mp3",
+   "start": 57.02,
+   "end": 61.42,
+   "en": "If the replacement comes late, can I keep the spare until tomorrow afternoon?"
+  },
+  {
+   "index": 16,
+   "who": "B",
+   "role": "Technician",
+   "file": "D98-16.mp3",
+   "start": 61.77,
+   "end": 66.77,
+   "en": "Yes. But there's one implication: you'll need to bring it back before we close."
+  },
+  {
+   "index": 17,
+   "who": "A",
+   "role": "Customer",
+   "file": "D98-17.mp3",
+   "start": 67.12,
+   "end": 69.92,
+   "en": "That's fine. I can come after my class."
+  },
+  {
+   "index": 18,
+   "who": "B",
+   "role": "Technician",
+   "file": "D98-18.mp3",
+   "start": 70.27,
+   "end": 74.43,
+   "en": "I'll leave a reminder on the order so the next person knows what we agreed."
+  },
+  {
+   "index": 19,
+   "who": "A",
+   "role": "Customer",
+   "file": "D98-19.mp3",
+   "start": 74.78,
+   "end": 80.06,
+   "en": "Thanks. This looked like a setback this morning, but it won't stop me going to class."
+  },
+  {
+   "index": 20,
+   "who": "B",
+   "role": "Technician",
+   "file": "D98-20.mp3",
+   "start": 80.41,
+   "end": 84.01,
+   "en": "You're welcome. And don't use the damaged charger again."
+  }
+ ]
+}

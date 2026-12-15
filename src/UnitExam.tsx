@@ -5,6 +5,7 @@
 import React, { useState } from 'react';
 import { sameEnglish, sameGloss } from './meaning';
 import { D } from './data';
+import { B2U1_EXAM } from './data/b2u1exam';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
@@ -18,6 +19,7 @@ import { TitleText } from './unitTitle';
 type Item = {
     kind: 'word' | 'grammar' | 'pattern' | 'listen';
     audioId?: string;
+    patternId?: string;
     prompt: string;
     promptAr?: string;
     options: string[];
@@ -78,6 +80,14 @@ export function pickWordItems(pool: any[], metWords: any[], askedIds: Set<string
 }
 
 export function buildItems(unitId: string): Item[] {
+    if (unitId === 'B2U1') {
+        // Keep the approved authored questions and exact mix. Shuffle only the
+        // options, then move the answer index with its option.
+        return B2U1_EXAM.map((item) => {
+            const options = shuffle(item.options);
+            return { ...item, kind: item.kind as Item['kind'], options, answer: options.indexOf(item.options[item.answer]) };
+        });
+    }
     const unitWords = WORDS.filter((w: any) => w.unit === unitId);
     const pool = unitWords.filter((w: any) => w.en && w.ar);
     const wordItems: Item[] = [];
@@ -280,7 +290,7 @@ export function UnitExam({
     const kicker =
         it.kind === 'word' ? (it.asked ? (/\?/.test(it.prompt) ? 'أجب عن السؤال' : 'أكمل') : 'اختر المعنى') :
         it.kind === 'listen' ? 'اسمع ثم أجب' :
-        it.kind === 'pattern' ? 'ماذا تقول؟' :
+        it.kind === 'pattern' ? (it.patternId ? 'اختر الجملة الصحيحة' : 'ماذا تقول؟') :
         /\?/.test(it.prompt) ? 'ماذا تقول؟' : 'أكمل';
     return (
         <div className="fm-screen fm-fill fm-exam">

@@ -7,7 +7,6 @@ import { speak, VOICE_MESSAGE, VoiceState } from './audio';
 import { Progress, today } from './progress';
 import { orderOptions } from './optorder';
 import { avoidGlosses, sameGloss } from './meaning';
-import { BANDS, Band, BAND_LABEL, PItem, bank } from './placement';
 import { playCue, unlockSound } from './sfx';
 import { dueList, Grade, splitKey } from './srs';
 import { SOUND_GROUPS, Pair } from './sounds';
@@ -52,127 +51,6 @@ function Top({ title, onExit }: { title: string; onExit: () => void }) {
         <div className="fm-screentop">
             <button type="button" className="fm-x" onClick={onExit} aria-label="رجوع"><Icon name="cross" /></button>
             <h2 className="fm-screenh"><TitleText text={title} /></h2>
-        </div>
-    );
-}
-
-/* ---------------------------------------------------------------- placement */
-
-type Round = { band: Band; right: number };
-
-export function Placement({ onExit, onResult }: { onExit: () => void; onResult: (level: string, right: number, total: number, skipped: string[]) => void }) {
-    const [bandIdx, setBandIdx] = useState(0);
-    const [used, setUsed] = useState<string[]>([]);
-    const [round, setRound] = useState<Round>({ band: 'A1', right: 0 });
-    const [asked, setAsked] = useState(0);
-    const [right, setRight] = useState(0);
-    const [pick, setPick] = useState<number | null>(null);
-    const [cur, setCur] = useState<PItem>(() => bank('A1')[0]);
-    const [result, setResult] = useState<{ level: Band } | null>(null);
-    const [skipped, setSkipped] = useState<string[]>([]);
-
-    function nextItem(band: Band, taken: string[]): PItem {
-        const pool = bank(band);
-        return pool.find((x) => taken.indexOf(x.id) < 0) || pool[0];
-    }
-
-    function finish(level: Band) {
-        setResult({ level });
-    }
-
-    function advance() {
-        const answered = round.right + (pick === cur.answer ? 1 : 0);
-        if (pick === cur.answer && cur.point && skipped.indexOf(cur.point) < 0) setSkipped(skipped.concat(cur.point));
-        const taken = used.concat(cur.id);
-        const total = asked + 1;
-        const allRight = right + (pick === cur.answer ? 1 : 0);
-        setUsed(taken);
-        setAsked(total);
-        setRight(allRight);
-        setPick(null);
-
-        const inRound = (total % 3) || 3;
-        if (inRound < 3) {
-            setRound({ band: round.band, right: answered });
-            setCur(nextItem(round.band, taken));
-            return;
-        }
-
-        // End of a band: 2 of 3 moves up, 1 or less stops here.
-        if (answered >= 2) {
-            if (bandIdx === BANDS.length - 1) {
-                finish('B2');
-                return;
-            }
-            const up = BANDS[bandIdx + 1];
-            setBandIdx(bandIdx + 1);
-            setRound({ band: up, right: 0 });
-            setCur(nextItem(up, taken));
-        } else {
-            finish(bandIdx === 0 ? 'A1' : BANDS[bandIdx - 1]);
-        }
-    }
-
-    if (result) {
-        const level = result.level;
-        return (
-            <div className="fm-screen fm-fill">
-                <Top title="اختبار تحديد المستوى" onExit={onExit} />
-                <div className="fm-body">
-                <div className="fm-bigcard fm-center">
-                    <div className="fm-big"><Icon name="compass" /></div>
-                    <h2 className="fm-bigh">مستواك {level}</h2>
-                    <p className="fm-dim">
-                        {BAND_LABEL[level]} · {answersText(right, asked)}
-                    </p>
-                    <p className="fm-dim">المستويات التي دون مستواك فُتحت في المسار. يمكنك إعادة الاختبار في أي وقت من «مستواي».</p>
-                    {skipped.length > 0 && (
-                        <p className="fm-dim fm-small">
-                            تخطّيت هذه النقاط: {skipped.map((id) => { const g = (D.grammar || []).find((x: any) => x.id === id); return g ? g.title_ar : id; }).join('، ')}
-                        </p>
-                    )}
-                    <button type="button" className="fm-cta" onClick={() => onResult(level, right, asked, skipped)}>ابدأ من هنا</button>
-                </div>
-                </div>
-            </div>
-        );
-    }
-
-    return (
-        <div className="fm-screen fm-fill">
-            <Top title="اختبار تحديد المستوى" onExit={onExit} />
-            <div className="fm-lbar fm-lbar2"><i style={{ width: Math.round((asked / 12) * 100) + '%' }} /></div>
-            <div className="fm-body">
-            <div className="fm-quizhead">
-                <span className="fm-tag2">{BAND_LABEL[round.band]}</span>
-                <span className="fm-dim">سؤال {fmt((asked % 3) + 1)} من ٣ في هذا المستوى</span>
-            </div>
-            <div className="fm-scenecard">
-                <p className={'fm-qtext' + (cur.en ? ' fm-en' : '')}>{cur.q}</p>
-            </div>
-            {cur.options.map((o, n) => (
-                <button
-                    type="button"
-                    key={n}
-                    disabled={pick !== null}
-                    className={'fm-choice' + (cur.en ? ' fm-en' : ' fm-ar') + (pick !== null && n === cur.answer ? ' fm-ok' : '') + (pick !== null && n === pick && n !== cur.answer ? ' fm-no' : '')}
-                    onClick={() => setPick(n)}
-                >
-                    {o}
-                    {pick !== null && n === cur.answer && <span className="fm-mark"><Icon name="check" /></span>}
-                    {pick !== null && n === pick && n !== cur.answer && <span className="fm-mark"><Icon name="cross" /></span>}
-                </button>
-            ))}
-            {pick !== null && <p className="fm-why"><Mixed text={cur.why} /></p>}
-            </div>
-            <div className="fm-footarea">
-            {pick !== null && (
-                <button type="button" className="fm-cta" onClick={advance}>
-                    {asked + 1 >= 3 && pick !== cur.answer ? 'اعرض النتيجة' : 'التالي'}
-                </button>
-            )}
-            <button type="button" className="fm-skip" onClick={onExit}>اتركها لاحقًا</button>
-            </div>
         </div>
     );
 }

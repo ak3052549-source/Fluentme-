@@ -34,10 +34,11 @@ let cross=0,dup=0,units=0;
 for(const u of D.units.map(x=>x.id)){
   units++;
   const own=new Set((byUnit[u]||[]).map(p=>p.when_ar));
+  const ownIds=new Set((byUnit[u]||[]).map(p=>p.id).filter(Boolean));
   for(let run=0;run<10;run++){
     const items=U.buildItems(u);
     for(const it of items){
-      if(it.kind==='pattern' && !own.has(it.prompt)){cross++;console.log('CROSS '+u+': '+it.prompt);}
+      if(it.kind==='pattern' && !(it.patternId ? ownIds.has(it.patternId) : own.has(it.prompt))){cross++;console.log('CROSS '+u+': '+it.prompt);}
     }
     const seen=new Set();
     for(const it of items){const k=it.kind+'|'+it.prompt;if(seen.has(k)){dup++;console.log('DUP '+u+' '+it.kind+': '+it.prompt);}seen.add(k);}

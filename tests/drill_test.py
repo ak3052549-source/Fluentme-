@@ -45,7 +45,7 @@ def unit_words():
         raise SystemExit('FAIL: the data module does not compile')
     base = out + '/data' if os.path.exists(out + '/data/index.js') else out
     node = ("const {D,VOCAB}=require(process.argv[1]+'/index.js');"
-            "const o={};for(const u of D.units.filter(x=>/^(A2|B1)?U\\d$/.test(x.id))){"
+            "const o={};for(const u of D.units.filter(x=>/^(A2|B1|B2)?U\\d+$/.test(x.id))){"
             "o[u.id]=(u.vocab_ids||[]).map(id=>{const w=VOCAB.find(x=>x.id===id);return w?w.id:null}).filter(Boolean);}"
             "console.log(JSON.stringify(o));")
     r = subprocess.run(['node', '-e', node, base], capture_output=True, text=True,
@@ -69,9 +69,9 @@ def main():
     units = unit_words()
     total = 0
     def order(u):
-        # A1, then A2, then B1: the order a learner meets them, so a missing
+        # A1, then A2, then B1, then the B2 pilot: the order a learner meets them, so a missing
         # track stands out where it belongs rather than at the end of a list.
-        return (0 if u.startswith('U') else (1 if u.startswith('A') else 2), int(u.split('U')[-1]))
+        return (0 if u.startswith('U') else (1 if u.startswith('A') else 3 if u.startswith('B2') else 2), int(u.split('U')[-1]))
     for unit in sorted(units, key=order):
         words = units[unit]
         track = os.path.join(ROOT, 'public/drill/%s.mp3' % unit)

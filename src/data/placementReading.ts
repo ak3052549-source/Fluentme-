@@ -1,5 +1,7 @@
 // Placement reading passages: nine short texts, three at each level, written for
-// the placement test and reusable afterwards as reading content in the units.
+// the placement test and kept out of the lesson content, so a learner who has done
+// the units has not already read them. Do not reuse these in a unit; a passage a
+// learner has read before places nobody.
 //
 // The rules each level follows, so a later writer does not have to guess:
 //
@@ -41,15 +43,15 @@ export const READING: ReadingPassage[] = [
         questions: [
             {
                 q: "What is wrong with the big bus?",
-                options: ["Its door.", "Its engine.", "Its wheels.", "Its driver."],
-                answer: 0,
+                options: ["Its driver.", "Its engine.", "Its wheels.", "Its door."],
+                answer: 3,
                 why: "The driver says the big bus has a problem with its door.",
                 kind: 'text',
             },
             {
                 q: "How does the writer feel about the wait?",
-                options: ["He is angry.", "He is not upset.", "He is afraid.", "He wants to go home."],
-                answer: 1,
+                options: ["He is angry.", "He is afraid.", "He is not upset.", "He wants to go home."],
+                answer: 2,
                 why: "يضحك ويشرب الماء، فالتأخير لا يضايقه.",
                 kind: 'inference',
             },
@@ -63,8 +65,8 @@ export const READING: ReadingPassage[] = [
         questions: [
             {
                 q: "What does the sister write on the card?",
-                options: ["The price.", "A letter.", "The time.", "A name."],
-                answer: 0,
+                options: ["The time.", "A letter.", "The price.", "A name."],
+                answer: 2,
                 why: "She writes the price on a card.",
                 kind: 'text',
             },
@@ -85,8 +87,8 @@ export const READING: ReadingPassage[] = [
         questions: [
             {
                 q: "Where is the desk?",
-                options: ["Under the window.", "Next to the door.", "On the wall.", "In the middle."],
-                answer: 0,
+                options: ["Next to the door.", "Under the window.", "On the wall.", "In the middle."],
+                answer: 1,
                 why: "I have a desk under the window.",
                 kind: 'text',
             },
@@ -114,8 +116,8 @@ export const READING: ReadingPassage[] = [
             },
             {
                 q: "How did the people in the street feel when the water came back?",
-                options: ["They were pleased.", "They were worried.", "They were angry.", "They were too tired to notice."],
-                answer: 0,
+                options: ["They were too tired to notice.", "They were worried.", "They were angry.", "They were pleased."],
+                answer: 3,
                 why: "فتحوا النوافذ وصاحوا، وهذا فرح.",
                 kind: 'inference',
             },
@@ -129,15 +131,15 @@ export const READING: ReadingPassage[] = [
         questions: [
             {
                 q: "What did the writer put in the flatmate's room?",
-                options: ["One plate, one cup and one fork.", "A list.", "A note.", "The kitchen key."],
-                answer: 0,
+                options: ["A list.", "One plate, one cup and one fork.", "A note.", "The kitchen key."],
+                answer: 1,
                 why: "I put one plate, one cup and one fork in his room.",
                 kind: 'text',
             },
             {
                 q: "Why did the writer lock the kitchen door?",
-                options: ["He was afraid of the flatmate.", "He wanted the flatmate to understand without an argument.", "The kitchen was dirty.", "He wanted to keep the food safe."],
-                answer: 1,
+                options: ["He was afraid of the flatmate.", "The kitchen was dirty.", "He wanted the flatmate to understand without an argument.", "He wanted to keep the food safe."],
+                answer: 2,
                 why: "لم يرفع صوته ولم يجادل، بل فعل شيئًا يفهم منه الآخر.",
                 kind: 'inference',
             },
@@ -151,15 +153,15 @@ export const READING: ReadingPassage[] = [
         questions: [
             {
                 q: "How long did they spend choosing a subject?",
-                options: ["Forty minutes.", "One hour.", "Eleven minutes.", "A week."],
-                answer: 0,
+                options: ["One hour.", "Forty minutes.", "Eleven minutes.", "A week."],
+                answer: 1,
                 why: "We spent forty minutes deciding which subject to choose.",
                 kind: 'text',
             },
             {
                 q: "What does the teacher's sentence mean?",
-                options: ["The planning was the real work.", "The project was too easy.", "The mark was unfair.", "They should have worked alone."],
-                answer: 0,
+                options: ["They should have worked alone.", "The project was too easy.", "The mark was unfair.", "The planning was the real work."],
+                answer: 3,
                 why: "ضاع الوقت في الاختيار، وهذا ما فهمه الكاتب أخيرًا.",
                 kind: 'inference',
             },
@@ -180,8 +182,8 @@ export const READING: ReadingPassage[] = [
             },
             {
                 q: "Why did she ask the manager to sit on the chair?",
-                options: ["She wanted him to rest.", "She wanted him to feel the stairs himself.", "She wanted to sell him the chair.", "She wanted him to wait with her."],
-                answer: 1,
+                options: ["She wanted him to rest.", "She wanted him to wait with her.", "She wanted to sell him the chair.", "She wanted him to feel the stairs himself."],
+                answer: 3,
                 why: "طلبت منه أن يصعد الدرج بنفسه ليعرف ما يعيشه السكان.",
                 kind: 'inference',
             },
@@ -195,15 +197,15 @@ export const READING: ReadingPassage[] = [
         questions: [
             {
                 q: "Why did he sell the car?",
-                options: ["The traffic had become impossible.", "The car was old.", "He wanted to save for a house.", "The office moved."],
-                answer: 0,
+                options: ["He wanted to save for a house.", "The car was old.", "The traffic had become impossible.", "The office moved."],
+                answer: 2,
                 why: "He said the traffic in the city had become impossible.",
                 kind: 'text',
             },
             {
                 q: "What does the last sentence tell you?",
-                options: ["He will fix the bicycle in March.", "He has made the same promise before and not kept it.", "He wants to buy a car again.", "He does not like cycling."],
-                answer: 1,
+                options: ["He has made the same promise before and not kept it.", "He will fix the bicycle in March.", "He wants to buy a car again.", "He does not like cycling."],
+                answer: 0,
                 why: "قالها في مارس الماضي أيضًا، فالسطر يقول إن الوعد يتكرر ولا ينفَّذ.",
                 kind: 'inference',
             },
@@ -224,8 +226,8 @@ export const READING: ReadingPassage[] = [
             },
             {
                 q: "What does the last sentence suggest?",
-                options: ["The class had got used to the small room.", "The big room was never repaired.", "The teacher preferred the big room.", "The chairs were better in the small room."],
-                answer: 0,
+                options: ["The chairs were better in the small room.", "The big room was never repaired.", "The teacher preferred the big room.", "The class had got used to the small room."],
+                answer: 3,
                 why: "بحلول أبريل لم يرد أحد أن ينتقل، فالصف تأقلم مع الغرفة الصغيرة.",
                 kind: 'inference',
             },
