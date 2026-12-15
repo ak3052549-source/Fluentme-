@@ -10,7 +10,7 @@ import { dueCount, dueSplit, recordAnswer, recordGrade } from './srs';
 const Library = React.lazy(() => import('./Screens').then((m) => ({ default: m.Library })));
 const ExamScreen = React.lazy(() => import('./Screens').then((m) => ({ default: m.ExamScreen })));
 const ProgressScreen = React.lazy(() => import('./Screens').then((m) => ({ default: m.ProgressScreen })));
-const Placement = React.lazy(() => import('./Learn').then((m) => ({ default: m.Placement })));
+const Placement = React.lazy(() => import('./Placement').then((m) => ({ default: m.Placement })));
 const Review = React.lazy(() => import('./Learn').then((m) => ({ default: m.Review })));
 const Sounds = React.lazy(() => import('./Learn').then((m) => ({ default: m.Sounds })));
 const Listening = React.lazy(() => import('./Learn').then((m) => ({ default: m.Listening })));
@@ -155,6 +155,7 @@ export function App() {
         return (
             <AppFrame>
                 <Placement
+                    seed={seedView.placement}
                     onExit={() => {
                         setSkipped(true);
                         commit({ ...p, placed: true });
@@ -321,6 +322,7 @@ export function App() {
                 {screen === 'progress' && <ProgressScreen p={p} lessons={lessons} onExit={home} />}
                 {screen === 'placement' && (
                     <Placement
+                        seed={seedView.placement}
                         onExit={home}
                         onResult={(level) => {
                             commit({ ...p, placement: level });
