@@ -31361,6 +31361,996 @@ var B2U21_AR = {
 	"B2U21-34": "يثير موضوعًا",
 	"B2U21-35": "يرفض بقوة"
 };
+// src/data/b2u22.ts
+var B2U22 = [
+	{
+		"id": "B2U22-1",
+		"unit": "B2U22",
+		"en": "employer",
+		"pos": "اسم",
+		"sense": "the one who pays, and the one who decides",
+		"ex_en": "The employer says the job disappeared, and the job has a new title and a new person",
+		"ex_ar": "يقول صاحب العمل إن الوظيفة اختفت، وللوظيفة عنوان جديد وشخص جديد.",
+		"section": "B2U22S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-2",
+		"unit": "B2U22",
+		"en": "employment",
+		"pos": "اسم",
+		"sense": "the state of having the work",
+		"ex_en": "Employment here is seasonal, and the season ends in November",
+		"ex_ar": "العمل هنا موسمي، والموسم ينتهي في نوفمبر.",
+		"section": "B2U22S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-3",
+		"unit": "B2U22",
+		"en": "unemployment",
+		"pos": "اسم",
+		"sense": "the state of not having it, counted by the state",
+		"ex_en": "Unemployment in the district went up two points and the office says it is a survey",
+		"ex_ar": "ارتفعت البطالة في الحيّ نقطتين ويقول المكتب إنها مسألة مسح.",
+		"section": "B2U22S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-4",
+		"unit": "B2U22",
+		"en": "unemployed",
+		"pos": "صفة",
+		"sense": "the person in that state",
+		"ex_en": "He has been unemployed since March, and the letter says February",
+		"ex_ar": "هو عاطل عن العمل منذ مارس، والرسالة تقول فبراير.",
+		"section": "B2U22S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-5",
+		"unit": "B2U22",
+		"en": "redundant",
+		"pos": "صفة",
+		"sense": "no longer needed, said of a job rather than a person",
+		"ex_en": "The post was made redundant, and the work is still being done",
+		"ex_ar": "صار المنصب مستغنى عنه، والعمل ما زال يُنجز.",
+		"section": "B2U22S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-6",
+		"unit": "B2U22",
+		"en": "sack",
+		"pos": "فعل",
+		"sense": "to dismiss someone, in the plain word",
+		"ex_en": "They sacked him on a Thursday, in a room with no chair",
+		"ex_ar": "صرفوه من العمل يوم خميس، في غرفة بلا كرسي.",
+		"section": "B2U22S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-7",
+		"unit": "B2U22",
+		"en": "resign",
+		"pos": "فعل",
+		"sense": "to leave by your own letter",
+		"ex_en": "He was asked to resign, and a letter he did not write was typed for him",
+		"ex_ar": "طُلب منه أن يستقيل، وكُتبت له رسالة لم يكتبها.",
+		"section": "B2U22S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-8",
+		"unit": "B2U22",
+		"en": "union",
+		"pos": "اسم",
+		"sense": "the organisation that speaks for the workers",
+		"ex_en": "The union has four hundred members here and one of them is the manager",
+		"ex_ar": "للنقابة أربع مئة عضو هنا وأحدهم هو المدير.",
+		"section": "B2U22S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-9",
+		"unit": "B2U22",
+		"en": "strike",
+		"pos": "اسم",
+		"sense": "the day the work stops on purpose",
+		"ex_en": "The strike lasted two days and the third day was a negotiation",
+		"ex_ar": "استمرّ الإضراب يومين وكان اليوم الثالث مفاوضة.",
+		"section": "B2U22S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-10",
+		"unit": "B2U22",
+		"en": "member",
+		"pos": "اسم",
+		"sense": "one of the people in it",
+		"ex_en": "Every member was told, and the two who were not were the two who were dismissed",
+		"ex_ar": "أُبلغ كل عضو، والاثنان اللذان لم يُبلَغا هما اللذان صُرفا.",
+		"section": "B2U22S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-11",
+		"unit": "B2U22",
+		"en": "membership",
+		"pos": "اسم",
+		"sense": "the fact of being one",
+		"ex_en": "Membership costs two per cent of the wage and buys a lawyer",
+		"ex_ar": "العضوية تكلّف اثنين في المئة من الأجر وتشتري محاميًا.",
+		"section": "B2U22S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-12",
+		"unit": "B2U22",
+		"en": "representative",
+		"pos": "اسم",
+		"sense": "the person who speaks for the others",
+		"ex_en": "The representative asked for the list, and the list is the whole case",
+		"ex_ar": "طلب الممثّل القائمة، والقائمة هي القضية كلها.",
+		"section": "B2U22S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-13",
+		"unit": "B2U22",
+		"en": "represent",
+		"pos": "فعل",
+		"sense": "to speak for them",
+		"ex_en": "She represents eleven people and none of them is in the room",
+		"ex_ar": "تمثّل أحد عشر شخصًا وليس أحدهم في الغرفة.",
+		"section": "B2U22S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-14",
+		"unit": "B2U22",
+		"en": "repression",
+		"pos": "اسم",
+		"sense": "the use of force to stop people speaking",
+		"ex_en": "What happened next was not a dismissal, it was repression with a form",
+		"ex_ar": "ما حدث بعد ذلك لم يكن صرفًا من العمل، بل قمعًا باستمارة.",
+		"section": "B2U22S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-15",
+		"unit": "B2U22",
+		"en": "legal",
+		"pos": "صفة",
+		"sense": "allowed by the law",
+		"ex_en": "The process was legal and it was wrong, and both of those are true",
+		"ex_ar": "كان الإجراء قانونيًا وكان خطأً، والاثنان صحيحان.",
+		"section": "B2U22S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-16",
+		"unit": "B2U22",
+		"en": "illegal",
+		"pos": "صفة",
+		"sense": "not allowed by it",
+		"ex_en": "Dismissing the representative first is illegal, and it is also the oldest trick",
+		"ex_ar": "صرف الممثّل أولًا غير قانوني، وهو أيضًا أقدم حيلة.",
+		"section": "B2U22S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-17",
+		"unit": "B2U22",
+		"en": "legally",
+		"pos": "ظرف",
+		"sense": "in a way the law allows",
+		"ex_en": "They did it legally, in the sense that nobody stopped them",
+		"ex_ar": "فعلوه قانونًا، بمعنى أن أحدًا لم يوقفهم.",
+		"section": "B2U22S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-18",
+		"unit": "B2U22",
+		"en": "illegally",
+		"pos": "ظرف",
+		"sense": "in a way the law forbids",
+		"ex_en": "The list was illegally withheld, and the withholding is what the hearing is about",
+		"ex_ar": "حُجبت القائمة بغير قانون، والحجب هو موضوع الجلسة.",
+		"section": "B2U22S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-19",
+		"unit": "B2U22",
+		"en": "discrimination",
+		"pos": "اسم",
+		"sense": "treating one group worse than another",
+		"ex_en": "The discrimination is in the shift pattern, and the shift pattern is a spreadsheet",
+		"ex_ar": "التمييز في نمط الورديات، ونمط الورديات جدول بيانات.",
+		"section": "B2U22S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-20",
+		"unit": "B2U22",
+		"en": "discriminate",
+		"pos": "فعل",
+		"sense": "to do it",
+		"ex_en": "They did not discriminate in the letter; they discriminated in who was told",
+		"ex_ar": "لم يميّزوا في الرسالة؛ ميّزوا في من أُبلغ.",
+		"section": "B2U22S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-21",
+		"unit": "B2U22",
+		"en": "human rights",
+		"pos": "اسم",
+		"sense": "the things nobody may take from you",
+		"ex_en": "A union is a human rights question before it is a wage question",
+		"ex_ar": "النقابة مسألة حقوق إنسان قبل أن تكون مسألة أجر.",
+		"section": "B2U22S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-22",
+		"unit": "B2U22",
+		"en": "hearing",
+		"pos": "اسم",
+		"sense": "the meeting where both sides are heard",
+		"ex_en": "The hearing is in June, and the company asked for September twice",
+		"ex_ar": "الجلسة في يونيو، وطلبت الشركة سبتمبر مرتين.",
+		"section": "B2U22S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-23",
+		"unit": "B2U22",
+		"en": "negotiation",
+		"pos": "اسم",
+		"sense": "the talk before the agreement",
+		"ex_en": "The negotiation took four hours and the agreement took four minutes",
+		"ex_ar": "استغرقت المفاوضة أربع ساعات واستغرق الاتفاق أربع دقائق.",
+		"section": "B2U22S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-24",
+		"unit": "B2U22",
+		"en": "settlement",
+		"pos": "اسم",
+		"sense": "the agreement that ends it",
+		"ex_en": "The settlement is confidential, which is the point of a settlement",
+		"ex_ar": "التسوية سرّية، وهذا هو الغرض من التسوية.",
+		"section": "B2U22S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-25",
+		"unit": "B2U22",
+		"en": "workplace",
+		"pos": "اسم",
+		"sense": "the place the work is done",
+		"ex_en": "The workplace is forty people and one room with the heating on all year",
+		"ex_ar": "مكان العمل أربعون شخصًا وغرفة تدفئتها تعمل طول السنة.",
+		"section": "B2U22S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-26",
+		"unit": "B2U22",
+		"en": "affair",
+		"pos": "اسم",
+		"sense": "the whole business, said with distance",
+		"ex_en": "The whole affair took nine months and produced one paragraph",
+		"ex_ar": "استغرقت المسألة كلها تسعة أشهر وأنتجت فقرة واحدة.",
+		"section": "B2U22S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-27",
+		"unit": "B2U22",
+		"en": "noticeable",
+		"pos": "صفة",
+		"sense": "easy to see, said of a change",
+		"ex_en": "There is a noticeable change in who works Fridays",
+		"ex_ar": "هناك تغيّر ملحوظ في من يعمل أيام الجمعة.",
+		"section": "B2U22S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-28",
+		"unit": "B2U22",
+		"en": "treatment",
+		"pos": "اسم",
+		"sense": "the way people are treated",
+		"ex_en": "The treatment of the two was different from the first letter",
+		"ex_ar": "معاملة الاثنين كانت مختلفة من الرسالة الأولى.",
+		"section": "B2U22S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-29",
+		"unit": "B2U22",
+		"en": "treat",
+		"pos": "فعل",
+		"sense": "to behave towards someone",
+		"ex_en": "They treat the night shift as if it were not the same job",
+		"ex_ar": "يعاملون وردية الليل كأنها ليست العمل نفسه.",
+		"section": "B2U22S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-30",
+		"unit": "B2U22",
+		"en": "mistreat",
+		"pos": "فعل",
+		"sense": "to treat someone badly",
+		"ex_en": "Nobody was mistreated in the room, and the room is not the whole story",
+		"ex_ar": "لم يُسأ أحد المعاملة في الغرفة، والغرفة ليست القصة كلها.",
+		"section": "B2U22S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-31",
+		"unit": "B2U22",
+		"en": "compensate",
+		"pos": "فعل",
+		"sense": "to pay for a loss, in money or in time",
+		"ex_en": "They offered to compensate him for the notice and not for the year",
+		"ex_ar": "عرضوا أن يعوّضوه عن الإشعار لا عن السنة.",
+		"section": "B2U22S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-32",
+		"unit": "B2U22",
+		"en": "fair",
+		"pos": "صفة",
+		"sense": "treating people by the same rule",
+		"ex_en": "The rule is fair and the way it was applied was not",
+		"ex_ar": "القاعدة عادلة والطريقة التي طُبّقت بها لم تكن.",
+		"section": "B2U22S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-33",
+		"unit": "B2U22",
+		"en": "unfairly",
+		"pos": "ظرف",
+		"sense": "in a way that breaks that rule",
+		"ex_en": "He was chosen unfairly, and the list would have shown it",
+		"ex_ar": "اختير بغير عدل، والقائمة كانت ستُظهر ذلك.",
+		"section": "B2U22S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-34",
+		"unit": "B2U22",
+		"en": "lay off",
+		"pos": "فعل مركب",
+		"sense": "dismiss workers because the work has gone",
+		"ex_en": "They laid off six people and hired two in the same week",
+		"ex_ar": "استغنوا عن ستة وعيّنوا اثنين في الأسبوع نفسه.",
+		"section": "B2U22S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-35",
+		"unit": "B2U22",
+		"en": "walk out",
+		"pos": "فعل مركب",
+		"sense": "leave a meeting or a job in protest",
+		"ex_en": "The representative walked out when the list was refused",
+		"ex_ar": "انسحب الممثّل احتجاجًا حين رُفضت القائمة.",
+		"section": "B2U22S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U22-36",
+		"unit": "B2U22",
+		"en": "fight back",
+		"pos": "فعل مركب",
+		"sense": "resist after being attacked",
+		"ex_en": "They fought back with the rota, which nobody had asked for and everybody had signed",
+		"ex_ar": "قاوموا بالجدول، وهو جدول لم يطلبه أحد ووقّعه الجميع.",
+		"section": "B2U22S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U22_PATTERNS = [{
+	"id": "B2U22-P1",
+	"unit": "B2U22",
+	"frame": "throw out",
+	"title_ar": "يرمي ويطرد",
+	"en": "The hearing threw out the company's objection in the first hour.",
+	"ar": "رمت الجلسة اعتراض الشركة في الساعة الأولى.",
+	"when_ar": "نستخدم throw out لرفض دعوى أو فكرة، ولطرد أحد من مكان. وتأخذ المفعول بعدها مباشرة، ولا تحتاج away.",
+	"examples": [
+		{
+			"en": "The hearing threw out the company's objection in the first hour.",
+			"ok": true
+		},
+		{
+			"en": "They threw out the old rota and wrote a new one in a week.",
+			"ok": true
+		},
+		{
+			"en": "He was thrown out of the meeting for asking the second question.",
+			"ok": true
+		},
+		{
+			"en": "The hearing threw out the company's objection away.",
+			"ok": false,
+			"why_ar": "throw out لا تحتاج away؛ المعنى واحد والفعل واحد"
+		},
+		{
+			"en": "The company was thrown out the objection.",
+			"ok": false,
+			"why_ar": "المبني للمجهول يحتاج المفعول فاعلًا: the objection was thrown out"
+		}
+	]
+}];
+var B2U22_UNIT = {
+	"id": "B2U22",
+	"level": "B2",
+	"title_ar": "حقوق العاملين عند الاستغناء عنهم",
+	"title_en": "Discuss workplace rights",
+	"goal_ar": "تناقش حقوق العاملين: تقول ما حدث وما كان يجب أن يحدث، وتسمّي الإجراء الذي أُهمل، وما تستطيع الجلسة أن تفعله وما لا تستطيع.",
+	"vocab_ids": [
+		"B2U22-1",
+		"B2U22-2",
+		"B2U22-3",
+		"B2U22-4",
+		"B2U22-5",
+		"B2U22-6",
+		"B2U22-7",
+		"B2U22-8",
+		"B2U22-9",
+		"B2U22-10",
+		"B2U22-11",
+		"B2U22-12",
+		"B2U22-13",
+		"B2U22-14",
+		"B2U22-15",
+		"B2U22-16",
+		"B2U22-17",
+		"B2U22-18",
+		"B2U22-19",
+		"B2U22-20",
+		"B2U22-21",
+		"B2U22-22",
+		"B2U22-23",
+		"B2U22-24",
+		"B2U22-25",
+		"B2U22-26",
+		"B2U22-27",
+		"B2U22-28",
+		"B2U22-29",
+		"B2U22-30",
+		"B2U22-31",
+		"B2U22-32",
+		"B2U22-33",
+		"B2U22-34",
+		"B2U22-35",
+		"B2U22-36"
+	],
+	"sections": [
+		{
+			"id": "B2U22S1",
+			"title_ar": "العمل",
+			"vocab_ids": [
+				"B2U22-1",
+				"B2U22-2",
+				"B2U22-3",
+				"B2U22-4",
+				"B2U22-5",
+				"B2U22-6",
+				"B2U22-7"
+			]
+		},
+		{
+			"id": "B2U22S2",
+			"title_ar": "التنظيم",
+			"vocab_ids": [
+				"B2U22-8",
+				"B2U22-9",
+				"B2U22-10",
+				"B2U22-11",
+				"B2U22-12",
+				"B2U22-13",
+				"B2U22-14"
+			]
+		},
+		{
+			"id": "B2U22S3",
+			"title_ar": "القانون",
+			"vocab_ids": [
+				"B2U22-15",
+				"B2U22-16",
+				"B2U22-17",
+				"B2U22-18",
+				"B2U22-19",
+				"B2U22-20",
+				"B2U22-21"
+			]
+		},
+		{
+			"id": "B2U22S4",
+			"title_ar": "الاجتماع",
+			"vocab_ids": [
+				"B2U22-22",
+				"B2U22-23",
+				"B2U22-24",
+				"B2U22-25",
+				"B2U22-26",
+				"B2U22-27"
+			]
+		},
+		{
+			"id": "B2U22S5",
+			"title_ar": "المعاملة",
+			"vocab_ids": [
+				"B2U22-28",
+				"B2U22-29",
+				"B2U22-30",
+				"B2U22-31",
+				"B2U22-32",
+				"B2U22-33",
+				"B2U22-34",
+				"B2U22-35",
+				"B2U22-36"
+			]
+		}
+	]
+};
+// src/data/b2u22grammar.ts
+var B2U22_GRAMMAR = [{
+	"id": "B2G22",
+	"unit": "B2U22",
+	"level": "B2",
+	"order": 119,
+	"guide_before_practice": true,
+	"title_ar": "الشرط الثالث",
+	"title_en": "the third conditional",
+	"rule_ar": "الشرط الثالث يتحدّث عن الماضي الذي لم يحدث: if + had + التصريف الثالث، ثم would have + التصريف الثالث. ونستخدمه للندم أو للاحتجاج: «لو أنهم فعلوا كذا لكان كذا»، وهو صيغة الشكوى في الجلسة.",
+	"forms": [
+		{
+			"label": "if + had + التصريف الثالث",
+			"example": "If they had told the members, the dismissal would have been legal."
+		},
+		{
+			"label": "would have + التصريف الثالث",
+			"example": "If she had seen the list, she would have walked out sooner."
+		},
+		{
+			"label": "المبني للمجهول في الشرط",
+			"example": "If the union had been told, the hearing would not have been needed."
+		}
+	],
+	"examples": [
+		"If they had told the members, the dismissal would have been legal.",
+		"If she had seen the list, she would have walked out sooner.",
+		"If the union had been told, the hearing would not have been needed."
+	],
+	"example": "If they had told the members, the dismissal would have been legal. / If she had seen the list, she would have walked out sooner. / If the union had been told, the hearing would not have been needed.",
+	"common_mistake_ar": "الخطأ|\nIf they had told the members, the dismissal would be legal.\nالصواب|\nIf they had told the members, the dismissal would have been legal.\n",
+	"words_used": [
+		"B2U22-8",
+		"B2U22-15",
+		"B2U22-22"
+	],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence is a third conditional?",
+		"options": [
+			"If they had told the members, the dismissal would have been legal.",
+			"If they told the members, the dismissal would be legal.",
+			"If they tell the members, the dismissal will be legal.",
+			"If they had told the members, the dismissal would be legal."
+		],
+		"answer": 0,
+		"why": "Both halves are past: had + past participle, would have + past participle."
+	}, {
+		"kind": "choice",
+		"q": "\"If she had seen the list, she would have walked out sooner.\" Did she see it?",
+		"options": [
+			"No.",
+			"Yes.",
+			"The sentence does not say.",
+			"She saw it but did not walk out."
+		],
+		"answer": 0,
+		"why": "The third conditional describes a past that did not happen."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u22dialogues.ts
+var B2U22_DIALOGUES = [
+	{
+		"id": "D159",
+		"title_ar": "الاستغناء",
+		"title_en": "The dismissal",
+		"scene_ar": "الاثنين، مكتب بلا كراسٍ، ورسالة مكتوبة سلفًا.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "You are telling me the post is gone.",
+				"ar": "أنت تقول لي إن المنصب اختفى."
+			},
+			{
+				"who": "B",
+				"en": "The post is redundant. It is not about you.",
+				"ar": "المنصب مستغنى عنه. الأمر ليس عنك."
+			},
+			{
+				"who": "A",
+				"en": "The work is still being done. Somebody did it on Friday.",
+				"ar": "العمل ما زال يُنجز. أحدهم أنجزه الجمعة."
+			},
+			{
+				"who": "B",
+				"en": "Somebody does it differently now.",
+				"ar": "أحدهم ينجزه بطريقة مختلفة الآن."
+			},
+			{
+				"who": "A",
+				"en": "If you had told the union, we would not be in this room.",
+				"ar": "لو أنكم أبلغتم النقابة لما كنا في هذه الغرفة."
+			},
+			{
+				"who": "B",
+				"en": "The union is not part of this.",
+				"ar": "النقابة ليست طرفًا في هذا."
+			},
+			{
+				"who": "A",
+				"en": "The union is part of this by law.",
+				"ar": "النقابة طرف في هذا بحكم القانون."
+			},
+			{
+				"who": "B",
+				"en": "The process was legal.",
+				"ar": "كان الإجراء قانونيًا."
+			},
+			{
+				"who": "A",
+				"en": "The process was legal and it was wrong, and both are true.",
+				"ar": "كان الإجراء قانونيًا وكان خطأً، والاثنان صحيحان."
+			},
+			{
+				"who": "B",
+				"en": "Sign here and the notice is paid.",
+				"ar": "وقّع هنا ويُدفع الإشعار."
+			},
+			{
+				"who": "A",
+				"en": "How much notice?",
+				"ar": "كم إشعار؟"
+			},
+			{
+				"who": "B",
+				"en": "Four weeks, and the letter says February.",
+				"ar": "أربعة أسابيع، والرسالة تقول فبراير."
+			},
+			{
+				"who": "A",
+				"en": "It is March.",
+				"ar": "إنه مارس."
+			},
+			{
+				"who": "B",
+				"en": "Then it is four weeks from February.",
+				"ar": "إذن أربعة أسابيع من فبراير."
+			},
+			{
+				"who": "A",
+				"en": "If I sign that, I have accepted February.",
+				"ar": "إن وقّعت ذلك أكون قد قبلت فبراير."
+			},
+			{
+				"who": "B",
+				"en": "You have accepted nothing. You have signed.",
+				"ar": "لم تقبل شيئًا. أنت وقّعت."
+			},
+			{
+				"who": "A",
+				"en": "I am not signing, and I am asking for the list.",
+				"ar": "لن أوقّع، وأطلب القائمة."
+			},
+			{
+				"who": "B",
+				"en": "Which list?",
+				"ar": "أيّ قائمة؟"
+			},
+			{
+				"who": "A",
+				"en": "The list of who was chosen and who was not.",
+				"ar": "قائمة من اختير ومن لم يُختر."
+			},
+			{
+				"who": "B",
+				"en": "There is no list.",
+				"ar": "لا توجد قائمة."
+			}
+		]
+	},
+	{
+		"id": "D160",
+		"title_ar": "النقابة",
+		"title_en": "The union",
+		"scene_ar": "الأربعاء، غرفة فوق دكّان، وأربع مئة عضو لم يُبلَغوا.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "C",
+				"en": "There is a list. There is always a list.",
+				"ar": "توجد قائمة. توجد دائمًا قائمة."
+			},
+			{
+				"who": "A",
+				"en": "Then we ask for it in writing.",
+				"ar": "إذن نطلبها كتابةً."
+			},
+			{
+				"who": "C",
+				"en": "We asked in writing on Monday.",
+				"ar": "طلبناها كتابةً الاثنين."
+			},
+			{
+				"who": "A",
+				"en": "And?",
+				"ar": "وماذا؟"
+			},
+			{
+				"who": "C",
+				"en": "Nothing. And nothing is an answer we can use.",
+				"ar": "لا شيء. ولا شيء جواب يمكن استخدامه."
+			},
+			{
+				"who": "A",
+				"en": "How many were laid off?",
+				"ar": "كم استُغني عنه؟"
+			},
+			{
+				"who": "C",
+				"en": "Six. And two were hired in the same week.",
+				"ar": "ستة. وعُيّن اثنان في الأسبوع نفسه."
+			},
+			{
+				"who": "A",
+				"en": "That is not redundancy. That is a choice.",
+				"ar": "هذا ليس استغناءً. هذا اختيار."
+			},
+			{
+				"who": "C",
+				"en": "It is a choice with a form.",
+				"ar": "إنه اختيار باستمارة."
+			},
+			{
+				"who": "A",
+				"en": "Who chose?",
+				"ar": "ومن اختار؟"
+			},
+			{
+				"who": "C",
+				"en": "The manager, and the manager is a member, which is the problem.",
+				"ar": "المدير، والمدير عضو، وهذه هي المشكلة."
+			},
+			{
+				"who": "A",
+				"en": "Can a manager be a member?",
+				"ar": "هل يمكن أن يكون المدير عضوًا؟"
+			},
+			{
+				"who": "C",
+				"en": "He can, and he should not sit in both rooms.",
+				"ar": "يمكن، ولا ينبغي أن يجلس في الغرفتين."
+			},
+			{
+				"who": "A",
+				"en": "So we walk out.",
+				"ar": "إذن ننسحب."
+			},
+			{
+				"who": "C",
+				"en": "We walk out when the list is refused, not before.",
+				"ar": "ننسحب حين تُرفض القائمة، لا قبل ذلك."
+			},
+			{
+				"who": "A",
+				"en": "And if they refuse it forever?",
+				"ar": "وإن رفضوها إلى الأبد؟"
+			},
+			{
+				"who": "C",
+				"en": "Then the refusal becomes the case, and the case is stronger than the list.",
+				"ar": "إذن يصبح الرفض هو القضية، والقضية أقوى من القائمة."
+			},
+			{
+				"who": "A",
+				"en": "If we had walked out on Monday, would they have answered?",
+				"ar": "لو انسحبنا الاثنين، هل كانوا سيجيبون؟"
+			},
+			{
+				"who": "C",
+				"en": "If we had walked out on Monday, they would have called it a wildcat strike.",
+				"ar": "لو انسحبنا الاثنين لسمّوه إضرابًا غير قانوني."
+			},
+			{
+				"who": "A",
+				"en": "So we wait.",
+				"ar": "إذن ننتظر."
+			},
+			{
+				"who": "C",
+				"en": "We wait with the request in writing, and we keep every copy.",
+				"ar": "ننتظر والطلب كتابةً، ونحفظ كل نسخة."
+			}
+		]
+	},
+	{
+		"id": "D161",
+		"title_ar": "الجلسة",
+		"title_en": "The hearing",
+		"scene_ar": "الخميس، قاعة جلسة، وشركة أحضرت محاميًا ولم تُحضر قائمة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "This is a hearing, not a court. I can ask, and I cannot order.",
+				"ar": "هذه جلسة، لا محكمة. أستطيع أن أسأل، ولا أستطيع أن آمر."
+			},
+			{
+				"who": "B",
+				"en": "Then the company will answer what it chooses.",
+				"ar": "إذن ستجيب الشركة بما تختار."
+			},
+			{
+				"who": "A",
+				"en": "The company will answer what I ask, or I will note that it did not.",
+				"ar": "ستجيب الشركة عمّا أسأل، أو سأدوّن أنها لم تُجب."
+			},
+			{
+				"who": "B",
+				"en": "We object to the request for the list.",
+				"ar": "نعترض على طلب القائمة."
+			},
+			{
+				"who": "A",
+				"en": "On what ground?",
+				"ar": "على أيّ أساس؟"
+			},
+			{
+				"who": "B",
+				"en": "Confidentiality.",
+				"ar": "السرّية."
+			},
+			{
+				"who": "A",
+				"en": "The list is names of employees. Objection thrown out.",
+				"ar": "القائمة أسماء عاملين. الاعتراض مرفوض."
+			},
+			{
+				"who": "C",
+				"en": "If the list had been given in March, we would not be here.",
+				"ar": "لو أُعطيت القائمة في مارس لما كنا هنا."
+			},
+			{
+				"who": "B",
+				"en": "That is speculation.",
+				"ar": "هذا تخمين."
+			},
+			{
+				"who": "A",
+				"en": "It is a submission, and I am writing it down.",
+				"ar": "هذا طلب، وأنا أدوّنه."
+			},
+			{
+				"who": "C",
+				"en": "Six laid off, two hired, and the representative told last.",
+				"ar": "ستة استُغني عنهم، واثنان عُيّنا، والممثّل آخر من عُلم."
+			},
+			{
+				"who": "B",
+				"en": "The order of the phone calls is not evidence.",
+				"ar": "ترتيب المكالمات ليس دليلًا."
+			},
+			{
+				"who": "A",
+				"en": "The order of the phone calls is exactly what a hearing is for.",
+				"ar": "ترتيب المكالمات هو بالضبط ما تُعقد الجلسة من أجله."
+			},
+			{
+				"who": "B",
+				"en": "The dismissal was legal.",
+				"ar": "كان الصرف قانونيًا."
+			},
+			{
+				"who": "A",
+				"en": "It was legal and it was done to the wrong person first.",
+				"ar": "كان قانونيًا ونُفّذ على الشخص الخطأ أولًا."
+			},
+			{
+				"who": "C",
+				"en": "Dismissing the representative first is illegal.",
+				"ar": "صرف الممثّل أولًا غير قانوني."
+			},
+			{
+				"who": "B",
+				"en": "He was not dismissed first. He was dismissed fourth.",
+				"ar": "لم يُصرف أولًا. صُرف رابعًا."
+			},
+			{
+				"who": "A",
+				"en": "Then produce the order.",
+				"ar": "إذن أخرجوا الترتيب."
+			},
+			{
+				"who": "B",
+				"en": "We will produce it within fourteen days.",
+				"ar": "سنُخرجه في أربعة عشر يومًا."
+			},
+			{
+				"who": "A",
+				"en": "Fourteen days, and the list with it.",
+				"ar": "أربعة عشر يومًا، والقائمة معه."
+			},
+			{
+				"who": "C",
+				"en": "And if the list says fourth and the calls say first?",
+				"ar": "وإن قالت القائمة رابعًا وقالت المكالمات أولًا؟"
+			},
+			{
+				"who": "A",
+				"en": "Then the hearing has found something, and it will say so in writing.",
+				"ar": "إذن وجدت الجلسة شيئًا، وستقوله كتابةً."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u22.ts
+var B2U22_AR = {
+	"B2U22-1": "صاحب العمل",
+	"B2U22-2": "العمل",
+	"B2U22-3": "البطالة",
+	"B2U22-4": "عاطل عن العمل",
+	"B2U22-5": "مستغنى عنه",
+	"B2U22-6": "يصرف من العمل",
+	"B2U22-7": "يستقيل",
+	"B2U22-8": "نقابة",
+	"B2U22-9": "إضراب",
+	"B2U22-10": "عضو",
+	"B2U22-11": "عضوية",
+	"B2U22-12": "ممثّل",
+	"B2U22-13": "يمثّل",
+	"B2U22-14": "قمع",
+	"B2U22-15": "قانوني",
+	"B2U22-16": "غير قانوني",
+	"B2U22-17": "قانونًا",
+	"B2U22-18": "بغير قانون",
+	"B2U22-19": "تمييز",
+	"B2U22-20": "يميّز ضدّ",
+	"B2U22-21": "حقوق الإنسان",
+	"B2U22-22": "جلسة",
+	"B2U22-23": "مفاوضة",
+	"B2U22-24": "تسوية",
+	"B2U22-25": "مكان العمل",
+	"B2U22-26": "مسألة",
+	"B2U22-27": "ملحوظ",
+	"B2U22-28": "معاملة",
+	"B2U22-29": "يعامل",
+	"B2U22-30": "يسئ معاملة",
+	"B2U22-31": "يعوّض",
+	"B2U22-32": "عادل",
+	"B2U22-33": "بغير عدل",
+	"B2U22-34": "يستغني عن عامل",
+	"B2U22-35": "ينسحب احتجاجًا",
+	"B2U22-36": "يقاوم ويردّ"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -59074,7 +60064,8 @@ var UNITS = [
 	B2U18,
 	B2U19,
 	B2U20,
-	B2U21
+	B2U21,
+	B2U22
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -59111,7 +60102,8 @@ var AR_FILES = {
 	B2U18: B2U18_AR,
 	B2U19: B2U19_AR,
 	B2U20: B2U20_AR,
-	B2U21: B2U21_AR
+	B2U21: B2U21_AR,
+	B2U22: B2U22_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -59159,7 +60151,8 @@ var D = {
 		B2U18_UNIT,
 		B2U19_UNIT,
 		B2U20_UNIT,
-		B2U21_UNIT
+		B2U21_UNIT,
+		B2U22_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -59200,7 +60193,8 @@ var D = {
 		...B2U18_GRAMMAR,
 		...B2U19_GRAMMAR,
 		...B2U20_GRAMMAR,
-		...B2U21_GRAMMAR
+		...B2U21_GRAMMAR,
+		...B2U22_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -59241,7 +60235,8 @@ var D = {
 		...B2U18_DIALOGUES,
 		...B2U19_DIALOGUES,
 		...B2U20_DIALOGUES,
-		...B2U21_DIALOGUES
+		...B2U21_DIALOGUES,
+		...B2U22_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -59282,7 +60277,8 @@ var D = {
 		...B2U18_PATTERNS,
 		...B2U19_PATTERNS,
 		...B2U20_PATTERNS,
-		...B2U21_PATTERNS
+		...B2U21_PATTERNS,
+		...B2U22_PATTERNS
 	]
 };
 // src/ar.ts
@@ -64995,6 +65991,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"The story has been going for nine days.\""
 		}
+	],
+	D159: [
+		{
+			q: "In Listening 1, why does the worker refuse to sign?",
+			options: [
+				"Signing would accept a February date in March.",
+				"The notice is only two weeks.",
+				"The manager will not give him a copy.",
+				"He has already signed another letter."
+			],
+			answer: 0,
+			why: "\"If I sign that, I have accepted February.\" and \"It is March.\""
+		},
+		{
+			q: "What does the worker ask for instead?",
+			options: [
+				"The list of who was chosen and who was not.",
+				"A different manager.",
+				"Two more weeks of notice.",
+				"A meeting with the union."
+			],
+			answer: 0,
+			why: "\"I am asking for the list.\""
+		},
+		{
+			q: "What does the manager say the process was?",
+			options: [
+				"Legal.",
+				"Illegal.",
+				"Confidential.",
+				"Not his decision."
+			],
+			answer: 0,
+			why: "\"The process was legal.\""
+		}
+	],
+	D160: [
+		{
+			q: "In Listening 2, why does the representative say the manager is the problem?",
+			options: [
+				"He is a union member and he also decides who goes.",
+				"He refused to attend the meeting.",
+				"He wrote the list himself.",
+				"He is not a member at all."
+			],
+			answer: 0,
+			why: "\"the manager is a member, which is the problem.\""
+		},
+		{
+			q: "Why does the representative refuse to walk out on Monday?",
+			options: [
+				"It would be called a wildcat strike.",
+				"The members did not vote for it.",
+				"The list had already arrived.",
+				"The manager asked them not to."
+			],
+			answer: 0,
+			why: "\"they would have called it a wildcat strike.\""
+		},
+		{
+			q: "What does the representative say is stronger than the list?",
+			options: [
+				"The refusal itself.",
+				"The strike.",
+				"The wage claim.",
+				"The settlement."
+			],
+			answer: 0,
+			why: "\"the refusal becomes the case, and the case is stronger than the list.\""
+		}
+	],
+	D161: [
+		{
+			q: "In Listening 3, what does the chair order the company to produce?",
+			options: [
+				"The list and the order of the phone calls.",
+				"An apology in writing.",
+				"The lawyer's notes.",
+				"The settlement figure."
+			],
+			answer: 0,
+			why: "\"Fourteen days, and the list with it.\""
+		},
+		{
+			q: "What does the chair say a hearing can do?",
+			options: [
+				"Ask, but not order.",
+				"Order, but not ask.",
+				"Neither ask nor order.",
+				"Only listen."
+			],
+			answer: 0,
+			why: "\"I can ask, and I cannot order.\""
+		},
+		{
+			q: "What will the chair do if the list and the calls disagree?",
+			options: [
+				"Say so in writing.",
+				"Close the hearing.",
+				"Order a second hearing.",
+				"Accept the company's version."
+			],
+			answer: 0,
+			why: "\"it will say so in writing.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -65544,6 +66645,19 @@ var LISTEN_ROLES = {
 	D158: {
 		a: "المراسل",
 		b: "النائب"
+	},
+	D159: {
+		a: "العامل",
+		b: "المدير"
+	},
+	D160: {
+		c: "الممثّل",
+		a: "العامل"
+	},
+	D161: {
+		a: "رئيس الجلسة",
+		b: "المحامي",
+		c: "الممثّل"
 	},
 	D123: {
 		a: "سلمى",
@@ -69664,6 +70778,181 @@ var B2U21_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u22exam.ts
+var B2U22_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The post was made ___, and the work is still being done.",
+		"options": [
+			"redundant",
+			"noticeable",
+			"legal",
+			"fair"
+		],
+		"answer": 0,
+		"why": "Redundant describes a post that is no longer needed, not a person."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ asked for the list, and the list is the whole case.",
+		"options": [
+			"representative",
+			"employer",
+			"hearing",
+			"settlement"
+		],
+		"answer": 0,
+		"why": "The representative is the person who speaks for the others."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Dismissing the representative first is ___, and it is also the oldest trick.",
+		"options": [
+			"illegal",
+			"legal",
+			"noticeable",
+			"redundant"
+		],
+		"answer": 0,
+		"why": "Dismissing the representative first is illegal."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is in June, and the company asked for September twice.",
+		"options": [
+			"hearing",
+			"strike",
+			"union",
+			"membership"
+		],
+		"answer": 0,
+		"why": "A hearing is the meeting where both sides are heard."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "They ___ six people and hired two in the same week.",
+		"options": [
+			"laid off",
+			"walked out",
+			"fought back",
+			"threw out"
+		],
+		"answer": 0,
+		"why": "To lay off is to dismiss workers because the work has gone."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The representative ___ when the list was refused.",
+		"options": [
+			"walked out",
+			"laid off",
+			"compensated",
+			"represented"
+		],
+		"answer": 0,
+		"why": "To walk out is to leave a meeting or a job in protest."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is confidential, which is the point of a ___.",
+		"options": [
+			"settlement",
+			"workplace",
+			"affair",
+			"treatment"
+		],
+		"answer": 0,
+		"why": "A settlement is the agreement that ends it, and it is confidential."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence is a third conditional?",
+		"options": [
+			"If they had told the members, the dismissal would have been legal.",
+			"If they told the members, the dismissal would be legal.",
+			"If they tell the members, the dismissal will be legal.",
+			"If they had told the members, the dismissal would be legal."
+		],
+		"answer": 0,
+		"why": "Both halves are past: had + past participle, would have + past participle."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“If she had seen the list, she would have walked out sooner.” Did she see it?",
+		"options": [
+			"No.",
+			"Yes.",
+			"The sentence does not say.",
+			"She saw it but did not walk out."
+		],
+		"answer": 0,
+		"why": "The third conditional describes a past that did not happen."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **throw out** correctly?",
+		"options": [
+			"The hearing threw out the company's objection in the first hour.",
+			"The hearing threw out the company's objection away in the first hour.",
+			"The company was thrown out the objection.",
+			"The hearing threw the objection out the door of the room."
+		],
+		"answer": 0,
+		"why": "Throw out takes its object directly and does not need away."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why does the worker refuse to sign?",
+		"options": [
+			"Signing would accept a February date in March.",
+			"The notice is only two weeks.",
+			"The manager will not give him a copy.",
+			"He has already signed another letter."
+		],
+		"answer": 0,
+		"why": "\"If I sign that, I have accepted February.\" then \"It is March.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, why does the representative say the manager is the problem?",
+		"options": [
+			"He is a union member and he also decides who goes.",
+			"He refused to attend the meeting.",
+			"He wrote the list himself.",
+			"He is not a member at all."
+		],
+		"answer": 0,
+		"why": "\"The manager, and the manager is a member, which is the problem.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does the chair order the company to produce?",
+		"options": [
+			"The list and the order of the phone calls.",
+			"An apology in writing.",
+			"The lawyer's notes.",
+			"The settlement figure."
+		],
+		"answer": 0,
+		"why": "\"Fourteen days, and the list with it.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -69712,7 +71001,8 @@ var UNIT_DIALOGUE = {
 	B2U18: "D147",
 	B2U19: "D150",
 	B2U20: "D153",
-	B2U21: "D156"
+	B2U21: "D156",
+	B2U22: "D159"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -69966,6 +71256,11 @@ var UNIT_TEXTS = {
 		"D156",
 		"D157",
 		"D158"
+	],
+	B2U22: [
+		"D159",
+		"D160",
+		"D161"
 	]
 };
 // src/UnitExam.tsx
@@ -70017,6 +71312,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U22") return B2U22_EXAM.map(resolveStored);
 	if (unitId === "B2U21") return B2U21_EXAM.map(resolveStored);
 	if (unitId === "B2U20") return B2U20_EXAM.map(resolveStored);
 	if (unitId === "B2U19") return B2U19_EXAM.map(resolveStored);

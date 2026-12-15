@@ -1537,6 +1537,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does the press office want to talk about?", options: ["The impression the article gave.", "The letter's contents.", "The minister's health.", "The correction date."], answer: 0, why: "\"We do think the impression matters.\"" },
         { q: "How long has the story been running?", options: ["Nine days.", "Four days.", "Two days.", "A month."], answer: 0, why: "\"The story has been going for nine days.\"" },
     ],
+    D159: [
+        { q: "In Listening 1, why does the worker refuse to sign?", options: ["Signing would accept a February date in March.", "The notice is only two weeks.", "The manager will not give him a copy.", "He has already signed another letter."], answer: 0, why: "\"If I sign that, I have accepted February.\" and \"It is March.\"" },
+        { q: "What does the worker ask for instead?", options: ["The list of who was chosen and who was not.", "A different manager.", "Two more weeks of notice.", "A meeting with the union."], answer: 0, why: "\"I am asking for the list.\"" },
+        { q: "What does the manager say the process was?", options: ["Legal.", "Illegal.", "Confidential.", "Not his decision."], answer: 0, why: "\"The process was legal.\"" },
+    ],
+    D160: [
+        { q: "In Listening 2, why does the representative say the manager is the problem?", options: ["He is a union member and he also decides who goes.", "He refused to attend the meeting.", "He wrote the list himself.", "He is not a member at all."], answer: 0, why: "\"the manager is a member, which is the problem.\"" },
+        { q: "Why does the representative refuse to walk out on Monday?", options: ["It would be called a wildcat strike.", "The members did not vote for it.", "The list had already arrived.", "The manager asked them not to."], answer: 0, why: "\"they would have called it a wildcat strike.\"" },
+        { q: "What does the representative say is stronger than the list?", options: ["The refusal itself.", "The strike.", "The wage claim.", "The settlement."], answer: 0, why: "\"the refusal becomes the case, and the case is stronger than the list.\"" },
+    ],
+    D161: [
+        { q: "In Listening 3, what does the chair order the company to produce?", options: ["The list and the order of the phone calls.", "An apology in writing.", "The lawyer's notes.", "The settlement figure."], answer: 0, why: "\"Fourteen days, and the list with it.\"" },
+        { q: "What does the chair say a hearing can do?", options: ["Ask, but not order.", "Order, but not ask.", "Neither ask nor order.", "Only listen."], answer: 0, why: "\"I can ask, and I cannot order.\"" },
+        { q: "What will the chair do if the list and the calls disagree?", options: ["Say so in writing.", "Close the hearing.", "Order a second hearing.", "Accept the company's version."], answer: 0, why: "\"it will say so in writing.\"" },
+    ],
 };
 
 // a and b are optional because a dialogue may be cast on another pair of the
@@ -1678,6 +1693,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D156: { a: 'المحاوِر', b: 'الوزير' },
     D157: { a: 'المراسل', b: 'النائب' },
     D158: { a: 'المراسل', b: 'النائب' },
+    D159: { a: 'العامل', b: 'المدير' },
+    D160: { c: 'الممثّل', a: 'العامل' },
+    D161: { a: 'رئيس الجلسة', b: 'المحامي', c: 'الممثّل' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },
