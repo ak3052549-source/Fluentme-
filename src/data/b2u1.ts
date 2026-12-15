@@ -111,7 +111,7 @@ export const B2U1 = [
         "id": "B2U1-10",
         "unit": "B2U1",
         "en": "suspicious",
-        "ar": "يثير الريبة",
+        "ar": "مثير للريبة",
         "pos": "صفة",
         "sense": "giving you a reason to think something may be wrong",
         "ex_en": "That link looks suspicious, so I'll call the shop instead.",
