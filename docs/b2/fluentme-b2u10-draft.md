@@ -119,7 +119,7 @@ _The night before the talk. Twenty slides on the screen, ten minutes on the cloc
 9. Salma: The narrative opening is the story of the client who stopped reading the leaflet. | الافتتاح السردي هو قصة العميل الذي توقّف عن قراءة المنشور.
 10. Youssef: Good. Lay out the slides so the eye moves left to right. | جيد. رتّب الشرائح حتى تتحرّك العين من اليسار إلى اليمين.
 11. Salma: And the bullets? Four on each slide is too many. | والنقاط؟ أربع في كل شريحة كثيرة.
-12. Youssef: Two, and no full sentences. | اثنتان، وبلا جمل كاملة.
+12. Youssef: Two bullets, and no full sentences. | نقطتان، وبلا جمل كاملة.
 13. Salma: The diagram of the process takes a whole slide. | الرسم التوضيحي للعملية يأخذ شريحة كاملة.
 14. Youssef: Keep it. A visual beats four lines of text every time. | أبقِه. العنصر البصري أفضل من أربعة أسطر نص كل مرة.
 15. Salma: The statistics come from the ministry, so I cannot cut those. | الإحصاءات من الوزارة، فلا أستطيع حذفها.

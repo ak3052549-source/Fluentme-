@@ -1,0 +1,681 @@
+{
+    "unit": "B2U10",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U10-1-natural.mp3",
+            "text": "introduction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪntɹədˈʌkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U10-1-slow.mp3",
+            "text": "introduction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪntɹədˈʌkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U10-2-natural.mp3",
+            "text": "narrative",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈæɹətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U10-2-slow.mp3",
+            "text": "narrative",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈæɹətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U10-3-natural.mp3",
+            "text": "coherent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "koʊhˈɪɹənt"
+        },
+        {
+            "file": "public/wordaudio/B2U10-3-slow.mp3",
+            "text": "coherent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "koʊhˈɪɹənt"
+        },
+        {
+            "file": "public/wordaudio/B2U10-4-natural.mp3",
+            "text": "emphasis",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛmfəsɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U10-4-slow.mp3",
+            "text": "emphasis",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛmfəsɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U10-5-natural.mp3",
+            "text": "simplify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɪmplᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-5-slow.mp3",
+            "text": "simplify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɪmplᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-6-natural.mp3",
+            "text": "summarise",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌmɚɹˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/B2U10-6-slow.mp3",
+            "text": "summarise",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌmɚɹˌaɪz"
+        },
+        {
+            "file": "public/wordaudio/B2U10-7-natural.mp3",
+            "text": "conclude",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəŋklˈuːd"
+        },
+        {
+            "file": "public/wordaudio/B2U10-7-slow.mp3",
+            "text": "conclude",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəŋklˈuːd"
+        },
+        {
+            "file": "public/wordaudio/B2U10-8-natural.mp3",
+            "text": "bullet",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈʊlɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U10-8-slow.mp3",
+            "text": "bullet",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈʊlɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U10-9-natural.mp3",
+            "text": "deck",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛk"
+        },
+        {
+            "file": "public/wordaudio/B2U10-9-slow.mp3",
+            "text": "deck",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛk"
+        },
+        {
+            "file": "public/wordaudio/B2U10-10-natural.mp3",
+            "text": "diagram",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈaɪəɡɹˌæm"
+        },
+        {
+            "file": "public/wordaudio/B2U10-10-slow.mp3",
+            "text": "diagram",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈaɪəɡɹˌæm"
+        },
+        {
+            "file": "public/wordaudio/B2U10-11-natural.mp3",
+            "text": "graph",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹˈæf"
+        },
+        {
+            "file": "public/wordaudio/B2U10-11-slow.mp3",
+            "text": "graph",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹˈæf"
+        },
+        {
+            "file": "public/wordaudio/B2U10-12-natural.mp3",
+            "text": "statistics",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɐtˈɪstɪks"
+        },
+        {
+            "file": "public/wordaudio/B2U10-12-slow.mp3",
+            "text": "statistics",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɐtˈɪstɪks"
+        },
+        {
+            "file": "public/wordaudio/B2U10-13-natural.mp3",
+            "text": "highlight",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈaɪlaɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U10-13-slow.mp3",
+            "text": "highlight",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈaɪlaɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U10-14-natural.mp3",
+            "text": "visual",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɪʒuːəl"
+        },
+        {
+            "file": "public/wordaudio/B2U10-14-slow.mp3",
+            "text": "visual",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɪʒuːəl"
+        },
+        {
+            "file": "public/wordaudio/B2U10-15-natural.mp3",
+            "text": "delivery",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻlˈɪvɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U10-15-slow.mp3",
+            "text": "delivery",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻlˈɪvɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U10-16-natural.mp3",
+            "text": "pace",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈeɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U10-16-slow.mp3",
+            "text": "pace",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈeɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U10-17-natural.mp3",
+            "text": "pause",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɔːz"
+        },
+        {
+            "file": "public/wordaudio/B2U10-17-slow.mp3",
+            "text": "pause",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɔːz"
+        },
+        {
+            "file": "public/wordaudio/B2U10-18-natural.mp3",
+            "text": "gesture",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈɛstʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-18-slow.mp3",
+            "text": "gesture",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈɛstʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-19-natural.mp3",
+            "text": "confidence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːnfɪdəns"
+        },
+        {
+            "file": "public/wordaudio/B2U10-19-slow.mp3",
+            "text": "confidence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːnfɪdəns"
+        },
+        {
+            "file": "public/wordaudio/B2U10-20-natural.mp3",
+            "text": "nervousness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈɜːvəsnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U10-20-slow.mp3",
+            "text": "nervousness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈɜːvəsnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U10-21-natural.mp3",
+            "text": "anxiety",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "æŋzˈaɪəɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U10-21-slow.mp3",
+            "text": "anxiety",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "æŋzˈaɪəɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U10-22-natural.mp3",
+            "text": "timing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈaɪmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-22-slow.mp3",
+            "text": "timing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈaɪmɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-23-natural.mp3",
+            "text": "signpost",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈaɪnpoʊst"
+        },
+        {
+            "file": "public/wordaudio/B2U10-23-slow.mp3",
+            "text": "signpost",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈaɪnpoʊst"
+        },
+        {
+            "file": "public/wordaudio/B2U10-24-natural.mp3",
+            "text": "questionnaire",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˌɛstʃənˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-24-slow.mp3",
+            "text": "questionnaire",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˌɛstʃənˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-25-natural.mp3",
+            "text": "finding",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈaɪndɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-25-slow.mp3",
+            "text": "finding",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈaɪndɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-26-natural.mp3",
+            "text": "metaphor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɛɾəfˌɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-26-slow.mp3",
+            "text": "metaphor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɛɾəfˌɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-27-natural.mp3",
+            "text": "analogy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐnˈælədʒi"
+        },
+        {
+            "file": "public/wordaudio/B2U10-27-slow.mp3",
+            "text": "analogy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐnˈælədʒi"
+        },
+        {
+            "file": "public/wordaudio/B2U10-28-natural.mp3",
+            "text": "humour",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hjˈuːmɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-28-slow.mp3",
+            "text": "humour",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hjˈuːmɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-29-natural.mp3",
+            "text": "illustrate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪləstɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U10-29-slow.mp3",
+            "text": "illustrate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪləstɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U10-30-natural.mp3",
+            "text": "engage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛŋɡˈeɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-30-slow.mp3",
+            "text": "engage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛŋɡˈeɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-31-natural.mp3",
+            "text": "engagement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛŋɡˈeɪdʒmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U10-31-slow.mp3",
+            "text": "engagement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛŋɡˈeɪdʒmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U10-32-natural.mp3",
+            "text": "convince",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənvˈɪns"
+        },
+        {
+            "file": "public/wordaudio/B2U10-32-slow.mp3",
+            "text": "convince",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənvˈɪns"
+        },
+        {
+            "file": "public/wordaudio/B2U10-33-natural.mp3",
+            "text": "run through",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌn θɹˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U10-33-slow.mp3",
+            "text": "run through",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌn θɹˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U10-34-natural.mp3",
+            "text": "put together",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˌʊt təɡˈɛðɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-34-slow.mp3",
+            "text": "put together",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˌʊt təɡˈɛðɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U10-35-natural.mp3",
+            "text": "lay out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈeɪ ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U10-35-slow.mp3",
+            "text": "lay out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈeɪ ˈaʊt"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U10S-1-sentence.mp3",
+            "text": "The introduction should take ninety seconds, not five minutes",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-2-sentence.mp3",
+            "text": "A narrative opening holds a room better than a list of figures",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-3-sentence.mp3",
+            "text": "Three points are coherent; nine are noise",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-4-sentence.mp3",
+            "text": "Put the emphasis on the one number you want them to remember",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-5-sentence.mp3",
+            "text": "Simplify the chart before you show it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-6-sentence.mp3",
+            "text": "Summarise each section in one line",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-7-sentence.mp3",
+            "text": "Conclude with what you want the room to do",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-8-sentence.mp3",
+            "text": "Four bullets on a slide is already too many",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-9-sentence.mp3",
+            "text": "The deck has twenty slides and the talk is ten minutes",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-10-sentence.mp3",
+            "text": "The diagram explains the process better than the paragraph",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-11-sentence.mp3",
+            "text": "The graph rises for three years and falls in the fourth",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-12-sentence.mp3",
+            "text": "The statistics are from the ministry, not from us",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-13-sentence.mp3",
+            "text": "The highlight of the report is the drop in March",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-14-sentence.mp3",
+            "text": "One visual beats four lines of text",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-15-sentence.mp3",
+            "text": "Her delivery is calm, and the room believes her",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-16-sentence.mp3",
+            "text": "Slow the pace at the numbers, not at the jokes",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-17-sentence.mp3",
+            "text": "A pause after the question is worth more than an answer",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-18-sentence.mp3",
+            "text": "One gesture at the chart, then the hand goes down",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-19-sentence.mp3",
+            "text": "Confidence comes from having said it twice before",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-20-sentence.mp3",
+            "text": "Nervousness shows in the hands before it shows in the voice",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-21-sentence.mp3",
+            "text": "The anxiety before the first slide is normal and short",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-22-sentence.mp3",
+            "text": "The timing is the part that fails first in a rehearsal",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-23-sentence.mp3",
+            "text": "A signpost such as \"second point\" saves a slide",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-24-sentence.mp3",
+            "text": "The questionnaire went to forty people and thirty answered",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-25-sentence.mp3",
+            "text": "The main finding is that people stopped reading the leaflet",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-26-sentence.mp3",
+            "text": "The metaphor of a road works for the whole talk",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-27-sentence.mp3",
+            "text": "The analogy of the kitchen explains the process in one line",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-28-sentence.mp3",
+            "text": "A little humour at the start buys you two minutes",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-29-sentence.mp3",
+            "text": "Illustrate the figure with one story from a client",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-30-sentence.mp3",
+            "text": "Ask a question early and the room engages",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-31-sentence.mp3",
+            "text": "Engagement falls when a slide stays up for four minutes",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-32-sentence.mp3",
+            "text": "Numbers inform; a story convinces",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-33-sentence.mp3",
+            "text": "Run through the whole talk once, with the clock",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-34-sentence.mp3",
+            "text": "Put together four slides and stop there",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U10S-35-sentence.mp3",
+            "text": "Lay out the slides so the eye moves left to right",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

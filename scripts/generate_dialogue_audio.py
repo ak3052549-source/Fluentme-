@@ -96,8 +96,8 @@ def main():
                     ex_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..',
                                            'audio', 'dialogue-asr-exceptions.tsv')
                     if os.path.exists(ex_path):
-                        for row in open(ex_path, encoding='utf-8').read().splitlines()[1:]:
-                            if not row.strip():
+                        for row in open(ex_path, encoding='utf-8').read().splitlines():
+                            if not row.strip() or row.startswith(('#', 'clip\t')):
                                 continue
                             clip, reason = row.split('\t')[:2]
                             if clip == name:

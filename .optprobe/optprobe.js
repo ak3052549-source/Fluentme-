@@ -19295,6 +19295,1010 @@ var B2U9_AR = {
 	"B2U9-34": "يسلّم عملًا لغيره",
 	"B2U9-35": "يتنازل عن منصبه"
 };
+// src/data/b2u10.ts
+var B2U10 = [
+	{
+		"id": "B2U10-1",
+		"unit": "B2U10",
+		"en": "introduction",
+		"pos": "اسم",
+		"sense": "the first part of a talk that says what is coming",
+		"ex_en": "The introduction should take ninety seconds, not five minutes",
+		"ex_ar": "ينبغي أن تستغرق المقدّمة تسعين ثانية، لا خمس دقائق.",
+		"section": "B2U10S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-2",
+		"unit": "B2U10",
+		"en": "narrative",
+		"pos": "صفة",
+		"sense": "telling a story rather than listing facts",
+		"ex_en": "A narrative opening holds a room better than a list of figures",
+		"ex_ar": "الافتتاح السردي يجذب الغرفة أكثر من قائمة أرقام.",
+		"section": "B2U10S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-3",
+		"unit": "B2U10",
+		"en": "coherent",
+		"pos": "صفة",
+		"sense": "clear and logically connected",
+		"ex_en": "Three points are coherent; nine are noise",
+		"ex_ar": "ثلاث نقاط مترابطة؛ وتسع نقاط ضجيج.",
+		"section": "B2U10S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-4",
+		"unit": "B2U10",
+		"en": "emphasis",
+		"pos": "اسم",
+		"sense": "special importance given to something",
+		"ex_en": "Put the emphasis on the one number you want them to remember",
+		"ex_ar": "ضع التشديد على الرقم الوحيد الذي تريد أن يتذكّروه.",
+		"section": "B2U10S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-5",
+		"unit": "B2U10",
+		"en": "simplify",
+		"pos": "فعل",
+		"sense": "make something easier to understand",
+		"ex_en": "Simplify the chart before you show it",
+		"ex_ar": "بسّط الرسم قبل أن تعرضه.",
+		"section": "B2U10S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-6",
+		"unit": "B2U10",
+		"en": "summarise",
+		"pos": "فعل",
+		"sense": "state the main points briefly",
+		"ex_en": "Summarise each section in one line",
+		"ex_ar": "لخّص كل قسم في سطر واحد.",
+		"section": "B2U10S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-7",
+		"unit": "B2U10",
+		"en": "conclude",
+		"pos": "فعل",
+		"sense": "end a talk with a decision or a point",
+		"ex_en": "Conclude with what you want the room to do",
+		"ex_ar": "اختم بما تريد أن تفعله الغرفة.",
+		"section": "B2U10S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-8",
+		"unit": "B2U10",
+		"en": "bullet",
+		"pos": "اسم",
+		"sense": "a line of short text with a dot in front",
+		"ex_en": "Four bullets on a slide is already too many",
+		"ex_ar": "أربع نقاط في شريحة واحدة كثيرة أصلًا.",
+		"section": "B2U10S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-9",
+		"unit": "B2U10",
+		"en": "deck",
+		"pos": "اسم",
+		"sense": "the set of slides for a talk",
+		"ex_en": "The deck has twenty slides and the talk is ten minutes",
+		"ex_ar": "في مجموعة الشرائح عشرون شريحة والحديث عشر دقائق.",
+		"section": "B2U10S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-10",
+		"unit": "B2U10",
+		"en": "diagram",
+		"pos": "اسم",
+		"sense": "a drawing that shows how parts fit together",
+		"ex_en": "The diagram explains the process better than the paragraph",
+		"ex_ar": "الرسم التوضيحي يشرح العملية أفضل من الفقرة.",
+		"section": "B2U10S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-11",
+		"unit": "B2U10",
+		"en": "graph",
+		"pos": "اسم",
+		"sense": "a drawing of numbers as lines or bars",
+		"ex_en": "The graph rises for three years and falls in the fourth",
+		"ex_ar": "يرتفع الرسم البياني ثلاث سنوات ويهبط في الرابعة.",
+		"section": "B2U10S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-12",
+		"unit": "B2U10",
+		"en": "statistics",
+		"pos": "اسم",
+		"sense": "numbers collected and studied",
+		"ex_en": "The statistics are from the ministry, not from us",
+		"ex_ar": "الإحصاءات من الوزارة، لا منّا.",
+		"section": "B2U10S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-13",
+		"unit": "B2U10",
+		"en": "highlight",
+		"pos": "اسم",
+		"sense": "the most important part of something",
+		"ex_en": "The highlight of the report is the drop in March",
+		"ex_ar": "أبرز نقطة في التقرير هي الهبوط في مارس.",
+		"section": "B2U10S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-14",
+		"unit": "B2U10",
+		"en": "visual",
+		"pos": "صفة",
+		"sense": "shown as an image rather than words",
+		"ex_en": "One visual beats four lines of text",
+		"ex_ar": "عنصر بصري واحد أفضل من أربعة أسطر نص.",
+		"section": "B2U10S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-15",
+		"unit": "B2U10",
+		"en": "delivery",
+		"pos": "اسم",
+		"sense": "the way someone speaks in front of people",
+		"ex_en": "Her delivery is calm, and the room believes her",
+		"ex_ar": "إلقاؤها هادئ، والغرفة تصدّقها.",
+		"section": "B2U10S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-16",
+		"unit": "B2U10",
+		"en": "pace",
+		"pos": "اسم",
+		"sense": "the speed at which you speak",
+		"ex_en": "Slow the pace at the numbers, not at the jokes",
+		"ex_ar": "أبطئ الوتيرة عند الأرقام، لا عند الطُّرفة.",
+		"section": "B2U10S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-17",
+		"unit": "B2U10",
+		"en": "pause",
+		"pos": "اسم",
+		"sense": "a short stop in speaking",
+		"ex_en": "A pause after the question is worth more than an answer",
+		"ex_ar": "الوقفة بعد السؤال أثمن من الجواب.",
+		"section": "B2U10S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-18",
+		"unit": "B2U10",
+		"en": "gesture",
+		"pos": "اسم",
+		"sense": "a movement of the hand that supports meaning",
+		"ex_en": "One gesture at the chart, then the hand goes down",
+		"ex_ar": "إيماءة واحدة عند الرسم البياني، ثم تنزل اليد.",
+		"section": "B2U10S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-19",
+		"unit": "B2U10",
+		"en": "confidence",
+		"pos": "اسم",
+		"sense": "the feeling that you can do something well",
+		"ex_en": "Confidence comes from having said it twice before",
+		"ex_ar": "الثقة تأتي من أن تكون قد قلته مرتين قبل ذلك.",
+		"section": "B2U10S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-20",
+		"unit": "B2U10",
+		"en": "nervousness",
+		"pos": "اسم",
+		"sense": "the feeling of being worried before speaking",
+		"ex_en": "Nervousness shows in the hands before it shows in the voice",
+		"ex_ar": "التوتّر يظهر في اليدين قبل الصوت.",
+		"section": "B2U10S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-21",
+		"unit": "B2U10",
+		"en": "anxiety",
+		"pos": "اسم",
+		"sense": "strong worry that affects the body",
+		"ex_en": "The anxiety before the first slide is normal and short",
+		"ex_ar": "القلق قبل الشريحة الأولى طبيعي وقصير.",
+		"section": "B2U10S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-22",
+		"unit": "B2U10",
+		"en": "timing",
+		"pos": "اسم",
+		"sense": "the way time is planned and controlled",
+		"ex_en": "The timing is the part that fails first in a rehearsal",
+		"ex_ar": "التوقيت هو الجزء الذي يفشل أولًا في التمرين.",
+		"section": "B2U10S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-23",
+		"unit": "B2U10",
+		"en": "signpost",
+		"pos": "اسم",
+		"sense": "a spoken phrase that tells the listener where you are",
+		"ex_en": "A signpost such as \"second point\" saves a slide",
+		"ex_ar": "إشارة لفظية مثل «النقطة الثانية» توفّر شريحة.",
+		"section": "B2U10S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-24",
+		"unit": "B2U10",
+		"en": "questionnaire",
+		"pos": "اسم",
+		"sense": "a written set of questions",
+		"ex_en": "The questionnaire went to forty people and thirty answered",
+		"ex_ar": "ذهب الاستبيان إلى أربعين شخصًا وأجاب ثلاثون.",
+		"section": "B2U10S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-25",
+		"unit": "B2U10",
+		"en": "finding",
+		"pos": "اسم",
+		"sense": "a result discovered by research",
+		"ex_en": "The main finding is that people stopped reading the leaflet",
+		"ex_ar": "النتيجة البحثية الرئيسة أن الناس توقّفوا عن قراءة المنشور.",
+		"section": "B2U10S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-26",
+		"unit": "B2U10",
+		"en": "metaphor",
+		"pos": "اسم",
+		"sense": "an image used to explain an idea",
+		"ex_en": "The metaphor of a road works for the whole talk",
+		"ex_ar": "استعارة الطريق تناسب الحديث كله.",
+		"section": "B2U10S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-27",
+		"unit": "B2U10",
+		"en": "analogy",
+		"pos": "اسم",
+		"sense": "a comparison that explains something unfamiliar",
+		"ex_en": "The analogy of the kitchen explains the process in one line",
+		"ex_ar": "مقارنة المطبخ التوضيحية تشرح العملية في سطر.",
+		"section": "B2U10S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-28",
+		"unit": "B2U10",
+		"en": "humour",
+		"pos": "اسم",
+		"sense": "the quality of being funny",
+		"ex_en": "A little humour at the start buys you two minutes",
+		"ex_ar": "قليل من الحسّ الفكاهي في البداية يمنحك دقيقتين.",
+		"section": "B2U10S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-29",
+		"unit": "B2U10",
+		"en": "illustrate",
+		"pos": "فعل",
+		"sense": "show a point with an example or a picture",
+		"ex_en": "Illustrate the figure with one story from a client",
+		"ex_ar": "وضّح الرقم بقصة واحدة من عميل.",
+		"section": "B2U10S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-30",
+		"unit": "B2U10",
+		"en": "engage",
+		"pos": "فعل",
+		"sense": "hold people's attention",
+		"ex_en": "Ask a question early and the room engages",
+		"ex_ar": "اسأل سؤالًا مبكرًا فينجذب الحضور.",
+		"section": "B2U10S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-31",
+		"unit": "B2U10",
+		"en": "engagement",
+		"pos": "اسم",
+		"sense": "the state of holding people's attention",
+		"ex_en": "Engagement falls when a slide stays up for four minutes",
+		"ex_ar": "ينخفض الانخراط حين تبقى الشريحة أربع دقائق.",
+		"section": "B2U10S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-32",
+		"unit": "B2U10",
+		"en": "convince",
+		"pos": "فعل",
+		"sense": "make someone believe or agree",
+		"ex_en": "Numbers inform; a story convinces",
+		"ex_ar": "الأرقام تُعلم؛ والقصة تُقنع.",
+		"section": "B2U10S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-33",
+		"unit": "B2U10",
+		"en": "run through",
+		"pos": "فعل مركب",
+		"sense": "practise something from start to finish",
+		"ex_en": "Run through the whole talk once, with the clock",
+		"ex_ar": "مرّ على الحديث كله مرة واحدة بالساعة.",
+		"section": "B2U10S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-34",
+		"unit": "B2U10",
+		"en": "put together",
+		"pos": "فعل مركب",
+		"sense": "make something by joining parts",
+		"ex_en": "Put together four slides and stop there",
+		"ex_ar": "اجمع أربع شرائح وتوقّف عند ذلك.",
+		"section": "B2U10S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U10-35",
+		"unit": "B2U10",
+		"en": "lay out",
+		"pos": "فعل مركب",
+		"sense": "arrange things in a planned way",
+		"ex_en": "Lay out the slides so the eye moves left to right",
+		"ex_ar": "رتّب الشرائح حتى تتحرّك العين من اليسار إلى اليمين.",
+		"section": "B2U10S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U10_PATTERNS = [{
+	"id": "B2U10-P1",
+	"unit": "B2U10",
+	"frame": "set out (something)",
+	"title_ar": "نعرض شيئًا بالتفصيل",
+	"en": "She set out the three reasons in the first minute.",
+	"ar": "عرضت الأسباب الثلاثة في الدقيقة الأولى.",
+	"when_ar": "نستخدم set out عندما نعرض خطة أو أسبابًا أو تفاصيل عرضًا مرتّبًا. وهي فعل متعدٍّ يأخذ مفعوله بعده مباشرة، بلا with.",
+	"examples": [
+		{
+			"en": "She set out the three reasons in the first minute.",
+			"ok": true
+		},
+		{
+			"en": "Set out the plan before you show the slides.",
+			"ok": true
+		},
+		{
+			"en": "The report sets out what changed and why.",
+			"ok": true
+		},
+		{
+			"en": "She set out with the three reasons in the first minute.",
+			"ok": false,
+			"why_ar": "set out هنا فعل متعدٍّ لا يحتاج with"
+		},
+		{
+			"en": "She set the three reasons out of the first minute.",
+			"ok": false,
+			"why_ar": "الصواب set out + المفعول، لا out of"
+		}
+	]
+}, {
+	"id": "B2U10-P2",
+	"unit": "B2U10",
+	"frame": "What + clause + be + the point",
+	"title_ar": "نسلّط الضوء على جزء من الجملة",
+	"en": "What the room remembers is one number.",
+	"ar": "ما تتذكّره الغرفة رقم واحد.",
+	"when_ar": "نستخدم what-cleft لنضع الجزء المهم في آخر الجملة: نبدأ بـ What ثم الجملة ثم be ثم الجزء المهم. والفعل be يبقى مفردًا.",
+	"examples": [
+		{
+			"en": "What the room remembers is one number.",
+			"ok": true
+		},
+		{
+			"en": "What changed the talk was the story at the start.",
+			"ok": true
+		},
+		{
+			"en": "What we need is four slides, not twenty.",
+			"ok": true
+		},
+		{
+			"en": "What the room remember is one number.",
+			"ok": false,
+			"why_ar": "بعد What تأتي جملة كاملة: the room remembers"
+		},
+		{
+			"en": "What the room remembers are one number.",
+			"ok": false,
+			"why_ar": "be يبقى مفردًا بعد What بهذا المعنى"
+		}
+	]
+}];
+var B2U10_UNIT = {
+	"id": "B2U10",
+	"level": "B2",
+	"title_ar": "إدارة فعالية من البداية للنهاية",
+	"title_en": "Hosting a live event",
+	"goal_ar": "تدير فعالية من أول ترتيب إلى آخر كرسي: ما هو مقرّر أن يحدث ومتى، ومن يدخل وأين يجلس، وكيف تنتهي.",
+	"vocab_ids": [
+		"B2U10-1",
+		"B2U10-2",
+		"B2U10-3",
+		"B2U10-4",
+		"B2U10-5",
+		"B2U10-6",
+		"B2U10-7",
+		"B2U10-8",
+		"B2U10-9",
+		"B2U10-10",
+		"B2U10-11",
+		"B2U10-12",
+		"B2U10-13",
+		"B2U10-14",
+		"B2U10-15",
+		"B2U10-16",
+		"B2U10-17",
+		"B2U10-18",
+		"B2U10-19",
+		"B2U10-20",
+		"B2U10-21",
+		"B2U10-22",
+		"B2U10-23",
+		"B2U10-24",
+		"B2U10-25",
+		"B2U10-26",
+		"B2U10-27",
+		"B2U10-28",
+		"B2U10-29",
+		"B2U10-30",
+		"B2U10-31",
+		"B2U10-32",
+		"B2U10-33",
+		"B2U10-34",
+		"B2U10-35"
+	],
+	"sections": [
+		{
+			"id": "B2U10S1",
+			"title_ar": "نخطّط للفعالية",
+			"vocab_ids": [
+				"B2U10-1",
+				"B2U10-2",
+				"B2U10-3",
+				"B2U10-4",
+				"B2U10-5",
+				"B2U10-6",
+				"B2U10-7"
+			]
+		},
+		{
+			"id": "B2U10S2",
+			"title_ar": "نجهّز القاعة",
+			"vocab_ids": [
+				"B2U10-8",
+				"B2U10-9",
+				"B2U10-10",
+				"B2U10-11",
+				"B2U10-12",
+				"B2U10-13",
+				"B2U10-14"
+			]
+		},
+		{
+			"id": "B2U10S3",
+			"title_ar": "نستقبل الناس",
+			"vocab_ids": [
+				"B2U10-15",
+				"B2U10-16",
+				"B2U10-17",
+				"B2U10-18",
+				"B2U10-19",
+				"B2U10-20",
+				"B2U10-21"
+			]
+		},
+		{
+			"id": "B2U10S4",
+			"title_ar": "نضبط الأمن والوقت",
+			"vocab_ids": [
+				"B2U10-22",
+				"B2U10-23",
+				"B2U10-24",
+				"B2U10-25",
+				"B2U10-26",
+				"B2U10-27",
+				"B2U10-28"
+			]
+		},
+		{
+			"id": "B2U10S5",
+			"title_ar": "نبدأ وننهي",
+			"vocab_ids": [
+				"B2U10-29",
+				"B2U10-30",
+				"B2U10-31",
+				"B2U10-32",
+				"B2U10-33",
+				"B2U10-34",
+				"B2U10-35"
+			]
+		}
+	]
+};
+// src/data/b2u10grammar.ts
+var B2U10_GRAMMAR = [{
+	"id": "B2G10",
+	"unit": "B2U10",
+	"level": "B2",
+	"order": 107,
+	"guide_before_practice": true,
+	"title_ar": "what-cleft",
+	"title_en": "the what-cleft",
+	"rule_ar": "نستخدم what-cleft لتسليط الضوء على جزء من الجملة: نبدأ بـ What ثم جملة كاملة ثم فعل be ثم الجزء المهم، ويكون be مفردًا لأن What تعني «الشيء الذي».",
+	"forms": [
+		{
+			"label": "الفكرة",
+			"example": "What the room remembers is one number."
+		},
+		{
+			"label": "الماضي",
+			"example": "What changed the talk was the story at the start."
+		},
+		{
+			"label": "الحاجة",
+			"example": "What we need is four slides, not twenty."
+		}
+	],
+	"examples": [
+		"What the room remembers is one number.",
+		"What changed the talk was the story at the start.",
+		"What we need is four slides, not twenty."
+	],
+	"example": "What the room remembers is one number. / What changed the talk was the story at the start. / What we need is four slides, not twenty.",
+	"common_mistake_ar": "الخطأ|\nWhat the room remember is one number.\nالصواب|\nWhat the room remembers is one number.\n",
+	"words_used": ["B2U10-1"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence puts the emphasis on one number?",
+		"options": [
+			"What the room remembers is one number.",
+			"The room remembers one number.",
+			"What does the room remember is one number.",
+			"What the room remember is one number."
+		],
+		"answer": 0,
+		"why": "The what-clause carries the rest of the sentence and be carries the point."
+	}, {
+		"kind": "choice",
+		"q": "What changed the talk was the story at the start. What does this mean?",
+		"options": [
+			"The story at the start was the thing that changed the talk.",
+			"The talk changed the story at the start.",
+			"The start of the talk changed nothing.",
+			"Nothing changed the talk after the start."
+		],
+		"answer": 0,
+		"why": "The what-clause names the thing that did the changing."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u10dialogues.ts
+var B2U10_DIALOGUES = [
+	{
+		"id": "D123",
+		"title_ar": "الشرائح",
+		"title_en": "The slides",
+		"scene_ar": "ليلة العرض. عشرون شريحة على الشاشة وعشر دقائق على الساعة وزميل فعل هذا من قبل.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The deck has twenty slides and the talk is ten minutes.",
+				"ar": "في مجموعة الشرائح عشرون شريحة والحديث عشر دقائق."
+			},
+			{
+				"who": "B",
+				"en": "Then put together four and keep the rest as answers.",
+				"ar": "إذن اجمع أربعًا واحفظ الباقي للأجوبة."
+			},
+			{
+				"who": "A",
+				"en": "Four? What goes on the fourth?",
+				"ar": "أربع؟ وما الذي يكون في الرابعة؟"
+			},
+			{
+				"who": "B",
+				"en": "What the room remembers is one number, so the fourth is that number alone.",
+				"ar": "ما تتذكّره الغرفة رقم واحد، فالرابعة لذلك الرقم وحده."
+			},
+			{
+				"who": "A",
+				"en": "And the graph with three years of it?",
+				"ar": "والرسم البياني الذي فيه ثلاث سنوات؟"
+			},
+			{
+				"who": "B",
+				"en": "Simplify it to the two years that matter.",
+				"ar": "بسّطه إلى السنتين المهمتين."
+			},
+			{
+				"who": "A",
+				"en": "The introduction is still five minutes long.",
+				"ar": "المقدّمة ما زالت خمس دقائق."
+			},
+			{
+				"who": "B",
+				"en": "Cut it to ninety seconds: the question, then the story.",
+				"ar": "اقتطعها إلى تسعين ثانية: السؤال، ثم القصة."
+			},
+			{
+				"who": "A",
+				"en": "The narrative opening is the story of the client who stopped reading the leaflet.",
+				"ar": "الافتتاح السردي هو قصة العميل الذي توقّف عن قراءة المنشور."
+			},
+			{
+				"who": "B",
+				"en": "Good. Lay out the slides so the eye moves left to right.",
+				"ar": "جيد. رتّب الشرائح حتى تتحرّك العين من اليسار إلى اليمين."
+			},
+			{
+				"who": "A",
+				"en": "And the bullets? Four on each slide is too many.",
+				"ar": "والنقاط؟ أربع في كل شريحة كثيرة."
+			},
+			{
+				"who": "B",
+				"en": "Two bullets, and no full sentences.",
+				"ar": "نقطتان، وبلا جمل كاملة."
+			},
+			{
+				"who": "A",
+				"en": "The diagram of the process takes a whole slide.",
+				"ar": "الرسم التوضيحي للعملية يأخذ شريحة كاملة."
+			},
+			{
+				"who": "B",
+				"en": "Keep it. A visual beats four lines of text every time.",
+				"ar": "أبقِه. العنصر البصري أفضل من أربعة أسطر نص كل مرة."
+			},
+			{
+				"who": "A",
+				"en": "The statistics come from the ministry, so I cannot cut those.",
+				"ar": "الإحصاءات من الوزارة، فلا أستطيع حذفها."
+			},
+			{
+				"who": "B",
+				"en": "Keep one figure and say where it came from.",
+				"ar": "أبقِ رقمًا واحدًا وقل من أين جاء."
+			},
+			{
+				"who": "A",
+				"en": "The highlight of the report is the drop in March.",
+				"ar": "أبرز نقطة في التقرير هي الهبوط في مارس."
+			},
+			{
+				"who": "B",
+				"en": "Then that is the fourth slide, and the drop is the number.",
+				"ar": "إذن تلك هي الشريحة الرابعة، والهبوط هو الرقم."
+			},
+			{
+				"who": "A",
+				"en": "I will set out the plan in the first minute so nobody wonders where we are going.",
+				"ar": "سأعرض الخطة في الدقيقة الأولى حتى لا يتساءل أحد إلى أين نمضي."
+			},
+			{
+				"who": "B",
+				"en": "Do that, and the room will follow you for the other nine.",
+				"ar": "افعلي ذلك، وستتبعك الغرفة في الدقائق التسع الأخرى."
+			}
+		]
+	},
+	{
+		"id": "D124",
+		"title_ar": "الإلقاء",
+		"title_en": "The delivery",
+		"scene_ar": "عشر دقائق بعد العرض. القاعة فارغة والشرائح ما زالت معروضة ويداها توقّفتا عن الارتجاف.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "Your delivery was calm, and the room believed you.",
+				"ar": "كان إلقاؤك هادئًا، والغرفة صدّقتك."
+			},
+			{
+				"who": "A",
+				"en": "My hands were shaking for the first minute.",
+				"ar": "كانت يداي ترتجفان في الدقيقة الأولى."
+			},
+			{
+				"who": "B",
+				"en": "Nervousness shows in the hands before the voice, and nobody looks at hands.",
+				"ar": "التوتّر يظهر في اليدين قبل الصوت، ولا أحد ينظر إلى اليدين."
+			},
+			{
+				"who": "A",
+				"en": "The pace was too fast at the numbers.",
+				"ar": "كانت الوتيرة سريعة جدًا عند الأرقام."
+			},
+			{
+				"who": "B",
+				"en": "It was. Slow the pace at the figures, not at the jokes.",
+				"ar": "كانت كذلك. أبطئي الوتيرة عند الأرقام، لا عند الطُّرفة."
+			},
+			{
+				"who": "A",
+				"en": "I did not pause once.",
+				"ar": "لم أتوقّف ولا مرة."
+			},
+			{
+				"who": "B",
+				"en": "A pause after the question is worth more than an answer. Try one next time.",
+				"ar": "الوقفة بعد السؤال أثمن من الجواب. جرّبي واحدة في المرة القادمة."
+			},
+			{
+				"who": "A",
+				"en": "The gesture at the chart worked, though.",
+				"ar": "لكن الإيماءة عند الرسم البياني نجحت."
+			},
+			{
+				"who": "B",
+				"en": "One gesture is enough. Two looks like a performance.",
+				"ar": "إيماءة واحدة تكفي. اثنتان تبدوان تمثيلًا."
+			},
+			{
+				"who": "A",
+				"en": "Confidence came after the third minute, not before.",
+				"ar": "جاءت الثقة بعد الدقيقة الثالثة، لا قبلها."
+			},
+			{
+				"who": "B",
+				"en": "That is how it works. Confidence comes from having said it twice before.",
+				"ar": "هكذا تسير الأمور. الثقة تأتي من أن تكون قد قلته مرتين قبل ذلك."
+			},
+			{
+				"who": "A",
+				"en": "The anxiety before the first slide was worse than the talk.",
+				"ar": "كان القلق قبل الشريحة الأولى أسوأ من الحديث."
+			},
+			{
+				"who": "B",
+				"en": "The anxiety is normal and short. Name it and it shrinks.",
+				"ar": "القلق طبيعي وقصير. سمّه فيصغر."
+			},
+			{
+				"who": "A",
+				"en": "I used the metaphor of a road for the whole thing.",
+				"ar": "استخدمت استعارة الطريق للحديث كله."
+			},
+			{
+				"who": "B",
+				"en": "Did it hold?",
+				"ar": "هل صمدت؟"
+			},
+			{
+				"who": "A",
+				"en": "It held until the fourth slide, then I lost it.",
+				"ar": "صمدت حتى الشريحة الرابعة، ثم فقدتها."
+			},
+			{
+				"who": "B",
+				"en": "Then use it twice, not four times, and drop it before it wears out.",
+				"ar": "إذن استخدميها مرتين، لا أربعًا، واتركيها قبل أن تبلى."
+			},
+			{
+				"who": "A",
+				"en": "And the humour at the start?",
+				"ar": "والحسّ الفكاهي في البداية؟"
+			},
+			{
+				"who": "B",
+				"en": "A little humour buys two minutes of goodwill. You spent it well.",
+				"ar": "قليل من الحسّ الفكاهي يشتري دقيقتين من حسن النية. أنفقتِه جيدًا."
+			},
+			{
+				"who": "A",
+				"en": "The timing was three minutes over.",
+				"ar": "التوقيت تجاوز ثلاث دقائق."
+			},
+			{
+				"who": "B",
+				"en": "Then run through it once with the clock and cut the third bullet, not the story.",
+				"ar": "إذن مرّي عليه مرة واحدة بالساعة واحذفي النقطة الثالثة، لا القصة."
+			}
+		]
+	},
+	{
+		"id": "D125",
+		"title_ar": "الملاحظات",
+		"title_en": "The feedback",
+		"scene_ar": "مكتب المنظّم بعد يومين، وثلاثون استبيانًا على الطاولة وملخّص يُكتب.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "C",
+				"en": "We sent the questionnaire to forty people and thirty answered.",
+				"ar": "أرسلنا الاستبيان إلى أربعين شخصًا وأجاب ثلاثون."
+			},
+			{
+				"who": "A",
+				"en": "What was the main finding?",
+				"ar": "وما النتيجة البحثية الرئيسة؟"
+			},
+			{
+				"who": "C",
+				"en": "That people stopped reading the leaflet after the second line.",
+				"ar": "أن الناس توقّفوا عن قراءة المنشور بعد السطر الثاني."
+			},
+			{
+				"who": "A",
+				"en": "That is the finding I built the talk on.",
+				"ar": "على تلك النتيجة البحثية بنيت الحديث."
+			},
+			{
+				"who": "C",
+				"en": "It showed. The engagement was higher in the second half.",
+				"ar": "ظهر ذلك. كان الانخراط أعلى في النصف الثاني."
+			},
+			{
+				"who": "A",
+				"en": "Because the story came late. I should move it earlier.",
+				"ar": "لأن القصة جاءت متأخرة. عليّ أن أنقلها إلى وقت أبكر."
+			},
+			{
+				"who": "C",
+				"en": "Move it earlier and the first half earns its own attention.",
+				"ar": "انقليها إلى وقت أبكر فيكسب النصف الأول انتباهه."
+			},
+			{
+				"who": "A",
+				"en": "Did the slides convince anyone?",
+				"ar": "هل أقنعت الشرائح أحدًا؟"
+			},
+			{
+				"who": "C",
+				"en": "The numbers informed; the story convinced. That is what people wrote.",
+				"ar": "الأرقام تُعلم؛ والقصة تُقنع. هذا ما كتبه الناس."
+			},
+			{
+				"who": "A",
+				"en": "Somebody said the diagram was too small.",
+				"ar": "قال أحدهم إن الرسم التوضيحي صغير جدًا."
+			},
+			{
+				"who": "C",
+				"en": "Two people said that. Make it one idea per diagram.",
+				"ar": "قال اثنان ذلك. اجعلي لكل رسم توضيحي فكرة واحدة."
+			},
+			{
+				"who": "A",
+				"en": "I will lay it out again with fewer labels.",
+				"ar": "سأرتّبه مرة أخرى بعناوين أقل."
+			},
+			{
+				"who": "C",
+				"en": "One more: the signposts were good. \"Second point\" saved a slide.",
+				"ar": "وملاحظة أخرى: الإشارات اللفظية كانت جيدة. «النقطة الثانية» وفّرت شريحة."
+			},
+			{
+				"who": "A",
+				"en": "I will keep them and add a third.",
+				"ar": "سأبقيها وأضيف ثالثة."
+			},
+			{
+				"who": "C",
+				"en": "And the emphasis at the end, on the one number, worked.",
+				"ar": "والتشديد في النهاية على الرقم الواحد نجح."
+			},
+			{
+				"who": "A",
+				"en": "That was the only thing I rehearsed properly.",
+				"ar": "كان ذلك الشيء الوحيد الذي تمرّنت عليه جيدًا."
+			},
+			{
+				"who": "C",
+				"en": "Then rehearse the opening the same way. The rest follows.",
+				"ar": "إذن تمرّني على الافتتاح بالطريقة نفسها. والباقي يتبع."
+			},
+			{
+				"who": "A",
+				"en": "I want to run through it once more before the next one.",
+				"ar": "أريد أن أمرّ عليه مرة أخرى قبل المرة القادمة."
+			},
+			{
+				"who": "C",
+				"en": "Book the room for an hour and use the projector, not the wall.",
+				"ar": "احجزي الغرفة لساعة واستخدمي جهاز العرض، لا الحائط."
+			},
+			{
+				"who": "A",
+				"en": "And the feedback from this one goes to the team?",
+				"ar": "وهل تذهب الملاحظات من هذه المرة إلى الفريق؟"
+			},
+			{
+				"who": "C",
+				"en": "I will summarise it in four lines and send it out tonight.",
+				"ar": "سألخّصها في أربعة أسطر وأرسلها الليلة."
+			},
+			{
+				"who": "A",
+				"en": "Then the next talk starts from a better place than this one did.",
+				"ar": "إذن يبدأ الحديث القادم من مكان أفضل مما بدأ منه هذا."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u10.ts
+var B2U10_AR = {
+	"B2U10-1": "مقدّمة",
+	"B2U10-2": "سردي",
+	"B2U10-3": "مترابط",
+	"B2U10-4": "تشديد",
+	"B2U10-5": "يبسّط",
+	"B2U10-6": "يلخّص",
+	"B2U10-7": "يختم",
+	"B2U10-8": "نقطة في قائمة",
+	"B2U10-9": "مجموعة الشرائح",
+	"B2U10-10": "رسم توضيحي",
+	"B2U10-11": "رسم بياني",
+	"B2U10-12": "إحصاءات",
+	"B2U10-13": "أبرز نقطة",
+	"B2U10-14": "بصري",
+	"B2U10-15": "أداء في الإلقاء",
+	"B2U10-16": "وتيرة الكلام",
+	"B2U10-17": "وقفة",
+	"B2U10-18": "إيماءة",
+	"B2U10-19": "ثقة",
+	"B2U10-20": "توتّر",
+	"B2U10-21": "قلق",
+	"B2U10-22": "توقيت",
+	"B2U10-23": "إشارة لفظية للانتقال",
+	"B2U10-24": "استبيان",
+	"B2U10-25": "نتيجة بحثية",
+	"B2U10-26": "استعارة",
+	"B2U10-27": "مقارنة توضيحية",
+	"B2U10-28": "حسّ فكاهي",
+	"B2U10-29": "يوضّح بمثال",
+	"B2U10-30": "يجذب الانتباه",
+	"B2U10-31": "انخراط",
+	"B2U10-32": "يقنع",
+	"B2U10-33": "يمرّ على شيء كاملًا للتمرين",
+	"B2U10-34": "يجمع شيئًا من أجزاء",
+	"B2U10-35": "يرتّب أشياء بترتيب مخطط"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -46996,7 +48000,8 @@ var UNITS = [
 	B2U6,
 	B2U7,
 	B2U8,
-	B2U9
+	B2U9,
+	B2U10
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -47021,7 +48026,8 @@ var AR_FILES = {
 	B2U6: B2U6_AR,
 	B2U7: B2U7_AR,
 	B2U8: B2U8_AR,
-	B2U9: B2U9_AR
+	B2U9: B2U9_AR,
+	B2U10: B2U10_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -47057,7 +48063,8 @@ var D = {
 		B2U6_UNIT,
 		B2U7_UNIT,
 		B2U8_UNIT,
-		B2U9_UNIT
+		B2U9_UNIT,
+		B2U10_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -47086,7 +48093,8 @@ var D = {
 		...B2U6_GRAMMAR,
 		...B2U7_GRAMMAR,
 		...B2U8_GRAMMAR,
-		...B2U9_GRAMMAR
+		...B2U9_GRAMMAR,
+		...B2U10_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -47115,7 +48123,8 @@ var D = {
 		...B2U6_DIALOGUES,
 		...B2U7_DIALOGUES,
 		...B2U8_DIALOGUES,
-		...B2U9_DIALOGUES
+		...B2U9_DIALOGUES,
+		...B2U10_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -47144,7 +48153,8 @@ var D = {
 		...B2U6_PATTERNS,
 		...B2U7_PATTERNS,
 		...B2U8_PATTERNS,
-		...B2U9_PATTERNS
+		...B2U9_PATTERNS,
+		...B2U10_PATTERNS
 	]
 };
 // src/ar.ts
@@ -47328,6 +48338,39 @@ function avoidGlosses(w) {
 }
 // src/listening.ts
 var LISTEN_QUESTIONS = {
+	D123: [{
+		q: "In Listening 1, what does Youssef say the fourth slide should be?",
+		options: [
+			"The graph with three years on it.",
+			"One number alone.",
+			"The diagram of the process.",
+			"The list of bullets."
+		],
+		answer: 1,
+		why: "\"What the room remembers is one number, so the fourth is that number alone.\""
+	}],
+	D124: [{
+		q: "In Listening 2, what does Youssef say about the metaphor?",
+		options: [
+			"Use it twice, not four times.",
+			"Drop it completely.",
+			"Use it on every slide.",
+			"Replace it with a diagram."
+		],
+		answer: 0,
+		why: "\"Then use it twice, not four times, and drop it before it wears out.\""
+	}],
+	D125: [{
+		q: "In Listening 3, what did the questionnaires say convinced people?",
+		options: [
+			"The numbers.",
+			"The story.",
+			"The diagram.",
+			"The signposts."
+		],
+		answer: 1,
+		why: "\"The numbers informed; the story convinced.\""
+	}],
 	D120: [{
 		q: "In Listening 1, where are the codes to be kept?",
 		options: [
@@ -52158,6 +53201,19 @@ var LISTEN_ROLES = {
 		a: "يوسف",
 		b: "رنا"
 	},
+	D123: {
+		a: "سلمى",
+		b: "يوسف"
+	},
+	D124: {
+		a: "سلمى",
+		b: "يوسف"
+	},
+	D125: {
+		a: "سلمى",
+		b: "يوسف",
+		c: "المنظّم"
+	},
 	D120: {
 		a: "نبيل",
 		b: "رانيا"
@@ -52276,6 +53332,9 @@ var DLG_AUDIO = {
 	D102: "/assets/D102-BFRMWjdj.mp3",
 	D103: "/assets/D103-DPFeRM8s.mp3",
 	D104: "/assets/D104-B2SVa19H.mp3",
+	D123: "/assets/D123-C0OpkjSH.mp3",
+	D124: "/assets/D124-CKgzDM4i.mp3",
+	D125: "/assets/D125-BF7l3EUB.mp3",
 	D120: "/assets/D120-Dq5jU8iq.mp3",
 	D121: "/assets/D121-DwsrTsjx.mp3",
 	D122: "/assets/D122-DSSAYEGN.mp3",
@@ -54128,6 +55187,181 @@ var B2U9_EXAM = [
 		"audioId": "D122"
 	}
 ];
+// src/data/b2u10exam.ts
+var B2U10_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ has twenty slides and the talk is ten minutes.",
+		"options": [
+			"deck",
+			"diagram",
+			"bullet",
+			"finding"
+		],
+		"answer": 0,
+		"why": "The deck is the set of slides for a talk."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ each section in one line.",
+		"options": [
+			"Summarise",
+			"Illustrate",
+			"Conclude",
+			"Engage"
+		],
+		"answer": 0,
+		"why": "Summarise means state the main points briefly."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "A ___ such as \"second point\" tells the room where you are.",
+		"options": [
+			"signpost",
+			"metaphor",
+			"gesture",
+			"highlight"
+		],
+		"answer": 0,
+		"why": "A signpost is a spoken phrase that tells the listener where you are."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The main ___ is that people stopped reading the leaflet.",
+		"options": [
+			"finding",
+			"statistics",
+			"timing",
+			"pace"
+		],
+		"answer": 0,
+		"why": "A finding is a result discovered by research."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Her ___ is calm, and the room believes her.",
+		"options": [
+			"delivery",
+			"anxiety",
+			"confidence",
+			"humour"
+		],
+		"answer": 0,
+		"why": "Delivery is the way someone speaks in front of people."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ the chart to the two years that matter.",
+		"options": [
+			"Simplify",
+			"Convince",
+			"Illustrate",
+			"Engage"
+		],
+		"answer": 0,
+		"why": "Simplify means make something easier to understand."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence puts the emphasis on one number?",
+		"options": [
+			"What the room remembers is one number.",
+			"The room remembers one number.",
+			"What does the room remember is one number.",
+			"What the room remember is one number."
+		],
+		"answer": 0,
+		"why": "The what-clause carries the rest of the sentence and be carries the point."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“What changed the talk was the story at the start.” What does this mean?",
+		"options": [
+			"The story at the start was the thing that changed the talk.",
+			"The talk changed the story at the start.",
+			"The start of the talk changed nothing.",
+			"Nothing changed the talk after the start."
+		],
+		"answer": 0,
+		"why": "The what-clause names the thing that did the changing."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "You want the plan explained in detail before the slides. What do you say?",
+		"options": [
+			"Set out the plan before you show the slides.",
+			"Set out with the plan before you show the slides.",
+			"Set the plan out of the slides.",
+			"Set out to the plan before the slides."
+		],
+		"answer": 0,
+		"why": "Set out takes its object directly, with no with."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **set out** correctly?",
+		"options": [
+			"The report sets out what changed and why.",
+			"The report sets out with what changed and why.",
+			"The report sets what changed out.",
+			"The report sets out of what changed."
+		],
+		"answer": 0,
+		"why": "Set out is not separable and takes no out of."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what does Youssef say the fourth slide should be?",
+		"options": [
+			"The graph with three years on it.",
+			"One number alone.",
+			"The diagram of the process.",
+			"The list of bullets."
+		],
+		"answer": 1,
+		"why": "\"What the room remembers is one number, so the fourth is that number alone.\"",
+		"audioId": "D123"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does Youssef say about the metaphor?",
+		"options": [
+			"Use it twice, not four times.",
+			"Drop it completely.",
+			"Use it on every slide.",
+			"Replace it with a diagram."
+		],
+		"answer": 0,
+		"why": "\"Then use it twice, not four times, and drop it before it wears out.\"",
+		"audioId": "D124"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what did the questionnaires say convinced people?",
+		"options": [
+			"The numbers.",
+			"The story.",
+			"The diagram.",
+			"The signposts."
+		],
+		"answer": 1,
+		"why": "\"The numbers informed; the story convinced.\"",
+		"audioId": "D125"
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -54164,7 +55398,8 @@ var UNIT_DIALOGUE = {
 	B2U6: "D111",
 	B2U7: "D114",
 	B2U8: "D117",
-	B2U9: "D120"
+	B2U9: "D120",
+	B2U10: "D123"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -54358,6 +55593,11 @@ var UNIT_TEXTS = {
 		"D120",
 		"D121",
 		"D122"
+	],
+	B2U10: [
+		"D123",
+		"D124",
+		"D125"
 	]
 };
 // src/UnitExam.tsx
@@ -54397,6 +55637,15 @@ function pickWordItems(pool, metWords, askedIds, need) {
 	return out;
 }
 function buildItems(unitId) {
+	if (unitId === "B2U10") return B2U10_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
 	if (unitId === "B2U9") return B2U9_EXAM.map((item) => {
 		const options = shuffle(item.options);
 		return {
