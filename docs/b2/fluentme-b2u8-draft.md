@@ -83,6 +83,28 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 34. **wrap up** (phrasal verb) | **Sense:** finish something, especially by summarising | ينهي مختتمًا | I will wrap up at nine and thank the volunteers.
    - ar: سأنهي في التاسعة وأشكر المتطوّعين.
 
+### Two pattern boxes
+
+**Box 1 | come in** | يدخل الناس إلى مكان
+- Come in and take the first free seat. | ادخل وخُذ أول مقعد فارغ.
+- The guests come in through the north door. | يدخل الضيوف من الباب الشمالي.
+- They came in quietly, ten minutes after the opening. | دخلوا بهدوء بعد الافتتاح بعشر دقائق.
+- wrong: Come in the hall and take a seat. | بعد come in لا يأتي المكان مباشرة؛ نقول come into the hall.
+- wrong: Enter in the hall quietly. | enter لا تحتاج in؛ الصواب enter the hall.
+
+**Box 2 | sit down** | يجلس الناس في أماكنهم
+- Sit down anywhere except the first two rows. | اجلس في أي مكان إلا الصفين الأولين.
+- We sit down at seven, when the doors close. | نجلس في السابعة، حين تُغلق الأبواب.
+- Ask them to sit down before the speeches. | اطلب منهم الجلوس قبل الخطابات.
+- wrong: Sit down on the chair and wait. | sit down لا تحتاج on the chair؛ الفعل يكفي.
+- wrong: We sit down us at seven. | sit فعل لازم هنا، ولا يأخذ مفعولًا.
+
+### One grammar point | be due to + المصدر
+**Rule:** نستخدم be due to + المصدر للحديث عن شيء مقرّر أن يحدث في وقت معيّن، غالبًا وفق جدول أو موعد رسمي.
+- The doors are due to open at six thirty. | من المقرّر أن تُفتح الأبواب في السادسة والنصف.
+- The film is due to start at half past seven. | من المقرّر أن يبدأ الفيلم في السابعة والنصف.
+- The catering was due to arrive at five, and it did. | كان من المقرّر أن يصل تقديم الطعام في الخامسة، وقد وصل.
+
 ### Status
-All 34 cards written (31 single, 3 phrasal). Words from docs/b2/fluentme-b2u8-words.tsv. Nothing
+All 34 cards, two pattern boxes and the grammar point written. Three dialogues and the exam remain. Words from docs/b2/fluentme-b2u8-words.tsv. Nothing
 installed and nothing wired.
