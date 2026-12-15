@@ -207,6 +207,9 @@ def _numbers(text):
     # A percent sign is notation: the line says "five per cent" and the transcript
     # writes "5%". Expanded before the digits are spelled, so the two agree.
     text = re.sub(r'\s*%', ' per cent', text)
+    # The transcript may write the word "percent" where the line says "per cent".
+    # One word, two spellings: notation, so it is folded here and never excused.
+    text = re.sub(r'\bpercent\b', 'per cent', text)
     # "a hundred and twenty" and "one hundred and twenty" are the same number in
     # two spellings, and the transcript picks either. Both sides are normalised
     # to the same one, so this is a rule and not an allowance.

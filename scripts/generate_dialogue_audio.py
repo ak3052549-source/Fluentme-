@@ -148,9 +148,12 @@ def main():
                             clip, reason = row.split('\t')[:2]
                             if clip == name:
                                 ok, note = True, 'recorded exception: ' + reason
-                if ok and note and not note.startswith('recorded exception'):
-                    # Every tolerance is a row, of whatever kind: a widening that
-                    # only the console can see is a widening nobody reviews.
+                if (ok and note and not note.startswith('recorded exception')
+                        and V.allowance_reason(line['en'], entry['heard']) != 'notation'):
+                    # Every sound tolerance is a row: a widening that only the
+                    # console can see is a widening nobody reviews. A notation
+                    # difference is not a tolerance - the normaliser carries that
+                    # rule, so it must not reach the file as a row at all.
                     allowed.append((name, line['en'], entry['heard'], d.get('_unit')))
                 if not ok:
                     fails.append((name, line['en'], entry['heard']))
