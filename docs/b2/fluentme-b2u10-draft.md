@@ -105,5 +105,80 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 - What changed the talk was the story at the start. | ما غيّر الحديث هو القصة في البداية.
 - What we need is four slides, not twenty. | ما نحتاجه أربع شرائح، لا عشرون.
 
+### Listening 1 | الشرائح (20 turns)
+_The night before the talk. Twenty slides on the screen, ten minutes on the clock, and a colleague who has done this before._
+
+1. Salma: The deck has twenty slides and the talk is ten minutes. | في مجموعة الشرائح عشرون شريحة والحديث عشر دقائق.
+2. Youssef: Then put together four and keep the rest as answers. | إذن اجمع أربعًا واحفظ الباقي للأجوبة.
+3. Salma: Four? What goes on the fourth? | أربع؟ وما الذي يكون في الرابعة؟
+4. Youssef: What the room remembers is one number, so the fourth is that number alone. | ما تتذكّره الغرفة رقم واحد، فالرابعة لذلك الرقم وحده.
+5. Salma: And the graph with three years of it? | والرسم البياني الذي فيه ثلاث سنوات؟
+6. Youssef: Simplify it to the two years that matter. | بسّطه إلى السنتين المهمتين.
+7. Salma: The introduction is still five minutes long. | المقدّمة ما زالت خمس دقائق.
+8. Youssef: Cut it to ninety seconds: the question, then the story. | اقتطعها إلى تسعين ثانية: السؤال، ثم القصة.
+9. Salma: The narrative opening is the story of the client who stopped reading the leaflet. | الافتتاح السردي هو قصة العميل الذي توقّف عن قراءة المنشور.
+10. Youssef: Good. Lay out the slides so the eye moves left to right. | جيد. رتّب الشرائح حتى تتحرّك العين من اليسار إلى اليمين.
+11. Salma: And the bullets? Four on each slide is too many. | والنقاط؟ أربع في كل شريحة كثيرة.
+12. Youssef: Two, and no full sentences. | اثنتان، وبلا جمل كاملة.
+13. Salma: The diagram of the process takes a whole slide. | الرسم التوضيحي للعملية يأخذ شريحة كاملة.
+14. Youssef: Keep it. A visual beats four lines of text every time. | أبقِه. العنصر البصري أفضل من أربعة أسطر نص كل مرة.
+15. Salma: The statistics come from the ministry, so I cannot cut those. | الإحصاءات من الوزارة، فلا أستطيع حذفها.
+16. Youssef: Keep one figure and say where it came from. | أبقِ رقمًا واحدًا وقل من أين جاء.
+17. Salma: The highlight of the report is the drop in March. | أبرز نقطة في التقرير هي الهبوط في مارس.
+18. Youssef: Then that is the fourth slide, and the drop is the number. | إذن تلك هي الشريحة الرابعة، والهبوط هو الرقم.
+19. Salma: I will set out the plan in the first minute so nobody wonders where we are going. | سأعرض الخطة في الدقيقة الأولى حتى لا يتساءل أحد إلى أين نمضي.
+20. Youssef: Do that, and the room will follow you for the other nine. | افعلي ذلك، وستتبعك الغرفة في الدقائق التسع الأخرى.
+
+### Listening 2 | الإلقاء (21 turns)
+_Ten minutes after the talk. The room is empty, the slides are still up, and her hands have stopped shaking._
+
+1. Youssef: Your delivery was calm, and the room believed you. | كان إلقاؤك هادئًا، والغرفة صدّقتك.
+2. Salma: My hands were shaking for the first minute. | كانت يداي ترتجفان في الدقيقة الأولى.
+3. Youssef: Nervousness shows in the hands before the voice, and nobody looks at hands. | التوتّر يظهر في اليدين قبل الصوت، ولا أحد ينظر إلى اليدين.
+4. Salma: The pace was too fast at the numbers. | كانت الوتيرة سريعة جدًا عند الأرقام.
+5. Youssef: It was. Slow the pace at the figures, not at the jokes. | كانت كذلك. أبطئي الوتيرة عند الأرقام، لا عند الطُّرفة.
+6. Salma: I did not pause once. | لم أتوقّف ولا مرة.
+7. Youssef: A pause after the question is worth more than an answer. Try one next time. | الوقفة بعد السؤال أثمن من الجواب. جرّبي واحدة في المرة القادمة.
+8. Salma: The gesture at the chart worked, though. | لكن الإيماءة عند الرسم البياني نجحت.
+9. Youssef: One gesture is enough. Two looks like a performance. | إيماءة واحدة تكفي. اثنتان تبدوان تمثيلًا.
+10. Salma: Confidence came after the third minute, not before. | جاءت الثقة بعد الدقيقة الثالثة، لا قبلها.
+11. Youssef: That is how it works. Confidence comes from having said it twice before. | هكذا تسير الأمور. الثقة تأتي من أن تكون قد قلته مرتين قبل ذلك.
+12. Salma: The anxiety before the first slide was worse than the talk. | كان القلق قبل الشريحة الأولى أسوأ من الحديث.
+13. Youssef: The anxiety is normal and short. Name it and it shrinks. | القلق طبيعي وقصير. سمّه فيصغر.
+14. Salma: I used the metaphor of a road for the whole thing. | استخدمت استعارة الطريق للحديث كله.
+15. Youssef: Did it hold? | هل صمدت؟
+16. Salma: It held until the fourth slide, then I lost it. | صمدت حتى الشريحة الرابعة، ثم فقدتها.
+17. Youssef: Then use it twice, not four times, and drop it before it wears out. | إذن استخدميها مرتين، لا أربعًا، واتركيها قبل أن تبلى.
+18. Salma: And the humour at the start? | والحسّ الفكاهي في البداية؟
+19. Youssef: A little humour buys two minutes of goodwill. You spent it well. | قليل من الحسّ الفكاهي يشتري دقيقتين من حسن النية. أنفقتِه جيدًا.
+20. Salma: The timing was three minutes over. | التوقيت تجاوز ثلاث دقائق.
+21. Youssef: Then run through it once with the clock and cut the third bullet, not the story. | إذن مرّي عليه مرة واحدة بالساعة واحذفي النقطة الثالثة، لا القصة.
+
+### Listening 3 | الملاحظات (22 turns)
+_The organiser's office two days later, with thirty questionnaires on the desk and one summary being written._
+
+1. Organiser: We sent the questionnaire to forty people and thirty answered. | أرسلنا الاستبيان إلى أربعين شخصًا وأجاب ثلاثون.
+2. Salma: What was the main finding? | وما النتيجة البحثية الرئيسة؟
+3. Organiser: That people stopped reading the leaflet after the second line. | أن الناس توقّفوا عن قراءة المنشور بعد السطر الثاني.
+4. Salma: That is the finding I built the talk on. | على تلك النتيجة البحثية بنيت الحديث.
+5. Organiser: It showed. The engagement was higher in the second half. | ظهر ذلك. كان الانخراط أعلى في النصف الثاني.
+6. Salma: Because the story came late. I should move it earlier. | لأن القصة جاءت متأخرة. عليّ أن أنقلها إلى وقت أبكر.
+7. Organiser: Move it earlier and the first half earns its own attention. | انقليها إلى وقت أبكر فيكسب النصف الأول انتباهه.
+8. Salma: Did the slides convince anyone? | هل أقنعت الشرائح أحدًا؟
+9. Organiser: The numbers informed; the story convinced. That is what people wrote. | الأرقام تُعلم؛ والقصة تُقنع. هذا ما كتبه الناس.
+10. Salma: Somebody said the diagram was too small. | قال أحدهم إن الرسم التوضيحي صغير جدًا.
+11. Organiser: Two people said that. Make it one idea per diagram. | قال اثنان ذلك. اجعلي لكل رسم توضيحي فكرة واحدة.
+12. Salma: I will lay it out again with fewer labels. | سأرتّبه مرة أخرى بعناوين أقل.
+13. Organiser: One more: the signposts were good. "Second point" saved a slide. | وملاحظة أخرى: الإشارات اللفظية كانت جيدة. «النقطة الثانية» وفّرت شريحة.
+14. Salma: I will keep them and add a third. | سأبقيها وأضيف ثالثة.
+15. Organiser: And the emphasis at the end, on the one number, worked. | والتشديد في النهاية على الرقم الواحد نجح.
+16. Salma: That was the only thing I rehearsed properly. | كان ذلك الشيء الوحيد الذي تمرّنت عليه جيدًا.
+17. Organiser: Then rehearse the opening the same way. The rest follows. | إذن تمرّني على الافتتاح بالطريقة نفسها. والباقي يتبع.
+18. Salma: I want to run through it once more before the next one. | أريد أن أمرّ عليه مرة أخرى قبل المرة القادمة.
+19. Organiser: Book the room for an hour and use the projector, not the wall. | احجزي الغرفة لساعة واستخدمي جهاز العرض، لا الحائط.
+20. Salma: And the feedback from this one goes to the team? | وهل تذهب الملاحظات من هذه المرة إلى الفريق؟
+21. Organiser: I will summarise it in four lines and send it out tonight. | سألخّصها في أربعة أسطر وأرسلها الليلة.
+22. Salma: Then the next talk starts from a better place than this one did. | إذن يبدأ الحديث القادم من مكان أفضل مما بدأ منه هذا.
+
 ### Status
-All 35 cards, two pattern boxes and the grammar point written. Dialogues and the exam remain.
+All 35 cards, two pattern boxes and the grammar point written. Three dialogues written. The exam remains.
