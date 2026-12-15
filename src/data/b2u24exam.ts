@@ -1,0 +1,176 @@
+// The 13-item unit exam for B2U24: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// Every vocabulary item asks the sense its own card teaches.
+export const B2U24_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "A wheelchair needs ninety centimetres, and the ___ has eighty.",
+        "options": [
+            "doorway",
+            "aisle",
+            "slope",
+            "stage"
+        ],
+        "answer": 0,
+        "why": "The doorway is the frame you pass through, and how wide it is."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ is at the side door, and the side door is locked after eight.",
+        "options": [
+            "ramp",
+            "stair",
+            "crowd",
+            "width"
+        ],
+        "answer": 0,
+        "why": "A ramp is the slope that replaces a step."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ is written on the plan and the plan is not the door.",
+        "options": [
+            "width",
+            "slope",
+            "audience",
+            "support"
+        ],
+        "answer": 0,
+        "why": "The width is how wide it is, measured."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The answer was ___: they said the ramp exists and did not say it is locked.",
+        "options": [
+            "unhelpful",
+            "supportive",
+            "helpful",
+            "helpless"
+        ],
+        "answer": 0,
+        "why": "Unhelpful means it gives no help, and the answer here gives none."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The echo ___ hearing for everyone in the back six rows.",
+        "options": [
+            "impairs",
+            "assists",
+            "widens",
+            "backs up"
+        ],
+        "answer": 0,
+        "why": "To impair is to weaken a sense or a function."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "___ are for the language and captions are for the sound.",
+        "options": [
+            "Subtitles",
+            "Stairs",
+            "Companions",
+            "Aisles"
+        ],
+        "answer": 0,
+        "why": "Subtitles are for the language and captions are for the sound."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The photographs ___ every sentence in the letter.",
+        "options": [
+            "back up",
+            "step in",
+            "go in",
+            "widen"
+        ],
+        "answer": 0,
+        "why": "To back up is to support a claim or a person."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence uses a non-defining relative clause correctly?",
+        "options": [
+            "The side door, which is locked after eight, is the only entrance for a chair.",
+            "The side door which is locked after eight is the only entrance for a chair.",
+            "The side door, that is locked after eight, is the only entrance for a chair.",
+            "The side door, which is locked after eight is the only entrance for a chair."
+        ],
+        "answer": 0,
+        "why": "Two commas and no that: the clause is extra information."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "“The manager, who had not measured the doorway, promised a ramp.” What does the clause tell us?",
+        "options": [
+            "Extra information about a manager already identified.",
+            "Which of several managers promised the ramp.",
+            "That the manager measured the doorway.",
+            "That the ramp was promised by somebody else."
+        ],
+        "answer": 0,
+        "why": "A non-defining clause adds information; it does not identify."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **go in** correctly?",
+        "options": [
+            "The chair goes in through the side door.",
+            "The chair goes in the side door the side door is locked.",
+            "They went in the hall the chairs.",
+            "The chair goes in to the side door through."
+        ],
+        "answer": 0,
+        "why": "Go in takes through for the way in, and no double object."
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, what does Nadia ask for this week and this year?",
+        "options": [
+            "The door open this week and the builder this year.",
+            "The ramp this week and the door this year.",
+            "A new plan this week and a builder this year.",
+            "A sign this week and a ramp this year."
+        ],
+        "answer": 0,
+        "why": "\"Then the door open this week and the builder this year.\"",
+        "listenIndex": 1
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, why does the aisle have to be cleared?",
+        "options": [
+            "Two chairs for the sponsors are standing in it.",
+            "The aisle is too narrow for the seats.",
+            "The performers need it for the stage.",
+            "The audience walks through it at the interval."
+        ],
+        "answer": 0,
+        "why": "\"the aisle cleared of the two chairs\" and \"The sponsors can sit in row two.\"",
+        "listenIndex": 2
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, what does Nadia ask to be written on the new sign?",
+        "options": [
+            "The door that is open, the desk that is here, and the person who will walk with you.",
+            "The opening hours and the ticket price.",
+            "The regulation on ramp slopes.",
+            "The name of the manager."
+        ],
+        "answer": 0,
+        "why": "\"the door that is open, the desk that is here, and the person who will walk with you.\"",
+        "listenIndex": 3
+    }
+];

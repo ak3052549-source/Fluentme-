@@ -1567,6 +1567,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why does Hana hesitate about the post?", options: ["It takes her off the floor and into meetings.", "The salary is lower.", "It is part-time.", "It is in another building."], answer: 0, why: "\"I would be sitting in meetings instead of on the floor.\"" },
         { q: "What does the manager call her request?", options: ["A fair request.", "An impossible one.", "A delay.", "A condition of the rota."], answer: 0, why: "\"That is a fair request.\"" },
     ],
+    D165: [
+        { q: "In Listening 1, what does Nadia ask for this week and this year?", options: ["The door open this week and the builder this year.", "The ramp this week and the door this year.", "A new plan this week and a builder this year.", "A sign this week and a ramp this year."], answer: 0, why: "\"Then the door open this week and the builder this year.\"" },
+        { q: "Why does Nadia tell the manager to look at the door rather than the plan?", options: ["The plan says ninety and the door measures eighty.", "The plan is out of date.", "The door has been replaced.", "The plan belongs to another building."], answer: 0, why: "\"The plan is not the door.\"" },
+        { q: "What does Nadia say the one-in-eight slope is like?", options: ["A wall for one person pushing.", "A ramp for two people.", "A regulation slope.", "A stair with a handrail."], answer: 0, why: "\"That is a wall for one person pushing.\"" },
+    ],
+    D166: [
+        { q: "In Listening 2, why does the aisle have to be cleared?", options: ["Two chairs for the sponsors are standing in it.", "The aisle is too narrow for the seats.", "The performers need it for the stage.", "The audience walks through it at the interval."], answer: 0, why: "\"the aisle cleared of the two chairs\" and \"The sponsors can sit in row two.\"" },
+        { q: "What does Nadia say about the performers?", options: ["Two of them use a chair.", "They need a higher stage.", "They cannot hear the echo.", "They asked for more lighting."], answer: 0, why: "\"Two of the performers use a chair.\"" },
+        { q: "What does the echo do?", options: ["It impairs hearing for the back six rows.", "It makes the stage too loud.", "It stops the captions working.", "It empties the balcony."], answer: 0, why: "\"The echo impairs hearing for the back six rows.\"" },
+    ],
+    D167: [
+        { q: "In Listening 3, what does Nadia ask to be written on the new sign?", options: ["The door that is open, the desk that is here, and the person who will walk with you.", "The opening hours and the ticket price.", "The regulation on ramp slopes.", "The name of the manager."], answer: 0, why: "\"the door that is open, the desk that is here, and the person who will walk with you.\"" },
+        { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
+        { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
+    ],
 };
 
 // a and b are optional because a dialogue may be cast on another pair of the
@@ -1714,6 +1729,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D162: { a: 'هنا', b: 'المشرف' },
     D163: { a: 'هنا', b: 'المتعلّمة' },
     D164: { a: 'هنا', b: 'المدير' },
+    D165: { a: 'نادية', b: 'المدير' },
+    D166: { a: 'نادية', b: 'المدير' },
+    D167: { a: 'نادية', b: 'الموظّف' },
     D123: { a: 'سلمى', b: 'يوسف' },
     D124: { a: 'سلمى', b: 'يوسف' },
     D125: { a: 'سلمى', b: 'يوسف', c: 'المنظّم' },
