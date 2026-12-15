@@ -47,3 +47,22 @@ exactly where the part of speech decides which word this is. Proven red by
 card.
 
 A clip can pass the first and be wrong for the second. That is why both run.
+
+**What the comparison reads as spelling.** A card keeps the spelling English
+writes, and a comparison normalises for its own purposes; the card never moves to
+suit a tool. A hyphen in a transcript is punctuation: on a two-word card (`sign
+in`) it is read as a word boundary, and on a one-word hyphenated card
+(`semi-final`) it is dropped, which is what the dictionary lookup already does.
+Before that rule, `sign in` was compared as one word and failed on spelling
+rather than sound, which is a fault in the check and not in the card. Any future
+comparison follows the same rule: normalise the tool, never the content.
+
+**How a cut-short recording run finishes.** `scripts/generate_unit_audio.py
+--resume` keeps a clip only when its recorded inputs still hash to the same key
+(card text, phonemes, voice, speed and slot), and re-records everything else,
+including any row written before the resume record, which carries no key and
+cannot be tied to its inputs. A run that is cut short is finished with
+`--resume`, never with `--skip` and `--limit`: slicing used to leave the manifest
+in slice order rather than card order, which put the drill out of order and
+needed a manual sort. `tests/resume_test.py` holds the decision, and a resumed
+run reports how many clips it kept.

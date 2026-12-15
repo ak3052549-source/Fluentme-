@@ -103,6 +103,29 @@ def sha256(path):
     return h.hexdigest()
 
 
+def keep_clip(ledger, name, key, dest):
+    """Whether the clip on disk was made from today's inputs.
+
+    A row without a key predates the resume record and cannot be tied to its
+    inputs, so it is re-recorded rather than trusted.
+    """
+    row = ledger.get(name) or {}
+    return row.get('key') == key and os.path.exists(os.path.join(dest, name))
+
+
+def clip_key(*parts):
+    """What a clip is made from, as one hash.
+
+    The ledger keeps this beside every row so a later run can tell whether the
+    clip on disk was made from today's inputs. Without it, resuming means either
+    re-recording the unit or trusting a file nobody can tie to its source, and a
+    run that outlasts the shell limit re-recorded the whole unit every time and
+    left the manifest in slice order rather than card order.
+    """
+    blob = json.dumps([str(p) for p in parts], ensure_ascii=False)
+    return hashlib.sha256(blob.encode('utf-8')).hexdigest()[:32]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('unit')
@@ -112,6 +135,9 @@ def main():
     ap.add_argument('--out', default='/downloads/b2audio')
     ap.add_argument('--slots', default='natural,slow,sentence')
     ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--resume', action='store_true',
+                    help='keep every clip whose recorded inputs still match, so a run '
+                         'that was cut short can finish instead of re-recording the unit')
     ap.add_argument('--skip', type=int, default=0)
     ap.add_argument('--verify', action='store_true')
     ap.add_argument('--speed', type=float, default=1.0)
@@ -162,7 +188,16 @@ def main():
     else:
         man = {'unit': a.unit, 'word_clips': [], 'gloss_clips': [], 'sentence_clips': [],
                'dialogues': [], 'engine': 'kokoro', 'voice': a.voice, 'slots': slots}
-    failures, made, notes = [], 0, []
+    failures, made, kept, notes = [], 0, 0, []
+
+    def put(bucket, entry):
+        """Upsert a manifest entry: a re-recorded clip must carry its current
+        text, or the manifest describes the words that used to be in the file."""
+        for i, c in enumerate(bucket):
+            if c['file'] == entry['file']:
+                bucket[i] = entry
+                return
+        bucket.append(entry)
 
     def save_ledger():
         """Write the ledger after every clip.
@@ -268,45 +303,54 @@ def main():
                 text = w['ex']
                 if not text:
                     continue
-                samples, sr = k.create(text, voice=a.voice, speed=a.speed, lang='en-us')
                 name = '%sS-%s-sentence.mp3' % (a.unit, n)
                 entry_man = {'file': 'public/wordaudio/' + name, 'text': text, 'voice': a.voice}
+                key = clip_key(a.voice, slot, text)
+            else:
+                name = '%s-%s.mp3' % (w['id'], slot)
+                entry_man = {'file': 'public/wordaudio/' + name, 'text': w['en'],
+                             'voice': a.voice, 'speed': slot, 'phonemes': word_phon}
+                key = clip_key(a.voice, slot, word_phon, w['en'],
+                               a.speed if slot == 'natural' else a.slow)
+            bucket = man['sentence_clips'] if slot == 'sentence' else man['word_clips']
+            if a.resume and keep_clip(ledger, name, key, dest):
+                # Same inputs, same file: keep it, and still describe it, so a
+                # resumed unit has a complete manifest in card order.
+                put(bucket, entry_man)
+                kept += 1
+                continue
+            if slot == 'sentence':
+                samples, sr = k.create(text, voice=a.voice, speed=a.speed, lang='en-us')
             else:
                 samples, sr = k.create(word_phon, voice=a.voice, lang='en-us',
                                        speed=a.speed if slot == 'natural' else a.slow,
                                        is_phonemes=True)
-                name = '%s-%s.mp3' % (w['id'], slot)
-                entry_man = {'file': 'public/wordaudio/' + name, 'text': w['en'],
-                             'voice': a.voice, 'speed': slot, 'phonemes': word_phon}
             wav = os.path.join(dest, name.replace('.mp3', '.wav'))
             write_wav(wav, samples, sr)
             to_mp3(wav, os.path.join(dest, name))
             os.remove(wav)
-            bucket = man['sentence_clips'] if slot == 'sentence' else man['word_clips']
-            # Upsert: a re-recorded clip must carry its current text, or the
-            # manifest describes the words that used to be in the file.
-            for i, c in enumerate(bucket):
-                if c['file'] == entry_man['file']:
-                    bucket[i] = entry_man
-                    break
-            else:
-                bucket.append(entry_man)
+            put(bucket, entry_man)
             ledger[name] = {'sha256': sha256(os.path.join(dest, name)),
                             'bytes': os.path.getsize(os.path.join(dest, name)),
-                            'text': entry_man['text'], 'slot': slot}
+                            'text': entry_man['text'], 'slot': slot, 'key': key}
             save_ledger()
             made += 1
         # the carrier the verifier reads, from the same phonemes
-        cs, csr = k.create(carrier_phon + ' ' + word_phon, voice=a.voice, speed=a.speed,
-                           lang='en-us', is_phonemes=True)
-        write_wav(os.path.join(dest, w['id'] + '.carrier.wav'), cs, csr)
-        ledger[w['id'] + '.carrier.wav'] = {'sha256': 'carrier', 'bytes': 0,
-                                            'text': 'the word is ' + w['en'], 'slot': 'carrier'}
-        save_ledger()
+        carrier = w['id'] + '.carrier.wav'
+        carrier_key = clip_key(a.voice, 'carrier', word_phon)
+        if not (a.resume and keep_clip(ledger, carrier, carrier_key, dest)):
+            cs, csr = k.create(carrier_phon + ' ' + word_phon, voice=a.voice, speed=a.speed,
+                               lang='en-us', is_phonemes=True)
+            write_wav(os.path.join(dest, carrier), cs, csr)
+            ledger[carrier] = {'sha256': 'carrier', 'bytes': 0,
+                               'text': 'the word is ' + w['en'], 'slot': 'carrier',
+                               'key': carrier_key}
+            save_ledger()
 
     save_manifest()
-    print('%s: %d clips for %d words, slots %s, voice %s'
-          % (a.unit, made, len(words), ','.join(slots), a.voice))
+    print('%s: %d clips for %d words, slots %s, voice %s%s'
+          % (a.unit, made, len(words), ','.join(slots), a.voice,
+             '' if not a.resume else ', %d kept from the ledger' % kept))
     # Reconcile: every clip the unit should have needs a row, and every row needs
     # a file. A row without a file is a lie in the record; a file without a row is
     # a clip nobody verified.
