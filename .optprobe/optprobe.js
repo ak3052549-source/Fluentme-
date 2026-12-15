@@ -25395,6 +25395,1015 @@ var B2U15_AR = {
 	"B2U15-35": "يصمد",
 	"B2U15-36": "ينجح في أمر صعب"
 };
+// src/data/b2u16.ts
+var B2U16 = [
+	{
+		"id": "B2U16-1",
+		"unit": "B2U16",
+		"en": "release",
+		"pos": "فعل",
+		"sense": "make a new version available to users",
+		"ex_en": "We release on Thursday at nine, and the note goes out an hour before",
+		"ex_ar": "نطلق الخميس التاسعة، والتنبيه يُرسل قبلها بساعة.",
+		"section": "B2U16S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-2",
+		"unit": "B2U16",
+		"en": "application",
+		"pos": "اسم",
+		"sense": "a program that does a job for the user",
+		"ex_en": "The application is used by forty people, and thirty of them are on the old version",
+		"ex_ar": "التطبيق يستخدمه أربعون شخصًا، وثلاثون منهم على النسخة القديمة.",
+		"section": "B2U16S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-3",
+		"unit": "B2U16",
+		"en": "data",
+		"pos": "اسم",
+		"sense": "the information a system stores",
+		"ex_en": "The data is copied first, and the copy is what we test on",
+		"ex_ar": "تُنسخ البيانات أولًا، والنسخة هي ما نختبر عليه.",
+		"section": "B2U16S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-4",
+		"unit": "B2U16",
+		"en": "database",
+		"pos": "اسم",
+		"sense": "the store the data lives in",
+		"ex_en": "The database takes twenty minutes to copy and two hours to check",
+		"ex_ar": "قاعدة البيانات تحتاج عشرين دقيقة للنسخ وساعتين للفحص.",
+		"section": "B2U16S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-5",
+		"unit": "B2U16",
+		"en": "migration",
+		"pos": "اسم",
+		"sense": "the move of data from one version to another",
+		"ex_en": "The migration runs once, and if it stops halfway we are blind",
+		"ex_ar": "الترحيل يعمل مرة واحدة، وإن توقّف في المنتصف نصبح بلا رؤية.",
+		"section": "B2U16S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-6",
+		"unit": "B2U16",
+		"en": "patch",
+		"pos": "اسم",
+		"sense": "a small fix added to a released version",
+		"ex_en": "The patch is two lines, and it took a week to approve",
+		"ex_ar": "التحديث الجزئي سطران، واستغرق أسبوعًا للموافقة.",
+		"section": "B2U16S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-7",
+		"unit": "B2U16",
+		"en": "status",
+		"pos": "اسم",
+		"sense": "the present state of something",
+		"ex_en": "The status page says green, and the status page is written by hand",
+		"ex_ar": "صفحة الحالة تقول أخضر، وصفحة الحالة تُكتب باليد.",
+		"section": "B2U16S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-8",
+		"unit": "B2U16",
+		"en": "crash",
+		"pos": "اسم",
+		"sense": "a sudden failure of a program",
+		"ex_en": "The crash happens only on the older phones, and only in the morning",
+		"ex_ar": "الانهيار يحدث فقط على الهواتف الأقدم، وفقط في الصباح.",
+		"section": "B2U16S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-9",
+		"unit": "B2U16",
+		"en": "incident",
+		"pos": "اسم",
+		"sense": "an event that breaks the service",
+		"ex_en": "The incident lasted eleven minutes, and nobody outside knew",
+		"ex_ar": "استمر الحادث إحدى عشرة دقيقة، ولم يعرف أحد من الخارج.",
+		"section": "B2U16S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-10",
+		"unit": "B2U16",
+		"en": "warning",
+		"pos": "اسم",
+		"sense": "a message that something is about to fail",
+		"ex_en": "The warning came three days early and we read it as noise",
+		"ex_ar": "جاء التحذير قبل ثلاثة أيام وقرأناه كضجيج.",
+		"section": "B2U16S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-11",
+		"unit": "B2U16",
+		"en": "alert",
+		"pos": "فعل",
+		"sense": "tell someone immediately when something breaks",
+		"ex_en": "Alert the support team before the users write, not after",
+		"ex_ar": "نبّه فريق الدعم قبل أن يكتب المستخدمون، لا بعد.",
+		"section": "B2U16S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-12",
+		"unit": "B2U16",
+		"en": "critical",
+		"pos": "صفة",
+		"sense": "serious enough to stop everything",
+		"ex_en": "One critical fault stops the release, and eleven small ones do not",
+		"ex_ar": "عيب حرج واحد يوقف الإطلاق، وأحد عشر عيبًا صغيرًا لا توقفه.",
+		"section": "B2U16S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-13",
+		"unit": "B2U16",
+		"en": "monitor",
+		"pos": "فعل",
+		"sense": "watch a system to see how it behaves",
+		"ex_en": "We monitor the queue for an hour after every release",
+		"ex_ar": "نراقب الطابور ساعة بعد كل إطلاق.",
+		"section": "B2U16S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-14",
+		"unit": "B2U16",
+		"en": "server",
+		"pos": "اسم",
+		"sense": "the machine that runs the service",
+		"ex_en": "The server in Cairo is the one that carries the morning load",
+		"ex_ar": "الخادم في القاهرة هو الذي يحمل حِمل الصباح.",
+		"section": "B2U16S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-15",
+		"unit": "B2U16",
+		"en": "network",
+		"pos": "اسم",
+		"sense": "the connections between machines",
+		"ex_en": "The network at the office drops for a second at nine every day",
+		"ex_ar": "الشبكة في المكتب تنقطع ثانية عند التاسعة كل يوم.",
+		"section": "B2U16S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-16",
+		"unit": "B2U16",
+		"en": "browser",
+		"pos": "اسم",
+		"sense": "the program you view pages in",
+		"ex_en": "The old browser is the reason half the complaints exist",
+		"ex_ar": "المتصفح القديم هو سبب نصف الشكاوى.",
+		"section": "B2U16S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-17",
+		"unit": "B2U16",
+		"en": "hardware",
+		"pos": "اسم",
+		"sense": "the physical machines themselves",
+		"ex_en": "The hardware is new; the software is four years old",
+		"ex_ar": "العتاد جديد؛ والبرمجيات عمرها أربع سنوات.",
+		"section": "B2U16S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-18",
+		"unit": "B2U16",
+		"en": "icon",
+		"pos": "اسم",
+		"sense": "the small picture that opens something",
+		"ex_en": "The icon moved two pixels and three people wrote to ask where it went",
+		"ex_ar": "تحركت الأيقونة بكسلين وكتب ثلاثة أشخاص يسألون أين ذهبت.",
+		"section": "B2U16S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-19",
+		"unit": "B2U16",
+		"en": "download",
+		"pos": "اسم",
+		"sense": "the act of copying a file to your device",
+		"ex_en": "The download is sixty megabytes, and the connection here is slow",
+		"ex_ar": "التنزيل ستون ميغابايت، والاتصال هنا بطيء.",
+		"section": "B2U16S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-20",
+		"unit": "B2U16",
+		"en": "upload",
+		"pos": "فعل",
+		"sense": "send a file from your device to the service",
+		"ex_en": "Upload the file before you close the form, or it is lost",
+		"ex_ar": "ارفع الملف قبل أن تغلق النموذج، وإلا ضاع.",
+		"section": "B2U16S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-21",
+		"unit": "B2U16",
+		"en": "restore",
+		"pos": "فعل",
+		"sense": "bring back an earlier copy",
+		"ex_en": "We restore from the copy at midnight, and we lose the morning only",
+		"ex_ar": "نستعيد من نسخة منتصف الليل، ونخسر الصباح فقط.",
+		"section": "B2U16S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-22",
+		"unit": "B2U16",
+		"en": "resolve",
+		"pos": "فعل",
+		"sense": "deal with a problem until it is gone",
+		"ex_en": "Two of the five faults were resolved before the release, and three were not",
+		"ex_ar": "حُلّ عيبان من الخمسة قبل الإطلاق، وثلاثة لم تُحلّ.",
+		"section": "B2U16S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-23",
+		"unit": "B2U16",
+		"en": "secure",
+		"pos": "صفة",
+		"sense": "protected against being broken into",
+		"ex_en": "The old page is not secure, and the browser says so in red",
+		"ex_ar": "الصفحة القديمة غير آمنة، والمتصفح يقول ذلك بالأحمر.",
+		"section": "B2U16S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-24",
+		"unit": "B2U16",
+		"en": "accessible",
+		"pos": "صفة",
+		"sense": "usable by people with different needs",
+		"ex_en": "The form is accessible now: it works with a keyboard alone",
+		"ex_ar": "النموذج متاح للجميع الآن: يعمل بلوحة المفاتيح وحدها.",
+		"section": "B2U16S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-25",
+		"unit": "B2U16",
+		"en": "compatible",
+		"pos": "صفة",
+		"sense": "able to work with the systems already in use",
+		"ex_en": "The new version is compatible with everything except the oldest phone",
+		"ex_ar": "النسخة الجديدة متوافقة مع كل شيء إلا أقدم هاتف.",
+		"section": "B2U16S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-26",
+		"unit": "B2U16",
+		"en": "stability",
+		"pos": "اسم",
+		"sense": "the quality of not failing over time",
+		"ex_en": "Stability matters more than the two features we are adding",
+		"ex_ar": "الاستقرار أهم من الميزتين اللتين نضيفهما.",
+		"section": "B2U16S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-27",
+		"unit": "B2U16",
+		"en": "sprint",
+		"pos": "اسم",
+		"sense": "a short fixed period of work",
+		"ex_en": "The sprint is two weeks, and the release lands on the last day of it",
+		"ex_ar": "الدورة أسبوعان، والإطلاق يقع في يومها الأخير.",
+		"section": "B2U16S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-28",
+		"unit": "B2U16",
+		"en": "adoption",
+		"pos": "اسم",
+		"sense": "how many people start using something",
+		"ex_en": "Adoption was slow for a month and then doubled in a week",
+		"ex_ar": "كان التبنّي بطيئًا شهرًا ثم تضاعف في أسبوع.",
+		"section": "B2U16S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-29",
+		"unit": "B2U16",
+		"en": "permanent",
+		"pos": "صفة",
+		"sense": "lasting, not temporary",
+		"ex_en": "The fix is permanent, and the workaround was not",
+		"ex_ar": "الإصلاح دائم، والحل المؤقت لم يكن.",
+		"section": "B2U16S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-30",
+		"unit": "B2U16",
+		"en": "privacy",
+		"pos": "اسم",
+		"sense": "the right to keep personal data private",
+		"ex_en": "Privacy is the reason the data stays on the local server",
+		"ex_ar": "الخصوصية هي سبب بقاء البيانات على الخادم المحلي.",
+		"section": "B2U16S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-31",
+		"unit": "B2U16",
+		"en": "speed",
+		"pos": "فعل",
+		"sense": "make something happen faster",
+		"ex_en": "We speed up the check by running it on the copy, not on the live data",
+		"ex_ar": "نعجّل الفحص بتشغيله على النسخة، لا على البيانات الحيّة.",
+		"section": "B2U16S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-32",
+		"unit": "B2U16",
+		"en": "assistance",
+		"pos": "اسم",
+		"sense": "help given to someone who needs it",
+		"ex_en": "The first line of assistance is a page, and the second is a person",
+		"ex_ar": "خط المساعدة الأول صفحة، والثاني شخص.",
+		"section": "B2U16S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-33",
+		"unit": "B2U16",
+		"en": "roll out",
+		"pos": "فعل مركب",
+		"sense": "release something to users in stages",
+		"ex_en": "We roll out to ten per cent first, and to everyone on Friday",
+		"ex_ar": "نطرح لعشرة في المئة أولًا، وللجميع الجمعة.",
+		"section": "B2U16S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-34",
+		"unit": "B2U16",
+		"en": "look out",
+		"pos": "فعل مركب",
+		"sense": "be careful of something",
+		"ex_en": "Look out for the old phones; that is where it crashes",
+		"ex_ar": "انتبه للهواتف القديمة؛ هناك ينهار.",
+		"section": "B2U16S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U16-35",
+		"unit": "B2U16",
+		"en": "bring in",
+		"pos": "فعل مركب",
+		"sense": "involve someone, or introduce something new",
+		"ex_en": "Bring in the support team on Wednesday, before the release, not after",
+		"ex_ar": "استعن بفريق الدعم الأربعاء، قبل الإطلاق لا بعده.",
+		"section": "B2U16S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U16_PATTERNS = [{
+	"id": "B2U16-P1",
+	"unit": "B2U16",
+	"frame": "work in",
+	"title_ar": "يدمج في العمل",
+	"en": "Work in the new check before the release, not after it.",
+	"ar": "أدمج الفحص الجديد قبل الإطلاق، لا بعده.",
+	"when_ar": "نستخدم work in لإدخال شيء في العمل أو في النظام، أو لنقول إن شيئًا يعمل داخل بيئة معيّنة. والمفعول يأتي بعدها مباشرة.",
+	"examples": [
+		{
+			"en": "The fix works in the copy and fails on the live data.",
+			"ok": true
+		},
+		{
+			"en": "Work in the new check before the release, not after it.",
+			"ok": true
+		},
+		{
+			"en": "It works in the browser, and it does not work in the application.",
+			"ok": true
+		},
+		{
+			"en": "The fix works in the live data fails.",
+			"ok": false,
+			"why_ar": "الجملة تحتاج ربطًا: works in the copy and fails on the live data"
+		},
+		{
+			"en": "We worked in the fix the copy.",
+			"ok": false,
+			"why_ar": "الصواب work in + الشيء المدموج: work in the fix"
+		}
+	]
+}, {
+	"id": "B2U16-P2",
+	"unit": "B2U16",
+	"frame": "will be + -ing",
+	"title_ar": "سيكون يفعل",
+	"en": "At nine on Thursday we will be rolling out the patch to the first group.",
+	"ar": "التاسعة الخميس سنكون نطرح التحديث على المجموعة الأولى.",
+	"when_ar": "نستخدم will be + الفعل + ing للحديث عن عمل سيكون جاريًا في وقت معيّن في المستقبل، بمعنى «سيكون يفعل». ولا نستخدمها لحدث ينتهي في لحظة.",
+	"examples": [
+		{
+			"en": "At nine on Thursday we will be rolling out the patch to the first group.",
+			"ok": true
+		},
+		{
+			"en": "While you are at lunch, the server will be running the migration.",
+			"ok": true
+		},
+		{
+			"en": "This time tomorrow the team will be monitoring the crash reports.",
+			"ok": true
+		},
+		{
+			"en": "At nine we will rolling out the patch.",
+			"ok": false,
+			"why_ar": "المستقبل المستمر يحتاج be: will be rolling"
+		},
+		{
+			"en": "At nine we will be rolled out the patch.",
+			"ok": false,
+			"why_ar": "الصيغة will be + التصريف الثالث تُقرأ للمجهول؛ الصواب will be rolling out"
+		}
+	]
+}];
+var B2U16_UNIT = {
+	"id": "B2U16",
+	"level": "B2",
+	"title_ar": "إطلاق ميزة رقمية",
+	"title_en": "Coordinate a software release",
+	"goal_ar": "تنسّق إطلاق نسخة رقمية: ما يُطلق ومتى، وما يُختبر وما انكسر، ومن على الدعم، وماذا ستكون تفعله حين يحدث.",
+	"vocab_ids": [
+		"B2U16-1",
+		"B2U16-2",
+		"B2U16-3",
+		"B2U16-4",
+		"B2U16-5",
+		"B2U16-6",
+		"B2U16-7",
+		"B2U16-8",
+		"B2U16-9",
+		"B2U16-10",
+		"B2U16-11",
+		"B2U16-12",
+		"B2U16-13",
+		"B2U16-14",
+		"B2U16-15",
+		"B2U16-16",
+		"B2U16-17",
+		"B2U16-18",
+		"B2U16-19",
+		"B2U16-20",
+		"B2U16-21",
+		"B2U16-22",
+		"B2U16-23",
+		"B2U16-24",
+		"B2U16-25",
+		"B2U16-26",
+		"B2U16-27",
+		"B2U16-28",
+		"B2U16-29",
+		"B2U16-30",
+		"B2U16-31",
+		"B2U16-32",
+		"B2U16-33",
+		"B2U16-34",
+		"B2U16-35"
+	],
+	"sections": [
+		{
+			"id": "B2U16S1",
+			"title_ar": "ما نطلقه",
+			"vocab_ids": [
+				"B2U16-1",
+				"B2U16-2",
+				"B2U16-3",
+				"B2U16-4",
+				"B2U16-5",
+				"B2U16-6",
+				"B2U16-7"
+			]
+		},
+		{
+			"id": "B2U16S2",
+			"title_ar": "ما يفسد",
+			"vocab_ids": [
+				"B2U16-8",
+				"B2U16-9",
+				"B2U16-10",
+				"B2U16-11",
+				"B2U16-12",
+				"B2U16-13"
+			]
+		},
+		{
+			"id": "B2U16S3",
+			"title_ar": "أين يعمل",
+			"vocab_ids": [
+				"B2U16-14",
+				"B2U16-15",
+				"B2U16-16",
+				"B2U16-17",
+				"B2U16-18",
+				"B2U16-19",
+				"B2U16-20"
+			]
+		},
+		{
+			"id": "B2U16S4",
+			"title_ar": "ما نصلحه",
+			"vocab_ids": [
+				"B2U16-21",
+				"B2U16-22",
+				"B2U16-23",
+				"B2U16-24",
+				"B2U16-25",
+				"B2U16-26"
+			]
+		},
+		{
+			"id": "B2U16S5",
+			"title_ar": "كيف نعمل",
+			"vocab_ids": [
+				"B2U16-27",
+				"B2U16-28",
+				"B2U16-29",
+				"B2U16-30",
+				"B2U16-31",
+				"B2U16-32",
+				"B2U16-33",
+				"B2U16-34",
+				"B2U16-35"
+			]
+		}
+	]
+};
+// src/data/b2u16grammar.ts
+var B2U16_GRAMMAR = [{
+	"id": "B2G16",
+	"unit": "B2U16",
+	"level": "B2",
+	"order": 113,
+	"guide_before_practice": true,
+	"title_ar": "the future continuous",
+	"title_en": "the future continuous",
+	"rule_ar": "نستخدم will be + الفعل + ing للحديث عن عمل سيكون جاريًا في وقت معيّن في المستقبل، بمعنى «سيكون يفعل». ولا نستخدمها لحدث ينتهي في لحظة، بل لعمل مستمر حول ذلك الوقت.",
+	"forms": [
+		{
+			"label": "وقت محدّد",
+			"example": "At nine on Thursday we will be rolling out the patch to the first group."
+		},
+		{
+			"label": "مع while",
+			"example": "While you are at lunch, the server will be running the migration."
+		},
+		{
+			"label": "مع this time tomorrow",
+			"example": "This time tomorrow the team will be monitoring the crash reports."
+		}
+	],
+	"examples": [
+		"At nine on Thursday we will be rolling out the patch to the first group.",
+		"While you are at lunch, the server will be running the migration.",
+		"This time tomorrow the team will be monitoring the crash reports."
+	],
+	"example": "At nine on Thursday we will be rolling out the patch to the first group. / While you are at lunch, the server will be running the migration. / This time tomorrow the team will be monitoring the crash reports.",
+	"common_mistake_ar": "الخطأ|\nAt nine we will rolling out the patch.\nالصواب|\nAt nine we will be rolling out the patch.\n",
+	"words_used": [
+		"B2U16-5",
+		"B2U16-6",
+		"B2U16-8",
+		"B2U16-14"
+	],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence says what will be in progress at nine on Thursday?",
+		"options": [
+			"At nine on Thursday we will be rolling out the patch.",
+			"At nine on Thursday we will rolled out the patch.",
+			"At nine on Thursday we will be rolled out the patch.",
+			"At nine on Thursday we will rolling out the patch."
+		],
+		"answer": 0,
+		"why": "Will be + -ing marks work in progress at a future time."
+	}, {
+		"kind": "choice",
+		"q": "While you are at lunch, the server will be running the migration. What does this mean?",
+		"options": [
+			"The migration is finished before lunch.",
+			"The migration will be in progress during lunch.",
+			"The migration will never run.",
+			"The server will be off at lunch."
+		],
+		"answer": 1,
+		"why": "The activity is in progress around that time, not completed."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u16dialogues.ts
+var B2U16_DIALOGUES = [
+	{
+		"id": "D141",
+		"title_ar": "الاختبار",
+		"title_en": "The testing",
+		"scene_ar": "مساء الثلاثاء، نسخة قاعدة البيانات تعمل، وأول النتائج أسوأ من الإطلاق الماضي.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The copy finished at two, and the checks are running on it now.",
+				"ar": "انتهت النسخة الثانية، والفحوص تعمل عليها الآن."
+			},
+			{
+				"who": "B",
+				"en": "How many faults so far?",
+				"ar": "كم عيبًا حتى الآن؟"
+			},
+			{
+				"who": "A",
+				"en": "Eleven small ones and one critical.",
+				"ar": "أحد عشر صغيرًا وواحد حرج."
+			},
+			{
+				"who": "B",
+				"en": "Which one is critical?",
+				"ar": "أيها الحرج؟"
+			},
+			{
+				"who": "A",
+				"en": "The crash on the old phones. It happens when the form has more than four fields.",
+				"ar": "الانهيار على الهواتف القديمة. يحدث حين يكون في النموذج أكثر من أربعة حقول."
+			},
+			{
+				"who": "B",
+				"en": "Then the release does not go on Thursday.",
+				"ar": "إذن الإطلاق لا يمضي الخميس."
+			},
+			{
+				"who": "A",
+				"en": "It can go, if we roll out to ten per cent first.",
+				"ar": "يمكن أن يمضي، إن طرحنا لعشرة في المئة أولًا."
+			},
+			{
+				"who": "B",
+				"en": "Ten per cent is four hundred people, and the old phones are most of them.",
+				"ar": "عشرة في المئة أربعمئة شخص، والهواتف القديمة معظمهم."
+			},
+			{
+				"who": "A",
+				"en": "Then five per cent, and we monitor the queue for an hour.",
+				"ar": "إذن خمسة في المئة، ونراقب الطابور ساعة."
+			},
+			{
+				"who": "B",
+				"en": "And the support team?",
+				"ar": "وفريق الدعم؟"
+			},
+			{
+				"who": "A",
+				"en": "They know nothing yet.",
+				"ar": "لا يعرفون شيئًا بعد."
+			},
+			{
+				"who": "B",
+				"en": "Bring them in tomorrow morning, before the release, not after.",
+				"ar": "استعن بهم صباح الغد، قبل الإطلاق لا بعده."
+			},
+			{
+				"who": "A",
+				"en": "I will. And the patch for the form?",
+				"ar": "سأفعل. وتحديث النموذج؟"
+			},
+			{
+				"who": "B",
+				"en": "Two lines, and it needs approval, which takes a week.",
+				"ar": "سطران، ويحتاج موافقة، والموافقة تأخذ أسبوعًا."
+			},
+			{
+				"who": "A",
+				"en": "A week for two lines.",
+				"ar": "أسبوع لسطرين."
+			},
+			{
+				"who": "B",
+				"en": "A week for two lines that touch the form everyone uses.",
+				"ar": "أسبوع لسطرين يمسّان النموذج الذي يستخدمه الجميع."
+			},
+			{
+				"who": "A",
+				"en": "Then we release without it and warn the old phones.",
+				"ar": "إذن نطلق بدونه وننبّه الهواتف القديمة."
+			},
+			{
+				"who": "B",
+				"en": "A warning is not a fix.",
+				"ar": "التحذير ليس إصلاحًا."
+			},
+			{
+				"who": "A",
+				"en": "No, but it is honest, and the alternative is a month of silence.",
+				"ar": "لا، لكنه صادق، والبديل شهر من الصمت."
+			},
+			{
+				"who": "B",
+				"en": "Write the warning in Arabic and English, and I will read both.",
+				"ar": "اكتب التحذير بالعربية والإنجليزية، وسأقرأ الاثنين."
+			}
+		]
+	},
+	{
+		"id": "D142",
+		"title_ar": "الإطلاق",
+		"title_en": "The release",
+		"scene_ar": "الخميس، الثامنة وأربعون صباحًا، صفحة الحالة على شاشتين، والمجموعة الأولى على وشك التشغيل.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "What is the status?",
+				"ar": "ما الحالة؟"
+			},
+			{
+				"who": "A",
+				"en": "Green everywhere, and the copy is ready to restore from.",
+				"ar": "أخضر في كل مكان، والنسخة جاهزة للاستعادة منها."
+			},
+			{
+				"who": "B",
+				"en": "Then at nine we roll out to five per cent.",
+				"ar": "إذن التاسعة نطرح لخمسة في المئة."
+			},
+			{
+				"who": "A",
+				"en": "At nine you will be watching the queue, and I will be on the phones.",
+				"ar": "التاسعة ستكون تراقب الطابور، وأنا سأكون على الهواتف."
+			},
+			{
+				"who": "B",
+				"en": "Who else is on?",
+				"ar": "ومن أيضًا؟"
+			},
+			{
+				"who": "A",
+				"en": "Nadia, for the support line, and one developer on the database.",
+				"ar": "نادية، لخط الدعم، ومطوّر واحد على قاعدة البيانات."
+			},
+			{
+				"who": "B",
+				"en": "Nine. Go.",
+				"ar": "التاسعة. ابدأوا."
+			},
+			{
+				"who": "A",
+				"en": "Two minutes in, no errors.",
+				"ar": "بعد دقيقتين، لا أخطاء."
+			},
+			{
+				"who": "B",
+				"en": "The queue is normal. Keep it at five for another ten minutes.",
+				"ar": "الطابور طبيعي. أبقوه على خمسة عشر دقائق أخرى."
+			},
+			{
+				"who": "A",
+				"en": "Ten minutes. Now twenty per cent.",
+				"ar": "عشر دقائق. الآن عشرون في المئة."
+			},
+			{
+				"who": "B",
+				"en": "Wait. The response time doubled.",
+				"ar": "انتظر. زمن الاستجابة تضاعف."
+			},
+			{
+				"who": "A",
+				"en": "From what to what?",
+				"ar": "من كم إلى كم؟"
+			},
+			{
+				"who": "B",
+				"en": "From two hundred milliseconds to four hundred. Not critical, but not normal.",
+				"ar": "من مئتي ميلي ثانية إلى أربعمئة. ليس حرجًا، لكنه ليس طبيعيًا."
+			},
+			{
+				"who": "A",
+				"en": "The database is doing the migration again?",
+				"ar": "هل قاعدة البيانات تنفّذ الترحيل مرة أخرى؟"
+			},
+			{
+				"who": "B",
+				"en": "It is not. The network is the problem: the office connection dropped twice.",
+				"ar": "لا. الشبكة هي المشكلة: اتصال المكتب انقطع مرتين."
+			},
+			{
+				"who": "A",
+				"en": "Then it is us, not the release.",
+				"ar": "إذن المشكلة عندنا، لا في الإطلاق."
+			},
+			{
+				"who": "B",
+				"en": "It is us. Hold at twenty and I will check from home.",
+				"ar": "إنها عندنا. أبقوه على عشرين وسأفحص من المنزل."
+			},
+			{
+				"who": "A",
+				"en": "Holding. And the status page?",
+				"ar": "ثابتون. وصفحة الحالة؟"
+			},
+			{
+				"who": "B",
+				"en": "Write what happened, in one line, in both languages.",
+				"ar": "اكتب ما حدث، في سطر واحد، باللغتين."
+			},
+			{
+				"who": "A",
+				"en": "\"Slow response for twenty minutes. Cause: office network. Not the release.\"",
+				"ar": "«استجابة بطيئة عشرين دقيقة. السبب: شبكة المكتب. لا الإطلاق.»"
+			},
+			{
+				"who": "B",
+				"en": "Good. That is the whole of it, and it is true.",
+				"ar": "جيد. هذا كل الأمر، وهو صحيح."
+			}
+		]
+	},
+	{
+		"id": "D143",
+		"title_ar": "الدعم",
+		"title_en": "The support",
+		"scene_ar": "الجمعة، الإطلاق صار للجميع، وخط الدعم أهدأ مما توقّع أحد.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "C",
+				"en": "Two hundred calls yesterday, and eleven today.",
+				"ar": "مئتا اتصال أمس، وأحد عشر اليوم."
+			},
+			{
+				"who": "B",
+				"en": "Eleven is adoption, not failure.",
+				"ar": "أحد عشر تبنٍّ، لا فشل."
+			},
+			{
+				"who": "C",
+				"en": "Nine of the eleven are the same thing: they cannot upload the file.",
+				"ar": "تسعة من الأحد عشر الشيء نفسه: لا يستطيعون رفع الملف."
+			},
+			{
+				"who": "B",
+				"en": "On which browser?",
+				"ar": "على أي متصفح؟"
+			},
+			{
+				"who": "C",
+				"en": "The old one, on the old phones.",
+				"ar": "القديم، على الهواتف القديمة."
+			},
+			{
+				"who": "B",
+				"en": "Then the form is not compatible with it, and we knew that.",
+				"ar": "إذن النموذج غير متوافق معه، وكنا نعرف ذلك."
+			},
+			{
+				"who": "C",
+				"en": "We knew it and we released anyway.",
+				"ar": "كنا نعرف وأطلقنا على أي حال."
+			},
+			{
+				"who": "B",
+				"en": "We released with a warning.",
+				"ar": "أطلقنا مع تحذير."
+			},
+			{
+				"who": "C",
+				"en": "A warning nobody reads is a silence.",
+				"ar": "التحذير الذي لا يقرأه أحد صمت."
+			},
+			{
+				"who": "B",
+				"en": "What do you want?",
+				"ar": "ماذا تريدين؟"
+			},
+			{
+				"who": "C",
+				"en": "A second way to send the file, by message, for the old phones.",
+				"ar": "طريقة ثانية لإرسال الملف، بالرسائل، للهواتف القديمة."
+			},
+			{
+				"who": "B",
+				"en": "That is not a small thing.",
+				"ar": "هذا ليس شيئًا صغيرًا."
+			},
+			{
+				"who": "C",
+				"en": "It is smaller than a hundred calls a day.",
+				"ar": "إنه أصغر من مئة اتصال في اليوم."
+			},
+			{
+				"who": "B",
+				"en": "Bring it into the next sprint, and I will say yes or no on Monday.",
+				"ar": "أدمجه في الدورة القادمة، وسأقول نعم أو لا الاثنين."
+			},
+			{
+				"who": "C",
+				"en": "And the three faults we did not resolve?",
+				"ar": "والعيوب الثلاثة التي لم نحلّها؟"
+			},
+			{
+				"who": "B",
+				"en": "Two are permanent in the next release, and one stays open.",
+				"ar": "اثنان يُصلحان نهائيًا في الإطلاق القادم، وواحد يبقى مفتوحًا."
+			},
+			{
+				"who": "C",
+				"en": "Which one stays open?",
+				"ar": "أيها يبقى مفتوحًا؟"
+			},
+			{
+				"who": "B",
+				"en": "The icon that moved. Nobody can explain it, and nobody is hurt by it.",
+				"ar": "الأيقونة التي تحركت. لا أحد يفسّرها، ولا أحد يتضرر منها."
+			},
+			{
+				"who": "C",
+				"en": "And privacy? The question came twice.",
+				"ar": "والخصوصية؟ جاء السؤال مرتين."
+			},
+			{
+				"who": "B",
+				"en": "The answer is one page: the data stays on the server in Cairo, and the copy is deleted after a week.",
+				"ar": "الجواب صفحة واحدة: البيانات تبقى على الخادم في القاهرة، والنسخة تُحذف بعد أسبوع."
+			},
+			{
+				"who": "C",
+				"en": "I will send that page to everyone who asked.",
+				"ar": "سأرسل تلك الصفحة لكل من سأل."
+			},
+			{
+				"who": "B",
+				"en": "And put it in the application itself, so the next person does not have to ask.",
+				"ar": "وضعها في التطبيق نفسه، حتى لا يضطر الشخص القادم إلى السؤال."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u16.ts
+var B2U16_AR = {
+	"B2U16-1": "يُطلق إصدارًا",
+	"B2U16-2": "تطبيق",
+	"B2U16-3": "بيانات",
+	"B2U16-4": "قاعدة بيانات",
+	"B2U16-5": "ترحيل",
+	"B2U16-6": "تحديث جزئي",
+	"B2U16-7": "حالة",
+	"B2U16-8": "انهيار",
+	"B2U16-9": "حادث تشغيلي",
+	"B2U16-10": "تحذير",
+	"B2U16-11": "ينبّه",
+	"B2U16-12": "حرج",
+	"B2U16-13": "يراقب",
+	"B2U16-14": "خادم",
+	"B2U16-15": "شبكة",
+	"B2U16-16": "متصفح",
+	"B2U16-17": "عتاد",
+	"B2U16-18": "أيقونة",
+	"B2U16-19": "تنزيل",
+	"B2U16-20": "يرفع",
+	"B2U16-21": "يستعيد",
+	"B2U16-22": "يحلّ",
+	"B2U16-23": "آمن",
+	"B2U16-24": "متاح للجميع",
+	"B2U16-25": "متوافق",
+	"B2U16-26": "استقرار",
+	"B2U16-27": "دورة عمل قصيرة",
+	"B2U16-28": "تبنّي",
+	"B2U16-29": "دائم",
+	"B2U16-30": "خصوصية",
+	"B2U16-31": "يعجّل",
+	"B2U16-32": "مساعدة",
+	"B2U16-33": "يطرح تدريجيًا",
+	"B2U16-34": "ينتبه لـ",
+	"B2U16-35": "يستعين بـ / يُدخل"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -53102,7 +54111,8 @@ var UNITS = [
 	B2U12,
 	B2U13,
 	B2U14,
-	B2U15
+	B2U15,
+	B2U16
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -53133,7 +54143,8 @@ var AR_FILES = {
 	B2U12: B2U12_AR,
 	B2U13: B2U13_AR,
 	B2U14: B2U14_AR,
-	B2U15: B2U15_AR
+	B2U15: B2U15_AR,
+	B2U16: B2U16_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -53175,7 +54186,8 @@ var D = {
 		B2U12_UNIT,
 		B2U13_UNIT,
 		B2U14_UNIT,
-		B2U15_UNIT
+		B2U15_UNIT,
+		B2U16_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -53210,7 +54222,8 @@ var D = {
 		...B2U12_GRAMMAR,
 		...B2U13_GRAMMAR,
 		...B2U14_GRAMMAR,
-		...B2U15_GRAMMAR
+		...B2U15_GRAMMAR,
+		...B2U16_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -53245,7 +54258,8 @@ var D = {
 		...B2U12_DIALOGUES,
 		...B2U13_DIALOGUES,
 		...B2U14_DIALOGUES,
-		...B2U15_DIALOGUES
+		...B2U15_DIALOGUES,
+		...B2U16_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -53280,7 +54294,8 @@ var D = {
 		...B2U12_PATTERNS,
 		...B2U13_PATTERNS,
 		...B2U14_PATTERNS,
-		...B2U15_PATTERNS
+		...B2U15_PATTERNS,
+		...B2U16_PATTERNS
 	]
 };
 // src/ar.ts
@@ -58363,6 +59378,111 @@ var LISTEN_QUESTIONS = {
 			answer: 0,
 			why: "\"The cable is our bench, not the design. Leave it.\""
 		}
+	],
+	D141: [
+		{
+			q: "In Listening 1, how many critical faults are there?",
+			options: [
+				"One.",
+				"Eleven.",
+				"Three.",
+				"None."
+			],
+			answer: 0,
+			why: "\"Eleven small ones and one critical.\""
+		},
+		{
+			q: "Why can the release still go on Thursday?",
+			options: [
+				"They roll out to a small group first and monitor.",
+				"The critical fault was fixed overnight.",
+				"The old phones are no longer supported.",
+				"The approval came early."
+			],
+			answer: 0,
+			why: "\"It can go, if we roll out to ten per cent first.\""
+		},
+		{
+			q: "What does Omar ask Rania to write?",
+			options: [
+				"The warning in Arabic and English.",
+				"A new patch for the form.",
+				"A letter to the old phones.",
+				"A report on the migration."
+			],
+			answer: 0,
+			why: "\"Write the warning in Arabic and English, and I will read both.\""
+		}
+	],
+	D142: [
+		{
+			q: "In Listening 2, what is Omar doing at nine?",
+			options: [
+				"Watching the queue.",
+				"On the phones.",
+				"Writing the status page.",
+				"Running the migration."
+			],
+			answer: 0,
+			why: "\"At nine you will be watching the queue, and I will be on the phones.\""
+		},
+		{
+			q: "What causes the slow response time?",
+			options: [
+				"The office network dropping.",
+				"The migration running twice.",
+				"The database being too small.",
+				"Too many users at once."
+			],
+			answer: 0,
+			why: "\"The network is the problem: the office connection dropped twice.\""
+		},
+		{
+			q: "What does the status line say?",
+			options: [
+				"Slow response for twenty minutes, caused by the office network.",
+				"The release failed and is withdrawn.",
+				"The database is down.",
+				"The old phones are blocked."
+			],
+			answer: 0,
+			why: "\"Slow response for twenty minutes. Cause: office network. Not the release.\""
+		}
+	],
+	D143: [
+		{
+			q: "In Listening 3, what do nine of the eleven calls have in common?",
+			options: [
+				"They cannot upload the file.",
+				"They cannot log in.",
+				"They want a refund.",
+				"They are on the new phones."
+			],
+			answer: 0,
+			why: "\"Nine of the eleven are the same thing: they cannot upload the file.\""
+		},
+		{
+			q: "What does Nadia ask for?",
+			options: [
+				"A second way to send the file, by message.",
+				"A new browser for the old phones.",
+				"The release to be withdrawn.",
+				"More people on the support line."
+			],
+			answer: 0,
+			why: "\"A second way to send the file, by message, for the old phones.\""
+		},
+		{
+			q: "Where does Omar want the privacy answer to live?",
+			options: [
+				"In the application itself.",
+				"In the support script only.",
+				"In the release note.",
+				"On the status page."
+			],
+			answer: 0,
+			why: "\"And put it in the application itself, so the next person does not have to ask.\""
+		}
 	]
 };
 var LISTEN_ROLES = {
@@ -58841,6 +59961,18 @@ var LISTEN_ROLES = {
 		a: "كريم",
 		b: "داليا"
 	},
+	D141: {
+		a: "رانيا",
+		b: "عمر"
+	},
+	D142: {
+		b: "عمر",
+		a: "رانيا"
+	},
+	D143: {
+		c: "نادية",
+		b: "عمر"
+	},
 	D123: {
 		a: "سلمى",
 		b: "يوسف"
@@ -58987,6 +60119,9 @@ var DLG_AUDIO = {
 	D138: "/assets/D138-_5UBYwez.mp3",
 	D139: "/assets/D139-CITLFAwj.mp3",
 	D140: "/assets/D140-CujBlfXK.mp3",
+	D141: "/assets/D141-Cw329In-.mp3",
+	D142: "/assets/D142-D4iLwYl5.mp3",
+	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
 	D124: "/assets/D124-CKgzDM4i.mp3",
 	D125: "/assets/D125-BF7l3EUB.mp3",
@@ -61892,6 +63027,181 @@ var B2U15_EXAM = [
 		"audioId": "D140"
 	}
 ];
+// src/data/b2u16exam.ts
+var B2U16_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is two lines, and it took a week to approve.",
+		"options": [
+			"patch",
+			"sprint",
+			"status",
+			"icon"
+		],
+		"answer": 0,
+		"why": "A patch is a small fix added to a released version."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ happens only on the older phones, and only in the morning.",
+		"options": [
+			"crash",
+			"warning",
+			"privacy",
+			"adoption"
+		],
+		"answer": 0,
+		"why": "A crash is a sudden failure, and it happens on the older phones."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "One ___ fault stops the release, and eleven small ones do not.",
+		"options": [
+			"critical",
+			"compatible",
+			"permanent",
+			"accessible"
+		],
+		"answer": 0,
+		"why": "A critical fault is serious enough to stop the release."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ takes twenty minutes to copy and two hours to check.",
+		"options": [
+			"database",
+			"browser",
+			"network",
+			"hardware"
+		],
+		"answer": 0,
+		"why": "The database is the store the data lives in."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The new version is ___ with everything except the oldest phone.",
+		"options": [
+			"compatible",
+			"critical",
+			"secure",
+			"permanent"
+		],
+		"answer": 0,
+		"why": "Compatible means able to work with the systems already in use."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The first line of ___ is a page, and the second is a person.",
+		"options": [
+			"assistance",
+			"adoption",
+			"stability",
+			"privacy"
+		],
+		"answer": 0,
+		"why": "Assistance is help given to someone who needs it."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence says what will be in progress at nine on Thursday?",
+		"options": [
+			"At nine on Thursday we will be rolling out the patch.",
+			"At nine on Thursday we will rolled out the patch.",
+			"At nine on Thursday we will be rolled out the patch.",
+			"At nine on Thursday we will rolling out the patch."
+		],
+		"answer": 0,
+		"why": "Will be + -ing marks work in progress at a future time."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“While you are at lunch, the server will be running the migration.” What does this mean?",
+		"options": [
+			"The migration is finished before lunch.",
+			"The migration will be in progress during lunch.",
+			"The migration will never run.",
+			"The server will be off at lunch."
+		],
+		"answer": 1,
+		"why": "The activity is in progress around that time, not completed."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "A fix behaves differently on the copy and on the live data. What do you say?",
+		"options": [
+			"The fix works in the copy and fails on the live data.",
+			"The fix works in the copy fails on the live data.",
+			"We worked in the fix the copy.",
+			"The fix is worked in the copy and fails."
+		],
+		"answer": 0,
+		"why": "Work in takes the thing being brought into the work: works in the copy."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **work in** correctly?",
+		"options": [
+			"Work in the new check before the release.",
+			"Work in the new check before the release it.",
+			"We worked in the release the check.",
+			"The check was worked in the release before."
+		],
+		"answer": 0,
+		"why": "Work in + the thing brought in, with no extra object."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why can the release still go on Thursday?",
+		"options": [
+			"The critical fault was fixed overnight.",
+			"They roll out to a small group first and monitor.",
+			"The old phones are not supported.",
+			"The approval came early."
+		],
+		"answer": 1,
+		"why": "\"It can go, if we roll out to ten per cent first.\"",
+		"audioId": "D141"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what causes the slow response time?",
+		"options": [
+			"The migration running twice.",
+			"The office network dropping.",
+			"The database being too small.",
+			"Too many users at once."
+		],
+		"answer": 1,
+		"why": "\"The network is the problem: the office connection dropped twice.\"",
+		"audioId": "D142"
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does Nadia ask for?",
+		"options": [
+			"A second way to send the file, by message.",
+			"A new browser for the old phones.",
+			"The release to be withdrawn.",
+			"More people on the support line."
+		],
+		"answer": 0,
+		"why": "\"A second way to send the file, by message, for the old phones.\"",
+		"audioId": "D143"
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -61934,7 +63244,8 @@ var UNIT_DIALOGUE = {
 	B2U12: "D129",
 	B2U13: "D132",
 	B2U14: "D135",
-	B2U15: "D138"
+	B2U15: "D138",
+	B2U16: "D141"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -62158,6 +63469,11 @@ var UNIT_TEXTS = {
 		"D138",
 		"D139",
 		"D140"
+	],
+	B2U16: [
+		"D141",
+		"D142",
+		"D143"
 	]
 };
 // src/UnitExam.tsx
@@ -62197,6 +63513,15 @@ function pickWordItems(pool, metWords, askedIds, need) {
 	return out;
 }
 function buildItems(unitId) {
+	if (unitId === "B2U16") return B2U16_EXAM.map((item) => {
+		const options = shuffle(item.options);
+		return {
+			...item,
+			kind: item.kind,
+			options,
+			answer: options.indexOf(item.options[item.answer])
+		};
+	});
 	if (unitId === "B2U15") return B2U15_EXAM.map((item) => {
 		const options = shuffle(item.options);
 		return {

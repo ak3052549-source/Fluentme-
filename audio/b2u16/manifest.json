@@ -1,0 +1,681 @@
+{
+    "unit": "B2U16",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U16-1-natural.mp3",
+            "text": "release",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻlˈiːs"
+        },
+        {
+            "file": "public/wordaudio/B2U16-1-slow.mp3",
+            "text": "release",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻlˈiːs"
+        },
+        {
+            "file": "public/wordaudio/B2U16-2-natural.mp3",
+            "text": "application",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌæplɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U16-2-slow.mp3",
+            "text": "application",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌæplɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U16-3-natural.mp3",
+            "text": "data",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈeɪɾə"
+        },
+        {
+            "file": "public/wordaudio/B2U16-3-slow.mp3",
+            "text": "data",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈeɪɾə"
+        },
+        {
+            "file": "public/wordaudio/B2U16-4-natural.mp3",
+            "text": "database",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈeɪɾəbˌeɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U16-4-slow.mp3",
+            "text": "database",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈeɪɾəbˌeɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U16-5-natural.mp3",
+            "text": "migration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "maɪɡɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U16-5-slow.mp3",
+            "text": "migration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "maɪɡɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U16-6-natural.mp3",
+            "text": "patch",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈætʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-6-slow.mp3",
+            "text": "patch",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈætʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-7-natural.mp3",
+            "text": "status",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈæɾəs"
+        },
+        {
+            "file": "public/wordaudio/B2U16-7-slow.mp3",
+            "text": "status",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈæɾəs"
+        },
+        {
+            "file": "public/wordaudio/B2U16-8-natural.mp3",
+            "text": "crash",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈæʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-8-slow.mp3",
+            "text": "crash",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈæʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-9-natural.mp3",
+            "text": "incident",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪnsɪdənt"
+        },
+        {
+            "file": "public/wordaudio/B2U16-9-slow.mp3",
+            "text": "incident",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪnsɪdənt"
+        },
+        {
+            "file": "public/wordaudio/B2U16-10-natural.mp3",
+            "text": "warning",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɔːɹnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-10-slow.mp3",
+            "text": "warning",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɔːɹnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-11-natural.mp3",
+            "text": "alert",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐlˈɜːt"
+        },
+        {
+            "file": "public/wordaudio/B2U16-11-slow.mp3",
+            "text": "alert",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐlˈɜːt"
+        },
+        {
+            "file": "public/wordaudio/B2U16-12-natural.mp3",
+            "text": "critical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈɪɾɪkəl"
+        },
+        {
+            "file": "public/wordaudio/B2U16-12-slow.mp3",
+            "text": "critical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈɪɾɪkəl"
+        },
+        {
+            "file": "public/wordaudio/B2U16-13-natural.mp3",
+            "text": "monitor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɑːnɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-13-slow.mp3",
+            "text": "monitor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɑːnɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-14-natural.mp3",
+            "text": "server",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɜːvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-14-slow.mp3",
+            "text": "server",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɜːvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-15-natural.mp3",
+            "text": "network",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈɛtwɜːk"
+        },
+        {
+            "file": "public/wordaudio/B2U16-15-slow.mp3",
+            "text": "network",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈɛtwɜːk"
+        },
+        {
+            "file": "public/wordaudio/B2U16-16-natural.mp3",
+            "text": "browser",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈaʊzɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-16-slow.mp3",
+            "text": "browser",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈaʊzɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-17-natural.mp3",
+            "text": "hardware",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɑːɹdwɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-17-slow.mp3",
+            "text": "hardware",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɑːɹdwɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-18-natural.mp3",
+            "text": "icon",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaɪkɑːn"
+        },
+        {
+            "file": "public/wordaudio/B2U16-18-slow.mp3",
+            "text": "icon",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaɪkɑːn"
+        },
+        {
+            "file": "public/wordaudio/B2U16-19-natural.mp3",
+            "text": "download",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈaʊnloʊd"
+        },
+        {
+            "file": "public/wordaudio/B2U16-19-slow.mp3",
+            "text": "download",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈaʊnloʊd"
+        },
+        {
+            "file": "public/wordaudio/B2U16-20-natural.mp3",
+            "text": "upload",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈʌploʊd"
+        },
+        {
+            "file": "public/wordaudio/B2U16-20-slow.mp3",
+            "text": "upload",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈʌploʊd"
+        },
+        {
+            "file": "public/wordaudio/B2U16-21-natural.mp3",
+            "text": "restore",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻstˈɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-21-slow.mp3",
+            "text": "restore",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻstˈɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-22-natural.mp3",
+            "text": "resolve",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻzˈɑːlv"
+        },
+        {
+            "file": "public/wordaudio/B2U16-22-slow.mp3",
+            "text": "resolve",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻzˈɑːlv"
+        },
+        {
+            "file": "public/wordaudio/B2U16-23-natural.mp3",
+            "text": "secure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sᵻkjˈʊɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-23-slow.mp3",
+            "text": "secure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sᵻkjˈʊɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U16-24-natural.mp3",
+            "text": "accessible",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "æksˈɛsəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U16-24-slow.mp3",
+            "text": "accessible",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "æksˈɛsəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U16-25-natural.mp3",
+            "text": "compatible",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmpˈæɾᵻbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U16-25-slow.mp3",
+            "text": "compatible",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmpˈæɾᵻbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U16-26-natural.mp3",
+            "text": "stability",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U16-26-slow.mp3",
+            "text": "stability",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U16-27-natural.mp3",
+            "text": "sprint",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spɹˈɪnt"
+        },
+        {
+            "file": "public/wordaudio/B2U16-27-slow.mp3",
+            "text": "sprint",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spɹˈɪnt"
+        },
+        {
+            "file": "public/wordaudio/B2U16-28-natural.mp3",
+            "text": "adoption",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐdˈɑːpʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U16-28-slow.mp3",
+            "text": "adoption",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐdˈɑːpʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U16-29-natural.mp3",
+            "text": "permanent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɜːmənənt"
+        },
+        {
+            "file": "public/wordaudio/B2U16-29-slow.mp3",
+            "text": "permanent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɜːmənənt"
+        },
+        {
+            "file": "public/wordaudio/B2U16-30-natural.mp3",
+            "text": "privacy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈaɪvəsi"
+        },
+        {
+            "file": "public/wordaudio/B2U16-30-slow.mp3",
+            "text": "privacy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈaɪvəsi"
+        },
+        {
+            "file": "public/wordaudio/B2U16-31-natural.mp3",
+            "text": "speed",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈiːd"
+        },
+        {
+            "file": "public/wordaudio/B2U16-31-slow.mp3",
+            "text": "speed",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈiːd"
+        },
+        {
+            "file": "public/wordaudio/B2U16-32-natural.mp3",
+            "text": "assistance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈɪstəns"
+        },
+        {
+            "file": "public/wordaudio/B2U16-32-slow.mp3",
+            "text": "assistance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈɪstəns"
+        },
+        {
+            "file": "public/wordaudio/B2U16-33-natural.mp3",
+            "text": "roll out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈoʊl ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U16-33-slow.mp3",
+            "text": "roll out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈoʊl ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U16-34-natural.mp3",
+            "text": "look out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈʊk ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U16-34-slow.mp3",
+            "text": "look out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈʊk ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U16-35-natural.mp3",
+            "text": "bring in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈɪŋ ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U16-35-slow.mp3",
+            "text": "bring in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈɪŋ ˈɪn"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U16S-1-sentence.mp3",
+            "text": "We release on Thursday at nine, and the note goes out an hour before",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-2-sentence.mp3",
+            "text": "The application is used by forty people, and thirty of them are on the old version",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-3-sentence.mp3",
+            "text": "The data is copied first, and the copy is what we test on",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-4-sentence.mp3",
+            "text": "The database takes twenty minutes to copy and two hours to check",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-5-sentence.mp3",
+            "text": "The migration runs once, and if it stops halfway we are blind",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-6-sentence.mp3",
+            "text": "The patch is two lines, and it took a week to approve",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-7-sentence.mp3",
+            "text": "The status page says green, and the status page is written by hand",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-8-sentence.mp3",
+            "text": "The crash happens only on the older phones, and only in the morning",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-9-sentence.mp3",
+            "text": "The incident lasted eleven minutes, and nobody outside knew",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-10-sentence.mp3",
+            "text": "The warning came three days early and we read it as noise",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-11-sentence.mp3",
+            "text": "Alert the support team before the users write, not after",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-12-sentence.mp3",
+            "text": "One critical fault stops the release, and eleven small ones do not",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-13-sentence.mp3",
+            "text": "We monitor the queue for an hour after every release",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-14-sentence.mp3",
+            "text": "The server in Cairo is the one that carries the morning load",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-15-sentence.mp3",
+            "text": "The network at the office drops for a second at nine every day",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-16-sentence.mp3",
+            "text": "The old browser is the reason half the complaints exist",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-17-sentence.mp3",
+            "text": "The hardware is new; the software is four years old",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-18-sentence.mp3",
+            "text": "The icon moved two pixels and three people wrote to ask where it went",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-19-sentence.mp3",
+            "text": "The download is sixty megabytes, and the connection here is slow",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-20-sentence.mp3",
+            "text": "Upload the file before you close the form, or it is lost",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-21-sentence.mp3",
+            "text": "We restore from the copy at midnight, and we lose the morning only",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-22-sentence.mp3",
+            "text": "Two of the five faults were resolved before the release, and three were not",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-23-sentence.mp3",
+            "text": "The old page is not secure, and the browser says so in red",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-24-sentence.mp3",
+            "text": "The form is accessible now: it works with a keyboard alone",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-25-sentence.mp3",
+            "text": "The new version is compatible with everything except the oldest phone",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-26-sentence.mp3",
+            "text": "Stability matters more than the two features we are adding",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-27-sentence.mp3",
+            "text": "The sprint is two weeks, and the release lands on the last day of it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-28-sentence.mp3",
+            "text": "Adoption was slow for a month and then doubled in a week",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-29-sentence.mp3",
+            "text": "The fix is permanent, and the workaround was not",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-30-sentence.mp3",
+            "text": "Privacy is the reason the data stays on the local server",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-31-sentence.mp3",
+            "text": "We speed up the check by running it on the copy, not on the live data",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-32-sentence.mp3",
+            "text": "The first line of assistance is a page, and the second is a person",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-33-sentence.mp3",
+            "text": "We roll out to ten per cent first, and to everyone on Friday",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-34-sentence.mp3",
+            "text": "Look out for the old phones; that is where it crashes",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U16S-35-sentence.mp3",
+            "text": "Bring in the support team on Wednesday, before the release, not after",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
