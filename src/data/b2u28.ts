@@ -228,7 +228,7 @@ export const B2U28 = [
         "pos": "اسم",
         "sense": "the part that stands after the rest has gone",
         "ex_en": "A ruin is a building that has stopped pretending",
-        "ex_ar": "الخرائب بناء توقّف عن التظاهر.",
+        "ex_ar": "الخرابة بناء توقّف عن التظاهر.",
         "section": "B2U28S3",
         "src": "open-profile-selection"
     },

@@ -37737,7 +37737,7 @@ var B2U28 = [
 		"pos": "اسم",
 		"sense": "the part that stands after the rest has gone",
 		"ex_en": "A ruin is a building that has stopped pretending",
-		"ex_ar": "الخرائب بناء توقّف عن التظاهر.",
+		"ex_ar": "الخرابة بناء توقّف عن التظاهر.",
 		"section": "B2U28S3",
 		"src": "open-profile-selection"
 	},
@@ -38238,7 +38238,7 @@ var B2U28_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Somebody rebuilt it badly, which is the same thing and worse, and the colonial office paid for the first rebuild.",
-				"ar": "أحدهم أعاد بناءه بسوء، وهذا الأمر نفسه وأسوأ، والمكتب الاستعماري دفع ثمن أول إعادة بناء."
+				"ar": "أحدهم أعاد بناءه على نحو سيّئ، وهذا الأمر نفسه وأسوأ، والمكتب الاستعماري دفع ثمن أول إعادة بناء."
 			},
 			{
 				"who": "B",
@@ -38464,7 +38464,7 @@ var B2U28_AR = {
 	"B2U28-18": "قرن",
 	"B2U28-19": "قديم جدًا",
 	"B2U28-20": "بقايا",
-	"B2U28-21": "خرائب",
+	"B2U28-21": "خرابة",
 	"B2U28-22": "تقليد",
 	"B2U28-23": "تقليدي",
 	"B2U28-24": "سلف",
@@ -91739,7 +91739,7 @@ var B2U28_EXAM = [
 			"polish"
 		],
 		"answer": 1,
-		"why": "The frame is older than the photograph it holds."
+		"why": "The frame is what holds a picture and keeps it flat; this one was made before the photograph in it."
 	},
 	{
 		"kind": "word",
@@ -91752,7 +91752,7 @@ var B2U28_EXAM = [
 			"era"
 		],
 		"answer": 1,
-		"why": "A replica is the copy made when the original cannot travel."
+		"why": "A replica stands in for an original that cannot be moved or lent."
 	},
 	{
 		"kind": "word",

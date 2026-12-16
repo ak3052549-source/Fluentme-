@@ -141,7 +141,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Somebody rebuilt it badly, which is the same thing and worse, and the colonial office paid for the first rebuild.",
-                "ar": "أحدهم أعاد بناءه بسوء، وهذا الأمر نفسه وأسوأ، والمكتب الاستعماري دفع ثمن أول إعادة بناء."
+                "ar": "أحدهم أعاد بناءه على نحو سيّئ، وهذا الأمر نفسه وأسوأ، والمكتب الاستعماري دفع ثمن أول إعادة بناء."
             },
             {
                 "who": "B",

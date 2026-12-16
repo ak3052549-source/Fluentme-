@@ -25,7 +25,7 @@ export const B2U28_EXAM = [
             "polish"
         ],
         "answer": 1,
-        "why": "The frame is older than the photograph it holds."
+        "why": "The frame is what holds a picture and keeps it flat; this one was made before the photograph in it."
     },
     {
         "kind": "word",
@@ -38,7 +38,7 @@ export const B2U28_EXAM = [
             "era"
         ],
         "answer": 1,
-        "why": "A replica is the copy made when the original cannot travel."
+        "why": "A replica stands in for an original that cannot be moved or lent."
     },
     {
         "kind": "word",
