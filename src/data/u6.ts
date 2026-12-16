@@ -141,7 +141,7 @@ export const U6: any[] = [
         "en": "cheap",
         "ar": "رخيص",
         "pos": "صفة",
-        "ex_en": "Have you got a cheaper one?",
+        "ex_en": "The market is cheaper than the shop.",
         "ex_ar": "هل لديكم واحد أرخص؟",
         "src": "book p103",
         "section": "U6S3"

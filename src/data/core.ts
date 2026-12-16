@@ -95,23 +95,23 @@ export const CORE: any = {
             "forms": [
                 {
                     "label": "a",
-                    "example": "a book / a car / a university"
+                    "example": "a table / a train / a week"
                 },
                 {
                     "label": "an",
-                    "example": "an apple / an hour / an engineer"
+                    "example": "an egg / an old man / an orange"
                 },
                 {
                     "label": "the",
-                    "example": "I saw the moon last night. / The capital of France is Paris."
+                    "example": "Close the door, please. / The keys are on the shelf."
                 },
                 {
                     "label": "بدون أداة",
-                    "example": "I like coffee. / Cats are nice."
+                    "example": "Bread is cheap. / Windows are open."
                 }
             ],
             "common_mistake_ar": "حرف a قبل صوت ساكن، و an قبل صوت متحرك\nالخطأ|\na hour\nالصواب|\nan hour\n",
-            "example": "I want to buy an umbrella. Have you got a pen? The pen on the table is mine.",
+            "example": "I need an umbrella. Here is a shop. The umbrella by the door is mine.",
             "quiz_ids": [
                 "Q64",
                 "Q65",
@@ -6231,7 +6231,7 @@ export const CORE: any = {
             "lines": [
                 {
                     "who": "A",
-                    "en": "Good morning. I'm looking for a jacket.",
+                    "en": "Morning. I need a jacket for the cold.",
                     "ar": "صباح الخير. أبحث عن جاكيت."
                 },
                 {
@@ -6251,7 +6251,7 @@ export const CORE: any = {
                 },
                 {
                     "who": "A",
-                    "en": "Can I try it on?",
+                    "en": "May I put it on?",
                     "ar": "هل يمكنني قياسه؟"
                 },
                 {
@@ -6271,7 +6271,7 @@ export const CORE: any = {
                 },
                 {
                     "who": "A",
-                    "en": "That's a bit expensive. Have you got a cheaper one?",
+                    "en": "Eighty is more than I planned. Is there a cheaper one?",
                     "ar": "هذا غالٍ قليلًا. هل لديكم واحد أرخص؟"
                 },
                 {
@@ -6289,7 +6289,32 @@ export const CORE: any = {
                     "en": "Yes, no problem.",
                     "ar": "نعم، لا مشكلة."
                 }
-            ],
+            ,
+                    {
+                        "who": "A",
+                        "en": "And do you have this t-shirt in white?",
+                        "ar": "وهل عندكم هذا القميص القصير بالأبيض؟"
+                    },
+                    {
+                        "who": "B",
+                        "en": "White, yes. What colour do you want the trousers in?",
+                        "ar": "الأبيض، نعم. بأي لون تريد البنطال؟"
+                    },
+                    {
+                        "who": "A",
+                        "en": "Grey, if you have it. And a dress for my sister, and a hat.",
+                        "ar": "رمادي، إن كان عندكم. وفستان لأختي، وقبعة."
+                    },
+                    {
+                        "who": "B",
+                        "en": "The dresses are over there, and the hats are by the door.",
+                        "ar": "الفساتين هناك، والقبعات عند الباب."
+                    },
+                    {
+                        "who": "A",
+                        "en": "Here is sixty. Keep the change.",
+                        "ar": "هذه ستون. احتفظ بالباقي."
+                    }],
             "note_ar": "الكتاب يستخدم I'm looking for a smart jacket و That's a bit expensive و Have you got a cheaper one. أبقينا عليها لأنها مفيدة، وحذفنا أسماء الألوان الكثيرة التي لا يحتاجها المبتدئ."
         },
         {
