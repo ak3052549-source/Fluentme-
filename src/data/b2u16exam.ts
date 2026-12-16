@@ -170,7 +170,7 @@ export const B2U16_EXAM = [
             "More people on the support line."
         ],
         "answer": 0,
-        "why": "\"A second way to send the file, by message, for the old phones.\"",
+        "why": "\"A second way to send the file, a download by message, for the old phones.\"",
         "listenIndex": 3
     }
 ];
