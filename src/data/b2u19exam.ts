@@ -17,7 +17,7 @@ export const B2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The evidence is three photographs and a signed statement, and the ___ is in the drawer.",
+        "prompt": "The evidence is three photographs, a signed statement and a ___ of the phone call.",
         "options": [
             "recording",
             "rumour",
@@ -25,7 +25,7 @@ export const B2U19_EXAM = [
             "footnote"
         ],
         "answer": 0,
-        "why": "The recording is the evidence kept of what was said, and the statement is signed."
+        "why": "A recording is the evidence kept of what was said out loud, which is what a phone call leaves."
     },
     {
         "kind": "word",
@@ -38,7 +38,7 @@ export const B2U19_EXAM = [
             "catalogue"
         ],
         "answer": 0,
-        "why": "Cite the edition, because the page numbers change between them."
+        "why": "An edition is one printing of a book, and page numbers move between printings, so the one you used is the one to cite."
     },
     {
         "kind": "word",
