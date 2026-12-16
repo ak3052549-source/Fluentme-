@@ -46800,6 +46800,950 @@ var B2U37_AR = {
 	"B2U37-32": "يقاضي",
 	"B2U37-33": "يثبّت"
 };
+// src/data/b2u38.ts
+var B2U38 = [
+	{
+		"id": "B2U38-1",
+		"unit": "B2U38",
+		"en": "option",
+		"pos": "اسم",
+		"sense": "one of the ways the day could go, before anybody has chosen",
+		"ex_en": "The first option is the lake and the second is the hill",
+		"ex_ar": "الخيار الأول البحيرة والثاني التل.",
+		"section": "B2U38S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-2",
+		"unit": "B2U38",
+		"en": "disagreement",
+		"pos": "اسم",
+		"sense": "the argument that starts with where to meet",
+		"ex_en": "The disagreement was about the meeting point and it lasted a week",
+		"ex_ar": "كان الخلاف على نقطة اللقاء واستمر أسبوعًا.",
+		"section": "B2U38S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-3",
+		"unit": "B2U38",
+		"en": "enthusiastic",
+		"pos": "صفة",
+		"sense": "the person who says yes before hearing the time",
+		"ex_en": "He was enthusiastic until somebody said six in the morning",
+		"ex_ar": "كان متحمّسًا حتى قال أحدهم السادسة صباحًا.",
+		"section": "B2U38S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-4",
+		"unit": "B2U38",
+		"en": "brochure",
+		"pos": "اسم",
+		"sense": "the paper that makes every route look short",
+		"ex_en": "The brochure says two hours and the trail says four",
+		"ex_ar": "يقول الكتيّب ساعتين ويقول الدرب أربعًا.",
+		"section": "B2U38S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-5",
+		"unit": "B2U38",
+		"en": "forecast",
+		"pos": "اسم",
+		"sense": "what the weather is going to do, read the night before",
+		"ex_en": "The forecast for Saturday has changed twice already",
+		"ex_ar": "توقّع السبت تغيّر مرتين بالفعل.",
+		"section": "B2U38S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-6",
+		"unit": "B2U38",
+		"en": "instruct",
+		"pos": "فعل",
+		"sense": "to tell each person what to do and when, once",
+		"ex_en": "Instruct the drivers before the day, not in the car park",
+		"ex_ar": "أعطِ التعليمات للسائقين قبل اليوم لا في موقف السيارات.",
+		"section": "B2U38S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-7",
+		"unit": "B2U38",
+		"en": "come along",
+		"pos": "فعل مركب",
+		"sense": "to join a group that is already going",
+		"ex_en": "Two more want to come along and there is one seat",
+		"ex_ar": "اثنان آخران يريدان المرافقة وهناك مقعد واحد.",
+		"section": "B2U38S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-8",
+		"unit": "B2U38",
+		"en": "trail",
+		"pos": "اسم",
+		"sense": "the path that is not a road and is not on the map either",
+		"ex_en": "The trail starts behind the farm and ends at the cliff",
+		"ex_ar": "يبدأ الدرب خلف المزرعة وينتهي عند الجرف.",
+		"section": "B2U38S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-9",
+		"unit": "B2U38",
+		"en": "steep",
+		"pos": "صفة",
+		"sense": "the part of the walk where the talking stops",
+		"ex_en": "The steep part is the second mile and nobody warns you",
+		"ex_ar": "الجزء الشديد الانحدار هو الميل الثاني ولا يحذّرك أحد.",
+		"section": "B2U38S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-10",
+		"unit": "B2U38",
+		"en": "mile",
+		"pos": "اسم",
+		"sense": "a distance that is longer on foot than in the plan",
+		"ex_en": "Eight miles in a plan is eleven miles with children",
+		"ex_ar": "ثمانية أميال في الخطة أحد عشر ميلًا مع الأطفال.",
+		"section": "B2U38S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-11",
+		"unit": "B2U38",
+		"en": "toll",
+		"pos": "اسم",
+		"sense": "the money the road charges before it lets you through",
+		"ex_en": "The toll is four pounds and the queue for it is twenty minutes",
+		"ex_ar": "رسم المرور أربعة جنيهات والطابور أمامه عشرون دقيقة.",
+		"section": "B2U38S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-12",
+		"unit": "B2U38",
+		"en": "carpool",
+		"pos": "فعل",
+		"sense": "for four people to take one car and split the fuel",
+		"ex_en": "We carpool from the station at seven",
+		"ex_ar": "نتشارك السيارة من المحطة في السابعة.",
+		"section": "B2U38S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-13",
+		"unit": "B2U38",
+		"en": "get in",
+		"pos": "فعل مركب",
+		"sense": "to enter a car or a small vehicle",
+		"ex_en": "Get in and shut the door, the ferry will not wait",
+		"ex_ar": "اركب وأغلق الباب، العبّارة لن تنتظر.",
+		"section": "B2U38S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-14",
+		"unit": "B2U38",
+		"en": "viewpoint",
+		"pos": "اسم",
+		"sense": "the place the photograph is taken from",
+		"ex_en": "The viewpoint is a hundred metres past the gate and worth all of them",
+		"ex_ar": "المطلّ مئة متر بعد البوابة ويستحق كل متر.",
+		"section": "B2U38S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-15",
+		"unit": "B2U38",
+		"en": "cliff",
+		"pos": "اسم",
+		"sense": "the edge that decides where the path ends",
+		"ex_en": "The path stops at the cliff and the fence stops before it",
+		"ex_ar": "ينتهي الدرب عند الجرف وينتهي السياج قبله.",
+		"section": "B2U38S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-16",
+		"unit": "B2U38",
+		"en": "stream",
+		"pos": "اسم",
+		"sense": "the water that is easy to cross in July and not in March",
+		"ex_en": "The stream was a step in July and a problem in March",
+		"ex_ar": "كان الجدول خطوة في يوليو ومشكلة في مارس.",
+		"section": "B2U38S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-17",
+		"unit": "B2U38",
+		"en": "pond",
+		"pos": "اسم",
+		"sense": "the small water where the children stop for an hour",
+		"ex_en": "The pond cost us an hour and gave us the best photograph",
+		"ex_ar": "كلّفتنا البركة ساعة وأعطتنا أفضل صورة.",
+		"section": "B2U38S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-18",
+		"unit": "B2U38",
+		"en": "wildlife",
+		"pos": "اسم",
+		"sense": "what lives there and does not want the picnic",
+		"ex_en": "The wildlife is the reason for the rules on the gate",
+		"ex_ar": "الكائنات البرية هي سبب القواعد على البوابة.",
+		"section": "B2U38S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-19",
+		"unit": "B2U38",
+		"en": "outskirts",
+		"pos": "اسم",
+		"sense": "the edge of the city, where the excursion actually starts",
+		"ex_en": "The car park is on the outskirts and the map starts there",
+		"ex_ar": "موقف السيارات في الضواحي والخريطة تبدأ هناك.",
+		"section": "B2U38S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-20",
+		"unit": "B2U38",
+		"en": "muddy",
+		"pos": "صفة",
+		"sense": "the state of the path after two days of rain",
+		"ex_en": "The muddy half of the trail took the other half of the day",
+		"ex_ar": "نصف الدرب الموحل أخذ نصف اليوم الآخر.",
+		"section": "B2U38S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-21",
+		"unit": "B2U38",
+		"en": "freezing",
+		"pos": "صفة",
+		"sense": "the temperature that changes what everybody packs",
+		"ex_en": "It was freezing at seven and warm by eleven",
+		"ex_ar": "كان الجو قارسًا في السابعة ودافئًا في الحادية عشرة.",
+		"section": "B2U38S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-22",
+		"unit": "B2U38",
+		"en": "thirst",
+		"pos": "اسم",
+		"sense": "what one bottle of water does not fix",
+		"ex_en": "Thirst decides the second stop more than the timetable does",
+		"ex_ar": "العطش يقرّر التوقف الثاني أكثر من الجدول.",
+		"section": "B2U38S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-23",
+		"unit": "B2U38",
+		"en": "hunger",
+		"pos": "اسم",
+		"sense": "what decides the time of the picnic more than the plan",
+		"ex_en": "Hunger moved the picnic an hour earlier than the plan",
+		"ex_ar": "نقل الجوع النزهة ساعة كاملة قبل الخطة.",
+		"section": "B2U38S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-24",
+		"unit": "B2U38",
+		"en": "tiring",
+		"pos": "صفة",
+		"sense": "the honest word for eight miles with a bag",
+		"ex_en": "The last mile is the tiring one and it is also the quietest",
+		"ex_ar": "الميل الأخير هو المتعب وهو أيضًا الأهدأ.",
+		"section": "B2U38S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-25",
+		"unit": "B2U38",
+		"en": "packing",
+		"pos": "اسم",
+		"sense": "the job that is left until the last ten minutes",
+		"ex_en": "The packing took ten minutes and the forgetting took the day",
+		"ex_ar": "استغرق التجهيز عشر دقائق واستغرق النسيان اليوم كله.",
+		"section": "B2U38S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-26",
+		"unit": "B2U38",
+		"en": "unpack",
+		"pos": "فعل",
+		"sense": "to find out at home what you carried all day and did not need",
+		"ex_en": "Unpack the bag and count what came back unopened",
+		"ex_ar": "فرّغ الحقيبة وأحصِ ما عاد غير مفتوح.",
+		"section": "B2U38S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-27",
+		"unit": "B2U38",
+		"en": "stopover",
+		"pos": "اسم",
+		"sense": "the break in the middle that saves the second half",
+		"ex_en": "The stopover at the village is not optional in August",
+		"ex_ar": "التوقف في القرية ليس اختياريًا في أغسطس.",
+		"section": "B2U38S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-28",
+		"unit": "B2U38",
+		"en": "refresh",
+		"pos": "فعل",
+		"sense": "to eat and drink and start again",
+		"ex_en": "Twenty minutes in the shade refreshed everybody",
+		"ex_ar": "عشرون دقيقة في الظل أنعشت الجميع.",
+		"section": "B2U38S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-29",
+		"unit": "B2U38",
+		"en": "fetch",
+		"pos": "فعل",
+		"sense": "to go and bring the person who is still at the gate",
+		"ex_en": "Somebody has to fetch the one who went back for the camera",
+		"ex_ar": "على أحدهم أن يجلب من رجع من أجل الكاميرا.",
+		"section": "B2U38S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-30",
+		"unit": "B2U38",
+		"en": "farewell",
+		"pos": "اسم",
+		"sense": "the goodbye at the end, said properly or not at all",
+		"ex_en": "The farewell was four words and a hand on the shoulder",
+		"ex_ar": "كان الوداع أربع كلمات ويدًا على الكتف.",
+		"section": "B2U38S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-31",
+		"unit": "B2U38",
+		"en": "handshake",
+		"pos": "اسم",
+		"sense": "what a group does at the end instead of a speech",
+		"ex_en": "A handshake and a photograph is the whole ceremony",
+		"ex_ar": "مصافحة وصورة هما المراسم كلها.",
+		"section": "B2U38S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-32",
+		"unit": "B2U38",
+		"en": "slip",
+		"pos": "فعل",
+		"sense": "to lose your feet on the wet stone",
+		"ex_en": "He slipped on the bridge and the flask went into the stream",
+		"ex_ar": "انزلق على الجسر وذهب الترمس إلى الجدول.",
+		"section": "B2U38S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U38-33",
+		"unit": "B2U38",
+		"en": "show up",
+		"pos": "فعل مركب",
+		"sense": "to arrive without having said that you would",
+		"ex_en": "Two people showed up at six with no bag and no shoes",
+		"ex_ar": "حضر شخصان في السادسة بلا حقيبة وبلا حذاء مناسب.",
+		"section": "B2U38S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U38_PATTERNS = [{
+	"id": "B2U38-P1",
+	"unit": "B2U38",
+	"frame": "go out",
+	"title_ar": "يخرج",
+	"en": "We go out at six and the coach leaves at six fifteen.",
+	"ar": "نخرج في السادسة والحافلة تنطلق في السادسة والربع.",
+	"when_ar": "go out تعني الخروج من مكان إلى الشارع أو إلى الهواء الطلق، ولا تأخذ مفعولًا. وإذا ذكرنا المكان من الداخل نقول go out of + المكان. والخطأ الشائع go out to the city بمعنى الخروج إلى المدينة.",
+	"examples": [
+		{
+			"en": "We go out at six and the coach leaves at six fifteen.",
+			"ok": true
+		},
+		{
+			"en": "It was too wet to go out, so we stayed in the hall.",
+			"ok": true
+		},
+		{
+			"en": "They went out of the building through the back door.",
+			"ok": true
+		},
+		{
+			"en": "We go out to the city at six.",
+			"ok": false,
+			"why_ar": "go out لا تحتاج to + المكان؛ نقول go out of the building أو go into the street"
+		},
+		{
+			"en": "We go out it at six.",
+			"ok": false,
+			"why_ar": "go out لا تأخذ مفعولًا"
+		}
+	]
+}];
+var B2U38_UNIT = {
+	"id": "B2U38",
+	"level": "B2",
+	"title_ar": "تنسيق نزهة خارج المدينة",
+	"title_en": "Coordinate an excursion",
+	"goal_ar": "تنسّق نزهة خارج المدينة: تختار الخيار، وتقول ما يحتاج الطريق إليه، وتركّب الجميع في السيارات، وتنهي اليوم كما ينبغي.",
+	"vocab_ids": [
+		"B2U38-1",
+		"B2U38-2",
+		"B2U38-3",
+		"B2U38-4",
+		"B2U38-5",
+		"B2U38-6",
+		"B2U38-7",
+		"B2U38-8",
+		"B2U38-9",
+		"B2U38-10",
+		"B2U38-11",
+		"B2U38-12",
+		"B2U38-13",
+		"B2U38-14",
+		"B2U38-15",
+		"B2U38-16",
+		"B2U38-17",
+		"B2U38-18",
+		"B2U38-19",
+		"B2U38-20",
+		"B2U38-21",
+		"B2U38-22",
+		"B2U38-23",
+		"B2U38-24",
+		"B2U38-25",
+		"B2U38-26",
+		"B2U38-27",
+		"B2U38-28",
+		"B2U38-29",
+		"B2U38-30",
+		"B2U38-31",
+		"B2U38-32",
+		"B2U38-33"
+	],
+	"sections": [
+		{
+			"id": "B2U38S1",
+			"title_ar": "التخطيط",
+			"vocab_ids": [
+				"B2U38-1",
+				"B2U38-2",
+				"B2U38-3",
+				"B2U38-4",
+				"B2U38-5",
+				"B2U38-6",
+				"B2U38-7"
+			]
+		},
+		{
+			"id": "B2U38S2",
+			"title_ar": "الطريق",
+			"vocab_ids": [
+				"B2U38-8",
+				"B2U38-9",
+				"B2U38-10",
+				"B2U38-11",
+				"B2U38-12",
+				"B2U38-13"
+			]
+		},
+		{
+			"id": "B2U38S3",
+			"title_ar": "المكان",
+			"vocab_ids": [
+				"B2U38-14",
+				"B2U38-15",
+				"B2U38-16",
+				"B2U38-17",
+				"B2U38-18",
+				"B2U38-19",
+				"B2U38-20"
+			]
+		},
+		{
+			"id": "B2U38S4",
+			"title_ar": "اليوم",
+			"vocab_ids": [
+				"B2U38-21",
+				"B2U38-22",
+				"B2U38-23",
+				"B2U38-24",
+				"B2U38-25",
+				"B2U38-26"
+			]
+		},
+		{
+			"id": "B2U38S5",
+			"title_ar": "العودة",
+			"vocab_ids": [
+				"B2U38-27",
+				"B2U38-28",
+				"B2U38-29",
+				"B2U38-30",
+				"B2U38-31",
+				"B2U38-32",
+				"B2U38-33"
+			]
+		}
+	]
+};
+// src/data/b2u38grammar.ts
+var B2U38_GRAMMAR = [{
+	"id": "B2G38",
+	"unit": "B2U38",
+	"level": "B2",
+	"order": 135,
+	"guide_before_practice": true,
+	"title_ar": "need + -ing",
+	"title_en": "need + -ing with passive meaning",
+	"rule_ar": "need + -ing تعني أن الشيء يحتاج إلى أن يُفعل به شيء، لا أنه يفعل شيئًا: the route needs checking. وهي بديل مبني للمجهول: الطريق لا يفحص نفسه. ولا نستخدم to + مصدر بهذا المعنى، ولا المصدر وحده بعد need.",
+	"forms": [
+		{
+			"label": "المعنى المبني للمجهول",
+			"example": "The route needs checking before Friday."
+		},
+		{
+			"label": "ما يحتاج إلى تعبئة",
+			"example": "The car needs filling before the toll."
+		},
+		{
+			"label": "ما يحتاج إلى تفريغ",
+			"example": "The bags need unpacking at the cars and not at home."
+		}
+	],
+	"examples": [
+		"The route needs checking before Friday.",
+		"The car needs filling before the toll.",
+		"The bags need unpacking at the cars and not at home."
+	],
+	"example": "The route needs checking before Friday. / The car needs filling before the toll. / The bags need unpacking at the cars and not at home.",
+	"common_mistake_ar": "الخطأ|\nThe route needs to check before Friday.\nالصواب|\nThe route needs checking before Friday.\n",
+	"words_used": [],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence is correct about the bags?",
+		"options": [
+			"The bags need unpacking at the cars.",
+			"The bags need to unpack at the cars.",
+			"The bags need unpack at the cars.",
+			"The bags need unpacked at the cars."
+		],
+		"answer": 0,
+		"why": "need + -ing when the thing is acted on."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence is correct about the coach?",
+		"options": [
+			"The coach needs to clean before six.",
+			"The coach needs cleaning before six.",
+			"The coach needs clean before six.",
+			"The coach needs cleaned before six."
+		],
+		"answer": 1,
+		"why": "need + -ing for the passive meaning."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u38dialogues.ts
+var B2U38_DIALOGUES = [
+	{
+		"id": "D207",
+		"title_ar": "الانطلاق",
+		"title_en": "The departure",
+		"scene_ar": "السبت الخامسة وخمسون دقيقة صباحًا، موقف محطة، وسيارتان لم تمتلئا بعد.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The first option is the lake and the second is the hill.",
+				"ar": "الخيار الأول البحيرة والثاني التل."
+			},
+			{
+				"who": "B",
+				"en": "The hill is the one the brochure makes look short.",
+				"ar": "التل هو الذي يجعل الكتيّب شكله قصيرًا."
+			},
+			{
+				"who": "A",
+				"en": "The brochure says two hours and the trail says four.",
+				"ar": "يقول الكتيّب ساعتين ويقول الدرب أربعًا."
+			},
+			{
+				"who": "B",
+				"en": "Then the route needs checking before we instruct anybody.",
+				"ar": "إذن يحتاج الطريق إلى مراجعة قبل أن نعطي أي تعليمات."
+			},
+			{
+				"who": "A",
+				"en": "The route needs checking and the coach needs filling.",
+				"ar": "يحتاج الطريق إلى مراجعة والحافلة إلى تعبئة."
+			},
+			{
+				"who": "B",
+				"en": "Let us look at the forecast first, because that decides the option.",
+				"ar": "لننظر إلى توقّع الطقس أولًا، لأنه يقرّر الخيار."
+			},
+			{
+				"who": "A",
+				"en": "The forecast gives rain at two and sun at four.",
+				"ar": "يعطي التوقّع مطرًا في الثانية وشمسًا في الرابعة."
+			},
+			{
+				"who": "B",
+				"en": "Then we go out at six and we are at the lake by nine.",
+				"ar": "إذن نخرج في السادسة ونكون عند البحيرة في التاسعة."
+			},
+			{
+				"who": "A",
+				"en": "Who is enthusiastic about six?",
+				"ar": "من المتحمّس للسادسة؟"
+			},
+			{
+				"who": "B",
+				"en": "Two people, and both of them are the reason we are going.",
+				"ar": "شخصان، وكلاهما سبب ذهابنا."
+			},
+			{
+				"who": "A",
+				"en": "The disagreement last time was about the meeting point.",
+				"ar": "كان الخلاف آخر مرة على نقطة اللقاء."
+			},
+			{
+				"who": "B",
+				"en": "This time the meeting point is the station and there is no disagreement.",
+				"ar": "هذه المرة نقطة اللقاء المحطة ولا خلاف."
+			},
+			{
+				"who": "A",
+				"en": "Two more want to come along.",
+				"ar": "اثنان آخران يريدان المرافقة."
+			},
+			{
+				"who": "B",
+				"en": "They can come along if they can be at the station at six.",
+				"ar": "يمكنهما المرافقة إن استطاعا أن يكونا في المحطة في السادسة."
+			},
+			{
+				"who": "A",
+				"en": "And the third car?",
+				"ar": "والسيارة الثالثة؟"
+			},
+			{
+				"who": "B",
+				"en": "We carpool from the station, so there are two cars and not three.",
+				"ar": "نتشارك السيارة من المحطة، فتصبح السيارتان سيارتين لا ثلاثًا."
+			},
+			{
+				"who": "A",
+				"en": "The toll is four pounds and the queue for it is twenty minutes.",
+				"ar": "رسم المرور أربعة جنيهات والطابور أمامه عشرون دقيقة."
+			},
+			{
+				"who": "B",
+				"en": "Then we take the road without the toll and lose the twenty minutes there.",
+				"ar": "إذن نأخذ الطريق بلا رسم ونخسر العشرين دقيقة هناك."
+			},
+			{
+				"who": "A",
+				"en": "Get in when I say and not before.",
+				"ar": "اركب حين أقول لا قبل ذلك."
+			},
+			{
+				"who": "B",
+				"en": "And instruct them once, at the station, not at every door.",
+				"ar": "وأعطهم التعليمات مرة واحدة في المحطة لا عند كل باب."
+			}
+		]
+	},
+	{
+		"id": "D208",
+		"title_ar": "الالتقاء",
+		"title_en": "The pickup",
+		"scene_ar": "السبت السابعة وعشر دقائق، موقف في الضواحي، ومقعد ما زال فارغًا.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The car park is on the outskirts, and the map starts there.",
+				"ar": "موقف السيارات في الضواحي، والخريطة تبدأ هناك."
+			},
+			{
+				"who": "B",
+				"en": "It is freezing at seven, so nobody takes the coat off yet.",
+				"ar": "الجو قارس في السابعة، فلا أحد يخلع المعطف بعد."
+			},
+			{
+				"who": "A",
+				"en": "Packing took ten minutes this morning and it shows.",
+				"ar": "استغرق التجهيز عشر دقائق هذا الصباح وهذا ظاهر."
+			},
+			{
+				"who": "B",
+				"en": "Two people have water and six have none.",
+				"ar": "اثنان معهما ماء وستة لا شيء."
+			},
+			{
+				"who": "A",
+				"en": "Then thirst decides the first stop, not the timetable.",
+				"ar": "إذن العطش يقرّر التوقف الأول لا الجدول."
+			},
+			{
+				"who": "B",
+				"en": "Hunger will decide the second one.",
+				"ar": "والجوع سيقرّر الثاني."
+			},
+			{
+				"who": "A",
+				"en": "Who is not here?",
+				"ar": "من ليس هنا؟"
+			},
+			{
+				"who": "B",
+				"en": "The one who was enthusiastic about six.",
+				"ar": "الذي كان متحمّسًا للسادسة."
+			},
+			{
+				"who": "A",
+				"en": "Then somebody has to fetch him, and it is not me.",
+				"ar": "إذن على أحدهم أن يجلبها، وليس أنا."
+			},
+			{
+				"who": "B",
+				"en": "I will fetch him, and we lose fifteen minutes.",
+				"ar": "سأجلبه، ونخسر خمس عشرة دقيقة."
+			},
+			{
+				"who": "A",
+				"en": "Two others showed up with no bag and no shoes.",
+				"ar": "حضر اثنان آخران بلا حقيبة وبلا حذاء مناسب."
+			},
+			{
+				"who": "B",
+				"en": "They can show up like that and still walk, but not far.",
+				"ar": "يمكنهما الحضور هكذا والسير، لكن ليس بعيدًا."
+			},
+			{
+				"who": "A",
+				"en": "The first mile is flat and the second is steep.",
+				"ar": "الميل الأول مستوٍ والثاني شديد الانحدار."
+			},
+			{
+				"who": "B",
+				"en": "The steep part is where the talking stops.",
+				"ar": "الجزء الشديد الانحدار هو حيث يتوقف الكلام."
+			},
+			{
+				"who": "A",
+				"en": "And the path is muddy from Thursday.",
+				"ar": "والدرب موحل منذ الخميس."
+			},
+			{
+				"who": "B",
+				"en": "Muddy and steep together is the tiring combination.",
+				"ar": "الموحل والشديد الانحدار معًا هو المزيج المتعب."
+			},
+			{
+				"who": "A",
+				"en": "Eight miles in the plan is eleven miles with children.",
+				"ar": "ثمانية أميال في الخطة أحد عشر ميلًا مع الأطفال."
+			},
+			{
+				"who": "B",
+				"en": "Then we stop at the village and refresh everybody.",
+				"ar": "إذن نتوقف في القرية وننعش الجميع."
+			},
+			{
+				"who": "A",
+				"en": "That is a stopover, and it is not optional in August.",
+				"ar": "هذا توقّف، وليس اختياريًا في أغسطس."
+			},
+			{
+				"who": "B",
+				"en": "Twenty minutes in the shade and the second half is a different day.",
+				"ar": "عشرون دقيقة في الظل والنصف الثاني يوم آخر."
+			},
+			{
+				"who": "A",
+				"en": "Then tell the drivers, before anybody gets in again.",
+				"ar": "إذن أخبر السائقين قبل أن يركب أحد مرة أخرى."
+			}
+		]
+	},
+	{
+		"id": "D209",
+		"title_ar": "الوصول",
+		"title_en": "The arrival",
+		"scene_ar": "السبت الثالثة بعد الظهر، بوابة وجرف وبركة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The viewpoint is a hundred metres past the gate and worth all of them.",
+				"ar": "المطلّ مئة متر بعد البوابة ويستحق كل متر."
+			},
+			{
+				"who": "B",
+				"en": "The path stops at the cliff, and the fence stops before it.",
+				"ar": "ينتهي الدرب عند الجرف وينتهي السياج قبله."
+			},
+			{
+				"who": "A",
+				"en": "So nobody goes past the fence with a camera.",
+				"ar": "إذن لا أحد يتجاوز السياج بكاميرا."
+			},
+			{
+				"who": "B",
+				"en": "The stream was a step in July and it is not a step today.",
+				"ar": "كان الجدول خطوة في يوليو وليس خطوة اليوم."
+			},
+			{
+				"who": "A",
+				"en": "Then we cross at the bridge and not at the stones.",
+				"ar": "إذن نعبر عند الجسر لا عند الحجارة."
+			},
+			{
+				"who": "B",
+				"en": "The pond cost us an hour and gave us the best photograph.",
+				"ar": "كلّفتنا البركة ساعة وأعطتنا أفضل صورة."
+			},
+			{
+				"who": "A",
+				"en": "The wildlife is the reason for the rules on the gate.",
+				"ar": "الكائنات البرية هي سبب القواعد على البوابة."
+			},
+			{
+				"who": "B",
+				"en": "The wildlife is also the reason nobody brought a radio.",
+				"ar": "الكائنات البرية أيضًا سبب عدم إحضار أحد مذياعًا."
+			},
+			{
+				"who": "A",
+				"en": "How far is the last mile?",
+				"ar": "كم يبلغ الميل الأخير؟"
+			},
+			{
+				"who": "B",
+				"en": "The last mile is the tiring one and it is also the quietest.",
+				"ar": "الميل الأخير هو المتعب وهو أيضًا الأهدأ."
+			},
+			{
+				"who": "A",
+				"en": "He slipped on the bridge and the flask went into the stream.",
+				"ar": "انزلق على الجسر وذهب الترمس إلى الجدول."
+			},
+			{
+				"who": "B",
+				"en": "Nobody is hurt, and the flask is a story now.",
+				"ar": "لا أحد مصاب، والترمس أصبح حكاية."
+			},
+			{
+				"who": "A",
+				"en": "Refresh everybody before the last part, not after it.",
+				"ar": "أنعش الجميع قبل الجزء الأخير لا بعده."
+			},
+			{
+				"who": "B",
+				"en": "Then the last part is a walk and not a punishment.",
+				"ar": "إذن الجزء الأخير مشي وليس عقابًا."
+			},
+			{
+				"who": "A",
+				"en": "Unpack the bags at the cars and count what came back unopened.",
+				"ar": "فرّغ الحقائب عند السيارات وأحصِ ما عاد غير مفتوح."
+			},
+			{
+				"who": "B",
+				"en": "Half of it came back unopened and all of it was carried.",
+				"ar": "نصفه عاد غير مفتوح وكله حُمل."
+			},
+			{
+				"who": "A",
+				"en": "Then next time the packing is a list and not a feeling.",
+				"ar": "إذن في المرة القادمة التجهيز قائمة لا إحساس."
+			},
+			{
+				"who": "B",
+				"en": "The farewell was four words and a hand on the shoulder.",
+				"ar": "كان الوداع أربع كلمات ويدًا على الكتف."
+			},
+			{
+				"who": "A",
+				"en": "And a handshake, which is the whole ceremony.",
+				"ar": "ومصافحة، وهي المراسم كلها."
+			},
+			{
+				"who": "B",
+				"en": "The brochure will say two hours again next year.",
+				"ar": "سيقول الكتيّب ساعتين مرة أخرى العام القادم."
+			},
+			{
+				"who": "A",
+				"en": "The brochure always says two hours, and the day always says six.",
+				"ar": "الكتيّب يقول دائمًا ساعتين، واليوم يقول دائمًا ستًا."
+			},
+			{
+				"who": "B",
+				"en": "Then we go out at six and the day agrees with us for once.",
+				"ar": "إذن نخرج في السادسة ويوافقنا اليوم مرة واحدة."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u38.ts
+var B2U38_AR = {
+	"B2U38-1": "خيار",
+	"B2U38-2": "خلاف",
+	"B2U38-3": "متحمّس",
+	"B2U38-4": "كتيّب",
+	"B2U38-5": "توقّع",
+	"B2U38-6": "يعطي تعليمات",
+	"B2U38-7": "يرافق",
+	"B2U38-8": "درب",
+	"B2U38-9": "شديد الانحدار",
+	"B2U38-10": "ميل",
+	"B2U38-11": "رسم مرور",
+	"B2U38-12": "يتشارك السيارة",
+	"B2U38-13": "يركب",
+	"B2U38-14": "مطلّ",
+	"B2U38-15": "جرف",
+	"B2U38-16": "جدول",
+	"B2U38-17": "بركة",
+	"B2U38-18": "كائنات برية",
+	"B2U38-19": "ضواحي",
+	"B2U38-20": "موحل",
+	"B2U38-21": "قارس",
+	"B2U38-22": "عطش",
+	"B2U38-23": "جوع",
+	"B2U38-24": "متعب",
+	"B2U38-25": "تجهيز",
+	"B2U38-26": "يفرّغ",
+	"B2U38-27": "توقّف",
+	"B2U38-28": "ينعش",
+	"B2U38-29": "يجلب",
+	"B2U38-30": "وداع",
+	"B2U38-31": "مصافحة",
+	"B2U38-32": "ينزلق",
+	"B2U38-33": "يحضر"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -74529,7 +75473,8 @@ var UNITS = [
 	B2U34,
 	B2U35,
 	B2U36,
-	B2U37
+	B2U37,
+	B2U38
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -74582,7 +75527,8 @@ var AR_FILES = {
 	B2U34: B2U34_AR,
 	B2U35: B2U35_AR,
 	B2U36: B2U36_AR,
-	B2U37: B2U37_AR
+	B2U37: B2U37_AR,
+	B2U38: B2U38_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -74646,7 +75592,8 @@ var D = {
 		B2U34_UNIT,
 		B2U35_UNIT,
 		B2U36_UNIT,
-		B2U37_UNIT
+		B2U37_UNIT,
+		B2U38_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -74703,7 +75650,8 @@ var D = {
 		...B2U34_GRAMMAR,
 		...B2U35_GRAMMAR,
 		...B2U36_GRAMMAR,
-		...B2U37_GRAMMAR
+		...B2U37_GRAMMAR,
+		...B2U38_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -74760,7 +75708,8 @@ var D = {
 		...B2U34_DIALOGUES,
 		...B2U35_DIALOGUES,
 		...B2U36_DIALOGUES,
-		...B2U37_DIALOGUES
+		...B2U37_DIALOGUES,
+		...B2U38_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -74817,7 +75766,8 @@ var D = {
 		...B2U34_PATTERNS,
 		...B2U35_PATTERNS,
 		...B2U36_PATTERNS,
-		...B2U37_PATTERNS
+		...B2U37_PATTERNS,
+		...B2U38_PATTERNS
 	]
 };
 // src/ar.ts
@@ -80951,6 +81901,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"I confess I also took the wrong bag home.\""
 		}
 	],
+	D207: [
+		{
+			q: "In Listening 1, why do they take the road without the toll?",
+			options: [
+				"Because the toll queue is twenty minutes.",
+				"Because the toll is closed.",
+				"Because the coach cannot stop there.",
+				"Because the brochure says so."
+			],
+			answer: 0,
+			why: "\"The toll is four pounds and the queue for it is twenty minutes.\""
+		},
+		{
+			q: "In Listening 1, what does the forecast give at two?",
+			options: [
+				"Rain.",
+				"Sun.",
+				"Wind.",
+				"Fog."
+			],
+			answer: 0,
+			why: "\"The forecast gives rain at two and sun at four.\""
+		},
+		{
+			q: "In Listening 1, when do they go out?",
+			options: [
+				"At six.",
+				"At nine.",
+				"At four.",
+				"At seven."
+			],
+			answer: 0,
+			why: "\"Then we go out at six and we are at the lake by nine.\""
+		}
+	],
+	D208: [
+		{
+			q: "In Listening 2, who has to fetch the missing person?",
+			options: [
+				"Sami.",
+				"Nour.",
+				"The driver of the second car.",
+				"Nobody, he arrives alone."
+			],
+			answer: 1,
+			why: "\"I will fetch him, and we lose fifteen minutes.\""
+		},
+		{
+			q: "In Listening 2, what decides the first stop?",
+			options: [
+				"The timetable.",
+				"Thirst.",
+				"The forecast.",
+				"The map."
+			],
+			answer: 1,
+			why: "\"Then thirst decides the first stop, not the timetable.\""
+		},
+		{
+			q: "In Listening 2, how long is the stopover in the village?",
+			options: [
+				"Ten minutes.",
+				"Twenty minutes.",
+				"An hour.",
+				"Two hours."
+			],
+			answer: 1,
+			why: "\"Twenty minutes in the shade and the second half is a different day.\""
+		}
+	],
+	D209: [
+		{
+			q: "In Listening 3, where does the path stop?",
+			options: [
+				"At the pond.",
+				"At the cliff.",
+				"At the bridge.",
+				"At the gate."
+			],
+			answer: 1,
+			why: "\"The path stops at the cliff, and the fence stops before it.\""
+		},
+		{
+			q: "In Listening 3, where do they cross the stream?",
+			options: [
+				"At the stones.",
+				"At the bridge.",
+				"At the gate.",
+				"They do not cross it."
+			],
+			answer: 1,
+			why: "\"Then we cross at the bridge and not at the stones.\""
+		},
+		{
+			q: "In Listening 3, what did the pond cost them?",
+			options: [
+				"An hour and the best photograph.",
+				"Two hours and a flask.",
+				"Nothing, they walked past it.",
+				"A mile of the trail."
+			],
+			answer: 0,
+			why: "\"The pond cost us an hour and gave us the best photograph.\""
+		}
+	],
 	D204: [
 		{
 			q: "In Listening 1, why is the second quote not cheaper?",
@@ -82921,6 +83976,18 @@ var LISTEN_ROLES = {
 		a: "أمل",
 		b: "شريف"
 	},
+	D207: {
+		a: "كريم",
+		b: "دينا"
+	},
+	D208: {
+		a: "سامي",
+		b: "نور"
+	},
+	D209: {
+		a: "راندا",
+		b: "تامر"
+	},
 	D205: {
 		a: "هالة",
 		b: "مجدي"
@@ -83163,6 +84230,9 @@ var DLG_AUDIO = {
 	D204: "/assets/D204-BVTzpPnv.mp3",
 	D205: "/assets/D205-BzOLgH0c.mp3",
 	D206: "/assets/D206-DTD7eZ5f.mp3",
+	D207: "/assets/D207-C_KVPZD7.mp3",
+	D208: "/assets/D208-S2ApzAeQ.mp3",
+	D209: "/assets/D209-DnBVvAFh.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -89920,6 +90990,181 @@ var B2U37_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u38exam.ts
+var B2U38_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The first ___ is the lake and the second is the hill.",
+		"options": [
+			"option",
+			"toll",
+			"cliff",
+			"pond"
+		],
+		"answer": 0,
+		"why": "The first option is the lake and the second is the hill."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ says two hours and the trail says four.",
+		"options": [
+			"forecast",
+			"brochure",
+			"viewpoint",
+			"stopover"
+		],
+		"answer": 1,
+		"why": "The brochure says two hours and the trail says four."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ part is the second mile and nobody warns you.",
+		"options": [
+			"muddy",
+			"steep",
+			"tiring",
+			"freezing"
+		],
+		"answer": 1,
+		"why": "The steep part is the second mile and nobody warns you."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "We ___ from the station at seven, so there are two cars.",
+		"options": [
+			"carpool",
+			"unpack",
+			"fetch",
+			"slip"
+		],
+		"answer": 0,
+		"why": "We carpool from the station at seven."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is the reason for the rules on the gate.",
+		"options": [
+			"wildlife",
+			"handshake",
+			"farewell",
+			"thirst"
+		],
+		"answer": 0,
+		"why": "The wildlife is the reason for the rules on the gate."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The path is ___ from Thursday, so the walk takes longer.",
+		"options": [
+			"steep",
+			"muddy",
+			"enthusiastic",
+			"tiring"
+		],
+		"answer": 1,
+		"why": "And the path is muddy from Thursday."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses need correctly?",
+		"options": [
+			"The route needs checking before Friday.",
+			"The route needs to check before Friday.",
+			"The route needs check before Friday.",
+			"The route needs checked before Friday."
+		],
+		"answer": 0,
+		"why": "need + -ing for the passive meaning."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence is correct about the car?",
+		"options": [
+			"The car needs to fill before the toll.",
+			"The car needs filling before the toll.",
+			"The car needs fill before the toll.",
+			"The car needs filled before the toll."
+		],
+		"answer": 1,
+		"why": "need + -ing when the car is acted on."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses go out correctly?",
+		"options": [
+			"We go out at six and the coach leaves at six fifteen.",
+			"We go out to the city at six.",
+			"We go out it at six.",
+			"We go out the building at six."
+		],
+		"answer": 0,
+		"why": "go out takes no object and no to + place."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence is correct?",
+		"options": [
+			"It was too wet to go out, so we stayed in the hall.",
+			"It was too wet to go out to the hall.",
+			"It was too wet to go out it.",
+			"It was too wet to go out the door and stay in."
+		],
+		"answer": 0,
+		"why": "go out with no object."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why do they take the road without the toll?",
+		"options": [
+			"Because the toll queue is twenty minutes.",
+			"Because the toll is closed.",
+			"Because the coach cannot stop there.",
+			"Because the brochure says so."
+		],
+		"answer": 0,
+		"why": "\"The toll is four pounds and the queue for it is twenty minutes.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, who has to fetch the missing person?",
+		"options": [
+			"Sami.",
+			"Nour.",
+			"The driver of the second car.",
+			"Nobody, he arrives alone."
+		],
+		"answer": 1,
+		"why": "\"I will fetch him, and we lose fifteen minutes.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what did the pond cost them?",
+		"options": [
+			"An hour and the best photograph.",
+			"Two hours and a flask.",
+			"Nothing, they walked past it.",
+			"A mile of the trail."
+		],
+		"answer": 0,
+		"why": "\"The pond cost us an hour and gave us the best photograph.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -89984,7 +91229,8 @@ var UNIT_DIALOGUE = {
 	B2U34: "D195",
 	B2U35: "D198",
 	B2U36: "D201",
-	B2U37: "D204"
+	B2U37: "D204",
+	B2U38: "D207"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -90318,6 +91564,11 @@ var UNIT_TEXTS = {
 		"D204",
 		"D205",
 		"D206"
+	],
+	B2U38: [
+		"D207",
+		"D208",
+		"D209"
 	]
 };
 // src/UnitExam.tsx
@@ -90373,6 +91624,7 @@ function buildItems(unitId) {
 	if (unitId === "B2U35") return B2U35_EXAM.map(resolveStored);
 	if (unitId === "B2U36") return B2U36_EXAM.map(resolveStored);
 	if (unitId === "B2U37") return B2U37_EXAM.map(resolveStored);
+	if (unitId === "B2U38") return B2U38_EXAM.map(resolveStored);
 	if (unitId === "B2U33") return B2U33_EXAM.map(resolveStored);
 	if (unitId === "B2U32") return B2U32_EXAM.map(resolveStored);
 	if (unitId === "B2U31") return B2U31_EXAM.map(resolveStored);

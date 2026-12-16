@@ -1597,6 +1597,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does Mariam say about the hole?", options: ["The hole is the detail that helps.", "The hole means it cannot be claimed.", "The hole was not described.", "The hole makes it worthless."], answer: 0, why: "\"The hole is the detail that helps. Nobody describes the hole.\"" },
         { q: "In Listening 3, what does Salma confess?", options: ["That she took the wrong bag home.", "That she lost the glove.", "That she lied about the hole.", "That she works in the shop."], answer: 0, why: "\"I confess I also took the wrong bag home.\"" },
     ],
+    D207: [
+        { q: "In Listening 1, why do they take the road without the toll?", options: ["Because the toll queue is twenty minutes.", "Because the toll is closed.", "Because the coach cannot stop there.", "Because the brochure says so."], answer: 0, why: "\"The toll is four pounds and the queue for it is twenty minutes.\"" },
+        { q: "In Listening 1, what does the forecast give at two?", options: ["Rain.", "Sun.", "Wind.", "Fog."], answer: 0, why: "\"The forecast gives rain at two and sun at four.\"" },
+        { q: "In Listening 1, when do they go out?", options: ["At six.", "At nine.", "At four.", "At seven."], answer: 0, why: "\"Then we go out at six and we are at the lake by nine.\"" },
+    ],
+    D208: [
+        { q: "In Listening 2, who has to fetch the missing person?", options: ["Sami.", "Nour.", "The driver of the second car.", "Nobody, he arrives alone."], answer: 1, why: "\"I will fetch him, and we lose fifteen minutes.\"" },
+        { q: "In Listening 2, what decides the first stop?", options: ["The timetable.", "Thirst.", "The forecast.", "The map."], answer: 1, why: "\"Then thirst decides the first stop, not the timetable.\"" },
+        { q: "In Listening 2, how long is the stopover in the village?", options: ["Ten minutes.", "Twenty minutes.", "An hour.", "Two hours."], answer: 1, why: "\"Twenty minutes in the shade and the second half is a different day.\"" },
+    ],
+    D209: [
+        { q: "In Listening 3, where does the path stop?", options: ["At the pond.", "At the cliff.", "At the bridge.", "At the gate."], answer: 1, why: "\"The path stops at the cliff, and the fence stops before it.\"" },
+        { q: "In Listening 3, where do they cross the stream?", options: ["At the stones.", "At the bridge.", "At the gate.", "They do not cross it."], answer: 1, why: "\"Then we cross at the bridge and not at the stones.\"" },
+        { q: "In Listening 3, what did the pond cost them?", options: ["An hour and the best photograph.", "Two hours and a flask.", "Nothing, they walked past it.", "A mile of the trail."], answer: 0, why: "\"The pond cost us an hour and gave us the best photograph.\"" },
+    ],
     D204: [
         { q: "In Listening 1, why is the second quote not cheaper?", options: ["Because it covers more work.", "Because it is a longer document.", "Because the first quote was wrong.", "Because the bank refused it."], answer: 0, why: "\"Then the second is not cheaper, it is only larger.\"" },
         { q: "In Listening 1, what is on page nine?", options: ["The exclusion about the shed.", "The declaration.", "The price of the survey.", "The broker's signature."], answer: 0, why: "\"The exclusion is on page nine, and page nine is where the money is.\"" },
@@ -1958,6 +1973,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D198: { a: 'يارا', b: 'عمر' },
     D201: { a: 'داليا', b: 'هاني' },
     D204: { a: 'أمل', b: 'شريف' },
+    D207: { a: 'كريم', b: 'دينا' },
+    D208: { a: 'سامي', b: 'نور' },
+    D209: { a: 'راندا', b: 'تامر' },
     D205: { a: 'هالة', b: 'مجدي' },
     D206: { a: 'نبيل', b: 'ياسمين' },
     D202: { a: 'رانيا', b: 'فادي' },
