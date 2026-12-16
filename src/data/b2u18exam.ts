@@ -136,7 +136,7 @@ export const B2U18_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does Nour tell Samir not to open up the back?",
+        "prompt": "In Listening 1, why does the man tell the woman not to open up the back?",
         "options": [
             "The guarantee is gone the moment he does.",
             "The back is too heavy for one person.",

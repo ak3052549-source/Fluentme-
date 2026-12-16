@@ -164,7 +164,7 @@ export const B2U8_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does Huda decide about the questions and the thanks?",
+        "prompt": "In Listening 3, what does the woman decide about the questions and the thanks?",
         "options": [
             "She cuts both the thanks and the questions entirely.",
             "She keeps the thanks and cuts the questions to two.",

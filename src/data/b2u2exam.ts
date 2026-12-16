@@ -160,8 +160,8 @@ export const B2U2_EXAM = [
         "prompt": "In Listening 2, why does the agent want photos of the crack and the scratch?",
         "options": [
             "To send them to the owner with a complaint about the state of the flat.",
-            "To record the condition so Samir is not charged for damage he did not cause.",
-            "To prove that the flat was empty for the whole month before Samir moved in.",
+            "To record the condition so the tenant is not charged for damage he did not cause.",
+            "To prove that the flat was empty for the whole month before the tenant moved in.",
             "To show the landlord that the lease should be cancelled before the move."
         ],
         "answer": 1,

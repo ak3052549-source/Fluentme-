@@ -164,7 +164,7 @@ export const B2U15_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, why does Dalia accept the steel gear?",
+        "prompt": "In Listening 3, why does the man accept the steel gear?",
         "options": [
             "A returned unit costs more than the gear does.",
             "The buyer asked for steel on the second order.",

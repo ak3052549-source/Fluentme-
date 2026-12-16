@@ -136,7 +136,7 @@ export const B2U29_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does Salma say the swelling is not?",
+        "prompt": "In Listening 1, what does the man say the swelling is not?",
         "options": [
             "The measure.",
             "The bruise.",
@@ -150,7 +150,7 @@ export const B2U29_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, how does Tarek tell sore from damaged?",
+        "prompt": "In Listening 2, how does the man tell sore from damaged?",
         "options": [
             "Sore arrives the next day and leaves in two; damaged arrives at once and stays.",
             "Sore stays for a week after the run, and damaged leaves within a single day.",
@@ -164,7 +164,7 @@ export const B2U29_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does Hana tell Mariam to do about the four kilometres?",
+        "prompt": "In Listening 3, what does the man tell the woman to do about the four kilometres?",
         "options": [
             "Run them twice a week and no further.",
             "Stay away from them for three weeks.",

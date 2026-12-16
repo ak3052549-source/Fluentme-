@@ -136,7 +136,7 @@ export const B2U24_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does Nadia ask for this week and this year?",
+        "prompt": "In Listening 1, what does the woman ask for this week and this year?",
         "options": [
             "The door opened this week and the builder this year.",
             "The ramp this week and the door at the end of the year.",
@@ -164,7 +164,7 @@ export const B2U24_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does Nadia ask to be written on the new sign?",
+        "prompt": "In Listening 3, what does the woman ask to be written on the new sign?",
         "options": [
             "The door that is open, the desk that is here, and the person who will step in.",
             "The opening hours, the ticket price for the season, and the name of the desk.",

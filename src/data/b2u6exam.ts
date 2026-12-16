@@ -135,10 +135,10 @@ export const B2U6_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does Hala say is the real barrier?",
+        "prompt": "In Listening 1, what does the woman say is the real barrier?",
         "options": [
             "The number of invoices that arrive before the weekend.",
-            "The supervision that is taking Omar's mornings.",
+            "The supervision that is taking the man's mornings.",
             "The client's calls at the end of every working day.",
             "The open-plan desk that gives him no quiet hour."
         ],
@@ -149,7 +149,7 @@ export const B2U6_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does Omar refuse to promise Friday?",
+        "prompt": "In Listening 2, why does the man refuse to promise Friday?",
         "options": [
             "He wants a longer holiday before the figures arrive.",
             "The figures have not arrived and a margin is not a promise.",
@@ -163,7 +163,7 @@ export const B2U6_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does Omar say the problem was with the new starters?",
+        "prompt": "In Listening 3, what does the man say the problem was with the new starters?",
         "options": [
             "They need more training in writing before the next release.",
             "They are leaving the company for a better paid job in March.",

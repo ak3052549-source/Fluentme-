@@ -150,7 +150,7 @@ export const B2U12_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does Tarek owe six hundred on the card?",
+        "prompt": "In Listening 2, why does the man owe six hundred on the card?",
         "options": [
             "Two charges came after he paid the amount he saw.",
             "He forgot to pay the card at all this month.",
@@ -164,7 +164,7 @@ export const B2U12_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the adviser ask Nadia to do first?",
+        "prompt": "In Listening 3, what does the adviser ask the first woman to do first?",
         "options": [
             "Open the account and pay five hundred.",
             "Close the pot at home.",

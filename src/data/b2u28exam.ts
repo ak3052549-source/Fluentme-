@@ -150,7 +150,7 @@ export const B2U28_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does Rami refuse to polish the frame?",
+        "prompt": "In Listening 2, why does the woman refuse to polish the frame?",
         "options": [
             "The polish is too expensive for the museum's budget this year.",
             "A broken frame is a document, and a rebuilt one is furniture.",
@@ -164,7 +164,7 @@ export const B2U28_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does Nadia want the museum to do?",
+        "prompt": "In Listening 3, what does the woman want the museum to do?",
         "options": [
             "Open the archive on Wednesdays for the school.",
             "Bring back the panel with the two names.",

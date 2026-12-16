@@ -164,7 +164,7 @@ export const B2U17_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, why does Hoda put the lining in the same paper as the restriction?",
+        "prompt": "In Listening 3, why does the woman put the lining in the same paper as the restriction?",
         "options": [
             "One vote carries both, and the restriction carries the lining through.",
             "The lining is cheaper than the restriction and easier to pass alone.",

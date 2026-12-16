@@ -136,7 +136,7 @@ export const B2U14_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does Bassem offer to keep the old price?",
+        "prompt": "In Listening 1, what does the man offer to keep the old price?",
         "options": [
             "Two pallets, and only two.",
             "One pallet and a half, delivered in March.",
@@ -150,7 +150,7 @@ export const B2U14_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does Hala say is the real problem with the stock?",
+        "prompt": "In Listening 2, what does the first woman say is the real problem with the stock?",
         "options": [
             "The quantity on the shelf.",
             "The distributor's delivery day.",
@@ -164,7 +164,7 @@ export const B2U14_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, where does Hala want the discount instead?",
+        "prompt": "In Listening 3, where does the woman want the discount instead?",
         "options": [
             "On the second jar.",
             "On the pallet.",

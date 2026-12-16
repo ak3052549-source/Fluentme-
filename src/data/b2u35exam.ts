@@ -150,7 +150,7 @@ export const B2U35_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does Hoda say the parsley is?",
+        "prompt": "In Listening 2, what does the woman say the parsley is?",
         "options": [
             "The last ingredient to go into the dish at the end.",
             "The difference a small thing makes to a plain dish.",

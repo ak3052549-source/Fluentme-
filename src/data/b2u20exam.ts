@@ -136,7 +136,7 @@ export const B2U20_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does Mariam refuse the word thousands?",
+        "prompt": "In Listening 1, why does the woman refuse the word thousands?",
         "options": [
             "The reporter counted four hundred at the gate and she trusts him.",
             "The ministry refuses to comment on any number at all today.",
@@ -150,7 +150,7 @@ export const B2U20_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, how does Mariam know the video is not from here?",
+        "prompt": "In Listening 2, how does the first woman know the video is not from here?",
         "options": [
             "The shadows are two hours out and the ground is dry after rain.",
             "The account has no name on it and was created only this week.",
@@ -164,7 +164,7 @@ export const B2U20_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, why does Mariam say \"officially\" is not a correction?",
+        "prompt": "In Listening 3, why does the woman say \"officially\" is not a correction?",
         "options": [
             "It passed on a figure without checking it, and left the error standing.",
             "The ministry never used the word in any statement it made that day.",

@@ -136,7 +136,7 @@ export const B2U10_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does Youssef say the fourth slide should be?",
+        "prompt": "In Listening 1, what does the man say the fourth slide should be?",
         "options": [
             "The graph with three years on it.",
             "One number alone.",
@@ -150,7 +150,7 @@ export const B2U10_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does Youssef say about the analogy?",
+        "prompt": "In Listening 2, what does the man say about the analogy?",
         "options": [
             "Use it twice, not four times.",
             "Drop it completely.",

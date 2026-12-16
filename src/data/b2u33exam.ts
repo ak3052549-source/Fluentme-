@@ -136,7 +136,7 @@ export const B2U33_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does Salma write Rami's street instead of his identity number?",
+        "prompt": "In Listening 1, why does the woman write the man's street instead of his identity number?",
         "options": [
             "Because the papers burned with the flat.",
             "Because he forgot the number in the rush.",
@@ -150,7 +150,7 @@ export const B2U33_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does Nadia say about the pipes?",
+        "prompt": "In Listening 2, what does the woman say about the pipes?",
         "options": [
             "They are a Monday problem.",
             "They will freeze tonight.",
@@ -164,7 +164,7 @@ export const B2U33_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, why does Mariam refuse to break the cupboard open?",
+        "prompt": "In Listening 3, why does the woman refuse to break the cupboard open?",
         "options": [
             "It takes an hour and it keeps the cupboard.",
             "The blankets are not in it any more, she says.",

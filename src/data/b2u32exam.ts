@@ -136,12 +136,12 @@ export const B2U32_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what did Mariam actually tell the group?",
+        "prompt": "In Listening 1, what did the man actually tell the group?",
         "options": [
-            "That Hana had got the job.",
-            "That Hana had an interview.",
-            "That Hana had told her mother.",
-            "That Hana wanted space."
+            "That the woman had got the job.",
+            "That the woman had an interview.",
+            "That the woman had told her mother.",
+            "That the woman wanted space."
         ],
         "answer": 1,
         "why": "\"I told them you had an interview. Not that you got it.\"",
@@ -150,7 +150,7 @@ export const B2U32_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does Rami reject the first apology?",
+        "prompt": "In Listening 2, why does the man reject the first apology?",
         "options": [
             "It is a report about his feelings, not an apology.",
             "It is too late to count as an apology at all.",
@@ -164,12 +164,12 @@ export const B2U32_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what is the third thing Nadia asks for?",
+        "prompt": "In Listening 3, what is the third thing the woman asks for?",
         "options": [
-            "That Salma stops telling her news.",
-            "That Salma stops sending messages after eleven.",
+            "That the other speaker stops telling her news.",
+            "That the other speaker stops sending messages after eleven.",
             "That space comes with a date.",
-            "That Salma apologises for the gossip."
+            "That the other speaker apologises for the gossip."
         ],
         "answer": 2,
         "why": "\"When I ask for space, it is not leaving. I will give you a date.\"",

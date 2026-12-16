@@ -136,7 +136,7 @@ export const B2U27_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the director ask Nadia to do at the entrance?",
+        "prompt": "In Listening 1, what does the director ask the woman to do at the entrance?",
         "options": [
             "Take one step forward and hold it.",
             "Stand still and let the room wait.",
@@ -150,7 +150,7 @@ export const B2U27_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does Salma say about a guessed cue?",
+        "prompt": "In Listening 2, what does the woman say about a guessed cue?",
         "options": [
             "It is better than a late one.",
             "It is worse than a late one.",
@@ -164,7 +164,7 @@ export const B2U27_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does Mariam say about standing out?",
+        "prompt": "In Listening 3, what does the man say about standing out?",
         "options": [
             "It is never the one who decided to.",
             "It is always the loudest actor.",

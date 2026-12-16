@@ -136,7 +136,7 @@ export const B2U19_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why are the page numbers in Hala's notes wrong?",
+        "prompt": "In Listening 1, why are the page numbers in the woman's notes wrong?",
         "options": [
             "The catalogue lists the second edition and the shelf has the first.",
             "The book was reprinted with new page numbers in the spring.",

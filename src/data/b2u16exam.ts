@@ -164,7 +164,7 @@ export const B2U16_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does Nadia ask for?",
+        "prompt": "In Listening 3, what does the woman ask for?",
         "options": [
             "A second way to send the file, by message.",
             "A new browser that works on the old phones.",

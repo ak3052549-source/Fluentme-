@@ -136,12 +136,12 @@ export const B2U26_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does Mariam say about the bowls that are not straight?",
+        "prompt": "In Listening 1, what does the man say about the bowls that are not straight?",
         "options": [
-            "She keeps them, and a collector would keep neither.",
-            "She gives them to the society at the end of the year.",
+            "He keeps them, and a collector would keep neither.",
+            "He gives them to the society at the end of the year.",
             "The kiln broke them in the second firing of the week.",
-            "She has no cupboard left in the workshop for them."
+            "He has no cupboard left in the workshop for them."
         ],
         "answer": 0,
         "why": "\"The straight ones are in the cupboard. These are the ones I keep, and a collector would keep neither.\"",
@@ -150,7 +150,7 @@ export const B2U26_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does Tarek say about the first evening at the club?",
+        "prompt": "In Listening 2, what does the man say about the first evening at the club?",
         "options": [
             "It costs thirty.",
             "It is free.",
@@ -164,7 +164,7 @@ export const B2U26_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does Hana say browsing the market is?",
+        "prompt": "In Listening 3, what does the woman say browsing the market is?",
         "options": [
             "A plan with a list.",
             "The best part of Saturday.",

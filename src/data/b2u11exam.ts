@@ -136,7 +136,7 @@ export const B2U11_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what is the incentive Hassan describes?",
+        "prompt": "In Listening 1, what is the incentive the man describes?",
         "options": [
             "Two per cent off if they pay within ten days.",
             "A lower price on the second pallet of the order.",
@@ -150,7 +150,7 @@ export const B2U11_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does Farida offer instead of moving the payment date?",
+        "prompt": "In Listening 2, what does the woman offer instead of moving the payment date?",
         "options": [
             "A larger deposit.",
             "A lower deposit.",

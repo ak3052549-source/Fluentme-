@@ -155,7 +155,7 @@ export const B2U3_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why is Youssef glad that Dina knocked on his door?",
+        "prompt": "In Listening 2, why is the man glad that the woman knocked on his door?",
         "options": [
             "He would rather hear it from her than find another note.",
             "He had not heard the television because the sound was already off.",
@@ -169,7 +169,7 @@ export const B2U3_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what limit do Youssef and Rana agree for the guest?",
+        "prompt": "In Listening 3, what limit do the two speakers agree for the guest?",
         "options": [
             "She can stay as long as she needs to find a flat of her own.",
             "She must leave that night and come back at the weekend.",

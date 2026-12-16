@@ -136,7 +136,7 @@ export const B2U36_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does Dalia call the hazard in three flats?",
+        "prompt": "In Listening 1, what does the woman call the hazard in three flats?",
         "options": [
             "The paint.",
             "The chip pan.",

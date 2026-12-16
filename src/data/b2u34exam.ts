@@ -136,7 +136,7 @@ export const B2U34_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does Hana call the form?",
+        "prompt": "In Listening 1, what does the man call the form?",
         "options": [
             "The burden, not the loss.",
             "The exception, not the rule.",
@@ -164,7 +164,7 @@ export const B2U34_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does Mariam say the hole in the scarf is?",
+        "prompt": "In Listening 3, what does the man say the hole in the scarf is?",
         "options": [
             "The detail that helps.",
             "The reason it cannot be claimed.",

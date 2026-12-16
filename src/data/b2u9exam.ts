@@ -150,7 +150,7 @@ export const B2U9_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does Nabil tell Rania to be careful with one sentence?",
+        "prompt": "In Listening 2, why does the woman tell the man to be careful with one sentence?",
         "options": [
             "It sounds like a threat in that room.",
             "It is too long for the briefing.",

@@ -164,7 +164,7 @@ export const B2U37_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does Nabil say about suing over a clause?",
+        "prompt": "In Listening 3, what does the woman say about suing over a clause?",
         "options": [
             "It is the fastest way to be paid.",
             "It costs more than the excess.",

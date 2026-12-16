@@ -136,7 +136,7 @@ export const B2U13_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does Sami want this location?",
+        "prompt": "In Listening 1, why does the man want this location?",
         "options": [
             "Because the bus stops there.",
             "Because the rent is four thousand.",
@@ -164,7 +164,7 @@ export const B2U13_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does Nour say about the promotion?",
+        "prompt": "In Listening 3, what does the man say about the promotion?",
         "options": [
             "It brought eleven people in and paid for itself.",
             "The free coffee costs more than the sandwich earns.",

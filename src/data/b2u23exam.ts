@@ -150,7 +150,7 @@ export const B2U23_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does Hana move the learner from Friday to Monday?",
+        "prompt": "In Listening 2, why does the woman move the learner from Friday to Monday?",
         "options": [
             "Monday is quiet, and quiet is where you learn.",
             "Friday is the learner's day off in the rota.",
@@ -164,7 +164,7 @@ export const B2U23_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does Hana ask for before accepting the post?",
+        "prompt": "In Listening 3, what does the woman ask for before accepting the post?",
         "options": [
             "The first month's responsibilities written down.",
             "A higher salary and a title to match the work.",

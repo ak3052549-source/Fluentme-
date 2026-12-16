@@ -152,12 +152,12 @@ export const B2U38_EXAM = [
         "en": true,
         "prompt": "In Listening 2, who has to fetch the missing person?",
         "options": [
-            "Sami.",
-            "Nour.",
+            "The man.",
+            "The woman.",
             "The driver of the second car.",
             "Nobody, he arrives alone."
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "\"I will fetch him, and we lose fifteen minutes.\"",
         "listenIndex": 2
     },
