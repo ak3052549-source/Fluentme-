@@ -46,8 +46,8 @@ export const B2U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "She is junior, and she is eager, and eager covers a lot.",
-                "ar": "هي حديثة، وهي متحمّسة، والحماس يغطي الكثير."
+                "en": "She is junior and she is eager, and eagerness covers a lot at the start.",
+                "ar": "هي حديثة وهي متحمّسة، والحماس يغطي الكثير في البداية."
             },
             {
                 "who": "A",
@@ -279,8 +279,8 @@ export const B2U23_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I would be sitting in meetings instead of on the floor, and I would be less qualified for the job I am good at.",
-                "ar": "سأجلس في الاجتماعات بدلًا من أرض العمل، وأصير أقل جدارة بالعمل الذي أُتقنه."
+                "en": "I would be sitting in meetings instead of on the floor, and I would be more qualified on paper and worse at the job.",
+                "ar": "سأجلس في الاجتماعات بدلًا من أرض العمل، وأصير أكثر جدارة على الورق وأسوأ في العمل."
             },
             {
                 "who": "B",

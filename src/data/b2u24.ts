@@ -51,7 +51,7 @@ export const B2U24 = [
         "en": "slope",
         "pos": "اسم",
         "sense": "the ground that rises, and how much",
-        "ex_en": "The slope is one in eight, which is a ramp for a chair and a wall for a person pushing it.",
+        "ex_en": "The slope is one in eight, which is too steep for a chair and a wall for the person pushing it.",
         "ex_ar": "الميل واحد إلى ثمانية، وهو منحدر للكرسي وجدار لمن يدفعه.",
         "section": "B2U24S1",
         "src": "open-profile-selection"

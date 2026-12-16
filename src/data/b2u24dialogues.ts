@@ -160,8 +160,8 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two of the performers use a wheelchair, and one of them is disabled, which the programme does not mention.",
-                "ar": "اثنان من الفنانين يستخدمان كرسيًا متحركًا، وأحدهما من ذوي الإعاقة، وهو ما لا يذكره البرنامج."
+                "en": "Two of the performers use a wheelchair, and the programme does not mention that they are disabled.",
+                "ar": "اثنان من الفنانين يستخدمان كرسيًا متحركًا، والبرنامج لا يذكر أنهما من ذوي الإعاقة."
             },
             {
                 "who": "B",
@@ -180,8 +180,8 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "You move it to the floor and the crowd of three hundred cannot see.",
-                "ar": "تنقله إلى الأرض والحشد، وعدده ثلاثمئة، لا يرى."
+                "en": "You move it to the floor and the three hundred people in the crowd cannot see.",
+                "ar": "تنقله إلى الأرض، وثلاثمئة شخص في الحشد لا يرون."
             },
             {
                 "who": "B",
@@ -314,8 +314,8 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The sign is no use to a blind visitor at all, and that leaves them helpless at the door.",
-                "ar": "اللافتة لا تنفع الزائر الكفيف إطلاقًا، وذلك يتركه عاجزًا عند الباب."
+                "en": "The sign is no use to a blind visitor at all, and that leaves her helpless at the door.",
+                "ar": "اللافتة لا تنفع الزائرة الكفيفة إطلاقًا، وذلك يتركها عاجزة عند الباب."
             },
             {
                 "who": "B",

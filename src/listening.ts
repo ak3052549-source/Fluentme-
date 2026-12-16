@@ -1574,7 +1574,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D166: [
         { q: "In Listening 2, why does the aisle have to be cleared?", options: ["Two chairs for the sponsors are standing in it.", "The aisle is too narrow for the seats.", "The performers need it for the stage.", "The audience walks through it at the interval."], answer: 0, why: "\"the aisle cleared of the two chairs\" and \"The sponsors can sit in row two.\"" },
-        { q: "What does Nadia say about the performers?", options: ["Two of them use a chair.", "They need a higher stage.", "They cannot hear the echo.", "They asked for more lighting."], answer: 0, why: "\"Two of the performers use a wheelchair, and one of them is disabled, which the programme does not mention.\"" },
+        { q: "What does Nadia say about the performers?", options: ["Two of them use a chair.", "They need a higher stage.", "They cannot hear the echo.", "They asked for more lighting."], answer: 0, why: "\"Two of the performers use a wheelchair, and the programme does not mention that they are disabled.\"" },
         { q: "What does the echo do?", options: ["It impairs hearing for the back six rows.", "It makes the stage too loud.", "It stops the captions working.", "It empties the balcony."], answer: 0, why: "\"The echo impairs hearing for the back six rows.\"" },
     ],
     D167: [
@@ -1805,7 +1805,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D173: [
         { q: "In Listening 3, what does Hana refuse to allow on Saturday?", options: ["The market.", "An alarm.", "The bread.", "The coast."], answer: 1, why: "\"In that order, and no alarm.\"" },
         { q: "In Listening 3, what does Hana suggest they do at the market?", options: ["Browse it, and call the camera photography.", "Buy the bread there.", "Skip it and sleep in.", "Meet Mariam at nine."], answer: 0, why: "\"you could bring the camera and call it photography.\"" },
-        { q: "In Listening 3, what happened the last time Mariam asked Hana to bring something?", options: ["Hana bought bread for eleven people.", "Hana baked bread and nobody believed it was hers.", "Hana forgot the bread.", "Hana brought eleven loaves."], answer: 1, why: "\"I brought it, and I showed off by baking it, and nobody believed it was mine.\"" },
+        { q: "In Listening 3, what happened the last time Mariam asked Hana to bring something?", options: ["Hana bought bread for eleven people.", "Hana baked bread and nobody believed it was hers.", "Hana forgot the bread.", "Hana brought eleven loaves."], answer: 1, why: "\"I brought it and I boasted about baking it, and nobody believed it was mine.\"" },
     ],
     D168: [
         { q: "In Listening 1, why is the connection lost?", options: ["The nine o'clock leaves from a platform that is closed.", "The train is on time and the connection is late.", "The conductor took the wrong ticket.", "The coach leaves from the front."], answer: 0, why: "\"The nine o'clock departs from four, and four is closed.\"" },

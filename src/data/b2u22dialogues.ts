@@ -151,8 +151,8 @@ export const B2U22_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Six. Two were hired in the same week, with unemployment at nine in this town.",
-                "ar": "ستة. ووظّفوا اثنين في الأسبوع نفسه، والبطالة في هذه البلدة تسعة."
+                "en": "Six. Two were hired in the same week, with unemployment at nine per cent in this town.",
+                "ar": "ستة. ووظّفوا اثنين في الأسبوع نفسه، والبطالة في هذه البلدة تسعة في المئة."
             },
             {
                 "who": "A",

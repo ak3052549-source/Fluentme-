@@ -945,11 +945,11 @@
   "text": "There are eleven stairs to the hall and no other way in"
  },
  "B2U24S-5-sentence.mp3": {
-  "bytes": 83217,
-  "key": "43102a77d9a2745c8bea2085507da692",
-  "sha256": "ae2f5621db3193596e56c2c03199ef9b2683887dd1993e91c6d327304874308b",
+  "bytes": 84889,
+  "key": "99bd6f43f65281df38b02a7fdd024c15",
+  "sha256": "f89a7a5c3f1dfd4edb62e9ba491da49341bb3e5c7f37864b94c8186a308a71f5",
   "slot": "sentence",
-  "text": "The slope is one in eight, which is a ramp for a chair and a wall for a person pushing it"
+  "text": "The slope is one in eight, which is too steep for a chair and a wall for the person pushing it."
  },
  "B2U24S-6-sentence.mp3": {
   "bytes": 47691,

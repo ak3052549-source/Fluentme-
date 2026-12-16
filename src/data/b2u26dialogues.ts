@@ -329,8 +329,8 @@ export const B2U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I brought it, and I showed off by baking it, and nobody believed it was mine.",
-                "ar": "أحضرته، وتفاخرت بخبزي، ولم يصدّق أحد أنه من صنعي."
+                "en": "I brought it and I boasted about baking it, and nobody believed it was mine.",
+                "ar": "أحضرته وتفاخرت بأنني خبزته، ولم يصدّق أحد أنه من صنعي."
             },
             {
                 "who": "A",

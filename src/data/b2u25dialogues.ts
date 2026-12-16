@@ -26,8 +26,8 @@ export const B2U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "There is a fault in the transmission of the train ahead.",
-                "ar": "هناك عطل في ناقل الحركة في القطار أمامنا."
+                "en": "The train ahead has a fault in its transmission.",
+                "ar": "القطار الذي أمامنا فيه عطل في ناقل الحركة."
             },
             {
                 "who": "A",
