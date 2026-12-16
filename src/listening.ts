@@ -1582,6 +1582,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
         { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
     ],
+    D192: [
+        { q: "In Listening 1, how many people is the hall meant to hold?", options: ["Forty.", "Fifty-one.", "Nine.", "Thirty."], answer: 0, why: "\"The list is at forty and the hall holds forty.\"" },
+        { q: "In Listening 1, why does Salma write the street instead of an identity number?", options: ["Because the papers burned with the flat.", "Because he forgot the number.", "Because the translator is late.", "Because he is not on the list."], answer: 0, why: "\"I have no identity papers. They are in the flat.\" and the flat burned." },
+        { q: "In Listening 1, why does the sister's line need a translator?", options: ["Her daughter is a minor and the father must be named.", "She cannot read.", "The form is in another language only.", "She arrived without papers."], answer: 0, why: "\"Her daughter is a minor, so we need the father named.\"" },
+    ],
+    D193: [
+        { q: "In Listening 2, how many people are in a dormitory built for forty?", options: ["Forty.", "Fifty-one.", "Nine.", "Sixty."], answer: 1, why: "\"Fifty-one, and four of them are children under five.\"" },
+        { q: "In Listening 2, what does Nadia say about the frozen pipes?", options: ["They are a Monday problem.", "They are the real emergency.", "They will not freeze.", "They are already fixed."], answer: 0, why: "\"The pipes are a Monday problem. Tonight is a tonight problem.\"" },
+        { q: "In Listening 2, what does Nadia say is the real emergency?", options: ["The heating.", "Sanitation.", "The list.", "The door."], answer: 1, why: "\"That is the real emergency. One illness in a room of fifty becomes nine by Sunday.\"" },
+    ],
+    D194: [
+        { q: "In Listening 3, how many of the forty cartons are the same soup?", options: ["Ten.", "Twenty.", "Thirty.", "Forty."], answer: 2, why: "\"Forty cartons, and thirty of them are the same soup.\"" },
+        { q: "In Listening 3, how does the distribution work?", options: ["By the list, one carton per family.", "By need, as people arrive.", "By age of the children.", "By the translator's decision."], answer: 0, why: "\"By the list, one carton per family, and the list is in order of arrival.\"" },
+        { q: "In Listening 3, why does Mariam want the depot at seven rather than eight?", options: ["Because at eight it is a queue and at seven it is a door.", "Because the depot closes at eight.", "Because the blankets arrive at seven.", "Because the volunteers start at seven."], answer: 0, why: "\"Because at eight the depot is a queue and at seven it is a door.\"" },
+    ],
     D189: [
         { q: "In Listening 1, what did Mariam actually tell the group?", options: ["That Hana had got the job.", "That Hana had an interview.", "That Hana had told her mother.", "That Hana wanted space."], answer: 1, why: "\"I told them you had an interview. Not that you got it.\"" },
         { q: "In Listening 1, what hurt Mariam?", options: ["The message Hana wrote.", "The interview.", "The week of silence.", "The group chat."], answer: 0, why: "\"The message is what hurt. Not the interview.\"" },
@@ -1874,6 +1889,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D189: { a: 'هناء', b: 'مريم' },
     D190: { a: 'طارق', b: 'رامي' },
     D191: { a: 'نادية', b: 'سلمى' },
+    D192: { a: 'سلمى', b: 'رامي' },
+    D193: { a: 'نادية', b: 'طارق' },
+    D194: { a: 'مريم', b: 'هناء' },
     D169: { a: 'رامي', b: 'سلمى' },
     D170: { a: 'رامي', b: 'الموظّفة' },
     D123: { a: 'سلمى', b: 'يوسف' },

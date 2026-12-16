@@ -42089,6 +42089,950 @@ var B2U32_AR = {
 	"B2U32-32": "ينفصل",
 	"B2U32-33": "يضايق"
 };
+// src/data/b2u33.ts
+var B2U33 = [
+	{
+		"id": "B2U33-1",
+		"unit": "B2U33",
+		"en": "fire",
+		"pos": "اسم",
+		"sense": "the event that empties a building and fills a hall",
+		"ex_en": "The fire took one flat, and by eleven the hall held fifty people",
+		"ex_ar": "أخذ الحريق شقة واحدة، وفي الحادية عشرة كان في القاعة خمسون شخصًا.",
+		"section": "B2U33S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-2",
+		"unit": "B2U33",
+		"en": "stranger",
+		"pos": "اسم",
+		"sense": "the person at the door nobody has met",
+		"ex_en": "A stranger at the door is a guest, and a stranger inside the building is a risk",
+		"ex_ar": "الغريب على الباب ضيف، والغريب داخل المبنى خطر.",
+		"section": "B2U33S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-3",
+		"unit": "B2U33",
+		"en": "identity",
+		"pos": "اسم",
+		"sense": "the paper that says who someone is",
+		"ex_en": "Identity is the first thing asked and the last thing available",
+		"ex_ar": "الهوية أول ما يُسأل عنه وآخر ما يتوفر.",
+		"section": "B2U33S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-4",
+		"unit": "B2U33",
+		"en": "permission",
+		"pos": "اسم",
+		"sense": "the yes that has to come before the room",
+		"ex_en": "Permission to open the hall came at ten, three hours after the water",
+		"ex_ar": "جاء الإذن بفتح القاعة العاشرة، بعد الماء بثلاث ساعات.",
+		"section": "B2U33S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-5",
+		"unit": "B2U33",
+		"en": "list",
+		"pos": "اسم",
+		"sense": "the names on the clipboard, in order of arrival",
+		"ex_en": "The list decides the room, and the list is not the same as the need",
+		"ex_ar": "القائمة تقرّر الغرفة، والقائمة ليست هي الحاجة.",
+		"section": "B2U33S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-6",
+		"unit": "B2U33",
+		"en": "translator",
+		"pos": "اسم",
+		"sense": "the person who makes the form possible",
+		"ex_en": "Without the translator the form takes an hour and gets three answers wrong",
+		"ex_ar": "بلا المترجم تأخذ الاستمارة ساعة وتأتي بثلاثة أجوبة خاطئة.",
+		"section": "B2U33S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-7",
+		"unit": "B2U33",
+		"en": "temporarily",
+		"pos": "ظرف",
+		"sense": "for now, with a date attached",
+		"ex_en": "The hall is open temporarily, and temporarily means until Friday",
+		"ex_ar": "القاعة مفتوحة مؤقتًا، ومؤقتًا تعني حتى الجمعة.",
+		"section": "B2U33S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-8",
+		"unit": "B2U33",
+		"en": "refuge",
+		"pos": "اسم",
+		"sense": "the safe place, and the word for having needed one",
+		"ex_en": "A refuge is a building until you need one, and then it is a word you use carefully",
+		"ex_ar": "الملاذ مبنى حتى تحتاجه، ثم يصبح كلمة تستخدمها بحذر.",
+		"section": "B2U33S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-9",
+		"unit": "B2U33",
+		"en": "homeless",
+		"pos": "صفة",
+		"sense": "without a room that is yours tonight",
+		"ex_en": "Being homeless for one night and being homeless for a year are the same word and not the same thing",
+		"ex_ar": "أن تكون بلا مأوى ليلة وأن تكون كذلك سنة هما الكلمة نفسها وليسا الشيء نفسه.",
+		"section": "B2U33S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-10",
+		"unit": "B2U33",
+		"en": "dormitory",
+		"pos": "اسم",
+		"sense": "the big room with the beds in rows",
+		"ex_en": "The dormitory holds forty, and at eleven it held fifty-one",
+		"ex_ar": "العنبر يتسع لأربعين، وفي الحادية عشرة كان فيه واحد وخمسون.",
+		"section": "B2U33S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-11",
+		"unit": "B2U33",
+		"en": "displace",
+		"pos": "فعل",
+		"sense": "to move people out of where they were living",
+		"ex_en": "The fire displaced nine families and the street forgot them by spring",
+		"ex_ar": "شرّد الحريق تسع عائلات، ونسيهم الشارع بحلول الربيع.",
+		"section": "B2U33S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-12",
+		"unit": "B2U33",
+		"en": "evacuation",
+		"pos": "اسم",
+		"sense": "the order to leave, and the buses that follow it",
+		"ex_en": "The evacuation took two hours and the counting took two days",
+		"ex_ar": "استغرق الإخلاء ساعتين واستغرق العدّ يومين.",
+		"section": "B2U33S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-13",
+		"unit": "B2U33",
+		"en": "disaster",
+		"pos": "اسم",
+		"sense": "the event that makes the shelter necessary",
+		"ex_en": "The disaster is on the news for a week; the shelter is needed for a year",
+		"ex_ar": "الكارثة في الأخبار أسبوعًا، والمأوى مطلوب سنة.",
+		"section": "B2U33S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-14",
+		"unit": "B2U33",
+		"en": "protection",
+		"pos": "اسم",
+		"sense": "what the shelter is for, beyond the bed",
+		"ex_en": "Protection is the part of the job that has no form to fill in",
+		"ex_ar": "الحماية هي الجزء من العمل الذي لا استمارة له.",
+		"section": "B2U33S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-15",
+		"unit": "B2U33",
+		"en": "distribution",
+		"pos": "اسم",
+		"sense": "the giving out, done by a list and not by need",
+		"ex_en": "The distribution starts at eight and the queue starts at six",
+		"ex_ar": "التوزيع يبدأ الثامنة والطابور يبدأ السادسة.",
+		"section": "B2U33S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-16",
+		"unit": "B2U33",
+		"en": "carton",
+		"pos": "اسم",
+		"sense": "the box the supplies arrive in",
+		"ex_en": "Forty cartons arrived and thirty of them were the same soup",
+		"ex_ar": "وصلت أربعون كرتونة، وثلاثون منها الحساء نفسه.",
+		"section": "B2U33S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-17",
+		"unit": "B2U33",
+		"en": "cupboard",
+		"pos": "اسم",
+		"sense": "where the spare blankets are kept",
+		"ex_en": "The cupboard is locked, and the key is with somebody who has gone home",
+		"ex_ar": "الخزانة مقفلة، والمفتاح مع شخص ذهب إلى بيته.",
+		"section": "B2U33S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-18",
+		"unit": "B2U33",
+		"en": "clothing",
+		"pos": "اسم",
+		"sense": "what people arrive without",
+		"ex_en": "Clothing is the first donation and the last thing anybody sorts",
+		"ex_ar": "الملابس أول تبرّع وآخر ما يفرزه أحد.",
+		"section": "B2U33S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-19",
+		"unit": "B2U33",
+		"en": "sanitation",
+		"pos": "اسم",
+		"sense": "the part of a shelter that fails first",
+		"ex_en": "Sanitation is not a detail; it is the difference between a hall and a hospital",
+		"ex_ar": "الصرف الصحي ليس تفصيلًا؛ إنه الفرق بين قاعة ومستشفى.",
+		"section": "B2U33S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-20",
+		"unit": "B2U33",
+		"en": "illness",
+		"pos": "اسم",
+		"sense": "what spreads in a room of forty beds",
+		"ex_en": "One illness in a dormitory becomes nine by the weekend",
+		"ex_ar": "مرض واحد في عنبر يصبح تسعة في نهاية الأسبوع.",
+		"section": "B2U33S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-21",
+		"unit": "B2U33",
+		"en": "unwell",
+		"pos": "صفة",
+		"sense": "not well enough to queue, and not ill enough for a hospital",
+		"ex_en": "The ones who are unwell are the ones who will not say so",
+		"ex_ar": "المتوعّكون هم الذين لن يقولوا ذلك.",
+		"section": "B2U33S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-22",
+		"unit": "B2U33",
+		"en": "minor",
+		"pos": "اسم",
+		"sense": "the person under eighteen, who needs an adult named",
+		"ex_en": "Every minor needs an adult named on the form, and the adult is sometimes in another city",
+		"ex_ar": "كل قاصر يحتاج بالغًا مسمّى في الاستمارة، والبالغ أحيانًا في مدينة أخرى.",
+		"section": "B2U33S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-23",
+		"unit": "B2U33",
+		"en": "relative",
+		"pos": "اسم",
+		"sense": "the person who can be called, if there is one",
+		"ex_en": "We call a relative at midnight and hope somebody answers",
+		"ex_ar": "نتصل بقريب في منتصف الليل ونأمل أن يجيب أحد.",
+		"section": "B2U33S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-24",
+		"unit": "B2U33",
+		"en": "widow",
+		"pos": "اسم",
+		"sense": "the woman whose name is on the tenancy alone",
+		"ex_en": "The widow had paid the rent for thirty years and had no paper to prove it",
+		"ex_ar": "دفعت الأرملة الإيجار ثلاثين سنة ولم يكن لديها ورقة تثبت ذلك.",
+		"section": "B2U33S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-25",
+		"unit": "B2U33",
+		"en": "pregnant",
+		"pos": "صفة",
+		"sense": "the reason the room on the ground floor is offered first",
+		"ex_en": "Pregnant goes to the ground floor, and the ground floor is full",
+		"ex_ar": "الحامل تذهب إلى الطابق الأرضي، والطابق الأرضي ممتلئ.",
+		"section": "B2U33S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-26",
+		"unit": "B2U33",
+		"en": "disability",
+		"pos": "اسم",
+		"sense": "the reason the door has to open wide enough",
+		"ex_en": "A disability is not an emergency, and an emergency makes it one",
+		"ex_ar": "الإعاقة ليست حالة طارئة، والحالة الطارئة تجعلها كذلك.",
+		"section": "B2U33S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-27",
+		"unit": "B2U33",
+		"en": "poverty",
+		"pos": "اسم",
+		"sense": "the reason the emergency was already there before the fire",
+		"ex_en": "Poverty is the part of the disaster that the news does not photograph",
+		"ex_ar": "الفقر هو الجزء من الكارثة الذي لا تصوّره الأخبار.",
+		"section": "B2U33S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-28",
+		"unit": "B2U33",
+		"en": "search",
+		"pos": "اسم",
+		"sense": "the hours before anyone knows how many came",
+		"ex_en": "The search ends when the list begins, and nobody is ever sure",
+		"ex_ar": "ينتهي البحث حين تبدأ القائمة، ولا أحد متأكد أبدًا.",
+		"section": "B2U33S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-29",
+		"unit": "B2U33",
+		"en": "rescue",
+		"pos": "اسم",
+		"sense": "the part that ends and the part that starts",
+		"ex_en": "The rescue takes an hour; what follows it takes a year",
+		"ex_ar": "الإنقاذ يستغرق ساعة؛ وما يليه يستغرق سنة.",
+		"section": "B2U33S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-30",
+		"unit": "B2U33",
+		"en": "ambulance",
+		"pos": "اسم",
+		"sense": "the vehicle that takes the ones the shelter cannot",
+		"ex_en": "The ambulance came twice, and the second time it was for a volunteer",
+		"ex_ar": "جاء الإسعاف مرتين، والثانية كانت من أجل متطوّع.",
+		"section": "B2U33S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-31",
+		"unit": "B2U33",
+		"en": "paramedic",
+		"pos": "اسم",
+		"sense": "the person who decides which of the two it is",
+		"ex_en": "The paramedic looked at forty people in an hour and was right about all of them",
+		"ex_ar": "نظر المسعف إلى أربعين شخصًا في ساعة وكان محقًّا في الجميع.",
+		"section": "B2U33S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-32",
+		"unit": "B2U33",
+		"en": "take in",
+		"pos": "فعل مركب",
+		"sense": "to give someone a room for the night",
+		"ex_en": "The family took in two neighbours and a dog",
+		"ex_ar": "استضافت العائلة جارين وكلبًا.",
+		"section": "B2U33S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U33-33",
+		"unit": "B2U33",
+		"en": "pick up",
+		"pos": "فعل مركب",
+		"sense": "to collect someone or something from a place",
+		"ex_en": "We pick up the blankets from the warehouse at seven",
+		"ex_ar": "نقلّ البطانيات من المخزن السابعة.",
+		"section": "B2U33S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U33_PATTERNS = [{
+	"id": "B2U33-P1",
+	"unit": "B2U33",
+	"frame": "live in",
+	"title_ar": "يقيم في",
+	"en": "She lives in a room above the shop.",
+	"ar": "تقيم في غرفة فوق المتجر.",
+	"when_ar": "نستخدم live in + المكان الذي تقيم فيه. وللحديث عن الإقامة داخل مكان العمل نقول live in من غير مفعول: the volunteers live in.",
+	"examples": [
+		{
+			"en": "She lives in a room above the shop.",
+			"ok": true
+		},
+		{
+			"en": "The volunteers live in for the week of the flood.",
+			"ok": true
+		},
+		{
+			"en": "He has lived in three cities and none of them is home.",
+			"ok": true
+		},
+		{
+			"en": "She lives in the shop above.",
+			"ok": false,
+			"why_ar": "live in يأخذ المكان الذي تقيم فيه: lives in a room above the shop"
+		},
+		{
+			"en": "She is living in since 2019.",
+			"ok": false,
+			"why_ar": "مع since نستخدم المضارع التام: has lived in"
+		}
+	]
+}];
+var B2U33_UNIT = {
+	"id": "B2U33",
+	"level": "B2",
+	"title_ar": "إيواء من يحتاج إلى المساعدة",
+	"title_en": "Arrange temporary shelter",
+	"goal_ar": "ترتّب مأوى مؤقتًا: تقول من القادم، وما يحتاجه الليلة، وما لا يفعله المأوى حتى لو استطاع.",
+	"vocab_ids": [
+		"B2U33-1",
+		"B2U33-2",
+		"B2U33-3",
+		"B2U33-4",
+		"B2U33-5",
+		"B2U33-6",
+		"B2U33-7",
+		"B2U33-8",
+		"B2U33-9",
+		"B2U33-10",
+		"B2U33-11",
+		"B2U33-12",
+		"B2U33-13",
+		"B2U33-14",
+		"B2U33-15",
+		"B2U33-16",
+		"B2U33-17",
+		"B2U33-18",
+		"B2U33-19",
+		"B2U33-20",
+		"B2U33-21",
+		"B2U33-22",
+		"B2U33-23",
+		"B2U33-24",
+		"B2U33-25",
+		"B2U33-26",
+		"B2U33-27",
+		"B2U33-28",
+		"B2U33-29",
+		"B2U33-30",
+		"B2U33-31",
+		"B2U33-32",
+		"B2U33-33"
+	],
+	"sections": [
+		{
+			"id": "B2U33S1",
+			"title_ar": "الاستقبال",
+			"vocab_ids": [
+				"B2U33-1",
+				"B2U33-2",
+				"B2U33-3",
+				"B2U33-4",
+				"B2U33-5",
+				"B2U33-6",
+				"B2U33-7"
+			]
+		},
+		{
+			"id": "B2U33S2",
+			"title_ar": "المأوى",
+			"vocab_ids": [
+				"B2U33-8",
+				"B2U33-9",
+				"B2U33-10",
+				"B2U33-11",
+				"B2U33-12",
+				"B2U33-13",
+				"B2U33-14"
+			]
+		},
+		{
+			"id": "B2U33S3",
+			"title_ar": "الإمدادات",
+			"vocab_ids": [
+				"B2U33-15",
+				"B2U33-16",
+				"B2U33-17",
+				"B2U33-18",
+				"B2U33-19",
+				"B2U33-20",
+				"B2U33-21"
+			]
+		},
+		{
+			"id": "B2U33S4",
+			"title_ar": "الناس",
+			"vocab_ids": [
+				"B2U33-22",
+				"B2U33-23",
+				"B2U33-24",
+				"B2U33-25",
+				"B2U33-26",
+				"B2U33-27"
+			]
+		},
+		{
+			"id": "B2U33S5",
+			"title_ar": "المساعدة",
+			"vocab_ids": [
+				"B2U33-28",
+				"B2U33-29",
+				"B2U33-30",
+				"B2U33-31",
+				"B2U33-32",
+				"B2U33-33"
+			]
+		}
+	]
+};
+// src/data/b2u33grammar.ts
+var B2U33_GRAMMAR = [{
+	"id": "B2G33",
+	"unit": "B2U33",
+	"level": "B2",
+	"order": 130,
+	"guide_before_practice": true,
+	"title_ar": "even if + جملة",
+	"title_en": "even if + clause",
+	"rule_ar": "نستخدم even if للتنازل عن شرط لا يغيّر النتيجة. وif تترك النتيجة مفتوحة. وeven though تعطي حقيقة واقعة لا احتمالًا.",
+	"forms": [
+		{
+			"label": "تنازل عن احتمال",
+			"example": "Even if every volunteer comes, we cannot take forty tonight."
+		},
+		{
+			"label": "شرط يترك النتيجة مفتوحة",
+			"example": "If the translator comes, the forms will take an hour."
+		},
+		{
+			"label": "حقيقة واقعة",
+			"example": "Even though the translator came, the forms took two hours."
+		}
+	],
+	"examples": [
+		"Even if every volunteer comes, we cannot take forty tonight.",
+		"If the translator comes, the forms will take an hour.",
+		"Even though the translator came, the forms took two hours."
+	],
+	"example": "Even if every volunteer comes, we cannot take forty tonight. / If the translator comes, the forms will take an hour. / Even though the translator came, the forms took two hours.",
+	"common_mistake_ar": "الخطأ|\nEven though the hall opens tonight, we have no beds.\nالصواب|\nEven if the hall opens tonight, we have no beds.\n",
+	"words_used": ["B2U33-6", "B2U33-32"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence concedes something that has not happened?",
+		"options": [
+			"Even if the second hall opens, we have no blankets for it.",
+			"Even though the second hall opened, we had no blankets for it.",
+			"If the second hall opens, we will need blankets.",
+			"Because the second hall opened, we needed blankets."
+		],
+		"answer": 0,
+		"why": "even if + present supposes a case; the outcome stays the same."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence states a fact rather than a possibility?",
+		"options": [
+			"Even though the queue reached forty, nobody was turned away.",
+			"Even if the queue reaches forty, nobody will be turned away.",
+			"If the queue reaches forty, we will open the second hall.",
+			"Unless the queue reaches forty, we will wait."
+		],
+		"answer": 0,
+		"why": "even though marks a fact that is already true."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u33dialogues.ts
+var B2U33_DIALOGUES = [
+	{
+		"id": "D192",
+		"title_ar": "الاستقبال",
+		"title_en": "The intake",
+		"scene_ar": "التاسعة مساءً، مدخل مدرسة، وطابور تشكّل بالفعل.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "How many with you?",
+				"ar": "كم معك؟"
+			},
+			{
+				"who": "B",
+				"en": "Two children, and my sister is coming with her daughter.",
+				"ar": "طفلان، وأختي قادمة مع ابنتها."
+			},
+			{
+				"who": "A",
+				"en": "Names, and the ages of the children.",
+				"ar": "الأسماء، وأعمار الأطفال."
+			},
+			{
+				"who": "B",
+				"en": "The boy is nine and the girl is four.",
+				"ar": "الولد تسع سنوات والبنت أربع."
+			},
+			{
+				"who": "A",
+				"en": "The list is at forty and the hall holds forty.",
+				"ar": "القائمة عند أربعين والقاعة تتسع لأربعين."
+			},
+			{
+				"who": "B",
+				"en": "Then we are the forty-first.",
+				"ar": "إذن نحن الحادي والأربعون."
+			},
+			{
+				"who": "A",
+				"en": "You are the forty-first, and I am writing it down.",
+				"ar": "أنت الحادي والأربعون، وأنا أكتب ذلك."
+			},
+			{
+				"who": "B",
+				"en": "Do we wait outside?",
+				"ar": "هل ننتظر في الخارج؟"
+			},
+			{
+				"who": "A",
+				"en": "You wait inside, and the children sit on the chairs by the door.",
+				"ar": "تنتظرون في الداخل، ويجلس الأطفال على الكراسي عند الباب."
+			},
+			{
+				"who": "B",
+				"en": "I have no identity papers. They are in the flat.",
+				"ar": "ليس معي أوراق هوية. هي في الشقة."
+			},
+			{
+				"who": "A",
+				"en": "The flat that burned.",
+				"ar": "الشقة التي احترقت."
+			},
+			{
+				"who": "B",
+				"en": "That flat, yes. The one that burned.",
+				"ar": "تلك الشقة، نعم. التي احترقت."
+			},
+			{
+				"who": "A",
+				"en": "Then I write your name and the name of the street, and the paper comes later.",
+				"ar": "إذن أكتب اسمك واسم الشارع، وتأتي الورقة لاحقًا."
+			},
+			{
+				"who": "B",
+				"en": "Is that allowed?",
+				"ar": "هل هذا مسموح؟"
+			},
+			{
+				"who": "A",
+				"en": "It is allowed tonight, and tomorrow it will need a signature.",
+				"ar": "مسموح الليلة، وغدًا سيحتاج توقيعًا."
+			},
+			{
+				"who": "B",
+				"en": "And my sister?",
+				"ar": "وأختي؟"
+			},
+			{
+				"who": "A",
+				"en": "Your sister is a separate line, and her daughter is a minor, so we need the father named.",
+				"ar": "أختك سطر منفصل، وابنتها قاصر، فنحتاج اسم الأب."
+			},
+			{
+				"who": "B",
+				"en": "The father is in another city.",
+				"ar": "الأب في مدينة أخرى."
+			},
+			{
+				"who": "A",
+				"en": "Then we need the translator and a phone that works.",
+				"ar": "إذن نحتاج المترجم وهاتفًا يعمل."
+			},
+			{
+				"who": "B",
+				"en": "The translator is the reason I am still standing here.",
+				"ar": "المترجم هو السبب في أنني ما زلت واقفًا هنا."
+			}
+		]
+	},
+	{
+		"id": "D193",
+		"title_ar": "المأوى",
+		"title_en": "The shelter",
+		"scene_ar": "الحادية عشرة ليلًا، قاعة فيها أربعون سريرًا، ومتطوّع معه لوح أسماء.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "How many?",
+				"ar": "كم؟"
+			},
+			{
+				"who": "B",
+				"en": "Fifty-one, and four of them are children under five.",
+				"ar": "واحد وخمسون، وأربعة منهم أطفال دون الخامسة."
+			},
+			{
+				"who": "A",
+				"en": "The dormitory holds forty.",
+				"ar": "العنبر يتسع لأربعين."
+			},
+			{
+				"who": "B",
+				"en": "It holds forty, and it has fifty-one in it, and it is raining.",
+				"ar": "يتسع لأربعين وفيه واحد وخمسون، والمطر ينزل."
+			},
+			{
+				"who": "A",
+				"en": "Then we open the second hall even if the heating is off.",
+				"ar": "إذن نفتح القاعة الثانية حتى لو كان التدفئة مطفأة."
+			},
+			{
+				"who": "B",
+				"en": "Even if the heating is off, the pipes will freeze.",
+				"ar": "حتى لو كانت التدفئة مطفأة، ستتجمّد الأنابيب."
+			},
+			{
+				"who": "A",
+				"en": "The pipes are a Monday problem. Tonight is a tonight problem.",
+				"ar": "الأنابيب مشكلة الاثنين. الليلة مشكلة الليلة."
+			},
+			{
+				"who": "B",
+				"en": "And the ones who are unwell?",
+				"ar": "والمتوعّكون؟"
+			},
+			{
+				"who": "A",
+				"en": "The three near the door go to the clinic van, and the paramedic decides.",
+				"ar": "الثلاثة قرب الباب يذهبون إلى سيارة العيادة، والمسعف يقرّر."
+			},
+			{
+				"who": "B",
+				"en": "One of them will not go.",
+				"ar": "أحدهم لن يذهب."
+			},
+			{
+				"who": "A",
+				"en": "Then sit with him and find out why.",
+				"ar": "إذن اجلس معه واعرف لماذا."
+			},
+			{
+				"who": "B",
+				"en": "He is afraid the bed will be given away.",
+				"ar": "يخاف أن تُعطى سريره لغيره."
+			},
+			{
+				"who": "A",
+				"en": "Tell him the bed is his until Friday, and write it on the list.",
+				"ar": "قل له إن السرير له حتى الجمعة، واكتب ذلك في القائمة."
+			},
+			{
+				"who": "B",
+				"en": "That is a promise I cannot keep.",
+				"ar": "هذا وعد لا أستطيع الوفاء به."
+			},
+			{
+				"who": "A",
+				"en": "It is a promise the shelter can keep, and the shelter is us tonight.",
+				"ar": "إنه وعد يستطيع المأوى الوفاء به، والمأوى نحن الليلة."
+			},
+			{
+				"who": "B",
+				"en": "And sanitation?",
+				"ar": "والصرف الصحي؟"
+			},
+			{
+				"who": "A",
+				"en": "That is the real emergency. One illness in a room of fifty becomes nine by Sunday.",
+				"ar": "هذه هي الحالة الطارئة الحقيقية. مرض واحد في قاعة فيها خمسون يصبح تسعة بحلول الأحد."
+			},
+			{
+				"who": "B",
+				"en": "The cleaning company comes at seven.",
+				"ar": "شركة التنظيف تأتي السابعة."
+			},
+			{
+				"who": "A",
+				"en": "Then at seven we have two hours and forty beds to remake.",
+				"ar": "إذن عند السابعة لدينا ساعتان وأربعون سريرًا نعيد ترتيبها."
+			},
+			{
+				"who": "B",
+				"en": "And protection?",
+				"ar": "والحماية؟"
+			},
+			{
+				"who": "A",
+				"en": "Protection is the part with no form. Stay at the door and learn the faces.",
+				"ar": "الحماية هي الجزء الذي لا استمارة له. ابقَ على الباب واحفظ الوجوه."
+			}
+		]
+	},
+	{
+		"id": "D194",
+		"title_ar": "الإمدادات",
+		"title_en": "The supplies",
+		"scene_ar": "السبت، مخزن فيه أربعون كرتونة ولوح أسماء واحد.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Forty cartons, and thirty of them are the same soup.",
+				"ar": "أربعون كرتونة، وثلاثون منها الحساء نفسه."
+			},
+			{
+				"who": "B",
+				"en": "Who sent thirty cartons of soup?",
+				"ar": "من أرسل ثلاثين كرتونة حساء؟"
+			},
+			{
+				"who": "A",
+				"en": "Somebody who meant well, and that is the whole problem with donations.",
+				"ar": "شخص أراد الخير، وهذه هي مشكلة التبرعات كلها."
+			},
+			{
+				"who": "B",
+				"en": "What did we ask for?",
+				"ar": "وماذا طلبنا؟"
+			},
+			{
+				"who": "A",
+				"en": "Blankets, socks, phone chargers, and toothbrushes. We have none of the four.",
+				"ar": "بطانيات وجوارب وشواحن هواتف وفرش أسنان. ليس عندنا أيٌّ من الأربعة."
+			},
+			{
+				"who": "B",
+				"en": "And the cupboard?",
+				"ar": "والخزانة؟"
+			},
+			{
+				"who": "A",
+				"en": "The cupboard is locked and the key is with somebody who has gone home.",
+				"ar": "الخزانة مقفلة والمفتاح مع شخص ذهب إلى بيته."
+			},
+			{
+				"who": "B",
+				"en": "Then we break it.",
+				"ar": "إذن نكسرها."
+			},
+			{
+				"who": "A",
+				"en": "We do not break it. We call the coordinator and she calls the caretaker.",
+				"ar": "لا نكسرها. نتصل بالمنسّقة وهي تتصل بالحارس."
+			},
+			{
+				"who": "B",
+				"en": "That takes an hour.",
+				"ar": "هذا يستغرق ساعة."
+			},
+			{
+				"who": "A",
+				"en": "It takes an hour and it keeps the cupboard.",
+				"ar": "يستغرق ساعة ويحفظ الخزانة."
+			},
+			{
+				"who": "B",
+				"en": "How does the distribution work?",
+				"ar": "كيف يعمل التوزيع؟"
+			},
+			{
+				"who": "A",
+				"en": "By the list, one carton per family, and the list is in order of arrival.",
+				"ar": "بالقائمة، كرتونة لكل أسرة، والقائمة بترتيب الوصول."
+			},
+			{
+				"who": "B",
+				"en": "That is not the same as order of need.",
+				"ar": "هذا ليس ترتيب الحاجة."
+			},
+			{
+				"who": "A",
+				"en": "It is not. It is the only order that nobody argues with at eight in the morning.",
+				"ar": "ليس كذلك. إنه الترتيب الوحيد الذي لا يجادل فيه أحد الثامنة صباحًا."
+			},
+			{
+				"who": "B",
+				"en": "And clothing?",
+				"ar": "والملابس؟"
+			},
+			{
+				"who": "A",
+				"en": "Clothing is the first donation and the last thing anybody sorts. Two hours tomorrow, and we need four people.",
+				"ar": "الملابس أول تبرّع وآخر ما يفرزه أحد. ساعتان غدًا، ونحتاج أربعة أشخاص."
+			},
+			{
+				"who": "B",
+				"en": "I will take the clothing and find three more.",
+				"ar": "سآخذ الملابس وأجد ثلاثة غيري."
+			},
+			{
+				"who": "A",
+				"en": "And we pick up the blankets from the depot at seven, not at eight.",
+				"ar": "ونقلّ البطانيات من المخزن السابعة، لا الثامنة."
+			},
+			{
+				"who": "B",
+				"en": "Why seven?",
+				"ar": "ولماذا السابعة؟"
+			},
+			{
+				"who": "A",
+				"en": "Because at eight the depot is a queue and at seven it is a door.",
+				"ar": "لأن المخزن الثامنة طابور والسابعة باب."
+			},
+			{
+				"who": "B",
+				"en": "Then I will be there at six forty-five.",
+				"ar": "إذن سأكون هناك السادسة وخمسًا وأربعين."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u33.ts
+var B2U33_AR = {
+	"B2U33-1": "حريق",
+	"B2U33-2": "غريب",
+	"B2U33-3": "هوية",
+	"B2U33-4": "إذن",
+	"B2U33-5": "قائمة",
+	"B2U33-6": "مترجم",
+	"B2U33-7": "مؤقتًا",
+	"B2U33-8": "ملاذ",
+	"B2U33-9": "بلا مأوى",
+	"B2U33-10": "عنبر",
+	"B2U33-11": "يشرّد",
+	"B2U33-12": "إخلاء",
+	"B2U33-13": "كارثة",
+	"B2U33-14": "حماية",
+	"B2U33-15": "توزيع",
+	"B2U33-16": "كرتونة",
+	"B2U33-17": "خزانة",
+	"B2U33-18": "ملابس",
+	"B2U33-19": "صرف صحي",
+	"B2U33-20": "مرض",
+	"B2U33-21": "متوعّك",
+	"B2U33-22": "قاصر",
+	"B2U33-23": "قريب",
+	"B2U33-24": "أرملة",
+	"B2U33-25": "حامل",
+	"B2U33-26": "إعاقة",
+	"B2U33-27": "فقر",
+	"B2U33-28": "بحث",
+	"B2U33-29": "إنقاذ",
+	"B2U33-30": "إسعاف",
+	"B2U33-31": "مسعف",
+	"B2U33-32": "يستضيف",
+	"B2U33-33": "يقلّ شخصًا"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -69813,7 +70757,8 @@ var UNITS = [
 	B2U29,
 	B2U30,
 	B2U31,
-	B2U32
+	B2U32,
+	B2U33
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -69861,7 +70806,8 @@ var AR_FILES = {
 	B2U29: B2U29_AR,
 	B2U30: B2U30_AR,
 	B2U31: B2U31_AR,
-	B2U32: B2U32_AR
+	B2U32: B2U32_AR,
+	B2U33: B2U33_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -69920,7 +70866,8 @@ var D = {
 		B2U29_UNIT,
 		B2U30_UNIT,
 		B2U31_UNIT,
-		B2U32_UNIT
+		B2U32_UNIT,
+		B2U33_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -69972,7 +70919,8 @@ var D = {
 		...B2U29_GRAMMAR,
 		...B2U30_GRAMMAR,
 		...B2U31_GRAMMAR,
-		...B2U32_GRAMMAR
+		...B2U32_GRAMMAR,
+		...B2U33_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -70024,7 +70972,8 @@ var D = {
 		...B2U29_DIALOGUES,
 		...B2U30_DIALOGUES,
 		...B2U31_DIALOGUES,
-		...B2U32_DIALOGUES
+		...B2U32_DIALOGUES,
+		...B2U33_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -70076,7 +71025,8 @@ var D = {
 		...B2U29_PATTERNS,
 		...B2U30_PATTERNS,
 		...B2U31_PATTERNS,
-		...B2U32_PATTERNS
+		...B2U32_PATTERNS,
+		...B2U33_PATTERNS
 	]
 };
 // src/ar.ts
@@ -76105,6 +77055,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\""
 		}
 	],
+	D192: [
+		{
+			q: "In Listening 1, how many people is the hall meant to hold?",
+			options: [
+				"Forty.",
+				"Fifty-one.",
+				"Nine.",
+				"Thirty."
+			],
+			answer: 0,
+			why: "\"The list is at forty and the hall holds forty.\""
+		},
+		{
+			q: "In Listening 1, why does Salma write the street instead of an identity number?",
+			options: [
+				"Because the papers burned with the flat.",
+				"Because he forgot the number.",
+				"Because the translator is late.",
+				"Because he is not on the list."
+			],
+			answer: 0,
+			why: "\"I have no identity papers. They are in the flat.\" and the flat burned."
+		},
+		{
+			q: "In Listening 1, why does the sister's line need a translator?",
+			options: [
+				"Her daughter is a minor and the father must be named.",
+				"She cannot read.",
+				"The form is in another language only.",
+				"She arrived without papers."
+			],
+			answer: 0,
+			why: "\"Her daughter is a minor, so we need the father named.\""
+		}
+	],
+	D193: [
+		{
+			q: "In Listening 2, how many people are in a dormitory built for forty?",
+			options: [
+				"Forty.",
+				"Fifty-one.",
+				"Nine.",
+				"Sixty."
+			],
+			answer: 1,
+			why: "\"Fifty-one, and four of them are children under five.\""
+		},
+		{
+			q: "In Listening 2, what does Nadia say about the frozen pipes?",
+			options: [
+				"They are a Monday problem.",
+				"They are the real emergency.",
+				"They will not freeze.",
+				"They are already fixed."
+			],
+			answer: 0,
+			why: "\"The pipes are a Monday problem. Tonight is a tonight problem.\""
+		},
+		{
+			q: "In Listening 2, what does Nadia say is the real emergency?",
+			options: [
+				"The heating.",
+				"Sanitation.",
+				"The list.",
+				"The door."
+			],
+			answer: 1,
+			why: "\"That is the real emergency. One illness in a room of fifty becomes nine by Sunday.\""
+		}
+	],
+	D194: [
+		{
+			q: "In Listening 3, how many of the forty cartons are the same soup?",
+			options: [
+				"Ten.",
+				"Twenty.",
+				"Thirty.",
+				"Forty."
+			],
+			answer: 2,
+			why: "\"Forty cartons, and thirty of them are the same soup.\""
+		},
+		{
+			q: "In Listening 3, how does the distribution work?",
+			options: [
+				"By the list, one carton per family.",
+				"By need, as people arrive.",
+				"By age of the children.",
+				"By the translator's decision."
+			],
+			answer: 0,
+			why: "\"By the list, one carton per family, and the list is in order of arrival.\""
+		},
+		{
+			q: "In Listening 3, why does Mariam want the depot at seven rather than eight?",
+			options: [
+				"Because at eight it is a queue and at seven it is a door.",
+				"Because the depot closes at eight.",
+				"Because the blankets arrive at seven.",
+				"Because the volunteers start at seven."
+			],
+			answer: 0,
+			why: "\"Because at eight the depot is a queue and at seven it is a door.\""
+		}
+	],
 	D189: [
 		{
 			q: "In Listening 1, what did Mariam actually tell the group?",
@@ -77619,6 +78674,18 @@ var LISTEN_ROLES = {
 		a: "نادية",
 		b: "سلمى"
 	},
+	D192: {
+		a: "سلمى",
+		b: "رامي"
+	},
+	D193: {
+		a: "نادية",
+		b: "طارق"
+	},
+	D194: {
+		a: "مريم",
+		b: "هناء"
+	},
 	D169: {
 		a: "رامي",
 		b: "سلمى"
@@ -77822,6 +78889,9 @@ var DLG_AUDIO = {
 	D189: "/assets/D189-DNJtrqyl.mp3",
 	D190: "/assets/D190-BxkPpAAf.mp3",
 	D191: "/assets/D191-Kb3oc0fp.mp3",
+	D192: "/assets/D192-C4CjJuZ0.mp3",
+	D193: "/assets/D193-CJbym8Ni.mp3",
+	D194: "/assets/D194-D6qwU7cL.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -83704,6 +84774,181 @@ var B2U32_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u33exam.ts
+var B2U33_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ took one flat, and by eleven the hall held fifty people.",
+		"options": [
+			"fire",
+			"list",
+			"refuge",
+			"carton"
+		],
+		"answer": 0,
+		"why": "The fire is the event that empties a building and fills a hall."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ is the first thing asked and the last thing available.",
+		"options": [
+			"Sanitation",
+			"Identity",
+			"Protection",
+			"Distribution"
+		],
+		"answer": 1,
+		"why": "Identity is the first thing asked and the last thing available."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ holds forty, and at eleven it held fifty-one.",
+		"options": [
+			"cupboard",
+			"dormitory",
+			"translator",
+			"minor"
+		],
+		"answer": 1,
+		"why": "The dormitory holds forty, and it held fifty-one."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ is not a detail; it is the difference between a hall and a hospital.",
+		"options": [
+			"Clothing",
+			"Sanitation",
+			"Poverty",
+			"Search"
+		],
+		"answer": 1,
+		"why": "Sanitation is the part of a shelter that fails first, and it is the real emergency."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Every ___ needs an adult named on the form.",
+		"options": [
+			"minor",
+			"widow",
+			"stranger",
+			"volunteer"
+		],
+		"answer": 0,
+		"why": "A minor needs an adult named on the form."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ decides which of the two it is: the bed or the hospital.",
+		"options": [
+			"carton",
+			"paramedic",
+			"relative",
+			"list"
+		],
+		"answer": 1,
+		"why": "The paramedic decides whether it is the bed or the hospital."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence concedes something that does not change the outcome?",
+		"options": [
+			"Even if every volunteer comes, we cannot take forty tonight.",
+			"If every volunteer comes, we can take forty tonight.",
+			"Even though the volunteers came, we took forty.",
+			"Because every volunteer came, we took forty."
+		],
+		"answer": 0,
+		"why": "even if concedes a case that does not change the outcome."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“Even though the translator came, the forms took two hours.” What does this sentence do?",
+		"options": [
+			"It states a fact and a result that happened anyway.",
+			"It supposes something that may not happen.",
+			"It gives a condition for the forms.",
+			"It explains why the forms were quick."
+		],
+		"answer": 0,
+		"why": "even though states a fact that is already true, and the result happened anyway."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **live in** correctly?",
+		"options": [
+			"She lives in a room above the shop.",
+			"She lives in the shop above.",
+			"She is living in since 2019.",
+			"She lives in for a room above the shop."
+		],
+		"answer": 0,
+		"why": "live in takes the place you live in: lives in a room above the shop."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **take in** correctly?",
+		"options": [
+			"The family took in two neighbours and a dog.",
+			"The family took in to two neighbours.",
+			"The family took two neighbours in the house.",
+			"The family took in of two neighbours."
+		],
+		"answer": 0,
+		"why": "take in takes the person taken, directly: took in two neighbours."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why does Salma write Rami's street instead of his identity number?",
+		"options": [
+			"Because the papers burned with the flat.",
+			"Because he forgot the number.",
+			"Because the translator is late.",
+			"Because he is not on the list."
+		],
+		"answer": 0,
+		"why": "\"I have no identity papers. They are in the flat.\" and the flat burned.",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does Nadia say about the pipes?",
+		"options": [
+			"They are a Monday problem.",
+			"They will freeze tonight.",
+			"They are already frozen.",
+			"They are the real emergency."
+		],
+		"answer": 0,
+		"why": "\"The pipes are a Monday problem. Tonight is a tonight problem.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, why does Mariam refuse to break the cupboard open?",
+		"options": [
+			"It takes an hour and it keeps the cupboard.",
+			"The blankets are not in it.",
+			"The key is with her.",
+			"The caretaker is coming at seven."
+		],
+		"answer": 0,
+		"why": "\"It takes an hour and it keeps the cupboard.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -83763,7 +85008,8 @@ var UNIT_DIALOGUE = {
 	B2U29: "D180",
 	B2U30: "D183",
 	B2U31: "D186",
-	B2U32: "D189"
+	B2U32: "D189",
+	B2U33: "D192"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -84072,6 +85318,11 @@ var UNIT_TEXTS = {
 		"D189",
 		"D190",
 		"D191"
+	],
+	B2U33: [
+		"D192",
+		"D193",
+		"D194"
 	]
 };
 // src/UnitExam.tsx
@@ -84123,6 +85374,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U33") return B2U33_EXAM.map(resolveStored);
 	if (unitId === "B2U32") return B2U32_EXAM.map(resolveStored);
 	if (unitId === "B2U31") return B2U31_EXAM.map(resolveStored);
 	if (unitId === "B2U30") return B2U30_EXAM.map(resolveStored);

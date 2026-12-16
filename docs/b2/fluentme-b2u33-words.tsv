@@ -1,0 +1,32 @@
+n	headword	pos	cefrj_level	status	note
+1	fire	noun	B2	selected	the event that empties a building and fills a hall
+2	stranger	noun	A2	selected	the person at the door nobody has met
+3	identity	noun	B1	selected	the paper that says who someone is
+4	permission	noun	A2	selected	the yes that has to come before the room
+5	list	noun	B2	selected	the names on the clipboard, in order of arrival
+6	translator	noun	B2	selected	the person who makes the form possible
+7	temporarily	adverb	B2	selected	for now, with a date attached
+8	refuge	noun	B2	selected	the safe place, and the word for having needed one
+9	homeless	adjective	B1	selected	without a room that is yours tonight
+10	dormitory	noun	B2	selected	the big room with the beds in rows
+11	displace	verb	B2	selected	to move people out of where they were living
+12	evacuation	noun	B2	selected	the order to leave, and the buses that follow it
+13	disaster	noun	B1	selected	the event that makes the shelter necessary
+14	protection	noun	B1	selected	what the shelter is for, beyond the bed
+15	distribution	noun	B1	selected	the giving out, done by a list and not by need
+16	carton	noun	B1	selected	the box the supplies arrive in
+17	cupboard	noun	A2	selected	where the spare blankets are kept
+18	clothing	noun	B2	selected	what people arrive without
+19	sanitation	noun	B2	selected	the part of a shelter that fails first
+20	illness	noun	B1	selected	what spreads in a room of forty beds
+21	unwell	adjective	B1	selected	not well enough to queue, and not ill enough for a hospital
+22	minor	noun	B1	selected	the person under eighteen, who needs an adult named
+23	relative	noun	B1	selected	the person who can be called, if there is one
+24	widow	noun	B2	selected	the woman whose name is on the tenancy alone
+25	pregnant	adjective	B1	selected	the reason the room on the ground floor is offered first
+26	disability	noun	B1	selected	the reason the door has to open wide enough
+27	poverty	noun	B1	selected	the reason the emergency was already there before the fire
+28	search	noun	B1	selected	the hours before anyone knows how many came
+29	rescue	noun	B1	selected	the part that ends and the part that starts
+30	ambulance	noun	B1	selected	the vehicle that takes the ones the shelter cannot
+31	paramedic	noun	B2	selected	the person who decides which of the two it is

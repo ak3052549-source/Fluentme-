@@ -1,0 +1,176 @@
+// The 13-item unit exam for B2U33: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// Every vocabulary item asks the sense its own card teaches.
+export const B2U33_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ took one flat, and by eleven the hall held fifty people.",
+        "options": [
+            "fire",
+            "list",
+            "refuge",
+            "carton"
+        ],
+        "answer": 0,
+        "why": "The fire is the event that empties a building and fills a hall."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "___ is the first thing asked and the last thing available.",
+        "options": [
+            "Sanitation",
+            "Identity",
+            "Protection",
+            "Distribution"
+        ],
+        "answer": 1,
+        "why": "Identity is the first thing asked and the last thing available."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ holds forty, and at eleven it held fifty-one.",
+        "options": [
+            "cupboard",
+            "dormitory",
+            "translator",
+            "minor"
+        ],
+        "answer": 1,
+        "why": "The dormitory holds forty, and it held fifty-one."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "___ is not a detail; it is the difference between a hall and a hospital.",
+        "options": [
+            "Clothing",
+            "Sanitation",
+            "Poverty",
+            "Search"
+        ],
+        "answer": 1,
+        "why": "Sanitation is the part of a shelter that fails first, and it is the real emergency."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Every ___ needs an adult named on the form.",
+        "options": [
+            "minor",
+            "widow",
+            "stranger",
+            "volunteer"
+        ],
+        "answer": 0,
+        "why": "A minor needs an adult named on the form."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ decides which of the two it is: the bed or the hospital.",
+        "options": [
+            "carton",
+            "paramedic",
+            "relative",
+            "list"
+        ],
+        "answer": 1,
+        "why": "The paramedic decides whether it is the bed or the hospital."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence concedes something that does not change the outcome?",
+        "options": [
+            "Even if every volunteer comes, we cannot take forty tonight.",
+            "If every volunteer comes, we can take forty tonight.",
+            "Even though the volunteers came, we took forty.",
+            "Because every volunteer came, we took forty."
+        ],
+        "answer": 0,
+        "why": "even if concedes a case that does not change the outcome."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "“Even though the translator came, the forms took two hours.” What does this sentence do?",
+        "options": [
+            "It states a fact and a result that happened anyway.",
+            "It supposes something that may not happen.",
+            "It gives a condition for the forms.",
+            "It explains why the forms were quick."
+        ],
+        "answer": 0,
+        "why": "even though states a fact that is already true, and the result happened anyway."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **live in** correctly?",
+        "options": [
+            "She lives in a room above the shop.",
+            "She lives in the shop above.",
+            "She is living in since 2019.",
+            "She lives in for a room above the shop."
+        ],
+        "answer": 0,
+        "why": "live in takes the place you live in: lives in a room above the shop."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **take in** correctly?",
+        "options": [
+            "The family took in two neighbours and a dog.",
+            "The family took in to two neighbours.",
+            "The family took two neighbours in the house.",
+            "The family took in of two neighbours."
+        ],
+        "answer": 0,
+        "why": "take in takes the person taken, directly: took in two neighbours."
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, why does Salma write Rami's street instead of his identity number?",
+        "options": [
+            "Because the papers burned with the flat.",
+            "Because he forgot the number.",
+            "Because the translator is late.",
+            "Because he is not on the list."
+        ],
+        "answer": 0,
+        "why": "\"I have no identity papers. They are in the flat.\" and the flat burned.",
+        "listenIndex": 1
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, what does Nadia say about the pipes?",
+        "options": [
+            "They are a Monday problem.",
+            "They will freeze tonight.",
+            "They are already frozen.",
+            "They are the real emergency."
+        ],
+        "answer": 0,
+        "why": "\"The pipes are a Monday problem. Tonight is a tonight problem.\"",
+        "listenIndex": 2
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, why does Mariam refuse to break the cupboard open?",
+        "options": [
+            "It takes an hour and it keeps the cupboard.",
+            "The blankets are not in it.",
+            "The key is with her.",
+            "The caretaker is coming at seven."
+        ],
+        "answer": 0,
+        "why": "\"It takes an hour and it keeps the cupboard.\"",
+        "listenIndex": 3
+    }
+];
