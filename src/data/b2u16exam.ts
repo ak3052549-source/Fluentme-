@@ -108,28 +108,30 @@ export const B2U16_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The new check has to be included before the release. What do you say?",
+        "prompt": "The release goes to ten per cent of users first, and to everyone on Friday. Which sentence says this?",
         "options": [
-            "We need to work in the new check before the release.",
-            "We need to work in the release the new check.",
-            "We need to work the new check in before the release it.",
-            "We need to work in before the release."
+            "We roll out to ten per cent first.",
+            "We roll out ten per cent first.",
+            "We roll out for ten per cent first.",
+            "We roll out on ten per cent first."
         ],
         "answer": 0,
-        "why": "Work in takes the thing brought in as its object."
+        "why": "Roll out takes to before the users who get the release.",
+        "target": "roll out"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses work in correctly?",
+        "prompt": "The old phones are where it crashes, so be careful of them. Which sentence says this?",
         "options": [
-            "We worked in two extra checks before the release.",
-            "We worked in to two extra checks before the release.",
-            "We worked two extra checks in before the release it.",
-            "The two extra checks were worked in the release before."
+            "Look out for the old phones.",
+            "Look out the old phones.",
+            "Look out to the old phones.",
+            "Look the old phones out."
         ],
         "answer": 0,
-        "why": "Work in + the thing brought in, with no extra object."
+        "why": "Look out takes for before the thing you are warned about.",
+        "target": "look out"
     },
     {
         "kind": "listen",

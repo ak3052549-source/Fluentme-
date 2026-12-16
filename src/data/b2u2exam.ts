@@ -115,28 +115,30 @@ export const B2U2_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The previous tenant did not want the chairs, so they stayed in the flat for us. Which sentence says this?",
+        "prompt": "The keys are handed over on Friday and you start living in the flat on Saturday. Which sentence is correct?",
         "options": [
-            "They left the chairs behind.",
-            "They left the chairs for the move.",
-            "They put the chairs up.",
-            "They moved the chairs in."
+            "We move into the flat on Saturday.",
+            "We move in the flat on Saturday.",
+            "We move in to the flat on Saturday.",
+            "We move into the flat in Saturday."
         ],
         "answer": 0,
-        "why": "Leave behind means the thing stays in the old place instead of travelling with you."
+        "why": "Move takes into before the place and in before the day: move into the flat, move in on Saturday.",
+        "target": "move in"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The last tenant ___ the flat on Sunday, and we move in on Saturday.",
+        "prompt": "You want to see the whole flat on foot before you decide. Which sentence is correct?",
         "options": [
-            "moved out of",
-            "moved out from",
-            "moved in of",
-            "moved out to"
+            "Can we walk around the flat?",
+            "Can we walk the flat around?",
+            "Can we walk around to the flat?",
+            "Can we walk around of the flat?"
         ],
         "answer": 0,
-        "why": "Move out takes of before the place you leave."
+        "why": "Walk around takes the place directly, with no preposition after around.",
+        "target": "walk around"
     },
     {
         "kind": "listen",

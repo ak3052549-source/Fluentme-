@@ -108,28 +108,30 @@ export const B2U36_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses get out correctly?",
+        "prompt": "Somebody has to take the responsibility when nobody else does. Which sentence says this?",
         "options": [
-            "Get out of the building and stay out.",
-            "Get out the building and stay out.",
-            "Get out it before the stairs.",
-            "Get out to the building."
+            "Somebody has to step up and count.",
+            "Somebody has to step up it and count.",
+            "Somebody has to step the responsibility up and count.",
+            "Somebody has to step up the flats and count them."
         ],
         "answer": 0,
-        "why": "get out of + place, and get out takes no object."
+        "why": "Step up takes no object when it means take the responsibility.",
+        "target": "step up"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence puts the object in the right place?",
+        "prompt": "A fire can start suddenly in a flat nobody is using. Which sentence says this?",
         "options": [
-            "Get out it now.",
-            "Get it out of the box.",
-            "Get out it of the box.",
-            "Out get it."
+            "A fire can break out in an empty flat.",
+            "A fire can break out an empty flat.",
+            "A fire can break an empty flat out.",
+            "A fire can break out to an empty flat."
         ],
-        "answer": 1,
-        "why": "To remove a thing, get it out of + place."
+        "answer": 0,
+        "why": "Break out takes no object when a fire starts: the fire is the subject.",
+        "target": "break out"
     },
     {
         "kind": "listen",

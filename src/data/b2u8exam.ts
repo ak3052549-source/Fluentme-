@@ -108,28 +108,30 @@ export const B2U8_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The guests are at the door and the hall is ready. What do you say?",
+        "prompt": "The session begins at seven with two short speeches. Which sentence is correct?",
         "options": [
-            "Come in and take the first free seat.",
-            "Come in the hall and take a seat.",
-            "Enter in and take a seat.",
-            "Come into and take a seat."
+            "We kick off at seven with two speeches.",
+            "We kick off seven with two speeches.",
+            "We kick off on seven with two speeches.",
+            "We kick off to seven with two speeches."
         ],
         "answer": 0,
-        "why": "Come in takes no place of its own; the place needs into."
+        "why": "Kick off takes the time with at, and no preposition before the speeches.",
+        "target": "kick off"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses sit down correctly?",
+        "prompt": "The outdoor part will happen as planned only if the rain stops. Which sentence says this?",
         "options": [
-            "Sit down you on the chair and wait.",
-            "Sit down and wait for the first speech.",
-            "We sit down us at seven.",
-            "Sit down yourself the chair."
+            "It goes ahead only if the rain stops.",
+            "It goes ahead the plan only if the rain stops.",
+            "It goes ahead to happen only if the rain stops.",
+            "It goes ahead for the plan only if the rain stops."
         ],
-        "answer": 1,
-        "why": "Sit down needs no object and no preposition with the chair."
+        "answer": 0,
+        "why": "Go ahead takes no object: the thing that happens is the subject of the sentence.",
+        "target": "go ahead"
     },
     {
         "kind": "listen",

@@ -1,175 +1,177 @@
 // The 13-item unit exam for B2U6: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
 export const B2U6_EXAM = [
-  {
-    "kind": "word",
-    "en": true,
-    "prompt": "There is a ___ of invoices on the corner of my desk.",
-    "options": [
-      "margin",
-      "stack",
-      "phase",
-      "backup"
-    ],
-    "answer": 1,
-    "why": "A stack is a pile of papers."
-  },
-  {
-    "kind": "word",
-    "en": true,
-    "prompt": "My ___ says we finish on Wednesday, not Friday.",
-    "options": [
-      "projection",
-      "feedback",
-      "output",
-      "outline"
-    ],
-    "answer": 0,
-    "why": "A projection is a calculation of what happens later."
-  },
-  {
-    "kind": "word",
-    "en": true,
-    "prompt": "Two of us cannot ___ with this volume alone.",
-    "options": [
-      "cope",
-      "sort",
-      "track",
-      "load"
-    ],
-    "answer": 0,
-    "why": "Cope with a difficulty; the others take an object of their own."
-  },
-  {
-    "kind": "word",
-    "en": true,
-    "prompt": "I need a quiet week to ___ on the reports.",
-    "options": [
-      "catch up",
-      "get through",
-      "keep up",
-      "put off"
-    ],
-    "answer": 0,
-    "why": "Catch up is reaching the point you should be at."
-  },
-  {
-    "kind": "word",
-    "en": true,
-    "prompt": "Two people left, and the rest of us cannot ___.",
-    "options": [
-      "keep up",
-      "put off",
-      "fall behind",
-      "give up"
-    ],
-    "answer": 0,
-    "why": "Keep up is staying at the same speed as the work."
-  },
-  {
-    "kind": "word",
-    "en": true,
-    "prompt": "I ___ more before nine than in the whole afternoon.",
-    "options": [
-      "get through",
-      "catch up",
-      "speed up",
-      "take on"
-    ],
-    "answer": 0,
-    "why": "Get through is finishing a large amount."
-  },
-  {
-    "kind": "grammar",
-    "en": true,
-    "prompt": "Which sentence says the work will be finished before a future date?",
-    "options": [
-      "By Friday I will finish the three reports.",
-      "By Friday I will have finished the three reports.",
-      "By Friday I have finished the three reports.",
-      "By Friday I will be finish the three reports."
-    ],
-    "answer": 1,
-    "why": "Will have + past participle puts the finishing before the deadline."
-  },
-  {
-    "kind": "grammar",
-    "en": true,
-    "prompt": "“She will not have replied by Monday.” What does this mean?",
-    "options": [
-      "She replied on Monday.",
-      "She will reply on Monday.",
-      "By Monday, her reply will still not have arrived.",
-      "She refused to reply."
-    ],
-    "answer": 2,
-    "why": "The negative future perfect says the reply will still be missing at that date."
-  },
-  {
-    "kind": "pattern",
-    "en": true,
-    "prompt": "The review is too slow and the deadline is Friday. What do you say?",
-    "options": [
-      "We need to speed up the review.",
-      "We need to hurry up the review.",
-      "We need to speed the review up it.",
-      "We need to speed up to the review."
-    ],
-    "answer": 0,
-    "why": "Speed up is for making something happen faster; hurry up is only for people."
-  },
-  {
-    "kind": "pattern",
-    "en": true,
-    "prompt": "Which sentence uses speed up correctly?",
-    "options": [
-      "The new sheet sped up the report by two days.",
-      "The new sheet sped up by two days the report.",
-      "The new sheet sped the report up by it two days.",
-      "The new sheet sped up on the report by two days."
-    ],
-    "answer": 0,
-    "why": "The thing that gets faster follows speed up, and the amount follows by."
-  },
-  {
-    "kind": "listen",
-    "en": true,
-    "prompt": "In Listening 1, what does Hala say is the real barrier?",
-    "options": [
-      "The number of invoices that arrive before the weekend.",
-      "The supervision that is taking Omar's mornings.",
-      "The client's calls at the end of every working day.",
-      "The open-plan desk that gives him no quiet hour."
-    ],
-    "answer": 1,
-    "why": "\"That is the barrier, not the invoices. Supervision is taking your mornings.\"",
-    "listenIndex": 1
-  },
-  {
-    "kind": "listen",
-    "en": true,
-    "prompt": "In Listening 2, why does Omar refuse to promise Friday?",
-    "options": [
-      "He wants a longer holiday before the figures arrive.",
-      "The figures have not arrived and a margin is not a promise.",
-      "The client changed the format of the report at short notice.",
-      "He has no consultant free to check the margin this week."
-    ],
-    "answer": 1,
-    "why": "\"Because a margin is not a promise.\"",
-    "listenIndex": 2
-  },
-  {
-    "kind": "listen",
-    "en": true,
-    "prompt": "In Listening 3, what does Omar say the problem was with the new starters?",
-    "options": [
-      "They need more training in writing before the next release.",
-      "They are leaving the company for a better paid job in March.",
-      "He gave them five hours of supervision a day when one was enough.",
-      "They changed the spreadsheet format without telling him first."
-    ],
-    "answer": 2,
-    "why": "\"One hour of supervision a day is enough, and I gave them five.\"",
-    "listenIndex": 3
-  }
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "There is a ___ of invoices on the corner of my desk.",
+        "options": [
+            "margin",
+            "stack",
+            "phase",
+            "backup"
+        ],
+        "answer": 1,
+        "why": "A stack is a pile of papers."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "My ___ says we finish on Wednesday, not Friday.",
+        "options": [
+            "projection",
+            "feedback",
+            "output",
+            "outline"
+        ],
+        "answer": 0,
+        "why": "A projection is a calculation of what happens later."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Two of us cannot ___ with this volume alone.",
+        "options": [
+            "cope",
+            "sort",
+            "track",
+            "load"
+        ],
+        "answer": 0,
+        "why": "Cope with a difficulty; the others take an object of their own."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "I need a quiet week to ___ on the reports.",
+        "options": [
+            "catch up",
+            "get through",
+            "keep up",
+            "put off"
+        ],
+        "answer": 0,
+        "why": "Catch up is reaching the point you should be at."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Two people left, and the rest of us cannot ___.",
+        "options": [
+            "keep up",
+            "put off",
+            "fall behind",
+            "give up"
+        ],
+        "answer": 0,
+        "why": "Keep up is staying at the same speed as the work."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "I ___ more before nine than in the whole afternoon.",
+        "options": [
+            "get through",
+            "catch up",
+            "speed up",
+            "take on"
+        ],
+        "answer": 0,
+        "why": "Get through is finishing a large amount."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence says the work will be finished before a future date?",
+        "options": [
+            "By Friday I will finish the three reports.",
+            "By Friday I will have finished the three reports.",
+            "By Friday I have finished the three reports.",
+            "By Friday I will be finish the three reports."
+        ],
+        "answer": 1,
+        "why": "Will have + past participle puts the finishing before the deadline."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "“She will not have replied by Monday.” What does this mean?",
+        "options": [
+            "She replied on Monday.",
+            "She will reply on Monday.",
+            "By Monday, her reply will still not have arrived.",
+            "She refused to reply."
+        ],
+        "answer": 2,
+        "why": "The negative future perfect says the reply will still be missing at that date."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "You fell behind on the reports and need a quiet week to reach where you should be. Which sentence says this?",
+        "options": [
+            "I need a week to catch up on the reports.",
+            "I need a week to catch up the reports.",
+            "I need a week to catch up to the reports.",
+            "I need a week to catch the reports up on."
+        ],
+        "answer": 0,
+        "why": "Catch up takes on before the work you are behind with.",
+        "target": "catch up"
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Two people left and the rest cannot stay at the same speed as the work. Which sentence says this?",
+        "options": [
+            "The rest of us cannot keep up with the work.",
+            "The rest of us cannot keep up the work.",
+            "The rest of us cannot keep up to the work.",
+            "The rest of us cannot keep the work up with."
+        ],
+        "answer": 0,
+        "why": "Keep up takes with before what you are keeping pace with.",
+        "target": "keep up"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, what does Hala say is the real barrier?",
+        "options": [
+            "The number of invoices that arrive before the weekend.",
+            "The supervision that is taking Omar's mornings.",
+            "The client's calls at the end of every working day.",
+            "The open-plan desk that gives him no quiet hour."
+        ],
+        "answer": 1,
+        "why": "\"That is the barrier, not the invoices. Supervision is taking your mornings.\"",
+        "listenIndex": 1
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, why does Omar refuse to promise Friday?",
+        "options": [
+            "He wants a longer holiday before the figures arrive.",
+            "The figures have not arrived and a margin is not a promise.",
+            "The client changed the format of the report at short notice.",
+            "He has no consultant free to check the margin this week."
+        ],
+        "answer": 1,
+        "why": "\"Because a margin is not a promise.\"",
+        "listenIndex": 2
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, what does Omar say the problem was with the new starters?",
+        "options": [
+            "They need more training in writing before the next release.",
+            "They are leaving the company for a better paid job in March.",
+            "He gave them five hours of supervision a day when one was enough.",
+            "They changed the spreadsheet format without telling him first."
+        ],
+        "answer": 2,
+        "why": "\"One hour of supervision a day is enough, and I gave them five.\"",
+        "listenIndex": 3
+    }
 ];

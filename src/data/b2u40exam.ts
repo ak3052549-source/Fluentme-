@@ -108,28 +108,30 @@ export const B2U40_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses hold in correctly?",
+        "prompt": "You leave the meeting with three decisions and one unanswered question. Which sentence puts the pronoun in the right place?",
         "options": [
-            "He held it in until the review was over.",
-            "He held in it until the review was over.",
-            "He held the bad news in it.",
-            "He held the bad news in to the review was over."
+            "We take them away from the meeting.",
+            "We take away them from the meeting.",
+            "We take away to them from the meeting.",
+            "We take them from the meeting away."
         ],
         "answer": 0,
-        "why": "With a pronoun object the pronoun goes between hold and in: held it in."
+        "why": "Take away is separable: a pronoun goes between take and away.",
+        "target": "take away"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence is correct?",
+        "prompt": "You stop trying to save the second launch and keep the first. Which sentence says this?",
         "options": [
-            "She had been holding her opinion in since the first week.",
-            "She had been holding in it since the first week.",
-            "She was holding her opinion in since the first week.",
-            "She had holding her opinion in since the first week."
+            "We gave up on the second launch.",
+            "We gave up the second launch.",
+            "We gave up to the second launch.",
+            "We gave the second launch up on."
         ],
         "answer": 0,
-        "why": "hold in with the object in place, and since for the start."
+        "why": "Give up takes on before the thing you stop trying to save.",
+        "target": "give up"
     },
     {
         "kind": "listen",

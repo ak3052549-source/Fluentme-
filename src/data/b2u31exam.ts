@@ -108,28 +108,30 @@ export const B2U31_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses slow down correctly?",
+        "prompt": "The body is prepared before the work, so the first movement is not the injury. Which sentence puts the pronoun in the right place?",
         "options": [
-            "Slow down to the turn so that nobody slips.",
-            "Slow down at the turn so that nobody slips.",
-            "Slow down the turn so that nobody slips.",
-            "Slow down at the turn so that nobody slip."
+            "Warm them up for eight minutes.",
+            "Warm up them for eight minutes.",
+            "Warm up to them for eight minutes.",
+            "Warm them for eight minutes up."
         ],
-        "answer": 1,
-        "why": "slow down takes no preposition of direction here: slow down at the turn."
+        "answer": 0,
+        "why": "Warm up is separable: a pronoun goes between warm and up.",
+        "target": "warm up"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses hand out correctly?",
+        "prompt": "You go slowly through each movement in order at half speed. Which sentence says this?",
         "options": [
-            "Hand out to the bands before the warm-up.",
-            "Hand out the bands before the warm-up.",
-            "Hand the bands out of the box.",
-            "Hand out before the bands."
+            "We work through the whole sequence.",
+            "We work through to the whole sequence.",
+            "We work through of the whole sequence.",
+            "We works through the whole sequence."
         ],
-        "answer": 1,
-        "why": "hand out takes the thing handed, directly: hand out the bands."
+        "answer": 0,
+        "why": "Work through takes the thing you go through directly, with no preposition.",
+        "target": "work through"
     },
     {
         "kind": "listen",

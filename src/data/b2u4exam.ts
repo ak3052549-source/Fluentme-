@@ -1,181 +1,183 @@
 // The 13-item unit exam for B2U4: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
 export const B2U4_EXAM = [
-  {
-    "kind": "word",
-    "en": true,
-    "prompt": "My ___ was strict about homework and late nights.",
-    "options": [
-      "upbringing",
-      "rehearsal",
-      "trophy",
-      "nursery"
-    ],
-    "answer": 0,
-    "why": "Upbringing is the way a family raises a child.",
-    "asked": true
-  },
-  {
-    "kind": "word",
-    "en": true,
-    "prompt": "___ pressure decided which shoes we wore that year.",
-    "options": [
-      "Peer",
-      "Diploma",
-      "Legend",
-      "Impulse"
-    ],
-    "answer": 0,
-    "why": "Peer pressure comes from people your own age.",
-    "asked": true
-  },
-  {
-    "kind": "word",
-    "en": true,
-    "prompt": "My ___ was to fly, not to teach.",
-    "options": [
-      "defeat",
-      "scar",
-      "aspiration",
-      "discipline"
-    ],
-    "answer": 2,
-    "why": "An aspiration is a strong hope to achieve something.",
-    "asked": true
-  },
-  {
-    "kind": "word",
-    "en": true,
-    "prompt": "At fifteen I was ___, so I dyed my hair and stopped listening.",
-    "options": [
-      "youthful",
-      "rebellious",
-      "reflective",
-      "fictional"
-    ],
-    "answer": 1,
-    "why": "Rebellious means refusing to obey rules or adults.",
-    "asked": true
-  },
-  {
-    "kind": "word",
-    "en": true,
-    "prompt": "Until I was eighteen I ___ in a flat above a bakery.",
-    "options": [
-      "grew up",
-      "wound up",
-      "looked back",
-      "settled down"
-    ],
-    "answer": 0,
-    "why": "Grow up means spend your childhood somewhere.",
-    "asked": true
-  },
-  {
-    "kind": "word",
-    "en": true,
-    "prompt": "We ___ in the same class by accident, and that is how we met.",
-    "options": [
-      "grew up",
-      "believed in",
-      "looked back",
-      "wound up"
-    ],
-    "answer": 3,
-    "why": "Wind up means end up somewhere you did not plan.",
-    "asked": true
-  },
-  {
-    "kind": "grammar",
-    "en": true,
-    "prompt": "Which sentence uses would correctly for a repeated past action?",
-    "options": [
-      "We would live in a small flat near the school.",
-      "Every summer we would walk to the river and stay until dark.",
-      "I would know the answer then.",
-      "She would have a bike at nine."
-    ],
-    "answer": 1,
-    "why": "A repeated action takes would; states stay in the past simple."
-  },
-  {
-    "kind": "grammar",
-    "en": true,
-    "prompt": "“My grandmother would tell the same story on every birthday.” What does this mean?",
-    "options": [
-      "She told the story once.",
-      "She will tell it again next year.",
-      "She told it repeatedly in the past.",
-      "She refused to tell it."
-    ],
-    "answer": 2,
-    "why": "Would marks a habit repeated many times in the past."
-  },
-  {
-    "kind": "pattern",
-    "en": true,
-    "prompt": "Which sentence means that he kept succeeding after the change?",
-    "options": [
-      "He moved to the city and never looked back.",
-      "He moved to the city and looked back at the flat.",
-      "He looked back on the city from the train.",
-      "He never looked at the back of the letter."
-    ],
-    "answer": 0,
-    "why": "Never looked back means he kept succeeding after the change."
-  },
-  {
-    "kind": "pattern",
-    "en": true,
-    "prompt": "Which sentence is correct?",
-    "options": [
-      "When I look back my school years, I remember the noise.",
-      "When I look back to on my school years, I remember the noise.",
-      "When I look back at on my school years, I remember the noise.",
-      "When I look back on my school years, I remember the noise."
-    ],
-    "answer": 3,
-    "why": "Look back takes on before the period you remember."
-  },
-  {
-    "kind": "listen",
-    "en": true,
-    "prompt": "In Listening 1, why did the father line the sisters up every August?",
-    "options": [
-      "To measure their height against the wall every August morning.",
-      "To photograph them on the same wall for their birthdays.",
-      "To give them the trophy from the semi-final they had lost.",
-      "To practise the school play with them before the new term."
-    ],
-    "answer": 1,
-    "why": "\"That was the summer we took a photo on every birthday, against the same wall.\"",
-    "listenIndex": 1
-  },
-  {
-    "kind": "listen",
-    "en": true,
-    "prompt": "In Listening 2, what does the teacher say the student did after the holiday that changed her?",
-    "options": [
-      "She spoke in front of the whole school at the end of term.",
-      "She won the assessment she had answered off the question.",
-      "She came back after the holiday and worked twice as hard.",
-      "She refused to take the maths tuition her parents paid for."
-    ],
-    "answer": 2,
-    "why": "\"Then you came back after the holiday and worked twice as hard.\"",
-    "listenIndex": 2
-  },
-  {
-    "kind": "listen",
-    "en": true,
-    "prompt": "In Listening 3, what did Nour want to be at fifteen?",
-    "options": [
-      "A nurse at the hospital.",
-      "A teacher at her school.",
-      "A photographer.",
-      "A pilot for a small airline."
-    ],
-    "answer": 2,
-    "why": "\"My aspiration at fifteen was to be a photographer.\"",
-    "listenIndex": 3
-  }
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "My ___ was strict about homework and late nights.",
+        "options": [
+            "upbringing",
+            "rehearsal",
+            "trophy",
+            "nursery"
+        ],
+        "answer": 0,
+        "why": "Upbringing is the way a family raises a child.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "___ pressure decided which shoes we wore that year.",
+        "options": [
+            "Peer",
+            "Diploma",
+            "Legend",
+            "Impulse"
+        ],
+        "answer": 0,
+        "why": "Peer pressure comes from people your own age.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "My ___ was to fly, not to teach.",
+        "options": [
+            "defeat",
+            "scar",
+            "aspiration",
+            "discipline"
+        ],
+        "answer": 2,
+        "why": "An aspiration is a strong hope to achieve something.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "At fifteen I was ___, so I dyed my hair and stopped listening.",
+        "options": [
+            "youthful",
+            "rebellious",
+            "reflective",
+            "fictional"
+        ],
+        "answer": 1,
+        "why": "Rebellious means refusing to obey rules or adults.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Until I was eighteen I ___ in a flat above a bakery.",
+        "options": [
+            "grew up",
+            "wound up",
+            "looked back",
+            "settled down"
+        ],
+        "answer": 0,
+        "why": "Grow up means spend your childhood somewhere.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "We ___ in the same class by accident, and that is how we met.",
+        "options": [
+            "grew up",
+            "believed in",
+            "looked back",
+            "wound up"
+        ],
+        "answer": 3,
+        "why": "Wind up means end up somewhere you did not plan.",
+        "asked": true
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence uses would correctly for a repeated past action?",
+        "options": [
+            "We would live in a small flat near the school.",
+            "Every summer we would walk to the river and stay until dark.",
+            "I would know the answer then.",
+            "She would have a bike at nine."
+        ],
+        "answer": 1,
+        "why": "A repeated action takes would; states stay in the past simple."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "“My grandmother would tell the same story on every birthday.” What does this mean?",
+        "options": [
+            "She told the story once.",
+            "She will tell it again next year.",
+            "She told it repeatedly in the past.",
+            "She refused to tell it."
+        ],
+        "answer": 2,
+        "why": "Would marks a habit repeated many times in the past."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "You want your children to spend their childhood in a flat like this one. Which sentence says this?",
+        "options": [
+            "I want them to grow up in a flat like this.",
+            "I want to grow them up in a flat like this.",
+            "I want them to grow up to a flat like this.",
+            "I want them to grow a flat up like this."
+        ],
+        "answer": 0,
+        "why": "Grow up is intransitive: the children grow up, and nobody grows them up.",
+        "target": "grow up"
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "She supported you and thought you were worth supporting when nobody else did. Which sentence says this?",
+        "options": [
+            "She believed in me when nobody else did.",
+            "She believed on me when nobody else did.",
+            "She believed me in when nobody else did.",
+            "She believed me when nobody else did."
+        ],
+        "answer": 0,
+        "why": "Believe in means support the worth of; believe someone only means accept what they say.",
+        "target": "believe in"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, why did the father line the sisters up every August?",
+        "options": [
+            "To measure their height against the wall every August morning.",
+            "To photograph them on the same wall for their birthdays.",
+            "To give them the trophy from the semi-final they had lost.",
+            "To practise the school play with them before the new term."
+        ],
+        "answer": 1,
+        "why": "\"That was the summer we took a photo on every birthday, against the same wall.\"",
+        "listenIndex": 1
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, what does the teacher say the student did after the holiday that changed her?",
+        "options": [
+            "She spoke in front of the whole school at the end of term.",
+            "She won the assessment she had answered off the question.",
+            "She came back after the holiday and worked twice as hard.",
+            "She refused to take the maths tuition her parents paid for."
+        ],
+        "answer": 2,
+        "why": "\"Then you came back after the holiday and worked twice as hard.\"",
+        "listenIndex": 2
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, what did Nour want to be at fifteen?",
+        "options": [
+            "A nurse at the hospital.",
+            "A teacher at her school.",
+            "A photographer.",
+            "A pilot for a small airline."
+        ],
+        "answer": 2,
+        "why": "\"My aspiration at fifteen was to be a photographer.\"",
+        "listenIndex": 3
+    }
 ];

@@ -108,28 +108,30 @@ export const B2U30_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses vote in correctly?",
+        "prompt": "She said it publicly at the meeting and lost two customers the same week. Which sentence says this?",
         "options": [
-            "The city voted in a mayor who had never held office.",
-            "The city voted in for a mayor.",
-            "The city voted in to a mayor.",
-            "The city voted a mayor in for office."
+            "She spoke out against the plan.",
+            "She spoke out the plan.",
+            "She spoke out to the plan.",
+            "She spoke the plan out against."
         ],
         "answer": 0,
-        "why": "vote in takes the person or the party directly, and separates with a pronoun."
+        "why": "Speak out takes against before what you oppose.",
+        "target": "speak out"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses turn up correctly?",
+        "prompt": "Forty people said they would come and nine came. Which sentence says this?",
         "options": [
-            "Forty people said they would come and nine turned up.",
-            "Forty people said they would come and nine turned up them.",
-            "Forty people turned up the meeting.",
-            "Forty people turned up to be nine."
+            "Nine people turned up on the night.",
+            "Nine people turned up it on the night.",
+            "Nine people turned the evening up.",
+            "Nine people turned up the evening."
         ],
         "answer": 0,
-        "why": "turn up is intransitive here: nine turned up, with no object."
+        "why": "Turn up takes no object when it means arrive: the people are the subject.",
+        "target": "turn up"
     },
     {
         "kind": "listen",

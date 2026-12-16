@@ -108,28 +108,30 @@ export const B2U18_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You want someone to take the panel off and look inside. What do you say?",
+        "prompt": "The system was stopped for an hour and the hour became a day. Which sentence puts the pronoun in the right place?",
         "options": [
-            "Open up the panel and look at the filter.",
-            "Open the panel up the filter.",
-            "Open up to the panel and look at the filter.",
-            "The panel opens up the filter."
+            "They shut it down for an hour.",
+            "They shut down it for an hour.",
+            "They shut down to it for an hour.",
+            "They shut it for an hour down."
         ],
         "answer": 0,
-        "why": "Open up takes the thing being opened as its object."
+        "why": "Shut down is separable: a pronoun goes between shut and down.",
+        "target": "shut down"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses clean up correctly?",
+        "prompt": "The lift stops working twice a year, and both times it is the door. Which sentence says this?",
         "options": [
-            "Clean up the filter every month and the machine lasts.",
-            "The filter cleans up every month by itself.",
-            "Clean up the filter every month and the machine is lasting.",
-            "Clean up to the filter every month."
+            "The lift breaks down twice a year.",
+            "The lift breaks down the door twice a year.",
+            "They break down the lift twice a year.",
+            "The lift breaks down to twice a year."
         ],
         "answer": 0,
-        "why": "Clean up takes the thing being cleaned as its object."
+        "why": "Break down takes no object when it means stop working: the machine is the subject.",
+        "target": "break down"
     },
     {
         "kind": "listen",

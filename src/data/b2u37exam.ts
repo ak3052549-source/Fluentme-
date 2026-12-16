@@ -108,28 +108,30 @@ export const B2U37_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses break in correctly?",
+        "prompt": "You read the exclusions line by line with someone before signing. Which sentence says this?",
         "options": [
-            "Somebody broke in through the window.",
-            "Somebody broke in the house.",
-            "Somebody broke in it through the window.",
-            "Somebody broke in to the window."
+            "Go over the exclusions with me.",
+            "Go over to the exclusions with me.",
+            "Go over the exclusions to me.",
+            "Go over on the exclusions with me."
         ],
         "answer": 0,
-        "why": "break in takes no object; break into takes the place."
+        "why": "Go over takes the document directly, and with names the person you read it with.",
+        "target": "go over"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence is correct?",
+        "prompt": "Part of the roof went down into the building over the landing. Which sentence says this?",
         "options": [
-            "They broke in the flat while it was empty.",
-            "They broke into the flat while it was empty.",
-            "They broke into it the flat while it was empty.",
-            "They broke in to flat while it was empty."
+            "Part of the roof fell in.",
+            "Part of the roof fell in it.",
+            "Part of the roof fell the landing in.",
+            "Part of the roof fell in to the landing."
         ],
-        "answer": 1,
-        "why": "break into + the place."
+        "answer": 0,
+        "why": "Fall in takes no object when a roof goes down: the roof is the subject.",
+        "target": "fall in"
     },
     {
         "kind": "listen",

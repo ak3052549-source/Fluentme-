@@ -108,28 +108,30 @@ export const B2U19_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses go back correctly?",
+        "prompt": "You want the word found in the index before you trust the memory. Which sentence puts the pronoun in the right place?",
         "options": [
-            "Go back to the source before you quote the summary.",
-            "Go back the source before you quote the summary.",
-            "The figure is gone back to a survey in 2019.",
-            "Go back at the source before you quote the summary."
+            "Look it up in the index.",
+            "Look up it in the index.",
+            "Look up to it in the index.",
+            "Look it in the index up."
         ],
         "answer": 0,
-        "why": "Go back takes to before the thing you go back to."
+        "why": "Look up is separable: a pronoun goes between look and up.",
+        "target": "look up"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses go back over correctly?",
+        "prompt": "She discovered where the number came from, and it was a press release. Which sentence puts the pronoun in the right place?",
         "options": [
-            "Go back over the transcript before you quote it.",
-            "Go back over to the transcript before you quote it.",
-            "Go back over the transcript the quote.",
-            "The transcript goes back over to the quote."
+            "She found it out from a press release.",
+            "She found out it from a press release.",
+            "She found out to it from a press release.",
+            "She found it from a press release out."
         ],
         "answer": 0,
-        "why": "Go back over takes the thing you review, with no to."
+        "why": "Find out is separable: a pronoun goes between find and out.",
+        "target": "find out"
     },
     {
         "kind": "listen",

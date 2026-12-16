@@ -108,28 +108,30 @@ export const B2U34_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses give back correctly?",
+        "prompt": "The thief escaped and took the case with him. Which sentence says this?",
         "options": [
-            "Give back the form at the desk before you leave.",
-            "Give back it at the desk before you leave.",
-            "Give back to the form at the desk.",
-            "Give the form back to at the desk."
+            "The thief got away with the case.",
+            "The thief got away the case.",
+            "The thief got away to the case.",
+            "The thief got the case away with."
         ],
         "answer": 0,
-        "why": "give back takes the thing directly, and a pronoun goes between: give it back."
+        "why": "Get away takes with before the thing taken; on its own it only means escape.",
+        "target": "get away"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses get back to mean 'have it again'?",
+        "prompt": "You have the thing again after losing it. Which sentence puts the pronoun in the right place?",
         "options": [
-            "I got it back in April and I have not lost it since.",
+            "I got it back in April.",
             "I got back it in April.",
             "I got back to it in April.",
             "I got it in April back."
         ],
         "answer": 0,
-        "why": "get back means to have it again, and the pronoun goes between: got it back."
+        "why": "Get back is separable: a pronoun goes between get and back.",
+        "target": "get back"
     },
     {
         "kind": "listen",

@@ -108,28 +108,30 @@ export const B2U23_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses get up correctly?",
+        "prompt": "She did the supervisor's job for two days. Which sentence says this?",
         "options": [
-            "I get up at four when the early shift is mine.",
-            "I get up the early shift at four.",
-            "The rota was got up by the manager.",
-            "I get up to four when the early shift is mine."
+            "She stood in for the supervisor.",
+            "She stood in the supervisor.",
+            "She stood in to the supervisor.",
+            "She stood the supervisor in for."
         ],
         "answer": 0,
-        "why": "Get up is intransitive here and takes at + time."
+        "why": "Stand in takes for before the person whose job you take.",
+        "target": "stand in"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses get up with the right time phrase?",
+        "prompt": "He went to a higher post in March and the rota has not noticed. Which sentence says this?",
         "options": [
-            "I get up at four on the early shift.",
-            "I get up the four on the early shift.",
-            "I get myself up the four.",
-            "The early shift gets up me at four."
+            "He moved up in March.",
+            "He moved up the post in March.",
+            "They moved up him in March.",
+            "He moved up to in March."
         ],
         "answer": 0,
-        "why": "Get up takes no object in this sense, and the time takes at."
+        "why": "Move up takes no object when it means go to a higher post.",
+        "target": "move up"
     },
     {
         "kind": "listen",

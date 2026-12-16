@@ -113,28 +113,30 @@ export const B2U3_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "A friend visits for ten minutes without arranging it. Which sentence describes this?",
+        "prompt": "It took a month before the other two stopped treating you as a visitor. Which sentence says this?",
         "options": [
-            "She dropped in on Sunday.",
-            "She moved in on Sunday.",
-            "She stayed in on Sunday.",
-            "She put up on Sunday."
+            "It took me a month to fit in with them.",
+            "It took me a month to fit in to them.",
+            "It took me a month to fit in them.",
+            "It took me a month to fit them in with."
         ],
         "answer": 0,
-        "why": "Drop in is a short visit you did not arrange."
+        "why": "Fit in takes with before the group you join.",
+        "target": "fit in"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses drop in correctly?",
+        "prompt": "You spend most evenings in the kitchen with the others, with no plan. Which sentence is correct?",
         "options": [
-            "Drop on in me if you are passing.",
-            "Drop me on in if you are passing.",
-            "Drop in on me if you are passing.",
-            "Drop in me on if you are passing."
+            "We hang out with them most evenings.",
+            "We hang out them most evenings.",
+            "We hang out to them most evenings.",
+            "We hang them out most evenings."
         ],
-        "answer": 2,
-        "why": "Drop in takes on before the person you visit."
+        "answer": 0,
+        "why": "Hang out takes with before the people; on its own it means spend time somewhere.",
+        "target": "hang out"
     },
     {
         "kind": "listen",

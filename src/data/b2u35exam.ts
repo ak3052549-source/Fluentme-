@@ -108,28 +108,30 @@ export const B2U35_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses take out correctly?",
+        "prompt": "We come into one place on purpose twice a year, and both times we cook for twelve. Which sentence says this?",
         "options": [
-            "Take out the trays before the guests arrive.",
-            "Take out the guests to the garden.",
-            "Take out it before the food.",
-            "Take out to the trays."
+            "We get together with them twice a year.",
+            "We get together them twice a year.",
+            "We get together to them twice a year.",
+            "We get together on them twice a year."
         ],
         "answer": 0,
-        "why": "take out takes the thing it removes, not a person and not a place."
+        "why": "Get together takes with before the people you meet.",
+        "target": "get together"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Where does the pronoun go?",
+        "prompt": "You put the whole list together from the recipes and not from memory. Which sentence puts the pronoun in the right place?",
         "options": [
-            "Take out it now.",
-            "Take it out now.",
-            "Out take it now.",
-            "Take out now it."
+            "Make it up from the recipes.",
+            "Make up it from the recipes.",
+            "Make up to it from the recipes.",
+            "Make it from the recipes up."
         ],
-        "answer": 1,
-        "why": "A pronoun goes between the verb and the particle: take it out."
+        "answer": 0,
+        "why": "Make up is separable: a pronoun goes between make and up.",
+        "target": "make up"
     },
     {
         "kind": "listen",

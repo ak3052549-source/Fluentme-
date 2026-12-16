@@ -108,28 +108,30 @@ export const B2U7_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The whole street wants to clean the hall on Saturday. What do you say?",
+        "prompt": "Two students do part of the work with the boxes every Saturday so nobody carries them alone. Which sentence is correct?",
         "options": [
-            "The whole street comes together to clean the hall.",
-            "The whole street comes together for clean the hall.",
-            "The whole street comes together clean the hall.",
-            "The whole street comes together to cleaning the hall."
+            "Two students help out with the boxes.",
+            "Two students help out the boxes.",
+            "Two students help out to the boxes.",
+            "Two students help the boxes out with."
         ],
         "answer": 0,
-        "why": "Come together takes to + verb for the purpose."
+        "why": "Help out takes with before the work you share.",
+        "target": "help out"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses send out correctly?",
+        "prompt": "You and Samir work on the doors together. Which sentence says this?",
         "options": [
-            "We send out it on Monday.",
-            "We send it out on Monday.",
-            "We send out on Monday it.",
-            "We send out to Monday it."
+            "I team up with Samir on the doors.",
+            "I team up to Samir on the doors.",
+            "I team up Samir on the doors.",
+            "I team Samir up with on the doors."
         ],
-        "answer": 1,
-        "why": "The pronoun goes between send and out."
+        "answer": 0,
+        "why": "Team up takes with before the person you join.",
+        "target": "team up"
     },
     {
         "kind": "listen",

@@ -108,28 +108,30 @@ export const B2U22_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses throw out correctly?",
+        "prompt": "Six people lost their jobs because the work had gone. Which sentence puts the pronoun in the right place?",
         "options": [
-            "The hearing threw out the company's objection in the first hour.",
-            "The hearing threw out the company's objection away in the first hour.",
-            "The company was thrown out the objection.",
-            "The hearing threw the objection out the door of the room."
+            "They laid them off in the same week.",
+            "They laid off them in the same week.",
+            "They laid off to them in the same week.",
+            "They laid them in the same week off."
         ],
         "answer": 0,
-        "why": "Throw out takes its object directly and does not need away."
+        "why": "Lay off is separable: a pronoun goes between lay and off.",
+        "target": "lay off"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses throw out without an extra word?",
+        "prompt": "The representative left the meeting in protest when the list was refused. Which sentence says this?",
         "options": [
-            "The hearing threw out the objection in the first hour.",
-            "The hearing threw out away the objection.",
-            "The hearing threw the objection out of rejected.",
-            "The objection was threw out by the hearing."
+            "He walked out on the meeting.",
+            "He walked out the meeting.",
+            "He walked out to the meeting.",
+            "He walked the meeting out on."
         ],
         "answer": 0,
-        "why": "Throw out takes the thing rejected directly, with no away."
+        "why": "Walk out takes on before the meeting or the person you leave.",
+        "target": "walk out"
     },
     {
         "kind": "listen",

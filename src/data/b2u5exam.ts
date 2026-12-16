@@ -113,28 +113,30 @@ export const B2U5_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The corridor is crowded and the officer wants people to enter one behind another. What does she say?",
+        "prompt": "You registered for the evening course in March. Which sentence says this?",
         "options": [
-            "Please file in quietly.",
-            "Please line up quietly.",
-            "Please sign in quietly.",
-            "Please fill in quietly."
+            "I signed up for the evening course.",
+            "I signed up on the evening course.",
+            "I signed up the evening course.",
+            "I signed the evening course up for."
         ],
         "answer": 0,
-        "why": "File in is entering one behind another."
+        "why": "Sign up takes for before the course you register on.",
+        "target": "sign up"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You want people to stand in a row outside the office and wait. What do you say?",
+        "prompt": "The rule is that you record your arrival at the desk before the first session. Which sentence says this?",
         "options": [
-            "File up outside the office.",
-            "Line up outside the office.",
-            "Sign up outside the office.",
-            "Fill up outside the office."
+            "Sign in at reception before the session.",
+            "Sign in reception before the session.",
+            "Sign reception in before the session.",
+            "Sign in to reception before the session."
         ],
-        "answer": 1,
-        "why": "Line up is standing in a row to wait."
+        "answer": 0,
+        "why": "Sign in takes at before the place you arrive at.",
+        "target": "sign in"
     },
     {
         "kind": "listen",

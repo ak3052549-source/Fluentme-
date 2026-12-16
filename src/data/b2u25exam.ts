@@ -108,28 +108,30 @@ export const B2U25_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses get off correctly?",
+        "prompt": "There were no vouchers left before noon. Which sentence says this?",
         "options": [
-            "Get off at the second stop, not the first.",
-            "Get off the second stop, not the first.",
-            "Get off from the second stop, not the first.",
-            "Get off to the second stop, not the first."
+            "We ran out of vouchers before noon.",
+            "We ran out vouchers before noon.",
+            "We ran out to vouchers before noon.",
+            "We ran vouchers out of before noon."
         ],
         "answer": 0,
-        "why": "Get off takes at before a stop, and its object directly."
+        "why": "Run out takes of before the thing you have none of left.",
+        "target": "run out"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses pass through correctly?",
+        "prompt": "You arrived in a town with one hotel and no timetable, which was not the plan. Which sentence says this?",
         "options": [
-            "We passed through three towns without stopping.",
-            "We passed the three towns through.",
-            "The line passes through across the pass.",
-            "We passed through to three towns without stopping."
+            "We ended up walking to the hotel.",
+            "We ended up to walk to the hotel.",
+            "We ended up walk to the hotel.",
+            "We ended up for walking to the hotel."
         ],
         "answer": 0,
-        "why": "Pass through takes its object after through."
+        "why": "End up takes the -ing form, or a place with a preposition: end up walking, end up in a town.",
+        "target": "end up"
     },
     {
         "kind": "listen",

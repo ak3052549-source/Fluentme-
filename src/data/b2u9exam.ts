@@ -108,28 +108,30 @@ export const B2U9_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You cannot come to work because you are ill. What do you do?",
+        "prompt": "You begin doing the calls that someone else was doing, on the first of April. Which sentence puts the pronoun in the right place?",
         "options": [
-            "Call in before eight and say you are sick.",
-            "Call in to the office for say you are sick.",
-            "Call in sickly before eight.",
-            "Call in the office before eight sick."
+            "I take them over on the first of April.",
+            "I take over them on the first of April.",
+            "I take over to them on the first of April.",
+            "I take them on over the first of April."
         ],
         "answer": 0,
-        "why": "Call in sick is the fixed phrase for reporting illness by phone."
+        "why": "Take over is separable: a pronoun goes between take and over.",
+        "target": "take over"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses call in correctly?",
+        "prompt": "The keys and the log both go to the next person on the same day. Which sentence puts the pronoun in the right place?",
         "options": [
-            "Call in the figures before the meeting starts.",
-            "Call in to the figures before the meeting.",
-            "Call the figures in out before the meeting.",
-            "Call in on the figures before the meeting."
+            "Hand them over on the same day.",
+            "Hand over them on the same day.",
+            "Hand over to them on the same day.",
+            "Hand them on over the same day."
         ],
         "answer": 0,
-        "why": "Call in takes the thing reported or to + verb, never a separated particle."
+        "why": "Hand over is separable: a pronoun goes between hand and over.",
+        "target": "hand over"
     },
     {
         "kind": "listen",

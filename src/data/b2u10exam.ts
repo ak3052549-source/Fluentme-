@@ -108,28 +108,30 @@ export const B2U10_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You want the plan explained in detail before the slides. What do you say?",
+        "prompt": "You practise the whole talk once, with the clock running. Which sentence puts the pronoun in the right place?",
         "options": [
-            "Set out the plan before you show the slides.",
-            "Set out with the plan before you show the slides.",
-            "Set the plan out of the slides.",
-            "Set out to the plan before the slides."
+            "Run it through once with the clock.",
+            "Run through it once with the clock.",
+            "Run it once through with the clock.",
+            "Run through once it with the clock."
         ],
         "answer": 0,
-        "why": "Set out takes its object directly, with no with."
+        "why": "Run through is separable: a pronoun goes between run and through.",
+        "target": "run through"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses set out correctly?",
+        "prompt": "You join parts to make four slides and then stop. Which sentence puts the pronoun in the right place?",
         "options": [
-            "The report sets out what changed and why.",
-            "The report sets out with what changed and why.",
-            "The report sets what changed out.",
-            "The report sets out of what changed."
+            "Put them together before the meeting.",
+            "Put together them before the meeting.",
+            "Put together to them before the meeting.",
+            "Put them before the meeting together."
         ],
         "answer": 0,
-        "why": "Set out takes a noun or a clause as its object; 'sets what changed out' splits the clause and cannot stand."
+        "why": "Put together is separable: a pronoun goes between put and together.",
+        "target": "put together"
     },
     {
         "kind": "listen",

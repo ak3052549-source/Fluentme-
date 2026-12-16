@@ -108,28 +108,30 @@ export const B2U24_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses go in correctly?",
+        "prompt": "The council took action to help when the theatre would not answer the letter. Which sentence says this?",
         "options": [
-            "The chair goes in through the side door.",
-            "The chair goes in the side door the side door is locked.",
-            "They went in the hall the chairs.",
-            "The chair goes in to the side door through."
+            "The council stepped in.",
+            "The council stepped in the letter.",
+            "The council stepped in to the letter.",
+            "The council stepped the letter in."
         ],
         "answer": 0,
-        "why": "Go in takes through for the way in, and no double object."
+        "why": "Step in takes no object when it means take action to help.",
+        "target": "step in"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses go in with the right preposition?",
+        "prompt": "The photographs support every sentence in the letter. Which sentence puts the pronoun in the right place?",
         "options": [
-            "The ramp goes in through the back door.",
-            "The ramp goes in the back door through.",
-            "They go in the ramp through the back door.",
-            "The back door goes the ramp in through."
+            "The photographs back it up.",
+            "The photographs back up it.",
+            "The photographs back it up to.",
+            "The photographs back up to it."
         ],
         "answer": 0,
-        "why": "Go in takes through for the way in, and the thing that enters is the subject."
+        "why": "Back up is separable: a pronoun goes between back and up.",
+        "target": "back up"
     },
     {
         "kind": "listen",

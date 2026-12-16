@@ -108,28 +108,30 @@ export const B2U15_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The lid separates from the box when it is full. What do you say?",
+        "prompt": "A second seal should ___ from the start, so the failure cannot happen again.",
         "options": [
-            "The lid comes off when the box is full.",
-            "We come off the lid when the box is full.",
-            "The lid was come off when the box is full.",
-            "We come the lid off when the box is full."
+            "be built in",
+            "be built in to",
+            "build in",
+            "be building in"
         ],
         "answer": 0,
-        "why": "Come off takes no object: the lid comes off."
+        "why": "Build in takes the thing you include directly, and the passive keeps the seal as the subject.",
+        "target": "build in"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses put in correctly?",
+        "prompt": "The frame stays strong on the bench and not in a moving van. Which sentence says this?",
         "options": [
-            "Put in the seal second a before trial.",
-            "Put in a second seal before the trial.",
-            "We put the second seal in the trial.",
-            "The second seal was put in the trial."
+            "The frame holds up on the bench.",
+            "The frame holds up the bench.",
+            "The frame holds the bench up on.",
+            "The frame holds up to the bench."
         ],
-        "answer": 1,
-        "why": "Put in takes the part as its object: put in a second seal."
+        "answer": 0,
+        "why": "Hold up takes no object when it means stay strong; with an object it means delay.",
+        "target": "hold up"
     },
     {
         "kind": "listen",

@@ -108,28 +108,30 @@ export const B2U11_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The supplier's penalty is too high and you want it changed. What do you say?",
+        "prompt": "You persuade the supplier to agree, with the delivery date and not the price. Which sentence puts the pronoun in the right place?",
         "options": [
-            "We pushed back on the penalty.",
-            "We pushed back the penalty.",
-            "We pushed back on them the penalty.",
-            "We pushed the penalty back on."
+            "We win them over with the delivery date.",
+            "We win over them with the delivery date.",
+            "We win over to them with the delivery date.",
+            "We win them with the delivery date over."
         ],
         "answer": 0,
-        "why": "Push back takes on and the topic, with no personal object."
+        "why": "Win over is separable: a pronoun goes between win and over.",
+        "target": "win over"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses push back correctly?",
+        "prompt": "They stop insisting on the penalty after the third meeting. Which sentence says this?",
         "options": [
-            "If they push back on the date, offer the smaller order first.",
-            "If they push back the date, offer the smaller order first.",
-            "If they push back on the date them, offer the smaller order.",
-            "If they push the date back on, offer the smaller order."
+            "They always back down on the penalty.",
+            "They always back down the penalty.",
+            "They always back the penalty down on.",
+            "They always back down to the penalty."
         ],
         "answer": 0,
-        "why": "Push back on + topic is the fixed shape."
+        "why": "Back down takes on before the demand you stop insisting on.",
+        "target": "back down"
     },
     {
         "kind": "listen",

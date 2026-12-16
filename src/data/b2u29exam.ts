@@ -108,28 +108,30 @@ export const B2U29_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses stay away correctly?",
+        "prompt": "Young players return to their old level after an injury in a month. Which sentence says this?",
         "options": [
-            "Stay away the gym for two weeks.",
-            "Stay away to run for two weeks.",
-            "Stay away from the gym for two weeks.",
-            "Stay away of the gym for two weeks."
+            "Young players bounce back from an injury.",
+            "Young players bounce back an injury.",
+            "Young players bounce back to an injury.",
+            "Young players bounce back on an injury."
         ],
-        "answer": 2,
-        "why": "stay away takes from before the place: stay away from the gym."
+        "answer": 0,
+        "why": "Bounce back takes from before the setback you recover from.",
+        "target": "bounce back"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses go through correctly?",
+        "prompt": "She survived the surgery better than the surgeon expected. Which sentence says this?",
         "options": [
-            "He went through six months of therapy.",
-            "He went through the door of therapy.",
-            "He went through to therapy the six months.",
-            "He went six months through."
+            "She came through the surgery well.",
+            "She came through from the surgery well.",
+            "She came through of the surgery well.",
+            "She came the surgery through well."
         ],
         "answer": 0,
-        "why": "go through means to live through something difficult, and it takes its object directly."
+        "why": "Come through takes the difficulty directly, with no preposition.",
+        "target": "come through"
     },
     {
         "kind": "listen",

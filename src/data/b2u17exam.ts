@@ -108,28 +108,30 @@ export const B2U17_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The dry season began in March and continued. What do you say?",
+        "prompt": "The tanker deliveries were increased quickly when the pressure dropped. Which sentence puts the pronoun in the right place?",
         "options": [
-            "The drought set in during March.",
-            "The drought set in the city in March.",
-            "The drought was set in in March.",
-            "We set in the drought in March."
+            "They ramped them up when the pressure dropped.",
+            "They ramped up them when the pressure dropped.",
+            "They ramped up to them when the pressure dropped.",
+            "They ramped them when the pressure dropped up."
         ],
         "answer": 0,
-        "why": "Set in takes no object: the drought set in."
+        "why": "Ramp up is separable: a pronoun goes between ramp and up.",
+        "target": "ramp up"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses set in correctly?",
+        "prompt": "The council did the inspection in three weeks, not three months. Which sentence says this?",
         "options": [
-            "When the heat sets in, the tank loses a third.",
-            "When the heat sets in the tank, it loses a third.",
-            "When the heat was set in, the tank lost a third.",
-            "When we set in the heat, the tank loses a third."
+            "The council carried out the inspection.",
+            "The council carried out to the inspection.",
+            "The council carried out on the inspection.",
+            "The council carried the inspection out to."
         ],
         "answer": 0,
-        "why": "Set in is intransitive in this sense: when the heat sets in."
+        "why": "Carry out takes the plan or the order directly, with no preposition.",
+        "target": "carry out"
     },
     {
         "kind": "listen",

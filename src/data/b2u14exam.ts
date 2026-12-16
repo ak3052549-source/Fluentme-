@@ -108,28 +108,30 @@ export const B2U14_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The price of the small jar fell in the last week of the season. What do you say?",
+        "prompt": "The price rose twice in one month and nobody explained why. Which sentence says this?",
         "options": [
-            "The price came down in the last week of the season.",
-            "We came down the price in the last week of the season.",
-            "The price was come down in the last week of the season.",
-            "We came the price down in the last week of the season."
+            "The price went up twice in one month.",
+            "They went up the price twice in one month.",
+            "The price went up to twice in one month.",
+            "The price went up on twice in one month."
         ],
         "answer": 0,
-        "why": "Come down takes no object: the price comes down."
+        "why": "Go up takes no object: the thing that rises is the subject.",
+        "target": "go up"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses bring down correctly?",
+        "prompt": "Every small jar was gone by noon on Saturday. Which sentence says this?",
         "options": [
-            "The price brought down last month.",
-            "Nothing brings inflation down faster than a good season.",
-            "Nothing brings down inflation fast than a good season.",
-            "The inflation brought down by the good season."
+            "We sold out of the small jars by noon.",
+            "We sold out the small jars by noon.",
+            "We sold out to the small jars by noon.",
+            "We sold the small jars out of by noon."
         ],
-        "answer": 1,
-        "why": "Nothing brings inflation down faster than a good season: bring down takes an object."
+        "answer": 0,
+        "why": "Sell out takes of before the thing that has all gone.",
+        "target": "sell out"
     },
     {
         "kind": "listen",

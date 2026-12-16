@@ -108,28 +108,30 @@ export const B2U13_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Somebody comes into the shop with no appointment. Which sentence describes it?",
+        "prompt": "You prepare the tables on Friday and open on Saturday. Which sentence puts the pronoun in the right place?",
         "options": [
-            "She walked in the shop at nine.",
-            "She walked in at nine.",
-            "She walked into in the shop at nine.",
-            "She walked in to shop at nine."
+            "We set them up on Friday and opened.",
+            "We set up them on Friday and opened.",
+            "We set up to them on Friday and opened.",
+            "We set them on Friday up and opened."
         ],
-        "answer": 1,
-        "why": "Walk in takes no object; with a place it is walk into."
+        "answer": 0,
+        "why": "Set up is separable: a pronoun goes between set and up.",
+        "target": "set up"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses walk in correctly?",
+        "prompt": "The business began with two hundred pounds and one recipe. Which sentence says this?",
         "options": [
-            "We walked in the shop and looked around.",
-            "They walked in to the shop at nine.",
-            "People walk in all morning and nobody buys anything.",
-            "People walk in the shop all morning."
+            "They started up with two hundred pounds.",
+            "They started up two hundred pounds.",
+            "They started up on two hundred pounds.",
+            "They started up to two hundred pounds."
         ],
-        "answer": 2,
-        "why": "Walk in is the intransitive shape: people walk in, with no object."
+        "answer": 0,
+        "why": "Start up takes with before what you begin with, and no object for the money.",
+        "target": "start up"
     },
     {
         "kind": "listen",

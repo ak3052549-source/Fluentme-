@@ -108,28 +108,30 @@ export const B2U38_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses go out correctly?",
+        "prompt": "Two more people want to join the group that is already going, and there is one seat. Which sentence says this?",
         "options": [
-            "We go out at six and the coach leaves at six fifteen.",
-            "We go out the city at six.",
-            "We go out it at six.",
-            "We go out the building at six."
+            "Two more want to come along.",
+            "Two more want to come along it.",
+            "Two more want to come us along.",
+            "Two more want to come along to."
         ],
         "answer": 0,
-        "why": "go out takes no object and no to + place."
+        "why": "Come along takes no object: the people who join are the subject.",
+        "target": "come along"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence is correct?",
+        "prompt": "The ferry will not wait, so you enter the car and shut the door. Which sentence says this?",
         "options": [
-            "It was too wet to go out, so we stayed in the hall.",
-            "It was too wet to go out to the hall.",
-            "It was too wet to go out it.",
-            "It was too wet to go out the door and stay in."
+            "Get in the car and shut the door.",
+            "Get on the car and shut the door.",
+            "Get in to the car and shut the door.",
+            "Get the car in and shut the door."
         ],
         "answer": 0,
-        "why": "go out with no object."
+        "why": "Get in is for a car; get on is for a bus, a train or a ferry.",
+        "target": "get in"
     },
     {
         "kind": "listen",

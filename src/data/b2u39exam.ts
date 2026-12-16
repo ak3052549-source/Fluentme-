@@ -108,28 +108,30 @@ export const B2U39_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses lead up correctly?",
+        "prompt": "The letter returns in the last chapter, and by then it means something else. Which sentence says this?",
         "options": [
-            "Those are the chapters that lead up the fire.",
-            "Those are the chapters that lead up to the fire.",
-            "Those are the chapters that lead up to the fire happens.",
-            "Those are the chapters that lead up in the fire."
+            "The letter comes back in the last chapter.",
+            "They come back the letter in the last chapter.",
+            "The letter comes back it in the last chapter.",
+            "The letter comes back to in the last chapter."
         ],
-        "answer": 1,
-        "why": "lead up to + the event; the to is required."
+        "answer": 0,
+        "why": "Come back takes no object when something returns: the thing that returns is the subject.",
+        "target": "come back"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence is correct?",
+        "prompt": "The subject of the money arises at dinner and the room goes quiet. Which sentence says this?",
         "options": [
-            "The scenes lead up the fire in the kitchen.",
-            "The scenes lead up to the fire is in the kitchen.",
-            "The scenes lead up to the fire in the kitchen.",
-            "The scenes are lead up to the fire in the kitchen."
+            "The subject of the money comes up at dinner.",
+            "They come up the subject of the money at dinner.",
+            "The subject of the money comes up it at dinner.",
+            "The subject of the money comes up to at dinner."
         ],
-        "answer": 2,
-        "why": "lead up to + the event, with no clause after to."
+        "answer": 0,
+        "why": "Come up takes no object when a subject arises: the subject is the subject of the sentence.",
+        "target": "come up"
     },
     {
         "kind": "listen",

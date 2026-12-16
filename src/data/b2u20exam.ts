@@ -108,28 +108,30 @@ export const B2U20_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses light up correctly?",
+        "prompt": "The truth became known three weeks later, on a Friday. Which sentence says this?",
         "options": [
-            "The phone lit up with the alert at two in the morning.",
-            "The phone lit up the alert at two in the morning.",
-            "The alert was lit up by the phone.",
-            "The phone lit up to the alert at two in the morning."
+            "The truth came out three weeks later.",
+            "They came out the truth three weeks later.",
+            "The truth came out of three weeks later.",
+            "The truth came out to three weeks later."
         ],
         "answer": 0,
-        "why": "Light up is intransitive here: the phone lit up with the alert."
+        "why": "Come out takes no object when a fact becomes known: the fact is the subject.",
+        "target": "come out"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses light up with the right preposition?",
+        "prompt": "In the end the video was from another city entirely. Which sentence says this?",
         "options": [
-            "The map lit up with the results at nine.",
-            "The map lit up the results at nine.",
-            "They lit up the map with results it.",
-            "The results were lit up with by the map."
+            "The video turned out to be from another city.",
+            "The video turned out be from another city.",
+            "The video turned out being from another city.",
+            "The video turned out from another city to be."
         ],
         "answer": 0,
-        "why": "Light up takes with for what causes it, and no object in this sense."
+        "why": "Turn out takes to and the infinitive: turn out to be.",
+        "target": "turn out"
     },
     {
         "kind": "listen",

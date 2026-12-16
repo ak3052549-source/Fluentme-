@@ -111,31 +111,33 @@ export const B2U1_EXAM = [
     },
     {
         "kind": "pattern",
-        "patternId": "B2U1-P1",
         "en": true,
-        "prompt": "The receipt is inside your bag. You want to take it out and show it to someone. What can you say?",
+        "patternId": "B2U1-P1",
+        "prompt": "The two receipts show different amounts and you want to know why. Which sentence is correct?",
         "options": [
-            "I'll put the receipt into my bag.",
-            "I'll pull the receipt out of my bag.",
-            "I'll leave the receipt inside my bag.",
-            "I'll pull my bag out of the cupboard."
+            "I can't figure it out.",
+            "I can't figure out it.",
+            "I can't out figure it.",
+            "I can't figure it."
         ],
-        "answer": 1,
-        "why": "The receipt moves from inside the bag to outside it."
+        "answer": 0,
+        "why": "Figure out is separable: a pronoun goes between figure and out.",
+        "target": "figure out"
     },
     {
         "kind": "pattern",
-        "patternId": "B2U1-P1",
         "en": true,
-        "prompt": "The cable is inside the drawer. Which sentence uses it correctly?",
+        "patternId": "B2U1-P1",
+        "prompt": "The receipt proves that no second payment was taken. Which sentence says this?",
         "options": [
-            "I pulled out it of the drawer.",
-            "I pulled the drawer out of it.",
-            "I pulled it out of the drawer.",
-            "I pulled it out the drawer of."
+            "We can rule out a second payment.",
+            "We can rule out of a second payment.",
+            "We can rule out to a second payment.",
+            "We can rule a second payment out of."
         ],
-        "answer": 2,
-        "why": "With it, the pronoun goes between pull and out."
+        "answer": 0,
+        "why": "Rule out takes the thing you exclude directly, with no preposition.",
+        "target": "rule out"
     },
     {
         "kind": "listen",

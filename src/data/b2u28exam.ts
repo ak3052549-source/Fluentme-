@@ -108,28 +108,30 @@ export const B2U28_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses take down correctly?",
+        "prompt": "The letters have existed since the year the bridge opened. Which sentence says this?",
         "options": [
-            "They took down the portrait to clean the wall behind it.",
-            "They took down the wall the portrait.",
-            "They took the portrait down off.",
-            "They took down to the portrait."
+            "The letters date back to that year.",
+            "The letters date back that year.",
+            "The letters date back from that year.",
+            "The letters date back in that year."
         ],
         "answer": 0,
-        "why": "take down takes the object that comes off the wall, and it can be separated."
+        "why": "Date back takes to before the year something began.",
+        "target": "date back"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses date back correctly?",
+        "prompt": "The museum will return the two panels it borrowed in 1970. Which sentence puts the pronoun in the right place?",
         "options": [
-            "The stone dates back the eighteenth century.",
-            "The stone dates back to the eighteenth century.",
-            "The stone dates the eighteenth century back.",
-            "The stone is dating back from the eighteenth century."
+            "The museum will bring them back.",
+            "The museum will bring back them.",
+            "The museum will bring back to them.",
+            "The museum will bring them back to."
         ],
-        "answer": 1,
-        "why": "date back takes to before the date: dates back to the eighteenth century."
+        "answer": 0,
+        "why": "Bring back is separable: a pronoun goes between bring and back.",
+        "target": "bring back"
     },
     {
         "kind": "listen",

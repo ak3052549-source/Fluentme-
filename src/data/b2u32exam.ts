@@ -108,28 +108,30 @@ export const B2U32_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses walk away correctly?",
+        "prompt": "They ended their relationship twice and the second time it was about a car. Which sentence says this?",
         "options": [
-            "I walked away the argument and came back in an hour.",
-            "I walked away from the argument and came back in an hour.",
-            "I walked away of the argument and came back in an hour.",
-            "I walked away to the argument and came back in an hour."
+            "They broke up in June.",
+            "They broke up it in June.",
+            "They broke it up in June.",
+            "They broke up to in June."
         ],
-        "answer": 1,
-        "why": "walk away takes from before the thing: walked away from the argument."
+        "answer": 0,
+        "why": "Break up takes no object when a couple ends: the couple is the subject.",
+        "target": "break up"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses break up correctly?",
+        "prompt": "The message annoyed you mildly and you said so the next day. Which sentence says this?",
         "options": [
-            "They broke up to each other twice.",
-            "They broke up the relationship twice.",
-            "They broke up twice and the second time it was about a car.",
-            "They broke twice up."
+            "I was put out by the message.",
+            "I was put out of the message.",
+            "I put out by the message.",
+            "I was put out on the message."
         ],
-        "answer": 2,
-        "why": "break up is intransitive here: they broke up twice, with no object."
+        "answer": 0,
+        "why": "Put out takes by in the passive: you are put out by the thing that annoys you.",
+        "target": "put out"
     },
     {
         "kind": "listen",

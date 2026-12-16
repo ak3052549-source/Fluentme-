@@ -108,28 +108,30 @@ export const B2U26_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses wake up correctly?",
+        "prompt": "He started rowing at forty and stopped at forty-one. Which sentence puts the pronoun in the right place?",
         "options": [
-            "The noise woke up me at four.",
-            "The noise woke up at four me.",
-            "The noise woke me up at four.",
-            "The noise woke me at four up."
+            "He took it up at forty.",
+            "He took up it at forty.",
+            "He took up to it at forty.",
+            "He took it at forty up."
         ],
-        "answer": 2,
-        "why": "With a pronoun object, the pronoun goes between the verb and up: woke me up."
+        "answer": 0,
+        "why": "Take up is separable: a pronoun goes between take and up.",
+        "target": "take up"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence needs no extra word with wake up?",
+        "prompt": "She displayed her chess opening to get attention and lost in twelve moves. Which sentence puts the pronoun in the right place?",
         "options": [
-            "I woke up myself at six.",
-            "I woke up at six and missed the bus.",
-            "I woke up me at six.",
-            "I woke at six up."
+            "She showed it off and lost in twelve moves.",
+            "She showed off it and lost in twelve moves.",
+            "She showed off to it and lost in twelve moves.",
+            "She showed it and lost in twelve moves off."
         ],
-        "answer": 1,
-        "why": "wake up is not reflexive here: I woke up at six, not I woke up myself."
+        "answer": 0,
+        "why": "Show off is separable: a pronoun goes between show and off.",
+        "target": "show off"
     },
     {
         "kind": "listen",

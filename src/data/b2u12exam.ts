@@ -108,28 +108,30 @@ export const B2U12_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The electricity bill was four hundred last month and three hundred and sixty now. What do you say?",
+        "prompt": "The school fees have to be part of your plan before you decide on the flat. Which sentence says this?",
         "options": [
-            "The bill went down by forty pounds.",
-            "We went down the bill by forty pounds.",
-            "The bill was went down by forty pounds.",
-            "We went the bill down by forty pounds."
+            "Factor in the school fees before you decide.",
+            "Factor in to the school fees before you decide.",
+            "Factor in on the school fees before you decide.",
+            "Factor the school fees in to before you decide."
         ],
         "answer": 0,
-        "why": "The bill went down by forty pounds: go down takes no object."
+        "why": "Factor in takes the thing you include directly, with no preposition.",
+        "target": "factor in"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses go down correctly?",
+        "prompt": "The phone bill grew because nobody watched it, and it was paid in three parts. Which sentence says this?",
         "options": [
-            "We go down the prices in the last week.",
-            "Prices go down in the last week of the month.",
-            "The prices are gone down in the last week.",
-            "Prices go down them in the last week."
+            "They ran up a bill on the phone.",
+            "They ran up to a bill on the phone.",
+            "They ran up on a bill on the phone.",
+            "They ran a bill up to on the phone."
         ],
-        "answer": 1,
-        "why": "Prices go down in the last week of the month; go down takes no object."
+        "answer": 0,
+        "why": "Run up takes the debt you let grow directly, with no preposition.",
+        "target": "run up"
     },
     {
         "kind": "listen",

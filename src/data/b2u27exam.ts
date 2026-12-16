@@ -108,28 +108,30 @@ export const B2U27_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses stand up correctly?",
+        "prompt": "You want the last line said loudly enough for the back row. Which sentence puts the pronoun in the right place?",
         "options": [
-            "He stood up him when the director came in.",
-            "She stood up the chair and left.",
-            "He stood up when the director came in.",
-            "He stood when up the director came in."
+            "Call it out so the back row hears it.",
+            "Call out it so the back row hears it.",
+            "Call out to it so the back row hears it.",
+            "Call it so the back row hears it out."
         ],
-        "answer": 2,
-        "why": "stand up takes no object here: he stood up, not he stood up him."
+        "answer": 0,
+        "why": "Call out is separable: a pronoun goes between call and out.",
+        "target": "call out"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses walk through to mean rehearse slowly?",
+        "prompt": "One actor in a cast of twelve is the one the room watches. Which sentence says this?",
         "options": [
-            "We walk through the scene at half speed before we play it.",
-            "We walk through the scene to the exit.",
-            "We walk through the scene quickly to catch the bus.",
-            "We walked through to the scene at half speed."
+            "One actor stands out in the cast.",
+            "One actor stands out the cast.",
+            "One actor stands the cast out in.",
+            "One actor stands out to the cast."
         ],
         "answer": 0,
-        "why": "walk through means to rehearse slowly; the other sentences use walk through as plain movement."
+        "why": "Stand out takes no object: the person who is noticed is the subject.",
+        "target": "stand out"
     },
     {
         "kind": "listen",

@@ -108,28 +108,30 @@ export const B2U21_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses go away correctly?",
+        "prompt": "She drew attention to the fact that the figure had been corrected. Which sentence puts the pronoun in the right place?",
         "options": [
-            "The story will not go away while the date stays wrong.",
-            "They went away the story by correcting the date.",
-            "The story will not go away the date stays wrong.",
-            "The story was gone away by the correction."
+            "She pointed it out to the minister.",
+            "She pointed out it to the minister.",
+            "She pointed out to it to the minister.",
+            "She pointed it to the minister out."
         ],
         "answer": 0,
-        "why": "Go away is intransitive: the story will not go away."
+        "why": "Point out is separable: a pronoun goes between point and out.",
+        "target": "point out"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses go away without an object?",
+        "prompt": "He raised the report for discussion and the minister changed the subject. Which sentence puts the pronoun in the right place?",
         "options": [
-            "The question will not go away until the minister answers it.",
-            "The question will not go away the minister answers it.",
-            "She will not go away the question until he answers.",
-            "The question was gone away by the answer."
+            "He brought it up at the meeting.",
+            "He brought up it at the meeting.",
+            "He brought up to it at the meeting.",
+            "He brought it at the meeting up."
         ],
         "answer": 0,
-        "why": "Go away takes no object: the thing that does not disappear is the subject."
+        "why": "Bring up is separable: a pronoun goes between bring and up.",
+        "target": "bring up"
     },
     {
         "kind": "listen",

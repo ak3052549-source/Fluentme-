@@ -108,28 +108,30 @@ export const B2U33_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses live in correctly?",
+        "prompt": "The family gave two neighbours and a dog a room for the night. Which sentence puts the pronoun in the right place?",
         "options": [
-            "She lives in a room above the shop.",
-            "She lives in the shop above.",
-            "She is living in since 2019.",
-            "She lives in for a room above the shop."
+            "The family took them in for the night.",
+            "The family took in them for the night.",
+            "The family took in to them for the night.",
+            "The family took them for the night in."
         ],
         "answer": 0,
-        "why": "live in takes the place you live in: lives in a room above the shop."
+        "why": "Take in is separable: a pronoun goes between take and in.",
+        "target": "take in"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses take in correctly?",
+        "prompt": "You collect the blankets from the warehouse at seven. Which sentence puts the pronoun in the right place?",
         "options": [
-            "The family took in two neighbours and a dog.",
-            "The family took in to two neighbours.",
-            "The family took two neighbours in the house.",
-            "The family took in of two neighbours."
+            "We pick them up from the warehouse.",
+            "We pick up them from the warehouse.",
+            "We pick up to them from the warehouse.",
+            "We pick them from the warehouse up."
         ],
         "answer": 0,
-        "why": "take in takes the person taken, directly: took in two neighbours."
+        "why": "Pick up is separable: a pronoun goes between pick and up.",
+        "target": "pick up"
     },
     {
         "kind": "listen",
