@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Every unit's level accounting, produced from the list instead of typed.
+
+Forty unit reports said "no A2/A1" and 37 of them were wrong: 128 cards in the 40
+units are A1 or A2 in the Oxford 3000. The line was written by judgement and no
+check produced it, which makes it a claim rather than a record.
+
+So the accounting lives here. The bands come from docs/sources/oxford-bands.tsv,
+parsed from the official Oxford 3000 by CEFR level, and the output is
+docs/b2/unit-levels.tsv: one row per unit with its counts, A1 and A2 included, and
+the number of cards the list does not carry (phrasal verbs, and words above B2).
+
+The band rule itself (a card may be at the unit's level or below) is Ahmed's and
+lives in docs/content-rules.md; this prints what is there, it does not police it.
+
+    python3 tests/unit_levels_test.py            # verify docs/b2/unit-levels.tsv
+    python3 tests/unit_levels_test.py --write    # regenerate it
+"""
+import json
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+DATA = os.path.join(ROOT, 'src', 'data')
+BANDS = os.path.join(ROOT, 'docs', 'sources', 'oxford-bands.tsv')
+OUT = os.path.join(ROOT, 'docs', 'b2', 'unit-levels.tsv')
+ORDER = ('A1', 'A2', 'B1', 'B2')
+
+
+def payload(path):
+    s = open(path, encoding='utf-8').read()
+    i = s.find('[', s.find('export const'))
+    return json.JSONDecoder().raw_decode(s[i:])[0] if i >= 0 else []
+
+
+def bands():
+    out = {}
+    for line in open(BANDS, encoding='utf-8'):
+        if not line.strip():
+            continue
+        w, b = line.rstrip('\n').split('\t')
+        out[w] = b
+    return out
+
+
+def rows():
+    table = bands()
+    out = []
+    for n in range(1, 41):
+        unit = 'b2u%d' % n
+        cards = payload(os.path.join(DATA, unit + '.ts'))
+        c = dict((b, 0) for b in ORDER)
+        unlisted = 0
+        for card in cards:
+            w = card['en'].strip().lower()
+            b = table.get(w) if ' ' not in w else None
+            if b in c:
+                c[b] += 1
+            else:
+                unlisted += 1
+        out.append((unit, len(cards), c['A1'], c['A2'], c['B1'], c['B2'], unlisted))
+    return out
+
+
+def main():
+    write = '--write' in sys.argv
+    got = rows()
+    head = 'unit\tcards\tA1\tA2\tB1\tB2\tnot-in-list'
+    body = ['%s\t%d\t%d\t%d\t%d\t%d\t%d' % r for r in got]
+    text = head + '\n' + '\n'.join(body) + '\n'
+    total = tuple(sum(r[i] for r in got) for i in range(1, 7))
+    summary = ('level totals: %d cards, A1 %d, A2 %d, B1 %d, B2 %d, not in the list %d'
+               % total)
+    if write:
+        open(OUT, 'w', encoding='utf-8').write(text)
+        print('unit_levels_test: wrote %s' % os.path.relpath(OUT, ROOT))
+        print(summary)
+        return 0
+    if not os.path.exists(OUT):
+        print('unit_levels_test: %s is missing; run with --write' % os.path.relpath(OUT, ROOT))
+        return 1
+    have = open(OUT, encoding='utf-8').read()
+    if have != text:
+        print('unit_levels_test: the accounting is stale; run with --write')
+        for a, b in zip(have.splitlines(), text.splitlines()):
+            if a != b:
+                print('  was: %s\n  now: %s' % (a, b))
+                break
+        return 1
+    print('unit_levels_test: %d units, every count produced from the list' % len(got))
+    print(summary)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
