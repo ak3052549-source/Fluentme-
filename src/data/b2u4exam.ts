@@ -135,7 +135,7 @@ export const B2U4_EXAM = [
             "She believed me when nobody else did."
         ],
         "answer": 0,
-        "why": "Believe in means support the worth of; believe someone only means accept what they say.",
+        "why": "Believe in someone means think they are good and worth supporting; believe someone only means accept what they say.",
         "target": "believe in"
     },
     {

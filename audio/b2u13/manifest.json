@@ -58,6 +58,34 @@
             "phonemes": "dᵻmˈænd"
         },
         {
+            "file": "public/wordaudio/B2U13-5-natural.mp3",
+            "text": "competitor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmpˈɛɾɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U13-5-slow.mp3",
+            "text": "competitor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmpˈɛɾɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U13-6-natural.mp3",
+            "text": "rival",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈaɪvəl"
+        },
+        {
+            "file": "public/wordaudio/B2U13-6-slow.mp3",
+            "text": "rival",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈaɪvəl"
+        },
+        {
             "file": "public/wordaudio/B2U13-7-natural.mp3",
             "text": "growth",
             "voice": "af_heart",
@@ -476,34 +504,6 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "pˈeɪ ˈɔf"
-        },
-        {
-            "file": "public/wordaudio/B2U13-5-natural.mp3",
-            "text": "competitor",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kəmpˈɛɾɪɾɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-5-slow.mp3",
-            "text": "competitor",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kəmpˈɛɾɪɾɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-6-natural.mp3",
-            "text": "rival",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈaɪvəl"
-        },
-        {
-            "file": "public/wordaudio/B2U13-6-slow.mp3",
-            "text": "rival",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈaɪvəl"
         }
     ],
     "gloss_clips": [],
@@ -526,6 +526,16 @@
         {
             "file": "public/wordaudio/B2U13S-4-sentence.mp3",
             "text": "The demand is for small portions, not for the family size.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U13S-5-sentence.mp3",
+            "text": "Our competitor opens at six and we open at eight.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U13S-6-sentence.mp3",
+            "text": "The rival on the same street has been there for twelve years.",
             "voice": "af_heart"
         },
         {
@@ -670,22 +680,12 @@
         },
         {
             "file": "public/wordaudio/B2U13S-35-sentence.mp3",
-            "text": "They started up with two hundred pounds and one recipe.",
+            "text": "They started up the business with two hundred pounds and one recipe.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U13S-36-sentence.mp3",
             "text": "The second year paid off, and the loan was paid off in the third.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-5-sentence.mp3",
-            "text": "Our competitor opens at six and we open at eight.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-6-sentence.mp3",
-            "text": "The rival on the same street has been there for twelve years.",
             "voice": "af_heart"
         }
     ],

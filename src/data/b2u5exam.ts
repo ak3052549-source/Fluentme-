@@ -45,7 +45,7 @@ export const B2U5_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "My employer ___ the fee, so the invoice goes to the company.",
+        "prompt": "A local firm ___ the team's shirts, so the logo is on the sleeve.",
         "options": [
             "sponsors",
             "consults",
@@ -53,13 +53,13 @@ export const B2U5_EXAM = [
             "evaluates"
         ],
         "answer": 0,
-        "why": "Sponsor means pay for someone's course officially.",
+        "why": "To sponsor is to pay for something in return for your name on it, which is what the firm's logo is.",
         "asked": true
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "I ___ for the evening course in March, and the first class is in October.",
+        "prompt": "Forty people ___ for the trip before the notice went up.",
         "options": [
             "signed up",
             "signed in",
@@ -67,21 +67,21 @@ export const B2U5_EXAM = [
             "filed in"
         ],
         "answer": 0,
-        "why": "Sign up means register for a course.",
+        "why": "To sign up is to put your name down for something, and forty did it before the notice.",
         "asked": true
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "Every visitor has to ___ in at the desk before going upstairs.",
+        "prompt": "Every visitor has to ___ at the desk before going upstairs.",
         "options": [
-            "Sign up",
-            "Sign",
-            "Fill",
-            "File"
+            "sign up",
+            "sign in",
+            "sign off",
+            "sign away"
         ],
         "answer": 1,
-        "why": "To sign in is to record that you have arrived, and here it happens at the desk before anyone goes up.",
+        "why": "To sign in is to record that you have arrived. Sign up enrols you on something, sign off ends a shift or a call, and sign away gives up a right.",
         "asked": true
     },
     {

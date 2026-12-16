@@ -17,7 +17,7 @@ export const B2U27_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The stage manager ___ her from the side when she lost the line.",
+        "prompt": "Nobody ___ him, so he stood in silence until the audience laughed.",
         "options": [
             "clapped",
             "prompted",
@@ -25,7 +25,7 @@ export const B2U27_EXAM = [
             "cheered"
         ],
         "answer": 1,
-        "why": "To prompt is to say the next words when the actor has lost them."
+        "why": "To prompt is to give an actor the words they have lost, and nobody did it for him."
     },
     {
         "kind": "word",

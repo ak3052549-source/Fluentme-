@@ -123,7 +123,7 @@ export const B2U2_EXAM = [
             "We move into the flat in Saturday."
         ],
         "answer": 0,
-        "why": "Move takes into before the place and in before the day: move into the flat, move in on Saturday.",
+        "why": "Move in takes no object of its own: into before the place, as in move into the flat, and on before the day, as in move in on Saturday.",
         "target": "move in"
     },
     {

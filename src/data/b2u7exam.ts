@@ -69,7 +69,7 @@ export const B2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "One bakery ___ us with forty loaves twice a week.",
+        "prompt": "The farm ___ the school with milk every morning.",
         "options": [
             "supplies",
             "contributes",
@@ -77,7 +77,7 @@ export const B2U7_EXAM = [
             "transports"
         ],
         "answer": 0,
-        "why": "Supply means give something that is needed."
+        "why": "To supply is to provide what is needed regularly, and the farm provides the milk each morning."
     },
     {
         "kind": "grammar",

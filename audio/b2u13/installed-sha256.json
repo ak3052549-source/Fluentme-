@@ -756,88 +756,88 @@
   "text": "the word is profit"
  },
  "B2U13S-1-sentence.mp3": {
-  "bytes": 60648,
-  "key": "80dc927025a4b9a7de186fc532de8824",
-  "sha256": "da67f867dc0c778048078f1ff9e3089e46e9addbbb16b4d55809d498e9cef997",
+  "bytes": 61484,
+  "key": "5e9c21bf942204c2768e651d1f3775aa",
+  "sha256": "a62b400bd31b023b49563df12e19a56b4d08acc9f084709db53d391756cb081a",
   "slot": "sentence",
-  "text": "The entrepreneur behind the shop is thirty-one and still works nights"
+  "text": "The entrepreneur behind the shop is thirty-one and still works nights."
  },
  "B2U13S-10-sentence.mp3": {
-  "bytes": 39750,
-  "key": "a8df91ebee671b58141f3064d70a9174",
-  "sha256": "ea405f9cfce6dae5fe9f8762739bd73185925996b666ee75f850a32cf8fb1bd1",
+  "bytes": 40586,
+  "key": "078af41ba3d28fade2b97b48f353a807",
+  "sha256": "859eec5151ec9111bfc29d578072355dc039f20b8732b1736160aaa427faceb6",
   "slot": "sentence",
-  "text": "The loss was small, and we knew why it happened"
+  "text": "The loss was small, and we knew why it happened."
  },
  "B2U13S-11-sentence.mp3": {
-  "bytes": 64409,
-  "key": "2280d48f4c17ea538b5674bd30760412",
-  "sha256": "7e7523c76f7277753465c54897c575a906cd153e2e924ba49e02029c82de5d6f",
+  "bytes": 64827,
+  "key": "5fae8bc229a38f9c8e5a76443a5b6cf0",
+  "sha256": "a46615cb46a4fc73feca11dfe53b10f785a017c68def31a1e25d30c9bce99f10",
   "slot": "sentence",
-  "text": "Revenue is not profit, and the bank statement shows only the first"
+  "text": "Revenue is not profit, and the bank statement shows only the first."
  },
  "B2U13S-12-sentence.mp3": {
   "bytes": 51453,
-  "key": "a03d3b12d0237a444ac93932f5c4446f",
-  "sha256": "f473424ac533f799dd3f874ba2e6c81259d66a6da60651afc7d89745b39981ef",
+  "key": "690f031e9aa130d1bb6a12604bbf3b14",
+  "sha256": "6fa4f20da1dd955aee86bc3a7ca852424526a7daa8795e3b3475644918c6dd51",
   "slot": "sentence",
-  "text": "The investor wants a share of the shop, not a loan repaid"
+  "text": "The investor wants a share of the shop, not a loan repaid."
  },
  "B2U13S-13-sentence.mp3": {
   "bytes": 70679,
-  "key": "19bf4c7a165eb10bf459196b6234e201",
-  "sha256": "a83a898cffc54015d8945370d5bec155d1800c45b1e3740c49c014ec5c28e814",
+  "key": "c9c7ad64e1504bcdec3cc8fcf670ed07",
+  "sha256": "a4532c0c5ea85fb4f7bcb08afe831eb6354a3b3231a2aa122bd4b643ae414dde",
   "slot": "sentence",
-  "text": "The partnership is written on two pages, and both names are on the licence"
+  "text": "The partnership is written on two pages, and both names are on the licence."
  },
  "B2U13S-14-sentence.mp3": {
-  "bytes": 60230,
-  "key": "6a07c2e079dda1ebbf496b6067f7dfb0",
-  "sha256": "87d1bd88d13c510ccf7d310b50a5f7bd30e9f5db97fd027ec5a7056d87418484",
+  "bytes": 61484,
+  "key": "36decc58da7314209ef207635b64fe8a",
+  "sha256": "4358793754a5cf03386995b6a473cab65219cfb7e8a30c9db1c538599cb43264",
   "slot": "sentence",
-  "text": "The first month's equipment came from a donation, not from the bank"
+  "text": "The first month's equipment came from a donation, not from the bank."
  },
  "B2U13S-15-sentence.mp3": {
-  "bytes": 56886,
-  "key": "1f00724212e67c8494c1c0834e4ea013",
-  "sha256": "bd775068b707c38b4401abe53b1e1e5c438fe7c07093013fc58c74cf5deeb065",
+  "bytes": 58140,
+  "key": "5897f01cdb2b8992fcb2b25d3edd98f0",
+  "sha256": "22ec75d6a615598204b751dccd8d19b72f6397ccc8e991ef2b9bfbefbc3f20e4",
   "slot": "sentence",
-  "text": "The stock is small on purpose, because the room is cold and damp"
+  "text": "The stock is small on purpose, because the room is cold and damp."
  },
  "B2U13S-16-sentence.mp3": {
-  "bytes": 43511,
-  "key": "05ff3123ba6a4f21161317c75f1e41d1",
-  "sha256": "7f902e799c07bb9ad69844a4f8e6531860e8d647631b1312ea8602b4f1d1326a",
+  "bytes": 43929,
+  "key": "f1a1a91a89d41109d46a3f31c2e8e658",
+  "sha256": "a910642cf72e97cf75ef3c680826d66534aa226060cc0eb125e807e9c8c05148",
   "slot": "sentence",
-  "text": "The location decides more than the price does"
+  "text": "The location decides more than the price does."
  },
  "B2U13S-17-sentence.mp3": {
-  "bytes": 58976,
-  "key": "93e8a7f47df71c6a9b66662b1bd86a57",
-  "sha256": "2bebb037633f0061fa8dd20f9c4781df0b31bf61988314d013bae36f7b0fba2e",
+  "bytes": 58558,
+  "key": "331acb0055e4d731ddc571c2d70a9516",
+  "sha256": "651cc19ac9665f6b07dce989973b0ccb25a330d8b9ff2e90634974486de57edc",
   "slot": "sentence",
-  "text": "There is no parking in front, so people stop for a minute and leave"
+  "text": "There is no parking in front, so people stop for a minute and leave."
  },
  "B2U13S-18-sentence.mp3": {
   "bytes": 60648,
-  "key": "b85c4055183c97f30a6db83bba7eac43",
-  "sha256": "6519713906bc143c48f29eab2a47aa3d49a66d784e2624ce43a3b44254618376",
+  "key": "f444b175b68b94bb24455324d408f3f8",
+  "sha256": "14610934ff33e0d3335acb4f6a6cc1299547b550e34ddde3fe9588562a55ba8f",
   "slot": "sentence",
-  "text": "The second outlet is smaller and sells only the two best lines"
+  "text": "The second outlet is smaller and sells only the two best lines."
  },
  "B2U13S-19-sentence.mp3": {
-  "bytes": 55632,
-  "key": "ce5cedb4ccf1df33094dbae903446763",
-  "sha256": "5d9828a205bda1a42ff27ca0ee0cde9ea4c10ff538ccd4991d88b3bcbb38300e",
+  "bytes": 56886,
+  "key": "fdf5de5cb99e1a250655ac90d9fa7dd2",
+  "sha256": "f1b8bd3410510d904a756adb7efb44921974601952860a9211433b292ea8c240",
   "slot": "sentence",
-  "text": "The landlord wants three months in advance and a year in writing"
+  "text": "The landlord wants three months in advance and a year in writing."
  },
  "B2U13S-2-sentence.mp3": {
-  "bytes": 55214,
-  "key": "ad6246f41919c784df2732874a970839",
-  "sha256": "8a48151095f4fab92ea6dc2968bb985ecbcc3f664697b0a0400c348c5c389c35",
+  "bytes": 56886,
+  "key": "5aac6e5bfb52f0d6e5afc9cfa6e7e1a9",
+  "sha256": "f3d04441e578c77b240f8516afb40b904ca8448b52453042fe9574f8f4bc3d03",
   "slot": "sentence",
-  "text": "The venture began with one table at a market in Mansoura"
+  "text": "The venture began with one table at a market in Mansoura."
  },
  "B2U13S-20-sentence.mp3": {
   "bytes": 54378,
@@ -847,158 +847,158 @@
   "text": "A commercial licence takes longer than a residential one."
  },
  "B2U13S-21-sentence.mp3": {
-  "bytes": 58140,
-  "key": "7f0d59403f057e0b6f22f02fe9f9eb48",
-  "sha256": "d28b62618a54f3a6f64f3c66385768a4f54a25438f24487748b4ac39520c9163",
+  "bytes": 59812,
+  "key": "1b46b302812b22d259702e8c6eaf3c11",
+  "sha256": "3ad955a0fe9b3684441f2544fe5f3bbc9d6cdd5ea3f18cc9ebe7f4449de5ef12",
   "slot": "sentence",
-  "text": "The inspection found one socket and no window in the back room"
+  "text": "The inspection found one socket and no window in the back room."
  },
  "B2U13S-22-sentence.mp3": {
-  "bytes": 65663,
-  "key": "dc7f1e195d3307cb6ff24195461b7e4c",
-  "sha256": "b40d3964c09741ac82ccd91a6388879a4c43a0e8082a3412455b40069b0b841d",
+  "bytes": 65245,
+  "key": "8b667fec029d7d233b9cc0447fff51d4",
+  "sha256": "4117d88ec93b6433cf8276ad7a764f0aec684fbf5de8ab015ad9c334cd831449",
   "slot": "sentence",
-  "text": "They boarded the back window and the inspection passed on the second visit"
+  "text": "They boarded the back window and the inspection passed on the second visit."
  },
  "B2U13S-23-sentence.mp3": {
-  "bytes": 55214,
-  "key": "18d14f3c6e9bd4f13ba664d9261736a9",
-  "sha256": "cb13ccf13680fb339e075d7f53135f6efd6fb9ab6115f90b5bc7b7f6b4e2d967",
+  "bytes": 57722,
+  "key": "4a711f5f1b2d112b3263806a614454a9",
+  "sha256": "ba19987d3d79bbe009f67ad9f1d59ad988bff9915a7b5ad1a6480642072e1b99",
   "slot": "sentence",
-  "text": "The opening promotion was a free coffee with every sandwich"
+  "text": "The opening promotion was a free coffee with every sandwich."
  },
  "B2U13S-24-sentence.mp3": {
   "bytes": 47691,
-  "key": "3b55db939db0699e357d6c12e691e917",
-  "sha256": "026243746c7e4d9497042c06f27c6dff19704e1ef060bfc9aba16c30730d42e7",
+  "key": "7b58a1ec601672a4a18bc004731fadc2",
+  "sha256": "575a09b6a2822c1e77df4736c5320718cd46c19afcf864bb9af41de4122dd14a",
   "slot": "sentence",
-  "text": "The advert cost two hundred and brought eleven people"
+  "text": "The advert cost two hundred and brought eleven people."
  },
  "B2U13S-25-sentence.mp3": {
-  "bytes": 62319,
-  "key": "e8a8aef558dc149d7192a8543d5646c6",
-  "sha256": "5319ef96331896dcf1b748f6aa643d2911213202b38ba2492e841c99d7cf4559",
+  "bytes": 64409,
+  "key": "b5e15d6c928a13fd8ced7192e05ffbd2",
+  "sha256": "8d65dbb93130e048983aaaf900de22cb7c28652ffc8b7b618f90d1952d87024c",
   "slot": "sentence",
-  "text": "Marketing here is the sign, the price list and one photograph a day"
+  "text": "Marketing here is the sign, the price list and one photograph a day."
  },
  "B2U13S-26-sentence.mp3": {
-  "bytes": 51453,
-  "key": "8edcb23be91914a70aa5c3cd22fa0562",
-  "sha256": "d6515569cb815a659d3f79bf79df8fb45e430def8b81f94daf9e37a44df64eb0",
+  "bytes": 53542,
+  "key": "496e785e7ad4358a2762337046afab4d",
+  "sha256": "f330187090dc2ba0131120a718afd182fdd1d7ba61c4d476fd0e65125444f72f",
   "slot": "sentence",
-  "text": "The logo is one line, so it still reads on a small bag"
+  "text": "The logo is one line, so it still reads on a small bag."
  },
  "B2U13S-27-sentence.mp3": {
-  "bytes": 61902,
-  "key": "1249ba768dfc5f57762928c7fe802ef7",
-  "sha256": "c8f7f0ea3b4b5de91f47a273581242527590d76789c2c7d8b67779fabe885e3b",
+  "bytes": 62319,
+  "key": "97ae8b347f25190e4137877631ec0714",
+  "sha256": "88b2e0bf5d952f1ce4dc39d8442fe5a6317f979ef56c06a8fc9c4180a602d36b",
   "slot": "sentence",
-  "text": "The slogan is three words, and nobody in the shop agrees on them"
+  "text": "The slogan is three words, and nobody in the shop agrees on them."
  },
  "B2U13S-28-sentence.mp3": {
-  "bytes": 53124,
-  "key": "1bea79ede5539ce5e16b71519492ef7c",
-  "sha256": "1a248f91cb473beffd7b6a1ea16e85f5a99082a15590f91902f1d6fb2305f972",
+  "bytes": 52706,
+  "key": "6379392b5c09a5cdc22ad22390d7bfbd",
+  "sha256": "1c14006b929da6cd2cc55e32341b8c7680779b88db527f0d841a66bdfd834354",
   "slot": "sentence",
-  "text": "Loyalty is built by the tenth visit, not by the first"
+  "text": "Loyalty is built by the tenth visit, not by the first."
  },
  "B2U13S-29-sentence.mp3": {
-  "bytes": 67335,
-  "key": "439c641ec9b5ce3f871a6fedd48561b5",
-  "sha256": "61cb434f398c42bd3773647603de5c483b1bd05031862f1808500ca7106047d5",
+  "bytes": 66499,
+  "key": "0bf04d0e4b87208292dad8ce5bba90e1",
+  "sha256": "14367ce5e7fadf12fbbe267c7ccf2350333f665abace30105e1947f2155dbc6f",
   "slot": "sentence",
-  "text": "The reputation of the street matters more than the reputation of one shop"
+  "text": "The reputation of the street matters more than the reputation of one shop."
  },
  "B2U13S-3-sentence.mp3": {
-  "bytes": 59394,
-  "key": "8086c71c7efd2288f00f8d0a890c0f9f",
-  "sha256": "ad2979e918cb4fe63bb061f9a4fd5cadf0aa2438505e2f035a370cdd969e3551",
+  "bytes": 57304,
+  "key": "b2b21b1308a05ffcc085470335157bc4",
+  "sha256": "86a3835f7ec4855aed9b6cdcf1cf154b416cbdcec86111c1d28f18e40d5d0869",
   "slot": "sentence",
-  "text": "We launch on the first of May, whether the sign is ready or not"
+  "text": "We launch on the first of May, whether the sign is ready or not."
  },
  "B2U13S-30-sentence.mp3": {
-  "bytes": 63991,
-  "key": "6a4c227fca29bcd7db28bec6d409bf0d",
-  "sha256": "20542e1532a23b275404f27807ec6dfadcfaccdc8cfa43a027acedca805dc9b6",
+  "bytes": 64827,
+  "key": "adb951b5d9e343164fff1e64e9028d9a",
+  "sha256": "1f489871231066e4103d267758c2fd0b7263cb420550b624dcb6878f250448c9",
   "slot": "sentence",
-  "text": "Retail means small sales every day, not one large order a month"
+  "text": "Retail means small sales every day, not one large order a month."
  },
  "B2U13S-31-sentence.mp3": {
   "bytes": 58976,
-  "key": "84c55b61b6f93ad03ddac3af7f4158ee",
-  "sha256": "dfa4e9aba9424098561ba6d9ff550fb683fa4f8d07d266078f60016f693b7154",
+  "key": "508b07bc80d0eaf945432610d3b35e14",
+  "sha256": "b2e05c290940177fd390950ebb60202851af24a37e9b85568a374725d34c7b83",
   "slot": "sentence",
-  "text": "We manufacture the fillings here and buy the bread from the bakery"
+  "text": "We manufacture the fillings here and buy the bread from the bakery."
  },
  "B2U13S-32-sentence.mp3": {
-  "bytes": 50617,
-  "key": "11805843c26a3e1bdf47b65992e515b1",
-  "sha256": "7750d287ebed53466179795710dd3445291563975fed78926e8e38205239857f",
+  "bytes": 53124,
+  "key": "7a2014e19e896b603bb4fc1a72ed97a4",
+  "sha256": "701b23cf84a583e519c929296d268bc4476b4bda8f2ddd2682eba6b8df132aa7",
   "slot": "sentence",
-  "text": "The cash flow is the reason a busy shop can still fail"
+  "text": "The cash flow is the reason a busy shop can still fail."
  },
  "B2U13S-33-sentence.mp3": {
-  "bytes": 49363,
-  "key": "96a5d4dab7e64d16cd809e382ad85bae",
-  "sha256": "81487e56c8f083adcd903e35664931bfc7efb3aee08222d24669d654480141c1",
+  "bytes": 49781,
+  "key": "254184269d28b7ea70d7d52e9bd088ff",
+  "sha256": "afeacb17b26d495f7ff53f4b5dad69ec94dd85c6c4757f5c94494a7eaf7c11e4",
   "slot": "sentence",
-  "text": "The failure of the first branch taught us what to write down"
+  "text": "The failure of the first branch taught us what to write down."
  },
  "B2U13S-34-sentence.mp3": {
   "bytes": 51453,
-  "key": "525e974f3956232d5fb0b73f660d2d88",
-  "sha256": "33a4b0f3300877d501ab647f8a1c637fbcab614b0743560a1dcdf1d702527597",
+  "key": "0cf27e8386284bac72aee6ed90be373e",
+  "sha256": "89a40c9766965f079c5945100a2380a7ec4cf064d59d6f7fc973b6b43b32a66e",
   "slot": "sentence",
-  "text": "We set up the tables on Friday and opened on Saturday"
+  "text": "We set up the tables on Friday and opened on Saturday."
  },
  "B2U13S-35-sentence.mp3": {
-  "bytes": 49363,
-  "key": "e6b02d9b103d764d1a71f988f07976be",
-  "sha256": "c115080c8ecd94fbfa12e176ac622f038c9b8b4b952879091a37b523b4a47b10",
+  "bytes": 58140,
+  "key": "b57341cd26bdc44145c60233d59c2161",
+  "sha256": "38801949e45974768a931faba3586780dbd4384a5b4dce0dc087ef0661a281ef",
   "slot": "sentence",
-  "text": "They started up with two hundred pounds and one recipe"
+  "text": "They started up the business with two hundred pounds and one recipe."
  },
  "B2U13S-36-sentence.mp3": {
   "bytes": 53960,
-  "key": "76adfcf8dfd96bb06c521c78419859bc",
-  "sha256": "0ee408d1f4c54912146e05811b55bba3b48f7e779af49aac2efe8a116881ec42",
+  "key": "ee57d0e78ecb4d8546a0855c231d5213",
+  "sha256": "29a8a156a247cd52536cf6dadf5dc6cb60416816d7061c0181c249a54e594e7f",
   "slot": "sentence",
-  "text": "The second year paid off, and the loan was paid off in the third"
+  "text": "The second year paid off, and the loan was paid off in the third."
  },
  "B2U13S-4-sentence.mp3": {
   "bytes": 56886,
-  "key": "9c32063da432e590fecc3a1eb131cd27",
-  "sha256": "13f3b5dc55554e8d4f3e517c6fd955c2cb425b6ce8e3699670c6858e5b1c89ae",
+  "key": "c347b404f35439088b20c2a774062002",
+  "sha256": "6f3642116dffb29db873640439d828a17565160970c3dc8349a4d02f4e49a6a9",
   "slot": "sentence",
-  "text": "The demand is for small portions, not for the family size"
+  "text": "The demand is for small portions, not for the family size."
  },
  "B2U13S-5-sentence.mp3": {
   "bytes": 47691,
-  "key": "8b60f354f07c9b0cb377c92043257979",
-  "sha256": "6451f7b4ef24fd27202ed607f088f087eefa1b6cb1ce48068d9bf42ee209e38c",
+  "key": "54b2cc27b8d72d7bfb94d73382d73809",
+  "sha256": "def9f4cd6d15b5b85268cb008428878a6ee952d76394d5317b064af1753d2b00",
   "slot": "sentence",
-  "text": "Our competitor opens at six and we open at eight"
+  "text": "Our competitor opens at six and we open at eight."
  },
  "B2U13S-6-sentence.mp3": {
-  "bytes": 52288,
-  "key": "647bd6b55e6fc4b7a7af45b6bafc69bc",
-  "sha256": "a137624e93c770fce21b44d373caff8a0280afdbd988715b13001eded8253554",
+  "bytes": 53124,
+  "key": "30246045cfdb71b848c0bb5169e54c6e",
+  "sha256": "2e2601a1a8ad34007e37b96a67dd3d6b12f62fae83a5d9e52e751a70f662643f",
   "slot": "sentence",
-  "text": "The rival on the same street has been there for twelve years"
+  "text": "The rival on the same street has been there for twelve years."
  },
  "B2U13S-7-sentence.mp3": {
-  "bytes": 47691,
-  "key": "193da6397afb63cf6617e9a7b0600f69",
-  "sha256": "4a3d359553f0e744595df7136dfc9f1a556678ad40451e8c4d90066b89574461",
+  "bytes": 48109,
+  "key": "35f8b5693d27dd0c3eedb18d9b108c0c",
+  "sha256": "be8e8732a7167de7a059f6cdd65f9b0023c76e6ee4c5aa672512695891284196",
   "slot": "sentence",
-  "text": "The growth in the second month was twenty orders a week"
+  "text": "The growth in the second month was twenty orders a week."
  },
  "B2U13S-8-sentence.mp3": {
-  "bytes": 63573,
-  "key": "d871dc0393ae80e0dd3c4f731040e83d",
-  "sha256": "735945acd042c63afd519cd7ccfae6cf3e6f71b586891020d71e2524c178c71e",
+  "bytes": 64409,
+  "key": "30a3201e1201763ddd0f2a8a8ba70f28",
+  "sha256": "e39f65ba4e8bc41b582d8992f8147807dd60db3e93cb9e0f81913186e251ae7a",
   "slot": "sentence",
-  "text": "We expand to the second room only when the first one is full every day"
+  "text": "We expand to the second room only when the first one is full every day."
  },
  "B2U13S-9-sentence.mp3": {
   "bytes": 55214,

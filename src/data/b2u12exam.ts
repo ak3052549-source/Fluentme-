@@ -69,7 +69,7 @@ export const B2U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "He ___ a debt on the card without noticing the small charges.",
+        "prompt": "Within a year he had ___ a debt he could not put a number on.",
         "options": [
             "ran up",
             "set aside",
@@ -77,7 +77,7 @@ export const B2U12_EXAM = [
             "went down"
         ],
         "answer": 0,
-        "why": "To run up a debt is to let it grow without noticing, which is what the small charges did."
+        "why": "To run up a debt is to let it grow without noticing, which is what a year of small charges did."
     },
     {
         "kind": "grammar",

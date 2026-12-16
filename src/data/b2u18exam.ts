@@ -56,7 +56,7 @@ export const B2U18_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "They ___ a new manager in March, and she starts in April.",
+        "prompt": "The board ___ her as head of the department in June.",
         "options": [
             "appointed",
             "mended",
@@ -64,7 +64,7 @@ export const B2U18_EXAM = [
             "shut down"
         ],
         "answer": 0,
-        "why": "To appoint somebody is to choose them for a job."
+        "why": "To appoint is to choose somebody for a post, and the board chose her as head of department."
     },
     {
         "kind": "word",

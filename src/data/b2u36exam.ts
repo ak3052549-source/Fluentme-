@@ -110,10 +110,10 @@ export const B2U36_EXAM = [
         "en": true,
         "prompt": "Somebody has to take the responsibility when nobody else does. Which sentence says this?",
         "options": [
+            "Somebody has to step up and take charge.",
             "Somebody has to step up and count.",
-            "Somebody has to step up it and count.",
-            "Somebody has to step the responsibility up and count.",
-            "Somebody has to step up the flats and count them."
+            "Somebody has to step up and charge.",
+            "Somebody has to step up and account."
         ],
         "answer": 0,
         "why": "Step up takes no object when it means take the responsibility.",

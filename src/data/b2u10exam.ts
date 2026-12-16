@@ -108,16 +108,16 @@ export const B2U10_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You practise the whole talk once, with the clock running. Which sentence puts the pronoun in the right place?",
+        "prompt": "You arrange the slides on the table before the meeting. Which sentence puts the pronoun in the right place?",
         "options": [
-            "Run it through once with the clock.",
-            "Run through it once with the clock.",
-            "Run it once through with the clock.",
-            "Run through once it with the clock."
+            "Lay them out on the table.",
+            "Lay out them on the table.",
+            "Lay them on the table out.",
+            "Lay out on the table them."
         ],
         "answer": 0,
-        "why": "Run through is separable: a pronoun goes between run and through.",
-        "target": "run through"
+        "why": "Lay out is separable and a pronoun goes between the two parts: lay them out, never lay out them.",
+        "target": "lay out"
     },
     {
         "kind": "pattern",

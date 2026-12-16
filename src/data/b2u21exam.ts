@@ -4,7 +4,7 @@ export const B2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ let the silence run for ten seconds before the next question.",
+        "prompt": "The ___ let the pause run for ten seconds before the next question.",
         "options": [
             "interviewer",
             "refusal",
@@ -43,7 +43,7 @@ export const B2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "In the end he ___ the date and not the decision, so the answer stayed half.",
+        "prompt": "He ___ the delay before anyone had to raise it.",
         "options": [
             "acknowledged",
             "refuted",
@@ -51,7 +51,7 @@ export const B2U21_EXAM = [
             "confronted"
         ],
         "answer": 0,
-        "why": "To acknowledge is to admit that a point is true, and he admitted only the date."
+        "why": "To acknowledge is to admit that a point is true, and he admitted the delay before anyone raised it."
     },
     {
         "kind": "word",

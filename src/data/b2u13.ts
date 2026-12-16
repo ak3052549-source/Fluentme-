@@ -381,7 +381,7 @@ export const B2U13 = [
         "en": "start up",
         "pos": "فعل مركب",
         "sense": "begin a business or machine",
-        "ex_en": "They started up with two hundred pounds and one recipe.",
+        "ex_en": "They started up the business with two hundred pounds and one recipe.",
         "ex_ar": "بدأوا بمئتي جنيه ووصفة واحدة.",
         "section": "B2U13S5",
         "src": "open-profile-selection"

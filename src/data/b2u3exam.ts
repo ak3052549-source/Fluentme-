@@ -59,7 +59,7 @@ export const B2U3_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "We ___ over the cleaning rota and did not speak for a week.",
+        "prompt": "The two brothers ___ over the deposit and did not speak for a month.",
         "options": [
             "fell out",
             "fitted in",
@@ -67,7 +67,7 @@ export const B2U3_EXAM = [
             "dropped in"
         ],
         "answer": 0,
-        "why": "Fall out means stop being friendly after an argument.",
+        "why": "To fall out is to stop speaking after an argument, and the deposit is what they argued about.",
         "asked": true
     },
     {

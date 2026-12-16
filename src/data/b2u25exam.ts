@@ -69,7 +69,7 @@ export const B2U25_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The fuel ___ two miles before the services.",
+        "prompt": "The tickets ___ an hour after the doors opened.",
         "options": [
             "ran out",
             "ended up",
@@ -77,7 +77,7 @@ export const B2U25_EXAM = [
             "passed through"
         ],
         "answer": 0,
-        "why": "To run out is to have none left, and the fuel had none two miles before the services."
+        "why": "To run out is to have none left, and the tickets had none an hour after the doors opened."
     },
     {
         "kind": "grammar",

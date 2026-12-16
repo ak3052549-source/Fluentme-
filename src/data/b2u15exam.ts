@@ -152,10 +152,10 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the inspector require before the next unit goes out?",
         "options": [
-            "A new motor.",
-            "A longer cable.",
             "The manual corrected.",
-            "A second trial in the lab."
+            "The manual correcting.",
+            "A correction in the manual.",
+            "The manual, which corrected."
         ],
         "answer": 2,
         "why": "\"Then write it in the manual before the next unit goes out.\"",

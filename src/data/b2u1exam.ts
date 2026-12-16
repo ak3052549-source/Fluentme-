@@ -145,9 +145,9 @@ export const B2U1_EXAM = [
         "prompt": "In Listening 1, where will the workshop take place?",
         "options": [
             "Room 12",
-            "At the back entrance",
-            "By the front door",
-            "Room 21"
+            "Room 20",
+            "Room 21",
+            "Room 22"
         ],
         "answer": 3,
         "why": "\"Room 21 is free and your tutor is already there.\"",

@@ -43,7 +43,7 @@ export const B2U34_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "He had his number ___ inside the lid, which no other owner could copy.",
+        "prompt": "The watchmaker ___ her initials on the back of the case.",
         "options": [
             "fastened",
             "chased",
@@ -51,7 +51,7 @@ export const B2U34_EXAM = [
             "inscribed"
         ],
         "answer": 3,
-        "why": "To inscribe is to cut or write it into the thing, inside the lid, where no other owner could copy it."
+        "why": "To inscribe is to cut writing into a surface, which is what the watchmaker did to the case."
     },
     {
         "kind": "word",
