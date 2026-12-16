@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""A sentence that appears on a card and in a dialogue says one thing in Arabic.
+
+The case that produced this test: b2u39 card 14 read "فيصمت الغرفة" while the same
+sentence, word for word, in D210.16 had already been corrected to "فتصمت الغرفة".
+The read had fixed the copy in front of it and left the other one live. A learner
+meets both.
+
+So: for every card whose English example is also a line in the same unit's
+dialogue, the Arabic must match too, compared on the spoken form so punctuation
+and case cannot make a false alarm.
+"""
+import io
+import json
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'scripts'))
+
+import unit_audio_key as K  # noqa: E402
+
+DATA = os.path.join(os.path.dirname(HERE), 'src', 'data')
+
+
+def load(path):
+    text = io.open(path, encoding='utf-8').read()
+    text = '\n'.join(l for l in text.split('\n') if not l.strip().startswith('//'))
+    return json.loads(text[text.index('['):text.index('\n];') + 2])
+
+
+def main():
+    pairs, bad = 0, []
+    for n in range(1, 41):
+        unit = 'b2u%d' % n
+        cards_path = os.path.join(DATA, unit + '.ts')
+        dial_path = os.path.join(DATA, unit + 'dialogues.ts')
+        if not os.path.exists(cards_path) or not os.path.exists(dial_path):
+            continue
+        lines = {}
+        for d in load(dial_path):
+            for i, line in enumerate(d.get('lines', []), 1):
+                lines.setdefault(K.spoken(line.get('en', '')), []).append(
+                    ('%s.%d' % (d.get('id'), i), line.get('ar', '')))
+        for i, card in enumerate(load(cards_path), 1):
+            key = K.spoken(card.get('ex_en', ''))
+            for loc, ar in lines.get(key, []):
+                pairs += 1
+                if K.spoken(ar) != K.spoken(card.get('ex_ar', '')):
+                    bad.append('%s card %d (%s) and %s say the same English in different Arabic'
+                               % (unit, i, card.get('en'), loc))
+    for row in bad:
+        print('FAIL ' + row)
+    print('card_line_arabic_test: %d shared sentence(s), %d disagree' % (pairs, len(bad)))
+    return 1 if bad else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

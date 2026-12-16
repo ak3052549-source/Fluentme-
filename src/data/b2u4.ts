@@ -206,7 +206,7 @@ export const B2U4 = [
         "pos": "اسم",
         "sense": "the act of losing a match or a contest",
         "ex_en": "That defeat felt like the end of the world at eleven.",
-        "ex_ar": "شعرت بتلك الهزيمة كنهاية العالم في الحادية عشرة.",
+        "ex_ar": "شعرنا أن تلك الهزيمة نهاية العالم ونحن في الحادية عشرة.",
         "section": "B2U4S3",
         "src": "open-profile-selection"
     },

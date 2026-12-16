@@ -173,7 +173,7 @@ export const B2U36 = [
         "pos": "فعل",
         "sense": "when the smoke takes the air before the fire arrives",
         "ex_en": "The smoke chokes the stairwell in the first minute.",
-        "ex_ar": "الدخان يجعل الناس يختنقون في السلّم في الدقيقة الأولى.",
+        "ex_ar": "الدخان يخنق السلّم في الدقيقة الأولى.",
         "section": "B2U36S3",
         "src": "open-profile-selection"
     },

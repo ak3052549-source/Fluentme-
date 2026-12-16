@@ -52,7 +52,7 @@ export const B2U3 = [
         "pos": "اسم",
         "sense": "the way work or money is shared out between people",
         "ex_en": "The division of the chores was never discussed, so nobody did them.",
-        "ex_ar": "توزيع المهام لم يُناقش قط، فلم يفعلها أحد.",
+        "ex_ar": "تقسيم الأعمال المنزلية لم يُناقش قط، فلم يفعلها أحد.",
         "section": "B2U3S1",
         "src": "open-profile-selection"
     },

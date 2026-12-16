@@ -184,7 +184,7 @@ export const B2U33 = [
         "pos": "اسم",
         "sense": "where the spare blankets are kept",
         "ex_en": "The cupboard is locked, and the key is with somebody who has gone home.",
-        "ex_ar": "الخزانة مقفلة، والمفتاح مع شخص ذهب إلى بيته.",
+        "ex_ar": "الخزانة مقفلة والمفتاح مع من ذهب إلى بيته.",
         "section": "B2U33S3",
         "src": "open-profile-selection"
     },

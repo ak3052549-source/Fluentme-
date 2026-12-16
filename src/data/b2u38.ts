@@ -206,7 +206,7 @@ export const B2U38 = [
         "pos": "اسم",
         "sense": "the edge of the city, where the excursion actually starts",
         "ex_en": "The car park is on the outskirts and the map starts there.",
-        "ex_ar": "موقف السيارات في الضواحي والخريطة تبدأ هناك.",
+        "ex_ar": "موقف السيارات في الضواحي، والخريطة تبدأ هناك.",
         "section": "B2U38S3",
         "src": "open-profile-selection"
     },

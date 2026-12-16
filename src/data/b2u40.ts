@@ -316,7 +316,7 @@ export const B2U40 = [
         "pos": "فعل",
         "sense": "to carry the plan out to the end, which is the part a review cannot do",
         "ex_en": "The plan is good; whether we can execute it is the question.",
-        "ex_ar": "الخطة جيدة، والسؤال هو هل نستطيع تنفيذها حتى النهاية.",
+        "ex_ar": "الخطة جيدة، والسؤال هل نستطيع تنفيذها.",
         "section": "B2U40S5",
         "src": "open-profile-selection"
     },

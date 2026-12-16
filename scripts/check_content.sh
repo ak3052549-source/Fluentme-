@@ -31,6 +31,7 @@ for t in \
     audio_key_spoken_test \
     word_asr_exceptions_test \
     card_context_test \
+    card_line_arabic_test \
     times_rule_test \
     possessive_rule_test \
     transcript_cache_test \

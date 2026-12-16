@@ -107,7 +107,7 @@ export const B2U39 = [
         "pos": "اسم",
         "sense": "what the story says was always going to happen",
         "ex_en": "Fate is the excuse the plot uses when it has no better reason.",
-        "ex_ar": "المصير هو العذر الذي تستخدمه الحبكة حين لا يكون لديها سبب أفضل.",
+        "ex_ar": "المصير عذر تستخدمه الحبكة حين لا يكون لديها سبب أفضل.",
         "section": "B2U39S2",
         "src": "open-profile-selection"
     },
@@ -151,7 +151,7 @@ export const B2U39 = [
         "pos": "فعل مركب",
         "sense": "for something to arise in the telling that was not the subject",
         "ex_en": "The subject of the money comes up at dinner and the room goes quiet.",
-        "ex_ar": "يُطرح موضوع المال على العشاء فيصمت الغرفة.",
+        "ex_ar": "يُطرح موضوع المال على العشاء فتصمت الغرفة.",
         "section": "B2U39S2",
         "src": "open-profile-selection"
     },
