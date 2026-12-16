@@ -170,8 +170,8 @@ export const B2U36_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The basement and the cellar both, and they share a door.",
-                "ar": "الطابق السفلي والقبو كلاهما، ويتشاركان بابًا واحدًا."
+                "en": "The basement and the cellar below it, and they share a door.",
+                "ar": "الطابق السفلي والقبو الذي تحته، ويتشاركان بابًا واحدًا."
             },
             {
                 "who": "B",

@@ -1693,7 +1693,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, why does the sister's line need a translator?", options: ["Her daughter is a minor and the father must be named.", "She cannot read.", "The form is in another language only.", "She arrived without papers."], answer: 0, why: "\"her daughter is a minor, so we need the father's permission.\"" },
     ],
     D193: [
-        { q: "In Listening 2, how many people are in a dormitory built for forty?", options: ["Forty.", "Fifty-one.", "Nine.", "Sixty."], answer: 1, why: "\"Fifty-one, and four of them are children under five.\"" },
+        { q: "In Listening 2, how many people are in a dormitory built for forty?", options: ["Forty.", "Fifty-one.", "Nine.", "Sixty."], answer: 1, why: "\"Fifty-one. Four of them are children under five.\"" },
         { q: "In Listening 2, what does Nadia say about the frozen pipes?", options: ["They are a Monday problem.", "They are the real emergency.", "They will not freeze.", "They are already fixed."], answer: 0, why: "\"The pipes can wait until Monday. Tonight cannot.\"" },
         { q: "In Listening 2, what does Nadia say is the real emergency?", options: ["The heating.", "Sanitation.", "The list.", "The door."], answer: 1, why: "\"That is the real emergency. One illness in a room of fifty becomes nine by Sunday.\"" },
     ],

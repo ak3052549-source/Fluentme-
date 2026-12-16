@@ -30,8 +30,8 @@ export const B2U35_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The recipe says four, and I cannot double it twice.",
-                "ar": "تقول الوصفة أربعة، ولا أستطيع مضاعفتها مرتين."
+                "en": "The recipe says four, and I cannot double it twice over.",
+                "ar": "تقول الوصفة أربعة، ولا أستطيع مضاعفتها مرتين على التوالي."
             },
             {
                 "who": "B",
@@ -159,8 +159,8 @@ export const B2U35_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The mixture needs salt, and I cannot taste it twice.",
-                "ar": "الخليط يحتاج ملحًا، ولا أستطيع تذوقه مرتين."
+                "en": "The mixture needs salt, and I have only one taste left.",
+                "ar": "الخليط يحتاج ملحًا، ولم يبق لي إلا تذوّق واحد."
             },
             {
                 "who": "B",

@@ -126,7 +126,7 @@ _Nine in the evening, a school entrance, and a queue that has already formed._
 _Eleven at night, a hall with forty beds, and a volunteer with a clipboard._
 
 1. Nadia: How many? | كم؟
-2. Tarek: Fifty-one, and four of them are children under five. | واحد وخمسون، وأربعة منهم أطفال دون الخامسة.
+2. Tarek: Fifty-one. Four of them are children under five. | واحد وخمسون. أربعة منهم أطفال دون الخامسة.
 3. Nadia: The dormitory holds forty. | العنبر يتسع لأربعين.
 4. Tarek: It holds forty, and it has fifty-one in it, and it is raining. | يتسع لأربعين وفيه واحد وخمسون، والمطر ينزل.
 5. Nadia: Then we open the second hall even if the heating is off. | إذن نفتح القاعة الثانية حتى لو كان التدفئة مطفأة.

@@ -71,8 +71,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The conflict starts over a borrowed ladder and ends over money.",
-                "ar": "يبدأ الصراع على سلّم مستعار وينتهي على المال."
+                "en": "The conflict starts over a borrowed ladder and ends over the inheritance.",
+                "ar": "يبدأ الصراع على سلّم مستعار وينتهي على الميراث."
             },
             {
                 "who": "B",
@@ -279,8 +279,8 @@ export const B2U39_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And the setting has not changed, which is the cruelty.",
-                "ar": "ولم يتغيّر مكان الحدث وزمانه، وهذه هي القسوة."
+                "en": "And the setting has not changed, which is the cruellest thing in the book.",
+                "ar": "ولم يتغيّر مكان الحدث وزمانه، وهذا أقسى شيء في الكتاب."
             },
             {
                 "who": "B",

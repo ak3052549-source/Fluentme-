@@ -304,8 +304,8 @@ export const B2U31_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two is not a failure. It is still two more than last month, and sweating is what the room is for, whether you are a beginner or intermediate, and nutrition is the other half of it.",
-                "ar": "اثنتان ليستا فشلًا. ما زالتا اثنتين أكثر من الشهر الماضي، والتعرّق هو ما الغرفة له، سواء كنت مبتدئًا أو في المستوى المتوسط، والتغذية هي النصف الآخر."
+                "en": "Two is not a failure. It is still two more than last month, and sweating is what the room is for, whether you are a beginner or intermediate. Nutrition is the other half of it.",
+                "ar": "اثنتان ليستا فشلًا. ما زالتا اثنتين أكثر من الشهر الماضي، والتعرّق هو ما الغرفة له، سواء كنت مبتدئًا أو في المستوى المتوسط. والتغذية هي النصف الآخر."
             },
             {
                 "who": "B",
@@ -334,8 +334,8 @@ export const B2U31_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "You kneel for the last one if you need to, and it will always feel this hard, and it will cost you less each time, and that is what fitness is, in aerobics as in everything else.",
-                "ar": "اركع في الأخيرة إن احتجت، وستبدو دائمًا بهذه الصعوبة، وستكلّفك أقل في كل مرة، وهذا هو معنى اللياقة، في التمارين الإيقاعية كما في كل شيء."
+                "en": "You kneel for the last one if you need to. It will always feel this hard, and it will cost you less each time. That is what fitness is, in aerobics as in everything else.",
+                "ar": "اركع في الأخيرة إن احتجت. ستبدو دائمًا بهذه الصعوبة، وستكلّفك أقل في كل مرة. وهذا هو معنى اللياقة، في التمارين الإيقاعية كما في كل شيء."
             },
             {
                 "who": "B",
