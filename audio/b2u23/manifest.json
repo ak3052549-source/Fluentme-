@@ -1,681 +1,681 @@
 {
- "unit": "B2U23",
- "word_clips": [
-  {
-   "file": "public/wordaudio/B2U23-1-natural.mp3",
-   "text": "cover",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈʌvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-1-slow.mp3",
-   "text": "cover",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈʌvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-2-natural.mp3",
-   "text": "senior",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈiːnjɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-2-slow.mp3",
-   "text": "senior",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈiːnjɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-3-natural.mp3",
-   "text": "junior",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dʒˈuːnjɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-3-slow.mp3",
-   "text": "junior",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dʒˈuːnjɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-4-natural.mp3",
-   "text": "vacancy",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "vˈeɪkənsi"
-  },
-  {
-   "file": "public/wordaudio/B2U23-4-slow.mp3",
-   "text": "vacancy",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "vˈeɪkənsi"
-  },
-  {
-   "file": "public/wordaudio/B2U23-5-natural.mp3",
-   "text": "qualified",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kwˈɔlᵻfˌaɪd"
-  },
-  {
-   "file": "public/wordaudio/B2U23-5-slow.mp3",
-   "text": "qualified",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kwˈɔlᵻfˌaɪd"
-  },
-  {
-   "file": "public/wordaudio/B2U23-6-natural.mp3",
-   "text": "qualify",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kwˈɔlᵻfˌaɪ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-6-slow.mp3",
-   "text": "qualify",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kwˈɔlᵻfˌaɪ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-7-natural.mp3",
-   "text": "skilled",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "skˈɪld"
-  },
-  {
-   "file": "public/wordaudio/B2U23-7-slow.mp3",
-   "text": "skilled",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "skˈɪld"
-  },
-  {
-   "file": "public/wordaudio/B2U23-8-natural.mp3",
-   "text": "inexperienced",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˌɪnɛkspˈiəɹɪənst"
-  },
-  {
-   "file": "public/wordaudio/B2U23-8-slow.mp3",
-   "text": "inexperienced",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˌɪnɛkspˈiəɹɪənst"
-  },
-  {
-   "file": "public/wordaudio/B2U23-9-natural.mp3",
-   "text": "initiative",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪnˈɪʃiətˌɪv"
-  },
-  {
-   "file": "public/wordaudio/B2U23-9-slow.mp3",
-   "text": "initiative",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪnˈɪʃiətˌɪv"
-  },
-  {
-   "file": "public/wordaudio/B2U23-10-natural.mp3",
-   "text": "task",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈæsk"
-  },
-  {
-   "file": "public/wordaudio/B2U23-10-slow.mp3",
-   "text": "task",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈæsk"
-  },
-  {
-   "file": "public/wordaudio/B2U23-11-natural.mp3",
-   "text": "punctuality",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˌʌŋktʃuːˈælᵻɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U23-11-slow.mp3",
-   "text": "punctuality",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˌʌŋktʃuːˈælᵻɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U23-12-natural.mp3",
-   "text": "part-time",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈpɑːɹtˌtaɪm"
-  },
-  {
-   "file": "public/wordaudio/B2U23-12-slow.mp3",
-   "text": "part-time",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈpɑːɹtˌtaɪm"
-  },
-  {
-   "file": "public/wordaudio/B2U23-13-natural.mp3",
-   "text": "full-time",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈfʊlˌtaɪm"
-  },
-  {
-   "file": "public/wordaudio/B2U23-13-slow.mp3",
-   "text": "full-time",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈfʊlˌtaɪm"
-  },
-  {
-   "file": "public/wordaudio/B2U23-14-natural.mp3",
-   "text": "flexibly",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "flˈɛksᵻbli"
-  },
-  {
-   "file": "public/wordaudio/B2U23-14-slow.mp3",
-   "text": "flexibly",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "flˈɛksᵻbli"
-  },
-  {
-   "file": "public/wordaudio/B2U23-15-natural.mp3",
-   "text": "rearrange",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˌiːɚɹˈeɪndʒ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-15-slow.mp3",
-   "text": "rearrange",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˌiːɚɹˈeɪndʒ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-16-natural.mp3",
-   "text": "eager",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈiːɡɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-16-slow.mp3",
-   "text": "eager",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈiːɡɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-17-natural.mp3",
-   "text": "ambitious",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "æmbˈɪʃəs"
-  },
-  {
-   "file": "public/wordaudio/B2U23-17-slow.mp3",
-   "text": "ambitious",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "æmbˈɪʃəs"
-  },
-  {
-   "file": "public/wordaudio/B2U23-18-natural.mp3",
-   "text": "dependable",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dᵻpˈɛndəbəl"
-  },
-  {
-   "file": "public/wordaudio/B2U23-18-slow.mp3",
-   "text": "dependable",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dᵻpˈɛndəbəl"
-  },
-  {
-   "file": "public/wordaudio/B2U23-19-natural.mp3",
-   "text": "irresponsible",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪɹᵻspˈɑːnsᵻbəl"
-  },
-  {
-   "file": "public/wordaudio/B2U23-19-slow.mp3",
-   "text": "irresponsible",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪɹᵻspˈɑːnsᵻbəl"
-  },
-  {
-   "file": "public/wordaudio/B2U23-20-natural.mp3",
-   "text": "thorough",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "θˈʌɹoʊ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-20-slow.mp3",
-   "text": "thorough",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "θˈʌɹoʊ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-21-natural.mp3",
-   "text": "prepare",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pɹɪpˈɛɹ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-21-slow.mp3",
-   "text": "prepare",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pɹɪpˈɛɹ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-22-natural.mp3",
-   "text": "preparation",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pɹˌɛpɚɹˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U23-22-slow.mp3",
-   "text": "preparation",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pɹˌɛpɚɹˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U23-23-natural.mp3",
-   "text": "improvement",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪmpɹˈuːvmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U23-23-slow.mp3",
-   "text": "improvement",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪmpɹˈuːvmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U23-24-natural.mp3",
-   "text": "learning",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˈɜːnɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-24-slow.mp3",
-   "text": "learning",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˈɜːnɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-25-natural.mp3",
-   "text": "learner",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˈɜːnɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-25-slow.mp3",
-   "text": "learner",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˈɜːnɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-26-natural.mp3",
-   "text": "self-confidence",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈɛlfkˈɑːnfɪdəns"
-  },
-  {
-   "file": "public/wordaudio/B2U23-26-slow.mp3",
-   "text": "self-confidence",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈɛlfkˈɑːnfɪdəns"
-  },
-  {
-   "file": "public/wordaudio/B2U23-27-natural.mp3",
-   "text": "confidently",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈɑːnfɪdəntli"
-  },
-  {
-   "file": "public/wordaudio/B2U23-27-slow.mp3",
-   "text": "confidently",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈɑːnfɪdəntli"
-  },
-  {
-   "file": "public/wordaudio/B2U23-28-natural.mp3",
-   "text": "patiently",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˈeɪʃəntli"
-  },
-  {
-   "file": "public/wordaudio/B2U23-28-slow.mp3",
-   "text": "patiently",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˈeɪʃəntli"
-  },
-  {
-   "file": "public/wordaudio/B2U23-29-natural.mp3",
-   "text": "praise",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pɹˈeɪz"
-  },
-  {
-   "file": "public/wordaudio/B2U23-29-slow.mp3",
-   "text": "praise",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pɹˈeɪz"
-  },
-  {
-   "file": "public/wordaudio/B2U23-30-natural.mp3",
-   "text": "congratulate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kəŋɡɹˈætʃʊlˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U23-30-slow.mp3",
-   "text": "congratulate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kəŋɡɹˈætʃʊlˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U23-31-natural.mp3",
-   "text": "exhausted",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɛɡzˈɔːstᵻd"
-  },
-  {
-   "file": "public/wordaudio/B2U23-31-slow.mp3",
-   "text": "exhausted",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɛɡzˈɔːstᵻd"
-  },
-  {
-   "file": "public/wordaudio/B2U23-32-natural.mp3",
-   "text": "error",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɛɹɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-32-slow.mp3",
-   "text": "error",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɛɹɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U23-33-natural.mp3",
-   "text": "stand in",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈænd ˈɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U23-33-slow.mp3",
-   "text": "stand in",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈænd ˈɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U23-34-natural.mp3",
-   "text": "move up",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈuːv ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U23-34-slow.mp3",
-   "text": "move up",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈuːv ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U23-35-natural.mp3",
-   "text": "sit in",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈɪt ˈɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U23-35-slow.mp3",
-   "text": "sit in",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈɪt ˈɪn"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/B2U23S-1-sentence.mp3",
-   "text": "I can cover Friday, and I cannot cover the weekend as well.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-2-sentence.mp3",
-   "text": "The senior person on the shift decides, and tonight that is nobody.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-3-sentence.mp3",
-   "text": "The junior of the two had been there three weeks and was covering alone.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-4-sentence.mp3",
-   "text": "The vacancy was posted internally for a week and then posted outside.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-5-sentence.mp3",
-   "text": "She is qualified and she has done the job for a year without the title.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-6-sentence.mp3",
-   "text": "He qualifies in June, and the rota has him alone in May.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-7-sentence.mp3",
-   "text": "The work is skilled and the pay says it is not.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-8-sentence.mp3",
-   "text": "She is inexperienced and she is careful, and careful is what the shift needs.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-9-sentence.mp3",
-   "text": "On a night shift, initiative is the difference between an hour and a night.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-10-sentence.mp3",
-   "text": "Every task on the sheet has a name beside it, and two names are the same.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-11-sentence.mp3",
-   "text": "Punctuality is the only thing the rota measures, which is why nobody measures the rest.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-12-sentence.mp3",
-   "text": "She is part-time and she covers two full weeks a month.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-13-sentence.mp3",
-   "text": "The post is full-time on paper and part-time in the rota.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-14-sentence.mp3",
-   "text": "The advert says you must work flexibly, which means the rota decides and you agree.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-15-sentence.mp3",
-   "text": "Rearrange the week so the same person is not alone twice.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-16-sentence.mp3",
-   "text": "He is eager, and eager is useful for a month.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-17-sentence.mp3",
-   "text": "She is ambitious and she says so in the meeting, which is rarer than it sounds.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-18-sentence.mp3",
-   "text": "One dependable person is worth three who are available.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-19-sentence.mp3",
-   "text": "Leaving the keys in the door is not a mistake, it is irresponsible.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-20-sentence.mp3",
-   "text": "Her handover is thorough, and a thorough handover is a training course.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-21-sentence.mp3",
-   "text": "Prepare the room on Thursday and Friday prepares itself.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-22-sentence.mp3",
-   "text": "The preparation takes an hour and nobody counts it as work.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-23-sentence.mp3",
-   "text": "The improvement is one name moved from Friday to Monday.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-24-sentence.mp3",
-   "text": "The learning happens in the second week, when nobody is watching.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-25-sentence.mp3",
-   "text": "Every learner needs one shift where nothing goes wrong and one where it does.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-26-sentence.mp3",
-   "text": "Self-confidence arrives in month four, and nobody tells you that in month one.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-27-sentence.mp3",
-   "text": "She answered confidently and she was wrong, and that is allowed once.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-28-sentence.mp3",
-   "text": "He explained it patiently for the third time, and the third time is the one that works.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-29-sentence.mp3",
-   "text": "The praise was one sentence in a corridor and it lasted a week.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-30-sentence.mp3",
-   "text": "Congratulate her before the rota is published, not after.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-31-sentence.mp3",
-   "text": "By the fourth night everyone is exhausted and the rota still says four.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-32-sentence.mp3",
-   "text": "The error was two names in one cell, and the cell is the whole case.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-33-sentence.mp3",
-   "text": "She stood in for the supervisor for two days and the two days changed the rota.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-34-sentence.mp3",
-   "text": "He moved up in March and the rota has not noticed.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U23S-35-sentence.mp3",
-   "text": "Sit in on the handover for a week before you take one.",
-   "voice": "af_heart"
-  }
- ],
- "dialogues": [],
- "engine": "kokoro",
- "voice": "af_heart",
- "slots": [
-  "natural",
-  "slow",
-  "sentence"
- ]
+    "unit": "B2U23",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U23-1-natural.mp3",
+            "text": "cover",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-1-slow.mp3",
+            "text": "cover",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-2-natural.mp3",
+            "text": "senior",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈiːnjɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-2-slow.mp3",
+            "text": "senior",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈiːnjɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-3-natural.mp3",
+            "text": "junior",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈuːnjɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-3-slow.mp3",
+            "text": "junior",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈuːnjɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-4-natural.mp3",
+            "text": "vacancy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈeɪkənsi"
+        },
+        {
+            "file": "public/wordaudio/B2U23-4-slow.mp3",
+            "text": "vacancy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈeɪkənsi"
+        },
+        {
+            "file": "public/wordaudio/B2U23-5-natural.mp3",
+            "text": "qualified",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˈɔlᵻfˌaɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U23-5-slow.mp3",
+            "text": "qualified",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˈɔlᵻfˌaɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U23-6-natural.mp3",
+            "text": "qualify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˈɔlᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-6-slow.mp3",
+            "text": "qualify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˈɔlᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-7-natural.mp3",
+            "text": "skilled",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈɪld"
+        },
+        {
+            "file": "public/wordaudio/B2U23-7-slow.mp3",
+            "text": "skilled",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈɪld"
+        },
+        {
+            "file": "public/wordaudio/B2U23-8-natural.mp3",
+            "text": "inexperienced",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪnɛkspˈiəɹɪənst"
+        },
+        {
+            "file": "public/wordaudio/B2U23-8-slow.mp3",
+            "text": "inexperienced",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪnɛkspˈiəɹɪənst"
+        },
+        {
+            "file": "public/wordaudio/B2U23-9-natural.mp3",
+            "text": "initiative",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnˈɪʃiətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U23-9-slow.mp3",
+            "text": "initiative",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnˈɪʃiətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U23-10-natural.mp3",
+            "text": "task",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈæsk"
+        },
+        {
+            "file": "public/wordaudio/B2U23-10-slow.mp3",
+            "text": "task",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈæsk"
+        },
+        {
+            "file": "public/wordaudio/B2U23-11-natural.mp3",
+            "text": "punctuality",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˌʌŋktʃuːˈælᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U23-11-slow.mp3",
+            "text": "punctuality",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˌʌŋktʃuːˈælᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U23-12-natural.mp3",
+            "text": "part-time",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈpɑːɹtˌtaɪm"
+        },
+        {
+            "file": "public/wordaudio/B2U23-12-slow.mp3",
+            "text": "part-time",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈpɑːɹtˌtaɪm"
+        },
+        {
+            "file": "public/wordaudio/B2U23-13-natural.mp3",
+            "text": "full-time",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈfʊlˌtaɪm"
+        },
+        {
+            "file": "public/wordaudio/B2U23-13-slow.mp3",
+            "text": "full-time",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈfʊlˌtaɪm"
+        },
+        {
+            "file": "public/wordaudio/B2U23-14-natural.mp3",
+            "text": "flexibly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "flˈɛksᵻbli"
+        },
+        {
+            "file": "public/wordaudio/B2U23-14-slow.mp3",
+            "text": "flexibly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "flˈɛksᵻbli"
+        },
+        {
+            "file": "public/wordaudio/B2U23-15-natural.mp3",
+            "text": "rearrange",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌiːɚɹˈeɪndʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-15-slow.mp3",
+            "text": "rearrange",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌiːɚɹˈeɪndʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-16-natural.mp3",
+            "text": "eager",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈiːɡɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-16-slow.mp3",
+            "text": "eager",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈiːɡɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-17-natural.mp3",
+            "text": "ambitious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "æmbˈɪʃəs"
+        },
+        {
+            "file": "public/wordaudio/B2U23-17-slow.mp3",
+            "text": "ambitious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "æmbˈɪʃəs"
+        },
+        {
+            "file": "public/wordaudio/B2U23-18-natural.mp3",
+            "text": "dependable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻpˈɛndəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U23-18-slow.mp3",
+            "text": "dependable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻpˈɛndəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U23-19-natural.mp3",
+            "text": "irresponsible",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪɹᵻspˈɑːnsᵻbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U23-19-slow.mp3",
+            "text": "irresponsible",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪɹᵻspˈɑːnsᵻbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U23-20-natural.mp3",
+            "text": "thorough",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "θˈʌɹoʊ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-20-slow.mp3",
+            "text": "thorough",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "θˈʌɹoʊ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-21-natural.mp3",
+            "text": "prepare",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹɪpˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-21-slow.mp3",
+            "text": "prepare",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹɪpˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-22-natural.mp3",
+            "text": "preparation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˌɛpɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U23-22-slow.mp3",
+            "text": "preparation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˌɛpɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U23-23-natural.mp3",
+            "text": "improvement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmpɹˈuːvmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U23-23-slow.mp3",
+            "text": "improvement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmpɹˈuːvmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U23-24-natural.mp3",
+            "text": "learning",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɜːnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-24-slow.mp3",
+            "text": "learning",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɜːnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-25-natural.mp3",
+            "text": "learner",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɜːnɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-25-slow.mp3",
+            "text": "learner",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɜːnɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-26-natural.mp3",
+            "text": "self-confidence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛlfkˈɑːnfɪdəns"
+        },
+        {
+            "file": "public/wordaudio/B2U23-26-slow.mp3",
+            "text": "self-confidence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛlfkˈɑːnfɪdəns"
+        },
+        {
+            "file": "public/wordaudio/B2U23-27-natural.mp3",
+            "text": "confidently",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːnfɪdəntli"
+        },
+        {
+            "file": "public/wordaudio/B2U23-27-slow.mp3",
+            "text": "confidently",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːnfɪdəntli"
+        },
+        {
+            "file": "public/wordaudio/B2U23-28-natural.mp3",
+            "text": "patiently",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈeɪʃəntli"
+        },
+        {
+            "file": "public/wordaudio/B2U23-28-slow.mp3",
+            "text": "patiently",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈeɪʃəntli"
+        },
+        {
+            "file": "public/wordaudio/B2U23-29-natural.mp3",
+            "text": "praise",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈeɪz"
+        },
+        {
+            "file": "public/wordaudio/B2U23-29-slow.mp3",
+            "text": "praise",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈeɪz"
+        },
+        {
+            "file": "public/wordaudio/B2U23-30-natural.mp3",
+            "text": "congratulate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəŋɡɹˈætʃʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U23-30-slow.mp3",
+            "text": "congratulate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəŋɡɹˈætʃʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U23-31-natural.mp3",
+            "text": "exhausted",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛɡzˈɔːstᵻd"
+        },
+        {
+            "file": "public/wordaudio/B2U23-31-slow.mp3",
+            "text": "exhausted",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛɡzˈɔːstᵻd"
+        },
+        {
+            "file": "public/wordaudio/B2U23-32-natural.mp3",
+            "text": "error",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛɹɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-32-slow.mp3",
+            "text": "error",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛɹɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U23-33-natural.mp3",
+            "text": "stand in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈænd ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U23-33-slow.mp3",
+            "text": "stand in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈænd ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U23-34-natural.mp3",
+            "text": "move up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈuːv ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U23-34-slow.mp3",
+            "text": "move up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈuːv ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U23-35-natural.mp3",
+            "text": "sit in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɪt ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U23-35-slow.mp3",
+            "text": "sit in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɪt ˈɪn"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U23S-1-sentence.mp3",
+            "text": "I can cover Friday, and I cannot cover the weekend as well.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-2-sentence.mp3",
+            "text": "The senior person on the shift decides, and tonight that is nobody.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-3-sentence.mp3",
+            "text": "The junior of the two had been there three weeks and was covering alone.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-4-sentence.mp3",
+            "text": "The vacancy was posted internally for a week and then posted outside.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-5-sentence.mp3",
+            "text": "She is qualified on paper, and the interview will show the rest.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-6-sentence.mp3",
+            "text": "He qualifies in June, and the rota has him alone in May.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-7-sentence.mp3",
+            "text": "The work is skilled and the pay says it is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-8-sentence.mp3",
+            "text": "She is inexperienced and she is careful, and careful is what the shift needs.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-9-sentence.mp3",
+            "text": "On a night shift, initiative is the difference between an hour and a night.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-10-sentence.mp3",
+            "text": "Every task on the sheet has a name beside it, and two names are the same.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-11-sentence.mp3",
+            "text": "Punctuality is the only thing the rota measures, which is why nobody measures the rest.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-12-sentence.mp3",
+            "text": "She is part-time and she covers two full weeks a month.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-13-sentence.mp3",
+            "text": "The post is full-time on paper and part-time in the rota.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-14-sentence.mp3",
+            "text": "The advert says you must work flexibly, which means the rota decides and you agree.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-15-sentence.mp3",
+            "text": "Rearrange the week so the same person is not alone twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-16-sentence.mp3",
+            "text": "He is eager, and eager is useful for a month.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-17-sentence.mp3",
+            "text": "She is ambitious and she says so in the meeting, which is rarer than it sounds.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-18-sentence.mp3",
+            "text": "One dependable person is worth three who are available.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-19-sentence.mp3",
+            "text": "Leaving the keys in the door is not a mistake, it is irresponsible.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-20-sentence.mp3",
+            "text": "Her handover is thorough, and a thorough handover is a training course.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-21-sentence.mp3",
+            "text": "Prepare the room on Thursday and Friday prepares itself.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-22-sentence.mp3",
+            "text": "The preparation takes an hour and nobody counts it as work.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-23-sentence.mp3",
+            "text": "The improvement is one name moved from Friday to Monday.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-24-sentence.mp3",
+            "text": "The learning happens in the second week, when nobody is watching.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-25-sentence.mp3",
+            "text": "Every learner needs one shift where nothing goes wrong and one where it does.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-26-sentence.mp3",
+            "text": "Self-confidence arrives in month four, and nobody tells you that in month one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-27-sentence.mp3",
+            "text": "She answered confidently and she was wrong, and that is allowed once.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-28-sentence.mp3",
+            "text": "He explained it patiently for the third time, and the third time is the one that works.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-29-sentence.mp3",
+            "text": "The praise was one sentence in a corridor and it lasted a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-30-sentence.mp3",
+            "text": "Congratulate her before the rota is published, not after.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-31-sentence.mp3",
+            "text": "By the fourth night everyone is exhausted and the rota still says four.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-32-sentence.mp3",
+            "text": "The error was two names in one cell, and the cell is the whole case.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-33-sentence.mp3",
+            "text": "She stood in for the supervisor for two days and the two days changed the rota.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-34-sentence.mp3",
+            "text": "He moved up in March and the rota has not noticed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U23S-35-sentence.mp3",
+            "text": "Sit in on the handover for a week before you take one.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }

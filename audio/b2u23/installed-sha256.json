@@ -812,11 +812,11 @@
   "text": "Leaving the keys in the door is not a mistake, it is irresponsible"
  },
  "B2U23S-2-sentence.mp3": {
-  "bytes": 60648,
-  "key": "3f3522d90c7df5958badca04f147f02d",
-  "sha256": "af10f3f077e219970dc87a16eaea8c91b20b9f036986e080be2bffa94ca93db0",
+  "bytes": 62319,
+  "key": "816bf1cababc3e407c8dfadb09076d3c",
+  "sha256": "471c8e5981f52b3c719d6a1d665d50c5ab3f2fdc97d815752451c324681cf3c5",
   "slot": "sentence",
-  "text": "The senior person on the shift decides, and tonight that is nobody"
+  "text": "The senior person on the shift decides, and tonight that is nobody."
  },
  "B2U23S-20-sentence.mp3": {
   "bytes": 61902,
@@ -945,11 +945,11 @@
   "text": "The vacancy was posted internally for a week and then posted outside"
  },
  "B2U23S-5-sentence.mp3": {
-  "bytes": 61902,
-  "key": "a2efdb19740a8c8cfa2dc33f0cef6b40",
-  "sha256": "ac1ec5bf6b6e181e5a32a321ccd79ee889e0bb6454641194f252b7615e7479e7",
+  "bytes": 56050,
+  "key": "74ca13ef83eb79b2a016e5c0dc6dfaea",
+  "sha256": "d884727703c6cd9e909297c212e8ca72ac94d48ecb7e6f2ddde7faec4a13f341",
   "slot": "sentence",
-  "text": "She is qualified and she has done the job for a year without the title"
+  "text": "She is qualified on paper, and the interview will show the rest."
  },
  "B2U23S-6-sentence.mp3": {
   "bytes": 56050,

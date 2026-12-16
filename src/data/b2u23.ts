@@ -51,7 +51,7 @@ export const B2U23 = [
         "en": "qualified",
         "pos": "صفة",
         "sense": "having the paper that allows the job",
-        "ex_en": "She is qualified and she has done the job for a year without the title.",
+        "ex_en": "She is qualified on paper, and the interview will show the rest.",
         "ex_ar": "هي مؤهّلة وقد أدّت العمل سنة بلا مسمّى.",
         "section": "B2U23S1",
         "src": "open-profile-selection"

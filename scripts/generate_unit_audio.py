@@ -185,11 +185,14 @@ def main():
     # The ledger is append-only: it is read back whatever slice of the unit this
     # run covers, because a clip recorded by an earlier run is still on disk and
     # still needs its row. The manifest is rebuilt on a full run, so its clip
-    # lists cannot accumulate duplicates.
+    # lists cannot accumulate duplicates. A partial run (--limit or --skip) merges
+    # into the manifest it finds: before this, --limit rewrote the whole manifest
+    # from the slice it touched, so a unit's build manifest could end up claiming
+    # one sentence and no words while the clips sat beside it.
     ledger_path = os.path.join(dest, 'installed-sha256.json')
     ledger = json.load(open(ledger_path, encoding='utf-8')) if os.path.exists(ledger_path) else {}
     man_path = os.path.join(dest, 'manifest.json')
-    if a.skip and os.path.exists(man_path):
+    if (a.skip or a.limit) and os.path.exists(man_path):
         man = json.load(open(man_path, encoding='utf-8'))
     else:
         man = {'unit': a.unit, 'word_clips': [], 'gloss_clips': [], 'sentence_clips': [],
