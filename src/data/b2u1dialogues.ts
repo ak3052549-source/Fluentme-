@@ -24,7 +24,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Can I see the dates on both messages?",
-                "ar": "هل يمكنني رؤية تاريخ كل رسالة؟"
+                "ar": "هل يمكنني رؤية التاريخ على الرسالتين؟"
             },
             {
                 "who": "A",
@@ -54,7 +54,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It mentions the back entrance, but that note is not relevant today.",
-                "ar": "تذكر المدخل الخلفي، لكن تلك الملاحظة لا تنطبق اليوم."
+                "ar": "تذكر المدخل الخلفي، لكن تلك الملاحظة ليست ذات صلة اليوم."
             },
             {
                 "who": "A",
@@ -193,7 +193,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I can check whether we sent it. I can't tell who wrote it if it's not from us.",
-                "ar": "يمكنني التحقّق مما إذا كنا أرسلناها، لكنني لن أعرف من كتبها إن لم تكن منّا."
+                "ar": "يمكنني التحقّق مما إذا كنا أرسلناها، لكنني لا أستطيع أن أعرف من كتبها إن لم تكن منّا."
             },
             {
                 "who": "A",
@@ -372,7 +372,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I'll leave a reminder on the order so the next person knows what we agreed.",
-                "ar": "سأترك تذكيرًا في الطلب ليعرف من يتابعه ما اتفقنا عليه."
+                "ar": "سأترك تذكيرًا في الطلب ليعرف الشخص التالي ما اتفقنا عليه."
             },
             {
                 "who": "A",
