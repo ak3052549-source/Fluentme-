@@ -95,7 +95,7 @@ export const B2U13 = [
         "en": "profit",
         "pos": "اسم",
         "sense": "money left after costs",
-        "ex_en": "The profit in the first month was four thousand, before the rent.",
+        "ex_en": "The profit in the first month was four thousand, after the rent.",
         "ex_ar": "الربح في الشهر الأول أربعة آلاف، قبل الإيجار.",
         "section": "B2U13S2",
         "src": "open-profile-selection"

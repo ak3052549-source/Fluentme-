@@ -179,8 +179,8 @@ export const B2U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "From two hundred milliseconds to four hundred. The speed is not critical, but we have to speed up the check before the release.",
-                "ar": "من مئتي ميلي ثانية إلى أربعمئة. السرعة ليست حرجة، لكن علينا أن نعجّل الفحص قبل الإصدار."
+                "en": "From two hundred milliseconds to four hundred. The speed is not critical, but we have to speed up the check before the next one.",
+                "ar": "من مئتي ميلي ثانية إلى أربعمئة. السرعة ليست حرجة، لكن علينا أن نعجّل الفحص قبل الإصدار القادم."
             },
             {
                 "who": "A",

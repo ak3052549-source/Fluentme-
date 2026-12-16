@@ -1445,7 +1445,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D140: [
         { q: "In Listening 3, why does Dalia accept the steel gear?", options: ["A returned unit costs more than the gear does.", "The buyer asked for steel.", "Steel is lighter.", "The plastic gear is out of stock."], answer: 0, why: "\"And a unit that comes back costs us eighty. Two of them and we lose.\"" },
         { q: "How many units did they modify by hand?", options: ["Six.", "Four.", "Thirty-four.", "Forty."], answer: 0, why: "\"Six. Four for the buyer and two we keep.\"" },
-        { q: "What does Dalia decide about the short cable?", options: ["It belongs to their bench, not the design, so it stays.", "It must be replaced in every unit.", "It goes into the new mould.", "It should be written into the manual."], answer: 0, why: "\"The cable problem is on our bench, not in the design. Leave it, and twist the ends before the test so they do not catch on the wire.\"" },
+        { q: "What does Dalia decide about the short cable?", options: ["It belongs to their bench, not the design, so it stays.", "It must be replaced in every unit.", "It goes into the new mould.", "It should be written into the manual."], answer: 0, why: "\"The cable problem is on our bench, not in the design. Leave it, and twist the cable ends before the test so they do not catch.\"" },
     ],
     D141: [
         { q: "In Listening 1, how many critical faults are there?", options: ["One.", "Eleven.", "Three.", "None."], answer: 0, why: "\"Eleven small ones and one critical.\"" },

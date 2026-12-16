@@ -117,7 +117,7 @@ export const B2U14 = [
         "en": "purchase",
         "pos": "فعل",
         "sense": "buy, in a formal or business sense",
-        "ex_en": "We purchase in bulk in September and sell small until March.",
+        "ex_en": "We purchase in bulk in September and sell in small quantities until March.",
         "ex_ar": "نشتري بالجملة في سبتمبر ونبيع بالتجزئة حتى مارس.",
         "section": "B2U14S2",
         "src": "open-profile-selection"

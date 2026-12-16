@@ -50,8 +50,8 @@ export const B2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then take one and a half and I will bring the rest down in March.",
-                "ar": "إذن خُذي منصة ونصفًا وأُنزل الباقي في مارس."
+                "en": "Then take one and a half and I will bring the rest in March.",
+                "ar": "إذن خُذي منصة ونصفًا وأُحضر الباقي في مارس."
             },
             {
                 "who": "A",

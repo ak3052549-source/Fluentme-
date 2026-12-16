@@ -25,8 +25,8 @@ export const B2U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That is what a location is. Where the bus stops is where we want to be, and the entrepreneur who sees it first gets it.",
-                "ar": "هذا معنى الموقع. حيث تقف الحافلة هو حيث نريد أن نكون، ومن يراه أولًا من أصحاب المشاريع يأخذه."
+                "en": "That is what a good location means. Where the bus stops is where we want to be, and the entrepreneur who spots it first takes it.",
+                "ar": "هذا معنى الموقع الجيد. حيث تقف الحافلة هو حيث نريد أن نكون، ومن يلاحظه أولًا من أصحاب المشاريع يأخذه."
             },
             {
                 "who": "B",
@@ -139,8 +139,8 @@ export const B2U13_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Off the floor is the first thing we look at.",
-                "ar": "البعد عن الأرض أول ما ننظر فيه."
+                "en": "Keeping the stock off the floor is the first thing we look at.",
+                "ar": "إبعاد المخزون عن الأرض أول ما ننظر فيه."
             },
             {
                 "who": "A",
@@ -204,8 +204,8 @@ export const B2U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "How long after the second visit, and what would count as a failure in the file?",
-                "ar": "كم بعد الزيارة الثانية، وما الذي يُعدّ فشلًا في الملف؟"
+                "en": "How long after the second visit, and what would count as a failure of the inspection?",
+                "ar": "كم بعد الزيارة الثانية، وما الذي يُعدّ فشلًا في الزيارة؟"
             },
             {
                 "who": "C",
@@ -323,8 +323,8 @@ export const B2U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "He saw eleven people and one free coffee, and he laughed.",
-                "ar": "رأى أحد عشر شخصًا وقهوة مجانية واحدة، وضحك."
+                "en": "He saw eleven people and four free coffees, and he laughed.",
+                "ar": "رأى أحد عشر شخصًا وأربع قهوات مجانية، وضحك."
             },
             {
                 "who": "A",

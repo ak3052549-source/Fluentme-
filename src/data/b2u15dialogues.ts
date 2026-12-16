@@ -180,7 +180,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Now the second fault. The motor turns at half speed, and the engine runs cold.",
-                "ar": "والآن العطل الثاني. المحرّك الكهربائي يدور بنصف السرعة، والمحرّك يعمل باردًا."
+                "ar": "والآن العطل الثاني. المحرّك يدور بنصف السرعة، والمحرّك يعمل باردًا."
             },
             {
                 "who": "A",
@@ -323,8 +323,8 @@ export const B2U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The cable problem is on our bench, not in the design. Leave it, and twist the ends before the test so they do not catch on the wire.",
-                "ar": "مشكلة الكابل عندنا في الورشة لا في التصميم. اتركه، ولوِ الأطراف قبل الاختبار حتى لا تعلق بالسلك."
+                "en": "The cable problem is on our bench, not in the design. Leave it, and twist the cable ends before the test so they do not catch.",
+                "ar": "مشكلة الكابل عندنا في الورشة لا في التصميم. اتركه، ولوِ أطراف الكابل قبل الاختبار حتى لا تعلق."
             },
             {
                 "who": "A",

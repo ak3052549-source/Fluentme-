@@ -273,3 +273,9 @@ B2U9	card 26 + D121.3	english	someone superior to you is not how the noun is use
 B2U10	card 30	english	the room engages was not transitive English; now you engage the room, which keeps the headword and the sense	fixed
 B2U11	D128.2, D128.22	english	The one page we agreed was assembled; witness needed its object	fixed
 B2U12	D130.5, D131.6, D131.21	english	A debit cannot be unpaid, so the line now says the charge came after payment; the pension line keeps its headword as a contribution; and the last clause of the pot line is rewritten as the only financial advice anyone has given her	fixed
+B2U13	card 9, D132.4, D133.5, D133.18, D134.19	english	A profit figure before the rent contradicts the card’s own sense; a location line assembled and circular; Off the floor is not English; a failure in the file was unclear; and one free coffee contradicted four sales	fixed
+B2U13	D132.13	english	Rejected as written: outlet for a power point is not the card’s sense, but the card outlet has no other home in the unit, so the line keeps it and the fault is logged open rather than fixed by taking the word out	open
+B2U14	card 11, D135.9	english	sell small is not English; bring the rest down read as a price cut. purchase kept in the card example	fixed
+B2U15	D140.19	english	The ends and the wire were unclear; now the cable ends, with nothing left to catch	fixed
+B2U15	D139.13	english	Rejected as written: engine for a motor is the inconsistency the reader names, but the card engine has no other home in the unit, so the line stands and the fault is logged open	open
+B2U16	D142.13	english	before the release, in a scene already inside the release; now before the next one	fixed
