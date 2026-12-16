@@ -4,7 +4,7 @@ export const B2U37_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The quote covers ___ the back room and nothing else.",
+        "prompt": "They will ___ the back room and nothing else, and the quote says so.",
         "options": [
             "decorate",
             "decorating",
@@ -12,7 +12,7 @@ export const B2U37_EXAM = [
             "decoration"
         ],
         "answer": 0,
-        "why": "The quote covers decorating the back room and nothing else."
+        "why": "To decorate is to put the walls and floors back the way they were, and this quote covers that for one room only."
     },
     {
         "kind": "word",
@@ -25,7 +25,7 @@ export const B2U37_EXAM = [
             "caution"
         ],
         "answer": 1,
-        "why": "The exclusion is on page nine and it is about the shed."
+        "why": "An exclusion is the thing a policy names in order not to cover it, and this one names the shed."
     },
     {
         "kind": "word",
@@ -38,7 +38,7 @@ export const B2U37_EXAM = [
             "removed"
         ],
         "answer": 1,
-        "why": "A pipe burst in the loft and the ceiling came down."
+        "why": "To burst is for a pipe to open under pressure, which is what brought the ceiling down."
     },
     {
         "kind": "word",
@@ -51,7 +51,7 @@ export const B2U37_EXAM = [
             "shed"
         ],
         "answer": 0,
-        "why": "The damp is what the assessor will not pay for."
+        "why": "Damp is the wet that stays after the water has gone, and it is the part assessors refuse."
     },
     {
         "kind": "word",
@@ -64,7 +64,7 @@ export const B2U37_EXAM = [
             "assessor"
         ],
         "answer": 2,
-        "why": "The intruder came through the window the storm had broken."
+        "why": "An intruder is the person the alarm is for, and this one used a window the storm had already broken."
     },
     {
         "kind": "word",
@@ -77,7 +77,7 @@ export const B2U37_EXAM = [
             "hedge"
         ],
         "answer": 1,
-        "why": "A crack above the window is the foundation saying something."
+        "why": "The foundation is the part under the house, and a crack above a window is it saying something."
     },
     {
         "kind": "grammar",
