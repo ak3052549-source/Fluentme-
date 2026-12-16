@@ -80,6 +80,7 @@ for t in \
     b2u37_pilot_test \
     b2u38_pilot_test \
     b2u39_pilot_test \
+    b2u40_pilot_test \
     example_shows_headword_test \
     option_sets_test \
     vocab_render_test \

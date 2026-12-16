@@ -44,6 +44,7 @@ import { B2U36_EXAM } from './data/b2u36exam';
 import { B2U37_EXAM } from './data/b2u37exam';
 import { B2U38_EXAM } from './data/b2u38exam';
 import { B2U39_EXAM } from './data/b2u39exam';
+import { B2U40_EXAM } from './data/b2u40exam';
 import { Icon } from './icons';
 import { fmt } from './ar';
 import { Mixed } from './bidi';
@@ -146,6 +147,9 @@ export function buildItems(unitId: string): Item[] {
     }
     if (unitId === 'B2U39') {
         return B2U39_EXAM.map(resolveStored);
+    }
+    if (unitId === 'B2U40') {
+        return B2U40_EXAM.map(resolveStored);
     }
     if (unitId === 'B2U33') {
         return B2U33_EXAM.map(resolveStored);

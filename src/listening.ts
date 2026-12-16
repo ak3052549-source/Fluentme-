@@ -1627,6 +1627,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what was the motive in the end?", options: ["Fear, not revenge.", "Revenge, not fear.", "Money, and the borrowed chair.", "Destiny, as the first scene says."], answer: 0, why: "\"The motive was never revenge; it was fear.\"" },
         { q: "In Listening 3, what is the last line?", options: ["The first line with one word changed.", "A new sentence about the letter.", "The moral, stated by the aunt.", "The brother's name."], answer: 0, why: "\"The last line is the first line with one word changed.\"" },
     ],
+    D213: [
+        { q: "In Listening 1, what is the obstacle the review names?", options: ["The second payment that is not coming.", "The third week of the quarter.", "The invoice nobody signed.", "The second launch."], answer: 0, why: "\"The obstacle is the second payment and it is not coming.\"" },
+        { q: "In Listening 1, what was the scope in March?", options: ["Three cities.", "One city.", "Two cities.", "It was never written down."], answer: 0, why: "\"The scope was three cities in March and it is one city in June.\"" },
+        { q: "In Listening 1, when did the project come to a standstill?", options: ["The week the payment did not arrive.", "In June.", "At the first review.", "When the brief was written."], answer: 0, why: "\"The project came to a standstill in the week the payment did not arrive.\"" },
+    ],
+    D214: [
+        { q: "In Listening 2, what does the team do before trimming the people?", options: ["Trim the reports.", "Ask for an extension.", "Give up the launch.", "Change the date."], answer: 0, why: "\"First we trim the reports before we trim the people.\"" },
+        { q: "In Listening 2, what does the team give up?", options: ["The second launch.", "The first launch.", "The extension.", "The June date."], answer: 0, why: "\"We give up the second launch and keep the first.\"" },
+        { q: "In Listening 2, what does one adjustment save?", options: ["Three weeks.", "Two days.", "The budget.", "The extension."], answer: 0, why: "\"One adjustment to the order of the work saves three weeks.\"" },
+    ],
+    D215: [
+        { q: "In Listening 3, what does the director ask after endorsing the plan?", options: ["Who executes it.", "Who wrote it.", "Who pays for it.", "Who reviews it again."], answer: 0, why: "\"He endorses it and he asks who executes it.\"" },
+        { q: "In Listening 3, what has to be signed before the work restarts?", options: ["The invoice.", "The plan.", "The extension.", "The report."], answer: 0, why: "\"The invoice has to be signed before the work restarts.\"" },
+        { q: "In Listening 3, what is on page one of the report?", options: ["The bad week.", "The budget.", "The extension.", "The new plan."], answer: 0, why: "\"The report is transparent now, and the bad week is on page one.\"" },
+    ],
     D204: [
         { q: "In Listening 1, why is the second quote not cheaper?", options: ["Because it covers more work.", "Because it is a longer document.", "Because the first quote was wrong.", "Because the bank refused it."], answer: 0, why: "\"Then the second is not cheaper, it is only larger.\"" },
         { q: "In Listening 1, what is on page nine?", options: ["The exclusion about the shed.", "The declaration.", "The price of the survey.", "The broker's signature."], answer: 0, why: "\"The exclusion is on page nine, and page nine is where the money is.\"" },
@@ -1992,6 +2007,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D208: { a: 'سامي', b: 'نور' },
     D209: { a: 'راندا', b: 'تامر' },
     D210: { a: 'سلمى', b: 'طارق' },
+    D213: { a: 'رانيا', b: 'فادي' },
+    D214: { a: 'رانيا', b: 'فادي' },
+    D215: { a: 'رانيا', b: 'فادي' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

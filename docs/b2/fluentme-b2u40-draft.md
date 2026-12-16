@@ -74,12 +74,12 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
    - ar: ننفّذ التغيير الأول يوم الاثنين ولا شيء غيره.
 29. **execute** (verb) | to carry the plan out to the end, which is the part a review cannot do | ينفّذ حتى النهاية | The plan is good; whether we can execute it is the question.
    - ar: الخطة جيدة، والسؤال هو هل نستطيع تنفيذها حتى النهاية.
-30. **cooperation** (noun) | what two teams have to give each other for the reset to hold | تعاون | The reset holds because of cooperation, not because of the document.
-   - ar: تصمد إعادة الضبط بسبب التعاون لا بسبب الوثيقة.
-31. **ensure** (verb) | to make certain by checking, not by saying it is certain | يضمن بالتحقق | Ensure the invoice is signed before the work restarts.
-   - ar: تحقّق من توقيع الفاتورة قبل أن يعود العمل.
-32. **straightforward** (adjective) | the honest answer that is harder to give than the complicated one | صريح ومباشر | The straightforward answer is that we promised too much.
-   - ar: الجواب الصريح المباشر أننا وعدنا بأكثر مما نستطيع.
+30. **assure** (verb) | to tell somebody confidently that something is true, and be right | يطمئن | We can assure the client of the June date now.
+   - ar: نستطيع أن نطمئن العميل إلى موعد يونيو الآن.
+31. **resist** (verb) | to refuse to accept a change that the plan needs | يقاوم | The team did not resist the smaller plan, only the shorter date.
+   - ar: لم يقاوم الفريق الخطة الأصغر، بل الموعد الأقصر.
+32. **straightforward** (adjective) | the honest answer that is harder to give than the complicated one | صريح ومباشر | The straightforward answer is that we took on too much.
+   - ar: الجواب الصريح المباشر أننا أخذنا على عاتقنا أكثر مما نستطيع.
 33. **endorse** (verb) | to put your name to the new plan in front of the people who will do it | يزكّي | The director endorses the new plan in the same meeting.
    - ar: يزكّي المدير الخطة الجديدة في الاجتماع نفسه.
 
@@ -112,7 +112,7 @@ _Tuesday morning, a meeting room with one whiteboard, and a project that has sto
 8. Fady: The plan had a blank line marked later, and this is later. | كان في الخطة سطر فارغ مكتوب عليه لاحقًا، وهذا هو لاحقًا.
 9. Rania: The brief was unclear about who signs the invoice. | كان الموجز غير واضح في من يوقّع الفاتورة.
 10. Fady: The brief was unclear, and the promise was vague. | كان الموجز غير واضح، وكان الوعد غامضًا.
-11. Rania: I had been holding in my opinion since the first week. | كنت أكتم رأيي منذ الأسبوع الأول.
+11. Rania: I had been holding my opinion in since the first week. | كنت أكتم رأيي منذ الأسبوع الأول.
 12. Fady: Then do not hold it in now. | إذن لا تكتمه الآن.
 13. Rania: We take away three decisions and one unanswered question. | نستخلص ثلاثة قرارات وسؤالًا واحدًا بلا جواب.
 14. Fady: The first decision is to quantify the delay in days. | القرار الأول أن نحدد التأخير كميًا بالأيام.
@@ -140,7 +140,7 @@ _Wednesday, the same room, a shorter plan on the whiteboard and two people who h
 12. Rania: An adaptable team changes the plan on Tuesday and says so on Wednesday. | الفريق القابل للتكيّف يغيّر الخطة الثلاثاء ويقول ذلك الأربعاء.
 13. Fady: The cautious estimate is the one that survived June. | التقدير الحذر هو الذي نجا في يونيو.
 14. Rania: He is stubborn about the date and flexible about everything else. | هو عنيد في الموعد ومرن في كل شيء آخر.
-15. Fady: Stubborn about the date is what we need now. | العناد في الموعد هو ما نحتاجه الآن.
+15. Fady: Nobody will resist a plan they wrote themselves. | لن يقاوم أحد خطة كتبها بنفسه.
 16. Rania: The other team was cooperative once the scope was written down. | كان الفريق الآخر متعاونًا بعد أن كُتب النطاق.
 17. Fady: Despite the standstill, they gave us two people. | على الرغم من التوقف التام، أعطونا شخصين.
 18. Rania: In spite of the ambiguity, they built the right thing. | على الرغم من الالتباس، بنوا الشيء الصحيح.
@@ -155,11 +155,11 @@ _Friday afternoon, the debrief, and a director who has read the whole file._
 2. Fady: He endorses it and he asks who executes it. | يزكّيها ويسأل من ينفّذها.
 3. Rania: We implement the first change on Monday and nothing else. | ننفّذ التغيير الأول يوم الاثنين ولا شيء غيره.
 4. Fady: The plan is good; whether we can execute it is the question. | الخطة جيدة، والسؤال هل نستطيع تنفيذها.
-5. Rania: The reset holds because of cooperation, not because of the document. | تصمد إعادة الضبط بسبب التعاون لا بسبب الوثيقة.
-6. Fady: Cooperation is what the two teams give each other. | التعاون هو ما يمنحه الفريقان أحدهما للآخر.
-7. Rania: Ensure the invoice is signed before the work restarts. | تحقّق من توقيع الفاتورة قبل أن يعود العمل.
-8. Fady: I will ensure it myself on Monday morning. | سأتحقق منها بنفسي صباح الاثنين.
-9. Rania: The straightforward answer is that we promised too much. | الجواب الصريح المباشر أننا وعدنا بأكثر مما نستطيع.
+5. Rania: The reset holds because we can assure them of the date, not because of the document. | تصمد إعادة الضبط لأننا نستطيع أن نطمئنهم إلى الموعد لا بسبب الوثيقة.
+6. Fady: Assuring them is not the same as finishing. | وطمأنتهم ليست مثل الإنجاز.
+7. Rania: The invoice has to be signed before the work restarts. | يجب أن تُوقّع الفاتورة قبل أن يعود العمل.
+8. Fady: I will check it myself on Monday morning. | سأتحقق منها بنفسي صباح الاثنين.
+9. Rania: The straightforward answer is that we took on too much. | الجواب الصريح المباشر أننا أخذنا على عاتقنا أكثر مما نستطيع.
 10. Fady: That is the honest answer and it belongs in the file. | هذا هو الجواب الصادق ومكانه في الملف.
 11. Rania: If we do not answer honestly, the second review will be worse. | إن لم نجب بصدق، ستكون المراجعة الثانية أسوأ.
 12. Fady: The report is transparent now, and the bad week is on page one. | التقرير شفّاف الآن، والأسبوع السيئ في الصفحة الأولى.
@@ -189,8 +189,8 @@ Answer key is for review, not shown during the exam. The listening items refer t
    A. adjustment · B. obstacle · C. endorsement · D. uncertainty
 5. The team is ___, and there is nobody left to blame.
    A. vague · B. lean · C. unclear · D. concerned
-6. ___ the invoice is signed before the work restarts.
-   A. Quantify · B. Trim · C. Ensure · D. Endorse
+6. The director ___ the new plan in the same meeting.
+   A. endorses · B. trims · C. quantifies · D. stands
 
 **Grammar (2)**
 
@@ -208,15 +208,15 @@ Answer key is for review, not shown during the exam. The listening items refer t
 **Pattern (2)**
 
 9. Which sentence uses hold in correctly?
-   A. He held the bad news in until the review was over.
-   B. He held in the bad news until the review was over.
-   C. He held in the bad news to the review was over.
-   D. He held the bad news in it.
+   A. He held in the bad news until the review was over.
+   B. He held the bad news in until the review was over.
+   C. He held the bad news in it.
+   D. He held the bad news in to the review was over.
 10. Which sentence is correct?
-   A. She had been holding in her opinion since the first week.
-   B. She had been holding her opinion in since the first week.
-   C. She was holding in her opinion since the first week.
-   D. She had holding in her opinion since the first week.
+   A. She had been holding her opinion in since the first week.
+   B. She had been holding in her opinion since the first week.
+   C. She was holding her opinion in since the first week.
+   D. She had holding her opinion in since the first week.
 
 **Listening (3)**
 

@@ -47890,6 +47890,512 @@ var B2U39_UNIT = {
 		}
 	]
 };
+// src/data/b2u40.ts
+var B2U40 = [
+	{
+		"id": "B2U40-1",
+		"unit": "B2U40",
+		"en": "obstacle",
+		"pos": "اسم",
+		"sense": "the thing in the way that the review was called to name",
+		"ex_en": "The obstacle is not the money, and everybody in the room knows it",
+		"ex_ar": "العقبة ليست المال، وكل من في الغرفة يعرف ذلك.",
+		"section": "B2U40S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-2",
+		"unit": "B2U40",
+		"en": "scope",
+		"pos": "اسم",
+		"sense": "how much the project promised to do, before anybody cut it",
+		"ex_en": "The scope was three cities in March and it is one city in June",
+		"ex_ar": "كان النطاق ثلاث مدن في مارس وصار مدينة واحدة في يونيو.",
+		"section": "B2U40S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-3",
+		"unit": "B2U40",
+		"en": "standstill",
+		"pos": "اسم",
+		"sense": "the state the work reached the week the money stopped",
+		"ex_en": "The project came to a standstill in the week the second payment did not arrive",
+		"ex_ar": "توقف المشروع تمامًا في الأسبوع الذي لم تصل فيه الدفعة الثانية.",
+		"section": "B2U40S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-4",
+		"unit": "B2U40",
+		"en": "uncertainty",
+		"pos": "اسم",
+		"sense": "what nobody wrote down in the plan and everybody felt",
+		"ex_en": "The uncertainty was in the plan as a blank line marked later",
+		"ex_ar": "كان عدم اليقين في الخطة سطرًا فارغًا مكتوبًا عليه لاحقًا.",
+		"section": "B2U40S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-5",
+		"unit": "B2U40",
+		"en": "unclear",
+		"pos": "صفة",
+		"sense": "the brief that could be read two ways, and was",
+		"ex_en": "The brief was unclear about who signs the invoice",
+		"ex_ar": "كان الموجز غير واضح في من يوقّع الفاتورة.",
+		"section": "B2U40S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-6",
+		"unit": "B2U40",
+		"en": "vague",
+		"pos": "صفة",
+		"sense": "the promise that sounded like a commitment and was not one",
+		"ex_en": "The promise was vague enough to survive the review",
+		"ex_ar": "كان الوعد غامضًا بما يكفي لينجو من المراجعة.",
+		"section": "B2U40S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-7",
+		"unit": "B2U40",
+		"en": "take away",
+		"pos": "فعل مركب",
+		"sense": "what you leave a meeting with, wanted or not",
+		"ex_en": "We take away three decisions and one unanswered question",
+		"ex_ar": "نستخلص ثلاثة قرارات وسؤالًا واحدًا بلا جواب.",
+		"section": "B2U40S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-8",
+		"unit": "B2U40",
+		"en": "ambiguous",
+		"pos": "صفة",
+		"sense": "a requirement two teams can both satisfy and neither can deliver",
+		"ex_en": "The requirement is ambiguous, so both teams built something",
+		"ex_ar": "المتطلب ملتبس، فبنى الفريقان شيئًا.",
+		"section": "B2U40S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-9",
+		"unit": "B2U40",
+		"en": "honestly",
+		"pos": "ظرف",
+		"sense": "how a review has to be run if the numbers are to mean anything",
+		"ex_en": "If we do not answer honestly, the second review will be worse than this one",
+		"ex_ar": "إن لم نجب بصدق، ستكون المراجعة الثانية أسوأ من هذه.",
+		"section": "B2U40S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-10",
+		"unit": "B2U40",
+		"en": "transparent",
+		"pos": "صفة",
+		"sense": "the reporting that shows the bad week in the same table as the good one",
+		"ex_en": "The report is transparent now, and the bad week is on page one",
+		"ex_ar": "التقرير شفّاف الآن، والأسبوع السيئ في الصفحة الأولى.",
+		"section": "B2U40S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-11",
+		"unit": "B2U40",
+		"en": "measurement",
+		"pos": "اسم",
+		"sense": "what turns an opinion about progress into a fact about progress",
+		"ex_en": "The measurement was a percentage nobody could reproduce",
+		"ex_ar": "كان القياس نسبة مئوية لم يستطع أحد إعادة حسابها.",
+		"section": "B2U40S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-12",
+		"unit": "B2U40",
+		"en": "quantify",
+		"pos": "فعل",
+		"sense": "to put a number on the delay before the meeting, not after it",
+		"ex_en": "Can you quantify the delay in days rather than in feelings?",
+		"ex_ar": "هل يمكنك تحديد التأخير كميًا بالأيام لا بالمشاعر؟",
+		"section": "B2U40S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-13",
+		"unit": "B2U40",
+		"en": "concerned",
+		"pos": "صفة",
+		"sense": "the tone of the person who has read the numbers and is not angry yet",
+		"ex_en": "She is concerned about the third week, not about the whole quarter",
+		"ex_ar": "هي قلقة بشأن الأسبوع الثالث لا الربع كله.",
+		"section": "B2U40S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-14",
+		"unit": "B2U40",
+		"en": "give up",
+		"pos": "فعل مركب",
+		"sense": "to stop trying to save something that cannot be saved",
+		"ex_en": "We give up the second launch and keep the first",
+		"ex_ar": "نتخلى عن الإطلاق الثاني ونحفظ الأول.",
+		"section": "B2U40S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-15",
+		"unit": "B2U40",
+		"en": "trim",
+		"pos": "فعل",
+		"sense": "to cut the parts of a plan nobody will miss, first",
+		"ex_en": "We trim the reports before we trim the people",
+		"ex_ar": "نقلّم التقارير قبل أن نقلّم عدد الناس.",
+		"section": "B2U40S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-16",
+		"unit": "B2U40",
+		"en": "shrink",
+		"pos": "فعل",
+		"sense": "to make the promise smaller so that it can still be kept",
+		"ex_en": "Shrink the promise this week and keep the date",
+		"ex_ar": "صغّر الوعد هذا الأسبوع واحفظ الموعد.",
+		"section": "B2U40S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-17",
+		"unit": "B2U40",
+		"en": "adjustment",
+		"pos": "اسم",
+		"sense": "the small change that saves the deadline without a new plan",
+		"ex_en": "One adjustment to the order of the work saves three weeks",
+		"ex_ar": "تعديل واحد في ترتيب العمل يوفّر ثلاثة أسابيع.",
+		"section": "B2U40S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-18",
+		"unit": "B2U40",
+		"en": "extension",
+		"pos": "اسم",
+		"sense": "the extra weeks asked for once, with a reason and a new date",
+		"ex_en": "We ask for an extension once, with a reason and a date",
+		"ex_ar": "نطلب تمديدًا مرة واحدة، مع سبب وتاريخ.",
+		"section": "B2U40S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-19",
+		"unit": "B2U40",
+		"en": "sustain",
+		"pos": "فعل",
+		"sense": "to keep the pace up for the rest of the year, not the rest of the month",
+		"ex_en": "Nobody can sustain this pace past October",
+		"ex_ar": "لا أحد يستطيع الاستمرار بهذه الوتيرة بعد أكتوبر.",
+		"section": "B2U40S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-20",
+		"unit": "B2U40",
+		"en": "realistic",
+		"pos": "صفة",
+		"sense": "the plan that a person who has done the work would recognise",
+		"ex_en": "The new plan is realistic because the person doing the work wrote it",
+		"ex_ar": "الخطة الجديدة واقعية لأن من يقوم بالعمل هو من كتبها.",
+		"section": "B2U40S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-21",
+		"unit": "B2U40",
+		"en": "turn around",
+		"pos": "فعل مركب",
+		"sense": "to change a failing project into one that can finish",
+		"ex_en": "The team can turn around the schedule but not the budget",
+		"ex_ar": "يستطيع الفريق أن يقلب وضع الجدول لا الميزانية.",
+		"section": "B2U40S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-22",
+		"unit": "B2U40",
+		"en": "efficient",
+		"pos": "صفة",
+		"sense": "doing the same work with fewer people and fewer meetings",
+		"ex_en": "The second week was efficient because the meetings stopped",
+		"ex_ar": "كان الأسبوع الثاني فعّالًا لأن الاجتماعات توقفت.",
+		"section": "B2U40S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-23",
+		"unit": "B2U40",
+		"en": "lean",
+		"pos": "صفة",
+		"sense": "a team with nothing on it that is not the work",
+		"ex_en": "The team is lean, and there is nobody left to blame",
+		"ex_ar": "الفريق بلا زوائد، ولم يبق أحد ليلام.",
+		"section": "B2U40S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-24",
+		"unit": "B2U40",
+		"en": "adaptable",
+		"pos": "صفة",
+		"sense": "able to change the plan without calling it a failure",
+		"ex_en": "An adaptable team changes the plan on Tuesday and says so on Wednesday",
+		"ex_ar": "الفريق القابل للتكيّف يغيّر الخطة الثلاثاء ويقول ذلك الأربعاء.",
+		"section": "B2U40S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-25",
+		"unit": "B2U40",
+		"en": "cautious",
+		"pos": "صفة",
+		"sense": "the estimate that assumes the worst week, not the best",
+		"ex_en": "The cautious estimate is the one that survived June",
+		"ex_ar": "التقدير الحذر هو الذي نجا في يونيو.",
+		"section": "B2U40S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-26",
+		"unit": "B2U40",
+		"en": "stubborn",
+		"pos": "صفة",
+		"sense": "refusing to change a decision after the reason for it has gone",
+		"ex_en": "He is stubborn about the date and flexible about everything else",
+		"ex_ar": "هو عنيد في الموعد ومرن في كل شيء آخر.",
+		"section": "B2U40S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-27",
+		"unit": "B2U40",
+		"en": "cooperative",
+		"pos": "صفة",
+		"sense": "the team that answers the awkward question in the meeting, not after it",
+		"ex_en": "The other team was cooperative once the scope was written down",
+		"ex_ar": "كان الفريق الآخر متعاونًا بعد أن كُتب النطاق.",
+		"section": "B2U40S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-28",
+		"unit": "B2U40",
+		"en": "implement",
+		"pos": "فعل",
+		"sense": "to put the new plan into the work on Monday, not into a document",
+		"ex_en": "We implement the first change on Monday and nothing else",
+		"ex_ar": "ننفّذ التغيير الأول يوم الاثنين ولا شيء غيره.",
+		"section": "B2U40S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-29",
+		"unit": "B2U40",
+		"en": "execute",
+		"pos": "فعل",
+		"sense": "to carry the plan out to the end, which is the part a review cannot do",
+		"ex_en": "The plan is good; whether we can execute it is the question",
+		"ex_ar": "الخطة جيدة، والسؤال هو هل نستطيع تنفيذها حتى النهاية.",
+		"section": "B2U40S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-30",
+		"unit": "B2U40",
+		"en": "assure",
+		"pos": "فعل",
+		"sense": "to tell somebody confidently that something is true, and be right",
+		"ex_en": "We can assure the client of the June date now",
+		"ex_ar": "نستطيع أن نطمئن العميل إلى موعد يونيو الآن.",
+		"section": "B2U40S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-31",
+		"unit": "B2U40",
+		"en": "resist",
+		"pos": "فعل",
+		"sense": "to refuse to accept a change that the plan needs",
+		"ex_en": "The team did not resist the smaller plan, only the shorter date",
+		"ex_ar": "لم يقاوم الفريق الخطة الأصغر، بل الموعد الأقصر.",
+		"section": "B2U40S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-32",
+		"unit": "B2U40",
+		"en": "straightforward",
+		"pos": "صفة",
+		"sense": "the honest answer that is harder to give than the complicated one",
+		"ex_en": "The straightforward answer is that we took on too much",
+		"ex_ar": "الجواب الصريح المباشر أننا أخذنا على عاتقنا أكثر مما نستطيع.",
+		"section": "B2U40S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U40-33",
+		"unit": "B2U40",
+		"en": "endorse",
+		"pos": "فعل",
+		"sense": "to put your name to the new plan in front of the people who will do it",
+		"ex_en": "The director endorses the new plan in the same meeting",
+		"ex_ar": "يزكّي المدير الخطة الجديدة في الاجتماع نفسه.",
+		"section": "B2U40S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U40_PATTERNS = [{
+	"id": "B2U40-P1",
+	"unit": "B2U40",
+	"frame": "hold in",
+	"title_ar": "يكتم ويكبت (المشاعر)",
+	"en": "He held the bad news in until the review was over.",
+	"ar": "كتم الخبر السيئ حتى انتهت المراجعة.",
+	"when_ar": "hold in تعني كتم المشاعر أو الخبر وعدم إظهاره، والمفعول يأتي بين hold و in: held the bad news in. ولا نضيف it بعد in، ولا نضع جملة كاملة بعدها بل until + جملة أو عبارة زمنية. وهي تختلف عن hold on بمعنى ينتظر أو يتمسك.",
+	"examples": [
+		{
+			"en": "He held the bad news in until the review was over.",
+			"ok": true
+		},
+		{
+			"en": "She had been holding her opinion in since the first week.",
+			"ok": true
+		},
+		{
+			"en": "Do not hold it in; say it in the meeting.",
+			"ok": true
+		},
+		{
+			"en": "He held in the bad news to the review was over.",
+			"ok": false,
+			"why_ar": "hold in لا تأخذ جملة بعدها؛ نقول until the review was over"
+		},
+		{
+			"en": "He held the bad news in it.",
+			"ok": false,
+			"why_ar": "المفعول يأتي بين hold و in، ولا نضيف it"
+		}
+	]
+}];
+var B2U40_UNIT = {
+	"id": "B2U40",
+	"level": "B2",
+	"title_ar": "إنقاذ مشروع متعثّر",
+	"title_en": "Propose a project turnaround",
+	"goal_ar": "تقترح إنقاذ مشروع متعثّر: تسمّي العقبة بصدق، وتحدّد التأخير كميًا، وتصغّر الوعد، وتخرج من الجلسة بقرارات لا بلوم.",
+	"vocab_ids": [
+		"B2U40-1",
+		"B2U40-2",
+		"B2U40-3",
+		"B2U40-4",
+		"B2U40-5",
+		"B2U40-6",
+		"B2U40-7",
+		"B2U40-8",
+		"B2U40-9",
+		"B2U40-10",
+		"B2U40-11",
+		"B2U40-12",
+		"B2U40-13",
+		"B2U40-14",
+		"B2U40-15",
+		"B2U40-16",
+		"B2U40-17",
+		"B2U40-18",
+		"B2U40-19",
+		"B2U40-20",
+		"B2U40-21",
+		"B2U40-22",
+		"B2U40-23",
+		"B2U40-24",
+		"B2U40-25",
+		"B2U40-26",
+		"B2U40-27",
+		"B2U40-28",
+		"B2U40-29",
+		"B2U40-30",
+		"B2U40-31",
+		"B2U40-32",
+		"B2U40-33"
+	],
+	"sections": [
+		{
+			"id": "B2U40S1",
+			"title_ar": "المراجعة",
+			"vocab_ids": [
+				"B2U40-1",
+				"B2U40-2",
+				"B2U40-3",
+				"B2U40-4",
+				"B2U40-5",
+				"B2U40-6",
+				"B2U40-7"
+			]
+		},
+		{
+			"id": "B2U40S2",
+			"title_ar": "التشخيص",
+			"vocab_ids": [
+				"B2U40-8",
+				"B2U40-9",
+				"B2U40-10",
+				"B2U40-11",
+				"B2U40-12",
+				"B2U40-13",
+				"B2U40-14"
+			]
+		},
+		{
+			"id": "B2U40S3",
+			"title_ar": "إعادة التخطيط",
+			"vocab_ids": [
+				"B2U40-15",
+				"B2U40-16",
+				"B2U40-17",
+				"B2U40-18",
+				"B2U40-19",
+				"B2U40-20",
+				"B2U40-21"
+			]
+		},
+		{
+			"id": "B2U40S4",
+			"title_ar": "الفريق",
+			"vocab_ids": [
+				"B2U40-22",
+				"B2U40-23",
+				"B2U40-24",
+				"B2U40-25",
+				"B2U40-26",
+				"B2U40-27"
+			]
+		},
+		{
+			"id": "B2U40S5",
+			"title_ar": "الجلسة الختامية",
+			"vocab_ids": [
+				"B2U40-28",
+				"B2U40-29",
+				"B2U40-30",
+				"B2U40-31",
+				"B2U40-32",
+				"B2U40-33"
+			]
+		}
+	]
+};
 // src/data/b2u38grammar.ts
 var B2U38_GRAMMAR = [{
 	"id": "B2G38",
@@ -48001,6 +48507,63 @@ var B2U39_GRAMMAR = [{
 		],
 		"answer": 1,
 		"why": "for two pages before the event is the duration the past perfect continuous carries."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u40grammar.ts
+var B2U40_GRAMMAR = [{
+	"id": "B2G40",
+	"unit": "B2U40",
+	"level": "B2",
+	"order": 137,
+	"guide_before_practice": true,
+	"title_ar": "despite و in spite of",
+	"title_en": "Despite / in spite of + noun or -ing for concession",
+	"rule_ar": "despite و in spite of تعنيان على الرغم من، وتأخذان اسمًا أو -ing لا جملة كاملة: despite the delay / in spite of losing two weeks. وdespite بلا of، وin spite of بـ of. وإذا أردنا جملة نستخدم although أو even though. ولا نقول despite of.",
+	"forms": [
+		{
+			"label": "اسم بعدها",
+			"example": "Despite the delay, the team kept the date."
+		},
+		{
+			"label": "-ing بعدها",
+			"example": "In spite of losing two weeks, they finished the review."
+		},
+		{
+			"label": "اسم بعد despite",
+			"example": "Despite the standstill, they gave us two people."
+		}
+	],
+	"examples": [
+		"Despite the delay, the team kept the date.",
+		"In spite of losing two weeks, they finished the review.",
+		"Despite the standstill, they gave us two people."
+	],
+	"example": "Despite the delay, the team kept the date. / In spite of losing two weeks, they finished the review. / Despite the standstill, they gave us two people.",
+	"common_mistake_ar": "الخطأ|\nDespite the delay was serious, the team kept the date.\nالصواب|\nDespite the serious delay, the team kept the date.\n",
+	"words_used": [],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence is correct about the budget?",
+		"options": [
+			"Despite the budget, the schedule changed.",
+			"Despite of the budget, the schedule changed.",
+			"Despite the budget was small, the schedule changed.",
+			"Despite the budget is small, the schedule changed."
+		],
+		"answer": 0,
+		"why": "despite takes a noun and never of."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence is correct about the two weeks?",
+		"options": [
+			"In spite of they lost two weeks, they finished.",
+			"In spite of losing two weeks, they finished.",
+			"In spite losing two weeks, they finished.",
+			"In spite of lose two weeks, they finished."
+		],
+		"answer": 1,
+		"why": "in spite of takes -ing, not a clause."
 	}],
 	"quiz_ids": []
 }];
@@ -48694,6 +49257,351 @@ var B2U39_DIALOGUES = [
 		]
 	}
 ];
+// src/data/b2u40dialogues.ts
+var B2U40_DIALOGUES = [
+	{
+		"id": "D213",
+		"title_ar": "المراجعة",
+		"title_en": "The review",
+		"scene_ar": "ثلاثاء صباحًا، غرفة اجتماعات ولوح أبيض، ومشروع توقف.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Let us start with the obstacle and not with the person.",
+				"ar": "لنبدأ بالعقبة لا بالشخص."
+			},
+			{
+				"who": "B",
+				"en": "The obstacle is the second payment and it is not coming.",
+				"ar": "العقبة هي الدفعة الثانية وهي لن تصل."
+			},
+			{
+				"who": "A",
+				"en": "Then say what the scope was and what it is now.",
+				"ar": "إذن قل ما كان النطاق وما صار إليه."
+			},
+			{
+				"who": "B",
+				"en": "The scope was three cities in March and it is one city in June.",
+				"ar": "كان النطاق ثلاث مدن في مارس وصار مدينة واحدة في يونيو."
+			},
+			{
+				"who": "A",
+				"en": "And the standstill began when?",
+				"ar": "ومتى بدأ التوقف التام؟"
+			},
+			{
+				"who": "B",
+				"en": "The project came to a standstill in the week the payment did not arrive.",
+				"ar": "توقف المشروع تمامًا في الأسبوع الذي لم تصل فيه الدفعة."
+			},
+			{
+				"who": "A",
+				"en": "There was uncertainty in the plan and nobody wrote it down.",
+				"ar": "كان في الخطة عدم يقين ولم يكتبه أحد."
+			},
+			{
+				"who": "B",
+				"en": "The plan had a blank line marked later, and this is later.",
+				"ar": "كان في الخطة سطر فارغ مكتوب عليه لاحقًا، وهذا هو لاحقًا."
+			},
+			{
+				"who": "A",
+				"en": "The brief was unclear about who signs the invoice.",
+				"ar": "كان الموجز غير واضح في من يوقّع الفاتورة."
+			},
+			{
+				"who": "B",
+				"en": "The brief was unclear, and the promise was vague.",
+				"ar": "كان الموجز غير واضح، وكان الوعد غامضًا."
+			},
+			{
+				"who": "A",
+				"en": "I had been holding my opinion in since the first week.",
+				"ar": "كنت أكتم رأيي منذ الأسبوع الأول."
+			},
+			{
+				"who": "B",
+				"en": "Then do not hold it in now.",
+				"ar": "إذن لا تكتمه الآن."
+			},
+			{
+				"who": "A",
+				"en": "We take away three decisions and one unanswered question.",
+				"ar": "نستخلص ثلاثة قرارات وسؤالًا واحدًا بلا جواب."
+			},
+			{
+				"who": "B",
+				"en": "The first decision is to quantify the delay in days.",
+				"ar": "القرار الأول أن نحدد التأخير كميًا بالأيام."
+			},
+			{
+				"who": "A",
+				"en": "Can you quantify it by Friday?",
+				"ar": "هل يمكنك تحديده كميًا بحلول الجمعة؟"
+			},
+			{
+				"who": "B",
+				"en": "I can quantify it today, because the days are already counted.",
+				"ar": "أستطيع تحديده اليوم، لأن الأيام محسوبة بالفعل."
+			},
+			{
+				"who": "A",
+				"en": "Despite the delay, we keep the date in June.",
+				"ar": "على الرغم من التأخير، نحفظ موعد يونيو."
+			},
+			{
+				"who": "B",
+				"en": "In spite of losing two weeks, we keep it, yes.",
+				"ar": "على الرغم من خسارة أسبوعين، نحفظه، نعم."
+			},
+			{
+				"who": "A",
+				"en": "And nobody is concerned about the quarter, only about the third week.",
+				"ar": "ولا أحد قلق على الربع، فقط على الأسبوع الثالث."
+			},
+			{
+				"who": "B",
+				"en": "Then the review is over and the reset starts tomorrow.",
+				"ar": "إذن انتهت المراجعة وإعادة الضبط تبدأ غدًا."
+			}
+		]
+	},
+	{
+		"id": "D214",
+		"title_ar": "إعادة الضبط",
+		"title_en": "The reset",
+		"scene_ar": "الأربعاء، الغرفة نفسها، وخطة أقصر على اللوح.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "First we trim the reports before we trim the people.",
+				"ar": "أولًا نقلّم التقارير قبل أن نقلّم عدد الناس."
+			},
+			{
+				"who": "A",
+				"en": "Agreed, and then we shrink the promise to one city.",
+				"ar": "موافق، ثم نصغّر الوعد إلى مدينة واحدة."
+			},
+			{
+				"who": "B",
+				"en": "One adjustment to the order of the work saves three weeks.",
+				"ar": "تعديل واحد في ترتيب العمل يوفّر ثلاثة أسابيع."
+			},
+			{
+				"who": "A",
+				"en": "That adjustment is the whole reset.",
+				"ar": "ذلك التعديل هو إعادة الضبط كلها."
+			},
+			{
+				"who": "B",
+				"en": "We ask for an extension once, with a reason and a date.",
+				"ar": "نطلب تمديدًا مرة واحدة، مع سبب وتاريخ."
+			},
+			{
+				"who": "A",
+				"en": "An extension with a date is a plan; without one it is a hope.",
+				"ar": "التمديد بتاريخ خطة، وبلا تاريخ أمل."
+			},
+			{
+				"who": "B",
+				"en": "Nobody can sustain this pace past October.",
+				"ar": "لا أحد يستطيع الاستمرار بهذه الوتيرة بعد أكتوبر."
+			},
+			{
+				"who": "A",
+				"en": "Then the plan has to be realistic before October.",
+				"ar": "إذن على الخطة أن تكون واقعية قبل أكتوبر."
+			},
+			{
+				"who": "B",
+				"en": "The new plan is realistic because the person doing the work wrote it.",
+				"ar": "الخطة الجديدة واقعية لأن من يقوم بالعمل هو من كتبها."
+			},
+			{
+				"who": "A",
+				"en": "The team is lean, and there is nobody left to blame.",
+				"ar": "الفريق بلا زوائد، ولم يبق أحد ليلام."
+			},
+			{
+				"who": "B",
+				"en": "That is why the second week was efficient.",
+				"ar": "لهذا كان الأسبوع الثاني فعّالًا."
+			},
+			{
+				"who": "A",
+				"en": "An adaptable team changes the plan on Tuesday and says so on Wednesday.",
+				"ar": "الفريق القابل للتكيّف يغيّر الخطة الثلاثاء ويقول ذلك الأربعاء."
+			},
+			{
+				"who": "B",
+				"en": "The cautious estimate is the one that survived June.",
+				"ar": "التقدير الحذر هو الذي نجا في يونيو."
+			},
+			{
+				"who": "A",
+				"en": "He is stubborn about the date and flexible about everything else.",
+				"ar": "هو عنيد في الموعد ومرن في كل شيء آخر."
+			},
+			{
+				"who": "B",
+				"en": "Nobody will resist a plan they wrote themselves.",
+				"ar": "لن يقاوم أحد خطة كتبها بنفسه."
+			},
+			{
+				"who": "A",
+				"en": "The other team was cooperative once the scope was written down.",
+				"ar": "كان الفريق الآخر متعاونًا بعد أن كُتب النطاق."
+			},
+			{
+				"who": "B",
+				"en": "Despite the standstill, they gave us two people.",
+				"ar": "على الرغم من التوقف التام، أعطونا شخصين."
+			},
+			{
+				"who": "A",
+				"en": "In spite of the ambiguity, they built the right thing.",
+				"ar": "على الرغم من الالتباس، بنوا الشيء الصحيح."
+			},
+			{
+				"who": "B",
+				"en": "The requirement is ambiguous, so both teams built something.",
+				"ar": "المتطلب ملتبس، فبنى الفريقان شيئًا."
+			},
+			{
+				"who": "A",
+				"en": "Then we turn around the schedule and leave the budget alone.",
+				"ar": "إذن نقلب وضع الجدول ونترك الميزانية."
+			},
+			{
+				"who": "B",
+				"en": "We give up the second launch and keep the first.",
+				"ar": "نتخلى عن الإطلاق الثاني ونحفظ الأول."
+			}
+		]
+	},
+	{
+		"id": "D215",
+		"title_ar": "الجلسة الختامية",
+		"title_en": "The debrief",
+		"scene_ar": "الجمعة بعد الظهر، جلسة ختامية، ومدير قرأ الملف كله.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The director endorses the new plan in the same meeting.",
+				"ar": "يزكّي المدير الخطة الجديدة في الاجتماع نفسه."
+			},
+			{
+				"who": "B",
+				"en": "He endorses it and he asks who executes it.",
+				"ar": "يزكّيها ويسأل من ينفّذها."
+			},
+			{
+				"who": "A",
+				"en": "We implement the first change on Monday and nothing else.",
+				"ar": "ننفّذ التغيير الأول يوم الاثنين ولا شيء غيره."
+			},
+			{
+				"who": "B",
+				"en": "The plan is good; whether we can execute it is the question.",
+				"ar": "الخطة جيدة، والسؤال هل نستطيع تنفيذها."
+			},
+			{
+				"who": "A",
+				"en": "The reset holds because we can assure them of the date, not because of the document.",
+				"ar": "تصمد إعادة الضبط لأننا نستطيع أن نطمئنهم إلى الموعد لا بسبب الوثيقة."
+			},
+			{
+				"who": "B",
+				"en": "Assuring them is not the same as finishing.",
+				"ar": "وطمأنتهم ليست مثل الإنجاز."
+			},
+			{
+				"who": "A",
+				"en": "The invoice has to be signed before the work restarts.",
+				"ar": "يجب أن تُوقّع الفاتورة قبل أن يعود العمل."
+			},
+			{
+				"who": "B",
+				"en": "I will check it myself on Monday morning.",
+				"ar": "سأتحقق منها بنفسي صباح الاثنين."
+			},
+			{
+				"who": "A",
+				"en": "The straightforward answer is that we took on too much.",
+				"ar": "الجواب الصريح المباشر أننا أخذنا على عاتقنا أكثر مما نستطيع."
+			},
+			{
+				"who": "B",
+				"en": "That is the honest answer and it belongs in the file.",
+				"ar": "هذا هو الجواب الصادق ومكانه في الملف."
+			},
+			{
+				"who": "A",
+				"en": "If we do not answer honestly, the second review will be worse.",
+				"ar": "إن لم نجب بصدق، ستكون المراجعة الثانية أسوأ."
+			},
+			{
+				"who": "B",
+				"en": "The report is transparent now, and the bad week is on page one.",
+				"ar": "التقرير شفّاف الآن، والأسبوع السيئ في الصفحة الأولى."
+			},
+			{
+				"who": "A",
+				"en": "The measurement was a percentage nobody could reproduce.",
+				"ar": "كان القياس نسبة مئوية لم يستطع أحد إعادة حسابها."
+			},
+			{
+				"who": "B",
+				"en": "So we measure days now, not percentages.",
+				"ar": "إذن نقيس الأيام الآن لا النسب."
+			},
+			{
+				"who": "A",
+				"en": "She is concerned about the third week, not the whole quarter.",
+				"ar": "هي قلقة على الأسبوع الثالث لا الربع كله."
+			},
+			{
+				"who": "B",
+				"en": "Being concerned about one week is a good sign.",
+				"ar": "القلق على أسبوع واحد علامة جيدة."
+			},
+			{
+				"who": "A",
+				"en": "Despite the delay, the team kept the date.",
+				"ar": "على الرغم من التأخير، حافظ الفريق على الموعد."
+			},
+			{
+				"who": "B",
+				"en": "In spite of losing two weeks, they finished the review.",
+				"ar": "على الرغم من خسارة أسبوعين، أنهوا المراجعة."
+			},
+			{
+				"who": "A",
+				"en": "We had been holding the bad news in until today.",
+				"ar": "كنا نكتم الخبر السيئ حتى اليوم."
+			},
+			{
+				"who": "B",
+				"en": "He held in the bad news until the review was over.",
+				"ar": "كتم الخبر السيئ حتى انتهت المراجعة."
+			},
+			{
+				"who": "A",
+				"en": "Next time say it in the week it happens.",
+				"ar": "في المرة القادمة قله في الأسبوع الذي يحدث فيه."
+			},
+			{
+				"who": "B",
+				"en": "Then the next review will be a short one.",
+				"ar": "إذن ستكون المراجعة القادمة قصيرة."
+			}
+		]
+	}
+];
 // src/data/lang/ar/b2u38.ts
 var B2U38_AR = {
 	"B2U38-1": "خيار",
@@ -48765,6 +49673,42 @@ var B2U39_AR = {
 	"B2U39-31": "شعبية",
 	"B2U39-32": "تحفة",
 	"B2U39-33": "يتكشّف ويتداعى"
+};
+// src/data/lang/ar/b2u40.ts
+var B2U40_AR = {
+	"B2U40-1": "عقبة",
+	"B2U40-2": "نطاق العمل",
+	"B2U40-3": "توقّف تام",
+	"B2U40-4": "عدم يقين",
+	"B2U40-5": "غير واضح",
+	"B2U40-6": "غامض",
+	"B2U40-7": "يستخلص",
+	"B2U40-8": "ملتبس",
+	"B2U40-9": "بصدق",
+	"B2U40-10": "شفّاف",
+	"B2U40-11": "قياس",
+	"B2U40-12": "يحدّد كميًا",
+	"B2U40-13": "قلق",
+	"B2U40-14": "يتخلى عن",
+	"B2U40-15": "يقلّم",
+	"B2U40-16": "يصغّر",
+	"B2U40-17": "تعديل",
+	"B2U40-18": "تمديد",
+	"B2U40-19": "يستمر في",
+	"B2U40-20": "واقعي",
+	"B2U40-21": "يقلب الوضع",
+	"B2U40-22": "فعّال",
+	"B2U40-23": "بلا زوائد",
+	"B2U40-24": "قابل للتكيّف",
+	"B2U40-25": "حذر",
+	"B2U40-26": "عنيد",
+	"B2U40-27": "متعاون",
+	"B2U40-28": "ينفّذ",
+	"B2U40-29": "ينفّذ حتى النهاية",
+	"B2U40-30": "يطمئن",
+	"B2U40-31": "يقاوم",
+	"B2U40-32": "صريح ومباشر",
+	"B2U40-33": "يزكّي"
 };
 // src/data/topics.ts
 var TOPIC_WORDS = [
@@ -76497,7 +77441,8 @@ var UNITS = [
 	B2U36,
 	B2U37,
 	B2U38,
-	B2U39
+	B2U39,
+	B2U40
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -76552,7 +77497,8 @@ var AR_FILES = {
 	B2U36: B2U36_AR,
 	B2U37: B2U37_AR,
 	B2U38: B2U38_AR,
-	B2U39: B2U39_AR
+	B2U39: B2U39_AR,
+	B2U40: B2U40_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -76618,7 +77564,8 @@ var D = {
 		B2U36_UNIT,
 		B2U37_UNIT,
 		B2U38_UNIT,
-		B2U39_UNIT
+		B2U39_UNIT,
+		B2U40_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -76677,7 +77624,8 @@ var D = {
 		...B2U36_GRAMMAR,
 		...B2U37_GRAMMAR,
 		...B2U38_GRAMMAR,
-		...B2U39_GRAMMAR
+		...B2U39_GRAMMAR,
+		...B2U40_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -76736,7 +77684,8 @@ var D = {
 		...B2U36_DIALOGUES,
 		...B2U37_DIALOGUES,
 		...B2U38_DIALOGUES,
-		...B2U39_DIALOGUES
+		...B2U39_DIALOGUES,
+		...B2U40_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -76795,7 +77744,8 @@ var D = {
 		...B2U36_PATTERNS,
 		...B2U37_PATTERNS,
 		...B2U38_PATTERNS,
-		...B2U39_PATTERNS
+		...B2U39_PATTERNS,
+		...B2U40_PATTERNS
 	]
 };
 // src/ar.ts
@@ -83139,6 +84089,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"The last line is the first line with one word changed.\""
 		}
 	],
+	D213: [
+		{
+			q: "In Listening 1, what is the obstacle the review names?",
+			options: [
+				"The second payment that is not coming.",
+				"The third week of the quarter.",
+				"The invoice nobody signed.",
+				"The second launch."
+			],
+			answer: 0,
+			why: "\"The obstacle is the second payment and it is not coming.\""
+		},
+		{
+			q: "In Listening 1, what was the scope in March?",
+			options: [
+				"Three cities.",
+				"One city.",
+				"Two cities.",
+				"It was never written down."
+			],
+			answer: 0,
+			why: "\"The scope was three cities in March and it is one city in June.\""
+		},
+		{
+			q: "In Listening 1, when did the project come to a standstill?",
+			options: [
+				"The week the payment did not arrive.",
+				"In June.",
+				"At the first review.",
+				"When the brief was written."
+			],
+			answer: 0,
+			why: "\"The project came to a standstill in the week the payment did not arrive.\""
+		}
+	],
+	D214: [
+		{
+			q: "In Listening 2, what does the team do before trimming the people?",
+			options: [
+				"Trim the reports.",
+				"Ask for an extension.",
+				"Give up the launch.",
+				"Change the date."
+			],
+			answer: 0,
+			why: "\"First we trim the reports before we trim the people.\""
+		},
+		{
+			q: "In Listening 2, what does the team give up?",
+			options: [
+				"The second launch.",
+				"The first launch.",
+				"The extension.",
+				"The June date."
+			],
+			answer: 0,
+			why: "\"We give up the second launch and keep the first.\""
+		},
+		{
+			q: "In Listening 2, what does one adjustment save?",
+			options: [
+				"Three weeks.",
+				"Two days.",
+				"The budget.",
+				"The extension."
+			],
+			answer: 0,
+			why: "\"One adjustment to the order of the work saves three weeks.\""
+		}
+	],
+	D215: [
+		{
+			q: "In Listening 3, what does the director ask after endorsing the plan?",
+			options: [
+				"Who executes it.",
+				"Who wrote it.",
+				"Who pays for it.",
+				"Who reviews it again."
+			],
+			answer: 0,
+			why: "\"He endorses it and he asks who executes it.\""
+		},
+		{
+			q: "In Listening 3, what has to be signed before the work restarts?",
+			options: [
+				"The invoice.",
+				"The plan.",
+				"The extension.",
+				"The report."
+			],
+			answer: 0,
+			why: "\"The invoice has to be signed before the work restarts.\""
+		},
+		{
+			q: "In Listening 3, what is on page one of the report?",
+			options: [
+				"The bad week.",
+				"The budget.",
+				"The extension.",
+				"The new plan."
+			],
+			answer: 0,
+			why: "\"The report is transparent now, and the bad week is on page one.\""
+		}
+	],
 	D204: [
 		{
 			q: "In Listening 1, why is the second quote not cheaper?",
@@ -85125,6 +86180,18 @@ var LISTEN_ROLES = {
 		a: "سلمى",
 		b: "طارق"
 	},
+	D213: {
+		a: "رانيا",
+		b: "فادي"
+	},
+	D214: {
+		a: "رانيا",
+		b: "فادي"
+	},
+	D215: {
+		a: "رانيا",
+		b: "فادي"
+	},
 	D211: {
 		a: "سلمى",
 		b: "طارق"
@@ -85377,6 +86444,9 @@ var DLG_AUDIO = {
 	D206: "/assets/D206-DTD7eZ5f.mp3",
 	D207: "/assets/D207-C_KVPZD7.mp3",
 	D210: "/assets/D210-B1uFxIOh.mp3",
+	D213: "/assets/D213-rg_yICoq.mp3",
+	D214: "/assets/D214-qMUopMJs.mp3",
+	D215: "/assets/D215-DnFmygeK.mp3",
 	D211: "/assets/D211-z3xIWuku.mp3",
 	D212: "/assets/D212-DCgX4xx8.mp3",
 	D208: "/assets/D208-S2ApzAeQ.mp3",
@@ -92488,6 +93558,181 @@ var B2U39_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u40exam.ts
+var B2U40_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is not the money, and everybody in the room knows it.",
+		"options": [
+			"obstacle",
+			"extension",
+			"endorsement",
+			"scope"
+		],
+		"answer": 0,
+		"why": "The obstacle is not the money, and everybody in the room knows it."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ was three cities in March and it is one city in June.",
+		"options": [
+			"standstill",
+			"scope",
+			"measurement",
+			"cooperation"
+		],
+		"answer": 1,
+		"why": "The scope was three cities in March and it is one city in June."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The requirement is ___, so both teams built something.",
+		"options": [
+			"ambiguous",
+			"lean",
+			"cautious",
+			"stubborn"
+		],
+		"answer": 0,
+		"why": "The requirement is ambiguous, so both teams built something."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "One ___ to the order of the work saves three weeks.",
+		"options": [
+			"adjustment",
+			"obstacle",
+			"endorsement",
+			"uncertainty"
+		],
+		"answer": 0,
+		"why": "One adjustment to the order of the work saves three weeks."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The team is ___, and there is nobody left to blame.",
+		"options": [
+			"vague",
+			"lean",
+			"unclear",
+			"concerned"
+		],
+		"answer": 1,
+		"why": "The team is lean, and there is nobody left to blame."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The director ___ the new plan in the same meeting.",
+		"options": [
+			"endorses",
+			"trims",
+			"quantifies",
+			"stands"
+		],
+		"answer": 2,
+		"why": "Ensure the invoice is signed before the work restarts."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses despite correctly?",
+		"options": [
+			"Despite the delay was serious, the team kept the date.",
+			"Despite of the delay, the team kept the date.",
+			"Despite the delay, the team kept the date.",
+			"Despite the team kept the date, the delay."
+		],
+		"answer": 2,
+		"why": "despite takes a noun, never a clause and never of."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses in spite of correctly?",
+		"options": [
+			"In spite of losing two weeks, they finished the review.",
+			"In spite of they lost two weeks, they finished the review.",
+			"In spite losing two weeks, they finished the review.",
+			"In spite of lose two weeks, they finished the review."
+		],
+		"answer": 0,
+		"why": "in spite of takes -ing, not a clause."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses hold in correctly?",
+		"options": [
+			"He held in the bad news until the review was over.",
+			"He held the bad news in until the review was over.",
+			"He held the bad news in it.",
+			"He held the bad news in to the review was over."
+		],
+		"answer": 1,
+		"why": "The object goes between hold and in: held the bad news in."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence is correct?",
+		"options": [
+			"She had been holding her opinion in since the first week.",
+			"She had been holding in her opinion since the first week.",
+			"She was holding her opinion in since the first week.",
+			"She had holding her opinion in since the first week."
+		],
+		"answer": 0,
+		"why": "hold in with the object in place, and since for the start."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "What is the obstacle the review names?",
+		"options": [
+			"The second payment that is not coming.",
+			"The third week of the quarter.",
+			"The invoice nobody signed.",
+			"The second launch."
+		],
+		"answer": 0,
+		"why": "\"The obstacle is the second payment and it is not coming.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "What does the team give up?",
+		"options": [
+			"The second launch.",
+			"The first launch.",
+			"The extension.",
+			"The June date."
+		],
+		"answer": 0,
+		"why": "\"We give up the second launch and keep the first.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "What does the director ask after endorsing the plan?",
+		"options": [
+			"Who executes it.",
+			"Who wrote it.",
+			"Who pays for it.",
+			"Who reviews it again."
+		],
+		"answer": 0,
+		"why": "\"He endorses it and he asks who executes it.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -92554,7 +93799,8 @@ var UNIT_DIALOGUE = {
 	B2U36: "D201",
 	B2U37: "D204",
 	B2U38: "D207",
-	B2U39: "D210"
+	B2U39: "D210",
+	B2U40: "D213"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -92898,6 +94144,11 @@ var UNIT_TEXTS = {
 		"D210",
 		"D211",
 		"D212"
+	],
+	B2U40: [
+		"D213",
+		"D214",
+		"D215"
 	]
 };
 // src/UnitExam.tsx
@@ -92955,6 +94206,7 @@ function buildItems(unitId) {
 	if (unitId === "B2U37") return B2U37_EXAM.map(resolveStored);
 	if (unitId === "B2U38") return B2U38_EXAM.map(resolveStored);
 	if (unitId === "B2U39") return B2U39_EXAM.map(resolveStored);
+	if (unitId === "B2U40") return B2U40_EXAM.map(resolveStored);
 	if (unitId === "B2U33") return B2U33_EXAM.map(resolveStored);
 	if (unitId === "B2U32") return B2U32_EXAM.map(resolveStored);
 	if (unitId === "B2U31") return B2U31_EXAM.map(resolveStored);
