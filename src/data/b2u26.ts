@@ -140,7 +140,7 @@ export const B2U26 = [
         "pos": "اسم",
         "sense": "walking a long way for pleasure",
         "ex_en": "Hiking is walking until the view is worth the walk",
-        "ex_ar": "المشي الجبلي أن تمشي حتى يصبح المنظر مستحقًا للمشية.",
+        "ex_ar": "المشي لمسافات طويلة أن تمشي حتى يصبح المنظر مستحقًا للمشية.",
         "section": "B2U26S2",
         "src": "open-profile-selection"
     },

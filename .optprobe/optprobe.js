@@ -33480,7 +33480,7 @@ var B2U23_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "I would be sitting in meetings instead of on the floor, and I would be less qualified for the job I am good at.",
-				"ar": "سأجلس في الاجتماعات بدلًا من الصالة، وأصير أقل جدارة بالعمل الذي أُتقنه."
+				"ar": "سأجلس في الاجتماعات بدلًا من أرض العمل، وأصير أقل جدارة بالعمل الذي أُتقنه."
 			},
 			{
 				"who": "B",
@@ -33490,7 +33490,7 @@ var B2U23_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "I am used to the floor. I am not used to the meetings.",
-				"ar": "أنا معتادة على الصالة. ولست معتادة على الاجتماعات."
+				"ar": "أنا معتادة على أرض العمل. ولست معتادة على الاجتماعات."
 			},
 			{
 				"who": "B",
@@ -33510,7 +33510,7 @@ var B2U23_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "I want it with the floor in it, and I want to work flexibly in the first month.",
-				"ar": "أريدها وفيها الصالة، وأريد أن أعمل بمرونة في الشهر الأول."
+				"ar": "أريدها وفيها أرض العمل، وأريد أن أعمل بمرونة في الشهر الأول."
 			},
 			{
 				"who": "B",
@@ -35700,7 +35700,7 @@ var B2U26 = [
 		"pos": "اسم",
 		"sense": "walking a long way for pleasure",
 		"ex_en": "Hiking is walking until the view is worth the walk",
-		"ex_ar": "المشي الجبلي أن تمشي حتى يصبح المنظر مستحقًا للمشية.",
+		"ex_ar": "المشي لمسافات طويلة أن تمشي حتى يصبح المنظر مستحقًا للمشية.",
 		"section": "B2U26S2",
 		"src": "open-profile-selection"
 	},
@@ -36279,7 +36279,7 @@ var B2U26_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Both. The orchestra rehearses here on Wednesdays, so the boards live in the cupboard.",
-				"ar": "كلاهما. الأوركسترا تتدرّب هنا الأربعاء، فالرقاع في الخزانة."
+				"ar": "كلاهما. الأوركسترا تتدرّب هنا الأربعاء، فألواح الشطرنج في الخزانة."
 			},
 			{
 				"who": "A",
@@ -36493,7 +36493,7 @@ var B2U26_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "I would rather say nothing and be asked twice.",
-				"ar": "أفضّل ألا أقول شيئًا وأن يُسأل مني مرتين."
+				"ar": "أفضّل ألا أقول شيئًا وأن أُسأل مرتين."
 			}
 		]
 	}
@@ -36512,7 +36512,7 @@ var B2U26_AR = {
 	"B2U26-10": "صناعة يدوية",
 	"B2U26-11": "التصوير",
 	"B2U26-12": "الشطرنج",
-	"B2U26-13": "المشي الجبلي",
+	"B2U26-13": "المشي لمسافات طويلة",
 	"B2U26-14": "حرفة يدوية",
 	"B2U26-15": "جمعية",
 	"B2U26-16": "لجنة",
@@ -90798,15 +90798,15 @@ var B2U22_EXAM = [
 	{
 		"kind": "listen",
 		"en": true,
-		"prompt": "In Listening 1, why does the worker refuse to sign?",
+		"prompt": "In Listening 1, what does the worker say the letter gives him after nine years?",
 		"options": [
-			"Signing would accept a February date in March.",
-			"The notice is only two weeks.",
-			"The manager will not give him a copy.",
-			"He has already signed another letter."
+			"Four weeks of notice.",
+			"Four months of pay.",
+			"Nine weeks of notice.",
+			"A written apology from the employer."
 		],
 		"answer": 0,
-		"why": "\"If I sign that, I have accepted February.\" then \"It is March.\"",
+		"why": "\"Nine years in this workplace and the notice is four weeks.\"",
 		"listenIndex": 1
 	},
 	{
@@ -91091,7 +91091,7 @@ var B2U24_EXAM = [
 			"Aisles"
 		],
 		"answer": 0,
-		"why": "Subtitles are for the language and captions are for the sound."
+		"why": "Subtitles translate the speech for another language; captions write out the sound itself, including what is not speech."
 	},
 	{
 		"kind": "word",
@@ -91407,7 +91407,7 @@ var B2U26_EXAM = [
 	{
 		"kind": "word",
 		"en": true,
-		"prompt": "The ___ meets on Tuesdays and argues about the kiln.",
+		"prompt": "The ___ argues about the kiln, and two of its members do the work.",
 		"options": [
 			"tournament",
 			"recreation",
@@ -91534,7 +91534,7 @@ var B2U26_EXAM = [
 			"A way to avoid the barbecue."
 		],
 		"answer": 2,
-		"why": "\"That is not a plan, that is walking with money.\"",
+		"why": "\"You would rather walk with money than sit at home.\"",
 		"listenIndex": 3
 	}
 ];

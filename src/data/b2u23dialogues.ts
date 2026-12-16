@@ -280,7 +280,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I would be sitting in meetings instead of on the floor, and I would be less qualified for the job I am good at.",
-                "ar": "سأجلس في الاجتماعات بدلًا من الصالة، وأصير أقل جدارة بالعمل الذي أُتقنه."
+                "ar": "سأجلس في الاجتماعات بدلًا من أرض العمل، وأصير أقل جدارة بالعمل الذي أُتقنه."
             },
             {
                 "who": "B",
@@ -290,7 +290,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I am used to the floor. I am not used to the meetings.",
-                "ar": "أنا معتادة على الصالة. ولست معتادة على الاجتماعات."
+                "ar": "أنا معتادة على أرض العمل. ولست معتادة على الاجتماعات."
             },
             {
                 "who": "B",
@@ -310,7 +310,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I want it with the floor in it, and I want to work flexibly in the first month.",
-                "ar": "أريدها وفيها الصالة، وأريد أن أعمل بمرونة في الشهر الأول."
+                "ar": "أريدها وفيها أرض العمل، وأريد أن أعمل بمرونة في الشهر الأول."
             },
             {
                 "who": "B",

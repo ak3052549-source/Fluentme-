@@ -77,7 +77,7 @@ export const B2U24_EXAM = [
             "Aisles"
         ],
         "answer": 0,
-        "why": "Subtitles are for the language and captions are for the sound."
+        "why": "Subtitles translate the speech for another language; captions write out the sound itself, including what is not speech."
     },
     {
         "kind": "word",

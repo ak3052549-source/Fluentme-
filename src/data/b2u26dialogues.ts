@@ -126,7 +126,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Both. The orchestra rehearses here on Wednesdays, so the boards live in the cupboard.",
-                "ar": "كلاهما. الأوركسترا تتدرّب هنا الأربعاء، فالرقاع في الخزانة."
+                "ar": "كلاهما. الأوركسترا تتدرّب هنا الأربعاء، فألواح الشطرنج في الخزانة."
             },
             {
                 "who": "A",
@@ -340,7 +340,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I would rather say nothing and be asked twice.",
-                "ar": "أفضّل ألا أقول شيئًا وأن يُسأل مني مرتين."
+                "ar": "أفضّل ألا أقول شيئًا وأن أُسأل مرتين."
             }
         ]
     }

@@ -134,15 +134,15 @@ export const B2U22_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does the worker refuse to sign?",
+        "prompt": "In Listening 1, what does the worker say the letter gives him after nine years?",
         "options": [
-            "Signing would accept a February date in March.",
-            "The notice is only two weeks.",
-            "The manager will not give him a copy.",
-            "He has already signed another letter."
+            "Four weeks of notice.",
+            "Four months of pay.",
+            "Nine weeks of notice.",
+            "A written apology from the employer."
         ],
         "answer": 0,
-        "why": "\"If I sign that, I have accepted February.\" then \"It is March.\"",
+        "why": "\"Nine years in this workplace and the notice is four weeks.\"",
         "listenIndex": 1
     },
     {

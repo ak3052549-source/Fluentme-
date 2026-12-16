@@ -43,7 +43,7 @@ export const B2U26_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ meets on Tuesdays and argues about the kiln.",
+        "prompt": "The ___ argues about the kiln, and two of its members do the work.",
         "options": [
             "tournament",
             "recreation",
@@ -170,7 +170,7 @@ export const B2U26_EXAM = [
             "A way to avoid the barbecue."
         ],
         "answer": 2,
-        "why": "\"That is not a plan, that is walking with money.\"",
+        "why": "\"You would rather walk with money than sit at home.\"",
         "listenIndex": 3
     }
 ];
