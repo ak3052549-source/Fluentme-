@@ -151,7 +151,7 @@ export const B2U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Eleven stairs at the side and no ramp, so a performer in a chair cannot get up there at all.",
-                "ar": "أحد عشر درجة جانبية، وبلا منحدر، والفنان الأصمّ لا يسمع الإشارة من هناك."
+                "ar": "أحد عشر درجة جانبية وبلا منحدر، فالفنان على كرسي لا يستطيع الصعود إطلاقًا."
             },
             {
                 "who": "B",
@@ -161,7 +161,7 @@ export const B2U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Two of the performers use a wheelchair, and one of them is disabled, which the programme does not mention.",
-                "ar": "اثنان من الفنانين يستخدمان كرسيًا، وأحدهما من ذوي الإعاقة بما لا يذكره البرنامج."
+                "ar": "اثنان من الفنانين يستخدمان كرسيًا متحركًا، وأحدهما من ذوي الإعاقة، وهو ما لا يذكره البرنامج."
             },
             {
                 "who": "B",
@@ -200,8 +200,8 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The sponsors can sit in row two, the subtitles can go on the screen at the side, and the captions can be switched on for the second half.",
-                "ar": "يمكن للرعاة الجلوس في الصف الثاني، والترجمة المكتوبة على الشاشة الجانبية، والتعليق النصي يمكن تشغيله في الشوط الثاني."
+                "en": "The sponsors can sit in row two, the subtitles can go on the screen at the side, and the captions can be switched on for the second half. A deaf visitor needs the announcement written, not spoken.",
+                "ar": "يمكن للرعاة الجلوس في الصف الثاني، والترجمة تُعرض على الشاشة الجانبية، والتعليقات تُشغَّل في الشوط الثاني. الزائر الأصمّ يحتاج الإعلان مكتوبًا لا منطوقًا."
             },
             {
                 "who": "B",
@@ -220,8 +220,8 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The echo impairs hearing for the back six rows, and the elderly in row one cannot read the small print.",
-                "ar": "الصدى يُضعف السمع في الصفوف الستة الأخيرة، وكبار السن في الصف الأول لا يستطيعون قراءة الخط الصغير."
+                "en": "The echo impairs hearing for the back six rows, and the elderly in row one cannot read the small print, because their eyesight is not what it was.",
+                "ar": "الصدى يُضعف السمع في الصفوف الستة الأخيرة، وكبار السن في الصف الأول لا يستطيعون قراءة الخط الصغير، فقوّة بصرهم ليست كما كانت."
             }
         ]
     },
@@ -315,7 +315,7 @@ export const B2U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The sign is no use to a blind visitor at all, and that leaves them helpless at the door.",
-                "ar": "اللافتة هي الشيء الوحيد الذي يمكن إخبار الزائر الكفيف به، وهي تتركه عاجزًا عند الباب."
+                "ar": "اللافتة لا تنفع الزائر الكفيف إطلاقًا، وذلك يتركه عاجزًا عند الباب."
             },
             {
                 "who": "B",

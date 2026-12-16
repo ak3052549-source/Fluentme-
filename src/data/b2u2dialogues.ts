@@ -37,12 +37,12 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Does the flat have any outside space?",
-                "ar": "هل تتضمّن الشقة أي مساحة خارجية؟"
+                "ar": "هل للشقة أي مساحة خارجية؟"
             },
             {
                 "who": "A",
-                "en": "A small balcony off the kitchen, and the surroundings are quiet in the evening.",
-                "ar": "شرفة صغيرة قرب المطبخ، ومحيط المكان هادئ في المساء."
+                "en": "The flat features a small balcony off the kitchen, and the surroundings are quiet in the evening.",
+                "ar": "تتضمّن الشقة شرفة صغيرة قرب المطبخ، والمنطقة المحيطة هادئة في المساء."
             },
             {
                 "who": "C",
@@ -51,8 +51,8 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "He says it is only on the surface.",
-                "ar": "رصدها الفاحص الشهر الماضي. يقول إنها في الطبقة السطحية فقط."
+                "en": "The inspector detected it last month. He says it is only on the surface.",
+                "ar": "رصدها الفاحص الشهر الماضي. يقول إنها على السطح فقط."
             },
             {
                 "who": "B",
@@ -62,7 +62,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is from an old leak in the flat above. It was repaired and the ceiling was repainted.",
-                "ar": "ذلك من تسرّب قديم في الشقة أعلاه. أُصلح، والسخّان مضمون لعامين."
+                "ar": "ذلك من تسرّب قديم في الشقة أعلاه. أُصلح، وأُعيد طلاء السقف."
             },
             {
                 "who": "C",
@@ -146,7 +146,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Where can I find the meters?",
-                "ar": "سأترك الكرسيين حاليًا. من أين أنفذ إلى العدّادات؟"
+                "ar": "أين أجد العدّادات؟"
             },
             {
                 "who": "A",

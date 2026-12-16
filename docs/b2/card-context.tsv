@@ -1,6 +1,6 @@
 # Snapshot of the coverage tool, not an authority. Regenerate with
 # python3 tests/card_context_test.py --write-baseline; the gate fails
-# when this file and the tool disagree. Written at 2026-12-16 15:38 from 8b7aa93b.
+# when this file and the tool disagree. Written at 2026-12-16 16:02 from 6b216327.
 unit	cards	unmet	unmet_cards
 a2u1	44	0	
 a2u2	44	0	
@@ -20,28 +20,28 @@ b1u7	36	0
 b1u8	37	0	
 b1u9	36	0	
 b2u1	35	0	
-b2u10	35	3	visual, analogy, illustrate
-b2u11	36	1	extend
-b2u12	36	3	rise, economy, debit
-b2u13	36	1	expand
-b2u14	36	2	slash, seller
+b2u10	35	0	
+b2u11	36	0	
+b2u12	36	0	
+b2u13	36	0	
+b2u14	36	0	
 b2u15	36	0	
 b2u16	35	0	
 b2u17	36	0	
-b2u18	36	2	await, appoint
+b2u18	36	0	
 b2u19	35	0	
-b2u2	36	2	feature, detect
+b2u2	36	0	
 b2u20	35	0	
-b2u21	35	4	interviewer, correspondent, refute, nervously
-b2u22	36	2	illegally, noticeable
-b2u23	35	1	patiently
-b2u24	35	2	deaf, eyesight
+b2u21	35	0	
+b2u22	36	0	
+b2u23	35	0	
+b2u24	35	0	
 b2u25	35	0	
-b2u26	35	1	pursue
+b2u26	35	0	
 b2u27	35	0	
-b2u28	35	1	ancient
-b2u29	35	2	injure, wound
-b2u3	35	1	mature
+b2u28	35	0	
+b2u29	35	0	
+b2u3	35	0	
 b2u30	35	0	
 b2u31	35	0	
 b2u32	33	0	
@@ -52,9 +52,9 @@ b2u36	32	0
 b2u37	33	0	
 b2u38	33	0	
 b2u39	33	0	
-b2u4	35	2	independently, legend
+b2u4	35	0	
 b2u40	33	0	
-b2u5	36	1	correspond
+b2u5	36	0	
 b2u6	35	0	
 b2u7	36	0	
 b2u8	35	0	

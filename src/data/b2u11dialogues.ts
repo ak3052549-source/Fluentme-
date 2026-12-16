@@ -186,7 +186,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is fair, and it is cheaper for us than going to court.",
-                "ar": "هذا منصف، وهو أرخص لنا من محكمة."
+                "ar": "هذا منصف، وهو أرخص لنا من اللجوء إلى محكمة."
             },
             {
                 "who": "A",
@@ -215,8 +215,8 @@ export const B2U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It will take a second meeting. He will bargain over the twenty.",
-                "ar": "سيحتاج اجتماعًا ثانيًا. سيساوم على العشرين."
+                "en": "It will take a second meeting. He will bargain over the twenty, and he will try to extend the payment date to sixty days.",
+                "ar": "سيستغرق الأمر اجتماعًا ثانيًا. سيفاصل على العشرين، وسيحاول أن يمدّد تاريخ الدفع إلى ستين يومًا."
             },
             {
                 "who": "A",
@@ -250,7 +250,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I will ask them to move the appendix into the body, on the second page.",
-                "ar": "سأطلب منهم أن يمدّدوا الملحق إلى الصفحة الثانية."
+                "ar": "سأطلب منهم نقل الملحق إلى المتن، في الصفحة الثانية."
             },
             {
                 "who": "C",

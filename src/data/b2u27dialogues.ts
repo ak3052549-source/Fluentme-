@@ -142,7 +142,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "and you adapt the staging to the corner you have.",
-                "ar": "انقل السلّم. الإشارة أهم من السلّم، وعليك أن تكيّف الحبكة مع الناصية التي عندك."
+                "ar": "وتكيّف الإخراج مع الناصية التي عندك."
             },
             {
                 "who": "B",
@@ -311,7 +311,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The mask is why the expression has to be in the voice, and the make-up is why the face still reads at ten metres.",
-                "ar": "الزي هو سبب وجوب أن يكون التعبير في الصوت، والمكياج هو سبب ألا يقوم الوجه به."
+                "ar": "القناع هو سبب وجوب أن يكون التعبير في الصوت، والمكياج هو سبب أن الوجه ما زال يُقرأ من عشرة أمتار."
             },
             {
                 "who": "A",

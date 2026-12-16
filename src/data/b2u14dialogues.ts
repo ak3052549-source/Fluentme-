@@ -238,13 +238,13 @@ export const B2U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "You gave me a big cut on the price, and the customers took two and asked for three.",
-                "ar": "أعطيتني تخفيضًا على السعر، والزبائن أخذوا اثنين وطلبوا ثلاثة."
+                "en": "You slashed the price, and the customers took two and asked for three.",
+                "ar": "خفّضت السعر تخفيضًا كبيرًا، والزبائن أخذوا اثنين وطلبوا ثلاثة."
             },
             {
                 "who": "B",
-                "en": "That is a good problem.",
-                "ar": "هذه مشكلة جيدة."
+                "en": "That is a good problem for a seller.",
+                "ar": "هذه مشكلة جيدة لأي بائع."
             },
             {
                 "who": "A",
@@ -334,12 +334,12 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You are a tough negotiator, and you know it.",
-                "ar": "أنتِ بائعة صعبة، وتعرفين ذلك."
+                "ar": "أنتِ مفاوضة صلبة، وتعرفين ذلك."
             },
             {
                 "who": "A",
                 "en": "I am a retailer with one till and no room. That is the whole of it.",
-                "ar": "أنا بائعة تجزئة بصندوق واحد وبلا مكان. هذا كل الأمر."
+                "ar": "أنا تاجر بطاولة واحدة ولا مكان عندي. هذا كل الأمر."
             }
         ]
     }

@@ -148,7 +148,7 @@ export const B2U10_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does Youssef say about the metaphor?",
+        "prompt": "In Listening 2, what does Youssef say about the analogy?",
         "options": [
             "Use it twice, not four times.",
             "Drop it completely.",
@@ -156,7 +156,7 @@ export const B2U10_EXAM = [
             "Replace it with a diagram."
         ],
         "answer": 0,
-        "why": "\"Then use the metaphor twice, not four times, and drop it before it wears out.\"",
+        "why": "\"Then use the analogy twice, not four times, and drop it before it wears out.\"",
         "listenIndex": 2
     },
     {

@@ -140,8 +140,8 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "The card shows a charge of six hundred this month that you have not paid.",
-                "ar": "البطاقة تُظهر خصمًا بستمئة هذا الشهر لم تسدّده."
+                "en": "The statement shows a debit of six hundred this month that you have not paid.",
+                "ar": "الكشف يُظهر خصمًا بستمئة هذا الشهر لم تسدّده."
             },
             {
                 "who": "B",
@@ -190,8 +190,8 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "You can, and the interest goes down when you do. The rate went up last year, so it matters more now.",
-                "ar": "يمكنك، والفوائد تنخفض حين تفعل، وارتفاع النسبة العام الماضي هو سبب أهمية ذلك."
+                "en": "You can, and the interest goes down when you do. The rise in the rate last year is why it matters more now.",
+                "ar": "يمكنك، والفوائد تنخفض حين تفعل. ارتفاع النسبة العام الماضي هو سبب أن الأمر صار أهم الآن."
             },
             {
                 "who": "B",
@@ -284,8 +284,8 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "One month. The more you see, the less you guess, and a household's spending is made of small numbers.",
-                "ar": "شهر واحد. كلما رأيتِ أكثر خمّنتِ أقل، واقتصاد الأسرة مصنوع من أرقام صغيرة."
+                "en": "One month. The more you see, the less you guess, and economy is made of small numbers, not large ones.",
+                "ar": "شهر واحد. كلما رأيتِ أكثر خمّنتِ أقل، والاقتصاد مصنوع من أرقام صغيرة، لا كبيرة."
             },
             {
                 "who": "A",
@@ -335,7 +335,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "A pot at home is a start, but it does not grow, and a pot is all the financial advice she has had.",
-                "ar": "الحصّالة في البيت بداية، لكنها لا تنمو، والنصيحة المالية التي أُعطيتها هي حصّالة."
+                "ar": "الحصّالة في البيت بداية، لكنها لا تنمو، والنصيحة المالية التي حصلت عليها هي حصّالة."
             },
             {
                 "who": "A",

@@ -16,7 +16,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That was the summer we took a photo on every birthday, against the same wall.",
-                "ar": "كان ذلك الصيف الذي صوّرنا فيه كل عيد ميلاد على الحائط نفسه."
+                "ar": "كان ذلك الصيف الذي التقطنا فيه صورة في كل عيد ميلاد أمام الحائط نفسه."
             },
             {
                 "who": "A",
@@ -45,8 +45,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "You still have the same frown. Look, there is the trophy from the school semi-final.",
-                "ar": "لا يزال عبوسك نفسه. انظري، هذه كأس نصف النهائي المدرسي."
+                "en": "You still have the same frown. Look, there is the trophy from the school semi-final, and the goalkeeper from that team became a legend in our town.",
+                "ar": "لا يزال عبوسك نفسه. انظر، هذه كأس نصف نهائي المدرسة، وحارس ذلك الفريق صار أسطورة في بلدتنا."
             },
             {
                 "who": "A",
@@ -71,7 +71,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "He believed in us more than anyone else did.",
-                "ar": "كان يؤمن بنا أكثر من المدرّب."
+                "ar": "كان يؤمن بنا أكثر من أي أحد آخر."
             },
             {
                 "who": "B",
@@ -96,7 +96,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "When I look back on those years, I get reflective and remember the noise, not the lessons.",
-                "ar": "حين أنظر إلى تلك السنوات أصبح متأملًا وأتذكر الضجيج، لا الدروس التي تعلمناها باستقلال."
+                "ar": "حين أنظر إلى تلك السنوات أصبح متأمّلًا وأتذكر الضجيج، لا الدروس."
             },
             {
                 "who": "A",
@@ -159,8 +159,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then you came back after the holiday and worked twice as hard. That was bravery of a quiet kind.",
-                "ar": "ثم عدتِ بعد العطلة وعملتِ ضعف ما كنت تعملين. كانت شجاعة من نوع هادئ."
+                "en": "Then you came back after the holiday and worked twice as hard. By the spring you worked independently, and asked only when you were stuck.",
+                "ar": "ثم عدت بعد العطلة وعملت ضعف ما كنت تعمل. وفي الربيع صرت تعمل باستقلال، ولا تسأل إلا حين تتعثر."
             },
             {
                 "who": "B",
@@ -249,7 +249,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is exactly what a famous liar would say. Everyone believed you.",
-                "ar": "هذا ما يقوله أسطورة تمامًا. صدّقك الجميع."
+                "ar": "هذا ما يقوله كاذب مشهور تمامًا. صدّقك الجميع."
             },
             {
                 "who": "A",

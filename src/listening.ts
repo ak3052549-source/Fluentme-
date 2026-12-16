@@ -18,7 +18,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does Youssef say the fourth slide should be?", options: ["The graph with three years on it.", "One number alone.", "The diagram of the process.", "The list of bullets."], answer: 1, why: "\"What the room remembers is one number, so the fourth is that number alone.\"" },
     ],
     D124: [
-        { q: "In Listening 2, what does Youssef say about the metaphor?", options: ["Use it twice, not four times.", "Drop it completely.", "Use it on every slide.", "Replace it with a diagram."], answer: 0, why: "\"Then use the metaphor twice, not four times, and drop it before it wears out.\"" },
+        { q: "In Listening 2, what does Youssef say about the analogy?", options: ["Use it twice, not four times.", "Drop it completely.", "Use it on every slide.", "Replace it with a diagram."], answer: 0, why: "\"Then use the analogy twice, not four times, and drop it before it wears out.\"" },
     ],
     D125: [
         { q: "In Listening 3, what did the questionnaires say convinced people?", options: ["The numbers.", "The story.", "The diagram.", "The signposts."], answer: 1, why: "\"The numbers informed; the story convinced.\"" },
@@ -1484,7 +1484,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D148: [
         { q: "In Listening 2, why does the guarantee still hold?", options: ["Nobody opened the machine.", "The machine is new.", "The engineer came himself.", "The part is still in the van."], answer: 0, why: "\"The guarantee holds because nobody opened it.\"" },
-        { q: "How long will the part take to arrive?", options: ["Four days.", "Two days.", "One week.", "Ten days."], answer: 0, why: "\"The part is not in the van. We fix a day, and then we wait four days for it.\"" },
+        { q: "How long will the part take to arrive?", options: ["Four days.", "Two days.", "One week.", "Ten days."], answer: 0, why: "\"The part is not in the van. We appoint a day for the visit, and then we await the part for four days.\"" },
         { q: "How does the engineer compare the two jobs?", options: ["The bulb takes two minutes and the part four days.", "Both take four days.", "The bulb takes four days and the part two minutes.", "Neither can be done this week."], answer: 0, why: "\"A bulb is a two-minute job and the part is a four-day one.\"" },
     ],
     D149: [

@@ -26,7 +26,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I am not looking for an apology. I want a set of expectations we all agree on.",
-                "ar": "لا أبحث عن اعتذار. أريد توقّعًا نقبله جميعًا."
+                "ar": "لا أبحث عن اعتذار. أريد مجموعة توقّعات نتفق عليها جميعًا."
             },
             {
                 "who": "B",
@@ -100,8 +100,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I try too hard to fit in, and that is my problem.",
-                "ar": "هذا هو الجزء الناضج. أحاول أن أندمج، وهذه مشكلتي."
+                "en": "That is the mature part. I try too hard to fit in, and that is my problem.",
+                "ar": "هذا هو الجزء الناضج. أحاول أن أندمج أكثر من اللازم، وهذه مشكلتي."
             },
             {
                 "who": "C",
@@ -140,7 +140,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It does, and I start at seven tomorrow. It is a distraction, and I can't sleep through it.",
-                "ar": "يصل، وأنا أبدأ في السابعة غدًا. إنه تشتيت لا أستطيع النوم بسببه."
+                "ar": "يصل، وأنا أبدأ في السابعة غدًا. إنه تشتيت، ولا أستطيع النوم بسببه."
             },
             {
                 "who": "B",
@@ -185,7 +185,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then the rule works both ways: whoever works late keeps it quiet the next morning.",
-                "ar": "إذن نتبادل القاعدة أيضًا: من يعمل متأخرًا يحافظ على الهدوء في الصباح التالي."
+                "ar": "إذن القاعدة تسري في الاتجاهين: من يعمل متأخرًا يحافظ على الهدوء في الصباح التالي."
             },
             {
                 "who": "A",
@@ -299,7 +299,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is the understanding I need.",
-                "ar": "التساهل ليس موافقة. هذا هو التوقّع الذي أحتاجه."
+                "ar": "هذا هو التفاهم الذي أحتاجه."
             },
             {
                 "who": "B",

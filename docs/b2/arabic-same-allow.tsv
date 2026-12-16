@@ -1,0 +1,16 @@
+# Dialogue lines whose English changed in words and whose Arabic is right as it stands.
+# unit	dialogue	line	english-hash	reason  - the hash covers one exact sentence, so a
+# line reworded again drops out of the allowlist and has to be read again.
+b2u11	D127	1	a9450af3	the English only turned the comma splice into a semicolon; the Arabic already says the same objection
+b2u12	D131	8	fc971229	"finances" for "finance"; the Arabic "كيف تُدار أموره المالية" carries the same sense
+b2u22	D161	7	d32b56d5	"refused" for "thrown out"; the Arabic يُرفض already says refused
+b2u24	D167	4	ff56869f	"her" for "them"; the Arabic إذن يساعدها أحد says her
+b2u30	D184	6	8b47e8ab	"a different question" for "belongs to a different question"; the Arabic says the same
+b2u3	D104	3	9c759605	"genuine" for "real"; Arabic حقيقيًا covers both
+b2u40	D215	20	64750fd8	English wording only; the Arabic كتم الخبر السيئ حتى انتهت المراجعة is unchanged in meaning
+b2u4	D105	16	d6c2c119	"think" for "ponder" as a noun; Arabic تأمّل is the same word for both
+b2u4	D105	17	d2203321	same line pair as D105.16; the Arabic already reads the corrected English
+b2u5	D110	9	cee2f6a3	the English dropped a stray definite article; Arabic has no article there
+b2u6	D113	17	497b6eab	"on the record" for "record"; the Arabic تريد تسجيله says the same
+b2u9	D121	11	bbad183e	the English added "say it plainly"; the Arabic أقولها بوضوح already says it
+b2u9	D122	14	8716493e	English reworded around the same two facts; the Arabic lists the same two

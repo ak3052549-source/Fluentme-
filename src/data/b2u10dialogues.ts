@@ -51,8 +51,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The narrative opening is the story of the client who stopped reading the leaflet.",
-                "ar": "الافتتاح السردي هو قصة العميل الذي توقّف عن قراءة المنشور."
+                "en": "The narrative opening is the story of the client who stopped reading the leaflet. I could use the metaphor of a door instead.",
+                "ar": "الافتتاح السردي هو قصة العميل الذي توقف عن قراءة المنشور. ويمكنني استخدام الاستعارة عن الباب بدلًا منها."
             },
             {
                 "who": "B",
@@ -76,8 +76,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Keep it. One picture says more than four lines of text.",
-                "ar": "أبقه. صورة واحدة توضّح أكثر من أربعة أسطر نص."
+                "en": "Keep it. A visual aid illustrates more than four lines of text.",
+                "ar": "أبقه. الوسيلة البصرية توضّح أكثر من أربعة أسطر نص."
             },
             {
                 "who": "A",
@@ -185,8 +185,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I used the metaphor of a road for the whole thing.",
-                "ar": "استخدمت استعارة الطريق للحديث كله."
+                "en": "I used the analogy of a road for the whole thing.",
+                "ar": "استخدمت المقارنة التوضيحية بالطريق للحديث كله."
             },
             {
                 "who": "B",
@@ -200,8 +200,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then use the metaphor twice, not four times, and drop it before it wears out.",
-                "ar": "استخدم التشبيه مرتين، لا أربعًا، واتركه قبل أن يبلى."
+                "en": "Then use the analogy twice, not four times, and drop it before it wears out.",
+                "ar": "استخدم المقارنة التوضيحية مرتين، لا أربعًا، واتركها قبل أن تبلى."
             },
             {
                 "who": "A",

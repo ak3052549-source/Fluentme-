@@ -21,8 +21,8 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Let me put a challenging question to you. When did you know?",
-                "ar": "أنا من يُجري المقابلة، فعليّ أن أطرح عليك سؤالًا صعبًا. متى عرفتم؟"
+                "en": "I am the interviewer, so let me put a challenging question to you. When did you know?",
+                "ar": "أنا من يُجري المقابلة، فاسمح لي أن أطرح عليك سؤالًا صعبًا. متى عرفتم؟"
             },
             {
                 "who": "B",
@@ -120,8 +120,8 @@ export const B2U21_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "I have the letter, and I have covered this file for nine years.",
-                "ar": "أنا المراسل المكلّف بهذا الملف، ومعي الخطاب."
+                "en": "I am the correspondent on this file, and I have covered it for nine years. I have the letter.",
+                "ar": "أنا المراسل المكلّف بهذا الملف، وقد تابعته تسع سنوات. ومعي الخطاب."
             },
             {
                 "who": "B",
@@ -274,8 +274,8 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "We do think the impression matters, and I am not comfortable saying it.",
-                "ar": "نرى أن الانطباع مهم، وأقول ذلك بتوتر لا بثقة."
+                "en": "We do think the impression matters, and I say it nervously, not confidently.",
+                "ar": "نرى أن الانطباع مهم، وأقولها بتوتّر لا بثقة."
             },
             {
                 "who": "A",
@@ -299,8 +299,8 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It contradicts the date you gave on Tuesday, and a reader can check one of them against the letter.",
-                "ar": "يناقض التاريخ الذي أعطيته الثلاثاء، ويستطيع القارئ أن يردّ أحدهما."
+                "en": "It contradicts the date you gave on Tuesday, and a reader can refute one of them with the letter.",
+                "ar": "يناقض التاريخ الذي أعطيته الثلاثاء، ويستطيع القارئ أن يدحض أحدهما بالخطاب."
             },
             {
                 "who": "B",
@@ -315,7 +315,7 @@ export const B2U21_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I hesitate to ask what would end it, but what would end it?",
-                "ar": "أتردّد في السؤال عما ينهيها، لكن ما الذي ينهيها؟"
+                "ar": "أتردّد في السؤال عمّا ينهي الأمر، لكن ما الذي ينهيه؟"
             },
             {
                 "who": "A",

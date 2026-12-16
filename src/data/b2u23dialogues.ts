@@ -12,7 +12,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "There is one name on Friday twice and one name on Monday not at all.",
-                "ar": "هناك اسم في الجمعة مرتين واسم في الاثنين غائب."
+                "ar": "هناك اسم في الجمعة مرتين واسم في الاثنين غائب تمامًا."
             },
             {
                 "who": "B",
@@ -175,8 +175,8 @@ export const B2U23_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The rota says Friday. I am telling you Monday, and I will say it again next week if you need me to.",
-                "ar": "الجدول يقول الجمعة. وأنا أقول لك الاثنين، وأقولها بصبر، لأنك ستسأل مرتين."
+                "en": "The rota says Friday. I am telling you Monday, and I am telling you patiently, because I will say it again next week if you need me to.",
+                "ar": "الجدول يقول الجمعة. وأنا أقول لك الاثنين، وأقولها بصبر، لأني سأكرّرها الأسبوع المقبل إن احتجت."
             },
             {
                 "who": "B",

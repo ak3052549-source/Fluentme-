@@ -180,7 +180,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The water is the same, but the rule is the rule, and the environment does not read the rule.",
-                "ar": "الماء نفسه واللائحة لائحة، أو لا هذا ولا ذاك، والبيئة لا تقرأ اللائحة."
+                "ar": "الماء نفسه، لكن اللائحة لائحة، والبيئة لا تقرأ اللائحة."
             },
             {
                 "who": "B",

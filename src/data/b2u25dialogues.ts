@@ -340,7 +340,7 @@ export const B2U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Now everybody is desperate and the boat is boarding, which at least means we leave on time.",
-                "ar": "الآن الجميع يائس والقارب يُقلع، وهذا الشيء نفسه في الموعد."
+                "ar": "الآن الجميع يائس والقارب يُقلع، وهذا على الأقل يعني أننا نغادر في الموعد."
             }
         ]
     }

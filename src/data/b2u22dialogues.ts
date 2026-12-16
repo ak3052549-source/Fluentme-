@@ -33,7 +33,7 @@ export const B2U22_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I have worked here nine years, and the letter gives me four.",
-                "ar": "عملي هنا تسع سنوات، والخطاب يعطيني أربعًا."
+                "ar": "عملت هنا تسع سنوات، والخطاب يعطيني أربعًا."
             },
             {
                 "who": "B",
@@ -166,8 +166,8 @@ export const B2U22_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Who represents the night shift now, and who wrote down the fall in the numbers?",
-                "ar": "من يمثّل الوردية الليلية الآن، ومن سجّل هذا النقص الملحوظ فيها؟"
+                "en": "Who represents the night shift now, and who wrote down the noticeable fall in the numbers?",
+                "ar": "من يمثّل الوردية الليلية الآن، ومن سجّل النقص الملحوظ في الأرقام؟"
             },
             {
                 "who": "B",
@@ -310,8 +310,8 @@ export const B2U22_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Dismissing the representative first was illegal.",
-                "ar": "فصل الممثّل أولًا نُفّذ بشكل غير قانوني."
+                "en": "They dismissed the representative first, and they did it illegally.",
+                "ar": "فصلوا الممثّل أولًا، وفعلوا ذلك بغير قانون."
             },
             {
                 "who": "B",

@@ -305,7 +305,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Two is not a failure; it is a Tuesday. Sweating is what the room is for, and nutrition is the other half of it.",
-                "ar": "اثنتان ليستا فشلًا، إنها ثلاثاء.، والتعرّق هو سبب الغرفة، والتغذية هي النصف الآخر."
+                "ar": "اثنتان ليستا فشلًا، إنها يوم ثلاثاء. التعرّق هو ما الغرفة له، والتغذية هي النصف الآخر."
             },
             {
                 "who": "B",

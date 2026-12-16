@@ -57,7 +57,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "B",
                 "en": "There is a scanner behind you. After that, send everything to the office by email.",
-                "ar": "هناك ماسح خلفك. راسل المكتب بالبريد الإلكتروني بعد ذلك."
+                "ar": "هناك ماسح خلفك. بعد ذلك، أرسل كل شيء إلى المكتب بالبريد الإلكتروني."
             },
             {
                 "who": "A",
@@ -221,7 +221,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Now please sign in; the line is waiting.",
-                "ar": "المكتب نفسه، في يوليو. الآن سجّل حضورك، فالصف ينتظر."
+                "ar": "الآن سجّل حضورك، فالصف ينتظر."
             }
         ]
     },
@@ -334,8 +334,8 @@ export const B2U5_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Careful is useful. Fill in the green form before you leave, and sign in at the desk each morning.",
-                "ar": "الحذر مفيد. املأ النموذج الأخضر قبل أن تغادر، وسجّل حضورك عند المكتب كل صباح."
+                "en": "Careful is useful. Fill in the green form before you leave, and check that the name on it corresponds to your passport.",
+                "ar": "الحرص مفيد. املأ النموذج الأخضر قبل أن تغادر، وتأكد أن الاسم فيه يطابق جواز سفرك."
             },
             {
                 "who": "C",
