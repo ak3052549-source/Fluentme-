@@ -1,8 +1,675 @@
 {
     "unit": "B2U1",
-    "word_clips": [],
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U1-1-natural.mp3",
+            "text": "clarify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈæɹᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-1-slow.mp3",
+            "text": "clarify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈæɹᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-2-natural.mp3",
+            "text": "misunderstand",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mɪsˌʌndɚstˈænd"
+        },
+        {
+            "file": "public/wordaudio/B2U1-2-slow.mp3",
+            "text": "misunderstand",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mɪsˌʌndɚstˈænd"
+        },
+        {
+            "file": "public/wordaudio/B2U1-3-natural.mp3",
+            "text": "overlook",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌoʊvɚlˈʊk"
+        },
+        {
+            "file": "public/wordaudio/B2U1-3-slow.mp3",
+            "text": "overlook",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌoʊvɚlˈʊk"
+        },
+        {
+            "file": "public/wordaudio/B2U1-4-natural.mp3",
+            "text": "interpret",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntˈɜːpɹɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-4-slow.mp3",
+            "text": "interpret",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntˈɜːpɹɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-5-natural.mp3",
+            "text": "identify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "aɪdˈɛntᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-5-slow.mp3",
+            "text": "identify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "aɪdˈɛntᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-6-natural.mp3",
+            "text": "relevant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛlᵻvənt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-6-slow.mp3",
+            "text": "relevant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛlᵻvənt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-7-natural.mp3",
+            "text": "query",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˈiəɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U1-7-slow.mp3",
+            "text": "query",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˈiəɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U1-8-natural.mp3",
+            "text": "specify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɛsᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-8-slow.mp3",
+            "text": "specify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɛsᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-9-natural.mp3",
+            "text": "genuine",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈɛnjuːɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U1-9-slow.mp3",
+            "text": "genuine",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈɛnjuːɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U1-10-natural.mp3",
+            "text": "suspicious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səspˈɪʃəs"
+        },
+        {
+            "file": "public/wordaudio/B2U1-10-slow.mp3",
+            "text": "suspicious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səspˈɪʃəs"
+        },
+        {
+            "file": "public/wordaudio/B2U1-11-natural.mp3",
+            "text": "consistent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈɪstənt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-11-slow.mp3",
+            "text": "consistent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈɪstənt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-12-natural.mp3",
+            "text": "contradiction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɑːntɹədˈɪkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U1-12-slow.mp3",
+            "text": "contradiction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɑːntɹədˈɪkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U1-13-natural.mp3",
+            "text": "infer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnfˈɜːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-13-slow.mp3",
+            "text": "infer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnfˈɜːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-14-natural.mp3",
+            "text": "trace",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈeɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U1-14-slow.mp3",
+            "text": "trace",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈeɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U1-15-natural.mp3",
+            "text": "investigate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnvˈɛstᵻɡˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-15-slow.mp3",
+            "text": "investigate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnvˈɛstᵻɡˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-16-natural.mp3",
+            "text": "assess",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈɛs"
+        },
+        {
+            "file": "public/wordaudio/B2U1-16-slow.mp3",
+            "text": "assess",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈɛs"
+        },
+        {
+            "file": "public/wordaudio/B2U1-17-natural.mp3",
+            "text": "estimate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛstᵻmət"
+        },
+        {
+            "file": "public/wordaudio/B2U1-17-slow.mp3",
+            "text": "estimate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛstᵻmət"
+        },
+        {
+            "file": "public/wordaudio/B2U1-18-natural.mp3",
+            "text": "underestimate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌʌndɚɹˈɛstᵻmˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-18-slow.mp3",
+            "text": "underestimate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌʌndɚɹˈɛstᵻmˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-19-natural.mp3",
+            "text": "priority",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹaɪˈɔːɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U1-19-slow.mp3",
+            "text": "priority",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹaɪˈɔːɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U1-20-natural.mp3",
+            "text": "setback",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛtbæk"
+        },
+        {
+            "file": "public/wordaudio/B2U1-20-slow.mp3",
+            "text": "setback",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛtbæk"
+        },
+        {
+            "file": "public/wordaudio/B2U1-21-natural.mp3",
+            "text": "potential",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pətˈɛnʃəl"
+        },
+        {
+            "file": "public/wordaudio/B2U1-21-slow.mp3",
+            "text": "potential",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pətˈɛnʃəl"
+        },
+        {
+            "file": "public/wordaudio/B2U1-22-natural.mp3",
+            "text": "implication",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪmplɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U1-22-slow.mp3",
+            "text": "implication",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪmplɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U1-23-natural.mp3",
+            "text": "justify",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈʌstᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-23-slow.mp3",
+            "text": "justify",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈʌstᵻfˌaɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-24-natural.mp3",
+            "text": "valid",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈælɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U1-24-slow.mp3",
+            "text": "valid",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈælɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U1-25-natural.mp3",
+            "text": "dismiss",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsmˈɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U1-25-slow.mp3",
+            "text": "dismiss",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsmˈɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U1-26-natural.mp3",
+            "text": "inspect",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnspˈɛkt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-26-slow.mp3",
+            "text": "inspect",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnspˈɛkt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-27-natural.mp3",
+            "text": "reminder",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻmˈaɪndɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-27-slow.mp3",
+            "text": "reminder",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻmˈaɪndɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-28-natural.mp3",
+            "text": "availability",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐvˌeɪləbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U1-28-slow.mp3",
+            "text": "availability",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐvˌeɪləbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U1-29-natural.mp3",
+            "text": "promptly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɑːmptli"
+        },
+        {
+            "file": "public/wordaudio/B2U1-29-slow.mp3",
+            "text": "promptly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɑːmptli"
+        },
+        {
+            "file": "public/wordaudio/B2U1-30-natural.mp3",
+            "text": "supplier",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səplˈaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-30-slow.mp3",
+            "text": "supplier",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səplˈaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U1-31-natural.mp3",
+            "text": "compensation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɑːmpənsˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U1-31-slow.mp3",
+            "text": "compensation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɑːmpənsˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U1-32-natural.mp3",
+            "text": "replacement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻplˈeɪsmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-32-slow.mp3",
+            "text": "replacement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻplˈeɪsmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-33-natural.mp3",
+            "text": "figure out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɪɡjɚɹ ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-33-slow.mp3",
+            "text": "figure out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɪɡjɚɹ ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-34-natural.mp3",
+            "text": "rule out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈuːl ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-34-slow.mp3",
+            "text": "rule out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈuːl ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U1-35-natural.mp3",
+            "text": "follow up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɑːloʊ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U1-35-slow.mp3",
+            "text": "follow up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɑːloʊ ˈʌp"
+        }
+    ],
     "gloss_clips": [],
-    "sentence_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U1S-1-sentence.mp3",
+            "text": "Could you clarify which room we should go to?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-2-sentence.mp3",
+            "text": "I misunderstood your message and waited downstairs.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-3-sentence.mp3",
+            "text": "I overlooked the note at the bottom of the form.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-4-sentence.mp3",
+            "text": "How should I interpret the note next to my name?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-5-sentence.mp3",
+            "text": "Can you identify which payment appears twice?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-6-sentence.mp3",
+            "text": "I sent the two pages that were relevant to my query.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-7-sentence.mp3",
+            "text": "I have a query about the charge on my bill.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-8-sentence.mp3",
+            "text": "Could you specify which entrance I should use?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-9-sentence.mp3",
+            "text": "How can I tell if this email from the shop is genuine?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-10-sentence.mp3",
+            "text": "That link looks suspicious, so I'll call the shop instead.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-11-sentence.mp3",
+            "text": "What you told me is consistent with the time on my receipt.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-12-sentence.mp3",
+            "text": "There's a contradiction between the two messages about where to meet.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-13-sentence.mp3",
+            "text": "What can I infer from the time on this receipt?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-14-sentence.mp3",
+            "text": "I traced the extra charge back to an order I'd forgotten about.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-15-sentence.mp3",
+            "text": "Could you investigate why my payment appears twice?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-16-sentence.mp3",
+            "text": "I need to assess the damage before I decide whether to repair the bike.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-17-sentence.mp3",
+            "text": "Is that an estimate, or is it the final price?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-18-sentence.mp3",
+            "text": "I underestimated how long the repair would take.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-19-sentence.mp3",
+            "text": "My priority is to get home before the last bus leaves.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-20-sentence.mp3",
+            "text": "Losing the room was a setback, but we found another place to meet.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-21-sentence.mp3",
+            "text": "I can see one potential problem with meeting on Friday.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-22-sentence.mp3",
+            "text": "One implication of moving the meeting is that I'll need to change my train.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-23-sentence.mp3",
+            "text": "Can you justify charging me twice for a single delivery?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-24-sentence.mp3",
+            "text": "Is my ticket still valid if I take the later train?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-25-sentence.mp3",
+            "text": "I wouldn't dismiss that idea before hearing how it would work.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-26-sentence.mp3",
+            "text": "Can I inspect the box before I accept the delivery?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-27-sentence.mp3",
+            "text": "I'll set a reminder to call the repair shop tomorrow.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-28-sentence.mp3",
+            "text": "Could you check the room's availability for Friday afternoon?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-29-sentence.mp3",
+            "text": "They replied promptly, so I had time to change my plans.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-30-sentence.mp3",
+            "text": "I'll ask our supplier whether they can send the parts tomorrow.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-31-sentence.mp3",
+            "text": "Can I ask for compensation for the damage to my bag?",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-32-sentence.mp3",
+            "text": "The charger stopped working, so I asked for a replacement.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-33-sentence.mp3",
+            "text": "I can't figure out why the two receipts show different amounts.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-34-sentence.mp3",
+            "text": "Once I saw the receipt, I could rule out a second payment.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U1S-35-sentence.mp3",
+            "text": "I'll follow up with the shop if I don't hear back by Thursday.",
+            "voice": "af_heart"
+        }
+    ],
     "dialogues": [],
     "engine": "kokoro",
     "voice": "af_heart",
