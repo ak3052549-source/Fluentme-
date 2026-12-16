@@ -107,7 +107,7 @@ export const B2U7 = [
         "pos": "فعل",
         "sense": "give someone the tools they need",
         "ex_en": "The council will equip the hall with two fridges before the winter",
-        "ex_ar": "جهّز المجلس القاعة بثلاجتين.",
+        "ex_ar": "سيجهّز المجلس القاعة بثلاجتين قبل الشتاء.",
         "section": "B2U7S2",
         "src": "open-profile-selection"
     },
