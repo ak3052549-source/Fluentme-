@@ -1,926 +1,926 @@
 {
  "B2U34-1-natural.mp3": {
-  "bytes": 13418,
-  "key": "d3be28c2ee6eb63dc5fd04c52de12af1",
-  "sha256": "6de26f69e1cd8e617c7ce74143d9d4ac97cad0539bd4d625b3016c4038f3b08f",
+  "bytes": 16762,
+  "key": "bcd4a28ba4bb2bf47779663777197b22",
+  "sha256": "cdac400680187338547df5228c8672ac804fa9dcb36acd9df193032b89965e71",
   "slot": "natural",
-  "text": "lost"
+  "text": "circumstance"
  },
  "B2U34-1-slow.mp3": {
-  "bytes": 17180,
-  "key": "2729920ef0ff064635e449ab00f8b85d",
-  "sha256": "157df74b2729699c02ec7299ef57d6de93ed91339c3c786402a425337f677bde",
+  "bytes": 22195,
+  "key": "c2287518445984fc9863153aa2759e45",
+  "sha256": "0cc92c81e4bbc698672f14a7d0f5d6a4f403fa06de85da534ea68bfd7ec39cb4",
   "slot": "slow",
-  "text": "lost"
+  "text": "circumstance"
  },
  "B2U34-1.carrier.wav": {
   "bytes": 0,
-  "key": "770f038f101eba5f1d2e543b005cf449",
+  "key": "433f81884b3e677d398235bb9997450c",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is lost"
+  "text": "the word is circumstance"
  },
  "B2U34-10-natural.mp3": {
-  "bytes": 14254,
-  "key": "88cc3f69f37315f22f963e3cfc93175b",
-  "sha256": "4117f64bf2cbc052ef86f1ee834081b52beec8ed092c41804e02b1a25172f85e",
+  "bytes": 15508,
+  "key": "d75c8f2ba04e870e6d348f145a5200f6",
+  "sha256": "c69bf0dcf8c3a6aa4462c8c0e919e671df0fd445500123ff516c9e854affd980",
   "slot": "natural",
-  "text": "found"
+  "text": "flawless"
  },
  "B2U34-10-slow.mp3": {
-  "bytes": 18016,
-  "key": "d4cc522a8f96873dee4947a372ca8650",
-  "sha256": "274a78ebb0c8ba9a68eedc224d327d6f8f9026376fe543ded1d1e621a0f64e33",
+  "bytes": 20106,
+  "key": "00ad39fbce5ab28a7aaca27d521e0816",
+  "sha256": "6be169c99dec16a7e41e991337c8f2252393a69af33225f3c076dcede85ef76a",
   "slot": "slow",
-  "text": "found"
+  "text": "flawless"
  },
  "B2U34-10.carrier.wav": {
   "bytes": 0,
-  "key": "b51c6e505d9feb9cd1305412d85d69ec",
+  "key": "94d57f16b927500c8dbd25133ff72527",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is found"
+  "text": "the word is flawless"
  },
  "B2U34-11-natural.mp3": {
-  "bytes": 14254,
-  "key": "af1818451e196c44d5290d471d003abe",
-  "sha256": "27e3b989eb26326687ae06577ad4cd02d9e4c054705f5be41daa2de4a9818c6f",
+  "bytes": 14672,
+  "key": "bce867ef300e1fdb40c8927674b1812c",
+  "sha256": "7d9c9de8af1824f8473617228de2bb8d0868fd0a67939ef06bb037a1679beb15",
   "slot": "natural",
-  "text": "belong"
+  "text": "fasten"
  },
  "B2U34-11-slow.mp3": {
   "bytes": 18852,
-  "key": "1381f266a24114038ce6f79aaf17b1a8",
-  "sha256": "8d3ae6a0945427ff2a62bc5b0774ad19d1e4a76c3ce567c2833a78ada3a43e56",
+  "key": "a98a957b881c880d8c82b9cbc718bb96",
+  "sha256": "f34e5136c5888b2e94a7e2d9d27bba48ff0caeb0dd19a548f42413880b115813",
   "slot": "slow",
-  "text": "belong"
+  "text": "fasten"
  },
  "B2U34-11.carrier.wav": {
   "bytes": 0,
-  "key": "bdbce4fb5ccc7f7adc1ac23e6e4b4898",
+  "key": "763fb28d6e353c464ac6e4e03d207832",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is belong"
+  "text": "the word is fasten"
  },
  "B2U34-12-natural.mp3": {
-  "bytes": 13000,
-  "key": "a40a7c2e4a5fed851655f5bd1803e3fe",
-  "sha256": "2c1f3a074cef96b62f21465699634fa85b7934bfd912c0e7af0303b80d9e517d",
+  "bytes": 15508,
+  "key": "45a0f26bbf0e201216e5cd424749d625",
+  "sha256": "81dbf8237a0faa906f3d67fe29edd751d899cf9534b42cbb05a24c7d464fdef7",
   "slot": "natural",
-  "text": "drop"
+  "text": "inscribe"
  },
  "B2U34-12-slow.mp3": {
-  "bytes": 16344,
-  "key": "76ad20681bc38004b286e15cc60bfb90",
-  "sha256": "b8cbbcf351b32def9dd84e3180366c449afedae99bed47b7f7b7c49cf26bcd49",
+  "bytes": 18434,
+  "key": "6612f436974b2d4ca4846544141312fb",
+  "sha256": "b0b64b85f677686b594a248d94afa25e1ed72cf4e4a692439bcc366ba7f023af",
   "slot": "slow",
-  "text": "drop"
+  "text": "inscribe"
  },
  "B2U34-12.carrier.wav": {
   "bytes": 0,
-  "key": "4bf0d26f6f03737e95ca5c4bd11505f8",
+  "key": "ee26852a5ef0ca28c9dd65a1ce3761dc",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is drop"
+  "text": "the word is inscribe"
  },
  "B2U34-13-natural.mp3": {
-  "bytes": 17598,
-  "key": "597635b8c674aceb484e9736763a42bf",
-  "sha256": "7dfd18e4f3818accf5bd1b65063f743e0d100b2bfb1439a9186976f247274d54",
+  "bytes": 19688,
+  "key": "f1c1a1693a7e83b4bd64d1b8924797d1",
+  "sha256": "2e922d5774aee2b4b2f2ee072812a8e147165ec0b404c3569f68d796717b00fe",
   "slot": "natural",
-  "text": "accidentally"
+  "text": "identification"
  },
  "B2U34-13-slow.mp3": {
-  "bytes": 23449,
-  "key": "ce5f9705e9135c15e7e066b0238245d7",
-  "sha256": "5a1581092636b78c3aa3112115d1cf3222b72713e93ed550a841567a850d336c",
+  "bytes": 26375,
+  "key": "08044520de790adbf4cc2b3e08864f57",
+  "sha256": "489ce0a5f98d77db1e06c3d3ef783be3bb7a2ea739c34a5c6ab569b65de6d661",
   "slot": "slow",
-  "text": "accidentally"
+  "text": "identification"
  },
  "B2U34-13.carrier.wav": {
   "bytes": 0,
-  "key": "e82ced133c2d64011a00c15526f6d8e9",
+  "key": "a1e69127836b11a3c1e9c3a51249e4bd",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is accidentally"
+  "text": "the word is identification"
  },
  "B2U34-14-natural.mp3": {
-  "bytes": 15926,
-  "key": "2f5d4ec3bbd9d0c828c951cb825d6ee4",
-  "sha256": "490407f92683612dd30b05189303565cc5f9885100769844549804543c29a4a9",
+  "bytes": 13836,
+  "key": "dad4893a2b4137115625868af80389dd",
+  "sha256": "fb713756b8178903bbbf54764a443ddc0c79e84e39a32033430924bf074e3b4e",
   "slot": "natural",
-  "text": "possession"
+  "text": "neglect"
  },
  "B2U34-14-slow.mp3": {
-  "bytes": 18852,
-  "key": "c82dc812bea5a680b35ec5bdca2b6c31",
-  "sha256": "12cb4bf26ba8614aad1672b10e17dd716b998fdc06dea18bff0bdf4234f5ce1e",
+  "bytes": 16344,
+  "key": "09d8c6ebcd0605ad860356126e7ad1f5",
+  "sha256": "c7302d473fbcae4a21b3b51b0e5fe2d38c6ecde57cd9bb617c805eaa68a69983",
   "slot": "slow",
-  "text": "possession"
+  "text": "neglect"
  },
  "B2U34-14.carrier.wav": {
   "bytes": 0,
-  "key": "817e0a631e05745cc78e994217422599",
+  "key": "e965dc3f58b82f04aa9e3686ca32781a",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is possession"
+  "text": "the word is neglect"
  },
  "B2U34-15-natural.mp3": {
-  "bytes": 11328,
-  "key": "275f164a5a2cad787201a8d78aaece6d",
-  "sha256": "a47c34793200f81a3c0f2afd64c2b522b59531d8a73f6242d5a38c567e3df7fb",
+  "bytes": 17598,
+  "key": "e6556c82cec021a56403a6dd9507b0a0",
+  "sha256": "c32d10e74c6a435147f8f574ce5c6998fffaf66c0c65258597b42af0d135c8a1",
   "slot": "natural",
-  "text": "pet"
+  "text": "suspicion"
  },
  "B2U34-15-slow.mp3": {
-  "bytes": 14254,
-  "key": "02b89a7846c4803cdd607ab867b24128",
-  "sha256": "b9571f507a2bdc004e9293826a0a8da007da6ce95735637ae59ca7b1641039de",
+  "bytes": 21359,
+  "key": "002b8da24188deddcb0d4260d8b5efe2",
+  "sha256": "414f63ecf52f50f4d79d4584957b666b56095c308975550e64054d825873de60",
   "slot": "slow",
-  "text": "pet"
+  "text": "suspicion"
  },
  "B2U34-15.carrier.wav": {
   "bytes": 0,
-  "key": "e0b889efff3d54c28afee4c470a3eeb3",
+  "key": "c1bdae37a82ce8c93a1c6df3e30960f0",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is pet"
+  "text": "the word is suspicion"
  },
  "B2U34-16-natural.mp3": {
-  "bytes": 12164,
-  "key": "ee388c55618e91460454b6423c153508",
-  "sha256": "12ea88c13c392140cd8dd8998d4558d844661cdc04a931ebd8ca93793d42fea8",
+  "bytes": 15926,
+  "key": "6440b25fc115fcdc779fd12213056db1",
+  "sha256": "d7b730c28eb5216d778f95ce8fe0ae7e2277bd07b9717ed8e006bd7bd1c7dd82",
   "slot": "natural",
-  "text": "owner"
+  "text": "suspect"
  },
  "B2U34-16-slow.mp3": {
-  "bytes": 16762,
-  "key": "03df17ffd8843b16012d4ee8c877889d",
-  "sha256": "c55a577fbebea5059a8f5160db5ee37357613af9b7bd58bca6bdd0d68ca6a2c9",
+  "bytes": 20106,
+  "key": "ef9d4b1e93c250f0a6f8181468205608",
+  "sha256": "b7af881c0a20c939914fbf008c16455e58c2f49f01ba5315baf0da02a8d72b58",
   "slot": "slow",
-  "text": "owner"
+  "text": "suspect"
  },
  "B2U34-16.carrier.wav": {
   "bytes": 0,
-  "key": "d5f44504e583ae604f5d1c93b098ae99",
+  "key": "275af5cdf3d7b8bd5a3f4510434da916",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is owner"
+  "text": "the word is suspect"
  },
  "B2U34-17-natural.mp3": {
-  "bytes": 13000,
-  "key": "c68d6115deb60e85c4abc3d1564bca20",
-  "sha256": "de70fe1126d819f2f067fdcb47143a0bcf72c21e8e11447b0d70114f32fe39ab",
+  "bytes": 14672,
+  "key": "bec5cd80723a5b73d3861d49d27a737a",
+  "sha256": "68ce04be7ca57f2436090f0827093d52467932d22a6dc2fe4c4c8c8824b972ae",
   "slot": "natural",
-  "text": "collar"
+  "text": "deceive"
  },
  "B2U34-17-slow.mp3": {
-  "bytes": 18016,
-  "key": "c521db9ddce87bcf2215b7c9f9c5301a",
-  "sha256": "97c2c12205e19a8efb89e10d412024ca0be44ceee367413fb1d49e9e633d4b70",
+  "bytes": 18852,
+  "key": "39e3cab6cf55bc7a6ef8982a6633688c",
+  "sha256": "fed14604c683b5c7b9b0f1b8b203aa72c107a2dd5457b21d78e9c9c43bad3e41",
   "slot": "slow",
-  "text": "collar"
+  "text": "deceive"
  },
  "B2U34-17.carrier.wav": {
   "bytes": 0,
-  "key": "a5f1a5b907ac5d887f1e0419902a5d6f",
+  "key": "ef534abfc43488c606eab6d6ec452c1b",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is collar"
+  "text": "the word is deceive"
  },
  "B2U34-18-natural.mp3": {
-  "bytes": 13000,
-  "key": "c849313e730fe45bf42084305e6bf89e",
-  "sha256": "bdc69f1ea5706781915f64ca01ac02be421b7984f5ceccdd7f6df1624522a9f0",
+  "bytes": 15090,
+  "key": "4d0c9c3c2a2209692ea77ea478fb58a0",
+  "sha256": "20763dfeb8ad9eabb5a393f1d79dbaca100f1950e9b4502bc43bacaf69a4d063",
   "slot": "natural",
-  "text": "leash"
+  "text": "confess"
  },
  "B2U34-18-slow.mp3": {
-  "bytes": 18016,
-  "key": "0f3721df41255c5e4dcc6fbcd56e1e0f",
-  "sha256": "feef40a356d31c93244b690e6158419600846dd79a00c46bc8a5c291493813fd",
+  "bytes": 20106,
+  "key": "6727aaf66dd8672f0a3e74d3a47eab49",
+  "sha256": "02bb67aa09486995ceefb129eb05be4c1f344afe6e7bf916f67f0bbe38c76d56",
   "slot": "slow",
-  "text": "leash"
+  "text": "confess"
  },
  "B2U34-18.carrier.wav": {
   "bytes": 0,
-  "key": "fc4325633c553a77dbe4ec4a0407080a",
+  "key": "abd8d53b5fec43cabbe272ff7bc2d78d",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is leash"
+  "text": "the word is confess"
  },
  "B2U34-19-natural.mp3": {
-  "bytes": 10911,
-  "key": "d93e0e336fd152b09518c89eecc9d9f0",
-  "sha256": "6e2de41c7ab3d8dec522e10d83ef479847f6a1823b8022f0cbb957de3c2ce247",
+  "bytes": 15090,
+  "key": "0fd560e5f73b58f596d416fe29d8e541",
+  "sha256": "f3638a69b5459948b1179b4a0eb4107a05b9b00d24220a05577421253b7cf225",
   "slot": "natural",
-  "text": "vet"
+  "text": "confession"
  },
  "B2U34-19-slow.mp3": {
-  "bytes": 14254,
-  "key": "d5c688906ff7f2cca8903725254e6646",
-  "sha256": "126c539641e3e957e6790fd253dfdbff0deeee494b9aebe6f1c7f30fdd8e43e5",
+  "bytes": 18016,
+  "key": "aa09918ddcabdd9d3b301ff2821fa9d0",
+  "sha256": "c394358a25816d69ada02b7384023a608532b9a551693896fabd8b9b0fc2c5d5",
   "slot": "slow",
-  "text": "vet"
+  "text": "confession"
  },
  "B2U34-19.carrier.wav": {
   "bytes": 0,
-  "key": "f53c8f1b19ec41441971fecf0b330a47",
+  "key": "da03676ec089303b35aa754e4113424f",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is vet"
+  "text": "the word is confession"
  },
  "B2U34-2-natural.mp3": {
-  "bytes": 14254,
-  "key": "604c1928a33a3802b39e58cea6828bb7",
-  "sha256": "aab32a1630800ee8fe41c76f9dc09520caab15c10fff32c1f33bcf31224628a6",
+  "bytes": 13418,
+  "key": "2d6768038029b28152e1e3c5c81fbf1c",
+  "sha256": "4dd9f1e51530abfd9d310713d13e0d051158ff5bb6686d005bad40cf5b227bbd",
   "slot": "natural",
-  "text": "property"
+  "text": "burden"
  },
  "B2U34-2-slow.mp3": {
-  "bytes": 17180,
-  "key": "0b6d6a2cce88126359ed4dad4df25a12",
-  "sha256": "f40d7c2eafe2bcbe7541f5d781eea1e7154c7e5c8b45828423cabcb2fb626695",
+  "bytes": 18852,
+  "key": "7566903aacbf5baf3c5a62757d2cb0c0",
+  "sha256": "16479f633c6b6dfcaa1c69295fb496ef7c5536641ce039e51e851b4c78ff7d54",
   "slot": "slow",
-  "text": "property"
+  "text": "burden"
  },
  "B2U34-2.carrier.wav": {
   "bytes": 0,
-  "key": "07a4fd9946551966fb5fe85a7b023304",
+  "key": "c6c68d56ebdc1bc541bed8334f9a3725",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is property"
+  "text": "the word is burden"
  },
  "B2U34-20-natural.mp3": {
-  "bytes": 13418,
-  "key": "587acc7a3004462c80bf812541fa352f",
-  "sha256": "e076109c83f232ecc776337a07bed5f274fc8329c3e475c482b1d72ef3693ad3",
+  "bytes": 15926,
+  "key": "f7d84f1f33726f6e48f06a0cddccb4a4",
+  "sha256": "bfcb55aca125e1cd3ea14cae049610f72ffa8724b033e9fcee5e07ecf23b4e20",
   "slot": "natural",
-  "text": "pound"
+  "text": "embarrassment"
  },
  "B2U34-20-slow.mp3": {
-  "bytes": 18434,
-  "key": "4cf79214a754bac48854bbdf5f969eda",
-  "sha256": "27f2678ae145695d722c8fc80289fb15a48b03358dc081bd7c3c26ec475cdcd4",
+  "bytes": 20106,
+  "key": "091d1e827cd23a9901e3f340ddaab7a9",
+  "sha256": "85f5a22a4f6957715e39ceef490a4607a6435e08953e225c5171817f7b16bf38",
   "slot": "slow",
-  "text": "pound"
+  "text": "embarrassment"
  },
  "B2U34-20.carrier.wav": {
   "bytes": 0,
-  "key": "fd4c85ea7dda3096f884f8cd06d221d9",
+  "key": "3e645bb530489a5537d129d7cb16ee19",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is pound"
+  "text": "the word is embarrassment"
  },
  "B2U34-21-natural.mp3": {
-  "bytes": 13418,
-  "key": "274091898e36ec64993651724936bca2",
-  "sha256": "40fcb404d35f804dd02f4098779e320fff7bcb1f09b3e642225810ce32a3c517",
+  "bytes": 14254,
+  "key": "7ecafc10753a90321cca6f27b86cd243",
+  "sha256": "6310376c86e39bb06af834f9a29b0b913ef7c338c49c48578b0e2464f4310a03",
   "slot": "natural",
-  "text": "guard"
+  "text": "clumsy"
  },
  "B2U34-21-slow.mp3": {
-  "bytes": 18016,
-  "key": "d71370be7f615552be59e119e5e4dfcd",
-  "sha256": "3b2ae3088c3675d4663e8830aab8b2a81b824169a4fbaf6566f12988f2a903fc",
+  "bytes": 17180,
+  "key": "00696bf14e26818805e69542bbc375aa",
+  "sha256": "b8b9deef923effac9540bf38a8f272c877db8dd31830d8c695667805aa2634ad",
   "slot": "slow",
-  "text": "guard"
+  "text": "clumsy"
  },
  "B2U34-21.carrier.wav": {
   "bytes": 0,
-  "key": "10cae28215f65112c58dfd9e9d7e58ec",
+  "key": "b3300c9ce5c5cca118c687e6992dfb73",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is guard"
+  "text": "the word is clumsy"
  },
  "B2U34-22-natural.mp3": {
-  "bytes": 12164,
-  "key": "047484cb909dbfea83fd33892f45ef24",
-  "sha256": "c49ba1fa6bf59fddab7129728f548a2e9eb64c550398f03451ee2e65a6b15702",
+  "bytes": 14254,
+  "key": "6f04ac7475d17fbbe9320397ca5ca1d8",
+  "sha256": "7963443ce67b48e72c5ae3858a36d098cedd05721a1d1f175eeffaff95906064",
   "slot": "natural",
-  "text": "theft"
+  "text": "burglar"
  },
  "B2U34-22-slow.mp3": {
-  "bytes": 15508,
-  "key": "7086b0f9784094583929fe7a08a96453",
-  "sha256": "317d3fd6410f76b3fc2bb39efaaecc46c715c8602f08d9372f04a1760d1d599a",
+  "bytes": 18016,
+  "key": "2d2b1f35808fff6d2c720baf0b5f9155",
+  "sha256": "5880c63a634ee9f282815843ab4a42b2c8f38ecec6eede2abbe5972f1a9439c9",
   "slot": "slow",
-  "text": "theft"
+  "text": "burglar"
  },
  "B2U34-22.carrier.wav": {
   "bytes": 0,
-  "key": "5bfb497a3992fb288417fae257267d85",
+  "key": "a6645c363f15d4b04d42398d1fabe154",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is theft"
+  "text": "the word is burglar"
  },
  "B2U34-23-natural.mp3": {
-  "bytes": 13000,
-  "key": "48faf24eee1b6ad01ccc6b42c2384c72",
-  "sha256": "3c2510847558cce013a0bf752fa6e285a36a36f7feb227a777afcabbfaa045c1",
+  "bytes": 15926,
+  "key": "b40746266053c57cfc991b8b86b38a96",
+  "sha256": "94d4653c7f8561314aa39c116114604d88aa38ccaa9504335d7758316d4f89dc",
   "slot": "natural",
-  "text": "thief"
+  "text": "burglary"
  },
  "B2U34-23-slow.mp3": {
-  "bytes": 15926,
-  "key": "fcb12ea5dffe8487bb5b84b944be5f05",
-  "sha256": "002f167c0eeb3d88ab709434770ef1c4adffbde3aec51516880af2b73dc6c5a7",
+  "bytes": 20942,
+  "key": "ad7ca49c8a0361396210b25a4c971db0",
+  "sha256": "66d825c0aaa5ded2065c7b2b65cfcdc0fec7c1e630339c945ec7750e6b5aa6d2",
   "slot": "slow",
-  "text": "thief"
+  "text": "burglary"
  },
  "B2U34-23.carrier.wav": {
   "bytes": 0,
-  "key": "01604e21be113f67e2ce0c9188d12455",
+  "key": "a7a2d5b276a68d01ea0ad39a29c4f0b7",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is thief"
+  "text": "the word is burglary"
  },
  "B2U34-24-natural.mp3": {
-  "bytes": 14254,
-  "key": "2af3797398c7434283b675c19bec9e88",
-  "sha256": "b04f674d83393d33f64bc5dd5b5b284234df431d88261955354e0d73a21c7577",
+  "bytes": 16344,
+  "key": "710bd57cd3797390a1618e68704fd177",
+  "sha256": "640f5b757abef73ceff4b219b9a97e328888de1df9b69f43eed33c9987b213ed",
   "slot": "natural",
-  "text": "steal"
+  "text": "shoplifting"
  },
  "B2U34-24-slow.mp3": {
-  "bytes": 19688,
-  "key": "464eba00cff32abd77f6c4aeeb80a41b",
-  "sha256": "5dece23e6b36de840ae1658725b3a66c69561047f5f7f562217ce3bc8f6a5cb4",
+  "bytes": 21777,
+  "key": "b9d4bd30606bb717b49c4bada4b77f3b",
+  "sha256": "6af145eb7d1332a700ae0dada9001dbe6d64d58a0a4c568d202d6209881e42eb",
   "slot": "slow",
-  "text": "steal"
+  "text": "shoplifting"
  },
  "B2U34-24.carrier.wav": {
   "bytes": 0,
-  "key": "803ee1d4035e184cbb24d887eb284ecf",
+  "key": "438172273dd7e2bff936132255f33a7c",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is steal"
+  "text": "the word is shoplifting"
  },
  "B2U34-25-natural.mp3": {
-  "bytes": 14672,
-  "key": "7f91d0e5f33a027147a8007d5157f1c4",
-  "sha256": "ad479fdaaa08a717880c019401ad9ce3f771ad55822a739f119084ed75dd66b0",
+  "bytes": 14254,
+  "key": "71120b673205ef4cd97be1061f0bf8dd",
+  "sha256": "fcab3e905cbff1ace544beff6b3595f4cf073d08a03ca6e52ea23a50c616f2e4",
   "slot": "natural",
-  "text": "police"
+  "text": "chase"
  },
  "B2U34-25-slow.mp3": {
-  "bytes": 17180,
-  "key": "a281d37e92402f313d9b15a51585783d",
-  "sha256": "8694bd46b5735d2260567ffccf778448ff4a33678c92f073a710bf232e0dd92d",
+  "bytes": 18016,
+  "key": "4990bce70bab937ae30126c6af0c765a",
+  "sha256": "638aaba990519c2761192979a86dd1b543876d6c2b0b14cc634663735b310ed9",
   "slot": "slow",
-  "text": "police"
+  "text": "chase"
  },
  "B2U34-25.carrier.wav": {
   "bytes": 0,
-  "key": "405d5efd14a1dd859761ffa76d4546f9",
+  "key": "41f4a26ded7432e9f2031f5a48609da5",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is police"
+  "text": "the word is chase"
  },
  "B2U34-26-natural.mp3": {
-  "bytes": 14254,
-  "key": "bf221cd01597439ebcf66d33770c66bc",
-  "sha256": "1a7156735069c3105dff2396dcb71dc96824f6d5cb49f43e9b50b4b3530ac046",
+  "bytes": 13836,
+  "key": "441e41600c6336fa4d39f6022037a9e1",
+  "sha256": "1717a6b70326181c3a073295a4bfaf694e3abca141c5e6e72834fe28c1f6f51c",
   "slot": "natural",
-  "text": "hopeless"
+  "text": "flee"
  },
  "B2U34-26-slow.mp3": {
   "bytes": 17598,
-  "key": "7a4e8a7d9000d9f3ba317a774c7d78d4",
-  "sha256": "bfc3236d7e954b7aba2b4b1aed43162a84944253868fa2fdb0ced86904a81abb",
+  "key": "da45b045ebd351ed334018a8fca87a58",
+  "sha256": "5ca0555378c486b2da3f3be1693db92507b2520f08c933deed2723a70c1f5a4b",
   "slot": "slow",
-  "text": "hopeless"
+  "text": "flee"
  },
  "B2U34-26.carrier.wav": {
   "bytes": 0,
-  "key": "aa7565de297885011ffc9174e3156e27",
+  "key": "198c6ca9e3aba09e02387bf10cb91b7d",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is hopeless"
+  "text": "the word is flee"
  },
  "B2U34-27-natural.mp3": {
-  "bytes": 15926,
-  "key": "92531b095e10784336d949b8a02100e4",
-  "sha256": "0c1096b5a472ea07d3831bb925409b0be5d2d8763c237283cadc7bc03a0a1ba4",
-  "slot": "natural",
-  "text": "gratitude"
- },
- "B2U34-27-slow.mp3": {
-  "bytes": 21777,
-  "key": "f5fc2dfa1b5b5e92a86544b5812955f0",
-  "sha256": "b84433539564ea370b672e6ddad363583896b5d6e49332d656188cfa767f7874",
-  "slot": "slow",
-  "text": "gratitude"
- },
- "B2U34-27.carrier.wav": {
-  "bytes": 0,
-  "key": "a9d952e84d23c68a4fa074be27f8c075",
-  "sha256": "carrier",
-  "slot": "carrier",
-  "text": "the word is gratitude"
- },
- "B2U34-28-natural.mp3": {
-  "bytes": 13000,
-  "key": "62768fc0585f054e27d78b28b9f1af02",
-  "sha256": "1a38f866b0eceb46ff1716503493305c235eb171b48fdb6bbdad97014afe29bc",
-  "slot": "natural",
-  "text": "purse"
- },
- "B2U34-28-slow.mp3": {
-  "bytes": 17180,
-  "key": "4951d28339c48118fca94486a56feb18",
-  "sha256": "66ac02055a364f43025fc1044cb721a7b6a6fd66c981016f07ed781502c05d16",
-  "slot": "slow",
-  "text": "purse"
- },
- "B2U34-28.carrier.wav": {
-  "bytes": 0,
-  "key": "081cbfca44d44e7c06b7437b467d9582",
-  "sha256": "carrier",
-  "slot": "carrier",
-  "text": "the word is purse"
- },
- "B2U34-29-natural.mp3": {
-  "bytes": 14254,
-  "key": "b930a05fc28a75f0bb461e70bcec80b3",
-  "sha256": "e41fc1f5b3f7070bbb1e8b4de1ca88a1e2710579a7a9804b9ebcfe1eb4cced1b",
-  "slot": "natural",
-  "text": "scarf"
- },
- "B2U34-29-slow.mp3": {
-  "bytes": 19688,
-  "key": "92ecf576efbc581f4996f8bb1841fac8",
-  "sha256": "51dbf6597b9b69b3aa23265030c425fd1fa06a6d3bcd9b6c3100cdb4c7c97d0f",
-  "slot": "slow",
-  "text": "scarf"
- },
- "B2U34-29.carrier.wav": {
-  "bytes": 0,
-  "key": "80a3c108d34eeba50ecb48beb1cf66fa",
-  "sha256": "carrier",
-  "slot": "carrier",
-  "text": "the word is scarf"
- },
- "B2U34-3-natural.mp3": {
-  "bytes": 15926,
-  "key": "df2ee462335a2acc26cc193b0696c559",
-  "sha256": "bf9fe59aa77a7570b02ee2b6a195b91b3483b18c96503472b57d8813b6535069",
-  "slot": "natural",
-  "text": "description"
- },
- "B2U34-3-slow.mp3": {
-  "bytes": 20942,
-  "key": "19d5ff6d0c3aaa3ed8242b8eba0813c1",
-  "sha256": "0e05861791d9978252e0d8469bf806ae5e5dae72ae3d988347cfdfe1053f75bd",
-  "slot": "slow",
-  "text": "description"
- },
- "B2U34-3.carrier.wav": {
-  "bytes": 0,
-  "key": "36a3d59d08bdd0494457d61f55b3503e",
-  "sha256": "carrier",
-  "slot": "carrier",
-  "text": "the word is description"
- },
- "B2U34-30-natural.mp3": {
-  "bytes": 12164,
-  "key": "de20838f01ad1118fbfc89019898b92c",
-  "sha256": "5618582fbb5e2e48cc7e4f34548a8448803a88ed106d087c28436527cd5e8dac",
-  "slot": "natural",
-  "text": "glove"
- },
- "B2U34-30-slow.mp3": {
-  "bytes": 16762,
-  "key": "6e677702cf6c07791742020b91b1451e",
-  "sha256": "6796dc74a4065ff00043a207737848265cc1e7452816bf663ead7d9dd02d82ce",
-  "slot": "slow",
-  "text": "glove"
- },
- "B2U34-30.carrier.wav": {
-  "bytes": 0,
-  "key": "d3be7223c34f4d89f19bc1e37068da90",
-  "sha256": "carrier",
-  "slot": "carrier",
-  "text": "the word is glove"
- },
- "B2U34-31-natural.mp3": {
-  "bytes": 14254,
-  "key": "c50fc327293f1ac93844db893edc21d4",
-  "sha256": "335c37452f211cd7cb0b02d256c8ce313a3966c353f1f9eaa7fbadf3ba1b3fe5",
-  "slot": "natural",
-  "text": "item"
- },
- "B2U34-31-slow.mp3": {
-  "bytes": 18434,
-  "key": "04e804d0ef6aeb8f258cf5d21bd9b540",
-  "sha256": "d0971a33597f9159f82a1536aa01fedbc4525652692cad98788eeb36631bc4fb",
-  "slot": "slow",
-  "text": "item"
- },
- "B2U34-31.carrier.wav": {
-  "bytes": 0,
-  "key": "eaa0988a52836115f58bb1133765570a",
-  "sha256": "carrier",
-  "slot": "carrier",
-  "text": "the word is item"
- },
- "B2U34-32-natural.mp3": {
-  "bytes": 14254,
-  "key": "8bcc6cc12ad6fb80be8dfe74f8226119",
-  "sha256": "207ebfada874a1be20a0567e43b628dc024de37d58b13b623ce03c4d506e9945",
-  "slot": "natural",
-  "text": "get back"
- },
- "B2U34-32-slow.mp3": {
-  "bytes": 19688,
-  "key": "0e6a7f8985d7c07b7334f198a8c9f763",
-  "sha256": "b9a11c937a783b8347b85105a7d013482592ae9d1d07d1a8837fc8da90b0ea77",
-  "slot": "slow",
-  "text": "get back"
- },
- "B2U34-32.carrier.wav": {
-  "bytes": 0,
-  "key": "21001120c9ff53312271aec4eedbc797",
-  "sha256": "carrier",
-  "slot": "carrier",
-  "text": "the word is get back"
- },
- "B2U34-33-natural.mp3": {
   "bytes": 13000,
   "key": "7e0d1ce5dfe4d4deee467062df21c21d",
   "sha256": "a49dde008be523552ff55752035a958e87cea6e4ecc9f733bb3c382addbcd4ff",
   "slot": "natural",
   "text": "get away"
  },
- "B2U34-33-slow.mp3": {
+ "B2U34-27-slow.mp3": {
   "bytes": 17598,
   "key": "956b4e6b5dab8a1f793d9b530502d177",
   "sha256": "f806b7f9b68c96810cbdf9b4256faade5c99021fbc5a0ae3fc79077b87cdde04",
   "slot": "slow",
   "text": "get away"
  },
- "B2U34-33.carrier.wav": {
+ "B2U34-27.carrier.wav": {
   "bytes": 0,
   "key": "3b28305d11402e955e9f71655ad4598c",
   "sha256": "carrier",
   "slot": "carrier",
   "text": "the word is get away"
  },
- "B2U34-4-natural.mp3": {
-  "bytes": 14672,
-  "key": "0f23e6e7fe10e73b037c1b5223d42487",
-  "sha256": "45733bd29da613d17a996ce6a30a85bf1da0f7a452a35bb8a81fdeb5e87fcb3e",
+ "B2U34-28-natural.mp3": {
+  "bytes": 15926,
+  "key": "1ff25e3136050870a50f29f800887d2f",
+  "sha256": "bff30b2f6f8af3e7c999293dcac9b1fb59c2a4474bd9f370fbad79e383d6cb3e",
   "slot": "natural",
-  "text": "serial"
+  "text": "reclaim"
+ },
+ "B2U34-28-slow.mp3": {
+  "bytes": 18016,
+  "key": "e70ac1f5ff41550d133a8ff9406358e8",
+  "sha256": "1209344467224cbf4321e3dea38b59dd3cc71cf5e71e178f6013142508b4157b",
+  "slot": "slow",
+  "text": "reclaim"
+ },
+ "B2U34-28.carrier.wav": {
+  "bytes": 0,
+  "key": "3290155031493038f4d8eefceee1dbe0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is reclaim"
+ },
+ "B2U34-29-natural.mp3": {
+  "bytes": 15926,
+  "key": "5c3ec2994e9d3b12cc3dddcaff65a18d",
+  "sha256": "8884f4e213a6d59ecca3ee09a52bbeb1390c2cfb6f684c803f8d31f1133aab59",
+  "slot": "natural",
+  "text": "abandoned"
+ },
+ "B2U34-29-slow.mp3": {
+  "bytes": 18016,
+  "key": "6690e2e91b345c157ab3cb3ad6f8da68",
+  "sha256": "4d63645411cffccacb60d510be3bcc2ae2e2571e78b45e28c38ae639fd2451a1",
+  "slot": "slow",
+  "text": "abandoned"
+ },
+ "B2U34-29.carrier.wav": {
+  "bytes": 0,
+  "key": "356947a232f766ca21c244f31056c879",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is abandoned"
+ },
+ "B2U34-3-natural.mp3": {
+  "bytes": 13418,
+  "key": "ec30f3eca981cb64a196b554587b6386",
+  "sha256": "5bccb3a6edd11bd2288b8a2598c395c1d8fe9153e1e63a0f0af3efc7406f6ebb",
+  "slot": "natural",
+  "text": "dilemma"
+ },
+ "B2U34-3-slow.mp3": {
+  "bytes": 18434,
+  "key": "8e7129b6eeff2aa094f552f4e3100cd6",
+  "sha256": "e691cd4701e17876ffe2670946f61160b35d00b4602ab47497b8ffe42006b0aa",
+  "slot": "slow",
+  "text": "dilemma"
+ },
+ "B2U34-3.carrier.wav": {
+  "bytes": 0,
+  "key": "cbfb18069ee50f2cea3a7b33b1a82ca0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is dilemma"
+ },
+ "B2U34-30-natural.mp3": {
+  "bytes": 15090,
+  "key": "6306e475ccf21da90268f7c40b5fe35d",
+  "sha256": "f5fffa534dba88b84566746a5545e336a40f62089b402e4d3ed4b34b993b9d24",
+  "slot": "natural",
+  "text": "vanish"
+ },
+ "B2U34-30-slow.mp3": {
+  "bytes": 18852,
+  "key": "d6f38047ed51d336575c2c4aac723081",
+  "sha256": "3deeeb853ea8e39f0613cc0c51a415bee0781854addd4a4e69ac43037cc232c3",
+  "slot": "slow",
+  "text": "vanish"
+ },
+ "B2U34-30.carrier.wav": {
+  "bytes": 0,
+  "key": "50d2796f8e9eb831f168947965774b11",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is vanish"
+ },
+ "B2U34-31-natural.mp3": {
+  "bytes": 13418,
+  "key": "ad243e801a3b374625405a781d5fe97a",
+  "sha256": "2a30ac107986d428a6e4a9da468c59e6d6a13bd02078431190da9a9daeafda8c",
+  "slot": "natural",
+  "text": "linger"
+ },
+ "B2U34-31-slow.mp3": {
+  "bytes": 18016,
+  "key": "f1226dc2e488c44c025cf2ae76052aa3",
+  "sha256": "817e98576005d7e8fa692c38d7ff5cecf8d59a8b32d438ea033663ff351c140a",
+  "slot": "slow",
+  "text": "linger"
+ },
+ "B2U34-31.carrier.wav": {
+  "bytes": 0,
+  "key": "2a26244d52a950ef9d181b2ad63f50b3",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is linger"
+ },
+ "B2U34-32-natural.mp3": {
+  "bytes": 16344,
+  "key": "25928d6fc4a5f145071dcb174d1dfa6d",
+  "sha256": "942cb08b74160a9e2ad91d60969244fa488f00d8fbe3587d14f9ff36b165c4c0",
+  "slot": "natural",
+  "text": "impatiently"
+ },
+ "B2U34-32-slow.mp3": {
+  "bytes": 20524,
+  "key": "8838c1dda3cf2c98cf5fb7adce7662b5",
+  "sha256": "a19986f63d7a0bb1174cffb64d404287b2b131a1222515674c1cf0a540777d67",
+  "slot": "slow",
+  "text": "impatiently"
+ },
+ "B2U34-32.carrier.wav": {
+  "bytes": 0,
+  "key": "424287ec81ae663b2bb4322a211e8d6a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is impatiently"
+ },
+ "B2U34-33-natural.mp3": {
+  "bytes": 14254,
+  "key": "8bcc6cc12ad6fb80be8dfe74f8226119",
+  "sha256": "207ebfada874a1be20a0567e43b628dc024de37d58b13b623ce03c4d506e9945",
+  "slot": "natural",
+  "text": "get back"
+ },
+ "B2U34-33-slow.mp3": {
+  "bytes": 19688,
+  "key": "0e6a7f8985d7c07b7334f198a8c9f763",
+  "sha256": "b9a11c937a783b8347b85105a7d013482592ae9d1d07d1a8837fc8da90b0ea77",
+  "slot": "slow",
+  "text": "get back"
+ },
+ "B2U34-33.carrier.wav": {
+  "bytes": 0,
+  "key": "21001120c9ff53312271aec4eedbc797",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is get back"
+ },
+ "B2U34-4-natural.mp3": {
+  "bytes": 14254,
+  "key": "30b17dc36fbdaee4df41c0087fa11ffb",
+  "sha256": "a3598c673f2fbd83ab9b783f2470922a8b5851030f22a28a2c7413d4800cd7f6",
+  "slot": "natural",
+  "text": "deserve"
  },
  "B2U34-4-slow.mp3": {
-  "bytes": 17598,
-  "key": "61f362e3c6e94becd12e4e1f02c13d9d",
-  "sha256": "c46ad272d5f6c3f03be333d539cf12d58ebd634600c1f5c6d75ca8870a34c4e7",
+  "bytes": 18852,
+  "key": "62bc95fc427d04eaf351f4611e8690fa",
+  "sha256": "83b3cf79a178196a72afa1769d38c7aab7406ebc1f4f4595c8d949174c0def12",
   "slot": "slow",
-  "text": "serial"
+  "text": "deserve"
  },
  "B2U34-4.carrier.wav": {
   "bytes": 0,
-  "key": "ff3a591f46038e1efc740617b1f0c057",
+  "key": "5665028c996c7883cbf7986c5de0e072",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is serial"
+  "text": "the word is deserve"
  },
  "B2U34-5-natural.mp3": {
-  "bytes": 13000,
-  "key": "97171ad682dd88c2a34cfd3a5a950609",
-  "sha256": "854f3e23cb8463ab351837626c4baf2737ffe08b3b9c7312d069702ca342d203",
+  "bytes": 17180,
+  "key": "13eaa887925edcef931e4ca37fd08446",
+  "sha256": "cf9fe830b5a8884d5450dbd957b9a0df04303ebbff7cc7df8c102f06491d4345",
   "slot": "natural",
-  "text": "clerk"
+  "text": "disappoint"
  },
  "B2U34-5-slow.mp3": {
-  "bytes": 17598,
-  "key": "4956a015194aea3bbbfa1ac2d8ad3edd",
-  "sha256": "0b56e36fb37b35cca1b2a9fa400cb70832e523b96b1bd8b1f5548f35b27d7179",
+  "bytes": 19688,
+  "key": "7b9ba71a12b068511b9aba6f1cdc8f41",
+  "sha256": "83281b378d917e58b4cc6f73447443f01e993b4892072ea5ccc7dadda0008ae7",
   "slot": "slow",
-  "text": "clerk"
+  "text": "disappoint"
  },
  "B2U34-5.carrier.wav": {
   "bytes": 0,
-  "key": "27732290ec1fe6e93e55bf38b1411d5b",
+  "key": "df1b2a50614a80ad4a5d5b69bb379ecb",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is clerk"
+  "text": "the word is disappoint"
  },
  "B2U34-6-natural.mp3": {
-  "bytes": 15090,
-  "key": "0f4187cfc356775aea31df8333f3dcbb",
-  "sha256": "3158a64dc2d62c52d0bf693f52d80bc2bfe63629c9243aea9f6812b67f03b73b",
+  "bytes": 15926,
+  "key": "9842f30bc859313eabb84a23278ae5cd",
+  "sha256": "ede3ebf36a40ad36a476eeb24d901b9973732b258cfb22aff17d61fdac7e9698",
   "slot": "natural",
-  "text": "system"
+  "text": "exception"
  },
  "B2U34-6-slow.mp3": {
-  "bytes": 19688,
-  "key": "00ca0bdec2ca6b3ac8b575d224e64724",
-  "sha256": "fc631accb16a2a90b2a7d11344a9b89e2fd7baf517a6e8461f3458c1c8f816f9",
+  "bytes": 20942,
+  "key": "243a9d100debe9801908850206d0fe6b",
+  "sha256": "9892eeac8220e1c7b7e670a59e8361ec7a173eb1678698b49cb4618d386fc731",
   "slot": "slow",
-  "text": "system"
+  "text": "exception"
  },
  "B2U34-6.carrier.wav": {
   "bytes": 0,
-  "key": "560605537941d85d82ed8ba3a7dac661",
+  "key": "68d58aaa0926d1c961b659dc5dc85eee",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is system"
+  "text": "the word is exception"
  },
  "B2U34-7-natural.mp3": {
-  "bytes": 12582,
-  "key": "0e4af3cc9904077514782a9cdcd168ad",
-  "sha256": "bac69b584c036982f283370456127ea3619fbcea160dc4aa1f1e0ab0cd22816e",
+  "bytes": 15508,
+  "key": "01d4b534f77c3d40d3865f19421205b4",
+  "sha256": "0a7be8b17c619eb2797c4548a46e4647419d47187b09e5e0a240471dbae914e2",
   "slot": "natural",
-  "text": "stamp"
+  "text": "eventually"
  },
  "B2U34-7-slow.mp3": {
-  "bytes": 17180,
-  "key": "1a261c4b6ecc74eed079649599dd16f2",
-  "sha256": "477793c1cfd13b4a11dbdefc3700dc7387c391b98bdc5a154fe12e868f695687",
+  "bytes": 20942,
+  "key": "dece9db59d296d81e132255bb025960b",
+  "sha256": "8788aa52aab58569576f14d253657036e40dd77a5512df1b462fecdccec5b7fd",
   "slot": "slow",
-  "text": "stamp"
+  "text": "eventually"
  },
  "B2U34-7.carrier.wav": {
   "bytes": 0,
-  "key": "1ee99ac4716f9833678de9c18b31372e",
+  "key": "98bf7c2e24cbd509a18e17e1fb881ba8",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is stamp"
+  "text": "the word is eventually"
  },
  "B2U34-8-natural.mp3": {
-  "bytes": 14254,
-  "key": "80f36b9d8aeeb7d79fe7b25a59fbbb04",
-  "sha256": "8bb1d2be823a8de3fc7663386c690d4770d2cdd587f83e3faca6cb3d9785561e",
+  "bytes": 15508,
+  "key": "2fe4463278ce604f3868678d39db7769",
+  "sha256": "04257b4d98e0f29c590f637d10cd543e76539f0a63c75ef93d682c0d5cd41c5f",
   "slot": "natural",
-  "text": "locate"
+  "text": "identical"
  },
  "B2U34-8-slow.mp3": {
-  "bytes": 17180,
-  "key": "d48a59e7a30d327394014b9d748d0a90",
-  "sha256": "951e7dd6fb183679a3a7132a88b15c5bfa0e69f480ea23a3788f0545dd703e19",
+  "bytes": 19688,
+  "key": "ac4c6388aaf6c6b95437a3f236c88975",
+  "sha256": "707f5a5298011620813118f8003509d4b9198715dc8c0014c53b6081de87cdd5",
   "slot": "slow",
-  "text": "locate"
+  "text": "identical"
  },
  "B2U34-8.carrier.wav": {
   "bytes": 0,
-  "key": "f9fd1e4e0f0a74220617aef063fd5396",
+  "key": "febdf0b7224bd8dbaf98f2503cb61053",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is locate"
+  "text": "the word is identical"
  },
  "B2U34-9-natural.mp3": {
-  "bytes": 15926,
-  "key": "9b41c8542d5f851492b93bcb97696a60",
-  "sha256": "fe2c024d26591886887a0dd6848d170e0e7cfafac698c78f11831dddf5af4300",
+  "bytes": 14254,
+  "key": "c4b686f0c187e892c46f649f1d3ef040",
+  "sha256": "1a35bc6f7d283d8d79a43a8735610ecc1a00180fff8207ef6d51673b9d0f5464",
   "slot": "natural",
-  "text": "retrieve"
+  "text": "delicate"
  },
  "B2U34-9-slow.mp3": {
-  "bytes": 17598,
-  "key": "54393ffeaf680272b7277f5776b19b72",
-  "sha256": "9562d2faee784b24f7ca49f6a5d6f6c116f49c6233ca229929fc0568fa1269ba",
+  "bytes": 16762,
+  "key": "7f972e0ab7cc7c830223c6d8db03cf44",
+  "sha256": "e99effa956bd091ad336bc8b2b377cde72712fea5b913cbc3e3929d41c9f7a0a",
   "slot": "slow",
-  "text": "retrieve"
+  "text": "delicate"
  },
  "B2U34-9.carrier.wav": {
   "bytes": 0,
-  "key": "a9138d3a0cd42871c9b7c49b4e80621b",
+  "key": "3b7912388e8dfffc7794b90aa13139e8",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is retrieve"
+  "text": "the word is delicate"
  },
  "B2U34S-1-sentence.mp3": {
-  "bytes": 54378,
-  "key": "a3c36bce1342011b0ebc87cf32d59e0c",
-  "sha256": "92fb07ab36c43e9f866cd60db98b67908d2dce750924ee341bf403cc51a6514b",
+  "bytes": 64409,
+  "key": "35b78f2b57f4f6ddd8c8712a333c8e93",
+  "sha256": "41ac2e86bc5f5694a50e61bafe1b019f4161ec49ca55b3dac880b4a7ac2db84a",
   "slot": "sentence",
-  "text": "Lost is a word the desk uses for a thing that is still somewhere"
+  "text": "The circumstances decide whether the form is one page or four"
  },
  "B2U34S-10-sentence.mp3": {
-  "bytes": 60230,
-  "key": "5fa912e3b82f52ec1dbd269544dae08f",
-  "sha256": "879ad7bf8f4ca822e6dee801f8073bc601d7bc0d9ffc1ef4b9dce40a0a762830",
+  "bytes": 46855,
+  "key": "bd5254a8a4e0ff765ad67ae12683fecf",
+  "sha256": "2b7b72ded1cf8be1bf0e589f394ac02324b41f58f711bac82315258bf3d9e517",
   "slot": "sentence",
-  "text": "Found is written on the envelope and nobody signs the other side"
+  "text": "A flawless description matches a thousand things"
  },
  "B2U34S-11-sentence.mp3": {
-  "bytes": 43093,
-  "key": "c82528af080b1acaa96f8a407140ce85",
-  "sha256": "ad94dc2b3e9e94bc3c6ab41285b77d53dad9fc93ee0bb8f9be54258ddd0b7ebc",
+  "bytes": 39750,
+  "key": "b4eecc6c9e755530174b3334e8da3ecc",
+  "sha256": "bf1620cade84a9c61a0025e6c522aecefb8a389fb064c8d77161d1eccb99809e",
   "slot": "sentence",
-  "text": "It may belong to you and you still have to prove it"
+  "text": "Fasten the strap before the bag goes on the rack"
  },
  "B2U34S-12-sentence.mp3": {
-  "bytes": 61066,
-  "key": "b26d7bbf441767118f64dc533839a3e9",
-  "sha256": "2a70d696b8f66728f9741261ae431b71ef945b50730f425f63df5aa369df6085",
+  "bytes": 40168,
+  "key": "6b1e68abc67f60fcdbf04a0833998385",
+  "sha256": "95de41d4abd9a98fa1584122188e0d1d117c7430c586ae0db84e3e72833d3302",
   "slot": "sentence",
-  "text": "I dropped it between the gate and the taxi, which is nine metres of city"
+  "text": "He had his number inscribed inside the lid"
  },
  "B2U34S-13-sentence.mp3": {
-  "bytes": 59394,
-  "key": "4a38fbbefa6e9626bf86165dc34d2b52",
-  "sha256": "2f5925412f8a49cbbdbe9f77ff44d642d44fbe8efce2fb5acad9da6c61cd9704",
+  "bytes": 52706,
+  "key": "e4bba604755e88dc94cf92218b94c6dc",
+  "sha256": "55704d9523fe31b8ac34607c0a579c6d6250211a21f9c8f4e1d686a41ff19751",
   "slot": "sentence",
-  "text": "He accidentally left it on the seat, and the seat was cleaned at six"
+  "text": "Without identification the desk cannot release anything"
  },
  "B2U34S-14-sentence.mp3": {
-  "bytes": 53124,
-  "key": "16513e6396015a800709304800c7e082",
-  "sha256": "d8e813f88556b488653c4d7b4273c3e50197ff940943c7111336782e042cd299",
+  "bytes": 47691,
+  "key": "f93d8447d20717e5b558fe359b43ff0d",
+  "sha256": "c2cc5bcd1e168b049a2ca2e736593decbeb3d25616f59de56bfbab5bed81ccd2",
   "slot": "sentence",
-  "text": "Possession is a word that arrives when the police arrive"
+  "text": "The report says neglect, and the word costs you the fee"
  },
  "B2U34S-15-sentence.mp3": {
-  "bytes": 83635,
-  "key": "44fd237024996e75fe5d5490d3ced3e5",
-  "sha256": "a945be0e7c81267b554dc599958dda6c2741f2202f42108a652905d98ba0abec",
+  "bytes": 51453,
+  "key": "201bb9ff3aab80c7eafcd4e444c80b29",
+  "sha256": "754a35e0ff71bfdb0db85e916f62b55af6b665f5728a496b91d27efcc1e38417",
   "slot": "sentence",
-  "text": "A pet is the only property that is collected in person and recognised by voice"
+  "text": "The clerk's suspicion was not of the story but of the timing"
  },
  "B2U34S-16-sentence.mp3": {
-  "bytes": 53960,
-  "key": "8a6456bc1f1a39d8b4c70c70b699c038",
-  "sha256": "6b5d7532643ecc4463defe975571e75abc3e18c5c384b8c892513b1fbe6823ca",
+  "bytes": 39750,
+  "key": "7a489c53d406d13bef92cfd31583cb61",
+  "sha256": "a420c90541ade9f828bbf5e705a802bac5d3ff373469130c5357bc41b2858228",
   "slot": "sentence",
-  "text": "The owner on the chip is not always the person who is looking"
+  "text": "I suspect the second man knew the bag was there"
  },
  "B2U34S-17-sentence.mp3": {
-  "bytes": 41839,
-  "key": "bca192e01d91b0f128300536c34056fc",
-  "sha256": "437ded0f06b8f94c7a716e4f475523ca1a7d4f5c668d5e2ece5b089d6d7d7bfc",
+  "bytes": 48109,
+  "key": "dd936e638dbc535f56a10fa8f25bde99",
+  "sha256": "0644daf2b84fd2914083f1c800993d7354d1a2a2f4642bd043569106240d3061",
   "slot": "sentence",
-  "text": "The collar had a name on it and the name had moved"
+  "text": "Do not deceive the desk: the number is on the receipt"
  },
  "B2U34S-18-sentence.mp3": {
-  "bytes": 46019,
-  "key": "81be1c456b87265589ed339fd079e49f",
-  "sha256": "6e06873ac5feb5e895c9c60718461a4c0a4f96f48eb26122072c310a934a03fd",
+  "bytes": 51453,
+  "key": "6699686e34af44335db30e91b7784863",
+  "sha256": "132a3cb208a40e857ead5e5d72852d091fa047632e74aa48a372fee248049c3c",
   "slot": "sentence",
-  "text": "The leash was in her hand and the dog was not on it"
+  "text": "He confessed at the second visit, and the fee was cancelled"
  },
  "B2U34S-19-sentence.mp3": {
-  "bytes": 57304,
-  "key": "bb83115b111c8f389b449cdcdcaf8f4b",
-  "sha256": "68417c94025ef95516282ce9e04883f75c44d84399fd6a01833a8cb5999c75cd",
+  "bytes": 47691,
+  "key": "14f9024ebe74bcf159d5ba989d1050e6",
+  "sha256": "31cfe3dcca34be902991f18ed0e7ffe23f024ae766ed5ed48c5ea43cec8ac037",
   "slot": "sentence",
-  "text": "The vet reads the chip in ten seconds and the desk takes an hour"
+  "text": "The confession was two words long and ended the case"
  },
  "B2U34S-2-sentence.mp3": {
-  "bytes": 59812,
-  "key": "feb3b6591edb688a74147a8a0d20b113",
-  "sha256": "031efd0f5bf1caad6a3c1bb62ffccc1d3db9fbfbf92ae6fa0b1093cbccd73c73",
+  "bytes": 61066,
+  "key": "e611cd1fcc133359f45ff2d21944edd1",
+  "sha256": "b7f4082d12f8b3a259b10cc54caa47f06ad6e6e39918e96a2786d7c58573fafb",
   "slot": "sentence",
-  "text": "Lost property is kept for ninety days and then it is not kept"
+  "text": "The burden is not the loss but the four visits it takes to report it"
  },
  "B2U34S-20-sentence.mp3": {
-  "bytes": 62737,
-  "key": "1eff029b449fabe8db37f83d74988c4c",
-  "sha256": "b12a6ebdccadd4f6158a456f514464fc62fa28dff484501df23fb74f8f23c923",
+  "bytes": 51453,
+  "key": "48cf53144f2de101729959382cba2f8f",
+  "sha256": "9317fc0b577125d1b52db53a2c09f9d4e3f0b75310175b7f7d0b3592eb205ab2",
   "slot": "sentence",
-  "text": "The pound holds it for seven days and the seven days start at midnight"
+  "text": "The embarrassment of the second visit is worse than the loss"
  },
  "B2U34S-21-sentence.mp3": {
-  "bytes": 63991,
-  "key": "a478b3a4d351bb0239380ed708484cff",
-  "sha256": "fd1b1c142f56aff7279d1e4d1b10030aa5b83e44089178912bd76713097e1db0",
+  "bytes": 51035,
+  "key": "a2f8270aa60e221a402cfd3e55d93ec9",
+  "sha256": "bdefc922ec07ede0404b01bca524911bfb1f532a4e6349258af0cb61562c735c",
   "slot": "sentence",
-  "text": "The guard decides whether you look at the shelf, and the guard is not the clerk"
+  "text": "I am clumsy with gloves on, and that is how the ring went"
  },
  "B2U34S-22-sentence.mp3": {
-  "bytes": 52288,
-  "key": "3b2c09135f2254d6ecef3da7633cdae1",
-  "sha256": "b6db64591e2c882318838a5e7e1f820d51849e0af397a7b27837e4f0116afa51",
+  "bytes": 38496,
+  "key": "ba9cb94a9a1180d3068f6408160129d9",
+  "sha256": "f961a8b863a585308fec4d2314a1e7a53d5db9a24078198a83c91264ee7fd657",
   "slot": "sentence",
-  "text": "Theft changes the desk you go to and the form you fill in"
+  "text": "The burglar took the box and left the papers"
  },
  "B2U34S-23-sentence.mp3": {
-  "bytes": 56468,
-  "key": "dfb4f7f325afb50b824a1cfe2ee3df57",
-  "sha256": "609ea59fa73c818c8b40a4bade3bcba14091608fb6517acb72b6fcf736a0586f",
+  "bytes": 54796,
+  "key": "35dfe087e30e36cad793bb6fe110f208",
+  "sha256": "953b3c774ee89d11df1e3827fb7044e25c4e826b4392175f9e0563ba0801242e",
   "slot": "sentence",
-  "text": "The thief took the phone and left the bag, which is almost polite"
+  "text": "A burglary is a police matter, and a loss is a desk matter"
  },
  "B2U34S-24-sentence.mp3": {
-  "bytes": 53542,
-  "key": "5bb160c86be89caf77a06389e42d7329",
-  "sha256": "1303e02db9d24e2bc353853dd2ffba2b26614386144067395a02f3f30a7eaf4a",
+  "bytes": 51035,
+  "key": "3f53c941be0b10259bb5a1bc367427c8",
+  "sha256": "9478e5eaecc3c9ef47221e6a206f54a545b174cbd00b1d776f2f97d2571f8eba",
   "slot": "sentence",
-  "text": "To lose it is an accident; for someone to steal it is not"
+  "text": "Shoplifting is the one report the shop writes itself"
  },
  "B2U34S-25-sentence.mp3": {
-  "bytes": 65245,
-  "key": "848cf15698996994095c5e3654790fe6",
-  "sha256": "c1a4a87589108937d65a380aa0c2ac9c97ad59d0dc662520beb053fcf45702eb",
+  "bytes": 49781,
+  "key": "54dd1a79f9521210c7a9a9c885bae872",
+  "sha256": "415785e51ba0e6c7a3c6dffb2258584b0a0bcf4955522e3cb9a58176cad19a1b",
   "slot": "sentence",
-  "text": "The police write the report and the report is what the insurance needs"
+  "text": "Two men chased him and one of them came back with the scarf"
  },
  "B2U34S-26-sentence.mp3": {
-  "bytes": 51871,
-  "key": "642a762297e411b9c0e6760ce47bcd67",
-  "sha256": "3a6138c9f0dd28b5d1d6d2737698d77f3ee1071ee0d4a35094afbf071b0f6b45",
+  "bytes": 47691,
+  "key": "2d9f2f17054ed0cd61e13d8e14d304db",
+  "sha256": "437ab2e2f2f1fc1dc419ab6badbe62f93d9c2b263f59c4e6ab664ccf145d61e6",
   "slot": "sentence",
-  "text": "The clerk said hopeless, and then found it in the wrong box"
+  "text": "Do not flee with the bag: the camera is above the door"
  },
  "B2U34S-27-sentence.mp3": {
-  "bytes": 50199,
-  "key": "3ca1ad98023aaeaeea60d7d8b415d082",
-  "sha256": "54cd9cb4d0908b9ebfdd65ee4e8b1a936456c66ced97d95452af589f5ab7f33d",
+  "bytes": 47691,
+  "key": "04cf003cdf3f15341f7635c6b2797a29",
+  "sha256": "d3454997afc99b90da017e89d35563b7481092c0c44cc46166067339762cfcdd",
   "slot": "sentence",
-  "text": "The gratitude arrives as a card and a box of dates"
+  "text": "The thief got away with the case and not with the papers"
  },
  "B2U34S-28-sentence.mp3": {
-  "bytes": 58976,
-  "key": "d4c35c00ceece9f33fd517d0f5670200",
-  "sha256": "5b228919d7683a19254597580ee0923e6cea06d75e823577aae9285f8b4aaa8a",
+  "bytes": 63991,
+  "key": "42373dd24c36994f0b3f8eab40283022",
+  "sha256": "502575b8a36f588aa0b81e3d679e7f858322690a47b897040c64b01d5f2b12b5",
   "slot": "sentence",
-  "text": "The purse had the cards and no cash, which is the modern version"
+  "text": "You reclaim it at the same desk, with the same form, on a better day"
  },
  "B2U34S-29-sentence.mp3": {
-  "bytes": 63573,
-  "key": "26f4b0d6dd56f99c000ac364997ef64d",
-  "sha256": "28e9139770449525394d694999571b1b43a284554a6857b02107f49806d5f624",
+  "bytes": 56886,
+  "key": "6557289c41b15a365b97e0ef992d1fd9",
+  "sha256": "7301e06d4063742cf40b66133db155d915bca4ea28565610d835c0042dea9a22",
   "slot": "sentence",
-  "text": "The scarf sat in the box for ninety days and was claimed on the last one"
+  "text": "An abandoned coat sits on the shelf until the ninety days end"
  },
  "B2U34S-3-sentence.mp3": {
-  "bytes": 59394,
-  "key": "1deb8e4a6a853744074d474d5ae122dc",
-  "sha256": "e7ff4478b7afae36eb39874baf999ee76dba1db70bb0ca7d6cf5bf670ade9c3f",
+  "bytes": 65663,
+  "key": "a4b489b2fa3fa6825fd0f092adfffabe",
+  "sha256": "5de56d84cbbe395220b8b75a50ae46128311fba46b876f5e6821974e7ce0dcb3",
   "slot": "sentence",
-  "text": "The description said black bag, which describes one bag in four"
+  "text": "Her dilemma was simple: say all of it, or say the part that gets it back"
  },
  "B2U34S-30-sentence.mp3": {
-  "bytes": 56886,
-  "key": "bd57a26332c0d073a8679cc6cff12f06",
-  "sha256": "1b520feebd9eec4590188ee829307b831e71aa2f3dbb8c6ee832a3e9cad523c0",
+  "bytes": 44765,
+  "key": "5b72cf512174fc29f9d3eb40fbdadedc",
+  "sha256": "c4635052f441d68db1568444e735f8a60c5fc3c3dd8aa377a4368f6ab2087846",
   "slot": "sentence",
-  "text": "Every box has one glove, and the glove is always the left"
+  "text": "The bag vanished between the platform and the taxi"
  },
  "B2U34S-31-sentence.mp3": {
-  "bytes": 43929,
-  "key": "6ad8077ca3d9686e930945979e38fcbc",
-  "sha256": "2fbd4565730ebf10a573e9766076ae5f9e3c7427a9b775ce67eaebc287385cdf",
+  "bytes": 59812,
+  "key": "374487075e5051a0b2440f4e4cd935d8",
+  "sha256": "c73747a809913c62471295c7f802574614196c7094d3c700f19da796ae395945",
   "slot": "sentence",
-  "text": "Every item on the shelf has a number and no name"
+  "text": "Do not linger at the desk: the queue behind you is the same story"
  },
  "B2U34S-32-sentence.mp3": {
-  "bytes": 47691,
-  "key": "efd933f0a3a791da976b9395bc7c7f71",
-  "sha256": "22f5f94e893cd40eb453d18b6084ed553d89a9de8408a6f8d4cb7b7c05ad5b2f",
+  "bytes": 49363,
+  "key": "ca37f881d1afa3f90f6baa6709df4a9f",
+  "sha256": "d6ec9cf8dfeea7a1214ef99e360613587596ba6d5072e9ca0ebc47c5238971e5",
   "slot": "sentence",
-  "text": "I got it back in April and I have not lost it since"
+  "text": "He read the form impatiently and signed the wrong line"
  },
  "B2U34S-33-sentence.mp3": {
-  "bytes": 46855,
-  "key": "e2ec7f6527f4f189662bc10455cd0e39",
-  "sha256": "910d7094a507bd62cb33d8fb925a240e088ab7c4427a66729d35bb90882eb20f",
+  "bytes": 55214,
+  "key": "b77d48d47a2a7b4ddd413953d8fa1ecc",
+  "sha256": "76626f2a2a0d1150d4a3c776b965f89bd00c79c01fe88b4f2278c055fdb9de48",
   "slot": "sentence",
-  "text": "The dog got away at the gate and came back for dinner"
+  "text": "I got it back in April, and I have not let it out of the house since"
  },
  "B2U34S-4-sentence.mp3": {
-  "bytes": 67335,
-  "key": "7fbaa0d1b88e97f06d00571053d6b27a",
-  "sha256": "a75b91f89d307818e8aa3a27b943dc84a6a02eba0db93e932e6315880a594f12",
+  "bytes": 50617,
+  "key": "f6be9086b8b24b2b724e69b5e0f3284a",
+  "sha256": "e3f55c69e4ee565619dcd6a6f1dbb72002a468333733c71c0c7440cf1524706b",
   "slot": "sentence",
-  "text": "The serial number is the only part of a description that cannot be guessed"
+  "text": "You deserve an answer, and you may not deserve the refund"
  },
  "B2U34S-5-sentence.mp3": {
-  "bytes": 53124,
-  "key": "ccb1dd4020533eafae39a628107f4370",
-  "sha256": "94526b27e4827d512c22ddc3ea0310adbaf7b4cc1c8994897582618b52a95da1",
+  "bytes": 42675,
+  "key": "aca844f98f8e6f9955134327aa8df3f3",
+  "sha256": "855b6fc3846637cf0aabfa07513cbff3c5cd0adc5b7569af79d7e010861e76c9",
   "slot": "sentence",
-  "text": "The clerk has heard every description and believes none of them"
+  "text": "The shelf disappoints more people than the queue does"
  },
  "B2U34S-6-sentence.mp3": {
-  "bytes": 47691,
-  "key": "95767ffd4a92666391aa5817bb2323d2",
-  "sha256": "d84b6605525d7cbeb8b5e7597c98b45210ead1157ffd1731501452fa4662892a",
+  "bytes": 60230,
+  "key": "f32eb933a721fda22a022f35176de6a5",
+  "sha256": "80cf27fe7f399220fcd12be493d96920c75b9f7d634bd8b5a04eccbc775e9403",
   "slot": "sentence",
-  "text": "The system says nothing and the shelf says otherwise"
+  "text": "Every rule at the desk has one exception, and it is always yours"
  },
  "B2U34S-7-sentence.mp3": {
-  "bytes": 62319,
-  "key": "dba586786f82a8db8287fcde2aad367b",
-  "sha256": "0fcb4f52abbd1bc6239d4cd432736e61d4d7392c9ae4114651b05b8fa0e1b516",
+  "bytes": 52288,
+  "key": "1fda06d9e672a1d2d8b6cfdd88e2beb5",
+  "sha256": "67d79d9aa8ddb1a5f45f236158b23dcace7d5f52270589d2563ee929c813907e",
   "slot": "sentence",
-  "text": "Without the stamp the form is a page and with it the page is a claim"
+  "text": "Eventually the system found it in a room with no windows"
  },
  "B2U34S-8-sentence.mp3": {
-  "bytes": 64827,
-  "key": "01c3106a3b8288a81d5962600bd06382",
-  "sha256": "00f1d2cd6b2967d73cfd1aa371f1f6894749295237e07e93888cf0706c34ba70",
+  "bytes": 52706,
+  "key": "912df07d5f25bd286cdfccfe76350e05",
+  "sha256": "7b90e3b0290dc30426e4a4149217847c5d93e4b3164e197df7e9120cba858f46",
   "slot": "sentence",
-  "text": "We located it in the second warehouse and the second warehouse is closed"
+  "text": "Two identical umbrellas came in on the same wet day"
  },
  "B2U34S-9-sentence.mp3": {
-  "bytes": 41839,
-  "key": "9ffde3ea1f42e4bbe94f9bcf03180407",
-  "sha256": "15317bc46613ea9c311d4da0ee3cc75f61140d364bf5622df78df9160c3ed332",
+  "bytes": 51871,
+  "key": "9b14952b6d05df4c470ff73a9cbd41d6",
+  "sha256": "aff6d6aeccd287c8e66c2b5e49160589d7db5205da3c62b099b0895e059add38",
   "slot": "sentence",
-  "text": "To retrieve it you need the receipt and two hours"
+  "text": "A delicate thing is kept in a box and never on the shelf"
  }
 }

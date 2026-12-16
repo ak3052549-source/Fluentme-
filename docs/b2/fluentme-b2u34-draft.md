@@ -4,80 +4,80 @@
 ### Section 1 | الاستقبال
 Format: headword (POS) | intended sense | Arabic gloss | example.
 
-1. **lost** (adjective) | gone from where it was left, and not gone from the world | مفقود | Lost is a word the desk uses for a thing that is still somewhere.
-   - ar: "مفقود" كلمة يستخدمها المكتب لشيء ما زال في مكان ما.
-2. **property** (noun) | the word the desk uses instead of your things | ممتلكات | Lost property is kept for ninety days and then it is not kept.
-   - ar: تُحفظ الممتلكات المفقودة تسعين يومًا ثم لا تُحفظ.
-3. **description** (noun) | what it looked like, written by someone who was not there | وصف | The description said black bag, which describes one bag in four.
-   - ar: قال الوصف "حقيبة سوداء"، وهذا يصف حقيبة من كل أربع.
-4. **serial** (adjective) | the number that makes one of them different from the other thousand | رقم تسلسلي | The serial number is the only part of a description that cannot be guessed.
-   - ar: الرقم التسلسلي هو الجزء الوحيد من الوصف الذي لا يمكن تخمينه.
-5. **clerk** (noun) | the person behind the desk with the form | موظف الاستقبال | The clerk has heard every description and believes none of them.
-   - ar: سمع الموظف كل وصف ولا يصدّق أيًّا منها.
-6. **system** (noun) | the list that is searched instead of the shelves | نظام | The system says nothing and the shelf says otherwise.
-   - ar: يقول النظام "لا شيء" والرف يقول غير ذلك.
-7. **stamp** (noun) | the mark that turns a form into a claim | ختم | Without the stamp the form is a page and with it the page is a claim.
-   - ar: بلا الختم الاستمارة صفحة، ومعه تصبح مطالبة.
+1. **circumstance** (noun) | the facts around it: which counter, which day, who was on duty | ظرف | The circumstances decide whether the form is one page or four.
+   - ar: الظرف يحدد إن كانت الاستمارة صفحة أو أربعًا.
+2. **burden** (noun) | the weight of it, counted in forms and hours | عبء | The burden is not the loss but the four visits it takes to report it.
+   - ar: العبء ليس الفقد بل الزيارات الأربع التي يتطلبها التبليغ.
+3. **dilemma** (noun) | the choice with no good side | مأزق | Her dilemma was simple: say all of it, or say the part that gets it back.
+   - ar: كان مأزقها بسيطًا: تقول كل شيء أو تقول الجزء الذي يعيده.
+4. **deserve** (verb) | to have earned it, whether it is help or a fee | يستحق | You deserve an answer, and you may not deserve the refund.
+   - ar: أنت تستحق جوابًا، وربما لا تستحق المال.
+5. **disappoint** (verb) | to be told no after hoping | يخيّب | The shelf disappoints more people than the queue does.
+   - ar: الرف يخيّب أمل عدد من الناس أكثر مما يخيّبه الطابور.
+6. **exception** (noun) | the case the rule was not written for | استثناء | Every rule at the desk has one exception, and it is always yours.
+   - ar: لكل قاعدة في المكتب استثناء واحد، وهو دائمًا استثناؤك.
+7. **eventually** (adverb) | after a long wait, and not never | في النهاية | Eventually the system found it in a room with no windows.
+   - ar: في النهاية وجده النظام في غرفة بلا نوافذ.
+### Section 2 | الوصف
 
-### Section 2 | البحث
-8. **locate** (verb) | to find where it is, without going there yet | يحدّد الموقع | We located it in the second warehouse and the second warehouse is closed.
-   - ar: حدّدنا موقعه في المخزن الثاني، والمخزن الثاني مغلق.
-9. **retrieve** (verb) | to go and get it back | يستعيد | To retrieve it you need the receipt and two hours.
-   - ar: لتستعيده تحتاج الإيصال وساعتين.
-10. **found** (verb) | the past of find, and the word written on the envelope | عُثر عليه | Found is written on the envelope and nobody signs the other side.
-   - ar: "عُثر عليه" مكتوب على الظرف، ولا أحد يوقّع على الوجه الآخر.
-11. **belong** (verb) | to be somebody's, and to be provable | يعود إلى | It may belong to you and you still have to prove it.
-   - ar: قد يعود إليك، ومع ذلك عليك أن تثبت ذلك.
-12. **drop** (verb) | to lose it without noticing, in one second | يُسقِط | I dropped it between the gate and the taxi, which is nine metres of city.
-   - ar: أسقطته بين البوابة وسيارة الأجرة، وهذه تسعة أمتار من المدينة.
-13. **accidentally** (adverb) | in the way that is nobody's fault and everybody's problem | عن غير قصد | He accidentally left it on the seat, and the seat was cleaned at six.
-   - ar: تركه على المقعد عن غير قصد، والمقعد نُظّف السادسة.
-14. **possession** (noun) | what the law calls the thing in your bag | حيازة | Possession is a word that arrives when the police arrive.
-   - ar: الحيازة كلمة تصل حين تصل الشرطة.
+8. **identical** (adjective) | the same in every part | متطابق | Two identical umbrellas came in on the same wet day.
+   - ar: وصلت مظلتان متطابقتان في اليوم الماطر نفسه.
+9. **delicate** (adjective) | easy to break, so the desk keeps it in a box | هشّ | A delicate thing is kept in a box and never on the shelf.
+   - ar: الشيء الهشّ يُحفظ في صندوق ولا يوضع على الرف أبدًا.
+10. **flawless** (adjective) | no scratch, no mark, no wear | بلا عيب | A flawless description matches a thousand things.
+   - ar: الوصف الذي بلا عيب ينطبق على ألف شيء.
+11. **fasten** (verb) | to close or join it so that it does not come open | يثبّت | Fasten the strap before the bag goes on the rack.
+   - ar: ثبّت الحزام قبل أن تضع الحقيبة على الرف.
+12. **inscribe** (verb) | to cut or write a name into it | ينقش | He had his number inscribed inside the lid.
+   - ar: كان قد نقش رقمه داخل الغطاء.
+13. **identification** (noun) | what you show to prove who you are | إثبات الهوية | Without identification the desk cannot release anything.
+   - ar: بلا إثبات الهوية لا يستطيع المكتب تسليم أي شيء.
+14. **neglect** (noun) | the care you did not take | إهمال | The report says neglect, and the word costs you the fee.
+   - ar: يقول التقرير إهمال، وهذه الكلمة تكلفك الرسم.
+### Section 3 | الشك
 
-### Section 3 | الحظيرة
-15. **pet** (noun) | the animal that is family and property at once | حيوان أليف | A pet is the only property that is collected in person and recognised by voice.
-   - ar: الحيوان الأليف هو الممتلك الوحيد الذي يُستلم شخصيًا ويُعرف بالصوت.
-16. **owner** (noun) | the person the animal is registered to | صاحب | The owner on the chip is not always the person who is looking.
-   - ar: الصاحب المسجّل في الشريحة ليس دائمًا الشخص الذي يبحث.
-17. **collar** (noun) | the band with the name on it | طوق | The collar had a name on it and the name had moved.
-   - ar: كان على الطوق اسم، والاسم كان قد انتقل.
-18. **leash** (noun) | what the dog was not on when it went | رباط | The leash was in her hand and the dog was not on it.
-   - ar: كان الرباط في يدها والكلب لم يكن عليه.
-19. **vet** (noun) | the person who reads the chip | طبيب بيطري | The vet reads the chip in ten seconds and the desk takes an hour.
-   - ar: يقرأ الطبيب البيطري الشريحة في عشر ثوانٍ ويأخذ المكتب ساعة.
-20. **pound** (noun) | the place the dog is held until somebody comes | حظيرة الحيوانات | The pound holds it for seven days and the seven days start at midnight.
-   - ar: تحتفظ الحظيرة به سبعة أيام، والسبعة تبدأ من منتصف الليل.
-21. **guard** (noun) | the person who decides whether you may look at the shelf | حارس | The guard decides whether you look at the shelf, and the guard is not the clerk.
-   - ar: الحارس يقرّر إن كنت تنظر إلى الرف، والحارس ليس الموظف.
-
+15. **suspicion** (noun) | the feeling that the story is true but not complete | شكّ | The clerk's suspicion was not of the story but of the timing.
+   - ar: لم يكن شكّ الموظف في القصة بل في التوقيت.
+16. **suspect** (verb) | to think it without being able to say it | يشكّ في | I suspect the second man knew the bag was there.
+   - ar: أنا أشكّ في أن الرجل الثاني كان يعرف أن الحقيبة هناك.
+17. **deceive** (verb) | to make someone believe what is not true | يخدع | Do not deceive the desk: the number is on the receipt.
+   - ar: لا تخدع المكتب: الرقم موجود على الإيصال.
+18. **confess** (verb) | to say it at last, against yourself | يعترف | He confessed at the second visit, and the fee was cancelled.
+   - ar: اعترف في الزيارة الثانية، وأُلغي الرسم.
+19. **confession** (noun) | the words that come after the silence | اعتراف | The confession was two words long and ended the case.
+   - ar: كان الاعتراف كلمتين وأنهى القضية.
+20. **embarrassment** (noun) | the feeling that makes people look at the floor | إحراج | The embarrassment of the second visit is worse than the loss.
+   - ar: إحراج الزيارة الثانية أسوأ من الفقد.
+21. **clumsy** (adjective) | losing things by moving badly, not by bad luck | أخرق | I am clumsy with gloves on, and that is how the ring went.
+   - ar: أنا أخرق وأنا أرتدي القفازات، وهكذا ضاع الخاتم.
 ### Section 4 | السرقة
-22. **theft** (noun) | the report that changes a lost thing into a crime | سرقة | Theft changes the desk you go to and the form you fill in.
-   - ar: السرقة تغيّر المكتب الذي تذهب إليه والاستمارة التي تملؤها.
-23. **thief** (noun) | the person the report is about, usually unknown | سارق | The thief took the phone and left the bag, which is almost polite.
-   - ar: أخذ السارق الهاتف وترك الحقيبة، وهذا لطف تقريبًا.
-24. **steal** (verb) | to take it on purpose, which is the difference | يسرق | To lose it is an accident; for someone to steal it is not.
-   - ar: أن تفقده حادث؛ وأن يُؤخذ منك ليس كذلك.
-25. **police** (noun) | the number you call when the word changes | شرطة | The police write the report and the report is what the insurance needs.
-   - ar: تكتب الشرطة المحضر، والمحضر هو ما تحتاجه شركة التأمين.
-26. **hopeless** (adjective) | what the desk says when the system has nothing | ميئوس منه | The clerk said hopeless, and then found it in the wrong box.
-   - ar: قال الموظف "ميئوس منه"، ثم وجده في الصندوق الخطأ.
-27. **gratitude** (noun) | what people write on the card after the thing comes back | امتنان | The gratitude arrives as a card and a box of dates.
-   - ar: يصل الامتنان كبطاقة وعلبة تمر.
 
+22. **burglar** (noun) | the one who came in while the house was asleep | سارق | The burglar took the box and left the papers.
+   - ar: أخذ السارق الصندوق وترك الأوراق.
+23. **burglary** (noun) | the crime at the house, named after the house and not the person | سرقة بالدخول | A burglary is a police matter, and a loss is a desk matter.
+   - ar: السرقة بالدخول شأن شرطة، والفقد شأن مكتب.
+24. **shoplifting** (noun) | taking from a shop without paying | سرقة من متجر | Shoplifting is the one report the shop writes itself.
+   - ar: سرقة المتجر هي التقرير الوحيد الذي يكتبه المتجر بنفسه.
+25. **chase** (verb) | to run after it, and usually to lose it | يطارد | Two men chased him and one of them came back with the scarf.
+   - ar: طارده رجلان وعاد أحدهما بالوشاح.
+26. **flee** (verb) | to leave at speed because staying is worse | يفرّ | Do not flee with the bag: the camera is above the door.
+   - ar: فرّ عبر موقف السيارات وترك المظلة.
+27. **get away** (phrasal verb) | to escape, and to leave with the thing | يفلت | The thief got away with the case and not with the papers.
+   - ar: أفلت اللص بالحقيبة لا بالأوراق.
 ### Section 5 | العودة
-28. **purse** (noun) | the small thing with the cards in it | محفظة نسائية | The purse had the cards and no cash, which is the modern version.
-   - ar: كانت في المحفظة البطاقات وبلا نقود، وهذه هي النسخة الحديثة.
-29. **scarf** (noun) | the thing left on the seat that nobody claims | وشاح | The scarf sat in the box for ninety days and was claimed on the last one.
-   - ar: بقي الوشاح في الصندوق تسعين يومًا وطُولب به في اليوم الأخير.
-30. **glove** (noun) | the single one in the box that will never be claimed | قفاز | Every box has one glove, and the glove is always the left.
-   - ar: في كل صندوق قفاز واحد، والقفاز دائمًا الأيسر.
-31. **item** (noun) | one thing on the shelf, counted and numbered | غرض | Every item on the shelf has a number and no name.
-   - ar: لكل غرض على الرف رقم وبلا اسم.
-32. **get back** (phrasal verb) | to have it again after losing it | يستردّ | I got it back in April and I have not lost it since.
-   - ar: استرددته في أبريل ولم أفقده منذ ذلك الحين.
-33. **get away** (phrasal verb) | to escape, said of a person or an animal | يهرب | The dog got away at the gate and came back for dinner.
-   - ar: هرب الكلب عند البوابة وعاد لتناول العشاء.
+
+28. **reclaim** (verb) | to ask for it back formally and to get it | يستردّ | You reclaim it at the same desk, with the same form, on a better day.
+   - ar: تستردّه من المكتب نفسه وبالاستمارة نفسها في يوم أفضل.
+29. **abandoned** (adjective) | left and never looked for | متروك | An abandoned coat sits on the shelf until the ninety days end.
+   - ar: معطف متروك يبقى على الرف حتى تنتهي التسعون يومًا.
+30. **vanish** (verb) | to go without a trace | يتلاشى | The bag vanished between the platform and the taxi.
+   - ar: تلاشت الحقيبة بين الرصيف وسيارة الأجرة.
+31. **linger** (verb) | to stay longer than you should | يتمهّل | Do not linger at the desk: the queue behind you is the same story.
+   - ar: لا تتمعّل عند المكتب: الطابور خلفك هو القصة نفسها.
+32. **impatiently** (adverb) | in the way of someone watching the clock | بنفاد صبر | He read the form impatiently and signed the wrong line.
+   - ar: قرأ الاستمارة بنفاد صبر ووقّع في السطر الخطأ.
+33. **get back** (phrasal verb) | to have it again after losing it | يستعيد | I got it back in April, and I have not let it out of the house since.
+   - ar: استعدته في أبريل، ولم أخرجه من البيت منذ ذلك الحين.
 
 ### One pattern box | give back
 **give back** | يعيد
@@ -176,20 +176,18 @@ _Friday, the same desk, and a woman who has come back for a scarf._
 ### Unit exam | 13 items
 Answer key is for review, not shown during the exam. The listening items refer to the three scripts above.
 
-**Vocabulary (6)**
-
-1. ___ property is kept for ninety days and then it is not kept.
-   A. Lost · B. Serial · C. Hopeless · D. Gratitude
-2. The ___ number is the only part of a description that cannot be guessed.
-   A. serial · B. collar · C. purse · D. detail
-3. The ___ says nothing and the shelf says otherwise.
-   A. clerk · B. system · C. stamp · D. guard
-4. The ___ holds the dog for seven days, and the seven days start at midnight.
-   A. leash · B. vet · C. pound · D. collar
-5. ___ changes the desk you go to and the form you fill in.
-   A. Theft · B. Gratitude · C. Property · D. Detail
-6. Each ___ in the bag was listed on the form, down to the smallest.
-   A. item · B. glove · C. scarf · D. stamp
+1. Two ___ umbrellas came in on the same wet day, and only one of them is hers.
+   A. identical · B. delicate · C. abandoned · D. impatient
+2. The ___ is not the loss but the four visits it takes to report it.
+   A. exception · B. dilemma · C. burden · D. neglect
+3. Her ___ was simple: say all of it, or say the part that gets it back.
+   A. suspicion · B. dilemma · C. confession · D. identification
+4. He had his number ___ inside the lid, which no other owner could copy.
+   A. fastened · B. chased · C. reclaimed · D. inscribed
+5. He ___ at the second visit, and the fee was cancelled.
+   A. confessed · B. deceived · C. suspected · D. lingered
+6. The bag ___ between the platform and the taxi, and nobody saw it go.
+   A. lingered · B. fled · C. vanished · D. chased
 
 **Grammar (2)**
 

@@ -3,632 +3,632 @@
     "word_clips": [
         {
             "file": "public/wordaudio/B2U34-1-natural.mp3",
-            "text": "lost",
+            "text": "circumstance",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "lˈɔst"
+            "phonemes": "sˈɜːkəmstˌæns"
         },
         {
             "file": "public/wordaudio/B2U34-1-slow.mp3",
-            "text": "lost",
+            "text": "circumstance",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "lˈɔst"
+            "phonemes": "sˈɜːkəmstˌæns"
         },
         {
             "file": "public/wordaudio/B2U34-2-natural.mp3",
-            "text": "property",
+            "text": "burden",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pɹˈɑːpɚɾi"
+            "phonemes": "bˈɜːdən"
         },
         {
             "file": "public/wordaudio/B2U34-2-slow.mp3",
-            "text": "property",
+            "text": "burden",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pɹˈɑːpɚɾi"
+            "phonemes": "bˈɜːdən"
         },
         {
             "file": "public/wordaudio/B2U34-3-natural.mp3",
-            "text": "description",
+            "text": "dilemma",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "dᵻskɹˈɪpʃən"
+            "phonemes": "dᵻlˈɛmə"
         },
         {
             "file": "public/wordaudio/B2U34-3-slow.mp3",
-            "text": "description",
+            "text": "dilemma",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "dᵻskɹˈɪpʃən"
+            "phonemes": "dᵻlˈɛmə"
         },
         {
             "file": "public/wordaudio/B2U34-4-natural.mp3",
-            "text": "serial",
+            "text": "deserve",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˈɪɹiəl"
+            "phonemes": "dɪzˈɜːv"
         },
         {
             "file": "public/wordaudio/B2U34-4-slow.mp3",
-            "text": "serial",
+            "text": "deserve",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˈɪɹiəl"
+            "phonemes": "dɪzˈɜːv"
         },
         {
             "file": "public/wordaudio/B2U34-5-natural.mp3",
-            "text": "clerk",
+            "text": "disappoint",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "klˈɜːk"
+            "phonemes": "dˌɪsɐpˈɔɪnt"
         },
         {
             "file": "public/wordaudio/B2U34-5-slow.mp3",
-            "text": "clerk",
+            "text": "disappoint",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "klˈɜːk"
+            "phonemes": "dˌɪsɐpˈɔɪnt"
         },
         {
             "file": "public/wordaudio/B2U34-6-natural.mp3",
-            "text": "system",
+            "text": "exception",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˈɪstəm"
+            "phonemes": "ɛksˈɛpʃən"
         },
         {
             "file": "public/wordaudio/B2U34-6-slow.mp3",
-            "text": "system",
+            "text": "exception",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˈɪstəm"
+            "phonemes": "ɛksˈɛpʃən"
         },
         {
             "file": "public/wordaudio/B2U34-7-natural.mp3",
-            "text": "stamp",
+            "text": "eventually",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "stˈæmp"
+            "phonemes": "ᵻvˈɛntʃuːəli"
         },
         {
             "file": "public/wordaudio/B2U34-7-slow.mp3",
-            "text": "stamp",
+            "text": "eventually",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "stˈæmp"
+            "phonemes": "ᵻvˈɛntʃuːəli"
         },
         {
             "file": "public/wordaudio/B2U34-8-natural.mp3",
-            "text": "locate",
+            "text": "identical",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "loʊkˈeɪt"
+            "phonemes": "aɪdˈɛntɪkəl"
         },
         {
             "file": "public/wordaudio/B2U34-8-slow.mp3",
-            "text": "locate",
+            "text": "identical",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "loʊkˈeɪt"
+            "phonemes": "aɪdˈɛntɪkəl"
         },
         {
             "file": "public/wordaudio/B2U34-9-natural.mp3",
-            "text": "retrieve",
+            "text": "delicate",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɹᵻtɹˈiːv"
+            "phonemes": "dˈɛlᵻkət"
         },
         {
             "file": "public/wordaudio/B2U34-9-slow.mp3",
-            "text": "retrieve",
+            "text": "delicate",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɹᵻtɹˈiːv"
+            "phonemes": "dˈɛlᵻkət"
         },
         {
             "file": "public/wordaudio/B2U34-10-natural.mp3",
-            "text": "found",
+            "text": "flawless",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "fˈaʊnd"
+            "phonemes": "flˈɔːləs"
         },
         {
             "file": "public/wordaudio/B2U34-10-slow.mp3",
-            "text": "found",
+            "text": "flawless",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "fˈaʊnd"
+            "phonemes": "flˈɔːləs"
         },
         {
             "file": "public/wordaudio/B2U34-11-natural.mp3",
-            "text": "belong",
+            "text": "fasten",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "bᵻlˈɔŋ"
+            "phonemes": "fˈæsən"
         },
         {
             "file": "public/wordaudio/B2U34-11-slow.mp3",
-            "text": "belong",
+            "text": "fasten",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "bᵻlˈɔŋ"
+            "phonemes": "fˈæsən"
         },
         {
             "file": "public/wordaudio/B2U34-12-natural.mp3",
-            "text": "drop",
+            "text": "inscribe",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "dɹˈɑːp"
+            "phonemes": "ɪnskɹˈaɪb"
         },
         {
             "file": "public/wordaudio/B2U34-12-slow.mp3",
-            "text": "drop",
+            "text": "inscribe",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "dɹˈɑːp"
+            "phonemes": "ɪnskɹˈaɪb"
         },
         {
             "file": "public/wordaudio/B2U34-13-natural.mp3",
-            "text": "accidentally",
+            "text": "identification",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˌæksɪdˈɛntəli"
+            "phonemes": "aɪdˈɛntɪfɪkˈeɪʃən"
         },
         {
             "file": "public/wordaudio/B2U34-13-slow.mp3",
-            "text": "accidentally",
+            "text": "identification",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˌæksɪdˈɛntəli"
+            "phonemes": "aɪdˈɛntɪfɪkˈeɪʃən"
         },
         {
             "file": "public/wordaudio/B2U34-14-natural.mp3",
-            "text": "possession",
+            "text": "neglect",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pəzˈɛʃən"
+            "phonemes": "nᵻɡlˈɛkt"
         },
         {
             "file": "public/wordaudio/B2U34-14-slow.mp3",
-            "text": "possession",
+            "text": "neglect",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pəzˈɛʃən"
+            "phonemes": "nᵻɡlˈɛkt"
         },
         {
             "file": "public/wordaudio/B2U34-15-natural.mp3",
-            "text": "pet",
+            "text": "suspicion",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pˈɛt"
+            "phonemes": "səspˈɪʃən"
         },
         {
             "file": "public/wordaudio/B2U34-15-slow.mp3",
-            "text": "pet",
+            "text": "suspicion",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pˈɛt"
+            "phonemes": "səspˈɪʃən"
         },
         {
             "file": "public/wordaudio/B2U34-16-natural.mp3",
-            "text": "owner",
+            "text": "suspect",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈoʊnɚ"
+            "phonemes": "səspˈɛkt"
         },
         {
             "file": "public/wordaudio/B2U34-16-slow.mp3",
-            "text": "owner",
+            "text": "suspect",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈoʊnɚ"
+            "phonemes": "səspˈɛkt"
         },
         {
             "file": "public/wordaudio/B2U34-17-natural.mp3",
-            "text": "collar",
+            "text": "deceive",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kˈɑːlɚ"
+            "phonemes": "dᵻsˈiːv"
         },
         {
             "file": "public/wordaudio/B2U34-17-slow.mp3",
-            "text": "collar",
+            "text": "deceive",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kˈɑːlɚ"
+            "phonemes": "dᵻsˈiːv"
         },
         {
             "file": "public/wordaudio/B2U34-18-natural.mp3",
-            "text": "leash",
+            "text": "confess",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "lˈiːʃ"
+            "phonemes": "kənfˈɛs"
         },
         {
             "file": "public/wordaudio/B2U34-18-slow.mp3",
-            "text": "leash",
+            "text": "confess",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "lˈiːʃ"
+            "phonemes": "kənfˈɛs"
         },
         {
             "file": "public/wordaudio/B2U34-19-natural.mp3",
-            "text": "vet",
+            "text": "confession",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "vˈɛt"
+            "phonemes": "kənfˈɛʃən"
         },
         {
             "file": "public/wordaudio/B2U34-19-slow.mp3",
-            "text": "vet",
+            "text": "confession",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "vˈɛt"
+            "phonemes": "kənfˈɛʃən"
         },
         {
             "file": "public/wordaudio/B2U34-20-natural.mp3",
-            "text": "pound",
+            "text": "embarrassment",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pˈaʊnd"
+            "phonemes": "ɛmbˈæɹəsmənt"
         },
         {
             "file": "public/wordaudio/B2U34-20-slow.mp3",
-            "text": "pound",
+            "text": "embarrassment",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pˈaʊnd"
+            "phonemes": "ɛmbˈæɹəsmənt"
         },
         {
             "file": "public/wordaudio/B2U34-21-natural.mp3",
-            "text": "guard",
+            "text": "clumsy",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɡˈɑːɹd"
+            "phonemes": "klˈʌmzi"
         },
         {
             "file": "public/wordaudio/B2U34-21-slow.mp3",
-            "text": "guard",
+            "text": "clumsy",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɡˈɑːɹd"
+            "phonemes": "klˈʌmzi"
         },
         {
             "file": "public/wordaudio/B2U34-22-natural.mp3",
-            "text": "theft",
+            "text": "burglar",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "θˈɛft"
+            "phonemes": "bˈɜːɡlɚ"
         },
         {
             "file": "public/wordaudio/B2U34-22-slow.mp3",
-            "text": "theft",
+            "text": "burglar",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "θˈɛft"
+            "phonemes": "bˈɜːɡlɚ"
         },
         {
             "file": "public/wordaudio/B2U34-23-natural.mp3",
-            "text": "thief",
+            "text": "burglary",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "θˈiːf"
+            "phonemes": "bˈɜːɡlɚɹi"
         },
         {
             "file": "public/wordaudio/B2U34-23-slow.mp3",
-            "text": "thief",
+            "text": "burglary",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "θˈiːf"
+            "phonemes": "bˈɜːɡlɚɹi"
         },
         {
             "file": "public/wordaudio/B2U34-24-natural.mp3",
-            "text": "steal",
+            "text": "shoplifting",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "stˈiːl"
+            "phonemes": "ʃˈɑːplɪftɪŋ"
         },
         {
             "file": "public/wordaudio/B2U34-24-slow.mp3",
-            "text": "steal",
+            "text": "shoplifting",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "stˈiːl"
+            "phonemes": "ʃˈɑːplɪftɪŋ"
         },
         {
             "file": "public/wordaudio/B2U34-25-natural.mp3",
-            "text": "police",
+            "text": "chase",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pəlˈiːs"
+            "phonemes": "tʃˈeɪs"
         },
         {
             "file": "public/wordaudio/B2U34-25-slow.mp3",
-            "text": "police",
+            "text": "chase",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pəlˈiːs"
+            "phonemes": "tʃˈeɪs"
         },
         {
             "file": "public/wordaudio/B2U34-26-natural.mp3",
-            "text": "hopeless",
+            "text": "flee",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "hˈoʊpləs"
+            "phonemes": "flˈiː"
         },
         {
             "file": "public/wordaudio/B2U34-26-slow.mp3",
-            "text": "hopeless",
+            "text": "flee",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "hˈoʊpləs"
+            "phonemes": "flˈiː"
         },
         {
             "file": "public/wordaudio/B2U34-27-natural.mp3",
-            "text": "gratitude",
+            "text": "get away",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɡɹˈæɾɪtˌuːd"
+            "phonemes": "ɡɛt ɐwˈeɪ"
         },
         {
             "file": "public/wordaudio/B2U34-27-slow.mp3",
-            "text": "gratitude",
+            "text": "get away",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɡɹˈæɾɪtˌuːd"
+            "phonemes": "ɡɛt ɐwˈeɪ"
         },
         {
             "file": "public/wordaudio/B2U34-28-natural.mp3",
-            "text": "purse",
+            "text": "reclaim",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pˈɜːs"
+            "phonemes": "ɹᵻklˈeɪm"
         },
         {
             "file": "public/wordaudio/B2U34-28-slow.mp3",
-            "text": "purse",
+            "text": "reclaim",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pˈɜːs"
+            "phonemes": "ɹᵻklˈeɪm"
         },
         {
             "file": "public/wordaudio/B2U34-29-natural.mp3",
-            "text": "scarf",
+            "text": "abandoned",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "skˈɑːɹf"
+            "phonemes": "ɐbˈændənd"
         },
         {
             "file": "public/wordaudio/B2U34-29-slow.mp3",
-            "text": "scarf",
+            "text": "abandoned",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "skˈɑːɹf"
+            "phonemes": "ɐbˈændənd"
         },
         {
             "file": "public/wordaudio/B2U34-30-natural.mp3",
-            "text": "glove",
+            "text": "vanish",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɡlˈʌv"
+            "phonemes": "vˈænɪʃ"
         },
         {
             "file": "public/wordaudio/B2U34-30-slow.mp3",
-            "text": "glove",
+            "text": "vanish",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɡlˈʌv"
+            "phonemes": "vˈænɪʃ"
         },
         {
             "file": "public/wordaudio/B2U34-31-natural.mp3",
-            "text": "item",
+            "text": "linger",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈaɪɾəm"
+            "phonemes": "lˈɪŋɡɚ"
         },
         {
             "file": "public/wordaudio/B2U34-31-slow.mp3",
-            "text": "item",
+            "text": "linger",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈaɪɾəm"
+            "phonemes": "lˈɪŋɡɚ"
         },
         {
             "file": "public/wordaudio/B2U34-32-natural.mp3",
-            "text": "get back",
+            "text": "impatiently",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɡɛt bˈæk"
+            "phonemes": "ɪmpˈeɪʃəntli"
         },
         {
             "file": "public/wordaudio/B2U34-32-slow.mp3",
+            "text": "impatiently",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmpˈeɪʃəntli"
+        },
+        {
+            "file": "public/wordaudio/B2U34-33-natural.mp3",
+            "text": "get back",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɛt bˈæk"
+        },
+        {
+            "file": "public/wordaudio/B2U34-33-slow.mp3",
             "text": "get back",
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "ɡɛt bˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U34-33-natural.mp3",
-            "text": "get away",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɡɛt ɐwˈeɪ"
-        },
-        {
-            "file": "public/wordaudio/B2U34-33-slow.mp3",
-            "text": "get away",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɡɛt ɐwˈeɪ"
         }
     ],
     "gloss_clips": [],
     "sentence_clips": [
         {
             "file": "public/wordaudio/B2U34S-1-sentence.mp3",
-            "text": "Lost is a word the desk uses for a thing that is still somewhere",
+            "text": "The circumstances decide whether the form is one page or four",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-2-sentence.mp3",
-            "text": "Lost property is kept for ninety days and then it is not kept",
+            "text": "The burden is not the loss but the four visits it takes to report it",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-3-sentence.mp3",
-            "text": "The description said black bag, which describes one bag in four",
+            "text": "Her dilemma was simple: say all of it, or say the part that gets it back",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-4-sentence.mp3",
-            "text": "The serial number is the only part of a description that cannot be guessed",
+            "text": "You deserve an answer, and you may not deserve the refund",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-5-sentence.mp3",
-            "text": "The clerk has heard every description and believes none of them",
+            "text": "The shelf disappoints more people than the queue does",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-6-sentence.mp3",
-            "text": "The system says nothing and the shelf says otherwise",
+            "text": "Every rule at the desk has one exception, and it is always yours",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-7-sentence.mp3",
-            "text": "Without the stamp the form is a page and with it the page is a claim",
+            "text": "Eventually the system found it in a room with no windows",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-8-sentence.mp3",
-            "text": "We located it in the second warehouse and the second warehouse is closed",
+            "text": "Two identical umbrellas came in on the same wet day",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-9-sentence.mp3",
-            "text": "To retrieve it you need the receipt and two hours",
+            "text": "A delicate thing is kept in a box and never on the shelf",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-10-sentence.mp3",
-            "text": "Found is written on the envelope and nobody signs the other side",
+            "text": "A flawless description matches a thousand things",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-11-sentence.mp3",
-            "text": "It may belong to you and you still have to prove it",
+            "text": "Fasten the strap before the bag goes on the rack",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-12-sentence.mp3",
-            "text": "I dropped it between the gate and the taxi, which is nine metres of city",
+            "text": "He had his number inscribed inside the lid",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-13-sentence.mp3",
-            "text": "He accidentally left it on the seat, and the seat was cleaned at six",
+            "text": "Without identification the desk cannot release anything",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-14-sentence.mp3",
-            "text": "Possession is a word that arrives when the police arrive",
+            "text": "The report says neglect, and the word costs you the fee",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-15-sentence.mp3",
-            "text": "A pet is the only property that is collected in person and recognised by voice",
+            "text": "The clerk's suspicion was not of the story but of the timing",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-16-sentence.mp3",
-            "text": "The owner on the chip is not always the person who is looking",
+            "text": "I suspect the second man knew the bag was there",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-17-sentence.mp3",
-            "text": "The collar had a name on it and the name had moved",
+            "text": "Do not deceive the desk: the number is on the receipt",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-18-sentence.mp3",
-            "text": "The leash was in her hand and the dog was not on it",
+            "text": "He confessed at the second visit, and the fee was cancelled",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-19-sentence.mp3",
-            "text": "The vet reads the chip in ten seconds and the desk takes an hour",
+            "text": "The confession was two words long and ended the case",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-20-sentence.mp3",
-            "text": "The pound holds it for seven days and the seven days start at midnight",
+            "text": "The embarrassment of the second visit is worse than the loss",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-21-sentence.mp3",
-            "text": "The guard decides whether you look at the shelf, and the guard is not the clerk",
+            "text": "I am clumsy with gloves on, and that is how the ring went",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-22-sentence.mp3",
-            "text": "Theft changes the desk you go to and the form you fill in",
+            "text": "The burglar took the box and left the papers",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-23-sentence.mp3",
-            "text": "The thief took the phone and left the bag, which is almost polite",
+            "text": "A burglary is a police matter, and a loss is a desk matter",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-24-sentence.mp3",
-            "text": "To lose it is an accident; for someone to steal it is not",
+            "text": "Shoplifting is the one report the shop writes itself",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-25-sentence.mp3",
-            "text": "The police write the report and the report is what the insurance needs",
+            "text": "Two men chased him and one of them came back with the scarf",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-26-sentence.mp3",
-            "text": "The clerk said hopeless, and then found it in the wrong box",
+            "text": "Do not flee with the bag: the camera is above the door",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-27-sentence.mp3",
-            "text": "The gratitude arrives as a card and a box of dates",
+            "text": "The thief got away with the case and not with the papers",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-28-sentence.mp3",
-            "text": "The purse had the cards and no cash, which is the modern version",
+            "text": "You reclaim it at the same desk, with the same form, on a better day",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-29-sentence.mp3",
-            "text": "The scarf sat in the box for ninety days and was claimed on the last one",
+            "text": "An abandoned coat sits on the shelf until the ninety days end",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-30-sentence.mp3",
-            "text": "Every box has one glove, and the glove is always the left",
+            "text": "The bag vanished between the platform and the taxi",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-31-sentence.mp3",
-            "text": "Every item on the shelf has a number and no name",
+            "text": "Do not linger at the desk: the queue behind you is the same story",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-32-sentence.mp3",
-            "text": "I got it back in April and I have not lost it since",
+            "text": "He read the form impatiently and signed the wrong line",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U34S-33-sentence.mp3",
-            "text": "The dog got away at the gate and came back for dinner",
+            "text": "I got it back in April, and I have not let it out of the house since",
             "voice": "af_heart"
         }
     ],

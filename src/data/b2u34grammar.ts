@@ -30,10 +30,7 @@ export const B2U34_GRAMMAR = [
         ],
         "example": "It is worth asking the guard before the queue. / The purse is worth nothing and the cards are worth a week. / The trip was worthwhile, and the wait was not.",
         "common_mistake_ar": "الخطأ|\nIt is worth to go to the second desk.\nالصواب|\nIt is worth going to the second desk.\n",
-        "words_used": [
-            "B2U34-21",
-            "B2U34-28"
-        ],
+        "words_used": [],
         "exercises": [
             {
                 "kind": "choice",

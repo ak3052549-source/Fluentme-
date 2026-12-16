@@ -4,12 +4,12 @@ export const B2U34_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ property is kept for ninety days and then it is not kept.",
+        "prompt": "Two ___ umbrellas came in on the same wet day, and only one of them is hers.",
         "options": [
-            "Lost",
-            "Serial",
-            "Hopeless",
-            "Gratitude"
+            "identical",
+            "delicate",
+            "abandoned",
+            "impatient"
         ],
         "answer": 0,
         "why": "Lost property is kept for ninety days and then it is not kept."
@@ -17,25 +17,25 @@ export const B2U34_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ number is the only part of a description that cannot be guessed.",
+        "prompt": "The ___ is not the loss but the four visits it takes to report it.",
         "options": [
-            "serial",
-            "collar",
-            "purse",
-            "detail"
+            "exception",
+            "dilemma",
+            "burden",
+            "neglect"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The serial number is the part of a description that cannot be guessed."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ says nothing and the shelf says otherwise.",
+        "prompt": "Her ___ was simple: say all of it, or say the part that gets it back.",
         "options": [
-            "clerk",
-            "system",
-            "stamp",
-            "guard"
+            "suspicion",
+            "dilemma",
+            "confession",
+            "identification"
         ],
         "answer": 1,
         "why": "The system is the list that is searched instead of the shelves."
@@ -43,25 +43,25 @@ export const B2U34_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ holds the dog for seven days, and the seven days start at midnight.",
+        "prompt": "He had his number ___ inside the lid, which no other owner could copy.",
         "options": [
-            "leash",
-            "vet",
-            "pound",
-            "collar"
+            "fastened",
+            "chased",
+            "reclaimed",
+            "inscribed"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "The pound holds the dog for seven days, and the days start at midnight."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ changes the desk you go to and the form you fill in.",
+        "prompt": "He ___ at the second visit, and the fee was cancelled.",
         "options": [
-            "Theft",
-            "Gratitude",
-            "Property",
-            "Detail"
+            "confessed",
+            "deceived",
+            "suspected",
+            "lingered"
         ],
         "answer": 0,
         "why": "Theft changes the desk you go to and the form you fill in."
@@ -69,15 +69,15 @@ export const B2U34_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Each ___ in the bag was listed on the form, down to the smallest.",
+        "prompt": "The bag ___ between the platform and the taxi, and nobody saw it go.",
         "options": [
-            "item",
-            "glove",
-            "scarf",
-            "stamp"
+            "lingered",
+            "fled",
+            "vanished",
+            "chased"
         ],
-        "answer": 0,
-        "why": "An item is one thing, and the form lists each one of them."
+        "answer": 2,
+        "why": "The detail that proves ownership is usually small: a scratch inside the lid."
     },
     {
         "kind": "grammar",

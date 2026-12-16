@@ -1,32 +1,32 @@
 n	headword	pos	cefrj_level	status	note
-1	lost	adjective	A2	selected	gone from where it was left, and not gone from the world
-2	property	noun	B1	selected	the word the desk uses instead of your things
-3	description	noun	A2	selected	what it looked like, written by someone who was not there
-4	serial	adjective	B2	selected	the number that makes one of them different from the other thousand
-5	clerk	noun	A2	selected	the person behind the desk with the form
-6	system	noun	A2	selected	the list that is searched instead of the shelves
-7	stamp	noun	B2	selected	the mark that turns a form into a claim
-8	locate	verb	B1	selected	to find where it is, without going there yet
-9	retrieve	verb	B2	selected	to go and get it back
-10	found	verb	B2	selected	the past of find, and the word written on the envelope
-11	belong	verb	A2	selected	to be somebody's, and to be provable
-12	drop	verb	A2	selected	to lose it without noticing, in one second
-13	accidentally	adverb	B1	selected	in the way that is nobody's fault and everybody's problem
-14	possession	noun	B1	selected	what the law calls the thing in your bag
-15	pet	noun	A1	selected	the animal that is family and property at once
-16	owner	noun	A1	selected	the person the animal is registered to
-17	collar	noun	B1	selected	the band with the name on it
-18	leash	noun	B2	selected	what the dog was not on when it went
-19	vet	noun	B1	selected	the person who reads the chip
-20	pound	noun	B1	selected	the place the dog is held until somebody comes
-21	guard	noun	B2	selected	the person who decides whether you may look at the shelf
-22	theft	noun	B1	selected	the report that changes a lost thing into a crime
-23	thief	noun	A2	selected	the person the report is about, usually unknown
-24	steal	verb	A2	selected	to take it on purpose, which is the difference
-25	police	noun	A2	selected	the number you call when the word changes
-26	hopeless	adjective	B1	selected	what the desk says when the system has nothing
-27	gratitude	noun	B1	selected	what people write on the card after the thing comes back
-28	purse	noun	B1	selected	the small thing with the cards in it
-29	scarf	noun	A2	selected	the thing left on the seat that nobody claims
-30	glove	noun	A2	selected	the single one in the box that will never be claimed
-31	item	noun	A1	selected	one thing on the shelf, counted and numbered
+1	circumstance	noun	B2	selected	the facts around it: which counter, which day, who was on duty
+2	burden	noun	B1	selected	the weight of it, counted in forms and hours
+3	dilemma	noun	B2	selected	the choice with no good side: say it all, or say the part that helps
+4	deserve	verb	B1	selected	to have earned it, whether it is help or a fee
+5	disappoint	verb	B1	selected	to be told no after hoping, which is the desk's daily work
+6	exception	noun	B2	selected	the case the rule was not written for
+7	eventually	adverb	B1	selected	after a long wait, and not never
+8	identical	adjective	B2	selected	the same in every part, which is why one black umbrella is not proof
+9	delicate	adjective	B1	selected	easy to break, so the desk keeps it in a box and not on the shelf
+10	flawless	adjective	B2	selected	no scratch, no mark, no wear: a description that cannot be matched
+11	fasten	verb	B1	selected	to close or join it so that it does not come open
+12	inscribe	verb	B1	selected	to cut or write a name into it, which no other owner can copy
+13	identification	noun	B2	selected	what you show to prove you are the person on the form
+14	neglect	noun	B2	selected	the care you did not take, and the word the form uses for it
+15	suspicion	noun	B1	selected	the feeling that the story is true but not complete
+16	suspect	verb	B1	selected	to think it without being able to say it
+17	deceive	verb	B2	selected	to make someone believe what is not true, on purpose
+18	confess	verb	B2	selected	to say it at last, against yourself
+19	confession	noun	B2	selected	the words that come after the silence
+20	embarrassment	noun	B1	selected	the feeling that makes people look at the floor of the office
+21	clumsy	adjective	B2	selected	losing things by moving badly, not by bad luck
+22	burglar	noun	B1	selected	the one who came in while the house was asleep
+23	burglary	noun	B2	selected	the crime at the house, named after the house and not the person
+24	shoplifting	noun	B2	selected	taking from a shop without paying, which is not the same as losing
+25	chase	verb	B1	selected	to run after it, and usually to lose it at the corner
+26	flee	verb	B2	selected	to leave at speed because staying is worse
+28	reclaim	verb	B1	selected	to ask for it back formally and to get it
+29	abandoned	adjective	B2	selected	left and never looked for, which is how things end on the shelf
+30	vanish	verb	B2	selected	to go without a trace, as if it had never been in the bag
+31	linger	verb	B2	selected	to stay longer than you should, at the desk or in the queue
+32	impatiently	adverb	B2	selected	in the way of someone watching the clock above the desk
