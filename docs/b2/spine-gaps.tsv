@@ -2,4 +2,3 @@
 # These are defects, not drops: the spine names a second pattern box and the unit shipped one.
 # Every row has to be repaired; the count is printed on every gate run.
 unit	column	item	reason
-B2U36	box	go off	spine names get out and go off; the unit shipped the get out box only

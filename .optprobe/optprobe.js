@@ -45354,6 +45354,38 @@ var B2U36_PATTERNS = [{
 			"why_ar": "get out لا تأخذ مفعولًا، ونقول get out of it"
 		}
 	]
+}, {
+	"id": "B2U36-P2",
+	"unit": "B2U36",
+	"frame": "go off",
+	"title_ar": "ينطلق (الإنذار)",
+	"en": "The alarm went off at three in the morning.",
+	"ar": "انطلق المنبّه في الثالثة صباحًا.",
+	"when_ar": "go off تعني ينطلق أو يرن للإنذار والمنبّه، وتنفجر للقنبلة، ويفسد للطعام. والفاعل هو الجهاز نفسه، فلا نضيف itself ولا مفعولًا: the alarm went off. ولا تُبنى للمجهول: لا نقول was went off.",
+	"examples": [
+		{
+			"en": "The alarm went off at three in the morning.",
+			"ok": true
+		},
+		{
+			"en": "The smoke alarm goes off when the toast burns.",
+			"ok": true
+		},
+		{
+			"en": "The milk went off in the heat, so we threw it out.",
+			"ok": true
+		},
+		{
+			"en": "The alarm went off itself at three in the morning.",
+			"ok": false,
+			"why_ar": "الفاعل هو الجهاز، فلا نضيف itself: the alarm went off"
+		},
+		{
+			"en": "The alarm was went off at three in the morning.",
+			"ok": false,
+			"why_ar": "go off فعل لازم لا يُبنى للمجهول: the alarm went off"
+		}
+	]
 }];
 var B2U36_UNIT = {
 	"id": "B2U36",
