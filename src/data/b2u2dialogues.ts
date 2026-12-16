@@ -52,7 +52,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The inspector detected it last month. He says it is only in the surface.",
-                "ar": "رصدها الفاحص الشهر الماضي. يقول إنها في السطح فقط."
+                "ar": "رصدها الفاحص الشهر الماضي. يقول إنها في الطبقة السطحية فقط."
             },
             {
                 "who": "B",
@@ -72,7 +72,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That stain came from the last tenant. We cleaned the carpet after they moved out, but the mark stayed.",
-                "ar": "تلك البقعة من المستأجر السابق. نظّفنا السجادة بعد خروجهم، لكن الأثر بقي."
+                "ar": "تلك البقعة من المستأجر السابق. نظّفنا السجادة بعد خروجه، لكن الأثر بقي."
             },
             {
                 "who": "B",
@@ -260,7 +260,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That wall is solid, so it will hold. Send me a photo of the place first.",
-                "ar": "ذلك الحائط صلب، فسيتحمّل. أرسل لي صورة للمكان أولًا."
+                "ar": "ذلك الحائط صلب، فسيتحمّل الوزن. أرسل لي صورة للمكان أولًا."
             },
             {
                 "who": "B",
@@ -290,7 +290,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It does, I am afraid. The building decided that years ago.",
-                "ar": "نعم، للأسف. قرّر المبنى ذلك قبل سنوات."
+                "ar": "نعم، للأسف. قرّر أهل المبنى ذلك قبل سنوات."
             },
             {
                 "who": "B",

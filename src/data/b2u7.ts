@@ -30,7 +30,7 @@ export const B2U7 = [
         "pos": "فعل",
         "sense": "find new people to join a group",
         "ex_en": "We need to recruit ten more people before the pantry opens.",
-        "ex_ar": "نحتاج إلى من يجنّد عشرة أشخاص آخرين قبل أن يُفتح مخزن الطعام.",
+        "ex_ar": "نحتاج إلى تجنيد عشرة أشخاص آخرين قبل أن يُفتح مخزن الطعام.",
         "section": "B2U7S1",
         "src": "open-profile-selection"
     },
@@ -74,7 +74,7 @@ export const B2U7 = [
         "pos": "فعل",
         "sense": "ask the public for something you need",
         "ex_en": "The council appealed for blankets after the storm.",
-        "ex_ar": "ناشد المجلس المحلي توفير أغطية بعد العاصفة.",
+        "ex_ar": "ناشد المجلس المحلي السكان التبرّع بأغطية بعد العاصفة.",
         "section": "B2U7S1",
         "src": "open-profile-selection"
     },
@@ -393,7 +393,7 @@ export const B2U7 = [
         "pos": "فعل مركب",
         "sense": "contact people to offer help or ask for it",
         "ex_en": "We reach out to the buildings on this side of the road.",
-        "ex_ar": "نتواصل مع المباني في هذا الجانب من الطريق.",
+        "ex_ar": "نتواصل مع أهل المباني في هذا الجانب من الطريق.",
         "section": "B2U7S5",
         "src": "open-profile-selection"
     }

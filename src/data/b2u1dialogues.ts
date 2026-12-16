@@ -352,7 +352,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I'll check. I underestimated how quickly these would sell this week.",
-                "ar": "سأتحقّق. لم أقدّر مدى سرعة بيع هذه الشواحن هذا الأسبوع تقديرًا كافيًا."
+                "ar": "سأتحقّق. لم أتوقّع أن تُباع هذه الشواحن بهذه السرعة هذا الأسبوع."
             },
             {
                 "who": "A",

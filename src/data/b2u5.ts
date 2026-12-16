@@ -118,7 +118,7 @@ export const B2U5 = [
         "pos": "اسم",
         "sense": "being present at the sessions of a course",
         "ex_en": "Attendance below eighty per cent means no certificate.",
-        "ex_ar": "حضور الجلسات أقل من ثمانين بالمئة يعني لا شهادة.",
+        "ex_ar": "حضور الجلسات أقل من ثمانين بالمئة يعني عدم الحصول على شهادة.",
         "section": "B2U5S2",
         "src": "open-profile-selection"
     },
@@ -217,7 +217,7 @@ export const B2U5 = [
         "pos": "اسم",
         "sense": "letters or emails exchanged about an official matter",
         "ex_en": "All correspondence goes to the address you gave us.",
-        "ex_ar": "كل المراسلات الرسمية تذهب إلى العنوان الذي أعطيتنا.",
+        "ex_ar": "كل المراسلات الرسمية تذهب إلى العنوان الذي أعطيتناه.",
         "section": "B2U5S3",
         "src": "open-profile-selection"
     },

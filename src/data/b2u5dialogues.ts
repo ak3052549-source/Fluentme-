@@ -57,7 +57,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "B",
                 "en": "There is a scanner behind you. Correspond with the office by email after that.",
-                "ar": "هناك ماسح خلفك. تراسل المكتب بالبريد الإلكتروني بعد ذلك."
+                "ar": "هناك ماسح خلفك. راسل المكتب بالبريد الإلكتروني بعد ذلك."
             },
             {
                 "who": "A",
@@ -235,7 +235,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Welcome. This morning is compulsory for everyone, including part-time students.",
-                "ar": "أهلًا بكم. هذا الصباح إلزامي للجميع، بما فيهم طلاب الدوام الجزئي."
+                "ar": "أهلًا بكم. هذا الصباح إلزامي للجميع، بمن فيهم طلاب الدوام الجزئي."
             },
             {
                 "who": "B",
@@ -265,7 +265,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "There is. You can join the Saturday group for those two weeks, and it is optional, not a replacement.",
-                "ar": "نعم. يمكنك الانضمام إلى مجموعة السبت في هذين الأسبوعين، وهو اختياري لا بديل."
+                "ar": "نعم. يمكنك الانضمام إلى مجموعة السبت في هذين الأسبوعين، وهو اختياري وليس بديلًا."
             },
             {
                 "who": "C",

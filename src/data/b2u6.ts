@@ -195,7 +195,7 @@ export const B2U6 = [
         "pos": "فعل",
         "sense": "find something very hard to do",
         "ex_en": "I struggle to finish anything before the phone starts.",
-        "ex_ar": "أجد صعوبة كبيرة في إنهاء أي شيء قبل أن يبدأ الهاتف.",
+        "ex_ar": "أجد صعوبة كبيرة في إنهاء أي شيء قبل أن يبدأ الهاتف بالرنين.",
         "section": "B2U6S3",
         "src": "open-profile-selection"
     },
@@ -316,7 +316,7 @@ export const B2U6 = [
         "pos": "ظرف",
         "sense": "with speed, because it cannot wait",
         "ex_en": "Two of these need answering urgently today.",
-        "ex_ar": "اثنان من هذه تحتاج إلى ردّ على وجه السرعة اليوم.",
+        "ex_ar": "اثنان من هذه يحتاجان إلى ردّ على وجه السرعة اليوم.",
         "section": "B2U6S5",
         "src": "open-profile-selection"
     },

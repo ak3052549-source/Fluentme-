@@ -8,7 +8,7 @@ export const B2U3 = [
         "pos": "فعل",
         "sense": "share a cost or a task between people",
         "ex_en": "We split the electricity bill three ways at the end of each month.",
-        "ex_ar": "نقسّم فاتورة الكهرباء ثلاثة أقسام آخر كل شهر.",
+        "ex_ar": "نقسّم فاتورة الكهرباء بيننا ثلاثة في نهاية كل شهر.",
         "section": "B2U3S1",
         "src": "open-profile-selection"
     },
@@ -250,7 +250,7 @@ export const B2U3 = [
         "pos": "ظرف",
         "sense": "suddenly, with no warning",
         "ex_en": "He moved out abruptly in the middle of the month.",
-        "ex_ar": "انتقل فجأة في منتصف الشهر.",
+        "ex_ar": "خرج من الشقة فجأة في منتصف الشهر.",
         "section": "B2U3S4",
         "src": "open-profile-selection"
     },
@@ -261,7 +261,7 @@ export const B2U3 = [
         "pos": "اسم",
         "sense": "something that pulls your attention away",
         "ex_en": "The television is a distraction when I study at the kitchen table.",
-        "ex_ar": "التلفاز تشتيت عندما أدرس على طاولة المطبخ.",
+        "ex_ar": "التلفاز مصدر تشتيت عندما أدرس على طاولة المطبخ.",
         "section": "B2U3S4",
         "src": "open-profile-selection"
     },
@@ -338,7 +338,7 @@ export const B2U3 = [
         "pos": "صفة",
         "sense": "tidy and in order",
         "ex_en": "The flat stays neat when everyone does ten minutes a day.",
-        "ex_ar": "تبقى الشقة خالية من الفوضى عندما يفعل الجميع عشر دقائق يوميًا.",
+        "ex_ar": "تبقى الشقة خالية من الفوضى عندما ينظّف الجميع عشر دقائق يوميًا.",
         "section": "B2U3S5",
         "src": "open-profile-selection"
     },
@@ -360,7 +360,7 @@ export const B2U3 = [
         "pos": "فعل مركب",
         "sense": "feel accepted and comfortable with a group",
         "ex_en": "It took me a month to fit in with the other two.",
-        "ex_ar": "احتاج شهرًا لأن أندمج مع الآخرين.",
+        "ex_ar": "استغرق الأمر منّي شهرًا لأن أندمج مع الآخرين.",
         "section": "B2U3S5",
         "src": "open-profile-selection"
     },

@@ -21,7 +21,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It was. Every August, Dad would line us up and count to three.",
-                "ar": "صحيح. كل أغسطس كان أبي يصطفّنا ويعدّ إلى ثلاثة."
+                "ar": "صحيح. كل أغسطس كان أبي يصفّنا ويعدّ إلى ثلاثة."
             },
             {
                 "who": "B",
@@ -145,7 +145,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That was the only place I was not afraid of my peers.",
-                "ar": "كان ذلك المكان الوحيد الذي لا أخاف فيه من نظيراتي."
+                "ar": "كان ذلك المكان الوحيد الذي لا أخاف فيه من أقراني."
             },
             {
                 "who": "A",
@@ -175,7 +175,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "They did. I obeyed for a year and then negotiated.",
-                "ar": "فعلًا. أطعت سنة ثم تفاوضت."
+                "ar": "فعلًا. أطعتهما سنة ثم تفاوضت."
             },
             {
                 "who": "A",
@@ -284,7 +284,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Nobody I knew became what they said at fifteen. Not one.",
-                "ar": "لا أحد ممن عرفت أصبح ما قاله في الخامسة عشرة. ولا واحد."
+                "ar": "لم يصبح أحد ممن عرفت ما قال إنه سيكون في الخامسة عشرة. ولا واحد."
             },
             {
                 "who": "B",

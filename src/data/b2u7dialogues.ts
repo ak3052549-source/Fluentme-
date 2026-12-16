@@ -47,7 +47,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then we send out a shorter leaflet, one side, four lines, and we recruit on the doorstep.",
-                "ar": "إذن نرسل منشورًا أقصر، وجهًا واحدًا وأربعة أسطر، ونستقطب الناس على الأعتاب."
+                "ar": "إذن نرسل منشورًا أقصر، وجهًا واحدًا وأربعة أسطر، ونجنّد الناس عند أبوابهم."
             },
             {
                 "who": "A",
@@ -141,7 +141,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then we need a second driver for the last half hour.",
-                "ar": "إذن نحتاج سائقًا ثانيًا للنصف ساعة الأخير."
+                "ar": "إذن نحتاج سائقًا ثانيًا لنصف الساعة الأخير."
             },
             {
                 "who": "B",
@@ -235,7 +235,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "We are short of milk again, and the queue is already at the gate.",
-                "ar": "نقص الحليب مرة أخرى، والصف عند البوابة بالفعل."
+                "ar": "نقص عندنا الحليب مرة أخرى، والصف عند البوابة بالفعل."
             },
             {
                 "who": "B",
@@ -255,7 +255,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I know the policy. I am telling you the milk will not reach the last ten.",
-                "ar": "أعرف السياسة. أقول لك إن الحليب لن يصل إلى العشر الأواخر."
+                "ar": "أعرف السياسة. أقول لك إن الحليب لن يصل إلى آخر عشرة."
             },
             {
                 "who": "B",

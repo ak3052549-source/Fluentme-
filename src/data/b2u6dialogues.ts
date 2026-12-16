@@ -265,7 +265,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Is that a capacity problem or a planning problem?",
-                "ar": "هل هذه مشكلة طاقة أم مشكلة تخطيط؟"
+                "ar": "هل هذه مشكلة سعة أم مشكلة تخطيط؟"
             },
             {
                 "who": "B",
@@ -290,7 +290,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The second phase starts when the data is clean. That is the barrier now, not the writing.",
-                "ar": "تبدأ المرحلة الثانية حين تنظف البيانات. هذا هو العائق الآن، لا الكتابة."
+                "ar": "تبدأ المرحلة الثانية حين تصبح البيانات نظيفة. هذا هو العائق الآن، لا الكتابة."
             },
             {
                 "who": "A",

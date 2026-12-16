@@ -47,7 +47,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Cut it to ninety seconds: the question, then the story.",
-                "ar": "اقتطعها إلى تسعين ثانية: السؤال، ثم القصة."
+                "ar": "اختصرها إلى تسعين ثانية: السؤال، ثم القصة."
             },
             {
                 "who": "A",
@@ -146,7 +146,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I did not pause once.",
-                "ar": "لم أتوقّف ولا مرة."
+                "ar": "لم أتوقّف مرة واحدة."
             },
             {
                 "who": "B",

@@ -391,7 +391,7 @@ export const B2U1 = [
         "pos": "فعل مركب",
         "sense": "understand what happened by thinking or checking",
         "ex_en": "I can't figure out why the two receipts show different amounts.",
-        "ex_ar": "لا أستطيع أن أفهم بعد التفكير سبب اختلاف المبلغ في الإيصالين.",
+        "ex_ar": "لا أستطيع أن أفهم، مهما فكّرت، سبب اختلاف المبلغ في الإيصالين.",
         "section": "B2U1S5",
         "src": "open-corpus-selection"
     },

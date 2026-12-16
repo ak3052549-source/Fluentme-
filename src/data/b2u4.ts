@@ -30,7 +30,7 @@ export const B2U4 = [
         "pos": "اسم",
         "sense": "the practice of training people to follow rules",
         "ex_en": "There was discipline at home, but very little shouting.",
-        "ex_ar": "كان هناك انضباط في البيت، لكن صراخًا قليلًا جدًا.",
+        "ex_ar": "كان هناك انضباط في البيت، لكن الصراخ كان قليلًا جدًا.",
         "section": "B2U4S1",
         "src": "open-profile-selection"
     },
@@ -41,7 +41,7 @@ export const B2U4 = [
         "pos": "فعل",
         "sense": "do what a rule or a person tells you",
         "ex_en": "We obeyed the nine o'clock bedtime until I was twelve.",
-        "ex_ar": "أطعنا موعد النوم التاسعة حتى بلغت الثانية عشرة.",
+        "ex_ar": "كان عليّ أن أطيع القاعدة: النوم عند التاسعة، حتى بلغت الثانية عشرة.",
         "section": "B2U4S1",
         "src": "open-profile-selection"
     },
@@ -107,7 +107,7 @@ export const B2U4 = [
         "pos": "فعل",
         "sense": "break a rule to get an advantage",
         "ex_en": "He cheated once in a test and never tried it again.",
-        "ex_ar": "غشّ مرة في اختبار ولم يحاولها ثانية.",
+        "ex_ar": "غشّ مرة في اختبار ولم يحاول ذلك ثانية.",
         "section": "B2U4S2",
         "src": "open-profile-selection"
     },
@@ -272,7 +272,7 @@ export const B2U4 = [
         "pos": "ظرف",
         "sense": "without help from other people",
         "ex_en": "By nine she was travelling to school independently.",
-        "ex_ar": "في التاسعة كانت تذهب إلى المدرسة باستقلال.",
+        "ex_ar": "في التاسعة كانت تذهب إلى المدرسة باستقلال، ولا أحد يرافقها.",
         "section": "B2U4S4",
         "src": "open-profile-selection"
     },
@@ -294,7 +294,7 @@ export const B2U4 = [
         "pos": "صفة",
         "sense": "thinking carefully about your own life and past",
         "ex_en": "The reunion made me reflective about the years in between.",
-        "ex_ar": "جعلني لقاء الأصدقاء متأمّلًا في السنوات بيننا.",
+        "ex_ar": "جعلني لقاء الأصدقاء متأمّلًا في السنوات التي مضت منذ ذلك الحين.",
         "section": "B2U4S4",
         "src": "open-profile-selection"
     },

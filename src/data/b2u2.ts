@@ -17,7 +17,7 @@ export const B2U2 = [
         "pos": "اسم",
         "sense": "an area of a city away from the centre",
         "ex_en": "The flat is in a quiet suburb with a direct bus to the centre.",
-        "ex_ar": "الشقة في ضاحية هادئة مع باص مباشر إلى المركز.",
+        "ex_ar": "الشقة في ضاحية هادئة، ويصلها باص مباشر إلى المركز.",
         "section": "B2U2S1",
         "src": "open-profile-selection"
     },
@@ -94,7 +94,7 @@ export const B2U2 = [
         "pos": "صفة",
         "sense": "considering everything, not one detail",
         "ex_en": "The overall condition is good, but the bathroom needs work.",
-        "ex_ar": "الحالة الإجمالية جيدة، لكن الحمام يحتاج إلى عمل.",
+        "ex_ar": "الحالة الإجمالية جيدة، لكن الحمام يحتاج إلى إصلاح.",
         "section": "B2U2S2",
         "src": "open-profile-selection"
     },

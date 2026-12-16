@@ -31,7 +31,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then say it plainly, because a note on the fridge felt like an insult.",
-                "ar": "قلها بوضوح إذن، فملاحظة على الثلاجة شعرت أنها إهانة."
+                "ar": "قلها بوضوح إذن، فقد شعرتُ أن ملاحظةً على الثلاجة كانت إهانة."
             },
             {
                 "who": "A",
@@ -56,7 +56,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "C",
                 "en": "That works if we shift it every Sunday. I seldom have evenings free otherwise.",
-                "ar": "هذا يناسبني إن غيّرناها كل أحد. نادرًا ما تكون أمسياتي فارغة لولا ذلك."
+                "ar": "هذا يناسبني إن غيّرناها كل أحد. نادرًا ما تكون أمسياتي فارغة بدون ذلك."
             },
             {
                 "who": "B",
@@ -140,7 +140,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It does, and I start at seven tomorrow. It is a distraction I cannot sleep through.",
-                "ar": "يصل، وأنا أبدأ في السابعة غدًا. إنه تشتيت لا أستطيع النوم معه."
+                "ar": "يصل، وأنا أبدأ في السابعة غدًا. إنه تشتيت لا أستطيع النوم بسببه."
             },
             {
                 "who": "B",

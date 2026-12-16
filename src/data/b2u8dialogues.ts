@@ -21,7 +21,7 @@ export const B2U8_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Good. The arrangement for entry is one door in, the north one, and security will stand at the south door.",
-                "ar": "جيد. ترتيب الدخول باب واحد للدخول، الشمالي، والأمن سيقف عند الباب الجنوبي."
+                "ar": "جيد. ترتيب الدخول: باب واحد، الشمالي، والأمن سيقف عند الباب الجنوبي."
             },
             {
                 "who": "B",
