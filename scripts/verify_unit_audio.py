@@ -252,7 +252,15 @@ def _times(text):
     # point dropped. Only after "at" is a four-digit run a time rather than a
     # number, so the rule stays where it can be checked.
     text = re.sub(r'(\d+)\.(\d+)\b', lambda m: _words(int(m.group(1))) + ' point ' + ' '.join(_words(int(d)) for d in m.group(2)), text)
-    text = re.sub(r'\b(at |to |by |until |till |around |about |before |after |from )(\d{1,2})(\d{2})\b',
+    # "to" and "from" carry quantities as often as times: "to 150" is a hundred
+    # and fifty, not one fifty, and reading it as a time failed a correct line in
+    # B2U17. After those two words only a four-digit run is read as a clock, which
+    # is the shape a range is written in ("from 1030 to 1430"); three digits after
+    # "to" stay a number.
+    text = re.sub(r'\b(at |by |until |till |around |about |before |after )(\d{1,2})(\d{2})\b',
+                  lambda m: m.group(1) + _words(int(m.group(2))) + ' ' + _words(int(m.group(3)))
+                  if 0 <= int(m.group(2)) <= 23 and 1 <= int(m.group(3)) <= 59 else m.group(0), text)
+    text = re.sub(r'\b(to |from )(\d{2})(\d{2})\b',
                   lambda m: m.group(1) + _words(int(m.group(2))) + ' ' + _words(int(m.group(3)))
                   if 0 <= int(m.group(2)) <= 23 and 1 <= int(m.group(3)) <= 59 else m.group(0), text)
     # Minutes of "00" are excluded on purpose. "from 400 to 60" is a figure in a

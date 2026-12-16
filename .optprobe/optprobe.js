@@ -27060,7 +27060,7 @@ var B2U17_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "The reservoir is at eighteen per cent, and the model said twenty-two.",
-				"ar": "الخزّان عند ثمانية عشر في المئة، والنموذج قال اثنين وعشرين."
+				"ar": "الخزان عند ثمانية عشر بالمئة، والنموذج قال اثنين وعشرين."
 			},
 			{
 				"who": "B",
@@ -27069,13 +27069,13 @@ var B2U17_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The rainfall was a third of average, and the average was already low.",
-				"ar": "كانت الأمطار ثلث المعدّل، والمعدّل كان منخفضًا أصلًا."
+				"en": "The rainfall was a third of average, and the moisture in the soil is the lowest on record.",
+				"ar": "الأمطار كانت ثلث المعدل، ورطوبة التربة هي الأدنى المسجّل."
 			},
 			{
 				"who": "B",
 				"en": "Then the ration has to change today, not on Sunday.",
-				"ar": "إذن الحصة يجب أن تتغيّر اليوم، لا الأحد."
+				"ar": "إذن الحصة يجب أن تتغير اليوم لا الأحد."
 			},
 			{
 				"who": "A",
@@ -27090,72 +27090,72 @@ var B2U17_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "The tankers can carry the difference for two weeks, not four.",
-				"ar": "الصهاريج تستطيع حمل الفرق أسبوعين، لا أربعة."
+				"ar": "الصهاريج تستطيع حمل الفرق أسبوعين لا أربعة."
 			},
 			{
 				"who": "B",
 				"en": "Then we ramp up the deliveries from Monday and see.",
-				"ar": "إذن نرفع التوصيلات بسرعة من الاثنين ونرى."
+				"ar": "إذن نزيد التوصيل من الاثنين ونرى."
 			},
 			{
 				"who": "A",
 				"en": "And the canal?",
-				"ar": "والترعة؟"
+				"ar": "والقناة؟"
 			},
 			{
 				"who": "B",
-				"en": "The canal loses more at the edges than in the fields.",
-				"ar": "الترعة تفقد في الجوانب أكثر مما تفقد في الحقول."
+				"en": "The canal loses more at the edges than in the fields, and the heat takes the rest.",
+				"ar": "القناة تفقد عند الحواف أكثر مما تفقد في الحقول، والحرارة تأخذ الباقي."
 			},
 			{
 				"who": "A",
 				"en": "Lining six kilometres takes a year and a budget we do not have.",
-				"ar": "تبطين ستة كيلومترات يأخذ سنة وميزانية لا نملكها."
+				"ar": "تبطين ستة كيلومترات يستغرق سنة وميزانية لا نملكها."
 			},
 			{
 				"who": "B",
 				"en": "It takes a year and it saves a fifth every year after that.",
-				"ar": "يأخذ سنة ويوفّر خُمسًا كل سنة بعدها."
+				"ar": "يستغرق سنة ويوفّر خمسًا كل سنة بعدها."
 			},
 			{
 				"who": "A",
 				"en": "Meanwhile the soil dries and the wheat comes up short.",
-				"ar": "وفي هذه الأثناء تجفّ التربة ويأتي القمح قصيرًا."
+				"ar": "وفي الأثناء تجفّ التربة ويأتي القمح ناقصًا."
 			},
 			{
 				"who": "B",
-				"en": "The wheat is the wrong crop for this climate now.",
-				"ar": "القمح محصول خاطئ لهذا المناخ الآن."
+				"en": "The wheat is the wrong crop for this climate now, and the olive is the right one.",
+				"ar": "القمح محصول خاطئ لهذا المناخ الآن، والزيتون هو الصحيح."
 			},
 			{
 				"who": "A",
-				"en": "Tell that to a family that has grown it for sixty years.",
-				"ar": "قل ذلك لأسرة زرعته ستين سنة."
+				"en": "Tell that to a family that has grown wheat for sixty years, and to the ones with cattle.",
+				"ar": "قل ذلك لأسرة زرعت القمح ستين سنة، ولأصحاب الأبقار."
 			},
 			{
 				"who": "B",
-				"en": "I am telling it to the office that pays for the water.",
-				"ar": "أنا أقوله للمكتب الذي يدفع ثمن الماء."
+				"en": "I am telling it to the office that pays for the water, and the office reads consumption figures, not letters.",
+				"ar": "أقوله للمكتب الذي يدفع ثمن الماء، والمكتب يقرأ أرقام الاستهلاك لا الرسائل."
 			},
 			{
 				"who": "A",
 				"en": "Then put it in the regulation, not in a meeting.",
-				"ar": "إذن ضعه في اللائحة، لا في اجتماع."
+				"ar": "إذن ضعه في اللائحة لا في اجتماع."
 			},
 			{
 				"who": "B",
-				"en": "The regulation is being rewritten this month.",
-				"ar": "اللائحة تُعاد كتابتها هذا الشهر."
+				"en": "The regulation is being rewritten this month, and the usage figures are in the draft.",
+				"ar": "اللائحة تُعاد كتابتها هذا الشهر، وأرقام الاستخدام في المسوّدة."
 			},
 			{
 				"who": "A",
 				"en": "With the ration in it?",
-				"ar": "ومعها الحصة؟"
+				"ar": "وفيها الحصة؟"
 			},
 			{
 				"who": "B",
 				"en": "With the ration, the barley, and the lining. All three, or none of it works.",
-				"ar": "مع الحصة والشعير والتبطين. الثلاثة معًا، أو لا شيء منها يعمل."
+				"ar": "وفيها الحصة والشعير والتبطين. الثلاثة معًا، وإلا فلا يعمل شيء."
 			}
 		]
 	},
@@ -27168,8 +27168,8 @@ var B2U17_DIALOGUES = [
 		"lines": [
 			{
 				"who": "C",
-				"en": "The meter room has been locked since March. Who has the key?",
-				"ar": "غرفة العدّادات مقفلة منذ مارس. من معه المفتاح؟"
+				"en": "The meter room has been locked since March. Who has the key, and who is the official responsible?",
+				"ar": "غرفة العدّاد مقفلة منذ مارس. من معه المفتاح، ومن المسؤول الرسمي؟"
 			},
 			{
 				"who": "B",
@@ -27178,13 +27178,13 @@ var B2U17_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "Then I write it down as no access, and that is a finding.",
-				"ar": "إذن أكتبها «لا وصول»، وهذا ملاحظة."
+				"en": "Then I write it down as no access, and that is a finding, and a finding is what happens when a resource is unmanaged.",
+				"ar": "إذن أكتبها عدم وصول، وهذا ملاحظة، والملاحظة هي ما يحدث حين يُدار المورد بلا إدارة."
 			},
 			{
 				"who": "B",
 				"en": "It is not a refusal. He comes at two.",
-				"ar": "ليس رفضًا. سيأتي الثانية."
+				"ar": "ليس رفضًا. يأتي في الثانية."
 			},
 			{
 				"who": "C",
@@ -27194,12 +27194,12 @@ var B2U17_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Then come back at two and it will be open.",
-				"ar": "إذن عد الثانية وسيكون مفتوحًا."
+				"ar": "إذن عُد في الثانية وسيكون مفتوحًا."
 			},
 			{
 				"who": "C",
-				"en": "At two. Meanwhile, the tank on the roof: when was it last cleaned?",
-				"ar": "الثانية. وفي هذه الأثناء، الخزّان على السطح: متى نُظّف آخر مرة؟"
+				"en": "At two. Meanwhile, the tank on the roof: when was it last cleaned, and what has built up inside it?",
+				"ar": "في الثانية. وفي الأثناء، الخزان على السطح: متى نُظّف آخر مرة، وماذا تراكم في داخله؟"
 			},
 			{
 				"who": "B",
@@ -27214,7 +27214,7 @@ var B2U17_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "January to July is six months.",
-				"ar": "يناير إلى يوليو ستة أشهر."
+				"ar": "من يناير إلى يوليو ستة أشهر."
 			},
 			{
 				"who": "C",
@@ -27228,8 +27228,8 @@ var B2U17_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "The water is the same and the rule is the rule, or neither is.",
-				"ar": "الماء نفسه والقاعدة قاعدة، أو لا هذا ولا ذاك."
+				"en": "The water is the same and the rule is the rule, or neither is, and the environment does not read the rule.",
+				"ar": "الماء نفسه واللائحة لائحة، أو لا هذا ولا ذاك، والبيئة لا تقرأ اللائحة."
 			},
 			{
 				"who": "B",
@@ -27249,22 +27249,22 @@ var B2U17_DIALOGUES = [
 			{
 				"who": "C",
 				"en": "Then the building pays the higher tariff, and the higher tariff is not small.",
-				"ar": "إذن تدفع العمارة الشريحة الأعلى، والشريحة الأعلى ليست صغيرة."
+				"ar": "إذن يدفع المبنى التعرفة الأعلى، والتعرفة الأعلى ليست صغيرة."
 			},
 			{
 				"who": "B",
 				"en": "The doorman will open at two.",
-				"ar": "سيفتح البوّاب الثانية."
+				"ar": "البوّاب سيفتح في الثانية."
 			},
 			{
 				"who": "C",
-				"en": "Then I will read the meter myself, and you will see the number before I leave.",
-				"ar": "إذن سأقرأ العدّاد بنفسي، وسترى الرقم قبل أن أخرج."
+				"en": "Then I will read the meter myself, and you will see the number before I leave, and I will note that the solar panels on the roof are not on the drawing.",
+				"ar": "إذن سأقرأ العدّاد بنفسي، وسترى الرقم قبل أن أخرج، وسأدوّن أن الألواح الشمسية على السطح ليست في المخطط."
 			},
 			{
 				"who": "B",
-				"en": "And the paper for the tank?",
-				"ar": "وورقة الخزّان؟"
+				"en": "And the paper for the tank, and the energy bill for the pump?",
+				"ar": "وورقة الخزان، وفاتورة الطاقة للمضخة؟"
 			},
 			{
 				"who": "C",
@@ -27283,27 +27283,27 @@ var B2U17_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "The restriction is four hours of watering, before eight in the morning.",
-				"ar": "القيد هو أربع ساعات ري، قبل الثامنة صباحًا."
+				"ar": "القيد أربع ساعات للسقي، قبل الثامنة صباحًا."
 			},
 			{
 				"who": "B",
 				"en": "The farmers will say the water evaporates by nine.",
-				"ar": "سيقول المزارعون إن الماء يتبخّر التاسعة."
+				"ar": "المزارعون سيقولون إن الماء يتبخر قبل التاسعة."
 			},
 			{
 				"who": "A",
 				"en": "It does. That is why the hours are before eight.",
-				"ar": "صحيح. ولهذا الساعات قبل الثامنة."
+				"ar": "نعم. ولهذا الساعات قبل الثامنة."
 			},
 			{
 				"who": "B",
 				"en": "And the ones at the end of the canal, who get nothing in those four hours?",
-				"ar": "والذين في آخر الترعة، ولا يصلهم شيء في تلك الساعات؟"
+				"ar": "ومن في آخر القناة، ولا يحصلون على شيء في تلك الساعات الأربع؟"
 			},
 			{
 				"who": "A",
 				"en": "They get nothing now either. The difference is that we will know.",
-				"ar": "لا يصلهم شيء الآن أيضًا. الفرق أننا سنعرف."
+				"ar": "هم لا يحصلون على شيء الآن أيضًا. الفرق أننا سنعرف."
 			},
 			{
 				"who": "B",
@@ -27323,12 +27323,12 @@ var B2U17_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "One paper, one vote, and the restriction carries the lining through.",
-				"ar": "ورقة واحدة، تصويت واحد، والقيد يمرّر التبطين معه."
+				"ar": "ورقة واحدة وتصويت واحد، والقيد يمرّر التبطين معه."
 			},
 			{
 				"who": "B",
 				"en": "That is the first sensible thing said today.",
-				"ar": "هذا أول شيء معقول يُقال اليوم."
+				"ar": "هذا أول كلام معقول اليوم."
 			},
 			{
 				"who": "A",
@@ -27342,53 +27342,53 @@ var B2U17_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The water office, with reports from the inspector every month.",
-				"ar": "مكتب المياه، مع تقارير المفتّش كل شهر."
+				"en": "The water office, with a report from the inspector every month.",
+				"ar": "مكتب المياه، مع تقرير من المفتش كل شهر."
 			},
 			{
 				"who": "B",
-				"en": "And the aid? The tankers?",
-				"ar": "والمساعدة؟ الصهاريج؟"
+				"en": "And the aid? The tankers, and the refugee camp on the north road?",
+				"ar": "والمساعدات؟ الصهاريج، ومخيم اللاجئين على الطريق الشمالي؟"
 			},
 			{
 				"who": "A",
-				"en": "The tankers are in the same budget line, and the same vote.",
-				"ar": "الصهاريج في بند الميزانية نفسه، والتصويت نفسه."
+				"en": "The tankers are in the same budget line, and the same vote, and the camp is on the list of the office.",
+				"ar": "الصهاريج في بند الميزانية نفسه، والتصويت نفسه، والمخيم على قائمة المكتب."
 			},
 			{
 				"who": "B",
 				"en": "Then the crisis is being managed, not solved.",
-				"ar": "إذن الأزمة تُدار، لا تُحلّ."
+				"ar": "إذن الأزمة تُدار ولا تُحلّ."
 			},
 			{
 				"who": "A",
-				"en": "A drought is not solved. You survive it, and the surviving is the plan.",
-				"ar": "الجفاف لا يُحلّ. يُنجى منه، والنجاة هي الخطة."
+				"en": "A drought is not solved. People survive it, and the surviving is the plan.",
+				"ar": "الجفاف لا يُحلّ. الناس يعيشونه، والعيش هو الخطة."
 			},
 			{
 				"who": "B",
-				"en": "And the greenhouse?",
-				"ar": "والصوبة؟"
+				"en": "And the greenhouse, with the new agriculture in it?",
+				"ar": "والصوبة، وفيها الزراعة الجديدة؟"
 			},
 			{
 				"who": "A",
-				"en": "The greenhouse uses a tenth of the water and gives three harvests. It pays for itself in two seasons.",
-				"ar": "الصوبة تستهلك عُشر الماء وتعطي ثلاثة محاصيل. تدفع ثمنها في موسمين."
+				"en": "The greenhouse uses a tenth of the water and gives three harvests, and the yield is three times the field.",
+				"ar": "الصوبة تستخدم عُشر الماء وتعطي ثلاثة حصادات، والمحصول ثلاثة أمثال الحقل."
 			},
 			{
 				"who": "B",
 				"en": "Then put money in it this year, not next.",
-				"ar": "إذن ضع فيها مالًا هذا العام، لا العام القادم."
+				"ar": "إذن ضع مالًا فيها هذه السنة لا القادمة."
 			},
 			{
 				"who": "A",
-				"en": "I will, and I will say why in one line: conservation is cheaper than tankers.",
-				"ar": "سأفعل، وسأقول لماذا في سطر واحد: حفظ الموارد أرخص من الصهاريج."
+				"en": "I will, and I will say why in one line: conservation is cheaper than tankers, and whoever can cultivate a hectare with a tenth of the water should be paid to.",
+				"ar": "سأفعل، وسأقول السبب في سطر: الحفاظ أرخص من الصهاريج، ومن يستطيع زراعة هكتار بعُشر الماء يجب أن يُدفع له."
 			},
 			{
 				"who": "B",
 				"en": "Sign it, and I will carry it to the meeting myself.",
-				"ar": "وقّعها، وأنا آخذها إلى الاجتماع بنفسي."
+				"ar": "وقّعها، وسأحملها إلى الاجتماع بنفسي."
 			}
 		]
 	}
@@ -83025,7 +83025,7 @@ var LISTEN_QUESTIONS = {
 				"It is a matter of price."
 			],
 			answer: 0,
-			why: "\"A drought is not solved. You survive it, and the surviving is the plan.\""
+			why: "\"A drought is not solved. People survive it, and the surviving is the plan.\""
 		},
 		{
 			q: "Why does Hoda want money for the greenhouse this year?",
@@ -86379,9 +86379,9 @@ var DLG_AUDIO = {
 	D139: "/assets/D139-CITLFAwj.mp3",
 	D140: "/assets/D140-CujBlfXK.mp3",
 	D141: "/assets/D141-Cw329In-.mp3",
-	D144: "/assets/D144-ncEyAEwe.mp3",
-	D145: "/assets/D145-p1QKGjGn.mp3",
-	D146: "/assets/D146-CrEzdtx5.mp3",
+	D144: "/assets/D144-DVtUDTNg.mp3",
+	D145: "/assets/D145-hU-T5kD_.mp3",
+	D146: "/assets/D146-COcPmOdK.mp3",
 	D147: "/assets/D147-DWAN9m8G.mp3",
 	D148: "/assets/D148-DYR6n84r.mp3",
 	D149: "/assets/D149-BbQiWF8p.mp3",

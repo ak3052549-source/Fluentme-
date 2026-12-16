@@ -1,6 +1,6 @@
 # Snapshot of the coverage tool, not an authority. Regenerate with
 # python3 tests/card_context_test.py --write-baseline; the gate fails
-# when this file and the tool disagree. Written at 2026-12-16 09:03 from d4b84c7.
+# when this file and the tool disagree. Written at 2026-12-16 09:11 from d6a04e7.
 unit	cards	unmet	unmet_cards
 a2u1	44	0	
 a2u2	44	0	
@@ -27,7 +27,7 @@ b2u13	36	14	entrepreneur, venture, rival, growth, expand, loss, investor, partne
 b2u14	36	11	soar, import, sticker, package, manufacturer, bakery, butcher, crop, export, organic, ripe
 b2u15	36	10	component, device, damage, twist, screw, hammer, engine, wire, upgrade, instruction
 b2u16	35	10	incident, alert, hardware, download, secure, accessible, stability, speed, assistance, look out
-b2u17	36	16	moisture, heat, consumption, usage, olive, cattle, yield, cultivate, refugee, official, resource, energy, solar, environment, agriculture, build up
+b2u17	36	0	
 b2u18	36	0	
 b2u19	35	12	origin, footnote, journalism, edit, accuracy, inaccurate, unreliable, originality, authoritative, originate, find out, seek out
 b2u2	36	0	
