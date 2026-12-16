@@ -18,7 +18,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does Youssef say the fourth slide should be?", options: ["The graph with three years on it.", "One number alone.", "The diagram of the process.", "The list of bullets."], answer: 1, why: "\"What the room remembers is one number, so the fourth is that number alone.\"" },
     ],
     D124: [
-        { q: "In Listening 2, what does Youssef say about the metaphor?", options: ["Use it twice, not four times.", "Drop it completely.", "Use it on every slide.", "Replace it with a diagram."], answer: 0, why: "\"Then use it twice, not four times, and drop it before it wears out.\"" },
+        { q: "In Listening 2, what does Youssef say about the metaphor?", options: ["Use it twice, not four times.", "Drop it completely.", "Use it on every slide.", "Replace it with a diagram."], answer: 0, why: "\"Then use the analogy twice, not four times, and drop it before it wears out.\"" },
     ],
     D125: [
         { q: "In Listening 3, what did the questionnaires say convinced people?", options: ["The numbers.", "The story.", "The diagram.", "The signposts."], answer: 1, why: "\"The numbers informed; the story convinced.\"" },

@@ -20227,8 +20227,8 @@ var B2U10_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Good. Lay out the slides so the eye moves left to right.",
-				"ar": "جيد. رتّب الشرائح حتى تتحرّك العين من اليسار إلى اليمين."
+				"en": "Good. Keep it coherent: lay out the slides so the eye moves left to right.",
+				"ar": "جيد. اجعله مترابطًا: رتّب الشرائح بحيث تتحرك العين من اليسار إلى اليمين."
 			},
 			{
 				"who": "A",
@@ -20247,8 +20247,8 @@ var B2U10_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Keep it. A visual beats four lines of text every time.",
-				"ar": "أبقِه. العنصر البصري أفضل من أربعة أسطر نص كل مرة."
+				"en": "Keep it. One visual illustrates more than four lines of text.",
+				"ar": "أبقه. صورة واحدة توضّح أكثر من أربعة أسطر نص."
 			},
 			{
 				"who": "A",
@@ -20371,8 +20371,8 @@ var B2U10_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Then use it twice, not four times, and drop it before it wears out.",
-				"ar": "إذن استخدميها مرتين، لا أربعًا، واتركيها قبل أن تبلى."
+				"en": "Then use the analogy twice, not four times, and drop it before it wears out.",
+				"ar": "استخدم التشبيه مرتين، لا أربعًا، واتركه قبل أن يبلى."
 			},
 			{
 				"who": "A",
@@ -20435,8 +20435,8 @@ var B2U10_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "Move it earlier and the first half earns its own attention.",
-				"ar": "انقليها إلى وقت أبكر فيكسب النصف الأول انتباهه."
+				"en": "Move it earlier and you engage the first half before it drifts.",
+				"ar": "حرّكه إلى البداية فتشد النصف الأول قبل أن يشرد."
 			},
 			{
 				"who": "A",
@@ -20445,8 +20445,8 @@ var B2U10_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "The numbers informed; the story convinced. That is what people wrote.",
-				"ar": "الأرقام تُعلم؛ والقصة تُقنع. هذا ما كتبه الناس."
+				"en": "The numbers informed; the story convinced. That is what I conclude from the answers.",
+				"ar": "الأرقام أعطت معلومات، والقصة أقنعت. هذا ما أستنتجه من الإجابات."
 			},
 			{
 				"who": "A",
@@ -78237,7 +78237,7 @@ var LISTEN_QUESTIONS = {
 			"Replace it with a diagram."
 		],
 		answer: 0,
-		why: "\"Then use it twice, not four times, and drop it before it wears out.\""
+		why: "\"Then use the analogy twice, not four times, and drop it before it wears out.\""
 	}],
 	D125: [{
 		q: "In Listening 3, what did the questionnaires say convinced people?",
@@ -86708,9 +86708,9 @@ var DLG_AUDIO = {
 	D209: "/assets/D209-DnBVvAFh.mp3",
 	D142: "/assets/D142-DYn7XC4S.mp3",
 	D143: "/assets/D143-EtMNya5f.mp3",
-	D123: "/assets/D123-C0OpkjSH.mp3",
-	D124: "/assets/D124-CKgzDM4i.mp3",
-	D125: "/assets/D125-BF7l3EUB.mp3",
+	D123: "/assets/D123-D9x2p98I.mp3",
+	D124: "/assets/D124-BzdP-Wfi.mp3",
+	D125: "/assets/D125-C0vjAQML.mp3",
 	D120: "/assets/D120-iMIPJTWz.mp3",
 	D121: "/assets/D121-BEgf56k5.mp3",
 	D122: "/assets/D122-CQGtz1ze.mp3",

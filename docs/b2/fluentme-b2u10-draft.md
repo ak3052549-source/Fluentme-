@@ -117,11 +117,11 @@ _The night before the talk. Twenty slides on the screen, ten minutes on the cloc
 7. Salma: The introduction is still five minutes long. | المقدّمة ما زالت خمس دقائق.
 8. Youssef: Cut it to ninety seconds: the question, then the story. | اقتطعها إلى تسعين ثانية: السؤال، ثم القصة.
 9. Salma: The narrative opening is the story of the client who stopped reading the leaflet. | الافتتاح السردي هو قصة العميل الذي توقّف عن قراءة المنشور.
-10. Youssef: Good. Lay out the slides so the eye moves left to right. | جيد. رتّب الشرائح حتى تتحرّك العين من اليسار إلى اليمين.
+10. Youssef: Good. Keep it coherent: lay out the slides so the eye moves left to right. | جيد. اجعله مترابطًا: رتّب الشرائح بحيث تتحرك العين من اليسار إلى اليمين.
 11. Salma: And the bullets? Four on each slide is too many. | والنقاط؟ أربع في كل شريحة كثيرة.
 12. Youssef: Two bullets, and no full sentences. | نقطتان، وبلا جمل كاملة.
 13. Salma: The diagram of the process takes a whole slide. | الرسم التوضيحي للعملية يأخذ شريحة كاملة.
-14. Youssef: Keep it. A visual beats four lines of text every time. | أبقِه. العنصر البصري أفضل من أربعة أسطر نص كل مرة.
+14. Youssef: Keep it. One visual illustrates more than four lines of text. | أبقه. صورة واحدة توضّح أكثر من أربعة أسطر نص.
 15. Salma: The statistics come from the ministry, so I cannot cut those. | الإحصاءات من الوزارة، فلا أستطيع حذفها.
 16. Youssef: Keep one figure and say where it came from. | أبقِ رقمًا واحدًا وقل من أين جاء.
 17. Salma: The highlight of the report is the drop in March. | أبرز نقطة في التقرير هي الهبوط في مارس.
@@ -148,7 +148,7 @@ _Ten minutes after the talk. The room is empty, the slides are still up, and her
 14. Salma: I used the metaphor of a road for the whole thing. | استخدمت استعارة الطريق للحديث كله.
 15. Youssef: Did it hold? | هل صمدت؟
 16. Salma: It held until the fourth slide, then I lost it. | صمدت حتى الشريحة الرابعة، ثم فقدتها.
-17. Youssef: Then use it twice, not four times, and drop it before it wears out. | إذن استخدميها مرتين، لا أربعًا، واتركيها قبل أن تبلى.
+17. Youssef: Then use the analogy twice, not four times, and drop it before it wears out. | استخدم التشبيه مرتين، لا أربعًا، واتركه قبل أن يبلى.
 18. Salma: And the humour at the start? | والحسّ الفكاهي في البداية؟
 19. Youssef: A little humour buys two minutes of goodwill. You spent it well. | قليل من الحسّ الفكاهي يشتري دقيقتين من حسن النية. أنفقتِه جيدًا.
 20. Salma: The timing was three minutes over. | التوقيت تجاوز ثلاث دقائق.
@@ -163,9 +163,9 @@ _The organiser's office two days later, with thirty questionnaires on the desk a
 4. Salma: That is the finding I built the talk on. | على تلك النتيجة البحثية بنيت الحديث.
 5. Organiser: It showed. The engagement was higher in the second half. | ظهر ذلك. كان الانخراط أعلى في النصف الثاني.
 6. Salma: Because the story came late. I should move it earlier. | لأن القصة جاءت متأخرة. عليّ أن أنقلها إلى وقت أبكر.
-7. Organiser: Move it earlier and the first half earns its own attention. | انقليها إلى وقت أبكر فيكسب النصف الأول انتباهه.
+7. Organiser: Move it earlier and you engage the first half before it drifts. | حرّكه إلى البداية فتشد النصف الأول قبل أن يشرد.
 8. Salma: Did the slides convince anyone? | هل أقنعت الشرائح أحدًا؟
-9. Organiser: The numbers informed; the story convinced. That is what people wrote. | الأرقام تُعلم؛ والقصة تُقنع. هذا ما كتبه الناس.
+9. Organiser: The numbers informed; the story convinced. That is what I conclude from the answers. | الأرقام أعطت معلومات، والقصة أقنعت. هذا ما أستنتجه من الإجابات.
 10. Salma: Somebody said the diagram was too small. | قال أحدهم إن الرسم التوضيحي صغير جدًا.
 11. Organiser: Two people said that. Make it one idea per diagram. | قال اثنان ذلك. اجعلي لكل رسم توضيحي فكرة واحدة.
 12. Salma: I will lay it out again with fewer labels. | سأرتّبه مرة أخرى بعناوين أقل.

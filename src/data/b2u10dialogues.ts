@@ -56,8 +56,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Good. Lay out the slides so the eye moves left to right.",
-                "ar": "جيد. رتّب الشرائح حتى تتحرّك العين من اليسار إلى اليمين."
+                "en": "Good. Keep it coherent: lay out the slides so the eye moves left to right.",
+                "ar": "جيد. اجعله مترابطًا: رتّب الشرائح بحيث تتحرك العين من اليسار إلى اليمين."
             },
             {
                 "who": "A",
@@ -76,8 +76,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Keep it. A visual beats four lines of text every time.",
-                "ar": "أبقِه. العنصر البصري أفضل من أربعة أسطر نص كل مرة."
+                "en": "Keep it. One visual illustrates more than four lines of text.",
+                "ar": "أبقه. صورة واحدة توضّح أكثر من أربعة أسطر نص."
             },
             {
                 "who": "A",
@@ -200,8 +200,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then use it twice, not four times, and drop it before it wears out.",
-                "ar": "إذن استخدميها مرتين، لا أربعًا، واتركيها قبل أن تبلى."
+                "en": "Then use the analogy twice, not four times, and drop it before it wears out.",
+                "ar": "استخدم التشبيه مرتين، لا أربعًا، واتركه قبل أن يبلى."
             },
             {
                 "who": "A",
@@ -264,8 +264,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Move it earlier and the first half earns its own attention.",
-                "ar": "انقليها إلى وقت أبكر فيكسب النصف الأول انتباهه."
+                "en": "Move it earlier and you engage the first half before it drifts.",
+                "ar": "حرّكه إلى البداية فتشد النصف الأول قبل أن يشرد."
             },
             {
                 "who": "A",
@@ -274,8 +274,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "The numbers informed; the story convinced. That is what people wrote.",
-                "ar": "الأرقام تُعلم؛ والقصة تُقنع. هذا ما كتبه الناس."
+                "en": "The numbers informed; the story convinced. That is what I conclude from the answers.",
+                "ar": "الأرقام أعطت معلومات، والقصة أقنعت. هذا ما أستنتجه من الإجابات."
             },
             {
                 "who": "A",

@@ -1,3 +1,4 @@
 unit	clip	expected	heard	phonemes	why
 B2U10	B2U10-35-natural.mp3	thewordislayout	thewordislayout	word split or stress only, 0 phoneme(s): 'lˈeɪ ˈaʊt' vs 'lˈeɪaʊt'	word; notation; no phoneme differs, or only a word boundary or stress differs
 B2U10	B2U10-35-slow.mp3	thewordislayout	thewordislayout	word split or stress only, 0 phoneme(s): 'lˈeɪ ˈaʊt' vs 'lˈeɪaʊt'	word; notation; no phoneme differs, or only a word boundary or stress differs
+B2U10	D124-19-B.mp3	A little humour buys two minutes of goodwill. You spent it well.	A little humor buys two minutes of goodwill. You spend it well.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
