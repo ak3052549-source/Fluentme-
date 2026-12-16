@@ -89,10 +89,10 @@ export const B2U4_EXAM = [
         "en": true,
         "prompt": "Which sentence uses would correctly for a repeated past action?",
         "options": [
-            "We would live in a small flat near the school.",
+            "I would know the answer then, but nobody ever asked me.",
             "Every summer we would walk to the river and stay until dark.",
-            "I would know the answer then.",
-            "She would have a bike at nine."
+            "She would have a bike at nine, and she rode it to school.",
+            "We would have walked to the river if it had been closer."
         ],
         "answer": 1,
         "why": "A repeated action takes would; states stay in the past simple."

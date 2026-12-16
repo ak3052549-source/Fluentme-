@@ -101,10 +101,10 @@ export const B2U1_EXAM = [
         "en": true,
         "prompt": "“I might have saved the old version.” What does the speaker mean?",
         "options": [
-            "Saving the old version was against the rules.",
-            "They are sure they saved the latest version.",
+            "Saving the old version was against the rules, so they did not do it.",
+            "They are sure they saved the latest version, and the old one is gone.",
             "It's possible they saved the old version, but they aren't sure.",
-            "They still need to save a version later."
+            "They still need to save a version later, and the old one is lost."
         ],
         "answer": 2,
         "why": "Might have means it is possible but not certain."

@@ -97,12 +97,12 @@ export const B2U20_EXAM = [
         "en": true,
         "prompt": "“It is believed that the video shows this street.” Who believes it?",
         "options": [
+            "The video, named in the report.",
             "People in general, unnamed.",
-            "The video.",
-            "The street.",
-            "The speaker only."
+            "The street, named by the speaker.",
+            "The speaker only, and nobody else."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The construction leaves the believer unnamed on purpose."
     },
     {

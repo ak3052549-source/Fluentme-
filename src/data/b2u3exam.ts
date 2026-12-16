@@ -102,12 +102,12 @@ export const B2U3_EXAM = [
         "en": true,
         "prompt": "“The three of them borrow one another's things.” What does this mean?",
         "options": [
+            "They borrow things only from themselves, and never from each other.",
             "Each of the three borrows things from the others.",
-            "They borrow things only from themselves.",
-            "Only two of the three borrow things.",
-            "They never borrow anything from anyone."
+            "Only two of the three borrow things, and the third lends them.",
+            "They never borrow anything from anyone, and they lend nothing."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "One another with three people means each borrows from the others."
     },
     {

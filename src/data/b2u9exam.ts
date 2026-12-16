@@ -97,12 +97,12 @@ export const B2U9_EXAM = [
         "en": true,
         "prompt": "“Staff are not to change the rota without approval.” What does this mean?",
         "options": [
+            "Staff have already changed the rota, and nobody has approved it.",
+            "Staff may change the rota freely, and approval comes afterwards.",
             "Staff must not change the rota without approval.",
-            "Staff have already changed the rota.",
-            "Staff may change the rota freely.",
-            "Staff do not want to change the rota."
+            "Staff do not want to change the rota, and nobody has asked them."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The negative be to states a rule, not a past event."
     },
     {

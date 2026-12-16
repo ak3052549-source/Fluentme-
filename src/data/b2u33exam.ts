@@ -84,12 +84,12 @@ export const B2U33_EXAM = [
         "en": true,
         "prompt": "Which sentence concedes something that does not change the outcome?",
         "options": [
+            "If every volunteer comes, we can take forty tonight as planned.",
+            "Even though the volunteers came, we took forty tonight without them.",
             "Even if every volunteer comes, we cannot take forty tonight.",
-            "If every volunteer comes, we can take forty tonight.",
-            "Even though the volunteers came, we took forty.",
-            "Because every volunteer came, we took forty."
+            "Because every volunteer came, we took forty tonight and thanked them."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "even if concedes a case that does not change the outcome."
     },
     {
@@ -97,12 +97,12 @@ export const B2U33_EXAM = [
         "en": true,
         "prompt": "“Even though the translator came, the forms took two hours.” What does this sentence do?",
         "options": [
+            "It supposes something that may not happen at all.",
             "It states a fact and a result that happened anyway.",
-            "It supposes something that may not happen.",
-            "It gives a condition for the forms.",
-            "It explains why the forms were quick."
+            "It gives a condition for the forms taking two hours.",
+            "It explains why the forms were quick that morning."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "even though states a fact that is already true, and the result happened anyway."
     },
     {

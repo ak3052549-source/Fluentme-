@@ -84,12 +84,12 @@ export const B2U32_EXAM = [
         "en": true,
         "prompt": "Which sentence regrets something that has already happened?",
         "options": [
+            "I wish I knew what she meant by the second message.",
+            "I hope she will read the second message and answer it.",
             "I wish I had called before I wrote that message.",
-            "I wish I knew what she meant.",
-            "I hope she will read the second message.",
-            "I wish we were better at saying it early."
+            "I wish we were better at saying it early, before all this."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "wish + past perfect regrets an action already done."
     },
     {
@@ -97,12 +97,12 @@ export const B2U32_EXAM = [
         "en": true,
         "prompt": "“I wish we were better at saying it early.” What does this mean?",
         "options": [
-            "We were better at it in the past.",
+            "We were better at it in the past, and we regret nothing.",
+            "We will be better at it soon, and I am sure of that.",
             "We are not good at it now, and I regret that.",
-            "We will be better at it soon.",
-            "We said it early and it went badly."
+            "We said it early and it went badly for everyone."
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "wish + past simple is about something untrue now, and the regret is about the present."
     },
     {

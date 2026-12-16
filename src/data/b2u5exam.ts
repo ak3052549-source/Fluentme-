@@ -102,12 +102,12 @@ export const B2U5_EXAM = [
         "en": true,
         "prompt": "“The faculty requires that a student not miss more than two sessions.” What does this mean?",
         "options": [
+            "A student may miss any number of sessions if the faculty agrees.",
+            "The faculty will not miss two sessions, and neither will the student.",
             "A student must not miss more than two sessions.",
-            "A student may miss any number of sessions.",
-            "The faculty will not miss two sessions.",
-            "A student did not miss two sessions."
+            "A student did not miss two sessions, and the faculty said nothing."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Not + bare verb states a rule, not a past event."
     },
     {

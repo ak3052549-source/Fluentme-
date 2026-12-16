@@ -84,12 +84,12 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "Which sentence is a third conditional?",
         "options": [
+            "If they told the members today, the dismissal would be legal tomorrow.",
             "If they had told the members, the dismissal would have been legal.",
-            "If they told the members, the dismissal would be legal.",
-            "If they tell the members, the dismissal will be legal.",
-            "If they had told the members, the dismissal would be legal."
+            "If they tell the members this week, the dismissal will be legal.",
+            "If they had told the members, the dismissal would still be legal now."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Both halves are past: had + past participle, would have + past participle."
     },
     {

@@ -97,12 +97,12 @@ export const B2U10_EXAM = [
         "en": true,
         "prompt": "“What changed the talk was the story at the start.” What does this mean?",
         "options": [
+            "The talk changed the story at the start, and the ending stayed.",
+            "The start of the talk changed nothing, and the story came later.",
             "The story at the start was the thing that changed the talk.",
-            "The talk changed the story at the start.",
-            "The start of the talk changed nothing.",
-            "Nothing changed the talk after the start."
+            "Nothing changed the talk after the start, and the story was cut."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The what-clause names the thing that did the changing."
     },
     {

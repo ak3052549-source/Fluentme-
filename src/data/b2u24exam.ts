@@ -97,12 +97,12 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "“The manager, who had not measured the doorway, promised a ramp.” What does the clause tell us?",
         "options": [
+            "Which of several managers promised the ramp, and when.",
             "Extra information about a manager already identified.",
-            "Which of several managers promised the ramp.",
-            "That the manager measured the doorway.",
-            "That the ramp was promised by somebody else."
+            "That the manager measured the doorway before promising it.",
+            "That the ramp was promised by somebody else entirely."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "A non-defining clause adds information; it does not identify."
     },
     {

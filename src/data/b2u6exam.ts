@@ -96,10 +96,10 @@ export const B2U6_EXAM = [
         "en": true,
         "prompt": "“She will not have replied by Monday.” What does this mean?",
         "options": [
-            "She replied on Monday.",
-            "She will reply on Monday.",
+            "She replied on Monday, and the answer arrived the same day.",
+            "She will reply on Monday, and the answer will come later.",
             "By Monday, her reply will still not have arrived.",
-            "She refused to reply."
+            "She refused to reply, and Monday passed without an answer."
         ],
         "answer": 2,
         "why": "The negative future perfect says the reply will still be missing at that date."

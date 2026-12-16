@@ -97,12 +97,12 @@ export const B2U21_EXAM = [
         "en": true,
         "prompt": "“They do deny it, and the denial is the story.” What does do add?",
         "options": [
+            "A question about whether they deny it.",
             "Emphasis: they really do deny it.",
-            "A question.",
-            "A negative.",
-            "Nothing; it is a mistake."
+            "A negative, so they do not deny it.",
+            "Nothing; it is a mistake in the sentence."
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Do in an affirmative clause adds emphasis, not a question."
     },
     {

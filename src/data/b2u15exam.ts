@@ -97,12 +97,12 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "“I got the bracket tightened at the workshop.” What does this mean?",
         "options": [
-            "I tightened the bracket myself.",
+            "I tightened the bracket myself at the workshop, without help.",
+            "The bracket was tightened by nobody, and the workshop closed.",
             "Somebody at the workshop tightened the bracket for me.",
-            "The bracket tightened the workshop.",
-            "The bracket was never tightened."
+            "The bracket was never tightened, and the workshop did not see it."
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Get + object + past participle, with the doer left unstated."
     },
     {

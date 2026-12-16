@@ -104,10 +104,10 @@ export const B2U2_EXAM = [
         "en": true,
         "prompt": "“We checked every door damaged in the move.” What does this mean?",
         "options": [
-            "We damaged every door during the move.",
-            "We checked the doors before the move started.",
+            "We damaged every door during the move, and then we checked them.",
+            "We checked the doors before the move started, and none was damaged.",
             "We checked every door that was damaged during the move.",
-            "Every door will be damaged in the move."
+            "Every door will be damaged in the move, and we will check it then."
         ],
         "answer": 2,
         "why": "The participle damaged names which doors: the ones damaged in the move."

@@ -84,12 +84,12 @@ export const B2U30_EXAM = [
         "en": true,
         "prompt": "Which sentence uses whereas correctly?",
         "options": [
+            "The council wants the car park, whereas wants the trees and the seats.",
+            "Whereas the residents want the trees, and the council agrees.",
             "The council wants the car park, whereas the residents want the trees.",
-            "Whereas the residents want the trees.",
-            "The council wants the car park whereas it wants the trees.",
-            "The council wants the car park, whereas wants the trees."
+            "The council wants the car park whereas it wants the trees as well."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "whereas joins two complete clauses, with a comma before it."
     },
     {
@@ -97,12 +97,12 @@ export const B2U30_EXAM = [
         "en": true,
         "prompt": "Which sentence compares two costs correctly?",
         "options": [
+            "The scheme costs forty thousand, whereas costs nine in total.",
+            "Whereas the scheme costs forty thousand, and the rest is nine.",
             "The scheme costs forty thousand, whereas the alternative costs nine.",
-            "The scheme costs forty thousand, whereas costs nine.",
-            "Whereas the scheme costs forty thousand.",
-            "The scheme costs forty thousand whereas the alternative."
+            "The scheme costs forty thousand whereas the alternative costing nine."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "whereas compares two costs, and both halves are full clauses."
     },
     {

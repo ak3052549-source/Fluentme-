@@ -97,12 +97,12 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "“The scarf is worth nothing and the trip is worth it.” What does this sentence do?",
         "options": [
+            "It gives the value of two things, and both of them are low.",
+            "It gives the value of two actions, and neither of them cost.",
             "It gives the value of a thing and then the value of an action.",
-            "It gives the value of two things.",
-            "It gives the value of two actions.",
-            "It says the trip cost nothing."
+            "It says the trip cost nothing and the scarf was worth it."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "worth + noun gives a thing's value, and worth it judges an action or an experience."
     },
     {

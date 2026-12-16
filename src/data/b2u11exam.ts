@@ -97,12 +97,12 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "“Provided that the deposit is paid, the work starts on Monday.” What does this mean?",
         "options": [
+            "The work starts on Monday whatever happens to the deposit.",
+            "The deposit is paid on Monday, and the work starts the same day.",
             "The work starts on Monday only if the deposit is paid.",
-            "The work starts on Monday whatever happens.",
-            "The deposit is paid on Monday.",
-            "The work cannot start at all."
+            "The work cannot start at all until somebody pays the deposit."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Provided that names the condition the other clause depends on."
     },
     {

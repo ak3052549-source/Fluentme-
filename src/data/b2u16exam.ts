@@ -97,12 +97,12 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "“While you are at lunch, the server will be running the migration.” What does this mean?",
         "options": [
-            "The migration is finished before lunch.",
+            "The migration is finished before lunch, and the server is free.",
+            "The migration will never run, and the server stays as it is.",
             "The migration will be in progress during lunch.",
-            "The migration will never run.",
-            "The server will be off at lunch."
+            "The server will be off at lunch, and the migration waits."
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "The activity is in progress around that time, not completed."
     },
     {

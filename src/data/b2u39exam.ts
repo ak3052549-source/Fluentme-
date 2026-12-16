@@ -97,12 +97,12 @@ export const B2U39_EXAM = [
         "en": true,
         "prompt": "Which sentence says how long the activity had gone on before the past event?",
         "options": [
+            "She had been carrying the letter when she opened it at last.",
+            "She was carried the letter for two days before she finally opened it.",
             "She had been carrying the letter for two days before she opened it.",
-            "She had been carrying the letter when she opened it.",
-            "She was carried the letter for two days.",
-            "She had carry the letter for two days."
+            "She had carry the letter for two days before she opened it."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "for two days before she opened it is the duration the form carries."
     },
     {

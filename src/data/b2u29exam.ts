@@ -97,12 +97,12 @@ export const B2U29_EXAM = [
         "en": true,
         "prompt": "“I didn't need to book; they took me the same day.” What does this mean?",
         "options": [
-            "I booked, and it was not necessary.",
+            "I booked, and it was not necessary after all.",
+            "I booked because it was necessary that day.",
             "I did not book, and it was not necessary.",
-            "I booked because it was necessary.",
-            "I did not book, and I regretted it."
+            "I did not book, and I regretted it later."
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "didn't need to + infinitive: no action, and no necessity."
     },
     {

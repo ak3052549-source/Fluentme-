@@ -97,12 +97,12 @@ export const B2U25_EXAM = [
         "en": true,
         "prompt": "“If the pass were open, we would have arrived last night.” What does this mean?",
         "options": [
+            "The pass was open, and we arrived last night as planned.",
+            "The pass will open, and we will arrive later tonight.",
             "The pass is closed now, and we did not arrive last night.",
-            "The pass was open, and we arrived.",
-            "The pass will open, and we will arrive.",
-            "The pass is open now, and we arrived last night."
+            "The pass is open now, and we arrived last night anyway."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Present cause, past consequence: were open, would have arrived."
     },
     {

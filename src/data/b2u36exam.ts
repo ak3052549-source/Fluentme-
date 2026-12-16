@@ -84,12 +84,12 @@ export const B2U36_EXAM = [
         "en": true,
         "prompt": "Which sentence uses in case correctly?",
         "options": [
+            "Keep a torch by the door in case the lights will go out.",
+            "Keep a torch by the door in case the lights would go out.",
             "Keep a torch by the door in case the lights go out.",
-            "Keep a torch in case the lights will go out.",
-            "Keep a torch in case the lights would go out.",
-            "Keep a torch in case the lights went out."
+            "Keep a torch by the door in case the lights went out."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "in case takes the present, and it follows the instruction."
     },
     {

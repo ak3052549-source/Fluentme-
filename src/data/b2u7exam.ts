@@ -97,12 +97,12 @@ export const B2U7_EXAM = [
         "en": true,
         "prompt": "“Give the keys to whoever arrives first.” What does this mean?",
         "options": [
+            "Give the keys to everyone who is there when the doors open.",
+            "Give the keys before anyone arrives, and leave the door open.",
             "Give the keys to the person who arrives first.",
-            "Give the keys to everyone who is there.",
-            "Give the keys before anyone arrives.",
-            "Ask who arrives first, then decide."
+            "Ask who arrives first, then decide which of them gets the keys."
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Whoever here means the person, not a question."
     },
     {
