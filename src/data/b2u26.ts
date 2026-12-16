@@ -18,7 +18,7 @@ export const B2U26 = [
         "en": "leisure",
         "pos": "اسم",
         "sense": "the time when you are not working",
-        "ex_en": "He spends his leisure in the garden and his money on seeds.",
+        "ex_en": "He spends his leisure hours in the garden and his money on seeds.",
         "ex_ar": "يقضي وقت فراغه في الحديقة وينفق نقوده على البذور.",
         "section": "B2U26S1",
         "src": "open-profile-selection"
@@ -216,8 +216,8 @@ export const B2U26 = [
         "en": "league",
         "pos": "اسم",
         "sense": "the season of matches between clubs",
-        "ex_en": "Our league has six clubs and one table that is always wrong.",
-        "ex_ar": "دورينا فيه ستة أندية وجدول واحد دائمًا خاطئ.",
+        "ex_en": "Our league has six clubs and the table on the wall is always out of date.",
+        "ex_ar": "دورينا فيه ستة أندية والجدول على الحائط دائمًا قديم.",
         "section": "B2U26S3",
         "src": "open-profile-selection"
     },

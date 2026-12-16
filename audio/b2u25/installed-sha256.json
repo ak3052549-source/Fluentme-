@@ -735,248 +735,248 @@
   "text": "the word is alternative"
  },
  "B2U25S-1-sentence.mp3": {
-  "bytes": 56886,
-  "key": "bbbe03111e95db735f74c9060e0c8909",
-  "sha256": "ddb31c2dd49f39d10b52f89c923ebb6cdefe2844319ea1b222d640d97b043a74",
+  "bytes": 58976,
+  "key": "fff6a945dbc58c98ea326d52a3310ff7",
+  "sha256": "b43f853d8885afc6515ca9ed09b6fa5ae03729476f54ff16447c3bd79a740f0d",
   "slot": "sentence",
-  "text": "The transmission failed on the bridge, and the car rolled to the side"
+  "text": "The transmission failed on the bridge, and the car rolled to the side."
  },
  "B2U25S-10-sentence.mp3": {
-  "bytes": 50199,
-  "key": "95b706a0da5c4574274335e5be4ea8c7",
-  "sha256": "06a484ea80711ccf81182ad25f4fca58e6e8367131c0dd802a02c0ec8be02345",
+  "bytes": 51871,
+  "key": "ae6d3bf6408e3656282892e3d8483a30",
+  "sha256": "41da70a5d640c2d3c1d71c33e035b8cb317ec8e3224f8c2a17c7f0ca9594f83e",
   "slot": "sentence",
-  "text": "Alternatively, you can stay the night and travel at six"
+  "text": "Alternatively, you can stay the night and travel at six."
  },
  "B2U25S-11-sentence.mp3": {
-  "bytes": 55214,
-  "key": "1a1f8cc074914c7e38bb513e6f1f2a46",
-  "sha256": "7c2392a555ed8a85def04dd0db6bf484b073648f868c96e270eb50d0372f3430",
+  "bytes": 56468,
+  "key": "7a1fe9dd1dd260ce7274b51f74fa8470",
+  "sha256": "df300a3567ef0b961d82dc2b6cac7f03a2fea91d26b2cf3a56b86ec62d8c36b8",
   "slot": "sentence",
-  "text": "The traffic jam starts at the bridge and ends after the bridge"
+  "text": "The traffic jam starts at the bridge and ends after the bridge."
  },
  "B2U25S-12-sentence.mp3": {
   "bytes": 60648,
-  "key": "75e7b0433cde4515608e0634044d3715",
-  "sha256": "63712f8ce944833a8e08caa1dd8c36c4f2cde6c9bb294d51d4b837da50baced4",
+  "key": "155a8561d6bcfb4e711a27b11b28ea70",
+  "sha256": "4cabfd3b570cada190084b41c05e399c400570efef7f543bd1f60dede51830c9",
   "slot": "sentence",
-  "text": "The diversion runs into rush hour, which is how a delay doubles"
+  "text": "The diversion runs into rush hour, which is how a delay doubles."
  },
  "B2U25S-13-sentence.mp3": {
-  "bytes": 52288,
-  "key": "0c55d62d3551f048bf3d163cc54dea9a",
-  "sha256": "c1a613df7682b8188882583ee6e78bfe81a1576ed1e2f8cd7d8c0bd74336ed87",
+  "bytes": 54378,
+  "key": "2ce7ab5c2d88db2b34abf692fab6871c",
+  "sha256": "3669ea5001b9c5b7a35cfbad933d4285acab06c595be152bfe268ee6220a68e6",
   "slot": "sentence",
-  "text": "The board indicates nothing, which is itself information"
+  "text": "The board indicates nothing, which is itself information."
  },
  "B2U25S-14-sentence.mp3": {
   "bytes": 47691,
-  "key": "4335bdf172b938bae7797673fce8d3da",
-  "sha256": "9fe89e6d7a4b97dc9b6ebd105fd555cb233353fcd6801cf5ffc6025041bfcf6a",
+  "key": "70602c66886f26f860d56cfc1259a31a",
+  "sha256": "bccd5f9ac6a419bd8e039282eac1cf743ee5d98d1b6da5896eb96d570abba8fc",
   "slot": "sentence",
-  "text": "An overnight stop costs a hotel and saves a day"
+  "text": "An overnight stop costs a hotel and saves a day."
  },
  "B2U25S-15-sentence.mp3": {
-  "bytes": 59394,
-  "key": "0bccdf8a18c8dda3a609ff9716cb7511",
-  "sha256": "17976c60d0f2299c9201064ba0c39d49e15c9fd2c3da967e4b68f421a050d74b",
+  "bytes": 60648,
+  "key": "b8f958aa0f9e7f7cbb8e803e828a53ec",
+  "sha256": "27871784037b1cfd03e3c883767a852f5afc6ebaf1179173ad1510dbd9517d8c",
   "slot": "sentence",
-  "text": "The weather forecast said nothing about the pass, and the pass is closed"
+  "text": "The weather forecast said nothing about the pass, and the pass is closed."
  },
  "B2U25S-16-sentence.mp3": {
-  "bytes": 52288,
-  "key": "1b81b1fc36a5785ad31484bb6414137d",
-  "sha256": "786e05dd58a4823a5a730cefa8aad2a0c8435b38761b14c25640379eebb8144c",
+  "bytes": 52706,
+  "key": "5c4de63e8bf6e9b0a0ea0d938a0ea7d0",
+  "sha256": "0dd8128b9e58f19cdb05fb55ce49f334de1cf71649232c41f551f8015d26b3ac",
   "slot": "sentence",
-  "text": "The fog closed the airport and the airline called it weather"
+  "text": "The fog closed the airport and the airline called it weather."
  },
  "B2U25S-17-sentence.mp3": {
-  "bytes": 53124,
-  "key": "07a6f8cced463470050a735cec1c657c",
-  "sha256": "dbe5b539c943af9ee1c7f5362d0399fa39b4ff8686f765d95cbe1be6be2629ba",
+  "bytes": 54378,
+  "key": "c7d6d99cc1b68cf3b2c68bc7eb1a75c8",
+  "sha256": "ffbc827b25c51dc7880324d3df158494fd5868d82cb1f1f083fce2234a0b6af4",
   "slot": "sentence",
-  "text": "The crossing is stormy from November, and the boat still sails"
+  "text": "The crossing is stormy from November, and the boat still sails."
  },
  "B2U25S-18-sentence.mp3": {
-  "bytes": 60230,
-  "key": "c9b827f1c33ef1452e9d1121a4bcb17d",
-  "sha256": "ddc79fd112ac7b96e88326c20c0af0b2e0c5c8948eae3d237a484528677e4f4f",
+  "bytes": 60648,
+  "key": "8c2d339a923d108ce94af9ba072f3cc6",
+  "sha256": "d1fdbe66f51491c9c50f13ddea98e9cca4a70a1345cbc3b5d5b0f54186ca60fa",
   "slot": "sentence",
-  "text": "The snowstorm closed the road at four and the sign said so at six"
+  "text": "The snowstorm closed the road at four and the sign said so at six."
  },
  "B2U25S-19-sentence.mp3": {
-  "bytes": 68589,
-  "key": "d790f1ef512f28da4496f2c469702547",
-  "sha256": "1ea423a924913bf6734ae3914b35b3dd6c8a22bcd0a63f80e0202e60f69dc4b4",
+  "bytes": 69007,
+  "key": "f74c56fdb8bf07b71a9e30b3ced1b32e",
+  "sha256": "35ac95d683490ff26e93c19bc3324fdd4729c13f1f63098775ac274604549ee9",
   "slot": "sentence",
-  "text": "The union threatens a strike on Friday, which is the day everyone travels"
+  "text": "The union threatens a strike on Friday, which is the day everyone travels."
  },
  "B2U25S-2-sentence.mp3": {
-  "bytes": 67335,
-  "key": "36e9268c135f1688620f79a4afee6361",
-  "sha256": "94d154056b09240795a195e2cd9e77634545958bc604ff7bd60569ed718efeef",
+  "bytes": 68171,
+  "key": "95adc294451265bfe453f0b3d2b02c7d",
+  "sha256": "b631f6317103b18842ea79a1feb95d94949e9674037499fe21e76f68b58b34a4",
   "slot": "sentence",
-  "text": "The nine o'clock departs from platform four, and platform four is closed"
+  "text": "The nine o'clock departs from platform four, and platform four is closed."
  },
  "B2U25S-20-sentence.mp3": {
   "bytes": 47273,
-  "key": "7f168cffbee32db9f81cded465d2cb14",
-  "sha256": "9802be85df841999ebaa140e47df0bc41efa59951d35d951767a85a8ded88ca5",
+  "key": "5a8b8e24bd83d42b8f2d96d019a93b6a",
+  "sha256": "e8af2029e8014dc98198f95c27e650be2d582b80ab45013590181605bc50a9ea",
   "slot": "sentence",
-  "text": "They evacuated the platform and left the luggage on it"
+  "text": "They evacuated the platform and left the luggage on it."
  },
  "B2U25S-21-sentence.mp3": {
-  "bytes": 65663,
-  "key": "e46a147d11aab713dfb48142a865cdbd",
-  "sha256": "a4bb42ca1f47864e4d0477bb0d4cf95d8ecf9b72acdad20d034cdbd5c8136e30",
+  "bytes": 68171,
+  "key": "b8811f6b1e19988698e4a9b16a4e1c73",
+  "sha256": "9040f047c21758d0f55e77ba987ac11924484afaf10cac5913a86a71a8773351",
   "slot": "sentence",
-  "text": "The company did not anticipate the fog, and the fog comes every December"
+  "text": "The company did not anticipate the fog, and the fog comes every December."
  },
  "B2U25S-22-sentence.mp3": {
-  "bytes": 61066,
-  "key": "72c1349131fbb5858c14f017db6f0d65",
-  "sha256": "f6167effe0512f27956ebd5166aae24b3f19eb90a6211b229ab6671ae7dae971",
+  "bytes": 62319,
+  "key": "333f1b6b01a54230abbee9f7e94d31b4",
+  "sha256": "10bd87bf2bc2f42519c7b4f8cf1305fba8b75d954d0b5a667130c4e04fcdeb30",
   "slot": "sentence",
-  "text": "She is anxious about the connection and the connection is the least of it"
+  "text": "She is anxious about the connection and the connection is the least of it."
  },
  "B2U25S-23-sentence.mp3": {
   "bytes": 48527,
-  "key": "3cc3ea89117561b7a71d8121b3687f2e",
-  "sha256": "ee58a491bca2370f10ebd6f43162bff11c4fb9d4e2d7dc5708333e9b22a09640",
+  "key": "cb42b0ae45030388045620a9a5d67e05",
+  "sha256": "a944ef88685c796604f70eb81d5fd77fd36eb7b46ef21e1ce0a8d70b59ede3ae",
   "slot": "sentence",
-  "text": "He looked anxiously at the board and the board looked back"
+  "text": "He looked anxiously at the board and the board looked back."
  },
  "B2U25S-24-sentence.mp3": {
   "bytes": 53542,
-  "key": "6a4a116849298e9bfb131ffb65c15bda",
-  "sha256": "46594941c8e587876a133945e59b86f88101340f0ab73eb65585b0530fc868d3",
+  "key": "06037b2af8b61ec49ec01cfca980e154",
+  "sha256": "5d830ec1381470f513500d354041f3ab4a02f263a14a7871f39b10ca3310880d",
   "slot": "sentence",
-  "text": "The annoyance is not the hour, it is the fourth announcement"
+  "text": "The annoyance is not the hour, it is the fourth announcement."
  },
  "B2U25S-25-sentence.mp3": {
-  "bytes": 58140,
-  "key": "4aa8bf2fad1724d49eec5b301e665c2f",
-  "sha256": "fd71a51d72d30ae12a4c7c70192257c56298031d7232214b6e6bea1f9f7108a5",
+  "bytes": 59812,
+  "key": "cf837b115c7eb55a2b812deac308a687",
+  "sha256": "8898c8d4193667a80d34e6d262c997859cffefaeae6fe73d5481f3b6dca25712",
   "slot": "sentence",
-  "text": "The anger came at the desk, and the desk had not decided anything"
+  "text": "The anger came at the desk, and the desk had not decided anything."
  },
  "B2U25S-26-sentence.mp3": {
-  "bytes": 60648,
-  "key": "c2c6b6bf07c0b8c9269ad4692e213d33",
-  "sha256": "bc4ea3e46f8a752eaf997ddef638181e1b473e6e51bb2c36267c84181b6e31b8",
+  "bytes": 66499,
+  "key": "37ead88ac369c5aa46cac59cf11d73d5",
+  "sha256": "81a0701b93f37b4b0c5aba1dae17c0b3ddc58583b81d4c781763c957c1ad85ad",
   "slot": "sentence",
-  "text": "The panic started when the word \"evacuate\" was used for a broken door"
+  "text": "The panic started when the word \"evacuate\" was used for a broken door."
  },
  "B2U25S-27-sentence.mp3": {
-  "bytes": 45183,
-  "key": "8fb09334ece0c413d73f1c3d8fd05f1b",
-  "sha256": "8114db461a64293c1600f3c84fa65a9dd9ac7a30b49314617307bb64495e8954",
+  "bytes": 46855,
+  "key": "900447b3137870d66cde5bf071a18422",
+  "sha256": "dd75ed94679da1bec4e19b5407a8adfcff8558bc9ba842f177be94d032263bd5",
   "slot": "sentence",
-  "text": "By ten, people were desperate enough to take the coach"
+  "text": "By ten, people were desperate enough to take the coach."
  },
  "B2U25S-28-sentence.mp3": {
-  "bytes": 49781,
-  "key": "bd44e22f79b1ce66f2ecdb12a2890b72",
-  "sha256": "9717fd3606ccf19242456c0e80bf8787ac951b31eb795f91d13ac22a440a9471",
+  "bytes": 50617,
+  "key": "ae7165ffba9622efe24810db3077393f",
+  "sha256": "4139739543ef66506aacade754e65a5ec3b16436fd558f14d10879bb04167d4b",
   "slot": "sentence",
-  "text": "The delay is unfortunate and the silence is worse"
+  "text": "The delay is unfortunate and the silence is worse."
  },
  "B2U25S-29-sentence.mp3": {
-  "bytes": 56886,
-  "key": "df9fca50dec9370ceb8052344f496786",
-  "sha256": "8f8b4d22eae68ec69a252ac8bf00d81d7bd21e0193ad33e24d5462f29267850f",
+  "bytes": 58140,
+  "key": "df9ccd0fa5640137fac03a2aaab92c67",
+  "sha256": "6634abf78baa99f53cdd7cc588e949f67e97fee24fad2f11e0f1b20beceb6a96",
   "slot": "sentence",
-  "text": "Unfortunately the alternative left at six, and it is seven"
+  "text": "Unfortunately the alternative left at six, and it is seven."
  },
  "B2U25S-3-sentence.mp3": {
   "bytes": 53960,
-  "key": "5d760d85f3654c991e624c2ff93c5c6f",
-  "sha256": "99959f12465bda1ae48a324fadcddb28020dbd65ad02cd3159b926bd012f9bf6",
+  "key": "1382907b3ff83b1385a8af83d946f39e",
+  "sha256": "3c6ddccea5310ed5cf87050eb0a785c1504ffef402da705618c388c5c9f1c057",
   "slot": "sentence",
-  "text": "Everyone is aboard and nobody knows why we are not moving"
+  "text": "Everyone is aboard and nobody knows why we are not moving."
  },
  "B2U25S-30-sentence.mp3": {
-  "bytes": 55214,
-  "key": "c87b3aec64168658e620314069f6b3ec",
-  "sha256": "1202c1c50ffd709de8426b4bbfb41d3dfc55ca7fc4e5181cfcd8286e0619319f",
+  "bytes": 54796,
+  "key": "021569762907a6582b41fd4cbe12c801",
+  "sha256": "7bcbb24774da3214a5d23c4e0fd24e506ecb2015bf97ef181599f70a77616c15",
   "slot": "sentence",
-  "text": "Fortunately the conductor knew the diversion and said so"
+  "text": "Fortunately the conductor knew the diversion and said so."
  },
  "B2U25S-31-sentence.mp3": {
   "bytes": 53124,
-  "key": "c77b002b13e8a4d01d23ae7d08264e1c",
-  "sha256": "31d0806c2f2099b2d9144a09a393e3bd4e6dc125b66f3ae5f7a41b1325a30b2c",
+  "key": "63f2f47173cfe96f7dae8a6159ac561a",
+  "sha256": "4d57fe85d2ee4a24c11c99f76ffbc18ac9082b484229bdaeb76459cd4d32a707",
   "slot": "sentence",
-  "text": "One closed road does not complicate a journey; three do"
+  "text": "One closed road does not complicate a journey; three do."
  },
  "B2U25S-32-sentence.mp3": {
-  "bytes": 60648,
-  "key": "2efeeb86201ac57a5293bc082d96cd5c",
-  "sha256": "db265a34819868a6a33608fdef1eaa20fc87b9368cdc2d81fd17178cd0773497",
+  "bytes": 61066,
+  "key": "88fa993c6e107bebff43632fe0d70b29",
+  "sha256": "d56454039575df63c653e3f4820eaf5121eb13959d1158315b550c3f62c905ff",
   "slot": "sentence",
-  "text": "The plan is complicated because it was written by four offices"
+  "text": "The plan is complicated because it was written by four offices."
  },
  "B2U25S-33-sentence.mp3": {
-  "bytes": 35570,
-  "key": "9d95c58306c0f3313eab4283c54f8be3",
-  "sha256": "13d23719cf2bced69255ae9308100922d3e6986708963f0bb9c30ba44e31c880",
+  "bytes": 36824,
+  "key": "ee353daf4d9433fb2e18018f71b01611",
+  "sha256": "a7dba1431d426136f9c1f6b70175c61975505b74636bf250705e7c4d3854ffb5",
   "slot": "sentence",
-  "text": "The vouchers ran out before the queue did"
+  "text": "The vouchers ran out before the queue did."
  },
  "B2U25S-34-sentence.mp3": {
-  "bytes": 53542,
-  "key": "c4bf99e7515fee6d253dffc6d3d07533",
-  "sha256": "bfb66d6ff77808cd55af3323df878183ac18a0dd30918060a10d2da2b650e81b",
+  "bytes": 53960,
+  "key": "3addd298048c9dbcef3cee24e936aaf6",
+  "sha256": "81831283726830955c5c430fd3a850090e65139312ae66ac5eb5590f27dcd190",
   "slot": "sentence",
-  "text": "We ended up in a town with one hotel and no timetable"
+  "text": "We ended up in a town with one hotel and no timetable."
  },
  "B2U25S-35-sentence.mp3": {
-  "bytes": 58976,
-  "key": "17532848a61f76684f1bad8a9c141ad4",
-  "sha256": "e4ba22b175dedecafceb394eee4fd8c92c5649281c5962e17d420ea110c6647a",
+  "bytes": 59812,
+  "key": "800e03966e02e33eb2c8239320e52a09",
+  "sha256": "a02267a48b8980287e44b5007d637632b057226065f78b93ac3cd15040190cfd",
   "slot": "sentence",
-  "text": "The works ran over by two hours and the sign was never changed"
+  "text": "The works ran over by two hours and the sign was never changed."
  },
  "B2U25S-4-sentence.mp3": {
-  "bytes": 55214,
-  "key": "b4343fbbf1ae5804f00b5d632aa1452e",
-  "sha256": "b7100bbd9b98f1ecb5be45738df85073f54d73be7510ee9a67d54f1bfad77ed0",
+  "bytes": 56886,
+  "key": "6c2890b14473b59ea630e31241409ea0",
+  "sha256": "e99ee372188999964f1403f77f6036e2fce1a8deaeb05ab409180a760cba44d2",
   "slot": "sentence",
-  "text": "The conductor walked the length of the train twice and said nothing"
+  "text": "The conductor walked the length of the train twice and said nothing."
  },
  "B2U25S-5-sentence.mp3": {
-  "bytes": 66499,
-  "key": "30475326741e45b9f449bddafe432a74",
-  "sha256": "0734e057d8287289cac9d2c9f04be9d03b071a61dcf030bb45d4d9bb2f25cd28",
+  "bytes": 66081,
+  "key": "780b9a03ad928e96036779fc62d40521",
+  "sha256": "1341fd7eae33961dfb41d52187f644025fb8ef4f47b24a2300bef2cf93912682",
   "slot": "sentence",
-  "text": "Nobody could navigate the station with two signs pointing at each other"
+  "text": "Nobody could navigate the station with two signs pointing at each other."
  },
  "B2U25S-6-sentence.mp3": {
-  "bytes": 44765,
-  "key": "aed159e179d2caa32c906a492893640c",
-  "sha256": "9b748619dbe7d383d670293d804234059b2db9635b25b8d55ae80b0b27093a5e",
+  "bytes": 45601,
+  "key": "f843442bdff8e7f374d64281d83ce25a",
+  "sha256": "1411cfb4577e2d8cab70efd9af7e77674db4658aa930379b2e0695fb1b18e5e7",
   "slot": "sentence",
-  "text": "The bag is missing and the form asks for its weight"
+  "text": "The bag is missing and the form asks for its weight."
  },
  "B2U25S-7-sentence.mp3": {
-  "bytes": 56886,
-  "key": "ad6687fa8e3eb159d51ca439e5a64652",
-  "sha256": "acf5c15b3b520e180259b129e5830ea245cc8dcce9f596e42fd49b2646a9affe",
+  "bytes": 58140,
+  "key": "730c27f41b964139832a204b9a18216a",
+  "sha256": "79245a4b0c25d3dcb355e6b66897ce6b87da811b714a78684d441cd087a16e59",
   "slot": "sentence",
-  "text": "The crossroads has no sign and the map has no crossroads"
+  "text": "The crossroads has no sign and the map has no crossroads."
  },
  "B2U25S-8-sentence.mp3": {
-  "bytes": 49781,
-  "key": "4b39219166ed553812077bdef8ae99e4",
-  "sha256": "c943de83bfa9a65c694793551e0818ceff63f9fcc72de9d106a176fe14af6bbe",
+  "bytes": 50199,
+  "key": "1b129fa040d47e789eff0b54ba1f342e",
+  "sha256": "eb0755fe49b5d35f51b9f14be174bfe404aa94c88ab3170852ba2d8e4c8f3b91",
   "slot": "sentence",
-  "text": "The diversion adds forty minutes and eleven kilometres"
+  "text": "The diversion adds forty minutes and eleven kilometres."
  },
  "B2U25S-9-sentence.mp3": {
-  "bytes": 53124,
-  "key": "de51a337c6b8bf13469366250f0dea27",
-  "sha256": "48a8193a9fd652422120fb2c62a90f637335e0e978aa9db8d59df924c9bd50c7",
+  "bytes": 54378,
+  "key": "c981e9caf56f8d07f6d3285088c74b42",
+  "sha256": "75430d7e50f27b12861459f59405c5685876d9e90bbcd835e3d4aadbaebb37b0",
   "slot": "sentence",
-  "text": "The alternative is a coach at six, and it is already full"
+  "text": "The alternative is a coach at six, and it is already full."
  }
 }

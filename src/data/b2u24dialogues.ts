@@ -51,8 +51,8 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The slope is one in eight. That is a wall for one person pushing.",
-                "ar": "المنحدر واحد إلى ثمانية. هذا جدار لمن يدفع وحده."
+                "en": "The slope is one in eight. That is too steep for one person to push a chair up.",
+                "ar": "المنحدر واحد إلى ثمانية. هذا أشدّ من أن يدفع شخص واحد كرسيًا عليه."
             },
             {
                 "who": "B",
@@ -86,8 +86,8 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The door can be open. The width is a builder.",
-                "ar": "الباب يمكن أن يكون مفتوحًا. والعرض يحتاج بنّاء."
+                "en": "The door can be open. The width needs a builder.",
+                "ar": "الباب يمكن أن يكون مفتوحًا. أما العرض فيحتاج بنّاءً."
             },
             {
                 "who": "A",
@@ -200,8 +200,8 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The sponsors can sit in row two, the subtitles can go on the screen at the side, and the captions can be switched on for the second half. A deaf visitor needs the announcement written, not spoken.",
-                "ar": "يمكن للرعاة الجلوس في الصف الثاني، والترجمة تُعرض على الشاشة الجانبية، والتعليقات تُشغَّل في الشوط الثاني. الزائر الأصمّ يحتاج الإعلان مكتوبًا لا منطوقًا."
+                "en": "The sponsors can sit in row two, the subtitles can go on the screen at the side, and the captions can be switched on for the second half, and the announcements can be written on the screen as well as spoken, which is what a deaf visitor needs.",
+                "ar": "يمكن للرعاة الجلوس في الصف الثاني، والترجمة تُعرض على الشاشة الجانبية، والتعليقات تُشغَّل في الشوط الثاني، ويمكن كتابة الإعلانات على الشاشة كما تُنطق، وهذا ما يحتاجه الزائر الأصمّ."
             },
             {
                 "who": "B",

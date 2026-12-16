@@ -160,8 +160,8 @@ export const B2U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Nobody prints anything. They indicate it on a screen.",
-                "ar": "لا أحد يطبع شيئًا. يشيرون إليه على شاشة."
+                "en": "Nobody prints anything. The sign indicates it on a screen.",
+                "ar": "لا أحد يطبع شيئًا. اللافتة تشير إليه على شاشة."
             },
             {
                 "who": "A",

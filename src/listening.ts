@@ -1570,7 +1570,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D165: [
         { q: "In Listening 1, what does Nadia ask for this week and this year?", options: ["The door open this week and the builder this year.", "The ramp this week and the door this year.", "A new plan this week and a builder this year.", "A sign this week and a ramp this year."], answer: 0, why: "\"Then the door this week and the builder this year.\"" },
         { q: "Why does Nadia tell the manager to look at the door rather than the plan?", options: ["The plan says ninety and the door measures eighty.", "The plan is out of date.", "The door has been replaced.", "The plan belongs to another building."], answer: 0, why: "\"The plan is not the door.\"" },
-        { q: "What does Nadia say the one-in-eight slope is like?", options: ["A wall for one person pushing.", "A ramp for two people.", "A regulation slope.", "A stair with a handrail."], answer: 0, why: "\"That is a wall for one person pushing.\"" },
+        { q: "What does Nadia say the one-in-eight slope is like?", options: ["A wall for one person pushing.", "A ramp for two people.", "A regulation slope.", "A stair with a handrail."], answer: 0, why: "\"That is too steep for one person to push a chair up.\"" },
     ],
     D166: [
         { q: "In Listening 2, why does the aisle have to be cleared?", options: ["Two chairs for the sponsors are standing in it.", "The aisle is too narrow for the seats.", "The performers need it for the stage.", "The audience walks through it at the interval."], answer: 0, why: "\"the aisle cleared of the two chairs\" and \"The sponsors can sit in row two.\"" },
