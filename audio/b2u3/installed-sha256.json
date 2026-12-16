@@ -11,6 +11,12 @@
   "slot": "slow",
   "text": "split"
  },
+ "B2U3-1.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is split"
+ },
  "B2U3-10-natural.mp3": {
   "bytes": 15508,
   "sha256": "11ff1b28524ca02bdcf77dc1ba779c3da409d26448450dc6f7dbdd00f416d5c8",
@@ -22,6 +28,12 @@
   "sha256": "8c05866fcbec34bdf714aaab5398a6b73c0aae779dc02718233ad6283018a563",
   "slot": "slow",
   "text": "reluctant"
+ },
+ "B2U3-10.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is reluctant"
  },
  "B2U3-11-natural.mp3": {
   "bytes": 12164,
@@ -35,6 +47,12 @@
   "slot": "slow",
   "text": "shift"
  },
+ "B2U3-11.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is shift"
+ },
  "B2U3-12-natural.mp3": {
   "bytes": 15926,
   "sha256": "2a4f3fde4e751a6af897039dcf90f0c8d26fd584787a6a8bbf99028a89457628",
@@ -46,6 +64,12 @@
   "sha256": "d0b193cb1c716bf22653801507839b28f4eeee08559422b24014fc0e91cde3ae",
   "slot": "slow",
   "text": "tolerate"
+ },
+ "B2U3-12.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is tolerate"
  },
  "B2U3-13-natural.mp3": {
   "bytes": 14672,
@@ -59,6 +83,12 @@
   "slot": "slow",
   "text": "nightmare"
  },
+ "B2U3-13.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is nightmare"
+ },
  "B2U3-14-natural.mp3": {
   "bytes": 14254,
   "sha256": "1fd196a76df58c1b68bff12113eef3e3946f492c30cc0d4c3ebb2bcb8677ca99",
@@ -70,6 +100,12 @@
   "sha256": "66700fb8bf1b217f54ce702d488d2979075aabb161d28370720b174d7d92e739",
   "slot": "slow",
   "text": "insult"
+ },
+ "B2U3-14.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is insult"
  },
  "B2U3-15-natural.mp3": {
   "bytes": 14254,
@@ -83,6 +119,12 @@
   "slot": "slow",
   "text": "offend"
  },
+ "B2U3-15.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is offend"
+ },
  "B2U3-16-natural.mp3": {
   "bytes": 16762,
   "sha256": "07c3e0aa0316bc0ca11909b1d1c165bfcaaae352e12456e0bf62479988f586e1",
@@ -94,6 +136,12 @@
   "sha256": "08c7b2ac8e462725c7cc9d8910a394f745bb572c9f866673d476ed465ac3f21b",
   "slot": "slow",
   "text": "unacceptable"
+ },
+ "B2U3-16.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is unacceptable"
  },
  "B2U3-17-natural.mp3": {
   "bytes": 13000,
@@ -107,6 +155,12 @@
   "slot": "slow",
   "text": "commute"
  },
+ "B2U3-17.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is commute"
+ },
  "B2U3-18-natural.mp3": {
   "bytes": 15926,
   "sha256": "86f508e3473872b9fe4ccaaced9b283d14bd856f491bf9cfa6ff95320e61bed6",
@@ -118,6 +172,12 @@
   "sha256": "4bf4335d6620c3672111a5d3d3474b204fdaba73ded4fabaf90fd9e08456580f",
   "slot": "slow",
   "text": "resolution"
+ },
+ "B2U3-18.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is resolution"
  },
  "B2U3-19-natural.mp3": {
   "bytes": 14672,
@@ -131,6 +191,12 @@
   "slot": "slow",
   "text": "seldom"
  },
+ "B2U3-19.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is seldom"
+ },
  "B2U3-2-natural.mp3": {
   "bytes": 18016,
   "sha256": "94286c4a28e894ae728b12efc3ee449a899571aeef129c09a5a973dde416910c",
@@ -142,6 +208,12 @@
   "sha256": "bd1024cdfc85306c26b0ce9932ebac51275284ace67613af2d5aaf2356d4c04a",
   "slot": "slow",
   "text": "expectation"
+ },
+ "B2U3-2.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is expectation"
  },
  "B2U3-20-natural.mp3": {
   "bytes": 15926,
@@ -155,6 +227,12 @@
   "slot": "slow",
   "text": "unwilling"
  },
+ "B2U3-20.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is unwilling"
+ },
  "B2U3-21-natural.mp3": {
   "bytes": 15926,
   "sha256": "5e7987dc44446131de8efcdf254b1a82c625520944bda59eba04fefdff4c2a2a",
@@ -166,6 +244,12 @@
   "sha256": "aae22bf0935b482115ca08ab472fb509793e42cf7dd73b138ed2e79cf4f4a88b",
   "slot": "slow",
   "text": "compromise"
+ },
+ "B2U3-21.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is compromise"
  },
  "B2U3-22-natural.mp3": {
   "bytes": 14254,
@@ -179,6 +263,12 @@
   "slot": "slow",
   "text": "frankly"
  },
+ "B2U3-22.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is frankly"
+ },
  "B2U3-23-natural.mp3": {
   "bytes": 15926,
   "sha256": "80a7da3d8a76ec675da371fe2724aaa09eadf12c1b62444cba5fba0189355ab8",
@@ -190,6 +280,12 @@
   "sha256": "63dc99c1ae8b20ecd84cea5b1dcc8764689609d5fcdae8072cfa62604dafd5b5",
   "slot": "slow",
   "text": "abruptly"
+ },
+ "B2U3-23.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is abruptly"
  },
  "B2U3-24-natural.mp3": {
   "bytes": 15926,
@@ -203,6 +299,12 @@
   "slot": "slow",
   "text": "distraction"
  },
+ "B2U3-24.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is distraction"
+ },
  "B2U3-25-natural.mp3": {
   "bytes": 13836,
   "sha256": "379e7f70a39c745e802aa299161d8f87db4169c5f1d2efce09afc52762869c0a",
@@ -214,6 +316,12 @@
   "sha256": "8945fd5937f22446313ba467c570cc7be649cc01a5c25a1ee8d1aea8ae341891",
   "slot": "slow",
   "text": "gently"
+ },
+ "B2U3-25.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is gently"
  },
  "B2U3-26-natural.mp3": {
   "bytes": 17598,
@@ -227,6 +335,12 @@
   "slot": "slow",
   "text": "generosity"
  },
+ "B2U3-26.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is generosity"
+ },
  "B2U3-27-natural.mp3": {
   "bytes": 14254,
   "sha256": "8b35510cbbc2b0b52dc20f02cd02dcc5aaa4b687114c8fc4b8c256c45c8b2a69",
@@ -238,6 +352,12 @@
   "sha256": "8dd3ce689fee6a8ca85c576dd8ad5f4e8db3e3aa64fbe15fd5abeddda6163635",
   "slot": "slow",
   "text": "thoughtful"
+ },
+ "B2U3-27.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is thoughtful"
  },
  "B2U3-28-natural.mp3": {
   "bytes": 15926,
@@ -251,6 +371,12 @@
   "slot": "slow",
   "text": "overtime"
  },
+ "B2U3-28.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is overtime"
+ },
  "B2U3-29-natural.mp3": {
   "bytes": 13418,
   "sha256": "693d99df3d0f65b76ec25a13e4121f5665d9dde17995fce4208ba6209e08fdf6",
@@ -262,6 +388,12 @@
   "sha256": "b50ed1f5708f104852c7d6c799793429272f793d5f2683a3a1b1371ccd88323f",
   "slot": "slow",
   "text": "quarrel"
+ },
+ "B2U3-29.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is quarrel"
  },
  "B2U3-3-natural.mp3": {
   "bytes": 14254,
@@ -275,6 +407,12 @@
   "slot": "slow",
   "text": "willing"
  },
+ "B2U3-3.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is willing"
+ },
  "B2U3-30-natural.mp3": {
   "bytes": 15926,
   "sha256": "be0b1acfa0affc91ce7356b4b416bebaf6d8f06ccb86e2d7d6facc337d3936ba",
@@ -286,6 +424,12 @@
   "sha256": "3841aab22f549a317c54471b81c275fb7f26aa6f873c0a215817a2e4493b6a86",
   "slot": "slow",
   "text": "interruption"
+ },
+ "B2U3-30.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is interruption"
  },
  "B2U3-31-natural.mp3": {
   "bytes": 12164,
@@ -299,6 +443,12 @@
   "slot": "slow",
   "text": "neat"
  },
+ "B2U3-31.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is neat"
+ },
  "B2U3-32-natural.mp3": {
   "bytes": 16762,
   "sha256": "22f6c6f48ce91109a940b00c606c3fe2435110419508bf6af9b55011ff2c8ee8",
@@ -310,6 +460,12 @@
   "sha256": "7d5041fb6a7b4e9aa5295f95289606fc382c64e7bfc0dbcbdfe2e0aeebf82a9b",
   "slot": "slow",
   "text": "unreasonable"
+ },
+ "B2U3-32.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is unreasonable"
  },
  "B2U3-33-natural.mp3": {
   "bytes": 13418,
@@ -323,6 +479,12 @@
   "slot": "slow",
   "text": "fit in"
  },
+ "B2U3-33.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is fit in"
+ },
  "B2U3-34-natural.mp3": {
   "bytes": 14672,
   "sha256": "4482f86d0027722c6faeabf6fc2cb324fa9b9209a0007f54a6b9b14d2bfb652d",
@@ -334,6 +496,12 @@
   "sha256": "740beb02ee2e0fe208bcacefc831c2375f54714c5fb71587a71c255550fc4421",
   "slot": "slow",
   "text": "hang out"
+ },
+ "B2U3-34.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is hang out"
  },
  "B2U3-35-natural.mp3": {
   "bytes": 15926,
@@ -347,6 +515,12 @@
   "slot": "slow",
   "text": "fall out"
  },
+ "B2U3-35.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is fall out"
+ },
  "B2U3-4-natural.mp3": {
   "bytes": 15508,
   "sha256": "2bcbbdbfb4901e5b5be65b28d7381974a53d67027271348a4b7e518fc3cab3fd",
@@ -358,6 +532,12 @@
   "sha256": "12289ca0b5b887b8f67148c5edecdc675cd0c04050f57609bbfc789f07e3b96a",
   "slot": "slow",
   "text": "dispute"
+ },
+ "B2U3-4.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is dispute"
  },
  "B2U3-5-natural.mp3": {
   "bytes": 14672,
@@ -371,6 +551,12 @@
   "slot": "slow",
   "text": "division"
  },
+ "B2U3-5.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is division"
+ },
  "B2U3-6-natural.mp3": {
   "bytes": 15926,
   "sha256": "11f8a709e413f03520e7c03abed99b238034e441f8c9d1de1d5f2f2373f70653",
@@ -382,6 +568,12 @@
   "sha256": "7c1e4a75a559623b1ffdd89abdda0561ef70c40469be59ea8d6b5f279bd138c3",
   "slot": "slow",
   "text": "laptop"
+ },
+ "B2U3-6.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is laptop"
  },
  "B2U3-7-natural.mp3": {
   "bytes": 17598,
@@ -395,6 +587,12 @@
   "slot": "slow",
   "text": "flexibility"
  },
+ "B2U3-7.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is flexibility"
+ },
  "B2U3-8-natural.mp3": {
   "bytes": 13836,
   "sha256": "f12ca43d662e611f29b8d3e945d7af562519d14f63bfabb07908d8d8d9bcf2c8",
@@ -407,6 +605,12 @@
   "slot": "slow",
   "text": "mature"
  },
+ "B2U3-8.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is mature"
+ },
  "B2U3-9-natural.mp3": {
   "bytes": 15090,
   "sha256": "cdf9425ec2f8eaf1044800ace8d5d3989615ef214690a38e9dd2d11a986344f1",
@@ -418,6 +622,12 @@
   "sha256": "c161ebdb201f48128d613698b217ccb48ef64e1ce0f8e2550d42c5f210131f30",
   "slot": "slow",
   "text": "alternate"
+ },
+ "B2U3-9.carrier.wav": {
+  "bytes": 0,
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is alternate"
  },
  "B2U3S-1-sentence.mp3": {
   "bytes": 55214,

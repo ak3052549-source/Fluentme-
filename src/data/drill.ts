@@ -905,7 +905,7 @@ export const DRILL: Record<string, DrillUnit> = {
         ],
     },
     B2U3: {
-        duration: 377.25,
+        duration: 376.23,
         entries: [
             { i: 1, id: "B2U3-1", start: 0.0 },
             { i: 2, id: "B2U3-2", start: 11.7 },

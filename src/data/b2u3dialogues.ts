@@ -41,7 +41,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The division of the chores was never discussed, so nobody did them.",
-                "ar": "توزيع المهام لم يُناقش قط، فلم يفعلها أحد."
+                "ar": "تقسيم الأعمال المنزلية لم يُناقش قط، فلم يفعلها أحد."
             },
             {
                 "who": "B",
@@ -80,13 +80,13 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Good. That is a compromise I can live with, and it took ten minutes.",
-                "ar": "جيد. هذا حل وسط أستطيع التعايش معه، ولم يستغرق عشر دقائق."
+                "en": "Good. That is a fair split of the work, and it took ten minutes.",
+                "ar": "جيد. هذا تقسيم عادل للعمل، ولم يستغرق سوى عشر دقائق."
             },
             {
                 "who": "C",
-                "en": "One more thing. When friends drop in, they should not stay in the kitchen all evening.",
-                "ar": "شيء آخر. عندما يمرّ الأصدقاء، لا ينبغي أن يبقوا في المطبخ طوال المساء."
+                "en": "One more thing. When friends hang out here, they should not stay in the kitchen all evening.",
+                "ar": "شيء آخر. حين يجتمع الأصدقاء هنا، لا ينبغي أن يبقوا في المطبخ طوال المساء."
             },
             {
                 "who": "B",
@@ -100,8 +100,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is the mature part. I am reluctant to bring things up, which is my problem.",
-                "ar": "هذا هو الجزء الناضج. أنا متردّد في طرح الأمور، وهذه مشكلتي."
+                "en": "That is the mature part. I try to fit in, which is my problem.",
+                "ar": "هذا هو الجزء الناضج. أحاول أن أندمج، وهذه مشكلتي."
             },
             {
                 "who": "C",
@@ -179,8 +179,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I know my shifts make it awkward. When I work late, I am the noisy one.",
-                "ar": "أعرف أن وردياتي تجعل الأمر محرجًا. عندما أعمل متأخرًا، أكون أنا مصدر الصوت."
+                "en": "I know my commute makes it awkward. When I work late, I am the noisy one.",
+                "ar": "أعرف أن تنقّلي إلى العمل يجعل الأمر محرجًا. حين أعمل متأخرًا، أكون أنا المزعج."
             },
             {
                 "who": "B",
