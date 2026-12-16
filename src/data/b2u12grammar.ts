@@ -12,7 +12,7 @@ export const B2U12_GRAMMAR = [
     "forms": [
       {
         "label": "الجزء الأول شرطًا",
-        "example": "The more you set aside on the first day, the less the deficit is at the end."
+        "example": "The more you set aside on the first day, the smaller the deficit is at the end."
       },
       {
         "label": "وصف مكانيّ في الجزء الثاني",
@@ -24,11 +24,11 @@ export const B2U12_GRAMMAR = [
       }
     ],
     "examples": [
-      "The more you set aside on the first day, the less the deficit is at the end.",
+      "The more you set aside on the first day, the smaller the deficit is at the end.",
       "The more we cook at home, the less the monthly total is.",
       "The less you owe on the card, the less interest you pay."
     ],
-    "example": "The more you set aside on the first day, the less the deficit is at the end. / The more we cook at home, the less the monthly total is. / The less you owe on the card, the less interest you pay.",
+    "example": "The more you set aside on the first day, the smaller the deficit is at the end. / The more we cook at home, the less the monthly total is. / The less you owe on the card, the less interest you pay.",
     "common_mistake_ar": "الخطأ|\nThe more you set aside, the deficit is less.\nالصواب|\nThe more you set aside, the smaller the deficit is.\n",
     "words_used": [
       "B2U12-14",
