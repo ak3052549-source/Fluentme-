@@ -108,15 +108,15 @@ export const B2U16_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "A fix behaves differently on the copy and on the live data. What do you say?",
+        "prompt": "The new check has to be included before the release. What do you say?",
         "options": [
-            "The fix works in the copy and fails on the live data.",
-            "The fix works in the copy fails on the live data.",
-            "We worked in the fix the copy.",
-            "The fix is worked in the copy and fails."
+            "We need to work in the new check before the release.",
+            "We need to work in the release the new check.",
+            "We need to work the new check in before the release it.",
+            "We need to work in before the release."
         ],
         "answer": 0,
-        "why": "Work in takes the thing being brought into the work: works in the copy."
+        "why": "Work in takes the thing brought in as its object."
     },
     {
         "kind": "pattern",

@@ -112,8 +112,8 @@ export const B2U13_EXAM = [
         "options": [
             "She walked in the shop at nine.",
             "She walked in at nine.",
-            "She walked in to the shop at nine.",
-            "She walked into in the shop at nine."
+            "She walked into in the shop at nine.",
+            "She walked in to shop at nine."
         ],
         "answer": 1,
         "why": "Walk in takes no object; with a place it is walk into."
