@@ -1,472 +1,472 @@
 {
- "unit": "U9",
- "word_clips": [
-  {
-   "file": "public/wordaudio/U9-1-slow.mp3",
-   "text": "have",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-1-natural.mp3",
-   "text": "have",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-2-slow.mp3",
-   "text": "know",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-2-natural.mp3",
-   "text": "know",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-3-slow.mp3",
-   "text": "see",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-3-natural.mp3",
-   "text": "see",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-4-slow.mp3",
-   "text": "speak",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-4-natural.mp3",
-   "text": "speak",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-5-slow.mp3",
-   "text": "tell",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-5-natural.mp3",
-   "text": "tell",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-6-slow.mp3",
-   "text": "write",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-6-natural.mp3",
-   "text": "write",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-7-slow.mp3",
-   "text": "sit",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-7-natural.mp3",
-   "text": "sit",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-8-slow.mp3",
-   "text": "born",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-8-natural.mp3",
-   "text": "born",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-11-slow.mp3",
-   "text": "nothing",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-11-natural.mp3",
-   "text": "nothing",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-12-slow.mp3",
-   "text": "everything",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-12-natural.mp3",
-   "text": "everything",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-13-slow.mp3",
-   "text": "someone",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-13-natural.mp3",
-   "text": "someone",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-14-slow.mp3",
-   "text": "anyone",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-14-natural.mp3",
-   "text": "anyone",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-15-slow.mp3",
-   "text": "everyone",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-15-natural.mp3",
-   "text": "everyone",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-16-slow.mp3",
-   "text": "nobody",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-16-natural.mp3",
-   "text": "nobody",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-17-slow.mp3",
-   "text": "somebody",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-17-natural.mp3",
-   "text": "somebody",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-18-slow.mp3",
-   "text": "whose",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-18-natural.mp3",
-   "text": "whose",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-19-slow.mp3",
-   "text": "how many",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-19-natural.mp3",
-   "text": "how many",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-20-slow.mp3",
-   "text": "how much",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-20-natural.mp3",
-   "text": "how much",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-21-slow.mp3",
-   "text": "how often",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-21-natural.mp3",
-   "text": "how often",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-22-slow.mp3",
-   "text": "a lot of",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-22-natural.mp3",
-   "text": "a lot of",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U9-23-slow.mp3",
-   "text": "have to",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U9-23-natural.mp3",
-   "text": "have to",
-   "voice": "Charon",
-   "speed": "natural"
-  }
- ],
- "gloss_clips": [
-  {
-   "file": "public/wordaudio/U9G-1-gloss.mp3",
-   "text": "لديه",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-2-gloss.mp3",
-   "text": "يعرف",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-3-gloss.mp3",
-   "text": "يرى",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-4-gloss.mp3",
-   "text": "يتحدث",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-5-gloss.mp3",
-   "text": "يخبر",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-6-gloss.mp3",
-   "text": "يكتب",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-7-gloss.mp3",
-   "text": "يجلس",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-8-gloss.mp3",
-   "text": "وُلد",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-11-gloss.mp3",
-   "text": "لا شيء",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-12-gloss.mp3",
-   "text": "كل شيء",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-13-gloss.mp3",
-   "text": "شخص ما",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-14-gloss.mp3",
-   "text": "أي شخص",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-15-gloss.mp3",
-   "text": "كل شخص",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-16-gloss.mp3",
-   "text": "لا أحد",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-17-gloss.mp3",
-   "text": "شخص ما",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-18-gloss.mp3",
-   "text": "لمن",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-19-gloss.mp3",
-   "text": "كم",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-20-gloss.mp3",
-   "text": "كم",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-21-gloss.mp3",
-   "text": "كم مرة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-22-gloss.mp3",
-   "text": "كثير من",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U9G-23-gloss.mp3",
-   "text": "يجب أن",
-   "voice": "Orus"
-  }
- ],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/U9S-1-sentence.mp3",
-   "text": "I had a small car last year.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-2-sentence.mp3",
-   "text": "I knew his name.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-3-sentence.mp3",
-   "text": "I saw my friend at the station.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-4-sentence.mp3",
-   "text": "She spoke to me in English.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-5-sentence.mp3",
-   "text": "She told me her name.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-6-sentence.mp3",
-   "text": "I wrote a message yesterday.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-7-sentence.mp3",
-   "text": "We sat in the garden.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-8-sentence.mp3",
-   "text": "I was born in a small city.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-11-sentence.mp3",
-   "text": "There is nothing in the box.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-12-sentence.mp3",
-   "text": "Everything is ready.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-13-sentence.mp3",
-   "text": "Someone is at the door.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-14-sentence.mp3",
-   "text": "Is anyone at home?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-15-sentence.mp3",
-   "text": "Everyone is here.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-16-sentence.mp3",
-   "text": "Nobody is in the office.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-17-sentence.mp3",
-   "text": "Somebody called you.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-18-sentence.mp3",
-   "text": "Whose bag is this?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-19-sentence.mp3",
-   "text": "How many brothers do you have?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-20-sentence.mp3",
-   "text": "How much is this shirt?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-21-sentence.mp3",
-   "text": "How often do you study English?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-22-sentence.mp3",
-   "text": "I have a lot of work today.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U9S-23-sentence.mp3",
-   "text": "I have to study tonight.",
-   "voice": "Charon"
-  }
- ],
- "dialogues": []
+  "unit": "U9",
+  "word_clips": [
+    {
+      "file": "public/wordaudio/U9-1-slow.mp3",
+      "text": "have",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-1-natural.mp3",
+      "text": "have",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-2-slow.mp3",
+      "text": "know",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-2-natural.mp3",
+      "text": "know",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-3-slow.mp3",
+      "text": "see",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-3-natural.mp3",
+      "text": "see",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-4-slow.mp3",
+      "text": "speak",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-4-natural.mp3",
+      "text": "speak",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-5-slow.mp3",
+      "text": "tell",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-5-natural.mp3",
+      "text": "tell",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-6-slow.mp3",
+      "text": "write",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-6-natural.mp3",
+      "text": "write",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-7-slow.mp3",
+      "text": "sit",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-7-natural.mp3",
+      "text": "sit",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-8-slow.mp3",
+      "text": "born",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-8-natural.mp3",
+      "text": "born",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-11-slow.mp3",
+      "text": "nothing",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-11-natural.mp3",
+      "text": "nothing",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-12-slow.mp3",
+      "text": "everything",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-12-natural.mp3",
+      "text": "everything",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-13-slow.mp3",
+      "text": "someone",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-13-natural.mp3",
+      "text": "someone",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-14-slow.mp3",
+      "text": "anyone",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-14-natural.mp3",
+      "text": "anyone",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-15-slow.mp3",
+      "text": "everyone",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-15-natural.mp3",
+      "text": "everyone",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-16-slow.mp3",
+      "text": "nobody",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-16-natural.mp3",
+      "text": "nobody",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-17-slow.mp3",
+      "text": "somebody",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-17-natural.mp3",
+      "text": "somebody",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-18-slow.mp3",
+      "text": "whose",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-18-natural.mp3",
+      "text": "whose",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-19-slow.mp3",
+      "text": "how many",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-19-natural.mp3",
+      "text": "how many",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-20-slow.mp3",
+      "text": "how much",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-20-natural.mp3",
+      "text": "how much",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-21-slow.mp3",
+      "text": "how often",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-21-natural.mp3",
+      "text": "how often",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-22-slow.mp3",
+      "text": "a lot of",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-22-natural.mp3",
+      "text": "a lot of",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U9-23-slow.mp3",
+      "text": "have to",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U9-23-natural.mp3",
+      "text": "have to",
+      "voice": "af_heart",
+      "speed": "natural"
+    }
+  ],
+  "gloss_clips": [
+    {
+      "file": "public/wordaudio/U9G-1-gloss.mp3",
+      "text": "لديه",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-2-gloss.mp3",
+      "text": "يعرف",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-3-gloss.mp3",
+      "text": "يرى",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-4-gloss.mp3",
+      "text": "يتحدث",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-5-gloss.mp3",
+      "text": "يخبر",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-6-gloss.mp3",
+      "text": "يكتب",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-7-gloss.mp3",
+      "text": "يجلس",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-8-gloss.mp3",
+      "text": "وُلد",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-11-gloss.mp3",
+      "text": "لا شيء",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-12-gloss.mp3",
+      "text": "كل شيء",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-13-gloss.mp3",
+      "text": "شخص ما",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-14-gloss.mp3",
+      "text": "أي شخص",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-15-gloss.mp3",
+      "text": "كل شخص",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-16-gloss.mp3",
+      "text": "لا أحد",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-17-gloss.mp3",
+      "text": "شخص ما",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-18-gloss.mp3",
+      "text": "لمن",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-19-gloss.mp3",
+      "text": "كم",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-20-gloss.mp3",
+      "text": "كم",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-21-gloss.mp3",
+      "text": "كم مرة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-22-gloss.mp3",
+      "text": "كثير من",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U9G-23-gloss.mp3",
+      "text": "يجب أن",
+      "voice": "Orus"
+    }
+  ],
+  "sentence_clips": [
+    {
+      "file": "public/wordaudio/U9S-1-sentence.mp3",
+      "text": "I had a small car last year.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-2-sentence.mp3",
+      "text": "I knew his name.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-3-sentence.mp3",
+      "text": "I saw my friend at the station.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-4-sentence.mp3",
+      "text": "She spoke to me in English.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-5-sentence.mp3",
+      "text": "She told me her name.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-6-sentence.mp3",
+      "text": "I wrote a message yesterday.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-7-sentence.mp3",
+      "text": "We sat in the garden.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-8-sentence.mp3",
+      "text": "I was born in a small city.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-11-sentence.mp3",
+      "text": "There is nothing in the box.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-12-sentence.mp3",
+      "text": "Everything is ready.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-13-sentence.mp3",
+      "text": "Someone is at the door.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-14-sentence.mp3",
+      "text": "Is anyone at home?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-15-sentence.mp3",
+      "text": "Everyone is here.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-16-sentence.mp3",
+      "text": "Nobody is in the office.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-17-sentence.mp3",
+      "text": "Somebody called you.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-18-sentence.mp3",
+      "text": "Whose bag is this?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-19-sentence.mp3",
+      "text": "How many brothers do you have?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-20-sentence.mp3",
+      "text": "How much is this shirt?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-21-sentence.mp3",
+      "text": "How often do you study English?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-22-sentence.mp3",
+      "text": "I have a lot of work today.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U9S-23-sentence.mp3",
+      "text": "I have to study tonight.",
+      "voice": "af_heart"
+    }
+  ],
+  "dialogues": []
 }

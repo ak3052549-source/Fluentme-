@@ -8159,6 +8159,36 @@ var CORE = {
 					"who": "A",
 					"en": "I had a long day too. Let's meet tomorrow.",
 					"ar": "كان يومي طويلًا أيضًا. لنتقابل غدًا."
+				},
+				{
+					"who": "B",
+					"en": "How many people work in her office?",
+					"ar": "كم شخصًا يعمل في مكتبها؟"
+				},
+				{
+					"who": "A",
+					"en": "A lot of people, maybe forty.",
+					"ar": "كثير من الناس، ربما أربعون."
+				},
+				{
+					"who": "B",
+					"en": "And how often does she travel?",
+					"ar": "وكم مرة تسافر؟"
+				},
+				{
+					"who": "A",
+					"en": "Once a month. She was born in Alexandria, so she goes there too.",
+					"ar": "مرة في الشهر. وُلدت في الإسكندرية، فتذهب إلى هناك أيضًا."
+				},
+				{
+					"who": "B",
+					"en": "Somebody told me that. Everyone in her family is from there.",
+					"ar": "أخبرني أحدهم بذلك. كل من في عائلتها من هناك."
+				},
+				{
+					"who": "A",
+					"en": "Whose idea was the new job, hers or her father's?",
+					"ar": "فكرة من كانت الوظيفة الجديدة، فكرتها أم فكرة أبيها؟"
 				}
 			]
 		}
@@ -86722,7 +86752,7 @@ var DLG_AUDIO = {
 	D41: "/assets/D41-g6neQgJJ.mp3",
 	D42: "/assets/D42-DV-LllFP.mp3",
 	D43: "/assets/D43-Bl_ecdi-.mp3",
-	D44: "/assets/D44-CxNyEm58.mp3",
+	D44: "/assets/D44-B2JYX9Bx.mp3",
 	D48: "/assets/D48-CrHvBLUD.mp3",
 	D49: "/assets/D49-Dr70DXT-.mp3",
 	D50: "/assets/D50-BCmqciuJ.mp3",
