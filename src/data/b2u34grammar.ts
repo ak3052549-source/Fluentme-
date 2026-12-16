@@ -36,7 +36,7 @@ export const B2U34_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "The scarf is not worth a two-hour trip.",
+                    "The scarf is not worth to be taken on a two-hour trip.",
                     "The scarf is not worth to take a two-hour trip.",
                     "The scarf is not worth taking a two-hour trip.",
                     "The scarf is not worth for a two-hour trip."

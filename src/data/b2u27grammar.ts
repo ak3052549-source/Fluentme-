@@ -8,7 +8,7 @@ export const B2U27_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "الجملة الوصفية المختصرة بـ -ing",
         "title_en": "reduced active relative clauses with -ing",
-        "rule_ar": "إذا كانت الجملة الوصفية فاعلة، نحذف who/which/that + الفعل المساعد ونحوّل الفعل إلى -ing: the actor who is standing تصبح the actor standing. ولا نحذف إذا كانت الجملة في الماضي التام أو في المبني للمجهول.",
+        "rule_ar": "إذا كانت الجملة الوصفية فاعلة، نحذف who/which/that + الفعل المساعد ونحوّل الفعل إلى -ing: the actor who is standing تصبح the actor standing. وإذا كانت الجملة مبنية للمجهول نحذف who/which/that + الفعل المساعد ونترك التصريف الثالث: the hall which was built in 1930 تصبح the hall built in 1930. ولا نحذف إذا كان الفعل في الماضي التام: the hall which has been sold لا تصبح the hall sold.",
         "forms": [
             {
                 "label": "حذف who is",
@@ -51,7 +51,7 @@ export const B2U27_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence cannot be reduced to an -ing clause?",
                 "options": [
-                    "The hall which was built in 1930 is still open.",
+                    "The hall which has been sold is still open.",
                     "The actor who is waiting in the wings is nervous.",
                     "The pages which are lying on the desk are mine.",
                     "The man who is walking to the mark is the director."

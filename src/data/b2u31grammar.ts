@@ -8,7 +8,7 @@ export const B2U31_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "so that + الفعل المساعد",
         "title_en": "so that + modal",
-        "rule_ar": "نستخدم so that + الفاعل + can/could/will/would + المصدر للحديث عن غرض مقصود. وso + صفة + that تعطي نتيجة لا غرضًا. وbecause تعطي سببًا لا غرضًا.",
+        "rule_ar": "نستخدم so that + الفاعل + can/could/will/would + المصدر للحديث عن غرض مقصود، ويصحّ مع المضارع أن يأتي الفعل في المضارع البسيط: so that the back row sees the movement. وso + صفة + that تعطي نتيجة لا غرضًا. وbecause تعطي سببًا لا غرضًا.",
         "forms": [
             {
                 "label": "غرض في الحاضر",
@@ -39,7 +39,7 @@ export const B2U31_GRAMMAR = [
                 "q": "Which sentence gives the intended purpose of the instruction?",
                 "options": [
                     "I stand at the front so that the back row can see the movement.",
-                    "I stand at the front so that the back row sees the movement.",
+                    "I stand at the front so that the back row see the movement.",
                     "I stood at the front so loudly that the room laughed.",
                     "I stand at the front because the back row sees the movement."
                 ],

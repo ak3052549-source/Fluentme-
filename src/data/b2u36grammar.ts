@@ -8,7 +8,7 @@ export const B2U36_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "in case + مضارع",
         "title_en": "in case + present clause",
-        "rule_ar": "نستخدم in case + جملة بالمضارع للاحتياط: نفعل شيئًا لأن شيئًا قد يحدث. ولا نستخدم will بعد in case. وتأتي in case بعد الأمر أو الفعل الرئيسي، لا قبله. وهي ليست if: مع if ننتظر الحدث، ومع in case نستعد له.",
+        "rule_ar": "نستخدم in case + جملة بالمضارع للاحتياط: نفعل شيئًا لأن شيئًا قد يحدث. ولا نستخدم will بعد in case. وتأتي in case بعد الأمر أو الفعل الرئيسي، ويصحّ تقديمها في أول الجملة: In case you need them, leave the keys by the door. وهي ليست if: مع if ننتظر الحدث، ومع in case نستعد له.",
         "forms": [
             {
                 "label": "الاحتياط",
@@ -38,7 +38,7 @@ export const B2U36_GRAMMAR = [
                 "options": [
                     "Leave the keys by the door in case you need them.",
                     "Leave the keys by the door in case you will need them.",
-                    "In case you need them, leave the keys by the door.",
+                    "In case you will need them, leave the keys by the door.",
                     "Leave the keys by the door in case you needed them."
                 ],
                 "answer": 0,
@@ -50,7 +50,7 @@ export const B2U36_GRAMMAR = [
                 "options": [
                     "Keep the stairs clear in case you will need them.",
                     "Keep the stairs clear in case you needed them.",
-                    "In case you need them, keep the stairs clear.",
+                    "In case you will need them, keep the stairs clear.",
                     "Keep the stairs clear in case you need them."
                 ],
                 "answer": 3,

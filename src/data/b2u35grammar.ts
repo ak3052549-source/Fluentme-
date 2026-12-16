@@ -8,7 +8,7 @@ export const B2U35_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "مدى المحدِّد الكمي",
         "title_en": "quantifier scope: not all + plural, none of",
-        "rule_ar": "not all + جمع تعني أن بعضهم فقط، لا الجميع: Not all the guests eat meat. وnone of + the تعني لا واحد منهم: None of the guests eat meat. ونضع the أو الضمير بعد none of وnot all of، ونتركهما مع not all + الاسم مباشرة. والفعل بعد none of يأتي جمعًا في هذا المعنى.",
+        "rule_ar": "not all + جمع تعني أن بعضهم فقط، لا الجميع: Not all the guests eat meat. وnone of + the تعني لا واحد منهم: None of the guests eats meat. ونضع the أو الضمير بعد none of وnot all of، ونتركهما مع not all + الاسم مباشرة. والفعل بعد none of يأتي جمعًا في هذا المعنى.",
         "forms": [
             {
                 "label": "بعضهم لا",
@@ -16,7 +16,7 @@ export const B2U35_GRAMMAR = [
             },
             {
                 "label": "لا أحد منهم",
-                "example": "None of the guests eat meat."
+                "example": "None of the guests eats meat."
             },
             {
                 "label": "بعض الأرز لا كله",
@@ -25,11 +25,11 @@ export const B2U35_GRAMMAR = [
         ],
         "examples": [
             "Not all the guests eat meat.",
-            "None of the guests eat meat.",
+            "None of the guests eats meat.",
             "Not all of the rice was finished."
         ],
-        "example": "Not all the guests eat meat. / None of the guests eat meat. / Not all of the rice was finished.",
-        "common_mistake_ar": "الخطأ|\nNone of guests eat meat.\nالصواب|\nNone of the guests eat meat.\n",
+        "example": "Not all the guests eat meat. / None of the guests eats meat. / Not all of the rice was finished.",
+        "common_mistake_ar": "الخطأ|\nNone of guests eat meat.\nالصواب|\nNone of the guests eats meat.\n",
         "words_used": [],
         "exercises": [
             {
