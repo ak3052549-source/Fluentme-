@@ -10,43 +10,43 @@ export const B2U20_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The headline says \"thousands\", and the story says four hundred.",
-                "ar": "العنوان يقول «آلاف»، والقصة تقول أربع مئة."
+                "en": "The headline says thousands, and the story says four hundred.",
+                "ar": "العنوان يقول بالآلاف، والخبر يقول أربعمئة."
             },
             {
                 "who": "B",
-                "en": "The story is right. The headline is a headline.",
-                "ar": "القصة صحيحة. والعنوان عنوان."
+                "en": "The story is right, and the reporter is trustworthy, which the headline is not.",
+                "ar": "الخبر صحيح، والمراسل جدير بالثقة، والعنوان ليس كذلك."
             },
             {
                 "who": "A",
-                "en": "Then the headline is misleading.",
-                "ar": "إذن العنوان مضلّل."
+                "en": "Then the headline is misleading, and the ministry will announce the figure again at six.",
+                "ar": "إذن العنوان مضلّل، والوزارة ستعلن الرقم من جديد في السادسة."
             },
             {
                 "who": "B",
                 "en": "It is not incorrect. Four hundred is thousands if you round up twice.",
-                "ar": "ليس غير صحيح. أربع مئة تصير آلافًا إن قرّبت مرتين."
+                "ar": "ليس خطأ. أربعمئة تصير بالآلاف إذا قرّبت مرتين."
             },
             {
                 "who": "A",
-                "en": "It is reported that the crowd was in the thousands, and the report is us.",
-                "ar": "يُذكر أن الحشد كان بالآلاف، والتقرير هو نحن."
+                "en": "The ministry's statement says thousands, and the statement is the one thing we can quote.",
+                "ar": "بيان الوزارة يقول بالآلاف، والبيان هو الشيء الوحيد الذي نستطيع الاقتباس منه."
             },
             {
                 "who": "B",
-                "en": "That is how it is said everywhere by lunch.",
-                "ar": "هكذا يُقال في كل مكان قبل الغداء."
+                "en": "That is how it is said everywhere by lunch, and undoubtedly by dinner it will be a fact.",
+                "ar": "هكذا يُقال في كل مكان قبل الغداء، ومما لا شك فيه أنه سيكون حقيقة قبل العشاء."
             },
             {
                 "who": "A",
-                "en": "And what about the photograph?",
-                "ar": "والصورة؟"
+                "en": "And the photograph? The media desk sent us forty people standing at the front.",
+                "ar": "والصورة؟ مكتب الإعلام أرسل لنا أربعين شخصًا واقفين في المقدّمة."
             },
             {
                 "who": "B",
                 "en": "Forty people, and the photographer was standing at the front.",
-                "ar": "أربعون شخصًا، وكان المصوّر يقف في المقدّمة."
+                "ar": "أربعون شخصًا، والمصوّر كان واقفًا في المقدّمة."
             },
             {
                 "who": "A",
@@ -55,23 +55,23 @@ export const B2U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The clip is eleven seconds of a two-hour morning.",
-                "ar": "المقطع إحدى عشرة ثانية من صباح من ساعتين."
+                "en": "The clip is eleven seconds of a two-hour morning, and it was on every broadcast by nine.",
+                "ar": "المقطع إحدى عشرة ثانية من صباح من ساعتين، وكان في كل بثّ قبل التاسعة."
             },
             {
                 "who": "A",
                 "en": "Who counted four hundred?",
-                "ar": "من عدّ أربع مئة؟"
+                "ar": "من عدّ أربعمئة؟"
             },
             {
                 "who": "B",
-                "en": "The reporter, on the ground, with a clicker.",
-                "ar": "المراسل، على الأرض، بعدّاد."
+                "en": "The reporter, on the ground, with a clicker, and he is a witness I would trust.",
+                "ar": "المراسل، في الميدان، بعدّاد، وهو شاهد أثق به."
             },
             {
                 "who": "A",
                 "en": "Then we say four hundred and we say who counted.",
-                "ar": "إذن نقول أربع مئة ونقول من عدّ."
+                "ar": "إذن نقول أربعمئة ونقول من عدّ."
             },
             {
                 "who": "B",
@@ -81,32 +81,32 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The headline says four hundred. It is a smaller number and a bigger story.",
-                "ar": "العنوان يقول أربع مئة. رقم أصغر وقصة أكبر."
+                "ar": "العنوان يقول أربعمئة. الرقم أصغر والخبر أكبر."
             },
             {
                 "who": "B",
-                "en": "The editor will want the thousands.",
-                "ar": "المحرّر سيريد الآلاف."
+                "en": "The editor will want the thousands, and the broadcaster wants them by seven.",
+                "ar": "المحرّر سيريد الآلاف، والمذيع يريدها قبل السابعة."
             },
             {
                 "who": "A",
                 "en": "The editor can have the thousands when somebody counts them.",
-                "ar": "يمكن للمحرّر أن يأخذ الآلاف حين يعدّها أحد."
+                "ar": "للمحرّر أن يحصل على الآلاف عندما يعدّها أحد."
             },
             {
                 "who": "B",
-                "en": "Officially the ministry says thousands.",
-                "ar": "رسميًا تقول الوزارة آلافًا."
+                "en": "The ministry's figure is official, and the number at the gate is unofficial, and the two are four days apart.",
+                "ar": "رقم الوزارة رسمي، والرقم عند البوابة غير رسمي، وبينهما أربعة أيام."
             },
             {
                 "who": "A",
                 "en": "Then quote the ministry, not the crowd.",
-                "ar": "إذن اقتبس الوزارة، لا الحشد."
+                "ar": "إذن اقتبس من الوزارة لا من الحشد."
             },
             {
                 "who": "B",
                 "en": "One line for the ministry, one for the clicker.",
-                "ar": "سطر للوزارة، وسطر للعدّاد."
+                "ar": "سطر للوزارة وسطر للعدّاد."
             }
         ]
     },
@@ -129,13 +129,13 @@ export const B2U20_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "How much later?",
-                "ar": "بكم متأخّر؟"
+                "en": "How much later, and how did it come out that it was another city?",
+                "ar": "بعد كم من الوقت، وكيف ظهر أنه مدينة أخرى؟"
             },
             {
                 "who": "A",
                 "en": "The shadow is wrong by two hours, which means another city.",
-                "ar": "الظلّ خاطئ بساعتين، وهذا يعني مدينة أخرى."
+                "ar": "الظلّ مخطئ بساعتين، وهذا يعني مدينة أخرى."
             },
             {
                 "who": "C",
@@ -145,17 +145,17 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It rained here that day. In the clip the ground is dry.",
-                "ar": "أمطرت هنا ذلك اليوم. وفي المقطع الأرض جافّة."
+                "ar": "أمطرت هنا ذلك اليوم. وفي المقطع الأرض جافة."
             },
             {
                 "who": "C",
-                "en": "So it turned out to be from somewhere else.",
-                "ar": "إذن تبيّن أنه من مكان آخر."
+                "en": "So it turned out to be from somewhere else, and the interviewee is not even in it.",
+                "ar": "إذن تبيّن أنه من مكان آخر، والشخص المُقابَل ليس فيه أصلًا."
             },
             {
                 "who": "A",
-                "en": "It turned out to be from last year, in another city, on a dry day.",
-                "ar": "تبيّن أنه من العام الماضي، في مدينة أخرى، في يوم جافّ."
+                "en": "It turned out to be from last year, in another city, on a dry day, and the interviewee told us so himself.",
+                "ar": "تبيّن أنه من العام الماضي، في مدينة أخرى، في يوم جاف، والشخص المُقابَل أخبرنا بذلك بنفسه."
             },
             {
                 "who": "C",
@@ -169,13 +169,13 @@ export const B2U20_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Fake?",
-                "ar": "مزيّف؟"
+                "en": "Fake? The numbers on it are unbelievable.",
+                "ar": "مزيف؟ الأرقام عليه لا تُصدّق."
             },
             {
                 "who": "A",
                 "en": "The account is fake. The video is real. That is the difficult kind.",
-                "ar": "الحساب مزيّف. الفيديو حقيقي. وهذا هو النوع الصعب."
+                "ar": "الحساب مزيف. والفيديو حقيقي. وهذا هو النوع الصعب."
             },
             {
                 "who": "C",
@@ -184,38 +184,38 @@ export const B2U20_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "We publish the timestamp, the weather and the shadow, and we publish that it is not from here.",
-                "ar": "ننشر الختم الزمني والطقس والظلّ، وننشر أنه ليس من هنا."
+                "en": "We publish the timestamp, the weather and the shadow, and we ask for an immediate correction from the account that shared it.",
+                "ar": "ننشر التوقيت والطقس والظلّ، ونطلب تصحيحًا فوريًا من الحساب الذي شاركه."
             },
             {
                 "who": "C",
                 "en": "And the nine thousand shares?",
-                "ar": "وتسعة آلاف مشاركة؟"
+                "ar": "وتسعة آلاف المشاركة؟"
             },
             {
                 "who": "A",
                 "en": "They pop up again in six months with a new caption. They always do.",
-                "ar": "تظهر فجأة بعد ستة أشهر بتعليق جديد. تفعل ذلك دائمًا."
+                "ar": "تظهر من جديد بعد ستة أشهر بتعليق جديد. تفعل ذلك دائمًا."
             },
             {
                 "who": "C",
-                "en": "It is believed that the video shows this street.",
-                "ar": "يُعتقد أن الفيديو يُظهر هذا الشارع."
+                "en": "There is an allegation that the clip came from the ministry itself.",
+                "ar": "هناك ادّعاء بأن المقطع جاء من الوزارة نفسها."
             },
             {
                 "who": "A",
-                "en": "It is believed by nine thousand people who have not looked at the shadow.",
-                "ar": "يُعتقد من تسعة آلاف شخص لم ينظروا إلى الظلّ."
+                "en": "The allegation is doubtful, and doubtful is not the same as false.",
+                "ar": "الادّعاء مشكوك فيه، والمشكوك فيه ليس كاذبًا."
             },
             {
                 "who": "C",
                 "en": "Write the correction before the story, not after.",
-                "ar": "اكتب التصحيح قبل القصة، لا بعدها."
+                "ar": "اكتب التصحيح قبل الخبر لا بعده."
             },
             {
                 "who": "A",
                 "en": "The correction goes first, and the story underneath it.",
-                "ar": "التصحيح أولًا، والقصة تحته."
+                "ar": "التصحيح أولًا، والخبر تحته."
             },
             {
                 "who": "C",
@@ -234,7 +234,7 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The ministry has corrected the figure.",
-                "ar": "صحّحت الوزارة الرقم."
+                "ar": "الوزارة صحّحت الرقم."
             },
             {
                 "who": "A",
@@ -244,7 +244,7 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "From four hundred to sixty.",
-                "ar": "من أربع مئة إلى ستين."
+                "ar": "من أربعمئة إلى ستين."
             },
             {
                 "who": "A",
@@ -254,27 +254,27 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Sixty. The rest were counted twice at the gate.",
-                "ar": "ستين. الباقي عُدّ مرتين عند البوّابة."
+                "ar": "ستين. والباقي عُدّ مرتين عند البوابة."
             },
             {
                 "who": "A",
                 "en": "And we ran four hundred for four days.",
-                "ar": "ونشرنا أربع مئة أربعة أيام."
+                "ar": "ونشرنا أربعمئة أربعة أيام."
             },
             {
                 "who": "B",
-                "en": "We ran it with the word \"officially\" in front of it.",
-                "ar": "نشرناها وكلمة «رسميًا» أمامها."
+                "en": "We ran it with the word officially in front of it.",
+                "ar": "نشرناه وكلمة رسميًا أمامه."
             },
             {
                 "who": "A",
-                "en": "\"Officially\" is not a correction.",
-                "ar": "«رسميًا» ليست تصحيحًا."
+                "en": "Officially is not a correction, and the ministry will try to discredit the clicker now.",
+                "ar": "رسميًا ليس تصحيحًا، والوزارة ستحاول الآن التشكيك في العدّاد."
             },
             {
                 "who": "B",
                 "en": "It is what we had.",
-                "ar": "هو ما كان عندنا."
+                "ar": "هو ما كان لدينا."
             },
             {
                 "who": "A",
@@ -283,8 +283,8 @@ export const B2U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The correction is written. Three lines.",
-                "ar": "التصحيح مكتوب. ثلاثة أسطر."
+                "en": "The correction is written. Three lines. And there is an outbreak in the north that will take the front page anyway.",
+                "ar": "التصحيح مكتوب. ثلاثة أسطر. وهناك تفشٍّ في الشمال سيأخذ الصفحة الأولى على أي حال."
             },
             {
                 "who": "A",
@@ -293,53 +293,53 @@ export const B2U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Page nineteen, under the weather.",
-                "ar": "الصفحة التاسعة عشرة، تحت الطقس."
+                "en": "Page nineteen, under the weather, and the breakthrough in the north is on page one.",
+                "ar": "الصفحة التاسعة عشرة، تحت الطقس، والاكتشاف الكبير في الشمال في الصفحة الأولى."
             },
             {
                 "who": "A",
-                "en": "The story was on the front page for four days and the correction is under the weather.",
-                "ar": "كانت القصة على الصفحة الأولى أربعة أيام والتصحيح تحت الطقس."
+                "en": "The story was on the front page for four days and the correction is underneath the weather.",
+                "ar": "الخبر كان في الصفحة الأولى أربعة أيام والتصحيح تحت الطقس."
             },
             {
                 "who": "B",
-                "en": "That is the rule.",
-                "ar": "هذه هي القاعدة."
+                "en": "That is the rule, and the rule is there to suppress exactly this.",
+                "ar": "هذه هي القاعدة، والقاعدة موجودة لكبت هذا بالضبط."
             },
             {
                 "who": "A",
-                "en": "Then the rule is the problem.",
-                "ar": "إذن القاعدة هي المشكلة."
+                "en": "Then the rule is the problem, and somebody in the ministry is trying to manipulate the page number.",
+                "ar": "إذن القاعدة هي المشكلة، وأحدهم في الوزارة يحاول التلاعب برقم الصفحة."
             },
             {
                 "who": "B",
                 "en": "It is said that a correction on page nineteen is the same as no correction.",
-                "ar": "يُقال إن تصحيحًا في الصفحة التاسعة عشرة هو نفسه لا تصحيح."
+                "ar": "يُقال إن تصحيحًا في الصفحة التاسعة عشرة كأنه لا تصحيح."
             },
             {
                 "who": "A",
                 "en": "It is said by everyone except the people who write the rule.",
-                "ar": "يُقال من الجميع إلا من يكتبون القاعدة."
+                "ar": "يقولها الجميع إلا من يكتبون القاعدة."
             },
             {
                 "who": "B",
-                "en": "What do you want?",
-                "ar": "وماذا تريدين؟"
+                "en": "The figure went from four hundred to sixty, and that is an exaggeration in the other direction.",
+                "ar": "الرقم انتقل من أربعمئة إلى ستين، وهذا مبالغة في الاتجاه الآخر."
             },
             {
                 "who": "A",
                 "en": "The correction on page one, and the sixty in the headline where the four hundred was.",
-                "ar": "التصحيح على الصفحة الأولى، والستون في العنوان حيث كانت الأربع مئة."
+                "ar": "التصحيح في الصفحة الأولى، والستون في العنوان حيث كانت الأربعمئة."
             },
             {
                 "who": "B",
-                "en": "The editor will say the front page is sold.",
-                "ar": "سيقول المحرّر إن الصفحة الأولى مبيعة."
+                "en": "The editor will say the front page is sold, and he will exaggerate the cost of it.",
+                "ar": "المحرّر سيقول إن الصفحة الأولى مبيعة، وسيبالغ في ثمنها."
             },
             {
                 "who": "A",
-                "en": "The front page is sold and the trust is not, and we have spent more of the second.",
-                "ar": "الصفحة الأولى مبيعة والثقة ليست كذلك، وقد أنفقنا من الثانية أكثر."
+                "en": "The front page is sold and the trust is not, and we have spent more of it than we can count.",
+                "ar": "الصفحة الأولى مبيعة والثقة ليست كذلك، وقد أنفقنا منها أكثر مما نستطيع عدّه."
             }
         ]
     }

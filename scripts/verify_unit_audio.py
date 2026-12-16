@@ -254,7 +254,11 @@ def _times(text):
     text = re.sub(r'(\d+)\.(\d+)\b', lambda m: _words(int(m.group(1))) + ' point ' + ' '.join(_words(int(d)) for d in m.group(2)), text)
     text = re.sub(r'\b(at |to |by |until |till |around |about |before |after |from )(\d{1,2})(\d{2})\b',
                   lambda m: m.group(1) + _words(int(m.group(2))) + ' ' + _words(int(m.group(3)))
-                  if 0 <= int(m.group(2)) <= 23 and 0 <= int(m.group(3)) <= 59 else m.group(0), text)
+                  if 0 <= int(m.group(2)) <= 23 and 1 <= int(m.group(3)) <= 59 else m.group(0), text)
+    # Minutes of "00" are excluded on purpose. "from 400 to 60" is a figure in a
+    # report, not four o'clock, and reading it as a time turned "four hundred"
+    # into "four zero" and failed a line that was correct. A time on the hour is
+    # written "at 4" or "at 4.00", which the separated forms above already cover.
     # The other way a clock is written in speech: half past ten, quarter to seven.
     # A time of day is a rule, not a phrase to avoid in a sentence.
     words_to_hour = {w: i for i, w in enumerate(

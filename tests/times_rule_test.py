@@ -34,6 +34,12 @@ CASES = [
     ('ten thirty', 'ten thirty'),
     ('in 1999', 'in 1999'),
     ('at 2400', 'at 2400'),
+    # A figure after "from" is a number, not a clock: "from 400 to 60" is four
+    # hundred and sixty, and reading the 400 as four o'clock turned it into
+    # "four zero" and failed a correct line in B2U20. It stays a figure here
+    # and the number rule spells it "four hundred" afterwards.
+    ('from 400 to 60', 'from 400 to 60'),
+    ('at 400', 'at 400'),
 ]
 
 
