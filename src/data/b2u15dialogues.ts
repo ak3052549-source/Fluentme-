@@ -11,12 +11,12 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "This is the third model, and it is the one we are taking to the trial.",
-                "ar": "هذا الطراز الثالث، وهو الذي نأخذه إلى التجربة."
+                "ar": "هذا النموذج الثالث، وهو الذي نأخذه إلى التجربة."
             },
             {
                 "who": "B",
-                "en": "The assembly is lighter than the second, and the seal is worse.",
-                "ar": "التجميع أخف من الثاني، والحشوة أسوأ."
+                "en": "The assembly is lighter than the second, every component is cheaper, and the seal is worse.",
+                "ar": "التجميع أخف من الثاني، وكل مكوّن أرخص، والحاجز أسوأ."
             },
             {
                 "who": "A",
@@ -26,12 +26,12 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It comes off when the box is full. The weight pulls the lid.",
-                "ar": "تنفصل حين يمتلئ الصندوق. الوزن يشدّ الغطاء."
+                "ar": "ينفصل حين يمتلئ الصندوق. الوزن يشدّ الغطاء."
             },
             {
                 "who": "A",
-                "en": "Then the lid is a design problem, not a glue problem.",
-                "ar": "إذن الغطاء مشكلة تصميم، لا مشكلة صمغ."
+                "en": "Then the lid is a design problem, not a glue problem, and the device is not ready for the trial.",
+                "ar": "إذن الغطاء مشكلة تصميم لا مشكلة صمغ، والجهاز ليس جاهزًا للتجربة."
             },
             {
                 "who": "B",
@@ -41,27 +41,27 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "How many units failed the trial?",
-                "ar": "كم جهازًا فشل في التجربة؟"
+                "ar": "وكم وحدة فشلت في التجربة؟"
             },
             {
                 "who": "B",
                 "en": "Two faulty units and one with a bend in the frame.",
-                "ar": "جهازان معيبان وواحد فيه انحناء في الإطار."
+                "ar": "وحدتان معيبتان وواحدة فيها انحناء في الإطار."
             },
             {
                 "who": "A",
                 "en": "Is the bend from the drop or from the cast?",
-                "ar": "الانحناء من السقوط أم من الصبّ؟"
+                "ar": "هل الانحناء من السقوط أم من الصبّ؟"
             },
             {
                 "who": "B",
-                "en": "From the cast. It is thin at that corner.",
-                "ar": "من الصبّ. إنه رقيق عند تلك الزاوية."
+                "en": "From the cast. It is thin at that corner, and the damage started there.",
+                "ar": "من الصبّ. إنه رقيق في تلك الناصية، والضرر بدأ هناك."
             },
             {
                 "who": "A",
                 "en": "Then we modify the mould, and we do not touch anything else.",
-                "ar": "إذن نعدّل القالب، ولا نمسّ أي شيء آخر."
+                "ar": "إذن نعدّل القالب، ولا نلمس شيئًا آخر."
             },
             {
                 "who": "B",
@@ -70,33 +70,33 @@ export const B2U15_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then we have the corner reinforced by hand for Thursday.",
-                "ar": "إذن نجعل الزاوية تُقوّى يدويًا للخميس."
+                "en": "Then we have the corner reinforced by hand for Thursday, with a screw through the frame and not a rivet.",
+                "ar": "إذن نقوّي الناصية يدويًا للخميس، بمسمار عبر الإطار لا بمبرشم."
             },
             {
                 "who": "B",
                 "en": "Who does it?",
-                "ar": "من يفعلها؟"
+                "ar": "ومن يفعلها؟"
             },
             {
                 "who": "A",
                 "en": "The workshop on the corner, and I will watch them do it.",
-                "ar": "الورشة التي عند الناصية، وسأراقبهم وهم يفعلونها."
+                "ar": "الورشة عند الناصية، وسأراقبهم وهم يفعلون."
             },
             {
                 "who": "B",
-                "en": "And the seal?",
-                "ar": "والحشوة؟"
+                "en": "And what about the seal under the lid?",
+                "ar": "وماذا عن الحاجز تحت الغطاء؟"
             },
             {
                 "who": "A",
                 "en": "Build in a second seal on the next model. For this one, put in a rubber strip.",
-                "ar": "ادمج حشوة ثانية في الطراز القادم. ولهذا، ضع شريط مطاط."
+                "ar": "ابنِ حاجزًا ثانيًا في النموذج القادم. ولهذا، ضع شريط مطاط."
             },
             {
                 "who": "B",
                 "en": "A rubber strip is not in the manual.",
-                "ar": "شريط المطاط ليس في دليل الاستخدام."
+                "ar": "الشريط المطاطي ليس في الدليل."
             },
             {
                 "who": "A",
@@ -120,27 +120,27 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Show me the unit that failed on Tuesday.",
-                "ar": "أرِني الجهاز الذي فشل الثلاثاء."
+                "ar": "أرني الوحدة التي فشلت الثلاثاء."
             },
             {
                 "who": "A",
                 "en": "This one. The frame has a bend at the corner.",
-                "ar": "هذا. الإطار فيه انحناء عند الزاوية."
+                "ar": "هذه. الإطار فيه انحناء عند الناصية."
             },
             {
                 "who": "C",
                 "en": "And this is the reinforced corner?",
-                "ar": "وهذه هي الزاوية المقوّاة؟"
+                "ar": "وهذه هي الناصية المقوّاة؟"
             },
             {
                 "who": "A",
                 "en": "It is. We had it done by hand at the workshop.",
-                "ar": "نعم. جعلناها تُعمل يدويًا في الورشة."
+                "ar": "نعم. جعلناها تُصنع يدويًا في الورشة."
             },
             {
                 "who": "C",
                 "en": "Show me the seal with the box full.",
-                "ar": "أرِني الحشوة والصندوق ممتلئ."
+                "ar": "أرني الحاجز والصندوق ممتلئ."
             },
             {
                 "who": "A",
@@ -155,7 +155,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A rubber strip under the lid, and two extra bolts.",
-                "ar": "شريط مطاط تحت الغطاء، ومسمارا تثبيت إضافيان."
+                "ar": "شريط مطاط تحت الغطاء، ومسماران إضافيان."
             },
             {
                 "who": "C",
@@ -165,62 +165,62 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is not. It is a repair for Thursday, and the next model builds it in.",
-                "ar": "ليس كذلك. إنه إصلاح للخميس، والطراز القادم يدمجه في التصميم."
+                "ar": "ليس كذلك. إنه إصلاح للخميس، والنموذج القادم يبنيه فيه."
             },
             {
                 "who": "C",
                 "en": "Then write it in the manual before the next unit goes out.",
-                "ar": "إذن اكتبه في دليل الاستخدام قبل خروج الجهاز القادم."
+                "ar": "إذن اكتبه في الدليل قبل أن تخرج الوحدة القادمة."
             },
             {
                 "who": "A",
-                "en": "I will. Page three is being rewritten anyway.",
-                "ar": "سأفعل. الصفحة الثالثة تُعاد كتابتها على أي حال."
+                "en": "I will. Page three is being rewritten anyway, and the instruction for the strip goes on page two.",
+                "ar": "سأفعل. الصفحة الثالثة تُعاد كتابتها على أي حال، وتعليمات الشريط تذهب إلى الصفحة الثانية."
             },
             {
                 "who": "C",
-                "en": "Now the second fault. The motor turns at half speed.",
-                "ar": "والآن العيب الثاني. الموتور يدور بنصف السرعة."
+                "en": "Now the second fault. The motor turns at half speed, and the engine runs cold.",
+                "ar": "والآن العطل الثاني. المحرّك الكهربائي يدور بنصف السرعة، والمحرّك يعمل باردًا."
             },
             {
                 "who": "A",
                 "en": "That is the gear, not the motor. One gear is plastic.",
-                "ar": "هذا الترس، لا الموتور. ترس واحد بلاستيكي."
+                "ar": "هذا الترس لا المحرّك الكهربائي. ترس واحد بلاستيكي."
             },
             {
                 "who": "C",
                 "en": "And you changed it?",
-                "ar": "وغيّرته؟"
+                "ar": "وقد غيّرته؟"
             },
             {
                 "who": "A",
                 "en": "We had it cast in steel, and the speed is right now.",
-                "ar": "جعلناه يُصبّ من الصلب، والسرعة صحيحة الآن."
+                "ar": "جعلناه يُصبّ من الفولاذ، والسرعة صحيحة الآن."
             },
             {
                 "who": "C",
                 "en": "Steel costs more.",
-                "ar": "الصلب يكلّف أكثر."
+                "ar": "الفولاذ يكلّف أكثر."
             },
             {
                 "who": "A",
                 "en": "Steel costs twice and holds four times. That is in the trial notes.",
-                "ar": "الصلب يكلّف الضعف ويصمد أربعة أضعاف. هذا في ملاحظات التجربة."
+                "ar": "الفولاذ يكلّف ضعفًا ويصمد أربعة أضعاف. وهذا في ملاحظات التجربة."
             },
             {
                 "who": "C",
                 "en": "And the noise at the start?",
-                "ar": "والإزعاج في البداية؟"
+                "ar": "والضجيج في البداية؟"
             },
             {
                 "who": "A",
                 "en": "The filter. It was never changed, and the pump was working against dirt.",
-                "ar": "الفلتر. لم يُغيَّر أبدًا، والمضخّة كانت تعمل ضد الأوساخ."
+                "ar": "الفلتر. لم يُغيَّر قط، والمضخة كانت تعمل ضد الأوساخ."
             },
             {
                 "who": "C",
                 "en": "Then the condition is acceptable, with the manual corrected.",
-                "ar": "إذن الحالة مقبولة، مع تصحيح دليل الاستخدام."
+                "ar": "إذن الحالة مقبولة، مع تصحيح الدليل."
             }
         ]
     },
@@ -233,13 +233,13 @@ export const B2U15_DIALOGUES = [
         "lines": [
             {
                 "who": "B",
-                "en": "The repair works. The question is whether we can pull off the same thing on forty units.",
-                "ar": "الإصلاح يعمل. السؤال هل نستطيع أن ننجح في الشيء نفسه على أربعين جهازًا."
+                "en": "The repair works. The question is whether we can pull off the same thing thirty-four times.",
+                "ar": "الإصلاح يعمل. والسؤال هل نستطيع فعل الشيء نفسه أربعًا وثلاثين مرة."
             },
             {
                 "who": "A",
                 "en": "By hand, no. In the mould, yes.",
-                "ar": "باليد، لا. في القالب، نعم."
+                "ar": "يدويًا، لا. في القالب، نعم."
             },
             {
                 "who": "B",
@@ -249,12 +249,12 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The mould takes a week and costs what the first order pays.",
-                "ar": "القالب يأخذ أسبوعًا ويكلّف ما تدفعه أول طلبية."
+                "ar": "القالب يستغرق أسبوعًا ويكلّف ما يدفعه الطلب الأول."
             },
             {
                 "who": "B",
                 "en": "And the rubber strip?",
-                "ar": "وشريط المطاط؟"
+                "ar": "والشريط المطاطي؟"
             },
             {
                 "who": "A",
@@ -264,22 +264,22 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "How many units did we modify by hand?",
-                "ar": "كم جهازًا عدّلناه باليد؟"
+                "ar": "وكم وحدة عدّلناها يدويًا؟"
             },
             {
                 "who": "A",
                 "en": "Six. Four for the buyer and two we keep.",
-                "ar": "ستة. أربعة للمشتري واثنان نبقيهما."
+                "ar": "ستًا. أربع للمشتري واثنتان نحتفظ بهما."
             },
             {
                 "who": "B",
                 "en": "Then the other thirty-four come off the line next month.",
-                "ar": "إذن الأربعة والثلاثون الأخرى تخرج من الخط الشهر القادم."
+                "ar": "إذن الأربع والثلاثون الأخرى تخرج من الخط الشهر القادم."
             },
             {
                 "who": "A",
                 "en": "With the new mould and the second seal built in.",
-                "ar": "بالقالب الجديد والحشوة الثانية مدموجة."
+                "ar": "بالقالب الجديد والحاجز الثاني مبنيًا فيه."
             },
             {
                 "who": "B",
@@ -289,22 +289,22 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Steel in every unit, and the price goes up three pounds.",
-                "ar": "صلب في كل جهاز، ويرتفع السعر ثلاثة جنيهات."
+                "ar": "فولاذ في كل وحدة، والسعر يرتفع ثلاثة جنيهات."
             },
             {
                 "who": "B",
                 "en": "Three pounds on forty units is a hundred and twenty.",
-                "ar": "ثلاثة جنيهات على أربعين جهازًا مئة وعشرون."
+                "ar": "ثلاثة جنيهات على أربعين وحدة مئة وعشرون."
             },
             {
                 "who": "A",
                 "en": "And a unit that comes back costs us eighty. Two of them and we lose.",
-                "ar": "والجهاز المرتجع يكلّفنا ثمانين. مرتجعان ونخسر."
+                "ar": "والوحدة التي تعود تكلّفنا ثمانين. اثنتان منها ونخسر."
             },
             {
                 "who": "B",
                 "en": "Then steel, and I will put the cost in the quote.",
-                "ar": "إذن الصلب، وأنا سأكتبه في السعر."
+                "ar": "إذن فولاذ، وأضع التكلفة في العرض."
             },
             {
                 "who": "A",
@@ -314,32 +314,32 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Because a plastic gear strips in the heat, and we have the photographs.",
-                "ar": "لأن الترس البلاستيكي يتآكل في الحرّ، وعندنا الصور."
+                "ar": "لأن الترس البلاستيكي يتآكل في الحرارة، وعندنا الصور."
             },
             {
                 "who": "A",
-                "en": "And the cable? The short one?",
-                "ar": "والكابل؟ القصير؟"
+                "en": "And the wire? The short one?",
+                "ar": "والسلك؟ القصير؟"
             },
             {
                 "who": "B",
-                "en": "The cable is our bench, not the design. Leave it.",
-                "ar": "الكابل طاولتنا، لا التصميم. اتركه."
+                "en": "The cable is our bench, not the design. Leave it, and twist the ends before the test so it does not catch on the wire.",
+                "ar": "الكابل من طاولتنا لا من التصميم. اتركه، ولوِ الأطراف قبل الاختبار حتى لا يعلق بالسلك."
             },
             {
                 "who": "A",
-                "en": "Then the trial notes need one more page.",
-                "ar": "إذن ملاحظات التجربة تحتاج صفحة أخرى."
+                "en": "Then the trial notes need one more page, and I will hammer the corner flat before Thursday.",
+                "ar": "إذن ملاحظات التجربة تحتاج صفحة أخرى، وسأطرق الناصية حتى تستوي قبل الخميس."
             },
             {
                 "who": "B",
                 "en": "Write it tonight, and I will take the whole file to the buyer on Monday.",
-                "ar": "اكتبها الليلة، وأنا آخذ الملف كله إلى المشتري الاثنين."
+                "ar": "اكتبها الليلة، وآخذ الملف كله إلى المشتري الاثنين."
             },
             {
                 "who": "A",
-                "en": "Monday. And then we build the second model properly.",
-                "ar": "الاثنين. وبعدها نبني الطراز الثاني كما يجب."
+                "en": "Monday. And then we build the second model properly, with the upgrade in it.",
+                "ar": "الاثنين. ثم نبني النموذج الثاني كما ينبغي، وفيه الترقية."
             }
         ]
     }
