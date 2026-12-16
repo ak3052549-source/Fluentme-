@@ -45856,6 +45856,950 @@ var B2U36_AR = {
 	"B2U36-31": "ناجٍ",
 	"B2U36-32": "ضحية"
 };
+// src/data/b2u37.ts
+var B2U37 = [
+	{
+		"id": "B2U37-1",
+		"unit": "B2U37",
+		"en": "decorate",
+		"pos": "فعل",
+		"sense": "the walls and floors put back the way they were, which is half of what a quote covers",
+		"ex_en": "The quote covers decorating the back room and nothing else",
+		"ex_ar": "يغطي العرض دهان الغرفة الخلفية وتجديدها ولا شيء آخر.",
+		"section": "B2U37S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-2",
+		"unit": "B2U37",
+		"en": "exclusion",
+		"pos": "اسم",
+		"sense": "the thing the policy names in order not to cover it",
+		"ex_en": "The exclusion is on page nine and it is about the shed",
+		"ex_ar": "الاستبعاد في الصفحة التاسعة وهو عن السقيفة.",
+		"section": "B2U37S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-3",
+		"unit": "B2U37",
+		"en": "declaration",
+		"pos": "اسم",
+		"sense": "the list you give the insurer before anything happens",
+		"ex_en": "A declaration that leaves out the jewellery is a declaration you will regret",
+		"ex_ar": "الإقرار الذي يترك الحلي إقرار ستندم عليه.",
+		"section": "B2U37S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-4",
+		"unit": "B2U37",
+		"en": "comparison",
+		"pos": "اسم",
+		"sense": "two quotes side by side, which is the only honest way to read either",
+		"ex_en": "A comparison of two quotes takes an hour and saves a year",
+		"ex_ar": "مقارنة عرضين تستغرق ساعة وتوفّر سنة.",
+		"section": "B2U37S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-5",
+		"unit": "B2U37",
+		"en": "decline",
+		"pos": "فعل",
+		"sense": "to say no to a quote, politely and in writing",
+		"ex_en": "We decline the first quote and say why",
+		"ex_ar": "نرفض العرض الأول ونقول السبب.",
+		"section": "B2U37S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-6",
+		"unit": "B2U37",
+		"en": "maintenance",
+		"pos": "اسم",
+		"sense": "the work that keeps the roof a roof",
+		"ex_en": "Maintenance is cheaper than a claim and nobody photographs it",
+		"ex_ar": "الصيانة أرخص من مطالبة ولا يصوّرها أحد.",
+		"section": "B2U37S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-7",
+		"unit": "B2U37",
+		"en": "go over",
+		"pos": "فعل مركب",
+		"sense": "to read a document line by line with someone",
+		"ex_en": "Go over the exclusions with me before you sign",
+		"ex_ar": "راجع الاستبعادات معي قبل أن توقّع.",
+		"section": "B2U37S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-8",
+		"unit": "B2U37",
+		"en": "hail",
+		"pos": "اسم",
+		"sense": "the weather that dents a car and breaks a window",
+		"ex_en": "The hail took three windows and the insurance took a week",
+		"ex_ar": "أخذ البَرَد ثلاث نوافذ وأخذ التأمين أسبوعًا.",
+		"section": "B2U37S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-9",
+		"unit": "B2U37",
+		"en": "lightning",
+		"pos": "اسم",
+		"sense": "the flash that decides whether the aerial survives",
+		"ex_en": "Lightning hit the aerial and the television died with it",
+		"ex_ar": "أصاب البرق الهوائي ومات التلفاز معه.",
+		"section": "B2U37S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-10",
+		"unit": "B2U37",
+		"en": "thunder",
+		"pos": "اسم",
+		"sense": "what tells you the storm is close enough to matter",
+		"ex_en": "The thunder was close enough to stop the conversation",
+		"ex_ar": "كان الرعد قريبًا بما يكفي ليوقف الحديث.",
+		"section": "B2U37S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-11",
+		"unit": "B2U37",
+		"en": "burst",
+		"pos": "فعل",
+		"sense": "for a pipe to open under pressure",
+		"ex_en": "A pipe burst in the loft and the ceiling came down",
+		"ex_ar": "انفجر أنبوب في العلّية ونزل السقف.",
+		"section": "B2U37S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-12",
+		"unit": "B2U37",
+		"en": "frost",
+		"pos": "اسم",
+		"sense": "the cold that splits an outdoor tap",
+		"ex_en": "The frost split the outside tap and nobody noticed until March",
+		"ex_ar": "شقّ الصقيع الصنبور الخارجي ولم يلاحظ أحد حتى مارس.",
+		"section": "B2U37S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-13",
+		"unit": "B2U37",
+		"en": "fall in",
+		"pos": "فعل مركب",
+		"sense": "for a roof or a wall to go down into the building",
+		"ex_en": "Part of the roof fell in over the landing",
+		"ex_ar": "انهار جزء من السقف فوق بسطة السلّم.",
+		"section": "B2U37S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-14",
+		"unit": "B2U37",
+		"en": "plumber",
+		"pos": "اسم",
+		"sense": "the person you call when the water will not stop",
+		"ex_en": "The plumber came at midnight and charged for the hour",
+		"ex_ar": "جاء السبّاك في منتصف الليل وحسب الساعة.",
+		"section": "B2U37S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-15",
+		"unit": "B2U37",
+		"en": "electrician",
+		"pos": "اسم",
+		"sense": "the person you call when the lights are the problem",
+		"ex_en": "The electrician found water in the fuse box",
+		"ex_ar": "وجد الكهربائي ماءً في صندوق الفيوز.",
+		"section": "B2U37S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-16",
+		"unit": "B2U37",
+		"en": "builder",
+		"pos": "اسم",
+		"sense": "the person who rebuilds the wall the storm took",
+		"ex_en": "The builder says the wall is a week and the roof is a month",
+		"ex_ar": "يقول البنّاء إن الجدار أسبوع والسقف شهر.",
+		"section": "B2U37S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-17",
+		"unit": "B2U37",
+		"en": "assemble",
+		"pos": "فعل",
+		"sense": "to put the parts together from the instructions",
+		"ex_en": "Assemble the frame on the floor and then lift it",
+		"ex_ar": "جمّع الإطار على الأرض ثم ارفعه.",
+		"section": "B2U37S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-18",
+		"unit": "B2U37",
+		"en": "remove",
+		"pos": "فعل",
+		"sense": "to take the damaged piece out before anything new goes in",
+		"ex_en": "Remove the broken tile before the new one goes on",
+		"ex_ar": "أزل القرميدة المكسورة قبل أن تُركّب الجديدة.",
+		"section": "B2U37S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-19",
+		"unit": "B2U37",
+		"en": "tile",
+		"pos": "اسم",
+		"sense": "one piece of the roof, and the unit the quote is written in",
+		"ex_en": "The quote is for forty tiles and the roof has sixty",
+		"ex_ar": "العرض لأربعين قرميدة والسقف فيه ستون.",
+		"section": "B2U37S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-20",
+		"unit": "B2U37",
+		"en": "nail",
+		"pos": "اسم",
+		"sense": "the small metal thing that holds the tile and lets go in a gale",
+		"ex_en": "One nail let go and the whole row followed it",
+		"ex_ar": "انفلت مسمار واحد وتبعته الصف كله.",
+		"section": "B2U37S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-21",
+		"unit": "B2U37",
+		"en": "chimney",
+		"pos": "اسم",
+		"sense": "the part of the house the wind finds first",
+		"ex_en": "The chimney came down on the shed and not on the house",
+		"ex_ar": "سقطت المدخنة على السقيفة لا على البيت.",
+		"section": "B2U37S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-22",
+		"unit": "B2U37",
+		"en": "shed",
+		"pos": "اسم",
+		"sense": "the small building in the garden that is never insured",
+		"ex_en": "The shed is not in the policy and the mower was in the shed",
+		"ex_ar": "السقيفة ليست في الوثيقة والجزّازة كانت في السقيفة.",
+		"section": "B2U37S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-23",
+		"unit": "B2U37",
+		"en": "hedge",
+		"pos": "اسم",
+		"sense": "the boundary that stops being a boundary in a storm",
+		"ex_en": "The hedge belongs to the neighbour and the branch is ours",
+		"ex_ar": "السياج النباتي ملك الجار والغصن لنا.",
+		"section": "B2U37S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-24",
+		"unit": "B2U37",
+		"en": "landing",
+		"pos": "اسم",
+		"sense": "the floor at the top of the stairs where the water arrives",
+		"ex_en": "The water reached the landing before anybody woke",
+		"ex_ar": "وصل الماء إلى بسطة السلّم قبل أن يستيقظ أحد.",
+		"section": "B2U37S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-25",
+		"unit": "B2U37",
+		"en": "damp",
+		"pos": "اسم",
+		"sense": "the wet that stays after the water has gone",
+		"ex_en": "The damp is what the assessor will not pay for",
+		"ex_ar": "الرطوبة هي ما لن يدفع المقيم مقابله.",
+		"section": "B2U37S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-26",
+		"unit": "B2U37",
+		"en": "concrete",
+		"pos": "اسم",
+		"sense": "what the floor is made of, and what the crack is in",
+		"ex_en": "The crack in the concrete is older than the policy",
+		"ex_ar": "الشق في الخرسانة أقدم من الوثيقة.",
+		"section": "B2U37S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-27",
+		"unit": "B2U37",
+		"en": "foundation",
+		"pos": "اسم",
+		"sense": "the part under the house that decides whether a crack is serious",
+		"ex_en": "A crack above the window is the foundation saying something",
+		"ex_ar": "الشق فوق النافذة هو الأساس يقول شيئًا.",
+		"section": "B2U37S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-28",
+		"unit": "B2U37",
+		"en": "theft",
+		"pos": "اسم",
+		"sense": "the word the policy uses where you would say stolen",
+		"ex_en": "Theft is covered and the bicycle is not",
+		"ex_ar": "السرقة مغطاة والدراجة ليست كذلك.",
+		"section": "B2U37S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-29",
+		"unit": "B2U37",
+		"en": "intruder",
+		"pos": "اسم",
+		"sense": "the person the alarm is for",
+		"ex_en": "The intruder came through the window the storm had broken",
+		"ex_ar": "جاء المتسلل من النافذة التي كسرتها العاصفة.",
+		"section": "B2U37S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-30",
+		"unit": "B2U37",
+		"en": "deed",
+		"pos": "اسم",
+		"sense": "the document that says the house is yours",
+		"ex_en": "The deed is in the bank and the bank wants a copy of the claim",
+		"ex_ar": "سند الملكية في البنك والبنك يريد نسخة من المطالبة.",
+		"section": "B2U37S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-31",
+		"unit": "B2U37",
+		"en": "caution",
+		"pos": "اسم",
+		"sense": "what the assessor advises instead of a refusal",
+		"ex_en": "The assessor wrote a caution about the roof and paid for the window",
+		"ex_ar": "كتب المقيم تحذيرًا عن السقف ودفع ثمن النافذة.",
+		"section": "B2U37S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-32",
+		"unit": "B2U37",
+		"en": "sue",
+		"pos": "فعل",
+		"sense": "to take it to court when the insurer will not move",
+		"ex_en": "Nobody sues an insurer over four hundred pounds",
+		"ex_ar": "لا أحد يقاضي شركة تأمين من أجل أربع مئة جنيه.",
+		"section": "B2U37S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U37-33",
+		"unit": "B2U37",
+		"en": "lock in",
+		"pos": "فعل مركب",
+		"sense": "to fix a price so that it cannot move",
+		"ex_en": "Lock in the price before the survey and not after it",
+		"ex_ar": "ثبّت السعر قبل الفحص لا بعده.",
+		"section": "B2U37S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U37_PATTERNS = [{
+	"id": "B2U37-P1",
+	"unit": "B2U37",
+	"frame": "break in",
+	"title_ar": "يقتحم",
+	"en": "Somebody broke in through the window the storm had broken.",
+	"ar": "اقتحم أحدهم المكان من النافذة التي كسرتها العاصفة.",
+	"when_ar": "break in لا تأخذ مفعولًا: تعني أن يدخل أحدهم بالقوة. وإذا ذكرنا المكان نستخدم break into + المكان، والضمير break into it. والخطأ الشائع break in the house.",
+	"examples": [
+		{
+			"en": "Somebody broke in through the window the storm had broken.",
+			"ok": true
+		},
+		{
+			"en": "They broke in while the flat was empty.",
+			"ok": true
+		},
+		{
+			"en": "They broke into the flat through the back door.",
+			"ok": true
+		},
+		{
+			"en": "They broke in the house last night.",
+			"ok": false,
+			"why_ar": "نقول break into + المكان، وbreak in وحدها بلا مفعول"
+		},
+		{
+			"en": "Break in it through the window.",
+			"ok": false,
+			"why_ar": "الضمير بعد break into: break into it"
+		}
+	]
+}];
+var B2U37_UNIT = {
+	"id": "B2U37",
+	"level": "B2",
+	"title_ar": "مراجعة تأمين المنزل",
+	"title_en": "Compare home-insurance terms",
+	"goal_ar": "تقارن شروط تأمين المنزل: تقرأ العرض، وتسمّي ما تستبعده الوثيقة، وتمرّ بالعاصفة، وتقدّم مطالبة بمستنداتها.",
+	"vocab_ids": [
+		"B2U37-1",
+		"B2U37-2",
+		"B2U37-3",
+		"B2U37-4",
+		"B2U37-5",
+		"B2U37-6",
+		"B2U37-7",
+		"B2U37-8",
+		"B2U37-9",
+		"B2U37-10",
+		"B2U37-11",
+		"B2U37-12",
+		"B2U37-13",
+		"B2U37-14",
+		"B2U37-15",
+		"B2U37-16",
+		"B2U37-17",
+		"B2U37-18",
+		"B2U37-19",
+		"B2U37-20",
+		"B2U37-21",
+		"B2U37-22",
+		"B2U37-23",
+		"B2U37-24",
+		"B2U37-25",
+		"B2U37-26",
+		"B2U37-27",
+		"B2U37-28",
+		"B2U37-29",
+		"B2U37-30",
+		"B2U37-31",
+		"B2U37-32",
+		"B2U37-33"
+	],
+	"sections": [
+		{
+			"id": "B2U37S1",
+			"title_ar": "العرض",
+			"vocab_ids": [
+				"B2U37-1",
+				"B2U37-2",
+				"B2U37-3",
+				"B2U37-4",
+				"B2U37-5",
+				"B2U37-6",
+				"B2U37-7"
+			]
+		},
+		{
+			"id": "B2U37S2",
+			"title_ar": "العاصفة",
+			"vocab_ids": [
+				"B2U37-8",
+				"B2U37-9",
+				"B2U37-10",
+				"B2U37-11",
+				"B2U37-12",
+				"B2U37-13"
+			]
+		},
+		{
+			"id": "B2U37S3",
+			"title_ar": "الإصلاح",
+			"vocab_ids": [
+				"B2U37-14",
+				"B2U37-15",
+				"B2U37-16",
+				"B2U37-17",
+				"B2U37-18",
+				"B2U37-19",
+				"B2U37-20"
+			]
+		},
+		{
+			"id": "B2U37S4",
+			"title_ar": "البيت",
+			"vocab_ids": [
+				"B2U37-21",
+				"B2U37-22",
+				"B2U37-23",
+				"B2U37-24",
+				"B2U37-25",
+				"B2U37-26",
+				"B2U37-27"
+			]
+		},
+		{
+			"id": "B2U37S5",
+			"title_ar": "المطالبة",
+			"vocab_ids": [
+				"B2U37-28",
+				"B2U37-29",
+				"B2U37-30",
+				"B2U37-31",
+				"B2U37-32",
+				"B2U37-33"
+			]
+		}
+	]
+};
+// src/data/b2u37grammar.ts
+var B2U37_GRAMMAR = [{
+	"id": "B2G37",
+	"unit": "B2U37",
+	"level": "B2",
+	"order": 134,
+	"guide_before_practice": true,
+	"title_ar": "told + المفعول + not to",
+	"title_en": "told + object + not to",
+	"rule_ar": "لنقل أمر منفي نستخدم told + الشخص + not to + الفعل: told me not to sign. وtold تأخذ المفعول مباشرة بلا to. ولا نستخدم said + مفعول شخصي: said me خطأ. ونستخدم asked me not to إذا كان الأمر طلبًا لا أمرًا.",
+	"forms": [
+		{
+			"label": "نقل النهي",
+			"example": "The broker told me not to sign before the survey."
+		},
+		{
+			"label": "المفعول بعد told",
+			"example": "She told the builder not to touch the chimney."
+		},
+		{
+			"label": "النهي عن إرسال شيء",
+			"example": "He told us not to send the claim without the photographs."
+		}
+	],
+	"examples": [
+		"The broker told me not to sign before the survey.",
+		"She told the builder not to touch the chimney.",
+		"He told us not to send the claim without the photographs."
+	],
+	"example": "The broker told me not to sign before the survey. / She told the builder not to touch the chimney. / He told us not to send the claim without the photographs.",
+	"common_mistake_ar": "الخطأ|\nShe told to the builder not to touch it.\nالصواب|\nShe told the builder not to touch it.\n",
+	"words_used": [],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence reports the instruction about the photographs?",
+		"options": [
+			"He told us not to send the claim without the photographs.",
+			"He told to us not to send the claim without the photographs.",
+			"He said us not to send the claim without the photographs.",
+			"He told us to not sending the claim without the photographs."
+		],
+		"answer": 0,
+		"why": "told takes the person directly, then not to + verb."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence reports what the assessor said about the roof?",
+		"options": [
+			"The assessor told to the owner not to repair the roof.",
+			"The assessor said the owner not to repair the roof.",
+			"The assessor told the owner not to repair the roof.",
+			"The assessor told the owner to not repairing the roof."
+		],
+		"answer": 2,
+		"why": "told + person + not to + verb."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u37dialogues.ts
+var B2U37_DIALOGUES = [
+	{
+		"id": "D204",
+		"title_ar": "العرض",
+		"title_en": "The quote",
+		"scene_ar": "الاثنين، مكتب وسيط، وصاحب بيت معه أربعة عروض في ملف بلاستيكي.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Before you compare anything, read what each quote will decorate.",
+				"ar": "قبل أن تقارن أي شيء، اقرأ ما سيجدّده كل عرض."
+			},
+			{
+				"who": "B",
+				"en": "The first will decorate two rooms and the second will decorate the hall as well.",
+				"ar": "الأول سيجدّد غرفتين والثاني سيجدّد المدخل أيضًا."
+			},
+			{
+				"who": "A",
+				"en": "Then the second is not cheaper, it is only larger.",
+				"ar": "إذن الثاني ليس أرخص، هو فقط أكبر."
+			},
+			{
+				"who": "B",
+				"en": "Show me the comparison you made.",
+				"ar": "أرني المقارنة التي أعددتها."
+			},
+			{
+				"who": "A",
+				"en": "A comparison of four quotes, and two of them decline to cover the shed.",
+				"ar": "مقارنة بين أربعة عروض، واثنان منها يرفضان تغطية السقيفة."
+			},
+			{
+				"who": "B",
+				"en": "The shed has the mower in it.",
+				"ar": "السقيفة فيها الجزّازة."
+			},
+			{
+				"who": "A",
+				"en": "The exclusion is on page nine, and page nine is where the money is.",
+				"ar": "الاستبعاد في الصفحة التاسعة، والصفحة التاسعة هي حيث المال."
+			},
+			{
+				"who": "B",
+				"en": "So we go over page nine together before I sign anything.",
+				"ar": "إذن نراجع الصفحة التاسعة معًا قبل أن أوقّع أي شيء."
+			},
+			{
+				"who": "A",
+				"en": "We go over it, and then you write the declaration yourself.",
+				"ar": "نراجعها، ثم تكتب الإقرار بنفسك."
+			},
+			{
+				"who": "B",
+				"en": "A declaration with the jewellery in it will cost more.",
+				"ar": "الإقرار الذي فيه الحلي سيكلّف أكثر."
+			},
+			{
+				"who": "A",
+				"en": "A declaration without it will cost everything in April.",
+				"ar": "الإقرار الذي بلا الحلي سيكلّف كل شيء في أبريل."
+			},
+			{
+				"who": "B",
+				"en": "Then I declare the jewellery and decline the cheap policy.",
+				"ar": "إذن أُقِرّ بالحلي وأرفض الوثيقة الرخيصة."
+			},
+			{
+				"who": "A",
+				"en": "And maintenance?",
+				"ar": "والصيانة؟"
+			},
+			{
+				"who": "B",
+				"en": "The maintenance on this house is a list, not a habit.",
+				"ar": "الصيانة في هذا البيت قائمة لا عادة."
+			},
+			{
+				"who": "A",
+				"en": "Then here is the caution the assessor wrote last year.",
+				"ar": "إذن هذا هو التحذير الذي كتبه المقيم العام الماضي."
+			},
+			{
+				"who": "B",
+				"en": "He wrote a caution and the company wrote nothing.",
+				"ar": "كتب تحذيرًا ولم تكتب الشركة شيئًا."
+			},
+			{
+				"who": "A",
+				"en": "Lock in the price before the survey, and bring the deed.",
+				"ar": "ثبّت السعر قبل الفحص، وأحضر سند الملكية."
+			},
+			{
+				"who": "B",
+				"en": "The deed is at the bank.",
+				"ar": "سند الملكية في البنك."
+			},
+			{
+				"who": "A",
+				"en": "Then the bank is your first visit and this office is your second.",
+				"ar": "إذن البنك زيارتك الأولى وهذا المكتب زيارتك الثانية."
+			},
+			{
+				"who": "B",
+				"en": "And the survey is the third, and the third is where it stops being a comparison.",
+				"ar": "والفحص هو الثالث، والثالث هو حيث تتوقف المقارنة."
+			}
+		]
+	},
+	{
+		"id": "D205",
+		"title_ar": "العاصفة",
+		"title_en": "The storm",
+		"scene_ar": "الخميس، حديقة خلفية، وجاران يصوّران السياج النباتي نفسه.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The hail took the greenhouse and both windows on the landing.",
+				"ar": "أخذ البَرَد البيوت المحمية والنافذتين في بسطة السلّم."
+			},
+			{
+				"who": "B",
+				"en": "The lightning took the aerial and the television with it.",
+				"ar": "أخذ البرق الهوائي والتلفاز معه."
+			},
+			{
+				"who": "A",
+				"en": "The thunder was close enough that the dog went under the bed.",
+				"ar": "كان الرعد قريبًا حتى دخل الكلب تحت السرير."
+			},
+			{
+				"who": "B",
+				"en": "And then a pipe burst in the loft.",
+				"ar": "ثم انفجر أنبوب في العلّية."
+			},
+			{
+				"who": "A",
+				"en": "A pipe burst and the ceiling came down on the landing.",
+				"ar": "انفجر أنبوب ونزل السقف على بسطة السلّم."
+			},
+			{
+				"who": "B",
+				"en": "Part of the roof fell in over the back room.",
+				"ar": "انهار جزء من السقف فوق الغرفة الخلفية."
+			},
+			{
+				"who": "A",
+				"en": "The frost had already split the outside tap, so the water had two ways in.",
+				"ar": "كان الصقيع قد شقّ الصنبور الخارجي، فكان للماء طريقان."
+			},
+			{
+				"who": "B",
+				"en": "The chimney is standing and the shed is not.",
+				"ar": "المدخنة قائمة والسقيفة ليست كذلك."
+			},
+			{
+				"who": "A",
+				"en": "The shed is not in anybody's policy.",
+				"ar": "السقيفة ليست في وثيقة أحد."
+			},
+			{
+				"who": "B",
+				"en": "The hedge came down across the path, and half of it is mine.",
+				"ar": "سقط السياج النباتي على الممر، ونصفه لي."
+			},
+			{
+				"who": "A",
+				"en": "The damp is the part nobody photographs.",
+				"ar": "الرطوبة هي الجزء الذي لا يصوّره أحد."
+			},
+			{
+				"who": "B",
+				"en": "There is a crack in the concrete by the door.",
+				"ar": "هناك شق في الخرسانة عند الباب."
+			},
+			{
+				"who": "A",
+				"en": "A crack in the concrete is the foundation saying something.",
+				"ar": "الشق في الخرسانة هو الأساس يقول شيئًا."
+			},
+			{
+				"who": "B",
+				"en": "The foundation is the part you cannot see and cannot argue with.",
+				"ar": "الأساس هو الجزء الذي لا تراه ولا تجادله."
+			},
+			{
+				"who": "A",
+				"en": "So we photograph the landing, the loft and the shed.",
+				"ar": "إذن نصوّر بسطة السلّم والعلّية والسقيفة."
+			},
+			{
+				"who": "B",
+				"en": "And we photograph the hedge before the neighbour moves it.",
+				"ar": "ونصوّر السياج النباتي قبل أن ينقله الجار."
+			},
+			{
+				"who": "A",
+				"en": "The neighbour will say the branch was ours.",
+				"ar": "سيقول الجار إن الغصن لنا."
+			},
+			{
+				"who": "B",
+				"en": "The branch was ours and it fell on his side.",
+				"ar": "الغصن كان لنا وسقط في جهته."
+			},
+			{
+				"who": "A",
+				"en": "Then the assessor decides and the two of us stop deciding.",
+				"ar": "إذن يقرّر المقيم ونتوقف نحن الاثنان عن القرار."
+			},
+			{
+				"who": "B",
+				"en": "The assessor comes on Thursday, and the damp will still be there.",
+				"ar": "يأتي المقيم الخميس، وستكون الرطوبة ما زالت هناك."
+			},
+			{
+				"who": "A",
+				"en": "Then the damp is the first thing he sees.",
+				"ar": "إذن الرطوبة أول ما يراه."
+			}
+		]
+	},
+	{
+		"id": "D206",
+		"title_ar": "المطالبة",
+		"title_en": "The claim",
+		"scene_ar": "الجمعة، طاولة مطبخ، وملف عليه أن يجيب عن ليلة واحدة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Start with the water, because water decides the rest.",
+				"ar": "ابدأ بالماء، لأن الماء يقرّر الباقي."
+			},
+			{
+				"who": "B",
+				"en": "The plumber found the burst pipe and the electrician found the water in the fuse box.",
+				"ar": "وجد السبّاك الأنبوب المنفجر ووجد الكهربائي الماء في صندوق الفيوز."
+			},
+			{
+				"who": "A",
+				"en": "Did the electrician sign anything?",
+				"ar": "هل وقّع الكهربائي على شيء؟"
+			},
+			{
+				"who": "B",
+				"en": "He wrote a line and left, and the line is worth more than the visit.",
+				"ar": "كتب سطرًا ورحل، والسطر أغلى من الزيارة."
+			},
+			{
+				"who": "A",
+				"en": "Then the builder comes next and he does not touch the chimney.",
+				"ar": "ثم يأتي البنّاء بعده ولا يمسّ المدخنة."
+			},
+			{
+				"who": "B",
+				"en": "The builder told me not to touch the chimney until the assessor has seen it.",
+				"ar": "قال لي البنّاء ألا أمسّ المدخنة حتى يراها المقيم."
+			},
+			{
+				"who": "A",
+				"en": "Good. The chimney is the only part of this that is still standing.",
+				"ar": "جيد. المدخنة هي الجزء الوحيد الذي ما زال قائمًا."
+			},
+			{
+				"who": "B",
+				"en": "He will assemble the frame for the roof on the ground.",
+				"ar": "سيجمّع إطار السقف على الأرض."
+			},
+			{
+				"who": "A",
+				"en": "And the tiles?",
+				"ar": "والقرميد؟"
+			},
+			{
+				"who": "B",
+				"en": "Forty tiles, and he removes the broken ones first.",
+				"ar": "أربعون قرميدة، وهو يزيل المكسورة أولًا."
+			},
+			{
+				"who": "A",
+				"en": "One nail let go and the row followed it, so check the nails.",
+				"ar": "انفلت مسمار واحد وتبعه الصف، فافحص المسامير."
+			},
+			{
+				"who": "B",
+				"en": "That is what he said, word for word.",
+				"ar": "هذا ما قاله، كلمة بكلمة."
+			},
+			{
+				"who": "A",
+				"en": "Now the theft.",
+				"ar": "الآن السرقة."
+			},
+			{
+				"who": "B",
+				"en": "The intruder came through the window the storm had broken.",
+				"ar": "جاء المتسلل من النافذة التي كسرتها العاصفة."
+			},
+			{
+				"who": "A",
+				"en": "So the window is storm damage and the rest is theft.",
+				"ar": "إذن النافذة ضرر عاصفة والباقي سرقة."
+			},
+			{
+				"who": "B",
+				"en": "Two claims on one night, and one excess for each.",
+				"ar": "مطالبتان في ليلة واحدة، وتحمل واحد لكل منهما."
+			},
+			{
+				"who": "A",
+				"en": "That is the clause nobody reads.",
+				"ar": "هذا هو البند الذي لا يقرأه أحد."
+			},
+			{
+				"who": "B",
+				"en": "Can I sue them over a clause?",
+				"ar": "أيمكنني مقاضاتهم بسبب بند؟"
+			},
+			{
+				"who": "A",
+				"en": "You can sue anybody, and it costs more than the excess.",
+				"ar": "يمكنك مقاضاة أي أحد، وهو يكلّف أكثر من التحمل."
+			},
+			{
+				"who": "B",
+				"en": "Then I write the claim and lock in the price of the roof now.",
+				"ar": "إذن أكتب المطالبة وأثبّت سعر السقف الآن."
+			},
+			{
+				"who": "A",
+				"en": "Lock in the price in writing, and send the photographs with the claim.",
+				"ar": "ثبّت السعر كتابةً، وأرسل الصور مع المطالبة."
+			},
+			{
+				"who": "B",
+				"en": "The photographs are dated and the deed is in the folder.",
+				"ar": "الصور مؤرّخة وسند الملكية في الملف."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u37.ts
+var B2U37_AR = {
+	"B2U37-1": "يدهن ويجدّد",
+	"B2U37-2": "استبعاد",
+	"B2U37-3": "إقرار",
+	"B2U37-4": "مقارنة",
+	"B2U37-5": "يرفض",
+	"B2U37-6": "صيانة",
+	"B2U37-7": "يراجع",
+	"B2U37-8": "بَرَد",
+	"B2U37-9": "برق",
+	"B2U37-10": "رعد",
+	"B2U37-11": "ينفجر",
+	"B2U37-12": "صقيع",
+	"B2U37-13": "ينهار",
+	"B2U37-14": "سبّاك",
+	"B2U37-15": "كهربائي",
+	"B2U37-16": "بنّاء",
+	"B2U37-17": "يجمّع",
+	"B2U37-18": "يزيل",
+	"B2U37-19": "قرميدة",
+	"B2U37-20": "مسمار",
+	"B2U37-21": "مدخنة",
+	"B2U37-22": "سقيفة",
+	"B2U37-23": "سياج نباتي",
+	"B2U37-24": "بسطة السلّم",
+	"B2U37-25": "رطوبة",
+	"B2U37-26": "خرسانة",
+	"B2U37-27": "أساس",
+	"B2U37-28": "سرقة",
+	"B2U37-29": "متسلل",
+	"B2U37-30": "سند ملكية",
+	"B2U37-31": "تحذير",
+	"B2U37-32": "يقاضي",
+	"B2U37-33": "يثبّت"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -73584,7 +74528,8 @@ var UNITS = [
 	B2U33,
 	B2U34,
 	B2U35,
-	B2U36
+	B2U36,
+	B2U37
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -73636,7 +74581,8 @@ var AR_FILES = {
 	B2U33: B2U33_AR,
 	B2U34: B2U34_AR,
 	B2U35: B2U35_AR,
-	B2U36: B2U36_AR
+	B2U36: B2U36_AR,
+	B2U37: B2U37_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -73699,7 +74645,8 @@ var D = {
 		B2U33_UNIT,
 		B2U34_UNIT,
 		B2U35_UNIT,
-		B2U36_UNIT
+		B2U36_UNIT,
+		B2U37_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -73755,7 +74702,8 @@ var D = {
 		...B2U33_GRAMMAR,
 		...B2U34_GRAMMAR,
 		...B2U35_GRAMMAR,
-		...B2U36_GRAMMAR
+		...B2U36_GRAMMAR,
+		...B2U37_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -73811,7 +74759,8 @@ var D = {
 		...B2U33_DIALOGUES,
 		...B2U34_DIALOGUES,
 		...B2U35_DIALOGUES,
-		...B2U36_DIALOGUES
+		...B2U36_DIALOGUES,
+		...B2U37_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -73867,7 +74816,8 @@ var D = {
 		...B2U33_PATTERNS,
 		...B2U34_PATTERNS,
 		...B2U35_PATTERNS,
-		...B2U36_PATTERNS
+		...B2U36_PATTERNS,
+		...B2U37_PATTERNS
 	]
 };
 // src/ar.ts
@@ -80001,6 +80951,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"I confess I also took the wrong bag home.\""
 		}
 	],
+	D204: [
+		{
+			q: "In Listening 1, why is the second quote not cheaper?",
+			options: [
+				"Because it covers more work.",
+				"Because it is a longer document.",
+				"Because the first quote was wrong.",
+				"Because the bank refused it."
+			],
+			answer: 0,
+			why: "\"Then the second is not cheaper, it is only larger.\""
+		},
+		{
+			q: "In Listening 1, what is on page nine?",
+			options: [
+				"The exclusion about the shed.",
+				"The declaration.",
+				"The price of the survey.",
+				"The broker's signature."
+			],
+			answer: 0,
+			why: "\"The exclusion is on page nine, and page nine is where the money is.\""
+		},
+		{
+			q: "In Listening 1, what does Amal say the bank visit is?",
+			options: [
+				"The first visit.",
+				"The second visit.",
+				"The last visit.",
+				"Not necessary."
+			],
+			answer: 0,
+			why: "\"Then the bank is your first visit and this office is your second.\""
+		}
+	],
+	D205: [
+		{
+			q: "In Listening 2, what did the hail take?",
+			options: [
+				"The greenhouse and two windows.",
+				"The aerial.",
+				"The outside tap.",
+				"The shed."
+			],
+			answer: 0,
+			why: "\"The hail took the greenhouse and both windows on the landing.\""
+		},
+		{
+			q: "In Listening 2, where did the pipe burst?",
+			options: [
+				"In the kitchen.",
+				"In the loft.",
+				"In the shed.",
+				"Under the path."
+			],
+			answer: 1,
+			why: "\"And then a pipe burst in the loft.\""
+		},
+		{
+			q: "In Listening 2, what will the assessor see first?",
+			options: [
+				"The shed.",
+				"The hedge.",
+				"The damp.",
+				"The chimney."
+			],
+			answer: 2,
+			why: "\"Then the damp is the first thing he sees.\""
+		}
+	],
+	D206: [
+		{
+			q: "In Listening 3, what did the builder tell Yasmine?",
+			options: [
+				"Not to touch the chimney.",
+				"Not to call the plumber.",
+				"To replace the roof.",
+				"To sell the house."
+			],
+			answer: 0,
+			why: "\"The builder told me not to touch the chimney until the assessor has seen it.\""
+		},
+		{
+			q: "In Listening 3, what did one nail do?",
+			options: [
+				"It held the tile.",
+				"It let go and the row followed it.",
+				"It broke the window.",
+				"It was the wrong size."
+			],
+			answer: 1,
+			why: "\"One nail let go and the row followed it, so check the nails.\""
+		},
+		{
+			q: "In Listening 3, what does Nabil say about suing over a clause?",
+			options: [
+				"It is the fastest way to be paid.",
+				"It costs more than the excess.",
+				"It is covered by the policy.",
+				"It needs the builder's signature."
+			],
+			answer: 1,
+			why: "\"You can sue anybody, and it costs more than the excess.\""
+		}
+	],
 	D201: [
 		{
 			q: "In Listening 1, what does Dalia call the hazard in three flats?",
@@ -81862,6 +82917,18 @@ var LISTEN_ROLES = {
 		a: "داليا",
 		b: "هاني"
 	},
+	D204: {
+		a: "أمل",
+		b: "شريف"
+	},
+	D205: {
+		a: "هالة",
+		b: "مجدي"
+	},
+	D206: {
+		a: "نبيل",
+		b: "ياسمين"
+	},
 	D202: {
 		a: "رانيا",
 		b: "فادي"
@@ -82093,6 +83160,9 @@ var DLG_AUDIO = {
 	D201: "/assets/D201-BDAsGPNG.mp3",
 	D202: "/assets/D202-iG9_OdmG.mp3",
 	D203: "/assets/D203-DRx6XoT8.mp3",
+	D204: "/assets/D204-BVTzpPnv.mp3",
+	D205: "/assets/D205-BzOLgH0c.mp3",
+	D206: "/assets/D206-DTD7eZ5f.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -88675,6 +89745,181 @@ var B2U36_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u37exam.ts
+var B2U37_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The quote covers ___ the back room and nothing else.",
+		"options": [
+			"decorate",
+			"decorating",
+			"decorated",
+			"decoration"
+		],
+		"answer": 0,
+		"why": "The quote covers decorating the back room and nothing else."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is on page nine and it is about the shed.",
+		"options": [
+			"declaration",
+			"exclusion",
+			"comparison",
+			"caution"
+		],
+		"answer": 1,
+		"why": "The exclusion is on page nine and it is about the shed."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "A pipe ___ in the loft and the ceiling came down.",
+		"options": [
+			"assembled",
+			"burst",
+			"declined",
+			"removed"
+		],
+		"answer": 1,
+		"why": "A pipe burst in the loft and the ceiling came down."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is what the assessor will not pay for.",
+		"options": [
+			"damp",
+			"nail",
+			"landing",
+			"shed"
+		],
+		"answer": 0,
+		"why": "The damp is what the assessor will not pay for."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ came through the window the storm had broken.",
+		"options": [
+			"builder",
+			"plumber",
+			"intruder",
+			"assessor"
+		],
+		"answer": 2,
+		"why": "The intruder came through the window the storm had broken."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "A crack above the window is the ___ saying something.",
+		"options": [
+			"chimney",
+			"foundation",
+			"concrete",
+			"hedge"
+		],
+		"answer": 1,
+		"why": "A crack above the window is the foundation saying something."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence reports the instruction correctly?",
+		"options": [
+			"The broker told me not to sign before the survey.",
+			"The broker told to me not to sign before the survey.",
+			"The broker said me not to sign before the survey.",
+			"The broker told me to not signing before the survey."
+		],
+		"answer": 0,
+		"why": "told + person + not to + verb."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence is correct about the builder?",
+		"options": [
+			"She told to the builder not to touch the chimney.",
+			"She said the builder not to touch the chimney.",
+			"She told the builder not to touch the chimney.",
+			"She told the builder to not touching the chimney."
+		],
+		"answer": 2,
+		"why": "told takes the person directly, then not to + verb."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses break in correctly?",
+		"options": [
+			"Somebody broke in through the window.",
+			"Somebody broke in the house.",
+			"Somebody broke in it through the window.",
+			"Somebody broke in to the window."
+		],
+		"answer": 0,
+		"why": "break in takes no object; break into takes the place."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence is correct?",
+		"options": [
+			"They broke in the flat while it was empty.",
+			"They broke into the flat while it was empty.",
+			"They broke into it the flat while it was empty.",
+			"They broke in to flat while it was empty."
+		],
+		"answer": 1,
+		"why": "break into + the place."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why is the second quote not cheaper?",
+		"options": [
+			"Because it covers more work.",
+			"Because it is a longer document.",
+			"Because the first quote was wrong.",
+			"Because the bank refused it."
+		],
+		"answer": 0,
+		"why": "\"Then the second is not cheaper, it is only larger.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what did the lightning take?",
+		"options": [
+			"The greenhouse.",
+			"The aerial and the television.",
+			"The outside tap.",
+			"The shed."
+		],
+		"answer": 1,
+		"why": "\"The lightning took the aerial and the television with it.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does Nabil say about suing over a clause?",
+		"options": [
+			"It is the fastest way to be paid.",
+			"It costs more than the excess.",
+			"It is covered by the policy.",
+			"It needs the builder's signature."
+		],
+		"answer": 1,
+		"why": "\"You can sue anybody, and it costs more than the excess.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -88738,7 +89983,8 @@ var UNIT_DIALOGUE = {
 	B2U33: "D192",
 	B2U34: "D195",
 	B2U35: "D198",
-	B2U36: "D201"
+	B2U36: "D201",
+	B2U37: "D204"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -89067,6 +90313,11 @@ var UNIT_TEXTS = {
 		"D201",
 		"D202",
 		"D203"
+	],
+	B2U37: [
+		"D204",
+		"D205",
+		"D206"
 	]
 };
 // src/UnitExam.tsx
@@ -89121,6 +90372,7 @@ function buildItems(unitId) {
 	if (unitId === "B2U34") return B2U34_EXAM.map(resolveStored);
 	if (unitId === "B2U35") return B2U35_EXAM.map(resolveStored);
 	if (unitId === "B2U36") return B2U36_EXAM.map(resolveStored);
+	if (unitId === "B2U37") return B2U37_EXAM.map(resolveStored);
 	if (unitId === "B2U33") return B2U33_EXAM.map(resolveStored);
 	if (unitId === "B2U32") return B2U32_EXAM.map(resolveStored);
 	if (unitId === "B2U31") return B2U31_EXAM.map(resolveStored);
