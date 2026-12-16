@@ -30,6 +30,7 @@ for t in \
     audio_inputs_test \
     word_asr_exceptions_test \
     card_context_test \
+    times_rule_test \
     dialogue_parity_test \
     listen_quote_test \
     b2u1_pilot_test \

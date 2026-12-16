@@ -252,9 +252,26 @@ def _times(text):
     # point dropped. Only after "at" is a four-digit run a time rather than a
     # number, so the rule stays where it can be checked.
     text = re.sub(r'(\d+)\.(\d+)\b', lambda m: _words(int(m.group(1))) + ' point ' + ' '.join(_words(int(d)) for d in m.group(2)), text)
-    return re.sub(r'\b(at )?(\d{1,2})(\d{2})\b',
-                  lambda m: (m.group(1) or '') + _words(int(m.group(2))) + ' ' + _words(int(m.group(3)))
-                  if m.group(1) else m.group(0), text)
+    text = re.sub(r'\b(at |to |by |until |till |around |about |before |after |from )(\d{1,2})(\d{2})\b',
+                  lambda m: m.group(1) + _words(int(m.group(2))) + ' ' + _words(int(m.group(3)))
+                  if 0 <= int(m.group(2)) <= 23 and 0 <= int(m.group(3)) <= 59 else m.group(0), text)
+    # The other way a clock is written in speech: half past ten, quarter to seven.
+    # A time of day is a rule, not a phrase to avoid in a sentence.
+    words_to_hour = {w: i for i, w in enumerate(
+        ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight',
+         'nine', 'ten', 'eleven', 'twelve'], 0)}
+
+    def phrase(m):
+        kind, raw = m.group(1), m.group(2)
+        hour = int(raw) if raw.isdigit() else words_to_hour.get(raw)
+        if hour is None:
+            return m.group(0)
+        if kind == 'half past':
+            return _words(hour) + ' thirty'
+        if kind == 'quarter past':
+            return _words(hour) + ' fifteen'
+        return _words((hour - 1) % 24) + ' forty five'
+    return re.sub(r'\b(half past|quarter past|quarter to) (\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\b', phrase, text)
 
 
 def phon(text):
