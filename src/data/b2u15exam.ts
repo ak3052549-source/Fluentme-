@@ -170,7 +170,7 @@ export const B2U15_EXAM = [
             "The plastic gear is out of stock."
         ],
         "answer": 0,
-        "why": "\"And a returned unit costs us eighty. Two returns and we lose.\"",
+        "why": "\"And a unit that comes back costs us eighty. Two of them and we lose.\"",
         "listenIndex": 3
     }
 ];
