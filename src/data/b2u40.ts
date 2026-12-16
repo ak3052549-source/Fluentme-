@@ -323,11 +323,11 @@ export const B2U40 = [
     {
         "id": "B2U40-30",
         "unit": "B2U40",
-        "en": "assure",
-        "pos": "فعل",
-        "sense": "to tell somebody confidently that something is true, and be right",
-        "ex_en": "We can assure the client of the June date now",
-        "ex_ar": "نستطيع أن نطمئن العميل إلى موعد يونيو الآن.",
+        "en": "aim",
+        "pos": "اسم",
+        "sense": "the result the plan is trying to reach",
+        "ex_en": "The aim was one city in June, and it still is",
+        "ex_ar": "كان الهدف مدينة واحدة في يونيو، وما زال كذلك.",
         "section": "B2U40S5",
         "src": "open-profile-selection"
     },

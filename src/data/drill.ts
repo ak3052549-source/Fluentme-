@@ -2554,7 +2554,7 @@ export const DRILL: Record<string, DrillUnit> = {
         ],
     },
     B2U40: {
-        duration: 371.39,
+        duration: 372.08,
         entries: [
             { i: 1, id: "B2U40-1", start: 0.0 },
             { i: 2, id: "B2U40-2", start: 12.32 },
@@ -2586,9 +2586,9 @@ export const DRILL: Record<string, DrillUnit> = {
             { i: 28, id: "B2U40-28", start: 307.21 },
             { i: 29, id: "B2U40-29", start: 318.25 },
             { i: 30, id: "B2U40-30", start: 329.82 },
-            { i: 31, id: "B2U40-31", start: 339.27 },
-            { i: 32, id: "B2U40-32", start: 351.18 },
-            { i: 33, id: "B2U40-33", start: 362.16 },
+            { i: 31, id: "B2U40-31", start: 339.96 },
+            { i: 32, id: "B2U40-32", start: 351.87 },
+            { i: 33, id: "B2U40-33", start: 362.85 },
         ],
     },
 };

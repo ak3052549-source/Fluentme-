@@ -48214,11 +48214,11 @@ var B2U40 = [
 	{
 		"id": "B2U40-30",
 		"unit": "B2U40",
-		"en": "assure",
-		"pos": "فعل",
-		"sense": "to tell somebody confidently that something is true, and be right",
-		"ex_en": "We can assure the client of the June date now",
-		"ex_ar": "نستطيع أن نطمئن العميل إلى موعد يونيو الآن.",
+		"en": "aim",
+		"pos": "اسم",
+		"sense": "the result the plan is trying to reach",
+		"ex_en": "The aim was one city in June, and it still is",
+		"ex_ar": "كان الهدف مدينة واحدة في يونيو، وما زال كذلك.",
 		"section": "B2U40S5",
 		"src": "open-profile-selection"
 	},
@@ -49511,13 +49511,13 @@ var B2U40_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The reset holds because we can assure them of the date, not because of the document.",
-				"ar": "تصمد إعادة الضبط لأننا نستطيع أن نطمئنهم إلى الموعد لا بسبب الوثيقة."
+				"en": "The reset holds because the aim is smaller, not because of the document.",
+				"ar": "تصمد إعادة الضبط لأن الهدف أصغر لا بسبب الوثيقة."
 			},
 			{
 				"who": "B",
-				"en": "Assuring them is not the same as finishing.",
-				"ar": "وطمأنتهم ليست مثل الإنجاز."
+				"en": "A smaller aim is not the same as a finished project.",
+				"ar": "الهدف الأصغر ليس مثل مشروع منجز."
 			},
 			{
 				"who": "A",
@@ -49705,7 +49705,7 @@ var B2U40_AR = {
 	"B2U40-27": "متعاون",
 	"B2U40-28": "ينفّذ",
 	"B2U40-29": "ينفّذ حتى النهاية",
-	"B2U40-30": "يطمئن",
+	"B2U40-30": "هدف",
 	"B2U40-31": "يقاوم",
 	"B2U40-32": "صريح ومباشر",
 	"B2U40-33": "يزكّي"
@@ -86446,7 +86446,7 @@ var DLG_AUDIO = {
 	D210: "/assets/D210-B1uFxIOh.mp3",
 	D213: "/assets/D213-rg_yICoq.mp3",
 	D214: "/assets/D214-qMUopMJs.mp3",
-	D215: "/assets/D215-DnFmygeK.mp3",
+	D215: "/assets/D215-DpU4SjdM.mp3",
 	D211: "/assets/D211-z3xIWuku.mp3",
 	D212: "/assets/D212-DCgX4xx8.mp3",
 	D208: "/assets/D208-S2ApzAeQ.mp3",

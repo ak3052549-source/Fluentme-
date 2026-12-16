@@ -74,8 +74,8 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
    - ar: ننفّذ التغيير الأول يوم الاثنين ولا شيء غيره.
 29. **execute** (verb) | to carry the plan out to the end, which is the part a review cannot do | ينفّذ حتى النهاية | The plan is good; whether we can execute it is the question.
    - ar: الخطة جيدة، والسؤال هو هل نستطيع تنفيذها حتى النهاية.
-30. **assure** (verb) | to tell somebody confidently that something is true, and be right | يطمئن | We can assure the client of the June date now.
-   - ar: نستطيع أن نطمئن العميل إلى موعد يونيو الآن.
+30. **aim** (noun) | the result the plan is trying to reach | هدف | The aim was one city in June, and it still is.
+   - ar: كان الهدف مدينة واحدة في يونيو، وما زال كذلك.
 31. **resist** (verb) | to refuse to accept a change that the plan needs | يقاوم | The team did not resist the smaller plan, only the shorter date.
    - ar: لم يقاوم الفريق الخطة الأصغر، بل الموعد الأقصر.
 32. **straightforward** (adjective) | the honest answer that is harder to give than the complicated one | صريح ومباشر | The straightforward answer is that we took on too much.
@@ -155,8 +155,8 @@ _Friday afternoon, the debrief, and a director who has read the whole file._
 2. Fady: He endorses it and he asks who executes it. | يزكّيها ويسأل من ينفّذها.
 3. Rania: We implement the first change on Monday and nothing else. | ننفّذ التغيير الأول يوم الاثنين ولا شيء غيره.
 4. Fady: The plan is good; whether we can execute it is the question. | الخطة جيدة، والسؤال هل نستطيع تنفيذها.
-5. Rania: The reset holds because we can assure them of the date, not because of the document. | تصمد إعادة الضبط لأننا نستطيع أن نطمئنهم إلى الموعد لا بسبب الوثيقة.
-6. Fady: Assuring them is not the same as finishing. | وطمأنتهم ليست مثل الإنجاز.
+5. Rania: The reset holds because the aim is smaller, not because of the document. | تصمد إعادة الضبط لأن الهدف أصغر لا بسبب الوثيقة.
+6. Fady: A smaller aim is not the same as a finished project. | الهدف الأصغر ليس مثل مشروع منجز.
 7. Rania: The invoice has to be signed before the work restarts. | يجب أن تُوقّع الفاتورة قبل أن يعود العمل.
 8. Fady: I will check it myself on Monday morning. | سأتحقق منها بنفسي صباح الاثنين.
 9. Rania: The straightforward answer is that we took on too much. | الجواب الصريح المباشر أننا أخذنا على عاتقنا أكثر مما نستطيع.

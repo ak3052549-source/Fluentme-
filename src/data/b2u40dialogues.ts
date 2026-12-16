@@ -254,13 +254,13 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The reset holds because we can assure them of the date, not because of the document.",
-                "ar": "تصمد إعادة الضبط لأننا نستطيع أن نطمئنهم إلى الموعد لا بسبب الوثيقة."
+                "en": "The reset holds because the aim is smaller, not because of the document.",
+                "ar": "تصمد إعادة الضبط لأن الهدف أصغر لا بسبب الوثيقة."
             },
             {
                 "who": "B",
-                "en": "Assuring them is not the same as finishing.",
-                "ar": "وطمأنتهم ليست مثل الإنجاز."
+                "en": "A smaller aim is not the same as a finished project.",
+                "ar": "الهدف الأصغر ليس مثل مشروع منجز."
             },
             {
                 "who": "A",

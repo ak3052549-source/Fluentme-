@@ -33,7 +33,9 @@ refused it before any clip existed (the model puts the primary stress on syllabl
 the dictionary on syllable 4 for the noun), so card 30 is **assure** instead, with the
 two D215 lines that used cooperation rewritten around it. **ensure** was card 31 and its
 word clip hears as "unsure" (a vowel the learner would hear wrong, not notation), so
-card 31 is **resist** and the two D215 lines that used ensure were rewritten.
+card 31 is **resist** and the two D215 lines that used ensure were rewritten. **assure**
+replaced cooperation, then its own word clip heard as "ashore" (a different vowel and a
+different word), so card 30 is **aim** and the two D215 lines were rewritten again.
 
 ## Sections
 Five, 7/7/7/6/6, 33 cards. Numbers are draft card numbers; 7, 14 and 21 are the
@@ -43,7 +45,7 @@ three phrasal cards and are not in the words file.
 2. `التشخيص` (8-14): ambiguous, honestly, transparent, measurement, quantify, concerned, **give up**
 3. `إعادة التخطيط` (15-21): trim, shrink, adjustment, extension, sustain, realistic, **turn around**
 4. `الفريق` (22-27): efficient, lean, adaptable, cautious, stubborn, cooperative
-5. `الجلسة الختامية` (28-33): implement, execute, assure, resist, straightforward, endorse
+5. `الجلسة الختامية` (28-33): implement, execute, aim, resist, straightforward, endorse
 
 `take away` is what the review leaves you with, `give up` is what the plan must not
 do and sometimes should, and `turn around` is the outcome the unit is named for. The

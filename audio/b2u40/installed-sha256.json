@@ -483,25 +483,25 @@
   "text": "the word is standstill"
  },
  "B2U40-30-natural.mp3": {
-  "bytes": 14254,
-  "key": "82bc17d72210fc9fc74638da4cc3c4fd",
-  "sha256": "3dd2c7741a79dea0d56f7666ffb3abc6339a093274612ae1a9fe6b52eb6c8ad3",
+  "bytes": 12164,
+  "key": "b469c39cf4fac91c3c8081d56755b507",
+  "sha256": "29ccb68ee60c3dda95388b82bb51525c5190831925900ea526963d17d30113fb",
   "slot": "natural",
-  "text": "assure"
+  "text": "aim"
  },
  "B2U40-30-slow.mp3": {
-  "bytes": 17598,
-  "key": "e36236e92c12e563ffc5d831b4282585",
-  "sha256": "7cf68a63f5cb4255e8980648431e94e5830779aff30be35b5f94852f8b978b31",
+  "bytes": 16344,
+  "key": "3dbb6cff8774eb655db94c109bdee124",
+  "sha256": "3340f167710644d9260ee9ad462399935649eb763ceab90c6f2bfa278ecdaa41",
   "slot": "slow",
-  "text": "assure"
+  "text": "aim"
  },
  "B2U40-30.carrier.wav": {
   "bytes": 0,
-  "key": "e85d79144447fab65e14eb986261d5d9",
+  "key": "fc5a1dcd8d6a69986ac7664f5fcd187d",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is assure"
+  "text": "the word is aim"
  },
  "B2U40-31-natural.mp3": {
   "bytes": 15090,
@@ -854,11 +854,11 @@
   "text": "The project came to a standstill in the week the second payment did not arrive"
  },
  "B2U40S-30-sentence.mp3": {
-  "bytes": 37242,
-  "key": "7c77b2ad66432f62750cece32d631192",
-  "sha256": "8374f5084ac03764342f15c7c4dee463e11643e139a8ca882a6141ad107a192d",
+  "bytes": 43511,
+  "key": "3d4a95506073c281df7b4129a942cd76",
+  "sha256": "0ca879399def1fcf40307c2428061b3bfe281f36444781062110ee301f9c3a13",
   "slot": "sentence",
-  "text": "We can assure the client of the June date now"
+  "text": "The aim was one city in June, and it still is"
  },
  "B2U40S-31-sentence.mp3": {
   "bytes": 56050,

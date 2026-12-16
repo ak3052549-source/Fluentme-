@@ -451,17 +451,17 @@
         },
         {
             "file": "public/wordaudio/B2U40-30-natural.mp3",
-            "text": "assure",
+            "text": "aim",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "əʃˈʊɹ"
+            "phonemes": "ˈeɪm"
         },
         {
             "file": "public/wordaudio/B2U40-30-slow.mp3",
-            "text": "assure",
+            "text": "aim",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "əʃˈʊɹ"
+            "phonemes": "ˈeɪm"
         }
     ],
     "gloss_clips": [],
@@ -628,7 +628,7 @@
         },
         {
             "file": "public/wordaudio/B2U40S-30-sentence.mp3",
-            "text": "We can assure the client of the June date now",
+            "text": "The aim was one city in June, and it still is",
             "voice": "af_heart"
         }
     ],
