@@ -310,7 +310,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Two claims on one night, and one excess for each.",
-                "ar": "مطالبتان في ليلة واحدة، وتحمل واحد لكل منهما."
+                "ar": "مطالبتان في ليلة واحدة، وتحمّل واحد لكل منهما."
             },
             {
                 "who": "A",
