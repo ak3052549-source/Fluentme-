@@ -25,7 +25,7 @@ export const B2U15_EXAM = [
             "seal"
         ],
         "answer": 1,
-        "why": "A flaw is a fault in the product itself, and here it appears in every unit built after March."
+        "why": "A flaw is a fault in the design itself, which is why it is in every unit that comes off that drawing."
     },
     {
         "kind": "word",
@@ -35,7 +35,7 @@ export const B2U15_EXAM = [
             "pump",
             "gear",
             "twist",
-            "bend"
+            "seal"
         ],
         "answer": 2,
         "why": "A twist is a turn that should not be there, and here it is in the frame."

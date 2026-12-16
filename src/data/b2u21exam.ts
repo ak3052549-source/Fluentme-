@@ -150,7 +150,7 @@ export const B2U21_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does the interviewer concede?",
+        "prompt": "In Listening 2, what does the minister concede?",
         "options": [
             "That there was one letter, dated the ninth.",
             "That the letter decided the matter on its own.",

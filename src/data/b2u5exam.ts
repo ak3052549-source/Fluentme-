@@ -45,7 +45,7 @@ export const B2U5_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A local firm ___ the team's shirts, so the logo is on the sleeve.",
+        "prompt": "Her employer ___ the fee, so the invoice goes to the company.",
         "options": [
             "sponsors",
             "consults",
@@ -53,7 +53,7 @@ export const B2U5_EXAM = [
             "evaluates"
         ],
         "answer": 0,
-        "why": "To sponsor is to pay for something in return for your name on it, and the logo on the sleeve is that name.",
+        "why": "To sponsor is to pay for a course officially, which is why the invoice carries the company's name.",
         "asked": true
     },
     {

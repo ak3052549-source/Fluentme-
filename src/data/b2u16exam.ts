@@ -20,12 +20,12 @@ export const B2U16_EXAM = [
         "prompt": "The ___ came when the app tried to load a photo.",
         "options": [
             "crash",
-            "warning",
+            "database",
             "privacy",
             "adoption"
         ],
         "answer": 0,
-        "why": "A crash is a sudden failure, and it happens on the older phones."
+        "why": "A crash is a sudden failure, and it comes when the app tries to load a photo."
     },
     {
         "kind": "word",

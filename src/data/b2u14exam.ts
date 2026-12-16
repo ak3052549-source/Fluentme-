@@ -125,7 +125,7 @@ export const B2U14_EXAM = [
         "prompt": "Every small jar was gone by noon on Saturday. Which sentence says this?",
         "options": [
             "We sold out of the small jars by noon.",
-            "We sold out the small jars by noon.",
+            "We sold out from the small jars by noon.",
             "We sold out to the small jars by noon.",
             "We sold the small jars out of by noon."
         ],

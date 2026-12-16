@@ -150,7 +150,7 @@ export const B2U22_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does the representative say the manager is the problem?",
+        "prompt": "In Listening 2, why is the manager a problem?",
         "options": [
             "He is a union member and he also decides who goes.",
             "He refused to attend the meeting on Friday.",

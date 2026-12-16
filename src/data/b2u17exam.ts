@@ -25,7 +25,7 @@ export const B2U17_EXAM = [
             "ration"
         ],
         "answer": 0,
-        "why": "Rainfall is the amount of rain that falls, and this year it is a third of average."
+        "why": "Rainfall is the amount of rain that falls, and March gave the fields half of what they need."
     },
     {
         "kind": "word",
