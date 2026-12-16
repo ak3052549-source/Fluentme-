@@ -157,10 +157,10 @@ export const B2U2_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why does the agent want photos of the crack and the scratch?",
         "options": [
-            "To send them to the owner as a complaint.",
+            "To send them to the owner with a complaint about the state of the flat.",
             "To record the condition so Samir is not charged for damage he did not cause.",
-            "To prove the flat was not vacant.",
-            "To cancel the lease before he moves in."
+            "To prove that the flat was empty for the whole month before Samir moved in.",
+            "To show the landlord that the lease should be cancelled before the move."
         ],
         "answer": 1,
         "why": "\"Include it. Anything damaged before today is on the owner, not on you.\"",
@@ -172,9 +172,9 @@ export const B2U2_EXAM = [
         "prompt": "In Listening 3, why will the owner replace the microwave instead of repairing it?",
         "options": [
             "The door is loose and he cannot guarantee a repair.",
-            "It uses too much electricity.",
-            "The lease does not allow repairs.",
-            "The plumber is already coming for it."
+            "It uses more electricity than the lease allows.",
+            "The lease says the tenant pays for every repair.",
+            "The plumber has already ordered the wrong part for it."
         ],
         "answer": 0,
         "why": "\"Leave it and I will replace it. I would rather not have a repair I cannot guarantee.\"",

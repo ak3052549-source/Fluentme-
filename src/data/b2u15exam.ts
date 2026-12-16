@@ -136,10 +136,10 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why does the lid come off?",
         "options": [
-            "The glue is old.",
+            "The glue is old and it gives way in the heat.",
             "The weight of the full box pulls it.",
-            "The bolts are too long.",
-            "The rubber strip is missing."
+            "The bolts are too long and they lift the lid.",
+            "The rubber strip is missing from the rim."
         ],
         "answer": 1,
         "why": "\"It comes off when the box is full. The weight pulls the lid.\"",
@@ -165,9 +165,9 @@ export const B2U15_EXAM = [
         "prompt": "In Listening 3, why does Dalia accept the steel gear?",
         "options": [
             "A returned unit costs more than the gear does.",
-            "The buyer asked for steel.",
-            "Steel is lighter.",
-            "The plastic gear is out of stock."
+            "The buyer asked for steel on the second order.",
+            "Steel is lighter and the motor works less hard.",
+            "The plastic gear is out of stock until March."
         ],
         "answer": 0,
         "why": "\"And a unit that comes back costs us eighty. Two of them and we lose.\"",

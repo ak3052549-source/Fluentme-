@@ -150,10 +150,10 @@ export const B2U13_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the inspector say must happen before opening?",
         "options": [
-            "The sign can wait until after the launch.",
-            "The marketing plan must be ready.",
+            "The sign can wait until after the launch has happened.",
+            "The marketing plan must be ready before the doors open.",
             "The second sink and the licence must come first.",
-            "The landlord must pay for the sink."
+            "The landlord must pay for the sink before the opening."
         ],
         "answer": 2,
         "why": "\"The licence comes before opening. That is the order.\"",
@@ -164,10 +164,10 @@ export const B2U13_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does Nour say about the promotion?",
         "options": [
-            "It brought eleven people and paid for itself.",
+            "It brought eleven people in and paid for itself.",
             "The free coffee costs more than the sandwich earns.",
-            "It should run for another month.",
-            "The customers ask for it by name."
+            "It should run for another month before it is judged.",
+            "The customers ask for it by name and come back for it."
         ],
         "answer": 1,
         "why": "\"The free coffee costs more than the sandwich.\"",

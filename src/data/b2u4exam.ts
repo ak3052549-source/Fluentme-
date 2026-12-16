@@ -141,10 +141,10 @@ export const B2U4_EXAM = [
     "en": true,
     "prompt": "In Listening 1, why did the father line the sisters up every August?",
     "options": [
-      "To measure their height on the wall.",
+      "To measure their height against the wall every August morning.",
       "To photograph them on the same wall for their birthdays.",
-      "To give them the trophy from the semi-final.",
-      "To practise the school play with them."
+      "To give them the trophy from the semi-final they had lost.",
+      "To practise the school play with them before the new term."
     ],
     "answer": 1,
     "why": "\"That was the summer we took a photo on every birthday, against the same wall.\"",
@@ -155,10 +155,10 @@ export const B2U4_EXAM = [
     "en": true,
     "prompt": "In Listening 2, what does the teacher describe as “bravery of a quiet kind”?",
     "options": [
-      "She spoke in front of the whole school.",
-      "She won the assessment.",
+      "She spoke in front of the whole school at the end of term.",
+      "She won the assessment she had answered off the question.",
       "She came back after the holiday and worked twice as hard.",
-      "She refused to take the maths tuition."
+      "She refused to take the maths tuition her parents paid for."
     ],
     "answer": 2,
     "why": "\"Then you came back after the holiday and worked twice as hard.\"",

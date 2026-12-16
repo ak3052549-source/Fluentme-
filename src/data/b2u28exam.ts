@@ -137,9 +137,9 @@ export const B2U28_EXAM = [
         "prompt": "In Listening 1, why does the label call the piece “the bridge”?",
         "options": [
             "Because the last curator wrote it and nobody defended a rewrite.",
-            "Because the piece is the whole bridge.",
-            "Because the city ordered the label.",
-            "Because the stone dates back to the bridge."
+            "Because the piece is the whole bridge in the display case.",
+            "Because the city ordered the label for the opening of the hall.",
+            "Because the stone dates back to the bridge in the old plan."
         ],
         "answer": 0,
         "why": "\"The last curator wrote it and nobody has defended a rewrite.\"",
@@ -150,10 +150,10 @@ export const B2U28_EXAM = [
         "en": true,
         "prompt": "In Listening 2, why does Rami refuse to polish the frame?",
         "options": [
-            "The polish is too expensive.",
+            "The polish is too expensive for the museum's budget this year.",
             "A broken frame is a document, and a rebuilt one is furniture.",
-            "The board has forbidden it.",
-            "The wood is too new."
+            "The board has forbidden any work until the audit is finished.",
+            "The wood is too new to take the polish without damage."
         ],
         "answer": 1,
         "why": "\"A broken frame from 1780 is a document, and a rebuilt one is furniture.\"",
@@ -164,10 +164,10 @@ export const B2U28_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does Nadia want the museum to do?",
         "options": [
-            "Open the archive on Wednesdays.",
+            "Open the archive on Wednesdays for the school.",
             "Bring back the panel with the two names.",
-            "Give her the photograph.",
-            "Rewrite the guide."
+            "Give her the photograph of the panel.",
+            "Rewrite the guide for the new wing."
         ],
         "answer": 1,
         "why": "\"I want the two names back on the wall\" and she asks them to bring back the panel.",

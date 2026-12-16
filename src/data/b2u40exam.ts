@@ -137,9 +137,9 @@ export const B2U40_EXAM = [
         "prompt": "In Listening 1, what is the obstacle the review names?",
         "options": [
             "The second payment that is not coming.",
-            "The third week of the quarter.",
-            "The invoice nobody signed.",
-            "The second launch."
+            "The third week of the quarter is late.",
+            "The invoice nobody signed in March.",
+            "The second launch of the quarter."
         ],
         "answer": 0,
         "why": "\"The obstacle is the second payment and it is not coming.\"",

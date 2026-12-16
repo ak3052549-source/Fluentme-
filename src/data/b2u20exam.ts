@@ -137,9 +137,9 @@ export const B2U20_EXAM = [
         "prompt": "In Listening 1, why does Mariam refuse the word thousands?",
         "options": [
             "The reporter counted four hundred at the gate and she trusts him.",
-            "The ministry refuses to comment.",
-            "The crowd was smaller than forty.",
-            "The editor has banned the word."
+            "The ministry refuses to comment on any number at all today.",
+            "The crowd was smaller than forty when she arrived at the gate.",
+            "The editor has banned the word from the paper for a month now."
         ],
         "answer": 0,
         "why": "\"The headline says thousands, and the story says four hundred.\" then \"The reporter, on the ground, with a clicker, and he is a witness I would trust.\"",
@@ -151,9 +151,9 @@ export const B2U20_EXAM = [
         "prompt": "In Listening 2, how does Mariam know the video is not from here?",
         "options": [
             "The shadows are two hours out and the ground is dry after rain.",
-            "The account has no name.",
-            "The caption says so.",
-            "A witness recognised the street."
+            "The account has no name on it and was created only this week.",
+            "The caption under the video says it was filmed in another city.",
+            "A witness recognised the street and the shop behind the crowd."
         ],
         "answer": 0,
         "why": "\"The shadow is wrong by two hours, which means another city.\" and \"It rained here that day. In the clip the ground is dry.\"",
@@ -165,9 +165,9 @@ export const B2U20_EXAM = [
         "prompt": "In Listening 3, why does Mariam say \"officially\" is not a correction?",
         "options": [
             "It passed on a figure without checking it, and left the error standing.",
-            "The ministry never used the word.",
-            "The paper never printed the figure.",
-            "The correction was written too late to print."
+            "The ministry never used the word in any statement it made that day.",
+            "The paper never printed the figure at all, in the first edition or later.",
+            "The correction was written too late to print in the same edition."
         ],
         "answer": 0,
         "why": "\"We ran it with the word 'officially' in front of it.\" then \"'Officially' is not a correction.\"",

@@ -151,9 +151,9 @@ export const B2U29_EXAM = [
         "prompt": "In Listening 2, how does Tarek tell sore from damaged?",
         "options": [
             "Sore arrives the next day and leaves in two; damaged arrives at once and stays.",
-            "Sore stays for a week; damaged leaves in a day.",
-            "Sore is in the joint; damaged is in the muscle.",
-            "Sore comes with a bruise; damaged does not."
+            "Sore stays for a week after the run, and damaged leaves within a single day.",
+            "Sore sits in the joint and the tendon; damaged is deep in the muscle and stays.",
+            "Sore comes with a bruise and a swelling; damaged comes with neither of them."
         ],
         "answer": 0,
         "why": "\"Sore arrives the next day and leaves in two. What is damaged arrives at once and stays.\"",
@@ -164,10 +164,10 @@ export const B2U29_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does Hana tell Mariam to do about the four kilometres?",
         "options": [
-            "Run them twice a week.",
+            "Run them twice a week and no further.",
             "Stay away from them for three weeks.",
-            "Run five instead.",
-            "Stop running altogether."
+            "Run five kilometres instead of four.",
+            "Stop running altogether for a month."
         ],
         "answer": 1,
         "why": "\"Stay away from the four kilometres for three weeks.\"",

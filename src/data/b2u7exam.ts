@@ -136,10 +136,10 @@ export const B2U7_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why does Tarek want a shorter leaflet?",
         "options": [
-            "The printer is not working.",
+            "The printer is not working and the council has the only one.",
             "People close the door when they hear the word charity.",
-            "The council asked for fewer lines.",
-            "Nadia cannot write four lines."
+            "The council asked for fewer lines on every leaflet.",
+            "Nadia cannot write four lines that fit into the space."
         ],
         "answer": 1,
         "why": "\"Others hear the word charity and close the door.\" then \"we send out a shorter leaflet\".",
@@ -150,10 +150,10 @@ export const B2U7_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what will Nadia do about the second driver?",
         "options": [
-            "Drive the route herself from the start.",
+            "Drive the route herself from the start of the shift.",
             "Go with them on Friday and show them the two stops.",
-            "Cancel the early shift.",
-            "Ask the council for a driver."
+            "Cancel the early shift until a second driver is found.",
+            "Ask the council for a driver who knows the route."
         ],
         "answer": 1,
         "why": "\"I will go with them on Friday and show them the two stops.\"",

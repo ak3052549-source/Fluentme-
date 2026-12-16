@@ -151,9 +151,9 @@ export const B2U12_EXAM = [
         "prompt": "In Listening 2, why does Tarek owe six hundred on the card?",
         "options": [
             "Two charges came after he paid the amount he saw.",
-            "He forgot to pay the card at all.",
-            "The bank charged him twice for the loan.",
-            "He used the card abroad."
+            "He forgot to pay the card at all this month.",
+            "The bank charged him twice for the washing machine loan.",
+            "He used the card abroad and the rate changed."
         ],
         "answer": 0,
         "why": "\"You paid the amount you saw, and two charges came after it.\"",

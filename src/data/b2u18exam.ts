@@ -151,9 +151,9 @@ export const B2U18_EXAM = [
         "prompt": "In Listening 2, who pays for a damaged seal and who pays for a worn belt?",
         "options": [
             "The customer pays for the seal and the guarantee covers the belt.",
-            "The guarantee covers both.",
-            "The customer pays for both.",
-            "The guarantee covers the seal only."
+            "The guarantee covers both the seal and the worn belt this time.",
+            "The customer pays for both, and the shop keeps the old part.",
+            "The guarantee covers the seal only, and the customer pays the rest."
         ],
         "answer": 0,
         "why": "\"Because a damaged seal is your fault and a worn belt is theirs.\"",
@@ -165,9 +165,9 @@ export const B2U18_EXAM = [
         "prompt": "In Listening 3, why is the visit not really scheduled?",
         "options": [
             "No date was given and no confirmation came.",
-            "The engineer is on holiday.",
-            "The part has not arrived.",
-            "The shop cancelled it."
+            "The engineer is on holiday until the end of the week.",
+            "The part has not arrived from the supplier yet.",
+            "The shop cancelled it and never called him back."
         ],
         "answer": 0,
         "why": "\"She did not say, and no confirmation came.\"",

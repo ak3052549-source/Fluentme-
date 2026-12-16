@@ -150,10 +150,10 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "In Listening 2, how long does the kennel keep a dog?",
         "options": [
-            "Four days.",
+            "Four days, counted from midnight on the morning it arrives.",
             "Seven days, counted from midnight on the day the dog arrives.",
-            "Ninety days.",
-            "Until the owner calls."
+            "Ninety days, counted from the day the owner first calls us.",
+            "Until the owner calls the kennel office and collects it."
         ],
         "answer": 1,
         "why": "\"Seven days, and the seven days start at midnight on the day they arrive.\"",

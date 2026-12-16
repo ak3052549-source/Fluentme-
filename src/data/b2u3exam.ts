@@ -141,10 +141,10 @@ export const B2U3_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what do the three housemates agree about the kitchen?",
         "options": [
-            "One person will clean it every day.",
+            "One person will clean the whole kitchen every day and cook at the weekend.",
             "They will take turns, with one cooking, one cleaning and one resting.",
-            "They will pay someone to clean it.",
-            "They will stop cooking and order food."
+            "They will pay somebody to clean it and split the cost between the three.",
+            "They will stop cooking and order food on the nights when nobody is free."
         ],
         "answer": 1,
         "why": "\"What if we alternate: one cooks, one cleans, one rests?\"",
@@ -156,9 +156,9 @@ export const B2U3_EXAM = [
         "prompt": "In Listening 2, why is Youssef glad that Dina knocked on his door?",
         "options": [
             "He would rather hear it from her than find another note.",
-            "He did not hear the television.",
-            "He wanted her to join him.",
-            "He had already turned the sound off."
+            "He had not heard the television because the sound was already off.",
+            "He wanted her to come in and join him for the rest of the evening.",
+            "He was waiting for the other two to come back before he answered."
         ],
         "answer": 0,
         "why": "\"I would rather hear it from you than find another note.\"",
@@ -169,10 +169,10 @@ export const B2U3_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what limit do Youssef and Rana agree for the guest?",
         "options": [
-            "She can stay as long as she needs.",
-            "She must leave that night.",
+            "She can stay as long as she needs to find a flat of her own.",
+            "She must leave that night and come back at the weekend.",
             "She can stay two more nights, until Thursday.",
-            "She can stay until the end of the month."
+            "She can stay until the end of the month if she asks him."
         ],
         "answer": 2,
         "why": "\"Two more nights, until Thursday, and then she looks for somewhere else.\"",

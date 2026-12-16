@@ -150,10 +150,10 @@ export const B2U36_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what did the guard do before he called?",
         "options": [
-            "He opened the basement.",
-            "He took the ladder.",
+            "He opened the basement door first.",
+            "He took the ladder from the yard.",
             "He cut off the gas at the meter.",
-            "He counted the flats."
+            "He counted the flats on the way out."
         ],
         "answer": 2,
         "why": "\"The guard cut it off at the meter before he called.\"",

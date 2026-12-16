@@ -136,10 +136,10 @@ export const B2U27_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does the director ask Nadia to do at the entrance?",
         "options": [
-            "Take one step forward.",
+            "Take one step forward and hold it.",
             "Stand still and let the room wait.",
-            "Whisper the first line.",
-            "Wait for the laugh."
+            "Whisper the first line to the room.",
+            "Wait for the laugh before moving."
         ],
         "answer": 1,
         "why": "\"Stand still and let the room wait.\"",

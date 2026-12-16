@@ -150,10 +150,10 @@ export const B2U37_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what did the lightning take?",
         "options": [
-            "The greenhouse.",
+            "The greenhouse and the garden shed.",
             "The aerial and the television.",
-            "The outside tap.",
-            "The shed."
+            "The outside tap and the garden pipe.",
+            "The shed and the fence behind it."
         ],
         "answer": 1,
         "why": "\"The lightning took the aerial and the television with it.\"",

@@ -137,9 +137,9 @@ export const B2U31_EXAM = [
         "prompt": "In Listening 1, why does the instructor say the warm-up comes first?",
         "options": [
             "So that the first movement is not the injury.",
-            "So that the room is warm.",
+            "So that the room is warm before the session.",
             "So that the newcomers can arrive late.",
-            "So that the music starts on time."
+            "So that the music starts on time for once."
         ],
         "answer": 0,
         "why": "\"Eight minutes of warm-up, so that the first movement is not the injury.\"",

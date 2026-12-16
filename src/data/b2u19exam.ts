@@ -137,9 +137,9 @@ export const B2U19_EXAM = [
         "prompt": "In Listening 1, why are the page numbers in Hala's notes wrong?",
         "options": [
             "The catalogue lists the second edition and the shelf has the first.",
-            "The book was reprinted with new pages.",
-            "The librarian moved the book.",
-            "She copied them from a summary."
+            "The book was reprinted with new page numbers in the spring.",
+            "The librarian moved the book to another floor of the building.",
+            "She copied them from a summary instead of from the book itself."
         ],
         "answer": 0,
         "why": "\"The catalogue says it is here, and the shelf says it is not.\" then \"Which edition does the catalogue list?\"",
@@ -151,9 +151,9 @@ export const B2U19_EXAM = [
         "prompt": "In Listening 2, why does the archivist say to start a year earlier?",
         "options": [
             "Decisions are discussed before they are taken.",
-            "The box is arranged by year.",
-            "The letters from March are missing.",
-            "The catalogue only lists whole years."
+            "The box is arranged by year and not by month.",
+            "The letters from March are missing from the box.",
+            "The catalogue only lists whole years, not months."
         ],
         "answer": 0,
         "why": "\"Because decisions are discussed before they are taken.\"",
@@ -165,9 +165,9 @@ export const B2U19_EXAM = [
         "prompt": "In Listening 3, why can the editorial not be the source for the figure?",
         "options": [
             "An editorial is an opinion, not a source for a figure.",
-            "The editorial is too old to use.",
-            "The editorial quotes no numbers.",
-            "The editor refused permission."
+            "The editorial is too old to be used for anything.",
+            "The editorial quotes no numbers at all in the piece.",
+            "The editor refused permission to quote the piece."
         ],
         "answer": 0,
         "why": "\"An editorial is an opinion. It is not a source for a figure.\"",

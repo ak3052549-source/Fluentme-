@@ -170,10 +170,10 @@ export const B2U1_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what shows that the customer's laptop can still charge?",
         "options": [
-            "The cable has a split near the plug.",
+            "The customer says the battery was replaced under the guarantee last year.",
             "The technician tests it with a spare charger and the light comes on.",
-            "The technician agrees to order a replacement battery.",
-            "The customer agrees to return the spare before closing."
+            "The technician says the laptop must stay in the shop for a week of tests.",
+            "The customer remembers the same fault being fixed in the same shop before."
         ],
         "answer": 1,
         "why": "\"Let me try this spare charger.\" ... \"The light just came on.\"",

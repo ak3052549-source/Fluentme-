@@ -137,9 +137,9 @@ export const B2U11_EXAM = [
         "prompt": "In Listening 1, what is the incentive Hassan describes?",
         "options": [
             "Two per cent off if they pay within ten days.",
-            "A lower price on the second pallet.",
-            "Free delivery in May.",
-            "A longer warranty."
+            "A lower price on the second pallet of the order.",
+            "Free delivery in May if the order is large enough.",
+            "A longer warranty on the whole order of parts."
         ],
         "answer": 0,
         "why": "\"The incentive is on payment: two per cent if you pay within ten days.\"",
@@ -165,9 +165,9 @@ export const B2U11_EXAM = [
         "prompt": "In Listening 3, what does the manager say about the appendix?",
         "options": [
             "An appendix is not a term and must go in the body.",
-            "The appendix is the best part of the offer.",
-            "The appendix should be removed.",
-            "The appendix replaces the warranty."
+            "The appendix is the best part of the offer as it stands.",
+            "The appendix should be removed and signed again.",
+            "The appendix replaces the warranty for one year."
         ],
         "answer": 0,
         "why": "\"An appendix is not a term. Put it in the body or it will be forgotten.\"",

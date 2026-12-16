@@ -137,9 +137,9 @@ export const B2U17_EXAM = [
         "prompt": "In Listening 1, why does the ration change today rather than on Sunday?",
         "options": [
             "The reservoir is lower than the model predicted.",
-            "The council voted on it overnight.",
-            "The tankers arrived early.",
-            "The farmers asked for it."
+            "The council voted on it overnight and changed it.",
+            "The tankers arrived early with the first load.",
+            "The farmers asked for it at the meeting on Sunday."
         ],
         "answer": 0,
         "why": "\"The reservoir is at eighteen per cent, and the model said twenty-two.\"",
@@ -165,9 +165,9 @@ export const B2U17_EXAM = [
         "prompt": "In Listening 3, why does Hoda put the lining in the same paper as the restriction?",
         "options": [
             "One vote carries both, and the restriction carries the lining through.",
-            "The lining is cheaper than the restriction.",
-            "The council asked for one paper.",
-            "The inspector requires it."
+            "The lining is cheaper than the restriction and easier to pass alone.",
+            "The council asked for one paper to save a second vote and a delay.",
+            "The inspector requires it, and he signs the paper in the same week."
         ],
         "answer": 0,
         "why": "\"One paper, one vote, and the restriction carries the lining through.\"",

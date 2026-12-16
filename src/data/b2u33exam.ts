@@ -137,9 +137,9 @@ export const B2U33_EXAM = [
         "prompt": "In Listening 1, why does Salma write Rami's street instead of his identity number?",
         "options": [
             "Because the papers burned with the flat.",
-            "Because he forgot the number.",
-            "Because the translator is late.",
-            "Because he is not on the list."
+            "Because he forgot the number in the rush.",
+            "Because the translator is late again today.",
+            "Because he is not on the shelter list yet."
         ],
         "answer": 0,
         "why": "\"I have no identity papers. They are in the flat.\" and the flat burned.",
@@ -165,9 +165,9 @@ export const B2U33_EXAM = [
         "prompt": "In Listening 3, why does Mariam refuse to break the cupboard open?",
         "options": [
             "It takes an hour and it keeps the cupboard.",
-            "The blankets are not in it.",
-            "The key is with her.",
-            "The caretaker is coming at seven."
+            "The blankets are not in it any more, she says.",
+            "The key is with her, in the pocket of her coat.",
+            "The caretaker is coming at seven with the key."
         ],
         "answer": 0,
         "why": "\"It takes an hour and it keeps the cupboard.\"",

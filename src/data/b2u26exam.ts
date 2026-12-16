@@ -137,9 +137,9 @@ export const B2U26_EXAM = [
         "prompt": "In Listening 1, what does Mariam say about the bowls that are not straight?",
         "options": [
             "She keeps them, and a collector would keep neither.",
-            "She gives them to the society.",
-            "The kiln broke them.",
-            "She has no cupboard."
+            "She gives them to the society at the end of the year.",
+            "The kiln broke them in the second firing of the week.",
+            "She has no cupboard left in the workshop for them."
         ],
         "answer": 0,
         "why": "\"The straight ones are in the cupboard. These are the ones I keep, and a collector would keep neither.\"",

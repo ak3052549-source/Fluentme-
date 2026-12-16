@@ -137,9 +137,9 @@ export const B2U25_EXAM = [
         "prompt": "In Listening 1, why is the connection lost?",
         "options": [
             "The nine o'clock leaves from a platform that is closed.",
-            "The train is on time and the connection is late.",
-            "The conductor took the wrong ticket.",
-            "The coach leaves from the front."
+            "The train is on time and the connection is running late.",
+            "The conductor took the wrong ticket at the barrier.",
+            "The coach leaves from the front of the station."
         ],
         "answer": 0,
         "why": "\"The nine o'clock departs from four, and four is closed.\"",
@@ -151,9 +151,9 @@ export const B2U25_EXAM = [
         "prompt": "In Listening 2, why is the sign stale?",
         "options": [
             "The works ran over by two hours and nobody changed it.",
-            "The sign was stolen overnight.",
-            "The diversion was cancelled.",
-            "The crossroads moved."
+            "The sign was stolen overnight and nobody put it back.",
+            "The diversion was cancelled at the last minute by the council.",
+            "The crossroads moved to the other side of the junction."
         ],
         "answer": 0,
         "why": "\"The works ran over by two hours, which is why the sign is stale.\"",
@@ -165,9 +165,9 @@ export const B2U25_EXAM = [
         "prompt": "In Listening 3, why did the vouchers run out?",
         "options": [
             "The company did not anticipate a storm this size.",
-            "The desk gave them to the wrong queue.",
-            "The boat took more passengers than usual.",
-            "The vouchers expired at noon by rule."
+            "The desk gave them to the wrong queue at the port.",
+            "The boat took more passengers than usual that morning.",
+            "The vouchers expired at noon under the company's rule."
         ],
         "answer": 0,
         "why": "\"The company did not anticipate the storm.\"",

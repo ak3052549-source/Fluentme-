@@ -151,9 +151,9 @@ export const B2U22_EXAM = [
         "prompt": "In Listening 2, why does the representative say the manager is the problem?",
         "options": [
             "He is a union member and he also decides who goes.",
-            "He refused to attend the meeting.",
-            "He wrote the list himself.",
-            "He is not a member at all."
+            "He refused to attend the meeting on Friday.",
+            "He wrote the list himself and signed it that night.",
+            "He is not a member at all, and never was."
         ],
         "answer": 0,
         "why": "\"The manager, and the manager is a member, which is the problem.\"",
@@ -165,9 +165,9 @@ export const B2U22_EXAM = [
         "prompt": "In Listening 3, what does the chair order the company to produce?",
         "options": [
             "The list and the order of the phone calls.",
-            "An apology in writing.",
-            "The lawyer's notes.",
-            "The settlement figure."
+            "An apology in writing to the representative.",
+            "The lawyer's notes from the first hearing.",
+            "The settlement figure agreed in June last year."
         ],
         "answer": 0,
         "why": "\"Then produce the order.\" The list came with the fourteen days; the order was the chair's to demand.",

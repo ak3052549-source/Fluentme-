@@ -136,10 +136,10 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why can the release still go on Thursday?",
         "options": [
-            "The critical fault was fixed overnight.",
+            "The critical fault was fixed overnight by the team.",
             "They roll out to a small group first and monitor.",
-            "The old phones are not supported.",
-            "The approval came early."
+            "The old phones are not supported in this release.",
+            "The approval came early from the security team."
         ],
         "answer": 1,
         "why": "\"It can go, if we roll out to ten per cent first.\"",
@@ -165,9 +165,9 @@ export const B2U16_EXAM = [
         "prompt": "In Listening 3, what does Nadia ask for?",
         "options": [
             "A second way to send the file, by message.",
-            "A new browser for the old phones.",
-            "The release to be withdrawn.",
-            "More people on the support line."
+            "A new browser that works on the old phones.",
+            "The release to be withdrawn until Monday.",
+            "More people on the support line at night."
         ],
         "answer": 0,
         "why": "\"A second way to send the file, a download by message, for the old phones.\"",

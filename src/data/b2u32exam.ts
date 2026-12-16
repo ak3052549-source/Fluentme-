@@ -151,9 +151,9 @@ export const B2U32_EXAM = [
         "prompt": "In Listening 2, why does Rami reject the first apology?",
         "options": [
             "It is a report about his feelings, not an apology.",
-            "It is too late.",
-            "It does not mention the drawings.",
-            "It is said in front of the room."
+            "It is too late to count as an apology at all.",
+            "It does not mention the drawings he lost.",
+            "It is said in front of the whole room, not to him."
         ],
         "answer": 0,
         "why": "\"That is not an apology, that is a report about my feelings.\"",

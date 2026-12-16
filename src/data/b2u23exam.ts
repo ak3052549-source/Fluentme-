@@ -137,9 +137,9 @@ export const B2U23_EXAM = [
         "prompt": "In Listening 1, what is the error in the rota?",
         "options": [
             "One name appears twice on Friday and one not at all on Monday.",
-            "Two people are on the same shift.",
-            "The senior person was left off.",
-            "Friday and Monday are swapped."
+            "Two people are on the same shift on Friday night and Monday.",
+            "The senior person was left off the rota entirely for a week.",
+            "Friday and Monday are swapped on the printed rota on the wall."
         ],
         "answer": 0,
         "why": "\"There is one name on Friday twice and one name on Monday not at all.\"",
@@ -151,9 +151,9 @@ export const B2U23_EXAM = [
         "prompt": "In Listening 2, why does Hana move the learner from Friday to Monday?",
         "options": [
             "Monday is quiet, and quiet is where you learn.",
-            "Friday is the learner's day off.",
-            "The supervisor refused to sign Friday.",
-            "The rota changed overnight."
+            "Friday is the learner's day off in the rota.",
+            "The supervisor refused to sign the Friday shift.",
+            "The rota changed overnight and nobody told her."
         ],
         "answer": 0,
         "why": "\"Monday is quiet and Friday is not, and quiet days are where the improvement shows.\"",
@@ -165,9 +165,9 @@ export const B2U23_EXAM = [
         "prompt": "In Listening 3, what does Hana ask for before accepting the post?",
         "options": [
             "The first month's responsibilities written down.",
-            "A higher salary.",
-            "Fewer meetings.",
-            "The rota changed before she starts."
+            "A higher salary and a title to match the work.",
+            "Fewer meetings in the first month of the post.",
+            "The rota changed before she starts in the post."
         ],
         "answer": 0,
         "why": "\"I want it, and I want the first month written down.\"",

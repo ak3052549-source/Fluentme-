@@ -136,10 +136,10 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what happens if the catering is late?",
         "options": [
-            "The evening is cancelled.",
+            "The evening is cancelled and the tickets are refunded.",
             "They go ahead with the second session and eat afterwards.",
-            "The interval is cancelled.",
-            "The catering is sent back."
+            "The interval is cancelled and the food is served then.",
+            "The catering is sent back and the second session is cut."
         ],
         "answer": 1,
         "why": "\"If the catering is late, we go ahead with the second session and eat after.\"",
@@ -164,10 +164,10 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does Huda decide about the questions and the thanks?",
         "options": [
-            "She cuts both.",
+            "She cuts both the thanks and the questions entirely.",
             "She keeps the thanks and cuts the questions to two.",
-            "She cuts the thanks and keeps the questions.",
-            "She moves both to the interval."
+            "She cuts the thanks and keeps the questions as they are.",
+            "She moves both to the interval and shortens them."
         ],
         "answer": 1,
         "why": "\"The thanks stay, the questions go to two.\"",

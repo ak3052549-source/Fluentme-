@@ -137,9 +137,9 @@ export const B2U21_EXAM = [
         "prompt": "In Listening 1, what does the interviewer catch the minister doing?",
         "options": [
             "Giving a second date after giving a first.",
-            "Refusing to answer at all.",
-            "Reading from the letter.",
-            "Blaming the interviewer."
+            "Refusing to answer the question at all.",
+            "Reading the answer from the letter.",
+            "Blaming the interviewer for the delay."
         ],
         "answer": 0,
         "why": "\"That is the second date you have given.\" then \"We knew on Wednesday.\"",
@@ -151,9 +151,9 @@ export const B2U21_EXAM = [
         "prompt": "In Listening 2, what does the deputy concede?",
         "options": [
             "That there was one letter, dated the ninth.",
-            "That the letter decided the matter.",
-            "That he wrote the letter.",
-            "That no letter exists."
+            "That the letter decided the matter on its own.",
+            "That he wrote and signed the letter himself.",
+            "That no letter exists at all in the file."
         ],
         "answer": 0,
         "why": "\"One letter, one date, and a refusal for four days.\"",
@@ -165,9 +165,9 @@ export const B2U21_EXAM = [
         "prompt": "In Listening 3, what would end the story, according to the correspondent?",
         "options": [
             "One date, on the record, from the minister.",
-            "A written apology.",
-            "A second correction.",
-            "Nothing; the story is over."
+            "A written apology from the ministry, printed.",
+            "A second correction printed in the same paper.",
+            "Nothing at all; the story is over already."
         ],
         "answer": 0,
         "why": "\"One date, on the record, from the minister.\"",

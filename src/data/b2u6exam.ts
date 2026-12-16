@@ -135,10 +135,10 @@ export const B2U6_EXAM = [
     "en": true,
     "prompt": "In Listening 1, what does Hala say is the real barrier?",
     "options": [
-      "The number of invoices.",
+      "The number of invoices that arrive before the weekend.",
       "The supervision that is taking Omar's mornings.",
-      "The client's calls.",
-      "The open-plan desk."
+      "The client's calls at the end of every working day.",
+      "The open-plan desk that gives him no quiet hour."
     ],
     "answer": 1,
     "why": "\"That is the barrier, not the invoices. Supervision is taking your mornings.\"",
@@ -149,10 +149,10 @@ export const B2U6_EXAM = [
     "en": true,
     "prompt": "In Listening 2, why does Omar refuse to promise Friday?",
     "options": [
-      "He wants a longer holiday.",
+      "He wants a longer holiday before the figures arrive.",
       "The figures have not arrived and a margin is not a promise.",
-      "The client changed the format.",
-      "He has no consultant."
+      "The client changed the format of the report at short notice.",
+      "He has no consultant free to check the margin this week."
     ],
     "answer": 1,
     "why": "\"Because a margin is not a promise.\"",
@@ -163,10 +163,10 @@ export const B2U6_EXAM = [
     "en": true,
     "prompt": "In Listening 3, what does Omar say the problem was with the new starters?",
     "options": [
-      "They need more training in writing.",
-      "They are leaving the company.",
+      "They need more training in writing before the next release.",
+      "They are leaving the company for a better paid job in March.",
       "He gave them five hours of supervision a day when one was enough.",
-      "They changed the spreadsheet format."
+      "They changed the spreadsheet format without telling him first."
     ],
     "answer": 2,
     "why": "\"One hour of supervision a day is enough, and I gave them five.\"",
