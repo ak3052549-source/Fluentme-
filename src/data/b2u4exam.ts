@@ -169,10 +169,10 @@ export const B2U4_EXAM = [
     "en": true,
     "prompt": "In Listening 3, what did Nour want to be at fifteen?",
     "options": [
-      "A nurse.",
-      "A teacher.",
+      "A nurse at the hospital.",
+      "A teacher at her school.",
       "A photographer.",
-      "A pilot."
+      "A pilot for a small airline."
     ],
     "answer": 2,
     "why": "\"My aspiration at fifteen was to be a photographer.\"",

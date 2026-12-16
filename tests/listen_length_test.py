@@ -27,7 +27,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
 MARGIN = 5
-MIN_KEY = 30
+MIN_KEY = 20
 
 
 def exam_items():

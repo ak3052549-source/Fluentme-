@@ -136,10 +136,10 @@ export const B2U12_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why is the amount left smaller than last month?",
         "options": [
-            "They spent more on food.",
-            "The salary came late.",
+            "They spent more on food this month.",
+            "The salary came late in the month.",
             "The electricity bill went up.",
-            "The rent was raised."
+            "The rent was raised in April."
         ],
         "answer": 2,
         "why": "\"Less because the electricity went up, not because we spent more.\"",

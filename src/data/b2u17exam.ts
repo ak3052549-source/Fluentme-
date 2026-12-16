@@ -151,9 +151,9 @@ export const B2U17_EXAM = [
         "prompt": "In Listening 2, what does the inspector write down first?",
         "options": [
             "No access to the meter room.",
-            "A dirty tank.",
-            "A missing meter.",
-            "A wrong reading."
+            "A tank that is not clean.",
+            "A meter missing from the wall.",
+            "A reading off the wrong dial."
         ],
         "answer": 0,
         "why": "\"The meter room has been locked since March.\" then \"I write it down as no access\".",
