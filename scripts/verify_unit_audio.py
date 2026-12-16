@@ -194,8 +194,16 @@ def _punct(text):
     """Punctuation is not sound. The recogniser writes its own commas, drops
     apostrophes and ends sentences its own way, and none of that is the clip
     saying something different, so it is stripped from both sides before either
-    is phonemised. A rule, not an allowance."""
-    text = PUNCT.sub(' ', text or '')
+    is phonemised. A rule, not an allowance.
+
+    An apostrophe before a final s is inside the word, not between two words.
+    The strip below turns every other apostrophe into a space, which is right for
+    a quote mark but wrong here: it made the possessive "speaker's" read as
+    "speaker s", and the phonemiser then pronounced the letter, while the plural
+    possessive "speakers'" lost only its trailing mark. The two spellings are one
+    sound, and B2U8's first line failed on that and nothing else."""
+    text = re.sub(r"(?<=[A-Za-z])'s\b", 's', text or '')
+    text = PUNCT.sub(' ', text)
     return re.sub(r'\s+', ' ', text).strip()
 
 

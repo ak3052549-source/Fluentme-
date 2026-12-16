@@ -18179,13 +18179,13 @@ var B2U8_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Technical is on it. The amplifier is on, and the lighting check is at six.",
-				"ar": "القسم التقني يعمل عليه. مضخّم الصوت يعمل، وفحص الإضاءة في السادسة."
+				"en": "Technical is on it. The amplifier is on, and every slide is loaded.",
+				"ar": "التقني يعمل على ذلك. مكبر الصوت يعمل، وكل شريحة عرض محمّلة."
 			},
 			{
 				"who": "A",
-				"en": "Good. The arrangement for entry is one door in, the north one, and the south door stays closed.",
-				"ar": "جيد. ترتيب الدخول باب واحد، الشمالي، ويبقى الباب الجنوبي مغلقًا."
+				"en": "Good. The arrangement for entry is one door in, the north one, and security will stand at the south door.",
+				"ar": "جيد. ترتيب الدخول باب واحد للدخول، الشمالي، والأمن سيقف عند الباب الجنوبي."
 			},
 			{
 				"who": "B",
@@ -18219,8 +18219,8 @@ var B2U8_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The leaflets for next month are at the door, on the small table.",
-				"ar": "منشورات الشهر القادم عند الباب، على الطاولة الصغيرة."
+				"en": "The display for next month is at the door, on the small table.",
+				"ar": "عرض الشهر القادم عند الباب، على الطاولة الصغيرة."
 			},
 			{
 				"who": "A",
@@ -18259,8 +18259,8 @@ var B2U8_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "And if the rain comes, the outdoor part does not go ahead at all.",
-				"ar": "وإن جاء المطر، لا يمضي الجزء الخارجي إطلاقًا."
+				"en": "And if the rain comes, the permit does not cover the outdoor part at all.",
+				"ar": "وإن جاء المطر، فالترخيص لا يغطي الجزء الخارجي إطلاقًا."
 			},
 			{
 				"who": "A",
@@ -18323,13 +18323,13 @@ var B2U8_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Safety first, and the supervisor will check the two exits at ten to seven.",
-				"ar": "السلامة أولًا، وسيفحص المشرف المخرجين في السابعة إلا عشر دقائق."
+				"en": "Safety first, and the supervisor will check the two exits and the facilities at ten to seven.",
+				"ar": "السلامة أولًا، والمشرف سيتحقق من المخرجين والمرافق في العاشرة إلا عشر دقائق."
 			},
 			{
 				"who": "A",
-				"en": "Also, the workshop group is arriving together and they will want to sit as one.",
-				"ar": "كذلك مجموعة الورشة تصل معًا وستريد الجلوس في مكان واحد."
+				"en": "Also, the workshop group is arriving together, and I will facilitate their seating as one block.",
+				"ar": "أيضًا، مجموعة الورشة تصل معًا، وسأسهّل جلوسهم ككتلة واحدة."
 			},
 			{
 				"who": "B",
@@ -18412,8 +18412,8 @@ var B2U8_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The supervisor wants the hall clear by ten, and the catering leaves at ten.",
-				"ar": "يريد المشرف أن تكون القاعة خالية في العاشرة، وتقديم الطعام يغادر في العاشرة."
+				"en": "The supervisor wants the closure of the hall by ten, and the catering leaves at ten.",
+				"ar": "المشرف يريد إغلاق القاعة في العاشرة، والتموين يغادر في العاشرة."
 			},
 			{
 				"who": "A",
@@ -86714,9 +86714,9 @@ var DLG_AUDIO = {
 	D120: "/assets/D120-iMIPJTWz.mp3",
 	D121: "/assets/D121-BEgf56k5.mp3",
 	D122: "/assets/D122-CQGtz1ze.mp3",
-	D117: "/assets/D117-CMFyV9wh.mp3",
-	D118: "/assets/D118-BCmqiIXk.mp3",
-	D119: "/assets/D119-DR73fMw9.mp3",
+	D117: "/assets/D117-DUe_zJ-b.mp3",
+	D118: "/assets/D118-BvnGoosb.mp3",
+	D119: "/assets/D119-BxppzYcV.mp3",
 	D114: "/assets/D114-Cmb7VNdC.mp3",
 	D115: "/assets/D115-6E18Q2yi.mp3",
 	D116: "/assets/D116-D_4OYQvP.mp3",

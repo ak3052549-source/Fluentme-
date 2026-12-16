@@ -111,15 +111,15 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 _Twenty minutes before the doors. One microphone still in its box, and a hall that holds two hundred people with two hundred and ten names on the list._
 
 1. Huda: The doors are due to open in twenty minutes and the microphone is still in the box. | من المقرّر أن تُفتح الأبواب بعد عشرين دقيقة والميكروفون ما زال في صندوقه.
-2. Karim: Technical is on it. The amplifier is on, and the lighting check is at six. | القسم التقني يعمل عليه. مضخّم الصوت يعمل، وفحص الإضاءة في السادسة.
-3. Huda: Good. The arrangement for entry is one door in, the north one, and the south door stays closed. | جيد. ترتيب الدخول باب واحد، الشمالي، ويبقى الباب الجنوبي مغلقًا.
+2. Karim: Technical is on it. The amplifier is on, and every slide is loaded. | التقني يعمل على ذلك. مكبر الصوت يعمل، وكل شريحة عرض محمّلة.
+3. Huda: Good. The arrangement for entry is one door in, the north one, and security will stand at the south door. | جيد. ترتيب الدخول باب واحد للدخول، الشمالي، والأمن سيقف عند الباب الجنوبي.
 4. Karim: Two of my students will usher from six thirty, and they have the register. | طالبان من طلابي سيُدخلان الناس من السادسة والنصف، ومعهما السجل.
 5. Huda: The capacity is two hundred, and the register has two hundred and ten names. | السعة مئتا شخص، وفي السجل مئتان وعشرة أسماء.
 6. Karim: Then we count at the door, and whoever comes without a name waits outside. | إذن نعدّ عند الباب، ومن يأتي بلا اسم ينتظر في الخارج.
 7. Huda: Not outside. The stall is there, and the book table blocks the way. | لا في الخارج. الكشك هناك، وطاولة الكتب تسدّ الطريق.
 8. Karim: Move the stall to the back room, beside the refreshments. | انقل الكشك إلى الغرفة الخلفية، بجانب المرطّبات.
 9. Huda: That works. And the handout goes on every seat before they come in. | هذا يناسب. والورقة الموزَّعة تُوضع على كل مقعد قبل أن يدخلوا.
-10. Karim: The leaflets for next month are at the door, on the small table. | منشورات الشهر القادم عند الباب، على الطاولة الصغيرة.
+10. Karim: The display for next month is at the door, on the small table. | عرض الشهر القادم عند الباب، على الطاولة الصغيرة.
 11. Huda: The opening is at seven sharp. Two speeches, eight minutes each, no more. | الافتتاح في السابعة تمامًا. خطابان، ثماني دقائق لكل واحد، لا أكثر.
 12. Karim: Who is briefed on the timing? | من اطّلع على التوقيت؟
 13. Huda: The supervisor knows, and I will stand at the side with the microphone. | المشرف يعرف، وسأقف على الجانب بالميكروفون.
@@ -127,7 +127,7 @@ _Twenty minutes before the doors. One microphone still in its box, and a hall th
 15. Huda: Then we take ten from the front rows during the interval, not before. | إذن نأخذ عشرة من الصفوف الأمامية في الفاصل، لا قبل ذلك.
 16. Karim: The interval is at eight. The catering is due to arrive at seven thirty. | الفاصل في الثامنة. من المقرّر أن يصل تقديم الطعام في السابعة والنصف.
 17. Huda: If the catering is late, we go ahead with the second session and eat after. | إن تأخّر تقديم الطعام، نمضي في الجلسة الثانية ونأكل بعدها.
-18. Karim: And if the rain comes, the outdoor part does not go ahead at all. | وإن جاء المطر، لا يمضي الجزء الخارجي إطلاقًا.
+18. Karim: And if the rain comes, the permit does not cover the outdoor part at all. | وإن جاء المطر، فالترخيص لا يغطي الجزء الخارجي إطلاقًا.
 19. Huda: Then it is cancelled at the door, with a note on the leaflet. | إذن يُلغى عند الباب، مع ملاحظة على المنشور.
 20. Karim: Understood. I will kick off at seven, and you take over after the first speech. | مفهوم. سأبدأ في السابعة، وأنتِ تكمّلين بعد الخطاب الأول.
 
@@ -142,8 +142,8 @@ _Ten to seven. The front rows are filling with the wrong people, the aisle has b
 6. Huda: There are two copies. Put the second one at the north door. | هناك نسختان. ضع الثانية عند الباب الشمالي.
 7. Karim: Done. Now the aisle: a wheelchair is coming at seven, and the boxes are in it. | تمّ. والآن الممر: كرسي متحرك سيأتي في السابعة، والصناديق في الممر.
 8. Huda: Move the boxes behind the screen, and leave the aisle clear from the door to the front. | انقل الصناديق خلف الشاشة، واترك الممر خاليًا من الباب إلى المقدّمة.
-9. Karim: Safety first, and the supervisor will check the two exits at ten to seven. | السلامة أولًا، وسيفحص المشرف المخرجين في السابعة إلا عشر دقائق.
-10. Huda: Also, the workshop group is arriving together and they will want to sit as one. | كذلك مجموعة الورشة تصل معًا وستريد الجلوس في مكان واحد.
+9. Karim: Safety first, and the supervisor will check the two exits and the facilities at ten to seven. | السلامة أولًا، والمشرف سيتحقق من المخرجين والمرافق في العاشرة إلا عشر دقائق.
+10. Huda: Also, the workshop group is arriving together, and I will facilitate their seating as one block. | أيضًا، مجموعة الورشة تصل معًا، وسأسهّل جلوسهم ككتلة واحدة.
 11. Karim: Then I will keep the last three rows for them and tell them where to come in. | إذن سأحفظ الصفوف الثلاثة الأخيرة لهم وأخبرهم من أين يدخلون.
 12. Huda: Ask them to come in quietly, because the first speech has started by then. | اطلب منهم أن يدخلوا بهدوء، لأن الخطاب الأول يكون قد بدأ حينها.
 13. Karim: The applause after the first speech was long, and it pushed the timing. | كان التصفيق بعد الخطاب الأول طويلًا، وقد أخّر التوقيت.
@@ -162,7 +162,7 @@ _Nine o'clock. The last session is late, the chairs are waiting, and the note fo
 1. Huda: We wrap up at nine, and the last session is running five minutes late. | ننهي في التاسعة، والجلسة الأخيرة متأخرة خمس دقائق.
 2. Karim: Do we cut the questions or the thanks? | هل نقصّ الأسئلة أم الشكر؟
 3. Huda: The thanks stay, the questions go to two. The grant was given for the evening, not for the speeches. | الشكر يبقى، والأسئلة تُقصّ إلى اثنين. المنحة كانت لهذه الأمسية، لا للخطابات.
-4. Karim: The supervisor wants the hall clear by ten, and the catering leaves at ten. | يريد المشرف أن تكون القاعة خالية في العاشرة، وتقديم الطعام يغادر في العاشرة.
+4. Karim: The supervisor wants the closure of the hall by ten, and the catering leaves at ten. | المشرف يريد إغلاق القاعة في العاشرة، والتموين يغادر في العاشرة.
 5. Huda: Then the chairs go first, and the amplifier last. | إذن الكراسي أولًا، ومضخّم الصوت أخيرًا.
 6. Karim: The applause at the end will wake the neighbours if we keep the doors open. | سوق التصفيق في النهاية الجيران إن أبقينا الأبواب مفتوحة.
 7. Huda: Close the south door before the last speech, and keep the north one open. | أغلق الباب الجنوبي قبل الخطاب الأخير، وأبقِ الشمالي مفتوحًا.
