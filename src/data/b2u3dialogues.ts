@@ -100,8 +100,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is the mature part. I try too hard to fit in, and that is my problem.",
-                "ar": "هذا هو الجزء الناضج. أحاول أن أندمج أكثر من اللازم، وهذه مشكلتي."
+                "en": "That is the mature way to do it. I try too hard to fit in, and that is my problem.",
+                "ar": "هذه هي الطريقة الناضجة للقيام بذلك. أحاول أن أندمج أكثر من اللازم، وهذه مشكلتي."
             },
             {
                 "who": "C",
@@ -139,8 +139,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It does, and I start at seven tomorrow. It is a distraction, and I can't sleep through it.",
-                "ar": "يصل، وأنا أبدأ في السابعة غدًا. إنه تشتيت، ولا أستطيع النوم بسببه."
+                "en": "It does, and I start at seven tomorrow. It is a distraction, and I have not slept properly all week.",
+                "ar": "يصل، وأنا أبدأ في السابعة غدًا. إنه تشتيت، ولم أنم جيدًا طوال الأسبوع."
             },
             {
                 "who": "B",

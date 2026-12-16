@@ -71,8 +71,8 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That stain came from the last tenant. We cleaned the carpet after they moved out, but the mark stayed.",
-                "ar": "تلك البقعة من المستأجر السابق. نظّفنا السجادة بعد خروجه، لكن الأثر بقي."
+                "en": "That stain came from the last tenant. We cleaned the carpet after they moved out, but the mark is still there.",
+                "ar": "تلك البقعة من المستأجر السابق. نظّفنا السجادة بعد خروجه، لكن الأثر لا يزال موجودًا."
             },
             {
                 "who": "B",
@@ -91,8 +91,8 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "No pets, and no rentals of less than six months. They want a long-term tenant.",
-                "ar": "لا حيوانات، ولا إيجار لأقل من ستة أشهر. يريدون مستأجرًا طويل الأمد."
+                "en": "No pets, and no tenancies under six months. They want a long-term tenant.",
+                "ar": "لا حيوانات، ولا عقود إيجار أقل من ستة أشهر. يريدون مستأجرًا طويل الأمد."
             },
             {
                 "who": "B",
@@ -106,8 +106,8 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Then we would like to see it once more before we withdraw or confirm.",
-                "ar": "إذن نريد رؤيتها مرة أخرى قبل أن نسحب أو نؤكّد."
+                "en": "Then we would like to see it once more before we decide to withdraw.",
+                "ar": "إذن نريد رؤيتها مرة أخرى قبل أن نقرّر الانسحاب."
             }
         ]
     },
