@@ -11,12 +11,12 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The copy finished at two, and the checks are running on it now.",
-                "ar": "انتهت النسخة الثانية، والفحوص تعمل عليها الآن."
+                "ar": "النسخة انتهت في الثانية، والفحوص تعمل عليها الآن."
             },
             {
                 "who": "B",
                 "en": "How many faults so far?",
-                "ar": "كم عيبًا حتى الآن؟"
+                "ar": "وكم عطلًا حتى الآن؟"
             },
             {
                 "who": "A",
@@ -26,32 +26,32 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Which one is critical?",
-                "ar": "أيها الحرج؟"
+                "ar": "وأيها الحرج؟"
             },
             {
                 "who": "A",
                 "en": "The crash on the old phones. It happens when the form has more than four fields.",
-                "ar": "الانهيار على الهواتف القديمة. يحدث حين يكون في النموذج أكثر من أربعة حقول."
+                "ar": "الانهيار على الهواتف القديمة. يحدث حين تكون في الاستمارة أكثر من أربعة حقول."
             },
             {
                 "who": "B",
                 "en": "Then the release does not go on Thursday.",
-                "ar": "إذن الإطلاق لا يمضي الخميس."
+                "ar": "إذن الإصدار لا يخرج الخميس."
             },
             {
                 "who": "A",
                 "en": "It can go, if we roll out to ten per cent first.",
-                "ar": "يمكن أن يمضي، إن طرحنا لعشرة في المئة أولًا."
+                "ar": "يمكن أن يخرج، إن طرحناه لعشرة بالمئة أولًا."
             },
             {
                 "who": "B",
                 "en": "Ten per cent is four hundred people, and the old phones are most of them.",
-                "ar": "عشرة في المئة أربعمئة شخص، والهواتف القديمة معظمهم."
+                "ar": "عشرة بالمئة أربعمئة شخص، والهواتف القديمة معظمهم."
             },
             {
                 "who": "A",
-                "en": "Then five per cent, and we monitor the queue for an hour.",
-                "ar": "إذن خمسة في المئة، ونراقب الطابور ساعة."
+                "en": "Then five per cent, and we watch for an incident before we raise it.",
+                "ar": "إذن خمسة بالمئة، ونراقب أي حادث قبل أن نرفعه."
             },
             {
                 "who": "B",
@@ -66,17 +66,17 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Bring them in tomorrow morning, before the release, not after.",
-                "ar": "استعن بهم صباح الغد، قبل الإطلاق لا بعده."
+                "ar": "أحضرهم غدًا صباحًا، قبل الإصدار لا بعده."
             },
             {
                 "who": "A",
                 "en": "I will. And the patch for the form?",
-                "ar": "سأفعل. وتحديث النموذج؟"
+                "ar": "سأفعل. والتصحيح للاستمارة؟"
             },
             {
                 "who": "B",
                 "en": "Two lines, and it needs approval, which takes a week.",
-                "ar": "سطران، ويحتاج موافقة، والموافقة تأخذ أسبوعًا."
+                "ar": "سطران، ويحتاج موافقة، والموافقة تستغرق أسبوعًا."
             },
             {
                 "who": "A",
@@ -86,17 +86,17 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "A week for two lines that touch the form everyone uses.",
-                "ar": "أسبوع لسطرين يمسّان النموذج الذي يستخدمه الجميع."
+                "ar": "أسبوع لسطرين يمسّان الاستمارة التي يستخدمها الجميع."
             },
             {
                 "who": "A",
-                "en": "Then we release without it and warn the old phones.",
-                "ar": "إذن نطلق بدونه وننبّه الهواتف القديمة."
+                "en": "Then we release without it, and we set an alert on the old phones.",
+                "ar": "إذن نصدر بدونه، ونضع تنبيهًا على الهواتف القديمة."
             },
             {
                 "who": "B",
-                "en": "A warning is not a fix.",
-                "ar": "التحذير ليس إصلاحًا."
+                "en": "An alert is not a fix.",
+                "ar": "التنبيه ليس إصلاحًا."
             },
             {
                 "who": "A",
@@ -105,8 +105,8 @@ export const B2U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Write the warning in Arabic and English, and I will read both.",
-                "ar": "اكتب التحذير بالعربية والإنجليزية، وسأقرأ الاثنين."
+                "en": "Write the alert in Arabic and English, and I will read both.",
+                "ar": "اكتب التنبيه بالعربية والإنجليزية، وسأقرأ الاثنين."
             }
         ]
     },
@@ -130,27 +130,27 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then at nine we roll out to five per cent.",
-                "ar": "إذن التاسعة نطرح لخمسة في المئة."
+                "ar": "إذن في التاسعة نطرح لخمسة بالمئة."
             },
             {
                 "who": "A",
                 "en": "At nine you will be watching the queue, and I will be on the phones.",
-                "ar": "التاسعة ستكون تراقب الطابور، وأنا سأكون على الهواتف."
+                "ar": "في التاسعة أنت تراقب الصف، وأنا على الهواتف."
             },
             {
                 "who": "B",
                 "en": "Who else is on?",
-                "ar": "ومن أيضًا؟"
+                "ar": "ومن أيضًا في الخدمة؟"
             },
             {
                 "who": "A",
-                "en": "Nadia, for the support line, and one developer on the database.",
-                "ar": "نادية، لخط الدعم، ومطوّر واحد على قاعدة البيانات."
+                "en": "Nadia, for the support line, and one developer on the hardware.",
+                "ar": "نادية لخط الدعم، ومطوّر واحد على العتاد."
             },
             {
                 "who": "B",
                 "en": "Nine. Go.",
-                "ar": "التاسعة. ابدأوا."
+                "ar": "التاسعة. ابدأ."
             },
             {
                 "who": "A",
@@ -160,12 +160,12 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The queue is normal. Keep it at five for another ten minutes.",
-                "ar": "الطابور طبيعي. أبقوه على خمسة عشر دقائق أخرى."
+                "ar": "الصف طبيعي. أبقِه عند خمسة عشر دقائق أخرى."
             },
             {
                 "who": "A",
                 "en": "Ten minutes. Now twenty per cent.",
-                "ar": "عشر دقائق. الآن عشرون في المئة."
+                "ar": "عشر دقائق. الآن عشرون بالمئة."
             },
             {
                 "who": "B",
@@ -179,13 +179,13 @@ export const B2U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "From two hundred milliseconds to four hundred. Not critical, but not normal.",
-                "ar": "من مئتي ميلي ثانية إلى أربعمئة. ليس حرجًا، لكنه ليس طبيعيًا."
+                "en": "From two hundred milliseconds to four hundred. The speed is not critical, but it is not normal.",
+                "ar": "من مئتي ميلي ثانية إلى أربعمئة. السرعة ليست حرجة، لكنها ليست طبيعية."
             },
             {
                 "who": "A",
                 "en": "The database is doing the migration again?",
-                "ar": "هل قاعدة البيانات تنفّذ الترحيل مرة أخرى؟"
+                "ar": "هل قاعدة البيانات تعيد الترحيل؟"
             },
             {
                 "who": "B",
@@ -195,17 +195,17 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then it is us, not the release.",
-                "ar": "إذن المشكلة عندنا، لا في الإطلاق."
+                "ar": "إذن هو منّا لا من الإصدار."
             },
             {
                 "who": "B",
-                "en": "It is us. Hold at twenty and I will check from home.",
-                "ar": "إنها عندنا. أبقوه على عشرين وسأفحص من المنزل."
+                "en": "It is us. Hold at twenty and I will check from home, and tell the team to look out for the queue.",
+                "ar": "هو منّا. أبقِه عند عشرين وسأتحقق من البيت، وقل للفريق أن يراقب الصف."
             },
             {
                 "who": "A",
                 "en": "Holding. And the status page?",
-                "ar": "ثابتون. وصفحة الحالة؟"
+                "ar": "مُبقى. وصفحة الحالة؟"
             },
             {
                 "who": "B",
@@ -214,8 +214,8 @@ export const B2U16_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "\"Slow response for twenty minutes. Cause: office network. Not the release.\"",
-                "ar": "«استجابة بطيئة عشرين دقيقة. السبب: شبكة المكتب. لا الإطلاق.»"
+                "en": "Slow response for twenty minutes. Cause: office network. Not the release.",
+                "ar": "استجابة بطيئة عشرين دقيقة. السبب: شبكة المكتب. لا الإصدار."
             },
             {
                 "who": "B",
@@ -234,17 +234,17 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Two hundred calls yesterday, and eleven today.",
-                "ar": "مئتا اتصال أمس، وأحد عشر اليوم."
+                "ar": "مئتا مكالمة أمس، وإحدى عشرة اليوم."
             },
             {
                 "who": "B",
                 "en": "Eleven is adoption, not failure.",
-                "ar": "أحد عشر تبنٍّ، لا فشل."
+                "ar": "إحدى عشرة يعني تبنّيًا لا فشلًا."
             },
             {
                 "who": "C",
                 "en": "Nine of the eleven are the same thing: they cannot upload the file.",
-                "ar": "تسعة من الأحد عشر الشيء نفسه: لا يستطيعون رفع الملف."
+                "ar": "تسع من الإحدى عشرة هي الشيء نفسه: لا يستطيعون رفع الملف."
             },
             {
                 "who": "B",
@@ -259,22 +259,22 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then the form is not compatible with it, and we knew that.",
-                "ar": "إذن النموذج غير متوافق معه، وكنا نعرف ذلك."
+                "ar": "إذن الاستمارة غير متوافقة معه، وكنا نعرف."
             },
             {
                 "who": "C",
                 "en": "We knew it and we released anyway.",
-                "ar": "كنا نعرف وأطلقنا على أي حال."
+                "ar": "عرفنا وأصدرنا على أي حال."
             },
             {
                 "who": "B",
                 "en": "We released with a warning.",
-                "ar": "أطلقنا مع تحذير."
+                "ar": "أصدرنا مع تنبيه."
             },
             {
                 "who": "C",
                 "en": "A warning nobody reads is a silence.",
-                "ar": "التحذير الذي لا يقرأه أحد صمت."
+                "ar": "التنبيه الذي لا يقرأه أحد صمت."
             },
             {
                 "who": "B",
@@ -283,8 +283,8 @@ export const B2U16_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "A second way to send the file, by message, for the old phones.",
-                "ar": "طريقة ثانية لإرسال الملف، بالرسائل، للهواتف القديمة."
+                "en": "A second way to send the file, a download by message, for the old phones.",
+                "ar": "طريقة ثانية لإرسال الملف، تنزيل عبر رسالة، للهواتف القديمة."
             },
             {
                 "who": "B",
@@ -293,53 +293,53 @@ export const B2U16_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "It is smaller than a hundred calls a day.",
-                "ar": "إنه أصغر من مئة اتصال في اليوم."
+                "en": "It is smaller than a hundred calls a day, and the page has to be accessible on a small screen.",
+                "ar": "إنه أصغر من مئة مكالمة في اليوم، والصفحة يجب أن تكون متاحة على شاشة صغيرة."
             },
             {
                 "who": "B",
                 "en": "Bring it into the next sprint, and I will say yes or no on Monday.",
-                "ar": "أدمجه في الدورة القادمة، وسأقول نعم أو لا الاثنين."
+                "ar": "أدخله في الدورة القادمة، وسأقول نعم أو لا الاثنين."
             },
             {
                 "who": "C",
                 "en": "And the three faults we did not resolve?",
-                "ar": "والعيوب الثلاثة التي لم نحلّها؟"
+                "ar": "والأعطال الثلاثة التي لم نحلها؟"
             },
             {
                 "who": "B",
                 "en": "Two are permanent in the next release, and one stays open.",
-                "ar": "اثنان يُصلحان نهائيًا في الإطلاق القادم، وواحد يبقى مفتوحًا."
+                "ar": "اثنان دائميان في الإصدار القادم، وواحد يبقى مفتوحًا."
             },
             {
                 "who": "C",
                 "en": "Which one stays open?",
-                "ar": "أيها يبقى مفتوحًا؟"
+                "ar": "وأيها يبقى مفتوحًا؟"
             },
             {
                 "who": "B",
-                "en": "The icon that moved. Nobody can explain it, and nobody is hurt by it.",
-                "ar": "الأيقونة التي تحركت. لا أحد يفسّرها، ولا أحد يتضرر منها."
+                "en": "The icon that moved. Nobody can explain it, nobody is hurt by it, and the stability of the rest is not in question.",
+                "ar": "الأيقونة التي تحرّكت. لا أحد يفسّرها، ولا أحد يتضرر منها، واستقرار الباقي ليس موضع سؤال."
             },
             {
                 "who": "C",
                 "en": "And privacy? The question came twice.",
-                "ar": "والخصوصية؟ جاء السؤال مرتين."
+                "ar": "والخصوصية؟ السؤال جاء مرتين."
             },
             {
                 "who": "B",
-                "en": "The answer is one page: the data stays on the server in Cairo, and the copy is deleted after a week.",
-                "ar": "الجواب صفحة واحدة: البيانات تبقى على الخادم في القاهرة، والنسخة تُحذف بعد أسبوع."
+                "en": "The answer is one page: the data stays on the server in Cairo, and the connection is secure.",
+                "ar": "الجواب صفحة واحدة: البيانات تبقى على الخادم في القاهرة، والاتصال آمن."
             },
             {
                 "who": "C",
                 "en": "I will send that page to everyone who asked.",
-                "ar": "سأرسل تلك الصفحة لكل من سأل."
+                "ar": "سأرسل تلك الصفحة إلى كل من سأل."
             },
             {
                 "who": "B",
-                "en": "And put it in the application itself, so the next person does not have to ask.",
-                "ar": "وضعها في التطبيق نفسه، حتى لا يضطر الشخص القادم إلى السؤال."
+                "en": "And put it in the application itself, so the next person does not have to ask for assistance.",
+                "ar": "وضعها في التطبيق نفسه، حتى لا يضطر القادم إلى طلب المساعدة."
             }
         ]
     }
