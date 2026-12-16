@@ -38,6 +38,7 @@ for t in \
     spine_accounting_test \
     dialogue_parity_test \
     listen_quote_test \
+    exam_quote_test \
     b2u1_pilot_test \
     placement_key_test \
     placement_test \
