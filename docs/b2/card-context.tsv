@@ -1,6 +1,6 @@
 # Snapshot of the coverage tool, not an authority. Regenerate with
 # python3 tests/card_context_test.py --write-baseline; the gate fails
-# when this file and the tool disagree. Written at 2026-12-16 07:15 from 110c6cf.
+# when this file and the tool disagree. Written at 2026-12-16 07:23 from 4e55e97.
 unit	cards	unmet	unmet_cards
 a2u1	44	0	
 a2u2	44	0	
@@ -32,7 +32,7 @@ b2u18	36	23	breakdown, freeze, plug, jam, stuck, damaged, mend, bulb, kettle, di
 b2u19	35	12	origin, footnote, journalism, edit, accuracy, inaccurate, unreliable, originality, authoritative, originate, find out, seek out
 b2u2	36	0	
 b2u20	35	22	announce, statement, media, broadcast, broadcaster, witness, interviewee, immediate, unofficial, allegation, doubtful, discredit, trustworthy, suppress, manipulate, exaggerate, exaggeration, unbelievable, undoubtedly, outbreak, breakthrough, come out
-b2u21	35	26	interviewer, correspondent, challenging, sharply, intense, awkward, accusation, acknowledge, concede, defence, assert, contradict, contradictory, refute, criticism, criticise, argument, argue, hesitate, silence, nervously, tense, convinced, confront, repeatedly, dissident
+b2u21	35	0	
 b2u22	36	0	
 b2u23	35	20	qualified, qualify, skilled, initiative, task, flexibly, eager, ambitious, dependable, irresponsible, prepare, preparation, improvement, self-confidence, confidently, patiently, praise, congratulate, exhausted, move up
 b2u24	35	19	wheelchair, slope, narrow, wide, widen, crowd, assist, helper, helpless, support, supportive, disabled, deaf, blindness, eyesight, subtitle, elderly, step in, back up
