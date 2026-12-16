@@ -34393,7 +34393,7 @@ var B2U24_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "The echo impairs hearing for the back six rows, and the elderly in row one lose their eyesight on the small print.",
-				"ar": "الصدى يُضعف السمع في الصفوف الستة الأخيرة، وكبار السن في الصف الأول يفقدون بصرهم على الخط الصغير."
+				"ar": "الصدى يُضعف السمع في الصفوف الستة الأخيرة، وكبار السن في الصف الأول لا يستطيعون قراءة الخط الصغير."
 			}
 		]
 	},
@@ -34417,7 +34417,7 @@ var B2U24_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "The person who needs it does not use the internet, and her blindness is not the reason.",
-				"ar": "من تحتاجها لا تستخدم الإنترنت، وليس عمىها هو السبب."
+				"ar": "من تحتاجها لا تستخدم الإنترنت، وليس عماها هو السبب."
 			},
 			{
 				"who": "B",
@@ -34437,7 +34437,7 @@ var B2U24_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "A paper form at this desk, which is where the person already is.",
-				"ar": "استمارة ورقية على هذا المكتب، وهو المكان الذي تقف فيه الشخص أصلًا."
+				"ar": "استمارة ورقية على هذا المكتب، وهو المكان الذي يقف فيه الشخص أصلًا."
 			},
 			{
 				"who": "B",
@@ -34487,7 +34487,7 @@ var B2U24_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "The sign is the only thing a blind visitor can be told about, and it leaves them helpless at the door.",
-				"ar": "اللافتة هي الشيء الوحيد الذي يُبلَّغ به الزائر الكفيف، وهي تتركه عاجزًا عند الباب."
+				"ar": "اللافتة هي الشيء الوحيد الذي يمكن إخبار الزائر الكفيف به، وهي تتركه عاجزًا عند الباب."
 			},
 			{
 				"who": "B",
@@ -91150,13 +91150,13 @@ var B2U24_EXAM = [
 		"en": true,
 		"prompt": "In Listening 1, what does Nadia ask for this week and this year?",
 		"options": [
-			"The door open this week and the builder this year.",
+			"The door opened this week and the builder this year.",
 			"The ramp this week and the door this year.",
 			"A new plan this week and a builder this year.",
 			"A sign this week and a ramp this year."
 		],
 		"answer": 0,
-		"why": "\"Then the door open this week and the builder this year.\"",
+		"why": "\"Then the door this week and the builder this year.\"",
 		"listenIndex": 1
 	},
 	{
@@ -91178,13 +91178,13 @@ var B2U24_EXAM = [
 		"en": true,
 		"prompt": "In Listening 3, what does Nadia ask to be written on the new sign?",
 		"options": [
-			"The door that is open, the desk that is here, and the person who will walk with you.",
+			"The door that is open, the desk that is here, and the person who will step in.",
 			"The opening hours and the ticket price.",
 			"The regulation on ramp slopes.",
 			"The name of the manager."
 		],
 		"answer": 0,
-		"why": "\"the door that is open, the desk that is here, and the person who will walk with you.\"",
+		"why": "\"the door that is open, the desk that is here, and the person who will step in.\"",
 		"listenIndex": 3
 	}
 ];

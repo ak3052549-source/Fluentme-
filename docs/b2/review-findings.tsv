@@ -64,6 +64,14 @@ b2u23	B2U23-7	arabic	skilled example rendered العمل ماهر (the work is s
 b2u23	B2U23-25	arabic	learner example said وردية لا يحدث فيها شيء for "a shift where nothing goes wrong"; now يحدث فيها خطأ	fixed
 b2u23	D164.9	arabic	"while you are at it" rendered وأنت في ذلك; now في أثناء ذلك	fixed
 b2u23	exam listening 2	exam reason	Quoted "You learn on quiet days", which the line does not say; now quotes "Monday is quiet and Friday is not, and quiet days are where the improvement shows."	fixed
-b2u23	exam listening 2	exam option	REPORTED, open: option A reads "quiet is where you learn" while the line says quiet days are where the improvement shows. Left alone because the other three options are plainly wrong	fixed
+b2u23	exam listening 2	exam option	REPORTED, open: option A reads "quiet is where you learn" while the line says quiet days are where the improvement shows. Left alone because the other three options are plainly wrong	open
 b2u23	D164.10/12/16	wording	REPORTED, open: "the floor" (as opposed to meetings) is rendered الصالة, which is a hall; the unit reads as a ward or shop floor. Suggest القسم. Not changed, it runs through three lines and changes the picture	open
 b2u23	whole unit	read	35 cards with glosses and both examples, 65 lines of D162-D164 with Arabic, 13 exam items with keys: apart from the above, no finding	fixed
+b2u24	D167.3	arabic	عمىها misspelt; now عماها	fixed
+b2u24	D167.7	arabic	"the place the person already is" agreed with the wrong gender: تقف فيه الشخص; now يقف فيه الشخص	fixed
+b2u24	D167.17	arabic	"the only thing a blind visitor can be told about" rendered يُبلَّغ به; now يمكن إخبار الزائر الكفيف به	fixed
+b2u24	D166.21	arabic	"the elderly in row one lose their eyesight on the small print" rendered يفقدون بصرهم على الخط الصغير; now لا يستطيعون قراءة الخط الصغير. English left as recorded	fixed
+b2u24	exam listening 1	exam reason	Quoted "Then the door open this week…", which the line does not say; now quotes "Then the door this week and the builder this year." Option A was also ungrammatical ("The door open this week") and now reads "The door opened this week"	fixed
+b2u24	exam listening 3	exam reason	Quoted "the person who will walk with you"; the line says "the person who will step in". Quote and option A now follow the line	fixed
+b2u24	exam word 6	exam reason	REPORTED, open: the reason restates the item with the blank filled ("Subtitles are for the language and captions are for the sound") and so explains nothing the prompt did not	open
+b2u24	whole unit	read	35 cards with glosses and both examples, 63 lines of D165-D167 with Arabic, 12 exam items with keys: apart from the above, no finding	fixed

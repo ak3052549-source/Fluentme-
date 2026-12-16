@@ -221,7 +221,7 @@ export const B2U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The echo impairs hearing for the back six rows, and the elderly in row one lose their eyesight on the small print.",
-                "ar": "الصدى يُضعف السمع في الصفوف الستة الأخيرة، وكبار السن في الصف الأول يفقدون بصرهم على الخط الصغير."
+                "ar": "الصدى يُضعف السمع في الصفوف الستة الأخيرة، وكبار السن في الصف الأول لا يستطيعون قراءة الخط الصغير."
             }
         ]
     },
@@ -245,7 +245,7 @@ export const B2U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The person who needs it does not use the internet, and her blindness is not the reason.",
-                "ar": "من تحتاجها لا تستخدم الإنترنت، وليس عمىها هو السبب."
+                "ar": "من تحتاجها لا تستخدم الإنترنت، وليس عماها هو السبب."
             },
             {
                 "who": "B",
@@ -265,7 +265,7 @@ export const B2U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A paper form at this desk, which is where the person already is.",
-                "ar": "استمارة ورقية على هذا المكتب، وهو المكان الذي تقف فيه الشخص أصلًا."
+                "ar": "استمارة ورقية على هذا المكتب، وهو المكان الذي يقف فيه الشخص أصلًا."
             },
             {
                 "who": "B",
@@ -315,7 +315,7 @@ export const B2U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The sign is the only thing a blind visitor can be told about, and it leaves them helpless at the door.",
-                "ar": "اللافتة هي الشيء الوحيد الذي يُبلَّغ به الزائر الكفيف، وهي تتركه عاجزًا عند الباب."
+                "ar": "اللافتة هي الشيء الوحيد الذي يمكن إخبار الزائر الكفيف به، وهي تتركه عاجزًا عند الباب."
             },
             {
                 "who": "B",

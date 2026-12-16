@@ -136,13 +136,13 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "In Listening 1, what does Nadia ask for this week and this year?",
         "options": [
-            "The door open this week and the builder this year.",
+            "The door opened this week and the builder this year.",
             "The ramp this week and the door this year.",
             "A new plan this week and a builder this year.",
             "A sign this week and a ramp this year."
         ],
         "answer": 0,
-        "why": "\"Then the door open this week and the builder this year.\"",
+        "why": "\"Then the door this week and the builder this year.\"",
         "listenIndex": 1
     },
     {
@@ -164,13 +164,13 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does Nadia ask to be written on the new sign?",
         "options": [
-            "The door that is open, the desk that is here, and the person who will walk with you.",
+            "The door that is open, the desk that is here, and the person who will step in.",
             "The opening hours and the ticket price.",
             "The regulation on ramp slopes.",
             "The name of the manager."
         ],
         "answer": 0,
-        "why": "\"the door that is open, the desk that is here, and the person who will walk with you.\"",
+        "why": "\"the door that is open, the desk that is here, and the person who will step in.\"",
         "listenIndex": 3
     }
 ];
