@@ -53,6 +53,20 @@ for. A card is about what the level teaches, so it stays inside the new sentence
 sentence is about what the speaker says, so it stays and the rule moves - unless the
 sentence is better on its own terms, which is a judgement about the sentence.
 
+## The rule a grammar box has to survive
+
+**A rule is judged as a learner reads it, literally, not as its author meant it.**
+
+A learner has only the words on the page. A rule that says as many as is "not for
+ordinary approximation, only for a surprising number" is not narrow, it is false: the
+ordinary equality comparison is the base sense, and a learner who believes the rule
+will reject correct English. A rule that says "do not put and or because between the
+two clauses" does not describe a mistake that puts because before the -ing clause.
+
+So before a rule is accepted as covering its key, it is read once as if the reader had
+never seen the box. Five rules failed that reading in one night, each of them defended
+by someone who knew what the box meant.
+
 ## The checks, by what they defend
 
 ### The word is taught, not remembered

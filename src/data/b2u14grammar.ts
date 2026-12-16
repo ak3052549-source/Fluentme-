@@ -8,7 +8,7 @@ export const B2U14_GRAMMAR = [
     "guide_before_practice": true,
     "title_ar": "as much as / as many as",
     "title_en": "as much as / as many as",
-    "rule_ar": "نستخدم as much as مع غير المعدود و as many as مع المعدود لنقول إن الكمية أكبر مما يتوقّعه السامع، بمعنى «بقدر …» أو «حتى». ولا تُستخدم للتقريب العادي، بل للرقم المفاجئ.",
+    "rule_ar": "نستخدم as much as مع غير المعدود و as many as مع المعدود للمقارنة في المقدار، بمعنى «بقدر ما» أو «مثل ما»، وهذا هو المعنى الأساسي: I have as many books as you. ويمكن أن تحمل معنى المفاجأة أيضًا، بمعنى «حتى»: As many as three pallets arrived.",
     "forms": [
       {
         "label": "مع غير المعدود",
