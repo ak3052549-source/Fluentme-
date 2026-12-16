@@ -239,7 +239,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The first customer walked in at seven forty, and bought nothing.",
-                "ar": "أول زبون دخل في السابعة وأربعين ولم يشترِ شيئًا."
+                "ar": "أول زبون دخل في السابعة وأربعين دقيقة ولم يشترِ شيئًا."
             },
             {
                 "who": "A",
