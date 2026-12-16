@@ -4,11 +4,11 @@ export const B2U37 = [
     {
         "id": "B2U37-1",
         "unit": "B2U37",
-        "en": "excess",
-        "pos": "اسم",
-        "sense": "the first part of the damage you pay yourself, in every policy",
-        "ex_en": "The excess is four hundred, so the broken window is yours",
-        "ex_ar": "مبلغ التحمل أربع مئة، إذن النافذة المكسورة عليك.",
+        "en": "decorate",
+        "pos": "فعل",
+        "sense": "the walls and floors put back the way they were, which is half of what a quote covers",
+        "ex_en": "The quote covers decorating the back room and nothing else",
+        "ex_ar": "يغطي العرض دهان الغرفة الخلفية وتجديدها ولا شيء آخر.",
         "section": "B2U37S1",
         "src": "open-profile-selection"
     },
@@ -249,8 +249,8 @@ export const B2U37 = [
         "en": "hedge",
         "pos": "اسم",
         "sense": "the boundary that stops being a boundary in a storm",
-        "ex_en": "The hedge is the neighbour's and the branch is ours",
-        "ex_ar": "السياج النباتي للجار والغصن لنا.",
+        "ex_en": "The hedge belongs to the neighbour and the branch is ours",
+        "ex_ar": "السياج النباتي ملك الجار والغصن لنا.",
         "section": "B2U37S4",
         "src": "open-profile-selection"
     },

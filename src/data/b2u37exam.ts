@@ -4,15 +4,15 @@ export const B2U37_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is four hundred, so the broken window is yours.",
+        "prompt": "The quote covers ___ the back room and nothing else.",
         "options": [
-            "excess",
-            "deed",
-            "tile",
-            "hedge"
+            "decorate",
+            "decorating",
+            "decorated",
+            "decoration"
         ],
         "answer": 0,
-        "why": "The excess is four hundred, so the broken window is yours."
+        "why": "The quote covers decorating the back room and nothing else."
     },
     {
         "kind": "word",
@@ -136,13 +136,13 @@ export const B2U37_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why is the second quote not cheaper?",
         "options": [
-            "Because it has no excess but covers less.",
+            "Because it covers more work.",
             "Because it is a longer document.",
             "Because the first quote was wrong.",
             "Because the bank refused it."
         ],
         "answer": 0,
-        "why": "\"Then the second is not cheaper, it is only quieter.\"",
+        "why": "\"Then the second is not cheaper, it is only larger.\"",
         "listenIndex": 1
     },
     {

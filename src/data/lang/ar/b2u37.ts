@@ -1,6 +1,6 @@
 // Arabic meanings for B2U37, keyed by card id.
 export const B2U37_AR: Record<string, string> = {
-    "B2U37-1": "مبلغ التحمل",
+    "B2U37-1": "يدهن ويجدّد",
     "B2U37-2": "استبعاد",
     "B2U37-3": "إقرار",
     "B2U37-4": "مقارنة",

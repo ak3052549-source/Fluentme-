@@ -11,18 +11,18 @@ export const B2U37_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Before you compare anything, read the excess on each quote.",
-                "ar": "قبل أن تقارن أي شيء، اقرأ مبلغ التحمل في كل عرض."
+                "en": "Before you compare anything, read what each quote will decorate.",
+                "ar": "قبل أن تقارن أي شيء، اقرأ ما سيجدّده كل عرض."
             },
             {
                 "who": "B",
-                "en": "The first quote has an excess of four hundred and the second has none.",
-                "ar": "العرض الأول فيه تحمل أربع مئة والثاني بلا تحمل."
+                "en": "The first will decorate two rooms and the second will decorate the hall as well.",
+                "ar": "الأول سيجدّد غرفتين والثاني سيجدّد المدخل أيضًا."
             },
             {
                 "who": "A",
-                "en": "Then the second is not cheaper, it is only quieter.",
-                "ar": "إذن الثاني ليس أرخص، هو فقط أهدأ."
+                "en": "Then the second is not cheaper, it is only larger.",
+                "ar": "إذن الثاني ليس أرخص، هو فقط أكبر."
             },
             {
                 "who": "B",

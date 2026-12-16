@@ -4,8 +4,8 @@
 ### Section 1 | العرض
 Format: headword (POS) | intended sense | Arabic gloss | example.
 
-1. **excess** (noun) | the first part of the damage you pay yourself, in every policy | مبلغ التحمل | The excess is four hundred, so the broken window is yours.
-   - ar: مبلغ التحمل أربع مئة، إذن النافذة المكسورة عليك.
+1. **decorate** (verb) | the walls and floors put back the way they were, which is half of what a quote covers | يدهن ويجدّد | The quote covers decorating the back room and nothing else.
+   - ar: يغطي العرض دهان الغرفة الخلفية وتجديدها ولا شيء آخر.
 2. **exclusion** (noun) | the thing the policy names in order not to cover it | استبعاد | The exclusion is on page nine and it is about the shed.
    - ar: الاستبعاد في الصفحة التاسعة وهو عن السقيفة.
 3. **declaration** (noun) | the list you give the insurer before anything happens | إقرار | A declaration that leaves out the jewellery is a declaration you will regret.
@@ -57,8 +57,8 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
    - ar: سقطت المدخنة على السقيفة لا على البيت.
 22. **shed** (noun) | the small building in the garden that is never insured | سقيفة | The shed is not in the policy and the mower was in the shed.
    - ar: السقيفة ليست في الوثيقة والجزّازة كانت في السقيفة.
-23. **hedge** (noun) | the boundary that stops being a boundary in a storm | سياج نباتي | The hedge is the neighbour's and the branch is ours.
-   - ar: السياج النباتي للجار والغصن لنا.
+23. **hedge** (noun) | the boundary that stops being a boundary in a storm | سياج نباتي | The hedge belongs to the neighbour and the branch is ours.
+   - ar: السياج النباتي ملك الجار والغصن لنا.
 24. **landing** (noun) | the floor at the top of the stairs where the water arrives | بسطة السلّم | The water reached the landing before anybody woke.
    - ar: وصل الماء إلى بسطة السلّم قبل أن يستيقظ أحد.
 25. **damp** (noun) | the wet that stays after the water has gone | رطوبة | The damp is what the assessor will not pay for.
@@ -101,9 +101,9 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 ### Listening 1 | العرض (20 turns)
 _Monday, a broker's office, and a homeowner with four quotes in a plastic folder._
 
-1. Amal: Before you compare anything, read the excess on each quote. | قبل أن تقارن أي شيء، اقرأ مبلغ التحمل في كل عرض.
-2. Sherif: The first quote has an excess of four hundred and the second has none. | العرض الأول فيه تحمل أربع مئة والثاني بلا تحمل.
-3. Amal: Then the second is not cheaper, it is only quieter. | إذن الثاني ليس أرخص، هو فقط أهدأ.
+1. Amal: Before you compare anything, read what each quote will decorate. | قبل أن تقارن أي شيء، اقرأ ما سيجدّده كل عرض.
+2. Sherif: The first will decorate two rooms and the second will decorate the hall as well. | الأول سيجدّد غرفتين والثاني سيجدّد المدخل أيضًا.
+3. Amal: Then the second is not cheaper, it is only larger. | إذن الثاني ليس أرخص، هو فقط أكبر.
 4. Sherif: Show me the comparison you made. | أرني المقارنة التي أعددتها.
 5. Amal: A comparison of four quotes, and two of them decline to cover the shed. | مقارنة بين أربعة عروض، واثنان منها يرفضان تغطية السقيفة.
 6. Sherif: The shed has the mower in it. | السقيفة فيها الجزّازة.
@@ -178,8 +178,8 @@ Answer key is for review, not shown during the exam. The listening items refer t
 
 **Vocabulary (6)**
 
-1. The ___ is four hundred, so the broken window is yours.
-   A. excess · B. deed · C. tile · D. hedge
+1. The quote covers ___ the back room and nothing else.
+   A. decorate · B. decorating · C. decorated · D. decoration
 2. The ___ is on page nine and it is about the shed.
    A. declaration · B. exclusion · C. comparison · D. caution
 3. A pipe ___ in the loft and the ceiling came down.
@@ -220,7 +220,7 @@ Answer key is for review, not shown during the exam. The listening items refer t
 **Listening (3)**
 
 11. In Listening 1, why is the second quote not cheaper?
-   A. Because it has no excess but covers less.
+   A. Because it covers more work.
    B. Because it is a longer document.
    C. Because the first quote was wrong.
    D. Because the bank refused it.
