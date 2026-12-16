@@ -2,6 +2,5 @@
 # These are defects, not drops: the spine names a second pattern box and the unit shipped one.
 # Every row has to be repaired; the count is printed on every gate run.
 unit	column	item	reason
-B2U33	box	keep in	spine names live in and keep in; the unit shipped the live in box only
 B2U34	card	run away	spine names run away as a full phrasal card; it is neither a card nor inside the box
 B2U36	box	go off	spine names get out and go off; the unit shipped the get out box only

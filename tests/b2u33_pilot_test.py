@@ -74,10 +74,10 @@ def check(no_audio):
 
     src = (DATA / 'b2u33.ts').read_text()
     patterns = re.findall(r'"id": "B2U33-P\d+"', src)
-    # The spine gives this unit one pattern box (go back), not two.
-    assert patterns == ['"id": "B2U33-P1"'], patterns
+    # The spine gives this unit two pattern boxes: live in and keep in.
+    assert patterns == ['"id": "B2U33-P1"', '"id": "B2U33-P2"'], patterns
     boxes = json.loads(src[src.index('B2U33_PATTERNS = ') + len('B2U33_PATTERNS = '):].split(';\n')[0])
-    assert len(boxes) == 1 and all(b['examples'] for b in boxes)
+    assert len(boxes) == 2 and all(b['examples'] for b in boxes)
     assert all(any(e['ok'] for e in b['examples']) and any(not e['ok'] for e in b['examples']) for b in boxes)
     # A cross with no reason teaches nothing: every wrong example says in Arabic
     # what breaks, in the same voice as the box.

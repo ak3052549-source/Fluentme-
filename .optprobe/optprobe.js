@@ -42487,6 +42487,38 @@ var B2U33_PATTERNS = [{
 			"why_ar": "مع since نستخدم المضارع التام: has lived in"
 		}
 	]
+}, {
+	"id": "B2U33-P2",
+	"unit": "B2U33",
+	"frame": "keep in",
+	"title_ar": "يبقي في الداخل",
+	"en": "The storm kept the whole family in for two days.",
+	"ar": "أبقت العاصفة العائلة كلها في البيت يومين.",
+	"when_ar": "keep + الشخص + in تعني منعه من الخروج وإبقاءه في الداخل، والمفعول يأتي بين keep و in: the rain kept us in. ولا نقول keep in us. وإذا أردنا المكان الذي مُنع منه الشخص لا نضيف to: kept us in the hall لا kept us in to the hall. ولا تخلطها بـ keep in with someone بمعنى يبقى على وفاق معه.",
+	"examples": [
+		{
+			"en": "The storm kept the whole family in for two days.",
+			"ok": true
+		},
+		{
+			"en": "The rain kept us in all afternoon, so the shelter filled early.",
+			"ok": true
+		},
+		{
+			"en": "A chest infection kept him in for a week.",
+			"ok": true
+		},
+		{
+			"en": "The storm kept in the whole family for two days.",
+			"ok": false,
+			"why_ar": "المفعول يأتي بين keep و in: kept the whole family in"
+		},
+		{
+			"en": "The rain kept us in to the hall.",
+			"ok": false,
+			"why_ar": "لا نضيف to بعد in: kept us in the hall"
+		}
+	]
 }];
 var B2U33_UNIT = {
 	"id": "B2U33",
