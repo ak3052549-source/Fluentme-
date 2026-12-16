@@ -52,7 +52,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The narrative opening is the story of the client who stopped reading the leaflet. I could use the metaphor of a door instead.",
-                "ar": "الافتتاح السردي هو قصة العميل الذي توقّف عن قراءة المنشور. ويمكنني استخدام الاستعارة عن الباب بدلًا منها."
+                "ar": "الافتتاح السردي هو قصة العميل الذي توقّف عن قراءة المنشور. ويمكنني استخدام استعارة الباب بدلًا منها."
             },
             {
                 "who": "B",

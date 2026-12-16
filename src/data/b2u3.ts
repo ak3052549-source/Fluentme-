@@ -360,7 +360,7 @@ export const B2U3 = [
         "pos": "فعل مركب",
         "sense": "feel accepted and comfortable with a group",
         "ex_en": "It took me a month to fit in with the other two.",
-        "ex_ar": "استغرق منّي الاندماج مع الآخرين شهرًا",
+        "ex_ar": "استغرق منّي الاندماج مع الآخرين شهرًا.",
         "section": "B2U3S5",
         "src": "open-profile-selection"
     },

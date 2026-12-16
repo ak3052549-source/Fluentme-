@@ -8,7 +8,7 @@ export const B2U34 = [
         "pos": "اسم",
         "sense": "the facts around it: which counter, which day, who was on duty",
         "ex_en": "The circumstances decide whether the form is one page or four.",
-        "ex_ar": "الظرف يحدد إن كانت الاستمارة صفحة أو أربعًا.",
+        "ex_ar": "الظروف تحدّد إن كانت الاستمارة صفحة أو أربعًا.",
         "section": "B2U34S1",
         "src": "open-profile-selection"
     },
@@ -151,7 +151,7 @@ export const B2U34 = [
         "pos": "اسم",
         "sense": "the care you did not take",
         "ex_en": "The report says neglect, and the word costs you the fee.",
-        "ex_ar": "يقول التقرير إهمال، وهذه الكلمة تكلفك الرسم.",
+        "ex_ar": "يقول التقرير إهمال، وهذه الكلمة تُكلّفك الرسم.",
         "section": "B2U34S2",
         "src": "open-profile-selection"
     },

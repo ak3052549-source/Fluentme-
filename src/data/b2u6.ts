@@ -382,7 +382,7 @@ export const B2U6 = [
         "pos": "فعل مركب",
         "sense": "finish a large amount of work",
         "ex_en": "I get through more before nine than in the whole afternoon.",
-        "ex_ar": "أنجز قبل التاسعة أكثر مما أنجزه في العصر كله.",
+        "ex_ar": "أنجز قبل التاسعة أكثر مما أنجزه في فترة بعد الظهر كلها.",
         "section": "B2U6S5",
         "src": "open-profile-selection"
     }

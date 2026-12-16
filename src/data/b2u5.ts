@@ -217,7 +217,7 @@ export const B2U5 = [
         "pos": "اسم",
         "sense": "letters or emails exchanged about an official matter",
         "ex_en": "All correspondence goes to the address you gave us.",
-        "ex_ar": "كل المراسلات الرسمية تذهب إلى العنوان الذي أعطيتناه.",
+        "ex_ar": "كل المراسلات الرسمية تذهب إلى العنوان الذي أعطيتنا إياه.",
         "section": "B2U5S3",
         "src": "open-profile-selection"
     },

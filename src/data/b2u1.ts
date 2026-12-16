@@ -91,7 +91,7 @@ export const B2U1 = [
         "pos": "فعل",
         "sense": "state an exact detail instead of leaving it open",
         "ex_en": "Could you specify which entrance I should use?",
-        "ex_ar": "هل يمكنك تحديد المدخل الذي ينبغي أن أستخدمه؟",
+        "ex_ar": "هل يمكنك أن تذكر بالتحديد المدخل الذي ينبغي أن أستخدمه؟",
         "section": "B2U1S2",
         "src": "open-profile-selection"
     },

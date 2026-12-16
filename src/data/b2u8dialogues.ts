@@ -160,7 +160,7 @@ export const B2U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Safety first, and the supervisor will check the two exits and the facilities at ten to seven.",
-                "ar": "السلامة أولًا، والمشرف سيتحقق من المخرجين والمرافق في العاشرة إلا عشر دقائق."
+                "ar": "السلامة أولًا، والمشرف سيتحقق من المخرجين والمرافق في السابعة إلا عشر دقائق."
             },
             {
                 "who": "A",

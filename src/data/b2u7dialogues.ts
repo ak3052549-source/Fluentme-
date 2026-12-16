@@ -67,7 +67,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Take it in the morning. The hall faces east.",
-                "ar": "خُذها صباحًا. القاعة تواجه الشرق."
+                "ar": "خُذيها صباحًا. القاعة تواجه الشرق."
             },
             {
                 "who": "A",

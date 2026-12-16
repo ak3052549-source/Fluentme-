@@ -140,7 +140,7 @@ export const B2U32 = [
         "pos": "اسم",
         "sense": "the same feeling, named by the person who caused it",
         "ex_en": "He named the shame before he apologised, and the order mattered.",
-        "ex_ar": "قال \"عار\" قبل أن يقول \"آسف\"، والترتيب كان مهمًا.",
+        "ex_ar": "قال «عار» قبل أن يقول «آسف»، والترتيب كان مهمًا.",
         "section": "B2U32S2",
         "src": "open-profile-selection"
     },
@@ -316,7 +316,7 @@ export const B2U32 = [
         "pos": "صفة",
         "sense": "said to hurt, and dressed as honesty",
         "ex_en": "\"I am just being honest\" is how a nasty sentence gets permission.",
-        "ex_ar": "\"أنا صادق فقط\" هي طريقة الجملة اللاذعة للحصول على إذن.",
+        "ex_ar": "«أنا صادق فقط» هي طريقة الجملة اللاذعة للحصول على إذن.",
         "section": "B2U32S5",
         "src": "open-profile-selection"
     },

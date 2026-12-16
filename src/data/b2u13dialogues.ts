@@ -21,12 +21,12 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "They walk in because the bus stops there, not because of the shop.",
-                "ar": "يدخلون لأن الباص يقف هناك، لا بسبب المتجر."
+                "ar": "يدخلون لأن الحافلة تقف هناك، لا بسبب المتجر."
             },
             {
                 "who": "A",
                 "en": "That is what a location is. Where the bus stops is where we want to be, and the entrepreneur who sees it first gets it.",
-                "ar": "هذا معنى الموقع. حيث يقف الباص هو حيث نريد أن نكون، ومن يراه أولًا من أصحاب المشاريع يأخذه."
+                "ar": "هذا معنى الموقع. حيث تقف الحافلة هو حيث نريد أن نكون، ومن يراه أولًا من أصحاب المشاريع يأخذه."
             },
             {
                 "who": "B",

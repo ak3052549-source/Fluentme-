@@ -51,7 +51,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Nobody is asking that. What if we alternate: one cooks, one cleans, one rests?",
-                "ar": "لا أحد يطلب ذلك. ما رأيكم أن نتناوب: واحد يطبخ، وواحد ينظّف، وواحد يرتاح؟"
+                "ar": "لا أحد يطلب ذلك. ما رأيكم أن نتناوب: أحدنا يطبخ، وآخر ينظّف، وثالث يرتاح؟"
             },
             {
                 "who": "C",

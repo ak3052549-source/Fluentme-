@@ -140,7 +140,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You were not quiet in the rehearsals. You were the loudest voice in the hall.",
-                "ar": "لم تكوني هادئة في البروفات. كنتِ أعلى صوت في القاعة."
+                "ar": "لم تكوني هادئة في التمارين المسرحية. كنتِ أعلى صوت في القاعة."
             },
             {
                 "who": "B",
@@ -319,7 +319,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I remember the gang by the gate and the same jokes every day.",
-                "ar": "أتذكّر الشلّة عند البوابة والنكات نفسها كل يوم."
+                "ar": "أتذكّر الجماعة عند البوابة والنكات نفسها كل يوم."
             },
             {
                 "who": "A",

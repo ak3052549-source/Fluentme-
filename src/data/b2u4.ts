@@ -74,7 +74,7 @@ export const B2U4 = [
         "pos": "اسم",
         "sense": "a group of friends who go around together",
         "ex_en": "Our gang met at the same corner every evening.",
-        "ex_ar": "كانت شلّتنا تلتقي عند الزاوية نفسها كل مساء.",
+        "ex_ar": "كانت جماعتنا تلتقي عند الزاوية نفسها كل مساء.",
         "section": "B2U4S1",
         "src": "open-profile-selection"
     },
@@ -162,7 +162,7 @@ export const B2U4 = [
         "pos": "اسم",
         "sense": "a practice session for a performance",
         "ex_en": "Rehearsals took place every Tuesday and Thursday.",
-        "ex_ar": "كانت البروفات كل ثلاثاء وخميس.",
+        "ex_ar": "كانت التمارين المسرحية كل ثلاثاء وخميس.",
         "section": "B2U4S3",
         "src": "open-profile-selection"
     },
