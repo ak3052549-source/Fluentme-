@@ -24014,7 +24014,7 @@ var B2U14_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "As much as four pounds a jar, and I am sorry to say it on the phone.",
-				"ar": "حتى أربعة جنيهات للبرطمان، وأنا آسف لقولها على الهاتف."
+				"ar": "حتى أربعة جنيهات للبرطمان، وأعتذر لقول ذلك على الهاتف."
 			},
 			{
 				"who": "A",
@@ -24023,28 +24023,28 @@ var B2U14_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The glass went up, and the transport went up with it.",
-				"ar": "ارتفع الزجاج، وارتفع النقل معه."
+				"en": "The glass is imported, and the transport went up with it, and the price of the jar will soar if the import price goes again.",
+				"ar": "الزجاج مستورد، والنقل ارتفع معه، وسعر البرطمان سيحلّق إن ارتفع سعر الاستيراد مرة أخرى."
 			},
 			{
 				"who": "A",
 				"en": "My price is competitive now. After this it will not be.",
-				"ar": "سعري تنافسي الآن. بعد هذا لن يكون."
+				"ar": "سعري منافس الآن. وبعد هذا لن يكون."
 			},
 			{
 				"who": "B",
 				"en": "I can hold the old price on two pallets, and only on two.",
-				"ar": "أستطيع تثبيت السعر القديم على منصّتين، وعلى منصّتين فقط."
+				"ar": "أستطيع تثبيت السعر القديم على منصتين، وعلى منصتين فقط."
 			},
 			{
 				"who": "A",
 				"en": "Two pallets is more than I can store, and you know it.",
-				"ar": "منصّتان أكثر مما أستطيع تخزينه، وأنت تعرف ذلك."
+				"ar": "منصتان أكثر مما أستطيع تخزينه، وأنت تعرف."
 			},
 			{
 				"who": "B",
 				"en": "Then take one and a half and I will bring the rest down in March.",
-				"ar": "إذن خذ منصّة ونصفًا وأخفّض الباقي في مارس."
+				"ar": "إذن خُذي منصة ونصفًا وأُنزل الباقي في مارس."
 			},
 			{
 				"who": "A",
@@ -24054,7 +24054,7 @@ var B2U14_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "March is when everyone else's price comes down too.",
-				"ar": "مارس هو حين تنخفض أسعار الجميع أيضًا."
+				"ar": "مارس هو حين ينخفض سعر الجميع أيضًا."
 			},
 			{
 				"who": "A",
@@ -24064,42 +24064,42 @@ var B2U14_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "That is what inflation does. It does not ask.",
-				"ar": "هذا ما يفعله التضخّم. إنه لا يسأل."
+				"ar": "هذا ما يفعله التضخم. لا يسأل."
 			},
 			{
 				"who": "A",
 				"en": "What if I purchase the whole pallet now, and you keep it until I ask?",
-				"ar": "ماذا لو اشتريت المنصّة كلها الآن، وتبقيها حتى أطلب؟"
+				"ar": "وإن اشتريت المنصة كلها الآن، وتحتفظ بها حتى أطلب؟"
 			},
 			{
 				"who": "B",
 				"en": "Then the price is today's, and the storage is mine for two months.",
-				"ar": "إذن السعر سعر اليوم، والتخزين عليّ لشهرين."
+				"ar": "إذن السعر سعر اليوم، والتخزين عليّ شهرين."
 			},
 			{
 				"who": "A",
 				"en": "Write that in the deal, not on the phone.",
-				"ar": "اكتب ذلك في الاتفاق، لا على الهاتف."
+				"ar": "اكتب ذلك في الاتفاق لا على الهاتف."
 			},
 			{
 				"who": "B",
 				"en": "I will send it tonight. And the quantity on the invoice is one pallet.",
-				"ar": "سأرسله الليلة. والكمية في الفاتورة منصّة واحدة."
+				"ar": "سأرسله الليلة. والكمية في الفاتورة منصة واحدة."
 			},
 			{
 				"who": "A",
 				"en": "One pallet, two months, today's price.",
-				"ar": "منصّة واحدة، شهران، سعر اليوم."
+				"ar": "منصة واحدة، شهران، سعر اليوم."
 			},
 			{
 				"who": "B",
 				"en": "And if the glass goes up again, the next pallet is a new price.",
-				"ar": "وإن ارتفع الزجاج مرة أخرى، فالمنصّة القادمة بسعر جديد."
+				"ar": "وإن ارتفع الزجاج مرة أخرى، فالمنصة القادمة بسعر جديد."
 			},
 			{
 				"who": "A",
 				"en": "Agreed. Send it before the tenth, or my buyer signs with someone else.",
-				"ar": "اتفقنا. أرسله قبل العاشر، وإلا وقّع مشتري مع غيرك."
+				"ar": "موافق. أرسله قبل العاشر، وإلا وقّع مشتري مع غيرك."
 			}
 		]
 	},
@@ -24118,32 +24118,32 @@ var B2U14_DIALOGUES = [
 			{
 				"who": "C",
 				"en": "The list was written on Sunday, before the weekend.",
-				"ar": "كُتبت القائمة الأحد، قبل نهاية الأسبوع."
+				"ar": "القائمة كُتبت الأحد، قبل نهاية الأسبوع."
 			},
 			{
 				"who": "A",
 				"en": "So we sold out twice and nobody wrote it down.",
-				"ar": "إذن نفدت مرتين ولم يكتبها أحد."
+				"ar": "إذن بِعنا كل المخزون مرتين ولم يكتبه أحد."
 			},
 			{
 				"who": "C",
 				"en": "We sold out on Friday and again on Saturday afternoon.",
-				"ar": "نفدت الجمعة ومرة أخرى السبت بعد الظهر."
+				"ar": "نفدت الكمية الجمعة ومرة أخرى السبت بعد الظهر."
 			},
 			{
 				"who": "A",
 				"en": "Then the quantity is not the problem. The writing is.",
-				"ar": "إذن الكمية ليست المشكلة. الكتابة هي المشكلة."
+				"ar": "إذن الكمية ليست المشكلة. الكتابة هي."
 			},
 			{
 				"who": "C",
 				"en": "The checkout is one till. I cannot count and serve at the same time.",
-				"ar": "الكاشير ماكينة واحدة. لا أستطيع العدّ والخدمة في الوقت نفسه."
+				"ar": "الصندوق واحد. لا أستطيع العدّ والخدمة في الوقت نفسه."
 			},
 			{
 				"who": "A",
 				"en": "What did we do with the canned goods?",
-				"ar": "ماذا فعلنا بالمعلّبات؟"
+				"ar": "وماذا فعلنا بالمعلبات؟"
 			},
 			{
 				"who": "C",
@@ -24153,47 +24153,47 @@ var B2U14_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Behind the frozen section is where stock goes to be forgotten.",
-				"ar": "خلف قسم المجمّدات هو المكان الذي يُنسى فيه المخزون."
+				"ar": "خلف قسم المجمّدات حيث تذهب البضاعة لتُنسى."
 			},
 			{
 				"who": "C",
 				"en": "The distributor drops off on Tuesdays only, so the gap lasts a week.",
-				"ar": "الموزّع يوصّل الثلاثاء فقط، فالفجوة تستمر أسبوعًا."
+				"ar": "الموزّع يسلّم الثلاثاء فقط، فالفراغ يستمر أسبوعًا."
 			},
 			{
 				"who": "A",
 				"en": "Then we order on the Tuesday before we need it, not after.",
-				"ar": "إذن نطلب الثلاثاء قبل أن نحتاج، لا بعده."
+				"ar": "إذن نطلب في الثلاثاء الذي يسبق الحاجة لا بعده."
 			},
 			{
 				"who": "C",
-				"en": "And the rotten boxes? Two from the last delivery.",
-				"ar": "والصناديق الفاسدة؟ اثنان من آخر توصيل."
+				"en": "And the rotten boxes? Two from the last delivery arrived ripe and turned in a day, and the sticker on one says last month.",
+				"ar": "والصناديق التالفة؟ اثنان من آخر توصيل وصلا ناضجين وفسدا في يوم، والملصق على أحدهما يقول الشهر الماضي."
 			},
 			{
 				"who": "A",
-				"en": "Rotten stock is a loss twice: once when we buy it, once when we throw it.",
-				"ar": "المخزون الفاسد خسارة مرتين: مرة حين نشتريه، ومرة حين نرميه."
+				"en": "Rotten stock is a loss twice: once when we buy it, once when we throw it out.",
+				"ar": "البضاعة التالفة خسارة مرتين: مرة حين نشتريها، ومرة حين نرميها."
 			},
 			{
 				"who": "C",
-				"en": "The producer told us the season was short this year.",
-				"ar": "قال المنتِج إن الموسم كان قصيرًا هذا العام."
+				"en": "The producer told us the season was short this year, and the organic crop came in smaller.",
+				"ar": "المنتج قال إن الموسم كان قصيرًا هذه السنة، والمحصول العضوي جاء أصغر."
 			},
 			{
 				"who": "A",
 				"en": "The season is short every year, and every year we buy as if it is long.",
-				"ar": "الموسم قصير كل عام، وكل عام نشتري كأنه طويل."
+				"ar": "الموسم قصير كل سنة، وكل سنة نشتري كأنه طويل."
 			},
 			{
 				"who": "C",
 				"en": "What about the pallets from Bassem?",
-				"ar": "وماذا عن المنصّات من باسم؟"
+				"ar": "وماذا عن منصات باسم؟"
 			},
 			{
 				"who": "A",
 				"en": "One pallet arrives tomorrow, and it stays in the van until we make room.",
-				"ar": "منصّة واحدة تصل غدًا، وتبقى في الشاحنة حتى نفرغ مكانًا."
+				"ar": "منصة واحدة تصل غدًا، وتبقى في العربة حتى نُفرغ مكانًا."
 			},
 			{
 				"who": "C",
@@ -24203,17 +24203,17 @@ var B2U14_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Move the canned goods down one shelf, and the jars go at eye level.",
-				"ar": "حرّك المعلّبات رفًّا إلى أسفل، والبرطمانات في مستوى النظر."
+				"ar": "أنزل المعلبات رفًا واحدًا، والبرطمانات تذهب في مستوى النظر."
 			},
 			{
 				"who": "C",
 				"en": "That means moving everything on Saturday morning.",
-				"ar": "هذا يعني تحريك كل شيء صباح السبت."
+				"ar": "هذا يعني نقل كل شيء صباح السبت."
 			},
 			{
 				"who": "A",
 				"en": "Then we start at six, before the first customer and before the heat.",
-				"ar": "إذن نبدأ السادسة، قبل أول زبون وقبل الحرّ."
+				"ar": "إذن نبدأ في السادسة، قبل أول زبون وقبل الحرارة."
 			}
 		]
 	},
@@ -24227,12 +24227,12 @@ var B2U14_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "You wanted a discount on the second jar, and I gave you one.",
-				"ar": "أردت خصمًا على البرطمان الثاني، وقد أعطيتك."
+				"ar": "أردتِ خصمًا على البرطمان الثاني، وقد أعطيتك."
 			},
 			{
 				"who": "A",
 				"en": "You gave me a slash on the price, and the customers took two and asked for three.",
-				"ar": "أعطيتني تخفيضًا كبيرًا على السعر، فأخذ الزبائن اثنين وطلبوا ثلاثة."
+				"ar": "أعطيتني تخفيضًا على السعر، والزبائن أخذوا اثنين وطلبوا ثلاثة."
 			},
 			{
 				"who": "B",
@@ -24247,22 +24247,22 @@ var B2U14_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Then end the offer.",
-				"ar": "إذن أنهِ العرض."
+				"ar": "إذن أنهي العرض."
 			},
 			{
 				"who": "A",
 				"en": "I end it tonight, and I lose the people who came for it.",
-				"ar": "أنهيه الليلة، وأخسر من جاءوا من أجله."
+				"ar": "أنهيه الليلة، وأخسر من جاءوا لأجله."
 			},
 			{
 				"who": "B",
-				"en": "They will come back when the next discount is on.",
-				"ar": "سيعودون عند الخصم القادم."
+				"en": "They will come back when the next discount is on, and the manufacturer will send another offer in the spring, after the export season.",
+				"ar": "سيعودون حين يكون الخصم القادم، والمصنع سيرسل عرضًا آخر في الربيع، بعد موسم التصدير."
 			},
 			{
 				"who": "A",
 				"en": "They will come back for the discount, not for the shop.",
-				"ar": "سيعودون من أجل الخصم، لا من أجل المتجر."
+				"ar": "سيعودون للخصم لا للمتجر."
 			},
 			{
 				"who": "B",
@@ -24271,18 +24271,18 @@ var B2U14_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "A reasonable customer is the one I want, and he is not the one who buys three jars.",
-				"ar": "الزبون المعقول هو الذي أريده، وليس من يشتري ثلاثة برطمانات."
+				"en": "A reasonable customer is the one I want, and he is not the one who buys two jars of the same thing.",
+				"ar": "الزبون المعقول هو الذي أريده، وليس من يشتري برطمانين من الشيء نفسه."
 			},
 			{
 				"who": "B",
 				"en": "So what do you want from me?",
-				"ar": "إذن ماذا تريد مني؟"
+				"ar": "فماذا تريدين مني؟"
 			},
 			{
 				"who": "A",
-				"en": "I want the discount on the pallet, not on the jar.",
-				"ar": "أريد الخصم على المنصّة، لا على البرطمان."
+				"en": "I want the discount on the pallet, not on the jar, and I want it on the package price.",
+				"ar": "أريد الخصم على المنصة لا على البرطمان، وأريده على سعر العبوة."
 			},
 			{
 				"who": "B",
@@ -24297,42 +24297,42 @@ var B2U14_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Then take five per cent on two pallets and stop the jar offer.",
-				"ar": "إذن خذ خمسة في المئة على منصّتين وأوقف عرض البرطمان."
+				"ar": "إذن خُذي خمسة بالمئة على منصتين وأوقفي عرض البرطمان."
 			},
 			{
 				"who": "A",
 				"en": "Five per cent, and the price holds until the season ends.",
-				"ar": "خمسة في المئة، والسعر ثابت حتى ينتهي الموسم."
+				"ar": "خمسة بالمئة، والسعر يثبت إلى نهاية الموسم."
 			},
 			{
 				"who": "B",
 				"en": "Until the season ends. After that the price recovers or it does not.",
-				"ar": "حتى ينتهي الموسم. بعد ذلك يتعافى السعر أو لا يتعافى."
+				"ar": "إلى نهاية الموسم. وبعدها يستعيد السعر نفسه أو لا."
 			},
 			{
 				"who": "A",
 				"en": "The peak is over anyway. Sales drop off after the tenth.",
-				"ar": "الذروة انتهت على أي حال. تقلّ المبيعات بعد العاشر."
+				"ar": "الذروة انتهت على أي حال. المبيعات تنخفض بعد العاشر."
 			},
 			{
 				"who": "B",
-				"en": "Then order the two pallets now, while the price is still low.",
-				"ar": "إذن اطلب المنصّتين الآن، والسعر ما زال منخفضًا."
+				"en": "Then order the two pallets now, while the price is still low, and I will add the import line to the invoice.",
+				"ar": "إذن اطلبي المنصتين الآن والسعر ما زال منخفضًا، وسأضيف بند الاستيراد إلى الفاتورة."
 			},
 			{
 				"who": "A",
-				"en": "I will order one, and the second when the first sells out.",
-				"ar": "سأطلب واحدة، والثانية حين تنفد الأولى."
+				"en": "I will order one, and the second when the first sells out, and I will ask the bakery and the butcher to take the surplus.",
+				"ar": "سأطلب واحدة، والثانية حين تنفد الأولى، وسأطلب من المخبز والجزار أن يأخذا الفائض."
 			},
 			{
 				"who": "B",
 				"en": "You are a hard seller, and you know it.",
-				"ar": "أنت بائعة صعبة، وأنت تعرفين ذلك."
+				"ar": "أنتِ بائعة صعبة، وتعرفين ذلك."
 			},
 			{
 				"who": "A",
 				"en": "I am a retailer with one till and no room. That is the whole of it.",
-				"ar": "أنا تاجرة تجزئة بماكينة واحدة وبلا مساحة. هذا كل الأمر."
+				"ar": "أنا بائعة تجزئة بصندوق واحد وبلا مكان. هذا كل الأمر."
 			}
 		]
 	}
@@ -86372,9 +86372,9 @@ var DLG_AUDIO = {
 	D132: "/assets/D132-DH7-Sn1w.mp3",
 	D133: "/assets/D133-BDLiMgAz.mp3",
 	D134: "/assets/D134-HuxH5YOF.mp3",
-	D135: "/assets/D135-BtGGV4w3.mp3",
-	D136: "/assets/D136-BcBuPBjP.mp3",
-	D137: "/assets/D137-CYMwtFYb.mp3",
+	D135: "/assets/D135-B39hOMY9.mp3",
+	D136: "/assets/D136-BwvR2md5.mp3",
+	D137: "/assets/D137-B6KIareN.mp3",
 	D138: "/assets/D138-_5UBYwez.mp3",
 	D139: "/assets/D139-CITLFAwj.mp3",
 	D140: "/assets/D140-CujBlfXK.mp3",
