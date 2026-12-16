@@ -52,7 +52,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Who reviews them before they go out?",
-                "ar": "من يفحصها قبل إرسالها؟"
+                "ar": "من يدقّقها قبل إرسالها؟"
             },
             {
                 "who": "B",

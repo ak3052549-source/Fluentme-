@@ -245,7 +245,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Two successive managers left this post in three years, and I do not want a third, so I am asking about leadership, not about you.",
-                "ar": "مديران متتاليان تركا هذا المنصب في ثلاث سنوات، ولا أريد ثالثًا، فأنا أسأل عن القيادة لا عنك."
+                "ar": "مديران متعاقبان تركا هذا المنصب في ثلاث سنوات، ولا أريد ثالثًا، فأنا أسأل عن القيادة لا عنك."
             },
             {
                 "who": "A",

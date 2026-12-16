@@ -91,7 +91,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Build in a second seal on the next model. For this one, put in a rubber strip.",
-                "ar": "ابنِ حشوة ثانية في النموذج القادم. ولهذا، ضع شريطًا مطاطيًا."
+                "ar": "ابنِ حشوة ثانية في النموذج القادم. ولهذا النموذج، ضع شريطًا مطاطيًا."
             },
             {
                 "who": "B",

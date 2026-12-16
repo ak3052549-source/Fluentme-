@@ -41,7 +41,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The landlord wants three months in advance.",
-                "ar": "المالك يريد ثلاثة أشهر مقدمًا."
+                "ar": "صاحب العقار يريد ثلاثة أشهر مقدمًا."
             },
             {
                 "who": "A",
@@ -304,7 +304,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The landlord came at ten and asked for the second month.",
-                "ar": "المالك جاء في العاشرة وطلب الشهر الثاني."
+                "ar": "صاحب العقار جاء في العاشرة وطلب الشهر الثاني."
             },
             {
                 "who": "A",

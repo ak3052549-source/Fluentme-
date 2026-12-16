@@ -128,7 +128,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I have a query about an email asking me to pay for delivery again.",
-                "ar": "لدي استفسار عن رسالة تطلب مني أن أدفع تكلفة التوصيل مرة أخرى."
+                "ar": "لدي استعلام عن رسالة تطلب مني أن أدفع تكلفة التوصيل مرة أخرى."
             },
             {
                 "who": "B",

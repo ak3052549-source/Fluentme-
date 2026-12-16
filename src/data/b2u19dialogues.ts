@@ -249,7 +249,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "B",
                 "en": "An editorial is an opinion. It is not a source for a figure.",
-                "ar": "الافتتاحي رأي. وليس مصدرًا لرقم."
+                "ar": "الافتتاحية رأي. وليس مصدرًا لرقم."
             },
             {
                 "who": "A",

@@ -67,7 +67,7 @@ export const B2U1 = [
         "pos": "صفة",
         "sense": "useful for answering the question you are dealing with",
         "ex_en": "I sent the two pages that were relevant to my query.",
-        "ex_ar": "أرسلت الصفحتين اللتين لهما صلة باستفساري.",
+        "ex_ar": "أرسلت الصفحتين اللتين لهما صلة باستعلامي.",
         "section": "B2U1S1",
         "src": "open-profile-selection"
     },

@@ -266,12 +266,12 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And the stammer?",
-                "ar": "والتأتأة؟"
+                "ar": "والتلعثم؟"
             },
             {
                 "who": "B",
                 "en": "I stammer in the rehearsal and never in the performance. The room fixes it.",
-                "ar": "أتأتئ في التمرين ولا أتأتئ أبدًا في العرض. القاعة تصلحها."
+                "ar": "أتلعثم في التمرين ولا أتلعثم أبدًا في العرض. القاعة تصلحها."
             },
             {
                 "who": "A",

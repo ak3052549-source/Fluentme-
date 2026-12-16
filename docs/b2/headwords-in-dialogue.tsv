@@ -1,0 +1,29 @@
+# A term the card teaches, and the word that must therefore be spoken in a line of
+# that unit's dialogue. The third read found 22 cases where the dialogue did not use
+# a different word for the term but paraphrased the term away: the card taught معاش
+# and the line said والمبلغ الشهري, so the learner met the word on the card and never
+# met it in use, which is the one place it was supposed to be met.
+#
+# Every row here is a card whose word is now in its unit's dialogue. A unit that
+# teaches a term adds its row, and then the check holds it.
+unit	card	word
+B2U1	B2U1-7	استعلام
+B2U6	B2U6-4	يدقّق
+B2U7	B2U7-28	ملجأ
+B2U7	B2U7-24	ضائقة
+B2U7	B2U7-5	كيس
+B2U8	B2U8-14	مضخّم
+B2U9	B2U9-27	متعاقب
+B2U12	B2U12-4	معاش
+B2U13	B2U13-19	صاحب العقار
+B2U16	B2U16-6	تحديث جزئي
+B2U18	B2U18-19	منضدة
+B2U19	B2U19-18	افتتاحية
+B2U24	B2U24-33	إتاحة
+B2U26	B2U26-17	جوقة
+B2U27	B2U27-26	تلعثم
+B2U31	B2U31-14	نسخة مخففة
+B2U31	B2U31-6	تمارين إيقاعية
+B2U31	B2U31-17	عضلات الوسط
+B2U33	B2U33-10	عنبر
+B2U33	B2U33-16	كرتونة

@@ -260,7 +260,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The rent, the loan on the washing machine, and the pension I pay for my mother.",
-                "ar": "الإيجار، وقرض الغسالة، والمبلغ الشهري الذي أدفعه لأمي."
+                "ar": "الإيجار، وقرض الغسالة، والمعاش الذي أدفعه لأمي."
             },
             {
                 "who": "C",

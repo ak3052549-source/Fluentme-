@@ -260,7 +260,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then we split the packets: one litre each instead of two, and say why.",
-                "ar": "إذن نقسّم العبوات: لترًا لكل أسرة بدلًا من لترين، ونقول السبب."
+                "ar": "إذن نقسّم الأكياس: لترًا لكل أسرة بدلًا من لترين، ونقول السبب."
             },
             {
                 "who": "A",
@@ -320,17 +320,17 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Real hardship, or a bad week?",
-                "ar": "عسر حقيقي أم أسبوع سيئ؟"
+                "ar": "ضائقة حقيقية أم أسبوع سيئ؟"
             },
             {
                 "who": "A",
                 "en": "Real. They have no kitchen and they are cooking on one ring, and the shelter they were given has no heating.",
-                "ar": "حقيقي. ليس لهم مطبخ ويطبخون على عين واحدة، والمأوى الذي أُعطوه بلا تدفئة."
+                "ar": "حقيقي. ليس لهم مطبخ ويطبخون على عين واحدة، والملجأ الذي أُعطوه بلا تدفئة."
             },
             {
                 "who": "B",
                 "en": "Give them two packets and the blankets from the back, and put them on the list for the next delivery.",
-                "ar": "أعطهم عبوتين والبطانيات من الخلف، وضعهم على قائمة التوصيل القادم."
+                "ar": "أعطهم كيسين والبطانيات من الخلف، وضعهم على قائمة التوصيل القادم."
             },
             {
                 "who": "A",

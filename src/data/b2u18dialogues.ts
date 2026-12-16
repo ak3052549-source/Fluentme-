@@ -195,7 +195,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The self-service counter at the shop has nobody at it, so I could not even ask.",
-                "ar": "منصة الخدمة الذاتية في المتجر لا يقف عندها أحد، فلم أستطع حتى أن أسأل."
+                "ar": "منضدة الخدمة الذاتية في المتجر لا يقف عندها أحد، فلم أستطع حتى أن أسأل."
             },
             {
                 "who": "C",

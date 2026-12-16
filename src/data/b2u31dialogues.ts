@@ -131,7 +131,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then you take the modification on the second station, and you tell me if it changes.",
-                "ar": "إذن تأخذ التعديل في المحطة الثانية، وتخبرني إن تغيّر."
+                "ar": "إذن تأخذ النسخة المخففة في المحطة الثانية، وتخبرني إن تغيّر."
             },
             {
                 "who": "B",
@@ -151,7 +151,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Now watch. I demonstrate it facing you, so that both hands are seen, and the intermediate aerobics group does the same sequence at nine.",
-                "ar": "انظر الآن. أُؤدّيها وأنا في مواجهتك، حتى تُرى اليدان، ومجموعة الأيروبيك المتوسطة تفعل التسلسل نفسه في التاسعة."
+                "ar": "انظر الآن. أُؤدّيها وأنا في مواجهتك، حتى تُرى اليدان، ومجموعة التمارين الإيقاعية المتوسطة تفعل التسلسل نفسه في التاسعة."
             },
             {
                 "who": "B",
@@ -216,7 +216,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I will take the modification and say nothing.",
-                "ar": "سآخذ التعديل ولن أقول شيئًا."
+                "ar": "سآخذ النسخة المخففة ولن أقول شيئًا."
             },
             {
                 "who": "A",
@@ -310,7 +310,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the core work?",
-                "ar": "وعمل الجذع؟"
+                "ar": "وعمل عضلات الوسط؟"
             },
             {
                 "who": "A",

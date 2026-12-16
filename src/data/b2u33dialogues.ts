@@ -131,7 +131,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The dormitory holds forty.",
-                "ar": "المهجع يتسع لأربعين."
+                "ar": "العنبر يتسع لأربعين."
             },
             {
                 "who": "B",
@@ -235,12 +235,12 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Forty cartons, and thirty of them are the same soup.",
-                "ar": "أربعون صندوقًا، وثلاثون منها الحساء نفسه."
+                "ar": "أربعون كرتونة، وثلاثون منها الحساء نفسه."
             },
             {
                 "who": "B",
                 "en": "Who sent thirty cartons of soup?",
-                "ar": "من أرسل ثلاثين صندوق حساء؟"
+                "ar": "من أرسل ثلاثين كرتونة حساء؟"
             },
             {
                 "who": "A",

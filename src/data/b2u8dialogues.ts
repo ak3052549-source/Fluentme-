@@ -16,7 +16,7 @@ export const B2U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Technical is on it. The amplifier is on, and every slide is loaded.",
-                "ar": "التقني يعمل على ذلك. مكبر الصوت يعمل، وكل شريحة عرض محمّلة."
+                "ar": "التقني يعمل على ذلك. مضخّم الصوت يعمل، وكل شريحة عرض محمّلة."
             },
             {
                 "who": "A",

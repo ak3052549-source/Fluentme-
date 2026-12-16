@@ -71,7 +71,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I will. And the patch for the form?",
-                "ar": "سأفعل. والتصحيح للاستمارة؟"
+                "ar": "سأفعل. والتحديث الجزئي للاستمارة؟"
             },
             {
                 "who": "B",

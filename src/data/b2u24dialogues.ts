@@ -335,7 +335,7 @@ export const B2U24_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Accessibility is not a ramp; it is a ramp that is open, a person who knows the building, and a manager who will back up the staff at the desk and assist them with the form.",
-                "ar": "إمكانية الوصول ليست منحدرًا؛ إنها منحدر مفتوح، وشخص يعرف المبنى، ومدير يساند الموظفين على المكتب ويساعدهم في الاستمارة."
+                "ar": "الإتاحة ليست منحدرًا؛ إنها منحدر مفتوح، وشخص يعرف المبنى، ومدير يساند الموظفين على المكتب ويساعدهم في الاستمارة."
             },
             {
                 "who": "B",

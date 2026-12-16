@@ -260,3 +260,4 @@ B2U12	D129.11	arabic	أقتصد is not the comparative of economical; now أكث
 B2U1	card 8	arabic	The specify example used تحديد, which is card 5\u2019s word for identify, so the card never showed its own sense	fixed
 B2U32	cards 13 and 29	arabic	Straight quotes inside Arabic where the level uses « »	fixed
 B2U34	cards 1 and 14	arabic	الظرف singular for circumstances, and يحدد and تكلفك without the shadda the level writes elsewhere	fixed
+level	src/data/b2u*dialogues.ts (Arabic)	arabic	Fixed: 20 terms the card taught were paraphrased away in the unit’s dialogue (معاش as المبلغ الشهري, جوقة as الكورال, عنبر as المهجع, ملجأ as المأوى, and 16 more), so the learner met the word on the card and never in use. Each line now uses the taught word, and tests/headword_in_dialogue_test.py holds the list in docs/b2/headwords-in-dialogue.tsv. Rejected: u18 D147.20 breakdown, where the English means a breakdown of items, not a machine failure	fixed

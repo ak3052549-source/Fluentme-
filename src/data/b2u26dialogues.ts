@@ -136,7 +136,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "On Saturday we play, and the choir has the hall at six.",
-                "ar": "السبت نلعب، والكورال له القاعة في السادسة."
+                "ar": "السبت نلعب، والجوقة لها القاعة في السادسة."
             },
             {
                 "who": "A",
