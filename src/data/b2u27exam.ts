@@ -38,7 +38,7 @@ export const B2U27_EXAM = [
             "nod"
         ],
         "answer": 2,
-        "why": "The beat is the small silence that holds the line before the answer."
+        "why": "A beat is the pause the actor holds before answering; the answer lands after it, not inside it."
     },
     {
         "kind": "word",
@@ -103,7 +103,7 @@ export const B2U27_EXAM = [
             "The man who is walking to the mark is the director."
         ],
         "answer": 2,
-        "why": "A passive relative (which was built) cannot take -ing; it would need being built."
+        "why": "A passive relative (which was written) cannot take -ing; it would need being written."
     },
     {
         "kind": "pattern",

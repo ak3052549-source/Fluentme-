@@ -36842,7 +36842,7 @@ var B2U27 = [
 		"pos": "اسم",
 		"sense": "the part sung or played by one person alone",
 		"ex_en": "Her solo is eight bars and the whole evening hangs on it",
-		"ex_ar": "منفردتها ثمانية مقاطع والأمسية كلها معلّقة عليها.",
+		"ex_ar": "منفردتها ثمانية مازورات والأمسية كلها معلّقة عليها.",
 		"section": "B2U27S5",
 		"src": "open-profile-selection"
 	},
@@ -37187,7 +37187,7 @@ var B2U27_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "My hands tremble when I hold still, and the nerves are worse than last week.",
-				"ar": "ت tremble يداي حين أقف ساكنة، والتوتر أسوأ من الأسبوع الماضي."
+				"ar": "ترتجف يداي حين أقف ساكنة، والتوتر أسوأ من الأسبوع الماضي."
 			},
 			{
 				"who": "B",
@@ -37266,7 +37266,7 @@ var B2U27_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Move the ladder. The cue matters more than the ladder, and you must adapt the plot to the corner you have.",
-				"ar": "انقل السلّم. الإشارة أهم من السلّم، وعليك أن تكيّف المشهد مع الناصية التي عندك."
+				"ar": "انقل السلّم. الإشارة أهم من السلّم، وعليك أن تكيّف الحبكة مع الناصية التي عندك."
 			},
 			{
 				"who": "B",
@@ -37415,7 +37415,7 @@ var B2U27_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Then do not recall it. Walk through the door and let the line come.",
-				"ar": "إذن لا تتذكريه. اعبي من الباب ودعي السطر يأتي."
+				"ar": "إذن لا تتذكريه. اعبرِي من الباب ودعي السطر يأتي."
 			},
 			{
 				"who": "A",
@@ -91577,7 +91577,7 @@ var B2U27_EXAM = [
 			"nod"
 		],
 		"answer": 2,
-		"why": "The beat is the small silence that holds the line before the answer."
+		"why": "A beat is the pause the actor holds before answering; the answer lands after it, not inside it."
 	},
 	{
 		"kind": "word",
@@ -91642,7 +91642,7 @@ var B2U27_EXAM = [
 			"The man who is walking to the mark is the director."
 		],
 		"answer": 2,
-		"why": "A passive relative (which was built) cannot take -ing; it would need being built."
+		"why": "A passive relative (which was written) cannot take -ing; it would need being written."
 	},
 	{
 		"kind": "pattern",

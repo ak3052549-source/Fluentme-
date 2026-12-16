@@ -63,7 +63,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "My hands tremble when I hold still, and the nerves are worse than last week.",
-                "ar": "ت tremble يداي حين أقف ساكنة، والتوتر أسوأ من الأسبوع الماضي."
+                "ar": "ترتجف يداي حين أقف ساكنة، والتوتر أسوأ من الأسبوع الماضي."
             },
             {
                 "who": "B",
@@ -142,7 +142,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Move the ladder. The cue matters more than the ladder, and you must adapt the plot to the corner you have.",
-                "ar": "انقل السلّم. الإشارة أهم من السلّم، وعليك أن تكيّف المشهد مع الناصية التي عندك."
+                "ar": "انقل السلّم. الإشارة أهم من السلّم، وعليك أن تكيّف الحبكة مع الناصية التي عندك."
             },
             {
                 "who": "B",
@@ -291,7 +291,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then do not recall it. Walk through the door and let the line come.",
-                "ar": "إذن لا تتذكريه. اعبي من الباب ودعي السطر يأتي."
+                "ar": "إذن لا تتذكريه. اعبرِي من الباب ودعي السطر يأتي."
             },
             {
                 "who": "A",

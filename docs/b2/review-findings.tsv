@@ -89,3 +89,10 @@ b2u26	D173.22	arabic	"be asked twice" rendered يُسأل مني مرتين; now
 b2u26	exam listening 3	exam reason	Quoted "That is not a plan, that is walking with money", which is not in the dialogue; now quotes D173.13 "You would rather walk with money than sit at home."	fixed
 b2u26	exam word 4	exam prompt	Prompt gave the committee the society's Tuesday meeting while its kiln arguing is the committee's; now "The ___ argues about the kiln, and two of its members do the work." Key unchanged	fixed
 b2u26	whole unit	read	35 cards with glosses and both examples, 63 lines of D171-D173 with Arabic, 13 exam items with keys: apart from the above, no finding	fixed
+b2u27	D174.11	arabic	The line carried raw English: "ت tremble يداي حين أقف ساكنة"; now ترتجف يداي	fixed
+b2u27	D175.5	arabic	"adapt the plot to the corner" rendered المشهد (the scene); now الحبكة	fixed
+b2u27	D176.12	arabic	"walk through the door" rendered اعبي (fill); now اعبرِي من الباب	fixed
+b2u27	B2U27-28	arabic	"eight bars" rendered ثمانية مقاطع; now ثمانية مازورات	fixed
+b2u27	exam grammar 8	exam reason	Reason cited "which was built" while the item says "which was written"; now matches its own item	fixed
+b2u27	exam word 3	exam reason	Restated the prompt with the blank filled; now says what a beat is for	fixed
+b2u27	whole unit	read	35 cards with glosses and both examples, 64 lines of D174-D176 with Arabic, 13 exam items with keys: apart from the above, no finding. All three listening quotes are exact	fixed

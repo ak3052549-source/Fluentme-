@@ -305,7 +305,7 @@ export const B2U27 = [
         "pos": "اسم",
         "sense": "the part sung or played by one person alone",
         "ex_en": "Her solo is eight bars and the whole evening hangs on it",
-        "ex_ar": "منفردتها ثمانية مقاطع والأمسية كلها معلّقة عليها.",
+        "ex_ar": "منفردتها ثمانية مازورات والأمسية كلها معلّقة عليها.",
         "section": "B2U27S5",
         "src": "open-profile-selection"
     },
