@@ -180,25 +180,25 @@ _The same kitchen thirty years later, and two people writing a review they will 
 **Vocabulary (6)**
 
 1. The ___ is a port town in the winter, and the weather does half the work.
-   A. setting · B. critic · C. climax · D. moral
+   A. critic · B. moral · C. setting · D. climax
 2. The ___ knows what the boy is thinking and never says how.
-   A. narrator · B. coward · C. critic · D. masterpiece
+   A. coward · B. narrator · C. critic · D. masterpiece
 3. Nobody states the ___; the story is about the reader working it out.
-   A. motive · B. thrill · C. grief · D. popularity
+   A. thrill · B. grief · C. popularity · D. motive
 4. The ___ starts over a borrowed chair and ends over an inheritance.
    A. conflict · B. atmosphere · C. genre · D. despair
 5. His ___ arrives in the third act and lasts exactly one page.
-   A. courage · B. cruelty · C. persistence · D. destiny
+   A. cruelty · B. persistence · C. courage · D. destiny
 6. The ___ is worst on page two hundred, and the ending earns it back.
-   A. despair · B. thriller · C. coincidence · D. fate
+   A. thriller · B. despair · C. coincidence · D. fate
 
 **Grammar (2)**
 
 7. Which sentence uses the past perfect continuous correctly?
-   A. I had been reading for an hour before I noticed the narrator.
-   B. I had been read for an hour before I noticed the narrator.
-   C. I was been reading for an hour before I noticed the narrator.
-   D. I had reading for an hour before I noticed the narrator.
+   A. I had been read for an hour before I noticed the narrator.
+   B. I was been reading for an hour before I noticed the narrator.
+   C. I had reading for an hour before I noticed the narrator.
+   D. I had been reading for an hour before I noticed the narrator.
 8. Which sentence says how long the activity had gone on before the past event?
    A. She had been carrying the letter for two days before she opened it.
    B. She had been carrying the letter when she opened it.
@@ -208,22 +208,22 @@ _The same kitchen thirty years later, and two people writing a review they will 
 **Pattern (2)**
 
 9. Which sentence uses lead up correctly?
-   A. Those are the chapters that lead up to the fire.
-   B. Those are the chapters that lead up the fire.
+   A. Those are the chapters that lead up the fire.
+   B. Those are the chapters that lead up to the fire.
    C. Those are the chapters that lead up to the fire happens.
    D. Those are the chapters that lead up in the fire.
 10. Which sentence is correct?
-   A. The scenes lead up to the fire in the kitchen.
-   B. The scenes lead up the fire in the kitchen.
-   C. The scenes lead up to the fire is in the kitchen.
+   A. The scenes lead up the fire in the kitchen.
+   B. The scenes lead up to the fire is in the kitchen.
+   C. The scenes lead up to the fire in the kitchen.
    D. The scenes are lead up to the fire in the kitchen.
 
 **Listening (3)**
 
 11. Why does the reader accept the meeting on the ferry?
-   A. Because one coincidence is allowed in a novel.
-   B. Because the ferry is in the first chapter.
-   C. Because the narrator arranges it.
+   A. Because the ferry is in the first chapter.
+   B. Because the narrator arranges it.
+   C. Because one coincidence is allowed in a novel.
    D. Because the critic praises it.
 12. What does the fire lead up to?
    A. Nothing, which is the point.
@@ -231,9 +231,9 @@ _The same kitchen thirty years later, and two people writing a review they will 
    C. The climax in the kitchen.
    D. The letter coming back.
 13. What is the motive in the end?
-   A. Fear, not revenge.
-   B. Revenge, not fear.
+   A. Revenge, not fear.
+   B. Fear, not revenge.
    C. Money, and the borrowed chair.
    D. Destiny, as the first scene says.
 
-**Answer key:** 1A 2A 3A 4A 5A 6A 7A 8A 9A 10A 11A 12A 13A
+**Answer key:** 1C 2B 3D 4A 5C 6B 7D 8A 9B 10C 11C 12A 13B
