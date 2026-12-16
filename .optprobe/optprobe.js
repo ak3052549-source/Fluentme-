@@ -21968,12 +21968,12 @@ var B2U12_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "The salary came in last night, and the notebook is open.",
-				"ar": "نزل الراتب ليلة أمس، والدفتر مفتوح."
+				"ar": "الراتب وصل الليلة الماضية، والدفتر مفتوح."
 			},
 			{
 				"who": "B",
 				"en": "Then start with the rent, before anything else.",
-				"ar": "إذن ابدأ بالإيجار، قبل أي شيء آخر."
+				"ar": "إذن ابدأي بالإيجار قبل أي شيء."
 			},
 			{
 				"who": "A",
@@ -21983,17 +21983,17 @@ var B2U12_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Good. What is the amount left?",
-				"ar": "جيد. كم المبلغ المتبقي؟"
+				"ar": "جيد. وكم المبلغ الباقي؟"
 			},
 			{
 				"who": "A",
-				"en": "Four thousand two hundred, and that is less than last month.",
-				"ar": "أربعة آلاف ومئتان، وهذا أقل من الشهر الماضي."
+				"en": "Four thousand two hundred, and that is less than last month, because my income is the same and the bills are not.",
+				"ar": "أربعة آلاف ومئتان، وهذا أقل من الشهر الماضي، لأن دخلي هو نفسه والفواتير ليست كذلك."
 			},
 			{
 				"who": "B",
 				"en": "Less because the electricity went up, not because we spent more.",
-				"ar": "أقل لأن الكهرباء ارتفعت، لا لأننا صرفنا أكثر."
+				"ar": "أقل لأن الكهرباء ارتفعت، لا لأننا أنفقنا أكثر."
 			},
 			{
 				"who": "A",
@@ -22003,12 +22003,12 @@ var B2U12_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Factor in the school fees before we divide anything.",
-				"ar": "ضع مصاريف المدرسة في الحساب قبل أن نقسّم أي شيء."
+				"ar": "احسبي رسوم المدرسة قبل أن نقسّم أي شيء."
 			},
 			{
 				"who": "A",
 				"en": "They are due on the tenth, and they are the largest line.",
-				"ar": "موعدها العاشر، وهي أكبر بند."
+				"ar": "مستحقة في العاشر، وهي أكبر بند."
 			},
 			{
 				"who": "B",
@@ -22017,13 +22017,13 @@ var B2U12_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The more we cook at home, the less the food bill is. That is not new.",
-				"ar": "كلما طبخنا في البيت أكثر، قلّت فاتورة الطعام. هذا ليس جديدًا."
+				"en": "The more we cook at home, the less the food bill is, and it is more economical than the shop on the corner.",
+				"ar": "كلما طبخنا في البيت قلّت فاتورة الطعام، وهو أقتصد من متجر الناصية."
 			},
 			{
 				"who": "B",
-				"en": "Then write it down as a rule, not as a hope.",
-				"ar": "إذن اكتبها قاعدة، لا أمنية."
+				"en": "Then write it down as a rule, not as a hope, and reduce the takeaway line to zero, because that line is the wasteful one.",
+				"ar": "إذن اكتبيه قاعدة لا أملًا، وخفّضي بند الوجبات الجاهزة إلى صفر، لأن ذلك البند هو المُهدر."
 			},
 			{
 				"who": "A",
@@ -22033,17 +22033,17 @@ var B2U12_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "One a week, and the rest by bus.",
-				"ar": "واحد في الأسبوع، والباقي بالمواصلات."
+				"ar": "واحد في الأسبوع، والباقي بالباص."
 			},
 			{
 				"who": "A",
 				"en": "That is the only luxury I kept last month, and it cost us three hundred.",
-				"ar": "هذه الرفاهية الوحيدة التي أبقيتها الشهر الماضي، وكلّفتنا ثلاثمئة."
+				"ar": "هذا الترف الوحيد الذي أبقيته الشهر الماضي، وكلّفنا ثلاثمئة."
 			},
 			{
 				"who": "B",
-				"en": "Keep it. A month with no luxury is a month people give up on.",
-				"ar": "أبقها. الشهر الذي لا رفاهية فيه هو شهر يستسلم فيه الناس."
+				"en": "Keep it. A month with no luxury is a month people give up on, and being stingy with yourself is not the same as being careful.",
+				"ar": "أبقيه. شهر بلا ترف شهر يستسلم فيه الناس، والبخل على نفسك ليس مثل الحذر."
 			},
 			{
 				"who": "A",
@@ -22052,18 +22052,18 @@ var B2U12_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Small three times is not small. Look at the total, not the month.",
-				"ar": "صغير ثلاث مرات ليس صغيرًا. انظر إلى الإجمالي، لا إلى الشهر."
+				"en": "Small three times is not small. Look at the total, not the month, and the annual picture is what matters.",
+				"ar": "صغير ثلاث مرات ليس صغيرًا. انظري إلى المجموع لا إلى الشهر، والصورة السنوية هي المهمة."
 			},
 			{
 				"who": "A",
 				"en": "The monthly total is on the last page. It has gone down twice this year.",
-				"ar": "الإجمالي الشهري في الصفحة الأخيرة. انخفض مرتين هذا العام."
+				"ar": "المجموع الشهري في الصفحة الأخيرة. انخفض مرتين هذه السنة."
 			},
 			{
 				"who": "B",
-				"en": "Then we are doing something right. Close the notebook, and we start again on the twenty-fifth.",
-				"ar": "إذن نحن نفعل شيئًا صحيحًا. أغلق الدفتر، ونبدأ من جديد في الخامس والعشرين."
+				"en": "Then we are doing something right. Close the notebook, and we start again next month.",
+				"ar": "إذن نفعل شيئًا صحيحًا. أغلقي الدفتر، ونبدأ من جديد الشهر القادم."
 			}
 		]
 	},
@@ -22077,7 +22077,7 @@ var B2U12_DIALOGUES = [
 			{
 				"who": "C",
 				"en": "Good morning, how can I help?",
-				"ar": "صباح الخير، كيف أساعدك؟"
+				"ar": "صباح الخير، كيف أساعد؟"
 			},
 			{
 				"who": "B",
@@ -22086,38 +22086,38 @@ var B2U12_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "One moment. The balance is eleven thousand, and the next payment is on the first.",
-				"ar": "لحظة. الرصيد أحد عشر ألفًا، والدفعة القادمة في الأول."
+				"en": "One moment. The balance is eleven thousand, and the next payment is on the fifteenth.",
+				"ar": "لحظة. الرصيد أحد عشر ألفًا، والدفعة القادمة في الخامس عشر."
 			},
 			{
 				"who": "B",
 				"en": "That matches what I have. Now the card.",
-				"ar": "هذا يطابق ما لديّ. والآن البطاقة."
+				"ar": "هذا يطابق ما عندي. والآن البطاقة."
 			},
 			{
 				"who": "C",
 				"en": "The card shows a debit of six hundred this month that you did not repay.",
-				"ar": "على البطاقة خصم بستمئة هذا الشهر لم تسدّده."
+				"ar": "البطاقة تُظهر مدينًا بستمئة هذا الشهر لم تسدّده."
 			},
 			{
 				"who": "B",
 				"en": "Six hundred? I paid the card in full on the third.",
-				"ar": "ستمئة؟ لقد سدّدت البطاقة كاملة في الثالث."
+				"ar": "ستمئة؟ سدّدت البطاقة كاملة في الثالث."
 			},
 			{
 				"who": "C",
 				"en": "You paid the amount you saw, and two charges came after it.",
-				"ar": "سدّدت المبلغ الذي رأيته، وجاء خصمان بعده."
+				"ar": "سدّدت المبلغ الذي رأيته، وجاءت نفقتان بعده."
 			},
 			{
 				"who": "B",
 				"en": "So I ran up a bill without noticing.",
-				"ar": "إذن راكمت فاتورة دون أن أنتبه."
+				"ar": "إذن تراكمت عليّ فاتورة دون أن أنتبه."
 			},
 			{
 				"who": "C",
 				"en": "It happens when the card is used for small things.",
-				"ar": "يحدث ذلك حين تُستخدم البطاقة في أشياء صغيرة."
+				"ar": "يحدث ذلك حين تُستخدم البطاقة لأشياء صغيرة."
 			},
 			{
 				"who": "B",
@@ -22127,7 +22127,7 @@ var B2U12_DIALOGUES = [
 			{
 				"who": "C",
 				"en": "There is also a fee for the late payment.",
-				"ar": "هناك أيضًا رسم على الدفع المتأخر."
+				"ar": "وهناك أيضًا رسم على التأخر في السداد."
 			},
 			{
 				"who": "B",
@@ -22142,12 +22142,12 @@ var B2U12_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Fine. And if I want to repay the loan earlier?",
-				"ar": "حسنًا. وإن أردت سدّاد القرض قبل موعده؟"
+				"ar": "حسنًا. وإن أردت سداد القرض أبكر؟"
 			},
 			{
 				"who": "C",
-				"en": "You can, and the interest goes down when you do.",
-				"ar": "يمكنك، وتنخفض الفائدة حين تفعل."
+				"en": "You can, and the interest goes down when you do, and the rise in the rate last year is why it matters.",
+				"ar": "يمكنك، والفوائد تنخفض حين تفعل، وارتفاع النسبة العام الماضي هو سبب أهميته."
 			},
 			{
 				"who": "B",
@@ -22156,8 +22156,8 @@ var B2U12_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "The less time you take, the less interest you pay. I can send the figure.",
-				"ar": "كلما أخذت وقتًا أقل، دفعت فائدة أقل. أستطيع إرسال الرقم."
+				"en": "The less time you take, the less interest you pay. I can send the figure today.",
+				"ar": "كلما قلّ الوقت قلّت الفوائد. أستطيع إرسال الرقم اليوم."
 			},
 			{
 				"who": "B",
@@ -22166,18 +22166,18 @@ var B2U12_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "I can stop it today. The debt stays as it is until you pay.",
-				"ar": "أستطيع إيقافها اليوم. الدَّين يبقى كما هو حتى تسدّد."
+				"en": "I can stop it today. The debt stays as it is until you pay, and the mortgage is a separate file.",
+				"ar": "أستطيع إيقافها اليوم. الدين يبقى كما هو حتى تدفع، والرهن العقاري ملف منفصل."
 			},
 			{
 				"who": "B",
 				"en": "Then stop it. I would rather owe one thing I can see than ten I cannot.",
-				"ar": "إذن أوقفها. أفضّل أن أكون مدينًا بشيء واحد أراه على عشرة لا أراها."
+				"ar": "إذن أوقفها. أفضّل أن يكون عليّ دين واحد أراه على عشرة لا أراها."
 			},
 			{
 				"who": "C",
 				"en": "Done. The confirmation will reach you by message within the hour.",
-				"ar": "تم. سيصلك التأكيد برسالة خلال ساعة."
+				"ar": "تم. سيصلك التأكيد برسالة في غضون ساعة."
 			}
 		]
 	},
@@ -22191,27 +22191,27 @@ var B2U12_DIALOGUES = [
 			{
 				"who": "C",
 				"en": "You want an account for savings. How much can you set aside each month?",
-				"ar": "تريدين حسابًا للمدّخرات. كم تستطيعين أن تعزلي كل شهر؟"
+				"ar": "تريدين حسابًا للتوفير. كم تستطيعين أن تعزلي كل شهر؟"
 			},
 			{
 				"who": "A",
 				"en": "I do not know the number. That is why I am here.",
-				"ar": "لا أعرف الرقم. لهذا أنا هنا."
+				"ar": "لا أعرف الرقم. ولهذا أنا هنا."
 			},
 			{
 				"who": "C",
 				"en": "Then let us find it. What comes in?",
-				"ar": "إذن لنجده. كم يدخل؟"
+				"ar": "إذن لنجده. ماذا يدخل؟"
 			},
 			{
 				"who": "A",
 				"en": "My wage is fixed, and there is a small allowance from my father.",
-				"ar": "أجري ثابت، وهناك مبلغ مخصّص صغير من أبي."
+				"ar": "أجري ثابت، وهناك مبلغ صغير من أبي."
 			},
 			{
 				"who": "C",
 				"en": "And what goes out that you cannot change?",
-				"ar": "وما يخرج ولا يمكنك تغييره؟"
+				"ar": "وماذا يخرج ولا تستطيعين تغييره؟"
 			},
 			{
 				"who": "A",
@@ -22221,17 +22221,17 @@ var B2U12_DIALOGUES = [
 			{
 				"who": "C",
 				"en": "That is a household of two, and the fixed part is more than half.",
-				"ar": "هذه أُسرة من فردين، والجزء الثابت أكثر من النصف."
+				"ar": "هذه أسرة من اثنين، والجزء الثابت أكثر من النصف."
 			},
 			{
 				"who": "A",
-				"en": "It is. The rest goes in small amounts and disappears.",
-				"ar": "نعم. الباقي يذهب في مبالغ صغيرة ويختفي."
+				"en": "It is. The rest goes in small amounts and disappears, and the finance of it is a mystery to me.",
+				"ar": "نعم. والباقي يذهب بمبالغ صغيرة ويختفي، ومالية ذلك لغز بالنسبة لي."
 			},
 			{
 				"who": "C",
 				"en": "Then the first step is not saving, it is seeing. Keep every receipt for one month.",
-				"ar": "إذن الخطوة الأولى ليست الادخار، بل الرؤية. احتفظي بكل إيصال لشهر."
+				"ar": "إذن الخطوة الأولى ليست التوفير بل الرؤية. احفظي كل إيصال شهرًا واحدًا."
 			},
 			{
 				"who": "A",
@@ -22240,8 +22240,8 @@ var B2U12_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "One month. The more you see, the less you guess.",
-				"ar": "شهر واحد. كلما رأيت أكثر، خمّنت أقل."
+				"en": "One month. The more you see, the less you guess, and the economy of a household is made of small numbers.",
+				"ar": "شهر واحد. كلما رأيتِ أكثر خمّنتِ أقل، واقتصاد الأسرة مصنوع من أرقام صغيرة."
 			},
 			{
 				"who": "A",
@@ -22250,28 +22250,28 @@ var B2U12_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "We take the smallest amount that hurts, and we set it aside on the first day.",
-				"ar": "نأخذ أصغر مبلغ يُوجع، ونعزله في اليوم الأول."
+				"en": "We take the smallest amount that hurts, and we set it aside on the first day, and we invest it in the fund rather than the pot at home.",
+				"ar": "نأخذ أصغر مبلغ يؤلم، ونعزله في اليوم الأول، ونستثمره في الصندوق لا في القدر في البيت."
 			},
 			{
 				"who": "A",
 				"en": "If it hurts, I will stop after two months.",
-				"ar": "إن كان يُوجع، سأتوقف بعد شهرين."
+				"ar": "إن آلمني سأتوقف بعد شهرين."
 			},
 			{
 				"who": "C",
 				"en": "That is why it must be small. A cushion is built slowly or not at all.",
-				"ar": "لهذا يجب أن يكون صغيرًا. الاحتياطي يُبنى ببطء أو لا يُبنى."
+				"ar": "ولهذا يجب أن يكون صغيرًا. الوسادة تُبنى ببطء أو لا تُبنى."
 			},
 			{
 				"who": "A",
 				"en": "How much would you suggest?",
-				"ar": "كم تقترح؟"
+				"ar": "وكم تقترح؟"
 			},
 			{
 				"who": "C",
 				"en": "Five hundred a month, and the fund stays closed for the first year.",
-				"ar": "خمس مئة في الشهر، ويبقى الصندوق مغلقًا في السنة الأولى."
+				"ar": "خمسمئة في الشهر، والصندوق يبقى مغلقًا في السنة الأولى."
 			},
 			{
 				"who": "A",
@@ -22280,23 +22280,23 @@ var B2U12_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "Then you use it, and you start again. That is not failure.",
-				"ar": "إذن تستخدمينه، وتبدأين من جديد. هذا ليس فشلًا."
+				"en": "Then you use it, and you start again. That is not failure, and you are not bankrupt either.",
+				"ar": "إذن تستخدمينه، وتبدئين من جديد. هذا ليس فشلًا، ولست مفلسة أيضًا."
 			},
 			{
 				"who": "A",
 				"en": "My sister keeps her savings in a pot at home. She says banks are for the wealthy.",
-				"ar": "أختي تحتفظ بمدّخراتها في حصّالة في البيت. تقول إن البنوك للأثرياء."
+				"ar": "أختي تحفظ توفيرها في قدر في البيت. تقول إن البنوك للأثرياء."
 			},
 			{
 				"who": "C",
-				"en": "A pot at home is a start, but it does not grow, and it is easy to open.",
-				"ar": "الحصّالة في البيت بداية، لكنها لا تنمو، ومن السهل فتحها."
+				"en": "A pot at home is a start, but it does not grow, and the financial advice she has been given is a pot.",
+				"ar": "القدر في البيت بداية، لكنه لا ينمو، والنصيحة المالية التي أُعطيت هي قدر."
 			},
 			{
 				"who": "A",
-				"en": "Then open the account. I will bring the receipts in a month, and we will see the number.",
-				"ar": "إذن افتح الحساب. سأحضر الإيصالات بعد شهر، ونرى الرقم."
+				"en": "Then open the account. I will bring the receipts in a month.",
+				"ar": "إذن افتح الحساب. سأحضر الإيصالات بعد شهر."
 			}
 		]
 	}
@@ -82454,7 +82454,7 @@ var LISTEN_QUESTIONS = {
 				"Four thousand two hundred."
 			],
 			answer: 0,
-			why: "\"The balance is eleven thousand, and the next payment is on the first.\""
+			why: "\"The balance is eleven thousand, and the next payment is on the fifteenth.\""
 		},
 		{
 			q: "Why does the card show a debit of six hundred?",
@@ -82511,7 +82511,7 @@ var LISTEN_QUESTIONS = {
 				"It grows faster than an account."
 			],
 			answer: 0,
-			why: "\"A pot at home is a start, but it does not grow, and it is easy to open.\""
+			why: "\"A pot at home is a start, but it does not grow\""
 		}
 	],
 	D132: [
@@ -86366,9 +86366,9 @@ var DLG_AUDIO = {
 	D126: "/assets/D126-BWuuZcoD.mp3",
 	D127: "/assets/D127-DnDkjtlZ.mp3",
 	D128: "/assets/D128-DZK9iDSZ.mp3",
-	D129: "/assets/D129-BfJV_jpA.mp3",
-	D130: "/assets/D130-DtN-FKGQ.mp3",
-	D131: "/assets/D131-uLVUOqOI.mp3",
+	D129: "/assets/D129-CYlnTvDe.mp3",
+	D130: "/assets/D130-CcdL8Ljk.mp3",
+	D131: "/assets/D131-CJgLtHD7.mp3",
 	D132: "/assets/D132-DH7-Sn1w.mp3",
 	D133: "/assets/D133-BDLiMgAz.mp3",
 	D134: "/assets/D134-HuxH5YOF.mp3",
