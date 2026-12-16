@@ -27,6 +27,57 @@ KOKORO = '/downloads/kokoro/kokoro-v1.0.onnx'
 VOICES = '/downloads/kokoro/voices-v1.0.bin'
 SPEAKER_VOICE = {'A': 'af_heart', 'B': 'am_michael', 'C': 'af_bella'}
 
+SOURCES = 'sources.json'
+
+
+def sources_path(out):
+    return os.path.join(out, SOURCES)
+
+
+def load_sources(out, cache):
+    """Which text produced each clip on disk, keyed by clip name.
+
+    The recorder used to skip any line whose clip file existed, so a rewritten
+    line kept its old recording and was only caught later, by the verifier,
+    which then reported the mismatch as a defect in the new text. The clip's
+    text is stored beside it instead: a clip is reused only when the text being
+    recorded is the text that made it.
+
+    Build directories that predate this file borrow a text from the transcript
+    cache, but only while the cached sha still matches the audio on disk; a
+    clip with no provenance at all is recorded again rather than trusted.
+    """
+    src = {}
+    path = sources_path(out)
+    if os.path.exists(path):
+        try:
+            src = json.load(open(path, encoding='utf-8'))
+        except ValueError:
+            src = {}
+    for name, entry in cache.items():
+        if name in src or not entry.get('text') or not entry.get('sha'):
+            continue
+        clip = os.path.join(out, name)
+        if os.path.exists(clip) and V._sha(clip) == entry['sha']:
+            src[name] = entry['text']
+    return src
+
+
+def save_sources(out, src):
+    path = sources_path(out)
+    tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as fh:
+        json.dump(src, fh, ensure_ascii=False, indent=0, sort_keys=True)
+    os.replace(tmp, path)
+
+
+def needs_record(out, name, text, src):
+    """True unless this exact text is the one that produced the clip on disk."""
+    if not os.path.exists(os.path.join(out, name)):
+        return True
+    return src.get(name) != text
+
+
 
 def dialogues(ids):
     """The dialogue data for the ids asked for, from whichever unit file holds them.
@@ -104,13 +155,14 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     cache_path = os.path.join(a.out, 'transcripts.json')
     cache = V._load_cache(cache_path)
+    src = load_sources(a.out, cache)
     made, fails = 0, []
     allowed = []
     for d in dialogues(a.ids):
         for i, line in enumerate(d['lines'], 1):
             name = '%s-%02d-%s.mp3' % (d['id'], i, line['who'])
             path = os.path.join(a.out, name)
-            if not os.path.exists(path):
+            if needs_record(a.out, name, line['en'], src):
                 wav = path.replace('.mp3', '.wav')
                 samples, sr = k.create(line['en'], voice=SPEAKER_VOICE[line['who']],
                                        speed=1.0, lang='en-us')
@@ -125,6 +177,8 @@ def main():
                 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav,
                                 '-ar', '44100', '-ac', '1', '-b:a', '96k', path], check=True)
                 os.remove(wav)
+                src[name] = line['en']
+                save_sources(a.out, src)
                 made += 1
             if a.verify:
                 entry = cache.setdefault(name, {})
