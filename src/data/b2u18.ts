@@ -117,8 +117,8 @@ export const B2U18 = [
         "en": "bulb",
         "pos": "اسم",
         "sense": "the glass part that makes light",
-        "ex_en": "The bulb is the cheapest thing to fail in the house, and the one people live with longest.",
-        "ex_ar": "المصباح أرخص عطل في البيت، وأكثر الأعطال التي يتعايش معها الناس.",
+        "ex_en": "A bulb is the cheapest thing in the house to replace, and people put up with a broken one for weeks.",
+        "ex_ar": "المصباح أرخص ما يمكن استبداله في البيت، والناس يتحمّلون مصباحًا معطّلًا أسابيع.",
         "section": "B2U18S2",
         "src": "open-profile-selection"
     },
@@ -315,8 +315,8 @@ export const B2U18 = [
         "en": "annoying",
         "pos": "صفة",
         "sense": "making you slightly angry",
-        "ex_en": "The most annoying part is not the fault, it is the hold music.",
-        "ex_ar": "أكثر ما يزعج ليس العطل، بل موسيقى الانتظار.",
+        "ex_en": "The most annoying part is not the fault but the hold music.",
+        "ex_ar": "الجزء الأكثر إزعاجًا ليس العطل بل موسيقى الانتظار.",
         "section": "B2U18S5",
         "src": "open-profile-selection"
     },
@@ -359,8 +359,8 @@ export const B2U18 = [
         "en": "inconvenient",
         "pos": "صفة",
         "sense": "causing trouble at a bad time",
-        "ex_en": "The visit is inconvenient, the fault is inconvenient, and neither is an emergency.",
-        "ex_ar": "الزيارة غير مناسبة، والعطل غير مناسب، وليس أي منهما حالة طارئة.",
+        "ex_en": "The visit is inconvenient, but the fault is not an emergency.",
+        "ex_ar": "الزيارة غير مناسبة، لكن العطل ليس حالة طارئة.",
         "section": "B2U18S5",
         "src": "open-profile-selection"
     },

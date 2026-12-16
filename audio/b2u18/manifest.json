@@ -560,7 +560,7 @@
         },
         {
             "file": "public/wordaudio/B2U18S-11-sentence.mp3",
-            "text": "The bulb is the cheapest thing to fail in the house, and the one people live with longest.",
+            "text": "A bulb is the cheapest thing in the house to replace, and people put up with a broken one for weeks.",
             "voice": "af_heart"
         },
         {
@@ -650,7 +650,7 @@
         },
         {
             "file": "public/wordaudio/B2U18S-29-sentence.mp3",
-            "text": "The most annoying part is not the fault, it is the hold music.",
+            "text": "The most annoying part is not the fault but the hold music.",
             "voice": "af_heart"
         },
         {
@@ -670,7 +670,7 @@
         },
         {
             "file": "public/wordaudio/B2U18S-33-sentence.mp3",
-            "text": "The visit is inconvenient, the fault is inconvenient, and neither is an emergency.",
+            "text": "The visit is inconvenient, but the fault is not an emergency.",
             "voice": "af_heart"
         },
         {

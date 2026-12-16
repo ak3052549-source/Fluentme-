@@ -62,8 +62,8 @@ export const B2U21 = [
         "en": "intense",
         "pos": "صفة",
         "sense": "very strong, with no let-up",
-        "ex_en": "Twenty minutes of intense questions and no water on the table.",
-        "ex_ar": "عشرون دقيقة من أسئلة مكثّفة ولا ماء على الطاولة.",
+        "ex_en": "It was twenty minutes of intense questions, with no water on the table.",
+        "ex_ar": "كانت عشرين دقيقة من الأسئلة المكثّفة، بلا ماء على الطاولة.",
         "section": "B2U21S1",
         "src": "open-profile-selection"
     },

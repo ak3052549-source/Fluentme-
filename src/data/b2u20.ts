@@ -117,8 +117,8 @@ export const B2U20 = [
         "en": "immediate",
         "pos": "صفة",
         "sense": "happening at once",
-        "ex_en": "The immediate version was wrong, and the corrected one took two days.",
-        "ex_ar": "النسخة الفورية كانت خاطئة، والمصحّحة استغرقت يومين.",
+        "ex_en": "The immediate report was wrong, and the correction took two days.",
+        "ex_ar": "التقرير الفوري كان خاطئًا، واستغرق التصحيح يومين.",
         "section": "B2U20S2",
         "src": "open-profile-selection"
     },
@@ -293,8 +293,8 @@ export const B2U20 = [
         "en": "undoubtedly",
         "pos": "ظرف",
         "sense": "without any doubt, in the writer's view",
-        "ex_en": "Undoubtedly the most quoted line, and the only one nobody said.",
-        "ex_ar": "هو بلا شكّ أكثر سطر مُقتبس، وهو الوحيد الذي لم يقله أحد.",
+        "ex_en": "It is undoubtedly the most quoted line, and the only one nobody said.",
+        "ex_ar": "بلا شكّ، هي أكثر عبارة مقتبسة، والوحيدة التي لم يقلها أحد.",
         "section": "B2U20S4",
         "src": "open-profile-selection"
     },

@@ -735,248 +735,248 @@
   "text": "the word is accuse"
  },
  "B2U21S-1-sentence.mp3": {
-  "bytes": 47691,
-  "key": "4535bf18f217874f5016eae4a8eba57e",
-  "sha256": "5b6f2291b61c0b5cbaef7831c5e070f69eb776a2e76435e160950a4561f32639",
+  "bytes": 47273,
+  "key": "6c70e6c8940bacbc2c488d8322646cb0",
+  "sha256": "eeb1e6a58ee916cd01ef33cbc19e9d7af1da6a1c0b7f192708408d15f7346019",
   "slot": "sentence",
-  "text": "The interviewer asked it once, quietly, and then waited"
+  "text": "The interviewer asked it once, quietly, and then waited."
  },
  "B2U21S-10-sentence.mp3": {
-  "bytes": 56050,
-  "key": "ba93d893ae118a931f56ceb602d1ed82",
-  "sha256": "de65098f768e682f84ec79f24237731c8465b5ac6a7432fbd5c070c4f0a355d4",
+  "bytes": 58140,
+  "key": "f5142634cb51ba7107be73998fe07279",
+  "sha256": "f4f340790038097b35ee3dcc04c1806feef77c8036e918a72d7d95cc65cfc4f0",
   "slot": "sentence",
-  "text": "He denied it twice, and the second time he explained instead"
+  "text": "He denied it twice, and the second time he explained instead."
  },
  "B2U21S-11-sentence.mp3": {
-  "bytes": 60648,
-  "key": "5bee89f1899ba38da469fa6cd0c456d1",
-  "sha256": "f93ca14d275432d648ddd5fc44c185aa11559575730661b544673cd63d0c1319",
+  "bytes": 61484,
+  "key": "5d3a29cc862869480dd365a85ffc2b16",
+  "sha256": "df2c888cda0fcc42cd3567e56a4e42cff71f587ae0ad444adff42d7e226e6490",
   "slot": "sentence",
-  "text": "He acknowledged the date and not the decision, which is half an answer"
+  "text": "He acknowledged the date and not the decision, which is half an answer."
  },
  "B2U21S-12-sentence.mp3": {
   "bytes": 53960,
-  "key": "23f7c4fc4443588870184d5ab77ba5f7",
-  "sha256": "326e65d350f3057394ff45a3812abad187e6c8a756f00029d6be6d6477cccf49",
+  "key": "a721ca163239aacea4eb6ad484a5aaa7",
+  "sha256": "81534b78124614c8461523cfb279cfa1c2168e96bc0afdd013abac0194d03855",
   "slot": "sentence",
-  "text": "She conceded the point and then took it back in the next sentence"
+  "text": "She conceded the point and then took it back in the next sentence."
  },
  "B2U21S-13-sentence.mp3": {
   "bytes": 58140,
-  "key": "c8b5711ec7a44bfafdf84e64c6254500",
-  "sha256": "c40a3b10f9f0c016dbacfad5fc09f826a1360dbda8a42dae58ce091fc7a830ca",
+  "key": "10fab57d48fbeac236c4259975ef9d4e",
+  "sha256": "6846cfc362e1b7a8fc18f2c86ff6383f6fc662c0e1a6372183fdc4ac405de658",
   "slot": "sentence",
-  "text": "His defence was that everybody did it, which is not a defence"
+  "text": "His defence was that everybody did it, which is not a defence."
  },
  "B2U21S-14-sentence.mp3": {
-  "bytes": 56886,
-  "key": "16e3ce83a91dfb2fe18e019f325d4aff",
-  "sha256": "40af09a4e13c9c8a19f87e94fc12930fff0fe2dbcc4c433c22fcc125ae323d14",
+  "bytes": 57304,
+  "key": "a5766e721240e0118635c5088987c7ef",
+  "sha256": "2cb0d6479d277503f4e5777b9f69fcf8be53a7ef37725dbbaf43db4bb5c5ac6c",
   "slot": "sentence",
-  "text": "He asserted it three times, and three times is not evidence"
+  "text": "He asserted it three times, and three times is not evidence."
  },
  "B2U21S-15-sentence.mp3": {
-  "bytes": 57722,
-  "key": "16cab8459daacb0352dce127c5aba95a",
-  "sha256": "b4dd6970e32d10a881503045326545df6e3b83f255034f2ad4d01c359094d429",
+  "bytes": 59394,
+  "key": "99f1e19e4d0d3e215c579d93be209587",
+  "sha256": "43dc0cfa2e72049eddbe7cba3391235c5b217619888153f85289e3cd228e2cda",
   "slot": "sentence",
-  "text": "The second answer contradicts the first, and the first is on tape"
+  "text": "The second answer contradicts the first, and the first is on tape."
  },
  "B2U21S-16-sentence.mp3": {
-  "bytes": 61484,
-  "key": "cd42609b964d3e54279af98b48726ac8",
-  "sha256": "080c1d2e9a5333ab72ca4281a27e36923197b8a0d463bcd32c1b5607f2b13749",
+  "bytes": 61066,
+  "key": "2cfdeacdb68c3c27d5ad6220edea1c1b",
+  "sha256": "0f036e35faae0914605a9a96f8ddae2c9a92cbbb489f7749e788965c3a866b2e",
   "slot": "sentence",
-  "text": "The two statements are contradictory and both were made under his name"
+  "text": "The two statements are contradictory and both were made under his name."
  },
  "B2U21S-17-sentence.mp3": {
   "bytes": 43929,
-  "key": "f609edce8c960d51b0441e1c4032a8cf",
-  "sha256": "dc81523b7616ccb607d2e0d5d97c0c9c1197feeb71a8769f560b8a93aa7b5908",
+  "key": "3f129a1446c08f99f8df833d29fa3b8a",
+  "sha256": "8ffb674e35dc8d663e06d2e197360f353a851c8c76d3a7a3dfb50658a66ba8be",
   "slot": "sentence",
-  "text": "To refute it you need the document, not the tone"
+  "text": "To refute it you need the document, not the tone."
  },
  "B2U21S-18-sentence.mp3": {
-  "bytes": 55632,
-  "key": "9b0b358674f1c40a264c66a1e1525074",
-  "sha256": "c8d967effefe25d6e6c66b047e60f6eeb41bdee6b5aea2786c122462434b1bdc",
+  "bytes": 57722,
+  "key": "7d3b3f210971b6e63ebf43038c700e6a",
+  "sha256": "739261c4f365283a4e7d399108339b71046cb2db3a76e68f8a9dbdce63e5f2ac",
   "slot": "sentence",
-  "text": "The criticism is not that he lied but that he did not check"
+  "text": "The criticism is not that he lied but that he did not check."
  },
  "B2U21S-19-sentence.mp3": {
-  "bytes": 58140,
-  "key": "7a4fc418e3707ea8ac6a4f0febef0d2b",
-  "sha256": "86b6e77b79f211aa7a470893bd167eaffaccc99a30ea57bbbfebbfc386101b5b",
+  "bytes": 58976,
+  "key": "6a5ebd3e110bf97a11d6695e511f3bd7",
+  "sha256": "5f42d2c15b2faae3ea2f1d97da81ddbfdf9462085ca3a6a02c5d294569ef0f94",
   "slot": "sentence",
-  "text": "You can criticise the decision without criticising the person"
+  "text": "You can criticise the decision without criticising the person."
  },
  "B2U21S-2-sentence.mp3": {
-  "bytes": 75276,
-  "key": "21d3231aeded74bf2f75aca15ed796fe",
-  "sha256": "8d644ca3561786b1b04db44ac62d304b35139e62e36cc2bf53aa53caf99f6070",
+  "bytes": 76112,
+  "key": "8039b465d426d98269a894d5d3ce5c87",
+  "sha256": "9085e7662f17faad425c694653487b9233a02f09de08ab6e45ba1b5b313e237f",
   "slot": "sentence",
-  "text": "The correspondent had covered the ministry for nine years and knew the sentence by heart"
+  "text": "The correspondent had covered the ministry for nine years and knew the sentence by heart."
  },
  "B2U21S-20-sentence.mp3": {
-  "bytes": 50199,
-  "key": "3721512d46e8a0116ab9951210d5c045",
-  "sha256": "72b924bd31947f644ccc2e203cd3fb6d6a8c596e78249b00f825eba84693de30",
+  "bytes": 51453,
+  "key": "6145188a9a1cb90762b32fb80fef3dfd",
+  "sha256": "4c5ef40feeb9836fc3c1d0267d40e42d9a9402a799c2323126e5dee0e1e747de",
   "slot": "sentence",
-  "text": "His argument has three steps and the third one is missing"
+  "text": "His argument has three steps and the third one is missing."
  },
  "B2U21S-21-sentence.mp3": {
-  "bytes": 52706,
-  "key": "dd80acda0836700014994a32b4ffe443",
-  "sha256": "027fe16ccdba74632e4e3d253b9127d316fac75bdf81083ceadfdb10285beb89",
+  "bytes": 53124,
+  "key": "4f9dbd210ee94752ade6a82ccced15db",
+  "sha256": "185dd77ec532bfe5f028e90247bdd41c26ba8bd5a6c8da1f233d9bdae724dfbc",
   "slot": "sentence",
-  "text": "She argued from the timetable, which nobody could dispute"
+  "text": "She argued from the timetable, which nobody could dispute."
  },
  "B2U21S-22-sentence.mp3": {
   "bytes": 55214,
-  "key": "c625c048e05d14f453af7a449f87dc98",
-  "sha256": "e585407355203b03d4457b8e48f4be85ab6d73f3ae38520b3ae2afdbfc046adb",
+  "key": "b6687f4307f8f446779299659bbe8f9e",
+  "sha256": "c0cab273da569803f111925b2b1de09bb0ccc17da6d49632a6d8672335694fec",
   "slot": "sentence",
-  "text": "He hesitated for two seconds, and two seconds is an answer"
+  "text": "He hesitated for two seconds, and two seconds is an answer."
  },
  "B2U21S-23-sentence.mp3": {
-  "bytes": 50199,
-  "key": "2351f603a5776620b1bf318a5f53579c",
-  "sha256": "2dd6b17c70982e115d25bde735fb0e57d9ca52591a5e1d00a22332ef6f04e079",
+  "bytes": 51453,
+  "key": "8879ef64f902a7a097ddcada3f57a980",
+  "sha256": "d618a919d4baa918089bbd3e7733b0b3bb5243d228632d350eba3f10bdedefa6",
   "slot": "sentence",
-  "text": "The hesitation came before the name, not before the date"
+  "text": "The hesitation came before the name, not before the date."
  },
  "B2U21S-24-sentence.mp3": {
-  "bytes": 58140,
-  "key": "5eb0f456738804ea3116b1c045824fa9",
-  "sha256": "142cd3b9a7eea6f87333435195ba3550998548684acf13b1b318a8c0a522e661",
+  "bytes": 57722,
+  "key": "50424c68efa6be2acb5dfb03c0411633",
+  "sha256": "63aa2ff1047567e51491f8e22e50bc4ab3eb8c370ca5c7584a68ff2078c53df5",
   "slot": "sentence",
-  "text": "The silence lasted four seconds and the interviewer let it last"
+  "text": "The silence lasted four seconds and the interviewer let it last."
  },
  "B2U21S-25-sentence.mp3": {
   "bytes": 45601,
-  "key": "1d1b6991156a369c00b3b01e72d71178",
-  "sha256": "f1af031edfec27bab77efe8e7e2b0bbe957305788571cbfc9a08748976a5e388",
+  "key": "377245736016925f8d2a2aa9d772eaa6",
+  "sha256": "c800ae5b9b8bbca1af45d0f9a2df686018c55afba5b976140283be1ef19cd4d3",
   "slot": "sentence",
-  "text": "He laughed nervously and looked at somebody off camera"
+  "text": "He laughed nervously and looked at somebody off camera."
  },
  "B2U21S-26-sentence.mp3": {
-  "bytes": 54378,
-  "key": "cb9bd2ff5eda3052ce89b77cf742d6c6",
-  "sha256": "2db5b44b1eadca0073b9861690d2e8e825e417a7a253cbde9b21d05f5ac20e10",
+  "bytes": 55632,
+  "key": "ad139172162ce190051c282559b299f4",
+  "sha256": "f22b49e28f14f7e3d8dcc0a4a3c4270a270aa71c19d1a7b78f48d89c4fa782fc",
   "slot": "sentence",
-  "text": "The room was tense for a minute and then the questions got easier"
+  "text": "The room was tense for a minute and then the questions got easier."
  },
  "B2U21S-27-sentence.mp3": {
-  "bytes": 41004,
-  "key": "39756c77d25a38b99c52720d58b81e35",
-  "sha256": "b4033db6e3f5c11f0dd51e936c2cdd82ddcc2fcc3c17c698b425c596fac8f9c5",
+  "bytes": 41422,
+  "key": "635f9b45523e3901e5d670bcd4692593",
+  "sha256": "70980e4c47798ed24f9cec675349d3d59536e3407519c07654f9831f1f95125a",
   "slot": "sentence",
-  "text": "I am not convinced, and I am willing to be"
+  "text": "I am not convinced, and I am willing to be."
  },
  "B2U21S-28-sentence.mp3": {
-  "bytes": 53960,
-  "key": "3716618530347c4633cd7d8a4db085c6",
-  "sha256": "89a31f866d55aef5489d39a54ad0165d80d9b7687926db74f3865a89d9059447",
+  "bytes": 54378,
+  "key": "782460b07b17d5f81de7faec14b14995",
+  "sha256": "9e1d11de58dc71978259b7ca6ec52bc2eaf810f7d586349add7776ec1a232f90",
   "slot": "sentence",
-  "text": "Admittedly the letter is late, and it is still the only letter"
+  "text": "Admittedly the letter is late, and it is still the only letter."
  },
  "B2U21S-29-sentence.mp3": {
   "bytes": 49363,
-  "key": "6bf992caefe6f5b9faee18fb1fb33cfe",
-  "sha256": "da64c2bae25ef05ffb289f8277bb6d300c4b817247677ec5995dcf30be6d29f5",
+  "key": "231ac3381d6b8397ab3f45a8b538aaba",
+  "sha256": "d92c735e430d6a9105cc9332a1e7c0a36fde3b6ad16f19f875bd3061d20b4952",
   "slot": "sentence",
-  "text": "She confronted him with the date, and he asked for water"
+  "text": "She confronted him with the date, and he asked for water."
  },
  "B2U21S-3-sentence.mp3": {
-  "bytes": 64409,
-  "key": "787164c761c7e912d67bf82fcb756923",
-  "sha256": "ccd4a59ef45d45ebf9571307c6bb75f530c01c23b6bcc3429e410baf9c4c971d",
+  "bytes": 66081,
+  "key": "a41ecef2a284553784366698f3224c70",
+  "sha256": "bcc439381f40947165ecdcbf1b13e8eddf46b986b18928a3ba8e7f1c06ac4d3d",
   "slot": "sentence",
-  "text": "The question was challenging and it was not rude, and that is the craft"
+  "text": "The question was challenging and it was not rude, and that is the craft."
  },
  "B2U21S-30-sentence.mp3": {
-  "bytes": 54378,
-  "key": "dcc92174e0d5539b48b4c6f7e4fe6d4e",
-  "sha256": "af15c92b66b8c904fbfd358503623f5fc08f95f7e86c3d7241e0703da87fb59a",
+  "bytes": 55632,
+  "key": "5ca425c32604414e2814cb6e21937a32",
+  "sha256": "1721d432ecbbf4328fb9b8985c3fe025c15f6bf19d2bd7a315bb39955da22e5c",
   "slot": "sentence",
-  "text": "The refusal was polite, complete, and the fourth one this month"
+  "text": "The refusal was polite, complete, and the fourth one this month."
  },
  "B2U21S-31-sentence.mp3": {
-  "bytes": 41422,
-  "key": "8e3aa4bc707c74d84f63bd8a3e10b9ec",
-  "sha256": "b02a680c2d33a31446cf6319079d45e93f297b032b5a8f75174d7daac73a55e5",
+  "bytes": 41839,
+  "key": "5c1db4966127bc60157b376b7a5d94f9",
+  "sha256": "a783914e53ed96797afc7932a9ab46d94047bf06a4cc3a62da5727061ae014ce",
   "slot": "sentence",
-  "text": "He was asked repeatedly and answered once"
+  "text": "He was asked repeatedly and answered once."
  },
  "B2U21S-32-sentence.mp3": {
-  "bytes": 69425,
-  "key": "5cf695eb79a54dc172addf59408e43f6",
-  "sha256": "32b258cbb27beb1c5dd36f25a9a0896694c44d184e437600d41f22a2f6a6f826",
+  "bytes": 69007,
+  "key": "bb63cdfaef8edd86a5a13e6ca9f5e1ea",
+  "sha256": "f738e7a0624481ed7d118f35b47e3269458afe158f8304fd17d6ce55f5ed72b3",
   "slot": "sentence",
-  "text": "The dissident said the same thing in 2019 and nobody printed it"
+  "text": "The dissident said the same thing in 2019 and nobody printed it."
  },
  "B2U21S-33-sentence.mp3": {
-  "bytes": 45601,
-  "key": "8c9752803cf38b64742ac9253acc2028",
-  "sha256": "ce7ae9275fa7880571935318f14c71ba433df6c732040d96b09b856d04391995",
+  "bytes": 44765,
+  "key": "1a18ff460b7c41b36b6aa10dd22248f3",
+  "sha256": "04f2cb602add739a078514442cd98c96fdad24d18a4404653b259f9a69df811b",
   "slot": "sentence",
-  "text": "She pointed out that the figure had already been corrected"
+  "text": "She pointed out that the figure had already been corrected."
  },
  "B2U21S-34-sentence.mp3": {
-  "bytes": 50617,
-  "key": "158591d4e01b84707d63543db34f8bf6",
-  "sha256": "f6097c581241761902a712f774a5d9d178bf44263608b10a7ea77123b68adacb",
+  "bytes": 50199,
+  "key": "7736b7edd36d2d8e8a3a07dfefdfa971",
+  "sha256": "df143d85032373471c71818a62d08213bb1247be9846f3169c45fd8b0e71d4a4",
   "slot": "sentence",
-  "text": "He brought up the report and the minister changed the subject"
+  "text": "He brought up the report and the minister changed the subject."
  },
  "B2U21S-35-sentence.mp3": {
-  "bytes": 50199,
-  "key": "74ecf09d050980bf1723042a2002a6d0",
-  "sha256": "6c30bda5bc51463d542557268e4fb9c340159a0dd09cd762d7d4d8134f37ab66",
+  "bytes": 51453,
+  "key": "e317ef8174c13c8ac744513a1548c7d6",
+  "sha256": "72f379c249b8e0dd9e07e32938ef1ff162f6afd784ee5ce72279927f6f1e1a2c",
   "slot": "sentence",
-  "text": "She shot down the excuse in one sentence and moved on"
+  "text": "She shot down the excuse in one sentence and moved on."
  },
  "B2U21S-4-sentence.mp3": {
   "bytes": 60648,
-  "key": "1863a05a6abcad58823513cbe79f9b7f",
-  "sha256": "946a00d48e435721bb696a055f58ccea9d369483bde152a67da5da3ab7fa7572",
+  "key": "cb2eefab8ee19243c376112ab34e50f5",
+  "sha256": "74eaca5794ec9338b5abcfed7d974028035088f954ce10f7661d6bfad65b0882",
   "slot": "sentence",
-  "text": "He is a demanding interviewer, and the interview is shorter because of it"
+  "text": "He is a demanding interviewer, and the interview is shorter because of it."
  },
  "B2U21S-5-sentence.mp3": {
-  "bytes": 40168,
-  "key": "e262573470ef9c70dbf7b268aee13bed",
-  "sha256": "627206905265c47d94404046d315d5bd172421b56f9873a1ec27fd08b03d39b8",
+  "bytes": 41422,
+  "key": "865d4b6425d17904984ad732364bc716",
+  "sha256": "0c457ca599e569d155167c374cdb2c1f6e89fbad6d4b965fc0d6aade2b20b160",
   "slot": "sentence",
-  "text": "She asked sharply, once, and the room changed"
+  "text": "She asked sharply, once, and the room changed."
  },
  "B2U21S-6-sentence.mp3": {
-  "bytes": 56886,
-  "key": "5607239655c7e71260880d942423313f",
-  "sha256": "54d16b9b2cb6b33a9486ac823ad85b4165455290919a6fc92b717e7eb790b500",
+  "bytes": 62319,
+  "key": "4b14d579c78877f08d1c3135af6f45ea",
+  "sha256": "ac5eace1b4be9b0b8cc587c5a0b490fcfaf085045078e856e061ec84f125535b",
   "slot": "sentence",
-  "text": "Twenty minutes of intense questions and no water on the table"
+  "text": "It was twenty minutes of intense questions, with no water on the table."
  },
  "B2U21S-7-sentence.mp3": {
   "bytes": 56886,
-  "key": "d681bef32a76c7de65cba9202d220c27",
-  "sha256": "b2fec410b4681f1c104f6da085eed6859acae626abea5a0937fcaf09799c382e",
+  "key": "bafe320f38c6da7098bb5487f4a96ac9",
+  "sha256": "de5be0833c06c4fcff3a28435851ca9c7826b97ea450c3a74cce787605b7b72c",
   "slot": "sentence",
-  "text": "There was an awkward pause and nobody filled it, which was the point"
+  "text": "There was an awkward pause and nobody filled it, which was the point."
  },
  "B2U21S-8-sentence.mp3": {
-  "bytes": 64409,
-  "key": "78fc525146cbeca155784ca9ad2bffc2",
-  "sha256": "53d846cc191842be1be22f04fb0ce779226e73d96ee9441923ca1b18633f2d94",
+  "bytes": 64827,
+  "key": "39034f9463e2083b1ee1406fa19ee838",
+  "sha256": "02d1777e9ddaf5cf3d67826d8f2409328dfda8b30a7b49aed5dcc13a72514361",
   "slot": "sentence",
-  "text": "The accusation was in the second question, and the answer never reached it"
+  "text": "The accusation was in the second question, and the answer never reached it."
  },
  "B2U21S-9-sentence.mp3": {
-  "bytes": 44765,
-  "key": "45551a3aecd3261492cdd3a915bbda5a",
-  "sha256": "3e1f9f030e67948db3cd9c9835dcca55321a61c71297eeb51bbf7b6fae91417b",
+  "bytes": 44347,
+  "key": "6ec24581ae43023e4bf713341c332711",
+  "sha256": "79222ac782350afbd8a412a91ebcecba11a25984744dfaf4957ab466eba2d81d",
   "slot": "sentence",
-  "text": "Do not accuse him; ask him what he did on the ninth"
+  "text": "Do not accuse him; ask him what he did on the ninth."
  }
 }

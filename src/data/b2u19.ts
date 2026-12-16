@@ -238,8 +238,8 @@ export const B2U19 = [
         "en": "accurate",
         "pos": "صفة",
         "sense": "right in the detail",
-        "ex_en": "The figure is accurate to the second decimal and wrong by a factor of ten.",
-        "ex_ar": "الرقم دقيق إلى العلامة العشرية الثانية وخاطئ بعشرة أضعاف.",
+        "ex_en": "The figure is accurate to the second decimal place.",
+        "ex_ar": "الرقم دقيق إلى المنزلة العشرية الثانية.",
         "section": "B2U19S4",
         "src": "open-profile-selection"
     },
@@ -348,8 +348,8 @@ export const B2U19 = [
         "en": "originate",
         "pos": "فعل",
         "sense": "to start in a place or a person",
-        "ex_en": "The story originated in one tweet and picked up a source on the way.",
-        "ex_ar": "نشأت القصة في تغريدة واحدة واكتسبت مصدرًا في الطريق.",
+        "ex_en": "The story originated in one tweet, and a source was added later.",
+        "ex_ar": "نشأت القصة من تغريدة واحدة، وأُضيف مصدر لاحقًا.",
         "section": "B2U19S5",
         "src": "open-profile-selection"
     },

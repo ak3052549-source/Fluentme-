@@ -736,247 +736,247 @@
  },
  "B2U20S-1-sentence.mp3": {
   "bytes": 59394,
-  "key": "0393a3cf3a1c149b33c2a76cdcfb81f3",
-  "sha256": "5f7a3506915cd3d8d141711c9cff375923ce8db1a85c5943fe461d851a7c5c5a",
+  "key": "4b10b59d3baa486f99f1fa976fb941d6",
+  "sha256": "022fab4e46ad7aec3eebdc9374f9d42180ba5db626b25ac839113f1ca6dd78cd",
   "slot": "sentence",
-  "text": "The ministry announced the figure at nine, and by noon it was a range"
+  "text": "The ministry announced the figure at nine, and by noon it was a range."
  },
  "B2U20S-10-sentence.mp3": {
-  "bytes": 51453,
-  "key": "d6c3d38192f782b8ff80ce3ed06c9070",
-  "sha256": "9177942745e0925fa82b6368efb90641d0b549570f02e4153f83313ac0fdc3d9",
+  "bytes": 50617,
+  "key": "b882a9436e9106815fc9e9dfc9c01692",
+  "sha256": "97388af361cf2f75fa4704aadcc693b9598d36734e2fe94a3c21661d4f6aba25",
   "slot": "sentence",
-  "text": "The photographer was closer than the reporter and saw less"
+  "text": "The photographer was closer than the reporter and saw less."
  },
  "B2U20S-11-sentence.mp3": {
-  "bytes": 59394,
-  "key": "d2c0003d55fe14292fb8f54f4e0455ae",
-  "sha256": "5a45f3cbedc86c7b505ac8139f8b79b79064a57cca3385791a6589ff0547776f",
+  "bytes": 56886,
+  "key": "79d217902a8c1400689062a14c8eeb8e",
+  "sha256": "bf3468b393ca31837a0028b7b7bccfa12a518708c719b81fbfd53d63044b2407",
   "slot": "sentence",
-  "text": "The immediate version was wrong, and the corrected one took two days"
+  "text": "The immediate report was wrong, and the correction took two days."
  },
  "B2U20S-12-sentence.mp3": {
-  "bytes": 51453,
-  "key": "e566c932285c93c4d61582d4bcad8549",
-  "sha256": "873dd8a3a790d27111f6a2c1ab160444abd22be4cde707102f9edffe02cdec59",
+  "bytes": 49781,
+  "key": "d3e91f0489c98f0e42911104c31a3cb3",
+  "sha256": "0a95bb276af1f6353a125c5c05b67b1e4cc174980ccc98bb15a9e2415a84448f",
   "slot": "sentence",
-  "text": "Officially nobody was hurt, and the hospital says four"
+  "text": "Officially nobody was hurt, and the hospital says four."
  },
  "B2U20S-13-sentence.mp3": {
   "bytes": 68171,
-  "key": "2d3654f84dc80175941425553eea9022",
-  "sha256": "0da456bfc728902fdd6395abfe94e74cb721669f4765e6b9095fce46a9a95177",
+  "key": "f6fb86200cc392a688c08012dfdbce03",
+  "sha256": "43f5f329d78188e1af4610d7c70582be84eb9172786efade6a67bc4ba4c7ef5b",
   "slot": "sentence",
-  "text": "The unofficial number is higher, and the unofficial number is usually right"
+  "text": "The unofficial number is higher, and the unofficial number is usually right."
  },
  "B2U20S-14-sentence.mp3": {
   "bytes": 55632,
-  "key": "fa20a845823cdaf2ae3522ed260fd361",
-  "sha256": "6a77b6ca3d77035cce14cf21b15eec006e33a4d211eb037b399df65727843f0a",
+  "key": "cf8c23daaf029c1faf1bf39969601307",
+  "sha256": "d437a204b06da65373deec816462e38ab73a58dd1edae875c68e1a1dce02cfdd",
   "slot": "sentence",
-  "text": "The allegation is in paragraph four, and the proof is nowhere"
+  "text": "The allegation is in paragraph four, and the proof is nowhere."
  },
  "B2U20S-15-sentence.mp3": {
-  "bytes": 58558,
-  "key": "97e9a9aa5f16c4f0ed798950fe7ba0a0",
-  "sha256": "ca7438ede01cfa3ba4fec661992e6a69f35ec9499870f1a738eb0305fb0b2d9f",
+  "bytes": 57722,
+  "key": "f80aed185f7509193774a99398174043",
+  "sha256": "e9952d1011d351151ab64329f5710dd73864c41309bff11316e1d9baf56fd8ed",
   "slot": "sentence",
-  "text": "The source is doubtful, and the story is on the front page anyway"
+  "text": "The source is doubtful, and the story is on the front page anyway."
  },
  "B2U20S-16-sentence.mp3": {
-  "bytes": 48109,
-  "key": "d4b1c4fb3a942a92628b3a6c994fbead",
-  "sha256": "e13aa4c472ee485af7bcf00866eeb59caf8ed8444e49b44c3d74f06e958ccd0c",
+  "bytes": 48527,
+  "key": "19156f21fba00e1d92076c53e6d4ae98",
+  "sha256": "92d665ec8ba0a535437f6bc2445847c66bbc2fb7077ccb0a3a133e63e81f0e27",
   "slot": "sentence",
-  "text": "They discredited the witness instead of checking the video"
+  "text": "They discredited the witness instead of checking the video."
  },
  "B2U20S-17-sentence.mp3": {
-  "bytes": 48527,
-  "key": "80fdac8a8b8cec09a75458e78b150b80",
-  "sha256": "4f1e053da8847b5ef258094d3e2ac4ed222c1c52aa85daf7b6bf0b18a269970b",
+  "bytes": 50199,
+  "key": "8f509f9e294e2fc97efa7a5cde3d8ed6",
+  "sha256": "7c4a5c71cf390d3f2bc570e47a6ed48076febac1e5ba9c4a14d6a1a70c6d8dd4",
   "slot": "sentence",
-  "text": "Trust is built in years and spent in one headline"
+  "text": "Trust is built in years and spent in one headline."
  },
  "B2U20S-18-sentence.mp3": {
-  "bytes": 46855,
-  "key": "5dad5a9f5855f4f4dc30e8b2331669fd",
-  "sha256": "12ee53e315424c7a9199703513136cf7d4f23f24edc209be8be10544fc033246",
+  "bytes": 47273,
+  "key": "a0ddb7ab79df884e57c63872a8600c86",
+  "sha256": "c0ef13c8181adc1f566d7c60533889d00fa72618b9e11f11caa01cf7e867bec1",
   "slot": "sentence",
-  "text": "A trustworthy outlet names the person who told it"
+  "text": "A trustworthy outlet names the person who told it."
  },
  "B2U20S-19-sentence.mp3": {
-  "bytes": 58976,
-  "key": "81071ec2a45b72a79a1d0a5a0fbd990d",
-  "sha256": "a4fcedc88ec476bbe14dce7db3699290ead89d61c7228cd2209b3d03f2eb0f86",
+  "bytes": 59394,
+  "key": "524147dc5a9eea756a99554e13425e34",
+  "sha256": "c33bd941168aaf62ce10a3a0254eac000e527ffe1f16f1c5467e6cdb9b06145d",
   "slot": "sentence",
-  "text": "The report was suppressed for a week and then published without the table"
+  "text": "The report was suppressed for a week and then published without the table."
  },
  "B2U20S-2-sentence.mp3": {
-  "bytes": 60648,
-  "key": "1fb89ef4ddc9d846be8ff0c6b1b4db9d",
-  "sha256": "4d3561a87822c4aa500b3a9eb37439d36afc4db84e01b0a6dac26140495c7c36",
+  "bytes": 61066,
+  "key": "11179b4c4e066e26716ed27619f32a60",
+  "sha256": "d49f704b125673876d5c5d78be86b9e8313129eb45a90202be92d8dab12743cf",
   "slot": "sentence",
-  "text": "The statement says three sentences and answers none of the questions"
+  "text": "The statement says three sentences and answers none of the questions."
  },
  "B2U20S-20-sentence.mp3": {
-  "bytes": 53960,
-  "key": "76bc6e3432f5e1856ea98dbe55246948",
-  "sha256": "e46ff3546ec469544696ba5fddcb7ad2c45d63fb57caa5f24945f212c987a3ac",
+  "bytes": 54796,
+  "key": "d76a9e23eedbb4496d8a7ac66daf7172",
+  "sha256": "dd056353aae419550c273e1d91066a46a96137844a35d3db8b3301aded09424b",
   "slot": "sentence",
-  "text": "The photograph was manipulated, and the shadow gave it away"
+  "text": "The photograph was manipulated, and the shadow gave it away."
  },
  "B2U20S-21-sentence.mp3": {
-  "bytes": 61484,
-  "key": "0920b2535226e59e71c9c2a8ddb21c3e",
-  "sha256": "b5da34403e0888d7757ce3c30cfcf0975e4439b0c0190b205066f9fbb6a8f383",
+  "bytes": 62319,
+  "key": "eca6b0b0d01cefb158e80c053e75a9ae",
+  "sha256": "42b872e9d1c1fe59c9a3604b2fd88a5cba8cab07903b65b038967af6093d8bf1",
   "slot": "sentence",
-  "text": "The number was right and the sentence misled, which is the usual trick"
+  "text": "The number was right and the sentence misled, which is the usual trick."
  },
  "B2U20S-22-sentence.mp3": {
-  "bytes": 58976,
-  "key": "df42d76ada72043ba73bdaac4155b29d",
-  "sha256": "faa02cb1e9ae6b18f34d7902b8f665a1da5241c636ab395acdff988a9add2ec7",
+  "bytes": 59394,
+  "key": "7fe6ce4afb9ad3bf2dd8b54993dbae37",
+  "sha256": "848ded444f84dd95e78cdbcd0bc5e238e8ee2ed376be3c3c5d3fca87a6d477b8",
   "slot": "sentence",
-  "text": "They exaggerated the crowd, and the photograph shows forty people"
+  "text": "They exaggerated the crowd, and the photograph shows forty people."
  },
  "B2U20S-23-sentence.mp3": {
-  "bytes": 76530,
-  "key": "0bde16a2838a065fcf0009050b9b55c7",
-  "sha256": "a7a13c02c90b75a9164a294014df4bdc95e2d2567abed231d49455d69a922ca7",
+  "bytes": 76112,
+  "key": "740a633e642f2529a53a7434dfec5186",
+  "sha256": "024ecb7513c8d60e8bba4d9177fba267f5c0f38c32010bf964510099adf7af34",
   "slot": "sentence",
-  "text": "\"A million people\" is an exaggeration, and everybody in the newsroom knows it"
+  "text": "\"A million people\" is an exaggeration, and everybody in the newsroom knows it."
  },
  "B2U20S-24-sentence.mp3": {
-  "bytes": 49363,
-  "key": "72568f728701d365211feda542cef2d9",
-  "sha256": "a6b1882692fd63a49250508ae5ccc18a48887293fbdfcf207ded4eb024934f34",
+  "bytes": 50199,
+  "key": "ed9f9186c693de263c5ca7bc8dada27b",
+  "sha256": "17b871e7d80b4304b9e26966179ba5db73026be950c85cd32103db721b0b4c19",
   "slot": "sentence",
-  "text": "The headline is misleading and every word in it is true"
+  "text": "The headline is misleading and every word in it is true."
  },
  "B2U20S-25-sentence.mp3": {
-  "bytes": 56468,
-  "key": "4d9059c6d63c0aaf0322d3dd968a7efa",
-  "sha256": "97c03e4f3e8f91fefb4d034e93ad717ad76ba0aed2d73078519c000b323e95ef",
+  "bytes": 55214,
+  "key": "d245af2f8e2d349d021f6b2d75fc903e",
+  "sha256": "518cf6ee28955b9a91745664f6656ca9f5cfcd436d059c958e11f4e3e49a91ef",
   "slot": "sentence",
-  "text": "The account is fake, and it has more followers than the ministry"
+  "text": "The account is fake, and it has more followers than the ministry."
  },
  "B2U20S-26-sentence.mp3": {
-  "bytes": 66081,
-  "key": "39ee7da8e618cb177c60c30a7d0befbf",
-  "sha256": "f2cc11f4f1436ccd31b78b9cac13cbabbc5d1c115fb47b2fd5610788e416db0d",
+  "bytes": 66917,
+  "key": "b3ea3ab9b241887bd2f945d652a5ea64",
+  "sha256": "a49a7127901e6ebd6634505c15ba3595fc79bbcbeea52c37a773ba0fe710e47e",
   "slot": "sentence",
-  "text": "The story is unbelievable and the documents are real, which is worse"
+  "text": "The story is unbelievable and the documents are real, which is worse."
  },
  "B2U20S-27-sentence.mp3": {
-  "bytes": 60230,
-  "key": "71bf1c7af91eab7174873f88574477ee",
-  "sha256": "266d3d12cb7cfabc431627114733d31467bb80d6f01f5cf24be502c46d5a7954",
+  "bytes": 64827,
+  "key": "b5285b18ff3cb5afee9760b1558fb27a",
+  "sha256": "049750c3549e6d3113f769b72e2c1ab7b6b830f52d74ceabc82630e7aa0cbfc8",
   "slot": "sentence",
-  "text": "Undoubtedly the most quoted line, and the only one nobody said"
+  "text": "It is undoubtedly the most quoted line, and the only one nobody said."
  },
  "B2U20S-28-sentence.mp3": {
-  "bytes": 56886,
-  "key": "1454eaab4cdcda1c3115f51f6235c430",
-  "sha256": "926237f0d15c6e9bcab3fb34ef242d730e39d10ab51504d65d00540efd20b19e",
+  "bytes": 58140,
+  "key": "ef0bce7d2d71b990a4777e2a10449ef2",
+  "sha256": "b866c8052721951b38cad612b05d5a548c9d0b8d41d802f41aaee837eb73702d",
   "slot": "sentence",
-  "text": "The date was incorrect, and the correction ran on page nineteen"
+  "text": "The date was incorrect, and the correction ran on page nineteen."
  },
  "B2U20S-29-sentence.mp3": {
-  "bytes": 64409,
-  "key": "b62a2e01ce1c4100b20db03b4722a522",
-  "sha256": "1273a094456280c3b9690481e0d45b7878d6322e8a75834cd8f764a9b359dc46",
+  "bytes": 63991,
+  "key": "d7b3ff013019178509244941caff66c6",
+  "sha256": "f365493784741c99ea70c0f17ce29fff8fbee69289760ad6ace596d44358297c",
   "slot": "sentence",
-  "text": "The correction is three lines at the bottom and it undoes the front page"
+  "text": "The correction is three lines at the bottom and it undoes the front page."
  },
  "B2U20S-3-sentence.mp3": {
-  "bytes": 43511,
-  "key": "3e91d8ee863b18e3339671d2a3f351cb",
-  "sha256": "c144ff7e427d44483b5877145d9e9e292221043c5b96ea0424d0761086527ca5",
+  "bytes": 45183,
+  "key": "c0a31c51552188b8bf1874edfe2c38a1",
+  "sha256": "12d6980e7643aab6311efa77650f328805abe5f6062f7335b244530765d805de",
   "slot": "sentence",
-  "text": "The media had the story before the family did"
+  "text": "The media had the story before the family did."
  },
  "B2U20S-30-sentence.mp3": {
-  "bytes": 51035,
-  "key": "41b92bbd0c426053ee28b7b0786b3162",
-  "sha256": "077542c682ac27e13c980c93bf92f4ae460528bbccfcd904fcf05f438dda4dad",
+  "bytes": 49363,
+  "key": "e1c5610f84ae0833e0a281b225d74471",
+  "sha256": "6b1fc479ebebab9fafb04509298425bc1c4109eeaf2d8f2723840306e4650c5d",
   "slot": "sentence",
-  "text": "They published the video, then the date, then an apology"
+  "text": "They published the video, then the date, then an apology."
  },
  "B2U20S-31-sentence.mp3": {
-  "bytes": 59394,
-  "key": "e781ce7896e4c8996c14f63513e12a75",
-  "sha256": "a92626ec2e5992f5c911415a9e3e672644bb2f0e090d02363c1f360e2f26c8c2",
+  "bytes": 60230,
+  "key": "9c8c73761ae064fa7b8971d18c89425e",
+  "sha256": "45e9d43e90aa494303b01f9e3fb3e1077de46cf1ffe7f8828b155c33f44906a4",
   "slot": "sentence",
-  "text": "The outbreak was reported in one district and denied in another"
+  "text": "The outbreak was reported in one district and denied in another."
  },
  "B2U20S-32-sentence.mp3": {
-  "bytes": 59812,
-  "key": "d47e4ddd55786737eb53ea52b0db5fc1",
-  "sha256": "88828883a295fa9701a745d351cd2d1fc5a152fafcdb9a005c06054a5aa10ee4",
+  "bytes": 60230,
+  "key": "593f5694327981439813b5464f18fb85",
+  "sha256": "c4a1d7605a6fd472db511f7139128a3811c01e35355375223c57ccc9adf1f141",
   "slot": "sentence",
-  "text": "The breakthrough was a timestamp, and a timestamp is not a headline"
+  "text": "The breakthrough was a timestamp, and a timestamp is not a headline."
  },
  "B2U20S-33-sentence.mp3": {
-  "bytes": 53542,
-  "key": "7039dec8784d0d6e672d6329b91ee306",
-  "sha256": "3eac20e85e3de9ab1ec473c254a297fdfafd04487a082cc7dc94811bec9eb8b7",
+  "bytes": 53124,
+  "key": "7bbe935fdfa279b5abf3b612c703e489",
+  "sha256": "ceb3f8065be21998f707748ccb44c5e8c6fdc96578dba67cb1f91a5cb8c26d80",
   "slot": "sentence",
-  "text": "The truth came out three weeks later, on a Friday, quietly"
+  "text": "The truth came out three weeks later, on a Friday, quietly."
  },
  "B2U20S-34-sentence.mp3": {
-  "bytes": 45601,
-  "key": "d7625ce78bb0308f27f7fe8ea416fe2c",
-  "sha256": "c56225b6c48958f5e7d8f144fc2a9d5d32f1c34973123438511a22fde67b894c",
+  "bytes": 47273,
+  "key": "eba8f544dc931085550b69ffc3324dd8",
+  "sha256": "384771e1a04cd431541a4e9482eed29efecdc80a9a7a7920a4da3496a8bfac4e",
   "slot": "sentence",
-  "text": "The video turned out to be from another city entirely"
+  "text": "The video turned out to be from another city entirely."
  },
  "B2U20S-35-sentence.mp3": {
-  "bytes": 49363,
-  "key": "d63ee6dd17207f6374b42d236747ed1d",
-  "sha256": "54dc9219d41453b3c49d6ca839b9a645046467c0b5ceff8f735a9c65de5aa663",
+  "bytes": 50617,
+  "key": "1483e32734f15d335babd94d5de6d72a",
+  "sha256": "c63856f3cfaefcb8493cf97a1ea7388667ee60b5db07acdc311923bc30afbded",
   "slot": "sentence",
-  "text": "The same clip pops up every six months with a new caption"
+  "text": "The same clip pops up every six months with a new caption."
  },
  "B2U20S-4-sentence.mp3": {
-  "bytes": 61902,
-  "key": "2b636e1324400cbf358dbfbbc86ba93e",
-  "sha256": "9be56e8fc07c4216d84cc810f5c38d48f0e5d6e2e51b3951e05ed35be0b67588",
+  "bytes": 62319,
+  "key": "4836ce6764a878c721f0350e24667962",
+  "sha256": "a94428177ef37f13537b42afea49e4023bf4908fcf16f2a670120efa30046f74",
   "slot": "sentence",
-  "text": "The broadcast was nine minutes long and the quote was four seconds of it"
+  "text": "The broadcast was nine minutes long and the quote was four seconds of it."
  },
  "B2U20S-5-sentence.mp3": {
-  "bytes": 57304,
-  "key": "bd51b00ecd403acc76867861aa90b082",
-  "sha256": "45d817e00b69b9863637342659d07a441825b15fadc05f0211c322d9ac11300e",
+  "bytes": 56886,
+  "key": "3c7f763e1e897c2e3d14b3b173e0c7fb",
+  "sha256": "807fb16877dcbb0ff70ce99dfc42fa8e4d8079599399da3748324f1df0c77921",
   "slot": "sentence",
-  "text": "The broadcaster corrected it on air, which almost nobody does"
+  "text": "The broadcaster corrected it on air, which almost nobody does."
  },
  "B2U20S-6-sentence.mp3": {
-  "bytes": 58558,
-  "key": "de8c1111e11a8b1b163291bfdcf2a290",
-  "sha256": "70eb9aa85198f83805dc0b38475baba496ea289d9065c4c0cabb83fb7f42e247",
+  "bytes": 58976,
+  "key": "ff16c6adbb28ea93cb0533d94c713da6",
+  "sha256": "4a156978233384fea1b0ff995d850e7ba5df9ceffffe113d7044cef7f6bb5d4e",
   "slot": "sentence",
-  "text": "The reporter was there for six hours and filed two hundred words"
+  "text": "The reporter was there for six hours and filed two hundred words."
  },
  "B2U20S-7-sentence.mp3": {
   "bytes": 68171,
-  "key": "774ba9953a10f53f83f5eec517b84677",
-  "sha256": "95a5b5fd2e8e020753deae2d872849f830b253675a76c3ba2607184dc9d71ddb",
+  "key": "600c058c005db9edd5e9dca31a0a92be",
+  "sha256": "d7aa4d348259060b4d45e67740fdb908ce24032334a0d8be2eb957b09f8a6159",
   "slot": "sentence",
-  "text": "The clip is eleven seconds, and eleven seconds is enough to start a fight"
+  "text": "The clip is eleven seconds, and eleven seconds is enough to start a fight."
  },
  "B2U20S-8-sentence.mp3": {
-  "bytes": 53960,
-  "key": "8f0d26202a2296b6c231165285f14d4b",
-  "sha256": "3c81c8d1a5ebca87d0f2a3d5e0c9cf3507faddac2df690dcd044534db254a6d2",
+  "bytes": 54796,
+  "key": "ce60221d3e765c252074505df9bfec95",
+  "sha256": "70edcb374624b9cdeae16a6f5c3b8c693c53b68a93842f0a9c054bb2ab19f258",
   "slot": "sentence",
-  "text": "One witness says the light was red, and one says it was not"
+  "text": "One witness says the light was red, and one says it was not."
  },
  "B2U20S-9-sentence.mp3": {
   "bytes": 59394,
-  "key": "d1995ae3db2259b7d58b62aed141eb3e",
-  "sha256": "e4186419d248bb183f182fa4c5c398a6c1576923574068fb18cd3cf8f51b92b8",
+  "key": "f4858659d7d4309b614e09eb82847228",
+  "sha256": "76f4d5b0476eeabc85a8f148b2191e0d34865b8a69d417c59e56d048ec9a45a9",
   "slot": "sentence",
-  "text": "The interviewee asked to see the questions first, and the answer was no"
+  "text": "The interviewee asked to see the questions first, and the answer was no."
  }
 }

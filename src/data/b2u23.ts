@@ -18,8 +18,8 @@ export const B2U23 = [
         "en": "senior",
         "pos": "صفة",
         "sense": "higher in the line, and asked first",
-        "ex_en": "The senior person on the shift decides, and tonight that is nobody.",
-        "ex_ar": "الأقدم في الوردية هو من يقرّر، والليلة لا أحد.",
+        "ex_en": "The senior person on the shift decides, and tonight there isn't one.",
+        "ex_ar": "الشخص الأقدم في الوردية يقرّر، والليلة لا يوجد أحد.",
         "section": "B2U23S1",
         "src": "open-profile-selection"
     },

@@ -1,681 +1,681 @@
 {
- "unit": "B2U20",
- "word_clips": [
-  {
-   "file": "public/wordaudio/B2U20-1-natural.mp3",
-   "text": "announce",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐnˈaʊns"
-  },
-  {
-   "file": "public/wordaudio/B2U20-1-slow.mp3",
-   "text": "announce",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐnˈaʊns"
-  },
-  {
-   "file": "public/wordaudio/B2U20-2-natural.mp3",
-   "text": "statement",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈeɪtmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-2-slow.mp3",
-   "text": "statement",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈeɪtmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-3-natural.mp3",
-   "text": "media",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈiːdiːə"
-  },
-  {
-   "file": "public/wordaudio/B2U20-3-slow.mp3",
-   "text": "media",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈiːdiːə"
-  },
-  {
-   "file": "public/wordaudio/B2U20-4-natural.mp3",
-   "text": "broadcast",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bɹˈɔːdkæst"
-  },
-  {
-   "file": "public/wordaudio/B2U20-4-slow.mp3",
-   "text": "broadcast",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bɹˈɔːdkæst"
-  },
-  {
-   "file": "public/wordaudio/B2U20-5-natural.mp3",
-   "text": "broadcaster",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bɹˈɔːdkæstɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U20-5-slow.mp3",
-   "text": "broadcaster",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bɹˈɔːdkæstɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U20-6-natural.mp3",
-   "text": "reporter",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹᵻpˈɔːɹɾɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U20-6-slow.mp3",
-   "text": "reporter",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹᵻpˈɔːɹɾɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U20-7-natural.mp3",
-   "text": "clip",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "klˈɪp"
-  },
-  {
-   "file": "public/wordaudio/B2U20-7-slow.mp3",
-   "text": "clip",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "klˈɪp"
-  },
-  {
-   "file": "public/wordaudio/B2U20-8-natural.mp3",
-   "text": "witness",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈɪtnəs"
-  },
-  {
-   "file": "public/wordaudio/B2U20-8-slow.mp3",
-   "text": "witness",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈɪtnəs"
-  },
-  {
-   "file": "public/wordaudio/B2U20-9-natural.mp3",
-   "text": "interviewee",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɪntɚvjˌuːiː"
-  },
-  {
-   "file": "public/wordaudio/B2U20-9-slow.mp3",
-   "text": "interviewee",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɪntɚvjˌuːiː"
-  },
-  {
-   "file": "public/wordaudio/B2U20-10-natural.mp3",
-   "text": "photographer",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fətˈɑːɡɹəfɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U20-10-slow.mp3",
-   "text": "photographer",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fətˈɑːɡɹəfɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U20-11-natural.mp3",
-   "text": "immediate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪmˈiːdɪət"
-  },
-  {
-   "file": "public/wordaudio/B2U20-11-slow.mp3",
-   "text": "immediate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪmˈiːdɪət"
-  },
-  {
-   "file": "public/wordaudio/B2U20-12-natural.mp3",
-   "text": "officially",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "əfˈɪʃəli"
-  },
-  {
-   "file": "public/wordaudio/B2U20-12-slow.mp3",
-   "text": "officially",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "əfˈɪʃəli"
-  },
-  {
-   "file": "public/wordaudio/B2U20-13-natural.mp3",
-   "text": "unofficial",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ʌnəfˈɪʃəl"
-  },
-  {
-   "file": "public/wordaudio/B2U20-13-slow.mp3",
-   "text": "unofficial",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ʌnəfˈɪʃəl"
-  },
-  {
-   "file": "public/wordaudio/B2U20-14-natural.mp3",
-   "text": "allegation",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˌælɪɡˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U20-14-slow.mp3",
-   "text": "allegation",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˌælɪɡˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U20-15-natural.mp3",
-   "text": "doubtful",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈaʊtfəl"
-  },
-  {
-   "file": "public/wordaudio/B2U20-15-slow.mp3",
-   "text": "doubtful",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈaʊtfəl"
-  },
-  {
-   "file": "public/wordaudio/B2U20-16-natural.mp3",
-   "text": "discredit",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dɪskɹˈɛdɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-16-slow.mp3",
-   "text": "discredit",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dɪskɹˈɛdɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-17-natural.mp3",
-   "text": "trust",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tɹˈʌst"
-  },
-  {
-   "file": "public/wordaudio/B2U20-17-slow.mp3",
-   "text": "trust",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tɹˈʌst"
-  },
-  {
-   "file": "public/wordaudio/B2U20-18-natural.mp3",
-   "text": "trustworthy",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tɹˈʌstwɜːði"
-  },
-  {
-   "file": "public/wordaudio/B2U20-18-slow.mp3",
-   "text": "trustworthy",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tɹˈʌstwɜːði"
-  },
-  {
-   "file": "public/wordaudio/B2U20-19-natural.mp3",
-   "text": "suppress",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "səpɹˈɛs"
-  },
-  {
-   "file": "public/wordaudio/B2U20-19-slow.mp3",
-   "text": "suppress",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "səpɹˈɛs"
-  },
-  {
-   "file": "public/wordaudio/B2U20-20-natural.mp3",
-   "text": "manipulate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mənˈɪpjʊlˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-20-slow.mp3",
-   "text": "manipulate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mənˈɪpjʊlˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-21-natural.mp3",
-   "text": "mislead",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mɪslˈiːd"
-  },
-  {
-   "file": "public/wordaudio/B2U20-21-slow.mp3",
-   "text": "mislead",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mɪslˈiːd"
-  },
-  {
-   "file": "public/wordaudio/B2U20-22-natural.mp3",
-   "text": "exaggerate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɛɡzˈædʒɚɹˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-22-slow.mp3",
-   "text": "exaggerate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɛɡzˈædʒɚɹˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-23-natural.mp3",
-   "text": "exaggeration",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɛɡzˌædʒɚɹˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U20-23-slow.mp3",
-   "text": "exaggeration",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɛɡzˌædʒɚɹˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U20-24-natural.mp3",
-   "text": "misleading",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mɪslˈiːdɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U20-24-slow.mp3",
-   "text": "misleading",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mɪslˈiːdɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U20-25-natural.mp3",
-   "text": "fake",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fˈeɪk"
-  },
-  {
-   "file": "public/wordaudio/B2U20-25-slow.mp3",
-   "text": "fake",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fˈeɪk"
-  },
-  {
-   "file": "public/wordaudio/B2U20-26-natural.mp3",
-   "text": "unbelievable",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ʌnbᵻlˈiːvəbəl"
-  },
-  {
-   "file": "public/wordaudio/B2U20-26-slow.mp3",
-   "text": "unbelievable",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ʌnbᵻlˈiːvəbəl"
-  },
-  {
-   "file": "public/wordaudio/B2U20-27-natural.mp3",
-   "text": "undoubtedly",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ʌndˈaʊɾᵻdli"
-  },
-  {
-   "file": "public/wordaudio/B2U20-27-slow.mp3",
-   "text": "undoubtedly",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ʌndˈaʊɾᵻdli"
-  },
-  {
-   "file": "public/wordaudio/B2U20-28-natural.mp3",
-   "text": "incorrect",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪŋkɚɹˈɛkt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-28-slow.mp3",
-   "text": "incorrect",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪŋkɚɹˈɛkt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-29-natural.mp3",
-   "text": "correction",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kɚɹˈɛkʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U20-29-slow.mp3",
-   "text": "correction",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kɚɹˈɛkʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U20-30-natural.mp3",
-   "text": "publish",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˈʌblɪʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U20-30-slow.mp3",
-   "text": "publish",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˈʌblɪʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U20-31-natural.mp3",
-   "text": "outbreak",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈaʊtbɹeɪk"
-  },
-  {
-   "file": "public/wordaudio/B2U20-31-slow.mp3",
-   "text": "outbreak",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈaʊtbɹeɪk"
-  },
-  {
-   "file": "public/wordaudio/B2U20-32-natural.mp3",
-   "text": "breakthrough",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bɹˈeɪkθɹuː"
-  },
-  {
-   "file": "public/wordaudio/B2U20-32-slow.mp3",
-   "text": "breakthrough",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bɹˈeɪkθɹuː"
-  },
-  {
-   "file": "public/wordaudio/B2U20-33-natural.mp3",
-   "text": "come out",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈʌm ˈaʊt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-33-slow.mp3",
-   "text": "come out",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈʌm ˈaʊt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-34-natural.mp3",
-   "text": "turn out",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈɜːn ˈaʊt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-34-slow.mp3",
-   "text": "turn out",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈɜːn ˈaʊt"
-  },
-  {
-   "file": "public/wordaudio/B2U20-35-natural.mp3",
-   "text": "pop up",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˈɑːp ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U20-35-slow.mp3",
-   "text": "pop up",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˈɑːp ˈʌp"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/B2U20S-1-sentence.mp3",
-   "text": "The ministry announced the figure at nine, and by noon it was a range.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-2-sentence.mp3",
-   "text": "The statement says three sentences and answers none of the questions.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-3-sentence.mp3",
-   "text": "The media had the story before the family did.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-4-sentence.mp3",
-   "text": "The broadcast was nine minutes long and the quote was four seconds of it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-5-sentence.mp3",
-   "text": "The broadcaster corrected it on air, which almost nobody does.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-6-sentence.mp3",
-   "text": "The reporter was there for six hours and filed two hundred words.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-7-sentence.mp3",
-   "text": "The clip is eleven seconds, and eleven seconds is enough to start a fight.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-8-sentence.mp3",
-   "text": "One witness says the light was red, and one says it was not.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-9-sentence.mp3",
-   "text": "The interviewee asked to see the questions first, and the answer was no.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-10-sentence.mp3",
-   "text": "The photographer was closer than the reporter and saw less.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-11-sentence.mp3",
-   "text": "The immediate version was wrong, and the corrected one took two days.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-12-sentence.mp3",
-   "text": "Officially nobody was hurt, and the hospital says four.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-13-sentence.mp3",
-   "text": "The unofficial number is higher, and the unofficial number is usually right.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-14-sentence.mp3",
-   "text": "The allegation is in paragraph four, and the proof is nowhere.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-15-sentence.mp3",
-   "text": "The source is doubtful, and the story is on the front page anyway.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-16-sentence.mp3",
-   "text": "They discredited the witness instead of checking the video.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-17-sentence.mp3",
-   "text": "Trust is built in years and spent in one headline.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-18-sentence.mp3",
-   "text": "A trustworthy outlet names the person who told it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-19-sentence.mp3",
-   "text": "The report was suppressed for a week and then published without the table.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-20-sentence.mp3",
-   "text": "The photograph was manipulated, and the shadow gave it away.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-21-sentence.mp3",
-   "text": "The number was right and the sentence misled, which is the usual trick.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-22-sentence.mp3",
-   "text": "They exaggerated the crowd, and the photograph shows forty people.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-23-sentence.mp3",
-   "text": "\"A million people\" is an exaggeration, and everybody in the newsroom knows it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-24-sentence.mp3",
-   "text": "The headline is misleading and every word in it is true.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-25-sentence.mp3",
-   "text": "The account is fake, and it has more followers than the ministry.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-26-sentence.mp3",
-   "text": "The story is unbelievable and the documents are real, which is worse.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-27-sentence.mp3",
-   "text": "Undoubtedly the most quoted line, and the only one nobody said.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-28-sentence.mp3",
-   "text": "The date was incorrect, and the correction ran on page nineteen.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-29-sentence.mp3",
-   "text": "The correction is three lines at the bottom and it undoes the front page.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-30-sentence.mp3",
-   "text": "They published the video, then the date, then an apology.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-31-sentence.mp3",
-   "text": "The outbreak was reported in one district and denied in another.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-32-sentence.mp3",
-   "text": "The breakthrough was a timestamp, and a timestamp is not a headline.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-33-sentence.mp3",
-   "text": "The truth came out three weeks later, on a Friday, quietly.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-34-sentence.mp3",
-   "text": "The video turned out to be from another city entirely.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U20S-35-sentence.mp3",
-   "text": "The same clip pops up every six months with a new caption.",
-   "voice": "af_heart"
-  }
- ],
- "dialogues": [],
- "engine": "kokoro",
- "voice": "af_heart",
- "slots": [
-  "natural",
-  "slow",
-  "sentence"
- ]
+    "unit": "B2U20",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U20-1-natural.mp3",
+            "text": "announce",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐnˈaʊns"
+        },
+        {
+            "file": "public/wordaudio/B2U20-1-slow.mp3",
+            "text": "announce",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐnˈaʊns"
+        },
+        {
+            "file": "public/wordaudio/B2U20-2-natural.mp3",
+            "text": "statement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈeɪtmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-2-slow.mp3",
+            "text": "statement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈeɪtmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-3-natural.mp3",
+            "text": "media",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈiːdiːə"
+        },
+        {
+            "file": "public/wordaudio/B2U20-3-slow.mp3",
+            "text": "media",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈiːdiːə"
+        },
+        {
+            "file": "public/wordaudio/B2U20-4-natural.mp3",
+            "text": "broadcast",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈɔːdkæst"
+        },
+        {
+            "file": "public/wordaudio/B2U20-4-slow.mp3",
+            "text": "broadcast",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈɔːdkæst"
+        },
+        {
+            "file": "public/wordaudio/B2U20-5-natural.mp3",
+            "text": "broadcaster",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈɔːdkæstɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U20-5-slow.mp3",
+            "text": "broadcaster",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈɔːdkæstɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U20-6-natural.mp3",
+            "text": "reporter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻpˈɔːɹɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U20-6-slow.mp3",
+            "text": "reporter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻpˈɔːɹɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U20-7-natural.mp3",
+            "text": "clip",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U20-7-slow.mp3",
+            "text": "clip",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U20-8-natural.mp3",
+            "text": "witness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɪtnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U20-8-slow.mp3",
+            "text": "witness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɪtnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U20-9-natural.mp3",
+            "text": "interviewee",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪntɚvjˌuːiː"
+        },
+        {
+            "file": "public/wordaudio/B2U20-9-slow.mp3",
+            "text": "interviewee",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪntɚvjˌuːiː"
+        },
+        {
+            "file": "public/wordaudio/B2U20-10-natural.mp3",
+            "text": "photographer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fətˈɑːɡɹəfɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U20-10-slow.mp3",
+            "text": "photographer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fətˈɑːɡɹəfɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U20-11-natural.mp3",
+            "text": "immediate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmˈiːdɪət"
+        },
+        {
+            "file": "public/wordaudio/B2U20-11-slow.mp3",
+            "text": "immediate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmˈiːdɪət"
+        },
+        {
+            "file": "public/wordaudio/B2U20-12-natural.mp3",
+            "text": "officially",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "əfˈɪʃəli"
+        },
+        {
+            "file": "public/wordaudio/B2U20-12-slow.mp3",
+            "text": "officially",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "əfˈɪʃəli"
+        },
+        {
+            "file": "public/wordaudio/B2U20-13-natural.mp3",
+            "text": "unofficial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnəfˈɪʃəl"
+        },
+        {
+            "file": "public/wordaudio/B2U20-13-slow.mp3",
+            "text": "unofficial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnəfˈɪʃəl"
+        },
+        {
+            "file": "public/wordaudio/B2U20-14-natural.mp3",
+            "text": "allegation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌælɪɡˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U20-14-slow.mp3",
+            "text": "allegation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌælɪɡˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U20-15-natural.mp3",
+            "text": "doubtful",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈaʊtfəl"
+        },
+        {
+            "file": "public/wordaudio/B2U20-15-slow.mp3",
+            "text": "doubtful",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈaʊtfəl"
+        },
+        {
+            "file": "public/wordaudio/B2U20-16-natural.mp3",
+            "text": "discredit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪskɹˈɛdɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-16-slow.mp3",
+            "text": "discredit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪskɹˈɛdɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-17-natural.mp3",
+            "text": "trust",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈʌst"
+        },
+        {
+            "file": "public/wordaudio/B2U20-17-slow.mp3",
+            "text": "trust",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈʌst"
+        },
+        {
+            "file": "public/wordaudio/B2U20-18-natural.mp3",
+            "text": "trustworthy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈʌstwɜːði"
+        },
+        {
+            "file": "public/wordaudio/B2U20-18-slow.mp3",
+            "text": "trustworthy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈʌstwɜːði"
+        },
+        {
+            "file": "public/wordaudio/B2U20-19-natural.mp3",
+            "text": "suppress",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səpɹˈɛs"
+        },
+        {
+            "file": "public/wordaudio/B2U20-19-slow.mp3",
+            "text": "suppress",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səpɹˈɛs"
+        },
+        {
+            "file": "public/wordaudio/B2U20-20-natural.mp3",
+            "text": "manipulate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mənˈɪpjʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-20-slow.mp3",
+            "text": "manipulate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mənˈɪpjʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-21-natural.mp3",
+            "text": "mislead",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mɪslˈiːd"
+        },
+        {
+            "file": "public/wordaudio/B2U20-21-slow.mp3",
+            "text": "mislead",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mɪslˈiːd"
+        },
+        {
+            "file": "public/wordaudio/B2U20-22-natural.mp3",
+            "text": "exaggerate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛɡzˈædʒɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-22-slow.mp3",
+            "text": "exaggerate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛɡzˈædʒɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-23-natural.mp3",
+            "text": "exaggeration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛɡzˌædʒɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U20-23-slow.mp3",
+            "text": "exaggeration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛɡzˌædʒɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U20-24-natural.mp3",
+            "text": "misleading",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mɪslˈiːdɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U20-24-slow.mp3",
+            "text": "misleading",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mɪslˈiːdɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U20-25-natural.mp3",
+            "text": "fake",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈeɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U20-25-slow.mp3",
+            "text": "fake",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈeɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U20-26-natural.mp3",
+            "text": "unbelievable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnbᵻlˈiːvəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U20-26-slow.mp3",
+            "text": "unbelievable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnbᵻlˈiːvəbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U20-27-natural.mp3",
+            "text": "undoubtedly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌndˈaʊɾᵻdli"
+        },
+        {
+            "file": "public/wordaudio/B2U20-27-slow.mp3",
+            "text": "undoubtedly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌndˈaʊɾᵻdli"
+        },
+        {
+            "file": "public/wordaudio/B2U20-28-natural.mp3",
+            "text": "incorrect",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪŋkɚɹˈɛkt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-28-slow.mp3",
+            "text": "incorrect",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪŋkɚɹˈɛkt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-29-natural.mp3",
+            "text": "correction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɚɹˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U20-29-slow.mp3",
+            "text": "correction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɚɹˈɛkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U20-30-natural.mp3",
+            "text": "publish",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʌblɪʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U20-30-slow.mp3",
+            "text": "publish",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʌblɪʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U20-31-natural.mp3",
+            "text": "outbreak",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaʊtbɹeɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U20-31-slow.mp3",
+            "text": "outbreak",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaʊtbɹeɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U20-32-natural.mp3",
+            "text": "breakthrough",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈeɪkθɹuː"
+        },
+        {
+            "file": "public/wordaudio/B2U20-32-slow.mp3",
+            "text": "breakthrough",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈeɪkθɹuː"
+        },
+        {
+            "file": "public/wordaudio/B2U20-33-natural.mp3",
+            "text": "come out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌm ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-33-slow.mp3",
+            "text": "come out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌm ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-34-natural.mp3",
+            "text": "turn out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɜːn ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-34-slow.mp3",
+            "text": "turn out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɜːn ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U20-35-natural.mp3",
+            "text": "pop up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɑːp ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U20-35-slow.mp3",
+            "text": "pop up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɑːp ˈʌp"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U20S-1-sentence.mp3",
+            "text": "The ministry announced the figure at nine, and by noon it was a range.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-2-sentence.mp3",
+            "text": "The statement says three sentences and answers none of the questions.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-3-sentence.mp3",
+            "text": "The media had the story before the family did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-4-sentence.mp3",
+            "text": "The broadcast was nine minutes long and the quote was four seconds of it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-5-sentence.mp3",
+            "text": "The broadcaster corrected it on air, which almost nobody does.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-6-sentence.mp3",
+            "text": "The reporter was there for six hours and filed two hundred words.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-7-sentence.mp3",
+            "text": "The clip is eleven seconds, and eleven seconds is enough to start a fight.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-8-sentence.mp3",
+            "text": "One witness says the light was red, and one says it was not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-9-sentence.mp3",
+            "text": "The interviewee asked to see the questions first, and the answer was no.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-10-sentence.mp3",
+            "text": "The photographer was closer than the reporter and saw less.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-11-sentence.mp3",
+            "text": "The immediate report was wrong, and the correction took two days.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-12-sentence.mp3",
+            "text": "Officially nobody was hurt, and the hospital says four.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-13-sentence.mp3",
+            "text": "The unofficial number is higher, and the unofficial number is usually right.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-14-sentence.mp3",
+            "text": "The allegation is in paragraph four, and the proof is nowhere.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-15-sentence.mp3",
+            "text": "The source is doubtful, and the story is on the front page anyway.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-16-sentence.mp3",
+            "text": "They discredited the witness instead of checking the video.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-17-sentence.mp3",
+            "text": "Trust is built in years and spent in one headline.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-18-sentence.mp3",
+            "text": "A trustworthy outlet names the person who told it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-19-sentence.mp3",
+            "text": "The report was suppressed for a week and then published without the table.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-20-sentence.mp3",
+            "text": "The photograph was manipulated, and the shadow gave it away.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-21-sentence.mp3",
+            "text": "The number was right and the sentence misled, which is the usual trick.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-22-sentence.mp3",
+            "text": "They exaggerated the crowd, and the photograph shows forty people.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-23-sentence.mp3",
+            "text": "\"A million people\" is an exaggeration, and everybody in the newsroom knows it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-24-sentence.mp3",
+            "text": "The headline is misleading and every word in it is true.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-25-sentence.mp3",
+            "text": "The account is fake, and it has more followers than the ministry.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-26-sentence.mp3",
+            "text": "The story is unbelievable and the documents are real, which is worse.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-27-sentence.mp3",
+            "text": "It is undoubtedly the most quoted line, and the only one nobody said.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-28-sentence.mp3",
+            "text": "The date was incorrect, and the correction ran on page nineteen.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-29-sentence.mp3",
+            "text": "The correction is three lines at the bottom and it undoes the front page.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-30-sentence.mp3",
+            "text": "They published the video, then the date, then an apology.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-31-sentence.mp3",
+            "text": "The outbreak was reported in one district and denied in another.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-32-sentence.mp3",
+            "text": "The breakthrough was a timestamp, and a timestamp is not a headline.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-33-sentence.mp3",
+            "text": "The truth came out three weeks later, on a Friday, quietly.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-34-sentence.mp3",
+            "text": "The video turned out to be from another city entirely.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U20S-35-sentence.mp3",
+            "text": "The same clip pops up every six months with a new caption.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }

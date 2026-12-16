@@ -756,102 +756,102 @@
   "text": "the word is damaged"
  },
  "B2U18S-1-sentence.mp3": {
-  "bytes": 60648,
-  "key": "fa524888c1b2a126d4f22bbc7ff42d45",
-  "sha256": "0696ab6bb8d33b14ced0324963f5678fad21591737a1bb210989d66791659425",
+  "bytes": 61902,
+  "key": "7abf0d670cb68181a1621757c6d70683",
+  "sha256": "36af534652698988bb67bf29c994062e37f2f88daf0b754d42cb0bb251138a1b",
   "slot": "sentence",
-  "text": "The fault is in the control board, and the board costs more than the machine"
+  "text": "The fault is in the control board, and the board costs more than the machine."
  },
  "B2U18S-10-sentence.mp3": {
-  "bytes": 62319,
-  "key": "fd8743f35cbc28883efe4060ea5065a7",
-  "sha256": "c3da5eb329f791621c3e284ad604cc48d59f5c83dfad09d7ebcb94da117be308",
+  "bytes": 64409,
+  "key": "487684d1ddde8062c10318fd96f2189f",
+  "sha256": "9120ff328c7a00cae7af825c8ac22e0a4310bb16f1422ebdae31547a14bab221",
   "slot": "sentence",
-  "text": "They mended it in one visit, and the visit was free under the guarantee"
+  "text": "They mended it in one visit, and the visit was free under the guarantee."
  },
  "B2U18S-11-sentence.mp3": {
-  "bytes": 77366,
-  "key": "b44e2ce7bc00ffa5f719bf2c3c3c836e",
-  "sha256": "eb7c88ee1366ee2013117cd5423cb4c7c5d919a174178368a8c0dbed5ff4ff2a",
+  "bytes": 86979,
+  "key": "a052beb0c930aab5e4ec5bf8da693e94",
+  "sha256": "5d5a83d56eab4c75e5e50ec303c239833ed13a59e9201777cdadf23e98ff9df7",
   "slot": "sentence",
-  "text": "The bulb is the cheapest thing to fail in the house, and the one people live with longest."
+  "text": "A bulb is the cheapest thing in the house to replace, and people put up with a broken one for weeks."
  },
  "B2U18S-12-sentence.mp3": {
-  "bytes": 58140,
-  "key": "426c0eea1577de4efc2a9f7da13748f9",
-  "sha256": "c2a0fea7b2171e9da74298c44dbb8476c890bbe1897f787eaca87e00c3237042",
+  "bytes": 59394,
+  "key": "7532c88cf9a8efa601897af43f092ec3",
+  "sha256": "3cf298bf7cdc856a4ebcbc6240c846e15993d6d42012eea847501e8bae6e8696",
   "slot": "sentence",
-  "text": "The kettle stopped on Monday, and the shop had no more of that model"
+  "text": "The kettle stopped on Monday, and the shop had no more of that model."
  },
  "B2U18S-13-sentence.mp3": {
-  "bytes": 61066,
-  "key": "a0c3b1a8a3a6a3c4db7a875f70eb8d49",
-  "sha256": "165599250e7ca4663639b55bddb9142c88ce9ada6fe1ee2a0569dfa3c6d08cac",
+  "bytes": 60648,
+  "key": "361ce0ebe1ef6eadde8507d9d9024d42",
+  "sha256": "960bfcf25aefc02f7adf9804074b9b847d88b9e24c026998f64f52923cb95273",
   "slot": "sentence",
-  "text": "The dishwasher leaves water at the bottom, and the filter is the reason"
+  "text": "The dishwasher leaves water at the bottom, and the filter is the reason."
  },
  "B2U18S-14-sentence.mp3": {
-  "bytes": 64409,
-  "key": "529d410597d0c85faaed39c70f4c1bb5",
-  "sha256": "da86306bec672388022322eb8a2b73be02e9e8b156b91bd32069888fee8b0258",
+  "bytes": 62737,
+  "key": "bd1795658a66d80bfda6a834b2ba480e",
+  "sha256": "a653738ef00ee43f4406fa218175ee8bcc6178d9c76d727438b810c9d8ec1722",
   "slot": "sentence",
-  "text": "The refrigerator is the one machine that cannot wait until Thursday"
+  "text": "The refrigerator is the one machine that cannot wait until Thursday."
  },
  "B2U18S-15-sentence.mp3": {
-  "bytes": 48945,
-  "key": "78b1f895b10ba8b98154b45b8fe72059",
-  "sha256": "e3e65ad41c3cc6630dd04a9815821f9eab4580509bff5d1d561da0101f78bc9e",
+  "bytes": 48527,
+  "key": "468f7f546df84503d28f3b0c746b571c",
+  "sha256": "d0f4ed94d655b2189f428d6bce2b59a967c41463fe90a4225646d7f42c7caaf3",
   "slot": "sentence",
-  "text": "The washing machine flooded the kitchen on its first wash"
+  "text": "The washing machine flooded the kitchen on its first wash."
  },
  "B2U18S-16-sentence.mp3": {
-  "bytes": 38078,
-  "key": "64e5f3c4ae1c309c23ae948b6b05237b",
-  "sha256": "439793575a0ec720dacce7b3088866512abdba6d21743a48d66e2b4373468c12",
+  "bytes": 43511,
+  "key": "bb948450ea86af882923d8292905642a",
+  "sha256": "da4b022f4c28134d939314c669a2e0b5ca310f0cd96a1a0735a275f4bcf7a061",
   "slot": "sentence",
-  "text": "The heating failed in the coldest week of the year"
+  "text": "The heating failed in the coldest week of the year."
  },
  "B2U18S-17-sentence.mp3": {
-  "bytes": 73604,
-  "key": "194600cc4a9bb31f4af7cfe03453250f",
-  "sha256": "61dd5ab4a54192844fa55b4e6547bb9ac43dc9c94e71c4bc752236455a7e1c30",
+  "bytes": 72351,
+  "key": "1b107da1ff3b9e5c6599b0a0ac2340e3",
+  "sha256": "de10cdcbb78791863ce09a5f21eb3e22adeffa44abd624b29db00649b8cf615b",
   "slot": "sentence",
-  "text": "The fault is mechanical, not electrical, and the engineer said so at once"
+  "text": "The fault is mechanical, not electrical, and the engineer said so at once."
  },
  "B2U18S-18-sentence.mp3": {
-  "bytes": 66081,
-  "key": "5d38dd01218efda76b86d69b21535906",
-  "sha256": "e513f6f7ca7d50bd18d12dbd77a05f4e05bc921ae8850ad873220875b621a5fb",
+  "bytes": 65245,
+  "key": "648cb7ac85dacba467d96343e7e1a705",
+  "sha256": "1d1a8e33dcba8424eeaefe66fcb4a79191fc82b89b3f972d09927e3953ec71cd",
   "slot": "sentence",
-  "text": "The guarantee says the watch is waterproof, and the fault proves it is not"
+  "text": "The guarantee says the watch is waterproof, and the fault proves it is not."
  },
  "B2U18S-19-sentence.mp3": {
   "bytes": 66081,
-  "key": "903bd306aa2b4210b412a817e16ae0b8",
-  "sha256": "576e90ed6ffb251f386b0de102537ea68d5f5f75c4f4353aa3e42bc66dbb860c",
+  "key": "1e96dd84bb5540a58cf921571d98b9a6",
+  "sha256": "39e239c43ced69f940ea26820771c9b8b535676af73e3cac6faf11b33bcf1283",
   "slot": "sentence",
-  "text": "The self-service counter has nobody at it, and the queue is at the other one"
+  "text": "The self-service counter has nobody at it, and the queue is at the other one."
  },
  "B2U18S-2-sentence.mp3": {
   "bytes": 68589,
-  "key": "f68209608b23cc78a5a8e82c29d5217a",
-  "sha256": "d30fce0b0ccfb1b0fd377bd883c8bfeda011bcd4cf9d705ff28c64597ae5f91c",
+  "key": "f9cf612140ca7598f876b3bb320aac07",
+  "sha256": "cddeb9d4c5a51b8673d5995ed7b40e598f5c9ece79d9c38b776a181a4e1515bb",
   "slot": "sentence",
-  "text": "The breakdown came on a Friday, and the company counts Friday as the weekend"
+  "text": "The breakdown came on a Friday, and the company counts Friday as the weekend."
  },
  "B2U18S-20-sentence.mp3": {
-  "bytes": 56468,
-  "key": "1e75db7f462d1ba4fe6c0bf9fbe69240",
-  "sha256": "8396a41f1946e8c9b8efb1959336555db5f1ae6586edd96331afc294bf55df63",
+  "bytes": 56886,
+  "key": "d30c6f9c6bf434dd426ff36f6721250f",
+  "sha256": "065f3dac0c0e721b6781e6854e106e5430bad7620a78e92fdbcb894cc524d4ed",
   "slot": "sentence",
-  "text": "They shut down the system for an hour, and the hour became a day"
+  "text": "They shut down the system for an hour, and the hour became a day."
  },
  "B2U18S-21-sentence.mp3": {
   "bytes": 55632,
-  "key": "72cc9c7cb110c8b01a99f4ff2aa691b4",
-  "sha256": "fadfa5fffb5d5771f3e18774c538b6af958c3a2fcbd92b68ad03a6c9c065be3a",
+  "key": "fcde1fc7c2e22ef8bb98e31a10897b4f",
+  "sha256": "2e93ee652f3c42e733f3bf7044db31057bc81b712edc48b70efe6d0ef029c3db",
   "slot": "sentence",
-  "text": "The lift breaks down twice a year, and both times it is the door"
+  "text": "The lift breaks down twice a year, and both times it is the door."
  },
  "B2U18S-22-sentence.mp3": {
   "bytes": 59394,
@@ -861,11 +861,11 @@
   "text": "They respond to email in two days, and they never answer the phone."
  },
  "B2U18S-23-sentence.mp3": {
-  "bytes": 54796,
-  "key": "3dd25b7aa57e8e7858b077d173635d90",
-  "sha256": "ebc1f9ad41689e497b2034d71c54d5e4c6490a8c161c6784f9aa1f8c3b0fea86",
+  "bytes": 54378,
+  "key": "8cb45cf830b1b059ac0ef26e2983e486",
+  "sha256": "f193b28b2692f9d0acd85ad6a82f052934d3edefe99596a9222a5a128ef436af",
   "slot": "sentence",
-  "text": "We await the part, and everyone with this model is awaiting it"
+  "text": "We await the part, and everyone with this model is awaiting it."
  },
  "B2U18S-24-sentence.mp3": {
   "bytes": 32644,
@@ -876,135 +876,135 @@
  },
  "B2U18S-25-sentence.mp3": {
   "bytes": 51035,
-  "key": "2d3f79b823678c341e9205dd48e0237f",
-  "sha256": "d6bcf33c99ed590e66b1f637782cc9e69f22d147d82f23c396c26f893011007f",
+  "key": "82fbbc672ce3828cd2c9d6c698551be8",
+  "sha256": "8b6a0952fa476e8ec07abfde9edfae52451add46e79e58df31817cdfdd00aa13",
   "slot": "sentence",
-  "text": "The scheduled visit did not happen, and nothing said why"
+  "text": "The scheduled visit did not happen, and nothing said why."
  },
  "B2U18S-26-sentence.mp3": {
-  "bytes": 68171,
-  "key": "437e5ea1f2478c285652537287df62bc",
-  "sha256": "a114e7561f1ad534797bcd88984385ace8a951a83f91cfe8b0b66cc4271b9baf",
+  "bytes": 67753,
+  "key": "0f5aaa737c15a0deaa19606943798bb7",
+  "sha256": "673c1269f1687431cc1db0c50e5408eee8d1e51e8c19263ad7bf0e47f56091b9",
   "slot": "sentence",
-  "text": "The confirmation never arrived, and without it the visit does not exist"
+  "text": "The confirmation never arrived, and without it the visit does not exist."
  },
  "B2U18S-27-sentence.mp3": {
-  "bytes": 54796,
-  "key": "8dc05acc9376498dae57eb1aa47b54b9",
-  "sha256": "a21d7a9273a1507217529ada59b83aaddd86b8912e6127d049d132c286a648f8",
+  "bytes": 56468,
+  "key": "6548e9dbacffd29c031c23d4d79ac056",
+  "sha256": "be4516b15fddd5fb59257e5fac974f0d378173e30b1b5fc7de3f834ce0b5bf99",
   "slot": "sentence",
-  "text": "The proof is the receipt, and the receipt is in a drawer somewhere"
+  "text": "The proof is the receipt, and the receipt is in a drawer somewhere."
  },
  "B2U18S-28-sentence.mp3": {
-  "bytes": 64409,
-  "key": "ebe0a9a2a48b384423671ae69146d109",
-  "sha256": "5fb283caaee418b06848bdc90485632e32e680ed0f89882d22c8d028a4364e99",
+  "bytes": 63155,
+  "key": "0c0e66985e1c3c0f64c28bcdb25c32a7",
+  "sha256": "3b3b51b82acd9427643307aae967f5594b5c0d13dd45fdbfb1a85b49ee4a16f2",
   "slot": "sentence",
-  "text": "The engineer is unavailable until Thursday, and the machine is full"
+  "text": "The engineer is unavailable until Thursday, and the machine is full."
  },
  "B2U18S-29-sentence.mp3": {
-  "bytes": 58976,
-  "key": "eb57bde9b26f2cfaedb7f10c6e444929",
-  "sha256": "90b5b1a3cf041bb5c85fc4b55ee2538c34abf1317e201a270a0f6d1818c7a994",
+  "bytes": 54796,
+  "key": "8b1bfd50dd00a14f46eff62da2847573",
+  "sha256": "b824f92d12167fa71bf1020dcd194607173b5a071ddd78e1efae9cb773ed6e9b",
   "slot": "sentence",
-  "text": "The most annoying part is not the fault, it is the hold music"
+  "text": "The most annoying part is not the fault but the hold music."
  },
  "B2U18S-3-sentence.mp3": {
-  "bytes": 78620,
-  "key": "8a3d7b7a0cf9f4e0c4f5165babd997f7",
-  "sha256": "2093417fbf266d68d0d1f7a24639d44f34b2a4be04bb1ca5525a3ad3ba389f21",
+  "bytes": 78202,
+  "key": "1d440e438781b80cabc7a40503e0d11d",
+  "sha256": "097e2b72d0fb5f114d01a08d1593193ced9eec21ef2359244b4c84727f1ca474",
   "slot": "sentence",
-  "text": "The screen freezes at the same point every time, and the shop says it cannot reproduce it"
+  "text": "The screen freezes at the same point every time, and the shop says it cannot reproduce it."
  },
  "B2U18S-30-sentence.mp3": {
-  "bytes": 47691,
-  "key": "00320d6f57b876b96a10a3a896da609d",
-  "sha256": "fe786839616392247f2687ffe07756117eb982c6ca5a852c8c5b07689022ca85",
+  "bytes": 48945,
+  "key": "af0e77081a395e675556913b2248e875",
+  "sha256": "4b7c41ce429992c6a076661b3afbf92724ad8189f9fc62caf212db4c5bc7be2d",
   "slot": "sentence",
-  "text": "By the third call everyone on the line is frustrated"
+  "text": "By the third call everyone on the line is frustrated."
  },
  "B2U18S-31-sentence.mp3": {
-  "bytes": 60230,
-  "key": "dfc024517ccf76014b332907c80af6d7",
-  "sha256": "dde5060878083d7667484cb749cda0047841a621cafd174b1858427d6465feb9",
+  "bytes": 60648,
+  "key": "a65b6f377e212302995e656d2e156b9c",
+  "sha256": "b1e0c7f4cff3ab966209cf009da95078e04e7f4e5befb32ec3d9793e53c1a8b5",
   "slot": "sentence",
-  "text": "She wrote the email in plain frustration and sent it to everyone"
+  "text": "She wrote the email in plain frustration and sent it to everyone."
  },
  "B2U18S-32-sentence.mp3": {
-  "bytes": 35988,
-  "key": "19f65be97d3853badf0bd0cf856b5080",
-  "sha256": "0d673746bcdd76e3567e0f19bd7212581a96552dfb976a13476d3a4fa99059d8",
+  "bytes": 36406,
+  "key": "2a5071492e60984431b0a996ddec576f",
+  "sha256": "7ce8c3c54ece5bc80d82c25222243c8ccddcf514b69ad3c544e31b9df208c26f",
   "slot": "sentence",
-  "text": "He was furious, and he was right to be"
+  "text": "He was furious, and he was right to be."
  },
  "B2U18S-33-sentence.mp3": {
-  "bytes": 85307,
-  "key": "d6f91a1ea2b2867dbbde9e3c8fe2bd09",
-  "sha256": "2c9dbd6e7231ce495f37d2cdcca94d2908d91d5706553e57d39433c3e9b5b746",
+  "bytes": 64409,
+  "key": "ed758572fc708877d9d726db06cbf9b8",
+  "sha256": "ceb3493520758b366eb96a4d196c22bb1eae2d2ebf5edd5db607bd43a96bb772",
   "slot": "sentence",
-  "text": "The visit is inconvenient, the fault is inconvenient, and neither is an emergency"
+  "text": "The visit is inconvenient, but the fault is not an emergency."
  },
  "B2U18S-34-sentence.mp3": {
-  "bytes": 41004,
-  "key": "62cfd9d5e45f448fa2e7b3fef6a0b092",
-  "sha256": "1d254d7e701e11921c668bc4f3f3d63c88313a0a384c48a2e0b9a041a12ffc60",
+  "bytes": 42675,
+  "key": "5594a5848498f1d8beaac04e744d82a8",
+  "sha256": "b301774e91d1dbf444f8fd515d34434fa22a60af3655ade49e813d4f6681dd95",
   "slot": "sentence",
-  "text": "The hotline is useless, and the app is worse"
+  "text": "The hotline is useless, and the app is worse."
  },
  "B2U18S-35-sentence.mp3": {
-  "bytes": 39332,
-  "key": "dc7242c4ab880d4b894c8562dc2b7d70",
-  "sha256": "4a7909ad93eb369df095fd504c955ff148844e77d5477582050eb95447ee35b6",
+  "bytes": 40168,
+  "key": "df975f3cc23577f0e589be30959e1460",
+  "sha256": "13969ea5218a8abd6495099c66e50ea464441e85bf0d827492dd9a567b3193e7",
   "slot": "sentence",
-  "text": "Patience runs out before the part arrives"
+  "text": "Patience runs out before the part arrives."
  },
  "B2U18S-36-sentence.mp3": {
-  "bytes": 48527,
-  "key": "327dc414f2c478b24800f6b0e4fc490a",
-  "sha256": "71296a7ab92e78a4ee308b5725f9f5c3d4d79714e308bb121f6c13abed9e9383",
+  "bytes": 49363,
+  "key": "c925b08380ff8a8fe532e25d9c70701e",
+  "sha256": "7032eeb2620a7e3cb4a8652b1166f41a40ce48ee94a8420f7221a555654483c7",
   "slot": "sentence",
-  "text": "Turn it off at the wall, wait a minute, and turn it on again"
+  "text": "Turn it off at the wall, wait a minute, and turn it on again."
  },
  "B2U18S-4-sentence.mp3": {
-  "bytes": 38914,
-  "key": "8ead75dbaa048b47c4cf136381589eee",
-  "sha256": "f0502e92f72929d4600b01f5c525ab253dfea76366f29742f6cdc4afbe2b2c2b",
+  "bytes": 38496,
+  "key": "7be1241f3bc4d3896cd4a8563fb4d3f4",
+  "sha256": "b1da3d6d6ddf8d035984bd06be119d50f249063aee6be2f76db82782498b4770",
   "slot": "sentence",
-  "text": "The plug was loose, and that was the whole fault"
+  "text": "The plug was loose, and that was the whole fault."
  },
  "B2U18S-5-sentence.mp3": {
-  "bytes": 68171,
-  "key": "c70bdd2adf94688c6793c546c8f28107",
-  "sha256": "ca4d4e14d87bf77a687aa55cef26c88e4dfaaa2f1927c9187e3e4ebff0908572",
+  "bytes": 68589,
+  "key": "277e007d2c1a81272fdb2cdd90e3c01e",
+  "sha256": "58edd8b40763c9676913b981c166cca1cf75e5769b2189ec48841ef7c5730d2f",
   "slot": "sentence",
-  "text": "The filter clogs every three weeks, and nobody in the building knew it had one"
+  "text": "The filter clogs every three weeks, and nobody in the building knew it had one."
  },
  "B2U18S-6-sentence.mp3": {
-  "bytes": 53542,
-  "key": "306178c723114437c03570ef23875c69",
-  "sha256": "a9a86b68032a0a4b44930d50c6dfa4aa65533188f6b0c012598d5b1468009c13",
+  "bytes": 55214,
+  "key": "69db9d46bb14f7f9cc17a02b2176f530",
+  "sha256": "2d6de6cb718d0932303b41a9fb283e8e93b0c34bb44bbccca7691b17b007c3a8",
   "slot": "sentence",
-  "text": "The belt is worn but not broken, and that is why it slips"
+  "text": "The belt is worn but not broken, and that is why it slips."
  },
  "B2U18S-7-sentence.mp3": {
-  "bytes": 49363,
-  "key": "f9e827cf44c6d2e589d5c3f4ae788e4f",
-  "sha256": "facfaa7a83bd8e153a5b98575e92bc39ce80de4c39d01d1c79a90f3f80eaf6ae",
+  "bytes": 48109,
+  "key": "1952ab31d3a98b133dff33ee88a2adf3",
+  "sha256": "a5cd73c217764242f4b89f09d0a7eb59f678a9696beb3cdf5113f62875bcf070",
   "slot": "sentence",
-  "text": "The jam was in the tray, and the tray had to come out"
+  "text": "The jam was in the tray, and the tray had to come out."
  },
  "B2U18S-8-sentence.mp3": {
   "bytes": 58976,
-  "key": "cb0177e261bf2d37934f4c9c40f64fb1",
-  "sha256": "4b6a242cf0358304666d39b52488a59985793c07c9a14a35c1a310f4df96a553",
+  "key": "8b9d64bc5ad800adede9bbff5dbdbbc3",
+  "sha256": "ba032b123ab40929cd0a1ee23e39c6edece1c5f378fb10cb46b763202f8bc03a",
   "slot": "sentence",
-  "text": "The drawer is stuck half open, and the machine cannot be used at all"
+  "text": "The drawer is stuck half open, and the machine cannot be used at all."
  },
  "B2U18S-9-sentence.mp3": {
-  "bytes": 64409,
-  "key": "7271ac25357bf9c7e5f0435746c6e22b",
-  "sha256": "908497c3d1515b1f39e4cc9f389d9963caa24bbddc7d2d6e1a9169696d56e263",
+  "bytes": 65663,
+  "key": "19a4e1dc360990f2da70c9e124efadbd",
+  "sha256": "a5e9062d95f58c7b480be16069e7cb2bbbd9eee086dccae2e1d8f0aa977ff7a3",
   "slot": "sentence",
-  "text": "The damaged part is on the inside, so nobody saw it when it arrived"
+  "text": "The damaged part is on the inside, so nobody saw it when it arrived."
  }
 }

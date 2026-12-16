@@ -735,151 +735,151 @@
   "text": "the word is index"
  },
  "B2U19S-1-sentence.mp3": {
-  "bytes": 55214,
-  "key": "31277606e0e7abdc20061e2e27cfe33e",
-  "sha256": "86f6ddc7944dd9ed8b17fd93820f54442dd4d2034a7883899346bd4f483b7339",
+  "bytes": 55632,
+  "key": "9b89b13f08c655efb1d55de12c4d8e1e",
+  "sha256": "0e9874a95a23fcea6dbb5f927b736fac2c155e20d4f39b6f65d785ea203a905a",
   "slot": "sentence",
-  "text": "The source is a government report, and the report is online"
+  "text": "The source is a government report, and the report is online."
  },
  "B2U19S-10-sentence.mp3": {
-  "bytes": 57304,
-  "key": "9cfe7a9d8d8e4e06f574c2b84fc0bd94",
-  "sha256": "bd27d7f1c1447849fbbf81cac4484d131dbf3b1eb398514bfff6808f9796f528",
+  "bytes": 58558,
+  "key": "73a83675c971001dfd79830e9a8537e8",
+  "sha256": "c0a6dc8f769e07111f30cd7c03098a802268b9d3a3d35204dbac28c582dc04d5",
   "slot": "sentence",
-  "text": "The librarian found it in ten minutes and I had looked for two days"
+  "text": "The librarian found it in ten minutes and I had looked for two days."
  },
  "B2U19S-11-sentence.mp3": {
   "bytes": 68171,
-  "key": "7669b2545db1da08c868a8b4fbbed906",
-  "sha256": "af72f7a2286b218eade46d85275c1524ec3623927004f6360495a94390fe94fd",
+  "key": "c008a26c8465239c5ce77bbb2977123d",
+  "sha256": "545becaed81a9413f1625745c74c5c065acd4e4d350c546c7324061b2dc0a2ea",
   "slot": "sentence",
-  "text": "The journal publishes four times a year and the article waited eight months"
+  "text": "The journal publishes four times a year and the article waited eight months."
  },
  "B2U19S-12-sentence.mp3": {
   "bytes": 56886,
-  "key": "72ce54024daf48a692c6e40367fd982b",
-  "sha256": "8aefa127cb4bc2725a36202e6f4be76e3b21f26150ed34731f759c30c5aeb545",
+  "key": "56b8a4812455d9c30032150f1ff28069",
+  "sha256": "0a6127d95c87508f0c2e44478ac6b578352faf03f134037adabbea5a64f4ff49",
   "slot": "sentence",
-  "text": "Cite the edition, because the page numbers change between them"
+  "text": "Cite the edition, because the page numbers change between them."
  },
  "B2U19S-13-sentence.mp3": {
-  "bytes": 55632,
-  "key": "de98b181297db9d6991d7279bfd33b40",
-  "sha256": "c7d359ed03991d792acc3b7517b5d22b608fd5ea98b269d4f72e590135dd06f3",
+  "bytes": 56050,
+  "key": "04dfbf85e30744ff8a84affae510bc2e",
+  "sha256": "d19a5eed62e3c530644dd29f87dbb75b310d5a65e84ecb5719e0c3ed2616f9a8",
   "slot": "sentence",
-  "text": "The publisher has the rights, so the archive cannot put it online"
+  "text": "The publisher has the rights, so the archive cannot put it online."
  },
  "B2U19S-14-sentence.mp3": {
   "bytes": 66081,
-  "key": "8cd2ce94180a70a38c375ce097ed9104",
-  "sha256": "11e66eeda2d66136b663ea4791b9d02ce99e277f87189e0b28a6c57a33c685a2",
+  "key": "de1c0bcf506f3b4b83675fc592087962",
+  "sha256": "86b0a4e17003a286d7576eae12cc170dd2589d9bbe542c3b801941b8efea31ce",
   "slot": "sentence",
-  "text": "The extract is four lines, and those four lines are the whole argument"
+  "text": "The extract is four lines, and those four lines are the whole argument."
  },
  "B2U19S-15-sentence.mp3": {
   "bytes": 64409,
-  "key": "a24507ec450a4e94cce15bc015bc3a41",
-  "sha256": "b66091e218524bc00da1460694eb0b0040487c8a1056784c263130784c668fe4",
+  "key": "c23827a3b4f90ca2efdbb21f9bccebaa",
+  "sha256": "c15b9b1dcf180a5096178a7a0a7cd276eb916208b804b0d23f6f605cfce7a501",
   "slot": "sentence",
-  "text": "The footnote is where the claim is actually supported, and nobody reads it"
+  "text": "The footnote is where the claim is actually supported, and nobody reads it."
  },
  "B2U19S-16-sentence.mp3": {
   "bytes": 71515,
-  "key": "af34789c1699fe5ad1c80d3d9269b7c9",
-  "sha256": "75675a5e97c236a8e604fd135857a91c891eb1635acb848217db39a884143917",
+  "key": "38994a8c171e551d93414834c8c3ed99",
+  "sha256": "a1f9ba327ebce3e4f93a1a663d30d97df34e52a62b646b0bc9636ed6b0a46811",
   "slot": "sentence",
-  "text": "The transcript of the interview is forty pages and the quote is on page nine"
+  "text": "The transcript of the interview is forty pages and the quote is on page nine."
  },
  "B2U19S-17-sentence.mp3": {
-  "bytes": 55214,
-  "key": "2e940d405cbb46bd27705e988aa53c7f",
-  "sha256": "360c9f759ab1524cda245c05b04428fe5f69e89f03972c0d7f345ff5458ee304",
+  "bytes": 57722,
+  "key": "90fc3b7912e379318829b8abafdc6f95",
+  "sha256": "8ab3dc81cce2fb10bde6c1429217b3b7deacee161f15515037f94be7eabfa59e",
   "slot": "sentence",
-  "text": "The recording is the evidence, and the transcript is only a help"
+  "text": "The recording is the evidence, and the transcript is only a help."
  },
  "B2U19S-18-sentence.mp3": {
   "bytes": 64827,
-  "key": "0dac3752e39383aba53b7e1e8de6f9a8",
-  "sha256": "df34f2b68a70bbf0fa2d28744641502b33ca6935d02f863125f206d12c709584",
+  "key": "6d7189829a2d0ddd7253f1cb8fa20471",
+  "sha256": "124c6fcbb24f5625b67a3ff8c1131460fb25f0eaed3725536ad824a55347bdbb",
   "slot": "sentence",
-  "text": "The editorial says what the paper thinks, and it is not a source for a fact"
+  "text": "The editorial says what the paper thinks, and it is not a source for a fact."
  },
  "B2U19S-19-sentence.mp3": {
-  "bytes": 62319,
-  "key": "51a531f0636957ebc74ff85e9afe82c5",
-  "sha256": "193189f50fe30936829d167393f5ab3fc65acbe93e78aa19e7d07210e07edbd0",
+  "bytes": 63991,
+  "key": "918e14b3dabd57ba15b8148509511aa4",
+  "sha256": "d4a0e17e4c05ddde1460ac83975d881760ab7650632504bdac504f3290fd6d20",
   "slot": "sentence",
-  "text": "Good journalism names the source, and bad journalism names the mood"
+  "text": "Good journalism names the source, and bad journalism names the mood."
  },
  "B2U19S-2-sentence.mp3": {
   "bytes": 49781,
-  "key": "4ecd9ba0a0a276d19fd3ee6d557eeff3",
-  "sha256": "50fc0dc17c324bc027e3cc9ac12b7fc3270549a09bed8d59b8234b4a77f72808",
+  "key": "079a5f9cc52fefbd7fa7872c6170dcb1",
+  "sha256": "3824ec5720761e545996702b7a4074db202c0aa7c60bf7cecea183a6d64ac421",
   "slot": "sentence",
-  "text": "The evidence is three photographs and a signed statement"
+  "text": "The evidence is three photographs and a signed statement."
  },
  "B2U19S-20-sentence.mp3": {
-  "bytes": 50199,
-  "key": "e4806b7f0ab8bbd97c43fce919d02b32",
-  "sha256": "b29d249cfa82471bff3c9a8d4177efb2a44d4f5e9a4e43fca2c70d9963c20320",
+  "bytes": 52288,
+  "key": "7b0d6d53fb670ae89d6be4776599b2b2",
+  "sha256": "1aaa775f65730e0984427a57739c7f19993fbd337c035c222569fe22ba48a3a8",
   "slot": "sentence",
-  "text": "They edited the paragraph until it said less and meant more"
+  "text": "They edited the paragraph until it said less and meant more."
  },
  "B2U19S-21-sentence.mp3": {
-  "bytes": 51453,
-  "key": "147ec57c35198663c60af7562d4cc211",
-  "sha256": "4a2c73c6e18db47471871914b9ce51d31e05b2f5fa826d401e22ce881df5d34c",
+  "bytes": 52288,
+  "key": "f48b85527959e40b11c707079094fb57",
+  "sha256": "832db9a9165ddc61bff118abfc456b5202cebe8e8c086f87e68768da7d8e1386",
   "slot": "sentence",
-  "text": "The draft had the number, and the final version had a range"
+  "text": "The draft had the number, and the final version had a range."
  },
  "B2U19S-22-sentence.mp3": {
-  "bytes": 66917,
-  "key": "19bfa49ed14b5eb05c31d6adf42407a4",
-  "sha256": "af2b371cf548a20bb7da61ee6ee7434fe969bd017adbf85d58099da770dab283",
+  "bytes": 45183,
+  "key": "9660c138fcdbd728dae133eaf1bbfc18",
+  "sha256": "f1c0f136375a8404288e63cb85e9d09546f1ccce39395afc858b9859ee684e1a",
   "slot": "sentence",
-  "text": "The figure is accurate to the second decimal and wrong by a factor of ten"
+  "text": "The figure is accurate to the second decimal place."
  },
  "B2U19S-23-sentence.mp3": {
-  "bytes": 58558,
-  "key": "51b3fb3e9faa1d718694e2b0ffa59f90",
-  "sha256": "b036f42fe5d946a2296a56439d69282b629010eb43daf0f53ed7f366b9f5fe9a",
+  "bytes": 60230,
+  "key": "1edab8bd8072b04ecdf2eee551bd77dd",
+  "sha256": "b874a8f98e13ff4cd6c2e835c7bc0fe9f44b494af1d28a2431a40e086889fcc2",
   "slot": "sentence",
-  "text": "Accuracy here means the date, the page and the spelling of the name"
+  "text": "Accuracy here means the date, the page and the spelling of the name."
  },
  "B2U19S-24-sentence.mp3": {
-  "bytes": 55214,
-  "key": "951aeb06bf3134b44deb5d505bdb6eb2",
-  "sha256": "c161e164feeec01686ede25d3c097913fdb89caf643bab270b208760701aeea9",
+  "bytes": 54796,
+  "key": "e58bf09436c72c061875db3ba64d3734",
+  "sha256": "25a6c6e9d94eccd69d919cb916fb2c768617eb6d6251a36cebeb5361e4d1a60f",
   "slot": "sentence",
-  "text": "The sentence is inaccurate in one word, and the word is \"all\""
+  "text": "The sentence is inaccurate in one word, and the word is \"all\"."
  },
  "B2U19S-25-sentence.mp3": {
   "bytes": 66081,
-  "key": "fce043b9d9471ca338d8d71a506c9cc0",
-  "sha256": "4f41bd9bc9df7b597f9b9a78e4a2f6a42a3b483eb9a56d6747b423382277fe1b",
+  "key": "65e2f3d87d35e65cf0461e8f4184cde1",
+  "sha256": "34f632053d95a4068910b2713b769d3e80d027822e7b6da34e8d22ffea068832",
   "slot": "sentence",
-  "text": "The website is unreliable: it was right twice and wrong four times"
+  "text": "The website is unreliable: it was right twice and wrong four times."
  },
  "B2U19S-26-sentence.mp3": {
-  "bytes": 48945,
-  "key": "656def7a318cf504b5d7a166883b3227",
-  "sha256": "634ac0bec6d9946d85863a99f75a01ea6daa2e1efff0396628dc2192a8e9405a",
+  "bytes": 49363,
+  "key": "2d29b5d4501094664c20f3ea371a35ed",
+  "sha256": "b4df3a001ead2a3861c4de8015ff3db6be958a26a2c87f3ff9aa31102ce3fadd",
   "slot": "sentence",
-  "text": "The study is dated, and the world it measured has changed"
+  "text": "The study is dated, and the world it measured has changed."
  },
  "B2U19S-27-sentence.mp3": {
-  "bytes": 50617,
-  "key": "a75ec07bc58acb10cb51b46df32b013e",
-  "sha256": "1da6cf8e9019d87dde865ba8b0b9e40b69515a262e67c5a8350cb203b01c4de8",
+  "bytes": 51035,
+  "key": "1a02106e24555e2a93369672db51e770",
+  "sha256": "33da57cf6f9ed233826f7e566c0d7e7ea98e4549192909f143fb2c67d53ba7f5",
   "slot": "sentence",
-  "text": "The best line in the report is not the most quotable one"
+  "text": "The best line in the report is not the most quotable one."
  },
  "B2U19S-28-sentence.mp3": {
-  "bytes": 74440,
-  "key": "e76d20fc042d47def3fb2b2cd9a962ca",
-  "sha256": "37d2a5a8cddcd15b7c81510c2940a6284740ca99b53780ca353086a08ada72b3",
+  "bytes": 74022,
+  "key": "c3529013ac91d6ba72b3cd9abb761671",
+  "sha256": "40cb478a009058967a9706f671acf6a926f9681b298c6be570545e57122197a4",
   "slot": "sentence",
-  "text": "Originality is not the same as being right, and the internet confuses the two"
+  "text": "Originality is not the same as being right, and the internet confuses the two."
  },
  "B2U19S-29-sentence.mp3": {
   "bytes": 86561,
@@ -889,94 +889,94 @@
   "text": "An authoritative source is one you trust because of who wrote it, not because of what it says."
  },
  "B2U19S-3-sentence.mp3": {
-  "bytes": 56886,
-  "key": "f0717d1e61462134b25c8f9e2647846d",
-  "sha256": "85c71c88c372f08c4aedd0918ae7998f6aecc8023a28b79dc1d8d43fbe686386",
+  "bytes": 58140,
+  "key": "e4801b5565c10e57573c5363d2a7a9c2",
+  "sha256": "5832be25846bfe0d11a34dfe8df8b08942ea2386e4887c93392b02035e93df45",
   "slot": "sentence",
-  "text": "The claim was in the first line, and the evidence was in the last"
+  "text": "The claim was in the first line, and the evidence was in the last."
  },
  "B2U19S-30-sentence.mp3": {
-  "bytes": 47273,
-  "key": "1aec0e2cbc803d94345eab0444317f70",
-  "sha256": "58ae2834a8dd463c8d9d124ee7f7acfadf947569c4597e084969dcdf0ddd8a33",
+  "bytes": 47691,
+  "key": "15fdaef5fd595ce61fa242dddcca41db",
+  "sha256": "698f0df438b9077bfdbba03b844a626330d8444e3df4d56afea1b2dbabc0124f",
   "slot": "sentence",
-  "text": "The editor asked for the source, and the writer had none"
+  "text": "The editor asked for the source, and the writer had none."
  },
  "B2U19S-31-sentence.mp3": {
-  "bytes": 60648,
-  "key": "c8dfa8cd5405d32797846a43a993641c",
-  "sha256": "02a314f8d7abad826e0182ac3b55998e9a311105fa1c0374b945de8177c61a93",
+  "bytes": 61066,
+  "key": "f5d76895951815150e0724554e78c743",
+  "sha256": "749645427a5bc42433b8fdf6cabeb7499e8c8fd6a90a2eff27571cdc60b21151",
   "slot": "sentence",
-  "text": "The researcher kept every draft, which is why the claim could be checked"
+  "text": "The researcher kept every draft, which is why the claim could be checked."
  },
  "B2U19S-32-sentence.mp3": {
-  "bytes": 63573,
-  "key": "5aeeb543e048776c7639658f75b3d07f",
-  "sha256": "5c7fe161feee9f3029020733b71e837b568580011338aa133be40abada2ccec7",
+  "bytes": 62319,
+  "key": "785b7b95dd193917c02e5a43a0565c58",
+  "sha256": "2f596d80e29b6b5ec4975e6861fa28af047d2c83dc890ce7f91fb90affac012d",
   "slot": "sentence",
-  "text": "The story originated in one tweet and picked up a source on the way."
+  "text": "The story originated in one tweet, and a source was added later."
  },
  "B2U19S-33-sentence.mp3": {
-  "bytes": 49781,
-  "key": "55352eb2c7444f00412aca99b12eaef8",
-  "sha256": "24070134953b2b13ca51b2cccb0b3ce6a9a61408c30ea582478587a8f9c3b438",
+  "bytes": 50199,
+  "key": "1b2242d0cd89bd7d60bc2042d7bb7d9f",
+  "sha256": "dfd5a1b8e37c1f10a8b3bf6a09c4a7651e4b1007544dfaf600fbf2ee24c43dc6",
   "slot": "sentence",
-  "text": "Look up the word in the index before you trust the memory"
+  "text": "Look up the word in the index before you trust the memory."
  },
  "B2U19S-34-sentence.mp3": {
   "bytes": 43929,
-  "key": "c44e75618f9cec1c7f70e9018de734b4",
-  "sha256": "f3d46cd77f48fd6069c17d3b5fe23e45f70e3c97528cd6af26a31defe40f9681",
+  "key": "e112267ff3d6c00daddb2fe916ab6203",
+  "sha256": "7e66493310721aac51313b39009ddf05c15569a3f8a61738a7e2f3fe4519ef69",
   "slot": "sentence",
-  "text": "She found out that the number came from a press release"
+  "text": "She found out that the number came from a press release."
  },
  "B2U19S-35-sentence.mp3": {
-  "bytes": 57304,
-  "key": "0da1b95dcfc576bbdb15ac75bcab9628",
-  "sha256": "21f971063e7378ef4cb3dbce5235d4d5c1d025a2aee1e7649170be7075c38c25",
+  "bytes": 57722,
+  "key": "f8e5d58ed707996898c0fea9e9cf2264",
+  "sha256": "90ad5c5b6f967d75de96a447f7edfcaffd30406d2d2a4d18db16889f3c0b1e59",
   "slot": "sentence",
-  "text": "Seek out the original, even when the summary is easier to read"
+  "text": "Seek out the original, even when the summary is easier to read."
  },
  "B2U19S-4-sentence.mp3": {
-  "bytes": 56886,
-  "key": "09fbf170b823e698d8e052fab484b4f1",
-  "sha256": "9d362211152d93a949d83c8d74cdec95d20a1f8ea51d4b9f9d4b346bce475f7d",
+  "bytes": 57722,
+  "key": "708368bdb2f976857acf48acbfdfcf1a",
+  "sha256": "a9f2d53e4db20ddbaf00c0accb8d32d95e3eb59e9d75e22e2636933ca71e351d",
   "slot": "sentence",
-  "text": "The rumour came from a group chat and reached the newspaper by lunch"
+  "text": "The rumour came from a group chat and reached the newspaper by lunch."
  },
  "B2U19S-5-sentence.mp3": {
-  "bytes": 63991,
-  "key": "560877748d437dde22c7b2f2641ccea4",
-  "sha256": "b42084edac4576bcdf83dc44a2416b586756360fe8352abb08b1bafd63964a59",
+  "bytes": 65245,
+  "key": "fd0969321dacf87547843d30bf315e9c",
+  "sha256": "12af6441124d807375eb5cc725ae219aa44eaf908c44c42a97cc433447c1e19f",
   "slot": "sentence",
-  "text": "The origin of the figure is one survey from 2019"
+  "text": "The origin of the figure is one survey from 2019."
  },
  "B2U19S-6-sentence.mp3": {
   "bytes": 69843,
-  "key": "e45bbdbbd71e60615d15c54430e925f5",
-  "sha256": "fe8582628d89011dc3f58c433cd58aaaab1464756d432122e8ea98d97518f587",
+  "key": "c0f3dfbb94e8c08201c623724c62bd4c",
+  "sha256": "b2d674ff616ade9cff6421a77d00196350587204b3d1d2a79788fbf82a3a01e0",
   "slot": "sentence",
-  "text": "The original document is in the archive, and the copy is on the website"
+  "text": "The original document is in the archive, and the copy is on the website."
  },
  "B2U19S-7-sentence.mp3": {
   "bytes": 61066,
-  "key": "28607da068c0e6d1d4fff6f3ffd2ed56",
-  "sha256": "75cb60c7811b080aa790f3d532d7f71cad8ffd8e59f69885e80be1874bedf2da",
+  "key": "0e4127ae2ef9c5b2b523a332e4ac5840",
+  "sha256": "41375d263115bbbb9a8d50ffa4166f4038ddfbdb48dd8246bb4eb32f1b161e35",
   "slot": "sentence",
-  "text": "A primary source is the letter itself, not the book about the letter"
+  "text": "A primary source is the letter itself, not the book about the letter."
  },
  "B2U19S-8-sentence.mp3": {
   "bytes": 55214,
-  "key": "0fb259986407f4042323072011b4fac1",
-  "sha256": "4060472ec385695228798b99d5b587d2ed78d8eee0a9e27a8bad1f251c57423c",
+  "key": "9f296ace9a2d3267e3d5c82a0c4d901a",
+  "sha256": "932f89b5fc526709719a421af5e314ce0733c11cb5881f5e49914b3881bc5e57",
   "slot": "sentence",
-  "text": "The catalogue says the book is here, and the shelf says it is not"
+  "text": "The catalogue says the book is here, and the shelf says it is not."
  },
  "B2U19S-9-sentence.mp3": {
   "bytes": 52706,
-  "key": "ada0c2d79500439239235d8cc2c0d83f",
-  "sha256": "7c4e895f0431b379baecb3931e1ea92a21ed8ce89ffc000b5bab8255beb2f70b",
+  "key": "7a21db62d480e75928188036fce26fc6",
+  "sha256": "33d24b1879f9d1069ea4dfced87ff2024a64c27dae8510cf250aac7ba9348410",
   "slot": "sentence",
-  "text": "The index gives two pages for the word, and neither has it"
+  "text": "The index gives two pages for the word, and neither has it."
  }
 }

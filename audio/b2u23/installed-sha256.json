@@ -735,88 +735,88 @@
   "text": "the word is initiative"
  },
  "B2U23S-1-sentence.mp3": {
-  "bytes": 55214,
-  "key": "b21059a05e02a7cef73b5b681a65c214",
-  "sha256": "ac22c5ab28dbf9ea93901eebca3b6c841fefbe47f26a1ccf6c416374876e1ea3",
+  "bytes": 55632,
+  "key": "91b3b3d18ab8797a663ed9ef192a4719",
+  "sha256": "47fce433e0c0fb1465c313d88ebb7d5745108cc83d08a07bf057a632ef1c9cd9",
   "slot": "sentence",
-  "text": "I can cover Friday, and I cannot cover the weekend as well"
+  "text": "I can cover Friday, and I cannot cover the weekend as well."
  },
  "B2U23S-10-sentence.mp3": {
   "bytes": 65245,
-  "key": "ce41622b3fa7e18860bdbe8af8dbcab8",
-  "sha256": "fe8e1e6ee60330643f8f8586019c7ab022222fa5439449c5a594c71ecb7cd2ff",
+  "key": "f39b949efbc15ff987ecceb7c9f0f5b2",
+  "sha256": "daea421e57c773b6612f3ca62df4a5c48db7bb22914e942f75201f5852f125e8",
   "slot": "sentence",
-  "text": "Every task on the sheet has a name beside it, and two names are the same"
+  "text": "Every task on the sheet has a name beside it, and two names are the same."
  },
  "B2U23S-11-sentence.mp3": {
   "bytes": 84889,
-  "key": "96cb70454fb7777b679c76bdda880200",
-  "sha256": "ab58f63f665382ceb7b0a4681916439b4c12a846e3a5cd24916e99a04db6bd03",
+  "key": "d65b4437e7dbdd1bc67e95cc28862857",
+  "sha256": "6fe895436a1787ab02af2119a556d50a0f8a74a1aacfcff723e64367160b0647",
   "slot": "sentence",
-  "text": "Punctuality is the only thing the rota measures, which is why nobody measures the rest"
+  "text": "Punctuality is the only thing the rota measures, which is why nobody measures the rest."
  },
  "B2U23S-12-sentence.mp3": {
-  "bytes": 50199,
-  "key": "600a4dbc9eb46688cc8703763fb81bd9",
-  "sha256": "c0222a086a86908a1bb141bc75bdc42b0045a8225eaa650204ad85089a5ec9ec",
+  "bytes": 50617,
+  "key": "9f48309c9ec3a49930b8f12077eacf2a",
+  "sha256": "49006a7146947da8f95a2d4fea2656a799b880fbb51ae954ac08c8da99358d47",
   "slot": "sentence",
-  "text": "She is part-time and she covers two full weeks a month"
+  "text": "She is part-time and she covers two full weeks a month."
  },
  "B2U23S-13-sentence.mp3": {
-  "bytes": 52706,
-  "key": "c0430e6a18b31538c312abf2bae3cc8e",
-  "sha256": "7cc848209cd31af662447097bd620d367aed69ac6a5e4aebf67d67a4af807716",
+  "bytes": 53960,
+  "key": "141962b84969fc76bb5df2bd977e06bf",
+  "sha256": "71604faf609813aa7a986d7fa927696036feab66ad3b14fca45250059e282733",
   "slot": "sentence",
-  "text": "The post is full-time on paper and part-time in the rota"
+  "text": "The post is full-time on paper and part-time in the rota."
  },
  "B2U23S-14-sentence.mp3": {
   "bytes": 79456,
-  "key": "47701d8f3cad4fb32cd78a610a17ebe5",
-  "sha256": "4663b5bbb66be7da8b8b92883d1d0156c59cac0988d34b33d6763bc5d62a0936",
+  "key": "6177495f819125f67e6cd70fb6e203c1",
+  "sha256": "540cb3a7800d0c1aa867c78ed118c1663172ed8f4e87e039547043c50530a612",
   "slot": "sentence",
-  "text": "The advert says you must work flexibly, which means the rota decides and you agree"
+  "text": "The advert says you must work flexibly, which means the rota decides and you agree."
  },
  "B2U23S-15-sentence.mp3": {
-  "bytes": 57722,
-  "key": "8d292ebddd4f144f6b02adc68edaeb33",
-  "sha256": "355c64acb58e6434a22307d7d809b0267eccb3aa4bed4bae5e8ff0b633365428",
+  "bytes": 57304,
+  "key": "18bb9a68a9fe4d1d015cfc208d66577a",
+  "sha256": "ed35b75bd84024aa9ebc5426c847fd220251059d91add4b0adb3844fd5e90bba",
   "slot": "sentence",
-  "text": "Rearrange the week so the same person is not alone twice"
+  "text": "Rearrange the week so the same person is not alone twice."
  },
  "B2U23S-16-sentence.mp3": {
-  "bytes": 41004,
-  "key": "4b78ce2fc0a6ba9e64a9e794b6833c9b",
-  "sha256": "ca05d4282da15c8678789a73f2a590d83c77b62d9e335ab7d3f07975d8c9eb85",
+  "bytes": 41839,
+  "key": "f01144aeec71718510eea884cda139eb",
+  "sha256": "24502cd212de2847b1233c4d22a5f2447b72bcc5b6fdfd32e9f56301e53df8b2",
   "slot": "sentence",
-  "text": "He is eager, and eager is useful for a month"
+  "text": "He is eager, and eager is useful for a month."
  },
  "B2U23S-17-sentence.mp3": {
-  "bytes": 66081,
-  "key": "a9be494b9ae2a80a792555a1b3a58470",
-  "sha256": "eeb02f7d59ad5f62bdfa09e15e83d0e7539bcf759699227ad532844099ca3928",
+  "bytes": 66917,
+  "key": "66258559729e1a11103920dc3ad0bf04",
+  "sha256": "7f16a7b49406041c872047c60e59f958b738093852ccbc267894d1ef835ffaea",
   "slot": "sentence",
-  "text": "She is ambitious and she says so in the meeting, which is rarer than it sounds"
+  "text": "She is ambitious and she says so in the meeting, which is rarer than it sounds."
  },
  "B2U23S-18-sentence.mp3": {
-  "bytes": 52706,
-  "key": "08e989454aece4bc74f6dafd53cf7e7f",
-  "sha256": "eab107b017df6e8adb0a0eaadc8be68aef50fdf27b8ab80640ee4fa73f7ca272",
+  "bytes": 53124,
+  "key": "ecd266f9dfcbcdc9fec2f6f45a016e38",
+  "sha256": "96a2631c6377c9e0e3dd670341bb4b258df1668237ba33100b4ee75c3be985d8",
   "slot": "sentence",
-  "text": "One dependable person is worth three who are available"
+  "text": "One dependable person is worth three who are available."
  },
  "B2U23S-19-sentence.mp3": {
-  "bytes": 61066,
-  "key": "a32b44c41008260a0a54b8febcf89171",
-  "sha256": "35a9ebb682ce98af64a69d7c5db2f1d1f1d254b6db9b7d0e465369eed23ce6f1",
+  "bytes": 61484,
+  "key": "97d836e8f3dd60b0d982b3d4e54facbe",
+  "sha256": "ea9e250c63804d1a69a00891f1fb29fe673a723ecd41f8f9b16cda4116cffbdc",
   "slot": "sentence",
-  "text": "Leaving the keys in the door is not a mistake, it is irresponsible"
+  "text": "Leaving the keys in the door is not a mistake, it is irresponsible."
  },
  "B2U23S-2-sentence.mp3": {
-  "bytes": 62319,
-  "key": "816bf1cababc3e407c8dfadb09076d3c",
-  "sha256": "471c8e5981f52b3c719d6a1d665d50c5ab3f2fdc97d815752451c324681cf3c5",
+  "bytes": 60230,
+  "key": "82b4c0f2358653ac7eeffbe68edc2c2e",
+  "sha256": "07daebf0e8d65ae79107577856c30ea802bd2c6eb4b82e3cfa6fff40caf44779",
   "slot": "sentence",
-  "text": "The senior person on the shift decides, and tonight that is nobody."
+  "text": "The senior person on the shift decides, and tonight there isn't one."
  },
  "B2U23S-20-sentence.mp3": {
   "bytes": 56886,
@@ -833,116 +833,116 @@
   "text": "Prepare the room on Thursday and Friday looks after itself."
  },
  "B2U23S-22-sentence.mp3": {
-  "bytes": 54378,
-  "key": "ba8a4f9897b02357f35122657bcdb110",
-  "sha256": "23593b617fae278c88e59477b755ba0e5cdcc85c2b6b9c3173954c3f004b5c51",
+  "bytes": 53960,
+  "key": "aece075f109c4c2930b33810927af2f8",
+  "sha256": "87fd7a2ce0c53c8b0d6f59443408c6350e56517c36a0d04ca16bd526833c92ef",
   "slot": "sentence",
-  "text": "The preparation takes an hour and nobody counts it as work"
+  "text": "The preparation takes an hour and nobody counts it as work."
  },
  "B2U23S-23-sentence.mp3": {
-  "bytes": 53960,
-  "key": "4f706b868e9cff8ddf92d18c7f9a8b1c",
-  "sha256": "5a7645802d4bdbe2a396c779e1720d9f829b216c7545210e730945fab9a0e494",
+  "bytes": 55214,
+  "key": "64f21a355214ec66279eff4b71043ed2",
+  "sha256": "a4a4b7c6f5d97a347e3a1ba4284d5e0f67e63076d21be5ca009bd0e384927214",
   "slot": "sentence",
-  "text": "The improvement is one name moved from Friday to Monday"
+  "text": "The improvement is one name moved from Friday to Monday."
  },
  "B2U23S-24-sentence.mp3": {
-  "bytes": 55214,
-  "key": "099e46e7d9ad369bb76adab27aaffe46",
-  "sha256": "f1f37a54aab3374331e09a1334cbd30c6edd565db1bdabb35d24baf2fce1c5c7",
+  "bytes": 55632,
+  "key": "e98ab5912c7225909a3609e81436e820",
+  "sha256": "ea0d8eb0f7ddd258c371c7b38978bfcf5b0ef0dfed75c1ddeca0ddcf4621955d",
   "slot": "sentence",
-  "text": "The learning happens in the second week, when nobody is watching"
+  "text": "The learning happens in the second week, when nobody is watching."
  },
  "B2U23S-25-sentence.mp3": {
-  "bytes": 66081,
-  "key": "6532a2fbf0dfbe57697d0c2d920ba360",
-  "sha256": "29cd6c12cfd07b68ce2caa7662999165a5db70212accd28745f71a2545df31fb",
+  "bytes": 65663,
+  "key": "4b930dde76fc1788f0318072fd93d55a",
+  "sha256": "43492d4f06d5f967198636c3d5630bf7e7109439de55da1500ba6a8b7cd604f1",
   "slot": "sentence",
-  "text": "Every learner needs one shift where nothing goes wrong and one where it does"
+  "text": "Every learner needs one shift where nothing goes wrong and one where it does."
  },
  "B2U23S-26-sentence.mp3": {
-  "bytes": 69007,
-  "key": "60d6415e2ba87c2dabc9fd9f31321514",
-  "sha256": "11156b08ec3e193ec14cad7e83bb016457131409d400f2528a77599f10947df2",
+  "bytes": 69843,
+  "key": "af5926cae9329a4865ee89172e3e584e",
+  "sha256": "a168511bafde23be928e85a1e68987c9291411e613b049d236c2f06f671423a7",
   "slot": "sentence",
-  "text": "Self-confidence arrives in month four, and nobody tells you that in month one"
+  "text": "Self-confidence arrives in month four, and nobody tells you that in month one."
  },
  "B2U23S-27-sentence.mp3": {
-  "bytes": 60648,
-  "key": "87322d79d2d6645399b93c90e27cf9c5",
-  "sha256": "24d0a262a2b5948ac2e280a80af4f6167801d8ed0454d38a03add4c5044a11c6",
+  "bytes": 62319,
+  "key": "4d8b2b106eaf3e313bebe42443f8e1a0",
+  "sha256": "53e309e0485bdeb3d81e02c557ee6301826c271bd4bdeb9f1dacdb265849adb1",
   "slot": "sentence",
-  "text": "She answered confidently and she was wrong, and that is allowed once"
+  "text": "She answered confidently and she was wrong, and that is allowed once."
  },
  "B2U23S-28-sentence.mp3": {
-  "bytes": 74022,
-  "key": "4df7f11c5a094f1c6fc383bf223cf4bc",
-  "sha256": "7d843b4ae349b4aa7413bedc9ef409ec455e1dc6c4092446cf23178411038979",
+  "bytes": 74440,
+  "key": "1f82d031ccca85d968bc7dba02c4cbcb",
+  "sha256": "4db25f1ddef37428d43a04a4acdc9c1c7a338cc5480bd9a104e60d4d3ad07a73",
   "slot": "sentence",
-  "text": "He explained it patiently for the third time, and the third time is the one that works"
+  "text": "He explained it patiently for the third time, and the third time is the one that works."
  },
  "B2U23S-29-sentence.mp3": {
-  "bytes": 56468,
-  "key": "babeb6403b427e97a9d4a70983ad91e9",
-  "sha256": "2e2b1aa71d87446deb519b75f84b1cfd45b87f1fb56004e53f667d3a3950c3b5",
+  "bytes": 57304,
+  "key": "abbdf8d0af5155be3df868cab0b0db05",
+  "sha256": "05875cb81f511149c27d0509639f51095579e906f4b4f12d2945e52c4753e041",
   "slot": "sentence",
-  "text": "The praise was one sentence in a corridor and it lasted a week"
+  "text": "The praise was one sentence in a corridor and it lasted a week."
  },
  "B2U23S-3-sentence.mp3": {
-  "bytes": 57304,
-  "key": "3c571f7472f9c880b481a3abb22170e3",
-  "sha256": "2b42fe32c3a33aecaf104de4bac1abf37a97a1b2fabf9616ce979a7b7776d103",
+  "bytes": 58558,
+  "key": "e744c362da66c0fba1b91315bf8f0ef0",
+  "sha256": "c350e2b186df6dc5a3f991a90b1f25485aacf69746cc6952d8bcf57f60c7b79f",
   "slot": "sentence",
-  "text": "The junior of the two had been there three weeks and was covering alone"
+  "text": "The junior of the two had been there three weeks and was covering alone."
  },
  "B2U23S-30-sentence.mp3": {
-  "bytes": 55214,
-  "key": "39671f7499e839a0d06ecfebbc555c4c",
-  "sha256": "d9ddef0e42125a80d2148de4f795dcccebbf6ba1ea4c1f9e4b0f786d856472c1",
+  "bytes": 53124,
+  "key": "e64d8d1a18f1155b0ed35536d6a974d7",
+  "sha256": "6af04a7f54d1f7fff5cc249fe2c2b012b37a4619f56edfbb5df5bd250e10c319",
   "slot": "sentence",
-  "text": "Congratulate her before the rota is published, not after"
+  "text": "Congratulate her before the rota is published, not after."
  },
  "B2U23S-31-sentence.mp3": {
-  "bytes": 61902,
-  "key": "04220fd22b78444130b327d8f77b2d36",
-  "sha256": "0c3b54d7462ffccddf1f62b8e7c619529ea921d6c96bdf7c0da76ef154a61868",
+  "bytes": 64827,
+  "key": "49f847b4a3c0ddafbeb6dedf99bc728d",
+  "sha256": "d3692f9e355f6e0fac15e7d9c7d719c843dbeef5f1257fa00fea7d411e680c24",
   "slot": "sentence",
-  "text": "By the fourth night everyone is exhausted and the rota still says four"
+  "text": "By the fourth night everyone is exhausted and the rota still says four."
  },
  "B2U23S-32-sentence.mp3": {
   "bytes": 58976,
-  "key": "1fc9c2bfef5fe099e51cab9c09551e45",
-  "sha256": "6983baecfe9fa6e6b3205c97a4c51cc5be0b28f308bb3bcdc1f84892ee539d93",
+  "key": "6da3be5f46e84f62af70d2d73c3c4e87",
+  "sha256": "9ad0a2be033b0be18a99badf040cd52ca9fa750601901660084955050209b7a8",
   "slot": "sentence",
-  "text": "The error was two names in one cell, and the cell is the whole case"
+  "text": "The error was two names in one cell, and the cell is the whole case."
  },
  "B2U23S-33-sentence.mp3": {
-  "bytes": 68171,
-  "key": "b2acfc6e6f104bba8b3608c047230215",
-  "sha256": "8463f7cd23a2e5801e28084deb2fc7c7cd132be7e440d429172a608cc89a63a9",
+  "bytes": 68589,
+  "key": "8393f6de7db39b8763d840915775c8c0",
+  "sha256": "2b5b4b7ed8d0cdb0542286ba82edd79c1f52e34ebb72baff25affc3b3fd3dc9d",
   "slot": "sentence",
-  "text": "She stood in for the supervisor for two days and the two days changed the rota"
+  "text": "She stood in for the supervisor for two days and the two days changed the rota."
  },
  "B2U23S-34-sentence.mp3": {
-  "bytes": 47691,
-  "key": "66c319246d15a02e16244e48a52a0723",
-  "sha256": "9307548639aded57ac7ac2725c2d356648c96da60b20396f021ae09ca9a05b65",
+  "bytes": 47273,
+  "key": "1c75b52df976c9638f2b0144f2b131b6",
+  "sha256": "bb83db75efcdfc723337570a1c35856d9e403fbc0aff627f2b4b0305da502b49",
   "slot": "sentence",
-  "text": "He moved up in March and the rota has not noticed"
+  "text": "He moved up in March and the rota has not noticed."
  },
  "B2U23S-35-sentence.mp3": {
-  "bytes": 49363,
-  "key": "721c065d350c432ec210726912520c8a",
-  "sha256": "ae6b94fb5986c0bbc42ae30798682fd5886f7501f72882b1f6f13b896cd6b760",
+  "bytes": 50199,
+  "key": "ffd5bea0375eac0f04202f6c468d7511",
+  "sha256": "fa29cc52207a21f2cb3bc48af358f814991cad2abf5283d014b55505a2d39c04",
   "slot": "sentence",
-  "text": "Sit in on the handover for a week before you take one"
+  "text": "Sit in on the handover for a week before you take one."
  },
  "B2U23S-4-sentence.mp3": {
-  "bytes": 68171,
-  "key": "5c963b2289b736f5c14415aee5d53f0f",
-  "sha256": "9947be609536e87293c76d7664dd1d03688d34ed4c0596389f9039ea524beb03",
+  "bytes": 68589,
+  "key": "796fe2cf93dd6235ed694c7cca77eb0b",
+  "sha256": "074d3eaba80d9885d85dbb90ed63da4fe6465debfc0cb4e8f2b869dd6075327f",
   "slot": "sentence",
-  "text": "The vacancy was posted internally for a week and then posted outside"
+  "text": "The vacancy was posted internally for a week and then posted outside."
  },
  "B2U23S-5-sentence.mp3": {
   "bytes": 56050,
@@ -952,31 +952,31 @@
   "text": "She is qualified on paper, and the interview will show the rest."
  },
  "B2U23S-6-sentence.mp3": {
-  "bytes": 56050,
-  "key": "b5b09a4ed52ff04e68035cae822eaf13",
-  "sha256": "ca9d3938000ae90fa7e6a89aabb7a6bcbfe9229026f506d0668ef7af94a5c44e",
+  "bytes": 54796,
+  "key": "48b17f3a23305226df6c52fbd7932633",
+  "sha256": "91d10d102ae59d215d02a88e542d3d5be6e365ee7dc7fcf352b0b4717d6cbcbc",
   "slot": "sentence",
-  "text": "He qualifies in June, and the rota has him alone in May"
+  "text": "He qualifies in June, and the rota has him alone in May."
  },
  "B2U23S-7-sentence.mp3": {
-  "bytes": 41839,
-  "key": "4c056acde20c5b2c2c19fae91b965c7e",
-  "sha256": "85c693295049e124468b6bb0e27b840fa5a751281ab23c9bcdb48f425a5f3f59",
+  "bytes": 43093,
+  "key": "fea68b1dc81405ee3945947b07a4c0af",
+  "sha256": "b72fd2fa5417c8ce6dbc07fff80ad6e0d69f06f35c5099116e3912914d48ac42",
   "slot": "sentence",
-  "text": "The work is skilled and the pay says it is not"
+  "text": "The work is skilled and the pay says it is not."
  },
  "B2U23S-8-sentence.mp3": {
-  "bytes": 71097,
-  "key": "7066bc8db923919e0d69a90d6698425a",
-  "sha256": "03d1532960740026e0b1301ecfd989bcc60e5606c48d65b38e58ff2924245804",
+  "bytes": 71933,
+  "key": "e07e13db45e4c47ca64478005ec47749",
+  "sha256": "8221854d2808438250caf4c6fbc45e2d8a28fc550559703a01231c7718741703",
   "slot": "sentence",
-  "text": "She is inexperienced and she is careful, and careful is what the shift needs"
+  "text": "She is inexperienced and she is careful, and careful is what the shift needs."
  },
  "B2U23S-9-sentence.mp3": {
-  "bytes": 64409,
-  "key": "57065990c9a2e624d45a8ae160eff85f",
-  "sha256": "7b78490aab47b8a9c5e3fe10d8d407bda56b8ec4c1ae349ce8c8f032c629f752",
+  "bytes": 65245,
+  "key": "bec5c620cd147a33c8e7d328a303d060",
+  "sha256": "7de8e7aef2174c2d08923da733b5fc44bf317a0248c7f0e62ec94d32ce77d1c8",
   "slot": "sentence",
-  "text": "On a night shift, initiative is the difference between an hour and a night"
+  "text": "On a night shift, initiative is the difference between an hour and a night."
  }
 }

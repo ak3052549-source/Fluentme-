@@ -601,7 +601,7 @@
         },
         {
             "file": "public/wordaudio/B2U19S-22-sentence.mp3",
-            "text": "The figure is accurate to the second decimal and wrong by a factor of ten.",
+            "text": "The figure is accurate to the second decimal place.",
             "voice": "af_heart"
         },
         {
@@ -651,7 +651,7 @@
         },
         {
             "file": "public/wordaudio/B2U19S-32-sentence.mp3",
-            "text": "The story originated in one tweet and picked up a source on the way.",
+            "text": "The story originated in one tweet, and a source was added later.",
             "voice": "af_heart"
         },
         {
