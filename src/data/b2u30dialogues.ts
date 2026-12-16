@@ -146,7 +146,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The second box belongs to a different question, and the printer made it smaller.",
-                "ar": "الصندوق الثاني سؤال مختلف والطابع صغّره."
+                "ar": "الصندوق الثاني يخصّ سؤالًا مختلفًا، والطابع صغّره."
             },
             {
                 "who": "A",

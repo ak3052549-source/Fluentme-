@@ -349,7 +349,7 @@ export const B2U27 = [
         "pos": "صفة",
         "sense": "paid for the work, and held to a higher standard",
         "ex_en": "Her professional manner is the same at the fortieth performance as at the first.",
-        "ex_ar": "المحترف هو نفسه في العرض الأربعين كما في الأول.",
+        "ex_ar": "أسلوبها المحترف هو نفسه في العرض الأربعين كما في الأول.",
         "section": "B2U27S5",
         "src": "open-profile-selection"
     },

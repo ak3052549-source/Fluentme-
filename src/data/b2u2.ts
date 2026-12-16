@@ -347,7 +347,7 @@ export const B2U2 = [
         "pos": "فعل",
         "sense": "promise to repair or replace something for a period",
         "ex_en": "The boiler is guaranteed for two years from March.",
-        "ex_ar": "يتعهّد المالك بإصلاح السخّان لعامين من مارس.",
+        "ex_ar": "السخّان مضمون لعامين من مارس، والمصنّع يتعهّد بإصلاحه.",
         "section": "B2U2S5",
         "src": "open-profile-selection"
     },

@@ -41,7 +41,7 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And the photograph? The media desk sent us forty people standing at the front.",
-                "ar": "والصورة؟ مكتب الإعلام أرسل لنا أربعين شخصًا واقفين في المقدّمة."
+                "ar": "والصورة؟ مكتب الإعلام أرسل لنا صورة أربعين شخصًا واقفين في المقدّمة."
             },
             {
                 "who": "B",

@@ -140,7 +140,7 @@ export const B2U26 = [
         "pos": "اسم",
         "sense": "walking a long way for pleasure",
         "ex_en": "Hiking in the hills takes a whole Saturday and two bottles of water.",
-        "ex_ar": "المشي لمسافات طويلة أن تمشي حتى يصبح المنظر مستحقًا للمشية.",
+        "ex_ar": "المشي في التلال يأخذ يوم سبت كاملًا وزجاجتي ماء.",
         "section": "B2U26S2",
         "src": "open-profile-selection"
     },

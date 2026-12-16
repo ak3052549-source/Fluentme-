@@ -8,7 +8,7 @@ export const B2U3 = [
         "pos": "فعل",
         "sense": "share a cost or a task between people",
         "ex_en": "We split the electricity bill three ways at the end of each month.",
-        "ex_ar": "نقسّم فاتورة الكهرباء بيننا ثلاثة في نهاية كل شهر.",
+        "ex_ar": "نقسّم فاتورة الكهرباء على ثلاثة في نهاية كل شهر.",
         "section": "B2U3S1",
         "src": "open-profile-selection"
     },
