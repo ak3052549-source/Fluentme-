@@ -12,7 +12,7 @@ export const B2U34_EXAM = [
             "impatient"
         ],
         "answer": 0,
-        "why": "Lost property is kept for ninety days and then it is not kept."
+        "why": "Identical means the same in every part, which is how two umbrellas come in on one wet day and only one is hers."
     },
     {
         "kind": "word",
@@ -25,7 +25,7 @@ export const B2U34_EXAM = [
             "neglect"
         ],
         "answer": 2,
-        "why": "The serial number is the part of a description that cannot be guessed."
+        "why": "The burden is the weight of it in forms and hours: four visits, not the loss itself."
     },
     {
         "kind": "word",
@@ -38,7 +38,7 @@ export const B2U34_EXAM = [
             "identification"
         ],
         "answer": 1,
-        "why": "The system is the list that is searched instead of the shelves."
+        "why": "A dilemma is a choice with no good side: say all of it, or say only the part that gets it back."
     },
     {
         "kind": "word",
@@ -51,7 +51,7 @@ export const B2U34_EXAM = [
             "inscribed"
         ],
         "answer": 3,
-        "why": "The pound holds the dog for seven days, and the days start at midnight."
+        "why": "To inscribe is to cut or write it into the thing, inside the lid, where no other owner could copy it."
     },
     {
         "kind": "word",
@@ -64,7 +64,7 @@ export const B2U34_EXAM = [
             "lingered"
         ],
         "answer": 0,
-        "why": "Theft changes the desk you go to and the form you fill in."
+        "why": "To confess is to say it at last, against yourself, and that is what cancels the fee."
     },
     {
         "kind": "word",
@@ -77,7 +77,7 @@ export const B2U34_EXAM = [
             "chased"
         ],
         "answer": 2,
-        "why": "The detail that proves ownership is usually small: a scratch inside the lid."
+        "why": "To vanish is to go without a trace, between one place and the next, with nobody seeing it go."
     },
     {
         "kind": "grammar",
@@ -103,7 +103,7 @@ export const B2U34_EXAM = [
             "It says the trip cost nothing."
         ],
         "answer": 0,
-        "why": "worth + noun gives the value of a thing, and worth + -ing gives the value of an action."
+        "why": "worth + noun gives a thing's value, and worth it judges an action or an experience."
     },
     {
         "kind": "pattern",

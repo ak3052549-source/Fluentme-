@@ -283,7 +283,7 @@ export const B2U34 = [
         "pos": "فعل",
         "sense": "to leave at speed because staying is worse",
         "ex_en": "Do not flee with the bag: the camera is above the door",
-        "ex_ar": "فرّ عبر موقف السيارات وترك المظلة.",
+        "ex_ar": "لا تفرّ بالحقيبة: الكاميرا فوق الباب.",
         "section": "B2U34S4",
         "src": "open-profile-selection"
     },
