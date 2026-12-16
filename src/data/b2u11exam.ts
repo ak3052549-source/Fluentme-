@@ -69,7 +69,7 @@ export const B2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The library let me ___ the loan for another two weeks.",
+        "prompt": "The museum ___ the exhibition by a month because of the queue.",
         "options": [
             "extend",
             "renew",
@@ -77,7 +77,7 @@ export const B2U11_EXAM = [
             "lower"
         ],
         "answer": 0,
-        "why": "Extend means make a period longer."
+        "why": "Extend means make a period of time longer, and the exhibition now runs a month past its end."
     },
     {
         "kind": "grammar",

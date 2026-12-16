@@ -48,7 +48,7 @@ export const B2U13_EXAM = [
             "landlord",
             "competitor",
             "investor",
-            "entrepreneur"
+            "customer"
         ],
         "answer": 2,
         "why": "An investor puts money into the business."

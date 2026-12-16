@@ -33,7 +33,7 @@ export const B2U20_EXAM = [
         "prompt": "The chart is ___: the line starts at ninety, not at zero.",
         "options": [
             "misleading",
-            "incorrect",
+            "temporary",
             "doubtful",
             "immediate"
         ],

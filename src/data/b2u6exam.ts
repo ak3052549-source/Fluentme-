@@ -70,13 +70,13 @@ export const B2U6_EXAM = [
         "en": true,
         "prompt": "She ___ twice as many orders as the rest of the team.",
         "options": [
-            "get through",
-            "catch up",
-            "speed up",
-            "take on"
+            "gets through",
+            "catches up",
+            "speeds up",
+            "takes on"
         ],
         "answer": 0,
-        "why": "Get through is finishing a large amount."
+        "why": "Get through is finishing a large amount, and she finishes twice as many orders as the rest of the team."
     },
     {
         "kind": "grammar",

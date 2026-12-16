@@ -45,7 +45,7 @@ export const B2U7_EXAM = [
         "en": true,
         "prompt": "Most of the ___ came to the meeting about the new road.",
         "options": [
-            "panel",
+            "shortage",
             "neighbourhood",
             "registration",
             "hygiene"
@@ -58,7 +58,7 @@ export const B2U7_EXAM = [
         "en": true,
         "prompt": "She is ___ and takes any shift we give her.",
         "options": [
-            "registered",
+            "sheltered",
             "flexible",
             "neighbouring",
             "isolated"

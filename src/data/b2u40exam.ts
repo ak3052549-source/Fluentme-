@@ -125,12 +125,12 @@ export const B2U40_EXAM = [
         "prompt": "You stop trying to save the second launch and keep the first. Which sentence says this?",
         "options": [
             "We gave up the second launch.",
-            "We gave up on the second launch.",
+            "We up gave the second launch.",
             "We gave up to the second launch.",
             "We gave the second launch up on."
         ],
         "answer": 0,
-        "why": "Give up takes the thing you abandon directly: give up the launch. Give up on is for a person, or a hope you stop believing in.",
+        "why": "Give up takes the thing you abandon directly: give up the launch. Up goes straight after the verb, and give up to is not English.",
         "target": "give up"
     },
     {

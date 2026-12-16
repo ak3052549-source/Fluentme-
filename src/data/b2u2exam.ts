@@ -7,7 +7,7 @@ export const B2U2_EXAM = [
         "en": true,
         "prompt": "The plan says the room is 3.2 metres wide, but the ___ width is 2.9 metres.",
         "options": [
-            "overall",
+            "expected",
             "actual",
             "vacant",
             "long-term"
