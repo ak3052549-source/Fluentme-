@@ -220,7 +220,7 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "C",
                 "en": "And mark on the map where it really happened.",
-                "ar": "وعلّم على الخريطة حيث حدث فعلًا."
+                "ar": "وعلّمي على الخريطة حيث حدث فعلًا."
             }
         ]
     },

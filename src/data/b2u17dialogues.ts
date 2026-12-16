@@ -145,7 +145,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then come back at two and it will be open.",
-                "ar": "إذن عُد في الثانية وسيكون مفتوحًا."
+                "ar": "إذن عودي في الثانية وسيكون مفتوحًا."
             },
             {
                 "who": "C",
@@ -339,7 +339,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Sign it, and I will carry it to the meeting myself.",
-                "ar": "وقّعها، وسأحملها إلى الاجتماع بنفسي."
+                "ar": "وقّعيها، وسأحملها إلى الاجتماع بنفسي."
             }
         ]
     }

@@ -66,7 +66,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Bring them in tomorrow morning, before the release, not after.",
-                "ar": "أحضرهم غدًا صباحًا، قبل الإصدار لا بعده."
+                "ar": "أحضريهم غدًا صباحًا، قبل الإصدار لا بعده."
             },
             {
                 "who": "A",
@@ -160,7 +160,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The queue is normal. Keep it at five for another ten minutes.",
-                "ar": "الصف طبيعي. أبقِه عند خمسة لعشر دقائق أخرى."
+                "ar": "الصف طبيعي. أبقيه عند خمسة لعشر دقائق أخرى."
             },
             {
                 "who": "A",
@@ -200,7 +200,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It is us. Hold at twenty and I will check from home, and tell the team to look out for the queue.",
-                "ar": "هو منّا. أبقِه عند عشرين وسأتحقق من البيت، وقل للفريق أن يراقب الصف."
+                "ar": "هو منّا. أبقيه عند عشرين وسأتحقق من البيت، وقولي للفريق أن يراقب الصف."
             },
             {
                 "who": "A",

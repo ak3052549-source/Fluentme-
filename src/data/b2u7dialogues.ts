@@ -196,7 +196,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Put me there after nine thirty. I cannot drive and stack at the same time.",
-                "ar": "ضعني هناك بعد التاسعة والنصف. لا أستطيع القيادة والترتيب في الوقت نفسه."
+                "ar": "ضعيني هناك بعد التاسعة والنصف. لا أستطيع القيادة والترتيب في الوقت نفسه."
             },
             {
                 "who": "A",
@@ -216,7 +216,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And send out the final version on Friday at six, so nobody gets a surprise when they arrive.",
-                "ar": "وأرسل النسخة النهائية الجمعة في السادسة، حتى لا يُفاجأ أحد عند وصوله."
+                "ar": "وأرسلي النسخة النهائية الجمعة في السادسة، حتى لا يُفاجأ أحد عند وصوله."
             },
             {
                 "who": "A",
@@ -330,7 +330,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Give them two packets and the blankets from the back, and put them on the list for the next delivery.",
-                "ar": "أعطهم كيسين والبطانيات من الخلف، وضعهم على قائمة التوصيل القادم."
+                "ar": "أعطيهم كيسين والبطانيات من الخلف، وضعيهم على قائمة التوصيل القادم."
             },
             {
                 "who": "A",

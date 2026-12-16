@@ -107,7 +107,7 @@ export const B2U38_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And instruct them once, at the station, not at every door.",
-                "ar": "وأعطهم التعليمات مرة واحدة في المحطة لا عند كل باب."
+                "ar": "وأعطيهم التعليمات مرة واحدة في المحطة لا عند كل باب."
             }
         ]
     },

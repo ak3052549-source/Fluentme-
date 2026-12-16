@@ -27,7 +27,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Show me the comparison you made.",
-                "ar": "أرني المقارنة التي أعددتها."
+                "ar": "أريني المقارنة التي أعددتها."
             },
             {
                 "who": "A",

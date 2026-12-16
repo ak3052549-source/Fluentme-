@@ -305,7 +305,7 @@ export const B2U25_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Not calm. I wait anxiously, and quietly.",
-                "ar": "لست هادئًا. أنتظر بقلق، وبهدوء."
+                "ar": "لست هادئة. أنتظر بقلق، وبهدوء."
             },
             {
                 "who": "B",

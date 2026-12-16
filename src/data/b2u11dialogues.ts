@@ -245,7 +245,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "C",
                 "en": "An appendix is not a term. Put it in the body or it will be forgotten.",
-                "ar": "الملحق ليس بندًا. ضعه في المتن وإلا سيُنسى."
+                "ar": "الملحق ليس بندًا. ضعيه في المتن وإلا سيُنسى."
             },
             {
                 "who": "A",
@@ -325,7 +325,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Did they? Then ask for a second quotation from them as well.",
-                "ar": "فعلًا؟ إذن اطلب عرض سعر ثانيًا منهم أيضًا."
+                "ar": "فعلًا؟ إذن اطلبي عرض سعر ثانيًا منهم أيضًا."
             },
             {
                 "who": "A",

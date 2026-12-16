@@ -17,7 +17,7 @@ export const B2U34_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Describe it, and describe the circumstances: which coach, which rack.",
-                "ar": "صفها، وصف الظرف: أي عربة وأي رف."
+                "ar": "صفيها، وصفي الظرف: أي عربة وأي رف."
             },
             {
                 "who": "A",

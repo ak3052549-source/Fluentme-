@@ -121,7 +121,7 @@ export const B2U21_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Nine years on this file as its correspondent, and I have the letter.",
-                "ar": "تسع سنوات على هذا الملف مراسلًا له، ومعي الخطاب."
+                "ar": "تسع سنوات على هذا الملف مراسلةً له، ومعي الخطاب."
             },
             {
                 "who": "B",

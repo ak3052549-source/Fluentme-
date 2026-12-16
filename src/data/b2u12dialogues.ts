@@ -206,7 +206,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Send it. And stop the card until I see the statement.",
-                "ar": "أرسله. وأوقف البطاقة حتى أرى الكشف."
+                "ar": "أرسليه. وأوقفي البطاقة حتى أرى الكشف."
             },
             {
                 "who": "C",
@@ -216,7 +216,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then stop it. I would rather owe one thing I can see than ten I cannot.",
-                "ar": "إذن أوقفها. أفضّل أن يكون عليّ دين واحد أراه على عشرة لا أراها."
+                "ar": "إذن أوقفيها. أفضّل أن يكون عليّ دين واحد أراه على عشرة لا أراها."
             },
             {
                 "who": "C",
@@ -340,7 +340,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then open the account. I will bring the receipts in a month.",
-                "ar": "إذن افتح الحساب. سأحضر الإيصالات بعد شهر."
+                "ar": "إذن افتحي الحساب. سأحضر الإيصالات بعد شهر."
             }
         ]
     }

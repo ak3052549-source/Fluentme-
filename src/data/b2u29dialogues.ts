@@ -47,7 +47,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You can walk on it. You cannot run on it, and you cannot stand on a ladder, and the ankle cannot take the landing.",
-                "ar": "تستطيع المشي عليها. ولا تستطيع الجري، ولا الوقوف على سلّم، والكاحل لا يتحمّل الهبوط."
+                "ar": "تستطيعين المشي عليها. ولا تستطيعين الجري، ولا الوقوف على سلّم، والكاحل لا يتحمّل الهبوط."
             },
             {
                 "who": "A",
@@ -67,7 +67,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Twice a week, and the other five days are yours. If you do nothing on the other five, the muscle will not strengthen.",
-                "ar": "مرتان في الأسبوع، والأيام الخمسة الأخرى لك. وإن لم تفعل شيئًا فيها، فلن تقوى العضلة."
+                "ar": "مرتان في الأسبوع، والأيام الخمسة الأخرى لك. وإن لم تفعلي شيئًا فيها، فلن تقوى العضلة."
             },
             {
                 "who": "A",
@@ -107,7 +107,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then believe the scan, because the scan does not care what you believe.",
-                "ar": "إذن صدّق الصورة، لأن الصورة لا يهمّها ما تصدّق."
+                "ar": "إذن صدّقي الصورة، لأن الصورة لا يهمّها ما تصدّقين."
             }
         ]
     },
@@ -176,7 +176,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It does. And it is the reason you will run in April.",
-                "ar": "صحيح. وهو السبب في أنك ستجري في أبريل."
+                "ar": "صحيح. وهو السبب في أنك ستجرين في أبريل."
             },
             {
                 "who": "A",

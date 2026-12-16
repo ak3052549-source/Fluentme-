@@ -108,7 +108,7 @@ export const B2U22_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Sign here and the notice is paid.",
-                "ar": "وقّع هنا ويُدفع الإشعار."
+                "ar": "وقّعي هنا ويُدفع الإشعار."
             }
         ]
     },

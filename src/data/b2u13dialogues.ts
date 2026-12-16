@@ -135,7 +135,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Then show me where the stock will stand.",
-                "ar": "إذن أرني أين ستقف البضاعة."
+                "ar": "إذن أريني أين ستقف البضاعة."
             },
             {
                 "who": "A",

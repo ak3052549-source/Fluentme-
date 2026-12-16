@@ -56,7 +56,7 @@ export const B2U35_DIALOGUES = [
             {
                 "who": "B",
                 "en": "One loaf is not bread for ten, so buy three.",
-                "ar": "رغيف واحد ليس خبزًا لعشرة، فاشترِ ثلاثة."
+                "ar": "رغيف واحد ليس خبزًا لعشرة، فاشتري ثلاثة."
             },
             {
                 "who": "A",

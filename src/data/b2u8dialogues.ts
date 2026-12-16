@@ -46,7 +46,7 @@ export const B2U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Move the stall to the back room, beside the refreshments.",
-                "ar": "انقل الكشك إلى الغرفة الخلفية، بجانب الضيافة."
+                "ar": "انقلي الكشك إلى الغرفة الخلفية، بجانب الضيافة."
             },
             {
                 "who": "A",

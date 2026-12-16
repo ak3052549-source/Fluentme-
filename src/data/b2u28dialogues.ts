@@ -330,7 +330,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Do you want the photograph back?",
-                "ar": "أتريد استعادة الصورة؟"
+                "ar": "أتريدين استعادة الصورة؟"
             },
             {
                 "who": "A",
@@ -340,7 +340,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then ask them to bring back the panel and not the photograph.",
-                "ar": "إذن اطلب منهم إعادة اللوحة لا الصورة."
+                "ar": "إذن اطلبي منهم إعادة اللوحة لا الصورة."
             }
         ]
     }

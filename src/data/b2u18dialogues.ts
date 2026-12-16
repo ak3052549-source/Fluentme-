@@ -56,7 +56,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then do not open the back of this one, because the guarantee goes the moment you do.",
-                "ar": "إذن لا تفتح ظهر هذه، لأن الضمان يذهب في اللحظة التي تفعل فيها ذلك."
+                "ar": "إذن لا تفتحي ظهر هذه، لأن الضمان يذهب في اللحظة التي تفعل فيها ذلك."
             },
             {
                 "who": "A",
@@ -190,7 +190,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "C",
                 "en": "A second fault under the same guarantee, and the same visit covers it, so do not turn off the machine at the wall before I see it.",
-                "ar": "عطل ثانٍ تحت الضمان نفسه، والزيارة نفسها تغطيه، فلا تُطفئ الجهاز من المفتاح قبل أن أراه."
+                "ar": "عطل ثانٍ تحت الضمان نفسه، والزيارة نفسها تغطيه، فلا تُطفئي الجهاز من المفتاح قبل أن أراه."
             },
             {
                 "who": "A",
@@ -264,7 +264,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "By the third call I was frustrated, and I said so on the phone.",
-                "ar": "في المكالمة الثالثة كنت محبطًا، وقلت ذلك على الهاتف."
+                "ar": "في المكالمة الثالثة كنت محبطة، وقلت ذلك على الهاتف."
             },
             {
                 "who": "B",
@@ -304,7 +304,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I was furious when I wrote the first one, and it reads that way.",
-                "ar": "كنت غاضبًا جدًا حين كتبت الأولى، وهي تُقرأ كذلك."
+                "ar": "كنت غاضبة جدًا حين كتبت الأولى، وهي تُقرأ كذلك."
             },
             {
                 "who": "B",
@@ -329,7 +329,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then shut it down at the wall and tell me what the screen says.",
-                "ar": "إذن أغلقه من المفتاح وقل لي ماذا تقول الشاشة."
+                "ar": "إذن أغلقيه من المفتاح وقولي لي ماذا تقول الشاشة."
             },
             {
                 "who": "A",

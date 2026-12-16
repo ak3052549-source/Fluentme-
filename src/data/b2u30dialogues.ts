@@ -62,7 +62,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I wrote a letter, and I want to be a speaker at the next forum.",
-                "ar": "كتبت خطابًا، وأريد أن أكون متحدثًا في المنتدى القادم."
+                "ar": "كتبت خطابًا، وأريد أن أكون متحدثة في المنتدى القادم."
             },
             {
                 "who": "B",
@@ -136,7 +136,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "One paper, one question, two boxes. Fold it once and put it in the slot.",
-                "ar": "ورقة واحدة، سؤال واحد، صندان. اطوِها مرة وضعها في الفتحة."
+                "ar": "ورقة واحدة، سؤال واحد، صندان. اطويها مرة وضعيها في الفتحة."
             },
             {
                 "who": "A",
@@ -156,7 +156,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then you write neither across it, and it counts as a spoiled paper, and a spoiled paper is counted.",
-                "ar": "إذن تكتب لا هذا ولا ذاك عليها، وتُحسب ورقة ملغاة، والورقة الملغاة تُحسب."
+                "ar": "إذن تكتبين لا هذا ولا ذاك عليها، وتُحسب ورقة ملغاة، والورقة الملغاة تُحسب."
             },
             {
                 "who": "A",
@@ -216,12 +216,12 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then you are the voter the candidates are afraid of.",
-                "ar": "إذن أنتِ الناخب الذي يخافه المرشحون."
+                "ar": "إذن أنتِ الناخبة التي يخافها المرشحون."
             },
             {
                 "who": "A",
                 "en": "I am the voter who is going to be late for work.",
-                "ar": "أنا الناخب الذي سيتأخر عن العمل."
+                "ar": "أنا الناخبة التي ستتأخر عن العمل."
             }
         ]
     },
@@ -295,7 +295,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "A",
                 "en": "So you oppose the motion.",
-                "ar": "إذن تعترضين على الاقتراح."
+                "ar": "إذن تعترض على الاقتراح."
             },
             {
                 "who": "B",

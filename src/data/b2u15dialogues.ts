@@ -120,7 +120,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Show me the unit that failed on Tuesday.",
-                "ar": "أرني الوحدة التي فشلت الثلاثاء."
+                "ar": "أريني الوحدة التي فشلت الثلاثاء."
             },
             {
                 "who": "A",
@@ -140,12 +140,12 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Show me the seal with the box full.",
-                "ar": "أرني الحشوة والصندوق ممتلئ."
+                "ar": "أريني الحشوة والصندوق ممتلئ."
             },
             {
                 "who": "A",
                 "en": "The box is full now. Watch the lid.",
-                "ar": "الصندوق ممتلئ الآن. راقب الغطاء."
+                "ar": "الصندوق ممتلئ الآن. راقبي الغطاء."
             },
             {
                 "who": "C",
@@ -170,7 +170,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Then write it in the manual before the next unit goes out.",
-                "ar": "إذن اكتبه في الدليل قبل أن تخرج الوحدة القادمة."
+                "ar": "إذن اكتبيه في الدليل قبل أن تخرج الوحدة القادمة."
             },
             {
                 "who": "A",
@@ -329,7 +329,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The cable problem is on our bench, not in the design. Leave it, and twist the cable ends before the test so they do not catch.",
-                "ar": "مشكلة الكابل عندنا في الورشة لا في التصميم. اتركه، ولوِ أطراف الكابل قبل الاختبار حتى لا تعلق."
+                "ar": "مشكلة الكابل عندنا في الورشة لا في التصميم. اتركيه، ولوِي أطراف الكابل قبل الاختبار حتى لا تعلق."
             },
             {
                 "who": "A",
@@ -339,7 +339,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Write it tonight, and I will take the whole file to the buyer on Monday.",
-                "ar": "اكتبها الليلة، وآخذ الملف كله إلى المشتري الاثنين."
+                "ar": "اكتبيها الليلة، وآخذ الملف كله إلى المشتري الاثنين."
             },
             {
                 "who": "A",

@@ -107,7 +107,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then we can keep up. Send me the outline and I will start on the invoices.",
-                "ar": "إذن نستطيع مواكبة الوتيرة. أرسل لي الملخّص وأبدأ بالفواتير."
+                "ar": "إذن نستطيع مواكبة الوتيرة. أرسلي لي الملخّص وأبدأ بالفواتير."
             }
         ]
     },
@@ -156,7 +156,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Because a margin is not a promise. If I say Friday and deliver Wednesday, you move the next date too.",
-                "ar": "لأن الفسحة ليست وعدًا. إن قلت الجمعة وسلّمت الأربعاء، فستؤجّل الموعد التالي أيضًا."
+                "ar": "لأن الفسحة ليست وعدًا. إن قلت الجمعة وسلّمت الأربعاء، فستؤجّلين الموعد التالي أيضًا."
             },
             {
                 "who": "A",
@@ -216,7 +216,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Thank you. Send the figures before six and nothing changes.",
-                "ar": "شكرًا. أرسل الأرقام قبل السادسة ولن يتغيّر شيء."
+                "ar": "شكرًا. أرسلي الأرقام قبل السادسة ولن يتغيّر شيء."
             },
             {
                 "who": "A",

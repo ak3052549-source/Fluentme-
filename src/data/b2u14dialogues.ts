@@ -210,7 +210,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Move the canned goods down one shelf, and the jars go at eye level.",
-                "ar": "أنزل المعلبات رفًا واحدًا، والبرطمانات تذهب على مستوى النظر."
+                "ar": "أنزلي المعلبات رفًا واحدًا، والبرطمانات تذهب على مستوى النظر."
             },
             {
                 "who": "C",

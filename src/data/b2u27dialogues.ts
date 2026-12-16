@@ -326,7 +326,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Do you think one of us stands out tonight?",
-                "ar": "أتظنين أن أحدنا يبرز الليلة؟"
+                "ar": "أتظن أن أحدنا يبرز الليلة؟"
             },
             {
                 "who": "B",

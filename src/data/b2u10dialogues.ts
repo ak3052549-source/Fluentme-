@@ -181,7 +181,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The anxiety is normal and short. Name it and it shrinks.",
-                "ar": "القلق طبيعي وقصير. سمّه فيصغر."
+                "ar": "القلق طبيعي وقصير. سمّيه فيصغر."
             },
             {
                 "who": "A",
