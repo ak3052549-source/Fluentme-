@@ -735,248 +735,248 @@
   "text": "the word is scene"
  },
  "B2U27S-1-sentence.mp3": {
-  "bytes": 68171,
-  "key": "d64917da8ddfabde0226dd2a9496a225",
-  "sha256": "59300999fc2723f5557576cf929744feb074bb1f1c398b9052c9d987be79f2ca",
+  "bytes": 69007,
+  "key": "b024d441a0fd56817db909139cf5bac8",
+  "sha256": "e70537cee2568724fd80f0943b3a3e094234fbf1db1ad88b5be6fa6dbe0a446f",
   "slot": "sentence",
-  "text": "Repetition is the work: the tenth time is the first time it is the same"
+  "text": "Repetition is the work: the tenth time is the first time it is the same."
  },
  "B2U27S-10-sentence.mp3": {
-  "bytes": 44347,
-  "key": "67d8e84e060c4daf40069fe3582f0c04",
-  "sha256": "5044bf1db27a8f4134295e9e679b7d0dcf3e3fc475fa741f54ad568a9c6ba65b",
+  "bytes": 44765,
+  "key": "9c585c69f55c9d9346cdea5e57e65d22",
+  "sha256": "8ec5059f5cfef05a93d1fb4e0461652eba11ac88b817a6734f31e1222da3d153",
   "slot": "sentence",
-  "text": "The costume fits the character and not the actor"
+  "text": "The costume fits the character and not the actor."
  },
  "B2U27S-11-sentence.mp3": {
-  "bytes": 56468,
-  "key": "3ee83f1425d4ed4f2953e42c323e02eb",
-  "sha256": "d4c0731250fd51398deba3357dee76818e4ca61e3fa1b2f1c013335ec61dcdd5",
+  "bytes": 57722,
+  "key": "1f1cf80f59db9aa3b271477769ea5136",
+  "sha256": "595767e09ddc4346f681c5f67aad21fc5147179273cd995adbf68116ccbae5f0",
   "slot": "sentence",
-  "text": "The scenery takes longer to change than the scene takes to play"
+  "text": "The scenery takes longer to change than the scene takes to play."
  },
  "B2U27S-12-sentence.mp3": {
-  "bytes": 42257,
-  "key": "22210908219673646acd366e885c9151",
-  "sha256": "66f51d9631411eff81cdb22bdefe3eae0d5e8059e89e6b2a0c6112d43c511fec",
+  "bytes": 44765,
+  "key": "1d31b8fae131bda8e2de7e3cffaebdb2",
+  "sha256": "109a08d48d3cb3fdeed1036631d519c14194b244fabe2b223d5a6caef6ef4dc3",
   "slot": "sentence",
-  "text": "With the mask on, the voice has to do the acting"
+  "text": "With the mask on, the voice has to do the acting."
  },
  "B2U27S-13-sentence.mp3": {
   "bytes": 62319,
-  "key": "773713aa08a4ae96b55d0a5596f8c504",
-  "sha256": "2da0306e1afdd5e3d448bb8bc592a04f08912bb62a42641d6803c4b8a1efbdfa",
+  "key": "2b0a2bc65e24254d40da8e67c0663291",
+  "sha256": "dfcde80408ac3cc4979811cff2969cb3b1d9898e9c90cd25ca94934a9aee8153",
   "slot": "sentence",
-  "text": "The playwright came to the last rehearsal and said nothing until the end"
+  "text": "The playwright came to the last rehearsal and said nothing until the end."
  },
  "B2U27S-14-sentence.mp3": {
-  "bytes": 72351,
-  "key": "c3f02f3f3c45a8f1c0b3cf91658a458a",
-  "sha256": "808d3b22d283a342c944aafe732b1cfd5bc02fd4d138975b3b74390906b4a76f",
+  "bytes": 71933,
+  "key": "bbe7cb6eaa4e81ffb806d3a1d187503d",
+  "sha256": "c88ec40e9f0d807becc14b010ae93531c5d6837d941fb5ceece7aed3863484bc",
   "slot": "sentence",
-  "text": "Make-up is not vanity here; without it the face disappears at ten metres"
+  "text": "Make-up is not vanity here; without it the face disappears at ten metres."
  },
  "B2U27S-15-sentence.mp3": {
-  "bytes": 54796,
-  "key": "661bb45ded271248a1e389b34f38b66b",
-  "sha256": "6ef1a330dd286ed527e7d0e3434ebb299f8fa60f57d7f4d0f3592dffbc9107d2",
+  "bytes": 55214,
+  "key": "d8820972656acb41aeadceb3735f5378",
+  "sha256": "b767e2ffdb55ecb2a135d451d2a395b217842550eead40e76c95b2eceecad0e1",
   "slot": "sentence",
-  "text": "Her nod is the cue, and her hand is the warning before it"
+  "text": "Her nod is the cue, and her hand is the warning before it."
  },
  "B2U27S-16-sentence.mp3": {
-  "bytes": 60648,
-  "key": "cbea90f7e7476e1cc2a290bdfe7e836e",
-  "sha256": "bb41c802b0af01958a52fe359e177aacf012f5683c9a8f8e5309794418bd2116",
+  "bytes": 59812,
+  "key": "2efc904bee1e3123b151a311d1cd34ed",
+  "sha256": "29370d0e3ec90bc87b2c61843bf5006d1b9b036ab0f43fa022a82d018f22d8bc",
   "slot": "sentence",
-  "text": "A whisper on stage has to reach the back row, which is the trick of it"
+  "text": "A whisper on stage has to reach the back row, which is the trick of it."
  },
  "B2U27S-17-sentence.mp3": {
-  "bytes": 57722,
-  "key": "8d8ca0878159f649fab8ff8d29b48c2e",
-  "sha256": "95c3003bc8ba95197f3007419462d3195878b0d2bce69708d1d0f8e7c03f662c",
+  "bytes": 56468,
+  "key": "08367e1adb877d6800874152e2f91a36",
+  "sha256": "5a38f2034e237f50838b1ac97443c002280dd2fc39ecb547a1cbe55154a8d111",
   "slot": "sentence",
-  "text": "Leave a beat after the question, or the answer sounds prepared"
+  "text": "Leave a beat after the question, or the answer sounds prepared."
  },
  "B2U27S-18-sentence.mp3": {
-  "bytes": 61902,
-  "key": "6fe5f291d1301d4535f028cb5dec3e1d",
-  "sha256": "6d8ef990b99e895e98f6f16cbe980596959ab5e593b01ef8c93c3a66e911e848",
+  "bytes": 62319,
+  "key": "8fb0c653b65122163b6c0386a75f802c",
+  "sha256": "2618e8fceb5f98f4e7c23c099ca4bd781b7a564d01ce2b58b5d2f47890979af0",
   "slot": "sentence",
-  "text": "Two whistles mean the scenery is moving and the stage is not yours"
+  "text": "Two whistles mean the scenery is moving and the stage is not yours."
  },
  "B2U27S-19-sentence.mp3": {
-  "bytes": 44347,
-  "key": "b1876e53344e05b335238d4b5334da7a",
-  "sha256": "fad4a6a9c4cd45d9080fc005e036775b1244b7abae19723e7eb5181194745ff4",
+  "bytes": 49363,
+  "key": "38b91cd66ebf99264225c444fa2bfd6c",
+  "sha256": "25f9f672fadb75ba6677e988dd4bb88abc8d30dfffbdffbfe2bdb077ca8ae90d",
   "slot": "sentence",
-  "text": "Volume is not shouting; it is support from the breath"
+  "text": "Volume is not shouting; it is support from the breath."
  },
  "B2U27S-2-sentence.mp3": {
   "bytes": 56050,
-  "key": "536a15f16408ebd86b4dcab4dbaef483",
-  "sha256": "d6421af4b99f15ba82cfc5a5aac2853e4c6318441631e83d56a5bc6924f5da78",
+  "key": "669be60300ce1b840d05235d856ede48",
+  "sha256": "d601c48208c36662a6772823db9432fefed839361fada7fda13d7d79b08eb2be",
   "slot": "sentence",
-  "text": "When she stopped, the stage manager prompted her from the side"
+  "text": "When she stopped, the stage manager prompted her from the side."
  },
  "B2U27S-20-sentence.mp3": {
-  "bytes": 61484,
-  "key": "01718381f02871ca4d6c940022c8d64b",
-  "sha256": "b12cc03965b5a5dac7823fd1bca25130f03a0b6cc50aefcbf29b12fcff131448",
+  "bytes": 61902,
+  "key": "54f08e78d12824d6ada07b2bb2ab89d6",
+  "sha256": "a6b76e6e22ff7093efeb97f3edb68cca318553c42e0e89f0b82f96a3a0fdb80e",
   "slot": "sentence",
-  "text": "The expression is for the room, not for the actor standing beside you"
+  "text": "The expression is for the room, not for the actor standing beside you."
  },
  "B2U27S-21-sentence.mp3": {
-  "bytes": 44765,
-  "key": "87324050ae236e280f540f2d5b5bb5c7",
-  "sha256": "66742177d0d11e1c3ac339cfdb0e941ddf9ee42359c63c87ab63750757eccd10",
+  "bytes": 43929,
+  "key": "bd897e542b14ee112255b32a73e564ca",
+  "sha256": "dc98e16903d0c40aa4c3b0b781fee33bbda191c58b0f1474550954a6f35d85f4",
   "slot": "sentence",
-  "text": "Take the breath before the door opens, not after"
+  "text": "Take the breath before the door opens, not after."
  },
  "B2U27S-22-sentence.mp3": {
   "bytes": 42675,
-  "key": "b81b3f0460d0f3c981bdb47dec0a3c1c",
-  "sha256": "ecb9f44ba7d8ce95668a62df1e4aabe3607ca408b1909533b8ad494312d78030",
+  "key": "eac60396d09c5baaf8c9e6bde90b546c",
+  "sha256": "56d391bd6292a0ef591da3297135eb813456b8fbc291d0e3adf9a28225c6f30d",
   "slot": "sentence",
-  "text": "The nerves go at the first laugh, and not before"
+  "text": "The nerves go at the first laugh, and not before."
  },
  "B2U27S-23-sentence.mp3": {
   "bytes": 45601,
-  "key": "72df3e2699c499813c78a7e99de610f5",
-  "sha256": "02329f9dd9421e0787454c83bf6ab2e0abdd794e40b58a0cf94eb3248c5f01b4",
+  "key": "2a788c662681f3cc890eb380893d9167",
+  "sha256": "7952320b87c47f7ebbbde77f8e0c1fc16ee3bf36b41b0f33d723a9a4a6676a97",
   "slot": "sentence",
-  "text": "He was terrified in the wings and calm on the mark"
+  "text": "He was terrified in the wings and calm on the mark."
  },
  "B2U27S-24-sentence.mp3": {
-  "bytes": 53124,
-  "key": "59fb0a745da04c31a462788a3c80fead",
-  "sha256": "20a2b653403de63538e0bedbd7606b07fd9b9f4482eaea87c3e0905963b9933c",
+  "bytes": 53960,
+  "key": "77c99b008e4c0debd0627c08a14b16ea",
+  "sha256": "4adb858aec2bf9414ba70f218899afc3b71ab9f7e720ae4938d906bf968b9ff4",
   "slot": "sentence",
-  "text": "The fright lasts three seconds and the scene lasts nine minutes"
+  "text": "The fright lasts three seconds and the scene lasts nine minutes."
  },
  "B2U27S-25-sentence.mp3": {
-  "bytes": 51871,
-  "key": "e22ff132ca06d1b45307e90a96a45b75",
-  "sha256": "cf91714d2d4a2ca8e1a2d5520f36d0eb15d3417920add1e4438160e3d251afe3",
+  "bytes": 52288,
+  "key": "2f5006c7cbd597d7da419bd95c6411cc",
+  "sha256": "dc145803218dd9c9f92fcf7c5bd13df31e2a9d01b70586ec8399b9d0cea14a1b",
   "slot": "sentence",
-  "text": "Her hands tremble until the first sentence, then they stop"
+  "text": "Her hands tremble until the first sentence, then they stop."
  },
  "B2U27S-26-sentence.mp3": {
   "bytes": 50617,
-  "key": "4d0db9c3b94b10af37f2d77b1fc32408",
-  "sha256": "729457ecb8a86d557a9a61f90a6b62b83b54215b50d70ff740b348c2744a71ce",
+  "key": "18647164ec425cc5329daef0b8042df3",
+  "sha256": "88e8b60f4a1d5e8f05aa0def216e8f86e4dcb85b19ca019853435649bc2b6b7a",
   "slot": "sentence",
-  "text": "He stammers in the rehearsal and never in the performance"
+  "text": "He stammers in the rehearsal and never in the performance."
  },
  "B2U27S-27-sentence.mp3": {
-  "bytes": 65245,
-  "key": "f1ef2edcec454729e421932e38107ac6",
-  "sha256": "f6d7bcb31c05c86a647f4bc35185b542df0119b47cc615673c6fb2e796df787b",
+  "bytes": 66081,
+  "key": "2c65dc7ae6ec498daaba113eadd7e8e5",
+  "sha256": "b80257f601bdb452596947c5919853f6e622ed544f46fe5015672cef96f0a270",
   "slot": "sentence",
-  "text": "The tension in the second act is built by the pause, not by the shouting"
+  "text": "The tension in the second act is built by the pause, not by the shouting."
  },
  "B2U27S-28-sentence.mp3": {
-  "bytes": 51453,
-  "key": "0a4ff7fdc7e0c965a59eb74e056121ee",
-  "sha256": "7c7662feb22837643838c7bbf24a0b3cba6f6ff8fb9ed0cf9164032f90b5db2f",
+  "bytes": 51871,
+  "key": "d5d07d6ae249457d065acb007b01caf9",
+  "sha256": "bb3cd803aed7b4dd289878f33cfde918e0b569ecce544dff95121a44b0849f1c",
   "slot": "sentence",
-  "text": "Her solo is eight bars and the whole evening hangs on it"
+  "text": "Her solo is eight bars and the whole evening hangs on it."
  },
  "B2U27S-29-sentence.mp3": {
-  "bytes": 54378,
-  "key": "a1918fb56663e8b2d9a17dec0bc25f4e",
-  "sha256": "a56cb1e4df0b41995561649a1292374b5599b416dc2332964219644abcab1e14",
+  "bytes": 55214,
+  "key": "39c7116a944983c2e009f21d8aa6b945",
+  "sha256": "00f419c19b8bb71b3714cee0e85ec17660fe3b132e839911a8907b6e593fd523",
   "slot": "sentence",
-  "text": "They clapped for the scenery change, which is never a good sign"
+  "text": "They clapped for the scenery change, which is never a good sign."
  },
  "B2U27S-3-sentence.mp3": {
-  "bytes": 38078,
-  "key": "1b889fc28edbdf059fd4c95c75a851f6",
-  "sha256": "cceae20309be1059c5c71e9fc02cadd65b479500288eac94e5613f2eaf5c98ff",
+  "bytes": 38496,
+  "key": "1fe09222a536ed70d327da599df43449",
+  "sha256": "4f0a3eb900c074c6921863e99f90eeb7dff094268b6bbbcf4d470777ea2e5b4c",
   "slot": "sentence",
-  "text": "Your movement is too small for a room this size"
+  "text": "Your movement is too small for a room this size."
  },
  "B2U27S-30-sentence.mp3": {
-  "bytes": 50617,
-  "key": "3ba2af7162d2b58ff915391c6a6ba200",
-  "sha256": "3cb29f0dfee10f773800661d7cb736716976a2d61568a7a0f609d89709087fe2",
+  "bytes": 52288,
+  "key": "ec7ea249d34664cd7f75c67035ba3433",
+  "sha256": "8da15f94f78bbb60505b61d021c6da2061f8e67754a0789de8ce8ef2a9171dda",
   "slot": "sentence",
-  "text": "The cast bows twice, and the second time is for the crew"
+  "text": "The cast bows twice, and the second time is for the crew."
  },
  "B2U27S-31-sentence.mp3": {
-  "bytes": 43929,
-  "key": "43b925ffc22dbec0d3c385d80d654577",
-  "sha256": "eef8e65e793d658e357a0562c6907c4b816c11aeb322475a684e433c8e6cfd4c",
+  "bytes": 45183,
+  "key": "790330942676cbc428b0f4dae36157d5",
+  "sha256": "d1004429cd6d38f8b909c96bb3749bf1ce19d4b4c2662a4b5904f00bcd1ec6b1",
   "slot": "sentence",
-  "text": "The back row cheered, and the front row looked at them"
+  "text": "The back row cheered, and the front row looked at them."
  },
  "B2U27S-32-sentence.mp3": {
-  "bytes": 61484,
-  "key": "9ff888c5b51cd205d7729d0bf9acce19",
-  "sha256": "1e45f0d5ddc6d178212f28fb6c082785d5d9aae7d3349aa586f47255cc8e3e20",
+  "bytes": 71933,
+  "key": "574c7b17f136f72f5b5c90d7f3aff97e",
+  "sha256": "f9dc0b7f896d55ea03a1190a7601430866a9b693f0a507e30b07cb5a59a52719",
   "slot": "sentence",
-  "text": "A professional is the same at the fortieth performance as at the first"
+  "text": "Her professional manner is the same at the fortieth performance as at the first."
  },
  "B2U27S-33-sentence.mp3": {
-  "bytes": 46437,
-  "key": "e41135de0356d0328fdb6a2f416f9269",
-  "sha256": "b1190e86c70c573a46c59c263a9802b4260c8a0bb55c4a0bee540cadcb48ec43",
+  "bytes": 47273,
+  "key": "f377b91ce8fbe3a23e8dd0bb26ca9abb",
+  "sha256": "695c7beefb460d1f58641155ee8b41480b0c7b1b48d44d35674c48e93d11e51f",
   "slot": "sentence",
-  "text": "Call out the last line; the back row has paid for it"
+  "text": "Call out the last line; the back row has paid for it."
  },
  "B2U27S-34-sentence.mp3": {
-  "bytes": 61902,
-  "key": "7fbceef9ea32eac0dbf6e693b5919df1",
-  "sha256": "2f6978f6850d49c1162e806d1f305c429a9476ecc7fa7f34ef667bfbeb9567fe",
+  "bytes": 62319,
+  "key": "a35e3f5865f6224812f3d0d9143528ef",
+  "sha256": "f0115a8ac98c530a7dc41cbbc84832e2bf3224a3c0f802dfe516e810f03585c9",
   "slot": "sentence",
-  "text": "One actor stands out in a cast of twelve, and it is not the loudest"
+  "text": "One actor stands out in a cast of twelve, and it is not the loudest."
  },
  "B2U27S-35-sentence.mp3": {
-  "bytes": 44765,
-  "key": "abecefab58f4d94f4ccff61d16ca3a7d",
-  "sha256": "bdd773848e13a88d31cb6ee3343cf7e26f49f66afcee22665e39b41911de039c",
+  "bytes": 43093,
+  "key": "7ec90253caa4b3ca1d17f7485d49d9dd",
+  "sha256": "6492b4252f010ba41ad62ab050afeef15089743c42fda0a44394e8642f68957c",
   "slot": "sentence",
-  "text": "We walk through the scene at half speed before we play it"
+  "text": "We walk through the scene at half speed before we play it."
  },
  "B2U27S-4-sentence.mp3": {
   "bytes": 49781,
-  "key": "7786aa5698c8631427af1629c6e304d0",
-  "sha256": "72ebaa10ff1b97b825796802891df416c76b8d87fa29d57973a2145d4e841309",
+  "key": "f777249886c3f92223329ec326660523",
+  "sha256": "ae35b11bf1f0e537e619f83923fe2d3990f2728e3462265910b6ae0188a50708",
   "slot": "sentence",
-  "text": "We ran the same drill until the cross needed no thought"
+  "text": "We ran the same drill until the cross needed no thought."
  },
  "B2U27S-5-sentence.mp3": {
-  "bytes": 49781,
-  "key": "5396300865ccdc0ac5cb6546feff111a",
-  "sha256": "7f9b0804495cc1af5a237b7c265a1549052ff34f90495d9b10036cdeba0efae7",
+  "bytes": 48945,
+  "key": "a272f789772b363940719f3c5e1e52f1",
+  "sha256": "9351ab54b6ec09c08c05c32c08449be2d1cb3aade98c1275a525258df6634fb6",
   "slot": "sentence",
-  "text": "They adapted the novel in three weeks and lost the ending"
+  "text": "They adapted the novel in three weeks and lost the ending."
  },
  "B2U27S-6-sentence.mp3": {
-  "bytes": 51035,
-  "key": "e9f99a3d3619ff5d1a84b4ec59dfbc42",
-  "sha256": "fe5c54ff962b4df3aa1f0fe05cdbfc5f7379ad891c4ca1ebeb97db6458e26991",
+  "bytes": 52706,
+  "key": "493d81939bea8db358beb91b1b3f822b",
+  "sha256": "83d0689ed200a15bbe2b207e9906435f4d74ae60fb681ab95f0a1e19d425f17d",
   "slot": "sentence",
-  "text": "He could recall the first act and nothing after the interval"
+  "text": "He could recall the first act and nothing after the interval."
  },
  "B2U27S-7-sentence.mp3": {
-  "bytes": 47691,
-  "key": "105d863b96b4dcf0253addf5471dd50f",
-  "sha256": "c54ac0f33ebdc37be8578672c809fb1210b8850fd7ec396b850f36015288322d",
+  "bytes": 49363,
+  "key": "b54236bf09d44181134938595e80fb5e",
+  "sha256": "df137c997c2599bb17fd48dadc227917e74491707958a63addb22472879101bd",
   "slot": "sentence",
-  "text": "The audition lasts four minutes and decides four months"
+  "text": "The audition lasts four minutes and decides four months."
  },
  "B2U27S-8-sentence.mp3": {
-  "bytes": 62319,
-  "key": "142dd32043af12fe25db2a2b177defa6",
-  "sha256": "2d67325e99c9c523c842f1d47e150eb6726dd33835ea029581d3376bbe160d06",
+  "bytes": 62737,
+  "key": "4c578bd90ab5e3e4eaff178ad2a0a5c1",
+  "sha256": "82c63d4043b9bf3366c8adaa07ddb1d845e3b0824e754d60c85da0ce1762dc31",
   "slot": "sentence",
-  "text": "The script has two versions, and the director is holding the older one"
+  "text": "The script has two versions, and the director is holding the older one."
  },
  "B2U27S-9-sentence.mp3": {
   "bytes": 47691,
-  "key": "06c62143ff1ec336cb5e2055b47f64ec",
-  "sha256": "b0dbd4e37a8d2da5de576f4b14baa2f1e28824719c5f90dbfe3bdf98a196eaec",
+  "key": "4daf7f7165b66757603f17816bd91068",
+  "sha256": "dc86cae8fd4bde6faf160af7cf17b93b037b28339d5542dcc26f8e0b84b51df4",
   "slot": "sentence",
-  "text": "The second scene is played in the dark, which is a choice"
+  "text": "The second scene is played in the dark, which is a choice."
  }
 }

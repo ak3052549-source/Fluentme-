@@ -270,7 +270,7 @@ export const B2U24 = [
         "unit": "B2U24",
         "en": "blindness",
         "pos": "اسم",
-        "sense": "the condition",
+        "sense": "the state of being unable to see",
         "ex_en": "Blindness is not the barrier here; the corridor is.",
         "ex_ar": "العمى ليس الحاجز هنا؛ الممرّ هو الحاجز.",
         "section": "B2U24S4",

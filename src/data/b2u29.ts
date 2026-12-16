@@ -237,7 +237,7 @@ export const B2U29 = [
         "unit": "B2U29",
         "en": "tenderness",
         "pos": "اسم",
-        "sense": "the pain when the place is pressed, and how far it has healed",
+        "sense": "pain when the place is pressed",
         "ex_en": "The tenderness is in one place, and one place is better news than everywhere.",
         "ex_ar": "الألم عند اللمس في موضع واحد، والموضع الواحد خبر أفضل من كل مكان.",
         "section": "B2U29S4",

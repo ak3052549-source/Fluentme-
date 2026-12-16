@@ -314,7 +314,7 @@ export const B2U30 = [
         "unit": "B2U30",
         "en": "lobby",
         "pos": "اسم",
-        "sense": "a group that tries to persuade politicians in private, with The market lobby met the mayor before the debate",
+        "sense": "a group that tries to persuade politicians in private",
         "ex_en": "The lobby for the market met the mayor before the debate, and the debate changed.",
         "ex_ar": "التقت جماعة ضغط السوق بالعمدة قبل المناظرة، فتغيّرت المناظرة.",
         "section": "B2U30S5",

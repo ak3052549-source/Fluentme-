@@ -348,7 +348,7 @@ export const B2U27 = [
         "en": "professional",
         "pos": "صفة",
         "sense": "paid for the work, and held to a higher standard",
-        "ex_en": "A professional is the same at the fortieth performance as at the first.",
+        "ex_en": "Her professional manner is the same at the fortieth performance as at the first.",
         "ex_ar": "المحترف هو نفسه في العرض الأربعين كما في الأول.",
         "section": "B2U27S5",
         "src": "open-profile-selection"

@@ -248,7 +248,7 @@ export const B2U21 = [
         "unit": "B2U21",
         "en": "hesitation",
         "pos": "اسم",
-        "sense": "the pause itself",
+        "sense": "a short pause before someone answers",
         "ex_en": "The hesitation came before the name, not before the date.",
         "ex_ar": "جاء التردّد قبل الاسم، لا قبل التاريخ.",
         "section": "B2U21S4",

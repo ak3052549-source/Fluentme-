@@ -314,7 +314,7 @@ export const B2U23 = [
         "unit": "B2U23",
         "en": "praise",
         "pos": "اسم",
-        "sense": "what the manager says when it goes well",
+        "sense": "words that say someone has done well",
         "ex_en": "The praise was one sentence in a corridor and it lasted a week.",
         "ex_ar": "كان الثناء جملة واحدة في ممرّ واستمرّ أسبوعًا.",
         "section": "B2U23S5",
