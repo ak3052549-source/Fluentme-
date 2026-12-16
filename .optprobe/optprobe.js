@@ -11485,8 +11485,8 @@ var B2U1_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "No delay on our side. Is there a second charge on your bank statement?",
-				"ar": "لا يوجد تأخير من جانبنا. هل تظهر دفعة ثانية في كشف حسابك؟"
+				"en": "No delay on our side. Is there a potential second charge on your bank statement?",
+				"ar": "لا تأخير من جانبنا. هل هناك خصم ثانٍ محتمل في كشف حسابك؟"
 			},
 			{
 				"who": "A",
@@ -11545,8 +11545,8 @@ var B2U1_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Exactly. Your delivery is still due tomorrow.",
-				"ar": "بالضبط. لا يزال موعد توصيل طلبك غدًا."
+				"en": "Exactly. Your delivery is still due tomorrow, so no compensation is owed.",
+				"ar": "بالضبط. تسليمك ما زال غدًا، فلا تعويض مستحق."
 			}
 		]
 	},
@@ -86610,7 +86610,7 @@ function metBefore(unitId) {
 // src/listenAudio.ts
 var DLG_AUDIO = {
 	D96: "/assets/D96-CbBteFHM.mp3",
-	D97: "/assets/D97-BZ0QS0BE.mp3",
+	D97: "/assets/D97-DLCC-Q9S.mp3",
 	D98: "/assets/D98-BBlpAGST.mp3",
 	D99: "/assets/D99-Bq7UMsHk.mp3",
 	D100: "/assets/D100-Bq9_Y9K4.mp3",
