@@ -21,8 +21,8 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "You are to keep the codes in the safe, not in the log. That is the rule.",
-                "ar": "عليك أن تحفظي الأرقام السرّية في الخزنة، لا في الدفتر. هذه هي القاعدة."
+                "en": "You are to keep the codes in the safe, not in the log. That is the rule, and that is administration, not paperwork.",
+                "ar": "عليك أن تحفظ الرموز في الخزنة لا في السجل. هذه هي القاعدة، وهذا هو العمل الإداري لا الورق."
             },
             {
                 "who": "B",
@@ -51,8 +51,8 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Call in the deputy and let him decide. You have the authority to stop a delivery.",
-                "ar": "اتصل بالنائب ودعيه يقرّر. لديك الصلاحية لإيقاف تسليم."
+                "en": "Call in the deputy and let him decide. You can delegate the call to him and still stop a delivery.",
+                "ar": "اتصل بالنائب ودعه يقرّر. تستطيع أن تفوّض المكالمة إليه وأن توقف توصيلًا في الوقت نفسه."
             },
             {
                 "who": "B",
@@ -61,8 +61,8 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It is now. The responsibility moves with the keys.",
-                "ar": "صار من حقك الآن. المسؤولية تنتقل مع المفاتيح."
+                "en": "It is now, and your superior is the depot manager, not me, from Monday.",
+                "ar": "هي لك الآن، ورئيسك المباشر هو مدير المخزن لا أنا، من الاثنين."
             },
             {
                 "who": "B",
@@ -81,8 +81,8 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two weeks, and one of them is temporary while Ahmed is away.",
-                "ar": "أسبوعان، وأحدهما مؤقت أثناء غياب أحمد."
+                "en": "Two weeks, and one of them is temporary while Ahmed is away, and his absence is the reason.",
+                "ar": "أسبوعان، وأحدهما مؤقت أثناء غياب أحمد، وغيابه هو السبب."
             },
             {
                 "who": "B",
@@ -130,8 +130,8 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Agreed. First item on the agenda: the calls come to me from Monday.",
-                "ar": "اتفقنا. البند الأول في جدول الأعمال: المكالمات تصل إليّ من الاثنين."
+                "en": "Agreed. First item on the agenda: the function of the post changes from Monday.",
+                "ar": "موافق. البند الأول: وظيفة المنصب تتغير من الاثنين."
             },
             {
                 "who": "A",
@@ -155,8 +155,8 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Someone will ask whether the rota changes.",
-                "ar": "سيسأل أحدهم هل يتغيّر الجدول."
+                "en": "Someone will ask the administrative question: does the rota change?",
+                "ar": "سيطرح أحدهم السؤال الإداري: هل يتغير الجدول؟"
             },
             {
                 "who": "B",
@@ -195,8 +195,8 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I will. And the teamwork point: the department has done this before, in 2019.",
-                "ar": "سأفعل. ونقطة العمل الجماعي: القسم فعل ذلك من قبل، في 2019."
+                "en": "I will. And the teamwork point: every teammate has done this before, in another department.",
+                "ar": "سأفعل. ونقطة العمل الجماعي: كل زميل في الفريق فعل هذا من قبل، في قسم آخر."
             },
             {
                 "who": "B",
@@ -244,8 +244,8 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Two successive managers left this post in three years. I do not want a third.",
-                "ar": "مديران متعاقبان تركا هذا المنصب في ثلاث سنوات. لا أريد ثالثًا."
+                "en": "Two successive managers left this post in three years, and I do not want a third, so I am asking about leadership, not about you.",
+                "ar": "مديران متتاليان تركا هذا المنصب في ثلاث سنوات، ولا أريد ثالثًا، فأنا أسأل عن القيادة لا عنك."
             },
             {
                 "who": "A",
