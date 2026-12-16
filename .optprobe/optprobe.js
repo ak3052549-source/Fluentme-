@@ -43033,6 +43033,950 @@ var B2U33_AR = {
 	"B2U33-32": "يستضيف",
 	"B2U33-33": "يقلّ شخصًا"
 };
+// src/data/b2u34.ts
+var B2U34 = [
+	{
+		"id": "B2U34-1",
+		"unit": "B2U34",
+		"en": "lost",
+		"pos": "صفة",
+		"sense": "gone from where it was left, and not gone from the world",
+		"ex_en": "Lost is a word the desk uses for a thing that is still somewhere",
+		"ex_ar": "\"مفقود\" كلمة يستخدمها المكتب لشيء ما زال في مكان ما.",
+		"section": "B2U34S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-2",
+		"unit": "B2U34",
+		"en": "property",
+		"pos": "اسم",
+		"sense": "the word the desk uses instead of your things",
+		"ex_en": "Lost property is kept for ninety days and then it is not kept",
+		"ex_ar": "تُحفظ الممتلكات المفقودة تسعين يومًا ثم لا تُحفظ.",
+		"section": "B2U34S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-3",
+		"unit": "B2U34",
+		"en": "description",
+		"pos": "اسم",
+		"sense": "what it looked like, written by someone who was not there",
+		"ex_en": "The description said black bag, which describes one bag in four",
+		"ex_ar": "قال الوصف \"حقيبة سوداء\"، وهذا يصف حقيبة من كل أربع.",
+		"section": "B2U34S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-4",
+		"unit": "B2U34",
+		"en": "serial",
+		"pos": "صفة",
+		"sense": "the number that makes one of them different from the other thousand",
+		"ex_en": "The serial number is the only part of a description that cannot be guessed",
+		"ex_ar": "الرقم التسلسلي هو الجزء الوحيد من الوصف الذي لا يمكن تخمينه.",
+		"section": "B2U34S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-5",
+		"unit": "B2U34",
+		"en": "clerk",
+		"pos": "اسم",
+		"sense": "the person behind the desk with the form",
+		"ex_en": "The clerk has heard every description and believes none of them",
+		"ex_ar": "سمع الموظف كل وصف ولا يصدّق أيًّا منها.",
+		"section": "B2U34S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-6",
+		"unit": "B2U34",
+		"en": "system",
+		"pos": "اسم",
+		"sense": "the list that is searched instead of the shelves",
+		"ex_en": "The system says nothing and the shelf says otherwise",
+		"ex_ar": "يقول النظام \"لا شيء\" والرف يقول غير ذلك.",
+		"section": "B2U34S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-7",
+		"unit": "B2U34",
+		"en": "stamp",
+		"pos": "اسم",
+		"sense": "the mark that turns a form into a claim",
+		"ex_en": "Without the stamp the form is a page and with it the page is a claim",
+		"ex_ar": "بلا الختم الاستمارة صفحة، ومعه تصبح مطالبة.",
+		"section": "B2U34S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-8",
+		"unit": "B2U34",
+		"en": "locate",
+		"pos": "فعل",
+		"sense": "to find where it is, without going there yet",
+		"ex_en": "We located it in the second warehouse and the second warehouse is closed",
+		"ex_ar": "حدّدنا موقعه في المخزن الثاني، والمخزن الثاني مغلق.",
+		"section": "B2U34S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-9",
+		"unit": "B2U34",
+		"en": "retrieve",
+		"pos": "فعل",
+		"sense": "to go and get it back",
+		"ex_en": "To retrieve it you need the receipt and two hours",
+		"ex_ar": "لتستعيده تحتاج الإيصال وساعتين.",
+		"section": "B2U34S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-10",
+		"unit": "B2U34",
+		"en": "found",
+		"pos": "فعل",
+		"sense": "the past of find, and the word written on the envelope",
+		"ex_en": "Found is written on the envelope and nobody signs the other side",
+		"ex_ar": "\"عُثر عليه\" مكتوب على الظرف، ولا أحد يوقّع على الوجه الآخر.",
+		"section": "B2U34S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-11",
+		"unit": "B2U34",
+		"en": "belong",
+		"pos": "فعل",
+		"sense": "to be somebody's, and to be provable",
+		"ex_en": "It may belong to you and you still have to prove it",
+		"ex_ar": "قد يعود إليك، ومع ذلك عليك أن تثبت ذلك.",
+		"section": "B2U34S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-12",
+		"unit": "B2U34",
+		"en": "drop",
+		"pos": "فعل",
+		"sense": "to lose it without noticing, in one second",
+		"ex_en": "I dropped it between the gate and the taxi, which is nine metres of city",
+		"ex_ar": "أسقطته بين البوابة وسيارة الأجرة، وهذه تسعة أمتار من المدينة.",
+		"section": "B2U34S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-13",
+		"unit": "B2U34",
+		"en": "accidentally",
+		"pos": "ظرف",
+		"sense": "in the way that is nobody's fault and everybody's problem",
+		"ex_en": "He accidentally left it on the seat, and the seat was cleaned at six",
+		"ex_ar": "تركه على المقعد عن غير قصد، والمقعد نُظّف السادسة.",
+		"section": "B2U34S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-14",
+		"unit": "B2U34",
+		"en": "possession",
+		"pos": "اسم",
+		"sense": "what the law calls the thing in your bag",
+		"ex_en": "Possession is a word that arrives when the police arrive",
+		"ex_ar": "الحيازة كلمة تصل حين تصل الشرطة.",
+		"section": "B2U34S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-15",
+		"unit": "B2U34",
+		"en": "pet",
+		"pos": "اسم",
+		"sense": "the animal that is family and property at once",
+		"ex_en": "A pet is the only property that is collected in person and recognised by voice",
+		"ex_ar": "الحيوان الأليف هو الممتلك الوحيد الذي يُستلم شخصيًا ويُعرف بالصوت.",
+		"section": "B2U34S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-16",
+		"unit": "B2U34",
+		"en": "owner",
+		"pos": "اسم",
+		"sense": "the person the animal is registered to",
+		"ex_en": "The owner on the chip is not always the person who is looking",
+		"ex_ar": "الصاحب المسجّل في الشريحة ليس دائمًا الشخص الذي يبحث.",
+		"section": "B2U34S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-17",
+		"unit": "B2U34",
+		"en": "collar",
+		"pos": "اسم",
+		"sense": "the band with the name on it",
+		"ex_en": "The collar had a name on it and the name had moved",
+		"ex_ar": "كان على الطوق اسم، والاسم كان قد انتقل.",
+		"section": "B2U34S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-18",
+		"unit": "B2U34",
+		"en": "leash",
+		"pos": "اسم",
+		"sense": "what the dog was not on when it went",
+		"ex_en": "The leash was in her hand and the dog was not on it",
+		"ex_ar": "كان الرباط في يدها والكلب لم يكن عليه.",
+		"section": "B2U34S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-19",
+		"unit": "B2U34",
+		"en": "vet",
+		"pos": "اسم",
+		"sense": "the person who reads the chip",
+		"ex_en": "The vet reads the chip in ten seconds and the desk takes an hour",
+		"ex_ar": "يقرأ الطبيب البيطري الشريحة في عشر ثوانٍ ويأخذ المكتب ساعة.",
+		"section": "B2U34S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-20",
+		"unit": "B2U34",
+		"en": "pound",
+		"pos": "اسم",
+		"sense": "the place the dog is held until somebody comes",
+		"ex_en": "The pound holds it for seven days and the seven days start at midnight",
+		"ex_ar": "تحتفظ الحظيرة به سبعة أيام، والسبعة تبدأ من منتصف الليل.",
+		"section": "B2U34S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-21",
+		"unit": "B2U34",
+		"en": "guard",
+		"pos": "اسم",
+		"sense": "the person who decides whether you may look at the shelf",
+		"ex_en": "The guard decides whether you look at the shelf, and the guard is not the clerk",
+		"ex_ar": "الحارس يقرّر إن كنت تنظر إلى الرف، والحارس ليس الموظف.",
+		"section": "B2U34S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-22",
+		"unit": "B2U34",
+		"en": "theft",
+		"pos": "اسم",
+		"sense": "the report that changes a lost thing into a crime",
+		"ex_en": "Theft changes the desk you go to and the form you fill in",
+		"ex_ar": "السرقة تغيّر المكتب الذي تذهب إليه والاستمارة التي تملؤها.",
+		"section": "B2U34S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-23",
+		"unit": "B2U34",
+		"en": "thief",
+		"pos": "اسم",
+		"sense": "the person the report is about, usually unknown",
+		"ex_en": "The thief took the phone and left the bag, which is almost polite",
+		"ex_ar": "أخذ السارق الهاتف وترك الحقيبة، وهذا لطف تقريبًا.",
+		"section": "B2U34S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-24",
+		"unit": "B2U34",
+		"en": "steal",
+		"pos": "فعل",
+		"sense": "to take it on purpose, which is the difference",
+		"ex_en": "To lose it is an accident; for someone to steal it is not",
+		"ex_ar": "أن تفقده حادث؛ وأن يسرقه أحد ليس كذلك.",
+		"section": "B2U34S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-25",
+		"unit": "B2U34",
+		"en": "police",
+		"pos": "اسم",
+		"sense": "the number you call when the word changes",
+		"ex_en": "The police write the report and the report is what the insurance needs",
+		"ex_ar": "تكتب الشرطة المحضر، والمحضر هو ما تحتاجه شركة التأمين.",
+		"section": "B2U34S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-26",
+		"unit": "B2U34",
+		"en": "hopeless",
+		"pos": "صفة",
+		"sense": "what the desk says when the system has nothing",
+		"ex_en": "The clerk said hopeless, and then found it in the wrong box",
+		"ex_ar": "قال الموظف \"ميئوس منه\"، ثم وجده في الصندوق الخطأ.",
+		"section": "B2U34S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-27",
+		"unit": "B2U34",
+		"en": "gratitude",
+		"pos": "اسم",
+		"sense": "what people write on the card after the thing comes back",
+		"ex_en": "The gratitude arrives as a card and a box of dates",
+		"ex_ar": "يصل الامتنان كبطاقة وعلبة تمر.",
+		"section": "B2U34S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-28",
+		"unit": "B2U34",
+		"en": "purse",
+		"pos": "اسم",
+		"sense": "the small thing with the cards in it",
+		"ex_en": "The purse had the cards and no cash, which is the modern version",
+		"ex_ar": "كانت في المحفظة البطاقات وبلا نقود، وهذه هي النسخة الحديثة.",
+		"section": "B2U34S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-29",
+		"unit": "B2U34",
+		"en": "scarf",
+		"pos": "اسم",
+		"sense": "the thing left on the seat that nobody claims",
+		"ex_en": "The scarf sat in the box for ninety days and was claimed on the last one",
+		"ex_ar": "بقي الوشاح في الصندوق تسعين يومًا وطُولب به في اليوم الأخير.",
+		"section": "B2U34S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-30",
+		"unit": "B2U34",
+		"en": "glove",
+		"pos": "اسم",
+		"sense": "the single one in the box that will never be claimed",
+		"ex_en": "Every box has one glove, and the glove is always the left",
+		"ex_ar": "في كل صندوق قفاز واحد، والقفاز دائمًا الأيسر.",
+		"section": "B2U34S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-31",
+		"unit": "B2U34",
+		"en": "item",
+		"pos": "اسم",
+		"sense": "one thing on the shelf, counted and numbered",
+		"ex_en": "Every item on the shelf has a number and no name",
+		"ex_ar": "لكل غرض على الرف رقم وبلا اسم.",
+		"section": "B2U34S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-32",
+		"unit": "B2U34",
+		"en": "get back",
+		"pos": "فعل مركب",
+		"sense": "to have it again after losing it",
+		"ex_en": "I got it back in April and I have not lost it since",
+		"ex_ar": "استرددته في أبريل ولم أفقده منذ ذلك الحين.",
+		"section": "B2U34S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-33",
+		"unit": "B2U34",
+		"en": "get away",
+		"pos": "فعل مركب",
+		"sense": "to escape, said of a person or an animal",
+		"ex_en": "The dog got away at the gate and came back for dinner",
+		"ex_ar": "هرب الكلب عند البوابة وعاد لتناول العشاء.",
+		"section": "B2U34S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U34_PATTERNS = [{
+	"id": "B2U34-P1",
+	"unit": "B2U34",
+	"frame": "give back",
+	"title_ar": "يعيد",
+	"en": "Give back the form at the desk before you leave.",
+	"ar": "أعد الاستمارة إلى المكتب قبل أن تخرج.",
+	"when_ar": "نستخدم give back + الشيء الذي يُعاد، والمفعول الضميري يوضع بين الفعل والحرف: give it back. وgive back to تعني ردّ الجميل لشخص، لا إعادة شيء إلى مكان.",
+	"examples": [
+		{
+			"en": "Give back the form at the desk before you leave.",
+			"ok": true
+		},
+		{
+			"en": "They gave it back after ninety days and a phone call.",
+			"ok": true
+		},
+		{
+			"en": "He gave back the umbrella he had borrowed in March.",
+			"ok": true
+		},
+		{
+			"en": "Give back it at the desk before you leave.",
+			"ok": false,
+			"why_ar": "الضمير المفعول يوضع بين الفعل والحرف: give it back"
+		},
+		{
+			"en": "Give back to the form at the desk.",
+			"ok": false,
+			"why_ar": "give back تأخذ الشيء مباشرة: give back the form"
+		}
+	]
+}];
+var B2U34_UNIT = {
+	"id": "B2U34",
+	"level": "B2",
+	"title_ar": "البحث عن ممتلكات ضائعة",
+	"title_en": "Recover lost property",
+	"goal_ar": "تبحث عن ممتلكات ضائعة: تصف المفقود وصفًا يكفي لإيجاده، وتثبت أنه لك، وتعرف متى تستحق الرحلة.",
+	"vocab_ids": [
+		"B2U34-1",
+		"B2U34-2",
+		"B2U34-3",
+		"B2U34-4",
+		"B2U34-5",
+		"B2U34-6",
+		"B2U34-7",
+		"B2U34-8",
+		"B2U34-9",
+		"B2U34-10",
+		"B2U34-11",
+		"B2U34-12",
+		"B2U34-13",
+		"B2U34-14",
+		"B2U34-15",
+		"B2U34-16",
+		"B2U34-17",
+		"B2U34-18",
+		"B2U34-19",
+		"B2U34-20",
+		"B2U34-21",
+		"B2U34-22",
+		"B2U34-23",
+		"B2U34-24",
+		"B2U34-25",
+		"B2U34-26",
+		"B2U34-27",
+		"B2U34-28",
+		"B2U34-29",
+		"B2U34-30",
+		"B2U34-31",
+		"B2U34-32",
+		"B2U34-33"
+	],
+	"sections": [
+		{
+			"id": "B2U34S1",
+			"title_ar": "الاستقبال",
+			"vocab_ids": [
+				"B2U34-1",
+				"B2U34-2",
+				"B2U34-3",
+				"B2U34-4",
+				"B2U34-5",
+				"B2U34-6",
+				"B2U34-7"
+			]
+		},
+		{
+			"id": "B2U34S2",
+			"title_ar": "البحث",
+			"vocab_ids": [
+				"B2U34-8",
+				"B2U34-9",
+				"B2U34-10",
+				"B2U34-11",
+				"B2U34-12",
+				"B2U34-13",
+				"B2U34-14"
+			]
+		},
+		{
+			"id": "B2U34S3",
+			"title_ar": "الحظيرة",
+			"vocab_ids": [
+				"B2U34-15",
+				"B2U34-16",
+				"B2U34-17",
+				"B2U34-18",
+				"B2U34-19",
+				"B2U34-20",
+				"B2U34-21"
+			]
+		},
+		{
+			"id": "B2U34S4",
+			"title_ar": "السرقة",
+			"vocab_ids": [
+				"B2U34-22",
+				"B2U34-23",
+				"B2U34-24",
+				"B2U34-25",
+				"B2U34-26",
+				"B2U34-27"
+			]
+		},
+		{
+			"id": "B2U34S5",
+			"title_ar": "العودة",
+			"vocab_ids": [
+				"B2U34-28",
+				"B2U34-29",
+				"B2U34-30",
+				"B2U34-31",
+				"B2U34-32",
+				"B2U34-33"
+			]
+		}
+	]
+};
+// src/data/b2u34grammar.ts
+var B2U34_GRAMMAR = [{
+	"id": "B2G34",
+	"unit": "B2U34",
+	"level": "B2",
+	"order": 131,
+	"guide_before_practice": true,
+	"title_ar": "worth + -ing",
+	"title_en": "worth + -ing",
+	"rule_ar": "نستخدم worth + -ing للحديث عن قيمة الفعل. ونستخدم worth + اسم للحديث عن قيمة الشيء. وworthwhile صفة تعني أن الأمر يستحق الوقت. ولا نستخدم to + المصدر بعد worth.",
+	"forms": [
+		{
+			"label": "قيمة الفعل",
+			"example": "It is worth asking the guard before the queue."
+		},
+		{
+			"label": "قيمة الشيء",
+			"example": "The purse is worth nothing and the cards are worth a week."
+		},
+		{
+			"label": "الفرق عن worthwhile",
+			"example": "The trip was worthwhile, and the wait was not."
+		}
+	],
+	"examples": [
+		"It is worth asking the guard before the queue.",
+		"The purse is worth nothing and the cards are worth a week.",
+		"The trip was worthwhile, and the wait was not."
+	],
+	"example": "It is worth asking the guard before the queue. / The purse is worth nothing and the cards are worth a week. / The trip was worthwhile, and the wait was not.",
+	"common_mistake_ar": "الخطأ|\nIt is worth to go to the second desk.\nالصواب|\nIt is worth going to the second desk.\n",
+	"words_used": ["B2U34-21", "B2U34-28"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence is correct?",
+		"options": [
+			"The scarf is not worth a two-hour trip.",
+			"The scarf is not worth to take a two-hour trip.",
+			"The scarf is not worth taking a two-hour trip.",
+			"The scarf is not worth for a two-hour trip."
+		],
+		"answer": 2,
+		"why": "worth + -ing when the value is the value of an action."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence talks about the value of a thing rather than an action?",
+		"options": [
+			"The purse is worth forty pounds.",
+			"The purse is worth going back for.",
+			"The purse is worth asking about.",
+			"The purse is worth waiting for."
+		],
+		"answer": 0,
+		"why": "worth + noun gives the value of the thing itself."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u34dialogues.ts
+var B2U34_DIALOGUES = [
+	{
+		"id": "D195",
+		"title_ar": "الاستقبال",
+		"title_en": "The reception",
+		"scene_ar": "الاثنين، مكتب مفقودات في محطة، وطابور من أربعة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I left a bag on the 7.40 and I need it back tonight.",
+				"ar": "تركت حقيبة في قطار السابعة وأربعين وأحتاجها الليلة."
+			},
+			{
+				"who": "B",
+				"en": "Describe it, and do not say black.",
+				"ar": "صفها، ولا تقل سوداء."
+			},
+			{
+				"who": "A",
+				"en": "Black, but with a red strap on the side.",
+				"ar": "سوداء، لكن مع شريط أحمر على الجانب."
+			},
+			{
+				"who": "B",
+				"en": "Better. What was in it?",
+				"ar": "أفضل. ماذا كان فيها؟"
+			},
+			{
+				"who": "A",
+				"en": "A laptop, a charger, and a notebook with no name in it.",
+				"ar": "حاسوب وشاحن ودفتر بلا اسم فيه."
+			},
+			{
+				"who": "B",
+				"en": "The notebook is the problem. Anything with no name is nobody's.",
+				"ar": "الدفتر هو المشكلة. أي شيء بلا اسم ليس لأحد."
+			},
+			{
+				"who": "A",
+				"en": "The laptop has a serial number.",
+				"ar": "الحاسوب له رقم تسلسلي."
+			},
+			{
+				"who": "B",
+				"en": "Then we have something the system can use.",
+				"ar": "إذن عندنا شيء يستطيع النظام استخدامه."
+			},
+			{
+				"who": "A",
+				"en": "What does the system say?",
+				"ar": "وماذا يقول النظام؟"
+			},
+			{
+				"who": "B",
+				"en": "The system says nothing, and the shelf says otherwise.",
+				"ar": "النظام يقول لا شيء، والرف يقول غير ذلك."
+			},
+			{
+				"who": "A",
+				"en": "Meaning?",
+				"ar": "أي؟"
+			},
+			{
+				"who": "B",
+				"en": "Meaning there is a bag with a red strap and the bag is not in the system.",
+				"ar": "أي أن هناك حقيبة بشريط أحمر والحقيبة ليست في النظام."
+			},
+			{
+				"who": "A",
+				"en": "Can I see it?",
+				"ar": "أيمكنني رؤيتها؟"
+			},
+			{
+				"who": "B",
+				"en": "The guard decides that, and the guard is on his round.",
+				"ar": "الحارس يقرّر ذلك، والحارس في جولته."
+			},
+			{
+				"who": "A",
+				"en": "How long?",
+				"ar": "كم؟"
+			},
+			{
+				"who": "B",
+				"en": "Twenty minutes, and in twenty minutes the queue will be nine.",
+				"ar": "عشرون دقيقة، وبعد عشرين دقيقة سيصبح الطابور تسعة."
+			},
+			{
+				"who": "A",
+				"en": "I will wait.",
+				"ar": "سأنتظر."
+			},
+			{
+				"who": "B",
+				"en": "Fill this while you wait, and put the serial on it twice.",
+				"ar": "املأ هذه أثناء الانتظار، واكتب الرقم التسلسلي مرتين."
+			},
+			{
+				"who": "A",
+				"en": "Twice?",
+				"ar": "مرتين؟"
+			},
+			{
+				"who": "B",
+				"en": "Once for the form and once for the person who will not believe the form.",
+				"ar": "مرة للاستمارة ومرة للشخص الذي لن يصدّق الاستمارة."
+			}
+		]
+	},
+	{
+		"id": "D196",
+		"title_ar": "الحظيرة",
+		"title_en": "The kennel",
+		"scene_ar": "الثلاثاء، مكتب حظيرة، وكلب غير مقتنع بأي من هذا.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I am looking for a dog, and I have been looking since Sunday.",
+				"ar": "أبحث عن كلب، وأبحث منذ الأحد."
+			},
+			{
+				"who": "B",
+				"en": "Describe him, and then read me the chip number if you have it.",
+				"ar": "صفيه، ثم اقرئي لي رقم الشريحة إن كان معك."
+			},
+			{
+				"who": "A",
+				"en": "He is small, brown, and he answers to Basta.",
+				"ar": "صغير، بني، ويستجيب لاسم \"بسطة\"."
+			},
+			{
+				"who": "B",
+				"en": "They all answer to whatever the last person called them.",
+				"ar": "كلهم يستجيبون لما سمّاهم به آخر شخص."
+			},
+			{
+				"who": "A",
+				"en": "Then the chip.",
+				"ar": "إذن الشريحة."
+			},
+			{
+				"who": "B",
+				"en": "The chip is better than the name and the name is better than nothing.",
+				"ar": "الشريحة أفضل من الاسم، والاسم أفضل من لا شيء."
+			},
+			{
+				"who": "A",
+				"en": "I have the number in my phone.",
+				"ar": "الرقم في هاتفي."
+			},
+			{
+				"who": "B",
+				"en": "Then we call the vet and the vet reads it in ten seconds.",
+				"ar": "إذن نتصل بالطبيب البيطري ويقرأها في عشر ثوانٍ."
+			},
+			{
+				"who": "A",
+				"en": "And if it does not match?",
+				"ar": "وإن لم تتطابق؟"
+			},
+			{
+				"who": "B",
+				"en": "Then we look at the collar, and the collar had a name on it.",
+				"ar": "إذن ننظر إلى الطوق، وكان على الطوق اسم."
+			},
+			{
+				"who": "A",
+				"en": "The collar had my old address.",
+				"ar": "كان على الطوق عنواني القديم."
+			},
+			{
+				"who": "B",
+				"en": "That is why the chip exists.",
+				"ar": "لهذا وُجدت الشريحة."
+			},
+			{
+				"who": "A",
+				"en": "How long do you keep them?",
+				"ar": "كم تحتفظون بهم؟"
+			},
+			{
+				"who": "B",
+				"en": "Seven days, and the seven days start at midnight on the day they arrive.",
+				"ar": "سبعة أيام، والسبعة تبدأ من منتصف الليل يوم الوصول."
+			},
+			{
+				"who": "A",
+				"en": "So he has four left.",
+				"ar": "إذن بقي له أربعة."
+			},
+			{
+				"who": "B",
+				"en": "He has four left and he has eaten better than I have.",
+				"ar": "بقي له أربعة، وقد أكل أفضل مما أكلت."
+			},
+			{
+				"who": "A",
+				"en": "And the leash?",
+				"ar": "والرباط؟"
+			},
+			{
+				"who": "B",
+				"en": "The leash is in the box with the collars, and you can have it when you take him.",
+				"ar": "الرباط في الصندوق مع الأطواق، وتأخذينه حين تأخذينه هو."
+			},
+			{
+				"who": "A",
+				"en": "Was he on it when he got away?",
+				"ar": "هل كان عليه حين هرب؟"
+			},
+			{
+				"who": "B",
+				"en": "He was not. That is the whole story of most of the dogs here.",
+				"ar": "لم يكن. وهذا هو قصة معظم الكلاب هنا."
+			},
+			{
+				"who": "A",
+				"en": "I will bring the chip number and a photograph.",
+				"ar": "سأحضر رقم الشريحة وصورة."
+			}
+		]
+	},
+	{
+		"id": "D197",
+		"title_ar": "العودة",
+		"title_en": "The return",
+		"scene_ar": "الجمعة، المكتب نفسه، وامرأة عادت من أجل وشاح.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I am here for a scarf, and I know how that sounds.",
+				"ar": "جئت من أجل وشاح، وأعرف كيف يبدو هذا."
+			},
+			{
+				"who": "B",
+				"en": "It sounds like the box on the left. Everything in that box sounds like that.",
+				"ar": "يبدو كالصندوق على اليسار. كل ما في ذلك الصندوق يبدو كذلك."
+			},
+			{
+				"who": "A",
+				"en": "Grey, wool, with a hole near the end.",
+				"ar": "رمادي، صوف، وفيه ثقب قرب الطرف."
+			},
+			{
+				"who": "B",
+				"en": "The hole is the detail that helps. Nobody describes the hole.",
+				"ar": "الثقب هو التفصيل المفيد. لا أحد يصف الثقب."
+			},
+			{
+				"who": "A",
+				"en": "It was my mother's, which is the reason for the trip.",
+				"ar": "كان لأمي، وهذا سبب الرحلة."
+			},
+			{
+				"who": "B",
+				"en": "Then it is worth the trip. A scarf is not worth a trip.",
+				"ar": "إذن الرحلة تستحق. الوشاح لا يستحق رحلة."
+			},
+			{
+				"who": "A",
+				"en": "The scarf is worth nothing and the trip is worth it.",
+				"ar": "الوشاح لا يساوي شيئًا والرحلة تستحق."
+			},
+			{
+				"who": "B",
+				"en": "That is the sentence I will remember from this week.",
+				"ar": "هذه هي الجملة التي سأتذكرها من هذا الأسبوع."
+			},
+			{
+				"who": "A",
+				"en": "Was anything handed in with it?",
+				"ar": "هل سُلّم شيء معه؟"
+			},
+			{
+				"who": "B",
+				"en": "A glove, one glove, and the glove is always the left.",
+				"ar": "قفاز، قفاز واحد، والقفاز دائمًا الأيسر."
+			},
+			{
+				"who": "A",
+				"en": "That is mine as well.",
+				"ar": "ذلك لي أيضًا."
+			},
+			{
+				"who": "B",
+				"en": "Then you have two things and one form.",
+				"ar": "إذن لديك شيئان واستمارة واحدة."
+			},
+			{
+				"who": "A",
+				"en": "And the purse that was handed in last month?",
+				"ar": "والمحفظة التي سُلّمت الشهر الماضي؟"
+			},
+			{
+				"who": "B",
+				"en": "The purse was claimed on Tuesday, and the person who claimed it had the cards.",
+				"ar": "طُولب بالمحفظة الثلاثاء، والشخص الذي طالب بها كان معه البطاقات."
+			},
+			{
+				"who": "A",
+				"en": "So there is a system after all.",
+				"ar": "إذن هناك نظام بعد كل شيء."
+			},
+			{
+				"who": "B",
+				"en": "There is a system, and the system works when the description is good.",
+				"ar": "هناك نظام، والنظام يعمل حين يكون الوصف جيدًا."
+			},
+			{
+				"who": "A",
+				"en": "Then let me describe the glove as well.",
+				"ar": "إذن دعيني أصف القفاز أيضًا."
+			},
+			{
+				"who": "B",
+				"en": "Please do, because there are forty in that box and thirty-nine of them are left.",
+				"ar": "تفضّلي، لأن في ذلك الصندوق أربعين، وتسعة وثلاثون منها يسرى."
+			},
+			{
+				"who": "A",
+				"en": "Grey wool, one hole in the thumb.",
+				"ar": "صوف رمادي، وثقب واحد في الإبهام."
+			},
+			{
+				"who": "B",
+				"en": "That is the second one this month with a hole in the thumb.",
+				"ar": "هذا الثاني هذا الشهر بثقب في الإبهام."
+			},
+			{
+				"who": "A",
+				"en": "Was the other one claimed?",
+				"ar": "وهل طُولب بالآخر؟"
+			},
+			{
+				"who": "B",
+				"en": "The other one was claimed in April, by a man who cried.",
+				"ar": "طُولب بالآخر في أبريل، برجل بكى."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u34.ts
+var B2U34_AR = {
+	"B2U34-1": "مفقود",
+	"B2U34-2": "ممتلكات",
+	"B2U34-3": "وصف",
+	"B2U34-4": "رقم تسلسلي",
+	"B2U34-5": "موظف الاستقبال",
+	"B2U34-6": "نظام",
+	"B2U34-7": "ختم",
+	"B2U34-8": "يحدّد الموقع",
+	"B2U34-9": "يستعيد",
+	"B2U34-10": "عُثر عليه",
+	"B2U34-11": "يعود إلى",
+	"B2U34-12": "يُسقِط",
+	"B2U34-13": "عن غير قصد",
+	"B2U34-14": "حيازة",
+	"B2U34-15": "حيوان أليف",
+	"B2U34-16": "صاحب",
+	"B2U34-17": "طوق",
+	"B2U34-18": "رباط",
+	"B2U34-19": "طبيب بيطري",
+	"B2U34-20": "حظيرة الحيوانات",
+	"B2U34-21": "حارس",
+	"B2U34-22": "سرقة",
+	"B2U34-23": "سارق",
+	"B2U34-24": "يسرق",
+	"B2U34-25": "شرطة",
+	"B2U34-26": "ميئوس منه",
+	"B2U34-27": "امتنان",
+	"B2U34-28": "محفظة نسائية",
+	"B2U34-29": "وشاح",
+	"B2U34-30": "قفاز",
+	"B2U34-31": "غرض",
+	"B2U34-32": "يستردّ",
+	"B2U34-33": "يهرب"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -70758,7 +71702,8 @@ var UNITS = [
 	B2U30,
 	B2U31,
 	B2U32,
-	B2U33
+	B2U33,
+	B2U34
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -70807,7 +71752,8 @@ var AR_FILES = {
 	B2U30: B2U30_AR,
 	B2U31: B2U31_AR,
 	B2U32: B2U32_AR,
-	B2U33: B2U33_AR
+	B2U33: B2U33_AR,
+	B2U34: B2U34_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -70867,7 +71813,8 @@ var D = {
 		B2U30_UNIT,
 		B2U31_UNIT,
 		B2U32_UNIT,
-		B2U33_UNIT
+		B2U33_UNIT,
+		B2U34_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -70920,7 +71867,8 @@ var D = {
 		...B2U30_GRAMMAR,
 		...B2U31_GRAMMAR,
 		...B2U32_GRAMMAR,
-		...B2U33_GRAMMAR
+		...B2U33_GRAMMAR,
+		...B2U34_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -70973,7 +71921,8 @@ var D = {
 		...B2U30_DIALOGUES,
 		...B2U31_DIALOGUES,
 		...B2U32_DIALOGUES,
-		...B2U33_DIALOGUES
+		...B2U33_DIALOGUES,
+		...B2U34_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -71026,7 +71975,8 @@ var D = {
 		...B2U30_PATTERNS,
 		...B2U31_PATTERNS,
 		...B2U32_PATTERNS,
-		...B2U33_PATTERNS
+		...B2U33_PATTERNS,
+		...B2U34_PATTERNS
 	]
 };
 // src/ar.ts
@@ -77055,6 +78005,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\""
 		}
 	],
+	D195: [
+		{
+			q: "In Listening 1, why is the notebook a problem for the desk?",
+			options: [
+				"Because anything with no name is nobody's.",
+				"Because it was not in the bag.",
+				"Because the system is down.",
+				"Because the guard has it."
+			],
+			answer: 0,
+			why: "\"The notebook is the problem. Anything with no name is nobody's.\""
+		},
+		{
+			q: "In Listening 1, what does the clerk ask Rami to write twice?",
+			options: [
+				"His name.",
+				"The serial number.",
+				"The date.",
+				"The station."
+			],
+			answer: 1,
+			why: "\"Put the serial on it twice.\""
+		},
+		{
+			q: "In Listening 1, who decides whether Rami may see the bag?",
+			options: [
+				"The clerk.",
+				"The guard.",
+				"The system.",
+				"The driver."
+			],
+			answer: 1,
+			why: "\"The guard decides that, and the guard is on his round.\""
+		}
+	],
+	D196: [
+		{
+			q: "In Listening 2, why is the chip better than the name?",
+			options: [
+				"Because they answer to any name.",
+				"Because the chip is newer.",
+				"Because the collar is lost.",
+				"Because the vet insists."
+			],
+			answer: 0,
+			why: "\"They all answer to whatever the last person called them.\""
+		},
+		{
+			q: "In Listening 2, how long does the pound keep a dog?",
+			options: [
+				"Four days.",
+				"Seven days from midnight on the day it arrives.",
+				"Ninety days.",
+				"Until the owner calls."
+			],
+			answer: 1,
+			why: "\"Seven days, and the seven days start at midnight on the day they arrive.\""
+		},
+		{
+			q: "In Listening 2, what was on the collar?",
+			options: [
+				"The old address.",
+				"The chip number.",
+				"The vet's name.",
+				"Nothing."
+			],
+			answer: 0,
+			why: "\"The collar had my old address.\""
+		}
+	],
+	D197: [
+		{
+			q: "In Listening 3, why does Salma say the scarf is worth the trip?",
+			options: [
+				"Because it was her mother's.",
+				"Because it is expensive.",
+				"Because the glove is with it.",
+				"Because the desk is near."
+			],
+			answer: 0,
+			why: "\"It was my mother's, which is the reason for the trip.\""
+		},
+		{
+			q: "In Listening 3, what does Mariam say about the hole?",
+			options: [
+				"The hole is the detail that helps.",
+				"The hole means it cannot be claimed.",
+				"The hole was not described.",
+				"The hole makes it worthless."
+			],
+			answer: 0,
+			why: "\"The hole is the detail that helps. Nobody describes the hole.\""
+		},
+		{
+			q: "In Listening 3, what happened to the purse handed in last month?",
+			options: [
+				"It was claimed on Tuesday by someone with the cards.",
+				"It is still in the box.",
+				"It was thrown away.",
+				"It went to the police."
+			],
+			answer: 0,
+			why: "\"The purse was claimed on Tuesday, and the person who claimed it had the cards.\""
+		}
+	],
 	D192: [
 		{
 			q: "In Listening 1, how many people is the hall meant to hold?",
@@ -78686,6 +79741,18 @@ var LISTEN_ROLES = {
 		a: "مريم",
 		b: "هناء"
 	},
+	D195: {
+		a: "رامي",
+		b: "هناء"
+	},
+	D196: {
+		a: "نادية",
+		b: "طارق"
+	},
+	D197: {
+		a: "سلمى",
+		b: "مريم"
+	},
 	D169: {
 		a: "رامي",
 		b: "سلمى"
@@ -78892,6 +79959,9 @@ var DLG_AUDIO = {
 	D192: "/assets/D192-C4CjJuZ0.mp3",
 	D193: "/assets/D193-CJbym8Ni.mp3",
 	D194: "/assets/D194-D6qwU7cL.mp3",
+	D195: "/assets/D195-DiETPSbW.mp3",
+	D196: "/assets/D196-ixqS22WG.mp3",
+	D197: "/assets/D197-CpmwDmAQ.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -84949,6 +86019,181 @@ var B2U33_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u34exam.ts
+var B2U34_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ property is kept for ninety days and then it is not kept.",
+		"options": [
+			"Lost",
+			"Serial",
+			"Hopeless",
+			"Gratitude"
+		],
+		"answer": 0,
+		"why": "Lost property is kept for ninety days and then it is not kept."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ number is the only part of a description that cannot be guessed.",
+		"options": [
+			"serial",
+			"collar",
+			"purse",
+			"detail"
+		],
+		"answer": 0,
+		"why": "The serial number is the part of a description that cannot be guessed."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ says nothing and the shelf says otherwise.",
+		"options": [
+			"clerk",
+			"system",
+			"stamp",
+			"guard"
+		],
+		"answer": 1,
+		"why": "The system is the list that is searched instead of the shelves."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ holds the dog for seven days, and the seven days start at midnight.",
+		"options": [
+			"leash",
+			"vet",
+			"pound",
+			"collar"
+		],
+		"answer": 2,
+		"why": "The pound holds the dog for seven days, and the days start at midnight."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ changes the desk you go to and the form you fill in.",
+		"options": [
+			"Theft",
+			"Gratitude",
+			"Property",
+			"Detail"
+		],
+		"answer": 0,
+		"why": "Theft changes the desk you go to and the form you fill in."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Each ___ in the bag was listed on the form, down to the smallest.",
+		"options": [
+			"item",
+			"glove",
+			"scarf",
+			"stamp"
+		],
+		"answer": 0,
+		"why": "An item is one thing, and the form lists each one of them."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses worth correctly?",
+		"options": [
+			"It is worth asking the guard before the queue.",
+			"It is worth to ask the guard before the queue.",
+			"It is worth ask the guard before the queue.",
+			"It is worth for asking the guard before the queue."
+		],
+		"answer": 0,
+		"why": "worth + -ing, with no to before the verb."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“The scarf is worth nothing and the trip is worth it.” What does this sentence do?",
+		"options": [
+			"It gives the value of a thing and then the value of an action.",
+			"It gives the value of two things.",
+			"It gives the value of two actions.",
+			"It says the trip cost nothing."
+		],
+		"answer": 0,
+		"why": "worth + noun gives the value of a thing, and worth + -ing gives the value of an action."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **give back** correctly?",
+		"options": [
+			"Give back the form at the desk before you leave.",
+			"Give back it at the desk before you leave.",
+			"Give back to the form at the desk.",
+			"Give the form back to at the desk."
+		],
+		"answer": 0,
+		"why": "give back takes the thing directly, and a pronoun goes between: give it back."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **get back** correctly?",
+		"options": [
+			"I got it back in April and I have not lost it since.",
+			"I got back it in April.",
+			"I got back to it in April.",
+			"I got it in April back."
+		],
+		"answer": 0,
+		"why": "get back means to have it again, and the pronoun goes between: got it back."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why is the notebook a problem for the desk?",
+		"options": [
+			"Because anything with no name is nobody's.",
+			"Because it was not in the bag.",
+			"Because the system is down.",
+			"Because the guard has it."
+		],
+		"answer": 0,
+		"why": "\"The notebook is the problem. Anything with no name is nobody's.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, how long does the pound keep a dog?",
+		"options": [
+			"Four days.",
+			"Seven days from midnight on the day it arrives.",
+			"Ninety days.",
+			"Until the owner calls."
+		],
+		"answer": 1,
+		"why": "\"Seven days, and the seven days start at midnight on the day they arrive.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does Mariam say the hole in the scarf is?",
+		"options": [
+			"The detail that helps.",
+			"The reason it cannot be claimed.",
+			"A mistake in the description.",
+			"The thing that makes it worthless."
+		],
+		"answer": 0,
+		"why": "\"The hole is the detail that helps. Nobody describes the hole.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -85009,7 +86254,8 @@ var UNIT_DIALOGUE = {
 	B2U30: "D183",
 	B2U31: "D186",
 	B2U32: "D189",
-	B2U33: "D192"
+	B2U33: "D192",
+	B2U34: "D195"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -85323,6 +86569,11 @@ var UNIT_TEXTS = {
 		"D192",
 		"D193",
 		"D194"
+	],
+	B2U34: [
+		"D195",
+		"D196",
+		"D197"
 	]
 };
 // src/UnitExam.tsx
@@ -85374,6 +86625,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U34") return B2U34_EXAM.map(resolveStored);
 	if (unitId === "B2U33") return B2U33_EXAM.map(resolveStored);
 	if (unitId === "B2U32") return B2U32_EXAM.map(resolveStored);
 	if (unitId === "B2U31") return B2U31_EXAM.map(resolveStored);

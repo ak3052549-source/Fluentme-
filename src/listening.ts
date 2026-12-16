@@ -1582,6 +1582,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
         { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
     ],
+    D195: [
+        { q: "In Listening 1, why is the notebook a problem for the desk?", options: ["Because anything with no name is nobody's.", "Because it was not in the bag.", "Because the system is down.", "Because the guard has it."], answer: 0, why: "\"The notebook is the problem. Anything with no name is nobody's.\"" },
+        { q: "In Listening 1, what does the clerk ask Rami to write twice?", options: ["His name.", "The serial number.", "The date.", "The station."], answer: 1, why: "\"Put the serial on it twice.\"" },
+        { q: "In Listening 1, who decides whether Rami may see the bag?", options: ["The clerk.", "The guard.", "The system.", "The driver."], answer: 1, why: "\"The guard decides that, and the guard is on his round.\"" },
+    ],
+    D196: [
+        { q: "In Listening 2, why is the chip better than the name?", options: ["Because they answer to any name.", "Because the chip is newer.", "Because the collar is lost.", "Because the vet insists."], answer: 0, why: "\"They all answer to whatever the last person called them.\"" },
+        { q: "In Listening 2, how long does the pound keep a dog?", options: ["Four days.", "Seven days from midnight on the day it arrives.", "Ninety days.", "Until the owner calls."], answer: 1, why: "\"Seven days, and the seven days start at midnight on the day they arrive.\"" },
+        { q: "In Listening 2, what was on the collar?", options: ["The old address.", "The chip number.", "The vet's name.", "Nothing."], answer: 0, why: "\"The collar had my old address.\"" },
+    ],
+    D197: [
+        { q: "In Listening 3, why does Salma say the scarf is worth the trip?", options: ["Because it was her mother's.", "Because it is expensive.", "Because the glove is with it.", "Because the desk is near."], answer: 0, why: "\"It was my mother's, which is the reason for the trip.\"" },
+        { q: "In Listening 3, what does Mariam say about the hole?", options: ["The hole is the detail that helps.", "The hole means it cannot be claimed.", "The hole was not described.", "The hole makes it worthless."], answer: 0, why: "\"The hole is the detail that helps. Nobody describes the hole.\"" },
+        { q: "In Listening 3, what happened to the purse handed in last month?", options: ["It was claimed on Tuesday by someone with the cards.", "It is still in the box.", "It was thrown away.", "It went to the police."], answer: 0, why: "\"The purse was claimed on Tuesday, and the person who claimed it had the cards.\"" },
+    ],
     D192: [
         { q: "In Listening 1, how many people is the hall meant to hold?", options: ["Forty.", "Fifty-one.", "Nine.", "Thirty."], answer: 0, why: "\"The list is at forty and the hall holds forty.\"" },
         { q: "In Listening 1, why does Salma write the street instead of an identity number?", options: ["Because the papers burned with the flat.", "Because he forgot the number.", "Because the translator is late.", "Because he is not on the list."], answer: 0, why: "\"I have no identity papers. They are in the flat.\" and the flat burned." },
@@ -1892,6 +1907,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D192: { a: 'سلمى', b: 'رامي' },
     D193: { a: 'نادية', b: 'طارق' },
     D194: { a: 'مريم', b: 'هناء' },
+    D195: { a: 'رامي', b: 'هناء' },
+    D196: { a: 'نادية', b: 'طارق' },
+    D197: { a: 'سلمى', b: 'مريم' },
     D169: { a: 'رامي', b: 'سلمى' },
     D170: { a: 'رامي', b: 'الموظّفة' },
     D123: { a: 'سلمى', b: 'يوسف' },

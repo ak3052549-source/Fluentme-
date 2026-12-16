@@ -68,6 +68,7 @@ for t in \
     b2u31_pilot_test \
     b2u32_pilot_test \
     b2u33_pilot_test \
+    b2u34_pilot_test \
     example_shows_headword_test \
     option_sets_test \
     vocab_render_test \
