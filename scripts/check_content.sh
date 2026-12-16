@@ -33,6 +33,7 @@ for t in \
     word_asr_exceptions_test \
     card_context_test \
     card_line_arabic_test \
+    markdown_markup_test \
     exam_count_test \
     listen_length_test \
     term_consistency_test \

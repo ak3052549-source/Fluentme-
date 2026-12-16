@@ -121,7 +121,7 @@ export const B2U8_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **sit down** correctly?",
+        "prompt": "Which sentence uses sit down correctly?",
         "options": [
             "Sit down you on the chair and wait.",
             "Sit down and wait for the first speech.",

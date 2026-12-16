@@ -121,7 +121,7 @@ export const B2U10_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **set out** correctly?",
+        "prompt": "Which sentence uses set out correctly?",
         "options": [
             "The report sets out what changed and why.",
             "The report sets out with what changed and why.",

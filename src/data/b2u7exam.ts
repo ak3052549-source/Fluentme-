@@ -121,7 +121,7 @@ export const B2U7_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **send out** correctly?",
+        "prompt": "Which sentence uses send out correctly?",
         "options": [
             "We send out it on Monday.",
             "We send it out on Monday.",

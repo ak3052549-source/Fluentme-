@@ -108,7 +108,7 @@ export const B2U29_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **stay away** correctly?",
+        "prompt": "Which sentence uses stay away correctly?",
         "options": [
             "Stay away the gym for two weeks.",
             "Stay away to run for two weeks.",
@@ -121,7 +121,7 @@ export const B2U29_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **go through** correctly?",
+        "prompt": "Which sentence uses go through correctly?",
         "options": [
             "He went through six months of therapy.",
             "He went through the door of therapy.",

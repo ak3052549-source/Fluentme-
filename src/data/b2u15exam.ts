@@ -121,7 +121,7 @@ export const B2U15_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **put in** correctly?",
+        "prompt": "Which sentence uses put in correctly?",
         "options": [
             "Put in the seal second a before trial.",
             "Put in a second seal before the trial.",

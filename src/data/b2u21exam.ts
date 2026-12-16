@@ -82,7 +82,7 @@ export const B2U21_EXAM = [
     {
         "kind": "grammar",
         "en": true,
-        "prompt": "Which sentence uses **did** to insist on something?",
+        "prompt": "Which sentence uses did to insist on something?",
         "options": [
             "I did ask him about the date.",
             "I did not ask him about the date.",
@@ -95,7 +95,7 @@ export const B2U21_EXAM = [
     {
         "kind": "grammar",
         "en": true,
-        "prompt": "“They do deny it, and the denial is the story.” What does **do** add?",
+        "prompt": "“They do deny it, and the denial is the story.” What does do add?",
         "options": [
             "Emphasis: they really do deny it.",
             "A question.",
@@ -108,7 +108,7 @@ export const B2U21_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **go away** correctly?",
+        "prompt": "Which sentence uses go away correctly?",
         "options": [
             "The story will not go away while the date stays wrong.",
             "They went away the story by correcting the date.",
@@ -121,7 +121,7 @@ export const B2U21_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **go away** without an object?",
+        "prompt": "Which sentence uses go away without an object?",
         "options": [
             "The question will not go away until the minister answers it.",
             "The question will not go away the minister answers it.",

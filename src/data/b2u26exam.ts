@@ -108,7 +108,7 @@ export const B2U26_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **wake up** correctly?",
+        "prompt": "Which sentence uses wake up correctly?",
         "options": [
             "The noise woke up me at four.",
             "The noise woke up at four me.",
@@ -121,7 +121,7 @@ export const B2U26_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence needs no extra word with **wake up**?",
+        "prompt": "Which sentence needs no extra word with wake up?",
         "options": [
             "I woke up myself at six.",
             "I woke up at six and missed the bus.",

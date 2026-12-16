@@ -121,7 +121,7 @@ export const B2U12_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **go down** correctly?",
+        "prompt": "Which sentence uses go down correctly?",
         "options": [
             "We go down the prices in the last week.",
             "Prices go down in the last week of the month.",

@@ -108,7 +108,7 @@ export const B2U22_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **throw out** correctly?",
+        "prompt": "Which sentence uses throw out correctly?",
         "options": [
             "The hearing threw out the company's objection in the first hour.",
             "The hearing threw out the company's objection away in the first hour.",
@@ -121,7 +121,7 @@ export const B2U22_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **throw out** without an extra word?",
+        "prompt": "Which sentence uses throw out without an extra word?",
         "options": [
             "The hearing threw out the objection in the first hour.",
             "The hearing threw out away the objection.",

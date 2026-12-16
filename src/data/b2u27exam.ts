@@ -108,7 +108,7 @@ export const B2U27_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **stand up** correctly?",
+        "prompt": "Which sentence uses stand up correctly?",
         "options": [
             "He stood up him when the director came in.",
             "She stood up the chair and left.",
@@ -121,7 +121,7 @@ export const B2U27_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **walk through** to mean rehearse slowly?",
+        "prompt": "Which sentence uses walk through to mean rehearse slowly?",
         "options": [
             "We walk through the scene at half speed before we play it.",
             "We walk through the scene to the exit.",

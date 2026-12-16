@@ -108,7 +108,7 @@ export const B2U19_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **go back** correctly?",
+        "prompt": "Which sentence uses go back correctly?",
         "options": [
             "Go back to the source before you quote the summary.",
             "Go back the source before you quote the summary.",
@@ -121,7 +121,7 @@ export const B2U19_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **go back over** correctly?",
+        "prompt": "Which sentence uses go back over correctly?",
         "options": [
             "Go back over the transcript before you quote it.",
             "Go back over to the transcript before you quote it.",

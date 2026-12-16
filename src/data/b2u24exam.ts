@@ -108,7 +108,7 @@ export const B2U24_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **go in** correctly?",
+        "prompt": "Which sentence uses go in correctly?",
         "options": [
             "The chair goes in through the side door.",
             "The chair goes in the side door the side door is locked.",
@@ -121,7 +121,7 @@ export const B2U24_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **go in** with the right preposition?",
+        "prompt": "Which sentence uses go in with the right preposition?",
         "options": [
             "The ramp goes in through the back door.",
             "The ramp goes in the back door through.",

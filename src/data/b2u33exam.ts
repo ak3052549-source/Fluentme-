@@ -108,7 +108,7 @@ export const B2U33_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **live in** correctly?",
+        "prompt": "Which sentence uses live in correctly?",
         "options": [
             "She lives in a room above the shop.",
             "She lives in the shop above.",
@@ -121,7 +121,7 @@ export const B2U33_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **take in** correctly?",
+        "prompt": "Which sentence uses take in correctly?",
         "options": [
             "The family took in two neighbours and a dog.",
             "The family took in to two neighbours.",

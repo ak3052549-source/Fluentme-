@@ -108,7 +108,7 @@ export const B2U30_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **vote in** correctly?",
+        "prompt": "Which sentence uses vote in correctly?",
         "options": [
             "The city voted in a mayor who had never held office.",
             "The city voted in for a mayor.",
@@ -121,7 +121,7 @@ export const B2U30_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **turn up** correctly?",
+        "prompt": "Which sentence uses turn up correctly?",
         "options": [
             "Forty people said they would come and nine turned up.",
             "Forty people said they would come and nine turned up them.",

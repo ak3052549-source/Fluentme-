@@ -108,7 +108,7 @@ export const B2U28_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **take down** correctly?",
+        "prompt": "Which sentence uses take down correctly?",
         "options": [
             "They took down the portrait to clean the wall behind it.",
             "They took down the wall the portrait.",
@@ -121,7 +121,7 @@ export const B2U28_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **date back** correctly?",
+        "prompt": "Which sentence uses date back correctly?",
         "options": [
             "The stone dates back the eighteenth century.",
             "The stone dates back to the eighteenth century.",

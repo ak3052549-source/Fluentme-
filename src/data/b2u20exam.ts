@@ -108,7 +108,7 @@ export const B2U20_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **light up** correctly?",
+        "prompt": "Which sentence uses light up correctly?",
         "options": [
             "The phone lit up with the alert at two in the morning.",
             "The phone lit up the alert at two in the morning.",
@@ -121,7 +121,7 @@ export const B2U20_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **light up** with the right preposition?",
+        "prompt": "Which sentence uses light up with the right preposition?",
         "options": [
             "The map lit up with the results at nine.",
             "The map lit up the results at nine.",

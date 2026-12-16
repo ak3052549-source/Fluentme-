@@ -108,7 +108,7 @@ export const B2U34_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **give back** correctly?",
+        "prompt": "Which sentence uses give back correctly?",
         "options": [
             "Give back the form at the desk before you leave.",
             "Give back it at the desk before you leave.",

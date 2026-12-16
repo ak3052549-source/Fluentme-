@@ -121,7 +121,7 @@ export const B2U18_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **clean up** correctly?",
+        "prompt": "Which sentence uses clean up correctly?",
         "options": [
             "Clean up the filter every month and the machine lasts.",
             "The filter cleans up every month by itself.",

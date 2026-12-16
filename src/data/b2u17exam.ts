@@ -121,7 +121,7 @@ export const B2U17_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **set in** correctly?",
+        "prompt": "Which sentence uses set in correctly?",
         "options": [
             "When the heat sets in, the tank loses a third.",
             "When the heat sets in the tank, it loses a third.",

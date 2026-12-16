@@ -121,7 +121,7 @@ export const B2U14_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **bring down** correctly?",
+        "prompt": "Which sentence uses bring down correctly?",
         "options": [
             "The price brought down last month.",
             "Nothing brings inflation down faster than a good season.",

@@ -121,7 +121,7 @@ export const B2U11_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **push back** correctly?",
+        "prompt": "Which sentence uses push back correctly?",
         "options": [
             "If they push back on the date, offer the smaller order first.",
             "If they push back the date, offer the smaller order first.",

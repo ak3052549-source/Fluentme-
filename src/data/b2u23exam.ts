@@ -108,7 +108,7 @@ export const B2U23_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **get up** correctly?",
+        "prompt": "Which sentence uses get up correctly?",
         "options": [
             "I get up at four when the early shift is mine.",
             "I get up the early shift at four.",
@@ -121,7 +121,7 @@ export const B2U23_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **get up** with the right time phrase?",
+        "prompt": "Which sentence uses get up with the right time phrase?",
         "options": [
             "I get up at four on the early shift.",
             "I get up the four on the early shift.",

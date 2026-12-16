@@ -121,7 +121,7 @@ export const B2U13_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **walk in** correctly?",
+        "prompt": "Which sentence uses walk in correctly?",
         "options": [
             "We walked in the shop and looked around.",
             "They walked in to the shop at nine.",

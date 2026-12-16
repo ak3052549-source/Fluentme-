@@ -120,7 +120,7 @@ export const B2U6_EXAM = [
   {
     "kind": "pattern",
     "en": true,
-    "prompt": "Which sentence uses **speed up** correctly?",
+    "prompt": "Which sentence uses speed up correctly?",
     "options": [
       "The new sheet sped up the report by two days.",
       "The new sheet sped up by two days the report.",

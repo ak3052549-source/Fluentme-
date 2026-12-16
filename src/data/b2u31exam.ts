@@ -108,7 +108,7 @@ export const B2U31_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **slow down** correctly?",
+        "prompt": "Which sentence uses slow down correctly?",
         "options": [
             "Slow down to the turn so that nobody slips.",
             "Slow down at the turn so that nobody slips.",
@@ -121,7 +121,7 @@ export const B2U31_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **hand out** correctly?",
+        "prompt": "Which sentence uses hand out correctly?",
         "options": [
             "Hand out to the bands before the warm-up.",
             "Hand out the bands before the warm-up.",

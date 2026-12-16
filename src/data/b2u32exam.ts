@@ -108,7 +108,7 @@ export const B2U32_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **walk away** correctly?",
+        "prompt": "Which sentence uses walk away correctly?",
         "options": [
             "I walked away the argument and came back in an hour.",
             "I walked away from the argument and came back in an hour.",
@@ -121,7 +121,7 @@ export const B2U32_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **break up** correctly?",
+        "prompt": "Which sentence uses break up correctly?",
         "options": [
             "They broke up to each other twice.",
             "They broke up the relationship twice.",

@@ -121,7 +121,7 @@ export const B2U9_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **call in** correctly?",
+        "prompt": "Which sentence uses call in correctly?",
         "options": [
             "Call in the figures before the meeting starts.",
             "Call in to the figures before the meeting.",

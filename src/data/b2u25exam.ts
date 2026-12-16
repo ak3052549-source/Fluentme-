@@ -108,7 +108,7 @@ export const B2U25_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **get off** correctly?",
+        "prompt": "Which sentence uses get off correctly?",
         "options": [
             "Get off at the second stop, not the first.",
             "Get off the second stop, not the first.",
@@ -121,7 +121,7 @@ export const B2U25_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **pass through** correctly?",
+        "prompt": "Which sentence uses pass through correctly?",
         "options": [
             "We passed through three towns without stopping.",
             "We passed the three towns through.",
