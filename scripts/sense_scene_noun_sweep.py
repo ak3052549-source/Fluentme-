@@ -2,6 +2,11 @@
 # -*- coding: utf-8 -*-
 """Sense lines whose second clause names a thing from the unit's dialogue.
 
+The definition both this sweep and the targeted read use: a sense line may say what the
+word means and what follows from its meaning, and it may not say what happens in the scene
+or what the lesson is doing. senior's "asked first" is a property of the word in this
+level's world; overnight's "the word that changes a plan" is the lesson talking about itself.
+
 The shape alone is not the fault: "not required, and you may choose it" defines optional,
 and "higher in the line, and asked first" defines senior inside the unit's own world. What
 makes a sense line unable to produce its word is a second clause that names a prop the

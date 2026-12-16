@@ -314,7 +314,7 @@ export const B2U32 = [
         "unit": "B2U32",
         "en": "nasty",
         "pos": "صفة",
-        "sense": "said to hurt, and dressed as honesty",
+        "sense": "unkind and intended to hurt",
         "ex_en": "\"I am just being honest\" is how a nasty sentence gets permission.",
         "ex_ar": "«أنا صادق فقط» هي طريقة الجملة اللاذعة للحصول على إذن.",
         "section": "B2U32S5",

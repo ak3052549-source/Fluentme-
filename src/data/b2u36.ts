@@ -6,7 +6,7 @@ export const B2U36 = [
         "unit": "B2U36",
         "en": "hazard",
         "pos": "اسم",
-        "sense": "a thing in the flat that can start a fire, and nobody has moved it",
+        "sense": "a thing that can cause harm",
         "ex_en": "The chip pan is the hazard nobody writes about until it is one.",
         "ex_ar": "مقلاة الزيت هي مصدر الخطر الذي لا يكتب عنه أحد قبل أن يصبح كذلك.",
         "section": "B2U36S1",

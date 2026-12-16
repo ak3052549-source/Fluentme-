@@ -149,7 +149,7 @@ export const B2U25 = [
         "unit": "B2U25",
         "en": "overnight",
         "pos": "صفة",
-        "sense": "for the night, and the word that changes a plan",
+        "sense": "lasting through the night",
         "ex_en": "An overnight stop costs a hotel and saves a day.",
         "ex_ar": "التوقّف الليلي يكلّف فندقًا ويوفّر يومًا.",
         "section": "B2U25S2",

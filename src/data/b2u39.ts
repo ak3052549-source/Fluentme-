@@ -215,7 +215,7 @@ export const B2U39 = [
         "unit": "B2U39",
         "en": "faith",
         "pos": "اسم",
-        "sense": "belief without evidence, which is what a plot turns on",
+        "sense": "belief without evidence",
         "ex_en": "Her faith in him is the thing the ending quietly takes away.",
         "ex_ar": "إيمانها به هو ما تنتزعه النهاية بهدوء.",
         "section": "B2U39S3",

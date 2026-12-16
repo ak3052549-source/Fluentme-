@@ -39,7 +39,7 @@ export const B2U37 = [
         "unit": "B2U37",
         "en": "comparison",
         "pos": "اسم",
-        "sense": "two quotes side by side, which is the only honest way to read either",
+        "sense": "two things looked at side by side to see the difference",
         "ex_en": "A comparison of two quotes takes an hour and saves a year.",
         "ex_ar": "مقارنة عرضين تستغرق ساعة وتوفّر سنة.",
         "section": "B2U37S1",

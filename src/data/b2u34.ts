@@ -94,7 +94,7 @@ export const B2U34 = [
         "unit": "B2U34",
         "en": "delicate",
         "pos": "صفة",
-        "sense": "easy to break, so the desk keeps it in a box",
+        "sense": "easy to break or damage",
         "ex_en": "A delicate thing is kept in a box and never on the shelf.",
         "ex_ar": "الشيء الهشّ يُحفظ في صندوق ولا يوضع على الرف أبدًا.",
         "section": "B2U34S2",

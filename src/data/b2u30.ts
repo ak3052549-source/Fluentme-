@@ -83,7 +83,7 @@ export const B2U30 = [
         "unit": "B2U30",
         "en": "ballot",
         "pos": "اسم",
-        "sense": "the paper, and the box it goes into",
+        "sense": "the paper you vote on",
         "ex_en": "The ballot has one question and two boxes, and the second box is smaller.",
         "ex_ar": "ورقة الاقتراع فيها سؤال واحد وصندوقان، والصندوق الثاني أصغر.",
         "section": "B2U30S2",
