@@ -143,6 +143,12 @@ def main():
     ap.add_argument('--speed', type=float, default=1.0)
     ap.add_argument('--slow', type=float, default=0.78)
     a = ap.parse_args()
+    # The app's unit id is upper case (B2U9) and the data files and installed audio
+    # directories are lower case (b2u9). Either form is accepted here so a run can
+    # be named the way the level names a unit and still find its own cards.
+    app_unit = a.unit.upper()
+    a.unit = app_unit
+    file_unit = app_unit.lower()
 
     slots = [s.strip() for s in a.slots.split(',') if s.strip()]
     if 'gloss' in slots:
@@ -387,7 +393,16 @@ def main():
     # verified against words it no longer teaches.
     if complete and not no_row and not no_file:
         import unit_audio_key
-        unit_audio_key.stamp(a.unit, dest)
+        # The clip names and the app's unit id are upper case (B2U9); the data
+        # files and the installed audio directories are lower case (b2u9). The
+        # key is computed from the data files, so it needs the lower-case name,
+        # and the installed copy needs stamping as well or the gate keeps failing
+        # against a key this run just wrote into the build directory.
+        unit_audio_key.stamp(file_unit, dest)
+        installed = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                 'audio', file_unit)
+        if os.path.isdir(installed):
+            unit_audio_key.stamp(file_unit, installed)
     if no_file:
         print('FAIL: %d row(s) name a clip that is not there: %s'
               % (len(no_file), ', '.join(no_file[:5])))
