@@ -32,8 +32,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
 BANDS = os.path.join(ROOT, 'docs', 'sources', 'oxford-bands.tsv')
+BANDS5 = os.path.join(ROOT, 'docs', 'sources', 'oxford-5000-bands.tsv')
 OUT = os.path.join(ROOT, 'docs', 'b2', 'unit-levels.tsv')
-ORDER = ('A1', 'A2', 'B1', 'B2')
+ORDER = ('A1', 'A2', 'B1', 'B2', 'C1')
 
 
 def payload(path):
@@ -43,12 +44,20 @@ def payload(path):
 
 
 def bands():
+    """The Oxford 3000 first (A1 to B2), then the Oxford 5000 (B2 and C1).
+
+    The 3000 wins where both carry a word: it is the more conservative band, and a
+    word listed in both is not a C1 word. What the 5000 adds is the B2 and C1
+    vocabulary the 3000 stops short of, which is the 755 single words that were
+    unclassified before it was parsed.
+    """
     out = {}
-    for line in open(BANDS, encoding='utf-8'):
-        if not line.strip():
-            continue
-        w, b = line.rstrip('\n').split('\t')
-        out[w] = b
+    for path in (BANDS5, BANDS):
+        for line in open(path, encoding='utf-8'):
+            if not line.strip():
+                continue
+            w, b = line.rstrip('\n').split('\t')
+            out[w] = b
     return out
 
 
@@ -71,7 +80,7 @@ def rows():
                 c[b] += 1
             else:
                 unclassified += 1
-        out.append((unit, len(cards), c['A1'], c['A2'], c['B1'], c['B2'],
+        out.append((unit, len(cards), c['A1'], c['A2'], c['B1'], c['B2'], c['C1'],
                     multiword, unclassified))
     return out
 
@@ -79,17 +88,17 @@ def rows():
 def main():
     write = '--write' in sys.argv
     got = rows()
-    head = 'unit\tcards\tA1\tA2\tB1\tB2\tmultiword\tunclassified'
-    body = ['%s\t%d\t%d\t%d\t%d\t%d\t%d\t%d' % r for r in got]
+    head = 'unit\tcards\tA1\tA2\tB1\tB2\tC1\tmultiword\tunclassified'
+    body = ['%s\t%d\t%d\t%d\t%d\t%d\t%d\t%d\t%d' % r for r in got]
     text = head + '\n' + '\n'.join(body) + '\n'
-    total = tuple(sum(r[i] for r in got) for i in range(1, 8))
-    summary = ('level totals: %d cards. Carried by the Oxford 3000: A1 %d, A2 %d, B1 %d, '
-               'B2 %d, which is %d. Not classified by this check: %d multiword headwords, '
-               'which no Oxford list carries and the Cambridge list is their authority, and '
-               '%d single words the 3000 does not carry, which is the only bucket that is a '
+    total = tuple(sum(r[i] for r in got) for i in range(1, 9))
+    summary = ('level totals: %d cards. Oxford 3000 and 5000: A1 %d, A2 %d, B1 %d, B2 %d, '
+               'C1 %d, which is %d classified. Not classified: %d multiword headwords, which '
+               'no Oxford list carries and the Cambridge list is their authority, and %d '
+               'single words neither Oxford list carries, which is the only bucket that is a '
                'real gap. Every card is in exactly one bucket.'
-               % (total[0], total[1], total[2], total[3], total[4], total[1] + total[2] + total[3] + total[4],
-                  total[5], total[6]))
+               % (total[0], total[1], total[2], total[3], total[4], total[5],
+                  total[1] + total[2] + total[3] + total[4] + total[5], total[6], total[7]))
     if write:
         open(OUT, 'w', encoding='utf-8').write(text)
         print('unit_levels_test: wrote %s' % os.path.relpath(OUT, ROOT))
