@@ -1734,13 +1734,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D183: [
         { q: "In Listening 1, how many households were told about the scheme?", options: ["Nine.", "Forty.", "Four hundred.", "Three hundred and forty."], answer: 2, why: "\"Four hundred households, and nine of them turned up.\"" },
-        { q: "In Listening 1, what is the scheme actually for?", options: ["A car park for the station and the road closed on Sundays.", "A new market hall.", "A library and a playground.", "A wider pavement only."], answer: 0, why: "\"A car park for the station, and the road closed every Sunday so the market can breathe.\"" },
+        { q: "In Listening 1, what is the scheme actually for?", options: ["A car park for the station and the road closed on Sundays.", "A new market hall.", "A library and a playground.", "A wider pavement only."], answer: 0, why: "\"A car park for the station, and the road closed every Sunday, and the construction starts in March.\"" },
         { q: "In Listening 1, what does Tarek say the rest of his argument is?", options: ["Budget.", "The letters.", "The wheelchair.", "The committee."], answer: 0, why: "\"It is the only one I have. The rest is budget.\"" },
     ],
     D184: [
-        { q: "In Listening 2, what happens to a paper with neither written across it?", options: ["It is thrown away.", "It counts as a spoiled paper and is counted.", "It counts as a vote for the first box.", "It is sent back to the voter."], answer: 1, why: "\"It counts as a spoiled paper, and it is counted.\"" },
+        { q: "In Listening 2, what happens to a paper with neither written across it?", options: ["It is thrown away.", "It counts as a spoiled paper and is counted.", "It counts as a vote for the first box.", "It is sent back to the voter."], answer: 1, why: "\"it counts as a spoiled paper, and a spoiled paper is counted.\"" },
         { q: "In Listening 2, what was the majority last time?", options: ["Two votes.", "Four votes.", "Forty votes.", "Eleven votes."], answer: 1, why: "\"Four votes. Four votes out of three hundred and forty.\"" },
-        { q: "In Listening 2, why would the candidates prefer voters to stay at home?", options: ["Because a spoiled paper is a number they have to explain.", "Because the room is small.", "Because the weather is bad.", "Because the ballot is printed late."], answer: 0, why: "\"The candidates would rather you stayed at home, because a spoiled paper is a number they have to explain.\"" },
+        { q: "In Listening 2, why would the candidates prefer voters to stay at home?", options: ["Because a spoiled paper is a number they have to explain.", "Because the room is small.", "Because the weather is bad.", "Because the ballot is printed late."], answer: 0, why: "\"The candidates would rather you stayed at home.\"" },
     ],
     D185: [
         { q: "In Listening 3, what is Mariam's objection to the motion?", options: ["The money is not enough.", "It does not name what the facility is.", "The district does not need a facility.", "The clerk costs too much."], answer: 1, why: "\"This one says the district gets a facility. It does not say which.\"" },
