@@ -6116,13 +6116,13 @@ export const CORE: any = {
             "lines": [
                 {
                     "who": "B",
-                    "en": "Hello. Are you here for the conference?",
-                    "ar": "مرحبًا. هل أنت هنا من أجل المؤتمر؟"
+                    "en": "Hello. Good morning. Are you here for the conference?",
+                    "ar": "مرحبًا. صباح الخير. هل أنت هنا من أجل المؤتمر؟"
                 },
                 {
                     "who": "A",
-                    "en": "Yes, I am. Is this your first time here?",
-                    "ar": "نعم. هل هذه أول مرة لك هنا؟"
+                    "en": "Yes, I am. Excuse me, is this your first time here?",
+                    "ar": "نعم. لو سمحت، هل هذه أول مرة لك هنا؟"
                 },
                 {
                     "who": "B",
@@ -6131,33 +6131,33 @@ export const CORE: any = {
                 },
                 {
                     "who": "A",
-                    "en": "Nice to meet you, Marco. What do you do?",
-                    "ar": "سعيد بلقائك يا ماركو. ما عملك؟"
+                    "en": "Hi, Marco. Nice to meet you. What is your job?",
+                    "ar": "أهلًا يا ماركو. سعيد بلقائك. ما وظيفتك؟"
                 },
                 {
                     "who": "B",
-                    "en": "I'm an engineer. I work for a company in Milan.",
-                    "ar": "أنا مهندس. أعمل في شركة في ميلانو."
+                    "en": "I'm an engineer. My job is with a company in Milan.",
+                    "ar": "أنا مهندس. وظيفتي في شركة في ميلانو."
                 },
                 {
                     "who": "A",
-                    "en": "That is interesting. Is the city very different for you?",
-                    "ar": "هذا مثير للاهتمام. هل المدينة مختلفة جدًّا بالنسبة لك؟"
+                    "en": "That is interesting. And where do you live in Milan?",
+                    "ar": "هذا مثير للاهتمام. وأين تسكن في ميلانو؟"
                 },
                 {
                     "who": "B",
-                    "en": "Yes, it is. The city is beautiful.",
-                    "ar": "نعم، هي كذلك. المدينة جميلة."
+                    "en": "I live near the station, and the city is beautiful.",
+                    "ar": "أسكن قرب المحطة، والمدينة جميلة."
                 },
                 {
                     "who": "A",
-                    "en": "I agree. Well, see you later.",
-                    "ar": "أوافقك. حسنًا، أراك لاحقًا."
+                    "en": "I agree. Well, goodbye, and good luck on Thursday.",
+                    "ar": "أوافقك. حسنًا، مع السلامة، وحظًا سعيدًا الخميس."
                 },
                 {
                     "who": "B",
-                    "en": "See you. Have a nice day.",
-                    "ar": "أراك. أتمنى لك يومًا سعيدًا."
+                    "en": "Goodbye, and a good evening to you.",
+                    "ar": "مع السلامة، ومساء الخير لك."
                 }
             ],
             "note_ar": "الكتاب يقدّم نفس الموقف بصيغة «Are you English? I'm Italian?» مع علامات استفهام في غير موضعها. أعدنا كتابة الحوار بإنجليزية طبيعية ونفس المفردات."
