@@ -3,8 +3,6 @@
 # line or the card if the voice is deterministic and returns the same. The file is
 # the open count; delete the row when the clip is fixed and the allowance is gone.
 unit	clip	what_was_heard
-B2U11	B2U11-36-natural.mp3	turn down heard as turned down: a different form of the verb
-B2U11	B2U11-36-slow.mp3	turn down heard as turned down: a different form of the verb
 B2U14	D136-14-C.mp3	producer heard as producers: the plural is a different form
 B2U15	D140-14-A.mp3	returned heard as return: the past tense is lost
 B2U15	D140-15-B.mp3	price heard as prize: a different word with a different meaning

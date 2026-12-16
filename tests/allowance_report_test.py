@@ -72,9 +72,20 @@ if V.phon_words(V._punct('Then take five per cent.')) != V.phon_words(V._punct(V
     bad.append('control: the normaliser does not make 5% and five per cent agree')
 # A unit with more allowances than this is not the recogniser being unlucky.
 CAP = 15
-for u, n in per_unit.items():
-    if n > CAP:
-        bad.append('%s: %d allowance rows, over the cap of %d' % (u, n, CAP))
+
+
+def over_cap(counts, cap=CAP):
+    return ['%s: %d allowance rows, over the cap of %d' % (u, n, cap)
+            for u, n in sorted(counts.items()) if n > cap]
+
+
+for problem in over_cap(per_unit):
+    bad.append(problem)
+# Control: the cap must actually fail something, or a zero here proves nothing.
+if not over_cap({'B2U99': CAP + 1}):
+    bad.append('control: the per-unit cap did not fail an over-cap unit')
+if over_cap({'B2U99': CAP}):
+    bad.append('control: the per-unit cap failed a unit at the cap')
 # A defect is a different word heard: it may exist only while it is in the ledger.
 for path in sorted(glob.glob(os.path.join(ROOT, 'audio', '*', 'asr-allowances.tsv'))):
     for row in [l.rstrip('\n') for l in open(path, encoding='utf-8') if l.strip()][1:]:
