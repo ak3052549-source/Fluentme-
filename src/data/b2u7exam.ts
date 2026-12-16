@@ -69,7 +69,7 @@ export const B2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "One bakery ___ the bread twice a week.",
+        "prompt": "One bakery ___ us with forty loaves twice a week.",
         "options": [
             "supplies",
             "contributes",
@@ -112,7 +112,7 @@ export const B2U7_EXAM = [
         "options": [
             "The whole street comes together to clean the hall.",
             "The whole street comes together for clean the hall.",
-            "The whole street together comes to clean the hall.",
+            "The whole street comes together clean the hall.",
             "The whole street comes together to cleaning the hall."
         ],
         "answer": 0,

@@ -121,12 +121,12 @@ export const B2U16_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence uses **work in** correctly?",
+        "prompt": "Which sentence uses work in correctly?",
         "options": [
-            "Work in the new check before the release.",
-            "Work in the new check before the release it.",
-            "We worked in the release the check.",
-            "The check was worked in the release before."
+            "We worked in two extra checks before the release.",
+            "We worked in to two extra checks before the release.",
+            "We worked two extra checks in before the release it.",
+            "The two extra checks were worked in the release before."
         ],
         "answer": 0,
         "why": "Work in + the thing brought in, with no extra object."

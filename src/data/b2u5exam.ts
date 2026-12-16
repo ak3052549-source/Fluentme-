@@ -87,7 +87,7 @@ export const B2U5_EXAM = [
     {
         "kind": "grammar",
         "en": true,
-        "prompt": "Which sentence is correct after require?",
+        "prompt": "Which sentence follows the pattern require that + person + bare verb?",
         "options": [
             "The regulations require that every applicant attends the induction.",
             "The regulations require that every applicant attend the induction.",

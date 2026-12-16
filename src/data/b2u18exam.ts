@@ -148,7 +148,7 @@ export const B2U18_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, who pays for a damaged seal and who pays for a worn belt?",
+        "prompt": "In Listening 1, who pays for a damaged seal and who pays for a worn belt?",
         "options": [
             "The customer pays for the seal and the guarantee covers the belt.",
             "The guarantee covers both the seal and the worn belt this time.",

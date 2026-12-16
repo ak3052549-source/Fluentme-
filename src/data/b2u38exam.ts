@@ -30,7 +30,7 @@ export const B2U38_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ part is the second mile and nobody warns you.",
+        "prompt": "The ___ part is the second mile, where the path climbs and nobody warns you.",
         "options": [
             "narrow",
             "steep",

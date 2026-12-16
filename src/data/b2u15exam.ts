@@ -56,7 +56,7 @@ export const B2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is fine in the lab and useless in the heat.",
+        "prompt": "The ___ around the lid is fine in the lab, but water gets past it in the heat.",
         "options": [
             "seal",
             "engine",

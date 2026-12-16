@@ -17,7 +17,7 @@ export const B2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "She is ___ and she has done the job for a year without the title.",
+        "prompt": "She has the certificate and a year in the post, so she is fully ___ for it.",
         "options": [
             "qualified",
             "part-time",

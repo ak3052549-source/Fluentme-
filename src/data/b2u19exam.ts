@@ -142,7 +142,7 @@ export const B2U19_EXAM = [
             "She copied them from a summary instead of from the book itself."
         ],
         "answer": 0,
-        "why": "\"The catalogue says it is here, and the shelf says it is not.\" then \"Which edition does the catalogue list?\"",
+        "why": "\"The second, and the shelf has the first.\" The catalogue lists one edition and the shelf holds another, so the page numbers move.",
         "listenIndex": 1
     },
     {

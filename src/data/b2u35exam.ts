@@ -25,7 +25,7 @@ export const B2U35_EXAM = [
             "rough"
         ],
         "answer": 1,
-        "why": "Rice is sufficient at two kilos, and a dozen eggs covers the rest."
+        "why": "Sufficient means enough for what is needed; two kilos of rice is enough for nine people."
     },
     {
         "kind": "word",
@@ -64,7 +64,7 @@ export const B2U35_EXAM = [
             "ingredient"
         ],
         "answer": 1,
-        "why": "There will be an abundance of rice and no room in the fridge."
+        "why": "An abundance is more than enough of something: more bread than the kitchen can keep."
     },
     {
         "kind": "word",

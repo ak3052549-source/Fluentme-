@@ -43,7 +43,7 @@ export const B2U37_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is what the assessor will not pay for.",
+        "prompt": "The ___ is still wet three weeks after the water went, and the assessor will not pay for it.",
         "options": [
             "damp",
             "nail",
