@@ -15219,8 +15219,8 @@ var B2U5_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "There is a scanner behind you. Send them to the address in the guidelines.",
-				"ar": "هناك ماسح خلفك. أرسلها إلى العنوان المذكور في الإرشادات."
+				"en": "There is a scanner behind you. Correspond with the office by email after that.",
+				"ar": "هناك ماسح خلفك. تراسل المكتب بالبريد الإلكتروني بعد ذلك."
 			},
 			{
 				"who": "A",
@@ -86723,7 +86723,7 @@ var DLG_AUDIO = {
 	D111: "/assets/D111-CHWRdnLH.mp3",
 	D112: "/assets/D112-Br2tOVXm.mp3",
 	D113: "/assets/D113-DmY3nCZm.mp3",
-	D108: "/assets/D108-7aHRVBy6.mp3",
+	D108: "/assets/D108-BaS7Vbv8.mp3",
 	D109: "/assets/D109-BV2DZVhO.mp3",
 	D110: "/assets/D110-CU4MY2tW.mp3",
 	D105: "/assets/D105-DJTX4MNS.mp3",

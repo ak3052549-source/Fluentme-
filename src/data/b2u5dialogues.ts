@@ -56,8 +56,8 @@ export const B2U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "There is a scanner behind you. Send them to the address in the guidelines.",
-                "ar": "هناك ماسح خلفك. أرسلها إلى العنوان المذكور في الإرشادات."
+                "en": "There is a scanner behind you. Correspond with the office by email after that.",
+                "ar": "هناك ماسح خلفك. تراسل المكتب بالبريد الإلكتروني بعد ذلك."
             },
             {
                 "who": "A",
