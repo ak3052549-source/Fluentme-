@@ -88,6 +88,43 @@ def unit_lines(n):
     return out
 
 
+
+def grammar_lines(n):
+    """One grammar box, in full, with its unit and its order."""
+    unit = 'b2u%d' % n
+    up = unit.upper()
+    path = os.path.join(DATA, '%sgrammar.ts' % unit)
+    if not os.path.exists(path):
+        return []
+    out = []
+    for g in payload(path):
+        out.append('===== GRAMMAR %s  %s  %s  (unit %s, order %d)'
+                   % (g['id'], g['title_en'], g['title_ar'], g['unit'], g['order']))
+        out.append('%s grammar %s guide before practice: %s'
+                   % (unit, g['id'], 'yes' if g.get('guide_before_practice') else 'no'))
+        out.append('%s grammar %s rule (Arabic): %s' % (unit, g['id'], g['rule_ar']))
+        for form in g.get('forms') or []:
+            out.append('%s grammar %s form %s: %s'
+                       % (unit, g['id'], form.get('label', ''), form.get('example', '')))
+        for i, ex in enumerate(g.get('examples') or [], 1):
+            out.append('%s grammar %s example %d: %s' % (unit, g['id'], i, ex))
+        if g.get('common_mistake_ar'):
+            for line in g['common_mistake_ar'].splitlines():
+                if line.strip():
+                    out.append('%s grammar %s common mistake: %s' % (unit, g['id'], line.strip()))
+        for i, ex in enumerate(g.get('exercises') or [], 1):
+            out.append('%s grammar %s exercise %d (%s): %s'
+                       % (unit, g['id'], i, ex.get('kind', ''), ex.get('q', '')))
+            for j, opt in enumerate(ex.get('options') or []):
+                out.append('%s grammar %s exercise %d option %s: %s'
+                           % (unit, g['id'], i, 'ABCD'[j], opt))
+            if 'answer' in ex:
+                ans = ex['answer']
+                out.append('%s grammar %s exercise %d answer: %s'
+                           % (unit, g['id'], i, ans if isinstance(ans, str) else 'ABCD'[ans]))
+    return out
+
+
 def head(rev):
     r = subprocess.run(['git', 'rev-parse', '--short', rev], cwd=ROOT,
                        capture_output=True, text=True)
@@ -100,10 +137,21 @@ def main():
     ap.add_argument('--out', default='/downloads')
     ap.add_argument('--size', type=int, default=8)
     ap.add_argument('--units', type=int, default=40)
+    ap.add_argument('--grammar', action='store_true',
+                    help='one packet of every grammar box instead of the unit packets')
     a = ap.parse_args()
     rev = head(a.rev)
     built = datetime.datetime.now(TZ).strftime('%Y-%m-%d %H:%M %Z')
     paths = []
+    if a.grammar:
+        lines = ['===== PACKET GRAMMAR B2U1-B2U%d  built from %s at %s  (commit %s)'
+                 % (a.units, rev, built, rev)]
+        for n in range(1, a.units + 1):
+            lines.extend(grammar_lines(n))
+        path = os.path.join(a.out, 'b2-packet-grammar-v7.txt')
+        io.open(path, 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+        print(path)
+        return 0
     for start in range(1, a.units + 1, a.size):
         end = min(start + a.size - 1, a.units)
         lines = ['===== PACKET B2U%d-B2U%d  built from %s at %s  (commit %s)'
