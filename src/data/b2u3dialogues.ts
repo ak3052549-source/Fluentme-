@@ -180,7 +180,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I know my commute makes it awkward. When I work late, I am the noisy one.",
-                "ar": "أعرف أن تنقّلي إلى العمل يجعل الأمر محرجًا. أكون أنا المزعجة."
+                "ar": "أعرف أن تنقّلي إلى العمل يجعل الأمر محرجًا. حين أعمل متأخرًا، أكون أنا المزعجة."
             },
             {
                 "who": "B",
