@@ -1,643 +1,643 @@
 {
- "unit": "B2U38",
- "word_clips": [
-  {
-   "file": "public/wordaudio/B2U38-1-natural.mp3",
-   "text": "option",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɑːpʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U38-1-slow.mp3",
-   "text": "option",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɑːpʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U38-2-natural.mp3",
-   "text": "disagreement",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˌɪsɐɡɹˈiːmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U38-2-slow.mp3",
-   "text": "disagreement",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˌɪsɐɡɹˈiːmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U38-3-natural.mp3",
-   "text": "enthusiastic",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɛnθˌuːziˈæstɪk"
-  },
-  {
-   "file": "public/wordaudio/B2U38-3-slow.mp3",
-   "text": "enthusiastic",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɛnθˌuːziˈæstɪk"
-  },
-  {
-   "file": "public/wordaudio/B2U38-4-natural.mp3",
-   "text": "brochure",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bɹoʊʃˈʊɹr"
-  },
-  {
-   "file": "public/wordaudio/B2U38-4-slow.mp3",
-   "text": "brochure",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bɹoʊʃˈʊɹr"
-  },
-  {
-   "file": "public/wordaudio/B2U38-5-natural.mp3",
-   "text": "forecast",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fˈɔːɹkæst"
-  },
-  {
-   "file": "public/wordaudio/B2U38-5-slow.mp3",
-   "text": "forecast",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fˈɔːɹkæst"
-  },
-  {
-   "file": "public/wordaudio/B2U38-6-natural.mp3",
-   "text": "instruct",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪnstɹˈʌkt"
-  },
-  {
-   "file": "public/wordaudio/B2U38-6-slow.mp3",
-   "text": "instruct",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪnstɹˈʌkt"
-  },
-  {
-   "file": "public/wordaudio/B2U38-7-natural.mp3",
-   "text": "come along",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈʌm ɐlˈɔŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-7-slow.mp3",
-   "text": "come along",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈʌm ɐlˈɔŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-8-natural.mp3",
-   "text": "trail",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tɹˈeɪl"
-  },
-  {
-   "file": "public/wordaudio/B2U38-8-slow.mp3",
-   "text": "trail",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tɹˈeɪl"
-  },
-  {
-   "file": "public/wordaudio/B2U38-9-natural.mp3",
-   "text": "steep",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈiːp"
-  },
-  {
-   "file": "public/wordaudio/B2U38-9-slow.mp3",
-   "text": "steep",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈiːp"
-  },
-  {
-   "file": "public/wordaudio/B2U38-10-natural.mp3",
-   "text": "mile",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈaɪl"
-  },
-  {
-   "file": "public/wordaudio/B2U38-10-slow.mp3",
-   "text": "mile",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈaɪl"
-  },
-  {
-   "file": "public/wordaudio/B2U38-11-natural.mp3",
-   "text": "toll",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈoʊl"
-  },
-  {
-   "file": "public/wordaudio/B2U38-11-slow.mp3",
-   "text": "toll",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈoʊl"
-  },
-  {
-   "file": "public/wordaudio/B2U38-12-natural.mp3",
-   "text": "carpool",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈɑːɹpuːl"
-  },
-  {
-   "file": "public/wordaudio/B2U38-12-slow.mp3",
-   "text": "carpool",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈɑːɹpuːl"
-  },
-  {
-   "file": "public/wordaudio/B2U38-13-natural.mp3",
-   "text": "get in",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɡɛt ˈɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U38-13-slow.mp3",
-   "text": "get in",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɡɛt ˈɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U38-14-natural.mp3",
-   "text": "viewpoint",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "vjˈuːpɔɪnt"
-  },
-  {
-   "file": "public/wordaudio/B2U38-14-slow.mp3",
-   "text": "viewpoint",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "vjˈuːpɔɪnt"
-  },
-  {
-   "file": "public/wordaudio/B2U38-15-natural.mp3",
-   "text": "cliff",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "klˈɪf"
-  },
-  {
-   "file": "public/wordaudio/B2U38-15-slow.mp3",
-   "text": "cliff",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "klˈɪf"
-  },
-  {
-   "file": "public/wordaudio/B2U38-16-natural.mp3",
-   "text": "stream",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stɹˈiːm"
-  },
-  {
-   "file": "public/wordaudio/B2U38-16-slow.mp3",
-   "text": "stream",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stɹˈiːm"
-  },
-  {
-   "file": "public/wordaudio/B2U38-17-natural.mp3",
-   "text": "pond",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˈɑːnd"
-  },
-  {
-   "file": "public/wordaudio/B2U38-17-slow.mp3",
-   "text": "pond",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˈɑːnd"
-  },
-  {
-   "file": "public/wordaudio/B2U38-18-natural.mp3",
-   "text": "wildlife",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈaɪldlaɪf"
-  },
-  {
-   "file": "public/wordaudio/B2U38-18-slow.mp3",
-   "text": "wildlife",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈaɪldlaɪf"
-  },
-  {
-   "file": "public/wordaudio/B2U38-19-natural.mp3",
-   "text": "outskirts",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈaʊtskɜːts"
-  },
-  {
-   "file": "public/wordaudio/B2U38-19-slow.mp3",
-   "text": "outskirts",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈaʊtskɜːts"
-  },
-  {
-   "file": "public/wordaudio/B2U38-20-natural.mp3",
-   "text": "muddy",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈʌdi"
-  },
-  {
-   "file": "public/wordaudio/B2U38-20-slow.mp3",
-   "text": "muddy",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈʌdi"
-  },
-  {
-   "file": "public/wordaudio/B2U38-21-natural.mp3",
-   "text": "freezing",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fɹˈiːzɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-21-slow.mp3",
-   "text": "freezing",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fɹˈiːzɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-22-natural.mp3",
-   "text": "thirst",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "θˈɜːst"
-  },
-  {
-   "file": "public/wordaudio/B2U38-22-slow.mp3",
-   "text": "thirst",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "θˈɜːst"
-  },
-  {
-   "file": "public/wordaudio/B2U38-23-natural.mp3",
-   "text": "hunger",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˈʌŋɡɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-23-slow.mp3",
-   "text": "hunger",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˈʌŋɡɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-24-natural.mp3",
-   "text": "tiring",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈaɪɚɹɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-24-slow.mp3",
-   "text": "tiring",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈaɪɚɹɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-25-natural.mp3",
-   "text": "packing",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˈækɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-25-slow.mp3",
-   "text": "packing",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˈækɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-26-natural.mp3",
-   "text": "unpack",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ʌnpˈæk"
-  },
-  {
-   "file": "public/wordaudio/B2U38-26-slow.mp3",
-   "text": "unpack",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ʌnpˈæk"
-  },
-  {
-   "file": "public/wordaudio/B2U38-27-natural.mp3",
-   "text": "stopover",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈɑːpoʊvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-27-slow.mp3",
-   "text": "stopover",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈɑːpoʊvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-28-natural.mp3",
-   "text": "refresh",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹᵻfɹˈɛʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-28-slow.mp3",
-   "text": "refresh",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹᵻfɹˈɛʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-29-natural.mp3",
-   "text": "fetch",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fˈɛtʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-29-slow.mp3",
-   "text": "fetch",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fˈɛtʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U38-30-natural.mp3",
-   "text": "farewell",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fɛɹwˈɛl"
-  },
-  {
-   "file": "public/wordaudio/B2U38-30-slow.mp3",
-   "text": "farewell",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fɛɹwˈɛl"
-  },
-  {
-   "file": "public/wordaudio/B2U38-31-natural.mp3",
-   "text": "handshake",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˈændʃeɪk"
-  },
-  {
-   "file": "public/wordaudio/B2U38-31-slow.mp3",
-   "text": "handshake",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˈændʃeɪk"
-  },
-  {
-   "file": "public/wordaudio/B2U38-32-natural.mp3",
-   "text": "slip",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "slˈɪp"
-  },
-  {
-   "file": "public/wordaudio/B2U38-32-slow.mp3",
-   "text": "slip",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "slˈɪp"
-  },
-  {
-   "file": "public/wordaudio/B2U38-33-natural.mp3",
-   "text": "show up",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ʃˈoʊ ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U38-33-slow.mp3",
-   "text": "show up",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ʃˈoʊ ˈʌp"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/B2U38S-1-sentence.mp3",
-   "text": "The first option is the lake and the second is the hill.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-2-sentence.mp3",
-   "text": "The disagreement was about the meeting point and it lasted a week.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-3-sentence.mp3",
-   "text": "He was enthusiastic until somebody said six in the morning.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-4-sentence.mp3",
-   "text": "The brochure says two hours and the trail says four.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-5-sentence.mp3",
-   "text": "The forecast for Saturday has changed twice already.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-6-sentence.mp3",
-   "text": "Instruct the drivers before the day, not in the car park.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-7-sentence.mp3",
-   "text": "Two more want to come along and there is one seat.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-8-sentence.mp3",
-   "text": "The trail starts behind the farm and ends at the cliff.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-9-sentence.mp3",
-   "text": "The steep part is the second mile and nobody warns you.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-10-sentence.mp3",
-   "text": "Eight miles in a plan is eleven miles with children.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-11-sentence.mp3",
-   "text": "The toll is four pounds and the queue for it is twenty minutes.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-12-sentence.mp3",
-   "text": "We carpool from the station at seven.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-13-sentence.mp3",
-   "text": "Get in and shut the door, the ferry will not wait.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-14-sentence.mp3",
-   "text": "The viewpoint is a hundred metres past the gate and worth all of them.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-15-sentence.mp3",
-   "text": "The path stops at the cliff and the fence stops before it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-16-sentence.mp3",
-   "text": "The stream was a step in July and a problem in March.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-17-sentence.mp3",
-   "text": "The pond cost us an hour and gave us the best photograph.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-18-sentence.mp3",
-   "text": "The wildlife is the reason for the rules on the gate.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-19-sentence.mp3",
-   "text": "The car park is on the outskirts and the map starts there.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-20-sentence.mp3",
-   "text": "The muddy half of the trail took the other half of the day.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-21-sentence.mp3",
-   "text": "It was freezing at seven and warm by eleven.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-22-sentence.mp3",
-   "text": "Thirst decides the second stop more than the timetable does.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-23-sentence.mp3",
-   "text": "Hunger moved the picnic an hour earlier than the plan.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-24-sentence.mp3",
-   "text": "The last mile is the tiring one and it is also the quietest.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-25-sentence.mp3",
-   "text": "The packing took ten minutes and the forgetting took the day.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-26-sentence.mp3",
-   "text": "Unpack the bag and count what came back unopened.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-27-sentence.mp3",
-   "text": "The stopover at the village is not optional in August.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-28-sentence.mp3",
-   "text": "Twenty minutes in the shade refreshed everybody.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-29-sentence.mp3",
-   "text": "Somebody has to fetch the one who went back for the camera.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-30-sentence.mp3",
-   "text": "The farewell was four words and a hand on the shoulder.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-31-sentence.mp3",
-   "text": "A handshake and a photograph is the whole ceremony.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-32-sentence.mp3",
-   "text": "He slipped on the bridge and the flask went into the stream.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U38S-33-sentence.mp3",
-   "text": "Two people showed up at six with no bag and no shoes.",
-   "voice": "af_heart"
-  }
- ],
- "dialogues": [],
- "engine": "kokoro",
- "voice": "af_heart",
- "slots": [
-  "natural",
-  "slow",
-  "sentence"
- ]
+    "unit": "B2U38",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U38-1-natural.mp3",
+            "text": "option",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːpʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U38-1-slow.mp3",
+            "text": "option",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːpʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U38-2-natural.mp3",
+            "text": "disagreement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌɪsɐɡɹˈiːmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U38-2-slow.mp3",
+            "text": "disagreement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌɪsɐɡɹˈiːmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U38-3-natural.mp3",
+            "text": "enthusiastic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛnθˌuːziˈæstɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U38-3-slow.mp3",
+            "text": "enthusiastic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛnθˌuːziˈæstɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U38-4-natural.mp3",
+            "text": "brochure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹoʊʃˈʊɹr"
+        },
+        {
+            "file": "public/wordaudio/B2U38-4-slow.mp3",
+            "text": "brochure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹoʊʃˈʊɹr"
+        },
+        {
+            "file": "public/wordaudio/B2U38-5-natural.mp3",
+            "text": "forecast",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːɹkæst"
+        },
+        {
+            "file": "public/wordaudio/B2U38-5-slow.mp3",
+            "text": "forecast",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːɹkæst"
+        },
+        {
+            "file": "public/wordaudio/B2U38-6-natural.mp3",
+            "text": "instruct",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnstɹˈʌkt"
+        },
+        {
+            "file": "public/wordaudio/B2U38-6-slow.mp3",
+            "text": "instruct",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnstɹˈʌkt"
+        },
+        {
+            "file": "public/wordaudio/B2U38-7-natural.mp3",
+            "text": "come along",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌm ɐlˈɔŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-7-slow.mp3",
+            "text": "come along",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌm ɐlˈɔŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-8-natural.mp3",
+            "text": "trail",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U38-8-slow.mp3",
+            "text": "trail",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U38-9-natural.mp3",
+            "text": "steep",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈiːp"
+        },
+        {
+            "file": "public/wordaudio/B2U38-9-slow.mp3",
+            "text": "steep",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈiːp"
+        },
+        {
+            "file": "public/wordaudio/B2U38-10-natural.mp3",
+            "text": "mile",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈaɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U38-10-slow.mp3",
+            "text": "mile",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈaɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U38-11-natural.mp3",
+            "text": "toll",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈoʊl"
+        },
+        {
+            "file": "public/wordaudio/B2U38-11-slow.mp3",
+            "text": "toll",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈoʊl"
+        },
+        {
+            "file": "public/wordaudio/B2U38-12-natural.mp3",
+            "text": "carpool",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːɹpuːl"
+        },
+        {
+            "file": "public/wordaudio/B2U38-12-slow.mp3",
+            "text": "carpool",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːɹpuːl"
+        },
+        {
+            "file": "public/wordaudio/B2U38-13-natural.mp3",
+            "text": "get in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɛt ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U38-13-slow.mp3",
+            "text": "get in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɛt ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U38-14-natural.mp3",
+            "text": "viewpoint",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vjˈuːpɔɪnt"
+        },
+        {
+            "file": "public/wordaudio/B2U38-14-slow.mp3",
+            "text": "viewpoint",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vjˈuːpɔɪnt"
+        },
+        {
+            "file": "public/wordaudio/B2U38-15-natural.mp3",
+            "text": "cliff",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈɪf"
+        },
+        {
+            "file": "public/wordaudio/B2U38-15-slow.mp3",
+            "text": "cliff",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈɪf"
+        },
+        {
+            "file": "public/wordaudio/B2U38-16-natural.mp3",
+            "text": "stream",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɹˈiːm"
+        },
+        {
+            "file": "public/wordaudio/B2U38-16-slow.mp3",
+            "text": "stream",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɹˈiːm"
+        },
+        {
+            "file": "public/wordaudio/B2U38-17-natural.mp3",
+            "text": "pond",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɑːnd"
+        },
+        {
+            "file": "public/wordaudio/B2U38-17-slow.mp3",
+            "text": "pond",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɑːnd"
+        },
+        {
+            "file": "public/wordaudio/B2U38-18-natural.mp3",
+            "text": "wildlife",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈaɪldlaɪf"
+        },
+        {
+            "file": "public/wordaudio/B2U38-18-slow.mp3",
+            "text": "wildlife",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈaɪldlaɪf"
+        },
+        {
+            "file": "public/wordaudio/B2U38-19-natural.mp3",
+            "text": "outskirts",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaʊtskɜːts"
+        },
+        {
+            "file": "public/wordaudio/B2U38-19-slow.mp3",
+            "text": "outskirts",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaʊtskɜːts"
+        },
+        {
+            "file": "public/wordaudio/B2U38-20-natural.mp3",
+            "text": "muddy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈʌdi"
+        },
+        {
+            "file": "public/wordaudio/B2U38-20-slow.mp3",
+            "text": "muddy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈʌdi"
+        },
+        {
+            "file": "public/wordaudio/B2U38-21-natural.mp3",
+            "text": "freezing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹˈiːzɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-21-slow.mp3",
+            "text": "freezing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹˈiːzɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-22-natural.mp3",
+            "text": "thirst",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "θˈɜːst"
+        },
+        {
+            "file": "public/wordaudio/B2U38-22-slow.mp3",
+            "text": "thirst",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "θˈɜːst"
+        },
+        {
+            "file": "public/wordaudio/B2U38-23-natural.mp3",
+            "text": "hunger",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈʌŋɡɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-23-slow.mp3",
+            "text": "hunger",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈʌŋɡɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-24-natural.mp3",
+            "text": "tiring",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈaɪɚɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-24-slow.mp3",
+            "text": "tiring",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈaɪɚɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-25-natural.mp3",
+            "text": "packing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈækɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-25-slow.mp3",
+            "text": "packing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈækɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-26-natural.mp3",
+            "text": "unpack",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnpˈæk"
+        },
+        {
+            "file": "public/wordaudio/B2U38-26-slow.mp3",
+            "text": "unpack",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnpˈæk"
+        },
+        {
+            "file": "public/wordaudio/B2U38-27-natural.mp3",
+            "text": "stopover",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɑːpoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-27-slow.mp3",
+            "text": "stopover",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɑːpoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-28-natural.mp3",
+            "text": "refresh",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻfɹˈɛʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-28-slow.mp3",
+            "text": "refresh",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻfɹˈɛʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-29-natural.mp3",
+            "text": "fetch",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɛtʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-29-slow.mp3",
+            "text": "fetch",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɛtʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U38-30-natural.mp3",
+            "text": "farewell",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɛɹwˈɛl"
+        },
+        {
+            "file": "public/wordaudio/B2U38-30-slow.mp3",
+            "text": "farewell",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɛɹwˈɛl"
+        },
+        {
+            "file": "public/wordaudio/B2U38-31-natural.mp3",
+            "text": "handshake",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈændʃeɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U38-31-slow.mp3",
+            "text": "handshake",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈændʃeɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U38-32-natural.mp3",
+            "text": "slip",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "slˈɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U38-32-slow.mp3",
+            "text": "slip",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "slˈɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U38-33-natural.mp3",
+            "text": "show up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈoʊ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U38-33-slow.mp3",
+            "text": "show up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈoʊ ˈʌp"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U38S-1-sentence.mp3",
+            "text": "The first option is the lake and the second is the hill.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-2-sentence.mp3",
+            "text": "The disagreement was about the meeting point and it lasted a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-3-sentence.mp3",
+            "text": "He was enthusiastic until somebody said six in the morning.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-4-sentence.mp3",
+            "text": "The brochure says two hours and the trail says four.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-5-sentence.mp3",
+            "text": "The forecast for Saturday has changed twice already.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-6-sentence.mp3",
+            "text": "Instruct the drivers before the day, not in the car park.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-7-sentence.mp3",
+            "text": "Two more want to come along and there is one seat.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-8-sentence.mp3",
+            "text": "The trail starts behind the farm and ends at the cliff.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-9-sentence.mp3",
+            "text": "The steep part is the second mile and nobody warns you.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-10-sentence.mp3",
+            "text": "Eight miles in a plan is eleven miles with children.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-11-sentence.mp3",
+            "text": "The toll is four pounds and the queue for it is twenty minutes.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-12-sentence.mp3",
+            "text": "We carpool from the station at seven.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-13-sentence.mp3",
+            "text": "Get in and shut the door, the ferry will not wait.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-14-sentence.mp3",
+            "text": "The viewpoint is a hundred metres past the gate and worth all of them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-15-sentence.mp3",
+            "text": "The path stops at the cliff and the fence stops before it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-16-sentence.mp3",
+            "text": "The stream was a step in July and a problem in March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-17-sentence.mp3",
+            "text": "The pond cost us an hour and gave us the best photograph.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-18-sentence.mp3",
+            "text": "The wildlife is the reason for the rules on the gate.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-19-sentence.mp3",
+            "text": "The car park is on the outskirts and the map starts there.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-20-sentence.mp3",
+            "text": "The muddy half of the trail took the other half of the day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-21-sentence.mp3",
+            "text": "It was freezing at seven and warm by eleven.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-22-sentence.mp3",
+            "text": "Thirst decides the second stop more than the timetable does.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-23-sentence.mp3",
+            "text": "Hunger moved the picnic an hour earlier than the plan.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-24-sentence.mp3",
+            "text": "The last mile is the tiring one and it is also the quietest.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-25-sentence.mp3",
+            "text": "The packing took ten minutes and the forgetting took the day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-26-sentence.mp3",
+            "text": "Unpack the bag and count what came back unopened.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-27-sentence.mp3",
+            "text": "The stopover at the village is not optional in August.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-28-sentence.mp3",
+            "text": "Twenty minutes in the shade refreshed everybody.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-29-sentence.mp3",
+            "text": "Somebody has to fetch the one who went back for the camera.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-30-sentence.mp3",
+            "text": "The farewell was four words and a hand on the shoulder.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-31-sentence.mp3",
+            "text": "A handshake and a photograph are the whole ceremony.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-32-sentence.mp3",
+            "text": "He slipped on the bridge and the flask went into the stream.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U38S-33-sentence.mp3",
+            "text": "Two people showed up at six with no bag and no shoes.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }

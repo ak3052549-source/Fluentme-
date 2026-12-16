@@ -82,7 +82,7 @@ export const B2U33_EXAM = [
     {
         "kind": "grammar",
         "en": true,
-        "prompt": "Which sentence concedes something that does not change the outcome?",
+        "prompt": "Which sentence concedes a case that may never happen?",
         "options": [
             "If every volunteer comes, we can take forty tonight as planned.",
             "Even though the volunteers came, we took forty tonight without them.",

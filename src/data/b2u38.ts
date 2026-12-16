@@ -337,7 +337,7 @@ export const B2U38 = [
         "en": "handshake",
         "pos": "اسم",
         "sense": "what a group does at the end instead of a speech",
-        "ex_en": "A handshake and a photograph is the whole ceremony.",
+        "ex_en": "A handshake and a photograph are the whole ceremony.",
         "ex_ar": "مصافحة وصورة هما المراسم كلها.",
         "section": "B2U38S5",
         "src": "open-profile-selection"

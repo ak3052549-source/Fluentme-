@@ -103,7 +103,7 @@ export const B2U35_EXAM = [
             "None guests eat meat."
         ],
         "answer": 2,
-        "why": "none of + the, and the verb is plural in this sense."
+        "why": "None of takes of + the + a plural noun, and the verb may be singular or plural."
     },
     {
         "kind": "pattern",
