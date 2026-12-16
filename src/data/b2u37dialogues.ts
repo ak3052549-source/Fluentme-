@@ -31,7 +31,7 @@ export const B2U37_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "A comparison of four quotes, and two of them decline to cover the shed.",
+                "en": "A comparison of four quotes, and two of them refuse to cover the shed.",
                 "ar": "مقارنة بين أربعة عروض، واثنان منها يرفضان تغطية السقيفة."
             },
             {
@@ -190,7 +190,7 @@ export const B2U37_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "So we photograph the landing, the loft and the shed.",
+                "en": "So we photograph it: the landing, the loft and the shed.",
                 "ar": "إذن نصوّر بسطة السلّم والعلّية والسقيفة."
             },
             {

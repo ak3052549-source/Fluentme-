@@ -121,7 +121,7 @@ _The water office at seven in the morning, and the level has dropped further ove
 7. Hoda: The tankers can carry the difference for two weeks, not four. | الصهاريج تستطيع حمل الفرق أسبوعين، لا أربعة.
 8. Adel: Then we ramp up the deliveries from Monday and see. | إذن نرفع التوصيلات بسرعة من الاثنين ونرى.
 9. Hoda: And the canal? | والترعة؟
-10. Adel: The canal loses more to the sides than to the fields. | الترعة تفقد في الجوانب أكثر مما تفقد في الحقول.
+10. Adel: The canal loses more at the edges than in the fields. | الترعة تفقد في الجوانب أكثر مما تفقد في الحقول.
 11. Hoda: Lining six kilometres takes a year and a budget we do not have. | تبطين ستة كيلومترات يأخذ سنة وميزانية لا نملكها.
 12. Adel: It takes a year and it saves a fifth every year after that. | يأخذ سنة ويوفّر خُمسًا كل سنة بعدها.
 13. Hoda: Meanwhile the soil dries and the wheat comes up short. | وفي هذه الأثناء تجفّ التربة ويأتي القمح قصيرًا.

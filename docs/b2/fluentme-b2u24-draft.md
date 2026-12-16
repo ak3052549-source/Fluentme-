@@ -118,7 +118,7 @@ _Monday, a theatre foyer, and a tape measure on the floor._
 14. Manager: What do you want exactly? | وماذا تريدين بالضبط؟
 15. Nadia: One door that is open at eight, and a width of ninety. | باب واحد مفتوح في الثامنة، وعرض تسعين.
 16. Manager: The door can be open. The width is a builder. | يمكن أن يكون الباب مفتوحًا. أما العرض فبَنّاء.
-17. Nadia: Then the door open this week and the builder this year. | إذن الباب هذا الأسبوع والبَنّاء هذا العام.
+17. Nadia: Then the door this week and the builder this year. | إذن الباب هذا الأسبوع والبَنّاء هذا العام.
 18. Manager: That is two promises. | هذان وعدان.
 19. Nadia: That is one promise in two parts, and I am writing both down. | هذا وعد واحد في جزأين، وأنا أكتب الاثنين.
 20. Manager: Write them down, and send the letter to me, not the office. | اكتبيهما، وأرسلي الرسالة إليّ، لا إلى المكتب.

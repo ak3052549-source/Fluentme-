@@ -118,12 +118,12 @@ _Thursday, a school hall, forty chairs and nine people in them._
 11. Hana: I wrote a letter. | أنا كتبت رسالة.
 12. Tarek: Then you have done more than the four hundred. | إذن فعلتِ أكثر من الأربعمئة.
 13. Hana: What is the scheme actually for? | ما المشروع في الحقيقة؟
-14. Tarek: A car park for the station, and the road closed on Sundays so the market can breathe. | موقف سيارات للمحطة، وإغلاق الطريق أيام الأحد ليتنفّس السوق.
+14. Tarek: A car park for the station, and the road closed every Sunday so the market can breathe. | موقف سيارات للمحطة، وإغلاق الطريق أيام الأحد ليتنفّس السوق.
 15. Hana: The market has breathed on that road for sixty years. | السوق يتنفّس على ذلك الطريق ستين سنة.
 16. Tarek: The market has parked on the pavement for sixty years, and one wheelchair has to get through. | السوق يركن على الرصيف ستين سنة، وكرسي متحرّك واحد يجب أن يمرّ.
 17. Hana: That is the first good argument I have heard tonight. | هذه أول حجة جيدة أسمعها الليلة.
 18. Tarek: It is the only one I have. The rest is budget. | إنها الحجة الوحيدة عندي. والباقي ميزانية.
-19. Hana: And if the nine say no? | وإن قال التسعة لا؟
+19. Hana: And if the nine of them say no? | وإن قال التسعة لا؟
 20. Tarek: Then the scheme goes to the ballot anyway, and the four hundred decide with their feet. | إذن يذهب المشروع إلى الاقتراع على أي حال، ويقرّر الأربعمئة بأقدامهم.
 
 ### Listening 2 | الاقتراع (21 turns)

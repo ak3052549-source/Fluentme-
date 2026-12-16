@@ -174,8 +174,8 @@ _Friday, the workshop, and the question is not whether the repair works but whet
 11. Dalia: What about the gear? | وماذا عن الترس؟
 12. Karim: Steel in every unit, and the price goes up three pounds. | صلب في كل جهاز، ويرتفع السعر ثلاثة جنيهات.
 13. Dalia: Three pounds on forty units is a hundred and twenty. | ثلاثة جنيهات على أربعين جهازًا مئة وعشرون.
-14. Karim: And a returned unit costs us eighty. Two returns and we lose. | والجهاز المرتجع يكلّفنا ثمانين. مرتجعان ونخسر.
-15. Dalia: Then steel, and I will write it in the price. | إذن الصلب، وأنا سأكتبه في السعر.
+14. Karim: And a unit that comes back costs us eighty. Two of them and we lose. | والجهاز المرتجع يكلّفنا ثمانين. مرتجعان ونخسر.
+15. Dalia: Then steel, and I will put the cost in the quote. | إذن الصلب، وأنا سأكتبه في السعر.
 16. Karim: The buyer will ask why. | المشتري سيسأل لماذا.
 17. Dalia: Because a plastic gear strips in the heat, and we have the photographs. | لأن الترس البلاستيكي يتآكل في الحرّ، وعندنا الصور.
 18. Karim: And the cable? The short one? | والكابل؟ القصير؟

@@ -40,7 +40,7 @@ export const B2U20_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And the photograph?",
+                "en": "And what about the photograph?",
                 "ar": "والصورة؟"
             },
             {

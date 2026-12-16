@@ -184,7 +184,7 @@ export const B2U14_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "The producer said the season was short this year.",
+                "en": "The producer told us the season was short this year.",
                 "ar": "قال المنتِج إن الموسم كان قصيرًا هذا العام."
             },
             {

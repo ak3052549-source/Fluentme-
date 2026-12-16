@@ -108,7 +108,7 @@ _Monday morning, a newsroom, and a headline nobody can stand behind._
 4. Tarek: It is not incorrect. Four hundred is thousands if you round up twice. | ليس غير صحيح. أربع مئة تصير آلافًا إن قرّبت مرتين.
 5. Mariam: It is reported that the crowd was in the thousands, and the report is us. | يُذكر أن الحشد كان بالآلاف، والتقرير هو نحن.
 6. Tarek: That is how it is said everywhere by lunch. | هكذا يُقال في كل مكان قبل الغداء.
-7. Mariam: And the photograph? | والصورة؟
+7. Mariam: And what about the photograph? | والصورة؟
 8. Tarek: Forty people, and the photographer was standing at the front. | أربعون شخصًا، وكان المصوّر يقف في المقدّمة.
 9. Mariam: So the clip is honest and the words are not. | إذن المقطع صادق والكلمات ليست كذلك.
 10. Tarek: The clip is eleven seconds of a two-hour morning. | المقطع إحدى عشرة ثانية من صباح من ساعتين.

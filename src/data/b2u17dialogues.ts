@@ -55,7 +55,7 @@ export const B2U17_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The canal loses more to the sides than to the fields.",
+                "en": "The canal loses more at the edges than in the fields.",
                 "ar": "الترعة تفقد في الجوانب أكثر مما تفقد في الحقول."
             },
             {

@@ -76,7 +76,7 @@ export const B2U30_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A car park for the station, and the road closed on Sundays so the market can breathe.",
+                "en": "A car park for the station, and the road closed every Sunday so the market can breathe.",
                 "ar": "موقف سيارات للمحطة، وإغلاق الطريق أيام الأحد ليتنفّس السوق."
             },
             {
@@ -101,7 +101,7 @@ export const B2U30_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And if the nine say no?",
+                "en": "And if the nine of them say no?",
                 "ar": "وإن قال التسعة لا؟"
             },
             {

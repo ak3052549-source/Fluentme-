@@ -74,15 +74,21 @@ def write_allowances(rows):
                 if not row.strip():
                     continue
                 cells = row.split('\t')
-                if len(cells) >= 4 and cells[3] == 'word':
+                # The word verifier owns its own rows; this writer merges into
+                # the same file without erasing them.
+                if len(cells) >= 6 and cells[5].split(';')[0].strip() == 'word':
                     kept.append(row)
         with open(path, 'w', encoding='utf-8') as fh:
-            fh.write('clip\texpected\theard\tsource\treason\n')
+            fh.write('unit\tclip\texpected\theard\tphonemes\twhy\n')
             for row in kept:
                 fh.write(row + '\n')
             for name, expected, heard in items:
-                fh.write('%s\t%s\t%s\tdialogue\t%s\n'
-                         % (name, expected, heard, V.allowance_reason(expected, heard)))
+                head, _, note = heard.partition(' | ')
+                phonemes = note or 'no phoneme differs: the transcript matches the text'
+                reason = V.allowance_reason(expected, head)
+                kind = 'notation' if reason == 'notation' else 'homophone'
+                fh.write('%s\t%s\t%s\t%s\t%s\tdialogue; %s; the recogniser, not the voice\n'
+                         % (unit.upper(), name, expected, head, phonemes, kind))
         print('allowance written to %s (%d dialogue row(s))' % (path, len(items)))
 
 

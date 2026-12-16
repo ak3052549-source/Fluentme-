@@ -136,7 +136,7 @@ _Wednesday, a therapy room, and a list on the wall with six weeks on it._
 5. Nadia: Then why does it hurt more than last week? | إذن لماذا يؤلم أكثر من الأسبوع الماضي؟
 6. Tarek: Because last week you were doing nothing, and this week you are doing the work. Sore is not the same as damaged. | لأنك الأسبوع الماضي كنت لا تفعلين شيئًا، وهذا الأسبوع تؤدين العمل. المؤلم عند اللمس ليس كالتالف.
 7. Nadia: How do I tell the difference? | كيف أفرّق بينهما؟
-8. Tarek: Sore arrives the next day and leaves in two. Damaged arrives at once and stays. | المؤلم يصل في اليوم التالي ويذهب في يومين. التالف يصل فورًا ويبقى.
+8. Tarek: Sore arrives the next day and leaves in two. What is damaged arrives at once and stays. | المؤلم يصل في اليوم التالي ويذهب في يومين. التالف يصل فورًا ويبقى.
 9. Nadia: And the massage? | والتدليك؟
 10. Tarek: The massage is not a reward. It is the part that moves what the stretching cannot reach. | التدليك ليس مكافأة. إنه الجزء الذي يحرّك ما لا يصل إليه المدّ.
 11. Nadia: It is the worst twenty minutes of my week. | إنها أسوأ عشرين دقيقة في أسبوعي.

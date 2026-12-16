@@ -24177,7 +24177,7 @@ var B2U14_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "The producer said the season was short this year.",
+				"en": "The producer told us the season was short this year.",
 				"ar": "قال المنتِج إن الموسم كان قصيرًا هذا العام."
 			},
 			{
@@ -25315,12 +25315,12 @@ var B2U15_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "And a returned unit costs us eighty. Two returns and we lose.",
+				"en": "And a unit that comes back costs us eighty. Two of them and we lose.",
 				"ar": "والجهاز المرتجع يكلّفنا ثمانين. مرتجعان ونخسر."
 			},
 			{
 				"who": "B",
-				"en": "Then steel, and I will write it in the price.",
+				"en": "Then steel, and I will put the cost in the quote.",
 				"ar": "إذن الصلب، وأنا سأكتبه في السعر."
 			},
 			{
@@ -27104,7 +27104,7 @@ var B2U17_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The canal loses more to the sides than to the fields.",
+				"en": "The canal loses more at the edges than in the fields.",
 				"ar": "الترعة تفقد في الجوانب أكثر مما تفقد في الحقول."
 			},
 			{
@@ -30052,7 +30052,7 @@ var B2U20_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "And the photograph?",
+				"en": "And what about the photograph?",
 				"ar": "والصورة؟"
 			},
 			{
@@ -34008,7 +34008,7 @@ var B2U24_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "Then the door open this week and the builder this year.",
+				"en": "Then the door this week and the builder this year.",
 				"ar": "إذن الباب هذا الأسبوع والبَنّاء هذا العام."
 			},
 			{
@@ -35210,7 +35210,7 @@ var B2U25_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The queue is the answer until the boat comes.",
+				"en": "The queue is the answer until the ferry comes.",
 				"ar": "الطابور هو الجواب حتى يأتي القارب."
 			},
 			{
@@ -38969,7 +38969,7 @@ var B2U29_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Sore arrives the next day and leaves in two. Damaged arrives at once and stays.",
+				"en": "Sore arrives the next day and leaves in two. What is damaged arrives at once and stays.",
 				"ar": "المؤلم يصل في اليوم التالي ويذهب في يومين. التالف يصل فورًا ويبقى."
 			},
 			{
@@ -39866,7 +39866,7 @@ var B2U30_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "A car park for the station, and the road closed on Sundays so the market can breathe.",
+				"en": "A car park for the station, and the road closed every Sunday so the market can breathe.",
 				"ar": "موقف سيارات للمحطة، وإغلاق الطريق أيام الأحد ليتنفّس السوق."
 			},
 			{
@@ -39891,7 +39891,7 @@ var B2U30_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "And if the nine say no?",
+				"en": "And if the nine of them say no?",
 				"ar": "وإن قال التسعة لا؟"
 			},
 			{
@@ -46528,7 +46528,7 @@ var B2U37_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "A comparison of four quotes, and two of them decline to cover the shed.",
+				"en": "A comparison of four quotes, and two of them refuse to cover the shed.",
 				"ar": "مقارنة بين أربعة عروض، واثنان منها يرفضان تغطية السقيفة."
 			},
 			{
@@ -46687,7 +46687,7 @@ var B2U37_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "So we photograph the landing, the loft and the shed.",
+				"en": "So we photograph it: the landing, the loft and the shed.",
 				"ar": "إذن نصوّر بسطة السلّم والعلّية والسقيفة."
 			},
 			{
@@ -86373,7 +86373,7 @@ var DLG_AUDIO = {
 	D133: "/assets/D133-e8cK6xml.mp3",
 	D134: "/assets/D134-Bikvm54m.mp3",
 	D135: "/assets/D135-BtGGV4w3.mp3",
-	D136: "/assets/D136-bGLtSrKc.mp3",
+	D136: "/assets/D136-BcBuPBjP.mp3",
 	D137: "/assets/D137-CYMwtFYb.mp3",
 	D138: "/assets/D138-_5UBYwez.mp3",
 	D139: "/assets/D139-CITLFAwj.mp3",

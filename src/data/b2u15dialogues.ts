@@ -298,12 +298,12 @@ export const B2U15_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "And a returned unit costs us eighty. Two returns and we lose.",
+                "en": "And a unit that comes back costs us eighty. Two of them and we lose.",
                 "ar": "والجهاز المرتجع يكلّفنا ثمانين. مرتجعان ونخسر."
             },
             {
                 "who": "B",
-                "en": "Then steel, and I will write it in the price.",
+                "en": "Then steel, and I will put the cost in the quote.",
                 "ar": "إذن الصلب، وأنا سأكتبه في السعر."
             },
             {

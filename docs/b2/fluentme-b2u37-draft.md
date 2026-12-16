@@ -105,7 +105,7 @@ _Monday, a broker's office, and a homeowner with four quotes in a plastic folder
 2. Sherif: The first will decorate two rooms and the second will decorate the hall as well. | الأول سيجدّد غرفتين والثاني سيجدّد المدخل أيضًا.
 3. Amal: Then the second is not cheaper, it is only larger. | إذن الثاني ليس أرخص، هو فقط أكبر.
 4. Sherif: Show me the comparison you made. | أرني المقارنة التي أعددتها.
-5. Amal: A comparison of four quotes, and two of them decline to cover the shed. | مقارنة بين أربعة عروض، واثنان منها يرفضان تغطية السقيفة.
+5. Amal: A comparison of four quotes, and two of them refuse to cover the shed. | مقارنة بين أربعة عروض، واثنان منها يرفضان تغطية السقيفة.
 6. Sherif: The shed has the mower in it. | السقيفة فيها الجزّازة.
 7. Amal: The exclusion is on page nine, and page nine is where the money is. | الاستبعاد في الصفحة التاسعة، والصفحة التاسعة هي حيث المال.
 8. Sherif: So we go over page nine together before I sign anything. | إذن نراجع الصفحة التاسعة معًا قبل أن أوقّع أي شيء.
@@ -139,7 +139,7 @@ __Thursday, a back garden, and two neighbours photographing the same hedge.__
 12. Magdy: There is a crack in the concrete by the door. | هناك شق في الخرسانة عند الباب.
 13. Hala: A crack in the concrete is the foundation saying something. | الشق في الخرسانة هو الأساس يقول شيئًا.
 14. Magdy: The foundation is the part you cannot see and cannot argue with. | الأساس هو الجزء الذي لا تراه ولا تجادله.
-15. Hala: So we photograph the landing, the loft and the shed. | إذن نصوّر بسطة السلّم والعلّية والسقيفة.
+15. Hala: So we photograph it: the landing, the loft and the shed. | إذن نصوّر بسطة السلّم والعلّية والسقيفة.
 16. Magdy: And we photograph the hedge before the neighbour moves it. | ونصوّر السياج النباتي قبل أن ينقله الجار.
 17. Hala: The neighbour will say the branch was ours. | سيقول الجار إن الغصن لنا.
 18. Magdy: The branch was ours and it fell on his side. | الغصن كان لنا وسقط في جهته.

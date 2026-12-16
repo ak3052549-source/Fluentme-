@@ -91,7 +91,7 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then the door open this week and the builder this year.",
+                "en": "Then the door this week and the builder this year.",
                 "ar": "إذن الباب هذا الأسبوع والبَنّاء هذا العام."
             },
             {

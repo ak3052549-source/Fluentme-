@@ -169,7 +169,7 @@ _Wednesday, a crossing in weather, and a queue at a desk that has decided nothin
 9. Rami: The storm was in the forecast on Sunday. | العاصفة كانت في النشرة الأحد.
 10. Staff: The forecast said stormy and not this stormy. | قالت النشرة عاصفًا لا بهذه العاصفة.
 11. Rami: So the delay is unfortunate and the queue is the answer. | إذن التأخير مؤسف والطابور هو الجواب.
-12. Staff: The queue is the answer until the boat comes. | الطابور هو الجواب حتى يأتي القارب.
+12. Staff: The queue is the answer until the ferry comes. | الطابور هو الجواب حتى يأتي القارب.
 13. Rami: Fortunately I have nowhere to be tonight. | لحسن الحظ ليس عليّ أن أكون في مكان الليلة.
 14. Staff: Then you are the only calm person here. | إذن أنت الشخص الهادئ الوحيد هنا.
 15. Rami: Not calm. Anxious, and quietly. | لست هادئًا. قلق، وبهدوء.

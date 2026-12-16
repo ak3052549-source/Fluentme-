@@ -155,7 +155,7 @@ export const B2U29_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Sore arrives the next day and leaves in two. Damaged arrives at once and stays.",
+                "en": "Sore arrives the next day and leaves in two. What is damaged arrives at once and stays.",
                 "ar": "المؤلم يصل في اليوم التالي ويذهب في يومين. التالف يصل فورًا ويبقى."
             },
             {
