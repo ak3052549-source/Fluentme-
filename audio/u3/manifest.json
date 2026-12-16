@@ -1,362 +1,362 @@
 {
- "unit": "U3",
- "word_clips": [
-  {
-   "file": "public/wordaudio/U3-5-slow.mp3",
-   "text": "money",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-5-natural.mp3",
-   "text": "money",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-6-slow.mp3",
-   "text": "price",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-6-natural.mp3",
-   "text": "price",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-7-slow.mp3",
-   "text": "time",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-7-natural.mp3",
-   "text": "time",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-8-slow.mp3",
-   "text": "hour",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-8-natural.mp3",
-   "text": "hour",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-9-slow.mp3",
-   "text": "minute",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-9-natural.mp3",
-   "text": "minute",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-10-slow.mp3",
-   "text": "day",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-10-natural.mp3",
-   "text": "day",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-11-slow.mp3",
-   "text": "week",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-11-natural.mp3",
-   "text": "week",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-12-slow.mp3",
-   "text": "month",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-12-natural.mp3",
-   "text": "month",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-13-slow.mp3",
-   "text": "year",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-13-natural.mp3",
-   "text": "year",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-14-slow.mp3",
-   "text": "morning",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-14-natural.mp3",
-   "text": "morning",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-15-slow.mp3",
-   "text": "afternoon",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-15-natural.mp3",
-   "text": "afternoon",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-16-slow.mp3",
-   "text": "evening",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-16-natural.mp3",
-   "text": "evening",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-17-slow.mp3",
-   "text": "night",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-17-natural.mp3",
-   "text": "night",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-18-slow.mp3",
-   "text": "today",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-18-natural.mp3",
-   "text": "today",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-19-slow.mp3",
-   "text": "tomorrow",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-19-natural.mp3",
-   "text": "tomorrow",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U3-20-slow.mp3",
-   "text": "yesterday",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U3-20-natural.mp3",
-   "text": "yesterday",
-   "voice": "Charon",
-   "speed": "natural"
-  }
- ],
- "gloss_clips": [
-  {
-   "file": "public/wordaudio/U3G-5-gloss.mp3",
-   "text": "نقود",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-6-gloss.mp3",
-   "text": "سعر",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-7-gloss.mp3",
-   "text": "وقت",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-8-gloss.mp3",
-   "text": "ساعة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-9-gloss.mp3",
-   "text": "دقيقة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-10-gloss.mp3",
-   "text": "يوم",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-11-gloss.mp3",
-   "text": "أسبوع",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-12-gloss.mp3",
-   "text": "شهر",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-13-gloss.mp3",
-   "text": "سنة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-14-gloss.mp3",
-   "text": "صباح",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-15-gloss.mp3",
-   "text": "بعد الظهر",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-16-gloss.mp3",
-   "text": "مساء",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-17-gloss.mp3",
-   "text": "ليل",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-18-gloss.mp3",
-   "text": "اليوم",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-19-gloss.mp3",
-   "text": "غدًا",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U3G-20-gloss.mp3",
-   "text": "أمس",
-   "voice": "Orus"
-  }
- ],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/U3S-5-sentence.mp3",
-   "text": "I don't have enough money.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-6-sentence.mp3",
-   "text": "What's the price of this?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-7-sentence.mp3",
-   "text": "What time is it?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-8-sentence.mp3",
-   "text": "The film is two hours long.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-9-sentence.mp3",
-   "text": "Wait a minute, please.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-10-sentence.mp3",
-   "text": "What day is it today?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-11-sentence.mp3",
-   "text": "I work five days a week.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-12-sentence.mp3",
-   "text": "I will travel next month.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-13-sentence.mp3",
-   "text": "We go to Egypt every year.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-14-sentence.mp3",
-   "text": "I study in the morning.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-15-sentence.mp3",
-   "text": "We meet in the afternoon.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-16-sentence.mp3",
-   "text": "I watch TV in the evening.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-17-sentence.mp3",
-   "text": "Good night, sleep well.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-18-sentence.mp3",
-   "text": "Today is Sunday.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-19-sentence.mp3",
-   "text": "See you tomorrow.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U3S-20-sentence.mp3",
-   "text": "Yesterday I was at home.",
-   "voice": "Charon"
-  }
- ],
- "dialogues": []
+  "unit": "U3",
+  "word_clips": [
+    {
+      "file": "public/wordaudio/U3-5-slow.mp3",
+      "text": "money",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-5-natural.mp3",
+      "text": "money",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-6-slow.mp3",
+      "text": "price",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-6-natural.mp3",
+      "text": "price",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-7-slow.mp3",
+      "text": "time",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-7-natural.mp3",
+      "text": "time",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-8-slow.mp3",
+      "text": "hour",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-8-natural.mp3",
+      "text": "hour",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-9-slow.mp3",
+      "text": "minute",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-9-natural.mp3",
+      "text": "minute",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-10-slow.mp3",
+      "text": "day",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-10-natural.mp3",
+      "text": "day",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-11-slow.mp3",
+      "text": "week",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-11-natural.mp3",
+      "text": "week",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-12-slow.mp3",
+      "text": "month",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-12-natural.mp3",
+      "text": "month",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-13-slow.mp3",
+      "text": "year",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-13-natural.mp3",
+      "text": "year",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-14-slow.mp3",
+      "text": "morning",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-14-natural.mp3",
+      "text": "morning",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-15-slow.mp3",
+      "text": "afternoon",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-15-natural.mp3",
+      "text": "afternoon",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-16-slow.mp3",
+      "text": "evening",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-16-natural.mp3",
+      "text": "evening",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-17-slow.mp3",
+      "text": "night",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-17-natural.mp3",
+      "text": "night",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-18-slow.mp3",
+      "text": "today",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-18-natural.mp3",
+      "text": "today",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-19-slow.mp3",
+      "text": "tomorrow",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-19-natural.mp3",
+      "text": "tomorrow",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U3-20-slow.mp3",
+      "text": "yesterday",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U3-20-natural.mp3",
+      "text": "yesterday",
+      "voice": "af_heart",
+      "speed": "natural"
+    }
+  ],
+  "gloss_clips": [
+    {
+      "file": "public/wordaudio/U3G-5-gloss.mp3",
+      "text": "نقود",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-6-gloss.mp3",
+      "text": "سعر",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-7-gloss.mp3",
+      "text": "وقت",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-8-gloss.mp3",
+      "text": "ساعة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-9-gloss.mp3",
+      "text": "دقيقة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-10-gloss.mp3",
+      "text": "يوم",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-11-gloss.mp3",
+      "text": "أسبوع",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-12-gloss.mp3",
+      "text": "شهر",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-13-gloss.mp3",
+      "text": "سنة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-14-gloss.mp3",
+      "text": "صباح",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-15-gloss.mp3",
+      "text": "بعد الظهر",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-16-gloss.mp3",
+      "text": "مساء",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-17-gloss.mp3",
+      "text": "ليل",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-18-gloss.mp3",
+      "text": "اليوم",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-19-gloss.mp3",
+      "text": "غدًا",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U3G-20-gloss.mp3",
+      "text": "أمس",
+      "voice": "Orus"
+    }
+  ],
+  "sentence_clips": [
+    {
+      "file": "public/wordaudio/U3S-5-sentence.mp3",
+      "text": "I don't have enough money.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-6-sentence.mp3",
+      "text": "What's the price of this?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-7-sentence.mp3",
+      "text": "What time is it?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-8-sentence.mp3",
+      "text": "The film is two hours long.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-9-sentence.mp3",
+      "text": "Wait a minute, please.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-10-sentence.mp3",
+      "text": "What day is it today?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-11-sentence.mp3",
+      "text": "I work five days a week.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-12-sentence.mp3",
+      "text": "I will travel next month.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-13-sentence.mp3",
+      "text": "We go to Egypt every year.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-14-sentence.mp3",
+      "text": "I study in the morning.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-15-sentence.mp3",
+      "text": "We meet in the afternoon.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-16-sentence.mp3",
+      "text": "I watch TV in the evening.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-17-sentence.mp3",
+      "text": "Good night, sleep well.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-18-sentence.mp3",
+      "text": "Today is Sunday.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-19-sentence.mp3",
+      "text": "See you tomorrow.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U3S-20-sentence.mp3",
+      "text": "Yesterday I was at home.",
+      "voice": "af_heart"
+    }
+  ],
+  "dialogues": []
 }

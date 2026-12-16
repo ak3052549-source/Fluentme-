@@ -1,6 +1,6 @@
 # Snapshot of the coverage tool, not an authority. Regenerate with
 # python3 tests/card_context_test.py --write-baseline; the gate fails
-# when this file and the tool disagree. Written at 2026-12-16 12:02 from c1ce60c7.
+# when this file and the tool disagree. Written at 2026-12-16 12:03 from 47d8c462.
 unit	cards	unmet	unmet_cards
 a2u1	44	0	
 a2u2	44	0	
@@ -61,9 +61,9 @@ b2u8	35	7	closure, facilities, display, security, facilitate, permit, slide
 b2u9	35	0	
 u1	20	0	
 u2	20	0	
-u3	16	3	money, week, year
+u3	16	0	
 u4	23	0	
-u5	20	1	inside
+u5	20	0	
 u6	20	0	
 u7	18	0	
 u8	28	0	

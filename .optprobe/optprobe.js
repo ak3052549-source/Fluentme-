@@ -7009,6 +7009,21 @@ var CORE = {
 					"who": "B",
 					"en": "At six in the morning.",
 					"ar": "السادسة صباحًا."
+				},
+				{
+					"who": "A",
+					"en": "I'll pay for a week first.",
+					"ar": "سأدفع لأسبوع أولًا."
+				},
+				{
+					"who": "B",
+					"en": "A week is fifteen dollars. You pay the money at the desk.",
+					"ar": "الأسبوع خمسة عشر دولارًا. تدفع المال في المكتب."
+				},
+				{
+					"who": "A",
+					"en": "Good. If I like it, I'll come every day for a year.",
+					"ar": "جيد. إن أعجبني، سآتي كل يوم لسنة."
 				}
 			]
 		},
@@ -7797,6 +7812,11 @@ var CORE = {
 					"who": "A",
 					"en": "Thanks for helping.",
 					"ar": "شكرًا على مساعدتك."
+				},
+				{
+					"who": "A",
+					"en": "They were inside my other jacket, not this one.",
+					"ar": "كانت داخل سترتي الأخرى، لا هذه."
 				}
 			]
 		},
@@ -86727,7 +86747,7 @@ var DLG_AUDIO = {
 	D16: "/assets/D16-DjqoX_ir.mp3",
 	D17: "/assets/D17-BsDFoHdJ.mp3",
 	D18: "/assets/D18-DStXrU_q.mp3",
-	D19: "/assets/D19-vW3fXNWo.mp3",
+	D19: "/assets/D19-BG_lqlw2.mp3",
 	D20: "/assets/D20-eKQzUiSm.mp3",
 	D21: "/assets/D21-6AGHW7Cq.mp3",
 	D22: "/assets/D22-BPCzX1mX.mp3",

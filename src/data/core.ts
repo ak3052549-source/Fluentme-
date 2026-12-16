@@ -7154,7 +7154,22 @@ export const CORE: any = {
                     "en": "At six in the morning.",
                     "ar": "السادسة صباحًا."
                 }
-            ]
+            ,
+                    {
+                        "who": "A",
+                        "en": "I'll pay for a week first.",
+                        "ar": "سأدفع لأسبوع أولًا."
+                    },
+                    {
+                        "who": "B",
+                        "en": "A week is fifteen dollars. You pay the money at the desk.",
+                        "ar": "الأسبوع خمسة عشر دولارًا. تدفع المال في المكتب."
+                    },
+                    {
+                        "who": "A",
+                        "en": "Good. If I like it, I'll come every day for a year.",
+                        "ar": "جيد. إن أعجبني، سآتي كل يوم لسنة."
+                    }]
         },
         {
             "id": "D20",
@@ -7942,7 +7957,12 @@ export const CORE: any = {
                     "en": "Thanks for helping.",
                     "ar": "شكرًا على مساعدتك."
                 }
-            ]
+            ,
+                    {
+                        "who": "A",
+                        "en": "They were inside my other jacket, not this one.",
+                        "ar": "كانت داخل سترتي الأخرى، لا هذه."
+                    }]
         },
         {
             "id": "D37",
