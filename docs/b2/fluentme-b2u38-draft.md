@@ -122,3 +122,54 @@ _Saturday, 5.50 in the morning, a station car park, and two cars that are not fu
 19. Karim: Get in when I say and not before. | اركب حين أقول لا قبل ذلك.
 20. Dina: And instruct them once, at the station, not at every door. | وأعطهم التعليمات مرة واحدة في المحطة لا عند كل باب.
 
+### Listening 2 | الالتقاء (21 turns)
+__Saturday, 7.10, a car park on the outskirts, and one seat still empty.__
+
+1. Sami: The car park is on the outskirts, and the map starts there. | موقف السيارات في الضواحي، والخريطة تبدأ هناك.
+2. Nour: It is freezing at seven, so nobody takes the coat off yet. | الجو قارس في السابعة، فلا أحد يخلع المعطف بعد.
+3. Sami: Packing took ten minutes this morning and it shows. | استغرق التجهيز عشر دقائق هذا الصباح وهذا ظاهر.
+4. Nour: Two people have water and six have none. | اثنان معهما ماء وستة لا شيء.
+5. Sami: Then thirst decides the first stop, not the timetable. | إذن العطش يقرّر التوقف الأول لا الجدول.
+6. Nour: Hunger will decide the second one. | والجوع سيقرّر الثاني.
+7. Sami: Who is not here? | من ليس هنا؟
+8. Nour: The one who was enthusiastic about six. | الذي كان متحمّسًا للسادسة.
+9. Sami: Then somebody has to fetch him, and it is not me. | إذن على أحدهم أن يجلبها، وليس أنا.
+10. Nour: I will fetch him, and we lose fifteen minutes. | سأجلبه، ونخسر خمس عشرة دقيقة.
+11. Sami: Two others showed up with no bag and no shoes. | حضر اثنان آخران بلا حقيبة وبلا حذاء مناسب.
+12. Nour: They can show up like that and still walk, but not far. | يمكنهما الحضور هكذا والسير، لكن ليس بعيدًا.
+13. Sami: The first mile is flat and the second is steep. | الميل الأول مستوٍ والثاني شديد الانحدار.
+14. Nour: The steep part is where the talking stops. | الجزء الشديد الانحدار هو حيث يتوقف الكلام.
+15. Sami: And the path is muddy from Thursday. | والدرب موحل منذ الخميس.
+16. Nour: Muddy and steep together is the tiring combination. | الموحل والشديد الانحدار معًا هو المزيج المتعب.
+17. Sami: Eight miles in the plan is eleven miles with children. | ثمانية أميال في الخطة أحد عشر ميلًا مع الأطفال.
+18. Nour: Then we stop at the village and refresh everybody. | إذن نتوقف في القرية وننعش الجميع.
+19. Sami: That is a stopover, and it is not optional in August. | هذا توقّف، وليس اختياريًا في أغسطس.
+20. Nour: Twenty minutes in the shade and the second half is a different day. | عشرون دقيقة في الظل والنصف الثاني يوم آخر.
+21. Sami: Then tell the drivers, before anybody gets in again. | إذن أخبر السائقين قبل أن يركب أحد مرة أخرى.
+
+### Listening 3 | الوصول (22 turns)
+__Saturday, 3 in the afternoon, a gate, a cliff and a pond.__
+
+1. Randa: The viewpoint is a hundred metres past the gate and worth all of them. | المطلّ مئة متر بعد البوابة ويستحق كل متر.
+2. Tamer: The path stops at the cliff, and the fence stops before it. | ينتهي الدرب عند الجرف وينتهي السياج قبله.
+3. Randa: So nobody goes past the fence with a camera. | إذن لا أحد يتجاوز السياج بكاميرا.
+4. Tamer: The stream was a step in July and it is not a step today. | كان الجدول خطوة في يوليو وليس خطوة اليوم.
+5. Randa: Then we cross at the bridge and not at the stones. | إذن نعبر عند الجسر لا عند الحجارة.
+6. Tamer: The pond cost us an hour and gave us the best photograph. | كلّفتنا البركة ساعة وأعطتنا أفضل صورة.
+7. Randa: The wildlife is the reason for the rules on the gate. | الكائنات البرية هي سبب القواعد على البوابة.
+8. Tamer: The wildlife is also the reason nobody brought a radio. | الكائنات البرية أيضًا سبب عدم إحضار أحد مذياعًا.
+9. Randa: How far is the last mile? | كم يبلغ الميل الأخير؟
+10. Tamer: The last mile is the tiring one and it is also the quietest. | الميل الأخير هو المتعب وهو أيضًا الأهدأ.
+11. Randa: He slipped on the bridge and the flask went into the stream. | انزلق على الجسر وذهب الترمس إلى الجدول.
+12. Tamer: Nobody is hurt, and the flask is a story now. | لا أحد مصاب، والترمس أصبح حكاية.
+13. Randa: Refresh everybody before the last part, not after it. | أنعش الجميع قبل الجزء الأخير لا بعده.
+14. Tamer: Then the last part is a walk and not a punishment. | إذن الجزء الأخير مشي وليس عقابًا.
+15. Randa: Unpack the bags at the cars and count what came back unopened. | فرّغ الحقائب عند السيارات وأحصِ ما عاد غير مفتوح.
+16. Tamer: Half of it came back unopened and all of it was carried. | نصفه عاد غير مفتوح وكله حُمل.
+17. Randa: Then next time the packing is a list and not a feeling. | إذن في المرة القادمة التجهيز قائمة لا إحساس.
+18. Tamer: The farewell was four words and a hand on the shoulder. | كان الوداع أربع كلمات ويدًا على الكتف.
+19. Randa: And a handshake, which is the whole ceremony. | ومصافحة، وهي المراسم كلها.
+20. Tamer: The brochure will say two hours again next year. | سيقول الكتيّب ساعتين مرة أخرى العام القادم.
+21. Randa: The brochure always says two hours, and the day always says six. | الكتيّب يقول دائمًا ساعتين، واليوم يقول دائمًا ستًا.
+22. Tamer: Then we go out at six and the day agrees with us for once. | إذن نخرج في السادسة ويوافقنا اليوم مرة واحدة.
+
