@@ -9,6 +9,31 @@ repeat.** Four reads of this level produced 235 findings in the fourth pass alon
 and the same classes came back in the second, third and fourth reads until each one
 had a check. Every check below is the residue of a class that came back twice.
 
+## The rule a suggestion has to satisfy before it is applied
+
+**A reader's objection is about the sentence. A card is about the level. An edit has
+to satisfy both, so a card is kept inside the new sentence, never by keeping the bad
+sentence.**
+
+The two readings fail in opposite directions. A reader reads for whether the line
+says what it claims to say, and its fix is good at the sentence; it is blind to what
+the sentence was carrying. A card is not a decoration on a line: it is the reason the
+level teaches that word, and a line that drops its card while reading better has
+removed a lesson. So when a finding lands on a line that holds a card, the rewrite is
+not "the reader's sentence" and it is not "leave the line alone". It is the reader's
+sentence with the card rebuilt inside it.
+
+`card_context_test` is what makes this rule enforceable rather than a matter of taste:
+it caught six cards orphaned by well-meant fixes in the English sixth read's second
+batch alone. Six in one batch means the rule was already true and nobody had stated
+it. State it here so the seventh read, and every pass after, reads it before applying
+a suggestion rather than after the gate refuses the commit.
+
+The one exception is evidence, not preference: a line whose speaker's register makes
+the card wrong for that mouth stays as it is, and the exception is recorded with its
+evidence (`docs/b2/voice-exceptions.tsv`, `docs/b2/review-findings.tsv`). u8
+`facilitate` is the recorded case.
+
 ## The checks, by what they defend
 
 ### The word is taught, not remembered
