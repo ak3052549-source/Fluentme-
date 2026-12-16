@@ -122,3 +122,115 @@ _Monday, a broker's office, and a homeowner with four quotes in a plastic folder
 19. Amal: Then the bank is your first visit and this office is your second. | إذن البنك زيارتك الأولى وهذا المكتب زيارتك الثانية.
 20. Sherif: And the survey is the third, and the third is where it stops being a comparison. | والفحص هو الثالث، والثالث هو حيث تتوقف المقارنة.
 
+### Listening 2 | العاصفة (21 turns)
+__Thursday, a back garden, and two neighbours photographing the same hedge.__
+
+1. Hala: The hail took the greenhouse and both windows on the landing. | أخذ البَرَد البيوت المحمية والنافذتين في بسطة السلّم.
+2. Magdy: The lightning took the aerial and the television with it. | أخذ البرق الهوائي والتلفاز معه.
+3. Hala: The thunder was close enough that the dog went under the bed. | كان الرعد قريبًا حتى دخل الكلب تحت السرير.
+4. Magdy: And then a pipe burst in the loft. | ثم انفجر أنبوب في العلّية.
+5. Hala: A pipe burst and the ceiling came down on the landing. | انفجر أنبوب ونزل السقف على بسطة السلّم.
+6. Magdy: Part of the roof fell in over the back room. | انهار جزء من السقف فوق الغرفة الخلفية.
+7. Hala: The frost had already split the outside tap, so the water had two ways in. | كان الصقيع قد شقّ الصنبور الخارجي، فكان للماء طريقان.
+8. Magdy: The chimney is standing and the shed is not. | المدخنة قائمة والسقيفة ليست كذلك.
+9. Hala: The shed is not in anybody's policy. | السقيفة ليست في وثيقة أحد.
+10. Magdy: The hedge came down across the path, and half of it is mine. | سقط السياج النباتي على الممر، ونصفه لي.
+11. Hala: The damp is the part nobody photographs. | الرطوبة هي الجزء الذي لا يصوّره أحد.
+12. Magdy: There is a crack in the concrete by the door. | هناك شق في الخرسانة عند الباب.
+13. Hala: A crack in the concrete is the foundation saying something. | الشق في الخرسانة هو الأساس يقول شيئًا.
+14. Magdy: The foundation is the part you cannot see and cannot argue with. | الأساس هو الجزء الذي لا تراه ولا تجادله.
+15. Hala: So we photograph the landing, the loft and the shed. | إذن نصوّر بسطة السلّم والعلّية والسقيفة.
+16. Magdy: And we photograph the hedge before the neighbour moves it. | ونصوّر السياج النباتي قبل أن ينقله الجار.
+17. Hala: The neighbour will say the branch was ours. | سيقول الجار إن الغصن لنا.
+18. Magdy: The branch was ours and it fell on his side. | الغصن كان لنا وسقط في جهته.
+19. Hala: Then the assessor decides and the two of us stop deciding. | إذن يقرّر المقيم ونتوقف نحن الاثنان عن القرار.
+20. Magdy: The assessor comes on Thursday, and the damp will still be there. | يأتي المقيم الخميس، وستكون الرطوبة ما زالت هناك.
+21. Hala: Then the damp is the first thing he sees. | إذن الرطوبة أول ما يراه.
+
+### Listening 3 | المطالبة (22 turns)
+__Friday, a kitchen table, and a folder that has to answer for a night.__
+
+1. Nabil: Start with the water, because water decides the rest. | ابدأ بالماء، لأن الماء يقرّر الباقي.
+2. Yasmine: The plumber found the burst pipe and the electrician found the water in the fuse box. | وجد السبّاك الأنبوب المنفجر ووجد الكهربائي الماء في صندوق الفيوز.
+3. Nabil: Did the electrician sign anything? | هل وقّع الكهربائي على شيء؟
+4. Yasmine: He wrote a line and left, and the line is worth more than the visit. | كتب سطرًا ورحل، والسطر أغلى من الزيارة.
+5. Nabil: Then the builder comes next and he does not touch the chimney. | ثم يأتي البنّاء بعده ولا يمسّ المدخنة.
+6. Yasmine: The builder told me not to touch the chimney until the assessor has seen it. | قال لي البنّاء ألا أمسّ المدخنة حتى يراها المقيم.
+7. Nabil: Good. The chimney is the only part of this that is still standing. | جيد. المدخنة هي الجزء الوحيد الذي ما زال قائمًا.
+8. Yasmine: He will assemble the frame for the roof on the ground. | سيجمّع إطار السقف على الأرض.
+9. Nabil: And the tiles? | والقرميد؟
+10. Yasmine: Forty tiles, and he removes the broken ones first. | أربعون قرميدة، وهو يزيل المكسورة أولًا.
+11. Nabil: One nail let go and the row followed it, so check the nails. | انفلت مسمار واحد وتبعه الصف، فافحص المسامير.
+12. Yasmine: That is what he said, word for word. | هذا ما قاله، كلمة بكلمة.
+13. Nabil: Now the theft. | الآن السرقة.
+14. Yasmine: The intruder came through the window the storm had broken. | جاء المتسلل من النافذة التي كسرتها العاصفة.
+15. Nabil: So the window is storm damage and the rest is theft. | إذن النافذة ضرر عاصفة والباقي سرقة.
+16. Yasmine: Two claims on one night, and one excess for each. | مطالبتان في ليلة واحدة، وتحمل واحد لكل منهما.
+17. Nabil: That is the clause nobody reads. | هذا هو البند الذي لا يقرأه أحد.
+18. Yasmine: Can I sue them over a clause? | أيمكنني مقاضاتهم بسبب بند؟
+19. Nabil: You can sue anybody, and it costs more than the excess. | يمكنك مقاضاة أي أحد، وهو يكلّف أكثر من التحمل.
+20. Yasmine: Then I write the claim and lock in the price of the roof now. | إذن أكتب المطالبة وأثبّت سعر السقف الآن.
+21. Nabil: Lock in the price in writing, and send the photographs with the claim. | ثبّت السعر كتابةً، وأرسل الصور مع المطالبة.
+22. Yasmine: The photographs are dated and the deed is in the folder. | الصور مؤرّخة وسند الملكية في الملف.
+
+### Unit exam | 13 items
+Answer key is for review, not shown during the exam. The listening items refer to the three scripts above.
+
+**Vocabulary (6)**
+
+1. The ___ is four hundred, so the broken window is yours.
+   A. excess · B. deed · C. tile · D. hedge
+2. The ___ is on page nine and it is about the shed.
+   A. declaration · B. exclusion · C. comparison · D. caution
+3. A pipe ___ in the loft and the ceiling came down.
+   A. assembled · B. burst · C. declined · D. removed
+4. The ___ is what the assessor will not pay for.
+   A. damp · B. nail · C. landing · D. shed
+5. The ___ came through the window the storm had broken.
+   A. builder · B. plumber · C. intruder · D. assessor
+6. A crack above the window is the ___ saying something.
+   A. chimney · B. foundation · C. concrete · D. hedge
+
+**Grammar (2)**
+
+7. Which sentence reports the instruction correctly?
+   A. The broker told me not to sign before the survey.
+   B. The broker told to me not to sign before the survey.
+   C. The broker said me not to sign before the survey.
+   D. The broker told me to not signing before the survey.
+8. Which sentence is correct about the builder?
+   A. She told to the builder not to touch the chimney.
+   B. She said the builder not to touch the chimney.
+   C. She told the builder not to touch the chimney.
+   D. She told the builder to not touching the chimney.
+
+**Pattern (2)**
+
+9. Which sentence uses break in correctly?
+   A. Somebody broke in through the window.
+   B. Somebody broke in the house.
+   C. Somebody broke in it through the window.
+   D. Somebody broke in to the window.
+10. Which sentence is correct?
+   A. They broke in the flat while it was empty.
+   B. They broke into the flat while it was empty.
+   C. They broke into it the flat while it was empty.
+   D. They broke in to flat while it was empty.
+
+**Listening (3)**
+
+11. In Listening 1, why is the second quote not cheaper?
+   A. Because it has no excess but covers less.
+   B. Because it is a longer document.
+   C. Because the first quote was wrong.
+   D. Because the bank refused it.
+12. In Listening 2, what did the lightning take?
+   A. The greenhouse.
+   B. The aerial and the television.
+   C. The outside tap.
+   D. The shed.
+13. In Listening 3, what does Nabil say about suing over a clause?
+   A. It is the fastest way to be paid.
+   B. It costs more than the excess.
+   C. It is covered by the policy.
+   D. It needs the builder's signature.
