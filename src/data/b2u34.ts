@@ -50,7 +50,7 @@ export const B2U34 = [
         "unit": "B2U34",
         "en": "disappoint",
         "pos": "فعل",
-        "sense": "to be told no after hoping",
+        "sense": "to fail to give someone what they hoped for",
         "ex_en": "The shelf disappoints more people than the queue does.",
         "ex_ar": "الرف يخيّب أمل عدد من الناس أكثر مما يخيّبه الطابور.",
         "section": "B2U34S1",

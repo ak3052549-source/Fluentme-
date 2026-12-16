@@ -204,7 +204,7 @@ export const B2U24 = [
         "unit": "B2U24",
         "en": "helpless",
         "pos": "صفة",
-        "sense": "unable to do it alone, which is a fact",
+        "sense": "unable to do anything without help",
         "ex_en": "Nobody wants to be helpless at the door of a theatre they paid for.",
         "ex_ar": "لا أحد يريد أن يكون عاجزًا عند باب مسرح دفع ثمنه.",
         "section": "B2U24S3",

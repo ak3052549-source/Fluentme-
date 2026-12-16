@@ -43,6 +43,7 @@ for t in \
     listen_length_test \
     listening_names_test \
     term_consistency_test \
+    sense_comment_test \
     headword_in_dialogue_test \
     dialogue_arabic_pairing_test \
     times_rule_test \

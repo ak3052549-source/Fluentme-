@@ -347,7 +347,7 @@ export const B2U36 = [
         "unit": "B2U36",
         "en": "victim",
         "pos": "اسم",
-        "sense": "the one the report is written about",
+        "sense": "a person who has been hurt or killed",
         "ex_en": "The report names one victim and two hundred residents.",
         "ex_ar": "يذكر التقرير ضحية واحدة ومئتي ساكن.",
         "section": "B2U36S5",

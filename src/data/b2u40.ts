@@ -314,7 +314,7 @@ export const B2U40 = [
         "unit": "B2U40",
         "en": "execute",
         "pos": "فعل",
-        "sense": "to carry the plan out to the end, which is the part a review cannot do",
+        "sense": "to carry out a plan or an order to the end",
         "ex_en": "The plan is good; whether we can execute it is the question.",
         "ex_ar": "الخطة جيدة، والسؤال هل نستطيع تنفيذها.",
         "section": "B2U40S5",

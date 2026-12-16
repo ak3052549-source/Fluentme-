@@ -1,5 +1,5 @@
 # Dialogue lines whose English changed in words and whose Arabic is right as it stands.
-# unit	dialogue	line	english-hash	reason  - the hash covers one exact sentence, so a
+# unit	dialogue	line	english-hash	reason - the reason carries the old and the new English so a later reader can re-judge the allowance without opening the commit
 # line reworded again drops out of the allowlist and has to be read again.
 b2u11	D127	1	a9450af3	the English only turned the comma splice into a semicolon; the Arabic already says the same objection
 b2u12	D131	8	fc971229	"finances" for "finance"; the Arabic "كيف تُدار أموره المالية" carries the same sense
@@ -17,5 +17,5 @@ b2u9	D122	14	8716493e	English reworded around the same two facts; the Arabic lis
 b2u14	D135	5	16510d02	only "goes again" became "goes up again"; the Arabic already says إن ارتفع ... مرة أخرى
 b2u30	D183	15	acae3e12	only "breathed" became "lived"; the Arabic عاشت already says lived
 b2u2	D101	13	82ccff12	the English moved concern to worried about, which is the sense the Arabic already carries: يقلقك
-b2u21	D158	9	073c274f	the English now says nervously, not confidently, which is exactly what the Arabic already carries: بتوتّر لا بثقة
-b2u22	D160	10	525bd67c	the English only adds who recorded for the fall; the Arabic already says ومن سجّل النقص الملحوظ
+b2u21	D158	9	073c274f	old English: "We do think the impression matters, and I say that nervously rather than confidently." | new English: "We do think the impression matters, and I am saying that nervously, not confidently." | the Arabic بتوتّر لا بثقة translates both, because the change is only the shape of the contrast
+b2u22	D160	10	525bd67c	old English: "Who represents the night shift now, and who wrote down the noticeable fall in the numbers?" | new English: "Who represents the night shift now, and who recorded the noticeable fall in the numbers?" | the Arabic ومن سجّل النقص الملحوظ says recorded, so the Arabic already translates the new verb and the old one was the looser word

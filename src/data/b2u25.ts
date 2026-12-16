@@ -94,7 +94,7 @@ export const B2U25 = [
         "unit": "B2U25",
         "en": "alternative",
         "pos": "اسم",
-        "sense": "the other plan, which exists before you need it",
+        "sense": "another plan you can choose instead",
         "ex_en": "The alternative is a coach at six, and it is already full.",
         "ex_ar": "البديل حافلة السادسة، وهي ممتلئة أصلًا.",
         "section": "B2U25S2",

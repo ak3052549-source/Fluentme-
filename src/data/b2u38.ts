@@ -182,7 +182,7 @@ export const B2U38 = [
         "unit": "B2U38",
         "en": "pond",
         "pos": "اسم",
-        "sense": "the small water where the children stop for an hour",
+        "sense": "a small area of still water, smaller than a lake",
         "ex_en": "The pond cost us an hour and gave us the best photograph.",
         "ex_ar": "كلّفتنا البركة ساعة وأعطتنا أفضل صورة.",
         "section": "B2U38S3",
