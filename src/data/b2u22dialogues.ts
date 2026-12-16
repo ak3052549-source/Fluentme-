@@ -161,8 +161,8 @@ export const B2U22_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It is a choice with a form.",
-                "ar": "اختيار له استمارة."
+                "en": "It is a choice with a form, and the form is where the negotiation sits.",
+                "ar": "اختيار له استمارة، والاستمارة هي موضع التفاوض."
             },
             {
                 "who": "A",

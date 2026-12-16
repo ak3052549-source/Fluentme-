@@ -32132,8 +32132,8 @@ var B2U22_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "It is a choice with a form.",
-				"ar": "اختيار له استمارة."
+				"en": "It is a choice with a form, and the form is where the negotiation sits.",
+				"ar": "اختيار له استمارة، والاستمارة هي موضع التفاوض."
 			},
 			{
 				"who": "A",
@@ -86395,7 +86395,7 @@ var DLG_AUDIO = {
 	D157: "/assets/D157-De7YauKM.mp3",
 	D158: "/assets/D158-lkSnUA6v.mp3",
 	D159: "/assets/D159-DEYVAsQc.mp3",
-	D160: "/assets/D160-D5Q9NCQv.mp3",
+	D160: "/assets/D160-BycUCm0n.mp3",
 	D161: "/assets/D161-DYDH9W03.mp3",
 	D162: "/assets/D162-CHlFsofV.mp3",
 	D163: "/assets/D163-Bnwz1F_B.mp3",
