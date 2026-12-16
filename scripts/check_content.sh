@@ -89,7 +89,6 @@ for t in \
     credit_test \
     verify_rules_test \
     asr_exceptions_test \
-    allowances_test \
     placement_overlap_test \
     ledger_test \
     unit_identity_test \

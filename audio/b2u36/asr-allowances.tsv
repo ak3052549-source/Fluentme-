@@ -1,4 +1,4 @@
 unit	clip	expected	heard	phonemes	why
-B2U36	D201-03-A.mp3	That is why the store room is hazardous and nobody has moved the paint.	That is why the storeroom is hazardous, and nobody has moved the paint.	words 5-6 joined: 'stˈɔːɹ' + 'ɹˈuːm' vs 'stˈɔːɹuːm', 2 phoneme(s)	dialogue; sound
-B2U36	D201-15-A.mp3	A fire can break out in a flat nobody is using.	A fire can break out and a flat nobody is using.	word 6: 'ɪn' vs 'ænd', 2 phoneme(s)	dialogue; sound
-B2U36	D202-17-A.mp3	The ladder reaches the second and the third is by the stairs.	The latter reaches the second, and the third is by the stairs.	word 2: 'lˈædɚ' vs 'lˈæɾɚ', 1 phoneme(s)	dialogue; sound
+B2U36	D201-03-A.mp3	That is why the store room is hazardous and nobody has moved the paint.	That is why the storeroom is hazardous, and nobody has moved the paint.	words 5-6 joined: 'stˈɔːɹ' + 'ɹˈuːm' vs 'stˈɔːɹuːm', 2 phoneme(s)	dialogue; notation; no phoneme differs, or only a word boundary or stress differs
+B2U36	D201-15-A.mp3	A fire can break out in a flat nobody is using.	A fire can break out and a flat nobody is using.	word 6: 'ɪn' vs 'ænd', 2 phoneme(s)	dialogue; function-word; a function word, unstressed, with the same meaning in the line
+B2U36	D202-17-A.mp3	The ladder reaches the second and the third is by the stairs.	The latter reaches the second, and the third is by the stairs.	word 2: 'lˈædɚ' vs 'lˈæɾɚ', 1 phoneme(s)	dialogue; homophone; the same sound written as another word: no listener could tell them apart

@@ -1,4 +1,4 @@
 unit	clip	expected	heard	phonemes	why
-B2U16	D141-01-A.mp3	The copy finished at two, and the checks are running on it now.	The copy finished it too, and the checks are running on it now.	word 4: 'æt' vs 'ɪt', 1 phoneme(s)	dialogue; sound
-B2U16	D141-13-A.mp3	I will. And the patch for the form?	I will end the patch for the form.	word 3: 'ænd' vs 'ˈɛnd', 2 phoneme(s)	dialogue; sound
-B2U16	D142-10-A.mp3	Ten minutes. Now twenty per cent.	10 minutes, now 20 percent.	no phoneme differs: the transcript matches the text	dialogue; sound
+B2U16	D141-01-A.mp3	The copy finished at two, and the checks are running on it now.	The copy finished it too, and the checks are running on it now.	word 4: 'æt' vs 'ɪt', 1 phoneme(s)	dialogue; function-word; a function word, unstressed, with the same meaning in the line
+B2U16	D141-13-A.mp3	I will. And the patch for the form?	I will end the patch for the form.	word 3: 'ænd' vs 'ˈɛnd', 2 phoneme(s)	dialogue; function-word; a function word, unstressed, with the same meaning in the line
+B2U16	D142-10-A.mp3	Ten minutes. Now twenty per cent.	10 minutes, now 20 percent.	no phoneme differs: the transcript matches the text	dialogue; notation; no phoneme differs, or only a word boundary or stress differs

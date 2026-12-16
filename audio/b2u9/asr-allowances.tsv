@@ -1,4 +1,4 @@
 unit	clip	expected	heard	phonemes	why
-B2U9	B2U9-34-natural.mp3	thewordishandover	thewordishandover	word split or stress only, 0 phoneme(s): 'hˈænd ˈoʊvɚ' vs 'hˈændoʊvɚ'	word; sound
-B2U9	B2U9-34-slow.mp3	thewordishandover	thewordishandover	word split or stress only, 0 phoneme(s): 'hˈænd ˈoʊvɚ' vs 'hˈændoʊvɚ'	word; sound
-B2U9	B2U9S-31-sentence.mp3	thenewrotaisonthenoticeboardbythelift	thenewrotaisonthenoticeboardbythelift	word split or stress only, 0 phoneme(s): 'ðə nˈuː ɹˈoʊɾə ɪz ɔnðə nˈoʊɾɪsbˌɔːɹd baɪ ðə lˈɪft' vs 'ðə nˈuː ɹˈoʊɾə ɪz ɔnðə nˈoʊɾɪs bˈɔːɹd baɪ ðə lˈɪft'	word; sound
+B2U9	B2U9-34-natural.mp3	thewordishandover	thewordishandover	word split or stress only, 0 phoneme(s): 'hˈænd ˈoʊvɚ' vs 'hˈændoʊvɚ'	word; notation; no phoneme differs, or only a word boundary or stress differs
+B2U9	B2U9-34-slow.mp3	thewordishandover	thewordishandover	word split or stress only, 0 phoneme(s): 'hˈænd ˈoʊvɚ' vs 'hˈændoʊvɚ'	word; notation; no phoneme differs, or only a word boundary or stress differs
+B2U9	B2U9S-31-sentence.mp3	thenewrotaisonthenoticeboardbythelift	thenewrotaisonthenoticeboardbythelift	word split or stress only, 0 phoneme(s): 'ðə nˈuː ɹˈoʊɾə ɪz ɔnðə nˈoʊɾɪsbˌɔːɹd baɪ ðə lˈɪft' vs 'ðə nˈuː ɹˈoʊɾə ɪz ɔnðə nˈoʊɾɪs bˈɔːɹd baɪ ðə lˈɪft'	dialogue; notation; no phoneme differs, or only a word boundary or stress differs

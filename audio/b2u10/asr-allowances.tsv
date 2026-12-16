@@ -1,3 +1,3 @@
 unit	clip	expected	heard	phonemes	why
-B2U10	B2U10-35-natural.mp3	thewordislayout	thewordislayout	word split or stress only, 0 phoneme(s): 'lˈeɪ ˈaʊt' vs 'lˈeɪaʊt'	word; sound
-B2U10	B2U10-35-slow.mp3	thewordislayout	thewordislayout	word split or stress only, 0 phoneme(s): 'lˈeɪ ˈaʊt' vs 'lˈeɪaʊt'	word; sound
+B2U10	B2U10-35-natural.mp3	thewordislayout	thewordislayout	word split or stress only, 0 phoneme(s): 'lˈeɪ ˈaʊt' vs 'lˈeɪaʊt'	word; notation; no phoneme differs, or only a word boundary or stress differs
+B2U10	B2U10-35-slow.mp3	thewordislayout	thewordislayout	word split or stress only, 0 phoneme(s): 'lˈeɪ ˈaʊt' vs 'lˈeɪaʊt'	word; notation; no phoneme differs, or only a word boundary or stress differs

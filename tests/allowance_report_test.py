@@ -43,11 +43,44 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'audio', '*', 'asr-allowances.ts
         if not clip.strip() or not expected.strip() or not heard.strip():
             bad.append('%s %s: an empty field' % (unit, clip))
 
+kinds = {}
+for path in sorted(glob.glob(os.path.join(ROOT, 'audio', '*', 'asr-allowances.tsv'))):
+    for row in [l.rstrip('\n') for l in open(path, encoding='utf-8') if l.strip()][1:]:
+        cells = row.split('\t')
+        if len(cells) == 6:
+            parts = [x.strip() for x in cells[5].split(';')]
+            kind = parts[1] if len(parts) > 1 else 'unlabelled'
+            kinds[kind] = kinds.get(kind, 0) + 1
+ledger = os.path.join(ROOT, 'audio', 'allowance-defects.tsv')
+open_defects = []
+if os.path.exists(ledger):
+    for row in [l.rstrip('\n') for l in open(ledger, encoding='utf-8') if l.strip() and not l.startswith('#')][1:]:
+        open_defects.append(row.split('\t')[1])
+
 exc = os.path.join(ROOT, 'audio', 'word-asr-exceptions.tsv')
 exc_rows = max(0, sum(1 for l in open(exc, encoding='utf-8') if l.strip()) - 1) if os.path.exists(exc) else 0
 print('allowances: %d row(s) in %d unit(s), %d exception row(s) in the exceptions file'
       % (total, len(per_unit), exc_rows))
 print('  per unit: ' + ', '.join('%s %d' % (u, n) for u, n in sorted(per_unit.items())))
+print('  by kind: ' + ', '.join('%s %d' % (k, n) for k, n in sorted(kinds.items())))
+print('  open defects (a different word heard): %d, listed in audio/allowance-defects.tsv' % len(open_defects))
+# Controls: the classifier this test relies on must still see notation when it is
+# there, or a clean count proves nothing.
+if V.allowance_reason('Then take five per cent on two pallets.', 'then take 5% on two pallets.') != 'notation':
+    bad.append('control: a percent sign was not classified as notation')
+if V.phon_words(V._punct('Then take five per cent.')) != V.phon_words(V._punct(V._numbers('then take 5%.'))):
+    bad.append('control: the normaliser does not make 5% and five per cent agree')
+# A unit with more allowances than this is not the recogniser being unlucky.
+CAP = 15
+for u, n in per_unit.items():
+    if n > CAP:
+        bad.append('%s: %d allowance rows, over the cap of %d' % (u, n, CAP))
+# A defect is a different word heard: it may exist only while it is in the ledger.
+for path in sorted(glob.glob(os.path.join(ROOT, 'audio', '*', 'asr-allowances.tsv'))):
+    for row in [l.rstrip('\n') for l in open(path, encoding='utf-8') if l.strip()][1:]:
+        cells = row.split('\t')
+        if len(cells) == 6 and '; defect;' in cells[5] and cells[1] not in open_defects:
+            bad.append('%s: a defect that is not in audio/allowance-defects.tsv' % cells[1])
 if bad:
     for b in bad:
         print('  FAIL ' + b)

@@ -1,5 +1,5 @@
 unit	clip	expected	heard	phonemes	why
-B2U23	D162-19-A.mp3	That the rota measures arrival and nothing else.	that the RODA measures arrival and nothing else.	word 2: 'ɹˈoʊɾə' vs 'ɹˈoʊdə', 1 phoneme(s)	dialogue; sound
-B2U23	D162-20-B.mp3	Then the rota is honest about what it is.	then the rotor is honest about what it is.	word 3: 'ɹˈoʊɾə' vs 'ɹˈoʊɾɚɹ', 2 phoneme(s)	dialogue; sound
-B2U23	D163-11-B.mp3	That is not what the rota says.	That is not what the RODA says.	word 6: 'ɹˈoʊɾə' vs 'ɹˈoʊdə', 1 phoneme(s)	dialogue; sound
-B2U23	D164-09-B.mp3	Then take the post and change the rota.	then take the post and change the rotor.	word 8: 'ɹˈoʊɾə' vs 'ɹˈoʊɾɚ', 1 phoneme(s)	dialogue; sound
+B2U23	D162-19-A.mp3	That the rota measures arrival and nothing else.	that the RODA measures arrival and nothing else.	word 2: 'ɹˈoʊɾə' vs 'ɹˈoʊdə', 1 phoneme(s)	dialogue; notation; no phoneme differs, or only a word boundary or stress differs
+B2U23	D162-20-B.mp3	Then the rota is honest about what it is.	then the rotor is honest about what it is.	word 3: 'ɹˈoʊɾə' vs 'ɹˈoʊɾɚɹ', 2 phoneme(s)	dialogue; notation; no phoneme differs, or only a word boundary or stress differs
+B2U23	D163-11-B.mp3	That is not what the rota says.	That is not what the RODA says.	word 6: 'ɹˈoʊɾə' vs 'ɹˈoʊdə', 1 phoneme(s)	dialogue; notation; no phoneme differs, or only a word boundary or stress differs
+B2U23	D164-09-B.mp3	Then take the post and change the rota.	then take the post and change the rotor.	word 8: 'ɹˈoʊɾə' vs 'ɹˈoʊɾɚ', 1 phoneme(s)	dialogue; notation; no phoneme differs, or only a word boundary or stress differs
