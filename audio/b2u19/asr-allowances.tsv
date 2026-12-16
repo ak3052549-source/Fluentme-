@@ -1,2 +1,3 @@
 unit	clip	expected	heard	phonemes	why
-B2U19	D150-16-B.mp3	Ask the librarian, and ask her for the edition as well.	ask the librarian, and ask her for the addition as well.	word 8: 'ᵻdˈɪʃən' vs 'ɐdˈɪʃən', 1 phoneme(s)	dialogue; notation; no phoneme differs, or only a word boundary or stress differs
+B2U19	D150-05-A.mp3	They are wrong by six pages, which is not nothing, and the origin of the error is the edition.	They are wrong by six pages, which is not nothing, and the origin of the error is the addition.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B2U19	D150-16-B.mp3	Ask the librarian, and ask her for the edition as well.	ask the librarian, and ask her for the addition as well.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
