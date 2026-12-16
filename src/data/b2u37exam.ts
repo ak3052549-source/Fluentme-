@@ -7,12 +7,12 @@ export const B2U37_EXAM = [
         "prompt": "We will ___ the hall ourselves to keep the price down.",
         "options": [
             "decorate",
-            "decorating",
-            "decorated",
-            "decoration"
+            "decline",
+            "assemble",
+            "sue"
         ],
         "answer": 0,
-        "why": "To decorate is to put the walls and floors back the way they were, and this quote covers that for one room only."
+        "why": "To decorate is to put the walls and floors back the way they were, and that is half of what the quote covers."
     },
     {
         "kind": "word",
