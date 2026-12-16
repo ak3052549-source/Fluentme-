@@ -7687,7 +7687,37 @@ export const CORE: any = {
                     "en": "In the garden, on the left.",
                     "ar": "في الجنينة، على الشمال."
                 }
-            ]
+            ,
+                    {
+                        "who": "A",
+                        "en": "Are your parents here too?",
+                        "ar": "هل والداك هنا أيضًا؟"
+                    },
+                    {
+                        "who": "B",
+                        "en": "Yes, and my grandfather and grandmother, by the door.",
+                        "ar": "نعم، وجدي وجدتي، عند الباب."
+                    },
+                    {
+                        "who": "A",
+                        "en": "Is that your wife in the blue dress?",
+                        "ar": "هل تلك زوجتك في الفستان الأزرق؟"
+                    },
+                    {
+                        "who": "B",
+                        "en": "No, that's my sister. My husband is over there, with the camera.",
+                        "ar": "لا، تلك أختي. زوجي هناك، مع الكاميرا."
+                    },
+                    {
+                        "who": "A",
+                        "en": "You have a big family. Do you have siblings too?",
+                        "ar": "لديك عائلة كبيرة. هل لديك أشقاء أيضًا؟"
+                    },
+                    {
+                        "who": "B",
+                        "en": "Two brothers. And my daughter is the little girl dancing.",
+                        "ar": "أخوان. وابنتي هي الطفلة الصغيرة التي ترقص."
+                    }]
         },
         {
             "id": "D32",
