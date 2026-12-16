@@ -73,7 +73,7 @@ export const B2U6_EXAM = [
             "gets through",
             "catches up",
             "speeds up",
-            "takes on"
+            "puts off"
         ],
         "answer": 0,
         "why": "Get through is finishing a large amount, and she finishes twice as many orders as the rest of the team."
@@ -83,7 +83,7 @@ export const B2U6_EXAM = [
         "en": true,
         "prompt": "Which sentence says the work will be finished before a future date?",
         "options": [
-            "By Friday I will finish the three reports.",
+            "By Friday I finish the three reports.",
             "By Friday I will have finished the three reports.",
             "By Friday I have finished the three reports.",
             "By Friday I will be finish the three reports."

@@ -282,7 +282,7 @@ export const B2U9 = [
         "en": "superior",
         "pos": "صفة",
         "sense": "higher in rank",
-        "ex_en": "Ask your superior before you change the rota.",
+        "ex_en": "Ask a superior officer before you change the rota.",
         "ex_ar": "اسأل من هو أعلى رتبة قبل أن تغيّر الجدول.",
         "section": "B2U9S4",
         "src": "open-profile-selection"

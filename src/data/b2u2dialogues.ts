@@ -106,8 +106,8 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Then we would like to see it once more before we decide to withdraw.",
-                "ar": "إذن نريد رؤيتها مرة أخرى قبل أن نقرّر الانسحاب."
+                "en": "Then we would like to see it once more before we decide whether to apply, and we can withdraw later.",
+                "ar": "إذن نريد رؤيتها مرة أخرى قبل أن نقرّر التقديم، ويمكننا الانسحاب لاحقًا."
             }
         ]
     },

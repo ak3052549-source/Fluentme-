@@ -21,8 +21,8 @@ export const B2U7_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Whoever answers gets the same question: two hours, one morning, no money.",
-                "ar": "من يفتح الباب يُسأل السؤال نفسه: ساعتان، صباح واحد، بلا مال."
+                "en": "Whoever answers gets the same offer: two hours, one morning, no money.",
+                "ar": "من يفتح الباب يُعرض عليه العرض نفسه: ساعتان، صباح واحد، بلا مال."
             },
             {
                 "who": "B",
@@ -86,8 +86,8 @@ export const B2U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A whole morning is an easier commitment than a single hour, and anyone who cannot give two hours can help out for one.",
-                "ar": "صباح كامل التزام أسهل من ساعة واحدة، ومن لا يستطيع ساعتين يمكنه المساعدة ساعة."
+                "en": "A single hour is an easier commitment than a whole morning, and anyone who cannot give two hours can help out for one.",
+                "ar": "ساعة واحدة التزام أسهل من صباح كامل، ومن لا يستطيع ساعتين يمكنه المساعدة ساعة."
             },
             {
                 "who": "A",
@@ -304,8 +304,8 @@ export const B2U7_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "We keep the dry food in the corridor and we clean the shelves twice a day, and that is the hygiene answer.",
-                "ar": "نحفظ الطعام الجاف في الممر وننظّف الرفوف مرتين يوميًا، وهذا هو جواب النظافة."
+                "en": "We keep the dry food in the corridor and we clean the shelves twice a day, and that is how the shelves stay clean until Tuesday.",
+                "ar": "نحفظ الطعام الجاف في الممر وننظّف الرفوف مرتين يوميًا، وهكذا تبقى الرفوف نظيفة حتى الثلاثاء."
             },
             {
                 "who": "B",

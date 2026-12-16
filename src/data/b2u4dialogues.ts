@@ -15,8 +15,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That was the summer we took a photo on every birthday, against the same wall.",
-                "ar": "كان ذلك الصيف الذي التقطنا فيه صورة في كل عيد ميلاد أمام الحائط نفسه."
+                "en": "That was the summer Dad photographed us on every birthday, against the same wall.",
+                "ar": "كان ذلك الصيف الذي صوّرنا فيه أبي في كل عيد ميلاد أمام الحائط نفسه."
             },
             {
                 "who": "A",

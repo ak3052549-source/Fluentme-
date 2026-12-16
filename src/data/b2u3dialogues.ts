@@ -100,8 +100,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is the mature way to do it. I try too hard to fit in, and that is my problem.",
-                "ar": "هذه هي الطريقة الناضجة للقيام بذلك. أحاول أن أندمج أكثر من اللازم، وهذه مشكلتي."
+                "en": "That is the mature way to do it. I leave things unsaid to keep the peace, and I call that fitting in, which is my problem.",
+                "ar": "هذه هي الطريقة الناضجة للقيام بذلك. أترك الأمور دون قول حفاظًا على الهدوء، وأسمّي ذلك اندماجًا، وهذه مشكلتي."
             },
             {
                 "who": "C",
@@ -338,8 +338,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Good. A thoughtful housemate keeps the flat quiet.",
-                "ar": "جيد. الشريك المراعي هو الذي يحفظ للشقة هدوءها."
+                "en": "Good. A thoughtful housemate asks before the second night.",
+                "ar": "جيد. الشريك المراعي يسأل قبل الليلة الثانية."
             }
         ]
     }

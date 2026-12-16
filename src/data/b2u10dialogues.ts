@@ -284,8 +284,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Two people said that. Make it one idea per diagram.",
-                "ar": "قال اثنان ذلك. اجعلي لكل رسم توضيحي فكرة واحدة."
+                "en": "Two people said that. Then make it larger. One idea per diagram, and the labels can go.",
+                "ar": "قال اثنان ذلك. إذن كبّريه. فكرة واحدة لكل رسم، ويمكن حذف التسميات."
             },
             {
                 "who": "A",

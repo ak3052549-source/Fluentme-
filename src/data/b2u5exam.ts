@@ -31,7 +31,7 @@ export const B2U5_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Without ___, the certificate cannot be issued, whatever your marks.",
+        "prompt": "Her ___ from the board took two years and cost four hundred pounds.",
         "options": [
             "quote",
             "profile",
@@ -39,7 +39,7 @@ export const B2U5_EXAM = [
             "obligation"
         ],
         "answer": 2,
-        "why": "Certification is the official document that proves the course was completed, and it is what the certificate is issued on.",
+        "why": "Certification is the official document that proves a course or a qualification was completed, and hers took two years.",
         "asked": true
     },
     {
@@ -53,7 +53,7 @@ export const B2U5_EXAM = [
             "evaluates"
         ],
         "answer": 0,
-        "why": "To sponsor is to pay for something in return for your name on it, which is what the firm's logo is.",
+        "why": "To sponsor is to pay for something in return for your name on it, and the logo on the sleeve is that name.",
         "asked": true
     },
     {

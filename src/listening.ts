@@ -69,7 +69,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what happens if attendance falls below eighty per cent?", options: ["The student pays a fine.", "The student receives a warning letter.", "The student does not receive certification.", "The student moves to the Saturday group."], answer: 2, why: "\"You do not receive certification.\"" },
     ],
     D105: [
-        { q: "In Listening 1, why did the father line the sisters up every August?", options: ["To measure their height on the wall.", "To photograph them on the same wall for their birthdays.", "To give them the trophy from the semi-final.", "To practise the school play with them."], answer: 1, why: "\"That was the summer we took a photo on every birthday, against the same wall.\"" },
+        { q: "In Listening 1, why did the father line the sisters up every August?", options: ["To measure their height on the wall.", "To photograph them on the same wall for their birthdays.", "To give them the trophy from the semi-final.", "To practise the school play with them."], answer: 1, why: "\"That was the summer Dad photographed us on every birthday, against the same wall.\"" },
     ],
     D106: [
         { q: "In Listening 2, what does the teacher call the pupil's “bravery of a quiet kind”?", options: ["She spoke in front of the whole school.", "She won the assessment.", "She came back after the holiday and worked twice as hard.", "She refused to take the maths tuition."], answer: 2, why: "\"Then you came back after the holiday and worked twice as hard.\"" },

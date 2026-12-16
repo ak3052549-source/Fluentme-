@@ -40,8 +40,8 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Not outside. The stall is there, and the book stall blocks the way.",
-                "ar": "لا في الخارج. الكشك هناك، وكشك الكتب يسدّ الطريق."
+                "en": "Not outside. The book stall is there, and it blocks the way.",
+                "ar": "لا في الخارج. كشك الكتب هناك، وهو يسدّ الطريق."
             },
             {
                 "who": "B",
@@ -100,8 +100,8 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then we cancel it at the door and put a note on the leaflet.",
-                "ar": "إذن نلغيه عند الباب ونضع ملاحظة على المنشور."
+                "en": "Then we cancel it when the doors open and put a note on the leaflet.",
+                "ar": "إذن نلغيه حين تُفتح الأبواب ونضع ملاحظة على المنشور."
             },
             {
                 "who": "B",

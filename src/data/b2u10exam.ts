@@ -60,7 +60,7 @@ export const B2U10_EXAM = [
         "options": [
             "delivery",
             "anxiety",
-            "confidence",
+            "timing",
             "humour"
         ],
         "answer": 0,
