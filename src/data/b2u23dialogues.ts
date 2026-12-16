@@ -31,8 +31,8 @@ export const B2U23_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The error is two names in one cell, and the cell is the whole week.",
-                "ar": "الخطأ اسمان في خانة واحدة، والخانة هي الأسبوع كله."
+                "en": "The error is two names in one cell, and that cell covers the whole week.",
+                "ar": "الخطأ اسمان في خانة واحدة، وتلك الخانة تغطّي الأسبوع كله."
             },
             {
                 "who": "B",
@@ -175,8 +175,8 @@ export const B2U23_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The rota says Friday. I am telling you Monday, and I am telling you patiently, because I will say it again next week if you need me to.",
-                "ar": "الجدول يقول الجمعة. وأنا أقول لك الاثنين، وأقولها بصبر، لأني سأكرّرها الأسبوع المقبل إن احتجت ذلك."
+                "en": "The rota says Friday. I am telling you Monday, and I am telling you patiently, and I will explain it again next week if you need me to.",
+                "ar": "الجدول يقول الجمعة. وأنا أقول لك الاثنين، وأقولها بصبر، وسأشرحها مرة أخرى الأسبوع المقبل إن احتجت."
             },
             {
                 "who": "B",
@@ -264,8 +264,8 @@ export const B2U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Full-time means the rota can rely on you.",
-                "ar": "الدوام الكامل يعني أن الجدول يستطيع الاعتماد عليك."
+                "en": "Full-time means you are here for the whole week.",
+                "ar": "الدوام الكامل يعني أنك هنا الأسبوع كله."
             },
             {
                 "who": "A",
