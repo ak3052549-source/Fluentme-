@@ -37854,62 +37854,62 @@ var B2U28_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Is this the bridge, or a piece of the bridge?",
-				"ar": "هذا الجسر، أم قطعة من الجسر؟"
+				"ar": "هل هذا الجسر أم قطعة من الجسر؟"
 			},
 			{
 				"who": "B",
-				"en": "A piece. Four metres of parapet, and the label calls it the bridge.",
-				"ar": "قطعة. أربعة أمتار من السور، والملصق يسمّيها الجسر."
+				"en": "A relic of it. Four metres of parapet, and the label calls it the bridge.",
+				"ar": "أثر منه. أربعة أمتار من السور، واللافتة تسمّيه الجسر."
 			},
 			{
 				"who": "A",
-				"en": "Then the label is wrong.",
-				"ar": "إذن الملصق خاطئ."
+				"en": "Then the label is wrong, and the label is the whole heritage argument in one line.",
+				"ar": "إذن اللافتة خطأ، واللافتة هي حجة التراث كلها في سطر واحد."
 			},
 			{
 				"who": "B",
 				"en": "The label is a decision. The last curator wrote it and nobody has defended a rewrite.",
-				"ar": "الملصق قرار. كتبه أمين المتحف السابق ولم يدافع أحد عن إعادة كتابته."
+				"ar": "اللافتة قرار. كتبها أمين المتحف السابق ولم يدافع أحد عن إعادة كتابتها."
 			},
 			{
 				"who": "A",
 				"en": "How old is the piece?",
-				"ar": "كم عمر القطعة؟"
+				"ar": "وكم عمر القطعة؟"
 			},
 			{
 				"who": "B",
-				"en": "The stone dates back to the eighteenth century, and the carving is later.",
-				"ar": "الحجر يعود إلى القرن الثامن عشر، والنقش متأخر عنه."
+				"en": "The stone dates back to the eighteenth century, the carving is from a later era, and the stone is ancient.",
+				"ar": "الحجر يعود إلى القرن الثامن عشر، والنقش من عصر لاحق، والحجر قديم جدًا."
 			},
 			{
 				"who": "A",
 				"en": "So two hands, a hundred years apart.",
-				"ar": "إذن يدان تفصلهما مئة سنة."
+				"ar": "إذن يدان يفصل بينهما مئة عام."
 			},
 			{
 				"who": "B",
 				"en": "Three hands. The third one repaired it in 1950 and signed nothing.",
-				"ar": "ثلاث أيدٍ. الثالثة أصلحته عام 1950 ولم توقّع."
+				"ar": "ثلاث أيدٍ. الثالثة أصلحتها في 1950 ولم توقّع."
 			},
 			{
 				"who": "A",
-				"en": "And the portrait beside it?",
-				"ar": "والصورة بجانبها؟"
+				"en": "And the portrait beside it, next to the statue in the courtyard?",
+				"ar": "والصورة بجانبه، إلى جانب التمثال في الفناء؟"
 			},
 			{
 				"who": "B",
-				"en": "The portrait is of the engineer, and the frame is older than the photograph.",
-				"ar": "الصورة للمهندس، والإطار أقدم من الصورة."
+				"en": "The portrait is of the engineer, and the frame is an antique older than the photograph.",
+				"ar": "الصورة للمهندس، والإطار عتيق أقدم من الصورة."
 			},
 			{
 				"who": "A",
-				"en": "That is a strange thing to put in a glass cabinet.",
-				"ar": "هذا شيء غريب لوضعه في خزانة عرض."
+				"en": "That is a strange thing to put in a glass cabinet, unless the myth about the frame is true.",
+				"ar": "هذا شيء غريب أن يوضع في خزانة زجاجية، إلا إن كانت الأسطورة عن الإطار صحيحة."
 			},
 			{
 				"who": "B",
 				"en": "The cabinet keeps the dust off, and the dust was doing the work.",
-				"ar": "الخزانة تحفظ القطعة من الغبار، والغبار كان يقوم بالعمل."
+				"ar": "الخزانة تمنع الغبار، والغبار كان يقوم بالعمل."
 			},
 			{
 				"who": "A",
@@ -37919,17 +37919,17 @@ var B2U28_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "The dust shows where the water ran. We cleaned it once, and lost the line.",
-				"ar": "الغبار يبيّن أين جرى الماء. نظّفناه مرة، وفقدنا الخط."
+				"ar": "الغبار يُظهر أين جرى الماء. نظّفناه مرة، ففقدنا الخط."
 			},
 			{
 				"who": "A",
 				"en": "So you preserve by leaving things alone.",
-				"ar": "إذن تحافظون بترك الأشياء كما هي."
+				"ar": "إذن تحفظون الأشياء بتركها."
 			},
 			{
 				"who": "B",
-				"en": "Mostly. And by refusing three loans a year.",
-				"ar": "في الأغلب. وبأن نرفض ثلاث إعارات في السنة."
+				"en": "Mostly. And by refusing three loans a year, and by saying plainly which pieces are remains and which are copies.",
+				"ar": "غالبًا. وبرفض ثلاثة إعارات في السنة، وبقول بوضوح أي القطع بقايا وأيها نسخ."
 			},
 			{
 				"who": "A",
@@ -37938,18 +37938,18 @@ var B2U28_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "They ask for the inscription, and the inscription cannot travel.",
-				"ar": "يطلبون النقش، والنقش لا يسافر."
+				"en": "They ask for the inscription, and the inscription cannot travel, and the site cannot lend it.",
+				"ar": "يطلبون النقش، والنقش لا يسافر، والموقع لا يعيره."
 			},
 			{
 				"who": "A",
 				"en": "Why not?",
-				"ar": "ولماذا؟"
+				"ar": "ولمَ لا؟"
 			},
 			{
 				"who": "B",
 				"en": "Because it is cut into the stone, and the stone is the wall.",
-				"ar": "لأنه محفور في الحجر، والحجر هو السور."
+				"ar": "لأنه محفور في الحجر، والحجر هو الجدار."
 			}
 		]
 	},
@@ -37962,43 +37962,43 @@ var B2U28_DIALOGUES = [
 		"lines": [
 			{
 				"who": "A",
-				"en": "Four pieces, and two of them are not from this frame.",
-				"ar": "أربع قطع، واثنتان منها ليست من هذا الإطار."
+				"en": "Four pieces, and two of them are not from this frame, and the frame came out of a ruin on the coast.",
+				"ar": "أربع قطع، واثنتان منها ليست من هذا الإطار، والإطار خرج من خرائب على الساحل."
 			},
 			{
 				"who": "B",
 				"en": "How can you tell?",
-				"ar": "كيف تعرف؟"
+				"ar": "وكيف تعرف؟"
 			},
 			{
 				"who": "A",
 				"en": "The grain runs the other way, and the polish is newer than the wood.",
-				"ar": "العروق تجري في الاتجاه الآخر، والصقل أحدث من الخشب."
+				"ar": "اتجاه العروق مختلف، واللمعان أحدث من الخشب."
 			},
 			{
 				"who": "B",
-				"en": "So somebody rebuilt it in the fifties.",
-				"ar": "إذن أحدهم أعاد بناءه في الخمسينيات."
+				"en": "So somebody rebuilt it in the fifties, following the tradition of the workshop.",
+				"ar": "إذن أحدهم أعاد بناءه في الخمسينيات، على تقليد الورشة."
 			},
 			{
 				"who": "A",
-				"en": "Somebody rebuilt it badly, which is the same thing and worse.",
-				"ar": "أحدهم أعاده بشكل رديء، وهذا الشيء نفسه وأسوأ."
+				"en": "Somebody rebuilt it badly, which is the same thing and worse, and the colonial office paid for the first rebuild.",
+				"ar": "أحدهم أعاد بناءه بسوء، وهذا الأمر نفسه وأسوأ، والمكتب الاستعماري دفع ثمن أول إعادة بناء."
 			},
 			{
 				"who": "B",
 				"en": "What do you want to do?",
-				"ar": "ماذا تريد أن تفعل؟"
+				"ar": "وماذا تريد أن تفعل؟"
 			},
 			{
 				"who": "A",
 				"en": "Preserve what is here, and stop. No polish, no new wood.",
-				"ar": "أحافظ على ما هو موجود وأتوقف. لا صقل، ولا خشب جديد."
+				"ar": "أحفظ ما هو موجود وأتوقف. لا لمعان ولا خشب جديد."
 			},
 			{
 				"who": "B",
 				"en": "The board will ask why the frame is still broken.",
-				"ar": "سيسأل مجلس الإدارة لماذا الإطار ما زال مكسورًا."
+				"ar": "المجلس سيسأل لماذا الإطار ما زال مكسورًا."
 			},
 			{
 				"who": "A",
@@ -38008,12 +38008,12 @@ var B2U28_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "They will not like it.",
-				"ar": "لن يعجبهم هذا."
+				"ar": "لن يعجبهم ذلك."
 			},
 			{
 				"who": "A",
 				"en": "They will like the invoice less.",
-				"ar": "سيعجبهم الفاتورة أقل."
+				"ar": "سيعجبهم الثمن أقل."
 			},
 			{
 				"who": "B",
@@ -38022,43 +38022,43 @@ var B2U28_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The portrait stays as it is. It has been in the light for eighty years and it looks as if it were painted yesterday.",
-				"ar": "الصورة تبقى كما هي. كانت في الضوء ثمانين سنة وتبدو كأنها رُسمت أمس."
+				"en": "The portrait stays as it is. It has been in the light for eighty years and it looks like yesterday.",
+				"ar": "الصورة تبقى كما هي. كانت في الضوء ثمانين سنة وتبدو كأمس."
 			},
 			{
 				"who": "B",
 				"en": "It does not look like yesterday to me.",
-				"ar": "لا تبدو لي كالأمس."
+				"ar": "لا تبدو كأمس بالنسبة لي."
 			},
 			{
 				"who": "A",
 				"en": "That is because you know what it cost. The visitor does not.",
-				"ar": "لأنك تعرف كم كلّفت. الزائر لا يعرف."
+				"ar": "لأنك تعرف ثمنها. الزائر لا يعرف."
 			},
 			{
 				"who": "B",
-				"en": "And the new wing?",
-				"ar": "والجناح الجديد؟"
+				"en": "And the new wing, with the tower and the temple in it?",
+				"ar": "والجناح الجديد، وفيه البرج والمعبد؟"
 			},
 			{
 				"who": "A",
 				"en": "The new wing will hold the replicas, and the originals will stay in the dark.",
-				"ar": "الجناح الجديد سيحمل النسخ، وتبقى الأصلية في الظلام."
+				"ar": "الجناح الجديد سيحمل النسخ، والأصلية ستبقى في الظلام."
 			},
 			{
 				"who": "B",
-				"en": "Visitors will complain about replicas.",
-				"ar": "سيشكو الزوار من النسخ."
+				"en": "Visitors will complain about replicas, and the castle visitors will complain twice.",
+				"ar": "الزوار سيتذمّرون من النسخ، وزوار القلعة سيتذمّرون مرتين."
 			},
 			{
 				"who": "A",
 				"en": "Visitors complain about glass too, and the glass stays.",
-				"ar": "الزوار يشكون من الزجاج أيضًا، والزجاج يبقى."
+				"ar": "الزوار يتذمّرون من الزجاج أيضًا، والزجاج يبقى."
 			},
 			{
 				"who": "B",
-				"en": "How long for the frame?",
-				"ar": "كم يستغرق الإطار؟"
+				"en": "How long for the frame, in the traditional method?",
+				"ar": "وكم يستغرق الإطار، بالطريقة التقليدية؟"
 			},
 			{
 				"who": "A",
@@ -38077,12 +38077,12 @@ var B2U28_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "There are more names here than in the guide.",
-				"ar": "الأسماء هنا أكثر منها في الدليل."
+				"ar": "هناك أسماء هنا أكثر من الدليل."
 			},
 			{
 				"who": "B",
 				"en": "The guide lists the ones the city paid for.",
-				"ar": "الدليل يسرد الأسماء التي دفعت المدينة من أجلها."
+				"ar": "الدليل يسرد الأسماء التي دفعت المدينة ثمنها."
 			},
 			{
 				"who": "A",
@@ -38092,7 +38092,7 @@ var B2U28_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "It is a true one. The memorial was rebuilt in 1990 and the list was decided then.",
-				"ar": "لكنها صحيحة. أُعيد بناء النصب عام 1990 وقُرّرت القائمة حينها."
+				"ar": "لكنها صحيحة. أُعيد بناء النصب في 1990 وقُرّرت القائمة حينها."
 			},
 			{
 				"who": "A",
@@ -38102,12 +38102,12 @@ var B2U28_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "They are in an archive, and the archive is not open on Wednesdays.",
-				"ar": "في أرشيف، والأرشيف لا يفتح الأربعاء."
+				"ar": "هي في أرشيف، والأرشيف لا يفتح أيام الأربعاء."
 			},
 			{
 				"who": "A",
-				"en": "My great-grandfather is on this wall.",
-				"ar": "جدّ جدي على هذا السور."
+				"en": "My great-grandfather is on this wall, and he is the only ancestor we can name.",
+				"ar": "جدّ جدي على هذا الجدار، وهو الجدّ الوحيد الذي نعرف اسمه."
 			},
 			{
 				"who": "B",
@@ -38117,7 +38117,7 @@ var B2U28_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Third from the bottom, and the inscription has lost a letter.",
-				"ar": "الثالث من الأسفل، وفقد النقش حرفًا."
+				"ar": "الثالث من الأسفل، والنقش فقد حرفًا."
 			},
 			{
 				"who": "B",
@@ -38127,7 +38127,7 @@ var B2U28_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Somebody already does. My cousin reads it as a different name.",
-				"ar": "أحدهم يقرأه خطأ الآن. ابن عمي يقرأه اسمًا آخر."
+				"ar": "أحدهم يقرأه خطأ بالفعل. ابن عمي يقرأه اسمًا آخر."
 			},
 			{
 				"who": "B",
@@ -38137,52 +38137,52 @@ var B2U28_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Once a year, with a silence, and the silence is shorter every year.",
-				"ar": "مرة في السنة، بدقيقة صمت، والصمت يقصر كل عام."
+				"ar": "مرة في السنة، بصمت، والصمت يقصر كل سنة."
 			},
 			{
 				"who": "B",
 				"en": "That is how a memorial becomes a monument and then a wall.",
-				"ar": "هكذا يصبح نصب الذكرى نصبًا تذكاريًا ثم سورًا."
+				"ar": "هكذا يصير النصبُ معلمًا ثم جدارًا."
 			},
 			{
 				"who": "A",
 				"en": "My grandmother passed away in March, and she was the last one who knew the whole list.",
-				"ar": "توفّيت جدّتي في مارس، وكانت آخر من يعرف القائمة كاملة."
+				"ar": "جدتي توفيت في مارس، وكانت آخر من يعرف القائمة كلها."
 			},
 			{
 				"who": "B",
 				"en": "Did she write it down?",
-				"ar": "هل كتبتها؟"
+				"ar": "وهل كتبتها؟"
 			},
 			{
 				"who": "A",
 				"en": "She wrote it on the back of a photograph, and the photograph is in the cabinet.",
-				"ar": "كتبتها على ظهر صورة، والصورة في خزانة العرض."
+				"ar": "كتبتها على ظهر صورة، والصورة في الخزانة."
 			},
 			{
 				"who": "B",
 				"en": "Then the museum has the list and the wall does not.",
-				"ar": "إذن القائمة عند المتحف وليست على السور."
+				"ar": "إذن القائمة عند المتحف وليست على الجدار."
 			},
 			{
 				"who": "A",
 				"en": "The museum has it, and the museum exhibits what it decides.",
-				"ar": "المتحف يملكها، والمتحف يعرض ما يقرّره."
+				"ar": "المتحف عنده، والمتحف يعرض ما يقرّره."
 			},
 			{
 				"who": "B",
 				"en": "Do you want the photograph back?",
-				"ar": "أتريدين استعادة الصورة؟"
+				"ar": "أتريد استعادة الصورة؟"
 			},
 			{
 				"who": "A",
 				"en": "I want the two names back on the wall, and I would take the photograph as well.",
-				"ar": "أريد الاسمين عائدين إلى السور، وآخذ الصورة كذلك."
+				"ar": "أريد الاسمين على الجدار، وآخذ الصورة أيضًا."
 			},
 			{
 				"who": "B",
 				"en": "Then ask them to bring back the panel and not the photograph.",
-				"ar": "إذن اطلبي منهم أن يعيدوا اللوحة لا الصورة."
+				"ar": "إذن اطلب منهم إعادة اللوحة لا الصورة."
 			}
 		]
 	}
@@ -86412,9 +86412,9 @@ var DLG_AUDIO = {
 	D174: "/assets/D174-CfoKT7l8.mp3",
 	D175: "/assets/D175-DvXMuc7q.mp3",
 	D176: "/assets/D176-BL3abkq8.mp3",
-	D177: "/assets/D177-DAlUqw3t.mp3",
-	D178: "/assets/D178-DC8Kh_Q-.mp3",
-	D179: "/assets/D179-CN22cM8a.mp3",
+	D177: "/assets/D177-Co7V8e2k.mp3",
+	D178: "/assets/D178-CY38G6DC.mp3",
+	D179: "/assets/D179-ChJuSaca.mp3",
 	D180: "/assets/D180-YeXspYLr.mp3",
 	D181: "/assets/D181-BdHz5TA9.mp3",
 	D182: "/assets/D182-CmVlh97z.mp3",
