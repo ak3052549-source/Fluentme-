@@ -86,12 +86,12 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And what about the seal under the lid?",
-                "ar": "وماذا عن الحاجز تحت الغطاء؟"
+                "ar": "وماذا عن الحشوة تحت الغطاء؟"
             },
             {
                 "who": "A",
                 "en": "Build in a second seal on the next model. For this one, put in a rubber strip.",
-                "ar": "ابنِ حاجزًا ثانيًا في النموذج القادم. ولهذا، ضع شريطًا مطاطيًا."
+                "ar": "ابنِ حشوة ثانية في النموذج القادم. ولهذا، ضع شريطًا مطاطيًا."
             },
             {
                 "who": "B",
@@ -140,7 +140,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Show me the seal with the box full.",
-                "ar": "أرني الحاجز والصندوق ممتلئ."
+                "ar": "أرني الحشوة والصندوق ممتلئ."
             },
             {
                 "who": "A",
@@ -279,7 +279,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "With the new mould and the second seal built in.",
-                "ar": "بالقالب الجديد والحاجز الثاني مبنيًا فيه."
+                "ar": "بالقالب الجديد والحشوة الثانية مبنية فيه."
             },
             {
                 "who": "B",

@@ -35,6 +35,7 @@ for t in \
     card_line_arabic_test \
     exam_count_test \
     listen_length_test \
+    term_consistency_test \
     dialogue_arabic_pairing_test \
     times_rule_test \
     possessive_rule_test \

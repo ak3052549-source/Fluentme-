@@ -51,12 +51,12 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And the canal?",
-                "ar": "والقناة؟"
+                "ar": "والترعة؟"
             },
             {
                 "who": "B",
                 "en": "The canal loses more at the edges than in the fields, and the heat takes the rest.",
-                "ar": "القناة تفقد عند الحواف أكثر مما تفقد في الحقول، والحرارة تأخذ الباقي."
+                "ar": "الترعة تفقد عند الحواف أكثر مما تفقد في الحقول، والحرارة تأخذ الباقي."
             },
             {
                 "who": "A",
@@ -249,7 +249,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the ones at the end of the canal, who get nothing in those four hours?",
-                "ar": "ومن في آخر القناة، ولا يحصلون على شيء في تلك الساعات الأربع؟"
+                "ar": "ومن في آخر الترعة، ولا يحصلون على شيء في تلك الساعات الأربع؟"
             },
             {
                 "who": "A",
