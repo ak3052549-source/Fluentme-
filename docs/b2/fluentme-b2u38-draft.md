@@ -34,3 +34,52 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 13. **get in** (phrasal verb) | to enter a car or a small vehicle | يركب | Get in and shut the door, the ferry will not wait.
    - ar: اركب وأغلق الباب، العبّارة لن تنتظر.
 
+### Section 3 | المكان
+
+14. **viewpoint** (noun) | the place the photograph is taken from | مطلّ | The viewpoint is a hundred metres past the gate and worth all of them.
+   - ar: المطلّ مئة متر بعد البوابة ويستحق كل متر.
+15. **cliff** (noun) | the edge that decides where the path ends | جرف | The path stops at the cliff and the fence stops before it.
+   - ar: ينتهي الدرب عند الجرف وينتهي السياج قبله.
+16. **stream** (noun) | the water that is easy to cross in July and not in March | جدول | The stream was a step in July and a problem in March.
+   - ar: كان الجدول خطوة في يوليو ومشكلة في مارس.
+17. **pond** (noun) | the small water where the children stop for an hour | بركة | The pond cost us an hour and gave us the best photograph.
+   - ar: كلّفتنا البركة ساعة وأعطتنا أفضل صورة.
+18. **wildlife** (noun) | what lives there and does not want the picnic | كائنات برية | The wildlife is the reason for the rules on the gate.
+   - ar: الكائنات البرية هي سبب القواعد على البوابة.
+19. **outskirts** (noun) | the edge of the city, where the excursion actually starts | ضواحي | The car park is on the outskirts and the map starts there.
+   - ar: موقف السيارات في الضواحي والخريطة تبدأ هناك.
+20. **muddy** (adjective) | the state of the path after two days of rain | موحل | The muddy half of the trail took the other half of the day.
+   - ar: نصف الدرب الموحل أخذ نصف اليوم الآخر.
+
+### Section 4 | اليوم
+
+21. **freezing** (adjective) | the temperature that changes what everybody packs | قارس | It was freezing at seven and warm by eleven.
+   - ar: كان الجو قارسًا في السابعة ودافئًا في الحادية عشرة.
+22. **thirst** (noun) | what one bottle of water does not fix | عطش | Thirst decides the second stop more than the timetable does.
+   - ar: العطش يقرّر التوقف الثاني أكثر من الجدول.
+23. **hunger** (noun) | what decides the time of the picnic more than the plan | جوع | Hunger moved the picnic to ten thirty.
+   - ar: نقل الجوع النزهة إلى العاشرة والنصف.
+24. **tiring** (adjective) | the honest word for eight miles with a bag | متعب | The last mile is the tiring one and it is also the quietest.
+   - ar: الميل الأخير هو المتعب وهو أيضًا الأهدأ.
+25. **packing** (noun) | the job that is left until the last ten minutes | تجهيز | The packing took ten minutes and the forgetting took the day.
+   - ar: استغرق التجهيز عشر دقائق واستغرق النسيان اليوم كله.
+26. **unpack** (verb) | to find out at home what you carried all day and did not need | يفرّغ | Unpack the bag and count what came back unopened.
+   - ar: فرّغ الحقيبة وأحصِ ما عاد غير مفتوح.
+
+### Section 5 | العودة
+
+27. **stopover** (noun) | the break in the middle that saves the second half | توقّف | The stopover at the village is not optional in August.
+   - ar: التوقف في القرية ليس اختياريًا في أغسطس.
+28. **refresh** (verb) | to eat and drink and start again | ينعش | Twenty minutes in the shade refreshed everybody.
+   - ar: عشرون دقيقة في الظل أنعشت الجميع.
+29. **fetch** (verb) | to go and bring the person who is still at the gate | يجلب | Somebody has to fetch the one who went back for the camera.
+   - ar: على أحدهم أن يجلب من رجع من أجل الكاميرا.
+30. **farewell** (noun) | the goodbye at the end, said properly or not at all | وداع | The farewell was four words and a hand on the shoulder.
+   - ar: كان الوداع أربع كلمات ويدًا على الكتف.
+31. **handshake** (noun) | what a group does at the end instead of a speech | مصافحة | A handshake and a photograph is the whole ceremony.
+   - ar: مصافحة وصورة هما المراسم كلها.
+32. **slip** (verb) | to lose your feet on the wet stone | ينزلق | He slipped on the bridge and the flask went into the stream.
+   - ar: انزلق على الجسر وذهب الترمس إلى الجدول.
+33. **show up** (phrasal verb) | to arrive without having said that you would | يحضر | Two people showed up at six with no bag and no shoes.
+   - ar: حضر شخصان في السادسة بلا حقيبة وبلا حذاء مناسب.
+
