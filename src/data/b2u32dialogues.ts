@@ -329,8 +329,8 @@ export const B2U32_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Of the gossip. It reached you before my apology did, and I have had no sympathy for myself since.",
-                "ar": "من النميمة. وصلت إليك قبل اعتذاري، ولم أشعر بأي تعاطف مع نفسي منذ ذلك الحين."
+                "en": "Of the gossip. It reached you before my apology did, and since then I have had no sympathy for myself.",
+                "ar": "من النميمة. وصلت إليك قبل اعتذاري، ومنذ ذلك الحين لم أجد في نفسي أي تعاطف."
             },
             {
                 "who": "A",

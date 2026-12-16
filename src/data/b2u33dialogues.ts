@@ -61,8 +61,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The flat the fire reached? And the neighbour with a disability could not get down the stairs.",
-                "ar": "الشقة التي وصلها الحريق؟ والجار من ذوي الإعاقة لم يستطع النزول من السلالم."
+                "en": "The flat the fire reached? The neighbour with a disability could not get down the stairs.",
+                "ar": "الشقة التي وصلها الحريق؟ الجار من ذوي الإعاقة لم يستطع النزول من السلالم."
             },
             {
                 "who": "B",
@@ -210,8 +210,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then at seven we have two hours and forty beds to remake, and the evacuation of the second hall is written down before we start.",
-                "ar": "إذن في السابعة لدينا ساعتان وأربعون سريرًا نعيد ترتيبها، وإخلاء القاعة الثانية مكتوب قبل أن نبدأ."
+                "en": "Then at seven we have two hours and forty beds to make up, and the evacuation of the second hall is written down before we start.",
+                "ar": "إذن في السابعة لدينا ساعتان وأربعون سريرًا نجهّزها، وإخلاء القاعة الثانية مكتوب قبل أن نبدأ."
             },
             {
                 "who": "B",

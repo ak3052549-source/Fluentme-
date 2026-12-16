@@ -1589,7 +1589,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D196: [
         { q: "In Listening 2, what did the burglar leave open?", options: ["The door of the flat.", "The gate.", "The box of collars.", "The kennel."], answer: 0, why: "\"A burglar went through the flat and left the door open.\"" },
-        { q: "In Listening 2, how long does the pound keep a dog?", options: ["Four days.", "Seven days from midnight on the day it arrives.", "Ninety days.", "Until the owner calls."], answer: 1, why: "\"Seven days, and the seven days start at midnight on the day they arrive.\"" },
+        { q: "In Listening 2, how long does the pound keep a dog?", options: ["Four days.", "Seven days from midnight on the day it arrives.", "Ninety days.", "Until the owner calls."], answer: 1, why: "\"Seven days, and the seven days start at midnight on the day he arrives.\"" },
         { q: "In Listening 2, what is inscribed on the tag?", options: ["A number and no name.", "The old address.", "The chip number.", "The dog's name."], answer: 0, why: "\"His tag is inscribed with a number and no name.\"" },
     ],
     D197: [

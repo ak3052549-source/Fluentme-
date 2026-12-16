@@ -135,18 +135,18 @@ export const B2U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then he is the one at the back, and he is delicate with strangers.",
-                "ar": "إذن هو الذي في الخلف، وهو هشّ مع الغرباء."
+                "en": "Then he is the one at the back. He is delicate, and strangers make him worse.",
+                "ar": "إذن هو الذي في الخلف. هو هشّ، والغرباء يزيدون حاله سوءًا."
             },
             {
                 "who": "A",
-                "en": "He was flawless at the vet in March.",
-                "ar": "كان بلا عيب عند الطبيب في مارس."
+                "en": "He was in good shape at the vet in March.",
+                "ar": "كان في حالة جيدة عند الطبيب في مارس."
             },
             {
                 "who": "B",
-                "en": "He is flawless and he is frightened, which is not the same thing.",
-                "ar": "هو بلا عيب وهو خائف، وهذا ليس الشيء نفسه."
+                "en": "He has no marks on him, so he is flawless by the standard, and he is frightened; that is not the same thing.",
+                "ar": "لا توجد عليه أي علامات، فهو بلا عيب بحسب المعيار، وهو خائف؛ وهذا ليس الشيء نفسه."
             },
             {
                 "who": "A",
@@ -175,8 +175,8 @@ export const B2U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "He chased him, and then he had to flee from the noise himself.",
-                "ar": "طارده، ثم اضطر أن يفرّ من الضجيج."
+                "en": "He chased him, and then he had to flee, and the noise followed him out.",
+                "ar": "طارده، ثم اضطر أن يفرّ، وتبعه الضجيج إلى الخارج."
             },
             {
                 "who": "A",
@@ -215,8 +215,8 @@ export const B2U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Seven days, and the seven days start at midnight on the day they arrive, and he has four left.",
-                "ar": "سبعة أيام، والسبعة تبدأ من منتصف الليل يوم الوصول، وبقي له أربعة."
+                "en": "Seven days, and the seven days start at midnight on the day he arrives, and he has four left.",
+                "ar": "سبعة أيام، والسبعة تبدأ من منتصف الليل يوم يصل، وبقي له أربعة."
             },
             {
                 "who": "A",

@@ -106,7 +106,7 @@ export const B2U34 = [
         "en": "flawless",
         "pos": "صفة",
         "sense": "no scratch, no mark, no wear",
-        "ex_en": "A flawless description matches a thousand things.",
+        "ex_en": "A flawless description matches a thousand umbrellas.",
         "ex_ar": "الوصف الذي بلا عيب ينطبق على ألف شيء.",
         "section": "B2U34S2",
         "src": "open-profile-selection"
@@ -227,7 +227,7 @@ export const B2U34 = [
         "en": "clumsy",
         "pos": "صفة",
         "sense": "losing things by moving badly, not by bad luck",
-        "ex_en": "I am clumsy with gloves on, and that is how the ring went.",
+        "ex_en": "I am clumsy with gloves on, and that is how I lost the ring.",
         "ex_ar": "أنا أخرق وأنا أرتدي القفازات، وهكذا ضاع الخاتم.",
         "section": "B2U34S3",
         "src": "open-profile-selection"

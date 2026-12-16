@@ -86,8 +86,8 @@ export const B2U30_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The market has parked on the pavement for sixty years, and the litter is cleared by the council, and one wheelchair still has to pass.",
-                "ar": "السوق أوقفت سياراتها على الرصيف ستين سنة، والمجلس يرفع المهملات، وما زال كرسي متحرك واحد عليه أن يمرّ."
+                "en": "The traders have parked on the pavement for sixty years, and the litter is cleared by the council, and one wheelchair still has to pass.",
+                "ar": "أصحاب البسطات يوقفون سياراتهم على الرصيف ستين سنة، والمجلس يرفع المهملات، وما زال كرسي متحرك واحد عليه أن يمرّ."
             },
             {
                 "who": "A",

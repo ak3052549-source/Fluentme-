@@ -158,7 +158,7 @@ export const B2U34_EXAM = [
             "Until the owner calls."
         ],
         "answer": 1,
-        "why": "\"Seven days, and the seven days start at midnight on the day they arrive.\"",
+        "why": "\"Seven days, and the seven days start at midnight on the day he arrives.\"",
         "listenIndex": 2
     },
     {

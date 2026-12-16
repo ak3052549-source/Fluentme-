@@ -139,7 +139,7 @@ export const B2U32 = [
         "en": "shame",
         "pos": "اسم",
         "sense": "the same feeling, named by the person who caused it",
-        "ex_en": "He named the shame before he apologised, and the order mattered.",
+        "ex_en": "He named his shame before he apologised, and the order mattered.",
         "ex_ar": "قال «عار» قبل أن يقول «آسف»، والترتيب كان مهمًا.",
         "section": "B2U32S2",
         "src": "open-profile-selection"

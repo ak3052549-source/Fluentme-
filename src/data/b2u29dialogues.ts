@@ -26,8 +26,8 @@ export const B2U29_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "For this strain. The scan shows a tear at the back of the calf, and the wound goes deep into the muscle.",
-                "ar": "لهذا الشدّ. الصورة تُظهر تمزّقًا في خلف الساق، والجرح يمتد عميقًا في العضلة."
+                "en": "For this strain. The scan shows a tear at the back of the calf, and there is no wound, but the tear goes deep into the muscle.",
+                "ar": "لهذا الشدّ. الصورة تُظهر تمزّقًا في خلف الساق، ولا يوجد جرح، لكن التمزّق يمتد عميقًا في العضلة."
             },
             {
                 "who": "A",
