@@ -134,7 +134,7 @@ export const B2U39_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "Why does the reader accept the meeting on the ferry?",
+        "prompt": "In Listening 1, why does the reader accept the meeting on the ferry?",
         "options": [
             "Because the ferry is in the first chapter.",
             "Because the narrator arranges it.",
@@ -148,7 +148,7 @@ export const B2U39_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "What does the fire lead up to?",
+        "prompt": "In Listening 2, what does the fire lead up to?",
         "options": [
             "Nothing, which is the point.",
             "The wedding the genre promised.",
@@ -162,7 +162,7 @@ export const B2U39_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "What is the motive in the end?",
+        "prompt": "In Listening 3, what is the motive in the end?",
         "options": [
             "Revenge, not fear.",
             "Fear, not revenge.",

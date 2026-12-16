@@ -182,3 +182,11 @@ b2u40	exam item 10	exam option	Exam reviewer: "holding in her opinion" is correc
 b2u10	exam item 10	exam reason	Exam reviewer: the reason said set out is not separable, which is false. It now says the real fault, that the object is a clause	fixed
 b2u22	exam item 3	exam reason	Exam reviewer: the reason only repeated the prompt. It now says what illegal means here	fixed
 b2u22	exam item 13	exam reason	Exam reviewer: the reason quoted the company, not the chair. It now quotes "Then produce the order."	fixed
+b2u7	exam item 11	exam option	Exam reviewer: the key was 103 characters against 27 to 34 for the distractors, so length marked it. Options B and D are now short	fixed
+b2u20	exam item 9	exam option	Exam reviewer: the key was 45 characters against 10 to 17. Now "People in general, unnamed."	fixed
+b2u24	exam item 13	exam option	Exam reviewer: the key was a 78-character three-part list. The distractors are now lists of the same shape	fixed
+b2u34	exam item 12	exam option	Exam reviewer: the key was 72 characters against 10 to 22. Distractors now carry comparable detail	fixed
+b2u35	exam item 12	exam option	Exam reviewer: the key was 54 characters against 17 to 25. Option B is now shorter and option D longer	fixed
+b2u26	exam item 11	exam item	Exam reviewer: the item asked why Mariam keeps the bowls and keyed "because the straight ones are in the cupboard", which is not a reason. Rewritten to ask what she says about them, keyed to her own line	fixed
+b2u39	exam items 11-13	exam prompt	Exam reviewer: the three listening prompts had no "In Listening N" label. Added	fixed
+b2u40	exam items 11-13	exam prompt	Exam reviewer: the three listening prompts had no "In Listening N" label. Added	fixed

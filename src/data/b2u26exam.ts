@@ -134,15 +134,15 @@ export const B2U26_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does Mariam keep the bowls that are not straight?",
+        "prompt": "In Listening 1, what does Mariam say about the bowls that are not straight?",
         "options": [
-            "Because the straight ones are in the cupboard.",
-            "Because the kiln broke them.",
-            "Because the society asked for them.",
-            "Because she has no cupboard."
+            "She keeps them, and a collector would keep neither.",
+            "She gives them to the society.",
+            "The kiln broke them.",
+            "She has no cupboard."
         ],
         "answer": 0,
-        "why": "\"The straight ones are in the cupboard. These are the ones I keep.\"",
+        "why": "\"The straight ones are in the cupboard. These are the ones I keep, and a collector would keep neither.\"",
         "listenIndex": 1
     },
     {

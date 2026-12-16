@@ -137,7 +137,7 @@ export const B2U7_EXAM = [
         "prompt": "In Listening 1, why does Tarek want a shorter leaflet?",
         "options": [
             "The printer is not working.",
-            "People close the door when they hear the word charity, so one side with a photograph is easier to read.",
+            "People close the door when they hear the word charity.",
             "The council asked for fewer lines.",
             "Nadia cannot write four lines."
         ],

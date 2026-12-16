@@ -134,7 +134,7 @@ export const B2U40_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "What is the obstacle the review names?",
+        "prompt": "In Listening 1, what is the obstacle the review names?",
         "options": [
             "The second payment that is not coming.",
             "The third week of the quarter.",
@@ -148,7 +148,7 @@ export const B2U40_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "What does the team give up?",
+        "prompt": "In Listening 2, what does the team give up?",
         "options": [
             "The second launch.",
             "The first launch.",
@@ -162,7 +162,7 @@ export const B2U40_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "What does the director ask after endorsing the plan?",
+        "prompt": "In Listening 3, what does the director ask after endorsing the plan?",
         "options": [
             "Who executes it.",
             "Who wrote it.",

@@ -151,7 +151,7 @@ export const B2U34_EXAM = [
         "prompt": "In Listening 2, how long does the kennel keep a dog?",
         "options": [
             "Four days.",
-            "Seven days, and the seven days start at midnight on the day they arrive.",
+            "Seven days, counted from midnight on the day the dog arrives.",
             "Ninety days.",
             "Until the owner calls."
         ],

@@ -110,7 +110,7 @@ export const B2U20_EXAM = [
         "en": true,
         "prompt": "“It is believed that the video shows this street.” Who believes it?",
         "options": [
-            "People in general; the sentence does not say.",
+            "People in general, unnamed.",
             "The video.",
             "The street.",
             "The speaker only."

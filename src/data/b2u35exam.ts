@@ -151,7 +151,7 @@ export const B2U35_EXAM = [
         "prompt": "In Listening 2, what does Hoda say the parsley is?",
         "options": [
             "The last ingredient.",
-            "The difference between a stew and a stew with parsley.",
+            "The difference a small thing makes to a plain dish.",
             "A waste of money.",
             "The reason for the bunch."
         ],
