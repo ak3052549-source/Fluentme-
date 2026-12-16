@@ -96,7 +96,7 @@ def check(no_audio):
         assert all(a != b for a, b in zip(who, who[1:])), 'a speaker answers herself: %s' % d['id']
         assert all(l['ar'].strip() and l['en'].strip() for l in d['lines'])
     assert ''.join(l['who'] for l in dialogues[0]['lines']) == 'AB' * 10
-    assert ''.join(l['who'] for l in dialogues[1]['lines']) == 'CA' * 10 + 'C'
+    assert ''.join(l['who'] for l in dialogues[1]['lines']) == 'BA' * 10 + 'B'
     assert ''.join(l['who'] for l in dialogues[2]['lines']) == 'ABABABACBACBABACBABACA'
     # This unit has two sides of a table, not three: the person asking is A in
     # every script and the person answering is B. The rule that still holds is

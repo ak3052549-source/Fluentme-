@@ -144,11 +144,6 @@ def coverage(unit):
         for label, text in texts:
             if text and shows_en(text, word):
                 where.append(label)
-        for other in cards:
-            if other['id'] == card['id']:
-                continue
-            if other.get('ex_en') and shows_en(other['ex_en'], word):
-                where.append("example of %s" % other['en'])
         rows.append({'id': card['id'], 'en': word, 'where': sorted(set(where))})
     return rows
 

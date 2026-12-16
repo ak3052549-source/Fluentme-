@@ -31978,23 +31978,23 @@ var B2U22_DIALOGUES = [
 		"id": "D159",
 		"title_ar": "الاستغناء",
 		"title_en": "The dismissal",
-		"scene_ar": "الاثنين، مكتب بلا كراسٍ، ورسالة مكتوبة سلفًا.",
+		"scene_ar": "ثلاثاء في غرفة صغيرة، وخطاب بتاريخ فبراير.",
 		"book_ref": "",
 		"lines": [
 			{
 				"who": "A",
 				"en": "You are telling me the post is gone.",
-				"ar": "أنت تقول لي إن المنصب اختفى."
+				"ar": "أنت تقول لي إن الوظيفة ذهبت."
 			},
 			{
 				"who": "B",
 				"en": "The post is redundant. It is not about you.",
-				"ar": "المنصب مستغنى عنه. الأمر ليس عنك."
+				"ar": "الوظيفة زائدة. الأمر ليس عنك."
 			},
 			{
 				"who": "A",
 				"en": "The work is still being done. Somebody did it on Friday.",
-				"ar": "العمل ما زال يُنجز. أحدهم أنجزه الجمعة."
+				"ar": "العمل ما زال يُنجز. أحدهم أنجزه يوم الجمعة."
 			},
 			{
 				"who": "B",
@@ -32003,83 +32003,83 @@ var B2U22_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "If you had told the union, we would not be in this room.",
-				"ar": "لو أنكم أبلغتم النقابة لما كنا في هذه الغرفة."
+				"en": "My employment here is nine years, and the letter gives me four.",
+				"ar": "عملي هنا تسع سنوات، والخطاب يعطيني أربعًا."
 			},
 			{
 				"who": "B",
-				"en": "The union is not part of this.",
-				"ar": "النقابة ليست طرفًا في هذا."
+				"en": "The letter is about notice, not about employment.",
+				"ar": "الخطاب عن مدة الإشعار لا عن العمل نفسه."
 			},
 			{
 				"who": "A",
-				"en": "The union is part of this by law.",
-				"ar": "النقابة طرف في هذا بحكم القانون."
+				"en": "Nine years in this workplace and the notice is four weeks.",
+				"ar": "تسع سنوات في مكان العمل هذا والإشعار أربعة أسابيع."
+			},
+			{
+				"who": "B",
+				"en": "That is what the law says, and the law is what I have to follow.",
+				"ar": "هذا ما يقوله القانون، والقانون هو ما عليّ اتباعه."
+			},
+			{
+				"who": "A",
+				"en": "The employer sacked four people in March and called it a restructure.",
+				"ar": "استغنى صاحب العمل عن أربعة أشخاص في مارس وسمّى ذلك إعادة هيكلة."
+			},
+			{
+				"who": "B",
+				"en": "We sacked nobody. The posts went.",
+				"ar": "لم نستغنِ عن أحد. الوظائف هي التي ذهبت."
+			},
+			{
+				"who": "A",
+				"en": "Two of the four are still unemployed, and the rota changed before the letter.",
+				"ar": "اثنان من الأربعة ما زالا عاطلين، والجدول تغيّر قبل الخطاب."
+			},
+			{
+				"who": "B",
+				"en": "Then the schedule came early and the notice came late.",
+				"ar": "إذن جاء الجدول مبكرًا وجاء الإشعار متأخرًا."
+			},
+			{
+				"who": "A",
+				"en": "If you had told the union, we would not be in this room.",
+				"ar": "لو أبلغتم النقابة لما كنا في هذه الغرفة."
+			},
+			{
+				"who": "B",
+				"en": "The union is not part of this affair.",
+				"ar": "النقابة ليست طرفًا في هذا الأمر."
+			},
+			{
+				"who": "A",
+				"en": "The union is part of this by law, and the membership is most of the building.",
+				"ar": "النقابة طرف في هذا بحكم القانون، والعضوية تشمل معظم المبنى."
 			},
 			{
 				"who": "B",
 				"en": "The process was legal.",
-				"ar": "كان الإجراء قانونيًا."
+				"ar": "الإجراء كان قانونيًا."
 			},
 			{
 				"who": "A",
-				"en": "The process was legal and it was wrong, and both are true.",
-				"ar": "كان الإجراء قانونيًا وكان خطأً، والاثنان صحيحان."
+				"en": "The process was legal and it was done unfairly, and both are true.",
+				"ar": "كان الإجراء قانونيًا ونُفّذ بغير إنصاف، والاثنان صحيحان."
+			},
+			{
+				"who": "B",
+				"en": "Nobody was mistreated in this room.",
+				"ar": "لم يُعامل أحد معاملة سيئة في هذه الغرفة."
+			},
+			{
+				"who": "A",
+				"en": "You treat the night shift as if it were not the same job, and that treatment is what I am asking about.",
+				"ar": "تعاملون الوردية الليلية كأنها ليست الوظيفة نفسها، وهذه المعاملة هي ما أسأل عنه."
 			},
 			{
 				"who": "B",
 				"en": "Sign here and the notice is paid.",
 				"ar": "وقّع هنا ويُدفع الإشعار."
-			},
-			{
-				"who": "A",
-				"en": "How much notice?",
-				"ar": "كم إشعار؟"
-			},
-			{
-				"who": "B",
-				"en": "Four weeks, and the letter says February.",
-				"ar": "أربعة أسابيع، والرسالة تقول فبراير."
-			},
-			{
-				"who": "A",
-				"en": "It is March.",
-				"ar": "إنه مارس."
-			},
-			{
-				"who": "B",
-				"en": "Then it is four weeks from February.",
-				"ar": "إذن أربعة أسابيع من فبراير."
-			},
-			{
-				"who": "A",
-				"en": "If I sign that, I have accepted February.",
-				"ar": "إن وقّعت ذلك أكون قد قبلت فبراير."
-			},
-			{
-				"who": "B",
-				"en": "You have accepted nothing. You have signed.",
-				"ar": "لم تقبل شيئًا. أنت وقّعت."
-			},
-			{
-				"who": "A",
-				"en": "I am not signing, and I am asking for the list.",
-				"ar": "لن أوقّع، وأطلب القائمة."
-			},
-			{
-				"who": "B",
-				"en": "Which list?",
-				"ar": "أيّ قائمة؟"
-			},
-			{
-				"who": "A",
-				"en": "The list of who was chosen and who was not.",
-				"ar": "قائمة من اختير ومن لم يُختر."
-			},
-			{
-				"who": "B",
-				"en": "There is no list.",
-				"ar": "لا توجد قائمة."
 			}
 		]
 	},
@@ -32087,13 +32087,13 @@ var B2U22_DIALOGUES = [
 		"id": "D160",
 		"title_ar": "النقابة",
 		"title_en": "The union",
-		"scene_ar": "الأربعاء، غرفة فوق دكّان، وأربع مئة عضو لم يُبلَغوا.",
+		"scene_ar": "الأربعاء في قاعة النقابة، وقائمة لم تُعطَ بعد.",
 		"book_ref": "",
 		"lines": [
 			{
-				"who": "C",
+				"who": "B",
 				"en": "There is a list. There is always a list.",
-				"ar": "توجد قائمة. توجد دائمًا قائمة."
+				"ar": "هناك قائمة. هناك دائمًا قائمة."
 			},
 			{
 				"who": "A",
@@ -32101,99 +32101,99 @@ var B2U22_DIALOGUES = [
 				"ar": "إذن نطلبها كتابةً."
 			},
 			{
-				"who": "C",
-				"en": "We asked in writing on Monday.",
-				"ar": "طلبناها كتابةً الاثنين."
+				"who": "B",
+				"en": "We asked in writing on Monday, and the representative asked with us.",
+				"ar": "طلبناها كتابةً يوم الاثنين، وطلبها الممثّل معنا."
 			},
 			{
 				"who": "A",
 				"en": "And?",
-				"ar": "وماذا؟"
+				"ar": "وماذا بعد؟"
 			},
 			{
-				"who": "C",
+				"who": "B",
 				"en": "Nothing. And nothing is an answer we can use.",
 				"ar": "لا شيء. ولا شيء جواب يمكن استخدامه."
 			},
 			{
 				"who": "A",
 				"en": "How many were laid off?",
-				"ar": "كم استُغني عنه؟"
+				"ar": "كم شخصًا سُرّح؟"
 			},
 			{
-				"who": "C",
-				"en": "Six. And two were hired in the same week.",
-				"ar": "ستة. وعُيّن اثنان في الأسبوع نفسه."
+				"who": "B",
+				"en": "Six. Two were hired in the same week, with unemployment at nine in this town.",
+				"ar": "ستة. ووظّفوا اثنين في الأسبوع نفسه، والبطالة في هذه البلدة تسعة."
 			},
 			{
 				"who": "A",
 				"en": "That is not redundancy. That is a choice.",
-				"ar": "هذا ليس استغناءً. هذا اختيار."
+				"ar": "هذا ليس زيادة في الوظائف. هذا اختيار."
 			},
 			{
-				"who": "C",
+				"who": "B",
 				"en": "It is a choice with a form.",
-				"ar": "إنه اختيار باستمارة."
+				"ar": "اختيار له استمارة."
 			},
 			{
 				"who": "A",
-				"en": "Who chose?",
-				"ar": "ومن اختار؟"
+				"en": "Who represents the night shift now, and who recorded the noticeable drop in it?",
+				"ar": "من يمثّل الوردية الليلية الآن، ومن سجّل هذا النقص الملحوظ فيها؟"
 			},
 			{
-				"who": "C",
+				"who": "B",
 				"en": "The manager, and the manager is a member, which is the problem.",
 				"ar": "المدير، والمدير عضو، وهذه هي المشكلة."
 			},
 			{
 				"who": "A",
-				"en": "Can a manager be a member?",
-				"ar": "هل يمكن أن يكون المدير عضوًا؟"
+				"en": "Can a manager hold membership of the union and sit in both rooms?",
+				"ar": "هل يستطيع المدير أن يحمل عضوية النقابة ويجلس في الغرفتين؟"
 			},
 			{
-				"who": "C",
-				"en": "He can, and he should not sit in both rooms.",
-				"ar": "يمكن، ولا ينبغي أن يجلس في الغرفتين."
-			},
-			{
-				"who": "A",
-				"en": "So we walk out.",
-				"ar": "إذن ننسحب."
-			},
-			{
-				"who": "C",
-				"en": "We walk out when the list is refused, not before.",
-				"ar": "ننسحب حين تُرفض القائمة، لا قبل ذلك."
+				"who": "B",
+				"en": "He can, and he should not.",
+				"ar": "يستطيع، ولا ينبغي له."
 			},
 			{
 				"who": "A",
-				"en": "And if they refuse it forever?",
-				"ar": "وإن رفضوها إلى الأبد؟"
+				"en": "Then we fight back with the list, not with a strike.",
+				"ar": "إذن نردّ بالقائمة لا بالإضراب."
 			},
 			{
-				"who": "C",
+				"who": "B",
+				"en": "We fight back when the list is refused, not before.",
+				"ar": "نردّ حين تُرفض القائمة، لا قبل ذلك."
+			},
+			{
+				"who": "A",
+				"en": "And if they refuse it forever, is that repression or just a bad office?",
+				"ar": "وإن رفضوها إلى الأبد، أهذا قمع أم مجرد مكتب سيئ؟"
+			},
+			{
+				"who": "B",
 				"en": "Then the refusal becomes the case, and the case is stronger than the list.",
 				"ar": "إذن يصبح الرفض هو القضية، والقضية أقوى من القائمة."
 			},
 			{
 				"who": "A",
-				"en": "If we had walked out on Monday, would they have answered?",
-				"ar": "لو انسحبنا الاثنين، هل كانوا سيجيبون؟"
+				"en": "What did they say about the two who were hired?",
+				"ar": "وماذا قالوا عن الاثنين الذين وُظّفوا؟"
 			},
 			{
-				"who": "C",
-				"en": "If we had walked out on Monday, they would have called it a wildcat strike.",
-				"ar": "لو انسحبنا الاثنين لسمّوه إضرابًا غير قانوني."
+				"who": "B",
+				"en": "Nothing, and the discrimination is in the list nobody will hand over.",
+				"ar": "لا شيء، والتمييز في القائمة التي لا يسلّمها أحد."
 			},
 			{
 				"who": "A",
-				"en": "So we wait.",
-				"ar": "إذن ننتظر."
+				"en": "They did not discriminate in the letter. They discriminated in the phone calls.",
+				"ar": "لم يميّزوا في الخطاب. ميّزوا في المكالمات."
 			},
 			{
-				"who": "C",
-				"en": "We wait with the request in writing, and we keep every copy.",
-				"ar": "ننتظر والطلب كتابةً، ونحفظ كل نسخة."
+				"who": "B",
+				"en": "Then the phone calls are the human rights question, and they are also the wage question.",
+				"ar": "إذن المكالمات هي مسألة حقوق الإنسان، وهي أيضًا مسألة الأجر."
 			}
 		]
 	},
@@ -32201,13 +32201,13 @@ var B2U22_DIALOGUES = [
 		"id": "D161",
 		"title_ar": "الجلسة",
 		"title_en": "The hearing",
-		"scene_ar": "الخميس، قاعة جلسة، وشركة أحضرت محاميًا ولم تُحضر قائمة.",
+		"scene_ar": "الجمعة في غرفة الاستماع، وأربعة عشر يومًا على الطاولة.",
 		"book_ref": "",
 		"lines": [
 			{
 				"who": "A",
 				"en": "This is a hearing, not a court. I can ask, and I cannot order.",
-				"ar": "هذه جلسة، لا محكمة. أستطيع أن أسأل، ولا أستطيع أن آمر."
+				"ar": "هذه جلسة استماع لا محكمة. أستطيع أن أسأل ولا أستطيع أن آمر."
 			},
 			{
 				"who": "B",
@@ -32217,7 +32217,7 @@ var B2U22_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "The company will answer what I ask, or I will note that it did not.",
-				"ar": "ستجيب الشركة عمّا أسأل، أو سأدوّن أنها لم تُجب."
+				"ar": "ستجيب الشركة عما أسأل، أو سأدوّن أنها لم تجب."
 			},
 			{
 				"who": "B",
@@ -32227,17 +32227,17 @@ var B2U22_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "On what ground?",
-				"ar": "على أيّ أساس؟"
+				"ar": "وعلى أي أساس؟"
 			},
 			{
 				"who": "B",
 				"en": "Confidentiality.",
-				"ar": "السرّية."
+				"ar": "السرية."
 			},
 			{
 				"who": "A",
 				"en": "The list is names of employees. Objection thrown out.",
-				"ar": "القائمة أسماء عاملين. الاعتراض مرفوض."
+				"ar": "القائمة أسماء موظفين. يُرفض الاعتراض."
 			},
 			{
 				"who": "C",
@@ -32252,12 +32252,12 @@ var B2U22_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "It is a submission, and I am writing it down.",
-				"ar": "هذا طلب، وأنا أدوّنه."
+				"ar": "هذا طعن، وأنا أدوّنه."
 			},
 			{
 				"who": "C",
 				"en": "Six laid off, two hired, and the representative told last.",
-				"ar": "ستة استُغني عنهم، واثنان عُيّنا، والممثّل آخر من عُلم."
+				"ar": "ستة سُرّحوا، واثنان وُظّفا، والممثّل أُبلغ آخرًا."
 			},
 			{
 				"who": "B",
@@ -32271,38 +32271,38 @@ var B2U22_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The dismissal was legal.",
-				"ar": "كان الصرف قانونيًا."
+				"en": "The dismissal was done legally.",
+				"ar": "نُفّذ الفصل قانونيًا."
 			},
 			{
 				"who": "A",
-				"en": "It was legal and it was done to the wrong person first.",
-				"ar": "كان قانونيًا ونُفّذ على الشخص الخطأ أولًا."
+				"en": "It was legal, it was not fair, and it was done to the wrong person first.",
+				"ar": "كان قانونيًا ولم يكن منصفًا، ونُفّذ على الشخص الخطأ أولًا."
 			},
 			{
 				"who": "C",
-				"en": "Dismissing the representative first is illegal.",
-				"ar": "صرف الممثّل أولًا غير قانوني."
+				"en": "Dismissing the representative first was done illegally.",
+				"ar": "فصل الممثّل أولًا نُفّذ بشكل غير قانوني."
 			},
 			{
 				"who": "B",
-				"en": "He was not dismissed first. He was dismissed fourth.",
-				"ar": "لم يُصرف أولًا. صُرف رابعًا."
+				"en": "He did not resign, and he was not dismissed first. He was dismissed fourth.",
+				"ar": "لم يستقل، ولم يُفصل أولًا. فُصل رابعًا."
 			},
 			{
 				"who": "A",
 				"en": "Then produce the order.",
-				"ar": "إذن أخرجوا الترتيب."
+				"ar": "إذن قدّموا الترتيب."
 			},
 			{
 				"who": "B",
-				"en": "We will produce it within fourteen days.",
-				"ar": "سنُخرجه في أربعة عشر يومًا."
+				"en": "We will produce it within fourteen days, and we will compensate the six.",
+				"ar": "سنقدّمه في أربعة عشر يومًا، وسنعوّض الستة."
 			},
 			{
 				"who": "A",
-				"en": "Fourteen days, and the list with it.",
-				"ar": "أربعة عشر يومًا، والقائمة معه."
+				"en": "Fourteen days, the list with it, and the settlement in writing.",
+				"ar": "أربعة عشر يومًا، ومعها القائمة، والتسوية كتابةً."
 			},
 			{
 				"who": "C",
@@ -32312,7 +32312,7 @@ var B2U22_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Then the hearing has found something, and it will say so in writing.",
-				"ar": "إذن وجدت الجلسة شيئًا، وستقوله كتابةً."
+				"ar": "إذن وجدت الجلسة شيئًا، وستقول ذلك كتابةً."
 			}
 		]
 	}
@@ -83461,26 +83461,26 @@ var LISTEN_QUESTIONS = {
 	],
 	D159: [
 		{
-			q: "In Listening 1, why does the worker refuse to sign?",
+			q: "In Listening 1, what does the manager say the letter is about?",
 			options: [
-				"Signing would accept a February date in March.",
-				"The notice is only two weeks.",
-				"The manager will not give him a copy.",
-				"He has already signed another letter."
+				"Notice, not employment.",
+				"The union, not the post.",
+				"The rota, not the notice.",
+				"The law, not the letter."
 			],
 			answer: 0,
-			why: "\"If I sign that, I have accepted February.\" and \"It is March.\""
+			why: "\"The letter is about notice, not about employment.\""
 		},
 		{
-			q: "What does the worker ask for instead?",
+			q: "What does the worker say the union is?",
 			options: [
-				"The list of who was chosen and who was not.",
-				"A different manager.",
-				"Two more weeks of notice.",
-				"A meeting with the union."
+				"Part of this by law.",
+				"A favour the manager may grant.",
+				"A separate company.",
+				"Only for the day shift."
 			],
 			answer: 0,
-			why: "\"I am asking for the list.\""
+			why: "\"The union is part of this by law, and the membership is most of the building.\""
 		},
 		{
 			q: "What does the manager say the process was?",
@@ -83507,15 +83507,15 @@ var LISTEN_QUESTIONS = {
 			why: "\"the manager is a member, which is the problem.\""
 		},
 		{
-			q: "Why does the representative refuse to walk out on Monday?",
+			q: "When does the representative say they fight back?",
 			options: [
-				"It would be called a wildcat strike.",
-				"The members did not vote for it.",
-				"The list had already arrived.",
-				"The manager asked them not to."
+				"When the list is refused.",
+				"On Monday, whatever happens.",
+				"After the hearing.",
+				"When the wage claim is ready."
 			],
 			answer: 0,
-			why: "\"they would have called it a wildcat strike.\""
+			why: "\"We fight back when the list is refused, not before.\""
 		},
 		{
 			q: "What does the representative say is stronger than the list?",
@@ -83539,7 +83539,7 @@ var LISTEN_QUESTIONS = {
 				"The settlement figure."
 			],
 			answer: 0,
-			why: "\"Fourteen days, and the list with it.\""
+			why: "\"Fourteen days, the list with it, and the settlement in writing.\""
 		},
 		{
 			q: "What does the chair say a hearing can do?",
@@ -86008,8 +86008,8 @@ var LISTEN_ROLES = {
 		b: "المدير"
 	},
 	D160: {
-		c: "الممثّل",
-		a: "العامل"
+		a: "العامل",
+		b: "الممثّل"
 	},
 	D161: {
 		a: "رئيس الجلسة",
@@ -86394,9 +86394,9 @@ var DLG_AUDIO = {
 	D156: "/assets/D156-pRW3Ls6x.mp3",
 	D157: "/assets/D157-De7YauKM.mp3",
 	D158: "/assets/D158-lkSnUA6v.mp3",
-	D159: "/assets/D159-bmuAqswm.mp3",
-	D160: "/assets/D160-5GR50Q78.mp3",
-	D161: "/assets/D161-lr8Q6Dbs.mp3",
+	D159: "/assets/D159-DEYVAsQc.mp3",
+	D160: "/assets/D160-D5Q9NCQv.mp3",
+	D161: "/assets/D161-DYDH9W03.mp3",
 	D162: "/assets/D162-CHlFsofV.mp3",
 	D163: "/assets/D163-Bnwz1F_B.mp3",
 	D164: "/assets/D164-LnKtWfhr.mp3",
