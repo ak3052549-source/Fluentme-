@@ -248,9 +248,9 @@ export const B2U38 = [
         "unit": "B2U38",
         "en": "hunger",
         "pos": "اسم",
-        "sense": "what decides the time of the picnic more than the plan",
+        "sense": "the feeling that you need to eat",
         "ex_en": "Hunger moved the picnic an hour earlier than the plan.",
-        "ex_ar": "نقل الجوع النزهة ساعة كاملة قبل الخطة.",
+        "ex_ar": "قدّم الجوع موعد النزهة ساعة عن الخطة.",
         "section": "B2U38S4",
         "src": "open-profile-selection"
     },

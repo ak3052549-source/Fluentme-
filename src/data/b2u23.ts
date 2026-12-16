@@ -215,9 +215,9 @@ export const B2U23 = [
         "unit": "B2U23",
         "en": "thorough",
         "pos": "صفة",
-        "sense": "every part of it done",
+        "sense": "done with care, with every part of it covered",
         "ex_en": "Her handover is thorough, with every file and every date in it.",
-        "ex_ar": "تسليمها شامل، والتسليم الشامل دورة تدريبية.",
+        "ex_ar": "تسليمها شامل، فيه كل ملف وكل تاريخ.",
         "section": "B2U23S3",
         "src": "open-profile-selection"
     },
