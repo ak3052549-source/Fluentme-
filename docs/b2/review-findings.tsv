@@ -9,3 +9,9 @@ b2u2	D100.11	arabic term	"deposit" rendered التأمين here while the level'
 b2u2	whole unit	read	36 cards with glosses and both examples, 63 lines of D99-D101 with Arabic, 12 exam items with keys: apart from the example-translation defect above and the deposit term, no finding	fixed
 b2u2	cards 5,6,7,8,9,10,11,12,13,14,15,16,18,19,20,21,22,23,24,25,26,28,29,30,31,32,33,36	arabic example	Arabic example rewritten to translate its own English exactly; 28 cards changed, English and audio untouched	reported
 b2u2	D100.11	arabic term	deposit as التأمين changed to العربون, matching the level's other units	fixed
+b2u3	D104.18	arabic	"it ended abruptly with a door" rendered بصفير الباب (the door's squeak); changed to بإغلاق الباب بعنف	fixed
+b2u3	B2U3-11,19,33	arabic	shift singular vs "night shifts"; "washes up after himself" rendered بعده; "the other two" rendered الآخرين -> ورديات ليلية, بعد أن ينتهي, الآخرَين	fixed
+b2u3	whole unit	read	35 cards with glosses and both examples, 63 lines of D102-D104 with Arabic, 12 exam items with keys: no other finding	fixed
+b2u4	D106.17	arabic	"the hall was not the last stage" rendered آخر خشبة مسرح (theatre stage); changed to آخر مرحلة	fixed
+b2u4	exam word item "We ___ in the same class by accident"	answer key	The key said grew up (0) while its own reason says "Wind up means end up somewhere you did not plan"; changed to wound up (3)	fixed
+b2u4	whole unit	read	35 cards with glosses and both examples, 63 lines of D105-D107 with Arabic, 12 exam items with keys: apart from the two above, no finding	fixed

@@ -118,7 +118,7 @@ export const B2U3 = [
         "pos": "اسم",
         "sense": "a period of work, often at night",
         "ex_en": "She works night shifts, so she sleeps in the afternoon.",
-        "ex_ar": "تعمل في فترة ليلية، فتنام بعد الظهر.",
+        "ex_ar": "تعمل في ورديات ليلية، فتنام بعد الظهر.",
         "section": "B2U3S2",
         "src": "open-profile-selection"
     },
@@ -206,7 +206,7 @@ export const B2U3 = [
         "pos": "ظرف",
         "sense": "almost never",
         "ex_en": "He seldom washes up after himself.",
-        "ex_ar": "قلّما يغسل أطباقه بعده.",
+        "ex_ar": "قلّما يغسل أطباقه بعد أن ينتهي.",
         "section": "B2U3S3",
         "src": "open-profile-selection"
     },

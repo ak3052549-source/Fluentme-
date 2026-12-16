@@ -80,7 +80,7 @@ export const B2U4_EXAM = [
       "looked back",
       "wound up"
     ],
-    "answer": 0,
+    "answer": 3,
     "why": "Wind up means end up somewhere you did not plan.",
     "asked": true
   },

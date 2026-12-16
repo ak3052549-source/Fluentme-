@@ -200,7 +200,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "So the hall was not the last stage, then.",
-                "ar": "إذن لم تكن القاعة آخر خشبة مسرح."
+                "ar": "إذن لم تكن القاعة آخر مرحلة."
             },
             {
                 "who": "B",

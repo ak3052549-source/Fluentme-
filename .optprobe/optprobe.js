@@ -12704,7 +12704,7 @@ var B2U3 = [
 		"pos": "اسم",
 		"sense": "a period of work, often at night",
 		"ex_en": "She works night shifts, so she sleeps in the afternoon.",
-		"ex_ar": "تعمل في فترة ليلية، فتنام بعد الظهر.",
+		"ex_ar": "تعمل في ورديات ليلية، فتنام بعد الظهر.",
 		"section": "B2U3S2",
 		"src": "open-profile-selection"
 	},
@@ -12792,7 +12792,7 @@ var B2U3 = [
 		"pos": "ظرف",
 		"sense": "almost never",
 		"ex_en": "He seldom washes up after himself.",
-		"ex_ar": "قلّما يغسل أطباقه بعده.",
+		"ex_ar": "قلّما يغسل أطباقه بعد أن ينتهي.",
 		"section": "B2U3S3",
 		"src": "open-profile-selection"
 	},
@@ -13499,7 +13499,7 @@ var B2U3_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "So did I. The last time I raised something, it ended abruptly with a door.",
-				"ar": "وأنا أيضًا. آخر مرة طرحت فيها أمرًا، انتهت فجأة بصفير الباب."
+				"ar": "وأنا أيضًا. آخر مرة طرحت فيها أمرًا، انتهت فجأة بإغلاق الباب بعنف."
 			},
 			{
 				"who": "A",
@@ -14347,7 +14347,7 @@ var B2U4_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "So the hall was not the last stage, then.",
-				"ar": "إذن لم تكن القاعة آخر خشبة مسرح."
+				"ar": "إذن لم تكن القاعة آخر مرحلة."
 			},
 			{
 				"who": "B",
@@ -87583,7 +87583,7 @@ var B2U4_EXAM = [
 			"looked back",
 			"wound up"
 		],
-		"answer": 0,
+		"answer": 3,
 		"why": "Wind up means end up somewhere you did not plan.",
 		"asked": true
 	},
