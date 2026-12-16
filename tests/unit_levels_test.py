@@ -14,6 +14,13 @@ the number of cards the list does not carry (phrasal verbs, and words above B2).
 The band rule itself (a card may be at the unit's level or below) is Ahmed's and
 lives in docs/content-rules.md; this prints what is there, it does not police it.
 
+The buckets are named for what they are, not for what they might mean. A card the
+Oxford 3000 does not carry is not "above B2" and not "absent from Oxford": the
+3000 stops at B2 and the 5000 is not parsed yet, so it is simply not classified
+here. Two numbers were reported for this in one evening, 638 and 514, because the
+first was arithmetic done in prose and counted multiword headwords as matched; the
+check prints its own three buckets so that cannot happen again.
+
     python3 tests/unit_levels_test.py            # verify docs/b2/unit-levels.tsv
     python3 tests/unit_levels_test.py --write    # regenerate it
 """
@@ -52,27 +59,37 @@ def rows():
         unit = 'b2u%d' % n
         cards = payload(os.path.join(DATA, unit + '.ts'))
         c = dict((b, 0) for b in ORDER)
-        unlisted = 0
+        multiword = 0
+        unclassified = 0
         for card in cards:
             w = card['en'].strip().lower()
-            b = table.get(w) if ' ' not in w else None
+            if ' ' in w:
+                multiword += 1
+                continue
+            b = table.get(w)
             if b in c:
                 c[b] += 1
             else:
-                unlisted += 1
-        out.append((unit, len(cards), c['A1'], c['A2'], c['B1'], c['B2'], unlisted))
+                unclassified += 1
+        out.append((unit, len(cards), c['A1'], c['A2'], c['B1'], c['B2'],
+                    multiword, unclassified))
     return out
 
 
 def main():
     write = '--write' in sys.argv
     got = rows()
-    head = 'unit\tcards\tA1\tA2\tB1\tB2\tnot-in-list'
-    body = ['%s\t%d\t%d\t%d\t%d\t%d\t%d' % r for r in got]
+    head = 'unit\tcards\tA1\tA2\tB1\tB2\tmultiword\tunclassified'
+    body = ['%s\t%d\t%d\t%d\t%d\t%d\t%d\t%d' % r for r in got]
     text = head + '\n' + '\n'.join(body) + '\n'
-    total = tuple(sum(r[i] for r in got) for i in range(1, 7))
-    summary = ('level totals: %d cards, A1 %d, A2 %d, B1 %d, B2 %d, not in the list %d'
-               % total)
+    total = tuple(sum(r[i] for r in got) for i in range(1, 8))
+    summary = ('level totals: %d cards. Carried by the Oxford 3000: A1 %d, A2 %d, B1 %d, '
+               'B2 %d, which is %d. Not classified by this check: %d multiword headwords, '
+               'which no Oxford list carries and the Cambridge list is their authority, and '
+               '%d single words the 3000 does not carry, which is the only bucket that is a '
+               'real gap. Every card is in exactly one bucket.'
+               % (total[0], total[1], total[2], total[3], total[4], total[1] + total[2] + total[3] + total[4],
+                  total[5], total[6]))
     if write:
         open(OUT, 'w', encoding='utf-8').write(text)
         print('unit_levels_test: wrote %s' % os.path.relpath(OUT, ROOT))
