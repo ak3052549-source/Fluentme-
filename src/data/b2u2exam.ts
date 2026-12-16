@@ -148,7 +148,7 @@ export const B2U2_EXAM = [
             "It is new and still wet.",
             "It came from an old leak that was repaired.",
             "It was caused by the last tenant's microwave.",
-            "It is paint from the workshop years."
+            "It is paint left from when the building was a workshop."
         ],
         "answer": 1,
         "why": "\"That is from an old leak in the flat above. It was repaired and the ceiling was repainted.\"",

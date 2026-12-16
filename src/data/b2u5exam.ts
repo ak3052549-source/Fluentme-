@@ -121,7 +121,7 @@ export const B2U5_EXAM = [
             "I signed the evening course up for."
         ],
         "answer": 0,
-        "why": "Sign up takes for before the course you register on.",
+        "why": "Sign up takes for before the course you register for.",
         "target": "sign up"
     },
     {

@@ -158,7 +158,7 @@ export const B2U4_EXAM = [
         "prompt": "In Listening 2, what does the teacher say the student did after the holiday that changed her?",
         "options": [
             "She spoke in front of the whole school at the end of term.",
-            "She won the assessment she had answered off the question.",
+            "She passed the assessment even though she had answered the wrong question.",
             "She came back after the holiday and worked twice as hard.",
             "She refused to take the maths tuition her parents paid for."
         ],
