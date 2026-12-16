@@ -172,7 +172,7 @@ export const B2U31_EXAM = [
             "A modification."
         ],
         "answer": 1,
-        "why": "\"Two is not a failure, it is a Tuesday.\"",
+        "why": "\"Two is not a failure. It is still two more than last month.\"",
         "listenIndex": 3
     }
 ];

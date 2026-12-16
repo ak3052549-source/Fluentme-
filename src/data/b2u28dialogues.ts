@@ -180,8 +180,8 @@ export const B2U28_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The portrait stays as it is. It has been in the light for eighty years and it looks like yesterday.",
-                "ar": "الصورة تبقى كما هي. كانت في الضوء ثمانين سنة وتبدو كأمس."
+                "en": "The portrait stays as it is. It has been in the light for eighty years and it still looks as it did on the first day.",
+                "ar": "الصورة تبقى كما هي. كانت في الضوء ثمانين سنة وتبدو كما كانت في يومها الأول."
             },
             {
                 "who": "B",

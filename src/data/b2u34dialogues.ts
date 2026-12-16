@@ -175,8 +175,8 @@ export const B2U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "He chased him, and then he had to flee, and the noise followed him out.",
-                "ar": "طارده، ثم اضطر أن يفرّ، وتبعه الضجيج إلى الخارج."
+                "en": "He chased him down the stairs, and the burglar had to flee with the noise behind him.",
+                "ar": "طارده على السلالم، واضطرّ السارق إلى الفرار والضجيج خلفه."
             },
             {
                 "who": "A",

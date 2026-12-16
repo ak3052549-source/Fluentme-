@@ -227,8 +227,8 @@ export const B2U28 = [
         "en": "ruin",
         "pos": "اسم",
         "sense": "the part that stands after the rest has gone",
-        "ex_en": "A ruin is a building that has stopped pretending.",
-        "ex_ar": "الخرابة بناء توقّف عن التظاهر.",
+        "ex_en": "A ruin is what is left of a building that has fallen down.",
+        "ex_ar": "الخرابة ما تبقّى من بناء سقط.",
         "section": "B2U28S3",
         "src": "open-profile-selection"
     },

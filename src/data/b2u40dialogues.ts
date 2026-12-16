@@ -304,8 +304,8 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "She is concerned about the third week, not the whole quarter.",
-                "ar": "هي قلقة على الأسبوع الثالث لا الربع كله."
+                "en": "I am concerned about the third week, not the whole quarter.",
+                "ar": "أنا قلقة على الأسبوع الثالث لا الربع كله."
             },
             {
                 "who": "B",

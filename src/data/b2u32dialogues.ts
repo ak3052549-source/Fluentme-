@@ -175,8 +175,8 @@ export const B2U32_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "They always are. That is why sincerity is the hard part, and why I want some understanding for the three attempts.",
-                "ar": "هي دائمًا كذلك. ولهذا الصدق هو الجزء الصعب، ولهذا أريد بعض التفهّم للمحاولات الثلاث."
+                "en": "They always are. That is why sincerity is the hard part, and that is why I am asking for some understanding of the three attempts.",
+                "ar": "هي دائمًا كذلك. ولهذا الصدق هو الجزء الصعب، ولهذا أطلب بعض التفهّم للمحاولات الثلاث."
             },
             {
                 "who": "A",

@@ -158,7 +158,7 @@ export const B2U33_EXAM = [
             "They are the real emergency."
         ],
         "answer": 0,
-        "why": "\"The pipes are a Monday problem. Tonight is a tonight problem.\"",
+        "why": "\"The pipes can wait until Monday. Tonight cannot.\"",
         "listenIndex": 2
     },
     {

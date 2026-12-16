@@ -150,8 +150,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The pipes are a Monday problem. Tonight is a tonight problem.",
-                "ar": "الأنابيب مشكلة الاثنين. الليلة مشكلة الليلة."
+                "en": "The pipes can wait until Monday. Tonight cannot.",
+                "ar": "الأنابيب يمكن أن تنتظر إلى الاثنين. الليلة لا."
             },
             {
                 "who": "B",

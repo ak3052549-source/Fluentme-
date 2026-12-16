@@ -1694,7 +1694,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D193: [
         { q: "In Listening 2, how many people are in a dormitory built for forty?", options: ["Forty.", "Fifty-one.", "Nine.", "Sixty."], answer: 1, why: "\"Fifty-one, and four of them are children under five.\"" },
-        { q: "In Listening 2, what does Nadia say about the frozen pipes?", options: ["They are a Monday problem.", "They are the real emergency.", "They will not freeze.", "They are already fixed."], answer: 0, why: "\"The pipes are a Monday problem. Tonight is a tonight problem.\"" },
+        { q: "In Listening 2, what does Nadia say about the frozen pipes?", options: ["They are a Monday problem.", "They are the real emergency.", "They will not freeze.", "They are already fixed."], answer: 0, why: "\"The pipes can wait until Monday. Tonight cannot.\"" },
         { q: "In Listening 2, what does Nadia say is the real emergency?", options: ["The heating.", "Sanitation.", "The list.", "The door."], answer: 1, why: "\"That is the real emergency. One illness in a room of fifty becomes nine by Sunday.\"" },
     ],
     D194: [
@@ -1729,7 +1729,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D188: [
         { q: "In Listening 3, how much longer is the circuit than last week?", options: ["Two more minutes.", "Four more minutes.", "The same.", "Ten more minutes."], answer: 0, why: "\"Two more minutes, so that the endurance has somewhere to go.\"" },
-        { q: "In Listening 3, what does the instructor say two sessions a week is?", options: ["A failure.", "A Tuesday.", "The target.", "A modification."], answer: 1, why: "\"Two is not a failure, it is a Tuesday.\"" },
+        { q: "In Listening 3, what does the instructor say two sessions a week is?", options: ["A failure.", "A Tuesday.", "The target.", "A modification."], answer: 1, why: "\"Two is not a failure. It is still two more than last month.\"" },
         { q: "In Listening 3, when is the core work done?", options: ["At the start.", "Between stations.", "At the end, when everybody wants to leave.", "Only in week one."], answer: 2, why: "\"Two minutes at the end, then five to cool down, when everybody wants to leave\"" },
     ],
     D183: [

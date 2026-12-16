@@ -736,247 +736,247 @@
  },
  "B2U28S-1-sentence.mp3": {
   "bytes": 55214,
-  "key": "3844f9748a1841a50cfbbd3cc41a380c",
-  "sha256": "487219c659941722768bf287bff916fb84e986699db812d9f375631e98369447",
+  "key": "6e863690ca5e1df07c968d5f9e634d98",
+  "sha256": "cb05731f7727918ff3c70138630d9012bab548dfb9c68d8b79e98b0799c449d5",
   "slot": "sentence",
-  "text": "The city calls the bridge heritage and the car park progress"
+  "text": "The city calls the bridge heritage and the car park progress."
  },
  "B2U28S-10-sentence.mp3": {
-  "bytes": 48945,
-  "key": "540ac876c092de3fecf85e465ddf71ab",
-  "sha256": "2f267818d773d0d110892323d98245dab462cc7bfcf96edeeadeb3b2872326f6",
+  "bytes": 49363,
+  "key": "edd18ba729215009dd3e2f35f1cf98f3",
+  "sha256": "a9668fee5ba4861944e01c19acbb6da7eaa20f3f8ae4de091a73f0b8763ecf55",
   "slot": "sentence",
-  "text": "They rebuilt the gate from the stones that were still in the field"
+  "text": "They rebuilt the gate from the stones that were still in the field."
  },
  "B2U28S-11-sentence.mp3": {
   "bytes": 40168,
-  "key": "c056648060d20459cbc29216d052e9ff",
-  "sha256": "20766daa0ac7a921503eb3d862b61f768f8fe4394d5a6453f67407c9ed30c608",
+  "key": "24e2057bc10e3a3471e305d08865a1a5",
+  "sha256": "779aaa89c5bfc4d67ec68e628376d3c5e9dcd2bd685db6e68d2d6f1d3ca2bd4d",
   "slot": "sentence",
-  "text": "The monument stands where the market used to stand"
+  "text": "The monument stands where the market used to stand."
  },
  "B2U28S-12-sentence.mp3": {
   "bytes": 47691,
-  "key": "8c45af383ff95affc3384377d7bd05da",
-  "sha256": "b0d2886e2184cc720a75ff9980903402d8fc251227a8c9eba9c40bf6f47214d2",
+  "key": "1a7c146bac781f2b7247ddc7e8528e3b",
+  "sha256": "9f6719b32e946162952181cdd79f8ba5a2858448019a700ab678d96712af6c4d",
   "slot": "sentence",
-  "text": "The inscription has lost three letters and both dates"
+  "text": "The inscription has lost three letters and both dates."
  },
  "B2U28S-13-sentence.mp3": {
-  "bytes": 52288,
-  "key": "cec6d90458e22fbd8490cce5acf22c8d",
-  "sha256": "2dd2a252da34e590f7ffc1c44a58e479ef202421452e518aa6ac15adb0b16c6d",
+  "bytes": 53124,
+  "key": "151f738d85679cdc78cfb8f0a6653b85",
+  "sha256": "90a95550ec71a5c25ec721ebfc25fc0a1467bbce8ee8b5f63fe11e2cc429f397",
   "slot": "sentence",
-  "text": "The replica is in the hall and the original is in a vault"
+  "text": "The replica is in the hall and the original is in a vault."
  },
  "B2U28S-14-sentence.mp3": {
-  "bytes": 40168,
-  "key": "96a83fc36f59924f27a79bf77f95958d",
-  "sha256": "7db032da14bf1f32857ddc6d0d33e53e409e664e0a44f1b07147bc494546c059",
+  "bytes": 41839,
+  "key": "173db357cdd026a967194018c004d94d",
+  "sha256": "bac773d8ebd8f4a901caed3f234a57bff46a9c2f21e652030c8ba27488f85b84",
   "slot": "sentence",
-  "text": "The new wing holds what the old wing could not"
+  "text": "The new wing holds what the old wing could not."
  },
  "B2U28S-15-sentence.mp3": {
-  "bytes": 43093,
-  "key": "04d76bef1b82b894d4f3e9efce2787a8",
-  "sha256": "a3448d92e5d7a38916400ba827e35f4b7734dc70ee9f53f1d38272bdb11700de",
+  "bytes": 44765,
+  "key": "97ec69a343d3080ded11c6eadd4d5a7e",
+  "sha256": "4c8bf270bdc5ac4ae55f3ce5a30fd6f8afdb7e8478875b06184a8e4d413b664c",
   "slot": "sentence",
-  "text": "The memorial lists the names in the order they were found"
+  "text": "The memorial lists the names in the order they were found."
  },
  "B2U28S-16-sentence.mp3": {
-  "bytes": 48527,
-  "key": "7053000cd512c33133c67edfa686528f",
-  "sha256": "42a203ffb810c8870a418381d506c0efeb62af33be843194bf55b32332cb8130",
+  "bytes": 48945,
+  "key": "a7982c878936e6eb9577552f4cc599ab",
+  "sha256": "611dc3d89ebfb759731d82792e3ce363d653091fd59ce945a50ec4c89a4de8fa",
   "slot": "sentence",
-  "text": "The city commemorates the fire every year with a silence"
+  "text": "The city commemorates the fire every year with a silence."
  },
  "B2U28S-17-sentence.mp3": {
-  "bytes": 51035,
-  "key": "c78642b9a9c67d04109db454efbd4bb4",
-  "sha256": "ea1f4c4058736f57f8e68a7b46428e54b241a7697b34e9017146f89d01fa4341",
+  "bytes": 49781,
+  "key": "aac099fc0ccb19812156323995503efb",
+  "sha256": "7153e20e798f9b7bde5979455d5fac3e32b2ef07186524db228c651d9bb49ce4",
   "slot": "sentence",
-  "text": "The objects belong to an era that ended with the railway"
+  "text": "The objects belong to an era that ended with the railway."
  },
  "B2U28S-18-sentence.mp3": {
-  "bytes": 49363,
-  "key": "6512e1b97dd7dff54009b3b5069be168",
-  "sha256": "923c737622595168dc9286f00ef5d3ef6cb90102cc5d93e61b2b67969e8e7888",
+  "bytes": 50199,
+  "key": "ce478045799507f6af3d357a437dd973",
+  "sha256": "5f536847175cba0f952c3c6e4593a7a5da6600519d63b367c8f65a6049c16dc5",
   "slot": "sentence",
-  "text": "The wall is a century older than the house it protects"
+  "text": "The wall is a century older than the house it protects."
  },
  "B2U28S-19-sentence.mp3": {
-  "bytes": 53124,
-  "key": "036b7c02e11d59429a6617982007d49f",
-  "sha256": "3e308edca6499373bef5097806ad489ddb30ea49b3e3e4f38f8ea284a7a888d8",
+  "bytes": 52706,
+  "key": "03ffe91b09bd0997eeb7516cadfd5831",
+  "sha256": "3acde743d0102cf3031b24ac02abd7bf81dedc6cd46fa840b549833863b12d0d",
   "slot": "sentence",
-  "text": "The guide says ancient, and the label says second century"
+  "text": "The guide says ancient, and the label says second century."
  },
  "B2U28S-2-sentence.mp3": {
-  "bytes": 68589,
-  "key": "3b07ea91c08413e6ad6adfdc6fa5727f",
-  "sha256": "84fc913dbdd2a5109c108d48b19c5eabcc997a4480ef1c31836518fac9263a51",
+  "bytes": 70679,
+  "key": "2bbd95cf9e53fd1d3eab999b4c9e270c",
+  "sha256": "1b5c478a91dc4b87ff3a29d82bd7e04540146f000bb7e29700576fc52252b05b",
   "slot": "sentence",
-  "text": "The exhibition runs until March and then the objects go back into the dark"
+  "text": "The exhibition runs until March and then the objects go back into the dark."
  },
  "B2U28S-20-sentence.mp3": {
-  "bytes": 56468,
-  "key": "a41720c37b29c894ce92af4ca451dca4",
-  "sha256": "84c2d12d5b47f309d6dfb85ef0e0fb23d60104c0c8746a9970678855016ab6ef",
+  "bytes": 55214,
+  "key": "e7f684993d9358a2296f1f91ae70ca38",
+  "sha256": "f31d0237b483d99bc9b41ca75939926fdcb9168727203ce7421ead44ecd818fb",
   "slot": "sentence",
-  "text": "The remains of the wall are two metres high and one metre long"
+  "text": "The remains of the wall are two metres high and one metre long."
  },
  "B2U28S-21-sentence.mp3": {
-  "bytes": 40586,
-  "key": "9806478fda8c88d27b2f2ec3af88a70b",
-  "sha256": "cac04468c36f530f9be70485ae9a70a1ba6010d3942b1ce2d2e84a4b67e78da8",
+  "bytes": 52706,
+  "key": "3a215800896771ffb0d3f33edf9a5149",
+  "sha256": "c51713167e49e3484f2281610f6102be8d52838c8bbec7e7598927a06ee4b5c2",
   "slot": "sentence",
-  "text": "A ruin is a building that has stopped pretending"
+  "text": "A ruin is what is left of a building that has fallen down."
  },
  "B2U28S-22-sentence.mp3": {
-  "bytes": 51453,
-  "key": "8da36bdc50322378764306548c6e810d",
-  "sha256": "2daab3213d06dc7a9adf900df8560e6d94b19383c13b94b0e1c847ee1fdae764",
+  "bytes": 53124,
+  "key": "22c63617a7d54375aa70fcb28ee84d26",
+  "sha256": "ad9e1e3a04c14f7d20be99987ca08fed9b8cc60d4ff02571aea417511465e88a",
   "slot": "sentence",
-  "text": "The tradition is older than the museum that explains it"
+  "text": "The tradition is older than the museum that explains it."
  },
  "B2U28S-23-sentence.mp3": {
-  "bytes": 62737,
-  "key": "1244c4e669ba86110261d348d14662a6",
-  "sha256": "56e320853c0bc6e0eea9bcda896923bb9dedf9e692014964546a1db8f355f31a",
+  "bytes": 63991,
+  "key": "e82857374dd0b621dfc2112460478ad8",
+  "sha256": "ea3a95605eba38bc656bdc9a714204a6ddb5be711390db426a7933d5aa3ebf18",
   "slot": "sentence",
-  "text": "The traditional roof is the expensive one, which is why it is rare"
+  "text": "The traditional roof is the expensive one, which is why it is rare."
  },
  "B2U28S-24-sentence.mp3": {
-  "bytes": 45601,
-  "key": "b71a9b6c7c17561e70f3f53298a7b063",
-  "sha256": "e65baaf765ca312f139573cffa712e6fefbdee40055c3f4a4f8ac59e70cf918b",
+  "bytes": 46855,
+  "key": "2db116e2dfdd91c819fe3cc547cc6ada",
+  "sha256": "78ca08b058b575b1e252152da3d000831e18dd049da3679041233b672a52c6d2",
   "slot": "sentence",
-  "text": "Her ancestor built the wall and left no name on it"
+  "text": "Her ancestor built the wall and left no name on it."
  },
  "B2U28S-25-sentence.mp3": {
-  "bytes": 48945,
-  "key": "77808f306345bee8c702540238394f4e",
-  "sha256": "81bac0a3d5e3675c65ab12ffbb3010f1fce13c8bc68d4b3e017a2a6b6630df95",
+  "bytes": 49363,
+  "key": "fb43c100bedf1ec7918ff608866d8cf5",
+  "sha256": "7443350838b1ca7e5de4da67b2a5e242844519aacc25856162648eaa36f54eea",
   "slot": "sentence",
-  "text": "The myth says the well never dried, and the well is dry"
+  "text": "The myth says the well never dried, and the well is dry."
  },
  "B2U28S-26-sentence.mp3": {
   "bytes": 59394,
-  "key": "4758a9ec2b359dd7f8220b2e73fc6b2f",
-  "sha256": "7fe7165633b4e792c3cae0dd23c1a4fbc4d6e4c84957cfe2614120d5c275459c",
+  "key": "e03ae3bc129444d7aeec8daefc69dd6d",
+  "sha256": "e3cb9d3764f082e439758a0758f38c4020a257327cf7df864a1f284432683889",
   "slot": "sentence",
-  "text": "The chair is antique, which is why nobody is allowed to sit on it"
+  "text": "The chair is antique, which is why nobody is allowed to sit on it."
  },
  "B2U28S-27-sentence.mp3": {
-  "bytes": 54378,
-  "key": "1fda313d9a87bacb7f516e54b93f2546",
-  "sha256": "f9d2de14666ab84220fc6c99b68ba7d5ea3c5fa8adc9148fd5b7e2ce9a2a091a",
+  "bytes": 54796,
+  "key": "d8debe2ede9182713838631045f4a1c7",
+  "sha256": "14e7c3a7278401eac040cf51382be2a84c87951ca5e78a0bcbfa2dc5601fd7c4",
   "slot": "sentence",
-  "text": "The colonial building is the one the label does not explain"
+  "text": "The colonial building is the one the label does not explain."
  },
  "B2U28S-28-sentence.mp3": {
-  "bytes": 61484,
-  "key": "6a8f3996e84e512bed4a32dcecf9bf40",
-  "sha256": "10e075828fcd56517b231cd5842dcbfd3e6bef54cce7c5b65db507cabac99fb5",
+  "bytes": 61902,
+  "key": "0202f549a52bb01608fa1128056025f9",
+  "sha256": "3e6f25293150a6a12d31997c36cfa8420d0a85d66bdd0c0634494d78177ad60c",
   "slot": "sentence",
-  "text": "The site is a car park now, and the sign is the only stone left"
+  "text": "The site is a car park now, and the sign is the only stone left."
  },
  "B2U28S-29-sentence.mp3": {
-  "bytes": 53124,
-  "key": "00fcf7e44038abaca3d90dc43661c58d",
-  "sha256": "a62c35b28891b438e002918636a937fb9b571712054b15cfb8b7d0c2e6685664",
+  "bytes": 52706,
+  "key": "56aa8b19bc03f05476b44029499710b6",
+  "sha256": "201c10a67ddde099336b03c6f4a539ef9ca106dca3063df70919ff7347947bef",
   "slot": "sentence",
-  "text": "The statue was moved twice and nobody remembers why"
+  "text": "The statue was moved twice and nobody remembers why."
  },
  "B2U28S-3-sentence.mp3": {
-  "bytes": 48109,
-  "key": "e817908696489b60daa48e194001f00e",
-  "sha256": "0a44f8a67daf33ce02d6af61063c58dbd22338de876c881fcb5c9fed54b933da",
+  "bytes": 50617,
+  "key": "c26a72c97e22da87a3ca2105e3f5369c",
+  "sha256": "ee5d202e1c31ad1a1df795b15aff09353b28c0a05fa4556b98235c756de1a29f",
   "slot": "sentence",
-  "text": "They exhibit the letters and keep the envelopes in a drawer"
+  "text": "They exhibit the letters and keep the envelopes in a drawer."
  },
  "B2U28S-30-sentence.mp3": {
-  "bytes": 56050,
-  "key": "3c24de28ad615c6a4285b6a2aafd00a7",
-  "sha256": "abd05b4a520ac20521bcf8b29cf928939092d9b6558ad0053eed749031501bbc",
+  "bytes": 56468,
+  "key": "0044196c3d1126f8dd7ac7d2b626c167",
+  "sha256": "d3e0fd315e235f329482693f16bc74df178cca792e5dbff942998af71133b13e",
   "slot": "sentence",
-  "text": "The castle was built to be seen from the road, not to be lived in"
+  "text": "The castle was built to be seen from the road, not to be lived in."
  },
  "B2U28S-31-sentence.mp3": {
-  "bytes": 45183,
-  "key": "b02153f882500595ec964cc46cb66cd9",
-  "sha256": "48d5d40c842d5952cb5a9073780292c00bb0ae584e771a4ed48f31a59f3b7ede",
+  "bytes": 45601,
+  "key": "a872f41797cccdecd45b480584fd1861",
+  "sha256": "3e742b8c100290b2663e87b64442146a39a7cbcaf188d7ae18e46e672c28029e",
   "slot": "sentence",
-  "text": "The tower is the only part the fire did not take"
+  "text": "The tower is the only part the fire did not take."
  },
  "B2U28S-32-sentence.mp3": {
-  "bytes": 49363,
-  "key": "4590d1c74094c8aa3d34579fd6059593",
-  "sha256": "655331a879d8c291d84e4fe7bcec1f837cf9eefc82f1a5dbb24980d6073026fe",
+  "bytes": 50199,
+  "key": "4a2519ffc9c6d437774c6efa2e18d6a0",
+  "sha256": "e4886c65d527ea6e985ec4cbeca9f548312929c2bfe914e200448f9aade9dfe9",
   "slot": "sentence",
-  "text": "The temple became a church, then a store, then a museum"
+  "text": "The temple became a church, then a store, then a museum."
  },
  "B2U28S-33-sentence.mp3": {
-  "bytes": 43929,
-  "key": "9c2af575a407707c1bb4ab8c00c40b10",
-  "sha256": "61f1e34027d9c07d1eb1389ac1d400d5eb47781eec361101c97053c5816fb817",
+  "bytes": 43093,
+  "key": "2a5823160c757032ad8d7d5687d09608",
+  "sha256": "15c71e08d610d42dbf32a79addcad7eeef892132a01439a93912903f785951af",
   "slot": "sentence",
-  "text": "The letters date back to the year the bridge opened"
+  "text": "The letters date back to the year the bridge opened."
  },
  "B2U28S-34-sentence.mp3": {
-  "bytes": 74858,
-  "key": "66396d96f27e1d644c75d45196d92378",
-  "sha256": "e9625278ff32f520a4f62c2f96293af4d66956693000d6b8b6253eb960b91577",
+  "bytes": 70679,
+  "key": "800bb8427a354f6aa5958849e8ca8717",
+  "sha256": "4a3e9aa6a51c7842d8e0c2f0d36f473f378ddc09623f355d39bedf9de314ae82",
   "slot": "sentence",
-  "text": "The museum will bring back the two panels it borrowed in 1970"
+  "text": "The museum will bring back the two panels it borrowed in 1970."
  },
  "B2U28S-35-sentence.mp3": {
-  "bytes": 54796,
-  "key": "ecbe00bdede112bd54532efd95aa0f6a",
-  "sha256": "3d75c9bc284e7eb12e74fe48f73174e495955876b18a8fdff73ddf854fef7dd6",
+  "bytes": 56050,
+  "key": "1aa70dc77a82333b28f8f35f5af9d771",
+  "sha256": "677890076e94dcf35e6c84a02b909367fd92a9726c62ffa78909d5bbef60716d",
   "slot": "sentence",
-  "text": "The last man who could read the inscription passed away in March"
+  "text": "The last man who could read the inscription passed away in March."
  },
  "B2U28S-4-sentence.mp3": {
-  "bytes": 56886,
-  "key": "01d6457bc5c88f52af0ac86fe975083f",
-  "sha256": "2b09fac208bd1c13b72de8b21062ad846eb6ff32cdd9a52bdc5ca75b327208b8",
+  "bytes": 57304,
+  "key": "5ab577ab256a52b43b63111222008c60",
+  "sha256": "a7fce708f159609bf3aff22cbf6dffaca6ec961902323b84f934eacf72e552e3",
   "slot": "sentence",
-  "text": "A relic is only a relic because the world around it is missing"
+  "text": "A relic is only a relic because the world around it is missing."
  },
  "B2U28S-5-sentence.mp3": {
-  "bytes": 48527,
-  "key": "283986f5575b5f00c7181d7405f4019c",
-  "sha256": "40db8bc9432e4b2c14e1e17b4d684646fbdc54e8a8319359a1fb74b2146ae20b",
+  "bytes": 50617,
+  "key": "c601c1115db07164748f3625ecac870d",
+  "sha256": "4f350dfe93ea81f942c1088f3e9a6080adb21487384e267423ec61bf25bd5ff3",
   "slot": "sentence",
-  "text": "The portrait is of a man nobody in the family can name"
+  "text": "The portrait is of a man nobody in the family can name."
  },
  "B2U28S-6-sentence.mp3": {
-  "bytes": 51453,
-  "key": "85495d76fe8b05a9e86a139e10710b48",
-  "sha256": "4f6a5133e17dd348f80287e31854b78c5e756e899f68d8a6793a9a26113e6522",
+  "bytes": 51871,
+  "key": "a81946ea44d095b84ad67f36ce6c9307",
+  "sha256": "8b542024650c1949f9e33fd221b0304916191153744ff1d9590d60406265873e",
   "slot": "sentence",
-  "text": "The cabinet keeps the dust off and the object out of reach"
+  "text": "The cabinet keeps the dust off and the object out of reach."
  },
  "B2U28S-7-sentence.mp3": {
-  "bytes": 43929,
-  "key": "1b0afe1dda2f1cc8fec872ab56ecc7a2",
-  "sha256": "59b421ded19a3c97381ec9810d4a4d7972bd7b7f7b6ff60ee8d74934cda9da85",
+  "bytes": 43511,
+  "key": "c581746d3e59ed2bb96746e1dddb6100",
+  "sha256": "f0676b530231705fae52795656056bb66f344017483dc481958f7fbff9715d0f",
   "slot": "sentence",
-  "text": "The frame is older than the photograph inside it"
+  "text": "The frame is older than the photograph inside it."
  },
  "B2U28S-8-sentence.mp3": {
   "bytes": 53124,
-  "key": "a5dabc7ea2a3c3cc4b14820f4adcf9cf",
-  "sha256": "6b83816c8f993514e1a9c0f6b416696e33fa71c6635ac1661ff3955a72260293",
+  "key": "73945eef4f5b544e27ca77f8081c2597",
+  "sha256": "15613615932b55513a352330f96321d47b15b67b5e2af78cd8d02ba6731d0304",
   "slot": "sentence",
-  "text": "We preserve the wood by doing as little as possible to it"
+  "text": "We preserve the wood by doing as little as possible to it."
  },
  "B2U28S-9-sentence.mp3": {
-  "bytes": 52288,
-  "key": "234c4486626376524f0fe859551d371b",
-  "sha256": "bd9b65a7de4b34d2fe698ffb59e9f2197a217b252d71c882070cae857097a96d",
+  "bytes": 52706,
+  "key": "1e29deb72b7ddd0cdd06d54ab59ef0b8",
+  "sha256": "6f12d8ccd8aa7d06368c385d7bddc93fdfecc6d5ea55c5fe01699fb32378f37f",
   "slot": "sentence",
-  "text": "Do not polish the brass; the marks are the year it was made"
+  "text": "Do not polish the brass; the marks are the year it was made."
  }
 }
