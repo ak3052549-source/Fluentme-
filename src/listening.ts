@@ -1715,7 +1715,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D191: [
         { q: "In Listening 3, what is the first thing Nadia asks for?", options: ["That Salma stops telling her news.", "That Salma stops messaging after eleven.", "That space comes with a date.", "That Salma apologises for the gossip."], answer: 0, why: "\"You tell my news before I do.\"" },
         { q: "In Listening 3, what is the third thing Nadia asks for?", options: ["That Salma stops telling her news.", "That Salma stops sending messages after eleven.", "That space comes with a date.", "That Salma apologises for the gossip."], answer: 2, why: "\"When I ask for space, it is not leaving. I will give you a date.\"" },
-        { q: "In Listening 3, why was Salma distant?", options: ["Because she was busy.", "Because she was ashamed of the gossip.", "Because she wanted space.", "Because Nadia ignored the date."], answer: 1, why: "\"I was distant because I was ashamed.\"" },
+        { q: "In Listening 3, why was Salma distant?", options: ["Because she was busy.", "Because she was ashamed of the gossip.", "Because she wanted space.", "Because Nadia ignored the date."], answer: 1, why: "\"I was distant because of the shame.\"" },
     ],
     D186: [
         { q: "In Listening 1, why does the warm-up come first?", options: ["So that the first movement is not the injury.", "So that the room is warm.", "So that the newcomers can arrive late.", "So that the music starts on time."], answer: 0, why: "\"Eight minutes of warm-up, so that the first movement is not the injury.\"" },

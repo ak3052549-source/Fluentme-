@@ -41720,67 +41720,67 @@ var B2U32_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "I asked you here because a week of not talking is not a plan.",
-				"ar": "طلبت أن نلتقي لأن أسبوعًا بلا كلام ليس خطة."
+				"ar": "طلبت مجيئك لأن أسبوعًا بلا كلام ليس خطة."
 			},
 			{
 				"who": "B",
-				"en": "I thought you wanted space.",
-				"ar": "ظننت أنك تريدين مساحة."
+				"en": "I assumed you wanted space.",
+				"ar": "افترضت أنك أردت مساحة."
 			},
 			{
 				"who": "A",
 				"en": "I asked for space and gave you a date. The date was Tuesday.",
-				"ar": "طلبت مساحة وحدّدت موعدًا. الموعد كان الثلاثاء."
+				"ar": "طلبت مساحة وأعطيتك موعدًا. الموعد كان الثلاثاء."
 			},
 			{
 				"who": "B",
-				"en": "I assumed the date was politeness.",
-				"ar": "افترضت أن الموعد مجاملة."
+				"en": "I made an assumption about the date, and that was a misunderstanding on my side.",
+				"ar": "بنيت افتراضًا عن الموعد، وكان ذلك سوء فهم مني."
 			},
 			{
 				"who": "A",
-				"en": "That assumption cost us six days.",
-				"ar": "كلّفنا هذا الافتراض ستة أيام."
+				"en": "That misunderstanding cost us six days.",
+				"ar": "سوء الفهم ذلك كلّفنا ستة أيام."
 			},
 			{
 				"who": "B",
 				"en": "Then say what actually happened, because I have my own version.",
-				"ar": "إذن قولي ما حدث فعلًا، لأن عندي نسختي."
+				"ar": "قل ما حدث فعلًا، لأن عندي روايتي."
 			},
 			{
 				"who": "A",
 				"en": "You told the group about my job before I had told my mother.",
-				"ar": "أخبرتِ المجموعة عن وظيفتي قبل أن أخبر أمي."
+				"ar": "أخبرت المجموعة عن وظيفتي قبل أن أخبر أمي."
 			},
 			{
 				"who": "B",
 				"en": "I told them you had an interview. Not that you got it.",
-				"ar": "أخبرتهم أن لديك مقابلة. لا أنك حصلت عليها."
+				"ar": "قلت لهم إن لديك مقابلة. لا إنك حصلت عليها."
 			},
 			{
 				"who": "A",
 				"en": "That is the sentence you are defending?",
-				"ar": "هذه هي الجملة التي تدافعين عنها؟"
+				"ar": "هذه هي الجملة التي تدافع عنها؟"
 			},
 			{
 				"who": "B",
-				"en": "That is the sentence I said.",
-				"ar": "هذه هي الجملة التي قلتها."
+				"en": "That is the sentence I said, and I said it as a joke, and your reaction was louder than the joke.",
+				"ar": "هذه هي الجملة التي قلتها، وقلتها على سبيل النكتة، وردّ فعلك كان أعلى من النكتة."
 			},
 			{
 				"who": "A",
 				"en": "I reacted badly and I know it.",
-				"ar": "ردّيت بشكل سيئ وأعرف ذلك."
+				"ar": "ردّ فعلي كان سيئًا وأنا أعرف."
 			},
 			{
 				"who": "B",
 				"en": "You reacted. I would have reacted worse.",
-				"ar": "ردّيتِ. كنت سأردّ أسوأ."
+				"ar": "أنت ردّيت. وكنت سأردّ أسوأ."
 			},
 			{
 				"who": "A",
-				"en": "I wish I had called you that night instead of writing it.",
-				"ar": "أتمنى لو اتصلت بك تلك الليلة بدلًا من أن أكتبها."
+				"en": "I wish I had called you that night instead of writing it, and my pride is why I did not.",
+				"ar": "أتمنى لو اتصلت بك تلك الليلة بدلًا من كتابته، وكبرياءي هو السبب في أنني لم أفعل."
 			},
 			{
 				"who": "B",
@@ -41794,28 +41794,28 @@ var B2U32_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "It was. And I read it four times.",
-				"ar": "كانت كذلك. وقرأتها أربع مرات."
+				"en": "It was. And I read it four times, and it was not funny on the second read.",
+				"ar": "كانت كذلك. وقرأتها أربع مرات، ولم تكن مضحكة في القراءة الثانية."
 			},
 			{
 				"who": "A",
-				"en": "So we both did something.",
-				"ar": "إذن كلانا فعل شيئًا."
+				"en": "So we both did something, and neither of us was being selfish.",
+				"ar": "إذن كلانا فعل شيئًا، ولم يكن أحدنا أنانيًا."
 			},
 			{
 				"who": "B",
 				"en": "Mine was gossip and yours was a nasty sentence, and neither of us is the villain.",
-				"ar": "ما فعلته نميمة وما فعلتِه جملة لاذعة، ولا أحد منا شرير."
+				"ar": "فعلي كان نميمة وفعلك جملة قاسية، وليس أحدنا الشرير."
 			},
 			{
 				"who": "A",
-				"en": "I can live with that.",
-				"ar": "أستطيع التعايش مع هذا."
+				"en": "I can live with that, and I can forgive the message if you forgive the silence.",
+				"ar": "أستطيع العيش مع ذلك، وأستطيع أن أغفر الرسالة إن غفرت أنت الصمت."
 			},
 			{
 				"who": "B",
-				"en": "Then let us name the friendship before we leave, because nobody said the word all evening.",
-				"ar": "إذن لنسمّ الصداقة قبل أن نخرج، لأن أحدًا لم يقل الكلمة طول الأمسية."
+				"en": "Then let us name the friendship before we leave, because nobody said the word all week, and nobody wanted to break up over a message.",
+				"ar": "إذن نسمّي الصداقة قبل أن نفترق، لأن أحدًا لم يقل الكلمة طوال الأسبوع، ولم يرد أحد أن ينفصل بسبب رسالة."
 			}
 		]
 	},
@@ -41829,17 +41829,17 @@ var B2U32_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "I am sorry you felt that way.",
-				"ar": "آسف لأنك شعرت بهذا."
+				"ar": "آسف أنك شعرت بذلك."
 			},
 			{
 				"who": "B",
 				"en": "Stop. That is not an apology, that is a report about my feelings.",
-				"ar": "توقف. هذا ليس اعتذارًا، هذا تقرير عن مشاعري."
+				"ar": "توقّف. هذا ليس اعتذارًا، هذا تقرير عن مشاعري."
 			},
 			{
 				"who": "A",
 				"en": "Fine. I am sorry I said it in front of them.",
-				"ar": "حسنًا. آسف لأنني قلته أمامهم."
+				"ar": "حسنًا. آسف أنني قلتها أمامهم."
 			},
 			{
 				"who": "B",
@@ -41858,13 +41858,13 @@ var B2U32_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "No. But I said it to the room, not to you.",
-				"ar": "لا. لكنني قلته للغرفة، لا لك."
+				"en": "No. But I said it to the room, not to you, and the honesty of that does not help.",
+				"ar": "لا. لكنني قلتها للغرفة لا لك، وصدق ذلك لا ينفع."
 			},
 			{
 				"who": "B",
 				"en": "That is the part that needs the apology.",
-				"ar": "هذا هو الجزء الذي يحتاج الاعتذار."
+				"ar": "هذا هو الجزء الذي يحتاج اعتذارًا."
 			},
 			{
 				"who": "A",
@@ -41878,28 +41878,28 @@ var B2U32_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The first two were about me.",
-				"ar": "الأولان كانا عني."
+				"en": "The first two were about me, and the guilt made them worse.",
+				"ar": "الأوليان كانتا عني، والشعور بالذنب جعلهما أسوأ."
 			},
 			{
 				"who": "B",
-				"en": "They always are. That is why sincerity is the hard part.",
-				"ar": "دائمًا يكونان كذلك. لهذا الصدق هو الجزء الصعب."
+				"en": "They always are. That is why sincerity is the hard part, and why I want some understanding for the three attempts.",
+				"ar": "هي دائمًا كذلك. ولهذا الصدق هو الجزء الصعب، ولهذا أريد بعض التفهّم للمحاولات الثلاث."
 			},
 			{
 				"who": "A",
 				"en": "Do you want me to say it to them as well?",
-				"ar": "أتريد أن أقوله لهم أيضًا؟"
+				"ar": "أتريد أن أقولها لهم أيضًا؟"
 			},
 			{
 				"who": "B",
 				"en": "I want you to say it to them in a way that leaves me my dignity.",
-				"ar": "أريد أن تقوله لهم بطريقة تتركني كرامتي."
+				"ar": "أريدك أن تقولها لهم بطريقة تترك لي كرامتي."
 			},
 			{
 				"who": "A",
-				"en": "So not \"I was wrong about Rami\".",
-				"ar": "إذن لا \"كنت مخطئًا في رامي\"."
+				"en": "So not I was wrong about Rami.",
+				"ar": "إذن لا تقل أخطأت في حق رامي."
 			},
 			{
 				"who": "B",
@@ -41918,8 +41918,8 @@ var B2U32_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "I know. I was put out and I said the first thing.",
-				"ar": "أعرف. كنت متضايقًا وقلت أول شيء."
+				"en": "I know. I was put out and I said the first thing, and I swear it will not happen again.",
+				"ar": "أعرف. كنت منزعجًا وقلت أول ما جاء، وأقسم أنها لن تتكرر."
 			},
 			{
 				"who": "B",
@@ -41928,8 +41928,8 @@ var B2U32_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "I wish I had counted to ten before I opened my mouth.",
-				"ar": "أتمنى لو عدّيت إلى عشرة قبل أن أفتح فمي."
+				"en": "I wish I had counted to ten before I opened my mouth, and I wish I had stayed loyal to you above the point.",
+				"ar": "أتمنى لو عددت إلى عشرة قبل أن أفتح فمي، وأتمنى لو بقيت مخلصًا لك فوق النقطة."
 			}
 		]
 	},
@@ -41943,7 +41943,7 @@ var B2U32_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "I am not ending this, and I am not carrying it the same way.",
-				"ar": "أنا لا أنهي هذا، ولا أحمله بالطريقة نفسها."
+				"ar": "لستُ منهيةً هذا، ولستُ حاملةً إياه بالطريقة نفسها."
 			},
 			{
 				"who": "B",
@@ -41963,7 +41963,7 @@ var B2U32_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "You tell my news before I do.",
-				"ar": "أنتِ تخبرين أخباري قبلي."
+				"ar": "أنتِ تخبرين بأخباري قبلي."
 			},
 			{
 				"who": "B",
@@ -41972,48 +41972,48 @@ var B2U32_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "I know. And it is still mine to tell.",
-				"ar": "أعرف. ومع ذلك تبقى لي أنا."
+				"en": "I know. And it is still mine to tell, and the relationship does not change that.",
+				"ar": "أعرف. ومع ذلك هي لي لأخبر بها، والعلاقة لا تغيّر ذلك."
 			},
 			{
 				"who": "B",
 				"en": "Fine. That one is fair and I will stop.",
-				"ar": "حسنًا. هذه عادلة وسأتوقف."
+				"ar": "حسنًا. هذه عادلة وسأتوقّف."
 			},
 			{
 				"who": "A",
 				"en": "The second is the messages after eleven.",
-				"ar": "الثانية هي الرسائل بعد الحادية عشرة."
+				"ar": "الثاني هو الرسائل بعد الحادية عشرة."
 			},
 			{
 				"who": "B",
 				"en": "You read them in the morning.",
-				"ar": "أنتِ تقرأينها في الصباح."
+				"ar": "أنتِ تقرئينها صباحًا."
 			},
 			{
 				"who": "A",
 				"en": "I read them at three, and then I am awake.",
-				"ar": "أقرأها الثالثة، ثم أستيقظ."
+				"ar": "أقرؤها في الثالثة، ثم أستيقظ."
 			},
 			{
 				"who": "B",
 				"en": "Then I will write them and send them in the morning.",
-				"ar": "إذن سأكتبها وأرسلها في الصباح."
+				"ar": "إذن سأكتبها وأرسلها صباحًا."
 			},
 			{
 				"who": "A",
-				"en": "The third is the hardest one.",
-				"ar": "الثالثة هي الأصعب."
+				"en": "The third is the hardest one, and it needs a kindness I have not had from you this week.",
+				"ar": "الثالث هو الأصعب، ويحتاج لطفًا لم أجده منك هذا الأسبوع."
 			},
 			{
 				"who": "B",
 				"en": "Say it.",
-				"ar": "قوليها."
+				"ar": "قوليه."
 			},
 			{
 				"who": "A",
 				"en": "When I ask for space, it is not leaving. I will give you a date.",
-				"ar": "حين أطلب مساحة، فهي ليست هجرانًا. سأعطيك موعدًا."
+				"ar": "حين أطلب مساحة، فذلك ليس رحيلًا. سأعطيك موعدًا."
 			},
 			{
 				"who": "B",
@@ -42027,28 +42027,28 @@ var B2U32_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "I was distant because I was ashamed.",
-				"ar": "كنت فاترة لأنني كنت خجلة."
+				"en": "I was distant because of the shame.",
+				"ar": "كنت بعيدة بسبب الخجل."
 			},
 			{
 				"who": "A",
-				"en": "Ashamed of what?",
-				"ar": "خجلة من ماذا؟"
+				"en": "Shame about what?",
+				"ar": "خجل من ماذا؟"
 			},
 			{
 				"who": "B",
-				"en": "Of the gossip. It reached you before my apology did.",
-				"ar": "من النميمة. وصلت إليك قبل اعتذاري."
+				"en": "Of the gossip. It reached you before my apology did, and I have had no sympathy for myself since.",
+				"ar": "من النميمة. وصلت إليك قبل اعتذاري، ولم أجد لنفسي عذرًا منذ ذلك الحين."
 			},
 			{
 				"who": "A",
-				"en": "It did. And I am not asking you to be sorry forever.",
-				"ar": "وصلت. وأنا لا أطلب أن تبقي آسفة للأبد."
+				"en": "It did. And I am not asking you to be ashamed forever, and I am not asking for warmth I have to earn.",
+				"ar": "وصلت. ولستُ أطلب منك أن تبقي خجلة إلى الأبد، ولستُ أطلب دفئًا عليّ أن أستحقه."
 			},
 			{
 				"who": "B",
-				"en": "Then I will keep the three, and you keep the date.",
-				"ar": "إذن سأحفظ الثلاثة، واحفظي أنتِ الموعد."
+				"en": "Then I will keep the three, and you keep the date, and I will not betray the date again.",
+				"ar": "إذن سأحفظ الثلاثة، وتحفظين الموعد، ولن أخون الموعد مرة أخرى."
 			}
 		]
 	}
@@ -84716,7 +84716,7 @@ var LISTEN_QUESTIONS = {
 				"Because Nadia ignored the date."
 			],
 			answer: 1,
-			why: "\"I was distant because I was ashamed.\""
+			why: "\"I was distant because of the shame.\""
 		}
 	],
 	D186: [
@@ -86424,9 +86424,9 @@ var DLG_AUDIO = {
 	D186: "/assets/D186-B5lN7xAm.mp3",
 	D187: "/assets/D187-C8QbsBu-.mp3",
 	D188: "/assets/D188-AyboSPMn.mp3",
-	D189: "/assets/D189-DNJtrqyl.mp3",
-	D190: "/assets/D190-BxkPpAAf.mp3",
-	D191: "/assets/D191-Kb3oc0fp.mp3",
+	D189: "/assets/D189-BOocVNFL.mp3",
+	D190: "/assets/D190-CHjRuW29.mp3",
+	D191: "/assets/D191-DsBdk4Lf.mp3",
 	D192: "/assets/D192-C4CjJuZ0.mp3",
 	D193: "/assets/D193-CJbym8Ni.mp3",
 	D194: "/assets/D194-D6qwU7cL.mp3",
