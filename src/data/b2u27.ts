@@ -239,7 +239,7 @@ export const B2U27 = [
         "pos": "اسم",
         "sense": "the shaking that arrives before the first line",
         "ex_en": "The nerves go at the first laugh, and not before.",
-        "ex_ar": "التوتّر يذهب عند أول ضحكة، وليس قبلها.",
+        "ex_ar": "الأعصاب تذهب عند أول ضحكة، وليس قبلها.",
         "section": "B2U27S4",
         "src": "open-profile-selection"
     },
