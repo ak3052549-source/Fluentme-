@@ -83,7 +83,7 @@ export const B2U28 = [
         "unit": "B2U28",
         "en": "preserve",
         "pos": "فعل",
-        "sense": "to keep it as it is, against time",
+        "sense": "to keep something in its present state",
         "ex_en": "We preserve the wood by doing as little as possible to it.",
         "ex_ar": "نحافظ على الخشب بأن نفعل به أقل ما يمكن.",
         "section": "B2U28S2",

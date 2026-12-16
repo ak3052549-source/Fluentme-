@@ -226,7 +226,7 @@ export const B2U25 = [
         "unit": "B2U25",
         "en": "anticipate",
         "pos": "فعل",
-        "sense": "to see it coming and plan for it",
+        "sense": "to expect something and prepare for it",
         "ex_en": "The company did not anticipate the fog, and the fog comes every December.",
         "ex_ar": "لم تتوقّع الشركة الضباب، والضباب يأتي كل ديسمبر.",
         "section": "B2U25S3",

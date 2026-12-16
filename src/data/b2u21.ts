@@ -94,7 +94,7 @@ export const B2U21 = [
         "unit": "B2U21",
         "en": "accuse",
         "pos": "فعل",
-        "sense": "to say someone did it",
+        "sense": "to say that someone has done something wrong",
         "ex_en": "Do not accuse him; ask him what he did on the ninth.",
         "ex_ar": "لا تتّهمه؛ اسأله ماذا فعل في التاسع.",
         "section": "B2U21S2",

@@ -325,7 +325,7 @@ export const B2U23 = [
         "unit": "B2U23",
         "en": "congratulate",
         "pos": "فعل",
-        "sense": "to say it to the person",
+        "sense": "to tell someone you are pleased about their success",
         "ex_en": "Congratulate her before the rota is published, not after.",
         "ex_ar": "هنّئها قبل نشر الجدول، لا بعده.",
         "section": "B2U23S5",

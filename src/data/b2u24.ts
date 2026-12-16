@@ -347,7 +347,7 @@ export const B2U24 = [
         "unit": "B2U24",
         "en": "accompany",
         "pos": "فعل",
-        "sense": "to come with them",
+        "sense": "to go somewhere with another person",
         "ex_en": "Staff will accompany you to the seat, if you find the staff.",
         "ex_ar": "سيرافقك العاملون إلى المقعد، إن وجدت العاملين.",
         "section": "B2U24S5",
