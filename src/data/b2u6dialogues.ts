@@ -56,8 +56,8 @@ export const B2U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I do, but I cannot supervise the new starters at the same time.",
-                "ar": "أنا، لكنني لا أستطيع الإشراف على الموظفين الجدد في الوقت نفسه."
+                "en": "I do, but there is no backup for me while I supervise the new starters.",
+                "ar": "أراجعها، لكن لا يوجد بديل عني حين أشرف على الموظفين الجدد."
             },
             {
                 "who": "A",
@@ -329,8 +329,8 @@ export const B2U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Hard on Monday, better by Wednesday. I struggle with the interruptions more than the volume.",
-                "ar": "صعب يوم الاثنين، وأفضل بحلول الأربعاء. أعاني من المقاطعات أكثر من حجم العمل."
+                "en": "Hard on Monday, better by Wednesday. I struggle with the interruptions, and I cope better in the quiet room.",
+                "ar": "صعب يوم الاثنين، أفضل بحلول الأربعاء. أتعامل مع المقاطعات، لكنها تكلفني ساعة في اليوم."
             },
             {
                 "who": "A",

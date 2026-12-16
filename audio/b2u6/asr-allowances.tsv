@@ -1,2 +1,2 @@
 unit	clip	expected	heard	phonemes	why
-B2U6	B2U6S-21-sentence.mp3	theopenplandeskdistractsmemorethantheworkdoes	theopenplandeskdistractsmemorethantheworkdoes	word split or stress only, 0 phoneme(s): 'ðɪ oʊpənplˈæn dˈɛsk dɪstɹˈækts mˌiː mˈɔːɹ ðɐn ðə wˈɜːk dˈʌz' vs 'ðɪ ˈoʊpən plˈæn dˈɛsk dɪstɹˈækts mˌiː mˈɔːɹ ðɐn ðə wˈɜːk dˈʌz'	dialogue; notation; no phoneme differs, or only a word boundary or stress differs
+B2U6	D113-12-B.mp3	The second phase starts when the data is clean. That is the barrier now, not the writing.	The second phase starts when the data is clean. That is the barrier now, not the rioting.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

@@ -16197,8 +16197,8 @@ var B2U6_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "I do, but I cannot supervise the new starters at the same time.",
-				"ar": "أنا، لكنني لا أستطيع الإشراف على الموظفين الجدد في الوقت نفسه."
+				"en": "I do, but there is no backup for me while I supervise the new starters.",
+				"ar": "أراجعها، لكن لا يوجد بديل عني حين أشرف على الموظفين الجدد."
 			},
 			{
 				"who": "A",
@@ -16470,8 +16470,8 @@ var B2U6_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Hard on Monday, better by Wednesday. I struggle with the interruptions more than the volume.",
-				"ar": "صعب يوم الاثنين، وأفضل بحلول الأربعاء. أعاني من المقاطعات أكثر من حجم العمل."
+				"en": "Hard on Monday, better by Wednesday. I struggle with the interruptions, and I cope better in the quiet room.",
+				"ar": "صعب يوم الاثنين، أفضل بحلول الأربعاء. أتعامل مع المقاطعات، لكنها تكلفني ساعة في اليوم."
 			},
 			{
 				"who": "A",
@@ -86720,9 +86720,9 @@ var DLG_AUDIO = {
 	D114: "/assets/D114-Cmb7VNdC.mp3",
 	D115: "/assets/D115-6E18Q2yi.mp3",
 	D116: "/assets/D116-D_4OYQvP.mp3",
-	D111: "/assets/D111-CHWRdnLH.mp3",
+	D111: "/assets/D111-Cy75MuOL.mp3",
 	D112: "/assets/D112-Br2tOVXm.mp3",
-	D113: "/assets/D113-DmY3nCZm.mp3",
+	D113: "/assets/D113-CdT5kKEP.mp3",
 	D108: "/assets/D108-BaS7Vbv8.mp3",
 	D109: "/assets/D109-BV2DZVhO.mp3",
 	D110: "/assets/D110-CU4MY2tW.mp3",
