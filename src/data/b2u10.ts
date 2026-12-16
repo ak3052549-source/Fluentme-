@@ -326,7 +326,7 @@ export const B2U10 = [
         "en": "engage",
         "pos": "فعل",
         "sense": "hold people's attention",
-        "ex_en": "Ask a question early and the room engages.",
+        "ex_en": "Ask a question early and you engage the room.",
         "ex_ar": "اسأل سؤالًا مبكرًا فينجذب الحضور.",
         "section": "B2U10S5",
         "src": "open-profile-selection"

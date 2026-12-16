@@ -239,8 +239,8 @@ export const B2U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The one page we agreed is in there as an appendix.",
-                "ar": "الصفحة الواحدة التي اتفقنا عليها موجودة كملحق."
+                "en": "The one-page version we agreed on is in there as an appendix.",
+                "ar": "النسخة من صفحة واحدة التي اتفقنا عليها موجودة كملحق."
             },
             {
                 "who": "C",
@@ -339,8 +339,8 @@ export const B2U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "You sign, and I witness. The agreement is renewed in March either way.",
-                "ar": "أنت توقّع، وأنا أشهد. والاتفاق يُجدَّد في مارس على أي حال."
+                "en": "You sign, and I witness it. The agreement is renewed in March either way.",
+                "ar": "أنت توقّع، وأنا أشهد عليه. والاتفاق يُجدَّد في مارس على أي حال."
             }
         ]
     }

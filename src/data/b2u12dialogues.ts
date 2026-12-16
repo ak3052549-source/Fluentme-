@@ -140,8 +140,8 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "The statement shows a debit of six hundred this month that you have not paid.",
-                "ar": "الكشف يُظهر خصمًا بستمئة هذا الشهر لم تسدّده."
+                "en": "The statement shows a debit of six hundred this month, and the charge came after you paid in full.",
+                "ar": "الكشف يُظهر خصمًا بستمئة هذا الشهر، والخصم جاء بعد أن سدّدت المبلغ كاملًا."
             },
             {
                 "who": "B",
@@ -259,8 +259,8 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The rent, the loan on the washing machine, and the pension I pay for my mother.",
-                "ar": "الإيجار، وقرض الغسالة، والمعاش الذي أدفعه لأمي."
+                "en": "The rent, the loan on the washing machine, and the pension contribution I make for my mother.",
+                "ar": "الإيجار، وقرض الغسالة، وما أدفعه لأمي في المعاش."
             },
             {
                 "who": "C",
@@ -334,8 +334,8 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "A pot at home is a start, but it does not grow, and a pot is all the financial advice she has had.",
-                "ar": "الحصّالة في البيت بداية، لكنها لا تنمو، والنصيحة المالية التي حصلت عليها هي حصّالة."
+                "en": "A pot at home is a start, but it does not grow, and a pot is the only financial advice anyone has given her.",
+                "ar": "الحصّالة في البيت بداية، لكنها لا تنمو، وكل ما قُدّم لها من نصيحة مالية هو حصّالة."
             },
             {
                 "who": "A",

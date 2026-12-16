@@ -861,11 +861,11 @@
   "text": "The deputy signs while the manager is away."
  },
  "B2U9S-26-sentence.mp3": {
-  "bytes": 48945,
-  "key": "1df477acd2b093fb75b990d33a187815",
-  "sha256": "d2737f9928f02cdb4c0413206b7eea119b93fa5cb2b009c453c46660c23b12cc",
+  "bytes": 41839,
+  "key": "9e74eee75ff1a7239294ff65a70e7796",
+  "sha256": "fa09eef706d71e1fefcecc3a78574e8a8e0333e78843392746c9ad777b81ff16",
   "slot": "sentence",
-  "text": "Ask someone superior to you before you change the rota."
+  "text": "Ask your superior before you change the rota."
  },
  "B2U9S-27-sentence.mp3": {
   "bytes": 52706,

@@ -130,8 +130,8 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Agreed. First item on the agenda: the function of the post changes from Monday.",
-                "ar": "موافقة. البند الأول: وظيفة المنصب تتغير من الاثنين."
+                "en": "Agreed. First item on the agenda: the function of the post changes from Monday, and the title does not.",
+                "ar": "موافقة. البند الأول: وظيفة المنصب تتغير من الاثنين، والمسمّى لا يتغير."
             },
             {
                 "who": "A",
