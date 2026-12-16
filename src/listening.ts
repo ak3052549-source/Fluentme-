@@ -1779,7 +1779,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D174: [
         { q: "In Listening 1, what is the director's note about the entrance?", options: ["Nadia should take one step forward.", "Nadia should stand still and let the room wait.", "Nadia should whisper the first line.", "Nadia should wait for the laugh."], answer: 1, why: "\"The note is: stand still and let the room wait.\"" },
-        { q: "In Listening 1, what does the director say about Nadia's trembling hands?", options: ["She should hide them.", "She should hold still with trembling hands.", "She should leave the stage.", "She should take a longer pause."], answer: 1, why: "\"Then hold still with trembling hands. The audience sees the choice, not the hands.\"" },
+        { q: "In Listening 1, what does the director say about Nadia's trembling hands?", options: ["She should hide them.", "She should hold still with trembling hands.", "She should leave the stage.", "She should take a longer pause."], answer: 1, why: "\"Then hold still with trembling hands. The audience sees the choice, not the tremor.\"" },
         { q: "In Listening 1, where does the director want the breath taken?", options: ["On the mark.", "In the wings.", "After the door opens.", "After the first line."], answer: 1, why: "\"Take it in the wings, not on the mark.\"" },
     ],
     D175: [
