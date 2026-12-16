@@ -300,7 +300,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is not the same as order of need, and this week the need is a pregnant woman in the third row and a pensioner in poverty in the fifth.",
-                "ar": "هذا ليس مثل ترتيب الحاجة، وهذه الأسبوع الحاجة امرأة حامل في الصف الثالث ومتقاعد في فقر في الصف الخامس."
+                "ar": "هذا ليس مثل ترتيب الحاجة، وهذا الأسبوع الحاجة امرأة حامل في الصف الثالث ومتقاعد في فقر في الصف الخامس."
             },
             {
                 "who": "A",

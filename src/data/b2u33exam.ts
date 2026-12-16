@@ -25,7 +25,7 @@ export const B2U33_EXAM = [
             "Distribution"
         ],
         "answer": 1,
-        "why": "Identity is the first thing asked and the last thing available."
+        "why": "Identity is the paper that says who someone is, and it is what the desk asks for first and gets last."
     },
     {
         "kind": "word",
@@ -38,7 +38,7 @@ export const B2U33_EXAM = [
             "minor"
         ],
         "answer": 1,
-        "why": "The dormitory holds forty, and it held fifty-one."
+        "why": "The dormitory is the room with the beds in rows, and it was built for forty."
     },
     {
         "kind": "word",
@@ -64,7 +64,7 @@ export const B2U33_EXAM = [
             "volunteer"
         ],
         "answer": 0,
-        "why": "A minor needs an adult named on the form."
+        "why": "A minor is anyone under eighteen, and the form cannot be finished without an adult named beside them."
     },
     {
         "kind": "word",
