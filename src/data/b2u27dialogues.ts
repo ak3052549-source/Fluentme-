@@ -63,7 +63,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "My hands tremble when I hold still, and the nerves are worse than last week.",
-                "ar": "ترتجف يداي حين أقف ساكنة، والتوتر أسوأ من الأسبوع الماضي."
+                "ar": "ترتجف يداي حين أقف ساكنة، والتوتّر أسوأ من الأسبوع الماضي."
             },
             {
                 "who": "B",
@@ -172,7 +172,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The blackout waits for the last bow. If you fade early, the cast bows in the dark, and the tension goes out of the room.",
-                "ar": "الإطفاء ينتظر آخر انحناء. وإن خفّفت مبكرًا، ينحني الممثلون في الظلام، ويخرج التوتر من القاعة."
+                "ar": "الإطفاء ينتظر آخر انحناء. وإن خفّفت مبكرًا، ينحني الممثلون في الظلام، ويخرج التوتّر من القاعة."
             },
             {
                 "who": "B",

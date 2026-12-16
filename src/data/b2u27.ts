@@ -294,7 +294,7 @@ export const B2U27 = [
         "pos": "اسم",
         "sense": "what the room holds while the scene is played",
         "ex_en": "The tension in the second act is built by the pause, not by the shouting.",
-        "ex_ar": "التوتر في الفصل الثاني يبنيه الوقف، لا الصراخ.",
+        "ex_ar": "التوتّر في الفصل الثاني يبنيه الوقف، لا الصراخ.",
         "section": "B2U27S4",
         "src": "open-profile-selection"
     },

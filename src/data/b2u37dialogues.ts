@@ -181,7 +181,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A crack in the concrete is the foundation saying something.",
-                "ar": "الشق في الخرسانة هو الأساس يقول شيئًا."
+                "ar": "الشقّ في الخرسانة هو الأساس يقول شيئًا."
             },
             {
                 "who": "B",
@@ -325,7 +325,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You can sue anybody, and it costs more than the excess.",
-                "ar": "يمكنك مقاضاة أي أحد، وهو يكلّف أكثر من التحمل."
+                "ar": "يمكنك مقاضاة أي أحد، وهو يكلّف أكثر من التحمّل."
             },
             {
                 "who": "B",

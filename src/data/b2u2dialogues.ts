@@ -211,7 +211,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is why we list the condition today. Take photos of the crack in the tile as well.",
-                "ar": "لهذا نسجّل الحالة اليوم. صوّر الشق في البلاط أيضًا."
+                "ar": "لهذا نسجّل الحالة اليوم. صوّر الشقّ في البلاط أيضًا."
             },
             {
                 "who": "B",

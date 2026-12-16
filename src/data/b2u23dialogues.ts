@@ -221,7 +221,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then I am less nervous than I was an hour ago, and I will say so confidently on Friday.",
-                "ar": "إذن أنا أقل توترًا مما كنت قبل ساعة، وسأقولها بثقة الجمعة."
+                "ar": "إذن أنا أقل توتّرًا مما كنت قبل ساعة، وسأقولها بثقة الجمعة."
             }
         ]
     },

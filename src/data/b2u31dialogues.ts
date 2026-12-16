@@ -240,7 +240,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Week one is loud because everybody is nervous.",
-                "ar": "الأسبوع الأول صاخب لأن الجميع متوتر."
+                "ar": "الأسبوع الأول صاخب لأن الجميع متوتّر."
             },
             {
                 "who": "A",
@@ -275,7 +275,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Two more minutes, so that the endurance has somewhere to go.",
-                "ar": "دقيقتان إضافيتان، حتى يجد التحمل مكانًا يذهب إليه."
+                "ar": "دقيقتان إضافيتان، حتى يجد التحمّل مكانًا يذهب إليه."
             },
             {
                 "who": "B",

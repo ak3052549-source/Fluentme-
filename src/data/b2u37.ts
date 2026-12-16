@@ -283,7 +283,7 @@ export const B2U37 = [
         "pos": "اسم",
         "sense": "what the floor is made of, and what the crack is in",
         "ex_en": "The crack in the concrete is older than the policy.",
-        "ex_ar": "الشق في الخرسانة أقدم من الوثيقة.",
+        "ex_ar": "الشقّ في الخرسانة أقدم من الوثيقة.",
         "section": "B2U37S4",
         "src": "open-profile-selection"
     },
@@ -294,7 +294,7 @@ export const B2U37 = [
         "pos": "اسم",
         "sense": "the part under the house that decides whether a crack is serious",
         "ex_en": "A crack above the window is the foundation saying something.",
-        "ex_ar": "الشق فوق النافذة هو الأساس يقول شيئًا.",
+        "ex_ar": "الشقّ فوق النافذة هو الأساس يقول شيئًا.",
         "section": "B2U37S4",
         "src": "open-profile-selection"
     },
