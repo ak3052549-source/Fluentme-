@@ -97,6 +97,32 @@ def dialogues(ids):
             if not ids or d['id'] in ids:
                 d['_unit'] = unit
                 found.append(d)
+    # A1 keeps its dialogues inside core.ts and says which unit carries which in
+    # the pathmap. Without this branch D1 could not be recorded at all, which is
+    # how the A1 audio chain turned out to be unbuildable rather than merely old.
+    core = os.path.join(data, 'core.ts')
+    if os.path.exists(core):
+        try:
+            core_data = json.loads(open(core, encoding='utf-8').read().split('= ', 1)[1].rstrip().rstrip(';'))
+        except ValueError:
+            core_data = {}
+        owner = {}
+        pm = os.path.join(ROOT, 'src', 'pathmap.ts')
+        if os.path.exists(pm):
+            text = open(pm, encoding='utf-8').read()
+            i = text.find('export const UNIT_TEXTS')
+            if i >= 0:
+                import re as _re
+                for line in text[i:].splitlines():
+                    m = _re.match(r"\s*([A-Z0-9]+)\s*:\s*\[([^\]]*)\]", line)
+                    if m:
+                        for tid in _re.findall(r"['\"]([A-Z]+\d+)['\"]", m.group(2)):
+                            owner[tid] = m.group(1)
+        for d in core_data.get('dialogues') or []:
+            if ids and d['id'] not in ids:
+                continue
+            d['_unit'] = owner.get(d['id'], 'A1')
+            found.append(d)
     missing = set(ids) - {d['id'] for d in found}
     if missing:
         raise SystemExit('no dialogue data for: %s' % ', '.join(sorted(missing)))
