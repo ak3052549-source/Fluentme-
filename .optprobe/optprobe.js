@@ -90126,15 +90126,15 @@ var B2U18_EXAM = [
 	{
 		"kind": "listen",
 		"en": true,
-		"prompt": "In Listening 3, what does Nour say the restart was for?",
+		"prompt": "In Listening 3, why is the visit not really scheduled?",
 		"options": [
-			"It ruled out half the fault.",
-			"It reset the software.",
-			"It made the screen say something new.",
-			"It was required before the visit."
+			"No date was given and no confirmation came.",
+			"The engineer is on holiday.",
+			"The part has not arrived.",
+			"The shop cancelled it."
 		],
 		"answer": 0,
-		"why": "\"It ruled out half the fault.\"",
+		"why": "\"She did not say, and no confirmation came.\"",
 		"listenIndex": 3
 	}
 ];

@@ -243,11 +243,11 @@ Answer key is for review, not shown during the exam. The listening items refer t
     C. A worn belt is not covered at all.
     D. There is no difference for the guarantee.
 
-13. In Listening 3, what does Nour say the restart was for?
-    A. It ruled out half the fault.
-    B. It reset the software.
-    C. It made the screen say something new.
-    D. It was required before the visit.
+13. In Listening 3, why is the visit not really scheduled?
+    A. No date was given and no confirmation came.
+    B. The engineer is on holiday.
+    C. The part has not arrived.
+    D. The shop cancelled it.
 
 **Key:** 1 A, 2 A, 3 A, 4 A, 5 A, 6 A, 7 A, 8 A, 9 A, 10 A, 11 A, 12 A, 13 A. Listening evidence: #11 turns 10-12, #12 turns 13-15, #13 turns 15-16.
 
