@@ -184,7 +184,7 @@ export const B2U13 = [
         "pos": "اسم",
         "sense": "space where cars can stop",
         "ex_en": "There is no parking in front, so people stop for a minute and leave.",
-        "ex_ar": "لا يوجد موقف أمام المكان، فيتوقف الناس دقيقة ويمضون.",
+        "ex_ar": "لا يوجد موقف أمام المكان، فيتوقّف الناس دقيقة ويمضون.",
         "section": "B2U13S3",
         "src": "open-profile-selection"
     },

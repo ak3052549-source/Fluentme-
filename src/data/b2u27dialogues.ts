@@ -23,7 +23,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I come in, I stop, I wait for the laugh.",
-                "ar": "أدخل، أتوقف، أنتظر الضحك."
+                "ar": "أدخل، أتوقّف، أنتظر الضحك."
             },
             {
                 "who": "B",

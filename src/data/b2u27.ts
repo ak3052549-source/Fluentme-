@@ -19,7 +19,7 @@ export const B2U27 = [
         "pos": "فعل",
         "sense": "to say the next words when the actor has lost them",
         "ex_en": "When she stopped, the stage manager prompted her from the side.",
-        "ex_ar": "حين توقفت، لقّنها مدير المسرح من الجانب.",
+        "ex_ar": "حين توقّفت، لقّنها مدير المسرح من الجانب.",
         "section": "B2U27S1",
         "src": "open-profile-selection"
     },
@@ -272,7 +272,7 @@ export const B2U27 = [
         "pos": "فعل",
         "sense": "to shake without deciding to",
         "ex_en": "Her hands tremble until the first sentence, then they stop.",
-        "ex_ar": "ترتجف يداها حتى الجملة الأولى، ثم تتوقفان.",
+        "ex_ar": "ترتجف يداها حتى الجملة الأولى، ثم تتوقّفان.",
         "section": "B2U27S4",
         "src": "open-profile-selection"
     },

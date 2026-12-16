@@ -186,7 +186,7 @@ export const B2U38_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The steep part is where the talking stops.",
-                "ar": "الجزء الشديد الانحدار هو حيث يتوقف الكلام."
+                "ar": "الجزء الشديد الانحدار هو حيث يتوقّف الكلام."
             },
             {
                 "who": "A",
@@ -206,7 +206,7 @@ export const B2U38_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then we stop at the village and refresh everybody.",
-                "ar": "إذن نتوقف في القرية وننعش الجميع."
+                "ar": "إذن نتوقّف في القرية وننعش الجميع."
             },
             {
                 "who": "A",

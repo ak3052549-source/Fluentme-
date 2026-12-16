@@ -327,7 +327,7 @@ export const B2U31 = [
         "pos": "اسم",
         "sense": "the beat the room moves on",
         "ex_en": "The rhythm holds the room together when the counting stops.",
-        "ex_ar": "الإيقاع يجمع القاعة حين يتوقف العدّ.",
+        "ex_ar": "الإيقاع يجمع القاعة حين يتوقّف العدّ.",
         "section": "B2U31S5",
         "src": "open-profile-selection"
     },

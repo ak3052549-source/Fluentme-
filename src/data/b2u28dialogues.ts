@@ -151,7 +151,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Preserve what is here, and stop. No polish, no new wood.",
-                "ar": "أحفظ ما هو موجود وأتوقف. لا لمعان ولا خشب جديد."
+                "ar": "أحفظ ما هو موجود وأتوقّف. لا لمعان ولا خشب جديد."
             },
             {
                 "who": "B",

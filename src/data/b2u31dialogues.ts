@@ -102,7 +102,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The music holds the rhythm when the counting stops, so that the room does not slow down, and I will hand out the plan on paper afterwards.",
-                "ar": "الموسيقى تحفظ الإيقاع حين يتوقف العدّ، حتى لا تتباطأ الغرفة، وسأوزّع الخطة على ورق بعدها."
+                "ar": "الموسيقى تحفظ الإيقاع حين يتوقّف العدّ، حتى لا تتباطأ الغرفة، وسأوزّع الخطة على ورق بعدها."
             },
             {
                 "who": "B",
@@ -229,7 +229,7 @@ export const B2U31_DIALOGUES = [
         "id": "D188",
         "title_ar": "التمرين",
         "title_en": "The practice",
-        "scene_ar": "الجمعة، الأسبوع الثالث، وقاعة توقفت عن المجاملة.",
+        "scene_ar": "الجمعة، الأسبوع الثالث، وقاعة توقّفت عن المجاملة.",
         "book_ref": "",
         "lines": [
             {

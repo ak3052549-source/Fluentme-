@@ -107,7 +107,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the survey is the third, and the third is where it stops being a comparison.",
-                "ar": "والفحص هو الثالث، والثالث هو حيث تتوقف المقارنة."
+                "ar": "والفحص هو الثالث، والثالث هو حيث تتوقّف المقارنة."
             }
         ]
     },
@@ -211,7 +211,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then the assessor decides and the two of us stop deciding.",
-                "ar": "إذن يقرّر المقيم ونتوقف نحن الاثنان عن القرار."
+                "ar": "إذن يقرّر المقيم ونتوقّف نحن الاثنان عن القرار."
             },
             {
                 "who": "B",
