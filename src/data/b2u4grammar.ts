@@ -21,15 +21,15 @@ export const B2U4_GRAMMAR = [
       },
       {
         "label": "حالة ثابتة: الماضي البسيط",
-        "example": "We lived in a small flat, not: we would live."
+        "example": "We lived in a small flat for ten years."
       }
     ],
     "examples": [
       "Every summer we would walk to the river and stay until dark.",
       "My grandmother would tell the same story on every birthday.",
-      "We lived in a small flat, not: we would live."
+      "We lived in a small flat for ten years."
     ],
-    "example": "Every summer we would walk to the river and stay until dark. / My grandmother would tell the same story on every birthday. / We lived in a small flat, not: we would live.",
+    "example": "Every summer we would walk to the river and stay until dark. / My grandmother would tell the same story on every birthday. / We lived in a small flat for ten years.",
     "common_mistake_ar": "الخطأ|\nWe would live in a small flat near the school.\nالصواب|\nWe lived in a small flat near the school.\n",
     "words_used": [
       "B2U4-1"

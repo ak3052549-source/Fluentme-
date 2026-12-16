@@ -11,15 +11,15 @@ export const B2U8_GRAMMAR = [
     "rule_ar": "نستخدم be due to + المصدر للحديث عن شيء مقرّر أن يحدث في وقت معيّن، غالبًا وفق جدول أو موعد رسمي.",
     "forms": [
       {
-        "label": "الجمع",
+        "label": "الجمع: are due to",
         "example": "The doors are due to open at six thirty."
       },
       {
-        "label": "المفرد",
+        "label": "المفرد: is due to",
         "example": "The film is due to start at half past seven."
       },
       {
-        "label": "الماضي",
+        "label": "الماضي: was due to",
         "example": "The catering was due to arrive at five, and it did."
       }
     ],

@@ -11,15 +11,15 @@ export const B2U13_GRAMMAR = [
     "rule_ar": "نستخدم was/were going to للحديث عن خطة في الماضي لم تتحقق أو تغيّرت، بمعنى «كان ينوي أن». ويأتي بعدها الفعل في المصدر بلا to ثانية، ولا نستخدمها لخطة ما زالت قائمة.",
     "forms": [
       {
-        "label": "مع we",
+        "label": "مع we: were going to",
         "example": "We were going to open in April, but the licence came late."
       },
       {
-        "label": "مع I",
+        "label": "مع I: was going to",
         "example": "I was going to print the price list, and then the printer stopped."
       },
       {
-        "label": "مع they",
+        "label": "مع they: were going to",
         "example": "They were going to take the bigger room, but the landlord refused."
       }
     ],
