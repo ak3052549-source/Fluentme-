@@ -615,7 +615,7 @@
         },
         {
             "file": "public/wordaudio/B2U18S-22-sentence.mp3",
-            "text": "They respond to email in two days and to the phone never.",
+            "text": "They respond to email in two days, and they never answer the phone.",
             "voice": "af_heart"
         },
         {
@@ -625,7 +625,7 @@
         },
         {
             "file": "public/wordaudio/B2U18S-24-sentence.mp3",
-            "text": "They appointed Tuesday morning, and nobody came.",
+            "text": "They appointed Tuesday morning for the inspection, and nobody came.",
             "voice": "af_heart"
         },
         {

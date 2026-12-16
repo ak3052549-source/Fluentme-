@@ -21,8 +21,8 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I am the interviewer, so let me put a challenging question to you. When did you know?",
-                "ar": "أنا من يُجري المقابلة، فاسمح لي أن أطرح عليك سؤالًا صعبًا. متى عرفتم؟"
+                "en": "As the interviewer, let me put a challenging question to you. When did you know?",
+                "ar": "بصفتي من يُجري المقابلة، اسمح لي أن أطرح عليك سؤالًا صعبًا. متى عرفتم؟"
             },
             {
                 "who": "B",
@@ -274,7 +274,7 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "We do think the impression matters, and I say it nervously, not confidently.",
+                "en": "We do think the impression matters, and I say that nervously rather than confidently.",
                 "ar": "نرى أن الانطباع مهم، وأقولها بتوتّر لا بثقة."
             },
             {

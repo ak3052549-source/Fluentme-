@@ -238,7 +238,7 @@ export const B2U18 = [
         "en": "respond",
         "pos": "فعل",
         "sense": "to answer",
-        "ex_en": "They respond to email in two days and to the phone never.",
+        "ex_en": "They respond to email in two days, and they never answer the phone.",
         "ex_ar": "يردّون على البريد في يومين وعلى الهاتف أبدًا.",
         "section": "B2U18S4",
         "src": "open-profile-selection"
@@ -259,8 +259,8 @@ export const B2U18 = [
         "unit": "B2U18",
         "en": "appoint",
         "pos": "فعل",
-        "sense": "to fix a time officially",
-        "ex_en": "They appointed Tuesday morning, and nobody came.",
+        "sense": "to arrange a time",
+        "ex_en": "They appointed Tuesday morning for the inspection, and nobody came.",
         "ex_ar": "حدّدوا صباح الثلاثاء، ولم يأتِ أحد.",
         "section": "B2U18S4",
         "src": "open-profile-selection"

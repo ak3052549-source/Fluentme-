@@ -129,8 +129,8 @@ export const B2U17_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Then I write it down as no access, and that is a finding, and a finding is what happens when a resource is unmanaged.",
-                "ar": "إذن أكتبها كعدم وصول، وهذه ملاحظة، والملاحظة هي ما يحدث حين يُترك المورد بلا إدارة."
+                "en": "Then I write it down as no access. The resource is the finding, and findings are what an unmanaged building produces.",
+                "ar": "إذن أكتبها كعدم وصول. المورد هو الملاحظة، والملاحظات هي ما ينتجه مبنى بلا إدارة."
             },
             {
                 "who": "B",

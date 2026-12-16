@@ -129,8 +129,8 @@ export const B2U20_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "How much later, and how did it come out that it was another city?",
-                "ar": "بعد كم من الوقت، وكيف ظهر أنه مدينة أخرى؟"
+                "en": "And how long after that? And how did it come out that it was another city?",
+                "ar": "وبعد كم من الوقت؟ وكيف ظهر أنها مدينة أخرى؟"
             },
             {
                 "who": "A",
@@ -219,8 +219,8 @@ export const B2U20_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "And light up the map where it really happened.",
-                "ar": "وأضئ الخريطة حيث حدث فعلًا."
+                "en": "And mark on the map where it really happened.",
+                "ar": "وعلّم على الخريطة حيث حدث فعلًا."
             }
         ]
     },

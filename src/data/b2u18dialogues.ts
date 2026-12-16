@@ -219,8 +219,8 @@ export const B2U18_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Waterproof has a depth in the small print, and the small print is where the guarantee lives.",
-                "ar": "المقاومة للماء لها عمق في الشروط الصغيرة، والشروط الصغيرة هي بيت الضمان."
+                "en": "Waterproof has a depth rating, and the rating is buried in the small print.",
+                "ar": "المقاومة للماء لها تصنيف عمق، والتصنيف مدفون في الشروط الصغيرة."
             }
         ]
     },
@@ -308,8 +308,8 @@ export const B2U18_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Furious reads well once and badly twice, so the second one is calm.",
-                "ar": "الغضب الشديد يُقرأ جيدًا مرة وبشكل سيئ مرتين، فلتكن الثانية هادئة."
+                "en": "Anger reads well once and badly the second time, so make the second one calm.",
+                "ar": "الغضب يُقرأ جيدًا مرة، وبشكل سيئ في المرة الثانية، فلتكن المرة الثانية هادئة."
             },
             {
                 "who": "A",

@@ -308,8 +308,8 @@ export const B2U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The editor wants it right. Those are not always the same hour.",
-                "ar": "المحرّر يريده صحيحًا. والساعتان ليستا دائمًا ساعة واحدة."
+                "en": "The editor wants it right. Those two things are not always on the same clock.",
+                "ar": "المحرّر يريده صحيحًا. والأمران ليسا دائمًا على الساعة نفسها."
             },
             {
                 "who": "A",
@@ -328,8 +328,8 @@ export const B2U19_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Shorter, defensible, and quotable, which is the only reason anyone will read it, and the originality is in the sentence, not the figure.",
-                "ar": "أقصر وقابلة للدفاع وللاقتباس، وهذا السبب الوحيد في أن يقرأها أحد، والأصالة في الجملة لا في الرقم."
+                "en": "Shorter, defensible and quotable. That is the only reason anyone will read it, and the originality is in the sentence, not in the figure.",
+                "ar": "أقصر، وقابلة للدفاع، وقابلة للاقتباس. وهذا وحده سبب كافٍ لأن يقرأها أحد، والأصالة في الجملة لا في الرقم."
             },
             {
                 "who": "A",
