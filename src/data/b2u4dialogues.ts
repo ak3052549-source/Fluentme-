@@ -130,7 +130,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Now I have it. You sat by the window and never put your hand up.",
-                "ar": "تذكّرت الآن. كنتَ تجلس قرب النافذة ولا ترفع يدك أبدًا."
+                "ar": "تذكّرت الآن. كنتِ تجلسين قرب النافذة ولا ترفعين يدك أبدًا."
             },
             {
                 "who": "B",
@@ -140,7 +140,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You were not quiet in the rehearsals. You were the loudest voice in the hall.",
-                "ar": "لم تكن هادئًا في التمارين المسرحية. كنتَ أعلى صوت في القاعة."
+                "ar": "لم تكوني هادئة في التمارين المسرحية. كنتِ أعلى صوت في القاعة."
             },
             {
                 "who": "B",
@@ -160,7 +160,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then you came back after the holiday and worked twice as hard. By the spring you worked independently, and asked only when you were stuck.",
-                "ar": "ثم عدتَ بعد العطلة وعملتَ ضعف ما كنتَ تعمل. وفي الربيع صرتَ تعمل باستقلال، ولا تسأل إلا حين تتعثر."
+                "ar": "ثم عدتِ بعد العطلة وعملتِ ضعف ما كنتِ تعملين. وفي الربيع صرتِ تعملين باستقلال، ولا تسألين إلا حين تتعثرين."
             },
             {
                 "who": "B",
@@ -259,7 +259,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You were the rebellious one. I was the one who obeyed everything.",
-                "ar": "كنتِ المتمرّدة. وأنا كنت أطيع كل شيء."
+                "ar": "كنتَ المتمرّد. وأنا كنت أطيع كل شيء."
             },
             {
                 "who": "A",

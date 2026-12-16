@@ -22,7 +22,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You are to keep the codes in the safe, not in the log. That is the rule, and that is administration, not paperwork.",
-                "ar": "عليك أن تحفظ الرموز في الخزنة لا في السجل. هذه هي القاعدة، وهذا هو العمل الإداري لا الورق."
+                "ar": "عليكِ أن تحفظي الرموز في الخزنة لا في السجل. هذه هي القاعدة، وهذا هو العمل الإداري لا الورق."
             },
             {
                 "who": "B",
@@ -52,7 +52,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Call in the deputy and let him decide. You can delegate the call to him and still stop a delivery.",
-                "ar": "اتصل بالنائب ودعه يقرّر. تستطيع أن تفوّض المكالمة إليه وأن توقف توصيلًا في الوقت نفسه."
+                "ar": "اتصلي بالنائب ودعيه يقرّر. تستطيعين أن تفوّضي المكالمة إليه وأن توقفي توصيلًا في الوقت نفسه."
             },
             {
                 "who": "B",

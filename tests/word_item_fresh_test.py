@@ -32,6 +32,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from word_forms import base_of, shows_en  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
@@ -67,6 +70,7 @@ def main():
     listing = '--list' in sys.argv
     listed = worklist()
     copies, shared, still, fixed = [], [], 0, []
+    unresolved = []
     for n in range(1, 41):
         unit = 'b2u%d' % n
         cards = dict((c['en'], c) for c in loadarr(os.path.join(DATA, unit + '.ts')))
@@ -85,8 +89,13 @@ def main():
             if it.get('kind') != 'word':
                 continue
             key = it['options'][it['answer']]
-            card = cards.get(key)
+            lk = key.strip().lower()
+            card = cards.get(key) or cards.get(lk) or cards.get(base_of(lk))
             if not card:
+                found = [c for c in cards.values() if shows_en(key, c['en'])]
+                card = found[0] if len(found) == 1 else None
+            if not card:
+                unresolved.append((unit, i, key))
                 continue
             a = norm(it['prompt'].replace('___', key))
             b = norm(card['ex_en'])
@@ -110,6 +119,11 @@ def main():
               % len(shared))
         for unit, a, b in shared[:20]:
             print('  %s items %d and %d' % (unit, a, b))
+    if unresolved:
+        print('word_item_fresh_test: %d word item(s) whose key is no card in their unit'
+              % len(unresolved))
+        for unit, i, key in unresolved[:20]:
+            print('  %s item %d: %r' % (unit, i, key))
     if copies:
         print('word_item_fresh_test: %d word item(s) copy their own card example'
               % len(copies))
