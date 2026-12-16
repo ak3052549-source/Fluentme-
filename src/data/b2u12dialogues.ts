@@ -334,8 +334,8 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "A pot at home is a start, but it does not grow, and a pot is the only financial advice anyone has given her.",
-                "ar": "الحصّالة في البيت بداية، لكنها لا تنمو، وكل ما قُدّم لها من نصيحة مالية هو حصّالة."
+                "en": "A pot at home is a start, but it does not grow, and the only financial advice she has had is a pot at home.",
+                "ar": "الحصّالة في البيت بداية، لكنها لا تنمو، والنصيحة المالية الوحيدة التي تلقّتها هي حصّالة في البيت."
             },
             {
                 "who": "A",

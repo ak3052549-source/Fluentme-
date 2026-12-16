@@ -179,8 +179,8 @@ export const B2U15_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Now the second fault. The motor turns at half speed, and the engine runs cold.",
-                "ar": "والآن العطل الثاني. المحرّك الكهربائي يدور بنصف السرعة، والمحرّك يعمل باردًا."
+                "en": "Now the second fault. The motor turns at half speed.",
+                "ar": "والآن العطل الثاني. المحرّك الكهربائي يدور بنصف السرعة."
             },
             {
                 "who": "A",

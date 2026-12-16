@@ -81,8 +81,8 @@ export const B2U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A fixed sum is possible, but then the minimum order goes up and the maximum stays at five hundred.",
-                "ar": "المبلغ الثابت ممكن، لكن أدنى طلب يرتفع وأقصى طلب يبقى عند خمسمئة."
+                "en": "A fixed sum is possible, but then the minimum order goes up and the maximum stays at six hundred.",
+                "ar": "المبلغ الثابت ممكن، لكن أدنى طلب يرتفع وأقصى طلب يبقى عند ستمئة."
             },
             {
                 "who": "A",
