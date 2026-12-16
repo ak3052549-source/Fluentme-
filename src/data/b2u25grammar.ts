@@ -29,7 +29,7 @@ export const B2U25_GRAMMAR = [
             "If the pass were open, we would have arrived last night."
         ],
         "example": "If the line had been repaired, we would not be on this coach. / If they had printed the diversion, I would know where I am. / If the pass were open, we would have arrived last night.",
-        "common_mistake_ar": "الخطأ|\nIf the line had been repaired, we would not have been on this coach.\nالصواب|\nIf the line had been repaired, we would not be on this coach.\n",
+        "common_mistake_ar": "الخطأ|\nIf the line had been repaired, we would not have been on this coach then.\nالصواب|\nIf the line had been repaired, we would not be on this coach.\n",
         "words_used": [
             "B2U25-8"
         ],
