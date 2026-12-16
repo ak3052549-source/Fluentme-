@@ -158,7 +158,7 @@ export const B2U8_EXAM = [
             "The screen is in the way."
         ],
         "answer": 0,
-        "why": "\"A wheelchair is coming at seven, and the boxes are in it.\"",
+        "why": "\"A wheelchair is coming at seven, and the boxes are in the aisle.\"",
         "listenIndex": 2
     },
     {
@@ -172,7 +172,7 @@ export const B2U8_EXAM = [
             "She moves both to the interval and shortens them."
         ],
         "answer": 1,
-        "why": "\"The thanks stay, the questions go to two.\"",
+        "why": "\"The thanks stay, the questions go down to two.\"",
         "listenIndex": 3
     }
 ];

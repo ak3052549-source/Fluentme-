@@ -31,8 +31,8 @@ export const B2U7_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The pantry pays for nothing here. The council supplies the hall and the charity supplies the food.",
-                "ar": "المخزن لا يدفع شيئًا هنا. المجلس يوفّر القاعة والجمعية توفّر الطعام."
+                "en": "The pantry costs you nothing. The council supplies the hall and the charity supplies the food.",
+                "ar": "المخزن لا يكلّفك شيئًا. المجلس يوفّر القاعة والجمعية توفّر الطعام."
             },
             {
                 "who": "B",
@@ -86,8 +86,8 @@ export const B2U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Two hours is an easier commitment than one, and people who cannot give two can help out for an hour.",
-                "ar": "ساعتان التزام أسهل من ساعة، ومن لا يستطيع ساعتين يمكنه المساعدة ساعة."
+                "en": "A whole morning is an easier commitment than a single hour, and anyone who cannot give two hours can help out for one.",
+                "ar": "صباح كامل التزام أسهل من ساعة واحدة، ومن لا يستطيع ساعتين يمكنه المساعدة ساعة."
             },
             {
                 "who": "A",
@@ -294,8 +294,8 @@ export const B2U7_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Milk and sugar. Everything else is on the shelves, and the equipment in the back needs a panel to look at it.",
-                "ar": "الحليب والسكر. وكل شيء آخر على الرفوف، والمعدات في الخلف تحتاج لجنة تنظر فيها."
+                "en": "Milk and sugar. Everything else is on the shelves, and the equipment at the back needs a panel to inspect it.",
+                "ar": "الحليب والسكر. وكل شيء آخر على الرفوف، والمعدات في الخلف تحتاج لجنة تفتّشها."
             },
             {
                 "who": "B",

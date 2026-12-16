@@ -40,8 +40,8 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Not outside. The stall is there, and the book table blocks the way.",
-                "ar": "لا في الخارج. الكشك هناك، وطاولة الكتب تسدّ الطريق."
+                "en": "Not outside. The stall is there, and the book stall blocks the way.",
+                "ar": "لا في الخارج. الكشك هناك، وكشك الكتب يسدّ الطريق."
             },
             {
                 "who": "B",
@@ -149,8 +149,8 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Done. Now the aisle: a wheelchair is coming at seven, and the boxes are in it.",
-                "ar": "تمّ. والآن الممر: كرسي متحرك سيأتي في السابعة، والصناديق في الممر."
+                "en": "Done. Now the aisle: a wheelchair is coming at seven, and the boxes are in the aisle.",
+                "ar": "تمّ. والآن الممر: كرسي متحرك سيأتي في السابعة، والصناديق ما زالت في الممر."
             },
             {
                 "who": "A",
@@ -164,8 +164,8 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Also, the workshop group is arriving together, and I will facilitate the session so they can sit as one block.",
-                "ar": "أيضًا، مجموعة الورشة تصل معًا، وسأيسّر الجلسة حتى يجلسوا ككتلة واحدة."
+                "en": "Also, the workshop group is arriving together, and I will facilitate the seating so they can sit as one block.",
+                "ar": "أيضًا، مجموعة الورشة تصل معًا، وسأيسّر ترتيب الجلوس حتى يجلسوا ككتلة واحدة."
             },
             {
                 "who": "B",
@@ -243,8 +243,8 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The thanks stay, the questions go to two. The grant was given for the whole evening, so the evening has to run on time.",
-                "ar": "الشكر يبقى، والأسئلة تُقصّ إلى اثنين. المنحة أُعطيت للأمسية كلها، فعلى الأمسية أن تسير في موعدها."
+                "en": "The thanks stay, the questions go down to two. The grant was given for the whole evening, so the evening has to run on time.",
+                "ar": "الشكر يبقى، والأسئلة تنزل إلى اثنين. المنحة أُعطيت للأمسية كلها، فعلى الأمسية أن تسير في موعدها."
             },
             {
                 "who": "B",

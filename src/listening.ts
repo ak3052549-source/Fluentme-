@@ -36,10 +36,10 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what happens if the catering is late?", options: ["The evening is cancelled.", "They go ahead with the second session and eat afterwards.", "The interval is cancelled.", "The catering is sent back."], answer: 1, why: "\"If the catering is late, we go ahead with the second session and eat after.\"" },
     ],
     D118: [
-        { q: "In Listening 2, why is the aisle cleared?", options: ["A wheelchair is coming at seven.", "The boxes are too heavy to move later.", "The supervisor asked for it at six.", "The screen is in the way."], answer: 0, why: "\"A wheelchair is coming at seven, and the boxes are in it.\"" },
+        { q: "In Listening 2, why is the aisle cleared?", options: ["A wheelchair is coming at seven.", "The boxes are too heavy to move later.", "The supervisor asked for it at six.", "The screen is in the way."], answer: 0, why: "\"A wheelchair is coming at seven, and the boxes are in the aisle.\"" },
     ],
     D119: [
-        { q: "In Listening 3, what does Huda decide about the questions and the thanks?", options: ["She cuts both.", "She keeps the thanks and cuts the questions to two.", "She cuts the thanks and keeps the questions.", "She moves both to the interval."], answer: 1, why: "\"The thanks stay, the questions go to two.\"" },
+        { q: "In Listening 3, what does Huda decide about the questions and the thanks?", options: ["She cuts both.", "She keeps the thanks and cuts the questions to two.", "She cuts the thanks and keeps the questions.", "She moves both to the interval."], answer: 1, why: "\"The thanks stay, the questions go down to two.\"" },
     ],
     D114: [
         { q: "In Listening 1, why does Tarek want a shorter leaflet?", options: ["The printer is not working.", "People close the door when they hear the word charity, so one side with a photograph is easier to read.", "The council asked for fewer lines.", "Nadia cannot write four lines."], answer: 1, why: "\"Others hear the word charity and close the door.\" then \"Then we send out a shorter leaflet, one side, four lines.\"" },
