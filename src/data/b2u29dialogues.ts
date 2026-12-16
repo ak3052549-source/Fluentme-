@@ -259,13 +259,13 @@ export const B2U29_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Badly is fine at week six. Badly and consistently beats perfectly and twice.",
-                "ar": "السيئ مقبول في الأسبوع السادس. السيئ المنتظم يغلب المثالي مرتين."
+                "en": "Doing them badly and consistently every day beats doing them perfectly twice.",
+                "ar": "أداؤها بشكل سيئ وبانتظام كل يوم يغلب أداءها بشكل مثالي مرتين."
             },
             {
                 "who": "A",
-                "en": "The stiffness is gone in the day and back in the morning, and the joint is stiff until ten.",
-                "ar": "التيبّس يذهب في النهار ويعود في الصباح، والمفصل متيبّس حتى العاشرة."
+                "en": "The stiffness goes during the day and comes back at night, and the joint is stiff until ten.",
+                "ar": "التيبّس يذهب في النهار ويعود في الليل، والمفصل متيبّس حتى العاشرة."
             },
             {
                 "who": "B",

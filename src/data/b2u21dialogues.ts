@@ -21,8 +21,8 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The interviewer's job is to ask the challenging one, so here it is. When did you know?",
-                "ar": "عمل من يُجري المقابلة أن يطرح السؤال الصعب، فها هو. متى عرفتم؟"
+                "en": "My job as the interviewer is to ask the challenging question, so here it is. When did you know?",
+                "ar": "عملي كمن يُجري المقابلة أن أطرح السؤال الصعب، فها هو. متى عرفتم؟"
             },
             {
                 "who": "B",
@@ -150,8 +150,8 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The ninth is the day before the decision, the pressure was intense, and the room was tense.",
-                "ar": "التاسع هو اليوم السابق للقرار، والضغط كان شديدًا، والغرفة كانت مشحونة."
+                "en": "The ninth is the day before the decision, and by then the pressure was intense and the whole room was tense.",
+                "ar": "التاسع هو اليوم السابق للقرار، وكان الضغط حينها شديدًا والغرفة كلها مشحونة."
             },
             {
                 "who": "B",
@@ -274,7 +274,7 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "We do think the impression matters, and I say that nervously rather than confidently.",
+                "en": "We do think the impression matters, and I am saying that nervously, not confidently.",
                 "ar": "نرى أن الانطباع مهم، وأقولها بتوتّر لا بثقة."
             },
             {

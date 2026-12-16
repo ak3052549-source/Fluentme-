@@ -16,8 +16,8 @@ export const B2U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "This is one bowl, and it is the fourth one this month, and the craft is older than the word for it.",
-                "ar": "هذا طبق واحد، وهو الرابع هذا الشهر، والحرفة أقدم من كلمتها."
+                "en": "This is the fourth bowl this month. The craft is older than any of them.",
+                "ar": "هذا هو الطبق الرابع هذا الشهر. والحرفة أقدم من كل منها."
             },
             {
                 "who": "A",
@@ -46,8 +46,8 @@ export const B2U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is the proof I was there, and the dedication is the nails.",
-                "ar": "هذا دليل أنني كنت هناك، والأظافر هي الإخلاص."
+                "en": "That is the proof I was there, down to the nails. It takes a certain dedication to keep coming back.",
+                "ar": "هذا دليل أنني كنت هناك، حتى الأظافر. ويتطلب الأمر إخلاصًا معينًا للعودة مرة بعد مرة."
             },
             {
                 "who": "A",

@@ -166,7 +166,7 @@ export const B2U22_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Who represents the night shift now, and who wrote down the noticeable fall in the numbers?",
+                "en": "Who represents the night shift now, and who recorded the noticeable fall in the numbers?",
                 "ar": "من يمثّل الوردية الليلية الآن، ومن سجّل النقص الملحوظ في الأرقام؟"
             },
             {

@@ -44,7 +44,7 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
    - ar: القطع تنتمي إلى عصر انتهى مع السكة الحديد.
 18. **century** (noun) | a hundred years | قرن | The wall is a century older than the house it protects.
    - ar: السور أقدم بقرن من البيت الذي يحميه.
-19. **ancient** (adjective) | from a world before the last few hundred years | قديم جدًا | The guide says ancient, and the label says second century.
+19. **ancient** (adjective) | from a world before the last few hundred years | قديم جدًا | The guide calls the stone ancient, and the label says 1750.
    - ar: يقول المرشد قديم جدًا، ويكتب الملصق القرن الثاني.
 20. **remains** (noun) | what is left of a building or a person | بقايا | The remains of the wall are two metres high and one metre long.
    - ar: بقايا السور متران ارتفاعًا ومتر طولًا.

@@ -180,8 +180,8 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "You move it to the floor and the three hundred people in the crowd cannot see.",
-                "ar": "تنقله إلى الأرض، وثلاثمئة شخص في الحشد لا يرون."
+                "en": "You move it to the floor and the crowd of three hundred cannot see it, and the audience at the back sees nothing at all.",
+                "ar": "تنقله إلى الأرض، فحشد من ثلاثمئة لا يراه، والجمهور في الخلف لا يرى شيئًا على الإطلاق."
             },
             {
                 "who": "B",
@@ -200,8 +200,8 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The sponsors can sit in row two, the subtitles can go on the screen at the side, and the captions can be switched on for the second half, and the announcements can be written on the screen as well as spoken, which is what a deaf visitor needs.",
-                "ar": "يمكن للرعاة الجلوس في الصف الثاني، والترجمة تُعرض على الشاشة الجانبية، والتعليقات تُشغَّل في الشوط الثاني، ويمكن كتابة الإعلانات على الشاشة كما تُنطق، وهذا ما يحتاجه الزائر الأصمّ."
+                "en": "The sponsors can sit in row two. The subtitles go on the screen at the side, and the captions can be switched on for the second half. The announcements can be written as well as spoken, which is what a deaf visitor needs.",
+                "ar": "يمكن للرعاة الجلوس في الصف الثاني. والترجمة تُعرض على الشاشة الجانبية، والتعليقات يمكن تشغيلها في الشوط الثاني. والإعلانات يمكن كتابتها كما تُنطق، وهذا ما يحتاجه الزائر الأصمّ."
             },
             {
                 "who": "B",

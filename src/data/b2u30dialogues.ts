@@ -106,8 +106,8 @@ export const B2U30_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the scheme goes to the ballot anyway, and the four hundred decide, and there is no consensus until they do, and there will be a rally on the pavement before that.",
-                "ar": "إذن يذهب المشروع إلى الاقتراع على أي حال، والأربعمئة يقرّرون، ولا توافق حتى يقرّروا، وسيكون هناك تجمّع على الرصيف قبل ذلك."
+                "en": "Then the scheme goes to the ballot anyway and the four hundred decide. There is no consensus until they do, and there will be a rally on the pavement before that.",
+                "ar": "إذن يذهب المشروع إلى الاقتراع على أي حال ويقرّر الأربعمئة. ولا توافق حتى يقرّروا، وسيكون هناك تجمّع على الرصيف قبل ذلك."
             }
         ]
     },
@@ -314,8 +314,8 @@ export const B2U30_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It is not stupid. It is the only power the minority has, and the lobby outside the meeting is the rest of it.",
-                "ar": "ليس غبيًا. إنها القوة الوحيدة التي تملكها الأقلية، وجماعة الضغط خارج الاجتماع بقيتها."
+                "en": "It is not stupid. It is the only power the minority has, and the lobby is the rest of it.",
+                "ar": "ليس غبيًا. إنها القوة الوحيدة التي تملكها الأقلية، وجماعة الضغط بقيتها."
             },
             {
                 "who": "B",

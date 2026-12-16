@@ -205,8 +205,8 @@ export const B2U28 = [
         "en": "ancient",
         "pos": "صفة",
         "sense": "from a world before the last few hundred years",
-        "ex_en": "The guide says ancient, and the label says second century.",
-        "ex_ar": "يقول المرشد قديم جدًا، ويكتب الملصق القرن الثاني.",
+        "ex_en": "The guide calls the stone ancient, and the label says 1750.",
+        "ex_ar": "يسمّي المرشد الحجر قديمًا جدًا، ويكتب الملصق ١٧٥٠.",
         "section": "B2U28S3",
         "src": "open-profile-selection"
     },

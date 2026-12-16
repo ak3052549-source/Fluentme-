@@ -130,8 +130,8 @@ export const B2U23_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I am used to writing everything, and my self-confidence depends on the page.",
-                "ar": "أنا معتاد على كتابة كل شيء، وثقتي بنفسي تعتمد على الورقة."
+                "en": "I am used to writing everything down, and my self-confidence comes from the page.",
+                "ar": "أنا معتاد على كتابة كل شيء، وثقتي بنفسي تأتي من الورقة."
             },
             {
                 "who": "A",
@@ -175,8 +175,8 @@ export const B2U23_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The rota says Friday. I am telling you Monday, and I am telling you patiently, and I will explain it again next week if you need me to.",
-                "ar": "الجدول يقول الجمعة. وأنا أقول لك الاثنين، وأقولها بصبر، وسأشرحها مرة أخرى الأسبوع المقبل إن احتجت."
+                "en": "The rota says Friday. I am telling you Monday, patiently, and I will go through it again next week if you need me to.",
+                "ar": "الجدول يقول الجمعة. وأنا أقول لك الاثنين، بصبر، وسأشرحها مرة أخرى الأسبوع المقبل إن احتجت."
             },
             {
                 "who": "B",
@@ -339,8 +339,8 @@ export const B2U23_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It is a thorough one, and thorough is not irresponsible.",
-                "ar": "إنه طلب شامل، والشامل ليس غير مسؤول."
+                "en": "It is a thorough request, and being thorough is not the same as being irresponsible.",
+                "ar": "إنه طلب شامل، والشمول ليس هو عدم المسؤولية."
             }
         ]
     }

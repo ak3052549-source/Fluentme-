@@ -36,8 +36,8 @@ export const B2U28_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The stone dates back to the eighteenth century, and the carving is from a later era. The guide calls it ancient, and the label says second century.",
-                "ar": "الحجر يعود إلى القرن الثامن عشر، والنقش من عصر لاحق. المرشد يسمّيه قديمًا جدًا، واللافتة تقول القرن الثاني."
+                "en": "The stone dates back to the eighteenth century and the carving is from a later era. The guide calls it ancient, and the label says 1750.",
+                "ar": "الحجر يعود إلى القرن الثامن عشر، والنقش من عصر لاحق. المرشد يسمّيه قديمًا جدًا، واللافتة تقول ١٧٥٠."
             },
             {
                 "who": "A",
@@ -120,8 +120,8 @@ export const B2U28_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Four pieces, and two of them are not from this frame, and the frame came out of a ruin on the coast.",
-                "ar": "أربع قطع، واثنتان منها ليستا من هذا الإطار، والإطار خرج من خرائب على الساحل."
+                "en": "Four pieces, and two of them are not from this frame. The frame itself came out of a ruin on the coast.",
+                "ar": "أربع قطع، واثنتان منها ليستا من هذا الإطار. والإطار نفسه خرج من خرائب على الساحل."
             },
             {
                 "who": "B",
