@@ -6359,7 +6359,27 @@ export const CORE: any = {
                     "en": "Great. Thanks a lot.",
                     "ar": "حسنًا. شكرًا جزيلًا."
                 }
-            ]
+            ,
+                    {
+                        "who": "A",
+                        "en": "And is there a train station near here?",
+                        "ar": "وهل هناك محطة قطار قريبة من هنا؟"
+                    },
+                    {
+                        "who": "B",
+                        "en": "Yes, at the end of this street, on the right.",
+                        "ar": "نعم، في نهاية هذا الشارع، على اليمين."
+                    },
+                    {
+                        "who": "A",
+                        "en": "Can I go by car?",
+                        "ar": "هل أستطيع الذهاب بالسيارة؟"
+                    },
+                    {
+                        "who": "B",
+                        "en": "You can, but there is no car park there.",
+                        "ar": "تستطيع، لكن لا موقف سيارات هناك."
+                    }]
         },
         {
             "id": "D5",
@@ -6501,7 +6521,17 @@ export const CORE: any = {
                     "en": "At ten thirty, at gate six.",
                     "ar": "العاشرة والنصف، عند البوابة السادسة."
                 }
-            ]
+            ,
+                    {
+                        "who": "A",
+                        "en": "I travel a lot, so I know this airport.",
+                        "ar": "أسافر كثيرًا، لذلك أعرف هذا المطار."
+                    },
+                    {
+                        "who": "B",
+                        "en": "Then you know where you arrive. Gate six, at the end.",
+                        "ar": "إذن تعرف أين تصل. البوابة ستة، في النهاية."
+                    }]
         },
         {
             "id": "D8",
@@ -7558,7 +7588,37 @@ export const CORE: any = {
                     "en": "Thank you.",
                     "ar": "شكرًا."
                 }
-            ]
+            ,
+                    {
+                        "who": "B",
+                        "en": "Who is your teacher this year?",
+                        "ar": "من مدرسك هذا العام؟"
+                    },
+                    {
+                        "who": "A",
+                        "en": "Miss Hana. She is a good teacher, and we learn fast.",
+                        "ar": "الآنسة هناء. هي مدرسة جيدة، ونتعلم بسرعة."
+                    },
+                    {
+                        "who": "B",
+                        "en": "Do you have a pen? The form is paper only.",
+                        "ar": "هل معك قلم؟ الاستمارة ورقية فقط."
+                    },
+                    {
+                        "who": "A",
+                        "en": "Yes. I wrote my name last night, but not the date.",
+                        "ar": "نعم. كتبت اسمي ليل أمس، لكن ليس التاريخ."
+                    },
+                    {
+                        "who": "B",
+                        "en": "Then write it now. The course starts next month.",
+                        "ar": "اكتبه الآن إذن. الدورة تبدأ الشهر القادم."
+                    },
+                    {
+                        "who": "A",
+                        "en": "At the moment I work in the morning, so I need an evening class.",
+                        "ar": "حاليًا أعمل صباحًا، فأحتاج صفًا مسائيًا."
+                    }]
         },
         {
             "id": "D31",

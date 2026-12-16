@@ -6214,6 +6214,26 @@ var CORE = {
 					"who": "A",
 					"en": "Great. Thanks a lot.",
 					"ar": "حسنًا. شكرًا جزيلًا."
+				},
+				{
+					"who": "A",
+					"en": "And is there a train station near here?",
+					"ar": "وهل هناك محطة قطار قريبة من هنا؟"
+				},
+				{
+					"who": "B",
+					"en": "Yes, at the end of this street, on the right.",
+					"ar": "نعم، في نهاية هذا الشارع، على اليمين."
+				},
+				{
+					"who": "A",
+					"en": "Can I go by car?",
+					"ar": "هل أستطيع الذهاب بالسيارة؟"
+				},
+				{
+					"who": "B",
+					"en": "You can, but there is no car park there.",
+					"ar": "تستطيع، لكن لا موقف سيارات هناك."
 				}
 			]
 		},
@@ -6356,6 +6376,16 @@ var CORE = {
 					"who": "B",
 					"en": "At ten thirty, at gate six.",
 					"ar": "العاشرة والنصف، عند البوابة السادسة."
+				},
+				{
+					"who": "A",
+					"en": "I travel a lot, so I know this airport.",
+					"ar": "أسافر كثيرًا، لذلك أعرف هذا المطار."
+				},
+				{
+					"who": "B",
+					"en": "Then you know where you arrive. Gate six, at the end.",
+					"ar": "إذن تعرف أين تصل. البوابة ستة، في النهاية."
 				}
 			]
 		},
@@ -7413,6 +7443,36 @@ var CORE = {
 					"who": "A",
 					"en": "Thank you.",
 					"ar": "شكرًا."
+				},
+				{
+					"who": "B",
+					"en": "Who is your teacher this year?",
+					"ar": "من مدرسك هذا العام؟"
+				},
+				{
+					"who": "A",
+					"en": "Miss Hana. She is a good teacher, and we learn fast.",
+					"ar": "الآنسة هناء. هي مدرسة جيدة، ونتعلم بسرعة."
+				},
+				{
+					"who": "B",
+					"en": "Do you have a pen? The form is paper only.",
+					"ar": "هل معك قلم؟ الاستمارة ورقية فقط."
+				},
+				{
+					"who": "A",
+					"en": "Yes. I wrote my name last night, but not the date.",
+					"ar": "نعم. كتبت اسمي ليل أمس، لكن ليس التاريخ."
+				},
+				{
+					"who": "B",
+					"en": "Then write it now. The course starts next month.",
+					"ar": "اكتبه الآن إذن. الدورة تبدأ الشهر القادم."
+				},
+				{
+					"who": "A",
+					"en": "At the moment I work in the morning, so I need an evening class.",
+					"ar": "حاليًا أعمل صباحًا، فأحتاج صفًا مسائيًا."
 				}
 			]
 		},
@@ -86542,10 +86602,10 @@ var DLG_AUDIO = {
 	D1: "/assets/D1-B9iFPK6t.mp3",
 	D2: "/assets/D2-Cn5U9oeC.mp3",
 	D3: "/assets/D3-Dhm_xtue.mp3",
-	D4: "/assets/D4-CNryyEgB.mp3",
+	D4: "/assets/D4-B5iFzh8r.mp3",
 	D5: "/assets/D5-CB_wKOti.mp3",
 	D6: "/assets/D6-Yjh2hcfg.mp3",
-	D7: "/assets/D7-Cm1Vvbte.mp3",
+	D7: "/assets/D7-BpkbpLga.mp3",
 	D8: "/assets/D8-jrng9LwE.mp3",
 	D9: "/assets/D9-UNYc38rq.mp3",
 	D10: "/assets/D10-DmEKKOZJ.mp3",
@@ -86568,7 +86628,7 @@ var DLG_AUDIO = {
 	D27: "/assets/D27-Cgn8aF7K.mp3",
 	D28: "/assets/D28-DyJ1f9eb.mp3",
 	D29: "/assets/D29-CjtZ_at3.mp3",
-	D30: "/assets/D30-aBRoafDL.mp3",
+	D30: "/assets/D30-H2WlTmGF.mp3",
 	D31: "/assets/D31-CzPgK6d1.mp3",
 	D32: "/assets/D32-Tc0paZ_X.mp3",
 	D33: "/assets/D33-CpT1DynX.mp3",
