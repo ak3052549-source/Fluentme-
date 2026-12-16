@@ -323,7 +323,12 @@ export function buildItems(unitId: string): Item[] {
     const keyOf = (p: any) => p.id || p.en;
     const own = (D.phrases || []).filter((x: any) => x.unit === unitId);
     const earlier = (D.phrases || []).filter((x: any) => x.unit && x.unit !== unitId && met.has(x.unit));
-    const patterns: any[] = (shuffle(own) as any[]).concat(shuffle(earlier) as any[]);
+    // A phrase with no English sentence cannot be an item: its key would be
+    // undefined and the item would be dropped later as unanswerable, which is
+    // how six B2 units quietly ended up with one pattern item instead of two.
+    const patterns: any[] = (shuffle(own) as any[])
+        .concat(shuffle(earlier) as any[])
+        .filter((x: any) => x && typeof x.en === 'string' && x.en.trim());
     const patternItems: Item[] = [];
     if (patterns.length >= 4) {
         for (const pt of patterns.slice(0, 2)) {
@@ -378,7 +383,16 @@ export function buildItems(unitId: string): Item[] {
         const qs = LISTEN_QUESTIONS[dId] || [];
         for (let k = 1; k < qs.length; k += 1) addAudio(dId, qs[k]);
     });
-    const all = wordItems.concat(grammarItems, patternItems, audioItems.slice(0, 3)).slice(0, 13);
+    // The mix is a property of the builder, not of whatever the pools happen to
+    // hold. Grammar, pattern and audio take their slots first and the word items
+    // get what is left, so a unit with more ask-cards than the word budget cannot
+    // push the second pattern item out of the thirteen. Before this, six B2 units
+    // shipped seven word items and one pattern item for exactly that reason.
+    const reserved = grammarItems.length + patternItems.length + Math.min(3, audioItems.length);
+    const wordBudget = Math.max(0, 13 - reserved);
+    const all = wordItems.slice(0, wordBudget)
+        .concat(grammarItems, patternItems, audioItems.slice(0, 3))
+        .slice(0, 13);
     // An item whose options do not contain its own answer cannot be answered at
     // all, which is worse than a weak distractor. Nothing ships without this.
     const sound = all.filter((it) => it.options && it.options[it.answer] !== undefined && it.options.length >= 3);
