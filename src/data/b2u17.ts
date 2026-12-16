@@ -327,7 +327,7 @@ export const B2U17 = [
         "pos": "اسم",
         "sense": "a glass or plastic building for growing plants",
         "ex_en": "The greenhouse uses a tenth of the water and gives three harvests.",
-        "ex_ar": "الصوبة تستهلك عُشر الماء وتعطي ثلاثة محاصيل.",
+        "ex_ar": "الدفيئة تستهلك عُشر الماء وتعطي ثلاثة محاصيل.",
         "section": "B2U17S5",
         "src": "open-profile-selection"
     },

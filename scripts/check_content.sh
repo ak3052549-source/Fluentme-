@@ -34,6 +34,7 @@ for t in \
     card_context_test \
     card_line_arabic_test \
     shadda_test \
+    colloquial_test \
     markdown_markup_test \
     exam_count_test \
     pattern_target_test \

@@ -319,12 +319,12 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the greenhouse, with the new agriculture in it?",
-                "ar": "والصوبة، وفيها الزراعة الجديدة؟"
+                "ar": "والدفيئة، وفيها الزراعة الجديدة؟"
             },
             {
                 "who": "A",
                 "en": "The greenhouse uses a tenth of the water and gives three harvests, and the yield is three times the field.",
-                "ar": "الصوبة تستخدم عُشر الماء وتعطي ثلاثة محاصيل، والمحصول ثلاثة أمثال الحقل."
+                "ar": "الدفيئة تستخدم عُشر الماء وتعطي ثلاثة محاصيل، والمحصول ثلاثة أمثال الحقل."
             },
             {
                 "who": "B",

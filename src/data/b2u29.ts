@@ -283,7 +283,7 @@ export const B2U29 = [
         "pos": "اسم",
         "sense": "the strength that has not come back yet",
         "ex_en": "The weakness is in the calf, not in the knee, and nobody looks there.",
-        "ex_ar": "الضعف في السمانة لا في الركبة، ولا أحد ينظر هناك.",
+        "ex_ar": "الضعف في عضلة الساق لا في الركبة، ولا أحد ينظر هناك.",
         "section": "B2U29S4",
         "src": "open-profile-selection"
     },

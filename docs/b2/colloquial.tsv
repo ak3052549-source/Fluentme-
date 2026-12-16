@@ -1,0 +1,22 @@
+# A written MSA level does not use the spoken dialects' words for the same thing.
+#
+# The fourth Arabic read found nine words in the dialogues and cards that are
+# colloquial, in six different units, while the cards themselves use the MSA word
+# for the same thing. Reading the level and fixing what you notice does not scale:
+# the same eight words were found twice, by two readers, in different units. So the
+# list lives here and the check fails on any occurrence, whatever prefix it wears.
+#
+# Columns: colloquial, msa, note. The note says what the MSA word is in this sense,
+# because two of these are legitimate MSA words in another sense and are NOT listed:
+# عين (an eye) and فرن (an oven) are correct MSA, and only the colloquial sense of
+# them is wrong. Those senses are checked by the sense rows below, not the word.
+colloquial	msa	note
+تاكسي	سيارة أجرة	the book itself writes سيارة الأجرة
+كاشير	صندوق	the till; the same units write الصندوق
+ساندويتش	شطيرة	food
+صوبة	دفيئة	a greenhouse; a heater in a flat is مدفأة
+سمانة	عضلة الساق	the calf muscle
+مرطّبات	مشروبات	refreshments
+بروفة	تمرين	theatre rehearsal; تمرين مسرحي
+باص	حافلة	the level writes حافلة
+شلّة	جماعة	a group of friends

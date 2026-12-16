@@ -327,7 +327,7 @@ export const B2U12 = [
         "pos": "اسم",
         "sense": "something pleasant that you do not need",
         "ex_en": "The weekly taxi is the one luxury we kept.",
-        "ex_ar": "التاكسي الأسبوعي هو الرفاهية الوحيدة التي أبقيناها.",
+        "ex_ar": "سيارة الأجرة الأسبوعية هي الرفاهية الوحيدة التي أبقيناها.",
         "section": "B2U12S5",
         "src": "open-profile-selection"
     },

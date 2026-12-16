@@ -339,7 +339,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I am a retailer with one till and no room. That is the whole of it.",
-                "ar": "أنا تاجرة بكاشير واحد ولا مكان عندي. هذا كل الأمر."
+                "ar": "أنا تاجرة بصندوق واحد ولا مكان عندي. هذا كل الأمر."
             }
         ]
     }

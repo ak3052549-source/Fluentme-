@@ -72,7 +72,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I will. And the taxi?",
-                "ar": "سأفعل. والتاكسي؟"
+                "ar": "سأفعل. وسيارة الأجرة؟"
             },
             {
                 "who": "B",

@@ -250,7 +250,7 @@ export const B2U13 = [
         "pos": "اسم",
         "sense": "an offer to bring people in",
         "ex_en": "The opening promotion was a free coffee with every sandwich.",
-        "ex_ar": "العرض الترويجي للافتتاح كان قهوة مجانية مع كل ساندويتش.",
+        "ex_ar": "العرض الترويجي للافتتاح كان قهوة مجانية مع كل شطيرة.",
         "section": "B2U13S4",
         "src": "open-profile-selection"
     },
