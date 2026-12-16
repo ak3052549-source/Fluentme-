@@ -29341,7 +29341,7 @@ var B2U19_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Then look it up in the index at the back of the third edition.",
-				"ar": "إذن ابحثي عنه في الفهرس في آخر الطبعة الثالثة."
+				"ar": "إذن ابحثي عنه في الكشاف في آخر الطبعة الثالثة."
 			},
 			{
 				"who": "A",
