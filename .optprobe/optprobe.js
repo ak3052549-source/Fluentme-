@@ -89259,7 +89259,7 @@ var B2U13_EXAM = [
 			"The customers ask for it by name."
 		],
 		"answer": 1,
-		"why": "\"The free coffee costs more than the sandwich earns.\"",
+		"why": "\"The free coffee costs more than the sandwich.\"",
 		"listenIndex": 3
 	}
 ];
