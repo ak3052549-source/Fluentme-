@@ -1,0 +1,62 @@
+// One grammar point for B2U32: wish + past perfect.
+export const B2U32_GRAMMAR = [
+    {
+        "id": "B2G32",
+        "unit": "B2U32",
+        "level": "B2",
+        "order": 129,
+        "guide_before_practice": true,
+        "title_ar": "wish + الماضي التام",
+        "title_en": "wish + past perfect",
+        "rule_ar": "نستخدم wish + الماضي التام للتحسّر على شيء حدث فعلًا: I wish I had said nothing. ونستخدم wish + الماضي البسيط لما هو غير حقيقي في الحاضر: I wish I knew. ونستخدم hope + المضارع لما هو ممكن في المستقبل.",
+        "forms": [
+            {
+                "label": "تحسّر على الماضي",
+                "example": "I wish I had called before I wrote that message."
+            },
+            {
+                "label": "غير حقيقي في الحاضر",
+                "example": "I wish we were better at saying it early."
+            },
+            {
+                "label": "ممكن في المستقبل",
+                "example": "I hope she will read the second message."
+            }
+        ],
+        "examples": [
+            "I wish I had called before I wrote that message.",
+            "I wish we were better at saying it early.",
+            "I hope she will read the second message."
+        ],
+        "example": "I wish I had called before I wrote that message. / I wish we were better at saying it early. / I hope she will read the second message.",
+        "common_mistake_ar": "الخطأ|\nI wish I didn't say that.\nالصواب|\nI wish I hadn't said that.\n",
+        "words_used": [],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "Which sentence regrets something that already happened?",
+                "options": [
+                    "I wish I had answered the message the same evening.",
+                    "I wish I could answer the message tonight.",
+                    "I hope I can answer the message tomorrow.",
+                    "I wish the message were shorter."
+                ],
+                "answer": 0,
+                "why": "wish + past perfect points at an action already done."
+            },
+            {
+                "kind": "choice",
+                "q": "Which sentence is about something still possible?",
+                "options": [
+                    "I hope we will talk on Friday.",
+                    "I wish we had talked on Friday.",
+                    "I wish we were talking now.",
+                    "I wish we had not waited."
+                ],
+                "answer": 0,
+                "why": "hope + will is for something that can still happen."
+            }
+        ],
+        "quiz_ids": []
+    }
+];

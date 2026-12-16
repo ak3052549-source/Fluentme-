@@ -1,0 +1,176 @@
+// The 13-item unit exam for B2U32: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// Every vocabulary item asks the sense its own card teaches.
+export const B2U32_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ lasted a week and the argument lasted four minutes.",
+        "options": [
+            "misunderstanding",
+            "kindness",
+            "dignity",
+            "warmth"
+        ],
+        "answer": 0,
+        "why": "A misunderstanding is the moment two people heard different sentences."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "A ___ apology names the thing it is for.",
+        "options": [
+            "sincere",
+            "distant",
+            "selfish",
+            "upset"
+        ],
+        "answer": 0,
+        "why": "A sincere apology names the thing it is for."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "He said ___ before he said sorry, and the order mattered.",
+        "options": [
+            "shame",
+            "guilt",
+            "space",
+            "joke"
+        ],
+        "answer": 0,
+        "why": "Shame is the same feeling named by the person who caused it, and the order matters."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "___ is what you are in the other conversation.",
+        "options": [
+            "Guilt",
+            "Loyal",
+            "Space",
+            "Sympathy"
+        ],
+        "answer": 1,
+        "why": "Loyal is what you are in the other conversation, when they are not in the room."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "___ is when you can say their side and they do not correct you.",
+        "options": [
+            "Gossip",
+            "Reaction",
+            "Understanding",
+            "Sincerity"
+        ],
+        "answer": 2,
+        "why": "Understanding is when you can say their side and they do not correct you."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Leave them their ___ and you can still be friends in a month.",
+        "options": [
+            "joke",
+            "guilt",
+            "dignity",
+            "friendship"
+        ],
+        "answer": 2,
+        "why": "Dignity is what you leave the other person, whatever they did."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence regrets something that has already happened?",
+        "options": [
+            "I wish I had called before I wrote that message.",
+            "I wish I knew what she meant.",
+            "I hope she will read the second message.",
+            "I wish we were better at saying it early."
+        ],
+        "answer": 0,
+        "why": "wish + past perfect regrets an action already done."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "“I wish we were better at saying it early.” What does this mean?",
+        "options": [
+            "We were better at it in the past.",
+            "We are not good at it now, and I regret that.",
+            "We will be better at it soon.",
+            "We said it early and it went badly."
+        ],
+        "answer": 1,
+        "why": "wish + past simple is about something untrue now, and the regret is about the present."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **walk away** correctly?",
+        "options": [
+            "I walked away the argument and came back in an hour.",
+            "I walked away from the argument and came back in an hour.",
+            "I walked away of the argument and came back in an hour.",
+            "I walked away to the argument and came back in an hour."
+        ],
+        "answer": 1,
+        "why": "walk away takes from before the thing: walked away from the argument."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **break up** correctly?",
+        "options": [
+            "They broke up to each other twice.",
+            "They broke up the relationship twice.",
+            "They broke up twice and the second time it was about a car.",
+            "They broke twice up."
+        ],
+        "answer": 2,
+        "why": "break up is intransitive here: they broke up twice, with no object."
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, what did Mariam actually tell the group?",
+        "options": [
+            "That Hana had got the job.",
+            "That Hana had an interview.",
+            "That Hana had told her mother.",
+            "That Hana wanted space."
+        ],
+        "answer": 1,
+        "why": "\"I told them you had an interview. Not that you got it.\"",
+        "listenIndex": 1
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, why does Rami reject the first apology?",
+        "options": [
+            "It is a report about his feelings, not an apology.",
+            "It is too late.",
+            "It does not mention the drawings.",
+            "It is said in front of the room."
+        ],
+        "answer": 0,
+        "why": "\"That is not an apology, that is a report about my feelings.\"",
+        "listenIndex": 2
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, what is the third thing Nadia asks for?",
+        "options": [
+            "That Salma stops telling her news.",
+            "That Salma stops sending messages after eleven.",
+            "That space comes with a date.",
+            "That Salma apologises for the gossip."
+        ],
+        "answer": 2,
+        "why": "\"When I ask for space, it is not leaving. I will give you a date.\"",
+        "listenIndex": 3
+    }
+];

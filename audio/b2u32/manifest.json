@@ -1,0 +1,643 @@
+{
+    "unit": "B2U32",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U32-1-natural.mp3",
+            "text": "misunderstanding",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mɪsˌʌndɚstˈændɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-1-slow.mp3",
+            "text": "misunderstanding",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mɪsˌʌndɚstˈændɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-2-natural.mp3",
+            "text": "assume",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈuːm"
+        },
+        {
+            "file": "public/wordaudio/B2U32-2-slow.mp3",
+            "text": "assume",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈuːm"
+        },
+        {
+            "file": "public/wordaudio/B2U32-3-natural.mp3",
+            "text": "assumption",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈʌmpʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U32-3-slow.mp3",
+            "text": "assumption",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈʌmpʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U32-4-natural.mp3",
+            "text": "react",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹɪˈækt"
+        },
+        {
+            "file": "public/wordaudio/B2U32-4-slow.mp3",
+            "text": "react",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹɪˈækt"
+        },
+        {
+            "file": "public/wordaudio/B2U32-5-natural.mp3",
+            "text": "reaction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹɪˈækʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U32-5-slow.mp3",
+            "text": "reaction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹɪˈækʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U32-6-natural.mp3",
+            "text": "pride",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U32-6-slow.mp3",
+            "text": "pride",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U32-7-natural.mp3",
+            "text": "selfish",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛlfɪʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-7-slow.mp3",
+            "text": "selfish",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛlfɪʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-8-natural.mp3",
+            "text": "forgive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɚɡˈɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U32-8-slow.mp3",
+            "text": "forgive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɚɡˈɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U32-9-natural.mp3",
+            "text": "sincere",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sɪnsˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-9-slow.mp3",
+            "text": "sincere",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sɪnsˈɪɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-10-natural.mp3",
+            "text": "sincerity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sɪnsˈɛɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U32-10-slow.mp3",
+            "text": "sincerity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sɪnsˈɛɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U32-11-natural.mp3",
+            "text": "guilt",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈɪlt"
+        },
+        {
+            "file": "public/wordaudio/B2U32-11-slow.mp3",
+            "text": "guilt",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈɪlt"
+        },
+        {
+            "file": "public/wordaudio/B2U32-12-natural.mp3",
+            "text": "ashamed",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐʃˈeɪmd"
+        },
+        {
+            "file": "public/wordaudio/B2U32-12-slow.mp3",
+            "text": "ashamed",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐʃˈeɪmd"
+        },
+        {
+            "file": "public/wordaudio/B2U32-13-natural.mp3",
+            "text": "shame",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/B2U32-13-slow.mp3",
+            "text": "shame",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/B2U32-14-natural.mp3",
+            "text": "embarrass",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛmbˈæɹəs"
+        },
+        {
+            "file": "public/wordaudio/B2U32-14-slow.mp3",
+            "text": "embarrass",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛmbˈæɹəs"
+        },
+        {
+            "file": "public/wordaudio/B2U32-15-natural.mp3",
+            "text": "distant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɪstənt"
+        },
+        {
+            "file": "public/wordaudio/B2U32-15-slow.mp3",
+            "text": "distant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɪstənt"
+        },
+        {
+            "file": "public/wordaudio/B2U32-16-natural.mp3",
+            "text": "loyal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɔɪəl"
+        },
+        {
+            "file": "public/wordaudio/B2U32-16-slow.mp3",
+            "text": "loyal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɔɪəl"
+        },
+        {
+            "file": "public/wordaudio/B2U32-17-natural.mp3",
+            "text": "honesty",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːnɪsti"
+        },
+        {
+            "file": "public/wordaudio/B2U32-17-slow.mp3",
+            "text": "honesty",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːnɪsti"
+        },
+        {
+            "file": "public/wordaudio/B2U32-18-natural.mp3",
+            "text": "swear",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "swˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-18-slow.mp3",
+            "text": "swear",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "swˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-19-natural.mp3",
+            "text": "gossip",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈɑːsɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U32-19-slow.mp3",
+            "text": "gossip",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈɑːsɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U32-20-natural.mp3",
+            "text": "space",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈeɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U32-20-slow.mp3",
+            "text": "space",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈeɪs"
+        },
+        {
+            "file": "public/wordaudio/B2U32-21-natural.mp3",
+            "text": "relationship",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻlˈeɪʃənʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U32-21-slow.mp3",
+            "text": "relationship",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻlˈeɪʃənʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U32-22-natural.mp3",
+            "text": "kindness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈaɪndnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U32-22-slow.mp3",
+            "text": "kindness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈaɪndnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U32-23-natural.mp3",
+            "text": "sympathy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɪmpəθi"
+        },
+        {
+            "file": "public/wordaudio/B2U32-23-slow.mp3",
+            "text": "sympathy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɪmpəθi"
+        },
+        {
+            "file": "public/wordaudio/B2U32-24-natural.mp3",
+            "text": "defend",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻfˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/B2U32-24-slow.mp3",
+            "text": "defend",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻfˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/B2U32-25-natural.mp3",
+            "text": "dignity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɪɡnᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U32-25-slow.mp3",
+            "text": "dignity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɪɡnᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U32-26-natural.mp3",
+            "text": "friendship",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹˈɛndʃɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U32-26-slow.mp3",
+            "text": "friendship",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹˈɛndʃɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U32-27-natural.mp3",
+            "text": "betray",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bᵻtɹˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-27-slow.mp3",
+            "text": "betray",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bᵻtɹˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-28-natural.mp3",
+            "text": "joke",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʒˈoʊk"
+        },
+        {
+            "file": "public/wordaudio/B2U32-28-slow.mp3",
+            "text": "joke",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʒˈoʊk"
+        },
+        {
+            "file": "public/wordaudio/B2U32-29-natural.mp3",
+            "text": "nasty",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈæsti"
+        },
+        {
+            "file": "public/wordaudio/B2U32-29-slow.mp3",
+            "text": "nasty",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈæsti"
+        },
+        {
+            "file": "public/wordaudio/B2U32-30-natural.mp3",
+            "text": "warmth",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɔːɹmθ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-30-slow.mp3",
+            "text": "warmth",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɔːɹmθ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-31-natural.mp3",
+            "text": "understanding",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌʌndɚstˈændɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-31-slow.mp3",
+            "text": "understanding",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌʌndɚstˈændɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U32-32-natural.mp3",
+            "text": "break up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈeɪk ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U32-32-slow.mp3",
+            "text": "break up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈeɪk ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U32-33-natural.mp3",
+            "text": "put out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˌʊt ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U32-33-slow.mp3",
+            "text": "put out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˌʊt ˈaʊt"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U32S-1-sentence.mp3",
+            "text": "The misunderstanding lasted a week and the argument lasted four minutes",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-2-sentence.mp3",
+            "text": "I assumed the message was for me, and it was for the group",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-3-sentence.mp3",
+            "text": "The assumption was mine, and I defended it for six days",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-4-sentence.mp3",
+            "text": "I reacted to the tone and not to the sentence",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-5-sentence.mp3",
+            "text": "Her reaction was the one I would have had, which made it worse",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-6-sentence.mp3",
+            "text": "His pride lasted three days and cost him two of them",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-7-sentence.mp3",
+            "text": "Calling someone selfish is usually the shortest way to end the conversation",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-8-sentence.mp3",
+            "text": "Forgive is not forget; it is deciding not to bring it up again",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-9-sentence.mp3",
+            "text": "A sincere apology names the thing it is for",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-10-sentence.mp3",
+            "text": "Sincerity is the only part of an apology that cannot be written for you",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-11-sentence.mp3",
+            "text": "Guilt is useful for a day and then it becomes an excuse",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-12-sentence.mp3",
+            "text": "I am not ashamed of the argument; I am ashamed of the sentence I chose",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-13-sentence.mp3",
+            "text": "He said shame before he said sorry, and the order mattered",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-14-sentence.mp3",
+            "text": "She did not embarrass me on purpose, which made it harder to be angry",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-15-sentence.mp3",
+            "text": "He was distant for a week and called it being busy",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-16-sentence.mp3",
+            "text": "Loyal is what you are in the other conversation",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-17-sentence.mp3",
+            "text": "Honesty costs one bad evening and saves a year",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-18-sentence.mp3",
+            "text": "He swears when he is losing, and he was losing",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-19-sentence.mp3",
+            "text": "The gossip reached her before the apology did",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-20-sentence.mp3",
+            "text": "I asked for space and gave a date, because space without a date is leaving",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-21-sentence.mp3",
+            "text": "A relationship is maintained in the weeks when nothing happens",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-22-sentence.mp3",
+            "text": "Kindness is remembered longer than the argument that followed it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-23-sentence.mp3",
+            "text": "Sympathy is not advice, and advice is what people give instead of it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-24-sentence.mp3",
+            "text": "She defended me when I was not there, and told me later",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-25-sentence.mp3",
+            "text": "Leave them their dignity and you can still be friends in a month",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-26-sentence.mp3",
+            "text": "Nobody said the word friendship, and that was the problem",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-27-sentence.mp3",
+            "text": "He betrayed a promise nobody had made out loud",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-28-sentence.mp3",
+            "text": "The joke was funny the first time and a message the second",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-29-sentence.mp3",
+            "text": "\"I am just being honest\" is how a nasty sentence gets permission",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-30-sentence.mp3",
+            "text": "The warmth came back on the third day, not the first",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-31-sentence.mp3",
+            "text": "Understanding is when you can say their side and they do not correct you",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-32-sentence.mp3",
+            "text": "They broke up twice and the second time it was about a car",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U32S-33-sentence.mp3",
+            "text": "I was put out by the message, and I said so the next day",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

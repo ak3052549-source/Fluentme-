@@ -1,0 +1,926 @@
+{
+ "B2U32-1-natural.mp3": {
+  "bytes": 18016,
+  "key": "5523779c985e36fd4bf7a798493ba861",
+  "sha256": "dc6fcc7b5ad7d2a8ca60943a2f200fc00a10c6e97425262765738fe96fa718cf",
+  "slot": "natural",
+  "text": "misunderstanding"
+ },
+ "B2U32-1-slow.mp3": {
+  "bytes": 24285,
+  "key": "a119b5c8678717af8914f934248284bb",
+  "sha256": "1346207ed55a408657b8fcb712331c67ba40bbaa0ac92b89c36f6c1c8199e1c5",
+  "slot": "slow",
+  "text": "misunderstanding"
+ },
+ "B2U32-1.carrier.wav": {
+  "bytes": 0,
+  "key": "e52078165202829d02afc6c0969e3de0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is misunderstanding"
+ },
+ "B2U32-10-natural.mp3": {
+  "bytes": 14672,
+  "key": "199c6f247bf4a8ba7390eda9fa0f3972",
+  "sha256": "e8374308adb81b1d4f6e88eab013df3abef0001113a80aeb418fa2044320c70f",
+  "slot": "natural",
+  "text": "sincerity"
+ },
+ "B2U32-10-slow.mp3": {
+  "bytes": 18852,
+  "key": "4888809f1899d1238df949a490cd2799",
+  "sha256": "4f3630e09222d4b8400fc28172594804c49b5b93e7a0b2713c059156360ff05f",
+  "slot": "slow",
+  "text": "sincerity"
+ },
+ "B2U32-10.carrier.wav": {
+  "bytes": 0,
+  "key": "fc41c7cae56198b41b1b1b4f30183cb0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is sincerity"
+ },
+ "B2U32-11-natural.mp3": {
+  "bytes": 12582,
+  "key": "eff112c5d9bda9a065afbbca770b5c3b",
+  "sha256": "83855f026a826cf5b15675b8644e7d0fb0c563682de28409c425ddc35398fba2",
+  "slot": "natural",
+  "text": "guilt"
+ },
+ "B2U32-11-slow.mp3": {
+  "bytes": 17180,
+  "key": "eb2f308602307981743399fe73191624",
+  "sha256": "b42554880deef77138b9fddece96a61c8d518a0b63c8a2b2e9b80c0e2aaaa26f",
+  "slot": "slow",
+  "text": "guilt"
+ },
+ "B2U32-11.carrier.wav": {
+  "bytes": 0,
+  "key": "1e96da5468c787858266b3d4235ddd57",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is guilt"
+ },
+ "B2U32-12-natural.mp3": {
+  "bytes": 15090,
+  "key": "fb56e618e3be7f6a78d999c12d2df99e",
+  "sha256": "1333d16effc5802b9c73a4cf50e7841a685b7241ba896d894be06943b3c37496",
+  "slot": "natural",
+  "text": "ashamed"
+ },
+ "B2U32-12-slow.mp3": {
+  "bytes": 18434,
+  "key": "aa9e3ece3c039e80fc414fb6f5df4ee3",
+  "sha256": "5e327743684bf1423e35f539e10ca2d057a6994bf6d0defc07466439272d8760",
+  "slot": "slow",
+  "text": "ashamed"
+ },
+ "B2U32-12.carrier.wav": {
+  "bytes": 0,
+  "key": "aaa36934747a285dd3a2394b5af872bf",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is ashamed"
+ },
+ "B2U32-13-natural.mp3": {
+  "bytes": 13000,
+  "key": "d4f272f1d70446bb10b2618907332408",
+  "sha256": "e15181c924204e09f011b253294673f3fe1222ba52efa24cb674501bd7c63634",
+  "slot": "natural",
+  "text": "shame"
+ },
+ "B2U32-13-slow.mp3": {
+  "bytes": 17180,
+  "key": "6216e92ba1fbf6cb8541f94bd11cc03d",
+  "sha256": "b2ee324e3c32e92ffad754667f1fdca5ca006e7033b03e7c4493a58717361fda",
+  "slot": "slow",
+  "text": "shame"
+ },
+ "B2U32-13.carrier.wav": {
+  "bytes": 0,
+  "key": "470781e853d68a3471e9005ddaaedc9e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is shame"
+ },
+ "B2U32-14-natural.mp3": {
+  "bytes": 14672,
+  "key": "1f5e774fdb749b733286d0200532fc7c",
+  "sha256": "3d2d666ea2accfed462c7c83051c5e035b96524bca947bb7b1c5eef1f27598a6",
+  "slot": "natural",
+  "text": "embarrass"
+ },
+ "B2U32-14-slow.mp3": {
+  "bytes": 16762,
+  "key": "a72bc597d7617d0ca6282755af4a6a61",
+  "sha256": "8116a99841a26b0ae67b1d13c28695b2616c3ebc3b5a92d6c17602c685ec877c",
+  "slot": "slow",
+  "text": "embarrass"
+ },
+ "B2U32-14.carrier.wav": {
+  "bytes": 0,
+  "key": "058576ad9542d15e03b0fb3ecac7f532",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is embarrass"
+ },
+ "B2U32-15-natural.mp3": {
+  "bytes": 15090,
+  "key": "434ea80bfea1d12c7f1935076319866e",
+  "sha256": "b4d5260c65c361e465a0ea83e5f1cb5495f527371505a2fada1dfc606bc36996",
+  "slot": "natural",
+  "text": "distant"
+ },
+ "B2U32-15-slow.mp3": {
+  "bytes": 18016,
+  "key": "9afb165e4f5906b2366ba3e8a1f7585e",
+  "sha256": "2771fbd7b66346e2997f1102a72cdccb3d42007484c7b04b667e65c3f88d961e",
+  "slot": "slow",
+  "text": "distant"
+ },
+ "B2U32-15.carrier.wav": {
+  "bytes": 0,
+  "key": "4b0b502bbc6abe51c73fc658f887fe84",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is distant"
+ },
+ "B2U32-16-natural.mp3": {
+  "bytes": 14254,
+  "key": "6a86cafbd27b914b30dd4ce632b5272d",
+  "sha256": "22478793218a92fb5c8a8a273ecddeeb56cf0dcdcf60a6a688491eb3075343c4",
+  "slot": "natural",
+  "text": "loyal"
+ },
+ "B2U32-16-slow.mp3": {
+  "bytes": 18434,
+  "key": "b8858fa947409e0fd7392031592b96d4",
+  "sha256": "bccb189dc884653a2edca8b6053f4309f4ada4088daee2735700cb730c76f9c9",
+  "slot": "slow",
+  "text": "loyal"
+ },
+ "B2U32-16.carrier.wav": {
+  "bytes": 0,
+  "key": "2970ce9ee06286828a2e44500697c418",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is loyal"
+ },
+ "B2U32-17-natural.mp3": {
+  "bytes": 14672,
+  "key": "b54cbd0352584443e8bcea9278205598",
+  "sha256": "1d3d078e2b6714986347f5da17ca1306fc80e2a9be1f0607e3004613c7ffddb4",
+  "slot": "natural",
+  "text": "honesty"
+ },
+ "B2U32-17-slow.mp3": {
+  "bytes": 18016,
+  "key": "9f3f727544410720ac8b5713f9bbe72a",
+  "sha256": "d84dea533186343de1f122175e1174107cf2f47937f154dc40ce47c5e8ee21ff",
+  "slot": "slow",
+  "text": "honesty"
+ },
+ "B2U32-17.carrier.wav": {
+  "bytes": 0,
+  "key": "5696c3326c54354b490253551770698b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is honesty"
+ },
+ "B2U32-18-natural.mp3": {
+  "bytes": 12582,
+  "key": "e09ec87835e3e8b0badee345e79225b0",
+  "sha256": "1a7571520ea16e386511b9eae24d69b19c1d7aad5b4858e17bf17a0b41d6c25b",
+  "slot": "natural",
+  "text": "swear"
+ },
+ "B2U32-18-slow.mp3": {
+  "bytes": 17180,
+  "key": "240439b3485a1470b384e2ef90ca5711",
+  "sha256": "3292433bce96676dbe987a74799f86039ce8ec6f00f4183b8e71a9f4107361b2",
+  "slot": "slow",
+  "text": "swear"
+ },
+ "B2U32-18.carrier.wav": {
+  "bytes": 0,
+  "key": "11913cea09734ad2140d2f6d500ea38b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is swear"
+ },
+ "B2U32-19-natural.mp3": {
+  "bytes": 14254,
+  "key": "2dbc069db39f1c1caddd517ee8c53c9e",
+  "sha256": "95a3942018d670ba9372badb451d750dee60c3029d76e61bb91b5eae52647a13",
+  "slot": "natural",
+  "text": "gossip"
+ },
+ "B2U32-19-slow.mp3": {
+  "bytes": 15926,
+  "key": "257624825a80e73dbe0fa4acc2a16f26",
+  "sha256": "e47a6048a5c23a4dcdc1643875c54a8d9c182416067207f43e5731aa8a901eaf",
+  "slot": "slow",
+  "text": "gossip"
+ },
+ "B2U32-19.carrier.wav": {
+  "bytes": 0,
+  "key": "b551e355db3e229871b99ece9a89d0a0",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is gossip"
+ },
+ "B2U32-2-natural.mp3": {
+  "bytes": 14672,
+  "key": "7768a176dc8bee2fe23d74948e9d9660",
+  "sha256": "eb8087641186232d537a7cfa98264e9e94333bfcab640c9c696c2e3ad1f0a10b",
+  "slot": "natural",
+  "text": "assume"
+ },
+ "B2U32-2-slow.mp3": {
+  "bytes": 19688,
+  "key": "6cabb8cf52b306955569c20a27ad5dc6",
+  "sha256": "03eaa666b21c3625beeda4eaec9667a42fbed863e63ec7c623ffcfc5807cce8c",
+  "slot": "slow",
+  "text": "assume"
+ },
+ "B2U32-2.carrier.wav": {
+  "bytes": 0,
+  "key": "b5b1c8858ebcd1a9e5f91a3a41f3f57d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is assume"
+ },
+ "B2U32-20-natural.mp3": {
+  "bytes": 15508,
+  "key": "9556f087a673849684fee9542e5e936b",
+  "sha256": "ccb6f4453ce2ecc38920b3dd464ababd40733479fb5a88e17e40de6822b2127c",
+  "slot": "natural",
+  "text": "space"
+ },
+ "B2U32-20-slow.mp3": {
+  "bytes": 20106,
+  "key": "795f21049b03c87fc9d484bf82dcc1d3",
+  "sha256": "38b1485873c459a726f993791987c45310be624c89e1c3ed339067c89827d6cb",
+  "slot": "slow",
+  "text": "space"
+ },
+ "B2U32-20.carrier.wav": {
+  "bytes": 0,
+  "key": "00f18338c699080700a55dfcff1033d8",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is space"
+ },
+ "B2U32-21-natural.mp3": {
+  "bytes": 17180,
+  "key": "30e6cd5883d22adfe8ebd9c821fdde14",
+  "sha256": "969af0d47b957c9daca3050b75d22f214a8d83ccbe330dcb228374065605ce6a",
+  "slot": "natural",
+  "text": "relationship"
+ },
+ "B2U32-21-slow.mp3": {
+  "bytes": 21359,
+  "key": "c96d58a1627d8ec99bce94e7c319c99c",
+  "sha256": "bdcdb7323c1ce3f38f0a1b1805641f8f2014edc9a9004f6e2e051da577183899",
+  "slot": "slow",
+  "text": "relationship"
+ },
+ "B2U32-21.carrier.wav": {
+  "bytes": 0,
+  "key": "81309e6f8ae1ae1ed231f33ec6662b7a",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is relationship"
+ },
+ "B2U32-22-natural.mp3": {
+  "bytes": 15926,
+  "key": "6beebe3528bb7cfbd007fd80784432c6",
+  "sha256": "e2a7164c254cae9ec4e469ab76d13332a8ae793541ec4d30a96e309c8e2d7169",
+  "slot": "natural",
+  "text": "kindness"
+ },
+ "B2U32-22-slow.mp3": {
+  "bytes": 21359,
+  "key": "f05b5524b137594520d44b5e20006c57",
+  "sha256": "c7d987efc9e4c5b695627b38e8941f367ac567080d38b93daafa943213c7a706",
+  "slot": "slow",
+  "text": "kindness"
+ },
+ "B2U32-22.carrier.wav": {
+  "bytes": 0,
+  "key": "181112992bf1fc8dbb0d0b8c067ac3ef",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is kindness"
+ },
+ "B2U32-23-natural.mp3": {
+  "bytes": 15090,
+  "key": "474650e0778a50455ef2dad3e513575d",
+  "sha256": "91a42a12cec026e0e8f8a1c8e0579a4c65f71f5010a59cd5fe10440f40c9645d",
+  "slot": "natural",
+  "text": "sympathy"
+ },
+ "B2U32-23-slow.mp3": {
+  "bytes": 17598,
+  "key": "1c6a9ca475d86e1dbea2060c14cddc8b",
+  "sha256": "e2149a1907f443faf9c06e7a3a6caa297b2187cf46b46ba81269c5c755b4e077",
+  "slot": "slow",
+  "text": "sympathy"
+ },
+ "B2U32-23.carrier.wav": {
+  "bytes": 0,
+  "key": "9938acb356c77c3b698967c11f7d517d",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is sympathy"
+ },
+ "B2U32-24-natural.mp3": {
+  "bytes": 15090,
+  "key": "6e66c2ad862333d9158bb61b2a4c8496",
+  "sha256": "7d70f054d6179b3af65ae76c90c2cb186ec5fe0af152af0a9fe0a930e18deb0b",
+  "slot": "natural",
+  "text": "defend"
+ },
+ "B2U32-24-slow.mp3": {
+  "bytes": 19270,
+  "key": "ce89e5f0de3b63b513616a89404af76f",
+  "sha256": "2584d0abc5398ca5046c6e147850b5cdc64cf552c7d0def69a4bfb37557522c1",
+  "slot": "slow",
+  "text": "defend"
+ },
+ "B2U32-24.carrier.wav": {
+  "bytes": 0,
+  "key": "531b066ae4b6dfaa796b25d3df757b48",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is defend"
+ },
+ "B2U32-25-natural.mp3": {
+  "bytes": 15508,
+  "key": "72390df19498b3810481c5c9044a7164",
+  "sha256": "ba2f32d1ecfa4b260a5872bf7a9454102d92ca70852887fd0038ff74133f8b56",
+  "slot": "natural",
+  "text": "dignity"
+ },
+ "B2U32-25-slow.mp3": {
+  "bytes": 17180,
+  "key": "c37d406f674384c96739e03e271a51a0",
+  "sha256": "823630176abd2c2df8ef64ece27c5435d1662fd10e4be50e67ffcecba5f7b5b6",
+  "slot": "slow",
+  "text": "dignity"
+ },
+ "B2U32-25.carrier.wav": {
+  "bytes": 0,
+  "key": "ece7368540a6510f45069bb8c03bad2f",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is dignity"
+ },
+ "B2U32-26-natural.mp3": {
+  "bytes": 15090,
+  "key": "279772e0f1d16894b8a2531b99b64af9",
+  "sha256": "a1d4d83de58de973fed567b05e1044faef5af2d886974ef94eabe2e3034c6d70",
+  "slot": "natural",
+  "text": "friendship"
+ },
+ "B2U32-26-slow.mp3": {
+  "bytes": 16344,
+  "key": "7de0150e0a758791f22d4616f42c1536",
+  "sha256": "d910246920e7cff2cc4c3af9f40412215411edc21a8206e9bf965a9cf58d38e4",
+  "slot": "slow",
+  "text": "friendship"
+ },
+ "B2U32-26.carrier.wav": {
+  "bytes": 0,
+  "key": "3bd569df0e9e85ed4528b97401bc526c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is friendship"
+ },
+ "B2U32-27-natural.mp3": {
+  "bytes": 15926,
+  "key": "9c8eb5553ceefd0e2401a42e6b0274b5",
+  "sha256": "d7064de1841cfffd4290c883242cb6e373b7174c0e17f7060ea806f997f6ed9e",
+  "slot": "natural",
+  "text": "betray"
+ },
+ "B2U32-27-slow.mp3": {
+  "bytes": 20106,
+  "key": "c70f383630a29d8bbfec6fd118b326fb",
+  "sha256": "0a1c11455fb17e4efb76ab7f4029f2b895b6f8b7e9fd2e35acf14348f9a250d6",
+  "slot": "slow",
+  "text": "betray"
+ },
+ "B2U32-27.carrier.wav": {
+  "bytes": 0,
+  "key": "d051451a60082c1aa9ea1fc90c2af2d6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is betray"
+ },
+ "B2U32-28-natural.mp3": {
+  "bytes": 13000,
+  "key": "656ff8572e9514ca9296af7aa0d2323a",
+  "sha256": "36ece05bd448eea41259657fe1e3ac20ea55be87a3ae7503a91fc2b3d7ee293c",
+  "slot": "natural",
+  "text": "joke"
+ },
+ "B2U32-28-slow.mp3": {
+  "bytes": 17598,
+  "key": "6176df894a5b03a77fd953a07fc7bdcd",
+  "sha256": "594d1c4094d9ae8df7e3ddf245d591f42411349f519cf194961b6ebab03da65a",
+  "slot": "slow",
+  "text": "joke"
+ },
+ "B2U32-28.carrier.wav": {
+  "bytes": 0,
+  "key": "049a6436123b68ac8f2f18c6a0bac033",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is joke"
+ },
+ "B2U32-29-natural.mp3": {
+  "bytes": 15090,
+  "key": "77baca42f09591212e374848a7efc82c",
+  "sha256": "d8c856d0ba9124c685f5b2204e8ad5ceb233ba856ebe60e8f8d8ae26e521a9b7",
+  "slot": "natural",
+  "text": "nasty"
+ },
+ "B2U32-29-slow.mp3": {
+  "bytes": 21359,
+  "key": "952576512add8ceaf1e1146363dfd3c9",
+  "sha256": "ecede5076a889b5f3f9c7aa0e9c78c4b777b5329e3465d7b4ddc8d9e52ae8435",
+  "slot": "slow",
+  "text": "nasty"
+ },
+ "B2U32-29.carrier.wav": {
+  "bytes": 0,
+  "key": "a97e86250cab4b33a82842003541bfa9",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is nasty"
+ },
+ "B2U32-3-natural.mp3": {
+  "bytes": 14672,
+  "key": "81c628f6e282f4b05dd361450f87039b",
+  "sha256": "27c2624fd2900038965eabb8f184130581e9d664c7c247e86485f1ceec8d1307",
+  "slot": "natural",
+  "text": "assumption"
+ },
+ "B2U32-3-slow.mp3": {
+  "bytes": 18852,
+  "key": "b07d6c6fe4c526caa6c462b00dad3404",
+  "sha256": "63bb5c726fb78b178b5fac34bbcbf192c54500a9fd121367bfbf659099e855c3",
+  "slot": "slow",
+  "text": "assumption"
+ },
+ "B2U32-3.carrier.wav": {
+  "bytes": 0,
+  "key": "7f45d1c3d1d38af7e3d0dd15ae3d76ad",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is assumption"
+ },
+ "B2U32-30-natural.mp3": {
+  "bytes": 13000,
+  "key": "90b4d369d041b010fe4767ec841154e6",
+  "sha256": "42073c24dcf62c09b093f464a022e7b95b77519d7fcc478645c9e34119a6a80b",
+  "slot": "natural",
+  "text": "warmth"
+ },
+ "B2U32-30-slow.mp3": {
+  "bytes": 18016,
+  "key": "0188b87de3a4dd38fee41727598bf244",
+  "sha256": "2572235cf438d7becab93faf786a8bda89277e96fada44fc1795816169faf59a",
+  "slot": "slow",
+  "text": "warmth"
+ },
+ "B2U32-30.carrier.wav": {
+  "bytes": 0,
+  "key": "48b1a2abca84fb4f256b3caee15eede9",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is warmth"
+ },
+ "B2U32-31-natural.mp3": {
+  "bytes": 16344,
+  "key": "8db49c25c9166c06c55ef49b7bcbd4d8",
+  "sha256": "633b9ddb436090bfc8f993ef6119fbe557da9556ad66fc7e559ebe4bf72be677",
+  "slot": "natural",
+  "text": "understanding"
+ },
+ "B2U32-31-slow.mp3": {
+  "bytes": 21359,
+  "key": "042baa669a94ef3da100a540de3e9c2f",
+  "sha256": "763005de5ccb90878f034804a3304dda00859ded057046b90d72598f48df2b00",
+  "slot": "slow",
+  "text": "understanding"
+ },
+ "B2U32-31.carrier.wav": {
+  "bytes": 0,
+  "key": "3e6fc13229bfe01d2e6d7fb3e290d51e",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is understanding"
+ },
+ "B2U32-32-natural.mp3": {
+  "bytes": 14254,
+  "key": "5769e03e8b5644574039d1fc3979cdc7",
+  "sha256": "8f6a76ea86401a15eb341b3bd6e1d319941c2d58d715403d60b325196c790ca2",
+  "slot": "natural",
+  "text": "break up"
+ },
+ "B2U32-32-slow.mp3": {
+  "bytes": 19688,
+  "key": "d960dae8d6fdfdd3f9ec17776c8b107c",
+  "sha256": "59ff0ff9b62bc7cd2c9db179cee6f9e0ad858a205accf8d9e2c3314def2fa95f",
+  "slot": "slow",
+  "text": "break up"
+ },
+ "B2U32-32.carrier.wav": {
+  "bytes": 0,
+  "key": "f515a9d0215d369c1f609a20ca973cea",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is break up"
+ },
+ "B2U32-33-natural.mp3": {
+  "bytes": 15090,
+  "key": "eb85c5b06b41195a5255b9cd05d37f42",
+  "sha256": "82d1772dc3ae898f93c7123b9f589220608dd7950a206ca611d6430d3804c3fa",
+  "slot": "natural",
+  "text": "put out"
+ },
+ "B2U32-33-slow.mp3": {
+  "bytes": 18434,
+  "key": "17c9480e0494044e8489191c0dc5e737",
+  "sha256": "b29dedeca51f69116f58a5ae5f7c7eb954c2e62a3ebe3231c9d90639ba696ab9",
+  "slot": "slow",
+  "text": "put out"
+ },
+ "B2U32-33.carrier.wav": {
+  "bytes": 0,
+  "key": "91e725120af9ef7af2b9a1e30548f361",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is put out"
+ },
+ "B2U32-4-natural.mp3": {
+  "bytes": 14254,
+  "key": "f0aaa820ada4f283a01be3c44e2d26fe",
+  "sha256": "23f46d92b551dc9a64096d6cd50be81fe8b7a3ff4e5d8b35dd80c2be660c4435",
+  "slot": "natural",
+  "text": "react"
+ },
+ "B2U32-4-slow.mp3": {
+  "bytes": 19270,
+  "key": "925924bcbe9a1634708224e887b3461b",
+  "sha256": "28fb7575d449ea65a7174c7887678794022de9970d76574da9a9ca997e9b3099",
+  "slot": "slow",
+  "text": "react"
+ },
+ "B2U32-4.carrier.wav": {
+  "bytes": 0,
+  "key": "bd2360909559b929455f9fc3346dd3ea",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is react"
+ },
+ "B2U32-5-natural.mp3": {
+  "bytes": 15926,
+  "key": "ec3b14c048f8295395bae625d59609fe",
+  "sha256": "f4325f64950f2de8936f120fa1673a678163d72b5e337584b6cf1cf24e788d39",
+  "slot": "natural",
+  "text": "reaction"
+ },
+ "B2U32-5-slow.mp3": {
+  "bytes": 19270,
+  "key": "73b9517b9978469626128f4007778141",
+  "sha256": "515a2ad68788fc6a1ce2015c0b9d87c83eac8b2e7e912f2082d6b772b4c2cf2d",
+  "slot": "slow",
+  "text": "reaction"
+ },
+ "B2U32-5.carrier.wav": {
+  "bytes": 0,
+  "key": "f3921c664e1c2510a01eebb0fedb8e3c",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is reaction"
+ },
+ "B2U32-6-natural.mp3": {
+  "bytes": 13418,
+  "key": "72ff889e24d4f97e94efbda78330d453",
+  "sha256": "a4bbf0ea8363f18766e310c22e22f769939e173882648e4aefe3ebbbe22770f5",
+  "slot": "natural",
+  "text": "pride"
+ },
+ "B2U32-6-slow.mp3": {
+  "bytes": 16344,
+  "key": "49083a94fde422a52ea6eb1ca3925cdf",
+  "sha256": "c0c33d05bfa769d77656910cce8a07d26d90fe3461ed66eba8ca338e3c7c3f5c",
+  "slot": "slow",
+  "text": "pride"
+ },
+ "B2U32-6.carrier.wav": {
+  "bytes": 0,
+  "key": "a9ae1a3f4e21c53f26dde2497bb9028b",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is pride"
+ },
+ "B2U32-7-natural.mp3": {
+  "bytes": 14672,
+  "key": "aa12332cdb17d124ced605de5cd27091",
+  "sha256": "1c8fdda8a0b824e00574034667a281443e95acb368956ea94b679f8417fd23f9",
+  "slot": "natural",
+  "text": "selfish"
+ },
+ "B2U32-7-slow.mp3": {
+  "bytes": 19688,
+  "key": "9024a6974aaf12b5e8a391cf76d84ad1",
+  "sha256": "4ca6c86a11669b48e9478dbee0b14735123e24369627685ae74be356b10cca62",
+  "slot": "slow",
+  "text": "selfish"
+ },
+ "B2U32-7.carrier.wav": {
+  "bytes": 0,
+  "key": "e8e81dc45c003642032672e9cb6357aa",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is selfish"
+ },
+ "B2U32-8-natural.mp3": {
+  "bytes": 14254,
+  "key": "ac9ceb20c59013c0750de75d3dd7e912",
+  "sha256": "00b6e21a701f956f344db0a30fd62e577d90e1e0db8a9ee0fed6417a56ef64fa",
+  "slot": "natural",
+  "text": "forgive"
+ },
+ "B2U32-8-slow.mp3": {
+  "bytes": 18434,
+  "key": "7e1e405b06f2a58ca0dcc49edb757911",
+  "sha256": "14e2609ea51fac78d23a4420c76900af4e29898f0f69f969f62ba06616320925",
+  "slot": "slow",
+  "text": "forgive"
+ },
+ "B2U32-8.carrier.wav": {
+  "bytes": 0,
+  "key": "18e4a792a37e4bb1313eaf5c41730e75",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is forgive"
+ },
+ "B2U32-9-natural.mp3": {
+  "bytes": 14254,
+  "key": "b0d58ffe0623010956a7ac87e35ebab8",
+  "sha256": "447d55837d12b905c234e5ed2071320d75c837572a70e78d78d7127e269637a4",
+  "slot": "natural",
+  "text": "sincere"
+ },
+ "B2U32-9-slow.mp3": {
+  "bytes": 19688,
+  "key": "bd24a6a7703716eb4eea19e1664ca044",
+  "sha256": "eb4b9341411de0d8d772dedd4da988dc9167f0521b521d5dc0ff9145050617bf",
+  "slot": "slow",
+  "text": "sincere"
+ },
+ "B2U32-9.carrier.wav": {
+  "bytes": 0,
+  "key": "23e8bf8f25c9e4d66994092d584acda6",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is sincere"
+ },
+ "B2U32S-1-sentence.mp3": {
+  "bytes": 62319,
+  "key": "2c113889388b2551ea77140463c10772",
+  "sha256": "2f3afcf672697e93dedade06618a45bea000fbfcccfe2941da240c58b3e9d72d",
+  "slot": "sentence",
+  "text": "The misunderstanding lasted a week and the argument lasted four minutes"
+ },
+ "B2U32S-10-sentence.mp3": {
+  "bytes": 69007,
+  "key": "f2f1f27ca33966f1bec8e5b011543268",
+  "sha256": "c44f38913e62f5bbfa2facc22aeafc711a6c72af87ba9fe58873480a7720f350",
+  "slot": "sentence",
+  "text": "Sincerity is the only part of an apology that cannot be written for you"
+ },
+ "B2U32S-11-sentence.mp3": {
+  "bytes": 53124,
+  "key": "a99692f530c3d924eee093a216c65000",
+  "sha256": "7aec23f9600a412dda3cba126a17d66b8ae41324f96b8ebee3e73c5f9ba001e9",
+  "slot": "sentence",
+  "text": "Guilt is useful for a day and then it becomes an excuse"
+ },
+ "B2U32S-12-sentence.mp3": {
+  "bytes": 68589,
+  "key": "90b79820700791177c44d5026b71f208",
+  "sha256": "ffd39f5b32feb1725e67df7e608cde69a78f5dee2f2e953cc2ac142cdbba1075",
+  "slot": "sentence",
+  "text": "I am not ashamed of the argument; I am ashamed of the sentence I chose"
+ },
+ "B2U32S-13-sentence.mp3": {
+  "bytes": 51453,
+  "key": "80fd0b142e8138b79a9a803597e5c440",
+  "sha256": "e04cdc98134b0ec5a4703fbdb887c9aedcb37218a83a89381aa2b945d8f6bcdf",
+  "slot": "sentence",
+  "text": "He said shame before he said sorry, and the order mattered"
+ },
+ "B2U32S-14-sentence.mp3": {
+  "bytes": 59812,
+  "key": "9bb1c2d08ae12b3b81cae0a7ea6ad8de",
+  "sha256": "7191a2658676b498ee49d508a21d7feded5619fd7c5eb4eec44f2f2b9d2b829d",
+  "slot": "sentence",
+  "text": "She did not embarrass me on purpose, which made it harder to be angry"
+ },
+ "B2U32S-15-sentence.mp3": {
+  "bytes": 44347,
+  "key": "6ad2435bb05adead2adf1c0dfa9d843b",
+  "sha256": "f1f9272337fbf23d53a3e6d81ab78197a04941e128a83aa2dcda882734b471a6",
+  "slot": "sentence",
+  "text": "He was distant for a week and called it being busy"
+ },
+ "B2U32S-16-sentence.mp3": {
+  "bytes": 40586,
+  "key": "206cef3a82706cf862b0886980ad29a1",
+  "sha256": "19b26b1e6b6d55e55d74473cdd5ea4a5662ea1b792c3feab5caf07cd2a7371d1",
+  "slot": "sentence",
+  "text": "Loyal is what you are in the other conversation"
+ },
+ "B2U32S-17-sentence.mp3": {
+  "bytes": 43929,
+  "key": "ff82a3a9b8700c5f86b194255f3fed95",
+  "sha256": "d343bdfc20da350ce1637a9e4e93c74bb84faa62e6516ba5c2dfbc7d0c81d372",
+  "slot": "sentence",
+  "text": "Honesty costs one bad evening and saves a year"
+ },
+ "B2U32S-18-sentence.mp3": {
+  "bytes": 42257,
+  "key": "804a7f0a749ed441a99fe7709a7f7d6b",
+  "sha256": "3de478cba1d064a8653698f24c38712366679e1c92df9c26ff3118eec0e09f75",
+  "slot": "sentence",
+  "text": "He swears when he is losing, and he was losing"
+ },
+ "B2U32S-19-sentence.mp3": {
+  "bytes": 42257,
+  "key": "bad2bac7f711203d5cbea90dec35c45a",
+  "sha256": "e9a36ec2e506a65cb1f6cfc96966d0b2443d12d9f2170e79c66d4289f35f0c5e",
+  "slot": "sentence",
+  "text": "The gossip reached her before the apology did"
+ },
+ "B2U32S-2-sentence.mp3": {
+  "bytes": 49363,
+  "key": "4ab470c237392fe2382757e3b2a4cc27",
+  "sha256": "ed407ecccb7abec547baad8efb952dd9af5a8f5393c70d29622247fac9d39a56",
+  "slot": "sentence",
+  "text": "I assumed the message was for me, and it was for the group"
+ },
+ "B2U32S-20-sentence.mp3": {
+  "bytes": 66917,
+  "key": "4c0446001803d1c790e01f602c3b7f66",
+  "sha256": "1c2466290380c17240275c2ddbb5e7350ee6a61d18bc7a3cddea6735003c050e",
+  "slot": "sentence",
+  "text": "I asked for space and gave a date, because space without a date is leaving"
+ },
+ "B2U32S-21-sentence.mp3": {
+  "bytes": 55632,
+  "key": "f86eda8a98932ebba5fe2fecd8614bc3",
+  "sha256": "181a5023b80bc815fa0ecc38c6b1dbf276afe5511244a152f46e5c426e0fbef0",
+  "slot": "sentence",
+  "text": "A relationship is maintained in the weeks when nothing happens"
+ },
+ "B2U32S-22-sentence.mp3": {
+  "bytes": 56050,
+  "key": "aa36534941c93248ca73439f11347580",
+  "sha256": "adf5f2d84595681445f29c1a012cbf6a0fe41ba20a87c8cf7c9aeb0ef4577556",
+  "slot": "sentence",
+  "text": "Kindness is remembered longer than the argument that followed it"
+ },
+ "B2U32S-23-sentence.mp3": {
+  "bytes": 66499,
+  "key": "b1c79345741d162691d9dd88a8ec66cf",
+  "sha256": "1260070077bb76070ef36e5024690c372ad79db093c84faf197387ea464736e0",
+  "slot": "sentence",
+  "text": "Sympathy is not advice, and advice is what people give instead of it"
+ },
+ "B2U32S-24-sentence.mp3": {
+  "bytes": 49363,
+  "key": "c7200318c2eb5697fb641ac3419e1616",
+  "sha256": "9e0fbd60bcee056717238e8e23a7ef71c7687066baa3ceb43c3ab6bcd0e86711",
+  "slot": "sentence",
+  "text": "She defended me when I was not there, and told me later"
+ },
+ "B2U32S-25-sentence.mp3": {
+  "bytes": 52288,
+  "key": "f5ff1d5041193eb6167f2327e44a3132",
+  "sha256": "32488937e2f99afe22442c1f042ad71a980f0d8ba9ced0ee6fa1220378a10a9b",
+  "slot": "sentence",
+  "text": "Leave them their dignity and you can still be friends in a month"
+ },
+ "B2U32S-26-sentence.mp3": {
+  "bytes": 48945,
+  "key": "d88a36eabcd5d7e14e57f381ed8dae1b",
+  "sha256": "76b724d165b9e3cdd122ca803923478fe3e28efd9dbb41c922a8527b4bb07eca",
+  "slot": "sentence",
+  "text": "Nobody said the word friendship, and that was the problem"
+ },
+ "B2U32S-27-sentence.mp3": {
+  "bytes": 43929,
+  "key": "83f69b61e9077f3e27d9bcdf6b87a841",
+  "sha256": "4c58533c68984d0090fa36f7455d0ce8df8b1ad4787dd3087bb98da238062f9b",
+  "slot": "sentence",
+  "text": "He betrayed a promise nobody had made out loud"
+ },
+ "B2U32S-28-sentence.mp3": {
+  "bytes": 53960,
+  "key": "a1d94569facbe50512e22711fb66905a",
+  "sha256": "738f1602a54c20e3bca66dc1ea043f6ee847f11992d64ca5f5611339435f3a0d",
+  "slot": "sentence",
+  "text": "The joke was funny the first time and a message the second"
+ },
+ "B2U32S-29-sentence.mp3": {
+  "bytes": 58976,
+  "key": "dbbc26ee0f5f8182f792245d11e35b85",
+  "sha256": "d04552cee5d29bc868d7bc421f799ada2616cb3bed76fdd8edfe4a43ae5352f2",
+  "slot": "sentence",
+  "text": "\"I am just being honest\" is how a nasty sentence gets permission"
+ },
+ "B2U32S-3-sentence.mp3": {
+  "bytes": 53124,
+  "key": "29322fc34b2654fb0157fe180f87989c",
+  "sha256": "a7ebc446d48456b8f75d012a8488b17890784a25cdd2726db5822ce1a06384f9",
+  "slot": "sentence",
+  "text": "The assumption was mine, and I defended it for six days"
+ },
+ "B2U32S-30-sentence.mp3": {
+  "bytes": 42257,
+  "key": "15cec666c8261b4664ec9cb16480ec43",
+  "sha256": "dd34a2f32f6b32ce1e29bf5d2f7202ebb495c4ae73b7ff83175cea31412731a9",
+  "slot": "sentence",
+  "text": "The warmth came back on the third day, not the first"
+ },
+ "B2U32S-31-sentence.mp3": {
+  "bytes": 62737,
+  "key": "cb3adb1165bc3475f2b6a94f668a6341",
+  "sha256": "8d43f82d0e68d52309606d61942d82e3daa1c1f29eec68a3146f7a7e221d4185",
+  "slot": "sentence",
+  "text": "Understanding is when you can say their side and they do not correct you"
+ },
+ "B2U32S-32-sentence.mp3": {
+  "bytes": 49781,
+  "key": "8d91d73519d12d858f5e87fa154b141e",
+  "sha256": "d367ef46f03a8cf6033abf5613a79536fe659c0766eeb244ea5b54c9fd7eaea3",
+  "slot": "sentence",
+  "text": "They broke up twice and the second time it was about a car"
+ },
+ "B2U32S-33-sentence.mp3": {
+  "bytes": 50199,
+  "key": "24d49b7be9289f6bc742284ade53b676",
+  "sha256": "482976af2c693b3e99bd669a5aed820ba58e8446fb7f2e6d53b05518df895882",
+  "slot": "sentence",
+  "text": "I was put out by the message, and I said so the next day"
+ },
+ "B2U32S-4-sentence.mp3": {
+  "bytes": 41839,
+  "key": "db353537464bd9c264c56ae49dbfe511",
+  "sha256": "082666d75960ec6c5adb24bb63bf0ed5b98ebaaea567a342255425581dd9abfa",
+  "slot": "sentence",
+  "text": "I reacted to the tone and not to the sentence"
+ },
+ "B2U32S-5-sentence.mp3": {
+  "bytes": 49781,
+  "key": "d09fb3f54f3f0b6c9baabd5cbb9d8cb0",
+  "sha256": "0cdcc7781ef0db93cbf55b7519fbc78f81858f983bb37a2f84fe333f3e036009",
+  "slot": "sentence",
+  "text": "Her reaction was the one I would have had, which made it worse"
+ },
+ "B2U32S-6-sentence.mp3": {
+  "bytes": 48109,
+  "key": "845d01bfe87500723959151bdd79a809",
+  "sha256": "af9eed747f5ae9f18f661aefbc40e5b0b1240f664fc21eab4200b6d3c5acefb2",
+  "slot": "sentence",
+  "text": "His pride lasted three days and cost him two of them"
+ },
+ "B2U32S-7-sentence.mp3": {
+  "bytes": 71097,
+  "key": "c5f6a5f95f946005729340c15d2f7870",
+  "sha256": "5c45aa208eb373c0517a40dd94f2fc5fa775994ddeb10c50caff323f5d0b0fab",
+  "slot": "sentence",
+  "text": "Calling someone selfish is usually the shortest way to end the conversation"
+ },
+ "B2U32S-8-sentence.mp3": {
+  "bytes": 61484,
+  "key": "f5e1e42408b7d8f6941fb99d98d721a1",
+  "sha256": "68e77ade9c71bcdada37f7ad9fe9bbb43cb5ae81ec3bfb48ae23fd7e0942665b",
+  "slot": "sentence",
+  "text": "Forgive is not forget; it is deciding not to bring it up again"
+ },
+ "B2U32S-9-sentence.mp3": {
+  "bytes": 43093,
+  "key": "f8ad18840aa0e4520f3ddaf9eb463820",
+  "sha256": "ac98f04c6c56a4af713c148c08df8e578127fd5bb3b1fbb16244d1bfddb45e2b",
+  "slot": "sentence",
+  "text": "A sincere apology names the thing it is for"
+ }
+}

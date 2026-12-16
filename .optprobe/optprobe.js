@@ -41145,6 +41145,950 @@ var B2U31_AR = {
 	"B2U31-34": "يمرّ على التمرين خطوة خطوة",
 	"B2U31-35": "يوزّع"
 };
+// src/data/b2u32.ts
+var B2U32 = [
+	{
+		"id": "B2U32-1",
+		"unit": "B2U32",
+		"en": "misunderstanding",
+		"pos": "اسم",
+		"sense": "the moment two people heard different sentences",
+		"ex_en": "The misunderstanding lasted a week and the argument lasted four minutes",
+		"ex_ar": "استمر سوء الفهم أسبوعًا واستمر الجدل أربع دقائق.",
+		"section": "B2U32S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-2",
+		"unit": "B2U32",
+		"en": "assume",
+		"pos": "فعل",
+		"sense": "to decide what someone meant without asking",
+		"ex_en": "I assumed the message was for me, and it was for the group",
+		"ex_ar": "افترضت أن الرسالة لي، وكانت للمجموعة.",
+		"section": "B2U32S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-3",
+		"unit": "B2U32",
+		"en": "assumption",
+		"pos": "اسم",
+		"sense": "the thing you decided without asking",
+		"ex_en": "The assumption was mine, and I defended it for six days",
+		"ex_ar": "الافتراض كان افتراضي، ودافعت عنه ستة أيام.",
+		"section": "B2U32S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-4",
+		"unit": "B2U32",
+		"en": "react",
+		"pos": "فعل",
+		"sense": "to answer before you have thought",
+		"ex_en": "I reacted to the tone and not to the sentence",
+		"ex_ar": "ردّيت على النبرة لا على الجملة.",
+		"section": "B2U32S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-5",
+		"unit": "B2U32",
+		"en": "reaction",
+		"pos": "اسم",
+		"sense": "that answer, seen from outside",
+		"ex_en": "Her reaction was the one I would have had, which made it worse",
+		"ex_ar": "كان ردّ فعلها هو ما كنت سأفعله، وهذا جعله أسوأ.",
+		"section": "B2U32S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-6",
+		"unit": "B2U32",
+		"en": "pride",
+		"pos": "اسم",
+		"sense": "the thing that stops you saying sorry first",
+		"ex_en": "His pride lasted three days and cost him two of them",
+		"ex_ar": "استمر كبرياؤه ثلاثة أيام وكلّفه يومين منها.",
+		"section": "B2U32S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-7",
+		"unit": "B2U32",
+		"en": "selfish",
+		"pos": "صفة",
+		"sense": "thinking of your own side of the story only",
+		"ex_en": "Calling someone selfish is usually the shortest way to end the conversation",
+		"ex_ar": "وصف أحدهم بالأنانية هو عادة أقصر طريق لإنهاء الحديث.",
+		"section": "B2U32S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-8",
+		"unit": "B2U32",
+		"en": "forgive",
+		"pos": "فعل",
+		"sense": "to put the thing down and stop carrying it",
+		"ex_en": "Forgive is not forget; it is deciding not to bring it up again",
+		"ex_ar": "المغفرة ليست نسيانًا؛ إنها قرار ألا تذكره مرة أخرى.",
+		"section": "B2U32S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-9",
+		"unit": "B2U32",
+		"en": "sincere",
+		"pos": "صفة",
+		"sense": "said because you mean it, not because it ends the argument",
+		"ex_en": "A sincere apology names the thing it is for",
+		"ex_ar": "الاعتذار الصادق يسمّي الشيء الذي جاء من أجله.",
+		"section": "B2U32S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-10",
+		"unit": "B2U32",
+		"en": "sincerity",
+		"pos": "اسم",
+		"sense": "the quality that makes an apology work",
+		"ex_en": "Sincerity is the only part of an apology that cannot be written for you",
+		"ex_ar": "الصدق هو الجزء الوحيد من الاعتذار الذي لا يمكن أن يكتبه أحد عنك.",
+		"section": "B2U32S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-11",
+		"unit": "B2U32",
+		"en": "guilt",
+		"pos": "اسم",
+		"sense": "what you feel when you know you were wrong",
+		"ex_en": "Guilt is useful for a day and then it becomes an excuse",
+		"ex_ar": "الشعور بالذنب مفيد ليوم واحد ثم يصبح عذرًا.",
+		"section": "B2U32S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-12",
+		"unit": "B2U32",
+		"en": "ashamed",
+		"pos": "صفة",
+		"sense": "embarrassed about what you did, not about what happened",
+		"ex_en": "I am not ashamed of the argument; I am ashamed of the sentence I chose",
+		"ex_ar": "لست خجلًا من الجدل؛ أنا خجل من الجملة التي اخترتها.",
+		"section": "B2U32S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-13",
+		"unit": "B2U32",
+		"en": "shame",
+		"pos": "اسم",
+		"sense": "the same feeling, named by the person who caused it",
+		"ex_en": "He said shame before he said sorry, and the order mattered",
+		"ex_ar": "قال \"عار\" قبل أن يقول \"آسف\"، والترتيب كان مهمًا.",
+		"section": "B2U32S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-14",
+		"unit": "B2U32",
+		"en": "embarrass",
+		"pos": "فعل",
+		"sense": "to make someone feel small in front of others",
+		"ex_en": "She did not embarrass me on purpose, which made it harder to be angry",
+		"ex_ar": "لم تُحرجني عن قصد، وهذا جعل الغضب أصعب.",
+		"section": "B2U32S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-15",
+		"unit": "B2U32",
+		"en": "distant",
+		"pos": "صفة",
+		"sense": "there in the room and not there in the conversation",
+		"ex_en": "He was distant for a week and called it being busy",
+		"ex_ar": "كان فاترًا أسبوعًا وسمّاه انشغالًا.",
+		"section": "B2U32S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-16",
+		"unit": "B2U32",
+		"en": "loyal",
+		"pos": "صفة",
+		"sense": "on their side when they are not in the room",
+		"ex_en": "Loyal is what you are in the other conversation",
+		"ex_ar": "الإخلاص هو ما تكونه في الحديث الآخر.",
+		"section": "B2U32S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-17",
+		"unit": "B2U32",
+		"en": "honesty",
+		"pos": "اسم",
+		"sense": "the thing that makes the apology possible",
+		"ex_en": "Honesty costs one bad evening and saves a year",
+		"ex_ar": "الأمانة في القول تكلّف أمسية سيئة وتوفّر سنة.",
+		"section": "B2U32S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-18",
+		"unit": "B2U32",
+		"en": "swear",
+		"pos": "فعل",
+		"sense": "to use the words that end the conversation",
+		"ex_en": "He swears when he is losing, and he was losing",
+		"ex_ar": "يشتم حين يخسر، وكان يخسر.",
+		"section": "B2U32S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-19",
+		"unit": "B2U32",
+		"en": "gossip",
+		"pos": "اسم",
+		"sense": "the story about them that they did not tell",
+		"ex_en": "The gossip reached her before the apology did",
+		"ex_ar": "وصلت النميمة إليها قبل أن يصل الاعتذار.",
+		"section": "B2U32S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-20",
+		"unit": "B2U32",
+		"en": "space",
+		"pos": "اسم",
+		"sense": "the time apart that is not the same as leaving",
+		"ex_en": "I asked for space and gave a date, because space without a date is leaving",
+		"ex_ar": "طلبت مساحة وحدّدت موعدًا، لأن المساحة بلا موعد هجران.",
+		"section": "B2U32S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-21",
+		"unit": "B2U32",
+		"en": "relationship",
+		"pos": "اسم",
+		"sense": "the thing that has to be maintained, not won",
+		"ex_en": "A relationship is maintained in the weeks when nothing happens",
+		"ex_ar": "العلاقة تُصان في الأسابيع التي لا يحدث فيها شيء.",
+		"section": "B2U32S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-22",
+		"unit": "B2U32",
+		"en": "kindness",
+		"pos": "اسم",
+		"sense": "the small thing that costs nothing and is remembered",
+		"ex_en": "Kindness is remembered longer than the argument that followed it",
+		"ex_ar": "يُذكر اللطف أطول من الجدل الذي جاء بعده.",
+		"section": "B2U32S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-23",
+		"unit": "B2U32",
+		"en": "sympathy",
+		"pos": "اسم",
+		"sense": "what you say when there is nothing to fix",
+		"ex_en": "Sympathy is not advice, and advice is what people give instead of it",
+		"ex_ar": "التعاطف ليس نصيحة، والنصيحة ما يقدّمه الناس بدلًا منه.",
+		"section": "B2U32S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-24",
+		"unit": "B2U32",
+		"en": "defend",
+		"pos": "فعل",
+		"sense": "to stand in front of someone else's mistake",
+		"ex_en": "She defended me when I was not there, and told me later",
+		"ex_ar": "دافعت عني وأنا غائب، وأخبرتني لاحقًا.",
+		"section": "B2U32S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-25",
+		"unit": "B2U32",
+		"en": "dignity",
+		"pos": "اسم",
+		"sense": "the thing you leave the other person, whatever they did",
+		"ex_en": "Leave them their dignity and you can still be friends in a month",
+		"ex_ar": "اترك لهم كرامتهم ويمكنكما أن تكونا صديقين بعد شهر.",
+		"section": "B2U32S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-26",
+		"unit": "B2U32",
+		"en": "friendship",
+		"pos": "اسم",
+		"sense": "the thing being argued about, which nobody named",
+		"ex_en": "Nobody said the word friendship, and that was the problem",
+		"ex_ar": "لم يقل أحد كلمة صداقة، وكانت هذه هي المشكلة.",
+		"section": "B2U32S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-27",
+		"unit": "B2U32",
+		"en": "betray",
+		"pos": "فعل",
+		"sense": "to break the thing that was not written down",
+		"ex_en": "He betrayed a promise nobody had made out loud",
+		"ex_ar": "خان وعدًا لم يقطعه أحد بصوت عالٍ.",
+		"section": "B2U32S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-28",
+		"unit": "B2U32",
+		"en": "joke",
+		"pos": "اسم",
+		"sense": "the sentence that is funny until it is not",
+		"ex_en": "The joke was funny the first time and a message the second",
+		"ex_ar": "كانت النكتة مضحكة أول مرة ورسالة في الثانية.",
+		"section": "B2U32S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-29",
+		"unit": "B2U32",
+		"en": "nasty",
+		"pos": "صفة",
+		"sense": "said to hurt, and dressed as honesty",
+		"ex_en": "\"I am just being honest\" is how a nasty sentence gets permission",
+		"ex_ar": "\"أنا صادق فقط\" هي طريقة الجملة اللاذعة للحصول على إذن.",
+		"section": "B2U32S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-30",
+		"unit": "B2U32",
+		"en": "warmth",
+		"pos": "اسم",
+		"sense": "what comes back when the argument is actually over",
+		"ex_en": "The warmth came back on the third day, not the first",
+		"ex_ar": "عاد الدفء في اليوم الثالث لا الأول.",
+		"section": "B2U32S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-31",
+		"unit": "B2U32",
+		"en": "understanding",
+		"pos": "اسم",
+		"sense": "the part where you can say their side correctly",
+		"ex_en": "Understanding is when you can say their side and they do not correct you",
+		"ex_ar": "التفهّم أن تقول جانبهم ولا يصحّحونك.",
+		"section": "B2U32S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-32",
+		"unit": "B2U32",
+		"en": "break up",
+		"pos": "فعل مركب",
+		"sense": "to end a relationship, said of couples and of groups",
+		"ex_en": "They broke up twice and the second time it was about a car",
+		"ex_ar": "انفصلا مرتين، وكانت الثانية بسبب سيارة.",
+		"section": "B2U32S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U32-33",
+		"unit": "B2U32",
+		"en": "put out",
+		"pos": "فعل مركب",
+		"sense": "to annoy or inconvenience someone, mildly",
+		"ex_en": "I was put out by the message, and I said so the next day",
+		"ex_ar": "تضايقت من الرسالة، وقلت ذلك في اليوم التالي.",
+		"section": "B2U32S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U32_PATTERNS = [{
+	"id": "B2U32-P1",
+	"unit": "B2U32",
+	"frame": "walk away",
+	"title_ar": "ينصرف ويترك الأمر",
+	"en": "I walked away from the argument and came back in an hour.",
+	"ar": "انصرفت عن الجدل وعدت بعد ساعة.",
+	"when_ar": "نستخدم walk away من غير مفعول بمعنى الانصراف، وwalk away from + اسم بمعنى ترك الشيء أو الخروج منه. ولا تأخذ مفعولًا مباشرًا.",
+	"examples": [
+		{
+			"en": "I walked away from the argument and came back in an hour.",
+			"ok": true
+		},
+		{
+			"en": "She walked away from the deal, which was the strong move.",
+			"ok": true
+		},
+		{
+			"en": "Walking away is not the same as giving up.",
+			"ok": true
+		},
+		{
+			"en": "I walked away the argument.",
+			"ok": false,
+			"why_ar": "walk away تأخذ from قبل الشيء: walked away from the argument"
+		},
+		{
+			"en": "I walked away of the argument.",
+			"ok": false,
+			"why_ar": "الصيغة walk away from، لا of"
+		}
+	]
+}];
+var B2U32_UNIT = {
+	"id": "B2U32",
+	"level": "B2",
+	"title_ar": "إدارة خلاف بين الأصدقاء",
+	"title_en": "Address a friendship conflict",
+	"goal_ar": "تدير خلافًا بين صديقين: تقول ما فهمته، وما تتمنى لو قلته، وأين الحدّ الآن.",
+	"vocab_ids": [
+		"B2U32-1",
+		"B2U32-2",
+		"B2U32-3",
+		"B2U32-4",
+		"B2U32-5",
+		"B2U32-6",
+		"B2U32-7",
+		"B2U32-8",
+		"B2U32-9",
+		"B2U32-10",
+		"B2U32-11",
+		"B2U32-12",
+		"B2U32-13",
+		"B2U32-14",
+		"B2U32-15",
+		"B2U32-16",
+		"B2U32-17",
+		"B2U32-18",
+		"B2U32-19",
+		"B2U32-20",
+		"B2U32-21",
+		"B2U32-22",
+		"B2U32-23",
+		"B2U32-24",
+		"B2U32-25",
+		"B2U32-26",
+		"B2U32-27",
+		"B2U32-28",
+		"B2U32-29",
+		"B2U32-30",
+		"B2U32-31",
+		"B2U32-32",
+		"B2U32-33"
+	],
+	"sections": [
+		{
+			"id": "B2U32S1",
+			"title_ar": "الخلاف",
+			"vocab_ids": [
+				"B2U32-1",
+				"B2U32-2",
+				"B2U32-3",
+				"B2U32-4",
+				"B2U32-5",
+				"B2U32-6",
+				"B2U32-7"
+			]
+		},
+		{
+			"id": "B2U32S2",
+			"title_ar": "الاعتذار",
+			"vocab_ids": [
+				"B2U32-8",
+				"B2U32-9",
+				"B2U32-10",
+				"B2U32-11",
+				"B2U32-12",
+				"B2U32-13",
+				"B2U32-14"
+			]
+		},
+		{
+			"id": "B2U32S3",
+			"title_ar": "الحدود",
+			"vocab_ids": [
+				"B2U32-15",
+				"B2U32-16",
+				"B2U32-17",
+				"B2U32-18",
+				"B2U32-19",
+				"B2U32-20"
+			]
+		},
+		{
+			"id": "B2U32S4",
+			"title_ar": "العلاقة",
+			"vocab_ids": [
+				"B2U32-21",
+				"B2U32-22",
+				"B2U32-23",
+				"B2U32-24",
+				"B2U32-25",
+				"B2U32-26"
+			]
+		},
+		{
+			"id": "B2U32S5",
+			"title_ar": "الصدق",
+			"vocab_ids": [
+				"B2U32-27",
+				"B2U32-28",
+				"B2U32-29",
+				"B2U32-30",
+				"B2U32-31",
+				"B2U32-32",
+				"B2U32-33"
+			]
+		}
+	]
+};
+// src/data/b2u32grammar.ts
+var B2U32_GRAMMAR = [{
+	"id": "B2G32",
+	"unit": "B2U32",
+	"level": "B2",
+	"order": 129,
+	"guide_before_practice": true,
+	"title_ar": "wish + الماضي التام",
+	"title_en": "wish + past perfect",
+	"rule_ar": "نستخدم wish + الماضي التام للتحسّر على شيء حدث فعلًا: I wish I had said nothing. ونستخدم wish + الماضي البسيط لما هو غير حقيقي في الحاضر: I wish I knew. ونستخدم hope + المضارع لما هو ممكن في المستقبل.",
+	"forms": [
+		{
+			"label": "تحسّر على الماضي",
+			"example": "I wish I had called before I wrote that message."
+		},
+		{
+			"label": "غير حقيقي في الحاضر",
+			"example": "I wish we were better at saying it early."
+		},
+		{
+			"label": "ممكن في المستقبل",
+			"example": "I hope she will read the second message."
+		}
+	],
+	"examples": [
+		"I wish I had called before I wrote that message.",
+		"I wish we were better at saying it early.",
+		"I hope she will read the second message."
+	],
+	"example": "I wish I had called before I wrote that message. / I wish we were better at saying it early. / I hope she will read the second message.",
+	"common_mistake_ar": "الخطأ|\nI wish I didn't say that.\nالصواب|\nI wish I hadn't said that.\n",
+	"words_used": [],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence regrets something that already happened?",
+		"options": [
+			"I wish I had answered the message the same evening.",
+			"I wish I could answer the message tonight.",
+			"I hope I can answer the message tomorrow.",
+			"I wish the message were shorter."
+		],
+		"answer": 0,
+		"why": "wish + past perfect points at an action already done."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence is about something still possible?",
+		"options": [
+			"I hope we will talk on Friday.",
+			"I wish we had talked on Friday.",
+			"I wish we were talking now.",
+			"I wish we had not waited."
+		],
+		"answer": 0,
+		"why": "hope + will is for something that can still happen."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u32dialogues.ts
+var B2U32_DIALOGUES = [
+	{
+		"id": "D189",
+		"title_ar": "الخلاف",
+		"title_en": "The argument",
+		"scene_ar": "الخميس، مقهى، وشخصان لم يتكلما أسبوعًا.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I asked you here because a week of not talking is not a plan.",
+				"ar": "طلبت أن نلتقي لأن أسبوعًا بلا كلام ليس خطة."
+			},
+			{
+				"who": "B",
+				"en": "I thought you wanted space.",
+				"ar": "ظننت أنك تريدين مساحة."
+			},
+			{
+				"who": "A",
+				"en": "I asked for space and gave you a date. The date was Tuesday.",
+				"ar": "طلبت مساحة وحدّدت موعدًا. الموعد كان الثلاثاء."
+			},
+			{
+				"who": "B",
+				"en": "I assumed the date was politeness.",
+				"ar": "افترضت أن الموعد مجاملة."
+			},
+			{
+				"who": "A",
+				"en": "That assumption cost us six days.",
+				"ar": "كلّفنا هذا الافتراض ستة أيام."
+			},
+			{
+				"who": "B",
+				"en": "Then say what actually happened, because I have my own version.",
+				"ar": "إذن قولي ما حدث فعلًا، لأن عندي نسختي."
+			},
+			{
+				"who": "A",
+				"en": "You told the group about my job before I had told my mother.",
+				"ar": "أخبرتِ المجموعة عن وظيفتي قبل أن أخبر أمي."
+			},
+			{
+				"who": "B",
+				"en": "I told them you had an interview. Not that you got it.",
+				"ar": "أخبرتهم أن لديك مقابلة. لا أنك حصلت عليها."
+			},
+			{
+				"who": "A",
+				"en": "That is the sentence you are defending?",
+				"ar": "هذه هي الجملة التي تدافعين عنها؟"
+			},
+			{
+				"who": "B",
+				"en": "That is the sentence I said.",
+				"ar": "هذه هي الجملة التي قلتها."
+			},
+			{
+				"who": "A",
+				"en": "I reacted badly and I know it.",
+				"ar": "ردّيت بشكل سيئ وأعرف ذلك."
+			},
+			{
+				"who": "B",
+				"en": "You reacted. I would have reacted worse.",
+				"ar": "ردّيتِ. كنت سأردّ أسوأ."
+			},
+			{
+				"who": "A",
+				"en": "I wish I had called you that night instead of writing it.",
+				"ar": "أتمنى لو اتصلت بك تلك الليلة بدلًا من أن أكتبها."
+			},
+			{
+				"who": "B",
+				"en": "The message is what hurt. Not the interview.",
+				"ar": "الرسالة هي التي جرحت. لا المقابلة."
+			},
+			{
+				"who": "A",
+				"en": "And the message was written to be read twice.",
+				"ar": "والرسالة كُتبت لتُقرأ مرتين."
+			},
+			{
+				"who": "B",
+				"en": "It was. And I read it four times.",
+				"ar": "كانت كذلك. وقرأتها أربع مرات."
+			},
+			{
+				"who": "A",
+				"en": "So we both did something.",
+				"ar": "إذن كلانا فعل شيئًا."
+			},
+			{
+				"who": "B",
+				"en": "Mine was gossip and yours was a nasty sentence, and neither of us is the villain.",
+				"ar": "ما فعلته نميمة وما فعلتِه جملة لاذعة، ولا أحد منا شرير."
+			},
+			{
+				"who": "A",
+				"en": "I can live with that.",
+				"ar": "أستطيع التعايش مع هذا."
+			},
+			{
+				"who": "B",
+				"en": "Then let us name the friendship before we leave, because nobody said the word all evening.",
+				"ar": "إذن لنسمّ الصداقة قبل أن نخرج، لأن أحدًا لم يقل الكلمة طول الأمسية."
+			}
+		]
+	},
+	{
+		"id": "D190",
+		"title_ar": "الاعتذار",
+		"title_en": "The apology",
+		"scene_ar": "الجمعة، ورشة، واعتذار أخطأ مرة قبل أن يصل.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I am sorry you felt that way.",
+				"ar": "آسف لأنك شعرت بهذا."
+			},
+			{
+				"who": "B",
+				"en": "Stop. That is not an apology, that is a report about my feelings.",
+				"ar": "توقف. هذا ليس اعتذارًا، هذا تقرير عن مشاعري."
+			},
+			{
+				"who": "A",
+				"en": "Fine. I am sorry I said it in front of them.",
+				"ar": "حسنًا. آسف لأنني قلته أمامهم."
+			},
+			{
+				"who": "B",
+				"en": "Better. Say what you said.",
+				"ar": "أفضل. قل ما قلته."
+			},
+			{
+				"who": "A",
+				"en": "I said you had not read the drawings.",
+				"ar": "قلت إنك لم تقرأ المخططات."
+			},
+			{
+				"who": "B",
+				"en": "And had I?",
+				"ar": "وهل قرأتها؟"
+			},
+			{
+				"who": "A",
+				"en": "No. But I said it to the room, not to you.",
+				"ar": "لا. لكنني قلته للغرفة، لا لك."
+			},
+			{
+				"who": "B",
+				"en": "That is the part that needs the apology.",
+				"ar": "هذا هو الجزء الذي يحتاج الاعتذار."
+			},
+			{
+				"who": "A",
+				"en": "I embarrassed you, and I did it to win a point.",
+				"ar": "أحرجتك، وفعلت ذلك لأكسب نقطة."
+			},
+			{
+				"who": "B",
+				"en": "Now it is sincere. It took you three attempts.",
+				"ar": "الآن هو صادق. أخذ منك ثلاث محاولات."
+			},
+			{
+				"who": "A",
+				"en": "The first two were about me.",
+				"ar": "الأولان كانا عني."
+			},
+			{
+				"who": "B",
+				"en": "They always are. That is why sincerity is the hard part.",
+				"ar": "دائمًا يكونان كذلك. لهذا الصدق هو الجزء الصعب."
+			},
+			{
+				"who": "A",
+				"en": "Do you want me to say it to them as well?",
+				"ar": "أتريد أن أقوله لهم أيضًا؟"
+			},
+			{
+				"who": "B",
+				"en": "I want you to say it to them in a way that leaves me my dignity.",
+				"ar": "أريد أن تقوله لهم بطريقة تتركني كرامتي."
+			},
+			{
+				"who": "A",
+				"en": "So not \"I was wrong about Rami\".",
+				"ar": "إذن لا \"كنت مخطئًا في رامي\"."
+			},
+			{
+				"who": "B",
+				"en": "Say what you got wrong, not who was right.",
+				"ar": "قل ما أخطأت فيه، لا من كان على حق."
+			},
+			{
+				"who": "A",
+				"en": "And the drawings?",
+				"ar": "والمخططات؟"
+			},
+			{
+				"who": "B",
+				"en": "I had not read them, and I told you so on Monday.",
+				"ar": "لم أكن قد قرأتها، وقلت لك ذلك الاثنين."
+			},
+			{
+				"who": "A",
+				"en": "I know. I was put out and I said the first thing.",
+				"ar": "أعرف. كنت متضايقًا وقلت أول شيء."
+			},
+			{
+				"who": "B",
+				"en": "Then say that on Monday to the room, and we are finished.",
+				"ar": "إذن قل ذلك الاثنين للغرفة، وننتهي."
+			},
+			{
+				"who": "A",
+				"en": "I wish I had counted to ten before I opened my mouth.",
+				"ar": "أتمنى لو عدّيت إلى عشرة قبل أن أفتح فمي."
+			}
+		]
+	},
+	{
+		"id": "D191",
+		"title_ar": "الحدود",
+		"title_en": "The boundary",
+		"scene_ar": "الأحد، مقعد في حديقة، وصداقة عليها أن تتغيّر شكلها أو تنتهي.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I am not ending this, and I am not carrying it the same way.",
+				"ar": "أنا لا أنهي هذا، ولا أحمله بالطريقة نفسها."
+			},
+			{
+				"who": "B",
+				"en": "That sounds like a boundary.",
+				"ar": "هذا يبدو كحدّ."
+			},
+			{
+				"who": "A",
+				"en": "It is. Three things, and none of them is about last week.",
+				"ar": "هو كذلك. ثلاثة أشياء، ولا واحد منها عن الأسبوع الماضي."
+			},
+			{
+				"who": "B",
+				"en": "Start with the one I will find hardest.",
+				"ar": "ابدئي بالأصعب عليّ."
+			},
+			{
+				"who": "A",
+				"en": "You tell my news before I do.",
+				"ar": "أنتِ تخبرين أخباري قبلي."
+			},
+			{
+				"who": "B",
+				"en": "I tell it because I am proud of you.",
+				"ar": "أخبر بها لأنني فخورة بك."
+			},
+			{
+				"who": "A",
+				"en": "I know. And it is still mine to tell.",
+				"ar": "أعرف. ومع ذلك تبقى لي أنا."
+			},
+			{
+				"who": "B",
+				"en": "Fine. That one is fair and I will stop.",
+				"ar": "حسنًا. هذه عادلة وسأتوقف."
+			},
+			{
+				"who": "A",
+				"en": "The second is the messages after eleven.",
+				"ar": "الثانية هي الرسائل بعد الحادية عشرة."
+			},
+			{
+				"who": "B",
+				"en": "You read them in the morning.",
+				"ar": "أنتِ تقرأينها في الصباح."
+			},
+			{
+				"who": "A",
+				"en": "I read them at three, and then I am awake.",
+				"ar": "أقرأها الثالثة، ثم أستيقظ."
+			},
+			{
+				"who": "B",
+				"en": "Then I will write them and send them in the morning.",
+				"ar": "إذن سأكتبها وأرسلها في الصباح."
+			},
+			{
+				"who": "A",
+				"en": "The third is the hardest one.",
+				"ar": "الثالثة هي الأصعب."
+			},
+			{
+				"who": "B",
+				"en": "Say it.",
+				"ar": "قوليها."
+			},
+			{
+				"who": "A",
+				"en": "When I ask for space, it is not leaving. I will give you a date.",
+				"ar": "حين أطلب مساحة، فهي ليست هجرانًا. سأعطيك موعدًا."
+			},
+			{
+				"who": "B",
+				"en": "Last week you gave me a date and I ignored it.",
+				"ar": "الأسبوع الماضي أعطيتني موعدًا وتجاهلته."
+			},
+			{
+				"who": "A",
+				"en": "You did. And that is why I am saying it in a park and not in a message.",
+				"ar": "فعلتِ. ولهذا أقوله في حديقة لا في رسالة."
+			},
+			{
+				"who": "B",
+				"en": "I was distant because I was ashamed.",
+				"ar": "كنت فاترة لأنني كنت خجلة."
+			},
+			{
+				"who": "A",
+				"en": "Ashamed of what?",
+				"ar": "خجلة من ماذا؟"
+			},
+			{
+				"who": "B",
+				"en": "Of the gossip. It reached you before my apology did.",
+				"ar": "من النميمة. وصلت إليك قبل اعتذاري."
+			},
+			{
+				"who": "A",
+				"en": "It did. And I am not asking you to be sorry forever.",
+				"ar": "وصلت. وأنا لا أطلب أن تبقي آسفة للأبد."
+			},
+			{
+				"who": "B",
+				"en": "Then I will keep the three, and you keep the date.",
+				"ar": "إذن سأحفظ الثلاثة، واحفظي أنتِ الموعد."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u32.ts
+var B2U32_AR = {
+	"B2U32-1": "سوء فهم",
+	"B2U32-2": "يفترض",
+	"B2U32-3": "افتراض",
+	"B2U32-4": "يردّ بسرعة",
+	"B2U32-5": "ردّ فعل",
+	"B2U32-6": "كبرياء",
+	"B2U32-7": "أناني",
+	"B2U32-8": "يغفر",
+	"B2U32-9": "صادق",
+	"B2U32-10": "صدق",
+	"B2U32-11": "شعور بالذنب",
+	"B2U32-12": "خجل من فعله",
+	"B2U32-13": "عار",
+	"B2U32-14": "يُحرج",
+	"B2U32-15": "فاتر",
+	"B2U32-16": "مخلص",
+	"B2U32-17": "أمانة في القول",
+	"B2U32-18": "يشتم",
+	"B2U32-19": "نميمة",
+	"B2U32-20": "مساحة",
+	"B2U32-21": "علاقة",
+	"B2U32-22": "لطف",
+	"B2U32-23": "تعاطف",
+	"B2U32-24": "يدافع",
+	"B2U32-25": "كرامة",
+	"B2U32-26": "صداقة",
+	"B2U32-27": "يخون",
+	"B2U32-28": "نكتة",
+	"B2U32-29": "لاذع",
+	"B2U32-30": "دفء",
+	"B2U32-31": "تفهّم",
+	"B2U32-32": "ينفصل",
+	"B2U32-33": "يضايق"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -68868,7 +69812,8 @@ var UNITS = [
 	B2U28,
 	B2U29,
 	B2U30,
-	B2U31
+	B2U31,
+	B2U32
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -68915,7 +69860,8 @@ var AR_FILES = {
 	B2U28: B2U28_AR,
 	B2U29: B2U29_AR,
 	B2U30: B2U30_AR,
-	B2U31: B2U31_AR
+	B2U31: B2U31_AR,
+	B2U32: B2U32_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -68973,7 +69919,8 @@ var D = {
 		B2U28_UNIT,
 		B2U29_UNIT,
 		B2U30_UNIT,
-		B2U31_UNIT
+		B2U31_UNIT,
+		B2U32_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -69024,7 +69971,8 @@ var D = {
 		...B2U28_GRAMMAR,
 		...B2U29_GRAMMAR,
 		...B2U30_GRAMMAR,
-		...B2U31_GRAMMAR
+		...B2U31_GRAMMAR,
+		...B2U32_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -69075,7 +70023,8 @@ var D = {
 		...B2U28_DIALOGUES,
 		...B2U29_DIALOGUES,
 		...B2U30_DIALOGUES,
-		...B2U31_DIALOGUES
+		...B2U31_DIALOGUES,
+		...B2U32_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -69126,7 +70075,8 @@ var D = {
 		...B2U28_PATTERNS,
 		...B2U29_PATTERNS,
 		...B2U30_PATTERNS,
-		...B2U31_PATTERNS
+		...B2U31_PATTERNS,
+		...B2U32_PATTERNS
 	]
 };
 // src/ar.ts
@@ -75155,6 +76105,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\""
 		}
 	],
+	D189: [
+		{
+			q: "In Listening 1, what did Mariam actually tell the group?",
+			options: [
+				"That Hana had got the job.",
+				"That Hana had an interview.",
+				"That Hana had told her mother.",
+				"That Hana wanted space."
+			],
+			answer: 1,
+			why: "\"I told them you had an interview. Not that you got it.\""
+		},
+		{
+			q: "In Listening 1, what hurt Mariam?",
+			options: [
+				"The message Hana wrote.",
+				"The interview.",
+				"The week of silence.",
+				"The group chat."
+			],
+			answer: 0,
+			why: "\"The message is what hurt. Not the interview.\""
+		},
+		{
+			q: "In Listening 1, what does Mariam ask Hana to do before they leave?",
+			options: [
+				"Name the friendship.",
+				"Apologise again.",
+				"Tell her mother.",
+				"Leave the group."
+			],
+			answer: 0,
+			why: "\"Let us name the friendship before we leave.\""
+		}
+	],
+	D190: [
+		{
+			q: "In Listening 2, why does Rami reject the first apology?",
+			options: [
+				"It is a report about his feelings, not an apology.",
+				"It is too late.",
+				"It does not mention the drawings.",
+				"It is said in front of the room."
+			],
+			answer: 0,
+			why: "\"That is not an apology, that is a report about my feelings.\""
+		},
+		{
+			q: "In Listening 2, what does Tarek finally admit?",
+			options: [
+				"That he had not read the drawings.",
+				"That he embarrassed Rami to win a point.",
+				"That he was wrong about the drawings.",
+				"That he had forgotten the meeting."
+			],
+			answer: 1,
+			why: "\"I embarrassed you, and I did it to win a point.\""
+		},
+		{
+			q: "In Listening 2, how does Rami want the apology made to the room?",
+			options: [
+				"Say what you got wrong, not who was right.",
+				"Say that Rami was right.",
+				"Say nothing and move on.",
+				"Say it in an email."
+			],
+			answer: 0,
+			why: "\"Say what you got wrong, not who was right.\""
+		}
+	],
+	D191: [
+		{
+			q: "In Listening 3, what is the first thing Nadia asks for?",
+			options: [
+				"That Salma stops telling her news.",
+				"That Salma stops messaging after eleven.",
+				"That space comes with a date.",
+				"That Salma apologises for the gossip."
+			],
+			answer: 0,
+			why: "\"You tell my news before I do.\""
+		},
+		{
+			q: "In Listening 3, what is the third thing Nadia asks for?",
+			options: [
+				"That Salma stops telling her news.",
+				"That Salma stops sending messages after eleven.",
+				"That space comes with a date.",
+				"That Salma apologises for the gossip."
+			],
+			answer: 2,
+			why: "\"When I ask for space, it is not leaving. I will give you a date.\""
+		},
+		{
+			q: "In Listening 3, why was Salma distant?",
+			options: [
+				"Because she was busy.",
+				"Because she was ashamed of the gossip.",
+				"Because she wanted space.",
+				"Because Nadia ignored the date."
+			],
+			answer: 1,
+			why: "\"I was distant because I was ashamed.\""
+		}
+	],
 	D186: [
 		{
 			q: "In Listening 1, why does the warm-up come first?",
@@ -76552,6 +77607,18 @@ var LISTEN_ROLES = {
 		a: "نادية",
 		b: "سلمى"
 	},
+	D189: {
+		a: "هناء",
+		b: "مريم"
+	},
+	D190: {
+		a: "طارق",
+		b: "رامي"
+	},
+	D191: {
+		a: "نادية",
+		b: "سلمى"
+	},
 	D169: {
 		a: "رامي",
 		b: "سلمى"
@@ -76752,6 +77819,9 @@ var DLG_AUDIO = {
 	D186: "/assets/D186-B5lN7xAm.mp3",
 	D187: "/assets/D187-C8QbsBu-.mp3",
 	D188: "/assets/D188-AyboSPMn.mp3",
+	D189: "/assets/D189-DNJtrqyl.mp3",
+	D190: "/assets/D190-BxkPpAAf.mp3",
+	D191: "/assets/D191-Kb3oc0fp.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -82459,6 +83529,181 @@ var B2U31_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u32exam.ts
+var B2U32_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ lasted a week and the argument lasted four minutes.",
+		"options": [
+			"misunderstanding",
+			"kindness",
+			"dignity",
+			"warmth"
+		],
+		"answer": 0,
+		"why": "A misunderstanding is the moment two people heard different sentences."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "A ___ apology names the thing it is for.",
+		"options": [
+			"sincere",
+			"distant",
+			"selfish",
+			"upset"
+		],
+		"answer": 0,
+		"why": "A sincere apology names the thing it is for."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "He said ___ before he said sorry, and the order mattered.",
+		"options": [
+			"shame",
+			"guilt",
+			"space",
+			"joke"
+		],
+		"answer": 0,
+		"why": "Shame is the same feeling named by the person who caused it, and the order matters."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ is what you are in the other conversation.",
+		"options": [
+			"Guilt",
+			"Loyal",
+			"Space",
+			"Sympathy"
+		],
+		"answer": 1,
+		"why": "Loyal is what you are in the other conversation, when they are not in the room."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ is when you can say their side and they do not correct you.",
+		"options": [
+			"Gossip",
+			"Reaction",
+			"Understanding",
+			"Sincerity"
+		],
+		"answer": 2,
+		"why": "Understanding is when you can say their side and they do not correct you."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Leave them their ___ and you can still be friends in a month.",
+		"options": [
+			"joke",
+			"guilt",
+			"dignity",
+			"friendship"
+		],
+		"answer": 2,
+		"why": "Dignity is what you leave the other person, whatever they did."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence regrets something that has already happened?",
+		"options": [
+			"I wish I had called before I wrote that message.",
+			"I wish I knew what she meant.",
+			"I hope she will read the second message.",
+			"I wish we were better at saying it early."
+		],
+		"answer": 0,
+		"why": "wish + past perfect regrets an action already done."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "“I wish we were better at saying it early.” What does this mean?",
+		"options": [
+			"We were better at it in the past.",
+			"We are not good at it now, and I regret that.",
+			"We will be better at it soon.",
+			"We said it early and it went badly."
+		],
+		"answer": 1,
+		"why": "wish + past simple is about something untrue now, and the regret is about the present."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **walk away** correctly?",
+		"options": [
+			"I walked away the argument and came back in an hour.",
+			"I walked away from the argument and came back in an hour.",
+			"I walked away of the argument and came back in an hour.",
+			"I walked away to the argument and came back in an hour."
+		],
+		"answer": 1,
+		"why": "walk away takes from before the thing: walked away from the argument."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **break up** correctly?",
+		"options": [
+			"They broke up to each other twice.",
+			"They broke up the relationship twice.",
+			"They broke up twice and the second time it was about a car.",
+			"They broke twice up."
+		],
+		"answer": 2,
+		"why": "break up is intransitive here: they broke up twice, with no object."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what did Mariam actually tell the group?",
+		"options": [
+			"That Hana had got the job.",
+			"That Hana had an interview.",
+			"That Hana had told her mother.",
+			"That Hana wanted space."
+		],
+		"answer": 1,
+		"why": "\"I told them you had an interview. Not that you got it.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, why does Rami reject the first apology?",
+		"options": [
+			"It is a report about his feelings, not an apology.",
+			"It is too late.",
+			"It does not mention the drawings.",
+			"It is said in front of the room."
+		],
+		"answer": 0,
+		"why": "\"That is not an apology, that is a report about my feelings.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what is the third thing Nadia asks for?",
+		"options": [
+			"That Salma stops telling her news.",
+			"That Salma stops sending messages after eleven.",
+			"That space comes with a date.",
+			"That Salma apologises for the gossip."
+		],
+		"answer": 2,
+		"why": "\"When I ask for space, it is not leaving. I will give you a date.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -82517,7 +83762,8 @@ var UNIT_DIALOGUE = {
 	B2U28: "D177",
 	B2U29: "D180",
 	B2U30: "D183",
-	B2U31: "D186"
+	B2U31: "D186",
+	B2U32: "D189"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -82821,6 +84067,11 @@ var UNIT_TEXTS = {
 		"D186",
 		"D187",
 		"D188"
+	],
+	B2U32: [
+		"D189",
+		"D190",
+		"D191"
 	]
 };
 // src/UnitExam.tsx
@@ -82872,6 +84123,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U32") return B2U32_EXAM.map(resolveStored);
 	if (unitId === "B2U31") return B2U31_EXAM.map(resolveStored);
 	if (unitId === "B2U30") return B2U30_EXAM.map(resolveStored);
 	if (unitId === "B2U29") return B2U29_EXAM.map(resolveStored);

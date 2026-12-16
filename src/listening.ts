@@ -1582,6 +1582,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
         { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
     ],
+    D189: [
+        { q: "In Listening 1, what did Mariam actually tell the group?", options: ["That Hana had got the job.", "That Hana had an interview.", "That Hana had told her mother.", "That Hana wanted space."], answer: 1, why: "\"I told them you had an interview. Not that you got it.\"" },
+        { q: "In Listening 1, what hurt Mariam?", options: ["The message Hana wrote.", "The interview.", "The week of silence.", "The group chat."], answer: 0, why: "\"The message is what hurt. Not the interview.\"" },
+        { q: "In Listening 1, what does Mariam ask Hana to do before they leave?", options: ["Name the friendship.", "Apologise again.", "Tell her mother.", "Leave the group."], answer: 0, why: "\"Let us name the friendship before we leave.\"" },
+    ],
+    D190: [
+        { q: "In Listening 2, why does Rami reject the first apology?", options: ["It is a report about his feelings, not an apology.", "It is too late.", "It does not mention the drawings.", "It is said in front of the room."], answer: 0, why: "\"That is not an apology, that is a report about my feelings.\"" },
+        { q: "In Listening 2, what does Tarek finally admit?", options: ["That he had not read the drawings.", "That he embarrassed Rami to win a point.", "That he was wrong about the drawings.", "That he had forgotten the meeting."], answer: 1, why: "\"I embarrassed you, and I did it to win a point.\"" },
+        { q: "In Listening 2, how does Rami want the apology made to the room?", options: ["Say what you got wrong, not who was right.", "Say that Rami was right.", "Say nothing and move on.", "Say it in an email."], answer: 0, why: "\"Say what you got wrong, not who was right.\"" },
+    ],
+    D191: [
+        { q: "In Listening 3, what is the first thing Nadia asks for?", options: ["That Salma stops telling her news.", "That Salma stops messaging after eleven.", "That space comes with a date.", "That Salma apologises for the gossip."], answer: 0, why: "\"You tell my news before I do.\"" },
+        { q: "In Listening 3, what is the third thing Nadia asks for?", options: ["That Salma stops telling her news.", "That Salma stops sending messages after eleven.", "That space comes with a date.", "That Salma apologises for the gossip."], answer: 2, why: "\"When I ask for space, it is not leaving. I will give you a date.\"" },
+        { q: "In Listening 3, why was Salma distant?", options: ["Because she was busy.", "Because she was ashamed of the gossip.", "Because she wanted space.", "Because Nadia ignored the date."], answer: 1, why: "\"I was distant because I was ashamed.\"" },
+    ],
     D186: [
         { q: "In Listening 1, why does the warm-up come first?", options: ["So that the first movement is not the injury.", "So that the room is warm.", "So that the newcomers can arrive late.", "So that the music starts on time."], answer: 0, why: "\"Eight minutes of warm-up, so that the first movement is not the injury.\"" },
         { q: "In Listening 1, what does the instructor say about correcting a newcomer?", options: ["Once properly beats five times loudly.", "She will correct her at every station.", "The mirror corrects her.", "Nobody corrects a newcomer."], answer: 0, why: "\"Once properly beats five times loudly.\"" },
@@ -1856,6 +1871,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D186: { a: 'مريم', b: 'هناء' },
     D187: { a: 'رامي', b: 'طارق' },
     D188: { a: 'نادية', b: 'سلمى' },
+    D189: { a: 'هناء', b: 'مريم' },
+    D190: { a: 'طارق', b: 'رامي' },
+    D191: { a: 'نادية', b: 'سلمى' },
     D169: { a: 'رامي', b: 'سلمى' },
     D170: { a: 'رامي', b: 'الموظّفة' },
     D123: { a: 'سلمى', b: 'يوسف' },
