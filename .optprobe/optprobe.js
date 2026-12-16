@@ -32957,22 +32957,22 @@ var B2U23_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "There is one name in Friday twice and one name in Monday none.",
-				"ar": "هناك اسم في الجمعة مرتين واسم في الاثنين ولا مرة."
+				"ar": "هناك اسم في الجمعة مرتين واسم في الاثنين غائب."
 			},
 			{
 				"who": "B",
 				"en": "The sheet was rearranged on Sunday.",
-				"ar": "أُعيد ترتيب الورقة الأحد."
+				"ar": "أُعيد ترتيب الجدول يوم الأحد."
 			},
 			{
 				"who": "A",
 				"en": "By whom?",
-				"ar": "ومن أعادها؟"
+				"ar": "ومن فعل؟"
 			},
 			{
 				"who": "B",
 				"en": "By me, and I was in a hurry.",
-				"ar": "أنا، وكنت مستعجلًا."
+				"ar": "أنا، وكنت في عجلة."
 			},
 			{
 				"who": "A",
@@ -32981,43 +32981,43 @@ var B2U23_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Then we fix the cell.",
-				"ar": "إذن نصلح الخانة."
+				"en": "Then we fix the cell, and it is a small task.",
+				"ar": "إذن نصلح الخانة، وهي مهمة صغيرة."
 			},
 			{
 				"who": "A",
-				"en": "We fix the cell and we ask the person who is covering alone.",
-				"ar": "نصلح الخانة ونسأل من يغطّي وحده."
+				"en": "It is a small task with a big night behind it.",
+				"ar": "مهمة صغيرة وراءها ليلة كبيرة."
 			},
 			{
 				"who": "B",
-				"en": "She is junior. She can do it.",
-				"ar": "هي أحدث. تستطيع ذلك."
+				"en": "She is junior, and she is eager, and eager covers a lot.",
+				"ar": "هي حديثة، وهي متحمّسة، والحماس يغطي الكثير."
 			},
 			{
 				"who": "A",
 				"en": "She is junior and she is inexperienced, and alone is a different question.",
-				"ar": "هي أحدث وقليلة الخبرة، و«وحده» سؤال آخر."
+				"ar": "هي حديثة وغير خبيرة، والوحدة مسألة أخرى."
 			},
 			{
 				"who": "B",
-				"en": "The senior person is off.",
-				"ar": "الأقدم في إجازة."
+				"en": "The senior person is off, and the senior person is the skilled one.",
+				"ar": "الشخص الأقدم في إجازة، وهو الماهر."
 			},
 			{
 				"who": "A",
-				"en": "Then I cover, and she stands in with me.",
-				"ar": "إذن أنا أغطّي، وهي تنوب معي."
+				"en": "Then I cover, and she stands in with me, and I prepare her on Thursday.",
+				"ar": "إذن أغطّي أنا، وتقف معي، وأُعدّها يوم الخميس."
 			},
 			{
 				"who": "B",
-				"en": "That is two people for one shift.",
-				"ar": "هذان شخصان لوردية واحدة."
+				"en": "That is two people for one shift, and preparation for a shift nobody pays for.",
+				"ar": "هذان شخصان لوردية واحدة، وإعداد لوردية لا يدفع أحد ثمنها."
 			},
 			{
 				"who": "A",
 				"en": "That is two people for one shift, once.",
-				"ar": "شخصان لوردية واحدة، مرة واحدة."
+				"ar": "هذان شخصان لوردية واحدة، مرة واحدة."
 			},
 			{
 				"who": "B",
@@ -33027,27 +33027,27 @@ var B2U23_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "The cost is one shift and the alternative is a night she remembers.",
-				"ar": "التكلفة وردية واحدة، والبديل ليلة تتذكّرها."
+				"ar": "التكلفة وردية واحدة، والبديل ليلة ستتذكرها."
 			},
 			{
 				"who": "B",
-				"en": "Put it in writing and I will sign it.",
-				"ar": "اكتبها وسأوقّعها."
+				"en": "Put it in writing and I will sign it, and I will praise you for it in the morning.",
+				"ar": "ضعيها كتابةً وأنا أوقّعها، وسأثني عليك صباحًا."
 			},
 			{
 				"who": "A",
 				"en": "I will put it in writing, and I will add the sentence about punctuality.",
-				"ar": "سأكتبها، وسأضيف الجملة عن الالتزام بالوقت."
+				"ar": "سأضعها كتابةً، وسأضيف الجملة عن الالتزام بالوقت."
 			},
 			{
 				"who": "B",
 				"en": "What sentence?",
-				"ar": "أيّ جملة؟"
+				"ar": "أي جملة؟"
 			},
 			{
 				"who": "A",
-				"en": "That the rota measures arrival and nothing else.",
-				"ar": "أن الجدول يقيس الحضور ولا شيء آخر."
+				"en": "That the rota measures arrival and nothing else, and that arrival is not the same as dependable.",
+				"ar": "أن الجدول يقيس الحضور ولا شيء غيره، وأن الحضور ليس مثل الاعتماد عليه."
 			},
 			{
 				"who": "B",
@@ -33066,27 +33066,27 @@ var B2U23_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Do I write it down or do I watch?",
-				"ar": "أكتبه أم أشاهد؟"
+				"ar": "أكتب أم أشاهد؟"
 			},
 			{
 				"who": "A",
 				"en": "Watch first, and write the four things you will forget.",
-				"ar": "شاهدي أولًا، واكتبي أربعة أشياء ستنسينها."
+				"ar": "شاهد أولًا، واكتب الأشياء الأربعة التي ستنساها."
 			},
 			{
 				"who": "B",
-				"en": "I am used to writing everything.",
-				"ar": "أنا معتادة على كتابة كل شيء."
+				"en": "I am used to writing everything, and my self-confidence depends on the page.",
+				"ar": "أنا معتاد على كتابة كل شيء، وثقتي بنفسي تعتمد على الورقة."
 			},
 			{
 				"who": "A",
 				"en": "Then you are used to the wrong thing.",
-				"ar": "إذن أنت معتادة على الشيء الخطأ."
+				"ar": "إذن أنت معتاد على الشيء الخطأ."
 			},
 			{
 				"who": "B",
 				"en": "How long before it feels normal?",
-				"ar": "كم قبل أن يصير الأمر طبيعيًا؟"
+				"ar": "كم من الوقت قبل أن يصير طبيعيًا؟"
 			},
 			{
 				"who": "A",
@@ -33096,12 +33096,12 @@ var B2U23_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "And the night shift?",
-				"ar": "ووردية الليل؟"
+				"ar": "والوردية الليلية؟"
 			},
 			{
 				"who": "A",
-				"en": "You get used to the hours in three weeks. You do not get used to being alone.",
-				"ar": "تتعوّدين على الساعات في ثلاثة أسابيع. ولا تتعوّدين على الوحدة."
+				"en": "You get used to the hours in three weeks, and you will be exhausted for the first of them.",
+				"ar": "تعتاد الساعات في ثلاثة أسابيع، وستكون منهكًا في أولها."
 			},
 			{
 				"who": "B",
@@ -33111,7 +33111,7 @@ var B2U23_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "You sit in with me on Friday and you take Monday.",
-				"ar": "تحضرين معي الجمعة وتتولّين الاثنين."
+				"ar": "تجلس معي الجمعة وتأخذ الاثنين."
 			},
 			{
 				"who": "B",
@@ -33120,18 +33120,18 @@ var B2U23_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The rota says Friday. I am telling you Monday.",
-				"ar": "الجدول يقول الجمعة. أنا أقول لك الاثنين."
+				"en": "The rota says Friday. I am telling you Monday, and I am telling you patiently, because you will ask twice.",
+				"ar": "الجدول يقول الجمعة. وأنا أقول لك الاثنين، وأقولها بصبر، لأنك ستسأل مرتين."
 			},
 			{
 				"who": "B",
 				"en": "Will the supervisor sign that?",
-				"ar": "هل يوقّع المشرف على ذلك؟"
+				"ar": "هل يوقّع المشرف ذلك؟"
 			},
 			{
 				"who": "A",
 				"en": "The supervisor signed it this morning, because I put it in writing.",
-				"ar": "وقّع المشرف عليها هذا الصباح، لأنني كتبتها."
+				"ar": "المشرف وقّعه هذا الصباح، لأنني وضعته كتابةً."
 			},
 			{
 				"who": "B",
@@ -33140,18 +33140,18 @@ var B2U23_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "Monday is quiet and Friday is not. You learn on quiet days.",
-				"ar": "الاثنين هادئ والجمعة ليست كذلك. تتعلّمين في الأيام الهادئة."
+				"en": "Monday is quiet and Friday is not, and quiet days are where the improvement shows.",
+				"ar": "الاثنين هادئ والجمعة ليست كذلك، وفي الأيام الهادئة يظهر التحسّن."
 			},
 			{
 				"who": "B",
 				"en": "And if it goes wrong on Monday?",
-				"ar": "وإن ساء الأمر الاثنين؟"
+				"ar": "وإن ساء شيء الاثنين؟"
 			},
 			{
 				"who": "A",
 				"en": "Then it goes wrong quietly, and quietly is the whole point.",
-				"ar": "إذن يسوء بهدوء، والهدوء هو الغرض كله."
+				"ar": "إذن يسوء بهدوء، والهدوء هو كل الفكرة."
 			},
 			{
 				"who": "B",
@@ -33160,13 +33160,13 @@ var B2U23_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "Me, and I will answer, and I will not sigh.",
-				"ar": "بي، وسأجيب، ولن أتنفّس بضيق."
+				"en": "Me, and I will answer, and I will congratulate you on the first quiet night.",
+				"ar": "بي أنا، وسأجيب، وسأهنّئك على أول ليلة هادئة."
 			},
 			{
 				"who": "B",
-				"en": "Then I am less nervous than I was an hour ago.",
-				"ar": "إذن أنا أقل توتّرًا مما كنت قبل ساعة."
+				"en": "Then I am less nervous than I was an hour ago, and I will say so confidently on Friday.",
+				"ar": "إذن أنا أقل توترًا مما كنت قبل ساعة، وسأقولها بثقة الجمعة."
 			}
 		]
 	},
@@ -33180,7 +33180,7 @@ var B2U23_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "The vacancy is yours if you want it.",
-				"ar": "الوظيفة الشاغرة لك إن أردتها."
+				"ar": "الوظيفة لك إن أردتها."
 			},
 			{
 				"who": "A",
@@ -33210,57 +33210,57 @@ var B2U23_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Full-time means the rota can rely on you.",
-				"ar": "دوام كامل يعني أن الجدول يستطيع الاعتماد عليك."
+				"ar": "الدوام الكامل يعني أن الجدول يستطيع الاعتماد عليك."
 			},
 			{
 				"who": "A",
 				"en": "The rota already relies on me, and it does not pay for it.",
-				"ar": "الجدول يعتمد عليّ أصلًا ولا يدفع ثمن ذلك."
+				"ar": "الجدول يعتمد عليّ بالفعل، ولا يدفع ثمن ذلك."
 			},
 			{
 				"who": "B",
-				"en": "Then take the post and change the rota.",
-				"ar": "إذن خذي المنصب وغيّري الجدول."
+				"en": "Then take the post and change the rota, and show some initiative while you are at it.",
+				"ar": "إذن خذي المنصب وغيّري الجدول، وأظهري بعض المبادرة وأنت في ذلك."
 			},
 			{
 				"who": "A",
-				"en": "I would be sitting in meetings instead of on the floor.",
-				"ar": "سأكون في الاجتماعات بدلًا من الأرض."
+				"en": "I would be sitting in meetings instead of on the floor, and I would be less qualified for the job I am good at.",
+				"ar": "سأجلس في الاجتماعات بدلًا من الصالة، وأصير أقل جدارة بالعمل الذي أُتقنه."
 			},
 			{
 				"who": "B",
-				"en": "That is what moving up means.",
-				"ar": "هذا هو معنى الترقّي."
+				"en": "That is what it means to move up.",
+				"ar": "هذا معنى أن تتقدّمي."
 			},
 			{
 				"who": "A",
 				"en": "I am used to the floor. I am not used to the meetings.",
-				"ar": "أنا معتادة على الأرض. ولست معتادة على الاجتماعات."
+				"ar": "أنا معتادة على الصالة. ولست معتادة على الاجتماعات."
 			},
 			{
 				"who": "B",
 				"en": "You will get used to them in a month.",
-				"ar": "ستتعوّدين عليها في شهر."
+				"ar": "ستعتادينها في شهر."
 			},
 			{
 				"who": "A",
 				"en": "Everybody says a month. The learner was told four.",
-				"ar": "الجميع يقول شهرًا. قيل للمتعلّمة أربعة."
+				"ar": "الجميع يقولون شهرًا. والمتدرّبة قيل لها أربعة."
 			},
 			{
 				"who": "B",
 				"en": "Do you want it or not?",
-				"ar": "تريدينها أم لا؟"
+				"ar": "أتريدينها أم لا؟"
 			},
 			{
 				"who": "A",
-				"en": "I want it with the floor in it.",
-				"ar": "أريدها وفيها الأرض."
+				"en": "I want it with the floor in it, and I want to work flexibly in the first month.",
+				"ar": "أريدها وفيها الصالة، وأريد أن أعمل بمرونة في الشهر الأول."
 			},
 			{
 				"who": "B",
 				"en": "The post does not come in pieces.",
-				"ar": "المنصب لا يأتي مُقطّعًا."
+				"ar": "المنصب لا يأتي قطعًا."
 			},
 			{
 				"who": "A",
@@ -33274,18 +33274,18 @@ var B2U23_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "What I am responsible for in week one, and what I am not.",
-				"ar": "ما أنا مسؤولة عنه في الأسبوع الأول، وما لست مسؤولة عنه."
+				"en": "What I am responsible for in week one, and what I am not, and how I qualify for week two.",
+				"ar": "ما أنا مسؤولة عنه في الأسبوع الأول، وما لست مسؤولة عنه، وكيف أتأهّل للأسبوع الثاني."
 			},
 			{
 				"who": "B",
-				"en": "That is a fair request.",
-				"ar": "هذا طلب عادل."
+				"en": "That is a fair request, and it is an ambitious one.",
+				"ar": "هذا طلب منصف، وهو طلب طموح."
 			},
 			{
 				"who": "A",
-				"en": "It is a thorough one, and thorough is what you are promoting.",
-				"ar": "إنه طلب شامل، والشامل هو ما ترقّينه."
+				"en": "It is a thorough one, and thorough is not irresponsible.",
+				"ar": "إنه طلب شامل، والشامل ليس غير مسؤول."
 			}
 		]
 	}
@@ -83603,24 +83603,24 @@ var LISTEN_QUESTIONS = {
 		{
 			q: "In Listening 2, why does Hana move the learner from Friday to Monday?",
 			options: [
-				"Monday is quiet, and quiet is where you learn.",
+				"Monday is quiet, and quiet is where the improvement shows.",
 				"Friday is the learner's day off.",
 				"The supervisor refused to sign Friday.",
 				"The rota changed overnight."
 			],
 			answer: 0,
-			why: "\"Monday is quiet and Friday is not. You learn on quiet days.\""
+			why: "\"Monday is quiet and Friday is not, and quiet days are where the improvement shows.\""
 		},
 		{
-			q: "What does Hana say you do not get used to?",
+			q: "What does Hana say about the night shift?",
 			options: [
-				"Being alone.",
-				"The hours.",
-				"The handover.",
-				"The writing."
+				"You get used to the hours in three weeks.",
+				"You never get used to the hours.",
+				"It is quieter than the day shift.",
+				"It is only for the senior staff."
 			],
 			answer: 0,
-			why: "\"You get used to the hours in three weeks. You do not get used to being alone.\""
+			why: "\"You get used to the hours in three weeks, and you will be exhausted for the first of them.\""
 		},
 		{
 			q: "Why did the supervisor sign the change?",
@@ -86397,9 +86397,9 @@ var DLG_AUDIO = {
 	D159: "/assets/D159-DEYVAsQc.mp3",
 	D160: "/assets/D160-BycUCm0n.mp3",
 	D161: "/assets/D161-DYDH9W03.mp3",
-	D162: "/assets/D162-CHlFsofV.mp3",
-	D163: "/assets/D163-Bnwz1F_B.mp3",
-	D164: "/assets/D164-LnKtWfhr.mp3",
+	D162: "/assets/D162-DPxYLt96.mp3",
+	D163: "/assets/D163-D74VwUhd.mp3",
+	D164: "/assets/D164-BC3u6TJj.mp3",
 	D165: "/assets/D165-B1fgXM18.mp3",
 	D166: "/assets/D166-B10q-Xt3.mp3",
 	D167: "/assets/D167-kckqXWpu.mp3",

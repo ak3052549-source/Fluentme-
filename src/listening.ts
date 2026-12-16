@@ -1558,8 +1558,8 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does Hana add to the written note?", options: ["That the rota measures arrival and nothing else.", "That the supervisor was in a hurry.", "That the shift needs two people always.", "That punctuality should not be measured."], answer: 0, why: "\"That the rota measures arrival and nothing else.\"" },
     ],
     D163: [
-        { q: "In Listening 2, why does Hana move the learner from Friday to Monday?", options: ["Monday is quiet, and quiet is where you learn.", "Friday is the learner's day off.", "The supervisor refused to sign Friday.", "The rota changed overnight."], answer: 0, why: "\"Monday is quiet and Friday is not. You learn on quiet days.\"" },
-        { q: "What does Hana say you do not get used to?", options: ["Being alone.", "The hours.", "The handover.", "The writing."], answer: 0, why: "\"You get used to the hours in three weeks. You do not get used to being alone.\"" },
+        { q: "In Listening 2, why does Hana move the learner from Friday to Monday?", options: ["Monday is quiet, and quiet is where the improvement shows.", "Friday is the learner's day off.", "The supervisor refused to sign Friday.", "The rota changed overnight."], answer: 0, why: "\"Monday is quiet and Friday is not, and quiet days are where the improvement shows.\"" },
+        { q: "What does Hana say about the night shift?", options: ["You get used to the hours in three weeks.", "You never get used to the hours.", "It is quieter than the day shift.", "It is only for the senior staff."], answer: 0, why: "\"You get used to the hours in three weeks, and you will be exhausted for the first of them.\"" },
         { q: "Why did the supervisor sign the change?", options: ["Because Hana put it in writing.", "Because the learner asked.", "Because the rota was wrong.", "Because Friday was busy."], answer: 0, why: "\"because I put it in writing.\"" },
     ],
     D164: [
