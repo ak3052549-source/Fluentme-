@@ -4,7 +4,7 @@ export const B2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ has twenty slides and the talk is ten minutes.",
+        "prompt": "Her ___ has thirty slides and no pictures at all.",
         "options": [
             "deck",
             "diagram",
@@ -30,7 +30,7 @@ export const B2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A ___ such as \"second point\" tells the room where you are.",
+        "prompt": "Saying 'on the other hand' is a ___ that warns the room of a contrast.",
         "options": [
             "signpost",
             "metaphor",
@@ -43,7 +43,7 @@ export const B2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The main ___ is that people stopped reading the leaflet.",
+        "prompt": "The ___ that surprised everyone was that older readers gave up first.",
         "options": [
             "finding",
             "statistics",
@@ -56,7 +56,7 @@ export const B2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Her ___ is calm, and the room believes her.",
+        "prompt": "Her ___ is fast and flat, so the room stops listening.",
         "options": [
             "delivery",
             "anxiety",

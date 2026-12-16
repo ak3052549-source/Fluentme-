@@ -4,7 +4,7 @@ export const B2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The council will ___ the hall with two fridges before the winter.",
+        "prompt": "The school will ___ the kitchen with two cookers before September.",
         "options": [
             "equip",
             "donate",
@@ -17,7 +17,7 @@ export const B2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "We need written ___ before we photograph a family.",
+        "prompt": "We need written ___ from a parent before a child appears in the film.",
         "options": [
             "consent",
             "policy",
@@ -30,7 +30,7 @@ export const B2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is milk, not bread.",
+        "prompt": "The ___ is flour, not sugar, so the bakery is closed.",
         "options": [
             "shortage",
             "storage",
@@ -43,7 +43,7 @@ export const B2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Half the ___ answers the leaflet.",
+        "prompt": "Most of the ___ came to the meeting about the new road.",
         "options": [
             "panel",
             "neighbourhood",

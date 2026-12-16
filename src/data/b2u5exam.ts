@@ -3,7 +3,7 @@ export const B2U5_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Are you ___ for the reduced fee, or will you pay the full amount?",
+        "prompt": "Only students living at home are ___ for the smaller grant.",
         "options": [
             "eligible",
             "compulsory",
@@ -17,7 +17,7 @@ export const B2U5_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The office needs a ___ of your diploma, because it is not in English.",
+        "prompt": "Send a ___ of the contract, because the original is in Arabic.",
         "options": [
             "clause",
             "translation",

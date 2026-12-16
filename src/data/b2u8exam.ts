@@ -4,7 +4,7 @@ export const B2U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The hall's ___ is two hundred, and we have sold two hundred and ten.",
+        "prompt": "The pool's ___ is sixty swimmers, and today ninety turned up.",
         "options": [
             "capacity",
             "interval",
@@ -17,7 +17,7 @@ export const B2U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is on every seat before the doors open.",
+        "prompt": "Leave a ___ on each chair: the programme and a map.",
         "options": [
             "handout",
             "stall",
@@ -30,7 +30,7 @@ export const B2U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Two students ___ the guests to the front rows.",
+        "prompt": "Six volunteers ___ the parents to the back rows.",
         "options": [
             "usher",
             "facilitate",
@@ -43,7 +43,7 @@ export const B2U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ paid for the lighting and the amplifier.",
+        "prompt": "The ___ covered the cost of the lights and the sound desk.",
         "options": [
             "grant",
             "register",

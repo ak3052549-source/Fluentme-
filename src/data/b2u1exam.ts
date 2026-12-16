@@ -44,7 +44,7 @@ export const B2U1_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The shop needs to ___ the damage before deciding whether a repair is worth doing.",
+        "prompt": "Before the sale, a surveyor will ___ the condition of the roof and the walls.",
         "options": [
             "dismiss",
             "underestimate",

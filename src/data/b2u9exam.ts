@@ -4,7 +4,7 @@ export const B2U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ for the keys passes to you on Monday.",
+        "prompt": "Whoever holds the till has the ___ for the money in it.",
         "options": [
             "responsibility",
             "approval",
@@ -17,7 +17,7 @@ export const B2U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "You have the ___ to sign off up to two hundred pounds.",
+        "prompt": "Only the manager has the ___ to change a rota.",
         "options": [
             "authority",
             "record",
@@ -30,7 +30,7 @@ export const B2U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Keep a ___ of every call for six months.",
+        "prompt": "Keep a ___ of every delivery, in case a customer complains.",
         "options": [
             "record",
             "overlap",
@@ -43,7 +43,7 @@ export const B2U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ answers the simple calls from the second week.",
+        "prompt": "The ___ shadows another nurse for the first month.",
         "options": [
             "trainee",
             "trainer",
@@ -56,7 +56,7 @@ export const B2U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Her ___ takes effect at the end of March.",
+        "prompt": "He handed in his ___ after eleven years in the same post.",
         "options": [
             "resignation",
             "retirement",
@@ -69,7 +69,7 @@ export const B2U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Three ___ managers left the post in two years.",
+        "prompt": "Four ___ directors ran the company in three years.",
         "options": [
             "successive",
             "temporary",

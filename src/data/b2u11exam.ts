@@ -4,7 +4,7 @@ export const B2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Their ___ is cheaper, but it leaves out the warranty.",
+        "prompt": "We read their ___ twice before answering: the price was low and the terms were not.",
         "options": [
             "proposal",
             "penalty",
@@ -17,7 +17,7 @@ export const B2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Ask for a ___ with the delivery included.",
+        "prompt": "The builder sent a ___ for the whole job, materials included.",
         "options": [
             "quotation",
             "payment",
@@ -30,7 +30,7 @@ export const B2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ for late delivery is one per cent a week.",
+        "prompt": "The ___ for paying late is two per cent a month.",
         "options": [
             "penalty",
             "incentive",
@@ -43,7 +43,7 @@ export const B2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "We made one ___: they pay in four parts instead of three.",
+        "prompt": "The only ___ we won was a later start on Mondays.",
         "options": [
             "concession",
             "agreement",
@@ -69,7 +69,7 @@ export const B2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "They agreed to ___ the deadline by ten days.",
+        "prompt": "The library let me ___ the loan for another two weeks.",
         "options": [
             "extend",
             "renew",

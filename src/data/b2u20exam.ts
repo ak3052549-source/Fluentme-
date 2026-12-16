@@ -17,7 +17,7 @@ export const B2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ says three sentences and answers none of the questions.",
+        "prompt": "The ministry issued a ___ of three sentences and answered nothing.",
         "options": [
             "statement",
             "clip",
@@ -30,7 +30,7 @@ export const B2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The headline is ___ and every word in it is true.",
+        "prompt": "The chart is ___: the line starts at ninety, not at zero.",
         "options": [
             "misleading",
             "incorrect",
@@ -69,7 +69,7 @@ export const B2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is three lines at the bottom and it undoes the front page.",
+        "prompt": "A three-line ___ at the bottom of page two undid the whole story.",
         "options": [
             "correction",
             "statement",

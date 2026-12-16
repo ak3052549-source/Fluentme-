@@ -4,7 +4,7 @@ export const B2U13_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is for small portions, not for the family size.",
+        "prompt": "In August the ___ is for cold drinks, not for soup.",
         "options": [
             "loss",
             "demand",
@@ -17,7 +17,7 @@ export const B2U13_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Our ___ on the same street has been there for twelve years, and he opens two hours after we do.",
+        "prompt": "Our ___ cuts prices on Fridays, so we lose the lunch trade.",
         "options": [
             "slogan",
             "outlet",
@@ -43,7 +43,7 @@ export const B2U13_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ wants a share of the shop, not a loan repaid.",
+        "prompt": "The ___ put in forty thousand and now wants a seat on the board.",
         "options": [
             "landlord",
             "competitor",
@@ -56,7 +56,7 @@ export const B2U13_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ found one socket and no window in the back room.",
+        "prompt": "The ___ closed the kitchen for a week because of the drains.",
         "options": [
             "loyalty",
             "inspection",
@@ -69,7 +69,7 @@ export const B2U13_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The cash ___ is the reason a busy shop can still fail.",
+        "prompt": "Watch the cash ___: a busy month can still leave you short.",
         "options": [
             "flow",
             "stock",

@@ -4,7 +4,7 @@ export const B2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is a government report, and the report is online.",
+        "prompt": "Every ___ in the essay is listed at the end.",
         "options": [
             "source",
             "index",
@@ -30,7 +30,7 @@ export const B2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Cite the ___, because the page numbers change between them.",
+        "prompt": "The second ___ adds a chapter and moves every page number.",
         "options": [
             "edition",
             "publisher",
@@ -43,7 +43,7 @@ export const B2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The website is ___: it was right twice and wrong four times.",
+        "prompt": "The blog is ___: half its figures cannot be found anywhere else.",
         "options": [
             "unreliable",
             "accurate",
@@ -56,7 +56,7 @@ export const B2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "An ___ source is one you trust because of who wrote it, not because of what it says.",
+        "prompt": "The book is ___ on this period: it is written by the man who kept the records.",
         "options": [
             "authoritative",
             "inaccurate",

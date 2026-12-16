@@ -3,7 +3,7 @@ export const B2U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "My ___ was strict about homework and late nights.",
+        "prompt": "Her ___ was quiet: no television and a lot of books.",
         "options": [
             "upbringing",
             "rehearsal",
@@ -31,7 +31,7 @@ export const B2U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "My ___ was to fly, not to teach.",
+        "prompt": "His ___ was to own a garage, not to work in an office.",
         "options": [
             "defeat",
             "scar",
@@ -45,7 +45,7 @@ export const B2U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "At fifteen I was ___, so I dyed my hair and stopped listening.",
+        "prompt": "He was ___ at school: he skipped lessons and argued with every teacher.",
         "options": [
             "youthful",
             "rebellious",

@@ -4,7 +4,7 @@ export const B2U14_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ in price was small, but the quantity sold rose sharply.",
+        "prompt": "A small ___ in price brought twice as many customers.",
         "options": [
             "peak",
             "decrease",
@@ -17,7 +17,7 @@ export const B2U14_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Fuel costs ___ every winter, and the bread follows a week later.",
+        "prompt": "Tomato prices ___ in December and nobody buys salad.",
         "options": [
             "soar",
             "recover",
@@ -30,7 +30,7 @@ export const B2U14_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Our price is ___, but our opening hours are not.",
+        "prompt": "Their quote was ___, but their delivery times were not.",
         "options": [
             "rotten",
             "canned",
@@ -43,7 +43,7 @@ export const B2U14_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ said thirty, and the till said twenty-four.",
+        "prompt": "Peel the old ___ off before you change the price on the shelf.",
         "options": [
             "crop",
             "pallet",
@@ -56,7 +56,7 @@ export const B2U14_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ delivers on Tuesdays, and only on Tuesdays.",
+        "prompt": "Our ___ holds the stock, so we order from them, not from the factory.",
         "options": [
             "distributor",
             "bakery",
@@ -69,7 +69,7 @@ export const B2U14_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ was good and the price was bad, which is the usual pair.",
+        "prompt": "The ___ was ruined by rain, and the price doubled overnight.",
         "options": [
             "crop",
             "checkout",

@@ -4,7 +4,7 @@ export const B2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "One ___ failed, and it is the cheapest one in the box.",
+        "prompt": "The motor is the only ___ we do not make ourselves.",
         "options": [
             "component",
             "standard",
@@ -17,7 +17,7 @@ export const B2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is in the design, so every unit has it.",
+        "prompt": "Engineers found a ___ that appears only in the units built after March.",
         "options": [
             "bolt",
             "flaw",
@@ -30,7 +30,7 @@ export const B2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A small ___ in the bracket makes the lid stick.",
+        "prompt": "There is a ___ in the frame where it was bent during transport.",
         "options": [
             "pump",
             "gear",
@@ -56,7 +56,7 @@ export const B2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ around the lid is fine in the lab, but water gets past it in the heat.",
+        "prompt": "Replace the ___ if water gets past the lid.",
         "options": [
             "seal",
             "engine",
@@ -69,7 +69,7 @@ export const B2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is four pages, and page three is wrong.",
+        "prompt": "Read the ___ before you press anything: the buttons are not obvious.",
         "options": [
             "manual",
             "instruction",

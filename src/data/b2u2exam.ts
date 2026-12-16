@@ -19,7 +19,7 @@ export const B2U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The roof needs ___ repairs, not a small patch.",
+        "prompt": "The repairs were ___: every room, the roof and the garden wall.",
         "options": [
             "extensive",
             "actual",
@@ -47,7 +47,7 @@ export const B2U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "There is a ___ on keeping pets in the building, so I cannot bring my cat.",
+        "prompt": "The tenancy agreement puts a ___ on subletting, so I cannot rent the second room out.",
         "options": [
             "reference",
             "lease",
@@ -61,7 +61,7 @@ export const B2U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "We ___ on Saturday, once the keys are handed over.",
+        "prompt": "The keys are ready and the van is loaded, so we ___ on Friday morning.",
         "options": [
             "move out",
             "move in",
@@ -75,7 +75,7 @@ export const B2U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The owner is happy for us to ___ shelves in the hall, as long as we send a photo first.",
+        "prompt": "The landlord agreed that we can ___ a mirror in the bathroom.",
         "options": [
             "put up",
             "move in",

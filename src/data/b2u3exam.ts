@@ -3,7 +3,7 @@ export const B2U3_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "We ___ the electricity bill three ways at the end of each month.",
+        "prompt": "The four of us ___ the cost of the van between us.",
         "options": [
             "split",
             "offend",
@@ -31,7 +31,7 @@ export const B2U3_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "I can ___ noise until eleven, but not after midnight.",
+        "prompt": "He will ___ a cold room for a week, but not a broken heater all winter.",
         "options": [
             "offend",
             "tolerate",
@@ -45,7 +45,7 @@ export const B2U3_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Leaving the front door open at night is ___ in a shared flat.",
+        "prompt": "Leaving the bins in the hall for a week is ___ in a building with children.",
         "options": [
             "neat",
             "thoughtful",

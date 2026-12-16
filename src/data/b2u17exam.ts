@@ -4,7 +4,7 @@ export const B2U17_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "This is the third ___ in six years, and the second that lasted into winter.",
+        "prompt": "The ___ lasted two summers and the wells ran dry.",
         "options": [
             "drought",
             "moisture",
@@ -17,7 +17,7 @@ export const B2U17_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ this year is a third of the average.",
+        "prompt": "The ___ in March was half of what the fields need.",
         "options": [
             "rainfall",
             "canal",
@@ -30,7 +30,7 @@ export const B2U17_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Household ___ is half the total, and agriculture is the other half.",
+        "prompt": "Water ___ per person has doubled in twenty years.",
         "options": [
             "consumption",
             "regulation",
@@ -43,7 +43,7 @@ export const B2U17_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "They ___ watering to the hours before eight.",
+        "prompt": "The council may ___ car washing to weekends.",
         "options": [
             "restrict",
             "cultivate",
@@ -56,7 +56,7 @@ export const B2U17_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ survived on half the water the wheat needed.",
+        "prompt": "Farmers planted ___ where the wheat had failed.",
         "options": [
             "barley",
             "moisture",
@@ -69,7 +69,7 @@ export const B2U17_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Water is the ___ this city has least of and spends fastest.",
+        "prompt": "Oil is the ___ the region sells and water is the one it wastes.",
         "options": [
             "resource",
             "refugee",

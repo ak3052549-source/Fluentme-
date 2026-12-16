@@ -3,7 +3,7 @@ export const B2U6_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "There is a ___ of invoices on the corner of my desk.",
+        "prompt": "There is a ___ of forms by the printer that nobody has read.",
         "options": [
             "margin",
             "stack",
@@ -16,7 +16,7 @@ export const B2U6_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "My ___ says we finish on Wednesday, not Friday.",
+        "prompt": "Our ___ says the work finishes in June, a month early.",
         "options": [
             "projection",
             "feedback",
@@ -29,7 +29,7 @@ export const B2U6_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Two of us cannot ___ with this volume alone.",
+        "prompt": "One person cannot ___ with forty calls a day.",
         "options": [
             "cope",
             "sort",
@@ -42,7 +42,7 @@ export const B2U6_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "I need a quiet week to ___ on the reports.",
+        "prompt": "I was off sick for a week, so I need tonight to ___ on the emails.",
         "options": [
             "catch up",
             "get through",
@@ -55,7 +55,7 @@ export const B2U6_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Two people left, and the rest of us cannot ___.",
+        "prompt": "Three people left the team, and the rest of us cannot ___.",
         "options": [
             "keep up",
             "put off",
@@ -68,7 +68,7 @@ export const B2U6_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "I ___ more before nine than in the whole afternoon.",
+        "prompt": "She ___ twice as many orders as the rest of the team.",
         "options": [
             "get through",
             "catch up",

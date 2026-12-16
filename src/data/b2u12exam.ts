@@ -4,7 +4,7 @@ export const B2U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Our ___ is the same every month, but the bills are not.",
+        "prompt": "Rent and food take half our ___ every month.",
         "options": [
             "debit",
             "income",
@@ -17,7 +17,7 @@ export const B2U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Keep a ___ of one month's expenses before you invest anything.",
+        "prompt": "Two months of savings acted as a ___ when the car broke down.",
         "options": [
             "pot",
             "wage",
@@ -30,7 +30,7 @@ export const B2U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "We ___ the food budget in Ramadan and spend it on visits.",
+        "prompt": "We ___ the heating bill by wearing more indoors.",
         "options": [
             "reduce",
             "repay",
@@ -43,7 +43,7 @@ export const B2U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Every ___ on the statement is small, and together they are the problem.",
+        "prompt": "Check each ___ on the statement: three of them are not yours.",
         "options": [
             "allowance",
             "pension",
@@ -56,7 +56,7 @@ export const B2U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Leaving the water running is ___, and the bill shows it.",
+        "prompt": "Running the oven for one potato is ___.",
         "options": [
             "economical",
             "wasteful",

@@ -4,7 +4,7 @@ export const B2U18_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is in the control board, and the board costs more than the machine.",
+        "prompt": "The engineer found a ___ in the wiring, not in the motor.",
         "options": [
             "fault",
             "jam",
@@ -43,7 +43,7 @@ export const B2U18_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The belt is ___ but not broken, and that is why it slips.",
+        "prompt": "The tyres are ___ and should be replaced before winter.",
         "options": [
             "worn",
             "useless",
@@ -69,7 +69,7 @@ export const B2U18_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The engineer is ___ until Thursday, and the machine is full.",
+        "prompt": "The part is ___ until Friday, so the machine stays off.",
         "options": [
             "unavailable",
             "inconvenient",

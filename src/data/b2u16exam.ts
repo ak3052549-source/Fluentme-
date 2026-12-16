@@ -4,7 +4,7 @@ export const B2U16_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is two lines, and it took a week to approve.",
+        "prompt": "A small ___ fixed the login bug overnight.",
         "options": [
             "patch",
             "sprint",
@@ -17,7 +17,7 @@ export const B2U16_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ happens only on the older phones, and only in the morning.",
+        "prompt": "The ___ came when the app tried to load a photo.",
         "options": [
             "crash",
             "warning",
@@ -30,7 +30,7 @@ export const B2U16_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "One ___ fault stops the release, and eleven small ones do not.",
+        "prompt": "Two ___ bugs held the release back for a month.",
         "options": [
             "critical",
             "compatible",
@@ -43,7 +43,7 @@ export const B2U16_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ takes twenty minutes to copy and two hours to check.",
+        "prompt": "Every customer record sits in one ___ that nobody backs up.",
         "options": [
             "database",
             "browser",
@@ -56,7 +56,7 @@ export const B2U16_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The new version is ___ with everything except the oldest phone.",
+        "prompt": "The old printer is not ___ with the new laptops.",
         "options": [
             "compatible",
             "critical",
@@ -69,7 +69,7 @@ export const B2U16_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The first line of ___ is a page, and the second is a person.",
+        "prompt": "The ___ we get from the helpdesk is one page and no phone number.",
         "options": [
             "assistance",
             "adoption",
