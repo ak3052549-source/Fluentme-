@@ -294,8 +294,8 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "We take the smallest amount that hurts, and we set it aside on the first day, and we invest it in the fund rather than the pot at home.",
-                "ar": "نأخذ أصغر مبلغ يؤلم، ونعزله في اليوم الأول، ونستثمره في الصندوق لا في حصّالة البيت."
+                "en": "We take the largest amount you will not miss, and we set it aside on the first day, and we invest it in the fund rather than the pot at home.",
+                "ar": "نأخذ أكبر مبلغ لن تفتقده، ونعزله في اليوم الأول، ونستثمره في الصندوق لا في حصّالة البيت."
             },
             {
                 "who": "A",
@@ -334,8 +334,8 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "A pot at home is a start, but it does not grow, and the only financial advice she has had is a pot at home.",
-                "ar": "الحصّالة في البيت بداية، لكنها لا تنمو، والنصيحة المالية الوحيدة التي تلقّتها هي حصّالة في البيت."
+                "en": "A pot at home is a start, but it does not grow, and it is the only financial advice anyone has given her.",
+                "ar": "الحصّالة في البيت بداية، لكنها لا تنمو، وهي النصيحة المالية الوحيدة التي قدّمها لها أحد."
             },
             {
                 "who": "A",

@@ -129,8 +129,8 @@ export const B2U20_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "And how long after that? And how did it come out that it was another city?",
-                "ar": "وبعد كم من الوقت؟ وكيف ظهر أنها مدينة أخرى؟"
+                "en": "And how did it come out that it was another city?",
+                "ar": "وكيف ظهر أنها مدينة أخرى؟"
             },
             {
                 "who": "A",
@@ -323,8 +323,8 @@ export const B2U20_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The figure went from four hundred to sixty, and that is an exaggeration in the other direction.",
-                "ar": "الرقم انتقل من أربعمئة إلى ستين، وهذه مبالغة في الاتجاه الآخر."
+                "en": "The figure went from four hundred to sixty, and the exaggeration is now bigger than the story.",
+                "ar": "الرقم انتقل من أربعمئة إلى ستين، والمبالغة الآن أكبر من الخبر."
             },
             {
                 "who": "A",

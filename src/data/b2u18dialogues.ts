@@ -159,8 +159,8 @@ export const B2U18_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "The part is not in the van. They have appointed a fitter, and we await the part for four days.",
-                "ar": "القطعة ليست في الشاحنة. عيّنوا فنّيًا، وننتظر القطعة أربعة أيام."
+                "en": "The part is not in the van. The firm has appointed a fitter to the job, and we await the part for four days.",
+                "ar": "القطعة ليست في الشاحنة. عيّنت الشركة فنّيًا للعمل، وننتظر القطعة أربعة أيام."
             },
             {
                 "who": "A",
@@ -194,8 +194,8 @@ export const B2U18_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The self-service counter at the shop has nobody at it, so I could not even ask.",
-                "ar": "منضدة الخدمة الذاتية في المتجر لا يقف عندها أحد، فلم أستطع حتى أن أسأل."
+                "en": "There was nobody at the self-service counter, so I could not even ask.",
+                "ar": "لم يكن عند منضدة الخدمة الذاتية أحد، فلم أستطع حتى أن أسأل."
             },
             {
                 "who": "C",
@@ -278,8 +278,8 @@ export const B2U18_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the visit was inconvenient for them and the fault is inconvenient for you, and neither is an emergency.",
-                "ar": "إذن كانت الزيارة غير مناسبة لهم والعطل غير مناسب لك، ولا شيء منهما طارئ."
+                "en": "Then the visit came at an inconvenient time for them and the fault is inconvenient for you, and neither is an emergency.",
+                "ar": "إذن جاءت الزيارة في وقت غير مناسب لهم والعطل غير مناسب لك، وليس أي منهما طارئًا."
             },
             {
                 "who": "A",

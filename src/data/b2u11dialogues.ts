@@ -36,8 +36,8 @@ export const B2U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "So the second pallet costs three thousand two hundred. That is not the incentive you described.",
-                "ar": "إذن المنصّة الثانية تكلّف ثلاثة آلاف ومئتين. هذا ليس الحافز الذي وصفته."
+                "en": "So the second pallet costs three thousand two hundred. That is no discount at all.",
+                "ar": "إذن المنصّة الثانية تكلّف ثلاثة آلاف ومئتين. هذا ليس خصمًا على الإطلاق."
             },
             {
                 "who": "B",

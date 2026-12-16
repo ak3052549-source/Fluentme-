@@ -199,8 +199,8 @@ export const B2U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I did not know that, and I have seen a shop close over a sign, and the loss was two months of rent.",
-                "ar": "لم أعرف ذلك، وقد رأيت متجرًا يُغلق بسبب لافتة، وكانت الخسارة إيجار شهرين."
+                "en": "I did not know that. I have seen a shop close over a sign, and the loss came to two months of rent.",
+                "ar": "لم أعرف ذلك. رأيت متجرًا يُغلق بسبب لافتة، وبلغت الخسارة إيجار شهرين."
             },
             {
                 "who": "C",
@@ -258,8 +258,8 @@ export const B2U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The advert brought eleven people, the advert cost two hundred, and the coffee came as a donation from the roaster.",
-                "ar": "الإعلان جلب أحد عشر شخصًا، والإعلان كلّف مئتين، والقهوة جاءت تبرّعًا من المحمصة."
+                "en": "The advert brought eleven people and cost two hundred, and the coffee came as a donation from the roaster.",
+                "ar": "الإعلان جلب أحد عشر شخصًا وكلّف مئتين، والقهوة جاءت تبرّعًا من المحمصة."
             },
             {
                 "who": "A",

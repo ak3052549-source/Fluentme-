@@ -224,8 +224,8 @@ export const B2U15_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The only engine on site is in the van, and the van is not part of the design.",
-                "ar": "المحرّك الوحيد في الموقع في الشاحنة، والشاحنة ليست جزءًا من التصميم."
+                "en": "The only engine on site that we did not build is in the van, and the van is not part of the design.",
+                "ar": "المحرّك الوحيد في الموقع الذي لم نصنعه في الشاحنة، والشاحنة ليست جزءًا من التصميم."
             }
         ]
     },
