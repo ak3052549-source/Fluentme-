@@ -10,7 +10,7 @@ export const B2U1_EXAM = [
             "compensation"
         ],
         "answer": 1,
-        "why": "The amount is approximate, not a final price.",
+        "why": "An estimate is a rough price given before the work is done, not a final one.",
         "asked": true
     },
     {
@@ -24,7 +24,7 @@ export const B2U1_EXAM = [
             "consistent"
         ],
         "answer": 3,
-        "why": "The two records agree.",
+        "why": "Consistent means the two records say the same thing, so nothing contradicts.",
         "asked": true
     },
     {

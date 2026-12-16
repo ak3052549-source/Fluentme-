@@ -76,7 +76,7 @@ export const B2U40_EXAM = [
             "quantifies",
             "stands"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "To endorse is to put your name to the plan in front of the people who will do it."
     },
     {

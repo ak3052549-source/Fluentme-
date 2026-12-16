@@ -39,6 +39,7 @@ for t in \
     dialogue_parity_test \
     listen_quote_test \
     exam_quote_test \
+    reason_matches_item_test \
     b2u1_pilot_test \
     placement_key_test \
     placement_test \
