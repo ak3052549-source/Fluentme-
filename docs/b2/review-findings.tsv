@@ -115,3 +115,8 @@ b2u30	exam listening 2	exam item	Replaced: asked what a spoiled paper is and ans
 b2u30	whole unit	read	35 cards with glosses and both examples, 65 lines of D183-D185 with Arabic, 13 exam items with keys: apart from the above, no finding	fixed
 b2u29	D182.11 and D182.22	content	ORDERED, in hand: the patient's wrist and elbow are to become the calf the unit injures. The text change is held until B2U29's dialogue audio is regenerated, because the gate refuses a commit whose audio was made from other inputs	open
 level	u25, u27, u28, u29, u30	pattern	REPORTED, pattern not a fix: "badly" was rendered بسوء in five units, alongside الوسادة for a financial cushion, قدر for a savings pot, الرقاع for chess boards, المحصّل for a conductor and الوقوف for parking. Each is an Arabic word that is grammatical but not the word the sense needs, which is how the Arabic in this level was produced	fixed
+b2u31	D187.7	arabic	"facing you" rendered مقابل لك; now في مواجهتك	fixed
+b2u31	D187.9	arabic	The instructor addresses a woman with خُذ; now خُذي	fixed
+b2u31	exam word 3	exam reason	Restated the prompt; now says what endurance is and where it grows	fixed
+b2u31	exam word 4	exam reason	Restated the prompt; now says what the grip is and why the weight stays light	fixed
+b2u31	whole unit	read	35 cards with glosses and both examples, 63 lines of D186-D188 with Arabic, 13 exam items with keys: apart from the above, no finding. All three listening quotes are exact	fixed

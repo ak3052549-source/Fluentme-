@@ -38,7 +38,7 @@ export const B2U31_EXAM = [
             "Nutrition"
         ],
         "answer": 0,
-        "why": "Endurance is built in the minutes nobody enjoys."
+        "why": "Endurance is how long you can keep going, and it grows in the minutes nobody enjoys."
     },
     {
         "kind": "word",
@@ -51,7 +51,7 @@ export const B2U31_EXAM = [
             "level"
         ],
         "answer": 0,
-        "why": "The grip fails before the arm does, so the weight stays light."
+        "why": "The grip is how the hand holds it, and it gives out before the arm does, so the weight stays light."
     },
     {
         "kind": "word",

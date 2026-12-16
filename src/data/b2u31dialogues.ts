@@ -151,7 +151,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Now watch. I demonstrate it facing you, so that both hands are seen, and the intermediate aerobics group does the same sequence at nine.",
-                "ar": "انظر الآن. أُؤدّيها وأنا مقابل لك، حتى تُرى اليدان، ومجموعة الأيروبيك المتوسطة تفعل التسلسل نفسه في التاسعة."
+                "ar": "انظر الآن. أُؤدّيها وأنا في مواجهتك، حتى تُرى اليدان، ومجموعة الأيروبيك المتوسطة تفعل التسلسل نفسه في التاسعة."
             },
             {
                 "who": "B",
@@ -161,7 +161,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is the shoulder, not the movement. Take the right hand to the ear, not above it.",
-                "ar": "هذا الكتف لا الحركة. خُذ اليد اليمنى إلى الأذن لا فوقها."
+                "ar": "هذا الكتف لا الحركة. خُذي اليد اليمنى إلى الأذن لا فوقها."
             },
             {
                 "who": "B",
