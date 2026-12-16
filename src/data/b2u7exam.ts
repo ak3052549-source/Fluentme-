@@ -56,7 +56,7 @@ export const B2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "She is ___ and knows the form better than I do.",
+        "prompt": "She is ___ and takes any shift we give her.",
         "options": [
             "registered",
             "flexible",

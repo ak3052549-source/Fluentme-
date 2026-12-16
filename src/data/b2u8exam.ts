@@ -123,7 +123,7 @@ export const B2U8_EXAM = [
         "en": true,
         "prompt": "Which sentence uses **sit down** correctly?",
         "options": [
-            "Sit down on the chair and wait.",
+            "Sit down you on the chair and wait.",
             "Sit down and wait for the first speech.",
             "We sit down us at seven.",
             "Sit down yourself the chair."

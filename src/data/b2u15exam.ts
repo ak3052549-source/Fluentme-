@@ -123,7 +123,7 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "Which sentence uses **put in** correctly?",
         "options": [
-            "Put in the seal a second before the trial.",
+            "Put in the seal second a before trial.",
             "Put in a second seal before the trial.",
             "We put the second seal in the trial.",
             "The second seal was put in the trial."

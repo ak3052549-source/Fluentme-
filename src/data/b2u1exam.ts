@@ -113,7 +113,7 @@ export const B2U1_EXAM = [
         "kind": "pattern",
         "patternId": "B2U1-P1",
         "en": true,
-        "prompt": "The receipt is inside your bag. You want to take it by hand, bring it outside and show it. What can you say?",
+        "prompt": "The receipt is inside your bag. You want to take it out and show it to someone. What can you say?",
         "options": [
             "I'll put the receipt into my bag.",
             "I'll pull the receipt out of my bag.",

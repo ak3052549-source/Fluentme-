@@ -30,7 +30,7 @@ export const B2U32_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "He said ___ before he said sorry, and the order mattered.",
+        "prompt": "He named the ___ before he apologised, and the order mattered.",
         "options": [
             "shame",
             "dignity",
@@ -38,20 +38,20 @@ export const B2U32_EXAM = [
             "joke"
         ],
         "answer": 0,
-        "why": "Shame is the same feeling named by the person who caused it, and the order matters."
+        "why": "Shame is the feeling the person who caused it names first, and the order matters."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ is what you are in the other conversation.",
+        "prompt": "___ means being on their side in the conversation they are not in.",
         "options": [
             "Guilt",
-            "Loyal",
+            "Loyalty",
             "Space",
             "Sympathy"
         ],
         "answer": 1,
-        "why": "Loyal is being on their side in the conversation they are not in, not in the one they hear."
+        "why": "Loyalty is being on their side in the conversation they are not in, not the one they hear."
     },
     {
         "kind": "word",

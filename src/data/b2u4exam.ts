@@ -153,7 +153,7 @@ export const B2U4_EXAM = [
   {
     "kind": "listen",
     "en": true,
-    "prompt": "In Listening 2, what does the teacher call the pupil's “bravery of a quiet kind”?",
+    "prompt": "In Listening 2, what does the teacher describe as “bravery of a quiet kind”?",
     "options": [
       "She spoke in front of the whole school.",
       "She won the assessment.",

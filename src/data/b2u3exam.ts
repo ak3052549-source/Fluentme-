@@ -153,7 +153,7 @@ export const B2U3_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, why does Youssef say he prefers that Dina knocked on his door?",
+        "prompt": "In Listening 2, why is Youssef glad that Dina knocked on his door?",
         "options": [
             "He would rather hear it from her than find another note.",
             "He did not hear the television.",

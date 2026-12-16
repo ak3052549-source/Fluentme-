@@ -108,10 +108,10 @@ export const B2U13_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Somebody comes into the shop with no appointment. What do you say?",
+        "prompt": "Somebody comes into the shop with no appointment. Which sentence describes it?",
         "options": [
             "She walked in the shop at nine.",
-            "She walked in at nine with a bag.",
+            "She walked in at nine.",
             "She walked in to the shop at nine.",
             "She walked into in the shop at nine."
         ],

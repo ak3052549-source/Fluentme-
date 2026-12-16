@@ -12,7 +12,7 @@ export const B2U12_EXAM = [
             "loan"
         ],
         "answer": 1,
-        "why": "Income is the money that comes in each month, and the bills are not."
+        "why": "Income is the money that comes in each month; the bills are what change."
     },
     {
         "kind": "word",

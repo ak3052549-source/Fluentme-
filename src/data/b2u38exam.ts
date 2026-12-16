@@ -51,7 +51,7 @@ export const B2U38_EXAM = [
             "slip"
         ],
         "answer": 0,
-        "why": "To carpool is for four people to take one car and split the fuel, which is why there are two cars."
+        "why": "To carpool is to share cars and fuel, which is why the group needs two cars and not four."
     },
     {
         "kind": "word",

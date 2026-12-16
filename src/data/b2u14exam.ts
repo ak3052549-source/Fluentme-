@@ -4,7 +4,7 @@ export const B2U14_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ was small in the price and large in the quantity sold.",
+        "prompt": "The ___ in price was small, but the quantity sold rose sharply.",
         "options": [
             "peak",
             "decrease",

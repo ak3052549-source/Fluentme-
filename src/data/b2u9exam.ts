@@ -17,7 +17,7 @@ export const B2U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "You have the ___ to sign up to two hundred pounds.",
+        "prompt": "You have the ___ to sign off up to two hundred pounds.",
         "options": [
             "authority",
             "record",
