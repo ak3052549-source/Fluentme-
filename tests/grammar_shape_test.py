@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Three shapes in a grammar box that no language check can see.
+
+The seventh pass read the grammar guide for the first time - forty boxes, no reader
+had ever opened one - and named three mechanical faults:
+
+  an exercise's key is not one of its options;
+  an exercise's key repeats one of the box's own examples word for word, so the
+      exercise tests remembering the example rather than the structure;
+  a form line is the same sentence as an example line, which means the learner never
+      sees the pattern written as a pattern, only three labelled examples.
+
+The third is real in all forty boxes and it is a content decision, not a slip: it is
+recorded in docs/b2/grammar-form-shared.tsv as a baseline that may only shrink, so a
+box that gets worse fails here and a box that gets fixed lowers the number.
+
+    python3 tests/grammar_shape_test.py [--list]
+"""
+import io
+import json
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+DATA = os.path.join(ROOT, 'src', 'data')
+BASELINE = os.path.join(ROOT, 'docs', 'b2', 'grammar-form-shared.tsv')
+
+
+def payload(path):
+    s = io.open(path, encoding='utf-8').read()
+    return json.JSONDecoder().raw_decode(s[s.index('['):])[0]
+
+
+def boxes():
+    for n in range(1, 41):
+        path = os.path.join(DATA, 'b2u%dgrammar.ts' % n)
+        if os.path.exists(path):
+            for g in payload(path):
+                yield g
+
+
+def baseline():
+    out = {}
+    if not os.path.exists(BASELINE):
+        return out
+    for line in io.open(BASELINE, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        p = line.rstrip('\n').split('\t')
+        if len(p) >= 2 and p[0] != 'box':
+            out[p[0]] = int(p[1])
+    return out
+
+
+def main():
+    listing = '--list' in sys.argv
+    base = baseline()
+    bad_key, repeated, worse = [], [], []
+    shared_total = 0
+    for g in boxes():
+        examples = [e.strip().lower() for e in (g.get('examples') or [])]
+        for i, ex in enumerate(g.get('exercises') or [], 1):
+            opts = ex.get('options') or []
+            ans = ex.get('answer')
+            if not isinstance(ans, int) or not 0 <= ans < len(opts):
+                bad_key.append((g['id'], i))
+                continue
+            if opts[ans].strip().lower() in examples:
+                repeated.append((g['id'], i, opts[ans]))
+        forms = [(f.get('example') or '').strip().lower() for f in (g.get('forms') or [])]
+        shared = len([f for f in forms if f and f in examples])
+        shared_total += shared
+        allowed = base.get(g['id'], 0)
+        if shared > allowed:
+            worse.append((g['id'], shared, allowed))
+    if listing:
+        for gid, i, key in repeated:
+            print('repeated key %s exercise %d: %s' % (gid, i, key))
+        for gid, shared, allowed in worse:
+            print('worse %s: %d form lines repeat an example, baseline %d'
+                  % (gid, shared, allowed))
+    if bad_key:
+        print('grammar_shape_test: %d exercise key(s) are not one of their options: %s'
+              % (len(bad_key), bad_key[:6]))
+        return 1
+    if repeated:
+        print('grammar_shape_test: %d exercise key(s) repeat the box\'s own example: %s'
+              % (len(repeated), ', '.join('%s ex%d' % (r[0], r[1]) for r in repeated)))
+        return 1
+    if worse:
+        print('grammar_shape_test: %d box(es) repeat more form lines than their baseline: %s'
+              % (len(worse), ', '.join('%s %d>%d' % w for w in worse)))
+        return 1
+    print('grammar_shape_test: 40 boxes, every key is an option, no key repeats an '
+          'example, and %d form lines still double an example (the recorded baseline)'
+          % shared_total)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

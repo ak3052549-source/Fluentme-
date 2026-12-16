@@ -1,0 +1,44 @@
+# box	form lines that repeat an example line
+# A form line and an example line carrying the same sentence means the learner
+# never sees the pattern as a pattern. This baseline may only shrink.
+box	count
+B2G1	3
+B2G2	3
+B2G3	3
+B2G4	3
+B2G5	3
+B2G6	3
+B2G7	3
+B2G8	3
+B2G9	3
+B2G10	3
+B2G11	3
+B2G12	3
+B2G13	3
+B2G14	3
+B2G15	3
+B2G16	3
+B2G17	3
+B2G18	3
+B2G19	3
+B2G20	3
+B2G21	3
+B2G22	3
+B2G23	3
+B2G24	3
+B2G25	3
+B2G26	3
+B2G27	3
+B2G28	3
+B2G29	3
+B2G30	3
+B2G31	3
+B2G32	3
+B2G33	3
+B2G34	3
+B2G35	3
+B2G36	3
+B2G37	3
+B2G38	3
+B2G39	3
+B2G40	3

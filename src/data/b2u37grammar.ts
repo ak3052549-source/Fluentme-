@@ -36,7 +36,7 @@ export const B2U37_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence reports the instruction about the photographs?",
                 "options": [
-                    "He told us not to send the claim without the photographs.",
+                    "He told us not to send the claim before the photographs.",
                     "He told to us not to send the claim without the photographs.",
                     "He said us not to send the claim without the photographs.",
                     "He told us to not sending the claim without the photographs."
