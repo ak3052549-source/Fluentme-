@@ -39659,7 +39659,7 @@ var B2U30 = [
 		"pos": "اسم",
 		"sense": "the specific reason a person says no",
 		"ex_en": "The objection was about the trees, and the answer was about the parking",
-		"ex_ar": "كان الاعتراض على الأشجار، وكان الجواب عن الوقوف.",
+		"ex_ar": "كان الاعتراض على الأشجار، وكان الجواب عن موقف السيارات.",
 		"section": "B2U30S3",
 		"src": "open-profile-selection"
 	},
@@ -39835,7 +39835,7 @@ var B2U30 = [
 		"pos": "فعل مركب",
 		"sense": "to end in a particular way, after the arguing",
 		"ex_en": "The plan worked out cheaper than the car park, which is why it passed",
-		"ex_ar": "انتهت الخطة أرخص من الموقف، ولهذا مرّت.",
+		"ex_ar": "تبيّن أن الخطة أرخص من الموقف، ولهذا مرّت.",
 		"section": "B2U30S5",
 		"src": "open-profile-selection"
 	}
@@ -40067,7 +40067,7 @@ var B2U30_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Then the letter was badly written.",
-				"ar": "إذن الخطاب كُتب بسوء."
+				"ar": "إذن الخطاب كُتب على نحو سيّئ."
 			},
 			{
 				"who": "B",
@@ -40360,7 +40360,7 @@ var B2U30_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "It is not stupid. It is the only power the minority has, and the lobby outside the meeting is the rest of it.",
-				"ar": "ليس غبيًا. إنها القوة الوحيدة التي تملكها الأقلية، والضغط خارج الاجتماع بقيتها."
+				"ar": "ليس غبيًا. إنها القوة الوحيدة التي تملكها الأقلية، وجماعة الضغط خارج الاجتماع بقيتها."
 			},
 			{
 				"who": "B",
@@ -40426,7 +40426,7 @@ var B2U30_AR = {
 	"B2U30-32": "متحدث",
 	"B2U30-33": "يجاهر بالقول",
 	"B2U30-34": "يحضر",
-	"B2U30-35": "ينتهي إلى"
+	"B2U30-35": "يتبيّن"
 };
 // src/data/b2u31.ts
 var B2U31 = [
@@ -92212,15 +92212,15 @@ var B2U30_EXAM = [
 	{
 		"kind": "listen",
 		"en": true,
-		"prompt": "In Listening 2, what does Salma say a spoiled paper is?",
+		"prompt": "In Listening 2, what happens to a spoiled paper?",
 		"options": [
-			"A paper nobody counts.",
-			"A number the candidates have to explain.",
-			"A vote for neither candidate that is thrown away.",
-			"A mistake by the voter."
+			"It is counted.",
+			"It is thrown away.",
+			"It goes into the second box.",
+			"It is checked by the printer."
 		],
-		"answer": 1,
-		"why": "\"A spoiled paper is a number they have to explain.\"",
+		"answer": 0,
+		"why": "\"It counts as a spoiled paper, and a spoiled paper is counted.\"",
 		"listenIndex": 2
 	},
 	{

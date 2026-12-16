@@ -148,15 +148,15 @@ export const B2U30_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does Salma say a spoiled paper is?",
+        "prompt": "In Listening 2, what happens to a spoiled paper?",
         "options": [
-            "A paper nobody counts.",
-            "A number the candidates have to explain.",
-            "A vote for neither candidate that is thrown away.",
-            "A mistake by the voter."
+            "It is counted.",
+            "It is thrown away.",
+            "It goes into the second box.",
+            "It is checked by the printer."
         ],
-        "answer": 1,
-        "why": "\"A spoiled paper is a number they have to explain.\"",
+        "answer": 0,
+        "why": "\"It counts as a spoiled paper, and a spoiled paper is counted.\"",
         "listenIndex": 2
     },
     {

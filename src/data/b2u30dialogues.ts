@@ -22,7 +22,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then the letter was badly written.",
-                "ar": "إذن الخطاب كُتب بسوء."
+                "ar": "إذن الخطاب كُتب على نحو سيّئ."
             },
             {
                 "who": "B",
@@ -315,7 +315,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is not stupid. It is the only power the minority has, and the lobby outside the meeting is the rest of it.",
-                "ar": "ليس غبيًا. إنها القوة الوحيدة التي تملكها الأقلية، والضغط خارج الاجتماع بقيتها."
+                "ar": "ليس غبيًا. إنها القوة الوحيدة التي تملكها الأقلية، وجماعة الضغط خارج الاجتماع بقيتها."
             },
             {
                 "who": "B",

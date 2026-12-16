@@ -107,3 +107,9 @@ b2u29	D182.5	arabic	"do them badly" rendered بسوء; now على نحو سيّ�
 b2u29	exam listening 2	exam reason	Quoted "Damaged arrives at once and stays"; the line says "What is damaged arrives at once and stays". Now quotes it	fixed
 b2u29	D182.11 and D182.22	content	REPORTED, open: the unit's injury is a torn calf, but D182 gives the patient an aching wrist on the run and an elbow that will heal on its own. Not changed, it alters what the dialogue says about the injury	open
 b2u29	whole unit	read	35 cards with glosses and both examples, 64 lines of D180-D182 with Arabic, 12 exam items with keys: apart from the above, no finding	fixed
+b2u30	B2U30-19	arabic	"the answer was about the parking" rendered عن الوقوف (the standing); now عن موقف السيارات	fixed
+b2u30	B2U30-35	arabic	"the plan worked out cheaper" rendered انتهت الخطة أرخص (the plan ended cheaper); now تبيّن أن الخطة أرخص	fixed
+b2u30	D183.3	arabic	"the letter was badly written" rendered كُتب بسوء; now على نحو سيّئ	fixed
+b2u30	D185.17	arabic	"the lobby outside the meeting" rendered الضغط (pressure); now جماعة الضغط	fixed
+b2u30	exam listening 2	exam item	Replaced: asked what a spoiled paper is and answered "a number the candidates have to explain", which no line says. The line says a spoiled paper is counted. Now asks what happens to one, answer "It is counted", quoted from D184.8	fixed
+b2u30	whole unit	read	35 cards with glosses and both examples, 65 lines of D183-D185 with Arabic, 13 exam items with keys: apart from the above, no finding	fixed

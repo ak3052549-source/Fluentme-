@@ -206,7 +206,7 @@ export const B2U30 = [
         "pos": "اسم",
         "sense": "the specific reason a person says no",
         "ex_en": "The objection was about the trees, and the answer was about the parking",
-        "ex_ar": "كان الاعتراض على الأشجار، وكان الجواب عن الوقوف.",
+        "ex_ar": "كان الاعتراض على الأشجار، وكان الجواب عن موقف السيارات.",
         "section": "B2U30S3",
         "src": "open-profile-selection"
     },
@@ -382,7 +382,7 @@ export const B2U30 = [
         "pos": "فعل مركب",
         "sense": "to end in a particular way, after the arguing",
         "ex_en": "The plan worked out cheaper than the car park, which is why it passed",
-        "ex_ar": "انتهت الخطة أرخص من الموقف، ولهذا مرّت.",
+        "ex_ar": "تبيّن أن الخطة أرخص من الموقف، ولهذا مرّت.",
         "section": "B2U30S5",
         "src": "open-profile-selection"
     }
