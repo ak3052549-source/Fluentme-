@@ -21,8 +21,8 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "As the interviewer, let me put a challenging question to you. When did you know?",
-                "ar": "بصفتي من يُجري المقابلة، اسمح لي أن أطرح عليك سؤالًا صعبًا. متى عرفتم؟"
+                "en": "The interviewer's job is to ask the challenging one, so here it is. When did you know?",
+                "ar": "عمل من يُجري المقابلة أن يطرح السؤال الصعب، فها هو. متى عرفتم؟"
             },
             {
                 "who": "B",
@@ -120,8 +120,8 @@ export const B2U21_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "I am the correspondent on this file, and I have covered it for nine years. I have the letter.",
-                "ar": "أنا المراسل المكلّف بهذا الملف، وقد تابعته تسع سنوات. ومعي الخطاب."
+                "en": "Nine years on this file as its correspondent, and I have the letter.",
+                "ar": "تسع سنوات على هذا الملف مراسلًا له، ومعي الخطاب."
             },
             {
                 "who": "B",
