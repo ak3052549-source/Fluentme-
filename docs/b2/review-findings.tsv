@@ -104,7 +104,7 @@ b2u29	B2U29-6	arabic	bandage glossed رباط, which is a ligament, in the gloss
 b2u29	B2U29-2	arabic	injure glossed يُصاب (to be injured) and its example turned the active sentence passive and dropped the subject; now يُصيب and أصاب الركبة نفسها مرتين	fixed
 b2u29	D182.5	arabic	"do them badly" rendered بسوء; now على نحو سيّئ	fixed
 b2u29	exam listening 2	exam reason	Quoted "Damaged arrives at once and stays"; the line says "What is damaged arrives at once and stays". Now quotes it	fixed
-b2u29	D182.11 and D182.22	content	REPORTED, open: the unit's injury is a torn calf, but D182 gives the patient an aching wrist on the run and an elbow that will heal on its own. Not changed, it alters what the dialogue says about the injury	open
+b2u29	D182.11 and D182.22	content	Fixed as ordered: the calf is the injury that aches and heals now, and the wrist and elbow stay in the dialogue as the small separate complaints they are (the wrist from carrying the water, the elbow from the desk), so the two cards keep their context. Three lines re-recorded, the dialogue reassembled (87.05s computed, 87.05s measured), the audio key restamped and coverage back to 0 unmet	fixed
 b2u29	whole unit	read	35 cards with glosses and both examples, 64 lines of D180-D182 with Arabic, 12 exam items with keys: apart from the above, no finding	fixed
 b2u30	B2U30-19	arabic	"the answer was about the parking" rendered عن الوقوف (the standing); now عن موقف السيارات	fixed
 b2u30	B2U30-35	arabic	"the plan worked out cheaper" rendered انتهت الخطة أرخص (the plan ended cheaper); now تبيّن أن الخطة أرخص	fixed

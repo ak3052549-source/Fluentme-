@@ -284,8 +284,8 @@ export const B2U29_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Four kilometres, and the wrist ached on the last one.",
-                "ar": "أربعة كيلومترات، والرسغ آلمني في الأخير."
+                "en": "Four kilometres, and the calf ached on the last one.",
+                "ar": "أربعة كيلومترات، والساق آلمتني في الأخير."
             },
             {
                 "who": "B",
@@ -294,8 +294,8 @@ export const B2U29_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I felt good.",
-                "ar": "شعرت أنني بخير."
+                "en": "I felt good. Only the wrist complained, from carrying the water.",
+                "ar": "شعرت أنني بخير. الرسغ وحده اشتكى، من حمل الماء."
             },
             {
                 "who": "B",
@@ -339,8 +339,8 @@ export const B2U29_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "For as long as you want to run. You came through the six weeks, and the elbow will heal on its own.",
-                "ar": "ما دمت تريدين الجري. لقد تجاوزتِ الأسابيع الستة، والكوع سيشفى وحده."
+                "en": "For as long as you want to run. You came through the six weeks, and the calf will heal on its own. The elbow is from the desk, not from the running.",
+                "ar": "ما دمت تريدين الجري. لقد تجاوزتِ الأسابيع الستة، والساق ستشفى وحدها. والكوع من المكتب لا من الجري."
             }
         ]
     }
