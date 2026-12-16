@@ -206,7 +206,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "B",
                 "en": "My writing is competent, but I am slower when people speak quickly.",
-                "ar": "كتابتي كفء، لكنني أبطأ عندما يتحدث الناس بسرعة."
+                "ar": "كتابتي كفؤة، لكنني أبطأ عندما يتحدث الناس بسرعة."
             },
             {
                 "who": "A",
@@ -325,7 +325,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Good, if you attend and if you are competent in writing by March.",
-                "ar": "جيد، إن حضرت وإن كنت كفء في الكتابة بحلول مارس."
+                "ar": "جيد، إن حضرت وإن كنت كفؤًا في الكتابة بحلول مارس."
             },
             {
                 "who": "B",

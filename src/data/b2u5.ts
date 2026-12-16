@@ -162,7 +162,7 @@ export const B2U5 = [
         "pos": "اسم",
         "sense": "an official piece of advice about how to do something",
         "ex_en": "The guidelines say to apply two weeks before the start.",
-        "ex_ar": "تقول الإرشادات كإرشاد رسمي أن نقدّم قبل أسبوعين من البداية.",
+        "ex_ar": "تنصّ الإرشادات على أن نقدّم قبل أسبوعين من البداية.",
         "section": "B2U5S3",
         "src": "open-profile-selection"
     },

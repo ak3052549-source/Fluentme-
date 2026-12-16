@@ -14692,7 +14692,7 @@ var B2U5 = [
 		"pos": "اسم",
 		"sense": "an official piece of advice about how to do something",
 		"ex_en": "The guidelines say to apply two weeks before the start.",
-		"ex_ar": "تقول الإرشادات كإرشاد رسمي أن نقدّم قبل أسبوعين من البداية.",
+		"ex_ar": "تنصّ الإرشادات على أن نقدّم قبل أسبوعين من البداية.",
 		"section": "B2U5S3",
 		"src": "open-profile-selection"
 	},
@@ -15369,7 +15369,7 @@ var B2U5_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "My writing is competent, but I am slower when people speak quickly.",
-				"ar": "كتابتي كفء، لكنني أبطأ عندما يتحدث الناس بسرعة."
+				"ar": "كتابتي كفؤة، لكنني أبطأ عندما يتحدث الناس بسرعة."
 			},
 			{
 				"who": "A",
@@ -15488,7 +15488,7 @@ var B2U5_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Good, if you attend and if you are competent in writing by March.",
-				"ar": "جيد، إن حضرت وإن كنت كفء في الكتابة بحلول مارس."
+				"ar": "جيد، إن حضرت وإن كنت كفؤًا في الكتابة بحلول مارس."
 			},
 			{
 				"who": "B",
