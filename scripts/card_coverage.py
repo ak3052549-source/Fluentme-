@@ -77,6 +77,34 @@ def other_texts(unit):
     return texts
 
 
+def pathmap_texts():
+    """UNIT_TEXTS from src/pathmap.ts: which texts each unit carries, in order.
+
+    The file is TypeScript with bare keys and single quotes, so it is read with a
+    pattern rather than as JSON. A parse that quietly returned nothing is what let
+    the A1 scripts sit unread while their cards were reported unmet.
+    """
+    path = os.path.join(ROOT, 'src', 'pathmap.ts')
+    if not os.path.exists(path):
+        return {}
+    text = open(path, encoding='utf-8').read()
+    i = text.find('export const UNIT_TEXTS')
+    if i < 0:
+        return {}
+    out, depth = {}, 0
+    for line in text[i:].splitlines():
+        if depth == 0:
+            if '{' in line:
+                depth = 1
+            continue
+        m = re.match(r"\s*([A-Z0-9]+)\s*:\s*\[([^\]]*)\]", line)
+        if m:
+            out[m.group(1)] = re.findall(r"['\"]([A-Z]+\d+)['\"]", m.group(2))
+        if '};' in line:
+            break
+    return out
+
+
 def core_texts(unit):
     """The A1 units keep their scripts and grammar in one CORE object.
 
@@ -89,10 +117,15 @@ def core_texts(unit):
     core = load_ts(path)
     label = 'U' + unit[1:]
     found = []
+    # A1's dialogues carry no `unit` field of their own: which unit carries which
+    # text is decided in src/pathmap.ts. Reading only the field credited none of
+    # them, so every A1 card looked unmet when its script was sitting in CORE and
+    # on the unit's path. The path is the authority for A1, as it is for the app.
+    wanted = set(pathmap_texts().get(label, []))
 
     def walk(node):
         if isinstance(node, dict):
-            if node.get('unit') == label:
+            if node.get('unit') == label or (wanted and node.get('id') in wanted):
                 stack = [node]
                 while stack:
                     cur = stack.pop()
@@ -124,7 +157,12 @@ def has_script(unit):
     a rule they were never built for. Those units are reported apart, by name and
     with their count, so nobody has to rediscover this from the number.
     """
-    return os.path.exists(os.path.join(DATA, unit + 'dialogues.ts'))
+    if os.path.exists(os.path.join(DATA, unit + 'dialogues.ts')):
+        return True
+    # A1 keeps its scripts in CORE and says which unit carries which in the
+    # pathmap. A unit on a path with a text has a script, wherever the file lives.
+    label = 'U' + unit[1:] if re.fullmatch(r'u\d+', unit) else unit
+    return bool(pathmap_texts().get(label))
 
 
 def homes(unit):

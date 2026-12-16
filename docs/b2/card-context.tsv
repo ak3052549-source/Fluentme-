@@ -1,6 +1,6 @@
 # Snapshot of the coverage tool, not an authority. Regenerate with
 # python3 tests/card_context_test.py --write-baseline; the gate fails
-# when this file and the tool disagree. Written at 2026-12-16 11:21 from 854e476.
+# when this file and the tool disagree. Written at 2026-12-16 11:27 from 8e3a352.
 unit	cards	unmet	unmet_cards
 a2u1	44	0	
 a2u2	44	0	
@@ -59,12 +59,12 @@ b2u6	35	2	backup, cope
 b2u7	36	0	
 b2u8	35	7	closure, facilities, display, security, facilitate, permit, slide
 b2u9	35	8	function, leadership, administration, administrative, delegate, teammate, absence, superior
-u1	20	11	hello, hi, good morning, good evening, goodbye, excuse me, welcome, name, live, work, job
+u1	20	7	hi, good morning, good evening, goodbye, excuse me, live, job
 u2	20	7	daughter, wife, husband, grandfather, grandmother, parents, siblings
-u3	16	5	money, price, week, month, year
-u4	23	9	meat, chicken, egg, cheese, juice, apple, soup, hungry, delicious
-u5	20	3	light, inside, outside
-u6	20	11	t-shirt, trousers, dress, hat, size, colour, white, pay, cost, shop, change
-u7	18	14	head, hand, eye, stomach, tooth, back, pain, doctor, pharmacy, sad, angry, afraid, help, feel
-u8	28	20	teacher, school, book, pen, learn, office, bus, train, ticket, car, street, left, right, near, travel, airport, at the moment, last night, next month, arrive
-u9	21	8	born, everyone, somebody, whose, how many, how much, how often, a lot of
+u3	16	3	money, week, year
+u4	23	8	meat, egg, cheese, juice, apple, soup, hungry, delicious
+u5	20	1	inside
+u6	20	7	t-shirt, trousers, dress, hat, colour, white, change
+u7	18	11	head, hand, eye, stomach, tooth, back, pain, sad, angry, afraid, help
+u8	28	12	teacher, pen, learn, train, car, street, right, travel, at the moment, last night, next month, arrive
+u9	21	7	born, everyone, somebody, whose, how many, how often, a lot of

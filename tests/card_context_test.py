@@ -146,9 +146,15 @@ def main():
     scripted = [r for r in rows if C.has_script(r[0])]
     scriptless = [r for r in rows if not C.has_script(r[0])]
     on_disk = len([f for f in os.listdir(DATA) if f.endswith('dialogues.ts')])
-    if len(scripted) != on_disk:
-        print('FAIL %d unit(s) counted as having a script, but %d dialogues files exist'
-              % (len(scripted), on_disk))
+    file_backed = len([r for r in scripted
+                       if os.path.exists(os.path.join(DATA, r[0] + 'dialogues.ts'))])
+    if file_backed != on_disk:
+        print('FAIL %d unit(s) counted as file-backed, but %d dialogues files exist'
+              % (file_backed, on_disk))
+        return 1
+    carried = len([r for r in scripted if not os.path.exists(os.path.join(DATA, r[0] + 'dialogues.ts'))])
+    if carried != len(C.pathmap_texts()) - on_disk and carried == 0:
+        print('FAIL no unit is credited with a script carried on the pathmap')
         return 1
     total = sum(len(r[2]) for r in scripted)
     cards = sum(r[1] for r in rows)
