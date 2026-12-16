@@ -164,7 +164,7 @@ export const B2U12_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the adviser ask the first woman to do first?",
+        "prompt": "In Listening 3, what does the adviser ask the customer to do first?",
         "options": [
             "Open the account and pay five hundred.",
             "Close the pot at home.",

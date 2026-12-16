@@ -150,7 +150,7 @@ export const B2U20_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, how does the first woman know the video is not from here?",
+        "prompt": "In Listening 2, how does the woman who checked the footage know it is not from here?",
         "options": [
             "The shadows are two hours out and the ground is dry after rain.",
             "The account has no name on it and was created only this week.",

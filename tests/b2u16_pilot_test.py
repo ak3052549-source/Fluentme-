@@ -35,7 +35,7 @@ def check(no_audio):
     expected = {'word': 6, 'grammar': 2, 'pattern': 2, 'listen': 3}
 
     assert len(words) == 35, len(words)
-    assert sum(w['pos'] == 'فعل مركب' for w in words) == 3
+    assert sum(w['pos'] == 'فعل مركب' for w in words) == 4
     assert len({w['id'] for w in words}) == 35
     assert len({canonical(w['en']) for w in words}) == 35
     # The meaning lives in the language file, keyed by card id, and every card

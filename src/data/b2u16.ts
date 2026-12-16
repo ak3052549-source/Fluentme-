@@ -335,7 +335,7 @@ export const B2U16 = [
         "id": "B2U16-31",
         "unit": "B2U16",
         "en": "speed up",
-        "pos": "فعل",
+        "pos": "فعل مركب",
         "sense": "make something happen faster",
         "ex_en": "We speed up the check by running it on the copy, not on the live data.",
         "ex_ar": "نعجّل الفحص بتشغيله على النسخة، لا على البيانات الحيّة.",

@@ -38,7 +38,7 @@ def check(no_audio):
 
     assert len(words) == 35, len(words)
     # This spine gives the unit two phrasal cards, not three.
-    assert sum(w['pos'] == 'فعل مركب' for w in words) == 3
+    assert sum(w['pos'] == 'فعل مركب' for w in words) == 4
     assert len({w['id'] for w in words}) == 35
     assert len({canonical(w['en']) for w in words}) == 35
     # The meaning lives in the language file, keyed by card id, and every card

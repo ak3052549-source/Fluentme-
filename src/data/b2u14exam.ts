@@ -150,7 +150,7 @@ export const B2U14_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what does the first woman say is the real problem with the stock?",
+        "prompt": "In Listening 2, what does the shop owner say is the real problem with the stock?",
         "options": [
             "The quantity on the shelf.",
             "The distributor's delivery day.",
