@@ -108,11 +108,11 @@ export const B2U32_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "They ended their relationship twice and the second time it was about a car. Which sentence says this?",
+        "prompt": "They ended their relationship in June and have not spoken since. Which sentence says this?",
         "options": [
             "They broke up in June.",
             "They broke up it in June.",
-            "They broke it up in June.",
+            "They broke them up in June.",
             "They broke up to in June."
         ],
         "answer": 0,

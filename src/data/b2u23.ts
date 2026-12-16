@@ -216,7 +216,7 @@ export const B2U23 = [
         "en": "thorough",
         "pos": "صفة",
         "sense": "every part of it done",
-        "ex_en": "Her handover is thorough, and a thorough handover is a training course.",
+        "ex_en": "Her handover is thorough, with every file and every date in it.",
         "ex_ar": "تسليمها شامل، والتسليم الشامل دورة تدريبية.",
         "section": "B2U23S3",
         "src": "open-profile-selection"

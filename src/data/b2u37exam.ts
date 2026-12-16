@@ -139,7 +139,7 @@ export const B2U37_EXAM = [
         "prompt": "In Listening 1, why is the second quote not cheaper?",
         "options": [
             "Because it covers more work.",
-            "Because the first quote was out of date",
+            "Because the first quote was out of date.",
             "Because the first quote was wrong.",
             "Because the bank refused it."
         ],

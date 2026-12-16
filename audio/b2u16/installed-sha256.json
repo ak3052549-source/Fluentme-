@@ -910,11 +910,11 @@
   "text": "We speed up the check by running it on the copy, not on the live data"
  },
  "B2U16S-32-sentence.mp3": {
-  "bytes": 61484,
-  "key": "ce02c615cb16060de6b6992656fe4c00",
-  "sha256": "686502c6d69089a583207cb4e0859b51be7f996f0a7f89e97130faffc04c882e",
+  "bytes": 75694,
+  "key": "5316eb1108a3610b4e8647d2611b523c",
+  "sha256": "dbbd08bf4df2ebe4f7cb8810983f86900d86e216071d06617b826ae3d03a9c6d",
   "slot": "sentence",
-  "text": "The first line of assistance is a page, and the second is a person"
+  "text": "A customer who needs assistance gets the help page first and a person second."
  },
  "B2U16S-33-sentence.mp3": {
   "bytes": 58976,

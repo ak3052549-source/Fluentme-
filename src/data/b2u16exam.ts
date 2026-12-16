@@ -69,7 +69,7 @@ export const B2U16_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ we get from the helpdesk is one page and no phone number.",
+        "prompt": "Without ___, the form cannot be completed at home.",
         "options": [
             "assistance",
             "adoption",

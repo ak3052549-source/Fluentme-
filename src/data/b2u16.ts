@@ -348,7 +348,7 @@ export const B2U16 = [
         "en": "assistance",
         "pos": "اسم",
         "sense": "help given to someone who needs it",
-        "ex_en": "The first line of assistance is a page, and the second is a person.",
+        "ex_en": "A customer who needs assistance gets the help page first and a person second.",
         "ex_ar": "خط المساعدة الأول صفحة، والثاني شخص.",
         "section": "B2U16S5",
         "src": "open-profile-selection"

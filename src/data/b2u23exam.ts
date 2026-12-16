@@ -56,7 +56,7 @@ export const B2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Her notes are ___: every step, every password, every contact.",
+        "prompt": "The report was ___: it covered every step and left nothing out.",
         "options": [
             "thorough",
             "junior",

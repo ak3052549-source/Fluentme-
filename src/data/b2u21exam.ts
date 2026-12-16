@@ -158,7 +158,7 @@ export const B2U21_EXAM = [
             "That no letter exists at all in the file."
         ],
         "answer": 0,
-        "why": "\"One letter, one date, and a refusal for four days.\"",
+        "why": "\"I concede the ninth.\" and \"Then the answer is one.\"",
         "listenIndex": 2
     },
     {
