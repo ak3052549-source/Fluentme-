@@ -6,7 +6,7 @@ export const B2U40_DIALOGUES = [
         "id": "D213",
         "title_ar": "المراجعة",
         "title_en": "The review",
-        "scene_ar": "ثلاثاء صباحًا، غرفة اجتماعات ولوح أبيض، ومشروع توقف.",
+        "scene_ar": "ثلاثاء صباحًا، غرفة اجتماعات ولوح أبيض، ومشروع توقّف.",
         "book_ref": "",
         "lines": [
             {
@@ -32,12 +32,12 @@ export const B2U40_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And the standstill began when?",
-                "ar": "ومتى بدأ التوقف التام؟"
+                "ar": "ومتى بدأ التوقّف التام؟"
             },
             {
                 "who": "B",
                 "en": "The project came to a standstill in the week the payment did not arrive.",
-                "ar": "توقف المشروع تمامًا في الأسبوع الذي لم تصل فيه الدفعة."
+                "ar": "توقّف المشروع تمامًا في الأسبوع الذي لم تصل فيه الدفعة."
             },
             {
                 "who": "A",
@@ -201,7 +201,7 @@ export const B2U40_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Despite the standstill, they gave us two people.",
-                "ar": "على الرغم من التوقف التام، أعطونا شخصين."
+                "ar": "على الرغم من التوقّف التام، أعطونا شخصين."
             },
             {
                 "who": "A",

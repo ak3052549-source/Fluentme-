@@ -19,7 +19,7 @@ export const B2U10 = [
         "pos": "صفة",
         "sense": "telling a story rather than listing facts",
         "ex_en": "A narrative opening holds a room better than a list of figures.",
-        "ex_ar": "الافتتاح السردي يجذب الغرفة أكثر من قائمة أرقام.",
+        "ex_ar": "الافتتاح السردي يجذب الحاضرين أكثر من قائمة أرقام.",
         "section": "B2U10S1",
         "src": "open-profile-selection"
     },
@@ -74,7 +74,7 @@ export const B2U10 = [
         "pos": "فعل",
         "sense": "end a talk with a decision or a point",
         "ex_en": "Conclude with what you want the room to do.",
-        "ex_ar": "اختم بما تريد أن تفعله الغرفة.",
+        "ex_ar": "اختم بما تريد أن يفعله الحاضرون.",
         "section": "B2U10S1",
         "src": "open-profile-selection"
     },
@@ -162,7 +162,7 @@ export const B2U10 = [
         "pos": "اسم",
         "sense": "the way someone speaks in front of people",
         "ex_en": "Her delivery is calm, and the room believes her.",
-        "ex_ar": "إلقاؤها هادئ، والغرفة تصدّقها.",
+        "ex_ar": "إلقاؤها هادئ، والحاضرون يصدّقونها.",
         "section": "B2U10S3",
         "src": "open-profile-selection"
     },

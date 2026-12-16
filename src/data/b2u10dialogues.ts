@@ -27,7 +27,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "What the room remembers is one number, so the fourth is that number alone.",
-                "ar": "ما تتذكّره الغرفة رقم واحد، فالرابعة لذلك الرقم وحده."
+                "ar": "ما يتذكّره الحاضرون رقم واحد، فالرابعة لذلك الرقم وحده."
             },
             {
                 "who": "A",
@@ -107,7 +107,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Do that, and the room will follow you for the other nine.",
-                "ar": "افعلي ذلك، وستتبعك الغرفة في الدقائق التسع الأخرى."
+                "ar": "افعلي ذلك، وسيتبعك الحاضرون في الدقائق التسع الأخرى."
             }
         ]
     },
@@ -121,7 +121,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Your delivery was calm, and the room believed you.",
-                "ar": "كان إلقاؤك هادئًا، والغرفة صدّقتك."
+                "ar": "كان إلقاؤك هادئًا، وصدّقك الحاضرون."
             },
             {
                 "who": "A",

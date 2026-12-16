@@ -239,7 +239,7 @@ export const B2U38 = [
         "pos": "اسم",
         "sense": "what one bottle of water does not fix",
         "ex_en": "Thirst decides the second stop more than the timetable does.",
-        "ex_ar": "العطش يقرّر التوقف الثاني أكثر من الجدول.",
+        "ex_ar": "العطش يقرّر التوقّف الثاني أكثر من الجدول.",
         "section": "B2U38S4",
         "src": "open-profile-selection"
     },
@@ -294,7 +294,7 @@ export const B2U38 = [
         "pos": "اسم",
         "sense": "the break in the middle that saves the second half",
         "ex_en": "The stopover at the village is not optional in August.",
-        "ex_ar": "التوقف في القرية ليس اختياريًا في أغسطس.",
+        "ex_ar": "التوقّف في القرية ليس اختياريًا في أغسطس.",
         "section": "B2U38S5",
         "src": "open-profile-selection"
     },

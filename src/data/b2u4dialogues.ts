@@ -46,7 +46,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You still have the same frown. Look, there is the trophy from the school semi-final, and the goalkeeper from that team became a legend in our town.",
-                "ar": "لا يزال عبوسك نفسه. انظر، هذه كأس نصف نهائي المدرسة، وحارس ذلك الفريق صار أسطورة في بلدتنا."
+                "ar": "لا يزال عبوسك نفسه. انظري، هذه كأس نصف نهائي المدرسة، وحارس ذلك الفريق صار أسطورة في بلدتنا."
             },
             {
                 "who": "A",

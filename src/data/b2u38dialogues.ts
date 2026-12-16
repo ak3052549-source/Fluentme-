@@ -141,7 +141,7 @@ export const B2U38_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then thirst decides the first stop, not the timetable.",
-                "ar": "إذن العطش يقرّر التوقف الأول لا الجدول."
+                "ar": "إذن العطش يقرّر التوقّف الأول لا الجدول."
             },
             {
                 "who": "B",

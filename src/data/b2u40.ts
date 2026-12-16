@@ -30,7 +30,7 @@ export const B2U40 = [
         "pos": "اسم",
         "sense": "the state the work reached the week the money stopped",
         "ex_en": "The project came to a standstill in the week the second payment did not arrive.",
-        "ex_ar": "توقف المشروع تمامًا في الأسبوع الذي لم تصل فيه الدفعة الثانية.",
+        "ex_ar": "توقّف المشروع تمامًا في الأسبوع الذي لم تصل فيه الدفعة الثانية.",
         "section": "B2U40S1",
         "src": "open-profile-selection"
     },
@@ -239,7 +239,7 @@ export const B2U40 = [
         "pos": "صفة",
         "sense": "doing the same work with fewer people and fewer meetings",
         "ex_en": "The second week was efficient because the meetings stopped.",
-        "ex_ar": "كان الأسبوع الثاني فعّالًا لأن الاجتماعات توقفت.",
+        "ex_ar": "كان الأسبوع الثاني فعّالًا لأن الاجتماعات توقّفت.",
         "section": "B2U40S4",
         "src": "open-profile-selection"
     },
