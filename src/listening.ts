@@ -1414,7 +1414,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D134: [
         { q: "How many customers bought in the first morning?", options: ["Four.", "Eleven.", "Seven.", "One."], answer: 0, why: "\"Eleven, and four of them bought.\"" },
-        { q: "Why does Nour want to end the promotion?", options: ["The free coffee costs more than the sandwich earns.", "Nobody comes in.", "The coffee is finished.", "The advert is too expensive."], answer: 0, why: "\"The free coffee costs more than the sandwich earns.\"" },
+        { q: "Why does Nour want to end the promotion?", options: ["The free coffee costs more than the sandwich earns.", "Nobody comes in.", "The coffee is finished.", "The advert is too expensive."], answer: 0, why: "\"The free coffee costs more than the sandwich.\"" },
         { q: "What did the landlord come for at ten?", options: ["The second month's rent.", "To buy a sandwich.", "To change the sign.", "To meet the inspector."], answer: 0, why: "\"The landlord came at ten and asked for the second month.\"" },
     ],
     D135: [
