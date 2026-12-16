@@ -87,6 +87,15 @@ exception in `docs/sources/word-levels.json` with the reason beside it, because 
 disagreement between two published level judgements is a fact about the word and
 not something to average away. `tests/word_levels.py` holds the line.
 
+The band, for a B2 unit, is the unit's level or below: a card may be A1, A2, B1 or B2,
+and what makes a unit a B2 unit is its B2 cards, not the band of every card. Set 16
+December 2026, in Ahmed's words, after a count against the Oxford list found 128 cards
+at A1 or A2 in the 40 B2 units: the rule was always this, and the unit reports were what
+disagreed with it, every one of them asserting a B1 and B2 split with no A1 or A2.
+So the per-unit level accounting is produced by a check from this list and the spine and
+prints the counts it asserts, A1 and A2 included. A number in a report that no check
+produces is a claim, and a claim is not a record.
+
 What the two sources give us is the level, the word and the order of the grammar.
 Never their sentences, dialogues, exercises, definitions or example lines. That is
 what the originality rule above protects, and `tests/plagiarism_test.py` measures.
