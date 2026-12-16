@@ -12,7 +12,7 @@ export const B2U40_EXAM = [
             "scope"
         ],
         "answer": 0,
-        "why": "The obstacle is not the money, and everybody in the room knows it."
+        "why": "An obstacle is the thing in the way, and here it is not money, whatever the room assumed."
     },
     {
         "kind": "word",
@@ -25,7 +25,7 @@ export const B2U40_EXAM = [
             "cooperation"
         ],
         "answer": 1,
-        "why": "The scope was three cities in March and it is one city in June."
+        "why": "Scope is how much the project promised to do, before anybody cut it down."
     },
     {
         "kind": "word",
@@ -38,7 +38,7 @@ export const B2U40_EXAM = [
             "stubborn"
         ],
         "answer": 0,
-        "why": "The requirement is ambiguous, so both teams built something."
+        "why": "Ambiguous means two teams can read it two ways, so both build, and neither builds what was wanted."
     },
     {
         "kind": "word",
@@ -51,7 +51,7 @@ export const B2U40_EXAM = [
             "uncertainty"
         ],
         "answer": 0,
-        "why": "One adjustment to the order of the work saves three weeks."
+        "why": "An adjustment is the small change that saves a deadline without a new plan."
     },
     {
         "kind": "word",
@@ -64,7 +64,7 @@ export const B2U40_EXAM = [
             "concerned"
         ],
         "answer": 1,
-        "why": "The team is lean, and there is nobody left to blame."
+        "why": "Lean means nothing on the team that is not the work, which is also why nobody is left to blame."
     },
     {
         "kind": "word",
@@ -77,7 +77,7 @@ export const B2U40_EXAM = [
             "stands"
         ],
         "answer": 2,
-        "why": "Ensure the invoice is signed before the work restarts."
+        "why": "To endorse is to put your name to the plan in front of the people who will do it."
     },
     {
         "kind": "grammar",
