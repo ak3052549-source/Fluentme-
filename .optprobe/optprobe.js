@@ -47384,6 +47384,512 @@ var B2U38_UNIT = {
 		}
 	]
 };
+// src/data/b2u39.ts
+var B2U39 = [
+	{
+		"id": "B2U39-1",
+		"unit": "B2U39",
+		"en": "tale",
+		"pos": "اسم",
+		"sense": "a story told out loud, in the order the teller chose",
+		"ex_en": "The tale takes forty minutes if nobody interrupts and two hours if somebody does",
+		"ex_ar": "تستغرق الحكاية أربعين دقيقة إن لم يقاطعها أحد، وساعتين إن قاطعها أحد.",
+		"section": "B2U39S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-2",
+		"unit": "B2U39",
+		"en": "narrator",
+		"pos": "اسم",
+		"sense": "the voice that tells it, which is not always the writer",
+		"ex_en": "The narrator knows what the child is thinking and never says how",
+		"ex_ar": "يعرف الراوي ما يفكّر فيه الطفل ولا يقول كيف أبدًا.",
+		"section": "B2U39S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-3",
+		"unit": "B2U39",
+		"en": "setting",
+		"pos": "اسم",
+		"sense": "where and when it happens, before anything happens",
+		"ex_en": "The setting is a port town in the winter, and the weather does half the work",
+		"ex_ar": "مكان الحدث وزمانه بلدة ميناء في الشتاء، والطقس يقوم بنصف العمل.",
+		"section": "B2U39S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-4",
+		"unit": "B2U39",
+		"en": "perspective",
+		"pos": "اسم",
+		"sense": "whose eyes the reader is behind",
+		"ex_en": "The same street looks different from the perspective of the man on the balcony",
+		"ex_ar": "يبدو الشارع نفسه مختلفًا من منظور الرجل على الشرفة.",
+		"section": "B2U39S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-5",
+		"unit": "B2U39",
+		"en": "atmosphere",
+		"pos": "اسم",
+		"sense": "what the room feels like before the plot starts",
+		"ex_en": "The atmosphere in the first chapter is a house waiting for bad news",
+		"ex_ar": "الجوّ في الفصل الأول بيت ينتظر خبرًا سيئًا.",
+		"section": "B2U39S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-6",
+		"unit": "B2U39",
+		"en": "genre",
+		"pos": "اسم",
+		"sense": "the shelf the story belongs on, which promises an ending",
+		"ex_en": "The genre promises a wedding and the last page refuses to give one",
+		"ex_ar": "النوع الأدبي يَعِد بزفاف والصفحة الأخيرة ترفض أن تمنحه.",
+		"section": "B2U39S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-7",
+		"unit": "B2U39",
+		"en": "come back",
+		"pos": "فعل مركب",
+		"sense": "to return to a place or a question already left",
+		"ex_en": "The letter comes back in the last chapter, and by then it means something else",
+		"ex_ar": "تعود الرسالة في الفصل الأخير، وتكون قد صارت تعني شيئًا آخر.",
+		"section": "B2U39S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-8",
+		"unit": "B2U39",
+		"en": "motive",
+		"pos": "اسم",
+		"sense": "the reason a character does the thing that starts it",
+		"ex_en": "Nobody states the motive, and the story is about the reader working it out",
+		"ex_ar": "لا أحد يذكر الدافع، والقصة عن القارئ وهو يستنتجه.",
+		"section": "B2U39S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-9",
+		"unit": "B2U39",
+		"en": "revenge",
+		"pos": "اسم",
+		"sense": "the motive that keeps a story moving after the first chapter",
+		"ex_en": "Revenge takes eleven years in the book and four pages in the review",
+		"ex_ar": "يستغرق الانتقام في الكتاب إحدى عشرة سنة، وفي المراجعة أربع صفحات.",
+		"section": "B2U39S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-10",
+		"unit": "B2U39",
+		"en": "fate",
+		"pos": "اسم",
+		"sense": "what the story says was always going to happen",
+		"ex_en": "Fate is the excuse the plot uses when it has no better reason",
+		"ex_ar": "المصير هو العذر الذي تستخدمه الحبكة حين لا يكون لديها سبب أفضل.",
+		"section": "B2U39S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-11",
+		"unit": "B2U39",
+		"en": "coincidence",
+		"pos": "اسم",
+		"sense": "the meeting the reader accepts and the critic does not",
+		"ex_en": "One coincidence is allowed in a novel and the second one costs the writer the reader",
+		"ex_ar": "مصادفة واحدة مسموح بها في رواية، والمصادفة الثانية تكلّف الكاتب قارئه.",
+		"section": "B2U39S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-12",
+		"unit": "B2U39",
+		"en": "conflict",
+		"pos": "اسم",
+		"sense": "the disagreement that is the engine, not the decoration",
+		"ex_en": "The conflict starts over a borrowed ladder and ends over an inheritance",
+		"ex_ar": "يبدأ الصراع على سلّم مستعار وينتهي على ميراث.",
+		"section": "B2U39S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-13",
+		"unit": "B2U39",
+		"en": "destiny",
+		"pos": "اسم",
+		"sense": "fate with a prophecy attached and someone who believes it",
+		"ex_en": "Destiny is mentioned twice in the first scene so that nobody misses it later",
+		"ex_ar": "يُذكر القدر مرتين في المشهد الأول حتى لا يفوته أحد لاحقًا.",
+		"section": "B2U39S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-14",
+		"unit": "B2U39",
+		"en": "come up",
+		"pos": "فعل مركب",
+		"sense": "for something to arise in the telling that was not the subject",
+		"ex_en": "The subject of the money comes up at dinner and the room goes quiet",
+		"ex_ar": "يُطرح موضوع المال على العشاء فيصمت الغرفة.",
+		"section": "B2U39S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-15",
+		"unit": "B2U39",
+		"en": "courage",
+		"pos": "اسم",
+		"sense": "what a character finds in the chapter they were dreading",
+		"ex_en": "His courage arrives in the third act and lasts exactly one page",
+		"ex_ar": "تصل شجاعته في الفصل الثالث وتدوم صفحة واحدة بالضبط.",
+		"section": "B2U39S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-16",
+		"unit": "B2U39",
+		"en": "coward",
+		"pos": "اسم",
+		"sense": "the character who runs, and is usually the honest one",
+		"ex_en": "The coward is the only person in the book who says what the others are afraid of",
+		"ex_ar": "الجبان هو الشخص الوحيد في الكتاب الذي يقول ما يخافه الآخرون.",
+		"section": "B2U39S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-17",
+		"unit": "B2U39",
+		"en": "cruelty",
+		"pos": "اسم",
+		"sense": "the thing done on purpose that the plot needs",
+		"ex_en": "The cruelty is described in one sentence and remembered for the rest of the book",
+		"ex_ar": "تُوصف القسوة في جملة واحدة وتُذكر لبقية الكتاب.",
+		"section": "B2U39S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-18",
+		"unit": "B2U39",
+		"en": "persistence",
+		"pos": "اسم",
+		"sense": "the quality that gets a character through the middle",
+		"ex_en": "Her persistence is the only reason the middle of the book is readable",
+		"ex_ar": "مثابرتها هي السبب الوحيد في أن وسط الكتاب مقروء.",
+		"section": "B2U39S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-19",
+		"unit": "B2U39",
+		"en": "determination",
+		"pos": "اسم",
+		"sense": "the decision to keep going, said once and shown twice",
+		"ex_en": "His determination is stated in chapter two and tested in every chapter after it",
+		"ex_ar": "يُذكر عزمه في الفصل الثاني ويُختبر في كل فصل بعده.",
+		"section": "B2U39S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-20",
+		"unit": "B2U39",
+		"en": "faith",
+		"pos": "اسم",
+		"sense": "belief without evidence, which is what a plot turns on",
+		"ex_en": "Her faith in him is the thing the ending quietly takes away",
+		"ex_ar": "إيمانها به هو ما تنتزعه النهاية بهدوء.",
+		"section": "B2U39S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-21",
+		"unit": "B2U39",
+		"en": "belief",
+		"pos": "اسم",
+		"sense": "what a character holds true until the climax tests it",
+		"ex_en": "The belief that his brother is honest lasts until the last twenty pages",
+		"ex_ar": "يستمر اعتقاده أن أخاه صادق حتى العشرين صفحة الأخيرة.",
+		"section": "B2U39S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-22",
+		"unit": "B2U39",
+		"en": "dread",
+		"pos": "اسم",
+		"sense": "the feeling the writer builds for two hundred pages",
+		"ex_en": "The dread is in the weather and in the way nobody mentions the father",
+		"ex_ar": "الرهبة في الطقس وفي أن لا أحد يذكر الأب.",
+		"section": "B2U39S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-23",
+		"unit": "B2U39",
+		"en": "terror",
+		"pos": "اسم",
+		"sense": "what the climax is supposed to produce, and rarely does",
+		"ex_en": "The terror in that chapter comes from a door that is already open",
+		"ex_ar": "الرعب في ذلك الفصل يأتي من باب مفتوح بالفعل.",
+		"section": "B2U39S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-24",
+		"unit": "B2U39",
+		"en": "thrill",
+		"pos": "اسم",
+		"sense": "the pleasure of being frightened by something safe",
+		"ex_en": "The thrill of the chase lasts four pages and the rest of the book explains it",
+		"ex_ar": "تستمر إثارة المطاردة أربع صفحات، ويشرح بقية الكتاب سببها.",
+		"section": "B2U39S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-25",
+		"unit": "B2U39",
+		"en": "despair",
+		"pos": "اسم",
+		"sense": "the bottom the character reaches before the last chapter",
+		"ex_en": "The despair is at its worst on page two hundred and the ending earns it back",
+		"ex_ar": "اليأس في أسوأ حالاته في الصفحة المئتين، والنهاية تستعيده.",
+		"section": "B2U39S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-26",
+		"unit": "B2U39",
+		"en": "passion",
+		"pos": "اسم",
+		"sense": "the feeling that makes the choice unreasonable and believable",
+		"ex_en": "His passion for the house explains every decision the family calls a mistake",
+		"ex_ar": "شغفه بالبيت يفسّر كل قرار تسمّيه العائلة خطأً.",
+		"section": "B2U39S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-27",
+		"unit": "B2U39",
+		"en": "grief",
+		"pos": "اسم",
+		"sense": "the loss the story is actually about",
+		"ex_en": "The grief is never named, and it is the subject of every scene in the second half",
+		"ex_ar": "لا يُسمّى حزن الفقد أبدًا، وهو موضوع كل مشهد في النصف الثاني.",
+		"section": "B2U39S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-28",
+		"unit": "B2U39",
+		"en": "theme",
+		"pos": "اسم",
+		"sense": "what the story is about underneath what happens",
+		"ex_en": "The theme is that a promise outlives the person who made it",
+		"ex_ar": "الفكرة أن الوعد يبقى بعد من قطعه.",
+		"section": "B2U39S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-29",
+		"unit": "B2U39",
+		"en": "moral",
+		"pos": "اسم",
+		"sense": "the lesson the story offers and the reader may refuse",
+		"ex_en": "The moral is stated by the aunt, and the ending contradicts her",
+		"ex_ar": "تقول العمة المغزى الأخلاقي، وتناقضها النهاية.",
+		"section": "B2U39S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-30",
+		"unit": "B2U39",
+		"en": "critic",
+		"pos": "اسم",
+		"sense": "the reader who writes down what the others felt",
+		"ex_en": "One critic called it slow in October and reread it every year after that",
+		"ex_ar": "وصفه ناقد بأنه بطيء في أكتوبر، وأعاد قراءته كل عام بعد ذلك.",
+		"section": "B2U39S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-31",
+		"unit": "B2U39",
+		"en": "popularity",
+		"pos": "اسم",
+		"sense": "how many people finish it, which is not the same as merit",
+		"ex_en": "Its popularity came from a school syllabus, not from the reviews",
+		"ex_ar": "جاءت شعبيته من منهج مدرسي لا من المراجعات.",
+		"section": "B2U39S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-32",
+		"unit": "B2U39",
+		"en": "masterpiece",
+		"pos": "اسم",
+		"sense": "the book nobody called that in its first year",
+		"ex_en": "It sold four hundred copies in its first year and was called a masterpiece in its twentieth",
+		"ex_ar": "بيعت منه أربعمئة نسخة في سنته الأولى، وسُمّي تحفة في عامه العشرين.",
+		"section": "B2U39S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U39-33",
+		"unit": "B2U39",
+		"en": "play out",
+		"pos": "فعل مركب",
+		"sense": "for events to happen to their end, often somewhere else",
+		"ex_en": "The last scene plays out in the same kitchen, thirty years later",
+		"ex_ar": "يتكشّف المشهد الأخير في المطبخ نفسه بعد ثلاثين سنة.",
+		"section": "B2U39S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U39_PATTERNS = [{
+	"id": "B2U39-P1",
+	"unit": "B2U39",
+	"frame": "lead up",
+	"title_ar": "يمهّد ويؤدي تدريجيًا إلى",
+	"en": "Those are the chapters that lead up to the fire.",
+	"ar": "تلك هي الفصول التي تمهّد للحريق.",
+	"when_ar": "lead up to + الحدث تعني أن ما قبل الحدث يمهّد له ويؤدي إليه تدريجيًا، والحرف to لازم. ولا نقول lead up the fire بدون to، ولا نضع جملة كاملة بعد to بل اسمًا أو -ing. وهي تختلف عن lead to التي تعني يؤدي إلى نتيجة مباشرة.",
+	"examples": [
+		{
+			"en": "Those are the chapters that lead up to the fire.",
+			"ok": true
+		},
+		{
+			"en": "The scenes lead up to the fire in the kitchen.",
+			"ok": true
+		},
+		{
+			"en": "Everything in the first half leads up to one sentence.",
+			"ok": true
+		},
+		{
+			"en": "Those are the chapters that lead up the fire.",
+			"ok": false,
+			"why_ar": "lead up to + الحدث؛ الحرف to لازم"
+		},
+		{
+			"en": "Those are the chapters that lead up to the fire happens.",
+			"ok": false,
+			"why_ar": "بعد to يأتي اسم أو -ing لا جملة كاملة"
+		}
+	]
+}];
+var B2U39_UNIT = {
+	"id": "B2U39",
+	"level": "B2",
+	"title_ar": "تتبّع أحداث قصة",
+	"title_en": "Explain how a story develops",
+	"goal_ar": "تتبّع أحداث قصة: تقول من يرويها ومن أي زاوية، وتذكر الدافع والصراع، وتتبع الشخصية في وسط الحكاية، وتقول ما تفعله النهاية.",
+	"vocab_ids": [
+		"B2U39-1",
+		"B2U39-2",
+		"B2U39-3",
+		"B2U39-4",
+		"B2U39-5",
+		"B2U39-6",
+		"B2U39-7",
+		"B2U39-8",
+		"B2U39-9",
+		"B2U39-10",
+		"B2U39-11",
+		"B2U39-12",
+		"B2U39-13",
+		"B2U39-14",
+		"B2U39-15",
+		"B2U39-16",
+		"B2U39-17",
+		"B2U39-18",
+		"B2U39-19",
+		"B2U39-20",
+		"B2U39-21",
+		"B2U39-22",
+		"B2U39-23",
+		"B2U39-24",
+		"B2U39-25",
+		"B2U39-26",
+		"B2U39-27",
+		"B2U39-28",
+		"B2U39-29",
+		"B2U39-30",
+		"B2U39-31",
+		"B2U39-32",
+		"B2U39-33"
+	],
+	"sections": [
+		{
+			"id": "B2U39S1",
+			"title_ar": "الحكاية",
+			"vocab_ids": [
+				"B2U39-1",
+				"B2U39-2",
+				"B2U39-3",
+				"B2U39-4",
+				"B2U39-5",
+				"B2U39-6",
+				"B2U39-7"
+			]
+		},
+		{
+			"id": "B2U39S2",
+			"title_ar": "الحبكة",
+			"vocab_ids": [
+				"B2U39-8",
+				"B2U39-9",
+				"B2U39-10",
+				"B2U39-11",
+				"B2U39-12",
+				"B2U39-13",
+				"B2U39-14"
+			]
+		},
+		{
+			"id": "B2U39S3",
+			"title_ar": "الشخصية",
+			"vocab_ids": [
+				"B2U39-15",
+				"B2U39-16",
+				"B2U39-17",
+				"B2U39-18",
+				"B2U39-19",
+				"B2U39-20",
+				"B2U39-21"
+			]
+		},
+		{
+			"id": "B2U39S4",
+			"title_ar": "الذروة",
+			"vocab_ids": [
+				"B2U39-22",
+				"B2U39-23",
+				"B2U39-24",
+				"B2U39-25",
+				"B2U39-26",
+				"B2U39-27"
+			]
+		},
+		{
+			"id": "B2U39S5",
+			"title_ar": "النهاية",
+			"vocab_ids": [
+				"B2U39-28",
+				"B2U39-29",
+				"B2U39-30",
+				"B2U39-31",
+				"B2U39-32",
+				"B2U39-33"
+			]
+		}
+	]
+};
 // src/data/b2u38grammar.ts
 var B2U38_GRAMMAR = [{
 	"id": "B2G38",
@@ -47438,6 +47944,63 @@ var B2U38_GRAMMAR = [{
 		],
 		"answer": 1,
 		"why": "need + -ing for the passive meaning."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u39grammar.ts
+var B2U39_GRAMMAR = [{
+	"id": "B2G39",
+	"unit": "B2U39",
+	"level": "B2",
+	"order": 136,
+	"guide_before_practice": true,
+	"title_ar": "الماضي التام المستمر",
+	"title_en": "Past perfect continuous for activity in progress before a past event",
+	"rule_ar": "had been + -ing تصف نشاطًا كان جاريًا قبل حدث ماضٍ، وتقول عادةً كم استمر أو كم كان شاقًا: I had been reading for an hour before I noticed the narrator. والحدث الماضي يأتي بعدها عادةً بـ before أو when. ولا نستخدم was been، ولا had + المصدر وحده.",
+	"forms": [
+		{
+			"label": "قراءة استمرت ساعة",
+			"example": "I had been reading for an hour before I noticed the narrator."
+		},
+		{
+			"label": "حمل استمر يومين",
+			"example": "She had been carrying the letter for two days before she opened it."
+		},
+		{
+			"label": "جدل استمر ساعة",
+			"example": "We had been arguing about the ending for an hour and we still disagree."
+		}
+	],
+	"examples": [
+		"I had been reading for an hour before I noticed the narrator.",
+		"She had been carrying the letter for two days before she opened it.",
+		"We had been arguing about the ending for an hour and we still disagree."
+	],
+	"example": "I had been reading for an hour before I noticed the narrator. / She had been carrying the letter for two days before she opened it. / We had been arguing about the ending for an hour and we still disagree.",
+	"common_mistake_ar": "الخطأ|\nI was been reading for an hour before I noticed the narrator.\nالصواب|\nI had been reading for an hour before I noticed the narrator.\n",
+	"words_used": [],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence is correct about the wait?",
+		"options": [
+			"I had been waiting for the motive since chapter three.",
+			"I had waiting for the motive since chapter three.",
+			"I was been waiting for the motive since chapter three.",
+			"I had been wait for the motive since chapter three."
+		],
+		"answer": 0,
+		"why": "had been + -ing, and since marks where the activity started."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence says how long the activity had gone on?",
+		"options": [
+			"She had been running when the dog moved.",
+			"She had been running for two pages before the dog moved.",
+			"She was been running for two pages.",
+			"She had run for two pages before the dog moved."
+		],
+		"answer": 1,
+		"why": "for two pages before the event is the duration the past perfect continuous carries."
 	}],
 	"quiz_ids": []
 }];
@@ -47786,6 +48349,351 @@ var B2U38_DIALOGUES = [
 		]
 	}
 ];
+// src/data/b2u39dialogues.ts
+var B2U39_DIALOGUES = [
+	{
+		"id": "D210",
+		"title_ar": "الحبكة",
+		"title_en": "The plot",
+		"scene_ar": "قطار، وقارئان أنهيا الرواية نفسها ولا يريد أحدهما أن يحرقها للآخر.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "I had been reading for an hour before I noticed the narrator never names himself.",
+				"ar": "كنت أقرأ منذ ساعة قبل أن أنتبه إلى أن الراوي لا يذكر اسمه أبدًا."
+			},
+			{
+				"who": "B",
+				"en": "The tale is told by a voice that knows more than the boy does.",
+				"ar": "الحكاية يرويها صوت يعرف أكثر مما يعرفه الصبي."
+			},
+			{
+				"who": "A",
+				"en": "The setting is a port town in the winter, and that is half of it.",
+				"ar": "مكان الحدث وزمانه بلدة ميناء في الشتاء، وهذا نصف الأمر."
+			},
+			{
+				"who": "B",
+				"en": "From the perspective of the aunt, the same street looks dangerous.",
+				"ar": "من منظور العمة، يبدو الشارع نفسه خطيرًا."
+			},
+			{
+				"who": "A",
+				"en": "The atmosphere in the first chapter is a house waiting for news.",
+				"ar": "الجوّ في الفصل الأول بيت ينتظر خبرًا."
+			},
+			{
+				"who": "B",
+				"en": "The genre promises a wedding, and I do not trust it.",
+				"ar": "النوع الأدبي يَعِد بزفاف، وأنا لا أثق به."
+			},
+			{
+				"who": "A",
+				"en": "The letter comes back in the last chapter and means something else.",
+				"ar": "تعود الرسالة في الفصل الأخير وتكون قد صارت تعني شيئًا آخر."
+			},
+			{
+				"who": "B",
+				"en": "What is the motive for the brother's silence?",
+				"ar": "ما دافع صمت الأخ؟"
+			},
+			{
+				"who": "A",
+				"en": "Revenge, and the book takes eleven years to admit it.",
+				"ar": "انتقام، ويستغرق الكتاب إحدى عشرة سنة ليعترف بذلك."
+			},
+			{
+				"who": "B",
+				"en": "I had been waiting for the motive since chapter three.",
+				"ar": "كنت أنتظر الدافع منذ الفصل الثالث."
+			},
+			{
+				"who": "A",
+				"en": "The coincidence is the meeting on the ferry, and I let it pass.",
+				"ar": "المصادفة هي اللقاء في العبّارة، وقد قبلتها."
+			},
+			{
+				"who": "B",
+				"en": "One coincidence is allowed, and the second costs the writer the reader.",
+				"ar": "مصادفة واحدة مسموح بها، والثانية تكلّف الكاتب قارئه."
+			},
+			{
+				"who": "A",
+				"en": "The conflict starts over a borrowed ladder and ends over money.",
+				"ar": "يبدأ الصراع على كرسي مستعار وينتهي على المال."
+			},
+			{
+				"who": "B",
+				"en": "Fate is the excuse the plot uses when it has no better reason.",
+				"ar": "المصير عذر تستخدمه الحبكة حين لا يكون لديها سبب أفضل."
+			},
+			{
+				"who": "A",
+				"en": "Destiny is mentioned twice in the first scene, so nobody misses it later.",
+				"ar": "يُذكر القدر مرتين في المشهد الأول حتى لا يفوته أحد لاحقًا."
+			},
+			{
+				"who": "B",
+				"en": "The subject of the money comes up at dinner and the room goes quiet.",
+				"ar": "يُطرح موضوع المال على العشاء فيصمت الغرفة."
+			},
+			{
+				"who": "A",
+				"en": "Those are the chapters that lead up to the fire.",
+				"ar": "تلك هي الفصول التي تمهّد للحريق."
+			},
+			{
+				"who": "B",
+				"en": "The chapters lead up to the fire, and the fire is not the climax.",
+				"ar": "الفصول تمهّد للحريق، والحريق ليس الذروة."
+			},
+			{
+				"who": "A",
+				"en": "She had been carrying the letter for two days before she opened it.",
+				"ar": "كانت تحمل الرسالة يومين قبل أن تفتحها."
+			},
+			{
+				"who": "B",
+				"en": "So the plot is clear and the ending is not.",
+				"ar": "إذن الحبكة واضحة والنهاية ليست كذلك."
+			}
+		]
+	},
+	{
+		"id": "D211",
+		"title_ar": "الذروة",
+		"title_en": "The climax",
+		"scene_ar": "مطبخ وكلب وشخصان قرأا الفصل نفسه مرتين.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "His courage arrives in the third act and lasts one page.",
+				"ar": "تصل شجاعته في الفصل الثالث وتدوم صفحة واحدة."
+			},
+			{
+				"who": "B",
+				"en": "The coward is the only one who says what the others fear.",
+				"ar": "الجبان هو الوحيد الذي يقول ما يخافه الآخرون."
+			},
+			{
+				"who": "A",
+				"en": "The cruelty is one sentence and it stays for the rest of the book.",
+				"ar": "القسوة جملة واحدة وتبقى لبقية الكتاب."
+			},
+			{
+				"who": "B",
+				"en": "Her persistence is the only reason the middle is readable.",
+				"ar": "مثابرتها هي السبب الوحيد في أن الوسط مقروء."
+			},
+			{
+				"who": "A",
+				"en": "His determination is stated once and tested in every chapter after.",
+				"ar": "يُذكر عزمه مرة ويُختبر في كل فصل بعده."
+			},
+			{
+				"who": "B",
+				"en": "Her faith in him is what the ending quietly takes away.",
+				"ar": "إيمانها به هو ما تنتزعه النهاية بهدوء."
+			},
+			{
+				"who": "A",
+				"en": "His belief that his brother is honest lasts twenty pages.",
+				"ar": "يستمر اعتقاده أن أخاه صادق عشرين صفحة."
+			},
+			{
+				"who": "B",
+				"en": "I had been dreading that chapter since the reviews.",
+				"ar": "كنت أرهب ذلك الفصل منذ قراءة المراجعات."
+			},
+			{
+				"who": "A",
+				"en": "The dread is in the weather and in what nobody says.",
+				"ar": "الرهبة في الطقس وفي ما لا يقوله أحد."
+			},
+			{
+				"who": "B",
+				"en": "The terror comes from a door that is already open.",
+				"ar": "الرعب يأتي من باب مفتوح بالفعل."
+			},
+			{
+				"who": "A",
+				"en": "The thrill of the chase lasts four pages.",
+				"ar": "تستمر إثارة المطاردة أربع صفحات."
+			},
+			{
+				"who": "B",
+				"en": "She had been running for two pages before the dog moved.",
+				"ar": "كانت تجري صفحتين قبل أن يتحرك الكلب."
+			},
+			{
+				"who": "A",
+				"en": "The despair is worst on page two hundred.",
+				"ar": "اليأس في أسوأ حالاته في الصفحة المئتين."
+			},
+			{
+				"who": "B",
+				"en": "His passion for the house explains every decision the family calls a mistake.",
+				"ar": "شغفه بالبيت يفسّر كل قرار تسمّيه العائلة خطأً."
+			},
+			{
+				"who": "A",
+				"en": "The grief is never named and it is in every scene.",
+				"ar": "لا يُسمّى حزن الفقد أبدًا وهو في كل مشهد."
+			},
+			{
+				"who": "B",
+				"en": "Those scenes lead up to the fire in the kitchen.",
+				"ar": "تلك المشاهد تمهّد للحريق في المطبخ."
+			},
+			{
+				"who": "A",
+				"en": "The fire leads up to nothing, which is the point.",
+				"ar": "لا يؤدي الحريق إلى شيء، وهذا هو المقصود."
+			},
+			{
+				"who": "B",
+				"en": "I had been expecting a rescue and the book refuses one.",
+				"ar": "كنت أتوقّع نجدة والكتاب يرفضها."
+			},
+			{
+				"who": "A",
+				"en": "That refusal is the climax, and it is quiet.",
+				"ar": "ذلك الرفض هو الذروة، وهو هادئ."
+			},
+			{
+				"who": "B",
+				"en": "Quiet is harder than loud and the writer knows it.",
+				"ar": "الهادئ أصعب من الصاخب والكاتب يعرف ذلك."
+			},
+			{
+				"who": "A",
+				"en": "Then the last chapter has to earn it back.",
+				"ar": "إذن على الفصل الأخير أن يستعيده."
+			}
+		]
+	},
+	{
+		"id": "D212",
+		"title_ar": "النهاية",
+		"title_en": "The ending",
+		"scene_ar": "المطبخ نفسه بعد ثلاثين سنة، ومراجعة لن يتفقا عليها.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "B",
+				"en": "The theme is that a promise outlives the person who made it.",
+				"ar": "الفكرة أن الوعد يبقى بعد من قطعه."
+			},
+			{
+				"who": "A",
+				"en": "The aunt states the moral and the ending contradicts her.",
+				"ar": "تقول العمة المغزى الأخلاقي وتناقضها النهاية."
+			},
+			{
+				"who": "B",
+				"en": "One critic called it slow in October.",
+				"ar": "وصفه ناقد بأنه بطيء في أكتوبر."
+			},
+			{
+				"who": "A",
+				"en": "The same critic read it again every year after that.",
+				"ar": "وأعاد الناقد نفسه قراءته كل عام بعد ذلك."
+			},
+			{
+				"who": "B",
+				"en": "Its popularity came from a school syllabus, not from the reviews.",
+				"ar": "جاءت شعبيته من منهج مدرسي لا من المراجعات."
+			},
+			{
+				"who": "A",
+				"en": "It sold four hundred copies and was called a masterpiece in its twentieth year.",
+				"ar": "بيعت منه أربعمئة نسخة وسُمّي تحفة في عامه العشرين."
+			},
+			{
+				"who": "B",
+				"en": "The last scene plays out in the same kitchen, thirty years later.",
+				"ar": "يتكشّف المشهد الأخير في المطبخ نفسه بعد ثلاثين سنة."
+			},
+			{
+				"who": "A",
+				"en": "The whole ending plays out in six pages.",
+				"ar": "النهاية كلها تتكشّف في ست صفحات."
+			},
+			{
+				"who": "B",
+				"en": "The narrator comes back to the letter on the last page.",
+				"ar": "يعود الراوي إلى الرسالة في الصفحة الأخيرة."
+			},
+			{
+				"who": "A",
+				"en": "And the setting has not changed, which is the cruelty.",
+				"ar": "ولم يتغيّر مكان الحدث وزمانه، وهذه هي القسوة."
+			},
+			{
+				"who": "B",
+				"en": "I had been hoping for a different last line.",
+				"ar": "كنت أرجو سطرًا أخيرًا مختلفًا."
+			},
+			{
+				"who": "A",
+				"en": "The last line is the first line with one word changed.",
+				"ar": "السطر الأخير هو السطر الأول وقد تغيّرت فيه كلمة واحدة."
+			},
+			{
+				"who": "B",
+				"en": "That is a trick, and it works.",
+				"ar": "هذه حيلة، وهي تنجح."
+			},
+			{
+				"who": "A",
+				"en": "The tale takes forty minutes to tell and two hours to argue about.",
+				"ar": "تستغرق الحكاية أربعين دقيقة في الحكي وساعتين في الجدل."
+			},
+			{
+				"who": "B",
+				"en": "From the perspective of the brother, the ending is happy.",
+				"ar": "من منظور الأخ، النهاية سعيدة."
+			},
+			{
+				"who": "A",
+				"en": "The atmosphere of the last page is a kitchen after everybody leaves.",
+				"ar": "جوّ الصفحة الأخيرة مطبخ بعد انصراف الجميع."
+			},
+			{
+				"who": "B",
+				"en": "The genre keeps its promise after all, but late.",
+				"ar": "النوع الأدبي يفي بوعده في النهاية، لكن متأخرًا."
+			},
+			{
+				"who": "A",
+				"en": "The motive was never revenge; it was fear.",
+				"ar": "لم يكن الدافع انتقامًا قط، بل كان خوفًا."
+			},
+			{
+				"who": "B",
+				"en": "The conflict ends without a winner.",
+				"ar": "ينتهي الصراع بلا منتصر."
+			},
+			{
+				"who": "A",
+				"en": "We had been arguing about the ending for an hour and we still disagree.",
+				"ar": "كنا نجادل في النهاية منذ ساعة وما زلنا نختلف."
+			},
+			{
+				"who": "B",
+				"en": "Then the book did its work.",
+				"ar": "إذن فقد فعل الكتاب عمله."
+			},
+			{
+				"who": "A",
+				"en": "Write the review before you forget the middle.",
+				"ar": "اكتب المراجعة قبل أن تنسى الوسط."
+			}
+		]
+	}
+];
 // src/data/lang/ar/b2u38.ts
 var B2U38_AR = {
 	"B2U38-1": "خيار",
@@ -47821,6 +48729,42 @@ var B2U38_AR = {
 	"B2U38-31": "مصافحة",
 	"B2U38-32": "ينزلق",
 	"B2U38-33": "يحضر"
+};
+// src/data/lang/ar/b2u39.ts
+var B2U39_AR = {
+	"B2U39-1": "حكاية",
+	"B2U39-2": "راوٍ",
+	"B2U39-3": "مكان الحدث وزمانه",
+	"B2U39-4": "منظور",
+	"B2U39-5": "جوّ",
+	"B2U39-6": "نوع أدبي",
+	"B2U39-7": "يعود",
+	"B2U39-8": "دافع",
+	"B2U39-9": "انتقام",
+	"B2U39-10": "مصير",
+	"B2U39-11": "مصادفة",
+	"B2U39-12": "صراع",
+	"B2U39-13": "قدر",
+	"B2U39-14": "يُطرح",
+	"B2U39-15": "شجاعة",
+	"B2U39-16": "جبان",
+	"B2U39-17": "قسوة",
+	"B2U39-18": "إصرار ومثابرة",
+	"B2U39-19": "عزم",
+	"B2U39-20": "إيمان",
+	"B2U39-21": "اعتقاد",
+	"B2U39-22": "رهبة",
+	"B2U39-23": "رعب",
+	"B2U39-24": "إثارة",
+	"B2U39-25": "يأس",
+	"B2U39-26": "شغف",
+	"B2U39-27": "حزن الفقد",
+	"B2U39-28": "فكرة الموضوع",
+	"B2U39-29": "مغزى أخلاقي",
+	"B2U39-30": "ناقد",
+	"B2U39-31": "شعبية",
+	"B2U39-32": "تحفة",
+	"B2U39-33": "يتكشّف ويتداعى"
 };
 // src/data/topics.ts
 var TOPIC_WORDS = [
@@ -75552,7 +76496,8 @@ var UNITS = [
 	B2U35,
 	B2U36,
 	B2U37,
-	B2U38
+	B2U38,
+	B2U39
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -75606,7 +76551,8 @@ var AR_FILES = {
 	B2U35: B2U35_AR,
 	B2U36: B2U36_AR,
 	B2U37: B2U37_AR,
-	B2U38: B2U38_AR
+	B2U38: B2U38_AR,
+	B2U39: B2U39_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -75671,7 +76617,8 @@ var D = {
 		B2U35_UNIT,
 		B2U36_UNIT,
 		B2U37_UNIT,
-		B2U38_UNIT
+		B2U38_UNIT,
+		B2U39_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -75729,7 +76676,8 @@ var D = {
 		...B2U35_GRAMMAR,
 		...B2U36_GRAMMAR,
 		...B2U37_GRAMMAR,
-		...B2U38_GRAMMAR
+		...B2U38_GRAMMAR,
+		...B2U39_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -75787,7 +76735,8 @@ var D = {
 		...B2U35_DIALOGUES,
 		...B2U36_DIALOGUES,
 		...B2U37_DIALOGUES,
-		...B2U38_DIALOGUES
+		...B2U38_DIALOGUES,
+		...B2U39_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -75845,7 +76794,8 @@ var D = {
 		...B2U35_PATTERNS,
 		...B2U36_PATTERNS,
 		...B2U37_PATTERNS,
-		...B2U38_PATTERNS
+		...B2U38_PATTERNS,
+		...B2U39_PATTERNS
 	]
 };
 // src/ar.ts
@@ -82084,6 +83034,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"The pond cost us an hour and gave us the best photograph.\""
 		}
 	],
+	D210: [
+		{
+			q: "In Listening 1, why does Salma let the meeting on the ferry pass?",
+			options: [
+				"Because one coincidence is allowed in a novel.",
+				"Because the ferry is in the first chapter.",
+				"Because the narrator arranges it.",
+				"Because the critic praises it."
+			],
+			answer: 0,
+			why: "\"One coincidence is allowed, and the second costs the writer the reader.\""
+		},
+		{
+			q: "In Listening 1, what is the motive for the brother's silence?",
+			options: [
+				"Revenge.",
+				"Fear of the aunt.",
+				"Money for the house.",
+				"He does not know either."
+			],
+			answer: 0,
+			why: "\"Revenge, and the book takes eleven years to admit it.\""
+		},
+		{
+			q: "In Listening 1, what happens to the letter?",
+			options: [
+				"It comes back in the last chapter and means something else.",
+				"It is burned in the kitchen.",
+				"It is never mentioned again.",
+				"The aunt keeps it."
+			],
+			answer: 0,
+			why: "\"The letter comes back in the last chapter and means something else.\""
+		}
+	],
+	D211: [
+		{
+			q: "In Listening 2, where does the terror come from?",
+			options: [
+				"A door that is already open.",
+				"A dog in the kitchen.",
+				"The weather in the first chapter.",
+				"The reviews Tarek read."
+			],
+			answer: 0,
+			why: "\"The terror comes from a door that is already open.\""
+		},
+		{
+			q: "In Listening 2, what is the climax?",
+			options: [
+				"A quiet refusal to rescue.",
+				"The fire in the kitchen.",
+				"The dog moving.",
+				"The last page."
+			],
+			answer: 0,
+			why: "\"That refusal is the climax, and it is quiet.\""
+		},
+		{
+			q: "In Listening 2, how long does his courage last?",
+			options: [
+				"One page.",
+				"Three chapters.",
+				"Until the fire.",
+				"The whole book."
+			],
+			answer: 0,
+			why: "\"His courage arrives in the third act and lasts one page.\""
+		}
+	],
+	D212: [
+		{
+			q: "In Listening 3, where did the popularity come from?",
+			options: [
+				"A school syllabus.",
+				"The reviews.",
+				"The film.",
+				"The second edition."
+			],
+			answer: 0,
+			why: "\"Its popularity came from a school syllabus, not from the reviews.\""
+		},
+		{
+			q: "In Listening 3, what was the motive in the end?",
+			options: [
+				"Fear, not revenge.",
+				"Revenge, not fear.",
+				"Money, and the borrowed chair.",
+				"Destiny, as the first scene says."
+			],
+			answer: 0,
+			why: "\"The motive was never revenge; it was fear.\""
+		},
+		{
+			q: "In Listening 3, what is the last line?",
+			options: [
+				"The first line with one word changed.",
+				"A new sentence about the letter.",
+				"The moral, stated by the aunt.",
+				"The brother's name."
+			],
+			answer: 0,
+			why: "\"The last line is the first line with one word changed.\""
+		}
+	],
 	D204: [
 		{
 			q: "In Listening 1, why is the second quote not cheaper?",
@@ -84066,6 +85121,18 @@ var LISTEN_ROLES = {
 		a: "راندا",
 		b: "تامر"
 	},
+	D210: {
+		a: "سلمى",
+		b: "طارق"
+	},
+	D211: {
+		a: "سلمى",
+		b: "طارق"
+	},
+	D212: {
+		a: "سلمى",
+		b: "طارق"
+	},
 	D205: {
 		a: "هالة",
 		b: "مجدي"
@@ -84309,6 +85376,9 @@ var DLG_AUDIO = {
 	D205: "/assets/D205-BzOLgH0c.mp3",
 	D206: "/assets/D206-DTD7eZ5f.mp3",
 	D207: "/assets/D207-C_KVPZD7.mp3",
+	D210: "/assets/D210-B1uFxIOh.mp3",
+	D211: "/assets/D211-z3xIWuku.mp3",
+	D212: "/assets/D212-DCgX4xx8.mp3",
 	D208: "/assets/D208-S2ApzAeQ.mp3",
 	D209: "/assets/D209-DnBVvAFh.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
@@ -91243,6 +92313,181 @@ var B2U38_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u39exam.ts
+var B2U39_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is a port town in the winter, and the weather does half the work.",
+		"options": [
+			"critic",
+			"moral",
+			"setting",
+			"climax"
+		],
+		"answer": 2,
+		"why": "The setting is a port town in the winter, and the weather does half the work."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ knows what the boy is thinking and never says how.",
+		"options": [
+			"coward",
+			"narrator",
+			"critic",
+			"masterpiece"
+		],
+		"answer": 1,
+		"why": "The narrator knows what the boy is thinking and never says how."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Nobody states the ___; the story is about the reader working it out.",
+		"options": [
+			"thrill",
+			"grief",
+			"popularity",
+			"motive"
+		],
+		"answer": 3,
+		"why": "Nobody states the motive; the story is about the reader working it out."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ starts over a borrowed chair and ends over an inheritance.",
+		"options": [
+			"conflict",
+			"atmosphere",
+			"genre",
+			"despair"
+		],
+		"answer": 0,
+		"why": "The conflict starts over a borrowed chair and ends over an inheritance."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "His ___ arrives in the third act and lasts exactly one page.",
+		"options": [
+			"cruelty",
+			"persistence",
+			"courage",
+			"destiny"
+		],
+		"answer": 2,
+		"why": "His courage arrives in the third act and lasts exactly one page."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ is worst on page two hundred, and the ending earns it back.",
+		"options": [
+			"thriller",
+			"despair",
+			"coincidence",
+			"fate"
+		],
+		"answer": 1,
+		"why": "The despair is at its worst on page two hundred and the ending earns it back."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses the past perfect continuous correctly?",
+		"options": [
+			"I had been read for an hour before I noticed the narrator.",
+			"I was been reading for an hour before I noticed the narrator.",
+			"I had reading for an hour before I noticed the narrator.",
+			"I had been reading for an hour before I noticed the narrator."
+		],
+		"answer": 3,
+		"why": "Past perfect continuous: had been + -ing before a past event."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence says how long the activity had gone on before the past event?",
+		"options": [
+			"She had been carrying the letter for two days before she opened it.",
+			"She had been carrying the letter when she opened it.",
+			"She was carried the letter for two days.",
+			"She had carry the letter for two days."
+		],
+		"answer": 0,
+		"why": "for two days before she opened it is the duration the form carries."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses lead up correctly?",
+		"options": [
+			"Those are the chapters that lead up the fire.",
+			"Those are the chapters that lead up to the fire.",
+			"Those are the chapters that lead up to the fire happens.",
+			"Those are the chapters that lead up in the fire."
+		],
+		"answer": 1,
+		"why": "lead up to + the event; the to is required."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence is correct?",
+		"options": [
+			"The scenes lead up the fire in the kitchen.",
+			"The scenes lead up to the fire is in the kitchen.",
+			"The scenes lead up to the fire in the kitchen.",
+			"The scenes are lead up to the fire in the kitchen."
+		],
+		"answer": 2,
+		"why": "lead up to + the event, with no clause after to."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "Why does the reader accept the meeting on the ferry?",
+		"options": [
+			"Because the ferry is in the first chapter.",
+			"Because the narrator arranges it.",
+			"Because one coincidence is allowed in a novel.",
+			"Because the critic praises it."
+		],
+		"answer": 2,
+		"why": "\"One coincidence is allowed, and the second costs the writer the reader.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "What does the fire lead up to?",
+		"options": [
+			"Nothing, which is the point.",
+			"The wedding the genre promised.",
+			"The climax in the kitchen.",
+			"The letter coming back."
+		],
+		"answer": 0,
+		"why": "\"The fire leads up to nothing, which is the point.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "What is the motive in the end?",
+		"options": [
+			"Revenge, not fear.",
+			"Fear, not revenge.",
+			"Money, and the borrowed chair.",
+			"Destiny, as the first scene says."
+		],
+		"answer": 1,
+		"why": "\"The motive was never revenge; it was fear.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -91308,7 +92553,8 @@ var UNIT_DIALOGUE = {
 	B2U35: "D198",
 	B2U36: "D201",
 	B2U37: "D204",
-	B2U38: "D207"
+	B2U38: "D207",
+	B2U39: "D210"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -91647,6 +92893,11 @@ var UNIT_TEXTS = {
 		"D207",
 		"D208",
 		"D209"
+	],
+	B2U39: [
+		"D210",
+		"D211",
+		"D212"
 	]
 };
 // src/UnitExam.tsx
@@ -91703,6 +92954,7 @@ function buildItems(unitId) {
 	if (unitId === "B2U36") return B2U36_EXAM.map(resolveStored);
 	if (unitId === "B2U37") return B2U37_EXAM.map(resolveStored);
 	if (unitId === "B2U38") return B2U38_EXAM.map(resolveStored);
+	if (unitId === "B2U39") return B2U39_EXAM.map(resolveStored);
 	if (unitId === "B2U33") return B2U33_EXAM.map(resolveStored);
 	if (unitId === "B2U32") return B2U32_EXAM.map(resolveStored);
 	if (unitId === "B2U31") return B2U31_EXAM.map(resolveStored);

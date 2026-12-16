@@ -5,3 +5,7 @@ B2U36	B2U36-12-natural.mp3	the word is patrol	The word is petrol.	homophone	patr
 B2U36	B2U36-12-slow.mp3	the word is patrol	The word is petrol.	homophone	the same homophone at the slow speed: the word is present and audible, and the recogniser spells it petrol
 B2U38	B2U38-7-natural.mp3	the word is come along	The word has come along.	merge-split	the carrier and the first word merge into "has come", the same shape as "is bin" heard as "has been"; the phrase is present and nothing is missing
 B2U38	B2U38-7-slow.mp3	the word is come along	The word has come along.	merge-split	the same merge at the slow speed, with the phrase audible in full
+B2U39	B2U39-7-natural.mp3	the word is come back	The word has come back.	merge-split	the carrier and the two-word card are heard as one phrase, "has come back"; the card is present in the clip and nothing is missing
+B2U39	B2U39-7-slow.mp3	the word is come back	The word has come back.	merge-split	the same merge at the slow speed, re-recorded once and identical, so it is the recogniser and not the take
+B2U39	B2U39-14-natural.mp3	the word is come up	The word has come up.	merge-split	the carrier and the two-word card are heard as one phrase, "has come up"; the card is present in the clip
+B2U39	B2U39-14-slow.mp3	the word is come up	The word has come up.	merge-split	the same merge at the slow speed, re-recorded once and identical, so it is the recogniser and not the take

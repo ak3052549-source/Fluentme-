@@ -1612,6 +1612,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, where do they cross the stream?", options: ["At the stones.", "At the bridge.", "At the gate.", "They do not cross it."], answer: 1, why: "\"Then we cross at the bridge and not at the stones.\"" },
         { q: "In Listening 3, what did the pond cost them?", options: ["An hour and the best photograph.", "Two hours and a flask.", "Nothing, they walked past it.", "A mile of the trail."], answer: 0, why: "\"The pond cost us an hour and gave us the best photograph.\"" },
     ],
+    D210: [
+        { q: "In Listening 1, why does Salma let the meeting on the ferry pass?", options: ["Because one coincidence is allowed in a novel.", "Because the ferry is in the first chapter.", "Because the narrator arranges it.", "Because the critic praises it."], answer: 0, why: "\"One coincidence is allowed, and the second costs the writer the reader.\"" },
+        { q: "In Listening 1, what is the motive for the brother's silence?", options: ["Revenge.", "Fear of the aunt.", "Money for the house.", "He does not know either."], answer: 0, why: "\"Revenge, and the book takes eleven years to admit it.\"" },
+        { q: "In Listening 1, what happens to the letter?", options: ["It comes back in the last chapter and means something else.", "It is burned in the kitchen.", "It is never mentioned again.", "The aunt keeps it."], answer: 0, why: "\"The letter comes back in the last chapter and means something else.\"" },
+    ],
+    D211: [
+        { q: "In Listening 2, where does the terror come from?", options: ["A door that is already open.", "A dog in the kitchen.", "The weather in the first chapter.", "The reviews Tarek read."], answer: 0, why: "\"The terror comes from a door that is already open.\"" },
+        { q: "In Listening 2, what is the climax?", options: ["A quiet refusal to rescue.", "The fire in the kitchen.", "The dog moving.", "The last page."], answer: 0, why: "\"That refusal is the climax, and it is quiet.\"" },
+        { q: "In Listening 2, how long does his courage last?", options: ["One page.", "Three chapters.", "Until the fire.", "The whole book."], answer: 0, why: "\"His courage arrives in the third act and lasts one page.\"" },
+    ],
+    D212: [
+        { q: "In Listening 3, where did the popularity come from?", options: ["A school syllabus.", "The reviews.", "The film.", "The second edition."], answer: 0, why: "\"Its popularity came from a school syllabus, not from the reviews.\"" },
+        { q: "In Listening 3, what was the motive in the end?", options: ["Fear, not revenge.", "Revenge, not fear.", "Money, and the borrowed chair.", "Destiny, as the first scene says."], answer: 0, why: "\"The motive was never revenge; it was fear.\"" },
+        { q: "In Listening 3, what is the last line?", options: ["The first line with one word changed.", "A new sentence about the letter.", "The moral, stated by the aunt.", "The brother's name."], answer: 0, why: "\"The last line is the first line with one word changed.\"" },
+    ],
     D204: [
         { q: "In Listening 1, why is the second quote not cheaper?", options: ["Because it covers more work.", "Because it is a longer document.", "Because the first quote was wrong.", "Because the bank refused it."], answer: 0, why: "\"Then the second is not cheaper, it is only larger.\"" },
         { q: "In Listening 1, what is on page nine?", options: ["The exclusion about the shed.", "The declaration.", "The price of the survey.", "The broker's signature."], answer: 0, why: "\"The exclusion is on page nine, and page nine is where the money is.\"" },
@@ -1976,6 +1991,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D207: { a: 'كريم', b: 'دينا' },
     D208: { a: 'سامي', b: 'نور' },
     D209: { a: 'راندا', b: 'تامر' },
+    D210: { a: 'سلمى', b: 'طارق' },
+    D211: { a: 'سلمى', b: 'طارق' },
+    D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
     D206: { a: 'نبيل', b: 'ياسمين' },
     D202: { a: 'رانيا', b: 'فادي' },

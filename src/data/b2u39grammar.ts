@@ -1,0 +1,62 @@
+// One grammar point for B2U39: past perfect continuous.
+export const B2U39_GRAMMAR = [
+    {
+        "id": "B2G39",
+        "unit": "B2U39",
+        "level": "B2",
+        "order": 136,
+        "guide_before_practice": true,
+        "title_ar": "الماضي التام المستمر",
+        "title_en": "Past perfect continuous for activity in progress before a past event",
+        "rule_ar": "had been + -ing تصف نشاطًا كان جاريًا قبل حدث ماضٍ، وتقول عادةً كم استمر أو كم كان شاقًا: I had been reading for an hour before I noticed the narrator. والحدث الماضي يأتي بعدها عادةً بـ before أو when. ولا نستخدم was been، ولا had + المصدر وحده.",
+        "forms": [
+            {
+                "label": "قراءة استمرت ساعة",
+                "example": "I had been reading for an hour before I noticed the narrator."
+            },
+            {
+                "label": "حمل استمر يومين",
+                "example": "She had been carrying the letter for two days before she opened it."
+            },
+            {
+                "label": "جدل استمر ساعة",
+                "example": "We had been arguing about the ending for an hour and we still disagree."
+            }
+        ],
+        "examples": [
+            "I had been reading for an hour before I noticed the narrator.",
+            "She had been carrying the letter for two days before she opened it.",
+            "We had been arguing about the ending for an hour and we still disagree."
+        ],
+        "example": "I had been reading for an hour before I noticed the narrator. / She had been carrying the letter for two days before she opened it. / We had been arguing about the ending for an hour and we still disagree.",
+        "common_mistake_ar": "الخطأ|\nI was been reading for an hour before I noticed the narrator.\nالصواب|\nI had been reading for an hour before I noticed the narrator.\n",
+        "words_used": [],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "Which sentence is correct about the wait?",
+                "options": [
+                    "I had been waiting for the motive since chapter three.",
+                    "I had waiting for the motive since chapter three.",
+                    "I was been waiting for the motive since chapter three.",
+                    "I had been wait for the motive since chapter three."
+                ],
+                "answer": 0,
+                "why": "had been + -ing, and since marks where the activity started."
+            },
+            {
+                "kind": "choice",
+                "q": "Which sentence says how long the activity had gone on?",
+                "options": [
+                    "She had been running when the dog moved.",
+                    "She had been running for two pages before the dog moved.",
+                    "She was been running for two pages.",
+                    "She had run for two pages before the dog moved."
+                ],
+                "answer": 1,
+                "why": "for two pages before the event is the duration the past perfect continuous carries."
+            }
+        ],
+        "quiz_ids": []
+    }
+];

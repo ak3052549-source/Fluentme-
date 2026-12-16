@@ -29,7 +29,7 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
    - ar: المصير هو العذر الذي تستخدمه الحبكة حين لا يكون لديها سبب أفضل.
 11. **coincidence** (noun) | the meeting the reader accepts and the critic does not | مصادفة | One coincidence is allowed in a novel and the second one costs the writer the reader.
    - ar: مصادفة واحدة مسموح بها في رواية، والمصادفة الثانية تكلّف الكاتب قارئه.
-12. **conflict** (noun) | the disagreement that is the engine, not the decoration | صراع | The conflict starts over a borrowed chair and ends over an inheritance.
+12. **conflict** (noun) | the disagreement that is the engine, not the decoration | صراع | The conflict starts over a borrowed ladder and ends over an inheritance.
    - ar: يبدأ الصراع على كرسي مستعار وينتهي على ميراث.
 13. **destiny** (noun) | fate with a prophecy attached and someone who believes it | قدر | Destiny is mentioned twice in the first scene so that nobody misses it later.
    - ar: يُذكر القدر مرتين في المشهد الأول حتى لا يفوته أحد لاحقًا.
@@ -115,7 +115,7 @@ _Two readers on a train, arguing about a novel they have both finished and neith
 10. Tarek: I had been waiting for the motive since chapter three. | كنت أنتظر الدافع منذ الفصل الثالث.
 11. Salma: The coincidence is the meeting on the ferry, and I let it pass. | المصادفة هي اللقاء في العبّارة، وقد قبلتها.
 12. Tarek: One coincidence is allowed, and the second costs the writer the reader. | مصادفة واحدة مسموح بها، والثانية تكلّف الكاتب قارئه.
-13. Salma: The conflict starts over a borrowed chair and ends over money. | يبدأ الصراع على كرسي مستعار وينتهي على المال.
+13. Salma: The conflict starts over a borrowed ladder and ends over money. | يبدأ الصراع على كرسي مستعار وينتهي على المال.
 14. Tarek: Fate is the excuse the plot uses when it has no better reason. | المصير عذر تستخدمه الحبكة حين لا يكون لديها سبب أفضل.
 15. Salma: Destiny is mentioned twice in the first scene, so nobody misses it later. | يُذكر القدر مرتين في المشهد الأول حتى لا يفوته أحد لاحقًا.
 16. Tarek: The subject of the money comes up at dinner and the room goes quiet. | يُطرح موضوع المال على العشاء فيصمت الغرفة.
@@ -155,7 +155,7 @@ _The same kitchen thirty years later, and two people writing a review they will 
 1. Tarek: The theme is that a promise outlives the person who made it. | الفكرة أن الوعد يبقى بعد من قطعه.
 2. Salma: The aunt states the moral and the ending contradicts her. | تقول العمة المغزى الأخلاقي وتناقضها النهاية.
 3. Tarek: One critic called it slow in October. | وصفه ناقد بأنه بطيء في أكتوبر.
-4. Salma: The same critic reread it every year after that. | وأعاد الناقد نفسه قراءته كل عام بعد ذلك.
+4. Salma: The same critic read it again every year after that. | وأعاد الناقد نفسه قراءته كل عام بعد ذلك.
 5. Tarek: Its popularity came from a school syllabus, not from the reviews. | جاءت شعبيته من منهج مدرسي لا من المراجعات.
 6. Salma: It sold four hundred copies and was called a masterpiece in its twentieth year. | بيعت منه أربعمئة نسخة وسُمّي تحفة في عامه العشرين.
 7. Tarek: The last scene plays out in the same kitchen, thirty years later. | يتكشّف المشهد الأخير في المطبخ نفسه بعد ثلاثين سنة.
@@ -185,7 +185,7 @@ _The same kitchen thirty years later, and two people writing a review they will 
    A. coward · B. narrator · C. critic · D. masterpiece
 3. Nobody states the ___; the story is about the reader working it out.
    A. thrill · B. grief · C. popularity · D. motive
-4. The ___ starts over a borrowed chair and ends over an inheritance.
+4. The ___ starts over a borrowed ladder and ends over an inheritance.
    A. conflict · B. atmosphere · C. genre · D. despair
 5. His ___ arrives in the third act and lasts exactly one page.
    A. cruelty · B. persistence · C. courage · D. destiny
@@ -233,7 +233,7 @@ _The same kitchen thirty years later, and two people writing a review they will 
 13. What is the motive in the end?
    A. Revenge, not fear.
    B. Fear, not revenge.
-   C. Money, and the borrowed chair.
+   C. Money, and the borrowed ladder.
    D. Destiny, as the first scene says.
 
 **Answer key:** 1C 2B 3D 4A 5C 6B 7D 8A 9B 10C 11C 12A 13B
