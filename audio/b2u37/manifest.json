@@ -1,0 +1,643 @@
+{
+    "unit": "B2U37",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U37-1-natural.mp3",
+            "text": "decorate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛkɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U37-1-slow.mp3",
+            "text": "decorate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛkɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U37-2-natural.mp3",
+            "text": "exclusion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛksklˈuːʒən"
+        },
+        {
+            "file": "public/wordaudio/B2U37-2-slow.mp3",
+            "text": "exclusion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛksklˈuːʒən"
+        },
+        {
+            "file": "public/wordaudio/B2U37-3-natural.mp3",
+            "text": "declaration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌɛklɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U37-3-slow.mp3",
+            "text": "declaration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌɛklɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U37-4-natural.mp3",
+            "text": "comparison",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmpˈæɹɪsən"
+        },
+        {
+            "file": "public/wordaudio/B2U37-4-slow.mp3",
+            "text": "comparison",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmpˈæɹɪsən"
+        },
+        {
+            "file": "public/wordaudio/B2U37-5-natural.mp3",
+            "text": "decline",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻklˈaɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U37-5-slow.mp3",
+            "text": "decline",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻklˈaɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U37-6-natural.mp3",
+            "text": "maintenance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈeɪntənəns"
+        },
+        {
+            "file": "public/wordaudio/B2U37-6-slow.mp3",
+            "text": "maintenance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈeɪntənəns"
+        },
+        {
+            "file": "public/wordaudio/B2U37-7-natural.mp3",
+            "text": "go over",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˌoʊ ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-7-slow.mp3",
+            "text": "go over",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˌoʊ ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-8-natural.mp3",
+            "text": "hail",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U37-8-slow.mp3",
+            "text": "hail",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U37-9-natural.mp3",
+            "text": "lightning",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈaɪtnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-9-slow.mp3",
+            "text": "lightning",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈaɪtnɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-10-natural.mp3",
+            "text": "thunder",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "θˈʌndɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-10-slow.mp3",
+            "text": "thunder",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "θˈʌndɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-11-natural.mp3",
+            "text": "burst",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɜːst"
+        },
+        {
+            "file": "public/wordaudio/B2U37-11-slow.mp3",
+            "text": "burst",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɜːst"
+        },
+        {
+            "file": "public/wordaudio/B2U37-12-natural.mp3",
+            "text": "frost",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹˈɔst"
+        },
+        {
+            "file": "public/wordaudio/B2U37-12-slow.mp3",
+            "text": "frost",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹˈɔst"
+        },
+        {
+            "file": "public/wordaudio/B2U37-13-natural.mp3",
+            "text": "fall in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːl ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U37-13-slow.mp3",
+            "text": "fall in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːl ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U37-14-natural.mp3",
+            "text": "plumber",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "plˈʌmɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-14-slow.mp3",
+            "text": "plumber",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "plˈʌmɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-15-natural.mp3",
+            "text": "electrician",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ᵻlɛktɹˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U37-15-slow.mp3",
+            "text": "electrician",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ᵻlɛktɹˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U37-16-natural.mp3",
+            "text": "builder",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɪldɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-16-slow.mp3",
+            "text": "builder",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɪldɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-17-natural.mp3",
+            "text": "assemble",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈɛmbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U37-17-slow.mp3",
+            "text": "assemble",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈɛmbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U37-18-natural.mp3",
+            "text": "remove",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻmˈuːv"
+        },
+        {
+            "file": "public/wordaudio/B2U37-18-slow.mp3",
+            "text": "remove",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻmˈuːv"
+        },
+        {
+            "file": "public/wordaudio/B2U37-19-natural.mp3",
+            "text": "tile",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈaɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U37-19-slow.mp3",
+            "text": "tile",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈaɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U37-20-natural.mp3",
+            "text": "nail",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U37-20-slow.mp3",
+            "text": "nail",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈeɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U37-21-natural.mp3",
+            "text": "chimney",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈɪmni"
+        },
+        {
+            "file": "public/wordaudio/B2U37-21-slow.mp3",
+            "text": "chimney",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈɪmni"
+        },
+        {
+            "file": "public/wordaudio/B2U37-22-natural.mp3",
+            "text": "shed",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈɛd"
+        },
+        {
+            "file": "public/wordaudio/B2U37-22-slow.mp3",
+            "text": "shed",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈɛd"
+        },
+        {
+            "file": "public/wordaudio/B2U37-23-natural.mp3",
+            "text": "hedge",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɛdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-23-slow.mp3",
+            "text": "hedge",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɛdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-24-natural.mp3",
+            "text": "landing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈændɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-24-slow.mp3",
+            "text": "landing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈændɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-25-natural.mp3",
+            "text": "damp",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈæmp"
+        },
+        {
+            "file": "public/wordaudio/B2U37-25-slow.mp3",
+            "text": "damp",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈæmp"
+        },
+        {
+            "file": "public/wordaudio/B2U37-26-natural.mp3",
+            "text": "concrete",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːŋkɹiːt"
+        },
+        {
+            "file": "public/wordaudio/B2U37-26-slow.mp3",
+            "text": "concrete",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːŋkɹiːt"
+        },
+        {
+            "file": "public/wordaudio/B2U37-27-natural.mp3",
+            "text": "foundation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "faʊndˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U37-27-slow.mp3",
+            "text": "foundation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "faʊndˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U37-28-natural.mp3",
+            "text": "theft",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "θˈɛft"
+        },
+        {
+            "file": "public/wordaudio/B2U37-28-slow.mp3",
+            "text": "theft",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "θˈɛft"
+        },
+        {
+            "file": "public/wordaudio/B2U37-29-natural.mp3",
+            "text": "intruder",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntɹˈuːdɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-29-slow.mp3",
+            "text": "intruder",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntɹˈuːdɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U37-30-natural.mp3",
+            "text": "deed",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈiːd"
+        },
+        {
+            "file": "public/wordaudio/B2U37-30-slow.mp3",
+            "text": "deed",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈiːd"
+        },
+        {
+            "file": "public/wordaudio/B2U37-31-natural.mp3",
+            "text": "caution",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɔːʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U37-31-slow.mp3",
+            "text": "caution",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɔːʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U37-32-natural.mp3",
+            "text": "sue",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U37-32-slow.mp3",
+            "text": "sue",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U37-33-natural.mp3",
+            "text": "lock in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɑːk ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U37-33-slow.mp3",
+            "text": "lock in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɑːk ˈɪn"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U37S-1-sentence.mp3",
+            "text": "The quote covers decorating the back room and nothing else",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-2-sentence.mp3",
+            "text": "The exclusion is on page nine and it is about the shed",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-3-sentence.mp3",
+            "text": "A declaration that leaves out the jewellery is a declaration you will regret",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-4-sentence.mp3",
+            "text": "A comparison of two quotes takes an hour and saves a year",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-5-sentence.mp3",
+            "text": "We decline the first quote and say why",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-6-sentence.mp3",
+            "text": "Maintenance is cheaper than a claim and nobody photographs it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-7-sentence.mp3",
+            "text": "Go over the exclusions with me before you sign",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-8-sentence.mp3",
+            "text": "The hail took three windows and the insurance took a week",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-9-sentence.mp3",
+            "text": "Lightning hit the aerial and the television died with it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-10-sentence.mp3",
+            "text": "The thunder was close enough to stop the conversation",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-11-sentence.mp3",
+            "text": "A pipe burst in the loft and the ceiling came down",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-12-sentence.mp3",
+            "text": "The frost split the outside tap and nobody noticed until March",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-13-sentence.mp3",
+            "text": "Part of the roof fell in over the landing",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-14-sentence.mp3",
+            "text": "The plumber came at midnight and charged for the hour",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-15-sentence.mp3",
+            "text": "The electrician found water in the fuse box",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-16-sentence.mp3",
+            "text": "The builder says the wall is a week and the roof is a month",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-17-sentence.mp3",
+            "text": "Assemble the frame on the floor and then lift it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-18-sentence.mp3",
+            "text": "Remove the broken tile before the new one goes on",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-19-sentence.mp3",
+            "text": "The quote is for forty tiles and the roof has sixty",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-20-sentence.mp3",
+            "text": "One nail let go and the whole row followed it",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-21-sentence.mp3",
+            "text": "The chimney came down on the shed and not on the house",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-22-sentence.mp3",
+            "text": "The shed is not in the policy and the mower was in the shed",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-23-sentence.mp3",
+            "text": "The hedge belongs to the neighbour and the branch is ours",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-24-sentence.mp3",
+            "text": "The water reached the landing before anybody woke",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-25-sentence.mp3",
+            "text": "The damp is what the assessor will not pay for",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-26-sentence.mp3",
+            "text": "The crack in the concrete is older than the policy",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-27-sentence.mp3",
+            "text": "A crack above the window is the foundation saying something",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-28-sentence.mp3",
+            "text": "Theft is covered and the bicycle is not",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-29-sentence.mp3",
+            "text": "The intruder came through the window the storm had broken",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-30-sentence.mp3",
+            "text": "The deed is in the bank and the bank wants a copy of the claim",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-31-sentence.mp3",
+            "text": "The assessor wrote a caution about the roof and paid for the window",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-32-sentence.mp3",
+            "text": "Nobody sues an insurer over four hundred pounds",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U37S-33-sentence.mp3",
+            "text": "Lock in the price before the survey and not after it",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

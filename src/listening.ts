@@ -1597,6 +1597,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does Mariam say about the hole?", options: ["The hole is the detail that helps.", "The hole means it cannot be claimed.", "The hole was not described.", "The hole makes it worthless."], answer: 0, why: "\"The hole is the detail that helps. Nobody describes the hole.\"" },
         { q: "In Listening 3, what does Salma confess?", options: ["That she took the wrong bag home.", "That she lost the glove.", "That she lied about the hole.", "That she works in the shop."], answer: 0, why: "\"I confess I also took the wrong bag home.\"" },
     ],
+    D204: [
+        { q: "In Listening 1, why is the second quote not cheaper?", options: ["Because it covers more work.", "Because it is a longer document.", "Because the first quote was wrong.", "Because the bank refused it."], answer: 0, why: "\"Then the second is not cheaper, it is only larger.\"" },
+        { q: "In Listening 1, what is on page nine?", options: ["The exclusion about the shed.", "The declaration.", "The price of the survey.", "The broker's signature."], answer: 0, why: "\"The exclusion is on page nine, and page nine is where the money is.\"" },
+        { q: "In Listening 1, what does Amal say the bank visit is?", options: ["The first visit.", "The second visit.", "The last visit.", "Not necessary."], answer: 0, why: "\"Then the bank is your first visit and this office is your second.\"" },
+    ],
+    D205: [
+        { q: "In Listening 2, what did the hail take?", options: ["The greenhouse and two windows.", "The aerial.", "The outside tap.", "The shed."], answer: 0, why: "\"The hail took the greenhouse and both windows on the landing.\"" },
+        { q: "In Listening 2, where did the pipe burst?", options: ["In the kitchen.", "In the loft.", "In the shed.", "Under the path."], answer: 1, why: "\"And then a pipe burst in the loft.\"" },
+        { q: "In Listening 2, what will the assessor see first?", options: ["The shed.", "The hedge.", "The damp.", "The chimney."], answer: 2, why: "\"Then the damp is the first thing he sees.\"" },
+    ],
+    D206: [
+        { q: "In Listening 3, what did the builder tell Yasmine?", options: ["Not to touch the chimney.", "Not to call the plumber.", "To replace the roof.", "To sell the house."], answer: 0, why: "\"The builder told me not to touch the chimney until the assessor has seen it.\"" },
+        { q: "In Listening 3, what did one nail do?", options: ["It held the tile.", "It let go and the row followed it.", "It broke the window.", "It was the wrong size."], answer: 1, why: "\"One nail let go and the row followed it, so check the nails.\"" },
+        { q: "In Listening 3, what does Nabil say about suing over a clause?", options: ["It is the fastest way to be paid.", "It costs more than the excess.", "It is covered by the policy.", "It needs the builder's signature."], answer: 1, why: "\"You can sue anybody, and it costs more than the excess.\"" },
+    ],
     D201: [
         { q: "In Listening 1, what does Dalia call the hazard in three flats?", options: ["The paint.", "The chip pan.", "The boiler.", "The door."], answer: 1, why: "\"The chip pan is the hazard in this building, and it is in three flats.\"" },
         { q: "In Listening 1, what does Hany agree to do tonight?", options: ["Buy a second guard.", "Move the paint.", "Count the flats at eleven.", "Write the letter."], answer: 2, why: "\"I will step up and count the flats at eleven.\"" },
@@ -1942,6 +1957,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D197: { a: 'سلمى', b: 'مريم' },
     D198: { a: 'يارا', b: 'عمر' },
     D201: { a: 'داليا', b: 'هاني' },
+    D204: { a: 'أمل', b: 'شريف' },
+    D205: { a: 'هالة', b: 'مجدي' },
+    D206: { a: 'نبيل', b: 'ياسمين' },
     D202: { a: 'رانيا', b: 'فادي' },
     D203: { a: 'سامح', b: 'لبنى' },
     D199: { a: 'هدى', b: 'كريم' },
