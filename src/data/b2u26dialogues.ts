@@ -16,8 +16,8 @@ export const B2U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "This is one bowl, and it is the fourth one this month.",
-                "ar": "هذا طبق واحد، وهو الرابع هذا الشهر."
+                "en": "This is one bowl, and it is the fourth one this month, and the craft is older than the word for it.",
+                "ar": "هذا طبق واحد، وهو الرابع هذا الشهر، والحرفة أقدم من كلمتها."
             },
             {
                 "who": "A",
@@ -26,18 +26,18 @@ export const B2U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The straight ones are in the cupboard. These are the ones I keep.",
-                "ar": "المستقيمات في الخزانة. هذه هي التي أحتفظ بها."
+                "en": "The straight ones are in the cupboard. These are the ones I keep, and a collector would keep neither.",
+                "ar": "المستقيمة في الخزانة. هذه هي التي أحتفظ بها، والجامع لا يحتفظ بواحد منها."
             },
             {
                 "who": "A",
                 "en": "Why pottery? You could have taken up something with a chair.",
-                "ar": "لماذا الفخّار؟ كان يمكنك أن تبدأ شيئًا فيه كرسي."
+                "ar": "لمَ الفخّار؟ كان يمكنك اختيار شيء فيه كرسي."
             },
             {
                 "who": "B",
-                "en": "Because I sit all week. Pottery is the only hour when my hands decide.",
-                "ar": "لأنني أجلس الأسبوع كله. الفخّار الساعة الوحيدة التي تقرّر فيها يداي."
+                "en": "Because I sit all week. Pottery is the only hour of leisure when my hands decide.",
+                "ar": "لأنني أجلس طوال الأسبوع. الفخّار ساعة الفراغ الوحيدة التي تقرّر فيها يداي."
             },
             {
                 "who": "A",
@@ -46,38 +46,38 @@ export const B2U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is the proof I was there.",
-                "ar": "هذا دليل أنني كنت هناك."
+                "en": "That is the proof I was there, and the dedication is the nails.",
+                "ar": "هذا دليل أنني كنت هناك، والأظافر هي الإخلاص."
             },
             {
                 "who": "A",
                 "en": "I would rather do something that ends when it ends.",
-                "ar": "أنا أفضل شيئًا ينتهي حين ينتهي."
+                "ar": "أفضّل شيئًا ينتهي حين ينتهي."
             },
             {
                 "who": "B",
                 "en": "Nothing ends. The bowl dries, then it goes in the fire, then it cracks.",
-                "ar": "لا شيء ينتهي. الطبق يجفّ، ثم يدخل النار، ثم يتشقّق."
+                "ar": "لا شيء ينتهي. الطبق يجف، ثم يدخل النار، ثم يتشقّق."
             },
             {
                 "who": "A",
                 "en": "So it is not relaxing.",
-                "ar": "إذن هو ليس استرخاءً."
+                "ar": "إذن هو ليس مريحًا."
             },
             {
                 "who": "B",
                 "en": "It is exhausting in a good way. There is a difference.",
-                "ar": "إنه مُنهِك بطريقة جيّدة. هناك فرق."
+                "ar": "إنه مُتعب بطريقة جيدة. هناك فرق."
             },
             {
                 "who": "A",
-                "en": "My kind of exhausting is a long walk with no phone.",
-                "ar": "نوعي من الإنهاء مشية طويلة بلا هاتف."
+                "en": "My kind of exhausting is a long walk with no phone, and I would call it recreation rather than exercise.",
+                "ar": "نوع تعبي أنا مشي طويل بلا هاتف، وأسمّيه ترفيهًا لا تمرينًا."
             },
             {
                 "who": "B",
-                "en": "Then come on Saturday. The society is doing an outing to the quarry.",
-                "ar": "إذن تعالي السبت. الجمعية تقوم بنزهة إلى المحجر."
+                "en": "Then come on Saturday. The society is doing a hiking outing to the quarry.",
+                "ar": "إذن تعالي السبت. الجمعية تنظّم نزهة مشي إلى المقلع."
             },
             {
                 "who": "A",
@@ -87,17 +87,17 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The pottery society. Twelve people, one kiln, and a committee that argues about the kiln.",
-                "ar": "جمعية الفخّار. اثنا عشر شخصًا، وفرن واحد، ولجنة تتجادل في الفرن."
+                "ar": "جمعية الفخّار. اثنا عشر شخصًا، وفرن واحد، ولجنة تتجادل حول الفرن."
             },
             {
                 "who": "A",
                 "en": "I would rather not join a committee.",
-                "ar": "أنا أفضل ألا أنضم إلى لجنة."
+                "ar": "أفضّل ألا أنضم إلى لجنة."
             },
             {
                 "who": "B",
                 "en": "You do not join the committee. You join, and then you avoid it for a year.",
-                "ar": "أنت لا تنضم إلى اللجنة. تنضم إلى الجمعية، ثم تتجنّب اللجنة سنة."
+                "ar": "أنت لا تنضم إلى اللجنة. تنضم، ثم تتجنّبها سنة."
             },
             {
                 "who": "A",
@@ -121,12 +121,12 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Is this the chess club, or the room the chess club used to have?",
-                "ar": "هذا نادي الشطرنج، أم القاعة التي كان فيها نادي الشطرنج؟"
+                "ar": "هل هذا نادي الشطرنج، أم الغرفة التي كان فيها نادي الشطرنج؟"
             },
             {
                 "who": "B",
-                "en": "Both. The orchestra rehearses here on Wednesdays, so the boards live in that cupboard.",
-                "ar": "كلاهما. الأوركسترا تتدرّب هنا الأربعاء، فالرقاع تعيش في تلك الخزانة."
+                "en": "Both. The orchestra rehearses here on Wednesdays, so the boards live in the cupboard.",
+                "ar": "كلاهما. الأوركسترا تتدرّب هنا الأربعاء، فالرقاع في الخزانة."
             },
             {
                 "who": "A",
@@ -135,8 +135,8 @@ export const B2U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "On Saturday we play, and the orchestra plays somewhere else.",
-                "ar": "السبت نلعب، والأوركسترا تعزف في مكان آخر."
+                "en": "On Saturday we play, and the choir has the hall at six.",
+                "ar": "السبت نلعب، والكورال له القاعة في السادسة."
             },
             {
                 "who": "A",
@@ -146,37 +146,37 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Everyone says that. Then they beat me in twenty moves.",
-                "ar": "الجميع يقول ذلك. ثم يهزمونني في عشرين نقلة."
+                "ar": "الجميع يقولون ذلك. ثم يغلبونني في عشرين نقلة."
             },
             {
                 "who": "A",
                 "en": "I would rather watch first.",
-                "ar": "أفضل أن أشاهد أولًا."
+                "ar": "أفضّل أن أشاهد أولًا."
             },
             {
                 "who": "B",
                 "en": "Watching is participation. The club counts it.",
-                "ar": "المشاهدة مشاركة. النادي يحتسبها."
+                "ar": "المشاهدة مشاركة. النادي يحسبها."
             },
             {
                 "who": "A",
                 "en": "Does the club count anything else?",
-                "ar": "وهل يحتسب النادي شيئًا آخر؟"
+                "ar": "وهل يحسب النادي شيئًا آخر؟"
             },
             {
                 "who": "B",
-                "en": "The league. Six clubs, one table, and a tournament in March.",
-                "ar": "الدوري. ستة أندية، وجدول واحد، ودورة في مارس."
+                "en": "The league. Six clubs, one table, and a tournament in March, and two of them pursue it seriously.",
+                "ar": "الدوري. ستة أندية، وطاولة واحدة، ودورة في مارس، واثنان منها يسعيان إليها بجدية."
             },
             {
                 "who": "A",
                 "en": "A tournament sounds serious.",
-                "ar": "الدورة تبدو أمرًا جديًّا."
+                "ar": "الدورة تبدو جدية."
             },
             {
                 "who": "B",
-                "en": "It is a weekend and eleven months of practice. Mostly the practice.",
-                "ar": "هي عطلة أسبوع وأحد عشر شهرًا من التدريب. التدريب في الأغلب."
+                "en": "It is a weekend and eleven months of practice, and the enthusiast who practises alone wins it.",
+                "ar": "إنها نهاية أسبوع وأحد عشر شهرًا من التمرين، والمتحمّس الذي يتمرّن وحده يفوز بها."
             },
             {
                 "who": "A",
@@ -186,27 +186,27 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Two people do the work and four people have opinions. I am the two people.",
-                "ar": "شخصان يقومان بالعمل وأربعة لديهم آراء. أنا الشخصان."
+                "ar": "شخصان يقومان بالعمل وأربعة لهم آراء. وأنا الشخصان."
             },
             {
                 "who": "A",
                 "en": "What does membership cost?",
-                "ar": "كم يكلّف الانتساب؟"
+                "ar": "وكم تكلفة العضوية؟"
             },
             {
                 "who": "B",
                 "en": "Thirty a year, and the first evening is free.",
-                "ar": "ثلاثون في السنة، والمساء الأول مجاني."
+                "ar": "ثلاثون في السنة، والأمسية الأولى مجانية."
             },
             {
                 "who": "A",
                 "en": "What if I am terrible?",
-                "ar": "وإن كنت سيئة؟"
+                "ar": "وإن كنت سيئًا؟"
             },
             {
                 "who": "B",
-                "en": "Then you will be terrible in company, which is sociable, and cheaper than a gym.",
-                "ar": "إذن تكونين سيئة في صحبة، وهذا اجتماعي، وأرخص من صالة رياضة."
+                "en": "Then you will be terrible in company, which is sociable, and cheaper than a cinema.",
+                "ar": "إذن ستكون سيئًا في صحبة، وهذا اجتماعي، وأرخص من السينما."
             },
             {
                 "who": "A",
@@ -216,12 +216,12 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It is the argument that works. Bring a friend, and I will show off my opening.",
-                "ar": "إنها الحجة التي تنجح. أحضري صديقة، وسأتفاخر بافتتاحيتي."
+                "ar": "هي الحجة التي تعمل. أحضر صديقًا، وسأتفاخر بافتتاحيتي."
             },
             {
                 "who": "A",
                 "en": "Please do not show off. I would rather lose to an honest game.",
-                "ar": "لا تتفاخر، من فضلك. أفضل أن أخسر في لعبة نزيهة."
+                "ar": "من فضلك لا تتفاخر. أفضّل أن أخسر في لعبة نزيهة."
             }
         ]
     },
@@ -240,12 +240,12 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Nothing. That is the plan, and I would rather keep it.",
-                "ar": "لا شيء. هذه هي الخطة، وأفضل أن تبقى كذلك."
+                "ar": "لا شيء. هذه هي الخطة، وأفضّل أن أبقيها."
             },
             {
                 "who": "A",
                 "en": "You say that every Thursday, and every Saturday you are in the car by nine.",
-                "ar": "تقولين ذلك كل خميس، وكل سبت أنت في السيارة قبل التاسعة."
+                "ar": "تقولين ذلك كل خميس، وكل سبت تكونين في السيارة قبل التاسعة."
             },
             {
                 "who": "B",
@@ -260,52 +260,52 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Until the phone rings, and then I let it ring.",
-                "ar": "إلى أن يرنّ الهاتف، وحينها أتركه يرنّ."
+                "ar": "إلى أن يرن الهاتف، وحينها أتركه يرن."
             },
             {
                 "who": "A",
-                "en": "The club has an excursion to the coast.",
-                "ar": "النادي لديه رحلة منظّمة إلى الساحل."
+                "en": "The club has an excursion to the coast, and Mariam has a gardening morning on Sunday.",
+                "ar": "النادي عنده رحلة إلى الساحل، ومريم عندها صباح بستنة الأحد."
             },
             {
                 "who": "B",
                 "en": "The club has an excursion every month. The coast will be there next month.",
-                "ar": "النادي لديه رحلة كل شهر. الساحل سيكون هناك الشهر القادم."
+                "ar": "النادي عنده رحلة كل شهر. والساحل سيكون هناك الشهر القادم."
             },
             {
                 "who": "A",
-                "en": "There is also the barbecue at Mariam's.",
-                "ar": "وهناك أيضًا الشواء عند مريم."
+                "en": "There is also the barbecue at Mariam's, and she will show you her handicraft for two hours.",
+                "ar": "وهناك أيضًا الشواء عند مريم، وستعرض عليك أعمالها اليدوية ساعتين."
             },
             {
                 "who": "B",
-                "en": "The barbecue is at four, which is not morning, so that one survives.",
-                "ar": "الشواء الرابعة، وهذا ليس صباحًا، فهذه الخطة تنجو."
+                "en": "The barbecue is at four, which is not morning, so that one survives, and at four I am talkative.",
+                "ar": "الشواء في الرابعة، وهذا ليس صباحًا، فهو ينجو، وفي الرابعة أكون ثرثارة."
             },
             {
                 "who": "A",
                 "en": "And the market before it?",
-                "ar": "والسوق قبل ذلك؟"
+                "ar": "والسوق قبلها؟"
             },
             {
                 "who": "B",
-                "en": "We could browse the market. That is not a plan, that is walking with money.",
-                "ar": "يمكننا أن نتصفّح السوق. هذه ليست خطة، هذا مشي بالمال."
+                "en": "We could browse the market, and you could bring the camera and call it photography.",
+                "ar": "يمكننا أن نتجول في السوق، ويمكنك أن تحضر الكاميرا وتسمّيه تصويرًا."
             },
             {
                 "who": "A",
                 "en": "You would rather walk with money than sit at home.",
-                "ar": "أنت تفضلين المشي بالمال على الجلوس في البيت."
+                "ar": "تفضّلين المشي بالمال على الجلوس في البيت."
             },
             {
                 "who": "B",
                 "en": "I would rather do both, and I would rather not choose before nine.",
-                "ar": "أفضل أن أفعل الاثنين، وأفضل ألا أختار قبل التاسعة."
+                "ar": "أفضّل الاثنين، وأفضّل ألا أختار قبل التاسعة."
             },
             {
                 "who": "A",
                 "en": "So: sleep in, market, barbecue.",
-                "ar": "إذن: النوم متأخرًا، والسوق، والشواء."
+                "ar": "إذن: نوم متأخر، سوق، شواء."
             },
             {
                 "who": "B",
@@ -319,13 +319,13 @@ export const B2U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "She always asks. Last time it was bread for eleven people.",
-                "ar": "تسأل دائمًا. آخر مرة كان خبزًا لأحد عشر شخصًا."
+                "en": "She always asks. Last time it was bread for eleven people, and her fondness for my bread is the reason.",
+                "ar": "تطلب دائمًا. آخر مرة كان خبزًا لأحد عشر شخصًا، وولعها بخبزي هو السبب."
             },
             {
                 "who": "A",
                 "en": "And you brought it.",
-                "ar": "وقد أحضرتِه."
+                "ar": "وقد أحضرته."
             },
             {
                 "who": "B",
@@ -340,7 +340,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I would rather say nothing and be asked twice.",
-                "ar": "أفضل ألا أقول شيئًا وأن يُسأل مرتين."
+                "ar": "أفضّل ألا أقول شيئًا وأن يُسأل مني مرتين."
             }
         ]
     }

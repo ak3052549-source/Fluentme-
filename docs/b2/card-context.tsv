@@ -1,6 +1,6 @@
 # Snapshot of the coverage tool, not an authority. Regenerate with
 # python3 tests/card_context_test.py --write-baseline; the gate fails
-# when this file and the tool disagree. Written at 2026-12-16 09:50 from cec1499.
+# when this file and the tool disagree. Written at 2026-12-16 10:23 from d8ea8bf.
 unit	cards	unmet	unmet_cards
 a2u1	44	0	
 a2u2	44	0	
@@ -37,7 +37,7 @@ b2u22	36	0
 b2u23	35	0	
 b2u24	35	0	
 b2u25	35	7	transmission, missing, overnight, snowstorm, threaten, anxiously, annoyance
-b2u26	35	14	leisure, recreation, collector, enthusiast, dedication, pursue, gardening, handicraft, photography, hiking, craft, choir, fondness, talkative
+b2u26	35	0	
 b2u27	35	10	repetition, drill, adapt, costume, make-up, nerves, tension, clap, cheer, professional
 b2u28	35	0	
 b2u29	35	0	
