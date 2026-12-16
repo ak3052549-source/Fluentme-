@@ -43429,6 +43429,17 @@ var B2U34 = [
 		"ex_ar": "استعدته في أبريل، ولم أخرجه من البيت منذ ذلك الحين.",
 		"section": "B2U34S5",
 		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U34-34",
+		"unit": "B2U34",
+		"en": "run away",
+		"pos": "فعل مركب",
+		"sense": "to leave by running, usually because something frightened you",
+		"ex_en": "Do not let the dog run away when the gate is open",
+		"ex_ar": "لا تدع الكلب يهرب حين تكون البوابة مفتوحة.",
+		"section": "B2U34S5",
+		"src": "open-profile-selection"
 	}
 ];
 var B2U34_PATTERNS = [{
@@ -43503,7 +43514,8 @@ var B2U34_UNIT = {
 		"B2U34-30",
 		"B2U34-31",
 		"B2U34-32",
-		"B2U34-33"
+		"B2U34-33",
+		"B2U34-34"
 	],
 	"sections": [
 		{
@@ -43566,7 +43578,8 @@ var B2U34_UNIT = {
 				"B2U34-30",
 				"B2U34-31",
 				"B2U34-32",
-				"B2U34-33"
+				"B2U34-33",
+				"B2U34-34"
 			]
 		}
 	]
@@ -43793,8 +43806,8 @@ var B2U34_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "The dog chased him down the stairs, and the man got away.",
-				"ar": "طارد الكلبُ الرجلَ نزولًا على السلالم، وأفلت الرجل."
+				"en": "The man tried to run away, and the dog chased him down the stairs, but he got away.",
+				"ar": "حاول الرجل أن يهرب، فطارده الكلب نزولًا على السلالم، لكنه أفلت."
 			},
 			{
 				"who": "A",
@@ -44007,7 +44020,8 @@ var B2U34_AR = {
 	"B2U34-30": "يتلاشى",
 	"B2U34-31": "يتمهّل",
 	"B2U34-32": "بنفاد صبر",
-	"B2U34-33": "يستعيد"
+	"B2U34-33": "يستعيد",
+	"B2U34-34": "يهرب"
 };
 // src/data/b2u35.ts
 var B2U35 = [
@@ -84251,7 +84265,7 @@ var DLG_AUDIO = {
 	D193: "/assets/D193-CJbym8Ni.mp3",
 	D194: "/assets/D194-D6qwU7cL.mp3",
 	D195: "/assets/D195-CM_8rOWv.mp3",
-	D196: "/assets/D196-D_oYpa33.mp3",
+	D196: "/assets/D196-Cifa-lgC.mp3",
 	D197: "/assets/D197-DKF1E5p0.mp3",
 	D198: "/assets/D198-BgjepMQ2.mp3",
 	D199: "/assets/D199-BETSauRw.mp3",

@@ -462,6 +462,20 @@
             "voice": "af_heart",
             "speed": "slow",
             "phonemes": "ɡɛt bˈæk"
+        },
+        {
+            "file": "public/wordaudio/B2U34-34-natural.mp3",
+            "text": "run away",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌn ɐwˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U34-34-slow.mp3",
+            "text": "run away",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌn ɐwˈeɪ"
         }
     ],
     "gloss_clips": [],
@@ -629,6 +643,11 @@
         {
             "file": "public/wordaudio/B2U34S-33-sentence.mp3",
             "text": "I got it back in April, and I have not let it out of the house since",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U34S-34-sentence.mp3",
+            "text": "Do not let the dog run away when the gate is open",
             "voice": "af_heart"
         }
     ],

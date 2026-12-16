@@ -165,8 +165,8 @@ export const B2U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The dog chased him down the stairs, and the man got away.",
-                "ar": "طارد الكلبُ الرجلَ نزولًا على السلالم، وأفلت الرجل."
+                "en": "The man tried to run away, and the dog chased him down the stairs, but he got away.",
+                "ar": "حاول الرجل أن يهرب، فطارده الكلب نزولًا على السلالم، لكنه أفلت."
             },
             {
                 "who": "A",

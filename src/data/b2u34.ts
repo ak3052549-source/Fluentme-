@@ -363,6 +363,17 @@ export const B2U34 = [
         "ex_ar": "استعدته في أبريل، ولم أخرجه من البيت منذ ذلك الحين.",
         "section": "B2U34S5",
         "src": "open-profile-selection"
+    },
+    {
+        "id": "B2U34-34",
+        "unit": "B2U34",
+        "en": "run away",
+        "pos": "فعل مركب",
+        "sense": "to leave by running, usually because something frightened you",
+        "ex_en": "Do not let the dog run away when the gate is open",
+        "ex_ar": "لا تدع الكلب يهرب حين تكون البوابة مفتوحة.",
+        "section": "B2U34S5",
+        "src": "open-profile-selection"
     }
 ];
 
@@ -441,7 +452,8 @@ export const B2U34_UNIT = {
         "B2U34-30",
         "B2U34-31",
         "B2U34-32",
-        "B2U34-33"
+        "B2U34-33",
+        "B2U34-34"
     ],
     "sections": [
         {
@@ -504,7 +516,8 @@ export const B2U34_UNIT = {
                 "B2U34-30",
                 "B2U34-31",
                 "B2U34-32",
-                "B2U34-33"
+                "B2U34-33",
+                "B2U34-34"
             ]
         }
     ]

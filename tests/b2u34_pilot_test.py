@@ -36,17 +36,17 @@ def check(no_audio):
     # seventh vocabulary item: 7/2/1/3 is still thirteen.
     expected = {'word': 6, 'grammar': 2, 'pattern': 2, 'listen': 3}
 
-    assert len(words) == 33, len(words)
-    # This spine gives the unit two phrasal cards, not three.
-    assert sum(w['pos'] == 'فعل مركب' for w in words) == 2
-    assert len({w['id'] for w in words}) == 33
-    assert len({canonical(w['en']) for w in words}) == 33
+    assert len(words) == 34, len(words)
+    # The spine names three phrasal cards: get back, get away and run away.
+    assert sum(w['pos'] == 'فعل مركب' for w in words) == 3
+    assert len({w['id'] for w in words}) == 34
+    assert len({canonical(w['en']) for w in words}) == 34
     # The meaning lives in the language file, keyed by card id, and every card
     # must have one: a card with no Arabic is a card the learner cannot read.
-    assert len(lang) == 33 and {w['id'] for w in words} == set(lang)
-    assert len({canonical(v) for v in lang.values()}) == 33
+    assert len(lang) == 34 and {w['id'] for w in words} == set(lang)
+    assert len({canonical(v) for v in lang.values()}) == 34
     assert Counter(w['section'] for w in words) == {'B2U34S1': 7, 'B2U34S2': 7,
-                                                    'B2U34S3': 7, 'B2U34S4': 6, 'B2U34S5': 6}
+                                                    'B2U34S3': 7, 'B2U34S4': 6, 'B2U34S5': 7}
     prior_en = set()
     for file in DATA.iterdir():
         if re.fullmatch(r'(u\d+|a2u\d+|b1u\d+|topics)\.ts', file.name):
@@ -63,7 +63,7 @@ def check(no_audio):
     assert '"title_en": "Recover lost property"' in unit_block
     assert [d['title_ar'] for d in dialogues] == ['الاستقبال', 'الحظيرة', 'العودة']
     print('Identity: the unit names itself, and its three dialogues are its own.')
-    print('Vocabulary: 33 cards (31 single, 2 phrasal), 33 Arabic glosses in the language file,'
+    print('Vocabulary: 34 cards (31 single, 3 phrasal), 34 Arabic glosses in the language file,'
           ' zero duplicated headwords, none seen in an earlier unit.')
 
     assert grammar['id'] == 'B2G34' and len(grammar['examples']) == len(grammar['forms']) == 3
@@ -145,15 +145,15 @@ def check(no_audio):
         return {(re.search(pat, m['file']).group(1), m.get('speed')): m for m in items}
     mwords = by_id(media['word_clips'], r'B2U34-(\d+)-')
     msents = by_id(media['sentence_clips'], r'B2U34S-(\d+)-')
-    assert (len(mwords), len(media.get('gloss_clips') or []), len(msents)) == (66, 0, 33)
+    assert (len(mwords), len(media.get('gloss_clips') or []), len(msents)) == (68, 0, 34)
     expected_paths = set()
     for k, w in enumerate(words, 1):
         for item, field in [(mwords[(str(k), 'natural')], 'en'), (mwords[(str(k), 'slow')], 'en'),
                             (msents[(str(k), None)], 'ex_en')]:
             assert item['text'] == w[field] and item['voice'] == 'af_heart', (w['id'], field)
             expected_paths.add(item['file'])
-    assert len(expected_paths) == 99, len(expected_paths)
-    print('Recording script: 99 unique path/text/voice pairs, three slots, no Arabic gloss clip.')
+    assert len(expected_paths) == 102, len(expected_paths)
+    print('Recording script: 102 unique path/text/voice pairs, three slots, no Arabic gloss clip.')
 
     if no_audio:
         print('Audio files intentionally not checked in structural mode.')
@@ -165,8 +165,8 @@ def check(no_audio):
         if name.endswith('.carrier.wav'):
             continue
         assert a['sha256'] == sha(ROOT / ('public/wordaudio/' + name)), name
-    assert len({a['sha256'] for k, a in log.items() if not k.endswith('.carrier.wav')}) == 99
-    print('Installed word audio: 99/99 SHA-256 matches against the ledger, no duplicate content.')
+    assert len({a['sha256'] for k, a in log.items() if not k.endswith('.carrier.wav')}) == 102
+    print('Installed word audio: 102/102 SHA-256 matches against the ledger, no duplicate content.')
     for d in dialogues:
         name = d['id']
         side = json.loads((ROOT / ('src/assets/listen/%s.json' % name)).read_text())
@@ -185,7 +185,7 @@ def check(no_audio):
     assert t[0] == 0 and sorted(set(t)) == t and t[-1] < unit['duration']
     assert (ROOT / 'public/drill/B2U34.mp3').stat().st_size > 1000
     assert 'B2U34: {' in (ROOT / 'src/data/drill.ts').read_text()
-    print('Drill: 33 entries, timings strictly increasing, word then sentence twice,'
+    print('Drill: 34 entries, timings strictly increasing, word then sentence twice,'
           ' in both the manifest and drill.ts.')
 
 

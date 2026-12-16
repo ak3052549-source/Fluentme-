@@ -566,6 +566,27 @@
   "slot": "carrier",
   "text": "the word is get back"
  },
+ "B2U34-34-natural.mp3": {
+  "bytes": 15926,
+  "key": "3c13c84a9374a0b90747b2a5d3998ed5",
+  "sha256": "af54cedf1d79e7450f37076c859436dc7f7a582cbfdea64a1a755e2bedee04f9",
+  "slot": "natural",
+  "text": "run away"
+ },
+ "B2U34-34-slow.mp3": {
+  "bytes": 21359,
+  "key": "90391ca666aa69e087d5c10a63b8f9d2",
+  "sha256": "1b89d48001f7a61469a32ac27bef59932ad4dab10fffd9d6f4bf794064d6daea",
+  "slot": "slow",
+  "text": "run away"
+ },
+ "B2U34-34.carrier.wav": {
+  "bytes": 0,
+  "key": "f07243b8fa9c9a05eedb13aedf8a8bad",
+  "sha256": "carrier",
+  "slot": "carrier",
+  "text": "the word is run away"
+ },
  "B2U34-4-natural.mp3": {
   "bytes": 14254,
   "key": "30b17dc36fbdaee4df41c0087fa11ffb",
@@ -880,6 +901,13 @@
   "sha256": "76626f2a2a0d1150d4a3c776b965f89bd00c79c01fe88b4f2278c055fdb9de48",
   "slot": "sentence",
   "text": "I got it back in April, and I have not let it out of the house since"
+ },
+ "B2U34S-34-sentence.mp3": {
+  "bytes": 45183,
+  "key": "9291038b18157f551867f978f998ce1b",
+  "sha256": "5f45e4e5893fd98e3bc1b16264bf9e3fab7b747b6b356f83d0e8564be38cfe1d",
+  "slot": "sentence",
+  "text": "Do not let the dog run away when the gate is open"
  },
  "B2U34S-4-sentence.mp3": {
   "bytes": 50617,
