@@ -380,6 +380,14 @@ def main():
     print('%s: ledger %d rows, %d clip(s) still without a row, %d row(s) without a file%s'
           % (a.unit, len(rows), len(no_row), len(no_file),
              '' if complete else ' (partial run: the ledger is short but true)'))
+    # A full run stamps the inputs the audio was made from, so a later edit to a
+    # card or a script line fails `audio_inputs_test` by unit name until the clips
+    # are rebuilt. This is the structural half of the U34 near miss: a rebuild
+    # that keeps a slice of clips as "already made" cannot leave the unit looking
+    # verified against words it no longer teaches.
+    if complete and not no_row and not no_file:
+        import unit_audio_key
+        unit_audio_key.stamp(a.unit, dest)
     if no_file:
         print('FAIL: %d row(s) name a clip that is not there: %s'
               % (len(no_file), ', '.join(no_file[:5])))
