@@ -170,7 +170,7 @@ export const B2U22_EXAM = [
             "The settlement figure."
         ],
         "answer": 0,
-        "why": "\"Fourteen days, and the list with it.\"",
+        "why": "\"We will produce it within fourteen days, and we will compensate the six.\"",
         "listenIndex": 3
     }
 ];

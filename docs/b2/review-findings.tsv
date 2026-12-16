@@ -55,3 +55,8 @@ b2u19	whole unit	read	35 cards with glosses and both examples, 63 lines of D150-
 b2u20	exam listening 1	exam reason	The reason quoted the real line and then a second quotation that nobody says ("It is reported that the crowd was in the thousands, and the report is us"). The invented half is gone; the real quote stays	fixed
 b2u20	whole unit	read	35 cards with glosses and both examples, 63 lines of D153-D155 with Arabic, 12 exam items with keys: no other finding	fixed
 b2u20	level-wide	exam reasons	Tightened tests/exam_quote_test.py so EVERY quotation in a reason must be in the dialogue, not merely one of them; that is what caught the invented half above. No other unit gained a flag	fixed
+b2u21	whole unit	read	35 cards with glosses and both examples, 63 lines of D156-D158 with Arabic, 12 exam items with keys: no finding	fixed
+b2u22	B2U22-30	arabic	mistreat example rendered لم يُسأ أحد المعاملة (nobody was asked about treatment); now لم يُعامل أحد معاملة سيئة	fixed
+b2u22	exam listening 3	exam reason	Quoted "Fourteen days, and the list with it", which the line does not say; now quotes "We will produce it within fourteen days, and we will compensate the six."	fixed
+b2u22	exam listening 1	exam item	REPORTED, open: asks why the worker refuses to sign and answers "Signing would accept a February date in March", but no line in D159-D161 mentions February, signing or a date in the letter. Unanswerable from the audio, so not rewritten	open
+b2u22	whole unit	read	35 cards with glosses and both examples, 63 lines of D159-D161 with Arabic, 12 exam items with keys: apart from the above, no finding	fixed

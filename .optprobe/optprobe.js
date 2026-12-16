@@ -31949,7 +31949,7 @@ var B2U22 = [
 		"pos": "فعل",
 		"sense": "to treat someone badly",
 		"ex_en": "Nobody was mistreated in the room, and the room is not the whole story",
-		"ex_ar": "لم يُسأ أحد المعاملة في الغرفة، والغرفة ليست القصة كلها.",
+		"ex_ar": "لم يُعامل أحد معاملة سيئة في الغرفة، والغرفة ليست القصة كلها.",
 		"section": "B2U22S5",
 		"src": "open-profile-selection"
 	},
@@ -90834,7 +90834,7 @@ var B2U22_EXAM = [
 			"The settlement figure."
 		],
 		"answer": 0,
-		"why": "\"Fourteen days, and the list with it.\"",
+		"why": "\"We will produce it within fourteen days, and we will compensate the six.\"",
 		"listenIndex": 3
 	}
 ];

@@ -327,7 +327,7 @@ export const B2U22 = [
         "pos": "فعل",
         "sense": "to treat someone badly",
         "ex_en": "Nobody was mistreated in the room, and the room is not the whole story",
-        "ex_ar": "لم يُسأ أحد المعاملة في الغرفة، والغرفة ليست القصة كلها.",
+        "ex_ar": "لم يُعامل أحد معاملة سيئة في الغرفة، والغرفة ليست القصة كلها.",
         "section": "B2U22S5",
         "src": "open-profile-selection"
     },
