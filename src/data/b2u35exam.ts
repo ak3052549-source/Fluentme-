@@ -12,7 +12,7 @@ export const B2U35_EXAM = [
             "disposal"
         ],
         "answer": 0,
-        "why": "Every ingredient is on the list except the one that matters."
+        "why": "An ingredient is one thing that goes into the pot, and the list always misses one."
     },
     {
         "kind": "word",
@@ -38,7 +38,7 @@ export const B2U35_EXAM = [
             "mash"
         ],
         "answer": 2,
-        "why": "The guest who arrives early is given the potatoes to peel."
+        "why": "To peel is to take the skin off, which is the job handed to whoever arrives early."
     },
     {
         "kind": "word",
@@ -51,7 +51,7 @@ export const B2U35_EXAM = [
             "recycling"
         ],
         "answer": 0,
-        "why": "The mixture needs salt, and I cannot taste it twice."
+        "why": "The mixture is everything in the bowl before it becomes one dish, and it is tasted only once."
     },
     {
         "kind": "word",
@@ -77,7 +77,7 @@ export const B2U35_EXAM = [
             "hospitality"
         ],
         "answer": 2,
-        "why": "The disposal of the rest was decided this morning."
+        "why": "The disposal is what happens to what is left over, and it is decided before the cooking, not after."
     },
     {
         "kind": "grammar",

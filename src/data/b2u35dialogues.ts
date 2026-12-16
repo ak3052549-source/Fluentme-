@@ -324,7 +324,7 @@ export const B2U35_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The disposal of the rest was decided this morning: half to you, half to me.",
-                "ar": "تخلّصنا من الباقي تقرّر هذا الصباح: نصفه لك ونصفه لي."
+                "ar": "تقرّر التخلّص من الباقي هذا الصباح: نصفه لك ونصفه لي."
             },
             {
                 "who": "B",

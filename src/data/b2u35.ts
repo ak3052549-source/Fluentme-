@@ -63,7 +63,7 @@ export const B2U35 = [
         "pos": "اسم",
         "sense": "the part each guest puts in, in money or in a dish",
         "ex_en": "His contribution was a bag of ice and an apology",
-        "ex_ar": "كانت مساهمته كيس ثلج واعتذارًا.",
+        "ex_ar": "كانت مساهمته كيسَ ثلجٍ واعتذارًا.",
         "section": "B2U35S1",
         "src": "open-profile-selection"
     },
@@ -195,7 +195,7 @@ export const B2U35 = [
         "pos": "اسم",
         "sense": "everything in the bowl before it becomes one thing",
         "ex_en": "The mixture looked wrong and tasted right",
-        "ex_ar": "بدا الخليط خطأً وطعمه صحيح.",
+        "ex_ar": "بدا الخليط غريبًا وكان طعمه صحيحًا.",
         "section": "B2U35S3",
         "src": "open-profile-selection"
     },
@@ -338,7 +338,7 @@ export const B2U35 = [
         "pos": "اسم",
         "sense": "one bread, bought whole and cut at the table",
         "ex_en": "One loaf was enough for the first hour",
-        "ex_ar": "كان رغيف واحد كافيًا للساعة الأولى.",
+        "ex_ar": "كان رغيفٌ واحد كافيًا للساعة الأولى.",
         "section": "B2U35S5",
         "src": "open-profile-selection"
     },
