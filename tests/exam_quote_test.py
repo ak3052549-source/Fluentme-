@@ -2,6 +2,10 @@
 # -*- coding: utf-8 -*-
 """Every exam reason that quotes a sentence must quote its own unit's dialogue.
 
+Every quotation in a reason must be in the dialogue, not merely one of them: a
+reason that quotes the line and then adds a paraphrase in quotation marks still
+puts words in the audio's mouth.
+
 src/listening.ts has listen_quote_test; the exam files carry their own listening
 items with their own reasons, and nothing checked them. 18 of B2's 120 quoting
 reasons turned out to quote wording the dialogue does not contain: a paraphrase
@@ -68,7 +72,7 @@ def scan():
             if not quotes:
                 continue
             checked += 1
-            if not any(said(x, t) for x in quotes for t in texts):
+            if not all(any(said(x, t) for t in texts) for x in quotes):
                 bad.append((unit, q.get('prompt', '')[:70], quotes[0][:70]))
     return checked, bad
 

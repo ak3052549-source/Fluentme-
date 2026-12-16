@@ -90456,7 +90456,7 @@ var B2U20_EXAM = [
 			"The editor has banned the word."
 		],
 		"answer": 0,
-		"why": "\"The headline says 'thousands', and the story says four hundred.\" then \"It is reported that the crowd was in the thousands, and the report is us.\"",
+		"why": "\"The headline says thousands, and the story says four hundred.\"",
 		"listenIndex": 1
 	},
 	{

@@ -52,3 +52,6 @@ b2u18	whole unit	read	35 cards with glosses and both examples, 64 lines of D147-
 b2u19	D150.8	arabic	"the index at the back" rendered الفهرس, the catalogue, while the card index is glossed كشاف; changed to الكشاف	fixed
 b2u19	exam word 2, 3	exam wording	Two word items read oddly: one puts the recording in a drawer the dialogue never mentions, the other repeats its own prompt as its reason. Neither is wrong and neither misleads; reported, not changed	open
 b2u19	whole unit	read	35 cards with glosses and both examples, 63 lines of D150-D152 with Arabic, 12 exam items with keys: no other finding	fixed
+b2u20	exam listening 1	exam reason	The reason quoted the real line and then a second quotation that nobody says ("It is reported that the crowd was in the thousands, and the report is us"). The invented half is gone; the real quote stays	fixed
+b2u20	whole unit	read	35 cards with glosses and both examples, 63 lines of D153-D155 with Arabic, 12 exam items with keys: no other finding	fixed
+b2u20	level-wide	exam reasons	Tightened tests/exam_quote_test.py so EVERY quotation in a reason must be in the dialogue, not merely one of them; that is what caught the invented half above. No other unit gained a flag	fixed
