@@ -141,7 +141,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The card shows a debit of six hundred this month that you did not repay.",
-                "ar": "البطاقة تُظهر مدينًا بستمئة هذا الشهر لم تسدّده."
+                "ar": "البطاقة تُظهر خصمًا بستمئة هذا الشهر لم تسدّده."
             },
             {
                 "who": "B",
@@ -295,7 +295,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "We take the smallest amount that hurts, and we set it aside on the first day, and we invest it in the fund rather than the pot at home.",
-                "ar": "نأخذ أصغر مبلغ يؤلم، ونعزله في اليوم الأول، ونستثمره في الصندوق لا في القدر في البيت."
+                "ar": "نأخذ أصغر مبلغ يؤلم، ونعزله في اليوم الأول، ونستثمره في الصندوق لا في حصّالة البيت."
             },
             {
                 "who": "A",
@@ -305,7 +305,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "That is why it must be small. A cushion is built slowly or not at all.",
-                "ar": "ولهذا يجب أن يكون صغيرًا. الوسادة تُبنى ببطء أو لا تُبنى."
+                "ar": "ولهذا يجب أن يكون صغيرًا. الاحتياطي المالي يُبنى ببطء أو لا يُبنى."
             },
             {
                 "who": "A",
@@ -330,12 +330,12 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "My sister keeps her savings in a pot at home. She says banks are for the wealthy.",
-                "ar": "أختي تحفظ توفيرها في قدر في البيت. تقول إن البنوك للأثرياء."
+                "ar": "أختي تحفظ توفيرها في حصّالة في البيت. تقول إن البنوك للأثرياء."
             },
             {
                 "who": "C",
                 "en": "A pot at home is a start, but it does not grow, and the financial advice she has been given is a pot.",
-                "ar": "القدر في البيت بداية، لكنه لا ينمو، والنصيحة المالية التي أُعطيت هي قدر."
+                "ar": "الحصّالة في البيت بداية، لكنها لا تنمو، والنصيحة المالية التي أُعطيت هي حصّالة."
             },
             {
                 "who": "A",
