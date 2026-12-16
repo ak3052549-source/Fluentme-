@@ -86,8 +86,8 @@ export const B2U6_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Wednesday is optimistic. Thursday is objective.",
-                "ar": "الأربعاء تفاؤل. الخميس تقدير موضوعي."
+                "en": "On Wednesday we are optimistic. On Thursday we are objective.",
+                "ar": "الأربعاء نكون متفائلين. والخميس نكون موضوعيين."
             },
             {
                 "who": "A",

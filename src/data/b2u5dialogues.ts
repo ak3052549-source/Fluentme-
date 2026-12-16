@@ -66,8 +66,8 @@ export const B2U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Here it is. It is affordable if you pay in four instalments, but read the clause about refunds.",
-                "ar": "تفضّل. إنه في متناول الميزانية إن دفعت على أربعة أقساط، لكن اقرأ البند الخاص بالاسترداد."
+                "en": "Here it is. The fee is affordable if you pay in four instalments, but read the clause about refunds.",
+                "ar": "تفضّل. الرسم في متناول الميزانية إن دفعت على أربعة أقساط، لكن اقرأ البند الخاص بالاسترداد."
             },
             {
                 "who": "A",
@@ -324,8 +324,8 @@ export const B2U5_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Good, if you attend and if you are competent in writing by March.",
-                "ar": "جيد، إن حضرت وإن كنت كفؤًا في الكتابة بحلول مارس."
+                "en": "Good, if you attend and are competent in writing by March.",
+                "ar": "جيد، إن حضرت وكنت كفؤًا في الكتابة بحلول مارس."
             },
             {
                 "who": "B",
@@ -344,8 +344,8 @@ export const B2U5_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Your tutor emails it tonight. Now, please file in to the next room in order.",
-                "ar": "مدرّسك يرسلها بالبريد الليلة. الآن، ادخلوا القاعة التالية بالترتيب واحدًا بعد الآخر."
+                "en": "Your tutor emails it tonight. Now, please file into the next room in order.",
+                "ar": "مدرّسك يرسلها بالبريد الليلة. الآن، ادخلوا القاعة التالية واحدًا بعد الآخر بالترتيب."
             }
         ]
     }

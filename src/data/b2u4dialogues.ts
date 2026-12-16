@@ -75,8 +75,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "He believed in you. You were the one with an aspiration to fly.",
-                "ar": "كان يؤمن بك أنتِ. كنتِ صاحبة الطموح إلى الطيران."
+                "en": "He believed in you. The aspiration was yours, not mine.",
+                "ar": "كان يؤمن بك. الطموح كان طموحك أنتِ، لا طموحي."
             },
             {
                 "who": "A",
@@ -338,8 +338,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And here we are, photographing ourselves at a station, eighteen years later.",
-                "ar": "وها نحن نصوّر أنفسنا في محطة، بعد ثمانية عشر عامًا."
+                "en": "And here we are, photographing ourselves outside the old school, eighteen years later.",
+                "ar": "وها نحن نصوّر أنفسنا أمام المدرسة القديمة، بعد ثمانية عشر عامًا."
             }
         ]
     }
