@@ -106,8 +106,14 @@ def feminine_after_an(text):
 
 # First-person descriptions: "I am <feminine adjective>". A speaker cannot be
 # wrong about this, so it outranks everything said to them.
-SELF_FEM = re.compile(r'(?:^|\s)(?:أكون|أنا|أبقى|أصبحت|كنت|صرت|أشعر بأنني|أعرف نفسي|لأنني|أنني|إنني)\s+\S*ة'
-                      r'(?=\s|$|[.,!?":;،؛])')
+# كنت is also the second person - "لأنك كنت متساهلة" describes the addressee, not
+# the speaker - so it counts as first person only when no أنك or لأنك precedes it.
+# كنت is left out: it is first person ("كنت متساهلًا") and second ("لأنك كنت
+# متساهلة") in the same shape, and no lookbehind separates them once the shadda is
+# written. A first-person description here has to say أنا, أكون, صرت or أصبحت.
+SELF_FEM = re.compile(r'(?:^|\s)(?:أكون|أنا|أبقى|أصبحت|صرت|أشعر بأنني|أعرف نفسي|لأنني|أنني|إنني)\s+\S*ة'
+                      r'(?=\s|$|[.,!?":;،؛])'
+                      r'|(?:^|[.!؟?:]\s+)كنت\s+\S*ة(?=\s|$|[.,!?":;،؛])')
 
 
 def payload(path):

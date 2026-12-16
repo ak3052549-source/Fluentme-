@@ -203,7 +203,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It is. It's ready to go out tomorrow. You don't owe us anything else.",
-                "ar": "نعم. هو جاهز للإرسال غدًا، ولا تدين لنا بأي مبلغ آخر."
+                "ar": "نعم. هو جاهز للإرسال غدًا، ولا تدينين لنا بأي مبلغ آخر."
             },
             {
                 "who": "A",
@@ -223,7 +223,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then you haven't paid twice. If you see a second charge later, tell us right away.",
-                "ar": "إذن لم تدفع مرتين. إذا ظهرت رسوم ثانية لاحقًا، فأخبرنا على الفور."
+                "ar": "إذن لم تدفع مرتين. إذا ظهرت رسوم ثانية لاحقًا، فأخبرينا على الفور."
             },
             {
                 "who": "A",
@@ -248,12 +248,12 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Thanks. My priority was to find out whether I owed anything.",
-                "ar": "شكرًا. كانت أولويتي أن أعرف ما إذا كنت مدينًا بأي مبلغ."
+                "ar": "شكرًا. كانت أولويتي أن أعرف ما إذا كنت مدينةً بأي مبلغ."
             },
             {
                 "who": "B",
                 "en": "One practical step: don't reply to that email. Keep the original receipt.",
-                "ar": "إليك خطوة عملية: لا تردّ على تلك الرسالة، واحتفظ بالإيصال الأصلي."
+                "ar": "إليك خطوة عملية: لا تردّي على تلك الرسالة، واحتفظي بالإيصال الأصلي."
             },
             {
                 "who": "A",
@@ -382,7 +382,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You're welcome. And don't use the damaged charger again.",
-                "ar": "على الرحب والسعة. ولا تستخدم الشاحن التالف مرة أخرى."
+                "ar": "على الرحب والسعة. ولا تستخدمي الشاحن التالف مرة أخرى."
             }
         ]
     }

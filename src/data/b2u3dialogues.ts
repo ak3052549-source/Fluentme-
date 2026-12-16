@@ -31,7 +31,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then say it plainly, because a note on the fridge felt like an insult.",
-                "ar": "قلها بوضوح إذن، فقد شعرتُ أن ملاحظةً على الثلاجة كانت إهانة."
+                "ar": "قوليها بوضوح إذن، فقد شعرتُ أن ملاحظةً على الثلاجة كانت إهانة."
             },
             {
                 "who": "A",
@@ -294,7 +294,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Agreed. I was reluctant to raise it with you because you had been so easy about everything.",
-                "ar": "موافق. كنت مترددًا في طرحه معك لأنك كنت متساهلًا في كل شيء."
+                "ar": "موافق. كنت مترددًا في طرحه معك لأنك كنت متساهلة في كل شيء."
             },
             {
                 "who": "A",
@@ -319,7 +319,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "We did not, and I am glad. Frankly, I expected a quarrel.",
-                "ar": "لم نتخاصم، وأنا سعيد. بصراحة، توقّعت مشاجرة."
+                "ar": "لم نتخاصم، وأنا سعيدة. بصراحة، توقّعت مشاجرة."
             },
             {
                 "who": "B",

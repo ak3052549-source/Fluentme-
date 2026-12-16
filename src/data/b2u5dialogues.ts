@@ -22,7 +22,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I am not sure. I work full time and I have a diploma from another country.",
-                "ar": "لست متأكدًا. أعمل بدوام كامل ولديّ دبلوم من بلد آخر."
+                "ar": "لست متأكدة. أعمل بدوام كامل ولديّ دبلوم من بلد آخر."
             },
             {
                 "who": "B",
@@ -57,7 +57,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "B",
                 "en": "There is a scanner behind you. After that, send everything to the office by email.",
-                "ar": "هناك ماسح خلفك. بعد ذلك، أرسل كل شيء إلى المكتب بالبريد الإلكتروني."
+                "ar": "هناك ماسح خلفك. بعد ذلك، أرسلي كل شيء إلى المكتب بالبريد الإلكتروني."
             },
             {
                 "who": "A",
