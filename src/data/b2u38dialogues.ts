@@ -87,7 +87,7 @@ export const B2U38_DIALOGUES = [
             {
                 "who": "B",
                 "en": "We carpool from the station, so there are two cars and not three.",
-                "ar": "نتشارك السيارة من المحطة، فتصبح السيارتان سيارتين لا ثلاثًا."
+                "ar": "نتشارك السيارة من المحطة، فتصير السيارات سيارتين لا ثلاثًا."
             },
             {
                 "who": "A",
@@ -161,7 +161,7 @@ export const B2U38_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then somebody has to fetch him, and it is not me.",
-                "ar": "إذن على أحدهم أن يجلبها، وليس أنا."
+                "ar": "إذن على أحدهم أن يجلبه، وليس أنا."
             },
             {
                 "who": "B",

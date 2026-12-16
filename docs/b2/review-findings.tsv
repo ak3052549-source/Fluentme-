@@ -150,3 +150,7 @@ b2u37	exam word 1	exam key	The item asked "The quote covers ___ the back room" a
 b2u37	exam words 1-6	exam reason	Restated their prompts; each now explains its own sense	fixed
 b2u37	D205.1	arabic	"the greenhouse" was rendered in the plural (البيوت المحمية); now البيت المحمي	fixed
 b2u37	whole unit	read	33 cards with glosses and both examples, 64 lines of D204-D206 with Arabic, 13 exam items with keys: apart from the above, no finding. All three listening quotes are exact	fixed
+b2u38	D207.16	arabic	"We carpool … so there are two cars and not three" came out as فتصبح السيارتان سيارتين لا ثلاثًا; now فتصير السيارات سيارتين لا ثلاثًا	fixed
+b2u38	D208.9	arabic	"somebody has to fetch him" rendered يجلبها with a feminine object; now يجلبه	fixed
+b2u38	exam words 1-6	exam reason	Restated their prompts; each now explains its own sense	fixed
+b2u38	whole unit	read	33 cards with glosses and both examples, 64 lines of D207-D209 with Arabic, 13 exam items with keys: apart from the above, no finding. All three listening quotes are exact	fixed

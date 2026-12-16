@@ -12,7 +12,7 @@ export const B2U38_EXAM = [
             "pond"
         ],
         "answer": 0,
-        "why": "The first option is the lake and the second is the hill."
+        "why": "An option is one of the ways the day could go, before anybody has chosen."
     },
     {
         "kind": "word",
@@ -25,7 +25,7 @@ export const B2U38_EXAM = [
             "stopover"
         ],
         "answer": 1,
-        "why": "The brochure says two hours and the trail says four."
+        "why": "A brochure is the paper that makes every route look short, which is why it disagrees with the trail."
     },
     {
         "kind": "word",
@@ -38,7 +38,7 @@ export const B2U38_EXAM = [
             "freezing"
         ],
         "answer": 1,
-        "why": "The steep part is the second mile and nobody warns you."
+        "why": "Steep is the part of the walk where the talking stops, and nobody warns you about it."
     },
     {
         "kind": "word",
@@ -51,7 +51,7 @@ export const B2U38_EXAM = [
             "slip"
         ],
         "answer": 0,
-        "why": "We carpool from the station at seven."
+        "why": "To carpool is for four people to take one car and split the fuel, which is why there are two cars."
     },
     {
         "kind": "word",
@@ -64,7 +64,7 @@ export const B2U38_EXAM = [
             "thirst"
         ],
         "answer": 0,
-        "why": "The wildlife is the reason for the rules on the gate."
+        "why": "Wildlife is what lives there and does not want the picnic, which is what the rules are for."
     },
     {
         "kind": "word",
@@ -77,7 +77,7 @@ export const B2U38_EXAM = [
             "tiring"
         ],
         "answer": 1,
-        "why": "And the path is muddy from Thursday."
+        "why": "Muddy is the state of a path after two days of rain, and it makes the walk longer."
     },
     {
         "kind": "grammar",
