@@ -155,7 +155,7 @@ export const B2U35_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Chop them under the tap and nobody will know.",
-                "ar": "قطّعه تحت الماء ولن يعرف أحد."
+                "ar": "قطّعيه تحت الماء ولن يعرف أحد."
             },
             {
                 "who": "A",

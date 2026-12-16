@@ -239,7 +239,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Can we talk about the sofa? She has been on it for six nights.",
-                "ar": "هل يمكننا التحدث عن الأريكة؟ لها ست ليالٍ عليها."
+                "ar": "هل يمكننا التحدث عن الأريكة؟ أمضت عليها ست ليالٍ."
             },
             {
                 "who": "B",
@@ -264,7 +264,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is fair. I should have asked instead of telling you after.",
-                "ar": "هذا منصف. كان عليّ أن أسأل بدل أن أخبرك بعدها."
+                "ar": "هذا منصف. كان عليّ أن أسأل بدل أن أخبرك بعد ذلك."
             },
             {
                 "who": "A",

@@ -201,7 +201,7 @@ export const B2U36_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The ladder reaches the second floor, and the third is reached by the stairs.",
-                "ar": "السلّم يصل إلى الطابق الثاني، والثالث يُبلغ عنه بالسلالم."
+                "ar": "السلّم يصل إلى الطابق الثاني، والثالث يُبلَغ إليه بالسلالم."
             },
             {
                 "who": "B",

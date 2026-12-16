@@ -96,7 +96,7 @@ export const B2U13 = [
         "pos": "اسم",
         "sense": "money left after costs",
         "ex_en": "The profit in the first month was four thousand, after the rent.",
-        "ex_ar": "الربح في الشهر الأول أربعة آلاف، قبل الإيجار.",
+        "ex_ar": "الربح في الشهر الأول أربعة آلاف، بعد الإيجار.",
         "section": "B2U13S2",
         "src": "open-profile-selection"
     },
@@ -338,7 +338,7 @@ export const B2U13 = [
         "pos": "فعل",
         "sense": "make goods in quantity",
         "ex_en": "We manufacture the fillings here and buy the bread from the bakery.",
-        "ex_ar": "نصنع الحشوات هنا ونشتري الخبز من الفرن.",
+        "ex_ar": "نصنع الحشوات هنا ونشتري الخبز من المخبز.",
         "section": "B2U13S5",
         "src": "open-profile-selection"
     },

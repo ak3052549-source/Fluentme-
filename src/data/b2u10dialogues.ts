@@ -17,7 +17,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then put together four and keep the rest as answers.",
-                "ar": "إذن اجمع أربعًا واحفظ الباقي للأجوبة."
+                "ar": "إذن اجمعي أربعًا واحفظي الباقي للأجوبة."
             },
             {
                 "who": "A",
@@ -37,7 +37,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Simplify it to the two years that matter.",
-                "ar": "بسّطه إلى السنتين المهمتين."
+                "ar": "بسّطيه إلى السنتين المهمتين."
             },
             {
                 "who": "A",
@@ -47,7 +47,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Cut it to ninety seconds: the question, then the story.",
-                "ar": "اختصرها إلى تسعين ثانية: السؤال، ثم القصة."
+                "ar": "اختصريها إلى تسعين ثانية: السؤال، ثم القصة."
             },
             {
                 "who": "A",
@@ -57,7 +57,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Good. Keep it coherent: lay out the slides so the eye moves left to right.",
-                "ar": "جيد. اجعله مترابطًا: رتّب الشرائح بحيث تتحرك العين من اليسار إلى اليمين."
+                "ar": "جيد. اجعليه مترابطًا: رتّب الشرائح بحيث تتحرك العين من اليسار إلى اليمين."
             },
             {
                 "who": "A",

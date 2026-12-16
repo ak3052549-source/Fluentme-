@@ -254,7 +254,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The editorial quotes a report.",
-                "ar": "الافتتاحي يقتبس تقريرًا."
+                "ar": "الافتتاحية تقتبس تقريرًا."
             },
             {
                 "who": "B",

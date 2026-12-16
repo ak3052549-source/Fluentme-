@@ -97,7 +97,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You do not join the committee. You join, and then you avoid it for a year.",
-                "ar": "أنت لا تنضم إلى اللجنة. تنضم، ثم تتجنّبها سنة."
+                "ar": "أنتِ لا تنضمين إلى اللجنة. تنضمين، ثم تتجنّبينها سنة."
             },
             {
                 "who": "A",

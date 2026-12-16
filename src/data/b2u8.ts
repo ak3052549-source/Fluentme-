@@ -217,7 +217,7 @@ export const B2U8 = [
         "pos": "اسم",
         "sense": "small food and drink at an event",
         "ex_en": "Refreshments are in the back room, not in the hall.",
-        "ex_ar": "المشروبات في الغرفة الخلفية، لا في القاعة.",
+        "ex_ar": "الضيافة في الغرفة الخلفية، لا في القاعة.",
         "section": "B2U8S3",
         "src": "open-profile-selection"
     },

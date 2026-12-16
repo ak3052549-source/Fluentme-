@@ -338,7 +338,7 @@ export const B2U34 = [
         "pos": "فعل",
         "sense": "to stay longer than you should",
         "ex_en": "Do not linger at the desk: the queue behind you is the same story.",
-        "ex_ar": "لا تتمعّل عند المكتب: الطابور خلفك هو القصة نفسها.",
+        "ex_ar": "لا تتمهّل عند المكتب: الطابور خلفك هو القصة نفسها.",
         "section": "B2U34S5",
         "src": "open-profile-selection"
     },

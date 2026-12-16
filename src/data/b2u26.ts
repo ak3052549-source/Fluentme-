@@ -63,7 +63,7 @@ export const B2U26 = [
         "pos": "اسم",
         "sense": "the time and effort you keep giving",
         "ex_en": "Pottery asks for dedication: the wheel does not care how you feel.",
-        "ex_ar": "الفخّار يطلب تفانيًا: الدولاب لا يبالي بما تشعر.",
+        "ex_ar": "الفخّار يطلب تفانيًا: عجلة الفخّار لا تبالي بما تشعر.",
         "section": "B2U26S1",
         "src": "open-profile-selection"
     },

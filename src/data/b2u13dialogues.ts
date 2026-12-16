@@ -210,7 +210,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "How long after the second visit, and what would count as a failure of the inspection?",
-                "ar": "كم بعد الزيارة الثانية، وما الذي يُعدّ فشلًا في الزيارة؟"
+                "ar": "كم بعد الزيارة الثانية، وما الذي يُعدّ فشلًا في التفتيش؟"
             },
             {
                 "who": "C",

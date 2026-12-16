@@ -32,7 +32,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Fair. I will add a note before I hand over the file.",
-                "ar": "عدل. سأضيف ملاحظة قبل أن أسلّم الملف."
+                "ar": "كلام منصف. سأضيف ملاحظة قبل أن أسلّم الملف."
             },
             {
                 "who": "B",

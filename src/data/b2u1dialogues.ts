@@ -24,7 +24,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Can I see the dates on both messages?",
-                "ar": "هل يمكنني رؤية التاريخ على الرسالتين؟"
+                "ar": "هل يمكنني رؤية التاريخين على الرسالتين؟"
             },
             {
                 "who": "A",

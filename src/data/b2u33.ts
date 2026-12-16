@@ -360,7 +360,7 @@ export const B2U33 = [
         "pos": "فعل مركب",
         "sense": "to collect someone or something from a place",
         "ex_en": "We pick up the blankets from the warehouse at seven.",
-        "ex_ar": "نقلّ البطانيات من المخزن السابعة.",
+        "ex_ar": "نأخذ البطانيات من المخزن في السابعة.",
         "section": "B2U33S5",
         "src": "open-profile-selection"
     }

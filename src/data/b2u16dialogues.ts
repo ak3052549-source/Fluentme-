@@ -205,7 +205,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Holding. And the status page?",
-                "ar": "مُبقى. وصفحة الحالة؟"
+                "ar": "أبقيه عند عشرين. وصفحة الحالة؟"
             },
             {
                 "who": "B",
@@ -299,7 +299,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Bring it into the next sprint, and I will say yes or no on Monday.",
-                "ar": "أدخله في الدورة القادمة، وسأقول نعم أو لا الاثنين."
+                "ar": "أدخليه في الدورة القادمة، وسأقول نعم أو لا الاثنين."
             },
             {
                 "who": "C",

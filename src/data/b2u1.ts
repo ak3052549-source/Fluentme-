@@ -79,7 +79,7 @@ export const B2U1 = [
         "pos": "اسم",
         "sense": "a question asking for information or an explanation",
         "ex_en": "I have a query about the charge on my bill.",
-        "ex_ar": "لدي استعلام عن هذه الرسوم في فاتورتي.",
+        "ex_ar": "لدي استعلام عن رسم في فاتورتي.",
         "section": "B2U1S1",
         "src": "open-profile-selection"
     },

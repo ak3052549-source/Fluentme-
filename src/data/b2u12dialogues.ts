@@ -62,7 +62,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The more we cook at home, the less the food bill is, and it is more economical than the shop on the corner.",
-                "ar": "كلما طبخنا في البيت قلّت فاتورة الطعام، وهو أكثر اقتصادًا من دكان الناحية الذي على الناصية."
+                "ar": "كلما طبخنا في البيت قلّت فاتورة الطعام، وهو أكثر اقتصادًا من دكان الناصية."
             },
             {
                 "who": "B",

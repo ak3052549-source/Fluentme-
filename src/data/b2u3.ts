@@ -30,7 +30,7 @@ export const B2U3 = [
         "pos": "صفة",
         "sense": "ready to do something if it is asked of you",
         "ex_en": "Is everyone willing to take one weekend a month?",
-        "ex_ar": "هل الجميع مستعد لأخذ عطلة نهاية أسبوع واحدة في الشهر؟",
+        "ex_ar": "هل الجميع مستعد أن يتولّى عطلة نهاية أسبوع واحدة في الشهر؟",
         "section": "B2U3S1",
         "src": "open-profile-selection"
     },
@@ -305,7 +305,7 @@ export const B2U3 = [
         "pos": "اسم",
         "sense": "extra hours worked beyond the normal day",
         "ex_en": "Overtime pays well, but it leaves me no evening at home.",
-        "ex_ar": "ساعات العمل الإضافية تُدفع جيدًا، لكنها لا تترك مساءً للشقة.",
+        "ex_ar": "ساعات العمل الإضافية تُدفع جيدًا، لكنها لا تترك لي مساءً في البيت.",
         "section": "B2U3S4",
         "src": "open-profile-selection"
     },

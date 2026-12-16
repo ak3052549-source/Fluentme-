@@ -52,7 +52,7 @@ export const B2U24 = [
         "pos": "اسم",
         "sense": "ground that rises at an angle",
         "ex_en": "The slope is one in eight, which is too steep for a chair and a wall for the person pushing it.",
-        "ex_ar": "الميل واحد إلى ثمانية، وهو منحدر للكرسي وجدار لمن يدفعه.",
+        "ex_ar": "الميل واحد إلى ثمانية، وهو أشدّ من أن يجتازه كرسي، وجدار لمن يدفعه.",
         "section": "B2U24S1",
         "src": "open-profile-selection"
     },

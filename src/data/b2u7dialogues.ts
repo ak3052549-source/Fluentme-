@@ -176,7 +176,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Now there are thirty, and thirty families need a procedure, not a favour.",
-                "ar": "الآن ثلاثون، وثلاثون أسرة تحتاج إجراءً لا معروفًا."
+                "ar": "الآن ثلاثون، وثلاثون أسرة تحتاج إجراءً لا خدمة شخصية."
             },
             {
                 "who": "A",
@@ -191,7 +191,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Good. That leaves the shelves short by one, and I still have to equip the second table with a lamp.",
-                "ar": "جيد. هذا يترك الرفوف ناقصة واحدًا، وما زال عليّ أن أجهّز الطاولة الثانية بمصباح."
+                "ar": "جيد. هذا يترك الرفوف ناقصة شخصًا واحدًا، وما زال عليّ أن أجهّز الطاولة الثانية بمصباح."
             },
             {
                 "who": "B",
@@ -206,7 +206,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Let them swap, but the swap has to be written down, not agreed in the corridor.",
-                "ar": "ليدبّروا التبادل، لكن التبادل يجب أن يُكتب لا أن يُتفق عليه في الممر."
+                "ar": "فليتبادلوا، لكن التبادل يجب أن يُكتب لا أن يُتفق عليه في الممر."
             },
             {
                 "who": "A",
@@ -325,7 +325,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Real. They have no kitchen and they are cooking on one ring, and the shelter they were given has no heating.",
-                "ar": "حقيقي. ليس لهم مطبخ ويطبخون على عين واحدة، والملجأ الذي أُعطوه بلا تدفئة."
+                "ar": "حقيقي. ليس لهم مطبخ ويطبخون على شعلة واحدة، والملجأ الذي أُعطوه بلا تدفئة."
             },
             {
                 "who": "B",
