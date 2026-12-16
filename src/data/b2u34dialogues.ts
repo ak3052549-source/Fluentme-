@@ -16,98 +16,98 @@ export const B2U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Describe it, and do not say black.",
-                "ar": "صفها، ولا تقل سوداء."
+                "en": "Describe it, and describe the circumstances: which coach, which rack.",
+                "ar": "صفها، وصف الظرف: أي عربة وأي رف."
             },
             {
                 "who": "A",
-                "en": "Black, but with a red strap on the side.",
-                "ar": "سوداء، لكن مع شريط أحمر على الجانب."
+                "en": "Second coach, the rack above the window, and a red strap on the side.",
+                "ar": "العربة الثانية، والرف فوق النافذة، وشريط أحمر على الجانب."
             },
             {
                 "who": "B",
-                "en": "Better. What was in it?",
-                "ar": "أفضل. ماذا كان فيها؟"
+                "en": "The strap helps. The form does not, but the strap does.",
+                "ar": "الشريط يساعد. الاستمارة لا تساعد، لكن الشريط يساعد."
             },
             {
                 "who": "A",
-                "en": "A laptop, a charger, and a notebook with no name in it.",
-                "ar": "حاسوب وشاحن ودفتر بلا اسم فيه."
+                "en": "Then let me fill the form.",
+                "ar": "إذن دعني أملأ الاستمارة."
             },
             {
                 "who": "B",
-                "en": "The notebook is the problem. Anything with no name is nobody's.",
-                "ar": "الدفتر هو المشكلة. أي شيء بلا اسم ليس لأحد."
+                "en": "The form is the burden, not the loss. Four pages, and two of them are for us.",
+                "ar": "الاستمارة هي العبء لا الفقد. أربع صفحات، واثنتان منها لنا."
             },
             {
                 "who": "A",
-                "en": "The laptop has a serial number.",
-                "ar": "الحاسوب له رقم تسلسلي."
+                "en": "Four pages for one bag.",
+                "ar": "أربع صفحات لحقيبة واحدة."
             },
             {
                 "who": "B",
-                "en": "Then we have something the system can use.",
-                "ar": "إذن عندنا شيء يستطيع النظام استخدامه."
+                "en": "Every rule here has an exception, and today the exception is the queue.",
+                "ar": "لكل قاعدة هنا استثناء، والاستثناء اليوم هو الطابور."
             },
             {
                 "who": "A",
-                "en": "What does the system say?",
-                "ar": "وماذا يقول النظام؟"
+                "en": "I have identification, if that shortens it.",
+                "ar": "معي إثبات الهوية، إن كان ذلك يقصّرها."
             },
             {
                 "who": "B",
-                "en": "The system says nothing, and the shelf says otherwise.",
-                "ar": "النظام يقول لا شيء، والرف يقول غير ذلك."
+                "en": "Identification shortens nothing and it decides everything.",
+                "ar": "إثبات الهوية لا يقصّر شيئًا ويقرّر كل شيء."
             },
             {
                 "who": "A",
-                "en": "Meaning?",
-                "ar": "أي؟"
+                "en": "Then I suspect you have heard this story before.",
+                "ar": "إذن أشكّ في أنك سمعت هذه القصة من قبل."
             },
             {
                 "who": "B",
-                "en": "Meaning there is a bag with a red strap and the bag is not in the system.",
-                "ar": "أي أن هناك حقيبة بشريط أحمر والحقيبة ليست في النظام."
+                "en": "I hear it every Monday, and my suspicion is not personal.",
+                "ar": "أسمعها كل اثنين، وشكّي ليس شخصيًا."
             },
             {
                 "who": "A",
-                "en": "Can I see it?",
-                "ar": "أيمكنني رؤيتها؟"
+                "en": "What would make you believe it?",
+                "ar": "ما الذي يجعلك تصدّقها؟"
             },
             {
                 "who": "B",
-                "en": "The guard decides that, and the guard is on his round.",
-                "ar": "الحارس يقرّر ذلك، والحارس في جولته."
+                "en": "Nothing you say. People deceive themselves first and the desk second.",
+                "ar": "لا شيء تقوله. الناس يخدعون أنفسهم أولًا والمكتب ثانيًا."
             },
             {
                 "who": "A",
-                "en": "How long?",
-                "ar": "كم؟"
+                "en": "Then I will wait, and I will deserve the twenty minutes.",
+                "ar": "إذن سأنتظر، وسأستحق العشرين دقيقة."
             },
             {
                 "who": "B",
-                "en": "Twenty minutes, and in twenty minutes the queue will be nine.",
-                "ar": "عشرون دقيقة، وبعد عشرين دقيقة سيصبح الطابور تسعة."
+                "en": "You deserve the wait. The bag may still disappoint you.",
+                "ar": "أنت تستحق الانتظار. قد تخيّبك الحقيبة مع ذلك."
             },
             {
                 "who": "A",
-                "en": "I will wait.",
-                "ar": "سأنتظر."
+                "en": "Fasten the form to the bag when you find it.",
+                "ar": "ثبّت الاستمارة على الحقيبة حين تجدها."
             },
             {
                 "who": "B",
-                "en": "Fill this while you wait, and put the serial on it twice.",
-                "ar": "املأ هذه أثناء الانتظار، واكتب الرقم التسلسلي مرتين."
+                "en": "We fasten it, and eventually somebody calls you.",
+                "ar": "نثبّتها، وفي النهاية يتصل بك أحدهم."
             },
             {
                 "who": "A",
-                "en": "Twice?",
-                "ar": "مرتين؟"
+                "en": "Eventually is a long word.",
+                "ar": "في النهاية كلمة طويلة."
             },
             {
                 "who": "B",
-                "en": "Once for the form and once for the person who will not believe the form.",
-                "ar": "مرة للاستمارة ومرة للشخص الذي لن يصدّق الاستمارة."
+                "en": "Eventually is the honest word, and the queue behind you is nine.",
+                "ar": "في النهاية هي الكلمة الصادقة، والطابور خلفك تسعة."
             }
         ]
     },
@@ -125,103 +125,103 @@ export const B2U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Describe him, and then read me the chip number if you have it.",
-                "ar": "صفيه، ثم اقرئي لي رقم الشريحة إن كان معك."
+                "en": "We have two that are identical from the door: same size, same brown.",
+                "ar": "عندنا اثنان متطابقان من عند الباب: الحجم نفسه، والبني نفسه."
             },
             {
                 "who": "A",
-                "en": "He is small, brown, and he answers to Basta.",
-                "ar": "صغير، بني، ويستجيب لاسم \"بسطة\"."
+                "en": "Mine is the one that will not sit still.",
+                "ar": "كلبي هو الذي لا يجلس ساكنًا."
             },
             {
                 "who": "B",
-                "en": "They all answer to whatever the last person called them.",
-                "ar": "كلهم يستجيبون لما سمّاهم به آخر شخص."
+                "en": "Then he is the one at the back, and he is delicate with strangers.",
+                "ar": "إذن هو الذي في الخلف، وهو هشّ مع الغرباء."
             },
             {
                 "who": "A",
-                "en": "Then the chip.",
-                "ar": "إذن الشريحة."
+                "en": "He was flawless at the vet in March.",
+                "ar": "كان بلا عيب عند الطبيب في مارس."
             },
             {
                 "who": "B",
-                "en": "The chip is better than the name and the name is better than nothing.",
-                "ar": "الشريحة أفضل من الاسم، والاسم أفضل من لا شيء."
+                "en": "He is flawless and he is frightened, which is not the same thing.",
+                "ar": "هو بلا عيب وهو خائف، وهذا ليس الشيء نفسه."
             },
             {
                 "who": "A",
-                "en": "I have the number in my phone.",
-                "ar": "الرقم في هاتفي."
+                "en": "How did he come in?",
+                "ar": "كيف وصل؟"
             },
             {
                 "who": "B",
-                "en": "Then we call the vet and the vet reads it in ten seconds.",
-                "ar": "إذن نتصل بالطبيب البيطري ويقرأها في عشر ثوانٍ."
+                "en": "A burglar went through the flat and left the door open.",
+                "ar": "سارق دخل الشقة وترك الباب مفتوحًا."
             },
             {
                 "who": "A",
-                "en": "And if it does not match?",
-                "ar": "وإن لم تتطابق؟"
+                "en": "And the dog?",
+                "ar": "والكلب؟"
             },
             {
                 "who": "B",
-                "en": "Then we look at the collar, and the collar had a name on it.",
-                "ar": "إذن ننظر إلى الطوق، وكان على الطوق اسم."
+                "en": "The dog chased him down the stairs, and the man got away.",
+                "ar": "طارد الكلبُ الرجلَ نزولًا على السلالم، وأفلت الرجل."
             },
             {
                 "who": "A",
-                "en": "The collar had my old address.",
-                "ar": "كان على الطوق عنواني القديم."
+                "en": "He chased a burglar.",
+                "ar": "طارد سارقًا."
             },
             {
                 "who": "B",
-                "en": "That is why the chip exists.",
-                "ar": "لهذا وُجدت الشريحة."
+                "en": "He chased him, and then he had to flee from the noise himself.",
+                "ar": "طارده، ثم اضطر أن يفرّ من الضجيج."
             },
             {
                 "who": "A",
-                "en": "How long do you keep them?",
-                "ar": "كم تحتفظون بهم؟"
+                "en": "That is very like him.",
+                "ar": "هذا يشبهه كثيرًا."
             },
             {
                 "who": "B",
-                "en": "Seven days, and the seven days start at midnight on the day they arrive.",
-                "ar": "سبعة أيام، والسبعة تبدأ من منتصف الليل يوم الوصول."
+                "en": "His tag is inscribed with a number and no name.",
+                "ar": "طوقه منقوش عليه رقم وبلا اسم."
             },
             {
                 "who": "A",
-                "en": "So he has four left.",
-                "ar": "إذن بقي له أربعة."
+                "en": "My number. I had it inscribed the week I got him.",
+                "ar": "رقمي. نقشته الأسبوع الذي أخذته فيه."
             },
             {
                 "who": "B",
-                "en": "He has four left and he has eaten better than I have.",
-                "ar": "بقي له أربعة، وقد أكل أفضل مما أكلت."
+                "en": "Then the neglect was the open door, not the tag.",
+                "ar": "إذن الإهمال كان الباب المفتوح لا الطوق."
             },
             {
                 "who": "A",
-                "en": "And the leash?",
-                "ar": "والرباط؟"
+                "en": "The door was mine. I was clumsy with the lock.",
+                "ar": "الباب كان خطئي. كنت أخرق مع القفل."
             },
             {
                 "who": "B",
-                "en": "The leash is in the box with the collars, and you can have it when you take him.",
-                "ar": "الرباط في الصندوق مع الأطواق، وتأخذينه حين تأخذينه هو."
+                "en": "Everybody is clumsy with a lock at midnight.",
+                "ar": "كل الناس أخرق مع قفل في منتصف الليل."
             },
             {
                 "who": "A",
-                "en": "Was he on it when he got away?",
-                "ar": "هل كان عليه حين هرب؟"
+                "en": "Can I take him today?",
+                "ar": "أيمكنني أخذه اليوم؟"
             },
             {
                 "who": "B",
-                "en": "He was not. That is the whole story of most of the dogs here.",
-                "ar": "لم يكن. وهذا هو قصة معظم الكلاب هنا."
+                "en": "Seven days, and the seven days start at midnight on the day they arrive, and he has four left.",
+                "ar": "سبعة أيام، والسبعة تبدأ من منتصف الليل يوم الوصول، وبقي له أربعة."
             },
             {
                 "who": "A",
-                "en": "I will bring the chip number and a photograph.",
-                "ar": "سأحضر رقم الشريحة وصورة."
+                "en": "Then I will bring the tag and the chip number both.",
+                "ar": "إذن سأحضر الطوق ورقم الشريحة معًا."
             }
         ]
     },
@@ -244,7 +244,7 @@ export const B2U34_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Grey, wool, with a hole near the end.",
+                "en": "Grey wool, with a hole near the end.",
                 "ar": "رمادي، صوف، وفيه ثقب قرب الطرف."
             },
             {
@@ -259,18 +259,58 @@ export const B2U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then it is worth the trip. A scarf is not worth a trip.",
-                "ar": "إذن الرحلة تستحق. الوشاح لا يستحق رحلة."
+                "en": "Then here is your dilemma: the scarf is here, and the form is not.",
+                "ar": "إذن هذا مأزقك: الوشاح هنا، والاستمارة ليست هنا."
             },
             {
                 "who": "A",
-                "en": "The scarf is worth nothing and the trip is worth it.",
-                "ar": "الوشاح لا يساوي شيئًا والرحلة تستحق."
+                "en": "What does the form want?",
+                "ar": "وماذا تريد الاستمارة؟"
             },
             {
                 "who": "B",
-                "en": "That is the sentence I will remember from this week.",
-                "ar": "هذه هي الجملة التي سأتذكرها من هذا الأسبوع."
+                "en": "It wants to know how it was lost, and people lie in that line.",
+                "ar": "تريد أن تعرف كيف ضاع، والناس يكذبون في ذلك السطر."
+            },
+            {
+                "who": "A",
+                "en": "I left it on a chair in a shop, and I walked out without it.",
+                "ar": "تركته على كرسي في متجر، وخرجت بدونه."
+            },
+            {
+                "who": "B",
+                "en": "That is a confession, and it is the shortest one this week.",
+                "ar": "هذا اعتراف، وهو أقصر اعتراف هذا الأسبوع."
+            },
+            {
+                "who": "A",
+                "en": "I confess I also took the wrong bag home.",
+                "ar": "أعترف بأنني أخذت الحقيبة الخطأ إلى البيت أيضًا."
+            },
+            {
+                "who": "B",
+                "en": "Then somebody else's scarf vanished that night.",
+                "ar": "إذن وشاح شخص آخر تلاشى تلك الليلة."
+            },
+            {
+                "who": "A",
+                "en": "It did, and the shop called it shoplifting until I brought it back.",
+                "ar": "تلاشى، وسمّاه المتجر سرقة من متجر حتى أعدته."
+            },
+            {
+                "who": "B",
+                "en": "A burglary is a police matter; a wrong bag is an embarrassment.",
+                "ar": "السرقة بالدخول شأن شرطة؛ والحقيبة الخطأ إحراج."
+            },
+            {
+                "who": "A",
+                "en": "The embarrassment was worse than the walk back.",
+                "ar": "كان الإحراج أسوأ من الرجوع."
+            },
+            {
+                "who": "B",
+                "en": "So you can reclaim the scarf today, and you cannot reclaim the morning.",
+                "ar": "إذن تستردّين الوشاح اليوم، ولا تستردّين الصباح."
             },
             {
                 "who": "A",
@@ -279,68 +319,28 @@ export const B2U34_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "A glove, one glove, and the glove is always the left.",
-                "ar": "قفاز، قفاز واحد، والقفاز دائمًا الأيسر."
+                "en": "A glove, one glove, and it has been abandoned in that box since April.",
+                "ar": "قفاز، قفاز واحد، وهو متروك في ذلك الصندوق منذ أبريل."
             },
             {
                 "who": "A",
-                "en": "That is mine as well.",
-                "ar": "ذلك لي أيضًا."
+                "en": "I will not linger over a glove.",
+                "ar": "لن أتمهّل من أجل قفاز."
             },
             {
                 "who": "B",
-                "en": "Then you have two things and one form.",
-                "ar": "إذن لديك شيئان واستمارة واحدة."
+                "en": "People linger over worse. The man at the counter is waiting impatiently for his turn.",
+                "ar": "الناس يتمهّلون على ما هو أسوأ. الرجل عند الشبّاك ينتظر بنفاد صبر دوره."
             },
             {
                 "who": "A",
-                "en": "And the purse that was handed in last month?",
-                "ar": "والمحفظة التي سُلّمت الشهر الماضي؟"
+                "en": "Then I get back a scarf and lose a morning.",
+                "ar": "إذن أستعيد وشاحًا وأخسر صباحًا."
             },
             {
                 "who": "B",
-                "en": "The purse was claimed on Tuesday, and the person who claimed it had the cards.",
-                "ar": "طُولب بالمحفظة الثلاثاء، والشخص الذي طالب بها كان معه البطاقات."
-            },
-            {
-                "who": "A",
-                "en": "So there is a system after all.",
-                "ar": "إذن هناك نظام بعد كل شيء."
-            },
-            {
-                "who": "B",
-                "en": "There is a system, and the system works when the description is good.",
-                "ar": "هناك نظام، والنظام يعمل حين يكون الوصف جيدًا."
-            },
-            {
-                "who": "A",
-                "en": "Then let me describe the glove as well.",
-                "ar": "إذن دعيني أصف القفاز أيضًا."
-            },
-            {
-                "who": "B",
-                "en": "Please do, because there are forty in that box and thirty-nine of them are left.",
-                "ar": "تفضّلي، لأن في ذلك الصندوق أربعين، وتسعة وثلاثون منها يسرى."
-            },
-            {
-                "who": "A",
-                "en": "Grey wool, one hole in the thumb.",
-                "ar": "صوف رمادي، وثقب واحد في الإبهام."
-            },
-            {
-                "who": "B",
-                "en": "That is the second one this month with a hole in the thumb.",
-                "ar": "هذا الثاني هذا الشهر بثقب في الإبهام."
-            },
-            {
-                "who": "A",
-                "en": "Was the other one claimed?",
-                "ar": "وهل طُولب بالآخر؟"
-            },
-            {
-                "who": "B",
-                "en": "The other one was claimed in April, by a man who cried.",
-                "ar": "طُولب بالآخر في أبريل، برجل بكى."
+                "en": "You get back the scarf, and the form keeps the confession.",
+                "ar": "تستعيد الوشاح، والاستمارة تحتفظ بالاعتراف."
             }
         ]
     }

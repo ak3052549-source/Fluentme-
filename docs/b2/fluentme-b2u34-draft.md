@@ -102,76 +102,76 @@ It is worth going to the second desk.
 _Monday, a lost property desk at a station, and a queue of four._
 
 1. Rami: I left a bag on the 7.40 and I need it back tonight. | تركت حقيبة في قطار السابعة وأربعين وأحتاجها الليلة.
-2. Hana: Describe it, and do not say black. | صفها، ولا تقل سوداء.
-3. Rami: Black, but with a red strap on the side. | سوداء، لكن مع شريط أحمر على الجانب.
-4. Hana: Better. What was in it? | أفضل. ماذا كان فيها؟
-5. Rami: A laptop, a charger, and a notebook with no name in it. | حاسوب وشاحن ودفتر بلا اسم فيه.
-6. Hana: The notebook is the problem. Anything with no name is nobody's. | الدفتر هو المشكلة. أي شيء بلا اسم ليس لأحد.
-7. Rami: The laptop has a serial number. | الحاسوب له رقم تسلسلي.
-8. Hana: Then we have something the system can use. | إذن عندنا شيء يستطيع النظام استخدامه.
-9. Rami: What does the system say? | وماذا يقول النظام؟
-10. Hana: The system says nothing, and the shelf says otherwise. | النظام يقول لا شيء، والرف يقول غير ذلك.
-11. Rami: Meaning? | أي؟
-12. Hana: Meaning there is a bag with a red strap and the bag is not in the system. | أي أن هناك حقيبة بشريط أحمر والحقيبة ليست في النظام.
-13. Rami: Can I see it? | أيمكنني رؤيتها؟
-14. Hana: The guard decides that, and the guard is on his round. | الحارس يقرّر ذلك، والحارس في جولته.
-15. Rami: How long? | كم؟
-16. Hana: Twenty minutes, and in twenty minutes the queue will be nine. | عشرون دقيقة، وبعد عشرين دقيقة سيصبح الطابور تسعة.
-17. Rami: I will wait. | سأنتظر.
-18. Hana: Fill this while you wait, and put the serial on it twice. | املأ هذه أثناء الانتظار، واكتب الرقم التسلسلي مرتين.
-19. Rami: Twice? | مرتين؟
-20. Hana: Once for the form and once for the person who will not believe the form. | مرة للاستمارة ومرة للشخص الذي لن يصدّق الاستمارة.
+2. Hana: Describe it, and describe the circumstances: which coach, which rack. | صفها، وصف الظرف: أي عربة وأي رف.
+3. Rami: Second coach, the rack above the window, and a red strap on the side. | العربة الثانية، والرف فوق النافذة، وشريط أحمر على الجانب.
+4. Hana: The strap helps. The form does not, but the strap does. | الشريط يساعد. الاستمارة لا تساعد، لكن الشريط يساعد.
+5. Rami: Then let me fill the form. | إذن دعني أملأ الاستمارة.
+6. Hana: The form is the burden, not the loss. Four pages, and two of them are for us. | الاستمارة هي العبء لا الفقد. أربع صفحات، واثنتان منها لنا.
+7. Rami: Four pages for one bag. | أربع صفحات لحقيبة واحدة.
+8. Hana: Every rule here has an exception, and today the exception is the queue. | لكل قاعدة هنا استثناء، والاستثناء اليوم هو الطابور.
+9. Rami: I have identification, if that shortens it. | معي إثبات الهوية، إن كان ذلك يقصّرها.
+10. Hana: Identification shortens nothing and it decides everything. | إثبات الهوية لا يقصّر شيئًا ويقرّر كل شيء.
+11. Rami: Then I suspect you have heard this story before. | إذن أشكّ في أنك سمعت هذه القصة من قبل.
+12. Hana: I hear it every Monday, and my suspicion is not personal. | أسمعها كل اثنين، وشكّي ليس شخصيًا.
+13. Rami: What would make you believe it? | ما الذي يجعلك تصدّقها؟
+14. Hana: Nothing you say. People deceive themselves first and the desk second. | لا شيء تقوله. الناس يخدعون أنفسهم أولًا والمكتب ثانيًا.
+15. Rami: Then I will wait, and I will deserve the twenty minutes. | إذن سأنتظر، وسأستحق العشرين دقيقة.
+16. Hana: You deserve the wait. The bag may still disappoint you. | أنت تستحق الانتظار. قد تخيّبك الحقيبة مع ذلك.
+17. Rami: Fasten the form to the bag when you find it. | ثبّت الاستمارة على الحقيبة حين تجدها.
+18. Hana: We fasten it, and eventually somebody calls you. | نثبّتها، وفي النهاية يتصل بك أحدهم.
+19. Rami: Eventually is a long word. | في النهاية كلمة طويلة.
+20. Hana: Eventually is the honest word, and the queue behind you is nine. | في النهاية هي الكلمة الصادقة، والطابور خلفك تسعة.
 
 ### Listening 2 | الحظيرة (21 turns)
-_Tuesday, a kennel office, and a dog that is not impressed by any of it._
+_Tuesday, a kennel office, and a dog that came in with a burglar._
 
 1. Nadia: I am looking for a dog, and I have been looking since Sunday. | أبحث عن كلب، وأبحث منذ الأحد.
-2. Tarek: Describe him, and then read me the chip number if you have it. | صفيه، ثم اقرئي لي رقم الشريحة إن كان معك.
-3. Nadia: He is small, brown, and he answers to Basta. | صغير، بني، ويستجيب لاسم "بسطة".
-4. Tarek: They all answer to whatever the last person called them. | كلهم يستجيبون لما سمّاهم به آخر شخص.
-5. Nadia: Then the chip. | إذن الشريحة.
-6. Tarek: The chip is better than the name and the name is better than nothing. | الشريحة أفضل من الاسم، والاسم أفضل من لا شيء.
-7. Nadia: I have the number in my phone. | الرقم في هاتفي.
-8. Tarek: Then we call the vet and the vet reads it in ten seconds. | إذن نتصل بالطبيب البيطري ويقرأها في عشر ثوانٍ.
-9. Nadia: And if it does not match? | وإن لم تتطابق؟
-10. Tarek: Then we look at the collar, and the collar had a name on it. | إذن ننظر إلى الطوق، وكان على الطوق اسم.
-11. Nadia: The collar had my old address. | كان على الطوق عنواني القديم.
-12. Tarek: That is why the chip exists. | لهذا وُجدت الشريحة.
-13. Nadia: How long do you keep them? | كم تحتفظون بهم؟
-14. Tarek: Seven days, and the seven days start at midnight on the day they arrive. | سبعة أيام، والسبعة تبدأ من منتصف الليل يوم الوصول.
-15. Nadia: So he has four left. | إذن بقي له أربعة.
-16. Tarek: He has four left and he has eaten better than I have. | بقي له أربعة، وقد أكل أفضل مما أكلت.
-17. Nadia: And the leash? | والرباط؟
-18. Tarek: The leash is in the box with the collars, and you can have it when you take him. | الرباط في الصندوق مع الأطواق، وتأخذينه حين تأخذينه هو.
-19. Nadia: Was he on it when he got away? | هل كان عليه حين هرب؟
-20. Tarek: He was not. That is the whole story of most of the dogs here. | لم يكن. وهذا هو قصة معظم الكلاب هنا.
-21. Nadia: I will bring the chip number and a photograph. | سأحضر رقم الشريحة وصورة.
+2. Tarek: We have two that are identical from the door: same size, same brown. | عندنا اثنان متطابقان من عند الباب: الحجم نفسه، والبني نفسه.
+3. Nadia: Mine is the one that will not sit still. | كلبي هو الذي لا يجلس ساكنًا.
+4. Tarek: Then he is the one at the back, and he is delicate with strangers. | إذن هو الذي في الخلف، وهو هشّ مع الغرباء.
+5. Nadia: He was flawless at the vet in March. | كان بلا عيب عند الطبيب في مارس.
+6. Tarek: He is flawless and he is frightened, which is not the same thing. | هو بلا عيب وهو خائف، وهذا ليس الشيء نفسه.
+7. Nadia: How did he come in? | كيف وصل؟
+8. Tarek: A burglar went through the flat and left the door open. | سارق دخل الشقة وترك الباب مفتوحًا.
+9. Nadia: And the dog? | والكلب؟
+10. Tarek: The dog chased him down the stairs, and the man got away. | طارد الكلبُ الرجلَ نزولًا على السلالم، وأفلت الرجل.
+11. Nadia: He chased a burglar. | طارد سارقًا.
+12. Tarek: He chased him, and then he had to flee from the noise himself. | طارده، ثم اضطر أن يفرّ من الضجيج.
+13. Nadia: That is very like him. | هذا يشبهه كثيرًا.
+14. Tarek: His tag is inscribed with a number and no name. | طوقه منقوش عليه رقم وبلا اسم.
+15. Nadia: My number. I had it inscribed the week I got him. | رقمي. نقشته الأسبوع الذي أخذته فيه.
+16. Tarek: Then the neglect was the open door, not the tag. | إذن الإهمال كان الباب المفتوح لا الطوق.
+17. Nadia: The door was mine. I was clumsy with the lock. | الباب كان خطئي. كنت أخرق مع القفل.
+18. Tarek: Everybody is clumsy with a lock at midnight. | كل الناس أخرق مع قفل في منتصف الليل.
+19. Nadia: Can I take him today? | أيمكنني أخذه اليوم؟
+20. Tarek: Seven days, and the seven days start at midnight on the day they arrive, and he has four left. | سبعة أيام، والسبعة تبدأ من منتصف الليل يوم الوصول، وبقي له أربعة.
+21. Nadia: Then I will bring the tag and the chip number both. | إذن سأحضر الطوق ورقم الشريحة معًا.
 
 ### Listening 3 | العودة (22 turns)
 _Friday, the same desk, and a woman who has come back for a scarf._
 
 1. Salma: I am here for a scarf, and I know how that sounds. | جئت من أجل وشاح، وأعرف كيف يبدو هذا.
 2. Mariam: It sounds like the box on the left. Everything in that box sounds like that. | يبدو كالصندوق على اليسار. كل ما في ذلك الصندوق يبدو كذلك.
-3. Salma: Grey, wool, with a hole near the end. | رمادي، صوف، وفيه ثقب قرب الطرف.
+3. Salma: Grey wool, with a hole near the end. | رمادي، صوف، وفيه ثقب قرب الطرف.
 4. Mariam: The hole is the detail that helps. Nobody describes the hole. | الثقب هو التفصيل المفيد. لا أحد يصف الثقب.
 5. Salma: It was my mother's, which is the reason for the trip. | كان لأمي، وهذا سبب الرحلة.
-6. Mariam: Then it is worth the trip. A scarf is not worth a trip. | إذن الرحلة تستحق. الوشاح لا يستحق رحلة.
-7. Salma: The scarf is worth nothing and the trip is worth it. | الوشاح لا يساوي شيئًا والرحلة تستحق.
-8. Mariam: That is the sentence I will remember from this week. | هذه هي الجملة التي سأتذكرها من هذا الأسبوع.
-9. Salma: Was anything handed in with it? | هل سُلّم شيء معه؟
-10. Mariam: A glove, one glove, and the glove is always the left. | قفاز، قفاز واحد، والقفاز دائمًا الأيسر.
-11. Salma: That is mine as well. | ذلك لي أيضًا.
-12. Mariam: Then you have two things and one form. | إذن لديك شيئان واستمارة واحدة.
-13. Salma: And the purse that was handed in last month? | والمحفظة التي سُلّمت الشهر الماضي؟
-14. Mariam: The purse was claimed on Tuesday, and the person who claimed it had the cards. | طُولب بالمحفظة الثلاثاء، والشخص الذي طالب بها كان معه البطاقات.
-15. Salma: So there is a system after all. | إذن هناك نظام بعد كل شيء.
-16. Mariam: There is a system, and the system works when the description is good. | هناك نظام، والنظام يعمل حين يكون الوصف جيدًا.
-17. Salma: Then let me describe the glove as well. | إذن دعيني أصف القفاز أيضًا.
-18. Mariam: Please do, because there are forty in that box and thirty-nine of them are left. | تفضّلي، لأن في ذلك الصندوق أربعين، وتسعة وثلاثون منها يسرى.
-19. Salma: Grey wool, one hole in the thumb. | صوف رمادي، وثقب واحد في الإبهام.
-20. Mariam: That is the second one this month with a hole in the thumb. | هذا الثاني هذا الشهر بثقب في الإبهام.
-21. Salma: Was the other one claimed? | وهل طُولب بالآخر؟
-22. Mariam: The other one was claimed in April, by a man who cried. | طُولب بالآخر في أبريل، برجل بكى.
+6. Mariam: Then here is your dilemma: the scarf is here, and the form is not. | إذن هذا مأزقك: الوشاح هنا، والاستمارة ليست هنا.
+7. Salma: What does the form want? | وماذا تريد الاستمارة؟
+8. Mariam: It wants to know how it was lost, and people lie in that line. | تريد أن تعرف كيف ضاع، والناس يكذبون في ذلك السطر.
+9. Salma: I left it on a chair in a shop, and I walked out without it. | تركته على كرسي في متجر، وخرجت بدونه.
+10. Mariam: That is a confession, and it is the shortest one this week. | هذا اعتراف، وهو أقصر اعتراف هذا الأسبوع.
+11. Salma: I confess I also took the wrong bag home. | أعترف بأنني أخذت الحقيبة الخطأ إلى البيت أيضًا.
+12. Mariam: Then somebody else's scarf vanished that night. | إذن وشاح شخص آخر تلاشى تلك الليلة.
+13. Salma: It did, and the shop called it shoplifting until I brought it back. | تلاشى، وسمّاه المتجر سرقة من متجر حتى أعدته.
+14. Mariam: A burglary is a police matter; a wrong bag is an embarrassment. | السرقة بالدخول شأن شرطة؛ والحقيبة الخطأ إحراج.
+15. Salma: The embarrassment was worse than the walk back. | كان الإحراج أسوأ من الرجوع.
+16. Mariam: So you can reclaim the scarf today, and you cannot reclaim the morning. | إذن تستردّين الوشاح اليوم، ولا تستردّين الصباح.
+17. Salma: Was anything handed in with it? | هل سُلّم شيء معه؟
+18. Mariam: A glove, one glove, and it has been abandoned in that box since April. | قفاز، قفاز واحد، وهو متروك في ذلك الصندوق منذ أبريل.
+19. Salma: I will not linger over a glove. | لن أتمهّل من أجل قفاز.
+20. Mariam: People linger over worse. The man at the counter is waiting impatiently for his turn. | الناس يتمهّلون على ما هو أسوأ. الرجل عند الشبّاك ينتظر بنفاد صبر دوره.
+21. Salma: Then I get back a scarf and lose a morning. | إذن أستعيد وشاحًا وأخسر صباحًا.
+22. Mariam: You get back the scarf, and the form keeps the confession. | تستعيد الوشاح، والاستمارة تحتفظ بالاعتراف.
 
 ### Unit exam | 13 items
 Answer key is for review, not shown during the exam. The listening items refer to the three scripts above.
@@ -219,14 +219,14 @@ Answer key is for review, not shown during the exam. The listening items refer t
 
 **Listening (3)**
 
-11. In Listening 1, why is the notebook a problem for the desk?
-    A. Because anything with no name is nobody's.
-    B. Because it was not in the bag.
-    C. Because the system is down.
-    D. Because the guard has it.
-12. In Listening 2, how long does the pound keep a dog?
+11. In Listening 1, what does Hana call the form?
+    A. The burden, not the loss.
+    B. The exception, not the rule.
+    C. A waste of four pages.
+    D. The only thing that decides anything.
+12. In Listening 2, how long does the kennel keep a dog?
     A. Four days.
-    B. Seven days from midnight on the day it arrives.
+    B. Seven days, and the seven days start at midnight on the day they arrive.
     C. Ninety days.
     D. Until the owner calls.
 13. In Listening 3, what does Mariam say the hole in the scarf is?

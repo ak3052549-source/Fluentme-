@@ -134,24 +134,24 @@ export const B2U34_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why is the notebook a problem for the desk?",
+        "prompt": "In Listening 1, what does Hana call the form?",
         "options": [
-            "Because anything with no name is nobody's.",
-            "Because it was not in the bag.",
-            "Because the system is down.",
-            "Because the guard has it."
+            "The burden, not the loss.",
+            "The exception, not the rule.",
+            "A waste of four pages.",
+            "The only thing that decides anything."
         ],
         "answer": 0,
-        "why": "\"The notebook is the problem. Anything with no name is nobody's.\"",
+        "why": "\"The form is the burden, not the loss.\"",
         "listenIndex": 1
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, how long does the pound keep a dog?",
+        "prompt": "In Listening 2, how long does the kennel keep a dog?",
         "options": [
             "Four days.",
-            "Seven days from midnight on the day it arrives.",
+            "Seven days, and the seven days start at midnight on the day they arrive.",
             "Ninety days.",
             "Until the owner calls."
         ],

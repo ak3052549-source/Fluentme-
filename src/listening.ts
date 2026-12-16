@@ -1583,19 +1583,19 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
     ],
     D195: [
-        { q: "In Listening 1, why is the notebook a problem for the desk?", options: ["Because anything with no name is nobody's.", "Because it was not in the bag.", "Because the system is down.", "Because the guard has it."], answer: 0, why: "\"The notebook is the problem. Anything with no name is nobody's.\"" },
-        { q: "In Listening 1, what does the clerk ask Rami to write twice?", options: ["His name.", "The serial number.", "The date.", "The station."], answer: 1, why: "\"Put the serial on it twice.\"" },
-        { q: "In Listening 1, who decides whether Rami may see the bag?", options: ["The clerk.", "The guard.", "The system.", "The driver."], answer: 1, why: "\"The guard decides that, and the guard is on his round.\"" },
+        { q: "In Listening 1, what does Hana call the form?", options: ["The burden, not the loss.", "The exception, not the rule.", "A waste of four pages.", "The only thing that decides anything."], answer: 0, why: "\"The form is the burden, not the loss.\"" },
+        { q: "In Listening 1, what does Hana say decides everything?", options: ["The strap.", "Identification.", "The queue.", "The twenty minutes."], answer: 1, why: "\"Identification shortens nothing and it decides everything.\"" },
+        { q: "In Listening 1, what does Hana say people do first?", options: ["They deceive themselves.", "They call the station.", "They fill the form.", "They wait."], answer: 0, why: "\"People deceive themselves first and the desk second.\"" },
     ],
     D196: [
-        { q: "In Listening 2, why is the chip better than the name?", options: ["Because they answer to any name.", "Because the chip is newer.", "Because the collar is lost.", "Because the vet insists."], answer: 0, why: "\"They all answer to whatever the last person called them.\"" },
+        { q: "In Listening 2, what did the burglar leave open?", options: ["The door of the flat.", "The gate.", "The box of collars.", "The kennel."], answer: 0, why: "\"A burglar went through the flat and left the door open.\"" },
         { q: "In Listening 2, how long does the pound keep a dog?", options: ["Four days.", "Seven days from midnight on the day it arrives.", "Ninety days.", "Until the owner calls."], answer: 1, why: "\"Seven days, and the seven days start at midnight on the day they arrive.\"" },
-        { q: "In Listening 2, what was on the collar?", options: ["The old address.", "The chip number.", "The vet's name.", "Nothing."], answer: 0, why: "\"The collar had my old address.\"" },
+        { q: "In Listening 2, what is inscribed on the tag?", options: ["A number and no name.", "The old address.", "The chip number.", "The dog's name."], answer: 0, why: "\"His tag is inscribed with a number and no name.\"" },
     ],
     D197: [
         { q: "In Listening 3, why does Salma say the scarf is worth the trip?", options: ["Because it was her mother's.", "Because it is expensive.", "Because the glove is with it.", "Because the desk is near."], answer: 0, why: "\"It was my mother's, which is the reason for the trip.\"" },
         { q: "In Listening 3, what does Mariam say about the hole?", options: ["The hole is the detail that helps.", "The hole means it cannot be claimed.", "The hole was not described.", "The hole makes it worthless."], answer: 0, why: "\"The hole is the detail that helps. Nobody describes the hole.\"" },
-        { q: "In Listening 3, what happened to the purse handed in last month?", options: ["It was claimed on Tuesday by someone with the cards.", "It is still in the box.", "It was thrown away.", "It went to the police."], answer: 0, why: "\"The purse was claimed on Tuesday, and the person who claimed it had the cards.\"" },
+        { q: "In Listening 3, what does Salma confess?", options: ["That she took the wrong bag home.", "That she lost the glove.", "That she lied about the hole.", "That she works in the shop."], answer: 0, why: "\"I confess I also took the wrong bag home.\"" },
     ],
     D192: [
         { q: "In Listening 1, how many people is the hall meant to hold?", options: ["Forty.", "Fifty-one.", "Nine.", "Thirty."], answer: 0, why: "\"The list is at forty and the hall holds forty.\"" },
