@@ -173,3 +173,64 @@ __Saturday, 3 in the afternoon, a gate, a cliff and a pond.__
 21. Randa: The brochure always says two hours, and the day always says six. | الكتيّب يقول دائمًا ساعتين، واليوم يقول دائمًا ستًا.
 22. Tamer: Then we go out at six and the day agrees with us for once. | إذن نخرج في السادسة ويوافقنا اليوم مرة واحدة.
 
+### Unit exam | 13 items
+Answer key is for review, not shown during the exam. The listening items refer to the three scripts above.
+
+**Vocabulary (6)**
+
+1. The first ___ is the lake and the second is the hill.
+   A. option · B. toll · C. cliff · D. pond
+2. The ___ says two hours and the trail says four.
+   A. forecast · B. brochure · C. viewpoint · D. stopover
+3. The ___ part is the second mile and nobody warns you.
+   A. muddy · B. steep · C. tiring · D. freezing
+4. We ___ from the station at seven, so there are two cars.
+   A. carpool · B. unpack · C. fetch · D. slip
+5. The ___ is the reason for the rules on the gate.
+   A. wildlife · B. handshake · C. farewell · D. thirst
+6. The path is ___ from Thursday, so the walk takes longer.
+   A. steep · B. muddy · C. enthusiastic · D. tiring
+
+**Grammar (2)**
+
+7. Which sentence uses need correctly?
+   A. The route needs checking before Friday.
+   B. The route needs to check before Friday.
+   C. The route needs check before Friday.
+   D. The route needs checked before Friday.
+8. Which sentence is correct about the car?
+   A. The car needs to fill before the toll.
+   B. The car needs filling before the toll.
+   C. The car needs fill before the toll.
+   D. The car needs filled before the toll.
+
+**Pattern (2)**
+
+9. Which sentence uses go out correctly?
+   A. We go out at six and the coach leaves at six fifteen.
+   B. We go out to the city at six.
+   C. We go out it at six.
+   D. We go out the building at six.
+10. Which sentence is correct?
+   A. It was too wet to go out, so we stayed in the hall.
+   B. It was too wet to go out to the hall.
+   C. It was too wet to go out it.
+   D. It was too wet to go out the door and stay in.
+
+**Listening (3)**
+
+11. In Listening 1, why do they take the road without the toll?
+   A. Because the toll queue is twenty minutes.
+   B. Because the toll is closed.
+   C. Because the coach cannot stop there.
+   D. Because the brochure says so.
+12. In Listening 2, who has to fetch the missing person?
+   A. Sami.
+   B. Nour.
+   C. The driver of the second car.
+   D. Nobody, he arrives alone.
+13. In Listening 3, what did the pond cost them?
+   A. An hour and the best photograph.
+   B. Two hours and a flask.
+   C. Nothing, they walked past it.
+   D. A mile of the trail.
