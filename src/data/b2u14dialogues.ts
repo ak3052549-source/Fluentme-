@@ -30,7 +30,7 @@ export const B2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The glass is imported, and the transport went up with it, and the price of the jar will soar if the import price goes again.",
+                "en": "The glass is imported, and the transport went up with it, and the price of the jar will soar if the import price goes up again.",
                 "ar": "الزجاج مستورد، والنقل ارتفع معه، وسعر البرطمان سيرتفع بحدّة إن ارتفع سعر الاستيراد مرة أخرى."
             },
             {

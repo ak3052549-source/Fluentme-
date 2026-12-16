@@ -227,8 +227,8 @@ export const B2U23 = [
         "en": "prepare",
         "pos": "فعل",
         "sense": "to get ready before the day",
-        "ex_en": "Prepare the room on Thursday and Friday prepares itself.",
-        "ex_ar": "جهّز الغرفة الخميس والجمعة تجهّز نفسها.",
+        "ex_en": "Prepare the room on Thursday and Friday looks after itself.",
+        "ex_ar": "جهّز الغرفة الخميس، والجمعة تدبّر أمرها.",
         "section": "B2U23S3",
         "src": "open-profile-selection"
     },

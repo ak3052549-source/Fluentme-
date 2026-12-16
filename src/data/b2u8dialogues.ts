@@ -164,8 +164,8 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Also, the workshop group is arriving together, and I will facilitate their seating as one block.",
-                "ar": "أيضًا، مجموعة الورشة تصل معًا، وسأسهّل جلوسهم ككتلة واحدة."
+                "en": "Also, the workshop group is arriving together, and I will facilitate the seating so they sit as one block.",
+                "ar": "أيضًا، مجموعة الورشة تصل معًا، وسأسهّل الجلوس حتى يجلسوا ككتلة واحدة."
             },
             {
                 "who": "B",

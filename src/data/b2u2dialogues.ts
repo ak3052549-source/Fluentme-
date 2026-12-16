@@ -91,8 +91,8 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "No pets, and no short rentals under six months. They want a long-term tenant.",
-                "ar": "لا حيوانات، ولا إيجار قصير أقل من ستة أشهر. يريدون مستأجرًا طويل الأمد."
+                "en": "No pets, and no rentals of less than six months. They want a long-term tenant.",
+                "ar": "لا حيوانات، ولا إيجار لأقل من ستة أشهر. يريدون مستأجرًا طويل الأمد."
             },
             {
                 "who": "B",

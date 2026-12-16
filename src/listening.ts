@@ -1459,7 +1459,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D143: [
         { q: "In Listening 3, what do nine of the eleven calls have in common?", options: ["They cannot upload the file.", "They cannot log in.", "They want a refund.", "They are on the new phones."], answer: 0, why: "\"Nine of the eleven are the same thing: they cannot upload the file.\"" },
-        { q: "What does Nadia ask for?", options: ["A second way to send the file, by message.", "A new browser for the old phones.", "The release to be withdrawn.", "More people on the support line."], answer: 0, why: "\"A second way to send the file, a download by message, for the old phones.\"" },
+        { q: "What does Nadia ask for?", options: ["A second way to send the file, by message.", "A new browser for the old phones.", "The release to be withdrawn.", "More people on the support line."], answer: 0, why: "\"A second way to send the file, a download link sent by message, for the old phones.\"" },
         { q: "Where does Omar want the privacy answer to live?", options: ["In the application itself.", "In the support script only.", "In the release note.", "On the status page."], answer: 0, why: "\"And put it in the application itself, so the next person does not have to ask.\"" },
     ],
     D144: [

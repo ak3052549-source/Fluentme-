@@ -294,25 +294,25 @@
   "text": "the word is variation"
  },
  "B2U31-22-natural.mp3": {
-  "bytes": 12582,
-  "key": "ab83855f8e3f311d65f92be8b72cdfe5",
-  "sha256": "0523c4eac35c8443c88c428201e651f204804570e40717112482de76dfd94b0a",
+  "bytes": 16762,
+  "key": "1f8b84e5255e6e5a01f8c1c5c55ce8e4",
+  "sha256": "f7c7c05a3dd3c78575cab4c0be7f577c160e3b93eb9a078c06a405e66e251886",
   "slot": "natural",
-  "text": "cool"
+  "text": "cool down"
  },
  "B2U31-22-slow.mp3": {
-  "bytes": 15090,
-  "key": "786dd2a6183b9b3d58f3285121ebc2a9",
-  "sha256": "5dfb4f7f16a702daa490d808ad8e7ebeb8e10db68bc6bc2d798e4d9a259755f8",
+  "bytes": 23449,
+  "key": "16b2976f506df4179d55f7d773058326",
+  "sha256": "aa02decdaa78c68a21558678722e7a96731e81f5418996e76262ef36c4cc58e8",
   "slot": "slow",
-  "text": "cool"
+  "text": "cool down"
  },
  "B2U31-22.carrier.wav": {
   "bytes": 0,
-  "key": "7044f0e314777f3e3c769d0d6b397fc5",
+  "key": "4ac7cfb92c481cc6c3b0ddf6edc40ea5",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is cool"
+  "text": "the word is cool down"
  },
  "B2U31-23-natural.mp3": {
   "bytes": 11746,
@@ -833,11 +833,11 @@
   "text": "A variation is not a new exercise; it is the same one with one decision changed"
  },
  "B2U31S-22-sentence.mp3": {
-  "bytes": 58558,
-  "key": "a0c209de3763892f3b23a5b3542f8c40",
-  "sha256": "69754539ac30ef6d652ad2d84dfa681ff6a1e94314fbd723b97d97fcaf80ae6b",
+  "bytes": 63155,
+  "key": "567edd722a042fe6720d6256f1c58247",
+  "sha256": "cfaa993007b5688bd4fb0e5f1dc1c800875f931b9ff8cc6b7b872a9805f4a50f",
   "slot": "sentence",
-  "text": "Cool down for five minutes so that the heart comes down before the door"
+  "text": "Cool down for five minutes so that the heart comes down before you leave."
  },
  "B2U31S-23-sentence.mp3": {
   "bytes": 62737,

@@ -348,7 +348,7 @@ export const B2U19 = [
         "en": "originate",
         "pos": "فعل",
         "sense": "to start in a place or a person",
-        "ex_en": "The story originated in one tweet and grew a source on the way.",
+        "ex_en": "The story originated in one tweet and picked up a source on the way.",
         "ex_ar": "نشأت القصة في تغريدة واحدة واكتسبت مصدرًا في الطريق.",
         "section": "B2U19S5",
         "src": "open-profile-selection"

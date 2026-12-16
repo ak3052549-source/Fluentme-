@@ -179,8 +179,8 @@ export const B2U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "From two hundred milliseconds to four hundred. The speed is not critical, but it is not normal.",
-                "ar": "من مئتي ميلي ثانية إلى أربعمئة. السرعة ليست حرجة، لكنها ليست طبيعية."
+                "en": "From two hundred milliseconds to four hundred. The speed is not critical, but we have to speed up the check before the release.",
+                "ar": "من مئتي ميلي ثانية إلى أربعمئة. السرعة ليست حرجة، لكن علينا أن نعجّل الفحص قبل الإصدار."
             },
             {
                 "who": "A",
@@ -283,8 +283,8 @@ export const B2U16_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "A second way to send the file, a download by message, for the old phones.",
-                "ar": "طريقة ثانية لإرسال الملف، تنزيل عبر رسالة، للهواتف القديمة."
+                "en": "A second way to send the file, a download link sent by message, for the old phones.",
+                "ar": "طريقة ثانية لإرسال الملف، رابط تنزيل يُرسل برسالة، للهواتف القديمة."
             },
             {
                 "who": "B",

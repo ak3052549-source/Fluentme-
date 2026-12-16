@@ -232,8 +232,8 @@ export const B2U1_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It shows the total and any changes that were actually made.",
-                "ar": "إنها تعرض الإجمالي وأي تغييرات أُجريت فعلًا."
+                "en": "Your order page shows the total and any changes that were actually made.",
+                "ar": "صفحة طلبك تعرض الإجمالي وأي تغييرات أُجريت فعلًا."
             },
             {
                 "who": "A",

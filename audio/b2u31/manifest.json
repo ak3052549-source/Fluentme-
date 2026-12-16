@@ -297,17 +297,17 @@
         },
         {
             "file": "public/wordaudio/B2U31-22-natural.mp3",
-            "text": "cool",
+            "text": "cool down",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "kˈuːl"
+            "phonemes": "kˈuːl dˈaʊn"
         },
         {
             "file": "public/wordaudio/B2U31-22-slow.mp3",
-            "text": "cool",
+            "text": "cool down",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "kˈuːl"
+            "phonemes": "kˈuːl dˈaʊn"
         },
         {
             "file": "public/wordaudio/B2U31-23-natural.mp3",
@@ -601,7 +601,7 @@
         },
         {
             "file": "public/wordaudio/B2U31S-22-sentence.mp3",
-            "text": "Cool down for five minutes so that the heart comes down before the door.",
+            "text": "Cool down for five minutes so that the heart comes down before you leave.",
             "voice": "af_heart"
         },
         {

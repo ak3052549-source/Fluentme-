@@ -282,8 +282,8 @@ export const B2U12 = [
         "en": "owe",
         "pos": "فعل",
         "sense": "have to pay money to someone",
-        "ex_en": "I owe the pharmacy sixty pounds until Thursday.",
-        "ex_ar": "عليّ للصيدلية ستون جنيهًا حتى الخميس.",
+        "ex_en": "I owe the pharmacy sixty pounds, and I have to pay it by Thursday.",
+        "ex_ar": "عليّ للصيدلية ستون جنيهًا، وعليّ دفعها بحلول الخميس.",
         "section": "B2U12S4",
         "src": "open-profile-selection"
     },

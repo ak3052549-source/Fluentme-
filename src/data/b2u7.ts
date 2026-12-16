@@ -282,8 +282,8 @@ export const B2U7 = [
         "en": "neighbourhood",
         "pos": "اسم",
         "sense": "the area around where you live",
-        "ex_en": "Half the neighbourhood answers the leaflet.",
-        "ex_ar": "نصف الحي يردّ على المنشور.",
+        "ex_en": "Half the neighbourhood responds to the leaflet.",
+        "ex_ar": "نصف الحي يستجيب للمنشور.",
         "section": "B2U7S4",
         "src": "open-profile-selection"
     },

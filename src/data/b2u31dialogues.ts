@@ -279,8 +279,8 @@ export const B2U31_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "My pulse is at the wrist and it is not happy.",
-                "ar": "نبضي عند الرسغ وليس سعيدًا."
+                "en": "My pulse is racing and it is not happy.",
+                "ar": "نبضي متسارع وليس سعيدًا."
             },
             {
                 "who": "A",

@@ -141,8 +141,8 @@ export const B2U27_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "and you adapt the staging to the corner you have.",
-                "ar": "وتكيّف الإخراج مع الناصية التي عندك."
+                "en": "Then you adapt the staging to the corner you have.",
+                "ar": "ثم تكيّف الإخراج مع الناصية التي عندك."
             },
             {
                 "who": "B",

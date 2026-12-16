@@ -334,7 +334,7 @@ export const B2U16 = [
     {
         "id": "B2U16-31",
         "unit": "B2U16",
-        "en": "speed",
+        "en": "speed up",
         "pos": "فعل",
         "sense": "make something happen faster",
         "ex_en": "We speed up the check by running it on the copy, not on the live data.",

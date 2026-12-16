@@ -337,8 +337,8 @@ export const B2U4 = [
         "en": "photograph",
         "pos": "فعل",
         "sense": "take a picture of something",
-        "ex_en": "We took a photograph on every birthday, against the same wall.",
-        "ex_ar": "صوّرنا كل عيد ميلاد على الحائط نفسه.",
+        "ex_en": "We photographed the three sisters against the same wall every August.",
+        "ex_ar": "صوّرنا الأخوات الثلاث أمام الحائط نفسه كل أغسطس.",
         "section": "B2U4S5",
         "src": "open-profile-selection"
     },

@@ -220,8 +220,8 @@ export const B2U5_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Now please sign in; the line is waiting.",
-                "ar": "الآن سجّل حضورك، فالصف ينتظر."
+                "en": "At the office on the last day. Now please sign in; the line is waiting.",
+                "ar": "في المكتب في اليوم الأخير. الآن سجّل حضورك، فالصف ينتظر."
             }
         ]
     },

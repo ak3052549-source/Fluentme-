@@ -238,8 +238,8 @@ export const B2U3_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Can we talk about the sofa? It has been six nights.",
-                "ar": "هل يمكننا التحدث عن الأريكة؟ مضت ست ليالٍ."
+                "en": "Can we talk about the sofa? She has been on it for six nights.",
+                "ar": "هل يمكننا التحدث عن الأريكة؟ لها ست ليالٍ عليها."
             },
             {
                 "who": "B",
@@ -323,8 +323,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "So did I. The last time I raised something, it ended abruptly with a door.",
-                "ar": "وأنا أيضًا. آخر مرة طرحت فيها أمرًا، انتهت فجأة بإغلاق الباب بعنف."
+                "en": "So did I. The last time I raised something, it ended abruptly, with a door slamming.",
+                "ar": "وأنا أيضًا. آخر مرة طرحت فيها أمرًا، انتهت فجأة بصفق باب."
             },
             {
                 "who": "A",

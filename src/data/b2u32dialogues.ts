@@ -190,8 +190,8 @@ export const B2U32_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "So not I was wrong about Rami.",
-                "ar": "إذن لا تقل أخطأت في حق رامي."
+                "en": "So not 'I was wrong about Rami'.",
+                "ar": "إذن لا تقل «أخطأت في حق رامي»."
             },
             {
                 "who": "B",

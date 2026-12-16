@@ -423,17 +423,17 @@
         },
         {
             "file": "public/wordaudio/B2U16-31-natural.mp3",
-            "text": "speed",
+            "text": "speed up",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "spˈiːd"
+            "phonemes": "spˈiːd ˈʌp"
         },
         {
             "file": "public/wordaudio/B2U16-31-slow.mp3",
-            "text": "speed",
+            "text": "speed up",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "spˈiːd"
+            "phonemes": "spˈiːd ˈʌp"
         },
         {
             "file": "public/wordaudio/B2U16-32-natural.mp3",

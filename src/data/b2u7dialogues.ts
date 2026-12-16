@@ -16,8 +16,8 @@ export const B2U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then let us reach out to the community directly, on this side of the road, instead of waiting for the door.",
-                "ar": "إذن نتواصل مع المجتمع مباشرة، في هذا الجانب من الشارع، بدلًا من انتظار الباب."
+                "en": "Then let us reach out to the community directly, on this side of the road, instead of waiting for people to come to the door.",
+                "ar": "إذن نتواصل مع المجتمع مباشرة، في هذا الجانب من الشارع، بدلًا من انتظار الناس حتى يأتوا إلى الباب."
             },
             {
                 "who": "A",
@@ -215,8 +215,8 @@ export const B2U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "And send out the final version on Friday at six, so nobody arrives to a surprise.",
-                "ar": "وأرسل النسخة النهائية الجمعة في السادسة، حتى لا يأتي أحد إلى مفاجأة."
+                "en": "And send out the final version on Friday at six, so nobody gets a surprise when they arrive.",
+                "ar": "وأرسل النسخة النهائية الجمعة في السادسة، حتى لا يُفاجأ أحد عند وصوله."
             },
             {
                 "who": "A",

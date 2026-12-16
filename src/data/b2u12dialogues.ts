@@ -269,8 +269,8 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It is. The rest goes in small amounts and disappears, and the finances of it are a mystery to me.",
-                "ar": "نعم. والباقي يذهب بمبالغ صغيرة ويختفي، ولا أفهم كيف تُدار أموره المالية."
+                "en": "It is. The rest goes in small amounts and disappears, and the finance side of it is a mystery to me.",
+                "ar": "نعم. والباقي يذهب بمبالغ صغيرة ويختفي، ولا أفهم الجانب المالي منه."
             },
             {
                 "who": "C",

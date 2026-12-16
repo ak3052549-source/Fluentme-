@@ -235,11 +235,11 @@ export const B2U31 = [
     {
         "id": "B2U31-22",
         "unit": "B2U31",
-        "en": "cool",
+        "en": "cool down",
         "pos": "فعل",
-        "sense": "to bring the body down before it stops",
-        "ex_en": "Cool down for five minutes so that the heart comes down before the door.",
-        "ex_ar": "برّد الجسم خمس دقائق حتى ينزل النبض قبل الباب.",
+        "sense": "bring the heart rate down after exercise",
+        "ex_en": "Cool down for five minutes so that the heart comes down before you leave.",
+        "ex_ar": "برّد الجسم خمس دقائق حتى ينزل النبض قبل أن تغادر.",
         "section": "B2U31S4",
         "src": "open-profile-selection"
     },

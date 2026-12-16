@@ -84,7 +84,7 @@ export const B2U10 = [
         "en": "bullet",
         "pos": "اسم",
         "sense": "a line of short text with a dot in front",
-        "ex_en": "Four bullets on a slide is already too many.",
+        "ex_en": "Four bullets on a slide are already too many.",
         "ex_ar": "أربع نقاط في شريحة واحدة كثيرة أصلًا.",
         "section": "B2U10S2",
         "src": "open-profile-selection"

@@ -819,11 +819,11 @@
   "text": "The barley survived on half the water the wheat needed"
  },
  "B2U17S-18-sentence.mp3": {
-  "bytes": 58976,
-  "key": "b9e065fb6b1e790f4c4acb1f121ddb96",
-  "sha256": "e9270fada0885a5e12b39c0bc455fb2fcc2a18985c7075b6745212b81a56dfe2",
+  "bytes": 76530,
+  "key": "6c349f66be3a0ce2c15cbee44b3960a2",
+  "sha256": "78a48aaa4315351c5779cab1a58fa42a10b3b92c5e7c7810624edbcacf29c2ea",
   "slot": "sentence",
-  "text": "The olive trees are older than the canal and need less than either"
+  "text": "The olive trees are older than the canal and need less water than wheat or barley."
  },
  "B2U17S-19-sentence.mp3": {
   "bytes": 65663,

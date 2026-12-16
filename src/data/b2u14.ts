@@ -49,10 +49,10 @@ export const B2U14 = [
         "id": "B2U14-5",
         "unit": "B2U14",
         "en": "slash",
-        "pos": "اسم",
-        "sense": "a very large cut in price or cost",
+        "pos": "فعل",
+        "sense": "cut a price by a large amount",
         "ex_en": "They slashed the price of the second item, which brought people in for one day only.",
-        "ex_ar": "التخفيض الكبير على الصنف الثاني جاء بالناس ليوم واحد فقط.",
+        "ex_ar": "خفّضوا سعر الصنف الثاني تخفيضًا كبيرًا، فجاء الناس ليوم واحد فقط.",
         "section": "B2U14S1",
         "src": "open-profile-selection"
     },

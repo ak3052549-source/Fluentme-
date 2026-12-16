@@ -46,8 +46,8 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The process is demanding.",
-                "ar": "الإجراء شاقّ."
+                "en": "The process is slow and demanding, and I accept that.",
+                "ar": "الإجراء بطيء وشاقّ، وأنا أقرّ بذلك."
             },
             {
                 "who": "A",
