@@ -1,0 +1,31 @@
+n	headword	pos	cefrj_level	status	note
+1	excess	noun	B1	selected	the first part of the damage you pay yourself, in every policy
+2	exclusion	noun	B2	selected	the thing the policy names in order not to cover it
+3	declaration	noun	B1	selected	the list you give the insurer before anything happens
+4	comparison	noun	B1	selected	two quotes side by side, which is the only honest way to read either
+5	decline	verb	B1	selected	to say no to a quote, politely and in writing
+6	maintenance	noun	B1	selected	the work that keeps the roof a roof
+8	hail	noun	B2	selected	the weather that dents a car and breaks a window
+9	lightning	noun	B1	selected	the flash that decides whether the aerial survives
+10	thunder	noun	B1	selected	what tells you the storm is close enough to matter
+11	burst	verb	B1	selected	for a pipe to open under pressure
+12	frost	noun	B1	selected	the cold that splits an outdoor tap
+14	plumber	noun	B2	selected	the person you call when the water will not stop
+15	electrician	noun	B2	selected	the person you call when the lights are the problem
+16	builder	noun	B1	selected	the person who rebuilds the wall the storm took
+17	assemble	verb	B2	selected	to put the parts together from the instructions
+18	remove	verb	B1	selected	to take the damaged piece out before anything new goes in
+19	tile	noun	B1	selected	one piece of the roof, and the unit the quote is written in
+20	nail	noun	B1	selected	the small metal thing that holds the tile and lets go in a gale
+22	chimney	noun	B2	selected	the part of the house the wind finds first
+23	shed	noun	B2	selected	the small building in the garden that is never insured
+24	hedge	noun	B2	selected	the boundary that stops being a boundary in a storm
+25	landing	noun	B2	selected	the floor at the top of the stairs where the water arrives
+26	damp	noun	B1	selected	the wet that stays after the water has gone
+27	concrete	noun	B2	selected	what the floor is made of, and what the crack is in
+28	foundation	noun	B1	selected	the part under the house that decides whether a crack is serious
+30	theft	noun	B1	selected	the word the policy uses where you would say stolen
+31	intruder	noun	B2	selected	the person the alarm is for
+32	deed	noun	B1	selected	the document that says the house is yours
+33	caution	noun	B1	selected	what the assessor advises instead of a refusal
+34	sue	verb	B2	selected	to take it to court when the insurer will not move
