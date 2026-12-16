@@ -1,0 +1,30 @@
+n	headword	pos	cefrj_level	status	note
+1	hazard	noun	B1	selected	a thing in the flat that can start a fire, and nobody has moved it
+2	hazardous	adjective	B2	selected	dangerous in the way that needs a sign on the door
+3	risky	adjective	B2	selected	likely to go wrong, and done anyway with a reason
+4	prevention	noun	B2	selected	the work you do while nothing is burning
+5	protect	verb	B1	selected	to put something between the danger and the person
+6	chip	noun	B2	selected	the pan of oil that catches before anything else does
+8	blaze	noun	B2	selected	the fire at its worst, when the smoke has a colour
+9	flame	noun	B2	selected	one tongue of it, small enough to see the shape of
+10	spark	noun	B2	selected	the smallest thing that starts everything
+11	melt	verb	B1	selected	to go from solid to liquid under heat
+12	patrol	verb	B1	selected	to walk the building looking for what is wrong
+15	calmly	adverb	B2	selected	in the way that keeps ten people moving down a stairwell
+16	yell	verb	B1	selected	to shout loud enough for the top floor to hear
+17	choke	verb	B1	selected	when the smoke takes the air before the fire arrives
+18	collapse	verb	B1	selected	to come down as a structure, not as a person sitting
+19	basement	noun	B1	selected	the floor below the ground, where the smoke goes first
+20	cellar	noun	B2	selected	the room under a house, usually with one door
+22	firefighter	noun	B1	selected	the person who goes in when everybody else goes out
+23	helmet	noun	B1	selected	what protects the head from what falls
+24	ladder	noun	B1	selected	what reaches the second floor when the stairs do not
+25	oxygen	noun	B1	selected	what the mask gives when the air does not
+26	operator	noun	B2	selected	the voice at the other end of the alarm call
+27	estate	noun	B2	selected	the block and its neighbours, counted as one building to empty
+28	ash	noun	B2	selected	what is left when the fire is finished
+29	rubble	noun	B2	selected	the pieces of the wall that used to be a wall
+30	debris	noun	B1	selected	everything small that falls, or is left after it
+31	sand	noun	B1	selected	what smothers a small fire when the extinguisher is empty
+32	survivor	noun	B1	selected	the one who came out and can say what happened
+33	victim	noun	B1	selected	the one the report is written about
