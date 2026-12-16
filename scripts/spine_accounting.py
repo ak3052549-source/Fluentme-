@@ -69,12 +69,30 @@ def ledger(path, label):
 
 
 def unit_surfaces(n):
+    """The boxes and the cards, and nothing else.
+
+    An earlier version took every `"en"` string in the unit file, which includes
+    the example sentences inside the boxes. A phrase that merely appeared in an
+    example then counted as taught, so the check could pass on prose rather than
+    on a box or a card. Now a box item has to be in a frame and a card item has to
+    be a card.
+    """
     path = os.path.join(ROOT, 'src', 'data', 'b2u%d.ts' % n)
     if not os.path.exists(path):
         return None, None
     text = open(path, encoding='utf-8').read()
     frames = {norm(m) for m in re.findall(r'"frame":\s*"([^"]+)"', text)}
-    cards = {norm(m) for m in re.findall(r'"en":\s*"([^"]+)"', text)}
+    cards = set()
+    for m in re.finditer(r'export const B2U\d+ = ', text):
+        chunk = text[m.end():]
+        try:
+            import json as _json
+            arr = _json.JSONDecoder().raw_decode(chunk)[0]
+        except ValueError:
+            continue
+        for card in arr:
+            if isinstance(card, dict) and card.get('en'):
+                cards.add(norm(card['en']))
     return frames, cards
 
 

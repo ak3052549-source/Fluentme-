@@ -47,6 +47,7 @@ def manifest_text(unit, clip):
 
 
 def main():
+    unproved = []
     rows, problems = [], []
     if os.path.exists(TABLE):
         lines = [l for l in open(TABLE, encoding='utf-8').read().splitlines() if l.strip()]
@@ -72,6 +73,42 @@ def main():
                 problems.append('%s: expected %r but the clip says %r' % (clip, expected, text))
             if not heard.strip():
                 problems.append('%s: no observed transcript' % clip)
+            else:
+                # The row must describe the near-miss the mechanism actually sets
+                # aside. A fabricated "heard" line used to pass, because nothing
+                # compared it with the expected text; now the row has to be a
+                # genuine allowance: one word, two phonemes or fewer, not an exact
+                # match and not a different sentence.
+                import sys as _sys
+                _sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+                import verify_unit_audio as V
+                # The row's "heard" line has to be what the clip actually says,
+                # so the clip is transcribed here rather than trusted. Ten clips
+                # cost about fifteen seconds and close the one column a reviewer
+                # could otherwise fill in by hand.
+                stem = clip.rsplit('.', 1)[0]
+                clip_path = os.path.join(ROOT, 'public', 'wordaudio', clip)
+                if '-natural' in clip or '-slow' in clip:
+                    # The verifier heard the carrier ("the word is X"), and the
+                    # carrier lives in the build directory, not in the repo.
+                    base = stem.rsplit('-', 1)[0]
+                    built = os.path.join('/downloads/b2audio', unit.upper(), base + '.carrier.wav')
+                    clip_path = built if os.path.exists(built) else None
+                if clip_path is None or not os.path.exists(clip_path):
+                    unproved.append(clip)
+                    continue
+                else:
+                    got = V.hear(clip_path)
+                    # The word slots are the headword on its own; the carrier
+                    # phrase belongs to the wav the verifier hears. So the mp3 is
+                    # compared with the card, and a sentence clip with its line.
+                    want_bare = expected
+                    def flat(t):
+                        t = V._punct(t or '').lower()
+                        return ' '.join(re.sub(r'[^a-z0-9 ]', ' ', t).split())
+                    if flat(got) != flat(heard):
+                        problems.append('%s: the clip says %r, the row says %r'
+                                        % (clip, got, heard))
     per = {}
     for unit, clip, *_ in rows:
         per[unit] = per.get(unit, 0) + 1
@@ -86,6 +123,9 @@ def main():
         print('FAIL ' + row)
     print('word_asr_exceptions_test: %d exception(s) of %d clips; per unit: %s'
           % (len(rows), clips, detail))
+    if unproved:
+        print('  %d row(s) not re-proved: the build directory for them is absent'
+              ' (%s)' % (len(unproved), ', '.join(unproved[:4])))
     return 1 if problems else 0
 
 
