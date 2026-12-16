@@ -139,12 +139,12 @@ export const B2U37_EXAM = [
         "prompt": "In Listening 1, why is the second quote not cheaper?",
         "options": [
             "Because it covers more work.",
-            "Because it is a longer document.",
+            "Because the first quote was out of date",
             "Because the first quote was wrong.",
             "Because the bank refused it."
         ],
         "answer": 0,
-        "why": "\"Then the second is not cheaper, it is only larger.\"",
+        "why": "The first will decorate two rooms and the second will decorate the hall as well.",
         "listenIndex": 1
     },
     {

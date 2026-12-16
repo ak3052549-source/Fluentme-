@@ -136,16 +136,16 @@ export const B2U35_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does Yara cook for eleven when nine are coming?",
+        "listenIndex": 1,
+        "prompt": "In Listening 1, how does the speaker say the shopping list should be made?",
         "options": [
-            "Because two always arrive without saying.",
-            "Because the recipe is for four.",
-            "Because Omar has no car.",
-            "Because there is an abundance of rice."
+            "From the recipes, not from memory.",
+            "From the number of chairs in the hall.",
+            "From last week's list, with two added.",
+            "From the shopping the driver has already done."
         ],
         "answer": 0,
-        "why": "\"Nine, or nine and the two who always arrive.\"",
-        "listenIndex": 1
+        "why": "\"Then make up the list from the recipes, not from memory.\""
     },
     {
         "kind": "listen",
@@ -166,12 +166,12 @@ export const B2U35_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what was decided about the rest of the food?",
         "options": [
-            "It goes in the recycling.",
-            "It stays in the boxes.",
-            "Half to Samir, half to Nour.",
-            "It goes to the neighbours."
+            "It goes in the recycling with the boxes.",
+            "Half to each of the two of them.",
+            "It stays in the boxes for the next event.",
+            "It goes to the neighbours on the same day."
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "\"The disposal of the rest was decided this morning: half to you, half to me.\"",
         "listenIndex": 3
     }

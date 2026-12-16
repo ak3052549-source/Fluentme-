@@ -17,7 +17,7 @@ export const B2U13_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ on the same street has been there for twelve years.",
+        "prompt": "Our ___ on the same street has been there for twelve years, and he opens two hours after we do.",
         "options": [
             "slogan",
             "outlet",

@@ -150,16 +150,16 @@ export const B2U18_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, who pays for a damaged seal and who pays for a worn belt?",
+        "listenIndex": 2,
+        "prompt": "In Listening 2, what does the engineer say about the screen that freezes?",
         "options": [
-            "The customer pays for the seal and the guarantee covers the belt.",
-            "The guarantee covers both the seal and the worn belt this time.",
-            "The customer pays for both, and the shop keeps the old part.",
-            "The guarantee covers the seal only, and the customer pays the rest."
+            "It is the board, and the same visit covers it.",
+            "It is the belt, and it stops the drum.",
+            "It is the filter, and it is the cheapest fault to end.",
+            "It is the bulb, and it is a two-minute job."
         ],
         "answer": 0,
-        "why": "\"Because a damaged seal is your fault and a worn belt is theirs.\"",
-        "listenIndex": 2
+        "why": "\"A screen that freezes is a board, not a belt\" and \"A second fault under the same guarantee, and the same visit covers it\"."
     },
     {
         "kind": "listen",

@@ -97,10 +97,10 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "“If she had seen the list, she would have walked out sooner.” Did she see it?",
         "options": [
-            "No.",
-            "Yes.",
-            "The sentence does not say.",
-            "She saw it but did not walk out."
+            "She did not see it.",
+            "She saw it and walked out sooner.",
+            "The sentence does not say whether she saw it.",
+            "She saw it but chose not to walk out."
         ],
         "answer": 0,
         "why": "The third conditional describes a past that did not happen."

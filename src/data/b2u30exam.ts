@@ -43,7 +43,7 @@ export const B2U30_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ asked for the minutes, and the minutes were late.",
+        "prompt": "The ___ asked for the minutes in writing, and the other eleven refused to sign them.",
         "options": [
             "minority",
             "majority",
@@ -85,7 +85,7 @@ export const B2U30_EXAM = [
         "prompt": "Which sentence uses whereas correctly?",
         "options": [
             "The council wants the car park, whereas wants the trees and the seats.",
-            "Whereas the residents want the trees, and the council agrees.",
+            "The council wants the car park, whereas the residents wants the trees.",
             "The council wants the car park, whereas the residents want the trees.",
             "The council wants the car park whereas it wants the trees as well."
         ],

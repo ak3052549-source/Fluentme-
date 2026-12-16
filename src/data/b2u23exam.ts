@@ -4,7 +4,7 @@ export const B2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "I can ___ Friday, and I cannot cover the weekend as well.",
+        "prompt": "I can ___ Friday, and the weekend is somebody else's problem.",
         "options": [
             "cover",
             "rearrange",

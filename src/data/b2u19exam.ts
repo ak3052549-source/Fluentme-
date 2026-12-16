@@ -56,7 +56,7 @@ export const B2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "An ___ source is one that would correct itself in public.",
+        "prompt": "An ___ source is one you trust because of who wrote it, not because of what it says.",
         "options": [
             "authoritative",
             "inaccurate",
