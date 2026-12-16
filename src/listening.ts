@@ -1468,13 +1468,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does Adel say the canal loses more to?", options: ["The sides, not the fields.", "The fields, not the sides.", "The pumps.", "The tankers."], answer: 0, why: "\"The canal loses more at the edges than in the fields.\"" },
     ],
     D145: [
-        { q: "In Listening 2, what does the inspector write down first?", options: ["No access to the meter room.", "A dirty tank.", "A missing meter.", "A wrong reading."], answer: 0, why: "\"Then I write it down as no access. The resource is the finding.\"" },
+        { q: "In Listening 2, what does the inspector write down first?", options: ["No access to the meter room.", "A dirty tank.", "A missing meter.", "A wrong reading."], answer: 0, why: "\"Then I write it down as no access. The resource is behind a locked door, and that is the finding.\"" },
         { q: "How late is the tank cleaning, according to the regulation?", options: ["One week.", "One month.", "Six months.", "It is not late."], answer: 0, why: "\"Then you are one week late, and I write one week.\"" },
         { q: "What happens if the finding is not closed in thirty days?", options: ["The building pays the higher tariff.", "The water is cut off.", "The building is closed.", "The inspector returns weekly."], answer: 0, why: "\"Then the building pays the higher tariff, and the higher tariff is not small.\"" },
     ],
     D146: [
-        { q: "In Listening 3, why does Hoda put the lining in the same paper as the restriction?", options: ["One vote carries both, and the restriction carries the lining through.", "The lining is cheaper than the restriction.", "The council asked for one paper.", "The inspector requires it."], answer: 0, why: "\"One paper, one vote, and the restriction carries the lining through.\"" },
-        { q: "How does Hoda describe a drought?", options: ["You survive it, you do not solve it.", "It is solved by tankers.", "It is a temporary problem.", "It is a matter of price."], answer: 0, why: "\"A drought is not solved. People survive it, and the surviving is the plan.\"" },
+        { q: "In Listening 3, why does Hoda put the lining in the same paper as the restriction?", options: ["One vote carries both, and the restriction carries the lining through.", "The lining is cheaper than the restriction.", "The council asked for one paper.", "The inspector requires it."], answer: 0, why: "\"One paper, one vote, and the restriction will carry the lining with it.\"" },
+        { q: "How does Hoda describe a drought?", options: ["You survive it, you do not solve it.", "It is solved by tankers.", "It is a temporary problem.", "It is a matter of price."], answer: 0, why: "\"A drought is not solved. People survive it, and helping them survive is the plan.\"" },
         { q: "Why does Hoda want money for the greenhouse this year?", options: ["It pays for itself in two seasons.", "The council has spare money.", "It is cheaper than the canal.", "The farmers asked for it."], answer: 0, why: "\"It pays for itself in two seasons.\" and \"Then put money in it this year, not next.\"" },
     ],
     D147: [

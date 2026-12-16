@@ -520,17 +520,17 @@
         },
         {
             "file": "public/wordaudio/B2U17S-3-sentence.mp3",
-            "text": "The climate here has moved half a step drier in one generation.",
+            "text": "The climate here has become slightly drier in one generation.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U17S-4-sentence.mp3",
-            "text": "The canal is lined for six kilometres and open for the rest.",
+            "text": "The canal is lined for six kilometres and unlined for the rest of its length.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/B2U17S-5-sentence.mp3",
-            "text": "The tank on the roof holds two days, and the building has forty flats.",
+            "text": "The tank on the roof holds two days' water for the building's forty flats.",
             "voice": "af_heart"
         },
         {
@@ -570,7 +570,7 @@
         },
         {
             "file": "public/wordaudio/B2U17S-13-sentence.mp3",
-            "text": "The regulation is four pages and nobody in the building has read page four.",
+            "text": "The regulation runs to four pages, and nobody has read the last one.",
             "voice": "af_heart"
         },
         {
@@ -585,7 +585,7 @@
         },
         {
             "file": "public/wordaudio/B2U17S-16-sentence.mp3",
-            "text": "The wheat came up short and the price did not.",
+            "text": "The wheat crop failed, but the price did not fall.",
             "voice": "af_heart"
         },
         {
@@ -625,7 +625,7 @@
         },
         {
             "file": "public/wordaudio/B2U17S-24-sentence.mp3",
-            "text": "The camp has taken in families from the south, and every refugee draws from the same canal.",
+            "text": "The camp has taken in families from the south, and every refugee draws water from the same canal.",
             "voice": "af_heart"
         },
         {
@@ -640,7 +640,7 @@
         },
         {
             "file": "public/wordaudio/B2U17S-27-sentence.mp3",
-            "text": "Water is the resource this city has least of and spends fastest.",
+            "text": "Water is the resource this city has least of, and it uses it faster than anything else.",
             "voice": "af_heart"
         },
         {
@@ -660,7 +660,7 @@
         },
         {
             "file": "public/wordaudio/B2U17S-31-sentence.mp3",
-            "text": "The environment pays for the short answer, and it pays last.",
+            "text": "The environment pays for the cheap solution in the end.",
             "voice": "af_heart"
         },
         {

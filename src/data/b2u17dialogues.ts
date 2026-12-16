@@ -129,8 +129,8 @@ export const B2U17_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Then I write it down as no access. The resource is the finding, and findings are what an unmanaged building produces.",
-                "ar": "إذن أكتبها كعدم وصول. المورد هو الملاحظة، والملاحظات هي ما ينتجه مبنى بلا إدارة."
+                "en": "Then I write it down as no access. The resource is behind a locked door, and that is the finding.",
+                "ar": "إذن أكتبها كعدم وصول. المورد خلف باب مقفل، وهذه هي الملاحظة."
             },
             {
                 "who": "B",
@@ -179,8 +179,8 @@ export const B2U17_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "The water is the same, but the rule is the rule, and the environment does not read the rule.",
-                "ar": "الماء نفسه، لكن اللائحة لائحة، والبيئة لا تقرأ اللائحة."
+                "en": "The water is the same, but the rule is the rule, and the environment does not care about it.",
+                "ar": "الماء نفسه، لكن اللائحة لائحة، والبيئة لا تبالي بها."
             },
             {
                 "who": "B",
@@ -273,8 +273,8 @@ export const B2U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "One paper, one vote, and the restriction carries the lining through.",
-                "ar": "ورقة واحدة وتصويت واحد، والقيد يمرّر التبطين معه."
+                "en": "One paper, one vote, and the restriction will carry the lining with it.",
+                "ar": "ورقة واحدة وتصويت واحد، والقيد سيمرّر التبطين معه."
             },
             {
                 "who": "B",
@@ -313,8 +313,8 @@ export const B2U17_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "A drought is not solved. People survive it, and the surviving is the plan.",
-                "ar": "الجفاف لا يُحلّ. الناس يعيشونه، والعيش هو الخطة."
+                "en": "A drought is not solved. People survive it, and helping them survive is the plan.",
+                "ar": "الجفاف لا يُحلّ. الناس يعيشونه، ومساعدتهم على العيش هي الخطة."
             },
             {
                 "who": "B",

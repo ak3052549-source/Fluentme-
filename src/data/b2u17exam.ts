@@ -172,7 +172,7 @@ export const B2U17_EXAM = [
             "The inspector requires it, and he signs the paper in the same week."
         ],
         "answer": 0,
-        "why": "\"One paper, one vote, and the restriction carries the lining through.\"",
+        "why": "\"One paper, one vote, and the restriction will carry the lining with it.\"",
         "listenIndex": 3
     }
 ];

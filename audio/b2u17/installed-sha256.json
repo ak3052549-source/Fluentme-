@@ -756,67 +756,67 @@
   "text": "the word is usage"
  },
  "B2U17S-1-sentence.mp3": {
-  "bytes": 74858,
-  "key": "357ab81c22a6da95d76947913666ede2",
-  "sha256": "c8434938ad9b1dce8cc6144ac0b5a874d5587645f0fe0623aeaef526581fd556",
+  "bytes": 73604,
+  "key": "cf83414cfdf27edb0884240b3d7f89d9",
+  "sha256": "ec6111e558c7b155b850e42bc8a8514fcbba58a1e214dc11cf1701ddd05f9b4d",
   "slot": "sentence",
-  "text": "This is the third drought in six years, and the second one that lasted into winter"
+  "text": "This is the third drought in six years, and the second one that lasted into winter."
  },
  "B2U17S-10-sentence.mp3": {
-  "bytes": 56886,
-  "key": "8a4fa9abdd87c8d33a7eaf9006816041",
-  "sha256": "64b21719492a36f647ccc4d226692c1184368d60cb241d10f94aba779502fd29",
+  "bytes": 58140,
+  "key": "610294f5280538ae638a840b37562263",
+  "sha256": "4b3d288790af0113167b4949710a5ab5204b43e70610d95e265eae68e3385edc",
   "slot": "sentence",
-  "text": "The ration is two hundred litres a day for a family of five"
+  "text": "The ration is two hundred litres a day for a family of five."
  },
  "B2U17S-11-sentence.mp3": {
-  "bytes": 40586,
-  "key": "f6372a0604911a56af9066b5c014ecf2",
-  "sha256": "43b8592093df82abe41cd9c07c7d25716d7cb60ac12488ba5c3c415b74272b7e",
+  "bytes": 41004,
+  "key": "2310caab8ef9a8bcac98191ee058546a",
+  "sha256": "b451d9b72a54dd62339d5ab934bc6d5d1456389b54e48120bc1b94c8b0e26888",
   "slot": "sentence",
-  "text": "They restrict watering to the hours before eight"
+  "text": "They restrict watering to the hours before eight."
  },
  "B2U17S-12-sentence.mp3": {
-  "bytes": 57304,
-  "key": "ba48d16f042eeb54e951a3ae8d94f219",
-  "sha256": "d6847464226f7c5b6b836a6556cd6efd8e38e966af25a61857b8aa0141df8159",
+  "bytes": 57722,
+  "key": "290115c7c5c17b9940acc37b6ace630c",
+  "sha256": "d0f48083929e3ab4ada28c89621d374d4ab8b74afa4bfb14f720da2b2e9ac3ff",
   "slot": "sentence",
-  "text": "The council banned washing cars with a hose for the whole summer"
+  "text": "The council banned washing cars with a hose for the whole summer."
  },
  "B2U17S-13-sentence.mp3": {
-  "bytes": 74022,
-  "key": "7ce4b11a146128599881fbbf01c93779",
-  "sha256": "100a1cfc6b4879fe76fd51d2d2d334faefc06a07ebbe5d7bbf694bef0ae7949d",
+  "bytes": 68589,
+  "key": "23ca54f275e1954b886ffd08d733fdf1",
+  "sha256": "188f76206fc3d0bf545e603868e7c899f3fd226655debef5146d164690cc5850",
   "slot": "sentence",
-  "text": "The regulation is four pages and nobody in the building has read page four"
+  "text": "The regulation runs to four pages, and nobody has read the last one."
  },
  "B2U17S-14-sentence.mp3": {
-  "bytes": 56050,
-  "key": "58d9beb1d500c3e5f996ec4bf36a3ae6",
-  "sha256": "37377c137197cc49de324eb6b50a7a703faa3bfc74ebadd0838ac2f73cec44c3",
+  "bytes": 56886,
+  "key": "81d40e4694bc02e3276893f52153d733",
+  "sha256": "3a40f13b1c9f6f3cecad52f37983f0984a1f47c92ca38bd610c59d4f772b0b06",
   "slot": "sentence",
-  "text": "The court ruled that the meter readings must be published monthly"
+  "text": "The court ruled that the meter readings must be published monthly."
  },
  "B2U17S-15-sentence.mp3": {
   "bytes": 71933,
-  "key": "b5cc00bb8f891e6d06abd35520124167",
-  "sha256": "5c094ab5784cdc0abff4cfaa356fbc56032dce3b86d13ab97826a3efe2bc572b",
+  "key": "165697b4e9d675b6f2592de4726fa25f",
+  "sha256": "2e4276732ce400d98a4559d8569d05a45bb1f0f13c8acb5baced319a5063bb5e",
   "slot": "sentence",
-  "text": "The soil holds water for two days where it is deep, and for hours where it is thin"
+  "text": "The soil holds water for two days where it is deep, and for hours where it is thin."
  },
  "B2U17S-16-sentence.mp3": {
-  "bytes": 38496,
-  "key": "000a61ef060f49ffe2e084698cefec55",
-  "sha256": "183d7a047586e9f171e7c396e3a76417f992e44b556276d6ec7ffe25da306606",
+  "bytes": 44347,
+  "key": "7561ff9908a5d41a78d8fb616078265e",
+  "sha256": "7348d7d04638c014393f46c1c9da5541be89a114de59f1d2091f43b29bb0f574",
   "slot": "sentence",
-  "text": "The wheat came up short and the price did not"
+  "text": "The wheat crop failed, but the price did not fall."
  },
  "B2U17S-17-sentence.mp3": {
-  "bytes": 46855,
-  "key": "f6082c947af691d41c8e875a247f61aa",
-  "sha256": "34edc8186ed9cc1fbc4c66e85780456ff56d1accb47453a5d0e7bf1420339bd1",
+  "bytes": 46437,
+  "key": "e52f38d3ddd5d8a735f118b8e73d660d",
+  "sha256": "9cd8e65326ab5558539655adf0ffabd45558e13ef40215903a9677d1134acce9",
   "slot": "sentence",
-  "text": "The barley survived on half the water the wheat needed"
+  "text": "The barley survived on half the water the wheat needed."
  },
  "B2U17S-18-sentence.mp3": {
   "bytes": 76530,
@@ -826,81 +826,81 @@
   "text": "The olive trees are older than the canal and need less water than wheat or barley."
  },
  "B2U17S-19-sentence.mp3": {
-  "bytes": 65663,
-  "key": "787b7e1a92375e0e66cecc2fcdf432f1",
-  "sha256": "08c36e7e21a4653a9778f95d205a9e824af8110c23b9aa7fbca54fb00b6b8b8a",
+  "bytes": 65245,
+  "key": "8d33252db67007cdbbaf42561be431b3",
+  "sha256": "0dfa6d4ab378f382eb75e81a7b8b1fee611a7061261df4522ca2a4aaa6331831",
   "slot": "sentence",
-  "text": "The cattle were sold in June, and that is how the family paid for the water"
+  "text": "The cattle were sold in June, and that is how the family paid for the water."
  },
  "B2U17S-2-sentence.mp3": {
-  "bytes": 69843,
-  "key": "cfada6b52c2fde791326eaec6e4fe684",
-  "sha256": "c7688a0b721c27e7a3880d8af99e97cd4036ad5463bb65dc96fd5b518750a34c",
+  "bytes": 70679,
+  "key": "cdb970592a36ff76b5e5fc78c3012b79",
+  "sha256": "04b93334f7300d420882bf80b4bfa91a43ec289fa88b398e4a47d0b5cf39b9dd",
   "slot": "sentence",
-  "text": "The rainfall this year is a third of the average, and the average was already low"
+  "text": "The rainfall this year is a third of the average, and the average was already low."
  },
  "B2U17S-20-sentence.mp3": {
-  "bytes": 62737,
-  "key": "a6464c0b423e3c8d54fe8a04638b33c4",
-  "sha256": "a56e2f9b4fdd7f273bbb52d1d0816034841895ea07c9765707814408cfeaa4ae",
+  "bytes": 62319,
+  "key": "83b17aae8f471dc3c5ff97f4102812a5",
+  "sha256": "fed191fbd84bf92654a0b03b28520fd9fab4d49ba499fdfee40cca421748aeab",
   "slot": "sentence",
-  "text": "The field yields a third of what it yielded before the canal was lined"
+  "text": "The field yields a third of what it yielded before the canal was lined."
  },
  "B2U17S-21-sentence.mp3": {
-  "bytes": 56468,
-  "key": "77e54b9eed3110d7fe158a3df5256479",
-  "sha256": "5247134c78fd4dfff0ebc82091ca95393e523b84d73f7e571f609701f9648462",
+  "bytes": 56886,
+  "key": "b88d8b72c1f3fc9e0540fa607f8fa8eb",
+  "sha256": "15e4f8041ed72ac92eb71ef467fc6fc067781c72141759f06d09d664af9fb000",
   "slot": "sentence",
-  "text": "They cultivate only the low half now, where the moisture stays"
+  "text": "They cultivate only the low half now, where the moisture stays."
  },
  "B2U17S-22-sentence.mp3": {
-  "bytes": 61066,
-  "key": "607acaa0aadfce5a9d49f47fb153569e",
-  "sha256": "d1edd1e5d32e75b61215cc1c11d7152a4752f492124e8551ea0f55819d0ed055",
+  "bytes": 61902,
+  "key": "a2ee182bc1c73a6f561e72d936ddcc9d",
+  "sha256": "cd5b7d1e9df595bbc22058ca992a2b7cc34f82fc8a835b60d4929da8475c52d5",
   "slot": "sentence",
-  "text": "The crisis was declared in April, when the reservoir was at a fifth"
+  "text": "The crisis was declared in April, when the reservoir was at a fifth."
  },
  "B2U17S-23-sentence.mp3": {
   "bytes": 68171,
-  "key": "be2263c9fb35b9b3eeaf584f6b414e1f",
-  "sha256": "8890cf3683a280930a94117c530e68ac91fe9d4a15672428c40cf96d84e2b6fa",
+  "key": "087f983a5a94da6ba29a6d4b0b56b606",
+  "sha256": "05499603f9bbac35c57f53e6e473c4edd8b13e4ed770f4b0ee47112f35538001",
   "slot": "sentence",
-  "text": "The aid came as tankers, not as money, and the tankers came twice a week"
+  "text": "The aid came as tankers, not as money, and the tankers came twice a week."
  },
  "B2U17S-24-sentence.mp3": {
-  "bytes": 86979,
-  "key": "46357c2d55350dcd90fac13c8ca8f5ef",
-  "sha256": "ed3bc9cb8ad55c86236288467d30b2028f1fbadb8d15d7955667cbb2c764ec75",
+  "bytes": 90741,
+  "key": "b652d7311c560ca6e0f5b9e9e3ca5b5f",
+  "sha256": "08ccc6f41337d8de9fdf8d36debf92c8f151832243852f997cde602fd08dcdb2",
   "slot": "sentence",
-  "text": "The camp has taken in families from the south, and every refugee draws from the same canal"
+  "text": "The camp has taken in families from the south, and every refugee draws water from the same canal."
  },
  "B2U17S-25-sentence.mp3": {
   "bytes": 63991,
-  "key": "e37ec4d93b131a904cd013ea4f6ceb26",
-  "sha256": "f7f6b74ccdd714b12d77c22da9b34e77aa3653a96df9336010bdf4098dd2251c",
+  "key": "6409f8d98ebd6b4ba4ce66fe1e970c7d",
+  "sha256": "72de4133f6c3ea5b8f1ac3f7a604f4a7f77ef58080e8a97137ddfe8d8ec465b2",
   "slot": "sentence",
-  "text": "One official signs the ration list, and forty people carry it out"
+  "text": "One official signs the ration list, and forty people carry it out."
  },
  "B2U17S-26-sentence.mp3": {
-  "bytes": 48109,
-  "key": "30236c176f6b3ad7e075f9ff701e550a",
-  "sha256": "94cd315dd442ce7042953a2f48b3ec5639a6744ea988c199b38742ba6b7baea8",
+  "bytes": 54796,
+  "key": "2fa4da922073a832b8c8168e7f66eae3",
+  "sha256": "c18474f83d9aefdfde0762ecbaf2f60e1bcb3202ef26a4131f8fe0ec57a7ca58",
   "slot": "sentence",
-  "text": "The inspector found eleven buildings with no meter at all"
+  "text": "The inspector found eleven buildings with no meter at all."
  },
  "B2U17S-27-sentence.mp3": {
-  "bytes": 58558,
-  "key": "be873d9e5d2449abebc9f014a946d25d",
-  "sha256": "b587f3a90c333b52c862ba6aba5f1ef00397b613a97d48c996d786e7c554b92b",
+  "bytes": 80710,
+  "key": "a9c23809b6174419abe80154c1306c55",
+  "sha256": "df2396016fd0297ba41320723ac0834bac16ca6f88ad323dfaeb66833592bc22",
   "slot": "sentence",
-  "text": "Water is the resource this city has least of and spends fastest"
+  "text": "Water is the resource this city has least of, and it uses it faster than anything else."
  },
  "B2U17S-28-sentence.mp3": {
-  "bytes": 49363,
-  "key": "166573ea328a0bbc3e83a80fcae4cb41",
-  "sha256": "7fedfb208b3c9afbfe2c88d6df16dcb2534b200278e4dbd74a3e7c22e30c5c09",
+  "bytes": 50199,
+  "key": "11d46ed8676d9175d0e4a8acdbc86aa1",
+  "sha256": "ccab935f2e2bb86e40ed74271b3f221241211c47db316505195b876f42dc64fd",
   "slot": "sentence",
-  "text": "Pumping water uphill is where most of the energy goes"
+  "text": "Pumping water uphill is where most of the energy goes."
  },
  "B2U17S-29-sentence.mp3": {
   "bytes": 48527,
@@ -910,101 +910,101 @@
   "text": "A solar pump costs more to buy, and nothing to run."
  },
  "B2U17S-3-sentence.mp3": {
-  "bytes": 59394,
-  "key": "a928f8d6e6e51440de68a81d295471b6",
-  "sha256": "fbaad5a877eb0774c51e9ef0ebff6b422309402d91990460571b2f615c229f78",
+  "bytes": 56886,
+  "key": "823d7267ccdf83a319bb16047ce76084",
+  "sha256": "fe6ecd5c55fd1a718b92dbb2c2955e5a1b42dcf5a8d99c66ba63f1566a3faba3",
   "slot": "sentence",
-  "text": "The climate here has moved half a step drier in one generation"
+  "text": "The climate here has become slightly drier in one generation."
  },
  "B2U17S-30-sentence.mp3": {
-  "bytes": 57304,
-  "key": "c2e172907522a3851934a80200b50b98",
-  "sha256": "e7d799ff7bafda33e21aa07c6382762e34c38f9079fa0c70da46aa9f6eb68b79",
+  "bytes": 58976,
+  "key": "cf9ca5d6fa25ff821c7c2dfe0ac61d99",
+  "sha256": "1f4e5c6fcc88cd3c401463baa70d2495a802abcc0456c54be97506b9a3e4ff50",
   "slot": "sentence",
-  "text": "The greenhouse uses a tenth of the water and gives three harvests"
+  "text": "The greenhouse uses a tenth of the water and gives three harvests."
  },
  "B2U17S-31-sentence.mp3": {
-  "bytes": 54796,
-  "key": "a27dc9ca4ae55f3817389c497baa3b24",
-  "sha256": "b1b489d53a8e1c51f5f62d2c78c05197f90e31785f7dc2052e08c4a9d5d9ab82",
+  "bytes": 44765,
+  "key": "30fff6146805bf805b439d78d1c6f934",
+  "sha256": "b55d0560f91ee4a84f3c8f4e4d9e4f392b5dc0e5d423fca219b5646388fe0433",
   "slot": "sentence",
-  "text": "The environment pays for the short answer, and it pays last"
+  "text": "The environment pays for the cheap solution in the end."
  },
  "B2U17S-32-sentence.mp3": {
-  "bytes": 85307,
-  "key": "7a7562e9bcfba47d0d88d91919b1ab86",
-  "sha256": "81903f90c2bdd84598d917bf5513933e064ffdaa11af28f9c2dcc388ca38bb5f",
+  "bytes": 86979,
+  "key": "52aab9d9006dcf19b8a106199425f982",
+  "sha256": "17def68fd85ebace41aba223063caae79cacd65548d119d42186f48b3c841721",
   "slot": "sentence",
-  "text": "Conservation here means lining canals before it means asking people to use less"
+  "text": "Conservation here means lining canals before it means asking people to use less."
  },
  "B2U17S-33-sentence.mp3": {
-  "bytes": 75694,
-  "key": "bfd8790e0885aea2532418e09d8de0f8",
-  "sha256": "b99ac5a510794a955158822ed9deb99c9f8af500134a433697c7837972826481",
+  "bytes": 76948,
+  "key": "332c555c38ebad3f7ec8bbad235e8848",
+  "sha256": "f273d06daf984d4a93df22cfc46d119ed4e2c64aafc6575165fd2317be12fae9",
   "slot": "sentence",
-  "text": "Agriculture takes seventy per cent of the water and produces a fifth of the income"
+  "text": "Agriculture takes seventy per cent of the water and produces a fifth of the income."
  },
  "B2U17S-34-sentence.mp3": {
   "bytes": 48527,
-  "key": "75f0733b5159029efb66fad6faa645a5",
-  "sha256": "e5b74d6f8c24381bce04ac57bc64a266f38fd3a199fe4ef937f5889e1ad64c71",
+  "key": "2d545d9a2e306470a8b178512d9f434f",
+  "sha256": "13403d1263201353dff7dd867b7dfc8aa50efecba916b3a8a0bfff9f4dbcb9de",
   "slot": "sentence",
-  "text": "They ramped up the tanker deliveries when the pressure dropped"
+  "text": "They ramped up the tanker deliveries when the pressure dropped."
  },
  "B2U17S-35-sentence.mp3": {
-  "bytes": 58976,
-  "key": "0cb5b4ca8a3a404cc15e051c788c760d",
-  "sha256": "74252fa1097b54ba003e743e76c1e6f397cd47988914a2328ccda71807264336",
+  "bytes": 60230,
+  "key": "33db0fa4b95dc85938af7c068ebeb26a",
+  "sha256": "1bc20cc6f772ef57a3c89326fc5db303011e51ebaea3105a7c0d0f8e0eb4fd8c",
   "slot": "sentence",
-  "text": "The council carried out the inspection in three weeks, not three months"
+  "text": "The council carried out the inspection in three weeks, not three months."
  },
  "B2U17S-36-sentence.mp3": {
   "bytes": 68589,
-  "key": "fcbc0415eaf1c7331a83d4d8e1b73c97",
-  "sha256": "fa8607860d7cb6d20258577f580531157cf5f8848f0f0958492396d8a9859a03",
+  "key": "cd141e5a74f0a56c993b7b6be65998a9",
+  "sha256": "aacd88212f56f345cadbcd85804ae0cca840ee543ffa3d6d30c1580f5a1360a9",
   "slot": "sentence",
-  "text": "The soil builds up moisture again only if nothing is planted for a season"
+  "text": "The soil builds up moisture again only if nothing is planted for a season."
  },
  "B2U17S-4-sentence.mp3": {
-  "bytes": 56886,
-  "key": "119c3753a164e3c05c73c69bc86d4a16",
-  "sha256": "92d621160b5037aea3a3e3282515e3f383c61e2d3cd8b04ad2014639b6e82105",
+  "bytes": 70261,
+  "key": "4e8fdc22deb1f6ee43c84c51bd01195b",
+  "sha256": "e1f66f549e5cc7fa4281e30b27328f660c224b2dfb7d2986a49772d3bdc3d348",
   "slot": "sentence",
-  "text": "The canal is lined for six kilometres and open for the rest"
+  "text": "The canal is lined for six kilometres and unlined for the rest of its length."
  },
  "B2U17S-5-sentence.mp3": {
-  "bytes": 61484,
-  "key": "98d07905a36a6b1e32cb0b29035c11d8",
-  "sha256": "af207594141bc23b8903e7d465fbd58f37bd43e774b9a4be4ac07fd44ae90197",
+  "bytes": 62319,
+  "key": "52b8bec453e03ef57fc98e44b6808f9a",
+  "sha256": "609031c14ddd72476da38743d27cf7d9180b9189e3caf54c167b4b8622cd1181",
   "slot": "sentence",
-  "text": "The tank on the roof holds two days, and the building has forty flats"
+  "text": "The tank on the roof holds two days' water for the building's forty flats."
  },
  "B2U17S-6-sentence.mp3": {
-  "bytes": 51453,
-  "key": "b6b32576fc57478f54645bde2dbbaf1d",
-  "sha256": "8ec2c154a744c983514d917b0f6d7ad4d2f16754efeb5d93ea7b5d74bb5a1186",
+  "bytes": 56050,
+  "key": "306d2bc56665194fe4824c7c845e7bb8",
+  "sha256": "cc30f27b1b47d9ed87ccc5d17ae662fce9259f71b8c8c7d77d33076ab8892a61",
   "slot": "sentence",
-  "text": "The moisture in the top soil is gone by eleven in the morning"
+  "text": "The moisture in the top soil is gone by eleven in the morning."
  },
  "B2U17S-7-sentence.mp3": {
-  "bytes": 59394,
-  "key": "766cc2748efebf9ee1b9a37e1ae606c7",
-  "sha256": "f6ca3713b77236fb7df6be9c3c079f4a5d3339b5ffb0f071028da163dc79643c",
+  "bytes": 61484,
+  "key": "4160f499e044dafd49dc0f18a15773c9",
+  "sha256": "e432e2902fa482890e0e8bd35370c5a2d7dbe8202cbb4ccc49c254376d5acb72",
   "slot": "sentence",
-  "text": "The sun heats the tank until the water is too warm to use at noon"
+  "text": "The sun heats the tank until the water is too warm to use at noon."
  },
  "B2U17S-8-sentence.mp3": {
-  "bytes": 70261,
-  "key": "b9260ff94fd64003d9b7c492e66d1c8a",
-  "sha256": "402377b429ce47d80b63cf33c48d5029f9ef122420638016fa2362d2f2b54bb6",
+  "bytes": 69843,
+  "key": "49f3710f1ba7aac21623d46366c1dace",
+  "sha256": "32ac0546111ae4206fcc98893b52a3a9c0fe657599a5e6b07ff6f327cbf37d6d",
   "slot": "sentence",
-  "text": "Household consumption is half the total, and agriculture is the other half"
+  "text": "Household consumption is half the total, and agriculture is the other half."
  },
  "B2U17S-9-sentence.mp3": {
-  "bytes": 65245,
-  "key": "624c496f176be07d2efbee2eb72c4519",
-  "sha256": "21f11dd847a465c482ff943a8454bbdd0c9fd5bc39437d5c501964ece804d32c",
+  "bytes": 65663,
+  "key": "75ccc20de39ec8c5c5520698e0c63723",
+  "sha256": "72aed94de883ba3a62e4f7b826528840bbf66bb758f47f2109440c63d2d4d106",
   "slot": "sentence",
-  "text": "The usage per flat is metered now, and the bills changed in one month"
+  "text": "The usage per flat is metered now, and the bills changed in one month."
  }
 }
