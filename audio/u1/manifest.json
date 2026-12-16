@@ -1,450 +1,450 @@
 {
- "unit": "U1",
- "word_clips": [
-  {
-   "file": "public/wordaudio/U1-1-slow.mp3",
-   "text": "hello",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-1-natural.mp3",
-   "text": "hello",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-2-slow.mp3",
-   "text": "hi",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-2-natural.mp3",
-   "text": "hi",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-3-slow.mp3",
-   "text": "good morning",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-3-natural.mp3",
-   "text": "good morning",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-4-slow.mp3",
-   "text": "good evening",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-4-natural.mp3",
-   "text": "good evening",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-5-slow.mp3",
-   "text": "goodbye",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-5-natural.mp3",
-   "text": "goodbye",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-6-slow.mp3",
-   "text": "please",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-6-natural.mp3",
-   "text": "please",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-7-slow.mp3",
-   "text": "thank you",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-7-natural.mp3",
-   "text": "thank you",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-8-slow.mp3",
-   "text": "sorry",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-8-natural.mp3",
-   "text": "sorry",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-9-slow.mp3",
-   "text": "excuse me",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-9-natural.mp3",
-   "text": "excuse me",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-10-slow.mp3",
-   "text": "welcome",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-10-natural.mp3",
-   "text": "welcome",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-11-slow.mp3",
-   "text": "name",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-11-natural.mp3",
-   "text": "name",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-12-slow.mp3",
-   "text": "meet",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-12-natural.mp3",
-   "text": "meet",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-13-slow.mp3",
-   "text": "friend",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-13-natural.mp3",
-   "text": "friend",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-14-slow.mp3",
-   "text": "how are you",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-14-natural.mp3",
-   "text": "how are you",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-15-slow.mp3",
-   "text": "fine",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-15-natural.mp3",
-   "text": "fine",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-16-slow.mp3",
-   "text": "from",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-16-natural.mp3",
-   "text": "from",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-17-slow.mp3",
-   "text": "live",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-17-natural.mp3",
-   "text": "live",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-18-slow.mp3",
-   "text": "work",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-18-natural.mp3",
-   "text": "work",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-19-slow.mp3",
-   "text": "student",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-19-natural.mp3",
-   "text": "student",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U1-20-slow.mp3",
-   "text": "job",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U1-20-natural.mp3",
-   "text": "job",
-   "voice": "Charon",
-   "speed": "natural"
-  }
- ],
- "gloss_clips": [
-  {
-   "file": "public/wordaudio/U1G-1-gloss.mp3",
-   "text": "مرحبًا",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-2-gloss.mp3",
-   "text": "أهلًا",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-3-gloss.mp3",
-   "text": "صباح الخير",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-4-gloss.mp3",
-   "text": "مساء الخير",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-5-gloss.mp3",
-   "text": "مع السلامة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-6-gloss.mp3",
-   "text": "من فضلك",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-7-gloss.mp3",
-   "text": "شكرًا لك",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-8-gloss.mp3",
-   "text": "آسف",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-9-gloss.mp3",
-   "text": "لو سمحت",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-10-gloss.mp3",
-   "text": "أهلًا وسهلًا",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-11-gloss.mp3",
-   "text": "اسم",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-12-gloss.mp3",
-   "text": "يقابل",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-13-gloss.mp3",
-   "text": "صديق",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-14-gloss.mp3",
-   "text": "كيف حالك",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-15-gloss.mp3",
-   "text": "بخير",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-16-gloss.mp3",
-   "text": "من",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-17-gloss.mp3",
-   "text": "يسكن",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-18-gloss.mp3",
-   "text": "يعمل",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-19-gloss.mp3",
-   "text": "طالب",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U1G-20-gloss.mp3",
-   "text": "وظيفة",
-   "voice": "Orus"
-  }
- ],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/U1S-1-sentence.mp3",
-   "text": "Hello. Nice to meet you.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-2-sentence.mp3",
-   "text": "Hi Sarah, how are you?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-3-sentence.mp3",
-   "text": "Good morning, Mr Hassan.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-4-sentence.mp3",
-   "text": "Good evening. Welcome to our hotel.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-5-sentence.mp3",
-   "text": "Goodbye, see you tomorrow.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-6-sentence.mp3",
-   "text": "A coffee, please.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-7-sentence.mp3",
-   "text": "Thank you very much.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-8-sentence.mp3",
-   "text": "Sorry, I'm late.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-9-sentence.mp3",
-   "text": "Excuse me, where is the station?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-10-sentence.mp3",
-   "text": "Welcome to Cairo!",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-11-sentence.mp3",
-   "text": "What's your name?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-12-sentence.mp3",
-   "text": "Nice to meet you.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-13-sentence.mp3",
-   "text": "Sarah is a friend of mine.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-14-sentence.mp3",
-   "text": "Hello, how are you?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-15-sentence.mp3",
-   "text": "Fine, thank you.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-16-sentence.mp3",
-   "text": "I'm from Egypt.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-17-sentence.mp3",
-   "text": "I live in London.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-18-sentence.mp3",
-   "text": "I work in a hotel.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-19-sentence.mp3",
-   "text": "I'm a student.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U1S-20-sentence.mp3",
-   "text": "What exactly is your job?",
-   "voice": "Charon"
-  }
- ],
- "dialogues": []
+  "unit": "U1",
+  "word_clips": [
+    {
+      "file": "public/wordaudio/U1-1-slow.mp3",
+      "text": "hello",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-1-natural.mp3",
+      "text": "hello",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-2-slow.mp3",
+      "text": "hi",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-2-natural.mp3",
+      "text": "hi",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-3-slow.mp3",
+      "text": "good morning",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-3-natural.mp3",
+      "text": "good morning",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-4-slow.mp3",
+      "text": "good evening",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-4-natural.mp3",
+      "text": "good evening",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-5-slow.mp3",
+      "text": "goodbye",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-5-natural.mp3",
+      "text": "goodbye",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-6-slow.mp3",
+      "text": "please",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-6-natural.mp3",
+      "text": "please",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-7-slow.mp3",
+      "text": "thank you",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-7-natural.mp3",
+      "text": "thank you",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-8-slow.mp3",
+      "text": "sorry",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-8-natural.mp3",
+      "text": "sorry",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-9-slow.mp3",
+      "text": "excuse me",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-9-natural.mp3",
+      "text": "excuse me",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-10-slow.mp3",
+      "text": "welcome",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-10-natural.mp3",
+      "text": "welcome",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-11-slow.mp3",
+      "text": "name",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-11-natural.mp3",
+      "text": "name",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-12-slow.mp3",
+      "text": "meet",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-12-natural.mp3",
+      "text": "meet",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-13-slow.mp3",
+      "text": "friend",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-13-natural.mp3",
+      "text": "friend",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-14-slow.mp3",
+      "text": "how are you",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-14-natural.mp3",
+      "text": "how are you",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-15-slow.mp3",
+      "text": "fine",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-15-natural.mp3",
+      "text": "fine",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-16-slow.mp3",
+      "text": "from",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-16-natural.mp3",
+      "text": "from",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-17-slow.mp3",
+      "text": "live",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-17-natural.mp3",
+      "text": "live",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-18-slow.mp3",
+      "text": "work",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-18-natural.mp3",
+      "text": "work",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-19-slow.mp3",
+      "text": "student",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-19-natural.mp3",
+      "text": "student",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U1-20-slow.mp3",
+      "text": "job",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U1-20-natural.mp3",
+      "text": "job",
+      "voice": "af_heart",
+      "speed": "natural"
+    }
+  ],
+  "gloss_clips": [
+    {
+      "file": "public/wordaudio/U1G-1-gloss.mp3",
+      "text": "مرحبًا",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-2-gloss.mp3",
+      "text": "أهلًا",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-3-gloss.mp3",
+      "text": "صباح الخير",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-4-gloss.mp3",
+      "text": "مساء الخير",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-5-gloss.mp3",
+      "text": "مع السلامة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-6-gloss.mp3",
+      "text": "من فضلك",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-7-gloss.mp3",
+      "text": "شكرًا لك",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-8-gloss.mp3",
+      "text": "آسف",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-9-gloss.mp3",
+      "text": "لو سمحت",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-10-gloss.mp3",
+      "text": "أهلًا وسهلًا",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-11-gloss.mp3",
+      "text": "اسم",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-12-gloss.mp3",
+      "text": "يقابل",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-13-gloss.mp3",
+      "text": "صديق",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-14-gloss.mp3",
+      "text": "كيف حالك",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-15-gloss.mp3",
+      "text": "بخير",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-16-gloss.mp3",
+      "text": "من",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-17-gloss.mp3",
+      "text": "يسكن",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-18-gloss.mp3",
+      "text": "يعمل",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-19-gloss.mp3",
+      "text": "طالب",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U1G-20-gloss.mp3",
+      "text": "وظيفة",
+      "voice": "Orus"
+    }
+  ],
+  "sentence_clips": [
+    {
+      "file": "public/wordaudio/U1S-1-sentence.mp3",
+      "text": "Hello. Nice to meet you.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-2-sentence.mp3",
+      "text": "Hi Sarah, how are you?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-3-sentence.mp3",
+      "text": "Good morning, Mr Hassan.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-4-sentence.mp3",
+      "text": "Good evening. Welcome to our hotel.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-5-sentence.mp3",
+      "text": "Goodbye, see you tomorrow.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-6-sentence.mp3",
+      "text": "A coffee, please.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-7-sentence.mp3",
+      "text": "Thank you very much.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-8-sentence.mp3",
+      "text": "Sorry, I'm late.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-9-sentence.mp3",
+      "text": "Excuse me, where is the station?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-10-sentence.mp3",
+      "text": "Welcome to Cairo!",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-11-sentence.mp3",
+      "text": "What's your name?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-12-sentence.mp3",
+      "text": "Nice to meet you.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-13-sentence.mp3",
+      "text": "Sarah is a friend of mine.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-14-sentence.mp3",
+      "text": "Hello, how are you?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-15-sentence.mp3",
+      "text": "Fine, thank you.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-16-sentence.mp3",
+      "text": "I'm from Egypt.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-17-sentence.mp3",
+      "text": "I live near the market, with my brother.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-18-sentence.mp3",
+      "text": "I work in a hotel.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-19-sentence.mp3",
+      "text": "I'm a student.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U1S-20-sentence.mp3",
+      "text": "My job is in a hospital kitchen.",
+      "voice": "af_heart"
+    }
+  ],
+  "dialogues": []
 }

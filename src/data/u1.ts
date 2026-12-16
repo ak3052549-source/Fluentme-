@@ -188,8 +188,8 @@ export const U1: any[] = [
         "ar": "يسكن",
         "note_ar": "أيضًا يعيش.",
         "pos": "فعل",
-        "ex_en": "I live in London.",
-        "ex_ar": "أنا أسكن في لندن.",
+        "ex_en": "I live near the market, with my brother.",
+        "ex_ar": "أسكن قرب السوق، مع أخي.",
         "src": "book p94",
         "section": "U1S2"
     },
@@ -222,8 +222,8 @@ export const U1: any[] = [
         "en": "job",
         "ar": "وظيفة",
         "pos": "اسم",
-        "ex_en": "What exactly is your job?",
-        "ex_ar": "ما وظيفتك بالتحديد؟",
+        "ex_en": "My job is in a hospital kitchen.",
+        "ex_ar": "وظيفتي في مطبخ مستشفى.",
         "src": "book p95",
         "section": "U1S2"
     }
