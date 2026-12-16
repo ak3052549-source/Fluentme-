@@ -74,7 +74,7 @@ export const B2U23 = [
         "pos": "صفة",
         "sense": "good at it, and proved it",
         "ex_en": "The work is skilled and the pay says it is not",
-        "ex_ar": "العمل ماهر والأجر يقول إنه ليس كذلك.",
+        "ex_ar": "العمل يحتاج مهارة، والأجر يقول إنه لا يحتاج.",
         "section": "B2U23S1",
         "src": "open-profile-selection"
     },
@@ -272,7 +272,7 @@ export const B2U23 = [
         "pos": "اسم",
         "sense": "the person doing it",
         "ex_en": "Every learner needs one shift where nothing goes wrong and one where it does",
-        "ex_ar": "كل متعلّم يحتاج وردية لا يحدث فيها شيء ووردية يحدث فيها.",
+        "ex_ar": "كل متعلّم يحتاج وردية لا يحدث فيها خطأ ووردية يحدث فيها الخطأ.",
         "section": "B2U23S4",
         "src": "open-profile-selection"
     },

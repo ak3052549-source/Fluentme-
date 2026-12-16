@@ -32686,7 +32686,7 @@ var B2U23 = [
 		"pos": "صفة",
 		"sense": "good at it, and proved it",
 		"ex_en": "The work is skilled and the pay says it is not",
-		"ex_ar": "العمل ماهر والأجر يقول إنه ليس كذلك.",
+		"ex_ar": "العمل يحتاج مهارة، والأجر يقول إنه لا يحتاج.",
 		"section": "B2U23S1",
 		"src": "open-profile-selection"
 	},
@@ -32884,7 +32884,7 @@ var B2U23 = [
 		"pos": "اسم",
 		"sense": "the person doing it",
 		"ex_en": "Every learner needs one shift where nothing goes wrong and one where it does",
-		"ex_ar": "كل متعلّم يحتاج وردية لا يحدث فيها شيء ووردية يحدث فيها.",
+		"ex_ar": "كل متعلّم يحتاج وردية لا يحدث فيها خطأ ووردية يحدث فيها الخطأ.",
 		"section": "B2U23S4",
 		"src": "open-profile-selection"
 	},
@@ -33475,7 +33475,7 @@ var B2U23_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Then take the post and change the rota, and show some initiative while you are at it.",
-				"ar": "إذن خذي المنصب وغيّري الجدول، وأظهري بعض المبادرة وأنت في ذلك."
+				"ar": "إذن خذي المنصب وغيّري الجدول، وأظهري بعض المبادرة في أثناء ذلك."
 			},
 			{
 				"who": "A",
@@ -90995,7 +90995,7 @@ var B2U23_EXAM = [
 			"The rota changed overnight."
 		],
 		"answer": 0,
-		"why": "\"Monday is quiet and Friday is not. You learn on quiet days.\"",
+		"why": "\"Monday is quiet and Friday is not, and quiet days are where the improvement shows.\"",
 		"listenIndex": 2
 	},
 	{

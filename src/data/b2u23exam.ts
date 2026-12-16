@@ -156,7 +156,7 @@ export const B2U23_EXAM = [
             "The rota changed overnight."
         ],
         "answer": 0,
-        "why": "\"Monday is quiet and Friday is not. You learn on quiet days.\"",
+        "why": "\"Monday is quiet and Friday is not, and quiet days are where the improvement shows.\"",
         "listenIndex": 2
     },
     {

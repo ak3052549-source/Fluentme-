@@ -275,7 +275,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then take the post and change the rota, and show some initiative while you are at it.",
-                "ar": "إذن خذي المنصب وغيّري الجدول، وأظهري بعض المبادرة وأنت في ذلك."
+                "ar": "إذن خذي المنصب وغيّري الجدول، وأظهري بعض المبادرة في أثناء ذلك."
             },
             {
                 "who": "A",
