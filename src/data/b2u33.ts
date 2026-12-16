@@ -162,7 +162,7 @@ export const B2U33 = [
         "pos": "اسم",
         "sense": "the giving out, done by a list and not by need",
         "ex_en": "The distribution starts at eight and the queue starts at six.",
-        "ex_ar": "التوزيع يبدأ الثامنة والطابور يبدأ السادسة.",
+        "ex_ar": "التوزيع يبدأ في الثامنة والطابور يبدأ في السادسة.",
         "section": "B2U33S3",
         "src": "open-profile-selection"
     },

@@ -12,7 +12,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "There is one name on Friday twice and one name on Monday not at all.",
-                "ar": "هناك اسم في الجمعة مرتين واسم في الاثنين غائب تمامًا."
+                "ar": "هناك اسم الجمعة مرتين واسم الاثنين غائب تمامًا."
             },
             {
                 "who": "B",

@@ -107,7 +107,7 @@ export const B2U25 = [
         "pos": "ظرف",
         "sense": "used to introduce a second possibility",
         "ex_en": "Alternatively, you can stay the night and travel at six.",
-        "ex_ar": "أو بدلًا من ذلك، يمكنك أن تبيت وتسافر السادسة.",
+        "ex_ar": "أو بدلًا من ذلك، يمكنك أن تبيت وتسافر السادسة صباحًا.",
         "section": "B2U25S2",
         "src": "open-profile-selection"
     },

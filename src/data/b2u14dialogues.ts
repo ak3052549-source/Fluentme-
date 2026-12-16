@@ -170,7 +170,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then we order on the Tuesday before we need it, not after.",
-                "ar": "إذن نطلب في الثلاثاء الذي يسبق الحاجة لا بعده."
+                "ar": "إذن نطلب الثلاثاء الذي يسبق الحاجة لا بعده."
             },
             {
                 "who": "C",

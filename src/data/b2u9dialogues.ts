@@ -97,7 +97,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I will. And your resignation takes effect on the last Friday?",
-                "ar": "سأفعل. واستقالتك تسري في الجمعة الأخيرة؟"
+                "ar": "سأفعل. واستقالتك تسري الجمعة الأخيرة؟"
             },
             {
                 "who": "A",
