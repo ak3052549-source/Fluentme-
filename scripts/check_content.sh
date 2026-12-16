@@ -31,6 +31,7 @@ for t in \
     word_asr_exceptions_test \
     card_context_test \
     times_rule_test \
+    possessive_rule_test \
     transcript_cache_test \
     dialogue_cache_test \
     allowance_report_test \
