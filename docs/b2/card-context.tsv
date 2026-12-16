@@ -1,0 +1,61 @@
+unit	cards	unmet	unmet_cards
+a2u1	44	0	
+a2u2	44	0	
+a2u3	30	0	
+a2u4	43	0	
+a2u5	44	0	
+a2u6	42	0	
+a2u7	44	0	
+a2u8	44	0	
+b1u1	36	0	
+b1u2	38	0	
+b1u3	37	0	
+b1u4	36	0	
+b1u5	36	0	
+b1u6	35	0	
+b1u7	36	0	
+b1u8	37	0	
+b1u9	36	0	
+b2u1	35	2	potential, compensation
+b2u10	35	5	coherent, conclude, analogy, illustrate, engage
+b2u11	36	7	negotiate, proposal, interest, settle, withdrawal, reject, minimum
+b2u12	36	13	income, invest, reduce, rise, annual, economy, finance, economical, wasteful, mortgage, financial, stingy, bankrupt
+b2u13	36	14	entrepreneur, venture, rival, growth, expand, loss, investor, partnership, donation, outlet, retail, failure, set up, pay off
+b2u14	36	11	soar, import, sticker, package, manufacturer, bakery, butcher, crop, export, organic, ripe
+b2u15	36	10	component, device, damage, twist, screw, hammer, engine, wire, upgrade, instruction
+b2u16	35	10	incident, alert, hardware, download, secure, accessible, stability, speed, assistance, look out
+b2u17	36	16	moisture, heat, consumption, usage, olive, cattle, yield, cultivate, refugee, official, resource, energy, solar, environment, agriculture, build up
+b2u18	36	23	breakdown, freeze, plug, jam, stuck, damaged, mend, bulb, kettle, dishwasher, refrigerator, heating, waterproof, self-service, break down, appoint, annoying, frustrated, frustration, furious, inconvenient, useless, patience
+b2u19	35	12	origin, footnote, journalism, edit, accuracy, inaccurate, unreliable, originality, authoritative, originate, find out, seek out
+b2u2	36	0	
+b2u20	35	22	announce, statement, media, broadcast, broadcaster, witness, interviewee, immediate, unofficial, allegation, doubtful, discredit, trustworthy, suppress, manipulate, exaggerate, exaggeration, unbelievable, undoubtedly, outbreak, breakthrough, come out
+b2u21	35	26	interviewer, correspondent, challenging, sharply, intense, awkward, accusation, acknowledge, concede, defence, assert, contradict, contradictory, refute, criticism, criticise, argument, argue, hesitate, silence, nervously, tense, convinced, confront, repeatedly, dissident
+b2u22	36	26	employer, employment, unemployment, unemployed, sack, resign, membership, represent, repression, legally, illegally, discrimination, discriminate, human rights, negotiation, settlement, workplace, affair, noticeable, treatment, treat, mistreat, compensate, fair, unfairly, fight back
+b2u23	35	20	qualified, qualify, skilled, initiative, task, flexibly, eager, ambitious, dependable, irresponsible, prepare, preparation, improvement, self-confidence, confidently, patiently, praise, congratulate, exhausted, move up
+b2u24	35	19	wheelchair, slope, narrow, wide, widen, crowd, assist, helper, helpless, support, supportive, disabled, deaf, blindness, eyesight, subtitle, elderly, step in, back up
+b2u25	35	7	transmission, missing, overnight, snowstorm, threaten, anxiously, annoyance
+b2u26	35	14	leisure, recreation, collector, enthusiast, dedication, pursue, gardening, handicraft, photography, hiking, craft, choir, fondness, talkative
+b2u27	35	10	repetition, drill, adapt, costume, make-up, nerves, tension, clap, cheer, professional
+b2u28	35	17	heritage, relic, era, ancient, remains, ruin, tradition, traditional, ancestor, myth, antique, colonial, site, statue, castle, tower, temple
+b2u29	35	17	injure, wound, heal, strengthen, gradually, discourage, surgery, tenderness, inflammation, stiff, weakness, wrist, elbow, ankle, bounce back, come through, go through
+b2u3	35	4	split, commute, fit in, hang out
+b2u30	35	15	debate, mayor, propose, construction, consensus, protest, rate, litter, rubbish, rally, lobby, public, speaker, speak out, work out
+b2u31	35	16	instructor, participant, aerobics, yoga, intermediate, motivate, variation, cool, kneel, steady, sweat, unfit, beginner, nutrition, work through, hand out
+b2u32	33	18	misunderstanding, reaction, pride, selfish, forgive, guilt, shame, loyal, honesty, swear, relationship, kindness, sympathy, betray, joke, warmth, understanding, break up
+b2u33	33	18	fire, stranger, permission, temporarily, refuge, homeless, displace, evacuation, disaster, relative, widow, pregnant, disability, poverty, search, rescue, ambulance, take in
+b2u34	33	32	circumstance, burden, dilemma, deserve, disappoint, exception, eventually, identical, delicate, flawless, fasten, inscribe, identification, neglect, suspicion, suspect, deceive, confess, confession, embarrassment, clumsy, burglar, burglary, shoplifting, chase, flee, reclaim, abandoned, vanish, linger, impatiently, get back
+b2u4	35	2	nursery, reflective
+b2u5	36	1	correspond
+b2u6	35	2	backup, cope
+b2u7	36	19	community, volunteer, recruit, campaign, appeal, benefit, equip, hygiene, neighbouring, panel, procedure, safeguard, transport, contribute, distribute, equipment, isolation, neighbourhood, shelter
+b2u8	35	7	closure, facilities, display, security, facilitate, permit, slide
+b2u9	35	8	function, leadership, administration, administrative, delegate, teammate, absence, superior
+u1	20	11	hello, hi, good morning, good evening, goodbye, excuse me, welcome, name, live, work, job
+u2	20	7	daughter, wife, husband, grandfather, grandmother, parents, siblings
+u3	16	5	money, price, week, month, year
+u4	23	9	meat, chicken, egg, cheese, juice, apple, soup, hungry, delicious
+u5	20	3	light, inside, outside
+u6	20	11	t-shirt, trousers, dress, hat, size, colour, white, pay, cost, shop, change
+u7	18	14	head, hand, eye, stomach, tooth, back, pain, doctor, pharmacy, sad, angry, afraid, help, feel
+u8	28	20	teacher, school, book, pen, learn, office, bus, train, ticket, car, street, left, right, near, travel, airport, at the moment, last night, next month, arrive
+u9	21	8	born, everyone, somebody, whose, how many, how much, how often, a lot of

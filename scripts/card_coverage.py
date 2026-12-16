@@ -110,7 +110,7 @@ def core_texts(unit):
                 walk(value)
 
     walk(core)
-    return [('core (this unit)', text) for text in found]
+    return [('script', text) for text in found]
 
 
 def coverage(unit):

@@ -28,6 +28,7 @@ for t in \
     num_test \
     word_audio_test \
     audio_inputs_test \
+    card_context_test \
     dialogue_parity_test \
     listen_quote_test \
     b2u1_pilot_test \
