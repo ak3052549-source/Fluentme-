@@ -114,7 +114,7 @@ export const B2U18_DIALOGUES = [
         "id": "D148",
         "title_ar": "التشخيص",
         "title_en": "The diagnostics",
-        "scene_ar": "الأربعاء في المطبخ، وفنّي يفتح المقدّمة.",
+        "scene_ar": "الأربعاء في المطبخ، وفنّية تفتح المقدّمة.",
         "book_ref": "",
         "lines": [
             {

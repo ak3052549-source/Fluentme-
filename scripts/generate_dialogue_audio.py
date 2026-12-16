@@ -27,6 +27,26 @@ KOKORO = '/downloads/kokoro/kokoro-v1.0.onnx'
 VOICES = '/downloads/kokoro/voices-v1.0.bin'
 SPEAKER_VOICE = {'A': 'af_heart', 'B': 'am_michael', 'C': 'af_bella'}
 
+# A dialogue may cast one speaker against the default, where the scene fixes the
+# character's gender and the letter does not. docs/b2/voice-cast.tsv records each case.
+VOICE_CAST = {}
+
+
+def load_cast(path='docs/b2/voice-cast.tsv'):
+    try:
+        for line in open(path, encoding='utf-8'):
+            if not line.strip() or line.startswith('#'):
+                continue
+            p = line.rstrip('\n').split('\t')
+            if len(p) >= 3:
+                VOICE_CAST[(p[0], p[1])] = p[2]
+    except FileNotFoundError:
+        pass
+
+
+def voice_for(dialogue_id, who):
+    return VOICE_CAST.get((dialogue_id, who), SPEAKER_VOICE[who])
+
 SOURCES = 'sources.json'
 
 
@@ -177,6 +197,7 @@ def main():
     ap.add_argument('--verify', action='store_true')
     a = ap.parse_args()
     from kokoro_onnx import Kokoro
+    load_cast()
     k = Kokoro(KOKORO, VOICES)
     os.makedirs(a.out, exist_ok=True)
     cache_path = os.path.join(a.out, 'transcripts.json')
@@ -190,7 +211,7 @@ def main():
             path = os.path.join(a.out, name)
             if needs_record(a.out, name, line['en'], src):
                 wav = path.replace('.mp3', '.wav')
-                samples, sr = k.create(line['en'], voice=SPEAKER_VOICE[line['who']],
+                samples, sr = k.create(line['en'], voice=voice_for(d['id'], line['who']),
                                        speed=1.0, lang='en-us')
                 import wave
                 import numpy as np
