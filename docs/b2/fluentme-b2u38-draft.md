@@ -83,3 +83,42 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 33. **show up** (phrasal verb) | to arrive without having said that you would | يحضر | Two people showed up at six with no bag and no shoes.
    - ar: حضر شخصان في السادسة بلا حقيبة وبلا حذاء مناسب.
 
+### One pattern box | go out
+**go out** | يخرج
+
+- We go out at six and the coach leaves at six fifteen. | نخرج في السادسة والحافلة تنطلق في السادسة والربع.
+- It was too wet to go out, so we stayed in the hall. | كان الجو مبللًا جدًا للخروج، فبقينا في القاعة.
+- wrong: We go out to the city. | خطأ: go out لا تحتاج to + المكان؛ نقول go out of the building أو go out into the street.
+- wrong: We go out it at six. | خطأ: go out لا تأخذ مفعولًا.
+
+### One grammar point | need + -ing
+**need + -ing** means the thing needs something done to it, not that it needs to do something.
+- The route needs checking before Friday. | يحتاج الطريق إلى مراجعة قبل الجمعة.
+- The car needs filling before the toll. | تحتاج السيارة إلى تعبئة قبل رسم المرور.
+- wrong: The route needs to check before Friday. | خطأ: الطريق لا يفحص نفسه؛ need + -ing للمعنى المبني للمجهول.
+- wrong: The route needs check. | خطأ: بعد need يأتي -ing أو to + مصدر، لا المصدر وحده.
+
+### Listening 1 | الانطلاق (20 turns)
+_Saturday, 5.50 in the morning, a station car park, and two cars that are not full yet._
+
+1. Karim: The first option is the lake and the second is the hill. | الخيار الأول البحيرة والثاني التل.
+2. Dina: The hill is the one the brochure makes look short. | التل هو الذي يجعل الكتيّب شكله قصيرًا.
+3. Karim: The brochure says two hours and the trail says four. | يقول الكتيّب ساعتين ويقول الدرب أربعًا.
+4. Dina: Then the route needs checking before we instruct anybody. | إذن يحتاج الطريق إلى مراجعة قبل أن نعطي أي تعليمات.
+5. Karim: The route needs checking and the coach needs filling. | يحتاج الطريق إلى مراجعة والحافلة إلى تعبئة.
+6. Dina: Let us look at the forecast first, because that decides the option. | لننظر إلى توقّع الطقس أولًا، لأنه يقرّر الخيار.
+7. Karim: The forecast gives rain at two and sun at four. | يعطي التوقّع مطرًا في الثانية وشمسًا في الرابعة.
+8. Dina: Then we go out at six and we are at the lake by nine. | إذن نخرج في السادسة ونكون عند البحيرة في التاسعة.
+9. Karim: Who is enthusiastic about six? | من المتحمّس للسادسة؟
+10. Dina: Two people, and both of them are the reason we are going. | شخصان، وكلاهما سبب ذهابنا.
+11. Karim: The disagreement last time was about the meeting point. | كان الخلاف آخر مرة على نقطة اللقاء.
+12. Dina: This time the meeting point is the station and there is no disagreement. | هذه المرة نقطة اللقاء المحطة ولا خلاف.
+13. Karim: Two more want to come along. | اثنان آخران يريدان المرافقة.
+14. Dina: They can come along if they can be at the station at six. | يمكنهما المرافقة إن استطاعا أن يكونا في المحطة في السادسة.
+15. Karim: And the third car? | والسيارة الثالثة؟
+16. Dina: We carpool from the station, so there are two cars and not three. | نتشارك السيارة من المحطة، فتصبح السيارتان سيارتين لا ثلاثًا.
+17. Karim: The toll is four pounds and the queue for it is twenty minutes. | رسم المرور أربعة جنيهات والطابور أمامه عشرون دقيقة.
+18. Dina: Then we take the road without the toll and lose the twenty minutes there. | إذن نأخذ الطريق بلا رسم ونخسر العشرين دقيقة هناك.
+19. Karim: Get in when I say and not before. | اركب حين أقول لا قبل ذلك.
+20. Dina: And instruct them once, at the station, not at every door. | وأعطهم التعليمات مرة واحدة في المحطة لا عند كل باب.
+
