@@ -4,7 +4,7 @@ export const B2U33_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ took one flat, and by eleven the hall held fifty people.",
+        "prompt": "The ___ started in the kitchen and left twelve families outside.",
         "options": [
             "fire",
             "list",
@@ -30,7 +30,7 @@ export const B2U33_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ holds forty, and at eleven it held fifty-one.",
+        "prompt": "The ___ was divided by curtains into forty beds.",
         "options": [
             "cupboard",
             "dormitory",
@@ -56,7 +56,7 @@ export const B2U33_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Every ___ needs an adult named on the form.",
+        "prompt": "No ___ can be housed without a signature from a parent.",
         "options": [
             "minor",
             "widow",

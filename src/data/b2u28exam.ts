@@ -4,7 +4,7 @@ export const B2U28_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The city calls the bridge ___ and the car park progress.",
+        "prompt": "The old market is listed as ___ and cannot be pulled down.",
         "options": [
             "heritage",
             "ruin",
@@ -17,7 +17,7 @@ export const B2U28_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is older than the photograph inside it.",
+        "prompt": "The ___ is chipped at one corner, but the picture is perfect.",
         "options": [
             "exhibition",
             "frame",
@@ -30,7 +30,7 @@ export const B2U28_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A ___ is the copy, made when the original cannot travel.",
+        "prompt": "A ___ of the vase stands in the hall; the real one is locked away.",
         "options": [
             "relic",
             "replica",
@@ -43,7 +43,7 @@ export const B2U28_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ lists the names in the order they were found.",
+        "prompt": "A stone ___ stands where the school used to be.",
         "options": [
             "memorial",
             "wing",
@@ -56,7 +56,7 @@ export const B2U28_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The objects belong to an ___ that ended with the railway.",
+        "prompt": "The railway ended an ___ and began another.",
         "options": [
             "era",
             "inscription",
@@ -69,7 +69,7 @@ export const B2U28_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Her ___ built the wall and left no name on it.",
+        "prompt": "Her ___ arrived here in 1890 and built the first school.",
         "options": [
             "ancestor",
             "tradition",

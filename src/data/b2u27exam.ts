@@ -43,7 +43,7 @@ export const B2U27_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "With the ___ on, the voice has to do the acting.",
+        "prompt": "The ___ hides the face, so the actor works with the body.",
         "options": [
             "script",
             "mask",
@@ -56,7 +56,7 @@ export const B2U27_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ came to the last rehearsal and said nothing until the end.",
+        "prompt": "The ___ rewrote the last scene the night before opening.",
         "options": [
             "playwright",
             "scenery",
@@ -69,7 +69,7 @@ export const B2U27_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A ___ is the same at the fortieth performance as at the first.",
+        "prompt": "A ___ turns up on time whether or not the audience is big.",
         "options": [
             "professional",
             "terrified",

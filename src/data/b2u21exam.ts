@@ -4,7 +4,7 @@ export const B2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ asked it once, quietly, and then waited.",
+        "prompt": "The ___ let the silence run for ten seconds before the next question.",
         "options": [
             "interviewer",
             "refusal",
@@ -17,7 +17,7 @@ export const B2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The question was ___ and it was not rude, and that is the craft.",
+        "prompt": "The exam was ___: it asked for things the course never covered.",
         "options": [
             "challenging",
             "awkward",
@@ -30,7 +30,7 @@ export const B2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Do not ___ him; ask him what he did on the ninth.",
+        "prompt": "She will ___ anyone who arrives late, before hearing why.",
         "options": [
             "accuse",
             "deny",
@@ -56,7 +56,7 @@ export const B2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The two statements are ___ and both were made under his name.",
+        "prompt": "His two answers are ___: one says yes and the other says never.",
         "options": [
             "contradictory",
             "intense",

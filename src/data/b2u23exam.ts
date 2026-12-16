@@ -4,7 +4,7 @@ export const B2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "I can ___ Friday, and the weekend is somebody else's problem.",
+        "prompt": "Can you ___ my Saturday shift? My sister is getting married.",
         "options": [
             "cover",
             "rearrange",
@@ -30,7 +30,7 @@ export const B2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ was posted internally for a week and then posted outside.",
+        "prompt": "The ___ stayed open for two months before anyone applied.",
         "options": [
             "vacancy",
             "task",
@@ -43,7 +43,7 @@ export const B2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The advert says you must work ___, which means the rota decides.",
+        "prompt": "She works ___ around her children's school hours.",
         "options": [
             "flexibly",
             "patiently",
@@ -56,7 +56,7 @@ export const B2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Her handover is ___, and a ___ handover is a training course.",
+        "prompt": "Her notes are ___: every step, every password, every contact.",
         "options": [
             "thorough",
             "junior",

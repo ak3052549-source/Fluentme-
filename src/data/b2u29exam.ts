@@ -4,7 +4,7 @@ export const B2U29_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A ___ is what you get when you do the right exercise one week too early.",
+        "prompt": "He felt a ___ in his back after lifting the box alone.",
         "options": [
             "strain",
             "bruise",
@@ -17,7 +17,7 @@ export const B2U29_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is in the calf, not in the knee, and nobody looks there.",
+        "prompt": "After the cast came off, the ___ in my leg lasted a month.",
         "options": [
             "weakness",
             "mobility",
@@ -56,7 +56,7 @@ export const B2U29_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ does the work the muscle is not allowed to do.",
+        "prompt": "The nurse put a ___ round the ankle to keep it still.",
         "options": [
             "bandage",
             "ache",
@@ -69,7 +69,7 @@ export const B2U29_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The knee is ___ for twenty minutes every morning, and then it is fine.",
+        "prompt": "My back is ___ after a long drive, and it loosens by lunchtime.",
         "options": [
             "steady",
             "stiff",

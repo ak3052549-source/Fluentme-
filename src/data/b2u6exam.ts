@@ -3,7 +3,7 @@ export const B2U6_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "There is a ___ of forms by the printer that nobody has read.",
+        "prompt": "A ___ of unopened post covers the whole desk.",
         "options": [
             "margin",
             "stack",
@@ -55,7 +55,7 @@ export const B2U6_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Three people left the team, and the rest of us cannot ___.",
+        "prompt": "She walks so fast that I cannot ___ with her.",
         "options": [
             "keep up",
             "put off",

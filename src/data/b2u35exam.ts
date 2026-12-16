@@ -4,7 +4,7 @@ export const B2U35_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Every ___ is on the list except the one that matters.",
+        "prompt": "One ___ was missing, so the sauce tasted of nothing.",
         "options": [
             "ingredient",
             "tablecloth",
@@ -30,7 +30,7 @@ export const B2U35_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The guest who arrives early is given the potatoes to ___.",
+        "prompt": "Wash the carrots but do not ___ them; the skin is the best part.",
         "options": [
             "chop",
             "stir",
@@ -43,7 +43,7 @@ export const B2U35_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ needs salt, and I cannot taste it twice.",
+        "prompt": "The ___ stood in the bowl for an hour before anyone touched it.",
         "options": [
             "mixture",
             "assignment",
@@ -56,7 +56,7 @@ export const B2U35_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "There was an ___ of bread and no way to keep it.",
+        "prompt": "The garden produces an ___ of tomatoes every August.",
         "options": [
             "appetite",
             "abundance",

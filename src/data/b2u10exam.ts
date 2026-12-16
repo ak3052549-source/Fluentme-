@@ -4,7 +4,7 @@ export const B2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Her ___ has thirty slides and no pictures at all.",
+        "prompt": "The whole talk is in the ___, so nobody needs notes.",
         "options": [
             "deck",
             "diagram",
@@ -56,7 +56,7 @@ export const B2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Her ___ is fast and flat, so the room stops listening.",
+        "prompt": "His ___ improved once he slowed down and looked up.",
         "options": [
             "delivery",
             "anxiety",

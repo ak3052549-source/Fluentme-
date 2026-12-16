@@ -4,7 +4,7 @@ export const B2U34_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Two ___ umbrellas came in on the same wet day, and only one of them is hers.",
+        "prompt": "The two coats were ___, so we wrote our names inside.",
         "options": [
             "identical",
             "delicate",
@@ -17,7 +17,7 @@ export const B2U34_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is not the loss but the four visits it takes to report it.",
+        "prompt": "The ___ of the paperwork fell on the daughter, not the office.",
         "options": [
             "exception",
             "dilemma",
@@ -30,7 +30,7 @@ export const B2U34_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Her ___ was simple: say all of it, or say the part that gets it back.",
+        "prompt": "His ___ was whether to tell her before or after the funeral.",
         "options": [
             "suspicion",
             "dilemma",

@@ -31,7 +31,7 @@ export const B2U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "His ___ was to own a garage, not to work in an office.",
+        "prompt": "Her ___ is to run her own kitchen one day.",
         "options": [
             "defeat",
             "scar",

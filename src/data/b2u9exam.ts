@@ -30,7 +30,7 @@ export const B2U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Keep a ___ of every delivery, in case a customer complains.",
+        "prompt": "There is no ___ of what was agreed on the phone.",
         "options": [
             "record",
             "overlap",
@@ -69,7 +69,7 @@ export const B2U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Four ___ directors ran the company in three years.",
+        "prompt": "The team lost four ___ matches in October.",
         "options": [
             "successive",
             "temporary",

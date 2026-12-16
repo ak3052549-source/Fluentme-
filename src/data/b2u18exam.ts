@@ -69,7 +69,7 @@ export const B2U18_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The part is ___ until Friday, so the machine stays off.",
+        "prompt": "Both lifts are ___ while the cables are replaced.",
         "options": [
             "unavailable",
             "inconvenient",

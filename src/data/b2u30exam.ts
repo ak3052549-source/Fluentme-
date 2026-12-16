@@ -4,7 +4,7 @@ export const B2U30_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ has a budget, a deadline and no address.",
+        "prompt": "The ___ promises a new playground by summer and has no address.",
         "options": [
             "scheme",
             "voter",
@@ -30,7 +30,7 @@ export const B2U30_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ has one question and two boxes, and the second box is smaller.",
+        "prompt": "Only half the members returned their ___.",
         "options": [
             "ballot",
             "motion",
@@ -43,7 +43,7 @@ export const B2U30_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ asked for the minutes in writing, and the other eleven refused to sign them.",
+        "prompt": "A small ___ voted against the plan, and their names were recorded.",
         "options": [
             "minority",
             "majority",
@@ -56,7 +56,7 @@ export const B2U30_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ was about the trees, and the answer was about the parking.",
+        "prompt": "The council noted every ___ in the minutes, including mine.",
         "options": [
             "objection",
             "rate",
@@ -69,7 +69,7 @@ export const B2U30_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ went up by three per cent and the bins went out every other week.",
+        "prompt": "Every household pays the ___ whether it uses the service or not.",
         "options": [
             "rate",
             "litter",

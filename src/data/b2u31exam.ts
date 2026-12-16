@@ -4,7 +4,7 @@ export const B2U31_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ counts out loud so that nobody has to think about the number.",
+        "prompt": "The ___ stopped the class halfway to check everyone's knees.",
         "options": [
             "instructor",
             "participant",
@@ -17,7 +17,7 @@ export const B2U31_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Every movement has a ___, and the room is told about it before it is needed.",
+        "prompt": "Ask for a ___ if the movement hurts your shoulder.",
         "options": [
             "stopwatch",
             "modification",
@@ -43,7 +43,7 @@ export const B2U31_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ fails before the arm does, which is why the weight is lighter than it looks.",
+        "prompt": "My ___ gave way on the last two lifts.",
         "options": [
             "grip",
             "core",
@@ -56,7 +56,7 @@ export const B2U31_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Take the ___ at the wrist, not at the throat.",
+        "prompt": "Check your ___ after the second round, not during it.",
         "options": [
             "pulse",
             "target",
@@ -69,7 +69,7 @@ export const B2U31_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Being ___ is a starting point, not a verdict.",
+        "prompt": "I was completely ___ in January and could not climb the stairs.",
         "options": [
             "unfit",
             "steady",

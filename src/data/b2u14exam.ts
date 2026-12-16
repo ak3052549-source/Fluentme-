@@ -30,7 +30,7 @@ export const B2U14_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Their quote was ___, but their delivery times were not.",
+        "prompt": "To stay ___, we match any price on the street.",
         "options": [
             "rotten",
             "canned",

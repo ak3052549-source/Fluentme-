@@ -4,7 +4,7 @@ export const B2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The school will ___ the kitchen with two cookers before September.",
+        "prompt": "Money raised last year helped ___ two clinics with beds.",
         "options": [
             "equip",
             "donate",

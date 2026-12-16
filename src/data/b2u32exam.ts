@@ -4,7 +4,7 @@ export const B2U32_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ lasted a week and the argument lasted four minutes.",
+        "prompt": "A ___ about the time cost them two months of silence.",
         "options": [
             "misunderstanding",
             "kindness",
@@ -17,7 +17,7 @@ export const B2U32_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A ___ apology names the thing it is for.",
+        "prompt": "Her apology was ___: she said what she had done and did not ask for anything.",
         "options": [
             "sincere",
             "distant",
@@ -30,7 +30,7 @@ export const B2U32_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "He named the ___ before he apologised, and the order mattered.",
+        "prompt": "He felt ___ for weeks after the meeting, though nobody mentioned it.",
         "options": [
             "shame",
             "dignity",
@@ -69,7 +69,7 @@ export const B2U32_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Leave them their ___ and you can still be friends in a month.",
+        "prompt": "She let him keep his ___ and never mentioned the money again.",
         "options": [
             "joke",
             "guilt",

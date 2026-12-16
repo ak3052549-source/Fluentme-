@@ -4,7 +4,7 @@ export const B2U39_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is a port town in the winter, and the weather does half the work.",
+        "prompt": "The ___ is a fishing village in November, and the rain never stops.",
         "options": [
             "critic",
             "moral",
@@ -17,7 +17,7 @@ export const B2U39_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ knows what the boy is thinking and never says how.",
+        "prompt": "The ___ is a child who understands less than the reader.",
         "options": [
             "coward",
             "narrator",
@@ -30,7 +30,7 @@ export const B2U39_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Nobody states the ___; the story is about the reader working it out.",
+        "prompt": "The ___ is never stated; you work it out from what she hides.",
         "options": [
             "thrill",
             "grief",
@@ -43,7 +43,7 @@ export const B2U39_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ starts over a borrowed ladder and ends over an inheritance.",
+        "prompt": "Without a ___, a story has nothing to carry it.",
         "options": [
             "conflict",
             "atmosphere",
@@ -56,7 +56,7 @@ export const B2U39_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "His ___ arrives in the third act and lasts exactly one page.",
+        "prompt": "Her ___ lasts one page, and that is enough.",
         "options": [
             "cruelty",
             "persistence",
@@ -69,7 +69,7 @@ export const B2U39_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is worst on page two hundred, and the ending earns it back.",
+        "prompt": "There is real ___ in the middle chapters, and no comfort until the last.",
         "options": [
             "thriller",
             "despair",

@@ -4,7 +4,7 @@ export const B2U22_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The post was made ___, and the work is still being done.",
+        "prompt": "Two jobs were made ___ when the depot closed.",
         "options": [
             "redundant",
             "noticeable",
@@ -17,7 +17,7 @@ export const B2U22_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ asked for the list, and the list is the whole case.",
+        "prompt": "The ___ speaks for the whole floor at the meeting.",
         "options": [
             "representative",
             "employer",
@@ -30,7 +30,7 @@ export const B2U22_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Dismissing the representative first is ___, and it is also the oldest trick.",
+        "prompt": "Sacking him for joining the union is ___.",
         "options": [
             "illegal",
             "legal",
@@ -43,7 +43,7 @@ export const B2U22_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is in June, and the company asked for September twice.",
+        "prompt": "Both sides will speak at the ___ in June.",
         "options": [
             "hearing",
             "strike",

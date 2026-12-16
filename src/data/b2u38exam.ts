@@ -4,7 +4,7 @@ export const B2U38_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The first ___ is the lake and the second is the hill.",
+        "prompt": "We had two choices, and the cheaper ___ was the longer road.",
         "options": [
             "option",
             "toll",
@@ -17,7 +17,7 @@ export const B2U38_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ says two hours and the trail says four.",
+        "prompt": "Everything in the ___ looked close together on the map.",
         "options": [
             "forecast",
             "brochure",
@@ -30,7 +30,7 @@ export const B2U38_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ part is the second mile, where the path climbs and nobody warns you.",
+        "prompt": "The last mile is so ___ that everyone stops talking.",
         "options": [
             "narrow",
             "steep",
@@ -43,7 +43,7 @@ export const B2U38_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "We ___ from the station at seven, so there are two cars.",
+        "prompt": "Four of us ___ to the office, so only one car parks.",
         "options": [
             "carpool",
             "unpack",
@@ -56,7 +56,7 @@ export const B2U38_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is the reason for the rules on the gate.",
+        "prompt": "The ___ comes out at dusk, so keep the food in the car.",
         "options": [
             "wildlife",
             "handshake",

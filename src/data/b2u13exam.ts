@@ -4,7 +4,7 @@ export const B2U13_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "In August the ___ is for cold drinks, not for soup.",
+        "prompt": "___ for the course was so high that they opened a second class.",
         "options": [
             "loss",
             "demand",
@@ -69,7 +69,7 @@ export const B2U13_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Watch the cash ___: a busy month can still leave you short.",
+        "prompt": "A shop can be busy and still have a cash ___ problem.",
         "options": [
             "flow",
             "stock",

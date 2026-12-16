@@ -4,7 +4,7 @@ export const B2U37_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "They will ___ the back room and nothing else, and the quote says so.",
+        "prompt": "We will ___ the hall ourselves to keep the price down.",
         "options": [
             "decorate",
             "decorating",
@@ -17,7 +17,7 @@ export const B2U37_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is on page nine and it is about the shed.",
+        "prompt": "Flood damage is the one ___ nobody mentions on the phone.",
         "options": [
             "declaration",
             "exclusion",
@@ -30,7 +30,7 @@ export const B2U37_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A pipe ___ in the loft and the ceiling came down.",
+        "prompt": "A pipe ___ under the sink and flooded the kitchen floor.",
         "options": [
             "assembled",
             "burst",
@@ -43,7 +43,7 @@ export const B2U37_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is still wet three weeks after the water went, and the assessor will not pay for it.",
+        "prompt": "The ___ in the corner never dried, and the plaster came off.",
         "options": [
             "damp",
             "nail",
@@ -56,7 +56,7 @@ export const B2U37_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ came through the window the storm had broken.",
+        "prompt": "The alarm went off at two, but there was no ___.",
         "options": [
             "builder",
             "plumber",
@@ -69,7 +69,7 @@ export const B2U37_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A crack above the window is the ___ saying something.",
+        "prompt": "They dug down to the ___ before pouring the new floor.",
         "options": [
             "chimney",
             "foundation",

@@ -17,7 +17,7 @@ export const B2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ministry issued a ___ of three sentences and answered nothing.",
+        "prompt": "Her ___ to the police was read out in court.",
         "options": [
             "statement",
             "clip",

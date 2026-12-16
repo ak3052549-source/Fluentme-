@@ -17,7 +17,7 @@ export const B2U24_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is at the side door, and the side door is locked after eight.",
+        "prompt": "A wooden ___ leads to the side door, so a chair can get in.",
         "options": [
             "ramp",
             "stair",
@@ -30,7 +30,7 @@ export const B2U24_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is written on the plan and the plan is not the door.",
+        "prompt": "Measure the ___ of the doorway before you order the chair.",
         "options": [
             "width",
             "slope",
@@ -43,7 +43,7 @@ export const B2U24_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The answer was ___: they said the ramp exists and did not say it is locked.",
+        "prompt": "The reply was ___: it listed a phone number that nobody answers.",
         "options": [
             "unhelpful",
             "supportive",

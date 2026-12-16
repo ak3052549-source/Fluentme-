@@ -30,7 +30,7 @@ export const B2U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Six volunteers ___ the parents to the back rows.",
+        "prompt": "Volunteers ___ latecomers to whatever seats are left.",
         "options": [
             "usher",
             "facilitate",
@@ -43,7 +43,7 @@ export const B2U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ covered the cost of the lights and the sound desk.",
+        "prompt": "Without the ___, the club could not pay the rent.",
         "options": [
             "grant",
             "register",

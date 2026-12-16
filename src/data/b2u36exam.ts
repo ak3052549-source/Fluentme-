@@ -56,7 +56,7 @@ export const B2U36_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ kept the line open for eleven minutes.",
+        "prompt": "Ask the ___ to trace the call and stay with you.",
         "options": [
             "victim",
             "survivor",
@@ -69,7 +69,7 @@ export const B2U36_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The papers were ___ and the walls were standing.",
+        "prompt": "Everything in the drawer was ___ by morning.",
         "options": [
             "ash",
             "rubble",

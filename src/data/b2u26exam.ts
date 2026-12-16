@@ -69,7 +69,7 @@ export const B2U26_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Pottery asks for ___: the wheel does not care how you feel.",
+        "prompt": "Learning the cello takes years of ___.",
         "options": [
             "dedication",
             "leisure",

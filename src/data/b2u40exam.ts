@@ -4,7 +4,7 @@ export const B2U40_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is not the money, and everybody in the room knows it.",
+        "prompt": "The real ___ is not money but the two teams who will not meet.",
         "options": [
             "obstacle",
             "extension",
@@ -17,7 +17,7 @@ export const B2U40_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ was three cities in March and it is one city in June.",
+        "prompt": "Nobody agreed the ___, so every meeting reopened it.",
         "options": [
             "standstill",
             "scope",
@@ -30,7 +30,7 @@ export const B2U40_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The requirement is ___, so both teams built something.",
+        "prompt": "The wording is ___: 'soon' could mean a week or a year.",
         "options": [
             "ambiguous",
             "lean",
@@ -43,7 +43,7 @@ export const B2U40_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "One ___ to the order of the work saves three weeks.",
+        "prompt": "A small ___ to the plan kept the launch on Friday.",
         "options": [
             "adjustment",
             "obstacle",
@@ -56,7 +56,7 @@ export const B2U40_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The team is ___, and there is nobody left to blame.",
+        "prompt": "The team is ___: six people and no managers.",
         "options": [
             "vague",
             "lean",

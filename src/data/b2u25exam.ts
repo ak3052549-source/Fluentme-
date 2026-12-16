@@ -4,7 +4,7 @@ export const B2U25_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ failed on the bridge, and the car rolled to the side.",
+        "prompt": "A new ___ costs more than the car is worth.",
         "options": [
             "transmission",
             "diversion",
@@ -17,7 +17,7 @@ export const B2U25_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ adds forty minutes and eleven kilometres.",
+        "prompt": "A ___ sent us through three villages and added an hour.",
         "options": [
             "diversion",
             "connection",
@@ -43,7 +43,7 @@ export const B2U25_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ closed the road at four and the sign said so at six.",
+        "prompt": "The ___ shut the pass for two days and the shops ran out of bread.",
         "options": [
             "snowstorm",
             "annoyance",
@@ -56,7 +56,7 @@ export const B2U25_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "By ten, people were ___ enough to take the coach.",
+        "prompt": "He was ___ for work and took anything offered.",
         "options": [
             "desperate",
             "anxious",
