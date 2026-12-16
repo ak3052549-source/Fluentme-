@@ -227,7 +227,7 @@ export const B2U6 = [
         "en": "distract",
         "pos": "فعل",
         "sense": "pull someone's attention away from work",
-        "ex_en": "The open-plan desk distracts me more than the work does.",
+        "ex_en": "The open-plan office distracts me more than the work itself.",
         "ex_ar": "المكتب المفتوح يشغل انتباهي أكثر من العمل نفسه.",
         "section": "B2U6S3",
         "src": "open-profile-selection"
@@ -260,7 +260,7 @@ export const B2U6 = [
         "en": "heap",
         "pos": "اسم",
         "sense": "a large untidy pile",
-        "ex_en": "The heap of unanswered email is the real backlog.",
+        "ex_en": "The heap of unanswered emails is the real backlog.",
         "ex_ar": "كدس البريد الذي لم يُردّ عليه هو الأعمال المتراكمة الحقيقية.",
         "section": "B2U6S4",
         "src": "open-profile-selection"

@@ -175,8 +175,8 @@ export const B2U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Now there are thirty, and thirty is a procedure, not a favour.",
-                "ar": "الآن ثلاثون، والثلاثون إجراء لا خدمة شخصية."
+                "en": "Now there are thirty, and thirty families need a procedure, not a favour.",
+                "ar": "الآن ثلاثون، وثلاثون أسرة تحتاج إجراءً لا معروفًا."
             },
             {
                 "who": "A",

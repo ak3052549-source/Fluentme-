@@ -37,7 +37,7 @@ export const B2U6_EXAM = [
             "load"
         ],
         "answer": 0,
-        "why": "Cope with a difficulty; the others take an object of their own."
+        "why": "Cope is followed by with; sort, track and load take a direct object."
     },
     {
         "kind": "word",

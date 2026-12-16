@@ -150,7 +150,7 @@ export const B2U8 = [
         "en": "amplifier",
         "pos": "اسم",
         "sense": "the machine that makes sound louder",
-        "ex_en": "The amplifier hums when the lights are on the same line.",
+        "ex_en": "The amplifier hums when the lights are on the same circuit.",
         "ex_ar": "يصدر مضخّم الصوت طنينًا حين تكون الأضواء على الخط نفسه.",
         "section": "B2U8S2",
         "src": "open-profile-selection"
@@ -249,7 +249,7 @@ export const B2U8 = [
         "en": "facilitate",
         "pos": "فعل",
         "sense": "make something easier to happen",
-        "ex_en": "A second door would facilitate the entry at seven.",
+        "ex_en": "A second door at the side would facilitate entry at seven.",
         "ex_ar": "باب ثانٍ يسهّل الدخول في السابعة.",
         "section": "B2U8S4",
         "src": "open-profile-selection"

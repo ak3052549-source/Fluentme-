@@ -826,11 +826,11 @@
   "text": "Sort the requests by client before you start"
  },
  "B2U6S-21-sentence.mp3": {
-  "bytes": 49363,
-  "key": "baeca1a0fdc201cfd0342716cedab70c",
-  "sha256": "b9ec1fa54e1773d0cf550d58d481f9b7e70d8401765c6443be3e25fc3a5c946e",
+  "bytes": 51035,
+  "key": "da32541be20c94f16c8ac1621341600f",
+  "sha256": "e0ee68a0a7c322f1cc955c7682a54921c0905e912157c5d614c2adb234d18e6a",
   "slot": "sentence",
-  "text": "The open-plan desk distracts me more than the work does"
+  "text": "The open-plan office distracts me more than the work itself."
  },
  "B2U6S-22-sentence.mp3": {
   "bytes": 47273,
@@ -847,11 +847,11 @@
   "text": "The work needs supervision, not another meeting"
  },
  "B2U6S-24-sentence.mp3": {
-  "bytes": 48527,
-  "key": "82fe1726c0f58da31d7b25ecb9a3d988",
-  "sha256": "6afbcc26f285c4b72f6603d4388c7d52f92e5d3fd5bfbe87099ba536435a9b38",
+  "bytes": 50199,
+  "key": "1f7220e0a07a4cced7c0d1d7aadc0cb1",
+  "sha256": "62ff190638d0c18d399357b3187b60a99c945cd0996e3e7fde6957042ac2541a",
   "slot": "sentence",
-  "text": "The heap of unanswered email is the real backlog"
+  "text": "The heap of unanswered emails is the real backlog."
  },
  "B2U6S-25-sentence.mp3": {
   "bytes": 48109,

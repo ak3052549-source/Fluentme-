@@ -100,8 +100,8 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then it is cancelled at the door, with a note on the leaflet.",
-                "ar": "إذن يُلغى عند الباب، مع ملاحظة على المنشور."
+                "en": "Then we cancel it at the door and put a note on the leaflet.",
+                "ar": "إذن نلغيه عند الباب ونضع ملاحظة على المنشور."
             },
             {
                 "who": "B",
@@ -164,8 +164,8 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Also, the workshop group is arriving together, and I will facilitate the seating so they sit as one block.",
-                "ar": "أيضًا، مجموعة الورشة تصل معًا، وسأسهّل الجلوس حتى يجلسوا ككتلة واحدة."
+                "en": "Also, the workshop group is arriving together, and I will facilitate the session so they can sit as one block.",
+                "ar": "أيضًا، مجموعة الورشة تصل معًا، وسأيسّر الجلسة حتى يجلسوا ككتلة واحدة."
             },
             {
                 "who": "B",
@@ -288,8 +288,8 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The stall raised more than the grant was worth, and the rest goes to the workshop.",
-                "ar": "جمع الكشك أكثر من قيمة المنحة، والباقي يذهب إلى ورشة العمل."
+                "en": "The stall raised more than the grant itself, and the rest goes to the workshop.",
+                "ar": "جمع الكشك أكثر من المنحة نفسها، والباقي يذهب إلى ورشة العمل."
             },
             {
                 "who": "A",

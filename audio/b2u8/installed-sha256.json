@@ -770,11 +770,11 @@
   "text": "Hand the microphone to whoever asks the second question"
  },
  "B2U8S-14-sentence.mp3": {
-  "bytes": 49363,
-  "key": "82aef5f2f7dbb2850383bba71c1143fa",
-  "sha256": "d4c8690c6a386162d4589e0349d3c3608bc47b20ffea8714fadfe249ac94e410",
+  "bytes": 53124,
+  "key": "273e02099dd3c83907f62d2ac6751850",
+  "sha256": "f23aafad74ed8bc44152747bcb194719b538f9a0d8e4fb919791690dca7ffe52",
   "slot": "sentence",
-  "text": "The amplifier hums when the lights are on the same line"
+  "text": "The amplifier hums when the lights are on the same circuit."
  },
  "B2U8S-15-sentence.mp3": {
   "bytes": 38078,
@@ -840,11 +840,11 @@
   "text": "The applause lasted longer than the speech"
  },
  "B2U8S-23-sentence.mp3": {
-  "bytes": 43929,
-  "key": "ced65e4b14ae216e2cda5014e2df787d",
-  "sha256": "d55617d75270d26cd97f43beebfe184ac1b3b589df95f04a8802b67dd1591a5f",
+  "bytes": 56886,
+  "key": "50c971e949b2c7ec8be812ad3c5477f2",
+  "sha256": "f8efb76639137626e0b1f689bca06115b9fd8e36a8a72ebe6f008faa075397ee",
   "slot": "sentence",
-  "text": "A second door would facilitate the entry at seven"
+  "text": "A second door at the side would facilitate entry at seven."
  },
  "B2U8S-24-sentence.mp3": {
   "bytes": 56468,
