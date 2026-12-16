@@ -67,7 +67,7 @@ export const B2U40_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then do not hold it in now.",
-                "ar": "إذن لا تكتمه الآن."
+                "ar": "إذن لا تكتميه الآن."
             },
             {
                 "who": "A",

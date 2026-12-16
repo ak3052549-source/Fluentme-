@@ -201,7 +201,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I am motivated.",
-                "ar": "أنا متحمّس."
+                "ar": "أنا متحمّسة."
             },
             {
                 "who": "B",

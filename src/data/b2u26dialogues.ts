@@ -201,7 +201,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "A",
                 "en": "What if I am terrible?",
-                "ar": "وإن كنت سيئًا؟"
+                "ar": "وإن كنت سيئة؟"
             },
             {
                 "who": "B",
@@ -216,7 +216,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It is the argument that works. Bring a friend, and I will show off my opening.",
-                "ar": "هي الحجة التي تعمل. أحضر صديقًا، وسأتفاخر بافتتاحيتي."
+                "ar": "هي الحجة التي تعمل. أحضري صديقًا، وسأتفاخر بافتتاحيتي."
             },
             {
                 "who": "A",
@@ -250,7 +250,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Not this Saturday. This Saturday I sleep in.",
-                "ar": "ليس هذا السبت. هذا السبت أنام متأخرة."
+                "ar": "ليس هذا السبت. هذا السبت أنام متأخرًا."
             },
             {
                 "who": "A",
@@ -315,7 +315,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Mariam will ask you to bring something.",
-                "ar": "مريم ستطلب منك أن تحضري شيئًا."
+                "ar": "مريم ستطلب منك أن تحضر شيئًا."
             },
             {
                 "who": "B",
@@ -335,7 +335,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "A",
                 "en": "This time bring the bread and say nothing.",
-                "ar": "هذه المرة أحضري الخبز ولا تقولي شيئًا."
+                "ar": "هذه المرة أحضر الخبز ولا تقل شيئًا."
             },
             {
                 "who": "B",
