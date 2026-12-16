@@ -107,7 +107,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then we can keep up. Send me the outline and I will start on the invoices.",
-                "ar": "إذن نستطيع مواكبة الوتيرة. أرسل لي الملخّط وأبدأ بالفواتير."
+                "ar": "إذن نستطيع مواكبة الوتيرة. أرسل لي الملخّص وأبدأ بالفواتير."
             }
         ]
     },
@@ -280,7 +280,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Next week I will spread the supervision across the mornings and keep the afternoons for review.",
-                "ar": "الأسبوع القادم سأوزّع الإشراف على الصباحات وأحفظ العصور للمراجعة."
+                "ar": "الأسبوع القادم سأوزّع الإشراف على الصباحات وأحفظ فترات بعد الظهر للمراجعة."
             },
             {
                 "who": "A",
@@ -310,7 +310,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It did. Her feedback on the outline saved me a day, and the outline is now the template.",
-                "ar": "نعم. ملاحظاتها على الملخّط وفّرت عليّ يومًا، والملخّط أصبح النموذج."
+                "ar": "نعم. ملاحظاتها على الملخّص وفّرت عليّ يومًا، والملخّص أصبح النموذج."
             },
             {
                 "who": "A",
@@ -330,7 +330,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Hard on Monday, better by Wednesday. I struggle with the interruptions, and I cope better in the quiet room.",
-                "ar": "صعب يوم الاثنين، أفضل بحلول الأربعاء. أتعامل مع المقاطعات، لكنها تكلفني ساعة في اليوم."
+                "ar": "صعب يوم الاثنين، أفضل بحلول الأربعاء. أجد صعوبة في المقاطعات، وأتعامل معها أفضل في الغرفة الهادئة."
             },
             {
                 "who": "A",

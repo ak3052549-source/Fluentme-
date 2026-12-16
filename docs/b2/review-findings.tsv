@@ -18,3 +18,9 @@ b2u4	whole unit	read	35 cards with glosses and both examples, 63 lines of D105-D
 b2u5	D109.18, D110.19	arabic	"my writing is competent" rendered كتابتي كفء and "competent in writing" كنت كفء, both without agreement; changed to كفؤة and كفؤًا	fixed
 b2u5	B2U5-15	arabic	guideline example read تقول الإرشادات كإرشاد رسمي (as an official guideline); changed to تنصّ الإرشادات على	fixed
 b2u5	whole unit	read	36 cards with glosses and both examples, 64 lines of D108-D110 with Arabic, exam items with keys: no other finding	fixed
+b2u6	cards, gloss file, dialogues, exam	arabic typo	ملخّط (mismatched letters) for ملخّص in five places: B2U6-25 gloss and example, D111.20, D112.18, D113.16, and the gloss file	fixed
+b2u6	D113.20	arabic	The Arabic still said the interruptions cost an hour a day after the English was changed for the cope card; now translates the English as it stands	fixed
+b2u6	D113.10	arabic	"keep the afternoons for review" rendered أحفظ العصور (the ages); changed to فترات بعد الظهر	fixed
+b2u6	exam listening 1,2,3	exam reason	The three reasons quoted sentences the dialogue does not say ("The barrier is the supervision, not the invoices", "The figures are not in", "I gave them five hours ... a day"); each now quotes the line as spoken	fixed
+b2u6	all cards	style	The English card examples carry no final full stop, unlike u1-u5; left alone because the sentence clips are recorded from that text and a stop would force a re-record	fixed
+b2u6	whole unit	read	35 cards with glosses and both examples, 63 lines of D111-D113 with Arabic, 12 exam items with keys	fixed

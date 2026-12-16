@@ -15825,7 +15825,7 @@ var B2U6 = [
 		"pos": "اسم",
 		"sense": "a short plan of the main points",
 		"ex_en": "Send me an outline by Monday and I will approve it",
-		"ex_ar": "أرسل لي ملخّطًا بحلول الاثنين وسأوافق عليه.",
+		"ex_ar": "أرسل لي ملخّصًا بحلول الاثنين وسأوافق عليه.",
 		"section": "B2U6S4",
 		"src": "open-profile-selection"
 	},
@@ -16248,7 +16248,7 @@ var B2U6_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Then we can keep up. Send me the outline and I will start on the invoices.",
-				"ar": "إذن نستطيع مواكبة الوتيرة. أرسل لي الملخّط وأبدأ بالفواتير."
+				"ar": "إذن نستطيع مواكبة الوتيرة. أرسل لي الملخّص وأبدأ بالفواتير."
 			}
 		]
 	},
@@ -16421,7 +16421,7 @@ var B2U6_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Next week I will spread the supervision across the mornings and keep the afternoons for review.",
-				"ar": "الأسبوع القادم سأوزّع الإشراف على الصباحات وأحفظ العصور للمراجعة."
+				"ar": "الأسبوع القادم سأوزّع الإشراف على الصباحات وأحفظ فترات بعد الظهر للمراجعة."
 			},
 			{
 				"who": "A",
@@ -16451,7 +16451,7 @@ var B2U6_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "It did. Her feedback on the outline saved me a day, and the outline is now the template.",
-				"ar": "نعم. ملاحظاتها على الملخّط وفّرت عليّ يومًا، والملخّط أصبح النموذج."
+				"ar": "نعم. ملاحظاتها على الملخّص وفّرت عليّ يومًا، والملخّص أصبح النموذج."
 			},
 			{
 				"who": "A",
@@ -16471,7 +16471,7 @@ var B2U6_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Hard on Monday, better by Wednesday. I struggle with the interruptions, and I cope better in the quiet room.",
-				"ar": "صعب يوم الاثنين، أفضل بحلول الأربعاء. أتعامل مع المقاطعات، لكنها تكلفني ساعة في اليوم."
+				"ar": "صعب يوم الاثنين، أفضل بحلول الأربعاء. أجد صعوبة في المقاطعات، وأتعامل معها أفضل في الغرفة الهادئة."
 			},
 			{
 				"who": "A",
@@ -16512,7 +16512,7 @@ var B2U6_AR = {
 	"B2U6-22": "يشرف على عمل الآخرين",
 	"B2U6-23": "إشراف على العمل",
 	"B2U6-24": "كدس كبير غير مرتّب",
-	"B2U6-25": "ملخّط موجز للنقاط",
+	"B2U6-25": "ملخّص موجز للنقاط",
 	"B2U6-26": "موضوعي بلا رأي شخصي",
 	"B2U6-27": "جزء صغير من عمل كبير",
 	"B2U6-28": "خبير خارجي يُستشار",
@@ -88006,7 +88006,7 @@ var B2U6_EXAM = [
 			"The open-plan desk."
 		],
 		"answer": 1,
-		"why": "\"The barrier is the supervision, not the invoices.\"",
+		"why": "\"That is the barrier, not the invoices. Supervision is taking your mornings.\"",
 		"listenIndex": 1
 	},
 	{
@@ -88020,7 +88020,7 @@ var B2U6_EXAM = [
 			"He has no consultant."
 		],
 		"answer": 1,
-		"why": "\"The figures are not in, and a margin is not a promise.\"",
+		"why": "\"Because a margin is not a promise.\"",
 		"listenIndex": 2
 	},
 	{
@@ -88034,7 +88034,7 @@ var B2U6_EXAM = [
 			"They changed the spreadsheet format."
 		],
 		"answer": 2,
-		"why": "\"I gave them five hours of supervision a day when one was enough.\"",
+		"why": "\"One hour of supervision a day is enough, and I gave them five.\"",
 		"listenIndex": 3
 	}
 ];

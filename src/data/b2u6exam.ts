@@ -141,7 +141,7 @@ export const B2U6_EXAM = [
       "The open-plan desk."
     ],
     "answer": 1,
-    "why": "\"The barrier is the supervision, not the invoices.\"",
+    "why": "\"That is the barrier, not the invoices. Supervision is taking your mornings.\"",
     "listenIndex": 1
   },
   {
@@ -155,7 +155,7 @@ export const B2U6_EXAM = [
       "He has no consultant."
     ],
     "answer": 1,
-    "why": "\"The figures are not in, and a margin is not a promise.\"",
+    "why": "\"Because a margin is not a promise.\"",
     "listenIndex": 2
   },
   {
@@ -169,7 +169,7 @@ export const B2U6_EXAM = [
       "They changed the spreadsheet format."
     ],
     "answer": 2,
-    "why": "\"I gave them five hours of supervision a day when one was enough.\"",
+    "why": "\"One hour of supervision a day is enough, and I gave them five.\"",
     "listenIndex": 3
   }
 ];

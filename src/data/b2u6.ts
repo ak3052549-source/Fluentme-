@@ -272,7 +272,7 @@ export const B2U6 = [
         "pos": "اسم",
         "sense": "a short plan of the main points",
         "ex_en": "Send me an outline by Monday and I will approve it",
-        "ex_ar": "أرسل لي ملخّطًا بحلول الاثنين وسأوافق عليه.",
+        "ex_ar": "أرسل لي ملخّصًا بحلول الاثنين وسأوافق عليه.",
         "section": "B2U6S4",
         "src": "open-profile-selection"
     },
