@@ -77,7 +77,7 @@ export const B2U26_EXAM = [
             "browse"
         ],
         "answer": 0,
-        "why": "Dedication is the effort you keep giving, which is what the wheel asks for."
+        "why": "Dedication is the effort you keep giving over years, which is what the cello asks for."
     },
     {
         "kind": "grammar",

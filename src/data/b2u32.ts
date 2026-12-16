@@ -336,9 +336,9 @@ export const B2U32 = [
         "unit": "B2U32",
         "en": "understanding",
         "pos": "اسم",
-        "sense": "the part where you can say their side correctly",
-        "ex_en": "Understanding is when you can say their side and they do not correct you.",
-        "ex_ar": "التفهّم أن تقول جانبهم ولا يصحّحونك.",
+        "sense": "the ability to say what someone else thinks and why",
+        "ex_en": "Her understanding of the argument was better than mine.",
+        "ex_ar": "فهمها للحجّة كان أفضل من فهمي.",
         "section": "B2U32S5",
         "src": "open-profile-selection"
     },

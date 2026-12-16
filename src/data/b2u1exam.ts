@@ -52,7 +52,7 @@ export const B2U1_EXAM = [
             "misunderstand"
         ],
         "answer": 2,
-        "why": "The shop needs to judge how serious the damage is.",
+        "why": "Assess means judge the condition of something after looking at it closely.",
         "asked": true
     },
     {

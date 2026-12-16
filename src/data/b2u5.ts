@@ -270,7 +270,7 @@ export const B2U5 = [
         "unit": "B2U5",
         "en": "competent",
         "pos": "صفة",
-        "sense": "good enough at something to do it safely",
+        "sense": "good enough at something to do it properly",
         "ex_en": "You need to be competent in writing before level three.",
         "ex_ar": "تحتاج أن تكون كفؤًا في الكتابة قبل المستوى الثالث.",
         "section": "B2U5S4",

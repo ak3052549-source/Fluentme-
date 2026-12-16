@@ -25,7 +25,7 @@ export const B2U39_EXAM = [
             "masterpiece"
         ],
         "answer": 1,
-        "why": "The narrator is the voice telling it, which is not always the writer, and this one knows more than the boy does."
+        "why": "The narrator is the voice that tells the story, and this one is a child who understands less than the reader."
     },
     {
         "kind": "word",

@@ -12,7 +12,7 @@ export const B2U37_EXAM = [
             "sue"
         ],
         "answer": 0,
-        "why": "To decorate is to put the walls and floors back the way they were, and that is half of what the quote covers."
+        "why": "To decorate is to paint or paper the walls of a room, which is what the quote covers."
     },
     {
         "kind": "word",

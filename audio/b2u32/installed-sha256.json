@@ -693,32 +693,32 @@
   "text": "the word is sincere"
  },
  "B2U32S-1-sentence.mp3": {
-  "bytes": 62319,
-  "key": "2c113889388b2551ea77140463c10772",
-  "sha256": "2f3afcf672697e93dedade06618a45bea000fbfcccfe2941da240c58b3e9d72d",
+  "bytes": 63573,
+  "key": "5847d7e544998c606cbfb417215923e9",
+  "sha256": "9c9a02ce0e271b28a22b9fba4d976ac7b7b695a60f0fc4bee56b048236a4f81f",
   "slot": "sentence",
-  "text": "The misunderstanding lasted a week and the argument lasted four minutes"
+  "text": "The misunderstanding lasted a week and the argument lasted four minutes."
  },
  "B2U32S-10-sentence.mp3": {
-  "bytes": 69007,
-  "key": "f2f1f27ca33966f1bec8e5b011543268",
-  "sha256": "c44f38913e62f5bbfa2facc22aeafc711a6c72af87ba9fe58873480a7720f350",
+  "bytes": 68589,
+  "key": "2be678f7c41b4727ac55b14f1261db68",
+  "sha256": "21837b005ad98c6608563735912a229267c7f0ac16f5a9d6463c07f7d4a08318",
   "slot": "sentence",
-  "text": "Sincerity is the only part of an apology that cannot be written for you"
+  "text": "Sincerity is the only part of an apology that cannot be written for you."
  },
  "B2U32S-11-sentence.mp3": {
-  "bytes": 53124,
-  "key": "a99692f530c3d924eee093a216c65000",
-  "sha256": "7aec23f9600a412dda3cba126a17d66b8ae41324f96b8ebee3e73c5f9ba001e9",
+  "bytes": 54796,
+  "key": "c0526d8e962adc7b692b1d5bbd54b035",
+  "sha256": "9217319b4454ea1385f57a48390624d8f3951858c38d083e862b283a21c79bee",
   "slot": "sentence",
-  "text": "Guilt is useful for a day and then it becomes an excuse"
+  "text": "Guilt is useful for a day and then it becomes an excuse."
  },
  "B2U32S-12-sentence.mp3": {
-  "bytes": 68589,
-  "key": "90b79820700791177c44d5026b71f208",
-  "sha256": "ffd39f5b32feb1725e67df7e608cde69a78f5dee2f2e953cc2ac142cdbba1075",
+  "bytes": 69007,
+  "key": "4165eedfe462a3974d19150b33568363",
+  "sha256": "30e980086ec9df0bdc8714992689a2b2407e3f2653588b1084a81a55fd991244",
   "slot": "sentence",
-  "text": "I am not ashamed of the argument; I am ashamed of the sentence I chose"
+  "text": "I am not ashamed of the argument; I am ashamed of the sentence I chose."
  },
  "B2U32S-13-sentence.mp3": {
   "bytes": 57722,
@@ -728,18 +728,18 @@
   "text": "He named his shame before he apologised, and the order mattered."
  },
  "B2U32S-14-sentence.mp3": {
-  "bytes": 59812,
-  "key": "9bb1c2d08ae12b3b81cae0a7ea6ad8de",
-  "sha256": "7191a2658676b498ee49d508a21d7feded5619fd7c5eb4eec44f2f2b9d2b829d",
+  "bytes": 58976,
+  "key": "9efe218831a3beb66f91bd2214df6492",
+  "sha256": "ad932b0bac4977d15e508d2eeed4a74c98b87770f545bbff374e8d825a7cf7ff",
   "slot": "sentence",
-  "text": "She did not embarrass me on purpose, which made it harder to be angry"
+  "text": "She did not embarrass me on purpose, which made it harder to be angry."
  },
  "B2U32S-15-sentence.mp3": {
-  "bytes": 44347,
-  "key": "6ad2435bb05adead2adf1c0dfa9d843b",
-  "sha256": "f1f9272337fbf23d53a3e6d81ab78197a04941e128a83aa2dcda882734b471a6",
+  "bytes": 45183,
+  "key": "968baf63d2f3f4ed91a352517e3d6aad",
+  "sha256": "1128fbf32c1c87ac145971206f347d89526eee23f49fcee90e39bcb19d43635a",
   "slot": "sentence",
-  "text": "He was distant for a week and called it being busy"
+  "text": "He was distant for a week and called it being busy."
  },
  "B2U32S-16-sentence.mp3": {
   "bytes": 66081,
@@ -749,165 +749,165 @@
   "text": "Being loyal means being on their side in the conversation they are not in."
  },
  "B2U32S-17-sentence.mp3": {
-  "bytes": 43929,
-  "key": "ff82a3a9b8700c5f86b194255f3fed95",
-  "sha256": "d343bdfc20da350ce1637a9e4e93c74bb84faa62e6516ba5c2dfbc7d0c81d372",
+  "bytes": 47273,
+  "key": "8f6f6af3407f494d660874ce1a564063",
+  "sha256": "8a764915784c0babde3040918df7a988411c85769a30e0732379fd9b2524c55c",
   "slot": "sentence",
-  "text": "Honesty costs one bad evening and saves a year"
+  "text": "Honesty costs one bad evening and saves a year."
  },
  "B2U32S-18-sentence.mp3": {
-  "bytes": 42257,
-  "key": "804a7f0a749ed441a99fe7709a7f7d6b",
-  "sha256": "3de478cba1d064a8653698f24c38712366679e1c92df9c26ff3118eec0e09f75",
+  "bytes": 41839,
+  "key": "63bc3521f98cdc79ad3bc0dfa75ee113",
+  "sha256": "8b95a76ecdfa8c0944efe20957d70efe2ad617facac5c273d64f849a482f0ebf",
   "slot": "sentence",
-  "text": "He swears when he is losing, and he was losing"
+  "text": "He swears when he is losing, and he was losing."
  },
  "B2U32S-19-sentence.mp3": {
-  "bytes": 42257,
-  "key": "bad2bac7f711203d5cbea90dec35c45a",
-  "sha256": "e9a36ec2e506a65cb1f6cfc96966d0b2443d12d9f2170e79c66d4289f35f0c5e",
+  "bytes": 42675,
+  "key": "6612f3bd2a326994ff81743af2e243c1",
+  "sha256": "813b70ed66d5cc0f7644b578ad3eb14299136b0236a2c247bcd6458ba0e99dd4",
   "slot": "sentence",
-  "text": "The gossip reached her before the apology did"
+  "text": "The gossip reached her before the apology did."
  },
  "B2U32S-2-sentence.mp3": {
-  "bytes": 49363,
-  "key": "4ab470c237392fe2382757e3b2a4cc27",
-  "sha256": "ed407ecccb7abec547baad8efb952dd9af5a8f5393c70d29622247fac9d39a56",
+  "bytes": 50617,
+  "key": "b099d56cb7529ed7184b743c6aff6b1d",
+  "sha256": "8bafc1ff82ae736fa3cd5b53f69c20fbcaba7b5d28512093ef9465ab4bf49db1",
   "slot": "sentence",
-  "text": "I assumed the message was for me, and it was for the group"
+  "text": "I assumed the message was for me, and it was for the group."
  },
  "B2U32S-20-sentence.mp3": {
-  "bytes": 66917,
-  "key": "4c0446001803d1c790e01f602c3b7f66",
-  "sha256": "1c2466290380c17240275c2ddbb5e7350ee6a61d18bc7a3cddea6735003c050e",
+  "bytes": 66499,
+  "key": "0dad41348a3f30dae626494a0dfdd20e",
+  "sha256": "eb3807d4d0090eb44a4352cd28590c71d5531bb6fa0db95930cb6394140d6892",
   "slot": "sentence",
-  "text": "I asked for space and gave a date, because space without a date is leaving"
+  "text": "I asked for space and gave a date, because space without a date is leaving."
  },
  "B2U32S-21-sentence.mp3": {
-  "bytes": 55632,
-  "key": "f86eda8a98932ebba5fe2fecd8614bc3",
-  "sha256": "181a5023b80bc815fa0ecc38c6b1dbf276afe5511244a152f46e5c426e0fbef0",
+  "bytes": 53960,
+  "key": "0f4e96f77eef455ecafc8b1f45c39c6f",
+  "sha256": "630546e96d63f3d53c77bc5fbba3cbb24c9ecaf8c20e37e2aeaad0c88eb501ce",
   "slot": "sentence",
-  "text": "A relationship is maintained in the weeks when nothing happens"
+  "text": "A relationship is maintained in the weeks when nothing happens."
  },
  "B2U32S-22-sentence.mp3": {
-  "bytes": 56050,
-  "key": "aa36534941c93248ca73439f11347580",
-  "sha256": "adf5f2d84595681445f29c1a012cbf6a0fe41ba20a87c8cf7c9aeb0ef4577556",
+  "bytes": 56886,
+  "key": "07262f470526ce166de224f08e73fffb",
+  "sha256": "956654da9da01737389ebac59274a967f221dba2b14be870cf0984f706ffddc3",
   "slot": "sentence",
-  "text": "Kindness is remembered longer than the argument that followed it"
+  "text": "Kindness is remembered longer than the argument that followed it."
  },
  "B2U32S-23-sentence.mp3": {
-  "bytes": 66499,
-  "key": "b1c79345741d162691d9dd88a8ec66cf",
-  "sha256": "1260070077bb76070ef36e5024690c372ad79db093c84faf197387ea464736e0",
+  "bytes": 66081,
+  "key": "0db5bec7d8c8512354f8b475bfb4540b",
+  "sha256": "4e36e97475dfc0935a4edcf734e4fbad586fb5992522775e294027db358ce9c8",
   "slot": "sentence",
-  "text": "Sympathy is not advice, and advice is what people give instead of it"
+  "text": "Sympathy is not advice, and advice is what people give instead of it."
  },
  "B2U32S-24-sentence.mp3": {
   "bytes": 49363,
-  "key": "c7200318c2eb5697fb641ac3419e1616",
-  "sha256": "9e0fbd60bcee056717238e8e23a7ef71c7687066baa3ceb43c3ab6bcd0e86711",
+  "key": "58367b103e98441ae103f09a3d6fc80d",
+  "sha256": "9ed7b72c050661c7fd23d1de5988852835e043a5f46eb3ec3a53d2935bbb48f4",
   "slot": "sentence",
-  "text": "She defended me when I was not there, and told me later"
+  "text": "She defended me when I was not there, and told me later."
  },
  "B2U32S-25-sentence.mp3": {
-  "bytes": 52288,
-  "key": "f5ff1d5041193eb6167f2327e44a3132",
-  "sha256": "32488937e2f99afe22442c1f042ad71a980f0d8ba9ced0ee6fa1220378a10a9b",
+  "bytes": 51871,
+  "key": "e6bb0c8c1988e16b615e7b9d613db257",
+  "sha256": "28703e42292c67517e8bdae08e8c84e5c54d7c579483c90bebec8f5af2005469",
   "slot": "sentence",
-  "text": "Leave them their dignity and you can still be friends in a month"
+  "text": "Leave them their dignity and you can still be friends in a month."
  },
  "B2U32S-26-sentence.mp3": {
-  "bytes": 48945,
-  "key": "d88a36eabcd5d7e14e57f381ed8dae1b",
-  "sha256": "76b724d165b9e3cdd122ca803923478fe3e28efd9dbb41c922a8527b4bb07eca",
+  "bytes": 49363,
+  "key": "2dbc7fbc82e7febf7b743e02834578ee",
+  "sha256": "3891fb5259127a882aa1bb98d4fdf28c6b021be3f6f8f1a38e8ab94fd5c95860",
   "slot": "sentence",
-  "text": "Nobody said the word friendship, and that was the problem"
+  "text": "Nobody said the word friendship, and that was the problem."
  },
  "B2U32S-27-sentence.mp3": {
-  "bytes": 43929,
-  "key": "83f69b61e9077f3e27d9bcdf6b87a841",
-  "sha256": "4c58533c68984d0090fa36f7455d0ce8df8b1ad4787dd3087bb98da238062f9b",
+  "bytes": 44765,
+  "key": "aec766ef3b881252853cadba0187230e",
+  "sha256": "62316e52d1339c7ba600b87fb0d3bc4fb0795b89bad1bec7cdd852db787f560f",
   "slot": "sentence",
-  "text": "He betrayed a promise nobody had made out loud"
+  "text": "He betrayed a promise nobody had made out loud."
  },
  "B2U32S-28-sentence.mp3": {
-  "bytes": 53960,
-  "key": "a1d94569facbe50512e22711fb66905a",
-  "sha256": "738f1602a54c20e3bca66dc1ea043f6ee847f11992d64ca5f5611339435f3a0d",
+  "bytes": 55214,
+  "key": "7eacd93a41347b4a0662e3f9a7e6f9ec",
+  "sha256": "2fe69387ed862a8354187b958a0b924f54f3320948c04e59525543cfe6cd9d6f",
   "slot": "sentence",
-  "text": "The joke was funny the first time and a message the second"
+  "text": "The joke was funny the first time and a message the second."
  },
  "B2U32S-29-sentence.mp3": {
-  "bytes": 58976,
-  "key": "dbbc26ee0f5f8182f792245d11e35b85",
-  "sha256": "d04552cee5d29bc868d7bc421f799ada2616cb3bed76fdd8edfe4a43ae5352f2",
+  "bytes": 60230,
+  "key": "000732fca67aa1d979e19e3843100b0f",
+  "sha256": "81c6b9a90e140e9ae2d56429b0450d184b28a638cb382ca64bd09a2c9be767f9",
   "slot": "sentence",
-  "text": "\"I am just being honest\" is how a nasty sentence gets permission"
+  "text": "\"I am just being honest\" is how a nasty sentence gets permission."
  },
  "B2U32S-3-sentence.mp3": {
-  "bytes": 53124,
-  "key": "29322fc34b2654fb0157fe180f87989c",
-  "sha256": "a7ebc446d48456b8f75d012a8488b17890784a25cdd2726db5822ce1a06384f9",
+  "bytes": 53960,
+  "key": "d8218312ebeb52fbd89cc954b3511745",
+  "sha256": "ee3ac1a6b36e6fbf3be6d511e56a4eac7ef5b69ad555938488570a17ba609e73",
   "slot": "sentence",
-  "text": "The assumption was mine, and I defended it for six days"
+  "text": "The assumption was mine, and I defended it for six days."
  },
  "B2U32S-30-sentence.mp3": {
-  "bytes": 42257,
-  "key": "15cec666c8261b4664ec9cb16480ec43",
-  "sha256": "dd34a2f32f6b32ce1e29bf5d2f7202ebb495c4ae73b7ff83175cea31412731a9",
+  "bytes": 43093,
+  "key": "74c7176fc0d51785d39f376f459a5ba7",
+  "sha256": "f7552c1e7ca19e99a662e93ae0add0772aac36069b566af3a3d8dcce3a5752f9",
   "slot": "sentence",
-  "text": "The warmth came back on the third day, not the first"
+  "text": "The warmth came back on the third day, not the first."
  },
  "B2U32S-31-sentence.mp3": {
-  "bytes": 62737,
-  "key": "cb3adb1165bc3475f2b6a94f668a6341",
-  "sha256": "8d43f82d0e68d52309606d61942d82e3daa1c1f29eec68a3146f7a7e221d4185",
+  "bytes": 49363,
+  "key": "2bd0d93c3bdcaaed10fb3c8f9cd3ea30",
+  "sha256": "8d843548ccfa8659ada9269c680886cc904be0ef41e363f5e36e2960ba9559d4",
   "slot": "sentence",
-  "text": "Understanding is when you can say their side and they do not correct you"
+  "text": "Her understanding of the argument was better than mine."
  },
  "B2U32S-32-sentence.mp3": {
-  "bytes": 49781,
-  "key": "8d91d73519d12d858f5e87fa154b141e",
-  "sha256": "d367ef46f03a8cf6033abf5613a79536fe659c0766eeb244ea5b54c9fd7eaea3",
+  "bytes": 50617,
+  "key": "c28db084ea08a21ceaddb1c7fea5812f",
+  "sha256": "17abe063cd74eee0d47dfec219f7c3e9a090e733ba2f8c7f21a8ca6cba10cb18",
   "slot": "sentence",
-  "text": "They broke up twice and the second time it was about a car"
+  "text": "They broke up twice and the second time it was about a car."
  },
  "B2U32S-33-sentence.mp3": {
-  "bytes": 50199,
-  "key": "24d49b7be9289f6bc742284ade53b676",
-  "sha256": "482976af2c693b3e99bd669a5aed820ba58e8446fb7f2e6d53b05518df895882",
+  "bytes": 51453,
+  "key": "a0864db82d42aa8ca8cd4a2f05f966fe",
+  "sha256": "8976d9a405301257217f9df19f2c6fa4db8dcb7e0f203b21c917b172fefffbaa",
   "slot": "sentence",
-  "text": "I was put out by the message, and I said so the next day"
+  "text": "I was put out by the message, and I said so the next day."
  },
  "B2U32S-4-sentence.mp3": {
-  "bytes": 41839,
-  "key": "db353537464bd9c264c56ae49dbfe511",
-  "sha256": "082666d75960ec6c5adb24bb63bf0ed5b98ebaaea567a342255425581dd9abfa",
+  "bytes": 42675,
+  "key": "3a23823d250dad75ee22b702d21fcb71",
+  "sha256": "8608ee8a5cd52dc89fa517e3c297cafcc0e4f5a3dad7d04f7846bcbfc089785c",
   "slot": "sentence",
-  "text": "I reacted to the tone and not to the sentence"
+  "text": "I reacted to the tone and not to the sentence."
  },
  "B2U32S-5-sentence.mp3": {
-  "bytes": 49781,
-  "key": "d09fb3f54f3f0b6c9baabd5cbb9d8cb0",
-  "sha256": "0cdcc7781ef0db93cbf55b7519fbc78f81858f983bb37a2f84fe333f3e036009",
+  "bytes": 51453,
+  "key": "af03194daadc3e79a1b91f72b6b9e0a1",
+  "sha256": "6b4dacf9d6cffbb8ec394babc9670aabab47b3726946eccfafd8642c4bef376c",
   "slot": "sentence",
-  "text": "Her reaction was the one I would have had, which made it worse"
+  "text": "Her reaction was the one I would have had, which made it worse."
  },
  "B2U32S-6-sentence.mp3": {
-  "bytes": 48109,
-  "key": "845d01bfe87500723959151bdd79a809",
-  "sha256": "af9eed747f5ae9f18f661aefbc40e5b0b1240f664fc21eab4200b6d3c5acefb2",
+  "bytes": 48945,
+  "key": "3b2de2b34eed2a48c1cae7ce52bb443f",
+  "sha256": "620fda00b445446b11b5127b44a7824807c244a3427269a1d2f294bbed5d1391",
   "slot": "sentence",
-  "text": "His pride lasted three days and cost him two of them"
+  "text": "His pride lasted three days and cost him two of them."
  },
  "B2U32S-7-sentence.mp3": {
   "bytes": 71097,
-  "key": "c5f6a5f95f946005729340c15d2f7870",
-  "sha256": "5c45aa208eb373c0517a40dd94f2fc5fa775994ddeb10c50caff323f5d0b0fab",
+  "key": "f853ef9abb8054091441b8195beb0a35",
+  "sha256": "cda054693ed8f579329ff2ccdaff6b75782f520a0aae2db18f47c12afbeddc7e",
   "slot": "sentence",
-  "text": "Calling someone selfish is usually the shortest way to end the conversation"
+  "text": "Calling someone selfish is usually the shortest way to end the conversation."
  },
  "B2U32S-8-sentence.mp3": {
   "bytes": 69843,
@@ -917,10 +917,10 @@
   "text": "To forgive is not to forget; it is deciding not to bring it up again."
  },
  "B2U32S-9-sentence.mp3": {
-  "bytes": 43093,
-  "key": "f8ad18840aa0e4520f3ddaf9eb463820",
-  "sha256": "ac98f04c6c56a4af713c148c08df8e578127fd5bb3b1fbb16244d1bfddb45e2b",
+  "bytes": 43929,
+  "key": "f246389b793ee4f38278e8d722af4a97",
+  "sha256": "e500dd4ca492287d4e10a46550fae642fa4bd58da79837c5e8ea39e112867a0c",
   "slot": "sentence",
-  "text": "A sincere apology names the thing it is for"
+  "text": "A sincere apology names the thing it is for."
  }
 }

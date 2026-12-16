@@ -182,7 +182,7 @@ export const B2U12 = [
         "unit": "B2U12",
         "en": "budget",
         "pos": "صفة",
-        "sense": "cheap enough for a fixed plan",
+        "sense": "cheap, at the lowest end of the price range",
         "ex_en": "We booked a budget hotel and put the difference into the tickets.",
         "ex_ar": "حجزنا فندقًا اقتصاديًا ووضعنا الفرق في التذاكر.",
         "section": "B2U12S3",

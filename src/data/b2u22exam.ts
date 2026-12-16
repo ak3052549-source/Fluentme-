@@ -38,7 +38,7 @@ export const B2U22_EXAM = [
             "redundant"
         ],
         "answer": 0,
-        "why": "Illegal here means against the law that protects a union representative from being dismissed before the others."
+        "why": "Illegal here means against the law: nobody may be dismissed for joining a union."
     },
     {
         "kind": "word",

@@ -27,7 +27,7 @@ export const B2U2_EXAM = [
             "vacant"
         ],
         "answer": 0,
-        "why": "Extensive covers a large area, which a small patch does not.",
+        "why": "Extensive means covering a large area, which fits every room, the roof and the garden wall.",
         "asked": true
     },
     {
