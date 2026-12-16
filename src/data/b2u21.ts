@@ -259,7 +259,7 @@ export const B2U21 = [
         "unit": "B2U21",
         "en": "silence",
         "pos": "اسم",
-        "sense": "the pause that says more than the answer",
+        "sense": "a period with no sound or no answer",
         "ex_en": "The silence lasted four seconds and the interviewer let it last.",
         "ex_ar": "استمرّ الصمت أربع ثوانٍ وتركه المحاوِر يستمر.",
         "section": "B2U21S4",

@@ -160,7 +160,7 @@ export const B2U27 = [
         "unit": "B2U27",
         "en": "nod",
         "pos": "اسم",
-        "sense": "the small movement of the head that means yes or now",
+        "sense": "a small movement of the head that means yes, or tells someone to go ahead",
         "ex_en": "Her nod is the cue, and her hand is the warning before it.",
         "ex_ar": "الإيماءة هي الإشارة، ويدها الإنذار قبلها.",
         "section": "B2U27S3",

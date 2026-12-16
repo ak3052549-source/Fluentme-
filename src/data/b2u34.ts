@@ -204,7 +204,7 @@ export const B2U34 = [
         "unit": "B2U34",
         "en": "confession",
         "pos": "اسم",
-        "sense": "the words that come after the silence",
+        "sense": "a statement admitting that you did something wrong",
         "ex_en": "The confession was two words long and ended the case.",
         "ex_ar": "كان الاعتراف كلمتين وأنهى القضية.",
         "section": "B2U34S3",

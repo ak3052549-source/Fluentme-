@@ -314,7 +314,7 @@ export const B2U31 = [
         "unit": "B2U31",
         "en": "beginner",
         "pos": "اسم",
-        "sense": "the class where nobody is watching anybody",
+        "sense": "someone who has just started to learn something",
         "ex_en": "The beginner class is the only one where the back row is the best place.",
         "ex_ar": "صف المبتدئين هو الوحيد الذي يكون فيه الصف الأخير أفضل مكان.",
         "section": "B2U31S5",

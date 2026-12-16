@@ -314,7 +314,7 @@ export const B2U28 = [
         "unit": "B2U28",
         "en": "statue",
         "pos": "اسم",
-        "sense": "the person made in stone",
+        "sense": "a figure of a person or animal made from stone or metal",
         "ex_en": "The statue was moved twice and nobody remembers why.",
         "ex_ar": "نُقل التمثال مرتين ولا أحد يتذكر لماذا.",
         "section": "B2U28S5",

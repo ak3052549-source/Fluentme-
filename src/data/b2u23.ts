@@ -204,7 +204,7 @@ export const B2U23 = [
         "unit": "B2U23",
         "en": "irresponsible",
         "pos": "صفة",
-        "sense": "the opposite, and it costs somebody a shift",
+        "sense": "not thinking about the results of what you do",
         "ex_en": "Leaving the keys in the door is not a mistake, it is irresponsible.",
         "ex_ar": "ترك المفاتيح في الباب ليس خطأً، بل تصرّف غير مسؤول.",
         "section": "B2U23S3",
