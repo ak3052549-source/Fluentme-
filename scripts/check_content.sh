@@ -35,6 +35,7 @@ for t in \
     card_line_arabic_test \
     shadda_test \
     colloquial_test \
+    speaker_gender_test \
     markdown_markup_test \
     exam_count_test \
     pattern_target_test \

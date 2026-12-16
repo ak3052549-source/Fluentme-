@@ -52,7 +52,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Call in the deputy and let him decide. You can delegate the call to him and still stop a delivery.",
-                "ar": "اتصلي بالنائب ودعيه يقرّر. تستطيعين أن تفوّضي المكالمة إليه وأن توقفي توصيلًا في الوقت نفسه."
+                "ar": "اتصل بالنائب ودعه يقرّر. تستطيع أن تفوّض المكالمة إليه وأن توقف توصيلًا في الوقت نفسه."
             },
             {
                 "who": "B",

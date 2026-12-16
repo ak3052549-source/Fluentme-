@@ -255,7 +255,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You tell my news before I do.",
-                "ar": "أنتِ تخبرين بأخباري قبلي."
+                "ar": "أنتَ تخبر بأخباري قبلي."
             },
             {
                 "who": "B",

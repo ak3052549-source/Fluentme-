@@ -67,7 +67,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Will I be the only one taking it?",
-                "ar": "هل أكون الوحيدة التي تأخذه؟"
+                "ar": "هل أكون الوحيد الذي يأخذه؟"
             },
             {
                 "who": "A",
@@ -250,7 +250,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I am quiet because I cannot breathe and count at the same time.",
-                "ar": "أنا هادئة لأنني لا أستطيع التنفس والعدّ في الوقت نفسه."
+                "ar": "أنا هادئ لأنني لا أستطيع التنفس والعدّ في الوقت نفسه."
             },
             {
                 "who": "A",

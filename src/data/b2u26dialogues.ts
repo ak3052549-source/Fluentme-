@@ -206,7 +206,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then you will be terrible in company, which is sociable, and cheaper than a cinema.",
-                "ar": "إذن ستكون سيئًا في صحبة، وهذا اجتماعي، وأرخص من السينما."
+                "ar": "إذن ستكونين سيئة في صحبة، وهذا اجتماعي، وأرخص من السينما."
             },
             {
                 "who": "A",
@@ -245,7 +245,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You say that every Thursday, and every Saturday you are in the car by nine.",
-                "ar": "تقولين ذلك كل خميس، وكل سبت تكونين في السيارة قبل التاسعة."
+                "ar": "تقول ذلك كل خميس، وكل سبت تكون في السيارة قبل التاسعة."
             },
             {
                 "who": "B",
@@ -280,7 +280,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The barbecue is at four, which is not morning, so that one survives, and at four I am talkative.",
-                "ar": "الشواء في الرابعة، وهذا ليس صباحًا، فهو ينجو، وفي الرابعة أكون ثرثارة."
+                "ar": "الشواء في الرابعة، وهذا ليس صباحًا، فهو ينجو، وفي الرابعة أكون ثرثارًا."
             },
             {
                 "who": "A",
