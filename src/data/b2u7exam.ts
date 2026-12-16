@@ -30,7 +30,7 @@ export const B2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is flour, not sugar, so the bakery is closed.",
+        "prompt": "There was a ___ of flour all winter, so the bakery closed.",
         "options": [
             "shortage",
             "storage",

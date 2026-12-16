@@ -293,8 +293,8 @@ export const B2U7 = [
         "en": "shortage",
         "pos": "اسم",
         "sense": "a time when there is not enough of something",
-        "ex_en": "The shortage is milk, not bread.",
-        "ex_ar": "النقص في الحليب، لا الخبز.",
+        "ex_en": "The shortage is of milk, not of bread.",
+        "ex_ar": "النقص في الحليب، لا في الخبز.",
         "section": "B2U7S4",
         "src": "open-profile-selection"
     },
