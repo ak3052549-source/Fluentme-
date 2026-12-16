@@ -26,8 +26,8 @@ export const B2U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "There is a fault on the line ahead.",
-                "ar": "هناك عطل في الخط أمامنا."
+                "en": "There is a fault in the transmission of the train ahead.",
+                "ar": "هناك عطل في ناقل الحركة في القطار أمامنا."
             },
             {
                 "who": "A",
@@ -170,8 +170,8 @@ export const B2U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The screen indicates the closure and not the way round it.",
-                "ar": "الشاشة تبيّن الإغلاق لا الطريق حوله."
+                "en": "The screen indicates the closure, and the missing sign is nobody's job.",
+                "ar": "الشاشة تبيّن الإغلاق، واللافتة المفقودة ليست مسؤولية أحد."
             },
             {
                 "who": "A",
@@ -239,8 +239,8 @@ export const B2U25_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The crossing is running and the sea is stormy.",
-                "ar": "العبّارة تعمل والبحر عاصف."
+                "en": "The crossing is running, but a snowstorm is coming and the sea is stormy.",
+                "ar": "العبّارة تعمل، لكن عاصفة ثلجية قادمة والبحر عاصف."
             },
             {
                 "who": "A",
@@ -294,8 +294,8 @@ export const B2U25_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Fortunately I have nowhere to be tonight.",
-                "ar": "لحسن الحظ ليس عليّ أن أكون في مكان الليلة."
+                "en": "Fortunately I have nowhere to be tonight, so an overnight wait is possible.",
+                "ar": "لحسن الحظ ليس عليّ أن أكون في مكان الليلة، فانتظار ليل كامل ممكن."
             },
             {
                 "who": "B",
@@ -304,8 +304,8 @@ export const B2U25_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Not calm. Anxious, and quietly.",
-                "ar": "لست هادئًا. قلق، وبهدوء."
+                "en": "Not calm. I wait anxiously, and quietly.",
+                "ar": "لست هادئًا. أنتظر بقلق، وبهدوء."
             },
             {
                 "who": "B",
@@ -324,13 +324,13 @@ export const B2U25_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That is the whole story of this week.",
-                "ar": "هذه قصة هذا الأسبوع كلها."
+                "en": "That is the whole story of this week, and my annoyance is with the door.",
+                "ar": "هذه قصة هذا الأسبوع كلها، وانزعاجي من الباب."
             },
             {
                 "who": "B",
-                "en": "The anger came after the panic, and the anger was fair.",
-                "ar": "جاء الغضب بعد الذعر، وكان الغضب عادلًا."
+                "en": "The anger came after the panic, and one man began to threaten the staff.",
+                "ar": "جاء الغضب بعد الذعر، وبدأ رجل يهدد الموظفين."
             },
             {
                 "who": "A",

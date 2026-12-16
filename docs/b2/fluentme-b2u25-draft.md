@@ -112,7 +112,7 @@ _Monday, a platform, and a train that has not moved for forty minutes._
 1. Rami: We have not moved for forty minutes and the board says on time. | لم نتحرّك أربعين دقيقة واللوحة تقول في الموعد.
 2. Conductor: The board is wrong. | اللوحة مخطئة.
 3. Rami: Then say what is right. | إذن قل ما هو صحيح.
-4. Conductor: There is a fault on the line ahead. | هناك عطل في الخط أمامنا.
+4. Conductor: There is a fault in the transmission of the train ahead. | هناك عطل في ناقل الحركة في القطار أمامنا.
 5. Rami: My connection leaves at nine. | مواصلتي تنطلق التاسعة.
 6. Conductor: The nine o'clock departs from four, and four is closed. | قطار التاسعة ينطلق من الرابع، والرابع مغلق.
 7. Rami: So the connection is gone. | إذن المواصلة ذهبت.
@@ -143,7 +143,7 @@ _Tuesday, a car, a closed road, and a sign that has not been changed._
 8. Rami: If they had printed the diversion, I would know where I am. | لو أنهم طبعوا التحويلة لعرفت أين أنا.
 9. Salma: Nobody prints anything. They indicate it on a screen. | لا أحد يطبع شيئًا. يشيرون إليه على شاشة.
 10. Rami: And the screen? | والشاشة؟
-11. Salma: The screen indicates the closure and not the way round it. | الشاشة تبيّن الإغلاق لا الطريق حوله.
+11. Salma: The screen indicates the closure, and the missing sign is nobody's job. | الشاشة تبيّن الإغلاق، واللافتة المفقودة ليست مسؤولية أحد.
 12. Rami: Then we navigate by the sun. | إذن نهتدي بالشمس.
 13. Salma: Fog by four, according to the weather forecast. | ضباب الرابعة، وفق نشرة الطقس.
 14. Rami: Then we navigate by the last sign that was right. | إذن نهتدي بآخر لافتة كانت صحيحة.
@@ -159,7 +159,7 @@ _Tuesday, a car, a closed road, and a sign that has not been changed._
 _Wednesday, a crossing in weather, and a queue at a desk that has decided nothing._
 
 1. Rami: Is the crossing running? | هل العبّارة تعمل؟
-2. Staff: The crossing is running and the sea is stormy. | العبّارة تعمل والبحر عاصف.
+2. Staff: The crossing is running, but a snowstorm is coming and the sea is stormy. | العبّارة تعمل، لكن عاصفة ثلجية قادمة والبحر عاصف.
 3. Rami: What does stormy mean here? | وماذا تعني عاصف هنا؟
 4. Staff: It means two hours instead of one. | تعني ساعتين بدلًا من واحدة.
 5. Rami: And the vouchers? | والقسائم؟
@@ -170,14 +170,14 @@ _Wednesday, a crossing in weather, and a queue at a desk that has decided nothin
 10. Staff: The forecast said stormy and not this stormy. | قالت النشرة عاصفًا لا بهذه العاصفة.
 11. Rami: So the delay is unfortunate and the queue is the answer. | إذن التأخير مؤسف والطابور هو الجواب.
 12. Staff: The queue is the answer until the ferry comes. | الطابور هو الجواب حتى يأتي القارب.
-13. Rami: Fortunately I have nowhere to be tonight. | لحسن الحظ ليس عليّ أن أكون في مكان الليلة.
+13. Rami: Fortunately I have nowhere to be tonight, so an overnight wait is possible. | لحسن الحظ ليس عليّ أن أكون في مكان الليلة، فانتظار ليل كامل ممكن.
 14. Staff: Then you are the only calm person here. | إذن أنت الشخص الهادئ الوحيد هنا.
-15. Rami: Not calm. Anxious, and quietly. | لست هادئًا. قلق، وبهدوء.
+15. Rami: Not calm. I wait anxiously, and quietly. | لست هادئًا. أنتظر بقلق، وبهدوء.
 16. Staff: The panic was at eleven, when they evacuated the hall. | كان الذعر الحادية عشرة، حين أخلَوا القاعة.
 17. Rami: Why did they evacuate it? | ولماذا أخلَوها؟
 18. Staff: A door would not close. One door. | باب لم يُغلق. باب واحد.
-19. Rami: That is the whole story of this week. | هذه قصة هذا الأسبوع كلها.
-20. Staff: The anger came after the panic, and the anger was fair. | جاء الغضب بعد الذعر، وكان الغضب عادلًا.
+19. Rami: That is the whole story of this week, and my annoyance is with the door. | هذه قصة هذا الأسبوع كلها، وانزعاجي من الباب.
+20. Staff: The anger came after the panic, and one man began to threaten the staff. | جاء الغضب بعد الذعر، وبدأ رجل يهدد الموظفين.
 21. Rami: And now? | والآن؟
 22. Staff: Now everybody is desperate and the boat is boarding, which is the same thing on time. | الآن الجميع يائس والقارب يُقلع، وهذا الشيء نفسه في الموعد.
 

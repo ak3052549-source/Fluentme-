@@ -1814,13 +1814,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D169: [
         { q: "In Listening 2, why is the sign stale?", options: ["The works ran over by two hours and nobody changed it.", "The sign was stolen overnight.", "The diversion was cancelled.", "The crossroads moved."], answer: 0, why: "\"The works ran over by two hours, which is why the sign is stale.\"" },
-        { q: "What does the screen show?", options: ["The closure, not the way round it.", "The way round, not the closure.", "Both the closure and the diversion.", "Nothing at all."], answer: 0, why: "\"The screen indicates the closure and not the way round it.\"" },
+        { q: "What does the screen show?", options: ["The closure, not the way round it.", "The way round, not the closure.", "Both the closure and the diversion.", "Nothing at all."], answer: 0, why: "\"The screen indicates the closure, and the missing sign is nobody's job.\"" },
         { q: "What does the village cost them?", options: ["Ten minutes and one photograph.", "Forty minutes and fuel.", "A toll and a delay.", "Nothing; they pass through."], answer: 0, why: "\"it costs ten minutes and one photograph.\"" },
     ],
     D170: [
         { q: "In Listening 3, why did the vouchers run out?", options: ["The company did not anticipate a storm this size.", "The desk gave them to the wrong queue.", "The boat took more passengers than usual.", "The vouchers expired at noon by rule."], answer: 0, why: "\"The company did not anticipate the storm.\"" },
         { q: "Why was the hall evacuated?", options: ["A door would not close.", "The boat was boarding.", "The queue was too long.", "The storm broke a window."], answer: 0, why: "\"A door would not close. One door.\"" },
-        { q: "How does Rami describe himself?", options: ["Anxious, and quietly.", "Calm and patient.", "Angry and fair.", "Desperate like everyone else."], answer: 0, why: "\"Not calm. Anxious, and quietly.\"" },
+        { q: "How does Rami describe himself?", options: ["Anxious, and quietly.", "Calm and patient.", "Angry and fair.", "Desperate like everyone else."], answer: 0, why: "\"Not calm. I wait anxiously, and quietly.\"" },
     ],
 };
 
