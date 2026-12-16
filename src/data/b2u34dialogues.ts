@@ -87,7 +87,7 @@ export const B2U34_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You deserve the wait. The bag may still disappoint you.",
-                "ar": "أنت تستحق الانتظار. قد تخيّبك الحقيبة مع ذلك."
+                "ar": "أنتِ تستحقين الانتظار. قد تخيّبك الحقيبة مع ذلك."
             },
             {
                 "who": "A",
@@ -270,7 +270,7 @@ export const B2U34_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It wants to know how it was lost, and people lie in that line.",
-                "ar": "تريد أن تعرف كيف ضاع، والناس يكذبون في ذلك السطر."
+                "ar": "تريدين أن تعرفي كيف ضاع، والناس يكذبون في ذلك السطر."
             },
             {
                 "who": "A",

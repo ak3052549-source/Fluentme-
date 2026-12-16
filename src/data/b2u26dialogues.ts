@@ -290,7 +290,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "We could browse the market, and you could bring the camera and call it photography.",
-                "ar": "يمكننا أن نتجول في السوق، ويمكنك أن تحضر الكاميرا وتسمّيه تصويرًا."
+                "ar": "يمكننا أن نتجول في السوق، ويمكنك أن تحضري الكاميرا وتسمّيه تصويرًا."
             },
             {
                 "who": "A",

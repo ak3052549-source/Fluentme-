@@ -186,7 +186,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You did need to wait three weeks. The tissue was not ready and the exercises would have set you back.",
-                "ar": "كان عليك أن تنتظر ثلاثة أسابيع. النسيج لم يكن جاهزًا والتمارين كانت سترجعك إلى الوراء."
+                "ar": "كان عليك أن تنتظري ثلاثة أسابيع. النسيج لم يكن جاهزًا والتمارين كانت سترجعك إلى الوراء."
             },
             {
                 "who": "A",
@@ -206,7 +206,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Motivation is a plan. Write the six weeks on the wall and tick the days, and do not let one bad morning discourage you.",
-                "ar": "الحماس خطة. اكتب الأسابيع الستة على الحائط وأشّر الأيام، ولا تدع صباحًا سيئًا يُثبطك."
+                "ar": "الحماس خطة. اكتبي الأسابيع الستة على الحائط وأشّري الأيام، ولا تدعي صباحًا سيئًا يُثبطك."
             },
             {
                 "who": "A",

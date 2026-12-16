@@ -245,7 +245,7 @@ export const B2U36_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Start with the helmet on the table.",
-                "ar": "ابدأ بالخوذة على الطاولة."
+                "ar": "ابدئي بالخوذة على الطاولة."
             },
             {
                 "who": "A",

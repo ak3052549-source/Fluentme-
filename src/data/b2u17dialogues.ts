@@ -269,7 +269,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then put the lining in the same paper as the restriction.",
-                "ar": "إذن ضع التبطين في الورقة نفسها مع القيد."
+                "ar": "إذن ضعي التبطين في الورقة نفسها مع القيد."
             },
             {
                 "who": "A",
@@ -329,7 +329,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then put money in it this year, not next.",
-                "ar": "إذن ضع مالًا فيها هذه السنة لا القادمة."
+                "ar": "إذن ضعي مالًا فيها هذه السنة لا القادمة."
             },
             {
                 "who": "A",

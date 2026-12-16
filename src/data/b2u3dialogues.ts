@@ -294,7 +294,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Agreed. I was reluctant to raise it with you because you had been so easy about everything.",
-                "ar": "موافق. كنت متردّدة في طرحه معك لأنك كنت متساهلًا في كل شيء."
+                "ar": "موافق. كنت مترددًا في طرحه معك لأنك كنت متساهلًا في كل شيء."
             },
             {
                 "who": "A",

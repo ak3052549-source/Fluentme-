@@ -37,7 +37,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then say what actually happened, because I have my own version.",
-                "ar": "قل ما حدث فعلًا، لأن عندي روايتي."
+                "ar": "قولي ما حدث فعلًا، لأن عندي روايتي."
             },
             {
                 "who": "A",
@@ -67,7 +67,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You reacted. I would have reacted worse.",
-                "ar": "أنت ردَدت. وكنت سأردّ أسوأ."
+                "ar": "أنتِ ردَدتِ. وكنت سأردّ أسوأ."
             },
             {
                 "who": "A",
@@ -136,7 +136,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Better. Say what you said.",
-                "ar": "أفضل. قل ما قلته."
+                "ar": "أفضل. قولي ما قلته."
             },
             {
                 "who": "A",
@@ -186,7 +186,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I want you to say it to them in a way that leaves me my dignity.",
-                "ar": "أريدك أن تقولها لهم بطريقة تترك لي كرامتي."
+                "ar": "أريدك أن تقوليها لهم بطريقة تترك لي كرامتي."
             },
             {
                 "who": "A",
@@ -196,7 +196,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Say what you got wrong, not who was right.",
-                "ar": "قل ما أخطأت فيه، لا من كان على حق."
+                "ar": "قولي ما أخطأت فيه، لا من كان على حق."
             },
             {
                 "who": "A",
@@ -216,7 +216,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then say that on Monday to the room, and we are finished.",
-                "ar": "إذن قل ذلك الاثنين للغرفة، وننتهي."
+                "ar": "إذن قولي ذلك الاثنين للغرفة، وننتهي."
             },
             {
                 "who": "A",

@@ -166,7 +166,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It is. The candidates would rather you stayed at home.",
-                "ar": "نعم. المرشحون يفضّلون أن تبقى في بيتك."
+                "ar": "نعم. المرشحون يفضّلون أن تبقي في بيتك."
             },
             {
                 "who": "A",
@@ -216,7 +216,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then you are the voter the candidates are afraid of.",
-                "ar": "إذن أنت الناخب الذي يخافه المرشحون."
+                "ar": "إذن أنتِ الناخب الذي يخافه المرشحون."
             },
             {
                 "who": "A",
@@ -260,7 +260,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then it should say a room with a roof, and people would vote for a room.",
-                "ar": "إذن يجب أن تقول غرفة بسقف، والناس سيصوّتون لغرفة."
+                "ar": "إذن يجب أن تقولي غرفة بسقف، والناس سيصوّتون لغرفة."
             },
             {
                 "who": "A",
@@ -340,7 +340,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then put the clerk in the sentence, and you will have my vote, and we can work out the cost before Friday.",
-                "ar": "إذن ضع الكاتب في الجملة، وسيكون لك صوتي، ويمكننا حساب التكلفة قبل الجمعة."
+                "ar": "إذن ضعي الكاتب في الجملة، وسيكون لك صوتي، ويمكننا حساب التكلفة قبل الجمعة."
             }
         ]
     }

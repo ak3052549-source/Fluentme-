@@ -107,7 +107,7 @@ export const B2U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Take the ticket and keep it, because the coach asks for it twice.",
-                "ar": "خذ التذكرة واحفظها، لأن الحافلة تطلبها مرتين."
+                "ar": "خذي التذكرة واحفظها، لأن الحافلة تطلبها مرتين."
             }
         ]
     },
@@ -300,7 +300,7 @@ export const B2U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then you are the only calm person here.",
-                "ar": "إذن أنت الشخص الهادئ الوحيد هنا."
+                "ar": "إذن أنتِ الشخص الهادئ الوحيد هنا."
             },
             {
                 "who": "A",

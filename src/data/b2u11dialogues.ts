@@ -340,7 +340,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You sign, and I witness it. The agreement is renewed in March either way.",
-                "ar": "أنت توقّع، وأنا أشهد عليه. والاتفاق يُجدَّد في مارس على أي حال."
+                "ar": "أنتِ توقّعين، وأنا أشهد عليه. والاتفاق يُجدَّد في مارس على أي حال."
             }
         ]
     }

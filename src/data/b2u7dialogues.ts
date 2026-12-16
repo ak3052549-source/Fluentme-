@@ -280,7 +280,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Call them. They contributed the same amount last Saturday.",
-                "ar": "اتصل بهم. لقد ساهموا بالمقدار نفسه السبت الماضي."
+                "ar": "اتصلي بهم. لقد ساهموا بالمقدار نفسه السبت الماضي."
             },
             {
                 "who": "A",

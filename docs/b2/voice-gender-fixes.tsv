@@ -1,55 +1,17 @@
 # Dialogue	Line
 # The Arabic still treats a speaker as the gender the voice is not.
 # This list may only shrink: an offending line not on it fails the test.
-D104	12
+# The eleven left are believed to be false positives of the second-person rule:
+# dual forms, third-person verbs after أن, and impersonal you. Each needs a reading
+# before it is removed, which is why they are listed rather than deleted.
 D104	20
-D108	12
-D108	2
-D116	10
-D122	9
 D124	11
 D124	17
-D128	22
-D133	21
 D139	11
-D141	20
-D142	19
-D142	7
 D144	4
-D146	20
-D146	8
-D147	16
-D147	20
-D149	14
-D149	22
-D154	19
-D166	18
-D168	20
-D170	14
-D173	12
 D174	4
-D176	4
-D178	6
-D181	14
-D181	18
 D181	4
-D184	10
-D184	20
-D185	22
-D185	6
-D186	13
-D189	12
-D189	6
 D190	14
-D190	16
-D190	20
-D190	4
-D195	16
 D196	10
-D197	8
-D199	6
-D203	2
 D96	14
-D96	22
-D97	4
 D98	16

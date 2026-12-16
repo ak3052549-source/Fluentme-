@@ -275,7 +275,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Put the limit in writing.",
-                "ar": "ضع الحدّ كتابةً."
+                "ar": "ضعي الحدّ كتابةً."
             },
             {
                 "who": "A",

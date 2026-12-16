@@ -225,7 +225,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "C",
                 "en": "July is a better month for a shop on that street. Ask anyone.",
-                "ar": "يوليو شهر أفضل لمتجر في ذلك الشارع. اسأل أي أحد."
+                "ar": "يوليو شهر أفضل لمتجر في ذلك الشارع. اسألي أي أحد."
             }
         ]
     },

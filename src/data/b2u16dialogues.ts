@@ -106,7 +106,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Write the alert in Arabic and English, and I will read both.",
-                "ar": "اكتب التنبيه بالعربية والإنجليزية، وسأقرأ الاثنين."
+                "ar": "اكتبي التنبيه بالعربية والإنجليزية، وسأقرأ الاثنين."
             }
         ]
     },
@@ -150,7 +150,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Nine. Go.",
-                "ar": "التاسعة. ابدأ."
+                "ar": "التاسعة. ابدئي."
             },
             {
                 "who": "A",
@@ -210,7 +210,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Write what happened, in one line, in both languages.",
-                "ar": "اكتب ما حدث، في سطر واحد، باللغتين."
+                "ar": "اكتبي ما حدث، في سطر واحد، باللغتين."
             },
             {
                 "who": "A",

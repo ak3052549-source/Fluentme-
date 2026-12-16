@@ -17,7 +17,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Certainly. Are you eligible for the reduced fee, or will you pay the full amount?",
-                "ar": "بالتأكيد. هل أنت مستوفٍ لشروط الرسم المخفّض أم ستدفع المبلغ الكامل؟"
+                "ar": "بالتأكيد. هل أنتِ مستوفية لشروط الرسم المخفّض أم ستدفعين المبلغ الكامل؟"
             },
             {
                 "who": "A",
@@ -67,7 +67,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Here it is. The fee is affordable if you pay in four instalments, but read the clause about refunds.",
-                "ar": "تفضّل. الرسم في متناول الميزانية إن دفعت على أربعة أقساط، لكن اقرأ البند الخاص بالاسترداد."
+                "ar": "تفضّل. الرسم في متناول الميزانية إن دفعتِ على أربعة أقساط، لكن اقرئي البند الخاص بالاسترداد."
             },
             {
                 "who": "A",

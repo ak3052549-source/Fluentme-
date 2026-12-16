@@ -251,7 +251,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I was terrified and I got the part, which proves nothing.",
-                "ar": "كنت مرعوبة وحصلت على الدور، وهذا لا يثبت شيئًا."
+                "ar": "كنت مرعوبًا وحصلت على الدور، وهذا لا يثبت شيئًا."
             },
             {
                 "who": "A",

@@ -145,7 +145,7 @@ export const B2U35_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And what are you doing?",
-                "ar": "وأنت ماذا تفعلين؟"
+                "ar": "وأنتِ ماذا تفعلين؟"
             },
             {
                 "who": "A",

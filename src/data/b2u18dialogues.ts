@@ -86,7 +86,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Say that on the phone, and they will send the right engineer first time.",
-                "ar": "قل ذلك على الهاتف، وسيرسلون الفنّي الصحيح من أول مرة."
+                "ar": "قولي ذلك على الهاتف، وسيرسلون الفنّي الصحيح من أول مرة."
             },
             {
                 "who": "A",
@@ -106,7 +106,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then write one email with all of it, and put the breakdown in the first line.",
-                "ar": "إذن اكتب بريدًا واحدًا فيه كل ذلك، وضع العطل الكبير في السطر الأول."
+                "ar": "إذن اكتبي بريدًا واحدًا فيه كل ذلك، وضعي العطل الكبير في السطر الأول."
             }
         ]
     },
@@ -299,7 +299,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Good. Now write the second one with the dates in it, because the dates are the proof.",
-                "ar": "جيد. اكتب الآن الثانية وفيها التواريخ، لأن التواريخ هي الدليل."
+                "ar": "جيد. اكتبي الآن الثانية وفيها التواريخ، لأن التواريخ هي الدليل."
             },
             {
                 "who": "A",
@@ -339,7 +339,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Write the dates, not the feelings. Four calls, four dates, one appointment that did not happen.",
-                "ar": "اكتب التواريخ لا المشاعر. أربع مكالمات، أربعة تواريخ، وموعد لم يحدث."
+                "ar": "اكتبي التواريخ لا المشاعر. أربع مكالمات، أربعة تواريخ، وموعد لم يحدث."
             }
         ]
     }

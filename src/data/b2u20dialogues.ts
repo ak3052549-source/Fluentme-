@@ -210,7 +210,7 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Write the correction before the story, not after.",
-                "ar": "اكتب التصحيح قبل الخبر لا بعده."
+                "ar": "اكتبي التصحيح قبل الخبر لا بعده."
             },
             {
                 "who": "A",

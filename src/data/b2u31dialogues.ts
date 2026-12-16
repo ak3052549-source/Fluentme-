@@ -72,7 +72,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "On your first Monday you will be, and by March you will not, because half the room is unfit and the other half was unfit in January.",
-                "ar": "في أول اثنين ستكونين، وبحلول مارس لن تكوني، لأن نصف الغرفة غير لائق والآخر كان غير لائق في يناير."
+                "ar": "في أول اثنين ستكون، وبحلول مارس لن تكون، لأن نصف الغرفة غير لائق والآخر كان غير لائق في يناير."
             },
             {
                 "who": "B",
