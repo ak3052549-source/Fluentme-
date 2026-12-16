@@ -33928,8 +33928,8 @@ var B2U24_DIALOGUES = [
 		"lines": [
 			{
 				"who": "A",
-				"en": "The doorway is eighty centimetres.",
-				"ar": "عرض المدخل ثمانون سنتيمترًا."
+				"en": "The doorway is eighty centimetres, and a wheelchair needs ninety.",
+				"ar": "عرض المدخل ثمانون سنتيمترًا، والكرسي المتحرّك يحتاج تسعين."
 			},
 			{
 				"who": "B",
@@ -33938,13 +33938,13 @@ var B2U24_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The plan is not the door, and the chair is eighty-five.",
-				"ar": "المخطط ليس الباب، والكرسي خمسة وثمانون."
+				"en": "The plan is not the door, and the chair is eighty-five wide.",
+				"ar": "المخطط ليس الباب، والكرسي عرضه خمسة وثمانون."
 			},
 			{
 				"who": "B",
 				"en": "Then the chair does not go in through the front.",
-				"ar": "إذن الكرسي لا يدخل من المقدّمة."
+				"ar": "إذن الكرسي لا يدخل من الأمام."
 			},
 			{
 				"who": "A",
@@ -33963,23 +33963,23 @@ var B2U24_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "There is a ramp at the side.",
-				"ar": "هناك منحدر في الجانب."
+				"en": "There is a slope at the side.",
+				"ar": "هناك منحدر جانبي."
 			},
 			{
 				"who": "A",
-				"en": "The ramp is one in eight. That is a wall for one person pushing.",
-				"ar": "الميل واحد إلى ثمانية. هذا جدار لشخص يدفع."
+				"en": "The slope is one in eight. That is a wall for one person pushing.",
+				"ar": "المنحدر واحد إلى ثمانية. هذا جدار لمن يدفع وحده."
 			},
 			{
 				"who": "B",
 				"en": "One in eight is the regulation.",
-				"ar": "واحد إلى ثمانية هو اللائحة."
+				"ar": "واحد إلى ثمانية هو النظام."
 			},
 			{
 				"who": "A",
 				"en": "One in twelve is the regulation, and one in eight is what is there.",
-				"ar": "واحد إلى اثني عشر هو اللائحة، وواحد إلى ثمانية هو الموجود."
+				"ar": "واحد إلى اثني عشر هو النظام، والموجود واحد إلى ثمانية."
 			},
 			{
 				"who": "B",
@@ -33988,13 +33988,13 @@ var B2U24_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "Look at the door, not the plan.",
-				"ar": "انظر إلى الباب، لا إلى المخطط."
+				"en": "Look at the door, not the plan, and widen the opening before the winter.",
+				"ar": "انظر إلى الباب لا إلى المخطط، ووسّع الفتحة قبل الشتاء."
 			},
 			{
 				"who": "B",
 				"en": "What do you want exactly?",
-				"ar": "وماذا تريدين بالضبط؟"
+				"ar": "ماذا تريدين بالضبط؟"
 			},
 			{
 				"who": "A",
@@ -34004,12 +34004,12 @@ var B2U24_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "The door can be open. The width is a builder.",
-				"ar": "يمكن أن يكون الباب مفتوحًا. أما العرض فبَنّاء."
+				"ar": "الباب يمكن أن يكون مفتوحًا. والعرض يحتاج بنّاء."
 			},
 			{
 				"who": "A",
 				"en": "Then the door this week and the builder this year.",
-				"ar": "إذن الباب هذا الأسبوع والبَنّاء هذا العام."
+				"ar": "إذن الباب هذا الأسبوع والبنّاء هذه السنة."
 			},
 			{
 				"who": "B",
@@ -34019,12 +34019,12 @@ var B2U24_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "That is one promise in two parts, and I am writing both down.",
-				"ar": "هذا وعد واحد في جزأين، وأنا أكتب الاثنين."
+				"ar": "هذا وعد واحد في جزئين، وأنا أكتب الاثنين."
 			},
 			{
 				"who": "B",
 				"en": "Write them down, and send the letter to me, not the office.",
-				"ar": "اكتبيهما، وأرسلي الرسالة إليّ، لا إلى المكتب."
+				"ar": "اكتبيهما، وأرسلي الخطاب إليّ لا إلى المكتب."
 			}
 		]
 	},
@@ -34038,7 +34038,7 @@ var B2U24_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "The aisle is ninety and the chair is seventy-five.",
-				"ar": "الممرّ تسعون والكرسي خمسة وسبعون."
+				"ar": "الممر تسعون والكرسي خمسة وسبعون."
 			},
 			{
 				"who": "B",
@@ -34047,8 +34047,8 @@ var B2U24_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "It goes in and it cannot turn.",
-				"ar": "يدخل ولا يستطيع أن يستدير."
+				"en": "It goes in and it cannot turn, because the aisle is narrow at the front.",
+				"ar": "يدخل ولا يستطيع أن يستدير، لأن الممر ضيّق في المقدّمة."
 			},
 			{
 				"who": "B",
@@ -34058,27 +34058,27 @@ var B2U24_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "At the front, which is where the stage is a metre high.",
-				"ar": "في المقدّمة، حيث المسرح علوه متر."
+				"ar": "في المقدّمة، حيث المسرح ارتفاعه متر."
 			},
 			{
 				"who": "B",
 				"en": "The stage has steps at the side.",
-				"ar": "للمسرح درجات في الجانب."
+				"ar": "للمسرح درج جانبي."
 			},
 			{
 				"who": "A",
-				"en": "Eleven stairs at the side, and no ramp.",
-				"ar": "إحدى عشرة درجة في الجانب، ولا منحدر."
+				"en": "Eleven stairs at the side, and no ramp, and a deaf performer cannot hear the cue from there.",
+				"ar": "أحد عشر درجة جانبية، وبلا منحدر، والفنان الأصمّ لا يسمع الإشارة من هناك."
 			},
 			{
 				"who": "B",
 				"en": "The audience comes to watch, not to go up.",
-				"ar": "الجمهور يأتي للمشاهدة، لا للصعود."
+				"ar": "الجمهور يأتي ليشاهد لا ليصعد."
 			},
 			{
 				"who": "A",
-				"en": "Two of the performers use a chair.",
-				"ar": "اثنان من المؤدّين يستخدمان كرسيًا."
+				"en": "Two of the performers use a chair, and one of them is disabled in a way the programme does not mention.",
+				"ar": "اثنان من الفنانين يستخدمان كرسيًا، وأحدهما من ذوي الإعاقة بما لا يذكره البرنامج."
 			},
 			{
 				"who": "B",
@@ -34088,7 +34088,7 @@ var B2U24_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "It is in the programme, which was printed in June.",
-				"ar": "إنه في البرنامج، وقد طُبع في يونيو."
+				"ar": "هو في البرنامج، وقد طُبع في يونيو."
 			},
 			{
 				"who": "B",
@@ -34097,38 +34097,38 @@ var B2U24_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "You move it to the floor and the audience of three hundred cannot see.",
-				"ar": "تنقلونه إلى الأرض وجمهور الثلاث مئة لا يرى."
+				"en": "You move it to the floor and the crowd of three hundred cannot see.",
+				"ar": "تنقله إلى الأرض والحشد، وعدده ثلاثمئة، لا يرى."
 			},
 			{
 				"who": "B",
 				"en": "Then a low stage with a ramp at the side.",
-				"ar": "إذن مسرح منخفض بمنحدر في الجانب."
+				"ar": "إذن مسرح منخفض ومنحدر جانبي."
 			},
 			{
 				"who": "A",
 				"en": "A low stage, a ramp, and the aisle cleared of the two chairs.",
-				"ar": "مسرح منخفض، ومنحدر، والممرّ خالٍ من الكرسيين."
+				"ar": "مسرح منخفض، ومنحدر، والممر خالٍ من الكرسيين."
 			},
 			{
 				"who": "B",
-				"en": "The two chairs are for the sponsors.",
-				"ar": "الكرسيان للرعاة."
+				"en": "The two chairs are for the sponsors, and the sponsors have been supportive of the season.",
+				"ar": "الكرسيان للرعاة، والرعاة داعمون للموسم."
 			},
 			{
 				"who": "A",
-				"en": "The sponsors can sit in row two.",
-				"ar": "يمكن للرعاة الجلوس في الصف الثاني."
+				"en": "The sponsors can sit in row two, the subtitles can go on the screen at the side, and the captions can be switched on for the second half.",
+				"ar": "يمكن للرعاة الجلوس في الصف الثاني، والترجمة المكتوبة على الشاشة الجانبية، والتعليق النصي يمكن تشغيله في الشوط الثاني."
 			},
 			{
 				"who": "B",
-				"en": "You are asking me to move the sponsors.",
-				"ar": "أنت تطلبين مني نقل الرعاة."
+				"en": "You are asking me to move the sponsors and buy a screen.",
+				"ar": "أنت تطلبين مني نقل الرعاة وشراء شاشة."
 			},
 			{
 				"who": "A",
-				"en": "I am asking you to move two chairs one row.",
-				"ar": "أطلب منك نقل كرسيين صفًّا واحدًا."
+				"en": "I am asking you to move two chairs one row, and the screen is a laptop and a projector.",
+				"ar": "أطلب منك نقل كرسيين صفًا واحدًا، والشاشة حاسوب وجهاز عرض."
 			},
 			{
 				"who": "B",
@@ -34137,8 +34137,8 @@ var B2U24_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The echo impairs hearing for the back six rows, and the captions are on a Tuesday.",
-				"ar": "الصدى يضعف السمع في الصفوف الستة الأخيرة، والتعليق المكتوب ليلة ثلاثاء."
+				"en": "The echo impairs hearing for the back six rows, and the elderly in row one lose their eyesight on the small print.",
+				"ar": "الصدى يُضعف السمع في الصفوف الستة الأخيرة، وكبار السن في الصف الأول يفقدون بصرهم على الخط الصغير."
 			}
 		]
 	},
@@ -34161,28 +34161,28 @@ var B2U24_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The person who needs it does not use the internet.",
-				"ar": "الشخص الذي يحتاجها لا يستخدم الإنترنت."
+				"en": "The person who needs it does not use the internet, and her blindness is not the reason.",
+				"ar": "من تحتاجها لا تستخدم الإنترنت، وليس عمىها هو السبب."
 			},
 			{
 				"who": "B",
 				"en": "Then somebody helps them.",
-				"ar": "إذن يساعده أحد."
+				"ar": "إذن يساعدها أحد."
 			},
 			{
 				"who": "A",
 				"en": "That is the answer I get every time, and it is unhelpful.",
-				"ar": "هذا الجواب الذي أحصل عليه كل مرة، وهو غير مفيد."
+				"ar": "هذا الجواب الذي أسمعه كل مرة، وهو غير مفيد."
 			},
 			{
 				"who": "B",
 				"en": "What would be helpful?",
-				"ar": "وما المفيد إذن؟"
+				"ar": "وما المفيد؟"
 			},
 			{
 				"who": "A",
 				"en": "A paper form at this desk, which is where the person already is.",
-				"ar": "استمارة ورقية على هذه المنضدة، حيث الشخص موجود أصلًا."
+				"ar": "استمارة ورقية على هذا المكتب، وهو المكان الذي تقف فيه الشخص أصلًا."
 			},
 			{
 				"who": "B",
@@ -34191,8 +34191,8 @@ var B2U24_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The office upstairs has three.",
-				"ar": "في المكتب بالأعلى ثلاث."
+				"en": "The office upstairs has three, and a helper at this desk can fetch one.",
+				"ar": "المكتب في الأعلى فيه ثلاث، ومساعد على هذا المكتب يستطيع أن يحضر واحدة."
 			},
 			{
 				"who": "B",
@@ -34202,22 +34202,22 @@ var B2U24_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Ask, and while you ask, write the answer on this paper.",
-				"ar": "اسأل، وبينما تسأل، اكتب الجواب على هذه الورقة."
+				"ar": "اسأل، وبينما تسأل اكتب الجواب على هذه الورقة."
 			},
 			{
 				"who": "B",
 				"en": "What answer?",
-				"ar": "أيّ جواب؟"
+				"ar": "أي جواب؟"
 			},
 			{
 				"who": "A",
-				"en": "That staff will accompany a visitor from the door to the seat.",
-				"ar": "أن العاملين سيرافقون الزائر من الباب إلى المقعد."
+				"en": "That staff will accompany a visitor from the door to the seat, and that the support costs nothing.",
+				"ar": "أن الموظفين يرافقون الزائر من الباب إلى المقعد، وأن الدعم بلا مقابل."
 			},
 			{
 				"who": "B",
 				"en": "We do that already.",
-				"ar": "نفعل ذلك أصلًا."
+				"ar": "نحن نفعل ذلك بالفعل."
 			},
 			{
 				"who": "A",
@@ -34231,8 +34231,8 @@ var B2U24_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The sign is the only thing a blind visitor can be told about, and it is wrong.",
-				"ar": "اللافتة هي الشيء الوحيد الذي يمكن إخبار الزائر الكفيف عنه، وهي خاطئة."
+				"en": "The sign is the only thing a blind visitor can be told about, and it leaves them helpless at the door.",
+				"ar": "اللافتة هي الشيء الوحيد الذي يُبلَّغ به الزائر الكفيف، وهي تتركه عاجزًا عند الباب."
 			},
 			{
 				"who": "B",
@@ -34241,8 +34241,8 @@ var B2U24_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "Reprint it with three lines: the door that is open, the desk that is here, and the person who will walk with you.",
-				"ar": "أعد طبعها بثلاثة أسطر: الباب المفتوح، والمنضدة التي هنا، والشخص الذي سيمشي معك."
+				"en": "Reprint it with three lines: the door that is open, the desk that is here, and the person who will step in.",
+				"ar": "أعد طبعها بثلاثة أسطر: الباب المفتوح، والمكتب الذي هنا، والشخص الذي سيتدخّل."
 			},
 			{
 				"who": "B",
@@ -34251,8 +34251,8 @@ var B2U24_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.",
-				"ar": "الإتاحة ليست منحدرًا؛ إنها منحدر مفتوح وشخص يعرف أين هو."
+				"en": "Accessibility is not a ramp; it is a ramp that is open, a person who knows the building, and a manager who will back up the staff at the desk and assist them with the form.",
+				"ar": "إمكانية الوصول ليست منحدرًا؛ إنها منحدر مفتوح، وشخص يعرف المبنى، ومدير يساند الموظفين على المكتب ويساعدهم في الاستمارة."
 			},
 			{
 				"who": "B",
@@ -83749,7 +83749,7 @@ var LISTEN_QUESTIONS = {
 				"The name of the manager."
 			],
 			answer: 0,
-			why: "\"the door that is open, the desk that is here, and the person who will walk with you.\""
+			why: "\"the door that is open, the desk that is here, and the person who will step in.\""
 		},
 		{
 			q: "Why is the online-only form a problem?",
@@ -83771,7 +83771,7 @@ var LISTEN_QUESTIONS = {
 				"A form at the desk."
 			],
 			answer: 0,
-			why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\""
+			why: "\"Accessibility is not a ramp; it is a ramp that is open, a person who knows the building\""
 		}
 	],
 	D195: [
@@ -86400,9 +86400,9 @@ var DLG_AUDIO = {
 	D162: "/assets/D162-DPxYLt96.mp3",
 	D163: "/assets/D163-D74VwUhd.mp3",
 	D164: "/assets/D164-BC3u6TJj.mp3",
-	D165: "/assets/D165-B1fgXM18.mp3",
-	D166: "/assets/D166-B10q-Xt3.mp3",
-	D167: "/assets/D167-kckqXWpu.mp3",
+	D165: "/assets/D165-3HorC2nK.mp3",
+	D166: "/assets/D166-Cj2si6Pb.mp3",
+	D167: "/assets/D167-ppjP90ew.mp3",
 	D168: "/assets/D168-BVj2j4LE.mp3",
 	D169: "/assets/D169-D2NQB2bf.mp3",
 	D170: "/assets/D170-CNZsDnw6.mp3",

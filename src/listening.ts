@@ -1578,9 +1578,9 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does the echo do?", options: ["It impairs hearing for the back six rows.", "It makes the stage too loud.", "It stops the captions working.", "It empties the balcony."], answer: 0, why: "\"The echo impairs hearing for the back six rows.\"" },
     ],
     D167: [
-        { q: "In Listening 3, what does Nadia ask to be written on the new sign?", options: ["The door that is open, the desk that is here, and the person who will walk with you.", "The opening hours and the ticket price.", "The regulation on ramp slopes.", "The name of the manager."], answer: 0, why: "\"the door that is open, the desk that is here, and the person who will walk with you.\"" },
+        { q: "In Listening 3, what does Nadia ask to be written on the new sign?", options: ["The door that is open, the desk that is here, and the person who will walk with you.", "The opening hours and the ticket price.", "The regulation on ramp slopes.", "The name of the manager."], answer: 0, why: "\"the door that is open, the desk that is here, and the person who will step in.\"" },
         { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
-        { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
+        { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open, a person who knows the building\"" },
     ],
     D195: [
         { q: "In Listening 1, what does Hana call the form?", options: ["The burden, not the loss.", "The exception, not the rule.", "A waste of four pages.", "The only thing that decides anything."], answer: 0, why: "\"The form is the burden, not the loss.\"" },
