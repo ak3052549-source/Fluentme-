@@ -21204,8 +21204,8 @@ var B2U11_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The price is higher than the figure we discussed.",
-				"ar": "السعر أعلى من الرقم الذي ناقشناه."
+				"en": "The price is higher than the figure we discussed, and I am here to negotiate.",
+				"ar": "السعر أعلى من الرقم الذي ناقشناه، وأنا هنا لأتفاوض."
 			},
 			{
 				"who": "B",
@@ -21239,8 +21239,8 @@ var B2U11_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Twenty per cent, and the rest on delivery.",
-				"ar": "عشرون في المئة، والباقي عند التسليم."
+				"en": "Twenty per cent, and we settle the rest on delivery.",
+				"ar": "عشرون في المئة، ونسدد الباقي عند التسليم."
 			},
 			{
 				"who": "A",
@@ -21269,13 +21269,13 @@ var B2U11_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "A fixed sum is possible, but then the maximum order drops to five hundred.",
-				"ar": "المبلغ الثابت ممكن، لكن أقصى طلب ينخفض إلى خمسمئة."
+				"en": "A fixed sum is possible, but then the minimum order goes up and the maximum stays at five hundred.",
+				"ar": "المبلغ الثابت ممكن، لكن أدنى طلب يرتفع وأقصى طلب يبقى عند خمسمئة."
 			},
 			{
 				"who": "A",
-				"en": "Put both versions in writing and I will take them to my manager.",
-				"ar": "اكتب النسختين وأنا آخذهما إلى مديري."
+				"en": "Put both versions of the proposal in writing and I will take them to my manager.",
+				"ar": "اكتب نسختي الاقتراح وأنا آخذهما إلى مديري."
 			},
 			{
 				"who": "B",
@@ -21353,8 +21353,8 @@ var B2U11_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "I will take it to my partner. He is the one who will object.",
-				"ar": "سآخذه إلى شريكي. هو من سيعترض."
+				"en": "I will take it to my partner. He is the one who will reject it.",
+				"ar": "سآخذه إلى شريكي. هو من سيرفضه."
 			},
 			{
 				"who": "A",
@@ -21393,8 +21393,8 @@ var B2U11_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Agreed. I will put the three terms in one page.",
-				"ar": "اتفقنا. سأضع البنود الثلاثة في صفحة واحدة."
+				"en": "Agreed. I will put the three terms in one page, with no withdrawal after signing.",
+				"ar": "اتفقنا. سأضع البنود الثلاثة في صفحة واحدة، بلا تراجع بعد التوقيع."
 			},
 			{
 				"who": "A",
@@ -21497,8 +21497,8 @@ var B2U11_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "They bid lower, but they turned down the June date.",
-				"ar": "قدّموا عرضًا أقل، لكنهم رفضوا تاريخ يونيو."
+				"en": "They bid lower, and they are interested, but they turned down the June date.",
+				"ar": "قدّموا عرضًا أقل، وهم مهتمون، لكنهم رفضوا تاريخ يونيو."
 			},
 			{
 				"who": "C",
@@ -86618,8 +86618,8 @@ var DLG_AUDIO = {
 	D102: "/assets/D102-BFRMWjdj.mp3",
 	D103: "/assets/D103-DPFeRM8s.mp3",
 	D104: "/assets/D104-B2SVa19H.mp3",
-	D126: "/assets/D126-BWuuZcoD.mp3",
-	D127: "/assets/D127-DnDkjtlZ.mp3",
+	D126: "/assets/D126-CF-sTCdt.mp3",
+	D127: "/assets/D127-1gZY6Njt.mp3",
 	D128: "/assets/D128-DZK9iDSZ.mp3",
 	D129: "/assets/D129-CYlnTvDe.mp3",
 	D130: "/assets/D130-CcdL8Ljk.mp3",

@@ -111,21 +111,21 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 _The quotation arrives by email on a Tuesday morning, and the two figures in it do not match the conversation of last week._
 
 1. Hassan: The quotation is ready, and the price holds until the end of the month. | عرض السعر جاهز، والسعر ثابت حتى نهاية الشهر.
-2. Farida: The price is higher than the figure we discussed. | السعر أعلى من الرقم الذي ناقشناه.
+2. Farida: The price is higher than the figure we discussed, and I am here to negotiate. | السعر أعلى من الرقم الذي ناقشناه، وأنا هنا لأتفاوض.
 3. Hassan: The figure you discussed was for one pallet, and this is two. | الرقم الذي ناقشتموه كان لمنصّة واحدة، وهذا لمنصّتين.
 4. Farida: Then set out the two prices side by side so I can see the difference. | إذن اعرض السعرين جنبًا إلى جنب حتى أرى الفرق.
 5. Hassan: One pallet is four thousand, two are seven thousand two hundred. | المنصّة الواحدة أربعة آلاف، والمنصّتان سبعة آلاف ومئتان.
 6. Farida: So the second pallet costs three thousand two hundred. That is not the incentive you described. | إذن المنصّة الثانية تكلّف ثلاثة آلاف ومئتين. هذا ليس الحافز الذي وصفته.
 7. Hassan: The incentive is on payment: two per cent if you pay within ten days. | الحافز على الدفع: اثنان في المئة إن دفعتم خلال عشرة أيام.
 8. Farida: And the deposit? | والعربون؟
-9. Hassan: Twenty per cent, and the rest on delivery. | عشرون في المئة، والباقي عند التسليم.
+9. Hassan: Twenty per cent, and we settle the rest on delivery. | عشرون في المئة، ونسدد الباقي عند التسليم.
 10. Farida: Our requirement is that the work starts before June. | شرطنا الذي لابد منه أن يبدأ العمل قبل يونيو.
 11. Hassan: It can start in May, provided that the deposit arrives this week. | يمكن أن يبدأ في مايو، بشرط أن يصل العربون هذا الأسبوع.
 12. Farida: May is acceptable. Now the penalty for late delivery. | مايو مقبول. والآن غرامة التأخير في التسليم.
 13. Hassan: One per cent a week, up to five per cent. | واحد في المئة في الأسبوع، حتى خمسة في المئة.
 14. Farida: We pushed back on that in March and you agreed to a fixed amount. | دفعنا بموقف مضاد تجاه ذلك في مارس ووافقتم على مبلغ ثابت.
-15. Hassan: A fixed sum is possible, but then the maximum order drops to five hundred. | المبلغ الثابت ممكن، لكن أقصى طلب ينخفض إلى خمسمئة.
-16. Farida: Put both versions in writing and I will take them to my manager. | اكتب النسختين وأنا آخذهما إلى مديري.
+15. Hassan: A fixed sum is possible, but then the minimum order goes up and the maximum stays at five hundred. | المبلغ الثابت ممكن، لكن أدنى طلب يرتفع وأقصى طلب يبقى عند خمسمئة.
+16. Farida: Put both versions of the proposal in writing and I will take them to my manager. | اكتب نسختي الاقتراح وأنا آخذهما إلى مديري.
 17. Hassan: I will send the formal offer tonight and an informal summary now. | سأرسل العرض الرسمي الليلة وملخّصًا غير رسمي الآن.
 18. Farida: Good. And the warranty, is it still one year? | جيد. والضمان، هل ما زال سنة؟
 19. Hassan: It is, and the limitation is on parts, not on labour. | نعم، والقيد على قطع الغيار، لا على العمل.
@@ -143,7 +143,7 @@ _One week later, the same table, and the objection is not the one anybody expect
 7. Farida: Ten, provided that the penalty stays as it is. | عشرة، بشرط أن تبقى الغرامة كما هي.
 8. Hassan: That is two concessions from us and one from you. | هذا تنازلان منّا وتنازل واحد منكم.
 9. Farida: The one from me is the penalty, and it is worth more than a deposit. | التنازل مني هو الغرامة، وهو أثمن من عربون.
-10. Hassan: I will take it to my partner. He is the one who will object. | سآخذه إلى شريكي. هو من سيعترض.
+10. Hassan: I will take it to my partner. He is the one who will reject it. | سآخذه إلى شريكي. هو من سيرفضه.
 11. Farida: What will your partner object to? | علامَ سيعترض شريكك؟
 12. Hassan: The mutual risk. If you cancel in May, we hold two pallets. | المخاطرة المتبادلة. إن ألغيتم في مايو، نبقى بمنصّتين.
 13. Farida: Then write a cancellation term: we pay the expense of the pallets, not the full order. | إذن اكتب بند إلغاء: ندفع مصروف المنصّتين، لا الطلب كله.
@@ -151,7 +151,7 @@ _One week later, the same table, and the objection is not the one anybody expect
 15. Farida: It is cheaper for both of us, which is why it will hold. | إنه أرخص لنا جميعًا، ولهذا سيصمد.
 16. Hassan: The percentage matters. Twenty per cent of the order? | النسبة المئوية مهمة. عشرون في المئة من الطلب؟
 17. Farida: Twenty, and the deposit counts against it. | عشرون، ويُحسب منها العربون.
-18. Hassan: Agreed. I will put the three terms in one page. | اتفقنا. سأضع البنود الثلاثة في صفحة واحدة.
+18. Hassan: Agreed. I will put the three terms in one page, with no withdrawal after signing. | اتفقنا. سأضع البنود الثلاثة في صفحة واحدة، بلا تراجع بعد التوقيع.
 19. Farida: One page is worthwhile, even if it takes a second meeting. | صفحة واحدة تستحق العناء، حتى لو احتاجت اجتماعًا ثانيًا.
 20. Hassan: It will take a second meeting. He will bargain over the twenty. | سيحتاج اجتماعًا ثانيًا. سيساوم على العشرين.
 21. Farida: Then let him. The number that matters is the date, not the percentage. | فليفعل. الرقم المهم هو التاريخ، لا النسبة.
@@ -174,7 +174,7 @@ _Two weeks later, four pages on the table and a manager who reads the appendix l
 13. Manager: Is that written? | هل ذلك مكتوب؟
 14. Farida: It is, on the third page, in the same term as the limitation. | نعم، في الصفحة الثالثة، في البند نفسه الذي فيه القيد.
 15. Manager: Good. Now the bid from the other company. | جيد. والآن عرض الشركة الأخرى.
-16. Farida: They bid lower, but they turned down the June date. | قدّموا عرضًا أقل، لكنهم رفضوا تاريخ يونيو.
+16. Farida: They bid lower, and they are interested, but they turned down the June date. | قدّموا عرضًا أقل، وهم مهتمون، لكنهم رفضوا تاريخ يونيو.
 17. Manager: Then they are not cheaper, they are later. | إذن ليسوا أرخص، بل متأخرين.
 18. Farida: That is what I told them, and they backed down on the date after that. | هذا ما قلته لهم، وتراجعوا عن موقفهم في التاريخ بعد ذلك.
 19. Manager: Did they? Then ask for a second quotation from them as well. | فعلًا؟ إذن اطلب عرض سعر ثانيًا منهم أيضًا.
