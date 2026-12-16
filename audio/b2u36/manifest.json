@@ -1,624 +1,624 @@
 {
- "unit": "B2U36",
- "word_clips": [
-  {
-   "file": "public/wordaudio/B2U36-1-natural.mp3",
-   "text": "hazard",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˈæzɚd"
-  },
-  {
-   "file": "public/wordaudio/B2U36-1-slow.mp3",
-   "text": "hazard",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˈæzɚd"
-  },
-  {
-   "file": "public/wordaudio/B2U36-2-natural.mp3",
-   "text": "hazardous",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˈæzɚdəs"
-  },
-  {
-   "file": "public/wordaudio/B2U36-2-slow.mp3",
-   "text": "hazardous",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˈæzɚdəs"
-  },
-  {
-   "file": "public/wordaudio/B2U36-3-natural.mp3",
-   "text": "risky",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈɪski"
-  },
-  {
-   "file": "public/wordaudio/B2U36-3-slow.mp3",
-   "text": "risky",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈɪski"
-  },
-  {
-   "file": "public/wordaudio/B2U36-4-natural.mp3",
-   "text": "prevention",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pɹɪvˈɛnʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U36-4-slow.mp3",
-   "text": "prevention",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pɹɪvˈɛnʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U36-5-natural.mp3",
-   "text": "protect",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pɹətˈɛkt"
-  },
-  {
-   "file": "public/wordaudio/B2U36-5-slow.mp3",
-   "text": "protect",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pɹətˈɛkt"
-  },
-  {
-   "file": "public/wordaudio/B2U36-6-natural.mp3",
-   "text": "chip",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tʃˈɪp"
-  },
-  {
-   "file": "public/wordaudio/B2U36-6-slow.mp3",
-   "text": "chip",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tʃˈɪp"
-  },
-  {
-   "file": "public/wordaudio/B2U36-7-natural.mp3",
-   "text": "step up",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈɛp ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U36-7-slow.mp3",
-   "text": "step up",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈɛp ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U36-8-natural.mp3",
-   "text": "blaze",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "blˈeɪz"
-  },
-  {
-   "file": "public/wordaudio/B2U36-8-slow.mp3",
-   "text": "blaze",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "blˈeɪz"
-  },
-  {
-   "file": "public/wordaudio/B2U36-9-natural.mp3",
-   "text": "flame",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "flˈeɪm"
-  },
-  {
-   "file": "public/wordaudio/B2U36-9-slow.mp3",
-   "text": "flame",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "flˈeɪm"
-  },
-  {
-   "file": "public/wordaudio/B2U36-10-natural.mp3",
-   "text": "spark",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "spˈɑːɹk"
-  },
-  {
-   "file": "public/wordaudio/B2U36-10-slow.mp3",
-   "text": "spark",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "spˈɑːɹk"
-  },
-  {
-   "file": "public/wordaudio/B2U36-11-natural.mp3",
-   "text": "melt",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈɛlt"
-  },
-  {
-   "file": "public/wordaudio/B2U36-11-slow.mp3",
-   "text": "melt",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈɛlt"
-  },
-  {
-   "file": "public/wordaudio/B2U36-12-natural.mp3",
-   "text": "patrol",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pɐtɹˈoʊl"
-  },
-  {
-   "file": "public/wordaudio/B2U36-12-slow.mp3",
-   "text": "patrol",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pɐtɹˈoʊl"
-  },
-  {
-   "file": "public/wordaudio/B2U36-13-natural.mp3",
-   "text": "break out",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bɹˈeɪk ˈaʊt"
-  },
-  {
-   "file": "public/wordaudio/B2U36-13-slow.mp3",
-   "text": "break out",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bɹˈeɪk ˈaʊt"
-  },
-  {
-   "file": "public/wordaudio/B2U36-14-natural.mp3",
-   "text": "calmly",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈɑːmli"
-  },
-  {
-   "file": "public/wordaudio/B2U36-14-slow.mp3",
-   "text": "calmly",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈɑːmli"
-  },
-  {
-   "file": "public/wordaudio/B2U36-15-natural.mp3",
-   "text": "yell",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "jˈɛl"
-  },
-  {
-   "file": "public/wordaudio/B2U36-15-slow.mp3",
-   "text": "yell",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "jˈɛl"
-  },
-  {
-   "file": "public/wordaudio/B2U36-16-natural.mp3",
-   "text": "choke",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tʃˈoʊk"
-  },
-  {
-   "file": "public/wordaudio/B2U36-16-slow.mp3",
-   "text": "choke",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tʃˈoʊk"
-  },
-  {
-   "file": "public/wordaudio/B2U36-17-natural.mp3",
-   "text": "collapse",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kəlˈæps"
-  },
-  {
-   "file": "public/wordaudio/B2U36-17-slow.mp3",
-   "text": "collapse",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kəlˈæps"
-  },
-  {
-   "file": "public/wordaudio/B2U36-18-natural.mp3",
-   "text": "basement",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bˈeɪsmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U36-18-slow.mp3",
-   "text": "basement",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bˈeɪsmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U36-19-natural.mp3",
-   "text": "cellar",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈɛlɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U36-19-slow.mp3",
-   "text": "cellar",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈɛlɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U36-20-natural.mp3",
-   "text": "cut off",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈʌt ˈɔf"
-  },
-  {
-   "file": "public/wordaudio/B2U36-20-slow.mp3",
-   "text": "cut off",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈʌt ˈɔf"
-  },
-  {
-   "file": "public/wordaudio/B2U36-21-natural.mp3",
-   "text": "firefighter",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fˈaɪɚfaɪɾɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U36-21-slow.mp3",
-   "text": "firefighter",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fˈaɪɚfaɪɾɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U36-22-natural.mp3",
-   "text": "helmet",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˈɛlmɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U36-22-slow.mp3",
-   "text": "helmet",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˈɛlmɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U36-23-natural.mp3",
-   "text": "ladder",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˈædɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U36-23-slow.mp3",
-   "text": "ladder",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˈædɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U36-24-natural.mp3",
-   "text": "oxygen",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɑːksɪdʒən"
-  },
-  {
-   "file": "public/wordaudio/B2U36-24-slow.mp3",
-   "text": "oxygen",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɑːksɪdʒən"
-  },
-  {
-   "file": "public/wordaudio/B2U36-25-natural.mp3",
-   "text": "operator",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɑːpɚɹˌeɪɾɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U36-25-slow.mp3",
-   "text": "operator",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɑːpɚɹˌeɪɾɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U36-26-natural.mp3",
-   "text": "estate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ᵻstˈeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U36-26-slow.mp3",
-   "text": "estate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ᵻstˈeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U36-27-natural.mp3",
-   "text": "ash",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈæʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U36-27-slow.mp3",
-   "text": "ash",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈæʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U36-28-natural.mp3",
-   "text": "rubble",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈʌbəl"
-  },
-  {
-   "file": "public/wordaudio/B2U36-28-slow.mp3",
-   "text": "rubble",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈʌbəl"
-  },
-  {
-   "file": "public/wordaudio/B2U36-29-natural.mp3",
-   "text": "debris",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dəbɹˈiː"
-  },
-  {
-   "file": "public/wordaudio/B2U36-29-slow.mp3",
-   "text": "debris",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dəbɹˈiː"
-  },
-  {
-   "file": "public/wordaudio/B2U36-30-natural.mp3",
-   "text": "sand",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈænd"
-  },
-  {
-   "file": "public/wordaudio/B2U36-30-slow.mp3",
-   "text": "sand",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈænd"
-  },
-  {
-   "file": "public/wordaudio/B2U36-31-natural.mp3",
-   "text": "survivor",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sɚvˈaɪvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U36-31-slow.mp3",
-   "text": "survivor",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sɚvˈaɪvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U36-32-natural.mp3",
-   "text": "victim",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "vˈɪktɪm"
-  },
-  {
-   "file": "public/wordaudio/B2U36-32-slow.mp3",
-   "text": "victim",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "vˈɪktɪm"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/B2U36S-1-sentence.mp3",
-   "text": "The chip pan is the hazard nobody writes about until it is one.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-2-sentence.mp3",
-   "text": "The store room is hazardous and the sign has been missing since March.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-3-sentence.mp3",
-   "text": "Leaving the door open is risky in a building with one stairwell.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-4-sentence.mp3",
-   "text": "Prevention is a checklist and a person who fills it in.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-5-sentence.mp3",
-   "text": "The door protects the stairwell for twenty minutes.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-6-sentence.mp3",
-   "text": "The chip pan went up while everybody was in the other room.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-7-sentence.mp3",
-   "text": "Somebody has to step up and count the flats.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-8-sentence.mp3",
-   "text": "From the street the blaze had a colour and a sound.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-9-sentence.mp3",
-   "text": "One flame came out of the window and then the window was gone.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-10-sentence.mp3",
-   "text": "A spark from the socket was enough.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-11-sentence.mp3",
-   "text": "The plastic in the hall melted before the alarm rang.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-12-sentence.mp3",
-   "text": "The guard patrols the stairs at eleven and at four.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-13-sentence.mp3",
-   "text": "A fire can break out in a flat nobody is using.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-14-sentence.mp3",
-   "text": "She counted the doors calmly and nobody argued.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-15-sentence.mp3",
-   "text": "He yelled once and the whole building came out.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-16-sentence.mp3",
-   "text": "The smoke chokes the stairwell in the first minute.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-17-sentence.mp3",
-   "text": "The roof collapsed an hour after the last person left.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-18-sentence.mp3",
-   "text": "The basement filled before anybody upstairs smelled anything.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-19-sentence.mp3",
-   "text": "The cellar has one door and no window.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-20-sentence.mp3",
-   "text": "The gas was cut off at the meter before the brigade arrived.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-21-sentence.mp3",
-   "text": "The firefighter came out with the cat and a bag of papers.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-22-sentence.mp3",
-   "text": "A helmet is the difference between a week off and a year.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-23-sentence.mp3",
-   "text": "The ladder reached the second floor and not the third.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-24-sentence.mp3",
-   "text": "He was given oxygen in the street and argued about it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-25-sentence.mp3",
-   "text": "The operator kept her on the line until the door opened.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-26-sentence.mp3",
-   "text": "The whole estate was out on the grass by midnight.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-27-sentence.mp3",
-   "text": "The papers were ash and the desk was a shape.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-28-sentence.mp3",
-   "text": "The rubble was cleared in two days and the argument took longer.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-29-sentence.mp3",
-   "text": "The debris in the stairwell is what stopped people, not the fire.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-30-sentence.mp3",
-   "text": "A bucket of sand by the door is worth more than a sign.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-31-sentence.mp3",
-   "text": "The survivor gave the same account three times without changing a word.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U36S-32-sentence.mp3",
-   "text": "The report names one victim and two hundred residents.",
-   "voice": "af_heart"
-  }
- ],
- "dialogues": [],
- "engine": "kokoro",
- "voice": "af_heart",
- "slots": [
-  "natural",
-  "slow",
-  "sentence"
- ]
+    "unit": "B2U36",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U36-1-natural.mp3",
+            "text": "hazard",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈæzɚd"
+        },
+        {
+            "file": "public/wordaudio/B2U36-1-slow.mp3",
+            "text": "hazard",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈæzɚd"
+        },
+        {
+            "file": "public/wordaudio/B2U36-2-natural.mp3",
+            "text": "hazardous",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈæzɚdəs"
+        },
+        {
+            "file": "public/wordaudio/B2U36-2-slow.mp3",
+            "text": "hazardous",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈæzɚdəs"
+        },
+        {
+            "file": "public/wordaudio/B2U36-3-natural.mp3",
+            "text": "risky",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɪski"
+        },
+        {
+            "file": "public/wordaudio/B2U36-3-slow.mp3",
+            "text": "risky",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɪski"
+        },
+        {
+            "file": "public/wordaudio/B2U36-4-natural.mp3",
+            "text": "prevention",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹɪvˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U36-4-slow.mp3",
+            "text": "prevention",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹɪvˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U36-5-natural.mp3",
+            "text": "protect",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹətˈɛkt"
+        },
+        {
+            "file": "public/wordaudio/B2U36-5-slow.mp3",
+            "text": "protect",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹətˈɛkt"
+        },
+        {
+            "file": "public/wordaudio/B2U36-6-natural.mp3",
+            "text": "chip pan",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈɪp pˈæn"
+        },
+        {
+            "file": "public/wordaudio/B2U36-6-slow.mp3",
+            "text": "chip pan",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈɪp pˈæn"
+        },
+        {
+            "file": "public/wordaudio/B2U36-7-natural.mp3",
+            "text": "step up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɛp ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U36-7-slow.mp3",
+            "text": "step up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɛp ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U36-8-natural.mp3",
+            "text": "blaze",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "blˈeɪz"
+        },
+        {
+            "file": "public/wordaudio/B2U36-8-slow.mp3",
+            "text": "blaze",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "blˈeɪz"
+        },
+        {
+            "file": "public/wordaudio/B2U36-9-natural.mp3",
+            "text": "flame",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "flˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/B2U36-9-slow.mp3",
+            "text": "flame",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "flˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/B2U36-10-natural.mp3",
+            "text": "spark",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˈɑːɹk"
+        },
+        {
+            "file": "public/wordaudio/B2U36-10-slow.mp3",
+            "text": "spark",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˈɑːɹk"
+        },
+        {
+            "file": "public/wordaudio/B2U36-11-natural.mp3",
+            "text": "melt",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɛlt"
+        },
+        {
+            "file": "public/wordaudio/B2U36-11-slow.mp3",
+            "text": "melt",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɛlt"
+        },
+        {
+            "file": "public/wordaudio/B2U36-12-natural.mp3",
+            "text": "patrol",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɐtɹˈoʊl"
+        },
+        {
+            "file": "public/wordaudio/B2U36-12-slow.mp3",
+            "text": "patrol",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɐtɹˈoʊl"
+        },
+        {
+            "file": "public/wordaudio/B2U36-13-natural.mp3",
+            "text": "break out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈeɪk ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U36-13-slow.mp3",
+            "text": "break out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈeɪk ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U36-14-natural.mp3",
+            "text": "calmly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːmli"
+        },
+        {
+            "file": "public/wordaudio/B2U36-14-slow.mp3",
+            "text": "calmly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːmli"
+        },
+        {
+            "file": "public/wordaudio/B2U36-15-natural.mp3",
+            "text": "yell",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "jˈɛl"
+        },
+        {
+            "file": "public/wordaudio/B2U36-15-slow.mp3",
+            "text": "yell",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "jˈɛl"
+        },
+        {
+            "file": "public/wordaudio/B2U36-16-natural.mp3",
+            "text": "choke",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈoʊk"
+        },
+        {
+            "file": "public/wordaudio/B2U36-16-slow.mp3",
+            "text": "choke",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈoʊk"
+        },
+        {
+            "file": "public/wordaudio/B2U36-17-natural.mp3",
+            "text": "collapse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəlˈæps"
+        },
+        {
+            "file": "public/wordaudio/B2U36-17-slow.mp3",
+            "text": "collapse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəlˈæps"
+        },
+        {
+            "file": "public/wordaudio/B2U36-18-natural.mp3",
+            "text": "basement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈeɪsmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U36-18-slow.mp3",
+            "text": "basement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈeɪsmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U36-19-natural.mp3",
+            "text": "cellar",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛlɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U36-19-slow.mp3",
+            "text": "cellar",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛlɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U36-20-natural.mp3",
+            "text": "cut off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌt ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/B2U36-20-slow.mp3",
+            "text": "cut off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌt ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/B2U36-21-natural.mp3",
+            "text": "firefighter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈaɪɚfaɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U36-21-slow.mp3",
+            "text": "firefighter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈaɪɚfaɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U36-22-natural.mp3",
+            "text": "helmet",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɛlmɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U36-22-slow.mp3",
+            "text": "helmet",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɛlmɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U36-23-natural.mp3",
+            "text": "ladder",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈædɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U36-23-slow.mp3",
+            "text": "ladder",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈædɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U36-24-natural.mp3",
+            "text": "oxygen",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːksɪdʒən"
+        },
+        {
+            "file": "public/wordaudio/B2U36-24-slow.mp3",
+            "text": "oxygen",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːksɪdʒən"
+        },
+        {
+            "file": "public/wordaudio/B2U36-25-natural.mp3",
+            "text": "operator",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːpɚɹˌeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U36-25-slow.mp3",
+            "text": "operator",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːpɚɹˌeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U36-26-natural.mp3",
+            "text": "estate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ᵻstˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U36-26-slow.mp3",
+            "text": "estate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ᵻstˈeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U36-27-natural.mp3",
+            "text": "ash",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U36-27-slow.mp3",
+            "text": "ash",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U36-28-natural.mp3",
+            "text": "rubble",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U36-28-slow.mp3",
+            "text": "rubble",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U36-29-natural.mp3",
+            "text": "debris",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dəbɹˈiː"
+        },
+        {
+            "file": "public/wordaudio/B2U36-29-slow.mp3",
+            "text": "debris",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dəbɹˈiː"
+        },
+        {
+            "file": "public/wordaudio/B2U36-30-natural.mp3",
+            "text": "sand",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈænd"
+        },
+        {
+            "file": "public/wordaudio/B2U36-30-slow.mp3",
+            "text": "sand",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈænd"
+        },
+        {
+            "file": "public/wordaudio/B2U36-31-natural.mp3",
+            "text": "survivor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sɚvˈaɪvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U36-31-slow.mp3",
+            "text": "survivor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sɚvˈaɪvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U36-32-natural.mp3",
+            "text": "victim",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɪktɪm"
+        },
+        {
+            "file": "public/wordaudio/B2U36-32-slow.mp3",
+            "text": "victim",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɪktɪm"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U36S-1-sentence.mp3",
+            "text": "The chip pan is the hazard nobody writes about until it is one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-2-sentence.mp3",
+            "text": "The store room is hazardous and the sign has been missing since March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-3-sentence.mp3",
+            "text": "Leaving the door open is risky in a building with one stairwell.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-4-sentence.mp3",
+            "text": "Prevention is a checklist and a person who fills it in.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-5-sentence.mp3",
+            "text": "The door protects the stairwell for twenty minutes.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-6-sentence.mp3",
+            "text": "The chip pan went up while everybody was in the other room.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-7-sentence.mp3",
+            "text": "Somebody has to step up and count the flats.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-8-sentence.mp3",
+            "text": "From the street the blaze had a colour and a sound.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-9-sentence.mp3",
+            "text": "One flame came out of the window and then the window was gone.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-10-sentence.mp3",
+            "text": "A spark from the socket was enough.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-11-sentence.mp3",
+            "text": "The plastic in the hall melted before the alarm rang.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-12-sentence.mp3",
+            "text": "The guard patrols the stairs at eleven and at four.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-13-sentence.mp3",
+            "text": "A fire can break out in a flat nobody is using.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-14-sentence.mp3",
+            "text": "She counted the doors calmly and nobody argued.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-15-sentence.mp3",
+            "text": "He yelled once and the whole building came out.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-16-sentence.mp3",
+            "text": "The smoke chokes the stairwell in the first minute.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-17-sentence.mp3",
+            "text": "The roof collapsed an hour after the last person left.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-18-sentence.mp3",
+            "text": "The basement filled before anybody upstairs smelled anything.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-19-sentence.mp3",
+            "text": "The cellar has one door and no window.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-20-sentence.mp3",
+            "text": "The gas was cut off at the meter before the brigade arrived.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-21-sentence.mp3",
+            "text": "The firefighter came out with the cat and a bag of papers.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-22-sentence.mp3",
+            "text": "A helmet is the difference between a week off and a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-23-sentence.mp3",
+            "text": "The ladder reached the second floor and not the third.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-24-sentence.mp3",
+            "text": "He was given oxygen in the street and argued about it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-25-sentence.mp3",
+            "text": "The operator kept her on the line until the door opened.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-26-sentence.mp3",
+            "text": "The whole estate was out on the grass by midnight.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-27-sentence.mp3",
+            "text": "The papers were ash and the desk was a shape.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-28-sentence.mp3",
+            "text": "The rubble was cleared in two days and the argument took longer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-29-sentence.mp3",
+            "text": "The debris in the stairwell is what stopped people, not the fire.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-30-sentence.mp3",
+            "text": "A bucket of sand by the door is worth more than a sign.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-31-sentence.mp3",
+            "text": "The survivor gave the same account three times without changing a word.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U36S-32-sentence.mp3",
+            "text": "The report names one victim and two hundred residents.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }

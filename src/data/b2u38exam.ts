@@ -138,13 +138,13 @@ export const B2U38_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why do they take the road without the toll?",
         "options": [
-            "Because the toll queue is twenty minutes.",
-            "Because the toll is closed for repairs.",
-            "Because the coach cannot stop there.",
-            "Because the brochure says the road is quicker."
+            "Because the toll costs four pounds.",
+            "Because the queue for the toll is twenty minutes.",
+            "Because the toll road is closed for repairs.",
+            "Because the coach cannot stop on that road."
         ],
         "answer": 0,
-        "why": "\"The toll is four pounds and the queue for it is twenty minutes.\"",
+        "why": "\"The toll is four pounds and the queue for it is twenty minutes.\" / \"Then we take the road without the toll and lose the twenty minutes there.\"",
         "listenIndex": 1
     },
     {

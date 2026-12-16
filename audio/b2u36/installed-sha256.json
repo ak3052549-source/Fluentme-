@@ -588,25 +588,25 @@
   "text": "the word is protect"
  },
  "B2U36-6-natural.mp3": {
-  "bytes": 11328,
-  "key": "c9379386b906769a4829d5c1a8577192",
-  "sha256": "4b88e44284b9815ac84e79f83130df4bc38d00c6b3a059a27f55591c369efa90",
+  "bytes": 14254,
+  "key": "6c06b590dc666cd439800e96b1180605",
+  "sha256": "e7f4729d8ae980caf986764471be340e4e3b00666f351aff7fad75e75227834e",
   "slot": "natural",
-  "text": "chip"
+  "text": "chip pan"
  },
  "B2U36-6-slow.mp3": {
-  "bytes": 15508,
-  "key": "a1ebaaf3eebd4e5690e13d4982ba021f",
-  "sha256": "c2c88df64e8350ba0507f3db10e7100a922c9d38296633599f040abfe97ba8a1",
+  "bytes": 18016,
+  "key": "d13b3ed0c5401a4e71c34b0dcf534f83",
+  "sha256": "db779a132e9a02db192a0ce74d77a24dbee9b793656681bafa256bde3c58f857",
   "slot": "slow",
-  "text": "chip"
+  "text": "chip pan"
  },
  "B2U36-6.carrier.wav": {
   "bytes": 0,
-  "key": "f6050507b91217f71e3c9c46b43034c3",
+  "key": "f8f5071444c4413ea15520bb3ac8c8a0",
   "sha256": "carrier",
   "slot": "carrier",
-  "text": "the word is chip"
+  "text": "the word is chip pan"
  },
  "B2U36-7-natural.mp3": {
   "bytes": 15090,

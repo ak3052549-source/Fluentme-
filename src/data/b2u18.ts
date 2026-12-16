@@ -259,9 +259,9 @@ export const B2U18 = [
         "unit": "B2U18",
         "en": "appoint",
         "pos": "فعل",
-        "sense": "to arrange a time",
-        "ex_en": "They appointed Tuesday morning for the inspection, and nobody came.",
-        "ex_ar": "حدّدوا صباح الثلاثاء، ولم يأتِ أحد.",
+        "sense": "to choose somebody for a job",
+        "ex_en": "They appointed her manager in March.",
+        "ex_ar": "عيّنوها مديرة في مارس.",
         "section": "B2U18S4",
         "src": "open-profile-selection"
     },

@@ -164,15 +164,15 @@ export const B2U26_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the woman say browsing the market is?",
+        "prompt": "In Listening 3, what does the woman say the man would rather do than sit at home?",
         "options": [
-            "A plan with a list.",
-            "The best part of Saturday.",
-            "Walking with money.",
-            "A way to avoid the barbecue."
+            "Walk round the market.",
+            "Sleep in until nine.",
+            "Go to the coast with the club.",
+            "Stay at home and rest."
         ],
-        "answer": 2,
-        "why": "\"You would rather walk with money than sit at home.\"",
+        "answer": 0,
+        "why": "\"You would rather walk round the market with your money than sit at home.\"",
         "listenIndex": 3
     }
 ];

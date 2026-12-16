@@ -56,7 +56,7 @@ export const B2U18_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "They ___ Tuesday morning, and nobody came.",
+        "prompt": "They ___ a new manager in March, and she starts in April.",
         "options": [
             "appointed",
             "mended",
@@ -64,7 +64,7 @@ export const B2U18_EXAM = [
             "shut down"
         ],
         "answer": 0,
-        "why": "To appoint is to fix a time officially."
+        "why": "To appoint somebody is to choose them for a job."
     },
     {
         "kind": "word",

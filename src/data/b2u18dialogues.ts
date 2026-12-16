@@ -159,8 +159,8 @@ export const B2U18_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "The part is not in the van. We appoint a day for the visit, and then we await the part for four days.",
-                "ar": "القطعة ليست في العربة. نحدّد يومًا للزيارة، ثم ننتظر القطعة أربعة أيام."
+                "en": "The part is not in the van. They have appointed a fitter, and we await the part for four days.",
+                "ar": "القطعة ليست في العربة. عيّنوا فنّيًا، وننتظر القطعة أربعة أيام."
             },
             {
                 "who": "A",

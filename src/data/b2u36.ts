@@ -59,9 +59,9 @@ export const B2U36 = [
     {
         "id": "B2U36-6",
         "unit": "B2U36",
-        "en": "chip",
+        "en": "chip pan",
         "pos": "اسم",
-        "sense": "the pan of oil that catches before anything else does",
+        "sense": "a deep pan of oil for frying chips",
         "ex_en": "The chip pan went up while everybody was in the other room.",
         "ex_ar": "اشتعلت مقلاة القلي وكل الناس في الغرفة الأخرى.",
         "section": "B2U36S1",

@@ -4,15 +4,15 @@ export const B2U36_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ pan is the hazard in three flats.",
+        "prompt": "Never leave a ___ alone on the ring.",
         "options": [
-            "chip",
+            "chip pan",
             "sand",
             "ash",
             "debris"
         ],
         "answer": 0,
-        "why": "A chip pan is the pan of oil that catches fire before anything else in a flat does."
+        "why": "A chip pan is a deep pan of oil for frying chips, and it catches fire before anything else in a flat does."
     },
     {
         "kind": "word",

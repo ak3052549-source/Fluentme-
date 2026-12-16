@@ -139,7 +139,7 @@ export const B2U14_EXAM = [
         "prompt": "In Listening 1, what does the man offer to keep the old price?",
         "options": [
             "Two pallets, and only two.",
-            "One pallet and a half, delivered in March.",
+            "Two pallets, but at a higher price.",
             "Three pallets at today's price.",
             "A discount on the small jar."
         ],

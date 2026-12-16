@@ -124,13 +124,13 @@ export const B2U40_EXAM = [
         "en": true,
         "prompt": "You stop trying to save the second launch and keep the first. Which sentence says this?",
         "options": [
-            "We gave up on the second launch.",
             "We gave up the second launch.",
+            "We gave up on the second launch.",
             "We gave up to the second launch.",
             "We gave the second launch up on."
         ],
         "answer": 0,
-        "why": "Give up takes on before the thing you stop trying to save.",
+        "why": "Give up takes the thing you abandon directly: give up the launch. Give up on is for a person, or a hope you stop believing in.",
         "target": "give up"
     },
     {

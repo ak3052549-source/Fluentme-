@@ -119,7 +119,7 @@ export const B2U2_EXAM = [
         "options": [
             "We move into the flat on Saturday.",
             "We move in the flat on Saturday.",
-            "We move in to the flat on Saturday.",
+            "We move in at the flat on Saturday.",
             "We move into the flat in Saturday."
         ],
         "answer": 0,

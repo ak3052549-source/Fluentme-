@@ -124,13 +124,13 @@ export const B2U22_EXAM = [
         "en": true,
         "prompt": "The representative left the meeting in protest when the list was refused. Which sentence says this?",
         "options": [
+            "He walked out of the meeting.",
             "He walked out on the meeting.",
             "He walked out the meeting.",
-            "He walked out to the meeting.",
-            "He walked the meeting out on."
+            "He walked out to the meeting."
         ],
         "answer": 0,
-        "why": "Walk out takes on before the meeting or the person you leave.",
+        "why": "Walk out takes of before the place you leave: walk out of a meeting. Walk out on is for a person you abandon.",
         "target": "walk out"
     },
     {
