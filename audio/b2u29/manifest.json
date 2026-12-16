@@ -1,681 +1,681 @@
 {
-    "unit": "B2U29",
-    "word_clips": [
-        {
-            "file": "public/wordaudio/B2U29-1-natural.mp3",
-            "text": "injury",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈɪndʒɚɹi"
-        },
-        {
-            "file": "public/wordaudio/B2U29-1-slow.mp3",
-            "text": "injury",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈɪndʒɚɹi"
-        },
-        {
-            "file": "public/wordaudio/B2U29-2-natural.mp3",
-            "text": "injure",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈɪndʒɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-2-slow.mp3",
-            "text": "injure",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈɪndʒɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-3-natural.mp3",
-            "text": "wound",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈuːnd"
-        },
-        {
-            "file": "public/wordaudio/B2U29-3-slow.mp3",
-            "text": "wound",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈuːnd"
-        },
-        {
-            "file": "public/wordaudio/B2U29-4-natural.mp3",
-            "text": "bruise",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bɹˈuːz"
-        },
-        {
-            "file": "public/wordaudio/B2U29-4-slow.mp3",
-            "text": "bruise",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bɹˈuːz"
-        },
-        {
-            "file": "public/wordaudio/B2U29-5-natural.mp3",
-            "text": "strain",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stɹˈeɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U29-5-slow.mp3",
-            "text": "strain",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stɹˈeɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U29-6-natural.mp3",
-            "text": "bandage",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bˈændɪdʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-6-slow.mp3",
-            "text": "bandage",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bˈændɪdʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-7-natural.mp3",
-            "text": "specialist",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "spˈɛʃəlˌɪst"
-        },
-        {
-            "file": "public/wordaudio/B2U29-7-slow.mp3",
-            "text": "specialist",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "spˈɛʃəlˌɪst"
-        },
-        {
-            "file": "public/wordaudio/B2U29-8-natural.mp3",
-            "text": "recovery",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻkˈʌvɚɹi"
-        },
-        {
-            "file": "public/wordaudio/B2U29-8-slow.mp3",
-            "text": "recovery",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻkˈʌvɚɹi"
-        },
-        {
-            "file": "public/wordaudio/B2U29-9-natural.mp3",
-            "text": "heal",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "hˈiːl"
-        },
-        {
-            "file": "public/wordaudio/B2U29-9-slow.mp3",
-            "text": "heal",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "hˈiːl"
-        },
-        {
-            "file": "public/wordaudio/B2U29-10-natural.mp3",
-            "text": "stretch",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stɹˈɛtʃ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-10-slow.mp3",
-            "text": "stretch",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stɹˈɛtʃ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-11-natural.mp3",
-            "text": "strengthen",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stɹˈɛŋθən"
-        },
-        {
-            "file": "public/wordaudio/B2U29-11-slow.mp3",
-            "text": "strengthen",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stɹˈɛŋθən"
-        },
-        {
-            "file": "public/wordaudio/B2U29-12-natural.mp3",
-            "text": "mobility",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "moʊbˈɪlᵻɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U29-12-slow.mp3",
-            "text": "mobility",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "moʊbˈɪlᵻɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U29-13-natural.mp3",
-            "text": "gradual",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɡɹˈædʒuːəl"
-        },
-        {
-            "file": "public/wordaudio/B2U29-13-slow.mp3",
-            "text": "gradual",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɡɹˈædʒuːəl"
-        },
-        {
-            "file": "public/wordaudio/B2U29-14-natural.mp3",
-            "text": "gradually",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɡɹˈædʒuːəli"
-        },
-        {
-            "file": "public/wordaudio/B2U29-14-slow.mp3",
-            "text": "gradually",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɡɹˈædʒuːəli"
-        },
-        {
-            "file": "public/wordaudio/B2U29-15-natural.mp3",
-            "text": "therapy",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "θˈɛɹəpi"
-        },
-        {
-            "file": "public/wordaudio/B2U29-15-slow.mp3",
-            "text": "therapy",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "θˈɛɹəpi"
-        },
-        {
-            "file": "public/wordaudio/B2U29-16-natural.mp3",
-            "text": "massage",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mɐsˈɑːʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-16-slow.mp3",
-            "text": "massage",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mɐsˈɑːʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-17-natural.mp3",
-            "text": "limp",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈɪmp"
-        },
-        {
-            "file": "public/wordaudio/B2U29-17-slow.mp3",
-            "text": "limp",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈɪmp"
-        },
-        {
-            "file": "public/wordaudio/B2U29-18-natural.mp3",
-            "text": "discourage",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dɪskˈɜːɹɪdʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-18-slow.mp3",
-            "text": "discourage",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dɪskˈɜːɹɪdʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-19-natural.mp3",
-            "text": "motivated",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈoʊɾᵻvˌeɪɾᵻd"
-        },
-        {
-            "file": "public/wordaudio/B2U29-19-slow.mp3",
-            "text": "motivated",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈoʊɾᵻvˌeɪɾᵻd"
-        },
-        {
-            "file": "public/wordaudio/B2U29-20-natural.mp3",
-            "text": "motivation",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˌoʊɾɪvˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U29-20-slow.mp3",
-            "text": "motivation",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˌoʊɾɪvˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U29-21-natural.mp3",
-            "text": "surgery",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈɜːdʒɚɹi"
-        },
-        {
-            "file": "public/wordaudio/B2U29-21-slow.mp3",
-            "text": "surgery",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈɜːdʒɚɹi"
-        },
-        {
-            "file": "public/wordaudio/B2U29-22-natural.mp3",
-            "text": "tenderness",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈɛndɚnəs"
-        },
-        {
-            "file": "public/wordaudio/B2U29-22-slow.mp3",
-            "text": "tenderness",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈɛndɚnəs"
-        },
-        {
-            "file": "public/wordaudio/B2U29-23-natural.mp3",
-            "text": "inflammation",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɪnflæmˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U29-23-slow.mp3",
-            "text": "inflammation",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɪnflæmˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U29-24-natural.mp3",
-            "text": "stiff",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stˈɪf"
-        },
-        {
-            "file": "public/wordaudio/B2U29-24-slow.mp3",
-            "text": "stiff",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stˈɪf"
-        },
-        {
-            "file": "public/wordaudio/B2U29-25-natural.mp3",
-            "text": "sore",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈɔːɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-25-slow.mp3",
-            "text": "sore",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈɔːɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-26-natural.mp3",
-            "text": "weakness",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈiːknəs"
-        },
-        {
-            "file": "public/wordaudio/B2U29-26-slow.mp3",
-            "text": "weakness",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈiːknəs"
-        },
-        {
-            "file": "public/wordaudio/B2U29-27-natural.mp3",
-            "text": "joint",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dʒˈɔɪnt"
-        },
-        {
-            "file": "public/wordaudio/B2U29-27-slow.mp3",
-            "text": "joint",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dʒˈɔɪnt"
-        },
-        {
-            "file": "public/wordaudio/B2U29-28-natural.mp3",
-            "text": "muscle",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈʌsəl"
-        },
-        {
-            "file": "public/wordaudio/B2U29-28-slow.mp3",
-            "text": "muscle",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈʌsəl"
-        },
-        {
-            "file": "public/wordaudio/B2U29-29-natural.mp3",
-            "text": "wrist",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɪst"
-        },
-        {
-            "file": "public/wordaudio/B2U29-29-slow.mp3",
-            "text": "wrist",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɪst"
-        },
-        {
-            "file": "public/wordaudio/B2U29-30-natural.mp3",
-            "text": "elbow",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈɛlboʊ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-30-slow.mp3",
-            "text": "elbow",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈɛlboʊ"
-        },
-        {
-            "file": "public/wordaudio/B2U29-31-natural.mp3",
-            "text": "ankle",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈæŋkəl"
-        },
-        {
-            "file": "public/wordaudio/B2U29-31-slow.mp3",
-            "text": "ankle",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈæŋkəl"
-        },
-        {
-            "file": "public/wordaudio/B2U29-32-natural.mp3",
-            "text": "ache",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈeɪk"
-        },
-        {
-            "file": "public/wordaudio/B2U29-32-slow.mp3",
-            "text": "ache",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈeɪk"
-        },
-        {
-            "file": "public/wordaudio/B2U29-33-natural.mp3",
-            "text": "bounce back",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bˈaʊns bˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U29-33-slow.mp3",
-            "text": "bounce back",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bˈaʊns bˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U29-34-natural.mp3",
-            "text": "come through",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈʌm θɹˈuː"
-        },
-        {
-            "file": "public/wordaudio/B2U29-34-slow.mp3",
-            "text": "come through",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈʌm θɹˈuː"
-        },
-        {
-            "file": "public/wordaudio/B2U29-35-natural.mp3",
-            "text": "go through",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɡˌoʊ θɹˈuː"
-        },
-        {
-            "file": "public/wordaudio/B2U29-35-slow.mp3",
-            "text": "go through",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɡˌoʊ θɹˈuː"
-        }
-    ],
-    "gloss_clips": [],
-    "sentence_clips": [
-        {
-            "file": "public/wordaudio/B2U29S-1-sentence.mp3",
-            "text": "The injury is small and the recovery is long, which is the unfair part",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-2-sentence.mp3",
-            "text": "He injured the same knee twice and blamed the second one on the first",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-3-sentence.mp3",
-            "text": "The wound closed in a week and the leg was useless for a month",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-4-sentence.mp3",
-            "text": "The bruise was the only proof that anything had happened",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-5-sentence.mp3",
-            "text": "A strain is what you get when you do the right exercise one week too early",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-6-sentence.mp3",
-            "text": "The bandage does the work the muscle is not allowed to do",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-7-sentence.mp3",
-            "text": "The specialist looked at the scan for a minute and asked about the stairs",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-8-sentence.mp3",
-            "text": "Recovery is not a rest; it is a job with hours",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-9-sentence.mp3",
-            "text": "The bone heals in six weeks whether you are patient or not",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-10-sentence.mp3",
-            "text": "Stretch it until it pulls, and stop before it hurts",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-11-sentence.mp3",
-            "text": "We strengthen the ankle before we let you run on it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-12-sentence.mp3",
-            "text": "Mobility came back first, and the strength took another month",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-13-sentence.mp3",
-            "text": "The return is gradual: walk, then walk faster, then run",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-14-sentence.mp3",
-            "text": "Gradually the stairs stopped being an event",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-15-sentence.mp3",
-            "text": "Therapy is twice a week and the rest of the week is homework",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-16-sentence.mp3",
-            "text": "The massage is not a treat; it is the part that hurts most",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-17-sentence.mp3",
-            "text": "He limped for three weeks and then forgot he had",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-18-sentence.mp3",
-            "text": "The first week discourages everybody, and nobody warns them",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-19-sentence.mp3",
-            "text": "She was motivated on the day of the injury and less so in week five",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-20-sentence.mp3",
-            "text": "Motivation is a plan, not a feeling",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-21-sentence.mp3",
-            "text": "Surgery was an option, and the option was to wait six weeks first",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-22-sentence.mp3",
-            "text": "The tenderness is in one place, and one place is better news than everywhere",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-23-sentence.mp3",
-            "text": "The inflammation went down in four days and the pain stayed",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-24-sentence.mp3",
-            "text": "The knee is stiff for twenty minutes every morning, and then it is fine",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-25-sentence.mp3",
-            "text": "The muscle is sore for two days after therapy, which is the point",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-26-sentence.mp3",
-            "text": "The weakness is in the calf, not in the knee, and nobody looks there",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-27-sentence.mp3",
-            "text": "A joint that has been still for six weeks forgets what it is for",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-28-sentence.mp3",
-            "text": "The muscle came back faster than the confidence did",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-29-sentence.mp3",
-            "text": "A wrist injury is small until you try to open a door",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-30-sentence.mp3",
-            "text": "He rested the elbow on the table and the whole arm went quiet",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-31-sentence.mp3",
-            "text": "The ankle turned on a flat pavement, which is how it usually happens",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-32-sentence.mp3",
-            "text": "The ache is the last thing to go and the first to come back",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-33-sentence.mp3",
-            "text": "Young players bounce back in a month; the rest of us take a season",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-34-sentence.mp3",
-            "text": "She came through the surgery better than the surgeon expected",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U29S-35-sentence.mp3",
-            "text": "He went through six months of therapy and calls it the best thing that happened",
-            "voice": "af_heart"
-        }
-    ],
-    "dialogues": [],
-    "engine": "kokoro",
-    "voice": "af_heart",
-    "slots": [
-        "natural",
-        "slow",
-        "sentence"
-    ]
+ "unit": "B2U29",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B2U29-1-natural.mp3",
+   "text": "injury",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈɪndʒɚɹi"
+  },
+  {
+   "file": "public/wordaudio/B2U29-1-slow.mp3",
+   "text": "injury",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈɪndʒɚɹi"
+  },
+  {
+   "file": "public/wordaudio/B2U29-2-natural.mp3",
+   "text": "injure",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈɪndʒɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-2-slow.mp3",
+   "text": "injure",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈɪndʒɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-3-natural.mp3",
+   "text": "wound",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "wˈuːnd"
+  },
+  {
+   "file": "public/wordaudio/B2U29-3-slow.mp3",
+   "text": "wound",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "wˈuːnd"
+  },
+  {
+   "file": "public/wordaudio/B2U29-4-natural.mp3",
+   "text": "bruise",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bɹˈuːz"
+  },
+  {
+   "file": "public/wordaudio/B2U29-4-slow.mp3",
+   "text": "bruise",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bɹˈuːz"
+  },
+  {
+   "file": "public/wordaudio/B2U29-5-natural.mp3",
+   "text": "strain",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "stɹˈeɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U29-5-slow.mp3",
+   "text": "strain",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "stɹˈeɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U29-6-natural.mp3",
+   "text": "bandage",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bˈændɪdʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-6-slow.mp3",
+   "text": "bandage",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bˈændɪdʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-7-natural.mp3",
+   "text": "specialist",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "spˈɛʃəlˌɪst"
+  },
+  {
+   "file": "public/wordaudio/B2U29-7-slow.mp3",
+   "text": "specialist",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "spˈɛʃəlˌɪst"
+  },
+  {
+   "file": "public/wordaudio/B2U29-8-natural.mp3",
+   "text": "recovery",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹᵻkˈʌvɚɹi"
+  },
+  {
+   "file": "public/wordaudio/B2U29-8-slow.mp3",
+   "text": "recovery",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹᵻkˈʌvɚɹi"
+  },
+  {
+   "file": "public/wordaudio/B2U29-9-natural.mp3",
+   "text": "heal",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "hˈiːl"
+  },
+  {
+   "file": "public/wordaudio/B2U29-9-slow.mp3",
+   "text": "heal",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "hˈiːl"
+  },
+  {
+   "file": "public/wordaudio/B2U29-10-natural.mp3",
+   "text": "stretch",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "stɹˈɛtʃ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-10-slow.mp3",
+   "text": "stretch",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "stɹˈɛtʃ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-11-natural.mp3",
+   "text": "strengthen",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "stɹˈɛŋθən"
+  },
+  {
+   "file": "public/wordaudio/B2U29-11-slow.mp3",
+   "text": "strengthen",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "stɹˈɛŋθən"
+  },
+  {
+   "file": "public/wordaudio/B2U29-12-natural.mp3",
+   "text": "mobility",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "moʊbˈɪlᵻɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U29-12-slow.mp3",
+   "text": "mobility",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "moʊbˈɪlᵻɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U29-13-natural.mp3",
+   "text": "gradual",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɡɹˈædʒuːəl"
+  },
+  {
+   "file": "public/wordaudio/B2U29-13-slow.mp3",
+   "text": "gradual",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɡɹˈædʒuːəl"
+  },
+  {
+   "file": "public/wordaudio/B2U29-14-natural.mp3",
+   "text": "gradually",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɡɹˈædʒuːəli"
+  },
+  {
+   "file": "public/wordaudio/B2U29-14-slow.mp3",
+   "text": "gradually",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɡɹˈædʒuːəli"
+  },
+  {
+   "file": "public/wordaudio/B2U29-15-natural.mp3",
+   "text": "therapy",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "θˈɛɹəpi"
+  },
+  {
+   "file": "public/wordaudio/B2U29-15-slow.mp3",
+   "text": "therapy",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "θˈɛɹəpi"
+  },
+  {
+   "file": "public/wordaudio/B2U29-16-natural.mp3",
+   "text": "massage",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mɐsˈɑːʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-16-slow.mp3",
+   "text": "massage",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mɐsˈɑːʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-17-natural.mp3",
+   "text": "limp",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "lˈɪmp"
+  },
+  {
+   "file": "public/wordaudio/B2U29-17-slow.mp3",
+   "text": "limp",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "lˈɪmp"
+  },
+  {
+   "file": "public/wordaudio/B2U29-18-natural.mp3",
+   "text": "discourage",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dɪskˈɜːɹɪdʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-18-slow.mp3",
+   "text": "discourage",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dɪskˈɜːɹɪdʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-19-natural.mp3",
+   "text": "motivated",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈoʊɾᵻvˌeɪɾᵻd"
+  },
+  {
+   "file": "public/wordaudio/B2U29-19-slow.mp3",
+   "text": "motivated",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈoʊɾᵻvˌeɪɾᵻd"
+  },
+  {
+   "file": "public/wordaudio/B2U29-20-natural.mp3",
+   "text": "motivation",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˌoʊɾɪvˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U29-20-slow.mp3",
+   "text": "motivation",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˌoʊɾɪvˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U29-21-natural.mp3",
+   "text": "surgery",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈɜːdʒɚɹi"
+  },
+  {
+   "file": "public/wordaudio/B2U29-21-slow.mp3",
+   "text": "surgery",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈɜːdʒɚɹi"
+  },
+  {
+   "file": "public/wordaudio/B2U29-22-natural.mp3",
+   "text": "tenderness",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tˈɛndɚnəs"
+  },
+  {
+   "file": "public/wordaudio/B2U29-22-slow.mp3",
+   "text": "tenderness",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tˈɛndɚnəs"
+  },
+  {
+   "file": "public/wordaudio/B2U29-23-natural.mp3",
+   "text": "inflammation",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɪnflæmˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U29-23-slow.mp3",
+   "text": "inflammation",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɪnflæmˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U29-24-natural.mp3",
+   "text": "stiff",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "stˈɪf"
+  },
+  {
+   "file": "public/wordaudio/B2U29-24-slow.mp3",
+   "text": "stiff",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "stˈɪf"
+  },
+  {
+   "file": "public/wordaudio/B2U29-25-natural.mp3",
+   "text": "sore",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈɔːɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-25-slow.mp3",
+   "text": "sore",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈɔːɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-26-natural.mp3",
+   "text": "weakness",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "wˈiːknəs"
+  },
+  {
+   "file": "public/wordaudio/B2U29-26-slow.mp3",
+   "text": "weakness",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "wˈiːknəs"
+  },
+  {
+   "file": "public/wordaudio/B2U29-27-natural.mp3",
+   "text": "joint",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dʒˈɔɪnt"
+  },
+  {
+   "file": "public/wordaudio/B2U29-27-slow.mp3",
+   "text": "joint",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dʒˈɔɪnt"
+  },
+  {
+   "file": "public/wordaudio/B2U29-28-natural.mp3",
+   "text": "muscle",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈʌsəl"
+  },
+  {
+   "file": "public/wordaudio/B2U29-28-slow.mp3",
+   "text": "muscle",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈʌsəl"
+  },
+  {
+   "file": "public/wordaudio/B2U29-29-natural.mp3",
+   "text": "wrist",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈɪst"
+  },
+  {
+   "file": "public/wordaudio/B2U29-29-slow.mp3",
+   "text": "wrist",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈɪst"
+  },
+  {
+   "file": "public/wordaudio/B2U29-30-natural.mp3",
+   "text": "elbow",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈɛlboʊ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-30-slow.mp3",
+   "text": "elbow",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈɛlboʊ"
+  },
+  {
+   "file": "public/wordaudio/B2U29-31-natural.mp3",
+   "text": "ankle",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈæŋkəl"
+  },
+  {
+   "file": "public/wordaudio/B2U29-31-slow.mp3",
+   "text": "ankle",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈæŋkəl"
+  },
+  {
+   "file": "public/wordaudio/B2U29-32-natural.mp3",
+   "text": "ache",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈeɪk"
+  },
+  {
+   "file": "public/wordaudio/B2U29-32-slow.mp3",
+   "text": "ache",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈeɪk"
+  },
+  {
+   "file": "public/wordaudio/B2U29-33-natural.mp3",
+   "text": "bounce back",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bˈaʊns bˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U29-33-slow.mp3",
+   "text": "bounce back",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bˈaʊns bˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U29-34-natural.mp3",
+   "text": "come through",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈʌm θɹˈuː"
+  },
+  {
+   "file": "public/wordaudio/B2U29-34-slow.mp3",
+   "text": "come through",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈʌm θɹˈuː"
+  },
+  {
+   "file": "public/wordaudio/B2U29-35-natural.mp3",
+   "text": "go through",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɡˌoʊ θɹˈuː"
+  },
+  {
+   "file": "public/wordaudio/B2U29-35-slow.mp3",
+   "text": "go through",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɡˌoʊ θɹˈuː"
+  }
+ ],
+ "gloss_clips": [],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B2U29S-1-sentence.mp3",
+   "text": "The injury is small and the recovery is long, which is the unfair part.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-2-sentence.mp3",
+   "text": "He injured the same knee twice and blamed the second one on the first.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-3-sentence.mp3",
+   "text": "The wound closed in a week and the leg was useless for a month.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-4-sentence.mp3",
+   "text": "The bruise was the only proof that anything had happened.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-5-sentence.mp3",
+   "text": "A strain is what you get when you do the right exercise one week too early.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-6-sentence.mp3",
+   "text": "The bandage does the work the muscle is not allowed to do.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-7-sentence.mp3",
+   "text": "The specialist looked at the scan for a minute and asked about the stairs.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-8-sentence.mp3",
+   "text": "Recovery is not a rest; it is a job with hours.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-9-sentence.mp3",
+   "text": "The bone heals in six weeks whether you are patient or not.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-10-sentence.mp3",
+   "text": "Stretch it until it pulls, and stop before it hurts.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-11-sentence.mp3",
+   "text": "We strengthen the ankle before we let you run on it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-12-sentence.mp3",
+   "text": "Mobility came back first, and the strength took another month.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-13-sentence.mp3",
+   "text": "The return is gradual: walk, then walk faster, then run.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-14-sentence.mp3",
+   "text": "Gradually the stairs stopped being an event.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-15-sentence.mp3",
+   "text": "Therapy is twice a week and the rest of the week is homework.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-16-sentence.mp3",
+   "text": "The massage is not a treat; it is the part that hurts most.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-17-sentence.mp3",
+   "text": "He limped for three weeks and then forgot he had.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-18-sentence.mp3",
+   "text": "The first week discourages everybody, and nobody warns them.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-19-sentence.mp3",
+   "text": "She was motivated on the day of the injury and less so in week five.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-20-sentence.mp3",
+   "text": "Motivation is a plan, not a feeling.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-21-sentence.mp3",
+   "text": "Surgery was an option, and the option was to wait six weeks first.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-22-sentence.mp3",
+   "text": "The tenderness is in one place, and one place is better news than everywhere.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-23-sentence.mp3",
+   "text": "The inflammation went down in four days and the pain stayed.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-24-sentence.mp3",
+   "text": "The knee is stiff for twenty minutes every morning, and then it is fine.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-25-sentence.mp3",
+   "text": "The muscle is sore for two days after therapy, which is the point.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-26-sentence.mp3",
+   "text": "The weakness is in the calf, not in the knee, and nobody looks there.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-27-sentence.mp3",
+   "text": "A joint that has been still for six weeks forgets what it is for.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-28-sentence.mp3",
+   "text": "The muscle came back faster than the confidence did.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-29-sentence.mp3",
+   "text": "A wrist injury is small until you try to open a door.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-30-sentence.mp3",
+   "text": "He rested the elbow on the table and the whole arm went quiet.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-31-sentence.mp3",
+   "text": "The ankle turned on a flat pavement, which is how it usually happens.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-32-sentence.mp3",
+   "text": "The ache is the last thing to go and the first to come back.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-33-sentence.mp3",
+   "text": "Young players bounce back in a month; the rest of us take a season.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-34-sentence.mp3",
+   "text": "She came through the surgery better than the surgeon expected.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U29S-35-sentence.mp3",
+   "text": "He went through six months of therapy and calls it the best thing that happened.",
+   "voice": "af_heart"
+  }
+ ],
+ "dialogues": [],
+ "engine": "kokoro",
+ "voice": "af_heart",
+ "slots": [
+  "natural",
+  "slow",
+  "sentence"
+ ]
 }

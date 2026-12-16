@@ -1,700 +1,700 @@
 {
-    "unit": "B2U22",
-    "word_clips": [
-        {
-            "file": "public/wordaudio/B2U22-1-natural.mp3",
-            "text": "employer",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɛmplˈɔɪɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U22-1-slow.mp3",
-            "text": "employer",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɛmplˈɔɪɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U22-2-natural.mp3",
-            "text": "employment",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɛmplˈɔɪmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-2-slow.mp3",
-            "text": "employment",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɛmplˈɔɪmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-3-natural.mp3",
-            "text": "unemployment",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ʌnɛmplˈɔɪmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-3-slow.mp3",
-            "text": "unemployment",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ʌnɛmplˈɔɪmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-4-natural.mp3",
-            "text": "unemployed",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ʌnɛmplˈɔɪd"
-        },
-        {
-            "file": "public/wordaudio/B2U22-4-slow.mp3",
-            "text": "unemployed",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ʌnɛmplˈɔɪd"
-        },
-        {
-            "file": "public/wordaudio/B2U22-5-natural.mp3",
-            "text": "redundant",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻdˈʌndənt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-5-slow.mp3",
-            "text": "redundant",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻdˈʌndənt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-6-natural.mp3",
-            "text": "sack",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U22-6-slow.mp3",
-            "text": "sack",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U22-7-natural.mp3",
-            "text": "resign",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹɪzˈaɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U22-7-slow.mp3",
-            "text": "resign",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹɪzˈaɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U22-8-natural.mp3",
-            "text": "union",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "jˈuːniən"
-        },
-        {
-            "file": "public/wordaudio/B2U22-8-slow.mp3",
-            "text": "union",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "jˈuːniən"
-        },
-        {
-            "file": "public/wordaudio/B2U22-9-natural.mp3",
-            "text": "strike",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stɹˈaɪk"
-        },
-        {
-            "file": "public/wordaudio/B2U22-9-slow.mp3",
-            "text": "strike",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stɹˈaɪk"
-        },
-        {
-            "file": "public/wordaudio/B2U22-10-natural.mp3",
-            "text": "member",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈɛmbɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U22-10-slow.mp3",
-            "text": "member",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈɛmbɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U22-11-natural.mp3",
-            "text": "membership",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈɛmbɚʃˌɪp"
-        },
-        {
-            "file": "public/wordaudio/B2U22-11-slow.mp3",
-            "text": "membership",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈɛmbɚʃˌɪp"
-        },
-        {
-            "file": "public/wordaudio/B2U22-12-natural.mp3",
-            "text": "representative",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˌɛpɹᵻzˈɛntətˌɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U22-12-slow.mp3",
-            "text": "representative",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˌɛpɹᵻzˈɛntətˌɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U22-13-natural.mp3",
-            "text": "represent",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˌɛpɹᵻzˈɛnt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-13-slow.mp3",
-            "text": "represent",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˌɛpɹᵻzˈɛnt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-14-natural.mp3",
-            "text": "repression",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻpɹˈɛʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U22-14-slow.mp3",
-            "text": "repression",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻpɹˈɛʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U22-15-natural.mp3",
-            "text": "legal",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈiːɡəl"
-        },
-        {
-            "file": "public/wordaudio/B2U22-15-slow.mp3",
-            "text": "legal",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈiːɡəl"
-        },
-        {
-            "file": "public/wordaudio/B2U22-16-natural.mp3",
-            "text": "illegal",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɪlˈiːɡəl"
-        },
-        {
-            "file": "public/wordaudio/B2U22-16-slow.mp3",
-            "text": "illegal",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɪlˈiːɡəl"
-        },
-        {
-            "file": "public/wordaudio/B2U22-17-natural.mp3",
-            "text": "legally",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈiːɡəli"
-        },
-        {
-            "file": "public/wordaudio/B2U22-17-slow.mp3",
-            "text": "legally",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈiːɡəli"
-        },
-        {
-            "file": "public/wordaudio/B2U22-18-natural.mp3",
-            "text": "illegally",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɪlˈiːɡəli"
-        },
-        {
-            "file": "public/wordaudio/B2U22-18-slow.mp3",
-            "text": "illegally",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɪlˈiːɡəli"
-        },
-        {
-            "file": "public/wordaudio/B2U22-19-natural.mp3",
-            "text": "discrimination",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dɪskɹˌɪmᵻnˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U22-19-slow.mp3",
-            "text": "discrimination",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dɪskɹˌɪmᵻnˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U22-20-natural.mp3",
-            "text": "discriminate",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dɪskɹˈɪmᵻnˌeɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-20-slow.mp3",
-            "text": "discriminate",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dɪskɹˈɪmᵻnˌeɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-21-natural.mp3",
-            "text": "human rights",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "hjˈuːmən ɹˈaɪts"
-        },
-        {
-            "file": "public/wordaudio/B2U22-21-slow.mp3",
-            "text": "human rights",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "hjˈuːmən ɹˈaɪts"
-        },
-        {
-            "file": "public/wordaudio/B2U22-22-natural.mp3",
-            "text": "hearing",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "hˈɪɹɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U22-22-slow.mp3",
-            "text": "hearing",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "hˈɪɹɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U22-23-natural.mp3",
-            "text": "negotiation",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "nᵻɡˌoʊʃɪˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U22-23-slow.mp3",
-            "text": "negotiation",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "nᵻɡˌoʊʃɪˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U22-24-natural.mp3",
-            "text": "settlement",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈɛɾəlmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-24-slow.mp3",
-            "text": "settlement",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈɛɾəlmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-25-natural.mp3",
-            "text": "workplace",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈɜːkpleɪs"
-        },
-        {
-            "file": "public/wordaudio/B2U22-25-slow.mp3",
-            "text": "workplace",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈɜːkpleɪs"
-        },
-        {
-            "file": "public/wordaudio/B2U22-26-natural.mp3",
-            "text": "affair",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɐfˈɛɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U22-26-slow.mp3",
-            "text": "affair",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɐfˈɛɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U22-27-natural.mp3",
-            "text": "noticeable",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "nˈoʊɾɪsəbəl"
-        },
-        {
-            "file": "public/wordaudio/B2U22-27-slow.mp3",
-            "text": "noticeable",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "nˈoʊɾɪsəbəl"
-        },
-        {
-            "file": "public/wordaudio/B2U22-28-natural.mp3",
-            "text": "treatment",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tɹˈiːtmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-28-slow.mp3",
-            "text": "treatment",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tɹˈiːtmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-29-natural.mp3",
-            "text": "treat",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tɹˈiːt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-29-slow.mp3",
-            "text": "treat",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tɹˈiːt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-30-natural.mp3",
-            "text": "mistreat",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mɪstɹˈiːt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-30-slow.mp3",
-            "text": "mistreat",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mɪstɹˈiːt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-31-natural.mp3",
-            "text": "compensate",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈɑːmpənsˌeɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-31-slow.mp3",
-            "text": "compensate",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈɑːmpənsˌeɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-32-natural.mp3",
-            "text": "fair",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "fˈɛɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U22-32-slow.mp3",
-            "text": "fair",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "fˈɛɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U22-33-natural.mp3",
-            "text": "unfairly",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ʌnfˈɛɹli"
-        },
-        {
-            "file": "public/wordaudio/B2U22-33-slow.mp3",
-            "text": "unfairly",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ʌnfˈɛɹli"
-        },
-        {
-            "file": "public/wordaudio/B2U22-34-natural.mp3",
-            "text": "lay off",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈeɪ ˈɔf"
-        },
-        {
-            "file": "public/wordaudio/B2U22-34-slow.mp3",
-            "text": "lay off",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈeɪ ˈɔf"
-        },
-        {
-            "file": "public/wordaudio/B2U22-35-natural.mp3",
-            "text": "walk out",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈɔːk ˈaʊt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-35-slow.mp3",
-            "text": "walk out",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈɔːk ˈaʊt"
-        },
-        {
-            "file": "public/wordaudio/B2U22-36-natural.mp3",
-            "text": "fight back",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "fˈaɪt bˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U22-36-slow.mp3",
-            "text": "fight back",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "fˈaɪt bˈæk"
-        }
-    ],
-    "gloss_clips": [],
-    "sentence_clips": [
-        {
-            "file": "public/wordaudio/B2U22S-1-sentence.mp3",
-            "text": "The employer says the job disappeared, and the job has a new title and a new person",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-2-sentence.mp3",
-            "text": "Employment here is seasonal, and the season ends in November",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-3-sentence.mp3",
-            "text": "Unemployment in the district went up two points and the office says it is a survey",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-4-sentence.mp3",
-            "text": "He has been unemployed since March, and the letter says February",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-5-sentence.mp3",
-            "text": "The post was made redundant, and the work is still being done",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-6-sentence.mp3",
-            "text": "They sacked him on a Thursday, in a room with no chair",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-7-sentence.mp3",
-            "text": "He was asked to resign, and a letter he did not write was typed for him",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-8-sentence.mp3",
-            "text": "The union has four hundred members here and one of them is the manager",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-9-sentence.mp3",
-            "text": "The strike lasted two days and the third day was a negotiation",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-10-sentence.mp3",
-            "text": "Every member was told, and the two who were not were the two who were dismissed",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-11-sentence.mp3",
-            "text": "Membership costs two per cent of the wage and buys a lawyer",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-12-sentence.mp3",
-            "text": "The representative asked for the list, and the list is the whole case",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-13-sentence.mp3",
-            "text": "She represents eleven people and none of them is in the room",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-14-sentence.mp3",
-            "text": "What happened next was not a dismissal, it was repression with a form",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-15-sentence.mp3",
-            "text": "The process was legal and it was wrong, and both of those are true",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-16-sentence.mp3",
-            "text": "Dismissing the representative first is illegal, and it is also the oldest trick",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-17-sentence.mp3",
-            "text": "They did it legally, in the sense that nobody stopped them",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-18-sentence.mp3",
-            "text": "The list was illegally withheld, and the withholding is what the hearing is about",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-19-sentence.mp3",
-            "text": "The discrimination is in the shift pattern, and the shift pattern is a spreadsheet",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-20-sentence.mp3",
-            "text": "They did not discriminate in the letter; they discriminated in who was told",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-21-sentence.mp3",
-            "text": "A union is a human rights question before it is a wage question",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-22-sentence.mp3",
-            "text": "The hearing is in June, and the company asked for September twice",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-23-sentence.mp3",
-            "text": "The negotiation took four hours and the agreement took four minutes",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-24-sentence.mp3",
-            "text": "The settlement is confidential, which is the point of a settlement",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-25-sentence.mp3",
-            "text": "The workplace is forty people and one room with the heating on all year",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-26-sentence.mp3",
-            "text": "The whole affair took nine months and produced one paragraph",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-27-sentence.mp3",
-            "text": "There is a noticeable change in who works Fridays",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-28-sentence.mp3",
-            "text": "The treatment of the two was different from the first letter",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-29-sentence.mp3",
-            "text": "They treat the night shift as if it were not the same job",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-30-sentence.mp3",
-            "text": "Nobody was mistreated in the room, and the room is not the whole story",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-31-sentence.mp3",
-            "text": "They offered to compensate him for the notice and not for the year",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-32-sentence.mp3",
-            "text": "The rule is fair and the way it was applied was not",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-33-sentence.mp3",
-            "text": "He was chosen unfairly, and the list would have shown it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-34-sentence.mp3",
-            "text": "They laid off six people and hired two in the same week",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-35-sentence.mp3",
-            "text": "The representative walked out when the list was refused",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U22S-36-sentence.mp3",
-            "text": "They fought back with the rota, which nobody had asked for and everybody had signed",
-            "voice": "af_heart"
-        }
-    ],
-    "dialogues": [],
-    "engine": "kokoro",
-    "voice": "af_heart",
-    "slots": [
-        "natural",
-        "slow",
-        "sentence"
-    ]
+ "unit": "B2U22",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B2U22-1-natural.mp3",
+   "text": "employer",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɛmplˈɔɪɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U22-1-slow.mp3",
+   "text": "employer",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɛmplˈɔɪɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U22-2-natural.mp3",
+   "text": "employment",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɛmplˈɔɪmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-2-slow.mp3",
+   "text": "employment",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɛmplˈɔɪmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-3-natural.mp3",
+   "text": "unemployment",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ʌnɛmplˈɔɪmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-3-slow.mp3",
+   "text": "unemployment",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ʌnɛmplˈɔɪmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-4-natural.mp3",
+   "text": "unemployed",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ʌnɛmplˈɔɪd"
+  },
+  {
+   "file": "public/wordaudio/B2U22-4-slow.mp3",
+   "text": "unemployed",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ʌnɛmplˈɔɪd"
+  },
+  {
+   "file": "public/wordaudio/B2U22-5-natural.mp3",
+   "text": "redundant",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹᵻdˈʌndənt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-5-slow.mp3",
+   "text": "redundant",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹᵻdˈʌndənt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-6-natural.mp3",
+   "text": "sack",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U22-6-slow.mp3",
+   "text": "sack",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U22-7-natural.mp3",
+   "text": "resign",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹɪzˈaɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U22-7-slow.mp3",
+   "text": "resign",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹɪzˈaɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U22-8-natural.mp3",
+   "text": "union",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "jˈuːniən"
+  },
+  {
+   "file": "public/wordaudio/B2U22-8-slow.mp3",
+   "text": "union",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "jˈuːniən"
+  },
+  {
+   "file": "public/wordaudio/B2U22-9-natural.mp3",
+   "text": "strike",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "stɹˈaɪk"
+  },
+  {
+   "file": "public/wordaudio/B2U22-9-slow.mp3",
+   "text": "strike",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "stɹˈaɪk"
+  },
+  {
+   "file": "public/wordaudio/B2U22-10-natural.mp3",
+   "text": "member",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈɛmbɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U22-10-slow.mp3",
+   "text": "member",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈɛmbɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U22-11-natural.mp3",
+   "text": "membership",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈɛmbɚʃˌɪp"
+  },
+  {
+   "file": "public/wordaudio/B2U22-11-slow.mp3",
+   "text": "membership",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈɛmbɚʃˌɪp"
+  },
+  {
+   "file": "public/wordaudio/B2U22-12-natural.mp3",
+   "text": "representative",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˌɛpɹᵻzˈɛntətˌɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U22-12-slow.mp3",
+   "text": "representative",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˌɛpɹᵻzˈɛntətˌɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U22-13-natural.mp3",
+   "text": "represent",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˌɛpɹᵻzˈɛnt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-13-slow.mp3",
+   "text": "represent",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˌɛpɹᵻzˈɛnt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-14-natural.mp3",
+   "text": "repression",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹᵻpɹˈɛʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U22-14-slow.mp3",
+   "text": "repression",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹᵻpɹˈɛʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U22-15-natural.mp3",
+   "text": "legal",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "lˈiːɡəl"
+  },
+  {
+   "file": "public/wordaudio/B2U22-15-slow.mp3",
+   "text": "legal",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "lˈiːɡəl"
+  },
+  {
+   "file": "public/wordaudio/B2U22-16-natural.mp3",
+   "text": "illegal",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɪlˈiːɡəl"
+  },
+  {
+   "file": "public/wordaudio/B2U22-16-slow.mp3",
+   "text": "illegal",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɪlˈiːɡəl"
+  },
+  {
+   "file": "public/wordaudio/B2U22-17-natural.mp3",
+   "text": "legally",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "lˈiːɡəli"
+  },
+  {
+   "file": "public/wordaudio/B2U22-17-slow.mp3",
+   "text": "legally",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "lˈiːɡəli"
+  },
+  {
+   "file": "public/wordaudio/B2U22-18-natural.mp3",
+   "text": "illegally",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɪlˈiːɡəli"
+  },
+  {
+   "file": "public/wordaudio/B2U22-18-slow.mp3",
+   "text": "illegally",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɪlˈiːɡəli"
+  },
+  {
+   "file": "public/wordaudio/B2U22-19-natural.mp3",
+   "text": "discrimination",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dɪskɹˌɪmᵻnˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U22-19-slow.mp3",
+   "text": "discrimination",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dɪskɹˌɪmᵻnˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U22-20-natural.mp3",
+   "text": "discriminate",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dɪskɹˈɪmᵻnˌeɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-20-slow.mp3",
+   "text": "discriminate",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dɪskɹˈɪmᵻnˌeɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-21-natural.mp3",
+   "text": "human rights",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "hjˈuːmən ɹˈaɪts"
+  },
+  {
+   "file": "public/wordaudio/B2U22-21-slow.mp3",
+   "text": "human rights",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "hjˈuːmən ɹˈaɪts"
+  },
+  {
+   "file": "public/wordaudio/B2U22-22-natural.mp3",
+   "text": "hearing",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "hˈɪɹɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U22-22-slow.mp3",
+   "text": "hearing",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "hˈɪɹɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U22-23-natural.mp3",
+   "text": "negotiation",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "nᵻɡˌoʊʃɪˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U22-23-slow.mp3",
+   "text": "negotiation",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "nᵻɡˌoʊʃɪˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U22-24-natural.mp3",
+   "text": "settlement",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈɛɾəlmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-24-slow.mp3",
+   "text": "settlement",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈɛɾəlmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-25-natural.mp3",
+   "text": "workplace",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "wˈɜːkpleɪs"
+  },
+  {
+   "file": "public/wordaudio/B2U22-25-slow.mp3",
+   "text": "workplace",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "wˈɜːkpleɪs"
+  },
+  {
+   "file": "public/wordaudio/B2U22-26-natural.mp3",
+   "text": "affair",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɐfˈɛɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U22-26-slow.mp3",
+   "text": "affair",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɐfˈɛɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U22-27-natural.mp3",
+   "text": "noticeable",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "nˈoʊɾɪsəbəl"
+  },
+  {
+   "file": "public/wordaudio/B2U22-27-slow.mp3",
+   "text": "noticeable",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "nˈoʊɾɪsəbəl"
+  },
+  {
+   "file": "public/wordaudio/B2U22-28-natural.mp3",
+   "text": "treatment",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tɹˈiːtmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-28-slow.mp3",
+   "text": "treatment",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tɹˈiːtmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-29-natural.mp3",
+   "text": "treat",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tɹˈiːt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-29-slow.mp3",
+   "text": "treat",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tɹˈiːt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-30-natural.mp3",
+   "text": "mistreat",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mɪstɹˈiːt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-30-slow.mp3",
+   "text": "mistreat",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mɪstɹˈiːt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-31-natural.mp3",
+   "text": "compensate",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈɑːmpənsˌeɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-31-slow.mp3",
+   "text": "compensate",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈɑːmpənsˌeɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-32-natural.mp3",
+   "text": "fair",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "fˈɛɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U22-32-slow.mp3",
+   "text": "fair",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "fˈɛɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U22-33-natural.mp3",
+   "text": "unfairly",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ʌnfˈɛɹli"
+  },
+  {
+   "file": "public/wordaudio/B2U22-33-slow.mp3",
+   "text": "unfairly",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ʌnfˈɛɹli"
+  },
+  {
+   "file": "public/wordaudio/B2U22-34-natural.mp3",
+   "text": "lay off",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "lˈeɪ ˈɔf"
+  },
+  {
+   "file": "public/wordaudio/B2U22-34-slow.mp3",
+   "text": "lay off",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "lˈeɪ ˈɔf"
+  },
+  {
+   "file": "public/wordaudio/B2U22-35-natural.mp3",
+   "text": "walk out",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "wˈɔːk ˈaʊt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-35-slow.mp3",
+   "text": "walk out",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "wˈɔːk ˈaʊt"
+  },
+  {
+   "file": "public/wordaudio/B2U22-36-natural.mp3",
+   "text": "fight back",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "fˈaɪt bˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U22-36-slow.mp3",
+   "text": "fight back",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "fˈaɪt bˈæk"
+  }
+ ],
+ "gloss_clips": [],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B2U22S-1-sentence.mp3",
+   "text": "The employer says the job disappeared, and the job has a new title and a new person.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-2-sentence.mp3",
+   "text": "Employment here is seasonal, and the season ends in November.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-3-sentence.mp3",
+   "text": "Unemployment in the district went up two points and the office says it is a survey.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-4-sentence.mp3",
+   "text": "He has been unemployed since March, and the letter says February.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-5-sentence.mp3",
+   "text": "The post was made redundant, and the work is still being done.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-6-sentence.mp3",
+   "text": "They sacked him on a Thursday, in a room with no chair.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-7-sentence.mp3",
+   "text": "He was asked to resign, and a letter he did not write was typed for him.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-8-sentence.mp3",
+   "text": "The union has four hundred members here and one of them is the manager.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-9-sentence.mp3",
+   "text": "The strike lasted two days and the third day was a negotiation.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-10-sentence.mp3",
+   "text": "Every member was told, and the two who were not were the two who were dismissed.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-11-sentence.mp3",
+   "text": "Membership costs two per cent of the wage and buys a lawyer.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-12-sentence.mp3",
+   "text": "The representative asked for the list, and the list is the whole case.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-13-sentence.mp3",
+   "text": "She represents eleven people and none of them is in the room.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-14-sentence.mp3",
+   "text": "What happened next was not a dismissal, it was repression with a form.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-15-sentence.mp3",
+   "text": "The process was legal and it was wrong, and both of those are true.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-16-sentence.mp3",
+   "text": "Dismissing the representative first is illegal, and it is also the oldest trick.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-17-sentence.mp3",
+   "text": "They did it legally, in the sense that nobody stopped them.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-18-sentence.mp3",
+   "text": "The list was illegally withheld, and the withholding is what the hearing is about.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-19-sentence.mp3",
+   "text": "The discrimination is in the shift pattern, and the shift pattern is a spreadsheet.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-20-sentence.mp3",
+   "text": "They did not discriminate in the letter; they discriminated in who was told.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-21-sentence.mp3",
+   "text": "A union is a human rights question before it is a wage question.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-22-sentence.mp3",
+   "text": "The hearing is in June, and the company asked for September twice.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-23-sentence.mp3",
+   "text": "The negotiation took four hours and the agreement took four minutes.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-24-sentence.mp3",
+   "text": "The settlement is confidential, which is the point of a settlement.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-25-sentence.mp3",
+   "text": "The workplace is forty people and one room with the heating on all year.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-26-sentence.mp3",
+   "text": "The whole affair took nine months and produced one paragraph.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-27-sentence.mp3",
+   "text": "There is a noticeable change in who works Fridays.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-28-sentence.mp3",
+   "text": "The treatment of the two was different from the first letter.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-29-sentence.mp3",
+   "text": "They treat the night shift as if it were not the same job.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-30-sentence.mp3",
+   "text": "Nobody was mistreated in the room, and the room is not the whole story.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-31-sentence.mp3",
+   "text": "They offered to compensate him for the notice and not for the year.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-32-sentence.mp3",
+   "text": "The rule is fair and the way it was applied was not.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-33-sentence.mp3",
+   "text": "He was chosen unfairly, and the list would have shown it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-34-sentence.mp3",
+   "text": "They laid off six people and hired two in the same week.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-35-sentence.mp3",
+   "text": "The representative walked out when the list was refused.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U22S-36-sentence.mp3",
+   "text": "They fought back with the rota, which nobody had asked for and everybody had signed.",
+   "voice": "af_heart"
+  }
+ ],
+ "dialogues": [],
+ "engine": "kokoro",
+ "voice": "af_heart",
+ "slots": [
+  "natural",
+  "slow",
+  "sentence"
+ ]
 }

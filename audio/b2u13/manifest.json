@@ -1,700 +1,700 @@
 {
-    "unit": "B2U13",
-    "word_clips": [
-        {
-            "file": "public/wordaudio/B2U13-1-natural.mp3",
-            "text": "entrepreneur",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˌɑːntɹɪpɹənˈʊɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-1-slow.mp3",
-            "text": "entrepreneur",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˌɑːntɹɪpɹənˈʊɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-2-natural.mp3",
-            "text": "venture",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "vˈɛntʃɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-2-slow.mp3",
-            "text": "venture",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "vˈɛntʃɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-3-natural.mp3",
-            "text": "launch",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈɑːntʃ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-3-slow.mp3",
-            "text": "launch",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈɑːntʃ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-4-natural.mp3",
-            "text": "demand",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dᵻmˈænd"
-        },
-        {
-            "file": "public/wordaudio/B2U13-4-slow.mp3",
-            "text": "demand",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dᵻmˈænd"
-        },
-        {
-            "file": "public/wordaudio/B2U13-7-natural.mp3",
-            "text": "growth",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɡɹˈoʊθ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-7-slow.mp3",
-            "text": "growth",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɡɹˈoʊθ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-8-natural.mp3",
-            "text": "expand",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɛkspˈænd"
-        },
-        {
-            "file": "public/wordaudio/B2U13-8-slow.mp3",
-            "text": "expand",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɛkspˈænd"
-        },
-        {
-            "file": "public/wordaudio/B2U13-9-natural.mp3",
-            "text": "profit",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɹˈɑːfɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U13-9-slow.mp3",
-            "text": "profit",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɹˈɑːfɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U13-10-natural.mp3",
-            "text": "loss",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈɔs"
-        },
-        {
-            "file": "public/wordaudio/B2U13-10-slow.mp3",
-            "text": "loss",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈɔs"
-        },
-        {
-            "file": "public/wordaudio/B2U13-11-natural.mp3",
-            "text": "revenue",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɛvənˌuː"
-        },
-        {
-            "file": "public/wordaudio/B2U13-11-slow.mp3",
-            "text": "revenue",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɛvənˌuː"
-        },
-        {
-            "file": "public/wordaudio/B2U13-12-natural.mp3",
-            "text": "investor",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɪnvˈɛstɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-12-slow.mp3",
-            "text": "investor",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɪnvˈɛstɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-13-natural.mp3",
-            "text": "partnership",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˈɑːɹtnɚʃˌɪp"
-        },
-        {
-            "file": "public/wordaudio/B2U13-13-slow.mp3",
-            "text": "partnership",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˈɑːɹtnɚʃˌɪp"
-        },
-        {
-            "file": "public/wordaudio/B2U13-14-natural.mp3",
-            "text": "donation",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "doʊnˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U13-14-slow.mp3",
-            "text": "donation",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "doʊnˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U13-15-natural.mp3",
-            "text": "stock",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stˈɑːk"
-        },
-        {
-            "file": "public/wordaudio/B2U13-15-slow.mp3",
-            "text": "stock",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stˈɑːk"
-        },
-        {
-            "file": "public/wordaudio/B2U13-16-natural.mp3",
-            "text": "location",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "loʊkˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U13-16-slow.mp3",
-            "text": "location",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "loʊkˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U13-17-natural.mp3",
-            "text": "parking",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˈɑːɹkɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-17-slow.mp3",
-            "text": "parking",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˈɑːɹkɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-18-natural.mp3",
-            "text": "outlet",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈaʊtlɛt"
-        },
-        {
-            "file": "public/wordaudio/B2U13-18-slow.mp3",
-            "text": "outlet",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈaʊtlɛt"
-        },
-        {
-            "file": "public/wordaudio/B2U13-19-natural.mp3",
-            "text": "landlord",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈændlɔːɹd"
-        },
-        {
-            "file": "public/wordaudio/B2U13-19-slow.mp3",
-            "text": "landlord",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈændlɔːɹd"
-        },
-        {
-            "file": "public/wordaudio/B2U13-20-natural.mp3",
-            "text": "commercial",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kəmˈɜːʃəl"
-        },
-        {
-            "file": "public/wordaudio/B2U13-20-slow.mp3",
-            "text": "commercial",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kəmˈɜːʃəl"
-        },
-        {
-            "file": "public/wordaudio/B2U13-21-natural.mp3",
-            "text": "inspection",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɪnspˈɛkʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U13-21-slow.mp3",
-            "text": "inspection",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɪnspˈɛkʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U13-22-natural.mp3",
-            "text": "board",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bˈɔːɹd"
-        },
-        {
-            "file": "public/wordaudio/B2U13-22-slow.mp3",
-            "text": "board",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bˈɔːɹd"
-        },
-        {
-            "file": "public/wordaudio/B2U13-23-natural.mp3",
-            "text": "promotion",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɹəmˈoʊʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U13-23-slow.mp3",
-            "text": "promotion",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɹəmˈoʊʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U13-24-natural.mp3",
-            "text": "advert",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈædvɜːt"
-        },
-        {
-            "file": "public/wordaudio/B2U13-24-slow.mp3",
-            "text": "advert",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈædvɜːt"
-        },
-        {
-            "file": "public/wordaudio/B2U13-25-natural.mp3",
-            "text": "marketing",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈɑːɹkɪɾɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-25-slow.mp3",
-            "text": "marketing",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈɑːɹkɪɾɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-26-natural.mp3",
-            "text": "logo",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈoʊɡoʊ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-26-slow.mp3",
-            "text": "logo",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈoʊɡoʊ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-27-natural.mp3",
-            "text": "slogan",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "slˈoʊɡən"
-        },
-        {
-            "file": "public/wordaudio/B2U13-27-slow.mp3",
-            "text": "slogan",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "slˈoʊɡən"
-        },
-        {
-            "file": "public/wordaudio/B2U13-28-natural.mp3",
-            "text": "loyalty",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈɔɪəlɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U13-28-slow.mp3",
-            "text": "loyalty",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈɔɪəlɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U13-29-natural.mp3",
-            "text": "reputation",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˌɛpjuːtˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U13-29-slow.mp3",
-            "text": "reputation",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˌɛpjuːtˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U13-30-natural.mp3",
-            "text": "retail",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈiːteɪl"
-        },
-        {
-            "file": "public/wordaudio/B2U13-30-slow.mp3",
-            "text": "retail",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈiːteɪl"
-        },
-        {
-            "file": "public/wordaudio/B2U13-31-natural.mp3",
-            "text": "manufacture",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˌænjuːfˈæktʃɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-31-slow.mp3",
-            "text": "manufacture",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˌænjuːfˈæktʃɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-32-natural.mp3",
-            "text": "flow",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "flˈoʊ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-32-slow.mp3",
-            "text": "flow",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "flˈoʊ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-33-natural.mp3",
-            "text": "failure",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "fˈeɪlɪɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-33-slow.mp3",
-            "text": "failure",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "fˈeɪlɪɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-34-natural.mp3",
-            "text": "set up",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈɛt ˈʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U13-34-slow.mp3",
-            "text": "set up",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈɛt ˈʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U13-35-natural.mp3",
-            "text": "start up",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stˈɑːɹt ˈʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U13-35-slow.mp3",
-            "text": "start up",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stˈɑːɹt ˈʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U13-36-natural.mp3",
-            "text": "pay off",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˈeɪ ˈɔf"
-        },
-        {
-            "file": "public/wordaudio/B2U13-36-slow.mp3",
-            "text": "pay off",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˈeɪ ˈɔf"
-        },
-        {
-            "file": "public/wordaudio/B2U13-5-natural.mp3",
-            "text": "competitor",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kəmpˈɛɾɪɾɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-5-slow.mp3",
-            "text": "competitor",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kəmpˈɛɾɪɾɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U13-6-natural.mp3",
-            "text": "rival",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈaɪvəl"
-        },
-        {
-            "file": "public/wordaudio/B2U13-6-slow.mp3",
-            "text": "rival",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈaɪvəl"
-        }
-    ],
-    "gloss_clips": [],
-    "sentence_clips": [
-        {
-            "file": "public/wordaudio/B2U13S-1-sentence.mp3",
-            "text": "The entrepreneur behind the shop is thirty-one and still works nights",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-2-sentence.mp3",
-            "text": "The venture began with one table at a market in Mansoura",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-3-sentence.mp3",
-            "text": "We launch on the first of May, whether the sign is ready or not",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-4-sentence.mp3",
-            "text": "The demand is for small portions, not for the family size",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-7-sentence.mp3",
-            "text": "The growth in the second month was twenty orders a week",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-8-sentence.mp3",
-            "text": "We expand to the second room only when the first one is full every day",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-9-sentence.mp3",
-            "text": "The profit in the first month was four thousand, before the rent",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-10-sentence.mp3",
-            "text": "The loss was small, and we knew why it happened",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-11-sentence.mp3",
-            "text": "Revenue is not profit, and the bank statement shows only the first",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-12-sentence.mp3",
-            "text": "The investor wants a share of the shop, not a loan repaid",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-13-sentence.mp3",
-            "text": "The partnership is written on two pages, and both names are on the licence",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-14-sentence.mp3",
-            "text": "The first month's equipment came from a donation, not from the bank",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-15-sentence.mp3",
-            "text": "The stock is small on purpose, because the room is cold and damp",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-16-sentence.mp3",
-            "text": "The location decides more than the price does",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-17-sentence.mp3",
-            "text": "There is no parking in front, so people stop for a minute and leave",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-18-sentence.mp3",
-            "text": "The second outlet is smaller and sells only the two best lines",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-19-sentence.mp3",
-            "text": "The landlord wants three months in advance and a year in writing",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-20-sentence.mp3",
-            "text": "A commercial licence takes longer than a flat does",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-21-sentence.mp3",
-            "text": "The inspection found one socket and no window in the back room",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-22-sentence.mp3",
-            "text": "They boarded the back window and the inspection passed on the second visit",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-23-sentence.mp3",
-            "text": "The opening promotion was a free coffee with every sandwich",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-24-sentence.mp3",
-            "text": "The advert cost two hundred and brought eleven people",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-25-sentence.mp3",
-            "text": "Marketing here is the sign, the price list and one photograph a day",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-26-sentence.mp3",
-            "text": "The logo is one line, so it still reads on a small bag",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-27-sentence.mp3",
-            "text": "The slogan is three words, and nobody in the shop agrees on them",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-28-sentence.mp3",
-            "text": "Loyalty is built by the tenth visit, not by the first",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-29-sentence.mp3",
-            "text": "The reputation of the street matters more than the reputation of one shop",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-30-sentence.mp3",
-            "text": "Retail means small sales every day, not one large order a month",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-31-sentence.mp3",
-            "text": "We manufacture the fillings here and buy the bread from the bakery",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-32-sentence.mp3",
-            "text": "The cash flow is the reason a busy shop can still fail",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-33-sentence.mp3",
-            "text": "The failure of the first branch taught us what to write down",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-34-sentence.mp3",
-            "text": "We set up the tables on Friday and opened on Saturday",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-35-sentence.mp3",
-            "text": "They started up with two hundred pounds and one recipe",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-36-sentence.mp3",
-            "text": "The second year paid off, and the loan was paid off in the third",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-5-sentence.mp3",
-            "text": "Our competitor opens at six and we open at eight",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U13S-6-sentence.mp3",
-            "text": "The rival on the same street has been there for twelve years",
-            "voice": "af_heart"
-        }
-    ],
-    "dialogues": [],
-    "engine": "kokoro",
-    "voice": "af_heart",
-    "slots": [
-        "natural",
-        "slow",
-        "sentence"
-    ]
+ "unit": "B2U13",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B2U13-1-natural.mp3",
+   "text": "entrepreneur",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˌɑːntɹɪpɹənˈʊɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-1-slow.mp3",
+   "text": "entrepreneur",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˌɑːntɹɪpɹənˈʊɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-2-natural.mp3",
+   "text": "venture",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "vˈɛntʃɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-2-slow.mp3",
+   "text": "venture",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "vˈɛntʃɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-3-natural.mp3",
+   "text": "launch",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "lˈɑːntʃ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-3-slow.mp3",
+   "text": "launch",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "lˈɑːntʃ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-4-natural.mp3",
+   "text": "demand",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dᵻmˈænd"
+  },
+  {
+   "file": "public/wordaudio/B2U13-4-slow.mp3",
+   "text": "demand",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dᵻmˈænd"
+  },
+  {
+   "file": "public/wordaudio/B2U13-7-natural.mp3",
+   "text": "growth",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɡɹˈoʊθ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-7-slow.mp3",
+   "text": "growth",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɡɹˈoʊθ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-8-natural.mp3",
+   "text": "expand",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɛkspˈænd"
+  },
+  {
+   "file": "public/wordaudio/B2U13-8-slow.mp3",
+   "text": "expand",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɛkspˈænd"
+  },
+  {
+   "file": "public/wordaudio/B2U13-9-natural.mp3",
+   "text": "profit",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pɹˈɑːfɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U13-9-slow.mp3",
+   "text": "profit",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pɹˈɑːfɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U13-10-natural.mp3",
+   "text": "loss",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "lˈɔs"
+  },
+  {
+   "file": "public/wordaudio/B2U13-10-slow.mp3",
+   "text": "loss",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "lˈɔs"
+  },
+  {
+   "file": "public/wordaudio/B2U13-11-natural.mp3",
+   "text": "revenue",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈɛvənˌuː"
+  },
+  {
+   "file": "public/wordaudio/B2U13-11-slow.mp3",
+   "text": "revenue",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈɛvənˌuː"
+  },
+  {
+   "file": "public/wordaudio/B2U13-12-natural.mp3",
+   "text": "investor",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɪnvˈɛstɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-12-slow.mp3",
+   "text": "investor",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɪnvˈɛstɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-13-natural.mp3",
+   "text": "partnership",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˈɑːɹtnɚʃˌɪp"
+  },
+  {
+   "file": "public/wordaudio/B2U13-13-slow.mp3",
+   "text": "partnership",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˈɑːɹtnɚʃˌɪp"
+  },
+  {
+   "file": "public/wordaudio/B2U13-14-natural.mp3",
+   "text": "donation",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "doʊnˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U13-14-slow.mp3",
+   "text": "donation",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "doʊnˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U13-15-natural.mp3",
+   "text": "stock",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "stˈɑːk"
+  },
+  {
+   "file": "public/wordaudio/B2U13-15-slow.mp3",
+   "text": "stock",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "stˈɑːk"
+  },
+  {
+   "file": "public/wordaudio/B2U13-16-natural.mp3",
+   "text": "location",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "loʊkˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U13-16-slow.mp3",
+   "text": "location",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "loʊkˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U13-17-natural.mp3",
+   "text": "parking",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˈɑːɹkɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-17-slow.mp3",
+   "text": "parking",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˈɑːɹkɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-18-natural.mp3",
+   "text": "outlet",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈaʊtlɛt"
+  },
+  {
+   "file": "public/wordaudio/B2U13-18-slow.mp3",
+   "text": "outlet",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈaʊtlɛt"
+  },
+  {
+   "file": "public/wordaudio/B2U13-19-natural.mp3",
+   "text": "landlord",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "lˈændlɔːɹd"
+  },
+  {
+   "file": "public/wordaudio/B2U13-19-slow.mp3",
+   "text": "landlord",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "lˈændlɔːɹd"
+  },
+  {
+   "file": "public/wordaudio/B2U13-20-natural.mp3",
+   "text": "commercial",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kəmˈɜːʃəl"
+  },
+  {
+   "file": "public/wordaudio/B2U13-20-slow.mp3",
+   "text": "commercial",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kəmˈɜːʃəl"
+  },
+  {
+   "file": "public/wordaudio/B2U13-21-natural.mp3",
+   "text": "inspection",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɪnspˈɛkʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U13-21-slow.mp3",
+   "text": "inspection",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɪnspˈɛkʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U13-22-natural.mp3",
+   "text": "board",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bˈɔːɹd"
+  },
+  {
+   "file": "public/wordaudio/B2U13-22-slow.mp3",
+   "text": "board",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bˈɔːɹd"
+  },
+  {
+   "file": "public/wordaudio/B2U13-23-natural.mp3",
+   "text": "promotion",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pɹəmˈoʊʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U13-23-slow.mp3",
+   "text": "promotion",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pɹəmˈoʊʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U13-24-natural.mp3",
+   "text": "advert",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈædvɜːt"
+  },
+  {
+   "file": "public/wordaudio/B2U13-24-slow.mp3",
+   "text": "advert",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈædvɜːt"
+  },
+  {
+   "file": "public/wordaudio/B2U13-25-natural.mp3",
+   "text": "marketing",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈɑːɹkɪɾɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-25-slow.mp3",
+   "text": "marketing",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈɑːɹkɪɾɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-26-natural.mp3",
+   "text": "logo",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "lˈoʊɡoʊ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-26-slow.mp3",
+   "text": "logo",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "lˈoʊɡoʊ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-27-natural.mp3",
+   "text": "slogan",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "slˈoʊɡən"
+  },
+  {
+   "file": "public/wordaudio/B2U13-27-slow.mp3",
+   "text": "slogan",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "slˈoʊɡən"
+  },
+  {
+   "file": "public/wordaudio/B2U13-28-natural.mp3",
+   "text": "loyalty",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "lˈɔɪəlɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U13-28-slow.mp3",
+   "text": "loyalty",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "lˈɔɪəlɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U13-29-natural.mp3",
+   "text": "reputation",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˌɛpjuːtˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U13-29-slow.mp3",
+   "text": "reputation",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˌɛpjuːtˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U13-30-natural.mp3",
+   "text": "retail",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈiːteɪl"
+  },
+  {
+   "file": "public/wordaudio/B2U13-30-slow.mp3",
+   "text": "retail",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈiːteɪl"
+  },
+  {
+   "file": "public/wordaudio/B2U13-31-natural.mp3",
+   "text": "manufacture",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˌænjuːfˈæktʃɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-31-slow.mp3",
+   "text": "manufacture",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˌænjuːfˈæktʃɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-32-natural.mp3",
+   "text": "flow",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "flˈoʊ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-32-slow.mp3",
+   "text": "flow",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "flˈoʊ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-33-natural.mp3",
+   "text": "failure",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "fˈeɪlɪɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-33-slow.mp3",
+   "text": "failure",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "fˈeɪlɪɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-34-natural.mp3",
+   "text": "set up",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈɛt ˈʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U13-34-slow.mp3",
+   "text": "set up",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈɛt ˈʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U13-35-natural.mp3",
+   "text": "start up",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "stˈɑːɹt ˈʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U13-35-slow.mp3",
+   "text": "start up",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "stˈɑːɹt ˈʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U13-36-natural.mp3",
+   "text": "pay off",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˈeɪ ˈɔf"
+  },
+  {
+   "file": "public/wordaudio/B2U13-36-slow.mp3",
+   "text": "pay off",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˈeɪ ˈɔf"
+  },
+  {
+   "file": "public/wordaudio/B2U13-5-natural.mp3",
+   "text": "competitor",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kəmpˈɛɾɪɾɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-5-slow.mp3",
+   "text": "competitor",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kəmpˈɛɾɪɾɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U13-6-natural.mp3",
+   "text": "rival",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈaɪvəl"
+  },
+  {
+   "file": "public/wordaudio/B2U13-6-slow.mp3",
+   "text": "rival",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈaɪvəl"
+  }
+ ],
+ "gloss_clips": [],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B2U13S-1-sentence.mp3",
+   "text": "The entrepreneur behind the shop is thirty-one and still works nights.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-2-sentence.mp3",
+   "text": "The venture began with one table at a market in Mansoura.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-3-sentence.mp3",
+   "text": "We launch on the first of May, whether the sign is ready or not.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-4-sentence.mp3",
+   "text": "The demand is for small portions, not for the family size.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-7-sentence.mp3",
+   "text": "The growth in the second month was twenty orders a week.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-8-sentence.mp3",
+   "text": "We expand to the second room only when the first one is full every day.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-9-sentence.mp3",
+   "text": "The profit in the first month was four thousand, before the rent.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-10-sentence.mp3",
+   "text": "The loss was small, and we knew why it happened.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-11-sentence.mp3",
+   "text": "Revenue is not profit, and the bank statement shows only the first.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-12-sentence.mp3",
+   "text": "The investor wants a share of the shop, not a loan repaid.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-13-sentence.mp3",
+   "text": "The partnership is written on two pages, and both names are on the licence.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-14-sentence.mp3",
+   "text": "The first month's equipment came from a donation, not from the bank.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-15-sentence.mp3",
+   "text": "The stock is small on purpose, because the room is cold and damp.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-16-sentence.mp3",
+   "text": "The location decides more than the price does.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-17-sentence.mp3",
+   "text": "There is no parking in front, so people stop for a minute and leave.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-18-sentence.mp3",
+   "text": "The second outlet is smaller and sells only the two best lines.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-19-sentence.mp3",
+   "text": "The landlord wants three months in advance and a year in writing.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-20-sentence.mp3",
+   "text": "A commercial licence takes longer than a flat does.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-21-sentence.mp3",
+   "text": "The inspection found one socket and no window in the back room.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-22-sentence.mp3",
+   "text": "They boarded the back window and the inspection passed on the second visit.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-23-sentence.mp3",
+   "text": "The opening promotion was a free coffee with every sandwich.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-24-sentence.mp3",
+   "text": "The advert cost two hundred and brought eleven people.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-25-sentence.mp3",
+   "text": "Marketing here is the sign, the price list and one photograph a day.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-26-sentence.mp3",
+   "text": "The logo is one line, so it still reads on a small bag.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-27-sentence.mp3",
+   "text": "The slogan is three words, and nobody in the shop agrees on them.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-28-sentence.mp3",
+   "text": "Loyalty is built by the tenth visit, not by the first.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-29-sentence.mp3",
+   "text": "The reputation of the street matters more than the reputation of one shop.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-30-sentence.mp3",
+   "text": "Retail means small sales every day, not one large order a month.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-31-sentence.mp3",
+   "text": "We manufacture the fillings here and buy the bread from the bakery.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-32-sentence.mp3",
+   "text": "The cash flow is the reason a busy shop can still fail.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-33-sentence.mp3",
+   "text": "The failure of the first branch taught us what to write down.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-34-sentence.mp3",
+   "text": "We set up the tables on Friday and opened on Saturday.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-35-sentence.mp3",
+   "text": "They started up with two hundred pounds and one recipe.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-36-sentence.mp3",
+   "text": "The second year paid off, and the loan was paid off in the third.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-5-sentence.mp3",
+   "text": "Our competitor opens at six and we open at eight.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U13S-6-sentence.mp3",
+   "text": "The rival on the same street has been there for twelve years.",
+   "voice": "af_heart"
+  }
+ ],
+ "dialogues": [],
+ "engine": "kokoro",
+ "voice": "af_heart",
+ "slots": [
+  "natural",
+  "slow",
+  "sentence"
+ ]
 }

@@ -1,643 +1,643 @@
 {
-    "unit": "B2U39",
-    "word_clips": [
-        {
-            "file": "public/wordaudio/B2U39-1-natural.mp3",
-            "text": "tale",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈeɪl"
-        },
-        {
-            "file": "public/wordaudio/B2U39-1-slow.mp3",
-            "text": "tale",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈeɪl"
-        },
-        {
-            "file": "public/wordaudio/B2U39-2-natural.mp3",
-            "text": "narrator",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "nˈæɹeɪɾɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-2-slow.mp3",
-            "text": "narrator",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "nˈæɹeɪɾɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-3-natural.mp3",
-            "text": "setting",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈɛɾɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-3-slow.mp3",
-            "text": "setting",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈɛɾɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-4-natural.mp3",
-            "text": "perspective",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɚspˈɛktɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U39-4-slow.mp3",
-            "text": "perspective",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɚspˈɛktɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U39-5-natural.mp3",
-            "text": "atmosphere",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈætməsfˌɪɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-5-slow.mp3",
-            "text": "atmosphere",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈætməsfˌɪɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-6-natural.mp3",
-            "text": "genre",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ʒˈɑːnɹə"
-        },
-        {
-            "file": "public/wordaudio/B2U39-6-slow.mp3",
-            "text": "genre",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ʒˈɑːnɹə"
-        },
-        {
-            "file": "public/wordaudio/B2U39-7-natural.mp3",
-            "text": "come back",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈʌm bˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U39-7-slow.mp3",
-            "text": "come back",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈʌm bˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U39-8-natural.mp3",
-            "text": "motive",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈoʊɾɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U39-8-slow.mp3",
-            "text": "motive",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈoʊɾɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U39-9-natural.mp3",
-            "text": "revenge",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻvˈɛndʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-9-slow.mp3",
-            "text": "revenge",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻvˈɛndʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-10-natural.mp3",
-            "text": "fate",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "fˈeɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U39-10-slow.mp3",
-            "text": "fate",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "fˈeɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U39-11-natural.mp3",
-            "text": "coincidence",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "koʊˈɪnsɪdəns"
-        },
-        {
-            "file": "public/wordaudio/B2U39-11-slow.mp3",
-            "text": "coincidence",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "koʊˈɪnsɪdəns"
-        },
-        {
-            "file": "public/wordaudio/B2U39-12-natural.mp3",
-            "text": "conflict",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈɑːnflɪkt"
-        },
-        {
-            "file": "public/wordaudio/B2U39-12-slow.mp3",
-            "text": "conflict",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈɑːnflɪkt"
-        },
-        {
-            "file": "public/wordaudio/B2U39-13-natural.mp3",
-            "text": "destiny",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dˈɛstɪni"
-        },
-        {
-            "file": "public/wordaudio/B2U39-13-slow.mp3",
-            "text": "destiny",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dˈɛstɪni"
-        },
-        {
-            "file": "public/wordaudio/B2U39-14-natural.mp3",
-            "text": "come up",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈʌm ˈʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U39-14-slow.mp3",
-            "text": "come up",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈʌm ˈʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U39-15-natural.mp3",
-            "text": "courage",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈɜːɹɪdʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-15-slow.mp3",
-            "text": "courage",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈɜːɹɪdʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-16-natural.mp3",
-            "text": "coward",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈaʊɚd"
-        },
-        {
-            "file": "public/wordaudio/B2U39-16-slow.mp3",
-            "text": "coward",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈaʊɚd"
-        },
-        {
-            "file": "public/wordaudio/B2U39-17-natural.mp3",
-            "text": "cruelty",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kɹˈuːəlti"
-        },
-        {
-            "file": "public/wordaudio/B2U39-17-slow.mp3",
-            "text": "cruelty",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kɹˈuːəlti"
-        },
-        {
-            "file": "public/wordaudio/B2U39-18-natural.mp3",
-            "text": "persistence",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɚsˈɪstəns"
-        },
-        {
-            "file": "public/wordaudio/B2U39-18-slow.mp3",
-            "text": "persistence",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɚsˈɪstəns"
-        },
-        {
-            "file": "public/wordaudio/B2U39-19-natural.mp3",
-            "text": "determination",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dɪtˌɜːmᵻnˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U39-19-slow.mp3",
-            "text": "determination",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dɪtˌɜːmᵻnˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U39-20-natural.mp3",
-            "text": "faith",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "fˈeɪθ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-20-slow.mp3",
-            "text": "faith",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "fˈeɪθ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-21-natural.mp3",
-            "text": "belief",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bᵻlˈiːf"
-        },
-        {
-            "file": "public/wordaudio/B2U39-21-slow.mp3",
-            "text": "belief",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bᵻlˈiːf"
-        },
-        {
-            "file": "public/wordaudio/B2U39-22-natural.mp3",
-            "text": "dread",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dɹˈɛd"
-        },
-        {
-            "file": "public/wordaudio/B2U39-22-slow.mp3",
-            "text": "dread",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dɹˈɛd"
-        },
-        {
-            "file": "public/wordaudio/B2U39-23-natural.mp3",
-            "text": "terror",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈɛɹɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-23-slow.mp3",
-            "text": "terror",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈɛɹɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-24-natural.mp3",
-            "text": "thrill",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "θɹˈɪl"
-        },
-        {
-            "file": "public/wordaudio/B2U39-24-slow.mp3",
-            "text": "thrill",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "θɹˈɪl"
-        },
-        {
-            "file": "public/wordaudio/B2U39-25-natural.mp3",
-            "text": "despair",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dᵻspˈɛɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-25-slow.mp3",
-            "text": "despair",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dᵻspˈɛɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U39-26-natural.mp3",
-            "text": "passion",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˈæʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U39-26-slow.mp3",
-            "text": "passion",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˈæʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U39-27-natural.mp3",
-            "text": "grief",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɡɹˈiːf"
-        },
-        {
-            "file": "public/wordaudio/B2U39-27-slow.mp3",
-            "text": "grief",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɡɹˈiːf"
-        },
-        {
-            "file": "public/wordaudio/B2U39-28-natural.mp3",
-            "text": "theme",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "θˈiːm"
-        },
-        {
-            "file": "public/wordaudio/B2U39-28-slow.mp3",
-            "text": "theme",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "θˈiːm"
-        },
-        {
-            "file": "public/wordaudio/B2U39-29-natural.mp3",
-            "text": "moral",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈɔːɹəl"
-        },
-        {
-            "file": "public/wordaudio/B2U39-29-slow.mp3",
-            "text": "moral",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈɔːɹəl"
-        },
-        {
-            "file": "public/wordaudio/B2U39-30-natural.mp3",
-            "text": "critic",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kɹˈɪɾɪk"
-        },
-        {
-            "file": "public/wordaudio/B2U39-30-slow.mp3",
-            "text": "critic",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kɹˈɪɾɪk"
-        },
-        {
-            "file": "public/wordaudio/B2U39-31-natural.mp3",
-            "text": "popularity",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˌɑːpjʊlˈæɹᵻɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U39-31-slow.mp3",
-            "text": "popularity",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˌɑːpjʊlˈæɹᵻɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U39-32-natural.mp3",
-            "text": "masterpiece",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈæstɚpˌiːs"
-        },
-        {
-            "file": "public/wordaudio/B2U39-32-slow.mp3",
-            "text": "masterpiece",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈæstɚpˌiːs"
-        },
-        {
-            "file": "public/wordaudio/B2U39-33-natural.mp3",
-            "text": "play out",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "plˈeɪ ˈaʊt"
-        },
-        {
-            "file": "public/wordaudio/B2U39-33-slow.mp3",
-            "text": "play out",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "plˈeɪ ˈaʊt"
-        }
-    ],
-    "gloss_clips": [],
-    "sentence_clips": [
-        {
-            "file": "public/wordaudio/B2U39S-1-sentence.mp3",
-            "text": "The tale takes forty minutes if nobody interrupts and two hours if somebody does",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-2-sentence.mp3",
-            "text": "The narrator knows what the child is thinking and never says how",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-3-sentence.mp3",
-            "text": "The setting is a port town in the winter, and the weather does half the work",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-4-sentence.mp3",
-            "text": "The same street looks different from the perspective of the man on the balcony",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-5-sentence.mp3",
-            "text": "The atmosphere in the first chapter is a house waiting for bad news",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-6-sentence.mp3",
-            "text": "The genre promises a wedding and the last page refuses to give one",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-7-sentence.mp3",
-            "text": "The letter comes back in the last chapter, and by then it means something else",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-8-sentence.mp3",
-            "text": "Nobody states the motive, and the story is about the reader working it out",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-9-sentence.mp3",
-            "text": "Revenge takes eleven years in the book and four pages in the review",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-10-sentence.mp3",
-            "text": "Fate is the excuse the plot uses when it has no better reason",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-11-sentence.mp3",
-            "text": "One coincidence is allowed in a novel and the second one costs the writer the reader",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-12-sentence.mp3",
-            "text": "The conflict starts over a borrowed ladder and ends over an inheritance",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-13-sentence.mp3",
-            "text": "Destiny is mentioned twice in the first scene so that nobody misses it later",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-14-sentence.mp3",
-            "text": "The subject of the money comes up at dinner and the room goes quiet",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-15-sentence.mp3",
-            "text": "His courage arrives in the third act and lasts exactly one page",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-16-sentence.mp3",
-            "text": "The coward is the only person in the book who says what the others are afraid of",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-17-sentence.mp3",
-            "text": "The cruelty is described in one sentence and remembered for the rest of the book",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-18-sentence.mp3",
-            "text": "Her persistence is the only reason the middle of the book is readable",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-19-sentence.mp3",
-            "text": "His determination is stated in chapter two and tested in every chapter after it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-20-sentence.mp3",
-            "text": "Her faith in him is the thing the ending quietly takes away",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-21-sentence.mp3",
-            "text": "The belief that his brother is honest lasts until the last twenty pages",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-22-sentence.mp3",
-            "text": "The dread is in the weather and in the way nobody mentions the father",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-23-sentence.mp3",
-            "text": "The terror in that chapter comes from a door that is already open",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-24-sentence.mp3",
-            "text": "The thrill of the chase lasts four pages and the rest of the book explains it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-25-sentence.mp3",
-            "text": "The despair is at its worst on page two hundred and the ending earns it back",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-26-sentence.mp3",
-            "text": "His passion for the house explains every decision the family calls a mistake",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-27-sentence.mp3",
-            "text": "The grief is never named, and it is the subject of every scene in the second half",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-28-sentence.mp3",
-            "text": "The theme is that a promise outlives the person who made it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-29-sentence.mp3",
-            "text": "The moral is stated by the aunt, and the ending contradicts her",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-30-sentence.mp3",
-            "text": "One critic called it slow in October and reread it every year after that",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-31-sentence.mp3",
-            "text": "Its popularity came from a school syllabus, not from the reviews",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-32-sentence.mp3",
-            "text": "It sold four hundred copies in its first year and was called a masterpiece in its twentieth",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U39S-33-sentence.mp3",
-            "text": "The last scene plays out in the same kitchen, thirty years later",
-            "voice": "af_heart"
-        }
-    ],
-    "dialogues": [],
-    "engine": "kokoro",
-    "voice": "af_heart",
-    "slots": [
-        "natural",
-        "slow",
-        "sentence"
-    ]
+ "unit": "B2U39",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B2U39-1-natural.mp3",
+   "text": "tale",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tˈeɪl"
+  },
+  {
+   "file": "public/wordaudio/B2U39-1-slow.mp3",
+   "text": "tale",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tˈeɪl"
+  },
+  {
+   "file": "public/wordaudio/B2U39-2-natural.mp3",
+   "text": "narrator",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "nˈæɹeɪɾɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-2-slow.mp3",
+   "text": "narrator",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "nˈæɹeɪɾɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-3-natural.mp3",
+   "text": "setting",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈɛɾɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-3-slow.mp3",
+   "text": "setting",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈɛɾɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-4-natural.mp3",
+   "text": "perspective",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pɚspˈɛktɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U39-4-slow.mp3",
+   "text": "perspective",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pɚspˈɛktɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U39-5-natural.mp3",
+   "text": "atmosphere",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈætməsfˌɪɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-5-slow.mp3",
+   "text": "atmosphere",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈætməsfˌɪɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-6-natural.mp3",
+   "text": "genre",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ʒˈɑːnɹə"
+  },
+  {
+   "file": "public/wordaudio/B2U39-6-slow.mp3",
+   "text": "genre",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ʒˈɑːnɹə"
+  },
+  {
+   "file": "public/wordaudio/B2U39-7-natural.mp3",
+   "text": "come back",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈʌm bˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U39-7-slow.mp3",
+   "text": "come back",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈʌm bˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U39-8-natural.mp3",
+   "text": "motive",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈoʊɾɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U39-8-slow.mp3",
+   "text": "motive",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈoʊɾɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U39-9-natural.mp3",
+   "text": "revenge",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹᵻvˈɛndʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-9-slow.mp3",
+   "text": "revenge",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹᵻvˈɛndʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-10-natural.mp3",
+   "text": "fate",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "fˈeɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U39-10-slow.mp3",
+   "text": "fate",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "fˈeɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U39-11-natural.mp3",
+   "text": "coincidence",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "koʊˈɪnsɪdəns"
+  },
+  {
+   "file": "public/wordaudio/B2U39-11-slow.mp3",
+   "text": "coincidence",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "koʊˈɪnsɪdəns"
+  },
+  {
+   "file": "public/wordaudio/B2U39-12-natural.mp3",
+   "text": "conflict",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈɑːnflɪkt"
+  },
+  {
+   "file": "public/wordaudio/B2U39-12-slow.mp3",
+   "text": "conflict",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈɑːnflɪkt"
+  },
+  {
+   "file": "public/wordaudio/B2U39-13-natural.mp3",
+   "text": "destiny",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dˈɛstɪni"
+  },
+  {
+   "file": "public/wordaudio/B2U39-13-slow.mp3",
+   "text": "destiny",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dˈɛstɪni"
+  },
+  {
+   "file": "public/wordaudio/B2U39-14-natural.mp3",
+   "text": "come up",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈʌm ˈʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U39-14-slow.mp3",
+   "text": "come up",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈʌm ˈʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U39-15-natural.mp3",
+   "text": "courage",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈɜːɹɪdʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-15-slow.mp3",
+   "text": "courage",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈɜːɹɪdʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-16-natural.mp3",
+   "text": "coward",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈaʊɚd"
+  },
+  {
+   "file": "public/wordaudio/B2U39-16-slow.mp3",
+   "text": "coward",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈaʊɚd"
+  },
+  {
+   "file": "public/wordaudio/B2U39-17-natural.mp3",
+   "text": "cruelty",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kɹˈuːəlti"
+  },
+  {
+   "file": "public/wordaudio/B2U39-17-slow.mp3",
+   "text": "cruelty",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kɹˈuːəlti"
+  },
+  {
+   "file": "public/wordaudio/B2U39-18-natural.mp3",
+   "text": "persistence",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pɚsˈɪstəns"
+  },
+  {
+   "file": "public/wordaudio/B2U39-18-slow.mp3",
+   "text": "persistence",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pɚsˈɪstəns"
+  },
+  {
+   "file": "public/wordaudio/B2U39-19-natural.mp3",
+   "text": "determination",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dɪtˌɜːmᵻnˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U39-19-slow.mp3",
+   "text": "determination",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dɪtˌɜːmᵻnˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U39-20-natural.mp3",
+   "text": "faith",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "fˈeɪθ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-20-slow.mp3",
+   "text": "faith",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "fˈeɪθ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-21-natural.mp3",
+   "text": "belief",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bᵻlˈiːf"
+  },
+  {
+   "file": "public/wordaudio/B2U39-21-slow.mp3",
+   "text": "belief",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bᵻlˈiːf"
+  },
+  {
+   "file": "public/wordaudio/B2U39-22-natural.mp3",
+   "text": "dread",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dɹˈɛd"
+  },
+  {
+   "file": "public/wordaudio/B2U39-22-slow.mp3",
+   "text": "dread",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dɹˈɛd"
+  },
+  {
+   "file": "public/wordaudio/B2U39-23-natural.mp3",
+   "text": "terror",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tˈɛɹɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-23-slow.mp3",
+   "text": "terror",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tˈɛɹɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-24-natural.mp3",
+   "text": "thrill",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "θɹˈɪl"
+  },
+  {
+   "file": "public/wordaudio/B2U39-24-slow.mp3",
+   "text": "thrill",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "θɹˈɪl"
+  },
+  {
+   "file": "public/wordaudio/B2U39-25-natural.mp3",
+   "text": "despair",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dᵻspˈɛɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-25-slow.mp3",
+   "text": "despair",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dᵻspˈɛɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U39-26-natural.mp3",
+   "text": "passion",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˈæʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U39-26-slow.mp3",
+   "text": "passion",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˈæʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U39-27-natural.mp3",
+   "text": "grief",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɡɹˈiːf"
+  },
+  {
+   "file": "public/wordaudio/B2U39-27-slow.mp3",
+   "text": "grief",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɡɹˈiːf"
+  },
+  {
+   "file": "public/wordaudio/B2U39-28-natural.mp3",
+   "text": "theme",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "θˈiːm"
+  },
+  {
+   "file": "public/wordaudio/B2U39-28-slow.mp3",
+   "text": "theme",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "θˈiːm"
+  },
+  {
+   "file": "public/wordaudio/B2U39-29-natural.mp3",
+   "text": "moral",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈɔːɹəl"
+  },
+  {
+   "file": "public/wordaudio/B2U39-29-slow.mp3",
+   "text": "moral",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈɔːɹəl"
+  },
+  {
+   "file": "public/wordaudio/B2U39-30-natural.mp3",
+   "text": "critic",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kɹˈɪɾɪk"
+  },
+  {
+   "file": "public/wordaudio/B2U39-30-slow.mp3",
+   "text": "critic",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kɹˈɪɾɪk"
+  },
+  {
+   "file": "public/wordaudio/B2U39-31-natural.mp3",
+   "text": "popularity",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˌɑːpjʊlˈæɹᵻɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U39-31-slow.mp3",
+   "text": "popularity",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˌɑːpjʊlˈæɹᵻɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U39-32-natural.mp3",
+   "text": "masterpiece",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈæstɚpˌiːs"
+  },
+  {
+   "file": "public/wordaudio/B2U39-32-slow.mp3",
+   "text": "masterpiece",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈæstɚpˌiːs"
+  },
+  {
+   "file": "public/wordaudio/B2U39-33-natural.mp3",
+   "text": "play out",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "plˈeɪ ˈaʊt"
+  },
+  {
+   "file": "public/wordaudio/B2U39-33-slow.mp3",
+   "text": "play out",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "plˈeɪ ˈaʊt"
+  }
+ ],
+ "gloss_clips": [],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B2U39S-1-sentence.mp3",
+   "text": "The tale takes forty minutes if nobody interrupts and two hours if somebody does.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-2-sentence.mp3",
+   "text": "The narrator knows what the child is thinking and never says how.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-3-sentence.mp3",
+   "text": "The setting is a port town in the winter, and the weather does half the work.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-4-sentence.mp3",
+   "text": "The same street looks different from the perspective of the man on the balcony.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-5-sentence.mp3",
+   "text": "The atmosphere in the first chapter is a house waiting for bad news.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-6-sentence.mp3",
+   "text": "The genre promises a wedding and the last page refuses to give one.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-7-sentence.mp3",
+   "text": "The letter comes back in the last chapter, and by then it means something else.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-8-sentence.mp3",
+   "text": "Nobody states the motive, and the story is about the reader working it out.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-9-sentence.mp3",
+   "text": "Revenge takes eleven years in the book and four pages in the review.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-10-sentence.mp3",
+   "text": "Fate is the excuse the plot uses when it has no better reason.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-11-sentence.mp3",
+   "text": "One coincidence is allowed in a novel and the second one costs the writer the reader.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-12-sentence.mp3",
+   "text": "The conflict starts over a borrowed ladder and ends over an inheritance.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-13-sentence.mp3",
+   "text": "Destiny is mentioned twice in the first scene so that nobody misses it later.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-14-sentence.mp3",
+   "text": "The subject of the money comes up at dinner and the room goes quiet.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-15-sentence.mp3",
+   "text": "His courage arrives in the third act and lasts exactly one page.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-16-sentence.mp3",
+   "text": "The coward is the only person in the book who says what the others are afraid of.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-17-sentence.mp3",
+   "text": "The cruelty is described in one sentence and remembered for the rest of the book.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-18-sentence.mp3",
+   "text": "Her persistence is the only reason the middle of the book is readable.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-19-sentence.mp3",
+   "text": "His determination is stated in chapter two and tested in every chapter after it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-20-sentence.mp3",
+   "text": "Her faith in him is the thing the ending quietly takes away.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-21-sentence.mp3",
+   "text": "The belief that his brother is honest lasts until the last twenty pages.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-22-sentence.mp3",
+   "text": "The dread is in the weather and in the way nobody mentions the father.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-23-sentence.mp3",
+   "text": "The terror in that chapter comes from a door that is already open.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-24-sentence.mp3",
+   "text": "The thrill of the chase lasts four pages and the rest of the book explains it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-25-sentence.mp3",
+   "text": "The despair is at its worst on page two hundred and the ending earns it back.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-26-sentence.mp3",
+   "text": "His passion for the house explains every decision the family calls a mistake.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-27-sentence.mp3",
+   "text": "The grief is never named, and it is the subject of every scene in the second half.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-28-sentence.mp3",
+   "text": "The theme is that a promise outlives the person who made it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-29-sentence.mp3",
+   "text": "The moral is stated by the aunt, and the ending contradicts her.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-30-sentence.mp3",
+   "text": "One critic called it slow in October and reread it every year after that.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-31-sentence.mp3",
+   "text": "Its popularity came from a school syllabus, not from the reviews.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-32-sentence.mp3",
+   "text": "It sold four hundred copies in its first year and was called a masterpiece in its twentieth.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U39S-33-sentence.mp3",
+   "text": "The last scene plays out in the same kitchen, thirty years later.",
+   "voice": "af_heart"
+  }
+ ],
+ "dialogues": [],
+ "engine": "kokoro",
+ "voice": "af_heart",
+ "slots": [
+  "natural",
+  "slow",
+  "sentence"
+ ]
 }

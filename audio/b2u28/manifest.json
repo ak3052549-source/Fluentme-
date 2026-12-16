@@ -1,681 +1,681 @@
 {
-    "unit": "B2U28",
-    "word_clips": [
-        {
-            "file": "public/wordaudio/B2U28-1-natural.mp3",
-            "text": "heritage",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "hˈɛɹɪɾɪdʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-1-slow.mp3",
-            "text": "heritage",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "hˈɛɹɪɾɪdʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-2-natural.mp3",
-            "text": "exhibition",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɛksɪbˈɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U28-2-slow.mp3",
-            "text": "exhibition",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɛksɪbˈɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U28-3-natural.mp3",
-            "text": "exhibit",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɛɡzˈɪbɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U28-3-slow.mp3",
-            "text": "exhibit",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɛɡzˈɪbɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U28-4-natural.mp3",
-            "text": "relic",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɛlɪk"
-        },
-        {
-            "file": "public/wordaudio/B2U28-4-slow.mp3",
-            "text": "relic",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɛlɪk"
-        },
-        {
-            "file": "public/wordaudio/B2U28-5-natural.mp3",
-            "text": "portrait",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˈɔːɹtɹɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U28-5-slow.mp3",
-            "text": "portrait",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˈɔːɹtɹɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U28-6-natural.mp3",
-            "text": "cabinet",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈæbᵻnət"
-        },
-        {
-            "file": "public/wordaudio/B2U28-6-slow.mp3",
-            "text": "cabinet",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈæbᵻnət"
-        },
-        {
-            "file": "public/wordaudio/B2U28-7-natural.mp3",
-            "text": "frame",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "fɹˈeɪm"
-        },
-        {
-            "file": "public/wordaudio/B2U28-7-slow.mp3",
-            "text": "frame",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "fɹˈeɪm"
-        },
-        {
-            "file": "public/wordaudio/B2U28-8-natural.mp3",
-            "text": "preserve",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɹɪzˈɜːv"
-        },
-        {
-            "file": "public/wordaudio/B2U28-8-slow.mp3",
-            "text": "preserve",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɹɪzˈɜːv"
-        },
-        {
-            "file": "public/wordaudio/B2U28-9-natural.mp3",
-            "text": "polish",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˈɑːlɪʃ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-9-slow.mp3",
-            "text": "polish",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˈɑːlɪʃ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-10-natural.mp3",
-            "text": "rebuild",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻbˈɪld"
-        },
-        {
-            "file": "public/wordaudio/B2U28-10-slow.mp3",
-            "text": "rebuild",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻbˈɪld"
-        },
-        {
-            "file": "public/wordaudio/B2U28-11-natural.mp3",
-            "text": "monument",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈɑːnjuːmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U28-11-slow.mp3",
-            "text": "monument",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈɑːnjuːmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U28-12-natural.mp3",
-            "text": "inscription",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɪnskɹˈɪpʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U28-12-slow.mp3",
-            "text": "inscription",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɪnskɹˈɪpʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U28-13-natural.mp3",
-            "text": "replica",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɛplɪkə"
-        },
-        {
-            "file": "public/wordaudio/B2U28-13-slow.mp3",
-            "text": "replica",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɛplɪkə"
-        },
-        {
-            "file": "public/wordaudio/B2U28-14-natural.mp3",
-            "text": "wing",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-14-slow.mp3",
-            "text": "wing",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-15-natural.mp3",
-            "text": "memorial",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "məmˈɔːɹɪəl"
-        },
-        {
-            "file": "public/wordaudio/B2U28-15-slow.mp3",
-            "text": "memorial",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "məmˈɔːɹɪəl"
-        },
-        {
-            "file": "public/wordaudio/B2U28-16-natural.mp3",
-            "text": "commemorate",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kəmˈɛmɚɹˌeɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U28-16-slow.mp3",
-            "text": "commemorate",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kəmˈɛmɚɹˌeɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U28-17-natural.mp3",
-            "text": "era",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈiəɹə"
-        },
-        {
-            "file": "public/wordaudio/B2U28-17-slow.mp3",
-            "text": "era",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈiəɹə"
-        },
-        {
-            "file": "public/wordaudio/B2U28-18-natural.mp3",
-            "text": "century",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈɛntʃɚɹi"
-        },
-        {
-            "file": "public/wordaudio/B2U28-18-slow.mp3",
-            "text": "century",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈɛntʃɚɹi"
-        },
-        {
-            "file": "public/wordaudio/B2U28-19-natural.mp3",
-            "text": "ancient",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈeɪntʃənt"
-        },
-        {
-            "file": "public/wordaudio/B2U28-19-slow.mp3",
-            "text": "ancient",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈeɪntʃənt"
-        },
-        {
-            "file": "public/wordaudio/B2U28-20-natural.mp3",
-            "text": "remains",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻmˈeɪnz"
-        },
-        {
-            "file": "public/wordaudio/B2U28-20-slow.mp3",
-            "text": "remains",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻmˈeɪnz"
-        },
-        {
-            "file": "public/wordaudio/B2U28-21-natural.mp3",
-            "text": "ruin",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈuːɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U28-21-slow.mp3",
-            "text": "ruin",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈuːɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U28-22-natural.mp3",
-            "text": "tradition",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tɹɐdˈɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U28-22-slow.mp3",
-            "text": "tradition",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tɹɐdˈɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U28-23-natural.mp3",
-            "text": "traditional",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tɹɐdˈɪʃənəl"
-        },
-        {
-            "file": "public/wordaudio/B2U28-23-slow.mp3",
-            "text": "traditional",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tɹɐdˈɪʃənəl"
-        },
-        {
-            "file": "public/wordaudio/B2U28-24-natural.mp3",
-            "text": "ancestor",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈænsɛstɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-24-slow.mp3",
-            "text": "ancestor",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈænsɛstɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-25-natural.mp3",
-            "text": "myth",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈɪθ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-25-slow.mp3",
-            "text": "myth",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈɪθ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-26-natural.mp3",
-            "text": "antique",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "æntˈiːk"
-        },
-        {
-            "file": "public/wordaudio/B2U28-26-slow.mp3",
-            "text": "antique",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "æntˈiːk"
-        },
-        {
-            "file": "public/wordaudio/B2U28-27-natural.mp3",
-            "text": "colonial",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kəlˈoʊnɪəl"
-        },
-        {
-            "file": "public/wordaudio/B2U28-27-slow.mp3",
-            "text": "colonial",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kəlˈoʊnɪəl"
-        },
-        {
-            "file": "public/wordaudio/B2U28-28-natural.mp3",
-            "text": "site",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈaɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U28-28-slow.mp3",
-            "text": "site",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈaɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U28-29-natural.mp3",
-            "text": "statue",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stˈætʃuː"
-        },
-        {
-            "file": "public/wordaudio/B2U28-29-slow.mp3",
-            "text": "statue",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stˈætʃuː"
-        },
-        {
-            "file": "public/wordaudio/B2U28-30-natural.mp3",
-            "text": "castle",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈæsəl"
-        },
-        {
-            "file": "public/wordaudio/B2U28-30-slow.mp3",
-            "text": "castle",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈæsəl"
-        },
-        {
-            "file": "public/wordaudio/B2U28-31-natural.mp3",
-            "text": "tower",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈaʊɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-31-slow.mp3",
-            "text": "tower",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈaʊɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-32-natural.mp3",
-            "text": "temple",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈɛmpəl"
-        },
-        {
-            "file": "public/wordaudio/B2U28-32-slow.mp3",
-            "text": "temple",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈɛmpəl"
-        },
-        {
-            "file": "public/wordaudio/B2U28-33-natural.mp3",
-            "text": "date back",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dˈeɪt bˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U28-33-slow.mp3",
-            "text": "date back",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dˈeɪt bˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U28-34-natural.mp3",
-            "text": "bring back",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bɹˈɪŋ bˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U28-34-slow.mp3",
-            "text": "bring back",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bɹˈɪŋ bˈæk"
-        },
-        {
-            "file": "public/wordaudio/B2U28-35-natural.mp3",
-            "text": "pass away",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˈæs ɐwˈeɪ"
-        },
-        {
-            "file": "public/wordaudio/B2U28-35-slow.mp3",
-            "text": "pass away",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˈæs ɐwˈeɪ"
-        }
-    ],
-    "gloss_clips": [],
-    "sentence_clips": [
-        {
-            "file": "public/wordaudio/B2U28S-1-sentence.mp3",
-            "text": "The city calls the bridge heritage and the car park progress",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-2-sentence.mp3",
-            "text": "The exhibition runs until March and then the objects go back into the dark",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-3-sentence.mp3",
-            "text": "They exhibit the letters and keep the envelopes in a drawer",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-4-sentence.mp3",
-            "text": "A relic is only a relic because the world around it is missing",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-5-sentence.mp3",
-            "text": "The portrait is of a man nobody in the family can name",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-6-sentence.mp3",
-            "text": "The cabinet keeps the dust off and the object out of reach",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-7-sentence.mp3",
-            "text": "The frame is older than the photograph inside it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-8-sentence.mp3",
-            "text": "We preserve the wood by doing as little as possible to it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-9-sentence.mp3",
-            "text": "Do not polish the brass; the marks are the year it was made",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-10-sentence.mp3",
-            "text": "They rebuilt the gate from the stones that were still in the field",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-11-sentence.mp3",
-            "text": "The monument stands where the market used to stand",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-12-sentence.mp3",
-            "text": "The inscription has lost three letters and both dates",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-13-sentence.mp3",
-            "text": "The replica is in the hall and the original is in a vault",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-14-sentence.mp3",
-            "text": "The new wing holds what the old wing could not",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-15-sentence.mp3",
-            "text": "The memorial lists the names in the order they were found",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-16-sentence.mp3",
-            "text": "The city commemorates the fire every year with a silence",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-17-sentence.mp3",
-            "text": "The objects belong to an era that ended with the railway",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-18-sentence.mp3",
-            "text": "The wall is a century older than the house it protects",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-19-sentence.mp3",
-            "text": "The guide says ancient, and the label says second century",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-20-sentence.mp3",
-            "text": "The remains of the wall are two metres high and one metre long",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-21-sentence.mp3",
-            "text": "A ruin is a building that has stopped pretending",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-22-sentence.mp3",
-            "text": "The tradition is older than the museum that explains it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-23-sentence.mp3",
-            "text": "The traditional roof is the expensive one, which is why it is rare",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-24-sentence.mp3",
-            "text": "Her ancestor built the wall and left no name on it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-25-sentence.mp3",
-            "text": "The myth says the well never dried, and the well is dry",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-26-sentence.mp3",
-            "text": "The chair is antique, which is why nobody is allowed to sit on it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-27-sentence.mp3",
-            "text": "The colonial building is the one the label does not explain",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-28-sentence.mp3",
-            "text": "The site is a car park now, and the sign is the only stone left",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-29-sentence.mp3",
-            "text": "The statue was moved twice and nobody remembers why",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-30-sentence.mp3",
-            "text": "The castle was built to be seen from the road, not to be lived in",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-31-sentence.mp3",
-            "text": "The tower is the only part the fire did not take",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-32-sentence.mp3",
-            "text": "The temple became a church, then a store, then a museum",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-33-sentence.mp3",
-            "text": "The letters date back to the year the bridge opened",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-34-sentence.mp3",
-            "text": "The museum will bring back the two panels it borrowed in 1970",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U28S-35-sentence.mp3",
-            "text": "The last man who could read the inscription passed away in March",
-            "voice": "af_heart"
-        }
-    ],
-    "dialogues": [],
-    "engine": "kokoro",
-    "voice": "af_heart",
-    "slots": [
-        "natural",
-        "slow",
-        "sentence"
-    ]
+ "unit": "B2U28",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B2U28-1-natural.mp3",
+   "text": "heritage",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "hˈɛɹɪɾɪdʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-1-slow.mp3",
+   "text": "heritage",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "hˈɛɹɪɾɪdʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-2-natural.mp3",
+   "text": "exhibition",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɛksɪbˈɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U28-2-slow.mp3",
+   "text": "exhibition",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɛksɪbˈɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U28-3-natural.mp3",
+   "text": "exhibit",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɛɡzˈɪbɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U28-3-slow.mp3",
+   "text": "exhibit",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɛɡzˈɪbɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U28-4-natural.mp3",
+   "text": "relic",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈɛlɪk"
+  },
+  {
+   "file": "public/wordaudio/B2U28-4-slow.mp3",
+   "text": "relic",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈɛlɪk"
+  },
+  {
+   "file": "public/wordaudio/B2U28-5-natural.mp3",
+   "text": "portrait",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˈɔːɹtɹɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U28-5-slow.mp3",
+   "text": "portrait",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˈɔːɹtɹɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U28-6-natural.mp3",
+   "text": "cabinet",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈæbᵻnət"
+  },
+  {
+   "file": "public/wordaudio/B2U28-6-slow.mp3",
+   "text": "cabinet",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈæbᵻnət"
+  },
+  {
+   "file": "public/wordaudio/B2U28-7-natural.mp3",
+   "text": "frame",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "fɹˈeɪm"
+  },
+  {
+   "file": "public/wordaudio/B2U28-7-slow.mp3",
+   "text": "frame",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "fɹˈeɪm"
+  },
+  {
+   "file": "public/wordaudio/B2U28-8-natural.mp3",
+   "text": "preserve",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pɹɪzˈɜːv"
+  },
+  {
+   "file": "public/wordaudio/B2U28-8-slow.mp3",
+   "text": "preserve",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pɹɪzˈɜːv"
+  },
+  {
+   "file": "public/wordaudio/B2U28-9-natural.mp3",
+   "text": "polish",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˈɑːlɪʃ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-9-slow.mp3",
+   "text": "polish",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˈɑːlɪʃ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-10-natural.mp3",
+   "text": "rebuild",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹᵻbˈɪld"
+  },
+  {
+   "file": "public/wordaudio/B2U28-10-slow.mp3",
+   "text": "rebuild",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹᵻbˈɪld"
+  },
+  {
+   "file": "public/wordaudio/B2U28-11-natural.mp3",
+   "text": "monument",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈɑːnjuːmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U28-11-slow.mp3",
+   "text": "monument",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈɑːnjuːmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U28-12-natural.mp3",
+   "text": "inscription",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɪnskɹˈɪpʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U28-12-slow.mp3",
+   "text": "inscription",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɪnskɹˈɪpʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U28-13-natural.mp3",
+   "text": "replica",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈɛplɪkə"
+  },
+  {
+   "file": "public/wordaudio/B2U28-13-slow.mp3",
+   "text": "replica",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈɛplɪkə"
+  },
+  {
+   "file": "public/wordaudio/B2U28-14-natural.mp3",
+   "text": "wing",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "wˈɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-14-slow.mp3",
+   "text": "wing",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "wˈɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-15-natural.mp3",
+   "text": "memorial",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "məmˈɔːɹɪəl"
+  },
+  {
+   "file": "public/wordaudio/B2U28-15-slow.mp3",
+   "text": "memorial",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "məmˈɔːɹɪəl"
+  },
+  {
+   "file": "public/wordaudio/B2U28-16-natural.mp3",
+   "text": "commemorate",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kəmˈɛmɚɹˌeɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U28-16-slow.mp3",
+   "text": "commemorate",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kəmˈɛmɚɹˌeɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U28-17-natural.mp3",
+   "text": "era",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈiəɹə"
+  },
+  {
+   "file": "public/wordaudio/B2U28-17-slow.mp3",
+   "text": "era",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈiəɹə"
+  },
+  {
+   "file": "public/wordaudio/B2U28-18-natural.mp3",
+   "text": "century",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈɛntʃɚɹi"
+  },
+  {
+   "file": "public/wordaudio/B2U28-18-slow.mp3",
+   "text": "century",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈɛntʃɚɹi"
+  },
+  {
+   "file": "public/wordaudio/B2U28-19-natural.mp3",
+   "text": "ancient",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈeɪntʃənt"
+  },
+  {
+   "file": "public/wordaudio/B2U28-19-slow.mp3",
+   "text": "ancient",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈeɪntʃənt"
+  },
+  {
+   "file": "public/wordaudio/B2U28-20-natural.mp3",
+   "text": "remains",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹᵻmˈeɪnz"
+  },
+  {
+   "file": "public/wordaudio/B2U28-20-slow.mp3",
+   "text": "remains",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹᵻmˈeɪnz"
+  },
+  {
+   "file": "public/wordaudio/B2U28-21-natural.mp3",
+   "text": "ruin",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈuːɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U28-21-slow.mp3",
+   "text": "ruin",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈuːɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U28-22-natural.mp3",
+   "text": "tradition",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tɹɐdˈɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U28-22-slow.mp3",
+   "text": "tradition",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tɹɐdˈɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U28-23-natural.mp3",
+   "text": "traditional",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tɹɐdˈɪʃənəl"
+  },
+  {
+   "file": "public/wordaudio/B2U28-23-slow.mp3",
+   "text": "traditional",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tɹɐdˈɪʃənəl"
+  },
+  {
+   "file": "public/wordaudio/B2U28-24-natural.mp3",
+   "text": "ancestor",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈænsɛstɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-24-slow.mp3",
+   "text": "ancestor",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈænsɛstɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-25-natural.mp3",
+   "text": "myth",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈɪθ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-25-slow.mp3",
+   "text": "myth",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈɪθ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-26-natural.mp3",
+   "text": "antique",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "æntˈiːk"
+  },
+  {
+   "file": "public/wordaudio/B2U28-26-slow.mp3",
+   "text": "antique",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "æntˈiːk"
+  },
+  {
+   "file": "public/wordaudio/B2U28-27-natural.mp3",
+   "text": "colonial",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kəlˈoʊnɪəl"
+  },
+  {
+   "file": "public/wordaudio/B2U28-27-slow.mp3",
+   "text": "colonial",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kəlˈoʊnɪəl"
+  },
+  {
+   "file": "public/wordaudio/B2U28-28-natural.mp3",
+   "text": "site",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈaɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U28-28-slow.mp3",
+   "text": "site",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈaɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U28-29-natural.mp3",
+   "text": "statue",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "stˈætʃuː"
+  },
+  {
+   "file": "public/wordaudio/B2U28-29-slow.mp3",
+   "text": "statue",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "stˈætʃuː"
+  },
+  {
+   "file": "public/wordaudio/B2U28-30-natural.mp3",
+   "text": "castle",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈæsəl"
+  },
+  {
+   "file": "public/wordaudio/B2U28-30-slow.mp3",
+   "text": "castle",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈæsəl"
+  },
+  {
+   "file": "public/wordaudio/B2U28-31-natural.mp3",
+   "text": "tower",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tˈaʊɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-31-slow.mp3",
+   "text": "tower",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tˈaʊɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-32-natural.mp3",
+   "text": "temple",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tˈɛmpəl"
+  },
+  {
+   "file": "public/wordaudio/B2U28-32-slow.mp3",
+   "text": "temple",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tˈɛmpəl"
+  },
+  {
+   "file": "public/wordaudio/B2U28-33-natural.mp3",
+   "text": "date back",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dˈeɪt bˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U28-33-slow.mp3",
+   "text": "date back",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dˈeɪt bˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U28-34-natural.mp3",
+   "text": "bring back",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bɹˈɪŋ bˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U28-34-slow.mp3",
+   "text": "bring back",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bɹˈɪŋ bˈæk"
+  },
+  {
+   "file": "public/wordaudio/B2U28-35-natural.mp3",
+   "text": "pass away",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˈæs ɐwˈeɪ"
+  },
+  {
+   "file": "public/wordaudio/B2U28-35-slow.mp3",
+   "text": "pass away",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˈæs ɐwˈeɪ"
+  }
+ ],
+ "gloss_clips": [],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B2U28S-1-sentence.mp3",
+   "text": "The city calls the bridge heritage and the car park progress.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-2-sentence.mp3",
+   "text": "The exhibition runs until March and then the objects go back into the dark.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-3-sentence.mp3",
+   "text": "They exhibit the letters and keep the envelopes in a drawer.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-4-sentence.mp3",
+   "text": "A relic is only a relic because the world around it is missing.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-5-sentence.mp3",
+   "text": "The portrait is of a man nobody in the family can name.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-6-sentence.mp3",
+   "text": "The cabinet keeps the dust off and the object out of reach.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-7-sentence.mp3",
+   "text": "The frame is older than the photograph inside it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-8-sentence.mp3",
+   "text": "We preserve the wood by doing as little as possible to it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-9-sentence.mp3",
+   "text": "Do not polish the brass; the marks are the year it was made.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-10-sentence.mp3",
+   "text": "They rebuilt the gate from the stones that were still in the field.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-11-sentence.mp3",
+   "text": "The monument stands where the market used to stand.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-12-sentence.mp3",
+   "text": "The inscription has lost three letters and both dates.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-13-sentence.mp3",
+   "text": "The replica is in the hall and the original is in a vault.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-14-sentence.mp3",
+   "text": "The new wing holds what the old wing could not.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-15-sentence.mp3",
+   "text": "The memorial lists the names in the order they were found.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-16-sentence.mp3",
+   "text": "The city commemorates the fire every year with a silence.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-17-sentence.mp3",
+   "text": "The objects belong to an era that ended with the railway.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-18-sentence.mp3",
+   "text": "The wall is a century older than the house it protects.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-19-sentence.mp3",
+   "text": "The guide says ancient, and the label says second century.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-20-sentence.mp3",
+   "text": "The remains of the wall are two metres high and one metre long.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-21-sentence.mp3",
+   "text": "A ruin is a building that has stopped pretending.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-22-sentence.mp3",
+   "text": "The tradition is older than the museum that explains it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-23-sentence.mp3",
+   "text": "The traditional roof is the expensive one, which is why it is rare.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-24-sentence.mp3",
+   "text": "Her ancestor built the wall and left no name on it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-25-sentence.mp3",
+   "text": "The myth says the well never dried, and the well is dry.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-26-sentence.mp3",
+   "text": "The chair is antique, which is why nobody is allowed to sit on it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-27-sentence.mp3",
+   "text": "The colonial building is the one the label does not explain.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-28-sentence.mp3",
+   "text": "The site is a car park now, and the sign is the only stone left.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-29-sentence.mp3",
+   "text": "The statue was moved twice and nobody remembers why.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-30-sentence.mp3",
+   "text": "The castle was built to be seen from the road, not to be lived in.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-31-sentence.mp3",
+   "text": "The tower is the only part the fire did not take.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-32-sentence.mp3",
+   "text": "The temple became a church, then a store, then a museum.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-33-sentence.mp3",
+   "text": "The letters date back to the year the bridge opened.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-34-sentence.mp3",
+   "text": "The museum will bring back the two panels it borrowed in 1970.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U28S-35-sentence.mp3",
+   "text": "The last man who could read the inscription passed away in March.",
+   "voice": "af_heart"
+  }
+ ],
+ "dialogues": [],
+ "engine": "kokoro",
+ "voice": "af_heart",
+ "slots": [
+  "natural",
+  "slow",
+  "sentence"
+ ]
 }

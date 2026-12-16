@@ -7,7 +7,7 @@ export const B2U9 = [
         "en": "responsibility",
         "pos": "اسم",
         "sense": "a duty you are answerable for",
-        "ex_en": "The responsibility for the keys passes to you on Monday",
+        "ex_en": "The responsibility for the keys passes to you on Monday.",
         "ex_ar": "المسؤولية عن المفاتيح تنتقل إليك الاثنين.",
         "section": "B2U9S1",
         "src": "open-profile-selection"
@@ -18,7 +18,7 @@ export const B2U9 = [
         "en": "duty",
         "pos": "اسم",
         "sense": "something you must do because of your job",
-        "ex_en": "My first duty each morning is the delivery log",
+        "ex_en": "My first duty each morning is the delivery log.",
         "ex_ar": "واجبي الوظيفي الأول كل صباح هو سجل التسليمات.",
         "section": "B2U9S1",
         "src": "open-profile-selection"
@@ -29,7 +29,7 @@ export const B2U9 = [
         "en": "authority",
         "pos": "اسم",
         "sense": "the right to decide or to order something",
-        "ex_en": "You have the authority to sign up to two hundred pounds",
+        "ex_en": "You have the authority to sign up to two hundred pounds.",
         "ex_ar": "لديك الصلاحية للتوقيع حتى مئتي جنيه.",
         "section": "B2U9S1",
         "src": "open-profile-selection"
@@ -40,7 +40,7 @@ export const B2U9 = [
         "en": "function",
         "pos": "اسم",
         "sense": "the purpose or job something has",
-        "ex_en": "The function of this sheet is to show who is on call",
+        "ex_en": "The function of this sheet is to show who is on call.",
         "ex_ar": "وظيفة هذه الورقة أن تُظهر من يكون في الخدمة.",
         "section": "B2U9S1",
         "src": "open-profile-selection"
@@ -51,7 +51,7 @@ export const B2U9 = [
         "en": "leadership",
         "pos": "اسم",
         "sense": "the act of leading a group",
-        "ex_en": "Leadership of the team moves to Huda in April",
+        "ex_en": "Leadership of the team moves to Huda in April.",
         "ex_ar": "قيادة الفريق تنتقل إلى هدى في أبريل.",
         "section": "B2U9S1",
         "src": "open-profile-selection"
@@ -62,7 +62,7 @@ export const B2U9 = [
         "en": "management",
         "pos": "اسم",
         "sense": "the people who run a company or team",
-        "ex_en": "Management wants the handover finished before the holiday",
+        "ex_en": "Management wants the handover finished before the holiday.",
         "ex_ar": "الإدارة تريد إنهاء التسليم قبل العطلة.",
         "section": "B2U9S1",
         "src": "open-profile-selection"
@@ -73,7 +73,7 @@ export const B2U9 = [
         "en": "administration",
         "pos": "اسم",
         "sense": "the work of organising an office or system",
-        "ex_en": "The administration of the rota takes one hour a week",
+        "ex_en": "The administration of the rota takes one hour a week.",
         "ex_ar": "الأعمال الإدارية للجدول تستغرق ساعة في الأسبوع.",
         "section": "B2U9S1",
         "src": "open-profile-selection"
@@ -84,7 +84,7 @@ export const B2U9 = [
         "en": "administrative",
         "pos": "صفة",
         "sense": "connected with organising an office",
-        "ex_en": "The administrative work is the part I am handing over first",
+        "ex_en": "The administrative work is the part I am handing over first.",
         "ex_ar": "العمل الإداري هو الجزء الذي أسلّمه أولًا.",
         "section": "B2U9S2",
         "src": "open-profile-selection"
@@ -95,7 +95,7 @@ export const B2U9 = [
         "en": "deadline",
         "pos": "اسم",
         "sense": "the time by which something must be done",
-        "ex_en": "The deadline for the change is the last Friday of the month",
+        "ex_en": "The deadline for the change is the last Friday of the month.",
         "ex_ar": "الموعد النهائي للتغيير هو الجمعة الأخيرة من الشهر.",
         "section": "B2U9S2",
         "src": "open-profile-selection"
@@ -106,7 +106,7 @@ export const B2U9 = [
         "en": "approval",
         "pos": "اسم",
         "sense": "official agreement to something",
-        "ex_en": "Nothing goes out without the manager's approval",
+        "ex_en": "Nothing goes out without the manager's approval.",
         "ex_ar": "لا يخرج شيء من دون موافقة المدير الرسمية.",
         "section": "B2U9S2",
         "src": "open-profile-selection"
@@ -117,7 +117,7 @@ export const B2U9 = [
         "en": "delegate",
         "pos": "اسم",
         "sense": "someone sent to act for a group",
-        "ex_en": "Each department sends one delegate to the meeting",
+        "ex_en": "Each department sends one delegate to the meeting.",
         "ex_ar": "كل قسم يرسل مندوبًا واحدًا إلى الاجتماع.",
         "section": "B2U9S2",
         "src": "open-profile-selection"
@@ -128,7 +128,7 @@ export const B2U9 = [
         "en": "department",
         "pos": "اسم",
         "sense": "one part of a large organisation",
-        "ex_en": "The department keeps its own copy of the record",
+        "ex_en": "The department keeps its own copy of the record.",
         "ex_ar": "القسم يحتفظ بنسخته من السجل.",
         "section": "B2U9S2",
         "src": "open-profile-selection"
@@ -139,7 +139,7 @@ export const B2U9 = [
         "en": "record",
         "pos": "اسم",
         "sense": "information kept so it can be checked later",
-        "ex_en": "Keep a record of every call for six months",
+        "ex_en": "Keep a record of every call for six months.",
         "ex_ar": "احفظ سجلًا مكتوبًا لكل مكالمة ستة أشهر.",
         "section": "B2U9S2",
         "src": "open-profile-selection"
@@ -150,7 +150,7 @@ export const B2U9 = [
         "en": "log",
         "pos": "اسم",
         "sense": "a written list of what happened and when",
-        "ex_en": "The delivery log is the only place the times are correct",
+        "ex_en": "The delivery log is the only place the times are correct.",
         "ex_ar": "دفتر تسجيل التسليمات هو المكان الوحيد الذي تصحّ فيه الأوقات.",
         "section": "B2U9S2",
         "src": "open-profile-selection"
@@ -161,7 +161,7 @@ export const B2U9 = [
         "en": "shadow",
         "pos": "فعل",
         "sense": "follow someone at work to learn the job",
-        "ex_en": "You will shadow me for two weeks before you take the calls",
+        "ex_en": "You will shadow me for two weeks before you take the calls.",
         "ex_ar": "ستتابع عملي أسبوعين قبل أن تتولّى المكالمات.",
         "section": "B2U9S3",
         "src": "open-profile-selection"
@@ -172,7 +172,7 @@ export const B2U9 = [
         "en": "trainee",
         "pos": "اسم",
         "sense": "someone being taught a job",
-        "ex_en": "The trainee answers the simple calls from the second week",
+        "ex_en": "The trainee answers the simple calls from the second week.",
         "ex_ar": "المتدرّب يردّ على المكالمات البسيطة من الأسبوع الثاني.",
         "section": "B2U9S3",
         "src": "open-profile-selection"
@@ -183,7 +183,7 @@ export const B2U9 = [
         "en": "trainer",
         "pos": "اسم",
         "sense": "the person who teaches a job",
-        "ex_en": "The trainer writes the checklist with me, not for me",
+        "ex_en": "The trainer writes the checklist with me, not for me.",
         "ex_ar": "المدرّب يكتب قائمة التحقّق معي، لا عني.",
         "section": "B2U9S3",
         "src": "open-profile-selection"
@@ -194,7 +194,7 @@ export const B2U9 = [
         "en": "coaching",
         "pos": "اسم",
         "sense": "regular teaching and support at work",
-        "ex_en": "Coaching takes an hour a week and saves three",
+        "ex_en": "Coaching takes an hour a week and saves three.",
         "ex_ar": "التدريب المستمر يستغرق ساعة في الأسبوع ويوفّر ثلاثًا.",
         "section": "B2U9S3",
         "src": "open-profile-selection"
@@ -205,7 +205,7 @@ export const B2U9 = [
         "en": "teammate",
         "pos": "اسم",
         "sense": "another person in your team",
-        "ex_en": "A teammate covers the phones while you read the file",
+        "ex_en": "A teammate covers the phones while you read the file.",
         "ex_ar": "زميل في الفريق يغطّي الهواتف بينما تقرأ الملف.",
         "section": "B2U9S3",
         "src": "open-profile-selection"
@@ -216,7 +216,7 @@ export const B2U9 = [
         "en": "teamwork",
         "pos": "اسم",
         "sense": "working together well as a group",
-        "ex_en": "The handover worked because the teamwork was already there",
+        "ex_en": "The handover worked because the teamwork was already there.",
         "ex_ar": "نجح التسليم لأن العمل الجماعي كان قائمًا أصلًا.",
         "section": "B2U9S3",
         "src": "open-profile-selection"
@@ -227,7 +227,7 @@ export const B2U9 = [
         "en": "absence",
         "pos": "اسم",
         "sense": "a time when someone is not at work",
-        "ex_en": "During my absence, everything goes to the deputy",
+        "ex_en": "During my absence, everything goes to the deputy.",
         "ex_ar": "في أثناء غيابي، يذهب كل شيء إلى النائب.",
         "section": "B2U9S3",
         "src": "open-profile-selection"
@@ -238,7 +238,7 @@ export const B2U9 = [
         "en": "transition",
         "pos": "اسم",
         "sense": "the change from one state to another",
-        "ex_en": "The transition takes six weeks, not two days",
+        "ex_en": "The transition takes six weeks, not two days.",
         "ex_ar": "الانتقال يستغرق ستة أسابيع، لا يومين.",
         "section": "B2U9S4",
         "src": "open-profile-selection"
@@ -249,7 +249,7 @@ export const B2U9 = [
         "en": "overlap",
         "pos": "اسم",
         "sense": "time when two people do the same job",
-        "ex_en": "We need one week of overlap so nothing is dropped",
+        "ex_en": "We need one week of overlap so nothing is dropped.",
         "ex_ar": "نحتاج أسبوعًا من التداخل في الوقت حتى لا يسقط شيء.",
         "section": "B2U9S4",
         "src": "open-profile-selection"
@@ -260,7 +260,7 @@ export const B2U9 = [
         "en": "temporary",
         "pos": "صفة",
         "sense": "lasting for a limited time",
-        "ex_en": "A temporary arrangement covers the summer",
+        "ex_en": "A temporary arrangement covers the summer.",
         "ex_ar": "ترتيب مؤقت يغطّي الصيف.",
         "section": "B2U9S4",
         "src": "open-profile-selection"
@@ -271,7 +271,7 @@ export const B2U9 = [
         "en": "deputy",
         "pos": "اسم",
         "sense": "the person who acts for a senior one",
-        "ex_en": "The deputy signs while the manager is away",
+        "ex_en": "The deputy signs while the manager is away.",
         "ex_ar": "النائب يوقّع في غياب المدير.",
         "section": "B2U9S4",
         "src": "open-profile-selection"
@@ -282,7 +282,7 @@ export const B2U9 = [
         "en": "superior",
         "pos": "صفة",
         "sense": "higher in rank",
-        "ex_en": "Ask your superior before you change the rota",
+        "ex_en": "Ask your superior before you change the rota.",
         "ex_ar": "اسأل من هو أعلى رتبة قبل أن تغيّر الجدول.",
         "section": "B2U9S4",
         "src": "open-profile-selection"
@@ -293,7 +293,7 @@ export const B2U9 = [
         "en": "successive",
         "pos": "صفة",
         "sense": "following one after another",
-        "ex_en": "Three successive managers left the post in two years",
+        "ex_en": "Three successive managers left the post in two years.",
         "ex_ar": "ثلاثة مديرين متعاقبين تركوا المنصب في عامين.",
         "section": "B2U9S4",
         "src": "open-profile-selection"
@@ -304,7 +304,7 @@ export const B2U9 = [
         "en": "relief",
         "pos": "اسم",
         "sense": "someone who takes over another's duty",
-        "ex_en": "The relief arrives at seven and stays until three",
+        "ex_en": "The relief arrives at seven and stays until three.",
         "ex_ar": "البديل يصل في السابعة ويبقى حتى الثالثة.",
         "section": "B2U9S4",
         "src": "open-profile-selection"
@@ -315,7 +315,7 @@ export const B2U9 = [
         "en": "resignation",
         "pos": "اسم",
         "sense": "the act of formally leaving a job",
-        "ex_en": "Her resignation takes effect at the end of March",
+        "ex_en": "Her resignation takes effect at the end of March.",
         "ex_ar": "استقالتها تسري في نهاية مارس.",
         "section": "B2U9S5",
         "src": "open-profile-selection"
@@ -326,7 +326,7 @@ export const B2U9 = [
         "en": "retirement",
         "pos": "اسم",
         "sense": "the time when someone stops working for good",
-        "ex_en": "His retirement is in June, and the post is already advertised",
+        "ex_en": "His retirement is in June, and the post is already advertised.",
         "ex_ar": "تقاعده في يونيو، والوظيفة معلنة بالفعل.",
         "section": "B2U9S5",
         "src": "open-profile-selection"
@@ -337,7 +337,7 @@ export const B2U9 = [
         "en": "noticeboard",
         "pos": "اسم",
         "sense": "a board where notices are put up",
-        "ex_en": "The new rota is on the noticeboard by the lift",
+        "ex_en": "The new rota is on the noticeboard by the lift.",
         "ex_ar": "الجدول الجديد على لوحة الإعلانات بجانب المصعد.",
         "section": "B2U9S5",
         "src": "open-profile-selection"
@@ -348,7 +348,7 @@ export const B2U9 = [
         "en": "agenda",
         "pos": "اسم",
         "sense": "the list of things to discuss at a meeting",
-        "ex_en": "The handover is the first item on the agenda",
+        "ex_en": "The handover is the first item on the agenda.",
         "ex_ar": "التسليم هو البند الأول في جدول الأعمال.",
         "section": "B2U9S5",
         "src": "open-profile-selection"
@@ -359,7 +359,7 @@ export const B2U9 = [
         "en": "take over",
         "pos": "فعل مركب",
         "sense": "begin to do a job someone else was doing",
-        "ex_en": "I take over the calls on the first of April",
+        "ex_en": "I take over the calls on the first of April.",
         "ex_ar": "أتولّى المكالمات في الأول من أبريل.",
         "section": "B2U9S5",
         "src": "open-profile-selection"
@@ -370,7 +370,7 @@ export const B2U9 = [
         "en": "hand over",
         "pos": "فعل مركب",
         "sense": "give a job or an object to someone else",
-        "ex_en": "Hand over the keys and the log on the same day",
+        "ex_en": "Hand over the keys and the log on the same day.",
         "ex_ar": "سلّم المفاتيح والدفتر في اليوم نفسه.",
         "section": "B2U9S5",
         "src": "open-profile-selection"
@@ -381,7 +381,7 @@ export const B2U9 = [
         "en": "step down",
         "pos": "فعل مركب",
         "sense": "leave a senior job, usually without retiring",
-        "ex_en": "She steps down in June but stays as an adviser",
+        "ex_en": "She steps down in June but stays as an adviser.",
         "ex_ar": "تتنازل عن منصبها في يونيو لكنها تبقى مستشارة.",
         "section": "B2U9S5",
         "src": "open-profile-selection"

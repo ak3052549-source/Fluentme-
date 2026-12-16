@@ -28,6 +28,7 @@ for t in \
     num_test \
     word_audio_test \
     audio_inputs_test \
+    audio_key_spoken_test \
     word_asr_exceptions_test \
     card_context_test \
     times_rule_test \

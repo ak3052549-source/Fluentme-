@@ -7,7 +7,7 @@ export const B2U15 = [
         "en": "assembly",
         "pos": "اسم",
         "sense": "the parts of a device put together",
-        "ex_en": "The assembly took two hours and came apart in one",
+        "ex_en": "The assembly took two hours and came apart in one.",
         "ex_ar": "استغرق التجميع ساعتين وتفكّك في ساعة.",
         "section": "B2U15S1",
         "src": "open-profile-selection"
@@ -18,7 +18,7 @@ export const B2U15 = [
         "en": "component",
         "pos": "اسم",
         "sense": "one part of a larger device",
-        "ex_en": "One component failed, and it is the cheapest one in the box",
+        "ex_en": "One component failed, and it is the cheapest one in the box.",
         "ex_ar": "تلف مكوّن واحد، وهو الأرخص في الصندوق.",
         "section": "B2U15S1",
         "src": "open-profile-selection"
@@ -29,7 +29,7 @@ export const B2U15 = [
         "en": "model",
         "pos": "اسم",
         "sense": "one version of a device",
-        "ex_en": "The second model is lighter, and its seal is worse",
+        "ex_en": "The second model is lighter, and its seal is worse.",
         "ex_ar": "الطراز الثاني أخف، وحشوته أسوأ.",
         "section": "B2U15S1",
         "src": "open-profile-selection"
@@ -40,7 +40,7 @@ export const B2U15 = [
         "en": "design",
         "pos": "فعل",
         "sense": "plan how something will be made",
-        "ex_en": "We design the case here and print it two streets away",
+        "ex_en": "We design the case here and print it two streets away.",
         "ex_ar": "نصمّم العلبة هنا ونطبعها على بعد شارعين.",
         "section": "B2U15S1",
         "src": "open-profile-selection"
@@ -51,7 +51,7 @@ export const B2U15 = [
         "en": "device",
         "pos": "اسم",
         "sense": "a machine or tool made for one job",
-        "ex_en": "The device works on a bench and fails on a table that moves",
+        "ex_en": "The device works on a bench and fails on a table that moves.",
         "ex_ar": "الجهاز يعمل على طاولة ثابتة ويفشل على طاولة تتحرك.",
         "section": "B2U15S1",
         "src": "open-profile-selection"
@@ -62,7 +62,7 @@ export const B2U15 = [
         "en": "trial",
         "pos": "اسم",
         "sense": "a test of something new",
-        "ex_en": "The trial lasted a week and produced four pages of faults",
+        "ex_en": "The trial lasted a week and produced four pages of faults.",
         "ex_ar": "استمرت التجربة أسبوعًا وأنتجت أربع صفحات من العيوب.",
         "section": "B2U15S1",
         "src": "open-profile-selection"
@@ -73,7 +73,7 @@ export const B2U15 = [
         "en": "standard",
         "pos": "اسم",
         "sense": "the level something must reach",
-        "ex_en": "The standard here is the one the buyer wrote, not the one we like",
+        "ex_en": "The standard here is the one the buyer wrote, not the one we like.",
         "ex_ar": "المعيار هنا هو ما كتبه المشتري، لا ما نحبّه.",
         "section": "B2U15S1",
         "src": "open-profile-selection"
@@ -84,7 +84,7 @@ export const B2U15 = [
         "en": "faulty",
         "pos": "صفة",
         "sense": "not working as it should",
-        "ex_en": "Two faulty units came back in the same week",
+        "ex_en": "Two faulty units came back in the same week.",
         "ex_ar": "رجع جهازان معيبان في الأسبوع نفسه.",
         "section": "B2U15S2",
         "src": "open-profile-selection"
@@ -95,7 +95,7 @@ export const B2U15 = [
         "en": "flaw",
         "pos": "اسم",
         "sense": "a fault in the design itself",
-        "ex_en": "The flaw is in the design, so every unit has it",
+        "ex_en": "The flaw is in the design, so every unit has it.",
         "ex_ar": "العيب في التصميم نفسه، فكل الأجهزة فيها هذا العيب.",
         "section": "B2U15S2",
         "src": "open-profile-selection"
@@ -106,7 +106,7 @@ export const B2U15 = [
         "en": "damage",
         "pos": "اسم",
         "sense": "harm done to something",
-        "ex_en": "The damage is at the corner, where the box hits the floor",
+        "ex_en": "The damage is at the corner, where the box hits the floor.",
         "ex_ar": "الضرر عند الزاوية، حيث يصطدم الصندوق بالأرض.",
         "section": "B2U15S2",
         "src": "open-profile-selection"
@@ -117,7 +117,7 @@ export const B2U15 = [
         "en": "bend",
         "pos": "اسم",
         "sense": "a curve that should not be there",
-        "ex_en": "There is a bend in the frame after one drop",
+        "ex_en": "There is a bend in the frame after one drop.",
         "ex_ar": "هناك انحناء في الإطار بعد سقوط واحد.",
         "section": "B2U15S2",
         "src": "open-profile-selection"
@@ -128,7 +128,7 @@ export const B2U15 = [
         "en": "twist",
         "pos": "اسم",
         "sense": "a turn that should not be there",
-        "ex_en": "A small twist in the bracket makes the lid stick",
+        "ex_en": "A small twist in the bracket makes the lid stick.",
         "ex_ar": "ليّ صغير في الحامل يجعل الغطاء يعلق.",
         "section": "B2U15S2",
         "src": "open-profile-selection"
@@ -139,7 +139,7 @@ export const B2U15 = [
         "en": "seal",
         "pos": "اسم",
         "sense": "the part that stops air or water getting in",
-        "ex_en": "The seal is fine in the lab and useless in the heat",
+        "ex_en": "The seal is fine in the lab and useless in the heat.",
         "ex_ar": "الحشوة جيدة في المعمل ولا قيمة لها في الحرّ.",
         "section": "B2U15S2",
         "src": "open-profile-selection"
@@ -150,7 +150,7 @@ export const B2U15 = [
         "en": "tighten",
         "pos": "فعل",
         "sense": "turn something until it is firm",
-        "ex_en": "Tighten the bolts by hand, not with the drill",
+        "ex_en": "Tighten the bolts by hand, not with the drill.",
         "ex_ar": "اشدد المسامير باليد، لا بالشنيور.",
         "section": "B2U15S2",
         "src": "open-profile-selection"
@@ -161,7 +161,7 @@ export const B2U15 = [
         "en": "bolt",
         "pos": "اسم",
         "sense": "a thick metal pin with a thread",
-        "ex_en": "One bolt was missing, and nobody noticed until the trial",
+        "ex_en": "One bolt was missing, and nobody noticed until the trial.",
         "ex_ar": "كان مسمار تثبيت واحد مفقودًا، ولم يلاحظه أحد حتى التجربة.",
         "section": "B2U15S3",
         "src": "open-profile-selection"
@@ -172,7 +172,7 @@ export const B2U15 = [
         "en": "screw",
         "pos": "فعل",
         "sense": "fasten with a screw",
-        "ex_en": "Screw the panel on last, after the cable is inside",
+        "ex_en": "Screw the panel on last, after the cable is inside.",
         "ex_ar": "ثبّت اللوح أخيرًا، بعد أن يدخل الكابل.",
         "section": "B2U15S3",
         "src": "open-profile-selection"
@@ -183,7 +183,7 @@ export const B2U15 = [
         "en": "hammer",
         "pos": "اسم",
         "sense": "a tool for hitting",
-        "ex_en": "A hammer is the wrong tool here, and the dent proves it",
+        "ex_en": "A hammer is the wrong tool here, and the dent proves it.",
         "ex_ar": "المطرقة أداة خاطئة هنا، والانبعاج يثبت ذلك.",
         "section": "B2U15S3",
         "src": "open-profile-selection"
@@ -194,7 +194,7 @@ export const B2U15 = [
         "en": "cast",
         "pos": "فعل",
         "sense": "shape metal by pouring it into a mould",
-        "ex_en": "We cast the bracket in one piece, so it cannot come loose",
+        "ex_en": "We cast the bracket in one piece, so it cannot come loose.",
         "ex_ar": "نصبّ الحامل قطعة واحدة، فلا يمكن أن يتحلّل.",
         "section": "B2U15S3",
         "src": "open-profile-selection"
@@ -205,7 +205,7 @@ export const B2U15 = [
         "en": "plastic",
         "pos": "اسم",
         "sense": "a light man-made material",
-        "ex_en": "Plastic is cheaper and cracks in the cold",
+        "ex_en": "Plastic is cheaper and cracks in the cold.",
         "ex_ar": "البلاستيك أرخص ويتشقّق في البرد.",
         "section": "B2U15S3",
         "src": "open-profile-selection"
@@ -216,7 +216,7 @@ export const B2U15 = [
         "en": "steel",
         "pos": "اسم",
         "sense": "a strong metal made from iron",
-        "ex_en": "Steel costs twice as much and lasts four times as long",
+        "ex_en": "Steel costs twice as much and lasts four times as long.",
         "ex_ar": "الصلب يكلّف الضعف ويبقى أربعة أضعاف.",
         "section": "B2U15S3",
         "src": "open-profile-selection"
@@ -227,7 +227,7 @@ export const B2U15 = [
         "en": "rubber",
         "pos": "اسم",
         "sense": "a soft material that bends and seals",
-        "ex_en": "The rubber under the base is what stops it sliding",
+        "ex_en": "The rubber under the base is what stops it sliding.",
         "ex_ar": "المطاط تحت القاعدة هو ما يمنعه من الانزلاق.",
         "section": "B2U15S3",
         "src": "open-profile-selection"
@@ -238,7 +238,7 @@ export const B2U15 = [
         "en": "engine",
         "pos": "اسم",
         "sense": "the machine that makes a vehicle move",
-        "ex_en": "The engine is fine; the problem is the mount under it",
+        "ex_en": "The engine is fine; the problem is the mount under it.",
         "ex_ar": "المحرّك سليم؛ المشكلة في القاعدة تحته.",
         "section": "B2U15S4",
         "src": "open-profile-selection"
@@ -249,7 +249,7 @@ export const B2U15 = [
         "en": "motor",
         "pos": "اسم",
         "sense": "the part that turns electricity into movement",
-        "ex_en": "The motor turns at half the speed we asked for",
+        "ex_en": "The motor turns at half the speed we asked for.",
         "ex_ar": "الموتور يدور بنصف السرعة التي طلبناها.",
         "section": "B2U15S4",
         "src": "open-profile-selection"
@@ -260,7 +260,7 @@ export const B2U15 = [
         "en": "gear",
         "pos": "اسم",
         "sense": "a wheel with teeth that turns another",
-        "ex_en": "One gear is plastic, and that is the one that strips",
+        "ex_en": "One gear is plastic, and that is the one that strips.",
         "ex_ar": "ترس واحد بلاستيكي، وهو الذي تتآكل أسنانه.",
         "section": "B2U15S4",
         "src": "open-profile-selection"
@@ -271,7 +271,7 @@ export const B2U15 = [
         "en": "cable",
         "pos": "اسم",
         "sense": "a thick wire carrying power",
-        "ex_en": "The cable is too short for the bench we use",
+        "ex_en": "The cable is too short for the bench we use.",
         "ex_ar": "الكابل أقصر من الطاولة التي نستخدمها.",
         "section": "B2U15S4",
         "src": "open-profile-selection"
@@ -282,7 +282,7 @@ export const B2U15 = [
         "en": "wire",
         "pos": "اسم",
         "sense": "a thin metal thread carrying current",
-        "ex_en": "A loose wire explains the second fault, not the first",
+        "ex_en": "A loose wire explains the second fault, not the first.",
         "ex_ar": "سلك مرتخٍ يفسّر العيب الثاني، لا الأول.",
         "section": "B2U15S4",
         "src": "open-profile-selection"
@@ -293,7 +293,7 @@ export const B2U15 = [
         "en": "pump",
         "pos": "اسم",
         "sense": "a machine that moves liquid or air",
-        "ex_en": "The pump is noisy at the start and quiet after a minute",
+        "ex_en": "The pump is noisy at the start and quiet after a minute.",
         "ex_ar": "المضخّة مزعجة في البداية وهادئة بعد دقيقة.",
         "section": "B2U15S4",
         "src": "open-profile-selection"
@@ -304,7 +304,7 @@ export const B2U15 = [
         "en": "modify",
         "pos": "فعل",
         "sense": "change a design slightly",
-        "ex_en": "We modify the bracket and keep everything else as it is",
+        "ex_en": "We modify the bracket and keep everything else as it is.",
         "ex_ar": "نعدّل الحامل ونبقي كل شيء آخر كما هو.",
         "section": "B2U15S5",
         "src": "open-profile-selection"
@@ -315,7 +315,7 @@ export const B2U15 = [
         "en": "upgrade",
         "pos": "فعل",
         "sense": "replace a part with a better one",
-        "ex_en": "They upgrade the motor for the export order only",
+        "ex_en": "They upgrade the motor for the export order only.",
         "ex_ar": "يرقّون الموتور لطلب التصدير فقط.",
         "section": "B2U15S5",
         "src": "open-profile-selection"
@@ -326,7 +326,7 @@ export const B2U15 = [
         "en": "manual",
         "pos": "اسم",
         "sense": "the book that explains a device",
-        "ex_en": "The manual is four pages, and page three is wrong",
+        "ex_en": "The manual is four pages, and page three is wrong.",
         "ex_ar": "دليل الاستخدام أربع صفحات، والصفحة الثالثة خطأ.",
         "section": "B2U15S5",
         "src": "open-profile-selection"
@@ -337,7 +337,7 @@ export const B2U15 = [
         "en": "instruction",
         "pos": "اسم",
         "sense": "one step you are told to do",
-        "ex_en": "The instruction says two people, and we sent one",
+        "ex_en": "The instruction says two people, and we sent one.",
         "ex_ar": "التعليمات تقول شخصان، وقد أرسلنا واحدًا.",
         "section": "B2U15S5",
         "src": "open-profile-selection"
@@ -348,7 +348,7 @@ export const B2U15 = [
         "en": "bracket",
         "pos": "اسم",
         "sense": "a part that holds something in place",
-        "ex_en": "The bracket holds the pump and takes all the shaking",
+        "ex_en": "The bracket holds the pump and takes all the shaking.",
         "ex_ar": "الحامل يثبّت المضخّة ويتحمّل كل الاهتزاز.",
         "section": "B2U15S5",
         "src": "open-profile-selection"
@@ -359,7 +359,7 @@ export const B2U15 = [
         "en": "filter",
         "pos": "اسم",
         "sense": "a part that keeps dirt out",
-        "ex_en": "The filter was never changed, and that is the whole of the noise",
+        "ex_en": "The filter was never changed, and that is the whole of the noise.",
         "ex_ar": "الفلتر لم يُغيَّر أبدًا، وهذا كل سبب الإزعاج.",
         "section": "B2U15S5",
         "src": "open-profile-selection"
@@ -370,7 +370,7 @@ export const B2U15 = [
         "en": "build in",
         "pos": "فعل مركب",
         "sense": "make something part of the design",
-        "ex_en": "Build in a second seal, and the failure cannot happen again",
+        "ex_en": "Build in a second seal, and the failure cannot happen again.",
         "ex_ar": "ادمج حشوة ثانية في التصميم، فلن يتكرّر العطل.",
         "section": "B2U15S5",
         "src": "open-profile-selection"
@@ -381,7 +381,7 @@ export const B2U15 = [
         "en": "hold up",
         "pos": "فعل مركب",
         "sense": "stay strong under use or weight",
-        "ex_en": "The frame holds up on the bench and not in a moving van",
+        "ex_en": "The frame holds up on the bench and not in a moving van.",
         "ex_ar": "الإطار يصمد على الطاولة، لا في شاحنة تتحرك.",
         "section": "B2U15S5",
         "src": "open-profile-selection"
@@ -392,7 +392,7 @@ export const B2U15 = [
         "en": "pull off",
         "pos": "فعل مركب",
         "sense": "manage something difficult",
-        "ex_en": "They pulled off the repair in one night, before the buyer came",
+        "ex_en": "They pulled off the repair in one night, before the buyer came.",
         "ex_ar": "نجحوا في الإصلاح في ليلة واحدة، قبل أن يأتي المشتري.",
         "section": "B2U15S5",
         "src": "open-profile-selection"

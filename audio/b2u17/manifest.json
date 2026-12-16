@@ -1,700 +1,700 @@
 {
-    "unit": "B2U17",
-    "word_clips": [
-        {
-            "file": "public/wordaudio/B2U17-1-natural.mp3",
-            "text": "drought",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dɹˈaʊt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-1-slow.mp3",
-            "text": "drought",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dɹˈaʊt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-2-natural.mp3",
-            "text": "rainfall",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈeɪnfɔːl"
-        },
-        {
-            "file": "public/wordaudio/B2U17-2-slow.mp3",
-            "text": "rainfall",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈeɪnfɔːl"
-        },
-        {
-            "file": "public/wordaudio/B2U17-3-natural.mp3",
-            "text": "climate",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "klˈaɪmət"
-        },
-        {
-            "file": "public/wordaudio/B2U17-3-slow.mp3",
-            "text": "climate",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "klˈaɪmət"
-        },
-        {
-            "file": "public/wordaudio/B2U17-4-natural.mp3",
-            "text": "canal",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kənˈæl"
-        },
-        {
-            "file": "public/wordaudio/B2U17-4-slow.mp3",
-            "text": "canal",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kənˈæl"
-        },
-        {
-            "file": "public/wordaudio/B2U17-5-natural.mp3",
-            "text": "tank",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈæŋk"
-        },
-        {
-            "file": "public/wordaudio/B2U17-5-slow.mp3",
-            "text": "tank",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈæŋk"
-        },
-        {
-            "file": "public/wordaudio/B2U17-6-natural.mp3",
-            "text": "moisture",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈɔɪstʃɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U17-6-slow.mp3",
-            "text": "moisture",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈɔɪstʃɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U17-7-natural.mp3",
-            "text": "heat",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "hˈiːt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-7-slow.mp3",
-            "text": "heat",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "hˈiːt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-8-natural.mp3",
-            "text": "consumption",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kənsˈʌmpʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U17-8-slow.mp3",
-            "text": "consumption",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kənsˈʌmpʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U17-9-natural.mp3",
-            "text": "usage",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "jˈuːsɪdʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U17-9-slow.mp3",
-            "text": "usage",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "jˈuːsɪdʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U17-10-natural.mp3",
-            "text": "ration",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈæʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U17-10-slow.mp3",
-            "text": "ration",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈæʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U17-11-natural.mp3",
-            "text": "restrict",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻstɹˈɪkt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-11-slow.mp3",
-            "text": "restrict",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻstɹˈɪkt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-12-natural.mp3",
-            "text": "ban",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bˈæn"
-        },
-        {
-            "file": "public/wordaudio/B2U17-12-slow.mp3",
-            "text": "ban",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bˈæn"
-        },
-        {
-            "file": "public/wordaudio/B2U17-13-natural.mp3",
-            "text": "regulation",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˌɛɡjʊlˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U17-13-slow.mp3",
-            "text": "regulation",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˌɛɡjʊlˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U17-14-natural.mp3",
-            "text": "rule",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈuːl"
-        },
-        {
-            "file": "public/wordaudio/B2U17-14-slow.mp3",
-            "text": "rule",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈuːl"
-        },
-        {
-            "file": "public/wordaudio/B2U17-15-natural.mp3",
-            "text": "soil",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈɔɪl"
-        },
-        {
-            "file": "public/wordaudio/B2U17-15-slow.mp3",
-            "text": "soil",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈɔɪl"
-        },
-        {
-            "file": "public/wordaudio/B2U17-16-natural.mp3",
-            "text": "wheat",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈiːt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-16-slow.mp3",
-            "text": "wheat",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈiːt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-17-natural.mp3",
-            "text": "barley",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bˈɑːɹli"
-        },
-        {
-            "file": "public/wordaudio/B2U17-17-slow.mp3",
-            "text": "barley",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bˈɑːɹli"
-        },
-        {
-            "file": "public/wordaudio/B2U17-18-natural.mp3",
-            "text": "olive",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈɑːlɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U17-18-slow.mp3",
-            "text": "olive",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈɑːlɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U17-19-natural.mp3",
-            "text": "cattle",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈæɾəl"
-        },
-        {
-            "file": "public/wordaudio/B2U17-19-slow.mp3",
-            "text": "cattle",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈæɾəl"
-        },
-        {
-            "file": "public/wordaudio/B2U17-20-natural.mp3",
-            "text": "yield",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "jˈiːld"
-        },
-        {
-            "file": "public/wordaudio/B2U17-20-slow.mp3",
-            "text": "yield",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "jˈiːld"
-        },
-        {
-            "file": "public/wordaudio/B2U17-21-natural.mp3",
-            "text": "cultivate",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈʌltᵻvˌeɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-21-slow.mp3",
-            "text": "cultivate",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈʌltᵻvˌeɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-22-natural.mp3",
-            "text": "crisis",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kɹˈaɪsɪs"
-        },
-        {
-            "file": "public/wordaudio/B2U17-22-slow.mp3",
-            "text": "crisis",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kɹˈaɪsɪs"
-        },
-        {
-            "file": "public/wordaudio/B2U17-23-natural.mp3",
-            "text": "aid",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈeɪd"
-        },
-        {
-            "file": "public/wordaudio/B2U17-23-slow.mp3",
-            "text": "aid",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈeɪd"
-        },
-        {
-            "file": "public/wordaudio/B2U17-24-natural.mp3",
-            "text": "refugee",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɛfjuːdʒˌiː"
-        },
-        {
-            "file": "public/wordaudio/B2U17-24-slow.mp3",
-            "text": "refugee",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɛfjuːdʒˌiː"
-        },
-        {
-            "file": "public/wordaudio/B2U17-25-natural.mp3",
-            "text": "official",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "əfˈɪʃəl"
-        },
-        {
-            "file": "public/wordaudio/B2U17-25-slow.mp3",
-            "text": "official",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "əfˈɪʃəl"
-        },
-        {
-            "file": "public/wordaudio/B2U17-26-natural.mp3",
-            "text": "inspector",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɪnspˈɛktɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U17-26-slow.mp3",
-            "text": "inspector",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɪnspˈɛktɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U17-27-natural.mp3",
-            "text": "resource",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻsˈɔːɹs"
-        },
-        {
-            "file": "public/wordaudio/B2U17-27-slow.mp3",
-            "text": "resource",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻsˈɔːɹs"
-        },
-        {
-            "file": "public/wordaudio/B2U17-28-natural.mp3",
-            "text": "energy",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈɛnɚdʒi"
-        },
-        {
-            "file": "public/wordaudio/B2U17-28-slow.mp3",
-            "text": "energy",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈɛnɚdʒi"
-        },
-        {
-            "file": "public/wordaudio/B2U17-29-natural.mp3",
-            "text": "solar",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈoʊlɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U17-29-slow.mp3",
-            "text": "solar",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈoʊlɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U17-30-natural.mp3",
-            "text": "greenhouse",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɡɹˈiːnhaʊs"
-        },
-        {
-            "file": "public/wordaudio/B2U17-30-slow.mp3",
-            "text": "greenhouse",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɡɹˈiːnhaʊs"
-        },
-        {
-            "file": "public/wordaudio/B2U17-31-natural.mp3",
-            "text": "environment",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɛnvˈaɪɹənmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-31-slow.mp3",
-            "text": "environment",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɛnvˈaɪɹənmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-32-natural.mp3",
-            "text": "conservation",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˌɑːnsɚvˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U17-32-slow.mp3",
-            "text": "conservation",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˌɑːnsɚvˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U17-33-natural.mp3",
-            "text": "agriculture",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈæɡɹɪkˌʌltʃɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U17-33-slow.mp3",
-            "text": "agriculture",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈæɡɹɪkˌʌltʃɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U17-34-natural.mp3",
-            "text": "ramp up",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈæmp ˈʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U17-34-slow.mp3",
-            "text": "ramp up",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈæmp ˈʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U17-35-natural.mp3",
-            "text": "carry out",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈæɹi ˈaʊt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-35-slow.mp3",
-            "text": "carry out",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈæɹi ˈaʊt"
-        },
-        {
-            "file": "public/wordaudio/B2U17-36-natural.mp3",
-            "text": "build up",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bˈɪld ˈʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U17-36-slow.mp3",
-            "text": "build up",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bˈɪld ˈʌp"
-        }
-    ],
-    "gloss_clips": [],
-    "sentence_clips": [
-        {
-            "file": "public/wordaudio/B2U17S-1-sentence.mp3",
-            "text": "This is the third drought in six years, and the second one that lasted into winter",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-2-sentence.mp3",
-            "text": "The rainfall this year is a third of the average, and the average was already low",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-3-sentence.mp3",
-            "text": "The climate here has moved half a step drier in one generation",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-4-sentence.mp3",
-            "text": "The canal is lined for six kilometres and open for the rest",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-5-sentence.mp3",
-            "text": "The tank on the roof holds two days, and the building has forty flats",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-6-sentence.mp3",
-            "text": "The moisture in the top soil is gone by eleven in the morning",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-7-sentence.mp3",
-            "text": "The sun heats the tank until the water is too warm to use at noon",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-8-sentence.mp3",
-            "text": "Household consumption is half the total, and agriculture is the other half",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-9-sentence.mp3",
-            "text": "The usage per flat is metered now, and the bills changed in one month",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-10-sentence.mp3",
-            "text": "The ration is two hundred litres a day for a family of five",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-11-sentence.mp3",
-            "text": "They restrict watering to the hours before eight",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-12-sentence.mp3",
-            "text": "The council banned washing cars with a hose for the whole summer",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-13-sentence.mp3",
-            "text": "The regulation is four pages and nobody in the building has read page four",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-14-sentence.mp3",
-            "text": "The court ruled that the meter readings must be published monthly",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-15-sentence.mp3",
-            "text": "The soil holds water for two days where it is deep, and for hours where it is thin",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-16-sentence.mp3",
-            "text": "The wheat came up short and the price did not",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-17-sentence.mp3",
-            "text": "The barley survived on half the water the wheat needed",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-18-sentence.mp3",
-            "text": "The olive trees are older than the canal and need less than either",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-19-sentence.mp3",
-            "text": "The cattle were sold in June, and that is how the family paid for the water",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-20-sentence.mp3",
-            "text": "The field yields a third of what it yielded before the canal was lined",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-21-sentence.mp3",
-            "text": "They cultivate only the low half now, where the moisture stays",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-22-sentence.mp3",
-            "text": "The crisis was declared in April, when the reservoir was at a fifth",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-23-sentence.mp3",
-            "text": "The aid came as tankers, not as money, and the tankers came twice a week",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-24-sentence.mp3",
-            "text": "The camp has taken in families from the south, and every refugee draws from the same canal",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-25-sentence.mp3",
-            "text": "One official signs the ration list, and forty people carry it out",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-26-sentence.mp3",
-            "text": "The inspector found eleven buildings with no meter at all",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-27-sentence.mp3",
-            "text": "Water is the resource this city has least of and spends fastest",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-28-sentence.mp3",
-            "text": "Pumping water uphill is where most of the energy goes",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-29-sentence.mp3",
-            "text": "A solar pump costs more in March and nothing in July",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-30-sentence.mp3",
-            "text": "The greenhouse uses a tenth of the water and gives three harvests",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-31-sentence.mp3",
-            "text": "The environment pays for the short answer, and it pays last",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-32-sentence.mp3",
-            "text": "Conservation here means lining canals before it means asking people to use less",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-33-sentence.mp3",
-            "text": "Agriculture takes seventy per cent of the water and produces a fifth of the income",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-34-sentence.mp3",
-            "text": "They ramped up the tanker deliveries when the pressure dropped",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-35-sentence.mp3",
-            "text": "The council carried out the inspection in three weeks, not three months",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U17S-36-sentence.mp3",
-            "text": "The soil builds up moisture again only if nothing is planted for a season",
-            "voice": "af_heart"
-        }
-    ],
-    "dialogues": [],
-    "engine": "kokoro",
-    "voice": "af_heart",
-    "slots": [
-        "natural",
-        "slow",
-        "sentence"
-    ]
+ "unit": "B2U17",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B2U17-1-natural.mp3",
+   "text": "drought",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dɹˈaʊt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-1-slow.mp3",
+   "text": "drought",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dɹˈaʊt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-2-natural.mp3",
+   "text": "rainfall",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈeɪnfɔːl"
+  },
+  {
+   "file": "public/wordaudio/B2U17-2-slow.mp3",
+   "text": "rainfall",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈeɪnfɔːl"
+  },
+  {
+   "file": "public/wordaudio/B2U17-3-natural.mp3",
+   "text": "climate",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "klˈaɪmət"
+  },
+  {
+   "file": "public/wordaudio/B2U17-3-slow.mp3",
+   "text": "climate",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "klˈaɪmət"
+  },
+  {
+   "file": "public/wordaudio/B2U17-4-natural.mp3",
+   "text": "canal",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kənˈæl"
+  },
+  {
+   "file": "public/wordaudio/B2U17-4-slow.mp3",
+   "text": "canal",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kənˈæl"
+  },
+  {
+   "file": "public/wordaudio/B2U17-5-natural.mp3",
+   "text": "tank",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tˈæŋk"
+  },
+  {
+   "file": "public/wordaudio/B2U17-5-slow.mp3",
+   "text": "tank",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tˈæŋk"
+  },
+  {
+   "file": "public/wordaudio/B2U17-6-natural.mp3",
+   "text": "moisture",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈɔɪstʃɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U17-6-slow.mp3",
+   "text": "moisture",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈɔɪstʃɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U17-7-natural.mp3",
+   "text": "heat",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "hˈiːt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-7-slow.mp3",
+   "text": "heat",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "hˈiːt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-8-natural.mp3",
+   "text": "consumption",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kənsˈʌmpʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U17-8-slow.mp3",
+   "text": "consumption",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kənsˈʌmpʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U17-9-natural.mp3",
+   "text": "usage",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "jˈuːsɪdʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U17-9-slow.mp3",
+   "text": "usage",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "jˈuːsɪdʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U17-10-natural.mp3",
+   "text": "ration",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈæʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U17-10-slow.mp3",
+   "text": "ration",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈæʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U17-11-natural.mp3",
+   "text": "restrict",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹᵻstɹˈɪkt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-11-slow.mp3",
+   "text": "restrict",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹᵻstɹˈɪkt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-12-natural.mp3",
+   "text": "ban",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bˈæn"
+  },
+  {
+   "file": "public/wordaudio/B2U17-12-slow.mp3",
+   "text": "ban",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bˈæn"
+  },
+  {
+   "file": "public/wordaudio/B2U17-13-natural.mp3",
+   "text": "regulation",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˌɛɡjʊlˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U17-13-slow.mp3",
+   "text": "regulation",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˌɛɡjʊlˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U17-14-natural.mp3",
+   "text": "rule",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈuːl"
+  },
+  {
+   "file": "public/wordaudio/B2U17-14-slow.mp3",
+   "text": "rule",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈuːl"
+  },
+  {
+   "file": "public/wordaudio/B2U17-15-natural.mp3",
+   "text": "soil",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈɔɪl"
+  },
+  {
+   "file": "public/wordaudio/B2U17-15-slow.mp3",
+   "text": "soil",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈɔɪl"
+  },
+  {
+   "file": "public/wordaudio/B2U17-16-natural.mp3",
+   "text": "wheat",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "wˈiːt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-16-slow.mp3",
+   "text": "wheat",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "wˈiːt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-17-natural.mp3",
+   "text": "barley",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bˈɑːɹli"
+  },
+  {
+   "file": "public/wordaudio/B2U17-17-slow.mp3",
+   "text": "barley",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bˈɑːɹli"
+  },
+  {
+   "file": "public/wordaudio/B2U17-18-natural.mp3",
+   "text": "olive",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈɑːlɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U17-18-slow.mp3",
+   "text": "olive",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈɑːlɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U17-19-natural.mp3",
+   "text": "cattle",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈæɾəl"
+  },
+  {
+   "file": "public/wordaudio/B2U17-19-slow.mp3",
+   "text": "cattle",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈæɾəl"
+  },
+  {
+   "file": "public/wordaudio/B2U17-20-natural.mp3",
+   "text": "yield",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "jˈiːld"
+  },
+  {
+   "file": "public/wordaudio/B2U17-20-slow.mp3",
+   "text": "yield",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "jˈiːld"
+  },
+  {
+   "file": "public/wordaudio/B2U17-21-natural.mp3",
+   "text": "cultivate",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈʌltᵻvˌeɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-21-slow.mp3",
+   "text": "cultivate",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈʌltᵻvˌeɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-22-natural.mp3",
+   "text": "crisis",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kɹˈaɪsɪs"
+  },
+  {
+   "file": "public/wordaudio/B2U17-22-slow.mp3",
+   "text": "crisis",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kɹˈaɪsɪs"
+  },
+  {
+   "file": "public/wordaudio/B2U17-23-natural.mp3",
+   "text": "aid",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈeɪd"
+  },
+  {
+   "file": "public/wordaudio/B2U17-23-slow.mp3",
+   "text": "aid",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈeɪd"
+  },
+  {
+   "file": "public/wordaudio/B2U17-24-natural.mp3",
+   "text": "refugee",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈɛfjuːdʒˌiː"
+  },
+  {
+   "file": "public/wordaudio/B2U17-24-slow.mp3",
+   "text": "refugee",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈɛfjuːdʒˌiː"
+  },
+  {
+   "file": "public/wordaudio/B2U17-25-natural.mp3",
+   "text": "official",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "əfˈɪʃəl"
+  },
+  {
+   "file": "public/wordaudio/B2U17-25-slow.mp3",
+   "text": "official",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "əfˈɪʃəl"
+  },
+  {
+   "file": "public/wordaudio/B2U17-26-natural.mp3",
+   "text": "inspector",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɪnspˈɛktɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U17-26-slow.mp3",
+   "text": "inspector",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɪnspˈɛktɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U17-27-natural.mp3",
+   "text": "resource",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹᵻsˈɔːɹs"
+  },
+  {
+   "file": "public/wordaudio/B2U17-27-slow.mp3",
+   "text": "resource",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹᵻsˈɔːɹs"
+  },
+  {
+   "file": "public/wordaudio/B2U17-28-natural.mp3",
+   "text": "energy",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈɛnɚdʒi"
+  },
+  {
+   "file": "public/wordaudio/B2U17-28-slow.mp3",
+   "text": "energy",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈɛnɚdʒi"
+  },
+  {
+   "file": "public/wordaudio/B2U17-29-natural.mp3",
+   "text": "solar",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈoʊlɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U17-29-slow.mp3",
+   "text": "solar",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈoʊlɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U17-30-natural.mp3",
+   "text": "greenhouse",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɡɹˈiːnhaʊs"
+  },
+  {
+   "file": "public/wordaudio/B2U17-30-slow.mp3",
+   "text": "greenhouse",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɡɹˈiːnhaʊs"
+  },
+  {
+   "file": "public/wordaudio/B2U17-31-natural.mp3",
+   "text": "environment",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɛnvˈaɪɹənmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-31-slow.mp3",
+   "text": "environment",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɛnvˈaɪɹənmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-32-natural.mp3",
+   "text": "conservation",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˌɑːnsɚvˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U17-32-slow.mp3",
+   "text": "conservation",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˌɑːnsɚvˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U17-33-natural.mp3",
+   "text": "agriculture",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈæɡɹɪkˌʌltʃɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U17-33-slow.mp3",
+   "text": "agriculture",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈæɡɹɪkˌʌltʃɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U17-34-natural.mp3",
+   "text": "ramp up",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈæmp ˈʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U17-34-slow.mp3",
+   "text": "ramp up",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈæmp ˈʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U17-35-natural.mp3",
+   "text": "carry out",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈæɹi ˈaʊt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-35-slow.mp3",
+   "text": "carry out",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈæɹi ˈaʊt"
+  },
+  {
+   "file": "public/wordaudio/B2U17-36-natural.mp3",
+   "text": "build up",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bˈɪld ˈʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U17-36-slow.mp3",
+   "text": "build up",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bˈɪld ˈʌp"
+  }
+ ],
+ "gloss_clips": [],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B2U17S-1-sentence.mp3",
+   "text": "This is the third drought in six years, and the second one that lasted into winter.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-2-sentence.mp3",
+   "text": "The rainfall this year is a third of the average, and the average was already low.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-3-sentence.mp3",
+   "text": "The climate here has moved half a step drier in one generation.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-4-sentence.mp3",
+   "text": "The canal is lined for six kilometres and open for the rest.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-5-sentence.mp3",
+   "text": "The tank on the roof holds two days, and the building has forty flats.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-6-sentence.mp3",
+   "text": "The moisture in the top soil is gone by eleven in the morning.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-7-sentence.mp3",
+   "text": "The sun heats the tank until the water is too warm to use at noon.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-8-sentence.mp3",
+   "text": "Household consumption is half the total, and agriculture is the other half.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-9-sentence.mp3",
+   "text": "The usage per flat is metered now, and the bills changed in one month.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-10-sentence.mp3",
+   "text": "The ration is two hundred litres a day for a family of five.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-11-sentence.mp3",
+   "text": "They restrict watering to the hours before eight.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-12-sentence.mp3",
+   "text": "The council banned washing cars with a hose for the whole summer.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-13-sentence.mp3",
+   "text": "The regulation is four pages and nobody in the building has read page four.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-14-sentence.mp3",
+   "text": "The court ruled that the meter readings must be published monthly.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-15-sentence.mp3",
+   "text": "The soil holds water for two days where it is deep, and for hours where it is thin.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-16-sentence.mp3",
+   "text": "The wheat came up short and the price did not.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-17-sentence.mp3",
+   "text": "The barley survived on half the water the wheat needed.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-18-sentence.mp3",
+   "text": "The olive trees are older than the canal and need less than either.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-19-sentence.mp3",
+   "text": "The cattle were sold in June, and that is how the family paid for the water.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-20-sentence.mp3",
+   "text": "The field yields a third of what it yielded before the canal was lined.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-21-sentence.mp3",
+   "text": "They cultivate only the low half now, where the moisture stays.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-22-sentence.mp3",
+   "text": "The crisis was declared in April, when the reservoir was at a fifth.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-23-sentence.mp3",
+   "text": "The aid came as tankers, not as money, and the tankers came twice a week.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-24-sentence.mp3",
+   "text": "The camp has taken in families from the south, and every refugee draws from the same canal.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-25-sentence.mp3",
+   "text": "One official signs the ration list, and forty people carry it out.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-26-sentence.mp3",
+   "text": "The inspector found eleven buildings with no meter at all.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-27-sentence.mp3",
+   "text": "Water is the resource this city has least of and spends fastest.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-28-sentence.mp3",
+   "text": "Pumping water uphill is where most of the energy goes.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-29-sentence.mp3",
+   "text": "A solar pump costs more in March and nothing in July.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-30-sentence.mp3",
+   "text": "The greenhouse uses a tenth of the water and gives three harvests.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-31-sentence.mp3",
+   "text": "The environment pays for the short answer, and it pays last.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-32-sentence.mp3",
+   "text": "Conservation here means lining canals before it means asking people to use less.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-33-sentence.mp3",
+   "text": "Agriculture takes seventy per cent of the water and produces a fifth of the income.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-34-sentence.mp3",
+   "text": "They ramped up the tanker deliveries when the pressure dropped.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-35-sentence.mp3",
+   "text": "The council carried out the inspection in three weeks, not three months.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U17S-36-sentence.mp3",
+   "text": "The soil builds up moisture again only if nothing is planted for a season.",
+   "voice": "af_heart"
+  }
+ ],
+ "dialogues": [],
+ "engine": "kokoro",
+ "voice": "af_heart",
+ "slots": [
+  "natural",
+  "slow",
+  "sentence"
+ ]
 }

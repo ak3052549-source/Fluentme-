@@ -7,7 +7,7 @@ export const B2U17 = [
         "en": "drought",
         "pos": "اسم",
         "sense": "a long period with far too little rain",
-        "ex_en": "This is the third drought in six years, and the second one that lasted into winter",
+        "ex_en": "This is the third drought in six years, and the second one that lasted into winter.",
         "ex_ar": "هذا ثالث جفاف في ست سنوات، والثاني الذي استمر إلى الشتاء.",
         "section": "B2U17S1",
         "src": "open-profile-selection"
@@ -18,7 +18,7 @@ export const B2U17 = [
         "en": "rainfall",
         "pos": "اسم",
         "sense": "the amount of rain that falls",
-        "ex_en": "The rainfall this year is a third of the average, and the average was already low",
+        "ex_en": "The rainfall this year is a third of the average, and the average was already low.",
         "ex_ar": "كمية الأمطار هذا العام ثلث المعدّل، والمعدّل كان منخفضًا أصلًا.",
         "section": "B2U17S1",
         "src": "open-profile-selection"
@@ -29,7 +29,7 @@ export const B2U17 = [
         "en": "climate",
         "pos": "اسم",
         "sense": "the usual weather of a place over years",
-        "ex_en": "The climate here has moved half a step drier in one generation",
+        "ex_en": "The climate here has moved half a step drier in one generation.",
         "ex_ar": "تحرّك المناخ هنا نصف درجة نحو الجفاف في جيل واحد.",
         "section": "B2U17S1",
         "src": "open-profile-selection"
@@ -40,7 +40,7 @@ export const B2U17 = [
         "en": "canal",
         "pos": "اسم",
         "sense": "a channel built to carry water",
-        "ex_en": "The canal is lined for six kilometres and open for the rest",
+        "ex_en": "The canal is lined for six kilometres and open for the rest.",
         "ex_ar": "الترعة مبطّنة لستة كيلومترات ومكشوفة فيما تبقّى.",
         "section": "B2U17S1",
         "src": "open-profile-selection"
@@ -51,7 +51,7 @@ export const B2U17 = [
         "en": "tank",
         "pos": "اسم",
         "sense": "a container that holds water",
-        "ex_en": "The tank on the roof holds two days, and the building has forty flats",
+        "ex_en": "The tank on the roof holds two days, and the building has forty flats.",
         "ex_ar": "الخزّان على السطح يكفي يومين، والعمارة فيها أربعون شقة.",
         "section": "B2U17S1",
         "src": "open-profile-selection"
@@ -62,7 +62,7 @@ export const B2U17 = [
         "en": "moisture",
         "pos": "اسم",
         "sense": "a small amount of water in soil or air",
-        "ex_en": "The moisture in the top soil is gone by eleven in the morning",
+        "ex_en": "The moisture in the top soil is gone by eleven in the morning.",
         "ex_ar": "رطوبة التربة السطحية تنتهي الحادية عشرة صباحًا.",
         "section": "B2U17S1",
         "src": "open-profile-selection"
@@ -73,7 +73,7 @@ export const B2U17 = [
         "en": "heat",
         "pos": "فعل",
         "sense": "make something warm",
-        "ex_en": "The sun heats the tank until the water is too warm to use at noon",
+        "ex_en": "The sun heats the tank until the water is too warm to use at noon.",
         "ex_ar": "تسخّن الشمس الخزّان حتى يصبح الماء دافئًا جدًا للاستخدام ظهرًا.",
         "section": "B2U17S1",
         "src": "open-profile-selection"
@@ -84,7 +84,7 @@ export const B2U17 = [
         "en": "consumption",
         "pos": "اسم",
         "sense": "the amount used",
-        "ex_en": "Household consumption is half the total, and agriculture is the other half",
+        "ex_en": "Household consumption is half the total, and agriculture is the other half.",
         "ex_ar": "استهلاك المنازل نصف الإجمالي، والزراعة النصف الآخر.",
         "section": "B2U17S2",
         "src": "open-profile-selection"
@@ -95,7 +95,7 @@ export const B2U17 = [
         "en": "usage",
         "pos": "اسم",
         "sense": "the way and amount something is used",
-        "ex_en": "The usage per flat is metered now, and the bills changed in one month",
+        "ex_en": "The usage per flat is metered now, and the bills changed in one month.",
         "ex_ar": "الاستخدام لكل شقة يُقاس الآن، وتغيّرت الفواتير في شهر واحد.",
         "section": "B2U17S2",
         "src": "open-profile-selection"
@@ -106,7 +106,7 @@ export const B2U17 = [
         "en": "ration",
         "pos": "اسم",
         "sense": "a fixed share allowed to each person",
-        "ex_en": "The ration is two hundred litres a day for a family of five",
+        "ex_en": "The ration is two hundred litres a day for a family of five.",
         "ex_ar": "الحصة مئتا لتر يوميًا لأسرة من خمسة.",
         "section": "B2U17S2",
         "src": "open-profile-selection"
@@ -117,7 +117,7 @@ export const B2U17 = [
         "en": "restrict",
         "pos": "فعل",
         "sense": "limit what is allowed",
-        "ex_en": "They restrict watering to the hours before eight",
+        "ex_en": "They restrict watering to the hours before eight.",
         "ex_ar": "يقيّدون الري بالساعات قبل الثامنة.",
         "section": "B2U17S2",
         "src": "open-profile-selection"
@@ -128,7 +128,7 @@ export const B2U17 = [
         "en": "ban",
         "pos": "فعل",
         "sense": "forbid something officially",
-        "ex_en": "The council banned washing cars with a hose for the whole summer",
+        "ex_en": "The council banned washing cars with a hose for the whole summer.",
         "ex_ar": "حظر المجلس غسل السيارات بالخرطوم طوال الصيف.",
         "section": "B2U17S2",
         "src": "open-profile-selection"
@@ -139,7 +139,7 @@ export const B2U17 = [
         "en": "regulation",
         "pos": "اسم",
         "sense": "an official rule",
-        "ex_en": "The regulation is four pages and nobody in the building has read page four",
+        "ex_en": "The regulation is four pages and nobody in the building has read page four.",
         "ex_ar": "اللائحة أربع صفحات ولم يقرأ أحد في العمارة الصفحة الرابعة.",
         "section": "B2U17S2",
         "src": "open-profile-selection"
@@ -150,7 +150,7 @@ export const B2U17 = [
         "en": "rule",
         "pos": "فعل",
         "sense": "decide officially",
-        "ex_en": "The court ruled that the meter readings must be published monthly",
+        "ex_en": "The court ruled that the meter readings must be published monthly.",
         "ex_ar": "قضت المحكمة بأن تُنشر قراءات العدّاد شهريًا.",
         "section": "B2U17S2",
         "src": "open-profile-selection"
@@ -161,7 +161,7 @@ export const B2U17 = [
         "en": "soil",
         "pos": "اسم",
         "sense": "the earth that plants grow in",
-        "ex_en": "The soil holds water for two days where it is deep, and for hours where it is thin",
+        "ex_en": "The soil holds water for two days where it is deep, and for hours where it is thin.",
         "ex_ar": "التربة تحتفظ بالماء يومين حيث تكون عميقة، وساعات حيث تكون رقيقة.",
         "section": "B2U17S3",
         "src": "open-profile-selection"
@@ -172,7 +172,7 @@ export const B2U17 = [
         "en": "wheat",
         "pos": "اسم",
         "sense": "the grain bread is made from",
-        "ex_en": "The wheat came up short and the price did not",
+        "ex_en": "The wheat came up short and the price did not.",
         "ex_ar": "جاء القمح قصيرًا والسعر لم يقصر.",
         "section": "B2U17S3",
         "src": "open-profile-selection"
@@ -183,7 +183,7 @@ export const B2U17 = [
         "en": "barley",
         "pos": "اسم",
         "sense": "a grain that needs less water than wheat",
-        "ex_en": "The barley survived on half the water the wheat needed",
+        "ex_en": "The barley survived on half the water the wheat needed.",
         "ex_ar": "نجا الشعير بنصف الماء الذي احتاجه القمح.",
         "section": "B2U17S3",
         "src": "open-profile-selection"
@@ -194,7 +194,7 @@ export const B2U17 = [
         "en": "olive",
         "pos": "اسم",
         "sense": "the tree and fruit this region is known for",
-        "ex_en": "The olive trees are older than the canal and need less than either",
+        "ex_en": "The olive trees are older than the canal and need less than either.",
         "ex_ar": "أشجار الزيتون أقدم من الترعة وتحتاج أقل من الاثنين.",
         "section": "B2U17S3",
         "src": "open-profile-selection"
@@ -205,7 +205,7 @@ export const B2U17 = [
         "en": "cattle",
         "pos": "اسم",
         "sense": "cows and bulls kept for milk or meat",
-        "ex_en": "The cattle were sold in June, and that is how the family paid for the water",
+        "ex_en": "The cattle were sold in June, and that is how the family paid for the water.",
         "ex_ar": "بيعت الماشية في يونيو، وهكذا دفعت الأسرة ثمن الماء.",
         "section": "B2U17S3",
         "src": "open-profile-selection"
@@ -216,7 +216,7 @@ export const B2U17 = [
         "en": "yield",
         "pos": "فعل",
         "sense": "produce a crop",
-        "ex_en": "The field yields a third of what it yielded before the canal was lined",
+        "ex_en": "The field yields a third of what it yielded before the canal was lined.",
         "ex_ar": "الحقل يُنتج ثلث ما كان يُنتجه قبل تبطين الترعة.",
         "section": "B2U17S3",
         "src": "open-profile-selection"
@@ -227,7 +227,7 @@ export const B2U17 = [
         "en": "cultivate",
         "pos": "فعل",
         "sense": "prepare and use land for crops",
-        "ex_en": "They cultivate only the low half now, where the moisture stays",
+        "ex_en": "They cultivate only the low half now, where the moisture stays.",
         "ex_ar": "يزرعون النصف المنخفض فقط الآن، حيث تبقى الرطوبة.",
         "section": "B2U17S3",
         "src": "open-profile-selection"
@@ -238,7 +238,7 @@ export const B2U17 = [
         "en": "crisis",
         "pos": "اسم",
         "sense": "a time when a serious problem must be handled",
-        "ex_en": "The crisis was declared in April, when the reservoir was at a fifth",
+        "ex_en": "The crisis was declared in April, when the reservoir was at a fifth.",
         "ex_ar": "أُعلنت الأزمة في أبريل، حين كان الخزّان عند الخُمس.",
         "section": "B2U17S4",
         "src": "open-profile-selection"
@@ -249,7 +249,7 @@ export const B2U17 = [
         "en": "aid",
         "pos": "اسم",
         "sense": "help given to people who need it",
-        "ex_en": "The aid came as tankers, not as money, and the tankers came twice a week",
+        "ex_en": "The aid came as tankers, not as money, and the tankers came twice a week.",
         "ex_ar": "جاءت المساعدة صهاريج لا مالًا، وكانت تأتي مرتين في الأسبوع.",
         "section": "B2U17S4",
         "src": "open-profile-selection"
@@ -260,7 +260,7 @@ export const B2U17 = [
         "en": "refugee",
         "pos": "اسم",
         "sense": "someone forced to leave home to be safe",
-        "ex_en": "The camp has taken in families from the south, and every refugee draws from the same canal",
+        "ex_en": "The camp has taken in families from the south, and every refugee draws from the same canal.",
         "ex_ar": "استقبل المخيم عائلات من الجنوب، وكل لاجئ يأخذ من الترعة نفسها.",
         "section": "B2U17S4",
         "src": "open-profile-selection"
@@ -271,7 +271,7 @@ export const B2U17 = [
         "en": "official",
         "pos": "اسم",
         "sense": "someone with authority in an organisation",
-        "ex_en": "One official signs the ration list, and forty people carry it out",
+        "ex_en": "One official signs the ration list, and forty people carry it out.",
         "ex_ar": "مسؤول واحد يوقّع قائمة الحصص، وأربعون شخصًا ينفّذونها.",
         "section": "B2U17S4",
         "src": "open-profile-selection"
@@ -282,7 +282,7 @@ export const B2U17 = [
         "en": "inspector",
         "pos": "اسم",
         "sense": "someone who checks that rules are followed",
-        "ex_en": "The inspector found eleven buildings with no meter at all",
+        "ex_en": "The inspector found eleven buildings with no meter at all.",
         "ex_ar": "وجد المفتّش أحد عشر مبنى بلا عدّاد إطلاقًا.",
         "section": "B2U17S4",
         "src": "open-profile-selection"
@@ -293,7 +293,7 @@ export const B2U17 = [
         "en": "resource",
         "pos": "اسم",
         "sense": "something useful that a place has",
-        "ex_en": "Water is the resource this city has least of and spends fastest",
+        "ex_en": "Water is the resource this city has least of and spends fastest.",
         "ex_ar": "الماء هو المورد الذي تملكه هذه المدينة أقل من غيره وتصرفه أسرع من غيره.",
         "section": "B2U17S4",
         "src": "open-profile-selection"
@@ -304,7 +304,7 @@ export const B2U17 = [
         "en": "energy",
         "pos": "اسم",
         "sense": "power used to do work",
-        "ex_en": "Pumping water uphill is where most of the energy goes",
+        "ex_en": "Pumping water uphill is where most of the energy goes.",
         "ex_ar": "ضخّ الماء إلى أعلى هو حيث يذهب معظم الطاقة.",
         "section": "B2U17S5",
         "src": "open-profile-selection"
@@ -315,7 +315,7 @@ export const B2U17 = [
         "en": "solar",
         "pos": "صفة",
         "sense": "using the sun's power",
-        "ex_en": "A solar pump costs more in March and nothing in July",
+        "ex_en": "A solar pump costs more in March and nothing in July.",
         "ex_ar": "المضخّة الشمسية تكلّف أكثر في مارس ولا شيء في يوليو.",
         "section": "B2U17S5",
         "src": "open-profile-selection"
@@ -326,7 +326,7 @@ export const B2U17 = [
         "en": "greenhouse",
         "pos": "اسم",
         "sense": "a glass or plastic building for growing plants",
-        "ex_en": "The greenhouse uses a tenth of the water and gives three harvests",
+        "ex_en": "The greenhouse uses a tenth of the water and gives three harvests.",
         "ex_ar": "الصوبة تستهلك عُشر الماء وتعطي ثلاثة محاصيل.",
         "section": "B2U17S5",
         "src": "open-profile-selection"
@@ -337,7 +337,7 @@ export const B2U17 = [
         "en": "environment",
         "pos": "اسم",
         "sense": "the natural world around us",
-        "ex_en": "The environment pays for the short answer, and it pays last",
+        "ex_en": "The environment pays for the short answer, and it pays last.",
         "ex_ar": "البيئة تدفع ثمن الجواب القصير، وتدفع أخيرًا.",
         "section": "B2U17S5",
         "src": "open-profile-selection"
@@ -348,7 +348,7 @@ export const B2U17 = [
         "en": "conservation",
         "pos": "اسم",
         "sense": "the work of not wasting a natural resource",
-        "ex_en": "Conservation here means lining canals before it means asking people to use less",
+        "ex_en": "Conservation here means lining canals before it means asking people to use less.",
         "ex_ar": "حفظ الموارد هنا يعني تبطين الترع قبل أن يعني مطالبة الناس بالاستخدام الأقل.",
         "section": "B2U17S5",
         "src": "open-profile-selection"
@@ -359,7 +359,7 @@ export const B2U17 = [
         "en": "agriculture",
         "pos": "اسم",
         "sense": "farming as a whole",
-        "ex_en": "Agriculture takes seventy per cent of the water and produces a fifth of the income",
+        "ex_en": "Agriculture takes seventy per cent of the water and produces a fifth of the income.",
         "ex_ar": "الزراعة تأخذ سبعين في المئة من الماء وتنتج خُمس الدخل.",
         "section": "B2U17S5",
         "src": "open-profile-selection"
@@ -370,7 +370,7 @@ export const B2U17 = [
         "en": "ramp up",
         "pos": "فعل مركب",
         "sense": "increase something quickly",
-        "ex_en": "They ramped up the tanker deliveries when the pressure dropped",
+        "ex_en": "They ramped up the tanker deliveries when the pressure dropped.",
         "ex_ar": "رفعوا توصيلات الصهاريج بسرعة حين انخفض الضغط.",
         "section": "B2U17S5",
         "src": "open-profile-selection"
@@ -381,7 +381,7 @@ export const B2U17 = [
         "en": "carry out",
         "pos": "فعل مركب",
         "sense": "do a plan or an order",
-        "ex_en": "The council carried out the inspection in three weeks, not three months",
+        "ex_en": "The council carried out the inspection in three weeks, not three months.",
         "ex_ar": "نفّذ المجلس التفتيش في ثلاثة أسابيع، لا ثلاثة أشهر.",
         "section": "B2U17S5",
         "src": "open-profile-selection"
@@ -392,7 +392,7 @@ export const B2U17 = [
         "en": "build up",
         "pos": "فعل مركب",
         "sense": "increase gradually",
-        "ex_en": "The soil builds up moisture again only if nothing is planted for a season",
+        "ex_en": "The soil builds up moisture again only if nothing is planted for a season.",
         "ex_ar": "تتراكم الرطوبة في التربة من جديد فقط إن لم يُزرع شيء لموسم.",
         "section": "B2U17S5",
         "src": "open-profile-selection"

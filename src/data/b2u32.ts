@@ -7,7 +7,7 @@ export const B2U32 = [
         "en": "misunderstanding",
         "pos": "اسم",
         "sense": "the moment two people heard different sentences",
-        "ex_en": "The misunderstanding lasted a week and the argument lasted four minutes",
+        "ex_en": "The misunderstanding lasted a week and the argument lasted four minutes.",
         "ex_ar": "استمر سوء الفهم أسبوعًا واستمر الجدل أربع دقائق.",
         "section": "B2U32S1",
         "src": "open-profile-selection"
@@ -18,7 +18,7 @@ export const B2U32 = [
         "en": "assume",
         "pos": "فعل",
         "sense": "to decide what someone meant without asking",
-        "ex_en": "I assumed the message was for me, and it was for the group",
+        "ex_en": "I assumed the message was for me, and it was for the group.",
         "ex_ar": "افترضت أن الرسالة لي، وكانت للمجموعة.",
         "section": "B2U32S1",
         "src": "open-profile-selection"
@@ -29,7 +29,7 @@ export const B2U32 = [
         "en": "assumption",
         "pos": "اسم",
         "sense": "the thing you decided without asking",
-        "ex_en": "The assumption was mine, and I defended it for six days",
+        "ex_en": "The assumption was mine, and I defended it for six days.",
         "ex_ar": "الافتراض كان افتراضي، ودافعت عنه ستة أيام.",
         "section": "B2U32S1",
         "src": "open-profile-selection"
@@ -40,7 +40,7 @@ export const B2U32 = [
         "en": "react",
         "pos": "فعل",
         "sense": "to answer before you have thought",
-        "ex_en": "I reacted to the tone and not to the sentence",
+        "ex_en": "I reacted to the tone and not to the sentence.",
         "ex_ar": "ردّيت على النبرة لا على الجملة.",
         "section": "B2U32S1",
         "src": "open-profile-selection"
@@ -51,7 +51,7 @@ export const B2U32 = [
         "en": "reaction",
         "pos": "اسم",
         "sense": "that answer, seen from outside",
-        "ex_en": "Her reaction was the one I would have had, which made it worse",
+        "ex_en": "Her reaction was the one I would have had, which made it worse.",
         "ex_ar": "كان ردّ فعلها هو ما كنت سأفعله، وهذا جعله أسوأ.",
         "section": "B2U32S1",
         "src": "open-profile-selection"
@@ -62,7 +62,7 @@ export const B2U32 = [
         "en": "pride",
         "pos": "اسم",
         "sense": "the thing that stops you saying sorry first",
-        "ex_en": "His pride lasted three days and cost him two of them",
+        "ex_en": "His pride lasted three days and cost him two of them.",
         "ex_ar": "استمر كبرياؤه ثلاثة أيام وكلّفه يومين منها.",
         "section": "B2U32S1",
         "src": "open-profile-selection"
@@ -73,7 +73,7 @@ export const B2U32 = [
         "en": "selfish",
         "pos": "صفة",
         "sense": "thinking of your own side of the story only",
-        "ex_en": "Calling someone selfish is usually the shortest way to end the conversation",
+        "ex_en": "Calling someone selfish is usually the shortest way to end the conversation.",
         "ex_ar": "وصف أحدهم بالأنانية هو عادة أقصر طريق لإنهاء الحديث.",
         "section": "B2U32S1",
         "src": "open-profile-selection"
@@ -84,7 +84,7 @@ export const B2U32 = [
         "en": "forgive",
         "pos": "فعل",
         "sense": "to put the thing down and stop carrying it",
-        "ex_en": "Forgive is not forget; it is deciding not to bring it up again",
+        "ex_en": "Forgive is not forget; it is deciding not to bring it up again.",
         "ex_ar": "المغفرة ليست نسيانًا؛ إنها قرار ألا تذكره مرة أخرى.",
         "section": "B2U32S2",
         "src": "open-profile-selection"
@@ -95,7 +95,7 @@ export const B2U32 = [
         "en": "sincere",
         "pos": "صفة",
         "sense": "said because you mean it, not because it ends the argument",
-        "ex_en": "A sincere apology names the thing it is for",
+        "ex_en": "A sincere apology names the thing it is for.",
         "ex_ar": "الاعتذار الصادق يسمّي الشيء الذي جاء من أجله.",
         "section": "B2U32S2",
         "src": "open-profile-selection"
@@ -106,7 +106,7 @@ export const B2U32 = [
         "en": "sincerity",
         "pos": "اسم",
         "sense": "the quality that makes an apology work",
-        "ex_en": "Sincerity is the only part of an apology that cannot be written for you",
+        "ex_en": "Sincerity is the only part of an apology that cannot be written for you.",
         "ex_ar": "الصدق هو الجزء الوحيد من الاعتذار الذي لا يمكن أن يكتبه أحد عنك.",
         "section": "B2U32S2",
         "src": "open-profile-selection"
@@ -117,7 +117,7 @@ export const B2U32 = [
         "en": "guilt",
         "pos": "اسم",
         "sense": "what you feel when you know you were wrong",
-        "ex_en": "Guilt is useful for a day and then it becomes an excuse",
+        "ex_en": "Guilt is useful for a day and then it becomes an excuse.",
         "ex_ar": "الشعور بالذنب مفيد ليوم واحد ثم يصبح عذرًا.",
         "section": "B2U32S2",
         "src": "open-profile-selection"
@@ -128,7 +128,7 @@ export const B2U32 = [
         "en": "ashamed",
         "pos": "صفة",
         "sense": "embarrassed about what you did, not about what happened",
-        "ex_en": "I am not ashamed of the argument; I am ashamed of the sentence I chose",
+        "ex_en": "I am not ashamed of the argument; I am ashamed of the sentence I chose.",
         "ex_ar": "لست خجلًا من الجدل؛ أنا خجل من الجملة التي اخترتها.",
         "section": "B2U32S2",
         "src": "open-profile-selection"
@@ -139,7 +139,7 @@ export const B2U32 = [
         "en": "shame",
         "pos": "اسم",
         "sense": "the same feeling, named by the person who caused it",
-        "ex_en": "He said shame before he said sorry, and the order mattered",
+        "ex_en": "He said shame before he said sorry, and the order mattered.",
         "ex_ar": "قال \"عار\" قبل أن يقول \"آسف\"، والترتيب كان مهمًا.",
         "section": "B2U32S2",
         "src": "open-profile-selection"
@@ -150,7 +150,7 @@ export const B2U32 = [
         "en": "embarrass",
         "pos": "فعل",
         "sense": "to make someone feel small in front of others",
-        "ex_en": "She did not embarrass me on purpose, which made it harder to be angry",
+        "ex_en": "She did not embarrass me on purpose, which made it harder to be angry.",
         "ex_ar": "لم تُحرجني عن قصد، وهذا جعل الغضب أصعب.",
         "section": "B2U32S2",
         "src": "open-profile-selection"
@@ -161,7 +161,7 @@ export const B2U32 = [
         "en": "distant",
         "pos": "صفة",
         "sense": "there in the room and not there in the conversation",
-        "ex_en": "He was distant for a week and called it being busy",
+        "ex_en": "He was distant for a week and called it being busy.",
         "ex_ar": "كان فاترًا أسبوعًا وسمّاه انشغالًا.",
         "section": "B2U32S3",
         "src": "open-profile-selection"
@@ -172,7 +172,7 @@ export const B2U32 = [
         "en": "loyal",
         "pos": "صفة",
         "sense": "on their side when they are not in the room",
-        "ex_en": "Loyal is what you are in the other conversation",
+        "ex_en": "Loyal is what you are in the other conversation.",
         "ex_ar": "الإخلاص هو ما تكونه في الحديث الآخر.",
         "section": "B2U32S3",
         "src": "open-profile-selection"
@@ -183,7 +183,7 @@ export const B2U32 = [
         "en": "honesty",
         "pos": "اسم",
         "sense": "the thing that makes the apology possible",
-        "ex_en": "Honesty costs one bad evening and saves a year",
+        "ex_en": "Honesty costs one bad evening and saves a year.",
         "ex_ar": "الأمانة في القول تكلّف أمسية سيئة وتوفّر سنة.",
         "section": "B2U32S3",
         "src": "open-profile-selection"
@@ -194,7 +194,7 @@ export const B2U32 = [
         "en": "swear",
         "pos": "فعل",
         "sense": "to use the words that end the conversation",
-        "ex_en": "He swears when he is losing, and he was losing",
+        "ex_en": "He swears when he is losing, and he was losing.",
         "ex_ar": "يشتم حين يخسر، وكان يخسر.",
         "section": "B2U32S3",
         "src": "open-profile-selection"
@@ -205,7 +205,7 @@ export const B2U32 = [
         "en": "gossip",
         "pos": "اسم",
         "sense": "the story about them that they did not tell",
-        "ex_en": "The gossip reached her before the apology did",
+        "ex_en": "The gossip reached her before the apology did.",
         "ex_ar": "وصلت النميمة إليها قبل أن يصل الاعتذار.",
         "section": "B2U32S3",
         "src": "open-profile-selection"
@@ -216,7 +216,7 @@ export const B2U32 = [
         "en": "space",
         "pos": "اسم",
         "sense": "the time apart that is not the same as leaving",
-        "ex_en": "I asked for space and gave a date, because space without a date is leaving",
+        "ex_en": "I asked for space and gave a date, because space without a date is leaving.",
         "ex_ar": "طلبت مساحة وحدّدت موعدًا، لأن المساحة بلا موعد هجران.",
         "section": "B2U32S3",
         "src": "open-profile-selection"
@@ -227,7 +227,7 @@ export const B2U32 = [
         "en": "relationship",
         "pos": "اسم",
         "sense": "the thing that has to be maintained, not won",
-        "ex_en": "A relationship is maintained in the weeks when nothing happens",
+        "ex_en": "A relationship is maintained in the weeks when nothing happens.",
         "ex_ar": "العلاقة تُصان في الأسابيع التي لا يحدث فيها شيء.",
         "section": "B2U32S4",
         "src": "open-profile-selection"
@@ -238,7 +238,7 @@ export const B2U32 = [
         "en": "kindness",
         "pos": "اسم",
         "sense": "the small thing that costs nothing and is remembered",
-        "ex_en": "Kindness is remembered longer than the argument that followed it",
+        "ex_en": "Kindness is remembered longer than the argument that followed it.",
         "ex_ar": "يُذكر اللطف أطول من الجدل الذي جاء بعده.",
         "section": "B2U32S4",
         "src": "open-profile-selection"
@@ -249,7 +249,7 @@ export const B2U32 = [
         "en": "sympathy",
         "pos": "اسم",
         "sense": "what you say when there is nothing to fix",
-        "ex_en": "Sympathy is not advice, and advice is what people give instead of it",
+        "ex_en": "Sympathy is not advice, and advice is what people give instead of it.",
         "ex_ar": "التعاطف ليس نصيحة، والنصيحة ما يقدّمه الناس بدلًا منه.",
         "section": "B2U32S4",
         "src": "open-profile-selection"
@@ -260,7 +260,7 @@ export const B2U32 = [
         "en": "defend",
         "pos": "فعل",
         "sense": "to stand in front of someone else's mistake",
-        "ex_en": "She defended me when I was not there, and told me later",
+        "ex_en": "She defended me when I was not there, and told me later.",
         "ex_ar": "دافعت عني وأنا غائب، وأخبرتني لاحقًا.",
         "section": "B2U32S4",
         "src": "open-profile-selection"
@@ -271,7 +271,7 @@ export const B2U32 = [
         "en": "dignity",
         "pos": "اسم",
         "sense": "the thing you leave the other person, whatever they did",
-        "ex_en": "Leave them their dignity and you can still be friends in a month",
+        "ex_en": "Leave them their dignity and you can still be friends in a month.",
         "ex_ar": "اترك لكل منهم كرامته ويمكنكما أن تكونا صديقين بعد شهر.",
         "section": "B2U32S4",
         "src": "open-profile-selection"
@@ -282,7 +282,7 @@ export const B2U32 = [
         "en": "friendship",
         "pos": "اسم",
         "sense": "the thing being argued about, which nobody named",
-        "ex_en": "Nobody said the word friendship, and that was the problem",
+        "ex_en": "Nobody said the word friendship, and that was the problem.",
         "ex_ar": "لم يقل أحد كلمة صداقة، وكانت هذه هي المشكلة.",
         "section": "B2U32S4",
         "src": "open-profile-selection"
@@ -293,7 +293,7 @@ export const B2U32 = [
         "en": "betray",
         "pos": "فعل",
         "sense": "to break the thing that was not written down",
-        "ex_en": "He betrayed a promise nobody had made out loud",
+        "ex_en": "He betrayed a promise nobody had made out loud.",
         "ex_ar": "خان وعدًا لم يقطعه أحد بصوت عالٍ.",
         "section": "B2U32S5",
         "src": "open-profile-selection"
@@ -304,7 +304,7 @@ export const B2U32 = [
         "en": "joke",
         "pos": "اسم",
         "sense": "the sentence that is funny until it is not",
-        "ex_en": "The joke was funny the first time and a message the second",
+        "ex_en": "The joke was funny the first time and a message the second.",
         "ex_ar": "كانت النكتة مضحكة أول مرة ورسالة في الثانية.",
         "section": "B2U32S5",
         "src": "open-profile-selection"
@@ -315,7 +315,7 @@ export const B2U32 = [
         "en": "nasty",
         "pos": "صفة",
         "sense": "said to hurt, and dressed as honesty",
-        "ex_en": "\"I am just being honest\" is how a nasty sentence gets permission",
+        "ex_en": "\"I am just being honest\" is how a nasty sentence gets permission.",
         "ex_ar": "\"أنا صادق فقط\" هي طريقة الجملة اللاذعة للحصول على إذن.",
         "section": "B2U32S5",
         "src": "open-profile-selection"
@@ -326,7 +326,7 @@ export const B2U32 = [
         "en": "warmth",
         "pos": "اسم",
         "sense": "what comes back when the argument is actually over",
-        "ex_en": "The warmth came back on the third day, not the first",
+        "ex_en": "The warmth came back on the third day, not the first.",
         "ex_ar": "عاد الدفء في اليوم الثالث لا الأول.",
         "section": "B2U32S5",
         "src": "open-profile-selection"
@@ -337,7 +337,7 @@ export const B2U32 = [
         "en": "understanding",
         "pos": "اسم",
         "sense": "the part where you can say their side correctly",
-        "ex_en": "Understanding is when you can say their side and they do not correct you",
+        "ex_en": "Understanding is when you can say their side and they do not correct you.",
         "ex_ar": "التفهّم أن تقول جانبهم ولا يصحّحونك.",
         "section": "B2U32S5",
         "src": "open-profile-selection"
@@ -348,7 +348,7 @@ export const B2U32 = [
         "en": "break up",
         "pos": "فعل مركب",
         "sense": "to end a relationship, said of couples and of groups",
-        "ex_en": "They broke up twice and the second time it was about a car",
+        "ex_en": "They broke up twice and the second time it was about a car.",
         "ex_ar": "انفصلا مرتين، وكانت الثانية بسبب سيارة.",
         "section": "B2U32S5",
         "src": "open-profile-selection"
@@ -359,7 +359,7 @@ export const B2U32 = [
         "en": "put out",
         "pos": "فعل مركب",
         "sense": "to annoy or inconvenience someone, mildly",
-        "ex_en": "I was put out by the message, and I said so the next day",
+        "ex_en": "I was put out by the message, and I said so the next day.",
         "ex_ar": "تضايقت من الرسالة، وقلت ذلك في اليوم التالي.",
         "section": "B2U32S5",
         "src": "open-profile-selection"

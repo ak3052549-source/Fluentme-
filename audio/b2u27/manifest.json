@@ -1,681 +1,681 @@
 {
-    "unit": "B2U27",
-    "word_clips": [
-        {
-            "file": "public/wordaudio/B2U27-1-natural.mp3",
-            "text": "repetition",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˌɛpətˈɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U27-1-slow.mp3",
-            "text": "repetition",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˌɛpətˈɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U27-2-natural.mp3",
-            "text": "prompt",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɹˈɑːmpt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-2-slow.mp3",
-            "text": "prompt",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɹˈɑːmpt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-3-natural.mp3",
-            "text": "movement",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈuːvmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-3-slow.mp3",
-            "text": "movement",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈuːvmənt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-4-natural.mp3",
-            "text": "drill",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dɹˈɪl"
-        },
-        {
-            "file": "public/wordaudio/B2U27-4-slow.mp3",
-            "text": "drill",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dɹˈɪl"
-        },
-        {
-            "file": "public/wordaudio/B2U27-5-natural.mp3",
-            "text": "adapt",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɐdˈæpt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-5-slow.mp3",
-            "text": "adapt",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɐdˈæpt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-6-natural.mp3",
-            "text": "recall",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹᵻkˈɔːl"
-        },
-        {
-            "file": "public/wordaudio/B2U27-6-slow.mp3",
-            "text": "recall",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹᵻkˈɔːl"
-        },
-        {
-            "file": "public/wordaudio/B2U27-7-natural.mp3",
-            "text": "audition",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɔːdˈɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U27-7-slow.mp3",
-            "text": "audition",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɔːdˈɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U27-8-natural.mp3",
-            "text": "script",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "skɹˈɪpt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-8-slow.mp3",
-            "text": "script",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "skɹˈɪpt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-9-natural.mp3",
-            "text": "scene",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈiːn"
-        },
-        {
-            "file": "public/wordaudio/B2U27-9-slow.mp3",
-            "text": "scene",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈiːn"
-        },
-        {
-            "file": "public/wordaudio/B2U27-10-natural.mp3",
-            "text": "costume",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈɔstuːm"
-        },
-        {
-            "file": "public/wordaudio/B2U27-10-slow.mp3",
-            "text": "costume",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈɔstuːm"
-        },
-        {
-            "file": "public/wordaudio/B2U27-11-natural.mp3",
-            "text": "scenery",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈiːnɚɹi"
-        },
-        {
-            "file": "public/wordaudio/B2U27-11-slow.mp3",
-            "text": "scenery",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈiːnɚɹi"
-        },
-        {
-            "file": "public/wordaudio/B2U27-12-natural.mp3",
-            "text": "mask",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈæsk"
-        },
-        {
-            "file": "public/wordaudio/B2U27-12-slow.mp3",
-            "text": "mask",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈæsk"
-        },
-        {
-            "file": "public/wordaudio/B2U27-13-natural.mp3",
-            "text": "playwright",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "plˈeɪɹaɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-13-slow.mp3",
-            "text": "playwright",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "plˈeɪɹaɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-14-natural.mp3",
-            "text": "make-up",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈmeɪˌkʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U27-14-slow.mp3",
-            "text": "make-up",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈmeɪˌkʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U27-15-natural.mp3",
-            "text": "nod",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "nˈɑːd"
-        },
-        {
-            "file": "public/wordaudio/B2U27-15-slow.mp3",
-            "text": "nod",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "nˈɑːd"
-        },
-        {
-            "file": "public/wordaudio/B2U27-16-natural.mp3",
-            "text": "whisper",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈɪspɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U27-16-slow.mp3",
-            "text": "whisper",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈɪspɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U27-17-natural.mp3",
-            "text": "beat",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bˈiːt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-17-slow.mp3",
-            "text": "beat",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bˈiːt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-18-natural.mp3",
-            "text": "whistle",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈɪsəl"
-        },
-        {
-            "file": "public/wordaudio/B2U27-18-slow.mp3",
-            "text": "whistle",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈɪsəl"
-        },
-        {
-            "file": "public/wordaudio/B2U27-19-natural.mp3",
-            "text": "volume",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "vˈɑːljuːm"
-        },
-        {
-            "file": "public/wordaudio/B2U27-19-slow.mp3",
-            "text": "volume",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "vˈɑːljuːm"
-        },
-        {
-            "file": "public/wordaudio/B2U27-20-natural.mp3",
-            "text": "expression",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɛkspɹˈɛʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U27-20-slow.mp3",
-            "text": "expression",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɛkspɹˈɛʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U27-21-natural.mp3",
-            "text": "breath",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bɹˈɛθ"
-        },
-        {
-            "file": "public/wordaudio/B2U27-21-slow.mp3",
-            "text": "breath",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bɹˈɛθ"
-        },
-        {
-            "file": "public/wordaudio/B2U27-22-natural.mp3",
-            "text": "nerves",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "nˈɜːvz"
-        },
-        {
-            "file": "public/wordaudio/B2U27-22-slow.mp3",
-            "text": "nerves",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "nˈɜːvz"
-        },
-        {
-            "file": "public/wordaudio/B2U27-23-natural.mp3",
-            "text": "terrified",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈɛɹᵻfˌaɪd"
-        },
-        {
-            "file": "public/wordaudio/B2U27-23-slow.mp3",
-            "text": "terrified",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈɛɹᵻfˌaɪd"
-        },
-        {
-            "file": "public/wordaudio/B2U27-24-natural.mp3",
-            "text": "fright",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "fɹˈaɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-24-slow.mp3",
-            "text": "fright",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "fɹˈaɪt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-25-natural.mp3",
-            "text": "tremble",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tɹˈɛmbəl"
-        },
-        {
-            "file": "public/wordaudio/B2U27-25-slow.mp3",
-            "text": "tremble",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tɹˈɛmbəl"
-        },
-        {
-            "file": "public/wordaudio/B2U27-26-natural.mp3",
-            "text": "stammer",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stˈæmɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U27-26-slow.mp3",
-            "text": "stammer",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stˈæmɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U27-27-natural.mp3",
-            "text": "tension",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈɛnʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U27-27-slow.mp3",
-            "text": "tension",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈɛnʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U27-28-natural.mp3",
-            "text": "solo",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈoʊloʊ"
-        },
-        {
-            "file": "public/wordaudio/B2U27-28-slow.mp3",
-            "text": "solo",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈoʊloʊ"
-        },
-        {
-            "file": "public/wordaudio/B2U27-29-natural.mp3",
-            "text": "clap",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "klˈæp"
-        },
-        {
-            "file": "public/wordaudio/B2U27-29-slow.mp3",
-            "text": "clap",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "klˈæp"
-        },
-        {
-            "file": "public/wordaudio/B2U27-30-natural.mp3",
-            "text": "bow",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "bˈaʊ"
-        },
-        {
-            "file": "public/wordaudio/B2U27-30-slow.mp3",
-            "text": "bow",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "bˈaʊ"
-        },
-        {
-            "file": "public/wordaudio/B2U27-31-natural.mp3",
-            "text": "cheer",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tʃˈɪɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U27-31-slow.mp3",
-            "text": "cheer",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tʃˈɪɹ"
-        },
-        {
-            "file": "public/wordaudio/B2U27-32-natural.mp3",
-            "text": "professional",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɹəfˈɛʃənəl"
-        },
-        {
-            "file": "public/wordaudio/B2U27-32-slow.mp3",
-            "text": "professional",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɹəfˈɛʃənəl"
-        },
-        {
-            "file": "public/wordaudio/B2U27-33-natural.mp3",
-            "text": "call out",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈɔːl ˈaʊt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-33-slow.mp3",
-            "text": "call out",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈɔːl ˈaʊt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-34-natural.mp3",
-            "text": "stand out",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stˈænd ˈaʊt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-34-slow.mp3",
-            "text": "stand out",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stˈænd ˈaʊt"
-        },
-        {
-            "file": "public/wordaudio/B2U27-35-natural.mp3",
-            "text": "walk through",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈɔːk θɹˈuː"
-        },
-        {
-            "file": "public/wordaudio/B2U27-35-slow.mp3",
-            "text": "walk through",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈɔːk θɹˈuː"
-        }
-    ],
-    "gloss_clips": [],
-    "sentence_clips": [
-        {
-            "file": "public/wordaudio/B2U27S-1-sentence.mp3",
-            "text": "Repetition is the work: the tenth time is the first time it is the same",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-2-sentence.mp3",
-            "text": "When she stopped, the stage manager prompted her from the side",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-3-sentence.mp3",
-            "text": "Your movement is too small for a room this size",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-4-sentence.mp3",
-            "text": "We ran the same drill until the cross needed no thought",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-5-sentence.mp3",
-            "text": "They adapted the novel in three weeks and lost the ending",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-6-sentence.mp3",
-            "text": "He could recall the first act and nothing after the interval",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-7-sentence.mp3",
-            "text": "The audition lasts four minutes and decides four months",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-8-sentence.mp3",
-            "text": "The script has two versions, and the director is holding the older one",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-9-sentence.mp3",
-            "text": "The second scene is played in the dark, which is a choice",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-10-sentence.mp3",
-            "text": "The costume fits the character and not the actor",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-11-sentence.mp3",
-            "text": "The scenery takes longer to change than the scene takes to play",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-12-sentence.mp3",
-            "text": "With the mask on, the voice has to do the acting",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-13-sentence.mp3",
-            "text": "The playwright came to the last rehearsal and said nothing until the end",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-14-sentence.mp3",
-            "text": "Make-up is not vanity here; without it the face disappears at ten metres",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-15-sentence.mp3",
-            "text": "Her nod is the cue, and her hand is the warning before it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-16-sentence.mp3",
-            "text": "A whisper on stage has to reach the back row, which is the trick of it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-17-sentence.mp3",
-            "text": "Leave a beat after the question, or the answer sounds prepared",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-18-sentence.mp3",
-            "text": "Two whistles mean the scenery is moving and the stage is not yours",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-19-sentence.mp3",
-            "text": "Volume is not shouting; it is support from the breath",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-20-sentence.mp3",
-            "text": "The expression is for the room, not for the actor standing beside you",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-21-sentence.mp3",
-            "text": "Take the breath before the door opens, not after",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-22-sentence.mp3",
-            "text": "The nerves go at the first laugh, and not before",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-23-sentence.mp3",
-            "text": "He was terrified in the wings and calm on the mark",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-24-sentence.mp3",
-            "text": "The fright lasts three seconds and the scene lasts nine minutes",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-25-sentence.mp3",
-            "text": "Her hands tremble until the first sentence, then they stop",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-26-sentence.mp3",
-            "text": "He stammers in the rehearsal and never in the performance",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-27-sentence.mp3",
-            "text": "The tension in the second act is built by the pause, not by the shouting",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-28-sentence.mp3",
-            "text": "Her solo is eight bars and the whole evening hangs on it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-29-sentence.mp3",
-            "text": "They clapped for the scenery change, which is never a good sign",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-30-sentence.mp3",
-            "text": "The cast bows twice, and the second time is for the crew",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-31-sentence.mp3",
-            "text": "The back row cheered, and the front row looked at them",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-32-sentence.mp3",
-            "text": "A professional is the same at the fortieth performance as at the first",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-33-sentence.mp3",
-            "text": "Call out the last line; the back row has paid for it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-34-sentence.mp3",
-            "text": "One actor stands out in a cast of twelve, and it is not the loudest",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U27S-35-sentence.mp3",
-            "text": "We walk through the scene at half speed before we play it",
-            "voice": "af_heart"
-        }
-    ],
-    "dialogues": [],
-    "engine": "kokoro",
-    "voice": "af_heart",
-    "slots": [
-        "natural",
-        "slow",
-        "sentence"
-    ]
+ "unit": "B2U27",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B2U27-1-natural.mp3",
+   "text": "repetition",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˌɛpətˈɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U27-1-slow.mp3",
+   "text": "repetition",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˌɛpətˈɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U27-2-natural.mp3",
+   "text": "prompt",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pɹˈɑːmpt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-2-slow.mp3",
+   "text": "prompt",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pɹˈɑːmpt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-3-natural.mp3",
+   "text": "movement",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈuːvmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-3-slow.mp3",
+   "text": "movement",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈuːvmənt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-4-natural.mp3",
+   "text": "drill",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dɹˈɪl"
+  },
+  {
+   "file": "public/wordaudio/B2U27-4-slow.mp3",
+   "text": "drill",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dɹˈɪl"
+  },
+  {
+   "file": "public/wordaudio/B2U27-5-natural.mp3",
+   "text": "adapt",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɐdˈæpt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-5-slow.mp3",
+   "text": "adapt",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɐdˈæpt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-6-natural.mp3",
+   "text": "recall",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹᵻkˈɔːl"
+  },
+  {
+   "file": "public/wordaudio/B2U27-6-slow.mp3",
+   "text": "recall",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹᵻkˈɔːl"
+  },
+  {
+   "file": "public/wordaudio/B2U27-7-natural.mp3",
+   "text": "audition",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɔːdˈɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U27-7-slow.mp3",
+   "text": "audition",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɔːdˈɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U27-8-natural.mp3",
+   "text": "script",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "skɹˈɪpt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-8-slow.mp3",
+   "text": "script",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "skɹˈɪpt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-9-natural.mp3",
+   "text": "scene",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈiːn"
+  },
+  {
+   "file": "public/wordaudio/B2U27-9-slow.mp3",
+   "text": "scene",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈiːn"
+  },
+  {
+   "file": "public/wordaudio/B2U27-10-natural.mp3",
+   "text": "costume",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈɔstuːm"
+  },
+  {
+   "file": "public/wordaudio/B2U27-10-slow.mp3",
+   "text": "costume",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈɔstuːm"
+  },
+  {
+   "file": "public/wordaudio/B2U27-11-natural.mp3",
+   "text": "scenery",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈiːnɚɹi"
+  },
+  {
+   "file": "public/wordaudio/B2U27-11-slow.mp3",
+   "text": "scenery",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈiːnɚɹi"
+  },
+  {
+   "file": "public/wordaudio/B2U27-12-natural.mp3",
+   "text": "mask",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈæsk"
+  },
+  {
+   "file": "public/wordaudio/B2U27-12-slow.mp3",
+   "text": "mask",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈæsk"
+  },
+  {
+   "file": "public/wordaudio/B2U27-13-natural.mp3",
+   "text": "playwright",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "plˈeɪɹaɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-13-slow.mp3",
+   "text": "playwright",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "plˈeɪɹaɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-14-natural.mp3",
+   "text": "make-up",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈmeɪˌkʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U27-14-slow.mp3",
+   "text": "make-up",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈmeɪˌkʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U27-15-natural.mp3",
+   "text": "nod",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "nˈɑːd"
+  },
+  {
+   "file": "public/wordaudio/B2U27-15-slow.mp3",
+   "text": "nod",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "nˈɑːd"
+  },
+  {
+   "file": "public/wordaudio/B2U27-16-natural.mp3",
+   "text": "whisper",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "wˈɪspɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U27-16-slow.mp3",
+   "text": "whisper",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "wˈɪspɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U27-17-natural.mp3",
+   "text": "beat",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bˈiːt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-17-slow.mp3",
+   "text": "beat",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bˈiːt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-18-natural.mp3",
+   "text": "whistle",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "wˈɪsəl"
+  },
+  {
+   "file": "public/wordaudio/B2U27-18-slow.mp3",
+   "text": "whistle",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "wˈɪsəl"
+  },
+  {
+   "file": "public/wordaudio/B2U27-19-natural.mp3",
+   "text": "volume",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "vˈɑːljuːm"
+  },
+  {
+   "file": "public/wordaudio/B2U27-19-slow.mp3",
+   "text": "volume",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "vˈɑːljuːm"
+  },
+  {
+   "file": "public/wordaudio/B2U27-20-natural.mp3",
+   "text": "expression",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɛkspɹˈɛʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U27-20-slow.mp3",
+   "text": "expression",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɛkspɹˈɛʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U27-21-natural.mp3",
+   "text": "breath",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bɹˈɛθ"
+  },
+  {
+   "file": "public/wordaudio/B2U27-21-slow.mp3",
+   "text": "breath",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bɹˈɛθ"
+  },
+  {
+   "file": "public/wordaudio/B2U27-22-natural.mp3",
+   "text": "nerves",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "nˈɜːvz"
+  },
+  {
+   "file": "public/wordaudio/B2U27-22-slow.mp3",
+   "text": "nerves",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "nˈɜːvz"
+  },
+  {
+   "file": "public/wordaudio/B2U27-23-natural.mp3",
+   "text": "terrified",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tˈɛɹᵻfˌaɪd"
+  },
+  {
+   "file": "public/wordaudio/B2U27-23-slow.mp3",
+   "text": "terrified",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tˈɛɹᵻfˌaɪd"
+  },
+  {
+   "file": "public/wordaudio/B2U27-24-natural.mp3",
+   "text": "fright",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "fɹˈaɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-24-slow.mp3",
+   "text": "fright",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "fɹˈaɪt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-25-natural.mp3",
+   "text": "tremble",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tɹˈɛmbəl"
+  },
+  {
+   "file": "public/wordaudio/B2U27-25-slow.mp3",
+   "text": "tremble",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tɹˈɛmbəl"
+  },
+  {
+   "file": "public/wordaudio/B2U27-26-natural.mp3",
+   "text": "stammer",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "stˈæmɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U27-26-slow.mp3",
+   "text": "stammer",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "stˈæmɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U27-27-natural.mp3",
+   "text": "tension",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tˈɛnʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U27-27-slow.mp3",
+   "text": "tension",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tˈɛnʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U27-28-natural.mp3",
+   "text": "solo",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈoʊloʊ"
+  },
+  {
+   "file": "public/wordaudio/B2U27-28-slow.mp3",
+   "text": "solo",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈoʊloʊ"
+  },
+  {
+   "file": "public/wordaudio/B2U27-29-natural.mp3",
+   "text": "clap",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "klˈæp"
+  },
+  {
+   "file": "public/wordaudio/B2U27-29-slow.mp3",
+   "text": "clap",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "klˈæp"
+  },
+  {
+   "file": "public/wordaudio/B2U27-30-natural.mp3",
+   "text": "bow",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "bˈaʊ"
+  },
+  {
+   "file": "public/wordaudio/B2U27-30-slow.mp3",
+   "text": "bow",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "bˈaʊ"
+  },
+  {
+   "file": "public/wordaudio/B2U27-31-natural.mp3",
+   "text": "cheer",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tʃˈɪɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U27-31-slow.mp3",
+   "text": "cheer",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tʃˈɪɹ"
+  },
+  {
+   "file": "public/wordaudio/B2U27-32-natural.mp3",
+   "text": "professional",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pɹəfˈɛʃənəl"
+  },
+  {
+   "file": "public/wordaudio/B2U27-32-slow.mp3",
+   "text": "professional",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pɹəfˈɛʃənəl"
+  },
+  {
+   "file": "public/wordaudio/B2U27-33-natural.mp3",
+   "text": "call out",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈɔːl ˈaʊt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-33-slow.mp3",
+   "text": "call out",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈɔːl ˈaʊt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-34-natural.mp3",
+   "text": "stand out",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "stˈænd ˈaʊt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-34-slow.mp3",
+   "text": "stand out",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "stˈænd ˈaʊt"
+  },
+  {
+   "file": "public/wordaudio/B2U27-35-natural.mp3",
+   "text": "walk through",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "wˈɔːk θɹˈuː"
+  },
+  {
+   "file": "public/wordaudio/B2U27-35-slow.mp3",
+   "text": "walk through",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "wˈɔːk θɹˈuː"
+  }
+ ],
+ "gloss_clips": [],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B2U27S-1-sentence.mp3",
+   "text": "Repetition is the work: the tenth time is the first time it is the same.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-2-sentence.mp3",
+   "text": "When she stopped, the stage manager prompted her from the side.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-3-sentence.mp3",
+   "text": "Your movement is too small for a room this size.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-4-sentence.mp3",
+   "text": "We ran the same drill until the cross needed no thought.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-5-sentence.mp3",
+   "text": "They adapted the novel in three weeks and lost the ending.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-6-sentence.mp3",
+   "text": "He could recall the first act and nothing after the interval.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-7-sentence.mp3",
+   "text": "The audition lasts four minutes and decides four months.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-8-sentence.mp3",
+   "text": "The script has two versions, and the director is holding the older one.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-9-sentence.mp3",
+   "text": "The second scene is played in the dark, which is a choice.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-10-sentence.mp3",
+   "text": "The costume fits the character and not the actor.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-11-sentence.mp3",
+   "text": "The scenery takes longer to change than the scene takes to play.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-12-sentence.mp3",
+   "text": "With the mask on, the voice has to do the acting.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-13-sentence.mp3",
+   "text": "The playwright came to the last rehearsal and said nothing until the end.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-14-sentence.mp3",
+   "text": "Make-up is not vanity here; without it the face disappears at ten metres.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-15-sentence.mp3",
+   "text": "Her nod is the cue, and her hand is the warning before it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-16-sentence.mp3",
+   "text": "A whisper on stage has to reach the back row, which is the trick of it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-17-sentence.mp3",
+   "text": "Leave a beat after the question, or the answer sounds prepared.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-18-sentence.mp3",
+   "text": "Two whistles mean the scenery is moving and the stage is not yours.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-19-sentence.mp3",
+   "text": "Volume is not shouting; it is support from the breath.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-20-sentence.mp3",
+   "text": "The expression is for the room, not for the actor standing beside you.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-21-sentence.mp3",
+   "text": "Take the breath before the door opens, not after.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-22-sentence.mp3",
+   "text": "The nerves go at the first laugh, and not before.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-23-sentence.mp3",
+   "text": "He was terrified in the wings and calm on the mark.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-24-sentence.mp3",
+   "text": "The fright lasts three seconds and the scene lasts nine minutes.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-25-sentence.mp3",
+   "text": "Her hands tremble until the first sentence, then they stop.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-26-sentence.mp3",
+   "text": "He stammers in the rehearsal and never in the performance.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-27-sentence.mp3",
+   "text": "The tension in the second act is built by the pause, not by the shouting.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-28-sentence.mp3",
+   "text": "Her solo is eight bars and the whole evening hangs on it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-29-sentence.mp3",
+   "text": "They clapped for the scenery change, which is never a good sign.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-30-sentence.mp3",
+   "text": "The cast bows twice, and the second time is for the crew.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-31-sentence.mp3",
+   "text": "The back row cheered, and the front row looked at them.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-32-sentence.mp3",
+   "text": "A professional is the same at the fortieth performance as at the first.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-33-sentence.mp3",
+   "text": "Call out the last line; the back row has paid for it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-34-sentence.mp3",
+   "text": "One actor stands out in a cast of twelve, and it is not the loudest.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U27S-35-sentence.mp3",
+   "text": "We walk through the scene at half speed before we play it.",
+   "voice": "af_heart"
+  }
+ ],
+ "dialogues": [],
+ "engine": "kokoro",
+ "voice": "af_heart",
+ "slots": [
+  "natural",
+  "slow",
+  "sentence"
+ ]
 }

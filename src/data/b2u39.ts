@@ -7,7 +7,7 @@ export const B2U39 = [
         "en": "tale",
         "pos": "اسم",
         "sense": "a story told out loud, in the order the teller chose",
-        "ex_en": "The tale takes forty minutes if nobody interrupts and two hours if somebody does",
+        "ex_en": "The tale takes forty minutes if nobody interrupts and two hours if somebody does.",
         "ex_ar": "تستغرق الحكاية أربعين دقيقة إن لم يقاطعها أحد، وساعتين إن قاطعها أحد.",
         "section": "B2U39S1",
         "src": "open-profile-selection"
@@ -18,7 +18,7 @@ export const B2U39 = [
         "en": "narrator",
         "pos": "اسم",
         "sense": "the voice that tells it, which is not always the writer",
-        "ex_en": "The narrator knows what the child is thinking and never says how",
+        "ex_en": "The narrator knows what the child is thinking and never says how.",
         "ex_ar": "يعرف الراوي ما يفكّر فيه الطفل ولا يقول كيف أبدًا.",
         "section": "B2U39S1",
         "src": "open-profile-selection"
@@ -29,7 +29,7 @@ export const B2U39 = [
         "en": "setting",
         "pos": "اسم",
         "sense": "where and when it happens, before anything happens",
-        "ex_en": "The setting is a port town in the winter, and the weather does half the work",
+        "ex_en": "The setting is a port town in the winter, and the weather does half the work.",
         "ex_ar": "المكان والزمان بلدة ميناء في الشتاء، والطقس يقوم بنصف العمل.",
         "section": "B2U39S1",
         "src": "open-profile-selection"
@@ -40,7 +40,7 @@ export const B2U39 = [
         "en": "perspective",
         "pos": "اسم",
         "sense": "whose eyes the reader is behind",
-        "ex_en": "The same street looks different from the perspective of the man on the balcony",
+        "ex_en": "The same street looks different from the perspective of the man on the balcony.",
         "ex_ar": "يبدو الشارع نفسه مختلفًا من منظور الرجل على الشرفة.",
         "section": "B2U39S1",
         "src": "open-profile-selection"
@@ -51,7 +51,7 @@ export const B2U39 = [
         "en": "atmosphere",
         "pos": "اسم",
         "sense": "what the room feels like before the plot starts",
-        "ex_en": "The atmosphere in the first chapter is a house waiting for bad news",
+        "ex_en": "The atmosphere in the first chapter is a house waiting for bad news.",
         "ex_ar": "الجوّ في الفصل الأول بيت ينتظر خبرًا سيئًا.",
         "section": "B2U39S1",
         "src": "open-profile-selection"
@@ -62,7 +62,7 @@ export const B2U39 = [
         "en": "genre",
         "pos": "اسم",
         "sense": "the shelf the story belongs on, which promises an ending",
-        "ex_en": "The genre promises a wedding and the last page refuses to give one",
+        "ex_en": "The genre promises a wedding and the last page refuses to give one.",
         "ex_ar": "النوع الأدبي يَعِد بزفاف والصفحة الأخيرة ترفض أن تمنحه.",
         "section": "B2U39S1",
         "src": "open-profile-selection"
@@ -73,7 +73,7 @@ export const B2U39 = [
         "en": "come back",
         "pos": "فعل مركب",
         "sense": "to return to a place or a question already left",
-        "ex_en": "The letter comes back in the last chapter, and by then it means something else",
+        "ex_en": "The letter comes back in the last chapter, and by then it means something else.",
         "ex_ar": "تعود الرسالة في الفصل الأخير، وتكون قد صارت تعني شيئًا آخر.",
         "section": "B2U39S1",
         "src": "open-profile-selection"
@@ -84,7 +84,7 @@ export const B2U39 = [
         "en": "motive",
         "pos": "اسم",
         "sense": "the reason a character does the thing that starts it",
-        "ex_en": "Nobody states the motive, and the story is about the reader working it out",
+        "ex_en": "Nobody states the motive, and the story is about the reader working it out.",
         "ex_ar": "لا أحد يذكر الدافع، والقصة عن القارئ وهو يستنتجه.",
         "section": "B2U39S2",
         "src": "open-profile-selection"
@@ -95,7 +95,7 @@ export const B2U39 = [
         "en": "revenge",
         "pos": "اسم",
         "sense": "the motive that keeps a story moving after the first chapter",
-        "ex_en": "Revenge takes eleven years in the book and four pages in the review",
+        "ex_en": "Revenge takes eleven years in the book and four pages in the review.",
         "ex_ar": "يستغرق الانتقام في الكتاب إحدى عشرة سنة، وفي المراجعة أربع صفحات.",
         "section": "B2U39S2",
         "src": "open-profile-selection"
@@ -106,7 +106,7 @@ export const B2U39 = [
         "en": "fate",
         "pos": "اسم",
         "sense": "what the story says was always going to happen",
-        "ex_en": "Fate is the excuse the plot uses when it has no better reason",
+        "ex_en": "Fate is the excuse the plot uses when it has no better reason.",
         "ex_ar": "المصير هو العذر الذي تستخدمه الحبكة حين لا يكون لديها سبب أفضل.",
         "section": "B2U39S2",
         "src": "open-profile-selection"
@@ -117,7 +117,7 @@ export const B2U39 = [
         "en": "coincidence",
         "pos": "اسم",
         "sense": "the meeting the reader accepts and the critic does not",
-        "ex_en": "One coincidence is allowed in a novel and the second one costs the writer the reader",
+        "ex_en": "One coincidence is allowed in a novel and the second one costs the writer the reader.",
         "ex_ar": "مصادفة واحدة مسموح بها في رواية، والمصادفة الثانية تكلّف الكاتب قارئه.",
         "section": "B2U39S2",
         "src": "open-profile-selection"
@@ -128,7 +128,7 @@ export const B2U39 = [
         "en": "conflict",
         "pos": "اسم",
         "sense": "the disagreement that is the engine, not the decoration",
-        "ex_en": "The conflict starts over a borrowed ladder and ends over an inheritance",
+        "ex_en": "The conflict starts over a borrowed ladder and ends over an inheritance.",
         "ex_ar": "يبدأ الصراع على سلّم مستعار وينتهي على ميراث.",
         "section": "B2U39S2",
         "src": "open-profile-selection"
@@ -139,7 +139,7 @@ export const B2U39 = [
         "en": "destiny",
         "pos": "اسم",
         "sense": "fate with a prophecy attached and someone who believes it",
-        "ex_en": "Destiny is mentioned twice in the first scene so that nobody misses it later",
+        "ex_en": "Destiny is mentioned twice in the first scene so that nobody misses it later.",
         "ex_ar": "يُذكر القدر مرتين في المشهد الأول حتى لا يفوته أحد لاحقًا.",
         "section": "B2U39S2",
         "src": "open-profile-selection"
@@ -150,7 +150,7 @@ export const B2U39 = [
         "en": "come up",
         "pos": "فعل مركب",
         "sense": "for something to arise in the telling that was not the subject",
-        "ex_en": "The subject of the money comes up at dinner and the room goes quiet",
+        "ex_en": "The subject of the money comes up at dinner and the room goes quiet.",
         "ex_ar": "يُطرح موضوع المال على العشاء فيصمت الغرفة.",
         "section": "B2U39S2",
         "src": "open-profile-selection"
@@ -161,7 +161,7 @@ export const B2U39 = [
         "en": "courage",
         "pos": "اسم",
         "sense": "what a character finds in the chapter they were dreading",
-        "ex_en": "His courage arrives in the third act and lasts exactly one page",
+        "ex_en": "His courage arrives in the third act and lasts exactly one page.",
         "ex_ar": "تصل شجاعته في الفصل الثالث وتدوم صفحة واحدة بالضبط.",
         "section": "B2U39S3",
         "src": "open-profile-selection"
@@ -172,7 +172,7 @@ export const B2U39 = [
         "en": "coward",
         "pos": "اسم",
         "sense": "the character who runs, and is usually the honest one",
-        "ex_en": "The coward is the only person in the book who says what the others are afraid of",
+        "ex_en": "The coward is the only person in the book who says what the others are afraid of.",
         "ex_ar": "الجبان هو الشخص الوحيد في الكتاب الذي يقول ما يخافه الآخرون.",
         "section": "B2U39S3",
         "src": "open-profile-selection"
@@ -183,7 +183,7 @@ export const B2U39 = [
         "en": "cruelty",
         "pos": "اسم",
         "sense": "the thing done on purpose that the plot needs",
-        "ex_en": "The cruelty is described in one sentence and remembered for the rest of the book",
+        "ex_en": "The cruelty is described in one sentence and remembered for the rest of the book.",
         "ex_ar": "تُوصف القسوة في جملة واحدة وتُذكر لبقية الكتاب.",
         "section": "B2U39S3",
         "src": "open-profile-selection"
@@ -194,7 +194,7 @@ export const B2U39 = [
         "en": "persistence",
         "pos": "اسم",
         "sense": "the quality that gets a character through the middle",
-        "ex_en": "Her persistence is the only reason the middle of the book is readable",
+        "ex_en": "Her persistence is the only reason the middle of the book is readable.",
         "ex_ar": "مثابرتها هي السبب الوحيد في أن وسط الكتاب مقروء.",
         "section": "B2U39S3",
         "src": "open-profile-selection"
@@ -205,7 +205,7 @@ export const B2U39 = [
         "en": "determination",
         "pos": "اسم",
         "sense": "the decision to keep going, said once and shown twice",
-        "ex_en": "His determination is stated in chapter two and tested in every chapter after it",
+        "ex_en": "His determination is stated in chapter two and tested in every chapter after it.",
         "ex_ar": "يُذكر عزمه في الفصل الثاني ويُختبر في كل فصل بعده.",
         "section": "B2U39S3",
         "src": "open-profile-selection"
@@ -216,7 +216,7 @@ export const B2U39 = [
         "en": "faith",
         "pos": "اسم",
         "sense": "belief without evidence, which is what a plot turns on",
-        "ex_en": "Her faith in him is the thing the ending quietly takes away",
+        "ex_en": "Her faith in him is the thing the ending quietly takes away.",
         "ex_ar": "إيمانها به هو ما تنتزعه النهاية بهدوء.",
         "section": "B2U39S3",
         "src": "open-profile-selection"
@@ -227,7 +227,7 @@ export const B2U39 = [
         "en": "belief",
         "pos": "اسم",
         "sense": "what a character holds true until the climax tests it",
-        "ex_en": "The belief that his brother is honest lasts until the last twenty pages",
+        "ex_en": "The belief that his brother is honest lasts until the last twenty pages.",
         "ex_ar": "يستمر اعتقاده أن أخاه صادق حتى العشرين صفحة الأخيرة.",
         "section": "B2U39S3",
         "src": "open-profile-selection"
@@ -238,7 +238,7 @@ export const B2U39 = [
         "en": "dread",
         "pos": "اسم",
         "sense": "the feeling the writer builds for two hundred pages",
-        "ex_en": "The dread is in the weather and in the way nobody mentions the father",
+        "ex_en": "The dread is in the weather and in the way nobody mentions the father.",
         "ex_ar": "الرهبة في الطقس وفي أن لا أحد يذكر الأب.",
         "section": "B2U39S4",
         "src": "open-profile-selection"
@@ -249,7 +249,7 @@ export const B2U39 = [
         "en": "terror",
         "pos": "اسم",
         "sense": "what the climax is supposed to produce, and rarely does",
-        "ex_en": "The terror in that chapter comes from a door that is already open",
+        "ex_en": "The terror in that chapter comes from a door that is already open.",
         "ex_ar": "الرعب في ذلك الفصل يأتي من باب مفتوح بالفعل.",
         "section": "B2U39S4",
         "src": "open-profile-selection"
@@ -260,7 +260,7 @@ export const B2U39 = [
         "en": "thrill",
         "pos": "اسم",
         "sense": "the pleasure of being frightened by something safe",
-        "ex_en": "The thrill of the chase lasts four pages and the rest of the book explains it",
+        "ex_en": "The thrill of the chase lasts four pages and the rest of the book explains it.",
         "ex_ar": "تستمر إثارة المطاردة أربع صفحات، ويشرح بقية الكتاب سببها.",
         "section": "B2U39S4",
         "src": "open-profile-selection"
@@ -271,7 +271,7 @@ export const B2U39 = [
         "en": "despair",
         "pos": "اسم",
         "sense": "the bottom the character reaches before the last chapter",
-        "ex_en": "The despair is at its worst on page two hundred and the ending earns it back",
+        "ex_en": "The despair is at its worst on page two hundred and the ending earns it back.",
         "ex_ar": "اليأس في أسوأ حالاته في الصفحة المئتين، والنهاية تستعيده.",
         "section": "B2U39S4",
         "src": "open-profile-selection"
@@ -282,7 +282,7 @@ export const B2U39 = [
         "en": "passion",
         "pos": "اسم",
         "sense": "the feeling that makes the choice unreasonable and believable",
-        "ex_en": "His passion for the house explains every decision the family calls a mistake",
+        "ex_en": "His passion for the house explains every decision the family calls a mistake.",
         "ex_ar": "شغفه بالبيت يفسّر كل قرار تسمّيه العائلة خطأً.",
         "section": "B2U39S4",
         "src": "open-profile-selection"
@@ -293,7 +293,7 @@ export const B2U39 = [
         "en": "grief",
         "pos": "اسم",
         "sense": "the loss the story is actually about",
-        "ex_en": "The grief is never named, and it is the subject of every scene in the second half",
+        "ex_en": "The grief is never named, and it is the subject of every scene in the second half.",
         "ex_ar": "لا يُسمّى حزن الفقد أبدًا، وهو موضوع كل مشهد في النصف الثاني.",
         "section": "B2U39S4",
         "src": "open-profile-selection"
@@ -304,7 +304,7 @@ export const B2U39 = [
         "en": "theme",
         "pos": "اسم",
         "sense": "what the story is about underneath what happens",
-        "ex_en": "The theme is that a promise outlives the person who made it",
+        "ex_en": "The theme is that a promise outlives the person who made it.",
         "ex_ar": "الفكرة أن الوعد يبقى بعد من قطعه.",
         "section": "B2U39S5",
         "src": "open-profile-selection"
@@ -315,7 +315,7 @@ export const B2U39 = [
         "en": "moral",
         "pos": "اسم",
         "sense": "the lesson the story offers and the reader may refuse",
-        "ex_en": "The moral is stated by the aunt, and the ending contradicts her",
+        "ex_en": "The moral is stated by the aunt, and the ending contradicts her.",
         "ex_ar": "تقول العمة المغزى الأخلاقي، وتناقضها النهاية.",
         "section": "B2U39S5",
         "src": "open-profile-selection"
@@ -326,7 +326,7 @@ export const B2U39 = [
         "en": "critic",
         "pos": "اسم",
         "sense": "the reader who writes down what the others felt",
-        "ex_en": "One critic called it slow in October and reread it every year after that",
+        "ex_en": "One critic called it slow in October and reread it every year after that.",
         "ex_ar": "وصفه ناقد بأنه بطيء في أكتوبر، وأعاد قراءته كل عام بعد ذلك.",
         "section": "B2U39S5",
         "src": "open-profile-selection"
@@ -337,7 +337,7 @@ export const B2U39 = [
         "en": "popularity",
         "pos": "اسم",
         "sense": "how many people finish it, which is not the same as merit",
-        "ex_en": "Its popularity came from a school syllabus, not from the reviews",
+        "ex_en": "Its popularity came from a school syllabus, not from the reviews.",
         "ex_ar": "جاءت شعبيته من منهج مدرسي لا من المراجعات.",
         "section": "B2U39S5",
         "src": "open-profile-selection"
@@ -348,7 +348,7 @@ export const B2U39 = [
         "en": "masterpiece",
         "pos": "اسم",
         "sense": "the book nobody called that in its first year",
-        "ex_en": "It sold four hundred copies in its first year and was called a masterpiece in its twentieth",
+        "ex_en": "It sold four hundred copies in its first year and was called a masterpiece in its twentieth.",
         "ex_ar": "بيعت منه أربعمئة نسخة في سنته الأولى، وسُمّي تحفة في عامه العشرين.",
         "section": "B2U39S5",
         "src": "open-profile-selection"
@@ -359,7 +359,7 @@ export const B2U39 = [
         "en": "play out",
         "pos": "فعل مركب",
         "sense": "for events to happen to their end, often somewhere else",
-        "ex_en": "The last scene plays out in the same kitchen, thirty years later",
+        "ex_en": "The last scene plays out in the same kitchen, thirty years later.",
         "ex_ar": "يتكشّف المشهد الأخير في المطبخ نفسه بعد ثلاثين سنة.",
         "section": "B2U39S5",
         "src": "open-profile-selection"

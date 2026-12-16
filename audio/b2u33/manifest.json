@@ -1,643 +1,643 @@
 {
-    "unit": "B2U33",
-    "word_clips": [
-        {
-            "file": "public/wordaudio/B2U33-1-natural.mp3",
-            "text": "fire",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "fˈaɪɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-1-slow.mp3",
-            "text": "fire",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "fˈaɪɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-2-natural.mp3",
-            "text": "stranger",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "stɹˈeɪndʒɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-2-slow.mp3",
-            "text": "stranger",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "stɹˈeɪndʒɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-3-natural.mp3",
-            "text": "identity",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "aɪdˈɛntᵻɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U33-3-slow.mp3",
-            "text": "identity",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "aɪdˈɛntᵻɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U33-4-natural.mp3",
-            "text": "permission",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɚmˈɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U33-4-slow.mp3",
-            "text": "permission",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɚmˈɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U33-5-natural.mp3",
-            "text": "list",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "lˈɪst"
-        },
-        {
-            "file": "public/wordaudio/B2U33-5-slow.mp3",
-            "text": "list",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "lˈɪst"
-        },
-        {
-            "file": "public/wordaudio/B2U33-6-natural.mp3",
-            "text": "translator",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tɹænslˈeɪɾɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-6-slow.mp3",
-            "text": "translator",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tɹænslˈeɪɾɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-7-natural.mp3",
-            "text": "temporarily",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˌɛmpɚɹˈɛɹᵻli"
-        },
-        {
-            "file": "public/wordaudio/B2U33-7-slow.mp3",
-            "text": "temporarily",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˌɛmpɚɹˈɛɹᵻli"
-        },
-        {
-            "file": "public/wordaudio/B2U33-8-natural.mp3",
-            "text": "refuge",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɛfjuːdʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-8-slow.mp3",
-            "text": "refuge",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɛfjuːdʒ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-9-natural.mp3",
-            "text": "homeless",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "hˈoʊmləs"
-        },
-        {
-            "file": "public/wordaudio/B2U33-9-slow.mp3",
-            "text": "homeless",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "hˈoʊmləs"
-        },
-        {
-            "file": "public/wordaudio/B2U33-10-natural.mp3",
-            "text": "dormitory",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dˈɔːɹmɪtˌɔːɹi"
-        },
-        {
-            "file": "public/wordaudio/B2U33-10-slow.mp3",
-            "text": "dormitory",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dˈɔːɹmɪtˌɔːɹi"
-        },
-        {
-            "file": "public/wordaudio/B2U33-11-natural.mp3",
-            "text": "displace",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dɪsplˈeɪs"
-        },
-        {
-            "file": "public/wordaudio/B2U33-11-slow.mp3",
-            "text": "displace",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dɪsplˈeɪs"
-        },
-        {
-            "file": "public/wordaudio/B2U33-12-natural.mp3",
-            "text": "evacuation",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɪvˌækjuːˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U33-12-slow.mp3",
-            "text": "evacuation",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɪvˌækjuːˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U33-13-natural.mp3",
-            "text": "disaster",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dɪzˈæstɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-13-slow.mp3",
-            "text": "disaster",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dɪzˈæstɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-14-natural.mp3",
-            "text": "protection",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɹətˈɛkʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U33-14-slow.mp3",
-            "text": "protection",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɹətˈɛkʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U33-15-natural.mp3",
-            "text": "distribution",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dˌɪstɹɪbjˈuːʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U33-15-slow.mp3",
-            "text": "distribution",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dˌɪstɹɪbjˈuːʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U33-16-natural.mp3",
-            "text": "carton",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈɑːɹtən"
-        },
-        {
-            "file": "public/wordaudio/B2U33-16-slow.mp3",
-            "text": "carton",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈɑːɹtən"
-        },
-        {
-            "file": "public/wordaudio/B2U33-17-natural.mp3",
-            "text": "cupboard",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "kˈʌbəd"
-        },
-        {
-            "file": "public/wordaudio/B2U33-17-slow.mp3",
-            "text": "cupboard",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "kˈʌbəd"
-        },
-        {
-            "file": "public/wordaudio/B2U33-18-natural.mp3",
-            "text": "clothing",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "klˈoʊðɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-18-slow.mp3",
-            "text": "clothing",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "klˈoʊðɪŋ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-19-natural.mp3",
-            "text": "sanitation",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˌænɪtˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U33-19-slow.mp3",
-            "text": "sanitation",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˌænɪtˈeɪʃən"
-        },
-        {
-            "file": "public/wordaudio/B2U33-20-natural.mp3",
-            "text": "illness",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈɪlnəs"
-        },
-        {
-            "file": "public/wordaudio/B2U33-20-slow.mp3",
-            "text": "illness",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈɪlnəs"
-        },
-        {
-            "file": "public/wordaudio/B2U33-21-natural.mp3",
-            "text": "unwell",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ʌnwˈɛl"
-        },
-        {
-            "file": "public/wordaudio/B2U33-21-slow.mp3",
-            "text": "unwell",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ʌnwˈɛl"
-        },
-        {
-            "file": "public/wordaudio/B2U33-22-natural.mp3",
-            "text": "minor",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "mˈaɪnɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-22-slow.mp3",
-            "text": "minor",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "mˈaɪnɚ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-23-natural.mp3",
-            "text": "relative",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɛlətˌɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U33-23-slow.mp3",
-            "text": "relative",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɛlətˌɪv"
-        },
-        {
-            "file": "public/wordaudio/B2U33-24-natural.mp3",
-            "text": "widow",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "wˈɪdoʊ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-24-slow.mp3",
-            "text": "widow",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "wˈɪdoʊ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-25-natural.mp3",
-            "text": "pregnant",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pɹˈɛɡnənt"
-        },
-        {
-            "file": "public/wordaudio/B2U33-25-slow.mp3",
-            "text": "pregnant",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pɹˈɛɡnənt"
-        },
-        {
-            "file": "public/wordaudio/B2U33-26-natural.mp3",
-            "text": "disability",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "dˌɪsɐbˈɪləɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U33-26-slow.mp3",
-            "text": "disability",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "dˌɪsɐbˈɪləɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U33-27-natural.mp3",
-            "text": "poverty",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˈɑːvɚɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U33-27-slow.mp3",
-            "text": "poverty",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˈɑːvɚɾi"
-        },
-        {
-            "file": "public/wordaudio/B2U33-28-natural.mp3",
-            "text": "search",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "sˈɜːtʃ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-28-slow.mp3",
-            "text": "search",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "sˈɜːtʃ"
-        },
-        {
-            "file": "public/wordaudio/B2U33-29-natural.mp3",
-            "text": "rescue",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ɹˈɛskjuː"
-        },
-        {
-            "file": "public/wordaudio/B2U33-29-slow.mp3",
-            "text": "rescue",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ɹˈɛskjuː"
-        },
-        {
-            "file": "public/wordaudio/B2U33-30-natural.mp3",
-            "text": "ambulance",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "ˈæmbjʊləns"
-        },
-        {
-            "file": "public/wordaudio/B2U33-30-slow.mp3",
-            "text": "ambulance",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "ˈæmbjʊləns"
-        },
-        {
-            "file": "public/wordaudio/B2U33-31-natural.mp3",
-            "text": "paramedic",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˌæɹəmˈɛdɪk"
-        },
-        {
-            "file": "public/wordaudio/B2U33-31-slow.mp3",
-            "text": "paramedic",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˌæɹəmˈɛdɪk"
-        },
-        {
-            "file": "public/wordaudio/B2U33-32-natural.mp3",
-            "text": "take in",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "tˈeɪk ˈɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U33-32-slow.mp3",
-            "text": "take in",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "tˈeɪk ˈɪn"
-        },
-        {
-            "file": "public/wordaudio/B2U33-33-natural.mp3",
-            "text": "pick up",
-            "voice": "af_heart",
-            "speed": "natural",
-            "phonemes": "pˈɪk ˈʌp"
-        },
-        {
-            "file": "public/wordaudio/B2U33-33-slow.mp3",
-            "text": "pick up",
-            "voice": "af_heart",
-            "speed": "slow",
-            "phonemes": "pˈɪk ˈʌp"
-        }
-    ],
-    "gloss_clips": [],
-    "sentence_clips": [
-        {
-            "file": "public/wordaudio/B2U33S-1-sentence.mp3",
-            "text": "The fire took one flat, and by eleven the hall held fifty people",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-2-sentence.mp3",
-            "text": "A stranger at the door is a guest, and a stranger inside the building is a risk",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-3-sentence.mp3",
-            "text": "Identity is the first thing asked and the last thing available",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-4-sentence.mp3",
-            "text": "Permission to open the hall came at ten, three hours after the water",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-5-sentence.mp3",
-            "text": "The list decides the room, and the list is not the same as the need",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-6-sentence.mp3",
-            "text": "Without the translator the form takes an hour and gets three answers wrong",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-7-sentence.mp3",
-            "text": "The hall is open temporarily, and temporarily means until Friday",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-8-sentence.mp3",
-            "text": "A refuge is a building until you need one, and then it is a word you use carefully",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-9-sentence.mp3",
-            "text": "Being homeless for one night and being homeless for a year are the same word and not the same thing",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-10-sentence.mp3",
-            "text": "The dormitory holds forty, and at eleven it held fifty-one",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-11-sentence.mp3",
-            "text": "The fire displaced nine families and the street forgot them by spring",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-12-sentence.mp3",
-            "text": "The evacuation took two hours and the counting took two days",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-13-sentence.mp3",
-            "text": "The disaster is on the news for a week; the shelter is needed for a year",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-14-sentence.mp3",
-            "text": "Protection is the part of the job that has no form to fill in",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-15-sentence.mp3",
-            "text": "The distribution starts at eight and the queue starts at six",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-16-sentence.mp3",
-            "text": "Forty cartons arrived and thirty of them were the same soup",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-17-sentence.mp3",
-            "text": "The cupboard is locked, and the key is with somebody who has gone home",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-18-sentence.mp3",
-            "text": "Clothing is the first donation and the last thing anybody sorts",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-19-sentence.mp3",
-            "text": "Sanitation is not a detail; it is the difference between a hall and a hospital",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-20-sentence.mp3",
-            "text": "One illness in a dormitory becomes nine by the weekend",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-21-sentence.mp3",
-            "text": "The ones who are unwell are the ones who will not say so",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-22-sentence.mp3",
-            "text": "Every minor needs an adult named on the form, and the adult is sometimes in another city",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-23-sentence.mp3",
-            "text": "We call a relative at midnight and hope somebody answers",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-24-sentence.mp3",
-            "text": "The widow had paid the rent for thirty years and had no paper to prove it",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-25-sentence.mp3",
-            "text": "Pregnant goes to the ground floor, and the ground floor is full",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-26-sentence.mp3",
-            "text": "A disability is not an emergency, and an emergency makes it one",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-27-sentence.mp3",
-            "text": "Poverty is the part of the disaster that the news does not photograph",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-28-sentence.mp3",
-            "text": "The search ends when the list begins, and nobody is ever sure",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-29-sentence.mp3",
-            "text": "The rescue takes an hour; what follows it takes a year",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-30-sentence.mp3",
-            "text": "The ambulance came twice, and the second time it was for a volunteer",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-31-sentence.mp3",
-            "text": "The paramedic looked at forty people in an hour and was right about all of them",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-32-sentence.mp3",
-            "text": "The family took in two neighbours and a dog",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U33S-33-sentence.mp3",
-            "text": "We pick up the blankets from the warehouse at seven",
-            "voice": "af_heart"
-        }
-    ],
-    "dialogues": [],
-    "engine": "kokoro",
-    "voice": "af_heart",
-    "slots": [
-        "natural",
-        "slow",
-        "sentence"
-    ]
+ "unit": "B2U33",
+ "word_clips": [
+  {
+   "file": "public/wordaudio/B2U33-1-natural.mp3",
+   "text": "fire",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "fˈaɪɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-1-slow.mp3",
+   "text": "fire",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "fˈaɪɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-2-natural.mp3",
+   "text": "stranger",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "stɹˈeɪndʒɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-2-slow.mp3",
+   "text": "stranger",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "stɹˈeɪndʒɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-3-natural.mp3",
+   "text": "identity",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "aɪdˈɛntᵻɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U33-3-slow.mp3",
+   "text": "identity",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "aɪdˈɛntᵻɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U33-4-natural.mp3",
+   "text": "permission",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pɚmˈɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U33-4-slow.mp3",
+   "text": "permission",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pɚmˈɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U33-5-natural.mp3",
+   "text": "list",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "lˈɪst"
+  },
+  {
+   "file": "public/wordaudio/B2U33-5-slow.mp3",
+   "text": "list",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "lˈɪst"
+  },
+  {
+   "file": "public/wordaudio/B2U33-6-natural.mp3",
+   "text": "translator",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tɹænslˈeɪɾɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-6-slow.mp3",
+   "text": "translator",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tɹænslˈeɪɾɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-7-natural.mp3",
+   "text": "temporarily",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tˌɛmpɚɹˈɛɹᵻli"
+  },
+  {
+   "file": "public/wordaudio/B2U33-7-slow.mp3",
+   "text": "temporarily",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tˌɛmpɚɹˈɛɹᵻli"
+  },
+  {
+   "file": "public/wordaudio/B2U33-8-natural.mp3",
+   "text": "refuge",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈɛfjuːdʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-8-slow.mp3",
+   "text": "refuge",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈɛfjuːdʒ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-9-natural.mp3",
+   "text": "homeless",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "hˈoʊmləs"
+  },
+  {
+   "file": "public/wordaudio/B2U33-9-slow.mp3",
+   "text": "homeless",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "hˈoʊmləs"
+  },
+  {
+   "file": "public/wordaudio/B2U33-10-natural.mp3",
+   "text": "dormitory",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dˈɔːɹmɪtˌɔːɹi"
+  },
+  {
+   "file": "public/wordaudio/B2U33-10-slow.mp3",
+   "text": "dormitory",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dˈɔːɹmɪtˌɔːɹi"
+  },
+  {
+   "file": "public/wordaudio/B2U33-11-natural.mp3",
+   "text": "displace",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dɪsplˈeɪs"
+  },
+  {
+   "file": "public/wordaudio/B2U33-11-slow.mp3",
+   "text": "displace",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dɪsplˈeɪs"
+  },
+  {
+   "file": "public/wordaudio/B2U33-12-natural.mp3",
+   "text": "evacuation",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɪvˌækjuːˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U33-12-slow.mp3",
+   "text": "evacuation",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɪvˌækjuːˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U33-13-natural.mp3",
+   "text": "disaster",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dɪzˈæstɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-13-slow.mp3",
+   "text": "disaster",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dɪzˈæstɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-14-natural.mp3",
+   "text": "protection",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pɹətˈɛkʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U33-14-slow.mp3",
+   "text": "protection",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pɹətˈɛkʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U33-15-natural.mp3",
+   "text": "distribution",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dˌɪstɹɪbjˈuːʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U33-15-slow.mp3",
+   "text": "distribution",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dˌɪstɹɪbjˈuːʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U33-16-natural.mp3",
+   "text": "carton",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈɑːɹtən"
+  },
+  {
+   "file": "public/wordaudio/B2U33-16-slow.mp3",
+   "text": "carton",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈɑːɹtən"
+  },
+  {
+   "file": "public/wordaudio/B2U33-17-natural.mp3",
+   "text": "cupboard",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "kˈʌbəd"
+  },
+  {
+   "file": "public/wordaudio/B2U33-17-slow.mp3",
+   "text": "cupboard",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "kˈʌbəd"
+  },
+  {
+   "file": "public/wordaudio/B2U33-18-natural.mp3",
+   "text": "clothing",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "klˈoʊðɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-18-slow.mp3",
+   "text": "clothing",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "klˈoʊðɪŋ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-19-natural.mp3",
+   "text": "sanitation",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˌænɪtˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U33-19-slow.mp3",
+   "text": "sanitation",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˌænɪtˈeɪʃən"
+  },
+  {
+   "file": "public/wordaudio/B2U33-20-natural.mp3",
+   "text": "illness",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈɪlnəs"
+  },
+  {
+   "file": "public/wordaudio/B2U33-20-slow.mp3",
+   "text": "illness",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈɪlnəs"
+  },
+  {
+   "file": "public/wordaudio/B2U33-21-natural.mp3",
+   "text": "unwell",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ʌnwˈɛl"
+  },
+  {
+   "file": "public/wordaudio/B2U33-21-slow.mp3",
+   "text": "unwell",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ʌnwˈɛl"
+  },
+  {
+   "file": "public/wordaudio/B2U33-22-natural.mp3",
+   "text": "minor",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "mˈaɪnɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-22-slow.mp3",
+   "text": "minor",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "mˈaɪnɚ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-23-natural.mp3",
+   "text": "relative",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈɛlətˌɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U33-23-slow.mp3",
+   "text": "relative",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈɛlətˌɪv"
+  },
+  {
+   "file": "public/wordaudio/B2U33-24-natural.mp3",
+   "text": "widow",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "wˈɪdoʊ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-24-slow.mp3",
+   "text": "widow",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "wˈɪdoʊ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-25-natural.mp3",
+   "text": "pregnant",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pɹˈɛɡnənt"
+  },
+  {
+   "file": "public/wordaudio/B2U33-25-slow.mp3",
+   "text": "pregnant",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pɹˈɛɡnənt"
+  },
+  {
+   "file": "public/wordaudio/B2U33-26-natural.mp3",
+   "text": "disability",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "dˌɪsɐbˈɪləɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U33-26-slow.mp3",
+   "text": "disability",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "dˌɪsɐbˈɪləɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U33-27-natural.mp3",
+   "text": "poverty",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˈɑːvɚɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U33-27-slow.mp3",
+   "text": "poverty",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˈɑːvɚɾi"
+  },
+  {
+   "file": "public/wordaudio/B2U33-28-natural.mp3",
+   "text": "search",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "sˈɜːtʃ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-28-slow.mp3",
+   "text": "search",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "sˈɜːtʃ"
+  },
+  {
+   "file": "public/wordaudio/B2U33-29-natural.mp3",
+   "text": "rescue",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ɹˈɛskjuː"
+  },
+  {
+   "file": "public/wordaudio/B2U33-29-slow.mp3",
+   "text": "rescue",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ɹˈɛskjuː"
+  },
+  {
+   "file": "public/wordaudio/B2U33-30-natural.mp3",
+   "text": "ambulance",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "ˈæmbjʊləns"
+  },
+  {
+   "file": "public/wordaudio/B2U33-30-slow.mp3",
+   "text": "ambulance",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "ˈæmbjʊləns"
+  },
+  {
+   "file": "public/wordaudio/B2U33-31-natural.mp3",
+   "text": "paramedic",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˌæɹəmˈɛdɪk"
+  },
+  {
+   "file": "public/wordaudio/B2U33-31-slow.mp3",
+   "text": "paramedic",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˌæɹəmˈɛdɪk"
+  },
+  {
+   "file": "public/wordaudio/B2U33-32-natural.mp3",
+   "text": "take in",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "tˈeɪk ˈɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U33-32-slow.mp3",
+   "text": "take in",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "tˈeɪk ˈɪn"
+  },
+  {
+   "file": "public/wordaudio/B2U33-33-natural.mp3",
+   "text": "pick up",
+   "voice": "af_heart",
+   "speed": "natural",
+   "phonemes": "pˈɪk ˈʌp"
+  },
+  {
+   "file": "public/wordaudio/B2U33-33-slow.mp3",
+   "text": "pick up",
+   "voice": "af_heart",
+   "speed": "slow",
+   "phonemes": "pˈɪk ˈʌp"
+  }
+ ],
+ "gloss_clips": [],
+ "sentence_clips": [
+  {
+   "file": "public/wordaudio/B2U33S-1-sentence.mp3",
+   "text": "The fire took one flat, and by eleven the hall held fifty people.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-2-sentence.mp3",
+   "text": "A stranger at the door is a guest, and a stranger inside the building is a risk.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-3-sentence.mp3",
+   "text": "Identity is the first thing asked and the last thing available.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-4-sentence.mp3",
+   "text": "Permission to open the hall came at ten, three hours after the water.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-5-sentence.mp3",
+   "text": "The list decides the room, and the list is not the same as the need.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-6-sentence.mp3",
+   "text": "Without the translator the form takes an hour and gets three answers wrong.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-7-sentence.mp3",
+   "text": "The hall is open temporarily, and temporarily means until Friday.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-8-sentence.mp3",
+   "text": "A refuge is a building until you need one, and then it is a word you use carefully.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-9-sentence.mp3",
+   "text": "Being homeless for one night and being homeless for a year are the same word and not the same thing.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-10-sentence.mp3",
+   "text": "The dormitory holds forty, and at eleven it held fifty-one.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-11-sentence.mp3",
+   "text": "The fire displaced nine families and the street forgot them by spring.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-12-sentence.mp3",
+   "text": "The evacuation took two hours and the counting took two days.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-13-sentence.mp3",
+   "text": "The disaster is on the news for a week; the shelter is needed for a year.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-14-sentence.mp3",
+   "text": "Protection is the part of the job that has no form to fill in.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-15-sentence.mp3",
+   "text": "The distribution starts at eight and the queue starts at six.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-16-sentence.mp3",
+   "text": "Forty cartons arrived and thirty of them were the same soup.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-17-sentence.mp3",
+   "text": "The cupboard is locked, and the key is with somebody who has gone home.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-18-sentence.mp3",
+   "text": "Clothing is the first donation and the last thing anybody sorts.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-19-sentence.mp3",
+   "text": "Sanitation is not a detail; it is the difference between a hall and a hospital.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-20-sentence.mp3",
+   "text": "One illness in a dormitory becomes nine by the weekend.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-21-sentence.mp3",
+   "text": "The ones who are unwell are the ones who will not say so.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-22-sentence.mp3",
+   "text": "Every minor needs an adult named on the form, and the adult is sometimes in another city.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-23-sentence.mp3",
+   "text": "We call a relative at midnight and hope somebody answers.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-24-sentence.mp3",
+   "text": "The widow had paid the rent for thirty years and had no paper to prove it.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-25-sentence.mp3",
+   "text": "Pregnant goes to the ground floor, and the ground floor is full.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-26-sentence.mp3",
+   "text": "A disability is not an emergency, and an emergency makes it one.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-27-sentence.mp3",
+   "text": "Poverty is the part of the disaster that the news does not photograph.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-28-sentence.mp3",
+   "text": "The search ends when the list begins, and nobody is ever sure.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-29-sentence.mp3",
+   "text": "The rescue takes an hour; what follows it takes a year.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-30-sentence.mp3",
+   "text": "The ambulance came twice, and the second time it was for a volunteer.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-31-sentence.mp3",
+   "text": "The paramedic looked at forty people in an hour and was right about all of them.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-32-sentence.mp3",
+   "text": "The family took in two neighbours and a dog.",
+   "voice": "af_heart"
+  },
+  {
+   "file": "public/wordaudio/B2U33S-33-sentence.mp3",
+   "text": "We pick up the blankets from the warehouse at seven.",
+   "voice": "af_heart"
+  }
+ ],
+ "dialogues": [],
+ "engine": "kokoro",
+ "voice": "af_heart",
+ "slots": [
+  "natural",
+  "slow",
+  "sentence"
+ ]
 }

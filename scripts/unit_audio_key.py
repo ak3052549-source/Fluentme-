@@ -39,11 +39,27 @@ def dialogues_of(unit):
     return load_ts(path)
 
 
+def spoken(text):
+    """The form of a text that a voice can hear: no punctuation, no case.
+
+    A full stop changes nothing a recording says, so it must not change the key
+    either. Before this, adding a full stop to an example invalidated every clip
+    in the unit and demanded a re-record of a sentence that already sounded
+    right. What the key has to catch is a word that changed, and words survive
+    this function while punctuation does not. Apostrophes stay, because they
+    decide how a word is said ("don't", "Ahmed's").
+    """
+    t = (text or '').casefold()
+    t = re.sub(r"[^0-9a-z'\u0600-\u06FF]+", ' ', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
 def inputs_of(unit):
-    """The inputs the audio must match, in bank order."""
+    """The inputs the audio must match, in bank order, in their spoken form."""
     return {
-        'cards': [[c['id'], c['en'], c.get('ex_en', '')] for c in cards_of(unit)],
-        'scripts': [[l.get('en', '') for l in d.get('lines', [])]
+        'cards': [[c['id'], spoken(c['en']), spoken(c.get('ex_en', ''))]
+                  for c in cards_of(unit)],
+        'scripts': [[spoken(l.get('en', '')) for l in d.get('lines', [])]
                     for d in dialogues_of(unit)],
     }
 

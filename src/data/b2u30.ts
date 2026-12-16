@@ -7,7 +7,7 @@ export const B2U30 = [
         "en": "debate",
         "pos": "اسم",
         "sense": "the evening when two sides say it out loud",
-        "ex_en": "The debate lasted two hours and the vote took four minutes",
+        "ex_en": "The debate lasted two hours and the vote took four minutes.",
         "ex_ar": "استمرت المناظرة ساعتين وأخذ التصويت أربع دقائق.",
         "section": "B2U30S1",
         "src": "open-profile-selection"
@@ -18,7 +18,7 @@ export const B2U30 = [
         "en": "mayor",
         "pos": "اسم",
         "sense": "the person the city elected to run it",
-        "ex_en": "The mayor came late and left before the questions",
+        "ex_en": "The mayor came late and left before the questions.",
         "ex_ar": "جاء العمدة متأخرًا وخرج قبل الأسئلة.",
         "section": "B2U30S1",
         "src": "open-profile-selection"
@@ -29,7 +29,7 @@ export const B2U30 = [
         "en": "propose",
         "pos": "فعل",
         "sense": "to put a plan in front of the room",
-        "ex_en": "They propose to close the road on Sundays, and to open it again in September",
+        "ex_en": "They propose to close the road on Sundays, and to open it again in September.",
         "ex_ar": "يقترحون إغلاق الطريق أيام الأحد، وفتحه مرة أخرى في سبتمبر.",
         "section": "B2U30S1",
         "src": "open-profile-selection"
@@ -40,7 +40,7 @@ export const B2U30 = [
         "en": "scheme",
         "pos": "اسم",
         "sense": "the plan with money and dates attached",
-        "ex_en": "The scheme has a budget, a deadline and no address",
+        "ex_en": "The scheme has a budget, a deadline and no address.",
         "ex_ar": "للمشروع ميزانية وموعد نهائي وبلا عنوان.",
         "section": "B2U30S1",
         "src": "open-profile-selection"
@@ -51,7 +51,7 @@ export const B2U30 = [
         "en": "planning",
         "pos": "اسم",
         "sense": "the office that decides what may be built where",
-        "ex_en": "Planning refused the building and approved the car park beside it",
+        "ex_en": "Planning refused the building and approved the car park beside it.",
         "ex_ar": "رفض التخطيط العمراني المبنى ووافق على الموقف الذي بجانبه.",
         "section": "B2U30S1",
         "src": "open-profile-selection"
@@ -62,7 +62,7 @@ export const B2U30 = [
         "en": "construction",
         "pos": "اسم",
         "sense": "the building itself, and the noise it makes",
-        "ex_en": "The construction starts in March and the noise starts in February",
+        "ex_en": "The construction starts in March and the noise starts in February.",
         "ex_ar": "تبدأ أعمال البناء في مارس ويبدأ الضجيج في فبراير.",
         "section": "B2U30S1",
         "src": "open-profile-selection"
@@ -73,7 +73,7 @@ export const B2U30 = [
         "en": "consensus",
         "pos": "اسم",
         "sense": "the position everyone can live with, not the one they wanted",
-        "ex_en": "The consensus was a smaller building, which nobody had proposed",
+        "ex_en": "The consensus was a smaller building, which nobody had proposed.",
         "ex_ar": "كان التوافق على مبنى أصغر، ولم يكن أحد قد اقترحه.",
         "section": "B2U30S1",
         "src": "open-profile-selection"
@@ -84,7 +84,7 @@ export const B2U30 = [
         "en": "ballot",
         "pos": "اسم",
         "sense": "the paper, and the box it goes into",
-        "ex_en": "The ballot has one question and two boxes, and the second box is smaller",
+        "ex_en": "The ballot has one question and two boxes, and the second box is smaller.",
         "ex_ar": "ورقة الاقتراع فيها سؤال واحد وصندوقان، والصندوق الثاني أصغر.",
         "section": "B2U30S2",
         "src": "open-profile-selection"
@@ -95,7 +95,7 @@ export const B2U30 = [
         "en": "vote",
         "pos": "اسم",
         "sense": "the mark you put on the paper",
-        "ex_en": "My vote went to the plan I did not like, because the other one was worse",
+        "ex_en": "My vote went to the plan I did not like, because the other one was worse.",
         "ex_ar": "ذهب تصويتي إلى الخطة التي لم تعجبني، لأن الأخرى كانت أسوأ.",
         "section": "B2U30S2",
         "src": "open-profile-selection"
@@ -106,7 +106,7 @@ export const B2U30 = [
         "en": "voter",
         "pos": "اسم",
         "sense": "the person the mark belongs to",
-        "ex_en": "The voter who came at nine had read the whole document",
+        "ex_en": "The voter who came at nine had read the whole document.",
         "ex_ar": "الناخب الذي جاء التاسعة كان قد قرأ الوثيقة كلها.",
         "section": "B2U30S2",
         "src": "open-profile-selection"
@@ -117,7 +117,7 @@ export const B2U30 = [
         "en": "election",
         "pos": "اسم",
         "sense": "the day the marks are counted",
-        "ex_en": "The election is in May and the promises started in January",
+        "ex_en": "The election is in May and the promises started in January.",
         "ex_ar": "الانتخابات في مايو والوعود بدأت في يناير.",
         "section": "B2U30S2",
         "src": "open-profile-selection"
@@ -128,7 +128,7 @@ export const B2U30 = [
         "en": "candidate",
         "pos": "اسم",
         "sense": "the person standing to be chosen",
-        "ex_en": "One candidate answered the question and the other answered a different one",
+        "ex_en": "One candidate answered the question and the other answered a different one.",
         "ex_ar": "أجاب مرشح عن السؤال وأجاب الآخر عن سؤال آخر.",
         "section": "B2U30S2",
         "src": "open-profile-selection"
@@ -139,7 +139,7 @@ export const B2U30 = [
         "en": "majority",
         "pos": "اسم",
         "sense": "more than half, and the power that comes with it",
-        "ex_en": "The majority was four votes, and it will be four votes the other way next year",
+        "ex_en": "The majority was four votes, and it will be four votes the other way next year.",
         "ex_ar": "كانت الأغلبية أربعة أصوات، وستكون أربعة في الاتجاه الآخر العام القادم.",
         "section": "B2U30S2",
         "src": "open-profile-selection"
@@ -150,7 +150,7 @@ export const B2U30 = [
         "en": "minority",
         "pos": "اسم",
         "sense": "less than half, and the obligation to be heard",
-        "ex_en": "The minority asked for the minutes, and the minutes were late",
+        "ex_en": "The minority asked for the minutes, and the minutes were late.",
         "ex_ar": "طلبت الأقلية المحضر، وتأخّر المحضر.",
         "section": "B2U30S2",
         "src": "open-profile-selection"
@@ -161,7 +161,7 @@ export const B2U30 = [
         "en": "motion",
         "pos": "اسم",
         "sense": "the sentence the room is asked to agree",
-        "ex_en": "The motion is one sentence, and the argument about it took three meetings",
+        "ex_en": "The motion is one sentence, and the argument about it took three meetings.",
         "ex_ar": "الاقتراح جملة واحدة، والجدل حوله أخذ ثلاثة اجتماعات.",
         "section": "B2U30S3",
         "src": "open-profile-selection"
@@ -172,7 +172,7 @@ export const B2U30 = [
         "en": "approve",
         "pos": "فعل",
         "sense": "to say yes to it formally",
-        "ex_en": "The council approved the money and forgot the timetable",
+        "ex_en": "The council approved the money and forgot the timetable.",
         "ex_ar": "وافق المجلس على المال ونسي الجدول الزمني.",
         "section": "B2U30S3",
         "src": "open-profile-selection"
@@ -183,7 +183,7 @@ export const B2U30 = [
         "en": "oppose",
         "pos": "فعل",
         "sense": "to say no to it, in public",
-        "ex_en": "Three shopkeepers oppose the scheme and one of them wrote the letter",
+        "ex_en": "Three shopkeepers oppose the scheme and one of them wrote the letter.",
         "ex_ar": "يعارض ثلاثة من أصحاب المتاجر المشروع، وأحدهم كتب الرسالة.",
         "section": "B2U30S3",
         "src": "open-profile-selection"
@@ -194,7 +194,7 @@ export const B2U30 = [
         "en": "opposition",
         "pos": "اسم",
         "sense": "the side that says no, and keeps saying it",
-        "ex_en": "The opposition is not against the plan; it is against the date",
+        "ex_en": "The opposition is not against the plan; it is against the date.",
         "ex_ar": "المعارضة ليست ضد الخطة؛ إنها ضد التاريخ.",
         "section": "B2U30S3",
         "src": "open-profile-selection"
@@ -205,7 +205,7 @@ export const B2U30 = [
         "en": "objection",
         "pos": "اسم",
         "sense": "the specific reason a person says no",
-        "ex_en": "The objection was about the trees, and the answer was about the parking",
+        "ex_en": "The objection was about the trees, and the answer was about the parking.",
         "ex_ar": "كان الاعتراض على الأشجار، وكان الجواب عن موقف السيارات.",
         "section": "B2U30S3",
         "src": "open-profile-selection"
@@ -216,7 +216,7 @@ export const B2U30 = [
         "en": "protest",
         "pos": "اسم",
         "sense": "the no that arrives with people and signs",
-        "ex_en": "The protest was smaller than the meeting and louder than the vote",
+        "ex_en": "The protest was smaller than the meeting and louder than the vote.",
         "ex_ar": "كان الاحتجاج أصغر من الاجتماع وأعلى من التصويت.",
         "section": "B2U30S3",
         "src": "open-profile-selection"
@@ -227,7 +227,7 @@ export const B2U30 = [
         "en": "district",
         "pos": "اسم",
         "sense": "one part of the city with its own office",
-        "ex_en": "Each district gets one project and the same amount of money",
+        "ex_en": "Each district gets one project and the same amount of money.",
         "ex_ar": "كل حي إداري يحصل على مشروع واحد والمبلغ نفسه.",
         "section": "B2U30S3",
         "src": "open-profile-selection"
@@ -238,7 +238,7 @@ export const B2U30 = [
         "en": "rate",
         "pos": "اسم",
         "sense": "the money a household pays the city each year",
-        "ex_en": "The rate went up by three per cent and the bins went out every other week",
+        "ex_en": "The rate went up by three per cent and the bins went out every other week.",
         "ex_ar": "ارتفعت الضريبة المحلية ثلاثة بالمئة وصار جمع القمامة كل أسبوعين.",
         "section": "B2U30S4",
         "src": "open-profile-selection"
@@ -249,7 +249,7 @@ export const B2U30 = [
         "en": "litter",
         "pos": "اسم",
         "sense": "what people drop, and what the city pays to lift",
-        "ex_en": "The litter is the only item on the agenda that everyone agrees about",
+        "ex_en": "The litter is the only item on the agenda that everyone agrees about.",
         "ex_ar": "النفايات المرمية هي البند الوحيد في جدول الأعمال الذي يتفق عليه الجميع.",
         "section": "B2U30S4",
         "src": "open-profile-selection"
@@ -260,7 +260,7 @@ export const B2U30 = [
         "en": "rubbish",
         "pos": "اسم",
         "sense": "the same thing, in the bin and in the argument",
-        "ex_en": "The rubbish collection is the service people notice first and praise last",
+        "ex_en": "The rubbish collection is the service people notice first and praise last.",
         "ex_ar": "جمع القمامة هو الخدمة التي يلاحظها الناس أولًا ويمدحونها أخيرًا.",
         "section": "B2U30S4",
         "src": "open-profile-selection"
@@ -271,7 +271,7 @@ export const B2U30 = [
         "en": "facility",
         "pos": "اسم",
         "sense": "the building or the service the city provides",
-        "ex_en": "The new facility is a pool with a roof and a queue",
+        "ex_en": "The new facility is a pool with a roof and a queue.",
         "ex_ar": "المرفق الجديد مسبح له سقف وطابور.",
         "section": "B2U30S4",
         "src": "open-profile-selection"
@@ -282,7 +282,7 @@ export const B2U30 = [
         "en": "playground",
         "pos": "اسم",
         "sense": "the fenced ground with the swings",
-        "ex_en": "The playground was built with the money for the library, and both are half finished",
+        "ex_en": "The playground was built with the money for the library, and both are half finished.",
         "ex_ar": "بُني ملعب الأطفال بمال المكتبة، وكلاهما نصف منتهٍ.",
         "section": "B2U30S4",
         "src": "open-profile-selection"
@@ -293,7 +293,7 @@ export const B2U30 = [
         "en": "whereas",
         "pos": "أداة ربط",
         "sense": "the word that puts two positions side by side",
-        "ex_en": "One side wants a car park, whereas the other wants the trees kept",
+        "ex_en": "One side wants a car park, whereas the other wants the trees kept.",
         "ex_ar": "يريد أحد الجانبين موقف سيارات، بينما يريد الآخر الحفاظ على الأشجار.",
         "section": "B2U30S4",
         "src": "open-profile-selection"
@@ -304,7 +304,7 @@ export const B2U30 = [
         "en": "rally",
         "pos": "اسم",
         "sense": "the meeting with the loudest microphones",
-        "ex_en": "The rally filled the square and the meeting filled one room",
+        "ex_en": "The rally filled the square and the meeting filled one room.",
         "ex_ar": "ملأ التجمّع الانتخابي الساحة، وملأ الاجتماع غرفة واحدة.",
         "section": "B2U30S5",
         "src": "open-profile-selection"
@@ -315,7 +315,7 @@ export const B2U30 = [
         "en": "lobby",
         "pos": "اسم",
         "sense": "the group that waits for the councillors outside the room",
-        "ex_en": "The lobby for the market met the mayor before the debate, and the debate changed",
+        "ex_en": "The lobby for the market met the mayor before the debate, and the debate changed.",
         "ex_ar": "التقت جماعة ضغط السوق بالعمدة قبل المناظرة، فتغيّرت المناظرة.",
         "section": "B2U30S5",
         "src": "open-profile-selection"
@@ -326,7 +326,7 @@ export const B2U30 = [
         "en": "public",
         "pos": "صفة",
         "sense": "open to everyone, and paid for by everyone",
-        "ex_en": "The public meeting is public until somebody asks about the budget",
+        "ex_en": "The public meeting is public until somebody asks about the budget.",
         "ex_ar": "الاجتماع العام عام حتى يسأل أحدهم عن الميزانية.",
         "section": "B2U30S5",
         "src": "open-profile-selection"
@@ -337,7 +337,7 @@ export const B2U30 = [
         "en": "shopkeeper",
         "pos": "اسم",
         "sense": "the person behind the counter on the high street",
-        "ex_en": "The shopkeeper wants the road open and the pavement wider, which is not possible",
+        "ex_en": "The shopkeeper wants the road open and the pavement wider, which is not possible.",
         "ex_ar": "يريد صاحب المتجر الطريق مفتوحًا والرصيف أوسع، وهذا غير ممكن.",
         "section": "B2U30S5",
         "src": "open-profile-selection"
@@ -348,7 +348,7 @@ export const B2U30 = [
         "en": "speaker",
         "pos": "اسم",
         "sense": "the person with the floor and the two minutes",
-        "ex_en": "Each speaker gets two minutes and the second minute is the honest one",
+        "ex_en": "Each speaker gets two minutes and the second minute is the honest one.",
         "ex_ar": "كل متحدث يأخذ دقيقتين، والدقيقة الثانية هي الصادقة.",
         "section": "B2U30S5",
         "src": "open-profile-selection"
@@ -359,7 +359,7 @@ export const B2U30 = [
         "en": "speak out",
         "pos": "فعل مركب",
         "sense": "to say it publicly, when silence would be easier",
-        "ex_en": "She spoke out at the meeting and lost two customers the same week",
+        "ex_en": "She spoke out at the meeting and lost two customers the same week.",
         "ex_ar": "جاهرت بالقول في الاجتماع وخسرت عميلين في الأسبوع نفسه.",
         "section": "B2U30S5",
         "src": "open-profile-selection"
@@ -370,7 +370,7 @@ export const B2U30 = [
         "en": "turn up",
         "pos": "فعل مركب",
         "sense": "to come, without being sure anyone will",
-        "ex_en": "Forty people said they would come and nine turned up",
+        "ex_en": "Forty people said they would come and nine turned up.",
         "ex_ar": "قال أربعون إنهم سيأتون وحضر تسعة.",
         "section": "B2U30S5",
         "src": "open-profile-selection"
@@ -381,7 +381,7 @@ export const B2U30 = [
         "en": "work out",
         "pos": "فعل مركب",
         "sense": "to end in a particular way, after the arguing",
-        "ex_en": "The plan worked out cheaper than the car park, which is why it passed",
+        "ex_en": "The plan worked out cheaper than the car park, which is why it passed.",
         "ex_ar": "تبيّن أن الخطة أرخص من الموقف، ولهذا مرّت.",
         "section": "B2U30S5",
         "src": "open-profile-selection"
