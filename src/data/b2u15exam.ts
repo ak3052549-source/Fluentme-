@@ -9,7 +9,7 @@ export const B2U15_EXAM = [
             "component",
             "standard",
             "trial",
-            "bracket"
+            "model"
         ],
         "answer": 0,
         "why": "A component is one part of a larger device, and it failed."

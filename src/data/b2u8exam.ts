@@ -59,7 +59,7 @@ export const B2U8_EXAM = [
         "prompt": "The ___ for the evening was ordered from the restaurant on the corner.",
         "options": [
             "catering",
-            "refreshments",
+            "register",
             "stall",
             "workshop"
         ],

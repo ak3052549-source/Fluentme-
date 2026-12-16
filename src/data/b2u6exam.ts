@@ -58,7 +58,7 @@ export const B2U6_EXAM = [
     "prompt": "Two people left, and the rest of us cannot ___.",
     "options": [
       "keep up",
-      "catch up",
+      "put off",
       "fall behind",
       "give up"
     ],

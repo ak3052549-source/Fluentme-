@@ -59,7 +59,7 @@ export const B2U4_EXAM = [
   {
     "kind": "word",
     "en": true,
-    "prompt": "I ___ in a flat above a bakery.",
+    "prompt": "Until I was eighteen I ___ in a flat above a bakery.",
     "options": [
       "grew up",
       "wound up",

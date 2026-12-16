@@ -59,7 +59,7 @@ export const B2U30_EXAM = [
         "prompt": "The ___ was about the trees, and the answer was about the parking.",
         "options": [
             "objection",
-            "protest",
+            "rate",
             "rally",
             "facility"
         ],

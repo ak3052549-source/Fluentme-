@@ -129,7 +129,7 @@ export const B2U10_EXAM = [
             "The report sets out of what changed."
         ],
         "answer": 0,
-        "why": "Set out is not separable and takes no out of."
+        "why": "Set out takes a noun or a clause as its object; 'sets what changed out' splits the clause and cannot stand."
     },
     {
         "kind": "listen",

@@ -111,7 +111,7 @@ export const B2U38_EXAM = [
         "prompt": "Which sentence uses go out correctly?",
         "options": [
             "We go out at six and the coach leaves at six fifteen.",
-            "We go out to the city at six.",
+            "We go out the city at six.",
             "We go out it at six.",
             "We go out the building at six."
         ],

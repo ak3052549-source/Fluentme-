@@ -74,7 +74,7 @@ export const B2U31_EXAM = [
             "unfit",
             "steady",
             "intermediate",
-            "beginner"
+            "rhythm"
         ],
         "answer": 0,
         "why": "Being unfit is a starting point, and that is why the beginner class exists."
@@ -85,7 +85,7 @@ export const B2U31_EXAM = [
         "prompt": "Which sentence gives an intended purpose?",
         "options": [
             "I count out loud so that everybody can hear.",
-            "I count out loud so that everybody hears.",
+            "I count out loud so that everybody hearing.",
             "I counted so loudly that the room laughed.",
             "I count out loud because everybody hears."
         ],

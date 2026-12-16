@@ -9,7 +9,7 @@ export const B2U11_EXAM = [
             "proposal",
             "penalty",
             "deposit",
-            "bid"
+            "term"
         ],
         "answer": 0,
         "why": "A proposal is a plan put forward for the other side."

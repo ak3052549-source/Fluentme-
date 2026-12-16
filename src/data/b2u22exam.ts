@@ -38,7 +38,7 @@ export const B2U22_EXAM = [
             "redundant"
         ],
         "answer": 0,
-        "why": "Dismissing the representative first is illegal."
+        "why": "Illegal here means against the law that protects a union representative from being dismissed before the others."
     },
     {
         "kind": "word",
@@ -170,7 +170,7 @@ export const B2U22_EXAM = [
             "The settlement figure."
         ],
         "answer": 0,
-        "why": "\"We will produce it within fourteen days, and we will compensate the six.\"",
+        "why": "\"Then produce the order.\" The list came with the fourteen days; the order was the chair's to demand.",
         "listenIndex": 3
     }
 ];

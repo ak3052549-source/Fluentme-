@@ -59,7 +59,7 @@ export const B2U17_EXAM = [
         "prompt": "The ___ survived on half the water the wheat needed.",
         "options": [
             "barley",
-            "olive",
+            "moisture",
             "cattle",
             "greenhouse"
         ],
@@ -110,7 +110,7 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "The dry season began in March and continued. What do you say?",
         "options": [
-            "The drought set in in March.",
+            "The drought set in during March.",
             "The drought set in the city in March.",
             "The drought was set in in March.",
             "We set in the drought in March."

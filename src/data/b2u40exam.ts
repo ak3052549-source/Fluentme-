@@ -124,7 +124,7 @@ export const B2U40_EXAM = [
         "prompt": "Which sentence is correct?",
         "options": [
             "She had been holding her opinion in since the first week.",
-            "She had been holding in her opinion since the first week.",
+            "She had been holding in it since the first week.",
             "She was holding her opinion in since the first week.",
             "She had holding her opinion in since the first week."
         ],

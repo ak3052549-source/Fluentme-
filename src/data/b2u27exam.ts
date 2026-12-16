@@ -126,7 +126,7 @@ export const B2U27_EXAM = [
             "We walk through the scene at half speed before we play it.",
             "We walk through the scene to the exit.",
             "We walk through the scene quickly to catch the bus.",
-            "We walk the scene through at half speed."
+            "We walked through to the scene at half speed."
         ],
         "answer": 0,
         "why": "walk through means to rehearse slowly; the other sentences use walk through as plain movement."

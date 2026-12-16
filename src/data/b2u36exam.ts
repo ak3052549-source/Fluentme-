@@ -86,7 +86,7 @@ export const B2U36_EXAM = [
         "options": [
             "Keep a torch by the door in case the lights go out.",
             "Keep a torch in case the lights will go out.",
-            "In case the lights go out, keep a torch.",
+            "Keep a torch in case the lights would go out.",
             "Keep a torch in case the lights went out."
         ],
         "answer": 0,
@@ -100,7 +100,7 @@ export const B2U36_EXAM = [
             "Do not use the lift in case there will be a fire.",
             "Do not use the lift in case there was a fire.",
             "Do not use the lift in case there is a fire.",
-            "In case there is a fire, do not use the lift."
+            "Do not use the lift in case a fire there is."
         ],
         "answer": 2,
         "why": "in case + present, and it follows the instruction."
