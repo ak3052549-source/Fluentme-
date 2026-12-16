@@ -1,0 +1,31 @@
+n	headword	pos	cefrj_level	status	note
+1	obstacle	noun	B1	selected	the thing in the way that the review was called to name
+2	scope	noun	B1	selected	how much the project promised to do, before anybody cut it
+3	standstill	noun	B2	selected	the state the work reached the week the money stopped
+4	uncertainty	noun	B1	selected	what nobody wrote down in the plan and everybody felt
+5	unclear	adjective	B1	selected	the brief that could be read two ways, and was
+6	vague	adjective	B1	selected	the promise that sounded like a commitment and was not one
+8	ambiguous	adjective	B2	selected	a requirement two teams can both satisfy and neither can deliver
+9	honestly	adverb	B1	selected	how the review has to be run if the numbers are to mean anything
+10	transparent	adjective	B2	selected	the reporting that shows the bad week in the same table as the good one
+11	measurement	noun	B1	selected	what turns an opinion about progress into a fact about progress
+12	quantify	verb	B2	selected	to put a number on the delay before the meeting, not after it
+13	concerned	adjective	B1	selected	the tone of the person who has read the numbers and is not angry yet
+15	trim	verb	B1	selected	to cut the parts of the plan nobody will miss, first
+16	shrink	verb	B2	selected	to make the promise smaller so that it can still be kept
+17	adjustment	noun	B2	selected	the small change that saves the deadline without a new plan
+18	extension	noun	B2	selected	the extra weeks asked for once, with a reason and a new date
+19	sustain	verb	B2	selected	to keep the pace up for the rest of the year, not the rest of the month
+20	realistic	adjective	B1	selected	the plan that a person who has done the work would recognise
+22	efficient	adjective	B1	selected	doing the same work with fewer people and fewer meetings
+23	lean	adjective	B1	selected	a team with nothing on it that is not the work
+24	adaptable	adjective	B2	selected	able to change the plan without calling it a failure
+25	cautious	adjective	B1	selected	the estimate that assumes the worst week, not the best
+26	stubborn	adjective	B1	selected	refusing to change a decision after the reason for it has gone
+27	cooperative	adjective	B2	selected	the team that answers the awkward question in the meeting, not after it
+29	implement	verb	B2	selected	to put the new plan into the work on Monday, not into a document
+30	execute	verb	B2	selected	to carry the plan out to the end, which is the part reviews cannot do
+31	cooperation	noun	B2	selected	what the two teams have to give each other for the reset to hold
+32	ensure	verb	B1	selected	to make certain by checking, not by saying it is certain
+33	straightforward	adjective	B2	selected	the honest answer that is harder to give than the complicated one
+34	endorse	verb	B2	selected	to put your name to the new plan in front of the people who will do it
