@@ -304,8 +304,8 @@ export const B2U7_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "We keep the dry food in the corridor and we clean the shelves twice a day, and that is how the shelves stay clean until Tuesday.",
-                "ar": "نحفظ الطعام الجاف في الممر وننظّف الرفوف مرتين يوميًا، وهكذا تبقى الرفوف نظيفة حتى الثلاثاء."
+                "en": "We keep the dry food in the corridor and clean the shelves twice a day, and that is enough until Tuesday.",
+                "ar": "نحفظ الطعام الجاف في الممر وننظّف الأرفف مرتين يوميًا، وهذا يكفي حتى الثلاثاء."
             },
             {
                 "who": "B",

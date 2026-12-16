@@ -72,7 +72,7 @@ export const B2U19 = [
         "unit": "B2U19",
         "en": "primary",
         "pos": "صفة",
-        "sense": "first-hand, said of a source",
+        "sense": "coming straight from the people involved, not from a later account",
         "ex_en": "A primary source is the letter itself, not the book about the letter.",
         "ex_ar": "المصدر الأوّلي هو الرسالة نفسها، لا الكتاب الذي يتحدّث عنها.",
         "section": "B2U19S1",

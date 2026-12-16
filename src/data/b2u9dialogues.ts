@@ -21,8 +21,8 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "You are to keep the codes in the safe, not in the log. That is the rule, and that is administration, not paperwork.",
-                "ar": "عليك أن تحفظ الرموز في الخزنة لا في السجل. هذه هي القاعدة، وهذا هو العمل الإداري لا الورق."
+                "en": "You are to keep the codes in the safe, not in the log. That is the rule, and it is administration, not a note for the log.",
+                "ar": "عليك أن تحفظ الرموز في الخزنة، لا في السجل. هذه هي القاعدة، وهي إدارة، لا ملاحظة في السجل."
             },
             {
                 "who": "B",

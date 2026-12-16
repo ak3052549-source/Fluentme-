@@ -56,8 +56,8 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Good. Keep it coherent: lay out the slides so the eye moves left to right.",
-                "ar": "جيد. اجعليه مترابطًا: رتّب الشرائح بحيث تتحرك العين من اليسار إلى اليمين."
+                "en": "Keep it coherent: each slide should follow from the one before it.",
+                "ar": "اجعله مترابطًا: كل شريحة يجب أن تتبع التي قبلها."
             },
             {
                 "who": "A",

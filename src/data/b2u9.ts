@@ -270,7 +270,7 @@ export const B2U9 = [
         "unit": "B2U9",
         "en": "deputy",
         "pos": "اسم",
-        "sense": "the person who acts for a senior one",
+        "sense": "the person who does a manager's job while the manager is away",
         "ex_en": "The deputy signs while the manager is away.",
         "ex_ar": "النائب يوقّع في غياب المدير.",
         "section": "B2U9S4",

@@ -219,8 +219,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then you learned the important thing, which is not on any diploma.",
-                "ar": "إذن تعلّمتِ الأمر المهم، وهو ليس في أي دبلوم."
+                "en": "Then you learned something no diploma records.",
+                "ar": "إذن تعلّمت شيئًا لا يسجّله أي دبلوم."
             }
         ]
     },

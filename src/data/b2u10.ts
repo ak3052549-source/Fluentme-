@@ -248,7 +248,7 @@ export const B2U10 = [
         "unit": "B2U10",
         "en": "signpost",
         "pos": "اسم",
-        "sense": "a spoken phrase that tells the listener where you are",
+        "sense": "a spoken phrase that tells the listener which part of the talk is coming",
         "ex_en": "A signpost such as \"second point\" saves a slide.",
         "ex_ar": "إشارة لفظية مثل «النقطة الثانية» توفّر شريحة.",
         "section": "B2U10S4",

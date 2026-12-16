@@ -100,8 +100,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is the mature way to do it. I leave things unsaid to keep the peace, and I call that fitting in, which is my problem.",
-                "ar": "هذه هي الطريقة الناضجة للقيام بذلك. أترك الأمور دون قول حفاظًا على الهدوء، وأسمّي ذلك اندماجًا، وهذه مشكلتي."
+                "en": "I leave things unsaid to keep the peace and tell myself I fit in. It is not the mature answer, and that is my problem.",
+                "ar": "أترك الأمور دون أن أقولها حفاظًا على الهدوء، وأقنع نفسي أنني مندمج. هذا ليس الجواب الناضج، وهذه مشكلتي."
             },
             {
                 "who": "C",

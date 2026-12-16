@@ -244,8 +244,8 @@ export const B2U5_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Yes, and the faculty requires that a student attend at least eighty per cent.",
-                "ar": "نعم، وتشترط الكلية أن يحضر الطالب ثمانين في المئة على الأقل."
+                "en": "The faculty requires that a student attend at least eighty per cent of the sessions.",
+                "ar": "تشترط الكلية أن يحضر الطالب ثمانين في المئة من الجلسات على الأقل."
             },
             {
                 "who": "B",
