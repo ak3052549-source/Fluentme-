@@ -1,450 +1,450 @@
 {
- "unit": "U5",
- "word_clips": [
-  {
-   "file": "public/wordaudio/U5-1-slow.mp3",
-   "text": "house",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-1-natural.mp3",
-   "text": "house",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-2-slow.mp3",
-   "text": "room",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-2-natural.mp3",
-   "text": "room",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-3-slow.mp3",
-   "text": "door",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-3-natural.mp3",
-   "text": "door",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-4-slow.mp3",
-   "text": "window",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-4-natural.mp3",
-   "text": "window",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-5-slow.mp3",
-   "text": "bed",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-5-natural.mp3",
-   "text": "bed",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-6-slow.mp3",
-   "text": "chair",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-6-natural.mp3",
-   "text": "chair",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-7-slow.mp3",
-   "text": "table",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-7-natural.mp3",
-   "text": "table",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-8-slow.mp3",
-   "text": "kitchen",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-8-natural.mp3",
-   "text": "kitchen",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-9-slow.mp3",
-   "text": "bathroom",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-9-natural.mp3",
-   "text": "bathroom",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-10-slow.mp3",
-   "text": "living room",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-10-natural.mp3",
-   "text": "living room",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-11-slow.mp3",
-   "text": "bedroom",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-11-natural.mp3",
-   "text": "bedroom",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-12-slow.mp3",
-   "text": "key",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-12-natural.mp3",
-   "text": "key",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-13-slow.mp3",
-   "text": "phone",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-13-natural.mp3",
-   "text": "phone",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-14-slow.mp3",
-   "text": "light",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-14-natural.mp3",
-   "text": "light",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-15-slow.mp3",
-   "text": "clean",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-15-natural.mp3",
-   "text": "clean",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-16-slow.mp3",
-   "text": "open",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-16-natural.mp3",
-   "text": "open",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-17-slow.mp3",
-   "text": "close",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-17-natural.mp3",
-   "text": "close",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-18-slow.mp3",
-   "text": "inside",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-18-natural.mp3",
-   "text": "inside",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-19-slow.mp3",
-   "text": "outside",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-19-natural.mp3",
-   "text": "outside",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U5-20-slow.mp3",
-   "text": "where",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U5-20-natural.mp3",
-   "text": "where",
-   "voice": "Charon",
-   "speed": "natural"
-  }
- ],
- "gloss_clips": [
-  {
-   "file": "public/wordaudio/U5G-1-gloss.mp3",
-   "text": "منزل",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-2-gloss.mp3",
-   "text": "غرفة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-3-gloss.mp3",
-   "text": "باب",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-4-gloss.mp3",
-   "text": "نافذة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-5-gloss.mp3",
-   "text": "سرير",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-6-gloss.mp3",
-   "text": "كرسي",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-7-gloss.mp3",
-   "text": "طاولة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-8-gloss.mp3",
-   "text": "مطبخ",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-9-gloss.mp3",
-   "text": "حمّام",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-10-gloss.mp3",
-   "text": "غرفة المعيشة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-11-gloss.mp3",
-   "text": "غرفة النوم",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-12-gloss.mp3",
-   "text": "مفتاح",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-13-gloss.mp3",
-   "text": "هاتف",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-14-gloss.mp3",
-   "text": "ضوء",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-15-gloss.mp3",
-   "text": "ينظّف",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-16-gloss.mp3",
-   "text": "يفتح",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-17-gloss.mp3",
-   "text": "يغلق",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-18-gloss.mp3",
-   "text": "في الداخل",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-19-gloss.mp3",
-   "text": "في الخارج",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U5G-20-gloss.mp3",
-   "text": "أين",
-   "voice": "Orus"
-  }
- ],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/U5S-1-sentence.mp3",
-   "text": "My house is near the school.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-2-sentence.mp3",
-   "text": "This room is very small.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-3-sentence.mp3",
-   "text": "Please close the door.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-4-sentence.mp3",
-   "text": "Open the window, please.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-5-sentence.mp3",
-   "text": "The bed is in the bedroom.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-6-sentence.mp3",
-   "text": "Sit on the chair.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-7-sentence.mp3",
-   "text": "The keys are on the table.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-8-sentence.mp3",
-   "text": "My mother is in the kitchen.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-9-sentence.mp3",
-   "text": "Where is the bathroom?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-10-sentence.mp3",
-   "text": "We watch TV in the living room.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-11-sentence.mp3",
-   "text": "The bedroom is upstairs.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-12-sentence.mp3",
-   "text": "I lost my key.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-13-sentence.mp3",
-   "text": "My phone is on the bed.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-14-sentence.mp3",
-   "text": "Please turn on the light.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-15-sentence.mp3",
-   "text": "I clean my room on Friday.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-16-sentence.mp3",
-   "text": "Please open the window.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-17-sentence.mp3",
-   "text": "Close the door, please.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-18-sentence.mp3",
-   "text": "It's inside the bag.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-19-sentence.mp3",
-   "text": "The children are outside.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U5S-20-sentence.mp3",
-   "text": "Where is my bag?",
-   "voice": "Charon"
-  }
- ],
- "dialogues": []
+  "unit": "U5",
+  "word_clips": [
+    {
+      "file": "public/wordaudio/U5-1-slow.mp3",
+      "text": "house",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-1-natural.mp3",
+      "text": "house",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-2-slow.mp3",
+      "text": "room",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-2-natural.mp3",
+      "text": "room",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-3-slow.mp3",
+      "text": "door",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-3-natural.mp3",
+      "text": "door",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-4-slow.mp3",
+      "text": "window",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-4-natural.mp3",
+      "text": "window",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-5-slow.mp3",
+      "text": "bed",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-5-natural.mp3",
+      "text": "bed",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-6-slow.mp3",
+      "text": "chair",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-6-natural.mp3",
+      "text": "chair",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-7-slow.mp3",
+      "text": "table",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-7-natural.mp3",
+      "text": "table",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-8-slow.mp3",
+      "text": "kitchen",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-8-natural.mp3",
+      "text": "kitchen",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-9-slow.mp3",
+      "text": "bathroom",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-9-natural.mp3",
+      "text": "bathroom",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-10-slow.mp3",
+      "text": "living room",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-10-natural.mp3",
+      "text": "living room",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-11-slow.mp3",
+      "text": "bedroom",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-11-natural.mp3",
+      "text": "bedroom",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-12-slow.mp3",
+      "text": "key",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-12-natural.mp3",
+      "text": "key",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-13-slow.mp3",
+      "text": "phone",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-13-natural.mp3",
+      "text": "phone",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-14-slow.mp3",
+      "text": "light",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-14-natural.mp3",
+      "text": "light",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-15-slow.mp3",
+      "text": "clean",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-15-natural.mp3",
+      "text": "clean",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-16-slow.mp3",
+      "text": "open",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-16-natural.mp3",
+      "text": "open",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-17-slow.mp3",
+      "text": "close",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-17-natural.mp3",
+      "text": "close",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-18-slow.mp3",
+      "text": "inside",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-18-natural.mp3",
+      "text": "inside",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-19-slow.mp3",
+      "text": "outside",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-19-natural.mp3",
+      "text": "outside",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U5-20-slow.mp3",
+      "text": "where",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U5-20-natural.mp3",
+      "text": "where",
+      "voice": "af_heart",
+      "speed": "natural"
+    }
+  ],
+  "gloss_clips": [
+    {
+      "file": "public/wordaudio/U5G-1-gloss.mp3",
+      "text": "منزل",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-2-gloss.mp3",
+      "text": "غرفة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-3-gloss.mp3",
+      "text": "باب",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-4-gloss.mp3",
+      "text": "نافذة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-5-gloss.mp3",
+      "text": "سرير",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-6-gloss.mp3",
+      "text": "كرسي",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-7-gloss.mp3",
+      "text": "طاولة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-8-gloss.mp3",
+      "text": "مطبخ",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-9-gloss.mp3",
+      "text": "حمّام",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-10-gloss.mp3",
+      "text": "غرفة المعيشة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-11-gloss.mp3",
+      "text": "غرفة النوم",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-12-gloss.mp3",
+      "text": "مفتاح",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-13-gloss.mp3",
+      "text": "هاتف",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-14-gloss.mp3",
+      "text": "ضوء",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-15-gloss.mp3",
+      "text": "ينظّف",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-16-gloss.mp3",
+      "text": "يفتح",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-17-gloss.mp3",
+      "text": "يغلق",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-18-gloss.mp3",
+      "text": "في الداخل",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-19-gloss.mp3",
+      "text": "في الخارج",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U5G-20-gloss.mp3",
+      "text": "أين",
+      "voice": "Orus"
+    }
+  ],
+  "sentence_clips": [
+    {
+      "file": "public/wordaudio/U5S-1-sentence.mp3",
+      "text": "My house is near the school.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-2-sentence.mp3",
+      "text": "This room is very small.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-3-sentence.mp3",
+      "text": "Please close the door.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-4-sentence.mp3",
+      "text": "Open the window, please.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-5-sentence.mp3",
+      "text": "The bed is in the bedroom.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-6-sentence.mp3",
+      "text": "Sit on the chair.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-7-sentence.mp3",
+      "text": "The keys are on the table.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-8-sentence.mp3",
+      "text": "My mother is in the kitchen.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-9-sentence.mp3",
+      "text": "Where is the bathroom?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-10-sentence.mp3",
+      "text": "We watch TV in the living room.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-11-sentence.mp3",
+      "text": "The bedroom is upstairs.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-12-sentence.mp3",
+      "text": "I lost my key.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-13-sentence.mp3",
+      "text": "My phone is on the bed.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-14-sentence.mp3",
+      "text": "Please turn on the light.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-15-sentence.mp3",
+      "text": "I clean my room on Friday.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-16-sentence.mp3",
+      "text": "Please open the window.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-17-sentence.mp3",
+      "text": "Close the door, please.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-18-sentence.mp3",
+      "text": "It's inside the bag.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-19-sentence.mp3",
+      "text": "The children are outside.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U5S-20-sentence.mp3",
+      "text": "Where is my bag?",
+      "voice": "af_heart"
+    }
+  ],
+  "dialogues": []
 }

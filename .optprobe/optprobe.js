@@ -86764,7 +86764,7 @@ var DLG_AUDIO = {
 	D33: "/assets/D33-CpT1DynX.mp3",
 	D34: "/assets/D34-D9cgaq4H.mp3",
 	D35: "/assets/D35-b5GczcV1.mp3",
-	D36: "/assets/D36-B5W-7jV8.mp3",
+	D36: "/assets/D36-6JHtYQ08.mp3",
 	D37: "/assets/D37-B2EwmnZt.mp3",
 	D38: "/assets/D38-BtNYxD1i.mp3",
 	D39: "/assets/D39-BRMEZqqw.mp3",
