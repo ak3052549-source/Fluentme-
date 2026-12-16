@@ -161,7 +161,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The three near the door go to the clinic van, the paramedic decides who goes first, and the ambulance is already outside for the worst of them.",
-                "ar": "الثلاثة القريبون من الباب يذهبون إلى عربة العيادة، والمسعف يقرّر من يذهب أولًا، والإسعاف في الخارج بالفعل لأشدّهم."
+                "ar": "الثلاثة القريبون من الباب يذهبون إلى شاحنة العيادة، والمسعف يقرّر من يذهب أولًا، والإسعاف في الخارج بالفعل لأشدّهم."
             },
             {
                 "who": "B",

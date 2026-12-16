@@ -200,7 +200,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "One pallet arrives tomorrow, and it stays in the van until we make room.",
-                "ar": "منصة واحدة تصل غدًا، وتبقى في العربة حتى نُفرغ مكانًا."
+                "ar": "منصة واحدة تصل غدًا، وتبقى في الشاحنة حتى نُفرغ مكانًا."
             },
             {
                 "who": "C",

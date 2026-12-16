@@ -121,7 +121,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The roster has two holes on Saturday, and one of them is the van driver.",
-                "ar": "في الجدول فراغان السبت، وأحدهما سائق العربة."
+                "ar": "في الجدول فراغان السبت، وأحدهما سائق الشاحنة."
             },
             {
                 "who": "B",
@@ -221,7 +221,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Six it is. If the driver falls through, I will do the route myself, and I will ask the neighbouring pantry for their van.",
-                "ar": "السادسة إذن. وإن لم يأتِ السائق، سأغطّي الطريق بنفسي، وأطلب عربة المخزن المجاور."
+                "ar": "السادسة إذن. وإن لم يأتِ السائق، سأغطّي الطريق بنفسي، وأطلب شاحنة المخزن المجاور."
             }
         ]
     },

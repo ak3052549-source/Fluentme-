@@ -160,7 +160,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The part is not in the van. They have appointed a fitter, and we await the part for four days.",
-                "ar": "القطعة ليست في العربة. عيّنوا فنّيًا، وننتظر القطعة أربعة أيام."
+                "ar": "القطعة ليست في الشاحنة. عيّنوا فنّيًا، وننتظر القطعة أربعة أيام."
             },
             {
                 "who": "A",
