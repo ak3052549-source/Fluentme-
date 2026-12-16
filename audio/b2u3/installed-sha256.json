@@ -374,6 +374,7 @@
  },
  "B2U3-28.carrier.wav": {
   "bytes": 0,
+  "key": "5f6b20755949f31e3e20e9e04e5065da",
   "sha256": "carrier",
   "slot": "carrier",
   "text": "the word is overtime"
@@ -752,10 +753,11 @@
   "text": "A thoughtful housemate warns you before guests arrive."
  },
  "B2U3S-28-sentence.mp3": {
-  "bytes": 56886,
-  "sha256": "c69368d5db801954046ad8fd41eec97d2fec0be1005506e3c6a51d0406b00ad7",
+  "bytes": 53542,
+  "key": "cf915d45cc63ac315d8ba1cf2227d516",
+  "sha256": "02b7f1023bba73ad5b33aee7f752f185ae69c7dceb95d9758bf8cdb8c218e653",
   "slot": "sentence",
-  "text": "Overtime pays well, but it leaves no evening for the flat."
+  "text": "Overtime pays well, but it leaves me no evening at home."
  },
  "B2U3S-29-sentence.mp3": {
   "bytes": 36824,

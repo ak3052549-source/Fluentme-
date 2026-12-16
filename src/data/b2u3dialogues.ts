@@ -55,8 +55,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "That works if we shift it every Sunday. I seldom have evenings free otherwise.",
-                "ar": "هذا يناسبني إن غيّرناها كل أحد. نادرًا ما تكون أمسياتي فارغة بدون ذلك."
+                "en": "That works if we take turns every Sunday. Otherwise I seldom have a free evening.",
+                "ar": "هذا يناسبني إن تناوبنا كل أحد. وإلا فنادرًا ما تكون أمسياتي فارغة."
             },
             {
                 "who": "B",
@@ -105,8 +105,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "Then we all agree to be a little more direct and a little less offended.",
-                "ar": "إذن نتفق جميعًا على أن نكون أكثر مباشرة وأقل انفعالًا."
+                "en": "Then we all agree to be a little more direct and a little less quick to take offence.",
+                "ar": "إذن نتفق جميعًا على أن نكون أكثر مباشرة وأقل سرعة في الانفعال."
             },
             {
                 "who": "A",
@@ -144,8 +144,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I will turn it down now. I am not unwilling to change it.",
-                "ar": "سأخفضه الآن. أنا لست غير مستعد لتغييره."
+                "en": "I will turn it down now. I am happy to change it.",
+                "ar": "سأخفضه الآن. يسعدني تغييره."
             },
             {
                 "who": "A",
@@ -174,8 +174,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is reasonable, and it is not an unreasonable request.",
-                "ar": "هذا معقول، وليس طلبًا غير معقول."
+                "en": "That is reasonable. Asking for less would be unreasonable.",
+                "ar": "هذا معقول. طلب أقل من ذلك سيكون غير معقول."
             },
             {
                 "who": "A",
@@ -209,8 +209,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "So did I. Interruptions at night are easier to discuss in the morning, though.",
-                "ar": "وأنا أيضًا. لكن المقاطعات ليلًا أسهل في النقاش صباحًا."
+                "en": "So did I. A knock at night is an interruption, and it is easier to discuss in the morning.",
+                "ar": "وأنا أيضًا. الطرق ليلًا مقاطعة، وهو أسهل في النقاش صباحًا."
             },
             {
                 "who": "B",
@@ -268,8 +268,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I am not unwilling to help. I am unwilling to find out on day six.",
-                "ar": "أنا لست غير مستعد للمساعدة. أنا غير مستعد لأن أعرف في اليوم السادس."
+                "en": "I am happy to help. I am just not happy to find out on day six.",
+                "ar": "يسعدني أن أساعد. لكن لا يسعدني أن أعرف في اليوم السادس."
             },
             {
                 "who": "B",
@@ -298,8 +298,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That is the understanding I need.",
-                "ar": "هذا هو التفاهم الذي أحتاجه."
+                "en": "That is all I needed to hear.",
+                "ar": "هذا كل ما أردت سماعه."
             },
             {
                 "who": "B",
@@ -338,8 +338,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Good. A thoughtful flat is a quiet flat.",
-                "ar": "جيد. الشقة المراعية هي الشقة الهادئة."
+                "en": "Good. A thoughtful housemate keeps the flat quiet.",
+                "ar": "جيد. الشريك المراعي هو الذي يحفظ للشقة هدوءها."
             }
         ]
     }

@@ -248,8 +248,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is exactly what a famous liar would say. Everyone believed you.",
-                "ar": "هذا ما يقوله كاذب مشهور تمامًا. صدّقك الجميع."
+                "en": "That is exactly what a liar would say. Everyone believed you.",
+                "ar": "هذا ما يقوله كاذب تمامًا. صدّقك الجميع."
             },
             {
                 "who": "A",
@@ -278,8 +278,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It did. I wound up in a hospital, then in a nursery, because of one summer job, on impulse.",
-                "ar": "تغيّرت. انتهيت في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد، بدافع اللحظة."
+                "en": "It did. I wound up in a hospital, then in a nursery, because of one summer job I took on impulse.",
+                "ar": "تغيّرت. أجل. انتهيت في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد أخذته بدافع اللحظة."
             },
             {
                 "who": "A",
@@ -328,8 +328,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Some of us peaked at that defeat and never recovered.",
-                "ar": "بعضنا وصل قمّته عند تلك الهزيمة ولم يتعافَ."
+                "en": "Some of us peaked that year and never recovered.",
+                "ar": "بعضنا بلغ قمته ذلك العام ولم يتعافَ."
             },
             {
                 "who": "A",

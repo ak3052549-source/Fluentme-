@@ -304,7 +304,7 @@ export const B2U3 = [
         "en": "overtime",
         "pos": "اسم",
         "sense": "extra hours worked beyond the normal day",
-        "ex_en": "Overtime pays well, but it leaves no evening for the flat.",
+        "ex_en": "Overtime pays well, but it leaves me no evening at home.",
         "ex_ar": "ساعات العمل الإضافية تُدفع جيدًا، لكنها لا تترك مساءً للشقة.",
         "section": "B2U3S4",
         "src": "open-profile-selection"

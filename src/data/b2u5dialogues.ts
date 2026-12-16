@@ -264,8 +264,8 @@ export const B2U5_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "There is. You can join the Saturday group for those two weeks, and it is optional, not a replacement.",
-                "ar": "نعم. يمكنك الانضمام إلى مجموعة السبت في هذين الأسبوعين، وهو اختياري وليس بديلًا."
+                "en": "There is. You can join the Saturday group for those two weeks. It is a swap, not an extra session, and it is optional.",
+                "ar": "نعم. يمكنك الانضمام إلى مجموعة السبت في هذين الأسبوعين. إنه تبديل، لا جلسة إضافية، وهو اختياري."
             },
             {
                 "who": "C",

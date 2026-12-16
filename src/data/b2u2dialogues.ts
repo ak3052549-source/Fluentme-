@@ -299,7 +299,7 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Sorry. Anything else in the flat that concerns you?",
+                "en": "Sorry. Anything else in the flat you are worried about?",
                 "ar": "آسف. هل هناك شيء آخر في الشقة يقلقك؟"
             },
             {
