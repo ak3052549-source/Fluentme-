@@ -41,7 +41,7 @@ export const B2U33 = [
         "pos": "اسم",
         "sense": "the yes that has to come before the room",
         "ex_en": "Permission to open the hall came at ten, three hours after the water.",
-        "ex_ar": "جاء الإذن بفتح القاعة العاشرة، بعد الماء بثلاث ساعات.",
+        "ex_ar": "جاء الإذن بفتح القاعة في العاشرة، بعد الماء بثلاث ساعات.",
         "section": "B2U33S1",
         "src": "open-profile-selection"
     },

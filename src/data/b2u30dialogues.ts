@@ -82,7 +82,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The market has breathed on that road for sixty years.",
-                "ar": "السوق تنفّس على ذلك الطريق ستين سنة."
+                "ar": "السوق عاشت على ذلك الطريق ستين سنة."
             },
             {
                 "who": "B",

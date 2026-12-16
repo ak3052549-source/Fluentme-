@@ -250,7 +250,7 @@ export const B2U28 = [
         "pos": "صفة",
         "sense": "done the way the place has always done it",
         "ex_en": "The traditional roof is the expensive one, which is why it is rare.",
-        "ex_ar": "السقف التقليدي هو المكلف، ولهذا هو نادر.",
+        "ex_ar": "السقف التقليدي هو المكلِّف، ولهذا هو نادر.",
         "section": "B2U28S4",
         "src": "open-profile-selection"
     },

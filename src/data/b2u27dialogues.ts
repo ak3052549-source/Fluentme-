@@ -137,7 +137,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is the corner with the ladder in it.",
-                "ar": "تلك الناصية التي فيها السلّم."
+                "ar": "تلك الزاوية التي فيها السلّم."
             },
             {
                 "who": "A",

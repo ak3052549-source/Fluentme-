@@ -327,7 +327,7 @@ export const B2U24 = [
         "pos": "صفة",
         "sense": "old, said politely",
         "ex_en": "The elderly audience comes at six and the doors open at six.",
-        "ex_ar": "الجمهور المسنّ يأتي السادسة والأبواب تُفتح السادسة.",
+        "ex_ar": "الجمهور المسنّ يأتي في السادسة والأبواب تُفتح في السادسة.",
         "section": "B2U24S5",
         "src": "open-profile-selection"
     },

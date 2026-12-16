@@ -240,7 +240,7 @@ export const B2U36_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Sit down, and I will tell you what we found and what you do next.",
-                "ar": "اجلس، وسأقول لكم ما وجدناه وما تفعلونه بعد ذلك."
+                "ar": "اجلسوا، وسأقول لكم ما وجدناه وما تفعلونه بعد ذلك."
             },
             {
                 "who": "B",
@@ -345,7 +345,7 @@ export const B2U36_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then the briefing is over and the work is not.",
-                "ar": "إذن انتهى الإحاطة والعمل لم ينته."
+                "ar": "إذن انتهت الإحاطة والعمل لم ينته."
             }
         ]
     }

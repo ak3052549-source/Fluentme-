@@ -250,7 +250,7 @@ export const B2U15 = [
         "pos": "اسم",
         "sense": "the part that turns electricity into movement",
         "ex_en": "The motor turns at half the speed we asked for.",
-        "ex_ar": "الموتور يدور بنصف السرعة التي طلبناها.",
+        "ex_ar": "المحرّك الكهربائي يدور بنصف السرعة التي طلبناها.",
         "section": "B2U15S4",
         "src": "open-profile-selection"
     },
@@ -316,7 +316,7 @@ export const B2U15 = [
         "pos": "فعل",
         "sense": "replace a part with a better one",
         "ex_en": "They upgrade the motor for the export order only.",
-        "ex_ar": "يرقّون الموتور لطلب التصدير فقط.",
+        "ex_ar": "يرقّون المحرّك الكهربائي لطلب التصدير فقط.",
         "section": "B2U15S5",
         "src": "open-profile-selection"
     },

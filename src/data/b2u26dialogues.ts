@@ -295,7 +295,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You would rather walk with money than sit at home.",
-                "ar": "تفضّلين المشي بالمال على الجلوس في البيت."
+                "ar": "تفضّلين المشي وأنت تنفقين على الجلوس في البيت."
             },
             {
                 "who": "B",
@@ -330,7 +330,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I brought it, and I showed off by baking it, and nobody believed it was mine.",
-                "ar": "أحضرته، وتفاخرت بخبزه، ولم يصدّق أحد أنه من صنعي."
+                "ar": "أحضرته، وتفاخرت بخبزي، ولم يصدّق أحد أنه من صنعي."
             },
             {
                 "who": "A",

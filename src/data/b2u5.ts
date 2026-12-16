@@ -85,7 +85,7 @@ export const B2U5 = [
         "pos": "صفة",
         "sense": "allowed to apply because you meet the conditions",
         "ex_en": "Are you eligible for the reduced fee this year?",
-        "ex_ar": "هل أنت مستوفٍ للشروط للرسم المخفّض هذا العام؟",
+        "ex_ar": "هل تستوفي شروط الرسم المخفّض أم ستدفع المبلغ كاملًا؟",
         "section": "B2U5S2",
         "src": "open-profile-selection"
     },
@@ -107,7 +107,7 @@ export const B2U5 = [
         "pos": "فعل",
         "sense": "judge the level or quality of something",
         "ex_en": "They evaluate your writing before they place you in a group.",
-        "ex_ar": "يصنّفون كتابتك قبل أن يضعوك في مجموعة.",
+        "ex_ar": "يقيّمون كتابتك قبل أن يضعوك في مجموعة.",
         "section": "B2U5S2",
         "src": "open-profile-selection"
     },

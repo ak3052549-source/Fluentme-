@@ -228,7 +228,7 @@ export const B2U39 = [
         "pos": "اسم",
         "sense": "what a character holds true until the climax tests it",
         "ex_en": "The belief that his brother is honest lasts until the last twenty pages.",
-        "ex_ar": "يستمر اعتقاده أن أخاه صادق حتى العشرين صفحة الأخيرة.",
+        "ex_ar": "يستمر اعتقاده أن أخاه صادق حتى آخر عشرين صفحة.",
         "section": "B2U39S3",
         "src": "open-profile-selection"
     },

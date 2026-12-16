@@ -184,7 +184,7 @@ export const B2U8 = [
         "pos": "اسم",
         "sense": "a sheet given to people at an event",
         "ex_en": "Put the handout on every seat before the doors open.",
-        "ex_ar": "ضع الورقة الموزَّعة على كل مقعد قبل فتح الأبواب.",
+        "ex_ar": "وورقة التوزيع تُوضع على كل مقعد قبل أن يدخلوا.",
         "section": "B2U8S3",
         "src": "open-profile-selection"
     },

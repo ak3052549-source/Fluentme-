@@ -107,7 +107,7 @@ export const B2U30 = [
         "pos": "اسم",
         "sense": "the person the mark belongs to",
         "ex_en": "The voter who came at nine had read the whole document.",
-        "ex_ar": "الناخب الذي جاء التاسعة كان قد قرأ الوثيقة كلها.",
+        "ex_ar": "الناخب الذي جاء في التاسعة كان قد قرأ الوثيقة كلها.",
         "section": "B2U30S2",
         "src": "open-profile-selection"
     },
@@ -239,7 +239,7 @@ export const B2U30 = [
         "pos": "اسم",
         "sense": "the money a household pays the city each year",
         "ex_en": "The rate went up by three per cent and the bins went out every other week.",
-        "ex_ar": "ارتفعت الضريبة المحلية ثلاثة بالمئة وصار جمع القمامة كل أسبوعين.",
+        "ex_ar": "ارتفعت الضريبة المحلية بثلاثة بالمئة وصار جمع القمامة كل أسبوعين.",
         "section": "B2U30S4",
         "src": "open-profile-selection"
     },

@@ -305,7 +305,7 @@ export const B2U26 = [
         "pos": "اسم",
         "sense": "a short trip with a purpose, usually for a group",
         "ex_en": "The club outing is on Saturday, and it starts at seven, which is the problem.",
-        "ex_ar": "نزهة النادي السبت، وتبدأ السابعة، وهذه هي المشكلة.",
+        "ex_ar": "نزهة النادي السبت، وتبدأ في السابعة، وهذه هي المشكلة.",
         "section": "B2U26S5",
         "src": "open-profile-selection"
     },

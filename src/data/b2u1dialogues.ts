@@ -1,7 +1,7 @@
 export const B2U1_DIALOGUES = [
     {
         "id": "D96",
-        "title_ar": "الرسالتان والقاعة الواحدة",
+        "title_ar": "رقما القاعة",
         "title_en": "The two room numbers",
         "scene_ar": "تصل لحضور ورشة كتابة، لكن رسالتي الحجز والتذكير تذكران قاعتين مختلفتين.",
         "book_ref": "",
@@ -120,7 +120,7 @@ export const B2U1_DIALOGUES = [
     },
     {
         "id": "D97",
-        "title_ar": "دفعت ثمن طلب واحد",
+        "title_ar": "طلب واحد، دفعة واحدة",
         "title_en": "One order, one payment",
         "scene_ar": "تتصل بمتجر بعد أن تلقيت رسالة تطلب منك دفع رسوم التوصيل مرة أخرى.",
         "book_ref": "",
@@ -279,7 +279,7 @@ export const B2U1_DIALOGUES = [
     },
     {
         "id": "D98",
-        "title_ar": "إصلاح الشاحن من دون تبديل الحاسوب",
+        "title_ar": "الشاحن، لا الحاسوب",
         "title_en": "The charger, not the laptop",
         "scene_ar": "تحتاج إلى حاسوبك لدرس الغد، فتذهب إلى محل الإصلاح لمعرفة سبب توقف الشحن.",
         "book_ref": "",

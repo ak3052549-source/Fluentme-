@@ -131,7 +131,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The thunder was close enough that the dog went under the bed.",
-                "ar": "كان الرعد قريبًا حتى دخل الكلب تحت السرير."
+                "ar": "كان الرعد قريبًا بما يكفي حتى دخل الكلب تحت السرير."
             },
             {
                 "who": "B",

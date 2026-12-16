@@ -107,7 +107,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then believe the scan, because the scan does not care what you believe.",
-                "ar": "إذن صدّق الصورة، لأن الصورة لا تهمّها ما تصدّق."
+                "ar": "إذن صدّق الصورة، لأن الصورة لا يهمّها ما تصدّق."
             }
         ]
     },

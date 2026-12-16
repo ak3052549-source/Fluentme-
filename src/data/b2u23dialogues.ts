@@ -300,7 +300,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Everybody says a month. The learner was told four.",
-                "ar": "الجميع يقولون شهرًا. والمتدرّبة قيل لها أربعة."
+                "ar": "الجميع يقولون شهرًا. والمتدرّب قيل له أربعة."
             },
             {
                 "who": "B",

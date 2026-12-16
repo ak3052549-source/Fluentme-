@@ -121,7 +121,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Four pieces, and two of them are not from this frame, and the frame came out of a ruin on the coast.",
-                "ar": "أربع قطع، واثنتان منها ليست من هذا الإطار، والإطار خرج من خرائب على الساحل."
+                "ar": "أربع قطع، واثنتان منها ليستا من هذا الإطار، والإطار خرج من خرائب على الساحل."
             },
             {
                 "who": "B",

@@ -52,7 +52,7 @@ export const B2U29 = [
         "pos": "اسم",
         "sense": "the injury you get by asking too much of a muscle",
         "ex_en": "A strain is what you get when you do the right exercise one week too early.",
-        "ex_ar": "الشدّ العضلي ما تصيبه حين تؤدي التمرين الصحيح قبل أسبوع.",
+        "ex_ar": "الشدّ العضلي ما تُصاب به حين تؤدي التمرين الصحيح قبل أسبوع.",
         "section": "B2U29S1",
         "src": "open-profile-selection"
     },

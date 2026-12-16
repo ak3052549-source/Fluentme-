@@ -18,7 +18,7 @@ export const B2U22_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The post is redundant. It is not about you.",
-                "ar": "الوظيفة زائدة. الأمر ليس عنك."
+                "ar": "الوظيفة زائدة. الأمر ليس شخصيًا."
             },
             {
                 "who": "A",
@@ -157,7 +157,7 @@ export const B2U22_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is not redundancy. That is a choice.",
-                "ar": "هذا ليس زيادة في الوظائف. هذا اختيار."
+                "ar": "هذا ليس استغناءً عن عاملين. هذا اختيار."
             },
             {
                 "who": "B",
@@ -281,7 +281,7 @@ export const B2U22_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is a submission, and I am writing it down.",
-                "ar": "هذا طعن، وأنا أدوّنه."
+                "ar": "هذه إفادة، وأنا أدوّنها."
             },
             {
                 "who": "C",

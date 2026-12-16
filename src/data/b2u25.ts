@@ -195,7 +195,7 @@ export const B2U25 = [
         "pos": "اسم",
         "sense": "the storm that closes the pass",
         "ex_en": "The snowstorm closed the road at four and the sign said so at six.",
-        "ex_ar": "أغلقت العاصفة الثلجية الطريق الرابعة وقالت اللافتة ذلك السادسة.",
+        "ex_ar": "أغلقت العاصفة الثلجية الطريق في الرابعة وقالت اللافتة ذلك في السادسة.",
         "section": "B2U25S3",
         "src": "open-profile-selection"
     },
