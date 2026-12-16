@@ -6664,6 +6664,46 @@ var CORE = {
 					"who": "B",
 					"en": "Good choice. I'll bring the bread now.",
 					"ar": "اختيار جيد. سأحضر الخبز الآن."
+				},
+				{
+					"who": "B",
+					"en": "And something to drink?",
+					"ar": "وماذا للشرب؟"
+				},
+				{
+					"who": "A",
+					"en": "Orange juice, please, and an apple for the child.",
+					"ar": "عصير برتقال من فضلك، وتفاحة للطفل."
+				},
+				{
+					"who": "B",
+					"en": "The child is hungry, then.",
+					"ar": "إذن الطفل جائع."
+				},
+				{
+					"who": "A",
+					"en": "Very. He wants an egg as well, and some cheese.",
+					"ar": "جدًا. يريد بيضة أيضًا، وبعض الجبن."
+				},
+				{
+					"who": "B",
+					"en": "We have no meat today, but the soup is good.",
+					"ar": "ليس عندنا لحم اليوم، لكن الحساء جيد."
+				},
+				{
+					"who": "A",
+					"en": "Then the soup for me, and the egg for him.",
+					"ar": "إذن الحساء لي، والبيضة له."
+				},
+				{
+					"who": "B",
+					"en": "The soup is delicious. You will want it again.",
+					"ar": "الحساء لذيذ. ستطلبه مرة أخرى."
+				},
+				{
+					"who": "A",
+					"en": "We will see. And the bill, when you have a minute.",
+					"ar": "سنرى. والفاتورة، حين تجد دقيقة."
 				}
 			]
 		},
@@ -54621,8 +54661,8 @@ var U4 = [
 		"en": "fish",
 		"ar": "سمك",
 		"pos": "اسم",
-		"ex_en": "I'm sorry, but I don't eat fish.",
-		"ex_ar": "آسف، لكنني لا آكل السمك.",
+		"ex_en": "I don't eat fish, but I like the soup.",
+		"ex_ar": "لا آكل السمك، لكنني أحب الحساء.",
 		"src": "book p97",
 		"section": "U4S1"
 	},
@@ -86487,7 +86527,7 @@ var DLG_AUDIO = {
 	D11: "/assets/D11-BNPISQQ7.mp3",
 	D12: "/assets/D12-B9KzUc6Q.mp3",
 	D13: "/assets/D13-Caa-uLNF.mp3",
-	D14: "/assets/D14-DyxJJa4F.mp3",
+	D14: "/assets/D14-RAE2Jvtq.mp3",
 	D15: "/assets/D15-D0928mIs.mp3",
 	D16: "/assets/D16-DjqoX_ir.mp3",
 	D17: "/assets/D17-BsDFoHdJ.mp3",

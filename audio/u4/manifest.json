@@ -1,516 +1,516 @@
 {
- "unit": "U4",
- "word_clips": [
-  {
-   "file": "public/wordaudio/U4-1-slow.mp3",
-   "text": "bread",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-1-natural.mp3",
-   "text": "bread",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-2-slow.mp3",
-   "text": "rice",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-2-natural.mp3",
-   "text": "rice",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-3-slow.mp3",
-   "text": "meat",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-3-natural.mp3",
-   "text": "meat",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-4-slow.mp3",
-   "text": "chicken",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-4-natural.mp3",
-   "text": "chicken",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-5-slow.mp3",
-   "text": "fish",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-5-natural.mp3",
-   "text": "fish",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-6-slow.mp3",
-   "text": "egg",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-6-natural.mp3",
-   "text": "egg",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-7-slow.mp3",
-   "text": "milk",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-7-natural.mp3",
-   "text": "milk",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-8-slow.mp3",
-   "text": "cheese",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-8-natural.mp3",
-   "text": "cheese",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-9-slow.mp3",
-   "text": "water",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-9-natural.mp3",
-   "text": "water",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-10-slow.mp3",
-   "text": "tea",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-10-natural.mp3",
-   "text": "tea",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-11-slow.mp3",
-   "text": "coffee",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-11-natural.mp3",
-   "text": "coffee",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-12-slow.mp3",
-   "text": "juice",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-12-natural.mp3",
-   "text": "juice",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-13-slow.mp3",
-   "text": "apple",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-13-natural.mp3",
-   "text": "apple",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-14-slow.mp3",
-   "text": "vegetables",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-14-natural.mp3",
-   "text": "vegetables",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-15-slow.mp3",
-   "text": "soup",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-15-natural.mp3",
-   "text": "soup",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-16-slow.mp3",
-   "text": "menu",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-16-natural.mp3",
-   "text": "menu",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-17-slow.mp3",
-   "text": "order",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-17-natural.mp3",
-   "text": "order",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-18-slow.mp3",
-   "text": "eat",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-18-natural.mp3",
-   "text": "eat",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-19-slow.mp3",
-   "text": "drink",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-19-natural.mp3",
-   "text": "drink",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-20-slow.mp3",
-   "text": "hungry",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-20-natural.mp3",
-   "text": "hungry",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-21-slow.mp3",
-   "text": "delicious",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-21-natural.mp3",
-   "text": "delicious",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-22-slow.mp3",
-   "text": "bill",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-22-natural.mp3",
-   "text": "bill",
-   "voice": "Charon",
-   "speed": "natural"
-  },
-  {
-   "file": "public/wordaudio/U4-23-slow.mp3",
-   "text": "hate",
-   "voice": "Charon",
-   "speed": "slow"
-  },
-  {
-   "file": "public/wordaudio/U4-23-natural.mp3",
-   "text": "hate",
-   "voice": "Charon",
-   "speed": "natural"
-  }
- ],
- "gloss_clips": [
-  {
-   "file": "public/wordaudio/U4G-1-gloss.mp3",
-   "text": "خبز",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-2-gloss.mp3",
-   "text": "أرز",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-3-gloss.mp3",
-   "text": "لحم",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-4-gloss.mp3",
-   "text": "دجاج",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-5-gloss.mp3",
-   "text": "سمك",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-6-gloss.mp3",
-   "text": "بيضة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-7-gloss.mp3",
-   "text": "حليب",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-8-gloss.mp3",
-   "text": "جبن",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-9-gloss.mp3",
-   "text": "ماء",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-10-gloss.mp3",
-   "text": "شاي",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-11-gloss.mp3",
-   "text": "قهوة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-12-gloss.mp3",
-   "text": "عصير",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-13-gloss.mp3",
-   "text": "تفاحة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-14-gloss.mp3",
-   "text": "خضروات",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-15-gloss.mp3",
-   "text": "حساء",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-16-gloss.mp3",
-   "text": "قائمة الطعام",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-17-gloss.mp3",
-   "text": "يطلب",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-18-gloss.mp3",
-   "text": "يأكل",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-19-gloss.mp3",
-   "text": "يشرب",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-20-gloss.mp3",
-   "text": "جائع",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-21-gloss.mp3",
-   "text": "لذيذ",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-22-gloss.mp3",
-   "text": "فاتورة",
-   "voice": "Orus"
-  },
-  {
-   "file": "public/wordaudio/U4G-23-gloss.mp3",
-   "text": "يكره",
-   "voice": "Orus"
-  }
- ],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/U4S-1-sentence.mp3",
-   "text": "I buy bread every morning.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-2-sentence.mp3",
-   "text": "We eat rice with chicken.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-3-sentence.mp3",
-   "text": "I don't eat meat.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-4-sentence.mp3",
-   "text": "I'd like the chicken, please.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-5-sentence.mp3",
-   "text": "I'm sorry, but I don't eat fish.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-6-sentence.mp3",
-   "text": "I eat one egg every morning.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-7-sentence.mp3",
-   "text": "A glass of milk, please.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-8-sentence.mp3",
-   "text": "There is some cheese in the fridge.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-9-sentence.mp3",
-   "text": "I drink a lot of water in summer.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-10-sentence.mp3",
-   "text": "I drink tea after dinner.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-11-sentence.mp3",
-   "text": "Normally I drink coffee in the morning.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-12-sentence.mp3",
-   "text": "Orange juice, please.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-13-sentence.mp3",
-   "text": "I eat an apple every day.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-14-sentence.mp3",
-   "text": "I like vegetables.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-15-sentence.mp3",
-   "text": "The soup is delicious.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-16-sentence.mp3",
-   "text": "Can I see the menu, please?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-17-sentence.mp3",
-   "text": "I'd like to order now.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-18-sentence.mp3",
-   "text": "I eat breakfast at seven.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-19-sentence.mp3",
-   "text": "I drink two cups of coffee a day.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-20-sentence.mp3",
-   "text": "I'm hungry. Let's eat.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-21-sentence.mp3",
-   "text": "This cake is delicious.",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-22-sentence.mp3",
-   "text": "Can we have the bill, please?",
-   "voice": "Charon"
-  },
-  {
-   "file": "public/wordaudio/U4S-23-sentence.mp3",
-   "text": "She hates fish.",
-   "voice": "Charon"
-  }
- ],
- "dialogues": []
+  "unit": "U4",
+  "word_clips": [
+    {
+      "file": "public/wordaudio/U4-1-slow.mp3",
+      "text": "bread",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-1-natural.mp3",
+      "text": "bread",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-2-slow.mp3",
+      "text": "rice",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-2-natural.mp3",
+      "text": "rice",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-3-slow.mp3",
+      "text": "meat",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-3-natural.mp3",
+      "text": "meat",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-4-slow.mp3",
+      "text": "chicken",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-4-natural.mp3",
+      "text": "chicken",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-5-slow.mp3",
+      "text": "fish",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-5-natural.mp3",
+      "text": "fish",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-6-slow.mp3",
+      "text": "egg",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-6-natural.mp3",
+      "text": "egg",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-7-slow.mp3",
+      "text": "milk",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-7-natural.mp3",
+      "text": "milk",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-8-slow.mp3",
+      "text": "cheese",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-8-natural.mp3",
+      "text": "cheese",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-9-slow.mp3",
+      "text": "water",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-9-natural.mp3",
+      "text": "water",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-10-slow.mp3",
+      "text": "tea",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-10-natural.mp3",
+      "text": "tea",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-11-slow.mp3",
+      "text": "coffee",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-11-natural.mp3",
+      "text": "coffee",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-12-slow.mp3",
+      "text": "juice",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-12-natural.mp3",
+      "text": "juice",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-13-slow.mp3",
+      "text": "apple",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-13-natural.mp3",
+      "text": "apple",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-14-slow.mp3",
+      "text": "vegetables",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-14-natural.mp3",
+      "text": "vegetables",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-15-slow.mp3",
+      "text": "soup",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-15-natural.mp3",
+      "text": "soup",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-16-slow.mp3",
+      "text": "menu",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-16-natural.mp3",
+      "text": "menu",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-17-slow.mp3",
+      "text": "order",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-17-natural.mp3",
+      "text": "order",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-18-slow.mp3",
+      "text": "eat",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-18-natural.mp3",
+      "text": "eat",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-19-slow.mp3",
+      "text": "drink",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-19-natural.mp3",
+      "text": "drink",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-20-slow.mp3",
+      "text": "hungry",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-20-natural.mp3",
+      "text": "hungry",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-21-slow.mp3",
+      "text": "delicious",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-21-natural.mp3",
+      "text": "delicious",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-22-slow.mp3",
+      "text": "bill",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-22-natural.mp3",
+      "text": "bill",
+      "voice": "af_heart",
+      "speed": "natural"
+    },
+    {
+      "file": "public/wordaudio/U4-23-slow.mp3",
+      "text": "hate",
+      "voice": "af_heart",
+      "speed": "slow"
+    },
+    {
+      "file": "public/wordaudio/U4-23-natural.mp3",
+      "text": "hate",
+      "voice": "af_heart",
+      "speed": "natural"
+    }
+  ],
+  "gloss_clips": [
+    {
+      "file": "public/wordaudio/U4G-1-gloss.mp3",
+      "text": "خبز",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-2-gloss.mp3",
+      "text": "أرز",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-3-gloss.mp3",
+      "text": "لحم",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-4-gloss.mp3",
+      "text": "دجاج",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-5-gloss.mp3",
+      "text": "سمك",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-6-gloss.mp3",
+      "text": "بيضة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-7-gloss.mp3",
+      "text": "حليب",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-8-gloss.mp3",
+      "text": "جبن",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-9-gloss.mp3",
+      "text": "ماء",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-10-gloss.mp3",
+      "text": "شاي",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-11-gloss.mp3",
+      "text": "قهوة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-12-gloss.mp3",
+      "text": "عصير",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-13-gloss.mp3",
+      "text": "تفاحة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-14-gloss.mp3",
+      "text": "خضروات",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-15-gloss.mp3",
+      "text": "حساء",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-16-gloss.mp3",
+      "text": "قائمة الطعام",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-17-gloss.mp3",
+      "text": "يطلب",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-18-gloss.mp3",
+      "text": "يأكل",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-19-gloss.mp3",
+      "text": "يشرب",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-20-gloss.mp3",
+      "text": "جائع",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-21-gloss.mp3",
+      "text": "لذيذ",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-22-gloss.mp3",
+      "text": "فاتورة",
+      "voice": "Orus"
+    },
+    {
+      "file": "public/wordaudio/U4G-23-gloss.mp3",
+      "text": "يكره",
+      "voice": "Orus"
+    }
+  ],
+  "sentence_clips": [
+    {
+      "file": "public/wordaudio/U4S-1-sentence.mp3",
+      "text": "I buy bread every morning.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-2-sentence.mp3",
+      "text": "We eat rice with chicken.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-3-sentence.mp3",
+      "text": "I don't eat meat.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-4-sentence.mp3",
+      "text": "I'd like the chicken, please.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-5-sentence.mp3",
+      "text": "I don't eat fish, but I like the soup.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-6-sentence.mp3",
+      "text": "I eat one egg every morning.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-7-sentence.mp3",
+      "text": "A glass of milk, please.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-8-sentence.mp3",
+      "text": "There is some cheese in the fridge.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-9-sentence.mp3",
+      "text": "I drink a lot of water in summer.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-10-sentence.mp3",
+      "text": "I drink tea after dinner.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-11-sentence.mp3",
+      "text": "Normally I drink coffee in the morning.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-12-sentence.mp3",
+      "text": "Orange juice, please.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-13-sentence.mp3",
+      "text": "I eat an apple every day.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-14-sentence.mp3",
+      "text": "I like vegetables.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-15-sentence.mp3",
+      "text": "The soup is delicious.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-16-sentence.mp3",
+      "text": "Can I see the menu, please?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-17-sentence.mp3",
+      "text": "I'd like to order now.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-18-sentence.mp3",
+      "text": "I eat breakfast at seven.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-19-sentence.mp3",
+      "text": "I drink two cups of coffee a day.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-20-sentence.mp3",
+      "text": "I'm hungry. Let's eat.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-21-sentence.mp3",
+      "text": "This cake is delicious.",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-22-sentence.mp3",
+      "text": "Can we have the bill, please?",
+      "voice": "af_heart"
+    },
+    {
+      "file": "public/wordaudio/U4S-23-sentence.mp3",
+      "text": "She hates fish.",
+      "voice": "af_heart"
+    }
+  ],
+  "dialogues": []
 }

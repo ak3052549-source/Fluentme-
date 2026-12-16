@@ -6809,7 +6809,47 @@ export const CORE: any = {
                     "en": "Good choice. I'll bring the bread now.",
                     "ar": "اختيار جيد. سأحضر الخبز الآن."
                 }
-            ]
+            ,
+                    {
+                        "who": "B",
+                        "en": "And something to drink?",
+                        "ar": "وماذا للشرب؟"
+                    },
+                    {
+                        "who": "A",
+                        "en": "Orange juice, please, and an apple for the child.",
+                        "ar": "عصير برتقال من فضلك، وتفاحة للطفل."
+                    },
+                    {
+                        "who": "B",
+                        "en": "The child is hungry, then.",
+                        "ar": "إذن الطفل جائع."
+                    },
+                    {
+                        "who": "A",
+                        "en": "Very. He wants an egg as well, and some cheese.",
+                        "ar": "جدًا. يريد بيضة أيضًا، وبعض الجبن."
+                    },
+                    {
+                        "who": "B",
+                        "en": "We have no meat today, but the soup is good.",
+                        "ar": "ليس عندنا لحم اليوم، لكن الحساء جيد."
+                    },
+                    {
+                        "who": "A",
+                        "en": "Then the soup for me, and the egg for him.",
+                        "ar": "إذن الحساء لي، والبيضة له."
+                    },
+                    {
+                        "who": "B",
+                        "en": "The soup is delicious. You will want it again.",
+                        "ar": "الحساء لذيذ. ستطلبه مرة أخرى."
+                    },
+                    {
+                        "who": "A",
+                        "en": "We will see. And the bill, when you have a minute.",
+                        "ar": "سنرى. والفاتورة، حين تجد دقيقة."
+                    }]
         },
         {
             "id": "D15",

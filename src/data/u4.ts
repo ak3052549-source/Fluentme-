@@ -53,8 +53,8 @@ export const U4: any[] = [
         "en": "fish",
         "ar": "سمك",
         "pos": "اسم",
-        "ex_en": "I'm sorry, but I don't eat fish.",
-        "ex_ar": "آسف، لكنني لا آكل السمك.",
+        "ex_en": "I don't eat fish, but I like the soup.",
+        "ex_ar": "لا آكل السمك، لكنني أحب الحساء.",
         "src": "book p97",
         "section": "U4S1"
     },
