@@ -82804,7 +82804,7 @@ var LISTEN_QUESTIONS = {
 				"The plastic gear is out of stock."
 			],
 			answer: 0,
-			why: "\"And a returned unit costs us eighty. Two returns and we lose.\""
+			why: "\"And a unit that comes back costs us eighty. Two of them and we lose.\""
 		},
 		{
 			q: "How many units did they modify by hand?",
@@ -82966,7 +82966,7 @@ var LISTEN_QUESTIONS = {
 				"The tankers."
 			],
 			answer: 0,
-			why: "\"The canal loses more to the sides than to the fields.\""
+			why: "\"The canal loses more at the edges than in the fields.\""
 		}
 	],
 	D145: [
@@ -83679,7 +83679,7 @@ var LISTEN_QUESTIONS = {
 				"A sign this week and a ramp this year."
 			],
 			answer: 0,
-			why: "\"Then the door open this week and the builder this year.\""
+			why: "\"Then the door this week and the builder this year.\""
 		},
 		{
 			q: "Why does Nadia tell the manager to look at the door rather than the plan?",
@@ -84845,7 +84845,7 @@ var LISTEN_QUESTIONS = {
 				"A wider pavement only."
 			],
 			answer: 0,
-			why: "\"A car park for the station, and the road closed on Sundays so the market can breathe.\""
+			why: "\"A car park for the station, and the road closed every Sunday so the market can breathe.\""
 		},
 		{
 			q: "In Listening 1, what does Tarek say the rest of his argument is?",
@@ -84985,7 +84985,7 @@ var LISTEN_QUESTIONS = {
 				"Sore comes with a bruise; damaged does not."
 			],
 			answer: 0,
-			why: "\"Sore arrives the next day and leaves in two. Damaged arrives at once and stays.\""
+			why: "\"Sore arrives the next day and leaves in two. What is damaged arrives at once and stays.\""
 		},
 		{
 			q: "In Listening 2, what does Tarek say motivation is?",

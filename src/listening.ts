@@ -1443,7 +1443,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What was the cause of the noise at the start?", options: ["The filter was never changed.", "The motor was too small.", "The cable was loose.", "The seal was missing."], answer: 0, why: "\"The filter. It was never changed, and the pump was working against dirt.\"" },
     ],
     D140: [
-        { q: "In Listening 3, why does Dalia accept the steel gear?", options: ["A returned unit costs more than the gear does.", "The buyer asked for steel.", "Steel is lighter.", "The plastic gear is out of stock."], answer: 0, why: "\"And a returned unit costs us eighty. Two returns and we lose.\"" },
+        { q: "In Listening 3, why does Dalia accept the steel gear?", options: ["A returned unit costs more than the gear does.", "The buyer asked for steel.", "Steel is lighter.", "The plastic gear is out of stock."], answer: 0, why: "\"And a unit that comes back costs us eighty. Two of them and we lose.\"" },
         { q: "How many units did they modify by hand?", options: ["Six.", "Four.", "Thirty-four.", "Forty."], answer: 0, why: "\"Six. Four for the buyer and two we keep.\"" },
         { q: "What does Dalia decide about the short cable?", options: ["It belongs to their bench, not the design, so it stays.", "It must be replaced in every unit.", "It goes into the new mould.", "It should be written into the manual."], answer: 0, why: "\"The cable is our bench, not the design. Leave it.\"" },
     ],
@@ -1465,7 +1465,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D144: [
         { q: "In Listening 1, how much has the reservoir dropped below the model's figure?", options: ["From twenty-two per cent to eighteen.", "From eighteen to twenty-two.", "From a fifth to a tenth.", "From forty to thirty per cent."], answer: 0, why: "\"The reservoir is at eighteen per cent, and the model said twenty-two.\"" },
         { q: "Why does Adel say the ration has to change today?", options: ["The reservoir is lower than predicted.", "The council voted on it overnight.", "The tankers arrived early.", "The farmers asked for it."], answer: 0, why: "\"Then the ration has to change today, not on Sunday.\"" },
-        { q: "What does Adel say the canal loses more to?", options: ["The sides, not the fields.", "The fields, not the sides.", "The pumps.", "The tankers."], answer: 0, why: "\"The canal loses more to the sides than to the fields.\"" },
+        { q: "What does Adel say the canal loses more to?", options: ["The sides, not the fields.", "The fields, not the sides.", "The pumps.", "The tankers."], answer: 0, why: "\"The canal loses more at the edges than in the fields.\"" },
     ],
     D145: [
         { q: "In Listening 2, what does the inspector write down first?", options: ["No access to the meter room.", "A dirty tank.", "A missing meter.", "A wrong reading."], answer: 0, why: "\"Then I write it down as no access, and that is a finding.\"" },
@@ -1568,7 +1568,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What does the manager call her request?", options: ["A fair request.", "An impossible one.", "A delay.", "A condition of the rota."], answer: 0, why: "\"That is a fair request.\"" },
     ],
     D165: [
-        { q: "In Listening 1, what does Nadia ask for this week and this year?", options: ["The door open this week and the builder this year.", "The ramp this week and the door this year.", "A new plan this week and a builder this year.", "A sign this week and a ramp this year."], answer: 0, why: "\"Then the door open this week and the builder this year.\"" },
+        { q: "In Listening 1, what does Nadia ask for this week and this year?", options: ["The door open this week and the builder this year.", "The ramp this week and the door this year.", "A new plan this week and a builder this year.", "A sign this week and a ramp this year."], answer: 0, why: "\"Then the door this week and the builder this year.\"" },
         { q: "Why does Nadia tell the manager to look at the door rather than the plan?", options: ["The plan says ninety and the door measures eighty.", "The plan is out of date.", "The door has been replaced.", "The plan belongs to another building."], answer: 0, why: "\"The plan is not the door.\"" },
         { q: "What does Nadia say the one-in-eight slope is like?", options: ["A wall for one person pushing.", "A ramp for two people.", "A regulation slope.", "A stair with a handrail."], answer: 0, why: "\"That is a wall for one person pushing.\"" },
     ],
@@ -1734,7 +1734,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D183: [
         { q: "In Listening 1, how many households were told about the scheme?", options: ["Nine.", "Forty.", "Four hundred.", "Three hundred and forty."], answer: 2, why: "\"Four hundred households, and nine of them turned up.\"" },
-        { q: "In Listening 1, what is the scheme actually for?", options: ["A car park for the station and the road closed on Sundays.", "A new market hall.", "A library and a playground.", "A wider pavement only."], answer: 0, why: "\"A car park for the station, and the road closed on Sundays so the market can breathe.\"" },
+        { q: "In Listening 1, what is the scheme actually for?", options: ["A car park for the station and the road closed on Sundays.", "A new market hall.", "A library and a playground.", "A wider pavement only."], answer: 0, why: "\"A car park for the station, and the road closed every Sunday so the market can breathe.\"" },
         { q: "In Listening 1, what does Tarek say the rest of his argument is?", options: ["Budget.", "The letters.", "The wheelchair.", "The committee."], answer: 0, why: "\"It is the only one I have. The rest is budget.\"" },
     ],
     D184: [
@@ -1754,7 +1754,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D181: [
         { q: "In Listening 2, what does Tarek say a setback is?", options: ["A morning limp.", "The mobility going backwards.", "Pain after therapy.", "A missed day."], answer: 1, why: "\"A setback is when the mobility goes backwards.\"" },
-        { q: "In Listening 2, how does Tarek tell sore from damaged?", options: ["Sore arrives the next day and leaves in two; damaged arrives at once and stays.", "Sore stays for a week; damaged leaves in a day.", "Sore is in the joint; damaged is in the muscle.", "Sore comes with a bruise; damaged does not."], answer: 0, why: "\"Sore arrives the next day and leaves in two. Damaged arrives at once and stays.\"" },
+        { q: "In Listening 2, how does Tarek tell sore from damaged?", options: ["Sore arrives the next day and leaves in two; damaged arrives at once and stays.", "Sore stays for a week; damaged leaves in a day.", "Sore is in the joint; damaged is in the muscle.", "Sore comes with a bruise; damaged does not."], answer: 0, why: "\"Sore arrives the next day and leaves in two. What is damaged arrives at once and stays.\"" },
         { q: "In Listening 2, what does Tarek say motivation is?", options: ["A feeling.", "A plan.", "A reward.", "A session."], answer: 1, why: "\"Motivation is a plan. Write the six weeks on the wall and tick the days.\"" },
     ],
     D182: [

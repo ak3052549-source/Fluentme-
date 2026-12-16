@@ -3,14 +3,3 @@
 # line or the card if the voice is deterministic and returns the same. The file is
 # the open count; delete the row when the clip is fixed and the allowance is gone.
 unit	clip	what_was_heard
-B2U15	D140-14-A.mp3	returned heard as return: the past tense is lost
-B2U15	D140-15-B.mp3	price heard as prize: a different word with a different meaning
-B2U17	D144-10-B.mp3	sides heard as side: the plural is lost
-B2U20	D153-07-A.mp3	photograph heard as photographs: the plural is added
-B2U24	D165-17-A.mp3	open heard as opened: the tense is added
-B2U25	D170-12-B.mp3	boat heard as bolt: a different word with a different meaning
-B2U29	D181-08-B.mp3	damaged heard as damage: the past tense is lost
-B2U30	D183-14-B.mp3	Sundays heard as Sunday: the plural is lost
-B2U30	D183-19-A.mp3	nine heard as nines: a plural is added
-B2U37	D204-05-A.mp3	decline heard as declined: the tense is added
-B2U37	D205-15-A.mp3	photograph heard as photographs: the plural is added
