@@ -62,7 +62,7 @@ export const B2U25_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then it was repaired badly.",
-                "ar": "إذن أُصلح بسوء."
+                "ar": "إذن أُصلح على نحو سيّئ."
             },
             {
                 "who": "B",

@@ -34586,7 +34586,7 @@ var B2U25 = [
 		"pos": "ظرف",
 		"sense": "on the train or the boat",
 		"ex_en": "Everyone is aboard and nobody knows why we are not moving",
-		"ex_ar": "الجميع على المتن ولا أحد يعرف لماذا لا نتحرّك.",
+		"ex_ar": "الجميع على متن القطار ولا أحد يعرف لماذا لا نتحرّك.",
 		"section": "B2U25S1",
 		"src": "open-profile-selection"
 	},
@@ -34597,7 +34597,7 @@ var B2U25 = [
 		"pos": "اسم",
 		"sense": "the person who checks the tickets",
 		"ex_en": "The conductor walked the length of the train twice and said nothing",
-		"ex_ar": "مشى المحصّل طول القطار مرتين ولم يقل شيئًا.",
+		"ex_ar": "مشى محصّل التذاكر طول القطار مرتين ولم يقل شيئًا.",
 		"section": "B2U25S1",
 		"src": "open-profile-selection"
 	},
@@ -34740,7 +34740,7 @@ var B2U25 = [
 		"pos": "صفة",
 		"sense": "said of weather with wind and rain",
 		"ex_en": "The crossing is stormy from November, and the boat still sails",
-		"ex_ar": "العبّارة عاصفة من نوفمبر، والقارب ما زال يبحر.",
+		"ex_ar": "الرحلة البحرية عاصفة من نوفمبر، والقارب ما زال يبحر.",
 		"section": "B2U25S3",
 		"src": "open-profile-selection"
 	},
@@ -34883,7 +34883,7 @@ var B2U25 = [
 		"pos": "ظرف",
 		"sense": "the word that starts the good news",
 		"ex_en": "Fortunately the conductor knew the diversion and said so",
-		"ex_ar": "لحسن الحظ عرف المحصّل التحويلة وقال ذلك.",
+		"ex_ar": "لحسن الحظ عرف محصّل التذاكر التحويلة وقال ذلك.",
 		"section": "B2U25S5",
 		"src": "open-profile-selection"
 	},
@@ -35238,7 +35238,7 @@ var B2U25_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Then it was repaired badly.",
-				"ar": "إذن أُصلح بسوء."
+				"ar": "إذن أُصلح على نحو سيّئ."
 			},
 			{
 				"who": "B",
@@ -35526,7 +35526,7 @@ var B2U25_AR = {
 	"B2U25-1": "ناقل الحركة",
 	"B2U25-2": "ينطلق",
 	"B2U25-3": "على متن",
-	"B2U25-4": "المحصّل",
+	"B2U25-4": "محصّل التذاكر",
 	"B2U25-5": "يهتدي ويوجّه",
 	"B2U25-6": "مفقود",
 	"B2U25-7": "مفرق",
