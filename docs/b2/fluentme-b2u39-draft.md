@@ -83,3 +83,96 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
    - ar: بيعت منه أربعمئة نسخة في سنته الأولى، وسُمّي تحفة في عامه العشرين.
 33. **play out** (phrasal verb) | for events to happen to their end, often somewhere else | يتكشّف ويتداعى | The last scene plays out in the same kitchen, thirty years later.
    - ar: يتكشّف المشهد الأخير في المطبخ نفسه بعد ثلاثين سنة.
+
+### One pattern box | lead up
+**lead up** | يمهّد ويؤدي تدريجيًا إلى
+
+- Those are the chapters that lead up to the fire. | تلك هي الفصول التي تمهّد للحريق.
+- The fire leads up to nothing, which is the point. | لا يؤدي الحريق إلى شيء، وهذا هو المقصود.
+- The scenes lead up to the fire in the kitchen. | المشاهد تمهّد للحريق في المطبخ.
+- wrong: The chapters lead up the fire. | خطأ: lead up to + الحدث؛ الحرف to لازم.
+- wrong: The chapters lead up to the fire happens. | خطأ: lead up to يأخذ اسمًا أو -ing، لا جملة كاملة.
+
+### One grammar point | past perfect continuous
+**had been + -ing** is an activity already in progress before a past event, and it usually says how long or how hard.
+- I had been reading for an hour before I noticed the narrator. | كنت أقرأ منذ ساعة قبل أن أنتبه إلى الراوي.
+- She had been carrying the letter for two days before she opened it. | كانت تحمل الرسالة يومين قبل أن تفتحها.
+- wrong: I had been reading when I noticed the narrator. | خطأ: had been -ing يحتاج قبل حدث ماضٍ واضح، وfor/since يقول المدة.
+- wrong: I was been reading for an hour. | خطأ: الصيغة had been + -ing لا was been.
+
+### Listening 1 | الحبكة (20 turns)
+_Two readers on a train, arguing about a novel they have both finished and neither will give away._
+
+1. Salma: I had been reading for an hour before I noticed the narrator never names himself. | كنت أقرأ منذ ساعة قبل أن أنتبه إلى أن الراوي لا يذكر اسمه أبدًا.
+2. Tarek: The tale is told by a voice that knows more than the boy does. | الحكاية يرويها صوت يعرف أكثر مما يعرفه الصبي.
+3. Salma: The setting is a port town in the winter, and that is half of it. | مكان الحدث وزمانه بلدة ميناء في الشتاء، وهذا نصف الأمر.
+4. Tarek: From the perspective of the aunt, the same street looks dangerous. | من منظور العمة، يبدو الشارع نفسه خطيرًا.
+5. Salma: The atmosphere in the first chapter is a house waiting for news. | الجوّ في الفصل الأول بيت ينتظر خبرًا.
+6. Tarek: The genre promises a wedding, and I do not trust it. | النوع الأدبي يَعِد بزفاف، وأنا لا أثق به.
+7. Salma: The letter comes back in the last chapter and means something else. | تعود الرسالة في الفصل الأخير وتكون قد صارت تعني شيئًا آخر.
+8. Tarek: What is the motive for the brother's silence? | ما دافع صمت الأخ؟
+9. Salma: Revenge, and the book takes eleven years to admit it. | انتقام، ويستغرق الكتاب إحدى عشرة سنة ليعترف بذلك.
+10. Tarek: I had been waiting for the motive since chapter three. | كنت أنتظر الدافع منذ الفصل الثالث.
+11. Salma: The coincidence is the meeting on the ferry, and I let it pass. | المصادفة هي اللقاء في العبّارة، وقد قبلتها.
+12. Tarek: One coincidence is allowed, and the second costs the writer the reader. | مصادفة واحدة مسموح بها، والثانية تكلّف الكاتب قارئه.
+13. Salma: The conflict starts over a borrowed chair and ends over money. | يبدأ الصراع على كرسي مستعار وينتهي على المال.
+14. Tarek: Fate is the excuse the plot uses when it has no better reason. | المصير عذر تستخدمه الحبكة حين لا يكون لديها سبب أفضل.
+15. Salma: Destiny is mentioned twice in the first scene, so nobody misses it later. | يُذكر القدر مرتين في المشهد الأول حتى لا يفوته أحد لاحقًا.
+16. Tarek: The subject of the money comes up at dinner and the room goes quiet. | يُطرح موضوع المال على العشاء فيصمت الغرفة.
+17. Salma: Those are the chapters that lead up to the fire. | تلك هي الفصول التي تمهّد للحريق.
+18. Tarek: The chapters lead up to the fire, and the fire is not the climax. | الفصول تمهّد للحريق، والحريق ليس الذروة.
+19. Salma: She had been carrying the letter for two days before she opened it. | كانت تحمل الرسالة يومين قبل أن تفتحها.
+20. Tarek: So the plot is clear and the ending is not. | إذن الحبكة واضحة والنهاية ليست كذلك.
+
+### Listening 2 | الذروة (21 turns)
+_A kitchen, a dog, and two people who have both read the same chapter twice._
+
+1. Salma: His courage arrives in the third act and lasts one page. | تصل شجاعته في الفصل الثالث وتدوم صفحة واحدة.
+2. Tarek: The coward is the only one who says what the others fear. | الجبان هو الوحيد الذي يقول ما يخافه الآخرون.
+3. Salma: The cruelty is one sentence and it stays for the rest of the book. | القسوة جملة واحدة وتبقى لبقية الكتاب.
+4. Tarek: Her persistence is the only reason the middle is readable. | مثابرتها هي السبب الوحيد في أن الوسط مقروء.
+5. Salma: His determination is stated once and tested in every chapter after. | يُذكر عزمه مرة ويُختبر في كل فصل بعده.
+6. Tarek: Her faith in him is what the ending quietly takes away. | إيمانها به هو ما تنتزعه النهاية بهدوء.
+7. Salma: His belief that his brother is honest lasts twenty pages. | يستمر اعتقاده أن أخاه صادق عشرين صفحة.
+8. Tarek: I had been dreading that chapter since the reviews. | كنت أرهب ذلك الفصل منذ قراءة المراجعات.
+9. Salma: The dread is in the weather and in what nobody says. | الرهبة في الطقس وفي ما لا يقوله أحد.
+10. Tarek: The terror comes from a door that is already open. | الرعب يأتي من باب مفتوح بالفعل.
+11. Salma: The thrill of the chase lasts four pages. | تستمر إثارة المطاردة أربع صفحات.
+12. Tarek: She had been running for two pages before the dog moved. | كانت تجري صفحتين قبل أن يتحرك الكلب.
+13. Salma: The despair is worst on page two hundred. | اليأس في أسوأ حالاته في الصفحة المئتين.
+14. Tarek: His passion for the house explains every decision the family calls a mistake. | شغفه بالبيت يفسّر كل قرار تسمّيه العائلة خطأً.
+15. Salma: The grief is never named and it is in every scene. | لا يُسمّى حزن الفقد أبدًا وهو في كل مشهد.
+16. Tarek: Those scenes lead up to the fire in the kitchen. | تلك المشاهد تمهّد للحريق في المطبخ.
+17. Salma: The fire leads up to nothing, which is the point. | لا يؤدي الحريق إلى شيء، وهذا هو المقصود.
+18. Tarek: I had been expecting a rescue and the book refuses one. | كنت أتوقّع نجدة والكتاب يرفضها.
+19. Salma: That refusal is the climax, and it is quiet. | ذلك الرفض هو الذروة، وهو هادئ.
+20. Tarek: Quiet is harder than loud and the writer knows it. | الهادئ أصعب من الصاخب والكاتب يعرف ذلك.
+21. Salma: Then the last chapter has to earn it back. | إذن على الفصل الأخير أن يستعيده.
+
+### Listening 3 | النهاية (22 turns)
+_The same kitchen thirty years later, and two people writing a review they will not agree on._
+
+1. Tarek: The theme is that a promise outlives the person who made it. | الفكرة أن الوعد يبقى بعد من قطعه.
+2. Salma: The aunt states the moral and the ending contradicts her. | تقول العمة المغزى الأخلاقي وتناقضها النهاية.
+3. Tarek: One critic called it slow in October. | وصفه ناقد بأنه بطيء في أكتوبر.
+4. Salma: The same critic reread it every year after that. | وأعاد الناقد نفسه قراءته كل عام بعد ذلك.
+5. Tarek: Its popularity came from a school syllabus, not from the reviews. | جاءت شعبيته من منهج مدرسي لا من المراجعات.
+6. Salma: It sold four hundred copies and was called a masterpiece in its twentieth year. | بيعت منه أربعمئة نسخة وسُمّي تحفة في عامه العشرين.
+7. Tarek: The last scene plays out in the same kitchen, thirty years later. | يتكشّف المشهد الأخير في المطبخ نفسه بعد ثلاثين سنة.
+8. Salma: The whole ending plays out in six pages. | النهاية كلها تتكشّف في ست صفحات.
+9. Tarek: The narrator comes back to the letter on the last page. | يعود الراوي إلى الرسالة في الصفحة الأخيرة.
+10. Salma: And the setting has not changed, which is the cruelty. | ولم يتغيّر مكان الحدث وزمانه، وهذه هي القسوة.
+11. Tarek: I had been hoping for a different last line. | كنت أرجو سطرًا أخيرًا مختلفًا.
+12. Salma: The last line is the first line with one word changed. | السطر الأخير هو السطر الأول وقد تغيّرت فيه كلمة واحدة.
+13. Tarek: That is a trick, and it works. | هذه حيلة، وهي تنجح.
+14. Salma: The tale takes forty minutes to tell and two hours to argue about. | تستغرق الحكاية أربعين دقيقة في الحكي وساعتين في الجدل.
+15. Tarek: From the perspective of the brother, the ending is happy. | من منظور الأخ، النهاية سعيدة.
+16. Salma: The atmosphere of the last page is a kitchen after everybody leaves. | جوّ الصفحة الأخيرة مطبخ بعد انصراف الجميع.
+17. Tarek: The genre keeps its promise after all, but late. | النوع الأدبي يفي بوعده في النهاية، لكن متأخرًا.
+18. Salma: The motive was never revenge; it was fear. | لم يكن الدافع انتقامًا قط، بل كان خوفًا.
+19. Tarek: The conflict ends without a winner. | ينتهي الصراع بلا منتصر.
+20. Salma: We had been arguing about the ending for an hour and we still disagree. | كنا نجادل في النهاية منذ ساعة وما زلنا نختلف.
+21. Tarek: Then the book did its work. | إذن فقد فعل الكتاب عمله.
+22. Salma: Write the review before you forget the middle. | اكتب المراجعة قبل أن تنسى الوسط.
+
+### Unit exam | 13 items
