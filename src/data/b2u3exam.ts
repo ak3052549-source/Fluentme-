@@ -142,7 +142,7 @@ export const B2U3_EXAM = [
         "prompt": "In Listening 1, what do the three housemates agree about the kitchen?",
         "options": [
             "One person will clean it every day.",
-            "They will take turns, with one cooking, one cleaning and one resting, changing every Sunday.",
+            "They will take turns, with one cooking, one cleaning and one resting.",
             "They will pay someone to clean it.",
             "They will stop cooking and order food."
         ],

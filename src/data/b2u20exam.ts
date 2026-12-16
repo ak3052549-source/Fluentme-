@@ -134,15 +134,15 @@ export const B2U20_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does Mariam refuse the word \"thousands\"?",
+        "prompt": "In Listening 1, why does Mariam refuse the word thousands?",
         "options": [
-            "Four hundred were counted, and the report is the paper's own.",
+            "The reporter counted four hundred at the gate and she trusts him.",
             "The ministry refuses to comment.",
             "The crowd was smaller than forty.",
             "The editor has banned the word."
         ],
         "answer": 0,
-        "why": "\"The headline says thousands, and the story says four hundred.\"",
+        "why": "\"The headline says thousands, and the story says four hundred.\" then \"The reporter, on the ground, with a clicker, and he is a witness I would trust.\"",
         "listenIndex": 1
     },
     {

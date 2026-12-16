@@ -110,13 +110,13 @@ export const B2U40_EXAM = [
         "en": true,
         "prompt": "Which sentence uses hold in correctly?",
         "options": [
-            "He held in the bad news until the review was over.",
-            "He held the bad news in until the review was over.",
+            "He held it in until the review was over.",
+            "He held in it until the review was over.",
             "He held the bad news in it.",
             "He held the bad news in to the review was over."
         ],
-        "answer": 1,
-        "why": "The object goes between hold and in: held the bad news in."
+        "answer": 0,
+        "why": "With a pronoun object the pronoun goes between hold and in: held it in."
     },
     {
         "kind": "pattern",

@@ -148,12 +148,12 @@ export const B2U18_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what is the difference between a broken belt and a worn belt?",
+        "prompt": "In Listening 2, who pays for a damaged seal and who pays for a worn belt?",
         "options": [
-            "A broken belt is his fault and a worn belt is the machine's.",
-            "A broken belt is cheaper to replace.",
-            "A worn belt is not covered at all.",
-            "There is no difference for the guarantee."
+            "The customer pays for the seal and the guarantee covers the belt.",
+            "The guarantee covers both.",
+            "The customer pays for both.",
+            "The guarantee covers the seal only."
         ],
         "answer": 0,
         "why": "\"Because a damaged seal is your fault and a worn belt is theirs.\"",

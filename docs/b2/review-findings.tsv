@@ -190,3 +190,13 @@ b2u35	exam item 12	exam option	Exam reviewer: the key was 54 characters against 
 b2u26	exam item 11	exam item	Exam reviewer: the item asked why Mariam keeps the bowls and keyed "because the straight ones are in the cupboard", which is not a reason. Rewritten to ask what she says about them, keyed to her own line	fixed
 b2u39	exam items 11-13	exam prompt	Exam reviewer: the three listening prompts had no "In Listening N" label. Added	fixed
 b2u40	exam items 11-13	exam prompt	Exam reviewer: the three listening prompts had no "In Listening N" label. Added	fixed
+b2u3	exam item 11	exam item	Exam reviewer: option B claimed a detail the audio never gives. Rewritten to ask what the housemates agree about the kitchen, keyed to "What if we alternate: one cooks, one cleans, one rests?"	fixed
+b2u18	exam item 12	exam item	Exam reviewer: the audio contrasts a damaged seal with a worn belt, not a broken belt. Rewritten to ask who pays for which, keyed to "Because a damaged seal is your fault and a worn belt is theirs."	fixed
+b2u20	exam item 11	exam item	Exam reviewer: the key's second clause was in no line. Rewritten to ask why Mariam refuses "thousands", keyed to the two lines that answer it	fixed
+b2u40	exam item 9	exam item	Exam reviewer: "He held in the bad news" is correct with a noun object, so two options answered. Rewritten to test the pronoun position	fixed
+b2u7	exam item 5	exam item	REJECTED, needs your decision: the reviewer is right that punctual and reliable fit as well as flexible, but the gate requires a vocabulary item's prompt to be the card's own example sentence, and rewriting the prompt broke b2u29's pilot test the same way. The fix is either a new card example or a different distractor, and both change what the unit teaches, so I stopped rather than widen the check	open
+b2u21	exam item 7	exam item	REJECTED for now, same reason as b2u7 item 5: conceded and argued fit as well as pointed out, and the fix needs a new card example or a different distractor rather than a new prompt	open
+b2u23	exam item 2	exam item	REJECTED for now, same reason: junior and eager fit as well as qualified, and the prompt may not be rewritten under the pilot rule	open
+b2u29	exam item 6	exam item	REJECTED for now, same reason: sore fits as well as stiff, and the prompt may not be rewritten under the pilot rule	open
+b2u32	exam item 3	exam item	REJECTED for now, same reason: guilt fits as well as shame, and the prompt may not be rewritten under the pilot rule	open
+b2u38	exam item 3	exam item	REJECTED for now, same reason: tiring and muddy fit as well as steep, and the prompt may not be rewritten under the pilot rule	open
