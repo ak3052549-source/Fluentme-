@@ -1597,6 +1597,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does Mariam say about the hole?", options: ["The hole is the detail that helps.", "The hole means it cannot be claimed.", "The hole was not described.", "The hole makes it worthless."], answer: 0, why: "\"The hole is the detail that helps. Nobody describes the hole.\"" },
         { q: "In Listening 3, what does Salma confess?", options: ["That she took the wrong bag home.", "That she lost the glove.", "That she lied about the hole.", "That she works in the shop."], answer: 0, why: "\"I confess I also took the wrong bag home.\"" },
     ],
+    D201: [
+        { q: "In Listening 1, what does Dalia call the hazard in three flats?", options: ["The paint.", "The chip pan.", "The boiler.", "The door."], answer: 1, why: "\"The chip pan is the hazard in this building, and it is in three flats.\"" },
+        { q: "In Listening 1, what does Hany agree to do tonight?", options: ["Buy a second guard.", "Move the paint.", "Count the flats at eleven.", "Write the letter."], answer: 2, why: "\"I will step up and count the flats at eleven.\"" },
+        { q: "In Listening 1, why is the store room hazardous?", options: ["Because the paint is still there.", "Because the door is locked.", "Because the guard patrols it.", "Because it has no window."], answer: 0, why: "\"That is why the store room is hazardous and nobody has moved the paint.\"" },
+    ],
+    D202: [
+        { q: "In Listening 2, what does Rania tell Fady to yell?", options: ["The word fire.", "The floor number.", "His own name.", "The address."], answer: 1, why: "\"Then you yell, and you yell the floor number, not the word fire.\"" },
+        { q: "In Listening 2, what did the guard do before he called?", options: ["He opened the basement.", "He took the ladder.", "He cut off the gas at the meter.", "He counted the flats."], answer: 2, why: "\"The guard cut it off at the meter before he called.\"" },
+        { q: "In Listening 2, why did the woman with the dog come down?", options: ["Because of the dog.", "Because of the smoke.", "Because a neighbour carried her.", "Because the lift was working."], answer: 0, why: "\"She is on the grass, and the dog is the reason she came down.\"" },
+    ],
+    D203: [
+        { q: "In Listening 3, why does Sameh say the helmet is cracked?", options: ["Because it did its job once.", "Because it was cheap.", "Because it was old.", "Because it fell from the ladder."], answer: 0, why: "\"The helmet is cracked, which means it did its job once.\"" },
+        { q: "In Listening 3, what is the first job?", options: ["The door.", "The paint.", "The alarm.", "The debris."], answer: 3, why: "\"So the first job is the debris and the second job is the door.\"" },
+        { q: "In Listening 3, what does Sameh say the residents should be told?", options: ["That the alarm worked and the guard stepped up.", "That the building is closed.", "That the paint has gone.", "That the report is finished."], answer: 0, why: "\"Tell them the alarm worked, the stairs worked and the guard stepped up.\"" },
+    ],
     D198: [
         { q: "In Listening 1, why does Yara cook for eleven when nine are coming?", options: ["Because two always arrive without saying.", "Because the recipe is for four.", "Because Omar has no car.", "Because there is an abundance of rice."], answer: 0, why: "\"Nine, or nine and the two who always arrive.\"" },
         { q: "In Listening 1, what does Omar say about the list?", options: ["Make it from the recipes, not from memory.", "Make it at the door.", "Make it for four people.", "Make it without the meat."], answer: 0, why: "\"Then make up the list from the recipes, not from memory.\"" },
@@ -1926,6 +1941,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D196: { a: 'نادية', b: 'طارق' },
     D197: { a: 'سلمى', b: 'مريم' },
     D198: { a: 'يارا', b: 'عمر' },
+    D201: { a: 'داليا', b: 'هاني' },
+    D202: { a: 'رانيا', b: 'فادي' },
+    D203: { a: 'سامح', b: 'لبنى' },
     D199: { a: 'هدى', b: 'كريم' },
     D200: { a: 'نور', b: 'سمير' },
     D169: { a: 'رامي', b: 'سلمى' },

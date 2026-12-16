@@ -260,6 +260,12 @@ import D199Src from './assets/listen/D199.mp3';
 import D199Timing from './assets/listen/D199.json';
 import D200Src from './assets/listen/D200.mp3';
 import D200Timing from './assets/listen/D200.json';
+import D201Src from './assets/listen/D201.mp3';
+import D201Timing from './assets/listen/D201.json';
+import D202Src from './assets/listen/D202.mp3';
+import D202Timing from './assets/listen/D202.json';
+import D203Src from './assets/listen/D203.mp3';
+import D203Timing from './assets/listen/D203.json';
 import D142Src from './assets/listen/D142.mp3';
 import D142Timing from './assets/listen/D142.json';
 import D143Src from './assets/listen/D143.mp3';
@@ -389,6 +395,9 @@ export const DLG_AUDIO: Record<string, string> = {
     D198: D198Src,
     D199: D199Src,
     D200: D200Src,
+    D201: D201Src,
+    D202: D202Src,
+    D203: D203Src,
     D142: D142Src,
     D143: D143Src,
     D123: D123Src,
@@ -592,6 +601,9 @@ export const DLG_TIMING: Record<string, { duration: number; lines: { i: number; 
     D198: D198Timing,
     D199: D199Timing,
     D200: D200Timing,
+    D201: D201Timing,
+    D202: D202Timing,
+    D203: D203Timing,
     D142: D142Timing,
     D143: D143Timing,
     D123: D123Timing,

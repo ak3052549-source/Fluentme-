@@ -95,7 +95,7 @@ export const B2U36_EXAM = [
     {
         "kind": "grammar",
         "en": true,
-        "prompt": "Which sentence is correct?",
+        "prompt": "Which sentence about the lift uses in case correctly?",
         "options": [
             "Do not use the lift in case there will be a fire.",
             "Do not use the lift in case there was a fire.",
@@ -121,7 +121,7 @@ export const B2U36_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Which sentence is correct?",
+        "prompt": "Which sentence puts the object in the right place?",
         "options": [
             "Get out it now.",
             "Get it out of the box.",

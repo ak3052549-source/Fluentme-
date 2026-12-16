@@ -1,3 +1,5 @@
 unit	clip	expected	heard	shape	reason
 B2U35	B2U35-28-natural.mp3	the word is bin	The word has been.	merge-split	the carrier "the word is" and a three-letter word are heard as one phrase, "has been"; nothing is missing from the clip and the word is present
 B2U35	B2U35-28-slow.mp3	the word is bin	The word has been.	merge-split	the same merge at the slow speed: "is bin" is heard as "has been", and the clip says the word
+B2U36	B2U36-12-natural.mp3	the word is patrol	The word is petrol.	homophone	patrol and petrol share one pronunciation in the English the recogniser is trained on, and the clip says patrol
+B2U36	B2U36-12-slow.mp3	the word is patrol	The word is petrol.	homophone	the same homophone at the slow speed: the word is present and audible, and the recogniser spells it petrol

@@ -1,5 +1,6 @@
 // Three dialogues for B2U36: the alarm, the evacuation and the briefing.
-// Dalia manages, Rania and Fady are neighbours, Sameh is the officer and Loubna the chair.
+// Dalia manages the building and Hany is the resident who steps up; Rania and Fady are
+// neighbours on the stairs; Sameh is the officer and Loubna chairs the briefing.
 export const B2U36_DIALOGUES = [
     {
         "id": "D201",

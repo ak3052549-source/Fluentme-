@@ -41,7 +41,7 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 15. **yell** (verb) | to shout loud enough for the top floor to hear | يصيح | He yelled once and the whole building came out.
    - ar: صاح مرة واحدة فخرج البناء كله.
 16. **choke** (verb) | when the smoke takes the air before the fire arrives | يختنق | The smoke chokes the stairwell in the first minute.
-   - ar: الدخان يخنق السلّم في الدقيقة الأولى.
+   - ar: الدخان يجعل الناس يختنقون في السلّم في الدقيقة الأولى.
 17. **collapse** (verb) | to come down as a structure, not as a person sitting | ينهار | The roof collapsed an hour after the last person left.
    - ar: انهار السقف بعد ساعة من خروج آخر شخص.
 18. **basement** (noun) | the floor below the ground, where the smoke goes first | الطابق السفلي | The basement filled before anybody upstairs smelled anything.
@@ -197,7 +197,7 @@ Answer key is for review, not shown during the exam. The listening items refer t
    B. Keep a torch in case the lights will go out.
    C. In case the lights go out, keep a torch.
    D. Keep a torch in case the lights went out.
-8. Which sentence is correct?
+8. Which sentence about the lift uses in case correctly?
    A. Do not use the lift in case there will be a fire.
    B. Do not use the lift in case there was a fire.
    C. Do not use the lift in case there is a fire.
@@ -210,7 +210,7 @@ Answer key is for review, not shown during the exam. The listening items refer t
    B. Get out the building and stay out.
    C. Get out it before the stairs.
    D. Get out to the building.
-10. Which sentence is correct?
+10. Which sentence puts the object in the right place?
    A. Get out it now.
    B. Get it out of the box.
    C. Get out it of the box.

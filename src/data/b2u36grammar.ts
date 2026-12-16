@@ -46,14 +46,14 @@ export const B2U36_GRAMMAR = [
             },
             {
                 "kind": "choice",
-                "q": "Which sentence is correct about the lift?",
+                "q": "Which sentence is correct about the stairs?",
                 "options": [
-                    "Do not use the lift in case there will be a fire.",
-                    "Do not use the lift in case there was a fire.",
-                    "Do not use the lift in case there is a fire.",
-                    "In case there is a fire, do not use the lift."
+                    "Keep the stairs clear in case you will need them.",
+                    "Keep the stairs clear in case you needed them.",
+                    "In case you need them, keep the stairs clear.",
+                    "Keep the stairs clear in case you need them."
                 ],
-                "answer": 2,
+                "answer": 3,
                 "why": "in case + present, and it follows the instruction."
             }
         ],

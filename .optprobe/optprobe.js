@@ -44921,6 +44921,941 @@ var B2U35_AR = {
 	"B2U35-32": "حزمة",
 	"B2U35-33": "دستة"
 };
+// src/data/b2u36.ts
+var B2U36 = [
+	{
+		"id": "B2U36-1",
+		"unit": "B2U36",
+		"en": "hazard",
+		"pos": "اسم",
+		"sense": "a thing in the flat that can start a fire, and nobody has moved it",
+		"ex_en": "The chip pan is the hazard nobody writes about until it is one",
+		"ex_ar": "مقلاة الزيت هي مصدر الخطر الذي لا يكتب عنه أحد قبل أن يصبح كذلك.",
+		"section": "B2U36S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-2",
+		"unit": "B2U36",
+		"en": "hazardous",
+		"pos": "صفة",
+		"sense": "dangerous in the way that needs a sign on the door",
+		"ex_en": "The store room is hazardous and the sign has been missing since March",
+		"ex_ar": "المخزن خطير واللافتة مفقودة منذ مارس.",
+		"section": "B2U36S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-3",
+		"unit": "B2U36",
+		"en": "risky",
+		"pos": "صفة",
+		"sense": "likely to go wrong, and done anyway with a reason",
+		"ex_en": "Leaving the door open is risky in a building with one stairwell",
+		"ex_ar": "ترك الباب مفتوحًا محفوف بالمخاطر في بناء له سلّم واحد.",
+		"section": "B2U36S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-4",
+		"unit": "B2U36",
+		"en": "prevention",
+		"pos": "اسم",
+		"sense": "the work you do while nothing is burning",
+		"ex_en": "Prevention is a checklist and a person who fills it in",
+		"ex_ar": "الوقاية قائمة فحص وشخص يملؤها.",
+		"section": "B2U36S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-5",
+		"unit": "B2U36",
+		"en": "protect",
+		"pos": "فعل",
+		"sense": "to put something between the danger and the person",
+		"ex_en": "The door protects the stairwell for twenty minutes",
+		"ex_ar": "الباب يحمي السلّم عشرين دقيقة.",
+		"section": "B2U36S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-6",
+		"unit": "B2U36",
+		"en": "chip",
+		"pos": "اسم",
+		"sense": "the pan of oil that catches before anything else does",
+		"ex_en": "The chip pan went up while everybody was in the other room",
+		"ex_ar": "اشتعلت مقلاة القلي وكل الناس في الغرفة الأخرى.",
+		"section": "B2U36S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-7",
+		"unit": "B2U36",
+		"en": "step up",
+		"pos": "فعل مركب",
+		"sense": "to take the responsibility when nobody else does",
+		"ex_en": "Somebody has to step up and count the flats",
+		"ex_ar": "على أحدهم أن يتحمّل المسؤولية ويحصي الشقق.",
+		"section": "B2U36S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-8",
+		"unit": "B2U36",
+		"en": "blaze",
+		"pos": "اسم",
+		"sense": "the fire at its worst, when the smoke has a colour",
+		"ex_en": "From the street the blaze had a colour and a sound",
+		"ex_ar": "من الشارع كان للحريق المستعر لون وصوت.",
+		"section": "B2U36S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-9",
+		"unit": "B2U36",
+		"en": "flame",
+		"pos": "اسم",
+		"sense": "one tongue of it, small enough to see the shape of",
+		"ex_en": "One flame came out of the window and then the window was gone",
+		"ex_ar": "خرج لهب واحد من النافذة ثم اختفت النافذة.",
+		"section": "B2U36S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-10",
+		"unit": "B2U36",
+		"en": "spark",
+		"pos": "اسم",
+		"sense": "the smallest thing that starts everything",
+		"ex_en": "A spark from the socket was enough",
+		"ex_ar": "كانت شرارة من المقبس كافية.",
+		"section": "B2U36S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-11",
+		"unit": "B2U36",
+		"en": "melt",
+		"pos": "فعل",
+		"sense": "to go from solid to liquid under heat",
+		"ex_en": "The plastic in the hall melted before the alarm rang",
+		"ex_ar": "ذاب البلاستيك في المدخل قبل أن يرنّ الإنذار.",
+		"section": "B2U36S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-12",
+		"unit": "B2U36",
+		"en": "patrol",
+		"pos": "فعل",
+		"sense": "to walk the building looking for what is wrong",
+		"ex_en": "The guard patrols the stairs at eleven and at four",
+		"ex_ar": "يتفقد الحارس السلالم في الحادية عشرة وفي الرابعة.",
+		"section": "B2U36S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-13",
+		"unit": "B2U36",
+		"en": "break out",
+		"pos": "فعل مركب",
+		"sense": "for a fire to start, suddenly and beyond one room",
+		"ex_en": "A fire can break out in a flat nobody is using",
+		"ex_ar": "يمكن أن يندلع حريق في شقة لا يستخدمها أحد.",
+		"section": "B2U36S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-14",
+		"unit": "B2U36",
+		"en": "calmly",
+		"pos": "ظرف",
+		"sense": "in the way that keeps ten people moving down a stairwell",
+		"ex_en": "She counted the doors calmly and nobody argued",
+		"ex_ar": "أحصت الأبواب بهدوء ولم يجادل أحد.",
+		"section": "B2U36S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-15",
+		"unit": "B2U36",
+		"en": "yell",
+		"pos": "فعل",
+		"sense": "to shout loud enough for the top floor to hear",
+		"ex_en": "He yelled once and the whole building came out",
+		"ex_ar": "صاح مرة واحدة فخرج البناء كله.",
+		"section": "B2U36S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-16",
+		"unit": "B2U36",
+		"en": "choke",
+		"pos": "فعل",
+		"sense": "when the smoke takes the air before the fire arrives",
+		"ex_en": "The smoke chokes the stairwell in the first minute",
+		"ex_ar": "الدخان يجعل الناس يختنقون في السلّم في الدقيقة الأولى.",
+		"section": "B2U36S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-17",
+		"unit": "B2U36",
+		"en": "collapse",
+		"pos": "فعل",
+		"sense": "to come down as a structure, not as a person sitting",
+		"ex_en": "The roof collapsed an hour after the last person left",
+		"ex_ar": "انهار السقف بعد ساعة من خروج آخر شخص.",
+		"section": "B2U36S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-18",
+		"unit": "B2U36",
+		"en": "basement",
+		"pos": "اسم",
+		"sense": "the floor below the ground, where the smoke goes first",
+		"ex_en": "The basement filled before anybody upstairs smelled anything",
+		"ex_ar": "امتلأ الطابق السفلي قبل أن يشمّ أحد في الأعلى شيئًا.",
+		"section": "B2U36S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-19",
+		"unit": "B2U36",
+		"en": "cellar",
+		"pos": "اسم",
+		"sense": "the room under a house, usually with one door",
+		"ex_en": "The cellar has one door and no window",
+		"ex_ar": "في القبو باب واحد ولا نافذة.",
+		"section": "B2U36S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-20",
+		"unit": "B2U36",
+		"en": "cut off",
+		"pos": "فعل مركب",
+		"sense": "to stop the supply, or to be separated from the way out",
+		"ex_en": "The gas was cut off at the meter before the brigade arrived",
+		"ex_ar": "قُطع الغاز من العدّاد قبل وصول الفرقة.",
+		"section": "B2U36S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-21",
+		"unit": "B2U36",
+		"en": "firefighter",
+		"pos": "اسم",
+		"sense": "the person who goes in when everybody else goes out",
+		"ex_en": "The firefighter came out with the cat and a bag of papers",
+		"ex_ar": "خرج رجل الإطفاء بالقطة وكيس أوراق.",
+		"section": "B2U36S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-22",
+		"unit": "B2U36",
+		"en": "helmet",
+		"pos": "اسم",
+		"sense": "what protects the head from what falls",
+		"ex_en": "A helmet is the difference between a week off and a year",
+		"ex_ar": "الخوذة هي الفرق بين أسبوع راحة وسنة.",
+		"section": "B2U36S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-23",
+		"unit": "B2U36",
+		"en": "ladder",
+		"pos": "اسم",
+		"sense": "what reaches the second floor when the stairs do not",
+		"ex_en": "The ladder reached the second floor and not the third",
+		"ex_ar": "وصل السلّم إلى الطابق الثاني لا الثالث.",
+		"section": "B2U36S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-24",
+		"unit": "B2U36",
+		"en": "oxygen",
+		"pos": "اسم",
+		"sense": "what the mask gives when the air does not",
+		"ex_en": "He was given oxygen in the street and argued about it",
+		"ex_ar": "أُعطي أكسجينًا في الشارع وجادل حول ذلك.",
+		"section": "B2U36S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-25",
+		"unit": "B2U36",
+		"en": "operator",
+		"pos": "اسم",
+		"sense": "the voice at the other end of the alarm call",
+		"ex_en": "The operator kept her on the line until the door opened",
+		"ex_ar": "أبقاها موظف المقسم على الخط حتى انفتح الباب.",
+		"section": "B2U36S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-26",
+		"unit": "B2U36",
+		"en": "estate",
+		"pos": "اسم",
+		"sense": "the block and its neighbours, counted as one building to empty",
+		"ex_en": "The whole estate was out on the grass by midnight",
+		"ex_ar": "كان المجمّع السكني كله على العشب عند منتصف الليل.",
+		"section": "B2U36S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-27",
+		"unit": "B2U36",
+		"en": "ash",
+		"pos": "اسم",
+		"sense": "what is left when the fire is finished",
+		"ex_en": "The papers were ash and the desk was a shape",
+		"ex_ar": "كانت الأوراق رمادًا والمكتب مجرد شكل.",
+		"section": "B2U36S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-28",
+		"unit": "B2U36",
+		"en": "rubble",
+		"pos": "اسم",
+		"sense": "the pieces of the wall that used to be a wall",
+		"ex_en": "The rubble was cleared in two days and the argument took longer",
+		"ex_ar": "أُزيلت الأنقاض في يومين واستغرق الجدل وقتًا أطول.",
+		"section": "B2U36S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-29",
+		"unit": "B2U36",
+		"en": "debris",
+		"pos": "اسم",
+		"sense": "everything small that falls, or is left after it",
+		"ex_en": "The debris in the stairwell is what stopped people, not the fire",
+		"ex_ar": "الحطام في السلّم هو ما أوقف الناس لا الحريق.",
+		"section": "B2U36S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-30",
+		"unit": "B2U36",
+		"en": "sand",
+		"pos": "اسم",
+		"sense": "what smothers a small fire when the extinguisher is empty",
+		"ex_en": "A bucket of sand by the door is worth more than a sign",
+		"ex_ar": "دلو رمل عند الباب أغلى من لافتة.",
+		"section": "B2U36S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-31",
+		"unit": "B2U36",
+		"en": "survivor",
+		"pos": "اسم",
+		"sense": "the one who came out and can say what happened",
+		"ex_en": "The survivor gave the same account three times without changing a word",
+		"ex_ar": "أعطى الناجي الرواية نفسها ثلاث مرات دون أن يغيّر كلمة.",
+		"section": "B2U36S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U36-32",
+		"unit": "B2U36",
+		"en": "victim",
+		"pos": "اسم",
+		"sense": "the one the report is written about",
+		"ex_en": "The report names one victim and two hundred residents",
+		"ex_ar": "يذكر التقرير ضحية واحدة ومئتي ساكن.",
+		"section": "B2U36S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U36_PATTERNS = [{
+	"id": "B2U36-P1",
+	"unit": "B2U36",
+	"frame": "get out",
+	"title_ar": "يخرج",
+	"en": "Get out of the building and stay out.",
+	"ar": "اخرج من البناء وابقَ خارجًا.",
+	"when_ar": "نستخدم get out of + المكان للخروج منه، وget out وحدها تعني اخرج. ولا تأخذ get out مفعولًا: لا نقول get out the building ولا get out it. ونقول get it out of the box إذا أردنا إخراج شيء.",
+	"examples": [
+		{
+			"en": "Get out of the building and stay out.",
+			"ok": true
+		},
+		{
+			"en": "The smoke was so thick that nobody could get out.",
+			"ok": true
+		},
+		{
+			"en": "Get it out of the box before the alarm.",
+			"ok": true
+		},
+		{
+			"en": "Get out the building and stay out.",
+			"ok": false,
+			"why_ar": "نقول get out of + المكان"
+		},
+		{
+			"en": "Get out it before the stairs.",
+			"ok": false,
+			"why_ar": "get out لا تأخذ مفعولًا، ونقول get out of it"
+		}
+	]
+}];
+var B2U36_UNIT = {
+	"id": "B2U36",
+	"level": "B2",
+	"title_ar": "التصرّف عند نشوب حريق",
+	"title_en": "Describe precaution and response",
+	"goal_ar": "تتعامل مع حريق: تسمّي مصدر الخطر، وتسمع الإنذار، وتخرج بهدوء، وتقول بعدها ما فُقد ومن يحاسَب.",
+	"vocab_ids": [
+		"B2U36-1",
+		"B2U36-2",
+		"B2U36-3",
+		"B2U36-4",
+		"B2U36-5",
+		"B2U36-6",
+		"B2U36-7",
+		"B2U36-8",
+		"B2U36-9",
+		"B2U36-10",
+		"B2U36-11",
+		"B2U36-12",
+		"B2U36-13",
+		"B2U36-14",
+		"B2U36-15",
+		"B2U36-16",
+		"B2U36-17",
+		"B2U36-18",
+		"B2U36-19",
+		"B2U36-20",
+		"B2U36-21",
+		"B2U36-22",
+		"B2U36-23",
+		"B2U36-24",
+		"B2U36-25",
+		"B2U36-26",
+		"B2U36-27",
+		"B2U36-28",
+		"B2U36-29",
+		"B2U36-30",
+		"B2U36-31",
+		"B2U36-32"
+	],
+	"sections": [
+		{
+			"id": "B2U36S1",
+			"title_ar": "الوقاية",
+			"vocab_ids": [
+				"B2U36-1",
+				"B2U36-2",
+				"B2U36-3",
+				"B2U36-4",
+				"B2U36-5",
+				"B2U36-6",
+				"B2U36-7"
+			]
+		},
+		{
+			"id": "B2U36S2",
+			"title_ar": "الإنذار",
+			"vocab_ids": [
+				"B2U36-8",
+				"B2U36-9",
+				"B2U36-10",
+				"B2U36-11",
+				"B2U36-12",
+				"B2U36-13"
+			]
+		},
+		{
+			"id": "B2U36S3",
+			"title_ar": "الإخلاء",
+			"vocab_ids": [
+				"B2U36-14",
+				"B2U36-15",
+				"B2U36-16",
+				"B2U36-17",
+				"B2U36-18",
+				"B2U36-19",
+				"B2U36-20"
+			]
+		},
+		{
+			"id": "B2U36S4",
+			"title_ar": "الفريق",
+			"vocab_ids": [
+				"B2U36-21",
+				"B2U36-22",
+				"B2U36-23",
+				"B2U36-24",
+				"B2U36-25",
+				"B2U36-26"
+			]
+		},
+		{
+			"id": "B2U36S5",
+			"title_ar": "البقايا",
+			"vocab_ids": [
+				"B2U36-27",
+				"B2U36-28",
+				"B2U36-29",
+				"B2U36-30",
+				"B2U36-31",
+				"B2U36-32"
+			]
+		}
+	]
+};
+// src/data/b2u36grammar.ts
+var B2U36_GRAMMAR = [{
+	"id": "B2G36",
+	"unit": "B2U36",
+	"level": "B2",
+	"order": 133,
+	"guide_before_practice": true,
+	"title_ar": "in case + مضارع",
+	"title_en": "in case + present clause",
+	"rule_ar": "نستخدم in case + جملة بالمضارع للاحتياط: نفعل شيئًا لأن شيئًا قد يحدث. ولا نستخدم will بعد in case. وتأتي in case بعد الأمر أو الفعل الرئيسي، لا قبله. وهي ليست if: مع if ننتظر الحدث، ومع in case نستعد له.",
+	"forms": [
+		{
+			"label": "الاحتياط",
+			"example": "Keep a torch by the door in case the lights go out."
+		},
+		{
+			"label": "النهي مع الاحتياط",
+			"example": "Do not use the lift in case there is a fire."
+		},
+		{
+			"label": "الاستعداد للخروج",
+			"example": "Leave the keys by the door in case you have to run."
+		}
+	],
+	"examples": [
+		"Keep a torch by the door in case the lights go out.",
+		"Do not use the lift in case there is a fire.",
+		"Leave the keys by the door in case you have to run."
+	],
+	"example": "Keep a torch by the door in case the lights go out. / Do not use the lift in case there is a fire. / Leave the keys by the door in case you have to run.",
+	"common_mistake_ar": "الخطأ|\nKeep a torch in case the lights will go out.\nالصواب|\nKeep a torch in case the lights go out.\n",
+	"words_used": [],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence is correct about the keys?",
+		"options": [
+			"Leave the keys by the door in case you need them.",
+			"Leave the keys by the door in case you will need them.",
+			"In case you need them, leave the keys by the door.",
+			"Leave the keys by the door in case you needed them."
+		],
+		"answer": 0,
+		"why": "in case takes the present, and it follows the instruction."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence is correct about the stairs?",
+		"options": [
+			"Keep the stairs clear in case you will need them.",
+			"Keep the stairs clear in case you needed them.",
+			"In case you need them, keep the stairs clear.",
+			"Keep the stairs clear in case you need them."
+		],
+		"answer": 3,
+		"why": "in case + present, and it follows the instruction."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u36dialogues.ts
+var B2U36_DIALOGUES = [
+	{
+		"id": "D201",
+		"title_ar": "الإنذار",
+		"title_en": "The alarm",
+		"scene_ar": "الاثنين مساءً، مدخل الطابق الأرضي، ومديرة تسأل منذ سنة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The chip pan is the hazard in this building, and it is in three flats.",
+				"ar": "مقلاة القلي هي مصدر الخطر في هذا البناء، وهي في ثلاث شقق."
+			},
+			{
+				"who": "B",
+				"en": "Three flats and one stairwell.",
+				"ar": "ثلاث شقق وسلّم واحد."
+			},
+			{
+				"who": "A",
+				"en": "That is why the store room is hazardous and nobody has moved the paint.",
+				"ar": "لهذا المخزن خطير ولم ينقل أحد الدهان."
+			},
+			{
+				"who": "B",
+				"en": "Keeping paint next to the boiler is risky and everybody knows it.",
+				"ar": "ترك الدهان بجوار السخّان محفوف بالمخاطر والجميع يعرف ذلك."
+			},
+			{
+				"who": "A",
+				"en": "Prevention here is one inspection a month and a name on the sheet.",
+				"ar": "الوقاية هنا فحص واحد في الشهر واسم على الورقة."
+			},
+			{
+				"who": "B",
+				"en": "And the door at the bottom protects the stairs for twenty minutes.",
+				"ar": "والباب في الأسفل يحمي السلالم عشرين دقيقة."
+			},
+			{
+				"who": "A",
+				"en": "Twenty minutes is the whole plan, so somebody has to step up tonight.",
+				"ar": "عشرون دقيقة هي الخطة كلها، فعلى أحدهم أن يتحمّل المسؤولية الليلة."
+			},
+			{
+				"who": "B",
+				"en": "I will step up and count the flats at eleven.",
+				"ar": "سأتحمّل المسؤولية وأحصي الشقق في الحادية عشرة."
+			},
+			{
+				"who": "A",
+				"en": "A blaze in the basement would take the stairs before the alarm.",
+				"ar": "حريق مستعر في الطابق السفلي سيأخذ السلالم قبل الإنذار."
+			},
+			{
+				"who": "B",
+				"en": "I saw one flame under the door last winter and said nothing.",
+				"ar": "رأيت لهبًا واحدًا تحت الباب الشتاء الماضي ولم أقل شيئًا."
+			},
+			{
+				"who": "A",
+				"en": "One spark is all it takes in a room full of paint.",
+				"ar": "شرارة واحدة تكفي في غرفة مليئة بالدهان."
+			},
+			{
+				"who": "B",
+				"en": "The plastic by the meter melted and nobody replaced it.",
+				"ar": "ذاب البلاستيك عند العدّاد ولم يستبدله أحد."
+			},
+			{
+				"who": "A",
+				"en": "The guard patrols at eleven and at four, and that is not a patrol.",
+				"ar": "الحارس يتفقد في الحادية عشرة وفي الرابعة، وهذا ليس تفقدًا."
+			},
+			{
+				"who": "B",
+				"en": "Then we ask for a second guard before something breaks out.",
+				"ar": "إذن نطلب حارسًا ثانيًا قبل أن يندلع شيء."
+			},
+			{
+				"who": "A",
+				"en": "A fire can break out in a flat nobody is using.",
+				"ar": "يمكن أن يندلع حريق في شقة لا يستخدمها أحد."
+			},
+			{
+				"who": "B",
+				"en": "That is the sentence I want in the letter.",
+				"ar": "هذه هي الجملة التي أريدها في الرسالة."
+			},
+			{
+				"who": "A",
+				"en": "Then come to the meeting on Thursday and say it yourself.",
+				"ar": "إذن تعال إلى اجتماع الخميس وقلها بنفسك."
+			},
+			{
+				"who": "B",
+				"en": "I will come, and I will bring the photograph of the melted plastic.",
+				"ar": "سآتي، وسأحضر صورة البلاستيك الذائب."
+			},
+			{
+				"who": "A",
+				"en": "Bring the photograph and leave the argument at home.",
+				"ar": "أحضر الصورة واترك الجدل في البيت."
+			},
+			{
+				"who": "B",
+				"en": "The argument is the only thing here that has never caught fire.",
+				"ar": "الجدل هو الشيء الوحيد هنا الذي لم يشتعل قط."
+			}
+		]
+	},
+	{
+		"id": "D202",
+		"title_ar": "الإخلاء",
+		"title_en": "The evacuation",
+		"scene_ar": "الثلاثاء الثانية صباحًا، سلّم مليء بالدخان، وجاران لا يرى أحدهما الآخر.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Out, and do not stop for the coat.",
+				"ar": "اخرج، ولا تتوقف من أجل المعطف."
+			},
+			{
+				"who": "B",
+				"en": "The stairs are full and the smoke is already there.",
+				"ar": "السلالم ممتلئة والدخان هناك بالفعل."
+			},
+			{
+				"who": "A",
+				"en": "Then walk down calmly and keep one hand on the rail.",
+				"ar": "إذن انزل بهدوء وأبقِ يدًا على الدرابزين."
+			},
+			{
+				"who": "B",
+				"en": "Nobody walks calmly when somebody is yelling.",
+				"ar": "لا أحد ينزل بهدوء حين يصيح أحدهم."
+			},
+			{
+				"who": "A",
+				"en": "Then you yell, and you yell the floor number, not the word fire.",
+				"ar": "إذن أنت تصيح، وتصيح رقم الطابق لا كلمة حريق."
+			},
+			{
+				"who": "B",
+				"en": "The smoke chokes the stairwell in the first minute.",
+				"ar": "الدخان يخنق السلّم في الدقيقة الأولى."
+			},
+			{
+				"who": "A",
+				"en": "Which is why the door at the bottom is shut.",
+				"ar": "ولهذا الباب في الأسفل مغلق."
+			},
+			{
+				"who": "B",
+				"en": "If the floor above collapses, the stairs go with it.",
+				"ar": "إن انهار الطابق الأعلى ذهبت السلالم معه."
+			},
+			{
+				"who": "A",
+				"en": "It will not collapse in ten minutes, and we need ten minutes.",
+				"ar": "لن ينهار في عشر دقائق، ونحن نحتاج عشر دقائق."
+			},
+			{
+				"who": "B",
+				"en": "The basement is where the smoke started.",
+				"ar": "الطابق السفلي هو حيث بدأ الدخان."
+			},
+			{
+				"who": "A",
+				"en": "The basement and the cellar both, and they share a door.",
+				"ar": "الطابق السفلي والقبو كلاهما، ويتشاركان بابًا واحدًا."
+			},
+			{
+				"who": "B",
+				"en": "Has anyone cut off the gas?",
+				"ar": "هل قطع أحد الغاز؟"
+			},
+			{
+				"who": "A",
+				"en": "The guard cut it off at the meter before he called.",
+				"ar": "قطعه الحارس من العدّاد قبل أن يتصل."
+			},
+			{
+				"who": "B",
+				"en": "Here is the firefighter, and he wants everybody on the grass.",
+				"ar": "ها هو رجل الإطفاء، ويريد الجميع على العشب."
+			},
+			{
+				"who": "A",
+				"en": "Then everybody on the grass, and nobody back in for a bag.",
+				"ar": "إذن الجميع على العشب، ولا أحد يعود من أجل حقيبة."
+			},
+			{
+				"who": "B",
+				"en": "The ladder is going up to the third floor.",
+				"ar": "السلّم يرتفع إلى الطابق الثالث."
+			},
+			{
+				"who": "A",
+				"en": "The ladder reaches the second and the third is by the stairs.",
+				"ar": "السلّم يصل إلى الثاني والثالث عن طريق السلالم."
+			},
+			{
+				"who": "B",
+				"en": "There is a man at the window who needs oxygen.",
+				"ar": "هناك رجل عند النافذة يحتاج أكسجينًا."
+			},
+			{
+				"who": "A",
+				"en": "The firefighter is already on the ladder with a mask.",
+				"ar": "رجل الإطفاء على السلّم بالفعل ومعه قناع."
+			},
+			{
+				"who": "B",
+				"en": "And the woman with the dog?",
+				"ar": "والمرأة مع الكلب؟"
+			},
+			{
+				"who": "A",
+				"en": "She is on the grass, and the dog is the reason she came down.",
+				"ar": "هي على العشب، والكلب هو سبب نزولها."
+			},
+			{
+				"who": "B",
+				"en": "Then the building is empty and the night is not over.",
+				"ar": "إذن البناء فارغ والليلة لم تنته."
+			}
+		]
+	},
+	{
+		"id": "D203",
+		"title_ar": "الإحاطة",
+		"title_en": "The briefing",
+		"scene_ar": "الأربعاء صباحًا، قاعة مجتمع، والضابط الذي دخل أولًا.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Sit down, and I will tell you what we found and what you do next.",
+				"ar": "اجلس، وسأقول لكم ما وجدناه وما تفعلونه بعد ذلك."
+			},
+			{
+				"who": "B",
+				"en": "Start with the helmet on the table.",
+				"ar": "ابدأ بالخوذة على الطاولة."
+			},
+			{
+				"who": "A",
+				"en": "The helmet is cracked, which means it did its job once.",
+				"ar": "الخوذة مشقوقة، وهذا يعني أنها أدّت عملها مرة."
+			},
+			{
+				"who": "B",
+				"en": "And the operator?",
+				"ar": "والموظف في المقسم؟"
+			},
+			{
+				"who": "A",
+				"en": "The operator kept the line open for eleven minutes and that is why nobody ran.",
+				"ar": "أبقى موظف المقسم الخط مفتوحًا إحدى عشرة دقيقة ولهذا لم يجرِ أحد."
+			},
+			{
+				"who": "B",
+				"en": "The estate was out on the grass in six minutes.",
+				"ar": "كان المجمّع السكني على العشب في ست دقائق."
+			},
+			{
+				"who": "A",
+				"en": "Six minutes for two hundred people is a good number.",
+				"ar": "ست دقائق لمئتي شخص رقم جيد."
+			},
+			{
+				"who": "B",
+				"en": "And the flat itself?",
+				"ar": "والشقة نفسها؟"
+			},
+			{
+				"who": "A",
+				"en": "The papers are ash and the walls are standing.",
+				"ar": "الأوراق رماد والجدران قائمة."
+			},
+			{
+				"who": "B",
+				"en": "The rubble in the corridor is what stopped people, not the fire.",
+				"ar": "الأنقاض في الممر هي ما أوقف الناس لا الحريق."
+			},
+			{
+				"who": "A",
+				"en": "So the first job is the debris and the second job is the door.",
+				"ar": "إذن المهمة الأولى الحطام والمهمة الثانية الباب."
+			},
+			{
+				"who": "B",
+				"en": "There was a bucket of sand by the lift and nobody used it.",
+				"ar": "كان دلو رمل عند المصعد ولم يستخدمه أحد."
+			},
+			{
+				"who": "A",
+				"en": "Sand works on a chip pan and not on a wall of paint.",
+				"ar": "الرمل ينفع في مقلاة القلي لا في جدار دهان."
+			},
+			{
+				"who": "B",
+				"en": "The survivor gave the same account three times.",
+				"ar": "أعطى الناجي الرواية نفسها ثلاث مرات."
+			},
+			{
+				"who": "A",
+				"en": "Three times without changing a word is an account I can use.",
+				"ar": "ثلاث مرات دون تغيير كلمة رواية أستطيع استخدامها."
+			},
+			{
+				"who": "B",
+				"en": "The report names one victim, and she was on the third floor.",
+				"ar": "يذكر التقرير ضحية واحدة، وكانت في الطابق الثالث."
+			},
+			{
+				"who": "A",
+				"en": "One victim is one too many and it is also one flat.",
+				"ar": "ضحية واحدة أكثر من اللازم، وهي أيضًا شقة واحدة."
+			},
+			{
+				"who": "B",
+				"en": "What do we tell the residents tonight?",
+				"ar": "وماذا نقول للسكان الليلة؟"
+			},
+			{
+				"who": "A",
+				"en": "Tell them the alarm worked, the stairs worked and the guard stepped up.",
+				"ar": "قل لهم إن الإنذار عمل والسلالم عملت والحارس تحمّل المسؤولية."
+			},
+			{
+				"who": "B",
+				"en": "And in case it happens again?",
+				"ar": "وتحسبًا لتكراره؟"
+			},
+			{
+				"who": "A",
+				"en": "In case it happens again, the door stays shut and the paint leaves the basement.",
+				"ar": "تحسبًا لتكراره، يبقى الباب مغلقًا ويخرج الدهان من الطابق السفلي."
+			},
+			{
+				"who": "B",
+				"en": "Then the briefing is over and the work is not.",
+				"ar": "إذن انتهى الإحاطة والعمل لم ينته."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u36.ts
+var B2U36_AR = {
+	"B2U36-1": "مصدر خطر",
+	"B2U36-2": "خطير",
+	"B2U36-3": "محفوف بالمخاطر",
+	"B2U36-4": "وقاية",
+	"B2U36-5": "يحمي",
+	"B2U36-6": "مقلاة القلي",
+	"B2U36-7": "يتحمّل المسؤولية",
+	"B2U36-8": "حريق مستعر",
+	"B2U36-9": "لهب",
+	"B2U36-10": "شرارة",
+	"B2U36-11": "يذوب",
+	"B2U36-12": "يتفقد",
+	"B2U36-13": "يندلع",
+	"B2U36-14": "بهدوء",
+	"B2U36-15": "يصيح",
+	"B2U36-16": "يختنق",
+	"B2U36-17": "ينهار",
+	"B2U36-18": "الطابق السفلي",
+	"B2U36-19": "قبو",
+	"B2U36-20": "يقطع",
+	"B2U36-21": "رجل إطفاء",
+	"B2U36-22": "خوذة",
+	"B2U36-23": "سلّم",
+	"B2U36-24": "أكسجين",
+	"B2U36-25": "موظف المقسم",
+	"B2U36-26": "مجمّع سكني",
+	"B2U36-27": "رماد",
+	"B2U36-28": "أنقاض",
+	"B2U36-29": "حطام",
+	"B2U36-30": "رمل",
+	"B2U36-31": "ناجٍ",
+	"B2U36-32": "ضحية"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -72648,7 +73583,8 @@ var UNITS = [
 	B2U32,
 	B2U33,
 	B2U34,
-	B2U35
+	B2U35,
+	B2U36
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -72699,7 +73635,8 @@ var AR_FILES = {
 	B2U32: B2U32_AR,
 	B2U33: B2U33_AR,
 	B2U34: B2U34_AR,
-	B2U35: B2U35_AR
+	B2U35: B2U35_AR,
+	B2U36: B2U36_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -72761,7 +73698,8 @@ var D = {
 		B2U32_UNIT,
 		B2U33_UNIT,
 		B2U34_UNIT,
-		B2U35_UNIT
+		B2U35_UNIT,
+		B2U36_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -72816,7 +73754,8 @@ var D = {
 		...B2U32_GRAMMAR,
 		...B2U33_GRAMMAR,
 		...B2U34_GRAMMAR,
-		...B2U35_GRAMMAR
+		...B2U35_GRAMMAR,
+		...B2U36_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -72871,7 +73810,8 @@ var D = {
 		...B2U32_DIALOGUES,
 		...B2U33_DIALOGUES,
 		...B2U34_DIALOGUES,
-		...B2U35_DIALOGUES
+		...B2U35_DIALOGUES,
+		...B2U36_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -72926,7 +73866,8 @@ var D = {
 		...B2U32_PATTERNS,
 		...B2U33_PATTERNS,
 		...B2U34_PATTERNS,
-		...B2U35_PATTERNS
+		...B2U35_PATTERNS,
+		...B2U36_PATTERNS
 	]
 };
 // src/ar.ts
@@ -79060,6 +80001,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"I confess I also took the wrong bag home.\""
 		}
 	],
+	D201: [
+		{
+			q: "In Listening 1, what does Dalia call the hazard in three flats?",
+			options: [
+				"The paint.",
+				"The chip pan.",
+				"The boiler.",
+				"The door."
+			],
+			answer: 1,
+			why: "\"The chip pan is the hazard in this building, and it is in three flats.\""
+		},
+		{
+			q: "In Listening 1, what does Hany agree to do tonight?",
+			options: [
+				"Buy a second guard.",
+				"Move the paint.",
+				"Count the flats at eleven.",
+				"Write the letter."
+			],
+			answer: 2,
+			why: "\"I will step up and count the flats at eleven.\""
+		},
+		{
+			q: "In Listening 1, why is the store room hazardous?",
+			options: [
+				"Because the paint is still there.",
+				"Because the door is locked.",
+				"Because the guard patrols it.",
+				"Because it has no window."
+			],
+			answer: 0,
+			why: "\"That is why the store room is hazardous and nobody has moved the paint.\""
+		}
+	],
+	D202: [
+		{
+			q: "In Listening 2, what does Rania tell Fady to yell?",
+			options: [
+				"The word fire.",
+				"The floor number.",
+				"His own name.",
+				"The address."
+			],
+			answer: 1,
+			why: "\"Then you yell, and you yell the floor number, not the word fire.\""
+		},
+		{
+			q: "In Listening 2, what did the guard do before he called?",
+			options: [
+				"He opened the basement.",
+				"He took the ladder.",
+				"He cut off the gas at the meter.",
+				"He counted the flats."
+			],
+			answer: 2,
+			why: "\"The guard cut it off at the meter before he called.\""
+		},
+		{
+			q: "In Listening 2, why did the woman with the dog come down?",
+			options: [
+				"Because of the dog.",
+				"Because of the smoke.",
+				"Because a neighbour carried her.",
+				"Because the lift was working."
+			],
+			answer: 0,
+			why: "\"She is on the grass, and the dog is the reason she came down.\""
+		}
+	],
+	D203: [
+		{
+			q: "In Listening 3, why does Sameh say the helmet is cracked?",
+			options: [
+				"Because it did its job once.",
+				"Because it was cheap.",
+				"Because it was old.",
+				"Because it fell from the ladder."
+			],
+			answer: 0,
+			why: "\"The helmet is cracked, which means it did its job once.\""
+		},
+		{
+			q: "In Listening 3, what is the first job?",
+			options: [
+				"The door.",
+				"The paint.",
+				"The alarm.",
+				"The debris."
+			],
+			answer: 3,
+			why: "\"So the first job is the debris and the second job is the door.\""
+		},
+		{
+			q: "In Listening 3, what does Sameh say the residents should be told?",
+			options: [
+				"That the alarm worked and the guard stepped up.",
+				"That the building is closed.",
+				"That the paint has gone.",
+				"That the report is finished."
+			],
+			answer: 0,
+			why: "\"Tell them the alarm worked, the stairs worked and the guard stepped up.\""
+		}
+	],
 	D198: [
 		{
 			q: "In Listening 1, why does Yara cook for eleven when nine are coming?",
@@ -80812,6 +81858,18 @@ var LISTEN_ROLES = {
 		a: "يارا",
 		b: "عمر"
 	},
+	D201: {
+		a: "داليا",
+		b: "هاني"
+	},
+	D202: {
+		a: "رانيا",
+		b: "فادي"
+	},
+	D203: {
+		a: "سامح",
+		b: "لبنى"
+	},
 	D199: {
 		a: "هدى",
 		b: "كريم"
@@ -81032,6 +82090,9 @@ var DLG_AUDIO = {
 	D198: "/assets/D198-BgjepMQ2.mp3",
 	D199: "/assets/D199-BETSauRw.mp3",
 	D200: "/assets/D200-CmUQRN99.mp3",
+	D201: "/assets/D201-BDAsGPNG.mp3",
+	D202: "/assets/D202-iG9_OdmG.mp3",
+	D203: "/assets/D203-DRx6XoT8.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -87439,6 +88500,181 @@ var B2U35_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u36exam.ts
+var B2U36_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ pan is the hazard in three flats.",
+		"options": [
+			"chip",
+			"sand",
+			"ash",
+			"debris"
+		],
+		"answer": 0,
+		"why": "The chip pan is the hazard in this building, and it is in three flats."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Keeping paint next to the boiler is ___.",
+		"options": [
+			"risky",
+			"calm",
+			"dry",
+			"quiet"
+		],
+		"answer": 0,
+		"why": "Keeping paint next to the boiler is risky and everybody knows it."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "One ___ is all it takes in a room full of paint.",
+		"options": [
+			"ladder",
+			"spark",
+			"helmet",
+			"operator"
+		],
+		"answer": 1,
+		"why": "One spark is all it takes in a room full of paint."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The smoke ___ the stairwell in the first minute.",
+		"options": [
+			"melts",
+			"chokes",
+			"collapses",
+			"patrols"
+		],
+		"answer": 1,
+		"why": "The smoke chokes the stairwell in the first minute."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ kept the line open for eleven minutes.",
+		"options": [
+			"victim",
+			"survivor",
+			"operator",
+			"firefighter"
+		],
+		"answer": 2,
+		"why": "The operator kept the line open for eleven minutes and that is why nobody ran."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The papers were ___ and the walls were standing.",
+		"options": [
+			"ash",
+			"rubble",
+			"debris",
+			"sand"
+		],
+		"answer": 0,
+		"why": "The papers are ash and the walls are standing."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses in case correctly?",
+		"options": [
+			"Keep a torch by the door in case the lights go out.",
+			"Keep a torch in case the lights will go out.",
+			"In case the lights go out, keep a torch.",
+			"Keep a torch in case the lights went out."
+		],
+		"answer": 0,
+		"why": "in case takes the present, and it follows the instruction."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence about the lift uses in case correctly?",
+		"options": [
+			"Do not use the lift in case there will be a fire.",
+			"Do not use the lift in case there was a fire.",
+			"Do not use the lift in case there is a fire.",
+			"In case there is a fire, do not use the lift."
+		],
+		"answer": 2,
+		"why": "in case + present, and it follows the instruction."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses get out correctly?",
+		"options": [
+			"Get out of the building and stay out.",
+			"Get out the building and stay out.",
+			"Get out it before the stairs.",
+			"Get out to the building."
+		],
+		"answer": 0,
+		"why": "get out of + place, and get out takes no object."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence puts the object in the right place?",
+		"options": [
+			"Get out it now.",
+			"Get it out of the box.",
+			"Get out it of the box.",
+			"Out get it."
+		],
+		"answer": 1,
+		"why": "To remove a thing, get it out of + place."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, what does Dalia call the hazard in three flats?",
+		"options": [
+			"The paint.",
+			"The chip pan.",
+			"The boiler.",
+			"The door."
+		],
+		"answer": 1,
+		"why": "\"The chip pan is the hazard in this building, and it is in three flats.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what did the guard do before he called?",
+		"options": [
+			"He opened the basement.",
+			"He took the ladder.",
+			"He cut off the gas at the meter.",
+			"He counted the flats."
+		],
+		"answer": 2,
+		"why": "\"The guard cut it off at the meter before he called.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what is the first job?",
+		"options": [
+			"The door.",
+			"The paint.",
+			"The alarm.",
+			"The debris."
+		],
+		"answer": 3,
+		"why": "\"So the first job is the debris and the second job is the door.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -87501,7 +88737,8 @@ var UNIT_DIALOGUE = {
 	B2U32: "D189",
 	B2U33: "D192",
 	B2U34: "D195",
-	B2U35: "D198"
+	B2U35: "D198",
+	B2U36: "D201"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -87825,6 +89062,11 @@ var UNIT_TEXTS = {
 		"D198",
 		"D199",
 		"D200"
+	],
+	B2U36: [
+		"D201",
+		"D202",
+		"D203"
 	]
 };
 // src/UnitExam.tsx
@@ -87878,6 +89120,7 @@ function buildItems(unitId) {
 	};
 	if (unitId === "B2U34") return B2U34_EXAM.map(resolveStored);
 	if (unitId === "B2U35") return B2U35_EXAM.map(resolveStored);
+	if (unitId === "B2U36") return B2U36_EXAM.map(resolveStored);
 	if (unitId === "B2U33") return B2U33_EXAM.map(resolveStored);
 	if (unitId === "B2U32") return B2U32_EXAM.map(resolveStored);
 	if (unitId === "B2U31") return B2U31_EXAM.map(resolveStored);
