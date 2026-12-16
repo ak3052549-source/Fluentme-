@@ -42,3 +42,44 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
    - ar: تصل شجاعته في الفصل الثالث وتدوم صفحة واحدة بالضبط.
 16. **coward** (noun) | the character who runs, and is usually the honest one | جبان | The coward is the only person in the book who says what the others are afraid of.
    - ar: الجبان هو الشخص الوحيد في الكتاب الذي يقول ما يخافه الآخرون.
+
+17. **cruelty** (noun) | the thing done on purpose that the plot needs | قسوة | The cruelty is described in one sentence and remembered for the rest of the book.
+   - ar: تُوصف القسوة في جملة واحدة وتُذكر لبقية الكتاب.
+18. **persistence** (noun) | the quality that gets a character through the middle | إصرار ومثابرة | Her persistence is the only reason the middle of the book is readable.
+   - ar: مثابرتها هي السبب الوحيد في أن وسط الكتاب مقروء.
+19. **determination** (noun) | the decision to keep going, said once and shown twice | عزم | His determination is stated in chapter two and tested in every chapter after it.
+   - ar: يُذكر عزمه في الفصل الثاني ويُختبر في كل فصل بعده.
+20. **faith** (noun) | belief without evidence, which is what a plot turns on | إيمان | Her faith in him is the thing the ending quietly takes away.
+   - ar: إيمانها به هو ما تنتزعه النهاية بهدوء.
+21. **belief** (noun) | what a character holds true until the climax tests it | اعتقاد | The belief that his brother is honest lasts until the last twenty pages.
+   - ar: يستمر اعتقاده أن أخاه صادق حتى العشرين صفحة الأخيرة.
+
+### Section 4 | الذروة
+
+22. **dread** (noun) | the feeling the writer builds for two hundred pages | رهبة | The dread is in the weather and in the way nobody mentions the father.
+   - ar: الرهبة في الطقس وفي أن لا أحد يذكر الأب.
+23. **terror** (noun) | what the climax is supposed to produce, and rarely does | رعب | The terror in that chapter comes from a door that is already open.
+   - ar: الرعب في ذلك الفصل يأتي من باب مفتوح بالفعل.
+24. **thrill** (noun) | the pleasure of being frightened by something safe | إثارة | The thrill of the chase lasts four pages and the rest of the book explains it.
+   - ar: تستمر إثارة المطاردة أربع صفحات، ويشرح بقية الكتاب سببها.
+25. **despair** (noun) | the bottom the character reaches before the last chapter | يأس | The despair is at its worst on page two hundred and the ending earns it back.
+   - ar: اليأس في أسوأ حالاته في الصفحة المئتين، والنهاية تستعيده.
+26. **passion** (noun) | the feeling that makes the choice unreasonable and believable | شغف | His passion for the house explains every decision the family calls a mistake.
+   - ar: شغفه بالبيت يفسّر كل قرار تسمّيه العائلة خطأً.
+27. **grief** (noun) | the loss the story is actually about | حزن الفقد | The grief is never named, and it is the subject of every scene in the second half.
+   - ar: لا يُسمّى حزن الفقد أبدًا، وهو موضوع كل مشهد في النصف الثاني.
+
+### Section 5 | النهاية
+
+28. **theme** (noun) | what the story is about underneath what happens | فكرة الموضوع | The theme is that a promise outlives the person who made it.
+   - ar: الفكرة أن الوعد يبقى بعد من قطعه.
+29. **moral** (noun) | the lesson the story offers and the reader may refuse | مغزى أخلاقي | The moral is stated by the aunt, and the ending contradicts her.
+   - ar: تقول العمة المغزى الأخلاقي، وتناقضها النهاية.
+30. **critic** (noun) | the reader who writes down what the others felt | ناقد | One critic called it slow in October and reread it every year after that.
+   - ar: وصفه ناقد بأنه بطيء في أكتوبر، وأعاد قراءته كل عام بعد ذلك.
+31. **popularity** (noun) | how many people finish it, which is not the same as merit | شعبية | Its popularity came from a school syllabus, not from the reviews.
+   - ar: جاءت شعبيته من منهج مدرسي لا من المراجعات.
+32. **masterpiece** (noun) | the book nobody called that in its first year | تحفة | It sold four hundred copies in its first year and was called a masterpiece in its twentieth.
+   - ar: بيعت منه أربعمئة نسخة في سنته الأولى، وسُمّي تحفة في عامه العشرين.
+33. **play out** (phrasal verb) | for events to happen to their end, often somewhere else | يتكشّف ويتداعى | The last scene plays out in the same kitchen, thirty years later.
+   - ar: يتكشّف المشهد الأخير في المطبخ نفسه بعد ثلاثين سنة.
