@@ -416,6 +416,26 @@ def hear(path):
     return ' '.join(s.text.strip() for s in segs).strip()
 
 
+def _sha(path):
+    import hashlib
+    h = hashlib.sha256()
+    with open(path, 'rb') as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b''):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _fresh(entry, path, text):
+    """Is this stored transcript still evidence about this clip?
+
+    A transcript is evidence about one recording of one text. Re-record the line
+    and the bytes change; rewrite the line and the text changes. Either way the
+    old transcript says nothing about what is on disk now, in either direction.
+    """
+    return (entry.get('heard') is not None and entry.get('text') == text
+            and entry.get('sha') == _sha(path))
+
+
 def _load_cache(path):
     if path and os.path.exists(path):
         return json.load(open(path, encoding='utf-8'))
@@ -505,6 +525,11 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
         got = entry.get('heard')
         if got is None:
             pending.append(name)
+            continue
+        if not _fresh(entry, _audio_for(d, name, info), info['text']):
+            # The recording or the text changed under this transcript: it is not
+            # evidence about this clip any more, in either direction.
+            pending.append(name + ' (re-recorded or retexted since it was heard)')
             continue
         if plant and name == plant:
             got = got + ' and now a word that is not there'
@@ -605,9 +630,17 @@ def verify(d, skip=0, limit=0, cache_path=None, cache_only=False, quiet=False,
     if not cache_only:
         for name, info in _clips(d, skip, limit):
             entry = cache.setdefault(name, {})
-            if 'heard' in entry:
-                continue
+            # A transcript belongs to the text it was heard against. Keyed by
+            # clip name alone, a re-recorded line was judged against the old
+            # recording and reported a mismatch that was real in the wrong
+            # direction; so a stored transcript is only reused while the text
+            # that produced it is unchanged.
             path = _audio_for(d, name, info)
+            if os.path.exists(path) and _fresh(entry, path, info['text']):
+                continue
+            entry['text'] = info['text']
+            if os.path.exists(path):
+                entry['sha'] = _sha(path)
             if not os.path.exists(path):
                 continue
             entry['heard'] = hear(path)
@@ -646,8 +679,12 @@ def verify_batch(d, size=15, skip=0, limit=0, cache_path=None, cache_only=False,
         todo = []
         for name, info in _clips(d, skip, limit):
             entry = cache.get(name) or {}
-            if 'heard' in entry:
+            path = _audio_for(d, name, info)
+            if os.path.exists(path) and _fresh(entry, path, info['text']):
                 continue
+            cache[name] = {'text': info['text']}
+            if os.path.exists(path):
+                cache[name]['sha'] = _sha(path)
             path = _audio_for(d, name, info)
             if os.path.exists(path):
                 todo.append((name, path))

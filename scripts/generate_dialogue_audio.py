@@ -122,6 +122,13 @@ def main():
                 made += 1
             if a.verify:
                 entry = cache.setdefault(name, {})
+                # The transcript is only evidence about the text it was heard
+                # against: a re-recorded line has new audio, so the old
+                # transcript is dropped rather than judged against it.
+                if entry.get('text') != line['en'] or entry.get('sha') != V._sha(path):
+                    entry.pop('heard', None)
+                    entry['text'] = line['en']
+                    entry['sha'] = V._sha(path)
                 if 'heard' not in entry:
                     entry['heard'] = V.hear(path)
                     entry['src'] = 'single'
