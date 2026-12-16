@@ -12,7 +12,7 @@ export const B2U36_EXAM = [
             "debris"
         ],
         "answer": 0,
-        "why": "The chip pan is the hazard in this building, and it is in three flats."
+        "why": "A chip pan is the pan of oil that catches fire before anything else in a flat does."
     },
     {
         "kind": "word",
@@ -25,7 +25,7 @@ export const B2U36_EXAM = [
             "quiet"
         ],
         "answer": 0,
-        "why": "Keeping paint next to the boiler is risky and everybody knows it."
+        "why": "Risky means likely to go wrong, and paint beside a boiler is left there anyway, with a reason."
     },
     {
         "kind": "word",
@@ -38,7 +38,7 @@ export const B2U36_EXAM = [
             "operator"
         ],
         "answer": 1,
-        "why": "One spark is all it takes in a room full of paint."
+        "why": "A spark is the smallest thing that starts a fire, and one is enough in a room of paint."
     },
     {
         "kind": "word",
@@ -51,7 +51,7 @@ export const B2U36_EXAM = [
             "patrols"
         ],
         "answer": 1,
-        "why": "The smoke chokes the stairwell in the first minute."
+        "why": "To choke is for the smoke to take the air before the fire arrives, and a stairwell fills first."
     },
     {
         "kind": "word",
@@ -64,7 +64,7 @@ export const B2U36_EXAM = [
             "firefighter"
         ],
         "answer": 2,
-        "why": "The operator kept the line open for eleven minutes and that is why nobody ran."
+        "why": "The operator is the voice at the other end of the alarm call, and this one held the line for eleven minutes."
     },
     {
         "kind": "word",
@@ -77,7 +77,7 @@ export const B2U36_EXAM = [
             "sand"
         ],
         "answer": 0,
-        "why": "The papers are ash and the walls are standing."
+        "why": "Ash is what is left when the fire has finished, and paper leaves nothing else."
     },
     {
         "kind": "grammar",
