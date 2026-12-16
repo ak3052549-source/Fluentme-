@@ -255,12 +255,12 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You tell my news before I do.",
-                "ar": "أنتِ تخبرين بأخباري قبلي."
+                "ar": "أنتَ تخبر بأخباري قبلي."
             },
             {
                 "who": "B",
                 "en": "I tell it because I am proud of you.",
-                "ar": "أخبر بها لأنني فخورة بك."
+                "ar": "أخبر بها لأنني فخور بك."
             },
             {
                 "who": "A",
@@ -315,12 +315,12 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You did. And that is why I am saying it in a park and not in a message.",
-                "ar": "فعلتِ. ولهذا أقوله في حديقة لا في رسالة."
+                "ar": "فعلتَ. ولهذا أقوله في حديقة لا في رسالة."
             },
             {
                 "who": "B",
                 "en": "I was distant because of the shame.",
-                "ar": "كنت بعيدة بسبب الخجل."
+                "ar": "كنت بعيدًا بسبب الخجل."
             },
             {
                 "who": "A",
@@ -335,7 +335,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It did. And I am not asking you to be ashamed forever, and I am not asking for warmth I have to earn.",
-                "ar": "وصلت. ولستُ أطلب منك أن تبقي خجلة إلى الأبد، ولستُ أطلب دفئًا عليّ أن أستحقه."
+                "ar": "وصلت. ولستُ أطلب منك أن تبقى خجولًا إلى الأبد، ولستُ أطلب دفئًا عليّ أن أستحقه."
             },
             {
                 "who": "B",

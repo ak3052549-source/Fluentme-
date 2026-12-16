@@ -52,7 +52,7 @@ export const B2U19 = [
         "pos": "اسم",
         "sense": "where a thing started",
         "ex_en": "The origin of the figure is one survey from 2019.",
-        "ex_ar": "أصل الرقم مسح واحد من 2019.",
+        "ex_ar": "أصل الرقم مسح واحد من ٢٠١٩.",
         "section": "B2U19S1",
         "src": "open-profile-selection"
     },
@@ -403,7 +403,7 @@ export const B2U19_PATTERNS = [
                 "ok": true
             },
             {
-                "en": "The figure goes back to a survey in 2019, and the survey is gone.",
+                "en": "The figure goes back to a survey in ٢٠١٩, and the survey is gone.",
                 "ok": true
             },
             {
@@ -416,7 +416,7 @@ export const B2U19_PATTERNS = [
                 "why_ar": "go back تحتاج to قبل المكان أو الشيء: go back to the source"
             },
             {
-                "en": "The figure is gone back to a survey in 2019.",
+                "en": "The figure is gone back to a survey in ٢٠١٩.",
                 "ok": false,
                 "why_ar": "go back فعل حركة لا يُبنى للمجهول هنا"
             }

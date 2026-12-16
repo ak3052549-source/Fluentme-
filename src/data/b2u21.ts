@@ -349,7 +349,7 @@ export const B2U21 = [
         "pos": "اسم",
         "sense": "someone who publicly disagrees with the authority",
         "ex_en": "The dissident said the same thing in 2019 and nobody printed it.",
-        "ex_ar": "قال المعارض الشيء نفسه في 2019 ولم ينشره أحد.",
+        "ex_ar": "قال المعارض الشيء نفسه في ٢٠١٩ ولم ينشره أحد.",
         "section": "B2U21S5",
         "src": "open-profile-selection"
     },

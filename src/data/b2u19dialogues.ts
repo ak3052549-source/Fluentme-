@@ -114,7 +114,7 @@ export const B2U19_DIALOGUES = [
         "id": "D151",
         "title_ar": "الأرشيف",
         "title_en": "The archive",
-        "scene_ar": "الخميس، غرفة في القبو، وصندوق لم يفتح منذ 1998.",
+        "scene_ar": "الخميس، غرفة في القبو، وصندوق لم يفتح منذ ١٩٩٨.",
         "book_ref": "",
         "lines": [
             {

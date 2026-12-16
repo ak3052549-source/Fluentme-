@@ -371,7 +371,7 @@ export const B2U28 = [
         "pos": "فعل مركب",
         "sense": "to return an object to where it belongs",
         "ex_en": "The museum will bring back the two panels it borrowed in 1970.",
-        "ex_ar": "سيعيد المتحف اللوحتين اللتين استعارهما عام 1970.",
+        "ex_ar": "سيعيد المتحف اللوحتين اللتين استعارهما عام ١٩٧٠.",
         "section": "B2U28S5",
         "src": "open-profile-selection"
     },
@@ -407,7 +407,7 @@ export const B2U28_PATTERNS = [
                 "ok": true
             },
             {
-                "en": "The old map was taken down in 1998 and never replaced.",
+                "en": "The old map was taken down in ١٩٩٨ and never replaced.",
                 "ok": true
             },
             {

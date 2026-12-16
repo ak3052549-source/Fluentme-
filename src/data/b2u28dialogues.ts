@@ -6,7 +6,7 @@ export const B2U28_DIALOGUES = [
         "id": "D177",
         "title_ar": "المعرض",
         "title_en": "The exhibition",
-        "scene_ar": "السبت، قاعة في المتحف، وخزانة عرض عليها ملصق لم يُعَد كتابته منذ 1994.",
+        "scene_ar": "السبت، قاعة في المتحف، وخزانة عرض عليها ملصق لم يُعَد كتابته منذ ١٩٩٤.",
         "book_ref": "",
         "lines": [
             {
@@ -47,7 +47,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Three hands. The third one repaired it in 1950 and signed nothing.",
-                "ar": "ثلاث أيدٍ. الثالثة أصلحتها في 1950 ولم توقّع."
+                "ar": "ثلاث أيدٍ. الثالثة أصلحتها في ١٩٥٠ ولم توقّع."
             },
             {
                 "who": "A",
@@ -161,7 +161,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then tell them a broken frame from 1780 is a document, and a rebuilt one is furniture.",
-                "ar": "إذن قل لهم إن إطارًا مكسورًا من 1780 وثيقة، وإطارًا معاد البناء أثاث."
+                "ar": "إذن قل لهم إن إطارًا مكسورًا من ١٧٨٠ وثيقة، وإطارًا معاد البناء أثاث."
             },
             {
                 "who": "B",
@@ -250,7 +250,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It is a true one. The memorial was rebuilt in 1990 and the list was decided then.",
-                "ar": "لكنها صحيحة. أُعيد بناء النصب في 1990 وقُرّرت القائمة حينها."
+                "ar": "لكنها صحيحة. أُعيد بناء النصب في ١٩٩٠ وقُرّرت القائمة حينها."
             },
             {
                 "who": "A",

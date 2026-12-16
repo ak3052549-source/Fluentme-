@@ -63,7 +63,7 @@ export const B2U31 = [
         "pos": "اسم",
         "sense": "the class with music and a floor and no equipment",
         "ex_en": "Aerobics filled the hall in 1985 and fills it again on Tuesdays.",
-        "ex_ar": "ملأت التمارين الإيقاعية القاعة عام 1985 وتملؤها ثانية أيام الثلاثاء.",
+        "ex_ar": "ملأت التمارين الإيقاعية القاعة عام ١٩٨٥ وتملؤها ثانية أيام الثلاثاء.",
         "section": "B2U31S1",
         "src": "open-profile-selection"
     },

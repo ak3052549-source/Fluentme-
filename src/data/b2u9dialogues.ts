@@ -22,12 +22,12 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You are to keep the codes in the safe, not in the log. That is the rule, and that is administration, not paperwork.",
-                "ar": "عليكِ أن تحفظي الرموز في الخزنة لا في السجل. هذه هي القاعدة، وهذا هو العمل الإداري لا الورق."
+                "ar": "عليك أن تحفظ الرموز في الخزنة لا في السجل. هذه هي القاعدة، وهذا هو العمل الإداري لا الورق."
             },
             {
                 "who": "B",
                 "en": "Then write that on the first page, or the next person will look for them here.",
-                "ar": "إذن اكتب ذلك في الصفحة الأولى، وإلا سيبحث عنها الشخص القادم هنا."
+                "ar": "إذن اكتبي ذلك في الصفحة الأولى، وإلا سيبحث عنها الشخص القادم هنا."
             },
             {
                 "who": "A",
@@ -42,7 +42,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You do, to the depot, before eight. The number is on the noticeboard.",
-                "ar": "أنتِ، إلى المخزن، قبل الثامنة. الرقم على لوحة الإعلانات."
+                "ar": "أنت، إلى المخزن، قبل الثامنة. الرقم على لوحة الإعلانات."
             },
             {
                 "who": "B",
@@ -52,7 +52,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Call in the deputy and let him decide. You can delegate the call to him and still stop a delivery.",
-                "ar": "اتصلي بالنائب ودعيه يقرّر. تستطيعين أن تفوّضي المكالمة إليه وأن توقفي توصيلًا في الوقت نفسه."
+                "ar": "اتصل بالنائب ودعه يقرّر. تستطيع أن تفوّض المكالمة إليه وأن توقف توصيلًا في الوقت نفسه."
             },
             {
                 "who": "B",
@@ -92,7 +92,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is what I would do. Write it down and send it to management today.",
-                "ar": "هذا ما كنت سأفعله. اكتبيه وأرسليه إلى الإدارة اليوم."
+                "ar": "هذا ما كنت سأفعله. اكتبه وأرسله إلى الإدارة اليوم."
             },
             {
                 "who": "B",
@@ -102,7 +102,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It does, but I step down from the rota a week before, so you own it while I am still here.",
-                "ar": "نعم، لكنني أتنازل عن الجدول قبلها بأسبوع، فتكونين مسؤولة عنه وأنا ما زلت هنا."
+                "ar": "نعم، لكنني أتنازل عن الجدول قبلها بأسبوع، فتكون مسؤولًا عنه وأنا ما زلت هنا."
             },
             {
                 "who": "B",
