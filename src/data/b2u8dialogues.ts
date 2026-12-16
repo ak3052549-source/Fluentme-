@@ -259,7 +259,7 @@ export const B2U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The applause at the end will wake the neighbours if we keep the doors open.",
-                "ar": "سوق التصفيق في النهاية الجيران إن أبقينا الأبواب مفتوحة."
+                "ar": "سيوقظ التصفيق في النهاية الجيران إن أبقينا الأبواب مفتوحة."
             },
             {
                 "who": "A",

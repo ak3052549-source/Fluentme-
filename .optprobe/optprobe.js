@@ -17606,7 +17606,7 @@ var B2U8 = [
 		"pos": "اسم",
 		"sense": "one period of an event with its own activity",
 		"ex_en": "The second session is the panel, and it lasts an hour",
-		"ex_ar": "الجلسة الثانية هي الحوار، وتستمر ساعة.",
+		"ex_ar": "الجلسة الثانية هي حلقة النقاش، وتستمر ساعة.",
 		"section": "B2U8S1",
 		"src": "open-profile-selection"
 	},
@@ -17870,7 +17870,7 @@ var B2U8 = [
 		"pos": "اسم",
 		"sense": "the food and drink provided at an event",
 		"ex_en": "The catering arrives at five and leaves at ten",
-		"ex_ar": "يصل تقديم الطعام في الخامسة ويغادر في العاشرة.",
+		"ex_ar": "يصل تقديم الطعام في الخامسة وينتهي في العاشرة.",
 		"section": "B2U8S5",
 		"src": "open-profile-selection"
 	},
@@ -18423,7 +18423,7 @@ var B2U8_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "The applause at the end will wake the neighbours if we keep the doors open.",
-				"ar": "سوق التصفيق في النهاية الجيران إن أبقينا الأبواب مفتوحة."
+				"ar": "سيوقظ التصفيق في النهاية الجيران إن أبقينا الأبواب مفتوحة."
 			},
 			{
 				"who": "A",
