@@ -440,10 +440,44 @@ def _audio_for(d, name, info):
     return os.path.join(d, name)
 
 
+WORD_EXC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                            'audio', 'word-asr-exceptions.tsv')
+# Two shapes only, and they are the two a recogniser invents rather than hears: a
+# homophone substitution, and one merge or split of adjacent words. A missing
+# content word, a wrong word or a dropped clause is not here: that could be a real
+# audio defect, so it gets re-recorded.
+EXC_SHAPES = ('homophone', 'merge-split')
+
+
+def word_exceptions():
+    """The recorded word-level exceptions, keyed by clip name.
+
+    Every row carries the unit, the clip, the exact expected text, the exact
+    observed transcript, the shape and one sentence of reason. A row whose texts
+    no longer match the clip's own text or transcript is not honoured: a
+    re-recorded clip has to earn its exception again or lose it.
+    """
+    out = {}
+    if not os.path.exists(WORD_EXC):
+        return out
+    for row in open(WORD_EXC, encoding='utf-8').read().splitlines()[1:]:
+        if not row.strip():
+            continue
+        cells = row.split('\t')
+        assert len(cells) == 6, cells
+        unit, clip, expected, heard, shape, reason = cells
+        assert shape in EXC_SHAPES, (clip, shape)
+        assert reason.strip(), clip
+        out[clip] = (unit, expected, heard, shape, reason)
+    return out
+
+
 def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
     """Judge stored transcripts. Transcribing nothing is what makes a long unit
     checkable in pieces: the transcripts are kept, the verdict is recomputed."""
     fails, skipped, allowed, rows, pending = [], 0, [], [], []
+    EXC = word_exceptions()
+    used = 0
     for name, info in _clips(d, skip, limit):
         slot = info['slot']
         if not os.path.exists(_audio_for(d, name, info)):
@@ -483,9 +517,16 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
         if ok and note:
             allowed.append((name, want, norm(got) + ' | ' + note))
         if not ok:
+            exc = EXC.get(name)
+            if exc and norm(exc[1]) == want and norm(exc[2]) == norm(got):
+                ok, note = True, 'recorded exception (%s): %s' % (exc[3], exc[4])
+                rows[-1] = (rows[-1][0], rows[-1][1], True, note, rows[-1][4])
+        if not ok:
             fails.append((name, want, got))
         elif not quiet:
             print('  %-26s %r' % (name, got))
+    used = sum(1 for n, _ in [(r[0], 1) for r in rows] if n in EXC)
+    print('%s: %d recorded exception(s) of %d clips' % (os.path.basename(d), used, len(rows)))
     print('%s: checked %d clips, skipped %d, mismatches %d%s'
           % (os.path.basename(d), len(rows), skipped, len(fails),
              '' if not pending else ', %d not transcribed yet' % len(pending)))

@@ -238,8 +238,8 @@ export const B2U35 = [
         "en": "tablecloth",
         "pos": "اسم",
         "sense": "the cloth that says the table was planned",
-        "ex_en": "There was no tablecloth, so the table was the cloth",
-        "ex_ar": "لم يكن هناك مفرش، فكانت الطاولة هي المفرش.",
+        "ex_en": "Nobody brought the tablecloth, so the table looked bare",
+        "ex_ar": "لم يُحضر أحد مفرش المائدة، فبدت الطاولة عارية.",
         "section": "B2U35S4",
         "src": "open-profile-selection"
     },

@@ -28,6 +28,7 @@ for t in \
     num_test \
     word_audio_test \
     audio_inputs_test \
+    word_asr_exceptions_test \
     card_context_test \
     dialogue_parity_test \
     listen_quote_test \
@@ -71,6 +72,7 @@ for t in \
     b2u32_pilot_test \
     b2u33_pilot_test \
     b2u34_pilot_test \
+    b2u35_pilot_test \
     example_shows_headword_test \
     option_sets_test \
     vocab_render_test \

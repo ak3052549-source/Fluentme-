@@ -34,24 +34,24 @@ export const B2U35_GRAMMAR = [
         "exercises": [
             {
                 "kind": "choice",
-                "q": "Which sentence is correct?",
+                "q": "Which sentence is correct about the plates?",
                 "options": [
-                    "Not all the guests eat meat.",
-                    "Not all guest eat meat.",
-                    "Not all of guests eat meat.",
-                    "Not all the guest eat meat."
+                    "Not all the plates were used.",
+                    "Not all plate were used.",
+                    "Not all of plates were used.",
+                    "Not all the plate were used."
                 ],
                 "answer": 0,
                 "why": "not all takes a plural noun, and the article stays."
             },
             {
                 "kind": "choice",
-                "q": "Which sentence means not one of them?",
+                "q": "Which sentence is correct about the trays?",
                 "options": [
-                    "None of guests eat meat.",
-                    "None the guests eat meat.",
-                    "None of the guests eat meat.",
-                    "None guests eat meat."
+                    "None of trays were washed.",
+                    "None the trays were washed.",
+                    "None of the trays were washed.",
+                    "None trays were washed."
                 ],
                 "answer": 2,
                 "why": "none of takes the before its noun."

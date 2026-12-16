@@ -1,0 +1,3 @@
+unit	clip	expected	heard	shape	reason
+B2U35	B2U35-28-natural.mp3	the word is bin	The word has been.	merge-split	the carrier "the word is" and a three-letter word are heard as one phrase, "has been"; nothing is missing from the clip and the word is present
+B2U35	B2U35-28-slow.mp3	the word is bin	The word has been.	merge-split	the same merge at the slow speed: "is bin" is heard as "has been", and the clip says the word

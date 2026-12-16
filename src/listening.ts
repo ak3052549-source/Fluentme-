@@ -1597,6 +1597,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what does Mariam say about the hole?", options: ["The hole is the detail that helps.", "The hole means it cannot be claimed.", "The hole was not described.", "The hole makes it worthless."], answer: 0, why: "\"The hole is the detail that helps. Nobody describes the hole.\"" },
         { q: "In Listening 3, what does Salma confess?", options: ["That she took the wrong bag home.", "That she lost the glove.", "That she lied about the hole.", "That she works in the shop."], answer: 0, why: "\"I confess I also took the wrong bag home.\"" },
     ],
+    D198: [
+        { q: "In Listening 1, why does Yara cook for eleven when nine are coming?", options: ["Because two always arrive without saying.", "Because the recipe is for four.", "Because Omar has no car.", "Because there is an abundance of rice."], answer: 0, why: "\"Nine, or nine and the two who always arrive.\"" },
+        { q: "In Listening 1, what does Omar say about the list?", options: ["Make it from the recipes, not from memory.", "Make it at the door.", "Make it for four people.", "Make it without the meat."], answer: 0, why: "\"Then make up the list from the recipes, not from memory.\"" },
+        { q: "In Listening 1, what is Omar's assignment?", options: ["The oven.", "The shopping.", "The bread.", "The invitations."], answer: 1, why: "\"My assignment is the shopping, and I have no car.\"" },
+    ],
+    D199: [
+        { q: "In Listening 2, why does Hoda give Karim the potatoes?", options: ["Because he is early.", "Because he is late.", "Because the potatoes are cold.", "Because she is busy with the bread."], answer: 0, why: "\"You are early, so you get the potatoes. Peel them.\"" },
+        { q: "In Listening 2, what does Hoda say parsley is?", options: ["The last ingredient.", "The difference between a stew and a stew with parsley.", "A waste of money.", "The reason for the bunch."], answer: 1, why: "\"Parsley is the difference between a stew and a stew with parsley.\"" },
+        { q: "In Listening 2, how many lemons does Hoda want squeezed?", options: ["One.", "Two.", "Three.", "Four."], answer: 1, why: "\"Squeeze two, and stop before the third.\"" },
+    ],
+    D200: [
+        { q: "In Listening 3, what does Nour do about the stain on the tablecloth?", options: ["She turns the corner to the wall.", "She buys another one.", "She covers it with plates.", "She washes it first."], answer: 0, why: "\"Turn the corner to the wall and it is a new cloth.\"" },
+        { q: "In Listening 3, what was decided about the rest of the food?", options: ["It goes in the recycling.", "It stays in the boxes.", "Half to Samir, half to Nour.", "It goes to the neighbours."], answer: 2, why: "\"The disposal of the rest was decided this morning: half to you, half to me.\"" },
+        { q: "In Listening 3, where does the recycling go?", options: ["The blue bin by the door.", "The box on the left.", "The bottom drawer.", "The bag in the kitchen."], answer: 0, why: "\"The recycling is the blue bin by the door.\"" },
+    ],
     D192: [
         { q: "In Listening 1, how many people is the hall meant to hold?", options: ["Forty.", "Fifty-one.", "Nine.", "Thirty."], answer: 0, why: "\"The list is at forty and the hall holds forty.\"" },
         { q: "In Listening 1, why does Salma write the street instead of an identity number?", options: ["Because the papers burned with the flat.", "Because he forgot the number.", "Because the translator is late.", "Because he is not on the list."], answer: 0, why: "\"I have no identity papers. They are in the flat.\" and the flat burned." },
@@ -1910,6 +1925,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D195: { a: 'رامي', b: 'هناء' },
     D196: { a: 'نادية', b: 'طارق' },
     D197: { a: 'سلمى', b: 'مريم' },
+    D198: { a: 'يارا', b: 'عمر' },
+    D199: { a: 'هدى', b: 'كريم' },
+    D200: { a: 'نور', b: 'سمير' },
     D169: { a: 'رامي', b: 'سلمى' },
     D170: { a: 'رامي', b: 'الموظّفة' },
     D123: { a: 'سلمى', b: 'يوسف' },

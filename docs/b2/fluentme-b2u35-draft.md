@@ -55,8 +55,8 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 
 ### Section 4 | التقديم
 
-22. **tablecloth** (noun) | the cloth that says the table was planned | مفرش المائدة | There was no tablecloth, so the table was the cloth.
-   - ar: لم يكن هناك مفرش، فكانت الطاولة هي المفرش.
+22. **tablecloth** (noun) | the cloth that says the table was planned | مفرش المائدة | Nobody brought the tablecloth, so the table looked bare.
+   - ar: لم يُحضر أحد مفرش المائدة، فبدت الطاولة عارية.
 23. **compliment** (noun) | what a guest says about the food, sometimes before tasting it | مجاملة | The compliment came before the first mouthful, which tells you nothing.
    - ar: جاءت المجاملة قبل اللقمة الأولى، وهذا لا يخبرك بشيء.
 24. **disgusting** (adjective) | what one guest says quietly to the person beside them | مقرف | One of them found the stew disgusting and said so to the wrong person.

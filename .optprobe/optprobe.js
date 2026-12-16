@@ -43977,6 +43977,950 @@ var B2U34_AR = {
 	"B2U34-32": "بنفاد صبر",
 	"B2U34-33": "يستعيد"
 };
+// src/data/b2u35.ts
+var B2U35 = [
+	{
+		"id": "B2U35-1",
+		"unit": "B2U35",
+		"en": "hospitality",
+		"pos": "اسم",
+		"sense": "what a host gives a guest that is not on the bill",
+		"ex_en": "Hospitality here means a chair, a plate and no questions about the money",
+		"ex_ar": "كرم الضيافة هنا يعني كرسيًا وطبقًا وبلا أسئلة عن المال.",
+		"section": "B2U35S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-2",
+		"unit": "B2U35",
+		"en": "courtesy",
+		"pos": "اسم",
+		"sense": "the small politeness that keeps a table of ten calm",
+		"ex_en": "It is a courtesy to say what is in the dish before anyone tastes it",
+		"ex_ar": "من اللطف أن تقول ما في الطبق قبل أن يتذوقه أحد.",
+		"section": "B2U35S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-3",
+		"unit": "B2U35",
+		"en": "appetite",
+		"pos": "اسم",
+		"sense": "how much you can eat, and whether the smell has reached you",
+		"ex_en": "Nobody had an appetite by the time the oven was fixed",
+		"ex_ar": "لم تكن لأحد شهية حين أُصلح الفرن.",
+		"section": "B2U35S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-4",
+		"unit": "B2U35",
+		"en": "assign",
+		"pos": "فعل",
+		"sense": "to give each person one job and to say it out loud",
+		"ex_en": "Assign one person to the oven and one to the door",
+		"ex_ar": "كلّف شخصًا بالفرن وآخر بالباب.",
+		"section": "B2U35S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-5",
+		"unit": "B2U35",
+		"en": "assignment",
+		"pos": "اسم",
+		"sense": "the job itself, written where everyone can see it",
+		"ex_en": "My assignment was the salad and I have not started it",
+		"ex_ar": "كان تكليفي السلطة ولم أبدأها.",
+		"section": "B2U35S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-6",
+		"unit": "B2U35",
+		"en": "contribution",
+		"pos": "اسم",
+		"sense": "the part each guest puts in, in money or in a dish",
+		"ex_en": "His contribution was a bag of ice and an apology",
+		"ex_ar": "كانت مساهمته كيس ثلج واعتذارًا.",
+		"section": "B2U35S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-7",
+		"unit": "B2U35",
+		"en": "get together",
+		"pos": "فعل مركب",
+		"sense": "for people to come into one place on purpose",
+		"ex_en": "We get together twice a year, and both times we cook for twelve",
+		"ex_ar": "نجتمع مرتين في السنة، وفي المرتين نطبخ لاثني عشر شخصًا.",
+		"section": "B2U35S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-8",
+		"unit": "B2U35",
+		"en": "recipe",
+		"pos": "اسم",
+		"sense": "the list and the steps, written for six and not for two",
+		"ex_en": "The recipe says four, and there are nine of us",
+		"ex_ar": "تقول الوصفة أربعة، ونحن تسعة.",
+		"section": "B2U35S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-9",
+		"unit": "B2U35",
+		"en": "ingredient",
+		"pos": "اسم",
+		"sense": "one thing that goes into the pot, counted before you shop",
+		"ex_en": "Every ingredient is on the list except the one that matters",
+		"ex_ar": "كل مكوّن على القائمة إلا المكوّن المهم.",
+		"section": "B2U35S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-10",
+		"unit": "B2U35",
+		"en": "sufficient",
+		"pos": "صفة",
+		"sense": "enough, measured rather than guessed",
+		"ex_en": "Two kilos is sufficient for nine people and one neighbour",
+		"ex_ar": "كيلوان كافيان لتسعة أشخاص وجار واحد.",
+		"section": "B2U35S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-11",
+		"unit": "B2U35",
+		"en": "insufficient",
+		"pos": "صفة",
+		"sense": "not enough, and usually discovered at the oven",
+		"ex_en": "The rice was insufficient and the salad was not",
+		"ex_ar": "كان الأرز غير كافٍ والسلطة لم تكن كذلك.",
+		"section": "B2U35S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-12",
+		"unit": "B2U35",
+		"en": "abundance",
+		"pos": "اسم",
+		"sense": "far more than enough, which is how a shared meal ends",
+		"ex_en": "There was an abundance of bread and no way to keep it",
+		"ex_ar": "كانت هناك وفرة من الخبز ولا طريقة لحفظه.",
+		"section": "B2U35S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-13",
+		"unit": "B2U35",
+		"en": "rough",
+		"pos": "صفة",
+		"sense": "a number that is close and not exact, good enough to shop with",
+		"ex_en": "Give me a rough number of guests before Friday",
+		"ex_ar": "أعطني رقمًا تقريبيًا للضيوف قبل الجمعة.",
+		"section": "B2U35S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-14",
+		"unit": "B2U35",
+		"en": "make up",
+		"pos": "فعل مركب",
+		"sense": "to put the whole list or amount together from parts",
+		"ex_en": "Make up the list from the recipes and not from memory",
+		"ex_ar": "ألّف القائمة من الوصفات لا من الذاكرة.",
+		"section": "B2U35S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-15",
+		"unit": "B2U35",
+		"en": "chop",
+		"pos": "فعل",
+		"sense": "to cut it into pieces, quickly and without a ruler",
+		"ex_en": "Chop the onions first and the crying will not be noticed",
+		"ex_ar": "قطّع البصل أولًا ولن يلاحظ أحد البكاء.",
+		"section": "B2U35S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-16",
+		"unit": "B2U35",
+		"en": "peel",
+		"pos": "فعل",
+		"sense": "to take the skin off, which is the job for whoever arrives early",
+		"ex_en": "The guest who arrives early is given the potatoes to peel",
+		"ex_ar": "الضيف الذي يصل مبكرًا يُعطى البطاطس ليقشّرها.",
+		"section": "B2U35S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-17",
+		"unit": "B2U35",
+		"en": "stir",
+		"pos": "فعل",
+		"sense": "to move it around the pot so that it does not catch",
+		"ex_en": "Stir it every two minutes and it will not catch",
+		"ex_ar": "حرّكه كل دقيقتين ولن يلتصق.",
+		"section": "B2U35S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-18",
+		"unit": "B2U35",
+		"en": "mixture",
+		"pos": "اسم",
+		"sense": "everything in the bowl before it becomes one thing",
+		"ex_en": "The mixture looked wrong and tasted right",
+		"ex_ar": "بدا الخليط خطأً وطعمه صحيح.",
+		"section": "B2U35S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-19",
+		"unit": "B2U35",
+		"en": "mash",
+		"pos": "فعل",
+		"sense": "to press it until it is soft, with no pieces left",
+		"ex_en": "Mash the potatoes while they are still hot",
+		"ex_ar": "اهرس البطاطس وهي ما زالت ساخنة.",
+		"section": "B2U35S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-20",
+		"unit": "B2U35",
+		"en": "squeeze",
+		"pos": "فعل",
+		"sense": "to press it for the juice, one half at a time",
+		"ex_en": "Squeeze two lemons and stop before the third",
+		"ex_ar": "اعصر ليمونتين وتوقّف قبل الثالثة.",
+		"section": "B2U35S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-21",
+		"unit": "B2U35",
+		"en": "stew",
+		"pos": "اسم",
+		"sense": "the dish that improves while you wait",
+		"ex_en": "A stew is the only dish that forgives a late guest",
+		"ex_ar": "اليخنة الطبق الوحيد الذي يغفر للضيف المتأخر.",
+		"section": "B2U35S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-22",
+		"unit": "B2U35",
+		"en": "tablecloth",
+		"pos": "اسم",
+		"sense": "the cloth that says the table was planned",
+		"ex_en": "Nobody brought the tablecloth, so the table looked bare",
+		"ex_ar": "لم يُحضر أحد مفرش المائدة، فبدت الطاولة عارية.",
+		"section": "B2U35S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-23",
+		"unit": "B2U35",
+		"en": "compliment",
+		"pos": "اسم",
+		"sense": "what a guest says about the food, sometimes before tasting it",
+		"ex_en": "The compliment came before the first mouthful, which tells you nothing",
+		"ex_ar": "جاءت المجاملة قبل اللقمة الأولى، وهذا لا يخبرك بشيء.",
+		"section": "B2U35S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-24",
+		"unit": "B2U35",
+		"en": "disgusting",
+		"pos": "صفة",
+		"sense": "what one guest says quietly to the person beside them",
+		"ex_en": "One of them found the stew disgusting and said so to the wrong person",
+		"ex_ar": "وجد أحدهم اليخنة مقرفة وقال ذلك للشخص الخطأ.",
+		"section": "B2U35S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-25",
+		"unit": "B2U35",
+		"en": "tasty",
+		"pos": "صفة",
+		"sense": "worth a second helping, and said out loud",
+		"ex_en": "It was tasty enough that the second helping was already gone",
+		"ex_ar": "كان لذيذًا لدرجة أن الحصة الثانية كانت قد اختفت.",
+		"section": "B2U35S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-26",
+		"unit": "B2U35",
+		"en": "salty",
+		"pos": "صفة",
+		"sense": "too much of one thing, and the mistake nobody admits",
+		"ex_en": "The sauce went salty and nobody wanted to say it first",
+		"ex_ar": "أصبحت الصلصة مالحة ولم يشأ أحد أن يقولها أولًا.",
+		"section": "B2U35S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-27",
+		"unit": "B2U35",
+		"en": "sour",
+		"pos": "صفة",
+		"sense": "the taste that makes the face answer before the mouth does",
+		"ex_en": "The milk was sour and the tea was already poured",
+		"ex_ar": "كان الحليب حامضًا والشاي قد سُكب.",
+		"section": "B2U35S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-28",
+		"unit": "B2U35",
+		"en": "bin",
+		"pos": "اسم",
+		"sense": "where the peel goes, and the first sign of who is helping",
+		"ex_en": "Put the peel in the bin and the kitchen stays a kitchen",
+		"ex_ar": "ضع القشور في سلة المهملات ويبقى المطبخ مطبخًا.",
+		"section": "B2U35S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-29",
+		"unit": "B2U35",
+		"en": "recycling",
+		"pos": "اسم",
+		"sense": "the second bin, which the guest who stayed latest fills",
+		"ex_en": "The recycling was fuller than the fridge by midnight",
+		"ex_ar": "كانت إعادة التدوير أكثر امتلاءً من الثلاجة عند منتصف الليل.",
+		"section": "B2U35S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-30",
+		"unit": "B2U35",
+		"en": "disposal",
+		"pos": "اسم",
+		"sense": "what happens to the rest of it, decided before the cooking",
+		"ex_en": "Decide the disposal of the rest before you cook for twelve",
+		"ex_ar": "قرّر تخلّصك من الباقي قبل أن تطبخ لاثني عشر شخصًا.",
+		"section": "B2U35S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-31",
+		"unit": "B2U35",
+		"en": "loaf",
+		"pos": "اسم",
+		"sense": "one bread, bought whole and cut at the table",
+		"ex_en": "One loaf was enough for the first hour",
+		"ex_ar": "كان رغيف واحد كافيًا للساعة الأولى.",
+		"section": "B2U35S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-32",
+		"unit": "B2U35",
+		"en": "bunch",
+		"pos": "اسم",
+		"sense": "several of them held together, sold as one",
+		"ex_en": "A bunch of parsley costs less than the taxi home",
+		"ex_ar": "حزمة البقدونس أرخص من سيارة الأجرة إلى البيت.",
+		"section": "B2U35S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U35-33",
+		"unit": "B2U35",
+		"en": "dozen",
+		"pos": "اسم",
+		"sense": "twelve, and the number that decides how many people can come",
+		"ex_en": "A dozen eggs is a meal for eight and a mistake for four",
+		"ex_ar": "دستة بيض وجبة لثمانية وخطأ لأربعة.",
+		"section": "B2U35S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U35_PATTERNS = [{
+	"id": "B2U35-P1",
+	"unit": "B2U35",
+	"frame": "take out",
+	"title_ar": "يُخرج",
+	"en": "Take out the trays before the guests arrive.",
+	"ar": "أخرج الصواني قبل وصول الضيوف.",
+	"when_ar": "نستخدم take out + الشيء الذي يُخرَج من مكانه: trays, rubbish, the boxes. والضمير المفعول يوضع بين الفعل والحرف: take it out. ولا نستخدمها لشخص يخرج إلى مكان، ولذلك take out the guests خطأ.",
+	"examples": [
+		{
+			"en": "Take out the trays before the guests arrive.",
+			"ok": true
+		},
+		{
+			"en": "Who took out the rubbish?",
+			"ok": true
+		},
+		{
+			"en": "Take it out before the food comes.",
+			"ok": true
+		},
+		{
+			"en": "Take out the guests to the garden.",
+			"ok": false,
+			"why_ar": "take out تُخرج شيئًا، ولا تأخذ شخصًا إلى مكان"
+		},
+		{
+			"en": "Take out it before the food.",
+			"ok": false,
+			"why_ar": "الضمير المفعول يوضع بين الفعل والحرف: take it out"
+		}
+	]
+}];
+var B2U35_UNIT = {
+	"id": "B2U35",
+	"level": "B2",
+	"title_ar": "إعداد وجبة جماعية",
+	"title_en": "Coordinate a shared meal",
+	"goal_ar": "تعدّ وجبة لمجموعة: تتفق على من يفعل ماذا، وتشتري القدر الكافي، وتطبخ مع الآخرين، وتعرف ما يحدث للباقي.",
+	"vocab_ids": [
+		"B2U35-1",
+		"B2U35-2",
+		"B2U35-3",
+		"B2U35-4",
+		"B2U35-5",
+		"B2U35-6",
+		"B2U35-7",
+		"B2U35-8",
+		"B2U35-9",
+		"B2U35-10",
+		"B2U35-11",
+		"B2U35-12",
+		"B2U35-13",
+		"B2U35-14",
+		"B2U35-15",
+		"B2U35-16",
+		"B2U35-17",
+		"B2U35-18",
+		"B2U35-19",
+		"B2U35-20",
+		"B2U35-21",
+		"B2U35-22",
+		"B2U35-23",
+		"B2U35-24",
+		"B2U35-25",
+		"B2U35-26",
+		"B2U35-27",
+		"B2U35-28",
+		"B2U35-29",
+		"B2U35-30",
+		"B2U35-31",
+		"B2U35-32",
+		"B2U35-33"
+	],
+	"sections": [
+		{
+			"id": "B2U35S1",
+			"title_ar": "الدعوة",
+			"vocab_ids": [
+				"B2U35-1",
+				"B2U35-2",
+				"B2U35-3",
+				"B2U35-4",
+				"B2U35-5",
+				"B2U35-6",
+				"B2U35-7"
+			]
+		},
+		{
+			"id": "B2U35S2",
+			"title_ar": "القائمة",
+			"vocab_ids": [
+				"B2U35-8",
+				"B2U35-9",
+				"B2U35-10",
+				"B2U35-11",
+				"B2U35-12",
+				"B2U35-13",
+				"B2U35-14"
+			]
+		},
+		{
+			"id": "B2U35S3",
+			"title_ar": "المطبخ",
+			"vocab_ids": [
+				"B2U35-15",
+				"B2U35-16",
+				"B2U35-17",
+				"B2U35-18",
+				"B2U35-19",
+				"B2U35-20",
+				"B2U35-21"
+			]
+		},
+		{
+			"id": "B2U35S4",
+			"title_ar": "التقديم",
+			"vocab_ids": [
+				"B2U35-22",
+				"B2U35-23",
+				"B2U35-24",
+				"B2U35-25",
+				"B2U35-26",
+				"B2U35-27"
+			]
+		},
+		{
+			"id": "B2U35S5",
+			"title_ar": "البقايا",
+			"vocab_ids": [
+				"B2U35-28",
+				"B2U35-29",
+				"B2U35-30",
+				"B2U35-31",
+				"B2U35-32",
+				"B2U35-33"
+			]
+		}
+	]
+};
+// src/data/b2u35grammar.ts
+var B2U35_GRAMMAR = [{
+	"id": "B2G35",
+	"unit": "B2U35",
+	"level": "B2",
+	"order": 132,
+	"guide_before_practice": true,
+	"title_ar": "مدى المحدِّد الكمي",
+	"title_en": "quantifier scope: not all + plural, none of",
+	"rule_ar": "not all + جمع تعني أن بعضهم فقط، لا الجميع: Not all the guests eat meat. وnone of + the تعني لا واحد منهم: None of the guests eat meat. ونضع the أو الضمير بعد none of وnot all of، ونتركهما مع not all + الاسم مباشرة. والفعل بعد none of يأتي جمعًا في هذا المعنى.",
+	"forms": [
+		{
+			"label": "بعضهم لا",
+			"example": "Not all the guests eat meat."
+		},
+		{
+			"label": "لا أحد منهم",
+			"example": "None of the guests eat meat."
+		},
+		{
+			"label": "بعض الأرز لا كله",
+			"example": "Not all of the rice was finished."
+		}
+	],
+	"examples": [
+		"Not all the guests eat meat.",
+		"None of the guests eat meat.",
+		"Not all of the rice was finished."
+	],
+	"example": "Not all the guests eat meat. / None of the guests eat meat. / Not all of the rice was finished.",
+	"common_mistake_ar": "الخطأ|\nNone of guests eat meat.\nالصواب|\nNone of the guests eat meat.\n",
+	"words_used": [],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence is correct about the plates?",
+		"options": [
+			"Not all the plates were used.",
+			"Not all plate were used.",
+			"Not all of plates were used.",
+			"Not all the plate were used."
+		],
+		"answer": 0,
+		"why": "not all takes a plural noun, and the article stays."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence is correct about the trays?",
+		"options": [
+			"None of trays were washed.",
+			"None the trays were washed.",
+			"None of the trays were washed.",
+			"None trays were washed."
+		],
+		"answer": 2,
+		"why": "none of takes the before its noun."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u35dialogues.ts
+var B2U35_DIALOGUES = [
+	{
+		"id": "D198",
+		"title_ar": "القائمة",
+		"title_en": "The menu",
+		"scene_ar": "الأربعاء، طاولة مطبخ، وقائمة تُكتب لتسعة أشخاص.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "We get together on Friday, and there are nine of us.",
+				"ar": "نجتمع الجمعة، ونحن تسعة."
+			},
+			{
+				"who": "B",
+				"en": "Nine, or nine and the two who always arrive.",
+				"ar": "تسعة، أو تسعة والاثنان اللذان يصلان دائمًا."
+			},
+			{
+				"who": "A",
+				"en": "Let us say a rough ten and cook for eleven.",
+				"ar": "لنقل عشرة تقريبًا ونطبخ لأحد عشر."
+			},
+			{
+				"who": "B",
+				"en": "Then make up the list from the recipes, not from memory.",
+				"ar": "إذن ألّف القائمة من الوصفات لا من الذاكرة."
+			},
+			{
+				"who": "A",
+				"en": "The recipe says four, and I cannot double it twice.",
+				"ar": "تقول الوصفة أربعة، ولا أستطيع مضاعفتها مرتين."
+			},
+			{
+				"who": "B",
+				"en": "Double it and accept that something will be insufficient.",
+				"ar": "ضاعفها واقبل أن شيئًا سيكون غير كافٍ."
+			},
+			{
+				"who": "A",
+				"en": "Rice is sufficient at two kilos, and a dozen eggs covers the rest.",
+				"ar": "الأرز كافٍ بكيلوين، ودستة بيض تغطي الباقي."
+			},
+			{
+				"who": "B",
+				"en": "Every ingredient is on the list except the one that matters.",
+				"ar": "كل مكوّن على القائمة إلا المكوّن المهم."
+			},
+			{
+				"who": "A",
+				"en": "And bread?",
+				"ar": "والخبز؟"
+			},
+			{
+				"who": "B",
+				"en": "One loaf is not bread for ten, so buy three.",
+				"ar": "رغيف واحد ليس خبزًا لعشرة، فاشترِ ثلاثة."
+			},
+			{
+				"who": "A",
+				"en": "Hospitality is a chair and a plate, and it is also enough food.",
+				"ar": "كرم الضيافة كرسي وطبق، وهو أيضًا طعام يكفي."
+			},
+			{
+				"who": "B",
+				"en": "Then assign the jobs before Friday, not at the door.",
+				"ar": "إذن كلّف بالمهام قبل الجمعة، لا عند الباب."
+			},
+			{
+				"who": "A",
+				"en": "I will assign the shopping to you and the oven to me.",
+				"ar": "سأكلّفك بالتسوق وأكلّف نفسي بالفرن."
+			},
+			{
+				"who": "B",
+				"en": "My assignment is the shopping, and I have no car.",
+				"ar": "تكليفي هو التسوق، وليست لي سيارة."
+			},
+			{
+				"who": "A",
+				"en": "Take the list and my card.",
+				"ar": "خذ القائمة وبطاقتي."
+			},
+			{
+				"who": "B",
+				"en": "A courtesy: tell me now if anyone does not eat meat.",
+				"ar": "من اللطف: أخبريني الآن إن كان أحدهم لا يأكل اللحم."
+			},
+			{
+				"who": "A",
+				"en": "Two of them do not, and their appetite is not the problem.",
+				"ar": "اثنان منهم لا يأكلانه، وشهيتهما ليست المشكلة."
+			},
+			{
+				"who": "B",
+				"en": "Then the meat is a contribution and the rest is the meal.",
+				"ar": "إذن اللحم مساهمة والباقي هو الوجبة."
+			},
+			{
+				"who": "A",
+				"en": "There will be an abundance of rice and no room in the fridge.",
+				"ar": "ستكون هناك وفرة من الأرز ولا مكان في الثلاجة."
+			},
+			{
+				"who": "B",
+				"en": "An abundance of rice is tomorrow's problem, and tomorrow is not Friday.",
+				"ar": "وفرة الأرز مشكلة الغد، والغد ليس الجمعة."
+			}
+		]
+	},
+	{
+		"id": "D199",
+		"title_ar": "المطبخ",
+		"title_en": "The kitchen",
+		"scene_ar": "الخميس، مطبخ صغير، وشخصان فعلا هذا من قبل.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "You are early, so you get the potatoes. Peel them.",
+				"ar": "وصلت مبكرًا، إذن البطاطس من نصيبك. قشّرها."
+			},
+			{
+				"who": "B",
+				"en": "Peel them or wash them?",
+				"ar": "أقشّرها أم أغسلها؟"
+			},
+			{
+				"who": "A",
+				"en": "Peel them, and put the skin in the bin as you go.",
+				"ar": "قشّرها، وضع القشور في سلة المهملات أثناء العمل."
+			},
+			{
+				"who": "B",
+				"en": "The bin is full.",
+				"ar": "السلة ممتلئة."
+			},
+			{
+				"who": "A",
+				"en": "Then the bin is your second job.",
+				"ar": "إذن السلة هي مهمتك الثانية."
+			},
+			{
+				"who": "B",
+				"en": "And what are you doing?",
+				"ar": "وأنت ماذا تفعلين؟"
+			},
+			{
+				"who": "A",
+				"en": "I am chopping the onions, and I would like to keep my eyes.",
+				"ar": "أقطّع البصل، وأود أن أحتفظ بعينيّ."
+			},
+			{
+				"who": "B",
+				"en": "Chop them under the tap and nobody will know.",
+				"ar": "قطّعه تحت الماء ولن يعرف أحد."
+			},
+			{
+				"who": "A",
+				"en": "The mixture needs salt, and I cannot taste it twice.",
+				"ar": "الخليط يحتاج ملحًا، ولا أستطيع تذوقه مرتين."
+			},
+			{
+				"who": "B",
+				"en": "Taste it once and be wrong once.",
+				"ar": "تذوقيه مرة وأخطئي مرة."
+			},
+			{
+				"who": "A",
+				"en": "Stir it slowly, or it will catch at the bottom.",
+				"ar": "حرّكيه ببطء، وإلا التصق بالقاع."
+			},
+			{
+				"who": "B",
+				"en": "I have been stirring for six minutes.",
+				"ar": "أحرّكه منذ ست دقائق."
+			},
+			{
+				"who": "A",
+				"en": "Then mash the potatoes while they are still hot.",
+				"ar": "إذن اهرس البطاطس وهي ما زالت ساخنة."
+			},
+			{
+				"who": "B",
+				"en": "With what?",
+				"ar": "بماذا؟"
+			},
+			{
+				"who": "A",
+				"en": "With the thing in the drawer that is not a spoon.",
+				"ar": "بالشيء في الدرج الذي ليس ملعقة."
+			},
+			{
+				"who": "B",
+				"en": "And the lemons?",
+				"ar": "والليمون؟"
+			},
+			{
+				"who": "A",
+				"en": "Squeeze two, and stop before the third.",
+				"ar": "اعصر اثنتين، وتوقّف قبل الثالثة."
+			},
+			{
+				"who": "B",
+				"en": "The stew is better than last year.",
+				"ar": "اليخنة أفضل من العام الماضي."
+			},
+			{
+				"who": "A",
+				"en": "The stew is the same stew, and this year there is a bunch of parsley on it.",
+				"ar": "اليخنة هي اليخنة نفسها، وهذا العام عليها حزمة بقدونس."
+			},
+			{
+				"who": "B",
+				"en": "Parsley is not cooking.",
+				"ar": "البقدونس ليس طبخًا."
+			},
+			{
+				"who": "A",
+				"en": "Parsley is the difference between a stew and a stew with parsley.",
+				"ar": "البقدونس هو الفرق بين يخنة ويخنة عليها بقدونس."
+			}
+		]
+	},
+	{
+		"id": "D200",
+		"title_ar": "التقديم",
+		"title_en": "The serving",
+		"scene_ar": "الجمعة، الشقة نفسها، وطاولة معدّة لعشرة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "The tablecloth is in the bottom drawer, and it has not been used since April.",
+				"ar": "مفرش المائدة في الدرج الأسفل، ولم يُستخدم منذ أبريل."
+			},
+			{
+				"who": "B",
+				"en": "It has a stain on the corner.",
+				"ar": "عليه بقعة في الزاوية."
+			},
+			{
+				"who": "A",
+				"en": "Turn the corner to the wall and it is a new cloth.",
+				"ar": "أدر الزاوية إلى الحائط يصبح مفرشًا جديدًا."
+			},
+			{
+				"who": "B",
+				"en": "Where do the plates go?",
+				"ar": "أين توضع الأطباق؟"
+			},
+			{
+				"who": "A",
+				"en": "Plates on the left, and the bread on the board.",
+				"ar": "الأطباق على اليسار، والخبز على اللوح."
+			},
+			{
+				"who": "B",
+				"en": "The bread is a loaf and a half.",
+				"ar": "الخبز رغيف ونصف."
+			},
+			{
+				"who": "A",
+				"en": "Then cut it and put the rest back in the bag.",
+				"ar": "إذن اقطعه وأعد الباقي إلى الكيس."
+			},
+			{
+				"who": "B",
+				"en": "Here comes the first compliment, and the food is not out yet.",
+				"ar": "ها هي أول مجاملة، والطعام لم يخرج بعد."
+			},
+			{
+				"who": "A",
+				"en": "Take it and say thank you, and do not explain the recipe.",
+				"ar": "خذها وقل شكرًا، ولا تشرح الوصفة."
+			},
+			{
+				"who": "B",
+				"en": "The sauce is salty.",
+				"ar": "الصلصة مالحة."
+			},
+			{
+				"who": "A",
+				"en": "The sauce is salty and nobody will say it.",
+				"ar": "الصلصة مالحة ولن يقولها أحد."
+			},
+			{
+				"who": "B",
+				"en": "One of them said the stew was disgusting.",
+				"ar": "قال أحدهم إن اليخنة مقرفة."
+			},
+			{
+				"who": "A",
+				"en": "He said it quietly, which is the same as not saying it.",
+				"ar": "قالها بهدوء، وهذا مثل ألا يقولها."
+			},
+			{
+				"who": "B",
+				"en": "The salad is tasty, though.",
+				"ar": "السلطة لذيذة مع ذلك."
+			},
+			{
+				"who": "A",
+				"en": "The salad is a bag of leaves and a lemon.",
+				"ar": "السلطة كيس أوراق وليمونة."
+			},
+			{
+				"who": "B",
+				"en": "The lemon is sour and the salad needed it.",
+				"ar": "الليمون حامض والسلطة كانت تحتاجه."
+			},
+			{
+				"who": "A",
+				"en": "Clear the plates and put the rest in the boxes.",
+				"ar": "ارفع الأطباق وضع الباقي في العلب."
+			},
+			{
+				"who": "B",
+				"en": "And what happens to the rest?",
+				"ar": "وماذا يحدث للباقي؟"
+			},
+			{
+				"who": "A",
+				"en": "The disposal of the rest was decided this morning: half to you, half to me.",
+				"ar": "تخلّصنا من الباقي تقرّر هذا الصباح: نصفه لك ونصفه لي."
+			},
+			{
+				"who": "B",
+				"en": "And the tins and the bottles?",
+				"ar": "والعلب والزجاجات؟"
+			},
+			{
+				"who": "A",
+				"en": "The recycling is the blue bin by the door.",
+				"ar": "إعادة التدوير في السلة الزرقاء عند الباب."
+			},
+			{
+				"who": "B",
+				"en": "Then the meal is over and the kitchen is the next meal.",
+				"ar": "إذن انتهت الوجبة والمطبخ هو الوجبة القادمة."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u35.ts
+var B2U35_AR = {
+	"B2U35-1": "كرم الضيافة",
+	"B2U35-2": "لطف",
+	"B2U35-3": "شهية",
+	"B2U35-4": "يكلّف",
+	"B2U35-5": "تكليف",
+	"B2U35-6": "مساهمة",
+	"B2U35-7": "يجتمع",
+	"B2U35-8": "وصفة",
+	"B2U35-9": "مكوّن",
+	"B2U35-10": "كافٍ",
+	"B2U35-11": "غير كافٍ",
+	"B2U35-12": "وفرة",
+	"B2U35-13": "تقريبي",
+	"B2U35-14": "يؤلّف",
+	"B2U35-15": "يقطّع",
+	"B2U35-16": "يقشّر",
+	"B2U35-17": "يحرّك",
+	"B2U35-18": "خليط",
+	"B2U35-19": "يهرس",
+	"B2U35-20": "يعصر",
+	"B2U35-21": "يخنة",
+	"B2U35-22": "مفرش المائدة",
+	"B2U35-23": "مجاملة",
+	"B2U35-24": "مقرف",
+	"B2U35-25": "لذيذ",
+	"B2U35-26": "مالح",
+	"B2U35-27": "حامض",
+	"B2U35-28": "سلة المهملات",
+	"B2U35-29": "إعادة التدوير",
+	"B2U35-30": "تخلّص",
+	"B2U35-31": "رغيف",
+	"B2U35-32": "حزمة",
+	"B2U35-33": "دستة"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -71703,7 +72647,8 @@ var UNITS = [
 	B2U31,
 	B2U32,
 	B2U33,
-	B2U34
+	B2U34,
+	B2U35
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -71753,7 +72698,8 @@ var AR_FILES = {
 	B2U31: B2U31_AR,
 	B2U32: B2U32_AR,
 	B2U33: B2U33_AR,
-	B2U34: B2U34_AR
+	B2U34: B2U34_AR,
+	B2U35: B2U35_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -71814,7 +72760,8 @@ var D = {
 		B2U31_UNIT,
 		B2U32_UNIT,
 		B2U33_UNIT,
-		B2U34_UNIT
+		B2U34_UNIT,
+		B2U35_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -71868,7 +72815,8 @@ var D = {
 		...B2U31_GRAMMAR,
 		...B2U32_GRAMMAR,
 		...B2U33_GRAMMAR,
-		...B2U34_GRAMMAR
+		...B2U34_GRAMMAR,
+		...B2U35_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -71922,7 +72870,8 @@ var D = {
 		...B2U31_DIALOGUES,
 		...B2U32_DIALOGUES,
 		...B2U33_DIALOGUES,
-		...B2U34_DIALOGUES
+		...B2U34_DIALOGUES,
+		...B2U35_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -71976,7 +72925,8 @@ var D = {
 		...B2U31_PATTERNS,
 		...B2U32_PATTERNS,
 		...B2U33_PATTERNS,
-		...B2U34_PATTERNS
+		...B2U34_PATTERNS,
+		...B2U35_PATTERNS
 	]
 };
 // src/ar.ts
@@ -78110,6 +79060,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"I confess I also took the wrong bag home.\""
 		}
 	],
+	D198: [
+		{
+			q: "In Listening 1, why does Yara cook for eleven when nine are coming?",
+			options: [
+				"Because two always arrive without saying.",
+				"Because the recipe is for four.",
+				"Because Omar has no car.",
+				"Because there is an abundance of rice."
+			],
+			answer: 0,
+			why: "\"Nine, or nine and the two who always arrive.\""
+		},
+		{
+			q: "In Listening 1, what does Omar say about the list?",
+			options: [
+				"Make it from the recipes, not from memory.",
+				"Make it at the door.",
+				"Make it for four people.",
+				"Make it without the meat."
+			],
+			answer: 0,
+			why: "\"Then make up the list from the recipes, not from memory.\""
+		},
+		{
+			q: "In Listening 1, what is Omar's assignment?",
+			options: [
+				"The oven.",
+				"The shopping.",
+				"The bread.",
+				"The invitations."
+			],
+			answer: 1,
+			why: "\"My assignment is the shopping, and I have no car.\""
+		}
+	],
+	D199: [
+		{
+			q: "In Listening 2, why does Hoda give Karim the potatoes?",
+			options: [
+				"Because he is early.",
+				"Because he is late.",
+				"Because the potatoes are cold.",
+				"Because she is busy with the bread."
+			],
+			answer: 0,
+			why: "\"You are early, so you get the potatoes. Peel them.\""
+		},
+		{
+			q: "In Listening 2, what does Hoda say parsley is?",
+			options: [
+				"The last ingredient.",
+				"The difference between a stew and a stew with parsley.",
+				"A waste of money.",
+				"The reason for the bunch."
+			],
+			answer: 1,
+			why: "\"Parsley is the difference between a stew and a stew with parsley.\""
+		},
+		{
+			q: "In Listening 2, how many lemons does Hoda want squeezed?",
+			options: [
+				"One.",
+				"Two.",
+				"Three.",
+				"Four."
+			],
+			answer: 1,
+			why: "\"Squeeze two, and stop before the third.\""
+		}
+	],
+	D200: [
+		{
+			q: "In Listening 3, what does Nour do about the stain on the tablecloth?",
+			options: [
+				"She turns the corner to the wall.",
+				"She buys another one.",
+				"She covers it with plates.",
+				"She washes it first."
+			],
+			answer: 0,
+			why: "\"Turn the corner to the wall and it is a new cloth.\""
+		},
+		{
+			q: "In Listening 3, what was decided about the rest of the food?",
+			options: [
+				"It goes in the recycling.",
+				"It stays in the boxes.",
+				"Half to Samir, half to Nour.",
+				"It goes to the neighbours."
+			],
+			answer: 2,
+			why: "\"The disposal of the rest was decided this morning: half to you, half to me.\""
+		},
+		{
+			q: "In Listening 3, where does the recycling go?",
+			options: [
+				"The blue bin by the door.",
+				"The box on the left.",
+				"The bottom drawer.",
+				"The bag in the kitchen."
+			],
+			answer: 0,
+			why: "\"The recycling is the blue bin by the door.\""
+		}
+	],
 	D192: [
 		{
 			q: "In Listening 1, how many people is the hall meant to hold?",
@@ -79753,6 +80808,18 @@ var LISTEN_ROLES = {
 		a: "سلمى",
 		b: "مريم"
 	},
+	D198: {
+		a: "يارا",
+		b: "عمر"
+	},
+	D199: {
+		a: "هدى",
+		b: "كريم"
+	},
+	D200: {
+		a: "نور",
+		b: "سمير"
+	},
 	D169: {
 		a: "رامي",
 		b: "سلمى"
@@ -79962,6 +81029,9 @@ var DLG_AUDIO = {
 	D195: "/assets/D195-CM_8rOWv.mp3",
 	D196: "/assets/D196-D_oYpa33.mp3",
 	D197: "/assets/D197-DKF1E5p0.mp3",
+	D198: "/assets/D198-BgjepMQ2.mp3",
+	D199: "/assets/D199-BETSauRw.mp3",
+	D200: "/assets/D200-CmUQRN99.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -86194,6 +87264,181 @@ var B2U34_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u35exam.ts
+var B2U35_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Every ___ is on the list except the one that matters.",
+		"options": [
+			"ingredient",
+			"tablecloth",
+			"compliment",
+			"disposal"
+		],
+		"answer": 0,
+		"why": "Every ingredient is on the list except the one that matters."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Rice is ___ at two kilos for nine people.",
+		"options": [
+			"sour",
+			"sufficient",
+			"salty",
+			"rough"
+		],
+		"answer": 1,
+		"why": "Rice is sufficient at two kilos, and a dozen eggs covers the rest."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The guest who arrives early is given the potatoes to ___.",
+		"options": [
+			"chop",
+			"stir",
+			"peel",
+			"mash"
+		],
+		"answer": 2,
+		"why": "The guest who arrives early is given the potatoes to peel."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ needs salt, and I cannot taste it twice.",
+		"options": [
+			"mixture",
+			"assignment",
+			"courtesy",
+			"recycling"
+		],
+		"answer": 0,
+		"why": "The mixture needs salt, and I cannot taste it twice."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "There was an ___ of bread and no way to keep it.",
+		"options": [
+			"appetite",
+			"abundance",
+			"assignment",
+			"ingredient"
+		],
+		"answer": 1,
+		"why": "There will be an abundance of rice and no room in the fridge."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ of the rest was decided this morning.",
+		"options": [
+			"compliment",
+			"courtesy",
+			"disposal",
+			"hospitality"
+		],
+		"answer": 2,
+		"why": "The disposal of the rest was decided this morning."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence uses the quantifier correctly?",
+		"options": [
+			"Not all guest eat meat.",
+			"Not all of guests eat meat.",
+			"Not all the guest eat meat.",
+			"Not all the guests eat meat."
+		],
+		"answer": 3,
+		"why": "not all + plural noun, and the article stays before the noun."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence means not one of them?",
+		"options": [
+			"None of guests eat meat.",
+			"None the guests eat meat.",
+			"None of the guests eat meat.",
+			"None guests eat meat."
+		],
+		"answer": 2,
+		"why": "none of + the, and the verb is plural in this sense."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses take out correctly?",
+		"options": [
+			"Take out the trays before the guests arrive.",
+			"Take out the guests to the garden.",
+			"Take out it before the food.",
+			"Take out to the trays."
+		],
+		"answer": 0,
+		"why": "take out takes the thing it removes, not a person and not a place."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Where does the pronoun go?",
+		"options": [
+			"Take out it now.",
+			"Take it out now.",
+			"Out take it now.",
+			"Take out now it."
+		],
+		"answer": 1,
+		"why": "A pronoun goes between the verb and the particle: take it out."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why does Yara cook for eleven when nine are coming?",
+		"options": [
+			"Because two always arrive without saying.",
+			"Because the recipe is for four.",
+			"Because Omar has no car.",
+			"Because there is an abundance of rice."
+		],
+		"answer": 0,
+		"why": "\"Nine, or nine and the two who always arrive.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does Hoda say the parsley is?",
+		"options": [
+			"The last ingredient.",
+			"The difference between a stew and a stew with parsley.",
+			"A waste of money.",
+			"The reason for the bunch."
+		],
+		"answer": 1,
+		"why": "\"Parsley is the difference between a stew and a stew with parsley.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what was decided about the rest of the food?",
+		"options": [
+			"It goes in the recycling.",
+			"It stays in the boxes.",
+			"Half to Samir, half to Nour.",
+			"It goes to the neighbours."
+		],
+		"answer": 2,
+		"why": "\"The disposal of the rest was decided this morning: half to you, half to me.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -86255,7 +87500,8 @@ var UNIT_DIALOGUE = {
 	B2U31: "D186",
 	B2U32: "D189",
 	B2U33: "D192",
-	B2U34: "D195"
+	B2U34: "D195",
+	B2U35: "D198"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -86574,6 +87820,11 @@ var UNIT_TEXTS = {
 		"D195",
 		"D196",
 		"D197"
+	],
+	B2U35: [
+		"D198",
+		"D199",
+		"D200"
 	]
 };
 // src/UnitExam.tsx
@@ -86626,6 +87877,7 @@ function buildItems(unitId) {
 		};
 	};
 	if (unitId === "B2U34") return B2U34_EXAM.map(resolveStored);
+	if (unitId === "B2U35") return B2U35_EXAM.map(resolveStored);
 	if (unitId === "B2U33") return B2U33_EXAM.map(resolveStored);
 	if (unitId === "B2U32") return B2U32_EXAM.map(resolveStored);
 	if (unitId === "B2U31") return B2U31_EXAM.map(resolveStored);
