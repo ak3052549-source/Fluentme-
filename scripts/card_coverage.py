@@ -113,9 +113,30 @@ def core_texts(unit):
     return [('script', text) for text in found]
 
 
+def homes(unit):
+    """Only the three places a card is met in context, not the drill in disguise.
+
+    The level's rule: a card is met again in the unit's dialogue lines, in its
+    pattern-box examples, or in its grammar examples. An exam item and another
+    card's example are the drill again in a different shape, so they do not count
+    here. This is the one definition; `tests/card_context_test.py` imports it, so
+    the worklist and the gate cannot measure different things.
+    """
+    out = []
+    for label, text in other_texts(unit):
+        if label.startswith('script') or label == 'grammar' or 'pattern' in label:
+            out.append((label, text))
+    for name, value in exports(os.path.join(DATA, unit + '.ts')).items():
+        if isinstance(value, list) and value and isinstance(value[0], dict) and 'examples' in value[0]:
+            for box in value:
+                for ex in box.get('examples') or []:
+                    out.append(('pattern box', ex.get('en', '')))
+    return out
+
+
 def coverage(unit):
     cards = load_ts(os.path.join(DATA, unit + '.ts'))
-    texts = other_texts(unit)
+    texts = homes(unit)
     rows = []
     for card in cards:
         word = card['en']

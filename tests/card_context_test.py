@@ -35,18 +35,7 @@ from word_forms import shows_en  # noqa: E402
 import card_coverage as C  # noqa: E402
 
 
-def homes(unit):
-    """Only the three places a card is met in context, not the drill in disguise."""
-    out = []
-    for label, text in C.other_texts(unit):
-        if label.startswith('script') or label == 'grammar' or 'pattern' in label:
-            out.append((label, text))
-    for name, value in C.exports(os.path.join(DATA, unit + '.ts')).items():
-        if isinstance(value, list) and value and isinstance(value[0], dict) and 'examples' in value[0]:
-            for box in value:
-                for ex in box.get('examples') or []:
-                    out.append(('pattern box', ex.get('en', '')))
-    return out
+homes = C.homes
 
 
 def unmet(unit):
@@ -63,16 +52,31 @@ def read_baseline():
     base = {}
     if not os.path.exists(BASELINE):
         return base
-    for row in open(BASELINE, encoding='utf-8').read().splitlines()[1:]:
-        if not row.strip():
+    for row in open(BASELINE, encoding='utf-8').read().splitlines():
+        if not row.strip() or row.startswith('#'):
             continue
         cells = row.split('\t')
-        base[cells[0]] = int(cells[1])
+        if cells[0] == 'unit':
+            continue
+        # The third column is the unmet count. Reading the card count here made
+        # the baseline a rubber stamp: unmet could never exceed the number of
+        # cards, so every unit in the file passed whatever it did.
+        base[cells[0]] = int(cells[2])
     return base
 
 
 def write_baseline(rows):
+    import subprocess
+    try:
+        head = subprocess.run(['git', 'rev-parse', '--short', 'HEAD'], cwd=ROOT,
+                              capture_output=True, text=True).stdout.strip()
+    except OSError:
+        head = 'unknown'
     with open(BASELINE, 'w', encoding='utf-8') as fh:
+        fh.write('# Snapshot of the coverage tool, not an authority. Regenerate with\n')
+        fh.write('# python3 tests/card_context_test.py --write-baseline; the gate fails\n')
+        fh.write('# when this file and the tool disagree. Written at %s from %s.\n'
+                 % (__import__('datetime').datetime.now().strftime('%Y-%m-%d %H:%M'), head))
         fh.write('unit\tcards\tunmet\tunmet_cards\n')
         for unit, total, missing in rows:
             fh.write('%s\t%d\t%d\t%s\n' % (unit, total, len(missing), ', '.join(missing)))
@@ -113,6 +117,24 @@ def main():
     if a.write_baseline:
         write_baseline(rows)
         print('baseline written: %d units -> %s' % (len(rows), BASELINE))
+    elif not a.strict and not a.units:
+        # A baseline that drifts from the tool is a lie that sits there for hours,
+        # so the tool's own answer is recomputed here and compared row by row.
+        committed = read_baseline()
+        drift = []
+        for unit, total, missing in rows:
+            if committed.get(unit, 0) != len(missing):
+                drift.append('%s: worklist says %d, the tool says %d'
+                             % (unit, committed.get(unit, 0), len(missing)))
+        for unit in committed:
+            if unit not in {r[0] for r in rows}:
+                drift.append('%s: in the worklist but not a unit any more' % unit)
+        if drift:
+            for d in drift[:10]:
+                print('DRIFT ' + d)
+            print('card_context_test: the worklist and the tool disagree in %d unit(s);'
+                  ' regenerate with --write-baseline' % len(drift))
+            return 1
     for row in failures:
         print('FAIL ' + row)
     total = sum(len(r[2]) for r in rows)
