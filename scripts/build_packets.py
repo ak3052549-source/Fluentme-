@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Build the reader packets for B2, eight units to a packet.
+
+A packet is what a reader reads, so it has to be built from the commit the work
+finished at, and it has to say which commit that was in its first line. The pass
+before this one shipped packets built one commit early, and a reader spent the
+night reporting lines that had already been fixed.
+
+    python3 scripts/build_packets.py [--from <rev>] [--out /downloads] [--size 8]
+"""
+import argparse
+import datetime
+import io
+import json
+import os
+import re
+import subprocess
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, 'src', 'data')
+LANG = os.path.join(DATA, 'lang', 'ar')
+TZ = datetime.timezone(datetime.timedelta(hours=2))  # the user's clock, EET
+
+
+def payload(path):
+    s = io.open(path, encoding='utf-8').read()
+    return json.JSONDecoder().raw_decode(s[s.index('['):])[0]
+
+
+def glosses(unit):
+    """The gloss sits inside the card for the first nine units and in the language
+    file beside it from B2U10 on."""
+    path = os.path.join(LANG, '%s.ts' % unit)
+    if not os.path.exists(path):
+        return {}
+    s = io.open(path, encoding='utf-8').read()
+    return json.JSONDecoder().raw_decode(s[s.index('{'):])[0]
+
+
+def unit_meta(path, name):
+    """The UNIT object is not JSON: its vocab_ids are computed with map(). Read the
+    three strings and the section list, which are."""
+    s = io.open(path, encoding='utf-8').read()
+    i = s.index('export const %s = ' % name)
+    block = s[i:]
+    meta = {}
+    for key in ('title_ar', 'title_en', 'goal_ar'):
+        meta[key] = re.search(r'"%s":\s*"((?:[^"\\]|\\.)*)"' % key, block).group(1)
+    meta['sections'] = [{'id': sid, 'title_ar': title}
+                        for sid, title in re.findall(
+                            r'\{ "id": "(B2U\d+S\d+)", "title_ar": "((?:[^"\\]|\\.)*)"', block)]
+    return meta
+
+
+def unit_lines(n):
+    unit = 'b2u%d' % n
+    up = unit.upper()
+    out = []
+    meta = unit_meta(os.path.join(DATA, '%s.ts' % unit), '%s_UNIT' % up)
+    out.append('===== UNIT %s  %s  %s' % (up, meta['title_en'], meta['title_ar']))
+    out.append('%s theme: %s' % (unit, meta['goal_ar']))
+    for sec in meta['sections']:
+        out.append('%s section %s: %s' % (unit, sec['id'], sec['title_ar']))
+    ar = glosses(unit)
+    for i, card in enumerate(payload(os.path.join(DATA, '%s.ts' % unit)), 1):
+        out.append('%s card %d headword: %s   part of speech: %s   section: %s'
+                   % (unit, i, card['en'], card['pos'], card['section']))
+        out.append('%s card %d sense: %s' % (unit, i, card['sense']))
+        out.append('%s card %d English example: %s' % (unit, i, card['ex_en']))
+        out.append('%s card %d Arabic gloss: %s' % (unit, i, card.get('ar') or ar.get(card['id'], '')))
+        out.append('%s card %d Arabic example: %s' % (unit, i, card['ex_ar']))
+    for d in payload(os.path.join(DATA, '%sdialogues.ts' % unit)):
+        out.append('%s dialogue %s: %s | %s' % (unit, d['id'], d['title_en'], d['title_ar']))
+        for i, line in enumerate(d['lines'], 1):
+            out.append('%s %s.%d speaker %s: %s || %s'
+                       % (unit, d['id'], i, line['who'], line['en'], line['ar']))
+    for i, item in enumerate(payload(os.path.join(DATA, '%sexam.ts' % unit)), 1):
+        kind = item.get('kind', 'item')
+        out.append('%s exam item %d (%s) prompt: %s' % (unit, i, kind, item['prompt']))
+        for j, opt in enumerate(item['options']):
+            out.append('%s exam item %d (%s) option %s: %s'
+                       % (unit, i, kind, 'ABCD'[j], opt))
+        out.append('%s exam item %d (%s) key: %s'
+                   % (unit, i, kind, 'ABCD'[item['answer']]))
+        out.append('%s exam item %d (%s) reason: %s' % (unit, i, kind, item['why']))
+    return out
+
+
+def head(rev):
+    r = subprocess.run(['git', 'rev-parse', '--short', rev], cwd=ROOT,
+                       capture_output=True, text=True)
+    return r.stdout.strip()
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--from', dest='rev', default='HEAD')
+    ap.add_argument('--out', default='/downloads')
+    ap.add_argument('--size', type=int, default=8)
+    ap.add_argument('--units', type=int, default=40)
+    a = ap.parse_args()
+    rev = head(a.rev)
+    built = datetime.datetime.now(TZ).strftime('%Y-%m-%d %H:%M %Z')
+    paths = []
+    for start in range(1, a.units + 1, a.size):
+        end = min(start + a.size - 1, a.units)
+        lines = ['===== PACKET B2U%d-B2U%d  built from %s at %s  (commit %s)'
+                 % (start, end, rev, built, rev)]
+        for n in range(start, end + 1):
+            lines.extend(unit_lines(n))
+        path = os.path.join(a.out, 'b2-packet-u%d-u%d-v7.txt' % (start, end))
+        io.open(path, 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+        paths.append(path)
+    for p in paths:
+        print(p)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

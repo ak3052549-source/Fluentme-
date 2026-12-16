@@ -34,6 +34,25 @@ the card wrong for that mouth stays as it is, and the exception is recorded with
 evidence (`docs/b2/voice-exceptions.tsv`, `docs/b2/review-findings.tsv`). u8
 `facilitate` is the recorded case.
 
+## The rule a false positive has to satisfy
+
+**A false positive is a fault in the rule, and the repair belongs in the rule, unless
+the sentence is better on its own terms, which is a judgement about the sentence and
+not about the test.**
+
+The first version of `speaker_gender_test` read "أن + imperfect" as a masculine
+address. Unvocalized Arabic writes "you (a man) do" and "she does" identically there,
+so eleven correct lines were flagged, and the first repair was to reword all eleven.
+That is the card fault in reverse: content bent to fit a check, which teaches the
+level to satisfy a test that still cannot read Arabic. The rule was fixed instead,
+the eleven lines restored, and one real error fell out of reading for the case the
+rule cannot see (D186.11, a man addressed with the feminine تحتاجيه).
+
+The test for which side moves is the same in both rules: ask what the artifact is
+for. A card is about what the level teaches, so it stays inside the new sentence. A
+sentence is about what the speaker says, so it stays and the rule moves - unless the
+sentence is better on its own terms, which is a judgement about the sentence.
+
 ## The checks, by what they defend
 
 ### The word is taught, not remembered
