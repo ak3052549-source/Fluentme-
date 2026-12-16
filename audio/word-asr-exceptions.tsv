@@ -3,3 +3,5 @@ B2U35	B2U35-28-natural.mp3	the word is bin	The word has been.	merge-split	the ca
 B2U35	B2U35-28-slow.mp3	the word is bin	The word has been.	merge-split	the same merge at the slow speed: "is bin" is heard as "has been", and the clip says the word
 B2U36	B2U36-12-natural.mp3	the word is patrol	The word is petrol.	homophone	patrol and petrol share one pronunciation in the English the recogniser is trained on, and the clip says patrol
 B2U36	B2U36-12-slow.mp3	the word is patrol	The word is petrol.	homophone	the same homophone at the slow speed: the word is present and audible, and the recogniser spells it petrol
+B2U38	B2U38-7-natural.mp3	the word is come along	The word has come along.	merge-split	the carrier and the first word merge into "has come", the same shape as "is bin" heard as "has been"; the phrase is present and nothing is missing
+B2U38	B2U38-7-slow.mp3	the word is come along	The word has come along.	merge-split	the same merge at the slow speed, with the phrase audible in full

@@ -249,8 +249,8 @@ export const B2U38 = [
         "en": "hunger",
         "pos": "اسم",
         "sense": "what decides the time of the picnic more than the plan",
-        "ex_en": "Hunger moved the picnic to ten thirty",
-        "ex_ar": "نقل الجوع النزهة إلى العاشرة والنصف.",
+        "ex_en": "Hunger moved the picnic an hour earlier than the plan",
+        "ex_ar": "نقل الجوع النزهة ساعة كاملة قبل الخطة.",
         "section": "B2U38S4",
         "src": "open-profile-selection"
     },

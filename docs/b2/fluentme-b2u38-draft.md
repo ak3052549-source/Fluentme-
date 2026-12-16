@@ -57,8 +57,8 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
    - ar: كان الجو قارسًا في السابعة ودافئًا في الحادية عشرة.
 22. **thirst** (noun) | what one bottle of water does not fix | عطش | Thirst decides the second stop more than the timetable does.
    - ar: العطش يقرّر التوقف الثاني أكثر من الجدول.
-23. **hunger** (noun) | what decides the time of the picnic more than the plan | جوع | Hunger moved the picnic to ten thirty.
-   - ar: نقل الجوع النزهة إلى العاشرة والنصف.
+23. **hunger** (noun) | what decides the time of the picnic more than the plan | جوع | Hunger moved the picnic an hour earlier than the plan.
+   - ar: نقل الجوع النزهة ساعة كاملة قبل الخطة.
 24. **tiring** (adjective) | the honest word for eight miles with a bag | متعب | The last mile is the tiring one and it is also the quietest.
    - ar: الميل الأخير هو المتعب وهو أيضًا الأهدأ.
 25. **packing** (noun) | the job that is left until the last ten minutes | تجهيز | The packing took ten minutes and the forgetting took the day.
