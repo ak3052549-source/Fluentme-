@@ -86,7 +86,7 @@ export const B2U7_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Two hours is easier to give than one, and people who cannot give two can help out for an hour.",
+                "en": "Two hours is an easier commitment than one, and people who cannot give two can help out for an hour.",
                 "ar": "ساعتان أسهل في العطاء من ساعة، ومن لا يستطيع ساعتين يمكنه أن يساعد ساعة."
             },
             {

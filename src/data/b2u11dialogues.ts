@@ -120,7 +120,7 @@ export const B2U11_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "My object is not the price, it is the payment date.",
+                "en": "My objection is not the price; it is the payment date.",
                 "ar": "اعتراضي ليس على السعر، بل على تاريخ الدفع."
             },
             {
@@ -185,7 +185,7 @@ export const B2U11_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is fair, and it is cheaper for us than a court.",
+                "en": "That is fair, and it is cheaper for us than going to court.",
                 "ar": "هذا منصف، وهو أرخص لنا من محكمة."
             },
             {
@@ -249,7 +249,7 @@ export const B2U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I will ask them to extend the appendix into the second page.",
+                "en": "I will ask them to move the appendix into the body, on the second page.",
                 "ar": "سأطلب منهم أن يمدّدوا الملحق إلى الصفحة الثانية."
             },
             {

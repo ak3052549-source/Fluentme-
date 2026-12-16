@@ -21,7 +21,7 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I am the interviewer, so I have to put a challenging question to you. When did you know?",
+                "en": "Let me put a challenging question to you. When did you know?",
                 "ar": "أنا من يُجري المقابلة، فعليّ أن أطرح عليك سؤالًا صعبًا. متى عرفتم؟"
             },
             {
@@ -120,7 +120,7 @@ export const B2U21_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "I am the correspondent on this file, and I have the letter.",
+                "en": "I have the letter, and I have covered this file for nine years.",
                 "ar": "أنا المراسل المكلّف بهذا الملف، ومعي الخطاب."
             },
             {
@@ -274,7 +274,7 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "We do think the impression matters, and I say that nervously rather than confidently.",
+                "en": "We do think the impression matters, and I am not comfortable saying it.",
                 "ar": "نرى أن الانطباع مهم، وأقول ذلك بتوتر لا بثقة."
             },
             {
@@ -299,7 +299,7 @@ export const B2U21_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It contradicts the date you gave on Tuesday, and a reader can refute one of them.",
+                "en": "It contradicts the date you gave on Tuesday, and a reader can check one of them against the letter.",
                 "ar": "يناقض التاريخ الذي أعطيته الثلاثاء، ويستطيع القارئ أن يردّ أحدهما."
             },
             {

@@ -323,7 +323,7 @@ export const B2U15_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The cable is our bench, not the design. Leave it, and twist the ends before the test so it does not catch on the wire.",
+                "en": "The cable problem is on our bench, not in the design. Leave it, and twist the ends before the test so they do not catch on the wire.",
                 "ar": "الكابل من طاولتنا لا من التصميم. اتركه، ولوِ الأطراف قبل الاختبار حتى لا يعلق بالسلك."
             },
             {

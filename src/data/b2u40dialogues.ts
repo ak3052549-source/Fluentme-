@@ -329,7 +329,7 @@ export const B2U40_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "He held in the bad news until the review was over.",
+                "en": "He held the bad news in until the review was over.",
                 "ar": "كتم الخبر السيئ حتى انتهت المراجعة."
             },
             {

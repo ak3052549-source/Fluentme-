@@ -1,681 +1,681 @@
 {
- "unit": "B2U24",
- "word_clips": [
-  {
-   "file": "public/wordaudio/B2U24-1-natural.mp3",
-   "text": "wheelchair",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈiːltʃɛɹ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-1-slow.mp3",
-   "text": "wheelchair",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈiːltʃɛɹ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-2-natural.mp3",
-   "text": "ramp",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈæmp"
-  },
-  {
-   "file": "public/wordaudio/B2U24-2-slow.mp3",
-   "text": "ramp",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈæmp"
-  },
-  {
-   "file": "public/wordaudio/B2U24-3-natural.mp3",
-   "text": "doorway",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈɔːɹweɪ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-3-slow.mp3",
-   "text": "doorway",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈɔːɹweɪ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-4-natural.mp3",
-   "text": "stair",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈɛɹ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-4-slow.mp3",
-   "text": "stair",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈɛɹ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-5-natural.mp3",
-   "text": "slope",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "slˈoʊp"
-  },
-  {
-   "file": "public/wordaudio/B2U24-5-slow.mp3",
-   "text": "slope",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "slˈoʊp"
-  },
-  {
-   "file": "public/wordaudio/B2U24-6-natural.mp3",
-   "text": "width",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈɪtθ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-6-slow.mp3",
-   "text": "width",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈɪtθ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-7-natural.mp3",
-   "text": "narrow",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "nˈæɹoʊ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-7-slow.mp3",
-   "text": "narrow",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "nˈæɹoʊ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-8-natural.mp3",
-   "text": "wide",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈaɪd"
-  },
-  {
-   "file": "public/wordaudio/B2U24-8-slow.mp3",
-   "text": "wide",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈaɪd"
-  },
-  {
-   "file": "public/wordaudio/B2U24-9-natural.mp3",
-   "text": "widen",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈaɪdən"
-  },
-  {
-   "file": "public/wordaudio/B2U24-9-slow.mp3",
-   "text": "widen",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈaɪdən"
-  },
-  {
-   "file": "public/wordaudio/B2U24-10-natural.mp3",
-   "text": "aisle",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈaɪəl"
-  },
-  {
-   "file": "public/wordaudio/B2U24-10-slow.mp3",
-   "text": "aisle",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈaɪəl"
-  },
-  {
-   "file": "public/wordaudio/B2U24-11-natural.mp3",
-   "text": "stage",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈeɪdʒ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-11-slow.mp3",
-   "text": "stage",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈeɪdʒ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-12-natural.mp3",
-   "text": "audience",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɔːdiəns"
-  },
-  {
-   "file": "public/wordaudio/B2U24-12-slow.mp3",
-   "text": "audience",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɔːdiəns"
-  },
-  {
-   "file": "public/wordaudio/B2U24-13-natural.mp3",
-   "text": "crowd",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kɹˈaʊd"
-  },
-  {
-   "file": "public/wordaudio/B2U24-13-slow.mp3",
-   "text": "crowd",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kɹˈaʊd"
-  },
-  {
-   "file": "public/wordaudio/B2U24-14-natural.mp3",
-   "text": "step",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈɛp"
-  },
-  {
-   "file": "public/wordaudio/B2U24-14-slow.mp3",
-   "text": "step",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈɛp"
-  },
-  {
-   "file": "public/wordaudio/B2U24-15-natural.mp3",
-   "text": "assist",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐsˈɪst"
-  },
-  {
-   "file": "public/wordaudio/B2U24-15-slow.mp3",
-   "text": "assist",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐsˈɪst"
-  },
-  {
-   "file": "public/wordaudio/B2U24-16-natural.mp3",
-   "text": "helper",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˈɛlpɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-16-slow.mp3",
-   "text": "helper",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˈɛlpɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-17-natural.mp3",
-   "text": "helpful",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˈɛlpfəl"
-  },
-  {
-   "file": "public/wordaudio/B2U24-17-slow.mp3",
-   "text": "helpful",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˈɛlpfəl"
-  },
-  {
-   "file": "public/wordaudio/B2U24-18-natural.mp3",
-   "text": "unhelpful",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ʌnhˈɛlpfəl"
-  },
-  {
-   "file": "public/wordaudio/B2U24-18-slow.mp3",
-   "text": "unhelpful",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ʌnhˈɛlpfəl"
-  },
-  {
-   "file": "public/wordaudio/B2U24-19-natural.mp3",
-   "text": "helpless",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˈɛlpləs"
-  },
-  {
-   "file": "public/wordaudio/B2U24-19-slow.mp3",
-   "text": "helpless",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˈɛlpləs"
-  },
-  {
-   "file": "public/wordaudio/B2U24-20-natural.mp3",
-   "text": "support",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "səpˈɔːɹt"
-  },
-  {
-   "file": "public/wordaudio/B2U24-20-slow.mp3",
-   "text": "support",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "səpˈɔːɹt"
-  },
-  {
-   "file": "public/wordaudio/B2U24-21-natural.mp3",
-   "text": "supportive",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "səpˈɔːɹɾɪv"
-  },
-  {
-   "file": "public/wordaudio/B2U24-21-slow.mp3",
-   "text": "supportive",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "səpˈɔːɹɾɪv"
-  },
-  {
-   "file": "public/wordaudio/B2U24-22-natural.mp3",
-   "text": "disabled",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˌɪsˈeɪbəld"
-  },
-  {
-   "file": "public/wordaudio/B2U24-22-slow.mp3",
-   "text": "disabled",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˌɪsˈeɪbəld"
-  },
-  {
-   "file": "public/wordaudio/B2U24-23-natural.mp3",
-   "text": "blind",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "blˈaɪnd"
-  },
-  {
-   "file": "public/wordaudio/B2U24-23-slow.mp3",
-   "text": "blind",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "blˈaɪnd"
-  },
-  {
-   "file": "public/wordaudio/B2U24-24-natural.mp3",
-   "text": "deaf",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈɛf"
-  },
-  {
-   "file": "public/wordaudio/B2U24-24-slow.mp3",
-   "text": "deaf",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈɛf"
-  },
-  {
-   "file": "public/wordaudio/B2U24-25-natural.mp3",
-   "text": "blindness",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "blˈaɪndnəs"
-  },
-  {
-   "file": "public/wordaudio/B2U24-25-slow.mp3",
-   "text": "blindness",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "blˈaɪndnəs"
-  },
-  {
-   "file": "public/wordaudio/B2U24-26-natural.mp3",
-   "text": "eyesight",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈaɪsaɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U24-26-slow.mp3",
-   "text": "eyesight",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈaɪsaɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U24-27-natural.mp3",
-   "text": "impair",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪmpˈɛɹ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-27-slow.mp3",
-   "text": "impair",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪmpˈɛɹ"
-  },
-  {
-   "file": "public/wordaudio/B2U24-28-natural.mp3",
-   "text": "caption",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈæpʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U24-28-slow.mp3",
-   "text": "caption",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈæpʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U24-29-natural.mp3",
-   "text": "subtitle",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈʌbtaɪɾəl"
-  },
-  {
-   "file": "public/wordaudio/B2U24-29-slow.mp3",
-   "text": "subtitle",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈʌbtaɪɾəl"
-  },
-  {
-   "file": "public/wordaudio/B2U24-30-natural.mp3",
-   "text": "elderly",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɛldɚli"
-  },
-  {
-   "file": "public/wordaudio/B2U24-30-slow.mp3",
-   "text": "elderly",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɛldɚli"
-  },
-  {
-   "file": "public/wordaudio/B2U24-31-natural.mp3",
-   "text": "companion",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kəmpˈæniən"
-  },
-  {
-   "file": "public/wordaudio/B2U24-31-slow.mp3",
-   "text": "companion",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kəmpˈæniən"
-  },
-  {
-   "file": "public/wordaudio/B2U24-32-natural.mp3",
-   "text": "accompany",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐkˈʌmpəni"
-  },
-  {
-   "file": "public/wordaudio/B2U24-32-slow.mp3",
-   "text": "accompany",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐkˈʌmpəni"
-  },
-  {
-   "file": "public/wordaudio/B2U24-33-natural.mp3",
-   "text": "accessibility",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "æksˌɛsəbˈɪlᵻɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U24-33-slow.mp3",
-   "text": "accessibility",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "æksˌɛsəbˈɪlᵻɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U24-34-natural.mp3",
-   "text": "step in",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈɛp ˈɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U24-34-slow.mp3",
-   "text": "step in",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈɛp ˈɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U24-35-natural.mp3",
-   "text": "back up",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bˈæk ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U24-35-slow.mp3",
-   "text": "back up",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bˈæk ˈʌp"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/B2U24S-1-sentence.mp3",
-   "text": "A wheelchair needs ninety centimetres, and the doorway has eighty.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-2-sentence.mp3",
-   "text": "The ramp is at the side door, and the side door is locked after eight.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-3-sentence.mp3",
-   "text": "The doorway is the whole argument, and it is eighty centimetres wide.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-4-sentence.mp3",
-   "text": "There are eleven stairs to the hall and no other way in.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-5-sentence.mp3",
-   "text": "The slope is one in eight, which is a ramp for a chair and a wall for a person pushing it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-6-sentence.mp3",
-   "text": "The width is written on the plan and the plan is not the door.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-7-sentence.mp3",
-   "text": "The doorway is narrow by ten centimetres, and ten centimetres is a person.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-8-sentence.mp3",
-   "text": "The other entrance is wide, and it is the one the staff use.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-9-sentence.mp3",
-   "text": "Widening the door costs less than the sign that says it is accessible.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-10-sentence.mp3",
-   "text": "The aisle is ninety centimetres and the chair is seventy-five, and the interval is the point.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-11-sentence.mp3",
-   "text": "The stage is a metre high and there is no way up but the front.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-12-sentence.mp3",
-   "text": "The audience was three hundred, and one of them came in through the kitchen.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-13-sentence.mp3",
-   "text": "The crowd at the side door is the reason the side door is closed.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-14-sentence.mp3",
-   "text": "One step, fifteen centimetres, and the whole evening is decided by it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-15-sentence.mp3",
-   "text": "Staff can assist, and the sign does not say where they are.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-16-sentence.mp3",
-   "text": "The helper is a volunteer, which means the help depends on a rota.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-17-sentence.mp3",
-   "text": "The staff were helpful and the building was not, and both are true.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-18-sentence.mp3",
-   "text": "The answer was unhelpful: they said the ramp exists and did not say it is locked.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-19-sentence.mp3",
-   "text": "Nobody wants to be helpless at the door of a theatre they paid for.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-20-sentence.mp3",
-   "text": "The support is written into the licence, which is why it happens at all.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-21-sentence.mp3",
-   "text": "The council is supportive in June and quiet in December.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-22-sentence.mp3",
-   "text": "Two hundred disabled residents signed, and the letter says \"users of the building\".",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-23-sentence.mp3",
-   "text": "A blind visitor needs the route described, not the sign enlarged.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-24-sentence.mp3",
-   "text": "A deaf visitor needs the announcement written, and the screen is behind the pillar.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-25-sentence.mp3",
-   "text": "Blindness is not the barrier here; the corridor is.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-26-sentence.mp3",
-   "text": "Her eyesight is poor and the programme is printed in six point.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-27-sentence.mp3",
-   "text": "The echo impairs hearing for everyone in the back six rows.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-28-sentence.mp3",
-   "text": "The captions are on one night a month, and the night is a Tuesday.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-29-sentence.mp3",
-   "text": "Subtitles are for the language and captions are for the sound, and the venue confuses them.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-30-sentence.mp3",
-   "text": "The elderly audience comes at six and the doors open at six.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-31-sentence.mp3",
-   "text": "A companion ticket is free, and the form for it is online only.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-32-sentence.mp3",
-   "text": "Staff will accompany you to the seat, if you find the staff.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-33-sentence.mp3",
-   "text": "Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-34-sentence.mp3",
-   "text": "The council stepped in when the theatre would not answer the letter.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U24S-35-sentence.mp3",
-   "text": "The photographs back up every sentence in the letter.",
-   "voice": "af_heart"
-  }
- ],
- "dialogues": [],
- "engine": "kokoro",
- "voice": "af_heart",
- "slots": [
-  "natural",
-  "slow",
-  "sentence"
- ]
+    "unit": "B2U24",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U24-1-natural.mp3",
+            "text": "wheelchair",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈiːltʃɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-1-slow.mp3",
+            "text": "wheelchair",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈiːltʃɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-2-natural.mp3",
+            "text": "ramp",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈæmp"
+        },
+        {
+            "file": "public/wordaudio/B2U24-2-slow.mp3",
+            "text": "ramp",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈæmp"
+        },
+        {
+            "file": "public/wordaudio/B2U24-3-natural.mp3",
+            "text": "doorway",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɔːɹweɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-3-slow.mp3",
+            "text": "doorway",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɔːɹweɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-4-natural.mp3",
+            "text": "stair",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-4-slow.mp3",
+            "text": "stair",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-5-natural.mp3",
+            "text": "slope",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "slˈoʊp"
+        },
+        {
+            "file": "public/wordaudio/B2U24-5-slow.mp3",
+            "text": "slope",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "slˈoʊp"
+        },
+        {
+            "file": "public/wordaudio/B2U24-6-natural.mp3",
+            "text": "width",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɪtθ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-6-slow.mp3",
+            "text": "width",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɪtθ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-7-natural.mp3",
+            "text": "narrow",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈæɹoʊ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-7-slow.mp3",
+            "text": "narrow",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈæɹoʊ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-8-natural.mp3",
+            "text": "wide",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U24-8-slow.mp3",
+            "text": "wide",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U24-9-natural.mp3",
+            "text": "widen",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈaɪdən"
+        },
+        {
+            "file": "public/wordaudio/B2U24-9-slow.mp3",
+            "text": "widen",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈaɪdən"
+        },
+        {
+            "file": "public/wordaudio/B2U24-10-natural.mp3",
+            "text": "aisle",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaɪəl"
+        },
+        {
+            "file": "public/wordaudio/B2U24-10-slow.mp3",
+            "text": "aisle",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaɪəl"
+        },
+        {
+            "file": "public/wordaudio/B2U24-11-natural.mp3",
+            "text": "stage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈeɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-11-slow.mp3",
+            "text": "stage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈeɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-12-natural.mp3",
+            "text": "audience",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɔːdiəns"
+        },
+        {
+            "file": "public/wordaudio/B2U24-12-slow.mp3",
+            "text": "audience",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɔːdiəns"
+        },
+        {
+            "file": "public/wordaudio/B2U24-13-natural.mp3",
+            "text": "crowd",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈaʊd"
+        },
+        {
+            "file": "public/wordaudio/B2U24-13-slow.mp3",
+            "text": "crowd",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈaʊd"
+        },
+        {
+            "file": "public/wordaudio/B2U24-14-natural.mp3",
+            "text": "step",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɛp"
+        },
+        {
+            "file": "public/wordaudio/B2U24-14-slow.mp3",
+            "text": "step",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɛp"
+        },
+        {
+            "file": "public/wordaudio/B2U24-15-natural.mp3",
+            "text": "assist",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈɪst"
+        },
+        {
+            "file": "public/wordaudio/B2U24-15-slow.mp3",
+            "text": "assist",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈɪst"
+        },
+        {
+            "file": "public/wordaudio/B2U24-16-natural.mp3",
+            "text": "helper",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɛlpɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-16-slow.mp3",
+            "text": "helper",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɛlpɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-17-natural.mp3",
+            "text": "helpful",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɛlpfəl"
+        },
+        {
+            "file": "public/wordaudio/B2U24-17-slow.mp3",
+            "text": "helpful",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɛlpfəl"
+        },
+        {
+            "file": "public/wordaudio/B2U24-18-natural.mp3",
+            "text": "unhelpful",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnhˈɛlpfəl"
+        },
+        {
+            "file": "public/wordaudio/B2U24-18-slow.mp3",
+            "text": "unhelpful",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnhˈɛlpfəl"
+        },
+        {
+            "file": "public/wordaudio/B2U24-19-natural.mp3",
+            "text": "helpless",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɛlpləs"
+        },
+        {
+            "file": "public/wordaudio/B2U24-19-slow.mp3",
+            "text": "helpless",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɛlpləs"
+        },
+        {
+            "file": "public/wordaudio/B2U24-20-natural.mp3",
+            "text": "support",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səpˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/B2U24-20-slow.mp3",
+            "text": "support",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səpˈɔːɹt"
+        },
+        {
+            "file": "public/wordaudio/B2U24-21-natural.mp3",
+            "text": "supportive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səpˈɔːɹɾɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U24-21-slow.mp3",
+            "text": "supportive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səpˈɔːɹɾɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U24-22-natural.mp3",
+            "text": "disabled",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌɪsˈeɪbəld"
+        },
+        {
+            "file": "public/wordaudio/B2U24-22-slow.mp3",
+            "text": "disabled",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌɪsˈeɪbəld"
+        },
+        {
+            "file": "public/wordaudio/B2U24-23-natural.mp3",
+            "text": "blind",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "blˈaɪnd"
+        },
+        {
+            "file": "public/wordaudio/B2U24-23-slow.mp3",
+            "text": "blind",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "blˈaɪnd"
+        },
+        {
+            "file": "public/wordaudio/B2U24-24-natural.mp3",
+            "text": "deaf",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛf"
+        },
+        {
+            "file": "public/wordaudio/B2U24-24-slow.mp3",
+            "text": "deaf",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛf"
+        },
+        {
+            "file": "public/wordaudio/B2U24-25-natural.mp3",
+            "text": "blindness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "blˈaɪndnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U24-25-slow.mp3",
+            "text": "blindness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "blˈaɪndnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U24-26-natural.mp3",
+            "text": "eyesight",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaɪsaɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U24-26-slow.mp3",
+            "text": "eyesight",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaɪsaɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U24-27-natural.mp3",
+            "text": "impair",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪmpˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-27-slow.mp3",
+            "text": "impair",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪmpˈɛɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U24-28-natural.mp3",
+            "text": "caption",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈæpʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U24-28-slow.mp3",
+            "text": "caption",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈæpʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U24-29-natural.mp3",
+            "text": "subtitle",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌbtaɪɾəl"
+        },
+        {
+            "file": "public/wordaudio/B2U24-29-slow.mp3",
+            "text": "subtitle",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌbtaɪɾəl"
+        },
+        {
+            "file": "public/wordaudio/B2U24-30-natural.mp3",
+            "text": "elderly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛldɚli"
+        },
+        {
+            "file": "public/wordaudio/B2U24-30-slow.mp3",
+            "text": "elderly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛldɚli"
+        },
+        {
+            "file": "public/wordaudio/B2U24-31-natural.mp3",
+            "text": "companion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəmpˈæniən"
+        },
+        {
+            "file": "public/wordaudio/B2U24-31-slow.mp3",
+            "text": "companion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəmpˈæniən"
+        },
+        {
+            "file": "public/wordaudio/B2U24-32-natural.mp3",
+            "text": "accompany",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐkˈʌmpəni"
+        },
+        {
+            "file": "public/wordaudio/B2U24-32-slow.mp3",
+            "text": "accompany",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐkˈʌmpəni"
+        },
+        {
+            "file": "public/wordaudio/B2U24-33-natural.mp3",
+            "text": "accessibility",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "æksˌɛsəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U24-33-slow.mp3",
+            "text": "accessibility",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "æksˌɛsəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U24-34-natural.mp3",
+            "text": "step in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɛp ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U24-34-slow.mp3",
+            "text": "step in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɛp ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U24-35-natural.mp3",
+            "text": "back up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈæk ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U24-35-slow.mp3",
+            "text": "back up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈæk ˈʌp"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U24S-1-sentence.mp3",
+            "text": "A wheelchair needs ninety centimetres, and the doorway has eighty.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-2-sentence.mp3",
+            "text": "The ramp is at the side door, and the side door is locked after eight.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-3-sentence.mp3",
+            "text": "The doorway is the whole argument, and it is eighty centimetres wide.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-4-sentence.mp3",
+            "text": "There are eleven stairs to the hall and no other way in.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-5-sentence.mp3",
+            "text": "The slope is one in eight, which is a ramp for a chair and a wall for a person pushing it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-6-sentence.mp3",
+            "text": "The width is written on the plan and the plan is not the door.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-7-sentence.mp3",
+            "text": "The doorway is narrow by ten centimetres, and ten centimetres is a person.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-8-sentence.mp3",
+            "text": "The other entrance is wide, and it is the one the staff use.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-9-sentence.mp3",
+            "text": "Widening the door costs less than the sign that says it is accessible.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-10-sentence.mp3",
+            "text": "The aisle is ninety centimetres and the chair is seventy-five, and the interval is the point.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-11-sentence.mp3",
+            "text": "The stage is a metre high and there is no way up but the front.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-12-sentence.mp3",
+            "text": "The audience was three hundred, and one of them came in through the kitchen.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-13-sentence.mp3",
+            "text": "The crowd at the side door is the reason the side door is closed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-14-sentence.mp3",
+            "text": "One step, fifteen centimetres, and the whole evening is decided by it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-15-sentence.mp3",
+            "text": "Staff can assist, and the sign does not say where they are.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-16-sentence.mp3",
+            "text": "The helper is a volunteer, which means the help depends on a rota.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-17-sentence.mp3",
+            "text": "The staff were helpful and the building was not, and both are true.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-18-sentence.mp3",
+            "text": "The answer was unhelpful: they said the ramp exists and did not say it is locked.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-19-sentence.mp3",
+            "text": "Nobody wants to be helpless at the door of a theatre they paid for.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-20-sentence.mp3",
+            "text": "The support is written into the licence, which is why it happens at all.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-21-sentence.mp3",
+            "text": "The council is supportive in June and quiet in December.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-22-sentence.mp3",
+            "text": "Two hundred disabled residents signed, and the letter says \"users of the building\".",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-23-sentence.mp3",
+            "text": "A blind visitor needs the route described, not the sign enlarged.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-24-sentence.mp3",
+            "text": "A deaf visitor needs the announcement written, and the screen is behind the pillar.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-25-sentence.mp3",
+            "text": "Blindness is not the barrier here; the corridor is.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-26-sentence.mp3",
+            "text": "Her eyesight is poor and the programme is printed in six point.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-27-sentence.mp3",
+            "text": "The echo impairs hearing for everyone in the back six rows.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-28-sentence.mp3",
+            "text": "The captions are on one night a month, and the night is a Tuesday.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-29-sentence.mp3",
+            "text": "Subtitles are for the language and captions are for the sound, and the venue confuses them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-30-sentence.mp3",
+            "text": "The elderly audience comes at six and the doors open at six.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-31-sentence.mp3",
+            "text": "A companion ticket is free, and the form for it is online only.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-32-sentence.mp3",
+            "text": "Staff will accompany you to the seat, if you find the staff.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-33-sentence.mp3",
+            "text": "Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-34-sentence.mp3",
+            "text": "The council stepped in when the theatre would not answer the letter.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U24S-35-sentence.mp3",
+            "text": "The photographs back up every sentence in the letter.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }

@@ -149,7 +149,7 @@ export const B2U2_EXAM = [
             "It is paint from the workshop years."
         ],
         "answer": 1,
-        "why": "\"That is from an old leak in the flat above. It was repaired and the boiler is guaranteed for two years.\"",
+        "why": "\"That is from an old leak in the flat above. It was repaired and the ceiling was repainted.\"",
         "listenIndex": 1
     },
     {

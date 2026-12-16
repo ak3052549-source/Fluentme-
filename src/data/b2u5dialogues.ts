@@ -56,7 +56,7 @@ export const B2U5_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "There is a scanner behind you. Correspond with the office by email after that.",
+                "en": "There is a scanner behind you. After that, send everything to the office by email.",
                 "ar": "هناك ماسح خلفك. راسل المكتب بالبريد الإلكتروني بعد ذلك."
             },
             {
@@ -220,7 +220,7 @@ export const B2U5_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Same desk, in July. Now please sign in, the line is waiting.",
+                "en": "Now please sign in; the line is waiting.",
                 "ar": "المكتب نفسه، في يوليو. الآن سجّل حضورك، فالصف ينتظر."
             }
         ]
@@ -274,7 +274,7 @@ export const B2U5_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The office requires that you inform your tutor before the Friday.",
+                "en": "The office requires that you inform your tutor before Friday.",
                 "ar": "يشترط المكتب أن تخبر مدرّسك قبل الجمعة."
             },
             {

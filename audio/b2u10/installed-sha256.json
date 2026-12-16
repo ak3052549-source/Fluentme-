@@ -737,7 +737,7 @@
  "B2U10S-1-sentence.mp3": {
   "bytes": 55214,
   "key": "763b5670afbbc16180faebfffb116067",
-  "sha256": "b371e8eaa6b402147db9fa4d2e27efd9b2e952519212a703f040a4529e915235",
+  "sha256": "68847cf3362ab34a4421d0da8835b88bb88365599349461e83114ec9b2362082",
   "slot": "sentence",
   "text": "The introduction should take ninety seconds, not five minutes"
  },
@@ -770,11 +770,11 @@
   "text": "The highlight of the report is the drop in March"
  },
  "B2U10S-14-sentence.mp3": {
-  "bytes": 33898,
-  "key": "c3eda6732102a991e2121955c9951a2b",
-  "sha256": "aec3df8a73a612b4529abeff6b81f45ce73fde3dc1f086432a6a3febe1650fab",
+  "bytes": 41839,
+  "key": "38537c80263d747551b9add0e2aabaa9",
+  "sha256": "9407cfea3e934680c1a878c021aac61e2f731d9edf43c8bfeebad959a21ffe15",
   "slot": "sentence",
-  "text": "One visual beats four lines of text"
+  "text": "One visual aid beats four lines of text."
  },
  "B2U10S-15-sentence.mp3": {
   "bytes": 43929,
@@ -814,7 +814,7 @@
  "B2U10S-2-sentence.mp3": {
   "bytes": 58976,
   "key": "efb7d033eb07502717b56944757a0e54",
-  "sha256": "1b7845fd9a4ee7ffd722e1a46e565e27772ec7ab3dd20b74768279abbad7cfc9",
+  "sha256": "0000e983c38f6cac0a370923496a450dccdc2191561b4943537c8aa632ee8120",
   "slot": "sentence",
   "text": "A narrative opening holds a room better than a list of figures"
  },

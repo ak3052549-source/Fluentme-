@@ -1,681 +1,681 @@
 {
- "unit": "B2U25",
- "word_clips": [
-  {
-   "file": "public/wordaudio/B2U25-1-natural.mp3",
-   "text": "transmission",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tɹænsmˈɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U25-1-slow.mp3",
-   "text": "transmission",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tɹænsmˈɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U25-2-natural.mp3",
-   "text": "depart",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dᵻpˈɑːɹt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-2-slow.mp3",
-   "text": "depart",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dᵻpˈɑːɹt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-3-natural.mp3",
-   "text": "aboard",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐbˈɔːɹd"
-  },
-  {
-   "file": "public/wordaudio/B2U25-3-slow.mp3",
-   "text": "aboard",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐbˈɔːɹd"
-  },
-  {
-   "file": "public/wordaudio/B2U25-4-natural.mp3",
-   "text": "conductor",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kəndˈʌktɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U25-4-slow.mp3",
-   "text": "conductor",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kəndˈʌktɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U25-5-natural.mp3",
-   "text": "navigate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "nˈævɪɡˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-5-slow.mp3",
-   "text": "navigate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "nˈævɪɡˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-6-natural.mp3",
-   "text": "missing",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈɪsɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U25-6-slow.mp3",
-   "text": "missing",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈɪsɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U25-7-natural.mp3",
-   "text": "crossroads",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kɹˈɔsɹoʊdz"
-  },
-  {
-   "file": "public/wordaudio/B2U25-7-slow.mp3",
-   "text": "crossroads",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kɹˈɔsɹoʊdz"
-  },
-  {
-   "file": "public/wordaudio/B2U25-8-natural.mp3",
-   "text": "diversion",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "daɪvˈɜːʒən"
-  },
-  {
-   "file": "public/wordaudio/B2U25-8-slow.mp3",
-   "text": "diversion",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "daɪvˈɜːʒən"
-  },
-  {
-   "file": "public/wordaudio/B2U25-9-natural.mp3",
-   "text": "alternative",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɔːltˈɜːnətˌɪv"
-  },
-  {
-   "file": "public/wordaudio/B2U25-9-slow.mp3",
-   "text": "alternative",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɔːltˈɜːnətˌɪv"
-  },
-  {
-   "file": "public/wordaudio/B2U25-10-natural.mp3",
-   "text": "alternatively",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɔːltˈɜːnətˌɪvli"
-  },
-  {
-   "file": "public/wordaudio/B2U25-10-slow.mp3",
-   "text": "alternatively",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɔːltˈɜːnətˌɪvli"
-  },
-  {
-   "file": "public/wordaudio/B2U25-11-natural.mp3",
-   "text": "traffic jam",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tɹˈæfɪk dʒˈæm"
-  },
-  {
-   "file": "public/wordaudio/B2U25-11-slow.mp3",
-   "text": "traffic jam",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tɹˈæfɪk dʒˈæm"
-  },
-  {
-   "file": "public/wordaudio/B2U25-12-natural.mp3",
-   "text": "rush hour",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈʌʃ ˈaʊɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U25-12-slow.mp3",
-   "text": "rush hour",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈʌʃ ˈaʊɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U25-13-natural.mp3",
-   "text": "indicate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɪndᵻkˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-13-slow.mp3",
-   "text": "indicate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɪndᵻkˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-14-natural.mp3",
-   "text": "overnight",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˌoʊvɚnˈaɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-14-slow.mp3",
-   "text": "overnight",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˌoʊvɚnˈaɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-15-natural.mp3",
-   "text": "weather forecast",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈɛðɚ fˈɔːɹkæst"
-  },
-  {
-   "file": "public/wordaudio/B2U25-15-slow.mp3",
-   "text": "weather forecast",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈɛðɚ fˈɔːɹkæst"
-  },
-  {
-   "file": "public/wordaudio/B2U25-16-natural.mp3",
-   "text": "fog",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fˈɑːɡ"
-  },
-  {
-   "file": "public/wordaudio/B2U25-16-slow.mp3",
-   "text": "fog",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fˈɑːɡ"
-  },
-  {
-   "file": "public/wordaudio/B2U25-17-natural.mp3",
-   "text": "stormy",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈɔːɹmi"
-  },
-  {
-   "file": "public/wordaudio/B2U25-17-slow.mp3",
-   "text": "stormy",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈɔːɹmi"
-  },
-  {
-   "file": "public/wordaudio/B2U25-18-natural.mp3",
-   "text": "snowstorm",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "snˈoʊstɔːɹm"
-  },
-  {
-   "file": "public/wordaudio/B2U25-18-slow.mp3",
-   "text": "snowstorm",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "snˈoʊstɔːɹm"
-  },
-  {
-   "file": "public/wordaudio/B2U25-19-natural.mp3",
-   "text": "threaten",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "θɹˈɛʔn"
-  },
-  {
-   "file": "public/wordaudio/B2U25-19-slow.mp3",
-   "text": "threaten",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "θɹˈɛʔn"
-  },
-  {
-   "file": "public/wordaudio/B2U25-20-natural.mp3",
-   "text": "evacuate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪvˈækjuːˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-20-slow.mp3",
-   "text": "evacuate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪvˈækjuːˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-21-natural.mp3",
-   "text": "anticipate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "æntˈɪsᵻpˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-21-slow.mp3",
-   "text": "anticipate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "æntˈɪsᵻpˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-22-natural.mp3",
-   "text": "anxious",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈæŋʃəs"
-  },
-  {
-   "file": "public/wordaudio/B2U25-22-slow.mp3",
-   "text": "anxious",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈæŋʃəs"
-  },
-  {
-   "file": "public/wordaudio/B2U25-23-natural.mp3",
-   "text": "anxiously",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈæŋʃəsli"
-  },
-  {
-   "file": "public/wordaudio/B2U25-23-slow.mp3",
-   "text": "anxiously",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈæŋʃəsli"
-  },
-  {
-   "file": "public/wordaudio/B2U25-24-natural.mp3",
-   "text": "annoyance",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐnˈɔɪəns"
-  },
-  {
-   "file": "public/wordaudio/B2U25-24-slow.mp3",
-   "text": "annoyance",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐnˈɔɪəns"
-  },
-  {
-   "file": "public/wordaudio/B2U25-25-natural.mp3",
-   "text": "anger",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈæŋɡɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U25-25-slow.mp3",
-   "text": "anger",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈæŋɡɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U25-26-natural.mp3",
-   "text": "panic",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˈænɪk"
-  },
-  {
-   "file": "public/wordaudio/B2U25-26-slow.mp3",
-   "text": "panic",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˈænɪk"
-  },
-  {
-   "file": "public/wordaudio/B2U25-27-natural.mp3",
-   "text": "desperate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈɛspɚɹət"
-  },
-  {
-   "file": "public/wordaudio/B2U25-27-slow.mp3",
-   "text": "desperate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈɛspɚɹət"
-  },
-  {
-   "file": "public/wordaudio/B2U25-28-natural.mp3",
-   "text": "unfortunate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ʌnfˈɔːɹtʃənət"
-  },
-  {
-   "file": "public/wordaudio/B2U25-28-slow.mp3",
-   "text": "unfortunate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ʌnfˈɔːɹtʃənət"
-  },
-  {
-   "file": "public/wordaudio/B2U25-29-natural.mp3",
-   "text": "unfortunately",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ʌnfˈɔːɹtʃənətli"
-  },
-  {
-   "file": "public/wordaudio/B2U25-29-slow.mp3",
-   "text": "unfortunately",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ʌnfˈɔːɹtʃənətli"
-  },
-  {
-   "file": "public/wordaudio/B2U25-30-natural.mp3",
-   "text": "fortunately",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fˈɔːɹtʃənətli"
-  },
-  {
-   "file": "public/wordaudio/B2U25-30-slow.mp3",
-   "text": "fortunately",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fˈɔːɹtʃənətli"
-  },
-  {
-   "file": "public/wordaudio/B2U25-31-natural.mp3",
-   "text": "complicate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈɑːmplᵻkˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-31-slow.mp3",
-   "text": "complicate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈɑːmplᵻkˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-32-natural.mp3",
-   "text": "complicated",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈɑːmplᵻkˌeɪɾᵻd"
-  },
-  {
-   "file": "public/wordaudio/B2U25-32-slow.mp3",
-   "text": "complicated",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈɑːmplᵻkˌeɪɾᵻd"
-  },
-  {
-   "file": "public/wordaudio/B2U25-33-natural.mp3",
-   "text": "run out",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈʌn ˈaʊt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-33-slow.mp3",
-   "text": "run out",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈʌn ˈaʊt"
-  },
-  {
-   "file": "public/wordaudio/B2U25-34-natural.mp3",
-   "text": "end up",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɛnd ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U25-34-slow.mp3",
-   "text": "end up",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɛnd ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U25-35-natural.mp3",
-   "text": "run over",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈʌn ˈoʊvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U25-35-slow.mp3",
-   "text": "run over",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈʌn ˈoʊvɚ"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/B2U25S-1-sentence.mp3",
-   "text": "The transmission failed on the bridge, and the car rolled to the side.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-2-sentence.mp3",
-   "text": "The nine o'clock departs from platform four, and platform four is closed.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-3-sentence.mp3",
-   "text": "Everyone is aboard and nobody knows why we are not moving.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-4-sentence.mp3",
-   "text": "The conductor walked the length of the train twice and said nothing.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-5-sentence.mp3",
-   "text": "Nobody could navigate the station with two signs pointing at each other.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-6-sentence.mp3",
-   "text": "The bag is missing and the form asks for its weight.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-7-sentence.mp3",
-   "text": "The crossroads has no sign and the map has no crossroads.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-8-sentence.mp3",
-   "text": "The diversion adds forty minutes and eleven kilometres.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-9-sentence.mp3",
-   "text": "The alternative is a coach at six, and it is already full.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-10-sentence.mp3",
-   "text": "Alternatively, you can stay the night and travel at six.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-11-sentence.mp3",
-   "text": "The traffic jam starts at the bridge and ends after the bridge.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-12-sentence.mp3",
-   "text": "The diversion runs into rush hour, which is how a delay doubles.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-13-sentence.mp3",
-   "text": "The board indicates nothing, which is itself information.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-14-sentence.mp3",
-   "text": "An overnight stop costs a hotel and saves a day.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-15-sentence.mp3",
-   "text": "The weather forecast said nothing about the pass, and the pass is closed.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-16-sentence.mp3",
-   "text": "The fog closed the airport and the airline called it weather.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-17-sentence.mp3",
-   "text": "The crossing is stormy from November, and the boat still sails.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-18-sentence.mp3",
-   "text": "The snowstorm closed the road at four and the sign said so at six.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-19-sentence.mp3",
-   "text": "The union threatens a strike on Friday, which is the day everyone travels.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-20-sentence.mp3",
-   "text": "They evacuated the platform and left the luggage on it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-21-sentence.mp3",
-   "text": "The company did not anticipate the fog, and the fog comes every December.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-22-sentence.mp3",
-   "text": "She is anxious about the connection and the connection is the least of it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-23-sentence.mp3",
-   "text": "He looked anxiously at the board and the board looked back.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-24-sentence.mp3",
-   "text": "The annoyance is not the hour, it is the fourth announcement.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-25-sentence.mp3",
-   "text": "The anger came at the desk, and the desk had not decided anything.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-26-sentence.mp3",
-   "text": "The panic started when the word \"evacuate\" was used for a broken door.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-27-sentence.mp3",
-   "text": "By ten, people were desperate enough to take the coach.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-28-sentence.mp3",
-   "text": "The delay is unfortunate and the silence is worse.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-29-sentence.mp3",
-   "text": "Unfortunately the alternative left at six, and it is seven.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-30-sentence.mp3",
-   "text": "Fortunately the conductor knew the diversion and said so.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-31-sentence.mp3",
-   "text": "One closed road does not complicate a journey; three do.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-32-sentence.mp3",
-   "text": "The plan is complicated because it was written by four offices.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-33-sentence.mp3",
-   "text": "The vouchers ran out before the queue did.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-34-sentence.mp3",
-   "text": "We ended up in a town with one hotel and no timetable.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U25S-35-sentence.mp3",
-   "text": "The works ran over by two hours and the sign was never changed.",
-   "voice": "af_heart"
-  }
- ],
- "dialogues": [],
- "engine": "kokoro",
- "voice": "af_heart",
- "slots": [
-  "natural",
-  "slow",
-  "sentence"
- ]
+    "unit": "B2U25",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U25-1-natural.mp3",
+            "text": "transmission",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹænsmˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U25-1-slow.mp3",
+            "text": "transmission",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹænsmˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U25-2-natural.mp3",
+            "text": "depart",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻpˈɑːɹt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-2-slow.mp3",
+            "text": "depart",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻpˈɑːɹt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-3-natural.mp3",
+            "text": "aboard",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐbˈɔːɹd"
+        },
+        {
+            "file": "public/wordaudio/B2U25-3-slow.mp3",
+            "text": "aboard",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐbˈɔːɹd"
+        },
+        {
+            "file": "public/wordaudio/B2U25-4-natural.mp3",
+            "text": "conductor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəndˈʌktɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U25-4-slow.mp3",
+            "text": "conductor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəndˈʌktɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U25-5-natural.mp3",
+            "text": "navigate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈævɪɡˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-5-slow.mp3",
+            "text": "navigate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈævɪɡˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-6-natural.mp3",
+            "text": "missing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɪsɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U25-6-slow.mp3",
+            "text": "missing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɪsɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U25-7-natural.mp3",
+            "text": "crossroads",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈɔsɹoʊdz"
+        },
+        {
+            "file": "public/wordaudio/B2U25-7-slow.mp3",
+            "text": "crossroads",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈɔsɹoʊdz"
+        },
+        {
+            "file": "public/wordaudio/B2U25-8-natural.mp3",
+            "text": "diversion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "daɪvˈɜːʒən"
+        },
+        {
+            "file": "public/wordaudio/B2U25-8-slow.mp3",
+            "text": "diversion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "daɪvˈɜːʒən"
+        },
+        {
+            "file": "public/wordaudio/B2U25-9-natural.mp3",
+            "text": "alternative",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɔːltˈɜːnətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U25-9-slow.mp3",
+            "text": "alternative",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɔːltˈɜːnətˌɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U25-10-natural.mp3",
+            "text": "alternatively",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɔːltˈɜːnətˌɪvli"
+        },
+        {
+            "file": "public/wordaudio/B2U25-10-slow.mp3",
+            "text": "alternatively",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɔːltˈɜːnətˌɪvli"
+        },
+        {
+            "file": "public/wordaudio/B2U25-11-natural.mp3",
+            "text": "traffic jam",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈæfɪk dʒˈæm"
+        },
+        {
+            "file": "public/wordaudio/B2U25-11-slow.mp3",
+            "text": "traffic jam",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈæfɪk dʒˈæm"
+        },
+        {
+            "file": "public/wordaudio/B2U25-12-natural.mp3",
+            "text": "rush hour",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌʃ ˈaʊɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U25-12-slow.mp3",
+            "text": "rush hour",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌʃ ˈaʊɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U25-13-natural.mp3",
+            "text": "indicate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪndᵻkˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-13-slow.mp3",
+            "text": "indicate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪndᵻkˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-14-natural.mp3",
+            "text": "overnight",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌoʊvɚnˈaɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-14-slow.mp3",
+            "text": "overnight",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌoʊvɚnˈaɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-15-natural.mp3",
+            "text": "weather forecast",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɛðɚ fˈɔːɹkæst"
+        },
+        {
+            "file": "public/wordaudio/B2U25-15-slow.mp3",
+            "text": "weather forecast",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɛðɚ fˈɔːɹkæst"
+        },
+        {
+            "file": "public/wordaudio/B2U25-16-natural.mp3",
+            "text": "fog",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɑːɡ"
+        },
+        {
+            "file": "public/wordaudio/B2U25-16-slow.mp3",
+            "text": "fog",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɑːɡ"
+        },
+        {
+            "file": "public/wordaudio/B2U25-17-natural.mp3",
+            "text": "stormy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɔːɹmi"
+        },
+        {
+            "file": "public/wordaudio/B2U25-17-slow.mp3",
+            "text": "stormy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɔːɹmi"
+        },
+        {
+            "file": "public/wordaudio/B2U25-18-natural.mp3",
+            "text": "snowstorm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "snˈoʊstɔːɹm"
+        },
+        {
+            "file": "public/wordaudio/B2U25-18-slow.mp3",
+            "text": "snowstorm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "snˈoʊstɔːɹm"
+        },
+        {
+            "file": "public/wordaudio/B2U25-19-natural.mp3",
+            "text": "threaten",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "θɹˈɛʔn"
+        },
+        {
+            "file": "public/wordaudio/B2U25-19-slow.mp3",
+            "text": "threaten",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "θɹˈɛʔn"
+        },
+        {
+            "file": "public/wordaudio/B2U25-20-natural.mp3",
+            "text": "evacuate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪvˈækjuːˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-20-slow.mp3",
+            "text": "evacuate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪvˈækjuːˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-21-natural.mp3",
+            "text": "anticipate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "æntˈɪsᵻpˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-21-slow.mp3",
+            "text": "anticipate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "æntˈɪsᵻpˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-22-natural.mp3",
+            "text": "anxious",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæŋʃəs"
+        },
+        {
+            "file": "public/wordaudio/B2U25-22-slow.mp3",
+            "text": "anxious",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæŋʃəs"
+        },
+        {
+            "file": "public/wordaudio/B2U25-23-natural.mp3",
+            "text": "anxiously",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæŋʃəsli"
+        },
+        {
+            "file": "public/wordaudio/B2U25-23-slow.mp3",
+            "text": "anxiously",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæŋʃəsli"
+        },
+        {
+            "file": "public/wordaudio/B2U25-24-natural.mp3",
+            "text": "annoyance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐnˈɔɪəns"
+        },
+        {
+            "file": "public/wordaudio/B2U25-24-slow.mp3",
+            "text": "annoyance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐnˈɔɪəns"
+        },
+        {
+            "file": "public/wordaudio/B2U25-25-natural.mp3",
+            "text": "anger",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæŋɡɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U25-25-slow.mp3",
+            "text": "anger",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæŋɡɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U25-26-natural.mp3",
+            "text": "panic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈænɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U25-26-slow.mp3",
+            "text": "panic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈænɪk"
+        },
+        {
+            "file": "public/wordaudio/B2U25-27-natural.mp3",
+            "text": "desperate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛspɚɹət"
+        },
+        {
+            "file": "public/wordaudio/B2U25-27-slow.mp3",
+            "text": "desperate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛspɚɹət"
+        },
+        {
+            "file": "public/wordaudio/B2U25-28-natural.mp3",
+            "text": "unfortunate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnfˈɔːɹtʃənət"
+        },
+        {
+            "file": "public/wordaudio/B2U25-28-slow.mp3",
+            "text": "unfortunate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnfˈɔːɹtʃənət"
+        },
+        {
+            "file": "public/wordaudio/B2U25-29-natural.mp3",
+            "text": "unfortunately",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnfˈɔːɹtʃənətli"
+        },
+        {
+            "file": "public/wordaudio/B2U25-29-slow.mp3",
+            "text": "unfortunately",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnfˈɔːɹtʃənətli"
+        },
+        {
+            "file": "public/wordaudio/B2U25-30-natural.mp3",
+            "text": "fortunately",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːɹtʃənətli"
+        },
+        {
+            "file": "public/wordaudio/B2U25-30-slow.mp3",
+            "text": "fortunately",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːɹtʃənətli"
+        },
+        {
+            "file": "public/wordaudio/B2U25-31-natural.mp3",
+            "text": "complicate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːmplᵻkˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-31-slow.mp3",
+            "text": "complicate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːmplᵻkˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-32-natural.mp3",
+            "text": "complicated",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːmplᵻkˌeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/B2U25-32-slow.mp3",
+            "text": "complicated",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːmplᵻkˌeɪɾᵻd"
+        },
+        {
+            "file": "public/wordaudio/B2U25-33-natural.mp3",
+            "text": "run out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌn ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-33-slow.mp3",
+            "text": "run out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌn ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U25-34-natural.mp3",
+            "text": "end up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛnd ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U25-34-slow.mp3",
+            "text": "end up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛnd ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U25-35-natural.mp3",
+            "text": "run over",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌn ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U25-35-slow.mp3",
+            "text": "run over",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌn ˈoʊvɚ"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U25S-1-sentence.mp3",
+            "text": "The transmission failed on the bridge, and the car rolled to the side.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-2-sentence.mp3",
+            "text": "The nine o'clock departs from platform four, and platform four is closed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-3-sentence.mp3",
+            "text": "Everyone is aboard and nobody knows why we are not moving.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-4-sentence.mp3",
+            "text": "The conductor walked the length of the train twice and said nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-5-sentence.mp3",
+            "text": "Nobody could navigate the station with two signs pointing at each other.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-6-sentence.mp3",
+            "text": "The bag is missing and the form asks for its weight.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-7-sentence.mp3",
+            "text": "The crossroads has no sign and the map has no crossroads.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-8-sentence.mp3",
+            "text": "The diversion adds forty minutes and eleven kilometres.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-9-sentence.mp3",
+            "text": "The alternative is a coach at six, and it is already full.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-10-sentence.mp3",
+            "text": "Alternatively, you can stay the night and travel at six.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-11-sentence.mp3",
+            "text": "The traffic jam starts at the bridge and ends after the bridge.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-12-sentence.mp3",
+            "text": "The diversion runs into rush hour, which is how a delay doubles.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-13-sentence.mp3",
+            "text": "The board indicates nothing, which is itself information.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-14-sentence.mp3",
+            "text": "An overnight stop costs a hotel and saves a day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-15-sentence.mp3",
+            "text": "The weather forecast said nothing about the pass, and the pass is closed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-16-sentence.mp3",
+            "text": "The fog closed the airport and the airline called it weather.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-17-sentence.mp3",
+            "text": "The crossing is stormy from November, and the boat still sails.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-18-sentence.mp3",
+            "text": "The snowstorm closed the road at four and the sign said so at six.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-19-sentence.mp3",
+            "text": "The union threatens a strike on Friday, which is the day everyone travels.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-20-sentence.mp3",
+            "text": "They evacuated the platform and left the luggage on it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-21-sentence.mp3",
+            "text": "The company did not anticipate the fog, and the fog comes every December.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-22-sentence.mp3",
+            "text": "She is anxious about the connection and the connection is the least of it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-23-sentence.mp3",
+            "text": "He looked anxiously at the board and the board looked back.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-24-sentence.mp3",
+            "text": "The annoyance is not the hour, it is the fourth announcement.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-25-sentence.mp3",
+            "text": "The anger came at the desk, and the desk had not decided anything.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-26-sentence.mp3",
+            "text": "The panic started when the word \"evacuate\" was used for a broken door.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-27-sentence.mp3",
+            "text": "By ten, people were desperate enough to take the coach.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-28-sentence.mp3",
+            "text": "The delay is unfortunate and the silence is worse.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-29-sentence.mp3",
+            "text": "Unfortunately the alternative left at six, and it is seven.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-30-sentence.mp3",
+            "text": "Fortunately the conductor knew the diversion and said so.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-31-sentence.mp3",
+            "text": "One closed road does not complicate a journey; three do.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-32-sentence.mp3",
+            "text": "The plan is complicated because it was written by four offices.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-33-sentence.mp3",
+            "text": "The vouchers ran out before the queue did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-34-sentence.mp3",
+            "text": "We ended up in a town with one hotel and no timetable.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U25S-35-sentence.mp3",
+            "text": "The works ran over by two hours and the sign was never changed.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }

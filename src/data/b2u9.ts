@@ -29,7 +29,7 @@ export const B2U9 = [
         "en": "authority",
         "pos": "اسم",
         "sense": "the right to decide or to order something",
-        "ex_en": "You have the authority to sign up to two hundred pounds.",
+        "ex_en": "You have the authority to sign off up to two hundred pounds.",
         "ex_ar": "لديك الصلاحية للتوقيع حتى مئتي جنيه.",
         "section": "B2U9S1",
         "src": "open-profile-selection"
@@ -282,7 +282,7 @@ export const B2U9 = [
         "en": "superior",
         "pos": "صفة",
         "sense": "higher in rank",
-        "ex_en": "Ask your superior before you change the rota.",
+        "ex_en": "Ask someone superior to you before you change the rota.",
         "ex_ar": "اسأل من هو أعلى رتبة قبل أن تغيّر الجدول.",
         "section": "B2U9S4",
         "src": "open-profile-selection"

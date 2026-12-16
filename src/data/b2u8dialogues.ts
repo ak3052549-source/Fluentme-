@@ -204,7 +204,7 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Put them in the three, and leave the one by the amplifier empty.",
+                "en": "Put them in the three free seats, and leave the one by the amplifier empty.",
                 "ar": "ضعهم في الثلاثة، واترك المقعد الذي بجانب مضخّم الصوت فارغًا."
             },
             {
@@ -243,7 +243,7 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The thanks stay, the questions go to two. The grant was given for the evening, not for the speeches.",
+                "en": "The thanks stay, the questions go to two. The grant was given for the whole evening, so the evening has to run on time.",
                 "ar": "الشكر يبقى، والأسئلة تُقصّ إلى اثنين. المنحة كانت لهذه الأمسية، لا للخطابات."
             },
             {
@@ -288,7 +288,7 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The stall took more than the grant cost, and the rest goes to the workshop.",
+                "en": "The stall raised more than the grant was worth, and the rest goes to the workshop.",
                 "ar": "جمع الكشك أكثر من تكلفة المنحة، والباقي يذهب إلى ورشة العمل."
             },
             {

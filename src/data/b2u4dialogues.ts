@@ -15,7 +15,7 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That was the summer we photographed every birthday on the same wall.",
+                "en": "That was the summer we took a photo on every birthday, against the same wall.",
                 "ar": "كان ذلك الصيف الذي صوّرنا فيه كل عيد ميلاد على الحائط نفسه."
             },
             {
@@ -70,7 +70,7 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "He believed in us more than the coach did.",
+                "en": "He believed in us more than anyone else did.",
                 "ar": "كان يؤمن بنا أكثر من المدرّب."
             },
             {
@@ -85,17 +85,17 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "On impulse, or after a long ponder?",
+                "en": "On impulse, or after a long think?",
                 "ar": "باندفاع مفاجئ أم بعد تأمّل طويل؟"
             },
             {
                 "who": "A",
-                "en": "After a long ponder. I pondered it for a year.",
+                "en": "After a long think. I pondered it for a year.",
                 "ar": "بعد تأمّل طويل. تأمّلت الأمر سنة كاملة."
             },
             {
                 "who": "B",
-                "en": "When I look back on those years, I get reflective and remember the noise, not the lessons we learned independently.",
+                "en": "When I look back on those years, I get reflective and remember the noise, not the lessons.",
                 "ar": "حين أنظر إلى تلك السنوات أصبح متأملًا وأتذكر الضجيج، لا الدروس التي تعلمناها باستقلال."
             },
             {
@@ -248,7 +248,7 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is exactly what a legend would say. Everyone believed you.",
+                "en": "That is exactly what a famous liar would say. Everyone believed you.",
                 "ar": "هذا ما يقوله أسطورة تمامًا. صدّقك الجميع."
             },
             {

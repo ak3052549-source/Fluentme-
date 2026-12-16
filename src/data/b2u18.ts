@@ -117,7 +117,7 @@ export const B2U18 = [
         "en": "bulb",
         "pos": "اسم",
         "sense": "the glass part that makes light",
-        "ex_en": "The bulb is the cheapest fault in the house and the one people live with longest.",
+        "ex_en": "The bulb is the cheapest thing to fail in the house, and the one people live with longest.",
         "ex_ar": "المصباح أرخص عطل في البيت وأطول الأعطال عيشًا مع الناس.",
         "section": "B2U18S2",
         "src": "open-profile-selection"

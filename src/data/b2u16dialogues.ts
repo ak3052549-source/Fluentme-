@@ -308,7 +308,7 @@ export const B2U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Two are permanent in the next release, and one stays open.",
+                "en": "Two get a permanent fix in the next release, and one stays open.",
                 "ar": "اثنان دائميان في الإصدار القادم، وواحد يبقى مفتوحًا."
             },
             {

@@ -314,7 +314,7 @@ export const B2U6_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Good. Any risk you want on the record?",
+                "en": "Good. Any risk you want to put on the record?",
                 "ar": "جيد. أي خطر تريد تسجيله؟"
             },
             {

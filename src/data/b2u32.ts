@@ -84,7 +84,7 @@ export const B2U32 = [
         "en": "forgive",
         "pos": "فعل",
         "sense": "to put the thing down and stop carrying it",
-        "ex_en": "Forgive is not forget; it is deciding not to bring it up again.",
+        "ex_en": "To forgive is not to forget; it is deciding not to bring it up again.",
         "ex_ar": "المغفرة ليست نسيانًا؛ إنها قرار ألا تذكره مرة أخرى.",
         "section": "B2U32S2",
         "src": "open-profile-selection"
@@ -139,7 +139,7 @@ export const B2U32 = [
         "en": "shame",
         "pos": "اسم",
         "sense": "the same feeling, named by the person who caused it",
-        "ex_en": "He said shame before he said sorry, and the order mattered.",
+        "ex_en": "He named the shame before he apologised, and the order mattered.",
         "ex_ar": "قال \"عار\" قبل أن يقول \"آسف\"، والترتيب كان مهمًا.",
         "section": "B2U32S2",
         "src": "open-profile-selection"
@@ -172,7 +172,7 @@ export const B2U32 = [
         "en": "loyal",
         "pos": "صفة",
         "sense": "on their side when they are not in the room",
-        "ex_en": "Loyal is what you are in the other conversation.",
+        "ex_en": "Being loyal means being on their side in the conversation they are not in.",
         "ex_ar": "الإخلاص هو ما تكونه في الحديث الآخر.",
         "section": "B2U32S3",
         "src": "open-profile-selection"

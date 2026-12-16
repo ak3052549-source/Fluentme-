@@ -165,7 +165,7 @@ export const B2U26_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The league. Six clubs, one table, and a tournament in March, and two of them pursue it seriously.",
+                "en": "The league: six clubs, one table, and a tournament in March, and two of the clubs take it seriously.",
                 "ar": "الدوري. ستة أندية، وطاولة واحدة، ودورة في مارس، واثنان منها يسعيان إليها بجدية."
             },
             {

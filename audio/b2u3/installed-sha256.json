@@ -31,6 +31,7 @@
  },
  "B2U3-10.carrier.wav": {
   "bytes": 0,
+  "key": "d638b5a05322741bbe177f144297a7d1",
   "sha256": "carrier",
   "slot": "carrier",
   "text": "the word is reluctant"
@@ -636,10 +637,11 @@
   "text": "We split the electricity bill three ways at the end of each month."
  },
  "B2U3S-10-sentence.mp3": {
-  "bytes": 47273,
-  "sha256": "7348aad66737ada05539381eb5b739a64f7261873d7a7df0cfc2b610a90ef0d1",
+  "bytes": 63573,
+  "key": "e9c98258ba01b3ac599ca42acef24cba",
+  "sha256": "312c8613fced13145f981525d3f5a3b2df7f390a5b649cf49e3d5fd8377310df",
   "slot": "sentence",
-  "text": "He was reluctant to bring up the dishes a third time."
+  "text": "He was reluctant to raise the subject of the dishes a third time."
  },
  "B2U3S-11-sentence.mp3": {
   "bytes": 47691,

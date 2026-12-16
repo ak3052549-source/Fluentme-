@@ -315,7 +315,7 @@ export const B2U17 = [
         "en": "solar",
         "pos": "صفة",
         "sense": "using the sun's power",
-        "ex_en": "A solar pump costs more in March and nothing in July.",
+        "ex_en": "A solar pump costs more to buy, and nothing to run.",
         "ex_ar": "المضخّة الشمسية تكلّف أكثر في مارس ولا شيء في يوليو.",
         "section": "B2U17S5",
         "src": "open-profile-selection"

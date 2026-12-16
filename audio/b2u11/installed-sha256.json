@@ -798,11 +798,11 @@
   "text": "They want a deposit of twenty per cent before they start"
  },
  "B2U11S-15-sentence.mp3": {
-  "bytes": 48527,
-  "key": "70414909729ed8a6dff517e2147c275a",
-  "sha256": "598c0f3b6ed116094b5582fda2d98b2b8fb6f8af70ad017f7421d45fcfeac03a",
+  "bytes": 53124,
+  "key": "75622c4c33e992b932df31f760a94df8",
+  "sha256": "88d02e371e2c64a6705b5447b2d651d7cb29a7a1c41a3af8b41c58d4f542ac23",
   "slot": "sentence",
-  "text": "My object is not the price, it is the payment date"
+  "text": "I don't object to the price; I object to the payment date."
  },
  "B2U11S-16-sentence.mp3": {
   "bytes": 58976,
@@ -973,11 +973,11 @@
   "text": "Every term has a number beside it, and the number is what we argue about"
  },
  "B2U11S-5-sentence.mp3": {
-  "bytes": 46019,
-  "key": "95896d9e7d532c92633318650d0d5f51",
-  "sha256": "59b027cfe462e006d22e19cb1abe7cb95195c9eb717bca58a07783e25bb7f119",
+  "bytes": 36824,
+  "key": "fddfb52fc9a624b79d29b13e1168b7e2",
+  "sha256": "eaa0df608b9ad55b469731cb298a6d0e1b6bf08dd7a34737b3ad0c4d86754da0",
   "slot": "sentence",
-  "text": "Two suppliers are interested in the smaller order"
+  "text": "The smaller order interests two suppliers."
  },
  "B2U11S-6-sentence.mp3": {
   "bytes": 49363,

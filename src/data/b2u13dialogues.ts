@@ -90,7 +90,7 @@ export const B2U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is the gap: we open at seven, he opens at nine, and we expand to the second room before he opens at eight.",
+                "en": "That is the gap: we open at seven and he opens at nine, so we take the whole morning.",
                 "ar": "هذه هي الفجوة: نفتح في السابعة وهو يفتح في التاسعة، ونتوسّع إلى الغرفة الثانية قبل أن يفتح في الثامنة."
             },
             {
@@ -204,7 +204,7 @@ export const B2U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "How long after the second visit, and what makes a failure in the file?",
+                "en": "How long after the second visit, and what would count as a failure in the file?",
                 "ar": "كم بعد الزيارة الثانية، وما الذي يجعل الملف فاشلًا؟"
             },
             {

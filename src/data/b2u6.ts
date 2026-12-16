@@ -51,7 +51,7 @@ export const B2U6 = [
         "en": "barrier",
         "pos": "اسم",
         "sense": "something that stops progress",
-        "ex_en": "The barrier is not the work, it is waiting for approvals.",
+        "ex_en": "The barrier is not the work; it is waiting for approvals.",
         "ex_ar": "العائق ليس العمل، بل انتظار الموافقات.",
         "section": "B2U6S1",
         "src": "open-profile-selection"

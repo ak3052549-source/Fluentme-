@@ -36,7 +36,7 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Does the flat feature any outside space?",
+                "en": "Does the flat have any outside space?",
                 "ar": "هل تتضمّن الشقة أي مساحة خارجية؟"
             },
             {
@@ -51,7 +51,7 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The inspector detected it last month. He says it is only in the surface.",
+                "en": "He says it is only on the surface.",
                 "ar": "رصدها الفاحص الشهر الماضي. يقول إنها في الطبقة السطحية فقط."
             },
             {
@@ -61,7 +61,7 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That is from an old leak in the flat above. It was repaired and the boiler is guaranteed for two years.",
+                "en": "That is from an old leak in the flat above. It was repaired and the ceiling was repainted.",
                 "ar": "ذلك من تسرّب قديم في الشقة أعلاه. أُصلح، والسخّان مضمون لعامين."
             },
             {
@@ -145,7 +145,7 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "I will leave the chairs for now. Where do I access the meters?",
+                "en": "Where can I find the meters?",
                 "ar": "سأترك الكرسيين حاليًا. من أين أنفذ إلى العدّادات؟"
             },
             {

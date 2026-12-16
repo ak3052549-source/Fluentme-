@@ -1,700 +1,700 @@
 {
- "unit": "B2U11",
- "word_clips": [
-  {
-   "file": "public/wordaudio/B2U11-1-natural.mp3",
-   "text": "agreement",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐɡɹˈiːmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-1-slow.mp3",
-   "text": "agreement",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐɡɹˈiːmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-2-natural.mp3",
-   "text": "negotiate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "nᵻɡˈoʊʃɪˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-2-slow.mp3",
-   "text": "negotiate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "nᵻɡˈoʊʃɪˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-3-natural.mp3",
-   "text": "proposal",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pɹəpˈoʊzəl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-3-slow.mp3",
-   "text": "proposal",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pɹəpˈoʊzəl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-4-natural.mp3",
-   "text": "term",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈɜːm"
-  },
-  {
-   "file": "public/wordaudio/B2U11-4-slow.mp3",
-   "text": "term",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈɜːm"
-  },
-  {
-   "file": "public/wordaudio/B2U11-5-natural.mp3",
-   "text": "interest",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɪntɹɛst"
-  },
-  {
-   "file": "public/wordaudio/B2U11-5-slow.mp3",
-   "text": "interest",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɪntɹɛst"
-  },
-  {
-   "file": "public/wordaudio/B2U11-6-natural.mp3",
-   "text": "formal",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fˈɔːɹməl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-6-slow.mp3",
-   "text": "formal",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fˈɔːɹməl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-7-natural.mp3",
-   "text": "informal",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪnfˈɔːɹməl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-7-slow.mp3",
-   "text": "informal",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪnfˈɔːɹməl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-8-natural.mp3",
-   "text": "requirement",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹᵻkwˈaɪɚmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-8-slow.mp3",
-   "text": "requirement",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹᵻkwˈaɪɚmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-9-natural.mp3",
-   "text": "quotation",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kwoʊtˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U11-9-slow.mp3",
-   "text": "quotation",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kwoʊtˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U11-10-natural.mp3",
-   "text": "payment",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˈeɪmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-10-slow.mp3",
-   "text": "payment",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˈeɪmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-11-natural.mp3",
-   "text": "expense",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɛkspˈɛns"
-  },
-  {
-   "file": "public/wordaudio/B2U11-11-slow.mp3",
-   "text": "expense",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɛkspˈɛns"
-  },
-  {
-   "file": "public/wordaudio/B2U11-12-natural.mp3",
-   "text": "percentage",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pɚsˈɛntɪdʒ"
-  },
-  {
-   "file": "public/wordaudio/B2U11-12-slow.mp3",
-   "text": "percentage",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pɚsˈɛntɪdʒ"
-  },
-  {
-   "file": "public/wordaudio/B2U11-13-natural.mp3",
-   "text": "penalty",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˈɛnəlɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U11-13-slow.mp3",
-   "text": "penalty",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˈɛnəlɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U11-14-natural.mp3",
-   "text": "deposit",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dᵻpˈɑːzɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-14-slow.mp3",
-   "text": "deposit",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dᵻpˈɑːzɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-15-natural.mp3",
-   "text": "object",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɑːbdʒɛkt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-15-slow.mp3",
-   "text": "object",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɑːbdʒɛkt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-16-natural.mp3",
-   "text": "concession",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kənsˈɛʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U11-16-slow.mp3",
-   "text": "concession",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kənsˈɛʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U11-17-natural.mp3",
-   "text": "mutual",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mjˈuːtʃuːəl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-17-slow.mp3",
-   "text": "mutual",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mjˈuːtʃuːəl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-18-natural.mp3",
-   "text": "bargain",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bˈɑːɹɡɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U11-18-slow.mp3",
-   "text": "bargain",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bˈɑːɹɡɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U11-19-natural.mp3",
-   "text": "settle",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈɛɾəl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-19-slow.mp3",
-   "text": "settle",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈɛɾəl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-20-natural.mp3",
-   "text": "withdrawal",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wɪθdɹˈɔːl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-20-slow.mp3",
-   "text": "withdrawal",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wɪθdɹˈɔːl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-21-natural.mp3",
-   "text": "reject",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹᵻdʒˈɛkt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-21-slow.mp3",
-   "text": "reject",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹᵻdʒˈɛkt"
-  },
-  {
-   "file": "public/wordaudio/B2U11-22-natural.mp3",
-   "text": "maximum",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈæksɪməm"
-  },
-  {
-   "file": "public/wordaudio/B2U11-22-slow.mp3",
-   "text": "maximum",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈæksɪməm"
-  },
-  {
-   "file": "public/wordaudio/B2U11-23-natural.mp3",
-   "text": "minimum",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈɪnɪməm"
-  },
-  {
-   "file": "public/wordaudio/B2U11-23-slow.mp3",
-   "text": "minimum",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈɪnɪməm"
-  },
-  {
-   "file": "public/wordaudio/B2U11-24-natural.mp3",
-   "text": "lower",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˈoʊɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U11-24-slow.mp3",
-   "text": "lower",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˈoʊɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U11-25-natural.mp3",
-   "text": "limitation",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˌɪmɪtˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U11-25-slow.mp3",
-   "text": "limitation",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˌɪmɪtˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U11-26-natural.mp3",
-   "text": "costly",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈɔstli"
-  },
-  {
-   "file": "public/wordaudio/B2U11-26-slow.mp3",
-   "text": "costly",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈɔstli"
-  },
-  {
-   "file": "public/wordaudio/B2U11-27-natural.mp3",
-   "text": "worthwhile",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wɜːθwˈaɪl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-27-slow.mp3",
-   "text": "worthwhile",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wɜːθwˈaɪl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-28-natural.mp3",
-   "text": "extend",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɛkstˈɛnd"
-  },
-  {
-   "file": "public/wordaudio/B2U11-28-slow.mp3",
-   "text": "extend",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɛkstˈɛnd"
-  },
-  {
-   "file": "public/wordaudio/B2U11-29-natural.mp3",
-   "text": "renew",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹᵻnˈuː"
-  },
-  {
-   "file": "public/wordaudio/B2U11-29-slow.mp3",
-   "text": "renew",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹᵻnˈuː"
-  },
-  {
-   "file": "public/wordaudio/B2U11-30-natural.mp3",
-   "text": "acceptance",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐksˈɛptəns"
-  },
-  {
-   "file": "public/wordaudio/B2U11-30-slow.mp3",
-   "text": "acceptance",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐksˈɛptəns"
-  },
-  {
-   "file": "public/wordaudio/B2U11-31-natural.mp3",
-   "text": "bid",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bˈɪd"
-  },
-  {
-   "file": "public/wordaudio/B2U11-31-slow.mp3",
-   "text": "bid",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bˈɪd"
-  },
-  {
-   "file": "public/wordaudio/B2U11-32-natural.mp3",
-   "text": "verbal",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "vˈɜːbəl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-32-slow.mp3",
-   "text": "verbal",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "vˈɜːbəl"
-  },
-  {
-   "file": "public/wordaudio/B2U11-33-natural.mp3",
-   "text": "incentive",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪnsˈɛntɪv"
-  },
-  {
-   "file": "public/wordaudio/B2U11-33-slow.mp3",
-   "text": "incentive",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪnsˈɛntɪv"
-  },
-  {
-   "file": "public/wordaudio/B2U11-34-natural.mp3",
-   "text": "win over",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈɪn ˈoʊvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U11-34-slow.mp3",
-   "text": "win over",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈɪn ˈoʊvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U11-35-natural.mp3",
-   "text": "back down",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bˈæk dˈaʊn"
-  },
-  {
-   "file": "public/wordaudio/B2U11-35-slow.mp3",
-   "text": "back down",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bˈæk dˈaʊn"
-  },
-  {
-   "file": "public/wordaudio/B2U11-36-natural.mp3",
-   "text": "turn down",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈɜːn dˈaʊn"
-  },
-  {
-   "file": "public/wordaudio/B2U11-36-slow.mp3",
-   "text": "turn down",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈɜːn dˈaʊn"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/B2U11S-1-sentence.mp3",
-   "text": "The agreement is two pages, and both sides sign both pages.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-2-sentence.mp3",
-   "text": "We negotiate the price before we discuss the delivery date.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-3-sentence.mp3",
-   "text": "Their proposal is cheaper but it leaves out the warranty.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-4-sentence.mp3",
-   "text": "Every term has a number beside it, and the number is what we argue about.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-5-sentence.mp3",
-   "text": "Two suppliers are interested in the smaller order.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-6-sentence.mp3",
-   "text": "A formal offer has to come in writing, not on the phone.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-7-sentence.mp3",
-   "text": "We began with an informal talk, and nothing was binding.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-8-sentence.mp3",
-   "text": "Our one requirement is that the work starts before June.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-9-sentence.mp3",
-   "text": "Ask for a quotation with the delivery included.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-10-sentence.mp3",
-   "text": "Payment is in three parts, and the last one comes after delivery.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-11-sentence.mp3",
-   "text": "The travel is an expense we did not plan for.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-12-sentence.mp3",
-   "text": "The penalty is a percentage of the whole order, not a fixed sum.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-13-sentence.mp3",
-   "text": "There is a penalty for late delivery, and it is written down.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-14-sentence.mp3",
-   "text": "They want a deposit of twenty per cent before they start.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-15-sentence.mp3",
-   "text": "My object is not the price, it is the payment date.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-16-sentence.mp3",
-   "text": "We made one concession: they pay in four parts instead of three.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-17-sentence.mp3",
-   "text": "The mutual benefit is the reason the deal holds.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-18-sentence.mp3",
-   "text": "They bargained for an hour and moved the figure by two per cent.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-19-sentence.mp3",
-   "text": "We settled at the end of the second meeting.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-20-sentence.mp3",
-   "text": "Their withdrawal came after we had already told our own team.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-21-sentence.mp3",
-   "text": "We rejected the first figure and asked for a quotation again.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-22-sentence.mp3",
-   "text": "The maximum order is six hundred units a month.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-23-sentence.mp3",
-   "text": "The minimum term is one year, and we cannot go below it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-24-sentence.mp3",
-   "text": "They will lower the price if we take two pallets.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-25-sentence.mp3",
-   "text": "The limitation on the warranty is one year, not three.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-26-sentence.mp3",
-   "text": "The delay was more costly than the discount.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-27-sentence.mp3",
-   "text": "The second meeting was worthwhile, even though it moved only one term.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-28-sentence.mp3",
-   "text": "They agreed to extend the deadline by ten days.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-29-sentence.mp3",
-   "text": "We renew in March, and the price is fixed until then.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-30-sentence.mp3",
-   "text": "Acceptance is a signature on the last page, nothing less.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-31-sentence.mp3",
-   "text": "Three companies bid for the contract and two of them were too high.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-32-sentence.mp3",
-   "text": "A verbal promise is not a term of the agreement.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-33-sentence.mp3",
-   "text": "The incentive for paying early is a two per cent reduction.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-34-sentence.mp3",
-   "text": "We win them over with the delivery date, not the price.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-35-sentence.mp3",
-   "text": "They always back down on the penalty after the third meeting.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U11S-36-sentence.mp3",
-   "text": "We turn down the first offer and ask for a quotation again.",
-   "voice": "af_heart"
-  }
- ],
- "dialogues": [],
- "engine": "kokoro",
- "voice": "af_heart",
- "slots": [
-  "natural",
-  "slow",
-  "sentence"
- ]
+    "unit": "B2U11",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U11-1-natural.mp3",
+            "text": "agreement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐɡɹˈiːmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-1-slow.mp3",
+            "text": "agreement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐɡɹˈiːmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-2-natural.mp3",
+            "text": "negotiate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nᵻɡˈoʊʃɪˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-2-slow.mp3",
+            "text": "negotiate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nᵻɡˈoʊʃɪˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-3-natural.mp3",
+            "text": "proposal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹəpˈoʊzəl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-3-slow.mp3",
+            "text": "proposal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹəpˈoʊzəl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-4-natural.mp3",
+            "text": "term",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɜːm"
+        },
+        {
+            "file": "public/wordaudio/B2U11-4-slow.mp3",
+            "text": "term",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɜːm"
+        },
+        {
+            "file": "public/wordaudio/B2U11-5-natural.mp3",
+            "text": "interest",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪntɹɛst"
+        },
+        {
+            "file": "public/wordaudio/B2U11-5-slow.mp3",
+            "text": "interest",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪntɹɛst"
+        },
+        {
+            "file": "public/wordaudio/B2U11-6-natural.mp3",
+            "text": "formal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɔːɹməl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-6-slow.mp3",
+            "text": "formal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɔːɹməl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-7-natural.mp3",
+            "text": "informal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnfˈɔːɹməl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-7-slow.mp3",
+            "text": "informal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnfˈɔːɹməl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-8-natural.mp3",
+            "text": "requirement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻkwˈaɪɚmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-8-slow.mp3",
+            "text": "requirement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻkwˈaɪɚmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-9-natural.mp3",
+            "text": "quotation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwoʊtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U11-9-slow.mp3",
+            "text": "quotation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwoʊtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U11-10-natural.mp3",
+            "text": "payment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈeɪmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-10-slow.mp3",
+            "text": "payment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈeɪmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-11-natural.mp3",
+            "text": "expense",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛkspˈɛns"
+        },
+        {
+            "file": "public/wordaudio/B2U11-11-slow.mp3",
+            "text": "expense",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛkspˈɛns"
+        },
+        {
+            "file": "public/wordaudio/B2U11-12-natural.mp3",
+            "text": "percentage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɚsˈɛntɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U11-12-slow.mp3",
+            "text": "percentage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɚsˈɛntɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U11-13-natural.mp3",
+            "text": "penalty",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɛnəlɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U11-13-slow.mp3",
+            "text": "penalty",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɛnəlɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U11-14-natural.mp3",
+            "text": "deposit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻpˈɑːzɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-14-slow.mp3",
+            "text": "deposit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻpˈɑːzɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-15-natural.mp3",
+            "text": "object",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːbdʒɛkt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-15-slow.mp3",
+            "text": "object",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːbdʒɛkt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-16-natural.mp3",
+            "text": "concession",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U11-16-slow.mp3",
+            "text": "concession",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U11-17-natural.mp3",
+            "text": "mutual",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mjˈuːtʃuːəl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-17-slow.mp3",
+            "text": "mutual",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mjˈuːtʃuːəl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-18-natural.mp3",
+            "text": "bargain",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɑːɹɡɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U11-18-slow.mp3",
+            "text": "bargain",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɑːɹɡɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U11-19-natural.mp3",
+            "text": "settle",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛɾəl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-19-slow.mp3",
+            "text": "settle",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛɾəl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-20-natural.mp3",
+            "text": "withdrawal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wɪθdɹˈɔːl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-20-slow.mp3",
+            "text": "withdrawal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wɪθdɹˈɔːl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-21-natural.mp3",
+            "text": "reject",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻdʒˈɛkt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-21-slow.mp3",
+            "text": "reject",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻdʒˈɛkt"
+        },
+        {
+            "file": "public/wordaudio/B2U11-22-natural.mp3",
+            "text": "maximum",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈæksɪməm"
+        },
+        {
+            "file": "public/wordaudio/B2U11-22-slow.mp3",
+            "text": "maximum",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈæksɪməm"
+        },
+        {
+            "file": "public/wordaudio/B2U11-23-natural.mp3",
+            "text": "minimum",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɪnɪməm"
+        },
+        {
+            "file": "public/wordaudio/B2U11-23-slow.mp3",
+            "text": "minimum",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɪnɪməm"
+        },
+        {
+            "file": "public/wordaudio/B2U11-24-natural.mp3",
+            "text": "lower",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈoʊɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U11-24-slow.mp3",
+            "text": "lower",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈoʊɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U11-25-natural.mp3",
+            "text": "limitation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˌɪmɪtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U11-25-slow.mp3",
+            "text": "limitation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˌɪmɪtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U11-26-natural.mp3",
+            "text": "costly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɔstli"
+        },
+        {
+            "file": "public/wordaudio/B2U11-26-slow.mp3",
+            "text": "costly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɔstli"
+        },
+        {
+            "file": "public/wordaudio/B2U11-27-natural.mp3",
+            "text": "worthwhile",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wɜːθwˈaɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-27-slow.mp3",
+            "text": "worthwhile",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wɜːθwˈaɪl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-28-natural.mp3",
+            "text": "extend",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛkstˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/B2U11-28-slow.mp3",
+            "text": "extend",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛkstˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/B2U11-29-natural.mp3",
+            "text": "renew",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻnˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U11-29-slow.mp3",
+            "text": "renew",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻnˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U11-30-natural.mp3",
+            "text": "acceptance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐksˈɛptəns"
+        },
+        {
+            "file": "public/wordaudio/B2U11-30-slow.mp3",
+            "text": "acceptance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐksˈɛptəns"
+        },
+        {
+            "file": "public/wordaudio/B2U11-31-natural.mp3",
+            "text": "bid",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U11-31-slow.mp3",
+            "text": "bid",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U11-32-natural.mp3",
+            "text": "verbal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɜːbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-32-slow.mp3",
+            "text": "verbal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɜːbəl"
+        },
+        {
+            "file": "public/wordaudio/B2U11-33-natural.mp3",
+            "text": "incentive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnsˈɛntɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U11-33-slow.mp3",
+            "text": "incentive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnsˈɛntɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U11-34-natural.mp3",
+            "text": "win over",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɪn ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U11-34-slow.mp3",
+            "text": "win over",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɪn ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U11-35-natural.mp3",
+            "text": "back down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈæk dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U11-35-slow.mp3",
+            "text": "back down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈæk dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U11-36-natural.mp3",
+            "text": "turn down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɜːn dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U11-36-slow.mp3",
+            "text": "turn down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɜːn dˈaʊn"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U11S-1-sentence.mp3",
+            "text": "The agreement is two pages, and both sides sign both pages.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-2-sentence.mp3",
+            "text": "We negotiate the price before we discuss the delivery date.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-3-sentence.mp3",
+            "text": "Their proposal is cheaper but it leaves out the warranty.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-4-sentence.mp3",
+            "text": "Every term has a number beside it, and the number is what we argue about.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-5-sentence.mp3",
+            "text": "The smaller order interests two suppliers.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-6-sentence.mp3",
+            "text": "A formal offer has to come in writing, not on the phone.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-7-sentence.mp3",
+            "text": "We began with an informal talk, and nothing was binding.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-8-sentence.mp3",
+            "text": "Our one requirement is that the work starts before June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-9-sentence.mp3",
+            "text": "Ask for a quotation with the delivery included.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-10-sentence.mp3",
+            "text": "Payment is in three parts, and the last one comes after delivery.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-11-sentence.mp3",
+            "text": "The travel is an expense we did not plan for.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-12-sentence.mp3",
+            "text": "The penalty is a percentage of the whole order, not a fixed sum.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-13-sentence.mp3",
+            "text": "There is a penalty for late delivery, and it is written down.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-14-sentence.mp3",
+            "text": "They want a deposit of twenty per cent before they start.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-15-sentence.mp3",
+            "text": "I don't object to the price; I object to the payment date.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-16-sentence.mp3",
+            "text": "We made one concession: they pay in four parts instead of three.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-17-sentence.mp3",
+            "text": "The mutual benefit is the reason the deal holds.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-18-sentence.mp3",
+            "text": "They bargained for an hour and moved the figure by two per cent.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-19-sentence.mp3",
+            "text": "We settled at the end of the second meeting.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-20-sentence.mp3",
+            "text": "Their withdrawal came after we had already told our own team.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-21-sentence.mp3",
+            "text": "We rejected the first figure and asked for a quotation again.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-22-sentence.mp3",
+            "text": "The maximum order is six hundred units a month.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-23-sentence.mp3",
+            "text": "The minimum term is one year, and we cannot go below it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-24-sentence.mp3",
+            "text": "They will lower the price if we take two pallets.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-25-sentence.mp3",
+            "text": "The limitation on the warranty is one year, not three.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-26-sentence.mp3",
+            "text": "The delay was more costly than the discount.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-27-sentence.mp3",
+            "text": "The second meeting was worthwhile, even though it moved only one term.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-28-sentence.mp3",
+            "text": "They agreed to extend the deadline by ten days.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-29-sentence.mp3",
+            "text": "We renew in March, and the price is fixed until then.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-30-sentence.mp3",
+            "text": "Acceptance is a signature on the last page, nothing less.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-31-sentence.mp3",
+            "text": "Three companies bid for the contract and two of them were too high.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-32-sentence.mp3",
+            "text": "A verbal promise is not a term of the agreement.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-33-sentence.mp3",
+            "text": "The incentive for paying early is a two per cent reduction.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-34-sentence.mp3",
+            "text": "We win them over with the delivery date, not the price.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-35-sentence.mp3",
+            "text": "They always back down on the penalty after the third meeting.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U11S-36-sentence.mp3",
+            "text": "We turn down the first offer and ask for a quotation again.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }

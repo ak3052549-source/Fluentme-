@@ -721,11 +721,11 @@
   "text": "I am not ashamed of the argument; I am ashamed of the sentence I chose"
  },
  "B2U32S-13-sentence.mp3": {
-  "bytes": 51453,
-  "key": "80fd0b142e8138b79a9a803597e5c440",
-  "sha256": "e04cdc98134b0ec5a4703fbdb887c9aedcb37218a83a89381aa2b945d8f6bcdf",
+  "bytes": 56886,
+  "key": "86ef9b4c6668378ee47fa0b215210f04",
+  "sha256": "f3818422e873c2351f188f5d93a708661faef0baf85d296eb0faf2b76d2d1f56",
   "slot": "sentence",
-  "text": "He said shame before he said sorry, and the order mattered"
+  "text": "He named the shame before he apologised, and the order mattered."
  },
  "B2U32S-14-sentence.mp3": {
   "bytes": 59812,
@@ -742,11 +742,11 @@
   "text": "He was distant for a week and called it being busy"
  },
  "B2U32S-16-sentence.mp3": {
-  "bytes": 40586,
-  "key": "206cef3a82706cf862b0886980ad29a1",
-  "sha256": "19b26b1e6b6d55e55d74473cdd5ea4a5662ea1b792c3feab5caf07cd2a7371d1",
+  "bytes": 66081,
+  "key": "e9d11090f476a55f289b4411ed93a38a",
+  "sha256": "4d051a0c5e347f53e2e3dc14cb7580c2381154821b27eb6dab3980509807d60d",
   "slot": "sentence",
-  "text": "Loyal is what you are in the other conversation"
+  "text": "Being loyal means being on their side in the conversation they are not in."
  },
  "B2U32S-17-sentence.mp3": {
   "bytes": 43929,
@@ -910,11 +910,11 @@
   "text": "Calling someone selfish is usually the shortest way to end the conversation"
  },
  "B2U32S-8-sentence.mp3": {
-  "bytes": 61484,
-  "key": "f5e1e42408b7d8f6941fb99d98d721a1",
-  "sha256": "68e77ade9c71bcdada37f7ad9fe9bbb43cb5ae81ec3bfb48ae23fd7e0942665b",
+  "bytes": 69843,
+  "key": "926bc12a9cd1c67fbe60c56c857c484b",
+  "sha256": "6b3dd6883c22725bea9bab03d17398b17743639f1377d0090579e6ae031ed247",
   "slot": "sentence",
-  "text": "Forgive is not forget; it is deciding not to bring it up again"
+  "text": "To forgive is not to forget; it is deciding not to bring it up again."
  },
  "B2U32S-9-sentence.mp3": {
   "bytes": 43093,

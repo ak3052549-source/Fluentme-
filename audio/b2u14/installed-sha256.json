@@ -756,11 +756,11 @@
   "text": "the word is seller"
  },
  "B2U14S-1-sentence.mp3": {
-  "bytes": 58976,
-  "key": "856ff9c1d6dfaa39da599eabc6ad35fb",
-  "sha256": "b90934f7e383b4eb7756f03e6fd1cdd2e7f8f5beb36c09ae896ce9663107f38e",
+  "bytes": 64409,
+  "key": "087cd037fc55ebaa8f7a52dff0cd893d",
+  "sha256": "b678c60d88030d4d1db7f0bfd4f61b1d136663e0064f23e01f84be23313adf26",
   "slot": "sentence",
-  "text": "The decrease was small in the price and large in the quantity sold"
+  "text": "The decrease in price was small, but the quantity sold rose sharply."
  },
  "B2U14S-10-sentence.mp3": {
   "bytes": 58976,
@@ -973,11 +973,11 @@
   "text": "Prices recovered slowly after the shipment arrived"
  },
  "B2U14S-5-sentence.mp3": {
-  "bytes": 57304,
-  "key": "6691d5759936c2bd9e159757a4e27f18",
-  "sha256": "b4cc135fae040d11555016e0413ae42a5b1b82462d5b1e08ab7fba097b385ccb",
+  "bytes": 73186,
+  "key": "ba4efd594560217e96d4b2c0b90e6e65",
+  "sha256": "68a986d5fdd1ce971ad3cd3e6c0edc91e0b8cef1634ccca65343a31492b0746a",
   "slot": "sentence",
-  "text": "The slash on the second item brought people in for one day only"
+  "text": "They slashed the price of the second item, which brought people in for one day only."
  },
  "B2U14S-6-sentence.mp3": {
   "bytes": 53124,

@@ -61,7 +61,7 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The flat the fire reached, and the neighbour who has a disability could not get down the stairs.",
+                "en": "The flat the fire reached? And the neighbour with a disability could not get down the stairs.",
                 "ar": "الشقة التي وصلها الحريق، والجار من ذوي الإعاقة لم يستطع النزول من السلالم."
             },
             {

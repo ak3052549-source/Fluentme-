@@ -216,7 +216,7 @@ export const B2U13 = [
         "en": "commercial",
         "pos": "صفة",
         "sense": "used for business rather than living",
-        "ex_en": "A commercial licence takes longer than a flat does.",
+        "ex_en": "A commercial licence takes longer than a residential one.",
         "ex_ar": "الترخيص التجاري يأخذ وقتًا أطول من ترخيص شقة.",
         "section": "B2U13S3",
         "src": "open-profile-selection"

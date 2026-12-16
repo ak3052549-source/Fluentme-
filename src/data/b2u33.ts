@@ -271,7 +271,7 @@ export const B2U33 = [
         "en": "pregnant",
         "pos": "صفة",
         "sense": "the reason the room on the ground floor is offered first",
-        "ex_en": "Pregnant goes to the ground floor, and the ground floor is full.",
+        "ex_en": "A pregnant woman goes to the ground floor, and the ground floor is full.",
         "ex_ar": "الحامل تذهب إلى الطابق الأرضي، والطابق الأرضي ممتلئ.",
         "section": "B2U33S4",
         "src": "open-profile-selection"

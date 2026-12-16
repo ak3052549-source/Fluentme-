@@ -1,681 +1,681 @@
 {
- "unit": "B2U8",
- "word_clips": [
-  {
-   "file": "public/wordaudio/B2U8-1-natural.mp3",
-   "text": "arrangement",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɚɹˈeɪndʒmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U8-1-slow.mp3",
-   "text": "arrangement",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɚɹˈeɪndʒmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U8-2-natural.mp3",
-   "text": "invitation",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪnvɪtˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U8-2-slow.mp3",
-   "text": "invitation",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪnvɪtˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U8-3-natural.mp3",
-   "text": "capacity",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kəpˈæsᵻɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U8-3-slow.mp3",
-   "text": "capacity",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kəpˈæsᵻɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U8-4-natural.mp3",
-   "text": "entry",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɛntɹi"
-  },
-  {
-   "file": "public/wordaudio/B2U8-4-slow.mp3",
-   "text": "entry",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɛntɹi"
-  },
-  {
-   "file": "public/wordaudio/B2U8-5-natural.mp3",
-   "text": "opening",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈoʊpənɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-5-slow.mp3",
-   "text": "opening",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈoʊpənɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-6-natural.mp3",
-   "text": "session",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈɛʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U8-6-slow.mp3",
-   "text": "session",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈɛʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U8-7-natural.mp3",
-   "text": "register",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈɛdʒɪstɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-7-slow.mp3",
-   "text": "register",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈɛdʒɪstɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-8-natural.mp3",
-   "text": "workshop",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈɜːkʃɑːp"
-  },
-  {
-   "file": "public/wordaudio/B2U8-8-slow.mp3",
-   "text": "workshop",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈɜːkʃɑːp"
-  },
-  {
-   "file": "public/wordaudio/B2U8-9-natural.mp3",
-   "text": "closure",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "klˈoʊʒɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-9-slow.mp3",
-   "text": "closure",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "klˈoʊʒɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-10-natural.mp3",
-   "text": "facilities",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fəsˈɪlᵻɾiz"
-  },
-  {
-   "file": "public/wordaudio/B2U8-10-slow.mp3",
-   "text": "facilities",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fəsˈɪlᵻɾiz"
-  },
-  {
-   "file": "public/wordaudio/B2U8-11-natural.mp3",
-   "text": "technical",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈɛknɪkəl"
-  },
-  {
-   "file": "public/wordaudio/B2U8-11-slow.mp3",
-   "text": "technical",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈɛknɪkəl"
-  },
-  {
-   "file": "public/wordaudio/B2U8-12-natural.mp3",
-   "text": "lighting",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˈaɪɾɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-12-slow.mp3",
-   "text": "lighting",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˈaɪɾɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-13-natural.mp3",
-   "text": "microphone",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈaɪkɹəfˌoʊn"
-  },
-  {
-   "file": "public/wordaudio/B2U8-13-slow.mp3",
-   "text": "microphone",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈaɪkɹəfˌoʊn"
-  },
-  {
-   "file": "public/wordaudio/B2U8-14-natural.mp3",
-   "text": "amplifier",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈæmplɪfˌaɪɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-14-slow.mp3",
-   "text": "amplifier",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈæmplɪfˌaɪɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-15-natural.mp3",
-   "text": "screen",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "skɹˈiːn"
-  },
-  {
-   "file": "public/wordaudio/B2U8-15-slow.mp3",
-   "text": "screen",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "skɹˈiːn"
-  },
-  {
-   "file": "public/wordaudio/B2U8-16-natural.mp3",
-   "text": "usher",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈʌʃɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-16-slow.mp3",
-   "text": "usher",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈʌʃɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-17-natural.mp3",
-   "text": "handout",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˈændaʊt"
-  },
-  {
-   "file": "public/wordaudio/B2U8-17-slow.mp3",
-   "text": "handout",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˈændaʊt"
-  },
-  {
-   "file": "public/wordaudio/B2U8-18-natural.mp3",
-   "text": "leaflet",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˈiːflɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U8-18-slow.mp3",
-   "text": "leaflet",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˈiːflɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U8-19-natural.mp3",
-   "text": "display",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dɪsplˈeɪ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-19-slow.mp3",
-   "text": "display",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dɪsplˈeɪ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-20-natural.mp3",
-   "text": "refreshments",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹᵻfɹˈɛʃmənts"
-  },
-  {
-   "file": "public/wordaudio/B2U8-20-slow.mp3",
-   "text": "refreshments",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹᵻfɹˈɛʃmənts"
-  },
-  {
-   "file": "public/wordaudio/B2U8-21-natural.mp3",
-   "text": "security",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sᵻkjˈʊɹɹᵻɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U8-21-slow.mp3",
-   "text": "security",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sᵻkjˈʊɹɹᵻɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U8-22-natural.mp3",
-   "text": "applause",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐplˈɔːz"
-  },
-  {
-   "file": "public/wordaudio/B2U8-22-slow.mp3",
-   "text": "applause",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐplˈɔːz"
-  },
-  {
-   "file": "public/wordaudio/B2U8-23-natural.mp3",
-   "text": "facilitate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fəsˈɪlᵻtˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U8-23-slow.mp3",
-   "text": "facilitate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fəsˈɪlᵻtˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U8-24-natural.mp3",
-   "text": "supervisor",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈuːpɚvˌaɪzɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-24-slow.mp3",
-   "text": "supervisor",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈuːpɚvˌaɪzɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-25-natural.mp3",
-   "text": "brief",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bɹˈiːf"
-  },
-  {
-   "file": "public/wordaudio/B2U8-25-slow.mp3",
-   "text": "brief",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bɹˈiːf"
-  },
-  {
-   "file": "public/wordaudio/B2U8-26-natural.mp3",
-   "text": "grant",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɡɹˈænt"
-  },
-  {
-   "file": "public/wordaudio/B2U8-26-slow.mp3",
-   "text": "grant",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɡɹˈænt"
-  },
-  {
-   "file": "public/wordaudio/B2U8-27-natural.mp3",
-   "text": "permit",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pɚmˈɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U8-27-slow.mp3",
-   "text": "permit",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pɚmˈɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U8-28-natural.mp3",
-   "text": "safety",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈeɪfti"
-  },
-  {
-   "file": "public/wordaudio/B2U8-28-slow.mp3",
-   "text": "safety",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈeɪfti"
-  },
-  {
-   "file": "public/wordaudio/B2U8-29-natural.mp3",
-   "text": "interval",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɪntɚvəl"
-  },
-  {
-   "file": "public/wordaudio/B2U8-29-slow.mp3",
-   "text": "interval",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɪntɚvəl"
-  },
-  {
-   "file": "public/wordaudio/B2U8-30-natural.mp3",
-   "text": "catering",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈeɪɾɚɹɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-30-slow.mp3",
-   "text": "catering",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈeɪɾɚɹɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U8-31-natural.mp3",
-   "text": "slide",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "slˈaɪd"
-  },
-  {
-   "file": "public/wordaudio/B2U8-31-slow.mp3",
-   "text": "slide",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "slˈaɪd"
-  },
-  {
-   "file": "public/wordaudio/B2U8-32-natural.mp3",
-   "text": "stall",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈɔːl"
-  },
-  {
-   "file": "public/wordaudio/B2U8-32-slow.mp3",
-   "text": "stall",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈɔːl"
-  },
-  {
-   "file": "public/wordaudio/B2U8-33-natural.mp3",
-   "text": "kick off",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈɪk ˈɔf"
-  },
-  {
-   "file": "public/wordaudio/B2U8-33-slow.mp3",
-   "text": "kick off",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈɪk ˈɔf"
-  },
-  {
-   "file": "public/wordaudio/B2U8-34-natural.mp3",
-   "text": "go ahead",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɡˌoʊ ɐhˈɛd"
-  },
-  {
-   "file": "public/wordaudio/B2U8-34-slow.mp3",
-   "text": "go ahead",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɡˌoʊ ɐhˈɛd"
-  },
-  {
-   "file": "public/wordaudio/B2U8-35-natural.mp3",
-   "text": "wrap up",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈæp ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U8-35-slow.mp3",
-   "text": "wrap up",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈæp ˈʌp"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/B2U8S-1-sentence.mp3",
-   "text": "The arrangement is simple: one door in, one door out.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-2-sentence.mp3",
-   "text": "The invitation says seven, but the doors open at six thirty.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-3-sentence.mp3",
-   "text": "The hall's capacity is two hundred, and we have sold two hundred and ten.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-4-sentence.mp3",
-   "text": "Entry is free for students with a card.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-5-sentence.mp3",
-   "text": "The opening is at seven sharp, with two short speeches.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-6-sentence.mp3",
-   "text": "The second session is the panel, and it lasts an hour.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-7-sentence.mp3",
-   "text": "Your name is on the register at the door.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-8-sentence.mp3",
-   "text": "The morning workshop needs thirty chairs and one long table.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-9-sentence.mp3",
-   "text": "The closure of the road starts at six, so tell the guests to come from the north.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-10-sentence.mp3",
-   "text": "The hall's facilities include two kitchens and a lift.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-11-sentence.mp3",
-   "text": "The technical check is at four, two hours before the doors.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-12-sentence.mp3",
-   "text": "The lighting is too bright for the film, so we lower it at eight.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-13-sentence.mp3",
-   "text": "Hand the microphone to whoever asks the second question.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-14-sentence.mp3",
-   "text": "The amplifier hums when the lights are on the same line.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-15-sentence.mp3",
-   "text": "We screen the short film at half past seven.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-16-sentence.mp3",
-   "text": "Two students usher the guests to the front rows.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-17-sentence.mp3",
-   "text": "Put the handout on every seat before the doors open.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-18-sentence.mp3",
-   "text": "The leaflet about next month's event is at the door.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-19-sentence.mp3",
-   "text": "We display the sponsors' names above the stage.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-20-sentence.mp3",
-   "text": "Refreshments are in the back room, not in the hall.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-21-sentence.mp3",
-   "text": "Security counts the room twice before the opening.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-22-sentence.mp3",
-   "text": "The applause lasted longer than the speech.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-23-sentence.mp3",
-   "text": "A second door would facilitate the entry at seven.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-24-sentence.mp3",
-   "text": "The supervisor decides when the doors open, not the speakers.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-25-sentence.mp3",
-   "text": "The brief note on the door says the hall is full.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-26-sentence.mp3",
-   "text": "The grant paid for the lighting and the amplifier.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-27-sentence.mp3",
-   "text": "The council permits two hundred people in this hall.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-28-sentence.mp3",
-   "text": "Safety comes before the programme: two exits stay clear.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-29-sentence.mp3",
-   "text": "The interval is twenty minutes, and the film starts after it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-30-sentence.mp3",
-   "text": "The catering arrives at five and leaves at ten.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-31-sentence.mp3",
-   "text": "The banner slides down if the rope is loose.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-32-sentence.mp3",
-   "text": "The book stall is in the corridor, not in the hall.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-33-sentence.mp3",
-   "text": "We kick off at seven with two short speeches.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-34-sentence.mp3",
-   "text": "The outdoor part goes ahead only if the rain stops.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U8S-35-sentence.mp3",
-   "text": "I will wrap up at nine and thank the volunteers.",
-   "voice": "af_heart"
-  }
- ],
- "dialogues": [],
- "engine": "kokoro",
- "voice": "af_heart",
- "slots": [
-  "natural",
-  "slow",
-  "sentence"
- ]
+    "unit": "B2U8",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U8-1-natural.mp3",
+            "text": "arrangement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɚɹˈeɪndʒmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U8-1-slow.mp3",
+            "text": "arrangement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɚɹˈeɪndʒmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U8-2-natural.mp3",
+            "text": "invitation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnvɪtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U8-2-slow.mp3",
+            "text": "invitation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnvɪtˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U8-3-natural.mp3",
+            "text": "capacity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəpˈæsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U8-3-slow.mp3",
+            "text": "capacity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəpˈæsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U8-4-natural.mp3",
+            "text": "entry",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɛntɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U8-4-slow.mp3",
+            "text": "entry",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɛntɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U8-5-natural.mp3",
+            "text": "opening",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈoʊpənɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-5-slow.mp3",
+            "text": "opening",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈoʊpənɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-6-natural.mp3",
+            "text": "session",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U8-6-slow.mp3",
+            "text": "session",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U8-7-natural.mp3",
+            "text": "register",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛdʒɪstɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-7-slow.mp3",
+            "text": "register",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛdʒɪstɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-8-natural.mp3",
+            "text": "workshop",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɜːkʃɑːp"
+        },
+        {
+            "file": "public/wordaudio/B2U8-8-slow.mp3",
+            "text": "workshop",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɜːkʃɑːp"
+        },
+        {
+            "file": "public/wordaudio/B2U8-9-natural.mp3",
+            "text": "closure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈoʊʒɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-9-slow.mp3",
+            "text": "closure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈoʊʒɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-10-natural.mp3",
+            "text": "facilities",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fəsˈɪlᵻɾiz"
+        },
+        {
+            "file": "public/wordaudio/B2U8-10-slow.mp3",
+            "text": "facilities",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fəsˈɪlᵻɾiz"
+        },
+        {
+            "file": "public/wordaudio/B2U8-11-natural.mp3",
+            "text": "technical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɛknɪkəl"
+        },
+        {
+            "file": "public/wordaudio/B2U8-11-slow.mp3",
+            "text": "technical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɛknɪkəl"
+        },
+        {
+            "file": "public/wordaudio/B2U8-12-natural.mp3",
+            "text": "lighting",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈaɪɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-12-slow.mp3",
+            "text": "lighting",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈaɪɾɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-13-natural.mp3",
+            "text": "microphone",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈaɪkɹəfˌoʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U8-13-slow.mp3",
+            "text": "microphone",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈaɪkɹəfˌoʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U8-14-natural.mp3",
+            "text": "amplifier",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæmplɪfˌaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-14-slow.mp3",
+            "text": "amplifier",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæmplɪfˌaɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-15-natural.mp3",
+            "text": "screen",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skɹˈiːn"
+        },
+        {
+            "file": "public/wordaudio/B2U8-15-slow.mp3",
+            "text": "screen",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skɹˈiːn"
+        },
+        {
+            "file": "public/wordaudio/B2U8-16-natural.mp3",
+            "text": "usher",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈʌʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-16-slow.mp3",
+            "text": "usher",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈʌʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-17-natural.mp3",
+            "text": "handout",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈændaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U8-17-slow.mp3",
+            "text": "handout",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈændaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U8-18-natural.mp3",
+            "text": "leaflet",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈiːflɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U8-18-slow.mp3",
+            "text": "leaflet",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈiːflɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U8-19-natural.mp3",
+            "text": "display",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsplˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-19-slow.mp3",
+            "text": "display",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsplˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-20-natural.mp3",
+            "text": "refreshments",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻfɹˈɛʃmənts"
+        },
+        {
+            "file": "public/wordaudio/B2U8-20-slow.mp3",
+            "text": "refreshments",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻfɹˈɛʃmənts"
+        },
+        {
+            "file": "public/wordaudio/B2U8-21-natural.mp3",
+            "text": "security",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sᵻkjˈʊɹɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U8-21-slow.mp3",
+            "text": "security",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sᵻkjˈʊɹɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U8-22-natural.mp3",
+            "text": "applause",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐplˈɔːz"
+        },
+        {
+            "file": "public/wordaudio/B2U8-22-slow.mp3",
+            "text": "applause",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐplˈɔːz"
+        },
+        {
+            "file": "public/wordaudio/B2U8-23-natural.mp3",
+            "text": "facilitate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fəsˈɪlᵻtˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U8-23-slow.mp3",
+            "text": "facilitate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fəsˈɪlᵻtˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U8-24-natural.mp3",
+            "text": "supervisor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈuːpɚvˌaɪzɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-24-slow.mp3",
+            "text": "supervisor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈuːpɚvˌaɪzɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-25-natural.mp3",
+            "text": "brief",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈiːf"
+        },
+        {
+            "file": "public/wordaudio/B2U8-25-slow.mp3",
+            "text": "brief",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈiːf"
+        },
+        {
+            "file": "public/wordaudio/B2U8-26-natural.mp3",
+            "text": "grant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹˈænt"
+        },
+        {
+            "file": "public/wordaudio/B2U8-26-slow.mp3",
+            "text": "grant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹˈænt"
+        },
+        {
+            "file": "public/wordaudio/B2U8-27-natural.mp3",
+            "text": "permit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɚmˈɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U8-27-slow.mp3",
+            "text": "permit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɚmˈɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U8-28-natural.mp3",
+            "text": "safety",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈeɪfti"
+        },
+        {
+            "file": "public/wordaudio/B2U8-28-slow.mp3",
+            "text": "safety",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈeɪfti"
+        },
+        {
+            "file": "public/wordaudio/B2U8-29-natural.mp3",
+            "text": "interval",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪntɚvəl"
+        },
+        {
+            "file": "public/wordaudio/B2U8-29-slow.mp3",
+            "text": "interval",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪntɚvəl"
+        },
+        {
+            "file": "public/wordaudio/B2U8-30-natural.mp3",
+            "text": "catering",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈeɪɾɚɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-30-slow.mp3",
+            "text": "catering",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈeɪɾɚɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U8-31-natural.mp3",
+            "text": "slide",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "slˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U8-31-slow.mp3",
+            "text": "slide",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "slˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U8-32-natural.mp3",
+            "text": "stall",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɔːl"
+        },
+        {
+            "file": "public/wordaudio/B2U8-32-slow.mp3",
+            "text": "stall",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɔːl"
+        },
+        {
+            "file": "public/wordaudio/B2U8-33-natural.mp3",
+            "text": "kick off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɪk ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/B2U8-33-slow.mp3",
+            "text": "kick off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɪk ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/B2U8-34-natural.mp3",
+            "text": "go ahead",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˌoʊ ɐhˈɛd"
+        },
+        {
+            "file": "public/wordaudio/B2U8-34-slow.mp3",
+            "text": "go ahead",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˌoʊ ɐhˈɛd"
+        },
+        {
+            "file": "public/wordaudio/B2U8-35-natural.mp3",
+            "text": "wrap up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈæp ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U8-35-slow.mp3",
+            "text": "wrap up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈæp ˈʌp"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U8S-1-sentence.mp3",
+            "text": "The arrangement is simple: one door in, one door out.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-2-sentence.mp3",
+            "text": "The invitation says seven, but the doors open at six thirty.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-3-sentence.mp3",
+            "text": "The hall's capacity is two hundred, and we have sold two hundred and ten.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-4-sentence.mp3",
+            "text": "Entry is free for students with a card.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-5-sentence.mp3",
+            "text": "The opening is at seven sharp, with two short speeches.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-6-sentence.mp3",
+            "text": "The second session is the panel, and it lasts an hour.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-7-sentence.mp3",
+            "text": "Your name is on the register at the door.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-8-sentence.mp3",
+            "text": "The morning workshop needs thirty chairs and one long table.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-9-sentence.mp3",
+            "text": "The closure of the road starts at six, so tell the guests to come from the north.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-10-sentence.mp3",
+            "text": "The hall's facilities include two kitchens and a lift.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-11-sentence.mp3",
+            "text": "The technical check is at four, two hours before the doors.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-12-sentence.mp3",
+            "text": "The lighting is too bright for the film, so we lower it at eight.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-13-sentence.mp3",
+            "text": "Hand the microphone to whoever asks the second question.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-14-sentence.mp3",
+            "text": "The amplifier hums when the lights are on the same line.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-15-sentence.mp3",
+            "text": "We screen the short film at half past seven.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-16-sentence.mp3",
+            "text": "Two students usher the guests to the front rows.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-17-sentence.mp3",
+            "text": "Put the handout on every seat before the doors open.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-18-sentence.mp3",
+            "text": "The leaflet about next month's event is at the door.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-19-sentence.mp3",
+            "text": "We display the sponsors' names above the stage.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-20-sentence.mp3",
+            "text": "Refreshments are in the back room, not in the hall.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-21-sentence.mp3",
+            "text": "Security counts the room twice before the opening.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-22-sentence.mp3",
+            "text": "The applause lasted longer than the speech.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-23-sentence.mp3",
+            "text": "A second door would facilitate the entry at seven.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-24-sentence.mp3",
+            "text": "The supervisor decides when the doors open, not the speakers.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-25-sentence.mp3",
+            "text": "The brief note on the door says the hall is full.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-26-sentence.mp3",
+            "text": "The grant paid for the lighting and the amplifier.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-27-sentence.mp3",
+            "text": "The council permits two hundred people in this hall.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-28-sentence.mp3",
+            "text": "Safety comes before the programme: two exits stay clear.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-29-sentence.mp3",
+            "text": "The interval is twenty minutes, and the film starts after it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-30-sentence.mp3",
+            "text": "The catering arrives at five and leaves at ten.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-31-sentence.mp3",
+            "text": "The banner slides down if the rope is loose.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-32-sentence.mp3",
+            "text": "The book stall is in the corridor, not in the hall.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-33-sentence.mp3",
+            "text": "We kick off at seven with two short speeches.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-34-sentence.mp3",
+            "text": "The outdoor part goes ahead only if the rain stops.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U8S-35-sentence.mp3",
+            "text": "I will wrap up at nine and thank the volunteers.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }

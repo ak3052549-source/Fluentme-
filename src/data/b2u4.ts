@@ -161,7 +161,7 @@ export const B2U4 = [
         "en": "rehearsal",
         "pos": "اسم",
         "sense": "a practice session for a performance",
-        "ex_en": "Rehearsals took every Tuesday and Thursday.",
+        "ex_en": "Rehearsals took place every Tuesday and Thursday.",
         "ex_ar": "كانت البروفات كل ثلاثاء وخميس.",
         "section": "B2U4S3",
         "src": "open-profile-selection"
@@ -337,7 +337,7 @@ export const B2U4 = [
         "en": "photograph",
         "pos": "فعل",
         "sense": "take a picture of something",
-        "ex_en": "We photographed every birthday on the same wall.",
+        "ex_en": "We took a photograph on every birthday, against the same wall.",
         "ex_ar": "صوّرنا كل عيد ميلاد على الحائط نفسه.",
         "section": "B2U4S5",
         "src": "open-profile-selection"

@@ -140,7 +140,7 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "The card shows a debit of six hundred this month that you did not repay.",
+                "en": "The card shows a charge of six hundred this month that you have not paid.",
                 "ar": "البطاقة تُظهر خصمًا بستمئة هذا الشهر لم تسدّده."
             },
             {
@@ -190,7 +190,7 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "You can, and the interest goes down when you do, and the rise in the rate last year is why it matters.",
+                "en": "You can, and the interest goes down when you do. The rate went up last year, so it matters more now.",
                 "ar": "يمكنك، والفوائد تنخفض حين تفعل، وارتفاع النسبة العام الماضي هو سبب أهمية ذلك."
             },
             {
@@ -269,7 +269,7 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It is. The rest goes in small amounts and disappears, and the finance of it is a mystery to me.",
+                "en": "It is. The rest goes in small amounts and disappears, and the finances of it are a mystery to me.",
                 "ar": "نعم. والباقي يذهب بمبالغ صغيرة ويختفي، ولا أفهم كيف تُدار أموره المالية."
             },
             {
@@ -284,7 +284,7 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "One month. The more you see, the less you guess, and the economy of a household is made of small numbers.",
+                "en": "One month. The more you see, the less you guess, and a household's spending is made of small numbers.",
                 "ar": "شهر واحد. كلما رأيتِ أكثر خمّنتِ أقل، واقتصاد الأسرة مصنوع من أرقام صغيرة."
             },
             {
@@ -334,7 +334,7 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "A pot at home is a start, but it does not grow, and the financial advice she has been given is a pot.",
+                "en": "A pot at home is a start, but it does not grow, and a pot is all the financial advice she has had.",
                 "ar": "الحصّالة في البيت بداية، لكنها لا تنمو، والنصيحة المالية التي أُعطيتها هي حصّالة."
             },
             {

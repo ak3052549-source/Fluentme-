@@ -36,7 +36,7 @@ export const B2U28_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The stone dates back to the eighteenth century, the carving is from a later era, and the stone is ancient.",
+                "en": "The stone dates back to the eighteenth century, and the carving is from a later era.",
                 "ar": "الحجر يعود إلى القرن الثامن عشر، والنقش من عصر لاحق، والحجر قديم جدًا."
             },
             {
@@ -140,7 +140,7 @@ export const B2U28_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Somebody rebuilt it badly, which is the same thing and worse, and the colonial office paid for the first rebuild.",
+                "en": "Somebody rebuilt it badly, which is worse, and the colonial office paid for the first rebuild.",
                 "ar": "أحدهم أعاد بناءه على نحو سيّئ، وهذا الأمر نفسه وأسوأ، والمكتب الاستعماري دفع ثمن أول إعادة بناء."
             },
             {

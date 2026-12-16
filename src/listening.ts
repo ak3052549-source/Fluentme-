@@ -18,7 +18,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does Youssef say the fourth slide should be?", options: ["The graph with three years on it.", "One number alone.", "The diagram of the process.", "The list of bullets."], answer: 1, why: "\"What the room remembers is one number, so the fourth is that number alone.\"" },
     ],
     D124: [
-        { q: "In Listening 2, what does Youssef say about the metaphor?", options: ["Use it twice, not four times.", "Drop it completely.", "Use it on every slide.", "Replace it with a diagram."], answer: 0, why: "\"Then use the analogy twice, not four times, and drop it before it wears out.\"" },
+        { q: "In Listening 2, what does Youssef say about the metaphor?", options: ["Use it twice, not four times.", "Drop it completely.", "Use it on every slide.", "Replace it with a diagram."], answer: 0, why: "\"Then use the metaphor twice, not four times, and drop it before it wears out.\"" },
     ],
     D125: [
         { q: "In Listening 3, what did the questionnaires say convinced people?", options: ["The numbers.", "The story.", "The diagram.", "The signposts."], answer: 1, why: "\"The numbers informed; the story convinced.\"" },
@@ -69,7 +69,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what happens if attendance falls below eighty per cent?", options: ["The student pays a fine.", "The student receives a warning letter.", "The student does not receive certification.", "The student moves to the Saturday group."], answer: 2, why: "\"You do not receive certification.\"" },
     ],
     D105: [
-        { q: "In Listening 1, why did the father line the sisters up every August?", options: ["To measure their height on the wall.", "To photograph them on the same wall for their birthdays.", "To give them the trophy from the semi-final.", "To practise the school play with them."], answer: 1, why: "\"That was the summer we photographed every birthday on the same wall.\"" },
+        { q: "In Listening 1, why did the father line the sisters up every August?", options: ["To measure their height on the wall.", "To photograph them on the same wall for their birthdays.", "To give them the trophy from the semi-final.", "To practise the school play with them."], answer: 1, why: "\"That was the summer we took a photo on every birthday, against the same wall.\"" },
     ],
     D106: [
         { q: "In Listening 2, what does the teacher call the pupil's “bravery of a quiet kind”?", options: ["She spoke in front of the whole school.", "She won the assessment.", "She came back after the holiday and worked twice as hard.", "She refused to take the maths tuition."], answer: 2, why: "\"Then you came back after the holiday and worked twice as hard.\"" },
@@ -87,7 +87,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 3, what limit do Youssef and Rana agree for the guest?", options: ["She can stay as long as she needs.", "She must leave that night.", "She can stay two more nights, until Thursday.", "She can stay until the end of the month."], answer: 2, why: "\"Two more nights, until Thursday, and then she looks for somewhere else.\"" },
     ],
     D99: [
-        { q: "In Listening 1, what does the agent say about the mark on the ceiling?", options: ["It is new and still wet.", "It came from an old leak that was repaired.", "It was caused by the last tenant's microwave.", "It is paint from the workshop years."], answer: 1, why: "\"That is from an old leak in the flat above. It was repaired and the boiler is guaranteed for two years.\"" },
+        { q: "In Listening 1, what does the agent say about the mark on the ceiling?", options: ["It is new and still wet.", "It came from an old leak that was repaired.", "It was caused by the last tenant's microwave.", "It is paint from the workshop years."], answer: 1, why: "\"That is from an old leak in the flat above. It was repaired and the ceiling was repainted.\"" },
     ],
     D100: [
         { q: "In Listening 2, why does the agent want photos of the crack and the scratch?", options: ["To send them to the owner as a complaint.", "To record the condition so Samir is not charged for damage he did not cause.", "To prove the flat was not vacant.", "To cancel the lease before he moves in."], answer: 1, why: "\"Include it. Anything damaged before today is on the owner, not on you.\"" },
@@ -1445,7 +1445,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D140: [
         { q: "In Listening 3, why does Dalia accept the steel gear?", options: ["A returned unit costs more than the gear does.", "The buyer asked for steel.", "Steel is lighter.", "The plastic gear is out of stock."], answer: 0, why: "\"And a unit that comes back costs us eighty. Two of them and we lose.\"" },
         { q: "How many units did they modify by hand?", options: ["Six.", "Four.", "Thirty-four.", "Forty."], answer: 0, why: "\"Six. Four for the buyer and two we keep.\"" },
-        { q: "What does Dalia decide about the short cable?", options: ["It belongs to their bench, not the design, so it stays.", "It must be replaced in every unit.", "It goes into the new mould.", "It should be written into the manual."], answer: 0, why: "\"The cable is our bench, not the design. Leave it.\"" },
+        { q: "What does Dalia decide about the short cable?", options: ["It belongs to their bench, not the design, so it stays.", "It must be replaced in every unit.", "It goes into the new mould.", "It should be written into the manual."], answer: 0, why: "\"The cable problem is on our bench, not in the design. Leave it, and twist the ends before the test so they do not catch on the wire.\"" },
     ],
     D141: [
         { q: "In Listening 1, how many critical faults are there?", options: ["One.", "Eleven.", "Three.", "None."], answer: 0, why: "\"Eleven small ones and one critical.\"" },
@@ -1484,7 +1484,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D148: [
         { q: "In Listening 2, why does the guarantee still hold?", options: ["Nobody opened the machine.", "The machine is new.", "The engineer came himself.", "The part is still in the van."], answer: 0, why: "\"The guarantee holds because nobody opened it.\"" },
-        { q: "How long will the part take to arrive?", options: ["Four days.", "Two days.", "One week.", "Ten days."], answer: 0, why: "\"we await it for four days.\"" },
+        { q: "How long will the part take to arrive?", options: ["Four days.", "Two days.", "One week.", "Ten days."], answer: 0, why: "\"The part is not in the van. We fix a day, and then we wait four days for it.\"" },
         { q: "How does the engineer compare the two jobs?", options: ["The bulb takes two minutes and the part four days.", "Both take four days.", "The bulb takes four days and the part two minutes.", "Neither can be done this week."], answer: 0, why: "\"A bulb is a two-minute job and the part is a four-day one.\"" },
     ],
     D149: [
@@ -1553,7 +1553,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What will the chair do if the list and the calls disagree?", options: ["Say so in writing.", "Close the hearing.", "Order a second hearing.", "Accept the company's version."], answer: 0, why: "\"it will say so in writing.\"" },
     ],
     D162: [
-        { q: "In Listening 1, what is the error in the rota?", options: ["One name appears twice on Friday and one not at all on Monday.", "Two people are on the same shift.", "The senior person was left off.", "Friday and Monday are swapped."], answer: 0, why: "\"There is one name in Friday twice and one name in Monday none.\"" },
+        { q: "In Listening 1, what is the error in the rota?", options: ["One name appears twice on Friday and one not at all on Monday.", "Two people are on the same shift.", "The senior person was left off.", "Friday and Monday are swapped."], answer: 0, why: "\"There is one name on Friday twice and one name on Monday not at all.\"" },
         { q: "Why does Hana refuse to leave the junior alone?", options: ["She is junior and inexperienced, and alone is a different question.", "She is on holiday that day.", "The supervisor asked her not to.", "She has not been trained."], answer: 0, why: "\"She is junior and she is inexperienced, and alone is a different question.\"" },
         { q: "What does Hana add to the written note?", options: ["That the rota measures arrival and nothing else.", "That the supervisor was in a hurry.", "That the shift needs two people always.", "That punctuality should not be measured."], answer: 0, why: "\"That the rota measures arrival and nothing else.\"" },
     ],
@@ -1574,7 +1574,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D166: [
         { q: "In Listening 2, why does the aisle have to be cleared?", options: ["Two chairs for the sponsors are standing in it.", "The aisle is too narrow for the seats.", "The performers need it for the stage.", "The audience walks through it at the interval."], answer: 0, why: "\"the aisle cleared of the two chairs\" and \"The sponsors can sit in row two.\"" },
-        { q: "What does Nadia say about the performers?", options: ["Two of them use a chair.", "They need a higher stage.", "They cannot hear the echo.", "They asked for more lighting."], answer: 0, why: "\"Two of the performers use a chair.\"" },
+        { q: "What does Nadia say about the performers?", options: ["Two of them use a chair.", "They need a higher stage.", "They cannot hear the echo.", "They asked for more lighting."], answer: 0, why: "\"Two of the performers use a wheelchair, and one of them is disabled, which the programme does not mention.\"" },
         { q: "What does the echo do?", options: ["It impairs hearing for the back six rows.", "It makes the stage too loud.", "It stops the captions working.", "It empties the balcony."], answer: 0, why: "\"The echo impairs hearing for the back six rows.\"" },
     ],
     D167: [

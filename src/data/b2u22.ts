@@ -150,7 +150,7 @@ export const B2U22 = [
         "en": "repression",
         "pos": "اسم",
         "sense": "the use of force to stop people speaking",
-        "ex_en": "What happened next was not a dismissal, it was repression with a form.",
+        "ex_en": "What happened next was not a dismissal; it was repression with a form.",
         "ex_ar": "ما حدث بعد ذلك لم يكن صرفًا من العمل، بل قمعًا باستمارة.",
         "section": "B2U22S2",
         "src": "open-profile-selection"

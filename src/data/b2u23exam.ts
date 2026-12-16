@@ -142,7 +142,7 @@ export const B2U23_EXAM = [
             "Friday and Monday are swapped."
         ],
         "answer": 0,
-        "why": "\"There is one name in Friday twice and one name in Monday none.\"",
+        "why": "\"There is one name on Friday twice and one name on Monday not at all.\"",
         "listenIndex": 1
     },
     {

@@ -150,7 +150,7 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Eleven stairs at the side, and no ramp, and a deaf performer cannot hear the cue from there.",
+                "en": "Eleven stairs at the side and no ramp, so a performer in a chair cannot get up there at all.",
                 "ar": "أحد عشر درجة جانبية، وبلا منحدر، والفنان الأصمّ لا يسمع الإشارة من هناك."
             },
             {
@@ -160,7 +160,7 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two of the performers use a chair, and one of them is disabled in a way the programme does not mention.",
+                "en": "Two of the performers use a wheelchair, and one of them is disabled, which the programme does not mention.",
                 "ar": "اثنان من الفنانين يستخدمان كرسيًا، وأحدهما من ذوي الإعاقة بما لا يذكره البرنامج."
             },
             {
@@ -220,7 +220,7 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The echo impairs hearing for the back six rows, and the elderly in row one lose their eyesight on the small print.",
+                "en": "The echo impairs hearing for the back six rows, and the elderly in row one cannot read the small print.",
                 "ar": "الصدى يُضعف السمع في الصفوف الستة الأخيرة، وكبار السن في الصف الأول لا يستطيعون قراءة الخط الصغير."
             }
         ]
@@ -249,7 +249,7 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then somebody helps them.",
+                "en": "Then somebody helps her.",
                 "ar": "إذن يساعدها أحد."
             },
             {
@@ -314,7 +314,7 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The sign is the only thing a blind visitor can be told about, and it leaves them helpless at the door.",
+                "en": "The sign is no use to a blind visitor at all, and that leaves them helpless at the door.",
                 "ar": "اللافتة هي الشيء الوحيد الذي يمكن إخبار الزائر الكفيف به، وهي تتركه عاجزًا عند الباب."
             },
             {

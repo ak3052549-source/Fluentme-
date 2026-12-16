@@ -51,7 +51,7 @@ export const B2U11 = [
         "en": "interest",
         "pos": "فعل",
         "sense": "want to buy or take part",
-        "ex_en": "Two suppliers are interested in the smaller order.",
+        "ex_en": "The smaller order interests two suppliers.",
         "ex_ar": "مورّدان يهتمان بالطلب الأصغر.",
         "section": "B2U11S1",
         "src": "open-profile-selection"
@@ -161,7 +161,7 @@ export const B2U11 = [
         "en": "object",
         "pos": "اسم",
         "sense": "a reason you give against something",
-        "ex_en": "My object is not the price, it is the payment date.",
+        "ex_en": "I don't object to the price; I object to the payment date.",
         "ex_ar": "اعتراضي ليس على السعر، بل على تاريخ الدفع.",
         "section": "B2U11S3",
         "src": "open-profile-selection"

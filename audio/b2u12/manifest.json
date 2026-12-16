@@ -1,700 +1,700 @@
 {
- "unit": "B2U12",
- "word_clips": [
-  {
-   "file": "public/wordaudio/B2U12-1-natural.mp3",
-   "text": "income",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɪŋkʌm"
-  },
-  {
-   "file": "public/wordaudio/B2U12-1-slow.mp3",
-   "text": "income",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɪŋkʌm"
-  },
-  {
-   "file": "public/wordaudio/B2U12-2-natural.mp3",
-   "text": "wage",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈeɪdʒ"
-  },
-  {
-   "file": "public/wordaudio/B2U12-2-slow.mp3",
-   "text": "wage",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈeɪdʒ"
-  },
-  {
-   "file": "public/wordaudio/B2U12-3-natural.mp3",
-   "text": "allowance",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐlˈaʊəns"
-  },
-  {
-   "file": "public/wordaudio/B2U12-3-slow.mp3",
-   "text": "allowance",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐlˈaʊəns"
-  },
-  {
-   "file": "public/wordaudio/B2U12-4-natural.mp3",
-   "text": "pension",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˈɛnʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U12-4-slow.mp3",
-   "text": "pension",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˈɛnʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U12-5-natural.mp3",
-   "text": "savings",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈeɪvɪŋz"
-  },
-  {
-   "file": "public/wordaudio/B2U12-5-slow.mp3",
-   "text": "savings",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈeɪvɪŋz"
-  },
-  {
-   "file": "public/wordaudio/B2U12-6-natural.mp3",
-   "text": "fund",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fˈʌnd"
-  },
-  {
-   "file": "public/wordaudio/B2U12-6-slow.mp3",
-   "text": "fund",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fˈʌnd"
-  },
-  {
-   "file": "public/wordaudio/B2U12-7-natural.mp3",
-   "text": "pot",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˈɑːt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-7-slow.mp3",
-   "text": "pot",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˈɑːt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-8-natural.mp3",
-   "text": "cushion",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈʊʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U12-8-slow.mp3",
-   "text": "cushion",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈʊʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U12-9-natural.mp3",
-   "text": "invest",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪnvˈɛst"
-  },
-  {
-   "file": "public/wordaudio/B2U12-9-slow.mp3",
-   "text": "invest",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪnvˈɛst"
-  },
-  {
-   "file": "public/wordaudio/B2U12-10-natural.mp3",
-   "text": "amount",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐmˈaʊnt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-10-slow.mp3",
-   "text": "amount",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐmˈaʊnt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-11-natural.mp3",
-   "text": "increase",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈɪŋkɹiːs"
-  },
-  {
-   "file": "public/wordaudio/B2U12-11-slow.mp3",
-   "text": "increase",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈɪŋkɹiːs"
-  },
-  {
-   "file": "public/wordaudio/B2U12-12-natural.mp3",
-   "text": "reduce",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹᵻdˈuːs"
-  },
-  {
-   "file": "public/wordaudio/B2U12-12-slow.mp3",
-   "text": "reduce",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹᵻdˈuːs"
-  },
-  {
-   "file": "public/wordaudio/B2U12-13-natural.mp3",
-   "text": "rise",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈaɪz"
-  },
-  {
-   "file": "public/wordaudio/B2U12-13-slow.mp3",
-   "text": "rise",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈaɪz"
-  },
-  {
-   "file": "public/wordaudio/B2U12-14-natural.mp3",
-   "text": "monthly",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈʌnθli"
-  },
-  {
-   "file": "public/wordaudio/B2U12-14-slow.mp3",
-   "text": "monthly",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈʌnθli"
-  },
-  {
-   "file": "public/wordaudio/B2U12-15-natural.mp3",
-   "text": "annual",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈænjuːəl"
-  },
-  {
-   "file": "public/wordaudio/B2U12-15-slow.mp3",
-   "text": "annual",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈænjuːəl"
-  },
-  {
-   "file": "public/wordaudio/B2U12-16-natural.mp3",
-   "text": "household",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˈaʊshoʊld"
-  },
-  {
-   "file": "public/wordaudio/B2U12-16-slow.mp3",
-   "text": "household",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˈaʊshoʊld"
-  },
-  {
-   "file": "public/wordaudio/B2U12-17-natural.mp3",
-   "text": "budget",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bˈʌdʒɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-17-slow.mp3",
-   "text": "budget",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bˈʌdʒɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-18-natural.mp3",
-   "text": "deficit",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈɛfɪsˌɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-18-slow.mp3",
-   "text": "deficit",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈɛfɪsˌɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-19-natural.mp3",
-   "text": "economy",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪkˈɑːnəmi"
-  },
-  {
-   "file": "public/wordaudio/B2U12-19-slow.mp3",
-   "text": "economy",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪkˈɑːnəmi"
-  },
-  {
-   "file": "public/wordaudio/B2U12-20-natural.mp3",
-   "text": "finance",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fˈaɪnæns"
-  },
-  {
-   "file": "public/wordaudio/B2U12-20-slow.mp3",
-   "text": "finance",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fˈaɪnæns"
-  },
-  {
-   "file": "public/wordaudio/B2U12-21-natural.mp3",
-   "text": "economical",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˌiːkənˈɑːmɪkəl"
-  },
-  {
-   "file": "public/wordaudio/B2U12-21-slow.mp3",
-   "text": "economical",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˌiːkənˈɑːmɪkəl"
-  },
-  {
-   "file": "public/wordaudio/B2U12-22-natural.mp3",
-   "text": "wasteful",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈeɪstfəl"
-  },
-  {
-   "file": "public/wordaudio/B2U12-22-slow.mp3",
-   "text": "wasteful",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈeɪstfəl"
-  },
-  {
-   "file": "public/wordaudio/B2U12-23-natural.mp3",
-   "text": "mortgage",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈɔːɹɡɪdʒ"
-  },
-  {
-   "file": "public/wordaudio/B2U12-23-slow.mp3",
-   "text": "mortgage",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈɔːɹɡɪdʒ"
-  },
-  {
-   "file": "public/wordaudio/B2U12-24-natural.mp3",
-   "text": "loan",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˈoʊn"
-  },
-  {
-   "file": "public/wordaudio/B2U12-24-slow.mp3",
-   "text": "loan",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˈoʊn"
-  },
-  {
-   "file": "public/wordaudio/B2U12-25-natural.mp3",
-   "text": "debt",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈɛt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-25-slow.mp3",
-   "text": "debt",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈɛt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-26-natural.mp3",
-   "text": "owe",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈoʊ"
-  },
-  {
-   "file": "public/wordaudio/B2U12-26-slow.mp3",
-   "text": "owe",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈoʊ"
-  },
-  {
-   "file": "public/wordaudio/B2U12-27-natural.mp3",
-   "text": "repay",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹᵻpˈeɪ"
-  },
-  {
-   "file": "public/wordaudio/B2U12-27-slow.mp3",
-   "text": "repay",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹᵻpˈeɪ"
-  },
-  {
-   "file": "public/wordaudio/B2U12-28-natural.mp3",
-   "text": "debit",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈɛbɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-28-slow.mp3",
-   "text": "debit",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈɛbɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-29-natural.mp3",
-   "text": "financial",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "faɪnˈænʃəl"
-  },
-  {
-   "file": "public/wordaudio/B2U12-29-slow.mp3",
-   "text": "financial",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "faɪnˈænʃəl"
-  },
-  {
-   "file": "public/wordaudio/B2U12-30-natural.mp3",
-   "text": "luxury",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˈʌkʃɚɹi"
-  },
-  {
-   "file": "public/wordaudio/B2U12-30-slow.mp3",
-   "text": "luxury",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˈʌkʃɚɹi"
-  },
-  {
-   "file": "public/wordaudio/B2U12-31-natural.mp3",
-   "text": "stingy",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈɪndʒi"
-  },
-  {
-   "file": "public/wordaudio/B2U12-31-slow.mp3",
-   "text": "stingy",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈɪndʒi"
-  },
-  {
-   "file": "public/wordaudio/B2U12-32-natural.mp3",
-   "text": "wealthy",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈɛlθi"
-  },
-  {
-   "file": "public/wordaudio/B2U12-32-slow.mp3",
-   "text": "wealthy",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈɛlθi"
-  },
-  {
-   "file": "public/wordaudio/B2U12-33-natural.mp3",
-   "text": "bankrupt",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bˈæŋkɹʌpt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-33-slow.mp3",
-   "text": "bankrupt",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bˈæŋkɹʌpt"
-  },
-  {
-   "file": "public/wordaudio/B2U12-34-natural.mp3",
-   "text": "factor in",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fˈæktɚɹ ˈɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U12-34-slow.mp3",
-   "text": "factor in",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fˈæktɚɹ ˈɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U12-35-natural.mp3",
-   "text": "run up",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈʌn ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U12-35-slow.mp3",
-   "text": "run up",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈʌn ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U12-36-natural.mp3",
-   "text": "set aside",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈɛt ɐsˈaɪd"
-  },
-  {
-   "file": "public/wordaudio/B2U12-36-slow.mp3",
-   "text": "set aside",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈɛt ɐsˈaɪd"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/B2U12S-1-sentence.mp3",
-   "text": "Our income is the same every month, but the bills are not.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-2-sentence.mp3",
-   "text": "His wage is paid every Friday, and it changes with the shifts.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-3-sentence.mp3",
-   "text": "We give each child a monthly allowance for the bus and the phone.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-4-sentence.mp3",
-   "text": "Her pension covers the rent and very little else.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-5-sentence.mp3",
-   "text": "Our savings are for the summer, and we do not touch them in winter.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-6-sentence.mp3",
-   "text": "The building fund pays for the stairs and the lift.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-7-sentence.mp3",
-   "text": "There is a small pot for tea and coffee in the office.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-8-sentence.mp3",
-   "text": "Keep a cushion of one month's expenses before you invest anything.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-9-sentence.mp3",
-   "text": "We invest the extra in the children's school, not in the flat.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-10-sentence.mp3",
-   "text": "The amount left on the twenty-fifth decides the rest of the month.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-11-sentence.mp3",
-   "text": "The increase in the electricity bill was forty pounds.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-12-sentence.mp3",
-   "text": "We reduce the food budget in Ramadan and spend it on visits.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-13-sentence.mp3",
-   "text": "The rise in bread prices came in the same week as the rent.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-14-sentence.mp3",
-   "text": "Our monthly total is written on the last page of the notebook.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-15-sentence.mp3",
-   "text": "The annual insurance payment is the one that hurts.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-16-sentence.mp3",
-   "text": "A household of five uses more water than the meter expects.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-17-sentence.mp3",
-   "text": "We booked a budget hotel and put the difference into the tickets.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-18-sentence.mp3",
-   "text": "The deficit this month is small, but it is the third in a row.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-19-sentence.mp3",
-   "text": "The economy of cooking at home is not only about money.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-20-sentence.mp3",
-   "text": "He studies finance and keeps his own accounts in a notebook.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-21-sentence.mp3",
-   "text": "A small economical car costs less than the bus every month.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-22-sentence.mp3",
-   "text": "Leaving the water running is wasteful, and the bill shows it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-23-sentence.mp3",
-   "text": "The mortgage takes a third of their income for twenty years.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-24-sentence.mp3",
-   "text": "We took a small loan for the car and paid it in a year.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-25-sentence.mp3",
-   "text": "The debt is not large, but the interest makes it grow.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-26-sentence.mp3",
-   "text": "I owe the pharmacy sixty pounds until Thursday.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-27-sentence.mp3",
-   "text": "We repay the loan on the first of the month, before anything else.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-28-sentence.mp3",
-   "text": "Every debit on the statement is small, and together they are the problem.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-29-sentence.mp3",
-   "text": "The financial year here ends in June, not December.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-30-sentence.mp3",
-   "text": "The weekly taxi is the one luxury we kept.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-31-sentence.mp3",
-   "text": "He is not stingy; he is paying a loan and he says so.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-32-sentence.mp3",
-   "text": "The wealthy families in the street pay the same for water.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-33-sentence.mp3",
-   "text": "One bad season can bankrupt a small shop.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-34-sentence.mp3",
-   "text": "Factor in the school fees before you decide on the flat.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-35-sentence.mp3",
-   "text": "They ran up a bill on the phone and paid it in three parts.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U12S-36-sentence.mp3",
-   "text": "Set aside the rent on the first day, and the rest is easier.",
-   "voice": "af_heart"
-  }
- ],
- "dialogues": [],
- "engine": "kokoro",
- "voice": "af_heart",
- "slots": [
-  "natural",
-  "slow",
-  "sentence"
- ]
+    "unit": "B2U12",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U12-1-natural.mp3",
+            "text": "income",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪŋkʌm"
+        },
+        {
+            "file": "public/wordaudio/B2U12-1-slow.mp3",
+            "text": "income",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪŋkʌm"
+        },
+        {
+            "file": "public/wordaudio/B2U12-2-natural.mp3",
+            "text": "wage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈeɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U12-2-slow.mp3",
+            "text": "wage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈeɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U12-3-natural.mp3",
+            "text": "allowance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐlˈaʊəns"
+        },
+        {
+            "file": "public/wordaudio/B2U12-3-slow.mp3",
+            "text": "allowance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐlˈaʊəns"
+        },
+        {
+            "file": "public/wordaudio/B2U12-4-natural.mp3",
+            "text": "pension",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U12-4-slow.mp3",
+            "text": "pension",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U12-5-natural.mp3",
+            "text": "savings",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈeɪvɪŋz"
+        },
+        {
+            "file": "public/wordaudio/B2U12-5-slow.mp3",
+            "text": "savings",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈeɪvɪŋz"
+        },
+        {
+            "file": "public/wordaudio/B2U12-6-natural.mp3",
+            "text": "fund",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈʌnd"
+        },
+        {
+            "file": "public/wordaudio/B2U12-6-slow.mp3",
+            "text": "fund",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈʌnd"
+        },
+        {
+            "file": "public/wordaudio/B2U12-7-natural.mp3",
+            "text": "pot",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɑːt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-7-slow.mp3",
+            "text": "pot",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɑːt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-8-natural.mp3",
+            "text": "cushion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʊʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U12-8-slow.mp3",
+            "text": "cushion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʊʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U12-9-natural.mp3",
+            "text": "invest",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnvˈɛst"
+        },
+        {
+            "file": "public/wordaudio/B2U12-9-slow.mp3",
+            "text": "invest",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnvˈɛst"
+        },
+        {
+            "file": "public/wordaudio/B2U12-10-natural.mp3",
+            "text": "amount",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐmˈaʊnt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-10-slow.mp3",
+            "text": "amount",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐmˈaʊnt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-11-natural.mp3",
+            "text": "increase",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪŋkɹiːs"
+        },
+        {
+            "file": "public/wordaudio/B2U12-11-slow.mp3",
+            "text": "increase",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪŋkɹiːs"
+        },
+        {
+            "file": "public/wordaudio/B2U12-12-natural.mp3",
+            "text": "reduce",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻdˈuːs"
+        },
+        {
+            "file": "public/wordaudio/B2U12-12-slow.mp3",
+            "text": "reduce",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻdˈuːs"
+        },
+        {
+            "file": "public/wordaudio/B2U12-13-natural.mp3",
+            "text": "rise",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈaɪz"
+        },
+        {
+            "file": "public/wordaudio/B2U12-13-slow.mp3",
+            "text": "rise",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈaɪz"
+        },
+        {
+            "file": "public/wordaudio/B2U12-14-natural.mp3",
+            "text": "monthly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈʌnθli"
+        },
+        {
+            "file": "public/wordaudio/B2U12-14-slow.mp3",
+            "text": "monthly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈʌnθli"
+        },
+        {
+            "file": "public/wordaudio/B2U12-15-natural.mp3",
+            "text": "annual",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈænjuːəl"
+        },
+        {
+            "file": "public/wordaudio/B2U12-15-slow.mp3",
+            "text": "annual",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈænjuːəl"
+        },
+        {
+            "file": "public/wordaudio/B2U12-16-natural.mp3",
+            "text": "household",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈaʊshoʊld"
+        },
+        {
+            "file": "public/wordaudio/B2U12-16-slow.mp3",
+            "text": "household",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈaʊshoʊld"
+        },
+        {
+            "file": "public/wordaudio/B2U12-17-natural.mp3",
+            "text": "budget",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈʌdʒɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-17-slow.mp3",
+            "text": "budget",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈʌdʒɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-18-natural.mp3",
+            "text": "deficit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛfɪsˌɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-18-slow.mp3",
+            "text": "deficit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛfɪsˌɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-19-natural.mp3",
+            "text": "economy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪkˈɑːnəmi"
+        },
+        {
+            "file": "public/wordaudio/B2U12-19-slow.mp3",
+            "text": "economy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪkˈɑːnəmi"
+        },
+        {
+            "file": "public/wordaudio/B2U12-20-natural.mp3",
+            "text": "finance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈaɪnæns"
+        },
+        {
+            "file": "public/wordaudio/B2U12-20-slow.mp3",
+            "text": "finance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈaɪnæns"
+        },
+        {
+            "file": "public/wordaudio/B2U12-21-natural.mp3",
+            "text": "economical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌiːkənˈɑːmɪkəl"
+        },
+        {
+            "file": "public/wordaudio/B2U12-21-slow.mp3",
+            "text": "economical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌiːkənˈɑːmɪkəl"
+        },
+        {
+            "file": "public/wordaudio/B2U12-22-natural.mp3",
+            "text": "wasteful",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈeɪstfəl"
+        },
+        {
+            "file": "public/wordaudio/B2U12-22-slow.mp3",
+            "text": "wasteful",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈeɪstfəl"
+        },
+        {
+            "file": "public/wordaudio/B2U12-23-natural.mp3",
+            "text": "mortgage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɔːɹɡɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U12-23-slow.mp3",
+            "text": "mortgage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɔːɹɡɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/B2U12-24-natural.mp3",
+            "text": "loan",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈoʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U12-24-slow.mp3",
+            "text": "loan",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈoʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U12-25-natural.mp3",
+            "text": "debt",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-25-slow.mp3",
+            "text": "debt",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-26-natural.mp3",
+            "text": "owe",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈoʊ"
+        },
+        {
+            "file": "public/wordaudio/B2U12-26-slow.mp3",
+            "text": "owe",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈoʊ"
+        },
+        {
+            "file": "public/wordaudio/B2U12-27-natural.mp3",
+            "text": "repay",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻpˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U12-27-slow.mp3",
+            "text": "repay",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻpˈeɪ"
+        },
+        {
+            "file": "public/wordaudio/B2U12-28-natural.mp3",
+            "text": "debit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛbɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-28-slow.mp3",
+            "text": "debit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛbɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-29-natural.mp3",
+            "text": "financial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "faɪnˈænʃəl"
+        },
+        {
+            "file": "public/wordaudio/B2U12-29-slow.mp3",
+            "text": "financial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "faɪnˈænʃəl"
+        },
+        {
+            "file": "public/wordaudio/B2U12-30-natural.mp3",
+            "text": "luxury",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈʌkʃɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U12-30-slow.mp3",
+            "text": "luxury",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈʌkʃɚɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U12-31-natural.mp3",
+            "text": "stingy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɪndʒi"
+        },
+        {
+            "file": "public/wordaudio/B2U12-31-slow.mp3",
+            "text": "stingy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɪndʒi"
+        },
+        {
+            "file": "public/wordaudio/B2U12-32-natural.mp3",
+            "text": "wealthy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɛlθi"
+        },
+        {
+            "file": "public/wordaudio/B2U12-32-slow.mp3",
+            "text": "wealthy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɛlθi"
+        },
+        {
+            "file": "public/wordaudio/B2U12-33-natural.mp3",
+            "text": "bankrupt",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈæŋkɹʌpt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-33-slow.mp3",
+            "text": "bankrupt",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈæŋkɹʌpt"
+        },
+        {
+            "file": "public/wordaudio/B2U12-34-natural.mp3",
+            "text": "factor in",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈæktɚɹ ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U12-34-slow.mp3",
+            "text": "factor in",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈæktɚɹ ˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U12-35-natural.mp3",
+            "text": "run up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌn ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U12-35-slow.mp3",
+            "text": "run up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌn ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U12-36-natural.mp3",
+            "text": "set aside",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɛt ɐsˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/B2U12-36-slow.mp3",
+            "text": "set aside",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɛt ɐsˈaɪd"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U12S-1-sentence.mp3",
+            "text": "Our income is the same every month, but the bills are not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-2-sentence.mp3",
+            "text": "His wage is paid every Friday, and it changes with the shifts.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-3-sentence.mp3",
+            "text": "We give each child a monthly allowance for the bus and the phone.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-4-sentence.mp3",
+            "text": "Her pension covers the rent and very little else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-5-sentence.mp3",
+            "text": "Our savings are for the summer, and we do not touch them in winter.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-6-sentence.mp3",
+            "text": "The building fund pays for the stairs and the lift.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-7-sentence.mp3",
+            "text": "There is a small pot for tea and coffee in the office.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-8-sentence.mp3",
+            "text": "Keep a cushion of one month's expenses before you invest anything.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-9-sentence.mp3",
+            "text": "We invest the extra in the children's school, not in the flat.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-10-sentence.mp3",
+            "text": "The amount left on the twenty-fifth decides the rest of the month.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-11-sentence.mp3",
+            "text": "The increase in the electricity bill was forty pounds.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-12-sentence.mp3",
+            "text": "We reduce the food budget in Ramadan and spend it on visits.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-13-sentence.mp3",
+            "text": "The rise in bread prices came in the same week as the rent.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-14-sentence.mp3",
+            "text": "Our monthly total is written on the last page of the notebook.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-15-sentence.mp3",
+            "text": "The annual insurance payment is the one that hurts.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-16-sentence.mp3",
+            "text": "A household of five uses more water than the meter expects.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-17-sentence.mp3",
+            "text": "We booked a budget hotel and put the difference into the tickets.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-18-sentence.mp3",
+            "text": "The deficit this month is small, but it is the third in a row.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-19-sentence.mp3",
+            "text": "The economy of cooking at home is not only about money.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-20-sentence.mp3",
+            "text": "He studies finance and keeps his own accounts in a notebook.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-21-sentence.mp3",
+            "text": "A small economical car costs less than the bus every month.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-22-sentence.mp3",
+            "text": "Leaving the water running is wasteful, and the bill shows it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-23-sentence.mp3",
+            "text": "The mortgage takes a third of their income for twenty years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-24-sentence.mp3",
+            "text": "We took a small loan for the car and paid it in a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-25-sentence.mp3",
+            "text": "The debt is not large, but the interest makes it grow.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-26-sentence.mp3",
+            "text": "I owe the pharmacy sixty pounds until Thursday.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-27-sentence.mp3",
+            "text": "We repay the loan on the first of the month, before anything else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-28-sentence.mp3",
+            "text": "Every debit on the statement is small, and together they are the problem.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-29-sentence.mp3",
+            "text": "The financial year here ends in June, not December.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-30-sentence.mp3",
+            "text": "The weekly taxi is the one luxury we kept.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-31-sentence.mp3",
+            "text": "He is not stingy; he is paying a loan and he says so.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-32-sentence.mp3",
+            "text": "The wealthy families in the street pay the same for water.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-33-sentence.mp3",
+            "text": "One bad season can bankrupt a small shop.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-34-sentence.mp3",
+            "text": "Factor in the school fees before you decide on the flat.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-35-sentence.mp3",
+            "text": "They ran up a bill on the phone and paid it in three parts.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U12S-36-sentence.mp3",
+            "text": "Set aside the rent on the first day, and the rest is easier.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }

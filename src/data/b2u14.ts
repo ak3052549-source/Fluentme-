@@ -7,7 +7,7 @@ export const B2U14 = [
         "en": "decrease",
         "pos": "اسم",
         "sense": "a fall in an amount",
-        "ex_en": "The decrease was small in the price and large in the quantity sold.",
+        "ex_en": "The decrease in price was small, but the quantity sold rose sharply.",
         "ex_ar": "كان الانخفاض صغيرًا في السعر وكبيرًا في الكمية المبيعة.",
         "section": "B2U14S1",
         "src": "open-profile-selection"
@@ -51,7 +51,7 @@ export const B2U14 = [
         "en": "slash",
         "pos": "اسم",
         "sense": "a very large cut in price or cost",
-        "ex_en": "The slash on the second item brought people in for one day only.",
+        "ex_en": "They slashed the price of the second item, which brought people in for one day only.",
         "ex_ar": "التخفيض الكبير على الصنف الثاني جاء بالناس ليوم واحد فقط.",
         "section": "B2U14S1",
         "src": "open-profile-selection"

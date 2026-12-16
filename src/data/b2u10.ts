@@ -150,7 +150,7 @@ export const B2U10 = [
         "en": "visual",
         "pos": "صفة",
         "sense": "shown as an image rather than words",
-        "ex_en": "One visual beats four lines of text.",
+        "ex_en": "One visual aid beats four lines of text.",
         "ex_ar": "عنصر بصري واحد أفضل من أربعة أسطر نص.",
         "section": "B2U10S2",
         "src": "open-profile-selection"

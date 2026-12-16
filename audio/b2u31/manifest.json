@@ -1,681 +1,681 @@
 {
- "unit": "B2U31",
- "word_clips": [
-  {
-   "file": "public/wordaudio/B2U31-1-natural.mp3",
-   "text": "fitness",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fˈɪtnəs"
-  },
-  {
-   "file": "public/wordaudio/B2U31-1-slow.mp3",
-   "text": "fitness",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fˈɪtnəs"
-  },
-  {
-   "file": "public/wordaudio/B2U31-2-natural.mp3",
-   "text": "instructor",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪnstɹˈʌktɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U31-2-slow.mp3",
-   "text": "instructor",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪnstɹˈʌktɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U31-3-natural.mp3",
-   "text": "participant",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pɑːɹtˈɪsɪpənt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-3-slow.mp3",
-   "text": "participant",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pɑːɹtˈɪsɪpənt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-4-natural.mp3",
-   "text": "newcomer",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "nˈuːkʌmɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U31-4-slow.mp3",
-   "text": "newcomer",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "nˈuːkʌmɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U31-5-natural.mp3",
-   "text": "count",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈaʊnt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-5-slow.mp3",
-   "text": "count",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈaʊnt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-6-natural.mp3",
-   "text": "aerobics",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɛɹˈoʊbɪks"
-  },
-  {
-   "file": "public/wordaudio/B2U31-6-slow.mp3",
-   "text": "aerobics",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɛɹˈoʊbɪks"
-  },
-  {
-   "file": "public/wordaudio/B2U31-7-natural.mp3",
-   "text": "yoga",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "jˈoʊɡə"
-  },
-  {
-   "file": "public/wordaudio/B2U31-7-slow.mp3",
-   "text": "yoga",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "jˈoʊɡə"
-  },
-  {
-   "file": "public/wordaudio/B2U31-8-natural.mp3",
-   "text": "demonstrate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈɛmənstɹˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-8-slow.mp3",
-   "text": "demonstrate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈɛmənstɹˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-9-natural.mp3",
-   "text": "sequence",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈiːkwəns"
-  },
-  {
-   "file": "public/wordaudio/B2U31-9-slow.mp3",
-   "text": "sequence",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈiːkwəns"
-  },
-  {
-   "file": "public/wordaudio/B2U31-10-natural.mp3",
-   "text": "intermediate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˌɪntɚmˈiːdiət"
-  },
-  {
-   "file": "public/wordaudio/B2U31-10-slow.mp3",
-   "text": "intermediate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˌɪntɚmˈiːdiət"
-  },
-  {
-   "file": "public/wordaudio/B2U31-11-natural.mp3",
-   "text": "level",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˈɛvəl"
-  },
-  {
-   "file": "public/wordaudio/B2U31-11-slow.mp3",
-   "text": "level",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˈɛvəl"
-  },
-  {
-   "file": "public/wordaudio/B2U31-12-natural.mp3",
-   "text": "stopwatch",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈɑːpwɑːtʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U31-12-slow.mp3",
-   "text": "stopwatch",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈɑːpwɑːtʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U31-13-natural.mp3",
-   "text": "combination",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˌɑːmbᵻnˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U31-13-slow.mp3",
-   "text": "combination",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˌɑːmbᵻnˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U31-14-natural.mp3",
-   "text": "modification",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˌɑːdɪfɪkˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U31-14-slow.mp3",
-   "text": "modification",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˌɑːdɪfɪkˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U31-15-natural.mp3",
-   "text": "circuit",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈɜːkɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-15-slow.mp3",
-   "text": "circuit",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈɜːkɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-16-natural.mp3",
-   "text": "endurance",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɛndˈʊɹɹəns"
-  },
-  {
-   "file": "public/wordaudio/B2U31-16-slow.mp3",
-   "text": "endurance",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɛndˈʊɹɹəns"
-  },
-  {
-   "file": "public/wordaudio/B2U31-17-natural.mp3",
-   "text": "core",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈɔːɹ"
-  },
-  {
-   "file": "public/wordaudio/B2U31-17-slow.mp3",
-   "text": "core",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈɔːɹ"
-  },
-  {
-   "file": "public/wordaudio/B2U31-18-natural.mp3",
-   "text": "pulse",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˈʌls"
-  },
-  {
-   "file": "public/wordaudio/B2U31-18-slow.mp3",
-   "text": "pulse",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˈʌls"
-  },
-  {
-   "file": "public/wordaudio/B2U31-19-natural.mp3",
-   "text": "motivate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈoʊɾᵻvˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-19-slow.mp3",
-   "text": "motivate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈoʊɾᵻvˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-20-natural.mp3",
-   "text": "grip",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɡɹˈɪp"
-  },
-  {
-   "file": "public/wordaudio/B2U31-20-slow.mp3",
-   "text": "grip",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɡɹˈɪp"
-  },
-  {
-   "file": "public/wordaudio/B2U31-21-natural.mp3",
-   "text": "variation",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "vˌɛɹɪˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U31-21-slow.mp3",
-   "text": "variation",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "vˌɛɹɪˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U31-22-natural.mp3",
-   "text": "cool",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈuːl"
-  },
-  {
-   "file": "public/wordaudio/B2U31-22-slow.mp3",
-   "text": "cool",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈuːl"
-  },
-  {
-   "file": "public/wordaudio/B2U31-23-natural.mp3",
-   "text": "kneel",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "nˈiːl"
-  },
-  {
-   "file": "public/wordaudio/B2U31-23-slow.mp3",
-   "text": "kneel",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "nˈiːl"
-  },
-  {
-   "file": "public/wordaudio/B2U31-24-natural.mp3",
-   "text": "reach",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈiːtʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U31-24-slow.mp3",
-   "text": "reach",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈiːtʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U31-25-natural.mp3",
-   "text": "steady",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈɛdi"
-  },
-  {
-   "file": "public/wordaudio/B2U31-25-slow.mp3",
-   "text": "steady",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈɛdi"
-  },
-  {
-   "file": "public/wordaudio/B2U31-26-natural.mp3",
-   "text": "sweat",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "swˈɛt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-26-slow.mp3",
-   "text": "sweat",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "swˈɛt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-27-natural.mp3",
-   "text": "unfit",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ʌnfˈɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-27-slow.mp3",
-   "text": "unfit",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ʌnfˈɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-28-natural.mp3",
-   "text": "target",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈɑːɹɡɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-28-slow.mp3",
-   "text": "target",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈɑːɹɡɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-29-natural.mp3",
-   "text": "beginner",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bɪɡˈɪnɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U31-29-slow.mp3",
-   "text": "beginner",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bɪɡˈɪnɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U31-30-natural.mp3",
-   "text": "rhythm",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈɪðəm"
-  },
-  {
-   "file": "public/wordaudio/B2U31-30-slow.mp3",
-   "text": "rhythm",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈɪðəm"
-  },
-  {
-   "file": "public/wordaudio/B2U31-31-natural.mp3",
-   "text": "adjust",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐdʒˈʌst"
-  },
-  {
-   "file": "public/wordaudio/B2U31-31-slow.mp3",
-   "text": "adjust",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐdʒˈʌst"
-  },
-  {
-   "file": "public/wordaudio/B2U31-32-natural.mp3",
-   "text": "nutrition",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "njuːtɹˈɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U31-32-slow.mp3",
-   "text": "nutrition",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "njuːtɹˈɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U31-33-natural.mp3",
-   "text": "warm up",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈɔːɹm ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U31-33-slow.mp3",
-   "text": "warm up",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈɔːɹm ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U31-34-natural.mp3",
-   "text": "work through",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "wˈɜːk θɹˈuː"
-  },
-  {
-   "file": "public/wordaudio/B2U31-34-slow.mp3",
-   "text": "work through",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "wˈɜːk θɹˈuː"
-  },
-  {
-   "file": "public/wordaudio/B2U31-35-natural.mp3",
-   "text": "hand out",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˈænd ˈaʊt"
-  },
-  {
-   "file": "public/wordaudio/B2U31-35-slow.mp3",
-   "text": "hand out",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˈænd ˈaʊt"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/B2U31S-1-sentence.mp3",
-   "text": "Fitness is the only industry that sells you the thing you already own.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-2-sentence.mp3",
-   "text": "The instructor counts out loud so that nobody has to think about the number.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-3-sentence.mp3",
-   "text": "Every participant gets the same hour and a different result.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-4-sentence.mp3",
-   "text": "The newcomer stands at the back and copies the person in front, which is how it has always been taught.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-5-sentence.mp3",
-   "text": "I count four up and four down, and the room does the same thing at the same time.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-6-sentence.mp3",
-   "text": "Aerobics filled the hall in 1985 and fills it again on Tuesdays.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-7-sentence.mp3",
-   "text": "Yoga is the only class where the quiet minute is part of the exercise.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-8-sentence.mp3",
-   "text": "Demonstrate it once facing them, then once facing the mirror, so that both hands are seen.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-9-sentence.mp3",
-   "text": "The sequence matters more than the movement: the same four things in the wrong order hurt.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-10-sentence.mp3",
-   "text": "The intermediate class is where people arrive able and leave humble.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-11-sentence.mp3",
-   "text": "The level is written on the door, and the door is the only honest advertisement.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-12-sentence.mp3",
-   "text": "The stopwatch decides the rest, not the faces in the room.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-13-sentence.mp3",
-   "text": "The combination is two movements that were taught separately and now happen together.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-14-sentence.mp3",
-   "text": "Every movement has a modification, and the room is told about it before it is needed.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-15-sentence.mp3",
-   "text": "The circuit has six stations and the sixth is always the one people skip.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-16-sentence.mp3",
-   "text": "Endurance is built in the minutes nobody enjoys.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-17-sentence.mp3",
-   "text": "The core does the work in every movement that looks like an arm movement.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-18-sentence.mp3",
-   "text": "Take the pulse at the wrist, not at the throat, so that the neck stays free.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-19-sentence.mp3",
-   "text": "You cannot motivate a room you have not counted.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-20-sentence.mp3",
-   "text": "The grip fails before the arm does, which is why the weight is lighter than it looks.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-21-sentence.mp3",
-   "text": "A variation is not a new exercise; it is the same one with one decision changed.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-22-sentence.mp3",
-   "text": "Cool down for five minutes so that the heart comes down before the door.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-23-sentence.mp3",
-   "text": "Kneel on the mat, not on the floor, so that the knee has something under it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-24-sentence.mp3",
-   "text": "Reach forward until you feel the pull, and stop one centimetre before the pain.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-25-sentence.mp3",
-   "text": "A steady pace for twenty minutes beats a fast four and a stop.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-26-sentence.mp3",
-   "text": "The sweat is not the measure of the session, and it is the only thing people remember.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-27-sentence.mp3",
-   "text": "Being unfit is a starting point, not a verdict.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-28-sentence.mp3",
-   "text": "The target is four sessions a week, and three is the number people actually reach.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-29-sentence.mp3",
-   "text": "The beginner class is the only one where the back row is the best place.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-30-sentence.mp3",
-   "text": "The rhythm holds the room together when the counting stops.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-31-sentence.mp3",
-   "text": "Adjust the feet first, because everything above them is decided there.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-32-sentence.mp3",
-   "text": "Nutrition is the half of the hour that happens in the kitchen.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-33-sentence.mp3",
-   "text": "Warm up for eight minutes so that the first movement is not the injury.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-34-sentence.mp3",
-   "text": "We work through the whole sequence once at half speed before the music.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U31S-35-sentence.mp3",
-   "text": "Hand out the bands before the warm-up, not during it.",
-   "voice": "af_heart"
-  }
- ],
- "dialogues": [],
- "engine": "kokoro",
- "voice": "af_heart",
- "slots": [
-  "natural",
-  "slow",
-  "sentence"
- ]
+    "unit": "B2U31",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U31-1-natural.mp3",
+            "text": "fitness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɪtnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U31-1-slow.mp3",
+            "text": "fitness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɪtnəs"
+        },
+        {
+            "file": "public/wordaudio/B2U31-2-natural.mp3",
+            "text": "instructor",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnstɹˈʌktɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U31-2-slow.mp3",
+            "text": "instructor",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnstɹˈʌktɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U31-3-natural.mp3",
+            "text": "participant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɑːɹtˈɪsɪpənt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-3-slow.mp3",
+            "text": "participant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɑːɹtˈɪsɪpənt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-4-natural.mp3",
+            "text": "newcomer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈuːkʌmɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U31-4-slow.mp3",
+            "text": "newcomer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈuːkʌmɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U31-5-natural.mp3",
+            "text": "count",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈaʊnt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-5-slow.mp3",
+            "text": "count",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈaʊnt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-6-natural.mp3",
+            "text": "aerobics",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛɹˈoʊbɪks"
+        },
+        {
+            "file": "public/wordaudio/B2U31-6-slow.mp3",
+            "text": "aerobics",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛɹˈoʊbɪks"
+        },
+        {
+            "file": "public/wordaudio/B2U31-7-natural.mp3",
+            "text": "yoga",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "jˈoʊɡə"
+        },
+        {
+            "file": "public/wordaudio/B2U31-7-slow.mp3",
+            "text": "yoga",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "jˈoʊɡə"
+        },
+        {
+            "file": "public/wordaudio/B2U31-8-natural.mp3",
+            "text": "demonstrate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛmənstɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-8-slow.mp3",
+            "text": "demonstrate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛmənstɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-9-natural.mp3",
+            "text": "sequence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈiːkwəns"
+        },
+        {
+            "file": "public/wordaudio/B2U31-9-slow.mp3",
+            "text": "sequence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈiːkwəns"
+        },
+        {
+            "file": "public/wordaudio/B2U31-10-natural.mp3",
+            "text": "intermediate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪntɚmˈiːdiət"
+        },
+        {
+            "file": "public/wordaudio/B2U31-10-slow.mp3",
+            "text": "intermediate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪntɚmˈiːdiət"
+        },
+        {
+            "file": "public/wordaudio/B2U31-11-natural.mp3",
+            "text": "level",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛvəl"
+        },
+        {
+            "file": "public/wordaudio/B2U31-11-slow.mp3",
+            "text": "level",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛvəl"
+        },
+        {
+            "file": "public/wordaudio/B2U31-12-natural.mp3",
+            "text": "stopwatch",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɑːpwɑːtʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U31-12-slow.mp3",
+            "text": "stopwatch",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɑːpwɑːtʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U31-13-natural.mp3",
+            "text": "combination",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɑːmbᵻnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U31-13-slow.mp3",
+            "text": "combination",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɑːmbᵻnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U31-14-natural.mp3",
+            "text": "modification",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˌɑːdɪfɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U31-14-slow.mp3",
+            "text": "modification",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˌɑːdɪfɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U31-15-natural.mp3",
+            "text": "circuit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɜːkɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-15-slow.mp3",
+            "text": "circuit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɜːkɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-16-natural.mp3",
+            "text": "endurance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛndˈʊɹɹəns"
+        },
+        {
+            "file": "public/wordaudio/B2U31-16-slow.mp3",
+            "text": "endurance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛndˈʊɹɹəns"
+        },
+        {
+            "file": "public/wordaudio/B2U31-17-natural.mp3",
+            "text": "core",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U31-17-slow.mp3",
+            "text": "core",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U31-18-natural.mp3",
+            "text": "pulse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʌls"
+        },
+        {
+            "file": "public/wordaudio/B2U31-18-slow.mp3",
+            "text": "pulse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʌls"
+        },
+        {
+            "file": "public/wordaudio/B2U31-19-natural.mp3",
+            "text": "motivate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈoʊɾᵻvˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-19-slow.mp3",
+            "text": "motivate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈoʊɾᵻvˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-20-natural.mp3",
+            "text": "grip",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹˈɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U31-20-slow.mp3",
+            "text": "grip",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹˈɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U31-21-natural.mp3",
+            "text": "variation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˌɛɹɪˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U31-21-slow.mp3",
+            "text": "variation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˌɛɹɪˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U31-22-natural.mp3",
+            "text": "cool",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈuːl"
+        },
+        {
+            "file": "public/wordaudio/B2U31-22-slow.mp3",
+            "text": "cool",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈuːl"
+        },
+        {
+            "file": "public/wordaudio/B2U31-23-natural.mp3",
+            "text": "kneel",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈiːl"
+        },
+        {
+            "file": "public/wordaudio/B2U31-23-slow.mp3",
+            "text": "kneel",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈiːl"
+        },
+        {
+            "file": "public/wordaudio/B2U31-24-natural.mp3",
+            "text": "reach",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈiːtʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U31-24-slow.mp3",
+            "text": "reach",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈiːtʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U31-25-natural.mp3",
+            "text": "steady",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɛdi"
+        },
+        {
+            "file": "public/wordaudio/B2U31-25-slow.mp3",
+            "text": "steady",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɛdi"
+        },
+        {
+            "file": "public/wordaudio/B2U31-26-natural.mp3",
+            "text": "sweat",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "swˈɛt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-26-slow.mp3",
+            "text": "sweat",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "swˈɛt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-27-natural.mp3",
+            "text": "unfit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʌnfˈɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-27-slow.mp3",
+            "text": "unfit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʌnfˈɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-28-natural.mp3",
+            "text": "target",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɑːɹɡɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-28-slow.mp3",
+            "text": "target",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɑːɹɡɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-29-natural.mp3",
+            "text": "beginner",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɪɡˈɪnɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U31-29-slow.mp3",
+            "text": "beginner",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɪɡˈɪnɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U31-30-natural.mp3",
+            "text": "rhythm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɪðəm"
+        },
+        {
+            "file": "public/wordaudio/B2U31-30-slow.mp3",
+            "text": "rhythm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɪðəm"
+        },
+        {
+            "file": "public/wordaudio/B2U31-31-natural.mp3",
+            "text": "adjust",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐdʒˈʌst"
+        },
+        {
+            "file": "public/wordaudio/B2U31-31-slow.mp3",
+            "text": "adjust",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐdʒˈʌst"
+        },
+        {
+            "file": "public/wordaudio/B2U31-32-natural.mp3",
+            "text": "nutrition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "njuːtɹˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U31-32-slow.mp3",
+            "text": "nutrition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "njuːtɹˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U31-33-natural.mp3",
+            "text": "warm up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɔːɹm ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U31-33-slow.mp3",
+            "text": "warm up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɔːɹm ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U31-34-natural.mp3",
+            "text": "work through",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɜːk θɹˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U31-34-slow.mp3",
+            "text": "work through",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɜːk θɹˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U31-35-natural.mp3",
+            "text": "hand out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈænd ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/B2U31-35-slow.mp3",
+            "text": "hand out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈænd ˈaʊt"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U31S-1-sentence.mp3",
+            "text": "Fitness is the only industry that sells you the thing you already own.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-2-sentence.mp3",
+            "text": "The instructor counts out loud so that nobody has to think about the number.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-3-sentence.mp3",
+            "text": "Every participant gets the same hour and a different result.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-4-sentence.mp3",
+            "text": "The newcomer stands at the back and copies the person in front, which is how it has always been taught.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-5-sentence.mp3",
+            "text": "I count four up and four down, and the room does the same thing at the same time.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-6-sentence.mp3",
+            "text": "Aerobics filled the hall in 1985 and fills it again on Tuesdays.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-7-sentence.mp3",
+            "text": "Yoga is the only class where the quiet minute is part of the exercise.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-8-sentence.mp3",
+            "text": "Demonstrate it once facing them, then once facing the mirror, so that both hands are seen.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-9-sentence.mp3",
+            "text": "The sequence matters more than the movement: the same four things in the wrong order hurt.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-10-sentence.mp3",
+            "text": "The intermediate class is where people arrive able and leave humble.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-11-sentence.mp3",
+            "text": "The level is written on the door, and the door is the only honest advertisement.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-12-sentence.mp3",
+            "text": "The stopwatch decides the rest, not the faces in the room.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-13-sentence.mp3",
+            "text": "The combination is two movements that were taught separately and now happen together.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-14-sentence.mp3",
+            "text": "Every movement has a modification, and the room is told about it before it is needed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-15-sentence.mp3",
+            "text": "The circuit has six stations and the sixth is always the one people skip.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-16-sentence.mp3",
+            "text": "Endurance is built in the minutes nobody enjoys.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-17-sentence.mp3",
+            "text": "The core does the work in every movement that looks like an arm movement.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-18-sentence.mp3",
+            "text": "Take the pulse at the wrist, not at the throat, so that the neck stays free.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-19-sentence.mp3",
+            "text": "You cannot motivate a room you have not counted.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-20-sentence.mp3",
+            "text": "The grip fails before the arm does, which is why the weight is lighter than it looks.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-21-sentence.mp3",
+            "text": "A variation is not a new exercise; it is the same one with one decision changed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-22-sentence.mp3",
+            "text": "Cool down for five minutes so that the heart comes down before the door.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-23-sentence.mp3",
+            "text": "Kneel on the mat, not on the floor, so that the knee has something under it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-24-sentence.mp3",
+            "text": "Reach forward until you feel the pull, and stop one centimetre before the pain.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-25-sentence.mp3",
+            "text": "A steady pace for twenty minutes beats a fast four and a stop.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-26-sentence.mp3",
+            "text": "The sweat is not the measure of the session, and it is the only thing people remember.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-27-sentence.mp3",
+            "text": "Being unfit is a starting point, not a verdict.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-28-sentence.mp3",
+            "text": "The target is four sessions a week, and three is the number people actually reach.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-29-sentence.mp3",
+            "text": "The beginner class is the only one where the back row is the best place.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-30-sentence.mp3",
+            "text": "The rhythm holds the room together when the counting stops.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-31-sentence.mp3",
+            "text": "Adjust the feet first, because everything above them is decided there.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-32-sentence.mp3",
+            "text": "Nutrition is the half of the hour that happens in the kitchen.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-33-sentence.mp3",
+            "text": "Warm up for eight minutes so that the first movement is not the injury.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-34-sentence.mp3",
+            "text": "We work through the whole sequence once at half speed before the music.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U31S-35-sentence.mp3",
+            "text": "Hand out the bands before the warm-up, not during it.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }

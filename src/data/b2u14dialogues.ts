@@ -238,7 +238,7 @@ export const B2U14_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "You gave me a slash on the price, and the customers took two and asked for three.",
+                "en": "You gave me a big cut on the price, and the customers took two and asked for three.",
                 "ar": "أعطيتني تخفيضًا على السعر، والزبائن أخذوا اثنين وطلبوا ثلاثة."
             },
             {
@@ -333,7 +333,7 @@ export const B2U14_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "You are a hard seller, and you know it.",
+                "en": "You are a tough negotiator, and you know it.",
                 "ar": "أنتِ بائعة صعبة، وتعرفين ذلك."
             },
             {

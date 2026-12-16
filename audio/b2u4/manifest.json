@@ -566,7 +566,7 @@
         },
         {
             "file": "public/wordaudio/B2U4S-15-sentence.mp3",
-            "text": "Rehearsals took every Tuesday and Thursday.",
+            "text": "Rehearsals took place every Tuesday and Thursday.",
             "voice": "af_heart"
         },
         {
@@ -577,6 +577,11 @@
         {
             "file": "public/wordaudio/B2U4S-17-sentence.mp3",
             "text": "My father coached the under-twelve team for nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U4S-18-sentence.mp3",
+            "text": "We lost the semi-final on penalties.",
             "voice": "af_heart"
         },
         {
@@ -641,7 +646,7 @@
         },
         {
             "file": "public/wordaudio/B2U4S-31-sentence.mp3",
-            "text": "We photographed every birthday on the same wall.",
+            "text": "We took a photograph on every birthday, against the same wall.",
             "voice": "af_heart"
         },
         {
@@ -662,11 +667,6 @@
         {
             "file": "public/wordaudio/B2U4S-35-sentence.mp3",
             "text": "We always wind up in the same class by accident.",
-            "voice": "af_heart"
-        },
-        {
-            "file": "public/wordaudio/B2U4S-18-sentence.mp3",
-            "text": "We lost the semi-final on penalties.",
             "voice": "af_heart"
         }
     ],

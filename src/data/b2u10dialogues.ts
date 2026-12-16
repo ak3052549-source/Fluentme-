@@ -76,7 +76,7 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Keep it. One visual illustrates more than four lines of text.",
+                "en": "Keep it. One picture says more than four lines of text.",
                 "ar": "أبقه. صورة واحدة توضّح أكثر من أربعة أسطر نص."
             },
             {
@@ -200,7 +200,7 @@ export const B2U10_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then use the analogy twice, not four times, and drop it before it wears out.",
+                "en": "Then use the metaphor twice, not four times, and drop it before it wears out.",
                 "ar": "استخدم التشبيه مرتين، لا أربعًا، واتركه قبل أن يبلى."
             },
             {

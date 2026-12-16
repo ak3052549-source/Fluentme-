@@ -81,7 +81,7 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two weeks, and one of them is temporary while Ahmed is away, and his absence is the reason.",
+                "en": "Two weeks. One of the trainees is a temp while Ahmed is away, and his absence is the reason.",
                 "ar": "أسبوعان، وأحدهما مؤقت أثناء غياب أحمد، وغيابه هو السبب."
             },
             {
@@ -170,7 +170,7 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then say it plainly: I will not change the rota without asking each of you first.",
+                "en": "Then I will say it plainly: I will not change the rota without asking each of you first.",
                 "ar": "إذن أقولها بوضوح: لن أغيّر الجدول قبل أن أسأل كل واحد منكم."
             },
             {
@@ -299,7 +299,7 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "A temporary arrangement with the deputy, and the relief comes in on the Fridays.",
+                "en": "A temporary arrangement with the deputy, and the relief comes in on Fridays.",
                 "ar": "ترتيب مؤقت مع النائب، والبديل يأتي أيام الجمعة."
             },
             {

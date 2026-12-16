@@ -147,7 +147,7 @@ export const B2U4_EXAM = [
       "To practise the school play with them."
     ],
     "answer": 1,
-    "why": "\"That was the summer we photographed every birthday on the same wall.\"",
+    "why": "\"That was the summer we took a photo on every birthday, against the same wall.\"",
     "listenIndex": 1
   },
   {

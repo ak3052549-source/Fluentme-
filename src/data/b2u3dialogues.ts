@@ -25,7 +25,7 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I am not looking for an apology. I want an expectation we all accept.",
+                "en": "I am not looking for an apology. I want a set of expectations we all agree on.",
                 "ar": "لا أبحث عن اعتذار. أريد توقّعًا نقبله جميعًا."
             },
             {
@@ -100,7 +100,7 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "That is the mature part. I try to fit in, which is my problem.",
+                "en": "I try too hard to fit in, and that is my problem.",
                 "ar": "هذا هو الجزء الناضج. أحاول أن أندمج، وهذه مشكلتي."
             },
             {
@@ -139,7 +139,7 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "It does, and I start at seven tomorrow. It is a distraction I cannot sleep through.",
+                "en": "It does, and I start at seven tomorrow. It is a distraction, and I can't sleep through it.",
                 "ar": "يصل، وأنا أبدأ في السابعة غدًا. إنه تشتيت لا أستطيع النوم بسببه."
             },
             {
@@ -184,7 +184,7 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then we alternate the rule as well: whoever works late, keeps it quiet the next morning.",
+                "en": "Then the rule works both ways: whoever works late keeps it quiet the next morning.",
                 "ar": "إذن نتبادل القاعدة أيضًا: من يعمل متأخرًا يحافظ على الهدوء في الصباح التالي."
             },
             {
@@ -248,7 +248,7 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I understand, and your generosity has been real. But it changes the flat.",
+                "en": "I understand, and your generosity has been genuine. But it changes the flat.",
                 "ar": "أتفهّم، وكرمك كان حقيقيًا. لكنه يغيّر الشقة."
             },
             {
@@ -298,7 +298,7 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Being easy is not the same as agreeing. That is the expectation I need.",
+                "en": "That is the understanding I need.",
                 "ar": "التساهل ليس موافقة. هذا هو التوقّع الذي أحتاجه."
             },
             {

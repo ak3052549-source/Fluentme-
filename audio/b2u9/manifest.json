@@ -1,681 +1,681 @@
 {
- "unit": "B2U9",
- "word_clips": [
-  {
-   "file": "public/wordaudio/B2U9-1-natural.mp3",
-   "text": "responsibility",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹᵻspˌɑːnsəbˈɪlᵻɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U9-1-slow.mp3",
-   "text": "responsibility",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹᵻspˌɑːnsəbˈɪlᵻɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U9-2-natural.mp3",
-   "text": "duty",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈuːɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U9-2-slow.mp3",
-   "text": "duty",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈuːɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U9-3-natural.mp3",
-   "text": "authority",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐθˈɔːɹɪɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U9-3-slow.mp3",
-   "text": "authority",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐθˈɔːɹɪɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U9-4-natural.mp3",
-   "text": "function",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "fˈʌŋkʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U9-4-slow.mp3",
-   "text": "function",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "fˈʌŋkʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U9-5-natural.mp3",
-   "text": "leadership",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˈiːdɚʃˌɪp"
-  },
-  {
-   "file": "public/wordaudio/B2U9-5-slow.mp3",
-   "text": "leadership",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˈiːdɚʃˌɪp"
-  },
-  {
-   "file": "public/wordaudio/B2U9-6-natural.mp3",
-   "text": "management",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈænɪdʒmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U9-6-slow.mp3",
-   "text": "management",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈænɪdʒmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U9-7-natural.mp3",
-   "text": "administration",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐdmˌɪnɪstɹˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U9-7-slow.mp3",
-   "text": "administration",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐdmˌɪnɪstɹˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U9-8-natural.mp3",
-   "text": "administrative",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐdmˈɪnɪstɹˌeɪɾɪv"
-  },
-  {
-   "file": "public/wordaudio/B2U9-8-slow.mp3",
-   "text": "administrative",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐdmˈɪnɪstɹˌeɪɾɪv"
-  },
-  {
-   "file": "public/wordaudio/B2U9-9-natural.mp3",
-   "text": "deadline",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈɛdlaɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U9-9-slow.mp3",
-   "text": "deadline",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈɛdlaɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U9-10-natural.mp3",
-   "text": "approval",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐpɹˈuːvəl"
-  },
-  {
-   "file": "public/wordaudio/B2U9-10-slow.mp3",
-   "text": "approval",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐpɹˈuːvəl"
-  },
-  {
-   "file": "public/wordaudio/B2U9-11-natural.mp3",
-   "text": "delegate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈɛlɪɡˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U9-11-slow.mp3",
-   "text": "delegate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈɛlɪɡˌeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U9-12-natural.mp3",
-   "text": "department",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dᵻpˈɑːɹtmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U9-12-slow.mp3",
-   "text": "department",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dᵻpˈɑːɹtmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U9-13-natural.mp3",
-   "text": "record",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈɛkɚd"
-  },
-  {
-   "file": "public/wordaudio/B2U9-13-slow.mp3",
-   "text": "record",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈɛkɚd"
-  },
-  {
-   "file": "public/wordaudio/B2U9-14-natural.mp3",
-   "text": "log",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˈɔɡ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-14-slow.mp3",
-   "text": "log",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˈɔɡ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-15-natural.mp3",
-   "text": "shadow",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ʃˈædoʊ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-15-slow.mp3",
-   "text": "shadow",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ʃˈædoʊ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-16-natural.mp3",
-   "text": "trainee",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tɹˈeɪniː"
-  },
-  {
-   "file": "public/wordaudio/B2U9-16-slow.mp3",
-   "text": "trainee",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tɹˈeɪniː"
-  },
-  {
-   "file": "public/wordaudio/B2U9-17-natural.mp3",
-   "text": "trainer",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tɹˈeɪnɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-17-slow.mp3",
-   "text": "trainer",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tɹˈeɪnɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-18-natural.mp3",
-   "text": "coaching",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈoʊtʃɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-18-slow.mp3",
-   "text": "coaching",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈoʊtʃɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-19-natural.mp3",
-   "text": "teammate",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈiːmeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U9-19-slow.mp3",
-   "text": "teammate",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈiːmeɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U9-20-natural.mp3",
-   "text": "teamwork",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈiːmwɜːk"
-  },
-  {
-   "file": "public/wordaudio/B2U9-20-slow.mp3",
-   "text": "teamwork",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈiːmwɜːk"
-  },
-  {
-   "file": "public/wordaudio/B2U9-21-natural.mp3",
-   "text": "absence",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈæbsəns"
-  },
-  {
-   "file": "public/wordaudio/B2U9-21-slow.mp3",
-   "text": "absence",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈæbsəns"
-  },
-  {
-   "file": "public/wordaudio/B2U9-22-natural.mp3",
-   "text": "transition",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tɹænsˈɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U9-22-slow.mp3",
-   "text": "transition",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tɹænsˈɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U9-23-natural.mp3",
-   "text": "overlap",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˌoʊvɚlˈæp"
-  },
-  {
-   "file": "public/wordaudio/B2U9-23-slow.mp3",
-   "text": "overlap",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˌoʊvɚlˈæp"
-  },
-  {
-   "file": "public/wordaudio/B2U9-24-natural.mp3",
-   "text": "temporary",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈɛmpɚɹˌɛɹi"
-  },
-  {
-   "file": "public/wordaudio/B2U9-24-slow.mp3",
-   "text": "temporary",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈɛmpɚɹˌɛɹi"
-  },
-  {
-   "file": "public/wordaudio/B2U9-25-natural.mp3",
-   "text": "deputy",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈɛpjuːɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U9-25-slow.mp3",
-   "text": "deputy",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈɛpjuːɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U9-26-natural.mp3",
-   "text": "superior",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "suːpˈiəɹɪɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-26-slow.mp3",
-   "text": "superior",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "suːpˈiəɹɪɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-27-natural.mp3",
-   "text": "successive",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "səksˈɛsɪv"
-  },
-  {
-   "file": "public/wordaudio/B2U9-27-slow.mp3",
-   "text": "successive",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "səksˈɛsɪv"
-  },
-  {
-   "file": "public/wordaudio/B2U9-28-natural.mp3",
-   "text": "relief",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹᵻlˈiːf"
-  },
-  {
-   "file": "public/wordaudio/B2U9-28-slow.mp3",
-   "text": "relief",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹᵻlˈiːf"
-  },
-  {
-   "file": "public/wordaudio/B2U9-29-natural.mp3",
-   "text": "resignation",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˌɛzɪɡnˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U9-29-slow.mp3",
-   "text": "resignation",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˌɛzɪɡnˈeɪʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U9-30-natural.mp3",
-   "text": "retirement",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹᵻtˈaɪɚmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U9-30-slow.mp3",
-   "text": "retirement",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹᵻtˈaɪɚmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U9-31-natural.mp3",
-   "text": "noticeboard",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "nˈoʊɾɪsbˌɔːɹd"
-  },
-  {
-   "file": "public/wordaudio/B2U9-31-slow.mp3",
-   "text": "noticeboard",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "nˈoʊɾɪsbˌɔːɹd"
-  },
-  {
-   "file": "public/wordaudio/B2U9-32-natural.mp3",
-   "text": "agenda",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐdʒˈɛndə"
-  },
-  {
-   "file": "public/wordaudio/B2U9-32-slow.mp3",
-   "text": "agenda",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐdʒˈɛndə"
-  },
-  {
-   "file": "public/wordaudio/B2U9-33-natural.mp3",
-   "text": "take over",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈeɪk ˈoʊvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-33-slow.mp3",
-   "text": "take over",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈeɪk ˈoʊvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-34-natural.mp3",
-   "text": "hand over",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˈænd ˈoʊvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-34-slow.mp3",
-   "text": "hand over",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˈænd ˈoʊvɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U9-35-natural.mp3",
-   "text": "step down",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈɛp dˈaʊn"
-  },
-  {
-   "file": "public/wordaudio/B2U9-35-slow.mp3",
-   "text": "step down",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈɛp dˈaʊn"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/B2U9S-1-sentence.mp3",
-   "text": "The responsibility for the keys passes to you on Monday.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-2-sentence.mp3",
-   "text": "My first duty each morning is the delivery log.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-3-sentence.mp3",
-   "text": "You have the authority to sign up to two hundred pounds.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-4-sentence.mp3",
-   "text": "The function of this sheet is to show who is on call.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-5-sentence.mp3",
-   "text": "Leadership of the team moves to Huda in April.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-6-sentence.mp3",
-   "text": "Management wants the handover finished before the holiday.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-7-sentence.mp3",
-   "text": "The administration of the rota takes one hour a week.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-8-sentence.mp3",
-   "text": "The administrative work is the part I am handing over first.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-9-sentence.mp3",
-   "text": "The deadline for the change is the last Friday of the month.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-10-sentence.mp3",
-   "text": "Nothing goes out without the manager's approval.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-11-sentence.mp3",
-   "text": "Each department sends one delegate to the meeting.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-12-sentence.mp3",
-   "text": "The department keeps its own copy of the record.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-13-sentence.mp3",
-   "text": "Keep a record of every call for six months.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-14-sentence.mp3",
-   "text": "The delivery log is the only place the times are correct.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-15-sentence.mp3",
-   "text": "You will shadow me for two weeks before you take the calls.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-16-sentence.mp3",
-   "text": "The trainee answers the simple calls from the second week.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-17-sentence.mp3",
-   "text": "The trainer writes the checklist with me, not for me.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-18-sentence.mp3",
-   "text": "Coaching takes an hour a week and saves three.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-19-sentence.mp3",
-   "text": "A teammate covers the phones while you read the file.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-20-sentence.mp3",
-   "text": "The handover worked because the teamwork was already there.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-21-sentence.mp3",
-   "text": "During my absence, everything goes to the deputy.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-22-sentence.mp3",
-   "text": "The transition takes six weeks, not two days.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-23-sentence.mp3",
-   "text": "We need one week of overlap so nothing is dropped.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-24-sentence.mp3",
-   "text": "A temporary arrangement covers the summer.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-25-sentence.mp3",
-   "text": "The deputy signs while the manager is away.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-26-sentence.mp3",
-   "text": "Ask your superior before you change the rota.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-27-sentence.mp3",
-   "text": "Three successive managers left the post in two years.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-28-sentence.mp3",
-   "text": "The relief arrives at seven and stays until three.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-29-sentence.mp3",
-   "text": "Her resignation takes effect at the end of March.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-30-sentence.mp3",
-   "text": "His retirement is in June, and the post is already advertised.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-31-sentence.mp3",
-   "text": "The new rota is on the noticeboard by the lift.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-32-sentence.mp3",
-   "text": "The handover is the first item on the agenda.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-33-sentence.mp3",
-   "text": "I take over the calls on the first of April.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-34-sentence.mp3",
-   "text": "Hand over the keys and the log on the same day.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U9S-35-sentence.mp3",
-   "text": "She steps down in June but stays as an adviser.",
-   "voice": "af_heart"
-  }
- ],
- "dialogues": [],
- "engine": "kokoro",
- "voice": "af_heart",
- "slots": [
-  "natural",
-  "slow",
-  "sentence"
- ]
+    "unit": "B2U9",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U9-1-natural.mp3",
+            "text": "responsibility",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻspˌɑːnsəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U9-1-slow.mp3",
+            "text": "responsibility",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻspˌɑːnsəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U9-2-natural.mp3",
+            "text": "duty",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈuːɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U9-2-slow.mp3",
+            "text": "duty",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈuːɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U9-3-natural.mp3",
+            "text": "authority",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐθˈɔːɹɪɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U9-3-slow.mp3",
+            "text": "authority",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐθˈɔːɹɪɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U9-4-natural.mp3",
+            "text": "function",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈʌŋkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U9-4-slow.mp3",
+            "text": "function",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈʌŋkʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U9-5-natural.mp3",
+            "text": "leadership",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈiːdɚʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U9-5-slow.mp3",
+            "text": "leadership",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈiːdɚʃˌɪp"
+        },
+        {
+            "file": "public/wordaudio/B2U9-6-natural.mp3",
+            "text": "management",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈænɪdʒmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U9-6-slow.mp3",
+            "text": "management",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈænɪdʒmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U9-7-natural.mp3",
+            "text": "administration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐdmˌɪnɪstɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U9-7-slow.mp3",
+            "text": "administration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐdmˌɪnɪstɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U9-8-natural.mp3",
+            "text": "administrative",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐdmˈɪnɪstɹˌeɪɾɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U9-8-slow.mp3",
+            "text": "administrative",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐdmˈɪnɪstɹˌeɪɾɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U9-9-natural.mp3",
+            "text": "deadline",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛdlaɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U9-9-slow.mp3",
+            "text": "deadline",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛdlaɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U9-10-natural.mp3",
+            "text": "approval",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐpɹˈuːvəl"
+        },
+        {
+            "file": "public/wordaudio/B2U9-10-slow.mp3",
+            "text": "approval",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐpɹˈuːvəl"
+        },
+        {
+            "file": "public/wordaudio/B2U9-11-natural.mp3",
+            "text": "delegate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛlɪɡˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U9-11-slow.mp3",
+            "text": "delegate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛlɪɡˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U9-12-natural.mp3",
+            "text": "department",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻpˈɑːɹtmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U9-12-slow.mp3",
+            "text": "department",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻpˈɑːɹtmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U9-13-natural.mp3",
+            "text": "record",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛkɚd"
+        },
+        {
+            "file": "public/wordaudio/B2U9-13-slow.mp3",
+            "text": "record",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛkɚd"
+        },
+        {
+            "file": "public/wordaudio/B2U9-14-natural.mp3",
+            "text": "log",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɔɡ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-14-slow.mp3",
+            "text": "log",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɔɡ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-15-natural.mp3",
+            "text": "shadow",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈædoʊ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-15-slow.mp3",
+            "text": "shadow",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈædoʊ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-16-natural.mp3",
+            "text": "trainee",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈeɪniː"
+        },
+        {
+            "file": "public/wordaudio/B2U9-16-slow.mp3",
+            "text": "trainee",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈeɪniː"
+        },
+        {
+            "file": "public/wordaudio/B2U9-17-natural.mp3",
+            "text": "trainer",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈeɪnɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-17-slow.mp3",
+            "text": "trainer",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈeɪnɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-18-natural.mp3",
+            "text": "coaching",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈoʊtʃɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-18-slow.mp3",
+            "text": "coaching",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈoʊtʃɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-19-natural.mp3",
+            "text": "teammate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈiːmeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U9-19-slow.mp3",
+            "text": "teammate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈiːmeɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U9-20-natural.mp3",
+            "text": "teamwork",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈiːmwɜːk"
+        },
+        {
+            "file": "public/wordaudio/B2U9-20-slow.mp3",
+            "text": "teamwork",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈiːmwɜːk"
+        },
+        {
+            "file": "public/wordaudio/B2U9-21-natural.mp3",
+            "text": "absence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæbsəns"
+        },
+        {
+            "file": "public/wordaudio/B2U9-21-slow.mp3",
+            "text": "absence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæbsəns"
+        },
+        {
+            "file": "public/wordaudio/B2U9-22-natural.mp3",
+            "text": "transition",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹænsˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U9-22-slow.mp3",
+            "text": "transition",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹænsˈɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U9-23-natural.mp3",
+            "text": "overlap",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌoʊvɚlˈæp"
+        },
+        {
+            "file": "public/wordaudio/B2U9-23-slow.mp3",
+            "text": "overlap",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌoʊvɚlˈæp"
+        },
+        {
+            "file": "public/wordaudio/B2U9-24-natural.mp3",
+            "text": "temporary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɛmpɚɹˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U9-24-slow.mp3",
+            "text": "temporary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɛmpɚɹˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/B2U9-25-natural.mp3",
+            "text": "deputy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɛpjuːɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U9-25-slow.mp3",
+            "text": "deputy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɛpjuːɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U9-26-natural.mp3",
+            "text": "superior",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "suːpˈiəɹɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-26-slow.mp3",
+            "text": "superior",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "suːpˈiəɹɪɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-27-natural.mp3",
+            "text": "successive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səksˈɛsɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U9-27-slow.mp3",
+            "text": "successive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səksˈɛsɪv"
+        },
+        {
+            "file": "public/wordaudio/B2U9-28-natural.mp3",
+            "text": "relief",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻlˈiːf"
+        },
+        {
+            "file": "public/wordaudio/B2U9-28-slow.mp3",
+            "text": "relief",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻlˈiːf"
+        },
+        {
+            "file": "public/wordaudio/B2U9-29-natural.mp3",
+            "text": "resignation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛzɪɡnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U9-29-slow.mp3",
+            "text": "resignation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛzɪɡnˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U9-30-natural.mp3",
+            "text": "retirement",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻtˈaɪɚmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U9-30-slow.mp3",
+            "text": "retirement",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻtˈaɪɚmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U9-31-natural.mp3",
+            "text": "noticeboard",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈoʊɾɪsbˌɔːɹd"
+        },
+        {
+            "file": "public/wordaudio/B2U9-31-slow.mp3",
+            "text": "noticeboard",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈoʊɾɪsbˌɔːɹd"
+        },
+        {
+            "file": "public/wordaudio/B2U9-32-natural.mp3",
+            "text": "agenda",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐdʒˈɛndə"
+        },
+        {
+            "file": "public/wordaudio/B2U9-32-slow.mp3",
+            "text": "agenda",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐdʒˈɛndə"
+        },
+        {
+            "file": "public/wordaudio/B2U9-33-natural.mp3",
+            "text": "take over",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈeɪk ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-33-slow.mp3",
+            "text": "take over",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈeɪk ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-34-natural.mp3",
+            "text": "hand over",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈænd ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-34-slow.mp3",
+            "text": "hand over",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈænd ˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U9-35-natural.mp3",
+            "text": "step down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɛp dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/B2U9-35-slow.mp3",
+            "text": "step down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɛp dˈaʊn"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U9S-1-sentence.mp3",
+            "text": "The responsibility for the keys passes to you on Monday.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-2-sentence.mp3",
+            "text": "My first duty each morning is the delivery log.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-3-sentence.mp3",
+            "text": "You have the authority to sign off up to two hundred pounds.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-4-sentence.mp3",
+            "text": "The function of this sheet is to show who is on call.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-5-sentence.mp3",
+            "text": "Leadership of the team moves to Huda in April.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-6-sentence.mp3",
+            "text": "Management wants the handover finished before the holiday.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-7-sentence.mp3",
+            "text": "The administration of the rota takes one hour a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-8-sentence.mp3",
+            "text": "The administrative work is the part I am handing over first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-9-sentence.mp3",
+            "text": "The deadline for the change is the last Friday of the month.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-10-sentence.mp3",
+            "text": "Nothing goes out without the manager's approval.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-11-sentence.mp3",
+            "text": "Each department sends one delegate to the meeting.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-12-sentence.mp3",
+            "text": "The department keeps its own copy of the record.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-13-sentence.mp3",
+            "text": "Keep a record of every call for six months.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-14-sentence.mp3",
+            "text": "The delivery log is the only place the times are correct.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-15-sentence.mp3",
+            "text": "You will shadow me for two weeks before you take the calls.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-16-sentence.mp3",
+            "text": "The trainee answers the simple calls from the second week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-17-sentence.mp3",
+            "text": "The trainer writes the checklist with me, not for me.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-18-sentence.mp3",
+            "text": "Coaching takes an hour a week and saves three.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-19-sentence.mp3",
+            "text": "A teammate covers the phones while you read the file.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-20-sentence.mp3",
+            "text": "The handover worked because the teamwork was already there.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-21-sentence.mp3",
+            "text": "During my absence, everything goes to the deputy.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-22-sentence.mp3",
+            "text": "The transition takes six weeks, not two days.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-23-sentence.mp3",
+            "text": "We need one week of overlap so nothing is dropped.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-24-sentence.mp3",
+            "text": "A temporary arrangement covers the summer.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-25-sentence.mp3",
+            "text": "The deputy signs while the manager is away.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-26-sentence.mp3",
+            "text": "Ask someone superior to you before you change the rota.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-27-sentence.mp3",
+            "text": "Three successive managers left the post in two years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-28-sentence.mp3",
+            "text": "The relief arrives at seven and stays until three.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-29-sentence.mp3",
+            "text": "Her resignation takes effect at the end of March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-30-sentence.mp3",
+            "text": "His retirement is in June, and the post is already advertised.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-31-sentence.mp3",
+            "text": "The new rota is on the noticeboard by the lift.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-32-sentence.mp3",
+            "text": "The handover is the first item on the agenda.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-33-sentence.mp3",
+            "text": "I take over the calls on the first of April.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-34-sentence.mp3",
+            "text": "Hand over the keys and the log on the same day.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U9S-35-sentence.mp3",
+            "text": "She steps down in June but stays as an adviser.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }

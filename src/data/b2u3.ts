@@ -106,7 +106,7 @@ export const B2U3 = [
         "en": "reluctant",
         "pos": "صفة",
         "sense": "not wanting to do something, so you delay it",
-        "ex_en": "He was reluctant to bring up the dishes a third time.",
+        "ex_en": "He was reluctant to raise the subject of the dishes a third time.",
         "ex_ar": "كان غير راغب في إثارة موضوع الأطباق مرة ثالثة.",
         "section": "B2U3S2",
         "src": "open-profile-selection"

@@ -945,11 +945,11 @@
   "text": "Someone has to review the drafts before they go out"
  },
  "B2U6S-5-sentence.mp3": {
-  "bytes": 51453,
-  "key": "3364610914352d3cdc31dabfe8943e9a",
-  "sha256": "d69436671da7f60d37657402cb4091faa96c475dfbd8f717b71b96a6a04f43b7",
+  "bytes": 51035,
+  "key": "c44ccc9c406ebc21737f76fe92ef1bfb",
+  "sha256": "4195ea115c049fbbf65a94b73d6c5b8618ba105cf724ba6f38759ed035148f89",
   "slot": "sentence",
-  "text": "The barrier is not the work, it is waiting for approvals"
+  "text": "The barrier is not the work; it is waiting for approvals."
  },
  "B2U6S-6-sentence.mp3": {
   "bytes": 42257,

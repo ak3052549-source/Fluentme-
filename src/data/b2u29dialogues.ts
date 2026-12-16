@@ -26,7 +26,7 @@ export const B2U29_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "For this strain. The scan shows the tear at the back of the calf, and the wound is deep in the muscle.",
+                "en": "For this strain. The scan shows a tear at the back of the calf, and it goes deep into the muscle.",
                 "ar": "لهذا الشدّ. الصورة تُظهر التمزّق في خلف الساق، والجرح عميق في العضلة."
             },
             {
@@ -36,7 +36,7 @@ export const B2U29_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The swelling is not the measure, and a calf like this can injure the other one if you walk on it.",
+                "en": "The swelling is not the measure, and walking on a calf like this can damage the other leg.",
                 "ar": "التورّم ليس المقياس، وساق كهذه قد تُصيب الأخرى إن مشيت عليها."
             },
             {
