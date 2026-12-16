@@ -30,3 +30,6 @@ b2u7	level-wide	repetition	Checked every B2 card example against every other uni
 b2u8	D119.6	arabic	Garbled word سوق where the verb سيوقظ was meant ("the applause will wake the neighbours"); corrected	fixed
 b2u8	B2U8-6, B2U8-30	arabic	panel rendered الحوار (a dialogue) and catering as تقديم الطعام with a person's verb; now حلقة النقاش and فريق التموين	fixed
 b2u8	whole unit	read	35 cards with glosses and both examples, 64 lines of D117-D119 with Arabic, 12 exam items with keys: no other finding	fixed
+b2u9	whole unit	read	35 cards with glosses and both examples, 64 lines of D120-D122 with Arabic, 12 exam items with keys: no finding	fixed
+b2u10	exam listening 2	exam reason	Quoted the metaphor sentence as it was before the analogy rewrite; now quotes the line as spoken, answer unchanged	fixed
+b2u10	whole unit	read	35 cards with glosses and both examples, 63 lines of D123-D125 with Arabic, 12 exam items with keys: no other finding	fixed

@@ -156,7 +156,7 @@ export const B2U10_EXAM = [
             "Replace it with a diagram."
         ],
         "answer": 0,
-        "why": "\"Then use it twice, not four times, and drop it before it wears out.\"",
+        "why": "\"Then use the analogy twice, not four times, and drop it before it wears out.\"",
         "listenIndex": 2
     },
     {
