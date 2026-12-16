@@ -95,8 +95,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "When I look back on those years, I remember the noise, not the lessons. By nine you were travelling to school independently.",
-                "ar": "عندما أتذكّر تلك السنوات، أتذكّر الضجيج لا الدروس. وفي التاسعة كنتِ تذهبين إلى المدرسة باستقلال."
+                "en": "When I look back on those years, I get reflective and remember the noise, not the lessons we learned independently.",
+                "ar": "حين أنظر إلى تلك السنوات أصبح متأملًا وأتذكر الضجيج، لا الدروس التي تعلمناها باستقلال."
             },
             {
                 "who": "A",
@@ -278,8 +278,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It did. I wound up in a hospital because of one summer job, on impulse.",
-                "ar": "تغيّرت. انتهى بي الأمر في مستشفى بسبب عمل صيفي واحد، باندفاع مفاجئ."
+                "en": "It did. I wound up in a hospital, then in a nursery, because of one summer job, on impulse.",
+                "ar": "تغيّرت. انتهيت في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد، بدافع اللحظة."
             },
             {
                 "who": "A",

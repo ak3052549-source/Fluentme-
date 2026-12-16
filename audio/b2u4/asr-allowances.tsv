@@ -1,2 +1,4 @@
 unit	clip	expected	heard	phonemes	why
+B2U4	D105-08-B.mp3	You still have the same frown. Look, there is the trophy from the school semi-final.	You still have the same frown. Look, there is the trophy from the school semifinal.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
+B2U4	D105-09-A.mp3	We lost that semi-final on penalties, and I cried for two days.	We lost that semifinal on penalties, and I cried for two days.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice
 B2U4	D107-19-A.mp3	And the trophies that nobody won. We lost the semi-final every single year.	and the trophies that nobody won. We lost the semifinal every single year.	no phoneme differs: the transcript matches the text	dialogue; homophone; the recogniser, not the voice

@@ -14242,8 +14242,8 @@ var B2U4_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "When I look back on those years, I remember the noise, not the lessons. By nine you were travelling to school independently.",
-				"ar": "عندما أتذكّر تلك السنوات، أتذكّر الضجيج لا الدروس. وفي التاسعة كنتِ تذهبين إلى المدرسة باستقلال."
+				"en": "When I look back on those years, I get reflective and remember the noise, not the lessons we learned independently.",
+				"ar": "حين أنظر إلى تلك السنوات أصبح متأملًا وأتذكر الضجيج، لا الدروس التي تعلمناها باستقلال."
 			},
 			{
 				"who": "A",
@@ -14425,8 +14425,8 @@ var B2U4_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "It did. I wound up in a hospital because of one summer job, on impulse.",
-				"ar": "تغيّرت. انتهى بي الأمر في مستشفى بسبب عمل صيفي واحد، باندفاع مفاجئ."
+				"en": "It did. I wound up in a hospital, then in a nursery, because of one summer job, on impulse.",
+				"ar": "تغيّرت. انتهيت في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد، بدافع اللحظة."
 			},
 			{
 				"who": "A",
@@ -86726,9 +86726,9 @@ var DLG_AUDIO = {
 	D108: "/assets/D108-BaS7Vbv8.mp3",
 	D109: "/assets/D109-BV2DZVhO.mp3",
 	D110: "/assets/D110-CU4MY2tW.mp3",
-	D105: "/assets/D105-DJTX4MNS.mp3",
+	D105: "/assets/D105-BEQNhLYL.mp3",
 	D106: "/assets/D106-DRDvertz.mp3",
-	D107: "/assets/D107-8btIZ6gN.mp3",
+	D107: "/assets/D107-DmwW-nyl.mp3",
 	D1: "/assets/D1-B9iFPK6t.mp3",
 	D2: "/assets/D2-Cn5U9oeC.mp3",
 	D3: "/assets/D3-Dhm_xtue.mp3",
