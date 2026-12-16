@@ -1,7 +1,8 @@
 # Dialogue	Line
 # The Arabic still treats a speaker as the gender the voice is not.
-# This list may only shrink: an offending line not on it fails the test.
-# Empty as of the sixth read: the last eleven were the second-person rule reading
-# "أن + verb" as masculine, and each was reworded so the Arabic is unambiguous
-# rather than left on the list. A new line goes on it only when it is genuinely
-# wrong and not yet fixed.
+# This list may only shrink: an offending line not on it fails the test. It is empty
+# as of the sixth read, because the eleven lines that were on it were correct Arabic
+# and the rule that flagged them was the fault - the second-person rule read "أن + verb"
+# as masculine. The rule was fixed, not the lines. A line goes back on this list only
+# when it is genuinely wrong and not yet fixed, and the note above stops being
+# descriptive of a mechanism in use until then.

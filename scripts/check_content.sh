@@ -44,6 +44,12 @@ for t in \
     listening_names_test \
     term_consistency_test \
     sense_comment_test \
+    word_item_fresh_test \
+    gloss_collision_test \
+    schema_shape_test \
+    arabic_subject_test \
+    arabic_time_expression_test \
+    arabic_numerals_test \
     headword_in_dialogue_test \
     dialogue_arabic_pairing_test \
     times_rule_test \
