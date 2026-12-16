@@ -72,7 +72,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I wish I had called you that night instead of writing it, and my pride is why I did not.",
-                "ar": "أتمنى لو اتصلت بك تلك الليلة بدلًا من كتابته، وكبرياءي هو السبب في أنني لم أفعل."
+                "ar": "أتمنى لو اتصلت بك تلك الليلة بدلًا من كتابته، وكبريائي هو السبب في أنني لم أفعل."
             },
             {
                 "who": "B",
@@ -235,7 +235,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I am not ending this, and I am not carrying it the same way.",
-                "ar": "لستُ منهيةً هذا، ولستُ حاملةً إياه بالطريقة نفسها."
+                "ar": "لا أنهي هذا، ولستُ أحمله بالطريقة نفسها."
             },
             {
                 "who": "B",
@@ -330,7 +330,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Of the gossip. It reached you before my apology did, and I have had no sympathy for myself since.",
-                "ar": "من النميمة. وصلت إليك قبل اعتذاري، ولم أجد لنفسي عذرًا منذ ذلك الحين."
+                "ar": "من النميمة. وصلت إليك قبل اعتذاري، ولم أشعر بأي تعاطف مع نفسي منذ ذلك الحين."
             },
             {
                 "who": "A",

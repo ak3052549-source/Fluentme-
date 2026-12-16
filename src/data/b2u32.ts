@@ -272,7 +272,7 @@ export const B2U32 = [
         "pos": "اسم",
         "sense": "the thing you leave the other person, whatever they did",
         "ex_en": "Leave them their dignity and you can still be friends in a month",
-        "ex_ar": "اترك لهم كرامتهم ويمكنكما أن تكونا صديقين بعد شهر.",
+        "ex_ar": "اترك لكل منهم كرامته ويمكنكما أن تكونا صديقين بعد شهر.",
         "section": "B2U32S4",
         "src": "open-profile-selection"
     },

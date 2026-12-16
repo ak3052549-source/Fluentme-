@@ -25,7 +25,7 @@ export const B2U32_EXAM = [
             "upset"
         ],
         "answer": 0,
-        "why": "A sincere apology names the thing it is for."
+        "why": "Sincere means said because you mean it, and an apology like that names what it is for."
     },
     {
         "kind": "word",
@@ -51,7 +51,7 @@ export const B2U32_EXAM = [
             "Sympathy"
         ],
         "answer": 1,
-        "why": "Loyal is what you are in the other conversation, when they are not in the room."
+        "why": "Loyal is being on their side in the conversation they are not in, not in the one they hear."
     },
     {
         "kind": "word",
@@ -64,7 +64,7 @@ export const B2U32_EXAM = [
             "Sincerity"
         ],
         "answer": 2,
-        "why": "Understanding is when you can say their side and they do not correct you."
+        "why": "Understanding is being able to state their side so well that they do not correct you."
     },
     {
         "kind": "word",
