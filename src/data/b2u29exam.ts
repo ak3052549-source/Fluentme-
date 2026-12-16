@@ -71,7 +71,7 @@ export const B2U29_EXAM = [
         "en": true,
         "prompt": "The knee is ___ for twenty minutes every morning, and then it is fine.",
         "options": [
-            "sore",
+            "steady",
             "stiff",
             "gradual",
             "motivated"

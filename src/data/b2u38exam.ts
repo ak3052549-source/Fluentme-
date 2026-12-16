@@ -32,9 +32,9 @@ export const B2U38_EXAM = [
         "en": true,
         "prompt": "The ___ part is the second mile and nobody warns you.",
         "options": [
-            "muddy",
+            "narrow",
             "steep",
-            "tiring",
+            "steady",
             "freezing"
         ],
         "answer": 1,

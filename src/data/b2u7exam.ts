@@ -58,10 +58,10 @@ export const B2U7_EXAM = [
         "en": true,
         "prompt": "She is ___ and knows the form better than I do.",
         "options": [
-            "punctual",
+            "registered",
             "flexible",
             "neighbouring",
-            "reliable"
+            "isolated"
         ],
         "answer": 1,
         "why": "Flexible means able to change to fit the situation."

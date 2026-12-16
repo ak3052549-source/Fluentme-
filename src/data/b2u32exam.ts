@@ -33,7 +33,7 @@ export const B2U32_EXAM = [
         "prompt": "He said ___ before he said sorry, and the order mattered.",
         "options": [
             "shame",
-            "guilt",
+            "dignity",
             "space",
             "joke"
         ],

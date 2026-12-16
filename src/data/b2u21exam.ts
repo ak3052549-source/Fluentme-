@@ -86,8 +86,8 @@ export const B2U21_EXAM = [
         "options": [
             "pointed out",
             "hesitated",
-            "conceded",
-            "argued"
+            "described",
+            "wondered"
         ],
         "answer": 0,
         "why": "To point out is to draw attention to a fact."

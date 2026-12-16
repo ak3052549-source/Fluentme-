@@ -20,8 +20,8 @@ export const B2U23_EXAM = [
         "prompt": "She is ___ and she has done the job for a year without the title.",
         "options": [
             "qualified",
-            "exhausted",
-            "junior",
+            "part-time",
+            "absent",
             "eager"
         ],
         "answer": 0,
