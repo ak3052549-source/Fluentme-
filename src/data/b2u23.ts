@@ -17,7 +17,7 @@ export const B2U23 = [
         "unit": "B2U23",
         "en": "senior",
         "pos": "صفة",
-        "sense": "higher in the line, and asked first",
+        "sense": "higher in rank or longer in service than others",
         "ex_en": "The senior person on the shift decides, and tonight there isn't one.",
         "ex_ar": "الشخص الأقدم في الوردية يقرّر، والليلة لا يوجد أحد.",
         "section": "B2U23S1",

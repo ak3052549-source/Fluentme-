@@ -248,7 +248,7 @@ export const B2U29 = [
         "unit": "B2U29",
         "en": "inflammation",
         "pos": "اسم",
-        "sense": "the heat and the swelling that say it is not healed",
+        "sense": "painful swelling and heat in part of the body",
         "ex_en": "The inflammation went down in four days and the pain stayed.",
         "ex_ar": "نزل الالتهاب في أربعة أيام وبقي الألم.",
         "section": "B2U29S4",

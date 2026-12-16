@@ -186,7 +186,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I want you to say it to them in a way that leaves me my dignity.",
-                "ar": "أريدك أن تقوليها لهم بطريقة تترك لي كرامتي."
+                "ar": "أريد منك قولها لهم بطريقة تترك لي كرامتي."
             },
             {
                 "who": "A",

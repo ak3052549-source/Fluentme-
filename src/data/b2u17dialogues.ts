@@ -26,7 +26,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then the ration has to change today, not on Sunday.",
-                "ar": "إذن الحصة يجب أن تتغير اليوم لا الأحد."
+                "ar": "إذن الحصة تتغير اليوم لا الأحد."
             },
             {
                 "who": "A",

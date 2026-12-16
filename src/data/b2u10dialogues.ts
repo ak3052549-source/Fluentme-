@@ -171,7 +171,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is how it works. Confidence comes from having said it twice before.",
-                "ar": "هكذا تسير الأمور. الثقة تأتي من أن تكون قد قلته مرتين قبل ذلك."
+                "ar": "هكذا تسير الأمور. الثقة تأتي من تكرار قولك له مرتين قبل ذلك."
             },
             {
                 "who": "A",
@@ -201,7 +201,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then use the analogy twice, not four times, and drop it before it wears out.",
-                "ar": "استخدمي المقارنة التوضيحية مرتين، لا أربعًا، واتركيها قبل أن تبلى."
+                "ar": "استخدمي المقارنة التوضيحية مرتين، لا أربعًا، واتركيها قبل بلائها."
             },
             {
                 "who": "A",

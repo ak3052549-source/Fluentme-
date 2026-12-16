@@ -314,7 +314,7 @@ export const B2U39 = [
         "unit": "B2U39",
         "en": "moral",
         "pos": "اسم",
-        "sense": "the lesson the story offers and the reader may refuse",
+        "sense": "the lesson about right and wrong that a story teaches",
         "ex_en": "The moral is stated by the aunt, and the ending contradicts her.",
         "ex_ar": "تقول العمة المغزى الأخلاقي، وتناقضها النهاية.",
         "section": "B2U39S5",

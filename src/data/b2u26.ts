@@ -270,7 +270,7 @@ export const B2U26 = [
         "unit": "B2U26",
         "en": "sociable",
         "pos": "صفة",
-        "sense": "happy in company, and good at it",
+        "sense": "friendly and happy to be with other people",
         "ex_en": "The club is sociable on Friday and silent on Monday.",
         "ex_ar": "النادي اجتماعي الجمعة وصامت الاثنين.",
         "section": "B2U26S4",

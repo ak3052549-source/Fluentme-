@@ -105,7 +105,7 @@ export const B2U31 = [
         "unit": "B2U31",
         "en": "intermediate",
         "pos": "صفة",
-        "sense": "between the beginner class and the hard one",
+        "sense": "at a level between beginner and advanced",
         "ex_en": "The intermediate class is where people arrive able and leave humble.",
         "ex_ar": "الصف المتوسط هو حيث يصل الناس قادرين ويخرجون متواضعين.",
         "section": "B2U31S2",
