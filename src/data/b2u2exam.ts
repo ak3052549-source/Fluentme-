@@ -23,7 +23,7 @@ export const B2U2_EXAM = [
         "options": [
             "extensive",
             "actual",
-            "long-term",
+            "superficial",
             "vacant"
         ],
         "answer": 0,
@@ -171,9 +171,9 @@ export const B2U2_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, why will the owner replace the microwave instead of repairing it?",
+        "prompt": "In Listening 3, why will the agent replace the microwave instead of repairing it?",
         "options": [
-            "The door is loose and he cannot guarantee a repair.",
+            "The door is loose and a repair cannot be guaranteed.",
             "It uses more electricity than the lease allows.",
             "The lease says the tenant pays for every repair.",
             "The plumber has already ordered the wrong part for it."

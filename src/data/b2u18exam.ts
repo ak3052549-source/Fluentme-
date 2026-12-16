@@ -138,10 +138,10 @@ export const B2U18_EXAM = [
         "en": true,
         "prompt": "In Listening 1, why does the man tell the woman not to open up the back?",
         "options": [
-            "The guarantee is gone the moment he does.",
-            "The back is too heavy for one person.",
-            "The engineer is already on his way.",
-            "The filter is not behind the back."
+            "The guarantee ends the moment she does.",
+            "The repair costs more than a new microwave.",
+            "The part takes four days to arrive.",
+            "The microwave is still under warranty."
         ],
         "answer": 0,
         "why": "\"Then do not open the back of this one, because the guarantee goes the moment you do.\"",

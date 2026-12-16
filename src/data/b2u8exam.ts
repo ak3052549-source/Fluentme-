@@ -69,7 +69,7 @@ export const B2U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The council ___ two hundred people in this hall.",
+        "prompt": "The council ___ the market to use the square on Sundays.",
         "options": [
             "permits",
             "facilitates",

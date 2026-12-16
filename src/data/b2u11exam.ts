@@ -122,7 +122,7 @@ export const B2U11_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "They stop insisting on the penalty after the third meeting. Which sentence says this?",
+        "prompt": "They stop insisting on the penalty every time it is raised. Which sentence says this?",
         "options": [
             "They always back down on the penalty.",
             "They always back down the penalty.",
