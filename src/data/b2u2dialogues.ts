@@ -171,7 +171,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "One paper copy, yes. The page that concerns the deposit is the one to sign.",
-                "ar": "نسخة ورقية واحدة، نعم. الصفحة التي تتعلّق بالتأمين هي التي تُوقّع."
+                "ar": "نسخة ورقية واحدة، نعم. الصفحة التي تتعلّق بالعربون هي التي تُوقّع."
             },
             {
                 "who": "B",

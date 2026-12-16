@@ -11713,7 +11713,7 @@ var B2U2 = [
 		"pos": "ظرف",
 		"sense": "at the start, before later changes",
 		"ex_en": "The building was originally a workshop, and the windows are still high.",
-		"ex_ar": "كان المبنى في الأصل ورشة، ولهذا السقف مرتفع.",
+		"ex_ar": "كان المبنى في الأصل ورشة، والنوافذ ما زالت مرتفعة.",
 		"section": "B2U2S1",
 		"src": "open-profile-selection"
 	},
@@ -11724,7 +11724,7 @@ var B2U2 = [
 		"pos": "فعل",
 		"sense": "change a room or building so it can be used for something else",
 		"ex_en": "The owner converted the garage into a small office.",
-		"ex_ar": "حوّل المالك المرآب إلى غرفة، أي غيّر استخدام المكان قبل عامين.",
+		"ex_ar": "حوّل المالك المرآب إلى مكتب صغير.",
 		"section": "B2U2S1",
 		"src": "open-profile-selection"
 	},
@@ -11735,7 +11735,7 @@ var B2U2 = [
 		"pos": "فعل",
 		"sense": "include something noticeable as part of the place",
 		"ex_en": "The flat features a small balcony off the kitchen.",
-		"ex_ar": "هل تتضمّن الشقة أي مساحة خارجية؟",
+		"ex_ar": "تتضمّن الشقة شرفة صغيرة ملاصقة للمطبخ.",
 		"section": "B2U2S1",
 		"src": "open-profile-selection"
 	},
@@ -11746,7 +11746,7 @@ var B2U2 = [
 		"pos": "صفة",
 		"sense": "empty and available to move into",
 		"ex_en": "The flat is vacant from the middle of June.",
-		"ex_ar": "الشقة خالية الآن، فيمكننا التجول دون إزعاج أحد.",
+		"ex_ar": "الشقة خالية من منتصف يونيو.",
 		"section": "B2U2S2",
 		"src": "open-profile-selection"
 	},
@@ -11757,7 +11757,7 @@ var B2U2 = [
 		"pos": "صفة",
 		"sense": "considering everything, not one detail",
 		"ex_en": "The overall condition is good, but the bathroom needs work.",
-		"ex_ar": "الحالة الإجمالية أفضل مما توقّعت.",
+		"ex_ar": "الحالة الإجمالية جيدة، لكن الحمام يحتاج إلى عمل.",
 		"section": "B2U2S2",
 		"src": "open-profile-selection"
 	},
@@ -11768,7 +11768,7 @@ var B2U2 = [
 		"pos": "صفة",
 		"sense": "real and measured, not what a plan or a photo suggests",
 		"ex_en": "The actual width of the second room is smaller than the plan shows.",
-		"ex_ar": "بدت الصور مشرقة، لكن الغرف الفعلية عادة أصغر.",
+		"ex_ar": "العرض الفعلي للغرفة الثانية أصغر مما يظهر في المخطط.",
 		"section": "B2U2S2",
 		"src": "open-profile-selection"
 	},
@@ -11779,7 +11779,7 @@ var B2U2 = [
 		"pos": "صفة",
 		"sense": "covering a large amount or area",
 		"ex_en": "The report mentions extensive repairs to the roof.",
-		"ex_ar": "الأعمال الواسعة مسؤولية المالك.",
+		"ex_ar": "يذكر التقرير أعمال إصلاح واسعة للسقف.",
 		"section": "B2U2S2",
 		"src": "open-profile-selection"
 	},
@@ -11790,7 +11790,7 @@ var B2U2 = [
 		"pos": "فعل",
 		"sense": "notice something that is not easy to see",
 		"ex_en": "The inspector detected damp behind the paint in the hall.",
-		"ex_ar": "رصد الفاحص الشقّ الشهر الماضي.",
+		"ex_ar": "رصد الفاحص رطوبة خلف الطلاء في المدخل.",
 		"section": "B2U2S2",
 		"src": "open-profile-selection"
 	},
@@ -11801,7 +11801,7 @@ var B2U2 = [
 		"pos": "اسم",
 		"sense": "the top inside surface of a room",
 		"ex_en": "There is a brown mark on the ceiling above the shower.",
-		"ex_ar": "السقف مرتفع لأن المبنى كان ورشة.",
+		"ex_ar": "هناك أثر بنّي على السقف فوق الدش.",
 		"section": "B2U2S2",
 		"src": "open-profile-selection"
 	},
@@ -11812,7 +11812,7 @@ var B2U2 = [
 		"pos": "اسم",
 		"sense": "a line where something has broken but not come apart",
 		"ex_en": "There is a crack in the tile next to the bath.",
-		"ex_ar": "أرى شقًّا في البلاط قرب حوض الاستحمام.",
+		"ex_ar": "هناك شقّ في البلاط قرب حوض الاستحمام.",
 		"section": "B2U2S2",
 		"src": "open-profile-selection"
 	},
@@ -11823,7 +11823,7 @@ var B2U2 = [
 		"pos": "اسم",
 		"sense": "a mark left by dirt or liquid",
 		"ex_en": "There is an old stain on the bedroom carpet.",
-		"ex_ar": "هناك بقعة بنّية على السقف فوق الدش.",
+		"ex_ar": "هناك بقعة قديمة على سجادة غرفة النوم.",
 		"section": "B2U2S3",
 		"src": "open-profile-selection"
 	},
@@ -11834,7 +11834,7 @@ var B2U2 = [
 		"pos": "فعل",
 		"sense": "make a thin mark on a hard surface",
 		"ex_en": "The floor was scratched when the sofa came through the door.",
-		"ex_ar": "الأرضية مخدوشة قرب الباب أيضًا.",
+		"ex_ar": "خُدشت الأرضية عندما أُدخلت الأريكة من الباب.",
 		"section": "B2U2S3",
 		"src": "open-profile-selection"
 	},
@@ -11856,7 +11856,7 @@ var B2U2 = [
 		"pos": "اسم",
 		"sense": "the internet connection supplied to a building",
 		"ex_en": "Broadband is already connected, but the account is in the owner's name.",
-		"ex_ar": "الإنترنت موصول، لكن الحساب يبقى باسم المالك حاليًا.",
+		"ex_ar": "الإنترنت موصول بالفعل، لكن الحساب باسم المالك.",
 		"section": "B2U2S3",
 		"src": "open-profile-selection"
 	},
@@ -11867,7 +11867,7 @@ var B2U2 = [
 		"pos": "اسم",
 		"sense": "a pipe that carries dirty water away",
 		"ex_en": "The drain outside the kitchen smells in hot weather.",
-		"ex_ar": "المصرف خارج المطبخ سليم.",
+		"ex_ar": "المصرف خارج المطبخ تصدر منه رائحة في الجو الحار.",
 		"section": "B2U2S3",
 		"src": "open-profile-selection"
 	},
@@ -11878,7 +11878,7 @@ var B2U2 = [
 		"pos": "فعل",
 		"sense": "reach or get into a place",
 		"ex_en": "You access the storage cupboard from the hallway, not from the bedroom.",
-		"ex_ar": "من أين أنفذ إلى العدّادات؟",
+		"ex_ar": "تصل إلى خزانة التخزين من المدخل، لا من غرفة النوم.",
 		"section": "B2U2S3",
 		"src": "open-profile-selection"
 	},
@@ -11889,7 +11889,7 @@ var B2U2 = [
 		"pos": "اسم",
 		"sense": "the written agreement to rent a place for a period",
 		"ex_en": "The lease runs for twelve months and starts on the first of July.",
-		"ex_ar": "قدّمت عقد الإيجار عبر الإنترنت ليلة أمس.",
+		"ex_ar": "عقد الإيجار مدته اثنا عشر شهرًا ويبدأ في الأول من يوليو.",
 		"section": "B2U2S3",
 		"src": "open-profile-selection"
 	},
@@ -11900,7 +11900,7 @@ var B2U2 = [
 		"pos": "صفة",
 		"sense": "enough for what is needed, without being generous",
 		"ex_en": "The heating is adequate, but the hot water takes a while.",
-		"ex_ar": "التدفئة كافية والوضع العام جيد.",
+		"ex_ar": "التدفئة كافية، لكن الماء الساخن يستغرق وقتًا.",
 		"section": "B2U2S4",
 		"src": "open-profile-selection"
 	},
@@ -11911,7 +11911,7 @@ var B2U2 = [
 		"pos": "صفة",
 		"sense": "lasting a long time",
 		"ex_en": "They want a long-term tenant, not someone for six months.",
-		"ex_ar": "يريدون مستأجرًا طويل الأمد.",
+		"ex_ar": "يريدون مستأجرًا طويل الأمد، لا مستأجرًا لستة أشهر.",
 		"section": "B2U2S4",
 		"src": "open-profile-selection"
 	},
@@ -11922,7 +11922,7 @@ var B2U2 = [
 		"pos": "اسم",
 		"sense": "a rule that limits what you may do",
 		"ex_en": "There is a restriction on keeping pets in the building.",
-		"ex_ar": "هل هناك أي قيد على الحيوانات؟",
+		"ex_ar": "هناك قيد على تربية الحيوانات في المبنى.",
 		"section": "B2U2S4",
 		"src": "open-profile-selection"
 	},
@@ -11933,7 +11933,7 @@ var B2U2 = [
 		"pos": "اسم",
 		"sense": "a short statement from a former landlord or employer about you",
 		"ex_en": "The agent asked for a reference from my last landlord.",
-		"ex_ar": "يمكننا تقديم تزكية من مالكنا السابق.",
+		"ex_ar": "طلب الوكيل تزكية من مالكي السابق.",
 		"section": "B2U2S4",
 		"src": "open-profile-selection"
 	},
@@ -11944,7 +11944,7 @@ var B2U2 = [
 		"pos": "فعل",
 		"sense": "be about a particular subject",
 		"ex_en": "The second page concerns the deposit and the notice period.",
-		"ex_ar": "الصفحة الثانية تتعلّق بالترميم.",
+		"ex_ar": "الصفحة الثانية تتعلّق بالعربون ومدة الإشعار.",
 		"section": "B2U2S4",
 		"src": "open-profile-selection"
 	},
@@ -11966,7 +11966,7 @@ var B2U2 = [
 		"pos": "فعل",
 		"sense": "send an official document to be checked",
 		"ex_en": "I submitted the signed contract on Monday morning.",
-		"ex_ar": "سلّمت النموذج اليوم ليُسجّل.",
+		"ex_ar": "قدّمت العقد الموقّع صباح الاثنين.",
 		"section": "B2U2S4",
 		"src": "open-profile-selection"
 	},
@@ -11977,7 +11977,7 @@ var B2U2 = [
 		"pos": "اسم",
 		"sense": "the things you own",
 		"ex_en": "Our belongings arrive on Friday morning.",
-		"ex_ar": "أشيائي الشخصية في الشاحنة، وأريد الانتقال اليوم.",
+		"ex_ar": "تصل أشياؤنا الشخصية صباح الجمعة.",
 		"section": "B2U2S5",
 		"src": "open-profile-selection"
 	},
@@ -11988,7 +11988,7 @@ var B2U2 = [
 		"pos": "اسم",
 		"sense": "the forms and documents needed for an official step",
 		"ex_en": "There is a lot of paperwork before you get the keys.",
-		"ex_ar": "كرسيان في المدخل وبعض الأوراق في درج.",
+		"ex_ar": "هناك أوراق كثيرة قبل أن تستلم المفاتيح.",
 		"section": "B2U2S5",
 		"src": "open-profile-selection"
 	},
@@ -11999,7 +11999,7 @@ var B2U2 = [
 		"pos": "اسم",
 		"sense": "an oven that heats food quickly",
 		"ex_en": "The microwave and the fridge stay with the flat.",
-		"ex_ar": "الميكروويف المتروك يعمل، لكن بابه مرتخٍ.",
+		"ex_ar": "يبقى الميكروويف والثلاجة مع الشقة.",
 		"section": "B2U2S5",
 		"src": "open-profile-selection"
 	},
@@ -12010,7 +12010,7 @@ var B2U2 = [
 		"pos": "فعل",
 		"sense": "promise to repair or replace something for a period",
 		"ex_en": "The boiler is guaranteed for two years from March.",
-		"ex_ar": "يتعهّد المالك بإصلاح السخّان لعامين.",
+		"ex_ar": "يتعهّد المالك بإصلاح السخّان لعامين من مارس.",
 		"section": "B2U2S5",
 		"src": "open-profile-selection"
 	},
@@ -12021,7 +12021,7 @@ var B2U2 = [
 		"pos": "ظرف",
 		"sense": "as one more point",
 		"ex_en": "Additionally, water and gas are included in the rent.",
-		"ex_ar": "إضافةً إلى ذلك، هل يمكنك إرسال تكاليف المرافق كتابةً؟",
+		"ex_ar": "إضافةً إلى ذلك، الماء والغاز مشمولان في الإيجار.",
 		"section": "B2U2S5",
 		"src": "open-profile-selection"
 	},
@@ -12054,7 +12054,7 @@ var B2U2 = [
 		"pos": "فعل مركب",
 		"sense": "fix something such as a shelf or a picture to a wall",
 		"ex_en": "The owner is happy for us to put up shelves in the hall.",
-		"ex_ar": "أريد تثبيت رفّين في المدخل فوق الخزانة.",
+		"ex_ar": "يسعد المالك أن نثبّت رفوفًا في المدخل.",
 		"section": "B2U2S5",
 		"src": "open-profile-selection"
 	}
@@ -12382,7 +12382,7 @@ var B2U2_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "One paper copy, yes. The page that concerns the deposit is the one to sign.",
-				"ar": "نسخة ورقية واحدة، نعم. الصفحة التي تتعلّق بالتأمين هي التي تُوقّع."
+				"ar": "نسخة ورقية واحدة، نعم. الصفحة التي تتعلّق بالعربون هي التي تُوقّع."
 			},
 			{
 				"who": "B",
