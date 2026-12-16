@@ -72,12 +72,12 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And the bandage?",
-                "ar": "والرباط؟"
+                "ar": "والضمادة؟"
             },
             {
                 "who": "B",
                 "en": "The bandage holds the joint still while the muscle decides what it is doing.",
-                "ar": "الرباط يثبّت المفصل بينما تقرّر العضلة ما تفعله."
+                "ar": "الضمادة تثبّت المفصل بينما تقرّر العضلة ما تفعله."
             },
             {
                 "who": "A",
@@ -255,7 +255,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I have not stopped. I do them badly, but I do them.",
-                "ar": "لم أتوقف. أفعلها بسوء، لكنني أفعلها."
+                "ar": "لم أتوقف. أفعلها على نحو سيّئ، لكنني أفعلها."
             },
             {
                 "who": "B",

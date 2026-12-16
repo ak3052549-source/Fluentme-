@@ -19,7 +19,7 @@ export const B2U29 = [
         "pos": "فعل",
         "sense": "to do that damage to yourself or someone",
         "ex_en": "He injured the same knee twice and blamed the second one on the first",
-        "ex_ar": "أُصيبت الركبة نفسها مرتين، وألقى اللوم في الثانية على الأولى.",
+        "ex_ar": "أصاب الركبة نفسها مرتين، وألقى اللوم في الثانية على الأولى.",
         "section": "B2U29S1",
         "src": "open-profile-selection"
     },
@@ -63,7 +63,7 @@ export const B2U29 = [
         "pos": "اسم",
         "sense": "the cloth that holds the joint still",
         "ex_en": "The bandage does the work the muscle is not allowed to do",
-        "ex_ar": "الرباط يقوم بالعمل الذي لا يُسمح للعضلة به.",
+        "ex_ar": "الضمادة تقوم بالعمل الذي لا يُسمح للعضلة به.",
         "section": "B2U29S1",
         "src": "open-profile-selection"
     },

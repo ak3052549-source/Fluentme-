@@ -101,3 +101,9 @@ b2u28	D178.5	arabic	"rebuilt it badly" rendered بسوء; now على نحو سي
 b2u28	exam word 2	exam reason	Restated the prompt; now says what a frame does and why this one is older	fixed
 b2u28	exam word 3	exam reason	Restated the prompt word for word; now says why a replica exists	fixed
 b2u28	whole unit	read	35 cards with glosses and both examples, 63 lines of D177-D179 with Arabic, 12 exam items with keys: apart from the above, no finding. All three listening quotes are exact	fixed
+b2u29	B2U29-6	arabic	bandage glossed رباط, which is a ligament, in the gloss, the example and two dialogue lines; now ضمادة throughout	fixed
+b2u29	B2U29-2	arabic	injure glossed يُصاب (to be injured) and its example turned the active sentence passive and dropped the subject; now يُصيب and أصاب الركبة نفسها مرتين	fixed
+b2u29	D182.5	arabic	"do them badly" rendered بسوء; now على نحو سيّئ	fixed
+b2u29	exam listening 2	exam reason	Quoted "Damaged arrives at once and stays"; the line says "What is damaged arrives at once and stays". Now quotes it	fixed
+b2u29	D182.11 and D182.22	content	REPORTED, open: the unit's injury is a torn calf, but D182 gives the patient an aching wrist on the run and an elbow that will heal on its own. Not changed, it alters what the dialogue says about the injury	open
+b2u29	whole unit	read	35 cards with glosses and both examples, 64 lines of D180-D182 with Arabic, 12 exam items with keys: apart from the above, no finding	fixed

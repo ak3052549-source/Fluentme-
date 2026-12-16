@@ -38500,7 +38500,7 @@ var B2U29 = [
 		"pos": "فعل",
 		"sense": "to do that damage to yourself or someone",
 		"ex_en": "He injured the same knee twice and blamed the second one on the first",
-		"ex_ar": "أُصيبت الركبة نفسها مرتين، وألقى اللوم في الثانية على الأولى.",
+		"ex_ar": "أصاب الركبة نفسها مرتين، وألقى اللوم في الثانية على الأولى.",
 		"section": "B2U29S1",
 		"src": "open-profile-selection"
 	},
@@ -38544,7 +38544,7 @@ var B2U29 = [
 		"pos": "اسم",
 		"sense": "the cloth that holds the joint still",
 		"ex_en": "The bandage does the work the muscle is not allowed to do",
-		"ex_ar": "الرباط يقوم بالعمل الذي لا يُسمح للعضلة به.",
+		"ex_ar": "الضمادة تقوم بالعمل الذي لا يُسمح للعضلة به.",
 		"section": "B2U29S1",
 		"src": "open-profile-selection"
 	},
@@ -39141,12 +39141,12 @@ var B2U29_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "And the bandage?",
-				"ar": "والرباط؟"
+				"ar": "والضمادة؟"
 			},
 			{
 				"who": "B",
 				"en": "The bandage holds the joint still while the muscle decides what it is doing.",
-				"ar": "الرباط يثبّت المفصل بينما تقرّر العضلة ما تفعله."
+				"ar": "الضمادة تثبّت المفصل بينما تقرّر العضلة ما تفعله."
 			},
 			{
 				"who": "A",
@@ -39324,7 +39324,7 @@ var B2U29_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "I have not stopped. I do them badly, but I do them.",
-				"ar": "لم أتوقف. أفعلها بسوء، لكنني أفعلها."
+				"ar": "لم أتوقف. أفعلها على نحو سيّئ، لكنني أفعلها."
 			},
 			{
 				"who": "B",
@@ -39417,11 +39417,11 @@ var B2U29_DIALOGUES = [
 // src/data/lang/ar/b2u29.ts
 var B2U29_AR = {
 	"B2U29-1": "إصابة",
-	"B2U29-2": "يُصاب",
+	"B2U29-2": "يُصيب",
 	"B2U29-3": "جرح",
 	"B2U29-4": "كدمة",
 	"B2U29-5": "شدّ عضلي",
-	"B2U29-6": "رباط",
+	"B2U29-6": "ضمادة",
 	"B2U29-7": "مختص",
 	"B2U29-8": "تعافٍ",
 	"B2U29-9": "يشفى",
@@ -92045,7 +92045,7 @@ var B2U29_EXAM = [
 			"Sore comes with a bruise; damaged does not."
 		],
 		"answer": 0,
-		"why": "\"Sore arrives the next day and leaves in two. Damaged arrives at once and stays.\"",
+		"why": "\"Sore arrives the next day and leaves in two. What is damaged arrives at once and stays.\"",
 		"listenIndex": 2
 	},
 	{
