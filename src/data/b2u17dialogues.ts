@@ -130,7 +130,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Then I write it down as no access, and that is a finding, and a finding is what happens when a resource is unmanaged.",
-                "ar": "إذن أكتبها عدم وصول، وهذا ملاحظة، والملاحظة هي ما يحدث حين يُدار المورد بلا إدارة."
+                "ar": "إذن أكتبها كعدم وصول، وهذا ملاحظة، والملاحظة هي ما يحدث حين يُترك المورد بلا إدارة."
             },
             {
                 "who": "B",
@@ -324,7 +324,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The greenhouse uses a tenth of the water and gives three harvests, and the yield is three times the field.",
-                "ar": "الصوبة تستخدم عُشر الماء وتعطي ثلاثة حصادات، والمحصول ثلاثة أمثال الحقل."
+                "ar": "الصوبة تستخدم عُشر الماء وتعطي ثلاثة محاصيل، والمحصول ثلاثة أمثال الحقل."
             },
             {
                 "who": "B",

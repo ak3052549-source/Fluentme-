@@ -195,7 +195,7 @@ export const B2U14 = [
         "pos": "اسم",
         "sense": "a glass container with a lid",
         "ex_en": "The jars sell better in winter, when people cook at home.",
-        "ex_ar": "البرطمانات تُبيع أفضل في الشتاء، حين يطبخ الناس في البيت.",
+        "ex_ar": "البرطمانات تُباع أكثر في الشتاء، حين يطبخ الناس في البيت.",
         "section": "B2U14S3",
         "src": "open-profile-selection"
     },
@@ -316,7 +316,7 @@ export const B2U14 = [
         "pos": "اسم",
         "sense": "the plants grown in one season",
         "ex_en": "The crop was good and the price was bad, which is the usual pair.",
-        "ex_ar": "كان المحصول جيدًا والسعر سيئًا، وهذا هو الزوج المعتاد.",
+        "ex_ar": "كان المحصول جيدًا والسعر سيئًا، وهذا ما يحدث عادة.",
         "section": "B2U14S5",
         "src": "open-profile-selection"
     },

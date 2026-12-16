@@ -151,7 +151,7 @@ export const B2U15 = [
         "pos": "فعل",
         "sense": "turn something until it is firm",
         "ex_en": "Tighten the bolts by hand, not with the drill.",
-        "ex_ar": "اشدد المسامير باليد، لا بالشنيور.",
+        "ex_ar": "اشدد المسامير باليد، لا بالمثقاب.",
         "section": "B2U15S2",
         "src": "open-profile-selection"
     },
@@ -195,7 +195,7 @@ export const B2U15 = [
         "pos": "فعل",
         "sense": "shape metal by pouring it into a mould",
         "ex_en": "We cast the bracket in one piece, so it cannot come loose.",
-        "ex_ar": "نصبّ الحامل قطعة واحدة، فلا يمكن أن يتحلّل.",
+        "ex_ar": "نصبّ الحامل قطعة واحدة، فلا يمكن أن يفكّ.",
         "section": "B2U15S3",
         "src": "open-profile-selection"
     },
@@ -272,7 +272,7 @@ export const B2U15 = [
         "pos": "اسم",
         "sense": "a thick wire carrying power",
         "ex_en": "The cable is too short for the bench we use.",
-        "ex_ar": "الكابل أقصر من الطاولة التي نستخدمها.",
+        "ex_ar": "الكابل أقصر مما تحتاجه الطاولة التي نستخدمها.",
         "section": "B2U15S4",
         "src": "open-profile-selection"
     },
@@ -338,7 +338,7 @@ export const B2U15 = [
         "pos": "اسم",
         "sense": "one step you are told to do",
         "ex_en": "The instruction says two people, and we sent one.",
-        "ex_ar": "التعليمات تقول شخصان، وقد أرسلنا واحدًا.",
+        "ex_ar": "تنصّ التعليمات على شخصين، وقد أرسلنا واحدًا.",
         "section": "B2U15S5",
         "src": "open-profile-selection"
     },

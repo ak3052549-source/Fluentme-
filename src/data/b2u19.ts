@@ -96,7 +96,7 @@ export const B2U19 = [
         "pos": "اسم",
         "sense": "the list at the back of a book that finds a topic",
         "ex_en": "The index gives two pages for the word, and neither has it.",
-        "ex_ar": "يعطي الكشاف صفحتين للكلمة، وليس فيها هي.",
+        "ex_ar": "يعطي الكشاف صفحتين للكلمة، وليس في أيّ منهما.",
         "section": "B2U19S2",
         "src": "open-profile-selection"
     },
@@ -140,7 +140,7 @@ export const B2U19 = [
         "pos": "اسم",
         "sense": "the company that prints it",
         "ex_en": "The publisher has the rights, so the archive cannot put it online.",
-        "ex_ar": "الناشر يملك الحقوق، ولذلك لا يستطيع الأرشيف نشرها.",
+        "ex_ar": "الناشر يملك الحقوق، ولذلك لا يستطيع الأرشيف نشره.",
         "section": "B2U19S2",
         "src": "open-profile-selection"
     },
@@ -283,7 +283,7 @@ export const B2U19 = [
         "pos": "صفة",
         "sense": "showing its age, out of date",
         "ex_en": "The study is dated, and the world it measured has changed.",
-        "ex_ar": "الدراسة قديمة الطراز، والعالم الذي قاسته تغيّر.",
+        "ex_ar": "الدراسة قديمة، والعالم الذي قاسته تغيّر.",
         "section": "B2U19S4",
         "src": "open-profile-selection"
     },
@@ -294,7 +294,7 @@ export const B2U19 = [
         "pos": "صفة",
         "sense": "short and strong enough to be quoted",
         "ex_en": "The best line in the report is not the most quotable one.",
-        "ex_ar": "أفضل سطر في التقرير ليس أكثرها قابلية للاقتباس.",
+        "ex_ar": "أفضل سطر في التقرير ليس أكثر الأسطر قابلية للاقتباس.",
         "section": "B2U19S4",
         "src": "open-profile-selection"
     },
@@ -305,7 +305,7 @@ export const B2U19 = [
         "pos": "اسم",
         "sense": "the quality of being new",
         "ex_en": "Originality is not the same as being right, and the internet confuses the two.",
-        "ex_ar": "الأصالة ليست الشيء نفسه أن تكون محقًا، والإنترنت يخلط بينهما.",
+        "ex_ar": "الأصالة ليست هي نفسها أن تكون محقًا، والإنترنت يخلط بينهما.",
         "section": "B2U19S4",
         "src": "open-profile-selection"
     },

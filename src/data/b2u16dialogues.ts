@@ -46,7 +46,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Ten per cent is four hundred people, and the old phones are most of them.",
-                "ar": "عشرة بالمئة أربعمئة شخص، والهواتف القديمة معظمهم."
+                "ar": "عشرة بالمئة أربعمئة شخص، ومعظمهم على الهواتف القديمة."
             },
             {
                 "who": "A",
@@ -160,7 +160,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The queue is normal. Keep it at five for another ten minutes.",
-                "ar": "الصف طبيعي. أبقِه عند خمسة عشر دقائق أخرى."
+                "ar": "الصف طبيعي. أبقِه عند خمسة لعشر دقائق أخرى."
             },
             {
                 "who": "A",
@@ -239,7 +239,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Eleven is adoption, not failure.",
-                "ar": "إحدى عشرة يعني تبنّيًا لا فشلًا."
+                "ar": "إحدى عشرة تعني تبنّيًا لا فشلًا."
             },
             {
                 "who": "C",
@@ -339,7 +339,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And put it in the application itself, so the next person does not have to ask for assistance.",
-                "ar": "وضعها في التطبيق نفسه، حتى لا يضطر القادم إلى طلب المساعدة."
+                "ar": "ضعها في التطبيق نفسه، حتى لا يضطر القادم إلى طلب المساعدة."
             }
         ]
     }

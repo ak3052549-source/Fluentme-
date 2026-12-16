@@ -195,7 +195,7 @@ export const B2U11 = [
         "pos": "فعل",
         "sense": "discuss a price to get it lower",
         "ex_en": "They bargained for an hour and moved the figure by two per cent.",
-        "ex_ar": "ساوموا ساعة وحرّكوا الرقم اثنين في المئة.",
+        "ex_ar": "ساوموا ساعة وحرّكوا الرقم بمقدار اثنين في المئة.",
         "section": "B2U11S3",
         "src": "open-profile-selection"
     },
@@ -338,7 +338,7 @@ export const B2U11 = [
         "pos": "فعل",
         "sense": "offer a price for work",
         "ex_en": "Three companies bid for the contract and two of them were too high.",
-        "ex_ar": "ثلاث شركات قدّمت عرضًا بالعقد وكانت اثنتان منها مرتفعة جدًا.",
+        "ex_ar": "ثلاث شركات تقدّمت بعرض للعقد وكانت اثنتان منها مرتفعة جدًا.",
         "section": "B2U11S5",
         "src": "open-profile-selection"
     },

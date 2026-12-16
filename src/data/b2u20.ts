@@ -8,7 +8,7 @@ export const B2U20 = [
         "pos": "فعل",
         "sense": "to say something officially and in public",
         "ex_en": "The ministry announced the figure at nine, and by noon it was a range.",
-        "ex_ar": "أعلنت الوزارة الرقم التاسعة، وبحلول الظهر صار مدى.",
+        "ex_ar": "أعلنت الوزارة الرقم في التاسعة، وبحلول الظهر صار مدى.",
         "section": "B2U20S1",
         "src": "open-profile-selection"
     },
@@ -151,7 +151,7 @@ export const B2U20 = [
         "pos": "اسم",
         "sense": "a claim that something wrong happened, not yet proved",
         "ex_en": "The allegation is in paragraph four, and the proof is nowhere.",
-        "ex_ar": "الادّعاء في الفقرة الرابعة، والدليل في لا مكان.",
+        "ex_ar": "الادّعاء في الفقرة الرابعة، ولا دليل عليه.",
         "section": "B2U20S2",
         "src": "open-profile-selection"
     },

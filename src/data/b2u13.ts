@@ -52,7 +52,7 @@ export const B2U13 = [
         "pos": "اسم",
         "sense": "another business selling the same thing",
         "ex_en": "Our competitor opens at six and we open at eight.",
-        "ex_ar": "منافسنا يفتح السادسة ونحن نفتح الثامنة.",
+        "ex_ar": "منافسنا يفتح في السادسة ونحن نفتح في الثامنة.",
         "section": "B2U13S1",
         "src": "open-profile-selection"
     },
@@ -349,7 +349,7 @@ export const B2U13 = [
         "pos": "اسم",
         "sense": "the steady movement of money or goods",
         "ex_en": "The cash flow is the reason a busy shop can still fail.",
-        "ex_ar": "تدفّق النقد هو سبب فشل متجر مزدحم مع ذلك.",
+        "ex_ar": "تدفّق النقد هو سبب إمكان فشل متجر مزدحم.",
         "section": "B2U13S5",
         "src": "open-profile-selection"
     },

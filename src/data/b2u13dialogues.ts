@@ -81,7 +81,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the rival on the corner, the competitor who has been there twelve years?",
-                "ar": "والمنافس عند الناصية، ذلك المنافس الذي هناك منذ اثني عشر عامًا؟"
+                "ar": "والمنافس عند الناصية، ذلك المنافس الموجود هناك منذ اثني عشر عامًا؟"
             },
             {
                 "who": "A",

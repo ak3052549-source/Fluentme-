@@ -294,7 +294,7 @@ export const B2U17 = [
         "pos": "اسم",
         "sense": "something useful that a place has",
         "ex_en": "Water is the resource this city has least of and spends fastest.",
-        "ex_ar": "الماء هو المورد الذي تملكه هذه المدينة أقل من غيره وتصرفه أسرع من غيره.",
+        "ex_ar": "الماء هو المورد الذي تملك منه هذه المدينة أقلّ ما تملك، وتصرفه أسرع من أي مورد آخر.",
         "section": "B2U17S4",
         "src": "open-profile-selection"
     },

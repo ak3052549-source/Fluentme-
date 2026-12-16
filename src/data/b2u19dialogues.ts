@@ -130,7 +130,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The book is the secondary source. These are the primary one, the letters originate in this building, and they are the authoritative record.",
-                "ar": "الكتاب مصدر ثانوي. وهذه هي الأولية، والخطابات تنشأ في هذا المبنى، وهي السجل المرجعي."
+                "ar": "الكتاب مصدر ثانوي. وهذه هي المصدر الأوّلي، والخطابات تنشأ في هذا المبنى، وهي السجل المرجعي."
             },
             {
                 "who": "A",
@@ -309,7 +309,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The editor wants it right. Those are not always the same hour.",
-                "ar": "المحرّر يريده صحيحًا. والساعتان ليستا دائمًا واحدة."
+                "ar": "المحرّر يريده صحيحًا. والساعتان ليستا دائمًا ساعة واحدة."
             },
             {
                 "who": "A",
@@ -329,7 +329,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Shorter, defensible, and quotable, which is the only reason anyone will read it, and the originality is in the sentence, not the figure.",
-                "ar": "أقصر وقابلة للدفاع وللاقتباس، وهذا السبب الوحيد لأن يقرأها أحد، والأصالة في الجملة لا في الرقم."
+                "ar": "أقصر وقابلة للدفاع وللاقتباس، وهذا السبب الوحيد في أن يقرأها أحد.، والأصالة في الجملة لا في الرقم."
             },
             {
                 "who": "A",

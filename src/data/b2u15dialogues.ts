@@ -16,7 +16,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The assembly is lighter than the second, every component is cheaper, and the seal is worse.",
-                "ar": "التجميع أخف من الثاني، وكل مكوّن أرخص، والحاجز أسوأ."
+                "ar": "التجميع أخف من الثاني، وكل مكوّن أرخص، والحشوة أسوأ."
             },
             {
                 "who": "A",
@@ -56,7 +56,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "From the cast. It is thin at that corner, and the damage started there.",
-                "ar": "من الصبّ. إنه رقيق في تلك الناصية، والضرر بدأ هناك."
+                "ar": "من الصبّ. إنه رقيق في تلك الزاوية، والضرر بدأ هناك."
             },
             {
                 "who": "A",
@@ -91,7 +91,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Build in a second seal on the next model. For this one, put in a rubber strip.",
-                "ar": "ابنِ حاجزًا ثانيًا في النموذج القادم. ولهذا، ضع شريط مطاط."
+                "ar": "ابنِ حاجزًا ثانيًا في النموذج القادم. ولهذا، ضع شريطًا مطاطيًا."
             },
             {
                 "who": "B",

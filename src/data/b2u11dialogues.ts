@@ -77,7 +77,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "We pushed back on that in March and you agreed to a fixed amount.",
-                "ar": "دفعنا بموقف مضاد تجاه ذلك في مارس ووافقتم على مبلغ ثابت."
+                "ar": "اعترضنا على ذلك في مارس ووافقتم على مبلغ ثابت."
             },
             {
                 "who": "B",
@@ -270,7 +270,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The penalty. It stays at one per cent a week.",
-                "ar": "الغرامة. تبقى واحدًا في المئة في الأسبوع."
+                "ar": "الغرامة تبقى عند واحد في المئة في الأسبوع."
             },
             {
                 "who": "C",
@@ -340,7 +340,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You sign, and I witness. The agreement is renewed in March either way.",
-                "ar": "أنت توقّع، وأنا أشهد. والاتفاق يجدّد في مارس على أي حال."
+                "ar": "أنت توقّع، وأنا أشهد. والاتفاق يُجدَّد في مارس على أي حال."
             }
         ]
     }

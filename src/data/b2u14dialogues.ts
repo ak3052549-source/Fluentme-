@@ -31,7 +31,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The glass is imported, and the transport went up with it, and the price of the jar will soar if the import price goes again.",
-                "ar": "الزجاج مستورد، والنقل ارتفع معه، وسعر البرطمان سيحلّق إن ارتفع سعر الاستيراد مرة أخرى."
+                "ar": "الزجاج مستورد، والنقل ارتفع معه، وسعر البرطمان سيرتفع بحدّة إن ارتفع سعر الاستيراد مرة أخرى."
             },
             {
                 "who": "A",
@@ -210,7 +210,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Move the canned goods down one shelf, and the jars go at eye level.",
-                "ar": "أنزل المعلبات رفًا واحدًا، والبرطمانات تذهب في مستوى النظر."
+                "ar": "أنزل المعلبات رفًا واحدًا، والبرطمانات تذهب على مستوى النظر."
             },
             {
                 "who": "C",

@@ -349,7 +349,7 @@ export const B2U12 = [
         "pos": "صفة",
         "sense": "having a lot of money",
         "ex_en": "The wealthy families in the street pay the same for water.",
-        "ex_ar": "العائلات الثرية في الشارع تدفع نفس ثمن الماء.",
+        "ex_ar": "العائلات الثرية في الشارع تدفع الثمن نفسه مقابل الماء.",
         "section": "B2U12S5",
         "src": "open-profile-selection"
     },

@@ -21,7 +21,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A little, and the door is stuck shut.",
-                "ar": "قليل، والباب عالق مغلقًا."
+                "ar": "قليل، والباب عالق ومغلق."
             },
             {
                 "who": "B",
@@ -210,7 +210,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The hotline is useless, and the app is worse, and neither of them is my fault.",
-                "ar": "الخط الساخن عديم الفائدة، والتطبيق أسوأ، ولا شيء منهما عيبًا عليّ."
+                "ar": "الخط الساخن عديم الفائدة، والتطبيق أسوأ، ولا شيء منهما عيبٌ عليّ."
             },
             {
                 "who": "A",

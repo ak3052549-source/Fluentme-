@@ -62,7 +62,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The more we cook at home, the less the food bill is, and it is more economical than the shop on the corner.",
-                "ar": "كلما طبخنا في البيت قلّت فاتورة الطعام، وهو أقتصد من متجر الناصية."
+                "ar": "كلما طبخنا في البيت قلّت فاتورة الطعام، وهو أقتصد من الدكان الذي على الناصية."
             },
             {
                 "who": "B",
@@ -151,7 +151,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "You paid the amount you saw, and two charges came after it.",
-                "ar": "سدّدت المبلغ الذي رأيته، وجاءت نفقتان بعده."
+                "ar": "سدّدت المبلغ الذي رأيته، وجاء خصمان بعده."
             },
             {
                 "who": "B",
@@ -191,7 +191,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "You can, and the interest goes down when you do, and the rise in the rate last year is why it matters.",
-                "ar": "يمكنك، والفوائد تنخفض حين تفعل، وارتفاع النسبة العام الماضي هو سبب أهميته."
+                "ar": "يمكنك، والفوائد تنخفض حين تفعل، وارتفاع النسبة العام الماضي هو سبب أهمية ذلك."
             },
             {
                 "who": "B",
@@ -260,7 +260,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The rent, the loan on the washing machine, and the pension I pay for my mother.",
-                "ar": "الإيجار، وقرض الغسالة، والمعاش الذي أدفعه لأمي."
+                "ar": "الإيجار، وقرض الغسالة، والمبلغ الشهري الذي أدفعه لأمي."
             },
             {
                 "who": "C",
@@ -270,7 +270,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is. The rest goes in small amounts and disappears, and the finance of it is a mystery to me.",
-                "ar": "نعم. والباقي يذهب بمبالغ صغيرة ويختفي، ومالية ذلك لغز بالنسبة لي."
+                "ar": "نعم. والباقي يذهب بمبالغ صغيرة ويختفي، ولا أفهم كيف تُدار أموره المالية."
             },
             {
                 "who": "C",
@@ -335,7 +335,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "A pot at home is a start, but it does not grow, and the financial advice she has been given is a pot.",
-                "ar": "الحصّالة في البيت بداية، لكنها لا تنمو، والنصيحة المالية التي أُعطيت هي حصّالة."
+                "ar": "الحصّالة في البيت بداية، لكنها لا تنمو، والنصيحة المالية التي أُعطيتها هي حصّالة."
             },
             {
                 "who": "A",
