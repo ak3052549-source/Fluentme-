@@ -334,7 +334,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I will text her now. And I will tell Dina before she hears it from the hallway.",
-                "ar": "سأراسلها الآن. وسأخبر دينا قبل سماعها لها في الممر."
+                "ar": "سأراسلها الآن. وسأخبر دينا قبل أن تسمعها في الممر."
             },
             {
                 "who": "A",

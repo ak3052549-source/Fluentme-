@@ -62,7 +62,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Every movement has a variation, and I will show it before you need it.",
-                "ar": "لكل حركة تنويع، وسأُريه قبل أن تحتاجيه."
+                "ar": "لكل حركة تنويع، وسأُريه قبل أن تحتاجه."
             },
             {
                 "who": "B",

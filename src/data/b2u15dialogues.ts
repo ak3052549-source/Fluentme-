@@ -170,7 +170,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Then write it in the manual before the next unit goes out.",
-                "ar": "إذن اكتبه في الدليل قبل خروج الوحدة القادمة."
+                "ar": "إذن اكتبه في الدليل قبل أن تخرج الوحدة القادمة."
             },
             {
                 "who": "A",

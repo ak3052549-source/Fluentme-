@@ -136,7 +136,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "A setback is when the mobility goes backwards. Yours went from forty degrees to sixty.",
-                "ar": "الانتكاسة رجوع الحركة إلى الوراء. حركتك انتقلت من أربعين درجة إلى ستين."
+                "ar": "الانتكاسة أن ترجع الحركة إلى الوراء. حركتك انتقلت من أربعين درجة إلى ستين."
             },
             {
                 "who": "A",

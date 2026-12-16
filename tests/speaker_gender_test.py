@@ -71,15 +71,43 @@ MASC_ADDRESS = re.compile(
     PREFIX + r'(?:أنتَ|كنتَ|أصبحتَ|صرتَ|ظننتَ|درّستَ|أردتَ|قلتَ|فعلتَ|وعدتَ|عدتَ|عملتَ|كتبتَ|'
     r'أخذتَ|ذهبتَ|فهمتَ|قصدتَ|جعلتَ|غششتَ|ألقيتَ|رسمتَ|تعلّمتَ|عرفتَ|رأيتَ|'
     r'لديكَ|عليكَ|إليكَ|معكَ|بكَ|منكَ|عنكَ|لكَ|عندكَ|وحدكَ|أمامكَ|خلفكَ|بجانبكَ)(?=\s|$|[.,!؟?":;،؛])'
-    r'|(?:^|\s)[وفلب]?أنت(?!ِ)(?=\s+(?![^\s]*ين\b|[^\s]*ي\b))'
-    r'|(?:^|\s)أن\s+ت(?!لك|لكم|لكن)[\u0621-\u064A]*(?<!ي)(?=\s|$|[.,!؟?":;،؛])'
-    r'|(?:^|\s)(?:اتصل|اكتب|اقرأ|اسمع|استمع|خذ|دع|قل|ساعد|راجع|حدّد|ابدأ|انظر|'
-    r'تعال|ركّز|حاول|تأكّد|اشرح|أعط|ضع|اجلس|اسأل|سجّل|قارن|اختر)(?=\s|$|[.,!؟?":;،؛])')
+    r'|(?:^|\s)[وفلب]?أنت(?!ِ)(?=\s+(?![^\s]*ين(?:ه|ها|هما|هم|هن|ك|كما|كم|كن|نا|ني)?\b|[^\s]*ي\b))'
+    r'|(?:^|\s)(?:اتصل|اكتب|اقرأ|اسمع|استمع|خذ|دع|قل|حدّد|ابدأ|انظر|'
+    r'تعال|ركّز|تأكّد|اشرح|أعط|ضع|اجلس|اسأل|سجّل|اختر)(?=\s|$|[.,!?":;،؛])')
+
+# "أن + imperfect" is not evidence of address, and the first version of this check
+# treated it as masculine. Unvocalized Arabic writes "you (a man) do" and "she does"
+# identically after أن - both أن تفعل - so a bare imperfect there says nothing about
+# who is being addressed. Eleven lines were flagged on that reading in the sixth
+# read; every one of them was correct Arabic, and the fault was this rule, not the
+# lines. The rule is gone. What remains for أن is the case that is unambiguous: a
+# feminine ending (أن تفعلي, أن تغفريها, أن تعيديه), which is read as feminine.
+#
+# What the check therefore cannot see, written here rather than papered over with a
+# rule that guesses: a masculine address in the bare form ("أريدك أن تكتب"), and a
+# feminine one in the subjunctive ("أن تحتاجيه"), because the subjunctive drops the
+# ن and leaves a final ي that is also the third radical of a defective verb
+# ("أن تعني الرسالة" is the email meaning, not address). Both were read by hand in
+# the sixth read: the subjunctive case was found wrong and fixed at D186.11.
+AN_IMPERFECT = re.compile(r'(?:^|\s)أن\s+ت(?!لك|لكم|لكن)([\u0621-\u064A]+)(?=\s|$|[.,!?":;،؛])')
+# Only ـين is unambiguous. A bare final ي after أن is just as often the verb's own
+# radical - أن تعني الرسالة is "the email means", not address - so the rule reads
+# the ending that only a woman's address produces.
+FEM_SUFFIX = re.compile(r'[\u0621-\u064A]*ين(?:ه|ها|هما|هم|هن|ك|كما|كم|كن|نا|ني)?$')
+
+
+def feminine_after_an(text):
+    """True when an "أن + imperfect" carries the feminine ending."""
+    for m in AN_IMPERFECT.finditer(text or ''):
+        if FEM_SUFFIX.match(m.group(1)):
+            return True
+    return False
+
 
 # First-person descriptions: "I am <feminine adjective>". A speaker cannot be
 # wrong about this, so it outranks everything said to them.
 SELF_FEM = re.compile(r'(?:^|\s)(?:أكون|أنا|أبقى|أصبحت|كنت|صرت|أشعر بأنني|أعرف نفسي|لأنني|أنني|إنني)\s+\S*ة'
-                      r'(?=\s|$|[.,!؟?":;،؛])')
+                      r'(?=\s|$|[.,!?":;،؛])')
 
 
 def payload(path):
@@ -140,7 +168,8 @@ def main():
                 checked += 1
                 other = [s for s in speakers if s != w][0]
                 g = gender.get(other)
-                fem, masc = bool(FEM_ADDRESS.search(ar)), bool(MASC_ADDRESS.search(ar))
+                fem = bool(FEM_ADDRESS.search(ar)) or feminine_after_an(ar)
+                masc = bool(MASC_ADDRESS.search(ar))
                 if fem or masc:
                     evidence[other] += 1
                 loc = ('%s' % d['id'], '%d' % i)

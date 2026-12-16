@@ -74,7 +74,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Yes. I'll check the room's availability before you both go up.",
-                "ar": "نعم. سأتحقّق من توفّر القاعة قبل صعودكما."
+                "ar": "نعم. سأتحقّق من توفّر القاعة قبل أن تصعدا."
             },
             {
                 "who": "A",
@@ -362,7 +362,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Yes. But there's one implication: you'll need to bring it back before we close.",
-                "ar": "نعم، لكن يترتّب على ذلك إعادتك له قبل أن نغلق."
+                "ar": "نعم، لكن يترتّب على ذلك أن تعيديه قبل أن نغلق."
             },
             {
                 "who": "A",
