@@ -315,7 +315,7 @@ export const B2U14 = [
         "en": "crop",
         "pos": "اسم",
         "sense": "the plants grown in one season",
-        "ex_en": "The crop was good and the price was bad, which is the usual pair.",
+        "ex_en": "The crop was good and the price was bad, as usual.",
         "ex_ar": "كان المحصول جيدًا والسعر سيئًا، وهذا ما يحدث عادة.",
         "section": "B2U14S5",
         "src": "open-profile-selection"

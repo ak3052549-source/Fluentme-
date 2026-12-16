@@ -205,7 +205,7 @@ export const B2U16 = [
         "en": "download",
         "pos": "اسم",
         "sense": "the act of copying a file to your device",
-        "ex_en": "The download is sixty megabytes, and the connection here is slow.",
+        "ex_en": "The download took four minutes on this connection.",
         "ex_ar": "التنزيل ستون ميغابايت، والاتصال هنا بطيء.",
         "section": "B2U16S3",
         "src": "open-profile-selection"

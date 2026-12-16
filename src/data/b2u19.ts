@@ -315,7 +315,7 @@ export const B2U19 = [
         "en": "authoritative",
         "pos": "صفة",
         "sense": "worth trusting because of who wrote it",
-        "ex_en": "An authoritative source is one you trust because of who wrote it, not because of what it says.",
+        "ex_en": "The manual is authoritative because the ministry wrote it, and it is still wrong about the third step.",
         "ex_ar": "المصدر الموثوق به هو الذي تثق به بسبب من كتبه، لا بسبب ما يقوله.",
         "section": "B2U19S5",
         "src": "open-profile-selection"

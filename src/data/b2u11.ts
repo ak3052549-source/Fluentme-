@@ -50,7 +50,7 @@ export const B2U11 = [
         "unit": "B2U11",
         "en": "interest",
         "pos": "فعل",
-        "sense": "want to buy or take part",
+        "sense": "to make someone want to know or take part",
         "ex_en": "The smaller order interests two suppliers.",
         "ex_ar": "مورّدان يهتمان بالطلب الأصغر.",
         "section": "B2U11S1",

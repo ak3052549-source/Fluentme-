@@ -586,7 +586,7 @@
         },
         {
             "file": "public/wordaudio/B2U16S-19-sentence.mp3",
-            "text": "The download is sixty megabytes, and the connection here is slow.",
+            "text": "The download took four minutes on this connection.",
             "voice": "af_heart"
         },
         {

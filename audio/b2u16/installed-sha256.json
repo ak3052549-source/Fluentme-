@@ -735,179 +735,179 @@
   "text": "the word is incident"
  },
  "B2U16S-1-sentence.mp3": {
-  "bytes": 60648,
-  "key": "a325b796848308df2ebf30455af2f93a",
-  "sha256": "325e63ad8b16ccd87eb6f0deee3e6d8541b25d90efd54472b5501f365655b66c",
+  "bytes": 61484,
+  "key": "c0a8da58cf51d6e7917fd5ee2a94c5fe",
+  "sha256": "dcb8f514f192b5cd4c88b7d513593d4f7fceb094d7e1ef7d93ca248757e05f57",
   "slot": "sentence",
-  "text": "We release on Thursday at nine, and the note goes out an hour before"
+  "text": "We release on Thursday at nine, and the note goes out an hour before."
  },
  "B2U16S-10-sentence.mp3": {
-  "bytes": 48945,
-  "key": "51ae25b9ee7c471161c8f869f03a90f3",
-  "sha256": "1375b143acaa3210bff8247a72038353ff72c76894d9e5c7a0d6af74825437e5",
+  "bytes": 49363,
+  "key": "26764576239d59d86d2a3013dd1183d5",
+  "sha256": "1391fce80d219d935b1b9a186f4e18e380a54200ba75565d117b3817eeedbf16",
   "slot": "sentence",
-  "text": "The warning came three days early and we read it as noise"
+  "text": "The warning came three days early and we read it as noise."
  },
  "B2U16S-11-sentence.mp3": {
-  "bytes": 53124,
-  "key": "510782d6cde475de7703d4dcf93cb717",
-  "sha256": "9a982688d6aa2582d94dfbcf075c880d4fb62040bab9089ce0f112033e6c07ce",
+  "bytes": 52706,
+  "key": "88184d87f52705c9b2996336b90e2faa",
+  "sha256": "5410bb3ea583db1a5ad16189610bc6b991e2d16fcc6b99c32692622cc19475b5",
   "slot": "sentence",
-  "text": "Alert the support team before the users write, not after"
+  "text": "Alert the support team before the users write, not after."
  },
  "B2U16S-12-sentence.mp3": {
-  "bytes": 63991,
-  "key": "95b1710f470628dce75cb9f637290abc",
-  "sha256": "e5d188d708367233d3b8e8fcf2e264d84f094bd0627d923aea0c50243f576502",
+  "bytes": 63155,
+  "key": "d70e88be1abbea0492d820cb97b2d4e8",
+  "sha256": "85a333a8c8adea55a64968a2829c97225393bec9d315c2c77a4f39d4d4ed3b9d",
   "slot": "sentence",
-  "text": "One critical fault stops the release, and eleven small ones do not"
+  "text": "One critical fault stops the release, and eleven small ones do not."
  },
  "B2U16S-13-sentence.mp3": {
-  "bytes": 43093,
-  "key": "84f3cd394bee9b35cdf14fd1ab0b2efc",
-  "sha256": "9eef825451ffc4f63629a04bdfefe4bf19055428abd8e4080a8d9efbdcf30361",
+  "bytes": 44765,
+  "key": "c319794272341fae743aa22eb6da4c0e",
+  "sha256": "5a157ffe6e20699a6a196880a3db565155efae52318aa40de1e58f17f14725db",
   "slot": "sentence",
-  "text": "We monitor the queue for an hour after every release"
+  "text": "We monitor the queue for an hour after every release."
  },
  "B2U16S-14-sentence.mp3": {
-  "bytes": 53960,
-  "key": "f5ce50d89a439de7ee31bbfa4e576bd1",
-  "sha256": "c058338290caee869afd2663c28ffc7daaea10bc9f1fa54cdabf882fbece3af3",
+  "bytes": 53542,
+  "key": "3f700713eb062be8e0d160f00ad3edab",
+  "sha256": "f6588c60a1eb13ac588096aea9e1a2f54492d7689e41b96c6c7a4e13fa46208c",
   "slot": "sentence",
-  "text": "The server in Cairo is the one that carries the morning load"
+  "text": "The server in Cairo is the one that carries the morning load."
  },
  "B2U16S-15-sentence.mp3": {
-  "bytes": 56050,
-  "key": "5b0c0e8213f169103d1be7029ace1297",
-  "sha256": "3a48290f53c09ff29f39a0207dc35b9a63ce93d2b4e66ec72c60e1b36b391b94",
+  "bytes": 57304,
+  "key": "b954b5575892dc6402e3631fefa7a2f7",
+  "sha256": "06edbf9d434049256ae4efc74f36211bb8e92ea54e18d908e798a038351c2da2",
   "slot": "sentence",
-  "text": "The network at the office drops for a second at nine every day"
+  "text": "The network at the office drops for a second at nine every day."
  },
  "B2U16S-16-sentence.mp3": {
   "bytes": 53124,
-  "key": "0da1b05835f0cb77afbf772c6e8d43f9",
-  "sha256": "f442dfa2743329d70ec89862901e8b58ca35766965bf01ad7f4ac43a8df01b37",
+  "key": "10ce8999cc955a81127bd4e16d2d1482",
+  "sha256": "49b1205a466871f86df2054fa1924f4992243b8bdc2811cd3dacffd1292f16c3",
   "slot": "sentence",
-  "text": "The old browser is the reason half the complaints exist"
+  "text": "The old browser is the reason half the complaints exist."
  },
  "B2U16S-17-sentence.mp3": {
-  "bytes": 44347,
-  "key": "acd59054b0e2889e5c39f46e3eb3d946",
-  "sha256": "83eebdac229d830ee24b8bfa2b05c84b53dc4de7cd44031350d5b61ba47fee14",
+  "bytes": 44765,
+  "key": "3a00d84a6bf2206e18aaf84ad494bbe2",
+  "sha256": "c9679ae6abf22231f81036b9cffcbf5a998b16c06b13726a3d567902c428175a",
   "slot": "sentence",
-  "text": "The hardware is new; the software is four years old"
+  "text": "The hardware is new; the software is four years old."
  },
  "B2U16S-18-sentence.mp3": {
   "bytes": 66081,
-  "key": "62f981ad1be41787e7a35a7bd2b64388",
-  "sha256": "4f99777aee393cf5c7411e5a61cdde790dfe1f28b860844dd005f5e1e99cd06f",
+  "key": "e6c82a4f8393b6192fa71cd7aa5cc94e",
+  "sha256": "16113be413f0e5436a32485d7f27ea75a42d1e2df7f373013e2f32d4614304ff",
   "slot": "sentence",
-  "text": "The icon moved two pixels and three people wrote to ask where it went"
+  "text": "The icon moved two pixels and three people wrote to ask where it went."
  },
  "B2U16S-19-sentence.mp3": {
-  "bytes": 58140,
-  "key": "1ddd4f270099c4f841c657970006b6f3",
-  "sha256": "ffc730cceb2216dc26539e6e670a634b334de7f753f1222b06ff7a8520dd3f1c",
+  "bytes": 37242,
+  "key": "e257d5847d1d1a2d42555d86c43a7cb2",
+  "sha256": "86ee1fef8e8fdc855673484944f4e22334845474d186faef5cab8df551ab0440",
   "slot": "sentence",
-  "text": "The download is sixty megabytes, and the connection here is slow"
+  "text": "The download took four minutes on this connection."
  },
  "B2U16S-2-sentence.mp3": {
   "bytes": 76948,
-  "key": "7c33499e09bf15e3524386116943991c",
-  "sha256": "f1f88993d5780bc3e0195d8e8622d6b6873308f87dbbc069c4a104d36f548196",
+  "key": "08596b0dfedce61b0547d85033534dba",
+  "sha256": "33d97c23c20c8f2ebcdc1308e9d24200749afb9937d16d224cfb7073881137f4",
   "slot": "sentence",
-  "text": "The application is used by forty people, and thirty of them are on the old version"
+  "text": "The application is used by forty people, and thirty of them are on the old version."
  },
  "B2U16S-20-sentence.mp3": {
-  "bytes": 53124,
-  "key": "57b1ebce6be776c3ef9ea759331a0c79",
-  "sha256": "42c131e95a542557b86bca2448408365214914e631a72d0e0922f7c9b5e433f0",
+  "bytes": 53542,
+  "key": "420e203afe2168530c9da8bb1ac3fc4e",
+  "sha256": "2d5fd4d79bc87ab01c3cad10ad4a076ff53478b93b78f6d2c2431cb2a4deae65",
   "slot": "sentence",
-  "text": "Upload the file before you close the form, or it is lost"
+  "text": "Upload the file before you close the form, or it is lost."
  },
  "B2U16S-21-sentence.mp3": {
-  "bytes": 57304,
-  "key": "f5f59838caa72ba014f792e8c6caa6b2",
-  "sha256": "e51a021ee6268795386ed5c39751f7f21c85c55db5a60c77a3e311833b8f2977",
+  "bytes": 58558,
+  "key": "338afde0e2a4c42b82230db5b9a95dba",
+  "sha256": "e0407a4767714c076fe544eb00fb5c673dc07c27e560f3006e8388f42075d123",
   "slot": "sentence",
-  "text": "We restore from the copy at midnight, and we lose the morning only"
+  "text": "We restore from the copy at midnight, and we lose the morning only."
  },
  "B2U16S-22-sentence.mp3": {
-  "bytes": 59394,
-  "key": "c252eb96a4baa8cc97e39ee498d8664c",
-  "sha256": "a397020ba331caba0eed456c6d443db35c31491476df720d1e1c14d42d0daa7a",
+  "bytes": 61484,
+  "key": "8e745074f90f3fa6458770a891a58d27",
+  "sha256": "3c71c3713195d301c8df1e7d69f766b6ce9a6a4bbe90f6021a122a00b9c52313",
   "slot": "sentence",
-  "text": "Two of the five faults were resolved before the release, and three were not"
+  "text": "Two of the five faults were resolved before the release, and three were not."
  },
  "B2U16S-23-sentence.mp3": {
-  "bytes": 57304,
-  "key": "84f1c28c48501ea08b72b6ac4587d80a",
-  "sha256": "cfedb5b6ed9d7ff542e674c6818dea3cfe8a35b713a2fcb0a183f70650f8e9b6",
+  "bytes": 58976,
+  "key": "0f9f1ffa2bdcc2aef9a1e3974e9003ea",
+  "sha256": "9676095fea5ec0441ce77cdee2739db1a2be704caba57a85e1adbde9dd2d05b4",
   "slot": "sentence",
-  "text": "The old page is not secure, and the browser says so in red"
+  "text": "The old page is not secure, and the browser says so in red."
  },
  "B2U16S-24-sentence.mp3": {
-  "bytes": 56050,
-  "key": "3f5c2f1bbf163e01fcb6b35bf3f576a9",
-  "sha256": "84f4748870c73e13208189adaa81767c88f03b1a503a65771aa43070165c38bc",
+  "bytes": 55632,
+  "key": "5cbeb3a0639d9d18cc1bf570a363a05b",
+  "sha256": "f9a570ffd3890887171e774e272b463586e28a02fbd9adb9f1a7f45945bf64a9",
   "slot": "sentence",
-  "text": "The form is accessible now: it works with a keyboard alone"
+  "text": "The form is accessible now: it works with a keyboard alone."
  },
  "B2U16S-25-sentence.mp3": {
-  "bytes": 59394,
-  "key": "7a495561435d162aa3b1f94f44c79551",
-  "sha256": "6b53c324c1888fdddd3633c63c5840e2adf3971c308f9236c6e34f8ceef420f9",
+  "bytes": 62737,
+  "key": "cc6d72bfd2859214a787bdc41a9e50c6",
+  "sha256": "e8823b20ed03f008b18e1b3c97d04df14c76c529d03b00642b299259d3b6382f",
   "slot": "sentence",
-  "text": "The new version is compatible with everything except the oldest phone"
+  "text": "The new version is compatible with everything except the oldest phone."
  },
  "B2U16S-26-sentence.mp3": {
   "bytes": 51453,
-  "key": "176ac749cf077a26dc5835c5c0647358",
-  "sha256": "425768844eb3a22c3af86735409e3cefc453b6ed783c3bb1768dd9d715656951",
+  "key": "7a77dd3414678a6306ad4d25dc3023fc",
+  "sha256": "0cd875d9c291c676e4ed29f8620b08049206c7c2708acc4ce8dee3dbeb32ef15",
   "slot": "sentence",
-  "text": "Stability matters more than the two features we are adding"
+  "text": "Stability matters more than the two features we are adding."
  },
  "B2U16S-27-sentence.mp3": {
-  "bytes": 58140,
-  "key": "b76ce711100bd0638679403b165b51fb",
-  "sha256": "c7660de95a74658fa06bc97bced01236f183dff28faec5f04ce694f697e1602c",
+  "bytes": 58558,
+  "key": "30fbd826129a7c4cf878b8ab29a6857d",
+  "sha256": "53a502c4090fa28c898738aa00673c9845cba9cef248b970b65ae71d7bce1dbb",
   "slot": "sentence",
-  "text": "The sprint is two weeks, and the release lands on the last day of it"
+  "text": "The sprint is two weeks, and the release lands on the last day of it."
  },
  "B2U16S-28-sentence.mp3": {
-  "bytes": 49363,
-  "key": "ec66f1d23e65e8c37e3153b8c2ed29c2",
-  "sha256": "b53cd46943b1e6b16614d77ee0a8ad6cafd7a3f971fef2e1e17e49de8d97de10",
+  "bytes": 50617,
+  "key": "4dcd282aae2ca241a78ee6fce3d2422a",
+  "sha256": "0a0fc33bdd5842a52f688abc718e1e5c8fa071d156db7e8b6c1bc1805e984fbf",
   "slot": "sentence",
-  "text": "Adoption was slow for a month and then doubled in a week"
+  "text": "Adoption was slow for a month and then doubled in a week."
  },
  "B2U16S-29-sentence.mp3": {
-  "bytes": 44347,
-  "key": "cd57483decca2c09edb1d354573b15ec",
-  "sha256": "598ff34383552ad712ab6dfc3164fa7535427850d032cdcbd172d092dc550124",
+  "bytes": 44765,
+  "key": "465b7108d5a1e0c92744ab8ea6e64f11",
+  "sha256": "5398fd990d0c52b822fb4764ee4ff152dc23d08e303b272de647152e81852205",
   "slot": "sentence",
-  "text": "The fix is permanent, and the workaround was not"
+  "text": "The fix is permanent, and the workaround was not."
  },
  "B2U16S-3-sentence.mp3": {
   "bytes": 55214,
-  "key": "46e330fe0e69a6383dd7f8fb43ec5f7f",
-  "sha256": "6a13532e76371325feb2a885706d80affedba93bcfa190b835623cfb2a747499",
+  "key": "a265f1d2d05a6a22a6aac7be297c7f10",
+  "sha256": "107d2487c9c64fbef426476e43a34d88bd6ec985355f9a0e275baf47704d02bc",
   "slot": "sentence",
-  "text": "The data is copied first, and the copy is what we test on"
+  "text": "The data is copied first, and the copy is what we test on."
  },
  "B2U16S-30-sentence.mp3": {
-  "bytes": 55632,
-  "key": "f1b400dc47122efcd6d9090642d56c90",
-  "sha256": "e50afdad42aa5d59a01d5ced1b7e2fe1c1046dca9b71f820366c069ddbf90300",
+  "bytes": 56050,
+  "key": "0473dc1dd35848ee939861c6f4ae6bb3",
+  "sha256": "31b383a4a5bc8bf851d278a91daa557b70f71685342c0cf9bd82438fd2258c65",
   "slot": "sentence",
-  "text": "Privacy is the reason the data stays on the local server"
+  "text": "Privacy is the reason the data stays on the local server."
  },
  "B2U16S-31-sentence.mp3": {
-  "bytes": 61484,
-  "key": "602158d8a45b92c538fa3c88300df5e5",
-  "sha256": "f77a59e535b0adf7196ccbcbf655a58a8b21e01923cf9833b9ce86b00783dfb7",
+  "bytes": 61902,
+  "key": "5c698ed9c3088f096fac5fb9c2ff6f20",
+  "sha256": "5e3d2c66acaae50304ca95c5d612c62fb086ca6504976e6b868031be065553cd",
   "slot": "sentence",
-  "text": "We speed up the check by running it on the copy, not on the live data"
+  "text": "We speed up the check by running it on the copy, not on the live data."
  },
  "B2U16S-32-sentence.mp3": {
   "bytes": 75694,
@@ -918,65 +918,65 @@
  },
  "B2U16S-33-sentence.mp3": {
   "bytes": 58976,
-  "key": "d8a616fa0b6463d290f020ecf247588a",
-  "sha256": "b2873367993e364c9b84ce248314240b8d436cf592816d0af4060533b62e1b7a",
+  "key": "27f4ff0ded7ee6b606b3077d7f12d96a",
+  "sha256": "d7b36f908aaac423a7e094ffdfba1f7d5d60d894c894e898158320b7e1108cf1",
   "slot": "sentence",
-  "text": "We roll out to ten per cent first, and to everyone on Friday"
+  "text": "We roll out to ten per cent first, and to everyone on Friday."
  },
  "B2U16S-34-sentence.mp3": {
   "bytes": 47691,
-  "key": "aed5711f442be25590ebda93f4f5030b",
-  "sha256": "879628789248b04a0af1be60b7b2c7ce10425227a039e3a7e9d62befd2674a11",
+  "key": "6bb0e25de63321123e503f04ae6925cc",
+  "sha256": "791906c227d85483d6bcee57e2a5b5899cad06f695b4122b8e5b2edce6bf4e55",
   "slot": "sentence",
-  "text": "Look out for the old phones; that is where it crashes"
+  "text": "Look out for the old phones; that is where it crashes."
  },
  "B2U16S-35-sentence.mp3": {
-  "bytes": 59394,
-  "key": "f938a93386d0287272dfeb185e5b7720",
-  "sha256": "422b4d2eefcccf9182d213dea223d517584a66b6d11769b9e0d73d77055efcb3",
+  "bytes": 59812,
+  "key": "1ff64d1f3f03601e4c2a45130146f4db",
+  "sha256": "8a806983058c81ac01b520d4427e963c1a734d478694285822468eb3b06ff2bd",
   "slot": "sentence",
-  "text": "Bring in the support team on Wednesday, before the release, not after"
+  "text": "Bring in the support team on Wednesday, before the release, not after."
  },
  "B2U16S-4-sentence.mp3": {
-  "bytes": 59394,
-  "key": "bc8d98f2fa3822841734882c363d6618",
-  "sha256": "bee00e8d33ea9971d3346cc20720103075cdbbd1837abf7965cf793779c5bb89",
+  "bytes": 59812,
+  "key": "48fbadf93f9641f28640227b926a4f7a",
+  "sha256": "69ecd4e4eb770ae64c8f6a49e5c1f8b12b30674a174df612dd8d8140cf4ae83e",
   "slot": "sentence",
-  "text": "The database takes twenty minutes to copy and two hours to check"
+  "text": "The database takes twenty minutes to copy and two hours to check."
  },
  "B2U16S-5-sentence.mp3": {
-  "bytes": 58558,
-  "key": "97b5bfefec92447071c10b5964c3f797",
-  "sha256": "ce5470525e70c9a17b8426dad13009f72ab256ce16e362974152f1beef403ddf",
+  "bytes": 59812,
+  "key": "c5d88c933c60192711ec882c45d0fcbb",
+  "sha256": "cb21fcd4af67ac57a6b00595d9ce86a64f7f5d1865eed99eb7db44489594ec16",
   "slot": "sentence",
-  "text": "The migration runs once, and if it stops halfway we are blind"
+  "text": "The migration runs once, and if it stops halfway we are blind."
  },
  "B2U16S-6-sentence.mp3": {
   "bytes": 47691,
-  "key": "5c61e0fec4f70b5e8af68c105be44ba2",
-  "sha256": "34554d388a321891457470f0a5baa20a736359b36607a843e477e7deb5cb2af1",
+  "key": "5965291a73b86bec4ef9b4589abf4c0b",
+  "sha256": "ee4637df3cc6df099d8dd4d93736e6cdf7455dafee8bf6c3a852956896c2f1b9",
   "slot": "sentence",
-  "text": "The patch is two lines, and it took a week to approve"
+  "text": "The patch is two lines, and it took a week to approve."
  },
  "B2U16S-7-sentence.mp3": {
   "bytes": 63573,
-  "key": "3435440ef2dd44041b8f0ad01da8ab98",
-  "sha256": "8bd2987a3cfbf0fb9f502dc5c0dcc33727633cd133a62fc23ee6d25fe28da179",
+  "key": "dbddc468e568f1345fbf8af6f213ec5f",
+  "sha256": "3a22f2591f83fd348eeb803c2bc2de0bfeb7456a9855886f811b343d20988abc",
   "slot": "sentence",
-  "text": "The status page says green, and the status page is written by hand"
+  "text": "The status page says green, and the status page is written by hand."
  },
  "B2U16S-8-sentence.mp3": {
-  "bytes": 59394,
-  "key": "679743001d2fbae9abec3732ada5e672",
-  "sha256": "4a88828f24238a14ce517cd3a8936bce2dfb3a4923335eca6801e0644ce9aead",
+  "bytes": 59812,
+  "key": "6965cd31fd8c6d1c52bab92f5bc209a4",
+  "sha256": "18c1f868ddc35e4089f947ae647f768d02d4878917b9ea118345c0f014695b94",
   "slot": "sentence",
-  "text": "The crash happens only on the older phones, and only in the morning"
+  "text": "The crash happens only on the older phones, and only in the morning."
  },
  "B2U16S-9-sentence.mp3": {
-  "bytes": 53542,
-  "key": "9eb23f5aa71ce7acc0bfe59fa7e7372d",
-  "sha256": "0686f3a69ea6e26e7d6d4e9ecb7ec391c04c9488146e10d3c89609fe1e8630b5",
+  "bytes": 55632,
+  "key": "71f493e6189312f313cc0fd93284f5ec",
+  "sha256": "ccd45a0e02a2933d53963afd1510587712d5e1e48d853b28ca8afbc4ab381967",
   "slot": "sentence",
-  "text": "The incident lasted eleven minutes, and nobody outside knew"
+  "text": "The incident lasted eleven minutes, and nobody outside knew."
  }
 }

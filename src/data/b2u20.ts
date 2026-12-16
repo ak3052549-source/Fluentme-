@@ -193,7 +193,7 @@ export const B2U20 = [
         "unit": "B2U20",
         "en": "trustworthy",
         "pos": "صفة",
-        "sense": "worth that belief",
+        "sense": "honest enough that people can rely on what they say",
         "ex_en": "A trustworthy outlet names the person who told it.",
         "ex_ar": "الجهة الجديرة بالثقة تسمّي من أخبرها.",
         "section": "B2U20S3",

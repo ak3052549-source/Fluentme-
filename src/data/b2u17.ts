@@ -193,7 +193,7 @@ export const B2U17 = [
         "unit": "B2U17",
         "en": "olive",
         "pos": "اسم",
-        "sense": "the tree and fruit this region is known for",
+        "sense": "a small bitter fruit, or the tree that grows it",
         "ex_en": "The olive trees are older than the canal and need less water than wheat or barley.",
         "ex_ar": "أشجار الزيتون أقدم من الترعة وتحتاج ماءً أقل من القمح أو الشعير.",
         "section": "B2U17S3",

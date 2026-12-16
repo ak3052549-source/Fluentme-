@@ -17,7 +17,7 @@ export const B2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Engineers found a ___ that appears only in the units built after March.",
+        "prompt": "Engineers found a ___ that appears in every unit, because it is in the drawing.",
         "options": [
             "bolt",
             "flaw",
@@ -30,12 +30,12 @@ export const B2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "There is a ___ in the frame where it was bent during transport.",
+        "prompt": "There is a ___ in the frame that should be straight.",
         "options": [
             "pump",
             "gear",
             "twist",
-            "filter"
+            "bend"
         ],
         "answer": 2,
         "why": "A twist is a turn that should not be there, and here it is in the frame."
@@ -152,12 +152,12 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "In Listening 2, what does the inspector require before the next unit goes out?",
         "options": [
-            "The manual corrected.",
-            "The manual correcting.",
-            "A correction in the manual.",
-            "The manual, which corrected."
+            "A corrected manual before the next unit.",
+            "A new mould before the next unit ships.",
+            "A second seal fitted on every unit.",
+            "A week of tests on the motor first."
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "\"Then write it in the manual before the next unit goes out.\"",
         "listenIndex": 2
     },
