@@ -149,7 +149,7 @@ export const B2U1_EXAM = [
             "Room 21",
             "Room 22"
         ],
-        "answer": 3,
+        "answer": 2,
         "why": "\"Room 21 is free and your tutor is already there.\"",
         "listenIndex": 1
     },

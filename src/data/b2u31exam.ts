@@ -166,10 +166,10 @@ export const B2U31_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what does the instructor say two sessions a week is?",
         "options": [
-            "A failure.",
-            "A Tuesday.",
-            "The target.",
-            "A modification."
+            "A failure, twice over.",
+            "Two more than last month.",
+            "The target for the month.",
+            "A modification of the plan."
         ],
         "answer": 1,
         "why": "\"Two is not a failure. It is still two more than last month.\"",
