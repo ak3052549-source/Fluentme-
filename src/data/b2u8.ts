@@ -160,7 +160,7 @@ export const B2U8 = [
         "unit": "B2U8",
         "en": "screen",
         "pos": "فعل",
-        "sense": "show a film or pictures on a screen",
+        "sense": "to show a film or a programme to an audience",
         "ex_en": "We screen the short film at half past seven.",
         "ex_ar": "نعرض الفيلم القصير في السابعة والنصف.",
         "section": "B2U8S3",

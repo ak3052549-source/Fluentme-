@@ -44,6 +44,7 @@ for t in \
     listening_names_test \
     term_consistency_test \
     sense_comment_test \
+    sense_selfcontained_test \
     word_item_fresh_test \
     gloss_collision_test \
     schema_shape_test \

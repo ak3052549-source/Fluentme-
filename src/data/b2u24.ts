@@ -83,7 +83,7 @@ export const B2U24 = [
         "unit": "B2U24",
         "en": "wide",
         "pos": "صفة",
-        "sense": "wide enough, said of the same doorway",
+        "sense": "measuring a large distance from one side to the other",
         "ex_en": "The other entrance is wide, and it is the one the staff use.",
         "ex_ar": "المدخل الآخر واسع، وهو الذي يستخدمه العاملون.",
         "section": "B2U24S2",

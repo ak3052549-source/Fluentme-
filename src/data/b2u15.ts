@@ -171,7 +171,7 @@ export const B2U15 = [
         "unit": "B2U15",
         "en": "screw",
         "pos": "فعل",
-        "sense": "fasten with a screw",
+        "sense": "to fasten two things together with a metal pin you turn",
         "ex_en": "Screw the panel on last, after the cable is inside.",
         "ex_ar": "ثبّت اللوح أخيرًا، بعد أن يدخل الكابل.",
         "section": "B2U15S3",

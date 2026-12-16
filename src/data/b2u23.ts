@@ -259,7 +259,7 @@ export const B2U23 = [
         "unit": "B2U23",
         "en": "learning",
         "pos": "اسم",
-        "sense": "the process of learning a job by doing it",
+        "sense": "the process of gaining a skill by doing the work",
         "ex_en": "The learning happens in the second week, when nobody is watching.",
         "ex_ar": "التعلّم يحدث في الأسبوع الثاني، حين لا يراقب أحد.",
         "section": "B2U23S4",
