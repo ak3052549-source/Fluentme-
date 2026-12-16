@@ -1582,6 +1582,21 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
         { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\"" },
     ],
+    D186: [
+        { q: "In Listening 1, why does the warm-up come first?", options: ["So that the first movement is not the injury.", "So that the room is warm.", "So that the newcomers can arrive late.", "So that the music starts on time."], answer: 0, why: "\"Eight minutes of warm-up, so that the first movement is not the injury.\"" },
+        { q: "In Listening 1, what does the instructor say about correcting a newcomer?", options: ["Once properly beats five times loudly.", "She will correct her at every station.", "The mirror corrects her.", "Nobody corrects a newcomer."], answer: 0, why: "\"Once properly beats five times loudly.\"" },
+        { q: "In Listening 1, what does the music do?", options: ["It holds the rhythm when the counting stops.", "It marks the end of the class.", "It tells the room when to rest.", "It covers the instructor's voice."], answer: 0, why: "\"The music holds the rhythm when the counting stops, so that the room does not slow down.\"" },
+    ],
+    D187: [
+        { q: "In Listening 2, what does the instructor give Tarek for the second station?", options: ["A heavier weight.", "The modification.", "A longer rest.", "A different class."], answer: 1, why: "\"Then you take the modification on the second station.\"" },
+        { q: "In Listening 2, what does the instructor say about the grip?", options: ["It is stronger than the arm.", "It fails before the arm does.", "It should be as tight as possible.", "It does not matter on the second station."], answer: 1, why: "\"The grip fails before the arm does.\"" },
+        { q: "In Listening 2, which station does everybody skip?", options: ["The second.", "The fourth.", "The sixth.", "The first."], answer: 2, why: "\"The sixth station, and it is the one that does the work.\"" },
+    ],
+    D188: [
+        { q: "In Listening 3, how much longer is the circuit than last week?", options: ["Two more minutes.", "Four more minutes.", "The same.", "Ten more minutes."], answer: 0, why: "\"Two more minutes, so that the endurance has somewhere to go.\"" },
+        { q: "In Listening 3, what does the instructor say two sessions a week is?", options: ["A failure.", "A Tuesday.", "The target.", "A modification."], answer: 1, why: "\"Two is not a failure, it is a Tuesday.\"" },
+        { q: "In Listening 3, when is the core work done?", options: ["At the start.", "Between stations.", "At the end, when everybody wants to leave.", "Only in week one."], answer: 2, why: "\"Two minutes at the end, when everybody wants to leave, because that is when it counts.\"" },
+    ],
     D183: [
         { q: "In Listening 1, how many households were told about the scheme?", options: ["Nine.", "Forty.", "Four hundred.", "Three hundred and forty."], answer: 2, why: "\"Four hundred households, and nine of them turned up.\"" },
         { q: "In Listening 1, what is the scheme actually for?", options: ["A car park for the station and the road closed on Sundays.", "A new market hall.", "A library and a playground.", "A wider pavement only."], answer: 0, why: "\"A car park for the station, and the road closed on Sundays so the market can breathe.\"" },
@@ -1838,6 +1853,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D183: { a: 'هناء', b: 'طارق' },
     D184: { a: 'نادية', b: 'سلمى' },
     D185: { a: 'رامي', b: 'مريم' },
+    D186: { a: 'مريم', b: 'هناء' },
+    D187: { a: 'رامي', b: 'طارق' },
+    D188: { a: 'نادية', b: 'سلمى' },
     D169: { a: 'رامي', b: 'سلمى' },
     D170: { a: 'رامي', b: 'الموظّفة' },
     D123: { a: 'سلمى', b: 'يوسف' },

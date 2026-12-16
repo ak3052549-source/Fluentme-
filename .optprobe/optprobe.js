@@ -40173,6 +40173,978 @@ var B2U30_AR = {
 	"B2U30-34": "يحضر",
 	"B2U30-35": "ينتهي إلى"
 };
+// src/data/b2u31.ts
+var B2U31 = [
+	{
+		"id": "B2U31-1",
+		"unit": "B2U31",
+		"en": "fitness",
+		"pos": "اسم",
+		"sense": "the state of being able to do the work, and the industry built on it",
+		"ex_en": "Fitness is the only industry that sells you the thing you already own",
+		"ex_ar": "اللياقة هي الصناعة الوحيدة التي تبيعك ما تملكه أصلًا.",
+		"section": "B2U31S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-2",
+		"unit": "B2U31",
+		"en": "instructor",
+		"pos": "اسم",
+		"sense": "the person at the front who counts",
+		"ex_en": "The instructor counts out loud so that nobody has to think about the number",
+		"ex_ar": "يعدّ المدرّب بصوت عالٍ حتى لا يضطر أحد إلى التفكير في الرقم.",
+		"section": "B2U31S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-3",
+		"unit": "B2U31",
+		"en": "participant",
+		"pos": "اسم",
+		"sense": "one of the people in the room doing it",
+		"ex_en": "Every participant gets the same hour and a different result",
+		"ex_ar": "كل مشارك يحصل على الساعة نفسها والنتيجة مختلفة.",
+		"section": "B2U31S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-4",
+		"unit": "B2U31",
+		"en": "newcomer",
+		"pos": "اسم",
+		"sense": "the person in the second row who has never done this",
+		"ex_en": "The newcomer stands at the back and copies the person in front, which is how it has always been taught",
+		"ex_ar": "يقف القادم الجديد في الخلف ويقلّد من أمامه، وهكذا يُعلَّم هذا دائمًا.",
+		"section": "B2U31S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-5",
+		"unit": "B2U31",
+		"en": "count",
+		"pos": "فعل",
+		"sense": "to say the numbers so the room moves together",
+		"ex_en": "I count four up and four down, and the room does the same thing at the same time",
+		"ex_ar": "أعدّ أربعة صعودًا وأربعة هبوطًا، وتفعل القاعة الشيء نفسه في اللحظة نفسها.",
+		"section": "B2U31S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-6",
+		"unit": "B2U31",
+		"en": "aerobics",
+		"pos": "اسم",
+		"sense": "the class with music and a floor and no equipment",
+		"ex_en": "Aerobics filled the hall in 1985 and fills it again on Tuesdays",
+		"ex_ar": "ملأت التمارين الإيقاعية القاعة عام 1985 وتملؤها ثانية أيام الثلاثاء.",
+		"section": "B2U31S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-7",
+		"unit": "B2U31",
+		"en": "yoga",
+		"pos": "اسم",
+		"sense": "the practice of holding a position and breathing",
+		"ex_en": "Yoga is the only class where the quiet minute is part of the exercise",
+		"ex_ar": "اليوغا الصف الوحيد الذي تكون فيه الدقيقة الصامتة جزءًا من التمرين.",
+		"section": "B2U31S1",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-8",
+		"unit": "B2U31",
+		"en": "demonstrate",
+		"pos": "فعل",
+		"sense": "to show it with your own body before they try",
+		"ex_en": "Demonstrate it once facing them, then once facing the mirror, so that both hands are seen",
+		"ex_ar": "وضّحها مرة مقابلًا لهم، ثم مرة مقابل المرآة، حتى تُرى اليدان.",
+		"section": "B2U31S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-9",
+		"unit": "B2U31",
+		"en": "sequence",
+		"pos": "اسم",
+		"sense": "the order the movements come in",
+		"ex_en": "The sequence matters more than the movement: the same four things in the wrong order hurt",
+		"ex_ar": "التسلسل أهم من الحركة: الأشياء الأربعة نفسها بترتيب خاطئ تؤذي.",
+		"section": "B2U31S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-10",
+		"unit": "B2U31",
+		"en": "intermediate",
+		"pos": "صفة",
+		"sense": "between the beginner class and the hard one",
+		"ex_en": "The intermediate class is where people arrive able and leave humble",
+		"ex_ar": "الصف المتوسط هو حيث يصل الناس قادرين ويخرجون متواضعين.",
+		"section": "B2U31S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-11",
+		"unit": "B2U31",
+		"en": "level",
+		"pos": "اسم",
+		"sense": "how hard the session is, in words rather than numbers",
+		"ex_en": "The level is written on the door, and the door is the only honest advertisement",
+		"ex_ar": "المستوى مكتوب على الباب، والباب هو الإعلان الصادق الوحيد.",
+		"section": "B2U31S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-12",
+		"unit": "B2U31",
+		"en": "stopwatch",
+		"pos": "اسم",
+		"sense": "the clock in your hand that decides the rest",
+		"ex_en": "The stopwatch decides the rest, not the faces in the room",
+		"ex_ar": "ساعة الإيقاف تقرّر الراحة، لا الوجوه في القاعة.",
+		"section": "B2U31S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-13",
+		"unit": "B2U31",
+		"en": "combination",
+		"pos": "اسم",
+		"sense": "two movements joined into one",
+		"ex_en": "The combination is two movements that were taught separately and now happen together",
+		"ex_ar": "التركيب حركتان عُلّمتا منفصلتين وتحدثان الآن معًا.",
+		"section": "B2U31S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-14",
+		"unit": "B2U31",
+		"en": "modification",
+		"pos": "اسم",
+		"sense": "the easier version of the same movement",
+		"ex_en": "Every movement has a modification, and the room is told about it before it is needed",
+		"ex_ar": "لكل حركة نسخة مخففة، وتُذكر للقاعة قبل أن تُحتاج.",
+		"section": "B2U31S2",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-15",
+		"unit": "B2U31",
+		"en": "circuit",
+		"pos": "اسم",
+		"sense": "the ring of stations you go round twice",
+		"ex_en": "The circuit has six stations and the sixth is always the one people skip",
+		"ex_ar": "للدائرة ست محطات، والسادسة هي التي يتخطاها الناس دائمًا.",
+		"section": "B2U31S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-16",
+		"unit": "B2U31",
+		"en": "endurance",
+		"pos": "اسم",
+		"sense": "how long you can keep going, not how hard",
+		"ex_en": "Endurance is built in the minutes nobody enjoys",
+		"ex_ar": "التحمّل يُبنى في الدقائق التي لا يستمتع بها أحد.",
+		"section": "B2U31S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-17",
+		"unit": "B2U31",
+		"en": "core",
+		"pos": "اسم",
+		"sense": "the middle of the body that holds the rest",
+		"ex_en": "The core does the work in every movement that looks like an arm movement",
+		"ex_ar": "عضلات الوسط تقوم بالعمل في كل حركة تبدو حركة ذراع.",
+		"section": "B2U31S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-18",
+		"unit": "B2U31",
+		"en": "pulse",
+		"pos": "اسم",
+		"sense": "the count you take at the wrist to know the effort",
+		"ex_en": "Take the pulse at the wrist, not at the throat, so that the neck stays free",
+		"ex_ar": "خذ النبض عند الرسغ لا عند الحلق، حتى يبقى العنق حرًّا.",
+		"section": "B2U31S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-19",
+		"unit": "B2U31",
+		"en": "motivate",
+		"pos": "فعل",
+		"sense": "to give someone a reason to come back on Thursday",
+		"ex_en": "You cannot motivate a room you have not counted",
+		"ex_ar": "لا يمكنك تحفيز قاعة لم تعدّها.",
+		"section": "B2U31S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-20",
+		"unit": "B2U31",
+		"en": "grip",
+		"pos": "اسم",
+		"sense": "how the hand holds it, and the first thing to fail",
+		"ex_en": "The grip fails before the arm does, which is why the weight is lighter than it looks",
+		"ex_ar": "القبضة تضعف قبل الذراع، ولهذا الوزن أخف مما يبدو.",
+		"section": "B2U31S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-21",
+		"unit": "B2U31",
+		"en": "variation",
+		"pos": "اسم",
+		"sense": "the same movement with one thing changed",
+		"ex_en": "A variation is not a new exercise; it is the same one with one decision changed",
+		"ex_ar": "التنويع ليس تمرينًا جديدًا؛ إنه التمرين نفسه مع تغيير قرار واحد.",
+		"section": "B2U31S3",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-22",
+		"unit": "B2U31",
+		"en": "cool",
+		"pos": "فعل",
+		"sense": "to bring the body down before it stops",
+		"ex_en": "Cool down for five minutes so that the heart comes down before the door",
+		"ex_ar": "برّد الجسم خمس دقائق حتى ينزل النبض قبل الباب.",
+		"section": "B2U31S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-23",
+		"unit": "B2U31",
+		"en": "kneel",
+		"pos": "فعل",
+		"sense": "to go down on one knee, and the position nobody wants",
+		"ex_en": "Kneel on the mat, not on the floor, so that the knee has something under it",
+		"ex_ar": "اركع على السجادة لا على الأرض، حتى يكون تحت الركبة شيء.",
+		"section": "B2U31S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-24",
+		"unit": "B2U31",
+		"en": "reach",
+		"pos": "فعل",
+		"sense": "to take the arm as far as it goes",
+		"ex_en": "Reach forward until you feel the pull, and stop one centimetre before the pain",
+		"ex_ar": "امتد إلى الأمام حتى تشعر بالشدّ، وتوقّف سنتيمترًا قبل الألم.",
+		"section": "B2U31S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-25",
+		"unit": "B2U31",
+		"en": "steady",
+		"pos": "صفة",
+		"sense": "the same speed from the first minute to the last",
+		"ex_en": "A steady pace for twenty minutes beats a fast four and a stop",
+		"ex_ar": "إيقاع ثابت عشرين دقيقة أفضل من أربع سريعة وتوقّف.",
+		"section": "B2U31S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-26",
+		"unit": "B2U31",
+		"en": "sweat",
+		"pos": "اسم",
+		"sense": "what the room is covered in by the tenth minute",
+		"ex_en": "The sweat is not the measure of the session, and it is the only thing people remember",
+		"ex_ar": "العرق ليس مقياس الحصة، وهو الشيء الوحيد الذي يتذكره الناس.",
+		"section": "B2U31S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-27",
+		"unit": "B2U31",
+		"en": "unfit",
+		"pos": "صفة",
+		"sense": "not able to do it yet, which is why the class exists",
+		"ex_en": "Being unfit is a starting point, not a verdict",
+		"ex_ar": "كونك غير لائق بدنيًا نقطة بداية، لا حكمًا نهائيًا.",
+		"section": "B2U31S4",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-28",
+		"unit": "B2U31",
+		"en": "target",
+		"pos": "اسم",
+		"sense": "the number you are aiming at this month",
+		"ex_en": "The target is four sessions a week, and three is the number people actually reach",
+		"ex_ar": "الهدف الرقمي أربع حصص في الأسبوع، والرقم الذي يصل إليه الناس فعلًا ثلاثة.",
+		"section": "B2U31S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-29",
+		"unit": "B2U31",
+		"en": "beginner",
+		"pos": "اسم",
+		"sense": "the class where nobody is watching anybody",
+		"ex_en": "The beginner class is the only one where the back row is the best place",
+		"ex_ar": "صف المبتدئين هو الوحيد الذي يكون فيه الصف الأخير أفضل مكان.",
+		"section": "B2U31S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-30",
+		"unit": "B2U31",
+		"en": "rhythm",
+		"pos": "اسم",
+		"sense": "the beat the room moves on",
+		"ex_en": "The rhythm holds the room together when the counting stops",
+		"ex_ar": "الإيقاع يجمع القاعة حين يتوقف العدّ.",
+		"section": "B2U31S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-31",
+		"unit": "B2U31",
+		"en": "adjust",
+		"pos": "فعل",
+		"sense": "to change one thing so the body can do it",
+		"ex_en": "Adjust the feet first, because everything above them is decided there",
+		"ex_ar": "عدّل القدمين أولًا، لأن كل ما فوقهما يُقرَّر هناك.",
+		"section": "B2U31S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-32",
+		"unit": "B2U31",
+		"en": "nutrition",
+		"pos": "اسم",
+		"sense": "the food side of the same decision, and the part nobody comes for",
+		"ex_en": "Nutrition is the half of the hour that happens in the kitchen",
+		"ex_ar": "التغذية نصف الساعة الذي يحدث في المطبخ.",
+		"section": "B2U31S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-33",
+		"unit": "B2U31",
+		"en": "warm up",
+		"pos": "فعل مركب",
+		"sense": "to prepare the body before the work",
+		"ex_en": "Warm up for eight minutes so that the first movement is not the injury",
+		"ex_ar": "سخّن ثماني دقائق حتى لا تكون الحركة الأولى هي الإصابة.",
+		"section": "B2U31S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-34",
+		"unit": "B2U31",
+		"en": "work through",
+		"pos": "فعل مركب",
+		"sense": "to go slowly through each movement in order",
+		"ex_en": "We work through the whole sequence once at half speed before the music",
+		"ex_ar": "نمرّ على التسلسل كله مرة بنصف السرعة قبل الموسيقى.",
+		"section": "B2U31S5",
+		"src": "open-profile-selection"
+	},
+	{
+		"id": "B2U31-35",
+		"unit": "B2U31",
+		"en": "hand out",
+		"pos": "فعل مركب",
+		"sense": "to give one to each person",
+		"ex_en": "Hand out the bands before the warm-up, not during it",
+		"ex_ar": "وزّع الأشرطة قبل التسخين، لا في أثنائه.",
+		"section": "B2U31S5",
+		"src": "open-profile-selection"
+	}
+];
+var B2U31_PATTERNS = [{
+	"id": "B2U31-P1",
+	"unit": "B2U31",
+	"frame": "slow down",
+	"title_ar": "يتباطأ",
+	"en": "Slow down at the turn so that nobody slips.",
+	"ar": "تباطأ عند المنعطف حتى لا ينزلق أحد.",
+	"when_ar": "نستخدم slow down حين تقلّ السرعة نفسها. وإذا أردنا الحديث عن شيء نُبطئه نقول slow it down أو slow down the music، أي أن الفعل ينقلب إلى متعدٍّ مع مفعول.",
+	"examples": [
+		{
+			"en": "Slow down at the turn so that nobody slips.",
+			"ok": true
+		},
+		{
+			"en": "He slowed down when the back row stopped counting.",
+			"ok": true
+		},
+		{
+			"en": "The music slows down for the last two minutes.",
+			"ok": true
+		},
+		{
+			"en": "Slow down the music so that nobody slips.",
+			"ok": false,
+			"why_ar": "مع المفعول نقول slow the music down: الفعل ينفصل عن الحرف"
+		},
+		{
+			"en": "Slow down to the turn so that nobody slips.",
+			"ok": false,
+			"why_ar": "slow down لا تأخذ to هنا؛ نقول slow down at the turn"
+		}
+	]
+}];
+var B2U31_UNIT = {
+	"id": "B2U31",
+	"level": "B2",
+	"title_ar": "توجيه نشاط رياضي",
+	"title_en": "Lead a group exercise session",
+	"goal_ar": "توجّه نشاطًا رياضيًا: تقول ما تريد من القاعة، ولماذا تفعله، وما الذي تغيّره حين لا يستطيع أحد.",
+	"vocab_ids": [
+		"B2U31-1",
+		"B2U31-2",
+		"B2U31-3",
+		"B2U31-4",
+		"B2U31-5",
+		"B2U31-6",
+		"B2U31-7",
+		"B2U31-8",
+		"B2U31-9",
+		"B2U31-10",
+		"B2U31-11",
+		"B2U31-12",
+		"B2U31-13",
+		"B2U31-14",
+		"B2U31-15",
+		"B2U31-16",
+		"B2U31-17",
+		"B2U31-18",
+		"B2U31-19",
+		"B2U31-20",
+		"B2U31-21",
+		"B2U31-22",
+		"B2U31-23",
+		"B2U31-24",
+		"B2U31-25",
+		"B2U31-26",
+		"B2U31-27",
+		"B2U31-28",
+		"B2U31-29",
+		"B2U31-30",
+		"B2U31-31",
+		"B2U31-32",
+		"B2U31-33",
+		"B2U31-34",
+		"B2U31-35"
+	],
+	"sections": [
+		{
+			"id": "B2U31S1",
+			"title_ar": "التسخين",
+			"vocab_ids": [
+				"B2U31-1",
+				"B2U31-2",
+				"B2U31-3",
+				"B2U31-4",
+				"B2U31-5",
+				"B2U31-6",
+				"B2U31-7"
+			]
+		},
+		{
+			"id": "B2U31S2",
+			"title_ar": "التعليمات",
+			"vocab_ids": [
+				"B2U31-8",
+				"B2U31-9",
+				"B2U31-10",
+				"B2U31-11",
+				"B2U31-12",
+				"B2U31-13",
+				"B2U31-14"
+			]
+		},
+		{
+			"id": "B2U31S3",
+			"title_ar": "التمرين",
+			"vocab_ids": [
+				"B2U31-15",
+				"B2U31-16",
+				"B2U31-17",
+				"B2U31-18",
+				"B2U31-19",
+				"B2U31-20",
+				"B2U31-21"
+			]
+		},
+		{
+			"id": "B2U31S4",
+			"title_ar": "الجسم",
+			"vocab_ids": [
+				"B2U31-22",
+				"B2U31-23",
+				"B2U31-24",
+				"B2U31-25",
+				"B2U31-26",
+				"B2U31-27"
+			]
+		},
+		{
+			"id": "B2U31S5",
+			"title_ar": "الهدف",
+			"vocab_ids": [
+				"B2U31-28",
+				"B2U31-29",
+				"B2U31-30",
+				"B2U31-31",
+				"B2U31-32",
+				"B2U31-33",
+				"B2U31-34",
+				"B2U31-35"
+			]
+		}
+	]
+};
+// src/data/b2u31grammar.ts
+var B2U31_GRAMMAR = [{
+	"id": "B2G31",
+	"unit": "B2U31",
+	"level": "B2",
+	"order": 128,
+	"guide_before_practice": true,
+	"title_ar": "so that + الفعل المساعد",
+	"title_en": "so that + modal",
+	"rule_ar": "نستخدم so that + الفاعل + can/could/will/would + المصدر للحديث عن غرض مقصود. وso + صفة + that تعطي نتيجة لا غرضًا. وbecause تعطي سببًا لا غرضًا.",
+	"forms": [
+		{
+			"label": "غرض في الحاضر",
+			"example": "I demonstrate it slowly so that the newcomers can copy it."
+		},
+		{
+			"label": "غرض في الماضي",
+			"example": "He lowered the music so that the room would hear him."
+		},
+		{
+			"label": "نتيجة لا غرض",
+			"example": "The room was so quiet that I heard my own counting."
+		}
+	],
+	"examples": [
+		"I demonstrate it slowly so that the newcomers can copy it.",
+		"He lowered the music so that the room would hear him.",
+		"The room was so quiet that I heard my own counting."
+	],
+	"example": "I demonstrate it slowly so that the newcomers can copy it. / He lowered the music so that the room would hear him. / The room was so quiet that I heard my own counting.",
+	"common_mistake_ar": "الخطأ|\nI count out loud so that everybody hears.\nالصواب|\nI count out loud so that everybody can hear.\n",
+	"words_used": ["B2U31-8"],
+	"exercises": [{
+		"kind": "choice",
+		"q": "Which sentence gives the intended purpose of the instruction?",
+		"options": [
+			"I stand at the front so that the back row can see the movement.",
+			"I stand at the front so that the back row sees the movement.",
+			"I stood at the front so loudly that the room laughed.",
+			"I stand at the front because the back row sees the movement."
+		],
+		"answer": 0,
+		"why": "so that takes a modal: can see, not sees."
+	}, {
+		"kind": "choice",
+		"q": "Which sentence gives a result rather than a purpose?",
+		"options": [
+			"The music was so loud that the room could not hear me.",
+			"I turned the music down so that the room could hear me.",
+			"She counts in four so that the room moves together.",
+			"He demonstrated twice so that the newcomers could copy it."
+		],
+		"answer": 0,
+		"why": "so + adjective + that gives a result; so that + modal gives a purpose."
+	}],
+	"quiz_ids": []
+}];
+// src/data/b2u31dialogues.ts
+var B2U31_DIALOGUES = [
+	{
+		"id": "D186",
+		"title_ar": "التسخين",
+		"title_en": "The warm-up",
+		"scene_ar": "الاثنين، قاعة رياضة، ثماني دقائق قبل الحصة وشخصان فيها.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "You are early, which is the right mistake to make.",
+				"ar": "أنتِ مبكرة، وهذا هو الخطأ الصحيح."
+			},
+			{
+				"who": "B",
+				"en": "I did not want to walk in when the room was full.",
+				"ar": "لم أرد الدخول والقاعة ممتلئة."
+			},
+			{
+				"who": "A",
+				"en": "That is why the newcomer always stands at the back.",
+				"ar": "لهذا يقف القادم الجديد دائمًا في الخلف."
+			},
+			{
+				"who": "B",
+				"en": "Is it obvious that I have never done this?",
+				"ar": "هل يبدو واضحًا أنني لم أفعل هذا قط؟"
+			},
+			{
+				"who": "A",
+				"en": "It is obvious that you are early. The rest is nobody's business.",
+				"ar": "الواضح أنك مبكرة. والباقي ليس شأن أحد."
+			},
+			{
+				"who": "B",
+				"en": "What happens first?",
+				"ar": "ماذا يحدث أولًا؟"
+			},
+			{
+				"who": "A",
+				"en": "Eight minutes of warm-up, so that the first movement is not the injury.",
+				"ar": "ثماني دقائق تسخين، حتى لا تكون الحركة الأولى هي الإصابة."
+			},
+			{
+				"who": "B",
+				"en": "And after that?",
+				"ar": "وبعد ذلك؟"
+			},
+			{
+				"who": "A",
+				"en": "A circuit, six stations, twice.",
+				"ar": "دائرة تدريب، ست محطات، مرتين."
+			},
+			{
+				"who": "B",
+				"en": "What if I cannot do one of them?",
+				"ar": "وإن لم أستطع واحدة منها؟"
+			},
+			{
+				"who": "A",
+				"en": "Every movement has a modification, and I will show it before you need it.",
+				"ar": "لكل حركة نسخة مخففة، وسأوضحها قبل أن تحتاجيها."
+			},
+			{
+				"who": "B",
+				"en": "Will I be the only one taking it?",
+				"ar": "هل سأكون الوحيدة التي تأخذها؟"
+			},
+			{
+				"who": "A",
+				"en": "On your first Monday you will be, and by March you will not.",
+				"ar": "في أول اثنين لك ستكونين كذلك، وفي مارس لن تكوني."
+			},
+			{
+				"who": "B",
+				"en": "How will I know I am doing it right?",
+				"ar": "كيف أعرف أنني أفعلها صحيحًا؟"
+			},
+			{
+				"who": "A",
+				"en": "You will not, and that is the honest answer. Copy the person in front and I will adjust you once.",
+				"ar": "لن تعرفي، وهذا الجواب الصادق. قلّدي من أمامك وسأعدّلك مرة."
+			},
+			{
+				"who": "B",
+				"en": "Just once?",
+				"ar": "مرة واحدة؟"
+			},
+			{
+				"who": "A",
+				"en": "Once properly beats five times loudly.",
+				"ar": "مرة واحدة بشكل صحيح أفضل من خمس مرات بصوت عالٍ."
+			},
+			{
+				"who": "B",
+				"en": "And the music?",
+				"ar": "والموسيقى؟"
+			},
+			{
+				"who": "A",
+				"en": "The music holds the rhythm when the counting stops, so that the room does not slow down on the last two.",
+				"ar": "الموسيقى تحمل الإيقاع حين يتوقف العدّ، حتى لا تتباطأ القاعة في الأخيرتين."
+			},
+			{
+				"who": "B",
+				"en": "Then I will stand where I can hear you and see the mirror.",
+				"ar": "إذن سأقف حيث أسمعك وأرى المرآة."
+			}
+		]
+	},
+	{
+		"id": "D187",
+		"title_ar": "التعليمات",
+		"title_en": "The instructions",
+		"scene_ar": "الثلاثاء، القاعة نفسها، ومشارك بكتف واحدة لا تصعد فوق الأذن.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Before we start: is there anything that hurts today?",
+				"ar": "قبل أن نبدأ: هل هناك شيء يؤلم اليوم؟"
+			},
+			{
+				"who": "B",
+				"en": "The right shoulder, but only when I reach up.",
+				"ar": "الكتف الأيمن، لكن حين أمتد إلى أعلى فقط."
+			},
+			{
+				"who": "A",
+				"en": "Then you take the modification on the second station, and you tell me if it changes.",
+				"ar": "إذن تأخذ النسخة المخففة في المحطة الثانية، وتخبرني إن تغيّر."
+			},
+			{
+				"who": "B",
+				"en": "I would rather do the full one.",
+				"ar": "أفضل أن أفعل الكاملة."
+			},
+			{
+				"who": "A",
+				"en": "I would rather you came back on Thursday.",
+				"ar": "أفضل أن تعود الخميس."
+			},
+			{
+				"who": "B",
+				"en": "That is a fair answer.",
+				"ar": "هذا جواب عادل."
+			},
+			{
+				"who": "A",
+				"en": "Now watch. I demonstrate it facing you, so that both hands are seen.",
+				"ar": "الآن انظروا. أوضّحها مقابلًا لكم، حتى تُرى اليدان."
+			},
+			{
+				"who": "B",
+				"en": "The left hand goes higher than the right.",
+				"ar": "اليد اليسرى تذهب أعلى من اليمنى."
+			},
+			{
+				"who": "A",
+				"en": "That is the shoulder, not the movement. Take the right hand to the ear, not above it.",
+				"ar": "هذا الكتف، لا الحركة. خذ اليد اليمنى إلى الأذن، لا فوقها."
+			},
+			{
+				"who": "B",
+				"en": "And the grip?",
+				"ar": "والقبضة؟"
+			},
+			{
+				"who": "A",
+				"en": "Lighter than it looks. The grip fails before the arm does.",
+				"ar": "أخف مما يبدو. القبضة تضعف قبل الذراع."
+			},
+			{
+				"who": "B",
+				"en": "How many in the sequence?",
+				"ar": "كم في التسلسل؟"
+			},
+			{
+				"who": "A",
+				"en": "Four, and the fourth is a combination of the first two.",
+				"ar": "أربعة، والرابع تركيب للأولين."
+			},
+			{
+				"who": "B",
+				"en": "Which is the one everybody skips?",
+				"ar": "وأيها الذي يتخطاه الجميع؟"
+			},
+			{
+				"who": "A",
+				"en": "The sixth station, and it is the one that does the work.",
+				"ar": "المحطة السادسة، وهي التي تقوم بالعمل."
+			},
+			{
+				"who": "B",
+				"en": "Why does everybody skip it?",
+				"ar": "ولماذا يتخطاها الجميع؟"
+			},
+			{
+				"who": "A",
+				"en": "Because it looks like nothing, and it takes the longest.",
+				"ar": "لأنها تبدو كلا شيء، وتأخذ الوقت الأطول."
+			},
+			{
+				"who": "B",
+				"en": "And the stopwatch?",
+				"ar": "وساعة الإيقاف؟"
+			},
+			{
+				"who": "A",
+				"en": "The stopwatch decides the rest, not the faces. Forty seconds, whatever the room thinks.",
+				"ar": "ساعة الإيقاف تقرّر الراحة، لا الوجوه. أربعون ثانية، مهما ظنّت القاعة."
+			},
+			{
+				"who": "B",
+				"en": "I will take the modification and say nothing.",
+				"ar": "سآخذ النسخة المخففة ولن أقول شيئًا."
+			},
+			{
+				"who": "A",
+				"en": "Say something if it changes, and nothing if it does not. That is the whole deal.",
+				"ar": "قل شيئًا إن تغيّر، ولا شيء إن لم يتغيّر. هذا هو الاتفاق كله."
+			}
+		]
+	},
+	{
+		"id": "D188",
+		"title_ar": "التمرين",
+		"title_en": "The practice",
+		"scene_ar": "الجمعة، الأسبوع الثالث، وقاعة توقفت عن المجاملة.",
+		"book_ref": "",
+		"lines": [
+			{
+				"who": "A",
+				"en": "Week three, and the room is quieter than week one.",
+				"ar": "الأسبوع الثالث، والقاعة أهدأ من الأسبوع الأول."
+			},
+			{
+				"who": "B",
+				"en": "Week one is loud because everybody is nervous.",
+				"ar": "الأسبوع الأول صاخب لأن الجميع متوترون."
+			},
+			{
+				"who": "A",
+				"en": "Week three is quiet because everybody is working.",
+				"ar": "الأسبوع الثالث هادئ لأن الجميع يعملون."
+			},
+			{
+				"who": "B",
+				"en": "I am quiet because I cannot breathe and count at the same time.",
+				"ar": "أنا هادئة لأنني لا أستطيع التنفس والعدّ في الوقت نفسه."
+			},
+			{
+				"who": "A",
+				"en": "Then count with me and stop talking.",
+				"ar": "إذن عدّي معي وتوقفي عن الكلام."
+			},
+			{
+				"who": "B",
+				"en": "How long is the circuit today?",
+				"ar": "كم طول الدائرة اليوم؟"
+			},
+			{
+				"who": "A",
+				"en": "Six stations, twice, and forty seconds on each.",
+				"ar": "ست محطات، مرتين، وأربعون ثانية في كل واحدة."
+			},
+			{
+				"who": "B",
+				"en": "That is more than last week.",
+				"ar": "هذا أكثر من الأسبوع الماضي."
+			},
+			{
+				"who": "A",
+				"en": "Two more minutes, so that the endurance has somewhere to go.",
+				"ar": "دقيقتان إضافيتان، حتى يجد التحمّل مكانًا يذهب إليه."
+			},
+			{
+				"who": "B",
+				"en": "My pulse is at the wrist and it is not happy.",
+				"ar": "نبضي عند الرسغ وليس سعيدًا."
+			},
+			{
+				"who": "A",
+				"en": "Take it at the wrist, not the throat, so that the neck is left alone.",
+				"ar": "خذيه عند الرسغ لا الحلق، حتى يُترك العنق."
+			},
+			{
+				"who": "B",
+				"en": "What is the target this month?",
+				"ar": "ما الهدف الرقمي هذا الشهر؟"
+			},
+			{
+				"who": "A",
+				"en": "Four sessions a week, and three is what people actually reach.",
+				"ar": "أربع حصص في الأسبوع، والرقم الذي يصل إليه الناس فعلًا ثلاثة."
+			},
+			{
+				"who": "B",
+				"en": "I have reached two.",
+				"ar": "أنا وصلت إلى اثنتين."
+			},
+			{
+				"who": "A",
+				"en": "Two is not a failure, it is a Tuesday.",
+				"ar": "اثنتان ليست فشلًا، إنها ثلاثاء."
+			},
+			{
+				"who": "B",
+				"en": "And the core work?",
+				"ar": "وعضلات الوسط؟"
+			},
+			{
+				"who": "A",
+				"en": "Two minutes at the end, when everybody wants to leave, because that is when it counts.",
+				"ar": "دقيقتان في النهاية، حين يريد الجميع الخروج، لأن ذلك هو وقت احتسابها."
+			},
+			{
+				"who": "B",
+				"en": "My grip went at the fourth station.",
+				"ar": "قبضتي ضعفت عند المحطة الرابعة."
+			},
+			{
+				"who": "A",
+				"en": "Then the weight was too heavy and the arm was doing the grip's work.",
+				"ar": "إذن الوزن كان ثقيلًا والذراع كانت تقوم بعمل القبضة."
+			},
+			{
+				"who": "B",
+				"en": "Will it always be this hard?",
+				"ar": "هل سيكون هذا صعبًا دائمًا؟"
+			},
+			{
+				"who": "A",
+				"en": "It will always be this hard and it will cost you less. That is what fitness is.",
+				"ar": "سيكون صعبًا دائمًا وسيكلّفك أقل. هذه هي اللياقة."
+			},
+			{
+				"who": "B",
+				"en": "Then I will see you Tuesday, and I will be early.",
+				"ar": "إذن أراك الثلاثاء، وسأكون مبكرة."
+			}
+		]
+	}
+];
+// src/data/lang/ar/b2u31.ts
+var B2U31_AR = {
+	"B2U31-1": "لياقة",
+	"B2U31-2": "مدرّب",
+	"B2U31-3": "مشارك",
+	"B2U31-4": "قادم جديد",
+	"B2U31-5": "يعدّ",
+	"B2U31-6": "تمارين إيقاعية",
+	"B2U31-7": "يوغا",
+	"B2U31-8": "يوضّح عمليًا",
+	"B2U31-9": "تسلسل",
+	"B2U31-10": "متوسط",
+	"B2U31-11": "مستوى",
+	"B2U31-12": "ساعة إيقاف",
+	"B2U31-13": "تركيب",
+	"B2U31-14": "نسخة مخففة",
+	"B2U31-15": "دائرة تدريب",
+	"B2U31-16": "تحمّل",
+	"B2U31-17": "عضلات الوسط",
+	"B2U31-18": "نبض",
+	"B2U31-19": "يحفّز",
+	"B2U31-20": "قبضة",
+	"B2U31-21": "تنويع",
+	"B2U31-22": "يبرّد",
+	"B2U31-23": "يركع",
+	"B2U31-24": "يمتد",
+	"B2U31-25": "ثابت",
+	"B2U31-26": "عرق",
+	"B2U31-27": "غير لائق بدنيًا",
+	"B2U31-28": "هدف رقمي",
+	"B2U31-29": "مبتدئ",
+	"B2U31-30": "إيقاع",
+	"B2U31-31": "يعدّل",
+	"B2U31-32": "تغذية",
+	"B2U31-33": "يسخّن",
+	"B2U31-34": "يمرّ على التمرين خطوة خطوة",
+	"B2U31-35": "يوزّع"
+};
 // src/data/topics.ts
 var TOPIC_WORDS = [
 	{
@@ -67895,7 +68867,8 @@ var UNITS = [
 	B2U27,
 	B2U28,
 	B2U29,
-	B2U30
+	B2U30,
+	B2U31
 ];
 var seen = /* @__PURE__ */ new Map();
 var VOCAB = [];
@@ -67941,7 +68914,8 @@ var AR_FILES = {
 	B2U27: B2U27_AR,
 	B2U28: B2U28_AR,
 	B2U29: B2U29_AR,
-	B2U30: B2U30_AR
+	B2U30: B2U30_AR,
+	B2U31: B2U31_AR
 };
 for (const v of VOCAB) {
 	const file = AR_FILES[v.unit];
@@ -67998,7 +68972,8 @@ var D = {
 		B2U27_UNIT,
 		B2U28_UNIT,
 		B2U29_UNIT,
-		B2U30_UNIT
+		B2U30_UNIT,
+		B2U31_UNIT
 	],
 	grammar: [
 		...CORE.grammar || [],
@@ -68048,7 +69023,8 @@ var D = {
 		...B2U27_GRAMMAR,
 		...B2U28_GRAMMAR,
 		...B2U29_GRAMMAR,
-		...B2U30_GRAMMAR
+		...B2U30_GRAMMAR,
+		...B2U31_GRAMMAR
 	],
 	dialogues: [
 		...CORE.dialogues || [],
@@ -68098,7 +69074,8 @@ var D = {
 		...B2U27_DIALOGUES,
 		...B2U28_DIALOGUES,
 		...B2U29_DIALOGUES,
-		...B2U30_DIALOGUES
+		...B2U30_DIALOGUES,
+		...B2U31_DIALOGUES
 	],
 	phrases: [
 		...CORE.phrases || [],
@@ -68148,7 +69125,8 @@ var D = {
 		...B2U27_PATTERNS,
 		...B2U28_PATTERNS,
 		...B2U29_PATTERNS,
-		...B2U30_PATTERNS
+		...B2U30_PATTERNS,
+		...B2U31_PATTERNS
 	]
 };
 // src/ar.ts
@@ -74177,6 +75155,111 @@ var LISTEN_QUESTIONS = {
 			why: "\"Accessibility is not a ramp; it is a ramp that is open and a person who knows where it is.\""
 		}
 	],
+	D186: [
+		{
+			q: "In Listening 1, why does the warm-up come first?",
+			options: [
+				"So that the first movement is not the injury.",
+				"So that the room is warm.",
+				"So that the newcomers can arrive late.",
+				"So that the music starts on time."
+			],
+			answer: 0,
+			why: "\"Eight minutes of warm-up, so that the first movement is not the injury.\""
+		},
+		{
+			q: "In Listening 1, what does the instructor say about correcting a newcomer?",
+			options: [
+				"Once properly beats five times loudly.",
+				"She will correct her at every station.",
+				"The mirror corrects her.",
+				"Nobody corrects a newcomer."
+			],
+			answer: 0,
+			why: "\"Once properly beats five times loudly.\""
+		},
+		{
+			q: "In Listening 1, what does the music do?",
+			options: [
+				"It holds the rhythm when the counting stops.",
+				"It marks the end of the class.",
+				"It tells the room when to rest.",
+				"It covers the instructor's voice."
+			],
+			answer: 0,
+			why: "\"The music holds the rhythm when the counting stops, so that the room does not slow down.\""
+		}
+	],
+	D187: [
+		{
+			q: "In Listening 2, what does the instructor give Tarek for the second station?",
+			options: [
+				"A heavier weight.",
+				"The modification.",
+				"A longer rest.",
+				"A different class."
+			],
+			answer: 1,
+			why: "\"Then you take the modification on the second station.\""
+		},
+		{
+			q: "In Listening 2, what does the instructor say about the grip?",
+			options: [
+				"It is stronger than the arm.",
+				"It fails before the arm does.",
+				"It should be as tight as possible.",
+				"It does not matter on the second station."
+			],
+			answer: 1,
+			why: "\"The grip fails before the arm does.\""
+		},
+		{
+			q: "In Listening 2, which station does everybody skip?",
+			options: [
+				"The second.",
+				"The fourth.",
+				"The sixth.",
+				"The first."
+			],
+			answer: 2,
+			why: "\"The sixth station, and it is the one that does the work.\""
+		}
+	],
+	D188: [
+		{
+			q: "In Listening 3, how much longer is the circuit than last week?",
+			options: [
+				"Two more minutes.",
+				"Four more minutes.",
+				"The same.",
+				"Ten more minutes."
+			],
+			answer: 0,
+			why: "\"Two more minutes, so that the endurance has somewhere to go.\""
+		},
+		{
+			q: "In Listening 3, what does the instructor say two sessions a week is?",
+			options: [
+				"A failure.",
+				"A Tuesday.",
+				"The target.",
+				"A modification."
+			],
+			answer: 1,
+			why: "\"Two is not a failure, it is a Tuesday.\""
+		},
+		{
+			q: "In Listening 3, when is the core work done?",
+			options: [
+				"At the start.",
+				"Between stations.",
+				"At the end, when everybody wants to leave.",
+				"Only in week one."
+			],
+			answer: 2,
+			why: "\"Two minutes at the end, when everybody wants to leave, because that is when it counts.\""
+		}
+	],
 	D183: [
 		{
 			q: "In Listening 1, how many households were told about the scheme?",
@@ -75457,6 +76540,18 @@ var LISTEN_ROLES = {
 		a: "رامي",
 		b: "مريم"
 	},
+	D186: {
+		a: "مريم",
+		b: "هناء"
+	},
+	D187: {
+		a: "رامي",
+		b: "طارق"
+	},
+	D188: {
+		a: "نادية",
+		b: "سلمى"
+	},
 	D169: {
 		a: "رامي",
 		b: "سلمى"
@@ -75654,6 +76749,9 @@ var DLG_AUDIO = {
 	D183: "/assets/D183-DfPPW1sF.mp3",
 	D184: "/assets/D184-C1dHALTZ.mp3",
 	D185: "/assets/D185-L8ySjxOx.mp3",
+	D186: "/assets/D186-B5lN7xAm.mp3",
+	D187: "/assets/D187-C8QbsBu-.mp3",
+	D188: "/assets/D188-AyboSPMn.mp3",
 	D142: "/assets/D142-D4iLwYl5.mp3",
 	D143: "/assets/D143-f0vSO8Mp.mp3",
 	D123: "/assets/D123-C0OpkjSH.mp3",
@@ -81186,6 +82284,181 @@ var B2U30_EXAM = [
 		"listenIndex": 3
 	}
 ];
+// src/data/b2u31exam.ts
+var B2U31_EXAM = [
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ counts out loud so that nobody has to think about the number.",
+		"options": [
+			"instructor",
+			"participant",
+			"newcomer",
+			"target"
+		],
+		"answer": 0,
+		"why": "The instructor is the person at the front who counts out loud."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Every movement has a ___, and the room is told about it before it is needed.",
+		"options": [
+			"stopwatch",
+			"modification",
+			"pulse",
+			"circuit"
+		],
+		"answer": 1,
+		"why": "A modification is the easier version of the same movement, offered before it is needed."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "___ is built in the minutes nobody enjoys.",
+		"options": [
+			"Endurance",
+			"Sweat",
+			"Rhythm",
+			"Nutrition"
+		],
+		"answer": 0,
+		"why": "Endurance is built in the minutes nobody enjoys."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "The ___ fails before the arm does, which is why the weight is lighter than it looks.",
+		"options": [
+			"grip",
+			"core",
+			"sequence",
+			"level"
+		],
+		"answer": 0,
+		"why": "The grip fails before the arm does, so the weight stays light."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Take the ___ at the wrist, not at the throat.",
+		"options": [
+			"pulse",
+			"target",
+			"sweat",
+			"variation"
+		],
+		"answer": 0,
+		"why": "The pulse is taken at the wrist so that the neck stays free."
+	},
+	{
+		"kind": "word",
+		"en": true,
+		"prompt": "Being ___ is a starting point, not a verdict.",
+		"options": [
+			"unfit",
+			"steady",
+			"intermediate",
+			"beginner"
+		],
+		"answer": 0,
+		"why": "Being unfit is a starting point, and that is why the beginner class exists."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence gives an intended purpose?",
+		"options": [
+			"I count out loud so that everybody can hear.",
+			"I count out loud so that everybody hears.",
+			"I counted so loudly that the room laughed.",
+			"I count out loud because everybody hears."
+		],
+		"answer": 0,
+		"why": "so that + can + infinitive gives an intended purpose."
+	},
+	{
+		"kind": "grammar",
+		"en": true,
+		"prompt": "Which sentence gives a result rather than a purpose?",
+		"options": [
+			"I demonstrate slowly so that the newcomers can copy it.",
+			"He lowered the music so that the room would hear him.",
+			"The room was so quiet that I heard my own counting.",
+			"She counts in four so that the room moves together."
+		],
+		"answer": 2,
+		"why": "so + adjective + that gives a result rather than a purpose."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **slow down** correctly?",
+		"options": [
+			"Slow down to the turn so that nobody slips.",
+			"Slow down at the turn so that nobody slips.",
+			"Slow down the turn so that nobody slips.",
+			"Slow down at the turn so that nobody slip."
+		],
+		"answer": 1,
+		"why": "slow down takes no preposition of direction here: slow down at the turn."
+	},
+	{
+		"kind": "pattern",
+		"en": true,
+		"prompt": "Which sentence uses **hand out** correctly?",
+		"options": [
+			"Hand out to the bands before the warm-up.",
+			"Hand out the bands before the warm-up.",
+			"Hand the bands out of the box.",
+			"Hand out before the bands."
+		],
+		"answer": 1,
+		"why": "hand out takes the thing handed, directly: hand out the bands."
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 1, why does the instructor say the warm-up comes first?",
+		"options": [
+			"So that the first movement is not the injury.",
+			"So that the room is warm.",
+			"So that the newcomers can arrive late.",
+			"So that the music starts on time."
+		],
+		"answer": 0,
+		"why": "\"Eight minutes of warm-up, so that the first movement is not the injury.\"",
+		"listenIndex": 1
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 2, what does the instructor say about the grip?",
+		"options": [
+			"It is stronger than the arm.",
+			"It fails before the arm does.",
+			"It should be as tight as possible.",
+			"It does not matter on the second station."
+		],
+		"answer": 1,
+		"why": "\"The grip fails before the arm does.\"",
+		"listenIndex": 2
+	},
+	{
+		"kind": "listen",
+		"en": true,
+		"prompt": "In Listening 3, what does the instructor say two sessions a week is?",
+		"options": [
+			"A failure.",
+			"A Tuesday.",
+			"The target.",
+			"A modification."
+		],
+		"answer": 1,
+		"why": "\"Two is not a failure, it is a Tuesday.\"",
+		"listenIndex": 3
+	}
+];
 // src/pathmap.ts
 var UNIT_DIALOGUE = {
 	U1: "D1",
@@ -81243,7 +82516,8 @@ var UNIT_DIALOGUE = {
 	B2U27: "D174",
 	B2U28: "D177",
 	B2U29: "D180",
-	B2U30: "D183"
+	B2U30: "D183",
+	B2U31: "D186"
 };
 var UNIT_TEXTS = {
 	U1: [
@@ -81542,6 +82816,11 @@ var UNIT_TEXTS = {
 		"D183",
 		"D184",
 		"D185"
+	],
+	B2U31: [
+		"D186",
+		"D187",
+		"D188"
 	]
 };
 // src/UnitExam.tsx
@@ -81593,6 +82872,7 @@ function buildItems(unitId) {
 			answer: options.indexOf(item.options[item.answer])
 		};
 	};
+	if (unitId === "B2U31") return B2U31_EXAM.map(resolveStored);
 	if (unitId === "B2U30") return B2U30_EXAM.map(resolveStored);
 	if (unitId === "B2U29") return B2U29_EXAM.map(resolveStored);
 	if (unitId === "B2U28") return B2U28_EXAM.map(resolveStored);

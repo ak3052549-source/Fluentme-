@@ -1,0 +1,33 @@
+n	headword	pos	cefrj_level	status	note
+1	fitness	noun	B1	selected	the state of being able to do the work, and the industry built on it
+2	instructor	noun	B1	selected	the person at the front who counts
+3	participant	noun	B1	selected	one of the people in the room doing it
+4	newcomer	noun	B1	selected	the person in the second row who has never done this
+5	count	verb	B1	selected	to say the numbers so the room moves together
+6	aerobics	noun	B1	selected	the class with music and a floor and no equipment
+7	yoga	noun	B1	selected	the practice of holding a position and breathing
+8	demonstrate	verb	B1	selected	to show it with your own body before they try
+9	sequence	noun	B1	selected	the order the movements come in
+10	intermediate	adjective	B1	selected	between the beginner class and the hard one
+11	level	noun	B2	selected	how hard the session is, in words rather than numbers
+12	stopwatch	noun	B2	selected	the clock in your hand that decides the rest
+13	combination	noun	B1	selected	two movements joined into one
+14	modification	noun	B2	selected	the easier version of the same movement
+15	circuit	noun	B2	selected	the ring of stations you go round twice
+16	endurance	noun	B2	selected	how long you can keep going, not how hard
+17	core	noun	B2	selected	the middle of the body that holds the rest
+18	pulse	noun	B2	selected	the count you take at the wrist to know the effort
+19	motivate	verb	B1	selected	to give someone a reason to come back on Thursday
+20	grip	noun	B2	selected	how the hand holds it, and the first thing to fail
+21	variation	noun	B2	selected	the same movement with one thing changed
+22	cool	verb	B2	selected	to bring the body down before it stops
+23	kneel	verb	B2	selected	to go down on one knee, and the position nobody wants
+24	reach	verb	B1	selected	to take the arm as far as it goes
+25	steady	adjective	B1	selected	the same speed from the first minute to the last
+26	sweat	noun	B1	selected	what the room is covered in by the tenth minute
+27	unfit	adjective	B1	selected	not able to do it yet, which is why the class exists
+28	target	noun	A2	selected	the number you are aiming at this month
+29	beginner	noun	A2	selected	the class where nobody is watching anybody
+30	rhythm	noun	A2	selected	the beat the room moves on
+31	adjust	verb	A2	selected	to change one thing so the body can do it
+32	nutrition	noun	B1	selected	the food side of the same decision, and the part nobody comes for

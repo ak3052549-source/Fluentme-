@@ -1,0 +1,176 @@
+// The 13-item unit exam for B2U31: 6 vocabulary, 2 grammar, 2 pattern, 3 listening.
+// Every vocabulary item asks the sense its own card teaches.
+export const B2U31_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ counts out loud so that nobody has to think about the number.",
+        "options": [
+            "instructor",
+            "participant",
+            "newcomer",
+            "target"
+        ],
+        "answer": 0,
+        "why": "The instructor is the person at the front who counts out loud."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Every movement has a ___, and the room is told about it before it is needed.",
+        "options": [
+            "stopwatch",
+            "modification",
+            "pulse",
+            "circuit"
+        ],
+        "answer": 1,
+        "why": "A modification is the easier version of the same movement, offered before it is needed."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "___ is built in the minutes nobody enjoys.",
+        "options": [
+            "Endurance",
+            "Sweat",
+            "Rhythm",
+            "Nutrition"
+        ],
+        "answer": 0,
+        "why": "Endurance is built in the minutes nobody enjoys."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ fails before the arm does, which is why the weight is lighter than it looks.",
+        "options": [
+            "grip",
+            "core",
+            "sequence",
+            "level"
+        ],
+        "answer": 0,
+        "why": "The grip fails before the arm does, so the weight stays light."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Take the ___ at the wrist, not at the throat.",
+        "options": [
+            "pulse",
+            "target",
+            "sweat",
+            "variation"
+        ],
+        "answer": 0,
+        "why": "The pulse is taken at the wrist so that the neck stays free."
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Being ___ is a starting point, not a verdict.",
+        "options": [
+            "unfit",
+            "steady",
+            "intermediate",
+            "beginner"
+        ],
+        "answer": 0,
+        "why": "Being unfit is a starting point, and that is why the beginner class exists."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence gives an intended purpose?",
+        "options": [
+            "I count out loud so that everybody can hear.",
+            "I count out loud so that everybody hears.",
+            "I counted so loudly that the room laughed.",
+            "I count out loud because everybody hears."
+        ],
+        "answer": 0,
+        "why": "so that + can + infinitive gives an intended purpose."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence gives a result rather than a purpose?",
+        "options": [
+            "I demonstrate slowly so that the newcomers can copy it.",
+            "He lowered the music so that the room would hear him.",
+            "The room was so quiet that I heard my own counting.",
+            "She counts in four so that the room moves together."
+        ],
+        "answer": 2,
+        "why": "so + adjective + that gives a result rather than a purpose."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **slow down** correctly?",
+        "options": [
+            "Slow down to the turn so that nobody slips.",
+            "Slow down at the turn so that nobody slips.",
+            "Slow down the turn so that nobody slips.",
+            "Slow down at the turn so that nobody slip."
+        ],
+        "answer": 1,
+        "why": "slow down takes no preposition of direction here: slow down at the turn."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **hand out** correctly?",
+        "options": [
+            "Hand out to the bands before the warm-up.",
+            "Hand out the bands before the warm-up.",
+            "Hand the bands out of the box.",
+            "Hand out before the bands."
+        ],
+        "answer": 1,
+        "why": "hand out takes the thing handed, directly: hand out the bands."
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, why does the instructor say the warm-up comes first?",
+        "options": [
+            "So that the first movement is not the injury.",
+            "So that the room is warm.",
+            "So that the newcomers can arrive late.",
+            "So that the music starts on time."
+        ],
+        "answer": 0,
+        "why": "\"Eight minutes of warm-up, so that the first movement is not the injury.\"",
+        "listenIndex": 1
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, what does the instructor say about the grip?",
+        "options": [
+            "It is stronger than the arm.",
+            "It fails before the arm does.",
+            "It should be as tight as possible.",
+            "It does not matter on the second station."
+        ],
+        "answer": 1,
+        "why": "\"The grip fails before the arm does.\"",
+        "listenIndex": 2
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, what does the instructor say two sessions a week is?",
+        "options": [
+            "A failure.",
+            "A Tuesday.",
+            "The target.",
+            "A modification."
+        ],
+        "answer": 1,
+        "why": "\"Two is not a failure, it is a Tuesday.\"",
+        "listenIndex": 3
+    }
+];
