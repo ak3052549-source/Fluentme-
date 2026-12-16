@@ -1,0 +1,62 @@
+// One grammar point for B2U36: quantifier scope.
+export const B2U36_GRAMMAR = [
+    {
+        "id": "B2G36",
+        "unit": "B2U36",
+        "level": "B2",
+        "order": 133,
+        "guide_before_practice": true,
+        "title_ar": "in case + مضارع",
+        "title_en": "in case + present clause",
+        "rule_ar": "نستخدم in case + جملة بالمضارع للاحتياط: نفعل شيئًا لأن شيئًا قد يحدث. ولا نستخدم will بعد in case. وتأتي in case بعد الأمر أو الفعل الرئيسي، لا قبله. وهي ليست if: مع if ننتظر الحدث، ومع in case نستعد له.",
+        "forms": [
+            {
+                "label": "الاحتياط",
+                "example": "Keep a torch by the door in case the lights go out."
+            },
+            {
+                "label": "النهي مع الاحتياط",
+                "example": "Do not use the lift in case there is a fire."
+            },
+            {
+                "label": "الاستعداد للخروج",
+                "example": "Leave the keys by the door in case you have to run."
+            }
+        ],
+        "examples": [
+            "Keep a torch by the door in case the lights go out.",
+            "Do not use the lift in case there is a fire.",
+            "Leave the keys by the door in case you have to run."
+        ],
+        "example": "Keep a torch by the door in case the lights go out. / Do not use the lift in case there is a fire. / Leave the keys by the door in case you have to run.",
+        "common_mistake_ar": "الخطأ|\nKeep a torch in case the lights will go out.\nالصواب|\nKeep a torch in case the lights go out.\n",
+        "words_used": [],
+        "exercises": [
+            {
+                "kind": "choice",
+                "q": "Which sentence is correct about the keys?",
+                "options": [
+                    "Leave the keys by the door in case you need them.",
+                    "Leave the keys by the door in case you will need them.",
+                    "In case you need them, leave the keys by the door.",
+                    "Leave the keys by the door in case you needed them."
+                ],
+                "answer": 0,
+                "why": "in case takes the present, and it follows the instruction."
+            },
+            {
+                "kind": "choice",
+                "q": "Which sentence is correct about the lift?",
+                "options": [
+                    "Do not use the lift in case there will be a fire.",
+                    "Do not use the lift in case there was a fire.",
+                    "Do not use the lift in case there is a fire.",
+                    "In case there is a fire, do not use the lift."
+                ],
+                "answer": 2,
+                "why": "in case + present, and it follows the instruction."
+            }
+        ],
+        "quiz_ids": []
+    }
+];
