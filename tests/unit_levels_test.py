@@ -34,6 +34,7 @@ DATA = os.path.join(ROOT, 'src', 'data')
 BANDS = os.path.join(ROOT, 'docs', 'sources', 'oxford-bands.tsv')
 BANDS5 = os.path.join(ROOT, 'docs', 'sources', 'oxford-5000-bands.tsv')
 OUT = os.path.join(ROOT, 'docs', 'b2', 'unit-levels.tsv')
+C1 = os.path.join(ROOT, 'docs', 'b2', 'c1-cards.tsv')
 ORDER = ('A1', 'A2', 'B1', 'B2', 'C1')
 
 
@@ -64,6 +65,7 @@ def bands():
 def rows():
     table = bands()
     out = []
+    c1 = []
     for n in range(1, 41):
         unit = 'b2u%d' % n
         cards = payload(os.path.join(DATA, unit + '.ts'))
@@ -78,16 +80,18 @@ def rows():
             b = table.get(w)
             if b in c:
                 c[b] += 1
+                if b == 'C1':
+                    c1.append((unit, card['id'], card['en']))
             else:
                 unclassified += 1
         out.append((unit, len(cards), c['A1'], c['A2'], c['B1'], c['B2'], c['C1'],
                     multiword, unclassified))
-    return out
+    return out, c1
 
 
 def main():
     write = '--write' in sys.argv
-    got = rows()
+    got, c1 = rows()
     head = 'unit\tcards\tA1\tA2\tB1\tB2\tC1\tmultiword\tunclassified'
     body = ['%s\t%d\t%d\t%d\t%d\t%d\t%d\t%d\t%d' % r for r in got]
     text = head + '\n' + '\n'.join(body) + '\n'
@@ -101,6 +105,14 @@ def main():
                   total[1] + total[2] + total[3] + total[4] + total[5], total[6], total[7]))
     if write:
         open(OUT, 'w', encoding='utf-8').write(text)
+        head = ('# The B2 cards whose Oxford band is C1: the seed for a future C1 level.\n'
+                '# Not a debt and not a to-do. Ahmed decided on 16 December 2026 that they\n'
+                '# stay where they are, as stretch in the units that need them, and this list\n'
+                '# is kept because it costs nothing and it is the first thing anyone building\n'
+                '# C1 will want. Produced by tests/unit_levels_test.py, never typed.\n'
+                '# unit\tcard\theadword\n')
+        open(C1, 'w', encoding='utf-8').write(
+            head + ''.join('%s\t%s\t%s\n' % row for row in c1))
         print('unit_levels_test: wrote %s' % os.path.relpath(OUT, ROOT))
         print(summary)
         return 0

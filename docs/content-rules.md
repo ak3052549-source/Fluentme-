@@ -93,8 +93,14 @@ December 2026, in Ahmed's words, after a count against the Oxford list found 128
 at A1 or A2 in the 40 B2 units: the rule was always this, and the unit reports were what
 disagreed with it, every one of them asserting a B1 and B2 split with no A1 or A2.
 So the per-unit level accounting is produced by a check from this list and the spine and
-prints the counts it asserts, A1 and A2 included. A number in a report that no check
-produces is a claim, and a claim is not a record.
+prints the counts it asserts, A1 and A2 included.
+
+C1 words are tolerated the same way, as stretch where a unit needs them: 220 cards are C1 in the Oxford 5000, Ahmed decided on 16 December 2026 to leave them
+where they are rather than replace them, and the check prints the count so nobody has
+to argue it. The list itself is docs/b2/c1-cards.tsv, kept as the seed for a future C1
+level and not as a debt.
+
+A number in a report that no check produces is a claim, and a claim is not a record.
 
 What the two sources give us is the level, the word and the order of the grammar.
 Never their sentences, dialogues, exercises, definitions or example lines. That is
