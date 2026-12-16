@@ -1,0 +1,31 @@
+n	headword	pos	cefrj_level	status	note
+1	tale	noun	B1	selected	a story told out loud, with the order the teller chose
+2	narrator	noun	B2	selected	the voice that tells it, who is not always the writer
+3	setting	noun	B1	selected	where and when it happens, before anything happens
+4	perspective	noun	B2	selected	whose eyes the reader is behind
+5	atmosphere	noun	B1	selected	what the room feels like before the plot starts
+6	genre	noun	B2	selected	the shelf the story belongs on, which promises an ending
+8	motive	noun	B1	selected	the reason a character does the thing that starts it
+9	revenge	noun	B2	selected	the motive that keeps a story moving after the first chapter
+10	fate	noun	B2	selected	what the story says was always going to happen
+11	coincidence	noun	B2	selected	the meeting the reader accepts and the critic does not
+12	conflict	noun	B1	selected	the disagreement that is the engine, not the decoration
+13	destiny	noun	B2	selected	fate with a capital letter and a prophecy attached
+15	courage	noun	B1	selected	what a character finds in the chapter they were dreading
+16	coward	noun	B2	selected	the character who runs, and is usually the honest one
+17	cruelty	noun	B2	selected	the thing done on purpose that the plot needs
+18	persistence	noun	B2	selected	the quality that gets a character through the middle
+19	determination	noun	B1	selected	the decision to keep going, said once and shown twice
+20	faith	noun	B2	selected	belief without evidence, which is what a plot turns on
+21	belief	noun	B1	selected	what a character holds true until the climax tests it
+23	dread	noun	B2	selected	the feeling the writer builds for two hundred pages
+24	terror	noun	B1	selected	what the climax is supposed to produce
+25	thrill	noun	B2	selected	the pleasure of being frightened by something safe
+26	despair	noun	B1	selected	the bottom the character reaches before the last chapter
+27	passion	noun	B1	selected	the feeling that makes the choice unreasonable and believable
+28	grief	noun	B2	selected	the loss the story is actually about
+30	theme	noun	B2	selected	what the story is about underneath what happens
+31	moral	noun	B1	selected	the lesson the story offers and the reader may refuse
+32	critic	noun	B1	selected	the reader who writes down what the others felt
+33	popularity	noun	B2	selected	how many people finish it, which is not the same as merit
+34	masterpiece	noun	B2	selected	the book nobody called that in its first year
