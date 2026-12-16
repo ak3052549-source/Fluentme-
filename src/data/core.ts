@@ -6423,7 +6423,37 @@ export const CORE: any = {
                     "en": "Take this medicine twice a day and drink water.",
                     "ar": "خذ هذا الدواء مرتين في اليوم واشرب ماءً كثيرًا."
                 }
-            ]
+            ,
+                    {
+                        "who": "A",
+                        "en": "My head hurts, and my eyes are tired.",
+                        "ar": "رأسي يؤلمني، وعيناي متعبتان."
+                    },
+                    {
+                        "who": "B",
+                        "en": "And your stomach? Does it hurt?",
+                        "ar": "ومعدتك؟ هل تؤلمك؟"
+                    },
+                    {
+                        "who": "A",
+                        "en": "A little. And this tooth, here, is bad.",
+                        "ar": "قليلًا. وهذا الضرس هنا سيئ."
+                    },
+                    {
+                        "who": "B",
+                        "en": "Let me see. Open, please. And your back, any pain there?",
+                        "ar": "دعني أرى. افتح من فضلك. وظهرك، أي ألم هناك؟"
+                    },
+                    {
+                        "who": "A",
+                        "en": "Yes, in my back. And my right hand is always cold.",
+                        "ar": "نعم، في ظهري. ويدي اليمنى باردة دائمًا."
+                    },
+                    {
+                        "who": "B",
+                        "en": "That is the fever. Take this and rest for two days.",
+                        "ar": "هذه هي الحمى. خذ هذا واسترح يومين."
+                    }]
         },
         {
             "id": "D6",
@@ -8004,7 +8034,27 @@ export const CORE: any = {
                     "en": "OK. I'll be quiet. Good night.",
                     "ar": "حسنًا. سأصمت. تصبح على خير."
                 }
-            ]
+            ,
+                    {
+                        "who": "A",
+                        "en": "I'm sad, and a little afraid, but I don't know why.",
+                        "ar": "أنا حزين، وخائف قليلًا، لكنني لا أعرف لماذا."
+                    },
+                    {
+                        "who": "B",
+                        "en": "Do you want help? I can call the doctor.",
+                        "ar": "أتريد مساعدة؟ أستطيع الاتصال بالطبيب."
+                    },
+                    {
+                        "who": "A",
+                        "en": "No. When I'm ill I get angry about small things.",
+                        "ar": "لا. حين أكون مريضًا أغضب من أشياء صغيرة."
+                    },
+                    {
+                        "who": "B",
+                        "en": "That is normal. Sleep now, and I'll be here.",
+                        "ar": "هذا طبيعي. نم الآن، وسأكون هنا."
+                    }]
         },
         {
             "id": "D40",

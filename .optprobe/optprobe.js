@@ -6278,6 +6278,36 @@ var CORE = {
 					"who": "B",
 					"en": "Take this medicine twice a day and drink water.",
 					"ar": "خذ هذا الدواء مرتين في اليوم واشرب ماءً كثيرًا."
+				},
+				{
+					"who": "A",
+					"en": "My head hurts, and my eyes are tired.",
+					"ar": "رأسي يؤلمني، وعيناي متعبتان."
+				},
+				{
+					"who": "B",
+					"en": "And your stomach? Does it hurt?",
+					"ar": "ومعدتك؟ هل تؤلمك؟"
+				},
+				{
+					"who": "A",
+					"en": "A little. And this tooth, here, is bad.",
+					"ar": "قليلًا. وهذا الضرس هنا سيئ."
+				},
+				{
+					"who": "B",
+					"en": "Let me see. Open, please. And your back, any pain there?",
+					"ar": "دعني أرى. افتح من فضلك. وظهرك، أي ألم هناك؟"
+				},
+				{
+					"who": "A",
+					"en": "Yes, in my back. And my right hand is always cold.",
+					"ar": "نعم، في ظهري. ويدي اليمنى باردة دائمًا."
+				},
+				{
+					"who": "B",
+					"en": "That is the fever. Take this and rest for two days.",
+					"ar": "هذه هي الحمى. خذ هذا واسترح يومين."
 				}
 			]
 		},
@@ -7859,6 +7889,26 @@ var CORE = {
 					"who": "B",
 					"en": "OK. I'll be quiet. Good night.",
 					"ar": "حسنًا. سأصمت. تصبح على خير."
+				},
+				{
+					"who": "A",
+					"en": "I'm sad, and a little afraid, but I don't know why.",
+					"ar": "أنا حزين، وخائف قليلًا، لكنني لا أعرف لماذا."
+				},
+				{
+					"who": "B",
+					"en": "Do you want help? I can call the doctor.",
+					"ar": "أتريد مساعدة؟ أستطيع الاتصال بالطبيب."
+				},
+				{
+					"who": "A",
+					"en": "No. When I'm ill I get angry about small things.",
+					"ar": "لا. حين أكون مريضًا أغضب من أشياء صغيرة."
+				},
+				{
+					"who": "B",
+					"en": "That is normal. Sleep now, and I'll be here.",
+					"ar": "هذا طبيعي. نم الآن، وسأكون هنا."
 				}
 			]
 		},
@@ -86603,7 +86653,7 @@ var DLG_AUDIO = {
 	D2: "/assets/D2-Cn5U9oeC.mp3",
 	D3: "/assets/D3-Dhm_xtue.mp3",
 	D4: "/assets/D4-B5iFzh8r.mp3",
-	D5: "/assets/D5-CB_wKOti.mp3",
+	D5: "/assets/D5-CweUtpjr.mp3",
 	D6: "/assets/D6-Yjh2hcfg.mp3",
 	D7: "/assets/D7-BpkbpLga.mp3",
 	D8: "/assets/D8-jrng9LwE.mp3",
@@ -86637,7 +86687,7 @@ var DLG_AUDIO = {
 	D36: "/assets/D36-B5W-7jV8.mp3",
 	D37: "/assets/D37-B2EwmnZt.mp3",
 	D38: "/assets/D38-BtNYxD1i.mp3",
-	D39: "/assets/D39-Drc27P34.mp3",
+	D39: "/assets/D39-BRMEZqqw.mp3",
 	D40: "/assets/D40-CV6WMfKB.mp3",
 	D41: "/assets/D41-g6neQgJJ.mp3",
 	D42: "/assets/D42-DV-LllFP.mp3",

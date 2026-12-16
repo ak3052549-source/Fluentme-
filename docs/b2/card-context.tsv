@@ -1,6 +1,6 @@
 # Snapshot of the coverage tool, not an authority. Regenerate with
 # python3 tests/card_context_test.py --write-baseline; the gate fails
-# when this file and the tool disagree. Written at 2026-12-16 11:55 from abd585ce.
+# when this file and the tool disagree. Written at 2026-12-16 11:57 from 303e1157.
 unit	cards	unmet	unmet_cards
 a2u1	44	0	
 a2u2	44	0	
@@ -65,6 +65,6 @@ u3	16	3	money, week, year
 u4	23	0	
 u5	20	1	inside
 u6	20	0	
-u7	18	11	head, hand, eye, stomach, tooth, back, pain, sad, angry, afraid, help
+u7	18	0	
 u8	28	0	
 u9	21	7	born, everyone, somebody, whose, how many, how often, a lot of
