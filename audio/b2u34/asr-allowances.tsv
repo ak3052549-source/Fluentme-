@@ -1,2 +1,2 @@
-clip	expected	heard	source	reason
-D197-01-A.mp3	I am here for a scarf, and I know how that sounds.	I am here for scarf, and I know how that sounds.	dialogue	sound
+unit	clip	expected	heard	phonemes	why
+B2U34	D197-01-A.mp3	I am here for a scarf, and I know how that sounds.	I am here for scarf, and I know how that sounds.	no phoneme comparison possible: the texts differ by whole words	dialogue; sound

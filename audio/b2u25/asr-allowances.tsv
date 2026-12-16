@@ -1,2 +1,2 @@
-clip	expected	heard	source	reason
-D170-12-B.mp3	The queue is the answer until the boat comes.	The cue is the answer until the bolt comes.	dialogue	sound
+unit	clip	expected	heard	phonemes	why
+B2U25	D170-12-B.mp3	The queue is the answer until the boat comes.	The cue is the answer until the bolt comes.	word 8: 'bˈoʊt' vs 'bˈoʊlt', 1 phoneme(s)	dialogue; sound

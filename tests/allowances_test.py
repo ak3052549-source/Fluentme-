@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'scripts'))
 import verify_unit_audio as V  # noqa: E402
 
-HEADER = ['clip', 'expected', 'heard', 'source', 'reason']
+HEADER = ['unit', 'clip', 'expected', 'heard', 'phonemes', 'why']
 REASONS = {'sound', 'notation'}
 # A unit that needs more than this is not the recogniser being unlucky.
 SOUND_LIMIT = 15
@@ -70,7 +70,9 @@ def main():
             if len(cells) != len(HEADER):
                 problems.append('%s: %d cells in %r' % (unit, len(cells), cells[0]))
                 continue
-            clip, expected, heard, source, reason = cells
+            _unit, clip, expected, heard, _phon, why = cells
+            parts = [x.strip() for x in why.split(';')]
+            source, reason = parts[0], (parts[1] if len(parts) > 1 else '')
             if reason not in REASONS:
                 problems.append('%s %s: reason %r is neither sound nor notation' % (unit, clip, reason))
             if reason == 'notation':

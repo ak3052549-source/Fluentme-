@@ -597,17 +597,25 @@ def judge(d, cache, skip=0, limit=0, quiet=False, compare=False, plant=None):
     # carried over here rather than dropped.
     path = os.path.join(d, 'asr-allowances.tsv')
     kept = []
+    unit = os.path.basename(os.path.dirname(path)).upper()
     if os.path.exists(path):
         for row in open(path, encoding='utf-8').read().splitlines()[1:]:
             if not row.strip():
                 continue
             cells = row.split('\t')
-            if len(cells) >= 4 and cells[3] != 'word':
+            why = cells[5] if len(cells) > 5 else ''
+            if len(cells) >= 6 and not why.split(';')[0].strip() == 'word':
+                kept.append(row)
+            elif len(cells) >= 4 and cells[3] != 'word':
                 kept.append(row)
     with open(path, 'w', encoding='utf-8') as fh:
-        fh.write('clip\texpected\theard\tsource\treason\n')
+        fh.write('unit\tclip\texpected\theard\tphonemes\twhy\n')
         for name, want, got in allowed:
-            fh.write('%s\t%s\t%s\tword\t%s\n' % (name, want, got, allowance_reason(want, got)))
+            heard, _, note = got.partition(' | ')
+            phonemes = note or 'no phoneme differs: the transcript matches the text'
+            reason = allowance_reason(want, heard)
+            fh.write('%s\t%s\t%s\t%s\t%s\tword; %s; the recogniser, not the voice\n'
+                     % (unit, name, want, heard, phonemes, reason))
         for row in kept:
             fh.write(row + '\n')
     if allowed:

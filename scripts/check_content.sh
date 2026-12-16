@@ -32,6 +32,7 @@ for t in \
     card_context_test \
     times_rule_test \
     transcript_cache_test \
+    allowance_report_test \
     spine_accounting_test \
     dialogue_parity_test \
     listen_quote_test \
