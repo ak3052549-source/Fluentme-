@@ -142,7 +142,7 @@ export const B2U18_EXAM = [
             "The filter is not behind the back."
         ],
         "answer": 0,
-        "why": "\"Then call them, and do not open up the back yourself.\" then \"the guarantee is gone the moment you do.\"",
+        "why": "\"Then do not open the back of this one, because the guarantee goes the moment you do.\"",
         "listenIndex": 1
     },
     {
@@ -156,7 +156,7 @@ export const B2U18_EXAM = [
             "There is no difference for the guarantee."
         ],
         "answer": 0,
-        "why": "\"A broken belt is your fault. A worn belt is the machine's.\"",
+        "why": "\"Because a damaged seal is your fault and a worn belt is theirs.\"",
         "listenIndex": 2
     },
     {
