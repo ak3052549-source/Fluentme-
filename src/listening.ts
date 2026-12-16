@@ -1478,18 +1478,18 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "Why does Hoda want money for the greenhouse this year?", options: ["It pays for itself in two seasons.", "The council has spare money.", "It is cheaper than the canal.", "The farmers asked for it."], answer: 0, why: "\"It pays for itself in two seasons.\" and \"Then put money in it this year, not next.\"" },
     ],
     D147: [
-        { q: "In Listening 1, why does Nour tell Samir not to open up the back?", options: ["The guarantee is gone the moment he does.", "The back is too heavy for one person.", "The engineer is already on his way.", "The filter is not behind the back."], answer: 0, why: "\"the guarantee is gone the moment you do.\"" },
+        { q: "In Listening 1, why does Nour tell Samir not to open up the back?", options: ["The guarantee is gone the moment he does.", "The back is too heavy for one person.", "The engineer is already on his way.", "The filter is not behind the back."], answer: 0, why: "\"the guarantee goes the moment you do.\"" },
         { q: "What does Nour say a worn belt does?", options: ["It slips and stops the drum.", "It breaks the drum.", "It makes the machine loud.", "It blocks the filter."], answer: 0, why: "\"a worn belt slips, and a slipping belt stops the drum.\"" },
-        { q: "What should Samir find before he calls?", options: ["The receipt.", "The manual.", "The engineer's number.", "The confirmation."], answer: 0, why: "\"the receipt is the proof\" and \"find the drawer before you call, not after.\"" },
+        { q: "What does Nour tell Samir to do with all the faults?", options: ["Write one email with all of it.", "Call the shop four more times.", "Open the back and look.", "Wait for the engineer."], answer: 0, why: "\"write one email with all of it\"" },
     ],
     D148: [
         { q: "In Listening 2, why does the guarantee still hold?", options: ["Nobody opened the machine.", "The machine is new.", "The engineer came himself.", "The part is still in the van."], answer: 0, why: "\"The guarantee holds because nobody opened it.\"" },
-        { q: "How long will the part take to arrive?", options: ["Four days.", "Two days.", "One week.", "Ten days."], answer: 0, why: "\"awaiting it takes four days.\"" },
-        { q: "What is the difference between a broken belt and a worn belt?", options: ["A broken belt is the owner's fault and a worn one is the machine's.", "A broken belt is cheaper to replace.", "A worn belt is not covered at all.", "There is no difference for the guarantee."], answer: 0, why: "\"A broken belt is your fault. A worn belt is the machine's.\"" },
+        { q: "How long will the part take to arrive?", options: ["Four days.", "Two days.", "One week.", "Ten days."], answer: 0, why: "\"we await it for four days.\"" },
+        { q: "How does the engineer compare the two jobs?", options: ["The bulb takes two minutes and the part four days.", "Both take four days.", "The bulb takes four days and the part two minutes.", "Neither can be done this week."], answer: 0, why: "\"A bulb is a two-minute job and the part is a four-day one.\"" },
     ],
     D149: [
         { q: "In Listening 3, why is the visit not really scheduled?", options: ["No time was given and no confirmation came.", "The engineer is on holiday.", "The company closed the file.", "Samir cancelled it."], answer: 0, why: "\"She did not say, and no confirmation came.\" then \"It is only written down.\"" },
-        { q: "What did the restart actually do?", options: ["It ruled out half the fault.", "It reset the software.", "It made the screen say something new.", "It was required before the visit."], answer: 0, why: "\"It ruled out half the fault.\"" },
+        { q: "Why does Nour want the dates in the second letter?", options: ["The dates are the proof.", "The dates are shorter to write.", "The company asked for them.", "They replace the fault."], answer: 0, why: "\"the dates are the proof.\"" },
         { q: "What does Nour tell Samir to put in the email?", options: ["The dates, not the feelings.", "The feelings, not the dates.", "Only the fault.", "Only the engineer's name."], answer: 0, why: "\"Write the dates, not the feelings.\"" },
     ],
     D150: [

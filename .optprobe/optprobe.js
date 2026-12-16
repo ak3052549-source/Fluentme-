@@ -28072,13 +28072,13 @@ var B2U18_DIALOGUES = [
 		"id": "D147",
 		"title_ar": "العطل",
 		"title_en": "The failure",
-		"scene_ar": "الاثنين صباحًا، مطبخ، وجهاز توقّف والملابس بداخله.",
+		"scene_ar": "ثلاثاء في المطبخ، وغسالة توقّفت والملابس بداخلها.",
 		"book_ref": "",
 		"lines": [
 			{
 				"who": "A",
-				"en": "It stopped in the middle of the wash, and the clothes are still in it.",
-				"ar": "توقّفت في وسط الغسلة، والملابس ما زالت بداخلها."
+				"en": "The machine stopped in the middle of the wash, and the clothes are still in it.",
+				"ar": "توقّفت الغسالة في وسط الغسلة، والملابس ما زالت بداخلها."
 			},
 			{
 				"who": "B",
@@ -28087,18 +28087,18 @@ var B2U18_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "A little, and it does not go away.",
-				"ar": "قليل، ولا يذهب."
+				"en": "A little, and the door is stuck shut.",
+				"ar": "قليل، والباب عالق مغلقًا."
 			},
 			{
 				"who": "B",
-				"en": "Then it is the filter, and the filter is supposed to be cleaned every month.",
-				"ar": "إذن هو الفلتر، والمفروض أن يُنظّف الفلتر كل شهر."
+				"en": "Then the water is not draining, and a jam in the filter is the usual reason.",
+				"ar": "إذن الماء لا يصرف، والانسداد في الفلتر هو السبب المعتاد."
 			},
 			{
 				"who": "A",
 				"en": "Nobody told me it had a filter.",
-				"ar": "لم يقل لي أحد إن له فلترًا."
+				"ar": "لم يقل لي أحد إن لها فلترًا."
 			},
 			{
 				"who": "B",
@@ -28107,33 +28107,33 @@ var B2U18_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The shop is supposed to send somebody.",
-				"ar": "المفروض أن يرسل المتجر أحدًا."
+				"en": "The kettle stopped on Monday, and now the machine. Two faults in one week.",
+				"ar": "الغلاية توقّفت الاثنين، والآن الغسالة. عطلان في أسبوع."
 			},
 			{
 				"who": "B",
-				"en": "They are supposed to, and they are supposed to do it in three days.",
-				"ar": "المفروض ذلك، والمفروض أن يفعلوه في ثلاثة أيام."
+				"en": "The kettle was the plug, and I told you the plug was loose.",
+				"ar": "الغلاية كانت القابس، وقلت لك إن القابس مرتخٍ."
 			},
 			{
 				"who": "A",
-				"en": "It has been five.",
-				"ar": "مضت خمسة."
+				"en": "It was the plug, and I mended it with a screwdriver.",
+				"ar": "كان القابس، وأصلحته بمفك."
 			},
 			{
 				"who": "B",
-				"en": "Then call them, and do not open up the back yourself.",
-				"ar": "إذن اتصل بهم، ولا تفتح الظهر بنفسك."
+				"en": "Then do not open the back of this one, because the guarantee goes the moment you do.",
+				"ar": "إذن لا تفتح ظهر هذه، لأن الضمان يذهب في اللحظة التي تفعل فيها ذلك."
 			},
 			{
 				"who": "A",
-				"en": "Why not?",
-				"ar": "ولمَ لا؟"
+				"en": "Why does the guarantee matter more than the wash?",
+				"ar": "ولمَ الضمان أهم من الغسيل؟"
 			},
 			{
 				"who": "B",
-				"en": "Because the guarantee is gone the moment you do.",
-				"ar": "لأن الضمان يذهب في اللحظة التي تفعل فيها ذلك."
+				"en": "Because a damaged seal is your fault and a worn belt is theirs.",
+				"ar": "لأن العازل التالف عيبك، والحزام المهترئ عيبهم."
 			},
 			{
 				"who": "A",
@@ -28157,23 +28157,23 @@ var B2U18_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "And if they say it is not covered?",
-				"ar": "وإن قالوا إنه غير مشمول؟"
+				"en": "Machines break down, and this one picked the week the dishwasher went too.",
+				"ar": "الأجهزة تتعطّل، وهذه اختارت الأسبوع الذي تعطّلت فيه غسالة الأطباق أيضًا."
 			},
 			{
 				"who": "B",
-				"en": "Then you find the receipt, because the receipt is the proof.",
-				"ar": "إذن ابحث عن الإيصال، لأن الإيصال هو الدليل."
+				"en": "The dishwasher leaves water at the bottom for the same reason, and the refrigerator is the one that cannot wait until Thursday.",
+				"ar": "غسالة الأطباق تترك ماءً في القاع للسبب نفسه، والثلاجة هي التي لا تحتمل الانتظار إلى الخميس."
 			},
 			{
 				"who": "A",
-				"en": "The receipt is in a drawer somewhere.",
-				"ar": "الإيصال في درج ما."
+				"en": "The refrigerator is fine. It is the heating that failed in the coldest week.",
+				"ar": "الثلاجة بخير. التدفئة هي التي تعطّلت في أبرد أسبوع."
 			},
 			{
 				"who": "B",
-				"en": "Then find the drawer before you call, not after.",
-				"ar": "إذن ابحث عن الدرج قبل أن تتصل، لا بعده."
+				"en": "Then write one email with all of it, and put the breakdown in the first line.",
+				"ar": "إذن اكتب بريدًا واحدًا فيه كل ذلك، وضع العطل الكبير في السطر الأول."
 			}
 		]
 	},
@@ -28181,7 +28181,7 @@ var B2U18_DIALOGUES = [
 		"id": "D148",
 		"title_ar": "التشخيص",
 		"title_en": "The diagnostics",
-		"scene_ar": "الثلاثاء، المطبخ نفسه، وفنّي رأى هذا الطراز من قبل.",
+		"scene_ar": "الأربعاء في المطبخ، وفنّي يفتح المقدّمة.",
 		"book_ref": "",
 		"lines": [
 			{
@@ -28196,7 +28196,7 @@ var B2U18_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "The belt, and the drum it turns. Open up the front and you can see both.",
+				"en": "The belt, and the drum it turns. Open the front and you can see both.",
 				"ar": "الحزام، والأسطوانة التي يديرها. افتح المقدّمة وسترى الاثنين."
 			},
 			{
@@ -28226,68 +28226,68 @@ var B2U18_DIALOGUES = [
 			},
 			{
 				"who": "C",
-				"en": "The part is not in the van. We await it, and awaiting it takes four days.",
-				"ar": "القطعة ليست في العربة. ننتظرها، وانتظارها يستغرق أربعة أيام."
+				"en": "The part is not in the van. We appoint a day, and we await it for four days.",
+				"ar": "القطعة ليست في العربة. نحدّد يومًا، وننتظرها أربعة أيام."
 			},
 			{
 				"who": "A",
-				"en": "Four days without a washing machine.",
-				"ar": "أربعة أيام بلا غسالة."
+				"en": "Four days without a machine, and the bulb in the hall has gone too.",
+				"ar": "أربعة أيام بلا جهاز، ومصباح الردهة انطفأ أيضًا."
 			},
 			{
 				"who": "C",
-				"en": "Four days, and the machine is supposed to last ten years.",
-				"ar": "أربعة أيام، والمفروض أن يدوم الجهاز عشر سنوات."
+				"en": "A bulb is a two-minute job and the part is a four-day one. They are not the same kind of fault.",
+				"ar": "المصباح عمل دقيقتين والقطعة عمل أربعة أيام. ليسا العطل نفسه."
 			},
 			{
 				"who": "A",
-				"en": "It lasted two.",
-				"ar": "دام سنتين."
+				"en": "The screen freezes at the same point every time I start it, and that is the part that is annoying.",
+				"ar": "الشاشة تتجمّد عند النقطة نفسها كل مرة أشغّله، وهذا هو الجزء المزعج."
 			},
 			{
 				"who": "C",
-				"en": "Then say that in the email, and say the belt was worn, not broken.",
-				"ar": "إذن قل ذلك في البريد، وقل إن الحزام كان مهترئًا لا مكسورًا."
+				"en": "A screen that freezes is a board, not a belt, and the board is not what stopped the drum.",
+				"ar": "الشاشة التي تتجمّد لوح إلكتروني لا حزام، واللوح ليس ما أوقف الأسطوانة."
 			},
 			{
 				"who": "A",
-				"en": "What is the difference?",
-				"ar": "وما الفرق؟"
+				"en": "Then the diagnosis is the belt, and the freeze is a second fault.",
+				"ar": "إذن التشخيص هو الحزام، والتجمّد عطل ثانٍ."
 			},
 			{
 				"who": "C",
-				"en": "A broken belt is your fault. A worn belt is the machine's.",
-				"ar": "الحزام المكسور عيبك. والحزام المهترئ عيب الجهاز."
+				"en": "A second fault under the same guarantee, and the same visit covers it, so do not turn off the machine at the wall before I see it.",
+				"ar": "عطل ثانٍ تحت الضمان نفسه، والزيارة نفسها تغطيه، فلا تُطفئ الجهاز من المفتاح قبل أن أراه."
 			},
 			{
 				"who": "A",
-				"en": "And the water at the bottom?",
-				"ar": "والماء في القاع؟"
+				"en": "The self-service counter at the shop has nobody at it, so I could not even ask.",
+				"ar": "منصة الخدمة الذاتية في المتجر لا يقف عندها أحد، فلم أستطع حتى أن أسأل."
 			},
 			{
 				"who": "C",
-				"en": "The filter is clogged, and it is clogged because it was never cleaned.",
-				"ar": "الفلتر مسدود، ومسدود لأنه لم يُنظّف قط."
+				"en": "A clog in the filter is the third fault, and a clog is the cheapest one to end.",
+				"ar": "انسداد الفلتر عطل ثالث، والانسداد أرخص عطل ينتهي."
 			},
 			{
 				"who": "A",
-				"en": "Nobody told me.",
-				"ar": "لم يقل لي أحد."
+				"en": "I wanted a working machine, and the hotline is useless.",
+				"ar": "أردت جهازًا يعمل، والخط الساخن عديم الفائدة."
 			},
 			{
 				"who": "C",
-				"en": "The manual told you, and the manual is the confirmation that you were told.",
-				"ar": "الدليل قال لك، والدليل هو التأكيد أنك أُخبرت."
+				"en": "The hotline is useless, and the app is worse, and neither of them is my fault.",
+				"ar": "الخط الساخن عديم الفائدة، والتطبيق أسوأ، ولا شيء منهما عيبًا عليّ."
 			},
 			{
 				"who": "A",
-				"en": "So I clean up the filter every month from now on.",
-				"ar": "إذن أنظّف الفلتر كل شهر من الآن."
+				"en": "The watch they sold me is supposed to be waterproof, and it stopped in the shower.",
+				"ar": "الساعة التي باعوني إياها المفروض أنها مقاومة للماء، وقد توقّفت في الحمّام."
 			},
 			{
 				"who": "C",
-				"en": "Every month, and the machine gives you eight more years.",
-				"ar": "كل شهر، ويعطيك الجهاز ثماني سنوات أخرى."
+				"en": "Waterproof has a depth in the small print, and the small print is where the guarantee lives.",
+				"ar": "المقاومة للماء لها عمق في الشروط الصغيرة، والشروط الصغيرة هي بيت الضمان."
 			}
 		]
 	},
@@ -28295,7 +28295,7 @@ var B2U18_DIALOGUES = [
 		"id": "D149",
 		"title_ar": "إعادة التشغيل",
 		"title_en": "The restart",
-		"scene_ar": "الخميس، على الهاتف، وشركة مفروض أن تردّ.",
+		"scene_ar": "الخميس في المطبخ، ووعد بزيارة لم تصل.",
 		"book_ref": "",
 		"lines": [
 			{
@@ -28330,6 +28330,56 @@ var B2U18_DIALOGUES = [
 			},
 			{
 				"who": "A",
+				"en": "By the third call I was frustrated, and I said so on the phone.",
+				"ar": "في المكالمة الثالثة كنت محبطًا، وقلت ذلك على الهاتف."
+			},
+			{
+				"who": "B",
+				"en": "You said it to the person who could not help, and that is where patience runs out.",
+				"ar": "قلته لمن لا يستطيع المساعدة، وهناك ينفد الصبر."
+			},
+			{
+				"who": "A",
+				"en": "Patience ran out on Tuesday, and the visit was for Tuesday.",
+				"ar": "نفد الصبر الثلاثاء، والزيارة كانت للثلاثاء."
+			},
+			{
+				"who": "B",
+				"en": "Then the visit was inconvenient for them and the fault is inconvenient for you, and neither is an emergency.",
+				"ar": "إذن كانت الزيارة غير مناسبة لهم والعطل غير مناسب لك، ولا شيء منهما طارئ."
+			},
+			{
+				"who": "A",
+				"en": "It is not an emergency. It is nine days.",
+				"ar": "ليس طارئًا. إنها تسعة أيام."
+			},
+			{
+				"who": "B",
+				"en": "Nine days is a frustration, and a frustration is a letter, not a shout.",
+				"ar": "تسعة أيام إحباط، والإحباط رسالة لا صيحة."
+			},
+			{
+				"who": "A",
+				"en": "I wrote the letter in plain frustration and sent it to everyone.",
+				"ar": "كتبت الرسالة بإحباط صريح وأرسلتها إلى الجميع."
+			},
+			{
+				"who": "B",
+				"en": "Good. Now write the second one with the dates in it, because the dates are the proof.",
+				"ar": "جيد. اكتب الآن الثانية وفيها التواريخ، لأن التواريخ هي الدليل."
+			},
+			{
+				"who": "A",
+				"en": "I was furious when I wrote the first one, and it reads that way.",
+				"ar": "كنت غاضبًا جدًا حين كتبت الأولى، وهي تُقرأ كذلك."
+			},
+			{
+				"who": "B",
+				"en": "Furious reads well once and badly twice, so the second one is calm.",
+				"ar": "الغضب الشديد يُقرأ جيدًا مرة وبشكل سيئ مرتين، فلتكن الثانية هادئة."
+			},
+			{
+				"who": "A",
 				"en": "The engineer is unavailable until Thursday.",
 				"ar": "الفنّي غير متاح إلى الخميس."
 			},
@@ -28340,73 +28390,23 @@ var B2U18_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "And he is not here.",
-				"ar": "وهو ليس هنا."
+				"en": "And he is not here, so the machine is still full of water.",
+				"ar": "وهو ليس هنا، فالغسالة ما زالت مليئة بالماء."
 			},
 			{
 				"who": "B",
-				"en": "Turn it off at the wall.",
-				"ar": "أطفئه من المفتاح."
+				"en": "Then shut it down at the wall and tell me what the screen says.",
+				"ar": "إذن أغلقه من المفتاح وقل لي ماذا تقول الشاشة."
 			},
 			{
 				"who": "A",
-				"en": "I did.",
-				"ar": "فعلت."
+				"en": "It says the same thing it said on Monday, and I have no patience left for it.",
+				"ar": "تقول الشيء نفسه الذي قالته الاثنين، ولم يبقَ لي صبر عليها."
 			},
 			{
 				"who": "B",
-				"en": "Wait a minute, then turn it on again, and tell me what the screen says.",
-				"ar": "انتظر دقيقة، ثم شغّله، وقل لي ماذا تقول الشاشة."
-			},
-			{
-				"who": "A",
-				"en": "It says the same thing it said on Monday.",
-				"ar": "تقول الشيء نفسه الذي قالته الاثنين."
-			},
-			{
-				"who": "B",
-				"en": "Then it is not the software, and shutting it down and starting it again will not help.",
-				"ar": "إذن ليست البرمجيات، وإغلاقه وتشغيله من جديد لن ينفع."
-			},
-			{
-				"who": "A",
-				"en": "So the whole restart was for nothing.",
-				"ar": "إذن إعادة التشغيل كلها بلا فائدة."
-			},
-			{
-				"who": "B",
-				"en": "It was for something. It ruled out half the fault.",
-				"ar": "كانت لشيء. استبعدت نصف العطل."
-			},
-			{
-				"who": "A",
-				"en": "I am supposed to have a working machine by now.",
-				"ar": "المفروض أن يكون عندي جهاز يعمل الآن."
-			},
-			{
-				"who": "B",
-				"en": "You are supposed to, and they are supposed to answer. Neither of those is happening.",
-				"ar": "المفروض ذلك، والمفروض أن يردّوا. ولا شيء من هذا يحدث."
-			},
-			{
-				"who": "A",
-				"en": "I am going to write to them.",
-				"ar": "سأكتب إليهم."
-			},
-			{
-				"who": "B",
-				"en": "Write the dates, not the feelings. Four calls, four dates, one scheduled visit that did not happen.",
-				"ar": "اكتب التواريخ لا المشاعر. أربع مكالمات، أربعة تواريخ، وزيارة مقرّرة لم تحدث."
-			},
-			{
-				"who": "A",
-				"en": "And the feelings?",
-				"ar": "والمشاعر؟"
-			},
-			{
-				"who": "B",
-				"en": "The feelings go in one line at the end, and they are much stronger there.",
-				"ar": "المشاعر تُكتب في سطر واحد في الآخر، وهي هناك أقوى بكثير."
+				"en": "Write the dates, not the feelings. Four calls, four dates, one appointment that did not happen.",
+				"ar": "اكتب التواريخ لا المشاعر. أربع مكالمات، أربعة تواريخ، وموعد لم يحدث."
 			}
 		]
 	}
@@ -83049,7 +83049,7 @@ var LISTEN_QUESTIONS = {
 				"The filter is not behind the back."
 			],
 			answer: 0,
-			why: "\"the guarantee is gone the moment you do.\""
+			why: "\"the guarantee goes the moment you do.\""
 		},
 		{
 			q: "What does Nour say a worn belt does?",
@@ -83063,15 +83063,15 @@ var LISTEN_QUESTIONS = {
 			why: "\"a worn belt slips, and a slipping belt stops the drum.\""
 		},
 		{
-			q: "What should Samir find before he calls?",
+			q: "What does Nour tell Samir to do with all the faults?",
 			options: [
-				"The receipt.",
-				"The manual.",
-				"The engineer's number.",
-				"The confirmation."
+				"Write one email with all of it.",
+				"Call the shop four more times.",
+				"Open the back and look.",
+				"Wait for the engineer."
 			],
 			answer: 0,
-			why: "\"the receipt is the proof\" and \"find the drawer before you call, not after.\""
+			why: "\"write one email with all of it\""
 		}
 	],
 	D148: [
@@ -83095,18 +83095,18 @@ var LISTEN_QUESTIONS = {
 				"Ten days."
 			],
 			answer: 0,
-			why: "\"awaiting it takes four days.\""
+			why: "\"we await it for four days.\""
 		},
 		{
-			q: "What is the difference between a broken belt and a worn belt?",
+			q: "How does the engineer compare the two jobs?",
 			options: [
-				"A broken belt is the owner's fault and a worn one is the machine's.",
-				"A broken belt is cheaper to replace.",
-				"A worn belt is not covered at all.",
-				"There is no difference for the guarantee."
+				"The bulb takes two minutes and the part four days.",
+				"Both take four days.",
+				"The bulb takes four days and the part two minutes.",
+				"Neither can be done this week."
 			],
 			answer: 0,
-			why: "\"A broken belt is your fault. A worn belt is the machine's.\""
+			why: "\"A bulb is a two-minute job and the part is a four-day one.\""
 		}
 	],
 	D149: [
@@ -83122,15 +83122,15 @@ var LISTEN_QUESTIONS = {
 			why: "\"She did not say, and no confirmation came.\" then \"It is only written down.\""
 		},
 		{
-			q: "What did the restart actually do?",
+			q: "Why does Nour want the dates in the second letter?",
 			options: [
-				"It ruled out half the fault.",
-				"It reset the software.",
-				"It made the screen say something new.",
-				"It was required before the visit."
+				"The dates are the proof.",
+				"The dates are shorter to write.",
+				"The company asked for them.",
+				"They replace the fault."
 			],
 			answer: 0,
-			why: "\"It ruled out half the fault.\""
+			why: "\"the dates are the proof.\""
 		},
 		{
 			q: "What does Nour tell Samir to put in the email?",
@@ -86382,9 +86382,9 @@ var DLG_AUDIO = {
 	D144: "/assets/D144-ncEyAEwe.mp3",
 	D145: "/assets/D145-p1QKGjGn.mp3",
 	D146: "/assets/D146-CrEzdtx5.mp3",
-	D147: "/assets/D147-BMHmLBy9.mp3",
-	D148: "/assets/D148-C2bxb0AQ.mp3",
-	D149: "/assets/D149-CI4-wjMo.mp3",
+	D147: "/assets/D147-DWAN9m8G.mp3",
+	D148: "/assets/D148-DYR6n84r.mp3",
+	D149: "/assets/D149-BbQiWF8p.mp3",
 	D150: "/assets/D150-CXy69US1.mp3",
 	D151: "/assets/D151-kB97J2JN.mp3",
 	D152: "/assets/D152-DSRdRq1p.mp3",
