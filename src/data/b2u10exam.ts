@@ -17,7 +17,7 @@ export const B2U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ each section in one line.",
+        "prompt": "Before the meeting, ___ the report in three sentences so people can read it on the way in.",
         "options": [
             "Summarise",
             "Illustrate",
@@ -25,7 +25,7 @@ export const B2U10_EXAM = [
             "Engage"
         ],
         "answer": 0,
-        "why": "Summarise means state the main points briefly."
+        "why": "To summarise is to state the main points briefly, and three sentences is that."
     },
     {
         "kind": "word",

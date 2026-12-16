@@ -17,7 +17,7 @@ export const B2U33_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ is the first thing asked and the last thing available.",
+        "prompt": "Without ___, the desk can only write a street and a name.",
         "options": [
             "Sanitation",
             "Identity",
@@ -25,7 +25,7 @@ export const B2U33_EXAM = [
             "Distribution"
         ],
         "answer": 1,
-        "why": "Identity is the paper that says who someone is, and it is what the desk asks for first and gets last."
+        "why": "Identity is the paper that says who someone is, and without it a street and a name are all the desk can record."
     },
     {
         "kind": "word",
@@ -43,7 +43,7 @@ export const B2U33_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ is not a detail; it is the difference between a hall and a hospital.",
+        "prompt": "The inspector failed the hall on ___ before he looked at the beds.",
         "options": [
             "Clothing",
             "Sanitation",
@@ -51,7 +51,7 @@ export const B2U33_EXAM = [
             "Search"
         ],
         "answer": 1,
-        "why": "Sanitation is the part of a shelter that fails first, and it is the real emergency."
+        "why": "Sanitation is the part of a shelter that fails first, and here it failed before the beds were looked at."
     },
     {
         "kind": "word",

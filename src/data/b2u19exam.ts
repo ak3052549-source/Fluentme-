@@ -69,7 +69,7 @@ export const B2U19_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "She ___ that the number came from a press release.",
+        "prompt": "Nobody ___ that the figure came from a press release until the editor asked.",
         "options": [
             "found out",
             "looked up",
@@ -77,7 +77,7 @@ export const B2U19_EXAM = [
             "sought out"
         ],
         "answer": 0,
-        "why": "To find out is to discover a fact you did not know."
+        "why": "To find out is to discover a fact you did not know, and the press release was that fact."
     },
     {
         "kind": "grammar",

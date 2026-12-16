@@ -4,7 +4,7 @@ export const B2U24_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A wheelchair needs ninety centimetres, and the ___ has eighty.",
+        "prompt": "He could not get the chair through the ___, so he used the fire door.",
         "options": [
             "doorway",
             "aisle",
@@ -12,7 +12,7 @@ export const B2U24_EXAM = [
             "stage"
         ],
         "answer": 0,
-        "why": "The doorway is the frame you pass through, and how wide it is."
+        "why": "The doorway is the frame you pass through, and the one he could not pass through is why he used the fire door."
     },
     {
         "kind": "word",
@@ -56,7 +56,7 @@ export const B2U24_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The echo ___ hearing for everyone in the back six rows.",
+        "prompt": "Loud music ___ hearing slowly, and nobody notices in the first year.",
         "options": [
             "impairs",
             "assists",
@@ -64,12 +64,12 @@ export const B2U24_EXAM = [
             "backs up"
         ],
         "answer": 0,
-        "why": "To impair is to weaken a sense or a function."
+        "why": "To impair is to weaken a sense or a function, and loud music does it slowly."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ are for the language and captions are for the sound.",
+        "prompt": "The film had ___ in Arabic and captions for the deaf audience.",
         "options": [
             "Subtitles",
             "Stairs",
@@ -77,7 +77,7 @@ export const B2U24_EXAM = [
             "Aisles"
         ],
         "answer": 0,
-        "why": "Subtitles translate the speech for another language; captions write out the sound itself, including what is not speech."
+        "why": "Subtitles translate the speech into another language, which is what the Arabic is here; captions are the other thing the film also had."
     },
     {
         "kind": "grammar",

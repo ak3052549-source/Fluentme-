@@ -56,7 +56,7 @@ export const B2U22_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "They ___ six people and hired two in the same week.",
+        "prompt": "Four drivers were ___ when the contract moved north.",
         "options": [
             "laid off",
             "walked out",
@@ -64,12 +64,12 @@ export const B2U22_EXAM = [
             "threw out"
         ],
         "answer": 0,
-        "why": "To lay off is to dismiss workers because the work has gone."
+        "why": "To lay off is to dismiss workers because the work has gone, and the contract moving north is that."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The representative ___ when the list was refused.",
+        "prompt": "Half the committee ___ when the vote was taken without them.",
         "options": [
             "walked out",
             "laid off",
@@ -77,7 +77,7 @@ export const B2U22_EXAM = [
             "represented"
         ],
         "answer": 0,
-        "why": "To walk out is to leave a meeting or a job in protest."
+        "why": "To walk out is to leave a meeting in protest, which is what half the committee did when the vote went ahead without them."
     },
     {
         "kind": "grammar",

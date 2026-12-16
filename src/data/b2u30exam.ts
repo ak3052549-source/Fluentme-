@@ -17,7 +17,7 @@ export const B2U30_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ refused the building and approved the car park beside it.",
+        "prompt": "The ___ office refused the building and approved the car park beside it.",
         "options": [
             "Planning",
             "Construction",
@@ -25,7 +25,7 @@ export const B2U30_EXAM = [
             "The rate"
         ],
         "answer": 0,
-        "why": "Planning is the office that decides what may be built where."
+        "why": "Planning is the office that decides what may be built where, which is what refused one and approved the other."
     },
     {
         "kind": "word",

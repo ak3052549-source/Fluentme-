@@ -69,7 +69,7 @@ export const B2U40_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The director ___ the new plan in the same meeting.",
+        "prompt": "The board ___ the smaller scope without a vote.",
         "options": [
             "endorses",
             "trims",
@@ -77,7 +77,7 @@ export const B2U40_EXAM = [
             "stands"
         ],
         "answer": 0,
-        "why": "To endorse is to put your name to the plan in front of the people who will do it."
+        "why": "To endorse is to put your name to a plan in front of the people who will do it, and the board did it without a vote."
     },
     {
         "kind": "grammar",

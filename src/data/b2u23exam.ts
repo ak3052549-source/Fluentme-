@@ -69,15 +69,15 @@ export const B2U23_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "She ___ for the supervisor for two days and the two days changed the rota.",
+        "prompt": "When the supervisor went to a funeral, a nurse from the next ward ___ for her until Friday.",
         "options": [
             "stood in",
             "moved up",
-            "sat in",
+            "gave in",
             "got up"
         ],
         "answer": 0,
-        "why": "To stand in is to do somebody's job for a short time."
+        "why": "To stand in is to do somebody's job for a short time; gave in and got up take no for."
     },
     {
         "kind": "grammar",

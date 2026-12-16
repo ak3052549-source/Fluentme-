@@ -30,7 +30,7 @@ export const B2U31_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ is built in the minutes nobody enjoys.",
+        "prompt": "It was not speed that won it but ___, built over two winters.",
         "options": [
             "Endurance",
             "Sweat",
@@ -38,7 +38,7 @@ export const B2U31_EXAM = [
             "Nutrition"
         ],
         "answer": 0,
-        "why": "Endurance is how long you can keep going, and it grows in the minutes nobody enjoys."
+        "why": "Endurance is how long you can keep going, and two winters of it won rather than speed."
     },
     {
         "kind": "word",

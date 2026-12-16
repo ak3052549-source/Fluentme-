@@ -4,7 +4,7 @@ export const B2U27_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ is the work: the tenth time is the first time it is the same.",
+        "prompt": "The ___ is what makes the tenth performance the same as the first.",
         "options": [
             "Repetition",
             "Tension",
@@ -12,7 +12,7 @@ export const B2U27_EXAM = [
             "Scenery"
         ],
         "answer": 0,
-        "why": "Repetition is doing it again until the tenth time is the same as the first."
+        "why": "Repetition is doing it again until the tenth time is the same as the first, which is what the sentence names."
     },
     {
         "kind": "word",

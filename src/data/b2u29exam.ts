@@ -30,7 +30,7 @@ export const B2U29_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ is not a rest; it is a job with hours.",
+        "prompt": "Her ___ took six months and two setbacks.",
         "options": [
             "Recovery",
             "Bruise",
@@ -38,12 +38,12 @@ export const B2U29_EXAM = [
             "Elbow"
         ],
         "answer": 0,
-        "why": "Recovery is the period between the injury and the old life, and it has hours like a job."
+        "why": "Recovery is the period between the injury and the old life, and hers took six months and survived two setbacks."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The bone ___ in six weeks whether you are patient or not.",
+        "prompt": "The cut ___ faster when the bandage stays on.",
         "options": [
             "heals",
             "limps",
@@ -51,7 +51,7 @@ export const B2U29_EXAM = [
             "discourages"
         ],
         "answer": 0,
-        "why": "To heal is for the body to close the damage by itself, in its own time."
+        "why": "To heal is for the body to close the damage itself, and a cut under a bandage does that faster."
     },
     {
         "kind": "word",

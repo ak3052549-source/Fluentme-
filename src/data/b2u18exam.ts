@@ -17,7 +17,7 @@ export const B2U18_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The screen ___ at the same point every time, and the shop cannot reproduce it.",
+        "prompt": "The app ___ whenever the map tries to load, and only on the older phones.",
         "options": [
             "freezes",
             "clogs",
@@ -25,12 +25,12 @@ export const B2U18_EXAM = [
             "responds"
         ],
         "answer": 0,
-        "why": "A screen that freezes stops answering and stops moving."
+        "why": "An app that freezes stops answering and stops moving, and this one does it when the map loads."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The filter ___ every three weeks, and nobody knew the machine had one.",
+        "prompt": "The drain ___ every autumn, when the leaves go down it.",
         "options": [
             "clogs",
             "crashes",
@@ -38,7 +38,7 @@ export const B2U18_EXAM = [
             "awaits"
         ],
         "answer": 0,
-        "why": "Something that clogs fills with dirt so that nothing passes."
+        "why": "Something that clogs fills with dirt so that nothing passes, and leaves going down a drain do that."
     },
     {
         "kind": "word",

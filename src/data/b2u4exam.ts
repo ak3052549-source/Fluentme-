@@ -17,7 +17,7 @@ export const B2U4_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ pressure decided which shoes we wore that year.",
+        "prompt": "At fourteen, ___ pressure mattered more than any rule at home.",
         "options": [
             "Peer",
             "Diploma",
@@ -25,7 +25,7 @@ export const B2U4_EXAM = [
             "Impulse"
         ],
         "answer": 0,
-        "why": "Peer pressure comes from people your own age.",
+        "why": "Peer pressure comes from people your own age, which is what fourteen points at.",
         "asked": true
     },
     {

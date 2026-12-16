@@ -56,7 +56,7 @@ export const B2U34_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "He ___ at the second visit, and the fee was cancelled.",
+        "prompt": "She ___ to taking the wrong bag before anyone asked.",
         "options": [
             "confessed",
             "deceived",
@@ -64,12 +64,12 @@ export const B2U34_EXAM = [
             "lingered"
         ],
         "answer": 0,
-        "why": "To confess is to say it at last, against yourself, and that is what cancels the fee."
+        "why": "To confess is to say it at last, against yourself, and she did it before anyone asked."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The bag ___ between the platform and the taxi, and nobody saw it go.",
+        "prompt": "Her passport ___ from the desk sometime after lunch, and nobody saw it go.",
         "options": [
             "lingered",
             "fled",
@@ -77,7 +77,7 @@ export const B2U34_EXAM = [
             "chased"
         ],
         "answer": 2,
-        "why": "To vanish is to go without a trace, between one place and the next, with nobody seeing it go."
+        "why": "To vanish is to go without a trace, and nobody seeing it go is that."
     },
     {
         "kind": "grammar",

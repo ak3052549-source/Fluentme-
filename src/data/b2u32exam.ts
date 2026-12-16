@@ -43,7 +43,7 @@ export const B2U32_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ means being on their side in the conversation they are not in.",
+        "prompt": "He never doubted her ___: she defended him in rooms he was not in.",
         "options": [
             "Guilt",
             "Loyalty",
@@ -51,12 +51,12 @@ export const B2U32_EXAM = [
             "Sympathy"
         ],
         "answer": 1,
-        "why": "Loyalty is being on their side in the conversation they are not in, not the one they hear."
+        "why": "Loyalty is being on their side in the conversation they are not in, and the rooms he was not in are that conversation."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ is when you can say their side and they do not correct you.",
+        "prompt": "He could repeat her argument back to her word for word, and that is what ___ looks like.",
         "options": [
             "Gossip",
             "Reaction",
@@ -64,7 +64,7 @@ export const B2U32_EXAM = [
             "Sincerity"
         ],
         "answer": 2,
-        "why": "Understanding is being able to state their side so well that they do not correct you."
+        "why": "Understanding is being able to state their side so well that they do not correct you, which is what repeating the argument back shows."
     },
     {
         "kind": "word",

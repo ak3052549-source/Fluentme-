@@ -43,7 +43,7 @@ export const B2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "He ___ the date and not the decision, which is half an answer.",
+        "prompt": "In the end he ___ the date and not the decision, so the answer stayed half.",
         "options": [
             "acknowledged",
             "refuted",
@@ -51,7 +51,7 @@ export const B2U21_EXAM = [
             "confronted"
         ],
         "answer": 0,
-        "why": "To acknowledge is to admit that a point is true."
+        "why": "To acknowledge is to admit that a point is true, and he admitted only the date."
     },
     {
         "kind": "word",
@@ -69,7 +69,7 @@ export const B2U21_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "He ___ for two seconds, and two seconds is an answer.",
+        "prompt": "She ___ before naming the date, and the room noticed.",
         "options": [
             "hesitated",
             "pointed out",
@@ -77,7 +77,7 @@ export const B2U21_EXAM = [
             "shot down"
         ],
         "answer": 0,
-        "why": "To hesitate is to pause before answering."
+        "why": "To hesitate is to pause before answering, and the pause before the date is what the room noticed."
     },
     {
         "kind": "grammar",

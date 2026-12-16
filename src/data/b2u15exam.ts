@@ -43,7 +43,7 @@ export const B2U15_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ the bolts by hand, not with the drill.",
+        "prompt": "___ the screws until the bracket stops moving, then stop.",
         "options": [
             "Tighten",
             "Modify",
@@ -51,7 +51,7 @@ export const B2U15_EXAM = [
             "Upgrade"
         ],
         "answer": 0,
-        "why": "Tighten means turn until firm, and here it is done by hand."
+        "why": "To tighten is to turn until firm, and the bracket stopping is the sign that it is."
     },
     {
         "kind": "word",

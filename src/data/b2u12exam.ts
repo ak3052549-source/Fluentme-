@@ -69,7 +69,7 @@ export const B2U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "They ___ a bill on the phone and paid it in three parts.",
+        "prompt": "He ___ a debt on the card without noticing the small charges.",
         "options": [
             "ran up",
             "set aside",
@@ -77,7 +77,7 @@ export const B2U12_EXAM = [
             "went down"
         ],
         "answer": 0,
-        "why": "Ran up means let a bill or a debt grow; here it is the phone bill."
+        "why": "To run up a debt is to let it grow without noticing, which is what the small charges did."
     },
     {
         "kind": "grammar",

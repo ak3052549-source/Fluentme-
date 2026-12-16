@@ -31,7 +31,7 @@ export const B2U5_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Attendance below eighty per cent means no ___.",
+        "prompt": "Without ___, the certificate cannot be issued, whatever your marks.",
         "options": [
             "quote",
             "profile",
@@ -39,7 +39,7 @@ export const B2U5_EXAM = [
             "obligation"
         ],
         "answer": 2,
-        "why": "Certification is the official document that proves you finished.",
+        "why": "Certification is the official document that proves the course was completed, and it is what the certificate is issued on.",
         "asked": true
     },
     {
@@ -73,7 +73,7 @@ export const B2U5_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "___ in at reception before the first session, and bring your profile number.",
+        "prompt": "Every visitor has to ___ in at the desk before going upstairs.",
         "options": [
             "Sign up",
             "Sign",
@@ -81,7 +81,7 @@ export const B2U5_EXAM = [
             "File"
         ],
         "answer": 1,
-        "why": "Sign in means record that you have arrived.",
+        "why": "To sign in is to record that you have arrived, and here it happens at the desk before anyone goes up.",
         "asked": true
     },
     {

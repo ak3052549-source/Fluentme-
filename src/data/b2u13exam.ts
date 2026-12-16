@@ -30,7 +30,7 @@ export const B2U13_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Revenue is not ___, and the bank statement shows only the first.",
+        "prompt": "After the rent and the wages, the ___ was three hundred pounds.",
         "options": [
             "profit",
             "growth",
@@ -38,7 +38,7 @@ export const B2U13_EXAM = [
             "venture"
         ],
         "answer": 0,
-        "why": "Profit is what is left after costs; revenue is not profit."
+        "why": "Profit is what is left after costs, and the rent and the wages are the costs."
     },
     {
         "kind": "word",

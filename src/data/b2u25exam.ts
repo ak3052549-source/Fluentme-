@@ -30,7 +30,7 @@ export const B2U25_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The board ___ nothing, which is itself information.",
+        "prompt": "The sign ___ the gate number, not the platform.",
         "options": [
             "indicates",
             "anticipates",
@@ -38,7 +38,7 @@ export const B2U25_EXAM = [
             "departs"
         ],
         "answer": 0,
-        "why": "To indicate is to show, said of a sign or a board."
+        "why": "To indicate is to show, and a sign showing the gate number is that."
     },
     {
         "kind": "word",
@@ -69,7 +69,7 @@ export const B2U25_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The vouchers ___ before the queue did.",
+        "prompt": "The fuel ___ two miles before the services.",
         "options": [
             "ran out",
             "ended up",
@@ -77,7 +77,7 @@ export const B2U25_EXAM = [
             "passed through"
         ],
         "answer": 0,
-        "why": "To run out is to have none left."
+        "why": "To run out is to have none left, and the fuel had none two miles before the services."
     },
     {
         "kind": "grammar",

@@ -4,7 +4,7 @@ export const B2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ministry ___ the figure at nine, and by noon it was a range.",
+        "prompt": "The council ___ the new speed limit on its website this morning.",
         "options": [
             "announced",
             "manipulated",
@@ -12,7 +12,7 @@ export const B2U20_EXAM = [
             "discredited"
         ],
         "answer": 0,
-        "why": "To announce is to say something officially and in public."
+        "why": "To announce is to say something officially and in public, and a council doing it on its website is that."
     },
     {
         "kind": "word",
@@ -43,7 +43,7 @@ export const B2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "They ___ the witness instead of checking the video.",
+        "prompt": "The paper tried to ___ the researcher rather than answer her data.",
         "options": [
             "discredited",
             "announced",
@@ -51,12 +51,12 @@ export const B2U20_EXAM = [
             "lit up"
         ],
         "answer": 0,
-        "why": "To discredit is to make people stop believing a claim or a person."
+        "why": "To discredit is to make people stop believing a person or a claim; the paper went after the researcher instead of the data."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The video ___ to be from another city entirely.",
+        "prompt": "The photograph ___ to have been taken years before the flood.",
         "options": [
             "turned out",
             "came out",
@@ -64,7 +64,7 @@ export const B2U20_EXAM = [
             "lit up"
         ],
         "answer": 0,
-        "why": "To turn out is to be discovered to be, in the end."
+        "why": "To turn out is to be discovered to be, in the end, and the photograph was older than anyone thought."
     },
     {
         "kind": "word",

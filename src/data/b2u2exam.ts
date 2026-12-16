@@ -33,7 +33,7 @@ export const B2U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The inspector ___ damp behind the paint in the hall.",
+        "prompt": "The surveyor ___ a slow leak under the bathroom tiles.",
         "options": [
             "detected",
             "converted",
@@ -41,7 +41,7 @@ export const B2U2_EXAM = [
             "submitted"
         ],
         "answer": 0,
-        "why": "Detect means notice something that is not easy to see.",
+        "why": "To detect is to notice something that is not easy to see, and a slow leak under tiles is exactly that.",
         "asked": true
     },
     {

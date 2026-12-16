@@ -43,7 +43,7 @@ export const B2U36_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The smoke ___ the stairwell in the first minute.",
+        "prompt": "The dust ___ everyone who went back in for the files.",
         "options": [
             "melts",
             "chokes",
@@ -51,7 +51,7 @@ export const B2U36_EXAM = [
             "patrols"
         ],
         "answer": 1,
-        "why": "To choke is for the smoke to take the air before the fire arrives, and a stairwell fills first."
+        "why": "To choke is to take the air away, and dust does it to everyone who went back in."
     },
     {
         "kind": "word",

@@ -17,7 +17,7 @@ export const B2U3_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "We wrote our ___ about cleaning on a sheet on the fridge.",
+        "prompt": "The new tenant had clear ___ about noise after ten.",
         "options": [
             "generosity",
             "expectations",
@@ -25,7 +25,7 @@ export const B2U3_EXAM = [
             "shifts"
         ],
         "answer": 1,
-        "why": "An expectation is what you believe another person should do.",
+        "why": "An expectation is what you believe another person should do; the tenant's were clear about noise after ten.",
         "asked": true
     },
     {
