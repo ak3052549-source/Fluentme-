@@ -17,7 +17,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I did not want to walk in when the room was full, and I am a beginner at this.",
-                "ar": "لم أرد الدخول والغرفة مليئة، وأنا مبتدئة في هذا."
+                "ar": "لم أرد الدخول والغرفة مليئة، وأنا مبتدئ في هذا."
             },
             {
                 "who": "A",
@@ -32,7 +32,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is obvious that you are early, and every participant was early on their first Monday.",
-                "ar": "الواضح أنك مبكرة، وكل مشارك كان مبكرًا في أول اثنين له."
+                "ar": "الواضح أنك مبكر، وكل مشارك كان مبكرًا في أول اثنين له."
             },
             {
                 "who": "B",
@@ -255,7 +255,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then count with me and stop talking.",
-                "ar": "إذن عُدّي معي وتوقّفي عن الكلام."
+                "ar": "إذن عُدّ معي وتوقّف عن الكلام."
             },
             {
                 "who": "B",
@@ -285,7 +285,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Take it at the wrist, not the throat, so that the neck is left alone.",
-                "ar": "خُذيه عند الرسغ لا الحلق، حتى تُترك الرقبة."
+                "ar": "خُذه عند الرسغ لا الحلق، حتى تُترك الرقبة."
             },
             {
                 "who": "B",
@@ -335,12 +335,12 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You kneel for the last one if you need to, and it will always feel this hard, and it will cost you less each time, and that is what fitness is, in aerobics as in everything else.",
-                "ar": "اركعي في الأخيرة إن احتجتِ، وستبدو دائمًا بهذه الصعوبة، وستكلّفك أقل في كل مرة، وهذا هو معنى اللياقة، في التمارين الإيقاعية كما في كل شيء."
+                "ar": "اركع في الأخيرة إن احتجت، وستبدو دائمًا بهذه الصعوبة، وستكلّفك أقل في كل مرة، وهذا هو معنى اللياقة، في التمارين الإيقاعية كما في كل شيء."
             },
             {
                 "who": "B",
                 "en": "Then I will see you Tuesday, and I will be early.",
-                "ar": "إذن أراك الثلاثاء، وسأكون مبكرة."
+                "ar": "إذن أراك الثلاثاء، وسأكون مبكرًا."
             }
         ]
     }
