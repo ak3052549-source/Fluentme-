@@ -137,14 +137,31 @@ def main():
             return 1
     for row in failures:
         print('FAIL ' + row)
-    total = sum(len(r[2]) for r in rows)
+    # A unit with no dialogue script cannot meet a card outside its drill, so its
+    # count is a shape rather than a defect: A1 is built that way. Those units are
+    # named and counted apart instead of inflating the worklist with 88 cards
+    # nobody intends to fix. The split is pinned: if has_script ever stops
+    # recognising a real script, the number of scripted units collapses and this
+    # fails rather than going quiet.
+    scripted = [r for r in rows if C.has_script(r[0])]
+    scriptless = [r for r in rows if not C.has_script(r[0])]
+    on_disk = len([f for f in os.listdir(DATA) if f.endswith('dialogues.ts')])
+    if len(scripted) != on_disk:
+        print('FAIL %d unit(s) counted as having a script, but %d dialogues files exist'
+              % (len(scripted), on_disk))
+        return 1
+    total = sum(len(r[2]) for r in scripted)
     cards = sum(r[1] for r in rows)
     if failures:
-        print('card_context_test: %d units, %d cards, %d unmet, %d unit(s) over baseline'
-              % (len(rows), cards, total, len(failures)))
+        print('card_context_test: %d units with a script, %d cards, %d unmet, %d unit(s) over baseline'
+              % (len(scripted), cards, total, len(failures)))
         return 1
-    print('card_context_test: %d units, %d cards, %d unmet, none over baseline'
-          % (len(rows), cards, total))
+    print('card_context_test: %d units with a script, %d cards, %d unmet, none over baseline'
+          % (len(scripted), cards, total))
+    if scriptless:
+        print('card_context_test: %d unit(s) have no dialogue script, counted apart: %s'
+              % (len(scriptless),
+                 ', '.join('%s %d' % (r[0], len(r[2])) for r in scriptless if r[2]) or 'none unmet'))
     return 0
 
 

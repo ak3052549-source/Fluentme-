@@ -113,6 +113,20 @@ def core_texts(unit):
     return [('script', text) for text in found]
 
 
+def has_script(unit):
+    """Does this unit have dialogue scripts at all?
+
+    The rule below asks whether a card is met again outside its own drill, and the
+    only homes it accepts are dialogue lines, pattern-box examples and grammar
+    examples. A unit built without scripts therefore cannot meet a card anywhere,
+    and counting its cards as "unmet" reports a shape, not a defect. A1 is built
+    that way: nine units, no dialogues file, and 88 cards that read as unmet under
+    a rule they were never built for. Those units are reported apart, by name and
+    with their count, so nobody has to rediscover this from the number.
+    """
+    return os.path.exists(os.path.join(DATA, unit + 'dialogues.ts'))
+
+
 def homes(unit):
     """Only the three places a card is met in context, not the drill in disguise.
 
@@ -168,24 +182,33 @@ def main(argv):
         for unit in argv:
             rows = coverage(unit)
             lonely = [r for r in rows if not r['where']]
-            print('%s: %d cards, %d with no other home' % (unit, len(rows), len(lonely)))
+            note = '' if has_script(unit) else ' (no dialogue script: counted apart)'
+            print('%s: %d cards, %d with no other home%s'
+                  % (unit, len(rows), len(lonely), note))
             for r in rows:
                 print('  %-14s %-22s %s' % (r['id'], r['en'], ', '.join(r['where']) or 'ONLY ITS OWN DRILL'))
         return 0
     total = lonely_total = 0
-    per = []
+    per, scriptless = [], []
     for unit in units():
         rows = coverage(unit)
         lonely = [r for r in rows if not r['where']]
         total += len(rows)
-        lonely_total += len(lonely)
-        per.append((unit, len(rows), lonely))
+        if has_script(unit):
+            lonely_total += len(lonely)
+            per.append((unit, len(rows), lonely))
+        else:
+            scriptless.append((unit, len(rows), lonely))
     for unit, n, lonely in per:
         if lonely:
             print('%-8s %3d cards, %2d with no other home: %s'
                   % (unit, n, len(lonely), ', '.join(r['en'] for r in lonely)))
-    print('\n%d units, %d cards, %d meet the learner only in their own drill'
-          % (len(per), total, lonely_total))
+    print('\n%d units with a dialogue script, %d cards, %d meet the learner only in'
+          ' their own drill' % (len(per), total, lonely_total))
+    if scriptless:
+        print('%d unit(s) have no dialogue script and are counted apart: %s'
+              % (len(scriptless),
+                 ', '.join('%s %d' % (u, len(l)) for u, n, l in scriptless)))
     return 0
 
 
