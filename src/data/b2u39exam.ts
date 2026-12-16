@@ -12,7 +12,7 @@ export const B2U39_EXAM = [
             "climax"
         ],
         "answer": 2,
-        "why": "The setting is a port town in the winter, and the weather does half the work."
+        "why": "The setting is where and when it happens, fixed before anything does, and here that is a port town in winter."
     },
     {
         "kind": "word",
@@ -25,7 +25,7 @@ export const B2U39_EXAM = [
             "masterpiece"
         ],
         "answer": 1,
-        "why": "The narrator knows what the boy is thinking and never says how."
+        "why": "The narrator is the voice telling it, which is not always the writer, and this one knows more than the boy does."
     },
     {
         "kind": "word",
@@ -38,12 +38,12 @@ export const B2U39_EXAM = [
             "motive"
         ],
         "answer": 3,
-        "why": "Nobody states the motive; the story is about the reader working it out."
+        "why": "A motive is the reason a character does the thing that starts the story, and here it is never stated."
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ starts over a borrowed chair and ends over an inheritance.",
+        "prompt": "The ___ starts over a borrowed ladder and ends over an inheritance.",
         "options": [
             "conflict",
             "atmosphere",
@@ -51,7 +51,7 @@ export const B2U39_EXAM = [
             "despair"
         ],
         "answer": 0,
-        "why": "The conflict starts over a borrowed chair and ends over an inheritance."
+        "why": "The conflict is the disagreement that drives the book, and it moves from a borrowed ladder to an inheritance."
     },
     {
         "kind": "word",
@@ -64,7 +64,7 @@ export const B2U39_EXAM = [
             "destiny"
         ],
         "answer": 2,
-        "why": "His courage arrives in the third act and lasts exactly one page."
+        "why": "Courage is what a character finds in the chapter they were dreading, and his lasts one page."
     },
     {
         "kind": "word",
@@ -77,7 +77,7 @@ export const B2U39_EXAM = [
             "fate"
         ],
         "answer": 1,
-        "why": "The despair is at its worst on page two hundred and the ending earns it back."
+        "why": "Despair is the bottom a character reaches before the last chapter, and here it is page two hundred."
     },
     {
         "kind": "grammar",

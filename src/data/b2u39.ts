@@ -30,7 +30,7 @@ export const B2U39 = [
         "pos": "اسم",
         "sense": "where and when it happens, before anything happens",
         "ex_en": "The setting is a port town in the winter, and the weather does half the work",
-        "ex_ar": "مكان الحدث وزمانه بلدة ميناء في الشتاء، والطقس يقوم بنصف العمل.",
+        "ex_ar": "المكان والزمان بلدة ميناء في الشتاء، والطقس يقوم بنصف العمل.",
         "section": "B2U39S1",
         "src": "open-profile-selection"
     },

@@ -72,7 +72,7 @@ export const B2U39_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The conflict starts over a borrowed ladder and ends over money.",
-                "ar": "يبدأ الصراع على كرسي مستعار وينتهي على المال."
+                "ar": "يبدأ الصراع على سلّم مستعار وينتهي على المال."
             },
             {
                 "who": "B",
@@ -87,7 +87,7 @@ export const B2U39_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The subject of the money comes up at dinner and the room goes quiet.",
-                "ar": "يُطرح موضوع المال على العشاء فيصمت الغرفة."
+                "ar": "يُطرح موضوع المال على العشاء فتصمت الغرفة."
             },
             {
                 "who": "A",
