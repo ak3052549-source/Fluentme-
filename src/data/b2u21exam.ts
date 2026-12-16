@@ -80,19 +80,6 @@ export const B2U21_EXAM = [
         "why": "To hesitate is to pause before answering."
     },
     {
-        "kind": "word",
-        "en": true,
-        "prompt": "She ___ that the figure had already been corrected.",
-        "options": [
-            "pointed out",
-            "hesitated",
-            "described",
-            "wondered"
-        ],
-        "answer": 0,
-        "why": "To point out is to draw attention to a fact."
-    },
-    {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence uses **did** to insist on something?",
@@ -130,6 +117,19 @@ export const B2U21_EXAM = [
         ],
         "answer": 0,
         "why": "Go away is intransitive: the story will not go away."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **go away** without an object?",
+        "options": [
+            "The question will not go away until the minister answers it.",
+            "The question will not go away the minister answers it.",
+            "She will not go away the question until he answers.",
+            "The question was gone away by the answer."
+        ],
+        "answer": 0,
+        "why": "Go away takes no object: the thing that does not disappear is the subject."
     },
     {
         "kind": "listen",

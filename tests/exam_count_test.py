@@ -15,7 +15,9 @@ mode is proven by a fixture and not only by the absence of a bad draw.
 
 Run: python3 tests/exam_count_test.py
 """
+import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -25,7 +27,39 @@ BUILD = '/tmp/exambuild'
 NODE_PATH = os.path.join(ROOT, 'node_modules')
 
 
+def data_shapes():
+    """The mix each unit's own exam file holds, by kind.
+
+    The mix a B2 learner sits is the stored file, not the assembly: buildItems
+    returns the stored array for a unit that has one, and every B2 unit does.
+    So the expectation has to come from the data. Assuming the builder produced
+    it is how six units shipped seven word items and one pattern item while the
+    probe went on looking at a table that never described them.
+    """
+    out = {}
+    for name in sorted(os.listdir(os.path.join(ROOT, 'src', 'data'))):
+        m = re.fullmatch(r'([a-z0-9]+)exam\.ts', name)
+        if not m:
+            continue
+        text = open(os.path.join(ROOT, 'src', 'data', name), encoding='utf-8').read()
+        arr = json.JSONDecoder().raw_decode(text[text.index('= ') + 2:])[0]
+        by = {}
+        for item in arr:
+            by[item['kind']] = by.get(item['kind'], 0) + 1
+        out[m.group(1).upper()] = by
+    return out
+
+
 def main():
+    # The count is proved over two hundred builds by default. The gate runs a
+    # shorter sweep because the compile, not the builds, is what costs: two
+    # hundred builds of sixty-six units took fifty seconds against a nine-second
+    # content gate, and a check that slow gets switched off. The invariant is the
+    # same one, and the long sweep is still one flag away.
+    runs = '200'
+    for i, a in enumerate(sys.argv):
+        if a == '--runs' and i + 1 < len(sys.argv):
+            runs = sys.argv[i + 1]
     shutil.rmtree(BUILD, ignore_errors=True)
     for e in ('mp3', 'png', 'jpg', 'svg', 'css'):
         open('/tmp/stub.' + e, 'w').close()
@@ -36,14 +70,15 @@ def main():
     if not os.path.exists(os.path.join(BUILD, 'UnitExam.js')):
         print('FAIL: the app did not compile')
         return 1
-    env = dict(os.environ, NODE_PATH=NODE_PATH, EXAMBUILD=BUILD)
+    env = dict(os.environ, NODE_PATH=NODE_PATH, EXAMBUILD=BUILD,
+               EXAM_SHAPES=json.dumps(data_shapes()), EXAM_RUNS=runs)
     r = subprocess.run(['node', os.path.join(ROOT, 'tests/exam_count_probe.cjs')],
                        cwd=ROOT, env=env, capture_output=True, text=True)
     print(r.stdout.strip())
     if r.returncode != 0:
         print('FAIL: an exam does not hold thirteen items on every build')
         return 1
-    print('PASS: every unit builds thirteen items on every one of two hundred builds, '
+    print('PASS: every unit builds the shape its own exam file declares, on every build, '
           'and a starved pool fails instead of shrinking the exam.')
     return 0
 

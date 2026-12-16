@@ -34,7 +34,7 @@ def check(no_audio):
     media = json.loads((ROOT / 'audio/b2u22/manifest.json').read_text())
     # This unit has one pattern box, so the exam carries one pattern item and a
     # seventh vocabulary item: 7/2/1/3 is still thirteen.
-    expected = {'word': 7, 'grammar': 2, 'pattern': 1, 'listen': 3}
+    expected = {'word': 6, 'grammar': 2, 'pattern': 2, 'listen': 3}
 
     assert len(words) == 36, len(words)
     assert sum(w['pos'] == 'فعل مركب' for w in words) == 3

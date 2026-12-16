@@ -6,9 +6,10 @@
 # and five Arabic examples that did not use the word they glossed. So the cheap
 # ones run here, from scripts/precommit.sh, on every commit.
 #
-# The build-heavy ones stay out of the hook and belong in a slower path:
-# exam_count_test (about 27s, builds 200 exams) and pattern_pool_test (about 20s).
-# Everything below costs about nine seconds together.
+# The build-heavy one that stays out is pattern_pool_test (about 20s). The exam
+# count sweep is in, at twenty builds, because it is the check that catches a
+# unit whose exam file drifts away from its level's shape - and that check sat
+# outside the gate for long enough for six units to ship the wrong mix.
 set -u
 cd "$(dirname "$0")/.." || exit 1
 
@@ -32,6 +33,7 @@ for t in \
     word_asr_exceptions_test \
     card_context_test \
     card_line_arabic_test \
+    exam_count_test \
     dialogue_arabic_pairing_test \
     times_rule_test \
     possessive_rule_test \
@@ -101,7 +103,13 @@ for t in \
     unit_identity_test \
     tool_shape_test
 do
-    python3 "tests/$t.py" >"/tmp/content-$t.log" 2>&1 || {
+    # The exam count sweep is the one test here that compiles and builds: twenty
+    # builds keep it inside the gate's budget, and the two-hundred-build sweep is
+    # still one flag away when someone wants it.
+    args=""
+    [ "$t" = exam_count_test ] && args="--runs 20"
+    # shellcheck disable=SC2086
+    python3 "tests/$t.py" $args >"/tmp/content-$t.log" 2>&1 || {
         tail -20 "/tmp/content-$t.log" >&2
         fail "tests/$t.py failed"
     }

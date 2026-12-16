@@ -80,19 +80,6 @@ export const B2U20_EXAM = [
         "why": "A correction is the note that says what was got wrong."
     },
     {
-        "kind": "word",
-        "en": true,
-        "prompt": "A ___ outlet names the person who told it.",
-        "options": [
-            "trustworthy",
-            "unbelievable",
-            "unofficial",
-            "immediate"
-        ],
-        "answer": 0,
-        "why": "Trustworthy means worth that belief."
-    },
-    {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence reports what people say without naming who said it?",
@@ -130,6 +117,19 @@ export const B2U20_EXAM = [
         ],
         "answer": 0,
         "why": "Light up is intransitive here: the phone lit up with the alert."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **light up** with the right preposition?",
+        "options": [
+            "The map lit up with the results at nine.",
+            "The map lit up the results at nine.",
+            "They lit up the map with results it.",
+            "The results were lit up with by the map."
+        ],
+        "answer": 0,
+        "why": "Light up takes with for what causes it, and no object in this sense."
     },
     {
         "kind": "listen",

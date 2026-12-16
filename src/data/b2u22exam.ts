@@ -80,19 +80,6 @@ export const B2U22_EXAM = [
         "why": "To walk out is to leave a meeting or a job in protest."
     },
     {
-        "kind": "word",
-        "en": true,
-        "prompt": "The ___ is confidential, which is the point of a ___.",
-        "options": [
-            "settlement",
-            "workplace",
-            "affair",
-            "treatment"
-        ],
-        "answer": 0,
-        "why": "A settlement is the agreement that ends it, and it is confidential."
-    },
-    {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence is a third conditional?",
@@ -130,6 +117,19 @@ export const B2U22_EXAM = [
         ],
         "answer": 0,
         "why": "Throw out takes its object directly and does not need away."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **throw out** without an extra word?",
+        "options": [
+            "The hearing threw out the objection in the first hour.",
+            "The hearing threw out away the objection.",
+            "The hearing threw the objection out of rejected.",
+            "The objection was threw out by the hearing."
+        ],
+        "answer": 0,
+        "why": "Throw out takes the thing rejected directly, with no away."
     },
     {
         "kind": "listen",

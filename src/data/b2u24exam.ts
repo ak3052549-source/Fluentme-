@@ -80,19 +80,6 @@ export const B2U24_EXAM = [
         "why": "Subtitles translate the speech for another language; captions write out the sound itself, including what is not speech."
     },
     {
-        "kind": "word",
-        "en": true,
-        "prompt": "The photographs ___ every sentence in the letter.",
-        "options": [
-            "back up",
-            "step in",
-            "go in",
-            "widen"
-        ],
-        "answer": 0,
-        "why": "To back up is to support a claim or a person."
-    },
-    {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence uses a non-defining relative clause correctly?",
@@ -130,6 +117,19 @@ export const B2U24_EXAM = [
         ],
         "answer": 0,
         "why": "Go in takes through for the way in, and no double object."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **go in** with the right preposition?",
+        "options": [
+            "The ramp goes in through the back door.",
+            "The ramp goes in the back door through.",
+            "They go in the ramp through the back door.",
+            "The back door goes the ramp in through."
+        ],
+        "answer": 0,
+        "why": "Go in takes through for the way in, and the thing that enters is the subject."
     },
     {
         "kind": "listen",

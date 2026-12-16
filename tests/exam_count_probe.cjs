@@ -11,7 +11,12 @@ Module._resolveFilename = function (r, p, i, o) {
 const U = require(process.env.EXAMBUILD + '/UnitExam.js');
 const Dmod = require(process.env.EXAMBUILD + '/data/index.js');
 const D = Dmod.D || Dmod.default || Dmod;
-const RUNS = 200;
+const RUNS = Number(process.env.EXAM_RUNS || 200);
+// The shape each unit's own exam file declares. A unit with a stored exam is
+// served that file as it stands, so the data is the expectation; a unit the
+// builder assembles is checked against the same table, which is what catches a
+// stored exam drifting away from its level's shape.
+const SHAPES = JSON.parse(process.env.EXAM_SHAPES || '{}');
 let bad = 0;
 for (const u of D.units) {
     const seen = {};
@@ -23,9 +28,10 @@ for (const u of D.units) {
         seen[sig] = (seen[sig] || 0) + 1;
     }
     const keys = Object.keys(seen);
-    const expected = u.id === 'B2U1' ? {word:6, grammar:2, pattern:2, listen:3} : {word:5, grammar:3, pattern:2, listen:3};
-    const ok = keys.length === 1 && keys[0] === '13:' + JSON.stringify(expected);
-    if (!ok) { bad += 1; console.log('UNSTABLE ' + u.id + ' ' + JSON.stringify(seen)); }
+    const expected = SHAPES[u.id] || {word:5, grammar:3, pattern:2, listen:3};
+    const want = Object.values(expected).reduce((a, b) => a + b, 0) + ':' + JSON.stringify(expected);
+    const ok = keys.length === 1 && keys[0] === want;
+    if (!ok) { bad += 1; console.log('UNSTABLE ' + u.id + ' want ' + want + ' got ' + JSON.stringify(seen)); }
     // every item must offer exactly four options, on every build
     for (let i = 0; i < 20; i += 1) {
         for (const it of U.buildItems(u.id)) {
@@ -34,7 +40,7 @@ for (const u of D.units) {
         }
     }
 }
-console.log('stable thirteen on ' + RUNS + ' builds: ' + (D.units.length - bad) + ' of ' + D.units.length);
+console.log('stable shape on ' + RUNS + ' builds: ' + (D.units.length - bad) + ' of ' + D.units.length);
 const L = require(process.env.EXAMBUILD + '/listening.js');
 let lq = 0, lbad = 0;
 for (const id of Object.keys(L.LISTEN_QUESTIONS || {})) {

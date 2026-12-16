@@ -80,19 +80,6 @@ export const B2U19_EXAM = [
         "why": "To find out is to discover a fact you did not know."
     },
     {
-        "kind": "word",
-        "en": true,
-        "prompt": "The ___ of the interview is forty pages and the quote is on page nine.",
-        "options": [
-            "transcript",
-            "editorial",
-            "catalogue",
-            "extract"
-        ],
-        "answer": 0,
-        "why": "A transcript is the written record of what was said."
-    },
-    {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence fronts the preposition correctly?",
@@ -130,6 +117,19 @@ export const B2U19_EXAM = [
         ],
         "answer": 0,
         "why": "Go back takes to before the thing you go back to."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **go back over** correctly?",
+        "options": [
+            "Go back over the transcript before you quote it.",
+            "Go back over to the transcript before you quote it.",
+            "Go back over the transcript the quote.",
+            "The transcript goes back over to the quote."
+        ],
+        "answer": 0,
+        "why": "Go back over takes the thing you review, with no to."
     },
     {
         "kind": "listen",

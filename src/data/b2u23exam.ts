@@ -80,19 +80,6 @@ export const B2U23_EXAM = [
         "why": "To stand in is to do somebody's job for a short time."
     },
     {
-        "kind": "word",
-        "en": true,
-        "prompt": "___ on the handover for a week before you take one.",
-        "options": [
-            "Sit in",
-            "Stand in",
-            "Move up",
-            "Get up"
-        ],
-        "answer": 0,
-        "why": "To sit in is to attend in order to watch and learn."
-    },
-    {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence is correct?",
@@ -130,6 +117,19 @@ export const B2U23_EXAM = [
         ],
         "answer": 0,
         "why": "Get up is intransitive here and takes at + time."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "Which sentence uses **get up** with the right time phrase?",
+        "options": [
+            "I get up at four on the early shift.",
+            "I get up the four on the early shift.",
+            "I get myself up the four.",
+            "The early shift gets up me at four."
+        ],
+        "answer": 0,
+        "why": "Get up takes no object in this sense, and the time takes at."
     },
     {
         "kind": "listen",
