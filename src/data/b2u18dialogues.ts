@@ -215,12 +215,12 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The watch they sold me is supposed to be waterproof, and it stopped in the shower.",
-                "ar": "الساعة التي باعوني إياها المفروض أنها مقاومة للماء، وقد توقّفت في الحمّام."
+                "ar": "الساعة التي باعوني إياها المفروض أنها مضادة للماء، وقد توقّفت في الحمّام."
             },
             {
                 "who": "C",
                 "en": "Waterproof has a depth rating, and the rating is buried in the small print.",
-                "ar": "المقاومة للماء لها تصنيف عمق، والتصنيف مدفون في الشروط الصغيرة."
+                "ar": "المضادة للماء لها تصنيف عمق، والتصنيف مدفون في الشروط الصغيرة."
             }
         ]
     },

@@ -161,7 +161,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Samir has the keys, and he is punctual, so the door is not the problem.",
-                "ar": "سمير معه المفاتيح، وهو دقيق في الوقت، فالباب ليس المشكلة."
+                "ar": "سمير معه المفاتيح، وهو دقيق في الموعد، فالباب ليس المشكلة."
             },
             {
                 "who": "B",
@@ -325,7 +325,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Real. They have no kitchen and they are cooking on one ring, and the shelter they were given has no heating.",
-                "ar": "حقيقي. ليس لهم مطبخ ويطبخون على شعلة واحدة، والملجأ الذي أُعطوه بلا تدفئة."
+                "ar": "حقيقي. ليس لهم مطبخ ويطبخون على شعلة واحدة، والملجأ الذي أُعطوه إياه بلا تدفئة."
             },
             {
                 "who": "B",

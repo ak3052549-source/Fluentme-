@@ -295,7 +295,7 @@ export const B2U25_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Fortunately I have nowhere to be tonight, so an overnight wait is possible.",
-                "ar": "لحسن الحظ ليس عليّ أن أكون في مكان الليلة، فانتظار ليل كامل ممكن."
+                "ar": "لحسن الحظ ليس عليّ أن أكون في مكان الليلة، فانتظار ليلي ومبيت ممكن."
             },
             {
                 "who": "B",

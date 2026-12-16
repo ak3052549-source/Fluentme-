@@ -56,7 +56,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Is the licence commercial? The agent said commercial.",
-                "ar": "هل الرخصة تجارية؟ الوكيل قال تجارية."
+                "ar": "هل الترخيص تجاري؟ الوكيل قال تجارية."
             },
             {
                 "who": "B",
@@ -175,7 +175,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The licence comes before opening. That is the order.",
-                "ar": "الرخصة تأتي قبل الافتتاح. هذا هو الترتيب."
+                "ar": "الترخيص يأتي قبل الافتتاح. هذا هو الترتيب."
             },
             {
                 "who": "A",
@@ -259,7 +259,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The advert brought eleven people, the advert cost two hundred, and the coffee came as a donation from the roaster.",
-                "ar": "الإعلان جلب أحد عشر شخصًا، والإعلان كلّف مئتين، والقهوة جاءت تبرعًا من المحمصة."
+                "ar": "الإعلان جلب أحد عشر شخصًا، والإعلان كلّف مئتين، والقهوة جاءت تبرّعًا من المحمصة."
             },
             {
                 "who": "A",

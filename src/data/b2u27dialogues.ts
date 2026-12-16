@@ -291,7 +291,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then do not recall it. Walk through the door and let the line come.",
-                "ar": "إذن لا تتذكريه. اعْبُري من الباب ودعي السطر يأتي."
+                "ar": "إذن لا تتذكريه. اُعبُري من الباب ودعي السطر يأتي."
             },
             {
                 "who": "A",

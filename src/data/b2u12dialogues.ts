@@ -82,7 +82,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is the only luxury I kept last month, and it cost us three hundred.",
-                "ar": "هذا الترف الوحيد الذي أبقيته الشهر الماضي، وكلّفنا ثلاثمئة."
+                "ar": "هذه الرفاهية الوحيدة التي أبقيته الشهر الماضي، وكلّفنا ثلاثمئة."
             },
             {
                 "who": "B",

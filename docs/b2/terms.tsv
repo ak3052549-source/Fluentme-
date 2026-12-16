@@ -1,6 +1,17 @@
-# unit	english	arabic — a term the unit must render with one word everywhere.
-# A line that names the English term must carry this Arabic in its dialogue Arabic.
-b2u15	seal	حشوة عازلة
-b2u17	canal	ترعة
-b2u13	slogan	عبارة دعائية
-b2u13	logo	شعار
+# term	approved	rejected (one or more, separated by ;)
+# One word for one thing inside a unit. The card's gloss is what the learner produces,
+# so where a unit used two renderings the approved column is the ordinary word and the
+# rejected ones are corrected to it wherever they appear in that unit's Arabic.
+outcome	النتيجة	حصيلة الأمر
+applicant	مقدّم الطلب	متقدّم
+punctual	دقيق في الموعد	دقيق في الوقت
+step down	يتنازل عن منصبه	تتنحّى
+luxury	رفاهية	الترف
+licence	الترخيص	الرخصة
+waterproof	مضاد للماء	مقاومة للماء
+editorial	افتتاحية	المقال الافتتاحي
+breakthrough	تقدّم كبير	الاكتشاف الكبير
+redundant	مستغنى عنه	الوظيفة زائدة
+unfair	بغير عدل	بغير إنصاف
+overnight	ليلي ومبيت	انتظار ليل كامل
+handout	الورقة الموزَّعة	ورقة التوزيع

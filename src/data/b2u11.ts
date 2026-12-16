@@ -85,7 +85,7 @@ export const B2U11 = [
         "pos": "اسم",
         "sense": "something that must be met",
         "ex_en": "Our one requirement is that the work starts before June.",
-        "ex_ar": "شرطنا الذي لابد منه أن يبدأ العمل قبل يونيو.",
+        "ex_ar": "شرطنا الذي لابدّ منه أن يبدأ العمل قبل يونيو.",
         "section": "B2U11S2",
         "src": "open-profile-selection"
     },

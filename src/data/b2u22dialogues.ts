@@ -18,7 +18,7 @@ export const B2U22_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The post is redundant. It is not about you.",
-                "ar": "الوظيفة زائدة. الأمر ليس شخصيًا."
+                "ar": "الوظيفة مستغنى عنها. الأمر ليس شخصيًا."
             },
             {
                 "who": "A",
@@ -93,7 +93,7 @@ export const B2U22_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The process was legal and it was done unfairly, and both are true.",
-                "ar": "كان الإجراء قانونيًا ونُفّذ بغير إنصاف، والاثنان صحيحان."
+                "ar": "كان الإجراء قانونيًا ونُفّذ بغير عدل، والاثنان صحيحان."
             },
             {
                 "who": "B",

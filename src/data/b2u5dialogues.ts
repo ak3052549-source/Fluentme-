@@ -6,7 +6,7 @@ export const B2U5_DIALOGUES = [
         "id": "D108",
         "title_ar": "التسجيل",
         "title_en": "Enrolment",
-        "scene_ar": "متقدّم على مكتب التسجيل ومعه ملف أوراق، قبل عشر دقائق من إغلاق المكتب.",
+        "scene_ar": "مقدّم طلب على مكتب التسجيل ومعه ملف أوراق، قبل عشر دقائق من إغلاق المكتب.",
         "book_ref": "",
         "lines": [
             {
@@ -32,7 +32,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I read them. They say the office requires that every applicant submit two documents.",
-                "ar": "قرأتها. تقول إن المكتب يشترط أن يقدّم كل متقدّم مستندين."
+                "ar": "قرأتها. تقول إن المكتب يشترط أن يقدّم كل مقدّم طلب مستندين."
             },
             {
                 "who": "B",

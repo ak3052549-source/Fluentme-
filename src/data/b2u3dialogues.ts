@@ -324,7 +324,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "So did I. The last time I raised something, it ended abruptly, with a door slamming.",
-                "ar": "وأنا أيضًا. آخر مرة طرحت فيها أمرًا، انتهت فجأة بصفق باب."
+                "ar": "وأنا أيضًا. آخر مرة طرحت فيها أمرًا، انتهت فجأة بصفقة باب."
             },
             {
                 "who": "A",

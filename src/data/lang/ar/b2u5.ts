@@ -1,7 +1,7 @@
 // Arabic meanings for B2U5, keyed by card id.
 export const B2U5_AR: Record<string, string> = {
     "B2U5-1": "عرض سعر مكتوب",
-    "B2U5-2": "حصيلة الأمر",
+    "B2U5-2": "النتيجة",
     "B2U5-3": "ترجمة مكتوبة",
     "B2U5-4": "ترتيب خاص",
     "B2U5-5": "توصية",

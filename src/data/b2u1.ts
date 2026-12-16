@@ -343,7 +343,7 @@ export const B2U1 = [
         "pos": "ظرف",
         "sense": "without unnecessary delay",
         "ex_en": "They replied promptly, so I had time to change my plans.",
-        "ex_ar": "ردّوا دون تأخير، فأتيح لي الوقت لتغيير خططي.",
+        "ex_ar": "ردّوا دون تأخير، فكان لديّ وقت لتغيير خططي.",
         "section": "B2U1S5",
         "src": "open-profile-selection"
     },

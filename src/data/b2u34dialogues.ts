@@ -12,7 +12,7 @@ export const B2U34_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I left a bag on the 7.40 and I need it back tonight.",
-                "ar": "تركت حقيبة في قطار السابعة وأربعين وأحتاجها الليلة."
+                "ar": "تركت حقيبة في قطار السابعة وأربعين دقيقة وأحتاجها الليلة."
             },
             {
                 "who": "B",
@@ -67,7 +67,7 @@ export const B2U34_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I hear it every Monday, and my suspicion is not personal.",
-                "ar": "أسمعها كل اثنين، وشكّي ليس شخصيًا."
+                "ar": "أسمعها كل يوم اثنين، وشكّي ليس شخصيًا."
             },
             {
                 "who": "A",

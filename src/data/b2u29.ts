@@ -206,7 +206,7 @@ export const B2U29 = [
         "pos": "صفة",
         "sense": "wanting to do the work even when it is boring",
         "ex_en": "She was motivated on the day of the injury and less so in week five.",
-        "ex_ar": "كانت متحمسة يوم الإصابة وأقل حماسًا في الأسبوع الخامس.",
+        "ex_ar": "كانت متحمّسة يوم الإصابة وأقل حماسًا في الأسبوع الخامس.",
         "section": "B2U29S3",
         "src": "open-profile-selection"
     },
@@ -360,7 +360,7 @@ export const B2U29 = [
         "pos": "فعل مركب",
         "sense": "to return to the old level quickly",
         "ex_en": "Young players bounce back in a month; the rest of us take a season.",
-        "ex_ar": "اللاعبون الشباب يستعيدون عافيتهم في شهر؛ أما بقيتنا فيأخذون موسمًا.",
+        "ex_ar": "اللاعبون الشباب يستعيدون عافيتهم في شهر؛ أما بقيتُنا فيأخذ موسمًا.",
         "section": "B2U29S5",
         "src": "open-profile-selection"
     },

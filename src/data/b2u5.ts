@@ -19,7 +19,7 @@ export const B2U5 = [
         "pos": "اسم",
         "sense": "the final result of a process or a test",
         "ex_en": "The outcome of your interview arrives by email within a week.",
-        "ex_ar": "حصيلة مقابلتك تصل بالبريد الإلكتروني خلال أسبوع.",
+        "ex_ar": "نتيجة مقابلتك تصل بالبريد الإلكتروني خلال أسبوع.",
         "section": "B2U5S1",
         "src": "open-profile-selection"
     },

@@ -1,24 +1,18 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""A unit's technical term is one Arabic word in its cards and its dialogues.
+"""One word for one thing inside a unit.
 
-The fault this exists for: the second Arabic read found the seal as الحشوة on the
-card and الحاجز in four dialogue lines, and the canal as الترعة on the card and
-القناة in three. Each line is correct Arabic on its own, which is why reading them
-one at a time never caught it: the unit teaches two words for one thing.
+The Arabic fifth read's largest count, and its least serious: a card's gloss and its own
+example, or its unit's dialogue, using different Arabic words for the same English term.
+Each line is correct on its own, so no per-line check sees it; only a reader holding the
+whole unit does.
 
-The terms are listed in docs/b2/terms.tsv, one per line: unit, English, Arabic.
-The list is curated rather than inferred, because a general rule flags every
-paraphrase in the level - a first attempt flagged 716 lines, nearly all of them
-correct Arabic translating the same idea with a different word. A curated list
-says which words are terms, and then the check is exact: every dialogue line in
-that unit whose English contains the term must carry the listed Arabic.
+docs/b2/terms.tsv records the decision: for each term, the Arabic the level uses and the
+renderings it does not. A rejected rendering anywhere in a unit's Arabic fails.
 
-Adding a term is the work of a moment and is how this grows: when a reader finds
-a unit teaching two words for one thing, the pair goes in the file.
-
-Run: python3 tests/term_consistency_test.py [--list]
+    python3 tests/term_consistency_test.py
 """
+import io
 import json
 import os
 import re
@@ -27,65 +21,43 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
+LANG = os.path.join(DATA, 'lang', 'ar')
 TERMS = os.path.join(ROOT, 'docs', 'b2', 'terms.tsv')
 
 
-def arr(path):
-    if not os.path.exists(path):
-        return []
-    text = open(path, encoding='utf-8').read()
-    return json.JSONDecoder().raw_decode(text[text.index('= ') + 2:])[0]
-
-
-def bare(text):
-    return re.sub(r'[\u064b-\u065f\u0670\u0640]', '', text or '')
-
-
-def stem(ar):
-    t = bare(ar).strip()
-    t = re.sub(r'^(ال|وال|بال|كال|فال)', '', t)
-    return t[:5]
-
-
-def terms():
+def rows():
     out = []
-    if not os.path.exists(TERMS):
-        return out
-    for line in open(TERMS, encoding='utf-8'):
+    for line in io.open(TERMS, encoding='utf-8'):
         if not line.strip() or line.startswith('#'):
             continue
-        parts = line.rstrip('\n').split('\t')
-        if len(parts) >= 3:
-            out.append(parts[:3])
+        p = line.rstrip('\n').split('\t')
+        if len(p) >= 3:
+            out.append((p[0], p[1], [r for r in p[2].split(';') if r.strip()]))
     return out
 
 
 def main():
-    listed = '--list' in sys.argv
-    flags = []
-    for unit, english, arabic in terms():
-        want = stem(arabic)
-        for d in arr(os.path.join(DATA, unit + 'dialogues.ts')):
-            for i, line in enumerate(d.get('lines') or [], 1):
-                en = (line.get('en') or '').lower()
-                if english.lower() not in en:
-                    continue
-                if want and want in bare(line.get('ar')):
-                    continue
-                flags.append((unit, d['id'], i, english, arabic, line.get('en'), line.get('ar')))
-    for unit, did, i, english, arabic, en, ar in flags:
-        if listed:
-            print('FAIL %s %s.%d: %r is %r on the card and this line says %r | %r'
-                  % (unit, did, i, english, arabic, ar, en))
-        else:
-            print('FAIL %s %s.%d: the unit teaches %r for %r and this line uses another word'
-                  % (unit, did, i, arabic, english))
-    if flags:
-        print('term_consistency_test: %d dialogue line(s) use a different word for a listed '
-              'term' % len(flags))
+    bad = []
+    for n in range(1, 41):
+        fields = []
+        for name in ('b2u%d.ts' % n, 'b2u%ddialogues.ts' % n, 'b2u%dexam.ts' % n):
+            path = os.path.join(DATA, name)
+            if os.path.exists(path):
+                fields.append(io.open(path, encoding='utf-8').read())
+        lang = os.path.join(LANG, 'b2u%d.ts' % n)
+        if os.path.exists(lang):
+            fields.append(io.open(lang, encoding='utf-8').read())
+        blob = '\n'.join(fields)
+        for term, approved, rejected in rows():
+            for r in rejected:
+                if r.strip() and re.search(r'(?<![\u0621-\u064A])' + re.escape(r.strip()) + r'(?![\u0621-\u064A])', blob):
+                    bad.append(('B2U%d' % n, term, r.strip(), approved))
+    if bad:
+        print('term_consistency_test: %d rendering(s) a unit does not use' % len(bad))
+        for unit, term, r, approved in bad[:40]:
+            print('  %s %s: %r where the level says %r' % (unit, term, r, approved))
         return 1
-    print('term_consistency_test: %d listed term(s), every dialogue line that names one uses '
-          'the card\'s own word' % len(terms()))
+    print('term_consistency_test: every unit uses one rendering for each term')
     return 0
 
 

@@ -84,7 +84,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I've found the room list. Room 21 is free and your tutor is already there.",
-                "ar": "وجدت قائمة القاعات. القاعة ٢١ متاحة، ومدرّسكم هناك بالفعل."
+                "ar": "وجدت قائمة القاعات. القاعة ٢١ متاحة، ومدرّسك هناك بالفعل."
             },
             {
                 "who": "A",
@@ -273,7 +273,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Exactly. Your delivery is still due tomorrow, so no compensation is owed.",
-                "ar": "بالضبط. تسليمك ما زال غدًا، فلا تعويض مستحق."
+                "ar": "بالضبط. موعد تسليمك ما زال غدًا، فلا تعويض مستحق."
             }
         ]
     },
@@ -377,7 +377,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Thanks. This looked like a setback this morning, but it won't stop me going to class.",
-                "ar": "شكرًا. بدا هذا عائقًا في الصباح، لكنه لن يمنعني من حضور الدرس."
+                "ar": "شكرًا. بدا هذا عثرة في الصباح، لكنه لن يمنعني من حضور الدرس."
             },
             {
                 "who": "B",

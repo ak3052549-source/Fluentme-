@@ -57,7 +57,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Our requirement is that the work starts before June.",
-                "ar": "شرطنا الذي لابد منه أن يبدأ العمل قبل يونيو."
+                "ar": "شرطنا الذي لابدّ منه أن يبدأ العمل قبل يونيو."
             },
             {
                 "who": "B",

@@ -244,7 +244,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The number is in the editorial.",
-                "ar": "الرقم في المقال الافتتاحي."
+                "ar": "الرقم في الافتتاحية."
             },
             {
                 "who": "B",
