@@ -11,13 +11,13 @@ export const B2U33_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "How many with you?",
-                "ar": "كم معك؟"
+                "en": "How many with you, and is there a relative still missing?",
+                "ar": "كم معك، وهل هناك قريب ما زال مفقودًا؟"
             },
             {
                 "who": "B",
-                "en": "Two children, and my sister is coming with her daughter.",
-                "ar": "طفلان، وأختي قادمة مع ابنتها."
+                "en": "Two children, and my sister is coming with her daughter, and a stranger brought us here.",
+                "ar": "طفلان، وأختي قادمة مع ابنتها، وغريب هو من جاء بنا إلى هنا."
             },
             {
                 "who": "A",
@@ -31,8 +31,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The list is at forty and the hall holds forty.",
-                "ar": "القائمة عند أربعين والقاعة تتسع لأربعين."
+                "en": "The list is at forty and the hall holds forty, and the widow from the second floor is already on it.",
+                "ar": "القائمة عند أربعين والقاعة تتسع لأربعين، والأرملة من الطابق الثاني عليها بالفعل."
             },
             {
                 "who": "B",
@@ -41,8 +41,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "You are the forty-first, and I am writing it down.",
-                "ar": "أنت الحادي والأربعون، وأنا أكتب ذلك."
+                "en": "You are the forty-first, and I am writing it down, and I need your permission to write the children's names.",
+                "ar": "أنت الحادي والأربعون، وأنا أكتب ذلك، وأحتاج إذنك لكتابة أسماء الأطفال."
             },
             {
                 "who": "B",
@@ -52,27 +52,27 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You wait inside, and the children sit on the chairs by the door.",
-                "ar": "تنتظرون في الداخل، ويجلس الأطفال على الكراسي عند الباب."
+                "ar": "تنتظر في الداخل، ويجلس الأطفال على الكراسي عند الباب."
             },
             {
                 "who": "B",
                 "en": "I have no identity papers. They are in the flat.",
-                "ar": "ليس معي أوراق هوية. هي في الشقة."
+                "ar": "ليس معي أوراق ثبوتية. هي في الشقة."
             },
             {
                 "who": "A",
-                "en": "The flat that burned.",
-                "ar": "الشقة التي احترقت."
+                "en": "The flat the fire reached, and the neighbour who has a disability could not get down the stairs.",
+                "ar": "الشقة التي وصلها الحريق، والجار من ذوي الإعاقة لم يستطع النزول من السلالم."
             },
             {
                 "who": "B",
-                "en": "That flat, yes. The one that burned.",
-                "ar": "تلك الشقة، نعم. التي احترقت."
+                "en": "That flat, yes. The one the fire reached.",
+                "ar": "تلك الشقة، نعم. التي وصلها الحريق."
             },
             {
                 "who": "A",
                 "en": "Then I write your name and the name of the street, and the paper comes later.",
-                "ar": "إذن أكتب اسمك واسم الشارع، وتأتي الورقة لاحقًا."
+                "ar": "إذن أكتب اسمك واسم الشارع، والورق يأتي لاحقًا."
             },
             {
                 "who": "B",
@@ -91,8 +91,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Your sister is a separate line, and her daughter is a minor, so we need the father named.",
-                "ar": "أختك سطر منفصل، وابنتها قاصر، فنحتاج اسم الأب."
+                "en": "Your sister is a separate line, and her daughter is a minor, so we need the father's permission.",
+                "ar": "أختك سطر منفصل، وابنتها قاصر، فنحتاج إذن الأب."
             },
             {
                 "who": "B",
@@ -101,8 +101,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then we need the translator and a phone that works.",
-                "ar": "إذن نحتاج المترجم وهاتفًا يعمل."
+                "en": "Then we need the translator, a phone that works, and somebody to search the second list for the father.",
+                "ar": "إذن نحتاج المترجم، وهاتفًا يعمل، ومن يبحث في القائمة الثانية عن الأب."
             },
             {
                 "who": "B",
@@ -121,17 +121,17 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "How many?",
-                "ar": "كم؟"
+                "ar": "كم العدد؟"
             },
             {
                 "who": "B",
-                "en": "Fifty-one, and four of them are children under five.",
-                "ar": "واحد وخمسون، وأربعة منهم أطفال دون الخامسة."
+                "en": "Fifty-one, and four of them are children under five, and two are homeless tonight for the first time, and one family was displaced from the village on Tuesday.",
+                "ar": "واحد وخمسون، وأربعة منهم أطفال دون الخامسة، واثنان بلا مأوى الليلة لأول مرة، وأسرة نزحت من القرية الثلاثاء."
             },
             {
                 "who": "A",
                 "en": "The dormitory holds forty.",
-                "ar": "العنبر يتسع لأربعين."
+                "ar": "المهجع يتسع لأربعين."
             },
             {
                 "who": "B",
@@ -140,8 +140,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Then we open the second hall even if the heating is off.",
-                "ar": "إذن نفتح القاعة الثانية حتى لو كان التدفئة مطفأة."
+                "en": "Then we open the second hall even if the heating is off, and we call it a refuge for the night.",
+                "ar": "إذن نفتح القاعة الثانية ولو كانت التدفئة مطفأة، ونسمّيها ملجأ لليلة."
             },
             {
                 "who": "B",
@@ -156,32 +156,32 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the ones who are unwell?",
-                "ar": "والمتوعّكون؟"
+                "ar": "والمرضى؟"
             },
             {
                 "who": "A",
-                "en": "The three near the door go to the clinic van, and the paramedic decides.",
-                "ar": "الثلاثة قرب الباب يذهبون إلى سيارة العيادة، والمسعف يقرّر."
+                "en": "The three near the door go to the clinic van, the paramedic decides who goes first, and the ambulance is already outside for the worst of them.",
+                "ar": "الثلاثة القريبون من الباب يذهبون إلى عربة العيادة، والمسعف يقرّر من يذهب أولًا، والإسعاف في الخارج بالفعل لأشدّهم."
             },
             {
                 "who": "B",
                 "en": "One of them will not go.",
-                "ar": "أحدهم لن يذهب."
+                "ar": "واحد منهم لن يذهب."
             },
             {
                 "who": "A",
                 "en": "Then sit with him and find out why.",
-                "ar": "إذن اجلس معه واعرف لماذا."
+                "ar": "إذن اجلس معه واعرف السبب."
             },
             {
                 "who": "B",
-                "en": "He is afraid the bed will be given away.",
-                "ar": "يخاف أن تُعطى سريره لغيره."
+                "en": "He is afraid the bed will be given away, and he is here temporarily and he knows it.",
+                "ar": "يخاف أن يُعطى السرير لغيره، وهو هنا مؤقتًا ويعرف ذلك."
             },
             {
                 "who": "A",
                 "en": "Tell him the bed is his until Friday, and write it on the list.",
-                "ar": "قل له إن السرير له حتى الجمعة، واكتب ذلك في القائمة."
+                "ar": "قل له إن السرير له إلى الجمعة، واكتب ذلك في القائمة."
             },
             {
                 "who": "B",
@@ -191,7 +191,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is a promise the shelter can keep, and the shelter is us tonight.",
-                "ar": "إنه وعد يستطيع المأوى الوفاء به، والمأوى نحن الليلة."
+                "ar": "هذا وعد يستطيع الملجأ الوفاء به، والملجأ نحن الليلة."
             },
             {
                 "who": "B",
@@ -200,18 +200,18 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That is the real emergency. One illness in a room of fifty becomes nine by Sunday.",
-                "ar": "هذه هي الحالة الطارئة الحقيقية. مرض واحد في قاعة فيها خمسون يصبح تسعة بحلول الأحد."
+                "en": "That is the real emergency. One illness in a room of fifty becomes nine by Sunday, and that is how a shelter becomes a disaster.",
+                "ar": "هذه هي الطارئ الحقيقي. مرض واحد في غرفة فيها خمسون يصير تسعة بحلول الأحد، وهكذا يصير الملجأ كارثة."
             },
             {
                 "who": "B",
                 "en": "The cleaning company comes at seven.",
-                "ar": "شركة التنظيف تأتي السابعة."
+                "ar": "شركة التنظيف تأتي في السابعة."
             },
             {
                 "who": "A",
-                "en": "Then at seven we have two hours and forty beds to remake.",
-                "ar": "إذن عند السابعة لدينا ساعتان وأربعون سريرًا نعيد ترتيبها."
+                "en": "Then at seven we have two hours and forty beds to remake, and the evacuation of the second hall is written down before we start.",
+                "ar": "إذن في السابعة لدينا ساعتان وأربعون سريرًا نعيد ترتيبها، وإخلاء القاعة الثانية مكتوب قبل أن نبدأ."
             },
             {
                 "who": "B",
@@ -220,8 +220,8 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Protection is the part with no form. Stay at the door and learn the faces.",
-                "ar": "الحماية هي الجزء الذي لا استمارة له. ابقَ على الباب واحفظ الوجوه."
+                "en": "Protection is the part with no form. Stay at the door, learn the faces, and call the rescue team if the water rises again.",
+                "ar": "الحماية هي الجزء الذي لا استمارة له. ابقَ عند الباب، واحفظ الوجوه، واتصل بفريق الإنقاذ إن ارتفع الماء مرة أخرى."
             }
         ]
     },
@@ -235,17 +235,17 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Forty cartons, and thirty of them are the same soup.",
-                "ar": "أربعون كرتونة، وثلاثون منها الحساء نفسه."
+                "ar": "أربعون صندوقًا، وثلاثون منها الحساء نفسه."
             },
             {
                 "who": "B",
                 "en": "Who sent thirty cartons of soup?",
-                "ar": "من أرسل ثلاثين كرتونة حساء؟"
+                "ar": "من أرسل ثلاثين صندوق حساء؟"
             },
             {
                 "who": "A",
                 "en": "Somebody who meant well, and that is the whole problem with donations.",
-                "ar": "شخص أراد الخير، وهذه هي مشكلة التبرعات كلها."
+                "ar": "أحدهم قصد خيرًا، وهذه هي مشكلة التبرعات كلها."
             },
             {
                 "who": "B",
@@ -255,7 +255,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Blankets, socks, phone chargers, and toothbrushes. We have none of the four.",
-                "ar": "بطانيات وجوارب وشواحن هواتف وفرش أسنان. ليس عندنا أيٌّ من الأربعة."
+                "ar": "بطانيات، وجوارب، وشواحن هواتف، وفرش أسنان. ليس لدينا واحد من الأربعة."
             },
             {
                 "who": "B",
@@ -265,7 +265,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The cupboard is locked and the key is with somebody who has gone home.",
-                "ar": "الخزانة مقفلة والمفتاح مع شخص ذهب إلى بيته."
+                "ar": "الخزانة مقفلة والمفتاح مع من ذهب إلى بيته."
             },
             {
                 "who": "B",
@@ -290,22 +290,22 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "B",
                 "en": "How does the distribution work?",
-                "ar": "كيف يعمل التوزيع؟"
+                "ar": "وكيف يعمل التوزيع؟"
             },
             {
                 "who": "A",
                 "en": "By the list, one carton per family, and the list is in order of arrival.",
-                "ar": "بالقائمة، كرتونة لكل أسرة، والقائمة بترتيب الوصول."
+                "ar": "بالقائمة، صندوق لكل أسرة، والقائمة بترتيب الوصول."
             },
             {
                 "who": "B",
-                "en": "That is not the same as order of need.",
-                "ar": "هذا ليس ترتيب الحاجة."
+                "en": "That is not the same as order of need, and this week the need is a pregnant woman in the third row and a pensioner in poverty in the fifth.",
+                "ar": "هذا ليس مثل ترتيب الحاجة، وهذه الأسبوع الحاجة امرأة حامل في الصف الثالث ومتقاعد في فقر في الصف الخامس."
             },
             {
                 "who": "A",
                 "en": "It is not. It is the only order that nobody argues with at eight in the morning.",
-                "ar": "ليس كذلك. إنه الترتيب الوحيد الذي لا يجادل فيه أحد الثامنة صباحًا."
+                "ar": "ليس كذلك. وهو الترتيب الوحيد الذي لا يجادل فيه أحد في الثامنة صباحًا."
             },
             {
                 "who": "B",
@@ -314,33 +314,33 @@ export const B2U33_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Clothing is the first donation and the last thing anybody sorts. Two hours tomorrow, and we need four people.",
-                "ar": "الملابس أول تبرّع وآخر ما يفرزه أحد. ساعتان غدًا، ونحتاج أربعة أشخاص."
+                "en": "Clothing is the first donation and the last thing anybody sorts. Two hours tomorrow.",
+                "ar": "الملابس أول تبرع وآخر ما يفرزه أحد. ساعتان غدًا."
             },
             {
                 "who": "B",
-                "en": "I will take the clothing and find three more.",
-                "ar": "سآخذ الملابس وأجد ثلاثة غيري."
+                "en": "I will take the clothing, find three more people, and we will take in the family from the corridor tonight.",
+                "ar": "سآخذ الملابس، وأجد ثلاثة آخرين، وسنستضيف أسرة الممر الليلة."
             },
             {
                 "who": "A",
                 "en": "And we pick up the blankets from the depot at seven, not at eight.",
-                "ar": "ونقلّ البطانيات من المخزن السابعة، لا الثامنة."
+                "ar": "ونأخذ البطانيات من المخزن في السابعة لا في الثامنة."
             },
             {
                 "who": "B",
                 "en": "Why seven?",
-                "ar": "ولماذا السابعة؟"
+                "ar": "ولمَ السابعة؟"
             },
             {
                 "who": "A",
                 "en": "Because at eight the depot is a queue and at seven it is a door.",
-                "ar": "لأن المخزن الثامنة طابور والسابعة باب."
+                "ar": "لأن المخزن في الثامنة صفّ وفي السابعة باب."
             },
             {
                 "who": "B",
                 "en": "Then I will be there at six forty-five.",
-                "ar": "إذن سأكون هناك السادسة وخمسًا وأربعين."
+                "ar": "إذن سأكون هناك في السادسة وخمس وأربعين."
             }
         ]
     }

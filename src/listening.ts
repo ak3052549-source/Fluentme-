@@ -1690,7 +1690,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D192: [
         { q: "In Listening 1, how many people is the hall meant to hold?", options: ["Forty.", "Fifty-one.", "Nine.", "Thirty."], answer: 0, why: "\"The list is at forty and the hall holds forty.\"" },
         { q: "In Listening 1, why does Salma write the street instead of an identity number?", options: ["Because the papers burned with the flat.", "Because he forgot the number.", "Because the translator is late.", "Because he is not on the list."], answer: 0, why: "\"I have no identity papers. They are in the flat.\" and the flat burned." },
-        { q: "In Listening 1, why does the sister's line need a translator?", options: ["Her daughter is a minor and the father must be named.", "She cannot read.", "The form is in another language only.", "She arrived without papers."], answer: 0, why: "\"Her daughter is a minor, so we need the father named.\"" },
+        { q: "In Listening 1, why does the sister's line need a translator?", options: ["Her daughter is a minor and the father must be named.", "She cannot read.", "The form is in another language only.", "She arrived without papers."], answer: 0, why: "\"her daughter is a minor, so we need the father's permission.\"" },
     ],
     D193: [
         { q: "In Listening 2, how many people are in a dormitory built for forty?", options: ["Forty.", "Fifty-one.", "Nine.", "Sixty."], answer: 1, why: "\"Fifty-one, and four of them are children under five.\"" },
