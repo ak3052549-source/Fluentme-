@@ -245,7 +245,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You say that every Thursday, and every Saturday you are in the car by nine.",
-                "ar": "تقول ذلك كل خميس، وكل سبت تكون في السيارة قبل التاسعة."
+                "ar": "تقول ذلك كل يوم خميس، وكل يوم سبت تكون في السيارة قبل التاسعة."
             },
             {
                 "who": "B",

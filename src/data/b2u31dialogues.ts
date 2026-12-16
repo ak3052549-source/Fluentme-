@@ -32,7 +32,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is obvious that you are early, and every participant was early on their first Monday.",
-                "ar": "الواضح أنك مبكر، وكل مشارك كان مبكرًا في أول اثنين له."
+                "ar": "الواضح أنك مبكر، وكل مشارك كان مبكرًا في أول يوم اثنين له."
             },
             {
                 "who": "B",
@@ -72,7 +72,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "On your first Monday you will be, and by March you will not, because half the room is unfit and the other half was unfit in January.",
-                "ar": "في أول اثنين ستكون، وبحلول مارس لن تكون، لأن نصف الغرفة غير لائق والآخر كان غير لائق في يناير."
+                "ar": "في أول يوم اثنين ستكون، وبحلول مارس لن تكون، لأن نصف الغرفة غير لائق والآخر كان غير لائق في يناير."
             },
             {
                 "who": "B",

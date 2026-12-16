@@ -8,7 +8,7 @@ export const B2U7 = [
         "pos": "اسم",
         "sense": "the people who live in the same area and share its life",
         "ex_en": "The community centre runs a lunch for older people every Friday.",
-        "ex_ar": "مجتمع الحي يقدّم غداءً لكبار السن كل جمعة.",
+        "ex_ar": "مجتمع الحي يقدّم غداءً لكبار السن كل يوم جمعة.",
         "section": "B2U7S1",
         "src": "open-profile-selection"
     },
@@ -371,7 +371,7 @@ export const B2U7 = [
         "pos": "فعل مركب",
         "sense": "do part of the work so someone else is not alone",
         "ex_en": "Two students help out with the boxes every Saturday.",
-        "ex_ar": "طالبان يساعدان في الصناديق كل سبت.",
+        "ex_ar": "طالبان يساعدان في الصناديق كل يوم سبت.",
         "section": "B2U7S5",
         "src": "open-profile-selection"
     },
@@ -439,7 +439,7 @@ export const B2U7_PATTERNS = [
         "frame": "send out (something / it out)",
         "title_ar": "نرسل شيئًا إلى عدد من الناس",
         "en": "We send out the leaflet on the first Monday of the month.",
-        "ar": "نرسل المنشور في أول اثنين من الشهر.",
+        "ar": "نرسل المنشور في أول يوم اثنين من الشهر.",
         "when_ar": "نستخدم send out عندما نرسل شيئًا واحدًا إلى عدد من الناس أو الأماكن، كمنشور أو خطاب أو جدول. والمفعول الطويل يأتي بعد out، والضمير يأتي بين send وout.",
         "examples": [
             {

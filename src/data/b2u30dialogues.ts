@@ -77,7 +77,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "A car park for the station, and the road closed every Sunday, and the construction starts in March.",
-                "ar": "موقف سيارات للمحطة، والطريق يُغلق كل أحد، والبناء يبدأ في مارس."
+                "ar": "موقف سيارات للمحطة، والطريق يُغلق كل يوم أحد، والبناء يبدأ في مارس."
             },
             {
                 "who": "A",

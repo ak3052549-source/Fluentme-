@@ -56,7 +56,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "C",
                 "en": "That works if we take turns every Sunday. Otherwise I seldom have a free evening.",
-                "ar": "هذا يناسبني إن تناوبنا كل أحد. وإلا فنادرًا ما تكون أمسياتي فارغة."
+                "ar": "هذا يناسبني إن تناوبنا كل يوم أحد. وإلا فنادرًا ما تكون أمسياتي فارغة."
             },
             {
                 "who": "B",

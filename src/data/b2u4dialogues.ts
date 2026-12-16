@@ -170,7 +170,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I remember writing to your parents about tuition. They paid for maths lessons every Saturday.",
-                "ar": "أتذكّر أنني كتبت إلى والديك عن الدروس الخصوصية. دفعا لدروس الرياضيات كل سبت."
+                "ar": "أتذكّر أنني كتبت إلى والديك عن الدروس الخصوصية. دفعا لدروس الرياضيات كل يوم سبت."
             },
             {
                 "who": "B",
@@ -304,7 +304,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I fix them. Every Tuesday I would go to my uncle's shop after school and take machines apart.",
-                "ar": "أصلحها. كل ثلاثاء كنت أذهب إلى دكان عمي بعد المدرسة وأفكّك الأجهزة."
+                "ar": "أصلحها. كل يوم ثلاثاء كنت أذهب إلى دكان عمي بعد المدرسة وأفكّك الأجهزة."
             },
             {
                 "who": "B",

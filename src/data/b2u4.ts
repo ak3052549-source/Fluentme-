@@ -129,7 +129,7 @@ export const B2U4 = [
         "pos": "اسم",
         "sense": "extra teaching that someone pays for",
         "ex_en": "My parents paid for tuition in maths every Saturday.",
-        "ex_ar": "دفع والداي لدروس خصوصية في الرياضيات كل سبت.",
+        "ex_ar": "دفع والداي لدروس خصوصية في الرياضيات كل يوم سبت.",
         "section": "B2U4S2",
         "src": "open-profile-selection"
     },
@@ -162,7 +162,7 @@ export const B2U4 = [
         "pos": "اسم",
         "sense": "a practice session for a performance",
         "ex_en": "Rehearsals took place every Tuesday and Thursday.",
-        "ex_ar": "كانت التمارين المسرحية كل ثلاثاء وخميس.",
+        "ex_ar": "كانت التمارين المسرحية كل يوم ثلاثاء وخميس.",
         "section": "B2U4S3",
         "src": "open-profile-selection"
     },

@@ -23,7 +23,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, 'src', 'data')
 
-DAYS = 'السبت|الأحد|الاثنين|الثلاثاء|الأربعاء|الخميس|الجمعة'
+# The weekday may come with or without the article: كل أحد and كل الأحد are the same
+# day, and the first version of this pattern listed only the article form, so every
+# "كل أحد", "كل خميس" and "أول اثنين" in the level passed the rule that exists to
+# catch them. The seventh Arabic read found five of them across three units.
+DAYS = ('(?<![\u0621-\u064A])(?:ال)?(?:سبت|أحد|اثنين|ثلاثاء|أربعاء|خميس|جمعة)'
+        '(?![\u0621-\u064A])')  # سبتمبر is not سبت
 BAD_FI = re.compile(r'في\s+(?:' + DAYS + r')')
 BAD_KULL = re.compile(r'(?:كل|أول)\s+(?:' + DAYS + r')')
 HOUR = re.compile(r'(?:يبدأ|تبدأ|تسافر|يسافر|يصل|تصل|يفتح|تفتح|يغلق|تغلق)\s+(?:ال)?(?:[一二三四五六七八九十]|الحادية|الثانية|الثالثة|الرابعة|الخامسة|السادسة|السابعة|الثامنة|التاسعة|العاشرة|الحادية عشرة|الثانية عشرة)\b(?!\s*(?:دقيقة|صباحًا|صباحا|مساءً|مساء|ظهرًا|ظهرا))')

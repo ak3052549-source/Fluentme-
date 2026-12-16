@@ -19,7 +19,7 @@ export const B2U12 = [
         "pos": "اسم",
         "sense": "money paid for work, usually by the hour or the week",
         "ex_en": "His wage is paid every Friday, and it changes with the shifts.",
-        "ex_ar": "يُدفع أجره كل جمعة، ويتغيّر مع الورديات.",
+        "ex_ar": "يُدفع أجره كل يوم جمعة، ويتغيّر مع الورديات.",
         "section": "B2U12S1",
         "src": "open-profile-selection"
     },
