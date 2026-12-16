@@ -394,6 +394,74 @@ def main():
     # are rebuilt. This is the structural half of the U34 near miss: a rebuild
     # that keeps a slice of clips as "already made" cannot leave the unit looking
     # verified against words it no longer teaches.
+    # A kept clip's manifest entry can be older than the card it speaks: the run
+    # that recorded it wrote the text of that day, and a later edit - a full stop,
+    # a corrected word - never reached this file. So every entry's text is taken
+    # from today's cards before the manifest is written anywhere. Without this, a
+    # partial run copied a stale manifest over a correct installed one and the
+    # drift showed up as a unit whose manifest described words it no longer taught.
+    by_id = {w['id']: w for w in all_words}
+    for bucket, field in (('word_clips', 'en'), ('sentence_clips', 'ex')):
+        for entry in man.get(bucket) or []:
+            mm = re.search(r'/([A-Z0-9]+?)S?-(\d+)-', entry.get('file') or '')
+            if not mm:
+                continue
+            card = by_id.get('%s-%s' % (mm.group(1), mm.group(2)))
+            if card and card.get(field):
+                entry['text'] = card[field]
+    save_manifest()
+
+    # The installed copy is written from here, not by hand.
+    #
+    # It used to be a manual step: copy the clips into public/wordaudio, copy the
+    # manifest and the ledger into audio/<unit>, stamp the key. Every time that
+    # step was done by hand something went wrong - a partial run's manifest
+    # overwrote a whole one, a unit's ledger described clips it no longer had -
+    # and the gate could not see any of it because the files it checks were the
+    # ones being written by the wrong party.
+    #
+    # The ledger is only copied back when every row it holds names a clip that is
+    # installed with the same hash. A build directory can hold clips that were
+    # never installed, and a ledger describing those would be a claim about files
+    # the app does not have.
+    installed_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                 'audio', file_unit)
+    if os.path.isdir(installed_dir):
+        public = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                              'public', 'wordaudio')
+        # Install the clips this build directory holds before comparing: the run
+        # that recorded them is the run that should put them where the app reads
+        # them, or the ledger and the installed audio drift apart again.
+        import shutil
+        for name, row in ledger.items():
+            # Only the clips the app plays. The carrier wavs are verification
+            # intermediates and the ledger marks them as such.
+            if not name.endswith('.mp3') or row.get('sha256') == 'carrier':
+                continue
+            src_clip = os.path.join(dest, name)
+            if os.path.exists(src_clip):
+                shutil.copyfile(src_clip, os.path.join(public, name))
+        mismatched = []
+        for name, row in ledger.items():
+            want = row.get('sha256')
+            if not want or want == 'carrier':
+                continue
+            path = os.path.join(public, name)
+            if not os.path.exists(path) or sha256(path) != want:
+                mismatched.append(name)
+        if mismatched:
+            print('%s: %d clip(s) in the ledger are not installed with that hash, so the '
+                  'installed manifest and ledger were left alone: %s'
+                  % (a.unit, len(mismatched), ', '.join(sorted(mismatched)[:3])))
+        else:
+            for name in ('manifest.json', 'installed-sha256.json'):
+                src = os.path.join(dest, name)
+                if os.path.exists(src):
+                    shutil.copyfile(src, os.path.join(installed_dir, name))
+            import unit_audio_key
+            unit_audio_key.stamp(file_unit, installed_dir)
+            print('%s: installed manifest and ledger written to audio/%s'
+                  % (a.unit, file_unit))
     if complete and not no_row and not no_file:
         import unit_audio_key
         # The clip names and the app's unit id are upper case (B2U9); the data
