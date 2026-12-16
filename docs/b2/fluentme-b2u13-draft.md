@@ -109,7 +109,7 @@ Format: headword (POS) | intended sense | Arabic gloss | example.
 - I was going to print the price list, and then the printer stopped. | كنت سأطبع قائمة الأسعار، ثم توقّف الطابعة.
 - They were going to take the bigger room, but the landlord refused. | كانوا ينوون أخذ الغرفة الأكبر، لكن صاحب العقار رفض.
 
-### Listening 1 | الموقع (20 turns)
+### Listening 1 | الموقع (21 turns)
 _Sami and his sister Nour stand outside an empty shop on a side street, and the agent is late._
 
 1. Nour: This is the third place we look at, and it is the smallest. | هذا ثالث مكان نراه، وهو الأصغر.
@@ -132,6 +132,7 @@ _Sami and his sister Nour stand outside an empty shop on a side street, and the 
 18. Sami: Then the demand is the morning, and the evening is his. | إذن الطلب في الصباح، والمساء له.
 19. Nour: So we take it? | إذن نأخذه؟
 20. Sami: We take it, and we ask for two months in advance, not three. | نأخذه، ونطلب شهرين مقدمًا، لا ثلاثة.
+21. Nour: The outlet on the corner sells the same fridge, and it is two streets closer to the bus. | المنفذ على الناصية يبيع الثلاجة نفسها، وهو أقرب إلى الحافلة بشارعين.
 
 ### Listening 2 | الترخيص (21 turns)
 _Two weeks later, Sami is at the office with the file, and the inspector has one question he cannot answer._

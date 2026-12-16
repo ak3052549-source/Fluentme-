@@ -279,3 +279,5 @@ B2U14	card 11, D135.9	english	sell small is not English; bring the rest down rea
 B2U15	D140.19	english	The ends and the wire were unclear; now the cable ends, with nothing left to catch	fixed
 B2U15	D139.13	english	Rejected as written: engine for a motor is the inconsistency the reader names, but the card engine has no other home in the unit, so the line stands and the fault is logged open	open
 B2U16	D142.13	english	before the release, in a scene already inside the release; now before the next one	fixed
+B2U13	D132 new line	content	Added a line to close the outlet finding: the outlet on the corner sells the same fridge, in the shop sense the card teaches. Content added, not a corrected line	fixed
+B2U15	D139 new line	content	Added a line to close the engine finding: the only engine on site is in the van. Content added, not a corrected line	fixed

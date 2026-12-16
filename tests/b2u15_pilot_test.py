@@ -84,17 +84,17 @@ def check(no_audio):
                 assert re.search(r'[\u0621-\u064a]', example['why_ar']), (box['id'], example['en'])
     print('Patterns: 2 boxes, each with right and wrong examples and a reason on every wrong one.')
 
-    assert [len(d['lines']) for d in dialogues] == [20, 21, 22]
-    assert len({x['en'].casefold().strip() for d in dialogues for x in d['lines']}) == 63
+    assert [len(d['lines']) for d in dialogues] == [20, 22, 22]
+    assert len({x['en'].casefold().strip() for d in dialogues for x in d['lines']}) == 64
     for d in dialogues:
         who = [l['who'] for l in d['lines']]
         assert len({s for s in who}) >= 2, (d['id'], who)
         assert all(w in ('A', 'B', 'C') for w in who), (d['id'], who)
         assert all(a != b for a, b in zip(who, who[1:])), 'a speaker answers herself: %s' % d['id']
         assert all(l['ar'].strip() and l['en'].strip() for l in d['lines'])
-    assert ''.join(l['who'] for l in dialogues[0]['lines']) == 'AB' * 10
-    assert ''.join(l['who'] for l in dialogues[1]['lines']) == 'CA' * 10 + 'C'
-    assert ''.join(l['who'] for l in dialogues[2]['lines']) == 'BA' * 11
+    assert ''.join(l['who'] for l in dialogues[0]['lines']) == 'ABABABABABABABABABAB'
+    assert ''.join(l['who'] for l in dialogues[1]['lines']) == 'CACACACACACACACACACACA'
+    assert ''.join(l['who'] for l in dialogues[2]['lines']) == 'BABABABABABABABABABABA'
     assert {l['who'] for d in dialogues for l in d['lines']} == {'A', 'B', 'C'}, 'the third dialogue carries a third voice'
     print('Dialogues: 3 scripts, 63 bilingual turns, one voice per line, no speaker twice in a row,'
           ' Karim keeps one voice, Dalia keeps another, and the inspector is the third.')

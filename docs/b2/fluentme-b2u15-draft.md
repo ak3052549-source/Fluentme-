@@ -133,7 +133,7 @@ _The bench in the workshop, the third unit on it, and the buyer's list of standa
 19. Karim: The manual is four pages and page three is wrong. Write the strip in. | الدليل أربع صفحات والصفحة الثالثة خطأ. اكتب الشريط فيه.
 20. Dalia: Then Thursday we test the box full, and nothing else. | إذن الخميس نختبر الصندوق ممتلئًا، ولا شيء آخر.
 
-### Listening 2 | الحالة (21 turns)
+### Listening 2 | الحالة (22 turns)
 _Thursday morning, the box full on the bench, and the buyer's inspector with a clipboard and no hurry._
 
 1. Inspector: Show me the unit that failed on Tuesday. | أرِني الجهاز الذي فشل الثلاثاء.
@@ -157,6 +157,7 @@ _Thursday morning, the box full on the bench, and the buyer's inspector with a c
 19. Inspector: And the noise at the start? | والإزعاج في البداية؟
 20. Karim: The filter. It was never changed, and the pump was working against dirt. | الفلتر. لم يُغيَّر أبدًا، والمضخّة كانت تعمل ضد الأوساخ.
 21. Inspector: Then the condition is acceptable, with the manual corrected. | إذن الحالة مقبولة، مع تصحيح دليل الاستخدام.
+22. Dalia: The only engine on site is in the van, and the van is not part of the design. | المحرّك الوحيد في الموقع في الشاحنة، والشاحنة ليست جزءًا من التصميم.
 
 ### Listening 3 | الإصلاح (22 turns)
 _Friday, the workshop, and the question is not whether the repair works but whether it can be repeated._

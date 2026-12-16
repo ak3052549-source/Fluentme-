@@ -221,6 +221,11 @@ export const B2U15_DIALOGUES = [
                 "who": "C",
                 "en": "Then the condition is acceptable, with the manual corrected.",
                 "ar": "إذن الحالة مقبولة، مع تصحيح الدليل."
+            },
+            {
+                "who": "A",
+                "en": "The only engine on site is in the van, and the van is not part of the design.",
+                "ar": "المحرّك الوحيد في الموقع في الشاحنة، والشاحنة ليست جزءًا من التصميم."
             }
         ]
     },

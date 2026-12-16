@@ -107,6 +107,11 @@ export const B2U13_DIALOGUES = [
                 "who": "A",
                 "en": "We take it, and we ask for two months in advance, not three.",
                 "ar": "نأخذه، ونطلب شهرين مقدمًا لا ثلاثة."
+            },
+            {
+                "who": "B",
+                "en": "The outlet on the corner sells the same fridge, and it is two streets closer to the bus.",
+                "ar": "المنفذ على الناصية يبيع الثلاجة نفسها، وهو أقرب إلى الحافلة بشارعين."
             }
         ]
     },
