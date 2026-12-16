@@ -126,7 +126,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then start with what changes for them, not with the process.",
-                "ar": "إذن ابدئي بما يتغيّر لهم، لا بالإجراء."
+                "ar": "إذن ابدأ بما يتغيّر لهم، لا بالإجراء."
             },
             {
                 "who": "B",
@@ -136,7 +136,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Say who they call when you are on leave.",
-                "ar": "قولي من يتصلون به في إجازتك."
+                "ar": "قل من يتصلون به في إجازتك."
             },
             {
                 "who": "B",
@@ -166,7 +166,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Be careful with that sentence. It sounds like a threat in this room.",
-                "ar": "انتبهي لتلك الجملة. تبدو تهديدًا في هذه الغرفة."
+                "ar": "انتبه لتلك الجملة. تبدو تهديدًا في هذه الغرفة."
             },
             {
                 "who": "B",
@@ -191,7 +191,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Write it into the handover file with the date.",
-                "ar": "اكتبه في ملف التسليم مع التاريخ."
+                "ar": "اكتبيه في ملف التسليم مع التاريخ."
             },
             {
                 "who": "A",
@@ -201,7 +201,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Mention that. People relax when they hear it worked last time.",
-                "ar": "اذكر ذلك. يطمئن الناس حين يسمعون أنه نجح في المرة الماضية."
+                "ar": "اذكري ذلك. يطمئن الناس حين يسمعون أنه نجح في المرة الماضية."
             },
             {
                 "who": "A",

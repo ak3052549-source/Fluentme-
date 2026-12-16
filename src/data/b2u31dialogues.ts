@@ -12,7 +12,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You are early, which is the right mistake to make.",
-                "ar": "وصلتِ مبكرة، وهذا الخطأ الصحيح."
+                "ar": "وصلت مبكرًا، وهذا الخطأ الصحيح."
             },
             {
                 "who": "B",
@@ -22,7 +22,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is why the beginner always stands at the back.",
-                "ar": "ولهذا تقف المبتدئة دائمًا في الخلف."
+                "ar": "ولهذا يقف المبتدئ دائمًا في الخلف."
             },
             {
                 "who": "B",
@@ -82,7 +82,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You will not, and that is the honest answer. Copy the person in front, and I will adjust your position once.",
-                "ar": "لن تعرفي، وهذا الجواب الصادق. قلّدي من أمامك، وسأعدّل وضعك مرة."
+                "ar": "لن تعرف، وهذا الجواب الصادق. قلّد من أمامك، وسأعدّل وضعك مرة."
             },
             {
                 "who": "B",
