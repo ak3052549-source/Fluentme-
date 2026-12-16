@@ -40774,17 +40774,17 @@ var B2U31_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "You are early, which is the right mistake to make.",
-				"ar": "أنتِ مبكرة، وهذا هو الخطأ الصحيح."
+				"ar": "وصلتِ مبكرة، وهذا الخطأ الصحيح."
 			},
 			{
 				"who": "B",
-				"en": "I did not want to walk in when the room was full.",
-				"ar": "لم أرد الدخول والقاعة ممتلئة."
+				"en": "I did not want to walk in when the room was full, and I am a beginner at this.",
+				"ar": "لم أرد الدخول والغرفة مليئة، وأنا مبتدئة في هذا."
 			},
 			{
 				"who": "A",
-				"en": "That is why the newcomer always stands at the back.",
-				"ar": "لهذا يقف القادم الجديد دائمًا في الخلف."
+				"en": "That is why the beginner always stands at the back.",
+				"ar": "ولهذا تقف المبتدئة دائمًا في الخلف."
 			},
 			{
 				"who": "B",
@@ -40793,13 +40793,13 @@ var B2U31_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "It is obvious that you are early. The rest is nobody's business.",
-				"ar": "الواضح أنك مبكرة. والباقي ليس شأن أحد."
+				"en": "It is obvious that you are early, and every participant was early on their first Monday.",
+				"ar": "الواضح أنك مبكرة، وكل مشارك كان مبكرًا في أول اثنين له."
 			},
 			{
 				"who": "B",
 				"en": "What happens first?",
-				"ar": "ماذا يحدث أولًا؟"
+				"ar": "وماذا يحدث أولًا؟"
 			},
 			{
 				"who": "A",
@@ -40809,12 +40809,12 @@ var B2U31_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "And after that?",
-				"ar": "وبعد ذلك؟"
+				"ar": "وبعدها؟"
 			},
 			{
 				"who": "A",
-				"en": "A circuit, six stations, twice.",
-				"ar": "دائرة تدريب، ست محطات، مرتين."
+				"en": "A circuit, six stations, twice, and the instructor takes the first round slowly.",
+				"ar": "دائرة، ست محطات، مرتين، والمدرب يأخذ الدورة الأولى ببطء."
 			},
 			{
 				"who": "B",
@@ -40823,28 +40823,28 @@ var B2U31_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "Every movement has a modification, and I will show it before you need it.",
-				"ar": "لكل حركة نسخة مخففة، وسأوضحها قبل أن تحتاجيها."
+				"en": "Every movement has a variation, and I will show it before you need it.",
+				"ar": "لكل حركة تنويع، وسأُريه قبل أن تحتاجيه."
 			},
 			{
 				"who": "B",
 				"en": "Will I be the only one taking it?",
-				"ar": "هل سأكون الوحيدة التي تأخذها؟"
+				"ar": "هل أكون الوحيدة التي تأخذه؟"
 			},
 			{
 				"who": "A",
-				"en": "On your first Monday you will be, and by March you will not.",
-				"ar": "في أول اثنين لك ستكونين كذلك، وفي مارس لن تكوني."
+				"en": "On your first Monday you will be, and by March you will not, because half the room is unfit and the other half was unfit in January.",
+				"ar": "في أول اثنين ستكونين، وبحلول مارس لن تكوني، لأن نصف الغرفة غير لائق والآخر كان غير لائق في يناير."
 			},
 			{
 				"who": "B",
 				"en": "How will I know I am doing it right?",
-				"ar": "كيف أعرف أنني أفعلها صحيحًا؟"
+				"ar": "وكيف أعرف أنني أفعلها صحيحًا؟"
 			},
 			{
 				"who": "A",
-				"en": "You will not, and that is the honest answer. Copy the person in front and I will adjust you once.",
-				"ar": "لن تعرفي، وهذا الجواب الصادق. قلّدي من أمامك وسأعدّلك مرة."
+				"en": "You will not, and that is the honest answer. Copy the person in front, and I will adjust your position once.",
+				"ar": "لن تعرفي، وهذا الجواب الصادق. قلّدي من أمامك، وسأعدّل وضعك مرة."
 			},
 			{
 				"who": "B",
@@ -40853,8 +40853,8 @@ var B2U31_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "Once properly beats five times loudly.",
-				"ar": "مرة واحدة بشكل صحيح أفضل من خمس مرات بصوت عالٍ."
+				"en": "Once properly beats five times loudly, and a steady pace beats a fast start.",
+				"ar": "مرة صحيحة تغلب خمسًا بصوت عالٍ، والوتيرة الثابتة تغلب البداية السريعة."
 			},
 			{
 				"who": "B",
@@ -40863,8 +40863,8 @@ var B2U31_DIALOGUES = [
 			},
 			{
 				"who": "A",
-				"en": "The music holds the rhythm when the counting stops, so that the room does not slow down on the last two.",
-				"ar": "الموسيقى تحمل الإيقاع حين يتوقف العدّ، حتى لا تتباطأ القاعة في الأخيرتين."
+				"en": "The music holds the rhythm when the counting stops, so that the room does not slow down, and I will hand out the plan on paper afterwards.",
+				"ar": "الموسيقى تحفظ الإيقاع حين يتوقف العدّ، حتى لا تتباطأ الغرفة، وسأوزّع الخطة على ورق بعدها."
 			},
 			{
 				"who": "B",
@@ -40883,37 +40883,37 @@ var B2U31_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Before we start: is there anything that hurts today?",
-				"ar": "قبل أن نبدأ: هل هناك شيء يؤلم اليوم؟"
+				"ar": "قبل أن نبدأ: هل هناك ما يؤلم اليوم؟"
 			},
 			{
 				"who": "B",
 				"en": "The right shoulder, but only when I reach up.",
-				"ar": "الكتف الأيمن، لكن حين أمتد إلى أعلى فقط."
+				"ar": "الكتف الأيمن، لكن فقط حين أرفع يدي."
 			},
 			{
 				"who": "A",
 				"en": "Then you take the modification on the second station, and you tell me if it changes.",
-				"ar": "إذن تأخذ النسخة المخففة في المحطة الثانية، وتخبرني إن تغيّر."
+				"ar": "إذن تأخذ التعديل في المحطة الثانية، وتخبرني إن تغيّر."
 			},
 			{
 				"who": "B",
 				"en": "I would rather do the full one.",
-				"ar": "أفضل أن أفعل الكاملة."
+				"ar": "أفضّل أن أفعل الكاملة."
 			},
 			{
 				"who": "A",
 				"en": "I would rather you came back on Thursday.",
-				"ar": "أفضل أن تعود الخميس."
+				"ar": "وأنا أفضّل أن تعود الخميس."
 			},
 			{
 				"who": "B",
 				"en": "That is a fair answer.",
-				"ar": "هذا جواب عادل."
+				"ar": "هذا جواب منصف."
 			},
 			{
 				"who": "A",
-				"en": "Now watch. I demonstrate it facing you, so that both hands are seen.",
-				"ar": "الآن انظروا. أوضّحها مقابلًا لكم، حتى تُرى اليدان."
+				"en": "Now watch. I demonstrate it facing you, so that both hands are seen, and the intermediate aerobics group does the same sequence at nine.",
+				"ar": "انظر الآن. أُؤدّيها وأنا مقابل لك، حتى تُرى اليدان، ومجموعة الأيروبيك المتوسطة تفعل التسلسل نفسه في التاسعة."
 			},
 			{
 				"who": "B",
@@ -40923,7 +40923,7 @@ var B2U31_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "That is the shoulder, not the movement. Take the right hand to the ear, not above it.",
-				"ar": "هذا الكتف، لا الحركة. خذ اليد اليمنى إلى الأذن، لا فوقها."
+				"ar": "هذا الكتف لا الحركة. خُذ اليد اليمنى إلى الأذن لا فوقها."
 			},
 			{
 				"who": "B",
@@ -40933,7 +40933,7 @@ var B2U31_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Lighter than it looks. The grip fails before the arm does.",
-				"ar": "أخف مما يبدو. القبضة تضعف قبل الذراع."
+				"ar": "أخف مما تبدو. القبضة تخذل قبل الذراع."
 			},
 			{
 				"who": "B",
@@ -40943,12 +40943,12 @@ var B2U31_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Four, and the fourth is a combination of the first two.",
-				"ar": "أربعة، والرابع تركيب للأولين."
+				"ar": "أربع، والرابعة تجمع الأوليين."
 			},
 			{
 				"who": "B",
 				"en": "Which is the one everybody skips?",
-				"ar": "وأيها الذي يتخطاه الجميع؟"
+				"ar": "وأيها يتخطاها الجميع؟"
 			},
 			{
 				"who": "A",
@@ -40958,32 +40958,32 @@ var B2U31_DIALOGUES = [
 			{
 				"who": "B",
 				"en": "Why does everybody skip it?",
-				"ar": "ولماذا يتخطاها الجميع؟"
+				"ar": "ولمَ يتخطاها الجميع؟"
 			},
 			{
 				"who": "A",
 				"en": "Because it looks like nothing, and it takes the longest.",
-				"ar": "لأنها تبدو كلا شيء، وتأخذ الوقت الأطول."
+				"ar": "لأنها تبدو كلا شيء، وتأخذ أطول وقت."
 			},
 			{
 				"who": "B",
 				"en": "And the stopwatch?",
-				"ar": "وساعة الإيقاف؟"
+				"ar": "وساعة التوقيت؟"
 			},
 			{
 				"who": "A",
-				"en": "The stopwatch decides the rest, not the faces. Forty seconds, whatever the room thinks.",
-				"ar": "ساعة الإيقاف تقرّر الراحة، لا الوجوه. أربعون ثانية، مهما ظنّت القاعة."
+				"en": "The stopwatch decides the rest, not the faces, and we work through the whole set even when the room is tired.",
+				"ar": "الساعة تقرّر الراحة لا الوجوه، ونُكمل المجموعة كلها ولو تعبت الغرفة."
 			},
 			{
 				"who": "B",
 				"en": "I will take the modification and say nothing.",
-				"ar": "سآخذ النسخة المخففة ولن أقول شيئًا."
+				"ar": "سآخذ التعديل ولن أقول شيئًا."
 			},
 			{
 				"who": "A",
-				"en": "Say something if it changes, and nothing if it does not. That is the whole deal.",
-				"ar": "قل شيئًا إن تغيّر، ولا شيء إن لم يتغيّر. هذا هو الاتفاق كله."
+				"en": "Say something if it changes, and nothing if it does not. That is the whole deal, and it is the same deal in the yoga class on Thursday.",
+				"ar": "قل شيئًا إن تغيّر، ولا شيء إن لم يتغيّر. هذا هو الاتفاق كله، وهو الاتفاق نفسه في حصة اليوغا الخميس."
 			}
 		]
 	},
@@ -40997,17 +40997,17 @@ var B2U31_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Week three, and the room is quieter than week one.",
-				"ar": "الأسبوع الثالث، والقاعة أهدأ من الأسبوع الأول."
+				"ar": "الأسبوع الثالث، والغرفة أهدأ من الأسبوع الأول."
 			},
 			{
 				"who": "B",
 				"en": "Week one is loud because everybody is nervous.",
-				"ar": "الأسبوع الأول صاخب لأن الجميع متوترون."
+				"ar": "الأسبوع الأول صاخب لأن الجميع متوتر."
 			},
 			{
 				"who": "A",
 				"en": "Week three is quiet because everybody is working.",
-				"ar": "الأسبوع الثالث هادئ لأن الجميع يعملون."
+				"ar": "الأسبوع الثالث هادئ لأن الجميع يعمل."
 			},
 			{
 				"who": "B",
@@ -41017,7 +41017,7 @@ var B2U31_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Then count with me and stop talking.",
-				"ar": "إذن عدّي معي وتوقفي عن الكلام."
+				"ar": "إذن عُدّي معي وتوقّفي عن الكلام."
 			},
 			{
 				"who": "B",
@@ -41027,7 +41027,7 @@ var B2U31_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Six stations, twice, and forty seconds on each.",
-				"ar": "ست محطات، مرتين، وأربعون ثانية في كل واحدة."
+				"ar": "ست محطات، مرتين، وأربعون ثانية لكل واحدة."
 			},
 			{
 				"who": "B",
@@ -41037,7 +41037,7 @@ var B2U31_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Two more minutes, so that the endurance has somewhere to go.",
-				"ar": "دقيقتان إضافيتان، حتى يجد التحمّل مكانًا يذهب إليه."
+				"ar": "دقيقتان إضافيتان، حتى يجد التحمل مكانًا يذهب إليه."
 			},
 			{
 				"who": "B",
@@ -41047,42 +41047,42 @@ var B2U31_DIALOGUES = [
 			{
 				"who": "A",
 				"en": "Take it at the wrist, not the throat, so that the neck is left alone.",
-				"ar": "خذيه عند الرسغ لا الحلق، حتى يُترك العنق."
+				"ar": "خُذيه عند الرسغ لا الحلق، حتى تُترك الرقبة."
 			},
 			{
 				"who": "B",
 				"en": "What is the target this month?",
-				"ar": "ما الهدف الرقمي هذا الشهر؟"
+				"ar": "وما هدف هذا الشهر؟"
 			},
 			{
 				"who": "A",
-				"en": "Four sessions a week, and three is what people actually reach.",
-				"ar": "أربع حصص في الأسبوع، والرقم الذي يصل إليه الناس فعلًا ثلاثة."
+				"en": "Four sessions a week, and three is what people actually reach, and a list on the wall motivates better than a speech.",
+				"ar": "أربع حصص في الأسبوع، وثلاث هو ما يصل إليه الناس فعلًا، وقائمة على الحائط تحفّز أكثر من خطاب."
 			},
 			{
 				"who": "B",
-				"en": "I have reached two.",
-				"ar": "أنا وصلت إلى اثنتين."
+				"en": "I have reached two, and I sweat more than the others.",
+				"ar": "وصلت إلى اثنتين، وأتعرّق أكثر من الآخرين."
 			},
 			{
 				"who": "A",
-				"en": "Two is not a failure, it is a Tuesday.",
-				"ar": "اثنتان ليست فشلًا، إنها ثلاثاء."
+				"en": "Two is not a failure, it is a Tuesday, and sweating is what the room is for, and nutrition is the other half of it.",
+				"ar": "اثنتان ليست فشلًا، إنها ثلاثاء، والتعرّق هو سبب الغرفة، والتغذية هي النصف الآخر."
 			},
 			{
 				"who": "B",
 				"en": "And the core work?",
-				"ar": "وعضلات الوسط؟"
+				"ar": "وعمل الجذع؟"
 			},
 			{
 				"who": "A",
-				"en": "Two minutes at the end, when everybody wants to leave, because that is when it counts.",
-				"ar": "دقيقتان في النهاية، حين يريد الجميع الخروج، لأن ذلك هو وقت احتسابها."
+				"en": "Two minutes at the end, then five to cool down, when everybody wants to leave, because that is when it counts.",
+				"ar": "دقيقتان في النهاية، ثم خمس للتهدئة، حين يريد الجميع الخروج، لأن ذلك هو حين يُحتسب."
 			},
 			{
 				"who": "B",
 				"en": "My grip went at the fourth station.",
-				"ar": "قبضتي ضعفت عند المحطة الرابعة."
+				"ar": "قبضتي خذلت في المحطة الرابعة."
 			},
 			{
 				"who": "A",
@@ -41091,13 +41091,13 @@ var B2U31_DIALOGUES = [
 			},
 			{
 				"who": "B",
-				"en": "Will it always be this hard?",
-				"ar": "هل سيكون هذا صعبًا دائمًا؟"
+				"en": "Will it always be this hard, and do I kneel for the last one?",
+				"ar": "هل سيكون دائمًا بهذه الصعوبة، وهل أركع في الأخيرة؟"
 			},
 			{
 				"who": "A",
-				"en": "It will always be this hard and it will cost you less. That is what fitness is.",
-				"ar": "سيكون صعبًا دائمًا وسيكلّفك أقل. هذه هي اللياقة."
+				"en": "You kneel for the last one if you need to, and it will always be this hard and it will cost you less, and that is what fitness is.",
+				"ar": "اركعي في الأخيرة إن احتجتِ، وسيكون دائمًا بهذه الصعوبة وسيكلّفك أقل، وهذا هو معنى اللياقة."
 			},
 			{
 				"who": "B",
@@ -84821,7 +84821,7 @@ var LISTEN_QUESTIONS = {
 				"Only in week one."
 			],
 			answer: 2,
-			why: "\"Two minutes at the end, when everybody wants to leave, because that is when it counts.\""
+			why: "\"Two minutes at the end, then five to cool down, when everybody wants to leave\""
 		}
 	],
 	D183: [
@@ -86421,9 +86421,9 @@ var DLG_AUDIO = {
 	D183: "/assets/D183-DfPPW1sF.mp3",
 	D184: "/assets/D184-C1dHALTZ.mp3",
 	D185: "/assets/D185-L8ySjxOx.mp3",
-	D186: "/assets/D186-B5lN7xAm.mp3",
-	D187: "/assets/D187-C8QbsBu-.mp3",
-	D188: "/assets/D188-AyboSPMn.mp3",
+	D186: "/assets/D186-IVdCI6fq.mp3",
+	D187: "/assets/D187-CTU1gRaX.mp3",
+	D188: "/assets/D188-BE9GR1dh.mp3",
 	D189: "/assets/D189-BOocVNFL.mp3",
 	D190: "/assets/D190-CHjRuW29.mp3",
 	D191: "/assets/D191-DsBdk4Lf.mp3",
