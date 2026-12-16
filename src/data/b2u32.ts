@@ -129,7 +129,7 @@ export const B2U32 = [
         "pos": "صفة",
         "sense": "embarrassed about what you did, not about what happened",
         "ex_en": "I am not ashamed of the argument; I am ashamed of the sentence I chose.",
-        "ex_ar": "لست خجلًا من الجدل؛ أنا خجل من الجملة التي اخترتها.",
+        "ex_ar": "لست خجِلًا من الجدل؛ أنا خجِل من الجملة التي اخترتها.",
         "section": "B2U32S2",
         "src": "open-profile-selection"
     },
@@ -173,7 +173,7 @@ export const B2U32 = [
         "pos": "صفة",
         "sense": "on their side when they are not in the room",
         "ex_en": "Being loyal means being on their side in the conversation they are not in.",
-        "ex_ar": "الإخلاص هو ما تكونه في الحديث الآخر.",
+        "ex_ar": "الإخلاص أن تكون في صفّهم في الحديث الذي ليسوا فيه.",
         "section": "B2U32S3",
         "src": "open-profile-selection"
     },

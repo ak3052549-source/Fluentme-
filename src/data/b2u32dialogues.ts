@@ -67,7 +67,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You reacted. I would have reacted worse.",
-                "ar": "أنت ردّيت. وكنت سأردّ أسوأ."
+                "ar": "أنت ردَدت. وكنت سأردّ أسوأ."
             },
             {
                 "who": "A",

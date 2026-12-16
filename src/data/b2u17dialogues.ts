@@ -130,7 +130,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Then I write it down as no access, and that is a finding, and a finding is what happens when a resource is unmanaged.",
-                "ar": "إذن أكتبها كعدم وصول، وهذا ملاحظة، والملاحظة هي ما يحدث حين يُترك المورد بلا إدارة."
+                "ar": "إذن أكتبها كعدم وصول، وهذه ملاحظة، والملاحظة هي ما يحدث حين يُترك المورد بلا إدارة."
             },
             {
                 "who": "B",

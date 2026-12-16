@@ -41,7 +41,7 @@ export const B2U15 = [
         "pos": "فعل",
         "sense": "plan how something will be made",
         "ex_en": "We design the case here and print it two streets away.",
-        "ex_ar": "نصمّم العلبة هنا ونطبعها على بعد شارعين.",
+        "ex_ar": "نصمّم الغلاف هنا ونطبعه على بعد شارعين.",
         "section": "B2U15S1",
         "src": "open-profile-selection"
     },

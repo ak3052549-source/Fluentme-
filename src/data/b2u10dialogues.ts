@@ -77,7 +77,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Keep it. A visual aid illustrates more than four lines of text.",
-                "ar": "أبقه. الوسيلة البصرية توضّح أكثر من أربعة أسطر نص."
+                "ar": "أبقيه. الوسيلة البصرية توضّح أكثر من أربعة أسطر نص."
             },
             {
                 "who": "A",
@@ -87,7 +87,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Keep one figure and say where it came from.",
-                "ar": "أبقِ رقمًا واحدًا وقل من أين جاء."
+                "ar": "أبقي رقمًا واحدًا وقولي من أين جاء."
             },
             {
                 "who": "A",
@@ -201,7 +201,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then use the analogy twice, not four times, and drop it before it wears out.",
-                "ar": "استخدم المقارنة التوضيحية مرتين، لا أربعًا، واتركها قبل أن تبلى."
+                "ar": "استخدمي المقارنة التوضيحية مرتين، لا أربعًا، واتركيها قبل أن تبلى."
             },
             {
                 "who": "A",
@@ -265,7 +265,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Move it earlier and you engage the first half before it drifts.",
-                "ar": "حرّكه إلى البداية فتشد النصف الأول قبل أن يشرد."
+                "ar": "حرّكيه إلى البداية فتشدّين النصف الأول قبل أن يشرد."
             },
             {
                 "who": "A",

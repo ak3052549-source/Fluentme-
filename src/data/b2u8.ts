@@ -129,7 +129,7 @@ export const B2U8 = [
         "pos": "اسم",
         "sense": "the way a place is lit",
         "ex_en": "The lighting is too bright for the film, so we lower it at eight.",
-        "ex_ar": "الإضاءة قوية جدًا على الفيلم، فنخفضها في الثامنة.",
+        "ex_ar": "الإضاءة ساطعة أكثر من اللازم للفيلم، فنخفضها في الثامنة.",
         "section": "B2U8S2",
         "src": "open-profile-selection"
     },
@@ -184,7 +184,7 @@ export const B2U8 = [
         "pos": "اسم",
         "sense": "a sheet given to people at an event",
         "ex_en": "Put the handout on every seat before the doors open.",
-        "ex_ar": "وورقة التوزيع تُوضع على كل مقعد قبل أن يدخلوا.",
+        "ex_ar": "ضع ورقة التوزيع على كل مقعد قبل أن تُفتح الأبواب.",
         "section": "B2U8S3",
         "src": "open-profile-selection"
     },

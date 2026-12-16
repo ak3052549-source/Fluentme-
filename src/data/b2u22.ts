@@ -305,7 +305,7 @@ export const B2U22 = [
         "pos": "اسم",
         "sense": "the way people are treated",
         "ex_en": "The treatment of the two was different from the first letter.",
-        "ex_ar": "معاملة الاثنين كانت مختلفة عن ذلك من الرسالة الأولى.",
+        "ex_ar": "معاملة الاثنين كانت مختلفة عمّا جاء في الرسالة الأولى.",
         "section": "B2U22S5",
         "src": "open-profile-selection"
     },

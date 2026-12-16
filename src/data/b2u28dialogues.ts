@@ -37,7 +37,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The stone dates back to the eighteenth century, and the carving is from a later era. The guide calls it ancient, and the label says second century.",
-                "ar": "الحجر يعود إلى القرن الثامن عشر، والنقش من عصر لاحق. الدليل يسمّيه قديمًا جدًا، واللافتة تقول القرن الثاني."
+                "ar": "الحجر يعود إلى القرن الثامن عشر، والنقش من عصر لاحق. المرشد يسمّيه قديمًا جدًا، واللافتة تقول القرن الثاني."
             },
             {
                 "who": "A",
@@ -265,7 +265,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "A",
                 "en": "My great-grandfather is on this wall, and he is the only ancestor we can name.",
-                "ar": "جدّ جدي على هذا الجدار، وهو الجدّ الوحيد الذي نعرف اسمه."
+                "ar": "جدّ جدي على هذا الجدار، وهو السلف الوحيد الذي نعرف اسمه."
             },
             {
                 "who": "B",

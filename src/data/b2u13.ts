@@ -162,7 +162,7 @@ export const B2U13 = [
         "pos": "اسم",
         "sense": "the goods a shop holds to sell",
         "ex_en": "The stock is small on purpose, because the room is cold and damp.",
-        "ex_ar": "المخزون صغير بقصد، لأن الغرفة باردة ورطبة.",
+        "ex_ar": "المخزون صغير عن قصد، لأن الغرفة باردة ورطبة.",
         "section": "B2U13S2",
         "src": "open-profile-selection"
     },
@@ -217,7 +217,7 @@ export const B2U13 = [
         "pos": "صفة",
         "sense": "used for business rather than living",
         "ex_en": "A commercial licence takes longer than a residential one.",
-        "ex_ar": "الترخيص التجاري يأخذ وقتًا أطول من ترخيص شقة.",
+        "ex_ar": "الترخيص التجاري يأخذ وقتًا أطول من الترخيص السكني.",
         "section": "B2U13S3",
         "src": "open-profile-selection"
     },
@@ -349,7 +349,7 @@ export const B2U13 = [
         "pos": "اسم",
         "sense": "the steady movement of money or goods",
         "ex_en": "The cash flow is the reason a busy shop can still fail.",
-        "ex_ar": "تدفّق النقد هو سبب إمكان فشل متجر مزدحم.",
+        "ex_ar": "تدفّق النقد هو ما يجعل متجرًا مزدحمًا يفشل مع ذلك.",
         "section": "B2U13S5",
         "src": "open-profile-selection"
     },

@@ -46,7 +46,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The kettle was the plug, and I told you the plug was loose.",
-                "ar": "الغلاية كانت القابس، وقلت لك إن القابس مرتخٍ."
+                "ar": "عطل الغلاية كان في القابس، وقلت لك إن القابس مرتخٍ."
             },
             {
                 "who": "A",
@@ -210,7 +210,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The hotline is useless, and the app is worse, and neither of them is my fault.",
-                "ar": "الخط الساخن عديم الفائدة، والتطبيق أسوأ، ولا شيء منهما عيبٌ عليّ."
+                "ar": "الخط الساخن عديم الفائدة، والتطبيق أسوأ، ولا ذنب لي في أي منهما."
             },
             {
                 "who": "A",

@@ -19,7 +19,7 @@ export const B2U5 = [
         "pos": "اسم",
         "sense": "the final result of a process or a test",
         "ex_en": "The outcome of your interview arrives by email within a week.",
-        "ex_ar": "حصيلة مقابلتك تصل بالبريد خلال أسبوع.",
+        "ex_ar": "حصيلة مقابلتك تصل بالبريد الإلكتروني خلال أسبوع.",
         "section": "B2U5S1",
         "src": "open-profile-selection"
     },
@@ -85,7 +85,7 @@ export const B2U5 = [
         "pos": "صفة",
         "sense": "allowed to apply because you meet the conditions",
         "ex_en": "Are you eligible for the reduced fee this year?",
-        "ex_ar": "هل تستوفي شروط الرسم المخفّض أم ستدفع المبلغ كاملًا؟",
+        "ex_ar": "هل تستوفي شروط الرسم المخفّض هذا العام؟",
         "section": "B2U5S2",
         "src": "open-profile-selection"
     },
@@ -261,7 +261,7 @@ export const B2U5 = [
         "pos": "اسم",
         "sense": "something you must do because you agreed to it",
         "ex_en": "There is an obligation to attend the first three sessions.",
-        "ex_ar": "هناك التزام مطلوب بحضور الجلسات الثلاث الأولى.",
+        "ex_ar": "هناك التزام بحضور الجلسات الثلاث الأولى.",
         "section": "B2U5S4",
         "src": "open-profile-selection"
     },
@@ -283,7 +283,7 @@ export const B2U5 = [
         "pos": "اسم",
         "sense": "a move up to a higher level",
         "ex_en": "Advancement to level two depends on attendance as well as marks.",
-        "ex_ar": "التدرّج إلى مستوى أعلى، أي الثاني، يعتمد على الحضور والدرجات.",
+        "ex_ar": "التدرّج إلى المستوى الثاني يعتمد على الحضور والدرجات.",
         "section": "B2U5S4",
         "src": "open-profile-selection"
     },

@@ -196,7 +196,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Half of it. The other half is boring, and boredom is where most people stop, and stopping is how the weakness comes back.",
-                "ar": "نصفه. والنصف الآخر ممل، والملل هو حيث يتوقف معظم الناس، والتوقف هو كيف يعود الضعف."
+                "ar": "نصفه. والنصف الآخر ممل، والملل هو ما يجعل معظم الناس يتوقفون، والتوقف هو ما يعيد الضعف."
             },
             {
                 "who": "A",

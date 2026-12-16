@@ -52,7 +52,7 @@ export const B2U23 = [
         "pos": "صفة",
         "sense": "having the paper that allows the job",
         "ex_en": "She is qualified on paper, and the interview will show the rest.",
-        "ex_ar": "هي مؤهّلة وقد أدّت العمل سنة بلا مسمّى.",
+        "ex_ar": "هي مؤهّلة على الورق، والمقابلة ستُظهر الباقي.",
         "section": "B2U23S1",
         "src": "open-profile-selection"
     },
@@ -107,7 +107,7 @@ export const B2U23 = [
         "pos": "اسم",
         "sense": "one job on the list",
         "ex_en": "Every task on the sheet has a name beside it, and two names are the same.",
-        "ex_ar": "لكل مهمّة على الورقة اسم بجانبها، واسمان منها هما الاسم نفسه.",
+        "ex_ar": "لكل مهمّة على الورقة اسم بجانبها، واسمان منها متطابقان.",
         "section": "B2U23S2",
         "src": "open-profile-selection"
     },

@@ -17,7 +17,7 @@ export const B2U38_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The hill is the one the brochure makes look short.",
-                "ar": "التل هو الذي يجعل الكتيّب يبدو قصيرًا."
+                "ar": "التل هو الذي يُظهره الكتيّب قصيرًا."
             },
             {
                 "who": "A",

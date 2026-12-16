@@ -329,7 +329,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Shorter, defensible, and quotable, which is the only reason anyone will read it, and the originality is in the sentence, not the figure.",
-                "ar": "أقصر وقابلة للدفاع وللاقتباس، وهذا السبب الوحيد في أن يقرأها أحد.، والأصالة في الجملة لا في الرقم."
+                "ar": "أقصر وقابلة للدفاع وللاقتباس، وهذا السبب الوحيد في أن يقرأها أحد، والأصالة في الجملة لا في الرقم."
             },
             {
                 "who": "A",
@@ -339,7 +339,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The rumour stays out. A rumour with a date is still a rumour, and an inaccurate one is worse than none.",
-                "ar": "الشائعة تبقى خارجًا. الشائعة بتاريخ تبقى شائعة، وغير الدقيقة أسوأ من لا شيء."
+                "ar": "الشائعة تبقى خارج التقرير. الشائعة بتاريخ تبقى شائعة، وغير الدقيقة أسوأ من لا شيء."
             }
         ]
     }

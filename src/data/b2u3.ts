@@ -96,7 +96,7 @@ export const B2U3 = [
         "pos": "فعل",
         "sense": "take turns, one after the other",
         "ex_en": "We alternate the cleaning week by week.",
-        "ex_ar": "نتبادل التنظيف أسبوعًا بأسبوع.",
+        "ex_ar": "نتناوب على التنظيف أسبوعًا بأسبوع.",
         "section": "B2U3S2",
         "src": "open-profile-selection"
     },
@@ -151,7 +151,7 @@ export const B2U3 = [
         "pos": "اسم",
         "sense": "a rude remark that hurts the person it is about",
         "ex_en": "A note on the fridge felt like an insult.",
-        "ex_ar": "ملاحظة على الثلاجة شعرتُ أنها إهانة.",
+        "ex_ar": "شعرتُ أن ملاحظةً على الثلاجة كانت إهانة.",
         "section": "B2U3S2",
         "src": "open-profile-selection"
     },
@@ -360,7 +360,7 @@ export const B2U3 = [
         "pos": "فعل مركب",
         "sense": "feel accepted and comfortable with a group",
         "ex_en": "It took me a month to fit in with the other two.",
-        "ex_ar": "استغرق الأمر منّي شهرًا لأن أندمج مع الآخرين.",
+        "ex_ar": "استغرق منّي الاندماج مع الآخرين شهرًا",
         "section": "B2U3S5",
         "src": "open-profile-selection"
     },

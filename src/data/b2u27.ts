@@ -30,7 +30,7 @@ export const B2U27 = [
         "pos": "اسم",
         "sense": "the way a body moves on the stage",
         "ex_en": "Your movement is too small for a room this size.",
-        "ex_ar": "حركتك صغيرة على قاعة بهذا الحجم.",
+        "ex_ar": "حركتك صغيرة بالنسبة لقاعة بهذا الحجم.",
         "section": "B2U27S1",
         "src": "open-profile-selection"
     },
@@ -63,7 +63,7 @@ export const B2U27 = [
         "pos": "فعل",
         "sense": "to bring the words back to mind",
         "ex_en": "He could recall the first act and nothing after the interval.",
-        "ex_ar": "كان يستدعي الفصل الأول ولا شيء بعده.",
+        "ex_ar": "كان يستدعي الفصل الأول ولا شيء بعد الفاصل.",
         "section": "B2U27S1",
         "src": "open-profile-selection"
     },

@@ -107,7 +107,7 @@ export const B2U29 = [
         "pos": "فعل",
         "sense": "to take the muscle to its end and hold it there",
         "ex_en": "Stretch it until it pulls, and stop before it hurts.",
-        "ex_ar": "امدد العضلة حتى تشدّ، وتوقّف قبل أن تؤلم.",
+        "ex_ar": "امدد العضلة حتى تشدّ، وتوقّف قبل أن تشعر بالألم.",
         "section": "B2U29S2",
         "src": "open-profile-selection"
     },

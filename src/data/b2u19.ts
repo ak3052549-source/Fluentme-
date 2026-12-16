@@ -96,7 +96,7 @@ export const B2U19 = [
         "pos": "اسم",
         "sense": "the list at the back of a book that finds a topic",
         "ex_en": "The index gives two pages for the word, and neither has it.",
-        "ex_ar": "يعطي الكشاف صفحتين للكلمة، وليس في أيّ منهما.",
+        "ex_ar": "يعطي الكشاف صفحتين للكلمة، وليس في أيّ منهما ذكرها.",
         "section": "B2U19S2",
         "src": "open-profile-selection"
     },

@@ -71,7 +71,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The back room has one socket and no window, and there is no outlet for the second fridge.",
-                "ar": "الغرفة الخلفية فيها مقبس واحد وبلا نافذة، ولا مخرج كهربائي للثلاجة الثانية."
+                "ar": "الغرفة الخلفية فيها مقبس واحد وبلا نافذة، ولا منفذ كهربائي للثلاجة الثانية."
             },
             {
                 "who": "A",
@@ -180,7 +180,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "C",
                 "en": "And the sign over the door, is it up?",
-                "ar": "واللافتة فوق الباب، هل هي مرفوعة؟"
+                "ar": "واللافتة فوق الباب، هل هي معلّقة؟"
             },
             {
                 "who": "A",
@@ -274,12 +274,12 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the slogan on the bag? Nobody has mentioned it.",
-                "ar": "والشعار على الكيس؟ لم يذكره أحد."
+                "ar": "والعبارة الدعائية على الكيس؟ لم يذكرها أحد."
             },
             {
                 "who": "A",
                 "en": "Nobody will. The logo they see, the slogan they do not.",
-                "ar": "لن يذكره أحد. الشعار يرونه، والجملة لا."
+                "ar": "لن يذكرها أحد. الشعار يرونه، والعبارة الدعائية لا."
             },
             {
                 "who": "B",
@@ -334,7 +334,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Loyalty comes later, he said. He has had the same tenants for nine years.",
-                "ar": "الوفاء يأتي لاحقًا، قال. عنده المستأجرون أنفسهم تسع سنوات."
+                "ar": "الولاء يأتي لاحقًا، قال. عنده المستأجرون أنفسهم تسع سنوات."
             },
             {
                 "who": "A",

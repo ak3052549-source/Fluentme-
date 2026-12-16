@@ -102,7 +102,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That the rota measures arrival and nothing else, and that arrival is not the same as dependable.",
-                "ar": "أن الجدول يقيس الحضور ولا شيء غيره، وأن الحضور ليس مثل الاعتماد عليه."
+                "ar": "أن الجدول يقيس الحضور ولا شيء غيره، وأن الحضور لا يعني أن يُعتمد على الشخص."
             },
             {
                 "who": "B",

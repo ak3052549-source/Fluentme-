@@ -146,7 +146,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Lower the deposit from twenty to ten per cent?",
-                "ar": "أخفّض العربون من عشرين إلى عشرة في المئة؟"
+                "ar": "هل أخفّض العربون من عشرين إلى عشرة في المئة؟"
             },
             {
                 "who": "A",
@@ -216,7 +216,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It will take a second meeting. He will bargain over the twenty, and he will try to extend the payment date to sixty days.",
-                "ar": "سيستغرق الأمر اجتماعًا ثانيًا. سيفاصل على العشرين، وسيحاول أن يمدّد تاريخ الدفع إلى ستين يومًا."
+                "ar": "سيستغرق الأمر اجتماعًا ثانيًا. سيساوم على العشرين، وسيحاول أن يمدّد تاريخ الدفع إلى ستين يومًا."
             },
             {
                 "who": "A",

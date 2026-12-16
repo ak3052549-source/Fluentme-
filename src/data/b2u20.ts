@@ -19,7 +19,7 @@ export const B2U20 = [
         "pos": "اسم",
         "sense": "what a person or an office says on the record",
         "ex_en": "The statement says three sentences and answers none of the questions.",
-        "ex_ar": "البيان ثلاثة أسطر ولا يجيب عن أي سؤال.",
+        "ex_ar": "البيان ثلاث جمل ولا يجيب عن أي سؤال.",
         "section": "B2U20S1",
         "src": "open-profile-selection"
     },
@@ -294,7 +294,7 @@ export const B2U20 = [
         "pos": "ظرف",
         "sense": "without any doubt, in the writer's view",
         "ex_en": "Undoubtedly the most quoted line, and the only one nobody said.",
-        "ex_ar": "بلا شكّ أكثر سطر مُقتبس، وهو الوحيد الذي لم يقله أحد.",
+        "ex_ar": "هو بلا شكّ أكثر سطر مُقتبس، وهو الوحيد الذي لم يقله أحد.",
         "section": "B2U20S4",
         "src": "open-profile-selection"
     },

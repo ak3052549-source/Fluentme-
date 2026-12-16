@@ -63,7 +63,7 @@ export const B2U17 = [
         "pos": "اسم",
         "sense": "a small amount of water in soil or air",
         "ex_en": "The moisture in the top soil is gone by eleven in the morning.",
-        "ex_ar": "رطوبة التربة السطحية تنتهي الحادية عشرة صباحًا.",
+        "ex_ar": "رطوبة التربة السطحية تنتهي بحلول الحادية عشرة صباحًا.",
         "section": "B2U17S1",
         "src": "open-profile-selection"
     },
@@ -173,7 +173,7 @@ export const B2U17 = [
         "pos": "اسم",
         "sense": "the grain bread is made from",
         "ex_en": "The wheat came up short and the price did not.",
-        "ex_ar": "جاء القمح قصيرًا والسعر لم يقصر.",
+        "ex_ar": "جاء القمح قصيرًا والسعر لم يكن كذلك.",
         "section": "B2U17S3",
         "src": "open-profile-selection"
     },
@@ -294,7 +294,7 @@ export const B2U17 = [
         "pos": "اسم",
         "sense": "something useful that a place has",
         "ex_en": "Water is the resource this city has least of and spends fastest.",
-        "ex_ar": "الماء هو المورد الذي تملك منه هذه المدينة أقلّ ما تملك، وتصرفه أسرع من أي مورد آخر.",
+        "ex_ar": "الماء هو المورد الذي تملك المدينة منه أقلّ القليل، وتصرفه أسرع من أي مورد آخر.",
         "section": "B2U17S4",
         "src": "open-profile-selection"
     },
@@ -316,7 +316,7 @@ export const B2U17 = [
         "pos": "صفة",
         "sense": "using the sun's power",
         "ex_en": "A solar pump costs more to buy, and nothing to run.",
-        "ex_ar": "المضخّة الشمسية تكلّف أكثر في مارس ولا شيء في يوليو.",
+        "ex_ar": "المضخّة الشمسية تكلّف أكثر عند الشراء، ولا شيء في التشغيل.",
         "section": "B2U17S5",
         "src": "open-profile-selection"
     },

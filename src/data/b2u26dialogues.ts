@@ -295,7 +295,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You would rather walk with money than sit at home.",
-                "ar": "تفضّلين المشي وأنت تنفقين على الجلوس في البيت."
+                "ar": "تفضّلين المشي وأنتِ تحملين نقودك على الجلوس في البيت."
             },
             {
                 "who": "B",

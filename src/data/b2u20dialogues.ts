@@ -324,7 +324,7 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The figure went from four hundred to sixty, and that is an exaggeration in the other direction.",
-                "ar": "الرقم انتقل من أربعمئة إلى ستين، وهذا مبالغة في الاتجاه الآخر."
+                "ar": "الرقم انتقل من أربعمئة إلى ستين، وهذه مبالغة في الاتجاه الآخر."
             },
             {
                 "who": "A",

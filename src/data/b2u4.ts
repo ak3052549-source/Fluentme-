@@ -41,7 +41,7 @@ export const B2U4 = [
         "pos": "فعل",
         "sense": "do what a rule or a person tells you",
         "ex_en": "We obeyed the nine o'clock bedtime until I was twelve.",
-        "ex_ar": "كان عليّ أن أطيع القاعدة: النوم عند التاسعة، حتى بلغت الثانية عشرة.",
+        "ex_ar": "كنا نطيع موعد النوم عند التاسعة حتى بلغت الثانية عشرة.",
         "section": "B2U4S1",
         "src": "open-profile-selection"
     },
@@ -371,7 +371,7 @@ export const B2U4 = [
         "pos": "فعل مركب",
         "sense": "be sure that a person or an idea is good and worth supporting",
         "ex_en": "She believed in me when nobody else did.",
-        "ex_ar": "كانت تؤمن بي حين لم يؤمن أحد.",
+        "ex_ar": "كانت تؤمن بي حين لم يؤمن بي أحد آخر.",
         "section": "B2U4S5",
         "src": "open-profile-selection"
     },

@@ -52,7 +52,7 @@ export const B2U18 = [
         "pos": "فعل",
         "sense": "to fill with dirt so that nothing passes",
         "ex_en": "The filter clogs every three weeks, and nobody in the building knew it had one.",
-        "ex_ar": "ينسدّ الفلتر كل ثلاثة أسابيع، ولم يكن أحد في العمارة يعرف أن لها فلترًا.",
+        "ex_ar": "ينسدّ الفلتر كل ثلاثة أسابيع، ولم يكن أحد في العمارة يعرف أن الجهاز فيه فلتر.",
         "section": "B2U18S1",
         "src": "open-profile-selection"
     },
@@ -118,7 +118,7 @@ export const B2U18 = [
         "pos": "اسم",
         "sense": "the glass part that makes light",
         "ex_en": "The bulb is the cheapest thing to fail in the house, and the one people live with longest.",
-        "ex_ar": "المصباح أرخص عطل في البيت وأطول الأعطال عيشًا مع الناس.",
+        "ex_ar": "المصباح أرخص عطل في البيت، وأكثر الأعطال التي يتعايش معها الناس.",
         "section": "B2U18S2",
         "src": "open-profile-selection"
     },
@@ -272,7 +272,7 @@ export const B2U18 = [
         "pos": "صفة",
         "sense": "fixed in a plan for a certain time",
         "ex_en": "The scheduled visit did not happen, and nothing said why.",
-        "ex_ar": "الزيارة المقرّرة لم تحدث، ولم يقل شيء لماذا.",
+        "ex_ar": "الزيارة المقرّرة لم تحدث، ولم يقل أحد لماذا.",
         "section": "B2U18S4",
         "src": "open-profile-selection"
     },

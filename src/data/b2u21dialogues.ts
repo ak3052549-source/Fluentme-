@@ -181,7 +181,7 @@ export const B2U21_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And you shot down the suggestion that it mattered, sharply.",
-                "ar": "وأسقطت الاقتراح بأنه مهم، بحدّة."
+                "ar": "ورفضت بقوة الاقتراح بأنه مهم."
             },
             {
                 "who": "B",

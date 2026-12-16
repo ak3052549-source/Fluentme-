@@ -52,7 +52,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "A",
                 "en": "So the nine decide for the four hundred, and the four hundred will protest on Sunday.",
-                "ar": "إذن التسعة يقرّرون عن الأربعمئة، والأربعمئة سيحتجّون الأحد."
+                "ar": "إذن التسعة يقرّرون نيابة عن الأربعمئة، والأربعمئة سيحتجّون الأحد."
             },
             {
                 "who": "B",
@@ -87,7 +87,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The market has parked on the pavement for sixty years, and the litter is cleared by the council, and one wheelchair still has to pass.",
-                "ar": "السوق أوقفت على الرصيف ستين سنة، والمجلس يرفع المهملات، وما زال كرسي متحرك واحد عليه أن يمرّ."
+                "ar": "السوق أوقفت سياراتها على الرصيف ستين سنة، والمجلس يرفع المهملات، وما زال كرسي متحرك واحد عليه أن يمرّ."
             },
             {
                 "who": "A",

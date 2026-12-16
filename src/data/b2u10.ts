@@ -316,7 +316,7 @@ export const B2U10 = [
         "pos": "فعل",
         "sense": "show a point with an example or a picture",
         "ex_en": "Illustrate the figure with one story from a client.",
-        "ex_ar": "وضّح الرقم بقصة واحدة من عميل.",
+        "ex_ar": "وضّح الرقم بقصة واحدة من أحد العملاء.",
         "section": "B2U10S5",
         "src": "open-profile-selection"
     },

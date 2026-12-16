@@ -51,7 +51,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Nobody is asking that. What if we alternate: one cooks, one cleans, one rests?",
-                "ar": "لا أحد يطلب ذلك. ما رأيكم أن نتبادل: واحد يطبخ، وواحد ينظّف، وواحد يرتاح؟"
+                "ar": "لا أحد يطلب ذلك. ما رأيكم أن نتناوب: واحد يطبخ، وواحد ينظّف، وواحد يرتاح؟"
             },
             {
                 "who": "C",
@@ -180,7 +180,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I know my commute makes it awkward. When I work late, I am the noisy one.",
-                "ar": "أعرف أن تنقّلي إلى العمل يجعل الأمر محرجًا. حين أعمل متأخرًا، أكون أنا المزعج."
+                "ar": "أعرف أن تنقّلي إلى العمل يجعل الأمر محرجًا. أكون أنا المزعجة."
             },
             {
                 "who": "B",
@@ -190,7 +190,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Agreed. And I will not knock after midnight again.",
-                "ar": "موافق. ولن أطرق بعد منتصف الليل مرة أخرى."
+                "ar": "موافقة. ولن أطرق بعد منتصف الليل مرة أخرى."
             },
             {
                 "who": "B",

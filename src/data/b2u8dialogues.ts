@@ -334,7 +334,7 @@ export const B2U8_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Thank you. Write the note tonight while it is fresh, and I will read it tomorrow.",
-                "ar": "شكرًا. اكتب الملاحظة الليلة وهي طازجة، وسأقرأها غدًا."
+                "ar": "شكرًا. اكتب الملاحظة الليلة قبل أن يبرد الحدث، وسأقرأها غدًا."
             },
             {
                 "who": "B",

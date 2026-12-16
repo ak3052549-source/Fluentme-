@@ -160,7 +160,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then you came back after the holiday and worked twice as hard. By the spring you worked independently, and asked only when you were stuck.",
-                "ar": "ثم عدت بعد العطلة وعملت ضعف ما كنت تعمل. وفي الربيع صرت تعمل باستقلال، ولا تسأل إلا حين تتعثر."
+                "ar": "ثم عدتِ بعد العطلة وعملتِ ضعف ما كنتِ تعملين. وفي الربيع صرتِ تعملين باستقلال، ولا تسألين إلا حين تتعثرين."
             },
             {
                 "who": "B",
@@ -220,7 +220,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then you learned the important thing, which is not on any diploma.",
-                "ar": "إذن تعلّمتِ الأمر المهم، وهو ليس على أي دبلوم."
+                "ar": "إذن تعلّمتِ الأمر المهم، وهو ليس في أي دبلوم."
             }
         ]
     },

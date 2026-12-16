@@ -330,7 +330,7 @@ export const B2U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The anger came after the panic, and one man began to threaten the staff.",
-                "ar": "جاء الغضب بعد الذعر، وبدأ رجل يهدد الموظفين."
+                "ar": "جاء الغضب بعد الذعر، وبدأ رجل يهدّد الموظفين."
             },
             {
                 "who": "A",

@@ -8,7 +8,7 @@ export const B2U14 = [
         "pos": "اسم",
         "sense": "a fall in an amount",
         "ex_en": "The decrease in price was small, but the quantity sold rose sharply.",
-        "ex_ar": "كان الانخفاض صغيرًا في السعر وكبيرًا في الكمية المبيعة.",
+        "ex_ar": "كان الانخفاض في السعر صغيرًا، لكن الكمية المبيعة ارتفعت بحدّة.",
         "section": "B2U14S1",
         "src": "open-profile-selection"
     },

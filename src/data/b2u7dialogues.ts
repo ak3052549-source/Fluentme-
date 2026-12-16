@@ -82,7 +82,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Agreed. And the registration table stays open until noon, not eleven.",
-                "ar": "موافق. وطاولة التسجيل تبقى مفتوحة إلى الظهر لا إلى الحادية عشرة."
+                "ar": "موافقة. وطاولة التسجيل تبقى مفتوحة إلى الظهر لا إلى الحادية عشرة."
             },
             {
                 "who": "B",
@@ -235,7 +235,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "We are short of milk again, and the queue is already at the gate.",
-                "ar": "نقص عندنا الحليب مرة أخرى، والصف عند البوابة بالفعل."
+                "ar": "ينقصنا الحليب مرة أخرى، والصف عند البوابة بالفعل."
             },
             {
                 "who": "B",
@@ -260,7 +260,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then we split the packets: one litre each instead of two, and say why.",
-                "ar": "إذن نقسّم العبوات: لتر لكل أسرة بدلًا من اثنين، ونقول السبب."
+                "ar": "إذن نقسّم العبوات: لترًا لكل أسرة بدلًا من لترين، ونقول السبب."
             },
             {
                 "who": "A",

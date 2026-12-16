@@ -382,7 +382,7 @@ export const B2U9 = [
         "pos": "فعل مركب",
         "sense": "leave a senior job, usually without retiring",
         "ex_en": "She steps down in June but stays as an adviser.",
-        "ex_ar": "تتنازل عن منصبها في يونيو لكنها تبقى مستشارة.",
+        "ex_ar": "تتنحّى عن منصبها في يونيو لكنها تبقى مستشارة.",
         "section": "B2U9S5",
         "src": "open-profile-selection"
     }

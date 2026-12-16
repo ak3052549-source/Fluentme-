@@ -121,7 +121,7 @@ export const B2U36_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Out, and do not stop for the coat.",
-                "ar": "اخرج، ولا تتوقف من أجل المعطف."
+                "ar": "اخرج، ولا تتوقّف من أجل المعطف."
             },
             {
                 "who": "B",
@@ -201,7 +201,7 @@ export const B2U36_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The ladder reaches the second and the third is by the stairs.",
-                "ar": "السلّم يصل إلى الثاني والثالث عن طريق السلالم."
+                "ar": "السلّم يصل إلى الطابق الثاني، والثالث يُبلغ بالسلالم."
             },
             {
                 "who": "B",

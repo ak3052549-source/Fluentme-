@@ -161,7 +161,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is the shoulder, not the movement. Take the right hand to the ear, not above it.",
-                "ar": "هذا الكتف لا الحركة. خُذي اليد اليمنى إلى الأذن لا فوقها."
+                "ar": "هذا الكتف لا الحركة. خُذ اليد اليمنى إلى الأذن لا فوقها."
             },
             {
                 "who": "B",

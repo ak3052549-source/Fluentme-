@@ -201,7 +201,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is the real emergency. One illness in a room of fifty becomes nine by Sunday, and that is how a shelter becomes a disaster.",
-                "ar": "هذه هي الطارئ الحقيقي. مرض واحد في غرفة فيها خمسون يصير تسعة بحلول الأحد، وهكذا يصير الملجأ كارثة."
+                "ar": "هذا هو الطارئ الحقيقي. مرض واحد في غرفة فيها خمسون يصير تسعة بحلول الأحد، وهكذا يصير الملجأ كارثة."
             },
             {
                 "who": "B",

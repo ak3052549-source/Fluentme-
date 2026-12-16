@@ -162,7 +162,7 @@ export const B2U12 = [
         "pos": "صفة",
         "sense": "happening once a year",
         "ex_en": "The annual insurance payment is the one that hurts.",
-        "ex_ar": "دفعة التأمين السنوية هي التي تُوجع.",
+        "ex_ar": "دفعة التأمين السنوية هي التي تُؤلم.",
         "section": "B2U12S2",
         "src": "open-profile-selection"
     },

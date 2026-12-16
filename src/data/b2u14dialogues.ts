@@ -106,7 +106,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Agreed. Send it before the tenth, or my buyer signs with someone else.",
-                "ar": "موافق. أرسله قبل العاشر، وإلا وقّع مشتري مع غيرك."
+                "ar": "موافقة. أرسله قبل العاشر، وإلا وقّع مشتري مع غيرك."
             }
         ]
     },
@@ -234,7 +234,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "You wanted a discount on the second jar, and I gave you one.",
-                "ar": "أردتِ خصمًا على البرطمان الثاني، وقد أعطيتك."
+                "ar": "أردتِ خصمًا على البرطمان الثاني، وقد أعطيتك إياه."
             },
             {
                 "who": "A",
@@ -314,7 +314,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Until the season ends. After that the price recovers or it does not.",
-                "ar": "إلى نهاية الموسم. وبعدها يستعيد السعر نفسه أو لا."
+                "ar": "إلى نهاية الموسم. وبعدها يتعافى السعر أو لا يتعافى."
             },
             {
                 "who": "A",
@@ -339,7 +339,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I am a retailer with one till and no room. That is the whole of it.",
-                "ar": "أنا تاجر بطاولة واحدة ولا مكان عندي. هذا كل الأمر."
+                "ar": "أنا تاجرة بكاشير واحد ولا مكان عندي. هذا كل الأمر."
             }
         ]
     }

@@ -41,7 +41,7 @@ export const B2U28 = [
         "pos": "اسم",
         "sense": "the object left from a world that has gone",
         "ex_en": "A relic is only a relic because the world around it is missing.",
-        "ex_ar": "الأثر أثر لأن العالم الذي حوله مفقود.",
+        "ex_ar": "لا يكون الأثر أثرًا إلا لأن العالم الذي حوله مفقود.",
         "section": "B2U28S1",
         "src": "open-profile-selection"
     },
