@@ -172,7 +172,7 @@ export const B2U4_EXAM = [
         "prompt": "In Listening 3, what did the nurse want to be at fifteen?",
         "options": [
             "A nurse at the hospital.",
-            "A teacher at her school.",
+            "A teacher at his school.",
             "A photographer.",
             "A pilot for a small airline."
         ],
