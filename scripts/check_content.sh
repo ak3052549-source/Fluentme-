@@ -57,6 +57,7 @@ for t in \
     dialogue_arabic_pairing_test \
     times_rule_test \
     possessive_rule_test \
+    ledger_integrity_test \
     transcript_cache_test \
     dialogue_cache_test \
     allowance_report_test \

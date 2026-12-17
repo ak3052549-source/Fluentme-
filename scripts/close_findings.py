@@ -109,16 +109,18 @@ def slice_added_text():
             cwd=ROOT, capture_output=True, text=True, check=True).stdout
     except subprocess.CalledProcessError:
         return ''
-    keep, buf = [], []
+    keep, buf = {}, []
     for line in log.split('\n'):
         if line.startswith('@@COMMIT '):
             subject = line[9:]
+            sha = subject.split(' ')[0]
             if buf and ('Arabic drift' in subject or 'card gloss' in subject):
-                keep.extend(buf)
+                for added in buf:
+                    keep.setdefault(added, sha)
             buf = []
         elif line.startswith('+') and not line.startswith('+++'):
             buf.append(line[1:])
-    return '\n'.join(keep)
+    return keep
 
 
 def main():
@@ -129,12 +131,17 @@ def main():
             if l.strip() and not l.startswith('#')]
     rows = [r + [''] * (7 - len(r)) for r in rows]
     counts = {'verified': 0, 'closed-inferred': 0, 'needs-reading': 0,
-              'open': 0, 'no-location': 0, 'untouched-open': 0}
+              'open': 0, 'no-location': 0, 'untouched-open': 0,
+              'clean-verdict': 0}
     out = [HEAD]
     for r in rows:
         report, loc, finding, status = r[0], r[1], r[2], r[3]
         lanes, cleared = r[5], ''
         current = cards.get(loc) or lines.get(loc) or ''
+        if status == 'clean-verdict':
+            counts['clean-verdict'] = counts.get('clean-verdict', 0) + 1
+            out.append('\t'.join([report, loc, finding, status, r[4], lanes, r[6]]))
+            continue
         if not current:
             counts['no-location' if status != 'open' else 'untouched-open'] += 1
             out.append('\t'.join([report, loc, finding, status, r[4], lanes, r[6]]))
@@ -142,12 +149,21 @@ def main():
         old, repl = quotes(finding)
         still_there = bool(old) and old.strip()[:40] in current
         hit = [q for q in repl if q.strip() and q.strip() in current]
-        in_slice = any(q.strip() and q.strip() in written for q in repl)
-        if hit and in_slice:
+        wrote = ''
+        for q in repl:
+            if not q.strip():
+                continue
+            for added, sha in written.items():
+                if q.strip() and q.strip() in added:
+                    wrote = sha
+                    break
+            if wrote:
+                break
+        if hit and wrote:
             status = 'verified'
             cleared = 'now: ' + hit[0]
             counts['verified'] += 1
-            out.append('\t'.join([report, loc, finding, status, r[4], lanes, cleared]))
+            out.append('\t'.join([report, loc, finding, status, wrote, lanes, cleared]))
             continue
         if still_there:
             if status == 'open':
@@ -172,10 +188,26 @@ def main():
     total = len(rows)
     print('rows %d' % total)
     for k in ('verified', 'closed-inferred', 'needs-reading', 'open',
-              'no-location', 'untouched-open'):
+              'no-location', 'untouched-open', 'clean-verdict'):
         print('  %-14s %d' % (k, counts[k]))
     print('closed with quoted text: %d of %d' % (
         counts['verified'] + counts['closed-inferred'], total))
+    # A verified row is a claim that a commit wrote the replacement. A claim
+    # wearing a status is what the parent counted and refused, so it fails here.
+    bad = 0
+    for line in out[1:]:
+        p = line.split('\t')
+        if p[3] != 'verified':
+            continue
+        sha = p[4]
+        if not sha or not re.match(r'^[0-9a-f]{7,40}$', sha):
+            bad += 1
+            continue
+        if os.system('git cat-file -e %s^{commit} 2>/dev/null' % sha) != 0:
+            bad += 1
+    if bad:
+        print('close_findings: %d verified rows have no commit that wrote them' % bad)
+        return 1
     return 0
 
 

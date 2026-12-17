@@ -45,7 +45,65 @@ REPORTS = [
     ('eighth-exam-b', '/downloads/b2-exam-eighth-pass-B-u1-u40-09b67f26-f9686ceb.md'),
     ('eighth-grammar-a', '/downloads/b2-grammar-confirming-read-b2g1-b2g40-42ad09cb.md'),
     ('eighth-grammar-b', '/downloads/b2-grammar-confirming-read-40-boxes-ffb5dac2.md'),
+    # Reports that sat on disk outside the ledger. The sixth Arabic read was
+    # named twice in briefs as unworked, and it could not be worked because no
+    # row existed to work; the earlier reads had the same hole.
+    ('sixth-arabic', '/downloads/b2-arabic-sixth-read-d8efc857.md'),
+    ('fifth-arabic', '/downloads/b2-arabic-fifth-read-40d5236d.md'),
+    ('fourth-arabic', '/downloads/b2-arabic-fourth-read-97d591f5.md'),
+    ('third-arabic', '/downloads/b2-arabic-third-read-c858268d.md'),
+    ('arabic-review', '/downloads/b2-arabic-review-ae67ff18.md'),
+    ('third-english', '/downloads/b2-english-third-read-43e75648.md'),
+    ('fourth-english', '/downloads/b2-v4-english-read-4-bad80bc2.md'),
+    ('third-exam', '/downloads/b2-exam-third-read-0cbd7dcb.md'),
+    ('fourth-exam', '/downloads/b2-exam-fourth-read-4d5aba50.md'),
+    ('exam-review', '/downloads/b2-exam-review-5aa61d58.md'),
+    ('fifth-report', '/downloads/b2-fifth-read-report-549c5564.md'),
+    ('report-88e28a33', '/downloads/report-88e28a33.md'),
+    ('report-d4031190', '/downloads/report-d4031190.md'),
+    ('report-ed4c4b9f', '/downloads/report-ed4c4b9f.md'),
 ]
+
+# Reports on disk that are not findings and are not meant to be in the ledger:
+# packet dumps, briefs, and the read's own scope statement.
+NOT_FINDINGS = re.compile(r'b2-packet-|b2-seventh-pass-brief|b2-v[0-9]')
+
+
+def on_disk():
+    """Every report file in /downloads that the ledger is supposed to cover."""
+    import glob
+    pats = ['/downloads/b2-*.md', '/downloads/b2-*.txt',
+            '/downloads/report*.md', '/downloads/report*.txt',
+            '/downloads/report[0-9]*.txt']
+    seen = set()
+    for pat in pats:
+        for path in glob.glob(pat):
+            if NOT_FINDINGS.search(path):
+                continue
+            if 'read' in path or 'review' in path or 'report' in path or 'pass' in path:
+                seen.add(path)
+    return seen
+
+
+def missing_reports():
+    listed = {path for _, path in REPORTS}
+    return sorted(on_disk() - listed)
+
+
+def clean_verdict(text):
+    """A row that reports nothing, or a batch header that carries no finding.
+
+    These were counted as open defects, which inflated the open count and made a
+    box two readers had cleared look like a box with a fault.
+    """
+    t = text.strip()
+    if re.match(r'(?i)^batch\s+\d+\b', t):
+        return True
+    if re.search(r'(?i)\bnothing\b', t[:120]):
+        return True
+    if re.search(r'(?i)\bno findings?\b', t[:120]):
+        return True
+    return False
 
 CARD = re.compile(r'\bu(\d{1,2})\s+c(\d{1,2})\b')
 LINE = re.compile(r'\bD(\d{1,3})\.(\d{1,2})\b')
@@ -96,7 +154,7 @@ def rows_from(path, label):
         r = re.search(r'Replacement:\s*"([^"]+)"', text)
         if r:
             repl = r.group(1)
-        out.append((label, loc, text[:160], repl))
+        out.append((label, loc, text[:160], repl, clean_verdict(text)))
     return out
 
 
@@ -106,16 +164,18 @@ def build():
     rows_all = []
     for label, path in REPORTS:
         rows_all.extend([(loc, label, finding, repl)
-                         for label, loc, finding, repl in rows_from(path, label)])
+                         for label, loc, finding, repl, clean in rows_from(path, label)])
     lines = ['# report\tlocator\tfinding\tstatus\tcommit\tlanes']
     for label, path in REPORTS:
-        for label_, loc, finding, repl in rows_from(path, label):
+        for label_, loc, finding, repl, clean in rows_from(path, label):
             key = (label_, loc, finding[:60])
             if key in seen:
                 continue
             seen.add(key)
             status = 'open'
-            if loc.startswith('B2U') and '-' in loc and repl:
+            if clean:
+                status = 'clean-verdict'
+            elif loc.startswith('B2U') and '-' in loc and repl:
                 current = sense.get(loc, '')
                 if repl.strip().lower() in (current or '').lower():
                     status = 'applied'
@@ -171,6 +231,10 @@ def walk():
         lanes = p[5] if len(p) > 5 else ''
         quoted = re.findall(r'"([^"]{10,})"', finding)
         old = quoted[0] if quoted else ''
+        if clean_verdict(finding):
+            counts.setdefault(report, [0, 0, 0])[2] += 1
+            out.append('\t'.join([report, loc, finding, 'clean-verdict', '', lanes, '']))
+            continue
         current = cards.get(loc) or lines.get(loc) or ''
         status = 'open'
         if current and old:
@@ -180,7 +244,7 @@ def walk():
                 status = 'applied'
         elif current:
             status = 'open'
-        counts.setdefault(report, [0, 0])[0 if status == 'open' else 1] += 1
+        counts.setdefault(report, [0, 0, 0])[0 if status == 'open' else 1] += 1
         if status == 'applied':
             # Matching may flag a row for reading. It may never close one: a row is
             # verified only when the current text at that location has been read and
@@ -189,23 +253,32 @@ def walk():
         out.append('\t'.join([report, loc, finding, status, '', lanes, '']))
     io.open(LEDGER, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
     for report in sorted(counts):
-        opened, closed = counts[report]
-        print('%s: %d open, %d closed' % (report, opened, closed))
+        opened, closed, clean = counts[report]
+        print('%s: %d open, %d closed, %d clean verdict' % (report, opened, closed, clean))
     total_open = sum(v[0] for v in counts.values())
     total_closed = sum(v[1] for v in counts.values())
-    print('findings_ledger: %d open, %d closed of %d walked against the tree'
-          % (total_open, total_closed, total_open + total_closed))
+    total_clean = sum(v[2] for v in counts.values())
+    print('findings_ledger: %d open, %d closed, %d clean verdict, of %d walked against the tree'
+          % (total_open, total_closed, total_clean,
+             total_open + total_closed + total_clean))
     return 0
 
 
 def main():
+    if '--missing' in sys.argv:
+        miss = missing_reports()
+        for path in miss:
+            print('not in the ledger: %s' % path)
+        print('findings_ledger: %d reports on disk, %d not in the ledger'
+              % (len(on_disk()), len(miss)))
+        return 1 if miss else 0
     if '--build' in sys.argv:
         build()
         return 0
     if '--walk' in sys.argv:
         return walk()
     rows = read()
-    opens, inferred, verified = {}, 0, 0
+    opens, inferred, verified, clean = {}, 0, 0, 0
     for p in rows:
         if p[3] == 'open':
             opens[p[0]] = opens.get(p[0], 0) + 1
@@ -213,11 +286,13 @@ def main():
             inferred += 1
         elif p[3] == 'verified':
             verified += 1
+        elif p[3] == 'clean-verdict':
+            clean += 1
     total = sum(opens.values())
     for label in sorted(opens):
         print('%s: %d open' % (label, opens[label]))
-    print('findings_ledger: %d open, %d closed by inference (not read), %d verified, of %d'
-          % (total, inferred, verified, len(rows)))
+    print('findings_ledger: %d open, %d closed by inference (not read), %d verified, '
+          '%d clean verdict, of %d' % (total, inferred, verified, clean, len(rows)))
     return 1 if ('--check' in sys.argv and total) else 0
 
 
