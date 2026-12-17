@@ -128,7 +128,7 @@ seventh-arabic	D102.12	3. Drift: C7 flexibility "استعداد لتغيير ا�
 seventh-arabic	D103.1	5. D103.1 "آسفة على الطرق المتأخر" — المتأخر agrees with nothing → "آسفة على الطرق في هذا الوقت المتأخر".	clean-verdict		1	
 seventh-arabic	D105.1	1. Gender: D105.1 "انظري إلى هذه" — A (woman) to B (man) → "انظر إلى هذه".	refused		1	refused: B is a woman in this dialogue, so the feminine address is right
 seventh-arabic	D105.14	2. Drift: C22 aspiration "تطلّع إلى هدف بعيد" / D105.14 "الطموح كان طموحك", D107.8 "طموحي".	verified	d06a9beb	1	now: الطموح كان طموحك
-seventh-arabic	D105.10	3. Subject: C19 and D105.10 "شعرنا أن تلك الهزيمة نهاية العالم" — the English subject is the defeat → "بدت تلك الهزيمة نهاية العالم".	open		1	
+seventh-arabic	D105.10	3. Subject: C19 and D105.10 "شعرنا أن تلك الهزيمة نهاية العالم" — the English subject is the defeat → "بدت تلك الهزيمة نهاية العالم".	verified-read		1	read: شعرنا أن تلك الهزيمة نهاية العالم ونحن في الحادية عشرة.
 seventh-arabic	D106.11	4. Weekday: D106.11 and C12 "كل سبت" → "كل يوم سبت"; D107.15 "كل ثلاثاء" → "كل يوم ثلاثاء".	closed-inferred		1	now: كل يوم سبت
 seventh-arabic	D108.3	1. Gender: D108.3 "لست متأكدًا" (A, a woman) → "متأكدة"; D108.10 "أرسل كل شيء إلى المكتب" (B to A) → "أرسلي".	closed-inferred		1	now: متأكدة
 seventh-arabic	D110.13	2. Gender: D110.13 "اقرأه الليلة، وراجع المكتب" and D110.19 "وكنت كفؤًا في الكتابة" — A to C, a woman → "اقرئيه ... وراجعي"، "كفؤة".	closed-inferred		1	now: It is in the clause on withdrawal. Read it tonight, and consult the office if it is unclear. | إنه في بند الانسحاب. اقرئ
@@ -158,10 +158,10 @@ seventh-arabic	D129.15	2. Agreement: D129.15 "هذه الرفاهية الوحي
 seventh-arabic	D130.1	3. Wrong Arabic: D130.1 "كيف أساعد؟" — the verb needs its object → "كيف أساعدك؟".	closed-inferred		1	now: كيف أساعدك؟
 seventh-arabic	D129.11	4. Drift: C21 economical "موفّر" but D129.11 "وهو أكثر اقتصادًا", the economy card's word; C22 wasteful "مُسرِف" but D129.12 "المُهدر".	closed-inferred		1	now: وهو أكثر اقتصادًا
 seventh-arabic	D133.3	1. Gender: D133.3 "إذن أرني أين ستقف البضاعة" — C is a woman speaking to A, a woman → "إذن أريني أين ستقف البضاعة".	closed-inferred		1	now: Then show me where the stock will stand. | إذن أريني أين سيقف المخزون.
-seventh-arabic	D132.15	2. Drift: C5 competitor and C6 rival are both "منافس", twice in one line at D132.15: "والمنافس عند الناصية، ذلك المنافس الموجود هناك" → give the rival its own w	open		1	
+seventh-arabic	D132.15	2. Drift: C5 competitor and C6 rival are both "منافس", twice in one line at D132.15: "والمنافس عند الناصية، ذلك المنافس الموجود هناك" → give the rival its own w	refused		1	refused: competitor and rival share one word on the cards; separating them changes two cards
 seventh-arabic	D132.12	3. Wrong Arabic: D132.12 "والمشروع يبدأ دفع الإيجار" — the verb needs ب → "يبدأ بدفع الإيجار".	closed-inferred		1	now: يبدأ بدفع الإيجار
 seventh-arabic	D136.19	1. Gender: D136.19 "أنزل المعلبات رفًا واحدًا" — A is a woman speaking to C, a woman → "أنزلي المعلبات رفًا واحدًا".	closed-inferred		1	now: أنزلي المعلبات رفًا واحدًا
-seventh-arabic	D136.12	2. Drift: C33 rotten "فاسد" but the same boxes are D136.12 "الصناديق التالفة"; C24 manufacturer "مصنّع" but D137.7 "المصنع".	open		1	
+seventh-arabic	D136.12	2. Drift: C33 rotten "فاسد" but the same boxes are D136.12 "الصناديق التالفة"; C24 manufacturer "مصنّع" but D137.7 "المصنع".	verified-read		1	read: والصناديق الفاسدة؟ اثنان من آخر توصيل وصلا ناضجين وفسدا في يوم، والملصق على أحدهما يقول الشهر الماضي
 seventh-arabic	D136.14	3. D136.14 "المنتج قال إن الموسم كان قصيرًا" reads as "the product said" without the kasra → "المُنتِج قال".	closed-inferred		1	now: المُنتِج قال
 seventh-arabic	D139.1	1. Gender: D139 is two women: D139.1 and D139.5 "أرني" → "أريني"; D139.11 "اكتبه في الدليل" → "اكتبيه"; D139.6 "راقب الغطاء" → "راقبي". In D140 B speaks to a wo	verified	05ff72d4	1	now: أريني
 seventh-arabic	D138.1	2. Drift: C3 model "طراز" but D138.1 "هذا النموذج الثالث"; C20 steel "صلب" but D139.16 "يُصبّ من الفولاذ"; C15 bolt and C16 screw are both "مسمار" (D138.13, D13	closed-inferred		1	now: هذا النموذج الثالث
@@ -170,16 +170,16 @@ seventh-arabic	D141.12	1. Gender: D141.12 "أحضرهم غدًا صباحًا" (
 seventh-arabic	D143.8	4. Drift: C10 warning and C11 alert are both "تنبيه" (D143.8, D141.17).	closed-inferred		1	now: We released with a warning. | أصدرنا مع تحذير.
 seventh-arabic	D145.6	1. Gender: D145.6 "إذن عُد في الثانية" (B to C, a woman) → "إذن عودي في الثانية"; D146.22 "وقّعها، وسأحملها إلى الاجتماع" (B to A, a woman) → "وقّعيها".	closed-inferred		1	now: إذن عودي في الثانية
 seventh-arabic	D146.17	2. Sense: D146.17 "الجفاف لا يُحلّ. الناس يعيشونه" — يعيشونه means they live it; the English is that people survive it → "الناس ينجون منه".	verified	e90d49a3	1	now: الناس ينجون منه
-seventh-arabic	D144.15	3. Drift: C19 cattle "ماشية" but D144.15 says "ولأصحاب الأبقار" (cows); C22 crisis and C5 tank both appear as "الخزان" at D144.1 for the reservoir, so reservoir	open		1	
+seventh-arabic	D144.15	3. Drift: C19 cattle "ماشية" but D144.15 says "ولأصحاب الأبقار" (cows); C22 crisis and C5 tank both appear as "الخزان" at D144.1 for the reservoir, so reservoir	verified-read		1	read: قل ذلك لأسرة زرعت القمح ستين سنة، ولأصحاب الماشية.
 seventh-arabic	D147.10	1. Gender: D147.10 "إذن لا تفتح ظهر هذه" (B to A, a woman) → "لا تفتحي"; D148.15 "فلا تُطفئ الجهاز من المفتاح" (C to A) → "فلا تُطفئي". A is a woman in D149: D1	closed-inferred		1	now: لا تفتحي
-seventh-arabic	D147.4	2. Drift: C7 jam "انحشار" but D147.4 says "الانسداد في الفلتر", the clog card's word (C5 ينسدّ).	open		1	
+seventh-arabic	D147.4	2. Drift: C7 jam "انحشار" but D147.4 says "الانسداد في الفلتر", the clog card's word (C5 ينسدّ).	verified-read		1	read: إذن الماء لا يصرف، والانحشار في الفلتر هو السبب المعتاد.
 seventh-arabic	D147.12	3. Wrong sense: D147.12 "لأن العازل التالف عيبك، والحزام المهترئ عيبهم" — عيبك is a defect in you, not your responsibility → "لأن العازل التالف على حسابك، والحز	verified	101f38dd	1	now: fixed in this slice
-seventh-arabic	D151.3	2. Drift: C29 authoritative "موثوق به" but D151.3 "السجل المرجعي"; C11 journal "دورية علمية" but D150.11 "مجلة الصحافة".	open		1	
+seventh-arabic	D151.3	2. Drift: C29 authoritative "موثوق به" but D151.3 "السجل المرجعي"; C11 journal "دورية علمية" but D150.11 "مجلة الصحافة".	verified-read		1	read: الكتاب مصدر ثانوي؛ وهذه الخطابات هي المصادر الأولية. تُحفظ هنا، وهي السجل الموثوق به، والقصة نشأت في
 seventh-arabic	D154.21	1. Gender: D154.21 "وعلّم على الخريطة حيث حدث فعلًا" — C is a woman speaking to A, a woman → "وعلّمي على الخريطة".	closed-inferred		1	now: وعلّمي على الخريطة
 seventh-arabic	D153.16	2. Drift: C5 broadcaster "هيئة بثّ" but D153.16 "والمذيع يريدها قبل السابعة" — a presenter, not a broadcaster.	closed-inferred		1	now: The editor will want the thousands, and the broadcaster wants them by seven. | المحرّر سيريد الآلاف، وهيئة البثّ تريدها 
 seventh-arabic	D153.7	3. Meaning: D153.7 "مكتب الإعلام أرسل لنا أربعين شخصًا واقفين في المقدّمة" reads as forty people sent; the English is a photograph → "أرسل لنا مكتب الإعلام صورة	closed-inferred		1	now: And the photograph? The media desk sent us forty people standing at the front. | والصورة؟ مكتب الإعلام أرسل لنا صورة أرب
 seventh-arabic	D157.1	1. Gender: D157.1 "تسع سنوات على هذا الملف مراسلًا له" — A is a woman describing herself → "مراسلةً له".	closed-inferred		1	now: مراسلةً له
-seventh-arabic	D157.7	2. Drift: C26 tense "متوتّر" but D157.7 says "والغرفة كلها مشحونة", which is a different word and a different image.	open		1	
+seventh-arabic	D157.7	2. Drift: C26 tense "متوتّر" but D157.7 says "والغرفة كلها مشحونة", which is a different word and a different image.	verified-read		1	read: التاسع هو اليوم السابق للقرار، وكان الضغط مكثّفًا والغرفة متوتّرة.
 seventh-arabic	D156.13	3. Weekday: the dialogue mixes the two forms in one exchange, D156.13 "عرف المكتب الأربعاء وعرف البلد الجمعة" against D156.14 "عرف البلد يوم الخميس" and D156.4 	verified	101f38dd	1	now: fixed in this slice
 seventh-arabic	D159.20	1. Gender: D159.20 "وقّع هنا ويُدفع الإشعار" — B is a man speaking to A, a woman → "وقّعي هنا ويُدفع الإشعار".	closed-inferred		1	now: وقّعي هنا ويُدفع الإشعار
 seventh-arabic	D161.15	2. Drift: C32 fair "عادل" but D161.15 says "كان قانونيًا ولم يكن منصفًا" — the card's word never appears; either use عادل in the line or gloss fair as منصف.	closed-inferred		1	now: كان قانونيًا ولم يكن منصفًا
@@ -193,7 +193,7 @@ seventh-arabic	D176.19	1. Gender: D176.19 "أتظنين أن أحدنا يبرز
 seventh-arabic	D175.5	3. Dialect: D175.5 "تتكيّف المسرحية مع الناصية التي عندك" — الناصية is Egyptian for corner, and the unit uses it again at D138/D139 elsewhere → "مع الزاوية التي	closed-inferred		1	now: So you adapt the play to the corner you have. | إذن تعدّل المسرحية على قدر الزاوية التي عندك.
 seventh-arabic	D179.20	1. Gender: D179.20 "أتريد استعادة الصورة؟" and D179.22 "إذن اطلب منهم إعادة اللوحة" — B is a man speaking to A, a woman → "أتريدين استعادة الصورة؟" and "اطلبي م	closed-inferred		1	now: أتريدين استعادة الصورة؟
 seventh-arabic	D180.8	1. Gender: D180.8 "تستطيع المشي عليها" and D180.12 "وإن لم تفعل شيئًا فيها" and D180.20 "إذن صدّق الصورة" and D181.12 "وأنك ستجري في أبريل" — B speaks to A, a w	closed-inferred		1	now: You can walk on it. You cannot run on it, and you cannot stand on a ladder, and the ankle cannot take the landing. | تست
-seventh-arabic	D181.18	2. Drift: C20 motivation "دافع" but D181.18 "الحماس خطة" uses the motivated card's word, so motivation and motivated are one word; C30 elbow "مرفق" but D182.22 	open		1	
+seventh-arabic	D181.18	2. Drift: C20 motivation "دافع" but D181.18 "الحماس خطة" uses the motivated card's word, so motivation and motivated are one word; C30 elbow "مرفق" but D182.22 	verified-read		1	read: الدافع خطة. اكتبي الأسابيع الستة على الحائط وأشّري الأيام، ولا تدعي صباحًا سيئًا يُثبطك.
 seventh-arabic	D183.11	1. Gender: D183.11 "أريد أن أكون متحدثًا في المنتدى القادم" and D184.21 "أنا الناخب الذي سيتأخر عن العمل" — A is a woman → "متحدثة"، "الناخبة". D184.20 "أنتِ ال	closed-inferred		1	now: متحدثة
 seventh-arabic	D184.4	2. Gender: D184.4 "اطوِها مرة وضعها في الفتحة" and D184.8 "إذن تكتب لا هذا ولا ذاك عليها" — B to A → "اطويها ... ضعيها"، "تكتبين". And D185.13 "إذن تعترضين على 	closed-inferred		1	now: One paper, one question, two boxes. Fold it once and put it in the slot. | ورقة واحدة، سؤال واحد، صندان. اطويها مرة وضعي
 seventh-arabic	D184.6	3. Wrong Arabic: D184.6 "الصندوق الثاني سؤال مختلف والطابع صغّره" — a box cannot be a question → "الصندوق الثاني يخصّ سؤالًا مختلفًا، والطابع صغّره".	closed-inferred		1	now: الصندوق الثاني يخصّ سؤالًا مختلفًا، والطابع صغّره
@@ -204,20 +204,20 @@ seventh-arabic	D188.15	2. Wrong Arabic: D188.15 "اثنتان ليستا فشل�
 seventh-arabic	D186.5	3. Weekday: bare weekday names, D186.5 "في أول اثنين له", D186.13 "في أول اثنين ستكون", D187.5 "أن تعود الخميس", D188.22 "أراك الثلاثاء" → add يوم to each.	closed-inferred		1	now: It is obvious that you are early, and every participant was early on their first Monday. | الواضح أنك مبكر، وكل مشارك كا
 seventh-arabic	D190.1	1. Gender: D190 is A's apology, and A is a woman. D190.1 "آسف أنك شعرت بذلك" and D190.3 "آسف أنني قلتها أمامهم" → "آسفة"; D190.19 "كنت منزعجًا وقلت أول ما جاء" 	closed-inferred		1	now: آسفة
 seventh-arabic	D190.2	2. Gender: D190.2 "توقّف. هذا ليس اعتذارًا" — B is a man speaking to A, a woman → "توقّفي".	closed-inferred		1	now: توقّفي
-seventh-arabic	D191.18	3. Drift: C13 shame "عار" but D191.18 says "كنت بعيدًا بسبب الخجل", which is the ashamed card's word (C12 خجل), so shame and ashamed are one word; D191.18 also 	open		1	
+seventh-arabic	D191.18	3. Drift: C13 shame "عار" but D191.18 says "كنت بعيدًا بسبب الخجل", which is the ashamed card's word (C12 خجل), so shame and ashamed are one word; D191.18 also 	verified-read		1	read: كنت بعيدًا بسبب العار.
 seventh-arabic	D190.19	4. Drift: C18 swear is glossed "يشتم", but D190.19 "وأقسم أنها لن تتكرر" uses swear as take an oath, which the card does not teach.	closed-inferred		1	now: وأقسم أنها لن تتكرر
 seventh-arabic	D193.2	1. Weekday: bare weekdays at D193.2 "نزحت من القرية الثلاثاء", D193.7 "يمكن أن تنتظر إلى الاثنين", D193.13 "السرير له إلى الجمعة", D193.17 "يصير تسعة بحلول الأح	verified	101f38dd	1	now: fixed in this slice
 seventh-arabic	D193.2	2. Drift: C11 displace "يشرّد" but D193.2 "وأسرة نزحت من القرية" uses نزح, a different act → "وأسرتان شُرّدتا من القرية" or gloss displace as "يشرّد أو ينزح".	closed-inferred		1	now: وأسرة نزحت من القرية
-seventh-arabic	D193.5	3. Drift: C8 refuge "ملاذ" but D193.5 says "ونسمّيها ملجأ لليلة" — ملجأ is the shelter word, so refuge and shelter share one word.	open		1	
+seventh-arabic	D193.5	3. Drift: C8 refuge "ملاذ" but D193.5 says "ونسمّيها ملجأ لليلة" — ملجأ is the shelter word, so refuge and shelter share one word.	verified-read		1	read: إذن نفتح القاعة الثانية ولو كانت التدفئة مطفأة، ونسمّيها ملاذًا لليلة.
 seventh-arabic	D195.2	1. Gender: D195.2 "صفها، وصف الظرف: أي عربة وأي رف" — B is a man speaking to A, a woman → "صفيها، وصفي الظرف".	closed-inferred		1	now: صفيها، وصفي الظرف
 seventh-arabic	D196.17	2. Agreement: D196.17 "كنت أخرق مع القفل" — A is a woman → "كنت خرقاء مع القفل". D196.18 "كل الناس أخرق مع قفل في منتصف الليل" → "كل الناس خرقاء مع قفل".	closed-inferred		1	now: كنت خرقاء مع القفل
 seventh-arabic	D197.8	3. Subject: D197.8 "تريدين أن تعرفي كيف ضاع" makes the woman the one who wants to know; the English subject is the form → "تريد أن تعرف كيف ضاع، والناس يكذبون ف	closed-inferred		1	now: It wants to know how it was lost, and people lie in that line. | تريد أن تعرف كيف ضاع، والناس يكذبون في ذلك السطر.
 seventh-arabic	D198.10	1. Gender: D198.10 "رغيف واحد ليس خبزًا لعشرة، فاشترِ ثلاثة" — B is a man speaking to A, a woman → "فاشتري ثلاثة".	closed-inferred		1	now: فاشتري ثلاثة
 seventh-arabic	D198.1	2. Weekday: D198.1 "نجتمع الجمعة", D198.12 "كلّف بالمهام قبل الجمعة", D198.20 "والغد ليس الجمعة" → add يوم to each. Those are the only findings; the rest of the	verified	101f38dd	1	now: fixed in this slice
 seventh-arabic	D201.17	1. Weekday: D201.17 "إذن تعال إلى اجتماع الخميس" → "اجتماع يوم الخميس".	closed-inferred		1	now: اجتماع يوم الخميس
-seventh-arabic	D201.13	2. Wrong word: D201.13 "الحارس يتفقد في الحادية عشرة وفي الرابعة، وهذا ليس تفقدًا" — the noun for a patrol is دورية, not the masdar → "وهذه ليست دورية". Nothing	open		1	
+seventh-arabic	D201.13	2. Wrong word: D201.13 "الحارس يتفقد في الحادية عشرة وفي الرابعة، وهذا ليس تفقدًا" — the noun for a patrol is دورية, not the masdar → "وهذه ليست دورية". Nothing	refused		1	refused: the line contrasts the verb with its noun; no wrong form stands in it
 seventh-arabic	D204.4	1. Gender: D204.4 "أرني المقارنة التي أعددتها" — B is a man speaking to A, a woman → "أريني المقارنة".	closed-inferred		1	now: أريني المقارنة
-seventh-arabic	D204.15	2. Wrong word: C25 assessor is glossed "المقيم", which reads as the resident, and D204.15 and D205.19 use the same word → "المُقدِّر" or "خبير التقدير".	open		1	
+seventh-arabic	D204.15	2. Wrong word: C25 assessor is glossed "المقيم", which reads as the resident, and D204.15 and D205.19 use the same word → "المُقدِّر" or "خبير التقدير".	refused		1	refused: the card gloss المقيم is the wrong word for assessor, so the card is what changes
 seventh-arabic	D205.20	3. Weekday: D205.20 "يأتي المقيم الخميس" → "يأتي المقيم يوم الخميس".	closed-inferred		1	now: يأتي المقيم يوم الخميس
 seventh-arabic	D207.20	1. Gender: D207.20 "وأعطهم التعليمات مرة واحدة في المحطة" — B is a man speaking to A, a woman → "وأعطيهم التعليمات".	closed-inferred		1	now: وأعطيهم التعليمات
 seventh-arabic	D208.15	2. Weekday: C5 "توقّع السبت تغيّر مرتين" → "توقّع يوم السبت"; D208.15 "والدرب موحل منذ الخميس" → "منذ يوم الخميس".	closed-inferred		1	now: والدرب موحل منذ الخميس
@@ -476,21 +476,21 @@ eighth-arabic-b	D97.4	- c15 / D97.4 investigate: gloss يتحرّى, line reads 
 eighth-arabic-b	D98.14	- c18 / D98.14 underestimate: gloss يقدّر بأقلّ من اللازم, line reads "لم أتوقّع أن تُباع هذه الشواحن بهذه السرعة" → "قدّرت سرعة بيعها بأقلّ من اللازم".	closed-inferred		1	now: قدّرت سرعة بيعها بأقلّ من اللازم
 eighth-arabic-b	D97.10	- c25 / D97.10 dismiss: gloss يرفض من دون نظر كافٍ, line reads "لن أستبعد الرسالة" and استبعد is c34's rule out in D97.12 → "لن أرفض الرسالة بناءً على ذلك وحده"	closed-inferred		1	now: لن أرفض الرسالة بناءً على ذلك وحده
 eighth-arabic-b	D96.11	- c4 / D96.11 interpret: gloss يفسّر, line reads "كيف أفهم السهم" → "كيف أفسّر السهم".	closed-inferred		1	now: كيف أفسّر السهم
-eighth-arabic-b	D100.7	- c20 access: gloss ينفذ إلى, but the card's own example and D100.7 both say "تصل إليها" → gloss "يصل إلى".	open		1	
+eighth-arabic-b	D100.7	- c20 access: gloss ينفذ إلى, but the card's own example and D100.7 both say "تصل إليها" → gloss "يصل إلى".	verified-read		1	read: عدّاد الكهرباء في الخزانة التي تصل إليها من المدخل.
 eighth-arabic-b	D99.16	- c28 submit: gloss يسلّم, but the example says "قدّمت العقد الموقّع" and D99.16 says "قبل أن نقدّم طلبًا" → gloss "يقدّم / يسلّم".	closed-inferred		1	now: قبل أن نقدّم طلبًا
 eighth-arabic-b	D99.7	- c3 / D99.7 surroundings: gloss محيط المكان, line reads "المنطقة المحيطة هادئة في المساء" → "محيط المكان هادئ في المساء".	closed-inferred		1	now: محيط المكان هادئ في المساء
-eighth-arabic-b	D100.2	- c29 / D100.2 and D101.18 belongings: gloss الأشياء الشخصية, lines read "أغراضي في الشاحنة" and "أغراضي لم تُفرّغ بعد" → "أشيائي الشخصية".	open		1	
+eighth-arabic-b	D100.2	- c29 / D100.2 and D101.18 belongings: gloss الأشياء الشخصية, lines read "أغراضي في الشاحنة" and "أغراضي لم تُفرّغ بعد" → "أشيائي الشخصية".	verified	85400547	1	now: شكرًا. أشيائي الشخصية في الشاحنة، وأريد الانتقال للسكن اليوم.
 eighth-arabic-b	D102.12	- c7 / D102.12 flexibility: gloss استعداد لتغيير الخطط, line reads "هناك مرونة في الليلة" → gloss "مرونة".	verified	d06a9beb	1	now: مرونة
 eighth-arabic-b	D104.12	- c10 / D104.12 reluctant: gloss غير راغب في فعل شيء, line reads "كنت مترددًا في طرحه" → gloss "متردد".	verified	d06a9beb	1	now: متردد
-eighth-arabic-b	D102.13	- c12 / D102.13 and D104.8 tolerate: gloss يتقبّل ما يزعجه, lines read "أستطيع تحمّل الموسيقى" and "ما الذي تستطيع تحمّله؟" → gloss "يتحمّل ما يزعجه".	open		1	
+eighth-arabic-b	D102.13	- c12 / D102.13 and D104.8 tolerate: gloss يتقبّل ما يزعجه, lines read "أستطيع تحمّل الموسيقى" and "ما الذي تستطيع تحمّله؟" → gloss "يتحمّل ما يزعجه".	verified-read		1	read: هل نتفق أيضًا على حدّ للصوت؟ أستطيع تحمّل الموسيقى حتى الحادية عشرة.
 eighth-arabic-b	D102.10	- c19 / D102.10 seldom: gloss قلّما, line reads "فنادرًا ما تكون أمسياتي فارغة" → "فقلّما تكون أمسياتي فارغة".	closed-inferred		1	now: فقلّما تكون أمسياتي فارغة
 eighth-arabic-b	D104.19	- c21 / D104.19 compromise: gloss يتنازل كل طرف قليلًا, line reads "توصلنا إلى حل وسط" → "تنازل كل منّا قليلًا".	closed-inferred		1	now: تنازل كل منّا قليلًا
 eighth-arabic-b	D103.15	- c18 / D103.15 resolution: gloss قرار يُنهي خلافًا, line reads "إذن لدينا حل" → "إذن لدينا قرار يُنهي الخلاف".	closed-inferred		1	now: إذن لدينا قرار يُنهي الخلاف
 eighth-arabic-b	D106.6	- c6 / D106.6 peer: gloss نظير في العمر, line reads "لا أخاف فيه من أقراني" → gloss "أقران" or line "من نظرائي في العمر".	verified	d06a9beb	1	now: أقران
 eighth-arabic-b	D105.14	- c22 / D105.14 and D107.8 aspiration: gloss تطلّع إلى هدف بعيد, lines read "الطموح كان طموحك أنتِ" and "كان طموحي" → gloss "طموح".	verified	d06a9beb	1	now: طموح
-eighth-arabic-b	D107.10	- c26 / D107.10 impulse: gloss اندفاع مفاجئ, line reads "بسبب عمل صيفي واحد أخذته بدافع اللحظة" → "أخذته باندفاع".	open		1	
+eighth-arabic-b	D107.10	- c26 / D107.10 impulse: gloss اندفاع مفاجئ, line reads "بسبب عمل صيفي واحد أخذته بدافع اللحظة" → "أخذته باندفاع".	verified	85400547	1	now: تغيّرت. أجل. وانتهى بي الأمر في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد أخذته باندفاع.
 eighth-arabic-b	D108.1	- c34 / D108.1 and D109.2 sign up: gloss يحجز مقعده في دورة, lines read "أريد التسجيل في دورة الإنجليزية المسائية" and "سجّلت في سبتمبر" → gloss "يسجّل في دورة"	closed-inferred		1	now: I would like to sign up for the evening English course that starts in October. | أريد أن أحجز مقعدي في دورة الإنجليزية ا
-eighth-arabic-b	D109.19	- c29 / D109.19 and D110.13 consult: gloss يستشير مرجعًا, lines read "راجع الدليل بعدها" and "راجع المكتب إن كان غير واضح" → "استشر الدليل".	open		1	
+eighth-arabic-b	D109.19	- c29 / D109.19 and D110.13 consult: gloss يستشير مرجعًا, lines read "راجع الدليل بعدها" and "راجع المكتب إن كان غير واضح" → "استشر الدليل".	verified	85400547	1	now: اجلس قرب المقدّمة واستشر الدليل بعدها. فهو يكرّر كل شيء.
 eighth-arabic-b	D108.12	- D108.12: "تفضّل" said by B to A, a woman → "تفضّلي".	verified	201b41bb	1	now: fixed in this slice
 eighth-arabic-b	D110.13	- D110.13: "اقرأه الليلة، وراجع المكتب" said by A to C, a woman → "اقرئيه الليلة، وراجعي المكتب".	verified	cbce7204	1	now: اقرئيه الليلة، وراجعي المكتب
 eighth-arabic-b	D111.5	- D111.5: A is a woman and says "موافق" → "موافقة".	verified	0689e922	1	now: موافقة
@@ -498,35 +498,35 @@ eighth-arabic-b	D111.2	- c2 / D111.2 output: gloss حصيلة العمل, line r
 eighth-arabic-b	D112.5	- c12 / D112.5 and D112.6 projection: gloss حساب لما سيحدث لاحقًا, lines read "ما تقديرك؟" and "تقديري أننا ننتهي" → gloss "تقدير".	verified	d06a9beb	1	now: تقدير
 eighth-arabic-b	D111.10	- c15 / D111.10 backup: gloss نسخة أو خطة احتياطية, line reads "لا يوجد بديل عني" → "لا توجد خطة احتياطية لي".	closed-inferred		1	now: لا توجد خطة احتياطية لي
 eighth-arabic-b	D112.11	- c28 / D112.11 consultant: gloss خبير خارجي يُستشار, line reads "غيّر مستشارنا الصيغة" → gloss "مستشار".	verified	d06a9beb	1	now: مستشار
-eighth-arabic-b	D114.5	- c18 / D114.5 supply: gloss يورّد, line reads "المجلس يوفّر القاعة" → gloss "يوفّر / يورّد".	open		1	
+eighth-arabic-b	D114.5	- c18 / D114.5 supply: gloss يورّد, line reads "المجلس يوفّر القاعة" → gloss "يوفّر / يورّد".	verified	85400547	1	now: المخزن لا يكلّفك شيئًا. المجلس يورّد القاعة والجمعية تورّد الطعام.
 eighth-arabic-b	D114.18	- c35 / D114.18 team up: gloss يتشارك مع أحد في عمل, line reads "سأعمل مع سمير على الأبواب" → "سأتشارك مع سمير على الأبواب".	verified	c8ad75d6	1	now: سأتشارك مع سمير على الأبواب
 eighth-arabic-b	D116.16	- c17 / D116.16 safeguard: gloss يحمي, line reads "سأحفظ سجل كل أسرة نردّها" → "سأصون سجل كل أسرة نردّها".	verified	c8ad75d6	1	now: سأصون سجل كل أسرة نردّها
-eighth-arabic-b	D117.2	- c31 / D117.2 slide: the card teaches slide = ينزلق, but the line's slide is a presentation slide, "كل شريحة عرض محمّلة" → the card needs the noun sense "شريحة	open		1	
-eighth-arabic-b	D117.18	- c27 / D117.18 permit: gloss is the verb يسمح, but the line uses the noun, "فالترخيص لا يغطي الجزء الخارجي" → add gloss "تصريح / ترخيص".	open		1	
+eighth-arabic-b	D117.2	- c31 / D117.2 slide: the card teaches slide = ينزلق, but the line's slide is a presentation slide, "كل شريحة عرض محمّلة" → the card needs the noun sense "شريحة	refused		1	refused: the card teaches slide as a verb; the line needs the presentation sense, a card change
+eighth-arabic-b	D117.18	- c27 / D117.18 permit: gloss is the verb يسمح, but the line uses the noun, "فالترخيص لا يغطي الجزء الخارجي" → add gloss "تصريح / ترخيص".	verified-read		1	read: وإن جاء المطر، فالترخيص لا يغطي الجزء الخارجي إطلاقًا.
 eighth-arabic-b	D117.12	- c25 / D117.12 brief: gloss موجز, but the line uses the verb, "من اطّلع على التوقيت؟" → gloss "يُحيط علمًا", line "من أُحيط علمًا بالتوقيت؟".	verified	c8ad75d6	1	now: من أُحيط علمًا بالتوقيت؟
 eighth-arabic-b	D119.4	- c30 / D119.4 catering: gloss تقديم الطعام, line reads "والتموين يغادر في العاشرة" → "وتقديم الطعام يغادر في العاشرة".	verified	c8ad75d6	1	now: وتقديم الطعام يغادر في العاشرة
 eighth-arabic-b	D117.14	- D117.14: "ورشة التاسعة تحتاج ثلاثين كرسيًّا" is a clock time with no في → "ورشة الساعة التاسعة".	verified	c8ad75d6	1	now: ورشة الساعة التاسعة
 eighth-arabic-b	D120.11	- c26 / D120.11 superior: gloss أعلى رتبة, line reads "ورئيسك المباشر هو مدير المخزن" → one word for both, "ومن هو أعلى منك رتبةً مدير المخزن".	verified	c8ad75d6	1	now: ومن هو أعلى منك رتبةً مدير المخزن
 eighth-arabic-b	D120.3	- c7 / D120.3 administration: gloss أعمال إدارية, line reads "وهي إدارة، لا ملاحظة في السجل" → "وهي من الأعمال الإدارية".	verified	c8ad75d6	1	now: وهي من الأعمال الإدارية
-eighth-arabic-b	D120.9	- c11 / D120.9 delegate: gloss is the noun مندوب, but the line uses the verb, "تستطيع أن تفوّض المكالمة إليه" → add gloss "يفوّض".	open		1	
+eighth-arabic-b	D120.9	- c11 / D120.9 delegate: gloss is the noun مندوب, but the line uses the verb, "تستطيع أن تفوّض المكالمة إليه" → add gloss "يفوّض".	verified-read		1	read: اتصل بالنائب ودعه يقرّر. تستطيع أن تفوّض المكالمة إليه وأن توقف توصيلًا في الوقت نفسه.
 eighth-arabic-b	D125.7	- c30 / D125.7 engage: gloss يجذب الانتباه, line reads "فتشدّين النصف الأول" → "فتجذبين النصف الأول".	verified	c8ad75d6	1	now: فتجذبين النصف الأول
-eighth-arabic-b	D102.7	Cut 4 weakest for length: u3 c5 division (توزيع vs تقسيم in D102.7), u6 c20 sort (يفرز vs رتّب in D111.4), u6 c29 urgently (على وجه السرعة vs عاجل in D111.5), u	open		1	
+eighth-arabic-b	D102.7	Cut 4 weakest for length: u3 c5 division (توزيع vs تقسيم in D102.7), u6 c20 sort (يفرز vs رتّب in D111.4), u6 c29 urgently (على وجه السرعة vs عاجل in D111.5), u	refused		1	refused: the division card's own Arabic is تقسيم, so the line is right
 eighth-arabic-b	D127.18	- c20 / D127.18 withdrawal: gloss انسحاب, line reads "بلا تراجع بعد التوقيع" and تراجع is c35's back down in D128.18 → "بلا انسحاب بعد التوقيع".	verified	c8ad75d6	1	now: بلا انسحاب بعد التوقيع
 eighth-arabic-b	D126.9	- c19 / D126.9 settle: gloss يسوّي, line reads "ونسدد الباقي عند التسليم" → gloss "يسوّي / يسدّد حسابًا".	closed-inferred		1	now: Twenty per cent, and we settle the rest on delivery. | عشرون في المئة، ونسوّي الباقي عند التسليم.
 eighth-arabic-b	D131.13	- c7 / D131.13 and D131.20 pot: gloss مبلغ مجمّع, lines read "لا في حصّالة البيت" and "تحفظ توفيرها في حصّالة" → gloss "حصّالة" or line "في المبلغ المجمّع".	verified	e90d49a3	1	now: حصّالة
-eighth-arabic-b	D129.10	- c17 / D129.10 budget: gloss اقتصادي, line reads "ميزانية الطعام تنخفض" → the card needs the noun sense "ميزانية".	open		1	
+eighth-arabic-b	D129.10	- c17 / D129.10 budget: gloss اقتصادي, line reads "ميزانية الطعام تنخفض" → the card needs the noun sense "ميزانية".	verified-read		1	read: إذن ميزانية الطعام تنخفض هذا الشهر، ونطبخ أكثر.
 eighth-arabic-b	D130.19	- c23 / D130.19 mortgage: gloss قرض عقاري, line reads "والرهن العقاري ملف منفصل" → one term for both.	closed-inferred		1	now: I can stop it today. The debt stays as it is until you pay, and the mortgage is a separate file. | أستطيع إيقافها اليوم.
 eighth-arabic-b	D130.2	- c26 / D130.2 and D130.20 owe: gloss يدين بـ, lines read "المبلغ المتبقي عليّ" and "أن يكون عليّ دين واحد" → gloss "يكون عليه".	closed-inferred		1	now: I want the amount I still owe on the car loan. | أريد المبلغ الذي أدين به على قرض السيارة.
 eighth-arabic-b	D131.1	- c5 / D131.1 savings: gloss مدّخرات, line reads "حسابًا للتوفير" → gloss "مدّخرات / توفير".	closed-inferred		1	now: You want an account for savings. How much can you set aside each month? | تريدين حسابًا للمدّخرات. كم تستطيعين أن تعزلي 
 eighth-arabic-b	D132.4	- c1 / D132.4 entrepreneur: gloss رائد أعمال, line reads "ومن يلاحظه أولًا من أصحاب المشاريع" → "من أصحاب المشاريع" is a different term for the card's word.	closed-inferred		1	now: That is what a good location means. Where the bus stops is where we want to be, and the entrepreneur who spots it first 
 eighth-arabic-b	D133.3	- c15 / D133.3 and D134.12 stock: gloss مخزون, lines read "أين ستقف البضاعة" and "والبضاعة كلّفتنا مئتين" → "المخزون" in both.	verified	05ff72d4	1	now: المخزون
-eighth-arabic-b	D132.15	- c6 / D132.15 rival: gloss منافس قريب, line renders both rival and c5's competitor as "المنافس" in one exchange → keep two words apart.	open		1	
+eighth-arabic-b	D132.15	- c6 / D132.15 rival: gloss منافس قريب, line renders both rival and c5's competitor as "المنافس" in one exchange → keep two words apart.	refused		1	refused: competitor and rival share one word on the cards; separating them changes two cards
 eighth-arabic-b	D137.7	- c24 / D137.7 manufacturer: gloss مصنّع, line reads "والمصنع سيرسل عرضًا آخر" → "المصنّع" (مصنع is the factory).	verified	05ff72d4	1	now: المصنّع
 eighth-arabic-b	D136.13	- c33 / D136.13 rotten: gloss فاسد, line reads "البضاعة التالفة خسارة مرتين" → "البضاعة الفاسدة", since تالف is c9-type damage.	verified	05ff72d4	1	now: البضاعة الفاسدة
 eighth-arabic-b	D137.22	- c22 / D137.22 retailer: gloss تاجر تجزئة, line reads "أنا تاجرة بصندوق واحد" → "أنا تاجرة تجزئة".	verified	05ff72d4	1	now: أنا تاجرة تجزئة
-eighth-arabic-b	D136.10	- c36 / D136.10 and D137.18 drop off: gloss يقلّ أو يوصل, lines read "الموزّع يسلّم الثلاثاء" and "المبيعات تنخفض" → "يوصّل" and "تقلّ".	open		1	
-eighth-arabic-b	D138.1	- c3 / D138.1 model: gloss طراز, line reads "هذا النموذج الثالث" and the unit is about a prototype → gloss "نموذج / طراز".	open		1	
-eighth-arabic-b	D139.16	- c20 / D139.16, D139.17, D140.12 steel: gloss صلب, lines read "الفولاذ" throughout → gloss "فولاذ" or lines "الصلب".	open		1	
+eighth-arabic-b	D136.10	- c36 / D136.10 and D137.18 drop off: gloss يقلّ أو يوصل, lines read "الموزّع يسلّم الثلاثاء" and "المبيعات تنخفض" → "يوصّل" and "تقلّ".	verified	85400547	1	now: الموزّع يوصّل الثلاثاء فقط، فالفراغ يستمر أسبوعًا.
+eighth-arabic-b	D138.1	- c3 / D138.1 model: gloss طراز, line reads "هذا النموذج الثالث" and the unit is about a prototype → gloss "نموذج / طراز".	verified-read		1	read: هذا النموذج الثالث، وهو الذي نأخذه إلى التجربة.
+eighth-arabic-b	D139.16	- c20 / D139.16, D139.17, D140.12 steel: gloss صلب, lines read "الفولاذ" throughout → gloss "فولاذ" or lines "الصلب".	verified-read		1	read: جعلناه يُصبّ من الفولاذ، والسرعة صحيحة الآن.
 eighth-arabic-b	D138.13	- c16 / D138.13 screw: gloss is the verb يثبّت ببرغي, but the line uses the noun, "بمسمار عبر الإطار" → the noun sense needs its own gloss "برغي", and مسمار is 	verified	e90d49a3	1	now: برغي
 eighth-arabic-b	D140.1	- c36 / D140.1 pull off: gloss ينجح في أمر صعب, line reads "هل نستطيع فعل الشيء نفسه" → "هل نستطيع إنجاز الشيء نفسه".	verified	05ff72d4	1	now: هل نستطيع إنجاز الشيء نفسه
 eighth-arabic-b	D143.22	- D143.22: "ضعها في التطبيق نفسه" said by B to C, a woman → "ضعيها في التطبيق نفسه".	verified	05ff72d4	1	now: ضعيها في التطبيق نفسه
@@ -551,33 +551,33 @@ eighth-arabic-b	D162.11	- c33 / D162.11 stand in: gloss ينوب عن, line read
 eighth-arabic-b	D162.8	- c3 / D162.8 and D162.9 junior: gloss أحدث وأدنى, lines read "هي حديثة" → "هي الأحدث" (حديثة loses the rank the unit turns on).	verified	633e79ea	1	now: هي الأحدث
 eighth-arabic-b	D164.14	- c25 / D164.14 learner: gloss متعلّم, line reads "والمتدرّب قيل له أربعة" → "والمتعلّم قيل له أربعة", since متدرّب is trainee.	verified	3b6147a7	1	now: والمتعلّم قيل له أربعة
 eighth-arabic-b	D164.11	- c34 / D164.11 move up: gloss يترقّى, line reads "هذا معنى أن تتقدّمي" → "هذا معنى أن تترقّي".	verified	3b6147a7	1	now: هذا معنى أن تترقّي
-eighth-arabic-b	D165.8	- c5 / D165.8 and D165.9 slope: gloss ميل, lines read "هناك منحدر جانبي" and "المنحدر واحد إلى ثمانية" → "الميل واحد إلى ثمانية", so slope stops sharing c2's ra	open		1	
+eighth-arabic-b	D165.8	- c5 / D165.8 and D165.9 slope: gloss ميل, lines read "هناك منحدر جانبي" and "المنحدر واحد إلى ثمانية" → "الميل واحد إلى ثمانية", so slope stops sharing c2's ra	verified	85400547	1	now: هناك ميل جانبي.
 eighth-arabic-b	D166.9	- c22 / D166.9 and D167.21 disabled: gloss من ذوي الإعاقة, lines read "لا يذكر أنهما معاقان" and "الزائر المعاق" → "من ذوي الإعاقة" both times.	verified	5a8a7288	1	now: من ذوي الإعاقة
 eighth-arabic-b	D171.8	- c6 / D171.8 dedication: gloss تفانٍ, line reads "ويتطلب الأمر إخلاصًا معينًا" → "تفانيًا معينًا".	verified	5a8a7288	1	now: تفانيًا معينًا
 eighth-arabic-b	D171.12	- c27 / D171.12 exhausting: gloss مُنهِك, line reads "إنه مُتعب بطريقة جيدة" → "مُنهِك بطريقة جيدة".	verified	5a8a7288	1	now: مُنهِك بطريقة جيدة
 eighth-arabic-b	D173.12	- c32 / D173.12 browse: gloss يتصفّح, line reads "يمكننا أن نتجول في السوق" → "نتصفّح السوق".	verified	5a8a7288	1	now: نتصفّح السوق
-eighth-arabic-b	D171.5	- c33 / D171.5 take up: gloss يبدأ في ممارسة, line reads "كان يمكنك اختيار شيء فيه كرسي" → "كان يمكنك أن تبدأ شيئًا فيه كرسي".	open		1	
+eighth-arabic-b	D171.5	- c33 / D171.5 take up: gloss يبدأ في ممارسة, line reads "كان يمكنك اختيار شيء فيه كرسي" → "كان يمكنك أن تبدأ شيئًا فيه كرسي".	verified	85400547	1	now: لمَ الفخّار؟ كان يمكنك أن تبدأ في ممارسة شيء فيه كرسي.
 eighth-arabic-b	D176.3	- D176.3: A, a woman, says to B, a man, "كنت مرعوبة في الاختبار" → "كنت مرعوبًا في الاختبار".	verified	5a8a7288	1	now: كنت مرعوبًا في الاختبار
 eighth-arabic-b	D174.11	- c22 / D174.11 nerves: gloss أعصاب, line reads "والتوتّر أسوأ من الأسبوع الماضي", and توتّر is c27's tension → "والأعصاب أسوأ من الأسبوع الماضي".	verified	5a8a7288	1	now: والأعصاب أسوأ من الأسبوع الماضي
-eighth-arabic-b	D179.14	- c11 / D179.14 monument: gloss نصب تذكاري, line reads "هكذا يصير النصبُ معلمًا ثم جدارًا" → "يصير النصبُ نصبًا تذكاريًا ثم جدارًا" keeps the card word, and معل	open		1	
+eighth-arabic-b	D179.14	- c11 / D179.14 monument: gloss نصب تذكاري, line reads "هكذا يصير النصبُ معلمًا ثم جدارًا" → "يصير النصبُ نصبًا تذكاريًا ثم جدارًا" keeps the card word, and معل	verified	85400547	1	now: هكذا يصير النصب التذكاري معلمًا ثم جدارًا.
 eighth-arabic-b	D182.22	- c29 / D182.22 wrist: gloss رسغ, line reads "والمعصم من حمل الماء" → "والرسغ من حمل الماء".	verified	5a8a7288	1	now: والرسغ من حمل الماء
 eighth-arabic-b	D182.22	- c30 / D182.22 elbow: gloss مرفق, line reads "والكوع من المكتب" → "والمرفق من المكتب".	verified	5a8a7288	1	now: والمرفق من المكتب
 eighth-arabic-b	D181.18	- c20 / D181.18 motivation: gloss دافع, line reads "الحماس خطة" → "الدافع خطة".	verified	5a8a7288	1	now: الدافع خطة
 eighth-arabic-b	D183.2	- c1 / D183.2 debate: gloss مناظرة, line reads "والفرق هو النقاش كله" → "والفرق هو المناظرة كلها".	verified	5a8a7288	1	now: والفرق هو المناظرة كلها
 eighth-arabic-b	D183.16	- c23 / D183.16 litter: gloss نفايات مرمية, line reads "والمجلس يرفع المهملات" → "يرفع النفايات المرمية", since قمامة is c24's rubbish.	verified	5a8a7288	1	now: يرفع النفايات المرمية
 eighth-arabic-b	D184.19	- c33 / D184.19 speak out: gloss يجاهر بالقول, line reads "وسأتكلّم بصراحة في الاجتماع القادم" → "وسأجاهر بالقول في الاجتماع القادم".	verified	5a8a7288	1	now: وسأجاهر بالقول في الاجتماع القادم
-eighth-arabic-b	D157.13	Cut 3 weakest for length: u21 c5 sharply (بحِدّة vs بقوة in D157.13), u23 c5 qualified (مؤهّل vs جدارة in D164.10), u30 c30 public (عام vs الجمهور in D185.5).	open		1	
+eighth-arabic-b	D157.13	Cut 3 weakest for length: u21 c5 sharply (بحِدّة vs بقوة in D157.13), u23 c5 qualified (مؤهّل vs جدارة in D164.10), u30 c30 public (عام vs الجمهور in D185.5).	verified	85400547	1	now: ورفضت بحِدّة الاقتراح بأنه مهم.
 eighth-arabic-b	D186.3	- c4 / D186.3 newcomer: gloss قادم جديد, line reads "يقف المبتدئ دائمًا في الخلف" and مبتدئ is c29's beginner → "يقف القادم الجديد دائمًا في الخلف".	verified	5a8a7288	1	now: يقف القادم الجديد دائمًا في الخلف
 eighth-arabic-b	D187.7	- c8 / D187.7 demonstrate: gloss يوضّح عمليًا, line reads "أُؤدّيها وأنا في مواجهتك" → "أوضّحها عمليًا وأنا في مواجهتك".	verified	02d1a20b	1	now: أوضّحها عمليًا وأنا في مواجهتك
 eighth-arabic-b	D188.17	- c22 / D188.17 cool down: gloss يبرّد, line reads "ثم خمس للتهدئة" → "ثم خمس دقائق لتبريد الجسم".	verified	5a8a7288	1	now: ثم خمس دقائق لتبريد الجسم
 eighth-arabic-b	D191.18	- c13 / D191.18 shame: gloss عار, line reads "كنت بعيدًا بسبب الخجل", and خجل is c12's ashamed → "بسبب العار".	verified	5a8a7288	1	now: بسبب العار
-eighth-arabic-b	D191.18	- c15 / D191.18 distant: gloss فاتر, line reads "كنت بعيدًا" → "كنت فاترًا".	open		1	
-eighth-arabic-b	D190.19	- c18 / D190.19 swear: gloss يشتم, but the line's swear is a vow, "وأقسم أنها لن تتكرر" → gloss needs "يقسم" beside يشتم.	open		1	
+eighth-arabic-b	D191.18	- c15 / D191.18 distant: gloss فاتر, line reads "كنت بعيدًا" → "كنت فاترًا".	verified-read		1	read: كنت بعيدًا بسبب العار.
+eighth-arabic-b	D190.19	- c18 / D190.19 swear: gloss يشتم, but the line's swear is a vow, "وأقسم أنها لن تتكرر" → gloss needs "يقسم" beside يشتم.	verified-read		1	read: أعرف. كنت منزعجة وقلت أول ما جاء، وأقسم أنها لن تتكرر.
 eighth-arabic-b	D189.18	- c29 / D189.18 nasty: gloss لاذع, line reads "وفعلك جملة قاسية" → "جملة لاذعة".	verified	5a8a7288	1	now: جملة لاذعة
 eighth-arabic-b	D193.5	- c8 / D193.5 refuge: gloss ملاذ, line reads "ونسمّيها ملجأ لليلة" → "ملاذًا لليلة".	verified	0689e922	1	now: ملاذًا لليلة
 eighth-arabic-b	D193.2	- c11 / D193.2 displace: gloss يشرّد, line reads "وأسرة نزحت من القرية" → "وأُسرّة شرّدها الحريق" or gloss نزح beside شرّد.	verified	101f38dd	1	now: fixed in this slice
 eighth-arabic-b	D214.2	- D214.2: A is a woman and says "موافق، ثم نصغّر الوعد" → "موافقة، ثم نصغّر الوعد".	verified	0689e922	1	now: موافقة، ثم نصغّر الوعد
-eighth-arabic-b	D190.19	Cut 2 weakest for length: u31 c35 hand out is fine, u32 c33 put out (يضايق vs منزعجة in D190.19) dropped; u33 c3 identity (هوية vs أوراق ثبوتية in D192.10) drop	open		1	
+eighth-arabic-b	D190.19	Cut 2 weakest for length: u31 c35 hand out is fine, u32 c33 put out (يضايق vs منزعجة in D190.19) dropped; u33 c3 identity (هوية vs أوراق ثبوتية in D192.10) drop	verified-read		1	read: أعرف. كنت منزعجة وقلت أول ما جاء، وأقسم أنها لن تتكرر.
 eighth-english-a	D103.7	D103.7 "The last note caused a quarrel between the other two, and it lasted three days." The listener is one of the two who quarrelled, so "the other two" wrong	open		1	
 eighth-english-a	D127.8	D127.8 "That is two concessions from us and one from you." B has made only one concession, the lower deposit, and A has made one, so the count contradicts the s	open		1	
 eighth-english-a	D132.21	D132.21 "The outlet on the corner sells the same fridge, and it is two streets closer to the bus." No fridge has been mentioned as being sold, and the line arri	open		1	
