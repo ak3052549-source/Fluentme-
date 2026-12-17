@@ -1,5 +1,5 @@
 ## B2 Unit 8 | إدارة فعالية من البداية للنهاية
-**Learner goal:** Run a live event from the first arrangement to the last chair: what is due to happen and when, who comes in and where they sit, and how it ends.
+**Learner goal:** Run a live event from the first plan to the last chair: what is due to happen and when, who comes in and where they sit, and how it ends.
 
 ### Section 1 | نخطّط للفعالية
 Format: headword (POS) | intended sense | Arabic gloss | example.

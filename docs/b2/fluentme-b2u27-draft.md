@@ -1,5 +1,5 @@
 ## B2 Unit 27 | من التمرين إلى خشبة المسرح
-**Learner goal:** Rehearse a performance: take the note, hold for your cue, and walk on when the light says walk, not when the nerves say wait.
+**Learner goal:** Rehearse a performance: take the note, memorise your cue, and walk on when the light says walk, not when the nerves say wait.
 
 ### Section 1 | التمرين
 Format: headword (POS) | intended sense | Arabic gloss | example.

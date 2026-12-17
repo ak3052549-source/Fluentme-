@@ -474,7 +474,7 @@ export const B2U11_UNIT = {
     "title_ar": "التفاوض على اتفاق",
     "title_en": "Negotiate terms",
     "goal_ar": "تتفاوض على الشروط وتثبّتها: تقول ما تحتاجه، وتدفع بموقف مضاد بدءًا من رقم لا تقبله، وتقايض شرطًا بشرط، وتضع الاتفاق كتابةً.",
-    "goal_en": "Negotiate terms and pin them down: say what you need, argue back from a number you will not accept, trade one term for another, and put the agreement in writing.",
+    "goal_en": "Negotiate terms and pin them down: say what you need, push back from a number you will not accept, trade one term for another, and put the agreement in writing.",
     "vocab_ids": [
         "B2U11-1",
         "B2U11-2",

@@ -463,7 +463,7 @@ export const B2U8_UNIT = {
     "title_ar": "إدارة فعالية من البداية للنهاية",
     "title_en": "Running a live event",
     "goal_ar": "تدير فعالية من أول ترتيب إلى آخر كرسي: ما هو مقرّر أن يحدث ومتى، ومن يدخل وأين يجلس، وكيف تنتهي.",
-    "goal_en": "Run an event from the first arrangement to the last chair: what is due to happen and when, who comes in and where they sit, and how it ends.",
+    "goal_en": "Run an event from the first plan to the last chair: what is due to happen and when, who comes in and where they sit, and how it ends.",
     "vocab_ids": [
         "B2U8-1",
         "B2U8-2",
