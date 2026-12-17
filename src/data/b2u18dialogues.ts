@@ -66,7 +66,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Because a damaged seal is your fault and a worn belt is theirs.",
-                "ar": "لأن العازل التالف عيبك، والحزام المهترئ عيبهم."
+                "ar": "لأن العازل التالف مسؤوليتك، والحزام المهترئ مسؤوليتهم."
             },
             {
                 "who": "A",

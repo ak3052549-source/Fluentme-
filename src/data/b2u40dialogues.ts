@@ -82,7 +82,7 @@ export const B2U40_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Can you quantify it by Friday?",
-                "ar": "هل يمكنك تحديده كميًا بحلول الجمعة؟"
+                "ar": "هل يمكنك تحديده كميًا بحلول يوم الجمعة؟"
             },
             {
                 "who": "B",

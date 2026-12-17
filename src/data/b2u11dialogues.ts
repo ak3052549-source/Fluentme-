@@ -87,7 +87,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Put both versions of the proposal in writing and I will take them to my manager.",
-                "ar": "اكتب نسختي الاقتراح وأنا آخذهما إلى مديري."
+                "ar": "اكتب نسختَي الاقتراح وأنا آخذهما إلى مديري."
             },
             {
                 "who": "B",

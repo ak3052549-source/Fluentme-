@@ -11,7 +11,7 @@ export const B2U35_DIALOGUES = [
             {
                 "who": "A",
                 "en": "We get together on Friday, and there are nine of us.",
-                "ar": "نجتمع الجمعة، ونحن تسعة."
+                "ar": "نجتمع يوم الجمعة، ونحن تسعة."
             },
             {
                 "who": "B",

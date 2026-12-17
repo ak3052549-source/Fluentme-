@@ -126,7 +126,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Fifty-one. Four of them are children under five, two are homeless tonight for the first time, and one family was displaced from the village on Tuesday.",
-                "ar": "واحد وخمسون. أربعة منهم أطفال دون الخامسة، واثنان بلا مأوى الليلة لأول مرة، وأسرة نزحت من القرية الثلاثاء."
+                "ar": "واحد وخمسون. أربعة منهم أطفال دون الخامسة، واثنان بلا مأوى الليلة لأول مرة، وأسرة نزحت من القرية يوم الثلاثاء."
             },
             {
                 "who": "A",

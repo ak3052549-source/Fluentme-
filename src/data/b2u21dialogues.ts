@@ -72,7 +72,7 @@ export const B2U21_DIALOGUES = [
             {
                 "who": "A",
                 "en": "So the office knew on Wednesday and the country knew on Friday.",
-                "ar": "إذن عرف المكتب الأربعاء وعرف البلد الجمعة."
+                "ar": "إذن عرف المكتب يوم الأربعاء وعرف البلد يوم الجمعة."
             },
             {
                 "who": "B",

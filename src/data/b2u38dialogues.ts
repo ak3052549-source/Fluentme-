@@ -270,7 +270,7 @@ export const B2U38_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The wildlife is also the reason nobody brought a radio.",
-                "ar": "الكائنات البرية أيضًا سبب عدم إحضار أحد مذياعًا."
+                "ar": "الكائنات البرية أيضًا سبب ألّا يُحضر أحد مذياعًا."
             },
             {
                 "who": "A",
