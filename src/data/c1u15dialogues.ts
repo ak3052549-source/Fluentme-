@@ -318,7 +318,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I will talk it through with both teams and bring it back here.",
-                "ar": "سأستعرضه بالكلام مع الفريقين وأعيده إلى هنا."
+                "ar": "سأناقشه بالتفصيل مع الفريقين وأعيده إلى هنا."
             },
             {
                 "who": "B",
