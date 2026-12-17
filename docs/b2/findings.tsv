@@ -126,7 +126,7 @@ seventh-arabic	D102.5	1. Gender: D102.5 "قلها بوضوح إذن" (B to A) �
 seventh-arabic	D102.10	2. Weekday: D102.10 "كل أحد" → "كل يوم أحد"; D102.11 "ساعات إضافية الاثنين" → "يوم الاثنين"; D102.12 "إذن الاثنين لي" → "يوم الاثنين".	closed-inferred		1	now: كل يوم أحد
 seventh-arabic	D102.12	3. Drift: C7 flexibility "استعداد لتغيير الخطط" / D102.12 "مرونة"; C11 shift "فترة عمل، وقد تكون ليلية" / D102.2 "وردية ليلية"; C18 resolution "قرار يُنهي خلافً	verified	d06a9beb	1	now: مرونة
 seventh-arabic	D103.1	5. D103.1 "آسفة على الطرق المتأخر" — المتأخر agrees with nothing → "آسفة على الطرق في هذا الوقت المتأخر".	clean-verdict		1	
-seventh-arabic	D105.1	1. Gender: D105.1 "انظري إلى هذه" — A (woman) to B (man) → "انظر إلى هذه".	open		1	
+seventh-arabic	D105.1	1. Gender: D105.1 "انظري إلى هذه" — A (woman) to B (man) → "انظر إلى هذه".	refused		1	refused: B is a woman in this dialogue, so the feminine address is right
 seventh-arabic	D105.14	2. Drift: C22 aspiration "تطلّع إلى هدف بعيد" / D105.14 "الطموح كان طموحك", D107.8 "طموحي".	verified	d06a9beb	1	now: الطموح كان طموحك
 seventh-arabic	D105.10	3. Subject: C19 and D105.10 "شعرنا أن تلك الهزيمة نهاية العالم" — the English subject is the defeat → "بدت تلك الهزيمة نهاية العالم".	open		1	
 seventh-arabic	D106.11	4. Weekday: D106.11 and C12 "كل سبت" → "كل يوم سبت"; D107.15 "كل ثلاثاء" → "كل يوم ثلاثاء".	closed-inferred		1	now: كل يوم سبت
@@ -139,12 +139,12 @@ seventh-arabic	D111.2	3. Drift: C2 output "حصيلة العمل" / D111.2 "إن
 seventh-arabic	D111.10	4. Sense: C15 backup "نسخة أو خطة احتياطية", but D111.10 "لا يوجد بديل عني" means a stand-in → add "أو شخص يقوم مقامك".	closed-inferred		1	now: I do, but there is no backup for me while I supervise the new starters. | أراجعها، لكن لا توجد خطة احتياطية لي حين أشرف 
 seventh-arabic	D115.16	1. Gender: D115.16 "ضعني هناك" (B to A) → "ضعيني"; D115.20 "أرسل النسخة النهائية" → "أرسلي"; D116.20 "أعطهم كيسين ... وضعهم" → "أعطيهم ... وضعيهم".	closed-inferred		1	now: ضعيني
 seventh-arabic	D115.5	2. D115.5 "لنصف الساعة الأخير" — الساعة is feminine → "لنصف الساعة الأخيرة".	verified	cbce7204	1	now: لنصف الساعة الأخيرة
-seventh-arabic	D116.19	3. D116.19 "الملجأ الذي أُعطوه إياه" doubles the object → "الملجأ الذي أُعطوه".	open		1	
+seventh-arabic	D116.19	3. D116.19 "الملجأ الذي أُعطوه إياه" doubles the object → "الملجأ الذي أُعطوه".	closed-inferred		1	now: الملجأ الذي أُعطوه
 seventh-arabic	D114.5	4. Drift: C18 supply "يورّد" / D114.5 "المجلس يوفّر القاعة والجمعية توفّر الطعام".	closed-inferred		1	now: المجلس يوفّر القاعة والجمعية توفّر الطعام
 seventh-arabic	D117.8	1. Gender: D117.8 "انقل الكشك إلى الغرفة الخلفية" (B to A) → "انقلي".	closed-inferred		1	now: انقلي
 seventh-arabic	D117.16	2. Drift inside one card: C30 is "تقديم الطعام" at D117.16 and D119.19 but "التموين" at D119.4 → keep "تقديم الطعام" in both.	verified	c8ad75d6	1	now: تقديم الطعام
 seventh-arabic	D117.18	3. Drift: C27 permit "يسمح" / D117.18 "الترخيص لا يغطي" — the noun is never taught.	closed-inferred		1	now: الترخيص لا يغطي
-seventh-arabic	D119.15	4. Weekday: D119.15 "يكون السبت الأول" → "يوم السبت الأول".	open		1	
+seventh-arabic	D119.15	4. Weekday: D119.15 "يكون السبت الأول" → "يوم السبت الأول".	closed-inferred		1	now: يوم السبت الأول
 seventh-arabic	D121.2	1. Gender, whole dialogue: D121 is cast against the Arabic. A is a woman speaking to B, a man: D121.2 "ابدئي بما يتغيّر لهم", D121.4 "قولي من يتصلون به", D121.1	closed-inferred		1	now: Then start with what changes for them, not with the process. | إذن ابدأ بما يتغيّر لهم، لا بالإجراء.
 seventh-arabic	D122.21	2. Gender: D122.21 "أرسله إليّ قبل الجمعة" — C (woman) to A (woman) → "أرسليه".	closed-inferred		1	now: أرسليه
 seventh-arabic	D124.13	1. Gender: D124.13 "سمّه فيصغر" (B to A) → "سمّيه فيصغر".	closed-inferred		1	now: سمّيه فيصغر
@@ -155,7 +155,7 @@ seventh-arabic	D126.16	2. Wrong Arabic: D126.16 "اكتب نسختي الاقت�
 seventh-arabic	D126.9	3. Drift: C19 settle "يسوّي" but D126.9 "ونسدد الباقي عند التسليم"; C20 withdrawal "انسحاب" but D127.18 "بلا تراجع بعد التوقيع".	closed-inferred		1	now: Twenty per cent, and we settle the rest on delivery. | عشرون في المئة، ونسوّي الباقي عند التسليم.
 seventh-arabic	D130.18	1. Gender: D130 B, a man, to C, a woman: D130.18 "أرسله. وأوقف البطاقة" → "أرسليه. وأوقفي البطاقة"; D130.20 "أوقفها" → "أوقفيها". D131.22 "إذن افتح الحساب" → "ا	closed-inferred		1	now: أرسليه. وأوقفي البطاقة
 seventh-arabic	D129.15	2. Agreement: D129.15 "هذه الرفاهية الوحيدة التي أبقيته" — the clause must agree with الرفاهية → "التي أبقيتها".	verified	e90d49a3	1	now: التي أبقيتها
-seventh-arabic	D130.1	3. Wrong Arabic: D130.1 "كيف أساعد؟" — the verb needs its object → "كيف أساعدك؟".	open		1	
+seventh-arabic	D130.1	3. Wrong Arabic: D130.1 "كيف أساعد؟" — the verb needs its object → "كيف أساعدك؟".	closed-inferred		1	now: كيف أساعدك؟
 seventh-arabic	D129.11	4. Drift: C21 economical "موفّر" but D129.11 "وهو أكثر اقتصادًا", the economy card's word; C22 wasteful "مُسرِف" but D129.12 "المُهدر".	closed-inferred		1	now: وهو أكثر اقتصادًا
 seventh-arabic	D133.3	1. Gender: D133.3 "إذن أرني أين ستقف البضاعة" — C is a woman speaking to A, a woman → "إذن أريني أين ستقف البضاعة".	closed-inferred		1	now: Then show me where the stock will stand. | إذن أريني أين سيقف المخزون.
 seventh-arabic	D132.15	2. Drift: C5 competitor and C6 rival are both "منافس", twice in one line at D132.15: "والمنافس عند الناصية، ذلك المنافس الموجود هناك" → give the rival its own w	open		1	
@@ -210,15 +210,15 @@ seventh-arabic	D193.2	1. Weekday: bare weekdays at D193.2 "نزحت من الق�
 seventh-arabic	D193.2	2. Drift: C11 displace "يشرّد" but D193.2 "وأسرة نزحت من القرية" uses نزح, a different act → "وأسرتان شُرّدتا من القرية" or gloss displace as "يشرّد أو ينزح".	closed-inferred		1	now: وأسرة نزحت من القرية
 seventh-arabic	D193.5	3. Drift: C8 refuge "ملاذ" but D193.5 says "ونسمّيها ملجأ لليلة" — ملجأ is the shelter word, so refuge and shelter share one word.	open		1	
 seventh-arabic	D195.2	1. Gender: D195.2 "صفها، وصف الظرف: أي عربة وأي رف" — B is a man speaking to A, a woman → "صفيها، وصفي الظرف".	closed-inferred		1	now: صفيها، وصفي الظرف
-seventh-arabic	D196.17	2. Agreement: D196.17 "كنت أخرق مع القفل" — A is a woman → "كنت خرقاء مع القفل". D196.18 "كل الناس أخرق مع قفل في منتصف الليل" → "كل الناس خرقاء مع قفل".	open		1	
+seventh-arabic	D196.17	2. Agreement: D196.17 "كنت أخرق مع القفل" — A is a woman → "كنت خرقاء مع القفل". D196.18 "كل الناس أخرق مع قفل في منتصف الليل" → "كل الناس خرقاء مع قفل".	closed-inferred		1	now: كنت خرقاء مع القفل
 seventh-arabic	D197.8	3. Subject: D197.8 "تريدين أن تعرفي كيف ضاع" makes the woman the one who wants to know; the English subject is the form → "تريد أن تعرف كيف ضاع، والناس يكذبون ف	closed-inferred		1	now: It wants to know how it was lost, and people lie in that line. | تريد أن تعرف كيف ضاع، والناس يكذبون في ذلك السطر.
 seventh-arabic	D198.10	1. Gender: D198.10 "رغيف واحد ليس خبزًا لعشرة، فاشترِ ثلاثة" — B is a man speaking to A, a woman → "فاشتري ثلاثة".	closed-inferred		1	now: فاشتري ثلاثة
 seventh-arabic	D198.1	2. Weekday: D198.1 "نجتمع الجمعة", D198.12 "كلّف بالمهام قبل الجمعة", D198.20 "والغد ليس الجمعة" → add يوم to each. Those are the only findings; the rest of the	open		1	
-seventh-arabic	D201.17	1. Weekday: D201.17 "إذن تعال إلى اجتماع الخميس" → "اجتماع يوم الخميس".	open		1	
+seventh-arabic	D201.17	1. Weekday: D201.17 "إذن تعال إلى اجتماع الخميس" → "اجتماع يوم الخميس".	closed-inferred		1	now: اجتماع يوم الخميس
 seventh-arabic	D201.13	2. Wrong word: D201.13 "الحارس يتفقد في الحادية عشرة وفي الرابعة، وهذا ليس تفقدًا" — the noun for a patrol is دورية, not the masdar → "وهذه ليست دورية". Nothing	open		1	
 seventh-arabic	D204.4	1. Gender: D204.4 "أرني المقارنة التي أعددتها" — B is a man speaking to A, a woman → "أريني المقارنة".	closed-inferred		1	now: أريني المقارنة
 seventh-arabic	D204.15	2. Wrong word: C25 assessor is glossed "المقيم", which reads as the resident, and D204.15 and D205.19 use the same word → "المُقدِّر" or "خبير التقدير".	open		1	
-seventh-arabic	D205.20	3. Weekday: D205.20 "يأتي المقيم الخميس" → "يأتي المقيم يوم الخميس".	open		1	
+seventh-arabic	D205.20	3. Weekday: D205.20 "يأتي المقيم الخميس" → "يأتي المقيم يوم الخميس".	closed-inferred		1	now: يأتي المقيم يوم الخميس
 seventh-arabic	D207.20	1. Gender: D207.20 "وأعطهم التعليمات مرة واحدة في المحطة" — B is a man speaking to A, a woman → "وأعطيهم التعليمات".	closed-inferred		1	now: وأعطيهم التعليمات
 seventh-arabic	D208.15	2. Weekday: C5 "توقّع السبت تغيّر مرتين" → "توقّع يوم السبت"; D208.15 "والدرب موحل منذ الخميس" → "منذ يوم الخميس".	closed-inferred		1	now: والدرب موحل منذ الخميس
 seventh-arabic	D209.8	3. Wrong Arabic: D209.8 "الكائنات البرية أيضًا سبب عدم إحضار أحد مذياعًا" — a masdar cannot take that object → "سبب ألا يحضر أحد مذياعًا".	open		1	
@@ -288,7 +288,7 @@ eighth-arabic-a-batch1	D102.5	1. Gender: D102.5 "قلها بوضوح إذن" (B 
 eighth-arabic-a-batch1	D102.10	2. Weekday: D102.10 "كل أحد" → "كل يوم أحد"; D102.11 "ساعات إضافية الاثنين" → "يوم الاثنين"; D102.12 "إذن الاثنين لي" → "يوم الاثنين".	closed-inferred		1	now: كل يوم أحد
 eighth-arabic-a-batch1	D102.12	3. Drift: C7 flexibility "استعداد لتغيير الخطط" / D102.12 "مرونة"; C11 shift "فترة عمل، وقد تكون ليلية" / D102.2 "وردية ليلية"; C18 resolution "قرار يُنهي خلافً	verified	d06a9beb	1	now: مرونة
 eighth-arabic-a-batch1	D103.1	5. D103.1 "آسفة على الطرق المتأخر" — المتأخر agrees with nothing → "آسفة على الطرق في هذا الوقت المتأخر".	clean-verdict		1	
-eighth-arabic-a-batch1	D105.1	1. Gender: D105.1 "انظري إلى هذه" — A (woman) to B (man) → "انظر إلى هذه".	open		1	
+eighth-arabic-a-batch1	D105.1	1. Gender: D105.1 "انظري إلى هذه" — A (woman) to B (man) → "انظر إلى هذه".	refused		1	refused: B is a woman in this dialogue, so the feminine address is right
 eighth-arabic-a-batch1	D105.14	2. Drift: C22 aspiration "تطلّع إلى هدف بعيد" / D105.14 "الطموح كان طموحك", D107.8 "طموحي".	verified	d06a9beb	1	now: الطموح كان طموحك
 eighth-arabic-a-batch1	D105.10	3. Subject: C19 and D105.10 "شعرنا أن تلك الهزيمة نهاية العالم" — the English subject is the defeat → "بدت تلك الهزيمة نهاية العالم".	open		1	
 eighth-arabic-a-batch1	D106.11	4. Weekday: D106.11 and C12 "كل سبت" → "كل يوم سبت"; D107.15 "كل ثلاثاء" → "كل يوم ثلاثاء".	closed-inferred		1	now: كل يوم سبت
@@ -301,12 +301,12 @@ eighth-arabic-a-batch1	D111.2	3. Drift: C2 output "حصيلة العمل" / D111
 eighth-arabic-a-batch1	D111.10	4. Sense: C15 backup "نسخة أو خطة احتياطية", but D111.10 "لا يوجد بديل عني" means a stand-in → add "أو شخص يقوم مقامك".	closed-inferred		1	now: I do, but there is no backup for me while I supervise the new starters. | أراجعها، لكن لا توجد خطة احتياطية لي حين أشرف 
 eighth-arabic-a-batch1	D115.16	1. Gender: D115.16 "ضعني هناك" (B to A) → "ضعيني"; D115.20 "أرسل النسخة النهائية" → "أرسلي"; D116.20 "أعطهم كيسين ... وضعهم" → "أعطيهم ... وضعيهم".	closed-inferred		1	now: ضعيني
 eighth-arabic-a-batch1	D115.5	2. D115.5 "لنصف الساعة الأخير" — الساعة is feminine → "لنصف الساعة الأخيرة".	verified	cbce7204	1	now: لنصف الساعة الأخيرة
-eighth-arabic-a-batch1	D116.19	3. D116.19 "الملجأ الذي أُعطوه إياه" doubles the object → "الملجأ الذي أُعطوه".	open		1	
+eighth-arabic-a-batch1	D116.19	3. D116.19 "الملجأ الذي أُعطوه إياه" doubles the object → "الملجأ الذي أُعطوه".	closed-inferred		1	now: الملجأ الذي أُعطوه
 eighth-arabic-a-batch1	D114.5	4. Drift: C18 supply "يورّد" / D114.5 "المجلس يوفّر القاعة والجمعية توفّر الطعام".	closed-inferred		1	now: المجلس يوفّر القاعة والجمعية توفّر الطعام
 eighth-arabic-a-batch1	D117.8	1. Gender: D117.8 "انقل الكشك إلى الغرفة الخلفية" (B to A) → "انقلي".	closed-inferred		1	now: انقلي
 eighth-arabic-a-batch1	D117.16	2. Drift inside one card: C30 is "تقديم الطعام" at D117.16 and D119.19 but "التموين" at D119.4 → keep "تقديم الطعام" in both.	verified	c8ad75d6	1	now: تقديم الطعام
 eighth-arabic-a-batch1	D117.18	3. Drift: C27 permit "يسمح" / D117.18 "الترخيص لا يغطي" — the noun is never taught.	closed-inferred		1	now: الترخيص لا يغطي
-eighth-arabic-a-batch1	D119.15	4. Weekday: D119.15 "يكون السبت الأول" → "يوم السبت الأول".	open		1	
+eighth-arabic-a-batch1	D119.15	4. Weekday: D119.15 "يكون السبت الأول" → "يوم السبت الأول".	closed-inferred		1	now: يوم السبت الأول
 eighth-arabic-a-batch1	D121.2	1. Gender, whole dialogue: D121 is cast against the Arabic. A is a woman speaking to B, a man: D121.2 "ابدئي بما يتغيّر لهم", D121.4 "قولي من يتصلون به", D121.1	closed-inferred		1	now: Then start with what changes for them, not with the process. | إذن ابدأ بما يتغيّر لهم، لا بالإجراء.
 eighth-arabic-a-batch1	D122.21	2. Gender: D122.21 "أرسله إليّ قبل الجمعة" — C (woman) to A (woman) → "أرسليه".	closed-inferred		1	now: أرسليه
 eighth-arabic-a-batch1	D124.13	1. Gender: D124.13 "سمّه فيصغر" (B to A) → "سمّيه فيصغر".	closed-inferred		1	now: سمّيه فيصغر
@@ -317,7 +317,7 @@ eighth-arabic-a-batch2	D126.16	2. Wrong Arabic: D126.16 "اكتب نسختي ا�
 eighth-arabic-a-batch2	D126.9	3. Drift: C19 settle "يسوّي" but D126.9 "ونسدد الباقي عند التسليم"; C20 withdrawal "انسحاب" but D127.18 "بلا تراجع بعد التوقيع".	closed-inferred		1	now: Twenty per cent, and we settle the rest on delivery. | عشرون في المئة، ونسوّي الباقي عند التسليم.
 eighth-arabic-a-batch2	D130.18	1. Gender: D130 B, a man, to C, a woman: D130.18 "أرسله. وأوقف البطاقة" → "أرسليه. وأوقفي البطاقة"; D130.20 "أوقفها" → "أوقفيها". D131.22 "إذن افتح الحساب" → "ا	closed-inferred		1	now: أرسليه. وأوقفي البطاقة
 eighth-arabic-a-batch2	D129.15	2. Agreement: D129.15 "هذه الرفاهية الوحيدة التي أبقيته" — the clause must agree with الرفاهية → "التي أبقيتها".	verified	e90d49a3	1	now: التي أبقيتها
-eighth-arabic-a-batch2	D130.1	3. Wrong Arabic: D130.1 "كيف أساعد؟" — the verb needs its object → "كيف أساعدك؟".	open		1	
+eighth-arabic-a-batch2	D130.1	3. Wrong Arabic: D130.1 "كيف أساعد؟" — the verb needs its object → "كيف أساعدك؟".	closed-inferred		1	now: كيف أساعدك؟
 eighth-arabic-a-batch2	D129.11	4. Drift: C21 economical "موفّر" but D129.11 "وهو أكثر اقتصادًا", the economy card's word; C22 wasteful "مُسرِف" but D129.12 "المُهدر".	closed-inferred		1	now: وهو أكثر اقتصادًا
 eighth-arabic-a-batch2	D133.3	1. Gender: D133.3 "إذن أرني أين ستقف البضاعة" — C is a woman speaking to A, a woman → "إذن أريني أين ستقف البضاعة".	closed-inferred		1	now: Then show me where the stock will stand. | إذن أريني أين سيقف المخزون.
 eighth-arabic-a-batch2	D132.15	2. Drift: C5 competitor and C6 rival are both "منافس", twice in one line at D132.15: "والمنافس عند الناصية، ذلك المنافس الموجود هناك" → give the rival its own w	open		1	
@@ -372,22 +372,22 @@ eighth-arabic-a-batch4	D193.2	1. Weekday: bare weekdays at D193.2 "نزحت من
 eighth-arabic-a-batch4	D193.2	2. Drift: C11 displace "يشرّد" but D193.2 "وأسرة نزحت من القرية" uses نزح, a different act → "وأسرتان شُرّدتا من القرية" or gloss displace as "يشرّد أو ينزح".	closed-inferred		1	now: وأسرة نزحت من القرية
 eighth-arabic-a-batch4	D193.5	3. Drift: C8 refuge "ملاذ" but D193.5 says "ونسمّيها ملجأ لليلة" — ملجأ is the shelter word, so refuge and shelter share one word.	open		1	
 eighth-arabic-a-batch4	D195.2	1. Gender: D195.2 "صفها، وصف الظرف: أي عربة وأي رف" — B is a man speaking to A, a woman → "صفيها، وصفي الظرف".	closed-inferred		1	now: صفيها، وصفي الظرف
-eighth-arabic-a-batch4	D196.17	2. Agreement: D196.17 "كنت أخرق مع القفل" — A is a woman → "كنت خرقاء مع القفل". D196.18 "كل الناس أخرق مع قفل في منتصف الليل" → "كل الناس خرقاء مع قفل".	open		1	
+eighth-arabic-a-batch4	D196.17	2. Agreement: D196.17 "كنت أخرق مع القفل" — A is a woman → "كنت خرقاء مع القفل". D196.18 "كل الناس أخرق مع قفل في منتصف الليل" → "كل الناس خرقاء مع قفل".	closed-inferred		1	now: كنت خرقاء مع القفل
 eighth-arabic-a-batch4	D197.8	3. Subject: D197.8 "تريدين أن تعرفي كيف ضاع" makes the woman the one who wants to know; the English subject is the form → "تريد أن تعرف كيف ضاع، والناس يكذبون ف	closed-inferred		1	now: It wants to know how it was lost, and people lie in that line. | تريد أن تعرف كيف ضاع، والناس يكذبون في ذلك السطر.
 eighth-arabic-a-batch4	D198.10	1. Gender: D198.10 "رغيف واحد ليس خبزًا لعشرة، فاشترِ ثلاثة" — B is a man speaking to A, a woman → "فاشتري ثلاثة".	closed-inferred		1	now: فاشتري ثلاثة
 eighth-arabic-a-batch4	D198.1	2. Weekday: D198.1 "نجتمع الجمعة", D198.12 "كلّف بالمهام قبل الجمعة", D198.20 "والغد ليس الجمعة" → add يوم to each. Those are the only findings; the rest of the	open		1	
-eighth-arabic-a-batch4	D201.17	1. Weekday: D201.17 "إذن تعال إلى اجتماع الخميس" → "اجتماع يوم الخميس".	open		1	
+eighth-arabic-a-batch4	D201.17	1. Weekday: D201.17 "إذن تعال إلى اجتماع الخميس" → "اجتماع يوم الخميس".	closed-inferred		1	now: اجتماع يوم الخميس
 eighth-arabic-a-batch4	D201.13	2. Wrong word: D201.13 "الحارس يتفقد في الحادية عشرة وفي الرابعة، وهذا ليس تفقدًا" — the noun for a patrol is دورية, not the masdar → "وهذه ليست دورية". Nothing	open		1	
 eighth-arabic-a-batch4	D204.4	1. Gender: D204.4 "أرني المقارنة التي أعددتها" — B is a man speaking to A, a woman → "أريني المقارنة".	closed-inferred		1	now: أريني المقارنة
 eighth-arabic-a-batch4	D204.15	2. Wrong word: C25 assessor is glossed "المقيم", which reads as the resident, and D204.15 and D205.19 use the same word → "المُقدِّر" or "خبير التقدير".	open		1	
-eighth-arabic-a-batch4	D205.20	3. Weekday: D205.20 "يأتي المقيم الخميس" → "يأتي المقيم يوم الخميس".	open		1	
+eighth-arabic-a-batch4	D205.20	3. Weekday: D205.20 "يأتي المقيم الخميس" → "يأتي المقيم يوم الخميس".	closed-inferred		1	now: يأتي المقيم يوم الخميس
 eighth-arabic-a-batch4	D207.20	1. Gender: D207.20 "وأعطهم التعليمات مرة واحدة في المحطة" — B is a man speaking to A, a woman → "وأعطيهم التعليمات".	closed-inferred		1	now: وأعطيهم التعليمات
 eighth-arabic-a-batch4	D208.15	2. Weekday: C5 "توقّع السبت تغيّر مرتين" → "توقّع يوم السبت"; D208.15 "والدرب موحل منذ الخميس" → "منذ يوم الخميس".	closed-inferred		1	now: والدرب موحل منذ الخميس
 eighth-arabic-a-batch4	D209.8	3. Wrong Arabic: D209.8 "الكائنات البرية أيضًا سبب عدم إحضار أحد مذياعًا" — a masdar cannot take that object → "سبب ألا يحضر أحد مذياعًا".	open		1	
 eighth-arabic-a-batch4	D213.15	1. Weekday: D213.15 "هل يمكنك تحديده كميًا بحلول الجمعة" → "بحلول يوم الجمعة"; D214.12 "يغيّر الخطة الثلاثاء ويقول ذلك الأربعاء" → "يوم الثلاثاء ... يوم الأربعا	open		1	
 eighth-arabic-a	D97.10	1. D97.10 «لن أستبعد الرسالة بناءً على ذلك وحده» — card 25 dismiss is glossed يرفض من دون نظر كافٍ, but the line uses استبعد, the verb card 34 gives for rule ou	closed-inferred		1	now: It's a useful clue, but I wouldn't dismiss the email based on that alone. | إنها قرينة مفيدة، لكنني لن أرفض الرسالة بناء
 eighth-arabic-a	D97.4	2. D97.4 «يمكنني التحقّق من الأمر» (also D97.14) — card 15 investigate is يتحرّى, which the unit never uses. Write «يمكنني التحرّي في الأمر».	closed-inferred		1	now: يمكنني التحرّي في الأمر
-eighth-arabic-a	D101.13	1. D101.13 «آسف» — speaker A is a woman. Write «آسفة».	open		1	
+eighth-arabic-a	D101.13	1. D101.13 «آسف» — speaker A is a woman. Write «آسفة».	verified	201b41bb	1	now: fixed in this slice
 eighth-arabic-a	D100.7	2. Card 20 gloss «ينفذ إلى» against its own example «تصل إلى خزانة التخزين» and D100.7 «الخزانة التي تصل إليها» — access is never ينفذ. Write the gloss «يصل إلى	closed-inferred		1	now: الخزانة التي تصل إليها
 eighth-arabic-a	D100.9	3. Card 28 example «قدّمت العقد الموقّع» against gloss «يسلّم مستندًا» and D100.9/D100.10 «سلّم / سلّمت» — the card's example teaches another verb. Write «سلّمت	closed-inferred		1	now: I will ask someone to look at it this week. Please submit the form today so it is logged. | سأطلب من أحدهم فحصه هذا الأس
 eighth-arabic-a	D104.8	1. D104.8 «ما الذي تستطيع تحمّله؟» — B, a man, is asking A, a woman; masculine. Write «ما الذي تستطيعين تحمّله؟».	verified	0689e922	1	now: ما الذي تستطيعين تحمّله؟
@@ -398,10 +398,10 @@ eighth-arabic-a	D107.10	2. D107.10 «انتهيت في مستشفى» — card 3
 eighth-arabic-a	D110.13	1. D110.13 «اقرأه الليلة، وراجع المكتب» — A, a woman, is answering C, a woman; both imperatives are masculine. Write «اقرئيه الليلة، وراجعي المكتب».	verified	cbce7204	1	now: اقرئيه الليلة، وراجعي المكتب
 eighth-arabic-a	D110.19	2. D110.19 «إن حضرت وكنت كفؤًا في الكتابة» — same woman addressed, masculine. Write «كفؤة».	verified	cbce7204	1	now: كفؤة
 eighth-arabic-a	D108.1	3. D108.1 «أريد التسجيل في دورة الإنجليزية المسائية» — card 34 sign up is يحجز مقعده في دورة. Write «أريد أن أحجز مقعدي في دورة الإنجليزية المسائية».	verified	cbce7204	1	now: أريد أن أحجز مقعدي في دورة الإنجليزية المسائية
-eighth-arabic-a	D111.5	1. D111.5 «موافق» — speaker A is a woman. Write «موافقة».	open		1	
+eighth-arabic-a	D111.5	1. D111.5 «موافق» — speaker A is a woman. Write «موافقة».	verified	0689e922	1	now: موافقة
 eighth-arabic-a	D112.3	2. D112.3 «سأل مديري إن كان الجمعة ممكنًا» — الجمعة is feminine, and D112.4 has it right. Write «إن كانت الجمعة ممكنة».	verified	cbce7204	1	now: إن كانت الجمعة ممكنة
 eighth-arabic-a	D111.2	3. D111.2 «انخفض إنتاجنا إلى النصف» — card 2 output is حصيلة العمل. Write «انخفضت حصيلة عملنا إلى النصف».	closed-inferred		1	now: انخفضت حصيلة عملنا إلى النصف
-eighth-arabic-a	D115.7	1. D115.7 «موافق» — speaker A is a woman. Write «موافقة».	open		1	
+eighth-arabic-a	D115.7	1. D115.7 «موافق» — speaker A is a woman. Write «موافقة».	verified	201b41bb	1	now: fixed in this slice
 eighth-arabic-a	D115.5	2. D115.5 «لنصف الساعة الأخير» — الساعة is feminine. Write «لنصف الساعة الأخيرة».	verified	cbce7204	1	now: لنصف الساعة الأخيرة
 eighth-arabic-a	D119.4	1. D119.4 «التموين يغادر في العاشرة» — card 30 catering is تقديم الطعام, used so at D117.16 and D119.19. Write «تقديم الطعام يغادر في العاشرة».	verified	c8ad75d6	1	now: تقديم الطعام يغادر في العاشرة
 eighth-arabic-a	D117.12	2. D117.12 «من اطّلع على التوقيت؟» — card 25 brief is the noun موجز; the verb sense is untaught. Write the card «يوجز / يُطلع».	closed-inferred		1	now: Who is briefed on the timing? | من أُحيط علمًا بالتوقيت؟
@@ -491,9 +491,9 @@ eighth-arabic-b	D105.14	- c22 / D105.14 and D107.8 aspiration: gloss تطلّع 
 eighth-arabic-b	D107.10	- c26 / D107.10 impulse: gloss اندفاع مفاجئ, line reads "بسبب عمل صيفي واحد أخذته بدافع اللحظة" → "أخذته باندفاع".	open		1	
 eighth-arabic-b	D108.1	- c34 / D108.1 and D109.2 sign up: gloss يحجز مقعده في دورة, lines read "أريد التسجيل في دورة الإنجليزية المسائية" and "سجّلت في سبتمبر" → gloss "يسجّل في دورة"	closed-inferred		1	now: I would like to sign up for the evening English course that starts in October. | أريد أن أحجز مقعدي في دورة الإنجليزية ا
 eighth-arabic-b	D109.19	- c29 / D109.19 and D110.13 consult: gloss يستشير مرجعًا, lines read "راجع الدليل بعدها" and "راجع المكتب إن كان غير واضح" → "استشر الدليل".	open		1	
-eighth-arabic-b	D108.12	- D108.12: "تفضّل" said by B to A, a woman → "تفضّلي".	open		1	
+eighth-arabic-b	D108.12	- D108.12: "تفضّل" said by B to A, a woman → "تفضّلي".	verified	201b41bb	1	now: fixed in this slice
 eighth-arabic-b	D110.13	- D110.13: "اقرأه الليلة، وراجع المكتب" said by A to C, a woman → "اقرئيه الليلة، وراجعي المكتب".	verified	cbce7204	1	now: اقرئيه الليلة، وراجعي المكتب
-eighth-arabic-b	D111.5	- D111.5: A is a woman and says "موافق" → "موافقة".	open		1	
+eighth-arabic-b	D111.5	- D111.5: A is a woman and says "موافق" → "موافقة".	verified	0689e922	1	now: موافقة
 eighth-arabic-b	D111.2	- c2 / D111.2 output: gloss حصيلة العمل, line reads "انخفض إنتاجنا إلى النصف" → "انخفضت حصيلة عملنا إلى النصف".	closed-inferred		1	now: انخفضت حصيلة عملنا إلى النصف
 eighth-arabic-b	D112.5	- c12 / D112.5 and D112.6 projection: gloss حساب لما سيحدث لاحقًا, lines read "ما تقديرك؟" and "تقديري أننا ننتهي" → gloss "تقدير".	verified	d06a9beb	1	now: تقدير
 eighth-arabic-b	D111.10	- c15 / D111.10 backup: gloss نسخة أو خطة احتياطية, line reads "لا يوجد بديل عني" → "لا توجد خطة احتياطية لي".	closed-inferred		1	now: لا توجد خطة احتياطية لي
@@ -801,7 +801,7 @@ fifth-arabic	D96.16	- b2u1 D96.16 "ومدرّسكم هناك بالفعل" - plu
 fifth-arabic	D104.18	- b2u3 D104.18 "آخر مرة طرحت فيها أمرًا، انتهت فجأة بصفق باب." - "بصفق باب" is not a phrase. Write: "انتهت فجأة بصفقة باب" (or "بإغلاق الباب بقوة").	open		1	
 fifth-arabic	D108.20	- b2u5 card 2 outcome glossed "حصيلة الأمر", but D108.20 and D110.22 both say النتيجة. One term, one word: either the gloss or the two lines.	closed-inferred		1	now: Good. You will get an email when we process it, and the outcome within a week. | جيد. ستصلك رسالة عندما نعالج الطلب، وال
 fifth-arabic	D108.5	- b2u5 D108.5 "كل متقدّم" against card 21 "مقدّم الطلب" - two forms of one term in one unit.	closed-inferred		1	now: I read them. They say the office requires that every applicant submit two documents. | قرأتها. تقول إن المكتب يشترط أن ي
-fifth-arabic	D116.19	- b2u7 D116.19 "والملجأ الذي أُعطوه بلا تدفئة" - the relative clause has lost its object. Write: "والملجأ الذي أُعطوه إياه بلا تدفئة".	closed-inferred		1	now: والملجأ الذي أُعطوه إياه بلا تدفئة
+fifth-arabic	D116.19	- b2u7 D116.19 "والملجأ الذي أُعطوه بلا تدفئة" - the relative clause has lost its object. Write: "والملجأ الذي أُعطوه إياه بلا تدفئة".	verified	201b41bb	1	now: fixed in this slice
 fifth-arabic	D115.9	- minor: D115.9 "دقيق في الوقت" against card 16 "دقيق في الموعد".	closed-inferred		1	now: دقيق في الموعد
 fifth-arabic	D126.10	- b2u11 card 8 gloss "شرط لابد منه", its own example, and D126.10 - لابد without shadda in all three places. Write: "لابدّ".	closed-inferred		1	now: لابدّ
 fifth-arabic	D131.6	- b2u12 D131.6 "الإيجار، وقرض الغسالة، وما أدفعه لأمي في المعاش." - this does not say a contribution made on her behalf. Write: "واشتراك المعاش الذي أدفعه عن أم	open		1	
@@ -871,7 +871,7 @@ third-arabic	D123.9	U10 D123.9 توقف (shadda) — part of the shadda class.	c
 third-arabic	D129.11	U12 D129.11 أقتصد.	closed-inferred		1	now: The more we cook at home, the less the food bill is, and it is more economical than the shop on the corner. | كلما طبخنا
 third-arabic	D97.1	U1: query = استعلام (card 7) vs استفسار (D97.1, card 6 example).	open		1	
 third-arabic	D111.9	U6: review = يدقّق (card 4) vs يفحص (D111.9).	open		1	
-third-arabic	D116.19	U7: shelter ملجأ vs مأوى (D116.19); packet كيس vs عبوة (D116.6/20); hardship ضائقة vs عسر (D116.18).	open		1	
+third-arabic	D116.19	U7: shelter ملجأ vs مأوى (D116.19); packet كيس vs عبوة (D116.6/20); hardship ضائقة vs عسر (D116.18).	verified	201b41bb	1	now: fixed in this slice
 third-arabic	D117.2	U8: amplifier مضخّم صوت vs مكبر الصوت (D117.2).	closed-inferred		1	now: Technical is on it. The amplifier is on, and every slide is loaded. | التقني يعمل على ذلك. مضخّم الصوت يعمل، وكل شريحة ع
 third-arabic	D122.3	U9: successive متعاقب vs متتاليان (D122.3).	open		1	
 third-arabic	D131.6	U12: pension معاش vs المبلغ الشهري (D131.6).	open		1	
@@ -939,7 +939,7 @@ third-arabic	D125.13	- b2u32 card 13 — AR: قال "عار" قبل أن يقو�
 third-arabic	D123.9	b2u10 D123.9 (توقف), b2u12 D131.14 (سأتوقف), b2u13 card 17 (فيتوقف), b2u16 card 12 (لا توقفه), b2u27 card 2 (توقفت), b2u27 card 25 (تتوقفان), b2u27 D174.3 (أتوق	closed-inferred		1	now: The narrative opening is the story of the client who stopped reading the leaflet. I could use the metaphor of a door ins
 third-arabic	D97.1	U1 query: card 7 استعلام vs D97.1 لدي استفسار, card 6 باستفساري → standardise on استعلام.	open		1	
 third-arabic	D111.9	U6 review: card 4 يدقّق vs D111.9 يفحصها → يدقّقها.	open		1	
-third-arabic	D116.19	U7 shelter: card 28 ملجأ vs D116.19 المأوى → الملجأ. packet: card 5 كيس صغير vs D116.6 العبوات / D116.20 عبوتين → كيس/كيسين. hardship: card 24 ضائقة vs D116.18 	open		1	
+third-arabic	D116.19	U7 shelter: card 28 ملجأ vs D116.19 المأوى → الملجأ. packet: card 5 كيس صغير vs D116.6 العبوات / D116.20 عبوتين → كيس/كيسين. hardship: card 24 ضائقة vs D116.18 	verified	201b41bb	1	now: fixed in this slice
 third-arabic	D117.2	U8 amplifier: card 14 مضخّم صوت vs D117.2 مكبر الصوت → مضخّم الصوت.	open		1	
 third-arabic	D122.3	U9 successive: card 27 متعاقب vs D122.3 مديران متتاليان → متعاقبان.	open		1	
 third-arabic	D131.6	U12 pension: card 4 معاش vs D131.6 المبلغ الشهري → المعاش.	open		1	
@@ -1030,7 +1030,7 @@ arabic-review	D203.1	- **b2u36 D203.1**. As written: "اجلس، وسأقول ل
 arabic-review	D203.22	- **b2u36 D203.22**. As written: "إذن انتهى الإحاطة والعمل لم ينته." What is wrong: "الإحاطة" is feminine and the verb is masculine. Corrected: "إذن انتهت الإحا	closed-inferred		1	now: الإحاطة
 arabic-review	D205.3	- **b2u37 D205.3**. As written: "كان الرعد قريبًا حتى دخل الكلب تحت السرير." What is wrong: "قريبًا حتى" has no connector between the adjective and the result; 	closed-inferred		1	now: The thunder was close enough that the dog went under the bed. | كان الرعد قريبًا بما يكفي حتى دخل الكلب تحت السرير.
 arabic-review	D207.2	- **b2u38 D207.2**. As written: "التل هو الذي يجعل الكتيّب شكله قصيرًا." What is wrong: the clause puts "شكله" as the object of "يجعل" while "الكتيّب" is left w	closed-inferred		1	now: الكتيّب
-third-english	D101.13	- MINOR b2u2 D101.13 speaker A: "Anything else in the flat that concerns you?" uses concern = worry you, but card 26 teaches concern = be about a subject. Sugge	closed-inferred		1	now: Sorry. Anything else in the flat you are worried about? | آسف. هل هناك شيء آخر في الشقة يقلقك؟
+third-english	D101.13	- MINOR b2u2 D101.13 speaker A: "Anything else in the flat that concerns you?" uses concern = worry you, but card 26 teaches concern = be about a subject. Sugge	closed-inferred		1	now: Sorry. Anything else in the flat you are worried about? | آسفة. هل هناك شيء آخر في الشقة يقلقك؟
 third-english	D102.10	- b2u3 D102.10 speaker C: "That works if we shift it every Sunday. I seldom have evenings free otherwise." "shift it" uses shift in a sense the card does not te	closed-inferred		1	now: That works if we take turns every Sunday. Otherwise I seldom have a free evening. | هذا يناسبني إن تناوبنا كل يوم أحد. و
 third-english	D102.20	- b2u3 D102.20 speaker C: "Then we all agree to be a little more direct and a little less offended." "less offended" describes a feeling, not a habit of taking 	open		1	
 third-english	D103.4	- b2u3 D103.4 speaker B: "I am not unwilling to change it." Double negative; no speaker says this. Write: "I am happy to change it."	closed-inferred		1	now: I am happy to change it.
@@ -1099,7 +1099,7 @@ fourth-english	D105.14	- b2u4 D105.14: "You were the one with an aspiration to f
 fourth-english	D107.22	- b2u4 D107.22: "And here we are, photographing ourselves at a station, eighteen years later." "at a station" arrives with no setting anywhere in the dialogue. 	open		1	
 fourth-english	D110.23	- b2u5 D110.23: "Now, please file in to the next room in order." "file in to" is not English. Suggest: "Now, please file into the next room in order."	closed-inferred		1	now: Now, please file into the next room in order.
 fourth-english	D110.19	- b2u5 D110.19: "Good, if you attend and if you are competent in writing by March." Repeated "if". Suggest: "Good, if you attend and are competent in writing by	closed-inferred		1	now: Good, if you attend and are competent in writing by March. | جيد، إن حضرت وكنت كفؤة في الكتابة بحلول مارس.
-fourth-english	D108.12	- b2u5 D108.12: "It is affordable if you pay in four instalments". The fee is affordable, not the quote. Suggest: "The fee is affordable if you pay in four inst	closed-inferred		1	now: Here it is. The fee is affordable if you pay in four instalments, but read the clause about refunds. | تفضّل. الرسم في م
+fourth-english	D108.12	- b2u5 D108.12: "It is affordable if you pay in four instalments". The fee is affordable, not the quote. Suggest: "The fee is affordable if you pay in four inst	closed-inferred		1	now: Here it is. The fee is affordable if you pay in four instalments, but read the clause about refunds. | تفضّلي. الرسم في 
 fourth-english	D111.16	- b2u6 D111.16: "Wednesday is optimistic. Thursday is objective." A day cannot be objective, and the card sense does not stretch this far. Suggest: "Wednesday i	closed-inferred		1	now: Wednesday is the optimistic answer. Thursday is the objective one. | الأربعاء هو الجواب المتفائل. والخميس هو الجواب المو
 fourth-english	D114.5	- b2u7 D114.5: "The pantry pays for nothing here." Back to front: it is the visitor who pays nothing. Suggest: "The pantry costs you nothing."	clean-verdict		1	
 fourth-english	D114.16	- b2u7 D114.16: "Two hours is an easier commitment than one, and people who cannot give two can help out for an hour." Contradicts itself as written. Suggest: "	closed-inferred		1	now: A single hour is an easier commitment than a whole morning, and anyone who cannot give two hours can help out for one. |
@@ -1170,7 +1170,7 @@ report-ed4c4b9f	D102.9	- b2u3 D102.9: "ما رأيكم أن نتبادل: واح
 report-ed4c4b9f	D103.11	- b2u3 D103.11: "حين أعمل متأخرًا، أكون أنا المزعج." - speaker A is female (D103.1 "آسفة", D103.14 "اطرقي", D103.6 "لم تجرحيني"), so the adjective must be femin	closed-inferred		1	now: I know my commute makes it awkward. When I work late, I am the noisy one. | أعرف أن تنقّلي إلى العمل يجعل الأمر محرجًا. 
 report-ed4c4b9f	D103.13	- b2u3 D103.13: "موافق. ولن أطرق بعد منتصف الليل مرة أخرى." - same speaker, feminine elsewhere; "موافق" is masculine. Corrected: "موافقة. ولن أطرق بعد منتصف الل	verified	0689e922	1	now: موافق
 report-ed4c4b9f	D105.8	- b2u4 D105.8: "انظر، هذه كأس نصف نهائي المدرسة" - speaker B is addressing A, who is female throughout (D105.4 "فستانك", D105.14 "كنتِ صاحبة الطموح", D105.19 "م	closed-inferred		1	now: You still have the same frown. Look, there is the trophy from the school semi-final, and the goalkeeper from that team b
-report-ed4c4b9f	D105.1	- b2u4 D105.1 / D105.18: speaker B is marked as female in D105.1 ("انظري إلى هذه", A speaking to B) but as male in D105.18 ("حين أنظر إلى تلك السنوات أصبح متأمّ	open		1	
+report-ed4c4b9f	D105.1	- b2u4 D105.1 / D105.18: speaker B is marked as female in D105.1 ("انظري إلى هذه", A speaking to B) but as male in D105.18 ("حين أنظر إلى تلك السنوات أصبح متأمّ	refused		1	refused: B is a woman in this dialogue, so the feminine address is right
 report-ed4c4b9f	D106.9	- b2u4 D106.9: "ثم عدت بعد العطلة وعملت ضعف ما كنت تعمل. وفي الربيع صرت تعمل باستقلال، ولا تسأل إلا حين تتعثر." - A is the teacher (female, "درّستِني", "أصبحتِ 	closed-inferred		1	now: Then you came back after the holiday and worked twice as hard. By the spring you worked independently, and asked only wh
 report-ed4c4b9f	D106.21	- b2u4 D106.21: "وهو ليس على أي دبلوم" - "on a diploma" is a literal rendering; Arabic puts this in "في". Corrected: "وهو ليس في أي دبلوم" (or "وهو أمر لا يذكره	closed-inferred		1	now: Then you learned something no diploma records. | إذن تعلّمت شيئًا لا يسجّله أي دبلوم.
 report-ed4c4b9f	D108.10	- b2u5 card 2 (outcome): "حصيلة مقابلتك تصل بالبريد خلال أسبوع." - "by email" is rendered "بالبريد", which reads as ordinary post; the packet itself uses "البري	closed-inferred		1	now: by email
