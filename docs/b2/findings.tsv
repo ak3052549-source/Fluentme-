@@ -1249,7 +1249,7 @@ ninth-grammar-a	B2G10-1		verified	69ba5567	ninth pass grammar A	The rule now rea
 ninth-grammar-a	B2G12-1		verified	69ba5567	ninth pass grammar A	The correction now reads: The more you set aside, the less the deficit is.		
 ninth-grammar-a	B2G14-1		verified	69ba5567	ninth pass grammar A	Form 3 now reads as many as + اسم معدود (المقارنة) with the example I have as many books as you, which is the sense the rule calls primary.		
 ninth-grammar-a	B2G15-1		verified	69ba5567	ninth pass grammar A	Form 3 now reads have + مفعول + تصريف ثالث + by + الفاعل with They had the whole assembly rebuilt by a specialist after the flaw.		
-ninth-grammar-a	B2G15-2		verified	69ba5567	ninth pass grammar A	The correction now reads: We had the seal replaced.		
+ninth-grammar-a	B2G15-2		verified	69ba5567	ninth pass grammar A	The correction now reads: We had the seal replaced. Caught by hand: the word-edit measure in grammar_rule_example_test does not reach this one, because its mistake is short enough for the fragment budget, so the check is quiet here and the row is the record.		
 ninth-grammar-a	B2G16-1		verified	69ba5567	ninth pass grammar A	The correction now reads: At nine we will be rolling out the patch.		
 ninth-grammar-a	B2G16-2		verified	69ba5567	ninth pass grammar A	Exercise 1 key now reads: at six on Friday we will be loading the van for the market.		
 ninth-grammar-a	B2G19-1		verified	69ba5567	ninth pass grammar A	The rule now reads: وهذا هو الشكل الرسمي، ويكثر في الكتابة الأكاديمية والتقارير والمراسلات، ويقلّ في الكلام العادي.		
@@ -1260,7 +1260,7 @@ ninth-grammar-a	B2G28-1		verified	69ba5567	ninth pass grammar A	The correction n
 ninth-grammar-a	B2G29-1		verified	69ba5567	ninth pass grammar A	The correction now reads: You needn't have come yesterday; the appointment was moved.		
 ninth-grammar-a	B2G30-1		verified	69ba5567	ninth pass grammar A	Forms 2 and 3 now read whereas + جملة تامة بعد فاصلة and whereas في أول الجملة (رسمي), with Whereas the council wants the car park, the residents want the trees.		
 ninth-grammar-a	B2G31-1		verified	69ba5567	ninth pass grammar A	The correction now reads: I count out loud so that everybody can hear.		
-ninth-grammar-a	B2G32-1		verified	69ba5567	ninth pass grammar A	The correction now reads: I wish I hadn't said that yesterday.		
+ninth-grammar-a	B2G32-1		verified	69ba5567	ninth pass grammar A	The correction now reads: I wish I hadn't said that yesterday. Caught by hand: the word-edit measure in grammar_rule_example_test does not reach this one, because its mistake is short enough for the fragment budget, so the check is quiet here and the row is the record.		
 ninth-grammar-a	B2G33-1		verified	69ba5567	ninth pass grammar A	The correction now reads: Even if the hall opens tonight, we have no beds.		
 ninth-grammar-a	B2G34-1		verified	69ba5567	ninth pass grammar A	The correction now reads: It is worth going to the second desk.		
 ninth-grammar-a	B2G40-1		verified	69ba5567	ninth pass grammar A	Form 3 now reads in spite of + اسم with In spite of the standstill, they gave us two people.		
@@ -1358,3 +1358,22 @@ ninth-arabic-a	D144.1		verified	5ddd9658	ninth pass Arabic A	الخزّان now 
 ninth-arabic-a	D162.8		verified	5ddd9658	ninth pass Arabic A	The duplicated adverbial is gone: والتلهّف يغطي الكثير في البداية.		
 ninth-arabic-a	D170.19		verified	5ddd9658	ninth pass Arabic A	The second half now has its predicate: وانزعاجي كله من الباب.		
 ninth-grammar-b2	B2G36-C		verified	5ddd9658	ninth pass grammar B2	The mistake now reads Keep a torch by the door in case the lights will go out, so the correction is that sentence with the one word repaired.		
+ninth-arabic-a	D182.6		verified	f51ea443	ninth pass Arabic A	The line now reads أداؤك على نحو سيّئ وبانتظام كل يوم يغلب أداءك على نحو مثالي مرتين.		
+ninth-arabic-a	D186.2		verified	f51ea443	ninth pass Arabic A	The line now reads وأنا مبتدئ في هذا, masculine for a man.		
+ninth-arabic-a	D187.14		verified	f51ea443	ninth pass Arabic A	The line now reads وأي المحطات يتخطاها الجميع؟		
+ninth-arabic-a	D194.3,D194.17		verified	f51ea443	ninth pass Arabic A	Both lines now carry the shadda: التبرّعات and أول تبرّع.		
+ninth-arabic-a	D205.12		verified	f51ea443	ninth pass Arabic A	The line now reads هناك شقّ في الخرسانة عند الباب.		
+ninth-arabic-a	D210.9		verified	f51ea443	ninth pass Arabic A	The line now reads انتقام، ويستغرق الكتاب إحدى عشرة سنة، ولا يعترف بذلك إلا في آخر صفحة.		
+ninth-arabic-a	D215.22		verified	f51ea443	ninth pass Arabic A	The line already read إذن ستكون المراجعة القادمة قصيرة, with its predicate; read and left as written.		
+ninth-arabic-a	B2U5-19		verified	f51ea443	ninth pass Arabic A	The example now reads يجب أن يوثّقها محامٍ أو بنك.		
+ninth-arabic-a	B2U5-34		verified	f51ea443	ninth pass Arabic A	The example now reads سجّلت في دورة المساء في مارس, the verb the card teaches and the dialogue uses.		
+ninth-arabic-a	B2U6-7		verified	f51ea443	ninth pass Arabic A	The example now reads ثم تُحدَّث الرسوم البيانية من تلقاء نفسها.		
+ninth-arabic-a	B2U6-30		verified	f51ea443	ninth pass Arabic A	The example now reads بأن أبدأ الرسوم البيانية متأخرًا.		
+ninth-arabic-a	B2U6-15		verified	f51ea443	ninth pass Arabic A	The gloss now reads نسخة احتياطية, which is what its example shows.		
+ninth-arabic-a	B2U12-26		verified	f51ea443	ninth pass Arabic A	The example now reads أدين للصيدلية بستين جنيهًا، وعليّ دفعها بحلول الخميس, the verb its card teaches.		
+ninth-arabic-a	B2U26-11		verified	f51ea443	ninth pass Arabic A	The example now reads التصوير هو الهواية الوحيدة التي يكلّفك فيها الجهاز أكثر من الرحلة.		
+ninth-arabic-a	B2U27-15		refused	f51ea443	ninth pass Arabic A	refused: الإيماءة هي الإشارة، ويدها الإنذار قبلها is a nominal sentence with both halves present, and the English above it is Her nod is the cue, and her hand is the warning before it. Nothing is missing.		
+ninth-arabic-a	B2U29-33		refused	f51ea443	ninth pass Arabic A	refused: أما بقيتُنا فيأخذ موسمًا treats بقيتُنا as the collective singular it is, and the English is the rest of us take a season. The damma is not a typo that changes the agreement.		
+ninth-arabic-a	B2U37-3		refused	f51ea443	ninth pass Arabic A	refused: الإقرار الذي يترك الحلي إقرار ستندم عليه is the English A declaration that leaves out the jewellery is a declaration you will regret, nominal sentence and all. The repetition is the point.		
+ninth-arabic-a	B2U31-7		refused	f51ea443	ninth pass Arabic A	refused: اليوغا الصف الوحيد الذي... is a standard Arabic nominal sentence with no copula needed. B2U26-11 gained هو for clarity in a longer sentence; that is a difference of length, not a rule that one of them breaks.		
+ninth-arabic-a	B2U30 theme		unmeasured	f51ea443	ninth pass Arabic A	unmeasured: the reading turns on the English theme line, which the packet prints only in Arabic, so the two readings cannot be separated from the tree. It needs the English theme or a decision from the writer, and it is not guessed.	1	theme line without an English source
