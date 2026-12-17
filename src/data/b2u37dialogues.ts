@@ -216,7 +216,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The assessor comes on Thursday, and the damp will still be there.",
-                "ar": "يأتي المقيم الخميس، وستكون الرطوبة ما زالت هناك."
+                "ar": "يأتي المقيم يوم الخميس، وستكون الرطوبة ما زالت هناك."
             },
             {
                 "who": "A",

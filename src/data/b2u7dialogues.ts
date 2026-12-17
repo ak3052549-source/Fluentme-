@@ -325,7 +325,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Real. They have no kitchen and they are cooking on one ring, and the shelter they were given has no heating.",
-                "ar": "حقيقي. ليس لهم مطبخ ويطبخون على شعلة واحدة، والملجأ الذي أُعطوه إياه بلا تدفئة."
+                "ar": "حقيقي. ليس لهم مطبخ ويطبخون على شعلة واحدة، والملجأ الذي أُعطوه بلا تدفئة."
             },
             {
                 "who": "B",

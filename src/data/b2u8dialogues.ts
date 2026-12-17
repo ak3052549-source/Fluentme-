@@ -304,7 +304,7 @@ export const B2U8_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Tell them the date before they forget. It is due to be the first Saturday.",
-                "ar": "أخبرهما بالتاريخ قبل أن ينسيا. من المقرّر أن يكون السبت الأول."
+                "ar": "أخبرهما بالتاريخ قبل أن ينسيا. من المقرّر أن يكون يوم السبت الأول."
             },
             {
                 "who": "B",

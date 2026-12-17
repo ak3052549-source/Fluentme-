@@ -67,7 +67,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Here it is. The fee is affordable if you pay in four instalments, but read the clause about refunds.",
-                "ar": "تفضّل. الرسم في متناول الميزانية إن دفعتِ على أربعة أقساط، لكن اقرئي البند الخاص بالاسترداد."
+                "ar": "تفضّلي. الرسم في متناول الميزانية إن دفعتِ على أربعة أقساط، لكن اقرئي البند الخاص بالاسترداد."
             },
             {
                 "who": "A",

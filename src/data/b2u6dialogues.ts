@@ -32,7 +32,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Agreed. Two of these need answering urgently today, before anything else.",
-                "ar": "موافق. اثنان منها يحتاجان ردًّا عاجلًا اليوم، قبل أي شيء."
+                "ar": "موافقة. اثنان منها يحتاجان ردًّا عاجلًا اليوم، قبل أي شيء."
             },
             {
                 "who": "B",

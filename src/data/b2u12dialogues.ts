@@ -121,7 +121,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Good morning, how can I help?",
-                "ar": "صباح الخير، كيف أساعد؟"
+                "ar": "صباح الخير، كيف أساعدك؟"
             },
             {
                 "who": "B",

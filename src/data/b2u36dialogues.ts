@@ -92,7 +92,7 @@ export const B2U36_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then come to the meeting on Thursday and say it yourself.",
-                "ar": "إذن تعال إلى اجتماع الخميس وقلها بنفسك."
+                "ar": "إذن تعال إلى اجتماع يوم الخميس وقلها بنفسك."
             },
             {
                 "who": "B",

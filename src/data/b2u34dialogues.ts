@@ -201,7 +201,7 @@ export const B2U34_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The door was mine. I was clumsy with the lock.",
-                "ar": "الباب كان خطئي. كنت أخرق مع القفل."
+                "ar": "الباب كان خطئي. كنت خرقاء مع القفل."
             },
             {
                 "who": "B",
