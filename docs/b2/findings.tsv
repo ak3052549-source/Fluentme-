@@ -1340,3 +1340,21 @@ ninth-grammar-b2	B2G40-K		verified	e215e8b9	ninth pass grammar B2	The exercise 2
 ninth-grammar-b2	B2G27-L		refused	e215e8b9	ninth pass grammar B2	refused: the three labels now name the words each form deletes (حذف who is, حذف which are, حذف who was), consistently across the three, which is the half of the rule the forms show. A single label اسم + عبارة -ing is a different design, not a repair, and each current label is true of its line.		
 ninth-grammar-b2	B2G27-R		refused	e215e8b9	ninth pass grammar B2	refused: the passive reduction the rule states is the same deletion with the participle kept, and exercise 2 tests that block directly (The hall which has been sold cannot be reduced). A fourth example would print a fourth form line for a rule the box already exercises, and no line is false as it stands.		
 ninth-grammar-b2	B2G36-L		refused	e215e8b9	ninth pass grammar B2	refused: the labels now print in case + present, which is the structure the rule warns about, with the three situations kept as examples. Collapsing them into one label is a design choice; nothing in the three is false.		
+ninth-arabic-a	D97.10		verified	5ddd9658	ninth pass Arabic A	The line now reads إنها قرينة مفيدة، لكنني لن أرفض الرسالة بناءً على ذلك وحده.		
+ninth-arabic-a	D99.1		verified	5ddd9658	ninth pass Arabic A	التجول now carries the shadda the unit uses everywhere else: فيمكننا التجوّل دون إزعاج أحد.		
+ninth-arabic-a	D101.18		verified	5ddd9658	ninth pass Arabic A	The line now reads بالكاد فرّغت أغراضي من الصناديق.		
+ninth-arabic-a	B2G3 pattern		verified	5ddd9658	ninth pass Arabic A	The pattern now reads each other / one another في موضع المفعول بعد الفعل.		
+ninth-arabic-a	D105.2		verified	5ddd9658	ninth pass Arabic A	The line now reads كان ذلك الصيف الذي كان أبي يصوّرنا فيه في كل عيد ميلاد أمام الحائط نفسه.		
+ninth-arabic-a	D105.14		verified	5ddd9658	ninth pass Arabic A	The dialogue now uses the word its card teaches: كان يؤمن بك. كان طموحك أنتِ، لا طموحي.		
+ninth-arabic-a	D107.8		verified	5ddd9658	ninth pass Arabic A	The duplicate is gone and the card word is back: ممرض. كان طموحي في الخامسة عشرة أن أصبح مصوّرًا.		
+ninth-arabic-a	D120.3		verified	5ddd9658	ninth pass Arabic A	The negation now has its parallel: وهي مسألة إدارية، لا ملاحظة في السجل.		
+ninth-arabic-a	D120.11		verified	5ddd9658	ninth pass Arabic A	The predicate now has its pronoun: ومن هو أعلى منك رتبةً هو مدير المخزن، لا أنا، من الاثنين.		
+ninth-arabic-a	D130.15		verified	5ddd9658	ninth pass Arabic A	The line now reads ارتفاع النسبة العام الماضي هو ما جعل الأمر أهم الآن.		
+ninth-arabic-a	D131.6		verified	5ddd9658	ninth pass Arabic A	The line now reads واشتراك المعاش الذي أدفعه لأمي.		
+ninth-arabic-a	D131.7		verified	5ddd9658	ninth pass Arabic A	The line now reads هذه أسرة من فردين، والجزء الثابت أكثر من النصف.		
+ninth-arabic-a	D132.10		verified	5ddd9658	ninth pass Arabic A	The licence is masculine in both halves: الوكيل قال تجاري.		
+ninth-arabic-a	D132.11		verified	5ddd9658	ninth pass Arabic A	The verb agrees with الترخيص: نعم، ويغطي الطعام لا المشروبات فقط.		
+ninth-arabic-a	D144.1		verified	5ddd9658	ninth pass Arabic A	الخزّان now carries the shadda card 5 uses.		
+ninth-arabic-a	D162.8		verified	5ddd9658	ninth pass Arabic A	The duplicated adverbial is gone: والتلهّف يغطي الكثير في البداية.		
+ninth-arabic-a	D170.19		verified	5ddd9658	ninth pass Arabic A	The second half now has its predicate: وانزعاجي كله من الباب.		
+ninth-grammar-b2	B2G36-C		verified	5ddd9658	ninth pass grammar B2	The mistake now reads Keep a torch by the door in case the lights will go out, so the correction is that sentence with the one word repaired.		
