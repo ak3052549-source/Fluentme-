@@ -160,7 +160,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Behind the frozen section is where stock goes to be forgotten.",
-                "ar": "خلف قسم المجمّدات حيث تذهب البضاعة لتُنسى."
+                "ar": "خلف قسم المجمّدات مكان تذهب إليه البضاعة لتُنسى."
             },
             {
                 "who": "C",

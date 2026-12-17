@@ -57,7 +57,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Our requirement is that the work starts before June.",
-                "ar": "شرطنا الذي لابدّ منه أن يبدأ العمل قبل يونيو."
+                "ar": "شرطنا الوحيد أن يبدأ العمل قبل يونيو."
             },
             {
                 "who": "B",
@@ -161,7 +161,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The one from me is the penalty, and it is worth more than a deposit.",
-                "ar": "التنازل مني هو الغرامة، وهو أثمن من عربون."
+                "ar": "تنازلي أنا هو الغرامة، وهو أثمن من عربون."
             },
             {
                 "who": "B",
@@ -240,7 +240,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The one-page version we agreed on is in there as an appendix.",
-                "ar": "النسخة من صفحة واحدة التي اتفقنا عليها موجودة كملحق."
+                "ar": "النسخة المكوّنة من صفحة واحدة التي اتفقنا عليها موجودة كملحق."
             },
             {
                 "who": "C",

@@ -16,7 +16,7 @@ export const B2U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Technical is on it. The amplifier is on, and every slide is loaded.",
-                "ar": "التقني يعمل على ذلك. مضخّم الصوت يعمل، وكل شريحة عرض محمّلة."
+                "ar": "التقني يتولّى ذلك. مضخّم الصوت مشغّل، وكل شريحة عرض محمّلة."
             },
             {
                 "who": "A",
@@ -244,7 +244,7 @@ export const B2U8_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The thanks stay, the questions go down to two. The grant paid for the whole evening, so we cannot run past it.",
-                "ar": "يبقى الشكر، وتنزل الأسئلة إلى اثنين. المنحة دفعت ثمن الأمسية كلها، فلا يمكننا أن نتجاوزها."
+                "ar": "يبقى الشكر، وتنزل الأسئلة إلى اثنين. المنحة دفعت ثمن الأمسية كلها، فلا يمكننا أن نتجاوز وقتها."
             },
             {
                 "who": "B",

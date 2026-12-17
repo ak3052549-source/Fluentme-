@@ -102,7 +102,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It does, but I step down from the rota a week before, so you own it while I am still here.",
-                "ar": "نعم، لكنني أتنازل عن الجدول قبلها بأسبوع، فتكون مسؤولًا عنه وأنا ما زلت هنا."
+                "ar": "نعم، لكنني أتنحّى عن إدارة الجدول قبلها بأسبوع، فتكون مسؤولًا عنه وأنا ما زلت هنا."
             },
             {
                 "who": "B",
@@ -240,7 +240,7 @@ export const B2U9_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The plan is written. Rania takes over on the first, and I step down from the rota a week before.",
-                "ar": "الخطة مكتوبة. رانيا تتولّى في الأول، وأتنازل عن الجدول قبلها بأسبوع."
+                "ar": "الخطة مكتوبة. رانيا تتولّى في الأول، وأتنحّى عن إدارة الجدول قبلها بأسبوع."
             },
             {
                 "who": "C",

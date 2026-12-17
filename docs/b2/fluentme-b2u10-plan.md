@@ -1,4 +1,4 @@
-# B2U10 plan | التحضير لعرض شفهي (Prepare a presentation)
+# B2U10 plan | بناء عرض شفهي (Prepare a presentation)
 
 From the spine (row 10):
 - Grammar: **what-cleft with a what-clause as subject**.

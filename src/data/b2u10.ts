@@ -460,7 +460,7 @@ export const B2U10_PATTERNS = [
 export const B2U10_UNIT = {
     "id": "B2U10",
     "level": "B2",
-    "title_ar": "التحضير لعرض شفهي",
+    "title_ar": "بناء عرض شفهي",
     "title_en": "Structure a presentation",
     "goal_ar": "تحضّر عرضًا قصيرًا وتقدّمه: تحدّد نقطتك الواحدة، وتبني أربع شرائح تحملها، وتقوله بسرعة تستطيع القاعة متابعتها، وتستقبل الملاحظات دون أن تدافع عن كل شيء.",
     "vocab_ids": [

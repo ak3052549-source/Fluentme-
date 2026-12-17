@@ -32,7 +32,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It was an office. The owner converted the garage into it two years ago.",
-                "ar": "كانت مكتبًا. حوّل المالك المرآب إليها قبل عامين."
+                "ar": "كانت مكتبًا. حوّل المالك المرآب إلى مكتب قبل عامين."
             },
             {
                 "who": "B",

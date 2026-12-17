@@ -71,7 +71,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The back room has one socket and one small window, and the second fridge has nothing to plug into.",
-                "ar": "الغرفة الخلفية فيها مقبس واحد ونافذة صغيرة واحدة، والثلاجة الثانية لا تجد ما تُوصَل به."
+                "ar": "الغرفة الخلفية فيها مقبس واحد ونافذة صغيرة واحدة، والثلاجة الثانية بلا مقبس تُوصَل به."
             },
             {
                 "who": "A",
@@ -81,7 +81,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the rival on the corner, the competitor who has been there twelve years?",
-                "ar": "والمنافس عند الزاوية، ذلك المنافس القريب الموجود هناك منذ اثني عشر عامًا؟"
+                "ar": "والمنافس عند الزاوية، ذلك الذي هو هناك منذ اثني عشر عامًا منذ اثني عشر عامًا؟"
             },
             {
                 "who": "A",

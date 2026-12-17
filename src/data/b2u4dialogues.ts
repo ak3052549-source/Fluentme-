@@ -96,7 +96,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "When I look back on those years, I get reflective and remember the noise, not the lessons.",
-                "ar": "حين أنظر إلى تلك السنوات أصبح متأمّلًا وأتذكر الضجيج، لا الدروس."
+                "ar": "حين أنظر إلى تلك السنوات أصبحت متأمّلة وأتذكّر الضجيج، لا الدروس وأتذكر الضجيج، لا الدروس."
             },
             {
                 "who": "A",
@@ -279,7 +279,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It did. I wound up in a hospital, then in a nursery, because of one summer job I took on impulse.",
-                "ar": "تغيّرت. أجل. وانتهى بي الأمر في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد أخذته باندفاع."
+                "ar": "تغيّرت. وانتهى بي الأمر في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد أخذته باندفاع."
             },
             {
                 "who": "A",
@@ -314,7 +314,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is a kind way to put it. When I look back on school, I mostly remember being bored.",
-                "ar": "هذه طريقة لطيفة للقول. عندما أتذكّر المدرسة، أتذكّر الملل غالبًا."
+                "ar": "هذه طريقة لطيفة لقول ذلك. عندما أستعيد ذكريات المدرسة، أتذكّر الملل غالبًا."
             },
             {
                 "who": "B",

@@ -1,4 +1,4 @@
-## B2 Unit 10 | التحضير لعرض شفهي
+## B2 Unit 10 | بناء عرض شفهي
 **Learner goal:** Prepare and give a short talk: decide what the one point is, build four slides that carry it, say it at a pace a room can follow, and take feedback without defending everything.
 
 ### Section 1 | نخطّط للعرض

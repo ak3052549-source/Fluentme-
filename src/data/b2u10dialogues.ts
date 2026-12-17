@@ -57,7 +57,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Keep it coherent: each slide should follow from the one before it.",
-                "ar": "اجعله مترابطًا: كل شريحة يجب أن تتبع التي قبلها."
+                "ar": "اجعليه مترابطًا: كل شريحة يجب أن تتبع التي قبلها."
             },
             {
                 "who": "A",
@@ -216,7 +216,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The timing was three minutes over.",
-                "ar": "التوقيت تجاوز ثلاث دقائق."
+                "ar": "تجاوزت المدة الموعد بثلاث دقائق."
             },
             {
                 "who": "B",
@@ -290,7 +290,7 @@ export const B2U10_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I will lay it out again with fewer labels.",
-                "ar": "سأرتّبه مرة أخرى بعناوين أقل."
+                "ar": "سأرتّبه مرة أخرى بتسميات أقل."
             },
             {
                 "who": "C",

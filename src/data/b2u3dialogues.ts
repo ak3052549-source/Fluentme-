@@ -130,7 +130,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Sorry to knock so late. Is the television still on?",
-                "ar": "آسفة على الطرق المتأخر. هل التلفاز لا يزال يعمل؟"
+                "ar": "آسفة على الطرق في هذا الوقت المتأخر. هل التلفاز لا يزال يعمل؟"
             },
             {
                 "who": "B",
@@ -210,7 +210,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "So did I. A knock at night is an interruption, and it is easier to discuss in the morning.",
-                "ar": "وأنا أيضًا. الطرق ليلًا مقاطعة، وهو أسهل في النقاش صباحًا."
+                "ar": "وأنا أيضًا. الطرق ليلًا مقاطعة، والنقاش فيه أسهل صباحًا."
             },
             {
                 "who": "B",
@@ -324,7 +324,7 @@ export const B2U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "So did I. The last time I raised something, it ended abruptly, with a door slamming.",
-                "ar": "وأنا أيضًا. آخر مرة طرحت فيها أمرًا، انتهت فجأة بصفقة باب."
+                "ar": "وأنا أيضًا. آخر مرة طرحت فيها أمرًا، انتهت فجأة بصفق الباب."
             },
             {
                 "who": "A",

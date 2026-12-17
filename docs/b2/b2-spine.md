@@ -8,7 +8,7 @@
 | 7. تنظيم المتطوّعين | Organize volunteers | Free-choice fused relative whoever + clause | come together, send out | help out, team up, reach out | Outreach, Roster, Pantry | 33 |
 | 8. إدارة فعالية من البداية للنهاية | Host a live event | Be due to + infinitive for scheduled events | come in, sit down | kick off, go ahead, wrap up | Opening, Seating, Closing | 32 |
 | 9. تسليم مسؤوليات الفريق | Hand over responsibilities | Formal be to + infinitive for instructions | call in | take over, hand over, step down | Handover, Briefing, Succession | 32 |
-| 10. التحضير لعرض شفهي | Structure a presentation | What-cleft with what-clause as subject | set out | run through, put together, lay out | Slides, Delivery, Feedback | 32 |
+| 10. بناء عرض شفهي | Structure a presentation | What-cleft with what-clause as subject | set out | run through, put together, lay out | Slides, Delivery, Feedback | 32 |
 | 11. التفاوض على اتفاق | Negotiate terms | Provided that for a negotiated condition | push back | win over, back down, turn down | Offer, Objection, Agreement | 33 |
 | 12. إدارة مصروفات الشهر | Manage a monthly budget | Comparative correlative the more … the less | go down | factor in, run up, set aside | Budget, Debt, Savings | 33 |
 | 13. بدء مشروع صغير | Explain a business launch | Was/were going to for a past plan that changed | walk in | set up, start up, pay off | Location, Permit, Opening | 33 |
