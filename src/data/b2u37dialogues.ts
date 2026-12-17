@@ -12,7 +12,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Before you compare anything, read what each quote will decorate.",
-                "ar": "قبل أن تقارن أي شيء، قبل أن تقارن أي شيء، اقرأ ما سيدهنه كل عرض."
+                "ar": "قبل أن تقارن أي شيء، اقرأ ما سيدهنه كل عرض."
             },
             {
                 "who": "B",

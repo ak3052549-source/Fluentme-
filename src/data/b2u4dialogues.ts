@@ -96,7 +96,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "When I look back on those years, I get reflective and remember the noise, not the lessons.",
-                "ar": "حين أنظر إلى تلك السنوات أصبحت متأمّلة وأتذكّر الضجيج، لا الدروس وأتذكر الضجيج، لا الدروس."
+                "ar": "حين أنظر إلى تلك السنوات أصبحت متأمّلة وأتذكّر الضجيج، لا الدروس."
             },
             {
                 "who": "A",

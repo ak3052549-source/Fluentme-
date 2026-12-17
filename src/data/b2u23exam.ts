@@ -110,10 +110,10 @@ export const B2U23_EXAM = [
         "en": true,
         "prompt": "She did the receptionist shift for one day. Which sentence says this?",
         "options": [
-            "She stood in for the receptionist on Friday.",
-            "She stood in the supervisor.",
-            "She stood in to the supervisor.",
-            "She stood the supervisor in for in the end."
+            "She stood in on Friday.",
+            "She stood in the receptionist.",
+            "She stood in to the receptionist.",
+            "She stood the receptionist in for."
         ],
         "answer": 0,
         "why": "Stand in takes for before the person whose job you take.",
@@ -125,9 +125,9 @@ export const B2U23_EXAM = [
         "prompt": "He was given the day shift in June. Which sentence says this?",
         "options": [
             "He moved up to the day shift in June.",
-            "He moved up the post in March in the end.",
-            "They moved up him in March.",
-            "He moved up to in March."
+            "He moved up the day shift.",
+            "They moved up him to the day shift.",
+            "He moved up to in June."
         ],
         "answer": 0,
         "why": "Move up takes no object when it means go to a higher post.",

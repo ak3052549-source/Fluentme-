@@ -131,10 +131,10 @@ export const B2U2_EXAM = [
         "en": true,
         "prompt": "You like to look at every stall before buying anything. Which sentence says this?",
         "options": [
-            "We walk around the market before we choose anything.",
-            "Can we walk the flat around?",
-            "Can we walk around to the flat? in the end for the whole week",
-            "Can we walk around of the flat?"
+            "We walk around the market first.",
+            "Can we walk the market around?",
+            "Can we walk around to the market?",
+            "Can we walk around of the market?"
         ],
         "answer": 0,
         "why": "Walk around takes the place directly, with no preposition after around.",

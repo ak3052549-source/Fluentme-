@@ -42,6 +42,7 @@ for t in \
     exam_count_test \
     pattern_target_test \
     listen_length_test \
+    option_shape_test \
     listening_names_test \
     term_consistency_test \
     sense_comment_test \

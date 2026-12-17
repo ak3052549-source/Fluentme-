@@ -124,10 +124,10 @@ export const B2U31_EXAM = [
         "en": true,
         "prompt": "You go through every movement twice before the class. Which sentence says this?",
         "options": [
-            "We work through the sequence twice before the class.",
-            "We work through to the whole sequence in the end.",
-            "We work through of the whole sequence.",
-            "We works through the whole sequence."
+            "We work through the sequence twice.",
+            "We work through to the sequence twice.",
+            "We work through of the sequence twice.",
+            "We works through the sequence twice."
         ],
         "answer": 0,
         "why": "Work through takes the thing you go through directly, with no preposition.",

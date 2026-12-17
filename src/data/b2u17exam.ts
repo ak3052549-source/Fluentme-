@@ -124,10 +124,10 @@ export const B2U17_EXAM = [
         "en": true,
         "prompt": "The inspector performed the check in one morning. Which sentence says this?",
         "options": [
-            "The inspector carried out the check in one morning.",
-            "The council carried out to the inspection.",
-            "The council carried out on the inspection.",
-            "The council carried the inspection out to in the end."
+            "The inspector carried out the check.",
+            "The inspector carried out to the check.",
+            "The inspector carried out on the check.",
+            "The inspector carried the check out to."
         ],
         "answer": 0,
         "why": "Carry out takes the plan or the order directly, with no preposition.",

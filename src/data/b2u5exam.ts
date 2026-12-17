@@ -115,10 +115,10 @@ export const B2U5_EXAM = [
         "en": true,
         "prompt": "She put her name down for a first aid course in January. Which sentence says this?",
         "options": [
-            "She signed up for the first aid course in January.",
-            "I signed up on the evening course.",
-            "I signed up the evening course.",
-            "I signed the evening course up for in the end."
+            "She signed up for the first aid course.",
+            "She signed up on the first aid course.",
+            "She signed up the first aid course.",
+            "She signed the first aid course up for."
         ],
         "answer": 0,
         "why": "Sign up takes for before the course you register for.",

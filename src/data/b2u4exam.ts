@@ -129,10 +129,10 @@ export const B2U4_EXAM = [
         "en": true,
         "prompt": "Someone trusted her talent before she trusted it herself. Which sentence says this?",
         "options": [
-            "The coach believed in her before she believed in herself.",
-            "She believed on me when nobody else did in the end for the whole week.",
-            "She believed me in when nobody else did.",
-            "She believed me when nobody else did."
+            "The coach believed in this player before they believed in themselves.",
+            "The coach believed on this player before they believed in themselves.",
+            "The coach believed this player in before they believed in themselves.",
+            "The coach believed this player before they believed in themselves."
         ],
         "answer": 0,
         "why": "Believe in someone means think they are good and worth supporting; believe someone only means accept what they say.",

@@ -110,10 +110,10 @@ export const B2U38_EXAM = [
         "en": true,
         "prompt": "Three neighbours want to join you at the meeting. Which sentence says this?",
         "options": [
-            "Three neighbours want to come along to the meeting.",
-            "Two more want to come along it.",
-            "Two more want to come us along in the end for the whole week.",
-            "Two more want to come along to."
+            "Three neighbours want to come along.",
+            "Three neighbours want to come along it.",
+            "Three neighbours want to come us along.",
+            "Three neighbours want to come along to."
         ],
         "answer": 0,
         "why": "Come along takes no object: the people who join are the subject.",

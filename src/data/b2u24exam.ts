@@ -110,10 +110,10 @@ export const B2U24_EXAM = [
         "en": true,
         "prompt": "The manager took action when the queue reached the door. Which sentence says this?",
         "options": [
-            "The manager stepped in when the queue reached the door.",
-            "The council stepped in the letter.",
-            "The council stepped in to the letter in the end for the whole week.",
-            "The council stepped the letter in."
+            "The manager stepped in early.",
+            "The manager stepped in the queue.",
+            "The manager stepped in to the queue.",
+            "The manager stepped the queue in."
         ],
         "answer": 0,
         "why": "Step in takes no object when it means take action to help.",

@@ -110,10 +110,10 @@ export const B2U7_EXAM = [
         "en": true,
         "prompt": "Two neighbours give their Saturdays to a food bank. Which sentence says this?",
         "options": [
-            "Two neighbours help out at the food bank on Saturdays.",
-            "Two students help out the boxes.",
-            "Two students help out to the boxes.",
-            "Two students help the boxes out with in the end for the whole week."
+            "Two neighbours help out on Saturdays.",
+            "Two neighbours help out the food bank.",
+            "Two neighbours help out to the food bank.",
+            "Two neighbours help the food bank out with."
         ],
         "answer": 0,
         "why": "Help out takes with before the work you share.",
@@ -124,10 +124,10 @@ export const B2U7_EXAM = [
         "en": true,
         "prompt": "The school and the clinic work together for one day. Which sentence says this?",
         "options": [
-            "The school teams up with the clinic for the vaccination day.",
-            "I team up to Samir on the doors.",
-            "I team up Samir on the doors.",
-            "I team Samir up with on the doors in the end for the whole week."
+            "The school teams up with the clinic.",
+            "The school teams up to the clinic for the day.",
+            "The school teams up the clinic for the day.",
+            "The school teams the clinic up with for the day."
         ],
         "answer": 0,
         "why": "Team up takes with before the person you join.",

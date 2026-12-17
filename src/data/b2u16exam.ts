@@ -110,10 +110,10 @@ export const B2U16_EXAM = [
         "en": true,
         "prompt": "The new schedule reaches one depot before the others. Which sentence says this?",
         "options": [
-            "We roll out the new schedule to one depot first.",
-            "We roll out ten per cent first.",
-            "We roll out for ten per cent first in the end.",
-            "We roll out on ten per cent first."
+            "We roll out to one depot first.",
+            "We roll out one depot first.",
+            "We roll out for one depot first.",
+            "We roll out on one depot first."
         ],
         "answer": 0,
         "why": "Roll out takes to before the users who get the release.",
@@ -125,9 +125,9 @@ export const B2U16_EXAM = [
         "prompt": "There is a step by the back door that you must watch for. Which sentence says this?",
         "options": [
             "Look out for the step by the back door.",
-            "Look out the old phones.",
-            "Look out to the old phones in the end.",
-            "Look the old phones out."
+            "Look out the step by the back door.",
+            "Look out to the step by the back door.",
+            "Look the step out by the back door."
         ],
         "answer": 0,
         "why": "Look out takes for before the thing you are warned about.",

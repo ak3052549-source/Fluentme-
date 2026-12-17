@@ -110,10 +110,10 @@ export const B2U34_EXAM = [
         "en": true,
         "prompt": "The van left before anyone wrote the number down. Which sentence says this?",
         "options": [
-            "The van got away before anyone wrote the number down.",
-            "The thief got away the case.",
-            "The thief got away to the case.",
-            "The thief got the case away with in the end for the whole week."
+            "The van got away quickly.",
+            "The van got away the number.",
+            "The van got away to the number.",
+            "The van got the number away with."
         ],
         "answer": 0,
         "why": "Get away takes with before the thing taken; on its own it only means escape.",

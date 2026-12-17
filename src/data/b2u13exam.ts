@@ -167,9 +167,9 @@ export const B2U13_EXAM = [
         "prompt": "In Listening 3, what does the man say about the promotion?",
         "options": [
             "It brought eleven people in and paid for itself.",
-            "The free coffee earns less than the sandwich it comes with.",
+            "The free coffee earns less than the sandwich.",
             "It should run for another month before it is judged.",
-            "The customers ask for it by name and come back for it in the end."
+            "The customers ask for it by name and come back for it."
         ],
         "answer": 1,
         "why": "\"The free coffee costs more than the sandwich.\"",

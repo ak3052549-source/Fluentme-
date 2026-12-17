@@ -13,7 +13,7 @@ export const B2U40_GRAMMAR = [
         "pattern_ar": "Despite / in spite of + اسم أو -ing",
         "forms": [
             {
-                "label": "in spite of + اسم",
+                "label": "اسم بعد despite",
                 "example": "Despite the delay, the team kept the date."
             },
             {

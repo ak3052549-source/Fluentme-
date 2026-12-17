@@ -124,10 +124,10 @@ export const B2U15_EXAM = [
         "en": true,
         "prompt": "The shelf carries the load without breaking. Which sentence says this?",
         "options": [
-            "The shelf holds up under the weight of the files.",
-            "The frame holds up the bench.",
-            "The frame holds the bench up on.",
-            "The frame holds up to the bench in the end for the whole week."
+            "The shelf holds up well.",
+            "The shelf holds up the files.",
+            "The shelf holds the files up on.",
+            "The shelf holds up to the files."
         ],
         "answer": 0,
         "why": "Hold up takes no object when it means stay strong; with an object it means delay.",

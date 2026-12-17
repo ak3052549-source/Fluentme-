@@ -124,10 +124,10 @@ export const B2U40_EXAM = [
         "en": true,
         "prompt": "You stopped trying to save the second venue. Which sentence says this?",
         "options": [
-            "We gave up the second venue after the deposit went.",
-            "We up gave the second launch.",
-            "We gave up to the second launch in the end for the whole week.",
-            "We gave the second launch up on."
+            "We gave up the second venue.",
+            "We up gave the second venue.",
+            "We gave up to the second venue.",
+            "We gave the second venue up on."
         ],
         "answer": 0,
         "why": "Give up takes the thing you abandon directly: give up the launch. Up goes straight after the verb, and give up to is not English.",

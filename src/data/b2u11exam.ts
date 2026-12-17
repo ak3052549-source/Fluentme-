@@ -124,10 +124,10 @@ export const B2U11_EXAM = [
         "en": true,
         "prompt": "They stopped insisting on the delivery charge. Which sentence says this?",
         "options": [
-            "They backed down on the delivery charge after the second meeting.",
-            "They always back down the penalty.",
-            "They always back the penalty down on in the end for the whole week.",
-            "They always back down to the penalty."
+            "They backed down on the delivery charge.",
+            "They always back down the delivery charge.",
+            "They always back the delivery charge down on.",
+            "They always back down to the delivery charge."
         ],
         "answer": 0,
         "why": "Back down takes on before the demand you stop insisting on.",
