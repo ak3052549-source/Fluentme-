@@ -149,7 +149,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The surveillance data is kept for ten years and never published.",
-                "ar": "بيانات المراقبة تُحفظ عشر سنوات ولا تُنشر قطّ."
+                "ar": "بيانات المراقبة تُحفظ لمدة عشر سنوات ولا تُنشر قطّ."
             },
             {
                 "who": "B",
@@ -308,7 +308,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The figures add up only if the second month is counted twice.",
-                "ar": "لا يتجمّع معنى الأرقام إلا إذا حُسب الشهر الثاني مرتين."
+                "ar": "لا تتفق الأرقام إلا إذا حُسب الشهر الثاني مرتين."
             },
             {
                 "who": "B",

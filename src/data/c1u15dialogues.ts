@@ -55,7 +55,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Both managers readily agreed that the deadline was missed.",
-                "ar": "وافق المديران على الفور على أن الموعد فات."
+                "ar": "وافق المديران عن طيب خاطر على أن الموعد فات."
             },
             {
                 "who": "A",
@@ -80,7 +80,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Talk the hour through before anyone writes anything down.",
-                "ar": "استعرض الساعة بالتفصيل قبل أن يكتب أحد شيئًا."
+                "ar": "يناقش الطرفان الساعة بالتفصيل قبل أن يكتب أحد شيئًا."
             },
             {
                 "who": "B",
@@ -124,12 +124,12 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The disagreement is profound and it is not about the schedule.",
-                "ar": "الخلاف عميق وليس في الجدول."
+                "ar": "الخلاف عميق وليس له علاقة بالجدول."
             },
             {
                 "who": "A",
                 "en": "The difference is most pronounced in the second quarter.",
-                "ar": "الفرق بارز أكثر ما يكون في الربع الثاني."
+                "ar": "الفرق بارز في الربع الثاني أكثر من أي وقت آخر."
             },
             {
                 "who": "B",
@@ -179,7 +179,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A diverse group reads the same minutes differently, which is useful here.",
-                "ar": "مجموعة متعدّدة تقرأ المحضر نفسه قراءات مختلفة، وهذا مفيد هنا."
+                "ar": "مجموعة متنوّعة تقرأ المحضر نفسه قراءات مختلفة، وهذا مفيد هنا."
             },
             {
                 "who": "B",
@@ -189,12 +189,12 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Both teams embraced the one step and argued about the second.",
-                "ar": "احتضن الفريقان الخطوة الواحدة وتنازعا على الثانية."
+                "ar": "كل فريق يتبنّى الخطوة الواحدة، والفريقان يتنازعان على الثانية."
             },
             {
                 "who": "B",
                 "en": "Exclude the second question and the two positions are the same.",
-                "ar": "استثني السؤال الثاني وتصبح المواقف سواء."
+                "ar": "استثنِ السؤال الثاني وتصبح المواقف سواء."
             },
             {
                 "who": "A",

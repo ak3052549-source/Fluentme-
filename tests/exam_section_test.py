@@ -18,6 +18,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import unit_files  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
 
@@ -32,8 +35,7 @@ def arr(path, name):
 
 def main():
     bad = []
-    units = sorted(int(re.search(r'c1u(\d+)exam', os.path.basename(f)).group(1))
-                   for f in glob.glob(os.path.join(DATA, 'c1u*exam.ts')))
+    units = unit_files.c1_with('exam')
     for n in units:
         cards = arr(os.path.join(DATA, 'c1u%d.ts' % n), 'export const C1U%d = ' % n) or []
         exam = arr(os.path.join(DATA, 'c1u%dexam.ts' % n), 'export const C1U%d_EXAM = ' % n) or []

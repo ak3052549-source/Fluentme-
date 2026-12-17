@@ -40,7 +40,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Six examples overwhelm the reader and hide the rule.",
-                "ar": "ستة أمثلة تُغرق القارئ وتخفي القاعدة."
+                "ar": "ستة أمثلة تغرق القارئ وتخفي القاعدة."
             },
             {
                 "who": "B",
@@ -95,7 +95,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Sum up the argument in one sentence before you answer it.",
-                "ar": "أوجزي الحجّة في جملة واحدة قبل أن تجيبي عنها."
+                "ar": "أوجز الحجّة في جملة واحدة قبل أن تجيب عنها."
             },
             {
                 "who": "A",
@@ -105,7 +105,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Leave out the story and the rule still stands on its own.",
-                "ar": "استبعدي الحكاية وتبقى القاعدة قائمة بذاتها."
+                "ar": "استبعد الحكاية وتبقى القاعدة قائمة بذاتها."
             }
         ]
     },
@@ -129,7 +129,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The lengthy version repeats one point and never names the source.",
-                "ar": "النسخة المستفيضة تكرّر نقطة واحدة ولا تسمّي المصدر قطّ."
+                "ar": "النسخة الطويلة تكرّر نقطة واحدة ولا تسمّي المصدر قطّ."
             },
             {
                 "who": "B",
@@ -174,7 +174,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The persistent question in the piece is who pays.",
-                "ar": "السؤال الذي لا ينقطع في النص هو من يدفع."
+                "ar": "السؤال المثابر في النص هو من يدفع."
             },
             {
                 "who": "A",

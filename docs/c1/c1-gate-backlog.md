@@ -14,6 +14,13 @@ at a time makes the gate's history unreadable.
 
 Until each is wired, every unit runs all four by hand before its commit.
 
+One lesson from the same week, kept here because it is the fourth time: a check
+that names its units by hand stops at the last unit the writer remembered. The
+exam reuse check walked range(1, 14), the dialogue echo check range(1, 13), and
+both stayed silent about the units after them until a reader found the fault
+first. `tests/unit_files.py` is now the one place that decides which units exist,
+and the echo, exam reuse and exam section checks all ask it.
+
 The fourth one is here because of unit 15. Its exercises 2 and 3 reprinted the
 box's own form lines and the exam reuse check called the unit clean: that check
 compares exam items with the practice, never the practice with itself. The pass

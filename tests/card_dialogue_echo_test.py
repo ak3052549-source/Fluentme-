@@ -17,6 +17,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import unit_files  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
 
@@ -34,7 +37,7 @@ def canon(s):
 def main():
     bad = []
     checked = 0
-    for n in range(1, 13):
+    for n in unit_files.c1_with('dialogues'):
         cards = array(os.path.join(DATA, 'c1u%d.ts' % n), 'export const C1U%d = ' % n)
         byen = {}
         for c in cards:
