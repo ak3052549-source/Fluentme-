@@ -240,7 +240,7 @@ seventh-grammar	B2G2	B2G2 (u2). As written, form labels "الفاعل مذكور
 seventh-grammar	B2G3	B2G3 (u3). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G4	B2G4 (u4). As written, example 3: "We lived in a small flat, not: we would live." Wrong because it is a correction note, not a sentence with would, so the box's	open		1	
 seventh-grammar	B2G5	B2G5 (u5). As written, rule: "بعد require أو request أو insist". Wrong because no form and no example uses request or insist, so two thirds of the rule is unexe	verified	039d640e	1	now: بعد require وأشباهها نستخدم that ثم الفاعل ثم الفعل المجرّد
-seventh-grammar	B2G6	B2G6 (u6). As written, form label "الجمع" on "By the end of the week we will have cleared the backlog." Wrong because a plural subject is not a form and marks n	open		1	
+seventh-grammar	B2G6	B2G6 (u6). As written, form label "الجمع" on "By the end of the week we will have cleared the backlog." Wrong because a plural subject is not a form and marks n	verified	c9fbe949	1	read: the label now names the form, not the content
 seventh-grammar	B2G7	B2G7 (u7). As written, rule: "وتأتي في بداية الجملة فاعلًا أو مفعولًا". Wrong because form 2 places it after a preposition (Give the keys to whoever arrives fir	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G8	B2G8 (u8). As written, form labels "الجمع" and "المفرد". Wrong because be due to does not change with number, so the two labels mark no grammatical difference a	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
 seventh-grammar	B2G9	B2G9 (u9). Nothing found.	clean-verdict		1	
@@ -248,7 +248,7 @@ seventh-grammar	B2G10	B2G10 (u10). As written, exercise 1 options B, C, D ("the 
 seventh-grammar	B2G11	Batch 2: B2G11 to B2G20	clean-verdict		1	
 seventh-grammar	B2G11	B2G11 (u11). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G12	B2G12 (u12). As written, examples 1 and 2 and the correction: "the less the deficit is at the end", "the less the monthly total is", "the less the deficit is". 	open		1	
-seventh-grammar	B2G13	B2G13 (u13). As written, the three forms are labelled "مع we", "مع I", "مع they". Wrong because all three sentences have one structure and differ only in subjec	open		1	
+seventh-grammar	B2G13	B2G13 (u13). As written, the three forms are labelled "مع we", "مع I", "مع they". Wrong because all three sentences have one structure and differ only in subjec	verified	c9fbe949	1	read: the label now names the form, not the content
 seventh-grammar	B2G14	B2G14 (u14). As written, exercise 1 key A: "we ordered as many chairs as the room holds", under a rule that covers only the surprising quantity ("لنقول إن الكمي	verified	59d2492a	1	read: the key now agrees with the box
 seventh-grammar	B2G15	B2G15 (u15). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G16	B2G16 (u16). Nothing found.	clean-verdict		1	
@@ -595,12 +595,12 @@ eighth-exam-b	B2U38 item 13	u38, item 13, section underived (listen): the keyed 
 eighth-exam-b	B2U39 item 5	u39, item 5, section B2U39S3: cruelty, persistence and courage all fit "Her ___ lasts one page, and that is enough", so nothing in the item selects courage. Rep	open		1	
 eighth-grammar-a	B2G1	1/4 B2G1-B2G10	open		1	
 eighth-grammar-a	B2G1	Packet-wide: every option in B2G1-B2G24 starts with a lowercase letter ("the technician must have replaced the cable."); every option in B2G26-B2G40 starts with	open		1	
-eighth-grammar-a	B2G1	B2G1 (U1) forms — labels "قرائن قوية / احتمال / استبعاد" name the evidence, so no label names the modal the box teaches. Replace with "must have + التصريف الثال	open		1	
+eighth-grammar-a	B2G1	B2G1 (U1) forms — labels "قرائن قوية / احتمال / استبعاد" name the evidence, so no label names the modal the box teaches. Replace with "must have + التصريف الثال	verified	c9fbe949	1	read: the label now names the form, not the content
 eighth-grammar-a	B2G2	B2G2 (U2) form 3 — "الفاعل بعد by مرة أخرى" labels the same structure as form 1 (agent after by). Replace with the phrasal verb its own example shows: "فعل مركّ	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-a	B2G3	B2G3 (U3) rule — "وعندما يكونون أكثر من اثنين نستخدم one another" states a split English does not enforce; both are used for two or more, one another slightly m	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G4	B2G4 (U4) mistake — "We would live in a small flat near the school." carries no time expression, so nothing in it forces the state reading that makes would wron	clean-verdict		1	
 eighth-grammar-a	B2G5	B2G5 (U5) mistake — "The regulations require that every applicant attends the induction." is standard British English (indicative after require), so the pair ma	closed-inferred		1	read: the mistake line is an error as it stands
-eighth-grammar-a	B2G6	B2G6 (U6) form 2 — label "الجمع" marks the subject's number, not a structure. Replace with the question form and its example: "السؤال: Will you have finished th	open		1	
+eighth-grammar-a	B2G6	B2G6 (U6) form 2 — label "الجمع" marks the subject's number, not a structure. Replace with the question form and its example: "السؤال: Will you have finished th	verified	c9fbe949	1	read: the label now names the form, not the content
 eighth-grammar-a	B2G7	B2G7 (U7) rule — "وتأتي في بداية الجملة فاعلًا أو مفعولًا، ويتبعها فعل يعود عليها" does not cover example 2, where whoever follows a preposition mid-sentence, o	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G8	B2G8 (U8) forms 1-2 — "الجمع / المفرد" mark the subject's number. Replace form 2 with "النفي: The doors are not due to open until six thirty."	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
 eighth-grammar-a	B2G9	B2G9 (U9) form 3 — "ترتيب رسمي" shows the same affirmative declarative as form 1. Replace with "السؤال: Are you to hand over the keys before you leave?"	open		1	
@@ -610,11 +610,11 @@ eighth-grammar-a	B2G11	2/4 B2G11-B2G20	open		1
 eighth-grammar-a	B2G11	B2G11 (U11) form 3 — label "في الماضي" describes the main clause's tense, not a structure, and form 1 is the same structure. Replace with "بعدها نفي: Provided t	open		1	
 eighth-grammar-a	B2G12	B2G12 (U12) rule — "كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة" does not describe its own examples: "The more you set aside" is comparative + sub	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G12	B2G12 (U12) form 2 — label "وصف مكانيّ في الجزء الثاني" describes nothing in "The more we cook at home, the less the monthly total is." Replace with "الجزء الثا	clean-verdict		1	
-eighth-grammar-a	B2G13	B2G13 (U13) forms — labels "مع we / مع I / مع they" mark the person, not a structure; all three sentences are identical in form. Replace with "الإثبات", "النفي:	open		1	
+eighth-grammar-a	B2G13	B2G13 (U13) forms — labels "مع we / مع I / مع they" mark the person, not a structure; all three sentences are identical in form. Replace with "الإثبات", "النفي:	verified	c9fbe949	1	read: the label now names the form, not the content
 eighth-grammar-a	B2G13	B2G13 (U13) rule — "ويأتي بعدها الفعل في المصدر بلا to ثانية" warns about a repeated to, while the mistake line and all four options test the verb after to (wer	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G14	B2G14 (U14) exercise 2 — key A "the fee rose as much as fifteen pounds in a week" is example 1 with two words changed (0.73). Replace with "the repair cost as m	verified	59d2492a	1	read: the key now agrees with the box
-eighth-grammar-a	B2G15	B2G15 (U15) form 3 — label "مع التجميع كله" names the object ("the whole assembly"), not a structure. Replace with "ذكر من فعلها: We had the seal replaced by a 	open		1	
-eighth-grammar-a	B2G16	B2G16 (U16) forms — all three are will be + -ing with a different time phrase, so the labels "وقت محدّد / مع while / مع this time tomorrow" name the time expres	open		1	
+eighth-grammar-a	B2G15	B2G15 (U15) form 3 — label "مع التجميع كله" names the object ("the whole assembly"), not a structure. Replace with "ذكر من فعلها: We had the seal replaced by a 	verified	c9fbe949	1	read: the label now names the form, not the content
+eighth-grammar-a	B2G16	B2G16 (U16) forms — all three are will be + -ing with a different time phrase, so the labels "وقت محدّد / مع while / مع this time tomorrow" name the time expres	refused		1	refused: the three examples are one structure, so the label has to tell them apart
 eighth-grammar-a	B2G18	B2G18 (U18) rule and exercise 2 — "وفي الماضي (was supposed to) يعني أنه كان مفروضًا أن يحدث ولم يحدث" states non-arrival as the meaning, and exercise 2 keys "t	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G19	B2G19 (U19) rule — "وهذا هو الشكل المطلوب في الكتابة الأكاديمية والإسناد" calls fronting required, but leaving the preposition at the end ("the journal which th	open		1	
 eighth-grammar-a	B2G20	B2G20 (U20) exercise 1 — the stem "Which sentence reports without naming who said it?" is satisfied by option B "it says that the lift fails twice a year" as we	open		1	
@@ -627,7 +627,7 @@ eighth-grammar-a	B2G25	B2G25 (U25) mistake — "If the line had been repaired, w
 eighth-grammar-a	B2G27	B2G27 (U27) rule — "ولا نحذف إذا كان الفعل في الماضي التام: the hall which has been sold" names the past perfect, but its example is the present perfect, and ex	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G28	B2G28 (U28) mistake — "He talks as if he owns the bridge." is correct English: as if takes the present when the speaker thinks the situation may be true. Replac	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-a	B2G29	B2G29 (U29) form 3 — "نفي الحدث كله" describes nothing, and the sentence has the same structure and meaning as form 1. Delete form 3 and keep two.	clean-verdict		1	
-eighth-grammar-a	B2G30	B2G30 (U30) forms — the labels "موقفان في جملة / مقابل بين رقمين / مقابل بين حيّين" name the content, and all three sentences are the same structure. Replace fo	open		1	
+eighth-grammar-a	B2G30	B2G30 (U30) forms — the labels "موقفان في جملة / مقابل بين رقمين / مقابل بين حيّين" name the content, and all three sentences are the same structure. Replace fo	refused		1	refused: the three examples are one structure, so the label has to tell them apart
 eighth-grammar-a	B2G30	B2G30 (U30) exercise 2 — key A "The scheme costs thirty thousand, whereas the alternative costs seven." is example 2 with two numbers changed (0.91). Replace wi	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G21	B2G21 (U21): nothing found.	clean-verdict		1	
 eighth-grammar-a	B2G23	B2G23 (U23): nothing found.	clean-verdict		1	
@@ -640,12 +640,12 @@ eighth-grammar-a	B2G35	B2G35 (U35) rule — the rule gives "None of the guests e
 eighth-grammar-a	B2G36	B2G36 (U36) rule — "وتأتي in case بعد الأمر أو الفعل الرئيسي، ويصحّ تقديمها في أول الجملة" contradicts itself in one sentence: it cannot both follow the main ve	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G36	B2G36 (U36) exercise 1 — key A "Leave the keys by the door in case you need them." is the rule's own inline example reordered, and example 3 with its last claus	verified	59d2492a	1	read: the key now agrees with the box
 eighth-grammar-a	B2G37	B2G37 (U37) exercise 1 — key A "He told us not to send the claim before the photographs." is example 3 with "without" changed to "before" (0.90), and the change	verified	b930b7d0	1	read: the key no longer repeats the example
-eighth-grammar-a	B2G37	B2G37 (U37) forms — the labels "نقل النهي / المفعول بعد told / النهي عن إرسال شيء" all describe the same told + object + not to structure with different content	open		1	
-eighth-grammar-a	B2G38	B2G38 (U38) forms — the labels "المعنى المبني للمجهول / ما يحتاج إلى تعبئة / ما يحتاج إلى تفريغ" name what needs doing, not a structure; all three are need + -i	open		1	
+eighth-grammar-a	B2G37	B2G37 (U37) forms — the labels "نقل النهي / المفعول بعد told / النهي عن إرسال شيء" all describe the same told + object + not to structure with different content	refused		1	refused: the three examples are one structure, so the label has to tell them apart
+eighth-grammar-a	B2G38	B2G38 (U38) forms — the labels "المعنى المبني للمجهول / ما يحتاج إلى تعبئة / ما يحتاج إلى تفريغ" name what needs doing, not a structure; all three are need + -i	refused		1	refused: the three examples are one structure, so the label has to tell them apart
 eighth-grammar-a	B2G38	B2G38 (U38) exercise 1 — key A "The bags need unpacking in the hall." is example 3 with the ending changed (0.70). Replace with "The bags need labelling before 	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G39	B2G39 (U39) exercise 2 — the stem "Which sentence says how long the activity had gone on?" is also satisfied by option D "She had run for two pages before the d	open		1	
-eighth-grammar-a	B2G39	B2G39 (U39) forms — the labels "قراءة استمرت ساعة / حمل استمر يومين / جدل استمر ساعة" all describe the same had been + -ing with different content. Replace form	open		1	
-eighth-grammar-a	B2G40	B2G40 (U40) forms 1 and 3 — "اسم بعدها" and "اسم بعد despite" label the same structure, a noun after despite. Replace form 3 with "جملة كاملة لا تصحّ: Despite t	open		1	
+eighth-grammar-a	B2G39	B2G39 (U39) forms — the labels "قراءة استمرت ساعة / حمل استمر يومين / جدل استمر ساعة" all describe the same had been + -ing with different content. Replace form	refused		1	refused: the three examples are one structure, so the label has to tell them apart
+eighth-grammar-a	B2G40	B2G40 (U40) forms 1 and 3 — "اسم بعدها" and "اسم بعد despite" label the same structure, a noun after despite. Replace form 3 with "جملة كاملة لا تصحّ: Despite t	verified	c9fbe949	1	read: the label now names the form, not the content
 eighth-grammar-a	B2G40	B2G40 (U40) exercise 2 — key B "In spite of losing two weeks, they finished." is example 2 with its last two words cut (0.88). Replace with "In spite of the noi	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G34	B2G34 (U34): nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G1	B2G1 (u1). nothing found.	clean-verdict		1	
