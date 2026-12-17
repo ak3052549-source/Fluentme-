@@ -12,7 +12,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The flat is vacant now, so we can walk around without disturbing anyone.",
-                "ar": "الشقة خالية الآن، فيمكننا التجول دون إزعاج أحد."
+                "ar": "الشقة خالية الآن، فيمكننا التجوّل دون إزعاج أحد."
             },
             {
                 "who": "B",
@@ -325,7 +325,7 @@ export const B2U2_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I will. I am not planning to leave. My belongings are barely unpacked.",
-                "ar": "سأفعل. لا أخطّط للرحيل. أغراضي لم تُفرّغ بعد."
+                "ar": "سأفعل. لا أخطّط للرحيل. بالكاد فرّغت أغراضي من الصناديق."
             },
             {
                 "who": "A",

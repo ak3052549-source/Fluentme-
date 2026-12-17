@@ -16,7 +16,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That was the summer Dad photographed us on every birthday, against the same wall.",
-                "ar": "كان ذلك الصيف الذي صوّرنا فيه أبي في كل عيد ميلاد أمام الحائط نفسه."
+                "ar": "كان ذلك الصيف الذي كان أبي يصوّرنا فيه في كل عيد ميلاد أمام الحائط نفسه."
             },
             {
                 "who": "A",
@@ -76,7 +76,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "He believed in you. The aspiration was yours, not mine.",
-                "ar": "كان يؤمن بك. التطلّع كان تطلّعك أنتِ، لا تطلّعي."
+                "ar": "كان يؤمن بك. كان طموحك أنتِ، لا طموحي."
             },
             {
                 "who": "A",
@@ -269,7 +269,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "A nurse. My aspiration at fifteen was to be a photographer.",
-                "ar": "ممرض. كان تطلّعي في الخامسة عشرة أن أصبح مصوّرًا في الخامسة عشرة أن أصبح مصوّرًا."
+                "ar": "ممرض. كان طموحي في الخامسة عشرة أن أصبح مصوّرًا."
             },
             {
                 "who": "A",

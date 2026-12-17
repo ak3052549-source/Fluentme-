@@ -191,7 +191,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "You can, and the interest goes down when you do. The rise in the rate last year is why it matters more now.",
-                "ar": "يمكنك، والفوائد تنخفض حين تفعل. ارتفاع النسبة العام الماضي هو سبب أن الأمر صار أهم الآن."
+                "ar": "يمكنك، والفوائد تنخفض حين تفعل. ارتفاع النسبة العام الماضي هو ما جعل الأمر أهم الآن."
             },
             {
                 "who": "B",
@@ -260,12 +260,12 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The rent, the loan on the washing machine, and the pension contribution I make for my mother.",
-                "ar": "الإيجار، وقرض الغسالة، وما أدفعه لأمي في المعاش."
+                "ar": "الإيجار، وقرض الغسالة، واشتراك المعاش الذي أدفعه لأمي."
             },
             {
                 "who": "C",
                 "en": "That is a household of two, and the fixed part is more than half.",
-                "ar": "هذه أسرة من اثنين، والجزء الثابت أكثر من النصف."
+                "ar": "هذه أسرة من فردين، والجزء الثابت أكثر من النصف."
             },
             {
                 "who": "A",

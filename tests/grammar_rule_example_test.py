@@ -16,6 +16,7 @@ Four comparisons, each one exact:
             would rather, as if, wish, needn't, so that), at least one example
             carries it; a box may carry the contrasting sentence on purpose
 """
+import difflib
 import glob
 import io
 import json
@@ -67,18 +68,27 @@ def main():
             bad = wrong.group(1).strip()
             if right and right == bad:
                 problems.append('%s: the correction is the mistake again' % bid)
-            elif right and not any(right[:30] in e for e in exs):
-                # A correction that is not one of the examples has to repair the
-                # sentence in front of the learner. Nine readers in the ninth pass
-                # filed the opposite rule as a fault: a correction about another
-                # subject shows nothing about the words that were wrong. So an
-                # example is allowed but no longer required; two content words in
-                # common with the mistake is.
-                words = lambda t: set(w.lower() for w in re.findall(r"[A-Za-z']{4,}", t))
-                shared = words(right) & words(bad)
-                if len(shared) < 2 and len(shared) < len(words(bad)) - 1:
-                    problems.append('%s: the correction %r neither quotes an example '
-                                    'nor repairs the mistake %r' % (bid, right[:60], bad[:60]))
+            else:
+                # The correction has to repair the sentence in front of the learner:
+                # it must be the mistake with a small repair, not a different
+                # sentence about the same subject. The rule this replaced asked the
+                # opposite - that the correction quote one of the box's examples -
+                # and eleven rows in the ninth pass filed it as the fault. Run
+                # against the text before those fixes, this condition fails on all
+                # eleven; quoting an example alone passes there, which is why the
+                # example is no longer enough.
+                #
+                # The budget is wider for a fragment, because repairing one means
+                # supplying the clause it is missing: "Whereas the residents want
+                # the trees" needs its main clause before it is a sentence at all.
+                toks = lambda t: re.findall(r"[A-Za-z']+", t.lower())
+                budget = 3 if len(toks(bad)) > 8 else 6
+                sm = difflib.SequenceMatcher(a=toks(bad), b=toks(right))
+                cost = sum(max(i2 - i1, j2 - j1)
+                           for tag, i1, i2, j1, j2 in sm.get_opcodes() if tag != 'equal')
+                if cost > budget:
+                    problems.append('%s: the correction %r is not the mistake %r '
+                                    'repaired (%d edits)' % (bid, right[:60], bad[:60], cost))
         pattern = (box.get('pattern') or '').lower()
         for name, test in SURFACE:
             if name in pattern and exs:

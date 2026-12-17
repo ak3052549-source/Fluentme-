@@ -47,7 +47,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "She is junior and she is eager, and eagerness covers a lot at the start.",
-                "ar": "هي الأحدث في الوردية وهي متحمّسة، والتلهّف يغطي الكثير في البداية في البداية."
+                "ar": "هي الأحدث في الوردية وهي متحمّسة، والتلهّف يغطي الكثير في البداية."
             },
             {
                 "who": "A",

@@ -173,7 +173,7 @@ export const B2U1_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It's a useful clue, but I wouldn't dismiss the email based on that alone.",
-                "ar": "إنها قرينة مفيدة، لكنني لن أرفض الرسالة بناءً على ذلك وحده بناءً على ذلك وحده."
+                "ar": "إنها قرينة مفيدة، لكنني لن أرفض الرسالة بناءً على ذلك وحده."
             },
             {
                 "who": "A",

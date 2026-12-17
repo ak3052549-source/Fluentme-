@@ -56,12 +56,12 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Is the licence commercial? The agent said commercial.",
-                "ar": "هل الترخيص تجاري؟ الوكيل قال تجارية."
+                "ar": "هل الترخيص تجاري؟ الوكيل قال تجاري."
             },
             {
                 "who": "B",
                 "en": "It is, and it covers food, not only drinks.",
-                "ar": "نعم، وتغطي الطعام لا المشروبات فقط."
+                "ar": "نعم، ويغطي الطعام لا المشروبات فقط."
             },
             {
                 "who": "A",

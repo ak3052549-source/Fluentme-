@@ -325,7 +325,7 @@ export const B2U25_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is the whole story of this week, and my annoyance is with the door.",
-                "ar": "هذه قصة هذا الأسبوع كلها، وانزعاجي من الباب."
+                "ar": "هذه قصة هذا الأسبوع كلها، وانزعاجي كله من الباب."
             },
             {
                 "who": "B",

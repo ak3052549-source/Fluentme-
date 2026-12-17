@@ -11,7 +11,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The reservoir is at eighteen per cent, and the model said twenty-two.",
-                "ar": "الخزان عند ثمانية عشر بالمئة، والنموذج قال اثنين وعشرين."
+                "ar": "الخزّان عند ثمانية عشر بالمئة، والنموذج قال اثنين وعشرين."
             },
             {
                 "who": "B",
