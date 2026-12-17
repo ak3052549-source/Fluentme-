@@ -236,7 +236,7 @@ seventh-exam	B2U39 item 5	u39, item 5 (word): the reason ends "and his lasts one
 seventh-exam	B2U21 item 12	2. Speaker gender and casting. Stems in several units say "the man" or "the woman" while the packet marks only A, B and C. Two findings came out of that gap by 	open		1	
 seventh-grammar	B2G1	Batch 1: B2G1 to B2G10	clean-verdict		1	
 seventh-grammar	B2G1	B2G1 (u1). As written, exercise 2 option A: "it's possible they sent it twice, but they aren't sure." Wrong because "they" reads as the senders being unsure, wh	open		1	
-seventh-grammar	B2G2	B2G2 (u2). As written, form labels "الفاعل مذكور" (The flat rented by the previous tenant) and "من فعلها" (The shelves put up by the owner). Wrong because both 	open		1	
+seventh-grammar	B2G2	B2G2 (u2). As written, form labels "الفاعل مذكور" (The flat rented by the previous tenant) and "من فعلها" (The shelves put up by the owner). Wrong because both 	verified	ca2f0242	1	read: the label now names the structure
 seventh-grammar	B2G3	B2G3 (u3). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G4	B2G4 (u4). As written, example 3: "We lived in a small flat, not: we would live." Wrong because it is a correction note, not a sentence with would, so the box's	open		1	
 seventh-grammar	B2G5	B2G5 (u5). As written, rule: "بعد require أو request أو insist". Wrong because no form and no example uses request or insist, so two thirds of the rule is unexe	verified	039d640e	1	now: بعد require وأشباهها نستخدم that ثم الفاعل ثم الفعل المجرّد
@@ -596,7 +596,7 @@ eighth-exam-b	B2U39 item 5	u39, item 5, section B2U39S3: cruelty, persistence an
 eighth-grammar-a	B2G1	1/4 B2G1-B2G10	open		1	
 eighth-grammar-a	B2G1	Packet-wide: every option in B2G1-B2G24 starts with a lowercase letter ("the technician must have replaced the cable."); every option in B2G26-B2G40 starts with	open		1	
 eighth-grammar-a	B2G1	B2G1 (U1) forms — labels "قرائن قوية / احتمال / استبعاد" name the evidence, so no label names the modal the box teaches. Replace with "must have + التصريف الثال	open		1	
-eighth-grammar-a	B2G2	B2G2 (U2) form 3 — "الفاعل بعد by مرة أخرى" labels the same structure as form 1 (agent after by). Replace with the phrasal verb its own example shows: "فعل مركّ	open		1	
+eighth-grammar-a	B2G2	B2G2 (U2) form 3 — "الفاعل بعد by مرة أخرى" labels the same structure as form 1 (agent after by). Replace with the phrasal verb its own example shows: "فعل مركّ	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-a	B2G3	B2G3 (U3) rule — "وعندما يكونون أكثر من اثنين نستخدم one another" states a split English does not enforce; both are used for two or more, one another slightly m	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G4	B2G4 (U4) mistake — "We would live in a small flat near the school." carries no time expression, so nothing in it forces the state reading that makes would wron	clean-verdict		1	
 eighth-grammar-a	B2G5	B2G5 (U5) mistake — "The regulations require that every applicant attends the induction." is standard British English (indicative after require), so the pair ma	open		1	
@@ -650,7 +650,7 @@ eighth-grammar-a	B2G40	B2G40 (U40) exercise 2 — key B "In spite of losing two 
 eighth-grammar-a	B2G34	B2G34 (U34): nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G1	B2G1 (u1). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G2	B2G2 (u2). form "المكان: We checked every door damaged in the move." -> "بعد حرف جر لا مكان: We checked every door damaged in the move." ("in the move" is an ev	open		1	
-eighth-grammar-b	B2G2	B2G2 (u2). form label "الفاعل بعد by مرة أخرى" -> "who/which محذوفة: The shelves put up by the owner are still in the hall." (repeats form 1's label, marks noth	open		1	
+eighth-grammar-b	B2G2	B2G2 (u2). form label "الفاعل بعد by مرة أخرى" -> "who/which محذوفة: The shelves put up by the owner are still in the hall." (repeats form 1's label, marks noth	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-b	B2G3	B2G3 (u3). rule "وعندما يكونون أكثر من اثنين نستخدم one another" -> "ومع أكثر من اثنين يكثر one another، وeach other صحيحة مع أي عدد." (rule makes correct Engli	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G4	B2G4 (u4). mistake "We would live in a small flat near the school." -> "When we first moved here, we would live in a small flat near the school." (the line is c	open		1	
 eighth-grammar-b	B2G5	B2G5 (u5). exercise 2 option B "the faculty requires that a student doesn't submit late work." -> "the faculty requires that a student not submits late work." (	open		1	
@@ -666,19 +666,19 @@ eighth-grammar-b	B2G12	B2G12 (u12). rule "كل جزء يبدأ بـ the ويأت
 eighth-grammar-b	B2G13	B2G13 (u13). forms "مع we / مع I / مع they" -> "الإثبات: We were going to open in April, but the licence came late." / "بعدها المصدر: I was going to print the p	open		1	
 eighth-grammar-b	B2G13	B2G13 (u13). rule "للحديث عن خطة في الماضي لم تتحقق أو تغيّرت" -> "لخطة في الماضي، وغالبًا لم تتحقق أو تغيّرت" (was going to does not itself say the plan failed	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G13	B2G13 (u13). exercise 2 "They were going to print it on Friday." key A "the plan was dropped or blocked." -> stem "They were going to print it on Friday, but th	open		1	
-eighth-grammar-b	B2G14	B2G14 (u14). form "مع كمية المخزون: The decrease was as much as half the stock." -> "as much as + كمية: The decrease was as much as half the stock." (label name	open		1	
+eighth-grammar-b	B2G14	B2G14 (u14). form "مع كمية المخزون: The decrease was as much as half the stock." -> "as much as + كمية: The decrease was as much as half the stock." (label name	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-b	B2G15	B2G15 (u15). form "مع التجميع كله: They had the whole assembly rebuilt after the flaw." -> "ذكر من فعلها بـ by: They had the whole assembly rebuilt by the same 	open		1	
 eighth-grammar-b	B2G16	B2G16 (u16). forms "وقت محدّد / مع while / مع this time tomorrow" -> "الإثبات: At nine on Thursday we will be rolling out the patch to the first group." / "النف	open		1	
 eighth-grammar-b	B2G17	B2G17 (u17). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G18	B2G18 (u18). rule "وفي الماضي (was supposed to) يعني أنه كان مفروضًا أن يحدث ولم يحدث" -> "وغالبًا يعني أنه كان مفروضًا أن يحدث ولم يحدث" (the past form does no	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G19	B2G19 (u19). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G20	B2G20 (u20). nothing found.	clean-verdict		1	
-eighth-grammar-b	B2G21	B2G21 (u21). form "do + المصدر مع الجمع: They do deny it, and the denial is the story." -> "الإثبات: They do deny it, and the denial is the story." (label marks	open		1	
+eighth-grammar-b	B2G21	B2G21 (u21). form "do + المصدر مع الجمع: They do deny it, and the denial is the story." -> "الإثبات: They do deny it, and the denial is the story." (label marks	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-b	B2G22	B2G22 (u22). mistake "If they had told the members, the dismissal would be legal." -> "If they would have told the members, the dismissal would have been legal.	open		1	
 eighth-grammar-b	B2G23	B2G23 (u23). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G24	B2G24 (u24). form "الجملة كاملة بين فاصلتين: The letter, which two hundred people signed, asked for one thing." -> "whose: The manager, whose office is upstairs	open		1	
 eighth-grammar-b	B2G25	B2G25 (u25). mistake "If the line had been repaired, we would not have been on this coach then." -> "If the line would have been repaired, we would not be on th	open		1	
-eighth-grammar-b	B2G25	B2G25 (u25). form "سبب ماضٍ ونتيجة حاضرة: If they had printed the diversion, I would know where I am." repeats the label of form 1 -> "سبب ماضٍ منفٍ: If they ha	open		1	
+eighth-grammar-b	B2G25	B2G25 (u25). form "سبب ماضٍ ونتيجة حاضرة: If they had printed the diversion, I would know where I am." repeats the label of form 1 -> "سبب ماضٍ منفٍ: If they ha	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-b	B2G26	B2G26 (u26). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G27	B2G27 (u27). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G28	B2G28 (u28). exercise 1 option A "The visitor speaks as though he had built the wall himself." -> "The visitor speaks as though he is building the wall." (A is 	open		1	
