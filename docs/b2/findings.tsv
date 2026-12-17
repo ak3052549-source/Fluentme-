@@ -235,19 +235,19 @@ seventh-exam	B2U34 item 1	u34, item 1 (word): the reason explains the key with a
 seventh-exam	B2U39 item 5	u39, item 5 (word): the reason ends "and his lasts one page" for an item whose subject is "Her", so the reason describes a different character from the one the 	open		1	
 seventh-exam	B2U21 item 12	2. Speaker gender and casting. Stems in several units say "the man" or "the woman" while the packet marks only A, B and C. Two findings came out of that gap by 	open		1	
 seventh-grammar	B2G1	Batch 1: B2G1 to B2G10	clean-verdict		1	
-seventh-grammar	B2G1	B2G1 (u1). As written, exercise 2 option A: "it's possible they sent it twice, but they aren't sure." Wrong because "they" reads as the senders being unsure, wh	open		1	
+seventh-grammar	B2G1	B2G1 (u1). As written, exercise 2 option A: "it's possible they sent it twice, but they aren't sure." Wrong because "they" reads as the senders being unsure, wh	verified	04d7149c	1	read: fixed in this slice
 seventh-grammar	B2G2	B2G2 (u2). As written, form labels "الفاعل مذكور" (The flat rented by the previous tenant) and "من فعلها" (The shelves put up by the owner). Wrong because both 	verified	ca2f0242	1	read: the label now names the structure
 seventh-grammar	B2G3	B2G3 (u3). Nothing found.	clean-verdict		1	
-seventh-grammar	B2G4	B2G4 (u4). As written, example 3: "We lived in a small flat, not: we would live." Wrong because it is a correction note, not a sentence with would, so the box's	open		1	
+seventh-grammar	B2G4	B2G4 (u4). As written, example 3: "We lived in a small flat, not: we would live." Wrong because it is a correction note, not a sentence with would, so the box's	closed-inferred		1	read: the third example is a full sentence already
 seventh-grammar	B2G5	B2G5 (u5). As written, rule: "بعد require أو request أو insist". Wrong because no form and no example uses request or insist, so two thirds of the rule is unexe	verified	039d640e	1	now: بعد require وأشباهها نستخدم that ثم الفاعل ثم الفعل المجرّد
 seventh-grammar	B2G6	B2G6 (u6). As written, form label "الجمع" on "By the end of the week we will have cleared the backlog." Wrong because a plural subject is not a form and marks n	verified	c9fbe949	1	read: the label now names the form, not the content
 seventh-grammar	B2G7	B2G7 (u7). As written, rule: "وتأتي في بداية الجملة فاعلًا أو مفعولًا". Wrong because form 2 places it after a preposition (Give the keys to whoever arrives fir	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G8	B2G8 (u8). As written, form labels "الجمع" and "المفرد". Wrong because be due to does not change with number, so the two labels mark no grammatical difference a	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
 seventh-grammar	B2G9	B2G9 (u9). Nothing found.	clean-verdict		1	
-seventh-grammar	B2G10	B2G10 (u10). As written, exercise 1 options B, C, D ("the room remembers what is one number", "what is the room remembers one number", "the room what remembers 	open		1	
+seventh-grammar	B2G10	B2G10 (u10). As written, exercise 1 options B, C, D ("the room remembers what is one number", "what is the room remembers one number", "the room what remembers 	refused		1	refused: the item tests exactly what the reader objects to
 seventh-grammar	B2G11	Batch 2: B2G11 to B2G20	clean-verdict		1	
 seventh-grammar	B2G11	B2G11 (u11). Nothing found.	clean-verdict		1	
-seventh-grammar	B2G12	B2G12 (u12). As written, examples 1 and 2 and the correction: "the less the deficit is at the end", "the less the monthly total is", "the less the deficit is". 	open		1	
+seventh-grammar	B2G12	B2G12 (u12). As written, examples 1 and 2 and the correction: "the less the deficit is at the end", "the less the monthly total is", "the less the deficit is". 	verified	04d7149c	1	read: fixed in this slice
 seventh-grammar	B2G13	B2G13 (u13). As written, the three forms are labelled "مع we", "مع I", "مع they". Wrong because all three sentences have one structure and differ only in subjec	verified	c9fbe949	1	read: the label now names the form, not the content
 seventh-grammar	B2G14	B2G14 (u14). As written, exercise 1 key A: "we ordered as many chairs as the room holds", under a rule that covers only the surprising quantity ("لنقول إن الكمي	verified	59d2492a	1	read: the key now agrees with the box
 seventh-grammar	B2G15	B2G15 (u15). Nothing found.	clean-verdict		1	
@@ -259,7 +259,7 @@ seventh-grammar	B2G20	B2G20 (u20). As written, exercise 1: "Which sentence repor
 seventh-grammar	B2G21	Batch 3: B2G21 to B2G30	clean-verdict		1	
 seventh-grammar	B2G21	B2G21 (u21). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G22	B2G22 (u22). Nothing found.	clean-verdict		1	
-seventh-grammar	B2G23	B2G23 (u23). As written, example 1: "I am used to the punctuality the early shift needs." Wrong because a shift does not need punctuality, so the one form teach	open		1	
+seventh-grammar	B2G23	B2G23 (u23). As written, example 1: "I am used to the punctuality the early shift needs." Wrong because a shift does not need punctuality, so the one form teach	verified	04d7149c	1	read: fixed in this slice
 seventh-grammar	B2G24	B2G24 (u24). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G25	B2G25 (u25). As written, common mistake: "If the line had been repaired, we would not have been on this coach", corrected to "we would not be". Wrong because th	closed-inferred		1	read: the mistake line is an error as it stands
 seventh-grammar	B2G26	B2G26 (u26). Nothing found.	clean-verdict		1	
@@ -603,7 +603,7 @@ eighth-grammar-a	B2G5	B2G5 (U5) mistake — "The regulations require that every 
 eighth-grammar-a	B2G6	B2G6 (U6) form 2 — label "الجمع" marks the subject's number, not a structure. Replace with the question form and its example: "السؤال: Will you have finished th	verified	c9fbe949	1	read: the label now names the form, not the content
 eighth-grammar-a	B2G7	B2G7 (U7) rule — "وتأتي في بداية الجملة فاعلًا أو مفعولًا، ويتبعها فعل يعود عليها" does not cover example 2, where whoever follows a preposition mid-sentence, o	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G8	B2G8 (U8) forms 1-2 — "الجمع / المفرد" mark the subject's number. Replace form 2 with "النفي: The doors are not due to open until six thirty."	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
-eighth-grammar-a	B2G9	B2G9 (U9) form 3 — "ترتيب رسمي" shows the same affirmative declarative as form 1. Replace with "السؤال: Are you to hand over the keys before you leave?"	open		1	
+eighth-grammar-a	B2G9	B2G9 (U9) form 3 — "ترتيب رسمي" shows the same affirmative declarative as form 1. Replace with "السؤال: Are you to hand over the keys before you leave?"	verified	04d7149c	1	read: fixed in this slice
 eighth-grammar-a	B2G10	B2G10 (U10) exercise 1 — key A "what the corridor remembers is one number" is example 1 with one noun changed (0.90 by measurement). Replace with "what the ledg	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G10	B2G10 (U10) rule, addition — "ويكون be مفردًا لأن What تعني «الشيء الذي»" is too absolute: with a plural complement, "What we need are four slides" is also stan	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G11	2/4 B2G11-B2G20	clean-verdict		1	clean verdict: not a finding
@@ -633,7 +633,7 @@ eighth-grammar-a	B2G21	B2G21 (U21): nothing found.	clean-verdict		1
 eighth-grammar-a	B2G23	B2G23 (U23): nothing found.	clean-verdict		1	
 eighth-grammar-a	B2G26	B2G26 (U26): nothing found.	clean-verdict		1	
 eighth-grammar-a	B2G31	4/4 B2G31-B2G40	clean-verdict		1	clean verdict: not a finding
-eighth-grammar-a	B2G31	B2G31 (U31) exercise 1 — option B "I stand at the front so that the back row see the movement." uses the present simple the rule explicitly allows, with the plu	open		1	
+eighth-grammar-a	B2G31	B2G31 (U31) exercise 1 — option B "I stand at the front so that the back row see the movement." uses the present simple the rule explicitly allows, with the plu	verified	04d7149c	1	read: fixed in this slice
 eighth-grammar-a	B2G32	B2G32 (U32) mistake — "I wish I didn't say that." is correct English for a habit ("I wish I didn't say that every time"), so the pair never shows why it is wron	refused		1	refused: with yesterday the reference is one past event, so the past perfect is required
 eighth-grammar-a	B2G33	B2G33 (U33) mistake — "Even though the hall opens tonight, we have no beds." is correct when the opening is a known fact, so the pair has no error in it. Replac	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-a	B2G35	B2G35 (U35) rule — the rule gives "None of the guests eats meat" and then says "والفعل بعد none of يأتي جمعًا في هذا المعنى", contradicting itself in adjacent s	verified	2b07f305	1	read: the rule now says what its own examples show
@@ -661,7 +661,7 @@ eighth-grammar-b	B2G9	B2G9 (u9). nothing found.	clean-verdict		1
 eighth-grammar-b	B2G10	B2G10 (u10). rule "ويكون be مفردًا لأن What تعني الشيء الذي" -> "ويكون be مفردًا مع الاسم المفرد، ويجوز جمعه مع الجمع: What we need are four slides." (rule forb	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G10	B2G10 (u10). exercise 1 option A "what the corridor remembers is one number." -> "what the last page shows is one date." (key repeats example 1 with one noun ch	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-b	B2G11	B2G11 (u11). form "في الماضي: They signed, provided that the warranty covers two years." -> "شرط في الحاضر بعد فعل ماضٍ: They signed, provided that the warranty	verified	a3d14723	1	read: the label names the form
-eighth-grammar-b	B2G12	B2G12 (u12). form "وصف مكانيّ في الجزء الثاني: The more we cook at home, the less the monthly total is." -> "الجزء الثاني باسم: The more we cook at home, the le	open		1	
+eighth-grammar-b	B2G12	B2G12 (u12). form "وصف مكانيّ في الجزء الثاني: The more we cook at home, the less the monthly total is." -> "الجزء الثاني باسم: The more we cook at home, the le	verified	04d7149c	1	read: fixed in this slice
 eighth-grammar-b	B2G12	B2G12 (u12). rule "كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة" -> "يأتي بعده صفة أو ظرف في صيغة المقارنة، أو اسم بعد more/less: the less the mont	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G13	B2G13 (u13). forms "مع we / مع I / مع they" -> "الإثبات: We were going to open in April, but the licence came late." / "بعدها المصدر: I was going to print the p	closed-inferred		1	read: fixed or relabelled earlier in this run
 eighth-grammar-b	B2G13	B2G13 (u13). rule "للحديث عن خطة في الماضي لم تتحقق أو تغيّرت" -> "لخطة في الماضي، وغالبًا لم تتحقق أو تغيّرت" (was going to does not itself say the plan failed	verified	2b07f305	1	read: the rule now says what its own examples show
@@ -692,7 +692,7 @@ eighth-grammar-b	B2G33	B2G33 (u33). nothing found.	clean-verdict		1
 eighth-grammar-b	B2G34	B2G34 (u34). example 2 "The purse is worth nothing and the cards are worth a week." -> "The purse is worth nothing and the cards are worth a week of groceries."	clean-verdict		1	
 eighth-grammar-b	B2G35	B2G35 (u35). rule "والفعل بعد none of يأتي جمعًا في هذا المعنى" -> "والفعل بعد none of يجوز مفردًا أو جمعًا، والمفرد أكثر رسمية." (contradicts the rule's own ex	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G35	B2G35 (u35). rule "ونتركهما مع not all + الاسم مباشرة" -> "ونضع the أو الضمير بعد none of، وبعد not all من غير of: Not all the guests eat meat، أو Not all of th	verified	2b07f305	1	read: the rule now says what its own examples show
-eighth-grammar-b	B2G36	B2G36 (u36). form/example 2 "Do not use the lift in case there is a fire." -> "Take the stairs in case the lift stops." (the precaution does not follow: you avo	open		1	
+eighth-grammar-b	B2G36	B2G36 (u36). form/example 2 "Do not use the lift in case there is a fire." -> "Take the stairs in case the lift stops." (the precaution does not follow: you avo	refused		1	refused: the item tests exactly what the reader objects to
 eighth-grammar-b	B2G37	B2G37 (u37). exercise 1 option A "He told us not to send the claim before the photographs." -> "He told us not to post the claim without the photographs." (the 	closed-inferred		1	read: fixed or relabelled earlier in this run
 eighth-grammar-b	B2G38	B2G38 (u38). forms "ما يحتاج إلى تعبئة / ما يحتاج إلى تفريغ" -> "المضارع: The car needs filling before the toll." / "الماضي: The bags needed unpacking at the ca	refused		1	refused: same decision as the label slice, the three forms are one structure
 eighth-grammar-b	B2G38	B2G38 (u38). exercise 1 option A "The bags need unpacking in the hall." -> "The windows need cleaning before the viewing." (key repeats example 3, "The bags nee	verified	b930b7d0	1	read: the key no longer repeats the example
