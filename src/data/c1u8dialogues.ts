@@ -4,7 +4,7 @@ export const C1U8_DIALOGUES = [
         "id": "D237",
         "title_ar": "عيب في التصميم أم في التنفيذ",
         "title_en": "A fault in the design or in the delivery",
-        "scene_ar": "مديرة المكتب ومحلّلة تقرآن لماذا فشلت السياسة، وتختلفان في موضع العيب.",
+        "scene_ar": "مديرة المكتب ومحلّلة تدرسان سبب فشل السياسة، وتختلفان في موضع العيب.",
         "book_ref": "",
         "lines": [
             {
@@ -75,7 +75,7 @@ export const C1U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The two versions of the form, and one hour with the clerk who printed them.",
-                "ar": "نسختي النموذج، وساعة مع الموظف الذي طبعهما."
+                "ar": "نسختَيِ النموذج، وساعة مع الموظف الذي طبعهما."
             },
             {
                 "who": "A",
@@ -288,7 +288,7 @@ export const C1U8_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The rule was meant to regulate the second market.",
-                "ar": "كانت القاعدة مقصودة لتنظيم السوق الثاني."
+                "ar": "كان المقصود بالقاعدة تنظيم السوق الثاني."
             },
             {
                 "who": "B",

@@ -5,6 +5,21 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D240: [
+        { q: "In Listening 1, what does the manager say compels them to decide before September?", options: ["The money.", "The board.", "The guidance.", "The trial."], answer: 0, why: "\"No, but the money compels us to decide before September.\"" },
+        { q: "What is the default if nobody decides?", options: ["Keeping what they have.", "Closing the second site.", "Starting the pilot.", "Asking the board."], answer: 0, why: "\"The default is to keep what we have, and that is the worst option.\"" },
+        { q: "Where does the condition go?", options: ["Under the recommendation.", "In a footnote.", "In the minutes.", "On the last page."], answer: 0, why: "\"Then I will put the condition under the recommendation, not in a footnote.\"" },
+    ],
+    D241: [
+        { q: "In Listening 2, what does the report fail to do?", options: ["Differentiate the two risks.", "Name the condition.", "Give the cost.", "List the regions."], answer: 0, why: "\"The report does not differentiate the two risks at all.\"" },
+        { q: "What is the hardest test they have?", options: ["Equity between the regions.", "The cost of the trial.", "The board vote.", "The review date."], answer: 0, why: "\"Equity between the regions is the hardest test we have.\"" },
+        { q: "What needs approval?", options: ["Anything in excess of two weeks.", "Any trial at all.", "Any new region.", "Any second payment."], answer: 0, why: "\"And anything in excess of two weeks needs approval.\"" },
+    ],
+    D242: [
+        { q: "In Listening 3, what can they eliminate today?", options: ["Two of the four options.", "The trial.", "The condition.", "The review."], answer: 0, why: "\"Then we can eliminate two of the four options today.\"" },
+        { q: "What would make the recommendation wrong?", options: ["The second payment arriving in July.", "The board refusing it.", "The trial costing more.", "The review moving."], answer: 0, why: "\"If the second payment arrives in July, the pilot starts too late.\"" },
+        { q: "How long should the paragraph be?", options: ["Four lines.", "One page.", "Two paragraphs.", "As long as needed."], answer: 0, why: "\"Then write the paragraph, and keep it to four lines.\"" },
+    ],
     D237: [
         { q: "In Listening 1, what is the deficiency in the design?", options: ["The rule asks for a document nobody can produce.", "The form is too short.", "The training was late.", "The office has no staff."], answer: 0, why: "\"The design has a deficiency: the rule asks for a document nobody can produce.\"" },
         { q: "Where is the defect?", options: ["In the form itself.", "In the guidance.", "In the training.", "In the second office."], answer: 0, why: "\"The defect is in the form itself, and it appears in every copy printed after June.\"" },
@@ -2154,6 +2169,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D237: { a: 'مديرة المكتب', b: 'المحلّلة' },
     D238: { a: 'المدير', b: 'موظف الفحص' },
     D239: { a: 'المديرة', b: 'المسؤول القانوني' },
+    D240: { a: 'المحلّلة', b: 'المدير' },
+    D241: { a: 'مديرة أولى', b: 'مديرة ثانية' },
+    D242: { a: 'المسؤولة', b: 'المسؤول المالي' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

@@ -367,7 +367,7 @@ export const C1U6 = [
         "en": "allow for",
         "ar": "يراعي",
         "pos": "فعل مركب",
-        "sense": "plan for something that may happen",
+        "sense": "plan for something that May happen",
         "ex_en": "The plan allows for one delay and not two.",
         "ex_ar": "الخطة تراعي تأخيرًا واحدًا، لا اثنين.",
         "section": "C1U6S5",
