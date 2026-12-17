@@ -495,9 +495,9 @@ export const C1U7_PATTERNS = [
                 "why_ar": "by تأتي قبل المفعول: stand by the decision"
             },
             {
-                "en": "The decision was stood by the chair.",
+                "en": "The chair stood on the decision when the room turned against it.",
                 "ok": false,
-                "why_ar": "stand by لا تُستعمل بهذا الشكل في هذا المعنى؛ الصواب The chair stood by the decision"
+                "why_ar": "stand by، لا stand on، في هذا المعنى: stood by the decision"
             }
         ],
         "src": "added"
@@ -545,9 +545,9 @@ export const C1U7_PATTERNS = [
                 "why_ar": "to تأتي قبل ما نواجهه: face up to the cost"
             },
             {
-                "en": "The cost was faced up to by the board.",
+                "en": "The board faced up to that two sites had to close.",
                 "ok": false,
-                "why_ar": "لا يُستعمل face up to بهذا الشكل؛ الصواب The board faced up to the cost"
+                "why_ar": "face up to تأخذ اسمًا أو the fact that، لا that وحدها: faced up to the fact that two sites had to close"
             }
         ],
         "src": "added"

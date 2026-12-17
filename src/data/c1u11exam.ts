@@ -8,11 +8,12 @@ export const C1U11_EXAM = [
             "anonymous",
             "influential",
             "sceptical",
-            "essentially"
+            "speculative"
         ],
         "answer": 0,
         "why": "Anonymous means with no name given.",
-        "asked": true
+        "asked": true,
+        "q": "Every claim in the story came from an ___ official, and the paper never printed the name."
     },
     {
         "kind": "word",
@@ -22,11 +23,12 @@ export const C1U11_EXAM = [
             "circulation",
             "coverage",
             "sponsorship",
-            "unity"
+            "ownership"
         ],
         "answer": 0,
         "why": "Circulation is the number of copies sold.",
-        "asked": true
+        "asked": true,
+        "q": "The paper's ___ fell by a fifth after the correction: fewer copies were sold."
     },
     {
         "kind": "word",
@@ -40,7 +42,8 @@ export const C1U11_EXAM = [
         ],
         "answer": 0,
         "why": "Spin is the way a story is presented to favour someone.",
-        "asked": true
+        "asked": true,
+        "q": "The story gave the donation a favourable ___ in the headline."
     },
     {
         "kind": "word",
@@ -54,7 +57,8 @@ export const C1U11_EXAM = [
         ],
         "answer": 0,
         "why": "A donor is someone who gives money.",
-        "asked": true
+        "asked": true,
+        "q": "The family gives the money, so it is a ___ to the party the paper covers."
     },
     {
         "kind": "word",
@@ -68,7 +72,8 @@ export const C1U11_EXAM = [
         ],
         "answer": 0,
         "why": "Water down means make something weaker: watered down the finding.",
-        "asked": true
+        "asked": true,
+        "q": "The editor ___ the finding until the number looked smaller than it was."
     },
     {
         "kind": "grammar",
@@ -142,16 +147,17 @@ export const C1U11_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, where does the reader say the spin was?",
+        "prompt": "In Listening 1, what does the editor say about the spin?",
         "options": [
-            "In the headline.",
-            "In the paragraph.",
-            "In the archive.",
-            "In the filing."
+            "It was in the headline, not in the paragraph.",
+            "It was in the paragraph, not in the headline.",
+            "It was in the archive, not in the filing.",
+            "It was in the filing, not in the archive."
         ],
         "answer": 0,
         "why": "\"The spin was in the headline, not in the paragraph.\"",
-        "listenIndex": 1
+        "listenIndex": 1,
+        "q": "In Listening 1, what does the editor say about the spin?"
     },
     {
         "kind": "listen",

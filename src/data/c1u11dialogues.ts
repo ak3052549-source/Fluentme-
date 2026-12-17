@@ -75,7 +75,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Be sceptical of a number with no source.",
-                "ar": "كن متشكّكًا في رقم بلا مصدر."
+                "ar": "كوني متشكّكة في رقم بلا مصدر."
             },
             {
                 "who": "A",
@@ -113,7 +113,7 @@ export const C1U11_DIALOGUES = [
         "id": "D247",
         "title_ar": "تقرير أم رأي",
         "title_en": "Reporting or opinion",
-        "scene_ar": "محرّر ومراسلة يفصلان التقرير من الرأي في صفحة واحدة، ويسمّيان ما يقرّر ما يُنشر.",
+        "scene_ar": "محرّر ومراسلة يفصلان التقرير عن الرأي في صفحة واحدة، ويسمّيان ما يقرّر ما يُنشر.",
         "book_ref": "",
         "lines": [
             {
@@ -154,7 +154,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then reorder them and see if the story survives.",
-                "ar": "إذن أعيدي ترتيبها وانظري هل تبقى القصة."
+                "ar": "إذن أعد ترتيبها وانظر هل تبقى القصة."
             },
             {
                 "who": "A",
@@ -184,7 +184,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The norm in this newsroom is two sources.",
-                "ar": "المعتاد في هذا القسم مصدران."
+                "ar": "المعتاد في غرفة الأخبار مصدران."
             },
             {
                 "who": "A",

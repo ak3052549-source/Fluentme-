@@ -784,11 +784,11 @@
   "text": "The report repeated a stereotype it never checked."
  },
  "C1U11S-16-sentence.mp3": {
-  "bytes": 34734,
-  "key": "5d2e03efdcd91c10bdf77095e74f7540",
-  "sha256": "d40caa0a175d1c54e64db213c3c9761392f7200d1c52520add669dfa980d7715",
+  "bytes": 63155,
+  "key": "cf8ddacea4c9329b578f6c936236c8f0",
+  "sha256": "b362242fdb61d447a27ed1d45c895a4286ae15e063e120633eeaea501e316402",
   "slot": "sentence",
-  "text": "The quest for a second source took two days."
+  "text": "The quest for a second source took a year and ended with one phone call."
  },
  "C1U11S-17-sentence.mp3": {
   "bytes": 40168,
@@ -952,11 +952,11 @@
   "text": "The spin was in the headline, not in the paragraph."
  },
  "C1U11S-6-sentence.mp3": {
-  "bytes": 43093,
-  "key": "ca610aa013da9097e31cffb78120a36a",
-  "sha256": "a56ee761ba7144d8e0613335cd2edc05e1714ce597efcea1288ccabb75f7af80",
+  "bytes": 49363,
+  "key": "12559bc2af26ae9c9e844520ffa90dfc",
+  "sha256": "034dff653a0a5bf332121bcd5ae7c266709b69b2b5a7cbcf5fb625e5ff0b6d91",
   "slot": "sentence",
-  "text": "The funder is a donor to the party it covers."
+  "text": "The funder is a donor to the party the paper covers."
  },
  "C1U11S-7-sentence.mp3": {
   "bytes": 42675,

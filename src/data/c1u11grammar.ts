@@ -8,7 +8,7 @@ export const C1U11_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "أفعال النقل وأنماطها: accuse of و deny",
         "title_en": "Reporting verb patterns",
-        "rule_ar": "نستخدم accuse somebody of + -ing: The paper accused the ministry of hiding the second report. ونستخدم deny + -ing بلا of: The editor denied knowing who paid for the section. ونستخدم admit + -ing: They admitted printing the figure without a source. والفاعل بعد accuse هو الشخص أو الجهة، لا الفعل.",
+        "rule_ar": "نستخدم accuse somebody of + -ing: The paper accused the ministry of hiding the second report. ونستخدم deny + -ing بلا of: The editor denied knowing who paid for the section. ونستخدم admit + -ing: They admitted printing the figure without a source. وما يأتي بعد accuse هو المفعول به: شخص أو جهة، لا فعل ولا that.",
         "pattern": "accuse of + -ing, deny + -ing, admit + -ing",
         "pattern_ar": "accuse of + -ing، و deny + -ing، و admit + -ing",
         "forms": [
@@ -71,7 +71,7 @@ export const C1U11_GRAMMAR = [
                     "they admitted print the figure without a source."
                 ],
                 "answer": 0,
-                "why": "Admit takes -ing: admitted printing."
+                "why": "Admit takes -ing, and also to + -ing: admitted printing and admitted to printing are both right. What is wrong here is to with the bare verb, of, and the bare verb itself."
             }
         ]
     }

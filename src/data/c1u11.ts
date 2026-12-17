@@ -40,9 +40,9 @@ export const C1U11 = [
         "id": "C1U11-4",
         "unit": "C1U11",
         "en": "commentary",
-        "ar": "تعليق",
+        "ar": "مقال تعليقي",
         "pos": "اسم",
-        "sense": "opinion written about events",
+        "sense": "opinion about events, in print or broadcast",
         "ex_en": "The commentary was clear and was still opinion.",
         "ex_ar": "كان التعليق واضحًا وكان رأيًا مع ذلك.",
         "section": "C1U11S1",
@@ -52,7 +52,7 @@ export const C1U11 = [
         "id": "C1U11-5",
         "unit": "C1U11",
         "en": "spin",
-        "ar": "تضليل إعلامي",
+        "ar": "توجيه إعلامي",
         "pos": "اسم",
         "sense": "the way a story is presented to favour someone",
         "ex_en": "The spin was in the headline, not in the paragraph.",
@@ -67,8 +67,8 @@ export const C1U11 = [
         "ar": "مانح",
         "pos": "اسم",
         "sense": "someone who gives money",
-        "ex_en": "The funder is a donor to the party it covers.",
-        "ex_ar": "الممول مانح للحزب الذي يغطيه.",
+        "ex_en": "The funder is a donor to the party the paper covers.",
+        "ex_ar": "الممول مانح للحزب الذي تغطّيه الصحيفة.",
         "section": "C1U11S1",
         "src": "c1-pool-selection"
     },
@@ -90,7 +90,7 @@ export const C1U11 = [
         "en": "revelation",
         "ar": "كشف مفاجئ",
         "pos": "اسم",
-        "sense": "a fact made known",
+        "sense": "a surprising fact that is made public",
         "ex_en": "The revelation came from a filing, not from a leak.",
         "ex_ar": "جاء الكشف من إقرار رسمي، لا من تسريب.",
         "section": "C1U11S2",
@@ -116,7 +116,7 @@ export const C1U11 = [
         "pos": "اسم",
         "sense": "a group inside a larger one",
         "ex_en": "One faction in the party briefs one paper only.",
-        "ex_ar": "فصيل واحد في الحزب يزوّد صحيفة واحدة فقط.",
+        "ex_ar": "فصيل واحد في الحزب يزوّد صحيفة واحدة فقط بالمعلومات.",
         "section": "C1U11S2",
         "src": "c1-pool-selection"
     },
@@ -187,8 +187,8 @@ export const C1U11 = [
         "ar": "سعي",
         "pos": "اسم",
         "sense": "a long search",
-        "ex_en": "The quest for a second source took two days.",
-        "ex_ar": "استغرق السعي إلى مصدر ثانٍ يومين.",
+        "ex_en": "The quest for a second source took a year and ended with one phone call.",
+        "ex_ar": "استغرق السعي إلى مصدر ثانٍ سنة وانتهى بمكالمة واحدة.",
         "section": "C1U11S3",
         "src": "c1-pool-selection"
     },
@@ -256,11 +256,11 @@ export const C1U11 = [
         "id": "C1U11-22",
         "unit": "C1U11",
         "en": "spokesperson",
-        "ar": "ناطقة باسم الجهة",
+        "ar": "المتحدث باسم الجهة",
         "pos": "اسم",
         "sense": "someone who speaks for an organisation, of either sex",
         "ex_en": "The spokesperson declined to name the source.",
-        "ex_ar": "رفضت الناطقة باسم الجهة تسمية المصدر.",
+        "ex_ar": "رفض المتحدث باسم الجهة تسمية المصدر.",
         "section": "C1U11S4",
         "src": "c1-pool-selection"
     },
@@ -268,11 +268,11 @@ export const C1U11 = [
         "id": "C1U11-23",
         "unit": "C1U11",
         "en": "ethic",
-        "ar": "قيمة أخلاقية",
+        "ar": "مبدأ",
         "pos": "اسم",
         "sense": "a principle about right behaviour",
         "ex_en": "The first ethic is to name what you cannot know.",
-        "ex_ar": "أول قيمة أخلاقية هي تسمية ما لا يمكنك معرفته.",
+        "ex_ar": "أول مبدأ أخلاقي هو تسمية ما لا يمكنك معرفته.",
         "section": "C1U11S4",
         "src": "c1-pool-selection"
     },
@@ -284,7 +284,7 @@ export const C1U11 = [
         "pos": "اسم",
         "sense": "the usual standard",
         "ex_en": "The norm in this newsroom is two sources.",
-        "ex_ar": "المعتاد في هذا القسم مصدران.",
+        "ex_ar": "المعتاد في غرفة الأخبار مصدران.",
         "section": "C1U11S4",
         "src": "c1-pool-selection"
     },
@@ -355,8 +355,8 @@ export const C1U11 = [
         "ar": "مطاردة",
         "pos": "اسم",
         "sense": "the act of chasing something",
-        "ex_en": "The pursuit of the second source cost a week.",
-        "ex_ar": "كلّفت مطاردة المصدر الثاني أسبوعًا.",
+        "ex_en": "The pursuit took the reporter across two cities in one night.",
+        "ex_ar": "أخذت المطاردة المراسل بين مدينتين في ليلة واحدة.",
         "section": "C1U11S5",
         "src": "c1-pool-selection"
     },
@@ -380,7 +380,7 @@ export const C1U11 = [
         "pos": "اسم",
         "sense": "a usual way of doing something",
         "ex_en": "The convention is to label the comment as comment.",
-        "ex_ar": "العرف أن يُوسم التعليق كتعليق.",
+        "ex_ar": "العرف أن يُوسم التعليق بأنه تعليق.",
         "section": "C1U11S5",
         "src": "c1-pool-selection"
     },
@@ -427,7 +427,7 @@ export const C1U11_UNIT = {
     "level": "C1",
     "title_ar": "تقييم مصدر إعلامي",
     "title_en": "Judging a news source",
-    "goal_ar": "تقيّم مصدرًا إعلاميًا: تقول من يملكه ومن يموّله، وتفصل التقرير من الرأي، وتسمّي ما لا يستطيع المصدر معرفته.",
+    "goal_ar": "تقيّم مصدرًا إعلاميًا: تقول من يملكه ومن يموّله، وتفصل التقرير عن الرأي، وتسمّي ما لا يستطيع المصدر معرفته.",
     "goal_en": "Judge a news source: say who owns it and who funds it, tell reporting from opinion, and name what that source cannot know.",
     "vocab_ids": C1U11.map((w) => w.id),
     "sections": [
@@ -486,9 +486,9 @@ export const C1U11_PATTERNS = [
                 "why_ar": "الضمير بين الفعل والحرف: watered it down"
             },
             {
-                "en": "The finding was watered down by them and the number went.",
+                "en": "They watered the finding off before publication.",
                 "ok": false,
-                "why_ar": "الصياغة ركيكة هنا؛ الصواب They watered down the finding"
+                "why_ar": "water down، لا water off: watered down the finding"
             }
         ],
         "src": "added"
@@ -520,9 +520,9 @@ export const C1U11_PATTERNS = [
                 "why_ar": "الضمير بين الفعل والحرف: talked it up"
             },
             {
-                "en": "The plan was talked up by them for three weeks.",
+                "en": "The paper talked the plan up it for three weeks.",
                 "ok": false,
-                "why_ar": "الصياغة ركيكة؛ الصواب The paper talked up the plan for three weeks"
+                "why_ar": "المفعول مرة واحدة، والضمير وحده بين الفعل والحرف: talked the plan up أو talked it up"
             }
         ],
         "src": "added"
