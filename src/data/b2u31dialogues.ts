@@ -22,7 +22,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is why the beginner always stands at the back.",
-                "ar": "ولهذا يقف المبتدئ دائمًا في الخلف."
+                "ar": "ولهذا يقف القادم الجديد دائمًا في الخلف."
             },
             {
                 "who": "B",
@@ -315,7 +315,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Two minutes at the end, then five to cool down, when everybody wants to leave, because that is when it counts.",
-                "ar": "دقيقتان في النهاية، ثم خمس للتهدئة، حين يريد الجميع الخروج، لأن ذلك هو حين يُحتسب."
+                "ar": "دقيقتان في النهاية، ثم خمس دقائق لتبريد الجسم، حين يريد الجميع الخروج، لأن ذلك هو حين يُحتسب."
             },
             {
                 "who": "B",

@@ -47,7 +47,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is the proof I was there, down to the nails. It takes a certain dedication to keep coming back.",
-                "ar": "هذا دليل أنني كنت هناك، حتى الأظافر. ويتطلب الأمر إخلاصًا معينًا للعودة مرة بعد مرة."
+                "ar": "هذا دليل أنني كنت هناك، حتى الأظافر. ويتطلب الأمر تفانيًا معينًا للعودة مرة بعد مرة."
             },
             {
                 "who": "A",
@@ -67,7 +67,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It is exhausting in a good way. There is a difference.",
-                "ar": "إنه مُتعب بطريقة جيدة. هناك فرق."
+                "ar": "إنه مُنهِك بطريقة جيدة. هناك فرق."
             },
             {
                 "who": "A",
@@ -290,7 +290,7 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "B",
                 "en": "We could browse the market, and you could bring the camera and call it photography.",
-                "ar": "يمكننا أن نتجول في السوق، ويمكنك أن تحضري الكاميرا وتسمّيه تصويرًا."
+                "ar": "يمكننا أن نتصفّح السوق، ويمكنك أن تحضري الكاميرا وتسمّيه تصويرًا."
             },
             {
                 "who": "A",

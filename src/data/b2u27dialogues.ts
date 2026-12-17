@@ -63,7 +63,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "My hands tremble when I hold still, and the nerves are worse than last week.",
-                "ar": "ترتجف يداي حين أقف ساكنة، والتوتّر أسوأ من الأسبوع الماضي."
+                "ar": "ترتجف يداي حين أقف ساكنة، والأعصاب أسوأ من الأسبوع الماضي."
             },
             {
                 "who": "B",
@@ -246,7 +246,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You were terrified at the audition.",
-                "ar": "كنت مرعوبة في الاختبار."
+                "ar": "كنت مرعوبًا في الاختبار."
             },
             {
                 "who": "B",

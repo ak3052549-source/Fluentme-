@@ -17,7 +17,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The letter said the road may close. The difference is the whole debate.",
-                "ar": "الخطاب قال إن الطريق قد يُغلق. والفرق هو النقاش كله."
+                "ar": "الخطاب قال إن الطريق قد يُغلق. والفرق هو المناظرة كلها."
             },
             {
                 "who": "A",
@@ -87,7 +87,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The traders have parked on the pavement for sixty years, and the litter is cleared by the council, and one wheelchair still has to pass.",
-                "ar": "أصحاب البسطات يوقفون سياراتهم على الرصيف منذ ستين سنة، والمجلس يرفع المهملات، وما زال كرسي متحرك واحد عليه أن يمرّ."
+                "ar": "أصحاب البسطات يوقفون سياراتهم على الرصيف منذ ستين سنة، والمجلس يرفع النفايات المرمية، وما زال كرسي متحرك واحد عليه أن يمرّ."
             },
             {
                 "who": "A",
@@ -211,7 +211,7 @@ export const B2U30_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I have read the whole document, and I will speak out at the next meeting.",
-                "ar": "قرأت المستند كله، وسأتكلّم بصراحة في الاجتماع القادم."
+                "ar": "قرأت المستند كله، وسأجاهر بالقول في الاجتماع القادم."
             },
             {
                 "who": "B",

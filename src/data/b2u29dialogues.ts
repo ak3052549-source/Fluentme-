@@ -206,7 +206,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Motivation is a plan. Write the six weeks on the wall and tick the days, and do not let one bad morning discourage you.",
-                "ar": "الحماس خطة. اكتبي الأسابيع الستة على الحائط وأشّري الأيام، ولا تدعي صباحًا سيئًا يُثبطك."
+                "ar": "الدافع خطة. اكتبي الأسابيع الستة على الحائط وأشّري الأيام، ولا تدعي صباحًا سيئًا يُثبطك."
             },
             {
                 "who": "A",
@@ -340,7 +340,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "For as long as you want to run. You came through the six weeks, and the calf will heal on its own. The elbow is from the desk, and the wrist is from carrying the water, not from the running.",
-                "ar": "ما دمت تريدين الجري. لقد تجاوزتِ الأسابيع الستة، والساق ستشفى وحدها. والكوع من المكتب، والمعصم من حمل الماء لا من الجري."
+                "ar": "ما دمت تريدين الجري. لقد تجاوزتِ الأسابيع الستة، والساق ستشفى وحدها. والمرفق من المكتب، والرسغ من حمل الماء لا من الجري."
             }
         ]
     }

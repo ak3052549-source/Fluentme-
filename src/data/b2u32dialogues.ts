@@ -97,7 +97,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Mine was gossip and yours was a nasty sentence, and neither of us is the villain.",
-                "ar": "فعلي كان نميمة وفعلك جملة قاسية، وليس أحدنا الشرير."
+                "ar": "فعلي كان نميمة وفعلك جملة لاذعة، وليس أحدنا الشرير."
             },
             {
                 "who": "A",
@@ -320,7 +320,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I was distant because of the shame.",
-                "ar": "كنت بعيدًا بسبب الخجل."
+                "ar": "كنت بعيدًا بسبب العار."
             },
             {
                 "who": "A",
