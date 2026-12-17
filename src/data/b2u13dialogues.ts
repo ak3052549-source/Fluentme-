@@ -110,8 +110,8 @@ export const B2U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The outlet on the corner sells the same fridge, and it is two streets closer to the bus.",
-                "ar": "المنفذ على الزاوية يبيع الثلاجة نفسها، وهو أقرب إلى الحافلة بشارعين."
+                "en": "The outlet on the corner sells fridges, and it is two streets closer to the bus.",
+                "ar": "المنفذ على الزاوية يبيع ثلاجات، وهو أقرب إلى الحافلة بشارعين."
             }
         ]
     },
