@@ -10,7 +10,8 @@ export const C1U13_EXAM = [
             "proclaims"
         ],
         "answer": 0,
-        "why": "Assert is to state something as true, and the line states a cause it never supports."
+        "why": "Assert is to state something as true, and the line states a cause it never supports.",
+        "q": "The opening line ___ a cause the rest of the piece never shows."
     },
     {
         "kind": "word",
@@ -22,7 +23,8 @@ export const C1U13_EXAM = [
             "literary"
         ],
         "answer": 0,
-        "why": "Partial means covering only a part, which is why the number came out wrong."
+        "why": "Partial means covering only a part, which is why the number came out wrong.",
+        "q": "A ___ reading of the report gave the wrong number."
     },
     {
         "kind": "word",
@@ -34,7 +36,8 @@ export const C1U13_EXAM = [
             "infer"
         ],
         "answer": 0,
-        "why": "Overwhelm is to give more than someone can take in."
+        "why": "Overwhelm is to give more than someone can take in.",
+        "q": "Six examples ___ the reader and hide the rule."
     },
     {
         "kind": "word",
@@ -46,7 +49,8 @@ export const C1U13_EXAM = [
             "hidden"
         ],
         "answer": 0,
-        "why": "Irrelevant means not connected to the point."
+        "why": "Irrelevant means not connected to the point.",
+        "q": "The second table is ___ to the argument and takes a page."
     },
     {
         "kind": "word",
@@ -58,7 +62,8 @@ export const C1U13_EXAM = [
             "index"
         ],
         "answer": 0,
-        "why": "A limitation is a limit on what the data can show."
+        "why": "A limitation is a limit on what the data can show.",
+        "q": "The correction is in a footnote, which is where the ___ of the data sits."
     },
     {
         "kind": "grammar",
@@ -70,7 +75,8 @@ export const C1U13_EXAM = [
             "the first section is long and the second not."
         ],
         "answer": 0,
-        "why": "Not stands for the adjective already used: the second is not."
+        "why": "Not stands for the adjective already used: the second is not.",
+        "prompt": "Which sentence is correct?"
     },
     {
         "kind": "grammar",
@@ -82,7 +88,8 @@ export const C1U13_EXAM = [
             "the analyst keeps one page and so does the editor keeps."
         ],
         "answer": 0,
-        "why": "So takes the auxiliary before the subject and does not repeat the verb."
+        "why": "So takes the auxiliary before the subject and does not repeat the verb.",
+        "prompt": "Which sentence is correct?"
     },
     {
         "kind": "grammar",
@@ -94,7 +101,8 @@ export const C1U13_EXAM = [
             "the short version is the one which panel will read."
         ],
         "answer": 0,
-        "why": "One replaces the repeated noun and takes its own clause without a second pronoun."
+        "why": "One replaces the repeated noun and takes its own clause without a second pronoun.",
+        "prompt": "Which sentence is correct?"
     },
     {
         "kind": "pattern",
@@ -107,7 +115,8 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "why": "Sum up takes the pronoun between the verb and the particle: summed it up.",
-        "target": "sum up"
+        "target": "sum up",
+        "prompt": "The chair put the whole argument into four words. Which sentence says this?"
     },
     {
         "kind": "pattern",
@@ -120,7 +129,8 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "why": "Leave out takes its object directly and never of: leaves out the third reason.",
-        "target": "leave out"
+        "target": "leave out",
+        "prompt": "The summary does not include the third reason. Which sentence says this?"
     },
     {
         "kind": "listen",
@@ -133,7 +143,8 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "why": "\"Then the intent of the first line is to set the orientation of everything after it.\"",
-        "listenIndex": 1
+        "listenIndex": 1,
+        "q": "In Listening 1, what does the editor say the first line does?"
     },
     {
         "kind": "listen",
@@ -146,7 +157,8 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "why": "\"The guideline says one page and we are at four.\"",
-        "listenIndex": 2
+        "listenIndex": 2,
+        "q": "In Listening 2, what does the guideline say about length?"
     },
     {
         "kind": "listen",
@@ -159,6 +171,7 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "why": "\"One occurrence of the word is not a theme.\"",
-        "listenIndex": 3
+        "listenIndex": 3,
+        "q": "In Listening 3, what does the panel say one occurrence of a word is not?"
     }
 ];
