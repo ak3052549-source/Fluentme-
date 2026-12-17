@@ -36,8 +36,8 @@ export const B2U11_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "So the second pallet costs three thousand two hundred. That is no discount at all.",
-                "ar": "إذن المنصّة الثانية تكلّف ثلاثة آلاف ومئتين. هذا ليس خصمًا على الإطلاق."
+                "en": "So the second pallet costs three thousand two hundred. That is a small discount, not a large one.",
+                "ar": "إذن المنصّة الثانية تكلّف ثلاثة آلاف ومئتين. هذا خصم صغير، لا كبير."
             },
             {
                 "who": "B",

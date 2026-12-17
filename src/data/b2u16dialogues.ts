@@ -100,8 +100,8 @@ export const B2U16_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "No, but it is honest, and the alternative is a month of silence.",
-                "ar": "لا، لكنه صادق، والبديل شهر من الصمت."
+                "en": "No, but it is honest, and the alternative is hearing about it from a customer in a month.",
+                "ar": "لا، لكنه صادق، والبديل أن نسمع عنها من عميل بعد شهر."
             },
             {
                 "who": "B",

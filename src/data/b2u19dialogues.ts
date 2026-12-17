@@ -129,8 +129,8 @@ export const B2U19_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "The book is the secondary source. These are the primary ones. The letters are kept in this building, and they are the authoritative record. The story originated in these files.",
-                "ar": "الكتاب مصدر ثانوي. وهذه هي المصادر الأولية. الخطابات محفوظة في هذا المبنى، وهي السجل المرجعي. والقصة نشأت في هذه الملفات."
+                "en": "The book is the secondary source; these letters are the primary ones. They are kept here, they are the authoritative record, and the story originated in them.",
+                "ar": "الكتاب مصدر ثانوي؛ وهذه الخطابات هي المصادر الأولية. تُحفظ هنا، وهي السجل المرجعي، والقصة نشأت فيها."
             },
             {
                 "who": "A",

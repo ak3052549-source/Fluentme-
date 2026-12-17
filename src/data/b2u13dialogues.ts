@@ -70,8 +70,8 @@ export const B2U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The back room has one socket and no window, and the second fridge has nothing to plug into.",
-                "ar": "الغرفة الخلفية فيها مقبس واحد وبلا نافذة، والثلاجة الثانية لا تجد ما تُوصَل به."
+                "en": "The back room has one socket and one small window, and the second fridge has nothing to plug into.",
+                "ar": "الغرفة الخلفية فيها مقبس واحد ونافذة صغيرة واحدة، والثلاجة الثانية لا تجد ما تُوصَل به."
             },
             {
                 "who": "A",

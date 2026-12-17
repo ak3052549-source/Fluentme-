@@ -1484,7 +1484,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D148: [
         { q: "In Listening 2, why does the guarantee still hold?", options: ["Nobody opened the machine.", "The machine is new.", "The engineer came himself.", "The part is still in the van."], answer: 0, why: "\"The guarantee holds because nobody opened it.\"" },
-        { q: "How long will the part take to arrive?", options: ["Four days.", "Two days.", "One week.", "Ten days."], answer: 0, why: "\"The part is not in the van. The firm has appointed a fitter to the job, and we await the part for four days.\"" },
+        { q: "How long will the part take to arrive?", options: ["Four days.", "Two days.", "One week.", "Ten days."], answer: 0, why: "\"The part is not in the van. The firm has appointed a fitter to the job, and we will await the part for four days.\"" },
         { q: "How does the engineer compare the two jobs?", options: ["The bulb takes two minutes and the part four days.", "Both take four days.", "The bulb takes four days and the part two minutes.", "Neither can be done this week."], answer: 0, why: "\"A bulb is a two-minute job and the part is a four-day one.\"" },
     ],
     D149: [
@@ -1498,7 +1498,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What can Hala read tonight?", options: ["The extract, not the full article.", "The full article.", "The third edition.", "Nothing."], answer: 0, why: "\"You can read the extract tonight. The full article is behind a login.\"" },
     ],
     D151: [
-        { q: "In Listening 2, what is the difference between the book and the letters?", options: ["The book is a secondary source and the letters are the primary one.", "The book is older.", "The letters are copies.", "The book is not published."], answer: 0, why: "\"The book is the secondary source. These are the primary one.\"" },
+        { q: "In Listening 2, what is the difference between the book and the letters?", options: ["The book is a secondary source and the letters are the primary one.", "The book is older.", "The letters are copies.", "The book is not published."], answer: 0, why: "\"The book is the secondary source; these letters are the primary ones.\"" },
         { q: "Why does the archivist say to start a year earlier?", options: ["Decisions are discussed before they are taken.", "The box is arranged by year.", "The letters from March are missing.", "The catalogue only lists whole years."], answer: 0, why: "\"Because decisions are discussed before they are taken.\"" },
         { q: "Why can Hala photograph the letters but not publish them?", options: ["The publisher holds the rights.", "The archive forbids photographs.", "The letters are too old.", "The box is not catalogued."], answer: 0, why: "\"The publisher holds the rights.\"" },
     ],
