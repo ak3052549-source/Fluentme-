@@ -249,13 +249,13 @@ seventh-grammar	B2G11	Batch 2: B2G11 to B2G20	clean-verdict		1
 seventh-grammar	B2G11	B2G11 (u11). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G12	B2G12 (u12). As written, examples 1 and 2 and the correction: "the less the deficit is at the end", "the less the monthly total is", "the less the deficit is". 	open		1	
 seventh-grammar	B2G13	B2G13 (u13). As written, the three forms are labelled "مع we", "مع I", "مع they". Wrong because all three sentences have one structure and differ only in subjec	open		1	
-seventh-grammar	B2G14	B2G14 (u14). As written, exercise 1 key A: "we ordered as many chairs as the room holds", under a rule that covers only the surprising quantity ("لنقول إن الكمي	open		1	
+seventh-grammar	B2G14	B2G14 (u14). As written, exercise 1 key A: "we ordered as many chairs as the room holds", under a rule that covers only the surprising quantity ("لنقول إن الكمي	verified	59d2492a	1	read: the key now agrees with the box
 seventh-grammar	B2G15	B2G15 (u15). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G16	B2G16 (u16). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G17	B2G17 (u17). As written, rule: "ولا نضع بينهما and أو because". Wrong because the mistake the box shows puts because before the -ing clause, not between the two	verified	2b07f305	1	read: the rule now says what its own examples show
-seventh-grammar	B2G18	B2G18 (u18). As written, form label "الماضي: كان مفروضًا ولم يحدث" and exercise 2 key "the visit was expected and did not happen". Wrong because was supposed to	open		1	
+seventh-grammar	B2G18	B2G18 (u18). As written, form label "الماضي: كان مفروضًا ولم يحدث" and exercise 2 key "the visit was expected and did not happen". Wrong because was supposed to	verified	59d2492a	1	read: the key now agrees with the box
 seventh-grammar	B2G19	B2G19 (u19). Nothing found.	clean-verdict		1	
-seventh-grammar	B2G20	B2G20 (u20). As written, exercise 1: "Which sentence reports without naming who said it?" with key A "it is said that the lift fails twice a year" and distracto	open		1	
+seventh-grammar	B2G20	B2G20 (u20). As written, exercise 1: "Which sentence reports without naming who said it?" with key A "it is said that the lift fails twice a year" and distracto	refused		1	refused: the keyed sentence is what the question asks for
 seventh-grammar	B2G21	Batch 3: B2G21 to B2G30	clean-verdict		1	
 seventh-grammar	B2G21	B2G21 (u21). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G22	B2G22 (u22). Nothing found.	clean-verdict		1	
@@ -264,14 +264,14 @@ seventh-grammar	B2G24	B2G24 (u24). Nothing found.	clean-verdict		1
 seventh-grammar	B2G25	B2G25 (u25). As written, common mistake: "If the line had been repaired, we would not have been on this coach", corrected to "we would not be". Wrong because th	closed-inferred		1	read: the mistake line is an error as it stands
 seventh-grammar	B2G26	B2G26 (u26). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G27	B2G27 (u27). As written, rule: "ولا نحذف إذا كانت الجملة في الماضي التام أو في المبني للمجهول". Wrong because a passive relative clause does reduce, with a past	verified	2b07f305	1	read: the rule now says what its own examples show
-seventh-grammar	B2G28	B2G28 (u28). As written, exercise 1: "Which sentence describes an appearance that is not true now?" with key B "he built the wall" and distractor A "he had buil	open		1	
+seventh-grammar	B2G28	B2G28 (u28). As written, exercise 1: "Which sentence describes an appearance that is not true now?" with key B "he built the wall" and distractor A "he had buil	refused		1	refused: the keyed sentence is what the question asks for
 seventh-grammar	B2G29	B2G29 (u29). As written, common mistake: "You didn't need to come yesterday; the appointment was moved." Wrong because with nothing saying you came, that senten	verified	9287d126	1	now: You needn't have came yesterday; the appointment was moved.
 seventh-grammar	B2G30	B2G30 (u30). As written, exercise 2 key A repeats example 2 word for word: "The scheme costs forty thousand, whereas the alternative costs nine." Wrong because 	verified	b930b7d0	1	read: the key no longer repeats the example
 seventh-grammar	B2G31	Batch 4: B2G31 to B2G40	clean-verdict		1	
 seventh-grammar	B2G31	B2G31 (u31). As written, common mistake: "I count out loud so that everybody hears", corrected to "so that everybody can hear", and exercise 1 distractor B "so 	closed-inferred		1	read: the mistake line is an error as it stands
 seventh-grammar	B2G32	B2G32 (u32). As written, rule: "ونستخدم hope + المضارع لما هو ممكن في المستقبل", against its own example "I hope she will read the second message." Wrong becaus	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G33	B2G33 (u33). Nothing found.	clean-verdict		1	
-seventh-grammar	B2G34	B2G34 (u34). As written, exercise 1: "Which sentence is correct?" with key C "The scarf is not worth taking a two-hour trip" and A "The scarf is not worth a two	open		1	
+seventh-grammar	B2G34	B2G34 (u34). As written, exercise 1: "Which sentence is correct?" with key C "The scarf is not worth taking a two-hour trip" and A "The scarf is not worth a two	verified	59d2492a	1	read: the key now agrees with the box
 seventh-grammar	B2G35	B2G35 (u35). As written, rule: "والفعل بعد none of يأتي جمعًا في هذا المعنى". Wrong because none of + plural takes a singular verb in formal use (None of the gu	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G36	B2G36 (u36). As written, rule: "وتأتي in case بعد الأمر أو الفعل الرئيسي، لا قبله", with exercise 1 option C "In case you need them, leave the keys by the door"	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G37	B2G37 (u37). As written, exercise 1 key A repeats example 3 word for word ("He told us not to send the claim without the photographs."). Wrong because the item 	verified	b930b7d0	1	read: the key no longer repeats the example
@@ -612,7 +612,7 @@ eighth-grammar-a	B2G12	B2G12 (U12) rule — "كل جزء يبدأ بـ the وي�
 eighth-grammar-a	B2G12	B2G12 (U12) form 2 — label "وصف مكانيّ في الجزء الثاني" describes nothing in "The more we cook at home, the less the monthly total is." Replace with "الجزء الثا	clean-verdict		1	
 eighth-grammar-a	B2G13	B2G13 (U13) forms — labels "مع we / مع I / مع they" mark the person, not a structure; all three sentences are identical in form. Replace with "الإثبات", "النفي:	open		1	
 eighth-grammar-a	B2G13	B2G13 (U13) rule — "ويأتي بعدها الفعل في المصدر بلا to ثانية" warns about a repeated to, while the mistake line and all four options test the verb after to (wer	verified	2b07f305	1	read: the rule now says what its own examples show
-eighth-grammar-a	B2G14	B2G14 (U14) exercise 2 — key A "the fee rose as much as fifteen pounds in a week" is example 1 with two words changed (0.73). Replace with "the repair cost as m	open		1	
+eighth-grammar-a	B2G14	B2G14 (U14) exercise 2 — key A "the fee rose as much as fifteen pounds in a week" is example 1 with two words changed (0.73). Replace with "the repair cost as m	verified	59d2492a	1	read: the key now agrees with the box
 eighth-grammar-a	B2G15	B2G15 (U15) form 3 — label "مع التجميع كله" names the object ("the whole assembly"), not a structure. Replace with "ذكر من فعلها: We had the seal replaced by a 	open		1	
 eighth-grammar-a	B2G16	B2G16 (U16) forms — all three are will be + -ing with a different time phrase, so the labels "وقت محدّد / مع while / مع this time tomorrow" name the time expres	open		1	
 eighth-grammar-a	B2G18	B2G18 (U18) rule and exercise 2 — "وفي الماضي (was supposed to) يعني أنه كان مفروضًا أن يحدث ولم يحدث" states non-arrival as the meaning, and exercise 2 keys "t	verified	2b07f305	1	read: the rule now says what its own examples show
@@ -638,7 +638,7 @@ eighth-grammar-a	B2G32	B2G32 (U32) mistake — "I wish I didn't say that." is co
 eighth-grammar-a	B2G33	B2G33 (U33) mistake — "Even though the hall opens tonight, we have no beds." is correct when the opening is a known fact, so the pair has no error in it. Replac	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-a	B2G35	B2G35 (U35) rule — the rule gives "None of the guests eats meat" and then says "والفعل بعد none of يأتي جمعًا في هذا المعنى", contradicting itself in adjacent s	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G36	B2G36 (U36) rule — "وتأتي in case بعد الأمر أو الفعل الرئيسي، ويصحّ تقديمها في أول الجملة" contradicts itself in one sentence: it cannot both follow the main ve	verified	2b07f305	1	read: the rule now says what its own examples show
-eighth-grammar-a	B2G36	B2G36 (U36) exercise 1 — key A "Leave the keys by the door in case you need them." is the rule's own inline example reordered, and example 3 with its last claus	open		1	
+eighth-grammar-a	B2G36	B2G36 (U36) exercise 1 — key A "Leave the keys by the door in case you need them." is the rule's own inline example reordered, and example 3 with its last claus	verified	59d2492a	1	read: the key now agrees with the box
 eighth-grammar-a	B2G37	B2G37 (U37) exercise 1 — key A "He told us not to send the claim before the photographs." is example 3 with "without" changed to "before" (0.90), and the change	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G37	B2G37 (U37) forms — the labels "نقل النهي / المفعول بعد told / النهي عن إرسال شيء" all describe the same told + object + not to structure with different content	open		1	
 eighth-grammar-a	B2G38	B2G38 (U38) forms — the labels "المعنى المبني للمجهول / ما يحتاج إلى تعبئة / ما يحتاج إلى تفريغ" name what needs doing, not a structure; all three are need + -i	open		1	
@@ -665,7 +665,7 @@ eighth-grammar-b	B2G12	B2G12 (u12). form "وصف مكانيّ في الجزء ا
 eighth-grammar-b	B2G12	B2G12 (u12). rule "كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة" -> "يأتي بعده صفة أو ظرف في صيغة المقارنة، أو اسم بعد more/less: the less the mont	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G13	B2G13 (u13). forms "مع we / مع I / مع they" -> "الإثبات: We were going to open in April, but the licence came late." / "بعدها المصدر: I was going to print the p	open		1	
 eighth-grammar-b	B2G13	B2G13 (u13). rule "للحديث عن خطة في الماضي لم تتحقق أو تغيّرت" -> "لخطة في الماضي، وغالبًا لم تتحقق أو تغيّرت" (was going to does not itself say the plan failed	verified	2b07f305	1	read: the rule now says what its own examples show
-eighth-grammar-b	B2G13	B2G13 (u13). exercise 2 "They were going to print it on Friday." key A "the plan was dropped or blocked." -> stem "They were going to print it on Friday, but th	open		1	
+eighth-grammar-b	B2G13	B2G13 (u13). exercise 2 "They were going to print it on Friday." key A "the plan was dropped or blocked." -> stem "They were going to print it on Friday, but th	verified	59d2492a	1	read: the key now agrees with the box
 eighth-grammar-b	B2G14	B2G14 (u14). form "مع كمية المخزون: The decrease was as much as half the stock." -> "as much as + كمية: The decrease was as much as half the stock." (label name	verified	ca2f0242	1	read: the label now names the structure
 eighth-grammar-b	B2G15	B2G15 (u15). form "مع التجميع كله: They had the whole assembly rebuilt after the flaw." -> "ذكر من فعلها بـ by: They had the whole assembly rebuilt by the same 	open		1	
 eighth-grammar-b	B2G16	B2G16 (u16). forms "وقت محدّد / مع while / مع this time tomorrow" -> "الإثبات: At nine on Thursday we will be rolling out the patch to the first group." / "النف	open		1	
