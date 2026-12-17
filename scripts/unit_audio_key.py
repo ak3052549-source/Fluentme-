@@ -59,7 +59,12 @@ def inputs_of(unit):
     return {
         'cards': [[c['id'], spoken(c['en']), spoken(c.get('ex_en', ''))]
                   for c in cards_of(unit)],
-        'scripts': [[spoken(l.get('en', '')) for l in d.get('lines', [])]
+        # The Arabic is what the voice actually says, so it is what the key has
+        # to cover. Until this line, only the English was hashed, and a slice of
+        # fifteen Arabic line fixes passed the gate with their clips stale: a
+        # learner heard the old sentence over the new text and no check noticed.
+        'scripts': [[[spoken(l.get('en', '')), spoken(l.get('ar', ''))]
+                     for l in d.get('lines', [])]
                     for d in dialogues_of(unit)],
     }
 
