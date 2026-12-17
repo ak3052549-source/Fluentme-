@@ -1,41 +1,9 @@
 # unit	lines	recorded_at	the clips predate these Arabic line changes
-b2u1	17	18288016
-b2u10	1	1f6a3798
-b2u11	2	34441380
-b2u12	5	34441380
-b2u13	7	34441380
-b2u14	6	ccb560fb
-b2u15	3	34441380
-b2u16	3	34441380
-b2u17	3	34441380
-b2u18	4	34441380
-b2u19	3	34441380
-b2u2	2	f3c3beb0
-b2u20	3	70172825
-b2u21	4	ee53eaf7
-b2u22	3	ee53eaf7
-b2u23	6	ee53eaf7
-b2u24	3	cc0a9597
-b2u25	9	29706585
-b2u26	5	ee53eaf7
-b2u27	4	ee53eaf7
-b2u28	4	ee53eaf7
-b2u29	6	ee53eaf7
-b2u3	5	1f6a3798
-b2u30	11	ee53eaf7
-b2u31	13	5084ac15
-b2u32	7	5084ac15
-b2u33	2	5084ac15
-b2u34	2	5084ac15
-b2u35	4	5084ac15
-b2u36	1	5084ac15
-b2u37	8	f0db48db
-b2u38	1	34b97b11
-b2u39	1	5084ac15
-b2u4	2	1f6a3798
-b2u40	2	d07f8968
-b2u5	3	1f6a3798
-b2u6	3	1f6a3798
-b2u7	3	1f6a3798
-b2u8	3	1f6a3798
-b2u9	3	1f6a3798
+#
+# Empty, and it stays that way by shrinking. Every line here is a unit whose
+# clips no longer match the Arabic the voice says; the gate fails on a stale unit
+# that is not listed and on a listed unit that is no longer stale, so paying a
+# line off means deleting it in the same commit that re-records the clips.
+#
+# Paid off in 808807b5's follow-up: 40 units, 177 lines, from every Arabic-drift
+# slice of this run. Re-recorded with scripts/rebuild_changed_dialogue_audio.py.
