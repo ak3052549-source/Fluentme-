@@ -204,8 +204,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "No. When I look back at that year, I see a boy who was scared of being teased.",
-                "ar": "لا. عندما أنظر إلى تلك السنة، أرى فتى كان يخاف أن يسخر منه أحد."
+                "en": "No. When I look back at that year, I see a girl who was scared of being teased.",
+                "ar": "لا. عندما أنظر إلى تلك السنة، أرى فتاة كانت تخاف أن يسخر منها أحد."
             },
             {
                 "who": "A",

@@ -181,7 +181,7 @@ export const B2U12 = [
         "id": "B2U12-17",
         "unit": "B2U12",
         "en": "budget",
-        "pos": "صفة",
+        "pos": "اسم",
         "sense": "the money set aside for a purpose",
         "ex_en": "Our food budget goes down when we cook at home.",
         "ex_ar": "ميزانية الطعام تنخفض حين نطبخ في البيت.",

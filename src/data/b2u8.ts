@@ -291,7 +291,7 @@ export const B2U8 = [
         "id": "B2U8-27",
         "unit": "B2U8",
         "en": "permit",
-        "pos": "فعل",
+        "pos": "اسم",
         "sense": "an official paper that allows something",
         "ex_en": "The permit allows two hundred people in this hall.",
         "ex_ar": "الترخيص يسمح بمئتي شخص في هذه القاعة.",

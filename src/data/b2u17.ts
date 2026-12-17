@@ -148,7 +148,7 @@ export const B2U17 = [
         "id": "B2U17-14",
         "unit": "B2U17",
         "en": "rule",
-        "pos": "فعل",
+        "pos": "اسم",
         "sense": "a statement of what is allowed",
         "ex_en": "The rule says the readings are published every month.",
         "ex_ar": "القاعدة تقول إن قراءات العدّاد تُنشر كل شهر.",

@@ -115,7 +115,7 @@ export const B2U9 = [
         "id": "B2U9-11",
         "unit": "B2U9",
         "en": "delegate",
-        "pos": "اسم",
+        "pos": "فعل",
         "sense": "to give a task to someone else to do",
         "ex_en": "You can delegate the call to him and still decide.",
         "ex_ar": "تستطيع أن تفوّض المكالمة إليه وتبقى أنت من يقرّر.",
