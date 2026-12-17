@@ -266,7 +266,7 @@ seventh-grammar	B2G26	B2G26 (u26). Nothing found.	clean-verdict		1
 seventh-grammar	B2G27	B2G27 (u27). As written, rule: "ولا نحذف إذا كانت الجملة في الماضي التام أو في المبني للمجهول". Wrong because a passive relative clause does reduce, with a past	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G28	B2G28 (u28). As written, exercise 1: "Which sentence describes an appearance that is not true now?" with key B "he built the wall" and distractor A "he had buil	open		1	
 seventh-grammar	B2G29	B2G29 (u29). As written, common mistake: "You didn't need to come yesterday; the appointment was moved." Wrong because with nothing saying you came, that senten	open		1	
-seventh-grammar	B2G30	B2G30 (u30). As written, exercise 2 key A repeats example 2 word for word: "The scheme costs forty thousand, whereas the alternative costs nine." Wrong because 	open		1	
+seventh-grammar	B2G30	B2G30 (u30). As written, exercise 2 key A repeats example 2 word for word: "The scheme costs forty thousand, whereas the alternative costs nine." Wrong because 	verified	b930b7d0	1	read: the key no longer repeats the example
 seventh-grammar	B2G31	Batch 4: B2G31 to B2G40	clean-verdict		1	
 seventh-grammar	B2G31	B2G31 (u31). As written, common mistake: "I count out loud so that everybody hears", corrected to "so that everybody can hear", and exercise 1 distractor B "so 	open		1	
 seventh-grammar	B2G32	B2G32 (u32). As written, rule: "ونستخدم hope + المضارع لما هو ممكن في المستقبل", against its own example "I hope she will read the second message." Wrong becaus	verified	2b07f305	1	read: the rule now says what its own examples show
@@ -274,10 +274,10 @@ seventh-grammar	B2G33	B2G33 (u33). Nothing found.	clean-verdict		1
 seventh-grammar	B2G34	B2G34 (u34). As written, exercise 1: "Which sentence is correct?" with key C "The scarf is not worth taking a two-hour trip" and A "The scarf is not worth a two	open		1	
 seventh-grammar	B2G35	B2G35 (u35). As written, rule: "والفعل بعد none of يأتي جمعًا في هذا المعنى". Wrong because none of + plural takes a singular verb in formal use (None of the gu	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G36	B2G36 (u36). As written, rule: "وتأتي in case بعد الأمر أو الفعل الرئيسي، لا قبله", with exercise 1 option C "In case you need them, leave the keys by the door"	verified	2b07f305	1	read: the rule now says what its own examples show
-seventh-grammar	B2G37	B2G37 (u37). As written, exercise 1 key A repeats example 3 word for word ("He told us not to send the claim without the photographs."). Wrong because the item 	open		1	
-seventh-grammar	B2G38	B2G38 (u38). As written, exercise 1 key A is example 3 with three words cut ("The bags need unpacking at the cars."). Wrong because it is the same recognition t	open		1	
+seventh-grammar	B2G37	B2G37 (u37). As written, exercise 1 key A repeats example 3 word for word ("He told us not to send the claim without the photographs."). Wrong because the item 	verified	b930b7d0	1	read: the key no longer repeats the example
+seventh-grammar	B2G38	B2G38 (u38). As written, exercise 1 key A is example 3 with three words cut ("The bags need unpacking at the cars."). Wrong because it is the same recognition t	verified	b930b7d0	1	read: the key no longer repeats the example
 seventh-grammar	B2G39	B2G39 (u39). As written, example 3 and form 3: "We had been arguing about the ending for an hour and we still disagree." Wrong because had been arguing needs a 	open		1	
-seventh-grammar	B2G40	B2G40 (u40). As written, exercise 1 key A: "Despite the budget, the schedule changed." Wrong because a bare noun after despite must name the obstacle, and a bud	open		1	
+seventh-grammar	B2G40	B2G40 (u40). As written, exercise 1 key A: "Despite the budget, the schedule changed." Wrong because a bare noun after despite must name the obstacle, and a bud	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-arabic-a-batch1	D97.26	1. Gender, D97: B is a man speaking to A, a woman. D97.26 "لا تردّ على تلك الرسالة، واحتفظ بالإيصال الأصلي" → "لا تردّي ... واحتفظي"; D97.20 "فأخبرنا على الفور"	closed-inferred		1	now: One practical step: don't reply to that email. Keep the original receipt. | إليك خطوة عملية: لا تردّي على تلك الرسالة، و
 eighth-arabic-a-batch1	D97.25	2. Gender, D97.25: A is a woman: "كنت مدينًا بأي مبلغ" → "كنت مدينةً بأي مبلغ".	closed-inferred		1	now: كنت مدينةً بأي مبلغ
 eighth-arabic-a-batch1	D98.20	3. Gender, D98.20: B to A: "ولا تستخدم الشاحن التالف مرة أخرى" → "ولا تستخدمي".	closed-inferred		1	now: ولا تستخدمي
@@ -604,7 +604,7 @@ eighth-grammar-a	B2G6	B2G6 (U6) form 2 — label "الجمع" marks the subject'
 eighth-grammar-a	B2G7	B2G7 (U7) rule — "وتأتي في بداية الجملة فاعلًا أو مفعولًا، ويتبعها فعل يعود عليها" does not cover example 2, where whoever follows a preposition mid-sentence, o	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G8	B2G8 (U8) forms 1-2 — "الجمع / المفرد" mark the subject's number. Replace form 2 with "النفي: The doors are not due to open until six thirty."	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
 eighth-grammar-a	B2G9	B2G9 (U9) form 3 — "ترتيب رسمي" shows the same affirmative declarative as form 1. Replace with "السؤال: Are you to hand over the keys before you leave?"	open		1	
-eighth-grammar-a	B2G10	B2G10 (U10) exercise 1 — key A "what the corridor remembers is one number" is example 1 with one noun changed (0.90 by measurement). Replace with "what the ledg	open		1	
+eighth-grammar-a	B2G10	B2G10 (U10) exercise 1 — key A "what the corridor remembers is one number" is example 1 with one noun changed (0.90 by measurement). Replace with "what the ledg	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G10	B2G10 (U10) rule, addition — "ويكون be مفردًا لأن What تعني «الشيء الذي»" is too absolute: with a plural complement, "What we need are four slides" is also stan	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G11	2/4 B2G11-B2G20	open		1	
 eighth-grammar-a	B2G11	B2G11 (U11) form 3 — label "في الماضي" describes the main clause's tense, not a structure, and form 1 is the same structure. Replace with "بعدها نفي: Provided t	open		1	
@@ -628,7 +628,7 @@ eighth-grammar-a	B2G27	B2G27 (U27) rule — "ولا نحذف إذا كان ال�
 eighth-grammar-a	B2G28	B2G28 (U28) mistake — "He talks as if he owns the bridge." is correct English: as if takes the present when the speaker thinks the situation may be true. Replac	open		1	
 eighth-grammar-a	B2G29	B2G29 (U29) form 3 — "نفي الحدث كله" describes nothing, and the sentence has the same structure and meaning as form 1. Delete form 3 and keep two.	clean-verdict		1	
 eighth-grammar-a	B2G30	B2G30 (U30) forms — the labels "موقفان في جملة / مقابل بين رقمين / مقابل بين حيّين" name the content, and all three sentences are the same structure. Replace fo	open		1	
-eighth-grammar-a	B2G30	B2G30 (U30) exercise 2 — key A "The scheme costs thirty thousand, whereas the alternative costs seven." is example 2 with two numbers changed (0.91). Replace wi	open		1	
+eighth-grammar-a	B2G30	B2G30 (U30) exercise 2 — key A "The scheme costs thirty thousand, whereas the alternative costs seven." is example 2 with two numbers changed (0.91). Replace wi	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G21	B2G21 (U21): nothing found.	clean-verdict		1	
 eighth-grammar-a	B2G23	B2G23 (U23): nothing found.	clean-verdict		1	
 eighth-grammar-a	B2G26	B2G26 (U26): nothing found.	clean-verdict		1	
@@ -639,14 +639,14 @@ eighth-grammar-a	B2G33	B2G33 (U33) mistake — "Even though the hall opens tonig
 eighth-grammar-a	B2G35	B2G35 (U35) rule — the rule gives "None of the guests eats meat" and then says "والفعل بعد none of يأتي جمعًا في هذا المعنى", contradicting itself in adjacent s	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G36	B2G36 (U36) rule — "وتأتي in case بعد الأمر أو الفعل الرئيسي، ويصحّ تقديمها في أول الجملة" contradicts itself in one sentence: it cannot both follow the main ve	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G36	B2G36 (U36) exercise 1 — key A "Leave the keys by the door in case you need them." is the rule's own inline example reordered, and example 3 with its last claus	open		1	
-eighth-grammar-a	B2G37	B2G37 (U37) exercise 1 — key A "He told us not to send the claim before the photographs." is example 3 with "without" changed to "before" (0.90), and the change	open		1	
+eighth-grammar-a	B2G37	B2G37 (U37) exercise 1 — key A "He told us not to send the claim before the photographs." is example 3 with "without" changed to "before" (0.90), and the change	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G37	B2G37 (U37) forms — the labels "نقل النهي / المفعول بعد told / النهي عن إرسال شيء" all describe the same told + object + not to structure with different content	open		1	
 eighth-grammar-a	B2G38	B2G38 (U38) forms — the labels "المعنى المبني للمجهول / ما يحتاج إلى تعبئة / ما يحتاج إلى تفريغ" name what needs doing, not a structure; all three are need + -i	open		1	
-eighth-grammar-a	B2G38	B2G38 (U38) exercise 1 — key A "The bags need unpacking in the hall." is example 3 with the ending changed (0.70). Replace with "The bags need labelling before 	open		1	
+eighth-grammar-a	B2G38	B2G38 (U38) exercise 1 — key A "The bags need unpacking in the hall." is example 3 with the ending changed (0.70). Replace with "The bags need labelling before 	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G39	B2G39 (U39) exercise 2 — the stem "Which sentence says how long the activity had gone on?" is also satisfied by option D "She had run for two pages before the d	open		1	
 eighth-grammar-a	B2G39	B2G39 (U39) forms — the labels "قراءة استمرت ساعة / حمل استمر يومين / جدل استمر ساعة" all describe the same had been + -ing with different content. Replace form	open		1	
 eighth-grammar-a	B2G40	B2G40 (U40) forms 1 and 3 — "اسم بعدها" and "اسم بعد despite" label the same structure, a noun after despite. Replace form 3 with "جملة كاملة لا تصحّ: Despite t	open		1	
-eighth-grammar-a	B2G40	B2G40 (U40) exercise 2 — key B "In spite of losing two weeks, they finished." is example 2 with its last two words cut (0.88). Replace with "In spite of the noi	open		1	
+eighth-grammar-a	B2G40	B2G40 (U40) exercise 2 — key B "In spite of losing two weeks, they finished." is example 2 with its last two words cut (0.88). Replace with "In spite of the noi	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G34	B2G34 (U34): nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G1	B2G1 (u1). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G2	B2G2 (u2). form "المكان: We checked every door damaged in the move." -> "بعد حرف جر لا مكان: We checked every door damaged in the move." ("in the move" is an ev	open		1	
@@ -659,7 +659,7 @@ eighth-grammar-b	B2G7	B2G7 (u7). rule "وتأتي في بداية الجملة �
 eighth-grammar-b	B2G8	B2G8 (u8). forms "الجمع: are due to" and "المفرد: is due to" -> one form "الحاضر: are/is due to: The doors are due to open at six thirty." plus "النفي: The door	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
 eighth-grammar-b	B2G9	B2G9 (u9). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G10	B2G10 (u10). rule "ويكون be مفردًا لأن What تعني الشيء الذي" -> "ويكون be مفردًا مع الاسم المفرد، ويجوز جمعه مع الجمع: What we need are four slides." (rule forb	verified	2b07f305	1	read: the rule now says what its own examples show
-eighth-grammar-b	B2G10	B2G10 (u10). exercise 1 option A "what the corridor remembers is one number." -> "what the last page shows is one date." (key repeats example 1 with one noun ch	open		1	
+eighth-grammar-b	B2G10	B2G10 (u10). exercise 1 option A "what the corridor remembers is one number." -> "what the last page shows is one date." (key repeats example 1 with one noun ch	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-b	B2G11	B2G11 (u11). form "في الماضي: They signed, provided that the warranty covers two years." -> "شرط في الحاضر بعد فعل ماضٍ: They signed, provided that the warranty	open		1	
 eighth-grammar-b	B2G12	B2G12 (u12). form "وصف مكانيّ في الجزء الثاني: The more we cook at home, the less the monthly total is." -> "الجزء الثاني باسم: The more we cook at home, the le	open		1	
 eighth-grammar-b	B2G12	B2G12 (u12). rule "كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة" -> "يأتي بعده صفة أو ظرف في صيغة المقارنة، أو اسم بعد more/less: the less the mont	verified	2b07f305	1	read: the rule now says what its own examples show
@@ -695,10 +695,10 @@ eighth-grammar-b	B2G35	B2G35 (u35). rule "ونتركهما مع not all + الا
 eighth-grammar-b	B2G36	B2G36 (u36). form/example 2 "Do not use the lift in case there is a fire." -> "Take the stairs in case the lift stops." (the precaution does not follow: you avo	open		1	
 eighth-grammar-b	B2G37	B2G37 (u37). exercise 1 option A "He told us not to send the claim before the photographs." -> "He told us not to post the claim without the photographs." (the 	open		1	
 eighth-grammar-b	B2G38	B2G38 (u38). forms "ما يحتاج إلى تعبئة / ما يحتاج إلى تفريغ" -> "المضارع: The car needs filling before the toll." / "الماضي: The bags needed unpacking at the ca	open		1	
-eighth-grammar-b	B2G38	B2G38 (u38). exercise 1 option A "The bags need unpacking in the hall." -> "The windows need cleaning before the viewing." (key repeats example 3, "The bags nee	open		1	
+eighth-grammar-b	B2G38	B2G38 (u38). exercise 1 option A "The bags need unpacking in the hall." -> "The windows need cleaning before the viewing." (key repeats example 3, "The bags nee	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-b	B2G39	B2G39 (u39). forms "قراءة استمرت ساعة / حمل استمر يومين / جدل استمر ساعة" -> "الإثبات: I had been reading for an hour before I noticed the narrator." / "النفي: 	open		1	
 eighth-grammar-b	B2G40	B2G40 (u40). form "اسم بعد despite: Despite the standstill, they gave us two people." repeats form 1's "اسم بعدها" -> "بعد الفعل الرئيسي: The team kept the date	open		1	
-eighth-grammar-b	B2G40	B2G40 (u40). exercise 1 option A "Despite the budget, the schedule changed." -> "Despite the budget cut, the schedule held." (the keyed sentence states no contr	open		1	
+eighth-grammar-b	B2G40	B2G40 (u40). exercise 1 option A "Despite the budget, the schedule changed." -> "Despite the budget cut, the schedule held." (the keyed sentence states no contr	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-b	B2G1	Clean, for the record: B2G1, B2G9, B2G17, B2G19, B2G20, B2G23, B2G26, B2G27, B2G31, B2G32, B2G33. Classes, for the record: a rule that forbids correct English, 	open		1	
 sixth-arabic	D195.1	FIRST, SOMETHING THAT CHANGES HOW YOU READ THE REST: the fifth Arabic pass is only partly applied. Its own recommended strings are still in v6, exactly as it wr	unmeasured		1	unmeasured: the row names no text to check
 sixth-arabic	D99.9	2. D99.9 "يقول إنه على السطح فقط." — the crack is "only on the surface", and in a flat with a ceiling السطح reads as the roof. Write "يقول إنه سطحيّ فقط."	verified	e4a9cbbb	1	now: يقول إن العيب على السطح الخارجي فقط.
