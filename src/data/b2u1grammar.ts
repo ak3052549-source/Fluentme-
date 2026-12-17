@@ -54,7 +54,7 @@ export const B2U1_GRAMMAR = [
         "kind": "choice",
         "q": "“They might have sent it twice.” What does the speaker mean?",
         "options": [
-          "it's possible they sent it twice, but they aren't sure.",
+          "it's possible the office sent it twice, but nobody there is sure.",
           "they are sure they sent it twice.",
           "they definitely did not send it twice.",
           "they will send it twice later."

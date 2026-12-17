@@ -41,7 +41,7 @@ export const B2U31_GRAMMAR = [
                 "q": "Which sentence gives the intended purpose of the instruction?",
                 "options": [
                     "I stand at the front so that the back row can see the movement.",
-                    "I stand at the front so that the back row see the movement.",
+                    "I stand at the front so that the back row seeing the movement.",
                     "I stood at the front so loudly that the room laughed.",
                     "I stand at the front because the back row sees the movement."
                 ],

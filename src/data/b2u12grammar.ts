@@ -17,7 +17,7 @@ export const B2U12_GRAMMAR = [
         "example": "The more you set aside on the first day, the smaller the deficit is at the end."
       },
       {
-        "label": "وصف مكانيّ في الجزء الثاني",
+        "label": "الجزء الثاني باسم",
         "example": "The more we cook at home, the less the monthly total is."
       },
       {

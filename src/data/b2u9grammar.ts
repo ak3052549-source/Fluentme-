@@ -21,16 +21,16 @@ export const B2U9_GRAMMAR = [
         "example": "Staff are not to change the rota without approval."
       },
       {
-        "label": "ترتيب رسمي",
-        "example": "The trainee is to shadow the deputy for two weeks."
+        "label": "السؤال: are + to",
+        "example": "Are we to wait outside until the manager arrives?"
       }
     ],
     "examples": [
       "You are to hand over the keys before you leave.",
       "Staff are not to change the rota without approval.",
-      "The trainee is to shadow the deputy for two weeks."
+      "Are we to wait outside until the manager arrives?"
     ],
-    "example": "You are to hand over the keys before you leave. / Staff are not to change the rota without approval. / The trainee is to shadow the deputy for two weeks.",
+    "example": "You are to hand over the keys before you leave. / Staff are not to change the rota without approval. / Are we to wait outside until the manager arrives?",
     "common_mistake_ar": "الخطأ|\nYou are to handing over the keys before you leave.\nالصواب|\nYou are to hand over the keys before you leave.\n",
     "words_used": [
       "B2U9-33"

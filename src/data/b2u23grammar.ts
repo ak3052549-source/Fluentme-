@@ -14,7 +14,7 @@ export const B2U23_GRAMMAR = [
     "forms": [
       {
         "label": "be used to + اسم",
-        "example": "I am used to the punctuality the early shift needs."
+        "example": "I am used to the punctuality the supervisor expects."
       },
       {
         "label": "get used to + -ing",
@@ -26,11 +26,11 @@ export const B2U23_GRAMMAR = [
       }
     ],
     "examples": [
-      "I am used to the punctuality the early shift needs.",
+      "I am used to the punctuality the supervisor expects.",
       "She is getting used to working nights.",
       "He is not used to covering two posts at once."
     ],
-    "example": "I am used to the punctuality the early shift needs. / She is getting used to working nights. / He is not used to covering two posts at once.",
+    "example": "I am used to the punctuality the supervisor expects. / She is getting used to working nights. / He is not used to covering two posts at once.",
     "common_mistake_ar": "الخطأ|\nShe is getting used to work nights.\nالصواب|\nShe is getting used to working nights.\n",
     "words_used": [
       "B2U23-11"
