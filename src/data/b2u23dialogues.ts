@@ -62,7 +62,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then I cover, and she stands in with me, and I prepare her on Thursday.",
-                "ar": "إذن أغطّي أنا، وتقف معي، وأُعدّها يوم الخميس."
+                "ar": "إذن أغطّي أنا، وتنوب عني، وأُعدّها يوم الخميس."
             },
             {
                 "who": "B",
@@ -285,7 +285,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is what it means to move up.",
-                "ar": "هذا معنى أن تتقدّمي."
+                "ar": "هذا معنى أن تترقّي."
             },
             {
                 "who": "A",
@@ -300,7 +300,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Everybody says a month. The learner was told four.",
-                "ar": "الجميع يقولون شهرًا. والمتدرّب قيل له أربعة."
+                "ar": "الجميع يقولون شهرًا. والمتعلّم قيل له أربعة."
             },
             {
                 "who": "B",

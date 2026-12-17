@@ -151,7 +151,7 @@ export const B2U21_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The ninth is the day before the decision, and by then the pressure was intense and the whole room was tense.",
-                "ar": "التاسع هو اليوم السابق للقرار، وكان الضغط حينها شديدًا والغرفة كلها مشحونة."
+                "ar": "التاسع هو اليوم السابق للقرار، وكان الضغط مكثّفًا والغرفة متوتّرة."
             },
             {
                 "who": "B",
@@ -166,7 +166,7 @@ export const B2U21_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I did not assert that it decided it.",
-                "ar": "لم أؤكد أنه حسمه."
+                "ar": "لم أجزم أنه حسمه."
             },
             {
                 "who": "A",

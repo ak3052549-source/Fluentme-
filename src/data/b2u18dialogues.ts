@@ -26,7 +26,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then the water is not draining, and a jam in the filter is the usual reason.",
-                "ar": "إذن الماء لا يصرف، والانسداد في الفلتر هو السبب المعتاد."
+                "ar": "إذن الماء لا يصرف، والانحشار في الفلتر هو السبب المعتاد."
             },
             {
                 "who": "A",
@@ -106,7 +106,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then write one email with all of it, and put the breakdown in the first line.",
-                "ar": "إذن اكتبي بريدًا واحدًا فيه كل ذلك، وضعي العطل الكبير في السطر الأول."
+                "ar": "إذن اكتبي بريدًا واحدًا فيه كل ذلك، وضعي التعطّل الكبير في السطر الأول."
             }
         ]
     },
@@ -120,7 +120,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "C",
                 "en": "You said mechanical on the phone, and you were right.",
-                "ar": "قلت ميكانيكي على الهاتف، وكنت محقًا."
+                "ar": "قلت ميكانيكي على الهاتف، وكنت محقة."
             },
             {
                 "who": "A",
@@ -130,7 +130,7 @@ export const B2U18_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The belt, and the drum it turns. Open the front and you can see both.",
-                "ar": "الحزام، والأسطوانة التي يديرها. افتح المقدّمة وسترى الاثنين."
+                "ar": "الحزام، والأسطوانة التي يديرها. افتحي المقدّمة وسترى الاثنين."
             },
             {
                 "who": "A",

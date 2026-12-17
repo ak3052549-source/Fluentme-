@@ -61,12 +61,12 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And the journal article, the one in the journalism review?",
-                "ar": "والمقال، ذلك الذي في مجلة الصحافة؟"
+                "ar": "والمقال، ذلك الذي في الدورية الصحفية؟"
             },
             {
                 "who": "B",
                 "en": "The journal is online, and the library pays for it.",
-                "ar": "المجلة على الإنترنت، والمكتبة تدفع ثمنها."
+                "ar": "الدورية على الإنترنت، والمكتبة تدفع ثمنها."
             },
             {
                 "who": "A",
@@ -130,7 +130,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The book is the secondary source; these letters are the primary ones. They are kept here, they are the authoritative record, and the story originated in them.",
-                "ar": "الكتاب مصدر ثانوي؛ وهذه الخطابات هي المصادر الأولية. تُحفظ هنا، وهي السجل المرجعي، والقصة نشأت فيها."
+                "ar": "الكتاب مصدر ثانوي؛ وهذه الخطابات هي المصادر الأولية. تُحفظ هنا، وهي السجل الموثوق به، والقصة نشأت فيها."
             },
             {
                 "who": "A",

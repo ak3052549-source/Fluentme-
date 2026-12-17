@@ -53,7 +53,7 @@ export const B2U22_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The employer sacked four people in March and called it a restructure.",
-                "ar": "استغنى صاحب العمل عن أربعة أشخاص في مارس وسمّى ذلك إعادة هيكلة."
+                "ar": "صرف صاحب العمل أربعة أشخاص في مارس وسمّى ذلك إعادة هيكلة."
             },
             {
                 "who": "B",
@@ -147,7 +147,7 @@ export const B2U22_DIALOGUES = [
             {
                 "who": "A",
                 "en": "How many were laid off?",
-                "ar": "كم شخصًا سُرّح؟"
+                "ar": "كم شخصًا استُغني عنه؟"
             },
             {
                 "who": "B",

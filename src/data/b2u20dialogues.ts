@@ -86,7 +86,7 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The editor will want the thousands, and the broadcaster wants them by seven.",
-                "ar": "المحرّر سيريد الآلاف، والمذيع يريدها قبل السابعة."
+                "ar": "المحرّر سيريد الآلاف، وهيئة البثّ تريدها قبل السابعة."
             },
             {
                 "who": "A",
