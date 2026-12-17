@@ -131,7 +131,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "A",
                 "en": "My director asked whether Friday is possible.",
-                "ar": "سأل مديري إن كان الجمعة ممكنًا."
+                "ar": "سأل مديري إن كانت الجمعة ممكنة."
             },
             {
                 "who": "B",

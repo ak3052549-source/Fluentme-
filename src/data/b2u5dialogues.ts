@@ -12,7 +12,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I would like to sign up for the evening English course that starts in October.",
-                "ar": "أريد التسجيل في دورة الإنجليزية المسائية التي تبدأ في أكتوبر."
+                "ar": "أريد أن أحجز مقعدي في دورة الإنجليزية المسائية التي تبدأ في أكتوبر."
             },
             {
                 "who": "B",
@@ -295,7 +295,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is in the clause on withdrawal. Read it tonight, and consult the office if it is unclear.",
-                "ar": "إنه في بند الانسحاب. اقرأه الليلة، وراجع المكتب إن كان غير واضح."
+                "ar": "إنه في بند الانسحاب. اقرئيه الليلة، وراجعي المكتب إن كان غير واضح."
             },
             {
                 "who": "B",
@@ -325,7 +325,7 @@ export const B2U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Good, if you attend and are competent in writing by March.",
-                "ar": "جيد، إن حضرت وكنت كفؤًا في الكتابة بحلول مارس."
+                "ar": "جيد، إن حضرت وكنت كفؤة في الكتابة بحلول مارس."
             },
             {
                 "who": "B",

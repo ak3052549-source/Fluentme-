@@ -52,7 +52,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Twenty per cent, and we settle the rest on delivery.",
-                "ar": "عشرون في المئة، ونسدد الباقي عند التسليم."
+                "ar": "عشرون في المئة، ونسوّي الباقي عند التسليم."
             },
             {
                 "who": "A",

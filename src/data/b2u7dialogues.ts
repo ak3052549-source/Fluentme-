@@ -141,7 +141,7 @@ export const B2U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then we need a second driver for the last half hour.",
-                "ar": "إذن نحتاج سائقًا ثانيًا لنصف الساعة الأخير."
+                "ar": "إذن نحتاج سائقًا ثانيًا لنصف الساعة الأخيرة."
             },
             {
                 "who": "B",
