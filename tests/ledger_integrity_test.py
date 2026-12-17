@@ -45,6 +45,8 @@ def main():
                                 cwd=ROOT, capture_output=True).returncode != 0:
                 problems.append('verified row names a commit that is not in the log: %s %s %s'
                                 % (report, loc, commit))
+        if status == 'verified-read' and not r[6].startswith('read: '):
+            problems.append('verified-read row with no quoted text: %s %s' % (report, loc))
         if status == 'open' and L.clean_verdict(finding):
             problems.append('clean verdict carried as an open defect: %s %s' % (report, loc))
 

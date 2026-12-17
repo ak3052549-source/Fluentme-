@@ -866,27 +866,27 @@ third-arabic	D99.9	- Findings ordered by unit, with locator as packet writes it 
 third-arabic	D129.14	U2 card 2 باص (4 places: U2 card 2, U12 D129.14, U13 D132.3, D132.4) — I'll report under each unit.	closed-inferred		1	now: One a week, and the rest by bus. | واحد في الأسبوع، والباقي بالحافلة.
 third-arabic	D99.9	U2 D99.9 gender pronouns.	unmeasured		1	unmeasured: the row names no text to check
 third-arabic	D114.12	U7 D114.12 خُذها (gender).	closed-inferred		1	now: Take it in the morning. The hall faces east. | خُذيها صباحًا. القاعة تواجه الشرق.
-third-arabic	D118.9	U8 D118.9 time error (العاشرة إلا عشر دقائق for "ten to seven").	open		1	
+third-arabic	D118.9	U8 D118.9 time error (العاشرة إلا عشر دقائق for "ten to seven").	verified-read		1	read: السلامة أولًا، والمشرف سيتحقق من المخرجين والمرافق في السابعة إلا عشر دقائق.
 third-arabic	D123.9	U10 D123.9 توقف (shadda) — part of the shadda class.	closed-inferred		1	now: The narrative opening is the story of the client who stopped reading the leaflet. I could use the metaphor of a door ins
 third-arabic	D129.11	U12 D129.11 أقتصد.	closed-inferred		1	now: The more we cook at home, the less the food bill is, and it is more economical than the shop on the corner. | كلما طبخنا
-third-arabic	D97.1	U1: query = استعلام (card 7) vs استفسار (D97.1, card 6 example).	open		1	
-third-arabic	D111.9	U6: review = يدقّق (card 4) vs يفحص (D111.9).	open		1	
+third-arabic	D97.1	U1: query = استعلام (card 7) vs استفسار (D97.1, card 6 example).	verified-read		1	read: لدي استعلام عن رسالة تطلب مني أن أدفع تكلفة التوصيل مرة أخرى.
+third-arabic	D111.9	U6: review = يدقّق (card 4) vs يفحص (D111.9).	verified-read		1	read: من يدقّقها قبل إرسالها؟
 third-arabic	D116.19	U7: shelter ملجأ vs مأوى (D116.19); packet كيس vs عبوة (D116.6/20); hardship ضائقة vs عسر (D116.18).	verified	201b41bb	1	now: fixed in this slice
 third-arabic	D117.2	U8: amplifier مضخّم صوت vs مكبر الصوت (D117.2).	closed-inferred		1	now: Technical is on it. The amplifier is on, and every slide is loaded. | التقني يعمل على ذلك. مضخّم الصوت يعمل، وكل شريحة ع
-third-arabic	D122.3	U9: successive متعاقب vs متتاليان (D122.3).	open		1	
-third-arabic	D131.6	U12: pension معاش vs المبلغ الشهري (D131.6).	open		1	
-third-arabic	D132.7	U13: landlord صاحب العقار vs المالك (D132.7, D134.15); bakery مخبز vs الفرن (card 31).	open		1	
-third-arabic	D136.6	U14: checkout كاشير vs الصندوق (D136.6).	open		1	
+third-arabic	D122.3	U9: successive متعاقب vs متتاليان (D122.3).	verified-read		1	read: مديران متعاقبان تركا هذا المنصب في ثلاث سنوات، ولا أريد ثالثًا، فأنا أسأل عن القيادة لا عنك.
+third-arabic	D131.6	U12: pension معاش vs المبلغ الشهري (D131.6).	verified-read		1	read: الإيجار، وقرض الغسالة، وما أدفعه لأمي في المعاش.
+third-arabic	D132.7	U13: landlord صاحب العقار vs المالك (D132.7, D134.15); bakery مخبز vs الفرن (card 31).	verified-read		1	read: صاحب العقار يريد ثلاثة أشهر مقدمًا.
+third-arabic	D136.6	U14: checkout كاشير vs الصندوق (D136.6).	refused		1	refused: كاشير is the colloquial word and the colloquial check refuses it, so the card gloss is what has to change, and that is the user decision
 third-arabic	D141.13	U16: patch تحديث جزئي vs التصحيح (D141.13).	closed-inferred		1	now: I will. And the patch for the form? | سأفعل. والتحديث الجزئي للاستمارة؟
-third-arabic	D147.20	U18: breakdown تعطّل vs العطل الكبير (D147.20); self-service منضدة vs منصة (D148.16).	open		1	
-third-arabic	D152.4	U19: editorial افتتاحية vs الافتتاحي (D152.4).	open		1	
-third-arabic	D167.21	U24: accessibility إتاحة vs إمكانية الوصول (D167.21).	open		1	
-third-arabic	D172.4	U26: choir جوقة vs الكورال (D172.4).	open		1	
+third-arabic	D147.20	U18: breakdown تعطّل vs العطل الكبير (D147.20); self-service منضدة vs منصة (D148.16).	verified-read		1	read: إذن اكتبي بريدًا واحدًا فيه كل ذلك، وضعي التعطّل الكبير في السطر الأول.
+third-arabic	D152.4	U19: editorial افتتاحية vs الافتتاحي (D152.4).	verified-read		1	read: الافتتاحية رأي. وليست مصدرًا لرقم.
+third-arabic	D167.21	U24: accessibility إتاحة vs إمكانية الوصول (D167.21).	verified-read		1	read: الإتاحة ليست منحدرًا. إنها منحدر مفتوح في الثامنة، وشخص في المكتب يعرف إلى أين يؤدي، وموظفون يساعدون
+third-arabic	D172.4	U26: choir جوقة vs الكورال (D172.4).	verified-read		1	read: السبت نلعب، والجوقة لها القاعة في السادسة.
 third-arabic	D176.7	U27: stammer يتلعثم vs التأتأة/أتأتئ (D176.7, D176.8).	closed-inferred		1	now: And the stammer? | والتلعثم؟
 third-arabic	D187.3	U31: modification نسخة مخففة vs التعديل (D187.3, D187.20); aerobics تمارين إيقاعية vs الأيروبيك (D187.7); core عضلات الوسط vs الجذع (D188.16).	closed-inferred		1	now: Then you take the modification on the second station, and you tell me if it changes. | إذن تأخذ النسخة المخففة في المحطة
-third-arabic	D193.3	U33: dormitory عنبر vs المهجع (D193.3); carton كرتونة vs صندوق (D194.1, D194.2).	open		1	
-third-arabic	D157.7	U21: tense متوتّر vs مشحونة (D157.7) — minor; include? Maybe in minor list.	open		1	
-third-arabic	D138.17	U15: D138.17 ولهذا.	open		1	
+third-arabic	D193.3	U33: dormitory عنبر vs المهجع (D193.3); carton كرتونة vs صندوق (D194.1, D194.2).	verified-read		1	read: العنبر يتسع لأربعين.
+third-arabic	D157.7	U21: tense متوتّر vs مشحونة (D157.7) — minor; include? Maybe in minor list.	verified-read		1	read: التاسع هو اليوم السابق للقرار، وكان الضغط مكثّفًا والغرفة متوتّرة.
+third-arabic	D138.17	U15: D138.17 ولهذا.	verified-read		1	read: ابنِ حشوة ثانية في النموذج القادم. ولهذا النموذج، ضع شريطًا مطاطيًا.
 third-arabic	D96.16	U1: findings (card 8 specify example; استعلام/استفسار; D96.16 مدرّسكم uncertain) → not clean.	closed-inferred		1	now: I've found the room list. Room 21 is free and your tutor is already there. | وجدت قائمة القاعات. القاعة ٢١ متاحة، ومدرّس
 third-arabic	D99.9	U2: باص, D99.9 → not clean.	closed-inferred		1	now: The inspector detected it last month. He says it is only on the surface. | رصده الفاحص الشهر الماضي. يقول إن العيب على ا
 third-arabic	D102.9	U3: card 33 full stop; D102.9 colloquial → not clean.	unmeasured		1	unmeasured: the row names no text to check
@@ -906,9 +906,9 @@ third-arabic	D132.3	U13: D132.3/D132.4 باص; card 17 توقف (shadda); card 3
 third-arabic	D138.17	U15: D138.17 ولهذا — is it an error? "ولهذا، ضع شريطًا مطاطيًا" for "For this one, put in a rubber strip" — the Arabic reads "and therefore, put..." which is a 	closed-inferred		1	now: For this one, put in a rubber strip
 third-arabic	D141.13	U16: card 12 توقف (shadda); D141.13 patch. → NOT clean.	closed-inferred		1	now: I will. And the patch for the form? | سأفعل. والتحديث الجزئي للاستمارة؟
 third-arabic	D147.20	U18: D147.20 breakdown; D148.16 منصة. → NOT clean (minor).	closed-inferred		1	now: Then write one email with all of it, and put the breakdown in the first line. | إذن اكتبي بريدًا واحدًا فيه كل ذلك، وضعي
-third-arabic	D152.4	U19: D152.4 الافتتاحي. → NOT clean (minor).	open		1	
+third-arabic	D152.4	U19: D152.4 الافتتاحي. → NOT clean (minor).	verified-read		1	read: الافتتاحية رأي. وليست مصدرًا لرقم.
 third-arabic	D157.7	U21: clean? D157.7 مشحونة for tense — minor. I'll call U21 clean and skip.	closed-inferred		1	now: The ninth is the day before the decision, and by then the pressure was intense and the whole room was tense. | التاسع هو
-third-arabic	D167.21	U24: D167.21 إمكانية الوصول vs إتاحة. → NOT clean (minor). Hmm, is that a real inconsistency? Card 33 glosses accessibility as إتاحة; D167.21 says إمكانية الوصو	open		1	
+third-arabic	D167.21	U24: D167.21 إمكانية الوصول vs إتاحة. → NOT clean (minor). Hmm, is that a real inconsistency? Card 33 glosses accessibility as إتاحة; D167.21 says إمكانية الوصو	verified-read		1	read: الإتاحة ليست منحدرًا. إنها منحدر مفتوح في الثامنة، وشخص في المكتب يعرف إلى أين يؤدي، وموظفون يساعدون
 third-arabic	D172.4	U26: D172.4 الكورال vs جوقة → minor. NOT clean? I'd rather include. Hmm, "الكورال" is a loanword for choir; card says جوقة. Include as minor.	closed-inferred		1	now: On Saturday we play, and the choir has the hall at six. | السبت نلعب، والجوقة لها القاعة في السادسة.
 third-arabic	D174.3	U27: card 2 توقفت, card 25 تتوقفان, D174.3 أتوقف (shadda); D176.7/8 التأتأة vs يتلعثم. → NOT clean.	closed-inferred		1	now: I come in, I stop, I wait for the laugh. | أدخل، أتوقّف، أنتظر الضحك.
 third-arabic	D178.7	U28: D178.7 أتوقف (shadda). → NOT clean (shadda only).	closed-inferred		1	now: Preserve what is here, and stop. No polish, no new wood. | أحفظ ما هو موجود وأتوقّف. لا لمعان ولا خشب جديد.
@@ -926,35 +926,35 @@ third-arabic	D123.9	11. U10 D123.9 توقف (shadda class)	closed-inferred		1	no
 third-arabic	D129.11	12. U12 D129.11 أقتصد	closed-inferred		1	now: The more we cook at home, the less the food bill is, and it is more economical than the shop on the corner. | كلما طبخنا
 third-arabic	D129.14	13. U12 D129.14 باص	closed-inferred		1	now: One a week, and the rest by bus. | واحد في الأسبوع، والباقي بالحافلة.
 third-arabic	D132.3	14. U13 D132.3/4 باص	closed-inferred		1	now: They walk in because the bus stops there, not because of the shop. | يدخلون لأن الحافلة تقف هناك، لا بسبب المتجر.
-third-arabic	D99.9	- b2u2 D99.9 — AR: رصدها الفاحص الشهر الماضي. يقول إنها على السطح فقط. — the antecedent is شقّ (masculine, D99.8), so both pronouns are the wrong gender → رصده 	open		1	
-third-arabic	D102.9	- b2u3 D102.9 — AR: ...ما رأيكم أن نتناوب: واحد يطبخ، وواحد ينظّف، وواحد يرتاح؟ — واحد as an indefinite pronoun is Egyptian colloquial → ما رأيكم في أن نتناوب: 	open		1	
-third-arabic	D107.18	- b2u4 card 7 (gang) — GLOSS شلّة أصدقاء; D107.18 الشلّة — شلّة is colloquial; MSA جماعة/رفاق → جماعة أصدقاء ... أتذكّر الجماعة عند البوابة.	open		1	
-third-arabic	D106.5	- b2u4 card 15 (rehearsal) — GLOSS بروفة; D106.5 البروفات — بروفة is a European loanword used in dialect; MSA تمرين مسرحي/تدريب → تمرين مسرحي ... لم تكوني هادئة	open		1	
-third-arabic	D114.12	- b2u7 D114.12 — AR: خُذها صباحًا. — masculine imperative, but in the same dialogue B addresses A as feminine (D114.18 وأنتِ تبقين) → خُذيها صباحًا.	open		1	
-third-arabic	D118.9	- b2u8 D118.9 — AR: ...والمشرف سيتحقق من المخرجين والمرافق في العاشرة إلا عشر دقائق. — "ten to seven" became ten to ten; the time is wrong → ...في السابعة إلا ع	open		1	
+third-arabic	D99.9	- b2u2 D99.9 — AR: رصدها الفاحص الشهر الماضي. يقول إنها على السطح فقط. — the antecedent is شقّ (masculine, D99.8), so both pronouns are the wrong gender → رصده 	verified-read		1	read: رصده الفاحص الشهر الماضي. يقول إن العيب على السطح الخارجي فقط.
+third-arabic	D102.9	- b2u3 D102.9 — AR: ...ما رأيكم أن نتناوب: واحد يطبخ، وواحد ينظّف، وواحد يرتاح؟ — واحد as an indefinite pronoun is Egyptian colloquial → ما رأيكم في أن نتناوب: 	verified-read		1	read: لا أحد يطلب ذلك. ما رأيكم أن نتناوب: أحدنا يطبخ، وآخر ينظّف، وثالث يرتاح؟
+third-arabic	D107.18	- b2u4 card 7 (gang) — GLOSS شلّة أصدقاء; D107.18 الشلّة — شلّة is colloquial; MSA جماعة/رفاق → جماعة أصدقاء ... أتذكّر الجماعة عند البوابة.	refused		1	refused: the card gloss شلّة أصدقاء is the colloquial word; changing the card is the user decision
+third-arabic	D106.5	- b2u4 card 15 (rehearsal) — GLOSS بروفة; D106.5 البروفات — بروفة is a European loanword used in dialect; MSA تمرين مسرحي/تدريب → تمرين مسرحي ... لم تكوني هادئة	verified-read		1	read: لم تكوني هادئة في التمارين المسرحية. كنتِ أعلى صوت في القاعة.
+third-arabic	D114.12	- b2u7 D114.12 — AR: خُذها صباحًا. — masculine imperative, but in the same dialogue B addresses A as feminine (D114.18 وأنتِ تبقين) → خُذيها صباحًا.	verified-read		1	read: خُذيها صباحًا. القاعة تواجه الشرق.
+third-arabic	D118.9	- b2u8 D118.9 — AR: ...والمشرف سيتحقق من المخرجين والمرافق في العاشرة إلا عشر دقائق. — "ten to seven" became ten to ten; the time is wrong → ...في السابعة إلا ع	verified-read		1	read: السلامة أولًا، والمشرف سيتحقق من المخرجين والمرافق في السابعة إلا عشر دقائق.
 third-arabic	D129.11	- b2u12 D129.11 — AR: وهو أقتصد من الدكان الذي على الناصية. — أقتصد is not the standard comparative of economical → وهو أكثر اقتصادًا من دكان الناصية.	closed-inferred		1	now: The more we cook at home, the less the food bill is, and it is more economical than the shop on the corner. | كلما طبخنا
-third-arabic	D129.14	- b2u12 D129.14 — AR: واحد في الأسبوع، والباقي بالباص. → والباقي بالحافلة.	open		1	
-third-arabic	D132.3	- b2u13 D132.3 and D132.4 — AR: يدخلون لأن الباص يقف هناك / حيث يقف الباص → الحافلة (both lines).	open		1	
+third-arabic	D129.14	- b2u12 D129.14 — AR: واحد في الأسبوع، والباقي بالباص. → والباقي بالحافلة.	verified-read		1	read: واحد في الأسبوع، والباقي بالحافلة.
+third-arabic	D132.3	- b2u13 D132.3 and D132.4 — AR: يدخلون لأن الباص يقف هناك / حيث يقف الباص → الحافلة (both lines).	verified-read		1	read: يدخلون لأن الحافلة تقف هناك، لا بسبب المتجر.
 third-arabic	D125.13	- b2u32 card 13 — AR: قال "عار" قبل أن يقول "آسف" — straight quotes inside Arabic; the level uses « » (e.g. b2u10 D125.13) → قال «عار» قبل أن يقول «آسف».	closed-inferred		1	now: One more: the signposts were good. "Second point" saved a slide. | وملاحظة أخرى: الإشارات اللفظية كانت جيدة. «النقطة الث
 third-arabic	D123.9	b2u10 D123.9 (توقف), b2u12 D131.14 (سأتوقف), b2u13 card 17 (فيتوقف), b2u16 card 12 (لا توقفه), b2u27 card 2 (توقفت), b2u27 card 25 (تتوقفان), b2u27 D174.3 (أتوق	closed-inferred		1	now: The narrative opening is the story of the client who stopped reading the leaflet. I could use the metaphor of a door ins
-third-arabic	D97.1	U1 query: card 7 استعلام vs D97.1 لدي استفسار, card 6 باستفساري → standardise on استعلام.	open		1	
-third-arabic	D111.9	U6 review: card 4 يدقّق vs D111.9 يفحصها → يدقّقها.	open		1	
+third-arabic	D97.1	U1 query: card 7 استعلام vs D97.1 لدي استفسار, card 6 باستفساري → standardise on استعلام.	verified-read		1	read: لدي استعلام عن رسالة تطلب مني أن أدفع تكلفة التوصيل مرة أخرى.
+third-arabic	D111.9	U6 review: card 4 يدقّق vs D111.9 يفحصها → يدقّقها.	verified-read		1	read: من يدقّقها قبل إرسالها؟
 third-arabic	D116.19	U7 shelter: card 28 ملجأ vs D116.19 المأوى → الملجأ. packet: card 5 كيس صغير vs D116.6 العبوات / D116.20 عبوتين → كيس/كيسين. hardship: card 24 ضائقة vs D116.18 	verified	201b41bb	1	now: fixed in this slice
-third-arabic	D117.2	U8 amplifier: card 14 مضخّم صوت vs D117.2 مكبر الصوت → مضخّم الصوت.	open		1	
-third-arabic	D122.3	U9 successive: card 27 متعاقب vs D122.3 مديران متتاليان → متعاقبان.	open		1	
-third-arabic	D131.6	U12 pension: card 4 معاش vs D131.6 المبلغ الشهري → المعاش.	open		1	
-third-arabic	D132.7	U13 landlord: card 19 صاحب العقار vs D132.7 المالك / D134.15 المالك → صاحب العقار. bakery: card 26 مخبز vs card 31 الفرن → المخبز.	open		1	
-third-arabic	D138.17	U15 D138.17: ولهذا، ضع شريطًا مطاطيًا — "For this one" lost its noun → ولهذا النموذج، ضع...	open		1	
-third-arabic	D141.13	U16 patch: card 6 تحديث جزئي vs D141.13 التصحيح → التحديث الجزئي.	open		1	
-third-arabic	D147.20	U18 breakdown: card 2 تعطّل vs D147.20 العطل الكبير → التعطّل. self-service: card 19 منضدة vs D148.16 منصة → المنضدة.	open		1	
-third-arabic	D152.4	U19 editorial: card 18 افتتاحية vs D152.4 الافتتاحي → الافتتاحية.	open		1	
-third-arabic	D167.21	U24 accessibility: card 33 إتاحة vs D167.21 إمكانية الوصول → إتاحة (or the reverse, but pick one).	open		1	
-third-arabic	D172.4	U26 choir: card 17 جوقة vs D172.4 الكورال → الجوقة.	open		1	
-third-arabic	D176.7	U27 stammer: card 26 يتلعثم vs D176.7 التأتأة, D176.8 أتأتئ → التلعثم / أتلعثم.	open		1	
-third-arabic	D187.3	U31 modification: card 14 نسخة مخففة vs D187.3/D187.20 التعديل → النسخة المخففة. aerobics: card 6 تمارين إيقاعية vs D187.7 الأيروبيك → التمارين الإيقاعية. core:	open		1	
-third-arabic	D193.3	U33 dormitory: card 10 عنبر vs D193.3 المهجع → العنبر. carton: card 16 كرتونة vs D194.1/D194.2 صندوق → كرتونة.	open		1	
-third-arabic	D96.16	- b2u1 D96.16 مدرّسكم هناك بالفعل — plural possessive to a single student; I would write مدرّسك, but if B is addressing the student and her friend it is defensi	open		1	
-third-arabic	D122.3	- b2u9 D122.3 also reads fine if the level wants متتالٍ rather than متعاقب; it is a preference, not an error.	open		1	
+third-arabic	D117.2	U8 amplifier: card 14 مضخّم صوت vs D117.2 مكبر الصوت → مضخّم الصوت.	verified-read		1	read: التقني يعمل على ذلك. مضخّم الصوت يعمل، وكل شريحة عرض محمّلة.
+third-arabic	D122.3	U9 successive: card 27 متعاقب vs D122.3 مديران متتاليان → متعاقبان.	verified-read		1	read: مديران متعاقبان تركا هذا المنصب في ثلاث سنوات، ولا أريد ثالثًا، فأنا أسأل عن القيادة لا عنك.
+third-arabic	D131.6	U12 pension: card 4 معاش vs D131.6 المبلغ الشهري → المعاش.	verified-read		1	read: الإيجار، وقرض الغسالة، وما أدفعه لأمي في المعاش.
+third-arabic	D132.7	U13 landlord: card 19 صاحب العقار vs D132.7 المالك / D134.15 المالك → صاحب العقار. bakery: card 26 مخبز vs card 31 الفرن → المخبز.	verified-read		1	read: صاحب العقار يريد ثلاثة أشهر مقدمًا.
+third-arabic	D138.17	U15 D138.17: ولهذا، ضع شريطًا مطاطيًا — "For this one" lost its noun → ولهذا النموذج، ضع...	verified-read		1	read: ابنِ حشوة ثانية في النموذج القادم. ولهذا النموذج، ضع شريطًا مطاطيًا.
+third-arabic	D141.13	U16 patch: card 6 تحديث جزئي vs D141.13 التصحيح → التحديث الجزئي.	verified-read		1	read: سأفعل. والتحديث الجزئي للاستمارة؟
+third-arabic	D147.20	U18 breakdown: card 2 تعطّل vs D147.20 العطل الكبير → التعطّل. self-service: card 19 منضدة vs D148.16 منصة → المنضدة.	verified-read		1	read: إذن اكتبي بريدًا واحدًا فيه كل ذلك، وضعي التعطّل الكبير في السطر الأول.
+third-arabic	D152.4	U19 editorial: card 18 افتتاحية vs D152.4 الافتتاحي → الافتتاحية.	verified-read		1	read: الافتتاحية رأي. وليست مصدرًا لرقم.
+third-arabic	D167.21	U24 accessibility: card 33 إتاحة vs D167.21 إمكانية الوصول → إتاحة (or the reverse, but pick one).	verified-read		1	read: الإتاحة ليست منحدرًا. إنها منحدر مفتوح في الثامنة، وشخص في المكتب يعرف إلى أين يؤدي، وموظفون يساعدون
+third-arabic	D172.4	U26 choir: card 17 جوقة vs D172.4 الكورال → الجوقة.	verified-read		1	read: السبت نلعب، والجوقة لها القاعة في السادسة.
+third-arabic	D176.7	U27 stammer: card 26 يتلعثم vs D176.7 التأتأة, D176.8 أتأتئ → التلعثم / أتلعثم.	verified-read		1	read: والتلعثم؟
+third-arabic	D187.3	U31 modification: card 14 نسخة مخففة vs D187.3/D187.20 التعديل → النسخة المخففة. aerobics: card 6 تمارين إيقاعية vs D187.7 الأيروبيك → التمارين الإيقاعية. core:	verified-read		1	read: إذن تأخذ النسخة المخففة في المحطة الثانية، وتخبرني إن تغيّر.
+third-arabic	D193.3	U33 dormitory: card 10 عنبر vs D193.3 المهجع → العنبر. carton: card 16 كرتونة vs D194.1/D194.2 صندوق → كرتونة.	verified-read		1	read: العنبر يتسع لأربعين.
+third-arabic	D96.16	- b2u1 D96.16 مدرّسكم هناك بالفعل — plural possessive to a single student; I would write مدرّسك, but if B is addressing the student and her friend it is defensi	verified-read		1	read: وجدت قائمة القاعات. القاعة ٢١ متاحة، ومدرّسك هناك بالفعل.
+third-arabic	D122.3	- b2u9 D122.3 also reads fine if the level wants متتالٍ rather than متعاقب; it is a preference, not an error.	verified-read		1	read: مديران متعاقبان تركا هذا المنصب في ثلاث سنوات، ولا أريد ثالثًا، فأنا أسأل عن القيادة لا عنك.
 third-arabic	D129.11	- b2u12 D129.11 الدكان: acceptable MSA but the level elsewhere uses محل/متجر.	closed-inferred		1	now: The more we cook at home, the less the food bill is, and it is more economical than the shop on the corner. | كلما طبخنا
 third-arabic	D106.5	Let me also double check U4 D106.5 has "البروفات": yes "لم تكوني هادئة في البروفات."	closed-inferred		1	now: You were not quiet in the rehearsals. You were the loudest voice in the hall. | لم تكوني هادئة في التمارين المسرحية. كنت
 third-arabic	D102.9	Let me also double-check U3 D102.9's exact text: "...ما رأيكم أن نتناوب: واحد يطبخ، وواحد ينظّف، وواحد يرتاح؟" Yes from render.	closed-inferred		1	now: Nobody is asking that. What if we alternate: one cooks, one cleans, one rests? | لا أحد يطلب ذلك. ما رأيكم أن نتناوب: أح
