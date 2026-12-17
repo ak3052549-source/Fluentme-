@@ -100,7 +100,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The number of late replies fell dramatically after June.",
-                "ar": "انخفض عدد الردود المتأخرة بدرجة هائلة بعد يونيو."
+                "ar": "انخفض عدد الردود المتأخرة بشكل هائل بعد يونيو."
             },
             {
                 "who": "B",
