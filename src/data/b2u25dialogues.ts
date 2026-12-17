@@ -290,7 +290,7 @@ export const B2U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The queue is the answer until the ferry comes.",
-                "ar": "الطابور هو الجواب حتى يأتي القارب."
+                "ar": "الطابور هو الجواب حتى تأتي العبّارة."
             },
             {
                 "who": "A",

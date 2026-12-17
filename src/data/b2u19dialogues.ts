@@ -51,7 +51,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The third edition is in the reserve.",
-                "ar": "الطبعة الثالثة في المخزن المحجوز."
+                "ar": "الطبعة الثالثة في قسم المحفوظات."
             },
             {
                 "who": "B",

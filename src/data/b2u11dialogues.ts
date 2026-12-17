@@ -22,7 +22,7 @@ export const B2U11_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The figure you discussed was for one pallet, and this is two.",
-                "ar": "الرقم الذي ناقشتموه كان لمنصّة واحدة، وهذا لمنصّتين."
+                "ar": "الرقم الذي ناقشتموه كان لمنصّة تحميل واحدة، وهذا لمنصّتي تحميل."
             },
             {
                 "who": "A",

@@ -185,7 +185,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "C",
                 "en": "The producer told us the season was short this year, and the organic crop came in smaller.",
-                "ar": "المنتج قال إن الموسم كان قصيرًا هذه السنة، والمحصول العضوي جاء أصغر."
+                "ar": "المُنتِج قال إن الموسم كان قصيرًا هذه السنة، والمحصول العضوي جاء أصغر."
             },
             {
                 "who": "A",

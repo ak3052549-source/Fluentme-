@@ -56,7 +56,7 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The clip is eleven seconds of a two-hour morning, and it was on every broadcast by nine.",
-                "ar": "المقطع إحدى عشرة ثانية من صباح من ساعتين، وكان في كل بثّ قبل التاسعة."
+                "ar": "المقطع إحدى عشرة ثانية من صباح مدته ساعتان، وكان في كل بثّ قبل التاسعة."
             },
             {
                 "who": "A",

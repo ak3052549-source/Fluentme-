@@ -171,7 +171,7 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "A",
                 "en": "They will like the invoice less.",
-                "ar": "سيعجبهم الثمن أقل."
+                "ar": "ستعجبهم الفاتورة أقل."
             },
             {
                 "who": "B",

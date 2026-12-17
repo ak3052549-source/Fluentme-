@@ -52,7 +52,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "She is junior and she is inexperienced, and alone is a different question.",
-                "ar": "هي الأحدث في الوردية وغير خبيرة، والوحدة مسألة أخرى."
+                "ar": "هي الأحدث في الوردية وغير خبيرة، وتركها وحدها مسألة أخرى."
             },
             {
                 "who": "B",

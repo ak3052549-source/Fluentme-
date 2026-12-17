@@ -52,7 +52,7 @@ export const B2U39_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Revenge, and the book takes eleven years to admit it.",
-                "ar": "انتقام، ويستغرق الكتاب إحدى عشرة سنة ليعترف بذلك."
+                "ar": "انتقام، ويستغرق الكتاب إحدى عشرة سنة ولا يعترف الكتاب بذلك إلا بعد إحدى عشرة سنة."
             },
             {
                 "who": "B",

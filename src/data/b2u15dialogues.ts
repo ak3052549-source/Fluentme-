@@ -71,7 +71,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then we have the corner reinforced by hand for Thursday, with a screw through the frame and not a rivet.",
-                "ar": "إذن نقوّي الناصية يدويًا للخميس، ببرغي عبر الإطار لا بمبرشم."
+                "ar": "إذن نقوّي الزاوية يدويًا للخميس، ببرغي عبر الإطار لا بمبرشم."
             },
             {
                 "who": "B",

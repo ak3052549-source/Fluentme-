@@ -285,7 +285,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "One month. The more you see, the less you guess, and economy is made of small numbers, not large ones.",
-                "ar": "شهر واحد. كلما رأيتِ أكثر خمّنتِ أقل، والاقتصاد مصنوع من أرقام صغيرة، لا كبيرة."
+                "ar": "شهر واحد. كلما رأيتِ أكثر خمّنتِ أقل، والتوفير مصنوع من أرقام صغيرة، لا كبيرة."
             },
             {
                 "who": "A",

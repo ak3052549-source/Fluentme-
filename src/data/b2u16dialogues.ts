@@ -31,7 +31,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The crash on the old phones. It happens when the form has more than four fields.",
-                "ar": "الانهيار على الهواتف القديمة. يحدث حين تكون في الاستمارة أكثر من أربعة حقول."
+                "ar": "الانهيار على الهواتف القديمة. يحدث حين تكون في النموذج أكثر من أربعة حقول."
             },
             {
                 "who": "B",
@@ -135,7 +135,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "A",
                 "en": "At nine you will be watching the queue, and I will be on the phones.",
-                "ar": "في التاسعة أنت تراقب الصف، وأنا على الهواتف."
+                "ar": "في التاسعة أنت تراقب الطابور، وأنا على الهواتف."
             },
             {
                 "who": "B",

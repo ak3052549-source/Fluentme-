@@ -27,7 +27,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "For this strain. The scan shows a tear at the back of the calf, and there is no wound, but the tear goes deep into the muscle.",
-                "ar": "لهذا الشدّ. الصورة تُظهر تمزّقًا في خلف الساق، ولا يوجد جرح، لكن التمزّق يمتد عميقًا في العضلة."
+                "ar": "لهذا الشدّ. الأشعة تُظهر تمزّقًا في خلف الساق، ولا يوجد جرح، لكن التمزّق يمتد عميقًا في العضلة."
             },
             {
                 "who": "A",
@@ -300,7 +300,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Feeling good is what the last kilometre is made of. It is also where the strain comes from.",
-                "ar": "الشعور بالخير هو ما يتكوّن منه الكيلومتر الأخير. وهو أيضًا مصدر الشدّ."
+                "ar": "الشعور بأنك بخير هو ما يتكوّن منه الكيلومتر الأخير. وهو أيضًا مصدر الشدّ."
             },
             {
                 "who": "A",

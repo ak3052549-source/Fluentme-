@@ -52,7 +52,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A circuit, six stations, twice, and the instructor takes the first round slowly.",
-                "ar": "دائرة، ست محطات، مرتين، والمدرب يأخذ الدورة الأولى ببطء."
+                "ar": "دائرة، ست محطات، مرتين، والمدرب يأخذ الجولة الأولى ببطء."
             },
             {
                 "who": "B",
