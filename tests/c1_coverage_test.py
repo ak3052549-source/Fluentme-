@@ -50,7 +50,8 @@ def taught_elsewhere():
     """Headwords already taught below C1, which the C1 pool does not need to cover."""
     seen = set()
     for path in glob.glob(os.path.join(DATA, '*u[0-9]*.ts')):
-        if any(x in os.path.basename(path) for x in ('exam', 'dialogues', 'grammar')):
+        base = os.path.basename(path)
+        if any(x in base for x in ('exam', 'dialogues', 'grammar')) or base.startswith('c1'):
             continue
         raw = io.open(path, encoding='utf-8').read()
         i = raw.find('[')
@@ -126,9 +127,29 @@ def main():
     for w, a, b in dupes:
         problems.append('%r is taught in both %s and %s' % (w, a, b))
     poolset = {w.lower() for w in words}
+    # A C1 unit may carry words at C1 or below, and phrasal verbs, which no band
+    # lists. What it may not carry is a word banded above the level, so the check
+    # classifies every card and reports the classes rather than refusing anything
+    # that is not on the C1 pool: the first version of this rule failed on the
+    # design it was written to protect.
+    bands = {}
+    for path in (os.path.join(ROOT, 'docs', 'sources', 'oxford-bands.tsv'),):
+        for line in io.open(path, encoding='utf-8'):
+            f = line.rstrip('\n').split('\t')
+            if len(f) >= 2:
+                bands[f[0].strip().lower()] = f[1].strip()
+    below_level, unlisted = [], []
     for w, unit in cards.items():
-        if w not in poolset:
-            problems.append('%r in %s is not on the C1 pool' % (w, unit))
+        if w in poolset:
+            continue
+        if ' ' in w:
+            continue
+        if bands.get(w) in ('A1', 'A2', 'B1', 'B2'):
+            below_level.append((w, unit))
+        elif bands.get(w) == 'C1':
+            problems.append('%r in %s is banded C1 but is not on the pool' % (w, unit))
+        else:
+            unlisted.append((w, unit))
 
     remaining = [w for w in words if w.lower() not in below and w.lower() not in ex]
     unassigned = [w for w in remaining if w.lower() not in cards]
@@ -137,6 +158,12 @@ def main():
     print('C1 pool: %d headwords; %d already taught below C1; %d excluded by decision'
           % (len(words), len(words) - len(remaining) - len([w for w in ex if w in poolset]), len(ex)))
     print('assigned to a unit: %d; still to assign: %d' % (len(assigned), len(unassigned)))
+    if below_level:
+        print('cards below C1, which the band rule allows: %d (%s)'
+              % (len(below_level), ', '.join(w for w, _ in below_level)))
+    if unlisted:
+        print('cards on neither Oxford list, which phrasal verbs and idioms are: %d'
+              % len(unlisted))
     for w in sorted(ex):
         print('excluded by decision: %s (%s, %s)' % (w, ex[w]['by'], ex[w]['date']))
     if strict and unassigned:

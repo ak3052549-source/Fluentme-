@@ -5,6 +5,21 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D216: [
+        { q: "In Listening 1, why do the two notes disagree about the decision?", options: ["One of them recorded what was expected rather than what was said.", "One of them was written the following week.", "One of them was written by the chair.", "One of them covered a different meeting."], answer: 0, why: "\"One of us wrote down what they expected rather than what was said.\"" },
+        { q: "What does the chair do that one note leaves out?", options: ["He sets a date for the next meeting.", "He cancels the vote entirely.", "He asks for the budget to be rewritten.", "He leaves the room before the vote."], answer: 0, why: "\"Not only did he refuse to vote, he set a date for the next meeting.\"" },
+        { q: "What is the only sentence both notes contain?", options: ["The one about the budget.", "The one about the vote.", "The one about the agenda.", "The one about the chair."], answer: 0, why: "\"Under scrutiny, the only sentence we both wrote is the one about the budget.\"" },
+    ],
+    D217: [
+        { q: "In Listening 2, where does the headline's figure come from?", options: ["An auditor's estimate covering three years and four projects.", "A council statement about one project.", "The reporter's own calculation.", "A payment that was never signed for."], answer: 0, why: "\"Paragraph six, in the auditor's estimate for the whole programme.\"" },
+        { q: "What did the auditor actually find?", options: ["Weak accounting and a missing signature on two payments.", "Two million pounds of waste.", "No problems at all.", "That the programme should be cancelled."], answer: 0, why: "\"Weak accounting, and a missing signature on two payments.\"" },
+        { q: "What does the paper lose when someone checks the number?", options: ["Its credibility.", "The auditor's report.", "The council's letter.", "Two of its payments."], answer: 0, why: "\"It also costs the paper credibility when someone checks.\"" },
+    ],
+    D218: [
+        { q: "In Listening 3, what would make the lecturer withdraw the word credible?", options: ["A missing original, or a sample that turns out to be self-selected.", "A longer study.", "A different journal.", "A second author."], answer: 0, why: "\"A missing original, or a sample that turns out to be self-selected.\"" },
+        { q: "What assumption does the study never test?", options: ["That costs stay flat for five years.", "That the sample is large enough.", "That the data were collected in one country.", "That the authors agree with each other."], answer: 0, why: "\"We can only speculate that costs stay flat for five years.\"" },
+        { q: "What does the lecturer want to say instead of proven?", options: ["Supported by two years of data.", "Widely accepted.", "Beyond dispute.", "Supported by the council."], answer: 0, why: "\"I would replace it with supported by two years of data.\"" },
+    ],
     D126: [
         { q: "In Listening 1, what is the incentive Hassan describes?", options: ["Two per cent off if they pay within ten days.", "A lower price on the second pallet.", "Free delivery in May.", "A longer warranty."], answer: 0, why: "\"The incentive is on payment: two per cent if you pay within ten days.\"" },
     ],
@@ -2010,6 +2025,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D213: { a: 'رانيا', b: 'فادي' },
     D214: { a: 'رانيا', b: 'فادي' },
     D215: { a: 'رانيا', b: 'فادي' },
+    D216: { a: 'زميلتك', b: 'زميلك' },
+    D217: { a: 'المحرّرة المناوبة', b: 'المراسل' },
+    D218: { a: 'طالبة في الحلقة', b: 'المحاضر' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

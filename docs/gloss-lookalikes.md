@@ -83,3 +83,22 @@ installed and hash-verified.
 
 Each card's Arabic example moved with its gloss, so the sentence still uses the
 word the tile teaches. The English examples and their clips did not change.
+
+## C1U1: authentic against genuine
+
+- `authentic` (C1U1-3) is glossed **أصلية** for a document that is not a copy.
+- `genuine` (B2U1-9) is glossed **أصلي** for a thing that is not a fake.
+
+They are one idea at two levels and the two words are not interchangeable in English: a
+passport is genuine, a signature on a letter is authentic. Both glosses stay, because the
+Arabic adjective agrees with the noun it describes and the two cards are in different units
+at different levels. Recorded 17 December 2026, when the C1 coverage check first saw the pair.
+
+## C1U1: presume against suppose
+
+- `presume` (C1U1-15) is glossed **نفترض ابتداءً**: you take something as true because nothing
+  suggests otherwise.
+- `suppose` (B1U8-27) is glossed **يفترض**: you think something is probably true.
+
+The C1 card carries the extra word ابتداءً precisely so the two are not one gloss at two
+levels, and the pair stays recorded rather than merged. 17 December 2026.
