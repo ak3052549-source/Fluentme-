@@ -239,7 +239,7 @@ seventh-grammar	B2G1	B2G1 (u1). As written, exercise 2 option A: "it's possible 
 seventh-grammar	B2G2	B2G2 (u2). As written, form labels "الفاعل مذكور" (The flat rented by the previous tenant) and "من فعلها" (The shelves put up by the owner). Wrong because both 	open		1	
 seventh-grammar	B2G3	B2G3 (u3). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G4	B2G4 (u4). As written, example 3: "We lived in a small flat, not: we would live." Wrong because it is a correction note, not a sentence with would, so the box's	open		1	
-seventh-grammar	B2G5	B2G5 (u5). As written, rule: "بعد require أو request أو insist". Wrong because no form and no example uses request or insist, so two thirds of the rule is unexe	open		1	
+seventh-grammar	B2G5	B2G5 (u5). As written, rule: "بعد require أو request أو insist". Wrong because no form and no example uses request or insist, so two thirds of the rule is unexe	verified	039d640e	1	now: بعد require وأشباهها نستخدم that ثم الفاعل ثم الفعل المجرّد
 seventh-grammar	B2G6	B2G6 (u6). As written, form label "الجمع" on "By the end of the week we will have cleared the backlog." Wrong because a plural subject is not a form and marks n	open		1	
 seventh-grammar	B2G7	B2G7 (u7). As written, rule: "وتأتي في بداية الجملة فاعلًا أو مفعولًا". Wrong because form 2 places it after a preposition (Give the keys to whoever arrives fir	open		1	
 seventh-grammar	B2G8	B2G8 (u8). As written, form labels "الجمع" and "المفرد". Wrong because be due to does not change with number, so the two labels mark no grammatical difference a	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
