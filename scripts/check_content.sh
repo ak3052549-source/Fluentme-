@@ -37,6 +37,7 @@ for t in \
     colloquial_test \
     unit_levels_test \
     speaker_gender_test \
+    addressee_visible_test \
     markdown_markup_test \
     exam_count_test \
     pattern_target_test \
