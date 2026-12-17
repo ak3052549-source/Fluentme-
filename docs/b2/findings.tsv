@@ -701,7 +701,7 @@ eighth-grammar-b	B2G40	B2G40 (u40). form "اسم بعد despite: Despite the sta
 eighth-grammar-b	B2G40	B2G40 (u40). exercise 1 option A "Despite the budget, the schedule changed." -> "Despite the budget cut, the schedule held." (the keyed sentence states no contr	open		1	
 eighth-grammar-b	B2G1	Clean, for the record: B2G1, B2G9, B2G17, B2G19, B2G20, B2G23, B2G26, B2G27, B2G31, B2G32, B2G33. Classes, for the record: a rule that forbids correct English, 	open		1	
 sixth-arabic	D195.1	FIRST, SOMETHING THAT CHANGES HOW YOU READ THE REST: the fifth Arabic pass is only partly applied. Its own recommended strings are still in v6, exactly as it wr	unmeasured		1	unmeasured: the row names no text to check
-sixth-arabic	D99.9	2. D99.9 "يقول إنه على السطح فقط." — the crack is "only on the surface", and in a flat with a ceiling السطح reads as the roof. Write "يقول إنه سطحيّ فقط."	open		1	
+sixth-arabic	D99.9	2. D99.9 "يقول إنه على السطح فقط." — the crack is "only on the surface", and in a flat with a ceiling السطح reads as the roof. Write "يقول إنه سطحيّ فقط."	verified	e4a9cbbb	1	now: يقول إن العيب على السطح الخارجي فقط.
 sixth-arabic	D102.5	3. D102.5 B "قلها بوضوح إذن" — A is a woman in the same dialogue (D102.6 "أنا آسفة"). Write "قوليها بوضوح إذن".	closed-inferred		1	now: قوليها بوضوح إذن
 sixth-arabic	D103.15	4. card 18 resolution, ARg "قرار يُنهي خلافًا" and ARe "وصلنا إلى قرار يُنهي الخلاف دون مشاجرة." — a resolution is حلّ, and D103.15 says "لدينا حل". Write gloss	closed-inferred		1	now: Then we have a resolution and no one had to raise their voice. | إذن لدينا قرار يُنهي الخلاف ولم يضطر أحد إلى رفع صوته.
 sixth-arabic	D102.12	6. card 7 flexibility, ARg "استعداد لتغيير الخطط عند الحاجة", ARe "هناك استعداد لتغيير الليلة التي تطبخ فيها." — flexibility is مرونة and D102.12 says مرونة. Wr	closed-inferred		1	now: Then Monday is mine. There is flexibility on the night, as long as it is agreed. | إذن الاثنين لي. هناك مرونة في الليلة،
@@ -713,7 +713,7 @@ sixth-arabic	D111.2	13. card 2 output, ARg "حصيلة العمل", ARe "انخ�
 sixth-arabic	D115.5	14. D115.5 A "لنصف الساعة الأخير." — half an hour cannot be الأخير on its own. Write "للنصف الأخير من الساعة."	closed-inferred		1	now: Then we need a second driver for the last half hour. | إذن نحتاج سائقًا ثانيًا لنصف الساعة الأخيرة.
 sixth-arabic	D117.9	15. card 17 handout, ARe "ضع ورقة التوزيع على كل مقعد" — ورقة التوزيع is not a thing anyone says, and D117.9 says الورقة الموزَّعة. Write "ضع الورقة الموزَّعة ع	closed-inferred		1	now: That works. And the handout goes on every seat before they come in. | هذا يناسب. والورقة الموزَّعة تُوضع على كل مقعد قبل
 sixth-arabic	D119.4	16. D119.4 B "والتموين يغادر في العاشرة." — the card (30) and D117.16-17 both say تقديم الطعام. Write "وتقديم الطعام ينتهي في العاشرة."	closed-inferred		1	now: The supervisor wants the closure of the hall by ten, and the catering leaves at ten. | المشرف يريد إغلاق القاعة في العاش
-sixth-arabic	D120.2	17. D120.2 then D120.3: "الأرقام السرّية ليست فيه" and "عليك أن تحفظ الرموز في الخزنة" — one referent, two names in adjacent lines. Use الرموز in both.	open		1	
+sixth-arabic	D120.2	17. D120.2 then D120.3: "الأرقام السرّية ليست فيه" and "عليك أن تحفظ الرموز في الخزنة" — one referent, two names in adjacent lines. Use الرموز in both.	verified	e4a9cbbb	1	now: الدفتر كامل، لكن الرموز ليست فيه.
 sixth-arabic	D121.2	18. D121.2 A "إذن ابدئي بما يتغيّر لهم" — B is a man (D120.9 "اتصل بالنائب ودعه يقرّر"). Write "إذن ابدأ بما يتغيّر لهم".	closed-inferred		1	now: إذن ابدأ بما يتغيّر لهم
 sixth-arabic	D121.4	19. D121.4 A "قولي من يتصلون به في إجازتك." — same addressee. Write "قل من يتصلون به في إجازتك."	closed-inferred		1	now: قل من يتصلون به في إجازتك.
 sixth-arabic	D121.10	20. D121.10 A "انتبهي لتلك الجملة." — same addressee. Write "انتبه لتلك الجملة."	closed-inferred		1	now: انتبه لتلك الجملة.
@@ -726,12 +726,12 @@ sixth-arabic	D131.11	28. D131.11 C "والاقتصاد مصنوع من أرقا�
 sixth-arabic	D131.13	29. card 7 pot, ARg "مبلغ مجمّع" against D131.13 and D131.20 "حصّالة" — one object, two names. Write gloss "حصّالة".	verified	e90d49a3	1	now: حصّالة
 sixth-arabic	D130.19	30. card 23 mortgage "قرض عقاري" against D130.19 "الرهن العقاري". One term.	closed-inferred		1	now: I can stop it today. The debt stays as it is until you pay, and the mortgage is a separate file. | أستطيع إيقافها اليوم.
 sixth-arabic	D130.15	31. D130.15 C "هو سبب أن الأمر صار أهم الآن." — clumsy; a speaker puts the reason first. Write "هو ما جعل الأمر أهم الآن."	open		1	
-sixth-arabic	D129.12	32. D129.12 B "لأن ذلك البند هو المُهدر" — card 22 teaches wasteful as مُسرِف. Write "لأن ذلك البند هو المُسرِف."	open		1	
-sixth-arabic	D132.12	33. D132.12 A "والمشروع يبدأ دفع الإيجار قبل أن يبيع شيئًا." — يبدأ needs بـ before the verbal noun. Write "يبدأ بدفع الإيجار".	open		1	
+sixth-arabic	D129.12	32. D129.12 B "لأن ذلك البند هو المُهدر" — card 22 teaches wasteful as مُسرِف. Write "لأن ذلك البند هو المُسرِف."	verified	e4a9cbbb	1	now: لأن ذلك البند هو المُسرِف.
+sixth-arabic	D132.12	33. D132.12 A "والمشروع يبدأ دفع الإيجار قبل أن يبيع شيئًا." — يبدأ needs بـ before the verbal noun. Write "يبدأ بدفع الإيجار".	verified	e4a9cbbb	1	now: والمشروع يبدأ بدفع الإيجار قبل أن يبيع شيئًا.
 sixth-arabic	D132.15	34. cards 5 and 6: competitor and rival are both "منافس", so two headwords share one word. Write rival "منافس مباشر" and use it in D132.15.	open		1	
-sixth-arabic	D133.12	35. D133.12 A "والمستثمر سيرى الاثنين الجمعة." — الاثنين next to a weekday reads as Monday. Write "سيرى كليهما الجمعة."	open		1	
+sixth-arabic	D133.12	35. D133.12 A "والمستثمر سيرى الاثنين الجمعة." — الاثنين next to a weekday reads as Monday. Write "سيرى كليهما الجمعة."	verified	e4a9cbbb	1	now: والمستثمر سيرى كليهما الجمعة.
 sixth-arabic	D134.1	36. D134.1 B "أول زبون دخل في السابعة وأربعين" — a clock time with no minutes word. Write "في السابعة وأربعين دقيقة".	open		1	
-sixth-arabic	D134.21	37. D134.21 B "عنده المستأجرون أنفسهم تسع سنوات." — a duration needs منذ. Write "منذ تسع سنوات".	open		1	
+sixth-arabic	D134.21	37. D134.21 B "عنده المستأجرون أنفسهم تسع سنوات." — a duration needs منذ. Write "منذ تسع سنوات".	verified	e4a9cbbb	1	now: عنده المستأجرون أنفسهم منذ تسع سنوات.
 sixth-arabic	D132.10	38. D132.10 A "هل الرخصة تجارية؟" against card 20 "الترخيص". One word.	closed-inferred		1	now: الترخيص
 sixth-arabic	D136.14	39. D136.14 C "المنتج قال إن الموسم كان قصيرًا هذه السنة" — unvocalised المنتج reads as "the product"; the headword is producer and card 25 writes المنتِج. Writ	open		1	
 sixth-arabic	D136.11	40. D136.11 A "إذن نطلب في الثلاثاء الذي يسبق الحاجة" — a weekday takes يوم, not في. Write "نطلب يوم الثلاثاء".	closed-inferred		1	now: Then we order on the Tuesday before we need it, not after. | إذن نطلب الثلاثاء الذي يسبق الحاجة لا بعده.
@@ -756,10 +756,10 @@ sixth-arabic	D157.7	67. card 26 tense "متوتّر" against D157.7 "والغر�
 sixth-arabic	D162.1	69. D162.1 A "هناك اسم في الجمعة مرتين واسم في الاثنين غائب تمامًا." — a weekday takes يوم. Write "اسم يوم الجمعة ... واسم يوم الاثنين".	closed-inferred		1	now: There is one name on Friday twice and one name on Monday not at all. | هناك اسم الجمعة مرتين واسم الاثنين غائب تمامًا.
 sixth-arabic	D162.9	70. D162.9 A "والوحدة مسألة أخرى" — الوحدة reads as unity or loneliness before it reads as being alone. Write "وتركها وحدها مسألة أخرى".	open		1	
 sixth-arabic	D164.14	71. card 25 learner "متعلّم" against D164.14 "المتدرّب". One word.	open		1	
-sixth-arabic	D166.7	72. D166.7 A "أحد عشر درجة جانبية وبلا منحدر" — stairs are feminine for the numeral. Write "إحدى عشرة درجة".	open		1	
+sixth-arabic	D166.7	72. D166.7 A "أحد عشر درجة جانبية وبلا منحدر" — stairs are feminine for the numeral. Write "إحدى عشرة درجة".	verified	e4a9cbbb	1	now: إحدى عشرة درجة جانبية وبلا منحدر
 sixth-arabic	D166.17	73. D166.17 A "والتعليقات تُشغَّل في الشوط الثاني" — الشوط belongs to a match. Write "في النصف الثاني".	closed-inferred		1	now: The sponsors can sit in row two. The subtitles go on the screen at the side, and the captions can be switched on for the
 sixth-arabic	D170.15	76. D170.15 A "لست هادئًا." — A is a woman in the same dialogue (D170.14 "أنتِ الشخص الهادئ الوحيد") and in D168.20 "خذي التذكرة". Write "لست هادئة."	closed-inferred		1	now: لست هادئة.
-sixth-arabic	D169.9	77. D169.9 B "اللافتة تشير إليه على شاشة." — the preposition is missing. Write "على الشاشة".	open		1	
+sixth-arabic	D169.9	77. D169.9 B "اللافتة تشير إليه على شاشة." — the preposition is missing. Write "على الشاشة".	verified	e4a9cbbb	1	now: اللافتة تشير إليه على الشاشة.
 sixth-arabic	D170.12	78. D170.12 and D170.22 use القارب for the ferry the dialogue opened by calling العبّارة. One word.	open		1	
 sixth-arabic	D170.16	79. D170.16 B "كان الذعر الحادية عشرة" — the time needs في. Write "كان الذعر في الحادية عشرة".	verified	633e79ea	1	now: كان الذعر في الحادية عشرة
 sixth-arabic	D170.13	80. card 14 overnight "ليلي ومبيت" against D170.13 "انتظار ليل كامل".	open		1	
@@ -777,21 +777,21 @@ sixth-arabic	D182.22	94. D182.22 B "والكوع من المكتب، والمع�
 sixth-arabic	D182.14	95. D182.14 B "الشعور بالخير هو ما يتكوّن منه الكيلومتر الأخير." Write "الشعور بأنك بخير".	open		1	
 sixth-arabic	D183.14	98. D183.14 B "والطريق يُغلق كل أحد" — كل أحد also means everyone. Write "كل يوم أحد".	closed-inferred		1	now: كل يوم أحد
 sixth-arabic	D184.20	99. D184.20 B "إذن أنتِ الناخب الذي يخافه المرشحون" — A is addressed as a man in the same dialogue (D184.4 "اطوِها ... وضعها", D184.8 "تكتب", D184.21 "أنا الناخ	closed-inferred		1	now: Then you are the voter the candidates are afraid of. | إذن أنتِ الناخبة التي يخافها المرشحون.
-sixth-arabic	D186.2	100. D186.2 B "وأنا مبتدئ في هذا" and D186.5 A "الواضح أنك مبكر" — the same participant is feminine two lines later (D186.1 "وصلتِ", D186.11 "تحتاجيه", D186.15 	open		1	
+sixth-arabic	D186.2	100. D186.2 B "وأنا مبتدئ في هذا" and D186.5 A "الواضح أنك مبكر" — the same participant is feminine two lines later (D186.1 "وصلتِ", D186.11 "تحتاجيه", D186.15 	verified	e4a9cbbb	1	now: وأنا مبتدئة في هذا.
 sixth-arabic	D187.3	101. D187 addresses that same participant as a man throughout (D187.3 "تأخذ ... وتخبرني", D187.5 "تعود", D187.9 "خُذ", D187.21 "قل"), and D188.4 "أنا هادئ" and 	closed-inferred		1	now: Then you take the modification on the second station, and you tell me if it changes. | إذن تأخذ النسخة المخففة في المحطة
 sixth-arabic	D186.5	102. D186.5 and D186.13 "في أول اثنين" — a weekday takes يوم. Write "في أول يوم اثنين".	closed-inferred		1	now: في أول يوم اثنين
 sixth-arabic	D186.9	103. D186.9 A "والمدرب يأخذ الدورة الأولى ببطء" — a round of a circuit is جولة. Write "الجولة الأولى".	open		1	
-sixth-arabic	D188.13	104. D188.13 A "وثلاث هو ما يصل إليه الناس" — the numeral is feminine. Write "وثلاث هي ما يصل إليه الناس".	open		1	
-sixth-arabic	D188.11	105. D188.11 A "حتى تُترك الرقبة" — the passive is odd, and card 18 says "حتى يبقى العنق حرًّا". Write "حتى تبقى الرقبة حرّة".	open		1	
+sixth-arabic	D188.13	104. D188.13 A "وثلاث هو ما يصل إليه الناس" — the numeral is feminine. Write "وثلاث هي ما يصل إليه الناس".	verified	e4a9cbbb	1	now: وثلاث هي ما يصل إليه الناس فعلًا
+sixth-arabic	D188.11	105. D188.11 A "حتى تُترك الرقبة" — the passive is odd, and card 18 says "حتى يبقى العنق حرًّا". Write "حتى تبقى الرقبة حرّة".	verified	e4a9cbbb	1	now: حتى تبقى الرقبة حرّة.
 sixth-arabic	D190.1	106. D190: A says "آسف" (D190.1, D190.3) and "كنت منزعجًا" (D190.19) while B addresses A as a woman in the same dialogue (D190.4 "قولي", D190.14 "تقوليها", D190	open		1	
 sixth-arabic	D192.19	107. D192.19 A "إذن نحتاج المترجم، وهاتفًا يعمل، ومن يبحث" — the objects are not parallel. Write "نحتاج إلى مترجم، وهاتف يعمل، ومن يبحث".	open		1	
 sixth-arabic	D195.1	109. D195.1 A "تركت حقيبة في قطار السابعة وأربعين" — no minutes word. Write "السابعة وأربعين دقيقة".	open		1	
 sixth-arabic	D195.12	110. D195.12 B "أسمعها كل اثنين" — reads as "every two". Write "كل يوم اثنين".	closed-inferred		1	now: كل يوم اثنين
-sixth-arabic	D197.8	111. D197.8 B "تريدين أن تعرفي كيف ضاع" — the English subject is the form, not the applicant. Write "تريد أن تعرف كيف ضاع".	open		1	
-sixth-arabic	D198.7	114. D198.7 A "ودستة بيض تغطي الباقي" — Write "ودستة بيضات".	open		1	
-sixth-arabic	D202.17	121. D202.17 A "والثالث يُبلَغ إليه بالسلالم." — Write "والثالث يُصل إليه بالسلالم."	open		1	
+sixth-arabic	D197.8	111. D197.8 B "تريدين أن تعرفي كيف ضاع" — the English subject is the form, not the applicant. Write "تريد أن تعرف كيف ضاع".	verified	e4a9cbbb	1	now: تريد أن تعرف كيف ضاع
+sixth-arabic	D198.7	114. D198.7 A "ودستة بيض تغطي الباقي" — Write "ودستة بيضات".	verified	e4a9cbbb	1	now: ودستة بيضات تغطي الباقي.
+sixth-arabic	D202.17	121. D202.17 A "والثالث يُبلَغ إليه بالسلالم." — Write "والثالث يُصل إليه بالسلالم."	verified	e4a9cbbb	1	now: والثالث يُصل إليه بالسلالم.
 sixth-arabic	D205.1	122. D205.1 A "أخذ البَرَد البيت المحمي" — greenhouse is دفيئة, which u17 already teaches. Write "الدفيئة".	verified	02d1a20b	1	now: الدفيئة
-sixth-arabic	D210.1	124. D210.1 A "كنت أقرأ منذ ساعة قبل أن أنتبه" — the two time phrases collide. Write "كنت أقرأ منذ ساعة حين انتبهت".	open		1	
+sixth-arabic	D210.1	124. D210.1 A "كنت أقرأ منذ ساعة قبل أن أنتبه" — the two time phrases collide. Write "كنت أقرأ منذ ساعة حين انتبهت".	verified	e4a9cbbb	1	now: كنت أقرأ منذ ساعة حين انتبهت
 sixth-arabic	D210.9	125. D210.9 A "انتقام، ويستغرق الكتاب إحدى عشرة سنة ليعترف بذلك." — ليعترف has no subject. Write "ولا يعترف الكتاب بذلك إلا بعد إحدى عشرة سنة".	open		1	
 sixth-arabic	D213.12	127. D213.12 B "إذن لا تكتمه الآن" — A is a woman in the same arc (D215.15 "أنا قلقة"). Write "إذن لا تكتميه الآن", or make D215.15 masculine; one decision.	closed-inferred		1	now: إذن لا تكتميه الآن
 sixth-arabic	D96.22	U1 came back clean, with one question: D96.22 A says "فعليكِ أن تسرعي" to B and nothing else in D96 fixes B's gender, so I could not call it either way. U38 cam	clean-verdict		1	
