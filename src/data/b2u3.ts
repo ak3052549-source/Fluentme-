@@ -430,6 +430,7 @@ export const B2U3_UNIT = {
     "title_ar": "الحياة مع زملاء السكن",
     "title_en": "Living with housemates",
     "goal_ar": "تتفق على توقّعات واضحة مع من تسكن معهم، وتطرح المشكلة مبكرًا بلطف، وتصل إلى حدّ يقبله الجميع.",
+    "goal_en": "Agree clear expectations with the people you live with, raise a problem early and gently, and reach a limit everyone accepts.",
     "vocab_ids": [
         "B2U3-1",
         "B2U3-2",

@@ -463,6 +463,7 @@ export const B2U10_UNIT = {
     "title_ar": "بناء عرض شفهي",
     "title_en": "Structure a presentation",
     "goal_ar": "تحضّر عرضًا قصيرًا وتقدّمه: تحدّد نقطتك الواحدة، وتبني أربع شرائح تحملها، وتقوله بسرعة تستطيع القاعة متابعتها، وتستقبل الملاحظات دون أن تدافع عن كل شيء.",
+    "goal_en": "Prepare and give a short presentation: settle on your one point, build four slides that carry it, speak at a speed the room can follow, and take comments without defending everything.",
     "vocab_ids": [
         "B2U10-1",
         "B2U10-2",

@@ -430,6 +430,7 @@ export const B2U20_UNIT = {
     "title_ar": "التحقّق من خبر متداول",
     "title_en": "Check a developing story",
     "goal_ar": "تتحقّق من خبر متداول: تقول ما يُذكر ومن ذكره، وتفصل ما رآه الشاهد عمّا يقوله العنوان، وتصحّح ما تبيّن أنه خطأ.",
+    "goal_en": "Check a story that is going round: say what is being said and who said it, separate what the witness saw from what the headline says, and correct what turns out to be wrong.",
     "vocab_ids": [
         "B2U20-1",
         "B2U20-2",

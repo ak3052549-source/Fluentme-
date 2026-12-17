@@ -430,6 +430,7 @@ export const B2U36_UNIT = {
     "title_ar": "التصرّف عند نشوب حريق",
     "title_en": "Describe precaution and response",
     "goal_ar": "تتعامل مع حريق: تسمّي مصدر الخطر، وتسمع الإنذار، وتخرج بهدوء، وتقول بعدها ما فُقد ومن يحاسَب.",
+    "goal_en": "Deal with a fire: name the source of danger, hear the alarm, get out calmly, and afterwards say what was lost and who answers for it.",
     "vocab_ids": [
         "B2U36-1",
         "B2U36-2",

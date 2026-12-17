@@ -408,6 +408,7 @@ export const B2U37_UNIT = {
     "title_ar": "مراجعة تأمين المنزل",
     "title_en": "Compare home-insurance terms",
     "goal_ar": "تقارن شروط تأمين المنزل: تقرأ العرض، وتسمّي ما تستبعده الوثيقة، وتمرّ بالعاصفة، وتقدّم مطالبة بمستنداتها.",
+    "goal_en": "Compare home insurance terms: read the offer, name what the policy leaves out, get through the storm, and make a claim with its documents.",
     "vocab_ids": [
         "B2U37-1",
         "B2U37-2",

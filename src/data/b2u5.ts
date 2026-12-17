@@ -473,6 +473,7 @@ export const B2U5_UNIT = {
     "title_ar": "التسجيل في دورة",
     "title_en": "Enrolling on a course",
     "goal_ar": "تسأل عن دورة، وتتحقّق من شروطها وأوراقها، وتفهم ما هو إلزامي وما هو اختياري قبل أن تدفع.",
+    "goal_en": "Ask about a course, check its conditions and its paperwork, and know what is required and what is optional before you pay.",
     "vocab_ids": [
         "B2U5-1",
         "B2U5-2",

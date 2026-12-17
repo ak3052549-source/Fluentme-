@@ -11,7 +11,7 @@
 | 10. بناء عرض شفهي | Structure a presentation | What-cleft with what-clause as subject | set out | run through, put together, lay out | Slides, Delivery, Feedback | 32 |
 | 11. التفاوض على اتفاق | Negotiate terms | Provided that for a negotiated condition | push back | win over, back down, turn down | Offer, Objection, Agreement | 33 |
 | 12. إدارة مصروفات الشهر | Manage a monthly budget | Comparative correlative the more … the less | go down | factor in, run up, set aside | Budget, Debt, Savings | 33 |
-| 13. بدء مشروع صغير | Explain a business launch | Was/were going to for a past plan that changed | walk in | set up, start up, pay off | Location, Permit, Opening | 33 |
+| 13. بدء مشروع صغير | Explain a small business | Was/were going to for a past plan that changed | walk in | set up, start up, pay off | Location, Permit, Opening | 33 |
 | 14. تغيّر الأسعار والمخزون | Describe sales and price change | As much as / as many as to mark a surprisingly high amount | come down, bring down | go up, sell out, drop off | Pricing, Stock, Discount | 33 |
 | 15. ترتيب إصلاح نموذج أولي | Arrange prototype repairs | Causative have/get + object + past participle | come off, put in | build in, hold up, pull off | Prototype, Condition, Repair | 33 |
 | 16. تنسيق إطلاق برنامج | Coordinate a software release | Future continuous for work in progress at a future time | work in | roll out, look out, bring in | Testing, Release, Support | 32 |
@@ -19,7 +19,7 @@
 | 18. عطل في الأجهزة | Explain device failures | Be supposed to + infinitive for expected operation | open up, clean up | shut down, break down, turn off | Failure, Diagnostics, Restart | 33 |
 | 19. البحث عن مصادر موثوقة | Find and cite evidence | Preposition fronting in relative clauses: on which / to whom | go back | look up, find out, seek out | Library, Archive, Citation | 32 |
 | 20. التحقّق من خبر متداول | Check a developing story | Impersonal passive reporting: It is reported that … | light up | come out, turn out, pop up | Headline, Footage, Correction | 32 |
-| 21. إجراء مقابلة نقدية | Challenge a claim in interview | Emphatic do/does/did + bare verb in affirmative clauses | go away | point out, bring up, shoot down | Interview, Challenge, Clarification | 32 |
+| 21. إجراء مقابلة نقدية | Challenge a claim in an interview | Emphatic do/does/did + bare verb in affirmative clauses | go away | point out, bring up, shoot down | Interview, Challenge, Clarification | 32 |
 | 22. حقوق العاملين عند الاستغناء عنهم | Discuss workplace rights | Third conditional: past condition and past counterfactual outcome | throw out | lay off, walk out, fight back | Dismissal, Union, Hearing | 33 |
 | 23. الترقّي وتبديل الورديات | Discuss promotion and cover | Be/get used to + noun or -ing for adaptation | get up | stand in, move up, sit in | Rota, Shadowing, Promotion | 32 |
 | 24. إتاحة الأماكن للجميع | Discuss venue accessibility | Non-defining relative clauses with commas | go in | step in, back up | Entrance, Auditorium, Assistance | 33 |
@@ -28,7 +28,7 @@
 | 27. من التمرين إلى خشبة المسرح | Rehearse a performance | Reduced active relative clauses with -ing | stand up | call out, stand out, walk through | Rehearsal, Cue, Stage | 32 |
 | 28. تراث المدينة في معرض | Explain a heritage display | As if / as though + past form for a non-literal appearance | take down | date back, bring back, pass away | Museum, Restoration, Memorial | 32 |
 | 29. التعافي بعد إصابة | Explain recovery decisions | Needn't have + past participle for completed but unnecessary action | stay away | bounce back, come through, go through | Clinic, Recovery, Checkup | 32 |
-| 30. المشاركة في اجتماع عام | Compare civic proposals | Whereas + clause to contrast two positions | vote in | speak out, turn up, work out | Forum, Ballot, Motion | 32 |
+| 30. المشاركة في اجتماع عام | Take part in a public meeting | Whereas + clause to contrast two positions | vote in | speak out, turn up, work out | Forum, Ballot, Motion | 32 |
 | 31. توجيه نشاط رياضي | Lead a group exercise session | So that + modal for intended purpose | slow down | warm up, work through, hand out | Warmup, Instructions, Practice | 32 |
 | 32. إدارة خلاف بين الأصدقاء | Address a friendship conflict | Wish + past perfect for past regret | walk away | break up, put out | Argument, Apology, Boundary | 33 |
 | 33. إيواء من يحتاج إلى المساعدة | Arrange temporary shelter | Even if + clause for a concession that doesn't change the outcome | live in, keep in | take in, pick up | Intake, Shelter, Supplies | 33 |

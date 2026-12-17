@@ -463,6 +463,7 @@ export const B2U9_UNIT = {
     "title_ar": "تسليم مسؤوليات الفريق",
     "title_en": "Hand over responsibilities",
     "goal_ar": "تسلّم مسؤولياتك كاملة: تقول ما يجب أن يُعمل ومن يعمله، وتنقل العمل دون أن يضيع الخيط، وتنسحب دون أن تترك فراغًا.",
+    "goal_en": "Hand over your responsibilities in full: say what has to be done and who does it, pass the work on without losing the thread, and step back without leaving a gap.",
     "vocab_ids": [
         "B2U9-1",
         "B2U9-2",

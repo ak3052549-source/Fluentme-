@@ -408,6 +408,7 @@ export const B2U40_UNIT = {
     "title_ar": "إنقاذ مشروع متعثّر",
     "title_en": "Propose a project turnaround",
     "goal_ar": "تقترح إنقاذ مشروع متعثّر: تسمّي العقبة بصدق، وتحدّد التأخير كميًا، وتصغّر الوعد، وتخرج من الجلسة بقرارات لا بلوم.",
+    "goal_en": "Propose a way to save a project in trouble: name the obstacle honestly, put the delay in numbers, make the promise smaller, and leave the meeting with decisions rather than blame.",
     "vocab_ids": [
         "B2U40-1",
         "B2U40-2",

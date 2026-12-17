@@ -474,6 +474,7 @@ export const B2U12_UNIT = {
     "title_ar": "إدارة مصروفات الشهر",
     "title_en": "Manage a monthly budget",
     "goal_ar": "تدير مصروف الشهر: ترى ما يدخل وما يخرج، وتعزل المال قبل أن يختفي، وتتحدث عن الدَّين والمدّخرات بلا تخمين.",
+    "goal_en": "Manage the month's money: see what comes in and what goes out, set money aside before it disappears, and talk about debt and savings without guessing.",
     "vocab_ids": [
         "B2U12-1",
         "B2U12-2",

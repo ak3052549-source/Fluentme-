@@ -472,8 +472,9 @@ export const B2U13_UNIT = {
     "id": "B2U13",
     "level": "B2",
     "title_ar": "بدء مشروع صغير",
-    "title_en": "Explain a business launch",
+    "title_en": "Explain a small business",
     "goal_ar": "تشرح مشروعًا صغيرًا: ما هي الفكرة، ومن يبيع مثلها، ومن أين يأتي المال، وماذا يجب أن يوفّره المكان، وكيف كان الشهر الأول.",
+    "goal_en": "Explain a small business: what the idea is, who else sells the same thing, where the money comes from, what the place has to provide, and how the first month went.",
     "vocab_ids": [
         "B2U13-1",
         "B2U13-2",

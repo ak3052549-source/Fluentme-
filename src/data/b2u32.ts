@@ -408,6 +408,7 @@ export const B2U32_UNIT = {
     "title_ar": "إدارة خلاف بين الأصدقاء",
     "title_en": "Address a friendship conflict",
     "goal_ar": "تدير خلافًا بين صديقين: تقول ما فهمته، وما تتمنى لو قلته، وأين الحدّ الآن.",
+    "goal_en": "Handle a quarrel between two friends: say what you understood, what you wish you had said, and where the limit is now.",
     "vocab_ids": [
         "B2U32-1",
         "B2U32-2",

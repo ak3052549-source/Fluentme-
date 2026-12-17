@@ -430,6 +430,7 @@ export const B2U4_UNIT = {
     "title_ar": "الطفولة وتغيّر الخطط",
     "title_en": "Childhood and changed plans",
     "goal_ar": "تحكي ما كنت تفعله بانتظام في طفولتك، وما توقّعته حينها، ولماذا لم يحدث المستقبل الذي تصوّرته.",
+    "goal_en": "Talk about what you did regularly as a child, what you expected then, and why the future you imagined did not happen.",
     "vocab_ids": [
         "B2U4-1",
         "B2U4-2",

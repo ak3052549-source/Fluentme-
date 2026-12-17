@@ -463,6 +463,7 @@ export const B2U16_UNIT = {
     "title_ar": "تنسيق إطلاق برنامج",
     "title_en": "Coordinate a software release",
     "goal_ar": "تنسّق إطلاق نسخة رقمية: ما يُطلق ومتى، وما يُختبر وما انكسر، ومن على الدعم، وماذا ستفعل حين يحدث.",
+    "goal_en": "Coordinate a software release: what goes out and when, what is tested and what broke, who is on support, and what you will do when it happens.",
     "vocab_ids": [
         "B2U16-1",
         "B2U16-2",

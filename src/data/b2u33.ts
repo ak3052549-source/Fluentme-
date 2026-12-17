@@ -441,6 +441,7 @@ export const B2U33_UNIT = {
     "title_ar": "إيواء من يحتاج إلى المساعدة",
     "title_en": "Arrange temporary shelter",
     "goal_ar": "ترتّب مأوى مؤقتًا: تقول من القادم، وما يحتاجه الليلة، وما لا يفعله المأوى حتى لو استطاع.",
+    "goal_en": "Arrange temporary shelter: say who is coming, what they need tonight, and what the shelter does not do even when it could.",
     "vocab_ids": [
         "B2U33-1",
         "B2U33-2",

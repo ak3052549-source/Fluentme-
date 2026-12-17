@@ -467,6 +467,7 @@ export const B2U2_UNIT = {
     "title_ar": "الانتقال إلى منزل جديد",
     "title_en": "Moving into a new home",
     "goal_ar": "تعاين مسكنًا، وتتفق على الشروط، وتتحقّق من التفاصيل قبل أن تنتقل.",
+    "goal_en": "View a home, agree the terms, and check the details before you move in.",
     "vocab_ids": B2U2.map((w) => w.id),
     "sections": [
         { "id": "B2U2S1", "title_ar": "نعاين المسكن", "vocab_ids": B2U2.filter((w) => w.section === "B2U2S1").map((w) => w.id) },

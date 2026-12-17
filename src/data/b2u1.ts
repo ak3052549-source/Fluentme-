@@ -462,6 +462,7 @@ export const B2U1_UNIT = {
     "title_ar": "قبل أن تحكم، تحقّق",
     "title_en": "Check before you decide",
     "goal_ar": "توضّح ما حدث، وتفرّق بين ما تعرفه وما تستنتجه، وتتفق على الخطوة التالية.",
+    "goal_en": "Set out what happened, separate what you know from what you work out, and agree the next step.",
     "vocab_ids": B2U1.map((w) => w.id),
     "sections": [
         { "id": "B2U1S1", "title_ar": "نفهم الرسالة", "vocab_ids": B2U1.filter((w) => w.section === "B2U1S1").map((w) => w.id) },

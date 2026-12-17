@@ -46,7 +46,7 @@ def unit_meta(path, name):
     i = s.index('export const %s = ' % name)
     block = s[i:]
     meta = {}
-    for key in ('title_ar', 'title_en', 'goal_ar'):
+    for key in ('title_ar', 'title_en', 'goal_ar', 'goal_en'):
         meta[key] = re.search(r'"%s":\s*"((?:[^"\\]|\\.)*)"' % key, block).group(1)
     meta['sections'] = [{'id': sid, 'title_ar': title}
                         for sid, title in re.findall(
@@ -118,7 +118,8 @@ def unit_lines(n):
     out = []
     meta = unit_meta(os.path.join(DATA, '%s.ts' % unit), '%s_UNIT' % up)
     out.append('===== UNIT %s  %s  %s' % (up, meta['title_en'], meta['title_ar']))
-    out.append('%s theme: %s' % (unit, meta['goal_ar']))
+    out.append('%s theme (ar): %s' % (unit, meta['goal_ar']))
+    out.append('%s theme (en): %s' % (unit, meta['goal_en']))
     for sec in meta['sections']:
         out.append('%s section %s: %s' % (unit, sec['id'], sec['title_ar']))
     note = grammar_note(unit)

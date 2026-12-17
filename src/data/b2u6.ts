@@ -430,6 +430,7 @@ export const B2U6_UNIT = {
     "title_ar": "اللحاق بما فات من العمل",
     "title_en": "Catching up on work",
     "goal_ar": "تصف ما تأخّر من عملك، وتقدّر ما يمكن أن ينتظر، وتعد بتاريخ تلتزم به، وتقرّر تقدّمك بصدق في النهاية.",
+    "goal_en": "Describe the work that has fallen behind, judge what can wait, promise a date you keep, and at the end judge your progress honestly.",
     "vocab_ids": [
         "B2U6-1",
         "B2U6-2",

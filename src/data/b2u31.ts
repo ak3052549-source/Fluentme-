@@ -430,6 +430,7 @@ export const B2U31_UNIT = {
     "title_ar": "توجيه نشاط رياضي",
     "title_en": "Lead a group exercise session",
     "goal_ar": "توجّه نشاطًا رياضيًا: تقول ما تريد من القاعة، ولماذا تفعله، وما الذي تغيّره حين لا يستطيع أحد.",
+    "goal_en": "Lead a group exercise session: say what you want from the room, why you are doing it, and what you change when someone cannot do it.",
     "vocab_ids": [
         "B2U31-1",
         "B2U31-2",

@@ -474,6 +474,7 @@ export const B2U15_UNIT = {
     "title_ar": "ترتيب إصلاح نموذج أولي",
     "title_en": "Arrange prototype repairs",
     "goal_ar": "ترتّب إصلاح نموذج أولي: تصف الجهاز وما أصابه، ومن يصلحه وبماذا طُلب منه، وتقرّر هل الإصلاح جيد بما يكفي للتصنيع.",
+    "goal_en": "Arrange a prototype repair: describe the device and what went wrong with it, say who repairs it and what they were asked for, and decide whether the repair is good enough to manufacture.",
     "vocab_ids": [
         "B2U15-1",
         "B2U15-2",

@@ -428,8 +428,9 @@ export const B2U21_UNIT = {
     "id": "B2U21",
     "level": "B2",
     "title_ar": "إجراء مقابلة نقدية",
-    "title_en": "Challenge a claim in interview",
+    "title_en": "Challenge a claim in an interview",
     "goal_ar": "تجري مقابلة نقدية: تطرح السؤال الصعب دون إهانة، وتسمع التهرّب كما هو، وتجعل الجواب يقول ما لا يريد قوله.",
+    "goal_en": "Conduct a hard interview: ask the difficult question without insulting anyone, hear an evasion for what it is, and make the answer say what it does not want to say.",
     "vocab_ids": [
         "B2U21-1",
         "B2U21-2",

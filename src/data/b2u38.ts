@@ -408,6 +408,7 @@ export const B2U38_UNIT = {
     "title_ar": "تنسيق نزهة خارج المدينة",
     "title_en": "Coordinate an excursion",
     "goal_ar": "تنسّق نزهة خارج المدينة: تختار الخيار، وتقول ما يحتاج الطريق إليه، وتركّب الجميع في السيارات، وتنهي اليوم كما ينبغي.",
+    "goal_en": "Organise a day out of town: choose the option, say what the route needs, fit everyone into the cars, and end the day properly.",
     "vocab_ids": [
         "B2U38-1",
         "B2U38-2",

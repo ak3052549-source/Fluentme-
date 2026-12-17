@@ -428,8 +428,9 @@ export const B2U30_UNIT = {
     "id": "B2U30",
     "level": "B2",
     "title_ar": "المشاركة في اجتماع عام",
-    "title_en": "Compare civic proposals",
+    "title_en": "Take part in a public meeting",
     "goal_ar": "تشارك في اجتماع عام: تقول ما يريده كل جانب، وكم يكلّف، وأيّ الاقتراحين تصوّت له ولماذا.",
+    "goal_en": "Take part in a public meeting: say what each side wants, what it costs, and which of the two proposals you vote for and why.",
     "vocab_ids": [
         "B2U30-1",
         "B2U30-2",

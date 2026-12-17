@@ -463,6 +463,7 @@ export const B2U25_UNIT = {
     "title_ar": "التصرّف عند تعطل الرحلة",
     "title_en": "Handle a travel disruption",
     "goal_ar": "تتصرّف عند تعطل الرحلة: تقول ما توقّف، وتحسب ما يكلّفك، وتختار الطريق الآخر قبل أن يختاره الإعلان عنك.",
+    "goal_en": "Handle a disrupted journey: say what has stopped, work out what it costs you, and choose the other route before the announcement chooses it for you.",
     "vocab_ids": [
         "B2U25-1",
         "B2U25-2",

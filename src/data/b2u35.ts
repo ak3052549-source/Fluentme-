@@ -408,6 +408,7 @@ export const B2U35_UNIT = {
     "title_ar": "إعداد وجبة جماعية",
     "title_en": "Coordinate a shared meal",
     "goal_ar": "تعدّ وجبة لمجموعة: تتفق على من يفعل ماذا، وتشتري القدر الكافي، وتطبخ مع الآخرين، وتعرف ما يحدث للباقي.",
+    "goal_en": "Cook a meal for a group: agree who does what, buy enough, cook with other people, and know what happens to what is left.",
     "vocab_ids": [
         "B2U35-1",
         "B2U35-2",

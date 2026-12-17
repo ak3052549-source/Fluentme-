@@ -474,6 +474,7 @@ export const B2U18_UNIT = {
     "title_ar": "عطل في الأجهزة",
     "title_en": "Explain device failures",
     "goal_ar": "تشرح عطلًا في جهاز: ما توقّف وكيف، وما كان المفروض أن يحدث، وما فعلته حياله، وما كلّفك من وقت وأعصاب.",
+    "goal_en": "Explain a device failure: what stopped and how, what should have happened, what you did about it, and what it cost you in time and nerves.",
     "vocab_ids": [
         "B2U18-1",
         "B2U18-2",

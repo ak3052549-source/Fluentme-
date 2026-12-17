@@ -430,6 +430,7 @@ export const B2U29_UNIT = {
     "title_ar": "التعافي بعد إصابة",
     "title_en": "Explain recovery decisions",
     "goal_ar": "تشرح قرارات التعافي: تقول ما الذي أُصيب، وما قرّرته العيادة، ولماذا كان الأسبوع الحكيم هو الأسبوع الصحيح لا الأسبوع الشجاع.",
+    "goal_en": "Explain recovery decisions: say what was injured, what the clinic decided, and why the sensible week was the right week rather than the brave one.",
     "vocab_ids": [
         "B2U29-1",
         "B2U29-2",

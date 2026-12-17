@@ -430,6 +430,7 @@ export const B2U19_UNIT = {
     "title_ar": "البحث عن مصادر موثوقة",
     "title_en": "Find and cite evidence",
     "goal_ar": "تبحث عن الدليل وتستشهد به: تقول من أين جاء الادّعاء، وتحكم على المصدر، وتجد الصفحة، وتعطي الإسناد حتى يستطيع غيرك التحقّق.",
+    "goal_en": "Find evidence and cite it: say where a claim came from, judge the source, find the page, and give the reference so that someone else can check it.",
     "vocab_ids": [
         "B2U19-1",
         "B2U19-2",

@@ -441,6 +441,7 @@ export const B2U22_UNIT = {
     "title_ar": "حقوق العاملين عند الاستغناء عنهم",
     "title_en": "Discuss workplace rights",
     "goal_ar": "تناقش حقوق العاملين: تقول ما حدث وما كان يجب أن يحدث، وتسمّي الإجراء الذي أُهمل، وما تستطيع الجلسة أن تفعله وما لا تستطيع.",
+    "goal_en": "Discuss workers' rights: say what happened and what should have happened, name the procedure that was ignored, and say what the meeting can do and what it cannot.",
     "vocab_ids": [
         "B2U22-1",
         "B2U22-2",

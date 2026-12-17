@@ -430,6 +430,7 @@ export const B2U28_UNIT = {
     "title_ar": "تراث المدينة في معرض",
     "title_en": "Explain a heritage display",
     "goal_ar": "تشرح تراث المدينة في معرض: تقول ما هي القطعة، وكم عمرها، ولماذا هي في خزانة عرض لا حيث وُجدت.",
+    "goal_en": "Explain a town's heritage in a display: say what the piece is, how old it is, and why it is in a case rather than where it was found.",
     "vocab_ids": [
         "B2U28-1",
         "B2U28-2",

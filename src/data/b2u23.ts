@@ -430,6 +430,7 @@ export const B2U23_UNIT = {
     "title_ar": "الترقّي وتبديل الورديات",
     "title_en": "Discuss promotion and cover",
     "goal_ar": "تناقش الترقّي وتغطية الورديات: تقرأ الجدول، وتقول من يغطّي من، وتشرح ما زلت تتعوّد عليه في منصب جديد.",
+    "goal_en": "Discuss promotion and covering shifts: read the rota, say who covers for whom, and explain what you are still getting used to in a new post.",
     "vocab_ids": [
         "B2U23-1",
         "B2U23-2",
