@@ -1,0 +1,681 @@
+{
+    "unit": "C1U6",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U6-1-natural.mp3",
+            "text": "likelihood",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈaɪklihˌʊd"
+        },
+        {
+            "file": "public/wordaudio/C1U6-1-slow.mp3",
+            "text": "likelihood",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈaɪklihˌʊd"
+        },
+        {
+            "file": "public/wordaudio/C1U6-2-natural.mp3",
+            "text": "odds",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːdz"
+        },
+        {
+            "file": "public/wordaudio/C1U6-2-slow.mp3",
+            "text": "odds",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːdz"
+        },
+        {
+            "file": "public/wordaudio/C1U6-3-natural.mp3",
+            "text": "incidence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪnsɪdəns"
+        },
+        {
+            "file": "public/wordaudio/C1U6-3-slow.mp3",
+            "text": "incidence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪnsɪdəns"
+        },
+        {
+            "file": "public/wordaudio/C1U6-4-natural.mp3",
+            "text": "prevalence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɛvələns"
+        },
+        {
+            "file": "public/wordaudio/C1U6-4-slow.mp3",
+            "text": "prevalence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɛvələns"
+        },
+        {
+            "file": "public/wordaudio/C1U6-5-natural.mp3",
+            "text": "probability",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˌɑːbəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U6-5-slow.mp3",
+            "text": "probability",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˌɑːbəbˈɪlᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U6-6-natural.mp3",
+            "text": "potentially",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pətˈɛnʃəli"
+        },
+        {
+            "file": "public/wordaudio/C1U6-6-slow.mp3",
+            "text": "potentially",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pətˈɛnʃəli"
+        },
+        {
+            "file": "public/wordaudio/C1U6-7-natural.mp3",
+            "text": "predictable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹɪdˈɪktəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-7-slow.mp3",
+            "text": "predictable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹɪdˈɪktəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-9-natural.mp3",
+            "text": "disruption",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsɹˈʌpʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-9-slow.mp3",
+            "text": "disruption",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsɹˈʌpʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-10-natural.mp3",
+            "text": "disrupt",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsɹˈʌpt"
+        },
+        {
+            "file": "public/wordaudio/C1U6-10-slow.mp3",
+            "text": "disrupt",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsɹˈʌpt"
+        },
+        {
+            "file": "public/wordaudio/C1U6-11-natural.mp3",
+            "text": "acute",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐkjˈuːt"
+        },
+        {
+            "file": "public/wordaudio/C1U6-11-slow.mp3",
+            "text": "acute",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐkjˈuːt"
+        },
+        {
+            "file": "public/wordaudio/C1U6-12-natural.mp3",
+            "text": "chronic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɹˈɑːnɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U6-12-slow.mp3",
+            "text": "chronic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɹˈɑːnɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U6-13-natural.mp3",
+            "text": "fragile",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹˈædʒəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-13-slow.mp3",
+            "text": "fragile",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹˈædʒəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-14-natural.mp3",
+            "text": "visible",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɪzᵻbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-14-slow.mp3",
+            "text": "visible",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɪzᵻbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-15-natural.mp3",
+            "text": "resilience",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻsˈɪliəns"
+        },
+        {
+            "file": "public/wordaudio/C1U6-15-slow.mp3",
+            "text": "resilience",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻsˈɪliəns"
+        },
+        {
+            "file": "public/wordaudio/C1U6-16-natural.mp3",
+            "text": "robust",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹoʊbˈʌst"
+        },
+        {
+            "file": "public/wordaudio/C1U6-16-slow.mp3",
+            "text": "robust",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹoʊbˈʌst"
+        },
+        {
+            "file": "public/wordaudio/C1U6-17-natural.mp3",
+            "text": "variable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɛɹɪəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-17-slow.mp3",
+            "text": "variable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɛɹɪəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-18-natural.mp3",
+            "text": "integral",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪntᵻɡɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-18-slow.mp3",
+            "text": "integral",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪntᵻɡɹəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-19-natural.mp3",
+            "text": "specification",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "spˌɛsɪfɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-19-slow.mp3",
+            "text": "specification",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "spˌɛsɪfɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-20-natural.mp3",
+            "text": "sustainable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səstˈeɪnəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-20-slow.mp3",
+            "text": "sustainable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səstˈeɪnəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-21-natural.mp3",
+            "text": "duration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dʊɹɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-21-slow.mp3",
+            "text": "duration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dʊɹɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-22-natural.mp3",
+            "text": "audit",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɔːdɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U6-22-slow.mp3",
+            "text": "audit",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɔːdɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U6-23-natural.mp3",
+            "text": "sanction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈæŋkʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-23-slow.mp3",
+            "text": "sanction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈæŋkʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-24-natural.mp3",
+            "text": "correlation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɔɹɪlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-24-slow.mp3",
+            "text": "correlation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɔɹɪlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-25-natural.mp3",
+            "text": "simulation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˌɪmjʊlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-25-slow.mp3",
+            "text": "simulation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˌɪmjʊlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-26-natural.mp3",
+            "text": "scenario",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sənˈæɹiˌoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U6-26-slow.mp3",
+            "text": "scenario",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sənˈæɹiˌoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U6-27-natural.mp3",
+            "text": "suspend",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səspˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/C1U6-27-slow.mp3",
+            "text": "suspend",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səspˈɛnd"
+        },
+        {
+            "file": "public/wordaudio/C1U6-28-natural.mp3",
+            "text": "short-term",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈʃɔːɹtˌtɜːɹm"
+        },
+        {
+            "file": "public/wordaudio/C1U6-28-slow.mp3",
+            "text": "short-term",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈʃɔːɹtˌtɜːɹm"
+        },
+        {
+            "file": "public/wordaudio/C1U6-29-natural.mp3",
+            "text": "reconstruction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌiːkənstɹˈʌkʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-29-slow.mp3",
+            "text": "reconstruction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌiːkənstɹˈʌkʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U6-30-natural.mp3",
+            "text": "guard against",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡˈɑːɹd ɐɡˈɛnst"
+        },
+        {
+            "file": "public/wordaudio/C1U6-30-slow.mp3",
+            "text": "guard against",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡˈɑːɹd ɐɡˈɛnst"
+        },
+        {
+            "file": "public/wordaudio/C1U6-31-natural.mp3",
+            "text": "allow for",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐlˈaʊ fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U6-31-slow.mp3",
+            "text": "allow for",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐlˈaʊ fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U6-32-natural.mp3",
+            "text": "head off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɛd ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C1U6-32-slow.mp3",
+            "text": "head off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɛd ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C1U6-33-natural.mp3",
+            "text": "ongoing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɑːŋɡoʊɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U6-33-slow.mp3",
+            "text": "ongoing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɑːŋɡoʊɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U6-34-natural.mp3",
+            "text": "primarily",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹaɪmˈɛɹᵻli"
+        },
+        {
+            "file": "public/wordaudio/C1U6-34-slow.mp3",
+            "text": "primarily",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹaɪmˈɛɹᵻli"
+        },
+        {
+            "file": "public/wordaudio/C1U6-35-natural.mp3",
+            "text": "remarkable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻmˈɑːɹkəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-35-slow.mp3",
+            "text": "remarkable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻmˈɑːɹkəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U6-8-natural.mp3",
+            "text": "adverse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈædˌvɜːɹs"
+        },
+        {
+            "file": "public/wordaudio/C1U6-8-slow.mp3",
+            "text": "adverse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈædˌvɜːɹs"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U6S-1-sentence.mp3",
+            "text": "The likelihood of a second delay is high, and nobody has priced it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-2-sentence.mp3",
+            "text": "The odds changed the week the second supplier withdrew.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-3-sentence.mp3",
+            "text": "The incidence of missed inspections fell after March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-4-sentence.mp3",
+            "text": "The prevalence of late payments is the risk nobody counts.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-5-sentence.mp3",
+            "text": "The probability was low and the impact was not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-6-sentence.mp3",
+            "text": "The second payment is potentially the end of the project.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-7-sentence.mp3",
+            "text": "The delay was predictable, and it was predicted.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-9-sentence.mp3",
+            "text": "Two days of disruption cost more than the repair.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-10-sentence.mp3",
+            "text": "A strike would disrupt the second delivery.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-11-sentence.mp3",
+            "text": "The acute problem is the unpaid team, not the budget.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-12-sentence.mp3",
+            "text": "The chronic problem is that nobody owns the risk.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-13-sentence.mp3",
+            "text": "The schedule is fragile for the first two months.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-14-sentence.mp3",
+            "text": "The risk was visible in the minutes a year ago.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-15-sentence.mp3",
+            "text": "The resilience of the second team is what the plan lacks.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-16-sentence.mp3",
+            "text": "A robust plan names the risk and the person who owns it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-17-sentence.mp3",
+            "text": "The price of glass is the variable nobody watches.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-18-sentence.mp3",
+            "text": "The second review is integral, not an extra.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-19-sentence.mp3",
+            "text": "The specification says two signatures, and we have one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-20-sentence.mp3",
+            "text": "Two quarters at this pace is not sustainable.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-21-sentence.mp3",
+            "text": "The duration of the review is the risk, not its result.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-22-sentence.mp3",
+            "text": "The audit found the gap and named the month.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-23-sentence.mp3",
+            "text": "The sanction for a late payment is written in the contract.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-24-sentence.mp3",
+            "text": "There is a correlation between the delay and the second team.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-25-sentence.mp3",
+            "text": "The simulation ran the plan with two suppliers, not one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-26-sentence.mp3",
+            "text": "The worst scenario is the one we have not written down.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-27-sentence.mp3",
+            "text": "We suspended the second launch until the audit closes.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-28-sentence.mp3",
+            "text": "The short-term fix costs more than the proper one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-29-sentence.mp3",
+            "text": "The reconstruction of the service took two days, not two hours.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-30-sentence.mp3",
+            "text": "Guard against a second delay before you give me a date.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-31-sentence.mp3",
+            "text": "The plan allows for one delay and not two.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-32-sentence.mp3",
+            "text": "A letter in March would have headed off the whole problem.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-33-sentence.mp3",
+            "text": "The ongoing review is why the date has not moved.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-34-sentence.mp3",
+            "text": "The risk is primarily about the second payment.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-35-sentence.mp3",
+            "text": "It is remarkable how little the second plan changed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U6S-8-sentence.mp3",
+            "text": "An adverse finding would stop the launch.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

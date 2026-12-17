@@ -1,3 +1,4 @@
 word	phonemes	why
 semi-final	sˌɛmɪfˈaɪnəl	CMUdict IPA for semifinal is ˌsɛmiːˈfaɪnəl and the model renders it with an extra schwa, heard as 'semia final'. This string is what the model says for the written word, and the recogniser confirms it.
 prioritise	pɹaɪˈɒɹɪtaɪz	CMUdict has only the -ize spelling, prioritize, and the level writes British -ise everywhere. This is the phonemes of the word as written, and the recogniser confirms the clip.
+adverse	ˈædˌvɜːɹs	CMUdict lists three pronunciations of adverse: AE0 D V ER1 S, AE1 D V ER2 S and AH0 D V ER1 S. The card is the adjective, which is stressed on the first syllable, and this is that string. The generator read the first entry and put the stress on the second syllable.

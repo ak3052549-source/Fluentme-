@@ -5,6 +5,21 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D231: [
+        { q: "In Listening 1, what did the second supplier's withdrawal change?", options: ["The odds.", "The budget.", "The launch date.", "The audit."], answer: 0, why: "\"The odds changed the week the second supplier withdrew.\"" },
+        { q: "What is the acute problem?", options: ["The unpaid team.", "The budget.", "The audit.", "The launch date."], answer: 0, why: "\"The acute problem is the unpaid team, not the budget.\"" },
+        { q: "What is the chronic problem?", options: ["That nobody owns the risk.", "That the team is unpaid.", "That the launch is late.", "That the budget fell."], answer: 0, why: "\"And the chronic problem is that nobody owns the risk.\"" },
+    ],
+    D232: [
+        { q: "In Listening 2, what does the plan lack?", options: ["Resilience.", "A second supplier.", "A shorter schedule.", "A larger budget."], answer: 0, why: "\"The resilience of the second team is what the plan lacks.\"" },
+        { q: "What is the variable nobody watches?", options: ["The price of glass.", "The exchange rate.", "The wage bill.", "The delivery date."], answer: 0, why: "\"The price of glass is the variable nobody watches.\"" },
+        { q: "How long is the schedule fragile for?", options: ["The first two months.", "The first week.", "Two quarters.", "Until June."], answer: 0, why: "\"The schedule is fragile for the first two months.\"" },
+    ],
+    D233: [
+        { q: "In Listening 3, what had the plan been due to do in March?", options: ["Finish.", "Start.", "Be reviewed.", "Be signed."], answer: 0, why: "\"The plan was to have finished in March, and it has not started.\"" },
+        { q: "What would a letter in March have done?", options: ["Headed off the whole problem.", "Delayed the audit.", "Changed the budget.", "Cancelled the launch."], answer: 0, why: "\"A letter in March would have headed off the whole problem.\"" },
+        { q: "What is remarkable about the second plan?", options: ["How little it changed.", "How much it cost.", "How fast it was written.", "How many people signed it."], answer: 0, why: "\"It is remarkable how little the second plan changed.\"" },
+    ],
     D228: [
         { q: "In Listening 1, what does the chair say is the dominant cost?", options: ["The wage bill.", "The second review.", "The travel budget.", "The levy."], answer: 0, why: "\"Then the dominant cost is the wage bill, and everyone in this room knows it.\"" },
         { q: "What does a second missed payment do?", options: ["It triggers the review, which freezes hiring.", "It cancels the second team.", "It raises the levy.", "It moves the meeting to June."], answer: 0, why: "\"A second missed payment triggers the review, and the review freezes hiring.\"" },
@@ -2100,6 +2115,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D228: { a: 'مديرة المالية', b: 'الرئيس' },
     D229: { a: 'مديرة المالية', b: 'الرئيس' },
     D230: { a: 'مديرة المالية', b: 'الرئيس' },
+    D231: { a: 'مديرة المخاطر', b: 'الرئيس' },
+    D232: { a: 'مهندسة الجدول', b: 'زميلها' },
+    D233: { a: 'مديرة المخاطر', b: 'الرئيس' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
