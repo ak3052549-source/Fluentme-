@@ -81,8 +81,8 @@ export const B2U9_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two weeks. One of the trainees is a temp while Ahmed is away, and Ahmed's absence is the reason.",
-                "ar": "أسبوعان. أحد المتدرّبين مؤقت أثناء غياب أحمد، وغياب أحمد هو السبب."
+                "en": "Two weeks. One of the trainees is a temp to cover Ahmed's absence, and that is why we took him on.",
+                "ar": "أسبوعان. أحد المتدرّبين مؤقت لتغطية غياب أحمد، ولهذا أخذناه."
             },
             {
                 "who": "B",
