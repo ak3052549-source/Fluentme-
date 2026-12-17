@@ -4,6 +4,13 @@ Generated from the C1 plan accepted on 17 December 2026. One row per unit. The w
 the sections and the listening situations are settled per unit in its own plan file, the
 way B2 was built; this table is the level view, and a test reads it rather than a report.
 
+**Three headwords are left out of C1 by Ahmed's decision of 17 December 2026**: abortion,
+rape and suicide. They are not a gap in coverage and no unit may teach them. The decision
+is recorded in `docs/c1/c1-exclusions.tsv`, which `tests/c1_coverage_test.py` reads, so the
+coverage check reports them as decisions rather than as unassigned words. The fourth word
+that needed a decision, **abuse**, is taught: it earns its place in a unit that needs it.
+The pool is 1,295 headwords, 220 of which B2 already teaches, leaving 1,072 to assign.
+
 | Unit and theme | Learner goal (en) | New grammar point | C1 syllabus area and exam task |
 |---|---|---|---|
 | 1. تقييم الأدلة المتناقضة | Separate what the sources claim from what they show, name the gap between the two, and say what would change your mind. | Inversion after negative adverbials (Not only … / Rarely … / At no point …) | Inversion; Reading and Use of English Part 5 |

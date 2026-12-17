@@ -1,0 +1,8 @@
+# C1 headwords deliberately left out of the level, with the decision behind them.
+# A headword listed here is not a coverage gap: it is a decision. The coverage check
+# reads this file so that it never reports these as unassigned, and so that no later
+# reader adds them back thinking they were missed.
+# word	decision	decided_on	decided_by	reason
+abortion	left out of C1	2026-12-17	Ahmed	Ahmed's decision after reading the C1 plan: not taught anywhere in C1, and not a gap in coverage
+rape	left out of C1	2026-12-17	Ahmed	Ahmed's decision after reading the C1 plan: not taught anywhere in C1, and not a gap in coverage
+suicide	left out of C1	2026-12-17	Ahmed	Ahmed's decision after reading the C1 plan: not taught anywhere in C1, and not a gap in coverage
