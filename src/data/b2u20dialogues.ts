@@ -150,7 +150,7 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "C",
                 "en": "So it turned out to be from somewhere else, and the interviewee is not even in it.",
-                "ar": "إذن تبيّن أنه من مكان آخر، والشخص المُقابَل ليس فيه أصلًا."
+                "ar": "إذن تبيّن أنه من مكان آخر، والشخص الذي تُجرى معه المقابلة ليس فيه أصلًا."
             },
             {
                 "who": "A",
