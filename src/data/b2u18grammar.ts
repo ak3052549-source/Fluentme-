@@ -17,7 +17,7 @@ export const B2U18_GRAMMAR = [
         "example": "The washing machine is supposed to clean its filter itself."
       },
       {
-        "label": "الماضي: كان مفروضًا ولم يحدث",
+        "label": "الماضي: توقّع لم يتحقق (غالبًا)",
         "example": "The engineer was supposed to come on Tuesday."
       },
       {

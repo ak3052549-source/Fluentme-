@@ -36,7 +36,7 @@ export const B2U38_GRAMMAR = [
         "exercises": [
             {
                 "kind": "choice",
-                "q": "Which sentence is correct about the bags?",
+                "q": "Which sentence is correct?",
                 "options": [
                     "The windows need cleaning before the viewing.",
                     "The bags need to unpack at the cars.",

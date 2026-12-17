@@ -48,7 +48,7 @@ export const B2U40_GRAMMAR = [
             },
             {
                 "kind": "choice",
-                "q": "Which sentence is correct about the two weeks?",
+                "q": "Which sentence uses in spite of correctly?",
                 "options": [
                     "In spite of they lost two weeks, they finished.",
                     "In spite of the strike, they finished on time.",

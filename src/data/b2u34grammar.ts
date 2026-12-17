@@ -40,7 +40,7 @@ export const B2U34_GRAMMAR = [
                 "options": [
                     "The scarf is not worth to be taken on a two-hour trip.",
                     "The scarf is not worth to take a two-hour trip.",
-                    "The scarf is not worth taking a two-hour trip.",
+                    "The scarf is not worth taking a two-hour trip for.",
                     "The scarf is not worth for a two-hour trip."
                 ],
                 "answer": 2,

@@ -21,7 +21,7 @@ export const B2U21_GRAMMAR = [
         "example": "He does know the number, and he said it on tape."
       },
       {
-        "label": "الإثبات",
+        "label": "do + المصدر في المضارع",
         "example": "They do deny it, and the denial is the story."
       }
     ],

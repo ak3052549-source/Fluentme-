@@ -21,7 +21,7 @@ export const B2U29_GRAMMAR = [
                 "example": "I didn't need to book; they took me the same day."
             },
             {
-                "label": "نفي الحدث كله",
+                "label": "needn't have + التصريف الثالث + مدة",
                 "example": "We needn't have waited three weeks for a letter that was never sent."
             }
         ],

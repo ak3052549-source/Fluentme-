@@ -21,7 +21,7 @@ export const B2U27_GRAMMAR = [
                 "example": "The pages lying on the table are the new script."
             },
             {
-                "label": "ماضٍ مستمر",
+                "label": "حذف who was",
                 "example": "The woman singing the solo was in the rehearsal yesterday."
             }
         ],

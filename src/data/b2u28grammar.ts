@@ -38,7 +38,7 @@ export const B2U28_GRAMMAR = [
         "exercises": [
             {
                 "kind": "choice",
-                "q": "Which sentence describes an appearance that is not true now?",
+                "q": "Which sentence describes an appearance about the present that is not true?",
                 "options": [
                     "The visitor speaks as though he had built the wall himself.",
                     "The visitor speaks as though he built the wall.",

@@ -13,7 +13,7 @@ export const B2U13_GRAMMAR = [
         "pattern_ar": "was / were going to + المصدر",
     "forms": [
       {
-        "label": "were going to",
+        "label": "was going to + المصدر (فاعل مفرد)",
         "example": "We were going to open in April, but the licence came late."
       },
       {
@@ -21,7 +21,7 @@ export const B2U13_GRAMMAR = [
         "example": "I was going to print the price list, and then the printer stopped."
       },
       {
-        "label": "were going to",
+        "label": "were going to + المصدر (فاعل جمع)",
         "example": "They were going to take the bigger room, but the landlord refused."
       }
     ],

@@ -50,7 +50,7 @@ def unit_meta(path, name):
         meta[key] = re.search(r'"%s":\s*"((?:[^"\\]|\\.)*)"' % key, block).group(1)
     meta['sections'] = [{'id': sid, 'title_ar': title}
                         for sid, title in re.findall(
-                            r'\{ "id": "(B2U\d+S\d+)", "title_ar": "((?:[^"\\]|\\.)*)"', block)]
+                            r'"id":\s*"(B2U\d+S\d+)",\s*"title_ar":\s*"((?:[^"\\]|\\.)*)"', block)]
     return meta
 
 

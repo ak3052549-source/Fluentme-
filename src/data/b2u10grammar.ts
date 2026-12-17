@@ -13,15 +13,15 @@ export const B2U10_GRAMMAR = [
         "pattern_ar": "What + جملة + be + الاسم",
     "forms": [
       {
-        "label": "الفكرة",
+        "label": "What + جملة + is + اسم",
         "example": "What the room remembers is one number."
       },
       {
-        "label": "الماضي",
+        "label": "What + جملة ماضية + was",
         "example": "What changed the talk was the story at the start."
       },
       {
-        "label": "الحاجة",
+        "label": "What + جملة + is + اسم جمع",
         "example": "What we need is four slides, not twenty."
       }
     ],

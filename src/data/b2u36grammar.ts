@@ -36,7 +36,7 @@ export const B2U36_GRAMMAR = [
         "exercises": [
             {
                 "kind": "choice",
-                "q": "Which sentence is correct about the keys?",
+                "q": "Which sentence is correct about the battery?",
                 "options": [
                     "Take a spare battery in case the radio dies.",
                     "Leave the keys by the door in case you will need them.",

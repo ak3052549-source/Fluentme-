@@ -19,11 +19,11 @@ export const B2U2_GRAMMAR = [
         "example": "The flat rented by the previous tenant has a new boiler."
       },
       {
-        "label": "بعد حرف جر لا مكان",
+        "label": "التصريف الثالث + عبارة زمان",
         "example": "We checked every door damaged in the move."
       },
       {
-        "label": "who/which محذوفة",
+        "label": "التصريف الثالث لفعل مركّب (put up)",
         "example": "The shelves put up by the owner are still in the hall."
       }
     ],

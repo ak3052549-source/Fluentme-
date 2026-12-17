@@ -36,7 +36,7 @@ export const B2U37_GRAMMAR = [
         "exercises": [
             {
                 "kind": "choice",
-                "q": "Which sentence reports the instruction about the photographs?",
+                "q": "Which sentence reports an instruction correctly?",
                 "options": [
                     "She told us not to post the forms until Friday.",
                     "He told to us not to send the claim without the photographs.",

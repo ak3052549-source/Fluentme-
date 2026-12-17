@@ -21,7 +21,7 @@ export const B2U23_GRAMMAR = [
         "example": "She is getting used to working nights."
       },
       {
-        "label": "المنفي",
+        "label": "be not used to + -ing",
         "example": "He is not used to covering two posts at once."
       }
     ],
