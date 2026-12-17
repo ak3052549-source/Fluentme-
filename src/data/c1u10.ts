@@ -68,7 +68,7 @@ export const C1U10 = [
         "pos": "صفة",
         "sense": "careful not to offend",
         "ex_en": "The answer was diplomatic and still clear.",
-        "ex_ar": "كان الجواب دبلوماسيًا وما زال واضحًا.",
+        "ex_ar": "كان الجواب دبلوماسيًا ومع ذلك واضحًا.",
         "section": "C1U10S1",
         "src": "c1-pool-selection"
     },
@@ -140,7 +140,7 @@ export const C1U10 = [
         "pos": "اسم",
         "sense": "the way a subject is talked about",
         "ex_en": "The public discourse moved on before the review ended.",
-        "ex_ar": "انتقل الخطاب العام قبل أن تنتهي المراجعة.",
+        "ex_ar": "انتقل الخطاب العام إلى موضوع آخر قبل أن تنتهي المراجعة.",
         "section": "C1U10S2",
         "src": "c1-pool-selection"
     },
@@ -224,7 +224,7 @@ export const C1U10 = [
         "pos": "حرف جر",
         "sense": "opposite to what was said or expected",
         "ex_en": "Contrary to the first report, the forms were checked.",
-        "ex_ar": "خلافًا للتقرير الأول، فُحصت النماذج في مايو.",
+        "ex_ar": "خلافًا للتقرير الأول، فُحصت الاستمارات.",
         "section": "C1U10S3",
         "src": "c1-pool-selection"
     },
@@ -284,7 +284,7 @@ export const C1U10 = [
         "pos": "اسم",
         "sense": "someone who watches",
         "ex_en": "An outside observer would have seen the gap in April.",
-        "ex_ar": "كان مراقب من الخارج سيرى الفجوة في أبريل.",
+        "ex_ar": "لو كان هناك مراقب خارجي لرأى الفجوة في أبريل.",
         "section": "C1U10S4",
         "src": "c1-pool-selection"
     },
@@ -378,7 +378,7 @@ export const C1U10 = [
         "en": "derive",
         "ar": "يستمد",
         "pos": "فعل",
-        "sense": "gets something from a source",
+        "sense": "comes from a source",
         "ex_en": "The figure derives from the second quarter.",
         "ex_ar": "الرقم مستمد من الربع الثاني.",
         "section": "C1U10S5",
@@ -487,8 +487,7 @@ export const C1U10_PATTERNS = [
             },
             {
                 "en": "The clerk was stood up for by the chair.",
-                "ok": false,
-                "why_ar": "الصياغة ركيكة في هذا المعنى؛ الصواب The chair stood up for the clerk"
+                "ok": true
             }
         ],
         "src": "added"
@@ -520,9 +519,9 @@ export const C1U10_PATTERNS = [
                 "why_ar": "الضمير بين الفعل والحرف: played it down"
             },
             {
-                "en": "The delay was played down by the first reply and the room noticed.",
+                "en": "The first reply played down it and the room noticed.",
                 "ok": false,
-                "why_ar": "الصياغة ركيكة هنا؛ الصواب The first reply played down the delay"
+                "why_ar": "الضمير يأتي بين الفعل والحرف: played it down"
             }
         ],
         "src": "added"

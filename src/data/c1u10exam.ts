@@ -31,12 +31,12 @@ export const C1U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The report is an ___ of the checks, not of the clerk.",
+        "prompt": "The report is ___ of the checks, not of the clerk.",
         "options": [
-            "indictment",
-            "appreciation",
-            "recognition",
-            "perception"
+            "an indictment",
+            "an appreciation",
+            "a recognition",
+            "a perception"
         ],
         "answer": 0,
         "why": "An indictment is a formal accusation.",
