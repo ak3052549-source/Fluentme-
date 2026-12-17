@@ -314,7 +314,7 @@ export const B2U26 = [
         "unit": "B2U26",
         "en": "excursion",
         "pos": "اسم",
-        "sense": "a longer organised trip",
+        "sense": "an organised trip, usually for a group and for pleasure",
         "ex_en": "The excursion costs forty and includes a guide who knows the birds.",
         "ex_ar": "الرحلة المنظّمة تكلّف أربعين وتشمل مرشدًا يعرف الطيور.",
         "section": "B2U26S5",

@@ -1574,13 +1574,13 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     ],
     D166: [
         { q: "In Listening 2, why does the aisle have to be cleared?", options: ["Two chairs for the sponsors are standing in it.", "The aisle is too narrow for the seats.", "The performers need it for the stage.", "The audience walks through it at the interval."], answer: 0, why: "\"the aisle cleared of the two chairs\" and \"The sponsors can sit in row two.\"" },
-        { q: "What does Nadia say about the performers?", options: ["Two of them use a chair.", "They need a higher stage.", "They cannot hear the echo.", "They asked for more lighting."], answer: 0, why: "\"Two of the performers use a wheelchair, and the programme does not mention that they are disabled.\"" },
+        { q: "What does Nadia say about the performers?", options: ["Two of them use a chair.", "They need a higher stage.", "They cannot hear the echo.", "They asked for more lighting."], answer: 0, why: "\"Two of the performers use wheelchairs, and the programme does not mention that they are disabled.\"" },
         { q: "What does the echo do?", options: ["It impairs hearing for the back six rows.", "It makes the stage too loud.", "It stops the captions working.", "It empties the balcony."], answer: 0, why: "\"The echo impairs hearing for the back six rows.\"" },
     ],
     D167: [
         { q: "In Listening 3, what does Nadia ask to be written on the new sign?", options: ["The door that is open, the desk that is here, and the person who will walk with you.", "The opening hours and the ticket price.", "The regulation on ramp slopes.", "The name of the manager."], answer: 0, why: "\"the door that is open, the desk that is here, and the person who will step in.\"" },
         { q: "Why is the online-only form a problem?", options: ["The person who needs it does not use the internet.", "The website is broken.", "The form is in the wrong language.", "The form asks for too much."], answer: 0, why: "\"The person who needs it does not use the internet.\"" },
-        { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp; it is a ramp that is open, a person who knows the building\"" },
+        { q: "What does Nadia say accessibility is?", options: ["A ramp that is open and a person who knows where it is.", "A ramp of the right slope.", "A sign at the door.", "A form at the desk."], answer: 0, why: "\"Accessibility is not a ramp. It is a ramp that is open at eight, somebody at the desk who knows where it goes\"" },
     ],
     D195: [
         { q: "In Listening 1, what does Hana call the form?", options: ["The burden, not the loss.", "The exception, not the rule.", "A waste of four pages.", "The only thing that decides anything."], answer: 0, why: "\"The form is the burden, not the loss.\"" },

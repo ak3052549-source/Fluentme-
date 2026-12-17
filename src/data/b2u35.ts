@@ -325,7 +325,7 @@ export const B2U35 = [
         "unit": "B2U35",
         "en": "disposal",
         "pos": "اسم",
-        "sense": "what happens to the rest of it, decided before the cooking",
+        "sense": "the act of getting rid of something you do not need",
         "ex_en": "Decide the disposal of the rest before you cook for twelve.",
         "ex_ar": "قرّر تخلّصك من الباقي قبل أن تطبخ لاثني عشر شخصًا.",
         "section": "B2U35S5",

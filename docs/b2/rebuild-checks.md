@@ -67,6 +67,20 @@ So before a rule is accepted as covering its key, it is read once as if the read
 never seen the box. Five rules failed that reading in one night, each of them defended
 by someone who knew what the box meant.
 
+## The rule a line rewrite has to survive
+
+**A reader quotes the sentence it objects to. The line may carry another sentence, and
+the dependent hangs off the one nobody mentioned.**
+
+Two listening questions in one night lost their quotes because a rewrite replaced a
+two-sentence line with the rewritten sentence alone: D119.3 opened with "The thanks
+stay, the questions go down to two" and D166.9 closed with "and the programme does not
+mention that they are disabled", and neither sentence was what the reader objected to.
+`listen_quote_test` caught both, which is why it exists.
+
+So a line is read whole before it is replaced: every sentence in it, and every quote,
+question and reason elsewhere that depends on any of them.
+
 ## The checks, by what they defend
 
 ### The word is taught, not remembered

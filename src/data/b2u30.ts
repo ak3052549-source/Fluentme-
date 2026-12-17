@@ -259,7 +259,7 @@ export const B2U30 = [
         "unit": "B2U30",
         "en": "rubbish",
         "pos": "اسم",
-        "sense": "the same thing, in the bin and in the argument",
+        "sense": "waste that people throw away, and the arguing about it",
         "ex_en": "The rubbish collection is the service people notice first and praise last.",
         "ex_ar": "جمع القمامة هو الخدمة التي يلاحظها الناس أولًا ويمدحونها أخيرًا.",
         "section": "B2U30S4",

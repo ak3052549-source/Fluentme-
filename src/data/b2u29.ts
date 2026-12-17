@@ -83,7 +83,7 @@ export const B2U29 = [
         "unit": "B2U29",
         "en": "recovery",
         "pos": "اسم",
-        "sense": "the weeks between the injury and the old life",
+        "sense": "the period of getting well again after injury or illness",
         "ex_en": "Recovery is not a rest; it is a job with hours.",
         "ex_ar": "التعافي ليس راحة؛ إنه عمل له ساعات.",
         "section": "B2U29S2",

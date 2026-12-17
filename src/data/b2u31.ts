@@ -347,7 +347,7 @@ export const B2U31 = [
         "unit": "B2U31",
         "en": "nutrition",
         "pos": "اسم",
-        "sense": "the food side of the same decision, and the part nobody comes for",
+        "sense": "the food you eat and how it supports the work you do",
         "ex_en": "Nutrition is the half of the hour that happens in the kitchen.",
         "ex_ar": "التغذية نصف الساعة الذي يحدث في المطبخ.",
         "section": "B2U31S5",

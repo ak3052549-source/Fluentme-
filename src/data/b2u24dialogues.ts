@@ -160,8 +160,8 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two of the performers use a wheelchair, and the programme does not mention that they are disabled.",
-                "ar": "اثنان من الفنانين يستخدمان كرسيًا متحركًا، والبرنامج لا يذكر أنهما من ذوي الإعاقة."
+                "en": "Two of the performers use wheelchairs, and the programme does not mention that they are disabled.",
+                "ar": "اثنان من المؤدّين يستخدمان كراسي متحركة، والبرنامج لا يذكر أنهما معاقان."
             },
             {
                 "who": "B",
@@ -334,8 +334,8 @@ export const B2U24_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Accessibility is not a ramp; it is a ramp that is open, a person who knows the building, and a manager who will back up the staff at the desk and assist them with the form.",
-                "ar": "الإتاحة ليست منحدرًا؛ إنها منحدر مفتوح، وشخص يعرف المبنى، ومدير يساند الموظفين على المكتب ويساعدهم في الاستمارة."
+                "en": "Accessibility is not a ramp. It is a ramp that is open at eight, somebody at the desk who knows where it goes, and staff who will assist a disabled visitor and back up the manager at the desk.",
+                "ar": "الإتاحة ليست منحدرًا. إنها منحدر مفتوح في الثامنة، وشخص في المكتب يعرف إلى أين يؤدي، وموظفون يساعدون الزائر المعاق ويدعمون المدير في المكتب."
             },
             {
                 "who": "B",

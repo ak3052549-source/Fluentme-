@@ -292,7 +292,7 @@ export const B2U27 = [
         "unit": "B2U27",
         "en": "tension",
         "pos": "اسم",
-        "sense": "what the room holds while the scene is played",
+        "sense": "a feeling of strain that holds people's attention and makes them wait",
         "ex_en": "The tension in the second act is built by the pause, not by the shouting.",
         "ex_ar": "التوتّر في الفصل الثاني يبنيه الوقف، لا الصراخ.",
         "section": "B2U27S4",
