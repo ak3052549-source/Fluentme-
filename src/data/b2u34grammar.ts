@@ -13,24 +13,24 @@ export const B2U34_GRAMMAR = [
         "pattern_ar": "worth + -ing أو worth + اسم",
         "forms": [
             {
-                "label": "قيمة الفعل",
+                "label": "worth + -ing",
                 "example": "It is worth asking the guard before the queue."
             },
             {
-                "label": "قيمة الشيء",
-                "example": "The purse is worth nothing and the cards are worth a week."
+                "label": "worth + اسم",
+                "example": "The purse is worth nothing and the cards are worth forty pounds."
             },
             {
-                "label": "الفرق عن worthwhile",
+                "label": "worthwhile (صفة)",
                 "example": "The trip was worthwhile, and the wait was not."
             }
         ],
         "examples": [
             "It is worth asking the guard before the queue.",
-            "The purse is worth nothing and the cards are worth a week.",
+            "The purse is worth nothing and the cards are worth forty pounds.",
             "The trip was worthwhile, and the wait was not."
         ],
-        "example": "It is worth asking the guard before the queue. / The purse is worth nothing and the cards are worth a week. / The trip was worthwhile, and the wait was not.",
+        "example": "It is worth asking the guard before the queue. / The purse is worth nothing and the cards are worth forty pounds. / The trip was worthwhile, and the wait was not.",
         "common_mistake_ar": "الخطأ|\nIt is worth to go to the second desk.\nالصواب|\nIt is worth going to the second desk.",
         "words_used": [],
         "exercises": [

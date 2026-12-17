@@ -21,7 +21,7 @@ export const B2U22_GRAMMAR = [
         "example": "If she had seen the list, she would have walked out sooner."
       },
       {
-        "label": "المبني للمجهول في الشرط",
+        "label": "if + had been + التصريف الثالث (مبني للمجهول)",
         "example": "If the union had been told, the hearing would not have been needed."
       }
     ],

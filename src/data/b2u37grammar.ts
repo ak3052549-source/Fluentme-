@@ -31,7 +31,7 @@ export const B2U37_GRAMMAR = [
             "He told us not to send the claim without the photographs."
         ],
         "example": "The broker told me not to sign before the survey. / She told the builder not to touch the chimney. / He told us not to send the claim without the photographs.",
-        "common_mistake_ar": "الخطأ|\nShe told to the builder not to touch it.\nالصواب|\nShe told the builder not to touch it.\n",
+        "common_mistake_ar": "الخطأ|\nShe told to the builder not to touch the chimney.\nالصواب|\nShe told the builder not to touch the chimney.\n",
         "words_used": [],
         "exercises": [
             {

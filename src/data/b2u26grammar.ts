@@ -13,15 +13,15 @@ export const B2U26_GRAMMAR = [
         "pattern_ar": "would rather + المصدر (than + المصدر)",
         "forms": [
             {
-                "label": "تفضيل بين أمرين",
+                "label": "would rather + المصدر",
                 "example": "I would rather take up pottery than join a gym."
             },
             {
-                "label": "النفي",
+                "label": "would rather not + المصدر",
                 "example": "She would rather not spend the whole Saturday in a queue."
             },
             {
-                "label": "تفضيل لشخص آخر",
+                "label": "would rather + الفاعل + الماضي البسيط",
                 "example": "I would rather you came on the excursion with us."
             }
         ],

@@ -13,15 +13,15 @@ export const B2U28_GRAMMAR = [
         "pattern_ar": "as if / as though + صيغة الماضي",
         "forms": [
             {
-                "label": "مظهر في الحاضر",
+                "label": "as if + الماضي البسيط",
                 "example": "The guide talks as if the wall were still standing."
             },
             {
-                "label": "مظهر في الماضي",
+                "label": "as if + الماضي التام",
                 "example": "He described the market as though he had been there."
             },
             {
-                "label": "مع it looks",
+                "label": "as if + الماضي البسيط بعد it looks",
                 "example": "It looks as if the frame were made for another picture."
             }
         ],

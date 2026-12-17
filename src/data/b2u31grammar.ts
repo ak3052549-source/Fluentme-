@@ -13,15 +13,15 @@ export const B2U31_GRAMMAR = [
         "pattern_ar": "so that + فاعل + can / could + المصدر",
         "forms": [
             {
-                "label": "غرض في الحاضر",
+                "label": "so that + can + المصدر",
                 "example": "I demonstrate it slowly so that the newcomers can copy it."
             },
             {
-                "label": "غرض في الماضي",
+                "label": "so that + would + المصدر",
                 "example": "He lowered the music so that the room would hear him."
             },
             {
-                "label": "نتيجة لا غرض",
+                "label": "so + صفة + that",
                 "example": "The room was so quiet that I heard my own counting."
             }
         ],

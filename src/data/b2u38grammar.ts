@@ -22,15 +22,15 @@ export const B2U38_GRAMMAR = [
             },
             {
                 "label": "need + -ing في الجمع",
-                "example": "The bags need unpacking at the cars and not at home."
+                "example": "The bags need unpacking at the coach and not at home."
             }
         ],
         "examples": [
             "The route needs checking before Friday.",
             "The car needs filling before the toll.",
-            "The bags need unpacking at the cars and not at home."
+            "The bags need unpacking at the coach and not at home."
         ],
-        "example": "The route needs checking before Friday. / The car needs filling before the toll. / The bags need unpacking at the cars and not at home.",
+        "example": "The route needs checking before Friday. / The car needs filling before the toll. / The bags need unpacking at the coach and not at home.",
         "common_mistake_ar": "الخطأ|\nThe route needs to check before Friday.\nالصواب|\nThe route needs checking before Friday.\n",
         "words_used": [],
         "exercises": [

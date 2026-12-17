@@ -14,7 +14,7 @@ export const B2U24_GRAMMAR = [
     "forms": [
       {
         "label": "which بين فاصلتين",
-        "example": "The side door, which is locked after eight, is the only entrance for a chair."
+        "example": "The side door, which is locked after eight, is the only entrance wide enough for a wheelchair."
       },
       {
         "label": "who بين فاصلتين",
@@ -26,12 +26,12 @@ export const B2U24_GRAMMAR = [
       }
     ],
     "examples": [
-      "The side door, which is locked after eight, is the only entrance for a chair.",
+      "The side door, which is locked after eight, is the only entrance wide enough for a wheelchair.",
       "The manager, who had not measured the doorway, promised a ramp.",
       "The letter, which two hundred people signed, asked for one thing."
     ],
-    "example": "The side door, which is locked after eight, is the only entrance for a chair. / The manager, who had not measured the doorway, promised a ramp. / The letter, which two hundred people signed, asked for one thing.",
-    "common_mistake_ar": "الخطأ|\nThe side door, that is locked after eight, is the only entrance.\nالصواب|\nThe side door, which is locked after eight, is the only entrance.\n",
+    "example": "The side door, which is locked after eight, is the only entrance wide enough for a wheelchair. / The manager, who had not measured the doorway, promised a ramp. / The letter, which two hundred people signed, asked for one thing.",
+    "common_mistake_ar": "الخطأ|\nThe side door, that is locked after eight, is the only entrance wide enough for a wheelchair.\nالصواب|\nThe side door, which is locked after eight, is the only entrance wide enough for a wheelchair.\n",
     "words_used": [
       "B2U24-2",
       "B2U24-3"

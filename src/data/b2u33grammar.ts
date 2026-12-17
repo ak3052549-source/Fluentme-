@@ -13,15 +13,15 @@ export const B2U33_GRAMMAR = [
         "pattern_ar": "even if + جملة، ثم الجملة الرئيسية",
         "forms": [
             {
-                "label": "تنازل عن احتمال",
+                "label": "even if + جملة",
                 "example": "Even if every volunteer comes, we cannot take forty tonight."
             },
             {
-                "label": "شرط يترك النتيجة مفتوحة",
+                "label": "if + جملة",
                 "example": "If the translator comes, the forms will take an hour."
             },
             {
-                "label": "حقيقة واقعة",
+                "label": "even though + جملة",
                 "example": "Even though the translator came, the forms took two hours."
             }
         ],

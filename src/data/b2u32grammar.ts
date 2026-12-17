@@ -13,15 +13,15 @@ export const B2U32_GRAMMAR = [
         "pattern_ar": "wish + الماضي التام",
         "forms": [
             {
-                "label": "تحسّر على الماضي",
+                "label": "wish + الماضي التام",
                 "example": "I wish I had called before I wrote that message."
             },
             {
-                "label": "غير حقيقي في الحاضر",
+                "label": "wish + الماضي البسيط",
                 "example": "I wish we were better at saying it early."
             },
             {
-                "label": "ممكن في المستقبل",
+                "label": "hope + will + المصدر",
                 "example": "I hope she will read the second message."
             }
         ],

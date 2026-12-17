@@ -8,7 +8,7 @@ export const B2U35_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "مدى المحدِّد الكمي",
         "title_en": "quantifier scope: not all + plural, none of",
-        "rule_ar": "not all + جمع تعني أن بعضهم فقط، لا الجميع: Not all the guests eat meat. وnone of + the تعني لا واحد منهم: None of the guests eats meat. ونضع the أو الضمير بعد none of وnot all of، ونتركهما مع not all + الاسم مباشرة. والفعل بعد none of يأتي مفردًا في هذا المستوى، وهو الشكل الذي يُعلَّم هنا.",
+        "rule_ar": "not all + جمع تعني ليس الجميع: Not all the guests eat meat. وnone of + the تعني لا واحد منهم: None of the guests eats meat. ونضع the أو الضمير بعد none of وnot all of، ونتركهما مع not all + الاسم مباشرة، ونستعمل أيضًا not all + the + الجمع كما في المثال الأول. والفعل بعد none of يأتي مفردًا في هذا المستوى، وهو الشكل الذي يُعلَّم هنا.",
         "pattern": "not all + the + plural / none of + the + plural",
         "pattern_ar": "not all + the + جمع / none of + the + جمع",
         "forms": [

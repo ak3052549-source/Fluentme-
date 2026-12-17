@@ -48,7 +48,7 @@ export const B2U39_GRAMMAR = [
             },
             {
                 "kind": "choice",
-                "q": "Which sentence says how long the activity had gone on?",
+                "q": "Which sentence uses the past perfect continuous to say how long the activity had gone on?",
                 "options": [
                     "She had been running when the dog moved.",
                     "She had been running for two pages before the dog moved.",
