@@ -102,3 +102,22 @@ at different levels. Recorded 17 December 2026, when the C1 coverage check first
 
 The C1 card carries the extra word ابتداءً precisely so the two are not one gloss at two
 levels, and the pair stays recorded rather than merged. 17 December 2026.
+
+## own up against admit, 17 December 2026
+
+- `admit` (B1U6) is glossed **يعترف**: you say that something is true, often something you
+  would rather not say.
+- `own up` (C1U4-21) is glossed **يعترف بذنبه**: you say that you are the one who did it,
+  usually after being asked.
+
+The C1 card carries بذنبه so the two are not one gloss at two levels, and the difference is
+the one the unit teaches: admit accepts the fact, own up accepts the fault.
+
+## prejudice against bias, 17 December 2026
+
+- `bias` (C1U1-23) is glossed **تحيّز**: an unfair preference that shapes judgement, whether
+  or not the person knows it.
+- `prejudice` (C1U4-13) is glossed **تحيّز مسبق**: an opinion formed before the facts are known.
+
+The C1U4 card carries مسبق so the two are not one gloss, and it is the difference the unit
+uses: bias leans a reading, prejudice decides it in advance.

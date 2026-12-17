@@ -1,0 +1,681 @@
+{
+    "unit": "C1U4",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U4-2-natural.mp3",
+            "text": "accountable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐkˈaʊntəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-2-slow.mp3",
+            "text": "accountable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐkˈaʊntəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-3-natural.mp3",
+            "text": "breach",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bɹˈiːtʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-3-slow.mp3",
+            "text": "breach",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bɹˈiːtʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-4-natural.mp3",
+            "text": "conceal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənsˈiːl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-4-slow.mp3",
+            "text": "conceal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənsˈiːl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-5-natural.mp3",
+            "text": "condemn",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəndˈɛm"
+        },
+        {
+            "file": "public/wordaudio/C1U4-5-slow.mp3",
+            "text": "condemn",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəndˈɛm"
+        },
+        {
+            "file": "public/wordaudio/C1U4-6-natural.mp3",
+            "text": "denial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻnˈaɪəl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-6-slow.mp3",
+            "text": "denial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻnˈaɪəl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-7-natural.mp3",
+            "text": "disclose",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsklˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/C1U4-7-slow.mp3",
+            "text": "disclose",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsklˈoʊz"
+        },
+        {
+            "file": "public/wordaudio/C1U4-8-natural.mp3",
+            "text": "disclosure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsklˈoʊʒɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-8-slow.mp3",
+            "text": "disclosure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsklˈoʊʒɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-9-natural.mp3",
+            "text": "corruption",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kɚɹˈʌpʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U4-9-slow.mp3",
+            "text": "corruption",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kɚɹˈʌpʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U4-10-natural.mp3",
+            "text": "contempt",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəntˈɛmpt"
+        },
+        {
+            "file": "public/wordaudio/C1U4-10-slow.mp3",
+            "text": "contempt",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəntˈɛmpt"
+        },
+        {
+            "file": "public/wordaudio/C1U4-11-natural.mp3",
+            "text": "damaging",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈæmɪdʒɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-11-slow.mp3",
+            "text": "damaging",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈæmɪdʒɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-12-natural.mp3",
+            "text": "ignorance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪɡnɚɹəns"
+        },
+        {
+            "file": "public/wordaudio/C1U4-12-slow.mp3",
+            "text": "ignorance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪɡnɚɹəns"
+        },
+        {
+            "file": "public/wordaudio/C1U4-13-natural.mp3",
+            "text": "prejudice",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɛdʒuːdɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U4-13-slow.mp3",
+            "text": "prejudice",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɛdʒuːdɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U4-14-natural.mp3",
+            "text": "propaganda",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˌɑːpɐɡˈændə"
+        },
+        {
+            "file": "public/wordaudio/C1U4-14-slow.mp3",
+            "text": "propaganda",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˌɑːpɐɡˈændə"
+        },
+        {
+            "file": "public/wordaudio/C1U4-15-natural.mp3",
+            "text": "restoration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛstɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U4-15-slow.mp3",
+            "text": "restoration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛstɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U4-16-natural.mp3",
+            "text": "reassure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌiːəʃˈʊɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-16-slow.mp3",
+            "text": "reassure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌiːəʃˈʊɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-17-natural.mp3",
+            "text": "liable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈaɪəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-17-slow.mp3",
+            "text": "liable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈaɪəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-18-natural.mp3",
+            "text": "imminent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪmɪnənt"
+        },
+        {
+            "file": "public/wordaudio/C1U4-18-slow.mp3",
+            "text": "imminent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪmɪnənt"
+        },
+        {
+            "file": "public/wordaudio/C1U4-19-natural.mp3",
+            "text": "vulnerable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈʌlnɚɹəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-19-slow.mp3",
+            "text": "vulnerable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈʌlnɚɹəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-20-natural.mp3",
+            "text": "pledge",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "plˈɛdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-20-slow.mp3",
+            "text": "pledge",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "plˈɛdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-21-natural.mp3",
+            "text": "own up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈoʊn ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U4-21-slow.mp3",
+            "text": "own up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈoʊn ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U4-22-natural.mp3",
+            "text": "cover up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌvɚɹ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U4-22-slow.mp3",
+            "text": "cover up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌvɚɹ ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U4-23-natural.mp3",
+            "text": "make up for",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˌeɪk ˈʌp fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-23-slow.mp3",
+            "text": "make up for",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˌeɪk ˈʌp fɔːɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-24-natural.mp3",
+            "text": "scandal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈændəl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-24-slow.mp3",
+            "text": "scandal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈændəl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-25-natural.mp3",
+            "text": "fraud",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹˈɔːd"
+        },
+        {
+            "file": "public/wordaudio/C1U4-25-slow.mp3",
+            "text": "fraud",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹˈɔːd"
+        },
+        {
+            "file": "public/wordaudio/C1U4-26-natural.mp3",
+            "text": "shocking",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ʃˈɑːkɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-26-slow.mp3",
+            "text": "shocking",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ʃˈɑːkɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-27-natural.mp3",
+            "text": "disturb",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪstˈɜːb"
+        },
+        {
+            "file": "public/wordaudio/C1U4-27-slow.mp3",
+            "text": "disturb",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪstˈɜːb"
+        },
+        {
+            "file": "public/wordaudio/C1U4-28-natural.mp3",
+            "text": "conspiracy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənspˈɪɹəsi"
+        },
+        {
+            "file": "public/wordaudio/C1U4-28-slow.mp3",
+            "text": "conspiracy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənspˈɪɹəsi"
+        },
+        {
+            "file": "public/wordaudio/C1U4-29-natural.mp3",
+            "text": "sympathetic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˌɪmpəθˈɛɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U4-29-slow.mp3",
+            "text": "sympathetic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˌɪmpəθˈɛɾɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U4-30-natural.mp3",
+            "text": "widespread",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈaɪdspɹɛd"
+        },
+        {
+            "file": "public/wordaudio/C1U4-30-slow.mp3",
+            "text": "widespread",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈaɪdspɹɛd"
+        },
+        {
+            "file": "public/wordaudio/C1U4-31-natural.mp3",
+            "text": "voluntary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɑːləntɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U4-31-slow.mp3",
+            "text": "voluntary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɑːləntɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U4-32-natural.mp3",
+            "text": "satisfaction",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˌæɾɪsfˈækʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U4-32-slow.mp3",
+            "text": "satisfaction",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˌæɾɪsfˈækʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U4-33-natural.mp3",
+            "text": "publicity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pʌblˈɪsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U4-33-slow.mp3",
+            "text": "publicity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pʌblˈɪsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U4-34-natural.mp3",
+            "text": "suffering",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌfɚɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-34-slow.mp3",
+            "text": "suffering",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌfɚɹɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U4-1-natural.mp3",
+            "text": "oversight",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈoʊvɚsˌaɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U4-1-slow.mp3",
+            "text": "oversight",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈoʊvɚsˌaɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U4-35-natural.mp3",
+            "text": "dismissal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsmˈɪsəl"
+        },
+        {
+            "file": "public/wordaudio/C1U4-35-slow.mp3",
+            "text": "dismissal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsmˈɪsəl"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U4S-2-sentence.mp3",
+            "text": "The officer who signed is the one accountable for the delay.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-3-sentence.mp3",
+            "text": "Two missed inspections are a breach, not an accident.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-4-sentence.mp3",
+            "text": "The file was concealed for eleven days after the audit.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-5-sentence.mp3",
+            "text": "The panel condemned the delay and asked who knew about it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-6-sentence.mp3",
+            "text": "His denial came before the second letter, not after it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-7-sentence.mp3",
+            "text": "The council disclosed the payments on the last day allowed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-8-sentence.mp3",
+            "text": "Full disclosure would have cost a week and saved a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-9-sentence.mp3",
+            "text": "The audit found corruption in two contracts and nothing else.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-10-sentence.mp3",
+            "text": "He answered the panel with contempt and lost the room.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-11-sentence.mp3",
+            "text": "The second paragraph was more damaging than the first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-12-sentence.mp3",
+            "text": "Ignorance is not a defence when the file was on your desk.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-13-sentence.mp3",
+            "text": "The report shows prejudice against the smaller supplier.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-14-sentence.mp3",
+            "text": "That was propaganda, and the numbers did not survive a week.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-15-sentence.mp3",
+            "text": "The restoration of the service took two days, not two hours.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-16-sentence.mp3",
+            "text": "You can reassure them with dates, not with adjectives.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-17-sentence.mp3",
+            "text": "The council is liable for the cost of the second survey.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-18-sentence.mp3",
+            "text": "A second letter is imminent, and it will be public.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-19-sentence.mp3",
+            "text": "The service is vulnerable while the second team is unpaid.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-20-sentence.mp3",
+            "text": "A pledge without a date is a sentence, not a plan.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-21-sentence.mp3",
+            "text": "Someone has to own up before the panel asks again.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-22-sentence.mp3",
+            "text": "They covered up a delay that a letter would have explained.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-23-sentence.mp3",
+            "text": "Two free months would make up for the missed inspections.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-24-sentence.mp3",
+            "text": "The scandal was the second payment, not the first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-25-sentence.mp3",
+            "text": "The auditor found fraud in one invoice out of forty.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-26-sentence.mp3",
+            "text": "The most shocking line is the one nobody has quoted.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-27-sentence.mp3",
+            "text": "What should disturb us is how ordinary the mistake was.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-28-sentence.mp3",
+            "text": "Nobody is claiming a conspiracy, only a decision taken quietly.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-29-sentence.mp3",
+            "text": "The letter was sympathetic and gave no date, which is the trick.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-30-sentence.mp3",
+            "text": "The delay was widespread, and so was the silence about it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-31-sentence.mp3",
+            "text": "The disclosure was voluntary and arrived after the story.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-32-sentence.mp3",
+            "text": "The panel's satisfaction lasted until the second letter.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-33-sentence.mp3",
+            "text": "Bad publicity costs more than the repair it delays.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-34-sentence.mp3",
+            "text": "The report counts the cost and not the suffering behind it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-1-sentence.mp3",
+            "text": "Oversight of the council sits with a committee that has met twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U4S-35-sentence.mp3",
+            "text": "The dismissal came before the finding was published.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

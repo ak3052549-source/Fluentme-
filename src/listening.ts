@@ -5,6 +5,21 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D225: [
+        { q: "In Listening 1, what does accountability mean here?", options: ["The name, not the department.", "The department, not the name.", "A statement to the newspaper.", "A review with no date."], answer: 0, why: "\"And accountability means the name is on the page, not the department.\"" },
+        { q: "What will the panel condemn?", options: ["The delay.", "The officer.", "The letter.", "The review."], answer: 0, why: "\"The panel will condemn the delay whether we explain it or not.\"" },
+        { q: "When will the second letter go out?", options: ["On Monday.", "Tonight.", "At six.", "In a week."], answer: 0, why: "\"The first letter can go tonight, and the second on Monday.\"" },
+    ],
+    D226: [
+        { q: "In Listening 2, what did the audit find?", options: ["Corruption in two contracts.", "Fraud in forty invoices.", "A delay of eleven days.", "A missing second survey."], answer: 0, why: "\"The audit found corruption in two contracts and nothing else.\"" },
+        { q: "What did the auditor's manner cost him?", options: ["The room.", "The evidence.", "The contract.", "The panel vote."], answer: 0, why: "\"The auditor answered the panel with contempt, and it cost him the room.\"" },
+        { q: "Which line is the most shocking one?", options: ["The one nobody has quoted.", "The one on page one.", "The one about the fraud.", "The one about the supplier."], answer: 0, why: "\"The most shocking line is the one nobody has quoted.\"" },
+    ],
+    D227: [
+        { q: "In Listening 3, what will happen before the finding is published?", options: ["He will resign.", "The panel will meet.", "The letter will go out.", "The team will be paid."], answer: 0, why: "\"And his dismissal will come before the finding is published.\"" },
+        { q: "What did the restoration of the service take?", options: ["Two days.", "Two hours.", "Eleven days.", "A week."], answer: 0, why: "\"The restoration of the service took two days, not two hours.\"" },
+        { q: "What does the chair say is not the measure?", options: ["Satisfaction.", "The inspection.", "The dates.", "The publicity."], answer: 0, why: "\"Satisfaction is not the measure. The next inspection is.\"" },
+    ],
     D222: [
         { q: "In Listening 1, how far did the first milestone slip?", options: ["By three weeks.", "By two quarters.", "By one month.", "It did not slip."], answer: 0, why: "\"The first milestone was the signed contract, and it slipped by three weeks.\"" },
         { q: "What does the protocol say about who reads the submission?", options: ["The panel, not the director.", "The director, not the panel.", "Both, on the same day.", "Nobody before April."], answer: 0, why: "\"The protocol says the panel reads it, not the director.\"" },
@@ -2064,6 +2079,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D222: { a: 'كاتبة التقرير', b: 'المدير' },
     D223: { a: 'المحقّقة', b: 'رئيس اللجنة' },
     D224: { a: 'كاتبة التقرير', b: 'المدير' },
+    D225: { a: 'مسؤولة الاتصال', b: 'المدير' },
+    D226: { a: 'المحقّقة', b: 'رئيس اللجنة' },
+    D227: { a: 'مسؤولة الاتصال', b: 'المدير' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
