@@ -10,6 +10,8 @@ export const B2U4_GRAMMAR = [
     "title_ar": "عادة متكرّرة في الماضي",
     "title_en": "would for repeated past actions",
     "rule_ar": "نستخدم would + المصدر المجرّد لفعل كان يتكرّر في الماضي، ولا نستخدمها مع الحالات الثابتة مثل السكن أو المعرفة أو الحب؛ تلك تبقى في الماضي البسيط أو مع used to.",
+        "pattern": "would + base verb",
+        "pattern_ar": "would + المصدر المجرّد",
     "forms": [
       {
         "label": "عادة متكرّرة",

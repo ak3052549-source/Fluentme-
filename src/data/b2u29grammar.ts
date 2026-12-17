@@ -9,6 +9,8 @@ export const B2U29_GRAMMAR = [
         "title_ar": "needn't have + التصريف الثالث",
         "title_en": "needn't have + past participle",
         "rule_ar": "نستخدم needn't have + التصريف الثالث حين فعلتَ شيئًا لم يكن ضروريًا: You needn't have come. أي أنك أتيت، ولم يكن عليك. ونستخدم didn't need to + المصدر حين لم يكن ضروريًا ولم تفعله. الفرق في الحدث لا في الضرورة.",
+        "pattern": "needn't have + past participle",
+        "pattern_ar": "needn't have + التصريف الثالث",
         "forms": [
             {
                 "label": "فعلته بلا ضرورة",

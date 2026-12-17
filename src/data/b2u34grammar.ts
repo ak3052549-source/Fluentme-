@@ -9,6 +9,8 @@ export const B2U34_GRAMMAR = [
         "title_ar": "worth + -ing",
         "title_en": "worth + -ing",
         "rule_ar": "نستخدم worth + -ing للحديث عن قيمة الفعل. ونستخدم worth + اسم للحديث عن قيمة الشيء. وworthwhile صفة تعني أن الأمر يستحق الوقت. ولا نستخدم to + المصدر بعد worth.",
+        "pattern": "worth + -ing / worth + noun",
+        "pattern_ar": "worth + -ing أو worth + اسم",
         "forms": [
             {
                 "label": "قيمة الفعل",

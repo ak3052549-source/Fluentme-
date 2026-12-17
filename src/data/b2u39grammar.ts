@@ -9,6 +9,8 @@ export const B2U39_GRAMMAR = [
         "title_ar": "الماضي التام المستمر",
         "title_en": "Past perfect continuous for activity in progress before a past event",
         "rule_ar": "had been + -ing تصف نشاطًا كان جاريًا قبل حدث ماضٍ، وتقول عادةً كم استمر أو كم كان شاقًا: I had been reading for an hour before I noticed the narrator. والحدث الماضي يأتي بعدها عادةً بـ before أو when. ولا نستخدم was been، ولا had + المصدر وحده.",
+        "pattern": "had been + -ing",
+        "pattern_ar": "had been + الفعل + ing",
         "forms": [
             {
                 "label": "قراءة استمرت ساعة",

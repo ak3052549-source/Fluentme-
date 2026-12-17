@@ -57,9 +57,11 @@ def baseline():
 def main():
     listing = '--list' in sys.argv
     base = baseline()
-    bad_key, repeated, worse = [], [], []
+    bad_key, repeated, worse, bare = [], [], [], []
     shared_total = 0
     for g in boxes():
+        if not (g.get('pattern') or '').strip():
+            bare.append(g['id'])
         examples = [e.strip().lower() for e in (g.get('examples') or [])]
         for i, ex in enumerate(g.get('exercises') or [], 1):
             opts = ex.get('options') or []
@@ -88,6 +90,10 @@ def main():
     if repeated:
         print('grammar_shape_test: %d exercise key(s) repeat the box\'s own example: %s'
               % (len(repeated), ', '.join('%s ex%d' % (r[0], r[1]) for r in repeated)))
+        return 1
+    if bare:
+        print('grammar_shape_test: %d box(es) have no pattern line: %s'
+              % (len(bare), ', '.join(bare[:8])))
         return 1
     if worse:
         print('grammar_shape_test: %d box(es) repeat more form lines than their baseline: %s'

@@ -9,6 +9,8 @@ export const B2U38_GRAMMAR = [
         "title_ar": "need + -ing",
         "title_en": "need + -ing with passive meaning",
         "rule_ar": "need + -ing تعني أن الشيء يحتاج إلى أن يُفعل به شيء، لا أنه يفعل شيئًا: the route needs checking. وهي بديل مبني للمجهول: الطريق لا يفحص نفسه. ولا نستخدم to + مصدر بهذا المعنى، ولا المصدر وحده بعد need.",
+        "pattern": "need + -ing",
+        "pattern_ar": "need + الفعل + ing",
         "forms": [
             {
                 "label": "المعنى المبني للمجهول",

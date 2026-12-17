@@ -9,6 +9,8 @@ export const B2U22_GRAMMAR = [
     "title_ar": "الشرط الثالث",
     "title_en": "the third conditional",
     "rule_ar": "الشرط الثالث يتحدّث عن الماضي الذي لم يحدث: if + had + التصريف الثالث، ثم would have + التصريف الثالث. ونستخدمه للندم أو للاحتجاج: «لو أنهم فعلوا كذا لكان كذا»، وهو صيغة الشكوى في الجلسة.",
+        "pattern": "if + had + past participle, would have + past participle",
+        "pattern_ar": "if + had + التصريف الثالث، would have + التصريف الثالث",
     "forms": [
       {
         "label": "if + had + التصريف الثالث",

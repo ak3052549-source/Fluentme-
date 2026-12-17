@@ -9,6 +9,8 @@ export const B2U15_GRAMMAR = [
     "title_ar": "have/get + object + past participle",
     "title_en": "have/get + object + past participle",
     "rule_ar": "نستخدم have أو get مع المفعول والتصريف الثالث للفعل حين يقوم شخص آخر بالعمل لنا أو حين نطلب إنجازه. الفاعل هو من يطلب، والعمل يقع على المفعول، ولا نذكر من فعله إلا بـ by.",
+        "pattern": "have / get + object + past participle",
+        "pattern_ar": "have / get + مفعول + التصريف الثالث",
     "forms": [
       {
         "label": "have + مفعول + تصريف ثالث",

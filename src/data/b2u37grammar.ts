@@ -9,6 +9,8 @@ export const B2U37_GRAMMAR = [
         "title_ar": "told + المفعول + not to",
         "title_en": "told + object + not to",
         "rule_ar": "لنقل أمر منفي نستخدم told + الشخص + not to + الفعل: told me not to sign. وtold تأخذ المفعول مباشرة بلا to. ولا نستخدم said + مفعول شخصي: said me خطأ. ونستخدم asked me not to إذا كان الأمر طلبًا لا أمرًا.",
+        "pattern": "tell + object + not to + base verb",
+        "pattern_ar": "tell + مفعول + not to + المصدر",
         "forms": [
             {
                 "label": "نقل النهي",

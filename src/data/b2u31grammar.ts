@@ -9,6 +9,8 @@ export const B2U31_GRAMMAR = [
         "title_ar": "so that + الفعل المساعد",
         "title_en": "so that + modal",
         "rule_ar": "نستخدم so that + الفاعل + can/could/will/would + المصدر للحديث عن غرض مقصود، ويصحّ مع المضارع أن يأتي الفعل في المضارع البسيط: so that the back row sees the movement. وso + صفة + that تعطي نتيجة لا غرضًا. وbecause تعطي سببًا لا غرضًا.",
+        "pattern": "so that + subject + can / could + base verb",
+        "pattern_ar": "so that + فاعل + can / could + المصدر",
         "forms": [
             {
                 "label": "غرض في الحاضر",

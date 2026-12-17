@@ -11,6 +11,8 @@ export const B2U3_GRAMMAR = [
     "title_ar": "كلٌّ يفعل الشيء نفسه للآخر",
     "title_en": "each other and one another",
     "rule_ar": "عندما يفعل شخصان الشيء نفسه لبعضهما نستخدم each other، وعندما يكونون أكثر من اثنين نستخدم one another، ولا نستخدم themselves لهذا المعنى لأنها تعني أن كل واحد فعل الشيء لنفسه.",
+        "pattern": "each other / one another",
+        "pattern_ar": "each other / one another بعد الفعل بلا فاعل",
     "forms": [
       {
         "label": "شخصان",

@@ -9,6 +9,8 @@ export const B2U25_GRAMMAR = [
         "title_ar": "الشرط المختلط",
         "title_en": "the mixed conditional",
         "rule_ar": "الشرط المختلط يخلط زمنين: سبب في الماضي ونتيجة في الحاضر (if + had + التصريف الثالث، ثم would + المصدر)، أو سبب في الحاضر ونتيجة في الماضي. ونستخدمه حين يكون سبب التعطّل قديمًا وأثره ما زال معنا الآن.",
+        "pattern": "if + had + past participle, would + base verb",
+        "pattern_ar": "if + had + التصريف الثالث، would + المصدر",
         "forms": [
             {
                 "label": "سبب ماضٍ ونتيجة حاضرة",

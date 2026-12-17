@@ -9,6 +9,8 @@ export const B2U11_GRAMMAR = [
     "title_ar": "provided that",
     "title_en": "provided that",
     "rule_ar": "نستخدم provided that لبيان الشرط الذي نقبل به شيئًا، بمعنى «بشرط أن»، ويأتي بعدها فاعل وفعل كاملان، ويمكن أن تبدأ الجملة أو تأتي في وسطها.",
+        "pattern": "provided that + clause",
+        "pattern_ar": "provided that + جملة",
     "forms": [
       {
         "label": "وسط الجملة",

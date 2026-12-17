@@ -9,6 +9,8 @@ export const B2U40_GRAMMAR = [
         "title_ar": "despite و in spite of",
         "title_en": "Despite / in spite of + noun or -ing for concession",
         "rule_ar": "despite و in spite of تعنيان على الرغم من، وتأخذان اسمًا أو -ing لا جملة كاملة: despite the delay / in spite of losing two weeks. وdespite بلا of، وin spite of بـ of. وإذا أردنا جملة نستخدم although أو even though. ولا نقول despite of.",
+        "pattern": "Despite / in spite of + noun or -ing",
+        "pattern_ar": "Despite / in spite of + اسم أو -ing",
         "forms": [
             {
                 "label": "اسم بعدها",

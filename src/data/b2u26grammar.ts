@@ -9,6 +9,8 @@ export const B2U26_GRAMMAR = [
         "title_ar": "would rather + المصدر",
         "title_en": "would rather + bare infinitive",
         "rule_ar": "نستخدم would rather + المصدر بدون to للتعبير عن تفضيل بين أمرين، ونصل بين الاختيارين بـ than + المصدر بدون to. والنفي would rather not + المصدر. وإذا أردنا تفضيلًا لشخص آخر: would rather + الفاعل + الماضي البسيط.",
+        "pattern": "would rather + base verb (than + base verb)",
+        "pattern_ar": "would rather + المصدر (than + المصدر)",
         "forms": [
             {
                 "label": "تفضيل بين أمرين",

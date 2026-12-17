@@ -9,6 +9,8 @@ export const B2U33_GRAMMAR = [
         "title_ar": "even if + جملة",
         "title_en": "even if + clause",
         "rule_ar": "نستخدم even if للتنازل عن شرط لا يغيّر النتيجة. وif تترك النتيجة مفتوحة. وeven though تعطي حقيقة واقعة لا احتمالًا.",
+        "pattern": "even if + clause, main clause",
+        "pattern_ar": "even if + جملة، ثم الجملة الرئيسية",
         "forms": [
             {
                 "label": "تنازل عن احتمال",

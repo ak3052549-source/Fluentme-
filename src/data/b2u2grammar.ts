@@ -11,6 +11,8 @@ export const B2U2_GRAMMAR = [
     "title_ar": "نصف شيئًا بما حدث له",
     "title_en": "Describing something by what happened to it",
     "rule_ar": "لوصف شيء بما جرى له، نضع التصريف الثالث مباشرة بعد الاسم من دون who أو which أو that ومن دون فعل be، ثم نذكر الفاعل بعد by أو المكان أو الزمان.",
+        "pattern": "noun + past participle (+ by + agent)",
+        "pattern_ar": "اسم + التصريف الثالث (+ by + الفاعل)",
     "forms": [
       {
         "label": "الفاعل مذكور",

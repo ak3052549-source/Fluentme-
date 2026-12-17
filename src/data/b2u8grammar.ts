@@ -9,6 +9,8 @@ export const B2U8_GRAMMAR = [
     "title_ar": "be due to + المصدر",
     "title_en": "be due to + infinitive",
     "rule_ar": "نستخدم be due to + المصدر للحديث عن شيء مقرّر أن يحدث في وقت معيّن، غالبًا وفق جدول أو موعد رسمي.",
+        "pattern": "be due to + infinitive",
+        "pattern_ar": "be due to + المصدر",
     "forms": [
       {
         "label": "الجمع: are due to",

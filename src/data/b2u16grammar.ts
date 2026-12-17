@@ -9,6 +9,8 @@ export const B2U16_GRAMMAR = [
     "title_ar": "the future continuous",
     "title_en": "the future continuous",
     "rule_ar": "نستخدم will be + الفعل + ing للحديث عن عمل سيكون جاريًا في وقت معيّن في المستقبل، بمعنى «سيكون يفعل». ولا نستخدمها لحدث ينتهي في لحظة، بل لعمل مستمر حول ذلك الوقت.",
+        "pattern": "will be + -ing",
+        "pattern_ar": "will be + الفعل + ing",
     "forms": [
       {
         "label": "وقت محدّد",

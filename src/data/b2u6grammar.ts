@@ -10,6 +10,8 @@ export const B2U6_GRAMMAR = [
     "title_ar": "بحلول موعد معيّن: will have + التصريف الثالث",
     "title_en": "will have + past participle with by",
     "rule_ar": "للحديث عن عمل سيكون قد انتهى قبل موعد في المستقبل نستخدم will have + التصريف الثالث، ثم by + الوقت أو التاريخ، والنفي يكون will not have + التصريف الثالث.",
+        "pattern": "will have + past participle + by + time",
+        "pattern_ar": "will have + التصريف الثالث + by + الوقت",
     "forms": [
       {
         "label": "الإثبات",

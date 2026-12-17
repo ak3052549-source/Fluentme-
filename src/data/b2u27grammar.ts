@@ -9,6 +9,8 @@ export const B2U27_GRAMMAR = [
         "title_ar": "الجملة الوصفية المختصرة بـ -ing",
         "title_en": "reduced active relative clauses with -ing",
         "rule_ar": "إذا كانت الجملة الوصفية فاعلة، نحذف who/which/that + الفعل المساعد ونحوّل الفعل إلى -ing: the actor who is standing تصبح the actor standing. وإذا كانت الجملة مبنية للمجهول نحذف who/which/that + الفعل المساعد ونترك التصريف الثالث: the hall which was built in 1930 تصبح the hall built in 1930. ولا نحذف إذا كان الفعل في الماضي التام: the hall which has been sold لا تصبح the hall sold.",
+        "pattern": "noun + -ing phrase",
+        "pattern_ar": "اسم + عبارة -ing",
         "forms": [
             {
                 "label": "حذف who is",

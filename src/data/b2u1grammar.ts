@@ -8,6 +8,8 @@ export const B2U1_GRAMMAR = [
     "title_ar": "كيف نستنتج ما حدث في الماضي؟",
     "title_en": "Making deductions about the past",
     "rule_ar": "للاستنتاج عن الماضي، نستخدم التصريف الثالث بعد must have إذا كانت القرائن قوية، وبعد might have إذا كان الأمر محتملًا، وبعد can't have إذا كانت القرائن تستبعده.",
+        "pattern": "must / might / can't have + past participle",
+        "pattern_ar": "must / might / can't have + التصريف الثالث",
     "forms": [
       {
         "label": "قرائن قوية",

@@ -86,8 +86,9 @@ def grammar_note(unit):
     if not os.path.exists(path):
         return None
     for g in payload(path):
-        return ('%s grammar %s: %s | %s | rule: %s'
-                % (unit, g['id'], g['title_en'], g['title_ar'], g['rule_ar']))
+        return ('%s grammar %s: %s | %s | pattern: %s | pattern (Arabic): %s | rule: %s'
+                % (unit, g['id'], g['title_en'], g['title_ar'],
+                   g.get('pattern', ''), g.get('pattern_ar', ''), g['rule_ar']))
     return None
 
 

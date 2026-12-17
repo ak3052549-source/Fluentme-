@@ -9,6 +9,8 @@ export const B2U19_GRAMMAR = [
     "title_ar": "تقديم حرف الجرّ في جملة الوصل",
     "title_en": "preposition fronting in relative clauses",
     "rule_ar": "في الأسلوب الرسمي نقدّم حرف الجرّ على أداة الوصل: on which و to whom و in which، بدل which … on أو who … to. وهذا هو الشكل المطلوب في الكتابة الأكاديمية والإسناد، ولا نستخدمه في الكلام العادي.",
+        "pattern": "preposition + which + clause",
+        "pattern_ar": "حرف جر + which + جملة",
     "forms": [
       {
         "label": "on which",

@@ -9,6 +9,8 @@ export const B2U28_GRAMMAR = [
         "title_ar": "as if / as though + الماضي",
         "title_en": "as if / as though + past form",
         "rule_ar": "نستخدم as if / as though + الماضي البسيط حين يكون المظهر غير حقيقي في الحاضر: He talks as if he owned the bridge. ونستخدم as if + الماضي التام حين يشير المظهر إلى ما قبل: She spoke as if she had seen the fire. ولا نستخدم المضارع بعد as if في هذا المعنى.",
+        "pattern": "as if / as though + past form",
+        "pattern_ar": "as if / as though + صيغة الماضي",
         "forms": [
             {
                 "label": "مظهر في الحاضر",

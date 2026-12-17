@@ -10,6 +10,8 @@ export const B2U5_GRAMMAR = [
     "title_ar": "بعد require نستخدم that والفعل المجرّد",
     "title_en": "require that + base verb",
     "rule_ar": "بعد require وأشباهها مثل request وinsist نستخدم that ثم الفاعل ثم الفعل في صورته المجرّدة، من دون s ومن دون to، حتى لو كان الفاعل مفردًا، والنفي يكون بـ not + الفعل المجرّد.",
+        "pattern": "require that + subject + base verb",
+        "pattern_ar": "require that + فاعل + فعل مجرّد",
     "forms": [
       {
         "label": "فاعل مفرد والفعل مجرّد",

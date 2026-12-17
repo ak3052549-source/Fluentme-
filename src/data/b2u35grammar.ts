@@ -9,6 +9,8 @@ export const B2U35_GRAMMAR = [
         "title_ar": "مدى المحدِّد الكمي",
         "title_en": "quantifier scope: not all + plural, none of",
         "rule_ar": "not all + جمع تعني أن بعضهم فقط، لا الجميع: Not all the guests eat meat. وnone of + the تعني لا واحد منهم: None of the guests eats meat. ونضع the أو الضمير بعد none of وnot all of، ونتركهما مع not all + الاسم مباشرة. والفعل بعد none of يأتي جمعًا في هذا المعنى.",
+        "pattern": "not all + the + plural / none of + the + plural",
+        "pattern_ar": "not all + the + جمع / none of + the + جمع",
         "forms": [
             {
                 "label": "بعضهم لا",

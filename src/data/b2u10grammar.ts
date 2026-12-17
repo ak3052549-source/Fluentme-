@@ -9,6 +9,8 @@ export const B2U10_GRAMMAR = [
     "title_ar": "what-cleft",
     "title_en": "the what-cleft",
     "rule_ar": "نستخدم what-cleft لتسليط الضوء على جزء من الجملة: نبدأ بـ What ثم جملة كاملة ثم فعل be ثم الجزء المهم، ويكون be مفردًا لأن What تعني «الشيء الذي».",
+        "pattern": "What + clause + be + noun",
+        "pattern_ar": "What + جملة + be + الاسم",
     "forms": [
       {
         "label": "الفكرة",

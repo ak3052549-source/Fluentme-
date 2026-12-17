@@ -9,6 +9,8 @@ export const B2U24_GRAMMAR = [
     "title_ar": "جملة الوصل غير المحدِّدة",
     "title_en": "non-defining relative clauses",
     "rule_ar": "جملة الوصل غير المحدِّدة تضيف معلومة عن شيء معروف أصلًا، وتوضع بين فاصلتين، ولا نستخدم فيها that. ومعناها أن المعلومة إضافية: لو حذفناها بقي المعنى قائمًا.",
+        "pattern": ", which + clause,",
+        "pattern_ar": "، which + جملة،",
     "forms": [
       {
         "label": "which بين فاصلتين",

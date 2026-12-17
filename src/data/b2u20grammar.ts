@@ -9,6 +9,8 @@ export const B2U20_GRAMMAR = [
     "title_ar": "الإبلاغ المبني للمجهول غير الشخصي",
     "title_en": "impersonal passive reporting",
     "rule_ar": "في لغة الأخبار نُبلغ عن كلام الآخرين بتركيب مبني للمجهول غير شخصي: It is reported that … و It is said that … و It is believed that …، فلا نذكر من قال. ونستخدمه حين يكون القائل غير معروف أو غير مهم أو حين لا نريد تحمّل مسؤولية الكلام.",
+        "pattern": "It is + past participle + that + clause",
+        "pattern_ar": "It is + التصريف الثالث + that + جملة",
     "forms": [
       {
         "label": "It is reported that …",

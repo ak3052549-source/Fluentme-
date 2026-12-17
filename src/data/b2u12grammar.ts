@@ -9,6 +9,8 @@ export const B2U12_GRAMMAR = [
     "title_ar": "the more … the less",
     "title_en": "the more … the less",
     "rule_ar": "نستخدم the more … the less لربط زيادة شيء بنقصان شيء آخر، بمعنى «كلما … كلما قلّ». كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة، والجزء الأول شرط والثاني نتيجته، ولا نستخدم if معها.",
+        "pattern": "the + comparative, the + comparative",
+        "pattern_ar": "the + مقارنة، the + مقارنة",
     "forms": [
       {
         "label": "الجزء الأول شرطًا",

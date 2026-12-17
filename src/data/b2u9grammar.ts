@@ -9,6 +9,8 @@ export const B2U9_GRAMMAR = [
     "title_ar": "be to + المصدر",
     "title_en": "be to + infinitive",
     "rule_ar": "نستخدم be to + المصدر للحديث عن تعليمات أو ترتيبات رسمية، بمعنى «عليه أن» أو «من المقرّر أن»، وغالبًا في التعليمات المكتوبة والإعلانات الرسمية، والنفي يكون be not to + المصدر.",
+        "pattern": "be to + infinitive",
+        "pattern_ar": "be to + المصدر",
     "forms": [
       {
         "label": "تعليم",

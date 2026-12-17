@@ -9,6 +9,8 @@ export const B2U30_GRAMMAR = [
         "title_ar": "whereas + جملة",
         "title_en": "whereas + clause",
         "rule_ar": "نستخدم whereas لربط موقفين متضادين في جملة واحدة: One side wants X, whereas the other wants Y. وهي أداة ربط لا ظرف، فلا تبدأ جملة وحدها بمعنى تام، وتحتاج فاصلًا قبلها.",
+        "pattern": "clause + whereas + clause",
+        "pattern_ar": "جملة + whereas + جملة",
         "forms": [
             {
                 "label": "موقفان في جملة",

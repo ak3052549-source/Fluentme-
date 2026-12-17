@@ -9,6 +9,8 @@ export const B2U7_GRAMMAR = [
     "title_ar": "whoever + جملة",
     "title_en": "whoever + clause",
     "rule_ar": "نستخدم whoever للدلالة على أي شخص، بمعنى «أيًّا كان من»، وتأتي في بداية الجملة فاعلًا أو مفعولًا، ويتبعها فعل يعود عليها.",
+        "pattern": "whoever + clause, main clause",
+        "pattern_ar": "whoever + جملة، ثم الجملة الرئيسية",
     "forms": [
       {
         "label": "فاعل",

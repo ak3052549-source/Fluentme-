@@ -9,6 +9,8 @@ export const B2U32_GRAMMAR = [
         "title_ar": "wish + الماضي التام",
         "title_en": "wish + past perfect",
         "rule_ar": "نستخدم wish + الماضي التام للتحسّر على شيء حدث فعلًا: I wish I had said nothing. ونستخدم wish + الماضي البسيط لما هو غير حقيقي في الحاضر: I wish I knew. ونستخدم hope + المضارع أو will لما هو ممكن في المستقبل.",
+        "pattern": "wish + past perfect",
+        "pattern_ar": "wish + الماضي التام",
         "forms": [
             {
                 "label": "تحسّر على الماضي",

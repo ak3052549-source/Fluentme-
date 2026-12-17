@@ -9,6 +9,8 @@ export const B2U23_GRAMMAR = [
     "title_ar": "be / get used to",
     "title_en": "be / get used to + noun or -ing",
     "rule_ar": "be used to + اسم أو -ing يعني أن شيئًا صار مألوفًا لك. وget used to يعني أنه يصير مألوفًا تدريجيًا، وهو ما يحدث في عمل جديد. ولا نستخدم المصدر بعدهما.",
+        "pattern": "be / get used to + noun or -ing",
+        "pattern_ar": "be / get used to + اسم أو -ing",
     "forms": [
       {
         "label": "be used to + اسم",
