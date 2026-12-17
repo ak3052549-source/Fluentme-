@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Arabic address must agree with the person being addressed.
+
+speaker_gender_test resolves who is speaking and who is addressed, and checks the
+forms that carry a pronoun. An imperative carries none: اطبع and اطبعي differ by
+one letter and nothing in the sentence says which is which. Unit 14 shipped eight
+masculine imperatives given to women, in all three of its dialogues, and every
+check passed.
+
+The pairs come from docs/arabic-imperatives.tsv, a curated list, and not from a
+rule. A morphological rule cannot tell اكتب/اكتبي from اختيار/اختياري or
+يوم/يومي, and a check that cries wolf twenty times for every real fault is a
+check that gets switched off.
+
+The addressee is resolved the way speaker_gender_test resolves it: A and C are
+voiced as women and B as a man in every recording, so the letter the other
+speaker is recorded in is the addressee's gender.
+"""
+import glob
+import io
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, 'src', 'data')
+PAIRS = os.path.join(ROOT, 'docs', 'arabic-imperatives.tsv')
+EXCEPTIONS = os.path.join(ROOT, 'docs', 'b2', 'voice-exceptions.tsv')
+WOMEN = {'A', 'C'}
+
+
+def arr(path, name):
+    raw = io.open(path, encoding='utf-8').read()
+    if name not in raw:
+        return None
+    i = raw.index(name)
+    return json.JSONDecoder().raw_decode(raw[i:][raw[i:].index('= ') + 2:])[0]
+
+
+def pairs():
+    out = []
+    for line in io.open(PAIRS, encoding='utf-8').read().splitlines():
+        if not line.strip() or line.startswith('#'):
+            continue
+        cells = line.split('\t')
+        if len(cells) >= 2 and cells[0] != 'masculine':
+            out.append((cells[0].strip(), cells[1].strip()))
+    return out
+
+
+def exceptions():
+    """Dialogues whose casting the level moved, with their own gender record.
+
+    The voice map is the default, and docs/b2/voice-exceptions.tsv is where a
+    scene that is written for the other gender is recorded. A check that ignores
+    it would report every line of those dialogues as a fault.
+    """
+    out = {}
+    if not os.path.exists(EXCEPTIONS):
+        return out
+    for line in io.open(EXCEPTIONS, encoding='utf-8').read().splitlines():
+        if not line.strip() or line.startswith('#'):
+            continue
+        cells = line.split('\t')
+        if len(cells) >= 3:
+            out[cells[0].strip()] = cells[2].strip()
+    return out
+
+
+def tokens(ar):
+    return re.findall(r'[\u0621-\u064a]+', ar)
+
+
+def main():
+    prs = pairs()
+    excs = exceptions()
+    if not prs:
+        print('FAIL: no imperative pairs loaded from %s' % PAIRS)
+        return 1
+    bad = []
+    checked = 0
+    for path in sorted(glob.glob(os.path.join(DATA, '*dialogues.ts'))) + sorted(glob.glob(os.path.join(DATA, 'c1u*dialogues.ts'))):
+        raw = io.open(path, encoding='utf-8').read()
+        m = re.search(r'export const ([A-Z0-9]+)_DIALOGUES = \[', raw)
+        if not m:
+            continue
+        unit = m.group(1)
+        for d in json.JSONDecoder().raw_decode(raw[m.end() - 1:])[0]:
+            for i, line in enumerate(d['lines'], 1):
+                checked += 1
+                who = line['who']
+                other = next((l['who'] for l in d['lines'] if l['who'] != who), who)
+                exc = excs.get(d['id'])
+                if exc in ('f', 'm') and who in ('A', 'B', 'C'):
+                    # whole-dialogue recast: the letter no longer decides
+                    to_woman = exc == 'f' if other == who else (exc == 'f')
+                    to_woman = (exc == 'f')
+                else:
+                    to_woman = other in WOMEN
+                toks = set(tokens(line['ar']))
+                for masc, fem in prs:
+                    if to_woman and masc in toks and fem not in toks:
+                        bad.append((unit, d['id'], i, 'to a woman: %s, not %s' % (masc, fem), line['ar'][:70]))
+                    elif not to_woman and fem in toks and masc not in toks:
+                        bad.append((unit, d['id'], i, 'to a man: %s, not %s' % (fem, masc), line['ar'][:70]))
+    print('arabic_address_test: %d pair(s), %d line(s) checked' % (len(prs), checked))
+    for unit, did, i, why, text in bad:
+        print('  %s %s:%d %s | %s' % (unit, did, i, why, text))
+    if bad:
+        print('FAIL: %d line(s) address the wrong gender' % len(bad))
+        return 1
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

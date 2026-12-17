@@ -2,8 +2,8 @@
 export const C1U14_EXAM = [
     {
         "kind": "word",
-        "prompt": "The ___ of staff to patients fell in every region.",
-        "q": "The ___ of staff to patients fell in every region.",
+        "prompt": "The ___ of nurses to patients is worse in the north than anywhere else.",
+        "q": "The ___ of nurses to patients is worse in the north than anywhere else.",
         "options": [
             "ratio",
             "median",
@@ -15,64 +15,64 @@ export const C1U14_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ is two hundred people and the claim is national.",
-        "q": "The ___ is two hundred people and the claim is national.",
+        "prompt": "The monthly figure ___ by a fifth, and the average hides it.",
+        "q": "The monthly figure ___ by a fifth, and the average hides it.",
         "options": [
-            "sample",
-            "median",
-            "ratio",
-            "classification"
+            "fluctuates",
+            "accelerates",
+            "accumulates",
+            "tallies"
         ],
         "answer": 0,
-        "why": "A sample is the small group taken to stand for the whole."
+        "why": "Fluctuate means rise and fall repeatedly."
     },
     {
         "kind": "word",
-        "prompt": "The ___ data is kept for ten years and never published.",
-        "q": "The ___ data is kept for ten years and never published.",
+        "prompt": "The ___ of arrivals from departures is what makes the second figure readable.",
+        "q": "The ___ of arrivals from departures is what makes the second figure readable.",
         "options": [
-            "surveillance",
-            "statistical",
-            "substantive",
-            "exclusive"
+            "separation",
+            "precision",
+            "classification",
+            "collaboration"
         ],
         "answer": 0,
-        "why": "Surveillance is the close watching that produces that data."
+        "why": "Separation is the act of keeping two things apart, which is what makes the trend show."
     },
     {
         "kind": "word",
-        "prompt": "The ___ carry the argument and the text repeats them.",
-        "q": "The ___ carry the argument and the text repeats them.",
+        "prompt": "The ___ supplied the numbers it is then judged by.",
+        "q": "The ___ supplied the numbers it is then judged by.",
         "options": [
-            "graphics",
-            "calculations",
-            "charters",
-            "collaborations"
+            "corporation",
+            "collaboration",
+            "configuration",
+            "charter"
         ],
         "answer": 0,
-        "why": "Graphics are the pictures that show data."
+        "why": "A corporation is a large company, and it supplied the figures."
     },
     {
         "kind": "word",
-        "prompt": "___, the missing month is in the appendix.",
-        "q": "___, the missing month is in the appendix.",
+        "prompt": "___ the method before you show the number, or the number is a rumour.",
+        "q": "___ the method before you show the number, or the number is a rumour.",
         "options": [
-            "Presumably",
-            "Substantively",
-            "Statistically",
-            "Exclusively"
+            "Elaborate",
+            "Accumulate",
+            "Circulate",
+            "Incorporate"
         ],
         "answer": 0,
-        "why": "Presumably means as one would expect, said of something not yet checked."
+        "why": "Elaborate means explain in more detail."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the repair came in the order of nine thousand.",
-            "the repair came in the order of nine thousands.",
-            "the repair came in order of nine thousand.",
-            "the repair came in the order nine thousand."
+            "the second estimate came in the order of forty thousand.",
+            "the second estimate came in the order of forty thousands.",
+            "the second estimate came in order of forty thousand.",
+            "the second estimate came in the order forty thousand."
         ],
         "answer": 0,
         "why": "The phrase is in the order of + number, with the article."
@@ -81,10 +81,10 @@ export const C1U14_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "roughly a third of the sample answered twice.",
-            "roughly of a third the sample answered twice.",
-            "roughly a third of sample answered twice the.",
-            "a third roughly of the sample answered twice."
+            "roughly half of the second group answered.",
+            "roughly of half the second group answered.",
+            "roughly half of second group answered the.",
+            "half roughly of the second group answered."
         ],
         "answer": 0,
         "why": "Roughly stands before the quantity and takes no of of its own."
@@ -93,10 +93,10 @@ export const C1U14_EXAM = [
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "some forty people attended the second session.",
-            "some of forty people attended the second session.",
-            "some forty of people attended the second session.",
-            "forty some people attended the second session."
+            "some thirty delegates stayed for the second day.",
+            "some of thirty delegates stayed for the second day.",
+            "some thirty of delegates stayed for the second day.",
+            "thirty some delegates stayed for the second day."
         ],
         "answer": 0,
         "why": "Some comes before the number and takes no of."

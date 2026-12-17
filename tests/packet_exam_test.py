@@ -15,6 +15,7 @@ item and a renumbered list, none of which a successful build would notice.
 Run over every unit that has a packet section, by calling the builder's own
 unit_lines(), so the test measures the printed text and not a copy of the rule.
 """
+import glob
 import io
 import json
 import os

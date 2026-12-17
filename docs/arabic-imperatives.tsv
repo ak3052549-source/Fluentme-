@@ -1,0 +1,25 @@
+# Arabic imperative pairs, masculine and feminine, for the address check.
+# A curated list, not a morphological guess: اكتب/اكتبي is a pair, while
+# اختيار/اختياري and يوم/يومي are not, and a rule that cannot tell them apart
+# cries wolf. Extend this file when a new imperative appears in a dialogue.
+masculine	feminine
+اكتب	اكتبي
+احذف	احذفي
+ابدأ	ابدئي
+أرسل	أرسلي
+اعرض	اعرضي
+اطبع	اطبعي
+قل	قولي
+أعد	أعيدي
+تحقّق	تحقّقي
+افعل	افعلي
+انظر	انظري
+اجلس	اجلسي
+تكلّم	تكلّمي
+اقرأ	اقرئي
+اسمع	اسمعي
+اذهب	اذهبي
+ضع	ضعي
+خذ	خذي
+سجّل	سجّلي
+راجع	راجعي

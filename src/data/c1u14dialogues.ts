@@ -25,7 +25,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then say it that way, and do not let the table say it for you.",
-                "ar": "إذن قل ذلك بهذه الطريقة، ولا تدع الجدول يقوله عنك."
+                "ar": "إذن قولي ذلك بهذه الطريقة، ولا تدع الجدول يقوله عنك."
             },
             {
                 "who": "A",
@@ -45,7 +45,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then check it now, in front of me, and we publish after.",
-                "ar": "إذن تحقّق منه الآن أمامي وننشر بعد ذلك."
+                "ar": "إذن تحقّقي منه الآن أمامي وننشر بعد ذلك."
             },
             {
                 "who": "A",
@@ -65,7 +65,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Put it back, and put the sample size beside it.",
-                "ar": "أعده، وضع حجم العيّنة بجانبه."
+                "ar": "أعيديه، وضع حجم العيّنة بجانبه."
             },
             {
                 "who": "A",
@@ -85,7 +85,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Print both, and let the reader see which one moved.",
-                "ar": "اطبع الاثنين، ودع القارئ يرى أيّهما تحرّك."
+                "ar": "اطبعي الاثنين، ودع القارئ يرى أيّهما تحرّك."
             },
             {
                 "who": "A",
@@ -134,7 +134,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then show the range, not the average.",
-                "ar": "إذن اعرض المدى، لا المتوسط."
+                "ar": "إذن اعرضي المدى، لا المتوسط."
             },
             {
                 "who": "A",
@@ -194,7 +194,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Drop the word exclusive and check it before Monday.",
-                "ar": "احذف كلمة حصري وتحقّق منه قبل الاثنين."
+                "ar": "احذفي كلمة حصري وتحقّق منه قبل الاثنين."
             },
             {
                 "who": "A",
@@ -243,7 +243,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Cut the text and let the graphics speak once.",
-                "ar": "احذف النص ودع الرسوم تتكلّم مرة واحدة."
+                "ar": "احذفي النص ودع الرسوم تتكلّم مرة واحدة."
             },
             {
                 "who": "A",
@@ -253,7 +253,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Say that on the slide, in the same size as the numbers.",
-                "ar": "قل ذلك على الشريحة بالحجم نفسه الذي فيه الأرقام."
+                "ar": "قولي ذلك على الشريحة بالحجم نفسه الذي فيه الأرقام."
             },
             {
                 "who": "A",
@@ -273,7 +273,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Start with the worst quarter and say why it was worst.",
-                "ar": "ابدأ بالربع الأسوأ وقل لماذا كان أسوأ."
+                "ar": "ابدئي بالربع الأسوأ وقل لماذا كان أسوأ."
             },
             {
                 "who": "A",
@@ -323,7 +323,7 @@ export const C1U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then re-add it now and leave the reader one question, not five.",
-                "ar": "إذن أعد جمعه الآن واترك للقارئ سؤالًا واحدًا، لا خمسة."
+                "ar": "إذن أعيدي جمعه الآن واترك للقارئ سؤالًا واحدًا، لا خمسة."
             }
         ]
     }
