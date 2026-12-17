@@ -105,7 +105,7 @@ export const C1U3 = [
         "pos": "اسم",
         "sense": "the state of following a rule",
         "ex_en": "Compliance is checked once a year and reported in March.",
-        "ex_ar": "يُفحص الالتزام مرة في السنة ويُذكر في مارس.",
+        "ex_ar": "يُفحص الالتزام مرة في السنة ويُبلَّغ عنه في مارس.",
         "section": "C1U3S2",
         "src": "c1-pool-selection"
     },
@@ -305,11 +305,11 @@ export const C1U3 = [
         "id": "C1U3-26",
         "unit": "C1U3",
         "en": "consistently",
-        "ar": "باستمرار",
+        "ar": "باتّساق",
         "pos": "ظرف",
         "sense": "in the same way every time",
         "ex_en": "The team has met the date consistently since March.",
-        "ex_ar": "التزم الفريق بالموعد باستمرار منذ مارس.",
+        "ex_ar": "التزم الفريق بالموعد باتّساق منذ مارس.",
         "section": "C1U3S4",
         "src": "c1-pool-selection"
     },

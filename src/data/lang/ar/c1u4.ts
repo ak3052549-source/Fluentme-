@@ -1,7 +1,7 @@
 // Arabic meanings for C1U4, keyed by card id.
 export const C1U4_AR: Record<string, string> = {
     "C1U4-1": "رقابة",
-    "C1U4-2": "مسؤول أمام",
+    "C1U4-2": "مسؤول عن أعماله",
     "C1U4-3": "خرق",
     "C1U4-4": "يخفي",
     "C1U4-5": "يدين",

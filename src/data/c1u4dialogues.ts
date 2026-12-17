@@ -24,7 +24,7 @@ export const C1U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then say it before the panel finds it, because a denial now costs twice.",
-                "ar": "إذن قوليه قبل أن تجده اللجنة، لأن الإنكار الآن يكلّف ضعفًا."
+                "ar": "إذن قوليه قبل أن تجده اللجنة، لأن الإنكار الآن يكلّفنا ضعفًا."
             },
             {
                 "who": "A",
@@ -44,7 +44,7 @@ export const C1U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Let them condemn the delay. We are not here to be liked this week.",
-                "ar": "فَلْتُدِن التأخير. لسنا هنا لنُحَبّ هذا الأسبوع."
+                "ar": "فَلْتُدِنْ التأخير. لسنا هنا لنُحَبّ هذا الأسبوع."
             },
             {
                 "who": "A",
@@ -69,7 +69,7 @@ export const C1U4_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Who speaks to the staff, and what do we tell them?",
-                "ar": "من يتكلّم إلى الموظفين، وماذا نقول لهم؟"
+                "ar": "من يخاطب الموظفين، وماذا نقول لهم؟"
             },
             {
                 "who": "B",
@@ -153,7 +153,7 @@ export const C1U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is a finding about us, not about him.",
-                "ar": "هذه نتيجة عنّا، لا عنه."
+                "ar": "هذه نتيجة تخصّنا، لا تخصّه."
             },
             {
                 "who": "A",
@@ -272,7 +272,7 @@ export const C1U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The officer has agreed, and he will do it in person.",
-                "ar": "وافق الموظف، وسيفعلها بنفسه."
+                "ar": "وافق الموظف، وسيقوم بذلك بنفسه."
             },
             {
                 "who": "A",
@@ -282,7 +282,7 @@ export const C1U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "We are not doing the trick. We are doing the date.",
-                "ar": "نحن لا نفعل الحيلة. نحن نفعل الموعد."
+                "ar": "نحن لا نلجأ إلى الحيلة. نحن نلتزم بالموعد."
             },
             {
                 "who": "A",

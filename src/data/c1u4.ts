@@ -17,7 +17,7 @@ export const C1U4 = [
         "id": "C1U4-2",
         "unit": "C1U4",
         "en": "accountable",
-        "ar": "مسؤول أمام",
+        "ar": "مسؤول عن أعماله",
         "pos": "صفة",
         "sense": "having to explain and answer for your actions",
         "ex_en": "The officer who signed is the one accountable for the delay.",
@@ -33,7 +33,7 @@ export const C1U4 = [
         "pos": "اسم",
         "sense": "a failure to keep a rule or an agreement",
         "ex_en": "Two missed inspections are a breach, not an accident.",
-        "ex_ar": "تفتيشـان فائتان خرق، لا حادث.",
+        "ex_ar": "تفتيشان فائتان خرق، لا حادث.",
         "section": "C1U4S1",
         "src": "c1-pool-selection"
     },

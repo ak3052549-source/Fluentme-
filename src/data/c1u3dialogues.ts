@@ -193,7 +193,7 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It will, and the charge is in the budget already.",
-                "ar": "سيتكبّد، والرسم في الميزانية بالفعل."
+                "ar": "سنتكبّده، والرسم في الميزانية بالفعل."
             },
             {
                 "who": "A",

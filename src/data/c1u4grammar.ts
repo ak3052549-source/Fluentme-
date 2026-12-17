@@ -8,7 +8,7 @@ export const C1U4_GRAMMAR = [
     "guide_before_practice": true,
     "title_ar": "It-cleft للتركيز: It was the officer who signed",
     "title_en": "It-cleft for emphasis",
-    "rule_ar": "نستخدم It is/was + الجزء الذي نريد التركيز عليه + that أو who + بقية الجملة. التركيز يقع على ما يأتي بعد is/was، لا على ما يأتي بعد that. ونستعمل who حين يكون المركز عليه شخصًا، وthat في غيره.",
+    "rule_ar": "نستخدم It is/was + الجزء الذي نريد التركيز عليه + that أو who + بقية الجملة. التركيز يقع على ما يأتي بعد is/was، لا على ما يأتي بعد that. ونستعمل who حين يكون الجزء المركَّز عليه شخصًا، وthat في غيره.",
     "pattern": "It is/was + emphasised part + that/who + rest",
     "pattern_ar": "It is/was + الجزء المركّز عليه + that/who + بقية الجملة",
     "forms": [
