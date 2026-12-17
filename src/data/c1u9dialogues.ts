@@ -154,12 +154,12 @@ export const C1U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And anything in excess of two weeks needs approval.",
-                "ar": "وأي شيء فائض عن الحاجة بأسبوعين يحتاج موافقة."
+                "ar": "وكل ما يتجاوز أسبوعين يتطلّب موافقة."
             },
             {
                 "who": "A",
                 "en": "The most favourable reading is also the least likely.",
-                "ar": "أكثر قراءة مؤيّدة هي أيضًا أقلها احتمالًا."
+                "ar": "أعطت اللجنة المقترح مراجعة مؤيّدة."
             },
             {
                 "who": "B",
@@ -273,7 +273,7 @@ export const C1U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The review singled out the second site for a trial.",
-                "ar": "خصّت المراجعة الموقع الثاني بالذكر لتجربة."
+                "ar": "أفردت المراجعة الموقع الثاني تحديدًا لإجراء تجربة."
             },
             {
                 "who": "A",

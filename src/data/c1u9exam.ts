@@ -17,7 +17,7 @@ export const C1U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Two ___ options were put in front of the board.",
+        "prompt": "Both trials used the same measures, so their results are directly ___.",
         "options": [
             "comparable",
             "applicable",
@@ -142,7 +142,7 @@ export const C1U9_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, what does the manager say compels them to decide before September?",
+        "prompt": "In Listening 1, what does the analyst say compels them to decide before September?",
         "options": [
             "The money.",
             "The board.",

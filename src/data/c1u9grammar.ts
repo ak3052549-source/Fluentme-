@@ -36,7 +36,7 @@ export const C1U9_GRAMMAR = [
             "I suggest that he not present the second option first."
         ],
         "example": "The board recommends that the pilot commence in September. / I suggest that he present the second option first. / She insisted that the condition be written into the text. / I suggest that he not present the second option first.",
-        "common_mistake_ar": "الخطأ|\nThe board recommends that the pilot commences in September.\nالصواب|\nThe board recommends that the pilot commence in September.\n",
+        "common_mistake_ar": "صيغة خبرية|\nThe board recommends that the pilot commences in September.\nصيغة الوجوب بالفعل المجرّد|\nThe board recommends that the pilot commence in September.\n",
         "words_used": [
             "C1U9-8",
             "C1U9-1"
