@@ -64,7 +64,7 @@ export const C1U8 = [
         "id": "C1U8-6",
         "unit": "C1U8",
         "en": "enforce",
-        "ar": "يُنفّذ",
+        "ar": "يُنفِذ",
         "pos": "فعل",
         "sense": "make a rule apply",
         "ex_en": "Nobody was paid to enforce the rule in the north.",
@@ -368,7 +368,7 @@ export const C1U8 = [
         "pos": "فعل",
         "sense": "control by rules",
         "ex_en": "The rule was meant to regulate the second market.",
-        "ex_ar": "كانت القاعدة مقصودة لتنظيم السوق الثاني.",
+        "ex_ar": "كان المقصود من القاعدة تنظيم السوق الثاني.",
         "section": "C1U8S5",
         "src": "c1-pool-selection"
     },
@@ -486,9 +486,9 @@ export const C1U8_PATTERNS = [
                 "why_ar": "الضمير بين الفعل والحرف: phased it in"
             },
             {
-                "en": "The rule was phased in by them over two years and never finished.",
+                "en": "They phased up the rule over two years.",
                 "ok": false,
-                "why_ar": "الصياغة ركيكة هنا؛ الصواب They phased in the rule over two years"
+                "why_ar": "معنى الإدخال التدريجي يحتاج إلى in لا up: They phased in the rule over two years"
             }
         ],
         "src": "added"
@@ -520,9 +520,9 @@ export const C1U8_PATTERNS = [
                 "why_ar": "الضمير بين الفعل والحرف: ironed them out"
             },
             {
-                "en": "The differences were ironed out between the two offices by nobody.",
+                "en": "The differences were ironed between the two offices.",
                 "ok": false,
-                "why_ar": "الصياغة ركيكة؛ الصواب Nobody ironed out the differences between the two offices"
+                "why_ar": "لا يكتمل معنى حلّ الخلافات من دون out: The differences were ironed out between the two offices"
             }
         ],
         "src": "added"

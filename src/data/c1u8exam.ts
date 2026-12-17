@@ -17,7 +17,7 @@ export const C1U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The training was ___ for the number of staff.",
+        "prompt": "The hall had enough space, but the number of chairs was ___: there were only two for five panellists.",
         "options": [
             "inadequate",
             "inappropriate",
@@ -45,7 +45,7 @@ export const C1U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Every ___ was recorded and none was answered.",
+        "prompt": "The inspector found the locked fire exit to be a serious ___ of the safety regulations.",
         "options": [
             "violation",
             "amendment",

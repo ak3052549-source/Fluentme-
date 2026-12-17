@@ -8,7 +8,7 @@ export const C1U8_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "استنتاج الماضي: must have و can't have و needn't have",
         "title_en": "Past modals of deduction",
-        "rule_ar": "نستخدم must have + التصريف الثالث حين نستنتج أن شيئًا حدث: The rule must have been written before the second office opened. ونستخدم can't have + التصريف الثالث حين نستنتج أنه لم يحدث: The guidance can't have reached the north in time. ونستخدم needn't have + التصريف الثالث حين حدث شيء لم يكن ضروريًا: They needn't have printed two million forms. والفرق بين must have و should have أن الأول استنتاج والثاني لوم.",
+        "rule_ar": "نستخدم must have + التصريف الثالث حين نستنتج أن شيئًا حدث: The rule must have been written before the second office opened. ونستخدم can't have + التصريف الثالث حين نستنتج أنه لم يحدث: The guidance can't have reached the north in time. ونستخدم needn't have + التصريف الثالث حين حدث شيء لم يكن ضروريًا: They needn't have printed two million forms. والفرق بين must have و should have أن الأول استنتاج، والثاني قد يكون لومًا وقد يكون توقّعًا.",
         "pattern": "must have / can't have / needn't have + past participle",
         "pattern_ar": "must have و can't have و needn't have + التصريف الثالث",
         "forms": [

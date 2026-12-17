@@ -144,7 +144,7 @@ export const C1U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The wording was inappropriate for a public notice, and nobody was paid to enforce it.",
-                "ar": "كانت الصياغة غير مناسبة لإعلان عام، ولم يكن أحد يتقاضى أجرًا لتنفيذه."
+                "ar": "كانت الصياغة غير مناسبة لإعلان عام، ولم يكن أحد يتقاضى أجرًا لإنفاذه."
             },
             {
                 "who": "A",
@@ -209,7 +209,7 @@ export const C1U8_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That the second market would close in the same month. Nobody could have known that.",
-                "ar": "أن السوق الثاني سيُغلق في الشهر نفسه. لم يكن أحد ليعرف ذلك."
+                "ar": "أن السوق الثاني سيُغلق في الشهر نفسه. ما كان أحد ليعرف ذلك."
             },
             {
                 "who": "B",
