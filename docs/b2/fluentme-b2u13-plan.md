@@ -1,4 +1,4 @@
-# B2U13 plan | بدء مشروع صغير (Explain a business launch)
+# B2U13 plan | شرح مشروع صغير (Explain a small business)
 
 From the spine (/tmp/fluentme-b2-spine.md row 13):
 - Grammar: **was/were going to** for a past plan that changed.

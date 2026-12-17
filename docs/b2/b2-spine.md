@@ -11,7 +11,7 @@
 | 10. بناء عرض شفهي | Structure a presentation | What-cleft with what-clause as subject | set out | run through, put together, lay out | Slides, Delivery, Feedback | 32 |
 | 11. التفاوض على اتفاق | Negotiate terms | Provided that for a negotiated condition | push back | win over, back down, turn down | Offer, Objection, Agreement | 33 |
 | 12. إدارة مصروفات الشهر | Manage a monthly budget | Comparative correlative the more … the less | go down | factor in, run up, set aside | Budget, Debt, Savings | 33 |
-| 13. بدء مشروع صغير | Explain a small business | Was/were going to for a past plan that changed | walk in | set up, start up, pay off | Location, Permit, Opening | 33 |
+| 13. شرح مشروع صغير | Explain a small business | Was/were going to for a past plan that changed | walk in | set up, start up, pay off | Location, Permit, Opening | 33 |
 | 14. تغيّر الأسعار والمخزون | Describe sales and price change | As much as / as many as to mark a surprisingly high amount | come down, bring down | go up, sell out, drop off | Pricing, Stock, Discount | 33 |
 | 15. ترتيب إصلاح نموذج أولي | Arrange prototype repairs | Causative have/get + object + past participle | come off, put in | build in, hold up, pull off | Prototype, Condition, Repair | 33 |
 | 16. تنسيق إطلاق برنامج | Coordinate a software release | Future continuous for work in progress at a future time | work in | roll out, look out, bring in | Testing, Release, Support | 32 |
