@@ -61,7 +61,7 @@ export const B2U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The keys are ready and the van is loaded, so we ___ on Friday morning.",
+        "prompt": "The old flat is empty and the new keys are ready, so we ___ on Friday morning.",
         "options": [
             "move out",
             "move in",
