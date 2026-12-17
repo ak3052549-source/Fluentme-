@@ -74,7 +74,7 @@ export const B2U6 = [
         "pos": "فعل",
         "sense": "put data into a system",
         "ex_en": "Load the numbers first, then the charts update themselves.",
-        "ex_ar": "حمّل الأرقام أولًا، ثم تُحدَّث الرسوم من تلقاء نفسها.",
+        "ex_ar": "حمّل الأرقام أولًا، ثم تُحدَّث الرسوم البيانية من تلقاء نفسها.",
         "section": "B2U6S1",
         "src": "open-profile-selection"
     },
@@ -327,7 +327,7 @@ export const B2U6 = [
         "pos": "فعل",
         "sense": "take the chance of losing something",
         "ex_en": "I will not risk the date by starting the charts late.",
-        "ex_ar": "لن أجازف بالموعد بأن أبدأ الرسوم متأخرًا.",
+        "ex_ar": "لن أجازف بالموعد بأن أبدأ الرسوم البيانية متأخرًا.",
         "section": "B2U6S5",
         "src": "open-profile-selection"
     },

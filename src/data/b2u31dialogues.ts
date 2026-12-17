@@ -17,7 +17,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I did not want to walk in when the room was full, and I am a beginner at this.",
-                "ar": "لم أرد الدخول والغرفة مليئة، وأنا مبتدئة في هذا."
+                "ar": "لم أرد الدخول والغرفة مليئة، وأنا مبتدئ في هذا."
             },
             {
                 "who": "A",
@@ -186,7 +186,7 @@ export const B2U31_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Which is the one everybody skips?",
-                "ar": "وأيها يتخطاها الجميع؟"
+                "ar": "وأي المحطات يتخطاها الجميع؟"
             },
             {
                 "who": "A",

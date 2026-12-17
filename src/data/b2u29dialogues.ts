@@ -260,7 +260,7 @@ export const B2U29_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Doing them badly and consistently every day beats doing them perfectly twice.",
-                "ar": "أداؤها بشكل سيئ وبانتظام كل يوم يغلب أداءها بشكل مثالي مرتين."
+                "ar": "أداؤك على نحو سيّئ وبانتظام كل يوم يغلب أداءك على نحو مثالي مرتين."
             },
             {
                 "who": "A",

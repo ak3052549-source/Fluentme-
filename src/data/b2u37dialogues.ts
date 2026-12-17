@@ -176,7 +176,7 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "B",
                 "en": "There is a crack in the concrete by the door.",
-                "ar": "هناك شق في الخرسانة عند الباب."
+                "ar": "هناك شقّ في الخرسانة عند الباب."
             },
             {
                 "who": "A",

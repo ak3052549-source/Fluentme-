@@ -245,7 +245,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Somebody who meant well, and that is the whole problem with donations.",
-                "ar": "أحدهم قصد خيرًا، وهذه هي مشكلة التبرعات كلها."
+                "ar": "أحدهم قصد خيرًا، وهذه هي مشكلة التبرّعات كلها."
             },
             {
                 "who": "B",
@@ -315,7 +315,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Clothing is the first donation and the last thing anybody sorts. Two hours tomorrow.",
-                "ar": "الملابس أول تبرع وآخر ما يفرزه أحد. ساعتان غدًا."
+                "ar": "الملابس أول تبرّع وآخر ما يفرزه أحد. ساعتان غدًا."
             },
             {
                 "who": "B",

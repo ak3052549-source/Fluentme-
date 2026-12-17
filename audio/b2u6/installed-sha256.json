@@ -735,95 +735,95 @@
   "text": "the word is track"
  },
  "B2U6S-1-sentence.mp3": {
-  "bytes": 46855,
-  "key": "4c5214f2a5f4054e6a01574946993a77",
-  "sha256": "34f1fba674c151c7660c9b807d7f585c18a46ff9b447c37c6163cd32c8ca01e7",
+  "bytes": 47273,
+  "key": "6353d82fc03dd9e46faff6c103e67071",
+  "sha256": "07f1517f311bc83bd099262cc0fbe41a85f74523829f6cb9b84b22cd4399e2b8",
   "slot": "sentence",
-  "text": "The client wants the report by Thursday, not Friday"
+  "text": "The client wants the report by Thursday, not Friday."
  },
  "B2U6S-10-sentence.mp3": {
-  "bytes": 34734,
-  "key": "20c698628b9c86312b48d90b7fb0bd86",
-  "sha256": "6a3f9e916fcb2e68b1ba596b90c1c21261de2e78e3f7f8d506f939ddf764744c",
+  "bytes": 36406,
+  "key": "1f06f0ff9de258e8bbfde0ef0185f814",
+  "sha256": "30d9c071a642fcb177c03a0dbc254caa591a66d2d0522456743d89d2dec0ad63",
   "slot": "sentence",
-  "text": "He stressed that the date cannot move again"
+  "text": "He stressed that the date cannot move again."
  },
  "B2U6S-11-sentence.mp3": {
-  "bytes": 47691,
-  "key": "389f5e22978b83a0ed1d1a3aaa62374a",
-  "sha256": "fd5db271c842bd536cd237ea11b155cb1c364e73f9743ea26e5c26f7bdfa907c",
+  "bytes": 49363,
+  "key": "54ebbb67d55e49992e15a4589eff7051",
+  "sha256": "8dfc2d157446bc3c21b7b053fc008f4d2eba76ff51458b95ce93c8fe3a2fc60d",
   "slot": "sentence",
-  "text": "There is a stack of invoices on the corner of my desk"
+  "text": "There is a stack of invoices on the corner of my desk."
  },
  "B2U6S-12-sentence.mp3": {
-  "bytes": 49781,
-  "key": "f72244c7d0b4edef6f29f43c0a1f92bf",
-  "sha256": "6dba3d77e1e4212bb0a2a8d2763f5f29c182d708f73efc9d4b577b44d5ea7389",
+  "bytes": 50199,
+  "key": "2a8914821845381190f409dd2f178566",
+  "sha256": "663d60aba4975c55b649a84b37f748d47551e04ae0e042284adb531670b2c21a",
   "slot": "sentence",
-  "text": "My projection says we finish on Wednesday, not Friday"
+  "text": "My projection says we finish on Wednesday, not Friday."
  },
  "B2U6S-13-sentence.mp3": {
-  "bytes": 43929,
-  "key": "fc2c3730d95e03d3b18f4c144bd2ff94",
-  "sha256": "046a082394f97902a402d41cc0b278c57e6b89114f1ba39d6c004233c4f64dc1",
+  "bytes": 45183,
+  "key": "4f0415047bc574d321ae5fc9113b3106",
+  "sha256": "19a59dcbba52f8e5b19042784529140b89b798e84515af73472934fa04052fb3",
   "slot": "sentence",
-  "text": "Leave a margin of one day for the client's comments"
+  "text": "Leave a margin of one day for the client's comments."
  },
  "B2U6S-14-sentence.mp3": {
-  "bytes": 41004,
-  "key": "de49863a99ee538c45cf15551fbf14da",
-  "sha256": "da647fb331dd0f3a30a8eb57739ac50ee3a5f24de9301ae86cb9bba85d887c13",
+  "bytes": 41839,
+  "key": "91d908661fdd45978d3bece77a516b88",
+  "sha256": "0adddf14a01e8c76568d359785d848789cc84983c2d1ea7af07f2d5ba553dd28",
   "slot": "sentence",
-  "text": "The second phase starts when the data is clean"
+  "text": "The second phase starts when the data is clean."
  },
  "B2U6S-15-sentence.mp3": {
-  "bytes": 36406,
-  "key": "e81a7be01bd21a21301d584a2b3324d6",
-  "sha256": "ce33f39f1a7d6e6700565c3c0620e20e975eb642dd3f39a2471893d64ac3614f",
+  "bytes": 35570,
+  "key": "88cd33a29aa982a0b5441ab155227064",
+  "sha256": "980aa654eafab540b9cf865d6fcbe41432abac8c1748ddc9a628abab2c704694",
   "slot": "sentence",
-  "text": "Keep a backup of the sheet before you edit it"
+  "text": "Keep a backup of the sheet before you edit it."
  },
  "B2U6S-16-sentence.mp3": {
-  "bytes": 46019,
-  "key": "04bea0195f2ed09d7b650540aa9be970",
-  "sha256": "15f1a5fddc829643a17ddb9e824ee30e7ff35b8a2b327428eaee084ccc01be7b",
+  "bytes": 47273,
+  "key": "0658b624edef34ffa04d8ad2ac71b5c4",
+  "sha256": "db605b9064d9a7fb601b453bd87c3797cd31d1a22f355a8f9560c1e73bbfde79",
   "slot": "sentence",
-  "text": "I balance the urgent calls against the quiet work"
+  "text": "I balance the urgent calls against the quiet work."
  },
  "B2U6S-17-sentence.mp3": {
-  "bytes": 38078,
-  "key": "faefc1b66e6bef934ba7968b7b2e8cff",
-  "sha256": "239774f102043661414750744a794e6c06887c9e569badade0a88e29f1f3a181",
+  "bytes": 38496,
+  "key": "bfae0b7821694d142119716b8e5526fd",
+  "sha256": "3ec2f2341dc0bf4d3c5ce1d0b5bcf7a38cafd8724b775b589df107de1ddd04fd",
   "slot": "sentence",
-  "text": "Two of us cannot cope with this volume alone"
+  "text": "Two of us cannot cope with this volume alone."
  },
  "B2U6S-18-sentence.mp3": {
-  "bytes": 43093,
-  "key": "bef4e0c798238c0b889d96dbfb1d2657",
-  "sha256": "e1cd777ed83a4d20aba203cbc3970e296d889bc7d80ba36f7846b9637b1d658d",
+  "bytes": 44347,
+  "key": "7586fa40b734463123303f0137973e6d",
+  "sha256": "d8952709ff64f0a6f1a60db6eba26a1097e201763e13aa3ce553006d01c22e92",
   "slot": "sentence",
-  "text": "I struggle to finish anything before the phone starts"
+  "text": "I struggle to finish anything before the phone starts."
  },
  "B2U6S-19-sentence.mp3": {
-  "bytes": 48109,
-  "key": "0c6a7cc723df457a50f44375e3909897",
-  "sha256": "0fb9852bd7d8fd2a3de250b93b2341f34a1ed2cddec7f24aa6f82462d1c0ce1a",
+  "bytes": 49363,
+  "key": "72600203ecfac65141f99100f6910698",
+  "sha256": "e51a3b130854031a3b2d8a083d8d368f8f534b0e00ce7376f9480d575ec88e2b",
   "slot": "sentence",
-  "text": "I am optimistic about Thursday, not about Friday"
+  "text": "I am optimistic about Thursday, not about Friday."
  },
  "B2U6S-2-sentence.mp3": {
-  "bytes": 44765,
-  "key": "5a1d1db4f674f8623fa90994c309f372",
-  "sha256": "e1f52654fccb89bdaeb2492346c769473024ede46a3fc946683ddb435eee9a15",
+  "bytes": 45183,
+  "key": "8cb4025b4883fc33989a4573a3f084d7",
+  "sha256": "0911efc1af8fc68bb4d58c64b5d8e4d75fe29c1758300ca7762add942e7eb76b",
   "slot": "sentence",
-  "text": "Our output halved in the week when two people were ill"
+  "text": "Our output halved in the week when two people were ill."
  },
  "B2U6S-20-sentence.mp3": {
-  "bytes": 38496,
-  "key": "a6751bc1d0632a45d201113529a1034d",
-  "sha256": "a7a0a05a81210a15ad3ece6d2d843ca737c22567adc9d6ae5d75b13a1adab70a",
+  "bytes": 39332,
+  "key": "35f65f43d4d36f53397a4f6d84abca6a",
+  "sha256": "7154bf027a5aaa33b39b6ca331967bef3b9292cf3c926de6d3d5d280c4f97d1b",
   "slot": "sentence",
-  "text": "Sort the requests by client before you start"
+  "text": "Sort the requests by client before you start."
  },
  "B2U6S-21-sentence.mp3": {
   "bytes": 51035,
@@ -833,18 +833,18 @@
   "text": "The open-plan office distracts me more than the work itself."
  },
  "B2U6S-22-sentence.mp3": {
-  "bytes": 47273,
-  "key": "540e89267fdbeb11dafbbb77d696aef0",
-  "sha256": "6d1d8331bd91843f426995e0f4a5de589d5101aa5f36f16089c5cd7dd2a7b7dc",
+  "bytes": 47691,
+  "key": "5f772a2a36c78ef2e9080b62cf729e69",
+  "sha256": "659bc71a0da67a860a95c78c1983a17d1e8517c09c3a278c61d3234b7f31bb0a",
   "slot": "sentence",
-  "text": "She supervises the two new starters until March"
+  "text": "She supervises the two new starters until March."
  },
  "B2U6S-23-sentence.mp3": {
   "bytes": 41839,
-  "key": "5aafbf9fe1b67a55cb0ef1d6ae8eac5a",
-  "sha256": "f75741e796c579e807cc9696e4f1d5507f5697cd80918a3a7c62ea6f330c295d",
+  "key": "623c13fa09398fe35809ad1a5042b200",
+  "sha256": "e9e73c9c24d748010f57d63c90b04de838eb80ed557eb2052a056960766451d2",
   "slot": "sentence",
-  "text": "The work needs supervision, not another meeting"
+  "text": "The work needs supervision, not another meeting."
  },
  "B2U6S-24-sentence.mp3": {
   "bytes": 50199,
@@ -854,95 +854,95 @@
   "text": "The heap of unanswered emails is the real backlog."
  },
  "B2U6S-25-sentence.mp3": {
-  "bytes": 48109,
-  "key": "c63de505f5ce1da3a5065348c9d74816",
-  "sha256": "93671e08b555ed6b717cc218438f3804ff332444abb664ea42524d0126e595af",
+  "bytes": 47691,
+  "key": "28e35d9d3099c87b6449fac737545d8c",
+  "sha256": "f0f09fcb5b455776b24d99b013de9c36dccb9fc2aec0e8a7c65964ca831c5554",
   "slot": "sentence",
-  "text": "Send me an outline by Monday and I will approve it"
+  "text": "Send me an outline by Monday and I will approve it."
  },
  "B2U6S-26-sentence.mp3": {
-  "bytes": 46019,
-  "key": "7aa4246c883b7dc7c2bd378e57389a97",
-  "sha256": "434b60621c840971f53701f2e50a77df36b97dd15719ec5cec5cb3ef8a9a9b98",
+  "bytes": 47273,
+  "key": "bf20e8a65badecf6473f67d99ab7ede3",
+  "sha256": "c1ed9b8a8b70be84205199f907099d51611840e8dddfcb9d8b6472c500cc06d1",
   "slot": "sentence",
-  "text": "Give me an objective estimate, not a hopeful one"
+  "text": "Give me an objective estimate, not a hopeful one."
  },
  "B2U6S-27-sentence.mp3": {
   "bytes": 43929,
-  "key": "d35f06d48d969ff97f0e429f9f15f3cd",
-  "sha256": "289df35f299a01babf590e60dd9b7d1ddc14b7895f579c9feb81975fbcea34d5",
+  "key": "014325a40b584b82adc0eef0e401db30",
+  "sha256": "fd3423970424eaf8a7fab7cdbbc219486fd37de1f8e0a47269d9ce18fe2f9c14",
   "slot": "sentence",
-  "text": "Take the report in chunks of one section a day"
+  "text": "Take the report in chunks of one section a day."
  },
  "B2U6S-28-sentence.mp3": {
-  "bytes": 43093,
-  "key": "1af956be0d7c0496e0bae10b815b3faa",
-  "sha256": "60bf4025c31270c20792ba28bb57e15559862df643bf7d0749f86e4a426f801e",
+  "bytes": 41839,
+  "key": "8fe7861c1f534797542bb47996402e1d",
+  "sha256": "a5dba9675aadb1d47e0ced6fd4b86b037a7f11bf36c14ace722f48dc3932518b",
   "slot": "sentence",
-  "text": "A consultant reviewed the process in October"
+  "text": "A consultant reviewed the process in October."
  },
  "B2U6S-29-sentence.mp3": {
-  "bytes": 38496,
-  "key": "f3f639632d1f2e1ca260697ae1b6539a",
-  "sha256": "c3c48a61babbb3c20ba7ea76478a75e72fd82c4f678be047b95d1a3e31db0ca7",
+  "bytes": 40168,
+  "key": "75774bc6457d3efda7609c48ef3293ef",
+  "sha256": "b8e92ece09449c7e0e4be1fa7a9d2b9d1ad52bb0660b9e17b696b70a1bcc3cf7",
   "slot": "sentence",
-  "text": "Two of these need answering urgently today"
+  "text": "Two of these need answering urgently today."
  },
  "B2U6S-3-sentence.mp3": {
-  "bytes": 40168,
-  "key": "cb469d37e1a1d7e07e1d1b9a421aaa34",
-  "sha256": "3961fe2001e4253d01137782df2142a8b4e7a1307211afe9c3c956c75b149586",
+  "bytes": 40586,
+  "key": "f63641e2c8513b4c01a27c5db4767e2c",
+  "sha256": "667c76798ee1674a23ac8e1c74d79dc855cb132bcf4a025563e531ae19f6df58",
   "slot": "sentence",
-  "text": "I approached the backlog one client at a time"
+  "text": "I approached the backlog one client at a time."
  },
  "B2U6S-30-sentence.mp3": {
-  "bytes": 43093,
-  "key": "730952f954b487b9b286d6ad52e1f781",
-  "sha256": "2783847e37dd96125b405ce2d309c6ab44a6547a449a70b62f607a1af11e37be",
+  "bytes": 43929,
+  "key": "ebf28fa6441e8e15215f353eae87f47b",
+  "sha256": "7f8048c81f31dd69af8790c90be25f710c595a22a2318c5db80b240b849bcae8",
   "slot": "sentence",
-  "text": "I will not risk the date by starting the charts late"
+  "text": "I will not risk the date by starting the charts late."
  },
  "B2U6S-31-sentence.mp3": {
-  "bytes": 43929,
-  "key": "e77942146f69f60831cc8a5d37bdd486",
-  "sha256": "5de1e4e68a6cf45e1dcea1b0d89905b2d3ea9ba8819f277335c9469f212795bd",
+  "bytes": 44347,
+  "key": "eb72497551d40be259905ec5afece938",
+  "sha256": "fbe9b96e6f5d1fbffdaf42ea1b9b76a6b88c19cb17735b7c3d8ddd339d9d1d5e",
   "slot": "sentence",
-  "text": "Spread the calls across the week instead of Monday"
+  "text": "Spread the calls across the week instead of Monday."
  },
  "B2U6S-32-sentence.mp3": {
   "bytes": 50617,
-  "key": "46eec98bdf2c9a3281c64bfb74688594",
-  "sha256": "93568c322d16244b44ba6429778fef1d4f4946ff1c4ea3ef12b8cc72427927a6",
+  "key": "edcac35304258ec6bee25f562c354050",
+  "sha256": "6fc79576375d48de96b80060533babf6140ed1acd8e22b49a985a6f2381ce361",
   "slot": "sentence",
-  "text": "The spreadsheet is the only place the dates are correct"
+  "text": "The spreadsheet is the only place the dates are correct."
  },
  "B2U6S-33-sentence.mp3": {
-  "bytes": 41004,
-  "key": "2aed42ecbf08a70fceeb0736220df3c1",
-  "sha256": "63038ef844bac538a645608755a4773e1d185f1a1ecdb1330bacf6e6cae22595",
+  "bytes": 42257,
+  "key": "b02d0f840a0a30515e5924035d1fd717",
+  "sha256": "50649294421d01b953b7c25c9f4832dedfe8b71583f1d9b0673bc2707d15ec56",
   "slot": "sentence",
-  "text": "I need a quiet week to catch up on the reports"
+  "text": "I need a quiet week to catch up on the reports."
  },
  "B2U6S-34-sentence.mp3": {
-  "bytes": 44347,
-  "key": "d173e1fdaa07e49092bcde27f25188e5",
-  "sha256": "8659af1f33c572d95757de72ac31910b03435af3f26ca21bb8c5b47185fd02dc",
+  "bytes": 44765,
+  "key": "9d6b3595b9df0710600ecc8f663645c2",
+  "sha256": "d66078427a16faadff7f3a1483df32efdf2299c342180e0045a2f6c147b4f482",
   "slot": "sentence",
-  "text": "Two people left, and the rest of us cannot keep up"
+  "text": "Two people left, and the rest of us cannot keep up."
  },
  "B2U6S-35-sentence.mp3": {
-  "bytes": 46855,
-  "key": "bae9705dfc245ccf9c171c48bd076738",
-  "sha256": "397b176317549dc3c660d19921b8b75c5b34113d534dd1423f4b23311c854179",
+  "bytes": 48109,
+  "key": "1c813f55cdae8cd51af1f76a4d8a9a8f",
+  "sha256": "e0b9a418b53f82cf5bed4223af90d816099b587b4e54fe9223bd6ab603fb5d8b",
   "slot": "sentence",
-  "text": "I get through more before nine than in the whole afternoon"
+  "text": "I get through more before nine than in the whole afternoon."
  },
  "B2U6S-4-sentence.mp3": {
-  "bytes": 43929,
-  "key": "e9957365f1aa912106077d47d8d2f9ba",
-  "sha256": "09dd2bd6c5ffd540755477fa681c74a73588b0d1f49d8f84a23b2da9718dbae6",
+  "bytes": 44347,
+  "key": "e3ab5e6b9fc7d989725b3d8ee97d2ba1",
+  "sha256": "ded108f100f4b981ca21d21541c9dd350b2a9602934e5978fd96193f322e390f",
   "slot": "sentence",
-  "text": "Someone has to review the drafts before they go out"
+  "text": "Someone has to review the drafts before they go out."
  },
  "B2U6S-5-sentence.mp3": {
   "bytes": 51035,
@@ -952,31 +952,31 @@
   "text": "The barrier is not the work; it is waiting for approvals."
  },
  "B2U6S-6-sentence.mp3": {
-  "bytes": 42257,
-  "key": "e991f438c47b54cc74a5c5c01fe4db10",
-  "sha256": "44f0b422c0c5b5648634d453d33627b42ec8f0946f0e9b45319195ec589d5ef5",
+  "bytes": 41839,
+  "key": "87b5d30cd603ae4a04b86ed723f1e895",
+  "sha256": "b3bf9d5970e8bfca0f4ddde35a4b58bfc35917f1835b6ac4f91e4c7eecb7517a",
   "slot": "sentence",
-  "text": "We resume on Monday, once the figures arrive"
+  "text": "We resume on Monday, once the figures arrive."
  },
  "B2U6S-7-sentence.mp3": {
   "bytes": 49363,
-  "key": "d0ababb8a9f438d60fd1629fe37e2297",
-  "sha256": "b3a1c4993f2b83a290f227c973e3032c28ca5e599f26021606ba2d1b56f963e0",
+  "key": "1bfe1c63ac2f7a3a43744eb3f5bc1ef1",
+  "sha256": "ad2b53353ce8c7f44f0edc81456dda945b8320e01f6d0afc8fd854eee81215e6",
   "slot": "sentence",
-  "text": "Load the numbers first, then the charts update themselves"
+  "text": "Load the numbers first, then the charts update themselves."
  },
  "B2U6S-8-sentence.mp3": {
-  "bytes": 45183,
-  "key": "892bbcbe0b757d362ccc0ae82a610e75",
-  "sha256": "eb4b7b870ccbebf48323d098a4ccfeb5faa24193dcd030d58edef4f9c403a004",
+  "bytes": 45601,
+  "key": "a61c0802f3a318f60b574176e362e039",
+  "sha256": "3dfc15a3a264b754a8ba1b965a04535df23b27eb47c1c8fe67ccf6a4364fed4f",
   "slot": "sentence",
-  "text": "Her feedback on the first draft saved me two days"
+  "text": "Her feedback on the first draft saved me two days."
  },
  "B2U6S-9-sentence.mp3": {
-  "bytes": 32644,
-  "key": "237be0ef72d3e2e8d69870bcccc0af55",
-  "sha256": "8ed43fef619af837146d6d913214c80be790303e41f6908d3e8e7078b37c909c",
+  "bytes": 34316,
+  "key": "3e550d6164e06599c75c27e029ea89a5",
+  "sha256": "83a2d271304f1ffe2592ff718c39f68492ac04f2e6d2bb760aab0ed77f9ac51f",
   "slot": "sentence",
-  "text": "I track every request on one sheet"
+  "text": "I track every request on one sheet."
  }
 }

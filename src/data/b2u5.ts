@@ -206,7 +206,7 @@ export const B2U5 = [
         "pos": "فعل",
         "sense": "state officially that a document is genuine",
         "ex_en": "The copies must be certified by a lawyer or a bank.",
-        "ex_ar": "يجب أن يوثّق محامٍ أو بنك النسخ.",
+        "ex_ar": "يجب أن يوثّقها محامٍ أو بنك.",
         "section": "B2U5S3",
         "src": "open-profile-selection"
     },
@@ -371,7 +371,7 @@ export const B2U5 = [
         "pos": "فعل مركب",
         "sense": "register for a course or a service",
         "ex_en": "I signed up for the evening course in March.",
-        "ex_ar": "حجزت مقعدي في دورة المساء في مارس.",
+        "ex_ar": "سجّلت في دورة المساء في مارس.",
         "section": "B2U5S5",
         "src": "open-profile-selection"
     },

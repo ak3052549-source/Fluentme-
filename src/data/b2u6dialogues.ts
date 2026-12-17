@@ -57,7 +57,7 @@ export const B2U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I do, but there is no backup for me while I supervise the new starters.",
-                "ar": "أراجعها، لكن لا توجد خطة احتياطية لي حين أشرف على الموظفين الجدد."
+                "ar": "أراجعها، لكن لا توجد نسخة احتياطية لي حين أشرف على الموظفين الجدد."
             },
             {
                 "who": "A",

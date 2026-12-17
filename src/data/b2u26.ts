@@ -118,7 +118,7 @@ export const B2U26 = [
         "pos": "اسم",
         "sense": "taking pictures as a hobby",
         "ex_en": "Photography is the only hobby where the equipment costs more than the trip.",
-        "ex_ar": "التصوير الهواية الوحيدة التي يكلّف فيها الجهاز أكثر من الرحلة.",
+        "ex_ar": "التصوير هو الهواية الوحيدة التي يكلّفك فيها الجهاز أكثر من الرحلة.",
         "section": "B2U26S2",
         "src": "open-profile-selection"
     },
