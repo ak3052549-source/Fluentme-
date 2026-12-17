@@ -92,7 +92,7 @@ export const C1U12 = [
         "pos": "اسم",
         "sense": "equal status and rights",
         "ex_en": "Equality between the two groups was promised in the protocol.",
-        "ex_ar": "وُعدت المساواة بين المجموعتين في البروتوكول.",
+        "ex_ar": "تضمّن البروتوكول وعدًا بمعاملة المجموعتين على قدم المساواة.",
         "section": "C1U12S2",
         "src": "c1-pool-selection"
     },

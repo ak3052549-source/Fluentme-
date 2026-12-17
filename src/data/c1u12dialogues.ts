@@ -9,8 +9,8 @@ export const C1U12_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "The form promises the participants their autonomy, and I cannot see it in the text.",
-                "ar": "تعد الاستمارة المشاركين باستقلاليتهم، ولا أراها في النص."
+                "en": "The form respects the participants’ autonomy, which is their right to decide for themselves, and I cannot see it in the text.",
+                "ar": "تحترم الاستمارة حق المشاركين في اتخاذ قرارهم بأنفسهم، ولا أرى ذلك في النص."
             },
             {
                 "who": "B",
@@ -111,15 +111,15 @@ export const C1U12_DIALOGUES = [
     },
     {
         "id": "D250",
-        "title_ar": "من يحمل الضرر",
-        "title_en": "Who carries the harm",
+        "title_ar": "من يقع عليه الضرر",
+        "title_en": "Who is harmed",
         "scene_ar": "باحثة ومسؤول في المجلس يحسبان على من يقع الضرر ومن يعود عليه النفع، ومن عرف ماذا.",
         "book_ref": "",
         "lines": [
             {
                 "who": "A",
                 "en": "Equality between the two groups was promised in the protocol.",
-                "ar": "وُعدت المساواة بين المجموعتين في البروتوكول."
+                "ar": "تضمّن البروتوكول وعدًا بمعاملة المجموعتين على قدم المساواة."
             },
             {
                 "who": "B",
