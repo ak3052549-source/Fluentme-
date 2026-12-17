@@ -105,7 +105,7 @@ def unit_lines(n):
         out.append('')
     out.append('-- exam (%d items)' % len(exam))
     for i, e in enumerate(exam, 1):
-        out.append('    %d. [%s] %s' % (i, e['kind'], e['prompt']))
+        out.append('    %d. [%s] %s' % (i, e['kind'], e.get('prompt') or e.get('q') or ''))
         for j, o in enumerate(e['options']):
             out.append('       %s %s' % ('*' if j == e['answer'] else ' ', o))
         out.append('       why: %s' % e['why'])

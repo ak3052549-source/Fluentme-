@@ -15,7 +15,20 @@ export const C1U13_EXAM = [
     },
     {
         "kind": "word",
-        "prompt": "The ___ of the second table repeats the first, and nobody cut it.",
+        "prompt": "Only one line of the report is ___ enough to survive the summary.",
+        "options": [
+            "memorable",
+            "partial",
+            "intact",
+            "hidden"
+        ],
+        "answer": 0,
+        "why": "Memorable means easy to remember, which is why the summary keeps it.",
+        "q": "Only one line of the report is ___ enough to survive the summary."
+    },
+    {
+        "kind": "word",
+        "prompt": "Only a ___ of the tables is new, and the rest repeats what came before.",
         "options": [
             "fraction",
             "logic",
@@ -24,20 +37,20 @@ export const C1U13_EXAM = [
         ],
         "answer": 0,
         "why": "A fraction is a small part of a whole, which is what repeats here.",
-        "q": "The ___ of the second table repeats the first, and nobody cut it."
+        "q": "Only a ___ of the tables is new, and the rest repeats what came before."
     },
     {
         "kind": "word",
-        "prompt": "The piece names the result and never the ___ that produced it.",
+        "prompt": "The second quotation ___ the argument, while the third destroys it.",
         "options": [
-            "mechanism",
-            "fragment",
-            "intervention",
-            "graphic"
+            "bolsters",
+            "defies",
+            "applauds",
+            "surpasses"
         ],
         "answer": 0,
-        "why": "A mechanism is the way something works, which the piece leaves out.",
-        "q": "The piece names the result and never the ___ that produced it."
+        "why": "Bolster means make stronger, which is what the first quotation does.",
+        "q": "The second quotation ___ the argument, while the third destroys it."
     },
     {
         "kind": "word",
@@ -45,25 +58,12 @@ export const C1U13_EXAM = [
         "options": [
             "intervention",
             "inclusion",
-            "limitation",
-            "parallel"
+            "logic",
+            "intent"
         ],
         "answer": 0,
         "why": "An intervention is the act of getting involved to change something.",
         "q": "Her ___ came in the last paragraph, where she stopped reporting."
-    },
-    {
-        "kind": "word",
-        "prompt": "The report says the figure doubled, ___, and it did.",
-        "options": [
-            "literally",
-            "likewise",
-            "occasionally",
-            "persistently"
-        ],
-        "answer": 0,
-        "why": "Literally means in the exact sense of the words.",
-        "q": "The report says the figure doubled, ___, and it did."
     },
     {
         "kind": "grammar",
