@@ -223,6 +223,9 @@ import D254Src from './assets/listen/D254.mp3';
 import D255Src from './assets/listen/D255.mp3';
 import D256Src from './assets/listen/D256.mp3';
 import D257Src from './assets/listen/D257.mp3';
+import D258Src from './assets/listen/D258.mp3';
+import D259Src from './assets/listen/D259.mp3';
+import D260Src from './assets/listen/D260.mp3';
 import D217Src from './assets/listen/D217.mp3';
 import D218Src from './assets/listen/D218.mp3';
 import D162Timing from './assets/listen/D162.json';
@@ -266,6 +269,9 @@ import D254Timing from './assets/listen/D254.json';
 import D255Timing from './assets/listen/D255.json';
 import D256Timing from './assets/listen/D256.json';
 import D257Timing from './assets/listen/D257.json';
+import D258Timing from './assets/listen/D258.json';
+import D259Timing from './assets/listen/D259.json';
+import D260Timing from './assets/listen/D260.json';
 import D217Timing from './assets/listen/D217.json';
 import D218Timing from './assets/listen/D218.json';
 import D163Src from './assets/listen/D163.mp3';
@@ -505,6 +511,9 @@ export const DLG_AUDIO: Record<string, string> = {
     D255: D255Src,
     D256: D256Src,
     D257: D257Src,
+    D258: D258Src,
+    D259: D259Src,
+    D260: D260Src,
     D217: D217Src,
     D218: D218Src,
     D163: D163Src,
@@ -765,6 +774,9 @@ export const DLG_TIMING: Record<string, { duration: number; lines: { i: number; 
     D255: D255Timing,
     D256: D256Timing,
     D257: D257Timing,
+    D258: D258Timing,
+    D259: D259Timing,
+    D260: D260Timing,
     D217: D217Timing,
     D218: D218Timing,
     D163: D163Timing,
