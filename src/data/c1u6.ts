@@ -430,7 +430,7 @@ export const C1U6_PATTERNS = [
         "frame": "allow for",
         "title_ar": "يضع حسابًا لـ",
         "en": "The plan allows for one delay and not two.",
-        "ar": "الخطة تضع حسابًا لتأخير واحد، لا لاثنين.",
+        "ar": "الخطة تراعي تأخيرًا واحدًا، لا اثنين.",
         "when_ar": "نستخدم allow for حين تُدخل في الحساب شيئًا قد يحدث. ما يُحسب يأتي بعد for، والفاعل يكون الخطة أو الميزانية أو شخصًا: Allow for the second review.",
         "examples": [
             {
@@ -463,7 +463,7 @@ export const C1U6_PATTERNS = [
         "frame": "head off",
         "title_ar": "يتجنّب مسبقًا",
         "en": "A letter in March would have headed off the whole problem.",
-        "ar": "خطاب في مارس كان سيتجنّب المشكلة كلها.",
+        "ar": "خطاب في مارس كان سيتفادى المشكلة كلها.",
         "when_ar": "نستخدم head off حين نمنع شيئًا قبل أن يقع. المفعول الاسمي يأتي بعدها، والضمير بين الفعل والحرف: headed it off.",
         "examples": [
             {

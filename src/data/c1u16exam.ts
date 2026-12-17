@@ -7,7 +7,7 @@ export const C1U16_EXAM = [
         "options": [
             "trait",
             "handling",
-            "indicator",
+            "delegation",
             "willingness"
         ],
         "answer": 0,
@@ -82,9 +82,9 @@ export const C1U16_EXAM = [
         "q": "Which sentence is correct?",
         "options": [
             "we are sure that the date will hold once it is written.",
-            "we are sure to the date will hold once it is written.",
-            "we are sure that the date will holds once it is written.",
-            "we are sure that will the date hold once it is written."
+            "we are sure to hold the date once it is written.",
+            "we are sure for the date to hold once it is written.",
+            "we are sure that to hold the date once it is written."
         ],
         "answer": 0,
         "why": "An adjective of judgement takes that and then a clause in its normal order."
@@ -106,8 +106,8 @@ export const C1U16_EXAM = [
         "q": "They judged the case quickly before saying anything about it. Which sentence says this?",
         "options": [
             "They sized the case up before they said anything.",
+            "They sized up it before they said anything.",
             "They sized up the case it before they said anything.",
-            "They sized up before they said anything the case.",
             "They were sized the case up before they said anything."
         ],
         "answer": 0,
@@ -120,7 +120,7 @@ export const C1U16_EXAM = [
         "options": [
             "One email flagged the second problem up.",
             "One email flagged up it the second problem.",
-            "One email flagged up of the second problem.",
+            "One email flagged the second problem up it.",
             "One email was flagged up the second problem."
         ],
         "answer": 0,
@@ -129,7 +129,7 @@ export const C1U16_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 1, what does the manager say is part of the job and not a bonus?",
+        "prompt": "In Listening 1, what does the HR officer say is part of the job and not a bonus?",
         "options": [
             "Sensitivity to the client.",
             "The second meeting.",

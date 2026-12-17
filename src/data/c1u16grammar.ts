@@ -8,7 +8,7 @@ export const C1U16_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "صفة + that + جملة، و it + صفة + to + مصدر",
         "title_en": "Adjective + that-clause, and it + adjective + to",
-        "rule_ar": "نستعمل صفة + that + جملة حين نصف حكمًا ثم نقول ما هو: We are confident that the second case will close this week. ونستعمل it + صفة + to + مصدر حين يكون الحكم على الفعل لا على شخص: It is fair to ask for one example before the review. وإذا كان الفاعل مختلفًا احتجنا that لا to، فلا تُبنى الصفة على مصدر حين يكون المنفّذ شخصًا آخر. وفي التقييم المكتوب هذه الصيغ هي التي تفصل الحكم عن الشخص.",
+        "rule_ar": "نستعمل صفة + that + جملة حين نصف حكمًا ثم نقول ما هو: We are confident that the second case will close this week. ونستعمل it + صفة + to + مصدر حين يكون الحكم على الفعل لا على شخص: It is fair to ask for one example before the review. ونستعمل it + صفة + that + جملة حين يكون الحكم على حدث: It is striking that nobody flagged the delay up. وإذا كان المنفّذ شخصًا آخر جاء for قبل to لا that: it is fair for him to ask. وفي التقييم المكتوب هذه الصيغ هي التي تفصل الحكم عن الشخص.",
         "pattern": "adjective + that + clause / it + adjective + to + infinitive",
         "pattern_ar": "صفة + that + جملة، أو it + صفة + to + مصدر",
         "forms": [
@@ -31,7 +31,7 @@ export const C1U16_GRAMMAR = [
             "It is striking that nobody flagged the delay up."
         ],
         "example": "We are confident that the second case will close this week. / It is fair to ask for one example before the review. / It is striking that nobody flagged the delay up.",
-        "common_mistake_ar": "صفة + to + مصدر حين الفاعل مختلف|\\nI am confident to close the case by Monday.\\nصياغة صحيحة|\\nI am confident that he will close the case by Monday.\\n",
+        "common_mistake_ar": "صفة + to + مصدر بدل that + جملة|\\nI am confident to close the case by Monday.\\nصياغة صحيحة|\\nI am confident that I will close the case by Monday.\\n",
         "words_used": [
             "C1U16-1"
         ],

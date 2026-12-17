@@ -444,7 +444,7 @@ export const C1U14_PATTERNS = [
         "frame": "add up",
         "title_ar": "تتّسق",
         "en": "The figures add up only if the second month is counted twice.",
-        "ar": "لا يتجمّع معنى الأرقام إلا إذا حُسب الشهر الثاني مرتين.",
+        "ar": "لا تتفق الأرقام إلا إذا حُسب الشهر الثاني مرتين.",
         "when_ar": "نستخدم add up حين نريد أن نقول إن الأرقام تتفق أو لا تتفق. الفعل لازم في هذا المعنى فلا يأخذ مفعولًا، والفاعل هو الأرقام نفسها: Nothing in the second table adds up.",
         "examples": [
             {

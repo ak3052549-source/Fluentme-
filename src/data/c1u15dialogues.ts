@@ -80,7 +80,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Talk the hour through before anyone writes anything down.",
-                "ar": "يناقش الطرفان الساعة بالتفصيل قبل أن يكتب أحد شيئًا."
+                "ar": "ناقش الساعة بالتفصيل قبل أن يكتب أحد شيئًا."
             },
             {
                 "who": "B",

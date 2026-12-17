@@ -40,3 +40,4 @@ another is the fault this whole file exists to prevent.
 | bind | يُلزِم | يُلزم | compel keeps يُلزم (no choice), bind is يُلزِم (an obligation laid on someone); the haraka carries the difference the unit teaches |
 | bind | compel | يُلزِم against يُلزم | both glosses are one word once stripped; compel keeps يُلزم (no choice), bind is يُلزِم (an obligation laid on someone) |
 | diverse | various | متنوّع against متنوع | the two read as one word once the diacritics are stripped, and both are right: various is of several kinds, diverse is of different kinds within one group. The word is kept and the pair is declared, because the alternative gloss was weaker Arabic. |
+| contributor | shareholder | مساهم | the reader's ruling: contributor is مساهم, not مشارك, which is the weaker word for it. shareholder keeps مساهم too, and the pair is declared because the two read as one word once stripped. |

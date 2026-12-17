@@ -468,7 +468,7 @@ export const C1U5_PATTERNS = [
         "frame": "scale back",
         "title_ar": "يصغّر خطة",
         "en": "They scaled back the launch to two cities.",
-        "ar": "صغّروا الإطلاق إلى مدينتين.",
+        "ar": "قلّصوا الإطلاق إلى مدينتين.",
         "when_ar": "نستخدم scale back حين تُصغَّر خطة أو مشروع. المفعول يأتي بعدها، والضمير بين الفعل والحرف: scaled it back.",
         "examples": [
             {

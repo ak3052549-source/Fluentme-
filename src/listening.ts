@@ -6,7 +6,7 @@ export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D261: [
-        { q: "In Listening 1, what does the manager say is part of the job and not a bonus?", options: ["Sensitivity to the client.", "The second meeting.", "The wording of the review.", "The three dates."], answer: 0, why: '"Sensitivity to the client is part of the job, so it belongs in the review."' },
+        { q: "In Listening 1, what does the HR officer say is part of the job and not a bonus?", options: ["Sensitivity to the client.", "The second meeting.", "The wording of the review.", "The three dates."], answer: 0, why: '"Sensitivity to the client is part of the job, so it belongs in the review."' },
     ],
     D262: [
         { q: "In Listening 2, what failed because nobody knew who owned the file?", options: ["The delegation.", "The review.", "The meeting.", "The proposal."], answer: 0, why: '"The delegation failed because nobody knew who owned the file."' },

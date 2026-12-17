@@ -380,7 +380,7 @@ export const C1U15 = [
         "pos": "فعل مركب",
         "sense": "discuss something in detail until it is clear",
         "ex_en": "Talk the hour through before anyone writes anything down.",
-        "ex_ar": "يناقش الطرفان الساعة بالتفصيل قبل أن يكتب أحد شيئًا.",
+        "ex_ar": "ناقش الساعة بالتفصيل قبل أن يكتب أحد شيئًا.",
         "section": "C1U15S5",
         "src": "c1-pool-selection"
     },

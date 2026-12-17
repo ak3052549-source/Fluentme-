@@ -75,7 +75,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "He is a contributor on two of the four reports.",
-                "ar": "هو مشارك في اثنين من التقارير الأربعة."
+                "ar": "هو مساهم في اثنين من التقارير الأربعة."
             },
             {
                 "who": "A",
@@ -105,7 +105,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Write it as it is: he was genuinely pleased for the other team.",
-                "ar": "اكتبها كما هي: فرح بصدق من أجل الفريق الآخر."
+                "ar": "اكتبيها كما هي: فرح بصدق للفريق الآخر."
             }
         ]
     },
@@ -193,8 +193,8 @@ export const C1U16_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Flag the missed deadline up now, while it can still be fixed.",
-                "ar": "ينبّه إلى الموعد الفائت الآن، وهو ما يزال قابلًا للإصلاح."
+                "en": "Flag the missed deadline up today, while it can still be fixed.",
+                "ar": "نبّهي إلى الموعد الفائت اليوم، وهو ما يزال قابلًا للإصلاح."
             },
             {
                 "who": "A",
@@ -293,7 +293,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "One more thing: the second team's coordinator asked to see it.",
-                "ar": "شيء آخر: منسّقة الفريق الثاني طلبت أن تراه."
+                "ar": "شيء آخر: منسّقة الفريق الثاني طلبت أن تراها."
             },
             {
                 "who": "A",
@@ -303,7 +303,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Then I will send hers on Tuesday and his on Monday.",
-                "ar": "إذن أرسلي صفحتها الثلاثاء وصفحته الاثنين."
+                "ar": "إذن سأرسل صفحتها الثلاثاء وصفحته الاثنين."
             },
             {
                 "who": "A",
@@ -323,7 +323,7 @@ export const C1U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I will send it tonight, and nothing goes out before you read it.",
-                "ar": "سأرسلها الليلة، ولا شيء يُرسل قبل أن تقرئيه."
+                "ar": "سأرسلها الليلة، ولا شيء يُرسل قبل أن تقرئيها."
             }
         ]
     }

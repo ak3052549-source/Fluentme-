@@ -465,7 +465,7 @@ export const C1U12_PATTERNS = [
         "frame": "opt out",
         "title_ar": "ينسحب",
         "en": "Participants may opt out at any time.",
-        "ar": "يمكن للمشاركين الانسحاب في أي وقت.",
+        "ar": "يمكن للمشاركين اختيار عدم المشاركة في أي وقت.",
         "when_ar": "نستخدم opt out حين يختار شخص ألّا يشارك أو أن يتوقف عن المشاركة. الفعل لازم فلا يأخذ مفعولًا، ويأتي of قبل ما ينسحب منه: opt out of the trial. ويمكن بناء الفعل للمجهول مع إبقاء of: the trial was opted out of.",
         "examples": [
             {

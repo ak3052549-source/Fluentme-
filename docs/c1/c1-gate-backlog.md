@@ -10,6 +10,7 @@ at a time makes the gate's history unreadable.
 | `tests/arabic_address_test.py` | red | 42 findings in units 1 to 12 |
 | `tests/exam_section_test.py` | red | 44 sections with no one-per-section word item in units 1 to 12 |
 | prompt/q coverage (not yet a test) | red | 150 items in units 10 to 13, 670 tree-wide |
+| `tests/imperative_match_test.py` | green tree-wide | found 6 on its first run: C1U16's three phrasal cards and C1U5, C1U6 and C1U14 printing one English line two ways in Arabic |
 | `tests/exercise_reuse_test.py` | green tree-wide | found 3 on its first run: C1U15 exercises 2 and 3, and C1U8 exercise 2, which no reader had seen |
 
 Until each is wired, every unit runs all four by hand before its commit.
