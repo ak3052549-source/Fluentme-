@@ -5,6 +5,21 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D219: [
+        { q: "In Listening 1, what does the objection say was never run?", options: ["Two of the four checks.", "Two of the four payments.", "The second review.", "The launch date."], answer: 0, why: "\"The objection is substantial: two of the four checks were never run.\"" },
+        { q: "What does the director say the objection has?", options: ["Merit.", "No evidence behind it.", "A cost the team cannot pay.", "A date attached to it."], answer: 0, why: "\"That is a fair point, and it has merit.\"" },
+        { q: "What does the director offer to do himself?", options: ["Undertake the review.", "Move the date to June.", "Escalate it to the board.", "Write the note."], answer: 0, why: "\"Then I will undertake the review myself.\"" },
+    ],
+    D220: [
+        { q: "In Listening 2, why does the reviewer say to hold off?", options: ["An escalation on Monday reads as a threat.", "The draft is not finished yet.", "The director is away until Thursday.", "The supplier has not answered."], answer: 0, why: "\"Hold off. An escalation on Monday reads as a threat.\"" },
+        { q: "What does the reviewer say the reader will actually read?", options: ["The file.", "The covering note.", "The second paragraph.", "The budget sheet."], answer: 0, why: "\"That is evident from the file, and the file is what they will read.\"" },
+        { q: "What does the writer refuse to give the board?", options: ["Certainty.", "A date.", "A second review.", "The numbers."], answer: 0, why: "\"I cannot give them certainty, only a date I can hold.\"" },
+    ],
+    D221: [
+        { q: "In Listening 3, what did the panel do with the objection?", options: ["It upheld it.", "It rejected it.", "It postponed it to March.", "It sent it back unsigned."], answer: 0, why: "\"The panel read the objection and voted to uphold it this morning.\"" },
+        { q: "What did the chair leave himself room to do?", options: ["Step back.", "Change the budget.", "Cancel the launch.", "Replace the panel."], answer: 0, why: "\"He did, and he left himself room, which is what I asked for.\"" },
+        { q: "What does the chair say the board should be given instead of certainty?", options: ["The precedent of two launches held on time.", "A written promise about the March launch date.", "A second review of the whole plan in March.", "A new date agreed with the panel this week."], answer: 0, why: "\"Then give them the precedent instead: two launches held on time.\"" },
+    ],
     D216: [
         { q: "In Listening 1, why do the two notes disagree about the decision?", options: ["One of them recorded what was expected rather than what was said.", "One of them was written the following week.", "One of them was written by the chair.", "One of them covered a different meeting."], answer: 0, why: "\"One of us wrote down what they expected rather than what was said.\"" },
         { q: "What does the chair do that one note leaves out?", options: ["He sets a date for the next meeting.", "He cancels the vote entirely.", "He asks for the budget to be rewritten.", "He leaves the room before the vote."], answer: 0, why: "\"Not only did he refuse to vote, he set a date for the next meeting.\"" },
@@ -2028,6 +2043,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D216: { a: 'زميلتك', b: 'زميلك' },
     D217: { a: 'المحرّرة المناوبة', b: 'المراسل' },
     D218: { a: 'طالبة في الحلقة', b: 'المحاضر' },
+    D219: { a: 'مديرة المشروع', b: 'المدير' },
+    D220: { a: 'كاتبة الاعتراض', b: 'المراجع' },
+    D221: { a: 'صاحبة الاعتراض', b: 'رئيس اللجنة' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

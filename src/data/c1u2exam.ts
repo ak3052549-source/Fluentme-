@@ -1,0 +1,182 @@
+// The 13-item unit exam for C1U2: 5 vocabulary, 3 grammar, 2 pattern, 3 listening.
+export const C1U2_EXAM = [
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The objection is ___ : two of the four checks were never run.",
+        "options": [
+            "substantial",
+            "timely",
+            "neutral",
+            "evident"
+        ],
+        "answer": 0,
+        "why": "Substantial means large in amount or importance.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "The ___ problem is the deadline, not the wording.",
+        "options": [
+            "underlying",
+            "substantial",
+            "neutral",
+            "prior"
+        ],
+        "answer": 0,
+        "why": "Underlying means real but not immediately obvious.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "Two missed payments cross the ___ for escalation.",
+        "options": [
+            "threshold",
+            "remedy",
+            "merit",
+            "precedent"
+        ],
+        "answer": 0,
+        "why": "A threshold is the level at which something starts to happen.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "I want to ___ an alternative before we vote.",
+        "options": [
+            "put forward",
+            "hold off",
+            "back down",
+            "tackle"
+        ],
+        "answer": 0,
+        "why": "Put forward means suggest an idea for others to consider.",
+        "asked": true
+    },
+    {
+        "kind": "word",
+        "en": true,
+        "prompt": "There is no ___ for the second payment yet.",
+        "options": [
+            "justification",
+            "assurance",
+            "certainty",
+            "precedent"
+        ],
+        "answer": 0,
+        "why": "A justification is a good reason for something.",
+        "asked": true
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence is correct?",
+        "options": [
+            "the delay might well cost us the june date.",
+            "the delay might well costs us the june date.",
+            "the delay might costs us the june date well.",
+            "the delay might well to cost us the june date."
+        ],
+        "answer": 0,
+        "why": "After might the verb takes no -s and no to."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence is correct?",
+        "options": [
+            "a smaller launch could arguably save the date.",
+            "a smaller launch could arguably saves the date.",
+            "a smaller launch could arguably saved the date.",
+            "a smaller launch could arguably to save the date."
+        ],
+        "answer": 0,
+        "why": "After could the verb stays in its base form."
+    },
+    {
+        "kind": "grammar",
+        "en": true,
+        "prompt": "Which sentence is correct?",
+        "options": [
+            "the board might well ask for a second review.",
+            "the board might well asks for a second review.",
+            "the board might asks for a second review well.",
+            "the board might well to ask for a second review."
+        ],
+        "answer": 0,
+        "why": "The adverb sits after the modal and the verb stays bare."
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "You suggested an alternative for the group to consider. Which sentence says this?",
+        "options": [
+            "I put forward an alternative.",
+            "I put forward it an alternative.",
+            "I put it an alternative forward.",
+            "I putted forward an alternative."
+        ],
+        "answer": 0,
+        "why": "Put forward takes the object after it, and the pronoun goes between put and forward.",
+        "target": "put forward"
+    },
+    {
+        "kind": "pattern",
+        "en": true,
+        "prompt": "The supplier stopped asking for the higher price after the review. Which sentence says this?",
+        "options": [
+            "The supplier stepped back after the review.",
+            "The supplier stepped the price back after the review.",
+            "The supplier was stepped back after the review.",
+            "The supplier stepped back the price after the review."
+        ],
+        "answer": 0,
+        "why": "Step back is intransitive: the person steps back, and nothing is stepped back.",
+        "target": "step back"
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 1, what does the objection say was never run?",
+        "options": [
+            "Two of the four checks.",
+            "Two of the four payments.",
+            "The second review.",
+            "The launch date."
+        ],
+        "answer": 0,
+        "why": "\"The objection is substantial: two of the four checks were never run.\"",
+        "listenIndex": 1
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 2, why does the reviewer say to hold off?",
+        "options": [
+            "An escalation on Monday reads as a threat.",
+            "The draft is not finished yet.",
+            "The director is away until Thursday morning.",
+            "The supplier has not answered."
+        ],
+        "answer": 0,
+        "why": "\"Hold off. An escalation on Monday reads as a threat.\"",
+        "listenIndex": 2
+    },
+    {
+        "kind": "listen",
+        "en": true,
+        "prompt": "In Listening 3, what does the chair say the board should be given instead of certainty?",
+        "options": [
+            "The precedent of two launches held on time.",
+            "A written promise about the March launch date.",
+            "A second review of the whole plan in March.",
+            "A new date agreed with the panel this week."
+        ],
+        "answer": 0,
+        "why": "\"Then give them the precedent instead: two launches held on time.\"",
+        "listenIndex": 3
+    }
+];
