@@ -401,7 +401,7 @@ export const C1U2 = [
         "id": "C1U2-34",
         "unit": "C1U2",
         "en": "prior",
-        "ar": "سابق لغيره",
+        "ar": "سابق",
         "pos": "صفة",
         "sense": "happening or existing before",
         "ex_en": "A prior objection was never answered, which is why this one is loud.",

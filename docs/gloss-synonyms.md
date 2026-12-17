@@ -14,6 +14,7 @@ whether the two English words mean the same thing to a learner.
 | someone | somebody | شخص ما | one word in two forms, no difference to teach. Ahmed ruled on 15 December that this pair stays as it is, both شخص ما |
 | sick | patient | مريض | one is the adjective and one the noun, so the tiles differ by part of speech |
 | quiet | calm | هادئ | both are the absence of noise or agitation, and the difference is register, not meaning |
+| prior | previous | سابق | one meaning with two English headwords: previous marks what came earlier in order, prior marks what came earlier in time or rank, and C1U2 teaches prior only in "a prior objection", where the two are interchangeable. Decided 17 December on the Arabic reader's finding, rather than forcing أسبق, which is comparative and unused there |
 
 ## Differentiated on 15 December, after Ahmed listened to them
 
