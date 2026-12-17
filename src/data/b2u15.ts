@@ -30,7 +30,7 @@ export const B2U15 = [
         "pos": "اسم",
         "sense": "one version of a device",
         "ex_en": "The second model is lighter, and its seal is worse.",
-        "ex_ar": "الطراز الثاني أخف، وحشوته أسوأ.",
+        "ex_ar": "النموذج الثاني أخف، وحشوته أسوأ.",
         "section": "B2U15S1",
         "src": "open-profile-selection"
     },
@@ -217,7 +217,7 @@ export const B2U15 = [
         "pos": "اسم",
         "sense": "a strong metal made from iron",
         "ex_en": "Steel costs twice as much and lasts four times as long.",
-        "ex_ar": "الصلب يكلّف الضعف ويبقى أربعة أضعاف.",
+        "ex_ar": "الفولاذ يكلّف الضعف ويبقى أربعة أضعاف.",
         "section": "B2U15S3",
         "src": "open-profile-selection"
     },

@@ -735,39 +735,39 @@
   "text": "the word is closure"
  },
  "B2U8S-1-sentence.mp3": {
-  "bytes": 52288,
-  "key": "fa0a7689ca6d7a8222ac09f0a4c1e560",
-  "sha256": "b1d15784bc1de4ca0d12aa1f554ce3f221dc76cc56678f89f6e0b4ca6bad8196",
+  "bytes": 52706,
+  "key": "2595e725dd5cd3c902e38f3073e59956",
+  "sha256": "3cc2b1a36b1dad5a236bf8d775a4437d78bb9b3f48b13980f5b7a1a29f973346",
   "slot": "sentence",
-  "text": "The arrangement is simple: one door in, one door out"
+  "text": "The arrangement is simple: one door in, one door out."
  },
  "B2U8S-10-sentence.mp3": {
-  "bytes": 47273,
-  "key": "78143529b1b614e99e306642a171d237",
-  "sha256": "a95ecc980ba995c589548d7c666b696639a232ed5590f17ab965f16d8755f6fc",
+  "bytes": 48109,
+  "key": "d5f1a61a11c716778041524fc78814b7",
+  "sha256": "5b17dfb77f6cc1a80163aa47a9b2fba5c95a66bbb0a205d8528d8bb88244989f",
   "slot": "sentence",
-  "text": "The hall's facilities include two kitchens and a lift"
+  "text": "The hall's facilities include two kitchens and a lift."
  },
  "B2U8S-11-sentence.mp3": {
-  "bytes": 53124,
-  "key": "2cf19650b931a800b56bc527c27e78ab",
-  "sha256": "bdde8994df2308ff0c1b24e5596d11b4164fc0098fba94e5495ebb190ac412d9",
+  "bytes": 53542,
+  "key": "71ddeb9d6c2769bd709c4855798ffe32",
+  "sha256": "b9e318ff75c5da2ab2e4c0d2b47c09a8a7a240707d79102cc88d61fa5b387d7b",
   "slot": "sentence",
-  "text": "The technical check is at four, two hours before the doors"
+  "text": "The technical check is at four, two hours before the doors."
  },
  "B2U8S-12-sentence.mp3": {
-  "bytes": 53960,
-  "key": "5cfec56f54ae6036e49d43f709f5d5a6",
-  "sha256": "6133c3580894786aea7127bed7e46a48d8cb3a28bbe597eb6ec197b5b5538222",
+  "bytes": 52288,
+  "key": "606899e3cc7e123fb824ec5aa4c7d5d1",
+  "sha256": "a482f4696d31130762812c5b060751ace9d9fe7fa225ff9f8636f7585a260ed1",
   "slot": "sentence",
-  "text": "The lighting is too bright for the film, so we lower it at eight"
+  "text": "The lighting is too bright for the film, so we lower it at eight."
  },
  "B2U8S-13-sentence.mp3": {
   "bytes": 49781,
-  "key": "9ea810615f6aa7595e7a9331d9000c69",
-  "sha256": "0a94a7852c711069887ea4ea2770ff6e970d0c059aed521237ae0cac128f28ef",
+  "key": "e1c113e0e0aba94dfa40a11de156d41c",
+  "sha256": "fdc642f3f72043002e55a549641119a150495a631d3fdf8c20ac3cc7dfe1d92c",
   "slot": "sentence",
-  "text": "Hand the microphone to whoever asks the second question"
+  "text": "Hand the microphone to whoever asks the second question."
  },
  "B2U8S-14-sentence.mp3": {
   "bytes": 53124,
@@ -777,67 +777,67 @@
   "text": "The amplifier hums when the lights are on the same circuit."
  },
  "B2U8S-15-sentence.mp3": {
-  "bytes": 38078,
-  "key": "d1b289487e1209a06d41bdd0661a3ec2",
-  "sha256": "5a5a0c98302d11904c8abe49c6b27ae1bb8e9a74745871259836ca08732b1dd8",
+  "bytes": 36406,
+  "key": "b74867e1af821f922b0209948de72278",
+  "sha256": "1222cf0debb3ddb2eb461f973623b51d61bd1ec41aaaa035b9f0adf252ede9b3",
   "slot": "sentence",
-  "text": "We screen the short film at half past seven"
+  "text": "We screen the short film at half past seven."
  },
  "B2U8S-16-sentence.mp3": {
-  "bytes": 39332,
-  "key": "da3556dc9daa05ab5fe3fc94e446d09c",
-  "sha256": "bcbf2b504c4017722500a45ead9513492019fa036432a5bb61dcfef49862fb9c",
+  "bytes": 40168,
+  "key": "29dfee804586678ecf30f79191d9c48c",
+  "sha256": "01536e08aeb562208bbfc621b58ac83f35f4ac70167d53ae92af487bd09d3975",
   "slot": "sentence",
-  "text": "Two students usher the guests to the front rows"
+  "text": "Two students usher the guests to the front rows."
  },
  "B2U8S-17-sentence.mp3": {
-  "bytes": 47691,
-  "key": "9fd6095960acb17dd3cc234a177f5270",
-  "sha256": "fa6329efecb252f2373fefc5c3c193aa11d4a5b7606e9f63bfbeb32712a71f45",
+  "bytes": 46019,
+  "key": "42d1249181297b9490ffac8bd2e40fe9",
+  "sha256": "836db160f9c48d8f66654efc508bcd50d4f6ede154d8846525b36e46ad68e6cb",
   "slot": "sentence",
-  "text": "Put the handout on every seat before the doors open"
+  "text": "Put the handout on every seat before the doors open."
  },
  "B2U8S-18-sentence.mp3": {
-  "bytes": 42675,
-  "key": "7a21968e9da4a5b11046d6e4fba8bea0",
-  "sha256": "304d19ed4586f1fbc5e1a3d56bc3dc2a6081ee4c68252146bf6e09d0fc6b411b",
+  "bytes": 44347,
+  "key": "348a2f690837f835fdeb283111fddb31",
+  "sha256": "c6812b6555795f27a74345ec3560929d2f1ca14a262680208f7a1edb306f00ec",
   "slot": "sentence",
-  "text": "The leaflet about next month's event is at the door"
+  "text": "The leaflet about next month's event is at the door."
  },
  "B2U8S-19-sentence.mp3": {
-  "bytes": 38914,
-  "key": "e724062b30e7a18d56be6443c25bef06",
-  "sha256": "054d68fa46d5549640ef96f5e4233ea1a0bed8c499f1b7eb3860ddf70f829e78",
+  "bytes": 39332,
+  "key": "3a14fb8b2d9193da67825c2507179de9",
+  "sha256": "420505a36d404a85d1c47d2efb8c86cab5122b75f862545bc9b2623202a52a03",
   "slot": "sentence",
-  "text": "We display the sponsors' names above the stage"
+  "text": "We display the sponsors' names above the stage."
  },
  "B2U8S-2-sentence.mp3": {
-  "bytes": 58140,
-  "key": "5ae48f30aefa9086214df729b840ca50",
-  "sha256": "42dff80fcf69236fffee987ff96d56b8b408b4db2baed04f52c8619ea1cf87ae",
+  "bytes": 59394,
+  "key": "4eb54f5ae8a387bfa3310c4d63245611",
+  "sha256": "dcc75b578c020f71c0713ebc66e5dcdfd2369d578cfb8100d15f0eb81ca73117",
   "slot": "sentence",
-  "text": "The invitation says seven, but the doors open at six thirty"
+  "text": "The invitation says seven, but the doors open at six thirty."
  },
  "B2U8S-20-sentence.mp3": {
-  "bytes": 41839,
-  "key": "0e33b5a75cef1246dc2e908ad82c628f",
-  "sha256": "75a16a53c9aba00ff363d61fcee9bf9678d0de43634628ec3116833d951b9b48",
+  "bytes": 42257,
+  "key": "6a9b3495a45fbec486ccab3fb3619298",
+  "sha256": "919bce3f1eb11db7f07ddb1fcb7edbb55451bd0e78e89e455f0a8bd960c83180",
   "slot": "sentence",
-  "text": "Refreshments are in the back room, not in the hall"
+  "text": "Refreshments are in the back room, not in the hall."
  },
  "B2U8S-21-sentence.mp3": {
   "bytes": 47273,
-  "key": "9affa5e38e10269fbaf35fe69548f7e2",
-  "sha256": "401a75e9300aee478812a8189029325fbb844fb75a44eca286de72c443eeb581",
+  "key": "be6180765cedb88fa8ee72f328f8967c",
+  "sha256": "6f23e85622f264617b820366763972374fdab7409494f8e967b05c620e28086c",
   "slot": "sentence",
-  "text": "Security counts the room twice before the opening"
+  "text": "Security counts the room twice before the opening."
  },
  "B2U8S-22-sentence.mp3": {
-  "bytes": 35570,
-  "key": "f5e4a8750888d27098372ea08a6c8e09",
-  "sha256": "1f957ec0ce079652296a9ca7b3e1d56b9b14c482c47fab2814251e7e73e5f7c9",
+  "bytes": 38078,
+  "key": "9866132f90bfbf3fe079d44a775fca04",
+  "sha256": "46031e51c2a14ca0e8b7dcc6654a08f05a3a2130679e0d04da4d0b8ed8c841e6",
   "slot": "sentence",
-  "text": "The applause lasted longer than the speech"
+  "text": "The applause lasted longer than the speech."
  },
  "B2U8S-23-sentence.mp3": {
   "bytes": 56886,
@@ -848,135 +848,135 @@
  },
  "B2U8S-24-sentence.mp3": {
   "bytes": 56468,
-  "key": "316b471daf94150adfaa926f2d86d7c4",
-  "sha256": "04979f3df06bf9ddf5c460638df8ae445a7f64af665c9b6144c4bff94cfbc31f",
+  "key": "e8d748f6f9d0cc50a5c9b66aaf8192db",
+  "sha256": "746b1531b572adcc7f5542d2badac77e42ea9ddd0901df703189d43ef23f8a8e",
   "slot": "sentence",
-  "text": "The supervisor decides when the doors open, not the speakers"
+  "text": "The supervisor decides when the doors open, not the speakers."
  },
  "B2U8S-25-sentence.mp3": {
-  "bytes": 41839,
-  "key": "2d01b6389ddf5d40df4091f79397f4a8",
-  "sha256": "04bc57715c1efca2080e7b1849f78bd2a9da767833018cc5f9e69c9144e17575",
+  "bytes": 42257,
+  "key": "2a9b2f810a21fc255c2c6521ffbaf001",
+  "sha256": "c021eb5c834fe4a8349307b40978258a2b843ecb6b1d395c2bbc1356001f9b4b",
   "slot": "sentence",
-  "text": "The brief note on the door says the hall is full"
+  "text": "The brief note on the door says the hall is full."
  },
  "B2U8S-26-sentence.mp3": {
   "bytes": 43093,
-  "key": "ee15f7e41ac1a66c84dbbe45b69db357",
-  "sha256": "84e1c025a8307b6b4d62ee5d5e61a7b5f756846665bacff4630f2c1926fde920",
+  "key": "b6a86c5dd94190ea723c622b08bce716",
+  "sha256": "63d1c8b8d65629af11758d1ed68f77ea0f112489289d4e5d2946cf6e53a06268",
   "slot": "sentence",
-  "text": "The grant paid for the lighting and the amplifier"
+  "text": "The grant paid for the lighting and the amplifier."
  },
  "B2U8S-27-sentence.mp3": {
-  "bytes": 38496,
-  "key": "5748d3d0315f7827a5bcfdc03f79118e",
-  "sha256": "c87bad2896efcc159d9d48b4f752c1c95e03aaa54e0a95b8d551e708ddf84ff5",
+  "bytes": 41839,
+  "key": "64738d1e826dcc052f0aba39f9411518",
+  "sha256": "f92955f2ef4823820628da8ca4a9f6b075f1571a34a5e1f8b15e7d60844f1441",
   "slot": "sentence",
-  "text": "The council permits two hundred people in this hall"
+  "text": "The permit allows two hundred people in this hall."
  },
  "B2U8S-28-sentence.mp3": {
   "bytes": 53124,
-  "key": "7f8fae2b2b704f9a1646c8e6eecc802b",
-  "sha256": "f8e30af0fdf4e674bc148d6d7e5cfdf8e437d61a9beb063068a7b07a002ce1cb",
+  "key": "92959a1c138d0c70d4fe6aef3c839bc7",
+  "sha256": "c5091967c52109661b195b2de5ade4216b5b16ff745d4eb327cfe139a69c8dfd",
   "slot": "sentence",
-  "text": "Safety comes before the programme: two exits stay clear"
+  "text": "Safety comes before the programme: two exits stay clear."
  },
  "B2U8S-29-sentence.mp3": {
   "bytes": 53124,
-  "key": "633a73d4b223cd77b1ca354296cf9825",
-  "sha256": "0a77186a69cdd23c8b7345431570bc6a70c5a5c85d5be7e41d3b639527a6b398",
+  "key": "7884aff82e79e3cdf4d4ad43aba1ed7c",
+  "sha256": "68303bca91b6d73ca941a0cfc53abf5c3f95125d9d483846fd12059d2ba3cc8d",
   "slot": "sentence",
-  "text": "The interval is twenty minutes, and the film starts after it"
+  "text": "The interval is twenty minutes, and the film starts after it."
  },
  "B2U8S-3-sentence.mp3": {
   "bytes": 62319,
-  "key": "f4a8e80519fc0cd196659c629fa6299a",
-  "sha256": "34845b5839737e20a779228dd0f9e15f89c03fd626a3c8ba7e8e407432ed0073",
+  "key": "82caf5365f1bcfd81b3cd70cb61c2df9",
+  "sha256": "b4b72cf47e951e38cd35af496de176948b6b7421fc18b26abcca5e18b5297ecb",
   "slot": "sentence",
-  "text": "The hall's capacity is two hundred, and we have sold two hundred and ten"
+  "text": "The hall's capacity is two hundred, and we have sold two hundred and ten."
  },
  "B2U8S-30-sentence.mp3": {
-  "bytes": 42257,
-  "key": "309a10dafafc2f9c6daea5b04e7aac39",
-  "sha256": "d2b087d1e5cb35586585ce8bcae0ee58fbfce6159681307b18ffd715093daa61",
+  "bytes": 42675,
+  "key": "4e4e04ba19b025f22564e6cd841ab4f9",
+  "sha256": "1e3c7bf0145e7dc90fc4fb092bb3ada38cdaac05c1cd69ad070855b4d2b940f3",
   "slot": "sentence",
-  "text": "The catering arrives at five and leaves at ten"
+  "text": "The catering arrives at five and leaves at ten."
  },
  "B2U8S-31-sentence.mp3": {
-  "bytes": 36406,
-  "key": "a56a162afa1c1633400c854d5f349648",
-  "sha256": "e487b044ca2c5e7bd36a654aeef3b445fc5883920e34c08ee0f48f669f54b90d",
+  "bytes": 37242,
+  "key": "841e28356b05a82cf2833bbf78d0ac5b",
+  "sha256": "cc609eb18238212f503c8947fd0b1a6a20a728d3cb4665efb7d7f3fa4cf52758",
   "slot": "sentence",
-  "text": "The banner slides down if the rope is loose"
+  "text": "The banner slides down if the rope is loose."
  },
  "B2U8S-32-sentence.mp3": {
-  "bytes": 41839,
-  "key": "ece54626846a91f0a7740df5114a881f",
-  "sha256": "b073ba2ac13005334a99f567fed876f81d1482221e56f7465ef542af72500df4",
+  "bytes": 43093,
+  "key": "7ea4c9b5915718beebf18e87db5c66ff",
+  "sha256": "a9866a8499ba6304eb4a5350fda69afc49dbce97cb9474bbc7cb55885a2a0c23",
   "slot": "sentence",
-  "text": "The book stall is in the corridor, not in the hall"
+  "text": "The book stall is in the corridor, not in the hall."
  },
  "B2U8S-33-sentence.mp3": {
-  "bytes": 38914,
-  "key": "72a1efabcb81981402b3ffe77354af1f",
-  "sha256": "cf9c7b46c8682276a457bce2c0902711f7747a7aaba99fd7882d9c28f86a5d58",
+  "bytes": 38496,
+  "key": "4c84df2cdc73e91cc06864a7243f4141",
+  "sha256": "cde02991e54dc138fb230550907e723714a4529aa5ec0c2ca6eba31284615bcf",
   "slot": "sentence",
-  "text": "We kick off at seven with two short speeches"
+  "text": "We kick off at seven with two short speeches."
  },
  "B2U8S-34-sentence.mp3": {
-  "bytes": 48109,
-  "key": "cfee591099dfcf82bd5a17d224ba3f4b",
-  "sha256": "cd1c19f67ce5756cf2a5e4719d3a46bd0cf1485115a08a3d012473589cfd68db",
+  "bytes": 50617,
+  "key": "2b2aceac750d664ab2d33bd7522e9881",
+  "sha256": "935bd521e1fff9bdfc541c568ba38321b5b11ed22b1bc2ff8524fa2a3d310495",
   "slot": "sentence",
-  "text": "The outdoor part goes ahead only if the rain stops"
+  "text": "The outdoor part goes ahead only if the rain stops."
  },
  "B2U8S-35-sentence.mp3": {
-  "bytes": 42675,
-  "key": "b0d3ea2619f93600326f36305f2739bb",
-  "sha256": "28541d7d5daea4a2ee43c79987bb0b35c5b23fbcaeba6fd3fbbdfe9bc4d2af68",
+  "bytes": 43093,
+  "key": "bf8cf81572b1c8a86704e71d70157534",
+  "sha256": "5a6ff961ea0206a3d43a3d43f6efdb691fc4927ccaf7e67c04f03c0474624460",
   "slot": "sentence",
-  "text": "I will wrap up at nine and thank the volunteers"
+  "text": "I will wrap up at nine and thank the volunteers."
  },
  "B2U8S-4-sentence.mp3": {
-  "bytes": 33480,
-  "key": "9ab9990e03bc59f801f1f145dd6cb2bc",
-  "sha256": "71af282b2a088b351ef3d53b101938845c64cdca24a8a3b74fdc29b4e67c9063",
+  "bytes": 35152,
+  "key": "cc13591a32478bb96f14c954b5d48db3",
+  "sha256": "606fe44e8dd322f499e20461811375d94cd0689cbeeb8ccb7c9d4dde61fdb4b5",
   "slot": "sentence",
-  "text": "Entry is free for students with a card"
+  "text": "Entry is free for students with a card."
  },
  "B2U8S-5-sentence.mp3": {
   "bytes": 52706,
-  "key": "f43da7f7431995a53f89906230d493fb",
-  "sha256": "23b24ac651514ac9e4ecc4d12e92fed65933bc24ce4cd2a2e8c2902f0ab808a3",
+  "key": "22103750615f2a1fe7b86e4b22f97134",
+  "sha256": "9ff3c1a141e125e5feca8d5090834ed1b3efdebf50ae44c00e3fb7cdf2c3b32a",
   "slot": "sentence",
-  "text": "The opening is at seven sharp, with two short speeches"
+  "text": "The opening is at seven sharp, with two short speeches."
  },
  "B2U8S-6-sentence.mp3": {
-  "bytes": 48527,
-  "key": "d3453012d26397b0f622a5e6a1dfdc2d",
-  "sha256": "abd74bd00eaa8cb5f85d6b7bc82fcdf23f1b3d041c0c3d3f64e97b2c925da836",
+  "bytes": 47691,
+  "key": "585b82f309f6c53656b5035f0d5ca197",
+  "sha256": "a2f42c7ddbee161d1772cc99bac32247e00bd9ad0d3c5d3ddf784762141701ba",
   "slot": "sentence",
-  "text": "The second session is the panel, and it lasts an hour"
+  "text": "The second session is the panel, and it lasts an hour."
  },
  "B2U8S-7-sentence.mp3": {
-  "bytes": 35570,
-  "key": "7a6ad6eb40cdce6dc91d6798c7dc301e",
-  "sha256": "2c5e77ef8a1a93fa963a609d0ad22fe1c5d3972436bac72d9e15e10e5f30474f",
+  "bytes": 36824,
+  "key": "bce8c0d595f9c5dd63978b854db0dd2a",
+  "sha256": "b1f7fc87980da0bd2d751bd186f7e963343d108ff1b2760a4eab4f1f6b59f47d",
   "slot": "sentence",
-  "text": "Your name is on the register at the door"
+  "text": "Your name is on the register at the door."
  },
  "B2U8S-8-sentence.mp3": {
   "bytes": 52706,
-  "key": "0934df36260faf80d58f5daa256a3d2a",
-  "sha256": "3b58355bf43c81d576fc00069de8bf7df694ea7dd14b2887a2b02b8d5e7b4e7f",
+  "key": "154fdd272f79e05b718dbe391467101d",
+  "sha256": "08baaf0aa5bce9501b0855acce7706c9b0e3b15257396d376778de77c232504e",
   "slot": "sentence",
-  "text": "The morning workshop needs thirty chairs and one long table"
+  "text": "The morning workshop needs thirty chairs and one long table."
  },
  "B2U8S-9-sentence.mp3": {
-  "bytes": 62319,
-  "key": "c3d378fef27431393b081a7ae6980941",
-  "sha256": "c84195bb701e0bcbc4d6157e4ce1ab7bf49a4bf23e8c15fb92b7de6977a1599b",
+  "bytes": 67335,
+  "key": "5394d606f803bf83569a6e4a30118cd2",
+  "sha256": "2a43a3bcf38a15470a4c11071196d6339cd35937455162458591730eca75ad02",
   "slot": "sentence",
-  "text": "The closure of the road starts at six, so tell the guests to come from the north"
+  "text": "The closure of the road starts at six, so tell the guests to come from the north."
  }
 }

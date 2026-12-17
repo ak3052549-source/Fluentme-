@@ -239,7 +239,7 @@ export const B2U26 = [
         "pos": "ظرف",
         "sense": "the word that puts one choice above another",
         "ex_en": "I would rather stay in than stand in a queue for a table.",
-        "ex_ar": "بالأحرى أن أبقى في البيت على أن أقف في طابور من أجل طاولة.",
+        "ex_ar": "أفضّل أن أبقى في البيت على أن أقف في طابور من أجل طاولة.",
         "section": "B2U26S4",
         "src": "open-profile-selection"
     },

@@ -756,255 +756,255 @@
   "text": "the word is flaw"
  },
  "B2U15S-1-sentence.mp3": {
-  "bytes": 45601,
-  "key": "d0547f06d61ffa8aaa888e42a2db4fa8",
-  "sha256": "837e8e7f3bf11ce0009ee98d6cceb45d33b374d17aa5ccb84e49f5ee843f647c",
+  "bytes": 46019,
+  "key": "6833d4040fe2630b606c227182591ede",
+  "sha256": "2ddc12e00195210e3b870b3644eb110680d164a5f0f48dd2b0a36bbb3712c644",
   "slot": "sentence",
-  "text": "The assembly took two hours and came apart in one"
+  "text": "The assembly took two hours and came apart in one."
  },
  "B2U15S-10-sentence.mp3": {
-  "bytes": 45601,
-  "key": "b7fdba8cb76d24750c066e3086f3643d",
-  "sha256": "6b1c1cef5209a4796654bd1c9dda51d76b227b3c4d820d59e35310abfd51bc6e",
+  "bytes": 49363,
+  "key": "612d2ef0c3149a703dc768d0012dd138",
+  "sha256": "96a3e84aec107eb64d375370e9f7e275e08944869c51d97efcd2cd77d80f4728",
   "slot": "sentence",
-  "text": "The damage is at the corner, where the box hits the floor"
+  "text": "The damage is at the corner, where the box hits the floor."
  },
  "B2U15S-11-sentence.mp3": {
-  "bytes": 37242,
-  "key": "49ff0a2afa6ecd7b37a0b373ae207784",
-  "sha256": "cf3823cfb60e5a27ac7831a5486391162653cd4e4bdb3b3d088fa0f5d36ed610",
+  "bytes": 38914,
+  "key": "6286e5c15655acc51871855757a13c7b",
+  "sha256": "3ed9eb04ac85ec399198e793faa83dcd609d22bd086ee4537d0eca771da13bb5",
   "slot": "sentence",
-  "text": "There is a bend in the frame after one drop"
+  "text": "There is a bend in the frame after one drop."
  },
  "B2U15S-12-sentence.mp3": {
-  "bytes": 40168,
-  "key": "f73ec6cd19380811caf8ecb0719fdf10",
-  "sha256": "712a650292fcb7a6213b3c53d08796b7a2c5d77587cf1aa82bbfc2e12a0bc5c0",
+  "bytes": 41839,
+  "key": "07b47bf53f7abd9f3b25460c1eb21784",
+  "sha256": "95c21bbcd952cdae162be5f955bd886163b5bb7e6c35c9f141ac9192fe43a872",
   "slot": "sentence",
-  "text": "A small twist in the bracket makes the lid stick"
+  "text": "A small twist in the bracket makes the lid stick."
  },
  "B2U15S-13-sentence.mp3": {
-  "bytes": 43929,
-  "key": "820fde4159c89881ddc843e4372b4eb3",
-  "sha256": "c54e301ddd898b498f42661ffd6e20c4618160d3f73f530258269c038050603a",
+  "bytes": 44765,
+  "key": "70a51faa46d6e6385f1e4742f47cedef",
+  "sha256": "5c7c5d8660ae9a756a3315e97cb83a86c345f54c53dfff41aba525f983d0d22f",
   "slot": "sentence",
-  "text": "The seal is fine in the lab and useless in the heat"
+  "text": "The seal is fine in the lab and useless in the heat."
  },
  "B2U15S-14-sentence.mp3": {
-  "bytes": 41422,
-  "key": "b58b522905450c5f254e4023e7e33d18",
-  "sha256": "a5b6e5a2aafe731492c9eff10639db2ecd1b6d3580d02aeffeff11cd602bcad9",
+  "bytes": 41839,
+  "key": "bf9fdd4bd98d64bfb88d78108b9a390c",
+  "sha256": "74a8e6c3829fe667e45ea92e8433634afd88f0247d4200db0fc63d7e9372ed58",
   "slot": "sentence",
-  "text": "Tighten the bolts by hand, not with the drill"
+  "text": "Tighten the bolts by hand, not with the drill."
  },
  "B2U15S-15-sentence.mp3": {
   "bytes": 55214,
-  "key": "80cf5e640f8f44369b7a895c2c815be4",
-  "sha256": "dbf9ff5f66cdaf12f22f306483d2523878853d374d22d6e270d7da9194bb0c68",
+  "key": "de2cf0af760acf1f4c1d7dd904d4bd71",
+  "sha256": "7d37aa35449dceda3df776f19fdb784c8856514d4c49fae80e0b55a5453d74fb",
   "slot": "sentence",
-  "text": "One bolt was missing, and nobody noticed until the trial"
+  "text": "One bolt was missing, and nobody noticed until the trial."
  },
  "B2U15S-16-sentence.mp3": {
-  "bytes": 49363,
-  "key": "57814b890d75769bda82cd2d9c6a09fc",
-  "sha256": "e1aa6ec62ec67bfd498c13e1637d1c0a8d739787b98596ab870361a70e0a2c55",
+  "bytes": 50199,
+  "key": "d03d44206aa3dad546957d5b451255dc",
+  "sha256": "e0c4b8f7e9f720a0354b59944be972cbcc3b56ab4752588355cabc3c4500753a",
   "slot": "sentence",
-  "text": "Screw the panel on last, after the cable is inside"
+  "text": "Screw the panel on last, after the cable is inside."
  },
  "B2U15S-17-sentence.mp3": {
   "bytes": 49363,
-  "key": "2cea84ba1ac5bb0b06d0e8f4365374fb",
-  "sha256": "a2fe59bcda8e4a3415c09e2085d4f6111a1f14a4a465fe78fb66d2fa4a5b2ea8",
+  "key": "7263dcf4612403be48239520feb9a8da",
+  "sha256": "24f1ab694ba17349adf2a78757dd141f5fad912ecaabee78aaf25d8462831e06",
   "slot": "sentence",
-  "text": "A hammer is the wrong tool here, and the dent proves it"
+  "text": "A hammer is the wrong tool here, and the dent proves it."
  },
  "B2U15S-18-sentence.mp3": {
-  "bytes": 49781,
-  "key": "df6b21a86c8296f5fa6a8641f0df9a11",
-  "sha256": "2e9d6ba51ff84fe89bea8b6d03646a4b0ea8482fec5b08a106c7a4861566a0f5",
+  "bytes": 50617,
+  "key": "ec6f3fd1f2d428bb1c9aa8b6c74963cf",
+  "sha256": "cee00ec24b28c8727be35103951125f70a323c9f2f24ebad2c8e8074a67945e3",
   "slot": "sentence",
-  "text": "We cast the bracket in one piece, so it cannot come loose"
+  "text": "We cast the bracket in one piece, so it cannot come loose."
  },
  "B2U15S-19-sentence.mp3": {
-  "bytes": 36406,
-  "key": "abfaa87fded69814032bfaec52bc2c87",
-  "sha256": "22a4a404f217c38d6f3f49d3133e292f21dcf92d527b418bddcfe354e20d6234",
+  "bytes": 37660,
+  "key": "7bb2267e928df009aa22f2ec51f7b4e1",
+  "sha256": "7f18ea9c6a4c68af949456533658229865c5894b01ee6c7ed1e66ea45bd18658",
   "slot": "sentence",
-  "text": "Plastic is cheaper and cracks in the cold"
+  "text": "Plastic is cheaper and cracks in the cold."
  },
  "B2U15S-2-sentence.mp3": {
-  "bytes": 53960,
-  "key": "01826d4716d3e495529481f9e8fa351a",
-  "sha256": "8df3b3f017fa3baa7545e1add6a267b6f7c8cc32abd0a1be74074141e5f6c8c6",
+  "bytes": 55632,
+  "key": "13f19413f92be7ce698e4f7c1d174478",
+  "sha256": "aeabf9f66a6ffae22e72f5f3929e186ddaa3029c723afd13a9ba8a2fd145cddc",
   "slot": "sentence",
-  "text": "One component failed, and it is the cheapest one in the box"
+  "text": "One component failed, and it is the cheapest one in the box."
  },
  "B2U15S-20-sentence.mp3": {
-  "bytes": 54796,
-  "key": "04afb4e7584f6f97a7223689b7844595",
-  "sha256": "ea12cab4998f2990fc30945afa4a988917b96165c854d456e149e355abbd93a8",
+  "bytes": 54378,
+  "key": "e7ec88af02b3f2dbd5f427e5bcdf6d67",
+  "sha256": "f43ace4ef35bba2a5f486af1f3856daa962c60c9c5ef249ddb15e4761348221e",
   "slot": "sentence",
-  "text": "Steel costs twice as much and lasts four times as long"
+  "text": "Steel costs twice as much and lasts four times as long."
  },
  "B2U15S-21-sentence.mp3": {
-  "bytes": 42675,
-  "key": "f12c1525e4cbf5b527e81af5e0ecccd5",
-  "sha256": "56d40e587f25bc9ef087eb4b0ef7d4f1f90e8967b652898cc8f22f390940e970",
+  "bytes": 43929,
+  "key": "74bd2df1566702368e657f9302feb6cb",
+  "sha256": "c75e893091a62c0d93328dcfaa9a7773b00d983fd16063575749af4196768f94",
   "slot": "sentence",
-  "text": "The rubber under the base is what stops it sliding"
+  "text": "The rubber under the base is what stops it sliding."
  },
  "B2U15S-22-sentence.mp3": {
-  "bytes": 49781,
-  "key": "6c9caa75271501ed30f56a706abc8e1b",
-  "sha256": "9c44f4b1d6065784a6284891bb2b1bed23103c72df4ba33bb23ee05fd23822fe",
+  "bytes": 50617,
+  "key": "09c3c12ed0bb4a18ac4a2d8c444001b4",
+  "sha256": "5befa7ad5fcf2c535f2c9a07048b20018b1b376561920e6a3e4fa5ee1c46cf41",
   "slot": "sentence",
-  "text": "The engine is fine; the problem is the mount under it"
+  "text": "The engine is fine; the problem is the mount under it."
  },
  "B2U15S-23-sentence.mp3": {
-  "bytes": 37242,
-  "key": "3c93a25f3f2703a40804f529bb3d48ce",
-  "sha256": "f01f93870b7bc39e4ccdf735261b68893ea43f6810499b065a10a5a47dcca8de",
+  "bytes": 38078,
+  "key": "e7cfb17d5c6e3b5a4952abcdc080bd62",
+  "sha256": "ca5ae8a8e14e7652da5527024f2f34a0c5d21fd08c92d7140ab035a5415d06bf",
   "slot": "sentence",
-  "text": "The motor turns at half the speed we asked for"
+  "text": "The motor turns at half the speed we asked for."
  },
  "B2U15S-24-sentence.mp3": {
-  "bytes": 48109,
-  "key": "6f9dd4ba464f24a72e8d8c6d16864bd3",
-  "sha256": "fc5f2945f3031dd9dd8aa2d80b0ff7f28be7542c80782f7d3c60ea2a9ba4def3",
+  "bytes": 49363,
+  "key": "69207a26085a2590c23b5e4c5a9d0e6b",
+  "sha256": "3f8772b107b0f7b128d944b26f65732e06930d8b5ea272d3c5e16c78eac0a7f2",
   "slot": "sentence",
-  "text": "One gear is plastic, and that is the one that strips"
+  "text": "One gear is plastic, and that is the one that strips."
  },
  "B2U15S-25-sentence.mp3": {
   "bytes": 37660,
-  "key": "f27a82d23063d8c5274725c0f33f1317",
-  "sha256": "ed0f39298d033d3f2bd713b2b1477eceedcf11a0a9da0dc11be37f937bf6a4c1",
+  "key": "0c208e2d77e9e4b8e8cdf7b412bcb250",
+  "sha256": "bbbfc25217a8c7bc32927ba3593c290359a8c94da68b213b60926c2460d2391e",
   "slot": "sentence",
-  "text": "The cable is too short for the bench we use"
+  "text": "The cable is too short for the bench we use."
  },
  "B2U15S-26-sentence.mp3": {
-  "bytes": 52288,
-  "key": "f02e405438013c88cdc167e483528dc8",
-  "sha256": "c438b7ed1402d66f2681a848596e7ea2ac480e06101dd78bf2ebd4989f1fa29c",
+  "bytes": 51453,
+  "key": "f2ed2c387766454506be9ee332acacad",
+  "sha256": "75d8e92210883cc8b9294b22f821deb6bce20f4a0f06b6b7cc4d02a915b1bf77",
   "slot": "sentence",
-  "text": "A loose wire explains the second fault, not the first"
+  "text": "A loose wire explains the second fault, not the first."
  },
  "B2U15S-27-sentence.mp3": {
-  "bytes": 51871,
-  "key": "a9ce68850df8455875bbf70bdbc8ebbe",
-  "sha256": "f719ef7eb1402ab45cabafa14c7cb3e2e0034654df9d987825a75c183c49e6b5",
+  "bytes": 51035,
+  "key": "e0598674c52a1796870a9c97a661b9b9",
+  "sha256": "2789d2d8db466773054eb3c072b530926204c833c28820f7da2e251e9319dfa5",
   "slot": "sentence",
-  "text": "The pump is noisy at the start and quiet after a minute"
+  "text": "The pump is noisy at the start and quiet after a minute."
  },
  "B2U15S-28-sentence.mp3": {
-  "bytes": 53542,
-  "key": "e207d75cf831350d05d2494c45378e37",
-  "sha256": "703231835bd6758647354d4b7aabcf643014789def9ded16e28372398981d847",
+  "bytes": 53124,
+  "key": "c26898ec3907967992915e0467e50645",
+  "sha256": "67fab76f742516c7d2a50dbf90f950fb83cadc3ef93f875b03b1457189a0b4ab",
   "slot": "sentence",
-  "text": "We modify the bracket and keep everything else as it is"
+  "text": "We modify the bracket and keep everything else as it is."
  },
  "B2U15S-29-sentence.mp3": {
-  "bytes": 42675,
-  "key": "ab32de95c94a22288402fe45b3b3f6b9",
-  "sha256": "dd9a1d5fb2f4002da6b74aa776ebf8d1e70f5e087387116561c4effebc1cd5ed",
+  "bytes": 43093,
+  "key": "461ee9ae8462cc5eaf65327f490c0281",
+  "sha256": "08560c507d56c6aafe5f374251a464393cb1e756cce2763a925a7546d8876add",
   "slot": "sentence",
-  "text": "They upgrade the motor for the export order only"
+  "text": "They upgrade the motor for the export order only."
  },
  "B2U15S-3-sentence.mp3": {
   "bytes": 45601,
-  "key": "a201b0b1796a2b9edaa74b5f56ff3fe3",
-  "sha256": "3e3d2b04a19eb1a44a4c36737efd2001dfaf7d99cba8afdaef1210ec7813b93d",
+  "key": "aeec872a11c61d361f388943672d6b80",
+  "sha256": "2edbb23a141c5df8454e23a00a62dd69afaac8ee97f37ac348f8f0ad02f5c051",
   "slot": "sentence",
-  "text": "The second model is lighter, and its seal is worse"
+  "text": "The second model is lighter, and its seal is worse."
  },
  "B2U15S-30-sentence.mp3": {
-  "bytes": 49363,
-  "key": "f9ac78959d6fde1a5cc0a86b8aa9bbb7",
-  "sha256": "ab336bdcdb01751f0980de6851126b59110b94f071888abf5bef90f273e94d8f",
+  "bytes": 49781,
+  "key": "a243c20b10292041434418d17d4e5bc7",
+  "sha256": "f007d0425b46fee0902e6f37445d9a63ac264c5f8d6c710297fea1bbed99feb4",
   "slot": "sentence",
-  "text": "The manual is four pages, and page three is wrong"
+  "text": "The manual is four pages, and page three is wrong."
  },
  "B2U15S-31-sentence.mp3": {
-  "bytes": 45183,
-  "key": "61711b05506f684df2ae971e4980e84f",
-  "sha256": "16aa968a21ef80469c4768fe5fb891419bee7ff2f635d359ee989cec75988fe5",
+  "bytes": 45601,
+  "key": "e3f52ba3c354f43c79d716acdec057ae",
+  "sha256": "0a38a6b9f8130a6750eb9ed55531b7952c9facffe8d089031c89f024a4dcadab",
   "slot": "sentence",
-  "text": "The instruction says two people, and we sent one"
+  "text": "The instruction says two people, and we sent one."
  },
  "B2U15S-32-sentence.mp3": {
-  "bytes": 45601,
-  "key": "d0bfd5fd98e3cef245f245e4ed1a8177",
-  "sha256": "0f87a4f732fddb17c4d7775d1902e7147b28a9aa47e9e83378e34bf320ae1fdf",
+  "bytes": 46019,
+  "key": "8edf7c9f20db97d7eeabee99271333cf",
+  "sha256": "f3a02e46638c817d1a83be95afc69ceac19bec6810c6c71d39fa82a89572da14",
   "slot": "sentence",
-  "text": "The bracket holds the pump and takes all the shaking"
+  "text": "The bracket holds the pump and takes all the shaking."
  },
  "B2U15S-33-sentence.mp3": {
-  "bytes": 55214,
-  "key": "0851d3a179e637199160c819baa7b763",
-  "sha256": "974fab59e1a0e1e41e2b62863e40cb1a218af7b6b5b79edfe8ec5818a0374a03",
+  "bytes": 56468,
+  "key": "7dcdab92933821bd7380e342b76d2aac",
+  "sha256": "25a36a1f5b6f4cba837ee68d3bcb8ff9c92c815d9dd170dac073b6855110e51a",
   "slot": "sentence",
-  "text": "The filter was never changed, and that is the whole of the noise"
+  "text": "The filter was never changed, and that is the whole of the noise."
  },
  "B2U15S-34-sentence.mp3": {
-  "bytes": 52288,
-  "key": "c31c99728526e3613c4aab4305895d76",
-  "sha256": "56dd96d2cc310a4132171225fc4caeb91d5a53d97d67e80d6678d6ff129d54d1",
+  "bytes": 53542,
+  "key": "26006082572fcfbac86e71930e1a8ca9",
+  "sha256": "4e3abb2bf744dbac0ab05884ec9562ff918dde206141dc74aac7631ce3812d2d",
   "slot": "sentence",
-  "text": "Build in a second seal, and the failure cannot happen again"
+  "text": "Build in a second seal, and the failure cannot happen again."
  },
  "B2U15S-35-sentence.mp3": {
-  "bytes": 49363,
-  "key": "6ffa119c4e5da347b8b85b46387370cb",
-  "sha256": "e15d347da31eefd9dea3857aa33f111469eda986d973b4c75812adba706a690f",
+  "bytes": 48945,
+  "key": "eecc63410d0d4e6ebc16f4d7531b9e45",
+  "sha256": "4607de2924b97bf8202047b677820b8876e7c2250bd099c47444d8e5e8041126",
   "slot": "sentence",
-  "text": "The frame holds up on the bench and not in a moving van"
+  "text": "The frame holds up on the bench and not in a moving van."
  },
  "B2U15S-36-sentence.mp3": {
-  "bytes": 51035,
-  "key": "a59b61f653bbc1f6924c2468f73d5561",
-  "sha256": "0c1e99342603eabcaf6adf574519320b94627ce5c140e25dd8e022f398a3a85c",
+  "bytes": 50617,
+  "key": "2c491b3d5da002ba6a83c75f1236d6a6",
+  "sha256": "07bd68d61c5bcd28dc5248e47a059b5e27686c139ec374187f49cee95e214fb5",
   "slot": "sentence",
-  "text": "They pulled off the repair in one night, before the buyer came"
+  "text": "They pulled off the repair in one night, before the buyer came."
  },
  "B2U15S-4-sentence.mp3": {
-  "bytes": 42257,
-  "key": "90f6d1a67c1fbeb3c9caf78958380beb",
-  "sha256": "3cf01fdbf59465d408132b192954bb2aaf7129d5888318ca2b206a26471177db",
+  "bytes": 44765,
+  "key": "9fadc4021d90df5145093002ad04c80d",
+  "sha256": "912bd9e8b2030aab73e0fec2c3cfee4011cbfed94f71ceb3ab410ff17822fed9",
   "slot": "sentence",
-  "text": "We design the case here and print it two streets away"
+  "text": "We design the case here and print it two streets away."
  },
  "B2U15S-5-sentence.mp3": {
-  "bytes": 53960,
-  "key": "c31916b645fb187edacb77b54649df67",
-  "sha256": "e62a77edc101fe46f2fa4970fb7b779c537d387cabc8173d5407b3f110c96d25",
+  "bytes": 54796,
+  "key": "6e4597a459740cd6430d2cfde114a6f5",
+  "sha256": "1f8d3177bcc13aa5819d409a0eff34d14f1b992ebb7146ec3febcf56289cc10c",
   "slot": "sentence",
-  "text": "The device works on a bench and fails on a table that moves"
+  "text": "The device works on a bench and fails on a table that moves."
  },
  "B2U15S-6-sentence.mp3": {
-  "bytes": 54378,
-  "key": "703fe3332c6e01d9eb9027bfcc29f3b6",
-  "sha256": "08b31d0bd0fdb0181d5618179f17c73e6f2c37fc13eb5db5126f7c3961906e72",
+  "bytes": 54796,
+  "key": "4dd2d11b5e7be324a7f665188746c9c3",
+  "sha256": "f3578446f87ce446e79f834b281c0ac88d18af52a9f30197c99512aca7a854e3",
   "slot": "sentence",
-  "text": "The trial lasted a week and produced four pages of faults"
+  "text": "The trial lasted a week and produced four pages of faults."
  },
  "B2U15S-7-sentence.mp3": {
-  "bytes": 54796,
-  "key": "d59d56de7afedcde215a0745fc82044a",
-  "sha256": "0444f77a409912e45defe94c2062385c495618bc5d566aeabf6e925b850f8fc6",
+  "bytes": 55214,
+  "key": "91aaf04ba2f385b899823cdb276473b2",
+  "sha256": "9250dbb2af5bff52867b21830347a0342bf1ab333f0dae17475dbc7a7e238e43",
   "slot": "sentence",
-  "text": "The standard here is the one the buyer wrote, not the one we like"
+  "text": "The standard here is the one the buyer wrote, not the one we like."
  },
  "B2U15S-8-sentence.mp3": {
-  "bytes": 38078,
-  "key": "f9a50fd214210c90c351b7a4d11756cd",
-  "sha256": "72853e89806a9e19e7bdb80bc8d6d5a33439baa76d0f2133c3d8394257806bbc",
+  "bytes": 38914,
+  "key": "dc0710ee6ab0f0b541d9f69ff1fa61b1",
+  "sha256": "ee955aa77e5f58fde320858317f36852d083858838dea048e4467d1b56694c8d",
   "slot": "sentence",
-  "text": "Two faulty units came back in the same week"
+  "text": "Two faulty units came back in the same week."
  },
  "B2U15S-9-sentence.mp3": {
-  "bytes": 47273,
-  "key": "b8df02e48fcc797ac7149122a2558836",
-  "sha256": "f92933f0d58ac5ac9c4067b26c58a06d0ac53302ebbdb9d9705c5a27e1093af5",
+  "bytes": 45601,
+  "key": "3823f021766241aee763089830d8398c",
+  "sha256": "1daf717267f5e0880f8f491f5a3b1fd2736e32cea9aabda40969fe3aaa3e7fe6",
   "slot": "sentence",
-  "text": "The flaw is in the design, so every unit has it"
+  "text": "The flaw is in the design, so every unit has it."
  }
 }

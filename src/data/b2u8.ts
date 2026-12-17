@@ -292,9 +292,9 @@ export const B2U8 = [
         "unit": "B2U8",
         "en": "permit",
         "pos": "فعل",
-        "sense": "allow something officially",
-        "ex_en": "The council permits two hundred people in this hall.",
-        "ex_ar": "المجلس المحلي يسمح بمئتي شخص في هذه القاعة.",
+        "sense": "an official paper that allows something",
+        "ex_en": "The permit allows two hundred people in this hall.",
+        "ex_ar": "الترخيص يسمح بمئتي شخص في هذه القاعة.",
         "section": "B2U8S4",
         "src": "open-profile-selection"
     },

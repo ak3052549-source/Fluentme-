@@ -126,7 +126,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "I want the amount I still owe on the car loan.",
-                "ar": "أريد المبلغ المتبقي عليّ من قرض السيارة."
+                "ar": "أريد المبلغ الذي أدين به على قرض السيارة."
             },
             {
                 "who": "C",

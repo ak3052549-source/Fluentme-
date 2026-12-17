@@ -162,7 +162,7 @@ export const B2U32 = [
         "pos": "صفة",
         "sense": "there in the room and not there in the conversation",
         "ex_en": "He was distant for a week and called it being busy.",
-        "ex_ar": "كان فاترًا أسبوعًا وسمّاه انشغالًا.",
+        "ex_ar": "كان بعيدًا أسبوعًا وسمّاه انشغالًا.",
         "section": "B2U32S3",
         "src": "open-profile-selection"
     },
@@ -193,9 +193,9 @@ export const B2U32 = [
         "unit": "B2U32",
         "en": "swear",
         "pos": "فعل",
-        "sense": "to use rude or offensive words",
-        "ex_en": "He swears when he is losing, and he was losing.",
-        "ex_ar": "يشتم حين يخسر، وكان يخسر.",
+        "sense": "to promise something seriously",
+        "ex_en": "I swear it will not happen again.",
+        "ex_ar": "أقسم أنها لن تتكرر.",
         "section": "B2U32S3",
         "src": "open-profile-selection"
     },

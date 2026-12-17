@@ -116,9 +116,9 @@ export const B2U9 = [
         "unit": "B2U9",
         "en": "delegate",
         "pos": "اسم",
-        "sense": "someone sent to act for a group",
-        "ex_en": "Each department sends one delegate to the meeting.",
-        "ex_ar": "كل قسم يرسل مندوبًا واحدًا إلى الاجتماع.",
+        "sense": "to give a task to someone else to do",
+        "ex_en": "You can delegate the call to him and still decide.",
+        "ex_ar": "تستطيع أن تفوّض المكالمة إليه وتبقى أنت من يقرّر.",
         "section": "B2U9S2",
         "src": "open-profile-selection"
     },
