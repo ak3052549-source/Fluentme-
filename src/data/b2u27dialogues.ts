@@ -142,7 +142,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "A",
                 "en": "So you adapt the play to the corner you have.",
-                "ar": "إذن تكيّف المسرحية مع الناصية التي عندك."
+                "ar": "إذن تعدّل المسرحية على قدر الزاوية التي عندك."
             },
             {
                 "who": "B",

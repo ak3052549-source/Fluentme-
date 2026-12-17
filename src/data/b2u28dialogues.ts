@@ -52,12 +52,12 @@ export const B2U28_DIALOGUES = [
             {
                 "who": "A",
                 "en": "And the portrait beside it, next to the statue in the courtyard?",
-                "ar": "والصورة بجانبه، إلى جانب التمثال في الفناء؟"
+                "ar": "والصورة الشخصية بجانبه، إلى جانب التمثال في الفناء؟"
             },
             {
                 "who": "B",
                 "en": "The portrait is of the engineer, and the frame is an antique older than the photograph.",
-                "ar": "الصورة للمهندس، والإطار عتيق أقدم من الصورة."
+                "ar": "الصورة الشخصية للمهندس، والإطار عتيق أقدم من الصورة."
             },
             {
                 "who": "A",

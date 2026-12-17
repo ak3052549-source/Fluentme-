@@ -32,7 +32,7 @@ export const B2U25_DIALOGUES = [
             {
                 "who": "A",
                 "en": "My connection leaves at nine.",
-                "ar": "مواصلتي تنطلق التاسعة."
+                "ar": "مواصلتي تنطلق في التاسعة."
             },
             {
                 "who": "B",
@@ -216,12 +216,12 @@ export const B2U25_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then we end up at the coast by six.",
-                "ar": "إذن ينتهي بنا الأمر عند الساحل السادسة."
+                "ar": "إذن ينتهي بنا الأمر عند الساحل في السادسة."
             },
             {
                 "who": "B",
                 "en": "We end up at the coast by six and the ferry leaves at half past.",
-                "ar": "ينتهي بنا الأمر عند الساحل السادسة والعبّارة تنطلق في النصف."
+                "ar": "ينتهي بنا الأمر عند الساحل في السادسة والعبّارة تنطلق في النصف."
             }
         ]
     },
@@ -310,7 +310,7 @@ export const B2U25_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The panic was at eleven, when they evacuated the hall.",
-                "ar": "كان الذعر الحادية عشرة، حين أخلَوا القاعة."
+                "ar": "كان الذعر في الحادية عشرة، حين أخلَوا القاعة."
             },
             {
                 "who": "A",

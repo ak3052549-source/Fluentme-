@@ -47,12 +47,12 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "B",
                 "en": "She is junior and she is eager, and eagerness covers a lot at the start.",
-                "ar": "هي حديثة وهي متحمّسة، والحماس يغطي الكثير في البداية."
+                "ar": "هي الأحدث في الوردية وهي متحمّسة، والتلهّف يغطي الكثير في البداية في البداية."
             },
             {
                 "who": "A",
                 "en": "She is junior and she is inexperienced, and alone is a different question.",
-                "ar": "هي حديثة وغير خبيرة، والوحدة مسألة أخرى."
+                "ar": "هي الأحدث في الوردية وغير خبيرة، والوحدة مسألة أخرى."
             },
             {
                 "who": "B",
@@ -166,7 +166,7 @@ export const B2U23_DIALOGUES = [
             {
                 "who": "A",
                 "en": "You sit in with me on Friday and you take Monday.",
-                "ar": "تجلس معي الجمعة وتأخذ الاثنين."
+                "ar": "تحضر معي للتعلّم الجمعة وتأخذ الاثنين."
             },
             {
                 "who": "B",

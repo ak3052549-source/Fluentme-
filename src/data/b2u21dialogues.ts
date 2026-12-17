@@ -22,7 +22,7 @@ export const B2U21_DIALOGUES = [
             {
                 "who": "A",
                 "en": "My job as the interviewer is to ask the challenging question, so here it is. When did you know?",
-                "ar": "عملي كمن يُجري المقابلة أن أطرح السؤال الصعب، فها هو. متى عرفتم؟"
+                "ar": "عملي كمحاوِر أن أطرح السؤال الصعب، فها هو. متى عرفتم؟"
             },
             {
                 "who": "B",
