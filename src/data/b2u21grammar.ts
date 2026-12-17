@@ -8,7 +8,7 @@ export const B2U21_GRAMMAR = [
     "guide_before_practice": true,
     "title_ar": "do/does/did للتوكيد",
     "title_en": "emphatic do / does / did",
-    "rule_ar": "نستخدم do أو does أو did مع المصدر في الجملة المثبتة للتوكيد أو للردّ على من ينكر، لا للسؤال أو النفي. والمعنى: «إنّي فعلًا…» أو «بلى، حدث».",
+    "rule_ar": "نستخدم do أو does أو did مع المصدر في الجملة المثبتة للتوكيد أو للردّ على من ينكر، لا للسؤال أو النفي، ولا نستعمل هذا التوكيد في السؤال أو النفي. والمعنى: «إنّي فعلًا…» أو «بلى، حدث».",
         "pattern": "do / does / did + base verb",
         "pattern_ar": "do / does / did + المصدر",
     "forms": [

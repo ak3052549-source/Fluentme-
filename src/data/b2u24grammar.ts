@@ -21,7 +21,7 @@ export const B2U24_GRAMMAR = [
         "example": "The manager, who had not measured the doorway, promised a ramp."
       },
       {
-        "label": "المفعول به بين فاصلتين",
+        "label": "which للمفعول به بين فاصلتين",
         "example": "The letter, which two hundred people signed, asked for one thing."
       }
     ],
