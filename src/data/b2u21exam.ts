@@ -25,7 +25,7 @@ export const B2U21_EXAM = [
             "convinced"
         ],
         "answer": 0,
-        "why": "Challenging means difficult in a way that tests you, and it is not the same as rude."
+        "why": "Challenging means difficult in a way that tests you."
     },
     {
         "kind": "word",

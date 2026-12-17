@@ -25,7 +25,7 @@ export const B2U29_EXAM = [
             "massage"
         ],
         "answer": 0,
-        "why": "Weakness is the strength that has not come back yet, and it sits in the calf."
+        "why": "Weakness is the strength that has not come back yet."
     },
     {
         "kind": "word",

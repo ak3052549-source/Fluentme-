@@ -38,7 +38,7 @@ export const B2U17_EXAM = [
             "crisis"
         ],
         "answer": 0,
-        "why": "Consumption is the amount used, half of it in households."
+        "why": "Consumption is the amount each person uses."
     },
     {
         "kind": "word",

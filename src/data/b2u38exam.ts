@@ -166,8 +166,8 @@ export const B2U38_EXAM = [
         "en": true,
         "prompt": "In Listening 3, what did the pond cost them?",
         "options": [
-            "An hour and the best photograph.",
-            "Two hours and a flask.",
+            "An hour, and it gave them the best photograph.",
+            "Two hours, a flask, and the last of the daylight.",
             "Nothing, they walked past it.",
             "A mile of the trail."
         ],

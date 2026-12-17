@@ -12,7 +12,7 @@ export const B2U31_EXAM = [
             "target"
         ],
         "answer": 0,
-        "why": "The instructor is the person at the front who counts out loud."
+        "why": "The instructor is the person who runs the class and stops it to check the movement."
     },
     {
         "kind": "word",
@@ -51,7 +51,7 @@ export const B2U31_EXAM = [
             "level"
         ],
         "answer": 0,
-        "why": "The grip is how the hand holds it, and it gives out before the arm does, so the weight stays light."
+        "why": "The grip is how the hand holds the weight, and it gives out before the arm does."
     },
     {
         "kind": "word",
@@ -77,7 +77,7 @@ export const B2U31_EXAM = [
             "rhythm"
         ],
         "answer": 0,
-        "why": "Being unfit is a starting point, and that is why the beginner class exists."
+        "why": "Unfit means not strong enough for the work, and someone who cannot climb the stairs is unfit."
     },
     {
         "kind": "grammar",

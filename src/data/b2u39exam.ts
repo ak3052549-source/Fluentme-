@@ -51,7 +51,7 @@ export const B2U39_EXAM = [
             "despair"
         ],
         "answer": 0,
-        "why": "The conflict is the disagreement that drives the book, and it moves from a borrowed ladder to an inheritance."
+        "why": "The conflict is the disagreement that drives the book."
     },
     {
         "kind": "word",
@@ -136,7 +136,7 @@ export const B2U39_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 1, why does the reader accept the meeting on the ferry?",
+        "prompt": "In Listening 1, why does the woman accept the meeting on the ferry?",
         "options": [
             "Because the ferry is in the first chapter.",
             "Because the narrator arranges it.",

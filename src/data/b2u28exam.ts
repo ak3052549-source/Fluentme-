@@ -25,7 +25,7 @@ export const B2U28_EXAM = [
             "polish"
         ],
         "answer": 1,
-        "why": "The frame is what holds a picture and keeps it flat; this one was made before the photograph in it."
+        "why": "The frame is what holds a picture and keeps it flat."
     },
     {
         "kind": "word",

@@ -77,7 +77,7 @@ export const B2U27_EXAM = [
             "amateur"
         ],
         "answer": 0,
-        "why": "A professional is held to the same standard at the fortieth performance."
+        "why": "A professional turns up on time and does the work the same way, whatever the size of the audience."
     },
     {
         "kind": "grammar",

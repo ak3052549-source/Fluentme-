@@ -77,7 +77,7 @@ export const B2U37_EXAM = [
             "hedge"
         ],
         "answer": 1,
-        "why": "The foundation is the part under the house, and a crack above a window is it saying something."
+        "why": "The foundation is the solid part under the house that the walls stand on."
     },
     {
         "kind": "grammar",

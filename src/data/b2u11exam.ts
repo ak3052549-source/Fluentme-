@@ -69,7 +69,7 @@ export const B2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The museum ___ the exhibition by a month because of the queue.",
+        "prompt": "The museum decided to ___ the exhibition by a month because of the queue.",
         "options": [
             "extend",
             "renew",

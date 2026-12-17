@@ -38,7 +38,7 @@ export const B2U32_EXAM = [
             "joke"
         ],
         "answer": 0,
-        "why": "Shame is the feeling the person who caused it names first, and the order matters."
+        "why": "Shame is the feeling of having done something wrong, and he carried it for weeks."
     },
     {
         "kind": "word",

@@ -12,7 +12,7 @@ export const B2U15_EXAM = [
             "model"
         ],
         "answer": 0,
-        "why": "A component is one part of a larger device, and it failed."
+        "why": "A component is one part of a larger device, and this is the one part the firm does not make."
     },
     {
         "kind": "word",
@@ -64,7 +64,7 @@ export const B2U15_EXAM = [
             "hammer"
         ],
         "answer": 0,
-        "why": "The seal is the part that stops air or water, and the heat defeats it."
+        "why": "The seal is the part that stops water getting past the lid."
     },
     {
         "kind": "word",
@@ -77,7 +77,7 @@ export const B2U15_EXAM = [
             "model"
         ],
         "answer": 0,
-        "why": "The manual is the book that explains the device, and page three is wrong."
+        "why": "The manual is the book that explains the device, and the buttons are not obvious without it."
     },
     {
         "kind": "grammar",

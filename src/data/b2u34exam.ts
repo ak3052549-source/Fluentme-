@@ -25,7 +25,7 @@ export const B2U34_EXAM = [
             "neglect"
         ],
         "answer": 2,
-        "why": "The burden is the weight of it in forms and hours: four visits, not the loss itself."
+        "why": "The burden is the weight of the paperwork in forms and hours."
     },
     {
         "kind": "word",

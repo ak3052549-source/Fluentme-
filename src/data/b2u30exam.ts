@@ -51,7 +51,7 @@ export const B2U30_EXAM = [
             "speaker"
         ],
         "answer": 0,
-        "why": "The minority is less than half, and it is the side that asks for the minutes."
+        "why": "The minority is the smaller number, less than half."
     },
     {
         "kind": "word",

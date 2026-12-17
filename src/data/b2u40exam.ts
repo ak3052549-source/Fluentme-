@@ -12,7 +12,7 @@ export const B2U40_EXAM = [
             "scope"
         ],
         "answer": 0,
-        "why": "An obstacle is the thing in the way, and here it is not money, whatever the room assumed."
+        "why": "An obstacle is the thing in the way, and here it is the two teams who will not meet."
     },
     {
         "kind": "word",

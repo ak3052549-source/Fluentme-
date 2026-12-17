@@ -144,7 +144,7 @@ export const B2U20_EXAM = [
             "The editor has banned the word from the paper for a month now."
         ],
         "answer": 0,
-        "why": "\"The headline says thousands, and the story says four hundred.\" then \"The reporter, on the ground, with a clicker, and he is a witness I would trust.\"",
+        "why": "The headline says thousands, and the story says four hundred. Then she says four hundred and says who counted.",
         "listenIndex": 1
     },
     {

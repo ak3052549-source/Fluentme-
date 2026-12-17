@@ -51,7 +51,7 @@ export const B2U35_EXAM = [
             "recycling"
         ],
         "answer": 0,
-        "why": "The mixture is everything in the bowl before it becomes one dish, and it is tasted only once."
+        "why": "The mixture is everything in the bowl before it becomes one dish."
     },
     {
         "kind": "word",
@@ -64,7 +64,7 @@ export const B2U35_EXAM = [
             "ingredient"
         ],
         "answer": 1,
-        "why": "An abundance is more than enough of something: more bread than the kitchen can keep."
+        "why": "An abundance is more than enough of something."
     },
     {
         "kind": "word",
@@ -137,7 +137,7 @@ export const B2U35_EXAM = [
         "kind": "listen",
         "en": true,
         "listenIndex": 1,
-        "prompt": "In Listening 1, how does the speaker say the shopping list should be made?",
+        "prompt": "In Listening 1, how does the man say the shopping list should be made?",
         "options": [
             "From the recipes, not from memory.",
             "From the number of chairs in the hall.",

@@ -64,7 +64,7 @@ export const B2U36_EXAM = [
             "firefighter"
         ],
         "answer": 2,
-        "why": "The operator is the voice at the other end of the alarm call, and this one held the line for eleven minutes."
+        "why": "The operator is the voice at the other end of the alarm call, who traces the call and stays with you."
     },
     {
         "kind": "word",
