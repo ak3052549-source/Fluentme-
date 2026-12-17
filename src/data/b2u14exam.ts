@@ -108,9 +108,9 @@ export const B2U14_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The price rose twice in one month and nobody explained why. Which sentence says this?",
+        "prompt": "The rent rose twice in twelve months. Which sentence says this?",
         "options": [
-            "The price went up twice in one month.",
+            "The rent went up twice in one year.",
             "They went up the price twice in one month.",
             "The price went up to twice in one month.",
             "The price went up on twice in one month."
@@ -122,9 +122,9 @@ export const B2U14_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Every small jar was gone by noon on Saturday. Which sentence says this?",
+        "prompt": "There were no large bags left by ten. Which sentence says this?",
         "options": [
-            "We sold out of the small jars by noon.",
+            "We sold out of the large bags by ten.",
             "We sold out from the small jars by noon.",
             "We sold out to the small jars by noon.",
             "We sold the small jars out of by noon."

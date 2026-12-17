@@ -108,11 +108,11 @@ export const B2U16_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The release goes to ten per cent of users first, and to everyone on Friday. Which sentence says this?",
+        "prompt": "The new schedule reaches one depot before the others. Which sentence says this?",
         "options": [
-            "We roll out to ten per cent first.",
+            "We roll out the new schedule to one depot first.",
             "We roll out ten per cent first.",
-            "We roll out for ten per cent first.",
+            "We roll out for ten per cent first in the end.",
             "We roll out on ten per cent first."
         ],
         "answer": 0,
@@ -122,11 +122,11 @@ export const B2U16_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The old phones are where it crashes, so be careful of them. Which sentence says this?",
+        "prompt": "There is a step by the back door that you must watch for. Which sentence says this?",
         "options": [
-            "Look out for the old phones.",
+            "Look out for the step by the back door.",
             "Look out the old phones.",
-            "Look out to the old phones.",
+            "Look out to the old phones in the end.",
             "Look the old phones out."
         ],
         "answer": 0,

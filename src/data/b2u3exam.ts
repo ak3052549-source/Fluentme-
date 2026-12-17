@@ -73,7 +73,7 @@ export const B2U3_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The other two had shared a flat for years, and it took me a month to ___.",
+        "prompt": "It was two months before I stopped feeling like a visitor and began to ___.",
         "options": [
             "fall out",
             "fit in",

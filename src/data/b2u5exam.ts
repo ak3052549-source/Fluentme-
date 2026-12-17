@@ -113,12 +113,12 @@ export const B2U5_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You registered for the evening course in March. Which sentence says this?",
+        "prompt": "She put her name down for a first aid course in January. Which sentence says this?",
         "options": [
-            "I signed up for the evening course.",
+            "She signed up for the first aid course in January.",
             "I signed up on the evening course.",
             "I signed up the evening course.",
-            "I signed the evening course up for."
+            "I signed the evening course up for in the end."
         ],
         "answer": 0,
         "why": "Sign up takes for before the course you register for.",

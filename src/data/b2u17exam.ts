@@ -122,12 +122,12 @@ export const B2U17_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The council did the inspection in three weeks, not three months. Which sentence says this?",
+        "prompt": "The inspector performed the check in one morning. Which sentence says this?",
         "options": [
-            "The council carried out the inspection.",
+            "The inspector carried out the check in one morning.",
             "The council carried out to the inspection.",
             "The council carried out on the inspection.",
-            "The council carried the inspection out to."
+            "The council carried the inspection out to in the end."
         ],
         "answer": 0,
         "why": "Carry out takes the plan or the order directly, with no preposition.",

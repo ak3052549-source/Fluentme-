@@ -122,10 +122,10 @@ export const B2U31_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You go slowly through each movement in order at half speed. Which sentence says this?",
+        "prompt": "You go through every movement twice before the class. Which sentence says this?",
         "options": [
-            "We work through the whole sequence.",
-            "We work through to the whole sequence.",
+            "We work through the sequence twice before the class.",
+            "We work through to the whole sequence in the end.",
             "We work through of the whole sequence.",
             "We works through the whole sequence."
         ],

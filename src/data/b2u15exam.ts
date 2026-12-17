@@ -122,12 +122,12 @@ export const B2U15_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The frame stays strong on the bench and not in a moving van. Which sentence says this?",
+        "prompt": "The shelf carries the load without breaking. Which sentence says this?",
         "options": [
-            "The frame holds up on the bench.",
+            "The shelf holds up under the weight of the files.",
             "The frame holds up the bench.",
             "The frame holds the bench up on.",
-            "The frame holds up to the bench."
+            "The frame holds up to the bench in the end for the whole week."
         ],
         "answer": 0,
         "why": "Hold up takes no object when it means stay strong; with an object it means delay.",

@@ -69,7 +69,7 @@ export const B2U20_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A three-line ___ at the bottom of page two undid the whole story.",
+        "prompt": "The paper had to print a ___ the next day, and it undid the front page.",
         "options": [
             "correction",
             "statement",
@@ -108,9 +108,9 @@ export const B2U20_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The truth became known three weeks later, on a Friday. Which sentence says this?",
+        "prompt": "The error became known when the second edition appeared. Which sentence says this?",
         "options": [
-            "The truth came out three weeks later.",
+            "The error came out in the second edition.",
             "They came out the truth three weeks later.",
             "The truth came out of three weeks later.",
             "The truth came out to three weeks later."
@@ -122,9 +122,9 @@ export const B2U20_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "In the end the video was from another city entirely. Which sentence says this?",
+        "prompt": "The photograph proved to be older than the caption claimed. Which sentence says this?",
         "options": [
-            "The video turned out to be from another city.",
+            "The photograph turned out to be from last year.",
             "The video turned out be from another city.",
             "The video turned out being from another city.",
             "The video turned out from another city to be."

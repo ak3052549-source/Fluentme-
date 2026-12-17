@@ -30,7 +30,7 @@ export const B2U1_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "I read the whole form but didn't notice the note at the bottom. I ___ it.",
+        "prompt": "We ___ one line of the contract, and the mistake cost us a week.",
         "options": [
             "overlooked",
             "specified",
@@ -38,7 +38,7 @@ export const B2U1_EXAM = [
             "justified"
         ],
         "answer": 0,
-        "why": "The note was there, but the reader did not notice it.",
+        "why": "To overlook is to fail to notice something, and one line of the contract went unnoticed.",
         "asked": true
     },
     {
@@ -156,7 +156,7 @@ export const B2U1_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 2, what has the customer already checked with their bank?",
+        "prompt": "In Listening 2, what has the customer already checked on her statement?",
         "options": [
             "The bank shows only one payment.",
             "A second payment has been refunded.",

@@ -127,10 +127,10 @@ export const B2U4_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "She supported you and thought you were worth supporting when nobody else did. Which sentence says this?",
+        "prompt": "Someone trusted her talent before she trusted it herself. Which sentence says this?",
         "options": [
-            "She believed in me when nobody else did.",
-            "She believed on me when nobody else did.",
+            "The coach believed in her before she believed in herself.",
+            "She believed on me when nobody else did in the end for the whole week.",
             "She believed me in when nobody else did.",
             "She believed me when nobody else did."
         ],

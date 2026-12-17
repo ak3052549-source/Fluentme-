@@ -108,11 +108,11 @@ export const B2U38_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Two more people want to join the group that is already going, and there is one seat. Which sentence says this?",
+        "prompt": "Three neighbours want to join you at the meeting. Which sentence says this?",
         "options": [
-            "Two more want to come along.",
+            "Three neighbours want to come along to the meeting.",
             "Two more want to come along it.",
-            "Two more want to come us along.",
+            "Two more want to come us along in the end for the whole week.",
             "Two more want to come along to."
         ],
         "answer": 0,

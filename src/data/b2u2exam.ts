@@ -5,7 +5,7 @@ export const B2U2_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The plan says the room is 3.2 metres wide, but the ___ width is 2.9 metres.",
+        "prompt": "The brochure says two hours, but the ___ time, door to door, is three.",
         "options": [
             "expected",
             "actual",
@@ -129,11 +129,11 @@ export const B2U2_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You want to see the whole flat on foot before you decide. Which sentence is correct?",
+        "prompt": "You like to look at every stall before buying anything. Which sentence says this?",
         "options": [
-            "Can we walk around the flat?",
+            "We walk around the market before we choose anything.",
             "Can we walk the flat around?",
-            "Can we walk around to the flat?",
+            "Can we walk around to the flat? in the end for the whole week",
             "Can we walk around of the flat?"
         ],
         "answer": 0,

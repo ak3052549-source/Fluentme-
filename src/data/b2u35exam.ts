@@ -17,7 +17,7 @@ export const B2U35_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Rice is ___ at two kilos for nine people.",
+        "prompt": "The hall seats forty, and forty chairs are ___ for the meeting.",
         "options": [
             "sour",
             "sufficient",
@@ -64,7 +64,7 @@ export const B2U35_EXAM = [
             "ingredient"
         ],
         "answer": 1,
-        "why": "An abundance is more than enough of something."
+        "why": "An abundance is more than enough of something, and the garden gives more tomatoes than the kitchen can use."
     },
     {
         "kind": "word",

@@ -43,7 +43,7 @@ export const B2U18_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The tyres are ___ and should be replaced before winter.",
+        "prompt": "The tyres are ___ but not broken, and should be replaced before winter.",
         "options": [
             "worn",
             "useless",
@@ -122,9 +122,9 @@ export const B2U18_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The lift stops working twice a year, and both times it is the door. Which sentence says this?",
+        "prompt": "The boiler stops working every winter. Which sentence says this?",
         "options": [
-            "The lift breaks down twice a year.",
+            "The boiler breaks down every winter.",
             "The lift breaks down the door twice a year.",
             "They break down the lift twice a year.",
             "The lift breaks down to twice a year."

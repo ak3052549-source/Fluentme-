@@ -108,12 +108,12 @@ export const B2U23_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "She did the supervisor's job for two days. Which sentence says this?",
+        "prompt": "She did the receptionist shift for one day. Which sentence says this?",
         "options": [
-            "She stood in for the supervisor.",
+            "She stood in for the receptionist on Friday.",
             "She stood in the supervisor.",
             "She stood in to the supervisor.",
-            "She stood the supervisor in for."
+            "She stood the supervisor in for in the end."
         ],
         "answer": 0,
         "why": "Stand in takes for before the person whose job you take.",
@@ -122,10 +122,10 @@ export const B2U23_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "He went to a higher post in March and the rota has not noticed. Which sentence says this?",
+        "prompt": "He was given the day shift in June. Which sentence says this?",
         "options": [
-            "He moved up in March.",
-            "He moved up the post in March.",
+            "He moved up to the day shift in June.",
+            "He moved up the post in March in the end.",
             "They moved up him in March.",
             "He moved up to in March."
         ],

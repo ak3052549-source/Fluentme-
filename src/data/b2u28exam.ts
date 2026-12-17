@@ -82,7 +82,7 @@ export const B2U28_EXAM = [
     {
         "kind": "grammar",
         "en": true,
-        "prompt": "Which sentence uses as if correctly for something that is not true now?",
+        "prompt": "Which sentence uses the past simple after as if because the claim is not true now?",
         "options": [
             "He talks as if he owns the bridge.",
             "He talks as if he owned the bridge.",

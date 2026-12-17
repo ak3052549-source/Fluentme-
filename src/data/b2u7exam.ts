@@ -17,7 +17,7 @@ export const B2U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "We need written ___ from a parent before a child appears in the film.",
+        "prompt": "The clinic needs your ___ before it can share the results with your family.",
         "options": [
             "consent",
             "policy",
@@ -108,12 +108,12 @@ export const B2U7_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Two students do part of the work with the boxes every Saturday so nobody carries them alone. Which sentence is correct?",
+        "prompt": "Two neighbours give their Saturdays to a food bank. Which sentence says this?",
         "options": [
-            "Two students help out with the boxes.",
+            "Two neighbours help out at the food bank on Saturdays.",
             "Two students help out the boxes.",
             "Two students help out to the boxes.",
-            "Two students help the boxes out with."
+            "Two students help the boxes out with in the end for the whole week."
         ],
         "answer": 0,
         "why": "Help out takes with before the work you share.",
@@ -122,12 +122,12 @@ export const B2U7_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You and Samir work on the doors together. Which sentence says this?",
+        "prompt": "The school and the clinic work together for one day. Which sentence says this?",
         "options": [
-            "I team up with Samir on the doors.",
+            "The school teams up with the clinic for the vaccination day.",
             "I team up to Samir on the doors.",
             "I team up Samir on the doors.",
-            "I team Samir up with on the doors."
+            "I team Samir up with on the doors in the end for the whole week."
         ],
         "answer": 0,
         "why": "Team up takes with before the person you join.",

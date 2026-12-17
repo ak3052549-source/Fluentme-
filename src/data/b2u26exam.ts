@@ -19,7 +19,7 @@ export const B2U26_EXAM = [
         "en": true,
         "prompt": "___ is the time when you are not working, and it is shorter than it looks.",
         "options": [
-            "handicraft",
+            "Handicraft",
             "leisure",
             "participation",
             "choir"

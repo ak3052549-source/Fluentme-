@@ -7,7 +7,7 @@ export const B2U13_EXAM = [
         "prompt": "___ for the course was so high that they opened a second class.",
         "options": [
             "loss",
-            "demand",
+            "Demand",
             "stock",
             "flow"
         ],
@@ -69,7 +69,7 @@ export const B2U13_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "A shop can be busy and still have a cash ___ problem.",
+        "prompt": "The orders are full and the wages still bounce, because the cash ___ is the problem.",
         "options": [
             "flow",
             "stock",
@@ -167,9 +167,9 @@ export const B2U13_EXAM = [
         "prompt": "In Listening 3, what does the man say about the promotion?",
         "options": [
             "It brought eleven people in and paid for itself.",
-            "The free coffee costs more than the sandwich earns.",
+            "The free coffee earns less than the sandwich it comes with.",
             "It should run for another month before it is judged.",
-            "The customers ask for it by name and come back for it."
+            "The customers ask for it by name and come back for it in the end."
         ],
         "answer": 1,
         "why": "\"The free coffee costs more than the sandwich.\"",

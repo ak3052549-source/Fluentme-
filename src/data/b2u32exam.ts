@@ -122,12 +122,12 @@ export const B2U32_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The message annoyed you mildly and you said so the next day. Which sentence says this?",
+        "prompt": "The tone of the email annoyed her. Which sentence says this?",
         "options": [
-            "I was put out by the message.",
+            "She was put out by the tone of the email.",
             "I was put out of the message.",
             "I put out by the message.",
-            "I was put out on the message."
+            "I was put out on the message in the end."
         ],
         "answer": 0,
         "why": "Put out takes by in the passive: you are put out by the thing that annoys you.",

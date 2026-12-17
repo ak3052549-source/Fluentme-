@@ -108,12 +108,12 @@ export const B2U12_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The school fees have to be part of your plan before you decide on the flat. Which sentence says this?",
+        "prompt": "You must include the bus fare in your comparison. Which sentence says this?",
         "options": [
-            "Factor in the school fees before you decide.",
+            "Factor in the bus fare before you compare the two flats.",
             "Factor in to the school fees before you decide.",
             "Factor in on the school fees before you decide.",
-            "Factor the school fees in to before you decide."
+            "Factor the school fees in to before you decide in the end."
         ],
         "answer": 0,
         "why": "Factor in takes the thing you include directly, with no preposition.",
@@ -122,10 +122,10 @@ export const B2U12_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The phone bill grew because nobody watched it, and it was paid in three parts. Which sentence says this?",
+        "prompt": "The heating built into a debt over one month. Which sentence says this?",
         "options": [
-            "They ran up a bill on the phone.",
-            "They ran up to a bill on the phone.",
+            "We ran up a bill on the heating in February.",
+            "They ran up to a bill on the phone in the end.",
             "They ran up on a bill on the phone.",
             "They ran a bill up to on the phone."
         ],

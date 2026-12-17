@@ -12,7 +12,7 @@ export const B2U37_EXAM = [
             "sue"
         ],
         "answer": 0,
-        "why": "To decorate is to paint or paper the walls of a room, which is what the quote covers."
+        "why": "To decorate is to paint or paper the walls of a room, which is the work they are doing to the hall themselves."
     },
     {
         "kind": "word",
@@ -25,7 +25,7 @@ export const B2U37_EXAM = [
             "caution"
         ],
         "answer": 1,
-        "why": "An exclusion is the thing a policy names in order not to cover it, and this one names the shed."
+        "why": "An exclusion is the thing a policy names in order not to cover it, and this one is flood damage."
     },
     {
         "kind": "word",
@@ -38,7 +38,7 @@ export const B2U37_EXAM = [
             "removed"
         ],
         "answer": 1,
-        "why": "To burst is for a pipe to open under pressure, which is what brought the ceiling down."
+        "why": "To burst is for a pipe to open under pressure, which is what flooded the kitchen floor."
     },
     {
         "kind": "word",
@@ -64,7 +64,7 @@ export const B2U37_EXAM = [
             "assessor"
         ],
         "answer": 2,
-        "why": "An intruder is the person the alarm is for, and this one used a window the storm had already broken."
+        "why": "An intruder is the person the alarm is for, and this time there was none."
     },
     {
         "kind": "word",
@@ -77,7 +77,7 @@ export const B2U37_EXAM = [
             "hedge"
         ],
         "answer": 1,
-        "why": "The foundation is the solid part under the house that the walls stand on."
+        "why": "The foundation is the part under the house, and the new floor goes on top of it."
     },
     {
         "kind": "grammar",
@@ -108,9 +108,9 @@ export const B2U37_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You read the exclusions line by line with someone before signing. Which sentence says this?",
+        "prompt": "You read the small print line by line with a lawyer. Which sentence says this?",
         "options": [
-            "Go over the exclusions with me.",
+            "Go over the small print with a lawyer.",
             "Go over to the exclusions with me.",
             "Go over the exclusions to me.",
             "Go over on the exclusions with me."
@@ -122,9 +122,9 @@ export const B2U37_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Part of the roof went down into the building over the landing. Which sentence says this?",
+        "prompt": "The ceiling collapsed after the storm. Which sentence says this?",
         "options": [
-            "Part of the roof fell in.",
+            "The ceiling fell in after the storm.",
             "Part of the roof fell in it.",
             "Part of the roof fell the landing in.",
             "Part of the roof fell in to the landing."

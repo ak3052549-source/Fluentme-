@@ -63,7 +63,7 @@ export const B2U6_EXAM = [
             "give up"
         ],
         "answer": 0,
-        "why": "Keep up is staying at the same speed as the work."
+        "why": "Keep up is staying at the same speed as the person in front."
     },
     {
         "kind": "word",

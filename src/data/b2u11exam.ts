@@ -30,7 +30,7 @@ export const B2U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ for paying late is two per cent a month.",
+        "prompt": "A monthly charge for paying late is a ___, and the contract names the amount.",
         "options": [
             "penalty",
             "incentive",
@@ -108,9 +108,9 @@ export const B2U11_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You persuade the supplier to agree, with the delivery date and not the price. Which sentence puts the pronoun in the right place?",
+        "prompt": "You persuaded them by promising a faster delivery. Which sentence says this?",
         "options": [
-            "We win them over with the delivery date.",
+            "We won them over with a shorter delivery time.",
             "We win over them with the delivery date.",
             "We win over to them with the delivery date.",
             "We win them with the delivery date over."
@@ -122,11 +122,11 @@ export const B2U11_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "They stop insisting on the penalty every time it is raised. Which sentence says this?",
+        "prompt": "They stopped insisting on the delivery charge. Which sentence says this?",
         "options": [
-            "They always back down on the penalty.",
+            "They backed down on the delivery charge after the second meeting.",
             "They always back down the penalty.",
-            "They always back the penalty down on.",
+            "They always back the penalty down on in the end for the whole week.",
             "They always back down to the penalty."
         ],
         "answer": 0,

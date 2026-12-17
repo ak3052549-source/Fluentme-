@@ -12,7 +12,7 @@ export const B2U39_EXAM = [
             "climax"
         ],
         "answer": 2,
-        "why": "The setting is where and when it happens, fixed before anything does, and here that is a port town in winter."
+        "why": "The setting is where and when it happens, and here it is a fishing village in November."
     },
     {
         "kind": "word",
@@ -108,9 +108,9 @@ export const B2U39_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The letter returns in the last chapter, and by then it means something else. Which sentence says this?",
+        "prompt": "The photograph is on the last page, and by then the trip means something else. Which sentence says this?",
         "options": [
-            "The letter comes back in the last chapter.",
+            "The photograph comes back on the last page.",
             "They come back the letter in the last chapter.",
             "The letter comes back it in the last chapter.",
             "The letter comes back to in the last chapter."

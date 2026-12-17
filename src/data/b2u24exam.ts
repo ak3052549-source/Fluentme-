@@ -108,11 +108,11 @@ export const B2U24_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The council took action to help when the theatre would not answer the letter. Which sentence says this?",
+        "prompt": "The manager took action when the queue reached the door. Which sentence says this?",
         "options": [
-            "The council stepped in.",
+            "The manager stepped in when the queue reached the door.",
             "The council stepped in the letter.",
-            "The council stepped in to the letter.",
+            "The council stepped in to the letter in the end for the whole week.",
             "The council stepped the letter in."
         ],
         "answer": 0,

@@ -164,7 +164,7 @@ export const B2U22_EXAM = [
     {
         "kind": "listen",
         "en": true,
-        "prompt": "In Listening 3, what does the chair order the company to produce?",
+        "prompt": "In Listening 3, what does the chair ask the company to produce?",
         "options": [
             "The list and the order of the phone calls.",
             "An apology in writing to the representative.",
@@ -172,7 +172,7 @@ export const B2U22_EXAM = [
             "The settlement figure agreed in June last year."
         ],
         "answer": 0,
-        "why": "\"Then produce the order.\" The list came with the fourteen days; the order was the chair's to demand.",
+        "why": "\"Fourteen days, the list with it, and the settlement in writing.\"",
         "listenIndex": 3
     }
 ];

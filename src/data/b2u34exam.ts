@@ -108,12 +108,12 @@ export const B2U34_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The thief escaped and took the case with him. Which sentence says this?",
+        "prompt": "The van left before anyone wrote the number down. Which sentence says this?",
         "options": [
-            "The thief got away with the case.",
+            "The van got away before anyone wrote the number down.",
             "The thief got away the case.",
             "The thief got away to the case.",
-            "The thief got the case away with."
+            "The thief got the case away with in the end for the whole week."
         ],
         "answer": 0,
         "why": "Get away takes with before the thing taken; on its own it only means escape.",
@@ -122,9 +122,9 @@ export const B2U34_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "You have the thing again after losing it. Which sentence puts the pronoun in the right place?",
+        "prompt": "The deposit was returned to you in May. Which sentence says this?",
         "options": [
-            "I got it back in April.",
+            "I got my deposit back in May.",
             "I got back it in April.",
             "I got back to it in April.",
             "I got it in April back."

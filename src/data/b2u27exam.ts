@@ -4,7 +4,7 @@ export const B2U27_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is what makes the tenth performance the same as the first.",
+        "prompt": "The tenth show is as tight as the first because of ___.",
         "options": [
             "Repetition",
             "Tension",
@@ -51,7 +51,7 @@ export const B2U27_EXAM = [
             "drill"
         ],
         "answer": 1,
-        "why": "The mask covers the face, so the voice has to carry the expression."
+        "why": "A mask is worn over the face, which is why the body has to carry the expression."
     },
     {
         "kind": "word",
