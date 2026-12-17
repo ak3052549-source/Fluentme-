@@ -32,7 +32,7 @@ export const B2U5_GRAMMAR = [
       "The faculty requires that a student not miss more than two sessions."
     ],
     "example": "The regulations require that every applicant attend the induction. / They require that the fee be paid before the first session. / The faculty requires that a student not miss more than two sessions.",
-    "common_mistake_ar": "الخطأ|\nThe regulations require that every applicant attends the induction.\nالصواب|\nThe regulations require that every applicant attend the induction.\n",
+    "common_mistake_ar": "الخطأ|\nThe regulations require that every applicant to attend the induction.\nالصواب|\nThe regulations require that every applicant attend the induction.\n",
     "words_used": [
       "B2U5-21"
     ],
