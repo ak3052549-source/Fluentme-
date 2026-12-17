@@ -138,7 +138,7 @@ export const B2U39 = [
         "unit": "B2U39",
         "en": "destiny",
         "pos": "اسم",
-        "sense": "fate with a prophecy attached and someone who believes it",
+        "sense": "the future that is said to be fixed for a person before it happens",
         "ex_en": "Destiny is mentioned twice in the first scene so that nobody misses it later.",
         "ex_ar": "يُذكر القدر مرتين في المشهد الأول حتى لا يفوته أحد لاحقًا.",
         "section": "B2U39S2",

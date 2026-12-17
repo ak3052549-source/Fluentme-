@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Every finding from every report, in one file, with a status.
+
+The fault this exists for happened twice in one night: a report was forwarded, some
+of its findings were worked because a later reader re-found them, and the rest sat on
+disk with nothing recording that they were open. The batch counts were honest about
+the batch and silent about the findings nobody had opened.
+
+    python3 scripts/findings_ledger.py --build      # parse the reports on disk
+    python3 scripts/findings_ledger.py --status     # open count per report
+    python3 scripts/findings_ledger.py --check      # exit 1 if any row is open
+
+Status is inferred for card senses, where the report quotes its replacement: if the
+tree already carries the replacement the row is applied, and if it still carries the
+old sense the row is open. Everything else is open until a batch closes it by hand.
+"""
+import io
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LEDGER = os.path.join(ROOT, 'docs', 'b2', 'findings.tsv')
+REPORTS = [
+    ('sixth-arabic', '/downloads/b2-arabic-sixth-read-40d5236d.md'),
+    ('sixth-english-b1', '/downloads/b2-english-sixth-read-batch1-7786dcec.md'),
+    ('sixth-english-b2', '/downloads/b2-english-sixth-read-batch2-7e5552d8.md'),
+    ('sixth-english-b3', '/downloads/b2-english-sixth-read-batch3-67188bd1.md'),
+    ('sixth-english-b4', '/downloads/b2-english-sixth-read-batch4-fcd3c8e7.md'),
+    ('seventh-english', '/downloads/b2-english-seventh-read-80707952.md'),
+    ('seventh-arabic', '/downloads/b2-arabic-read7-u1-u40-2629372d.md'),
+    ('seventh-exam', '/downloads/b2-exam-seventh-pass-u1-u40-7cc14930.md'),
+    ('seventh-grammar', '/downloads/b2-grammar-read-b2g1-b2g40-7da3e709.md'),
+]
+
+CARD = re.compile(r'\bu(\d{1,2})\s+c(\d{1,2})\b')
+LINE = re.compile(r'\bD(\d{1,3})\.(\d{1,2})\b')
+GRAMMAR = re.compile(r'\bB2G(\d{1,2})\b')
+ITEM = re.compile(r'\bu(\d{1,2}),?\s+item\s+(\d{1,2})')
+
+
+def cards():
+    out = {}
+    data = os.path.join(ROOT, 'src', 'data')
+    for n in range(1, 41):
+        path = os.path.join(data, 'b2u%d.ts' % n)
+        if not os.path.exists(path):
+            continue
+        s = io.open(path, encoding='utf-8').read()
+        for card in json.JSONDecoder().raw_decode(s[s.index('['):])[0]:
+            out[card['id']] = card['sense']
+    return out
+
+
+def rows_from(path, label):
+    if not os.path.exists(path):
+        return []
+    out = []
+    for line in io.open(path, encoding='utf-8'):
+        text = line.strip()
+        if not text or text.startswith('#'):
+            continue
+        loc = None
+        m = LINE.search(text)
+        if m:
+            loc = 'D%s.%s' % (m.group(1), m.group(2))
+        else:
+            m = CARD.search(text)
+            if m:
+                loc = 'B2U%s-%s' % (m.group(1), m.group(2))
+            else:
+                m = ITEM.search(text)
+                if m:
+                    loc = 'B2U%s item %s' % (m.group(1), m.group(2))
+                else:
+                    m = GRAMMAR.search(text)
+                    if m:
+                        loc = 'B2G%s' % m.group(1)
+        if not loc:
+            continue
+        repl = None
+        r = re.search(r'Replacement:\s*"([^"]+)"', text)
+        if r:
+            repl = r.group(1)
+        out.append((label, loc, text[:160], repl))
+    return out
+
+
+def build():
+    sense = cards()
+    seen = set()
+    lines = ['# report\tlocator\tfinding\tstatus\tcommit']
+    for label, path in REPORTS:
+        for label_, loc, finding, repl in rows_from(path, label):
+            key = (label_, loc, finding[:60])
+            if key in seen:
+                continue
+            seen.add(key)
+            status = 'open'
+            if loc.startswith('B2U') and '-' in loc and repl:
+                current = sense.get(loc, '')
+                if repl.strip().lower() in (current or '').lower():
+                    status = 'applied'
+            lines.append('\t'.join([label_, loc, finding.replace('\t', ' '), status, '']))
+    io.open(LEDGER, 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+    print('ledger written: %d rows' % (len(lines) - 1))
+
+
+def read():
+    out = []
+    if not os.path.exists(LEDGER):
+        return out
+    for line in io.open(LEDGER, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        p = line.rstrip('\n').split('\t')
+        if len(p) >= 4:
+            out.append(p)
+    return out
+
+
+def main():
+    if '--build' in sys.argv:
+        build()
+        return 0
+    rows = read()
+    counts = {}
+    for p in rows:
+        if p[3] == 'open':
+            counts[p[0]] = counts.get(p[0], 0) + 1
+    total = sum(counts.values())
+    for label in sorted(counts):
+        print('%s: %d open' % (label, counts[label]))
+    print('findings_ledger: %d open row(s) of %d' % (total, len(rows)))
+    return 1 if ('--check' in sys.argv and total) else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -98,6 +98,20 @@ were added in the seventh pass; the fourth cannot be added at all.
   about the script, not about the recording, and a future pass must not read one as
   the other.
 
+## The rule a fix has to survive in its scene
+
+**A line is not a sentence in isolation. It is a sentence inside a scene that has
+already said things.**
+
+The card rule catches a fix that orphans a card; the two-sentence rule catches a fix
+that drops a dependent. This is the third: a fix that reads better on its own and
+contradicts a fact the dialogue has already established. D149.10 is the worked case -
+a rewrite that removed a repeated word and then said the visit came at an
+inconvenient time, when D149.5, D149.6 and D149.22 all say nothing was ever scheduled.
+
+So before a rewritten line lands, it is read against what its own dialogue has already
+stated: the objects in the room, the times, who was there, what was decided.
+
 ## The checks, by what they defend
 
 ### The word is taught, not remembered

@@ -281,7 +281,7 @@ export const B2U37 = [
         "unit": "B2U37",
         "en": "concrete",
         "pos": "اسم",
-        "sense": "what the floor is made of, and what the crack is in",
+        "sense": "a hard building material made of cement, sand and water",
         "ex_en": "The crack in the concrete is older than the policy.",
         "ex_ar": "الشقّ في الخرسانة أقدم من الوثيقة.",
         "section": "B2U37S4",

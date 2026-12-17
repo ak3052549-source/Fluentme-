@@ -94,7 +94,7 @@ export const B2U36 = [
         "unit": "B2U36",
         "en": "flame",
         "pos": "اسم",
-        "sense": "one tongue of it, small enough to see the shape of",
+        "sense": "one pointed piece of burning gas from a fire",
         "ex_en": "One flame came out of the window and then the window was gone.",
         "ex_ar": "خرج لهب واحد من النافذة ثم اختفت النافذة.",
         "section": "B2U36S2",
