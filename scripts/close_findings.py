@@ -77,6 +77,20 @@ def line_text():
     return out
 
 
+ARABIC = re.compile(r'[\u0600-\u06FF][\u0600-\u06FF\s\u064B-\u0652]*[\u0600-\u06FF]')
+
+
+def arabic_runs(finding):
+    """The Arabic phrases a finding names when it quotes nothing.
+
+    The third Arabic read writes rows like "U7 D114.12 خُذها (gender)": the
+    offending text is named, not quoted. Without this the row had nothing to
+    match and sat open forever, looking like work nobody could verify.
+    """
+    return [m.group(0).strip() for m in ARABIC.finditer(finding)
+            if len(m.group(0).strip()) >= 3]
+
+
 def quotes(finding):
     """Quoted strings in a finding, in order, with a mark for the replacement."""
     found = []
@@ -132,7 +146,7 @@ def main():
     rows = [r + [''] * (7 - len(r)) for r in rows]
     counts = {'verified': 0, 'closed-inferred': 0, 'needs-reading': 0,
               'open': 0, 'no-location': 0, 'untouched-open': 0,
-              'clean-verdict': 0}
+              'clean-verdict': 0, 'unmeasured': 0}
     out = [HEAD]
     for r in rows:
         report, loc, finding, status = r[0], r[1], r[2], r[3]
@@ -180,6 +194,24 @@ def main():
             status = 'closed-inferred'
             cleared = 'now: ' + current[:120]
             counts['closed-inferred'] += 1
+        elif arabic_runs(finding):
+            # No quote, but the finding names Arabic text. If none of it stands
+            # at the location, the row is stale; if any does, it stays open.
+            runs = arabic_runs(finding)
+            if any(x in current for x in runs):
+                status = 'open'
+                counts['open'] += 1
+            else:
+                status = 'closed-inferred'
+                cleared = 'now: ' + current[:120]
+                counts['closed-inferred'] += 1
+        elif status == 'open':
+            # Nothing in the row can be checked against the tree: it names a
+            # fault ("gender pronouns") without naming the text. A row nobody
+            # can verify must not sit in the open count looking like work.
+            status = 'unmeasured'
+            cleared = 'unmeasured: the row names no text to check'
+            counts['unmeasured'] = counts.get('unmeasured', 0) + 1
         else:
             counts['untouched-open'] += 1
         out.append('\t'.join([report, loc, finding, status, r[4], lanes, cleared]))
@@ -188,7 +220,7 @@ def main():
     total = len(rows)
     print('rows %d' % total)
     for k in ('verified', 'closed-inferred', 'needs-reading', 'open',
-              'no-location', 'untouched-open', 'clean-verdict'):
+              'no-location', 'untouched-open', 'clean-verdict', 'unmeasured'):
         print('  %-14s %d' % (k, counts[k]))
     print('closed with quoted text: %d of %d' % (
         counts['verified'] + counts['closed-inferred'], total))
