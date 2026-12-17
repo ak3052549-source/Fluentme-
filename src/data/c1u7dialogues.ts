@@ -80,7 +80,7 @@ export const C1U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Good. I would rather be remembered than explained.",
-                "ar": "جيد. أفضّل أن يُتذكّرني الناس على أن يشرحوني."
+                "ar": "حسنًا. أفضّل أن يتذكّرني الناس على أن يحاولوا تفسير تصرّفاتي."
             },
             {
                 "who": "B",

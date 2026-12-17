@@ -31,7 +31,7 @@ export const C1U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The closure became a ___, not a choice.",
+        "prompt": "The second review was not a luxury; by June it had become a ___.",
         "options": [
             "necessity",
             "contention",

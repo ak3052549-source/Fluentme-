@@ -104,7 +104,7 @@ export const C1U7 = [
         "pos": "صفة",
         "sense": "unfriendly",
         "ex_en": "The room was hostile before I said a word.",
-        "ex_ar": "كانت القاعة معادية قبل أن أنطق بكلمة.",
+        "ex_ar": "كان الجو في القاعة معاديًا قبل أن أنطق بكلمة.",
         "section": "C1U7S2",
         "src": "c1-pool-selection"
     },
@@ -128,7 +128,7 @@ export const C1U7 = [
         "pos": "اسم",
         "sense": "sadness at something not happening",
         "ex_en": "We accepted the disappointment and did not explain it away.",
-        "ex_ar": "تقبّلنا خيبة الأمل ولم نبرّرها بعيدًا.",
+        "ex_ar": "تقبّلنا خيبة الأمل ولم نتخلّص منها بالتبرير.",
         "section": "C1U7S2",
         "src": "c1-pool-selection"
     },
@@ -232,11 +232,11 @@ export const C1U7 = [
         "id": "C1U7-20",
         "unit": "C1U7",
         "en": "long-standing",
-        "ar": "قديم",
+        "ar": "قديم الأمد",
         "pos": "صفة",
         "sense": "existing for a long time",
         "ex_en": "The long-standing arrangement ended without a meeting.",
-        "ex_ar": "انتهى الترتيب القديم دون اجتماع.",
+        "ex_ar": "انتهى ترتيب قديم الأمد دون اجتماع.",
         "section": "C1U7S3",
         "src": "c1-pool-selection"
     },
@@ -280,11 +280,11 @@ export const C1U7 = [
         "id": "C1U7-24",
         "unit": "C1U7",
         "en": "reverse",
-        "ar": "يعكس",
+        "ar": "ينقض",
         "pos": "فعل",
-        "sense": "turn something the other way",
+        "sense": "change something to its opposite",
         "ex_en": "We did not reverse the decision; we delayed it.",
-        "ex_ar": "لم نعكس القرار، بل أخّرناه.",
+        "ex_ar": "لم ننقض القرار، بل أخّرناه.",
         "section": "C1U7S4",
         "src": "c1-pool-selection"
     },
@@ -474,7 +474,7 @@ export const C1U7_PATTERNS = [
                 "ok": true
             },
             {
-                "en": "The chair stood by the timetable when the room turned.",
+                "en": "The chair stood by the timetable when the room turned against it.",
                 "ok": true
             },
             {
@@ -486,7 +486,7 @@ export const C1U7_PATTERNS = [
                 "ok": true
             },
             {
-                "en": "It was a decisive move, and the necessity of it does not make it popular.",
+                "en": "She stood by the decision long after the vote had gone against her.",
                 "ok": true
             },
             {
@@ -528,7 +528,7 @@ export const C1U7_PATTERNS = [
                 "ok": true
             },
             {
-                "en": "It was a controversial decision, and we fulfilled the promise attached to it.",
+                "en": "We faced up to the fact that the decision was controversial.",
                 "ok": true
             },
             {
@@ -536,7 +536,7 @@ export const C1U7_PATTERNS = [
                 "ok": true
             },
             {
-                "en": "Nobody asked us to reverse it, and nobody asked us to explain it twice.",
+                "en": "The office faced up to it in public, not in a memo.",
                 "ok": true
             },
             {
