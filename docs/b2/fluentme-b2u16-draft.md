@@ -1,4 +1,4 @@
-## B2 Unit 16 | إطلاق ميزة رقمية
+## B2 Unit 16 | تنسيق إطلاق برنامج
 **Learner goal:** Coordinate a software release: say what ships and when, what is being tested and what broke, who is on support, and what you will be doing while it happens.
 
 ### Section 1 | ما نطلقه

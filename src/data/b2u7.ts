@@ -471,7 +471,7 @@ export const B2U7_PATTERNS = [
 export const B2U7_UNIT = {
     "id": "B2U7",
     "level": "B2",
-    "title_ar": "التطوّع في الحي",
+    "title_ar": "تنظيم المتطوّعين",
     "title_en": "Organizing volunteers",
     "goal_ar": "تنظّم متطوّعين لمشروع في الحي: تجد الناس، وتتّفق على ما يفعله كل واحد، وتحفظ الجدول بدقّة، وتقول ما ينقص المخزن.",
     "vocab_ids": [

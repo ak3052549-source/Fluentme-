@@ -471,7 +471,7 @@ export const B2U15_PATTERNS = [
 export const B2U15_UNIT = {
     "id": "B2U15",
     "level": "B2",
-    "title_ar": "اختبار نموذج أولي",
+    "title_ar": "ترتيب إصلاح نموذج أولي",
     "title_en": "Arrange prototype repairs",
     "goal_ar": "ترتّب إصلاح نموذج أولي: تصف الجهاز وما أصابه، ومن يصلحه وبماذا طُلب منه، وتقرّر هل الإصلاح جيد بما يكفي للتصنيع.",
     "vocab_ids": [

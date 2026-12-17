@@ -471,7 +471,7 @@ export const B2U17_PATTERNS = [
 export const B2U17_UNIT = {
     "id": "B2U17",
     "level": "B2",
-    "title_ar": "التكيّف مع الجفاف",
+    "title_ar": "شرح الاستجابة للجفاف",
     "title_en": "Explain drought responses",
     "goal_ar": "تشرح كيف تتعامل مدينة مع الجفاف: حالة الماء، والقيود ومن ينفّذها، وثمنها على الأرض، وما تفعله المدينة حيالها.",
     "vocab_ids": [

@@ -1,4 +1,4 @@
-## B2 Unit 7 | التطوّع في الحي
+## B2 Unit 7 | تنظيم المتطوّعين
 **Learner goal:** Organise volunteers for a neighbourhood project: find people, agree what each one does, keep the roster honest, and say what the pantry still needs.
 
 ### Section 1 | نجمع الناس

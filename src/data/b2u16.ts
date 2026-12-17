@@ -460,7 +460,7 @@ export const B2U16_PATTERNS = [
 export const B2U16_UNIT = {
     "id": "B2U16",
     "level": "B2",
-    "title_ar": "إطلاق ميزة رقمية",
+    "title_ar": "تنسيق إطلاق برنامج",
     "title_en": "Coordinate a software release",
     "goal_ar": "تنسّق إطلاق نسخة رقمية: ما يُطلق ومتى، وما يُختبر وما انكسر، ومن على الدعم، وماذا ستفعل حين يحدث.",
     "vocab_ids": [

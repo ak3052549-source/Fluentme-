@@ -1,4 +1,4 @@
-## B2 Unit 15 | اختبار نموذج أولي
+## B2 Unit 15 | ترتيب إصلاح نموذج أولي
 **Learner goal:** Arrange prototype repairs: describe what the thing is and what went wrong with it, say who fixes it and what they were asked to do, and decide whether the fix is good enough to build.
 
 ### Section 1 | النموذج الأول

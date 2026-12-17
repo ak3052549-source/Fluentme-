@@ -1,4 +1,4 @@
-## B2 Unit 17 | التكيّف مع الجفاف
+## B2 Unit 17 | شرح الاستجابة للجفاف
 **Learner goal:** Explain drought responses: say what the water situation is, what the restrictions are and who carries them out, what it costs the land, and what the city is doing about it.
 
 ### Section 1 | الماء والطقس
