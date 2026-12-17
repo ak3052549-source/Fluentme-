@@ -5,6 +5,21 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D234: [
+        { q: "In Listening 1, what does the decision cost the manager?", options: ["The team's trust, for a while.", "Her post.", "The northern branch.", "The savings."], answer: 0, why: "\"It costs the northern branch its second shift, and it costs me your trust for a while.\"" },
+        { q: "What is the point of contention?", options: ["The timing.", "The money.", "The savings.", "The review date."], answer: 0, why: "\"The point of contention is the timing, and I will take that one.\"" },
+        { q: "How long is the room asked to wait before asking again?", options: ["Six weeks.", "Six months.", "One year.", "Two quarters."], answer: 0, why: "\"I am asking for six weeks. After that, ask me again.\"" },
+    ],
+    D235: [
+        { q: "In Listening 2, who benefits from the savings?", options: ["The people who never came to the meetings.", "The northern branch.", "The managers.", "The board."], answer: 0, why: "\"The savings are real, and the beneficiaries are the people who never came to the meetings.\"" },
+        { q: "Which quarter is the change beneficial in?", options: ["Probably the third.", "This one.", "The first.", "The second."], answer: 0, why: "\"Not this one. Probably the third.\"" },
+        { q: "How long had the arrangement stood?", options: ["Twelve years.", "Two years.", "Twelve months.", "Six years."], answer: 0, why: "\"Twelve years, and it ended without a meeting.\"" },
+    ],
+    D236: [
+        { q: "In Listening 3, what does the manager want in the decision itself?", options: ["A review date.", "A referendum.", "A tribunal.", "A new specification."], answer: 0, why: "\"I want a review date in the decision itself, not in the minutes.\"" },
+        { q: "Who does she want on the review?", options: ["Two people who were not in the room.", "The board.", "The protesters.", "The press."], answer: 0, why: "\"I am asking for two people who were not in this room.\"" },
+        { q: "When will it go to the board?", options: ["On Thursday.", "In June.", "In March.", "After the review."], answer: 0, why: "\"I will push it through the board on Thursday.\"" },
+    ],
     D231: [
         { q: "In Listening 1, what did the second supplier's withdrawal change?", options: ["The odds.", "The budget.", "The launch date.", "The audit."], answer: 0, why: "\"The odds changed the week the second supplier withdrew.\"" },
         { q: "What is the acute problem?", options: ["The unpaid team.", "The budget.", "The audit.", "The launch date."], answer: 0, why: "\"The acute problem is the unpaid team, not the budget.\"" },
@@ -2118,6 +2133,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D231: { a: 'مديرة المخاطر', b: 'الرئيس' },
     D232: { a: 'مهندسة الجدول', b: 'زميلها' },
     D233: { a: 'مديرة المخاطر', b: 'الرئيس' },
+    D234: { a: 'مديرة الفرع', b: 'عضو الفريق' },
+    D235: { a: 'مديرة المالية', b: 'زميلها' },
+    D236: { a: 'مديرة الفرع', b: 'المسؤول القانوني' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

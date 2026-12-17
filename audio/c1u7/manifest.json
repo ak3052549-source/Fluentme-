@@ -1,0 +1,681 @@
+{
+    "unit": "C1U7",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U7-1-natural.mp3",
+            "text": "sake",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈeɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U7-1-slow.mp3",
+            "text": "sake",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈeɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U7-2-natural.mp3",
+            "text": "fairness",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈɛɹnəs"
+        },
+        {
+            "file": "public/wordaudio/C1U7-2-slow.mp3",
+            "text": "fairness",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈɛɹnəs"
+        },
+        {
+            "file": "public/wordaudio/C1U7-3-natural.mp3",
+            "text": "restraint",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻstɹˈeɪnt"
+        },
+        {
+            "file": "public/wordaudio/C1U7-3-slow.mp3",
+            "text": "restraint",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻstɹˈeɪnt"
+        },
+        {
+            "file": "public/wordaudio/C1U7-4-natural.mp3",
+            "text": "decisive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻsˈaɪsɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U7-4-slow.mp3",
+            "text": "decisive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻsˈaɪsɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U7-5-natural.mp3",
+            "text": "rational",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈæʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-5-slow.mp3",
+            "text": "rational",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈæʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-6-natural.mp3",
+            "text": "necessity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nəsˈɛsɪɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U7-6-slow.mp3",
+            "text": "necessity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nəsˈɛsɪɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U7-7-natural.mp3",
+            "text": "inevitable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnˈɛvᵻɾəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-7-slow.mp3",
+            "text": "inevitable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnˈɛvᵻɾəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-8-natural.mp3",
+            "text": "outrage",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈaʊtɹeɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U7-8-slow.mp3",
+            "text": "outrage",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈaʊtɹeɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U7-9-natural.mp3",
+            "text": "hostile",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɑːstəl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-9-slow.mp3",
+            "text": "hostile",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɑːstəl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-10-natural.mp3",
+            "text": "endure",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛndˈʊɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U7-10-slow.mp3",
+            "text": "endure",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛndˈʊɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U7-11-natural.mp3",
+            "text": "disappointment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌɪsɐpˈɔɪntmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U7-11-slow.mp3",
+            "text": "disappointment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌɪsɐpˈɔɪntmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U7-12-natural.mp3",
+            "text": "contention",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəntˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U7-12-slow.mp3",
+            "text": "contention",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəntˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U7-13-natural.mp3",
+            "text": "controversy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːntɹəvˌɜːsi"
+        },
+        {
+            "file": "public/wordaudio/C1U7-13-slow.mp3",
+            "text": "controversy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːntɹəvˌɜːsi"
+        },
+        {
+            "file": "public/wordaudio/C1U7-14-natural.mp3",
+            "text": "controversial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɑːntɹəvˈɜːʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-14-slow.mp3",
+            "text": "controversial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɑːntɹəvˈɜːʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-15-natural.mp3",
+            "text": "beneficiary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˌɛnɪfˈɪʃɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U7-15-slow.mp3",
+            "text": "beneficiary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˌɛnɪfˈɪʃɚɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U7-16-natural.mp3",
+            "text": "turnout",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɜːnaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U7-16-slow.mp3",
+            "text": "turnout",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɜːnaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U7-17-natural.mp3",
+            "text": "solidarity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˌɑːlɪdˈæɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U7-17-slow.mp3",
+            "text": "solidarity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˌɑːlɪdˈæɹᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U7-18-natural.mp3",
+            "text": "collective",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəlˈɛktɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U7-18-slow.mp3",
+            "text": "collective",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəlˈɛktɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U7-19-natural.mp3",
+            "text": "beneficial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˌɛnɪfˈɪʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-19-slow.mp3",
+            "text": "beneficial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˌɛnɪfˈɪʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-20-natural.mp3",
+            "text": "long-standing",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈlɔːŋˌstændɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U7-20-slow.mp3",
+            "text": "long-standing",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈlɔːŋˌstændɪŋ"
+        },
+        {
+            "file": "public/wordaudio/C1U7-21-natural.mp3",
+            "text": "balanced",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈælənst"
+        },
+        {
+            "file": "public/wordaudio/C1U7-21-slow.mp3",
+            "text": "balanced",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈælənst"
+        },
+        {
+            "file": "public/wordaudio/C1U7-22-natural.mp3",
+            "text": "verdict",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "vˈɜːdɪkt"
+        },
+        {
+            "file": "public/wordaudio/C1U7-22-slow.mp3",
+            "text": "verdict",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "vˈɜːdɪkt"
+        },
+        {
+            "file": "public/wordaudio/C1U7-23-natural.mp3",
+            "text": "tribunal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹaɪbjˈuːnəl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-23-slow.mp3",
+            "text": "tribunal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹaɪbjˈuːnəl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-24-natural.mp3",
+            "text": "reverse",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻvˈɜːs"
+        },
+        {
+            "file": "public/wordaudio/C1U7-24-slow.mp3",
+            "text": "reverse",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻvˈɜːs"
+        },
+        {
+            "file": "public/wordaudio/C1U7-25-natural.mp3",
+            "text": "overturn",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌoʊvɚtˈɜːn"
+        },
+        {
+            "file": "public/wordaudio/C1U7-25-slow.mp3",
+            "text": "overturn",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌoʊvɚtˈɜːn"
+        },
+        {
+            "file": "public/wordaudio/C1U7-26-natural.mp3",
+            "text": "interim",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪntɚɹˌɪm"
+        },
+        {
+            "file": "public/wordaudio/C1U7-26-slow.mp3",
+            "text": "interim",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪntɚɹˌɪm"
+        },
+        {
+            "file": "public/wordaudio/C1U7-27-natural.mp3",
+            "text": "referendum",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˌɛfɚɹˈɛndəm"
+        },
+        {
+            "file": "public/wordaudio/C1U7-27-slow.mp3",
+            "text": "referendum",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˌɛfɚɹˈɛndəm"
+        },
+        {
+            "file": "public/wordaudio/C1U7-28-natural.mp3",
+            "text": "protester",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹətˈɛstɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U7-28-slow.mp3",
+            "text": "protester",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹətˈɛstɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U7-29-natural.mp3",
+            "text": "stand by",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈænd bˈaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U7-29-slow.mp3",
+            "text": "stand by",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈænd bˈaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U7-31-natural.mp3",
+            "text": "push through",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈʊʃ θɹˈuː"
+        },
+        {
+            "file": "public/wordaudio/C1U7-31-slow.mp3",
+            "text": "push through",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈʊʃ θɹˈuː"
+        },
+        {
+            "file": "public/wordaudio/C1U7-32-natural.mp3",
+            "text": "fulfil",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fʊlfˈɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-32-slow.mp3",
+            "text": "fulfil",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fʊlfˈɪl"
+        },
+        {
+            "file": "public/wordaudio/C1U7-33-natural.mp3",
+            "text": "aside",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U7-33-slow.mp3",
+            "text": "aside",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈaɪd"
+        },
+        {
+            "file": "public/wordaudio/C1U7-34-natural.mp3",
+            "text": "moreover",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mɔːɹˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U7-34-slow.mp3",
+            "text": "moreover",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mɔːɹˈoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U7-35-natural.mp3",
+            "text": "whilst",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˌaɪlst"
+        },
+        {
+            "file": "public/wordaudio/C1U7-35-slow.mp3",
+            "text": "whilst",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˌaɪlst"
+        },
+        {
+            "file": "public/wordaudio/C1U7-30-natural.mp3",
+            "text": "face up to",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fˈeɪs ˈʌp tuː"
+        },
+        {
+            "file": "public/wordaudio/C1U7-30-slow.mp3",
+            "text": "face up to",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fˈeɪs ˈʌp tuː"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U7S-1-sentence.mp3",
+            "text": "We closed the second site for the sake of the service, not the budget.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-2-sentence.mp3",
+            "text": "Fairness mattered more to the staff than the money did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-3-sentence.mp3",
+            "text": "The chair showed restraint and did not answer the heckler.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-4-sentence.mp3",
+            "text": "It was a decisive move, and it was taken in one meeting.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-5-sentence.mp3",
+            "text": "The decision was rational, and that is why it was hard to defend.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-6-sentence.mp3",
+            "text": "The closure became a necessity, not a choice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-7-sentence.mp3",
+            "text": "The cost was inevitable, and we said so in June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-8-sentence.mp3",
+            "text": "The decision caused outrage in the northern branch.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-9-sentence.mp3",
+            "text": "The room was hostile before I said a word.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-10-sentence.mp3",
+            "text": "The team endured six weeks of criticism without answering.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-11-sentence.mp3",
+            "text": "We accepted the disappointment and did not explain it away.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-12-sentence.mp3",
+            "text": "The one point of contention was the timing, not the cut.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-13-sentence.mp3",
+            "text": "The controversy lasted longer than the savings did.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-14-sentence.mp3",
+            "text": "It was a controversial decision, and we knew that before we took it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-15-sentence.mp3",
+            "text": "The only beneficiary was the department that never came to the meetings.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-16-sentence.mp3",
+            "text": "Turnout at the second meeting was double the first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-17-sentence.mp3",
+            "text": "The branch asked for solidarity and got silence.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-18-sentence.mp3",
+            "text": "The cost was collective, and the gain was private.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-19-sentence.mp3",
+            "text": "The change was beneficial, but not in the first quarter.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-20-sentence.mp3",
+            "text": "The long-standing arrangement ended without a meeting.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-21-sentence.mp3",
+            "text": "The report was balanced, and both sides disliked it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-22-sentence.mp3",
+            "text": "The verdict came in March, six months after the hearing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-23-sentence.mp3",
+            "text": "The tribunal heard both sides in one morning.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-24-sentence.mp3",
+            "text": "We did not reverse the decision; we delayed it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-25-sentence.mp3",
+            "text": "The board can overturn it, and it knows it can.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-26-sentence.mp3",
+            "text": "An interim arrangement held for two quarters.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-27-sentence.mp3",
+            "text": "A referendum would settle it, and would also reopen it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-28-sentence.mp3",
+            "text": "The protesters were the people who voted for us.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-29-sentence.mp3",
+            "text": "I stand by the decision, and I will review it in June.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-31-sentence.mp3",
+            "text": "They pushed it through in the last hour of the meeting.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-32-sentence.mp3",
+            "text": "We fulfilled the promise about the second site.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-33-sentence.mp3",
+            "text": "Aside from the timing, nobody objected.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-34-sentence.mp3",
+            "text": "Moreover, the cost falls on the same people next year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-35-sentence.mp3",
+            "text": "Whilst the numbers improved, the complaints did not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U7S-30-sentence.mp3",
+            "text": "We faced up to the cost instead of denying it.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

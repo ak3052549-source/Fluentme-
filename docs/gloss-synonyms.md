@@ -20,6 +20,7 @@ whether the two English words mean the same thing to a learner.
 | offset | compensation | تعويض | both name what makes up for a loss, and Arabic has the one word for it. C1U5 teaches offset as a noun in "a partial offset", where the partial sits in the sentence and not in the gloss. Decided 17 December on the same instruction |
 | audit | scrutiny | تدقيق | تدقيق is the word for both, and the difference is what is being examined: scrutiny is a close examination of anything, audit is the examination of accounts. C1U1 teaches scrutiny about a table of figures read closely; C1U6 teaches audit as the formal review that finds the gap and names the month. Decided 17 December on the Arabic reader's finding, which corrected an earlier change of the gloss to مراجعة الحسابات |
 | cut back | scale back | يقلّص | one Arabic verb for both, and the English difference is the object: you cut back on what you spend, you scale back a plan or a launch. C1U5 teaches both in the same unit, cut back on travel and scale back the launch, so the frame carries the difference. Decided 17 December, keeping يقلّص for both rather than inventing a second word |
+| while | whilst | بينما | the same word, one of them British and more formal: whilst is the written form of while in the same position. C1U7 teaches whilst in a concession the unit needs, and the pair is declared rather than pushing whilst onto a phrase. Decided 17 December |
 
 ## Differentiated on 15 December, after Ahmed listened to them
 
