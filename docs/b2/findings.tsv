@@ -242,7 +242,7 @@ seventh-grammar	B2G4	B2G4 (u4). As written, example 3: "We lived in a small flat
 seventh-grammar	B2G5	B2G5 (u5). As written, rule: "بعد require أو request أو insist". Wrong because no form and no example uses request or insist, so two thirds of the rule is unexe	open		1	
 seventh-grammar	B2G6	B2G6 (u6). As written, form label "الجمع" on "By the end of the week we will have cleared the backlog." Wrong because a plural subject is not a form and marks n	open		1	
 seventh-grammar	B2G7	B2G7 (u7). As written, rule: "وتأتي في بداية الجملة فاعلًا أو مفعولًا". Wrong because form 2 places it after a preposition (Give the keys to whoever arrives fir	open		1	
-seventh-grammar	B2G8	B2G8 (u8). As written, form labels "الجمع" and "المفرد". Wrong because be due to does not change with number, so the two labels mark no grammatical difference a	open		1	
+seventh-grammar	B2G8	B2G8 (u8). As written, form labels "الجمع" and "المفرد". Wrong because be due to does not change with number, so the two labels mark no grammatical difference a	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
 seventh-grammar	B2G9	B2G9 (u9). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G10	B2G10 (u10). As written, exercise 1 options B, C, D ("the room remembers what is one number", "what is the room remembers one number", "the room what remembers 	open		1	
 seventh-grammar	B2G11	Batch 2: B2G11 to B2G20	clean-verdict		1	
@@ -602,7 +602,7 @@ eighth-grammar-a	B2G4	B2G4 (U4) mistake — "We would live in a small flat near 
 eighth-grammar-a	B2G5	B2G5 (U5) mistake — "The regulations require that every applicant attends the induction." is standard British English (indicative after require), so the pair ma	open		1	
 eighth-grammar-a	B2G6	B2G6 (U6) form 2 — label "الجمع" marks the subject's number, not a structure. Replace with the question form and its example: "السؤال: Will you have finished th	open		1	
 eighth-grammar-a	B2G7	B2G7 (U7) rule — "وتأتي في بداية الجملة فاعلًا أو مفعولًا، ويتبعها فعل يعود عليها" does not cover example 2, where whoever follows a preposition mid-sentence, o	open		1	
-eighth-grammar-a	B2G8	B2G8 (U8) forms 1-2 — "الجمع / المفرد" mark the subject's number. Replace form 2 with "النفي: The doors are not due to open until six thirty."	open		1	
+eighth-grammar-a	B2G8	B2G8 (U8) forms 1-2 — "الجمع / المفرد" mark the subject's number. Replace form 2 with "النفي: The doors are not due to open until six thirty."	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
 eighth-grammar-a	B2G9	B2G9 (U9) form 3 — "ترتيب رسمي" shows the same affirmative declarative as form 1. Replace with "السؤال: Are you to hand over the keys before you leave?"	open		1	
 eighth-grammar-a	B2G10	B2G10 (U10) exercise 1 — key A "what the corridor remembers is one number" is example 1 with one noun changed (0.90 by measurement). Replace with "what the ledg	open		1	
 eighth-grammar-a	B2G10	B2G10 (U10) rule, addition — "ويكون be مفردًا لأن What تعني «الشيء الذي»" is too absolute: with a plural complement, "What we need are four slides" is also stan	open		1	
@@ -656,7 +656,7 @@ eighth-grammar-b	B2G4	B2G4 (u4). mistake "We would live in a small flat near the
 eighth-grammar-b	B2G5	B2G5 (u5). exercise 2 option B "the faculty requires that a student doesn't submit late work." -> "the faculty requires that a student not submits late work." (	open		1	
 eighth-grammar-b	B2G6	B2G6 (u6). form "الجمع: will have: By the end of the week we will have cleared the backlog." -> "الإثبات: By the end of the week we will have cleared the backlo	open		1	
 eighth-grammar-b	B2G7	B2G7 (u7). rule "وتأتي في بداية الجملة فاعلًا أو مفعولًا" -> "وتأتي فاعلًا أو مفعولًا، في أول الجملة أو بعد حرف جرّ." (the rule excludes its own example 2, "Giv	open		1	
-eighth-grammar-b	B2G8	B2G8 (u8). forms "الجمع: are due to" and "المفرد: is due to" -> one form "الحاضر: are/is due to: The doors are due to open at six thirty." plus "النفي: The door	open		1	
+eighth-grammar-b	B2G8	B2G8 (u8). forms "الجمع: are due to" and "المفرد: is due to" -> one form "الحاضر: are/is due to: The doors are due to open at six thirty." plus "النفي: The door	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
 eighth-grammar-b	B2G9	B2G9 (u9). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G10	B2G10 (u10). rule "ويكون be مفردًا لأن What تعني الشيء الذي" -> "ويكون be مفردًا مع الاسم المفرد، ويجوز جمعه مع الجمع: What we need are four slides." (rule forb	open		1	
 eighth-grammar-b	B2G10	B2G10 (u10). exercise 1 option A "what the corridor remembers is one number." -> "what the last page shows is one date." (key repeats example 1 with one noun ch	open		1	
