@@ -1,6 +1,6 @@
-# Dialogue	Speaker	Gender in the scene	Evidence (the English line that says so)
-D106	B	f	"I see a girl who was scared that someone would laugh at her" (B about herself)
-D107	A	m	main read the scene: A is written male throughout, addressed masculine in lines 2 and 12
-D105	B	f	the scene says two sisters; B recast to a woman's voice rather than rewritten
-D121	whole dialogue	recast to the voice	the seventh Arabic read found every address inverted: A (a woman's voice) was addressed with feminine imperatives (ابدئي، قولي، انتبهي) and B (a man's) with masculine ones (اكتبه، اذكر). Five lines recast so A addresses a man and B addresses a woman, which is what the voices say
-D186	whole dialogue	recast to the voice	the seventh Arabic read found A (a woman's voice) using feminine forms for a man she is addressing and for herself: وصلتِ، المبتدئة، لن تعرفي، قلّدي. Three lines recast to وصلت، المبتدئ، لن تعرف، قلّد
+# Dialogue	Speaker	Gender in the scene	Evidence and what was done
+D106	B	f	"I see a girl who was scared that someone would laugh at her" (B about herself). Recast to a woman's voice (af_bella) on 2026-12-17: the scene is the content and the voice is generated from it, so the voice moved.
+D107	A	m	main read the scene: A is written male throughout, addressed masculine in lines 2 and 12. Recast to a man's voice (am_michael) on 2026-12-17 for the same reason.
+D105	B	f	the scene says two sisters; B recast to a woman's voice on 2026-12-16 rather than rewritten.
+D121	whole dialogue	recast to the voice	the seventh Arabic read found every address inverted. Five lines recast so A addresses a man and B addresses a woman, which is what the voices say.
+D186	whole dialogue	recast to the voice	the seventh Arabic read found A using feminine forms for a man she addresses and for herself. Three lines recast.

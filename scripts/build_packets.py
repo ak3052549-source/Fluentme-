@@ -74,10 +74,30 @@ def cast():
     return out
 
 
-def speaker_note(dialogue_id, who, overrides):
+def scenes():
+    """The scene's own gender where a dialogue declares one, with its evidence."""
+    out = {}
+    path = os.path.join(ROOT, 'docs', 'b2', 'voice-exceptions.tsv')
+    if not os.path.exists(path):
+        return out
+    for line in io.open(path, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        p = line.rstrip('\n').split('\t')
+        if len(p) >= 3:
+            out[(p[0], p[1])] = p[2]
+    return out
+
+
+def speaker_note(dialogue_id, who, overrides, declared):
     voice = overrides.get((dialogue_id, who), SPEAKER_VOICE.get(who, ''))
     sex = VOICE_SEX.get(voice, '')
-    return '%s (%s, %s)' % (who, sex, voice) if sex else '%s (%s)' % (who, voice)
+    note = '%s (%s, %s)' % (who, sex, voice) if sex else '%s (%s)' % (who, voice)
+    scene = declared.get((dialogue_id, who))
+    if scene in ('f', 'm'):
+        note += ' [scene: %s, see docs/b2/voice-exceptions.tsv]' % (
+            'woman' if scene == 'f' else 'man')
+    return note
 
 
 def grammar_note(unit):
@@ -113,11 +133,12 @@ def unit_lines(n):
         out.append('%s card %d Arabic gloss: %s' % (unit, i, card.get('ar') or ar.get(card['id'], '')))
         out.append('%s card %d Arabic example: %s' % (unit, i, card['ex_ar']))
     overrides = cast()
+    declared = scenes()
     for d in payload(os.path.join(DATA, '%sdialogues.ts' % unit)):
         out.append('%s dialogue %s: %s | %s' % (unit, d['id'], d['title_en'], d['title_ar']))
         for i, line in enumerate(d['lines'], 1):
             out.append('%s %s.%d speaker %s: %s || %s'
-                       % (unit, d['id'], i, speaker_note(d['id'], line['who'], overrides),
+                       % (unit, d['id'], i, speaker_note(d['id'], line['who'], overrides, declared),
                           line['en'], line['ar']))
     for i, item in enumerate(payload(os.path.join(DATA, '%sexam.ts' % unit)), 1):
         kind = item.get('kind', 'item')
