@@ -38,7 +38,7 @@ export const B2U20_GRAMMAR = [
     "exercises": [
       {
         "kind": "choice",
-        "q": "Which sentence reports without naming who said it?",
+        "q": "Which sentence reports the claim in the impersonal passive?",
         "options": [
           "it is said that the lift fails twice a year.",
           "it says that the lift fails twice a year.",
