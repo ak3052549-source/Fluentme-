@@ -1,0 +1,681 @@
+{
+    "unit": "C1U13",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U13-2-natural.mp3",
+            "text": "intent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntˈɛnt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-2-slow.mp3",
+            "text": "intent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntˈɛnt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-3-natural.mp3",
+            "text": "orientation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɔːɹiəntˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U13-3-slow.mp3",
+            "text": "orientation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɔːɹiəntˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U13-4-natural.mp3",
+            "text": "partial",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈɑːɹʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U13-4-slow.mp3",
+            "text": "partial",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈɑːɹʃəl"
+        },
+        {
+            "file": "public/wordaudio/C1U13-5-natural.mp3",
+            "text": "persist",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɚsˈɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U13-5-slow.mp3",
+            "text": "persist",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɚsˈɪst"
+        },
+        {
+            "file": "public/wordaudio/C1U13-6-natural.mp3",
+            "text": "inclusion",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪŋklˈuːʒən"
+        },
+        {
+            "file": "public/wordaudio/C1U13-6-slow.mp3",
+            "text": "inclusion",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪŋklˈuːʒən"
+        },
+        {
+            "file": "public/wordaudio/C1U13-7-natural.mp3",
+            "text": "proclaim",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹəklˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/C1U13-7-slow.mp3",
+            "text": "proclaim",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹəklˈeɪm"
+        },
+        {
+            "file": "public/wordaudio/C1U13-8-natural.mp3",
+            "text": "overwhelm",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌoʊvɚwˈɛlm"
+        },
+        {
+            "file": "public/wordaudio/C1U13-8-slow.mp3",
+            "text": "overwhelm",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌoʊvɚwˈɛlm"
+        },
+        {
+            "file": "public/wordaudio/C1U13-9-natural.mp3",
+            "text": "irrelevant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪɹˈɛlᵻvənt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-9-slow.mp3",
+            "text": "irrelevant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪɹˈɛlᵻvənt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-11-natural.mp3",
+            "text": "intact",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntˈækt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-11-slow.mp3",
+            "text": "intact",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntˈækt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-12-natural.mp3",
+            "text": "fragment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹˈæɡmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-12-slow.mp3",
+            "text": "fragment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹˈæɡmənt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-14-natural.mp3",
+            "text": "indicator",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɪndᵻkˌeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U13-14-slow.mp3",
+            "text": "indicator",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɪndᵻkˌeɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U13-15-natural.mp3",
+            "text": "initiate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnˈɪʃɪˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-15-slow.mp3",
+            "text": "initiate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnˈɪʃɪˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-16-natural.mp3",
+            "text": "intensity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪntˈɛnsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U13-16-slow.mp3",
+            "text": "intensity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪntˈɛnsᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U13-17-natural.mp3",
+            "text": "oblige",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "əblˈaɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U13-17-slow.mp3",
+            "text": "oblige",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "əblˈaɪdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U13-18-natural.mp3",
+            "text": "occurrence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "əkˈɜːɹəns"
+        },
+        {
+            "file": "public/wordaudio/C1U13-18-slow.mp3",
+            "text": "occurrence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "əkˈɜːɹəns"
+        },
+        {
+            "file": "public/wordaudio/C1U13-20-natural.mp3",
+            "text": "logic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɑːdʒɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U13-20-slow.mp3",
+            "text": "logic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɑːdʒɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U13-21-natural.mp3",
+            "text": "lengthy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛŋθi"
+        },
+        {
+            "file": "public/wordaudio/C1U13-21-slow.mp3",
+            "text": "lengthy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛŋθi"
+        },
+        {
+            "file": "public/wordaudio/C1U13-22-natural.mp3",
+            "text": "likewise",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈaɪkwaɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U13-22-slow.mp3",
+            "text": "likewise",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈaɪkwaɪz"
+        },
+        {
+            "file": "public/wordaudio/C1U13-24-natural.mp3",
+            "text": "literary",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɪɾɚɹˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U13-24-slow.mp3",
+            "text": "literary",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɪɾɚɹˌɛɹi"
+        },
+        {
+            "file": "public/wordaudio/C1U13-28-natural.mp3",
+            "text": "frequent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "fɹˈiːkwənt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-28-slow.mp3",
+            "text": "frequent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "fɹˈiːkwənt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-30-natural.mp3",
+            "text": "persistent",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɚsˈɪstənt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-30-slow.mp3",
+            "text": "persistent",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɚsˈɪstənt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-32-natural.mp3",
+            "text": "hidden",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɪdən"
+        },
+        {
+            "file": "public/wordaudio/C1U13-32-slow.mp3",
+            "text": "hidden",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɪdən"
+        },
+        {
+            "file": "public/wordaudio/C1U13-33-natural.mp3",
+            "text": "sum up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌm ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U13-33-slow.mp3",
+            "text": "sum up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌm ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U13-34-natural.mp3",
+            "text": "boil down",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɔɪl dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U13-34-slow.mp3",
+            "text": "boil down",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɔɪl dˈaʊn"
+        },
+        {
+            "file": "public/wordaudio/C1U13-35-natural.mp3",
+            "text": "leave out",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈiːv ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-35-slow.mp3",
+            "text": "leave out",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈiːv ˈaʊt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-1-natural.mp3",
+            "text": "contemplate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːntəmplˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-1-slow.mp3",
+            "text": "contemplate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːntəmplˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U13-10-natural.mp3",
+            "text": "exceptional",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛksˈɛpʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U13-10-slow.mp3",
+            "text": "exceptional",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛksˈɛpʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U13-13-natural.mp3",
+            "text": "occasional",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "əkˈeɪʒənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U13-13-slow.mp3",
+            "text": "occasional",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "əkˈeɪʒənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U13-19-natural.mp3",
+            "text": "sensitivity",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˌɛnsɪtˈɪvᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U13-19-slow.mp3",
+            "text": "sensitivity",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˌɛnsɪtˈɪvᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/C1U13-23-natural.mp3",
+            "text": "surpass",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sɚpˈæs"
+        },
+        {
+            "file": "public/wordaudio/C1U13-23-slow.mp3",
+            "text": "surpass",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sɚpˈæs"
+        },
+        {
+            "file": "public/wordaudio/C1U13-25-natural.mp3",
+            "text": "defy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻfˈaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U13-25-slow.mp3",
+            "text": "defy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻfˈaɪ"
+        },
+        {
+            "file": "public/wordaudio/C1U13-26-natural.mp3",
+            "text": "bolster",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈoʊlstɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U13-26-slow.mp3",
+            "text": "bolster",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈoʊlstɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U13-27-natural.mp3",
+            "text": "applaud",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐplˈɔːd"
+        },
+        {
+            "file": "public/wordaudio/C1U13-27-slow.mp3",
+            "text": "applaud",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐplˈɔːd"
+        },
+        {
+            "file": "public/wordaudio/C1U13-29-natural.mp3",
+            "text": "intervention",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪntɚvˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U13-29-slow.mp3",
+            "text": "intervention",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪntɚvˈɛnʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U13-31-natural.mp3",
+            "text": "renowned",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻnˈaʊnd"
+        },
+        {
+            "file": "public/wordaudio/C1U13-31-slow.mp3",
+            "text": "renowned",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻnˈaʊnd"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U13S-2-sentence.mp3",
+            "text": "The intent is stated in the second paragraph and never again.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-3-sentence.mp3",
+            "text": "The orientation of the whole piece changes in the last page.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-4-sentence.mp3",
+            "text": "A partial reading of the report gave the wrong number.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-5-sentence.mp3",
+            "text": "The same claim persists through all six sections.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-6-sentence.mp3",
+            "text": "The inclusion of one example decides how the rule is read.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-7-sentence.mp3",
+            "text": "The last page proclaims a result the first four sections deny.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-8-sentence.mp3",
+            "text": "Six examples overwhelm the reader and hide the rule.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-9-sentence.mp3",
+            "text": "The second table is irrelevant to the argument and takes a page.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-11-sentence.mp3",
+            "text": "The rule survives the cut intact and the example does not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-12-sentence.mp3",
+            "text": "A fragment of a quotation can reverse what the writer said.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-14-sentence.mp3",
+            "text": "The first sentence is the indicator of what the writer wants.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-15-sentence.mp3",
+            "text": "The writer initiates the argument with a question.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-16-sentence.mp3",
+            "text": "The intensity of the last paragraph is what the summary loses.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-17-sentence.mp3",
+            "text": "The evidence obliges the writer to name the source.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-18-sentence.mp3",
+            "text": "The occurrence is mentioned once and never explained.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-20-sentence.mp3",
+            "text": "The logic holds for two sections and then stops.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-21-sentence.mp3",
+            "text": "The lengthy version repeats one point and never names the source.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-22-sentence.mp3",
+            "text": "The second report does likewise and reaches the opposite end.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-24-sentence.mp3",
+            "text": "The literary example is the one the summary drops first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-28-sentence.mp3",
+            "text": "The frequent use of the passive keeps the doer out of the sentence.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-30-sentence.mp3",
+            "text": "The persistent question in the piece is who pays.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-32-sentence.mp3",
+            "text": "The hidden premise is in the first clause of the second paragraph.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-33-sentence.mp3",
+            "text": "Sum up the argument in one sentence before you answer it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-34-sentence.mp3",
+            "text": "It boils down to one question and the writer avoids it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-35-sentence.mp3",
+            "text": "Leave out the story and the rule still stands on its own.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-1-sentence.mp3",
+            "text": "The opening line invites the reader to contemplate a cause it never shows.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-10-sentence.mp3",
+            "text": "One exceptional case is not enough to carry the rule.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-13-sentence.mp3",
+            "text": "An occasional repetition is style, and a frequent one is padding.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-19-sentence.mp3",
+            "text": "The sensitivity of the subject is why the summary names no one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-23-sentence.mp3",
+            "text": "The second draft surpasses the first in one page and loses its evidence.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-25-sentence.mp3",
+            "text": "Two figures defy the explanation the report gives.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-26-sentence.mp3",
+            "text": "One quotation bolsters the claim and the other weakens it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-27-sentence.mp3",
+            "text": "The review applauds the method and questions the conclusion.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-29-sentence.mp3",
+            "text": "The writer's intervention is in the last paragraph, where she stops reporting.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U13S-31-sentence.mp3",
+            "text": "The renowned name on the cover is not the person who wrote it.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

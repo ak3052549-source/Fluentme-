@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D252: [
+        { q: "In Listening 1, what does the editor say the first line does?", options: ["It sets the orientation of everything after it.", "It names the second source.", "It gives the date of the second payment.", "It repeats the last page."], answer: 0, why: '"Then the intent of the first line is to set the orientation of everything after it."' },
+    ],
+    D253: [
+        { q: "In Listening 2, what does the guideline say about length?", options: ["One page.", "Two pages.", "Four pages.", "No limit."], answer: 0, why: '"The guideline says one page and we are at four."' },
+    ],
+    D254: [
+        { q: "In Listening 3, what does the panel say one occurrence of a word is not?", options: ["A theme.", "A summary.", "An index.", "A declaration."], answer: 0, why: '"One occurrence of the word is not a theme."' },
+    ],
     D249: [
         { q: "What did the committee see as the first problem?", options: ["The trial began before the committee met.", "The consent form was much too long to read.", "The samples were kept in a locked room.", "The sponsor wrote the abstract without the committee."], answer: 0, why: "\"The clinical trial began before the committee met, and that is the first problem.\"" },
         { q: "What was measured and what was not?", options: ["Effectiveness was measured and the harm was not.", "The harm was measured and the cost was not.", "Nothing was measured.", "Both were measured twice."], answer: 0, why: "\"Effectiveness was measured and the harm was not.\"" },
@@ -2226,6 +2235,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D249: { a: 'رئيسة المجلس', b: 'الباحث' },
     D250: { a: 'الباحثة', b: 'عضو المجلس' },
     D251: { a: 'الباحثة', b: 'المسؤول المالي' },
+    D252: { a: 'الباحثة', b: 'المحرّر' },
+    D253: { a: 'المحرّرة', b: 'الكاتب' },
+    D254: { a: 'عضو اللجنة', b: 'الكاتبة' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
