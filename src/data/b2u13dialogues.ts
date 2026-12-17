@@ -135,7 +135,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "C",
                 "en": "Then show me where the stock will stand.",
-                "ar": "إذن أريني أين ستقف البضاعة."
+                "ar": "إذن أريني أين سيقف المخزون."
             },
             {
                 "who": "A",
@@ -294,7 +294,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Six hundred and forty, and the stock cost us two hundred of it, and the retail price is on the board.",
-                "ar": "ستمئة وأربعون، والبضاعة كلّفتنا مئتين منها، وسعر البيع على اللوحة."
+                "ar": "ستمئة وأربعون، والمخزون كلّفنا مئتين منها، وسعر البيع على اللوحة."
             },
             {
                 "who": "B",

@@ -239,7 +239,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The repair works. The question is whether we can pull off the same thing thirty-four times.",
-                "ar": "الإصلاح يعمل. والسؤال هل نستطيع فعل الشيء نفسه أربعًا وثلاثين مرة."
+                "ar": "الإصلاح يعمل. والسؤال هل نستطيع إنجاز الشيء نفسه أربعًا وثلاثين مرة."
             },
             {
                 "who": "A",

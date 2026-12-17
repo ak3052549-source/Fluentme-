@@ -81,7 +81,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Tell that to a family that has grown wheat for sixty years, and to the ones with cattle.",
-                "ar": "قل ذلك لأسرة زرعت القمح ستين سنة، ولأصحاب الأبقار."
+                "ar": "قل ذلك لأسرة زرعت القمح ستين سنة، ولأصحاب الماشية."
             },
             {
                 "who": "B",
@@ -324,7 +324,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The greenhouse uses a tenth of the water and gives three harvests, and the yield is three times the field.",
-                "ar": "الدفيئة تستخدم عُشر الماء وتعطي ثلاثة محاصيل، والمحصول ثلاثة أمثال الحقل."
+                "ar": "الدفيئة تستخدم عُشر الماء وتعطي ثلاثة محاصيل، والإنتاج ثلاثة أمثال الحقل."
             },
             {
                 "who": "B",

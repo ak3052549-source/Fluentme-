@@ -235,7 +235,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "You want an account for savings. How much can you set aside each month?",
-                "ar": "تريدين حسابًا للتوفير. كم تستطيعين أن تعزلي كل شهر؟"
+                "ar": "تريدين حسابًا للمدّخرات. كم تستطيعين أن تعزلي كل شهر؟"
             },
             {
                 "who": "A",

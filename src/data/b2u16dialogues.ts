@@ -200,7 +200,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "It is us. Hold at twenty and I will check from home, and tell the team to look out for the queue.",
-                "ar": "هو منّا. أبقيه عند عشرين وسأتحقق من البيت، وقولي للفريق أن يراقب الصف."
+                "ar": "هو منّا. أبقيه عند عشرين وسأتحقق من البيت، وقولي للفريق أن ينتبه للصف."
             },
             {
                 "who": "A",
@@ -269,7 +269,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "We released with a warning.",
-                "ar": "أصدرنا مع تنبيه."
+                "ar": "أصدرنا مع تحذير."
             },
             {
                 "who": "C",
@@ -339,7 +339,7 @@ export const B2U16_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And put it in the application itself, so the next person does not have to ask for assistance.",
-                "ar": "ضعها في التطبيق نفسه، حتى لا يضطر القادم إلى طلب المساعدة."
+                "ar": "ضعيها في التطبيق نفسه، حتى لا يضطر القادم إلى طلب المساعدة."
             }
         ]
     }

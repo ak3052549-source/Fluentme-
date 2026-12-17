@@ -180,7 +180,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Rotten stock is a loss twice: once when we buy it, once when we throw it out.",
-                "ar": "البضاعة التالفة خسارة مرتين: مرة حين نشتريها، ومرة حين نرميها."
+                "ar": "البضاعة الفاسدة خسارة مرتين: مرة حين نشتريها، ومرة حين نرميها."
             },
             {
                 "who": "C",
@@ -264,7 +264,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "B",
                 "en": "They will come back when the next discount is on, and the manufacturer will send another offer in the spring, after the export season.",
-                "ar": "سيعودون حين يكون الخصم القادم، والمصنع سيرسل عرضًا آخر في الربيع، بعد موسم التصدير."
+                "ar": "سيعودون حين يكون الخصم القادم، والمصنّع سيرسل عرضًا آخر في الربيع، بعد موسم التصدير."
             },
             {
                 "who": "A",
@@ -339,7 +339,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I am a retailer with one till and no room. That is the whole of it.",
-                "ar": "أنا تاجرة بصندوق واحد ولا مكان عندي. هذا كل الأمر."
+                "ar": "أنا تاجرة تجزئة بصندوق واحد ولا مكان عندي. هذا كل الأمر."
             }
         ]
     }
