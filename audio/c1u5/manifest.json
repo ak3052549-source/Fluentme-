@@ -1,0 +1,681 @@
+{
+    "unit": "C1U5",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U5-1-natural.mp3",
+            "text": "allocate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæləkˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U5-1-slow.mp3",
+            "text": "allocate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæləkˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U5-2-natural.mp3",
+            "text": "allocation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌæləkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U5-2-slow.mp3",
+            "text": "allocation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌæləkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U5-3-natural.mp3",
+            "text": "surplus",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɜːplʌs"
+        },
+        {
+            "file": "public/wordaudio/C1U5-3-slow.mp3",
+            "text": "surplus",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɜːplʌs"
+        },
+        {
+            "file": "public/wordaudio/C1U5-4-natural.mp3",
+            "text": "deteriorate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪtˈiəɹɪɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U5-4-slow.mp3",
+            "text": "deteriorate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪtˈiəɹɪɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U5-5-natural.mp3",
+            "text": "stake",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈeɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U5-5-slow.mp3",
+            "text": "stake",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈeɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U5-6-natural.mp3",
+            "text": "parameter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɚɹˈæmɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-6-slow.mp3",
+            "text": "parameter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɚɹˈæmɪɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-7-natural.mp3",
+            "text": "strategic",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɹətˈiːdʒɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U5-7-slow.mp3",
+            "text": "strategic",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɹətˈiːdʒɪk"
+        },
+        {
+            "file": "public/wordaudio/C1U5-8-natural.mp3",
+            "text": "levy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛvi"
+        },
+        {
+            "file": "public/wordaudio/C1U5-8-slow.mp3",
+            "text": "levy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛvi"
+        },
+        {
+            "file": "public/wordaudio/C1U5-9-natural.mp3",
+            "text": "quota",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kwˈoʊɾə"
+        },
+        {
+            "file": "public/wordaudio/C1U5-9-slow.mp3",
+            "text": "quota",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kwˈoʊɾə"
+        },
+        {
+            "file": "public/wordaudio/C1U5-10-natural.mp3",
+            "text": "subsidy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈʌbsɪdi"
+        },
+        {
+            "file": "public/wordaudio/C1U5-10-slow.mp3",
+            "text": "subsidy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈʌbsɪdi"
+        },
+        {
+            "file": "public/wordaudio/C1U5-11-natural.mp3",
+            "text": "turnover",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɜːnoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-11-slow.mp3",
+            "text": "turnover",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɜːnoʊvɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-12-natural.mp3",
+            "text": "tolerance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈɑːlɚɹəns"
+        },
+        {
+            "file": "public/wordaudio/C1U5-12-slow.mp3",
+            "text": "tolerance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈɑːlɚɹəns"
+        },
+        {
+            "file": "public/wordaudio/C1U5-13-natural.mp3",
+            "text": "magnitude",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈæɡnɪtˌuːd"
+        },
+        {
+            "file": "public/wordaudio/C1U5-13-slow.mp3",
+            "text": "magnitude",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈæɡnɪtˌuːd"
+        },
+        {
+            "file": "public/wordaudio/C1U5-15-natural.mp3",
+            "text": "sacrifice",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈækɹᵻfˌaɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U5-15-slow.mp3",
+            "text": "sacrifice",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈækɹᵻfˌaɪs"
+        },
+        {
+            "file": "public/wordaudio/C1U5-16-natural.mp3",
+            "text": "minimal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɪnɪməl"
+        },
+        {
+            "file": "public/wordaudio/C1U5-16-slow.mp3",
+            "text": "minimal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɪnɪməl"
+        },
+        {
+            "file": "public/wordaudio/C1U5-17-natural.mp3",
+            "text": "diminish",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dᵻmˈɪnɪʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-17-slow.mp3",
+            "text": "diminish",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dᵻmˈɪnɪʃ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-18-natural.mp3",
+            "text": "halt",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɔlt"
+        },
+        {
+            "file": "public/wordaudio/C1U5-18-slow.mp3",
+            "text": "halt",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɔlt"
+        },
+        {
+            "file": "public/wordaudio/C1U5-19-natural.mp3",
+            "text": "plunge",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "plˈʌndʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-19-slow.mp3",
+            "text": "plunge",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "plˈʌndʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-20-natural.mp3",
+            "text": "surge",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɜːdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-20-slow.mp3",
+            "text": "surge",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɜːdʒ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-21-natural.mp3",
+            "text": "cut back",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈʌt bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C1U5-21-slow.mp3",
+            "text": "cut back",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈʌt bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C1U5-22-natural.mp3",
+            "text": "scale back",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skˈeɪl bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C1U5-22-slow.mp3",
+            "text": "scale back",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skˈeɪl bˈæk"
+        },
+        {
+            "file": "public/wordaudio/C1U5-23-natural.mp3",
+            "text": "make do",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˌeɪk dˈuː"
+        },
+        {
+            "file": "public/wordaudio/C1U5-23-slow.mp3",
+            "text": "make do",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˌeɪk dˈuː"
+        },
+        {
+            "file": "public/wordaudio/C1U5-24-natural.mp3",
+            "text": "roughly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌfli"
+        },
+        {
+            "file": "public/wordaudio/C1U5-24-slow.mp3",
+            "text": "roughly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌfli"
+        },
+        {
+            "file": "public/wordaudio/C1U5-25-natural.mp3",
+            "text": "hence",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˈɛns"
+        },
+        {
+            "file": "public/wordaudio/C1U5-25-slow.mp3",
+            "text": "hence",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˈɛns"
+        },
+        {
+            "file": "public/wordaudio/C1U5-26-natural.mp3",
+            "text": "exceed",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛksˈiːd"
+        },
+        {
+            "file": "public/wordaudio/C1U5-26-slow.mp3",
+            "text": "exceed",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛksˈiːd"
+        },
+        {
+            "file": "public/wordaudio/C1U5-27-natural.mp3",
+            "text": "excessive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛksˈɛsɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U5-27-slow.mp3",
+            "text": "excessive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛksˈɛsɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U5-28-natural.mp3",
+            "text": "steadily",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɛdili"
+        },
+        {
+            "file": "public/wordaudio/C1U5-28-slow.mp3",
+            "text": "steadily",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɛdili"
+        },
+        {
+            "file": "public/wordaudio/C1U5-29-natural.mp3",
+            "text": "strictly",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɹˈɪktli"
+        },
+        {
+            "file": "public/wordaudio/C1U5-29-slow.mp3",
+            "text": "strictly",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɹˈɪktli"
+        },
+        {
+            "file": "public/wordaudio/C1U5-30-natural.mp3",
+            "text": "trigger",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tɹˈɪɡɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-30-slow.mp3",
+            "text": "trigger",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tɹˈɪɡɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-31-natural.mp3",
+            "text": "undergo",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌʌndɚɡˈoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-31-slow.mp3",
+            "text": "undergo",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌʌndɚɡˈoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-32-natural.mp3",
+            "text": "welfare",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɛlfɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-32-slow.mp3",
+            "text": "welfare",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɛlfɛɹ"
+        },
+        {
+            "file": "public/wordaudio/C1U5-33-natural.mp3",
+            "text": "workforce",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "wˈɜːkfɔːɹs"
+        },
+        {
+            "file": "public/wordaudio/C1U5-33-slow.mp3",
+            "text": "workforce",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "wˈɜːkfɔːɹs"
+        },
+        {
+            "file": "public/wordaudio/C1U5-34-natural.mp3",
+            "text": "significance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sɪɡnˈɪfɪkəns"
+        },
+        {
+            "file": "public/wordaudio/C1U5-34-slow.mp3",
+            "text": "significance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sɪɡnˈɪfɪkəns"
+        },
+        {
+            "file": "public/wordaudio/C1U5-35-natural.mp3",
+            "text": "dominant",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈɑːmɪnənt"
+        },
+        {
+            "file": "public/wordaudio/C1U5-35-slow.mp3",
+            "text": "dominant",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈɑːmɪnənt"
+        },
+        {
+            "file": "public/wordaudio/C1U5-14-natural.mp3",
+            "text": "offset",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈɔfsɛt"
+        },
+        {
+            "file": "public/wordaudio/C1U5-14-slow.mp3",
+            "text": "offset",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈɔfsɛt"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U5S-1-sentence.mp3",
+            "text": "We allocated two thirds of the budget to the second team.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-2-sentence.mp3",
+            "text": "The allocation was decided in June and never revisited.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-3-sentence.mp3",
+            "text": "The surplus from last year pays for one of the two hires.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-4-sentence.mp3",
+            "text": "The service will deteriorate before the second team is paid.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-5-sentence.mp3",
+            "text": "Every department has a stake in the order of the cuts.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-6-sentence.mp3",
+            "text": "The parameter nobody argues about is the wage bill.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-7-sentence.mp3",
+            "text": "The cut looks small and it is the most strategic one.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-8-sentence.mp3",
+            "text": "The levy on the second property funds the service.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-9-sentence.mp3",
+            "text": "The finance officer set a fixed quota of two hires per department.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-10-sentence.mp3",
+            "text": "The subsidy keeps the bus fare at half its cost.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-11-sentence.mp3",
+            "text": "Turnover fell in the second quarter and nobody said so.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-12-sentence.mp3",
+            "text": "There is no tolerance left for a third delay.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-13-sentence.mp3",
+            "text": "Nobody has measured the magnitude of the cut yet.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-15-sentence.mp3",
+            "text": "The sacrifice is the training budget, and it will show in a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-16-sentence.mp3",
+            "text": "The effect on the service is minimal for two quarters.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-17-sentence.mp3",
+            "text": "The case for the second team diminishes every month it waits.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-18-sentence.mp3",
+            "text": "We halted the second launch and kept the first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-19-sentence.mp3",
+            "text": "Demand plunged in the week the price went up.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-20-sentence.mp3",
+            "text": "Costs surge every winter, and the plan never allows for it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-21-sentence.mp3",
+            "text": "We cut back on travel before we cut back on people.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-22-sentence.mp3",
+            "text": "They scaled back the launch to two cities.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-23-sentence.mp3",
+            "text": "We can make do with one van until March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-24-sentence.mp3",
+            "text": "Roughly a third of the cost is the second review.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-25-sentence.mp3",
+            "text": "The second payment is late; hence the order of the cuts.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-26-sentence.mp3",
+            "text": "The spend will exceed the plan by the end of March.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-27-sentence.mp3",
+            "text": "The second review is not excessive; the first one was.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-28-sentence.mp3",
+            "text": "The wage bill has risen steadily for three years.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-29-sentence.mp3",
+            "text": "Strictly speaking, the surplus belongs to next year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-30-sentence.mp3",
+            "text": "A second missed payment triggers the review.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-31-sentence.mp3",
+            "text": "The service will undergo a full review in April.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-32-sentence.mp3",
+            "text": "Welfare spending is the line nobody wants to defend out loud.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-33-sentence.mp3",
+            "text": "A third of the workforce is on a temporary contract.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-34-sentence.mp3",
+            "text": "The significance of the order is that the small cuts came first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-35-sentence.mp3",
+            "text": "The dominant cost is the wage bill, and everyone knows it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U5S-14-sentence.mp3",
+            "text": "The second hire is a partial offset against the first contract, but only in year two.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}

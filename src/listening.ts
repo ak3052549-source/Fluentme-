@@ -5,6 +5,21 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D228: [
+        { q: "In Listening 1, what does the chair say is the dominant cost?", options: ["The wage bill.", "The second review.", "The travel budget.", "The levy."], answer: 0, why: "\"Then the dominant cost is the wage bill, and everyone in this room knows it.\"" },
+        { q: "What does a second missed payment do?", options: ["It triggers the review, which freezes hiring.", "It cancels the second team.", "It raises the levy.", "It moves the meeting to June."], answer: 0, why: "\"A second missed payment triggers the review, and the review freezes hiring.\"" },
+        { q: "Which line is ring-fenced?", options: ["The levy on the second property.", "The surplus from last year.", "The training budget.", "The travel budget."], answer: 0, why: "\"The levy on the second property funds the service, and it is ring-fenced.\"" },
+    ],
+    D229: [
+        { q: "In Listening 2, when does the second hire pay for itself?", options: ["In year two.", "In year one.", "In two quarters.", "Never."], answer: 0, why: "\"The second hire offsets the loss of the first contract, but only in year two.\"" },
+        { q: "What does the chair want a number on?", options: ["The deterioration.", "The travel budget.", "The wage bill.", "The second city."], answer: 0, why: "\"Count it. Put a number on the deterioration.\"" },
+        { q: "What happens to the launch in the same week?", options: ["It is scaled back to two cities.", "It is cancelled completely.", "It moves to March.", "It is sold to the second team."], answer: 0, why: "\"They scaled back the launch to two cities in the same week.\"" },
+    ],
+    D230: [
+        { q: "In Listening 3, what will the manager remember?", options: ["Who warned him.", "The order of the cuts.", "The second payment.", "The minutes."], answer: 0, why: "\"Then we undergo this whole meeting again, and I will remember who warned me.\"" },
+        { q: "What does he say about the order he signs?", options: ["He did not choose it and will sign it.", "He chose it himself.", "He will refuse to sign it.", "He will change it in April."], answer: 0, why: "\"I did not choose that order, and I will sign it.\"" },
+        { q: "What will the second review undergo in April?", options: ["A full check.", "A new budget.", "A second launch.", "A pay rise."], answer: 0, why: "\"The second review will undergo a full check in April.\"" },
+    ],
     D225: [
         { q: "In Listening 1, what does accountability mean here?", options: ["The name, not the department.", "The department, not the name.", "A statement to the newspaper.", "A review with no date."], answer: 0, why: "\"And accountability means the name is on the page, not the department.\"" },
         { q: "What will the panel condemn?", options: ["The delay.", "The officer.", "The letter.", "The review."], answer: 0, why: "\"The panel will condemn the delay whether we explain it or not.\"" },
@@ -2082,6 +2097,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D225: { a: 'مسؤولة الاتصال', b: 'المدير' },
     D226: { a: 'المحقّقة', b: 'رئيس اللجنة' },
     D227: { a: 'مسؤولة الاتصال', b: 'المدير' },
+    D228: { a: 'مديرة المالية', b: 'الرئيس' },
+    D229: { a: 'مديرة المالية', b: 'الرئيس' },
+    D230: { a: 'مديرة المالية', b: 'الرئيس' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
