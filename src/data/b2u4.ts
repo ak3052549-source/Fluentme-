@@ -239,7 +239,7 @@ export const B2U4 = [
         "pos": "اسم",
         "sense": "a strong hope to achieve something",
         "ex_en": "My aspiration was to fly, not to teach.",
-        "ex_ar": "كان تطلّعي أن أطير، لا أن أدرّس.",
+        "ex_ar": "كان طموحي أن أطير، لا أن أدرّس.",
         "section": "B2U4S4",
         "src": "open-profile-selection"
     },

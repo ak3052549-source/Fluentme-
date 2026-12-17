@@ -74,7 +74,7 @@ export const B2U3 = [
         "pos": "اسم",
         "sense": "willingness to change a plan when it helps someone",
         "ex_en": "There is some flexibility about which night you cook.",
-        "ex_ar": "هناك استعداد لتغيير الليلة التي تطبخ فيها.",
+        "ex_ar": "هناك مرونة في تغيير الليلة التي تطبخ فيها.",
         "section": "B2U3S1",
         "src": "open-profile-selection"
     },
@@ -107,7 +107,7 @@ export const B2U3 = [
         "pos": "صفة",
         "sense": "not wanting to do something, so you delay it",
         "ex_en": "He was reluctant to raise the subject of the dishes a third time.",
-        "ex_ar": "كان غير راغب في إثارة موضوع الأطباق مرة ثالثة.",
+        "ex_ar": "كان مترددًا في إثارة موضوع الأطباق مرة ثالثة.",
         "section": "B2U3S2",
         "src": "open-profile-selection"
     },
@@ -129,7 +129,7 @@ export const B2U3 = [
         "pos": "فعل",
         "sense": "accept something you do not like without complaining",
         "ex_en": "I can tolerate noise until eleven, not after midnight.",
-        "ex_ar": "أستطيع أن أتقبّل الضجيج حتى الحادية عشرة، لا بعد منتصف الليل.",
+        "ex_ar": "أستطيع أن أتحمّل الضجيج حتى الحادية عشرة، لا بعد منتصف الليل.",
         "section": "B2U3S2",
         "src": "open-profile-selection"
     },

@@ -129,7 +129,7 @@ export const B2U6 = [
         "pos": "اسم",
         "sense": "a calculation of what will happen later",
         "ex_en": "My projection says we finish on Wednesday, not Friday.",
-        "ex_ar": "حسابي يقول إننا ننتهي الأربعاء، لا الجمعة.",
+        "ex_ar": "تقديري أننا ننتهي الأربعاء، لا الجمعة.",
         "section": "B2U6S2",
         "src": "open-profile-selection"
     },
@@ -305,7 +305,7 @@ export const B2U6 = [
         "pos": "اسم",
         "sense": "an outside expert brought in to advise",
         "ex_en": "A consultant reviewed the process in October.",
-        "ex_ar": "راجع خبير خارجي العملية في أكتوبر.",
+        "ex_ar": "راجع مستشارنا العملية في أكتوبر.",
         "section": "B2U6S4",
         "src": "open-profile-selection"
     },
