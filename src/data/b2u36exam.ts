@@ -25,7 +25,7 @@ export const B2U36_EXAM = [
             "quiet"
         ],
         "answer": 0,
-        "why": "Risky means likely to go wrong, and paint beside a boiler is left there anyway, with a reason."
+        "why": "Risky means likely to go wrong, and paint beside a boiler is a risk nobody has removed."
     },
     {
         "kind": "word",

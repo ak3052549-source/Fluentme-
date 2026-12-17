@@ -13,8 +13,8 @@ export const B2U1_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Of course. What room does your message give?",
-                "ar": "بالتأكيد. ما رقم القاعة في رسالتك؟"
+                "en": "Of course. What room does it say?",
+                "ar": "بالتأكيد. ماذا تقول رسالتك عن القاعة؟"
             },
             {
                 "who": "A",
@@ -257,7 +257,7 @@ export const B2U1_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "I'll do that. Could you follow up if you find out where it came from?",
+                "en": "I'll do that. Could you follow up with me if you find out where it came from?",
                 "ar": "سأفعل ذلك. هل يمكنك متابعة الأمر معي إذا عرفت مصدرها؟"
             },
             {

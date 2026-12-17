@@ -259,8 +259,8 @@ export const B2U2_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "That wall is solid, so it will hold. Send me a photo of the place first.",
-                "ar": "ذلك الحائط صلب، فسيتحمّل الوزن. أرسل لي صورة للمكان أولًا."
+                "en": "That wall is solid, so it will hold. Send me a photo of the spot first.",
+                "ar": "ذلك الحائط صلب، فسيتحمّل الوزن. أرسل لي صورة للبقعة أولًا."
             },
             {
                 "who": "B",

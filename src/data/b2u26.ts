@@ -325,7 +325,7 @@ export const B2U26 = [
         "unit": "B2U26",
         "en": "barbecue",
         "pos": "اسم",
-        "sense": "cooking and eating outside over fire",
+        "sense": "cooking and eating outside over a fire",
         "ex_en": "The barbecue is at Mariam's, and everyone brings what they would rather not share.",
         "ex_ar": "الشواء عند مريم، وكل واحد يحضر ما يفضّل ألا يشاركه.",
         "section": "B2U26S5",

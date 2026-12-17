@@ -159,8 +159,8 @@ export const B2U3_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The last note caused a quarrel between the other two, and it lasted three days.",
-                "ar": "الملاحظة السابقة سبّبت مشاجرة بين الآخرين، واستمرت ثلاثة أيام."
+                "en": "The last note caused a quarrel between two of the others, and it lasted three days.",
+                "ar": "الملاحظة السابقة سبّبت مشاجرة بين اثنين من الآخرين، واستمرت ثلاثة أيام."
             },
             {
                 "who": "B",
@@ -238,8 +238,8 @@ export const B2U3_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Can we talk about the sofa? She has been on it for six nights.",
-                "ar": "هل يمكننا التحدث عن الأريكة؟ أمضت عليها ست ليالٍ."
+                "en": "Can we talk about your friend? She has been on the sofa for six nights.",
+                "ar": "هل يمكننا التحدث عن صديقتك؟ أمضت على الأريكة ست ليالٍ."
             },
             {
                 "who": "B",

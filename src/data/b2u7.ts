@@ -392,7 +392,7 @@ export const B2U7 = [
         "en": "reach out",
         "pos": "فعل مركب",
         "sense": "contact people to offer help or ask for it",
-        "ex_en": "We reach out to the buildings on this side of the road.",
+        "ex_en": "We reach out to every household on this side of the road.",
         "ex_ar": "نتواصل مع أهل المباني في هذا الجانب من الطريق.",
         "section": "B2U7S5",
         "src": "open-profile-selection"

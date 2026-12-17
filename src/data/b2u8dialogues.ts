@@ -243,8 +243,8 @@ export const B2U8_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The thanks stay, the questions go down to two. The grant paid for the whole evening, so we cannot run past it.",
-                "ar": "يبقى الشكر، وتنزل الأسئلة إلى اثنين. المنحة دفعت ثمن الأمسية كلها، فلا يمكننا أن نتجاوز وقتها."
+                "en": "The thanks stay, the questions go down to two. The grant paid for the whole evening, so we cannot run past ten.",
+                "ar": "يبقى الشكر، وتنزل الأسئلة إلى اثنين. المنحة دفعت ثمن الأمسية كلها، فلا يمكننا أن نتجاوز العاشرة."
             },
             {
                 "who": "B",

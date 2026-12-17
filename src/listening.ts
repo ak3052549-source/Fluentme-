@@ -1553,7 +1553,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "What will the chair do if the list and the calls disagree?", options: ["Say so in writing.", "Close the hearing.", "Order a second hearing.", "Accept the company's version."], answer: 0, why: "\"it will say so in writing.\"" },
     ],
     D162: [
-        { q: "In Listening 1, what is the error in the rota?", options: ["One name appears twice on Friday and one not at all on Monday.", "Two people are on the same shift.", "The senior person was left off.", "Friday and Monday are swapped."], answer: 0, why: "\"There is one name on Friday twice and one name on Monday not at all.\"" },
+        { q: "In Listening 1, what is the error in the rota?", options: ["One name appears twice on Friday and one not at all on Monday.", "Two people are on the same shift.", "The senior person was left off.", "Friday and Monday are swapped."], answer: 0, why: "\"One name is on Friday twice, and one is missing from Monday altogether.\"" },
         { q: "Why does Hana refuse to leave the junior alone?", options: ["She is junior and inexperienced, and alone is a different question.", "She is on holiday that day.", "The supervisor asked her not to.", "She has not been trained."], answer: 0, why: "\"She is junior and she is inexperienced, and alone is a different question.\"" },
         { q: "What does Hana add to the written note?", options: ["That the rota measures arrival and nothing else.", "That the supervisor was in a hurry.", "That the shift needs two people always.", "That punctuality should not be measured."], answer: 0, why: "\"That the rota measures arrival and nothing else.\"" },
     ],

@@ -49,7 +49,7 @@ export const B2U12_GRAMMAR = [
           "the early you book, the cheaper the ticket is."
         ],
         "answer": 0,
-        "why": "Both halves take the comparative: the earlier ..., the cheaper ...."
+        "why": "Both halves take the comparative: the earlier ..., the cheaper ."
       },
       {
         "kind": "choice",

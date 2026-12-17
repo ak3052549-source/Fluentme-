@@ -210,7 +210,7 @@ export const B2U12_DIALOGUES = [
             },
             {
                 "who": "C",
-                "en": "I can stop it today. The debt stays as it is until you pay, and the mortgage is a separate file.",
+                "en": "I can stop it today. The debt stays as it is until you pay, and a mortgage is a separate file.",
                 "ar": "أستطيع إيقافها اليوم. الدين يبقى كما هو حتى تدفع، والقرض العقاري ملف منفصل."
             },
             {

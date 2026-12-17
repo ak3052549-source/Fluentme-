@@ -171,7 +171,7 @@ export const B2U27 = [
         "unit": "B2U27",
         "en": "whisper",
         "pos": "اسم",
-        "sense": "a voice too low for the room to hear",
+        "sense": "a voice kept very quiet, with little breath behind it",
         "ex_en": "A whisper on stage has to reach the back row, which is the trick of it.",
         "ex_ar": "الهمسة على الخشبة يجب أن تصل إلى الصف الأخير، وهنا الحيلة.",
         "section": "B2U27S3",

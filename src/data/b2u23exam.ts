@@ -144,7 +144,7 @@ export const B2U23_EXAM = [
             "Friday and Monday are swapped on the printed rota on the wall."
         ],
         "answer": 0,
-        "why": "\"There is one name on Friday twice and one name on Monday not at all.\"",
+        "why": "\"One name is on Friday twice, and one is missing from Monday altogether.\"",
         "listenIndex": 1
     },
     {

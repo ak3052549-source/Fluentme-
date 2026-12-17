@@ -138,7 +138,7 @@ export const B2U24 = [
         "unit": "B2U24",
         "en": "crowd",
         "pos": "اسم",
-        "sense": "too many people in too little space",
+        "sense": "a large number of people in one place",
         "ex_en": "The crowd at the side door is the reason the side door is closed.",
         "ex_ar": "الحشد عند الباب الجانبي هو سبب إغلاق الباب الجانبي.",
         "section": "B2U24S2",

@@ -75,7 +75,7 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "He believed in you. The aspiration was yours, not mine.",
+                "en": "He believed in you. That aspiration was yours, not mine.",
                 "ar": "كان يؤمن بك. كان طموحك أنتِ، لا طموحي."
             },
             {
@@ -253,8 +253,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Everyone except the teacher, who gave me a talk about discipline and then said nothing.",
-                "ar": "الجميع إلا المدرّس، الذي تحدّث معي عن الانضباط ثم لم يقل شيئًا."
+                "en": "Everyone except the teacher, who gave me a talk about discipline and then let it go.",
+                "ar": "الجميع إلا المدرّس، الذي تحدّث معي عن الانضباط ثم تركها تمرّ."
             },
             {
                 "who": "B",
@@ -278,8 +278,8 @@ export const B2U4_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It did. I wound up in a hospital, then in a nursery, because of one summer job I took on impulse.",
-                "ar": "تغيّرت. وانتهى بي الأمر في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد أخذته باندفاع."
+                "en": "It did. I wound up working in a hospital, then in a nursery, because of one summer job I took on impulse.",
+                "ar": "تغيّرت. وانتهى بي الأمر أعمل في مستشفى، ثم في حضانة، بسبب عمل صيفي واحد أخذته باندفاع."
             },
             {
                 "who": "A",
