@@ -164,7 +164,7 @@ def walk():
     """Set each row's status by reading the tree, and say how many it could not settle."""
     cards, lines = tree_text()
     rows = read()
-    out = ['# report\tlocator\tfinding\tstatus\tcommit\tlanes']
+    out = ['# report\tlocator\tfinding\tstatus\tcommit\tlanes\tcleared_by']
     counts = {}
     for p in rows:
         report, loc, finding = p[0], p[1], p[2]
@@ -181,7 +181,12 @@ def walk():
         elif current:
             status = 'open'
         counts.setdefault(report, [0, 0])[0 if status == 'open' else 1] += 1
-        out.append('\t'.join([report, loc, finding, status, '', lanes]))
+        if status == 'applied':
+            # Matching may flag a row for reading. It may never close one: a row is
+            # verified only when the current text at that location has been read and
+            # quoted in cleared_by.
+            status = 'closed-inferred'
+        out.append('\t'.join([report, loc, finding, status, '', lanes, '']))
     io.open(LEDGER, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
     for report in sorted(counts):
         opened, closed = counts[report]
@@ -200,22 +205,19 @@ def main():
     if '--walk' in sys.argv:
         return walk()
     rows = read()
-    counts = {}
+    opens, inferred, verified = {}, 0, 0
     for p in rows:
         if p[3] == 'open':
-            counts[p[0]] = counts.get(p[0], 0) + 1
-    total = sum(counts.values())
-    lanes = {}
-    for p in rows:
-        if len(p) >= 6:
-            lanes[p[1]] = max(lanes.get(p[1], 0), int(p[5] or 0))
-    both = len([k for k, v in lanes.items() if v >= 2])
-    single = len([k for k, v in lanes.items() if v == 1])
-    print('locators named by two or more reports: %d' % both)
-    print('locators named by one report: %d' % single)
-    for label in sorted(counts):
-        print('%s: %d open' % (label, counts[label]))
-    print('findings_ledger: %d open row(s) of %d' % (total, len(rows)))
+            opens[p[0]] = opens.get(p[0], 0) + 1
+        elif p[3] == 'closed-inferred':
+            inferred += 1
+        elif p[3] == 'verified':
+            verified += 1
+    total = sum(opens.values())
+    for label in sorted(opens):
+        print('%s: %d open' % (label, opens[label]))
+    print('findings_ledger: %d open, %d closed by inference (not read), %d verified, of %d'
+          % (total, inferred, verified, len(rows)))
     return 1 if ('--check' in sys.argv and total) else 0
 
 
