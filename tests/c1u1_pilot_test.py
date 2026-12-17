@@ -79,7 +79,11 @@ for c in cards:
         fail('%s: the gloss file disagrees with the card' % c['id'])
     if not c['ex_en'] or not c['ex_ar']:
         fail('%s: an example is missing' % c['id'])
-    if c['en'].lower() not in c['ex_en'].lower() and c['en'].split()[0].lower() not in c['ex_en'].lower():
+    # a -y headword inflects to -ies / -ied, so the stem before the i is what
+    # the sentence carries: embodies for embody, classified for classify.
+    ystem = c['en'].lower()[:-1] + 'i' if c['en'].lower().endswith('y') else None
+    if (c['en'].lower() not in c['ex_en'].lower() and c['en'].split()[0].lower() not in c['ex_en'].lower()
+            and not (ystem and ystem in c['ex_en'].lower())):
         fail('%s: the English example does not carry the headword' % c['id'])
 
 # a headword may not already be a card below C1

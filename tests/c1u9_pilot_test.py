@@ -80,7 +80,10 @@ for c in cards:
     if not c['ex_en'] or not c['ex_ar']:
         fail('%s: an example is missing' % c['id'])
     alt = c['en'].lower().replace('z', 's')
-    if all(x not in c['ex_en'].lower() for x in (c['en'].lower(), c['en'].split()[0].lower(), alt, alt.split()[0])):
+    # a -y headword inflects to -ies / -ied, so the stem before the i is what
+    # the sentence carries: embodies for embody, classified for classify.
+    ystem = [c['en'].lower()[:-1] + 'i'] if c['en'].lower().endswith('y') else []
+    if all(x not in c['ex_en'].lower() for x in (c['en'].lower(), c['en'].split()[0].lower(), alt, alt.split()[0]) + tuple(ystem)):
         fail('%s: the English example does not carry the headword' % c['id'])
 
 # a headword may not already be a card below C1
