@@ -23,7 +23,7 @@ export const B2U3_GRAMMAR = [
         "example": "The three of them borrow one another's things without asking."
       },
       {
-        "label": "الفرق عن themselves",
+        "label": "ضمير انعكاسي + النقيض مع each other",
         "example": "They blamed themselves for the mess, not each other."
       }
     ],
