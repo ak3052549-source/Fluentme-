@@ -132,10 +132,66 @@ def read():
     return out
 
 
+
+def tree_text():
+    """Every string a finding could be about, keyed by the locator it names."""
+    cards, lines = {}, {}
+    data = os.path.join(ROOT, 'src', 'data')
+    for n in range(1, 41):
+        path = os.path.join(data, 'b2u%d.ts' % n)
+        if os.path.exists(path):
+            s = io.open(path, encoding='utf-8').read()
+            for card in json.JSONDecoder().raw_decode(s[s.index('['):])[0]:
+                cards[card['id']] = ' '.join([card.get('sense') or '', card.get('ex_en') or '',
+                                              card.get('ex_ar') or '', card.get('ar') or ''])
+        path = os.path.join(data, 'b2u%ddialogues.ts' % n)
+        if os.path.exists(path):
+            s = io.open(path, encoding='utf-8').read()
+            for d in json.JSONDecoder().raw_decode(s[s.index('['):])[0]:
+                for i, line in enumerate(d['lines'], 1):
+                    lines['%s.%d' % (d['id'], i)] = ' '.join([line.get('en') or '', line.get('ar') or ''])
+    return cards, lines
+
+
+def walk():
+    """Set each row's status by reading the tree, and say how many it could not settle."""
+    cards, lines = tree_text()
+    rows = read()
+    out = ['# report\tlocator\tfinding\tstatus\tcommit\tlanes']
+    counts = {}
+    for p in rows:
+        report, loc, finding = p[0], p[1], p[2]
+        lanes = p[5] if len(p) > 5 else ''
+        quoted = re.findall(r'"([^"]{10,})"', finding)
+        old = quoted[0] if quoted else ''
+        current = cards.get(loc) or lines.get(loc) or ''
+        status = 'open'
+        if current and old:
+            if old.strip()[:40] in current:
+                status = 'open'
+            else:
+                status = 'applied'
+        elif current:
+            status = 'open'
+        counts.setdefault(report, [0, 0])[0 if status == 'open' else 1] += 1
+        out.append('\t'.join([report, loc, finding, status, '', lanes]))
+    io.open(LEDGER, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+    for report in sorted(counts):
+        opened, closed = counts[report]
+        print('%s: %d open, %d closed' % (report, opened, closed))
+    total_open = sum(v[0] for v in counts.values())
+    total_closed = sum(v[1] for v in counts.values())
+    print('findings_ledger: %d open, %d closed of %d walked against the tree'
+          % (total_open, total_closed, total_open + total_closed))
+    return 0
+
+
 def main():
     if '--build' in sys.argv:
         build()
         return 0
+    if '--walk' in sys.argv:
+        return walk()
     rows = read()
     counts = {}
     for p in rows:
