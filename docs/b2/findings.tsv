@@ -1302,3 +1302,41 @@ ninth-grammar-b1	B2G8-labels		refused	60b55d17	ninth pass grammar B1	refused: th
 ninth-grammar-b1	B2G12-labels		refused	60b55d17	ninth pass grammar B1	refused: the three labels name the role of the first half, the word type in the second and the verb case. They are not one axis, but each is true of its own line and none is false; putting all three on one axis is a design preference, and the rule above them already gives the axis.		
 ninth-grammar-b1	B2G16-labels		refused	60b55d17	ninth pass grammar B1	refused: the labels name the time phrase each line carries, which is what distinguishes the three lines as written. Relabelling them affirmative/negative/question would describe lines the box does not contain.		
 ninth-grammar-b1	B2G19-labels		refused	60b55d17	ninth pass grammar B1	refused: on which, to whom and in which are the three prepositions the box teaches and the labels name them correctly. Collapsing them to one form line is a design preference; nothing is false.		
+ninth-grammar-b2	B2G21-L		verified	e215e8b9	ninth pass grammar B2	The form 3 label now reads do + المصدر في المضارع; closed by ninth-grammar-a B2G21-1 at 47007a86.		
+ninth-grammar-b2	B2G21-F		verified	e215e8b9	ninth pass grammar B2	The rule now reads ولا نستعمل هذا التوكيد في السؤال أو النفي, so it scopes the emphatic use instead of the auxiliaries.		
+ninth-grammar-b2	B2G22-L		verified	e215e8b9	ninth pass grammar B2	The form 3 label now reads if + had been + التصريف الثالث (مبني للمجهول).		
+ninth-grammar-b2	B2G23-L		verified	e215e8b9	ninth pass grammar B2	The form 3 label now reads be not used to + -ing; closed by ninth-grammar-a B2G23-1 at 47007a86.		
+ninth-grammar-b2	B2G24-L		verified	e215e8b9	ninth pass grammar B2	The form 3 label now reads which للمفعول به بين فاصلتين.		
+ninth-grammar-b2	B2G24-C		verified	e215e8b9	ninth pass grammar B2	The mistake and correction now carry the whole sentence the box teaches, wide enough for a wheelchair included.		
+ninth-grammar-b2	B2G24-F		verified	e215e8b9	ninth pass grammar B2	Example 1 now reads The side door, which is locked after eight, is the only entrance wide enough for a wheelchair.		
+ninth-grammar-b2	B2G25-L		verified	e215e8b9	ninth pass grammar B2	The form 2 label now reads if + had + التصريف الثالث ثم would + المصدر.		
+ninth-grammar-b2	B2G26-L		verified	e215e8b9	ninth pass grammar B2	The labels now read would rather + المصدر, would rather not + المصدر, would rather + الفاعل + الماضي البسيط.		
+ninth-grammar-b2	B2G26-note		verified	e215e8b9	ninth pass grammar B2	The correction now repairs the learner sentence, I would rather stay in than go out; closed by ninth-grammar-a B2G26-1 at 69ba5567.		
+ninth-grammar-b2	B2G28-L		verified	e215e8b9	ninth pass grammar B2	The labels now read as if + الماضي البسيط, as if + الماضي التام, as if + الماضي البسيط بعد it looks.		
+ninth-grammar-b2	B2G28-K		verified	e215e8b9	ninth pass grammar B2	The exercise 1 stem now asks for an appearance about the present that is not true; closed by ninth-grammar-a B2G28-2 at 47007a86.		
+ninth-grammar-b2	B2G29-L		verified	e215e8b9	ninth pass grammar B2	The form 3 label now names the participle and a duration; closed by ninth-grammar-a B2G29-2 at 47007a86.		
+ninth-grammar-b2	B2G30-L		verified	e215e8b9	ninth pass grammar B2	The labels now read whereas + جملة تامة بعد فاصلة and whereas في أول الجملة (رسمي); closed by ninth-grammar-a B2G30-1 at 69ba5567.		
+ninth-grammar-b2	B2G31-L		verified	e215e8b9	ninth pass grammar B2	The labels now read so that + can + المصدر, so that + would + المصدر, so + صفة + that.		
+ninth-grammar-b2	B2G32-L		verified	e215e8b9	ninth pass grammar B2	The labels now read wish + الماضي التام, wish + الماضي البسيط, hope + will + المصدر.		
+ninth-grammar-b2	B2G33-L		verified	e215e8b9	ninth pass grammar B2	The labels now read even if + جملة, if + جملة, even though + جملة.		
+ninth-grammar-b2	B2G34-L		verified	e215e8b9	ninth pass grammar B2	The labels now read worth + -ing, worth + اسم, worthwhile (صفة).		
+ninth-grammar-b2	B2G34-K		verified	e215e8b9	ninth pass grammar B2	The key now reads The scarf is not worth taking a two-hour trip for; closed by ninth-grammar-a B2G34-2 at 47007a86.		
+ninth-grammar-b2	B2G34-F		verified	e215e8b9	ninth pass grammar B2	Example 2 now reads The purse is worth nothing and the cards are worth forty pounds.		
+ninth-grammar-b2	B2G35-R		verified	e215e8b9	ninth pass grammar B2	The rule now carries not all + the + الجمع as a third shape, which is the shape of example 1.		
+ninth-grammar-b2	B2G35-L		verified	e215e8b9	ninth pass grammar B2	The labels now read not all + جمع بلا of, none of + the + جمع + فعل مفرد, not all of + the + غير معدود; closed by ninth-grammar-a B2G35-1 at 69ba5567.		
+ninth-grammar-b2	B2G35-F		verified	e215e8b9	ninth pass grammar B2	The gloss now reads ليس الجميع instead of promising that some do.		
+ninth-grammar-b2	B2G36-L		verified	e215e8b9	ninth pass grammar B2	The labels now read in case + مضارع, in case + مضارع بعد النهي, in case + have to; closed by ninth-grammar-a B2G36-2 at 69ba5567.		
+ninth-grammar-b2	B2G36-K		verified	e215e8b9	ninth pass grammar B2	The exercise 1 stem now asks about the battery, which is what the key answers; closed by ninth-grammar-a B2G36-1 at 47007a86.		
+ninth-grammar-b2	B2G37-L		verified	e215e8b9	ninth pass grammar B2	The labels now read told + الشخص + not to + الفعل and its two variants; closed by ninth-grammar-a B2G37-2 at 69ba5567.		
+ninth-grammar-b2	B2G37-C		verified	e215e8b9	ninth pass grammar B2	The mistake and correction now keep the chimney instead of an it the box never introduced.		
+ninth-grammar-b2	B2G37-K		verified	e215e8b9	ninth pass grammar B2	The exercise 1 stem now asks which sentence reports an instruction correctly; closed by ninth-grammar-a B2G37-1 at 47007a86.		
+ninth-grammar-b2	B2G38-L		verified	e215e8b9	ninth pass grammar B2	The labels now read need + -ing (معنى مبني للمجهول) and its two variants; closed by ninth-grammar-a B2G38-2 at 69ba5567.		
+ninth-grammar-b2	B2G38-F		verified	e215e8b9	ninth pass grammar B2	Example 3 now reads The bags need unpacking at the coach and not at home.		
+ninth-grammar-b2	B2G38-K		verified	e215e8b9	ninth pass grammar B2	The exercise 1 stem now asks which sentence is correct; closed by ninth-grammar-a B2G38-1 at 47007a86.		
+ninth-grammar-b2	B2G39-L		verified	e215e8b9	ninth pass grammar B2	The labels now read had been + -ing with a duration, with before and with a plural subject; closed by ninth-grammar-a B2G39-1 at 69ba5567.		
+ninth-grammar-b2	B2G39-K		verified	e215e8b9	ninth pass grammar B2	The exercise 2 stem now asks which sentence uses the past perfect continuous to say how long.		
+ninth-grammar-b2	B2G40-L		verified	e215e8b9	ninth pass grammar B2	Form 3 now reads in spite of + اسم with In spite of the standstill, they gave us two people; closed by ninth-grammar-a B2G40-1 at 69ba5567.		
+ninth-grammar-b2	B2G40-K		verified	e215e8b9	ninth pass grammar B2	The exercise 2 stem now asks which sentence uses in spite of correctly; closed by ninth-grammar-a B2G40-2 at 47007a86.		
+ninth-grammar-b2	B2G27-L		refused	e215e8b9	ninth pass grammar B2	refused: the three labels now name the words each form deletes (حذف who is, حذف which are, حذف who was), consistently across the three, which is the half of the rule the forms show. A single label اسم + عبارة -ing is a different design, not a repair, and each current label is true of its line.		
+ninth-grammar-b2	B2G27-R		refused	e215e8b9	ninth pass grammar B2	refused: the passive reduction the rule states is the same deletion with the participle kept, and exercise 2 tests that block directly (The hall which has been sold cannot be reduced). A fourth example would print a fourth form line for a rule the box already exercises, and no line is false as it stands.		
+ninth-grammar-b2	B2G36-L		refused	e215e8b9	ninth pass grammar B2	refused: the labels now print in case + present, which is the structure the rule warns about, with the three situations kept as examples. Collapsing them into one label is a design choice; nothing in the three is false.		
