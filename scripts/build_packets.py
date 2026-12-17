@@ -212,6 +212,29 @@ def head(rev):
     return r.stdout.strip()
 
 
+def ledger_line():
+    """The ledger's numbers at this HEAD, for the packet's first line.
+
+    A packet is read against the ledger, so the two numbers have to travel
+    together: a reader who wants to know what is still open should not have to
+    open a second file to find out which commit the packet describes.
+    """
+    path = os.path.join(ROOT, 'docs', 'b2', 'findings.tsv')
+    if not os.path.exists(path):
+        return ''
+    counts = {}
+    for line in io.open(path, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        p = line.rstrip('\n').split('\t')
+        if len(p) > 3:
+            counts[p[3]] = counts.get(p[3], 0) + 1
+    order = ['open', 'class', 'verified', 'verified-read', 'closed-inferred',
+             'refused', 'clean-verdict', 'needs-reading', 'unmeasured']
+    parts = ['%d %s' % (counts[k], k) for k in order if k in counts]
+    return '  |  ledger at this commit: ' + ', '.join(parts)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--from', dest='rev', default='HEAD')
@@ -226,7 +249,7 @@ def main():
     paths = []
     if a.grammar:
         lines = ['===== PACKET GRAMMAR B2U1-B2U%d  built from %s at %s  (commit %s)'
-                 % (a.units, rev, built, rev)]
+                 % (a.units, rev, built, rev) + ledger_line()]
         for n in range(1, a.units + 1):
             lines.extend(grammar_lines(n))
         path = os.path.join(a.out, 'b2-packet-grammar-v7.txt')
@@ -236,7 +259,7 @@ def main():
     for start in range(1, a.units + 1, a.size):
         end = min(start + a.size - 1, a.units)
         lines = ['===== PACKET B2U%d-B2U%d  built from %s at %s  (commit %s)'
-                 % (start, end, rev, built, rev)]
+                 % (start, end, rev, built, rev) + ledger_line()]
         for n in range(start, end + 1):
             lines.extend(unit_lines(n))
         path = os.path.join(a.out, 'b2-packet-u%d-u%d-v7.txt' % (start, end))
