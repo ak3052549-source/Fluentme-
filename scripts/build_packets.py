@@ -54,6 +54,43 @@ def unit_meta(path, name):
     return meta
 
 
+
+SPEAKER_VOICE = {'A': 'af_heart', 'B': 'am_michael', 'C': 'af_bella'}
+VOICE_SEX = {'af_heart': 'woman', 'af_bella': 'woman', 'am_michael': 'man'}
+
+
+def cast():
+    """Per-dialogue casting overrides, from the file the audio is built from."""
+    out = {}
+    path = os.path.join(ROOT, 'docs', 'b2', 'voice-cast.tsv')
+    if not os.path.exists(path):
+        return out
+    for line in io.open(path, encoding='utf-8'):
+        if not line.strip() or line.startswith('#'):
+            continue
+        p = line.rstrip('\n').split('\t')
+        if len(p) >= 3:
+            out[(p[0], p[1])] = p[2]
+    return out
+
+
+def speaker_note(dialogue_id, who, overrides):
+    voice = overrides.get((dialogue_id, who), SPEAKER_VOICE.get(who, ''))
+    sex = VOICE_SEX.get(voice, '')
+    return '%s (%s, %s)' % (who, sex, voice) if sex else '%s (%s)' % (who, voice)
+
+
+def grammar_note(unit):
+    """The unit's grammar box in one line, so an item can be judged against it."""
+    path = os.path.join(DATA, '%sgrammar.ts' % unit)
+    if not os.path.exists(path):
+        return None
+    for g in payload(path):
+        return ('%s grammar %s: %s | %s | rule: %s'
+                % (unit, g['id'], g['title_en'], g['title_ar'], g['rule_ar']))
+    return None
+
+
 def unit_lines(n):
     unit = 'b2u%d' % n
     up = unit.upper()
@@ -63,6 +100,9 @@ def unit_lines(n):
     out.append('%s theme: %s' % (unit, meta['goal_ar']))
     for sec in meta['sections']:
         out.append('%s section %s: %s' % (unit, sec['id'], sec['title_ar']))
+    note = grammar_note(unit)
+    if note:
+        out.append(note)
     ar = glosses(unit)
     for i, card in enumerate(payload(os.path.join(DATA, '%s.ts' % unit)), 1):
         out.append('%s card %d headword: %s   part of speech: %s   section: %s'
@@ -71,13 +111,32 @@ def unit_lines(n):
         out.append('%s card %d English example: %s' % (unit, i, card['ex_en']))
         out.append('%s card %d Arabic gloss: %s' % (unit, i, card.get('ar') or ar.get(card['id'], '')))
         out.append('%s card %d Arabic example: %s' % (unit, i, card['ex_ar']))
+    overrides = cast()
     for d in payload(os.path.join(DATA, '%sdialogues.ts' % unit)):
         out.append('%s dialogue %s: %s | %s' % (unit, d['id'], d['title_en'], d['title_ar']))
         for i, line in enumerate(d['lines'], 1):
             out.append('%s %s.%d speaker %s: %s || %s'
-                       % (unit, d['id'], i, line['who'], line['en'], line['ar']))
+                       % (unit, d['id'], i, speaker_note(d['id'], line['who'], overrides),
+                          line['en'], line['ar']))
     for i, item in enumerate(payload(os.path.join(DATA, '%sexam.ts' % unit)), 1):
         kind = item.get('kind', 'item')
+        # The data records no section on an item, so it is derived where it can be:
+        # a word item from the card it tests, a grammar item from the box, and the
+        # rest are named as underived rather than guessed.
+        section = item.get('section') or item.get('section_id')
+        if not section and kind == 'word':
+            key = item['options'][item['answer']].strip().lower()
+            key = re.sub(r'^(a|an|the|to)\s+', '', key)
+            for card in payload(os.path.join(DATA, '%s.ts' % unit)):
+                if card['en'].lower() == key:
+                    section = card['section']
+                    break
+        if not section and kind == 'grammar':
+            for g in payload(os.path.join(DATA, '%sgrammar.ts' % unit)):
+                section = g['id']
+                break
+        out.append('%s exam item %d (%s) section: %s'
+                   % (unit, i, kind, section or 'underived (%s)' % kind))
         out.append('%s exam item %d (%s) prompt: %s' % (unit, i, kind, item['prompt']))
         for j, opt in enumerate(item['options']):
             out.append('%s exam item %d (%s) option %s: %s'

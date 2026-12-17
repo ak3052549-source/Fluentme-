@@ -12,6 +12,13 @@ addressed to a character shows that character's gender is a dialogue where neith
 learner nor a reader can tell who is being spoken to. It does not check whether the
 gender is right - speaker_gender_test does that. It checks whether it is there.
 
+The check exists to tell a reader where it cannot adjudicate, not to count defects.
+A line whose addressee is invisible on the page is not a defect for the learner: they
+are hearing a voice, and the recording carries the gender. So the baseline is a
+measurement of a reader's blind spot and not a backlog, and main has ruled that the
+pass to make gender visible in 109 dialogues is not to be run. What stays a defect is
+the case speaker_gender_test owns: a line whose Arabic contradicts the voice.
+
     python3 tests/addressee_visible_test.py [--list]
 """
 import importlib.util

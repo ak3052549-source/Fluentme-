@@ -81,6 +81,23 @@ mention that they are disabled", and neither sentence was what the reader object
 So a line is read whole before it is replaced: every sentence in it, and every quote,
 question and reason elsewhere that depends on any of them.
 
+## What a packet cannot carry
+
+A packet is the text of a level, and four things a reader needs are not in it. Three
+were added in the seventh pass; the fourth cannot be added at all.
+
+- **Casting.** Every speaker line now carries the sex and the voice, because a stem
+  that says "the man" or "the woman" is unverifiable without it, and two exam findings
+  came from exactly that gap.
+- **The unit's grammar box.** One line per unit, because a grammar item can only be
+  judged against the structure its unit teaches, and the packet carried vocabulary
+  cards only.
+- **The section code on every item.** Derived from the card for a word item and from
+  the box for a grammar item, and marked underived where the data records nothing.
+- **The audio.** No packet carries it. A clean call on a listening item is a claim
+  about the script, not about the recording, and a future pass must not read one as
+  the other.
+
 ## The checks, by what they defend
 
 ### The word is taught, not remembered
