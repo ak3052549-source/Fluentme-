@@ -55,21 +55,27 @@ def spoken(text):
 
 
 def inputs_of(unit):
-    """The inputs the audio must match, in bank order, in their spoken form."""
+    """The inputs the audio must match, in bank order, in their spoken form.
+
+    Only what a clip actually says is hashed. Every clip in this app is spoken
+    from English: the headword from its phonemes, the card's sentence from
+    ex_en, and each dialogue line from its en. The Arabic on a card and on a
+    line is what the learner reads beside the clip, not what the voice says.
+
+    The Arabic used to be in this key, and the reason it was is worth keeping:
+    an earlier slice of fifteen Arabic line fixes passed the gate with clips
+    that no longer matched the text beside them. That was a real fault, but the
+    key was the wrong cure, because it moved when nothing spoken had changed.
+    A key that fails on changes it does not guard teaches the writer to overwrite
+    it, which is how a ledger stops meaning anything. The right cure is the one
+    that is already in the gate: audio_inputs_test compares each clip's
+    transcript against the text it claims to say, so a clip that says the wrong
+    sentence fails on what it says rather than on a hash of the page around it.
+    """
     return {
-        # The sentence clip speaks the Arabic example, so the Arabic is in the
-        # key. Hashing the English example instead was the same fault as the
-        # dialogue key: a card whose Arabic changed kept a clip that said the old
-        # sentence and no check saw it.
-        'cards': [[c['id'], spoken(c['en']), spoken(c.get('ex_en', '')),
-                   spoken(c.get('ex_ar', ''))]
+        'cards': [[c['id'], spoken(c['en']), spoken(c.get('ex_en', ''))]
                   for c in cards_of(unit)],
-        # The Arabic is what the voice actually says, so it is what the key has
-        # to cover. Until this line, only the English was hashed, and a slice of
-        # fifteen Arabic line fixes passed the gate with their clips stale: a
-        # learner heard the old sentence over the new text and no check noticed.
-        'scripts': [[[spoken(l.get('en', '')), spoken(l.get('ar', ''))]
-                     for l in d.get('lines', [])]
+        'scripts': [[spoken(l.get('en', '')) for l in d.get('lines', [])]
                     for d in dialogues_of(unit)],
     }
 
