@@ -19,7 +19,7 @@ export const B2U2_GRAMMAR = [
         "example": "The flat rented by the previous tenant has a new boiler."
       },
       {
-        "label": "المكان",
+        "label": "بعد حرف جر لا مكان",
         "example": "We checked every door damaged in the move."
       },
       {

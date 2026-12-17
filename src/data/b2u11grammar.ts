@@ -21,7 +21,7 @@ export const B2U11_GRAMMAR = [
         "example": "Provided that the deposit is paid, the work starts on Monday."
       },
       {
-        "label": "في الماضي",
+        "label": "شرط في الحاضر بعد فعل ماضٍ",
         "example": "They signed, provided that the warranty covers two years."
       }
     ],

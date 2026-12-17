@@ -99,6 +99,13 @@ def clean_verdict(text):
     t = text.strip()
     if re.match(r'(?i)^batch\s+\d+\b', t):
         return True
+    # A batch header ("1/4 B2G1-B2G10") and a box listed as clean for the record
+    # ("Clean, for the record: B2G1, B2G9, ...") are not findings either. They
+    # sat in the open count as defects in boxes two readers had cleared.
+    if re.match(r'^\d+/\d+\s+B2G', t):
+        return True
+    if re.match(r'(?i)^clean, for the record', t):
+        return True
     if re.search(r'(?i)\bnothing\b', t[:120]):
         return True
     if re.search(r'(?i)\bno findings?\b', t[:120]):
@@ -279,6 +286,7 @@ def main():
         return walk()
     rows = read()
     opens, inferred, verified, clean = {}, 0, 0, 0
+    other = {}
     for p in rows:
         if p[3] == 'open':
             opens[p[0]] = opens.get(p[0], 0) + 1
@@ -288,11 +296,15 @@ def main():
             verified += 1
         elif p[3] == 'clean-verdict':
             clean += 1
+        else:
+            other[p[3]] = other.get(p[3], 0) + 1
     total = sum(opens.values())
     for label in sorted(opens):
         print('%s: %d open' % (label, opens[label]))
+    extra = ', '.join('%d %s' % (v, k) for k, v in sorted(other.items()))
     print('findings_ledger: %d open, %d closed by inference (not read), %d verified, '
-          '%d clean verdict, of %d' % (total, inferred, verified, clean, len(rows)))
+          '%d clean verdict%s, of %d'
+          % (total, inferred, verified, clean, (', ' + extra) if extra else '', len(rows)))
     return 1 if ('--check' in sys.argv and total) else 0
 
 

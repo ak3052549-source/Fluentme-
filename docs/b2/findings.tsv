@@ -593,7 +593,7 @@ eighth-exam-a	B2G11	- Item 8, grammar B2G11. Option D, "The work cannot start at
 eighth-exam-b	B2U12 item 6	u12, item 6, section underived (word): the key "ran up" cannot follow "had", so "had ran up" is ungrammatical and no option fits the gap as printed. Replacement	open		1	
 eighth-exam-b	B2U38 item 13	u38, item 13, section underived (listen): the keyed option makes the photograph part of the cost, but the script says the pond "cost us an hour and gave us the 	open		1	
 eighth-exam-b	B2U39 item 5	u39, item 5, section B2U39S3: cruelty, persistence and courage all fit "Her ___ lasts one page, and that is enough", so nothing in the item selects courage. Rep	open		1	
-eighth-grammar-a	B2G1	1/4 B2G1-B2G10	open		1	
+eighth-grammar-a	B2G1	1/4 B2G1-B2G10	clean-verdict		1	clean verdict: not a finding
 eighth-grammar-a	B2G1	Packet-wide: every option in B2G1-B2G24 starts with a lowercase letter ("the technician must have replaced the cable."); every option in B2G26-B2G40 starts with	open		1	
 eighth-grammar-a	B2G1	B2G1 (U1) forms — labels "قرائن قوية / احتمال / استبعاد" name the evidence, so no label names the modal the box teaches. Replace with "must have + التصريف الثال	verified	c9fbe949	1	read: the label now names the form, not the content
 eighth-grammar-a	B2G2	B2G2 (U2) form 3 — "الفاعل بعد by مرة أخرى" labels the same structure as form 1 (agent after by). Replace with the phrasal verb its own example shows: "فعل مركّ	verified	ca2f0242	1	read: the label now names the structure
@@ -606,7 +606,7 @@ eighth-grammar-a	B2G8	B2G8 (U8) forms 1-2 — "الجمع / المفرد" mark t
 eighth-grammar-a	B2G9	B2G9 (U9) form 3 — "ترتيب رسمي" shows the same affirmative declarative as form 1. Replace with "السؤال: Are you to hand over the keys before you leave?"	open		1	
 eighth-grammar-a	B2G10	B2G10 (U10) exercise 1 — key A "what the corridor remembers is one number" is example 1 with one noun changed (0.90 by measurement). Replace with "what the ledg	verified	b930b7d0	1	read: the key no longer repeats the example
 eighth-grammar-a	B2G10	B2G10 (U10) rule, addition — "ويكون be مفردًا لأن What تعني «الشيء الذي»" is too absolute: with a plural complement, "What we need are four slides" is also stan	verified	2b07f305	1	read: the rule now says what its own examples show
-eighth-grammar-a	B2G11	2/4 B2G11-B2G20	open		1	
+eighth-grammar-a	B2G11	2/4 B2G11-B2G20	clean-verdict		1	clean verdict: not a finding
 eighth-grammar-a	B2G11	B2G11 (U11) form 3 — label "في الماضي" describes the main clause's tense, not a structure, and form 1 is the same structure. Replace with "بعدها نفي: Provided t	open		1	
 eighth-grammar-a	B2G12	B2G12 (U12) rule — "كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة" does not describe its own examples: "The more you set aside" is comparative + sub	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G12	B2G12 (U12) form 2 — label "وصف مكانيّ في الجزء الثاني" describes nothing in "The more we cook at home, the less the monthly total is." Replace with "الجزء الثا	clean-verdict		1	
@@ -619,7 +619,7 @@ eighth-grammar-a	B2G18	B2G18 (U18) rule and exercise 2 — "وفي الماضي 
 eighth-grammar-a	B2G19	B2G19 (U19) rule — "وهذا هو الشكل المطلوب في الكتابة الأكاديمية والإسناد" calls fronting required, but leaving the preposition at the end ("the journal which th	open		1	
 eighth-grammar-a	B2G20	B2G20 (U20) exercise 1 — the stem "Which sentence reports without naming who said it?" is satisfied by option B "it says that the lift fails twice a year" as we	open		1	
 eighth-grammar-a	B2G17	B2G17 (U17): nothing found.	clean-verdict		1	
-eighth-grammar-a	B2G21	3/4 B2G21-B2G30	open		1	
+eighth-grammar-a	B2G21	3/4 B2G21-B2G30	clean-verdict		1	clean verdict: not a finding
 eighth-grammar-a	B2G22	B2G22 (U22) mistake — "If they had told the members, the dismissal would be legal." is a correct mixed conditional (past cause, present result), the very struct	closed-inferred		1	read: the mistake line is an error as it stands
 eighth-grammar-a	B2G24	B2G24 (U24) form 3 — "الجملة كاملة بين فاصلتين" describes no structure; all three forms are one clause between commas. Replace with "whose بين فاصلتين: The mana	open		1	
 eighth-grammar-a	B2G25	B2G25 (U25) forms 1-2 — both carry the identical label "سبب ماضٍ ونتيجة حاضرة", so nothing distinguishes them. Relabel form 1 as "السبب بالمبني للمجهول: had bee	clean-verdict		1	
@@ -632,7 +632,7 @@ eighth-grammar-a	B2G30	B2G30 (U30) exercise 2 — key A "The scheme costs thirty
 eighth-grammar-a	B2G21	B2G21 (U21): nothing found.	clean-verdict		1	
 eighth-grammar-a	B2G23	B2G23 (U23): nothing found.	clean-verdict		1	
 eighth-grammar-a	B2G26	B2G26 (U26): nothing found.	clean-verdict		1	
-eighth-grammar-a	B2G31	4/4 B2G31-B2G40	open		1	
+eighth-grammar-a	B2G31	4/4 B2G31-B2G40	clean-verdict		1	clean verdict: not a finding
 eighth-grammar-a	B2G31	B2G31 (U31) exercise 1 — option B "I stand at the front so that the back row see the movement." uses the present simple the rule explicitly allows, with the plu	open		1	
 eighth-grammar-a	B2G32	B2G32 (U32) mistake — "I wish I didn't say that." is correct English for a habit ("I wish I didn't say that every time"), so the pair never shows why it is wron	refused		1	refused: with yesterday the reference is one past event, so the past perfect is required
 eighth-grammar-a	B2G33	B2G33 (U33) mistake — "Even though the hall opens tonight, we have no beds." is correct when the opening is a known fact, so the pair has no error in it. Replac	closed-inferred		1	read: the mistake line is an error as it stands
@@ -699,7 +699,7 @@ eighth-grammar-b	B2G38	B2G38 (u38). exercise 1 option A "The bags need unpacking
 eighth-grammar-b	B2G39	B2G39 (u39). forms "قراءة استمرت ساعة / حمل استمر يومين / جدل استمر ساعة" -> "الإثبات: I had been reading for an hour before I noticed the narrator." / "النفي: 	open		1	
 eighth-grammar-b	B2G40	B2G40 (u40). form "اسم بعد despite: Despite the standstill, they gave us two people." repeats form 1's "اسم بعدها" -> "بعد الفعل الرئيسي: The team kept the date	open		1	
 eighth-grammar-b	B2G40	B2G40 (u40). exercise 1 option A "Despite the budget, the schedule changed." -> "Despite the budget cut, the schedule held." (the keyed sentence states no contr	verified	b930b7d0	1	read: the key no longer repeats the example
-eighth-grammar-b	B2G1	Clean, for the record: B2G1, B2G9, B2G17, B2G19, B2G20, B2G23, B2G26, B2G27, B2G31, B2G32, B2G33. Classes, for the record: a rule that forbids correct English, 	open		1	
+eighth-grammar-b	B2G1	Clean, for the record: B2G1, B2G9, B2G17, B2G19, B2G20, B2G23, B2G26, B2G27, B2G31, B2G32, B2G33. Classes, for the record: a rule that forbids correct English, 	clean-verdict		1	clean verdict: not a finding
 sixth-arabic	D195.1	FIRST, SOMETHING THAT CHANGES HOW YOU READ THE REST: the fifth Arabic pass is only partly applied. Its own recommended strings are still in v6, exactly as it wr	unmeasured		1	unmeasured: the row names no text to check
 sixth-arabic	D99.9	2. D99.9 "يقول إنه على السطح فقط." — the crack is "only on the surface", and in a flat with a ceiling السطح reads as the roof. Write "يقول إنه سطحيّ فقط."	verified	e4a9cbbb	1	now: يقول إن العيب على السطح الخارجي فقط.
 sixth-arabic	D102.5	3. D102.5 B "قلها بوضوح إذن" — A is a woman in the same dialogue (D102.6 "أنا آسفة"). Write "قوليها بوضوح إذن".	closed-inferred		1	now: قوليها بوضوح إذن
