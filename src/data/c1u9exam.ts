@@ -3,7 +3,7 @@ export const C1U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ says which option to test first.",
+        "prompt": "The ___ names the second option first and never explains why.",
         "options": [
             "guidance",
             "backing",
@@ -31,7 +31,7 @@ export const C1U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ is to keep what we have.",
+        "prompt": "The ___ in this office is to keep what we already have.",
         "options": [
             "default",
             "dimension",
@@ -45,7 +45,7 @@ export const C1U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Anything in ___ of two weeks needs approval.",
+        "prompt": "Anything in ___ of two weeks waits for the chair.",
         "options": [
             "excess",
             "essence",
@@ -59,7 +59,7 @@ export const C1U9_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The review ___ out the second site for a trial.",
+        "prompt": "The review ___ out the second site after one failed trial.",
         "options": [
             "singled",
             "narrowed",

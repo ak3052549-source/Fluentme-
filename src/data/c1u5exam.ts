@@ -126,16 +126,17 @@ export const C1U5_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "They made the launch smaller, to two cities. Which sentence says this?",
+        "prompt": "The board forced the change through in one meeting. Which sentence says this?",
         "options": [
-            "They scaled back the launch to two cities.",
-            "They scaled back it to two cities.",
-            "They were scaled back the launch to two cities.",
-            "They scaled back on the launch to two cities."
+            "The board pushed the change through in one meeting.",
+            "The board pushed through it the change in one meeting.",
+            "The board pushed on the change through in one meeting.",
+            "The board was pushed the change through in one meeting."
         ],
         "answer": 0,
         "why": "Scale back takes the object after it, and a pronoun goes between scale and back.",
-        "target": "scale back"
+        "target": "scale back",
+        "q": "The board forced the change through in one meeting. Which sentence says this?"
     },
     {
         "kind": "listen",

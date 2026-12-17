@@ -88,13 +88,13 @@ export const C1U2_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "a smaller launch could arguably save the date.",
-            "a smaller launch could arguably saves the date.",
-            "a smaller launch could arguably saved the date.",
-            "a smaller launch could arguably to save the date."
+            "the second figure might well be the wrong one.",
+            "the second figure might well is the wrong one.",
+            "the second figure might be well the wrong one.",
+            "the second figure well might be the wrong one."
         ],
         "answer": 0,
-        "why": "After could the verb stays in its base form."
+        "why": "The adverb sits between the modal and the bare verb: might well be."
     },
     {
         "kind": "grammar",

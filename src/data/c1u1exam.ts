@@ -75,13 +75,13 @@ export const C1U1_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "rarely have two accounts of one meeting differed so completely.",
-            "rarely two accounts of one meeting have differed so completely.",
-            "rarely have two accounts of one meeting differ so completely.",
-            "rarely did two accounts of one meeting have differed so completely."
+            "not only did the clerk keep the letter, but she also dated it.",
+            "not only the clerk kept the letter, but she also dated it.",
+            "not only did the clerk kept the letter, but she also dated it.",
+            "not only did the clerk keep the letter, but she dated it also."
         ],
         "answer": 0,
-        "why": "After rarely the auxiliary comes before the subject, and the perfect needs have + past participle: have differed.",
+        "why": "Not only takes the auxiliary before the subject and a bare verb, and the second clause takes also after the object.",
         "target": "inversion"
     },
     {

@@ -3,7 +3,7 @@ export const C1U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ was in the design, not in the delivery.",
+        "prompt": "The ___ sat in the design and nobody looked at the delivery.",
         "options": [
             "deficiency",
             "capability",
@@ -31,7 +31,7 @@ export const C1U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ appeared in every form printed after June.",
+        "prompt": "A second ___ turned up in the forms printed in July.",
         "options": [
             "defect",
             "capability",
@@ -59,7 +59,7 @@ export const C1U8_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The old form was ___ before the new one worked.",
+        "prompt": "The old form was ___ over two years, and the new one worked.",
         "options": [
             "phased out",
             "phased in",

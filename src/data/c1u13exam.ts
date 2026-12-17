@@ -2,135 +2,125 @@
 export const C1U13_EXAM = [
     {
         "kind": "word",
-        "prompt": "The opening line ___ a cause the rest of the piece never shows.",
+        "prompt": "The first sentence is a ___ of where the argument begins, and the third section proves it.",
         "options": [
-            "asserts",
-            "initiates",
-            "obliges",
-            "proclaims"
+            "marker",
+            "fraction",
+            "graphic",
+            "intervention"
         ],
         "answer": 0,
-        "why": "Assert is to state something as true, and the line states a cause it never supports.",
-        "q": "The opening line ___ a cause the rest of the piece never shows."
+        "why": "A marker is a sign that shows where something starts."
     },
     {
         "kind": "word",
-        "prompt": "A ___ reading of the report gave the wrong number.",
+        "prompt": "The ___ of the second table repeats the first, and nobody cut it.",
         "options": [
-            "partial",
-            "persistent",
-            "lengthy",
-            "literary"
+            "fraction",
+            "logic",
+            "intent",
+            "inclusion"
         ],
         "answer": 0,
-        "why": "Partial means covering only a part, which is why the number came out wrong.",
-        "q": "A ___ reading of the report gave the wrong number."
+        "why": "A fraction is a small part of a whole, which is what repeats here."
     },
     {
         "kind": "word",
-        "prompt": "Six examples ___ the reader and hide the rule.",
+        "prompt": "The piece names the result and never the ___ that produced it.",
         "options": [
-            "overwhelm",
-            "persist",
-            "proclaim",
-            "infer"
+            "mechanism",
+            "fragment",
+            "intervention",
+            "graphic"
         ],
         "answer": 0,
-        "why": "Overwhelm is to give more than someone can take in.",
-        "q": "Six examples ___ the reader and hide the rule."
+        "why": "A mechanism is the way something works, which the piece leaves out."
     },
     {
         "kind": "word",
-        "prompt": "The second table is ___ to the argument and takes a page.",
+        "prompt": "Her ___ came in the last paragraph, where she stopped reporting.",
         "options": [
-            "irrelevant",
-            "insufficient",
-            "intact",
-            "hidden"
-        ],
-        "answer": 0,
-        "why": "Irrelevant means not connected to the point.",
-        "q": "The second table is ___ to the argument and takes a page."
-    },
-    {
-        "kind": "word",
-        "prompt": "The correction is in a footnote, which is where the ___ of the data sits.",
-        "options": [
+            "intervention",
+            "inclusion",
             "limitation",
-            "declaration",
-            "interval",
-            "index"
+            "parallel"
         ],
         "answer": 0,
-        "why": "A limitation is a limit on what the data can show.",
-        "q": "The correction is in a footnote, which is where the ___ of the data sits."
+        "why": "An intervention is the act of getting involved to change something."
+    },
+    {
+        "kind": "word",
+        "prompt": "The report says the figure doubled, ___, and it did.",
+        "options": [
+            "literally",
+            "likewise",
+            "occasionally",
+            "persistently"
+        ],
+        "answer": 0,
+        "why": "Literally means in the exact sense of the words."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the first section is long and the second is not.",
-            "the first section is long and the second does not.",
-            "the first section is long and the second is not long it.",
-            "the first section is long and the second not."
+            "the first report said so and so did the second.",
+            "the first report said so and so does the second.",
+            "the first report said so and so the second did.",
+            "the first report said so and so did the second said."
         ],
         "answer": 0,
-        "why": "Not stands for the adjective already used: the second is not.",
-        "prompt": "Which sentence is correct?"
+        "why": "The auxiliary carries the first verb's tense, so a past verb takes did."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the analyst keeps one page and so does the editor.",
-            "the analyst keeps one page and so keeps the editor.",
-            "the analyst keeps one page and so the editor does keeps.",
-            "the analyst keeps one page and so does the editor keeps."
+            "the third section is dense and the fourth is not.",
+            "the third section is dense and the fourth does not.",
+            "the third section is dense and the fourth is not dense it.",
+            "the third section is dense and the fourth not."
         ],
         "answer": 0,
-        "why": "So takes the auxiliary before the subject and does not repeat the verb.",
-        "prompt": "Which sentence is correct?"
+        "why": "Not stands for the negated adjective after a positive one."
     },
     {
         "kind": "grammar",
         "q": "Which sentence is correct?",
         "options": [
-            "the short version is the one the panel will read.",
-            "the short version is the one that the panel will read it.",
-            "the short version is one the panel will read the one.",
-            "the short version is the one which panel will read."
+            "the table the panel will read is the one with the graphic.",
+            "the table the panel will read is the one with the graphic it.",
+            "the table the panel will read is one that the graphic one.",
+            "the table the panel will read is the one which graphic."
         ],
         "answer": 0,
-        "why": "One replaces the repeated noun and takes its own clause without a second pronoun.",
-        "prompt": "Which sentence is correct?"
+        "why": "One is the head of its own clause, and the clause takes no second pronoun."
     },
     {
         "kind": "pattern",
-        "q": "The chair put the whole argument into four words. Which sentence says this?",
+        "q": "The editor put the whole argument into five words. Which sentence says this?",
         "options": [
-            "The chair summed it up in four words.",
-            "The chair summed up it in four words.",
-            "The chair summed up in four words it.",
-            "The chair was summed it up in four words."
+            "The editor summed it up in five words.",
+            "The editor summed up it in five words.",
+            "The editor summed up in five words it.",
+            "The editor was summed it up in five words."
         ],
         "answer": 0,
-        "why": "Sum up takes the pronoun between the verb and the particle: summed it up.",
         "target": "sum up",
-        "prompt": "The chair put the whole argument into four words. Which sentence says this?"
+        "why": "Sum up takes the pronoun between the verb and the particle: summed it up."
     },
     {
         "kind": "pattern",
-        "q": "The summary does not include the third reason. Which sentence says this?",
+        "q": "The draft does not include the second reason anywhere. Which sentence says this?",
         "options": [
-            "The summary leaves out the third reason.",
-            "The summary leaves the third reason out of it.",
-            "The summary leaves out of the third reason.",
-            "The summary is left out the third reason."
+            "The draft leaves out the second reason.",
+            "The draft leaves the second reason out of.",
+            "The draft leaves out of the second reason.",
+            "The draft is left out the second reason."
         ],
         "answer": 0,
-        "why": "Leave out takes its object directly and never of: leaves out the third reason.",
         "target": "leave out",
-        "prompt": "The summary does not include the third reason. Which sentence says this?"
+        "why": "Leave out takes its object directly, and of only comes after the object when a source is named."
     },
     {
         "kind": "listen",
@@ -142,23 +132,22 @@ export const C1U13_EXAM = [
             "It repeats the last page word for word."
         ],
         "answer": 0,
-        "why": "\"Then the intent of the first line is to set the orientation of everything after it.\"",
         "listenIndex": 1,
-        "q": "In Listening 1, what does the editor say the first line does?"
+        "why": "\"Then the intent of the first line is to set the orientation of everything after it.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, what does the guideline say about length?",
+        "prompt": "In Listening 2, what does the editor say the lengthy version does?",
         "options": [
-            "One page.",
-            "Two pages.",
-            "Four pages.",
-            "No limit."
+            "It repeats one point and never names the source.",
+            "It names the source and leaves the point out.",
+            "It gives the guideline and the index first.",
+            "It shortens the whole draft to one page only."
         ],
         "answer": 0,
-        "why": "\"The guideline says one page and we are at four.\"",
         "listenIndex": 2,
-        "q": "In Listening 2, what does the guideline say about length?"
+        "why": "\"The lengthy version repeats one point and never names the source.\"",
+        "q": "In Listening 2, what does the editor say the lengthy version does?"
     },
     {
         "kind": "listen",
@@ -170,8 +159,7 @@ export const C1U13_EXAM = [
             "A declaration."
         ],
         "answer": 0,
-        "why": "\"One occurrence of the word is not a theme.\"",
         "listenIndex": 3,
-        "q": "In Listening 3, what does the panel say one occurrence of a word is not?"
+        "why": "\"One occurrence of the word is not a theme.\""
     }
 ];

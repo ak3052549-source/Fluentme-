@@ -31,7 +31,7 @@ export const C1U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Nobody may be ___ of the usual treatment for a trial.",
+        "prompt": "No patient may be ___ of the usual treatment to join a trial.",
         "options": [
             "deprived",
             "confined",
@@ -59,7 +59,7 @@ export const C1U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The team ___ what the protocol asked for and stopped.",
+        "prompt": "The team ___ what the protocol asked for and stopped there.",
         "options": [
             "accomplished",
             "accommodated",
@@ -112,17 +112,18 @@ export const C1U12_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Participants can choose not to take part at any time. Which sentence says this?",
+        "prompt": "Two people left the trial before it began, without giving a reason. Which sentence says this?",
         "options": [
-            "Participants may opt out at any time.",
-            "Participants may opt out of at any time.",
-            "Participants may opt out it at any time.",
-            "Participants may opt the trial out at any time."
+            "Two participants opted out before the trial began.",
+            "Two participants opted out of before the trial began.",
+            "Two participants opted out it before the trial began.",
+            "Two participants opted the trial out before it began."
         ],
         "answer": 0,
         "why": "Opt out takes of when it names what is left: opt out of the trial, and opt out at any time with nothing after it.",
         "asked": true,
-        "target": "spell out"
+        "target": "spell out",
+        "q": "Two people left the trial before it began, without giving a reason. Which sentence says this?"
     },
     {
         "kind": "pattern",

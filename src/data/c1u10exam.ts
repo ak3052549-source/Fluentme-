@@ -31,7 +31,7 @@ export const C1U10_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The report is ___ of the checks, not of the clerk.",
+        "prompt": "The report reads like ___ of the checks, not of the clerk.",
         "options": [
             "an indictment",
             "an appreciation",

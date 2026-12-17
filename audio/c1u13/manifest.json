@@ -17,17 +17,17 @@
         },
         {
             "file": "public/wordaudio/C1U13-3-natural.mp3",
-            "text": "orientation",
+            "text": "marker",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˌɔːɹiəntˈeɪʃən"
+            "phonemes": "mˈɑːɹkɚ"
         },
         {
             "file": "public/wordaudio/C1U13-3-slow.mp3",
-            "text": "orientation",
+            "text": "marker",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˌɔːɹiəntˈeɪʃən"
+            "phonemes": "mˈɑːɹkɚ"
         },
         {
             "file": "public/wordaudio/C1U13-4-natural.mp3",
@@ -45,17 +45,17 @@
         },
         {
             "file": "public/wordaudio/C1U13-5-natural.mp3",
-            "text": "persist",
+            "text": "parallel",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pɚsˈɪst"
+            "phonemes": "pˈæɹəlˌɛl"
         },
         {
             "file": "public/wordaudio/C1U13-5-slow.mp3",
-            "text": "persist",
+            "text": "parallel",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pɚsˈɪst"
+            "phonemes": "pˈæɹəlˌɛl"
         },
         {
             "file": "public/wordaudio/C1U13-6-natural.mp3",
@@ -73,17 +73,17 @@
         },
         {
             "file": "public/wordaudio/C1U13-7-natural.mp3",
-            "text": "proclaim",
+            "text": "mechanism",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pɹəklˈeɪm"
+            "phonemes": "mˈɛkənˌɪzəm"
         },
         {
             "file": "public/wordaudio/C1U13-7-slow.mp3",
-            "text": "proclaim",
+            "text": "mechanism",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pɹəklˈeɪm"
+            "phonemes": "mˈɛkənˌɪzəm"
         },
         {
             "file": "public/wordaudio/C1U13-8-natural.mp3",
@@ -143,17 +143,17 @@
         },
         {
             "file": "public/wordaudio/C1U13-14-natural.mp3",
-            "text": "indicator",
+            "text": "memorable",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈɪndᵻkˌeɪɾɚ"
+            "phonemes": "mˈɛmɚɹəbəl"
         },
         {
             "file": "public/wordaudio/C1U13-14-slow.mp3",
-            "text": "indicator",
+            "text": "memorable",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈɪndᵻkˌeɪɾɚ"
+            "phonemes": "mˈɛmɚɹəbəl"
         },
         {
             "file": "public/wordaudio/C1U13-15-natural.mp3",
@@ -171,17 +171,17 @@
         },
         {
             "file": "public/wordaudio/C1U13-16-natural.mp3",
-            "text": "intensity",
+            "text": "fraction",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ɪntˈɛnsᵻɾi"
+            "phonemes": "fɹˈækʃən"
         },
         {
             "file": "public/wordaudio/C1U13-16-slow.mp3",
-            "text": "intensity",
+            "text": "fraction",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ɪntˈɛnsᵻɾi"
+            "phonemes": "fɹˈækʃən"
         },
         {
             "file": "public/wordaudio/C1U13-17-natural.mp3",
@@ -199,17 +199,17 @@
         },
         {
             "file": "public/wordaudio/C1U13-18-natural.mp3",
-            "text": "occurrence",
+            "text": "graphic",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "əkˈɜːɹəns"
+            "phonemes": "ɡɹˈæfɪk"
         },
         {
             "file": "public/wordaudio/C1U13-18-slow.mp3",
-            "text": "occurrence",
+            "text": "graphic",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "əkˈɜːɹəns"
+            "phonemes": "ɡɹˈæfɪk"
         },
         {
             "file": "public/wordaudio/C1U13-20-natural.mp3",
@@ -395,17 +395,17 @@
         },
         {
             "file": "public/wordaudio/C1U13-19-natural.mp3",
-            "text": "sensitivity",
+            "text": "literally",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "sˌɛnsɪtˈɪvᵻɾi"
+            "phonemes": "lˈɪɾɚɹəli"
         },
         {
             "file": "public/wordaudio/C1U13-19-slow.mp3",
-            "text": "sensitivity",
+            "text": "literally",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "sˌɛnsɪtˈɪvᵻɾi"
+            "phonemes": "lˈɪɾɚɹəli"
         },
         {
             "file": "public/wordaudio/C1U13-23-natural.mp3",
@@ -501,7 +501,7 @@
         },
         {
             "file": "public/wordaudio/C1U13S-3-sentence.mp3",
-            "text": "The orientation of the whole piece changes in the last page.",
+            "text": "The first sentence is a marker of where the argument begins.",
             "voice": "af_heart"
         },
         {
@@ -511,7 +511,7 @@
         },
         {
             "file": "public/wordaudio/C1U13S-5-sentence.mp3",
-            "text": "The same claim persists through all six sections.",
+            "text": "A parallel case in the third section is the one the writer drops.",
             "voice": "af_heart"
         },
         {
@@ -521,7 +521,7 @@
         },
         {
             "file": "public/wordaudio/C1U13S-7-sentence.mp3",
-            "text": "The last page proclaims a result the first four sections deny.",
+            "text": "The piece names the result and never the mechanism.",
             "voice": "af_heart"
         },
         {
@@ -546,7 +546,7 @@
         },
         {
             "file": "public/wordaudio/C1U13S-14-sentence.mp3",
-            "text": "The first sentence is the indicator of what the writer wants.",
+            "text": "The memorable line is the one the summary has to keep.",
             "voice": "af_heart"
         },
         {
@@ -556,7 +556,7 @@
         },
         {
             "file": "public/wordaudio/C1U13S-16-sentence.mp3",
-            "text": "The intensity of the last paragraph is what the summary loses.",
+            "text": "A fraction of the second table repeats the first, and nobody cut it.",
             "voice": "af_heart"
         },
         {
@@ -566,7 +566,7 @@
         },
         {
             "file": "public/wordaudio/C1U13S-18-sentence.mp3",
-            "text": "The occurrence is mentioned once and never explained.",
+            "text": "The graphic says more than the paragraph beside it.",
             "voice": "af_heart"
         },
         {
@@ -601,7 +601,7 @@
         },
         {
             "file": "public/wordaudio/C1U13S-32-sentence.mp3",
-            "text": "The hidden premise is in the first clause of the second paragraph.",
+            "text": "The hidden premise is in the first phrase of the second paragraph.",
             "voice": "af_heart"
         },
         {
@@ -636,12 +636,12 @@
         },
         {
             "file": "public/wordaudio/C1U13S-19-sentence.mp3",
-            "text": "The sensitivity of the subject is why the summary names no one.",
+            "text": "The report says the number doubled, literally, and it did.",
             "voice": "af_heart"
         },
         {
             "file": "public/wordaudio/C1U13S-23-sentence.mp3",
-            "text": "The second draft surpasses the first in one page and loses its evidence.",
+            "text": "The second draft surpasses the first in length and loses its evidence.",
             "voice": "af_heart"
         },
         {

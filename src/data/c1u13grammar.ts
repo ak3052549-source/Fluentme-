@@ -8,7 +8,7 @@ export const C1U13_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "الحذف والنيابة: so do I، و not، و one",
         "title_en": "Ellipsis and substitution",
-        "rule_ar": "نحذف ما تكرّر بدل أن نعيده: The first section is long and the second is not (أي not long). ونستخدم so + الفعل المساعد + الفاعل للاتفاق: The second report says so, and so does the first. ونستخدم one بدل الاسم المكرّر: The long summary is the one I would keep. والحذف لا يغيّر المعنى، وإنما يمنع التكرار.",
+        "rule_ar": "نحذف ما تكرّر بدل أن نعيده: The first section is long and the second is not (أي not long). ونستخدم so + الفعل المساعد + الفاعل للاتفاق، والفعل المساعد يأخذ زمن الفعل الأول نفسه: The second report says so, and so does the first (مضارع)، و The first report said so, and so did the second (ماضٍ). ونستخدم one بدل الاسم المكرّر حين يأتي الاسم برابطه: The long summary is the one the panel will read، فـ one اسم قائم بذاته يأخذ جملته الصلة. والحذف لا يغيّر المعنى، وإنما يمنع التكرار.",
         "pattern": "so + auxiliary + subject; not for a negative clause; one for a repeated noun",
         "pattern_ar": "so + الفعل المساعد + الفاعل، و not للنفي، و one بدل الاسم المكرّر",
         "forms": [
@@ -58,7 +58,7 @@ export const C1U13_GRAMMAR = [
                     "the editor keeps one page and so does the analyst keeps."
                 ],
                 "answer": 0,
-                "why": "So takes the auxiliary before the subject, and the verb is not repeated: so does the analyst."
+                "why": "So takes the auxiliary before the subject, and the auxiliary carries the first verb's tense: keeps is present, so does the analyst."
             },
             {
                 "kind": "choice",
@@ -70,7 +70,7 @@ export const C1U13_GRAMMAR = [
                     "the short version is the one which panel will read."
                 ],
                 "answer": 0,
-                "why": "One replaces the repeated noun and takes its own relative clause: the one the panel will read."
+                "why": "One is not a substitute for a noun here; it is the head of its own relative clause, so the clause follows it without a second pronoun: the one the panel will read."
             }
         ]
     }

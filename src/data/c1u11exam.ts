@@ -33,7 +33,7 @@ export const C1U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ was in the headline, not in the paragraph.",
+        "prompt": "The ___ sat in the headline while the paragraph said something else.",
         "options": [
             "spin",
             "norm",
@@ -43,7 +43,7 @@ export const C1U11_EXAM = [
         "answer": 0,
         "why": "Spin is the way a story is presented to favour someone.",
         "asked": true,
-        "q": "The story gave the donation a favourable ___ in the headline."
+        "q": "The ___ sat in the headline while the paragraph said something else."
     },
     {
         "kind": "word",
@@ -63,7 +63,7 @@ export const C1U11_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The editor ___ the finding and kept the headline.",
+        "prompt": "The editor ___ the finding until the number looked smaller.",
         "options": [
             "watered down",
             "talked up",
@@ -73,7 +73,7 @@ export const C1U11_EXAM = [
         "answer": 0,
         "why": "Water down means make something weaker: watered down the finding.",
         "asked": true,
-        "q": "The editor ___ the finding until the number looked smaller than it was."
+        "q": "The editor ___ the finding until the number looked smaller."
     },
     {
         "kind": "grammar",

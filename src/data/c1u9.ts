@@ -328,11 +328,11 @@ export const C1U9 = [
         "id": "C1U9-28",
         "unit": "C1U9",
         "en": "eliminate",
-        "ar": "يستبعد",
+        "ar": "يُقصي",
         "pos": "فعل",
         "sense": "remove",
         "ex_en": "We eliminated two options in the first hour.",
-        "ex_ar": "استبعدنا خيارين في الساعة الأولى.",
+        "ex_ar": "أقصينا خيارين في الساعة الأولى.",
         "section": "C1U9S4",
         "src": "c1-pool-selection"
     },
@@ -420,8 +420,7 @@ export const C1U9 = [
         "section": "C1U9S5",
         "src": "c1-pool-selection"
     }
-];;
-
+];
 export const C1U9_UNIT = {
     "id": "C1U9",
     "level": "C1",

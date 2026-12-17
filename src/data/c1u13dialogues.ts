@@ -59,8 +59,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "But a fragment of a quotation can reverse what the writer said.",
-                "ar": "لكن شذرة من اقتباس قد تقلب ما قاله الكاتب."
+                "en": "The first sentence is a marker of where the argument begins.",
+                "ar": "الجملة الأولى علامة على حيث تبدأ الحجّة."
             },
             {
                 "who": "B",
@@ -79,23 +79,23 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The reader has to contemplate the intensity of the last paragraph, which a summary loses first.",
-                "ar": "على القارئ أن يتأمّل كثافة الفقرة الأخيرة، وهي أول ما يفقده الملخّص."
+                "en": "The graphic in the last paragraph is what a summary loses first.",
+                "ar": "الرسم البياني في الفقرة الأخيرة هو أول ما يفقده الملخّص."
             },
             {
                 "who": "B",
                 "en": "The evidence obliges the writer to name the source, and it never does.",
-                "ar": "يفرض الدليل على الكاتب تسمية المصدر، ولا يفعل ذلك قطّ."
+                "ar": "يفرض الدليل على الكاتب أن يسمّي المصدر، ولا يسمّيه قطّ."
             },
             {
                 "who": "A",
-                "en": "The occurrence is mentioned once, which is exceptional in a report this size.",
-                "ar": "الوقوع مذكور مرة واحدة، وهذا استثنائي في تقرير بهذا الحجم."
+                "en": "A fraction of the second table repeats the first, which is exceptional in a report this size.",
+                "ar": "جزء صغير من الجدول الثاني يكرّر الأول، وهذا استثنائي في تقرير بهذا الحجم."
             },
             {
                 "who": "B",
                 "en": "Sum up the argument in one sentence before you answer it.",
-                "ar": "أوجز الحجّة في جملة واحدة قبل أن تجيب عنها."
+                "ar": "أوجزي الحجّة في جملة واحدة قبل أن تجيبي عنها."
             },
             {
                 "who": "A",
@@ -105,7 +105,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Leave out the story and the rule still stands on its own.",
-                "ar": "استبعد الحكاية وتبقى القاعدة قائمة بذاتها."
+                "ar": "استبعدي الحكاية وتبقى القاعدة قائمة بذاتها."
             }
         ]
     },
@@ -123,8 +123,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The logic holds for two sections and then stops.",
-                "ar": "المنطق يصحّ لقسمين ثم يتوقف."
+                "en": "The logic breaks down at the third section, not the second.",
+                "ar": "المنطق ينهار عند القسم الثالث، لا عند الثاني."
             },
             {
                 "who": "A",
@@ -138,8 +138,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "There is a limitation in the data, and it is in a footnote.",
-                "ar": "هناك قصور في البيانات، وهو في حاشية."
+                "en": "The figure doubled, literally, and the report says so twice.",
+                "ar": "تضاعف الرقم، حرفيًا، والتقرير يقول ذلك مرتين."
             },
             {
                 "who": "B",
@@ -148,8 +148,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The guideline says one page and we are at four.",
-                "ar": "القاعدة الإرشادية تقول صفحة واحدة ونحن في الرابعة."
+                "en": "A parallel case in the third section is the one the writer drops.",
+                "ar": "حالة موازية في القسم الثالث هي ما يُسقطه الكاتب."
             },
             {
                 "who": "B",
@@ -178,13 +178,13 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The review applauds the method and questions the conclusion, and the index does not show it.",
-                "ar": "تُثني المراجعة على المنهج وتشكّك في النتيجة، والفهرس لا يُظهر ذلك."
+                "en": "The review applauds the method and questions the conclusion.",
+                "ar": "تُثني المراجعة على المنهج وتشكّك في النتيجة."
             },
             {
                 "who": "B",
                 "en": "The hidden premise is in the first clause of the second paragraph.",
-                "ar": "المقدّمة الخفيّة في أول شرط من الفقرة الثانية."
+                "ar": "المقدّمة الخفيّة في أول عبارة من الفقرة الثانية."
             },
             {
                 "who": "A",
@@ -209,7 +209,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then leave out the third reason and keep the second.",
-                "ar": "إذن استبعد السبب الثالث وأبقِ الثاني."
+                "ar": "إذن استبعدي السبب الثالث وأبقي الثاني."
             },
             {
                 "who": "B",
@@ -232,8 +232,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "It asserts that the delay was known, and it gives no date.",
-                "ar": "يجزم بأن التأخير كان معروفًا، ولا يعطي تاريخًا."
+                "en": "The reader is invited to contemplate a cause the piece never shows.",
+                "ar": "القارئ مدعوّ إلى أن يتأمّل سببًا لا يُظهره النص قطّ."
             },
             {
                 "who": "A",
@@ -248,7 +248,7 @@ export const C1U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Two figures defy the explanation the report gives, and a partial account hides that.",
-                "ar": "رقمان يتحدّيان التفسير الذي يعطيه التقرير، والحساب الجزئي يخفي ذلك."
+                "ar": "رقمان يتحدّيان التفسير الذي يعطيه التقرير، والسرد الجزئي يخفي ذلك."
             },
             {
                 "who": "B",
@@ -267,8 +267,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "Two examples would overwhelm a reader who has one page.",
-                "ar": "مثالان يُغرقان قارئًا لديه صفحة واحدة."
+                "en": "And the memorable line is the one the summary has to keep.",
+                "ar": "والسطر اللافت للذاكرة هو ما يجب أن يحتفظ به الملخّص."
             },
             {
                 "who": "B",
@@ -287,8 +287,8 @@ export const C1U13_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "There is an interval of two pages before the second claim.",
-                "ar": "هناك فاصل من صفحتين قبل الدعوى الثانية."
+                "en": "The mechanism is never named, and that is what the last paragraph hides.",
+                "ar": "الآلية لا تُسمّى قطّ، وذلك ما تخفيه الفقرة الأخيرة."
             },
             {
                 "who": "B",
