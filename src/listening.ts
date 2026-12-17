@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D255: [
+        { q: "In Listening 1, what does the editor say a ratio beside a total does?", options: ["It makes a small difference look large.", "It makes a large difference look small.", "It hides the sample size.", "It doubles the total."], answer: 0, why: '"A ratio beside a total is how a small difference looks large."' },
+    ],
+    D256: [
+        { q: "In Listening 2, what does the researcher say the table begins in?", options: ["February.", "December.", "January.", "June."], answer: 0, why: '"Payments accelerate in December and stop in January, and the table begins in February."' },
+    ],
+    D257: [
+        { q: "In Listening 3, what does the manager want the reader left with?", options: ["One question.", "Five questions.", "A footnote.", "An appendix."], answer: 0, why: '"Then re-add it now and leave the reader one question, not five."' },
+    ],
     D252: [
         { q: "In Listening 1, what does the editor say the first line does?", options: ["It sets the orientation of everything after it.", "It names the second source.", "It gives the date of the second payment.", "It repeats the last page."], answer: 0, why: '"Then the intent of the first line is to set the orientation of everything after it."' },
     ],
@@ -2238,6 +2247,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D252: { a: 'الباحثة', b: 'المحرّر' },
     D253: { a: 'المحرّرة', b: 'الكاتب' },
     D254: { a: 'عضو اللجنة', b: 'الكاتبة' },
+    D255: { a: 'المحلّلة', b: 'المحرّر' },
+    D256: { a: 'الباحثة', b: 'مسؤول البيانات' },
+    D257: { a: 'مسؤولة العرض', b: 'المدير' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },

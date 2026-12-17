@@ -1,0 +1,681 @@
+{
+    "unit": "C1U14",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/C1U14-1-natural.mp3",
+            "text": "ratio",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈeɪʃɪˌoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U14-1-slow.mp3",
+            "text": "ratio",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈeɪʃɪˌoʊ"
+        },
+        {
+            "file": "public/wordaudio/C1U14-2-natural.mp3",
+            "text": "statistical",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stɐtˈɪstɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-2-slow.mp3",
+            "text": "statistical",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stɐtˈɪstɪkəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-3-natural.mp3",
+            "text": "marginal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɑːɹdʒɪnəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-3-slow.mp3",
+            "text": "marginal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɑːɹdʒɪnəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-4-natural.mp3",
+            "text": "moderate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɑːdɚɹət"
+        },
+        {
+            "file": "public/wordaudio/C1U14-4-slow.mp3",
+            "text": "moderate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɑːdɚɹət"
+        },
+        {
+            "file": "public/wordaudio/C1U14-5-natural.mp3",
+            "text": "notable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "nˈoʊɾəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-5-slow.mp3",
+            "text": "notable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "nˈoʊɾəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-6-natural.mp3",
+            "text": "precision",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹɪsˈɪʒən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-6-slow.mp3",
+            "text": "precision",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹɪsˈɪʒən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-7-natural.mp3",
+            "text": "calculation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌælkjʊlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-7-slow.mp3",
+            "text": "calculation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌælkjʊlˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-8-natural.mp3",
+            "text": "accelerate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐksˈɛlɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U14-8-slow.mp3",
+            "text": "accelerate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐksˈɛlɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U14-9-natural.mp3",
+            "text": "fluctuate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "flˈʌktʃuːˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U14-9-slow.mp3",
+            "text": "fluctuate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "flˈʌktʃuːˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U14-10-natural.mp3",
+            "text": "sample",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈæmpəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-10-slow.mp3",
+            "text": "sample",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈæmpəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-11-natural.mp3",
+            "text": "median",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈiːdiːən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-11-slow.mp3",
+            "text": "median",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈiːdiːən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-12-natural.mp3",
+            "text": "substantive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səbstˈæntɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U14-12-slow.mp3",
+            "text": "substantive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səbstˈæntɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U14-13-natural.mp3",
+            "text": "classification",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˌæsɪfɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-13-slow.mp3",
+            "text": "classification",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˌæsɪfɪkˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-14-natural.mp3",
+            "text": "surveillance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sɚvˈeɪləns"
+        },
+        {
+            "file": "public/wordaudio/C1U14-14-slow.mp3",
+            "text": "surveillance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sɚvˈeɪləns"
+        },
+        {
+            "file": "public/wordaudio/C1U14-15-natural.mp3",
+            "text": "separation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˌɛpɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-15-slow.mp3",
+            "text": "separation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˌɛpɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-16-natural.mp3",
+            "text": "configuration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kənfˌɪɡjɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-16-slow.mp3",
+            "text": "configuration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kənfˌɪɡjɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-17-natural.mp3",
+            "text": "charter",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈɑːɹɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U14-17-slow.mp3",
+            "text": "charter",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈɑːɹɾɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U14-18-natural.mp3",
+            "text": "inspiration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɪnspɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-18-slow.mp3",
+            "text": "inspiration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɪnspɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-19-natural.mp3",
+            "text": "exclusive",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɛksklˈuːsɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U14-19-slow.mp3",
+            "text": "exclusive",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɛksklˈuːsɪv"
+        },
+        {
+            "file": "public/wordaudio/C1U14-20-natural.mp3",
+            "text": "collaboration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kəlˌæbɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-20-slow.mp3",
+            "text": "collaboration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kəlˌæbɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-21-natural.mp3",
+            "text": "incorporate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪŋkˈɔːɹpɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U14-21-slow.mp3",
+            "text": "incorporate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪŋkˈɔːɹpɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U14-22-natural.mp3",
+            "text": "demonstration",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˌɛmənstɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-22-slow.mp3",
+            "text": "demonstration",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˌɛmənstɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-23-natural.mp3",
+            "text": "graphics",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɹˈæfɪks"
+        },
+        {
+            "file": "public/wordaudio/C1U14-23-slow.mp3",
+            "text": "graphics",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɹˈæfɪks"
+        },
+        {
+            "file": "public/wordaudio/C1U14-24-natural.mp3",
+            "text": "corporation",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɔːɹpɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-24-slow.mp3",
+            "text": "corporation",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɔːɹpɚɹˈeɪʃən"
+        },
+        {
+            "file": "public/wordaudio/C1U14-25-natural.mp3",
+            "text": "survival",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sɚvˈaɪvəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-25-slow.mp3",
+            "text": "survival",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sɚvˈaɪvəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-26-natural.mp3",
+            "text": "profitable",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹˈɑːfɪɾəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-26-slow.mp3",
+            "text": "profitable",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹˈɑːfɪɾəbəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-27-natural.mp3",
+            "text": "operational",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˌɑːpɚɹˈeɪʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-27-slow.mp3",
+            "text": "operational",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˌɑːpɚɹˈeɪʃənəl"
+        },
+        {
+            "file": "public/wordaudio/C1U14-28-natural.mp3",
+            "text": "presumably",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pɹɪzˈuːməbli"
+        },
+        {
+            "file": "public/wordaudio/C1U14-28-slow.mp3",
+            "text": "presumably",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pɹɪzˈuːməbli"
+        },
+        {
+            "file": "public/wordaudio/C1U14-29-natural.mp3",
+            "text": "elaborate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ᵻlˈæbɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U14-29-slow.mp3",
+            "text": "elaborate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ᵻlˈæbɚɹˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U14-30-natural.mp3",
+            "text": "add up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæd ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U14-30-slow.mp3",
+            "text": "add up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæd ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/C1U14-31-natural.mp3",
+            "text": "level off",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈɛvəl ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C1U14-31-slow.mp3",
+            "text": "level off",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈɛvəl ˈɔf"
+        },
+        {
+            "file": "public/wordaudio/C1U14-32-natural.mp3",
+            "text": "tally with",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈæli wɪð"
+        },
+        {
+            "file": "public/wordaudio/C1U14-32-slow.mp3",
+            "text": "tally with",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈæli wɪð"
+        },
+        {
+            "file": "public/wordaudio/C1U14-33-natural.mp3",
+            "text": "accumulate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐkjˈuːmjʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U14-33-slow.mp3",
+            "text": "accumulate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐkjˈuːmjʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U14-34-natural.mp3",
+            "text": "circulate",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɜːkjʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U14-34-slow.mp3",
+            "text": "circulate",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɜːkjʊlˌeɪt"
+        },
+        {
+            "file": "public/wordaudio/C1U14-35-natural.mp3",
+            "text": "cluster",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "klˈʌstɚ"
+        },
+        {
+            "file": "public/wordaudio/C1U14-35-slow.mp3",
+            "text": "cluster",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "klˈʌstɚ"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/C1U14S-1-sentence.mp3",
+            "text": "The ratio of staff to patients fell in every region.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-2-sentence.mp3",
+            "text": "The statistical difference is small and the political one is not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-3-sentence.mp3",
+            "text": "The gain in the second year was marginal and the slide showed it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-4-sentence.mp3",
+            "text": "A moderate rise hides a collapse in one region.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-5-sentence.mp3",
+            "text": "The notable exception is the one the summary leaves out.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-6-sentence.mp3",
+            "text": "The precision of the figure is false; it is an estimate.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-7-sentence.mp3",
+            "text": "One calculation decides the whole table and nobody checked it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-8-sentence.mp3",
+            "text": "Payments accelerate in December and stop in January.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-9-sentence.mp3",
+            "text": "The figure fluctuates by a fifth and the average hides it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-10-sentence.mp3",
+            "text": "The sample is two hundred people and the claim is national.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-11-sentence.mp3",
+            "text": "The median is lower than the average, which is the story.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-12-sentence.mp3",
+            "text": "The substantive change is in the second column.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-13-sentence.mp3",
+            "text": "The classification decides which region looks worst.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-14-sentence.mp3",
+            "text": "The surveillance data is kept for ten years and never published.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-15-sentence.mp3",
+            "text": "The separation of the two periods is what makes the trend visible.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-16-sentence.mp3",
+            "text": "A different configuration of the same numbers tells another story.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-17-sentence.mp3",
+            "text": "The charter says what the office must publish and it does not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-18-sentence.mp3",
+            "text": "The chart's inspiration is a paper nobody cites.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-19-sentence.mp3",
+            "text": "The exclusive figure came from one source and was never checked.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-20-sentence.mp3",
+            "text": "The collaboration between the two offices produced one table.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-21-sentence.mp3",
+            "text": "The second table incorporates the correction and nobody noticed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-22-sentence.mp3",
+            "text": "The demonstration used one month and called it a year.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-23-sentence.mp3",
+            "text": "The graphics carry the argument and the text repeats them.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-24-sentence.mp3",
+            "text": "The corporation supplied the numbers it is judged by.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-25-sentence.mp3",
+            "text": "Survival rates rose and the cost of them did not appear.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-26-sentence.mp3",
+            "text": "The profitable quarter is the one the report starts with.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-27-sentence.mp3",
+            "text": "The operational cost is in a footnote and it is the largest line.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-28-sentence.mp3",
+            "text": "Presumably the missing month is in the appendix.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-29-sentence.mp3",
+            "text": "Elaborate the method before you show the number.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-30-sentence.mp3",
+            "text": "The figures add up only if the second month is counted twice.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-31-sentence.mp3",
+            "text": "The line levels off in June and the report calls it a trend.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-32-sentence.mp3",
+            "text": "The second table does not tally with the first, and nobody asked why.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-33-sentence.mp3",
+            "text": "Errors accumulate in the second column and nobody re-adds it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-34-sentence.mp3",
+            "text": "The draft circulated with the old figures in it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/C1U14S-35-sentence.mp3",
+            "text": "One cluster of cases explains the whole average.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
+}
