@@ -264,7 +264,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The report is dated and the figure has moved, and the second source is unreliable.",
-                "ar": "التقرير قديم والرقم تغيّر، والمصدر الثاني غير موثوق."
+                "ar": "التقرير قديم الطراز والرقم تغيّر، والمصدر الثاني غير موثوق."
             },
             {
                 "who": "B",

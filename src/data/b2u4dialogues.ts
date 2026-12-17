@@ -76,7 +76,7 @@ export const B2U4_DIALOGUES = [
             {
                 "who": "B",
                 "en": "He believed in you. The aspiration was yours, not mine.",
-                "ar": "كان يؤمن بك. الطموح كان طموحك أنتِ، لا طموحي."
+                "ar": "كان يؤمن بك. التطلّع كان تطلّعك أنتِ، لا تطلّعي."
             },
             {
                 "who": "A",
