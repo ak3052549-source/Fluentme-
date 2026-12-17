@@ -125,7 +125,7 @@ export const C1U15_EXAM = [
         ],
         "answer": 0,
         "target": "clear up",
-        "why": "Clear up takes its object directly: cleared up the confusion."
+        "why": "Clear up is separable: the object follows the particle, or a pronoun sits between them."
     },
     {
         "kind": "listen",
@@ -142,20 +142,20 @@ export const C1U15_EXAM = [
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 2, where does the manager say the deadline was never agreed?",
+        "prompt": "In Listening 2, what does the manager say started the whole dispute?",
         "options": [
-            "In the corridor.",
-            "In the minutes.",
-            "In the second quarter.",
-            "In the email."
+            "A casual remark.",
+            "A missed deadline.",
+            "A written plan.",
+            "A second meeting."
         ],
         "answer": 0,
         "listenIndex": 2,
-        "why": "\"From my standpoint the deadline was never agreed, and I can show you where.\""
+        "why": "\"A casual remark in the corridor started the whole dispute.\""
     },
     {
         "kind": "listen",
-        "prompt": "In Listening 3, what does the mediator say goes in the minutes?",
+        "prompt": "In Listening 3, what does the manager say goes in the minutes?",
         "options": [
             "The date.",
             "The meaning.",

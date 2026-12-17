@@ -735,11 +735,11 @@
   "text": "the word is confusion"
  },
  "C1U15S-1-sentence.mp3": {
-  "bytes": 48945,
-  "key": "33e0648ca3bc88e79f1f8fc1630538b6",
-  "sha256": "5f7132c26287eebdb0f7657849a6feaf66879e29cef42b0a168e80497c511647",
+  "bytes": 55214,
+  "key": "532b8ea02bfeaa03315bd7d140ab5acf",
+  "sha256": "04892c301576ca09d80be6c171a1d27b90376805d3971117127b8894d1ef9bb3",
   "slot": "sentence",
-  "text": "Both teams plead for the same room and the same hour."
+  "text": "Each team pleads for more time and neither will name a date."
  },
  "C1U15S-10-sentence.mp3": {
   "bytes": 55214,
@@ -777,11 +777,11 @@
   "text": "A second email compounded a problem that one phone call would have closed."
  },
  "C1U15S-15-sentence.mp3": {
-  "bytes": 48109,
-  "key": "7e7b5ab431fb7bd4d8df38a87182eb6c",
-  "sha256": "eac069c5b5cd7b10b861d9d0ee423861655e6cba4b76c7c9b274822d23277a51",
+  "bytes": 44347,
+  "key": "03a0eef4afbf2a6c95ffa4ebe6fe9345",
+  "sha256": "e3910584cf75c48345e708c9d934ffc75779411f0d53b085b6cdfbd7a2c8f70d",
   "slot": "sentence",
-  "text": "The two teams work from a different mindset about risk."
+  "text": "The two teams approach risk with a different mindset."
  },
  "C1U15S-16-sentence.mp3": {
   "bytes": 55214,

@@ -6,7 +6,7 @@ export const C1U15_GRAMMAR = [
         "level": "C1",
         "order": 15,
         "guide_before_practice": true,
-        "title_ar": "التباعد: seem/appear + المصدر التام",
+        "title_ar": "نقل الكلام بلا تبنٍّ: seem/appear + المصدر التام",
         "title_en": "Distancing with seem and appear",
         "rule_ar": "نستخدم seem أو appear + المصدر التام (to have + التصريف الثالث) حين ننقل ما يبدو أنه حدث دون أن نتبنّاه: The deadline seems to have been agreed in June. وبهذا نذكر ما يظنّه الناس ولا نقول إنه صحيح. وإذا كان الحدث جاريًا الآن استعملنا to be + -ing: The teams appear to be waiting for the same answer. والتباعد هنا مقصود: الوسيط ينقل ما يبدو ولا يحكم.",
         "pattern": "seem/appear + to have + past participle",

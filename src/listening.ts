@@ -9,10 +9,10 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
         { q: "In Listening 1, what does the manager say he wants before the meeting?", options: ["The file.", "The room.", "The minutes.", "The date."], answer: 0, why: '"I want the file before the meeting, not after it."' },
     ],
     D259: [
-        { q: "In Listening 2, where does the manager say the deadline was never agreed?", options: ["In the corridor.", "In the minutes.", "In the second quarter.", "In the email."], answer: 0, why: '"From my standpoint the deadline was never agreed, and I can show you where."' },
+        { q: "In Listening 2, what does the manager say started the whole dispute?", options: ["A casual remark.", "A missed deadline.", "A written plan.", "A second meeting."], answer: 0, why: '"A casual remark in the corridor started the whole dispute."' },
     ],
     D260: [
-        { q: "In Listening 3, what does the mediator say goes in the minutes?", options: ["The date.", "The meaning.", "The apology.", "The proposal."], answer: 0, why: '"The date goes in the minutes and the meaning stays in the room."' },
+        { q: "In Listening 3, what does the manager say goes in the minutes?", options: ["The date.", "The meaning.", "The apology.", "The proposal."], answer: 0, why: '"The date goes in the minutes and the meaning stays in the room."' },
     ],
     D255: [
         { q: "In Listening 1, what does the editor say a ratio beside a total does?", options: ["It makes a small difference look large.", "It makes a large difference look small.", "It hides the sample size.", "It doubles the total."], answer: 0, why: '"A ratio beside a total is how a small difference looks large."' },

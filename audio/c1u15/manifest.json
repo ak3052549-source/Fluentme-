@@ -496,7 +496,7 @@
     "sentence_clips": [
         {
             "file": "public/wordaudio/C1U15S-1-sentence.mp3",
-            "text": "Both teams plead for the same room and the same hour.",
+            "text": "Each team pleads for more time and neither will name a date.",
             "voice": "af_heart"
         },
         {
@@ -566,7 +566,7 @@
         },
         {
             "file": "public/wordaudio/C1U15S-15-sentence.mp3",
-            "text": "The two teams work from a different mindset about risk.",
+            "text": "The two teams approach risk with a different mindset.",
             "voice": "af_heart"
         },
         {

@@ -9,8 +9,8 @@ export const C1U15_DIALOGUES = [
         "lines": [
             {
                 "who": "A",
-                "en": "Both teams plead for the same room, and one manager presides over the meeting where they argue.",
-                "ar": "يترجّى الفريقان القاعة نفسها، وأحد المديرين يترأّس الاجتماع الذي يتنازعان فيه."
+                "en": "Both teams plead for more time, and one manager presides over the meeting where they argue.",
+                "ar": "يطالب الفريقان بإلحاح بمزيد من الوقت، وأحد المديرين يترأّس الاجتماع الذي يتنازعان فيه."
             },
             {
                 "who": "B",
@@ -80,7 +80,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Talk the hour through before anyone writes anything down.",
-                "ar": "استعرضا الساعة بالكلام قبل أن يكتب أحد شيئًا."
+                "ar": "استعرض الساعة بالتفصيل قبل أن يكتب أحد شيئًا."
             },
             {
                 "who": "B",
@@ -139,7 +139,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Each side sees the other's privilege and not its own, and I include myself.",
-                "ar": "يرى كل طرف ميزة الآخر ولا يرى ميزته، وأنا أشملك ذلك."
+                "ar": "يرى كل طرف امتياز الآخر ولا يرى امتيازه، وأنا منهم."
             },
             {
                 "who": "B",
@@ -263,7 +263,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The meaning is what we cannot write for them.",
-                "ar": "المعنى هو ما لا نستطيع كتابته عنهما."
+                "ar": "المعنى هو ما لا نستطيع كتابته بدلًا عنهما."
             },
             {
                 "who": "A",
@@ -278,7 +278,7 @@ export const C1U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "One step this week is enough, and two would undo it.",
-                "ar": "خطوة واحدة هذا الأسبوع تكفي، واثنتان تنقضانها."
+                "ar": "خطوة واحدة هذا الأسبوع تكفي، واثنتان تنقضها."
             },
             {
                 "who": "B",
