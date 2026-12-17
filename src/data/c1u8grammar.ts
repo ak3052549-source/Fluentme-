@@ -53,10 +53,10 @@ export const C1U8_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the guidance can't have reached the site in time.",
-                    "the guidance can't have reach the site in time.",
-                    "the guidance can't has reached the site in time.",
-                    "the guidance can't have been reached the site in time."
+                    "the note can't have reached the second office in time.",
+                    "the note can't have reach the second office in time.",
+                    "the note can't has reached the second office in time.",
+                    "the note can't have been reached the second office in time."
                 ],
                 "answer": 0,
                 "why": "Can't have + participle says the thing did not happen: can't have reached."

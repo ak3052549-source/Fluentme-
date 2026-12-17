@@ -1,0 +1,21 @@
+# The four checks waiting for the gate
+
+Four checks exist as tests but are not in `scripts/check_content.sh` yet. They go
+in together, in the commit that makes the last one green, and not before: a check
+that is wired while it is red stops every unit behind it, and a check wired one
+at a time makes the gate's history unreadable.
+
+| test | state | what it finds today |
+| --- | --- | --- |
+| `tests/arabic_address_test.py` | red | 42 findings in units 1 to 12 |
+| `tests/exam_section_test.py` | red | 44 sections with no one-per-section word item in units 1 to 12 |
+| prompt/q coverage (not yet a test) | red | 150 items in units 10 to 13, 670 tree-wide |
+| `tests/exercise_reuse_test.py` | green tree-wide | found 3 on its first run: C1U15 exercises 2 and 3, and C1U8 exercise 2, which no reader had seen |
+
+Until each is wired, every unit runs all four by hand before its commit.
+
+The fourth one is here because of unit 15. Its exercises 2 and 3 reprinted the
+box's own form lines and the exam reuse check called the unit clean: that check
+compares exam items with the practice, never the practice with itself. The pass
+that cleaned units 1 to 12 was a pass, so the first new unit wrote the fault
+again. It also found a fault in unit 8 that the readers had passed.

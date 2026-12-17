@@ -31,7 +31,7 @@ export const C1U15_GRAMMAR = [
             "One manager appears to have heard a different sentence."
         ],
         "example": "The deadline seems to have been agreed in June. / The teams appear to be waiting for the same answer. / One manager appears to have heard a different sentence.",
-        "common_mistake_ar": "المضارع البسيط بعد seem بدل المصدر التام|\\nThe deadline seems agreed in June by both teams.\\nصياغة صحيحة|\\nThe deadline seems to have been agreed in June.\\n",
+        "common_mistake_ar": "المصدر البسيط مع زمن ماضٍ (in June) بدل المصدر التام|\\nThe deadline seems agreed in June by both teams.\\nصياغة صحيحة|\\nThe deadline seems to have been agreed in June.\\n",
         "words_used": [
             "C1U15-1"
         ],
@@ -41,7 +41,7 @@ export const C1U15_GRAMMAR = [
                 "q": "Which sentence is correct?",
                 "options": [
                     "the second file seems to have been lost before the meeting.",
-                    "the second file seems to be lost before the meeting.",
+                    "the second file seems to lose before the meeting.",
                     "the second file seems have been lost before the meeting.",
                     "the second file seems to having been lost before the meeting."
                 ],
@@ -52,10 +52,10 @@ export const C1U15_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "both teams appear to be waiting for the same answer.",
-                    "both teams appear waiting for the same answer.",
-                    "both teams appear to waiting for the same answer.",
-                    "both teams appear be waiting for the same answer."
+                    "the two sides appear to be waiting for the same list.",
+                    "the two sides appear waiting for the same list.",
+                    "the two sides appear to waiting for the same list.",
+                    "the two sides appear be waiting for the same list."
                 ],
                 "answer": 0,
                 "why": "An event still going on takes appear + to be + -ing."
@@ -64,10 +64,10 @@ export const C1U15_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "one manager appears to have heard a different sentence.",
-                    "one manager appears to heard a different sentence.",
-                    "one manager appears have heard a different sentence.",
-                    "one manager appears to hearing a different sentence."
+                    "the second manager appears to have heard a shorter version.",
+                    "the second manager appears to heard a shorter version.",
+                    "the second manager appears have heard a shorter version.",
+                    "the second manager appears to hearing a shorter version."
                 ],
                 "answer": 0,
                 "why": "The perfect infinitive carries the past event without asserting it."
