@@ -62,7 +62,9 @@ def unit_sentences(n):
 
 def main():
     bad = []
-    for n in range(1, 14):
+    units = sorted(int(re.search(r'c1u(\d+)exam', os.path.basename(f)).group(1))
+                   for f in glob.glob(os.path.join(DATA, 'c1u*exam.ts')))
+    for n in units:
         exam = arr(os.path.join(DATA, 'c1u%dexam.ts' % n), 'export const C1U%d_EXAM = ' % n)
         if not exam:
             continue
@@ -79,7 +81,7 @@ def main():
                 if c and c in src:
                     bad.append((n, i, src[c], stem[:70]))
                     break
-    print('exam_reuse_test: %d unit(s) checked' % 13)
+    print('exam_reuse_test: %d unit(s) checked' % len(units))
     for n, i, what, stem in bad:
         print('  C1U%d item %d reprints %s: %s' % (n, i, what, stem))
     if bad:

@@ -72,7 +72,9 @@ def main():
         return 1
     bad = []
     checked = 0
-    for n in range(1, 14):
+    units = sorted(int(re.search(r'c1u(\d+)exam', os.path.basename(f)).group(1))
+                   for f in glob.glob(os.path.join(DATA, 'c1u*exam.ts')))
+    for n in units:
         exam = exam_of(n)
         if exam is None:
             continue
@@ -89,7 +91,7 @@ def main():
                 bad.append('C1U%d item %d: printed as %s, data says %s'
                            % (n, num, kind, e.get('kind')))
     print('packet_exam_test: %d unit(s), %d exam item(s) checked against the printed packet'
-          % (checked, sum(len(exam_of(n) or []) for n in range(1, 14))))
+          % (checked, sum(len(exam_of(n) or []) for n in units)))
     for b in bad:
         print('  ' + b)
     if bad:
