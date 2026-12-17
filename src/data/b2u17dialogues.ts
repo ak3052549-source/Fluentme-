@@ -314,7 +314,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "A",
                 "en": "A drought is not solved. People survive it, and helping them survive is the plan.",
-                "ar": "الجفاف لا يُحلّ. الناس يعيشونه، ومساعدتهم على العيش هي الخطة."
+                "ar": "الجفاف لا يُحلّ. الناس ينجون منه، ومساعدتهم على العيش هي الخطة."
             },
             {
                 "who": "B",

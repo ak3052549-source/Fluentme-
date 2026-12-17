@@ -36,7 +36,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "A",
                 "en": "My price is competitive now. After this it will not be.",
-                "ar": "سعري منافس الآن. وبعد هذا لن يكون."
+                "ar": "سعري تنافسي الآن. وبعد هذا لن يكون."
             },
             {
                 "who": "B",
@@ -175,7 +175,7 @@ export const B2U14_DIALOGUES = [
             {
                 "who": "C",
                 "en": "And the rotten boxes? Two from the last delivery arrived ripe and turned in a day, and the sticker on one says last month.",
-                "ar": "والصناديق التالفة؟ اثنان من آخر توصيل وصلا ناضجين وفسدا في يوم، والملصق على أحدهما يقول الشهر الماضي."
+                "ar": "والصناديق الفاسدة؟ اثنان من آخر توصيل وصلا ناضجين وفسدا في يوم، والملصق على أحدهما يقول الشهر الماضي."
             },
             {
                 "who": "A",

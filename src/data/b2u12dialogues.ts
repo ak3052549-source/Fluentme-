@@ -82,7 +82,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is the only luxury I kept last month, and it cost us three hundred.",
-                "ar": "هذه الرفاهية الوحيدة التي أبقيته الشهر الماضي، وكلّفنا ثلاثمئة."
+                "ar": "هذه الرفاهية الوحيدة التي أبقيتها الشهر الماضي، وكلّفنا ثلاثمئة."
             },
             {
                 "who": "B",
@@ -211,7 +211,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "I can stop it today. The debt stays as it is until you pay, and the mortgage is a separate file.",
-                "ar": "أستطيع إيقافها اليوم. الدين يبقى كما هو حتى تدفع، والرهن العقاري ملف منفصل."
+                "ar": "أستطيع إيقافها اليوم. الدين يبقى كما هو حتى تدفع، والقرض العقاري ملف منفصل."
             },
             {
                 "who": "B",
@@ -295,7 +295,7 @@ export const B2U12_DIALOGUES = [
             {
                 "who": "C",
                 "en": "We take the largest amount you will not miss, and we set it aside on the first day, and we invest it in the fund rather than the pot at home.",
-                "ar": "نأخذ أكبر مبلغ لن تفتقده، ونعزله في اليوم الأول، ونستثمره في الصندوق لا في حصّالة البيت."
+                "ar": "نأخذ أكبر مبلغ لن تفتقديه، ونعزله في اليوم الأول، ونستثمره في الصندوق لا في حصّالة البيت."
             },
             {
                 "who": "A",

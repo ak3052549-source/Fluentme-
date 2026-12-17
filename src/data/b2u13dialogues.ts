@@ -26,7 +26,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is what a good location means. Where the bus stops is where we want to be, and the entrepreneur who spots it first takes it.",
-                "ar": "هذا معنى الموقع الجيد. حيث تقف الحافلة هو حيث نريد أن نكون، ومن يلاحظه أولًا من أصحاب المشاريع يأخذه."
+                "ar": "هذا معنى الموقع الجيد. حيث تقف الحافلة هو حيث نريد أن نكون، ومن يلاحظه أولًا من روّاد الأعمال يأخذه."
             },
             {
                 "who": "B",
@@ -81,7 +81,7 @@ export const B2U13_DIALOGUES = [
             {
                 "who": "B",
                 "en": "And the rival on the corner, the competitor who has been there twelve years?",
-                "ar": "والمنافس عند الناصية، ذلك المنافس الموجود هناك منذ اثني عشر عامًا؟"
+                "ar": "والمنافس عند الناصية، ذلك المنافس القريب الموجود هناك منذ اثني عشر عامًا؟"
             },
             {
                 "who": "A",
