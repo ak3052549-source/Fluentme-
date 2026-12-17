@@ -38,7 +38,7 @@ export const B2U38_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct about the bags?",
                 "options": [
-                    "The bags need unpacking in the hall.",
+                    "The windows need cleaning before the viewing.",
                     "The bags need to unpack at the cars.",
                     "The bags need unpack at the cars.",
                     "The bags need unpacked at the cars."

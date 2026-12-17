@@ -38,7 +38,7 @@ export const B2U40_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct about the budget?",
                 "options": [
-                    "Despite the budget, the schedule changed.",
+                    "Despite the budget cut, the schedule held.",
                     "Despite of the budget, the schedule changed.",
                     "Despite the budget was small, the schedule changed.",
                     "Despite the budget is small, the schedule changed."

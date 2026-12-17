@@ -40,7 +40,7 @@ export const B2U10_GRAMMAR = [
         "kind": "choice",
         "q": "Which sentence is a what-cleft?",
         "options": [
-          "what the corridor remembers is one number.",
+          "what the last page shows is one date.",
           "the room remembers what is one number.",
           "what is the room remembers one number.",
           "the room what remembers is one number."

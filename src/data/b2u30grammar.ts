@@ -54,7 +54,7 @@ export const B2U30_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence uses whereas correctly?",
                 "options": [
-                    "The scheme costs thirty thousand, whereas the alternative costs seven.",
+                    "The hall seats four hundred, whereas the annex seats ninety.",
                     "The scheme costs forty thousand whereas.",
                     "Whereas costs nine.",
                     "The scheme costs forty thousand, whereas costs nine."

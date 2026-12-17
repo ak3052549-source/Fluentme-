@@ -241,7 +241,7 @@ seventh-grammar	B2G3	B2G3 (u3). Nothing found.	clean-verdict		1
 seventh-grammar	B2G4	B2G4 (u4). As written, example 3: "We lived in a small flat, not: we would live." Wrong because it is a correction note, not a sentence with would, so the box's	open		1	
 seventh-grammar	B2G5	B2G5 (u5). As written, rule: "بعد require أو request أو insist". Wrong because no form and no example uses request or insist, so two thirds of the rule is unexe	verified	039d640e	1	now: بعد require وأشباهها نستخدم that ثم الفاعل ثم الفعل المجرّد
 seventh-grammar	B2G6	B2G6 (u6). As written, form label "الجمع" on "By the end of the week we will have cleared the backlog." Wrong because a plural subject is not a form and marks n	open		1	
-seventh-grammar	B2G7	B2G7 (u7). As written, rule: "وتأتي في بداية الجملة فاعلًا أو مفعولًا". Wrong because form 2 places it after a preposition (Give the keys to whoever arrives fir	open		1	
+seventh-grammar	B2G7	B2G7 (u7). As written, rule: "وتأتي في بداية الجملة فاعلًا أو مفعولًا". Wrong because form 2 places it after a preposition (Give the keys to whoever arrives fir	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G8	B2G8 (u8). As written, form labels "الجمع" and "المفرد". Wrong because be due to does not change with number, so the two labels mark no grammatical difference a	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
 seventh-grammar	B2G9	B2G9 (u9). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G10	B2G10 (u10). As written, exercise 1 options B, C, D ("the room remembers what is one number", "what is the room remembers one number", "the room what remembers 	open		1	
@@ -252,7 +252,7 @@ seventh-grammar	B2G13	B2G13 (u13). As written, the three forms are labelled "م�
 seventh-grammar	B2G14	B2G14 (u14). As written, exercise 1 key A: "we ordered as many chairs as the room holds", under a rule that covers only the surprising quantity ("لنقول إن الكمي	open		1	
 seventh-grammar	B2G15	B2G15 (u15). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G16	B2G16 (u16). Nothing found.	clean-verdict		1	
-seventh-grammar	B2G17	B2G17 (u17). As written, rule: "ولا نضع بينهما and أو because". Wrong because the mistake the box shows puts because before the -ing clause, not between the two	open		1	
+seventh-grammar	B2G17	B2G17 (u17). As written, rule: "ولا نضع بينهما and أو because". Wrong because the mistake the box shows puts because before the -ing clause, not between the two	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G18	B2G18 (u18). As written, form label "الماضي: كان مفروضًا ولم يحدث" and exercise 2 key "the visit was expected and did not happen". Wrong because was supposed to	open		1	
 seventh-grammar	B2G19	B2G19 (u19). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G20	B2G20 (u20). As written, exercise 1: "Which sentence reports without naming who said it?" with key A "it is said that the lift fails twice a year" and distracto	open		1	
@@ -263,17 +263,17 @@ seventh-grammar	B2G23	B2G23 (u23). As written, example 1: "I am used to the punc
 seventh-grammar	B2G24	B2G24 (u24). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G25	B2G25 (u25). As written, common mistake: "If the line had been repaired, we would not have been on this coach", corrected to "we would not be". Wrong because th	open		1	
 seventh-grammar	B2G26	B2G26 (u26). Nothing found.	clean-verdict		1	
-seventh-grammar	B2G27	B2G27 (u27). As written, rule: "ولا نحذف إذا كانت الجملة في الماضي التام أو في المبني للمجهول". Wrong because a passive relative clause does reduce, with a past	open		1	
+seventh-grammar	B2G27	B2G27 (u27). As written, rule: "ولا نحذف إذا كانت الجملة في الماضي التام أو في المبني للمجهول". Wrong because a passive relative clause does reduce, with a past	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G28	B2G28 (u28). As written, exercise 1: "Which sentence describes an appearance that is not true now?" with key B "he built the wall" and distractor A "he had buil	open		1	
 seventh-grammar	B2G29	B2G29 (u29). As written, common mistake: "You didn't need to come yesterday; the appointment was moved." Wrong because with nothing saying you came, that senten	open		1	
 seventh-grammar	B2G30	B2G30 (u30). As written, exercise 2 key A repeats example 2 word for word: "The scheme costs forty thousand, whereas the alternative costs nine." Wrong because 	open		1	
 seventh-grammar	B2G31	Batch 4: B2G31 to B2G40	clean-verdict		1	
 seventh-grammar	B2G31	B2G31 (u31). As written, common mistake: "I count out loud so that everybody hears", corrected to "so that everybody can hear", and exercise 1 distractor B "so 	open		1	
-seventh-grammar	B2G32	B2G32 (u32). As written, rule: "ونستخدم hope + المضارع لما هو ممكن في المستقبل", against its own example "I hope she will read the second message." Wrong becaus	open		1	
+seventh-grammar	B2G32	B2G32 (u32). As written, rule: "ونستخدم hope + المضارع لما هو ممكن في المستقبل", against its own example "I hope she will read the second message." Wrong becaus	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G33	B2G33 (u33). Nothing found.	clean-verdict		1	
 seventh-grammar	B2G34	B2G34 (u34). As written, exercise 1: "Which sentence is correct?" with key C "The scarf is not worth taking a two-hour trip" and A "The scarf is not worth a two	open		1	
-seventh-grammar	B2G35	B2G35 (u35). As written, rule: "والفعل بعد none of يأتي جمعًا في هذا المعنى". Wrong because none of + plural takes a singular verb in formal use (None of the gu	open		1	
-seventh-grammar	B2G36	B2G36 (u36). As written, rule: "وتأتي in case بعد الأمر أو الفعل الرئيسي، لا قبله", with exercise 1 option C "In case you need them, leave the keys by the door"	open		1	
+seventh-grammar	B2G35	B2G35 (u35). As written, rule: "والفعل بعد none of يأتي جمعًا في هذا المعنى". Wrong because none of + plural takes a singular verb in formal use (None of the gu	verified	2b07f305	1	read: the rule now says what its own examples show
+seventh-grammar	B2G36	B2G36 (u36). As written, rule: "وتأتي in case بعد الأمر أو الفعل الرئيسي، لا قبله", with exercise 1 option C "In case you need them, leave the keys by the door"	verified	2b07f305	1	read: the rule now says what its own examples show
 seventh-grammar	B2G37	B2G37 (u37). As written, exercise 1 key A repeats example 3 word for word ("He told us not to send the claim without the photographs."). Wrong because the item 	open		1	
 seventh-grammar	B2G38	B2G38 (u38). As written, exercise 1 key A is example 3 with three words cut ("The bags need unpacking at the cars."). Wrong because it is the same recognition t	open		1	
 seventh-grammar	B2G39	B2G39 (u39). As written, example 3 and form 3: "We had been arguing about the ending for an hour and we still disagree." Wrong because had been arguing needs a 	open		1	
@@ -597,25 +597,25 @@ eighth-grammar-a	B2G1	1/4 B2G1-B2G10	open		1
 eighth-grammar-a	B2G1	Packet-wide: every option in B2G1-B2G24 starts with a lowercase letter ("the technician must have replaced the cable."); every option in B2G26-B2G40 starts with	open		1	
 eighth-grammar-a	B2G1	B2G1 (U1) forms — labels "قرائن قوية / احتمال / استبعاد" name the evidence, so no label names the modal the box teaches. Replace with "must have + التصريف الثال	open		1	
 eighth-grammar-a	B2G2	B2G2 (U2) form 3 — "الفاعل بعد by مرة أخرى" labels the same structure as form 1 (agent after by). Replace with the phrasal verb its own example shows: "فعل مركّ	open		1	
-eighth-grammar-a	B2G3	B2G3 (U3) rule — "وعندما يكونون أكثر من اثنين نستخدم one another" states a split English does not enforce; both are used for two or more, one another slightly m	open		1	
+eighth-grammar-a	B2G3	B2G3 (U3) rule — "وعندما يكونون أكثر من اثنين نستخدم one another" states a split English does not enforce; both are used for two or more, one another slightly m	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G4	B2G4 (U4) mistake — "We would live in a small flat near the school." carries no time expression, so nothing in it forces the state reading that makes would wron	clean-verdict		1	
 eighth-grammar-a	B2G5	B2G5 (U5) mistake — "The regulations require that every applicant attends the induction." is standard British English (indicative after require), so the pair ma	open		1	
 eighth-grammar-a	B2G6	B2G6 (U6) form 2 — label "الجمع" marks the subject's number, not a structure. Replace with the question form and its example: "السؤال: Will you have finished th	open		1	
-eighth-grammar-a	B2G7	B2G7 (U7) rule — "وتأتي في بداية الجملة فاعلًا أو مفعولًا، ويتبعها فعل يعود عليها" does not cover example 2, where whoever follows a preposition mid-sentence, o	open		1	
+eighth-grammar-a	B2G7	B2G7 (U7) rule — "وتأتي في بداية الجملة فاعلًا أو مفعولًا، ويتبعها فعل يعود عليها" does not cover example 2, where whoever follows a preposition mid-sentence, o	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G8	B2G8 (U8) forms 1-2 — "الجمع / المفرد" mark the subject's number. Replace form 2 with "النفي: The doors are not due to open until six thirty."	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
 eighth-grammar-a	B2G9	B2G9 (U9) form 3 — "ترتيب رسمي" shows the same affirmative declarative as form 1. Replace with "السؤال: Are you to hand over the keys before you leave?"	open		1	
 eighth-grammar-a	B2G10	B2G10 (U10) exercise 1 — key A "what the corridor remembers is one number" is example 1 with one noun changed (0.90 by measurement). Replace with "what the ledg	open		1	
-eighth-grammar-a	B2G10	B2G10 (U10) rule, addition — "ويكون be مفردًا لأن What تعني «الشيء الذي»" is too absolute: with a plural complement, "What we need are four slides" is also stan	open		1	
+eighth-grammar-a	B2G10	B2G10 (U10) rule, addition — "ويكون be مفردًا لأن What تعني «الشيء الذي»" is too absolute: with a plural complement, "What we need are four slides" is also stan	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G11	2/4 B2G11-B2G20	open		1	
 eighth-grammar-a	B2G11	B2G11 (U11) form 3 — label "في الماضي" describes the main clause's tense, not a structure, and form 1 is the same structure. Replace with "بعدها نفي: Provided t	open		1	
-eighth-grammar-a	B2G12	B2G12 (U12) rule — "كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة" does not describe its own examples: "The more you set aside" is comparative + sub	open		1	
+eighth-grammar-a	B2G12	B2G12 (U12) rule — "كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة" does not describe its own examples: "The more you set aside" is comparative + sub	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G12	B2G12 (U12) form 2 — label "وصف مكانيّ في الجزء الثاني" describes nothing in "The more we cook at home, the less the monthly total is." Replace with "الجزء الثا	clean-verdict		1	
 eighth-grammar-a	B2G13	B2G13 (U13) forms — labels "مع we / مع I / مع they" mark the person, not a structure; all three sentences are identical in form. Replace with "الإثبات", "النفي:	open		1	
-eighth-grammar-a	B2G13	B2G13 (U13) rule — "ويأتي بعدها الفعل في المصدر بلا to ثانية" warns about a repeated to, while the mistake line and all four options test the verb after to (wer	open		1	
+eighth-grammar-a	B2G13	B2G13 (U13) rule — "ويأتي بعدها الفعل في المصدر بلا to ثانية" warns about a repeated to, while the mistake line and all four options test the verb after to (wer	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G14	B2G14 (U14) exercise 2 — key A "the fee rose as much as fifteen pounds in a week" is example 1 with two words changed (0.73). Replace with "the repair cost as m	open		1	
 eighth-grammar-a	B2G15	B2G15 (U15) form 3 — label "مع التجميع كله" names the object ("the whole assembly"), not a structure. Replace with "ذكر من فعلها: We had the seal replaced by a 	open		1	
 eighth-grammar-a	B2G16	B2G16 (U16) forms — all three are will be + -ing with a different time phrase, so the labels "وقت محدّد / مع while / مع this time tomorrow" name the time expres	open		1	
-eighth-grammar-a	B2G18	B2G18 (U18) rule and exercise 2 — "وفي الماضي (was supposed to) يعني أنه كان مفروضًا أن يحدث ولم يحدث" states non-arrival as the meaning, and exercise 2 keys "t	open		1	
+eighth-grammar-a	B2G18	B2G18 (U18) rule and exercise 2 — "وفي الماضي (was supposed to) يعني أنه كان مفروضًا أن يحدث ولم يحدث" states non-arrival as the meaning, and exercise 2 keys "t	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G19	B2G19 (U19) rule — "وهذا هو الشكل المطلوب في الكتابة الأكاديمية والإسناد" calls fronting required, but leaving the preposition at the end ("the journal which th	open		1	
 eighth-grammar-a	B2G20	B2G20 (U20) exercise 1 — the stem "Which sentence reports without naming who said it?" is satisfied by option B "it says that the lift fails twice a year" as we	open		1	
 eighth-grammar-a	B2G17	B2G17 (U17): nothing found.	clean-verdict		1	
@@ -624,7 +624,7 @@ eighth-grammar-a	B2G22	B2G22 (U22) mistake — "If they had told the members, th
 eighth-grammar-a	B2G24	B2G24 (U24) form 3 — "الجملة كاملة بين فاصلتين" describes no structure; all three forms are one clause between commas. Replace with "whose بين فاصلتين: The mana	open		1	
 eighth-grammar-a	B2G25	B2G25 (U25) forms 1-2 — both carry the identical label "سبب ماضٍ ونتيجة حاضرة", so nothing distinguishes them. Relabel form 1 as "السبب بالمبني للمجهول: had bee	clean-verdict		1	
 eighth-grammar-a	B2G25	B2G25 (U25) mistake — "If the line had been repaired, we would not have been on this coach then." is a correct third conditional with a different meaning (we wo	open		1	
-eighth-grammar-a	B2G27	B2G27 (U27) rule — "ولا نحذف إذا كان الفعل في الماضي التام: the hall which has been sold" names the past perfect, but its example is the present perfect, and ex	open		1	
+eighth-grammar-a	B2G27	B2G27 (U27) rule — "ولا نحذف إذا كان الفعل في الماضي التام: the hall which has been sold" names the past perfect, but its example is the present perfect, and ex	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G28	B2G28 (U28) mistake — "He talks as if he owns the bridge." is correct English: as if takes the present when the speaker thinks the situation may be true. Replac	open		1	
 eighth-grammar-a	B2G29	B2G29 (U29) form 3 — "نفي الحدث كله" describes nothing, and the sentence has the same structure and meaning as form 1. Delete form 3 and keep two.	clean-verdict		1	
 eighth-grammar-a	B2G30	B2G30 (U30) forms — the labels "موقفان في جملة / مقابل بين رقمين / مقابل بين حيّين" name the content, and all three sentences are the same structure. Replace fo	open		1	
@@ -636,8 +636,8 @@ eighth-grammar-a	B2G31	4/4 B2G31-B2G40	open		1
 eighth-grammar-a	B2G31	B2G31 (U31) exercise 1 — option B "I stand at the front so that the back row see the movement." uses the present simple the rule explicitly allows, with the plu	open		1	
 eighth-grammar-a	B2G32	B2G32 (U32) mistake — "I wish I didn't say that." is correct English for a habit ("I wish I didn't say that every time"), so the pair never shows why it is wron	open		1	
 eighth-grammar-a	B2G33	B2G33 (U33) mistake — "Even though the hall opens tonight, we have no beds." is correct when the opening is a known fact, so the pair has no error in it. Replac	open		1	
-eighth-grammar-a	B2G35	B2G35 (U35) rule — the rule gives "None of the guests eats meat" and then says "والفعل بعد none of يأتي جمعًا في هذا المعنى", contradicting itself in adjacent s	open		1	
-eighth-grammar-a	B2G36	B2G36 (U36) rule — "وتأتي in case بعد الأمر أو الفعل الرئيسي، ويصحّ تقديمها في أول الجملة" contradicts itself in one sentence: it cannot both follow the main ve	open		1	
+eighth-grammar-a	B2G35	B2G35 (U35) rule — the rule gives "None of the guests eats meat" and then says "والفعل بعد none of يأتي جمعًا في هذا المعنى", contradicting itself in adjacent s	verified	2b07f305	1	read: the rule now says what its own examples show
+eighth-grammar-a	B2G36	B2G36 (U36) rule — "وتأتي in case بعد الأمر أو الفعل الرئيسي، ويصحّ تقديمها في أول الجملة" contradicts itself in one sentence: it cannot both follow the main ve	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-a	B2G36	B2G36 (U36) exercise 1 — key A "Leave the keys by the door in case you need them." is the rule's own inline example reordered, and example 3 with its last claus	open		1	
 eighth-grammar-a	B2G37	B2G37 (U37) exercise 1 — key A "He told us not to send the claim before the photographs." is example 3 with "without" changed to "before" (0.90), and the change	open		1	
 eighth-grammar-a	B2G37	B2G37 (U37) forms — the labels "نقل النهي / المفعول بعد told / النهي عن إرسال شيء" all describe the same told + object + not to structure with different content	open		1	
@@ -651,26 +651,26 @@ eighth-grammar-a	B2G34	B2G34 (U34): nothing found.	clean-verdict		1
 eighth-grammar-b	B2G1	B2G1 (u1). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G2	B2G2 (u2). form "المكان: We checked every door damaged in the move." -> "بعد حرف جر لا مكان: We checked every door damaged in the move." ("in the move" is an ev	open		1	
 eighth-grammar-b	B2G2	B2G2 (u2). form label "الفاعل بعد by مرة أخرى" -> "who/which محذوفة: The shelves put up by the owner are still in the hall." (repeats form 1's label, marks noth	open		1	
-eighth-grammar-b	B2G3	B2G3 (u3). rule "وعندما يكونون أكثر من اثنين نستخدم one another" -> "ومع أكثر من اثنين يكثر one another، وeach other صحيحة مع أي عدد." (rule makes correct Engli	open		1	
+eighth-grammar-b	B2G3	B2G3 (u3). rule "وعندما يكونون أكثر من اثنين نستخدم one another" -> "ومع أكثر من اثنين يكثر one another، وeach other صحيحة مع أي عدد." (rule makes correct Engli	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G4	B2G4 (u4). mistake "We would live in a small flat near the school." -> "When we first moved here, we would live in a small flat near the school." (the line is c	open		1	
 eighth-grammar-b	B2G5	B2G5 (u5). exercise 2 option B "the faculty requires that a student doesn't submit late work." -> "the faculty requires that a student not submits late work." (	open		1	
 eighth-grammar-b	B2G6	B2G6 (u6). form "الجمع: will have: By the end of the week we will have cleared the backlog." -> "الإثبات: By the end of the week we will have cleared the backlo	open		1	
-eighth-grammar-b	B2G7	B2G7 (u7). rule "وتأتي في بداية الجملة فاعلًا أو مفعولًا" -> "وتأتي فاعلًا أو مفعولًا، في أول الجملة أو بعد حرف جرّ." (the rule excludes its own example 2, "Giv	open		1	
+eighth-grammar-b	B2G7	B2G7 (u7). rule "وتأتي في بداية الجملة فاعلًا أو مفعولًا" -> "وتأتي فاعلًا أو مفعولًا، في أول الجملة أو بعد حرف جرّ." (the rule excludes its own example 2, "Giv	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G8	B2G8 (u8). forms "الجمع: are due to" and "المفرد: is due to" -> one form "الحاضر: are/is due to: The doors are due to open at six thirty." plus "النفي: The door	refused		1	refused: are/is agree with the subject, so the الجمع/المفرد labels are correct
 eighth-grammar-b	B2G9	B2G9 (u9). nothing found.	clean-verdict		1	
-eighth-grammar-b	B2G10	B2G10 (u10). rule "ويكون be مفردًا لأن What تعني الشيء الذي" -> "ويكون be مفردًا مع الاسم المفرد، ويجوز جمعه مع الجمع: What we need are four slides." (rule forb	open		1	
+eighth-grammar-b	B2G10	B2G10 (u10). rule "ويكون be مفردًا لأن What تعني الشيء الذي" -> "ويكون be مفردًا مع الاسم المفرد، ويجوز جمعه مع الجمع: What we need are four slides." (rule forb	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G10	B2G10 (u10). exercise 1 option A "what the corridor remembers is one number." -> "what the last page shows is one date." (key repeats example 1 with one noun ch	open		1	
 eighth-grammar-b	B2G11	B2G11 (u11). form "في الماضي: They signed, provided that the warranty covers two years." -> "شرط في الحاضر بعد فعل ماضٍ: They signed, provided that the warranty	open		1	
 eighth-grammar-b	B2G12	B2G12 (u12). form "وصف مكانيّ في الجزء الثاني: The more we cook at home, the less the monthly total is." -> "الجزء الثاني باسم: The more we cook at home, the le	open		1	
-eighth-grammar-b	B2G12	B2G12 (u12). rule "كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة" -> "يأتي بعده صفة أو ظرف في صيغة المقارنة، أو اسم بعد more/less: the less the mont	open		1	
+eighth-grammar-b	B2G12	B2G12 (u12). rule "كل جزء يبدأ بـ the ويأتي بعده صفة أو ظرف في صيغة المقارنة" -> "يأتي بعده صفة أو ظرف في صيغة المقارنة، أو اسم بعد more/less: the less the mont	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G13	B2G13 (u13). forms "مع we / مع I / مع they" -> "الإثبات: We were going to open in April, but the licence came late." / "بعدها المصدر: I was going to print the p	open		1	
-eighth-grammar-b	B2G13	B2G13 (u13). rule "للحديث عن خطة في الماضي لم تتحقق أو تغيّرت" -> "لخطة في الماضي، وغالبًا لم تتحقق أو تغيّرت" (was going to does not itself say the plan failed	open		1	
+eighth-grammar-b	B2G13	B2G13 (u13). rule "للحديث عن خطة في الماضي لم تتحقق أو تغيّرت" -> "لخطة في الماضي، وغالبًا لم تتحقق أو تغيّرت" (was going to does not itself say the plan failed	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G13	B2G13 (u13). exercise 2 "They were going to print it on Friday." key A "the plan was dropped or blocked." -> stem "They were going to print it on Friday, but th	open		1	
 eighth-grammar-b	B2G14	B2G14 (u14). form "مع كمية المخزون: The decrease was as much as half the stock." -> "as much as + كمية: The decrease was as much as half the stock." (label name	open		1	
 eighth-grammar-b	B2G15	B2G15 (u15). form "مع التجميع كله: They had the whole assembly rebuilt after the flaw." -> "ذكر من فعلها بـ by: They had the whole assembly rebuilt by the same 	open		1	
 eighth-grammar-b	B2G16	B2G16 (u16). forms "وقت محدّد / مع while / مع this time tomorrow" -> "الإثبات: At nine on Thursday we will be rolling out the patch to the first group." / "النف	open		1	
 eighth-grammar-b	B2G17	B2G17 (u17). nothing found.	clean-verdict		1	
-eighth-grammar-b	B2G18	B2G18 (u18). rule "وفي الماضي (was supposed to) يعني أنه كان مفروضًا أن يحدث ولم يحدث" -> "وغالبًا يعني أنه كان مفروضًا أن يحدث ولم يحدث" (the past form does no	open		1	
+eighth-grammar-b	B2G18	B2G18 (u18). rule "وفي الماضي (was supposed to) يعني أنه كان مفروضًا أن يحدث ولم يحدث" -> "وغالبًا يعني أنه كان مفروضًا أن يحدث ولم يحدث" (the past form does no	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G19	B2G19 (u19). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G20	B2G20 (u20). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G21	B2G21 (u21). form "do + المصدر مع الجمع: They do deny it, and the denial is the story." -> "الإثبات: They do deny it, and the denial is the story." (label marks	open		1	
@@ -690,8 +690,8 @@ eighth-grammar-b	B2G31	B2G31 (u31). nothing found.	clean-verdict		1
 eighth-grammar-b	B2G32	B2G32 (u32). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G33	B2G33 (u33). nothing found.	clean-verdict		1	
 eighth-grammar-b	B2G34	B2G34 (u34). example 2 "The purse is worth nothing and the cards are worth a week." -> "The purse is worth nothing and the cards are worth a week of groceries."	clean-verdict		1	
-eighth-grammar-b	B2G35	B2G35 (u35). rule "والفعل بعد none of يأتي جمعًا في هذا المعنى" -> "والفعل بعد none of يجوز مفردًا أو جمعًا، والمفرد أكثر رسمية." (contradicts the rule's own ex	open		1	
-eighth-grammar-b	B2G35	B2G35 (u35). rule "ونتركهما مع not all + الاسم مباشرة" -> "ونضع the أو الضمير بعد none of، وبعد not all من غير of: Not all the guests eat meat، أو Not all of th	open		1	
+eighth-grammar-b	B2G35	B2G35 (u35). rule "والفعل بعد none of يأتي جمعًا في هذا المعنى" -> "والفعل بعد none of يجوز مفردًا أو جمعًا، والمفرد أكثر رسمية." (contradicts the rule's own ex	verified	2b07f305	1	read: the rule now says what its own examples show
+eighth-grammar-b	B2G35	B2G35 (u35). rule "ونتركهما مع not all + الاسم مباشرة" -> "ونضع the أو الضمير بعد none of، وبعد not all من غير of: Not all the guests eat meat، أو Not all of th	verified	2b07f305	1	read: the rule now says what its own examples show
 eighth-grammar-b	B2G36	B2G36 (u36). form/example 2 "Do not use the lift in case there is a fire." -> "Take the stairs in case the lift stops." (the precaution does not follow: you avo	open		1	
 eighth-grammar-b	B2G37	B2G37 (u37). exercise 1 option A "He told us not to send the claim before the photographs." -> "He told us not to post the claim without the photographs." (the 	open		1	
 eighth-grammar-b	B2G38	B2G38 (u38). forms "ما يحتاج إلى تعبئة / ما يحتاج إلى تفريغ" -> "المضارع: The car needs filling before the toll." / "الماضي: The bags needed unpacking at the ca	open		1	
