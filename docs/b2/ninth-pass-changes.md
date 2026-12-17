@@ -11,7 +11,11 @@ other.
 **Cells are complete.** Nothing here is truncated: what is in the cell is the
 whole old value and the whole new value, including long rules and long options.
 
-Rows: 236. With a ledger row naming the reader: 96.
+This file was rebuilt at d87dde9b. Since 80f65d37 the only content change in the
+diff is one line, the B2U2 item 5 prompt, which is the row added here; nothing
+else in this file moved.
+
+Rows: 237. With a ledger row naming the reader: 97.
 
 ## Grammar boxes
 
@@ -232,6 +236,7 @@ Rows: 236. With a ledger row naming the reader: 96.
 | B2U28 | B2U28 item 8 | "prompt": "Which sentence uses as if correctly for something that is not true now?", | "prompt": "Which sentence uses the past simple after as if because the claim is not true now?", | ninth-exam (A or B) (inferred) |
 | B2U29 | B2U29 item 3 | "why": "Weakness is the strength that has not come back yet, and it sits in the calf." | "why": "Weakness is the strength that has not come back yet." | ninth-exam (A or B) (inferred) |
 | B2U2 | B2U2 item 2 | "prompt": "The plan says the room is 3.2 metres wide, but the ___ width is 2.9 metres.", | "prompt": "The brochure says two hours, but the ___ time, door to door, is three.", | ninth-exam (A or B) (inferred) |
+| B2U2 | B2U2 item 5 | "prompt": "The keys are ready and the van is loaded, so we ___ on Friday morning.", | "prompt": "The old flat is empty and the new keys are ready, so we ___ on Friday morning.", | ninth-exam-a |
 | B2U2 | B2U2 item 11 | "prompt": "You want to see the whole flat on foot before you decide. Which sentence is correct?", / "Can we walk around of the flat?" | "prompt": "You like to look at every stall before buying anything. Which sentence says this?", / "We walk around the market first.", | ninth-exam (A or B) (inferred) |
 | B2U30 | B2U30 item 5 | "why": "The minority is less than half, and it is the side that asks for the minutes." | "why": "The minority is the smaller number, less than half." | ninth-exam (A or B) (inferred) |
 | B2U31 | B2U31 item 2 | "why": "The instructor is the person at the front who counts out loud." | "why": "The instructor is the person who runs the class and stops it to check the movement." | ninth-exam (A or B) (inferred) |
