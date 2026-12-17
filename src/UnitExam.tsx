@@ -94,9 +94,18 @@ export function pickWordItems(pool: any[], metWords: any[], askedIds: Set<string
     if (need <= 0) return [];
     const candidates: { w: any; wrong: string[] }[] = [];
     for (const w of shuffle(pool.filter((x: any) => !askedIds.has(x.id)))) {
-        const wrong = shuffle(sameShape(pool, w, 3, metWords))
-            .filter((x: any) => !sameGloss(x.ar, w.ar) && !sameEnglish(x.en, w.en))
-            .map((x: any) => x.ar);
+        // The distractors are filtered against the key and against each other.
+        // Against the key alone was not enough once a level began declaring
+        // shared glosses: cut back and scale back both gloss يقلّص, and a pool
+        // holding both put the same meaning in two options, so two of the four
+        // were right.
+        const wrong: string[] = [];
+        for (const x of shuffle(sameShape(pool, w, 8, metWords))) {
+            if (sameGloss(x.ar, w.ar) || sameEnglish(x.en, w.en)) continue;
+            if (wrong.some((g: string) => sameGloss(g, x.ar))) continue;
+            wrong.push(x.ar);
+            if (wrong.length === 3) break;
+        }
         if (wrong.length >= 3) candidates.push({ w, wrong });
     }
     if (candidates.length < need) {

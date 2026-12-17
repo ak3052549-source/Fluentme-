@@ -3,7 +3,7 @@ export const C1U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The board met for one hour and took a ___ decision.",
+        "prompt": "The chair ended six months of argument with one ___ sentence.",
         "options": [
             "decisive",
             "balanced",
@@ -59,7 +59,7 @@ export const C1U7_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The savings were real, but the ___ fell on the northern branch.",
+        "prompt": "The savings were real, but so was the ___ in the north; the staff were furious.",
         "options": [
             "outrage",
             "turnout",
@@ -67,7 +67,7 @@ export const C1U7_EXAM = [
             "restraint"
         ],
         "answer": 0,
-        "why": "Outrage is great anger, and the branch was where the anger was.",
+        "why": "Outrage is great anger, and the north is where the anger was.",
         "asked": true
     },
     {
@@ -75,10 +75,10 @@ export const C1U7_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "the decision was right, albeit unpopular.",
-            "the decision was right, albeit it was unpopular.",
-            "the decision was right, albeit was unpopular.",
-            "the decision was right, albeit unpopular it was."
+            "The board approved it, albeit with conditions.",
+            "The board approved it, albeit it had conditions.",
+            "The board approved it, albeit was conditional.",
+            "The board approved it, albeit conditions."
         ],
         "answer": 0,
         "why": "albeit takes a phrase, not a clause."
@@ -88,56 +88,54 @@ export const C1U7_EXAM = [
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "however much the savings grow, the cost falls on the same people.",
-            "however much the savings grows, the cost falls on the same people.",
-            "however much do the savings grow, the cost falls on the same people.",
-            "however the savings grow much, the cost falls on the same people."
+            "However much the pressure grows, the date stands.",
+            "However much the pressure grow, the date stands.",
+            "However much does the pressure grow, the date stands.",
+            "However the pressure grows much, the date stands."
         ],
         "answer": 0,
-        "why": "however much comes before the subject, and the verb keeps its normal form."
+        "why": "however much comes before the subject and the verb keeps its normal form."
     },
     {
         "kind": "grammar",
         "en": true,
         "prompt": "Which sentence is correct?",
         "options": [
-            "albeit slowly, the branch accepted the change.",
-            "albeit slow, the branch accepted the change.",
-            "albeit it was slowly, the branch accepted the change.",
-            "albeit slowly was, the branch accepted the change."
+            "Albeit reluctantly, the chair signed the report.",
+            "Albeit it was reluctantly, the chair signed the report.",
+            "Albeit reluctantly was, the chair signed the report.",
+            "Albeit reluctant was, the chair signed the report."
         ],
         "answer": 0,
-        "why": "The adverb follows albeit: albeit slowly."
+        "why": "albeit takes an adverb phrase, not a clause."
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "I support the decision and I will not change it. Which sentence says this?",
+        "prompt": "The minister keeps defending the policy in public, in every interview. Which sentence says this?",
         "options": [
-            "I stand by the decision.",
-            "I stand the decision by.",
-            "I stand by it the decision.",
-            "I am stood by the decision."
+            "The minister stands by the policy in every interview.",
+            "The minister stands the policy by in every interview.",
+            "The minister stands for the policy in every interview.",
+            "The minister stands up the policy in every interview."
         ],
         "answer": 0,
-        "why": "Stand by takes its object after by: stand by the decision.",
-        "target": "stand by",
-        "asked": true
+        "why": "Stand by is the one that means keep supporting: stand by the policy.",
+        "target": "stand by"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The board accepted that two sites had to close. Which sentence says this?",
+        "prompt": "The report accepted that the delay had cost money and did not avoid saying it. Which sentence says this?",
         "options": [
-            "The board faced up to it.",
-            "The board faced up it.",
-            "The board faced it up to.",
-            "The board was faced up to it."
+            "The report faced up to the cost of the delay.",
+            "The report faced the cost of the delay up.",
+            "The report faced out the cost of the delay.",
+            "The report faced on the cost of the delay."
         ],
         "answer": 0,
-        "why": "Face up to keeps to before what is faced: faced up to it.",
-        "target": "face up to",
-        "asked": true
+        "why": "Face up to means accept and deal with something difficult: faced up to the cost.",
+        "target": "face up to"
     },
     {
         "kind": "listen",

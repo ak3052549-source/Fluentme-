@@ -45,7 +45,7 @@ export const C1U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Rational is not the same as fair.",
-                "ar": "العقلاني ليس مثل العدالة."
+                "ar": "العقلاني ليس كالمنصف."
             },
             {
                 "who": "A",
@@ -209,7 +209,7 @@ export const C1U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "We accept it and we do not explain it away.",
-                "ar": "نتقبّلها ولا نبرّرها بعيدًا."
+                "ar": "نتقبّلها ولا نتخلّص منها بالتبرير."
             },
             {
                 "who": "B",
@@ -243,7 +243,7 @@ export const C1U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The board can overturn it, and a referendum can reverse it.",
-                "ar": "يمكن للمجلس أن يُبطله، ويمكن للاستفتاء أن يعكسه."
+                "ar": "يمكن للمجلس أن يُبطله، ويمكن للاستفتاء أن ينقضه."
             },
             {
                 "who": "A",
@@ -283,7 +283,7 @@ export const C1U7_DIALOGUES = [
             {
                 "who": "B",
                 "en": "That is the controversy, and the cost was inevitable from June.",
-                "ar": "هذا هو الجدل، وكان الثمن محتومًا من يونيو."
+                "ar": "هذا هو الجدل، وكان الثمن محتومًا منذ يونيو."
             },
             {
                 "who": "A",

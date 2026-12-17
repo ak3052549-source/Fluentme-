@@ -40,14 +40,27 @@ def unit_lines(n):
     for key in ('title_ar', 'title_en', 'goal_ar', 'goal_en'):
         m = _re.search(r'"%s": "(.*?)",' % key, block)
         unit[key] = m.group(1)
+    # The sections are taken from the cards, not from the unit object's shape.
+    # The builder used to match the unit object with a one-line regex, and a unit
+    # whose object was written pretty-printed produced no sections at all: the
+    # packet went out with the grammar, the dialogues and the exam, and none of
+    # the thirty-five cards. A reader reported on what it was given, and the half
+    # of the unit that matters most was never read.
     unit['sections'] = []
-    for sid, stitle in _re.findall(r'\{ "id": "(C1U%dS\d)", "title_ar": "(.*?)",' % n, block):
+    order = []
+    for c in cards:
+        if c['section'] not in order:
+            order.append(c['section'])
+    for sid in order:
+        m = _re.search(r'"id":\s*"%s"\s*,\s*"title_ar":\s*"(.*?)"' % sid, block, _re.S)
+        title = m.group(1) if m else ''
         ids = [c['id'] for c in cards if c['section'] == sid]
-        unit['sections'].append({'id': sid, 'title_ar': stitle, 'vocab_ids': ids})
+        unit['sections'].append({'id': sid, 'title_ar': title, 'vocab_ids': ids})
     patterns = json.JSONDecoder().raw_decode(raw[raw.index('C1U%d_PATTERNS = ' % n) + len('C1U%d_PATTERNS = ' % n):])[0]
     out = ['', '=' * 78, 'UNIT %s  %s' % (unit['id'], unit['title_ar']),
            '        %s' % unit['title_en'],
            'theme ar: %s' % unit['goal_ar'], 'theme en: %s' % unit['goal_en'], '']
+    written = 0
     for sec in unit['sections']:
         ids = sec['vocab_ids']
         out.append('-- section %s  %s  (%d cards)' % (sec['id'], sec['title_ar'], len(ids)))
@@ -57,6 +70,7 @@ def unit_lines(n):
             out.append('    sense: %s' % c['sense'])
             out.append('    ex_en: %s' % c['ex_en'])
             out.append('    ex_ar: %s' % c['ex_ar'])
+            written += 1
         out.append('')
     for p in patterns:
         out.append('-- pattern box %s  %s  (%s)' % (p['id'], p['title_ar'], p['frame']))
@@ -96,7 +110,24 @@ def unit_lines(n):
             out.append('       %s %s' % ('*' if j == e['answer'] else ' ', o))
         out.append('       why: %s' % e['why'])
     out.append('')
+    check_cards(tag, cards, written)
     return out
+
+
+def check_cards(tag, cards, written):
+    """Refuse to write a packet that does not carry every card of the unit.
+
+    A packet with no cards is the worst kind of wrong: it looks complete, the
+    reader reports on what it was given, and the report is read as if the unit
+    had been covered. The count is compared with the unit's own card list, not
+    with a number in the builder.
+    """
+    if written == 0:
+        raise SystemExit('refusing to write a packet for %s: it would carry none of its %d cards'
+                         % (tag, len(cards)))
+    if written != len(cards):
+        raise SystemExit('refusing to write a packet for %s: %d cards written of %d'
+                         % (tag, written, len(cards)))
 
 
 def main():

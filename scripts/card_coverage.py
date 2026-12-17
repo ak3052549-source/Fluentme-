@@ -31,7 +31,20 @@ def maybe(path):
 
 
 def exports(path):
-    """Every top-level `export const X = <json>` in a data file, by name."""
+    """Every top-level `export const X = <json>` in a data file, by name.
+
+    The value is decoded from where it starts, not from the first `;` after the
+    `=`. That was the old rule, and a semicolon inside a string ended the slice
+    early: "We did not reverse the decision; we delayed it." truncated the card
+    list of the unit it was written in, the decode failed, and every export after
+    it was lost with it. A file that failed this way still produced a full set of
+    other texts, so the coverage check passed with the pattern boxes unseen - and
+    a check that reads nothing and passes is worse than no check at all.
+
+    An export whose value is TypeScript rather than a literal (the unit object
+    with its arrow functions) is skipped by the decoder and stepped over to its
+    `;`, so the exports after it are still read.
+    """
     out = {}
     if not os.path.exists(path):
         return out
@@ -43,13 +56,20 @@ def exports(path):
         if i < 0:
             return out
         j = text.find('=', i)
-        k = text.find(';', j)
+        if j < 0:
+            return out
         name = text[i + len('export const '):j].strip()
+        start = j + 1
+        while start < len(text) and text[start] in ' \t\r\n':
+            start += 1
         try:
-            out[name] = dec.raw_decode(text[j + 1:k])[0]
+            value, end = dec.raw_decode(text, start)
+            out[name] = value
         except ValueError:
-            pass
-        pos = k + 1
+            end = text.find(';', j)
+            if end < 0:
+                return out
+        pos = end + 1
 
 
 def strings_in(path):

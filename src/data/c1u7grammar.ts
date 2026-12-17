@@ -8,9 +8,9 @@ export const C1U7_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "التنازل في الحكم: albeit و however much",
         "title_en": "Concession with albeit and however much",
-        "rule_ar": "نستخدم albeit + صفة أو اسم بلا فعل حين نضعف الحكم بشيء صحيح: The decision was right, albeit unpopular. ونستخدم however much + الفاعل + الفعل حين لا يتغيّر الحكم مهما زاد ما يقابله: However much the savings grow, the cost falls on the same people. ولا نضع جملة كاملة بعد albeit.",
-        "pattern": "albeit + adjective; however much + subject + verb",
-        "pattern_ar": "albeit + صفة بلا فعل، و however much + فاعل وفعل",
+        "rule_ar": "نستخدم albeit + صفة أو اسم بلا فعل حين نُضعّف الحكم بشيء صحيح: The decision was right, albeit unpopular. ونستخدم however much + الفاعل + الفعل حين لا يتغيّر الحكم مهما زاد ما يقابله: However much the savings grow, the cost falls on the same people. ولا نضع جملة كاملة بعد albeit.",
+        "pattern": "albeit + adjective or adverb; however much + subject + verb",
+        "pattern_ar": "albeit + صفة أو ظرف بلا فعل، و however much + فاعل وفعل",
         "forms": [
             {
                 "label": "albeit + صفة",
@@ -71,7 +71,7 @@ export const C1U7_GRAMMAR = [
                     "albeit slowly was, the branch accepted the change."
                 ],
                 "answer": 0,
-                "why": "the adverb follows albeit: albeit slowly."
+                "why": "slow would describe the branch, not the accepting: albeit slowly."
             }
         ]
     }
