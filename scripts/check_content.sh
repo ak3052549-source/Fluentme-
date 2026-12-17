@@ -148,6 +148,7 @@ for t in \
     c1u13_pilot_test \
     c1u14_pilot_test \
     c1u15_pilot_test \
+    c1u16_pilot_test \
     card_dialogue_echo_test \
     card_headword_unique_test \
     exam_reuse_test \

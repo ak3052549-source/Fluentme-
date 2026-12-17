@@ -20,6 +20,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
 HIT = re.compile(r'\b[A-Za-z]+iz(?:e|es|ed|ing|ation|ations)\b')
 
+# size is not an -ise verb: British English writes size, sized and sizing too, and the
+# suffix pattern cannot tell it from organise. Unit 16's phrasal card size up put
+# four of these in front of the check, and the answer is the word, not the card.
+NOT_AN_ISE_VERB = {'size', 'sizes', 'sized', 'sizing'}
+
 
 def headwords():
     out = set()
@@ -44,7 +49,7 @@ def main():
         text = io.open(path, encoding='utf-8').read()
         for m in HIT.finditer(text):
             w = m.group(0)
-            if w.lower() in words:
+            if w.lower() in words or w.lower() in NOT_AN_ISE_VERB:
                 continue
             line = text.count('\n', 0, m.start()) + 1
             bad.append((os.path.basename(path), line, w))

@@ -5,6 +5,15 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D261: [
+        { q: "In Listening 1, what does the manager say is part of the job and not a bonus?", options: ["Sensitivity to the client.", "The second meeting.", "The wording of the review.", "The three dates."], answer: 0, why: '"Sensitivity to the client is part of the job, so it belongs in the review."' },
+    ],
+    D262: [
+        { q: "In Listening 2, what failed because nobody knew who owned the file?", options: ["The delegation.", "The review.", "The meeting.", "The proposal."], answer: 0, why: '"The delegation failed because nobody knew who owned the file."' },
+    ],
+    D263: [
+        { q: "In Listening 3, how many sentences does the page have?", options: ["Three.", "One.", "Two.", "Five."], answer: 0, why: '"One page, three sentences, and no adjective without an example beside it."' },
+    ],
     D258: [
         { q: "In Listening 1, what does the manager say he wants before the meeting?", options: ["The file.", "The room.", "The minutes.", "The date."], answer: 0, why: '"I want the file before the meeting, not after it."' },
     ],
@@ -2262,6 +2271,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D258: { a: 'الوسيطة', b: 'المدير' },
     D259: { a: 'المديرة', b: 'المدير' },
     D260: { a: 'الوسيطة', b: 'المدير' },
+    D261: { a: 'المديرة', b: 'مسؤول الموارد البشرية' },
+    D262: { a: 'المديرة', b: 'الزميل' },
+    D263: { a: 'المديرة', b: 'الزميل' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
