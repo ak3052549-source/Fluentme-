@@ -41,37 +41,37 @@ export const C1U12_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the committee's refusal to release the data delayed the review.",
-                    "the committee refused to release the data delayed the review.",
-                    "the committee's refuse to release the data delayed the review.",
-                    "the committee's refusal to releasing the data delayed the review."
+                    "the analyst's refusal to share the rows delayed the audit.",
+                    "the analyst's refuse to share the rows delayed the audit.",
+                    "the analyst's refusal to sharing the rows delayed the audit.",
+                    "the analyst refused to share the rows delayed the audit."
                 ],
                 "answer": 0,
-                "why": "The act is named by a noun: refusal, with to + base verb after it."
+                "why": "The verb becomes a noun, and the doer goes into the possessive: the analyst's refusal to share."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the failure of the second site to follow the protocol was recorded.",
-                    "the failed of the second site to follow the protocol was recorded.",
-                    "the failure of the second site to following the protocol was recorded.",
-                    "the second site failed to follow the protocol was recorded."
+                    "the failure of the second site to report was recorded twice.",
+                    "the fail of the second site to report was recorded twice.",
+                    "the failure of the second site to reporting was recorded twice.",
+                    "the second site failed to report was recorded twice."
                 ],
                 "answer": 0,
-                "why": "The act is a noun: failure, and the doer follows it with of."
+                "why": "Failure is the noun, and the doer can follow in of: the failure of the second site to report."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "their decision to stop the trial came after two complaints.",
-                    "their decide to stop the trial came after two complaints.",
-                    "their decision to stopping the trial came after two complaints.",
-                    "they decided to stop the trial came after two complaints."
+                    "their decision to withdraw came after two complaints.",
+                    "their decide to withdraw came after two complaints.",
+                    "their decision to withdrawing came after two complaints.",
+                    "they decided to withdraw came after two complaints."
                 ],
                 "answer": 0,
-                "why": "Decide becomes decision, with to + base verb after it."
+                "why": "Decide becomes decision, and the clause it replaces cannot stay in the sentence: their decision to withdraw."
             }
         ]
     }

@@ -41,37 +41,37 @@ export const C1U11_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the paper accused the ministry of hiding the second report.",
-                    "the paper accused the ministry to hide the second report.",
-                    "the paper accused that the ministry hid the second report.",
-                    "the paper accused of the ministry hiding the second report."
+                    "the ministry denied leaking the second report.",
+                    "the ministry denied to leak the second report.",
+                    "the ministry denied of leaking the second report.",
+                    "the ministry denied leak the second report."
                 ],
                 "answer": 0,
-                "why": "Accuse takes the person or body, then of + -ing: accused the ministry of hiding."
+                "why": "Deny takes -ing with no preposition: denied leaking."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the editor denied knowing who paid for the section.",
-                    "the editor denied of knowing who paid for the section.",
-                    "the editor denied to know who paid for the section.",
-                    "the editor denied that knowing who paid for the section."
+                    "the board accused the editor of paying for the section.",
+                    "the board accused the editor to pay for the section.",
+                    "the board accused that the editor paid for the section.",
+                    "the board accused of the editor paying for the section."
                 ],
                 "answer": 0,
-                "why": "Deny takes -ing with no preposition: denied knowing."
+                "why": "Accuse takes the person, then of + -ing: accused the editor of paying."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "they admitted printing the figure without a source.",
-                    "they admitted to print the figure without a source.",
-                    "they admitted of printing the figure without a source.",
-                    "they admitted print the figure without a source."
+                    "the anchor admitted reading the correction on air.",
+                    "the anchor admitted to read the correction on air.",
+                    "the anchor admitted of reading the correction on air.",
+                    "the anchor admitted read the correction on air."
                 ],
                 "answer": 0,
-                "why": "Admit takes -ing, and also to + -ing: admitted printing and admitted to printing are both right. What is wrong here is to with the bare verb, of, and the bare verb itself."
+                "why": "Admit takes -ing, and to + -ing is also right; to with the bare verb is not: admitted reading."
             }
         ]
     }

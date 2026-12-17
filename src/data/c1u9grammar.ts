@@ -46,37 +46,37 @@ export const C1U9_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the board recommends that the pilot commence in September.",
-                    "the board recommends that the pilot commences in September.",
-                    "the board recommends that the pilot to commence in September.",
-                    "the board recommends that the pilot will commences in September."
+                    "the panel recommends that the site be inspected in May.",
+                    "the panel recommends that the site be inspect in May.",
+                    "the panel recommends that the site to be inspected in May.",
+                    "the panel recommends that be the site inspected in May."
                 ],
                 "answer": 0,
-                "why": "After recommend that, the verb is the base form: commence."
+                "why": "Recommend takes that + subject + the base verb, and a passive subjunctive is be + participle."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "i suggest that he present the second option first.",
-                    "i suggest that he presents the second option first.",
-                    "i suggest that he to present the second option first.",
-                    "i suggest him present the second option first."
+                    "she insisted that the second copy remain in the file.",
+                    "she insisted that the second copy remains to be in the file.",
+                    "she insisted that the second copy be remained in the file.",
+                    "she insisted that be the second copy in the file."
                 ],
                 "answer": 0,
-                "why": "The subjunctive after suggest takes the base form, with no s."
+                "why": "Insist takes the base form: that the second copy remain."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "she insisted that the condition be written into the text.",
-                    "she insisted that the condition is written into the text.",
-                    "she insisted that the condition to be written into the text.",
-                    "she insisted that the condition was wrote into the text."
+                    "i suggest that he not sign the second letter.",
+                    "i suggest that he does not signs the second letter.",
+                    "i suggest that he not to sign the second letter.",
+                    "i suggest that not he sign the second letter."
                 ],
                 "answer": 0,
-                "why": "The subjunctive of be is be, whatever the tense of the main verb."
+                "why": "The negative subjunctive is not + base verb, with no do: that he not sign."
             }
         ]
     }

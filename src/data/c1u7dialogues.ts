@@ -278,7 +278,7 @@ export const C1U7_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The protesters were the people who voted for us.",
-                "ar": "المحتجون هم من صوّتوا لنا."
+                "ar": "كان المحتجون هم من صوّتوا لنا."
             },
             {
                 "who": "B",

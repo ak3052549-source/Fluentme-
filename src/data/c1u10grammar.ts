@@ -46,37 +46,37 @@ export const C1U10_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "having read the review twice, i agree with the first half of it.",
-                    "having read the review twice, the first half of it is right.",
-                    "having read the review twice, it agrees with the first half.",
-                    "having read the review twice, the first half agreed with me."
+                    "having checked the figures twice, she found the same error.",
+                    "having checked the figures twice, she find the same error.",
+                    "having check the figures twice, she found the same error.",
+                    "checked the figures twice, having she found the same error."
                 ],
                 "answer": 0,
-                "why": "The subject of the participle clause is the subject of the sentence: I read it, and I agree."
+                "why": "Having + participle names the reason, and the main clause keeps its own tense: she found."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the figures were checked in June, leaving two errors in the second table.",
-                    "the figures were checked in June, left two errors in the second table.",
-                    "the figures were checked in June, leave two errors in the second table.",
-                    "the figures were checked in June, having left two errors in the second table."
+                    "the rule was written in March, leaving two sites out.",
+                    "the rule was written in March, left two sites out.",
+                    "the rule was written in March, leaves two sites out.",
+                    "the rule was written in March, leaving two sites out it."
                 ],
                 "answer": 0,
-                "why": "A result is expressed with -ing: leaving two errors."
+                "why": "The result is -ing whatever the main clause tense: leaving two sites out."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "written in March, the rule reached the north in June.",
-                    "writing in March, the rule reached the north in June.",
-                    "written in March, the north reached the rule in June.",
-                    "wrote in March, the rule reached the north in June."
+                    "written in June, the guidance reached only one region.",
+                    "writing in June, the guidance reached only one region.",
+                    "written in June, the guidance reach only one region.",
+                    "written in June, the guidance was reached only one region."
                 ],
                 "answer": 0,
-                "why": "The rule was written, so the clause is passive: written in March."
+                "why": "The guidance was written, so the clause is passive: written in June."
             }
         ]
     }

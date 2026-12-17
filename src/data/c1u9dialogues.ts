@@ -253,7 +253,7 @@ export const C1U9_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The conventional choice is the safest and the slowest.",
-                "ar": "الخيار التقليدي هو الأأمن والأبطأ."
+                "ar": "الخيار التقليدي هو الأكثر أمنًا والأبطأ."
             },
             {
                 "who": "A",

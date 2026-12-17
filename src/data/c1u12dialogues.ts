@@ -20,7 +20,7 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The experimental group was told less than the control group.",
-                "ar": "أُخبرت المجموعة التجريبية أقل من المجموعة الضابطة."
+                "ar": "أُخبرت المجموعة التجريبية بأقل مما أُخبرت به المجموعة الضابطة."
             },
             {
                 "who": "B",
@@ -55,7 +55,7 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The protocol binds the researcher and not the sponsor.",
-                "ar": "يُقيّد البروتوكول الباحث لا الممول."
+                "ar": "يُلزِم البروتوكول الباحث لا الممول."
             },
             {
                 "who": "A",
@@ -139,12 +139,12 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Nobody coordinated the consent forms between the sites.",
-                "ar": "لم ينسّق أحد الاستمارات بين المواقع."
+                "ar": "لم ينسّق أحد استمارات الموافقة بين المواقع."
             },
             {
                 "who": "B",
                 "en": "The interview caused distress that nobody had expected.",
-                "ar": "سبّبت المقابلة انقباضًا نفسيًا لم يتوقعه أحد."
+                "ar": "سبّبت المقابلة ضيقًا نفسيًا شديدًا لم يتوقعه أحد."
             },
             {
                 "who": "A",

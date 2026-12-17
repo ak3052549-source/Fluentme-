@@ -41,37 +41,37 @@ export const C1U8_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the rule must have been written before the second office opened.",
-                    "the rule must have wrote before the second office opened.",
-                    "the rule must been written before the second office opened.",
-                    "the rule must have be written before the second office opened."
+                    "the second form must have been printed before June.",
+                    "the second form must have printed before June.",
+                    "the second form must had been printed before June.",
+                    "the second form must have being printed before June."
                 ],
                 "answer": 0,
-                "why": "must have takes the past participle: must have been written."
+                "why": "Deduction about a past passive needs must have been + participle."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the guidance can't have reached the north in time.",
-                    "the guidance can't have reach the north in time.",
-                    "the guidance can't has reached the north in time.",
-                    "the guidance can't reached the north in time."
+                    "the guidance can't have reached the site in time.",
+                    "the guidance can't have reach the site in time.",
+                    "the guidance can't has reached the site in time.",
+                    "the guidance can't have been reached the site in time."
                 ],
                 "answer": 0,
-                "why": "can't have takes the past participle: can't have reached."
+                "why": "Can't have + participle says the thing did not happen: can't have reached."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "they needn't have printed two million forms.",
-                    "they needn't have print two million forms.",
-                    "they needn't printed two million forms.",
-                    "they didn't need have printed two million forms."
+                    "they needn't have booked two rooms.",
+                    "they needn't have book two rooms.",
+                    "they needn't booked two rooms.",
+                    "they needn't have been booked two rooms."
                 ],
                 "answer": 0,
-                "why": "needn't have takes the past participle, and the sentence says the printing happened."
+                "why": "Needn't have + participle says it was done and did not need to be: needn't have booked."
             }
         ]
     }

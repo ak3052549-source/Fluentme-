@@ -252,7 +252,7 @@ export const C1U6_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The plan allows for one delay and not two.",
-                "ar": "الخطة تضع حسابًا لتأخير واحد، لا لاثنين."
+                "ar": "الخطة تراعي تأخيرًا واحدًا، لا اثنين."
             },
             {
                 "who": "A",

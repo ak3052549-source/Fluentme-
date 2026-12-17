@@ -257,7 +257,7 @@ export const C1U3_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The team has met the date consistently since March.",
-                "ar": "التزم الفريق بالموعد باستمرار منذ مارس."
+                "ar": "التزم الفريق بالموعد باتّساق منذ مارس."
             },
             {
                 "who": "B",

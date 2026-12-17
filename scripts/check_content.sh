@@ -145,6 +145,7 @@ for t in \
     c1u10_pilot_test \
     c1u11_pilot_test \
     c1u12_pilot_test \
+    card_dialogue_echo_test \
     tool_shape_test
 do
     # The exam count sweep is the one test here that compiles and builds: twenty

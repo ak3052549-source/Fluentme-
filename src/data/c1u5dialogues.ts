@@ -297,7 +297,7 @@ export const C1U5_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Roughly a third of the cost is the second review.",
-                "ar": "تقريبًا ثلث التكلفة هو المراجعة الثانية."
+                "ar": "قرابة ثلث التكلفة هو المراجعة الثانية."
             },
             {
                 "who": "B",

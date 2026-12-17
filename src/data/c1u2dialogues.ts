@@ -19,7 +19,7 @@ export const C1U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The objection is substantial: two of the four checks were never run.",
-                "ar": "الاعتراض جوهري: فحصان من الأربعة لم يُشغّلا قط."
+                "ar": "الاعتراض كبير ومهم: فحصان من الأربعة لم يُشغّلا قط."
             },
             {
                 "who": "B",
@@ -138,7 +138,7 @@ export const C1U2_DIALOGUES = [
             {
                 "who": "A",
                 "en": "There is no justification for the second payment yet.",
-                "ar": "لا يوجد مبرّر للدفعة الثانية بعد."
+                "ar": "لا يوجد مسوّغ للدفعة الثانية بعد."
             },
             {
                 "who": "B",

@@ -41,37 +41,37 @@ export const C1U7_GRAMMAR = [
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "the decision was right, albeit unpopular.",
-                    "the decision was right, albeit it was unpopular.",
-                    "the decision was right, albeit was unpopular.",
-                    "the decision was right, albeit unpopular it was."
+                    "the change was necessary, albeit expensive.",
+                    "the change was necessary, albeit expensive it was.",
+                    "the change was necessary, albeit expense.",
+                    "the change was necessary, albeit it was expensive."
                 ],
                 "answer": 0,
-                "why": "albeit takes a phrase, not a clause: albeit unpopular."
+                "why": "Albeit takes a bare adjective, adverb or phrase, never a clause: albeit expensive."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "however much the savings grow, the cost falls on the same people.",
-                    "however much the savings grows, the cost falls on the same people.",
-                    "however much do the savings grow, the cost falls on the same people.",
-                    "however the savings grow much, the cost falls on the same people."
+                    "however much the board argues, the date does not move.",
+                    "however much the board argues, the date does not moves.",
+                    "however the board argues much, the date does not move.",
+                    "however much does the board argue, the date does not move."
                 ],
                 "answer": 0,
-                "why": "however much comes before the subject and the verb keeps its normal form: however much the savings grow."
+                "why": "However much + subject + verb, with no inversion and no change to the main clause."
             },
             {
                 "kind": "choice",
                 "q": "Which sentence is correct?",
                 "options": [
-                    "albeit slowly, the branch accepted the change.",
-                    "albeit slow, the branch accepted the change.",
-                    "albeit it was slowly, the branch accepted the change.",
-                    "albeit slowly was, the branch accepted the change."
+                    "albeit reluctantly, the panel accepted the second option.",
+                    "albeit reluctant the panel accepted, the second option.",
+                    "albeit reluctantly, the panel did accepted the second option.",
+                    "albeit reluctantness, the panel accepted the second option."
                 ],
                 "answer": 0,
-                "why": "slow would describe the branch, not the accepting: albeit slowly."
+                "why": "The adverb is what albeit carries here: albeit reluctantly."
             }
         ]
     }

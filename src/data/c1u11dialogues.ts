@@ -70,12 +70,12 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The revelation came from a filing, not from a leak.",
-                "ar": "جاء الكشف المفاجئ من إقرار رسمي، لا من تسريب."
+                "ar": "جاء الكشف من إقرار رسمي، لا من تسريب."
             },
             {
                 "who": "B",
-                "en": "Be sceptical of a number with no source.",
-                "ar": "كوني متشكّكة في رقم بلا مصدر."
+                "en": "Do not accept a number without a written source: be sceptical.",
+                "ar": "لا تقبلي رقمًا بلا مصدر مكتوب: كوني متشكّكة."
             },
             {
                 "who": "A",
@@ -119,7 +119,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "One faction in the party briefs one paper only.",
-                "ar": "فصيل واحد في الحزب يزوّد صحيفة واحدة فقط."
+                "ar": "فصيل واحد في الحزب يزوّد صحيفة واحدة فقط بالمعلومات."
             },
             {
                 "who": "B",
@@ -169,7 +169,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The spokesperson declined to name the source.",
-                "ar": "رفضت الناطقة باسم الجهة تسمية المصدر."
+                "ar": "رفض المتحدث باسم الجهة تسمية المصدر."
             },
             {
                 "who": "B",
@@ -179,7 +179,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The first ethic is to name what you cannot know.",
-                "ar": "أول قيمة أخلاقية هي تسمية ما لا يمكنك معرفته."
+                "ar": "أول مبدأ أخلاقي هو تسمية ما لا يمكنك معرفته."
             },
             {
                 "who": "B",
@@ -288,7 +288,7 @@ export const C1U11_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The convention is to label the comment as comment.",
-                "ar": "العرف أن يُوسم التعليق كتعليق."
+                "ar": "العرف أن يُوسم التعليق بأنه تعليق."
             },
             {
                 "who": "B",

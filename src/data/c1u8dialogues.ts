@@ -243,7 +243,7 @@ export const C1U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The guidance did not align with the rule it explained.",
-                "ar": "لم توائم الإرشادات القاعدة التي شرحتها."
+                "ar": "لم تتوافق الإرشادات مع القاعدة التي شرحتها."
             },
             {
                 "who": "A",
@@ -303,7 +303,7 @@ export const C1U8_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The old form was phased out before the new one worked.",
-                "ar": "أُنهي النموذج القديم تدريجيًا قبل أن يعمل الجديد."
+                "ar": "سُحب النموذج القديم تدريجيًا قبل أن يعمل الجديد."
             },
             {
                 "who": "A",
