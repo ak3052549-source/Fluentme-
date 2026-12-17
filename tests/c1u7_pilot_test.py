@@ -149,7 +149,7 @@ man = json.loads((ROOT / 'audio/c1u7/manifest.json').read_text())
 if len(man['word_clips']) != 70 or len(man['sentence_clips']) != 35:
     fail('the manifest carries %d word clips and %d sentence clips, expected 70 and 35'
          % (len(man['word_clips']), len(man['sentence_clips'])))
-clips = [p for p in (ROOT / 'public/wordaudio').glob('C1U7*.mp3')]
+clips = [q for q in (ROOT / 'public/wordaudio').glob('C1U7-*.mp3')] + [q for q in (ROOT / 'public/wordaudio').glob('C1U7S-*.mp3')]
 if len(clips) != 105:
     fail('installed word clips: %d, expected 105' % len(clips))
 listed = json.loads((ROOT / 'audio/c1u7/installed-sha256.json').read_text())

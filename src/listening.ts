@@ -5,6 +5,21 @@
 export type LQ = { q: string; options: string[]; answer: number; why: string };
 
 export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
+    D243: [
+        { q: "In Listening 1, how many checkable claims does the critique contain?", options: ["One.", "Two.", "Three.", "None."], answer: 0, why: "\"Then the critique has one checkable claim and one piece of rhetoric.\"" },
+        { q: "Who will testify that the guidance never arrived?", options: ["Two clerks.", "The chair.", "The reviewer.", "The office."], answer: 0, why: "\"Two clerks will testify that the guidance never arrived.\"" },
+        { q: "What does the answer admit first?", options: ["The cost.", "The delay.", "The error.", "The claim."], answer: 0, why: "\"The answer has a distinctive shape: it admits the cost first.\"" },
+    ],
+    D244: [
+        { q: "In Listening 2, what did the office perceive the review as?", options: ["An attack.", "A favour.", "A correction.", "A record."], answer: 0, why: "\"The office perceived the review as an attack, and I understand why.\"" },
+        { q: "What did the review find in the figures?", options: ["Two errors.", "No errors.", "One error.", "Three errors."], answer: 0, why: "\"The review read the figures critically and found two errors.\"" },
+        { q: "What preceded the review?", options: ["The complaint, by two months.", "The reply, by a week.", "The audit, by a year.", "The letter, by a day."], answer: 0, why: "\"The complaint preceded the review by two months.\"" },
+    ],
+    D245: [
+        { q: "In Listening 3, what did the first reply do to the delay?", options: ["It played it down.", "It admitted it.", "It doubled it.", "It ignored it."], answer: 0, why: "\"The first reply played down the delay, and it made the second week worse.\"" },
+        { q: "What goes out with the letter?", options: ["The tables.", "The minutes.", "The review.", "The guidance."], answer: 0, why: "\"The letter goes out on Monday, with the tables attached.\"" },
+        { q: "What is the aim of the reply?", options: ["That the record is right.", "That the complaint is withdrawn.", "That the clerk is moved.", "That the review is answered in public."], answer: 0, why: "\"The aim is that the record is right.\"" },
+    ],
     D240: [
         { q: "In Listening 1, what does the manager say compels them to decide before September?", options: ["The money.", "The board.", "The guidance.", "The trial."], answer: 0, why: "\"No, but the money compels us to decide before September.\"" },
         { q: "What is the default if nobody decides?", options: ["Keeping what they have.", "Closing the second site.", "Starting the pilot.", "Asking the board."], answer: 0, why: "\"The default is to keep what we have, and that is the worst option.\"" },
@@ -2172,6 +2187,9 @@ export const LISTEN_ROLES: Record<string, { a?: string; b?: string; c?: string; 
     D240: { a: 'المحلّلة', b: 'المدير' },
     D241: { a: 'مديرة أولى', b: 'مديرة ثانية' },
     D242: { a: 'المسؤولة', b: 'المسؤول المالي' },
+    D243: { a: 'المديرة', b: 'المسؤول' },
+    D244: { a: 'مسؤول أول', b: 'مسؤول ثانٍ' },
+    D245: { a: 'المديرة', b: 'المسؤول' },
     D211: { a: 'سلمى', b: 'طارق' },
     D212: { a: 'سلمى', b: 'طارق' },
     D205: { a: 'هالة', b: 'مجدي' },
