@@ -31,7 +31,7 @@ export const B2U16_GRAMMAR = [
       "This time tomorrow the team will be monitoring the crash reports."
     ],
     "example": "At nine on Thursday we will be rolling out the patch to the first group. / While you are at lunch, the server will be running the migration. / This time tomorrow the team will be monitoring the crash reports.",
-    "common_mistake_ar": "الخطأ|\nAt nine we will rolling out the patch.\nالصواب|\nAt nine we will be rolling out the patch.\n",
+    "common_mistake_ar": "الخطأ|\nAt nine we will rolling out the patch.\nالصواب|\nAt nine on Thursday we will be rolling out the patch to the first group.",
     "words_used": [
       "B2U16-5",
       "B2U16-6",

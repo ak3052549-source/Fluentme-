@@ -31,7 +31,7 @@ export const B2U32_GRAMMAR = [
             "I hope she will read the second message."
         ],
         "example": "I wish I had called before I wrote that message. / I wish we were better at saying it early. / I hope she will read the second message.",
-        "common_mistake_ar": "الخطأ|\nI wish I didn't say that yesterday.\nالصواب|\nI wish I hadn't said that.\n",
+        "common_mistake_ar": "الخطأ|\nI wish I didn't say that yesterday.\nالصواب|\nI wish I had called before I wrote that message.",
         "words_used": [],
         "exercises": [
             {

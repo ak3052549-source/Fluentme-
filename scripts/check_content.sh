@@ -47,6 +47,7 @@ for t in \
     sense_comment_test \
     sense_selfcontained_test \
     grammar_shape_test \
+    grammar_rule_example_test \
     word_item_fresh_test \
     gloss_collision_test \
     schema_shape_test \

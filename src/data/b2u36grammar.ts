@@ -31,7 +31,7 @@ export const B2U36_GRAMMAR = [
             "Leave the keys by the door in case you have to run."
         ],
         "example": "Keep a torch by the door in case the lights go out. / Do not use the lift in case there is a fire. / Leave the keys by the door in case you have to run.",
-        "common_mistake_ar": "الخطأ|\nKeep a torch in case the lights will go out.\nالصواب|\nKeep a torch in case the lights go out.\n",
+        "common_mistake_ar": "الخطأ|\nKeep a torch in case the lights will go out.\nالصواب|\nKeep a torch by the door in case the lights go out.",
         "words_used": [],
         "exercises": [
             {

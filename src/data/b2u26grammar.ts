@@ -31,7 +31,7 @@ export const B2U26_GRAMMAR = [
             "I would rather you came on the excursion with us."
         ],
         "example": "I would rather take up pottery than join a gym. / She would rather not spend the whole Saturday in a queue. / I would rather you came on the excursion with us.",
-        "common_mistake_ar": "الخطأ|\nI would rather to stay in than to go out.\nالصواب|\nI would rather stay in than go out.\n",
+        "common_mistake_ar": "الخطأ|\nI would rather to stay in than to go out.\nالصواب|\nI would rather take up pottery than join a gym.",
         "words_used": [
             "B2U26-9",
             "B2U26-22",

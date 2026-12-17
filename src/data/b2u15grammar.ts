@@ -31,7 +31,7 @@ export const B2U15_GRAMMAR = [
       "They had the whole assembly rebuilt after the flaw."
     ],
     "example": "We had the seal replaced before the trial. / I got the bracket tightened at the workshop. / They had the whole assembly rebuilt after the flaw.",
-    "common_mistake_ar": "الخطأ|\nWe had replace the seal.\nالصواب|\nWe had the seal replaced.\n",
+    "common_mistake_ar": "الخطأ|\nWe had replace the seal.\nالصواب|\nWe had the seal replaced before the trial.",
     "words_used": [
       "B2U15-1",
       "B2U15-6",

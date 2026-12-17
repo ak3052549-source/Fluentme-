@@ -31,7 +31,7 @@ export const B2U40_GRAMMAR = [
             "Despite the standstill, they gave us two people."
         ],
         "example": "Despite the delay, the team kept the date. / In spite of losing two weeks, they finished the review. / Despite the standstill, they gave us two people.",
-        "common_mistake_ar": "الخطأ|\nDespite the delay was serious, the team kept the date.\nالصواب|\nDespite the serious delay, the team kept the date.\n",
+        "common_mistake_ar": "الخطأ|\nDespite the delay was serious, the team kept the date.\nالصواب|\nDespite the delay, the team kept the date.",
         "words_used": [],
         "exercises": [
             {
