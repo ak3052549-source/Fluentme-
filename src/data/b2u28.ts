@@ -360,7 +360,7 @@ export const B2U28 = [
         "pos": "فعل مركب",
         "sense": "to have existed since a stated time",
         "ex_en": "The letters date back to the year the bridge opened.",
-        "ex_ar": "الرسائل يعود تاريخها إلى سنة افتتاح الجسر.",
+        "ex_ar": "تعود الرسائل إلى سنة افتتاح الجسر إلى سنة افتتاح الجسر.",
         "section": "B2U28S5",
         "src": "open-profile-selection"
     },

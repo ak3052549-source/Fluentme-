@@ -126,22 +126,22 @@
   "text": "the word is deposit"
  },
  "B2U11-15-natural.mp3": {
-  "bytes": 15090,
-  "key": "5e6ff5adc80e186146d5ae7779dd031f",
-  "sha256": "b3dd44accfb73002b04f832e08057730e9723a3ed78840647fe183c859f9c336",
+  "bytes": 14672,
+  "key": "18850426b9c6b88fea74e8f3b874f2e7",
+  "sha256": "ebc89db0ae68deb54531c583ab3cca449da9ffb58f77a8470782e8ef15dc1e07",
   "slot": "natural",
   "text": "object"
  },
  "B2U11-15-slow.mp3": {
-  "bytes": 19688,
-  "key": "18d9ca9f66c5326985ed0efabcb46d7b",
-  "sha256": "ad1f965c7ef3aac60e07bda44771b2a6b693561288e2fed284a1fd077e34c3e9",
+  "bytes": 18852,
+  "key": "4f55661ad9bdb972f573f5271f876feb",
+  "sha256": "78156236cca6fb593c1e995348db61e5496ceb66d01b4d3359992e9f8eab3e1d",
   "slot": "slow",
   "text": "object"
  },
  "B2U11-15.carrier.wav": {
   "bytes": 0,
-  "key": "83c5bfba5abf9f7e2a53c5214b260f41",
+  "key": "d5a55ae7870f661818b8c88ec53366aa",
   "sha256": "carrier",
   "slot": "carrier",
   "text": "the word is object"
@@ -756,46 +756,46 @@
   "text": "the word is quotation"
  },
  "B2U11S-1-sentence.mp3": {
-  "bytes": 60648,
-  "key": "8af2b91b900e42f8f6b44ce38954b955",
-  "sha256": "e719cd8e016948f58fbe1e926ed76215163ad5a7b77ebdf7481e5b53635ceb65",
+  "bytes": 62737,
+  "key": "ae73b3f6755f5294645a28974bfa5498",
+  "sha256": "534e54401e27282452b8a443688eb65fddfbaa892d4edf1db5f6c604c4413e91",
   "slot": "sentence",
-  "text": "The agreement is two pages, and both sides sign both pages"
+  "text": "The agreement is two pages, and both sides sign both pages."
  },
  "B2U11S-10-sentence.mp3": {
-  "bytes": 61066,
-  "key": "7bd48eb3d569ef994ee265dd1a950f7e",
-  "sha256": "c84da69aa8f803c8e66fdcbc4b18702d7d165042ad5a349f56d4c41cd5912c2d",
+  "bytes": 61902,
+  "key": "8f58b84fdfdb05f27cbc4b7436b5c3be",
+  "sha256": "e57518a4f40449062bca16fa929ecec2c538e96f1593c4213fbd53f6690864d9",
   "slot": "sentence",
-  "text": "Payment is in three parts, and the last one comes after delivery"
+  "text": "Payment is in three parts, and the last one comes after delivery."
  },
  "B2U11S-11-sentence.mp3": {
-  "bytes": 41422,
-  "key": "1003e67e92622d0f7b932e9e636b4d86",
-  "sha256": "bf1d2fffae47e00443e9f69ca8e567496fa2736291e825dcc6fa0aafc4761308",
+  "bytes": 41839,
+  "key": "557f8ffe23f2dea51e9bef190b07f5ce",
+  "sha256": "816ab9a825d6b01ea7b143cee285e7edd0d6e62455afa4f27a49d89b9aa92ed9",
   "slot": "sentence",
-  "text": "The travel is an expense we did not plan for"
+  "text": "The travel is an expense we did not plan for."
  },
  "B2U11S-12-sentence.mp3": {
-  "bytes": 56050,
-  "key": "b8dc636426ce859326916fb6e51ff835",
-  "sha256": "518ee031e0e9952cf24b62d6d17a6a1fe3aa69afde1a0a850a3b9995b564e23c",
+  "bytes": 56886,
+  "key": "122cef2c08fa07452981919f073ee636",
+  "sha256": "14abccd9176ec51cb8abaa57d5abd05d9be7d3179029d08f36e3ff6fd0ba6a71",
   "slot": "sentence",
-  "text": "The penalty is a percentage of the whole order, not a fixed sum"
+  "text": "The penalty is a percentage of the whole order, not a fixed sum."
  },
  "B2U11S-13-sentence.mp3": {
-  "bytes": 52706,
-  "key": "0857f4562082b0be7e4b451c62d37914",
-  "sha256": "a6e59f0cb82ad83a9f4a87b5e32b05d9bc18acfb50ffc5149af74065475292c1",
+  "bytes": 53960,
+  "key": "6b25ba93568a9c901afa1409727403a7",
+  "sha256": "48c7516cfc7ea8a6b9ac11327cca4b157e71737d1cae9ad844674ca29a32fd57",
   "slot": "sentence",
-  "text": "There is a penalty for late delivery, and it is written down"
+  "text": "There is a penalty for late delivery, and it is written down."
  },
  "B2U11S-14-sentence.mp3": {
-  "bytes": 51453,
-  "key": "ef950aa97398875c891aca5e1b583e1b",
-  "sha256": "d25ce3e018f9df471234b0acf77657449876025e1c6230a7e069d1f5d6717db4",
+  "bytes": 51871,
+  "key": "7b0a32df18429e6b6c45e25b6de708f7",
+  "sha256": "f44769bd04c21610011674ab9d88b7fa1dadc15596ebfb35bb36b9f7070f7df3",
   "slot": "sentence",
-  "text": "They want a deposit of twenty per cent before they start"
+  "text": "They want a deposit of twenty per cent before they start."
  },
  "B2U11S-15-sentence.mp3": {
   "bytes": 53124,
@@ -805,172 +805,172 @@
   "text": "I don't object to the price; I object to the payment date."
  },
  "B2U11S-16-sentence.mp3": {
-  "bytes": 58976,
-  "key": "1581fe519c7e14706591e544485df368",
-  "sha256": "f18eb66c19ee2137359e0405a08171707389a220ce1fe936ecd448a60ef5419f",
+  "bytes": 57722,
+  "key": "656f3aeb4bbe4142b613898d4d6ccda7",
+  "sha256": "44d9e23f96bce7e8307f2166d42d23f6aeec38c4cba8abe390287572312b1451",
   "slot": "sentence",
-  "text": "We made one concession: they pay in four parts instead of three"
+  "text": "We made one concession: they pay in four parts instead of three."
  },
  "B2U11S-17-sentence.mp3": {
-  "bytes": 47691,
-  "key": "adb1b6473e547cd9b03fcaf87528c54d",
-  "sha256": "fc48a887553e821f0251e6ea591b76e5ca64c7a810ed7dd2b6872a03cb577ad8",
+  "bytes": 48527,
+  "key": "8541d23c41a577b3747fb8b4b06acc3b",
+  "sha256": "c4c476ff7fb3ce30663f71bc63e2aa71e3adc529fcbfb9c80cb5a4574d7a1b2c",
   "slot": "sentence",
-  "text": "The mutual benefit is the reason the deal holds"
+  "text": "The mutual benefit is the reason the deal holds."
  },
  "B2U11S-18-sentence.mp3": {
-  "bytes": 54378,
-  "key": "fdbb4829f4adecc213f39ce0f501e515",
-  "sha256": "9730563d519cdca67e257aec9be9ec5046cb2b695d34724f9a36302c4923120e",
+  "bytes": 54796,
+  "key": "2161631beacbeed356542688c6e82fd0",
+  "sha256": "4280a1ef3d72004ba1bfb8608aed8cb3df9490fb77618267671fe92846cdcf13",
   "slot": "sentence",
-  "text": "They bargained for an hour and moved the figure by two per cent"
+  "text": "They bargained for an hour and moved the figure by two per cent."
  },
  "B2U11S-19-sentence.mp3": {
-  "bytes": 35988,
-  "key": "24110a9c30db2ac1d6d7280da5da141d",
-  "sha256": "c68e7846369c49aba130d0d6ffca4c722af3f90d5e3669f0ec052a7bb1fc8d7b",
+  "bytes": 38078,
+  "key": "cacec124439e5626c44f4b5d89e96313",
+  "sha256": "9f3c2c4fb0876e26ac686295ab9e40a5ead279c89c9e89d1cbc3bc4f87007c01",
   "slot": "sentence",
-  "text": "We settled at the end of the second meeting"
+  "text": "We settled at the end of the second meeting."
  },
  "B2U11S-2-sentence.mp3": {
-  "bytes": 53960,
-  "key": "4bf42ef4d1c1916f786441883c35b665",
-  "sha256": "a2ce94b35aabb1f8ec2da8ace5b93dba5fa3611ea58cbc6a0f135a69f06fd7a0",
+  "bytes": 53124,
+  "key": "d781a8194086e89ae9b9354cbc75a28a",
+  "sha256": "f883c752f5364834ae8640f29b480842c9583e54f985cbb89ae915efbd70685e",
   "slot": "sentence",
-  "text": "We negotiate the price before we discuss the delivery date"
+  "text": "We negotiate the price before we discuss the delivery date."
  },
  "B2U11S-20-sentence.mp3": {
-  "bytes": 54378,
-  "key": "ab3857f402269ebe13e467ec94839865",
-  "sha256": "377d45cca1556b5222cc0c784ad03c2e8a63be535b8f8cd88cd6aa9bc3a4a39b",
+  "bytes": 53960,
+  "key": "34dd294bf6d8a7e63d2be76cee993fe5",
+  "sha256": "ada5ac7dd97f1191c3def92e0df77ba9868ea86f1d8c85b123b1a91549196da9",
   "slot": "sentence",
-  "text": "Their withdrawal came after we had already told our own team"
+  "text": "Their withdrawal came after we had already told our own team."
  },
  "B2U11S-21-sentence.mp3": {
-  "bytes": 57722,
-  "key": "28c01e40d0144a13f35ec7db88296276",
-  "sha256": "7f50aa74a6f67907507014ddf2486f5da98d23a8d80c591d70b980fda30c498e",
+  "bytes": 58976,
+  "key": "a57d85a354e64a719db940ae02a5ec67",
+  "sha256": "7ad9a0bf28df7a27711e5af0296446005fa7cfe06c7e8040fe95e8ce722f2b82",
   "slot": "sentence",
-  "text": "We rejected the first figure and asked for a quotation again"
+  "text": "We rejected the first figure and asked for a quotation again."
  },
  "B2U11S-22-sentence.mp3": {
-  "bytes": 42257,
-  "key": "3923585e57fbb138081388d476ee7557",
-  "sha256": "4b4c5894f358d12a230160a027732b47a9e12cbc7aabdf259610d92183b35b2a",
+  "bytes": 43093,
+  "key": "a424ef533367410c4c679cdf02a3b05b",
+  "sha256": "a31e9d40c4cc8a1764fb3114226c2447284933a157e7cab55e6b4853994e07ec",
   "slot": "sentence",
-  "text": "The maximum order is six hundred units a month"
+  "text": "The maximum order is six hundred units a month."
  },
  "B2U11S-23-sentence.mp3": {
-  "bytes": 51035,
-  "key": "6776db0ca7f7e8ea7b170d6ca7aec832",
-  "sha256": "6f8d46eeec2828ac1719f70bd296d72178007adb5281168863b6731b57fd2b70",
+  "bytes": 51453,
+  "key": "8b778d46d4de8a0963eab52968e55493",
+  "sha256": "002df5724d759778fe3e23d3f3be8f2c6306098ccb09b32d0eaf8dd183fd799f",
   "slot": "sentence",
-  "text": "The minimum term is one year, and we cannot go below it"
+  "text": "The minimum term is one year, and we cannot go below it."
  },
  "B2U11S-24-sentence.mp3": {
   "bytes": 41004,
-  "key": "2c7905ab2240eb96a4687a3dfc055173",
-  "sha256": "0d48f25bfbd0d6a049b0dd0c1735480e2366617e3b549668b9aba7dead1f4258",
+  "key": "27f2d8ef95a0a3bccc83402e53a093b1",
+  "sha256": "d20ad91929f48fd74bc6718638e993f6efdbeee89f6f42d4c2bea4b93c1f4319",
   "slot": "sentence",
-  "text": "They will lower the price if we take two pallets"
+  "text": "They will lower the price if we take two pallets."
  },
  "B2U11S-25-sentence.mp3": {
   "bytes": 49363,
-  "key": "469a2c4278badad89075533aea6fc6fd",
-  "sha256": "e05bb239bfa8ded1c69023c2666df622d12f135d6e6d191d713f0f3743e7a7ed",
+  "key": "45f1bb5320834d5d652c17a9f3c52107",
+  "sha256": "53ed021d8317a97701e66e77ea17fd2b26bc6ab8193197c97de5510a3bbf75fd",
   "slot": "sentence",
-  "text": "The limitation on the warranty is one year, not three"
+  "text": "The limitation on the warranty is one year, not three."
  },
  "B2U11S-26-sentence.mp3": {
-  "bytes": 37242,
-  "key": "4a41ceed9df22a46f8f61ba58ee61762",
-  "sha256": "17927ac394bd0bb92abb9fc96fb07cc758b19ebf66c62990bf9c51228d668216",
+  "bytes": 39332,
+  "key": "08b2dfd4edbaa3b3a5a9a4028fa35a54",
+  "sha256": "6ddcf2937cba10d2f5c6c44e95064eba4b92a8cbce5be7f19d73cd57261592c7",
   "slot": "sentence",
-  "text": "The delay was more costly than the discount"
+  "text": "The delay was more costly than the discount."
  },
  "B2U11S-27-sentence.mp3": {
   "bytes": 61902,
-  "key": "0c5efa196a088cf9f7ab0020e5fc505f",
-  "sha256": "3e33584ed83cfaea7a734e2a32d2a6425fcf9c4f9222814fdd6f6ffea674c8e6",
+  "key": "2aec75fb6904a81d34ed041cc9a14759",
+  "sha256": "52256470012de309c93e72ad4b58710031b4f43d5abc3715e42e1f6a3b8a0a76",
   "slot": "sentence",
-  "text": "The second meeting was worthwhile, even though it moved only one term"
+  "text": "The second meeting was worthwhile, even though it moved only one term."
  },
  "B2U11S-28-sentence.mp3": {
-  "bytes": 40586,
-  "key": "f0964f15c5e951208834cc875fb1baaa",
-  "sha256": "5a2c9114c54d7bd42b4b6655bee817b8b1ed12aba56c387923db3a922c02875c",
+  "bytes": 41839,
+  "key": "52a07a618526d023f7ef71ab724f2175",
+  "sha256": "ee7e4e57d8e54dc41060734706cb26eb2aa899390906c843f75c6c135a16a2ef",
   "slot": "sentence",
-  "text": "They agreed to extend the deadline by ten days"
+  "text": "They agreed to extend the deadline by ten days."
  },
  "B2U11S-29-sentence.mp3": {
-  "bytes": 48527,
-  "key": "f374a9ffdb1d048a8b8e6a4b23e0e463",
-  "sha256": "70b6dc9247ce07fa5a0f55a46dc4da73a0570711b8493b7a80fca5b77edadf8f",
+  "bytes": 49363,
+  "key": "0dfac7cdc2ed38c0f66ab2cede1fdab2",
+  "sha256": "9ad3eda6204e8271ab91f2cb6d79b180ca4926c40f8d19639ce87e7a7f902a5e",
   "slot": "sentence",
-  "text": "We renew in March, and the price is fixed until then"
+  "text": "We renew in March, and the price is fixed until then."
  },
  "B2U11S-3-sentence.mp3": {
-  "bytes": 50199,
-  "key": "0a9759fd6ce6e9967219dfbcff44fd13",
-  "sha256": "6efdf562fa9d5c0202ce1e73dc5e8a0a9871608f42df821170aec365a5876f69",
+  "bytes": 49363,
+  "key": "44d6dd0826f7705a920f8d29aaa51f9c",
+  "sha256": "f0d9567048bfd154d8ffc90e15c5d78b895419ddc8534d7fdc5477198dfbed3c",
   "slot": "sentence",
-  "text": "Their proposal is cheaper but it leaves out the warranty"
+  "text": "Their proposal is cheaper but it leaves out the warranty."
  },
  "B2U11S-30-sentence.mp3": {
-  "bytes": 55214,
-  "key": "e7061c0c47ee38426679c296af069747",
-  "sha256": "734888747c030df063061f72a612298d05cded8bb89999b2bfb777224397c59c",
+  "bytes": 56468,
+  "key": "3c1410c25dfbf1282393a73d93840813",
+  "sha256": "7796c3a1f0aba7187a956316c584caec0a7d4d2ac703faa73db14ec829619e3d",
   "slot": "sentence",
-  "text": "Acceptance is a signature on the last page, nothing less"
+  "text": "Acceptance is a signature on the last page, nothing less."
  },
  "B2U11S-31-sentence.mp3": {
-  "bytes": 56886,
-  "key": "f1894dd8dbac23fea59a600f5150e0e7",
-  "sha256": "e15d10cd291d0e98d2149ef6b19a59fa19a21f110c3dd44b3be0e37989d05a63",
+  "bytes": 57304,
+  "key": "48af9ea530b2f8eaacc6877f2f1e4d72",
+  "sha256": "56e06eb92d4f93f1c9cab9796b9ef7c389cb43acbc5bd482e1d71af6567c2f8c",
   "slot": "sentence",
-  "text": "Three companies bid for the contract and two of them were too high"
+  "text": "Three companies bid for the contract and two of them were too high."
  },
  "B2U11S-32-sentence.mp3": {
   "bytes": 44347,
-  "key": "fb2f8542c5166e9fd8d0103a298d141c",
-  "sha256": "2d8f8546728c96e469c9ab32d632d96fb78ebb0318af62bbb69023fdc6191b23",
+  "key": "bf9ba994bd1be941c25aaeef6013c7bb",
+  "sha256": "156ec2910cb9d9059148f11e0efaf84f48b49ba5432ceb567f0a444fbf5bd657",
   "slot": "sentence",
-  "text": "A verbal promise is not a term of the agreement"
+  "text": "A verbal promise is not a term of the agreement."
  },
  "B2U11S-33-sentence.mp3": {
-  "bytes": 53542,
-  "key": "de900de00937846d2ea5714b28fc17f0",
-  "sha256": "48ae2437478ef9fd68d53c96507a6d9a1137aad01b91afb9b477d1928bbcac12",
+  "bytes": 54378,
+  "key": "fa37cd91f40d0b890ec8d8bd2fe05f1c",
+  "sha256": "bdc6ab3d7097050e3080a2918ec2bee50b5ce71144a2d4e5487b5770aece0774",
   "slot": "sentence",
-  "text": "The incentive for paying early is a two per cent reduction"
+  "text": "The incentive for paying early is a two per cent reduction."
  },
  "B2U11S-34-sentence.mp3": {
-  "bytes": 45183,
-  "key": "a521b4dc064e1f0aad1b845468994ef2",
-  "sha256": "0e6695e09f58da166e8594c0d9d8fc99e9baf0ff5fa940a14a599685f0c57dd8",
+  "bytes": 46019,
+  "key": "bf4660269d2a294c90d6ea8584f865c4",
+  "sha256": "9d0d628dc7304bfd81a3ea9ae71264ed7518555284146c635eb2241d35f52cef",
   "slot": "sentence",
-  "text": "We win them over with the delivery date, not the price"
+  "text": "We win them over with the delivery date, not the price."
  },
  "B2U11S-35-sentence.mp3": {
-  "bytes": 53124,
-  "key": "5b7c90dae659357ccecb1ff7f43d618f",
-  "sha256": "3fc9c9a2b87379bf19730654e0f4abeebb8f31a2884a791fb36f8fb8fa68c753",
+  "bytes": 54378,
+  "key": "f44cbeb930e14143de80c5083a891ad0",
+  "sha256": "13568f9a7b3505ad3b2ca16ea1aef7aba8bfcb7bed870fb6bd82931fab3bb8c8",
   "slot": "sentence",
-  "text": "They always back down on the penalty after the third meeting"
+  "text": "They always back down on the penalty after the third meeting."
  },
  "B2U11S-36-sentence.mp3": {
   "bytes": 53960,
-  "key": "05124b4cacb88505322e04ede9ed9056",
-  "sha256": "919adb12d70fce66a945bdaa5191058292e8edb7a99c77a2a63752b8e51f88c4",
+  "key": "2e50f4e64dc63ac1ed5471e7a54bde73",
+  "sha256": "1ef574bddab7967f12e8bab840bd46b2628b7837b82e0ef189c1f8c40fdfd669",
   "slot": "sentence",
-  "text": "We turn down the first offer and ask for a quotation again"
+  "text": "We turn down the first offer and ask for a quotation again."
  },
  "B2U11S-4-sentence.mp3": {
-  "bytes": 64409,
-  "key": "a53a9e21a2f2d548df506f109c5c04fe",
-  "sha256": "c6a20b1a14159da5ae7f1cfbacca3b127df2aa3c7c77bbcb268cc68858d30b85",
+  "bytes": 63573,
+  "key": "1806aeecb819da45a71d1132bf610aa5",
+  "sha256": "911c06ef048d546323a3d6a5235d99ef4fa5a0138127198d153182bcecf12896",
   "slot": "sentence",
-  "text": "Every term has a number beside it, and the number is what we argue about"
+  "text": "Every term has a number beside it, and the number is what we argue about."
  },
  "B2U11S-5-sentence.mp3": {
   "bytes": 36824,
@@ -980,31 +980,31 @@
   "text": "The smaller order interests two suppliers."
  },
  "B2U11S-6-sentence.mp3": {
-  "bytes": 49363,
-  "key": "e12a1808ec24f46024e91f5f4ae71a36",
-  "sha256": "be1a0be09f56c7decd95f2c5130d76a999fbe5aadbecbb2bdf4c2fe924fdb7e0",
+  "bytes": 49781,
+  "key": "6c8995a42457f6a21422aee9036a5e35",
+  "sha256": "16049240d147ad2311b83cdf79e8a1b463eca2f61478f67dc5b5573be2211a27",
   "slot": "sentence",
-  "text": "A formal offer has to come in writing, not on the phone"
+  "text": "A formal offer has to come in writing, not on the phone."
  },
  "B2U11S-7-sentence.mp3": {
-  "bytes": 52706,
-  "key": "6a0155c820cd21202b2abc1e5f95b17a",
-  "sha256": "0dbcc537da5327ef2184ed4760d22d02403982ff8e5d3bb0434bc15c92ff4114",
+  "bytes": 53542,
+  "key": "5cbf51e51c15521901f55f518d7bab5b",
+  "sha256": "389b04cef44edc5efecd117a3e970dcf8ae5414b74bd59ee1e6290147549b968",
   "slot": "sentence",
-  "text": "We began with an informal talk, and nothing was binding"
+  "text": "We began with an informal talk, and nothing was binding."
  },
  "B2U11S-8-sentence.mp3": {
-  "bytes": 51453,
-  "key": "d106521158a3137fe7cb2829f1e77ac6",
-  "sha256": "9e960a51c1b08a1f5ed6bc8387ca70581447ae50f7a146594ef53988d2f09baf",
+  "bytes": 51871,
+  "key": "2819b9704f4960fa4ed3aeb636a86141",
+  "sha256": "3350369602a12de8e935ca7f0f9a10ad6b8bc209163d125cddf4b8f37065d470",
   "slot": "sentence",
-  "text": "Our one requirement is that the work starts before June"
+  "text": "Our one requirement is that the work starts before June."
  },
  "B2U11S-9-sentence.mp3": {
-  "bytes": 42675,
-  "key": "c14cfba842edcd9c246bfd1ac66f7c7c",
-  "sha256": "2c9e3c345426ab82d8a0fced77f88582f9bfc0649225394039e9231241db16d4",
+  "bytes": 45183,
+  "key": "21737d4a15d809af56a4a125e169ced6",
+  "sha256": "ca5c3ba90e6545c1067c870d6b35038828a4ec31ece60b6b61a485961d3921c9",
   "slot": "sentence",
-  "text": "Ask for a quotation with the delivery included"
+  "text": "Ask for a quotation with the delivery included."
  }
 }

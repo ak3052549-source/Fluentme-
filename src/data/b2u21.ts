@@ -30,7 +30,7 @@ export const B2U21 = [
         "pos": "صفة",
         "sense": "difficult in a way that tests you",
         "ex_en": "The question was challenging and it was not rude, and that is the craft.",
-        "ex_ar": "كان السؤال صعبًا ومحرجًا ولم يكن وقحًا، وهذه هي الصنعة.",
+        "ex_ar": "كان السؤال صعبًا ومتطلّبًا ولم يكن وقحًا، وهذه هي الصنعة.",
         "section": "B2U21S1",
         "src": "open-profile-selection"
     },

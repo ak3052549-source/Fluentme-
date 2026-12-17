@@ -370,14 +370,14 @@
             "text": "permit",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "pɚmˈɪt"
+            "phonemes": "pˈɜːmɪt"
         },
         {
             "file": "public/wordaudio/B2U8-27-slow.mp3",
             "text": "permit",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "pɚmˈɪt"
+            "phonemes": "pˈɜːmɪt"
         },
         {
             "file": "public/wordaudio/B2U8-28-natural.mp3",

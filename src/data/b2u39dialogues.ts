@@ -265,12 +265,12 @@ export const B2U39_DIALOGUES = [
             {
                 "who": "B",
                 "en": "The last scene plays out in the same kitchen, thirty years later.",
-                "ar": "يتكشّف المشهد الأخير في المطبخ نفسه بعد ثلاثين سنة."
+                "ar": "يدور المشهد الأخير في المطبخ نفسه بعد ثلاثين سنة."
             },
             {
                 "who": "A",
                 "en": "The whole ending plays out in six pages.",
-                "ar": "النهاية كلها تتكشّف في ست صفحات."
+                "ar": "النهاية كلها تدور في ست صفحات."
             },
             {
                 "who": "B",

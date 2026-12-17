@@ -265,12 +265,12 @@ export const B2U26_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The club has an excursion to the coast, and Mariam has a gardening morning on Sunday.",
-                "ar": "النادي عنده رحلة إلى الساحل، ومريم عندها صباح بستنة الأحد."
+                "ar": "وللنادي رحلة إلى الساحل، ولمريم صباح بستنة الأحد."
             },
             {
                 "who": "B",
                 "en": "The club has an excursion every month. The coast will be there next month.",
-                "ar": "النادي عنده رحلة كل شهر. والساحل سيكون هناك الشهر القادم."
+                "ar": "للنادي رحلة كل شهر. والساحل سيكون هناك الشهر القادم."
             },
             {
                 "who": "A",

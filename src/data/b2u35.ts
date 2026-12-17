@@ -63,7 +63,7 @@ export const B2U35 = [
         "pos": "اسم",
         "sense": "the part each guest puts in, in money or in a dish",
         "ex_en": "His contribution was a bag of ice and an apology.",
-        "ex_ar": "كانت مساهمته كيسَ ثلجٍ واعتذارًا.",
+        "ex_ar": "كانت مساهمته كيسًا من الثلج واعتذارًا.",
         "section": "B2U35S1",
         "src": "open-profile-selection"
     },

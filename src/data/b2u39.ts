@@ -360,7 +360,7 @@ export const B2U39 = [
         "pos": "فعل مركب",
         "sense": "for events to happen to their end, often somewhere else",
         "ex_en": "The last scene plays out in the same kitchen, thirty years later.",
-        "ex_ar": "يتكشّف المشهد الأخير في المطبخ نفسه بعد ثلاثين سنة.",
+        "ex_ar": "يدور المشهد الأخير في المطبخ نفسه بعد ثلاثين سنة.",
         "section": "B2U39S5",
         "src": "open-profile-selection"
     }

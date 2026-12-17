@@ -1,643 +1,643 @@
 {
- "unit": "B2U35",
- "word_clips": [
-  {
-   "file": "public/wordaudio/B2U35-1-natural.mp3",
-   "text": "hospitality",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "hˌɑːspɪtˈælᵻɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U35-1-slow.mp3",
-   "text": "hospitality",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "hˌɑːspɪtˈælᵻɾi"
-  },
-  {
-   "file": "public/wordaudio/B2U35-2-natural.mp3",
-   "text": "courtesy",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈɜːɾəsi"
-  },
-  {
-   "file": "public/wordaudio/B2U35-2-slow.mp3",
-   "text": "courtesy",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈɜːɾəsi"
-  },
-  {
-   "file": "public/wordaudio/B2U35-3-natural.mp3",
-   "text": "appetite",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ˈæpɪtˌaɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U35-3-slow.mp3",
-   "text": "appetite",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ˈæpɪtˌaɪt"
-  },
-  {
-   "file": "public/wordaudio/B2U35-4-natural.mp3",
-   "text": "assign",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐsˈaɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U35-4-slow.mp3",
-   "text": "assign",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐsˈaɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U35-5-natural.mp3",
-   "text": "assignment",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐsˈaɪnmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U35-5-slow.mp3",
-   "text": "assignment",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐsˈaɪnmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U35-6-natural.mp3",
-   "text": "contribution",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˌɑːntɹɪbjˈuːʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U35-6-slow.mp3",
-   "text": "contribution",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˌɑːntɹɪbjˈuːʃən"
-  },
-  {
-   "file": "public/wordaudio/B2U35-7-natural.mp3",
-   "text": "get together",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɡɛt təɡˈɛðɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-7-slow.mp3",
-   "text": "get together",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɡɛt təɡˈɛðɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-8-natural.mp3",
-   "text": "recipe",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈɛsᵻpˌiː"
-  },
-  {
-   "file": "public/wordaudio/B2U35-8-slow.mp3",
-   "text": "recipe",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈɛsᵻpˌiː"
-  },
-  {
-   "file": "public/wordaudio/B2U35-9-natural.mp3",
-   "text": "ingredient",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪŋɡɹˈiːdiənt"
-  },
-  {
-   "file": "public/wordaudio/B2U35-9-slow.mp3",
-   "text": "ingredient",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪŋɡɹˈiːdiənt"
-  },
-  {
-   "file": "public/wordaudio/B2U35-10-natural.mp3",
-   "text": "sufficient",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "səfˈɪʃənt"
-  },
-  {
-   "file": "public/wordaudio/B2U35-10-slow.mp3",
-   "text": "sufficient",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "səfˈɪʃənt"
-  },
-  {
-   "file": "public/wordaudio/B2U35-11-natural.mp3",
-   "text": "insufficient",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɪnsəfˈɪʃənt"
-  },
-  {
-   "file": "public/wordaudio/B2U35-11-slow.mp3",
-   "text": "insufficient",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɪnsəfˈɪʃənt"
-  },
-  {
-   "file": "public/wordaudio/B2U35-12-natural.mp3",
-   "text": "abundance",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɐbˈʌndəns"
-  },
-  {
-   "file": "public/wordaudio/B2U35-12-slow.mp3",
-   "text": "abundance",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɐbˈʌndəns"
-  },
-  {
-   "file": "public/wordaudio/B2U35-13-natural.mp3",
-   "text": "rough",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹˈʌf"
-  },
-  {
-   "file": "public/wordaudio/B2U35-13-slow.mp3",
-   "text": "rough",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹˈʌf"
-  },
-  {
-   "file": "public/wordaudio/B2U35-14-natural.mp3",
-   "text": "make up",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˌeɪk ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U35-14-slow.mp3",
-   "text": "make up",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˌeɪk ˈʌp"
-  },
-  {
-   "file": "public/wordaudio/B2U35-15-natural.mp3",
-   "text": "chop",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tʃˈɑːp"
-  },
-  {
-   "file": "public/wordaudio/B2U35-15-slow.mp3",
-   "text": "chop",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tʃˈɑːp"
-  },
-  {
-   "file": "public/wordaudio/B2U35-16-natural.mp3",
-   "text": "peel",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "pˈiːl"
-  },
-  {
-   "file": "public/wordaudio/B2U35-16-slow.mp3",
-   "text": "peel",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "pˈiːl"
-  },
-  {
-   "file": "public/wordaudio/B2U35-17-natural.mp3",
-   "text": "stir",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈɜːɹ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-17-slow.mp3",
-   "text": "stir",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈɜːɹ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-18-natural.mp3",
-   "text": "mixture",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈɪkstʃɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-18-slow.mp3",
-   "text": "mixture",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈɪkstʃɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-19-natural.mp3",
-   "text": "mash",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "mˈæʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-19-slow.mp3",
-   "text": "mash",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "mˈæʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-20-natural.mp3",
-   "text": "squeeze",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "skwˈiːz"
-  },
-  {
-   "file": "public/wordaudio/B2U35-20-slow.mp3",
-   "text": "squeeze",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "skwˈiːz"
-  },
-  {
-   "file": "public/wordaudio/B2U35-21-natural.mp3",
-   "text": "stew",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "stˈuː"
-  },
-  {
-   "file": "public/wordaudio/B2U35-21-slow.mp3",
-   "text": "stew",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "stˈuː"
-  },
-  {
-   "file": "public/wordaudio/B2U35-22-natural.mp3",
-   "text": "tablecloth",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈeɪbəlklˌɔθ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-22-slow.mp3",
-   "text": "tablecloth",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈeɪbəlklˌɔθ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-23-natural.mp3",
-   "text": "compliment",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "kˈɑːmplɪmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U35-23-slow.mp3",
-   "text": "compliment",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "kˈɑːmplɪmənt"
-  },
-  {
-   "file": "public/wordaudio/B2U35-24-natural.mp3",
-   "text": "disgusting",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dɪsɡˈʌstɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-24-slow.mp3",
-   "text": "disgusting",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dɪsɡˈʌstɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-25-natural.mp3",
-   "text": "tasty",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "tˈeɪsti"
-  },
-  {
-   "file": "public/wordaudio/B2U35-25-slow.mp3",
-   "text": "tasty",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "tˈeɪsti"
-  },
-  {
-   "file": "public/wordaudio/B2U35-26-natural.mp3",
-   "text": "salty",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈɔlti"
-  },
-  {
-   "file": "public/wordaudio/B2U35-26-slow.mp3",
-   "text": "salty",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈɔlti"
-  },
-  {
-   "file": "public/wordaudio/B2U35-27-natural.mp3",
-   "text": "sour",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "sˈaʊɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-27-slow.mp3",
-   "text": "sour",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "sˈaʊɚ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-28-natural.mp3",
-   "text": "bin",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bˈɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U35-28-slow.mp3",
-   "text": "bin",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bˈɪn"
-  },
-  {
-   "file": "public/wordaudio/B2U35-29-natural.mp3",
-   "text": "recycling",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "ɹᵻsˈaɪklɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-29-slow.mp3",
-   "text": "recycling",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "ɹᵻsˈaɪklɪŋ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-30-natural.mp3",
-   "text": "disposal",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dɪspˈoʊzəl"
-  },
-  {
-   "file": "public/wordaudio/B2U35-30-slow.mp3",
-   "text": "disposal",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dɪspˈoʊzəl"
-  },
-  {
-   "file": "public/wordaudio/B2U35-31-natural.mp3",
-   "text": "loaf",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "lˈoʊf"
-  },
-  {
-   "file": "public/wordaudio/B2U35-31-slow.mp3",
-   "text": "loaf",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "lˈoʊf"
-  },
-  {
-   "file": "public/wordaudio/B2U35-32-natural.mp3",
-   "text": "bunch",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "bˈʌntʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-32-slow.mp3",
-   "text": "bunch",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "bˈʌntʃ"
-  },
-  {
-   "file": "public/wordaudio/B2U35-33-natural.mp3",
-   "text": "dozen",
-   "voice": "af_heart",
-   "speed": "natural",
-   "phonemes": "dˈʌzən"
-  },
-  {
-   "file": "public/wordaudio/B2U35-33-slow.mp3",
-   "text": "dozen",
-   "voice": "af_heart",
-   "speed": "slow",
-   "phonemes": "dˈʌzən"
-  }
- ],
- "gloss_clips": [],
- "sentence_clips": [
-  {
-   "file": "public/wordaudio/B2U35S-1-sentence.mp3",
-   "text": "Hospitality here means a chair, a plate and no questions about the money.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-2-sentence.mp3",
-   "text": "It is a courtesy to say what is in the dish before anyone tastes it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-3-sentence.mp3",
-   "text": "Nobody had an appetite by the time the oven was fixed.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-4-sentence.mp3",
-   "text": "Assign one person to the oven and one to the door.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-5-sentence.mp3",
-   "text": "My assignment was the salad and I have not started it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-6-sentence.mp3",
-   "text": "His contribution was a bag of ice and an apology.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-7-sentence.mp3",
-   "text": "We get together twice a year, and both times we cook for twelve.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-8-sentence.mp3",
-   "text": "The recipe says four, and there are nine of us.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-9-sentence.mp3",
-   "text": "Every ingredient is on the list except the one that matters.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-10-sentence.mp3",
-   "text": "Two kilos is sufficient for nine people and one neighbour.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-11-sentence.mp3",
-   "text": "The rice was insufficient and the salad was not.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-12-sentence.mp3",
-   "text": "There was an abundance of bread and no way to keep it.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-13-sentence.mp3",
-   "text": "Give me a rough number of guests before Friday.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-14-sentence.mp3",
-   "text": "Make up the list from the recipes and not from memory.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-15-sentence.mp3",
-   "text": "Chop the onions first and the crying will not be noticed.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-16-sentence.mp3",
-   "text": "The guest who arrives early is given the potatoes to peel.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-17-sentence.mp3",
-   "text": "Stir it every two minutes and it will not catch.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-18-sentence.mp3",
-   "text": "The mixture looked wrong and tasted right.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-19-sentence.mp3",
-   "text": "Mash the potatoes while they are still hot.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-20-sentence.mp3",
-   "text": "Squeeze two lemons and stop before the third.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-21-sentence.mp3",
-   "text": "A stew is the only dish that forgives a late guest.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-22-sentence.mp3",
-   "text": "Nobody brought the tablecloth, so the table looked bare.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-23-sentence.mp3",
-   "text": "The compliment came before the first mouthful, which tells you nothing.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-24-sentence.mp3",
-   "text": "One of them found the stew disgusting and said so to the wrong person.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-25-sentence.mp3",
-   "text": "It was tasty enough that the second helping was already gone.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-26-sentence.mp3",
-   "text": "The sauce went salty and nobody wanted to say it first.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-27-sentence.mp3",
-   "text": "The milk was sour and the tea was already poured.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-28-sentence.mp3",
-   "text": "Put the peel in the bin and the kitchen stays a kitchen.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-29-sentence.mp3",
-   "text": "The recycling was fuller than the fridge by midnight.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-30-sentence.mp3",
-   "text": "Decide the disposal of the rest before you cook for twelve.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-31-sentence.mp3",
-   "text": "One loaf was enough for the first hour.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-32-sentence.mp3",
-   "text": "A bunch of parsley costs less than the taxi home.",
-   "voice": "af_heart"
-  },
-  {
-   "file": "public/wordaudio/B2U35S-33-sentence.mp3",
-   "text": "A dozen eggs is a meal for eight and a mistake for four.",
-   "voice": "af_heart"
-  }
- ],
- "dialogues": [],
- "engine": "kokoro",
- "voice": "af_heart",
- "slots": [
-  "natural",
-  "slow",
-  "sentence"
- ]
+    "unit": "B2U35",
+    "word_clips": [
+        {
+            "file": "public/wordaudio/B2U35-1-natural.mp3",
+            "text": "hospitality",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "hˌɑːspɪtˈælᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U35-1-slow.mp3",
+            "text": "hospitality",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "hˌɑːspɪtˈælᵻɾi"
+        },
+        {
+            "file": "public/wordaudio/B2U35-2-natural.mp3",
+            "text": "courtesy",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɜːɾəsi"
+        },
+        {
+            "file": "public/wordaudio/B2U35-2-slow.mp3",
+            "text": "courtesy",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɜːɾəsi"
+        },
+        {
+            "file": "public/wordaudio/B2U35-3-natural.mp3",
+            "text": "appetite",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ˈæpɪtˌaɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U35-3-slow.mp3",
+            "text": "appetite",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ˈæpɪtˌaɪt"
+        },
+        {
+            "file": "public/wordaudio/B2U35-4-natural.mp3",
+            "text": "assign",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈaɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U35-4-slow.mp3",
+            "text": "assign",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈaɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U35-5-natural.mp3",
+            "text": "assignment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐsˈaɪnmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U35-5-slow.mp3",
+            "text": "assignment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐsˈaɪnmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U35-6-natural.mp3",
+            "text": "contribution",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˌɑːntɹɪbjˈuːʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U35-6-slow.mp3",
+            "text": "contribution",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˌɑːntɹɪbjˈuːʃən"
+        },
+        {
+            "file": "public/wordaudio/B2U35-7-natural.mp3",
+            "text": "get together",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɡɛt təɡˈɛðɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-7-slow.mp3",
+            "text": "get together",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɡɛt təɡˈɛðɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-8-natural.mp3",
+            "text": "recipe",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈɛsᵻpˌiː"
+        },
+        {
+            "file": "public/wordaudio/B2U35-8-slow.mp3",
+            "text": "recipe",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈɛsᵻpˌiː"
+        },
+        {
+            "file": "public/wordaudio/B2U35-9-natural.mp3",
+            "text": "ingredient",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪŋɡɹˈiːdiənt"
+        },
+        {
+            "file": "public/wordaudio/B2U35-9-slow.mp3",
+            "text": "ingredient",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪŋɡɹˈiːdiənt"
+        },
+        {
+            "file": "public/wordaudio/B2U35-10-natural.mp3",
+            "text": "sufficient",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "səfˈɪʃənt"
+        },
+        {
+            "file": "public/wordaudio/B2U35-10-slow.mp3",
+            "text": "sufficient",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "səfˈɪʃənt"
+        },
+        {
+            "file": "public/wordaudio/B2U35-11-natural.mp3",
+            "text": "insufficient",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɪnsəfˈɪʃənt"
+        },
+        {
+            "file": "public/wordaudio/B2U35-11-slow.mp3",
+            "text": "insufficient",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɪnsəfˈɪʃənt"
+        },
+        {
+            "file": "public/wordaudio/B2U35-12-natural.mp3",
+            "text": "abundance",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɐbˈʌndəns"
+        },
+        {
+            "file": "public/wordaudio/B2U35-12-slow.mp3",
+            "text": "abundance",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɐbˈʌndəns"
+        },
+        {
+            "file": "public/wordaudio/B2U35-13-natural.mp3",
+            "text": "rough",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹˈʌf"
+        },
+        {
+            "file": "public/wordaudio/B2U35-13-slow.mp3",
+            "text": "rough",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹˈʌf"
+        },
+        {
+            "file": "public/wordaudio/B2U35-14-natural.mp3",
+            "text": "make up",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˌeɪk ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U35-14-slow.mp3",
+            "text": "make up",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˌeɪk ˈʌp"
+        },
+        {
+            "file": "public/wordaudio/B2U35-15-natural.mp3",
+            "text": "chop",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tʃˈɑːp"
+        },
+        {
+            "file": "public/wordaudio/B2U35-15-slow.mp3",
+            "text": "chop",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tʃˈɑːp"
+        },
+        {
+            "file": "public/wordaudio/B2U35-16-natural.mp3",
+            "text": "peel",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "pˈiːl"
+        },
+        {
+            "file": "public/wordaudio/B2U35-16-slow.mp3",
+            "text": "peel",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "pˈiːl"
+        },
+        {
+            "file": "public/wordaudio/B2U35-17-natural.mp3",
+            "text": "stir",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈɜːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-17-slow.mp3",
+            "text": "stir",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈɜːɹ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-18-natural.mp3",
+            "text": "mixture",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈɪkstʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-18-slow.mp3",
+            "text": "mixture",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈɪkstʃɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-19-natural.mp3",
+            "text": "mash",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "mˈæʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-19-slow.mp3",
+            "text": "mash",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "mˈæʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-20-natural.mp3",
+            "text": "squeeze",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "skwˈiːz"
+        },
+        {
+            "file": "public/wordaudio/B2U35-20-slow.mp3",
+            "text": "squeeze",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "skwˈiːz"
+        },
+        {
+            "file": "public/wordaudio/B2U35-21-natural.mp3",
+            "text": "stew",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "stˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U35-21-slow.mp3",
+            "text": "stew",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "stˈuː"
+        },
+        {
+            "file": "public/wordaudio/B2U35-22-natural.mp3",
+            "text": "tablecloth",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈeɪbəlklˌɔθ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-22-slow.mp3",
+            "text": "tablecloth",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈeɪbəlklˌɔθ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-23-natural.mp3",
+            "text": "compliment",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "kˈɑːmplɪmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U35-23-slow.mp3",
+            "text": "compliment",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "kˈɑːmplɪmənt"
+        },
+        {
+            "file": "public/wordaudio/B2U35-24-natural.mp3",
+            "text": "disgusting",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪsɡˈʌstɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-24-slow.mp3",
+            "text": "disgusting",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪsɡˈʌstɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-25-natural.mp3",
+            "text": "tasty",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "tˈeɪsti"
+        },
+        {
+            "file": "public/wordaudio/B2U35-25-slow.mp3",
+            "text": "tasty",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "tˈeɪsti"
+        },
+        {
+            "file": "public/wordaudio/B2U35-26-natural.mp3",
+            "text": "salty",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈɔlti"
+        },
+        {
+            "file": "public/wordaudio/B2U35-26-slow.mp3",
+            "text": "salty",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈɔlti"
+        },
+        {
+            "file": "public/wordaudio/B2U35-27-natural.mp3",
+            "text": "sour",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "sˈaʊɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-27-slow.mp3",
+            "text": "sour",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "sˈaʊɚ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-28-natural.mp3",
+            "text": "bin",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U35-28-slow.mp3",
+            "text": "bin",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈɪn"
+        },
+        {
+            "file": "public/wordaudio/B2U35-29-natural.mp3",
+            "text": "recycling",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "ɹᵻsˈaɪklɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-29-slow.mp3",
+            "text": "recycling",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "ɹᵻsˈaɪklɪŋ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-30-natural.mp3",
+            "text": "disposal",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dɪspˈoʊzəl"
+        },
+        {
+            "file": "public/wordaudio/B2U35-30-slow.mp3",
+            "text": "disposal",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dɪspˈoʊzəl"
+        },
+        {
+            "file": "public/wordaudio/B2U35-31-natural.mp3",
+            "text": "loaf",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "lˈoʊf"
+        },
+        {
+            "file": "public/wordaudio/B2U35-31-slow.mp3",
+            "text": "loaf",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "lˈoʊf"
+        },
+        {
+            "file": "public/wordaudio/B2U35-32-natural.mp3",
+            "text": "bunch",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "bˈʌntʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-32-slow.mp3",
+            "text": "bunch",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "bˈʌntʃ"
+        },
+        {
+            "file": "public/wordaudio/B2U35-33-natural.mp3",
+            "text": "dozen",
+            "voice": "af_heart",
+            "speed": "natural",
+            "phonemes": "dˈʌzən"
+        },
+        {
+            "file": "public/wordaudio/B2U35-33-slow.mp3",
+            "text": "dozen",
+            "voice": "af_heart",
+            "speed": "slow",
+            "phonemes": "dˈʌzən"
+        }
+    ],
+    "gloss_clips": [],
+    "sentence_clips": [
+        {
+            "file": "public/wordaudio/B2U35S-1-sentence.mp3",
+            "text": "Hospitality here means a chair, a plate and no questions about the money.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-2-sentence.mp3",
+            "text": "It is a courtesy to say what is in the dish before anyone tastes it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-3-sentence.mp3",
+            "text": "Nobody had an appetite by the time the oven was fixed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-4-sentence.mp3",
+            "text": "Assign one person to the oven and one to the door.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-5-sentence.mp3",
+            "text": "My assignment was the salad and I have not started it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-6-sentence.mp3",
+            "text": "His contribution was a bag of ice and an apology.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-7-sentence.mp3",
+            "text": "We get together twice a year, and both times we cook for twelve.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-8-sentence.mp3",
+            "text": "The recipe says four, and there are nine of us.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-9-sentence.mp3",
+            "text": "Every ingredient is on the list except the one that matters.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-10-sentence.mp3",
+            "text": "Two kilos is sufficient for nine people and one neighbour.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-11-sentence.mp3",
+            "text": "The rice was insufficient and the salad was not.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-12-sentence.mp3",
+            "text": "There was an abundance of bread and no way to keep it.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-13-sentence.mp3",
+            "text": "Give me a rough number of guests before Friday.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-14-sentence.mp3",
+            "text": "Make up the list from the recipes and not from memory.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-15-sentence.mp3",
+            "text": "Chop the onions first and the crying will not be noticed.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-16-sentence.mp3",
+            "text": "The guest who arrives early is given the potatoes to peel.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-17-sentence.mp3",
+            "text": "Stir it every two minutes and it will not catch.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-18-sentence.mp3",
+            "text": "The mixture looked wrong and tasted right.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-19-sentence.mp3",
+            "text": "Mash the potatoes while they are still hot.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-20-sentence.mp3",
+            "text": "Squeeze two lemons and stop before the third.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-21-sentence.mp3",
+            "text": "A stew is the only dish that forgives a late guest.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-22-sentence.mp3",
+            "text": "Nobody brought the tablecloth, so the table looked bare.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-23-sentence.mp3",
+            "text": "The compliment came before the first mouthful, which tells you nothing.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-24-sentence.mp3",
+            "text": "One of them found the stew disgusting and said so to the wrong person.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-25-sentence.mp3",
+            "text": "It was tasty enough that the second helping was already gone.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-26-sentence.mp3",
+            "text": "The sauce went salty and nobody wanted to say it first.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-27-sentence.mp3",
+            "text": "The milk was sour and the tea was already poured.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-28-sentence.mp3",
+            "text": "Put the peel in the bin and the kitchen stays a kitchen.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-29-sentence.mp3",
+            "text": "The recycling was fuller than the fridge by midnight.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-30-sentence.mp3",
+            "text": "Decide the disposal of the rest before you cook for twelve.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-31-sentence.mp3",
+            "text": "One loaf was enough for the first hour.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-32-sentence.mp3",
+            "text": "A bunch of parsley costs less than the taxi home.",
+            "voice": "af_heart"
+        },
+        {
+            "file": "public/wordaudio/B2U35S-33-sentence.mp3",
+            "text": "A dozen eggs is a meal for eight and a mistake for four.",
+            "voice": "af_heart"
+        }
+    ],
+    "dialogues": [],
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "slots": [
+        "natural",
+        "slow",
+        "sentence"
+    ]
 }

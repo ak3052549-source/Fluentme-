@@ -195,7 +195,7 @@ export const B2U15 = [
         "pos": "فعل",
         "sense": "shape metal by pouring it into a mould",
         "ex_en": "We cast the bracket in one piece, so it cannot come loose.",
-        "ex_ar": "نصبّ الحامل قطعة واحدة، فلا يمكن أن يفكّ.",
+        "ex_ar": "نصبّ الحامل قطعة واحدة، فلا يمكن أن ينفكّ.",
         "section": "B2U15S3",
         "src": "open-profile-selection"
     },
@@ -239,7 +239,7 @@ export const B2U15 = [
         "pos": "اسم",
         "sense": "the machine that makes a vehicle move",
         "ex_en": "The engine is fine; the problem is the mount under it.",
-        "ex_ar": "المحرّك سليم؛ المشكلة في القاعدة تحته.",
+        "ex_ar": "المحرّك سليم؛ المشكلة في الحامل تحته.",
         "section": "B2U15S4",
         "src": "open-profile-selection"
     },

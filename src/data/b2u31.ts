@@ -74,7 +74,7 @@ export const B2U31 = [
         "pos": "اسم",
         "sense": "the practice of holding a position and breathing",
         "ex_en": "Yoga is the only class where the quiet minute is part of the exercise.",
-        "ex_ar": "اليوغا الصف الوحيد الذي تكون فيه الدقيقة الصامتة جزءًا من التمرين.",
+        "ex_ar": "اليوغا هي الصف الوحيد الذي تكون فيه الدقيقة الصامتة جزءًا من التمرين.",
         "section": "B2U31S1",
         "src": "open-profile-selection"
     },

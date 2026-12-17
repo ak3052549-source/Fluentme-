@@ -349,7 +349,7 @@ export const B2U16 = [
         "pos": "اسم",
         "sense": "help given to someone who needs it",
         "ex_en": "A customer who needs assistance gets the help page first and a person second.",
-        "ex_ar": "خط المساعدة الأول صفحة، والثاني شخص.",
+        "ex_ar": "المساعدة تبدأ بصفحة، ثم بشخص.",
         "section": "B2U16S5",
         "src": "open-profile-selection"
     },

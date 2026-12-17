@@ -8,7 +8,7 @@ export const B2U36 = [
         "pos": "اسم",
         "sense": "a thing that can cause harm",
         "ex_en": "The chip pan is the hazard nobody writes about until it is one.",
-        "ex_ar": "مقلاة الزيت هي مصدر الخطر الذي لا يكتب عنه أحد قبل أن يصبح كذلك.",
+        "ex_ar": "مقلاة القلي هي مصدر الخطر الذي لا يكتب عنه أحد قبل أن يصبح كذلك.",
         "section": "B2U36S1",
         "src": "open-profile-selection"
     },

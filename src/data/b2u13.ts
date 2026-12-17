@@ -228,7 +228,7 @@ export const B2U13 = [
         "pos": "اسم",
         "sense": "an official check of the place",
         "ex_en": "The inspection found one socket and no window in the back room.",
-        "ex_ar": "وجد التفتيش مقبسًا واحدًا ولا نافذة في الغرفة الخلفية.",
+        "ex_ar": "وجد التفتيش مقبسًا واحدًا ولم يجد نافذة في الغرفة الخلفية.",
         "section": "B2U13S3",
         "src": "open-profile-selection"
     },

@@ -28,7 +28,7 @@ export const B2U27_DIALOGUES = [
             {
                 "who": "B",
                 "en": "There is no laugh. There is a beat, and you are filling it with a step.",
-                "ar": "لا ضحك. هناك وقفة، وأنت تملئينها بخطوة."
+                "ar": "لا ضحك. هناك وقفة، وأنت تملأينها بخطوة."
             },
             {
                 "who": "A",

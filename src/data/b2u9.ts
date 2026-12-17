@@ -151,7 +151,7 @@ export const B2U9 = [
         "pos": "اسم",
         "sense": "a written list of what happened and when",
         "ex_en": "The delivery log is the only place the times are correct.",
-        "ex_ar": "دفتر تسجيل التسليمات هو المكان الوحيد الذي تصحّ فيه الأوقات.",
+        "ex_ar": "دفتر التسليمات هو المكان الوحيد الذي تصحّ فيه الأوقات.",
         "section": "B2U9S2",
         "src": "open-profile-selection"
     },

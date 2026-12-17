@@ -270,7 +270,7 @@ export const B2U21_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The impression is not a sentence in the article, and I am not convinced by it.",
-                "ar": "الانطباع ليس جملة في المقال، وأنا غير مقتنع به."
+                "ar": "الانطباع ليس جملة في المقال، وأنا غير مقتنعة به."
             },
             {
                 "who": "B",

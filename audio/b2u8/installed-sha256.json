@@ -399,22 +399,22 @@
   "text": "the word is grant"
  },
  "B2U8-27-natural.mp3": {
-  "bytes": 13000,
-  "key": "bade3a6e64dc2267434a4147824a08c2",
-  "sha256": "4a786147015a4221d24a5fb04542b5bd013d9765ba702c36a638057998bc9beb",
+  "bytes": 13418,
+  "key": "c0ad12657fb7c35c9661b187e717c084",
+  "sha256": "e716d140504c80a129b78399a8cad8fb12d9dd20fc90aeca269c389aabe7e2a2",
   "slot": "natural",
   "text": "permit"
  },
  "B2U8-27-slow.mp3": {
-  "bytes": 17598,
-  "key": "9734b40b841e5e2581d4fd0d30075a4b",
-  "sha256": "68831c6f6f60ab1abcd72eeebfe0c1895926aaf325cd9192f68b83e4a9a2d7fa",
+  "bytes": 18016,
+  "key": "1a5673d345f1546ed0111f858f5b0a68",
+  "sha256": "07cf00a63f70f61d1383a6cb0d37b7d241348eebc21147582bc44d55b42db703",
   "slot": "slow",
   "text": "permit"
  },
  "B2U8-27.carrier.wav": {
   "bytes": 0,
-  "key": "1b048ed404bd8b67ea02605438d7b689",
+  "key": "f1e92890cf2f877642e0ceb5b31d68e2",
   "sha256": "carrier",
   "slot": "carrier",
   "text": "the word is permit"

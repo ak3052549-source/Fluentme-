@@ -202,14 +202,14 @@
             "text": "object",
             "voice": "af_heart",
             "speed": "natural",
-            "phonemes": "ˈɑːbdʒɛkt"
+            "phonemes": "ɑːbdʒˈɛkt"
         },
         {
             "file": "public/wordaudio/B2U11-15-slow.mp3",
             "text": "object",
             "voice": "af_heart",
             "speed": "slow",
-            "phonemes": "ˈɑːbdʒɛkt"
+            "phonemes": "ɑːbdʒˈɛkt"
         },
         {
             "file": "public/wordaudio/B2U11-16-natural.mp3",

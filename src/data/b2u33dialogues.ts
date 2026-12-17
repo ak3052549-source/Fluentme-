@@ -141,7 +141,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Then we open the second hall even if the heating is off, and we call it a refuge for the night.",
-                "ar": "إذن نفتح القاعة الثانية ولو كانت التدفئة مطفأة، ونسمّيها ملاذًا لليلة."
+                "ar": "إذن نفتح القاعة الثانية ولو كانت التدفئة مطفأة، ونسمّيها مأوى لليلة."
             },
             {
                 "who": "B",
@@ -191,7 +191,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "It is a promise the shelter can keep, and the shelter is us tonight.",
-                "ar": "هذا وعد يستطيع الملجأ الوفاء به، والملاذ نحن الليلة."
+                "ar": "هذا وعد يستطيع المأوى الوفاء به، والمأوى نحن الليلة."
             },
             {
                 "who": "B",
@@ -201,7 +201,7 @@ export const B2U33_DIALOGUES = [
             {
                 "who": "A",
                 "en": "That is the real emergency. One illness in a room of fifty becomes nine by Sunday, and that is how a shelter becomes a disaster.",
-                "ar": "هذا هو الطارئ الحقيقي. مرض واحد في غرفة فيها خمسون يصير تسعة بحلول الأحد، وهكذا يصير الملجأ كارثة."
+                "ar": "هذا هو الطارئ الحقيقي. مرض واحد في غرفة فيها خمسون يصير تسعة بحلول الأحد، وهكذا يصير المأوى كارثة."
             },
             {
                 "who": "B",

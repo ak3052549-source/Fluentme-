@@ -294,7 +294,7 @@ export const B2U20_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Page nineteen, under the weather, and the breakthrough in the north is on page one.",
-                "ar": "الصفحة التاسعة عشرة، تحت الطقس، والتقدّم الكبير في الشمال في الصفحة الأولى."
+                "ar": "الصفحة التاسعة عشرة، تحت الطقس، والتفشّي في الشمال في الصفحة الأولى."
             },
             {
                 "who": "A",

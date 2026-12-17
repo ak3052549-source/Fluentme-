@@ -160,7 +160,7 @@ export const B2U17_DIALOGUES = [
             {
                 "who": "C",
                 "en": "There is a paper for January. The regulation says every six months.",
-                "ar": "هناك ورقة لشهر يناير. والقاعدة تقول كل ستة أشهر."
+                "ar": "هناك ورقة لشهر يناير. واللائحة تقول كل ستة أشهر."
             },
             {
                 "who": "B",

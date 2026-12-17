@@ -228,7 +228,7 @@ export const B2U14 = [
         "pos": "اسم",
         "sense": "the place where you pay",
         "ex_en": "The checkout is one till, so the queue reaches the door on Fridays.",
-        "ex_ar": "الصندوق ماكينة واحدة، فيصل الطابور إلى الباب أيام الجمعة.",
+        "ex_ar": "في الصندوق ماكينة واحدة، فيصل الطابور إلى الباب أيام الجمعة.",
         "section": "B2U14S3",
         "src": "open-profile-selection"
     },

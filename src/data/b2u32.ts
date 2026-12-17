@@ -338,7 +338,7 @@ export const B2U32 = [
         "pos": "اسم",
         "sense": "the ability to say what someone else thinks and why",
         "ex_en": "Her understanding of the argument was better than mine.",
-        "ex_ar": "فهمها للحجّة كان أفضل من فهمي.",
+        "ex_ar": "تفهّمها للحجّة كان أفضل من تفهّمي.",
         "section": "B2U32S5",
         "src": "open-profile-selection"
     },

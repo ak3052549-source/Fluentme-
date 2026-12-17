@@ -12,12 +12,12 @@ export const B2U37_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Before you compare anything, read what each quote will decorate.",
-                "ar": "قبل أن تقارن أي شيء، اقرأ ما سيجدّده كل عرض."
+                "ar": "قبل أن تقارن أي شيء، قبل أن تقارن أي شيء، اقرأ ما سيدهنه كل عرض."
             },
             {
                 "who": "B",
                 "en": "The first will decorate two rooms and the second will decorate the hall as well.",
-                "ar": "الأول سيجدّد غرفتين والثاني سيجدّد المدخل أيضًا."
+                "ar": "الأول سيدهن غرفتين والثاني سيدهن المدخل أيضًا."
             },
             {
                 "who": "A",

@@ -85,7 +85,7 @@ export const B2U33 = [
         "pos": "اسم",
         "sense": "the safe place, and the word for having needed one",
         "ex_en": "A refuge is a building until you need one, and then it is a word you use carefully.",
-        "ex_ar": "الملاذ مبنى حتى تحتاجه، ثم يصبح كلمة تستخدمها بحذر.",
+        "ex_ar": "المأوى مبنى حتى تحتاجه، ثم يصبح كلمة تستخدمها بحذر.",
         "section": "B2U33S2",
         "src": "open-profile-selection"
     },

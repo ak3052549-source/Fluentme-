@@ -72,7 +72,7 @@ export const B2U32_DIALOGUES = [
             {
                 "who": "A",
                 "en": "I wish I had called you that night instead of writing it, and my pride is why I did not.",
-                "ar": "أتمنى لو اتصلت بك تلك الليلة بدلًا من كتابته، وكبريائي هو السبب في أنني لم أفعل."
+                "ar": "أتمنى لو اتصلت بك تلك الليلة بدلًا من كتابتها، وكبريائي هو السبب في أنني لم أفعل."
             },
             {
                 "who": "B",

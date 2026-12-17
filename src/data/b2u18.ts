@@ -162,7 +162,7 @@ export const B2U18 = [
         "pos": "اسم",
         "sense": "the machine that washes clothes",
         "ex_en": "The washing machine flooded the kitchen on its first wash.",
-        "ex_ar": "أغرقَت الغسالة المطبخ في أول غسلة.",
+        "ex_ar": "أغرقتِ الغسالة المطبخ في أول غسلة.",
         "section": "B2U18S3",
         "src": "open-profile-selection"
     },

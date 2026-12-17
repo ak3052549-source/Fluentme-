@@ -215,7 +215,7 @@ export const B2U15_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The filter. It was never changed, and the pump was working against dirt.",
-                "ar": "الفلتر. لم يُغيَّر قط، والمضخة كانت تعمل ضد الأوساخ."
+                "ar": "الفلتر. لم يُغيَّر قط، والفلتر لم يُغيَّر قط، والمضخة كانت تعمل في الأوساخ."
             },
             {
                 "who": "C",

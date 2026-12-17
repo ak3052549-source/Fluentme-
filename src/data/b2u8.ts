@@ -382,7 +382,7 @@ export const B2U8 = [
         "pos": "فعل مركب",
         "sense": "finish something, especially by summarising",
         "ex_en": "I will wrap up at nine and thank the volunteers.",
-        "ex_ar": "سأنهي في التاسعة وأشكر المتطوّعين.",
+        "ex_ar": "سأختتم في التاسعة وأشكر المتطوّعين.",
         "section": "B2U8S5",
         "src": "open-profile-selection"
     }

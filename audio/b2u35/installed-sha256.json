@@ -693,234 +693,234 @@
   "text": "the word is ingredient"
  },
  "B2U35S-1-sentence.mp3": {
-  "bytes": 71933,
-  "key": "a777962a378c5de454b6f1d7f6f71d08",
-  "sha256": "cab88b9a6d5b613d18a3fe5367a4983e7569d5909734820a96207c14015f9aa7",
+  "bytes": 71515,
+  "key": "65e9ca066e22fa6be6de6bfa16815672",
+  "sha256": "514b4b102ed9871668b8fffd44b1412bca86f572ea8308dc13b7b2bfe4a7689d",
   "slot": "sentence",
-  "text": "Hospitality here means a chair, a plate and no questions about the money"
+  "text": "Hospitality here means a chair, a plate and no questions about the money."
  },
  "B2U35S-10-sentence.mp3": {
-  "bytes": 54796,
-  "key": "f58f6d5d057347e136395a1a963e2796",
-  "sha256": "a6a108c8bf890d3cef1b75d1c454c7fac60e22b996e8371b78424160403fbf69",
+  "bytes": 56468,
+  "key": "ffe5ac0bec1a384e7eaf177ab6c8f9b4",
+  "sha256": "8b109b81184793be922281c1d2946b998cad36770a01e23e7dc0c689cd265bb4",
   "slot": "sentence",
-  "text": "Two kilos is sufficient for nine people and one neighbour"
+  "text": "Two kilos is sufficient for nine people and one neighbour."
  },
  "B2U35S-11-sentence.mp3": {
-  "bytes": 44765,
-  "key": "dd1a0455c068d69c3c66f9821c7f524e",
-  "sha256": "562387fa8599f2bb5f453054930837be2053588ccf70297feefd773ce1bfcc51",
+  "bytes": 46437,
+  "key": "c837257fa797812aa61afb233b6ba033",
+  "sha256": "f3e8923c171c9cdf1a621fbb0f092fa8d392c704a7544fa2e4a3db4efb68b01f",
   "slot": "sentence",
-  "text": "The rice was insufficient and the salad was not"
+  "text": "The rice was insufficient and the salad was not."
  },
  "B2U35S-12-sentence.mp3": {
-  "bytes": 46437,
-  "key": "e3c3bb1ed42a5d5d9844f3913282cbe7",
-  "sha256": "82b26dbe3c12bfede3b515ca60f7fb3616553f50271c07df7e6d043ebf382f7b",
+  "bytes": 47273,
+  "key": "05e7669fe2d3a18c974a1b86c3a6a4de",
+  "sha256": "4b84f34a80a93caf873864bcb1d4abead13ff95ca277e7ea558946d1c5d507de",
   "slot": "sentence",
-  "text": "There was an abundance of bread and no way to keep it"
+  "text": "There was an abundance of bread and no way to keep it."
  },
  "B2U35S-13-sentence.mp3": {
-  "bytes": 38078,
-  "key": "4470689b950598630ea9639f109d6962",
-  "sha256": "b66a21af52fa38c1d94d4c68741c22595def43af3c2e57364a3ea4dfe3cd564e",
+  "bytes": 39332,
+  "key": "45cb76483fc67afd2f4da29454fc1945",
+  "sha256": "167c573c6192718d8ed3d0ebdcd4ebba5c2447bfd59c8a61aa97c834ff57e823",
   "slot": "sentence",
-  "text": "Give me a rough number of guests before Friday"
+  "text": "Give me a rough number of guests before Friday."
  },
  "B2U35S-14-sentence.mp3": {
-  "bytes": 49363,
-  "key": "3ded4f93f6f3f8bbccee560f31b4d823",
-  "sha256": "955ec786c3e9a28f062ae3901c1e9f1e9c81db8a2e05dfd8c93b2a4d73c5c054",
+  "bytes": 48527,
+  "key": "cdee197d9211d3835f4d0d787b0bae5c",
+  "sha256": "32a7a0bd57c713e7807c28c23491e9805e3f2341b26b508eb988f2f91db8fe9d",
   "slot": "sentence",
-  "text": "Make up the list from the recipes and not from memory"
+  "text": "Make up the list from the recipes and not from memory."
  },
  "B2U35S-15-sentence.mp3": {
   "bytes": 51453,
-  "key": "f229542ee7d3e9bef242aff6cf83e6dd",
-  "sha256": "5cc43f128779295894b385bdbfd789f5faba1102351f0fe2ed727d6ad09c1a1c",
+  "key": "e730dc97a79cdbb62ab13078c753295e",
+  "sha256": "cb8f03f9688d3714c6287f26168de3b6c39fb2c383024e5792acfbc2501d6657",
   "slot": "sentence",
-  "text": "Chop the onions first and the crying will not be noticed"
+  "text": "Chop the onions first and the crying will not be noticed."
  },
  "B2U35S-16-sentence.mp3": {
-  "bytes": 53542,
-  "key": "2becbc067db590dc80739195df345530",
-  "sha256": "0dacf39e85857d505ee84b44578c97b400228665360a8dc31f866dd4cd26c71d",
+  "bytes": 54796,
+  "key": "e96f10ec7f2bb2ca36bfd3e4911f8d21",
+  "sha256": "1b766bab4baffeea0a7f053a0227d97e7e2bc9f3c327b0f821d6a268cc13b523",
   "slot": "sentence",
-  "text": "The guest who arrives early is given the potatoes to peel"
+  "text": "The guest who arrives early is given the potatoes to peel."
  },
  "B2U35S-17-sentence.mp3": {
-  "bytes": 39332,
-  "key": "637011e55069ce588267ad2dff3016a4",
-  "sha256": "c43a9ae55425ff364052364cf3eb2fad21a5916e5e69dd677809e94166d7e76b",
+  "bytes": 40586,
+  "key": "5b9b2efbf54358abe47528524d55e72e",
+  "sha256": "b1a3c56e31ada3af37705fcb6d81a3b839d139453c5740a6012c2c85f1172cee",
   "slot": "sentence",
-  "text": "Stir it every two minutes and it will not catch"
+  "text": "Stir it every two minutes and it will not catch."
  },
  "B2U35S-18-sentence.mp3": {
-  "bytes": 33480,
-  "key": "e6204f4b081aeea0b288a66ce9b3149e",
-  "sha256": "0e9a1ec2e8cdc5f041992065d0e4fc8a122bb8266f56ac499c5f02e3f9a0c328",
+  "bytes": 34316,
+  "key": "f3fa52dafe75139e4f8dc56c52e69b3e",
+  "sha256": "7656e2d77af1ccdc17980ff726222a28aafd1bf5dde39b46772278aa0013467c",
   "slot": "sentence",
-  "text": "The mixture looked wrong and tasted right"
+  "text": "The mixture looked wrong and tasted right."
  },
  "B2U35S-19-sentence.mp3": {
-  "bytes": 38496,
-  "key": "14877e3f3929adc29492182be320da26",
-  "sha256": "78d91cfa9e1b325e6c929ea75a019302065c137ee28ca4137746430c7326f855",
+  "bytes": 40168,
+  "key": "6f4feacc60e46de4b3d222878d09fbcf",
+  "sha256": "7570d49e1222e8e3b4b2e7860bc6f39ab1d54cb4335c6fa9138141fd95846779",
   "slot": "sentence",
-  "text": "Mash the potatoes while they are still hot"
+  "text": "Mash the potatoes while they are still hot."
  },
  "B2U35S-2-sentence.mp3": {
-  "bytes": 61484,
-  "key": "4b062f1520ab28dffed2627b985e2bef",
-  "sha256": "10e78a5ea7addced23eebdab7b5a36e88f97423e7c37df23e4b0014ca79dc658",
+  "bytes": 59812,
+  "key": "5f686121296188bce5ed3c25ee4332a2",
+  "sha256": "e3abe88d57f82e1655a01f74541e8e3d98ab5291d03076ef5d34e36d79fe8fed",
   "slot": "sentence",
-  "text": "It is a courtesy to say what is in the dish before anyone tastes it"
+  "text": "It is a courtesy to say what is in the dish before anyone tastes it."
  },
  "B2U35S-20-sentence.mp3": {
-  "bytes": 40168,
-  "key": "7beedc4a080ff4e84fa1bb9f3da52d06",
-  "sha256": "51e69a7c113ce27e2998c3e3720f0a89f225b61fb85d05bc4217836cd1248600",
+  "bytes": 41004,
+  "key": "a5f4ebb86c1ef4557e273547d6ddeee5",
+  "sha256": "9b4b2cb6efc0f02c6eaceea2ca25ae6b760ad1556754c4451505dc64278165d8",
   "slot": "sentence",
-  "text": "Squeeze two lemons and stop before the third"
+  "text": "Squeeze two lemons and stop before the third."
  },
  "B2U35S-21-sentence.mp3": {
   "bytes": 47691,
-  "key": "af9ed35d012f68afdd4f1f3d750b214d",
-  "sha256": "41e2241b483d123e2527d31af9f8016e8a3f8f2ab41e4e1e740e7ca5709aa630",
+  "key": "5bca74d203b0952db4340789f9107865",
+  "sha256": "82de87172a6b5817b5d501842c70f92dd9af8dfdf6072bf58f62e53b7b2682f9",
   "slot": "sentence",
-  "text": "A stew is the only dish that forgives a late guest"
+  "text": "A stew is the only dish that forgives a late guest."
  },
  "B2U35S-22-sentence.mp3": {
-  "bytes": 48527,
-  "key": "222455c8839947128936970dc37d4d57",
-  "sha256": "916d50cedc5141f12eec2228a0cb96b7dcf039300ee95b96f93e3198261b37f5",
+  "bytes": 49363,
+  "key": "4cca9f0b7240067dfec0fd3bb12013ee",
+  "sha256": "84dfd91d35d410b80f3f452710353bd12e8ad1547f5986196399aa87219619ca",
   "slot": "sentence",
-  "text": "Nobody brought the tablecloth, so the table looked bare"
+  "text": "Nobody brought the tablecloth, so the table looked bare."
  },
  "B2U35S-23-sentence.mp3": {
   "bytes": 56468,
-  "key": "378f5374fbf3ccdf281262651b8d92e8",
-  "sha256": "1cd453aeb312f7bc394dd00c7ba7712e7aed84b51eb162e9cf43df73ff1ef7d1",
+  "key": "5376efe0ac415ea8415739d2144e728a",
+  "sha256": "08a8db584bbab5a7fad68a151878a455230a30051c7f4e4e559dcbf67a18dd74",
   "slot": "sentence",
-  "text": "The compliment came before the first mouthful, which tells you nothing"
+  "text": "The compliment came before the first mouthful, which tells you nothing."
  },
  "B2U35S-24-sentence.mp3": {
-  "bytes": 60648,
-  "key": "c8437af3469c7ddf2a15f1c7cbee2afa",
-  "sha256": "aedf47a55fcfc0b1273ded8bf6978adb1173e791931cbf53933c9b97d05dc42c",
+  "bytes": 61066,
+  "key": "09f63cd44431284cc25d0cf7283222b7",
+  "sha256": "b4b245ad6c90ccddf3f30c780049b10f8b5ec8b91139c7a5135850522c7118cb",
   "slot": "sentence",
-  "text": "One of them found the stew disgusting and said so to the wrong person"
+  "text": "One of them found the stew disgusting and said so to the wrong person."
  },
  "B2U35S-25-sentence.mp3": {
-  "bytes": 52706,
-  "key": "6486e92463f335e1568823e33c3f1901",
-  "sha256": "e6e09aeb4d40ed96c9e0e4598d15a5d4f53867e233627b2d13659f358d49b125",
+  "bytes": 53124,
+  "key": "697b44e6dd50b3c63ff861515ed24f3b",
+  "sha256": "e983a92632044460a33693fb81a216b324010fd58824e39a1ae202393007b8fa",
   "slot": "sentence",
-  "text": "It was tasty enough that the second helping was already gone"
+  "text": "It was tasty enough that the second helping was already gone."
  },
  "B2U35S-26-sentence.mp3": {
   "bytes": 53124,
-  "key": "9c77889c98164a4bd2f8ea9353cfdabd",
-  "sha256": "5ce735c5c7f01838d98c8b5f46fb0158d433c422fdd03c6fbc5c746ddb3b3526",
+  "key": "92cf893b55f177fd9b841076bd7ce680",
+  "sha256": "3f6da0a498b6b012c197bc1d99efba01ed0fb0a6972861725b5a44ad1afae3db",
   "slot": "sentence",
-  "text": "The sauce went salty and nobody wanted to say it first"
+  "text": "The sauce went salty and nobody wanted to say it first."
  },
  "B2U35S-27-sentence.mp3": {
-  "bytes": 41839,
-  "key": "d54e7cebb2557add5dde9c4e082509c5",
-  "sha256": "6220f1cdf90777ffe28764683ce7432339a49be675f4c07f3ab1e8f45ff7dcc9",
+  "bytes": 42257,
+  "key": "882e9b3bd4a2de84098d2719f54062e5",
+  "sha256": "7170a7a5218a8e86b2ba132991fcc385ee3ab3db7f4474f6e65b43b910523e45",
   "slot": "sentence",
-  "text": "The milk was sour and the tea was already poured"
+  "text": "The milk was sour and the tea was already poured."
  },
  "B2U35S-28-sentence.mp3": {
-  "bytes": 46855,
-  "key": "b0df4d7bd96346763cfee0ff2b12586b",
-  "sha256": "1a2d78541ddd3f1194bda12320d57a586ac3acd6035abc3e545b8dd12c03512a",
+  "bytes": 47273,
+  "key": "2c32ff26e540c157e1b29eb5a72f6047",
+  "sha256": "bae9f0114d71e49bea9ddda977827feb600e921881634bbf41c9ec21db293a53",
   "slot": "sentence",
-  "text": "Put the peel in the bin and the kitchen stays a kitchen"
+  "text": "Put the peel in the bin and the kitchen stays a kitchen."
  },
  "B2U35S-29-sentence.mp3": {
   "bytes": 43929,
-  "key": "8138f7aa2b0a7f125a11626674436215",
-  "sha256": "fe5160c0faf4e91b81fb6526660875a4cd0598761e7e9fcaffc8ad45e1c1e70b",
+  "key": "5f488aca59adcee5fad01e3fe9c50a7f",
+  "sha256": "390b2b679a1ca7ebffcea6616368492bb719e150537705a1b8497083e6a63664",
   "slot": "sentence",
-  "text": "The recycling was fuller than the fridge by midnight"
+  "text": "The recycling was fuller than the fridge by midnight."
  },
  "B2U35S-3-sentence.mp3": {
-  "bytes": 52288,
-  "key": "db51d99a155001e90d89909082f83833",
-  "sha256": "3dd7552c60aa6cc088a7b1bc7b3ca8c4de1422bc085fd9c98c640e46057a235e",
+  "bytes": 53124,
+  "key": "4c4425b9d62aabac7fd98e75f3e1e180",
+  "sha256": "3de7c1cdc7103d29d8cb03a9a402159835b20c359732dddea98745c488177ead",
   "slot": "sentence",
-  "text": "Nobody had an appetite by the time the oven was fixed"
+  "text": "Nobody had an appetite by the time the oven was fixed."
  },
  "B2U35S-30-sentence.mp3": {
-  "bytes": 51453,
-  "key": "cde14019a1de21a705af99833bbe8499",
-  "sha256": "501c5b4cce43decfcbc887c735cc339527b4422f8d7039b9c3102a795ba02c02",
+  "bytes": 51871,
+  "key": "607d698d64b6c0999ba53d6d0b30237b",
+  "sha256": "cb085db800ff1eaf2516674eecdad27ff9586e7fc9afa9574ebbba6339d654ac",
   "slot": "sentence",
-  "text": "Decide the disposal of the rest before you cook for twelve"
+  "text": "Decide the disposal of the rest before you cook for twelve."
  },
  "B2U35S-31-sentence.mp3": {
-  "bytes": 33062,
-  "key": "af1a1b5b78b5828139f1561bb6c56e41",
-  "sha256": "138977f0a1c29976680de11ee1eb9f7318409d645c6cd48f3eab2683df84dd79",
+  "bytes": 32644,
+  "key": "cf51d058325a2186b0f56610e50b72ed",
+  "sha256": "2b3d6b49ba420ccbd06728e5172a606f50bc21589439cdf7ac70548abb05e097",
   "slot": "sentence",
-  "text": "One loaf was enough for the first hour"
+  "text": "One loaf was enough for the first hour."
  },
  "B2U35S-32-sentence.mp3": {
-  "bytes": 43929,
-  "key": "1eccb6b69ac35ba260db5219a58c5601",
-  "sha256": "44a1191032d4914b7cf8b3ce26d55fa484122ae0d7ccd6e4dba588e2678dad45",
+  "bytes": 45601,
+  "key": "081e4012c6c5844fb2f8c22745e3c787",
+  "sha256": "ca3a6482598f28903c0cb49132f15af14a5aa2f09d6dc1b730125d025f2b860a",
   "slot": "sentence",
-  "text": "A bunch of parsley costs less than the taxi home"
+  "text": "A bunch of parsley costs less than the taxi home."
  },
  "B2U35S-33-sentence.mp3": {
   "bytes": 53542,
-  "key": "660ecce9a5cef3633aa408f72e6937f1",
-  "sha256": "f6809a3d83a9fd0e94002914627044f54ebc481199e60f09d5cee97ba2a2f509",
+  "key": "b6fa73f98db160bb06d1ff8e8b2bba29",
+  "sha256": "d78ba35e888384ef83c4dfdd1b4b0908ed9f5f608ea920fbb263f062fdd7e4da",
   "slot": "sentence",
-  "text": "A dozen eggs is a meal for eight and a mistake for four"
+  "text": "A dozen eggs is a meal for eight and a mistake for four."
  },
  "B2U35S-4-sentence.mp3": {
-  "bytes": 45601,
-  "key": "8adf3d41db18d5af2427f985a9aa128b",
-  "sha256": "bcbbb1325914b7a44e81fd4257f78abb4342f805083982ceb5932cc7597ee11a",
+  "bytes": 48109,
+  "key": "342f046a16224c7387c87f48f9984086",
+  "sha256": "4f6e87a18bc713125d998a42f2f2da57b1de240250423b4a20368d4e35f749e8",
   "slot": "sentence",
-  "text": "Assign one person to the oven and one to the door"
+  "text": "Assign one person to the oven and one to the door."
  },
  "B2U35S-5-sentence.mp3": {
-  "bytes": 48109,
-  "key": "3cc2d67ea717d742e7b21d7c830c0a4c",
-  "sha256": "9919762d4c129788238982683ae4972a07aae64c4ba8082f6f8e2bc5e03b2e56",
+  "bytes": 48945,
+  "key": "1c774d9ee3c27fdb08f4a5d1156c3edd",
+  "sha256": "98ad452fbdb0b0cc05e6ed42df9d2428f419ca8f9153f17cb70ed6c99ce9931b",
   "slot": "sentence",
-  "text": "My assignment was the salad and I have not started it"
+  "text": "My assignment was the salad and I have not started it."
  },
  "B2U35S-6-sentence.mp3": {
-  "bytes": 50617,
-  "key": "184622a7f1fbd514066636b213c29bf2",
-  "sha256": "4c0302816451994a94ad640e3a29a3a95d69f7d4b20776439f96425f38bad92b",
+  "bytes": 51035,
+  "key": "32d21b7f216e1a51dfa8d90f64c8ccda",
+  "sha256": "5d7dab3f02dcc5969f138cfac2082758c8e857194fa64752686226261bc18c12",
   "slot": "sentence",
-  "text": "His contribution was a bag of ice and an apology"
+  "text": "His contribution was a bag of ice and an apology."
  },
  "B2U35S-7-sentence.mp3": {
-  "bytes": 54796,
-  "key": "6317a4a9a86d494ec43b8e7e92ade369",
-  "sha256": "0af44cc74ff3575aedddd63f04b32335aebbb3989b6c309e26a2e2021882767b",
+  "bytes": 56886,
+  "key": "9885280babfd8ddc0521cb3c1ec09169",
+  "sha256": "9da68bc8c5c55b693fd3f536a05b55f853fc8c8eee5a6f199e92f749d31f4462",
   "slot": "sentence",
-  "text": "We get together twice a year, and both times we cook for twelve"
+  "text": "We get together twice a year, and both times we cook for twelve."
  },
  "B2U35S-8-sentence.mp3": {
-  "bytes": 40586,
-  "key": "cee48bab2668a07f924b86ed67e03e1a",
-  "sha256": "13b56b0c3a7a1eae2399512c0a699cbe00cb7295fe5ef2f85b2bd21cac9f436d",
+  "bytes": 41004,
+  "key": "2cc8113149492e26705b072018c17276",
+  "sha256": "abb31d2e128217d64c33a53d799320aef0daaa552ca005b6e85d1f07c85274f7",
   "slot": "sentence",
-  "text": "The recipe says four, and there are nine of us"
+  "text": "The recipe says four, and there are nine of us."
  },
  "B2U35S-9-sentence.mp3": {
-  "bytes": 52288,
-  "key": "8bc15d1e277cd2a583d8723e9484b56b",
-  "sha256": "f9a4e9f39d53899ef8165d9494317a91d834be088cd66c4b360e854920572812",
+  "bytes": 54796,
+  "key": "e0572eb5154a752c1a72933d37a1499e",
+  "sha256": "977a17cc0692210ce5efdacfa920e8971726dd04c13d265015c6c68f8aed65a5",
   "slot": "sentence",
-  "text": "Every ingredient is on the list except the one that matters"
+  "text": "Every ingredient is on the list except the one that matters."
  }
 }

@@ -56,7 +56,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "B",
                 "en": "Everything useful is in the reserve.",
-                "ar": "كل شيء مفيد في المخزن المحجوز."
+                "ar": "كل شيء مفيد في قسم المحفوظات."
             },
             {
                 "who": "A",
@@ -264,7 +264,7 @@ export const B2U19_DIALOGUES = [
             {
                 "who": "A",
                 "en": "The report is dated and the figure has moved, and the second source is unreliable.",
-                "ar": "التقرير قديم الطراز والرقم تغيّر، والمصدر الثاني غير موثوق."
+                "ar": "التقرير متقادم والرقم تغيّر، والمصدر الثاني غير موثوق."
             },
             {
                 "who": "B",
