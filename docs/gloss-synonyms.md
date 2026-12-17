@@ -37,3 +37,5 @@ them, and no two headwords in a level now share an `ar` value except someone and
 
 Each change came with its gloss clip re-recorded, because a tile that shows one gloss and plays
 another is the fault this whole file exists to prevent.
+| bind | يُلزِم | يُلزم | compel keeps يُلزم (no choice), bind is يُلزِم (an obligation laid on someone); the haraka carries the difference the unit teaches |
+| bind | compel | يُلزِم against يُلزم | both glosses are one word once stripped; compel keeps يُلزم (no choice), bind is يُلزِم (an obligation laid on someone) |

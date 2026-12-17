@@ -84,8 +84,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then it is not a suspicion, it is a fact in the file.",
-                "ar": "إذن ليس شكًّا، بل واقعة في الملف."
+                "en": "Then it is not a suspicion but a fact in the file.",
+                "ar": "إذن الأمر ليس شكًّا، بل واقعة مثبتة في الملف."
             },
             {
                 "who": "A",
@@ -113,7 +113,7 @@ export const C1U12_DIALOGUES = [
         "id": "D250",
         "title_ar": "من يحمل الضرر",
         "title_en": "Who carries the harm",
-        "scene_ar": "باحثة ومسؤول في المجلس يحسبان من يحمل الضرر ومن يحمل المكسب، ومن عرف ماذا.",
+        "scene_ar": "باحثة ومسؤول في المجلس يحسبان على من يقع الضرر ومن يعود عليه النفع، ومن عرف ماذا.",
         "book_ref": "",
         "lines": [
             {
@@ -124,7 +124,7 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "B",
                 "en": "One member of the committee voted against her conscience.",
-                "ar": "صوّت عضو واحد في المجلس ضد ضميره."
+                "ar": "صوّتت عضوة في المجلس بما يخالف ما يمليه عليها ضميرها."
             },
             {
                 "who": "A",
@@ -153,8 +153,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the harm was carried by people who were never asked.",
-                "ar": "إذن حمل الضرر أشخاص لم يُسألوا قطّ."
+                "en": "Then the people who were never asked are the ones who were harmed.",
+                "ar": "إذن الذين لم يُسألوا قطّ هم الذين وقع عليهم الضرر."
             },
             {
                 "who": "A",
@@ -193,8 +193,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Then the sponsor is carrying the benefit and not the harm.",
-                "ar": "إذن الممول يحمل المكسب لا الضرر."
+                "en": "Then the sponsor gets the benefit and carries none of the harm.",
+                "ar": "إذن الممول يجني النفع ولا يقع عليه الضرر."
             },
             {
                 "who": "A",
@@ -242,8 +242,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "The team accomplished the first stage and stopped.",
-                "ar": "أنجز الفريق المرحلة الأولى وتوقف."
+                "en": "The team accomplished what the protocol asked for and stopped.",
+                "ar": "أنجز الفريق ما طلبه البروتوكول وتوقف."
             },
             {
                 "who": "A",
@@ -267,8 +267,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "A",
-                "en": "The harm was barely measured before the report was written.",
-                "ar": "لا يكاد الضرر يُقاس قبل أن يُكتب التقرير."
+                "en": "The second group was barely told what the trial was for.",
+                "ar": "بالكاد أُخبرت المجموعة الثانية بما كانت التجربة من أجله."
             },
             {
                 "who": "B",
@@ -278,7 +278,7 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Participants may opt out at any time.",
-                "ar": "يمكن للمشاركين الانسحاب في أي وقت."
+                "ar": "يمكن للمشاركين اختيار عدم المشاركة في أي وقت."
             },
             {
                 "who": "B",
@@ -288,12 +288,12 @@ export const C1U12_DIALOGUES = [
             {
                 "who": "A",
                 "en": "Two participants pulled out after the first interview.",
-                "ar": "ترك مشاركان المشاركة بعد المقابلة الأولى."
+                "ar": "انسحب مشاركان بعد المقابلة الأولى."
             },
             {
                 "who": "B",
                 "en": "And nobody asked them why.",
-                "ar": "ولم يسألهم أحد لماذا."
+                "ar": "ولم يسألهما أحد عن السبب."
             },
             {
                 "who": "A",
@@ -312,8 +312,8 @@ export const C1U12_DIALOGUES = [
             },
             {
                 "who": "B",
-                "en": "Exactly. Then it is where the promise should be.",
-                "ar": "بالضبط. إذن هي مكان الوعد."
+                "en": "Exactly. That is why the promise goes early, where it is read before they stop.",
+                "ar": "بالضبط. ولهذا يذهب الوعد مبكرًا، حيث يُقرأ قبل أن يتوقفوا."
             },
             {
                 "who": "A",

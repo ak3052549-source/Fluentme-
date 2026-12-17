@@ -4,11 +4,11 @@ export const C1U12 = [
         "id": "C1U12-1",
         "unit": "C1U12",
         "en": "autonomy",
-        "ar": "استقلالية",
+        "ar": "الحق في القرار",
         "pos": "اسم",
-        "sense": "the right to decide for yourself",
-        "ex_en": "The form promises the participants their autonomy.",
-        "ex_ar": "تعد الاستمارة المشاركين باستقلاليتهم.",
+        "sense": "the right to make your own decisions",
+        "ex_en": "The form respects the participants' autonomy.",
+        "ex_ar": "تحترم الاستمارة حق المشاركين في اتخاذ قرارهم بأنفسهم.",
         "section": "C1U12S1",
         "src": "c1-pool-selection"
     },
@@ -30,9 +30,9 @@ export const C1U12 = [
         "en": "experimental",
         "ar": "تجريبي",
         "pos": "صفة",
-        "sense": "based on a test",
+        "sense": "the group in a trial that receives the treatment being tested",
         "ex_en": "The experimental group was told less than the control group.",
-        "ex_ar": "أُخبرت المجموعة التجريبية أقل من المجموعة الضابطة.",
+        "ex_ar": "أُخبرت المجموعة التجريبية بأقل مما أُخبرت به المجموعة الضابطة.",
         "section": "C1U12S1",
         "src": "c1-pool-selection"
     },
@@ -40,7 +40,7 @@ export const C1U12 = [
         "id": "C1U12-4",
         "unit": "C1U12",
         "en": "deprive",
-        "ar": "يحرم",
+        "ar": "يحرم من",
         "pos": "فعل",
         "sense": "take something away from someone",
         "ex_en": "Nobody may be deprived of the usual treatment for a trial.",
@@ -64,11 +64,11 @@ export const C1U12 = [
         "id": "C1U12-6",
         "unit": "C1U12",
         "en": "documentation",
-        "ar": "توثيق",
+        "ar": "السجلات",
         "pos": "اسم",
         "sense": "the records that prove something",
         "ex_en": "The documentation promised to participants was never written.",
-        "ex_ar": "التوثيق الموعود للمشاركين لم يُكتب قطّ.",
+        "ex_ar": "السجلات الموعودة للمشاركين لم تُكتب قطّ.",
         "section": "C1U12S1",
         "src": "c1-pool-selection"
     },
@@ -90,7 +90,7 @@ export const C1U12 = [
         "en": "equality",
         "ar": "مساواة",
         "pos": "اسم",
-        "sense": "the state of being treated the same",
+        "sense": "equal status and rights",
         "ex_en": "Equality between the two groups was promised in the protocol.",
         "ex_ar": "وُعدت المساواة بين المجموعتين في البروتوكول.",
         "section": "C1U12S2",
@@ -104,7 +104,7 @@ export const C1U12 = [
         "pos": "اسم",
         "sense": "the sense of right and wrong",
         "ex_en": "One member of the committee voted against her conscience.",
-        "ex_ar": "صوّت عضو واحد في المجلس ضد ضميره.",
+        "ex_ar": "صوّتت عضوة في المجلس بما يخالف ما يمليه عليها ضميرها.",
         "section": "C1U12S2",
         "src": "c1-pool-selection"
     },
@@ -140,7 +140,7 @@ export const C1U12 = [
         "pos": "فعل",
         "sense": "organise parts so they work together",
         "ex_en": "Nobody coordinated the consent forms between the sites.",
-        "ex_ar": "لم ينسّق أحد الاستمارات بين المواقع.",
+        "ex_ar": "لم ينسّق أحد استمارات الموافقة بين المواقع.",
         "section": "C1U12S2",
         "src": "c1-pool-selection"
     },
@@ -148,11 +148,11 @@ export const C1U12 = [
         "id": "C1U12-13",
         "unit": "C1U12",
         "en": "distress",
-        "ar": "انقباض نفسي",
+        "ar": "ضيق نفسي شديد",
         "pos": "اسم",
         "sense": "great worry or pain",
         "ex_en": "The interview caused distress that nobody had expected.",
-        "ex_ar": "سبّبت المقابلة انقباضًا نفسيًا لم يتوقعه أحد.",
+        "ex_ar": "سبّبت المقابلة ضيقًا نفسيًا شديدًا لم يتوقعه أحد.",
         "section": "C1U12S2",
         "src": "c1-pool-selection"
     },
@@ -196,11 +196,11 @@ export const C1U12 = [
         "id": "C1U12-17",
         "unit": "C1U12",
         "en": "bind",
-        "ar": "يُقيّد",
+        "ar": "يُلزِم",
         "pos": "فعل",
         "sense": "place under an obligation",
         "ex_en": "The protocol binds the researcher and not the sponsor.",
-        "ex_ar": "يُقيّد البروتوكول الباحث لا الممول.",
+        "ex_ar": "يُلزِم البروتوكول الباحث لا الممول.",
         "section": "C1U12S3",
         "src": "c1-pool-selection"
     },
@@ -246,7 +246,7 @@ export const C1U12 = [
         "en": "abstract",
         "ar": "ملخّص البحث",
         "pos": "اسم",
-        "sense": "the short summary at the top of a paper",
+        "sense": "a summary that comes before the main text",
         "ex_en": "The abstract promised data that the paper never gives.",
         "ex_ar": "وعد ملخّص البحث ببيانات لا يعطيها البحث قطّ.",
         "section": "C1U12S3",
@@ -270,7 +270,7 @@ export const C1U12 = [
         "en": "attachment",
         "ar": "مرفق",
         "pos": "اسم",
-        "sense": "a file or document sent with another",
+        "sense": "a file sent with a message",
         "ex_en": "The consent form was an attachment nobody opened.",
         "ex_ar": "كانت استمارة الموافقة مرفقًا لم يفتحه أحد.",
         "section": "C1U12S4",
@@ -307,8 +307,8 @@ export const C1U12 = [
         "ar": "ينجز",
         "pos": "فعل",
         "sense": "complete something",
-        "ex_en": "The team accomplished the first stage and stopped.",
-        "ex_ar": "أنجز الفريق المرحلة الأولى وتوقف.",
+        "ex_en": "The team accomplished what the protocol asked for and stopped.",
+        "ex_ar": "أنجز الفريق ما طلبه البروتوكول وتوقف.",
         "section": "C1U12S4",
         "src": "c1-pool-selection"
     },
@@ -364,11 +364,11 @@ export const C1U12 = [
         "id": "C1U12-31",
         "unit": "C1U12",
         "en": "opt out",
-        "ar": "ينسحب",
+        "ar": "يختار عدم المشاركة",
         "pos": "فعل مركب",
         "sense": "choose not to take part",
         "ex_en": "Participants may opt out at any time.",
-        "ex_ar": "يمكن للمشاركين الانسحاب في أي وقت.",
+        "ex_ar": "يمكن للمشاركين اختيار عدم المشاركة في أي وقت.",
         "section": "C1U12S5",
         "src": "c1-pool-selection"
     },
@@ -388,11 +388,11 @@ export const C1U12 = [
         "id": "C1U12-33",
         "unit": "C1U12",
         "en": "pull out",
-        "ar": "يترك المشاركة",
+        "ar": "ينسحب بعد البدء",
         "pos": "فعل مركب",
         "sense": "stop taking part in something",
         "ex_en": "Two participants pulled out after the first interview.",
-        "ex_ar": "ترك مشاركان المشاركة بعد المقابلة الأولى.",
+        "ex_ar": "انسحب مشاركان بعد المقابلة الأولى.",
         "section": "C1U12S5",
         "src": "c1-pool-selection"
     },
@@ -403,8 +403,8 @@ export const C1U12 = [
         "ar": "لا يكاد",
         "pos": "ظرف",
         "sense": "only just",
-        "ex_en": "The harm was barely measured before the report was written.",
-        "ex_ar": "لا يكاد الضرر يُقاس قبل أن يُكتب التقرير.",
+        "ex_en": "The second group was barely told what the trial was for.",
+        "ex_ar": "بالكاد أُخبرت المجموعة الثانية بما كانت التجربة من أجله.",
         "section": "C1U12S5",
         "src": "c1-pool-selection"
     },
@@ -427,7 +427,7 @@ export const C1U12_UNIT = {
     "level": "C1",
     "title_ar": "مناقشة أخلاقيات البحث",
     "title_en": "Discussing research ethics",
-    "goal_ar": "تناقش أخلاقيات البحث: تقول من يحمل الضرر ومن يحمل المكسب، وتسمّي ما وُعد به المشاركون، وما يجب أن يُقال لهم الآن.",
+    "goal_ar": "تناقش أخلاقيات البحث: تقول من يقع عليه الضرر ومن يعود عليه النفع، وتسمّي ما وُعد به المشاركون، وما يجب أن يُقال لهم الآن.",
     "goal_en": "Discuss research ethics: say who carries the harm and who carries the benefit, name what participants were promised, and what they must be told now.",
     "vocab_ids": C1U12.map((w) => w.id),
     "sections": [
@@ -438,7 +438,7 @@ export const C1U12_UNIT = {
         },
         {
             "id": "C1U12S2",
-            "title_ar": "من يحمل الضرر",
+            "title_ar": "من يقع عليه الضرر",
             "vocab_ids": C1U12.filter((w) => w.section === "C1U12S2").map((w) => w.id)
         },
         {
@@ -466,7 +466,7 @@ export const C1U12_PATTERNS = [
         "title_ar": "ينسحب",
         "en": "Participants may opt out at any time.",
         "ar": "يمكن للمشاركين الانسحاب في أي وقت.",
-        "when_ar": "نستخدم opt out حين يختار شخص ألّا يشارك أو أن يتوقف عن المشاركة. الفعل لازم فلا يأخذ مفعولًا، ويأتي of قبل ما ينسحب منه: opt out of the trial.",
+        "when_ar": "نستخدم opt out حين يختار شخص ألّا يشارك أو أن يتوقف عن المشاركة. الفعل لازم فلا يأخذ مفعولًا، ويأتي of قبل ما ينسحب منه: opt out of the trial. ويمكن بناء الفعل للمجهول مع إبقاء of: the trial was opted out of.",
         "examples": [
             {
                 "en": "Participants may opt out at any time.",
@@ -486,9 +486,9 @@ export const C1U12_PATTERNS = [
                 "why_ar": "opt out of، لا opt out مع مفعول مباشر: opt out of the study"
             },
             {
-                "en": "The study was opted out by two families.",
+                "en": "Two families opted out the study.",
                 "ok": false,
-                "why_ar": "opt out لازم فلا يُبنى للمجهول: Two families opted out of the study"
+                "why_ar": "opt out of، لا opt out مع مفعول مباشر: opted out of the study"
             }
         ],
         "src": "added"

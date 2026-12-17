@@ -735,11 +735,11 @@
   "text": "the word is conscience"
  },
  "C1U12S-1-sentence.mp3": {
-  "bytes": 48109,
-  "key": "c388d9c0b1ecc8c73a97bbf750dec67c",
-  "sha256": "1ca50e7011c8383e2cc65d8d8d8130f71618e4bd66c8a1886c2ae99e16eef588",
+  "bytes": 41839,
+  "key": "da917c3e940081a2314e7c2478cda8b1",
+  "sha256": "9ce2f1101855580d8e4d0bdf7189a2f1478e1d3d88b1c66bf4b4b6a9351d4530",
   "slot": "sentence",
-  "text": "The form promises the participants their autonomy."
+  "text": "The form respects the participants' autonomy."
  },
  "C1U12S-10-sentence.mp3": {
   "bytes": 48109,
@@ -861,11 +861,11 @@
   "text": "The second site could not accommodate the whole group."
  },
  "C1U12S-26-sentence.mp3": {
-  "bytes": 40168,
-  "key": "318fa58a84334c2a4bcf788c81eb8883",
-  "sha256": "f76de2a5e066241aff06cbd6f8d7a2b76ccd0fe9a94db353d11ced0e0e6c4995",
+  "bytes": 51035,
+  "key": "5b808e7e12a8a2594c6c0f6af38ddf97",
+  "sha256": "db73be73786993eb2e793a75e12bd1b805ae831143d69ca4845aaf2105ba9962",
   "slot": "sentence",
-  "text": "The team accomplished the first stage and stopped."
+  "text": "The team accomplished what the protocol asked for and stopped."
  },
  "C1U12S-27-sentence.mp3": {
   "bytes": 46855,
@@ -924,11 +924,11 @@
   "text": "Two participants pulled out after the first interview."
  },
  "C1U12S-36-sentence.mp3": {
-  "bytes": 52288,
-  "key": "57e27152fc7785c7f524804ca6f7aef8",
-  "sha256": "f9c0790cdf2e7e4abe6c5ac2ffcd859713c4512ec94089f7ab737ce017e62a19",
+  "bytes": 52706,
+  "key": "fc8a63b8b55649e1815ab927f75e3049",
+  "sha256": "ecdc9c717915cc2bfcbbcc8ad932fd219b14cd5b0dd6d7fdc315b85418947048",
   "slot": "sentence",
-  "text": "The harm was barely measured before the report was written."
+  "text": "The second group was barely told what the trial was for."
  },
  "C1U12S-37-sentence.mp3": {
   "bytes": 47691,

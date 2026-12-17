@@ -13,7 +13,7 @@ export const LISTEN_QUESTIONS: Record<string, LQ[]> = {
     D250: [
         { q: "In Listening 2, who was told to remove two rows?", options: ["The analyst.", "The sponsor.", "The participant.", "The chair."], answer: 0, why: "\"The analyst was told to remove two rows.\"" },
         { q: "What caused distress nobody expected?", options: ["The interview.", "The samples.", "The abstract.", "The consent form."], answer: 0, why: "\"The interview caused distress that nobody had expected.\"" },
-        { q: "Who carries the benefit?", options: ["The sponsor.", "The second group.", "The committee.", "The analyst."], answer: 0, why: "\"Then the sponsor is carrying the benefit and not the harm.\"" },
+        { q: "Who carries the benefit?", options: ["The sponsor.", "The second group.", "The committee.", "The analyst."], answer: 0, why: "\"Then the sponsor gets the benefit and carries none of the harm.\"" },
     ],
     D251: [
         { q: "In Listening 3, where should the promise be written?", options: ["In the second paragraph.", "In the last paragraph.", "In the attachment.", "In the abstract."], answer: 0, why: "\"Then write the sentence in the second paragraph, not the last.\"" },

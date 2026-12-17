@@ -8,7 +8,7 @@ export const C1U12_GRAMMAR = [
         "guide_before_practice": true,
         "title_ar": "تحويل الجملة إلى اسم: التسمية بدل الشرح",
         "title_en": "Nominalisation of clauses",
-        "rule_ar": "نستخدم الاسم بدل الجملة حين نريد أن نسمّي الحدث لا أن نرويه: The committee refused to release the data تصبح The committee's refusal to release the data delayed the review. والفعل يتحوّل إلى اسم (refuse → refusal، fail → failure، decide → decision)، والفاعل يأتي بعده في حالة الإضافة. والاسم يجعل النص أكثف، لكن كثرة الأسماء تُخفي من فعل ماذا، فيُذكر الفاعل في الجملة نفسها.",
+        "rule_ar": "نستخدم الاسم بدل الجملة حين نريد أن نسمّي الحدث لا أن نرويه: The committee refused to release the data تصبح The committee's refusal to release the data delayed the review. والفعل يتحوّل إلى اسم (refuse → refusal، fail → failure، decide → decision)، ويأتي الفاعل قبل الاسم في الإضافة (the committee's refusal) أو بعده في of (the refusal of the committee)، والوجهان صحيحان. والاسم يجعل النص أكثف، لكن كثرة الأسماء تُخفي من فعل ماذا، فيُذكر الفاعل في الجملة نفسها.",
         "pattern": "verb + -al / -ure / -ion to name the act",
         "pattern_ar": "تحويل الفعل إلى اسم بـ -al أو -ure أو -ion لتسمية الحدث",
         "forms": [
@@ -17,20 +17,20 @@ export const C1U12_GRAMMAR = [
                 "example": "The committee's refusal to release the data delayed the review."
             },
             {
-                "label": "الفاعل في الإضافة",
-                "example": "The failure of the second site to follow the protocol was recorded."
+                "label": "الفاعل في الإضافة قبل الاسم",
+                "example": "The second site's failure to follow the protocol was recorded."
             },
             {
-                "label": "الاسم بعد حرف الجر",
-                "example": "Their decision to stop the trial came after two complaints."
+                "label": "الفاعل في of بعد الاسم",
+                "example": "The refusal of the committee to release the data delayed the review."
             }
         ],
         "examples": [
             "The committee's refusal to release the data delayed the review.",
-            "The failure of the second site to follow the protocol was recorded.",
-            "Their decision to stop the trial came after two complaints."
+            "The second site's failure to follow the protocol was recorded.",
+            "The refusal of the committee to release the data delayed the review."
         ],
-        "example": "The committee's refusal to release the data delayed the review. / The failure of the second site to follow the protocol was recorded. / Their decision to stop the trial came after two complaints.",
+        "example": "The committee's refusal to release the data delayed the review. / The second site's failure to follow the protocol was recorded. / The refusal of the committee to release the data delayed the review.",
         "common_mistake_ar": "جملة تروي الحدث حيث يلزم اسم|\\nThe committee refused to release the data delayed the review.\\nاسم يسمّي الحدث|\\nThe committee's refusal to release the data delayed the review.\\n",
         "words_used": [
             "C1U12-17",

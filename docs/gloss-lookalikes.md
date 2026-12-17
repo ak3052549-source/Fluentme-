@@ -121,3 +121,14 @@ the one the unit teaches: admit accepts the fact, own up accepts the fault.
 
 The C1U4 card carries مسبق so the two are not one gloss, and it is the difference the unit
 uses: bias leans a reading, prejudice decides it in advance.
+
+## bind against compel, 17 December 2026
+
+- `compel` (C1U9-6) is glossed **يُلزم**: it leaves no choice, and what follows is the act.
+- `bind` (C1U12-17) is glossed **يُلزِم**: it places someone under an obligation, which is what
+  a protocol does to a researcher.
+
+The two glosses are one word once the diacritics are stripped, and they stay: the haraka is
+carrying the difference the unit teaches, an obligation laid on someone against a choice taken
+away. bind's own comment in the unit says it is not يُقيّد, which was the earlier gloss and
+collided with restrict.

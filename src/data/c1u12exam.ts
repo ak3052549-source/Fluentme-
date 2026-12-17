@@ -3,7 +3,7 @@ export const C1U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The form promises the participants their ___, and the text does not show it.",
+        "prompt": "The consent form promises the participants ___, which is the right to decide for themselves.",
         "options": [
             "autonomy",
             "distress",
@@ -11,18 +11,18 @@ export const C1U12_EXAM = [
             "equality"
         ],
         "answer": 0,
-        "why": "Autonomy is the right to decide for yourself.",
+        "why": "Autonomy is the right to make your own decisions, and a consent form respects that right.",
         "asked": true
     },
     {
         "kind": "word",
         "en": true,
-        "prompt": "The ___ trial began before the committee met.",
+        "prompt": "The ___ part of the study treats patients rather than volunteers.",
         "options": [
             "clinical",
             "comprehensive",
             "biological",
-            "experimental"
+            "accidental"
         ],
         "answer": 0,
         "why": "Clinical means relating to the treatment of patients.",
@@ -45,7 +45,7 @@ export const C1U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "The report names the ___ of the second group.",
+        "prompt": "The second group did the work and got nothing, and the report names the ___.",
         "options": [
             "exploitation",
             "effectiveness",
@@ -59,15 +59,15 @@ export const C1U12_EXAM = [
     {
         "kind": "word",
         "en": true,
-        "prompt": "Participants may ___ at any time, and leaving has no cost.",
+        "prompt": "The team ___ what the protocol asked for and stopped.",
         "options": [
-            "opt out",
-            "spell out",
-            "pull out",
-            "set out"
+            "accomplished",
+            "accommodated",
+            "classified",
+            "comprehended"
         ],
         "answer": 0,
-        "why": "Opt out means choose not to take part.",
+        "why": "Accomplish takes a goal: accomplished what the protocol asked for.",
         "asked": true
     },
     {
@@ -112,37 +112,37 @@ export const C1U12_EXAM = [
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "The form explains in full what will happen to the samples. Which sentence says this?",
+        "prompt": "Participants can choose not to take part at any time. Which sentence says this?",
         "options": [
-            "The form spells out what happens to the samples.",
-            "The form spells what happens out it.",
-            "The form spells on what happens to the samples.",
-            "The form is spelled out what happens to the samples."
+            "Participants may opt out at any time.",
+            "Participants may opt out of at any time.",
+            "Participants may opt out it at any time.",
+            "Participants may opt the trial out at any time."
         ],
         "answer": 0,
-        "why": "Spell out means explain in full: spells out what happens.",
+        "why": "Opt out takes of when it names what is left: opt out of the trial, and opt out at any time with nothing after it.",
         "asked": true,
         "target": "spell out"
     },
     {
         "kind": "pattern",
         "en": true,
-        "prompt": "Two people stopped taking part after the first interview. Which sentence says this?",
+        "prompt": "The form explains in full what will happen to the samples. Which sentence says this?",
         "options": [
-            "Two participants pulled out after the first interview.",
-            "Two participants pulled it out after the first interview.",
-            "Two participants pulled on after the first interview.",
-            "Two participants were pulled out after the first interview."
+            "The form spells out what happens to the samples.",
+            "The form sums up what happens to the samples.",
+            "The form leaves out what happens to the samples.",
+            "The form plays down what happens to the samples."
         ],
         "answer": 0,
-        "why": "Pull out takes no object here: pulled out after the interview.",
+        "why": "Spell out means explain in full, and the other three mean the opposite or something else.",
         "asked": true,
         "target": "pull out"
     },
     {
         "kind": "listen",
         "en": true,
-        "prompt": "What did the committee see as the first problem?",
+        "prompt": "In Listening 1, what did the committee see as the first problem?",
         "options": [
             "The trial began before the committee met.",
             "The consent form was much too long to read.",
@@ -151,7 +151,8 @@ export const C1U12_EXAM = [
         ],
         "answer": 0,
         "why": "\"The clinical trial began before the committee met, and that is the first problem.\"",
-        "listenIndex": 1
+        "listenIndex": 1,
+        "q": "In Listening 1, what did the committee see as the first problem?"
     },
     {
         "kind": "listen",
